@@ -1,10 +1,4 @@
 == conductor (last 150 lines) ==
-12-27 09:01:02   git: committed "checkpoint 09:01: true 64-bit gold 3075, boxed 3406 (not counted), judged 21011"
-12-27 09:01:02   git: pushing 1 commit(s) to origin main
-12-27 09:01:05   git: committed, pushed
-12-27 15:29:01 conductor up (pid 26296). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json"}, lane 6, push every 60 min
-12-27 15:29:03 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json, shared cache on
-12-27 15:42:03 conductor up (pid 31684). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json"}, lane 6, push every 60 min
 12-27 15:42:05 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json, shared cache on
 12-27 15:42:10 started the repair lane (pid 6028)
 12-27 16:05:16 conductor up (pid 24228). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json"}, lane 6, push every 60 min
@@ -149,31 +143,14 @@
 12-28 11:45:00   git: committed "checkpoint 11:45: true 64-bit gold 2764, boxed 1422 (not counted), judged 21011"
 12-28 11:45:00   git: pushing 1 commit(s) to origin main
 12-28 11:45:06   git: committed, pushed
+12-28 12:37:07 checkpoint: 13570 rows carry a FAIL line; committing and pushing
+12-28 12:37:07   git: recounting the README board (tools/status.py --no-build)
+12-28 12:38:43   git: adding changes
+12-28 12:38:45   git: committed "checkpoint 12:38: true 64-bit gold 2790, boxed 1422 (not counted), judged 21011"
+12-28 12:38:45   git: pushing 1 commit(s) to origin main
+12-28 12:38:49   git: committed, pushed
 
 == farm supervisor (last 120 lines) ==
-  relaunched worker 4 on 400 rows of the shared plan (pid 14460)
-  relaunched worker 5 on 288 rows of the shared plan (pid 14508)
-  relaunched worker 6 on 179 rows of the shared plan (pid 30164)
-  relaunched worker 7 on 183 rows of the shared plan (pid 29672)
-  relaunched worker 8 on 358 rows of the shared plan (pid 19944)
-  relaunched worker 9 on 194 rows of the shared plan (pid 28904)
-  relaunched worker 10 on 175 rows of the shared plan (pid 25352)
-  relaunched worker 11 on 167 rows of the shared plan (pid 30440)
-  relaunched worker 12 on 186 rows of the shared plan (pid 13928)
-  relaunched worker 13 on 93 rows of the shared plan (pid 3952)
-  relaunched worker 14 on 176 rows of the shared plan (pid 6040)
-  relaunched worker 16 on 174 rows of the shared plan (pid 30168)
-  relaunched worker 17 on 165 rows of the shared plan (pid 24308)
-  merge +0 new / 992 updated / 37 machinery answers kept out | gold 6605 (trusted 6591) judged 21011 | last hour: 2842 rows booked, 1264 of them gold | 3395 rows left in the plan | 33 of 20 workers alive
-  relaunched worker 15 on 400 rows of the shared plan (pid 19408)
-  relaunched worker 18 on 300 rows of the shared plan (pid 27304)
-  relaunched worker 19 on 198 rows of the shared plan (pid 24340)
-  merge +0 new / 329 updated / 36 machinery answers kept out | gold 6610 (trusted 6596) judged 21011 | last hour: 2915 rows booked, 1272 of them gold | 3079 rows left in the plan | 20 of 20 workers alive
-  relaunched worker 0 on 267 rows (pid 6900)
-  relaunched worker 1 on 261 rows (pid 25664)
-  relaunched worker 2 on 303 rows (pid 9164)
-  relaunched worker 3 on 331 rows (pid 22204)
-  relaunched worker 4 on 295 rows (pid 19240)
   relaunched worker 6 on 239 rows (pid 22492)
   relaunched worker 8 on 131 rows (pid 23488)
   relaunched worker 5 on 400 rows of the shared plan (pid 17884)
@@ -271,6 +248,29 @@
   relaunched worker 13 on 2 rows (pid 4420)
   relaunched worker 1 on 3 rows of the shared plan (pid 2808)
   merge +0 new / 135 updated / 33 machinery answers kept out | gold 6745 (trusted 6731) judged 21011 | last hour: 628 rows booked, 37 of them gold | 0 rows left in the plan | 14 of 20 workers alive
+  calls: 11631 calling units hold a verdict older than their code; 1232 can pass now and go first, 10399 wait on a callee that is not gold yet
+  true 64-bit only: 4277 of 11631 rows may be judged, 7354 still hold 32-bit addresses (notes/true64.tsv)
+  pool calls worker 0: 2 rows
+  pool calls worker 1: 1 rows
+  pool calls worker 2: 1 rows
+  pool calls worker 3: 1 rows
+  pool calls worker 4: 1 rows
+  pool calls worker 5: 1 rows
+  pool calls worker 6: 1 rows
+  stale: 385 rows had a callee proven to move, 1757 gold, 11657 other to re-ask (callee stamp on)
+  true 64-bit only: 5240 of 13799 rows may be judged, 8559 still hold 32-bit addresses (notes/true64.tsv)
+  pool stale worker 7: 1 rows
+  pool stale worker 8: 0 rows
+  pool stale worker 9: 0 rows
+  pool stale worker 10: 0 rows
+  pool stale worker 11: 0 rows
+  pool stale worker 12: 0 rows
+  pool stale worker 13: 0 rows
+  true 64-bit only: 425 of 649 rows may be judged, 224 still hold 32-bit addresses (notes/true64.tsv)
+  pool judge/pool_boot_unjudged256.json: empty
+  9630 rows still carry an old stamp but nothing changed since they were asked: not asked again
+  plan finished, new plan: 9 rows
+  merge +0 new / 0 updated / 33 machinery answers kept out | gold 6745 (trusted 6731) judged 21011 | last hour: 85 rows booked, 7 of them gold | 0 rows left in the plan | 0 of 20 workers alive
 
 == repair lane (last 80 lines) ==
 19:42:20 GOLD 10019520 (eax -> gold, flash, attempt 1) installed
