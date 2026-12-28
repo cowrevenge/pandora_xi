@@ -390,11 +390,11 @@ def engine_rows(eng, age, wanted, watt=None):
     if watt:
         rows.append(('  GPU watchdog', 'default %.0f W%s' % (float(watt.get('limit_w') or 300),
                                                            ', DRY RUN' if watt.get('dry_run') else ''),
-                     'stops the FFXI work after 2 samples over - the box itself is never touched | last sample %s' % watt.get('at')))
+                     'over the trip level: the FFXI work STOPS or the card THROTTLES - the box itself is never touched | last sample %s' % watt.get('at')))
         for g in watt.get('gpus') or []:
             over = int((watt.get('trips') or {}).get(g.get('i'), 0) or 0)
             rows.append(('    GPU %s watts' % g.get('i'), '%.0f W' % float(g.get('draw') or 0),
-                         'trip %.0f W | cap says %.0f W%s' % (float((watt.get('limits') or {}).get(str(g.get('i'))) or watt.get('limit_w') or 300), float(g.get('cap') or 0), ' | OVER x%d' % over if over else '')))
+                         'trip %.0f W | cap says %.0f W%s' % (float((watt.get('limits') or {}).get(str(g.get('i'))).get('w') if isinstance((watt.get('limits') or {}).get(str(g.get('i'))), dict) else ((watt.get('limits') or {}).get(str(g.get('i'))) or watt.get('limit_w') or 300)), float(g.get('cap') or 0), ' | OVER x%d' % over if over else '')))
     rows.append(('  farm provers alive', '%s of %s' % (n(farm.get('provers')), n(fs.get('workers'))),
                  'supervisor %s%s' % (farm.get('supervisor'),
                                       ', %s row(s) set aside' % fs['set_aside'] if fs.get('set_aside') else '')))

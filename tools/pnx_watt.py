@@ -1,18 +1,19 @@
-"""GPU power watchdog - user's ask 2026-12-26 (after the second PSU failure); fixed 2026-12-27.
+"""GPU power watchdog - user's ask 2026-12-26 (after the second PSU failure); reworked 2026-12-28.
 
-Samples both GPUs once a second. If a card's power.draw is over its limit in two consecutive
-samples (a single nvidia-smi glitch must not act), the campaign's FFXI work is STOPPED: every
-pandora_xi engine/farm/lane process is killed and build/engine/WANTED is removed so nothing
-revives. The machine is NEVER shut down - the old shutdown action killed the box on ordinary
-overdraw and stopped the user from even booting; it is gone for good.
+300 W is PER GPU: each card is sampled and judged on its own, two consecutive samples over its
+limit trips that card. What a trip DOES is per card too (build/watt/limits.json):
 
-Per-GPU limits: build/watt/limits.json may hold {"0": 300, "1": 450} - a card that cannot be
-hard-capped low (the 5090: 400 W VBIOS floor + clock lock) needs a higher trip level than the
-250 W-capped PRO 6000. Missing file/entry = the command-line limit for every card. The file is
-re-read every sample, so editing it takes effect without restarting the watchdog.
+    {"0": {"w": 300, "action": "stop"},     the PRO 6000 is hard-capped at 250 W - over 300 W
+                                            means the cap is gone: STOP THE FFXI WORK
+    "1": {"w": 300, "action": "throttle"}}  the 5090 has a 400 W VBIOS floor it cannot be
+                                            capped below - over 300 W means it is leaning:
+                                            SLOW THE CARD DOWN (nvidia-smi -lgc steps down)
 
-The watchdog keeps running after it acts: if work is restarted while a card is still over its
-limit, the new work is stopped too (STOP_COOLDOWN seconds between stop passes).
+Plain numbers ({"0": 300, "1": 300}) still work and mean action=stop. The file is re-read every
+sample, so edits apply live. A throttle needs admin: if nvidia-smi refuses, the watchdog says so
+loudly and falls back to stopping the work (never the machine - the old shutdown action is gone).
+
+The watchdog keeps running after acting; each card trips on its own cooldown.
 
 Writes build/watt/status.json every sample for the panel; log: build/watt/watch.log.
 Run windowless. Args: [default_limit_watts]. Env PNX_WATT_DRY=1 logs what it would do, never acts.
@@ -33,7 +34,8 @@ LIMIT = float(sys.argv[1]) if len(sys.argv) > 1 else 300.0
 LIMITS_PATH = os.path.join(OUT, 'limits.json')
 DRY = os.environ.get('PNX_WATT_DRY') == '1'
 NOWIN = 0x08000000 if os.name == 'nt' else 0
-STOP_COOLDOWN = 60.0
+COOLDOWN = 60.0
+THROTTLE_STEPS = [1500, 1200, 900, 600]          # MHz; each trip on the same card steps one down
 
 # Command-line markers of the campaign's own work. Deliberately NOT here: pnx_panel (the
 # user's panel), the basalt model servers (serve.server / basalt.exe), and the drop
@@ -72,11 +74,15 @@ def sample():
 
 
 def read_limits():
-    lim = {'*': LIMIT}
+    """gpu index -> {'w': watts, 'action': 'stop'|'throttle'}; the '*' key is the default."""
+    lim = {'*': {'w': LIMIT, 'action': 'stop'}}
     try:
         with open(LIMITS_PATH, encoding='utf-8') as fh:
             for k, v in json.load(fh).items():
-                lim[str(k)] = float(v)
+                if isinstance(v, dict):
+                    lim[str(k)] = {'w': float(v.get('w', LIMIT)), 'action': str(v.get('action', 'stop'))}
+                else:
+                    lim[str(k)] = {'w': float(v), 'action': 'stop'}
     except Exception:                                   # noqa: BLE001 - absent/broken file: default for all
         pass
     return lim
@@ -107,7 +113,7 @@ def find_work():
 
 
 def stop_work(tripped, limit_w):
-    say('GPU %s %s at %.0f W (cap says %.0f W, trip level %.0f W): stopping the FFXI work; the box stays up'
+    say('GPU %s %s at %.0f W (cap says %.0f W, trip %.0f W): stopping the FFXI work; the box stays up'
         % (tripped['i'], tripped['name'], tripped['draw'], tripped['cap'], limit_w))
     wanted = os.path.join(ROOT, 'build', 'engine', 'WANTED')
     try:
@@ -131,6 +137,36 @@ def stop_work(tripped, limit_w):
             say('pid %d: %s' % (pid, first[0] if first else 'exit %d' % r.returncode))
         except Exception as exc:                    # noqa: BLE001
             say('pid %d: kill failed: %r' % (pid, exc))
+
+
+_throttle_state = {}
+
+
+def throttle_gpu(tripped, limit_w):
+    """Slow the card down instead of stopping the work. Needs admin (-lgc); if the watchdog is
+    not elevated it says so and stops the work as the fallback it CAN do."""
+    idx = tripped['i']
+    step = _throttle_state.get(idx, 0)
+    mhz = THROTTLE_STEPS[min(step, len(THROTTLE_STEPS) - 1)]
+    say('GPU %s %s at %.0f W (trip %.0f W): throttling clocks to 180-%d MHz (step %d of %d)'
+        % (idx, tripped['name'], tripped['draw'], limit_w, mhz, min(step + 1, len(THROTTLE_STEPS)), len(THROTTLE_STEPS)))
+    if DRY:
+        say('dry run: would run nvidia-smi -lgc 180,%d -i %s' % (mhz, idx))
+        return
+    try:
+        r = subprocess.run(['nvidia-smi', '-lgc', '180,%d' % mhz, '-i', str(idx)],
+                           capture_output=True, text=True, timeout=30, creationflags=NOWIN)
+        out = ((r.stdout or '') + (r.stderr or '')).lower()
+        if 'permission' in out or 'insufficient' in out:
+            say('cannot throttle GPU %s (watchdog not elevated) - falling back to stopping the work'
+                % idx)
+            stop_work(tripped, limit_w)
+            return
+        _throttle_state[idx] = step + 1
+        say(((r.stdout or '').strip().splitlines() or ['nvidia-smi: (no output)'])[0])
+    except Exception as exc:                        # noqa: BLE001
+        say('throttle failed: %r - falling back to stopping the work' % (exc,))
+        stop_work(tripped, limit_w)
 
 
 def other_instance():
@@ -184,10 +220,10 @@ def main():
         say('another watchdog instance is already running: this one stands down')
         return
     lim = read_limits()
-    say('watchdog up: default trip %.0f W, per-GPU overrides %s; a trip STOPS the FFXI work, the box is never shut down (dry_run=%s)'
-        % (LIMIT, {k: v for k, v in lim.items() if k != '*'} or 'none', DRY))
+    say('watchdog up: per-GPU %s; trips STOP the FFXI work or THROTTLE the card per limits.json, the box is never shut down (dry_run=%s)'
+        % ({k: '%.0fW %s' % (v['w'], v['action']) for k, v in lim.items() if k != '*'} or 'none', DRY))
     over = {}
-    last_stop = [0.0]
+    last_act = {}
     while True:
         try:
             rows = sample()
@@ -196,28 +232,28 @@ def main():
             rows = []
         lim = read_limits()
         st = {'at': time.strftime('%Y-%m-%dT%H:%M:%S'), 'limit_w': LIMIT,
-              'limits': {k: v for k, v in lim.items() if k != '*'}, 'gpus': rows,
-              'dry_run': DRY, 'trips': over.copy(), 'action': 'stop_ffxi_work_only'}
+              'limits': {k: {'w': v['w'], 'action': v['action']} for k, v in lim.items() if k != '*'},
+              'gpus': rows, 'dry_run': DRY, 'trips': over.copy(), 'throttle_step': dict(_throttle_state)}
         with open(STATUS, 'w', encoding='utf-8') as fh:
             json.dump(st, fh, indent=1)
-        tripped, trip_limit = None, None
         for r in rows:
             key = r['i']
-            th = lim.get(key, lim['*'])
-            if r['draw'] > th:
+            e = lim.get(key, lim['*'])
+            if r['draw'] > e['w']:
                 over[key] = over.get(key, 0) + 1
                 if over[key] == 1 or over[key] % 5 == 0:
-                    say('OVER: GPU %s %s drawing %.0f W (trip %.0f W, cap says %.0f W), %d sample(s) in a row'
-                        % (key, r['name'], r['draw'], th, r['cap'], over[key]))
-                if over[key] >= 2 and tripped is None:
-                    tripped, trip_limit = r, th
+                    say('OVER: GPU %s %s drawing %.0f W (trip %.0f W %s, cap says %.0f W), %d sample(s) in a row'
+                        % (key, r['name'], r['draw'], e['w'], e['action'], r['cap'], over[key]))
+                if over[key] >= 2 and time.time() - last_act.get(key, 0.0) >= COOLDOWN:
+                    say('TRIP: GPU %s over %.0f W twice in a row -> %s' % (key, e['w'], e['action']))
+                    last_act[key] = time.time()
+                    if e['action'] == 'throttle':
+                        throttle_gpu(r, e['w'])
+                    else:
+                        stop_work(r, e['w'])
+                    over[key] = 0
             else:
                 over[key] = 0
-        if tripped is not None and time.time() - last_stop[0] >= STOP_COOLDOWN:
-            say('TRIP: GPU %s over %.0f W twice in a row' % (tripped['i'], trip_limit))
-            stop_work(tripped, trip_limit)
-            last_stop[0] = time.time()
-            over = dict.fromkeys(over, 0)             # fresh window: keep watching, don't spam
         time.sleep(1.0)
 
 
