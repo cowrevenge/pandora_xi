@@ -75,15 +75,34 @@ void sqskBone_do_SetFields_inner_step(struct o_10280380_0 *arg1, struct o_100281
     l_8 = (float)((float)d15);
     d16 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_3c) * ((double)arg1->f_3c)) + xi_fr(pnx_fcw, ((double)arg2->f_2c) * ((double)arg1->f_38))) + xi_fr(pnx_fcw, ((double)arg1->f_34) * ((double)arg2->f_1c))) + xi_fr(pnx_fcw, ((double)arg2->f_c) * ((double)arg1->f_30))));
     l_4 = (float)((float)d16);
-    esi = (uintptr_t)(&l_40);
-    edi = (uintptr_t)arg1;
-    ecx = 0x10u;
-    while (ecx)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
-        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
-        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-        ecx--;
+        float locals[16];
+        locals[0] = l_40;
+        locals[1] = l_3c;
+        locals[2] = l_38;
+        locals[3] = l_34;
+        locals[4] = l_30;
+        locals[5] = l_2c;
+        locals[6] = l_28;
+        locals[7] = l_24;
+        locals[8] = l_20;
+        locals[9] = l_1c;
+        locals[10] = l_18;
+        locals[11] = l_14;
+        locals[12] = l_10;
+        locals[13] = l_c;
+        locals[14] = l_8;
+        locals[15] = l_4;
+        esi = (uintptr_t)locals;
+        edi = (uintptr_t)arg1;
+        ecx = 0x10u;
+        while (ecx)
+        {
+            *((uint32_t *)edi) = *((uint32_t *)esi);
+            esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+            edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+            ecx--;
+        }
     }
     return;
 }

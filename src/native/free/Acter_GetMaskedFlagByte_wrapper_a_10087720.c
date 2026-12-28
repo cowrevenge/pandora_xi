@@ -5,7 +5,7 @@
 
 uint32_t Acter_GetMaskedFlagByte_wrapper_a(uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = (Acter_GetMaskedFlagByte(out_eax), 0u);
+    Acter_GetMaskedFlagByte(out_eax);
     uint32_t ecx = g_10480808;
     uint32_t result = (((uint8_t)((uint32_t)(*out_eax))) != 0u) ? ecx : 0u;
     *out_eax = result;

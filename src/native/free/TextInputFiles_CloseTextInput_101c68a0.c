@@ -15,7 +15,7 @@ void TextInputFiles_CloseTextInput(struct o_101c68a0_0 *param_1, uintptr_t *out_
         {
             *out_eax = ((XI_AT(-4) XiTextInputContext_fn_101c60c0((struct o_101c60c0_0 *)((struct o_101c68a0_3 *)(*out_ecx)), (*out_eax), &pnx_callee_edx)), 0u);
         }
-        XI_CALL_AT(0, (uintptr_t)(*param_1->f_c)->f_28, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 8u, (uintptr_t)2u, (uintptr_t)0u, (uintptr_t)5u, (uintptr_t)120u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)10u);
+        XI_CALL_AT(0, (uintptr_t)(*param_1->f_c)->f_28, 0x10u, *out_ecx, pnx_callee_edx, *out_eax, 8u, (uintptr_t)2u, (uintptr_t)0u, (uintptr_t)5u, (uintptr_t)120u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)10u);
     }
     *out_eax = 1;
     return;

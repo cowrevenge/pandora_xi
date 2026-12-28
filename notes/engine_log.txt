@@ -1,14 +1,4 @@
 == conductor (last 150 lines) ==
-12-27 16:43:48 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json, shared cache on
-12-27 16:43:53 started the repair lane (pid 29328)
-12-27 17:43:55 checkpoint: 11077 rows carry a FAIL line; committing and pushing
-12-27 17:43:55   git: recounting the README board (tools/status.py --no-build)
-12-27 17:49:48   git: adding changes
-12-27 17:49:53   git: committed "checkpoint 17:49: true 64-bit gold 3141, boxed 1806 (not counted), judged 21011"
-12-27 17:49:53   git: pushing 1 commit(s) to origin main
-12-27 17:49:57   git: committed, pushed
-12-27 18:44:03 checkpoint: 11745 rows carry a FAIL line; committing and pushing
-12-27 18:44:03   git: recounting the README board (tools/status.py --no-build)
 12-27 18:52:05   git: adding changes
 12-27 18:52:11   git: committed "checkpoint 18:52: true 64-bit gold 4151, boxed 1806 (not counted), judged 21011"
 12-27 18:52:11   git: pushing 1 commit(s) to origin main
@@ -149,95 +139,18 @@
 12-28 15:42:27   git: committed, pushed
 12-28 16:36:13 finish asked of the farm and of the repair lane
 12-28 16:57:46 everything finished its job: last commit and push
+12-28 16:57:46 checkpoint: 13572 rows carry a FAIL line; committing and pushing
+12-28 16:57:47   git: recounting the README board (tools/status.py --no-build)
+12-28 17:01:26   git: adding changes
+12-28 17:01:28   git: committed "checkpoint 17:01: true 64-bit gold 5241, boxed 1422 (not counted), judged 21011"
+12-28 17:01:28   git: pushing 1 commit(s) to origin main
+12-28 17:01:31   git: committed, pushed
+12-28 17:01:31 conductor ends
+12-28 17:05:35 conductor up (pid 25792). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json"}, lane 6, push every 60 min
+12-28 17:05:36 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json, shared cache on
+12-28 17:05:41 started the repair lane (pid 13944)
 
 == farm supervisor (last 120 lines) ==
-   worker 3: 611 rows -> pool_w3.json
-   worker 4: 611 rows -> pool_w4.json
-   worker 5: 610 rows -> pool_w5.json
-   worker 6: 610 rows -> pool_w6.json
-   worker 7: 138 rows -> pool_w7.json
-   worker 8: 138 rows -> pool_w8.json
-   worker 9: 138 rows -> pool_w9.json
-   worker 10: 138 rows -> pool_w10.json
-   worker 11: 138 rows -> pool_w11.json
-   worker 12: 138 rows -> pool_w12.json
-   worker 13: 137 rows -> pool_w13.json
-   worker 14: 3 rows -> pool_w14.json
-   worker 15: 2 rows -> pool_w15.json
-   worker 16: 2 rows -> pool_w16.json
-   worker 17: 2 rows -> pool_w17.json
-   worker 18: 2 rows -> pool_w18.json
-   worker 19: 2 rows -> pool_w19.json
-  relaunched worker 14 on 304 rows of the shared plan (pid 13004)
-  relaunched worker 15 on 304 rows of the shared plan (pid 18084)
-  relaunched worker 16 on 304 rows of the shared plan (pid 34948)
-  relaunched worker 17 on 302 rows of the shared plan (pid 35336)
-  relaunched worker 18 on 299 rows of the shared plan (pid 35264)
-  relaunched worker 19 on 298 rows of the shared plan (pid 2904)
-  merge +0 new / 724 updated / 34 machinery answers kept out | gold 6747 (trusted 6733) judged 21011 | last hour: 1118 rows booked, 527 of them gold | 4712 rows left in the plan | 21 of 20 workers alive
-  merge +0 new / 211 updated / 34 machinery answers kept out | gold 6747 (trusted 6733) judged 21011 | last hour: 1133 rows booked, 532 of them gold | 4508 rows left in the plan | 20 of 20 workers alive
-  merge +0 new / 164 updated / 34 machinery answers kept out | gold 6747 (trusted 6733) judged 21011 | last hour: 1172 rows booked, 559 of them gold | 4344 rows left in the plan | 20 of 20 workers alive
-  relaunched worker 9 on 46 rows (pid 36364)
-  relaunched worker 11 on 54 rows (pid 18508)
-  relaunched worker 12 on 46 rows (pid 33104)
-  relaunched worker 13 on 53 rows (pid 28568)
-  relaunched worker 0 on 400 rows of the shared plan (pid 32772)
-  relaunched worker 1 on 400 rows of the shared plan (pid 13708)
-  relaunched worker 2 on 400 rows of the shared plan (pid 4384)
-  relaunched worker 3 on 400 rows of the shared plan (pid 26676)
-  relaunched worker 4 on 400 rows of the shared plan (pid 32764)
-  relaunched worker 5 on 400 rows of the shared plan (pid 35204)
-  relaunched worker 6 on 400 rows of the shared plan (pid 36352)
-  relaunched worker 7 on 400 rows of the shared plan (pid 34012)
-  relaunched worker 8 on 82 rows of the shared plan (pid 33932)
-  relaunched worker 9 on 200 rows of the shared plan (pid 10140)
-  relaunched worker 10 on 194 rows of the shared plan (pid 25880)
-  relaunched worker 11 on 186 rows of the shared plan (pid 25232)
-  relaunched worker 12 on 286 rows of the shared plan (pid 36676)
-  relaunched worker 13 on 180 rows of the shared plan (pid 32032)
-  relaunched worker 14 on 178 rows of the shared plan (pid 33984)
-  relaunched worker 15 on 166 rows of the shared plan (pid 35916)
-  relaunched worker 16 on 156 rows of the shared plan (pid 8508)
-  relaunched worker 18 on 150 rows of the shared plan (pid 36104)
-  relaunched worker 19 on 141 rows of the shared plan (pid 10800)
-  merge +0 new / 1217 updated / 36 machinery answers kept out | gold 6747 (trusted 6733) judged 21011 | last hour: 2124 rows booked, 860 of them gold | 3129 rows left in the plan | 39 of 20 workers alive
-  relaunched worker 17 on 242 rows of the shared plan (pid 32736)
-  merge +0 new / 228 updated / 36 machinery answers kept out | gold 6747 (trusted 6733) judged 21011 | last hour: 2340 rows booked, 872 of them gold | 2913 rows left in the plan | 20 of 20 workers alive
-  relaunched worker 1 on 430 rows (pid 3664)
-  relaunched worker 2 on 370 rows (pid 35060)
-  merge +0 new / 228 updated / 36 machinery answers kept out | gold 6747 (trusted 6733) judged 21011 | last hour: 2573 rows booked, 889 of them gold | 2680 rows left in the plan | 20 of 20 workers alive
-  relaunched worker 4 on 339 rows (pid 8788)
-  relaunched worker 5 on 299 rows (pid 25688)
-  relaunched worker 6 on 392 rows (pid 35704)
-  relaunched worker 7 on 25 rows (pid 34188)
-  relaunched worker 8 on 28 rows (pid 24272)
-  relaunched worker 10 on 20 rows (pid 19120)
-  relaunched worker 0 on 392 rows of the shared plan (pid 32100)
-  relaunched worker 7 on 196 rows of the shared plan (pid 8608)
-  relaunched worker 8 on 162 rows of the shared plan (pid 24848)
-  relaunched worker 9 on 42 rows of the shared plan (pid 33404)
-  relaunched worker 10 on 146 rows of the shared plan (pid 34484)
-  relaunched worker 11 on 135 rows of the shared plan (pid 19120)
-  relaunched worker 12 on 42 rows of the shared plan (pid 4196)
-  relaunched worker 13 on 250 rows of the shared plan (pid 8228)
-  relaunched worker 14 on 127 rows of the shared plan (pid 32912)
-  relaunched worker 15 on 121 rows of the shared plan (pid 30164)
-  relaunched worker 16 on 129 rows of the shared plan (pid 10920)
-  relaunched worker 17 on 88 rows of the shared plan (pid 33352)
-  relaunched worker 18 on 194 rows of the shared plan (pid 33580)
-  relaunched worker 19 on 93 rows of the shared plan (pid 32672)
-  merge +0 new / 1156 updated / 37 machinery answers kept out | gold 6748 (trusted 6734) judged 21011 | last hour: 2909 rows booked, 456 of them gold | 1527 rows left in the plan | 25 of 20 workers alive
-  relaunched worker 1 on 205 rows (pid 5248)
-  relaunched worker 2 on 186 rows (pid 35596)
-  relaunched worker 3 on 258 rows (pid 12652)
-  relaunched worker 4 on 205 rows (pid 18608)
-  relaunched worker 5 on 121 rows (pid 22188)
-  relaunched worker 6 on 148 rows (pid 8380)
-  relaunched worker 9 on 38 rows of the shared plan (pid 7524)
-  merge +0 new / 372 updated / 39 machinery answers kept out | gold 6748 (trusted 6734) judged 21011 | last hour: 2834 rows booked, 289 of them gold | 1178 rows left in the plan | 20 of 20 workers alive
-  relaunched worker 0 on 222 rows (pid 15224)
-  relaunched worker 8 on 102 rows of the shared plan (pid 32600)
-  merge +0 new / 189 updated / 39 machinery answers kept out | gold 6748 (trusted 6734) judged 21011 | last hour: 2709 rows booked, 171 of them gold | 1039 rows left in the plan | 20 of 20 workers alive
   relaunched worker 1 on 83 rows of the shared plan (pid 26980)
   relaunched worker 7 on 73 rows of the shared plan (pid 33536)
   relaunched worker 9 on 65 rows of the shared plan (pid 34960)
@@ -271,34 +184,95 @@
   relaunched worker 19 on 362 rows of the shared plan (pid 34216)
   merge +0 new / 202 updated / 39 machinery answers kept out | gold 6749 (trusted 6735) judged 21011 | last hour: 1315 rows booked, 1 of them gold | 356 rows left in the plan | 30 of 20 workers alive
 drain230: finish asked - every worker booked its chunk and left; supervisor ends
+  calls: 11628 calling units hold a verdict older than their code; 1234 can pass now and go first, 10394 wait on a callee that is not gold yet
+  true 64-bit only: 4257 of 11628 rows may be judged, 7371 still hold 32-bit addresses (notes/true64.tsv)
+  pool calls worker 0: 609 rows
+  pool calls worker 1: 608 rows
+  pool calls worker 2: 608 rows
+  pool calls worker 3: 608 rows
+  pool calls worker 4: 608 rows
+  pool calls worker 5: 608 rows
+  pool calls worker 6: 608 rows
+  stale: 385 rows had a callee proven to move, 2024 gold, 12029 other to re-ask (callee stamp on)
+  true 64-bit only: 5745 of 14438 rows may be judged, 8693 still hold 32-bit addresses (notes/true64.tsv)
+  pool stale worker 7: 213 rows
+  pool stale worker 8: 213 rows
+  pool stale worker 9: 213 rows
+  pool stale worker 10: 213 rows
+  pool stale worker 11: 212 rows
+  pool stale worker 12: 212 rows
+  pool stale worker 13: 212 rows
+  true 64-bit only: 420 of 649 rows may be judged, 229 still hold 32-bit addresses (notes/true64.tsv)
+  pool pool_boot_unjudged256 worker 14: 2 rows
+  pool pool_boot_unjudged256 worker 15: 2 rows
+  pool pool_boot_unjudged256 worker 16: 2 rows
+  pool pool_boot_unjudged256 worker 17: 2 rows
+  pool pool_boot_unjudged256 worker 18: 2 rows
+  pool pool_boot_unjudged256 worker 19: 2 rows
+  reservoir holds 5757 rows
+drain230: pool 5757 rows across 20 workers
+   worker 0: 609 rows -> pool_w0.json
+   worker 1: 608 rows -> pool_w1.json
+   worker 2: 608 rows -> pool_w2.json
+   worker 3: 608 rows -> pool_w3.json
+   worker 4: 608 rows -> pool_w4.json
+   worker 5: 608 rows -> pool_w5.json
+   worker 6: 608 rows -> pool_w6.json
+   worker 7: 213 rows -> pool_w7.json
+   worker 8: 213 rows -> pool_w8.json
+   worker 9: 213 rows -> pool_w9.json
+   worker 10: 213 rows -> pool_w10.json
+   worker 11: 212 rows -> pool_w11.json
+   worker 12: 212 rows -> pool_w12.json
+   worker 13: 212 rows -> pool_w13.json
+   worker 14: 2 rows -> pool_w14.json
+   worker 15: 2 rows -> pool_w15.json
+   worker 16: 2 rows -> pool_w16.json
+   worker 17: still running from the last supervisor - left alone
+   worker 18: 2 rows -> pool_w18.json
+   worker 19: 2 rows -> pool_w19.json
+  relaunched worker 14 on 2 rows of the shared plan (pid 29216)
+  relaunched worker 15 on 2 rows of the shared plan (pid 2156)
+  relaunched worker 16 on 253 rows of the shared plan (pid 6996)
+  relaunched worker 18 on 256 rows of the shared plan (pid 19064)
+  relaunched worker 19 on 257 rows of the shared plan (pid 35488)
+  merge +0 new / 339 updated / 51 machinery answers kept out | gold 6736 (trusted 6722) judged 21011 | last hour: 752 rows booked, 233 of them gold | 5349 rows left in the plan | 20 of 20 workers alive
+  relaunched worker 14 on 254 rows of the shared plan (pid 34236)
+  relaunched worker 15 on 243 rows of the shared plan (pid 17504)
+  merge +0 new / 295 updated / 57 machinery answers kept out | gold 6730 (trusted 6716) judged 21011 | last hour: 918 rows booked, 386 of them gold | 5077 rows left in the plan | 20 of 20 workers alive
+  merge +0 new / 156 updated / 57 machinery answers kept out | gold 6731 (trusted 6717) judged 21011 | last hour: 962 rows booked, 477 of them gold | 4917 rows left in the plan | 20 of 20 workers alive
+  relaunched worker 3 on 548 rows (pid 35032)
+  relaunched worker 5 on 568 rows (pid 37688)
+  relaunched worker 6 on 540 rows (pid 31132)
+  relaunched worker 7 on 121 rows (pid 31948)
+  relaunched worker 8 on 121 rows (pid 32848)
+  relaunched worker 9 on 133 rows (pid 33672)
+  relaunched worker 10 on 137 rows (pid 33052)
+  relaunched worker 11 on 124 rows (pid 17428)
+  relaunched worker 12 on 124 rows (pid 33204)
+  relaunched worker 13 on 132 rows (pid 36760)
+  relaunched worker 0 on 400 rows of the shared plan (pid 9296)
+  relaunched worker 1 on 400 rows of the shared plan (pid 32864)
+  relaunched worker 2 on 400 rows of the shared plan (pid 34048)
+  relaunched worker 4 on 335 rows of the shared plan (pid 33168)
+  relaunched worker 18 on 226 rows of the shared plan (pid 10224)
+  relaunched worker 19 on 197 rows of the shared plan (pid 22788)
+  merge +0 new / 726 updated / 71 machinery answers kept out | gold 6724 (trusted 6710) judged 21011 | last hour: 1610 rows booked, 818 of them gold | 4157 rows left in the plan | 25 of 20 workers alive
+  relaunched worker 14 on 367 rows of the shared plan (pid 25516)
+  relaunched worker 15 on 183 rows of the shared plan (pid 33776)
+  relaunched worker 16 on 194 rows of the shared plan (pid 32172)
+  merge +0 new / 378 updated / 77 machinery answers kept out | gold 6721 (trusted 6707) judged 21011 | last hour: 1976 rows booked, 983 of them gold | 3781 rows left in the plan | 20 of 20 workers alive
+  relaunched worker 3 on 428 rows (pid 17528)
+  relaunched worker 5 on 480 rows (pid 23816)
+  relaunched worker 6 on 436 rows (pid 33956)
+  relaunched worker 9 on 57 rows (pid 30476)
+  relaunched worker 10 on 57 rows (pid 37844)
+  relaunched worker 11 on 52 rows (pid 34392)
+  relaunched worker 7 on 97 rows of the shared plan (pid 33992)
+  relaunched worker 12 on 52 rows of the shared plan (pid 35828)
+  relaunched worker 13 on 184 rows of the shared plan (pid 33036)
 
 == repair lane (last 80 lines) ==
-20:07:45 basalt1: runs 16 at once. tok/s measured: 16: 253
-20:08:49 basalt2: trying 16 at once. tok/s so far: 2: 486, 4: 494, 8: 409
-20:17:09 basalt2: runs 4 at once. tok/s measured: 2: 486, 4: 494, 8: 409, 16: 387
-20:17:39 GOLD 1019e800 (fault -> gold, flash, attempt 1) installed
-20:27:08 basalt2: slowed from 577 to 426 tok/s with 4 at once
-20:27:08 basalt2: trying 2 at once. tok/s so far: 4: 426
-20:30:41 basalt2: runs 2 at once. tok/s measured: 2: 493, 4: 426
-21:07:22 GOLD 1000d380 (fault -> gold, flash, attempt 1) installed
-21:17:37 basalt2: trying 4 at once. tok/s so far: 2: 537
-21:21:18 basalt2: trying 8 at once. tok/s so far: 2: 537, 4: 519
-21:25:23 basalt2: trying 16 at once. tok/s so far: 2: 537, 4: 519, 8: 498
-21:28:30 GOLD 100494f0 (edx -> gold, flash, attempt 1) installed
-21:33:32 basalt2: runs 2 at once. tok/s measured: 2: 537, 4: 519, 8: 498, 16: 510
-22:20:22 basalt2: trying 4 at once. tok/s so far: 2: 577
-22:23:58 basalt2: trying 8 at once. tok/s so far: 2: 577, 4: 568
-22:27:32 basalt2: trying 16 at once. tok/s so far: 2: 577, 4: 568, 8: 585
-22:34:33 basalt2: runs 16 at once. tok/s measured: 2: 577, 4: 568, 8: 585, 16: 596
-08:09:24 finish asked: requests and trials in flight complete, nothing new starts
-08:09:30 repair lane: finished
-08:36:48 repair lane: 2 server(s), 6 CPU trial judge(s), key set
-08:36:48 basalt1 starts with 16 request(s) at once, moves between 2 and 16 to what is fastest
-08:36:48 basalt2 starts with 16 request(s) at once, moves between 2 and 16 to what is fastest
-08:36:48 basalt1 is up at http://127.0.0.1:8092, model flash
-08:36:48 basalt2 is up at http://127.0.0.1:8091, model qwen4
-08:47:42 GOLD 1001b790 (memory -> gold, flash, attempt 1) installed
-08:51:41 GOLD 1020fec0 (eax -> gold, flash, attempt 2) installed
 08:55:16 GOLD 1006b680 (fault -> gold, qwen4, attempt 1) installed
 08:56:49 basalt2: runs 16 at once. tok/s measured: 16: 385
 08:57:07 GOLD 100643f0 (eax -> gold, flash, attempt 1) installed
@@ -353,3 +327,29 @@ drain230: finish asked - every worker booked its chunk and left; supervisor ends
 14:45:38 basalt2: runs 16 at once. tok/s measured: 16: 552
 16:36:14 finish asked: requests and trials in flight complete, nothing new starts
 16:36:18 repair lane: finished
+17:05:42 repair lane: 2 server(s), 6 CPU trial judge(s), key set
+17:05:42 basalt1 starts with 16 request(s) at once, moves between 2 and 16 to what is fastest
+17:05:42 basalt2 starts with 16 request(s) at once, moves between 2 and 16 to what is fastest
+17:05:42 basalt1 is up at http://127.0.0.1:8092, model flash
+17:05:42 basalt2 is up at http://127.0.0.1:8091, model qwen4
+17:17:37 GOLD 10019520 (eax -> gold, flash, attempt 2) installed
+17:18:13 GOLD 1000d600 (fault -> gold, flash, attempt 3) installed
+17:20:21 GOLD 100340f0 (fault -> gold, flash, attempt 3) installed
+17:22:03 GOLD 100494f0 (edx -> gold, flash, attempt 2) installed
+17:24:34 GOLD 10087720 (eax -> gold, flash, attempt 3) installed
+17:37:34 GOLD 1018ff10 (eax -> gold, flash, attempt 2) installed
+17:42:36 GOLD 101a7da0 (eax -> gold, qwen4, attempt 3) installed
+17:42:40 GOLD 101d0970 (memory -> gold, qwen4, attempt 2) installed
+17:44:23 GOLD 10274bc0 (eax -> gold, flash, attempt 2) installed
+17:45:43 GOLD 10153100 (fault -> gold, flash, attempt 3) installed
+17:46:38 GOLD 1019e800 (fault -> gold, flash, attempt 2) installed
+17:50:23 GOLD 1021eae0 (fault -> gold, flash, attempt 2) installed
+17:50:32 GOLD 101c68a0 (out-of-region write -> gold, qwen4, attempt 1) installed
+17:52:16 GOLD 101c7250 (eax -> gold, flash, attempt 4) installed
+17:52:19 GOLD 101b7160 (eax -> gold, flash, attempt 3) installed
+17:52:46 GOLD 102659b0 (memory -> gold, qwen4, attempt 2) installed
+18:00:00 GOLD 10231e90 (fault -> gold, flash, attempt 3) installed
+18:02:48 basalt2: runs 16 at once. tok/s measured: 16: 448
+18:03:47 GOLD 10274910 (edx -> gold, qwen4, attempt 2) installed
+18:04:24 GOLD 102d6e4c (st0 -> gold, qwen4, attempt 3) installed
+18:04:55 GOLD 10280380 (memory -> gold, flash, attempt 2) installed

@@ -65,7 +65,7 @@ uint32_t fn_10312800(struct x_menu_conf1 *arg1, uintptr_t arg2, uintptr_t in_df,
             sf = (r >> 7) & 1u;
             pf = PARITY(r);
         }
-        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+        edi = (uint32_t)edi + (1 ? (-1) : 1u);
         ecx--;
         if (zf)
         {

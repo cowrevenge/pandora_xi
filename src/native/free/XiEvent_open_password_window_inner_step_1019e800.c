@@ -5,9 +5,9 @@
 
 void XiEvent_open_password_window_inner_step(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_edx = (uintptr_t)((struct o_1019e800_1 *)(*out_ecx));
-    *out_ecx = 20u;
+    *out_edx = (uintptr_t)((struct o_1019e800_1 *)(*out_edx));
     (XiEvent_open_password_window_inner_step_inner_step((struct o_1019dfa0_0 *)((struct o_1019e800_v1 *)(*out_ecx))), 0u);
+    *out_ecx = 20u;
     ((struct o_1019e800_1 *)(*out_edx))->f_2c = 0;
     ((struct o_1019e800_1 *)(*out_edx))->f_30 = 0;
     ((struct o_1019e800_1 *)(*out_edx))->f_34 = 0;

@@ -7,8 +7,8 @@ uint32_t frame_call_helper_indirect(struct o_10001cc0_1 *self, uint32_t eax, uin
     uint32_t target = g_10329400;
     *out_eax = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     *out_edx = edx;
-    self->f_18 = eax;
-    return eax;
+    self->f_18 = *out_eax;
+    return *out_eax;
     return 0u;
 }
 
