@@ -21,18 +21,18 @@ uint32_t KzObject_do_get_member_ptr_for_SetAttack(struct o_1002c520_0 *self, uin
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t2;
+    uintptr_t t3;
     if ((self->f_30 & 0x10u) == 0u)
     {
-        eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_30;
+        eax = (in_eax & ~(uintptr_t)0xffu) | (uintptr_t)self->f_30;
         goto L_1002c534;
     }
     *out_edx = 0u;
     t1 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uintptr_t)self, &pnx_callee_eax), pnx_callee_eax);
-    t2 = (uint32_t)(*out_edx);
+    t2 = *out_edx;
     if ((*((struct o_1002c400_t3 **)t1)) != 0)
     {
         eax = t1;
@@ -42,7 +42,7 @@ uint32_t KzObject_do_get_member_ptr_for_SetAttack(struct o_1002c520_0 *self, uin
     }
     eax = t1;
 L_1002c534:;
-    return (uint32_t)eax & 0xffffff00u;
+    return (uint32_t)(eax & ~(uintptr_t)0xffu);
 L_1002c539:;
 L_1002c53f:;
     if (edx == arg1)
@@ -58,8 +58,8 @@ L_1002c53f:;
     }
     eax = (uintptr_t)(&((struct o_1002c400_v15 *)ecx)->f_4);
 L_1002c550:;
-    t3 = ((uint32_t)SetActiveFlg(-12, (uintptr_t)(*((struct o_1002c400_t3 **)eax)), arg2, arg3, 0u, edx, 0u, &pnx_callee_eax, out_edx));
-    return t3;
+    t3 = SetActiveFlg(-12, (uintptr_t)(*((struct o_1002c400_t3 **)eax)), arg2, arg3, 0u, edx, 0u, &pnx_callee_eax, out_edx);
+    return (uint32_t)t3;
     return (uint32_t)eax;
 }
 

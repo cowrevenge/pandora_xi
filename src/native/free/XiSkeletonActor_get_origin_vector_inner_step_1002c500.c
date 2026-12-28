@@ -6,9 +6,9 @@
 void XiSkeletonActor_get_origin_vector_inner_step(uint32_t param_1, uintptr_t param_2, uint32_t param_3, uintptr_t param_4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    *out_eax = param_4;
-    *out_edx = param_3;
-    *out_eax = (XI_AT(-16) KzObject_do_get_member_ptr_for_SetAttack((struct o_1002c520_0 *)((struct o_1002c3e0_6 *)(*out_ecx)), param_2, param_3, param_4, param_4, out_edx));
+    *out_eax = (uintptr_t)param_4;
+    *out_edx = (uintptr_t)param_3;
+    *out_eax = (uintptr_t)(XI_AT(-16) KzObject_do_get_member_ptr_for_SetAttack((struct o_1002c520_0 *)((struct o_1002c3e0_6 *)(uintptr_t)(*out_ecx)), param_2, (uintptr_t)param_3, param_4, param_4, out_edx));
     return;
 }
 

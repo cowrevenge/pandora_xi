@@ -22,9 +22,9 @@ uintptr_t GeneratorClone_EvaluateWithMode4(struct o_1004e4e0_0 *self, uintptr_t 
     uintptr_t pnx_callee_esi = 0u;
     double d2;
     double d4;
-    uintptr_t eax;
-    uint32_t t1;
-    uint32_t t3;
+    uintptr_t eax = 0u;
+    uintptr_t t1;
+    uintptr_t t3;
     if (self->f_0 == 0)
     {
         goto L_1004e525;
@@ -36,13 +36,13 @@ uintptr_t GeneratorClone_EvaluateWithMode4(struct o_1004e4e0_0 *self, uintptr_t 
         goto L_1004e50b;
     }
     eax = (uintptr_t)(*((struct o_1003de80_v35 **)eax));
-    t1 = self->f_8;
+    t1 = (uintptr_t)self->f_8;
     ElemCurve_EvaluateEaseIn(0u, (struct o_100546f0_1 *)((struct o_1003de80_v35 *)eax), arg1, t1, (struct o_100546f0_1 *)((struct o_1003de80_v35 *)eax), (struct o_10054500_10 *)in_esi, in_fswx, arg1, pnx_st, pnx_top, 0u, &pnx_callee_edx, &pnx_callee_esi);
     d2 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d2);
     return (uintptr_t)((struct o_1003de80_v35 *)eax);
 L_1004e50b:;
-    t3 = self->f_8;
+    t3 = (uintptr_t)self->f_8;
     (ElemCurve_EvaluateWithFlag34(-16, (uintptr_t)((struct o_1003de80_v35 *)eax), arg1, t3, 0u, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
     d4 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d4);

@@ -4,7 +4,7 @@
 
 void CMoResource_FindInScope(struct o_10042660_0 *param_1, uintptr_t param_2, uint32_t param_3, uintptr_t param_4)
 {
-    uint32_t iVar1;
+    int32_t iVar1;
     uint32_t uVar2;
     iVar1 = ((((struct o_10072430_1 *)param_2)->f_24 & 0x7f) != 1) - 1;
     do
@@ -20,7 +20,7 @@ void CMoResource_FindInScope(struct o_10042660_0 *param_1, uintptr_t param_2, ui
         }
         if (param_3 == 0)
         {
-            if ((int32_t)((struct o_10072430_v2 *)param_2)->f_20 == param_4)
+            if ((uintptr_t)((struct o_10072430_v2 *)param_2)->f_20 == param_4)
             {
             L_1007246a:;
                 param_1->a_0[0].f_0 = ((struct o_10072430_v2 *)param_2)->f_14;
@@ -35,7 +35,7 @@ void CMoResource_FindInScope(struct o_10042660_0 *param_1, uintptr_t param_2, ui
                 {
                     goto L_1007246a;
                 }
-                if ((int32_t)((struct o_10072430_v2 *)param_2)->f_20 == param_4)
+                if ((uintptr_t)((struct o_10072430_v2 *)param_2)->f_20 == param_4)
                 {
                     param_1->a_0[0].f_0 = ((struct o_10072430_v2 *)param_2)->f_14;
                     return;
@@ -48,7 +48,7 @@ void CMoResource_FindInScope(struct o_10042660_0 *param_1, uintptr_t param_2, ui
         }
         else
         {
-            param_2 = (uintptr_t)(*((struct o_10072430_v2 *)param_2)->f_8);
+            param_2 = (uintptr_t)((struct o_10072430_v2 *)param_2)->f_8;
         }
     }
     while (param_2 != 0);

@@ -6163,7 +6163,6 @@ parameter,10052900 GeneratorClone_GetPtrB90,param_1,uintptr_t,1,passed on or cop
 parameter,10052910 MoProcessor_PopFreeIndex,param_1,uint32_t,1,used as an address
 parameter,100529a0 ElemGenerate_11YmGeneraterFP6YmElem_get_member_ptr_helper,param_1,uintptr_t,1,passed on or copied as one
 parameter,10052a60 GeneratorClone_AllocWithFallback,in_esi,uintptr_t,1,passed on or copied as one
-parameter,10052b50 GeneratorClone_Set4,param_2,uint32_t,1,passed on or copied as one
 parameter,10052c00 CMoVuLineProgElem_ScalarDeletingDtor,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,10052c00 CMoVuLineProgElem_ScalarDeletingDtor,in_edi,uintptr_t,1,passed on or copied as one
 parameter,10052c00 CMoVuLineProgElem_ScalarDeletingDtor,in_esi,uintptr_t,1,passed on or copied as one
@@ -7043,7 +7042,6 @@ parameter,100749d0 glow_call_helper_indirect,param_1,uint32_t,1,passed on or cop
 parameter,100749f0 YmTask_fn_100749f0,param_1,uint32_t,1,passed on or copied as one
 parameter,10074a00 YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object,param_1,uint32_t,1,passed on or copied as one
 parameter,10074a20 YmTask_YmTask_call_cmdf_COM_TARGNPC,param_1,uintptr_t,1,passed on or copied as one
-parameter,10074aa0 YmParentTask_set_member_indirect,param_2,uint32_t,1,passed on or copied as one
 parameter,10074ad0 CMoTask_DetachAndRecycle,arg1,uint32_t,1,passed on or copied as one
 parameter,10074ad0 CMoTask_DetachAndRecycle,in_esi,uint32_t,1,passed on or copied as one
 parameter,10074ad0 CMoTask_DetachAndRecycle,pnx_sp0_src,uint32_t,1,used as an address

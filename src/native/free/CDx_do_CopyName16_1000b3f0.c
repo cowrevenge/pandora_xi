@@ -67,20 +67,20 @@ void CDx_do_CopyName16(void *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, 
     uintptr_t eax;
     struct o_1001b230_v8 **ecx;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     struct o_1000b3f0_v9 *t2;
     uintptr_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    uintptr_t t4;
+    uintptr_t t5;
     l_14 = in_esi;
     l_18 = (uintptr_t)arg1;
-    *out_edx = in_edx;
+    *out_edx = (uintptr_t)in_edx;
     (TexBase_CopyName16((uintptr_t)(&l_10), (uintptr_t)arg1, 0u, 0u, out_edx), 0u);
-    t1 = (uint32_t)(*out_edx);
+    t1 = *out_edx;
     l_18 = (uintptr_t)(&l_10);
     *out_edx = t1;
     t2 = ((struct o_1000b3f0_v9 *)CYyTexMng_FindByName(44, g_1047b970, (uintptr_t)(&l_10), 0u, out_edx));
-    t3 = (*out_edx);
+    t3 = *out_edx;
     if (t2 == 0)
     {
         eax = (uintptr_t)t2;
@@ -105,9 +105,9 @@ void CDx_do_CopyName16(void *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, 
         l_28 = arg3;
         l_2c = arg2;
         l_30 = (uintptr_t)((struct o_1001b230_v8 **)eax);
-        *out_edx = arg3;
-        t4 = (CDx_do_CopyName16_step_GetRenderTargetTop(-52, 0x0u, (uintptr_t)self, (uintptr_t)((struct o_1001b230_v8 **)eax), arg2, arg3, arg4, arg5, arg6, arg7, in_fswx, in_esi, arg3, arg4, arg5, arg6, arg7, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
-        t5 = (uint32_t)(*out_edx);
+        *out_edx = (uintptr_t)arg3;
+        t4 = (CDx_do_CopyName16_step_GetRenderTargetTop(-52, 0x0u, (uintptr_t)self, (uintptr_t)((struct o_1001b230_v8 **)eax), arg2, arg3, arg4, arg5, arg6, arg7, in_fswx, in_esi, arg3, arg4, arg5, arg6, arg7, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        t5 = *out_edx;
         eax = t4;
         edx = t5;
     }

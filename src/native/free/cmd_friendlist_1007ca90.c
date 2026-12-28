@@ -22,9 +22,9 @@ void cmd_friendlist(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintpt
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_ecx = g_10663684;
-    if ((g_10663684 != 0) && (((int32_t)((struct o_1007ca90_v0 *)g_10663684)->a_0[2].f_0) == 0))
+    if ((g_10663684 != 0) && (((uintptr_t)((struct o_1007ca90_v0 *)g_10663684)->a_0[2].f_0) == 0))
     {
-        (YkWndFriendMain_OpenFriend(-8, 0x0u, 0u, (*out_ecx), 0u, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+        (YkWndFriendMain_OpenFriend(-8, 0x0u, 0u, (*out_ecx), 0u, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uintptr_t)(*out_eax));
     }
     *out_eax = param_3;
     return;

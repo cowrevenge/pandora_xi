@@ -7,9 +7,9 @@
 #ifdef XI_JUDGE32
 #include "KzObject_fn_1002a780_1002a780.h"
 #ifdef XI_STACK
-#define KzObject_fn_1002a780(sp, a0, a1, a2, a3, a4, a5, a7, a8) (KzObject_fn_1002a780)((struct KzObject *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define KzObject_fn_1002a780(sp, a0, a1, a2, a3, a4, a5, a7, a8) (KzObject_fn_1002a780)((struct KzObject *)(uintptr_t)(a0), (uintptr_t)(a1), (uintptr_t)(a2), (uintptr_t)(a3), (uintptr_t)(a4), (uintptr_t)(a5), (uintptr_t)(xi_my + (sp)), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
 #else
-#define KzObject_fn_1002a780(sp, a0, a1, a2, a3, a4, a5, a7, a8) (KzObject_fn_1002a780)((struct KzObject *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define KzObject_fn_1002a780(sp, a0, a1, a2, a3, a4, a5, a7, a8) (KzObject_fn_1002a780)((struct KzObject *)(uintptr_t)(a0), (uintptr_t)(a1), (uintptr_t)(a2), (uintptr_t)(a3), (uintptr_t)(a4), (uintptr_t)(a5), (uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
 #endif
 #else
 extern void KzObject_fn_1002a780(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);

@@ -29,6 +29,7 @@ void CMoVuDist_ScalarDeletingDtor(uint32_t param_1, uint32_t param_2, uintptr_t 
     uintptr_t pnx_callee_pf = 0u;
     uintptr_t pnx_callee_sf = 0u;
     uintptr_t pnx_callee_zf = 0u;
+    uintptr_t pnx_param_1 = (uintptr_t)param_1;
     *out_esi = (uintptr_t)((struct o_10052c00_10 *)(*out_ecx));
     *out_eax = (CMoDisintegrateProgElem_ScalarDeletingDtor_shared_step((struct o_10063c60_0 *)((struct o_10052c00_10 *)(*out_ecx)), (*out_eax), out_edx), 0u);
     *out_eax = (YmElem_dtor(-4, 0x0u, 0u, in_esi, in_ebx, in_edi, in_esi, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
@@ -36,7 +37,7 @@ void CMoVuDist_ScalarDeletingDtor(uint32_t param_1, uint32_t param_2, uintptr_t 
     {
         *out_eax = XI_CALL_AT(0, (uintptr_t)c_10028710, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((struct o_10052c00_10 *)(*out_ecx)), (uintptr_t)(*out_edx), 1u, (uintptr_t)in_esi);
     }
-    *out_eax = param_1;
+    *out_eax = pnx_param_1;
     return;
 }
 

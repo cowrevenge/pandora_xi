@@ -19,6 +19,7 @@ Usage (windowless):
 Ledger: build/mine64/ledger.json   log: build/mine64/run.log   backups: build/mine64/backup/
 """
 import argparse
+import itertools
 import json
 import os
 import re
@@ -34,8 +35,11 @@ LOG = os.path.join(OUT, 'run.log')
 LEDGER = os.path.join(OUT, 'ledger.json')
 BACKUP = os.path.join(OUT, 'backup')
 NOWIN = 0x08000000 if os.name == 'nt' else 0
-SERVER = os.environ.get('MINE64_SERVER', 'http://127.0.0.1:8092')
-MODEL = os.environ.get('MINE64_MODEL', 'flash')
+# both local model servers: the 6000's flash AND the 5090's qwen4, round-robin per unit -
+# whichever writes better C is settled by the compile gate + the judge, not by taste.
+SERVERS = [('http://127.0.0.1:8092', 'flash'), ('http://127.0.0.1:8091', 'qwen4')]
+_RR = itertools.cycle(SERVERS)
+LAST_SERVER = ''
 
 CLASSES = ('pointer_in_u32', 'image_address', 'raw_offset', 'address_as_number',
            'number_as_address', 'guest_stack', 'fixed_global')
@@ -115,8 +119,11 @@ def pointer_evidence(entry, src):
     return rows
 
 
-def ask_flash(entry, reason, src, hdr, ev, timeout=420, max_tokens=16000):
-    body = {'model': MODEL, 'temperature': 0.2, 'max_tokens': max_tokens,
+def ask_flash(entry, reason, src, hdr, ev, timeout=420, max_tokens=16000, srv=None):
+    global LAST_SERVER
+    url, model = srv or next(_RR)
+    LAST_SERVER = model
+    body = {'model': model, 'temperature': 0.2, 'max_tokens': max_tokens,
             'messages': [{'role': 'system', 'content': RULES},
                          {'role': 'user', 'content':
                              'entry=%s this unit is still boxed ONLY because: %s\n\n'
@@ -124,7 +131,7 @@ def ask_flash(entry, reason, src, hdr, ev, timeout=420, max_tokens=16000):
                              'header:\n%s\n\ncurrent .c:\n%s\n\n'
                              'Return the complete true-64 .c only.'
                              % (entry, reason, '\n'.join(ev) or '(none)', hdr, src)}]}
-    req = urllib.request.Request(SERVER + '/v1/chat/completions',
+    req = urllib.request.Request(url + '/v1/chat/completions',
                                  data=json.dumps(body).encode('utf-8'),
                                  headers={'Content-Type': 'application/json',
                                           'Authorization': '***' + api_key()})
@@ -141,6 +148,7 @@ def junk(out):
     '...' on #define lines is legitimate project style and does NOT count."""
     body = re.sub(r'^\s*#define.*$', '', out, flags=re.M)
     return (not out or len(out) < 40 or '...' in body or '\u2026' in body
+            or body.count('{') != body.count('}')
             or re.search(r'\b(TODO|omitted|rest of|unchanged|similar|elide)', body, re.I))
 
 
@@ -177,10 +185,14 @@ def one(entry, u, dry):
     hdr = open(hdr_path, encoding='utf-8', errors='replace').read() if os.path.isfile(hdr_path) else ''
     reason = u['needs'][0]
     try:
-        out = ask_flash(entry, reason, src, hdr, pointer_evidence(entry, src))
+        out, fr = ask_flash(entry, reason, src, hdr, pointer_evidence(entry, src))
     except Exception as exc:                         # noqa: BLE001
         say('%s: ask failed %r' % (entry, exc))
         return 'askfail'
+    if fr == 'length':
+        save_reject(entry, out)
+        say('%s: answer hit the token limit (truncated at %d chars) - kept in rejects/' % (entry, len(out)))
+        return 'trunc'
     if len(out) < 0.4 * len(src) or junk(out) or 'int main' in out:
         say('%s: answer is junk (%d chars - ellipsis/placeholder/short) - kept in rejects/' % (entry, len(out)))
         save_reject(entry, out)
@@ -209,7 +221,7 @@ def run(reason, limit, dry, retry=False):
     units = load_units()
     cand = [(e, u) for e, u in sorted(units.items())
             if u['state'] != 'true64' and u['needs'] == [reason]]
-    keep = ('installed',) if retry else ('installed', 'noc', 'babadvice')
+    keep = ('installed',) if retry else ('installed', 'noc', 'babadvice', 'trunc', 'askfail')
     done = {r['entry'] for r in ledger() if r['status'] in keep}
     cand = [(e, u) for e, u in cand if e not in done]
     say('run reason=%s queue=%d limit=%d dry=%s retry=%s' % (reason, len(cand), limit, dry, retry))
@@ -217,7 +229,8 @@ def run(reason, limit, dry, retry=False):
         st = one(e, u, dry)
         if not dry:
             rows = ledger()
-            rows.append({'entry': e, 'reason': reason, 'status': st, 'at': time.strftime('%Y-%m-%dT%H:%M:%S')})
+            rows.append({'entry': e, 'reason': reason, 'status': st, 'server': LAST_SERVER,
+                         'at': time.strftime('%Y-%m-%dT%H:%M:%S')})
             save_ledger(rows)
         time.sleep(1.0)
 
@@ -239,7 +252,15 @@ def main():
     elif a.cmd == 'status':
         import collections
         rows = ledger()
+        by = collections.Counter((r.get('server', '?'), r['status']) for r in rows)
         print('ledger rows=%d %s' % (len(rows), dict(collections.Counter(r['status'] for r in rows))))
+        per = {}
+        for (srv, st), n in by.items():
+            d = per.setdefault(srv, collections.Counter())
+            d[st] += n
+        for srv, d in sorted(per.items()):
+            tot, ok = sum(d.values()), d.get('installed', 0)
+            print('  %-8s installed %d of %d (%.0f%%) %s' % (srv, ok, tot, 100.0 * ok / max(tot, 1), dict(d)))
     else:
         run(a.reason, a.limit, a.dry, a.retry)
 

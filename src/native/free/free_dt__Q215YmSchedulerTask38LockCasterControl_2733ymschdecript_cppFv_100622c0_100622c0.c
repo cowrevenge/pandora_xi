@@ -21,11 +21,11 @@ void free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_1006
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 ((uintptr_t)(*(uint32_t *)(uintptr_t)(xi_my + (-8))))
+#define l_4 ((uintptr_t)(*(uint32_t *)(uintptr_t)(xi_my + (-4))))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    uintptr_t l_8;
+    uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -100,7 +100,7 @@ E_100622c0:;
 E_100622ff:;
     *out_eax = eax;
     *out_edx = edx;
-    t11 = (uint32_t)((uint32_t)((XI_AT(-12) YmResource_dtor((struct o_1003b5c0_0 *)(&self->f_34), edx, out_edx)), 0u));
+    t11 = (uintptr_t)((uintptr_t)((XI_AT(-12) YmResource_dtor((struct o_1003b5c0_0 *)(&self->f_34), edx, out_edx)), 0u));
     t12 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

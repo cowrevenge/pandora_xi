@@ -4,14 +4,20 @@
 
 void YmResourceFile_FindResourceUnder(uintptr_t param_1, struct o_10042660_0 *param_2, uint32_t param_3, uintptr_t param_4, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    struct o_100724c0_0 *node;
+    struct o_100724c0_v4 *ent;
+    int32_t iVar1;
+    uint32_t uVar2;
+
     *out_edx = param_4;
     *out_eax = (uintptr_t)param_2;
-    uint32_t iVar1;
-    uint32_t uVar2;
-    iVar1 = ((((struct o_100724c0_0 *)param_1)->f_24 & 0x7f) != 1) - 1;
+
+    node = (struct o_100724c0_0 *)param_1;
+    iVar1 = ((node->f_24 & 0x7f) != 1) - 1;
     do
     {
-        uVar2 = ((struct o_100724c0_v4 *)param_1)->f_24 & 0x7f;
+        ent = (struct o_100724c0_v4 *)node;
+        uVar2 = (uint32_t)(ent->f_24 & 0x7f);
         if (uVar2 == 1)
         {
             iVar1 = iVar1 + 1;
@@ -22,10 +28,10 @@ void YmResourceFile_FindResourceUnder(uintptr_t param_1, struct o_10042660_0 *pa
         }
         if (param_3 == 0)
         {
-            if ((int32_t)((struct o_100724c0_v4 *)param_1)->f_20 == param_4)
+            if ((int32_t)ent->f_20 == (int32_t)param_4)
             {
             L_100724f6:;
-                param_2->a_0[0].f_0 = ((struct o_100724c0_v4 *)param_1)->f_14;
+                param_2->a_0[0].f_0 = ent->f_14;
                 return;
             }
         }
@@ -37,21 +43,22 @@ void YmResourceFile_FindResourceUnder(uintptr_t param_1, struct o_10042660_0 *pa
                 {
                     goto L_100724f6;
                 }
-                if ((int32_t)((struct o_100724c0_v4 *)param_1)->f_20 == param_4)
+                if ((int32_t)ent->f_20 == (int32_t)param_4)
                 {
-                    param_2->a_0[0].f_0 = ((struct o_100724c0_v4 *)param_1)->f_14;
+                    param_2->a_0[0].f_0 = ent->f_14;
                     return;
                 }
             }
         }
-        if (((struct o_100724c0_v4 *)param_1)->f_8 == 0)
+        if (ent->f_8 == 0)
         {
-            param_1 = 0;
+            node = (struct o_100724c0_0 *)0;
         }
         else
         {
-            param_1 = (uintptr_t)(*((struct o_100724c0_v4 *)param_1)->f_8);
+            node = (struct o_100724c0_0 *)(uintptr_t)*(struct o_100724c0_v4 *const *)ent->f_8;
         }
+        param_1 = (uintptr_t)node;
     }
     while (param_1 != 0);
     param_2->a_0[0].f_0 = 0;

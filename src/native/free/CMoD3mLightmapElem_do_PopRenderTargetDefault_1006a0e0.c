@@ -22,6 +22,7 @@ uintptr_t CMoD3mLightmapElem_do_PopRenderTargetDefault(struct o_1006a0e0_0 *self
     struct o_10025f70_v204 *t11;
     uintptr_t t12;
     uintptr_t t13;
+    uintptr_t t14;
     struct o_10025f70_v204 *t2;
     uintptr_t t3;
     struct o_10025f70_v204 **t4;
@@ -49,7 +50,8 @@ uintptr_t CMoD3mLightmapElem_do_PopRenderTargetDefault(struct o_1006a0e0_0 *self
     XI_CALL_AT(0, (uintptr_t)t11->f_f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t9, (uintptr_t)t10, (uintptr_t)3u, (uintptr_t)0u);
     t12 = (*out_edx);
     *out_eax = arg2;
-    t13 = (KO_MapLocation_fn_1000a290(-12, arg1, arg2, self->f_dc8, out_eax, out_ecx, out_edx), (*out_eax));
+    t14 = (uintptr_t)self->f_dc8;
+    t13 = (KO_MapLocation_fn_1000a290(-12, arg1, arg2, t14, out_eax, out_ecx, out_edx), (*out_eax));
     return t13;
     return 0u;
 }

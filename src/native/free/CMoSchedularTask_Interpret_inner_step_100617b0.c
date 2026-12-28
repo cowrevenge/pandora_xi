@@ -32,20 +32,20 @@ uintptr_t CMoSchedularTask_Interpret_inner_step(uint32_t pnx_entry, struct o_100
 #ifdef XI_STACK
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
-    uint32_t eax = (uint32_t)(*out_eax);
+    uintptr_t eax = (*out_eax);
     uintptr_t edx;
     uintptr_t t1;
     struct o_100617b0_v37 *t10;
     uintptr_t t11;
     uintptr_t t12;
     struct o_102684d0_v17 **t13;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t2;
+    uintptr_t t3;
     struct o_100617b0_v28 **t4;
-    uint32_t t5;
+    uintptr_t t5;
     struct o_100617b0_v28 *t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -53,14 +53,14 @@ uintptr_t CMoSchedularTask_Interpret_inner_step(uint32_t pnx_entry, struct o_100
     switch (pnx_entry)
     {
         case 1:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
             goto E_100617e8;
         case 2:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
@@ -78,7 +78,7 @@ E_100617b0:;
     *out_eax = arg3;
     *out_edx = t1;
     t2 = (forward_to_YmAttachments_GetCaster_stub(-8, eax, &pnx_callee_ecx, out_edx), 0u);
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     if (t2 != 0u)
     {
         eax = t2;

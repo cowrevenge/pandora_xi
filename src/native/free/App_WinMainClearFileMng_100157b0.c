@@ -25,7 +25,7 @@ void App_WinMainClearFileMng(uint32_t param_1, uint32_t param_2, uintptr_t param
     *out_eax = param_3;
     *out_ecx = param_2;
     g_10662dcc = 0;
-    ((uint32_t)fn_100157e0(-12, 0x0u, 0u, (uint32_t)(*out_ecx), (*out_eax), in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    ((uintptr_t)fn_100157e0(-12, 0x0u, 0u, (uintptr_t)(*out_ecx), (*out_eax), in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
 }
 

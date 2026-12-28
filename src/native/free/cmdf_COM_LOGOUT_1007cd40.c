@@ -23,7 +23,7 @@ void cmdf_COM_LOGOUT(uint32_t param_1, uint32_t param_2, uintptr_t param_3, uint
     *out_eax = param_3;
     *out_ecx = param_2;
     *out_edx = param_1;
-    *out_eax = ((uint32_t)send_0x0E7_reqlogout(-20, 0x0u, (*out_edx), (*out_ecx), param_3, in_edi, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = ((uintptr_t)send_0x0E7_reqlogout(-20, 0x0u, (*out_edx), (*out_ecx), param_3, in_edi, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
 }
 

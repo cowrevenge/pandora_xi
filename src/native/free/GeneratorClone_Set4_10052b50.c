@@ -4,7 +4,8 @@
 
 void GeneratorClone_Set4(struct o_1000be50_v51 *param_1, uint32_t param_2)
 {
-    param_1->f_4 = param_2;
+    uintptr_t p = (uintptr_t)param_2;
+    param_1->f_4 = (__typeof__(param_1->f_4))p;
     return;
 }
 
