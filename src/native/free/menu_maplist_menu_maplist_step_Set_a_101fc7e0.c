@@ -165,7 +165,7 @@ E_101fc831:
                 t9 = xi_ld32(self + (84));
                 t10 = xi_ld32(self + (96));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x130u);
-                t11 = (menu_maplist_menu_maplist_step_Set_shared_step(edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0x20u), 0u);
+                t11 = menu_maplist_menu_maplist_step_Set_shared_step(edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0x20u);
                 t12 = (*out_edx);
                 xi_st32(pnx_sp0 + (-260), (uint32_t)(t11));
                 xi_st32(pnx_sp0 + (-272), (uint32_t)(0u));
@@ -255,7 +255,7 @@ E_101fc8e4:
                 *out_ebx = ebx;
                 *out_edx = t23;
                 pnx_esp = pnx_sp0_src - 0x12cu;
-                t24 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), edi, 0u, edx, (pnx_esp - 0x14u), edi, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t24 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), edi, 0u, edx, (pnx_esp - 0x14u), edi, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t25 = (*out_edx);
                 xi_st32(pnx_sp0 + (-312), (uint32_t)(t24));
                 xi_st32(pnx_sp0 + (-316), (uint32_t)(0x21u));

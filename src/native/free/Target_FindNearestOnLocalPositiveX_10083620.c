@@ -132,7 +132,7 @@ E_10083635:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x5cu;
-    t3 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
@@ -195,7 +195,7 @@ E_10083688:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x5cu;
-    t20 = (Mat4_InvertOrthonormal(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), in_ebp, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t20 = (Mat4_InvertOrthonormal(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), in_ebp, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     eax = t20;
@@ -322,7 +322,7 @@ E_10083717:
 E_10083723:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x60u;
-        t41 = (XiActor_GetNext(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t41 = (XiActor_GetNext(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t42 = (*out_ecx);
         t43 = (*out_edx);
         eax = t41;

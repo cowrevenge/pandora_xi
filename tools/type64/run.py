@@ -29,7 +29,8 @@ for e in es:                                                     # a method's ob
         for pn,ty in UN[e].params:
             m=re.match(r'^struct (\w+) ?\*$',ty)
             if m and not pn.startswith(('pnx_','out_')): C.CLSP.append((m.group(1),e,pn))
-BAN={}; WHY={}                                           # WHY: the reasons of every round, a later round only sees what is left
+BAN={}
+WHY={}                                                       # the reasons of every round: a later round only sees what is left
 def write_all():
     global live,no,out,why,GE
     Gn.HINT.clear(); Gn.LAY.clear(); C.EXT.clear(); Gn.SIM.clear(); Gn.CYC.clear(); Gn.ALI.clear(); Gn.MARK.clear(); Gn.SAME.clear(); Gn.PT.clear(); Gn.PTS.clear(); Gn.GRC.clear(); Gn.INNER.clear(); Gn.CONF.clear(); Gn.hints(live); why={}; live=set(live)-set(BAN)

@@ -229,7 +229,7 @@ E_1013a7a8:
     *out_eax = t9;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t10 = (uint32_t)(uintptr_t)((CTkItemCtrl_CTkItemCtrl_Close(0u, (struct CTkItemCtrl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t9, eax, edx, in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t10 = (uint32_t)(uintptr_t)(CTkItemCtrl_CTkItemCtrl_Close(0u, (struct CTkItemCtrl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t9, eax, edx, in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t11 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t11;
@@ -275,7 +275,7 @@ E_1013a80e:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t2 = (uint32_t)(uintptr_t)((CTkItemCtrl_CTkItemCtrl_Close(0u, (struct CTkItemCtrl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xffffffffu, eax, edx, in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t2 = (uint32_t)(uintptr_t)(CTkItemCtrl_CTkItemCtrl_Close(0u, (struct CTkItemCtrl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xffffffffu, eax, edx, in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;

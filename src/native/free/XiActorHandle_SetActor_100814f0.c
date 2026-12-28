@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiActorHandle_SetActor_100814f0.h"
 
-void XiActorHandle_SetActor(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+uint32_t XiActorHandle_SetActor(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -31,11 +31,11 @@ uint32_t eax;
     t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (120));
     xi_st32(self + (8), (uint32_t)(t2));
     *out_edx = t1;
-    return;
+    return (uint32_t)(eax);
 L_1008151c: ;
     xi_st8(self + (11), (uint8_t)(4u));
     t3 = xi_ld32(self + (8)) & 0xff000000u;
     xi_st32(self + (8), (uint32_t)(t3));
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

@@ -95,11 +95,11 @@ uintptr_t CRendererInputPin_EndOfStream(void *self, uint32_t in_ebp, uint32_t in
     *out_edx = t7;
     XI_CALL_AT(40, (uintptr_t)t4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t6, (uintptr_t)t8);
     t9 = (uint32_t)(*out_edx);
-    t10 = ((struct o_n9049 *)((unsigned char *)t3 - XI_BY(12, 16)))->f_0;
+    t10 = ((struct o_n9108 *)((unsigned char *)t3 - XI_BY(12, 16)))->f_0;
     l_4.f_0_1 = (uint8_t)1u;
     *out_eax = (uintptr_t)t10;
     *out_edx = t9;
-    t11 = XI_CALL_AT(40, (uintptr_t)t10->f_38, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_n9049 *)((unsigned char *)t3 - XI_BY(12, 16)))));
+    t11 = XI_CALL_AT(40, (uintptr_t)t10->f_38, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_n9108 *)((unsigned char *)t3 - XI_BY(12, 16)))));
     t12 = (uint32_t)(*out_ecx);
     t13 = (uint32_t)(*out_edx);
     if (t11 != 0)

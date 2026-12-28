@@ -32,9 +32,9 @@ uint32_t Batch_DrawPrimitives(uint32_t pnx_entry, struct o_1006aa30_1 *self, str
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t ebp;
-    uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t ebp = in_ebp;
+    uintptr_t edi = in_edi;
+    uintptr_t edx = in_edx;
     uint32_t loc_4;
     uintptr_t t1;
     uint32_t t10;

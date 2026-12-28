@@ -14,7 +14,7 @@
 extern void game_call_helper_indirect_h_shared_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define game_call_helper_indirect_h_shared_step(sp, ...) (game_call_helper_indirect_h_shared_step)(__VA_ARGS__)
 #endif
-void game_call_helper_indirect_h(uint32_t in_cf, uint32_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t game_call_helper_indirect_h(uint32_t in_cf, uint32_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -23,8 +23,7 @@ void game_call_helper_indirect_h(uint32_t in_cf, uint32_t in_df, uintptr_t in_ea
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    (game_call_helper_indirect_h_shared_step(-12, 0x0u, 0u, (*out_ecx), 1u, 2155905152u, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (*out_ecx), 1u), (uint32_t)pnx_callee_eax);
-    return;
+    return (game_call_helper_indirect_h_shared_step(-12, 0x0u, 0u, (*out_ecx), 1u, 2155905152u, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (*out_ecx), 1u), (uint32_t)pnx_callee_eax);
 }
 
 #undef game_call_helper_indirect_h_shared_step

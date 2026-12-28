@@ -64,7 +64,7 @@ L_10085553:;
     return 0u;
 L_1008555a:;
     *out_edx = edx;
-    return (uintptr_t)(((struct o_n8452 *)((unsigned char *)((struct o_10085510_v2 *)esi) - 48)));
+    return (uintptr_t)(((struct o_n8503 *)((unsigned char *)((struct o_10085510_v2 *)esi) - 48)));
     return eax;
 }
 

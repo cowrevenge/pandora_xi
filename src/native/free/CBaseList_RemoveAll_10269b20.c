@@ -9,7 +9,7 @@ void CBaseList_RemoveAll(struct o_10269b20_0 *param_1, uintptr_t in_eax, uintptr
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     *out_edi = (*out_ecx);
-    struct o_10265e80_v20 *iVar1;
+    struct o_10269b20_v4 *iVar1;
     uintptr_t iVar2;
     iVar2 = (uintptr_t)param_1->f_0;
     while (((struct o_10269b20_v1 *)iVar2) != 0)

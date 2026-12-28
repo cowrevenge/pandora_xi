@@ -13,7 +13,7 @@ double d6;
     uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

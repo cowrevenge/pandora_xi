@@ -14,7 +14,7 @@ uintptr_t gcZoneSendQue_SetIfNotQueued(void *self, uintptr_t arg1, uint32_t arg2
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;

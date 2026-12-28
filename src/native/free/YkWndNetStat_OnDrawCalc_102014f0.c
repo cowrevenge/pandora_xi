@@ -17,13 +17,13 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void YkWndNetStat_OnDrawCalc(struct o_102014f0_0 *self, uintptr_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t YkWndNetStat_OnDrawCalc(struct o_102014f0_0 *self, uintptr_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
     double d4;
-    uint32_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t ecx;
     uint32_t edi;
     uintptr_t edx;
@@ -72,7 +72,7 @@ void YkWndNetStat_OnDrawCalc(struct o_102014f0_0 *self, uintptr_t in_eax, uint32
     eax = t8;
     ecx = t7;
     edx = t6;
-    if (eax != 1u)
+    if (((uint32_t)eax) != 1u)
     {
         goto L_10201566;
     }
@@ -133,7 +133,7 @@ L_10201566:;
     edx = t21;
     self->f_30 = 2u;
     *out_edx = edx;
-    return;
+    return (uint32_t)eax;
 L_10201528:;
     if (self->f_20 == 0u)
     {
@@ -174,11 +174,11 @@ L_102015a8:;
     edx = t23;
     self->f_30 = 1u;
     *out_edx = edx;
-    return;
+    return (uint32_t)eax;
 L_102015be:;
     self->f_30 = 0u;
     *out_edx = edx;
-    return;
+    return (uint32_t)eax;
 }
 
 #undef free_ftol_10311c6c

@@ -96,7 +96,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
             xi_st32(pnx_sp0 + (-4), (uint32_t)(0x30u));
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
             pnx_esp = pnx_sp0_src - 0xcu;
-            t1 = (CTkMenuMng_fn_101602f0(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t1 = CTkMenuMng_fn_101602f0(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             xi_st32(pnx_sp0 + (-16), (uint32_t)(0x30u));
             xi_st32(pnx_sp0 + (-20), (uint32_t)(0x10u));
             *out_edx = 0x10u;

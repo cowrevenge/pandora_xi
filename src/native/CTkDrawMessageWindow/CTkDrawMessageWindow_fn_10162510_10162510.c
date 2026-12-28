@@ -14,7 +14,7 @@
 extern void CTkDrawMessageWindow_LogDraw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define CTkDrawMessageWindow_LogDraw(sp, ...) (CTkDrawMessageWindow_LogDraw)(__VA_ARGS__)
 #endif
-void CTkDrawMessageWindow_fn_10162510(struct o_10162510_0 *self, uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_fswx)
+uint32_t CTkDrawMessageWindow_fn_10162510(struct o_10162510_0 *self, uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_fswx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -24,12 +24,12 @@ void CTkDrawMessageWindow_fn_10162510(struct o_10162510_0 *self, uint32_t in_eax
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    struct o_10162510_v4 *t5;
+    struct o_10162510_v5 *t5;
     if (((int8_t)((uintptr_t)self->f_31)) > 0)
     {
         eax = (in_eax & 0xffffff00u) | self->f_31;
@@ -40,7 +40,7 @@ void CTkDrawMessageWindow_fn_10162510(struct o_10162510_0 *self, uint32_t in_eax
         t5 = self->f_40;
         (CTkDrawMessageWindow_LogDraw(-28, 0x0u, (uintptr_t)self, (uintptr_t)t5, t4, t3, t2, t1, 0u, in_ebx, in_edi, t4, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, t2, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, t4, t3, t2, t2, (uintptr_t)t5, 0u), pnx_callee_eax);
     }
-    return;
+    return eax;
 }
 
 #undef CTkDrawMessageWindow_LogDraw

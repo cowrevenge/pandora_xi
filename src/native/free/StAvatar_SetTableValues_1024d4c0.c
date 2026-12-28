@@ -11,7 +11,7 @@ uint32_t StAvatar_SetTableValues(unsigned char *self, uint32_t arg1, uint32_t ar
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;

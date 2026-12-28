@@ -17,18 +17,18 @@ extern void KO_MapLocation_fn_1000a290(uintptr_t, uintptr_t, uintptr_t, uintptr_
 uintptr_t CMoD3mLightmapElem_do_PopRenderTargetDefault(struct o_1006a0e0_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_10025f70_v203 **t1;
-    struct o_10025f70_v203 **t10;
-    struct o_10025f70_v203 *t11;
+    struct o_10025f70_v204 **t1;
+    struct o_10025f70_v204 **t10;
+    struct o_10025f70_v204 *t11;
     uintptr_t t12;
     uintptr_t t13;
-    struct o_10025f70_v203 *t2;
+    struct o_10025f70_v204 *t2;
     uintptr_t t3;
-    struct o_10025f70_v203 **t4;
-    struct o_10025f70_v203 *t5;
+    struct o_10025f70_v204 **t4;
+    struct o_10025f70_v204 *t5;
     uintptr_t t6;
-    struct o_10025f70_v203 **t7;
-    struct o_10025f70_v203 *t8;
+    struct o_10025f70_v204 **t7;
+    struct o_10025f70_v204 *t8;
     uintptr_t t9;
     t1 = self->f_ebc;
     t2 = *t1;

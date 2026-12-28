@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void NetCellFont_do_md5_init_second_copy_wrapper(uint32_t arg1, uintptr_t arg2, struct o_10003710_v50 *arg3, uint32_t in_df);
+void NetCellFont_do_md5_init_second_copy_wrapper(uint32_t arg1, uintptr_t arg2, struct o_10003710_v53 *arg3, uint32_t in_df);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define NetCellFont_do_md5_init_second_copy_wrapper(a0, a1, a2, a3, a4) (XI_SP(a4) NetCellFont_do_md5_init_second_copy_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (struct o_10003710_v50 *)(uintptr_t)(a2), (a3)))
+#define NetCellFont_do_md5_init_second_copy_wrapper(a0, a1, a2, a3, a4) (XI_SP(a4) NetCellFont_do_md5_init_second_copy_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (struct o_10003710_v53 *)(uintptr_t)(a2), (a3)))
 #endif

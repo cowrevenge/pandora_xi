@@ -129,7 +129,7 @@ E_10083b40:
     xi_st32(pnx_sp0 + (-120), (uint32_t)(in_edi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x78u);
-    t1 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -139,7 +139,7 @@ E_10083b4f:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x78u);
-    t4 = (app_get_view_matrix((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (app_get_view_matrix((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -395,7 +395,7 @@ L_10083cd6: ;
 E_10083cd6:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x7cu;
-        t48 = (XiActor_GetNext(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t48 = (XiActor_GetNext(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t49 = (*out_ecx);
         t50 = (*out_edx);
         eax = t48;

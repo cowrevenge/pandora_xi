@@ -57,7 +57,7 @@ void YkWndParty_Search(uint32_t pnx_entry, uintptr_t in_df, uintptr_t in_ebp, ui
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
@@ -107,11 +107,11 @@ E_10204c60:;
                 *out_eax = g_10664494;
                 *out_edx = t2;
                 t4 = g_10664494;
-                t5 = (FFWCaSetQueryStatus((struct o_10107e70_0 *)t3, 0x8020u, out_eax), 0u);
+                t5 = (FFWCaSetQueryStatus((struct o_10107e70_0 *)t3, 0x8020u, out_eax), (*out_eax));
                 t6 = (*out_edx);
                 *out_edx = t6;
                 t7 = g_10664494;
-                t8 = (YkWndSearchList_OpenSearch(-32, 0x0u, t7, 1u, t3, 1u, 0u, 0u, 0u, in_df, t5, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+                t8 = (YkWndSearchList_OpenSearch(-32, 0x0u, t7, 1u, t3, 1u, 0u, 0u, 0u, in_df, t5, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
                 t9 = (*out_ecx);
                 t10 = (*out_edx);
                 *out_edx = t10;

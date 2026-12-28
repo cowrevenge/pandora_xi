@@ -23,8 +23,8 @@ void YkWndCombine_IsSelected(void *self, uint32_t arg1, uint32_t arg2, uintptr_t
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t eax = in_eax;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
@@ -39,7 +39,7 @@ void YkWndCombine_IsSelected(void *self, uint32_t arg1, uint32_t arg2, uintptr_t
     }
     *out_eax = (in_eax & 0xffffff00u) | ((uint8_t)arg1);
     *out_edx = in_edx;
-    t1 = ((XI_AT(-4) YkWindows_LoadDatListSync((struct o_101e1b10_v1 **)g_106634b8, (uint32_t)eax, (uint32_t)edx, out_eax, out_edx)), (*out_eax));
+    t1 = ((XI_AT(-4) YkWindows_LoadDatListSync((struct o_101e1b10_v1 **)g_106634b8, (uint32_t)eax, edx, out_eax, out_edx)), (*out_eax));
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = (uint32_t)((uint32_t)(menu_tskill2_fn_101e15f0((struct o_1005e4e0_0 *)self), 0u));
@@ -56,7 +56,7 @@ L_101e11e1:;
     {
         *out_eax = (in_eax & 0xffffff00u) | ((uint8_t)arg2);
         *out_edx = in_edx;
-        t5 = (YkWndCombine_IsSelected_shared_step(-8, 0x0u, (uintptr_t)g_106634b8, in_df, in_ebx, in_edi, (uint32_t)edx, in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+        t5 = (YkWndCombine_IsSelected_shared_step(-8, 0x0u, (uintptr_t)g_106634b8, in_df, in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;

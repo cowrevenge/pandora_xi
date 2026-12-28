@@ -65,7 +65,7 @@ E_101dc700:
     xi_st8(XI_PTR(unsigned char *, t1) + (145), (uint8_t)(1u));
     *out_eax = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t2 = (YkWndItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), (XI_GLOBAL(uint32_t, 0x1066346cu)), in_df, in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t2 = (YkWndItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), (XI_GLOBAL(uint32_t, 0x1066346cu)), in_df, in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     *out_edx = xi_ld32(XI_PTR(unsigned char *, self->field_0x58));
     t3 = (self->field_0x58);
     t4 = xi_ld32(XI_PTR(unsigned char *, self->field_0x58));

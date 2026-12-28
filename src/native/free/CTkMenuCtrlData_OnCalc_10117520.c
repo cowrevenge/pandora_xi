@@ -156,7 +156,7 @@ E_10117520:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t1 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t1 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t1));
@@ -400,7 +400,7 @@ E_10117591:
                     xi_st32(pnx_sp0 + (-36), (uint32_t)(t13));
                     *out_eax = t13;
                     pnx_esp = pnx_sp0_src - 0x18u;
-                    t14 = (CTkDrawCtrlButton_LocateCalc(XI_CAST(unsigned char *, edi), t13, t12, 0u, (pnx_esp - 0x10u), t13, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t14 = (CTkDrawCtrlButton_LocateCalc(XI_CAST(unsigned char *, edi), t13, t12, 0u, (pnx_esp - 0x10u), t13, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                     t15 = (*out_ecx);
                     t16 = (*out_edx);
                     eax = t14;

@@ -5,13 +5,13 @@
 /* not converted yet: KO_MapLocation_fn_1000bdb0 */
 #ifdef XI_JUDGE32
 #include "KO_MapLocation_fn_1000bdb0_1000bdb0.h"
-#define KO_MapLocation_fn_1000bdb0(a0, a1, a2, a3) (KO_MapLocation_fn_1000bdb0)((struct KO_MapLocation *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3))
+#define KO_MapLocation_fn_1000bdb0(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(KO_MapLocation_fn_1000bdb0)((struct KO_MapLocation *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3)))
 #else
-extern void KO_MapLocation_fn_1000bdb0(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+extern uintptr_t KO_MapLocation_fn_1000bdb0(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #endif
 void Dx_GetCachedTransform2(uintptr_t param_1, uintptr_t param_2, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (KO_MapLocation_fn_1000bdb0((*out_ecx), 2u, in_eax, 0u), 0u);
+    (((uint32_t)KO_MapLocation_fn_1000bdb0((*out_ecx), 2u, in_eax, 0u)), 0u);
     return;
 }
 

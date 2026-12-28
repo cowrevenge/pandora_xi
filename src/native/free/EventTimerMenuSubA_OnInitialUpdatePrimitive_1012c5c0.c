@@ -10,14 +10,14 @@
 #else
 extern void get_font_by_index(uintptr_t, uintptr_t *);
 #endif
-void EventTimerMenuSubA_OnInitialUpdatePrimitive(struct o_1012c5c0_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t EventTimerMenuSubA_OnInitialUpdatePrimitive(struct o_1012c5c0_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     void *t1;
     uint32_t t2;
@@ -75,10 +75,10 @@ void EventTimerMenuSubA_OnInitialUpdatePrimitive(struct o_1012c5c0_0 *self, uint
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef get_font_by_index
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define EventTimerMenuSubA_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) (XI_SP(a2) EventTimerMenuSubA_OnInitialUpdatePrimitive((struct o_1012c5c0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define EventTimerMenuSubA_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) EventTimerMenuSubA_OnInitialUpdatePrimitive((struct o_1012c5c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

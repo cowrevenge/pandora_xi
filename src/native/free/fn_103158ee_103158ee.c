@@ -14,7 +14,7 @@
 extern void doexit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define doexit(sp, ...) (doexit)(__VA_ARGS__)
 #endif
-void fn_103158ee(uintptr_t param_1, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t fn_103158ee(uintptr_t param_1, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -22,8 +22,7 @@ void fn_103158ee(uintptr_t param_1, uintptr_t in_eax, uintptr_t in_ebx, uintptr_
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    (doexit(-16, 0x0u, 0u, (*out_ecx), param_1, 0, 0, in_edi, (*out_edx), in_esi, in_ebx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
-    return;
+    return (doexit(-16, 0x0u, 0u, (*out_ecx), param_1, 0, 0, in_edi, (*out_edx), in_esi, in_ebx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
 }
 
 #undef doexit

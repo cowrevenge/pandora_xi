@@ -21,23 +21,23 @@ uint32_t YkCommon_BeginCapture(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg2
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t eax;
-    uint32_t t1;
+    uintptr_t eax;
+    uintptr_t t1;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             goto E_101cb78c;
         default:
             break;
     }
 E_101cb770:;
     *out_eax = (uint32_t)((int16_t)arg3);
-    t1 = (ErrorReport_Begin(-16, 0x0u, (uintptr_t)g_10456c0c, arg1, (uint32_t)((int16_t)arg2), (uint32_t)((int16_t)arg3), in_edi, in_esi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t1 = (ErrorReport_Begin(-16, 0x0u, (uintptr_t)g_10456c0c, arg1, (uint32_t)((int16_t)arg2), (uint32_t)((int16_t)arg3), in_edi, in_esi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), (*out_eax));
     eax = t1;
 E_101cb78c:;
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
 
 #undef ErrorReport_Begin

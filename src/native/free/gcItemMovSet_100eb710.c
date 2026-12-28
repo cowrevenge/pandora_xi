@@ -14,7 +14,7 @@ uint32_t gcItemMovSet(void *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, u
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -40,11 +40,11 @@ uint32_t gcItemMovSet(void *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, u
 L_100eb72b:;
     return (uint32_t)eax & 0xffffff00u;
 L_100eb72e:;
-    ((struct o_100eb710_v10 *)eax)->f_8 = (uint8_t)((uint8_t)arg1);
-    ((struct o_100eb710_v10 *)eax)->f_9 = (uint8_t)((uint8_t)arg3);
-    ((struct o_100eb710_v10 *)eax)->f_a = (uint8_t)((uint8_t)arg2);
-    ((struct o_100eb710_v10 *)eax)->f_b = (uint8_t)((uint8_t)arg4);
-    ((struct o_100eb710_v10 *)eax)->f_4 = arg5;
+    ((struct o_100eb710_v11 *)eax)->f_8 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100eb710_v11 *)eax)->f_9 = (uint8_t)((uint8_t)arg3);
+    ((struct o_100eb710_v11 *)eax)->f_a = (uint8_t)((uint8_t)arg2);
+    ((struct o_100eb710_v11 *)eax)->f_b = (uint8_t)((uint8_t)arg4);
+    ((struct o_100eb710_v11 *)eax)->f_4 = arg5;
     *out_eax = eax;
     t4 = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0xcu, (uintptr_t)0u);
     return ((uint32_t)t4 & 0xffffff00u) | 1u;

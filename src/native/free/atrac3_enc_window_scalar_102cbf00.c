@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "atrac3_enc_window_scalar_102cbf00.h"
 
-void atrac3_enc_window_scalar(uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_edx)
+uintptr_t atrac3_enc_window_scalar(uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -79,8 +79,8 @@ L_102cbf41:;
     }
     edx = loc_c >> 1u;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define atrac3_enc_window_scalar(a0, a1, a2, a3) atrac3_enc_window_scalar((uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define atrac3_enc_window_scalar(a0, a1, a2, a3) ((uint32_t)(uintptr_t)atrac3_enc_window_scalar((uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

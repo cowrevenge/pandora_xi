@@ -16,10 +16,10 @@ uint32_t NetCellFont_CursorUpdateEdgeAxes_wrapper(uint32_t in_df, uint32_t in_eb
 const uint32_t self = (XI_GLOBAL(uint32_t, 0x104E1D4Cu));
 
     *out_ecx = self;
-    *out_eax = (CTkMouse_fn_10124bc0(0u, XI_CAST(struct CTkMouse *, self), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (CTkMouse_fn_10124bc0(0u, XI_CAST(struct CTkMouse *, self), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
 
     *out_ecx = (XI_GLOBAL(uint32_t, 0x104E1D4Cu));
-    *out_eax = (CTkMouse_CTkMouse_do_SetCursorShape(0u, XI_CAST(struct CTkMouse *, (*out_ecx)), in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (CTkMouse_CTkMouse_do_SetCursorShape(0u, XI_CAST(struct CTkMouse *, (*out_ecx)), in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
 
     *out_edx = (*out_edx);
     return (*out_eax);

@@ -15,7 +15,7 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-void SqshTriStrip_in_file_sqshTriStrip_c(void *self, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t SqshTriStrip_in_file_sqshTriStrip_c(void *self, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -36,7 +36,7 @@ void SqshTriStrip_in_file_sqshTriStrip_c(void *self, uintptr_t in_edi, uint32_t 
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t ecx;
     uint32_t edx;
     uintptr_t esi;
@@ -108,7 +108,7 @@ void SqshTriStrip_in_file_sqshTriStrip_c(void *self, uintptr_t in_edi, uint32_t 
         ((uint32_t)sqMemFree(-24, eax, (uintptr_t)(&g_103be980), 0x79u, 0u, &pnx_callee_eax, out_ecx, out_edx));
         ((struct o_102aa3c0_v19 *)esi)->f_58 = 0u;
     }
-    return;
+    return (uint32_t)eax;
 }
 
 #undef sqMemFree

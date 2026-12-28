@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_chswin_OnDrawCalc(unsigned char *self, uint32_t *out_edx);
+uint32_t menu_chswin_OnDrawCalc(unsigned char *self, uint32_t *out_edx);

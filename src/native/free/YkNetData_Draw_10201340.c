@@ -19,10 +19,10 @@ void YkNetData_Draw(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x50u;
 uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_14;
     uint32_t loc_18;
     uint32_t loc_24;
@@ -105,7 +105,7 @@ E_10201356:
         *out_eax = t1;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-        t2 = (YkNetData_YkNetData_compute_for_Draw(XI_CAST(uint32_t *, t1), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t2 = (YkNetData_YkNetData_compute_for_Draw(XI_CAST(uint32_t *, t1), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t3 = (*out_edx);
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t2));
         xi_st32(pnx_sp0 + (-44), (uint32_t)(0x10352ff0u));
@@ -147,7 +147,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
         *out_eax = t14;
         *out_edx = t13;
         pnx_esp = pnx_sp0_src - 0x40u;
-        t15 = (YkNetData_Draw_compute_helper(XI_CAST(uint32_t *, t14), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t15 = (YkNetData_Draw_compute_helper(XI_CAST(uint32_t *, t14), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t16 = (*out_edx);
         xi_st32(pnx_sp0 + (-72), (uint32_t)(t15));
         xi_st32(pnx_sp0 + (-76), (uint32_t)(0x10352ff0u));
@@ -190,7 +190,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
         *out_eax = t27;
         *out_edx = t26;
         pnx_esp = pnx_sp0_src - 0x40u;
-        t28 = (YkNetData_Draw_compute_helper_a(XI_CAST(uint32_t *, t27), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t28 = (YkNetData_Draw_compute_helper_a(XI_CAST(uint32_t *, t27), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t29 = (*out_edx);
         if (t28 != 0u)
         {
@@ -265,12 +265,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
         xi_st32(pnx_sp0 + (-60), (uint32_t)(arg1 + 0x14u));
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
         *out_edx = t36;
-        t37 = (draw_string(arg1 + 0x14u, arg2 + 0xau, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0x60808080u, ebp, ebx, 0u, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t37 = (draw_string(arg1 + 0x14u, arg2 + 0xau, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0x60808080u, ebp, ebx, 0u, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t38 = (*out_ecx);
         t39 = (*out_edx);
         xi_st32(pnx_sp0 + (-64), (uint32_t)(0u));
         pnx_esp = pnx_sp0_src - 0x3cu;
-        t40 = (get_font_by_index(0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t40 = (get_font_by_index(0u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         if (t40 == 0u)
         {
             ebx = xi_ld32(pnx_sp0 + (-28));

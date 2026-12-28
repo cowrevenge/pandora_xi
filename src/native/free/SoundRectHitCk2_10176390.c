@@ -26,7 +26,7 @@ uint32_t SoundRectHitCk2(void *self, struct o_10175910_1 *arg1, struct o_1017591
 #define l_48 (*(uint32_t *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(uintptr_t *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_n8331 *)(uintptr_t)(xi_my + (-60)))
+#define l_3c (*(struct o_n8389 *)(uintptr_t)(xi_my + (-60)))
 #define l_30 (*(uint32_t *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
@@ -34,7 +34,7 @@ uint32_t SoundRectHitCk2(void *self, struct o_10175910_1 *arg1, struct o_1017591
 #define l_1c (*(float *)(uintptr_t)(xi_my + (-28)))
 #define l_14 (*(float *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(float *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_101d4080_v21 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_n7655 *)(uintptr_t)(xi_my + (-12)))
 #else
     uintptr_t l_5c;
     uintptr_t l_58;
@@ -44,7 +44,7 @@ uint32_t SoundRectHitCk2(void *self, struct o_10175910_1 *arg1, struct o_1017591
     uint32_t l_48;
     uint32_t l_44;
     uintptr_t l_40;
-    struct o_n8331 l_3c;
+    struct o_n8389 l_3c;
     uint32_t l_30;
     uint32_t l_2c;
     uint32_t l_28;
@@ -52,7 +52,7 @@ uint32_t SoundRectHitCk2(void *self, struct o_10175910_1 *arg1, struct o_1017591
     float l_1c;
     float l_14;
     float l_10;
-    struct o_101d4080_v21 l_c;
+    struct o_n7655 l_c;
 #endif
     double d10;
     double d11;

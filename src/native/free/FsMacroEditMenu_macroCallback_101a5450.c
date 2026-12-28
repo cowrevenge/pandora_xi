@@ -6,12 +6,12 @@
 #ifdef XI_JUDGE32
 #include "SetMusicTrackVolume_B_10037bf0.h"
 #ifdef XI_STACK
-#define SetMusicTrackVolume_B(sp, a0, a1, a2, a4, a5, a6, a7, a8) (SetMusicTrackVolume_B)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define SetMusicTrackVolume_B(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(SetMusicTrackVolume_B)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #else
-#define SetMusicTrackVolume_B(sp, a0, a1, a2, a4, a5, a6, a7, a8) (SetMusicTrackVolume_B)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define SetMusicTrackVolume_B(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(SetMusicTrackVolume_B)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #endif
 #else
-extern void SetMusicTrackVolume_B(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+extern uintptr_t SetMusicTrackVolume_B(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
 #define SetMusicTrackVolume_B(sp, ...) (SetMusicTrackVolume_B)(__VA_ARGS__)
 #endif
 void FsMacroEditMenu_macroCallback(uint32_t arg1, struct o_101a5450_1 *arg3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
@@ -52,7 +52,7 @@ L_101a5466:;
     t6 = (*out_ecx);
     t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
-    SetMusicTrackVolume_B(0, t6, t7, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
+    ((uint32_t)SetMusicTrackVolume_B(0, t6, t7, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx));
     return;
 L_101a5474:;
     if (((int32_t)((uint32_t)edx)) >= 9)

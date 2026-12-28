@@ -76,7 +76,7 @@ E_10228080:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t1 = (config_get_value(0xc3u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (config_get_value(0xc3u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -96,13 +96,13 @@ E_1022809b:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-        t4 = (ntGameTimeGet((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (ntGameTimeGet((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t5 = (*out_edx);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(arg5));
         *out_ebx = arg1;
         *out_eax = t4 * 3u;
         *out_edx = t5;
-        t6 = (buff_window_icon_callback_shared_step(arg1, arg5, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t6 = (buff_window_icon_callback_shared_step(arg1, arg5, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t7 = (*out_edx);
         if (t6 == 0u)
         {
@@ -131,7 +131,7 @@ E_102280d4:
                 *out_eax = eax;
                 *out_edx = edx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-                t8 = (buff_window_icon_callback_read_members_helper_a(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t8 = (buff_window_icon_callback_read_members_helper_a(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 t9 = (*out_edx);
                 if (t8 == 0xffu)
                 {

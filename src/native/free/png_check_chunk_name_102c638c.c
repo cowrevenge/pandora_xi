@@ -3,13 +3,13 @@
 #include "png_check_chunk_name_102c638c.h"
 #include "png_chunk_error_102bca45.h"
 
-void png_check_chunk_name(struct o_10253850_8 *arg1, struct o_1003df90_0 *arg2, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx)
+uint32_t png_check_chunk_name(struct o_10253850_8 *arg1, struct o_1003df90_0 *arg2, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    uint32_t eax;
+    uint32_t eax = (uint32_t)in_eax;
     if (arg2->f_0 < 0x29u)
     {
         eax = ((uint32_t)in_eax & 0xffffff00u) | arg2->f_0;
@@ -86,9 +86,9 @@ L_102c63ca:;
         goto L_102c63ed;
     }
 L_102c63dd:;
-    ((XI_AT(-12) png_chunk_error(0u, ((void *)(*out_ecx)), (uintptr_t)arg1, (uintptr_t)(&g_103c9484), in_ebx, in_edi, in_edx, in_esi, arg1, (uintptr_t)(&g_103c9484), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx)), (uint32_t)pnx_callee_eax);
+    ((XI_AT(-12) png_chunk_error(0u, ((void *)(*out_ecx)), (uintptr_t)arg1, (uintptr_t)(&g_103c9484), in_ebx, in_edi, in_edx, in_esi, arg1, (uintptr_t)(&g_103c9484), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx)), pnx_callee_eax);
 L_102c63ed:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

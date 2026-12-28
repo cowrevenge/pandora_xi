@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void item_parse_augments_inner_step_c_inner_step_a(struct o_10100df0_0 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx);
+uint32_t item_parse_augments_inner_step_c_inner_step_a(struct o_10100df0_0 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
 #define item_parse_augments_inner_step_c_inner_step_a(a0, a1, a2, a3) item_parse_augments_inner_step_c_inner_step_a((struct o_10100df0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
 #endif

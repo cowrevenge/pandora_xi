@@ -15,7 +15,7 @@ void Scheduler_AddTask(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, ui
 uint32_t t1;
     uint32_t t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((YmTask_fn_10074cf0(0u, XI_CAST(struct YmTask *, (XI_GLOBAL(uint32_t, 0x1047d140u))), (uint32_t)(uintptr_t)(self), 0x4d730000u, in_eax, in_ebx, in_edi, in_edx, in_esi, in_eax, in_ebx, (pnx_esp - 0xcu), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t1 = (uint32_t)(uintptr_t)(YmTask_fn_10074cf0(0u, XI_CAST(struct YmTask *, (XI_GLOBAL(uint32_t, 0x1047d140u))), (uint32_t)(uintptr_t)(self), 0x4d730000u, in_eax, in_ebx, in_edi, in_edx, in_esi, in_eax, in_ebx, (pnx_esp - 0xcu), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t2 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = t2;

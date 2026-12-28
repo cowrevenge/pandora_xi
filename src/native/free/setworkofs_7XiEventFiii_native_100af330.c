@@ -55,7 +55,7 @@ E_100af330:
     *out_eax = arg1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (uint32_t)(uintptr_t)((XiEvent_eventgetcode((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t1 = (uint32_t)(uintptr_t)((XiEvent_eventgetcode((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((int8_t)((arg3 + t1) >> 8u) < 0) goto L_100af49c;

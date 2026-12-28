@@ -42,7 +42,7 @@ uint32_t eax;
     }
 E_1031f155:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = (free_get_osfhandle_10320c66(arg1, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (free_get_osfhandle_10320c66(arg1, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_edx);
     if (t1 != 0xffffffffu)
     {
@@ -55,7 +55,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
 E_1031f167:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t3 = (free_errno_10319c89((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (free_errno_10319c89((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t4 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t3) + (0), (uint32_t)(9u));
     eax = t3;

@@ -2,12 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqBounds_ComputeBounds_1028da40.h"
 
-void SqBounds_ComputeBounds(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t SqBounds_ComputeBounds(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d3;
     double d4;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_10;
@@ -142,5 +142,5 @@ L_1028da98: ;
         xi_st32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)(loc_14));
         xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(loc_10));
     }
-    return;
+    return (uint32_t)(eax);
 }

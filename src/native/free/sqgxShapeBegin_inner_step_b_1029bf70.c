@@ -3,7 +3,7 @@
 #include "sqgxShapeBegin_inner_step_b_1029bf70.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void sqgxShapeBegin_inner_step_b(uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqgxShapeBegin_inner_step_b(uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -16,7 +16,7 @@ double d12;
     double d3;
     double d33;
     double d7;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -198,7 +198,7 @@ L_1029c099: ;
             goto L_1029bfe4;
         }
     }
-    return;
+    return (uint32_t)(eax);
 L_1029bfe4: ;
     goto L_1029bfe6;
 }

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "menu_roomlist_fn_101d6cc0_101d6cc0.h"
 
-void menu_roomlist_fn_101d6cc0(struct o_n8134 **self, uint32_t in_edx)
+void menu_roomlist_fn_101d6cc0(struct o_n8198 **self, uint32_t in_edx)
 {
     XI_CALL((uintptr_t)(*self)->f_48, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)(*self), (uintptr_t)self, (uintptr_t)in_edx);
     return;
@@ -10,4 +10,4 @@ void menu_roomlist_fn_101d6cc0(struct o_n8134 **self, uint32_t in_edx)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_roomlist_fn_101d6cc0(a0, a1) menu_roomlist_fn_101d6cc0((struct o_n8134 **)(uintptr_t)(a0), (a1))
+#define menu_roomlist_fn_101d6cc0(a0, a1) menu_roomlist_fn_101d6cc0((struct o_n8198 **)(uintptr_t)(a0), (a1))

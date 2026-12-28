@@ -1,98 +1,128 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f7080.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f7080 */
+#define XI_TYPED
 #include "YkWndList_SetCurPos_101f7080.h"
-#include "CTkMenuCtrlData_SetCursol_10118db0.h"
-#include "YkWndList_YkWndList_PrintHelp_101f6720.h"
 #include "menu_roomlist_fn_101f66b0_101f66b0.h"
 
-void YkWndList_SetCurPos(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+/* not converted yet: CTkMenuCtrlData_SetCursol */
+#ifdef XI_JUDGE32
+#include "CTkMenuCtrlData_SetCursol_10118db0.h"
+#ifdef XI_STACK
+#define CTkMenuCtrlData_SetCursol(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28) (CTkMenuCtrlData_SetCursol)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (a21), (a22), (a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28))
+#else
+#define CTkMenuCtrlData_SetCursol(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28) (CTkMenuCtrlData_SetCursol)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (a21), (a22), (a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28))
+#endif
+#else
+extern void CTkMenuCtrlData_SetCursol(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CTkMenuCtrlData_SetCursol(sp, ...) (CTkMenuCtrlData_SetCursol)(__VA_ARGS__)
+#endif
+/* not converted yet: YkWndList_YkWndList_PrintHelp */
+#ifdef XI_JUDGE32
+#include "YkWndList_YkWndList_PrintHelp_101f6720.h"
+#ifdef XI_STACK
+#define YkWndList_YkWndList_PrintHelp(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) (YkWndList_YkWndList_PrintHelp)((a0), (struct YkWndList *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#else
+#define YkWndList_YkWndList_PrintHelp(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) (YkWndList_YkWndList_PrintHelp)((a0), (struct YkWndList *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#endif
+#else
+extern void YkWndList_YkWndList_PrintHelp(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define YkWndList_YkWndList_PrintHelp(sp, ...) (YkWndList_YkWndList_PrintHelp)(__VA_ARGS__)
+#endif
+void YkWndList_SetCurPos(struct o_101f7080_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t loc_10;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    if ((int32_t)arg1 < 0)
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t loc_10;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    if (((int32_t)arg1) < 0)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        if ((int32_t)arg1 <= (int16_t)xi_ld16(self + (34)))
+        if (((int32_t)arg1) <= ((int16_t)self->f_22))
         {
-            eax = (in_eax & 0xffff0000u) | xi_ld16(self + (34));
-            xi_st16(self + (30), (uint16_t)((uint16_t)arg1));
+            eax = ((uint32_t)in_eax & 0xffff0000u) | self->f_22;
+            self->f_1e = (uint16_t)((uint16_t)arg1);
         }
         else
         {
-            eax = (in_eax & 0xffff0000u) | xi_ld16(self + (34));
-            xi_st16(self + (30), (uint16_t)((uint16_t)eax));
+            eax = ((uint32_t)in_eax & 0xffff0000u) | self->f_22;
+            self->f_1e = (uint16_t)((uint16_t)eax);
         }
-        *out_edi = (uint32_t)(uintptr_t)(self);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((menu_roomlist_fn_101f66b0((struct menu_roomlist *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0u, in_edx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        *out_edi = (uintptr_t)self;
+        t1 = menu_roomlist_fn_101f66b0((struct o_101f66b0_0 *)self, eax, 0u, in_edx, out_edx);
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
-    if (xi_ld32(self + (8)) != 0u)
+    if (self->f_8 != 0)
     {
-        ecx = xi_ld32(self + (8));
-        if ((int32_t)arg2 <= 0) goto L_101f70c8;
-        if ((int32_t)arg2 > (int16_t)xi_ld16(self + (24)))
+        ecx = self->f_8;
+        if (((int32_t)arg2) <= 0)
         {
-            edx = (uint32_t)(int16_t)xi_ld16(self + (24));
+            goto L_101f70c8;
+        }
+        if (((int32_t)arg2) > ((int16_t)self->f_18))
+        {
+            edx = (uint32_t)((int16_t)self->f_18);
             goto L_101f70c4;
         }
-        edx = (uint32_t)(int16_t)xi_ld16(self + (24));
+        edx = (uint32_t)((int16_t)self->f_18);
         eax = arg2;
         loc_10 = arg2;
-L_101f70dd: ;
-        *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), loc_10, 0u, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0xcu), loc_10, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    L_101f70dd:;
+        *out_edx = (uint32_t)edx;
+        (CTkMenuCtrlData_SetCursol(-20, 0x0u, ecx, loc_10, 0u, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, loc_10, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         ecx = t4;
         edx = t5;
-L_101f70e2: ;
-        t6 = xi_ld32(self + (8));
-        xi_st16(XI_PTRP(unsigned char *, self) + (36), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, t6) + (76))));
+    L_101f70e2:;
+        t6 = self->f_8;
+        self->f_24 = (uint16_t)((struct o_101f7080_v46 *)t6)->f_4c;
         eax = t6;
     }
     *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = (uint32_t)(uintptr_t)((YkWndList_YkWndList_PrintHelp(0u, (struct YkWndList *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edx, in_esi, in_esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t7 = (YkWndList_YkWndList_PrintHelp(-16, 0x0u, (uintptr_t)self, 0u, edx, in_esi, in_esi, out_eax, out_edx, &pnx_callee_esi), (*out_eax));
     *out_edi = in_edi;
     return;
-L_101f70c4: ;
-    if ((int32_t)arg2 > 0) goto L_101f70e2;
-L_101f70c8: ;
-    if ((int32_t)arg1 <= (int16_t)xi_ld16(self + (34)))
+L_101f70c4:;
+    if (((int32_t)arg2) > 0)
     {
-        eax = (arg2 & 0xffff0000u) | xi_ld16(self + (34));
-        edx = (uint32_t)(int16_t)xi_ld16(self + (34));
+        goto L_101f70e2;
+    }
+L_101f70c8:;
+    if (((int32_t)arg1) <= ((int16_t)self->f_22))
+    {
+        eax = ((uint32_t)arg2 & 0xffff0000u) | self->f_22;
+        edx = (uint32_t)((int16_t)self->f_22);
         loc_10 = 1u;
     }
     else
     {
-        eax = (arg2 & 0xffff0000u) | xi_ld16(self + (34));
-        edx = (uint32_t)(int16_t)xi_ld16(self + (34));
-        t3 = arg1 - eax + 1u;
+        eax = ((uint32_t)arg2 & 0xffff0000u) | self->f_22;
+        edx = (uint32_t)((int16_t)self->f_22);
+        t3 = ((uint32_t)arg1 - (uint32_t)eax) + 1u;
         loc_10 = t3;
     }
     goto L_101f70dd;
 }
+
+#undef CTkMenuCtrlData_SetCursol
+#undef YkWndList_YkWndList_PrintHelp
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndList_SetCurPos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a15) YkWndList_SetCurPos((struct o_101f7080_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))

@@ -4,11 +4,11 @@
 #include "CXiSkeletonActor_AddSchRef_10083390.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 
-void YmAttachments_GetCaster_wrapper(struct o_100abfe0_0 *self, uint32_t in_edx, uintptr_t *out_edx)
+void YmAttachments_GetCaster_wrapper(struct o_100abfe0_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     struct o_10009670_0 **t3;
@@ -40,4 +40,4 @@ void YmAttachments_GetCaster_wrapper(struct o_100abfe0_0 *self, uint32_t in_edx,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmAttachments_GetCaster_wrapper(a0, a1, a2, a3) (XI_SP(a2) YmAttachments_GetCaster_wrapper((struct o_100abfe0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))
+#define YmAttachments_GetCaster_wrapper(a0, a1, a2, a3) (XI_SP(a2) YmAttachments_GetCaster_wrapper((struct o_100abfe0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

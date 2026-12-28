@@ -3,13 +3,13 @@
 #include "D3DX_MYCbCr2RGB_10305db3.h"
 #include "pnx_simd.h"
 
-void D3DX_MYCbCr2RGB(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+uint32_t D3DX_MYCbCr2RGB(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -98,5 +98,5 @@ L_10305dca: ;
         edi = edi - 1u;
         goto L_10305dca;
     }
-    return;
+    return (uint32_t)(eax);
 }

@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "ZoneMap_logic_small_1017b4b0.h"
 
-void ZoneMap_logic_small(struct o_1017b4b0_0 *self, uintptr_t *out_edx)
+uintptr_t ZoneMap_logic_small(struct o_1017b4b0_0 *self, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t edx;
     uint32_t esi;
     eax = (uintptr_t)(&self->a_355c8[0]);
@@ -22,8 +22,8 @@ L_1017b4bc:;
     eax = (uintptr_t)((((struct o_1017b4b0_v0 *)eax) + (1)));
     self->f_37504 = 0xffffffffu;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ZoneMap_logic_small(a0, a1) ZoneMap_logic_small((struct o_1017b4b0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define ZoneMap_logic_small(a0, a1) ((uint32_t)(uintptr_t)ZoneMap_logic_small((struct o_1017b4b0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

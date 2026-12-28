@@ -49,9 +49,9 @@ void CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t arg1, 
     double d4;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
-    uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t edi = in_edi;
+    uintptr_t edx = in_edx;
+    uintptr_t esi = in_esi;
     uintptr_t loc_1c;
     uint32_t loc_4;
     uint32_t t1;
@@ -64,7 +64,7 @@ void CTkMenuCtrlData_BlurFrame_P6CShapessss(uint32_t pnx_entry, uintptr_t arg1, 
     uint32_t t2;
     uint32_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
@@ -241,7 +241,7 @@ E_1011a18f:;
     t6 = arg_0x14;
     *out_eax = t6;
     *out_edx = in_edx;
-    t7 = (YmMenuShape_ExtraDraw(-56, 0x0u, arg1, (uint32_t)((int16_t)arg2), (uint32_t)((int16_t)t5), t6, t6, 0x80808080u, 1u, 0u, 0u, in_ebx, edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, esi, t6, t6, 1u, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    t7 = (YmMenuShape_ExtraDraw(-56, 0x0u, arg1, (uint32_t)((int16_t)arg2), (uint32_t)((int16_t)t5), t6, t6, 0x80808080u, 1u, 0u, 0u, in_ebx, edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, esi, t6, t6, 1u, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     arg_0x14 = 1u;

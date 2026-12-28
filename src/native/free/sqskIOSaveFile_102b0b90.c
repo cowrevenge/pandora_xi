@@ -42,7 +42,7 @@ void sqskIOSaveFile(uint32_t pnx_entry, void *self, uint32_t *arg1, uintptr_t ar
 #endif
     uintptr_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uint32_t ebx;
     uintptr_t ecx;
     uintptr_t edx;

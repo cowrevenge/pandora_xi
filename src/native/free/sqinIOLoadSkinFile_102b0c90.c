@@ -21,7 +21,7 @@ uint32_t sqinIOLoadSkinFile(uint32_t pnx_entry, unsigned char *self, uint32_t ar
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
@@ -249,7 +249,7 @@ E_102b0d85:
     *out_eax = eax;
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t19 = (sqinSkinNew(0u, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t19 = (sqinSkinNew(0u, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t20 = (*out_ecx);
     eax = t19;
     ecx = t20;
@@ -283,7 +283,7 @@ E_102b0dac:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t23 = (sqinIOReadSkinBinary(XI_CAST(unsigned char *, (*out_ecx)), edi, esi, eax & 0xfffeffffu, 0u, ebx, edi, edx, esi, (pnx_esp - 0x10u), eax & 0xfffeffffu, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t23 = (sqinIOReadSkinBinary(XI_CAST(unsigned char *, (*out_ecx)), edi, esi, eax & 0xfffeffffu, 0u, ebx, edi, edx, esi, (pnx_esp - 0x10u), eax & 0xfffeffffu, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t24 = (*out_ecx);
     t25 = (*out_edx);
     eax = t23;
@@ -309,7 +309,7 @@ E_102b0dce:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t26 = (sqinIOLoadSkinFile_step_sqIOReadItems(0u, XI_CAST(unsigned char *, (*out_ecx)), edi, esi, eax, ebx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, esi, (pnx_esp - 0x10u), edi, esi, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t26 = sqinIOLoadSkinFile_step_sqIOReadItems(0u, XI_CAST(unsigned char *, (*out_ecx)), edi, esi, eax, ebx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, esi, (pnx_esp - 0x10u), edi, esi, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t27 = (*out_ecx);
     t28 = (*out_edx);
     eax = t26;

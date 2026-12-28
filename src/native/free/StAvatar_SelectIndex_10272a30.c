@@ -19,7 +19,7 @@ void StAvatar_SelectIndex(uintptr_t param_1, uint32_t in_eax, uintptr_t *out_ecx
     }
     else
     {
-        (*((struct o_n7862 **)&g_1099b13c.f_40))->a_0[(int32_t)g_1099b100].f_0 = g_1099bb74[(int32_t)((uint32_t)param_1)];
+        (*((struct o_n7922 **)&g_1099b13c.f_40))->a_0[(int32_t)g_1099b100].f_0 = g_1099bb74[(int32_t)((uint32_t)param_1)];
     }
     (SqsnScene_SetItemDword28((struct o_1028f240_0 *)(&g_1099b13c), g_1099b100, 4), 0u);
     return;

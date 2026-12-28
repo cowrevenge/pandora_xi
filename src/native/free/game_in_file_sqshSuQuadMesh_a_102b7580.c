@@ -18,12 +18,12 @@ void game_in_file_sqshSuQuadMesh_a(uint32_t pnx_entry, unsigned char *self, uint
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ebp;
     uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t ecx = (*out_ecx);
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_10;
     uint32_t loc_c;
@@ -205,7 +205,7 @@ E_102b7606:
     *out_ecx = ebx + 0x14u;
     *out_edx = ebp + 0x14u;
     pnx_esp = pnx_sp0_src - 0x24u;
-    *out_eax = (SqBounds_Copy(ebp + 0x14u, ebx + 0x14u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    *out_eax = (SqBounds_Copy(ebp + 0x14u, ebx + 0x14u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(0x234u));
@@ -215,7 +215,7 @@ E_102b7606:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t18));
     *out_eax = t18;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t19 = (SqMem_AllocZeroed(t18, 0x18u, 0x103c2194u, 0x234u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t19 = (SqMem_AllocZeroed(t18, 0x18u, 0x103c2194u, 0x234u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t20 = xi_ld32(XI_PTR(unsigned char *, esi) + (20));
     arg_0x4 = (uint32_t)(t19);
     edi = t19;
@@ -398,7 +398,7 @@ E_102b7807:
         xi_st32(pnx_sp0 + (-44), (uint32_t)(ebp));
         *out_edx = t39;
         pnx_esp = pnx_sp0_src - 0xcu;
-        *out_eax = (game_in_file_sqshSuQuadMesh_a_inner_step_a(0u, XI_CAST(unsigned char *, ecx), ebp, t39, ebp, ebx, edi, edx, esi, ebp, edi, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        *out_eax = (game_in_file_sqshSuQuadMesh_a_inner_step_a(0u, XI_CAST(unsigned char *, ecx), ebp, t39, ebp, ebx, edi, edx, esi, ebp, edi, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t40 = (*out_ecx);
         t41 = (*out_edx);
         if ((int32_t)(esi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, ebp) + (72)))

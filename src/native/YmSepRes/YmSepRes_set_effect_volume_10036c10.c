@@ -5,11 +5,11 @@
 
 void YmSepRes_set_effect_volume(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = (uint32_t)(*out_eax);
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     if (arg2 == 0)
     {
@@ -23,7 +23,7 @@ void YmSepRes_set_effect_volume(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, 
     }
     *out_eax = arg3;
     *out_edx = in_edx;
-    t1 = (SqsSeVolumeDirect(arg1, arg3, arg2, (uint32_t)eax, out_eax), (uint32_t)(*out_eax));
+    t1 = (SqsSeVolumeDirect(arg1, arg3, arg2, (uint32_t)eax, out_eax), (*out_eax));
     t2 = (uint32_t)(*out_edx);
     ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;
     *out_edx = t2;
@@ -38,7 +38,7 @@ L_10036c3f:;
     {
         *out_eax = arg1;
         *out_edx = arg3;
-        t3 = (SqsSeVolumeDirect(arg1, arg3, 0u, (uint32_t)eax, out_eax), (uint32_t)(*out_eax));
+        t3 = (SqsSeVolumeDirect(arg1, arg3, 0u, (uint32_t)eax, out_eax), (*out_eax));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;

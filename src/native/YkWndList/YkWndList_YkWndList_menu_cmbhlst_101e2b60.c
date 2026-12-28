@@ -15,7 +15,7 @@ void YkWndList_YkWndList_menu_cmbhlst(uint32_t pnx_entry, struct YkWndList *self
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -91,7 +91,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 E_101e2bbe:
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t14 = (get_font_by_index(2u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t14 = (get_font_by_index(2u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t15 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t14) + (0))) + (1712));
             self->field_0x49 = (uint8_t)(1u);
 ;

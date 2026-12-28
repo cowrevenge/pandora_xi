@@ -23,7 +23,7 @@ void YkWndConquestMain_YkWndConquestMain_DrawStr(uint32_t pnx_entry, uintptr_t a
 E_101e7550:;
     *out_eax = (uint32_t)((int16_t)arg1);
     *out_edx = (uint32_t)((int16_t)arg2);
-    t1 = ((XI_AT(-24) mojishadow((uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), arg3, 0u, arg4, out_eax, &pnx_callee_ecx, out_edx)), 0u);
+    t1 = ((XI_AT(-24) mojishadow((uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), arg3, 0u, arg4, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
     t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;

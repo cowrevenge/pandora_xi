@@ -344,7 +344,7 @@ E_103242ff:;
 L_10324304:;
 E_10324304:;
     *out_eax = eax;
-    t7 = ((XI_AT(-16) free_errno_10319c89(out_eax, out_ecx, out_edx)), (uint32_t *)0);
+    t7 = ((XI_AT(-16) free_errno_10319c89(out_eax, out_ecx, out_edx)), ((uint32_t *)(*out_eax)));
     t8 = (uint32_t)(*out_edx);
     *t7 = 0x2au;
     eax = 0xffffffffu;

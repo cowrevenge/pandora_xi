@@ -15,10 +15,10 @@ void YkCommon_DrawFractionItem1A(void *self, uintptr_t arg4, uintptr_t arg1, uin
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
     uint32_t edx;
-    struct o_n8267 **t1;
+    struct o_n8326 **t1;
     uintptr_t t2;
     *out_ecx = (uintptr_t)self;
-    t1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n8267 **)pnx_callee_eax));
+    t1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n8326 **)pnx_callee_eax));
     t2 = (*out_ecx);
     if (((uint8_t)arg4) == 0u)
     {

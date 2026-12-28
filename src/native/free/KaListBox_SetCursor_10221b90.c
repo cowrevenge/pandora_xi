@@ -12,7 +12,7 @@ void KaListBox_SetCursor(unsigned char *self, uint32_t arg1, uint32_t in_eax, ui
 uint32_t eax;
     uint32_t ebx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -46,7 +46,7 @@ L_10221baf: ;
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)((KaListBox_SetDrawIdx((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (uint32_t)(uintptr_t)(KaListBox_SetDrawIdx((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
     t3 = (*out_edx);
     t4 = (uint32_t)(uintptr_t)(menu_abisortw_fn_10221ed0((struct menu_abisortw *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), t3, 0u, 0u, 0u, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx)));
     t5 = (*out_edx);

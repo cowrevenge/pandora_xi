@@ -48,10 +48,10 @@ uint32_t XiArea_SetWeather(uint32_t pnx_entry, struct o_101874f0_1 *self, uintpt
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t ebx;
+    uintptr_t ebx = in_ebx;
     uintptr_t ecx;
-    uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t edx = in_edx;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uintptr_t t10;
     uintptr_t t11;
@@ -64,7 +64,7 @@ uint32_t XiArea_SetWeather(uint32_t pnx_entry, struct o_101874f0_1 *self, uintpt
     uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
@@ -322,7 +322,7 @@ E_1018752d:;
     E_10187535:;
         *out_eax = arg3;
         *out_edx = edx;
-        t3 = (uint32_t)((uint32_t)(XiArea_GetCurrentWeatherID((struct o_101880b0_0 *)self, out_eax), 0u));
+        t3 = (XiArea_GetCurrentWeatherID((struct o_101880b0_0 *)self, out_eax), (*out_eax));
         t4 = (*out_edx);
         if (t3 == arg1)
         {
@@ -353,11 +353,11 @@ E_1018752d:;
                 *out_ebp = arg1;
                 *out_eax = eax;
                 *out_edx = edx;
-                t5 = (YmCombineWeather_Release(-20, 0x0u, (uintptr_t)((struct o_101874f0_v127 *)esi), ebx, in_edi, edx, (uintptr_t)((struct o_101874f0_v127 *)esi), ebx, (uintptr_t)((struct o_101874f0_v127 *)esi), out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+                t5 = (YmCombineWeather_Release(-20, 0x0u, (uintptr_t)((struct o_101874f0_v131 *)esi), ebx, in_edi, edx, (uintptr_t)((struct o_101874f0_v131 *)esi), ebx, (uintptr_t)((struct o_101874f0_v131 *)esi), out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
                 t6 = (*out_ecx);
                 t7 = (*out_edx);
                 *out_edx = t7;
-                XI_CALL_AT(-16, (uintptr_t)c_1002c8b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_101874f0_v127 *)esi));
+                XI_CALL_AT(-16, (uintptr_t)c_1002c8b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_101874f0_v131 *)esi));
                 t8 = (*out_edx);
                 if (self->f_10->f_8 != 0u)
                 {
@@ -379,11 +379,11 @@ E_1018752d:;
                 *out_ebp = arg1;
                 *out_eax = eax;
                 *out_edx = edx;
-                t9 = (YmCombineWeather_Release(-20, 0x0u, (uintptr_t)((struct o_101874f0_v127 *)esi), ebx, in_edi, edx, (uintptr_t)((struct o_101874f0_v127 *)esi), ebx, (uintptr_t)((struct o_101874f0_v127 *)esi), out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+                t9 = (YmCombineWeather_Release(-20, 0x0u, (uintptr_t)((struct o_101874f0_v131 *)esi), ebx, in_edi, edx, (uintptr_t)((struct o_101874f0_v131 *)esi), ebx, (uintptr_t)((struct o_101874f0_v131 *)esi), out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
                 t10 = (*out_ecx);
                 t11 = (*out_edx);
                 *out_edx = t11;
-                t12 = XI_CALL_AT(-16, (uintptr_t)c_1002c8b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_101874f0_v127 *)esi));
+                t12 = XI_CALL_AT(-16, (uintptr_t)c_1002c8b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_101874f0_v131 *)esi));
                 t13 = (*out_edx);
                 eax = t12;
                 edx = t13;
@@ -396,7 +396,7 @@ E_1018752d:;
 E_1018758a:;
     *out_eax = eax;
     *out_edx = edx;
-    t14 = (uint32_t)((uint32_t)(XiArea_GetCurrentWeatherID((struct o_101880b0_0 *)self, out_eax), 0u));
+    t14 = (XiArea_GetCurrentWeatherID((struct o_101880b0_0 *)self, out_eax), (*out_eax));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     if (t14 == arg1)
@@ -424,8 +424,8 @@ E_1018758a:;
             edx = t18;
             ebx = ((uint32_t)ebx & 0xffffff00u) | 1u;
         E_101875a5:;
-            *out_eax = (uintptr_t)((struct o_101874f0_v193 *)eax);
-            t19 = ct_16YmCombineWeatherFP6XiAreaUi10XiDateTime_native(-28, (uintptr_t)((struct o_101874f0_v193 *)eax), (uintptr_t)self, arg1, arg3, ebx, 0u, edx, esi, arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)self, arg1, arg1);
+            *out_eax = (uintptr_t)((struct o_101874f0_v200 *)eax);
+            t19 = ct_16YmCombineWeatherFP6XiAreaUi10XiDateTime_native(-28, (uintptr_t)((struct o_101874f0_v200 *)eax), (uintptr_t)self, arg1, arg3, ebx, 0u, edx, esi, arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)self, arg1, arg1);
             eax = t19;
         }
     }

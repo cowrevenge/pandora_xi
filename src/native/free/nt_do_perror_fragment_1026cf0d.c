@@ -21,7 +21,7 @@ void nt_do_perror_fragment(uint32_t pnx_entry, uint32_t arg1, uint32_t in_ebp, u
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_1c;
     uint32_t loc_4;
     uint32_t t1;
@@ -70,7 +70,7 @@ E_1026cf0d:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-20));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t1 = (ntTcpClient_do_perror_fragment(XI_CAST(unsigned char *, arg1 + 0x4034u), arg1 + 0x4034u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    t1 = ntTcpClient_do_perror_fragment(XI_CAST(unsigned char *, arg1 + 0x4034u), arg1 + 0x4034u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;

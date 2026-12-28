@@ -18,7 +18,7 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_144;
     uint32_t t1;
     uint32_t t10;
@@ -120,7 +120,7 @@ E_1022313f:
             t6 = xi_ld16(XI_PTR(unsigned char *, ebp + (XI_GLOBAL(uint32_t, 0x10667150u))));
             xi_st32(pnx_sp0 + (-348), (uint32_t)(t6));
             pnx_esp = pnx_sp0_src - 0x154u;
-            t7 = (XiAtelMess_fn_10223930((pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t7 = (XiAtelMess_fn_10223930((pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t8 = (*out_edx);
             *out_ebx = (ebx & 0xffffff00u) | t1;
             *out_ecx = t7;

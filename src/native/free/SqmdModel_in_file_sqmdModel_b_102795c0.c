@@ -38,10 +38,10 @@ void SqmdModel_in_file_sqmdModel_b(void *self, uintptr_t arg4, uint32_t arg5, st
     uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
-    struct o_10003710_v50 *t3;
+    struct o_10003710_v53 *t3;
     uintptr_t t4;
     uintptr_t t5;
-    struct o_10003710_v50 *t6;
+    struct o_10003710_v53 *t6;
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t *t9;
@@ -55,11 +55,11 @@ void SqmdModel_in_file_sqmdModel_b(void *self, uintptr_t arg4, uint32_t arg5, st
         t1 = ((uint32_t)edi * 4u) + 4u;
         t2 = (uintptr_t)arg1->f_54;
         *out_edx = in_edx;
-        t3 = ((struct o_10003710_v50 *)sqMemRealloc(-20, 0x0u, (uintptr_t)self, t2, t1, (uintptr_t)(&g_103b37ec), 0x567u, in_eax, in_ebp, in_ebx, edi, (*out_edx), in_esi, in_ebp, in_ebx, edi, in_esi, t2, t1, (uintptr_t)(&g_103b37ec), 0x567u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t3 = ((struct o_10003710_v53 *)sqMemRealloc(-20, 0x0u, (uintptr_t)self, t2, t1, (uintptr_t)(&g_103b37ec), 0x567u, in_eax, in_ebp, in_ebx, edi, (*out_edx), in_esi, in_ebp, in_ebx, edi, in_esi, t2, t1, (uintptr_t)(&g_103b37ec), 0x567u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t4 = (*out_edx);
         t5 = (uintptr_t)arg1->f_4c;
         arg1->f_54 = (uint32_t *)t3;
-        t6 = ((struct o_10003710_v50 *)sqMemRealloc(-52, 0x0u, t5, t5, t1, (uintptr_t)(&g_103b37ec), 0x569u, t2, t1, (uintptr_t)(&g_103b37ec), edi, (*out_edx), in_esi, in_ebp, in_ebx, edi, in_esi, t5, t1, (uintptr_t)(&g_103b37ec), 0x569u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t6 = ((struct o_10003710_v53 *)sqMemRealloc(-52, 0x0u, t5, t5, t1, (uintptr_t)(&g_103b37ec), 0x569u, t2, t1, (uintptr_t)(&g_103b37ec), edi, (*out_edx), in_esi, in_ebp, in_ebx, edi, in_esi, t5, t1, (uintptr_t)(&g_103b37ec), 0x569u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t7 = (*out_ecx);
         t8 = (uintptr_t)arg1->f_50;
         arg1->f_4c = (uint32_t *)t6;

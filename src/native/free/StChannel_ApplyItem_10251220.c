@@ -90,7 +90,7 @@ E_1025127e:
                 *out_eax = eax;
                 *out_ecx = ecx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-                t5 = (SqDebug_GetFlagByte14(XI_CAST(uint32_t *, eax), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t5 = (SqDebug_GetFlagByte14(XI_CAST(uint32_t *, eax), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 t6 = (*out_ecx);
                 eax = t5;
                 ecx = t6;

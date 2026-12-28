@@ -14,12 +14,12 @@ extern uintptr_t CTkLootMenu_get_selected_item_id(uintptr_t, uintptr_t);
 #ifdef XI_JUDGE32
 #include "CTkLootMenu_CTkLootMenu_DestroyMenu_1013f3a0.h"
 #ifdef XI_STACK
-#define CTkLootMenu_CTkLootMenu_DestroyMenu(sp, a0, a2) (CTkLootMenu_CTkLootMenu_DestroyMenu)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2))
+#define CTkLootMenu_CTkLootMenu_DestroyMenu(sp, a0, a2) ((uintptr_t)(uint32_t)(CTkLootMenu_CTkLootMenu_DestroyMenu)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2)))
 #else
-#define CTkLootMenu_CTkLootMenu_DestroyMenu(sp, a0, a2) (CTkLootMenu_CTkLootMenu_DestroyMenu)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2))
+#define CTkLootMenu_CTkLootMenu_DestroyMenu(sp, a0, a2) ((uintptr_t)(uint32_t)(CTkLootMenu_CTkLootMenu_DestroyMenu)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2)))
 #endif
 #else
-extern void CTkLootMenu_CTkLootMenu_DestroyMenu(uintptr_t, uintptr_t *);
+extern uintptr_t CTkLootMenu_CTkLootMenu_DestroyMenu(uintptr_t, uintptr_t *);
 #define CTkLootMenu_CTkLootMenu_DestroyMenu(sp, ...) (CTkLootMenu_CTkLootMenu_DestroyMenu)(__VA_ARGS__)
 #endif
 void CTkLootMenu_OnDrawCalc(struct o_1013f430_0 *self, uint32_t in_eax, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
@@ -34,7 +34,7 @@ void CTkLootMenu_OnDrawCalc(struct o_1013f430_0 *self, uint32_t in_eax, uintptr_
     struct o_1013f430_0 *t4;
     uint32_t t5;
     struct o_1013f430_0 *t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     *out_edx = (uintptr_t)self;
     t1 = g_10578214;
@@ -64,7 +64,7 @@ void CTkLootMenu_OnDrawCalc(struct o_1013f430_0 *self, uint32_t in_eax, uintptr_
 L_1013f44e:;
     *out_eax = eax;
     *out_edx = edx;
-    t7 = (CTkLootMenu_CTkLootMenu_DestroyMenu(-4, eax, out_edx), 0u);
+    t7 = CTkLootMenu_CTkLootMenu_DestroyMenu(-4, eax, out_edx);
     t8 = (*out_edx);
     eax = t7;
     edx = t8;

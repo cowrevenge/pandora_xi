@@ -19,12 +19,12 @@ extern uintptr_t GNString__copyData(uintptr_t, uintptr_t, uintptr_t, uintptr_t, 
 #ifdef XI_JUDGE32
 #include "sqLocalTime_101c8d10.h"
 #ifdef XI_STACK
-#define sqLocalTime(sp, a0, a1, a3, a4, a5, ...) (sqLocalTime)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#define sqLocalTime(sp, a0, a1, a3, a4, a5, ...) ((uintptr_t)(uint32_t)(sqLocalTime)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
 #else
-#define sqLocalTime(sp, a0, a1, a3, a4, a5, ...) (sqLocalTime)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#define sqLocalTime(sp, a0, a1, a3, a4, a5, ...) ((uintptr_t)(uint32_t)(sqLocalTime)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
 #endif
 #else
-extern void sqLocalTime(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
+extern uintptr_t sqLocalTime(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
 #define sqLocalTime(sp, ...) (sqLocalTime)(__VA_ARGS__)
 #endif
 void FDtCheckInGmTimeCB(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
@@ -32,7 +32,7 @@ void FDtCheckInGmTimeCB(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uint
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
@@ -67,7 +67,7 @@ E_10114df0:;
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    t4 = (sqLocalTime(-8, t1, 0u, t1, out_ecx, out_edx, t1), 0u);
+    t4 = sqLocalTime(-8, t1, 0u, t1, out_ecx, out_edx, t1);
     t5 = (*out_edx);
     if (t4 == 0)
     {

@@ -13,7 +13,7 @@ void YkWndMapMain_SetPlayer(unsigned char *self, uint32_t in_ebx, uint32_t in_ed
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -87,7 +87,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t13;
     }
     pnx_esp = pnx_sp0_src - 0x14u;
-    t15 = (gcTrackingPosGet(&pnx_callee_eax), 0u);
+    t15 = (gcTrackingPosGet(&pnx_callee_eax), pnx_callee_eax);
     if ((uint8_t)ebx == 0u)
     {
         eax = t15;

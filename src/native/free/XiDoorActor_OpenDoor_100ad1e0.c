@@ -14,7 +14,7 @@ void XiDoorActor_OpenDoor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -82,7 +82,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
             xi_st32(self + (2172), (uint32_t)(t4));
             *out_eax = t4;
             *out_edx = t3;
-    t5 = (uint32_t)(uintptr_t)((XiDoorActor_ActivateEntModel((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, edx, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t5 = (uint32_t)(uintptr_t)(XiDoorActor_ActivateEntModel((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, edx, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
             t6 = (*out_edx);
             eax = t5;
             edx = t6;

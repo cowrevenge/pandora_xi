@@ -30,7 +30,7 @@ void YkWndBlackMenu_OnKeyDown(uint32_t param_1, uint32_t param_2, uint32_t in_eb
             }
           }
         }
-        *out_eax = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272101784u, 0u, (pnx_esp - 0x8u), out_edx), 0u);
+        *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272101784u, 0u, (pnx_esp - 0x8u), out_edx);
       }
       return;
 /* COW_LIFTED END */

@@ -3,10 +3,10 @@
 #include "YkMyroom_set_moogle_flag_100a17f0.h"
 #include "YkMyroom_fn_100a0080_100a0080.h"
 
-void YkMyroom_set_moogle_flag(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+uint32_t YkMyroom_set_moogle_flag(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -22,5 +22,5 @@ uint32_t eax;
         t3 = (arg1 & 1u) << 0xfu ^ ((xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + eax * 4u))) + (288)) & 0xffff00ffu) | (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + eax * 4u))) + (288)) >> 8u & 0x7fu) << 8u);
         xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + eax * 4u))) + (288), (uint32_t)(t3));
     }
-    return;
+    return (uint32_t)(eax);
 }

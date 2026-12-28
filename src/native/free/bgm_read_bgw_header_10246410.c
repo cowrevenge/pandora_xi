@@ -17,7 +17,7 @@ uint32_t bgm_read_bgw_header(uint32_t pnx_entry, unsigned char *self, uint32_t a
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 unsigned af;
     unsigned cf;
-    uint32_t eax;
+    uint32_t eax = (*out_eax);
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -71,7 +71,7 @@ E_10246429:
         *out_ecx = ecx;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t3 = (fn_1031201e(arg1, 0x1034f2d0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (fn_1031201e(arg1, 0x1034f2d0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         if (t3 != 0u)
@@ -84,7 +84,7 @@ E_1024644e:
             *out_eax = eax;
             *out_ecx = ecx;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t6 = (fn_103121bf(ebx, 1u, 0x30u, esi, ebx, edi, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t6 = (fn_103121bf(ebx, 1u, 0x30u, esi, ebx, edi, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t7 = (*out_ecx);
             t8 = (*out_edx);
             *out_edi = edi;

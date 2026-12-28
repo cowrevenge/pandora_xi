@@ -26,7 +26,7 @@ uint32_t al_m204;
     uint32_t al_m220;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_4;
     uint32_t t1;
@@ -173,7 +173,7 @@ E_102cc9af:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x1f0u;
-        t3 = (atrac3_enc_joint_stereo_decide(0u, arg3, al_m220, in_ebx, (*out_ecx), edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x48u), arg3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+        t3 = atrac3_enc_joint_stereo_decide(0u, arg3, al_m220, in_ebx, (*out_ecx), edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x48u), arg3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
         t4 = (*out_ecx);
         t5 = (*out_edx);
         eax = t3;
@@ -189,7 +189,7 @@ E_102cc9ba:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x230u;
-        t6 = (atrac3_enc_gain_control(0u, arg3, edi, ecx, edi, edx, in_esi, in_fswx, (pnx_esp - 0xcu), arg3, edi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+        t6 = atrac3_enc_gain_control(0u, arg3, edi, ecx, edi, edx, in_esi, in_fswx, (pnx_esp - 0xcu), arg3, edi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
         t7 = (*out_ecx);
         t8 = (*out_edx);
         eax = t6;
@@ -385,7 +385,7 @@ E_102ccb3d:
         xi_st32(pnx_sp0 + (-572), (uint32_t)(arg3));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x220u;
-        t22 = (atrac3_enc_write_sound_unit(0u, arg3, edi, al_m210, edi, edx, in_esi, in_ebp, in_ebx, edi, (pnx_esp - 0x20u), edi, al_m210, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t22 = (atrac3_enc_write_sound_unit(0u, arg3, edi, al_m210, edi, edx, in_esi, in_ebp, in_ebx, edi, (pnx_esp - 0x20u), edi, al_m210, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         eax = t22;
 E_102ccb49:
         t23 = xi_ld32(XI_PTR(unsigned char *, arg3) + (2912)) + xi_ld32(pnx_sp0 + (-544));

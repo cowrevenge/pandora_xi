@@ -105,7 +105,7 @@ L_101a795d: ;
         *out_ecx = t5;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x5cu;
-        t6 = (macro_do_system_message_show_formatted_inner_step(t5, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t6 = (macro_do_system_message_show_formatted_inner_step(t5, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         if ((uint8_t)t6 == 0u)
@@ -192,7 +192,7 @@ L_101a79da: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x54u;
-        t21 = (macro_do_system_message_show_formatted_inner_step(t20, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t21 = (macro_do_system_message_show_formatted_inner_step(t20, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t22 = (*out_ecx);
         t23 = (*out_edx);
         if ((uint8_t)t21 != 0u)

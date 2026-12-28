@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Pool_InitSlots_1006ce40.h"
 
-void Pool_InitSlots(unsigned char *self)
+uint32_t Pool_InitSlots(unsigned char *self)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
 
@@ -22,5 +22,5 @@ L_1006ce58: ;
         goto L_1006ce58;
     }
     eax = eax + 4u;
-    return;
+    return (uint32_t)(eax);
 }

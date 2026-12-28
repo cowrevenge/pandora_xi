@@ -61,7 +61,7 @@ void menu_levmeri2_OnCreate_step_Init(struct o_101611a0_0 *self, uintptr_t in_eb
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t edx;
-    uint32_t t1;
+    struct o_101611a0_t3 *t1;
     uint32_t t10;
     uintptr_t t11;
     uint32_t t2;
@@ -81,20 +81,20 @@ void menu_levmeri2_OnCreate_step_Init(struct o_101611a0_0 *self, uintptr_t in_eb
     {
         eax = (uintptr_t)self->f_18;
         *out_eax = eax;
-        t1 = (uint32_t)(XI_AT(-8) Allocator_Generic(XI_ROOM(0x68u), out_eax, out_ecx, out_edx));
+        t1 = ((struct o_101611a0_t3 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(0x68u), out_eax, out_ecx, out_edx)));
         t2 = (uint32_t)(*out_edx);
-        if (t1 == 0u)
+        if (t1 == 0)
         {
             edx = t2;
             eax = 0u;
         }
         else
         {
-            eax = t1;
+            eax = (uintptr_t)t1;
             edx = t2;
-            *out_eax = eax;
+            *out_eax = (uintptr_t)((struct o_101611a0_t3 *)eax);
             *out_edx = (uint32_t)edx;
-            t3 = (YkCommon_Init(-8, eax, in_ebp, in_ebx, in_edi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi), (struct o_101611a0_t3 *)0);
+            t3 = (YkCommon_Init(-8, (uintptr_t)((struct o_101611a0_t3 *)eax), in_ebp, in_ebx, in_edi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi), ((struct o_101611a0_t3 *)(*out_eax)));
             t4 = (uint32_t)(*out_edx);
             eax = (uintptr_t)t3;
             edx = t4;
@@ -102,7 +102,7 @@ void menu_levmeri2_OnCreate_step_Init(struct o_101611a0_0 *self, uintptr_t in_eb
         self->f_18 = ((struct o_101611a0_t3 *)eax);
         *out_eax = (uintptr_t)((struct o_101611a0_t3 *)eax);
         *out_edx = edx;
-        t5 = (file_buffer_alloc_and_read(-12, 0x0u, (uintptr_t)((struct o_101611a0_t3 *)eax), 0x20u, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, 0x20u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+        t5 = (uint32_t)(file_buffer_alloc_and_read(-12, 0x0u, (uintptr_t)((struct o_101611a0_t3 *)eax), 0x20u, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, 0x20u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
         t6 = (*out_ecx);
         t7 = (*out_edx);
         t8 = Scene_GetTableValue(-12, 0x1eu, t7, out_edx);

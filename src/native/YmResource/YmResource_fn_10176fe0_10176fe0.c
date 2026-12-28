@@ -15,7 +15,7 @@ void YmResource_fn_10176fe0(struct o_10176f60_0 *param_1, uintptr_t *out_eax, ui
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uint32_t)(*out_ecx);
     (CMoResource_ConstructBase((uintptr_t)param_1, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
-    param_1->f_0 = (struct o_n7079 *)c_103366f0;
+    param_1->f_0 = (struct o_n7934 *)c_103366f0;
     *out_eax = (uintptr_t)param_1;
     return;
 }

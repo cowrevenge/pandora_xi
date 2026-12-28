@@ -25,7 +25,7 @@ E_101fcc00:;
     t1 = ((uint32_t)((int16_t)arg2)) + 2u;
     *out_eax = (uint32_t)((int16_t)arg1);
     *out_edx = t1;
-    t2 = ((XI_AT(-24) mojishadow((uint32_t)((int16_t)arg1), t1, arg3, 0u, arg4, out_eax, &pnx_callee_ecx, out_edx)), 0u);
+    t2 = ((XI_AT(-24) mojishadow((uint32_t)((int16_t)arg1), t1, arg3, 0u, arg4, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
     t3 = (uint32_t)(*out_edx);
     eax = t2;
     edx = t3;

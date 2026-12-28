@@ -28,8 +28,8 @@ uintptr_t CMoTask_Release(struct o_10074ab0_0 *self, uintptr_t *out_eax)
         return (*out_eax);
     }
     *out_eax = ((uint32_t)(*out_eax) & 0xFFFFFF00u) | (flag & 0xFFu);
-    *out_eax = (uint32_t)((uint32_t)(CMoTask_DetachAndRecycle(-8, (uintptr_t)self, 1u, (*out_eax), 0u, 0u, out_eax, &pnx_callee_edx), 0u));
-    return (uint32_t)(*out_eax);
+    *out_eax = (CMoTask_DetachAndRecycle(-8, (uintptr_t)self, 1u, (*out_eax), 0u, 0u, out_eax, &pnx_callee_edx), (*out_eax));
+    return (*out_eax);
     return 0u;
 }
 

@@ -114,7 +114,7 @@ L_10130aa3: ;
 E_10130aa3:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t1 = (CTkMenuMng_CTkMenuMng_IsHideMode(XI_CAST(uint32_t *, 0x10621838u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (CTkMenuMng_CTkMenuMng_IsHideMode(XI_CAST(uint32_t *, 0x10621838u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -192,7 +192,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 E_10130b22:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t15 = (item_index_is_none(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t15 = (item_index_is_none(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t16 = (*out_edx);
     edx = t16;
     edi = eax;

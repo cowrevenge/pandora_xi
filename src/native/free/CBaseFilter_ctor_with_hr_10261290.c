@@ -10,7 +10,7 @@ void CBaseFilter_ctor_with_hr(struct o_10261230_0 *param_1, uintptr_t param_2, u
     *out_ecx = in_esi;
     *out_edx = param_4;
     uint32_t uVar1;
-    (CUnknown_ctor((struct o_10018e50_0 *)param_1, param_2, param_3, param_3, 0u, (*out_edx), out_eax), (*out_eax));
+    (CUnknown_ctor((struct o_1001abf0_0 *)param_1, param_2, param_3, param_3, 0u, (*out_edx), out_eax), (*out_eax));
     param_1->f_14 = 0;
     param_1->f_18 = 0;
     param_1->f_20 = 0;

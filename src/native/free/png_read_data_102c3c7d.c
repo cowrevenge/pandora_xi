@@ -51,7 +51,7 @@ E_102c3c88:;
     return;
 L_102c3c97:;
 E_102c3c97:;
-    *out_eax = (png_error(-12, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_10389d70), in_ebx, in_edi, in_edx, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)arg1, (uintptr_t)(&g_10389d70), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), 0u);
+    *out_eax = (png_error(-12, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_10389d70), in_ebx, in_edi, in_edx, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)arg1, (uintptr_t)(&g_10389d70), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
     t2 = (*out_edx);
     *out_edx = t2;
     return;

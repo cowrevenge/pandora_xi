@@ -58,7 +58,7 @@ uintptr_t font_moji_shape_get(struct o_1011bae0_0 *self, uintptr_t in_ebp, uintp
     uintptr_t eax;
     void *ecx;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uintptr_t t10;
     uintptr_t t11;
@@ -123,14 +123,14 @@ L_1011bb19:;
     {
         goto L_1011bb6b;
     }
-    if (((struct o_1011bae0_v16 *)self->f_78)->f_8->f_40 == 0)
+    if (((struct o_1011bae0_v17 *)self->f_78)->f_8->f_40 == 0)
     {
-        eax = (uintptr_t)((struct o_1011bae0_v16 *)self->f_78)->f_8;
-        eax = (uintptr_t)((struct o_1011bae0_v43 *)eax)->f_44;
+        eax = (uintptr_t)((struct o_1011bae0_v17 *)self->f_78)->f_8;
+        eax = (uintptr_t)((struct o_1011bae0_v44 *)eax)->f_44;
     }
     else
     {
-        ecx = ((struct o_1011bae0_v16 *)self->f_78)->f_8->f_40;
+        ecx = ((struct o_1011bae0_v17 *)self->f_78)->f_8->f_40;
         eax = (uintptr_t)ecx;
     }
     l_18 = (uintptr_t)((void *)eax);
@@ -145,14 +145,14 @@ L_1011bb19:;
     *out_edx = t9;
     return ((uint32_t)t8 & 0xffffff00u) | 1u;
 L_1011bb6b:;
-    if (((struct o_1011bae0_v56 *)self->f_74)->f_40 != 0)
+    if (((struct o_1011bae0_v57 *)self->f_74)->f_40 != 0)
     {
-        eax = (uintptr_t)((struct o_1011bae0_v56 *)self->f_74)->f_40;
+        eax = (uintptr_t)((struct o_1011bae0_v57 *)self->f_74)->f_40;
     }
     else
     {
         esi = self->f_74;
-        eax = (uintptr_t)((struct o_1011bae0_v56 *)esi)->f_44;
+        eax = (uintptr_t)((struct o_1011bae0_v57 *)esi)->f_44;
     }
     l_18 = (uintptr_t)((void *)eax);
     l_1c = 0u;

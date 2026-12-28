@@ -116,7 +116,7 @@ E_100c8bb0:
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t1));
     *out_eax = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t2 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t2 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     if (t2 - 1u > 0x52u)
     {
         eax = t2 - 1u;
@@ -232,7 +232,7 @@ E_100c8d78:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t24 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t24 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t25 = (*out_edx);
         *out_edx = t25;
     t26 = (uint32_t)(uintptr_t)(XiActor_fn_10084350((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t24, eax, (pnx_esp - 0x8u), t24));
@@ -248,7 +248,7 @@ E_100c8d8b:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t28 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t28 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t29 = (*out_edx);
         *out_edx = t29;
     t30 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t28, eax, (uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), t28));
@@ -319,7 +319,7 @@ E_100c8df3:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t33 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t33 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t34 = (*out_edx);
         t35 = (-(t33 != 1u) & 0xf6000000u) + 0x2a706d6au;
         xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t35));

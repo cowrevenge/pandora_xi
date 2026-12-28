@@ -40,7 +40,7 @@ extern uintptr_t MenuPanels_FindRecordIdByText(uint32_t, uintptr_t, uintptr_t, u
 extern void MenuPanels_SetTargetValuesFor(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define MenuPanels_SetTargetValuesFor(sp, ...) (MenuPanels_SetTargetValuesFor)(__VA_ARGS__)
 #endif
-uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_10014200_3 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_10014200_3 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -64,9 +64,9 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t loc_1c;
     uintptr_t loc_20;
     uintptr_t t1;
@@ -520,4 +520,4 @@ E_1007b9c3:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmd_jobability(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) (XI_SP(a19) cmd_jobability(((a0) == 0x1007b90cu ? 1u : (a0) == 0x1007b913u ? 2u : (a0) == 0x1007b91bu ? 3u : (a0) == 0x1007b92au ? 4u : (a0) == 0x1007b937u ? 5u : (a0) == 0x1007b943u ? 6u : (a0) == 0x1007b948u ? 7u : (a0) == 0x1007b962u ? 8u : (a0) == 0x1007b96bu ? 9u : (a0) == 0x1007b96fu ? 10u : (a0) == 0x1007b977u ? 11u : (a0) == 0x1007b980u ? 12u : (a0) == 0x1007b986u ? 13u : (a0) == 0x1007b98fu ? 14u : (a0) == 0x1007b996u ? 15u : (a0) == 0x1007b99eu ? 16u : (a0) == 0x1007b9a3u ? 17u : (a0) == 0x1007b9a9u ? 18u : (a0) == 0x1007b9bau ? 19u : (a0) == 0x1007b9c3u ? 20u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (a14), (a15), (a16), (struct o_10014200_3 *)(uintptr_t)(a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25)))
+#define cmd_jobability(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) (XI_SP(a19) cmd_jobability(((a0) == 0x1007b90cu ? 1u : (a0) == 0x1007b913u ? 2u : (a0) == 0x1007b91bu ? 3u : (a0) == 0x1007b92au ? 4u : (a0) == 0x1007b937u ? 5u : (a0) == 0x1007b943u ? 6u : (a0) == 0x1007b948u ? 7u : (a0) == 0x1007b962u ? 8u : (a0) == 0x1007b96bu ? 9u : (a0) == 0x1007b96fu ? 10u : (a0) == 0x1007b977u ? 11u : (a0) == 0x1007b980u ? 12u : (a0) == 0x1007b986u ? 13u : (a0) == 0x1007b98fu ? 14u : (a0) == 0x1007b996u ? 15u : (a0) == 0x1007b99eu ? 16u : (a0) == 0x1007b9a3u ? 17u : (a0) == 0x1007b9a9u ? 18u : (a0) == 0x1007b9bau ? 19u : (a0) == 0x1007b9c3u ? 20u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (a12), (a13), (a14), (a15), (a16), (struct o_10014200_3 *)(uintptr_t)(a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25)))

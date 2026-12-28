@@ -4,7 +4,7 @@
 
 void CTkMenuData_GetFrame(struct o_1011b310_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->f_8;
+    *out_eax = (uintptr_t)param_1->f_8;
     return;
 }
 

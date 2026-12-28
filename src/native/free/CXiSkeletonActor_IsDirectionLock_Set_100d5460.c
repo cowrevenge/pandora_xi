@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "CXiSkeletonActor_IsDirectionLock_Set_100d5460.h"
 
-void CXiSkeletonActor_IsDirectionLock_Set(struct o_100d5460_0 *self, uint32_t arg1, uint32_t in_eax)
+uint32_t CXiSkeletonActor_IsDirectionLock_Set(struct o_100d5460_0 *self, uint32_t arg1, uint32_t in_eax)
 {
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t t1;
     if (((uint8_t)arg1) != 1u)
     {
@@ -12,7 +12,7 @@ void CXiSkeletonActor_IsDirectionLock_Set(struct o_100d5460_0 *self, uint32_t ar
     }
     t1 = self->f_838 + 1u;
     self->f_838 = t1;
-    return;
+    return eax;
 L_100d5478:;
     if (((uint8_t)arg1) != 0u)
     {
@@ -31,7 +31,7 @@ L_100d5478:;
             eax = eax - 1u;
         }
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

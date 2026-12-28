@@ -16,7 +16,7 @@ uint32_t menu_fp_info_OnKey(unsigned char *self, uint32_t arg1, uint32_t in_edx,
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t2;
@@ -67,7 +67,7 @@ L_1014b886: ;
     t7 = (uint32_t)(uintptr_t)((menu_do_GetCurPos((uint32_t)(uintptr_t)(self), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax));
         t8 = (*out_edx);
         *out_edx = t8;
-        t9 = (menu_fp_cat2_open(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10578440u))), t7, t7, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t9 = menu_fp_cat2_open(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10578440u))), t7, t7, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
         t10 = (*out_edx);
         eax = t9;
         edx = t10;

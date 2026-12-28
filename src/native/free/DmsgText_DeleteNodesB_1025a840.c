@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "DmsgText_DeleteNodesB_1025a840.h"
 
-void DmsgText_DeleteNodesB(uint32_t pnx_entry, struct o_10259e00_1 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t in_esi, struct o_10259e00_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t DmsgText_DeleteNodesB(uint32_t pnx_entry, struct o_10259e00_1 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t in_esi, struct o_10259e00_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -10,7 +10,7 @@ void DmsgText_DeleteNodesB(uint32_t pnx_entry, struct o_10259e00_1 *self, uint32
 #else
     uint32_t l_4;
 #endif
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t ecx;
     uintptr_t edx;
     struct o_10259e00_7 *t1;
@@ -63,9 +63,9 @@ E_1025a840:;
     edx = in_edx;
 L_1025a84a:;
 E_1025a84a:;
-    t1 = ((struct o_10259e00_v18 *)ecx)->f_4;
+    t1 = ((struct o_10259e00_v19 *)ecx)->f_4;
     self->f_4 = t1;
-    if (((struct o_10259e00_v18 *)ecx) != 0)
+    if (((struct o_10259e00_v19 *)ecx) != 0)
     {
         eax = (uintptr_t)t1;
     E_1025a854:;
@@ -87,10 +87,10 @@ E_1025a861:;
     self->f_0 = 0u;
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_DeleteNodesB(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) DmsgText_DeleteNodesB(((a0) == 0x1025a84au ? 1u : (a0) == 0x1025a854u ? 2u : (a0) == 0x1025a85au ? 3u : (a0) == 0x1025a861u ? 4u : 0u), (struct o_10259e00_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_10259e00_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define DmsgText_DeleteNodesB(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a6) DmsgText_DeleteNodesB(((a0) == 0x1025a84au ? 1u : (a0) == 0x1025a854u ? 2u : (a0) == 0x1025a85au ? 3u : (a0) == 0x1025a861u ? 4u : 0u), (struct o_10259e00_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_10259e00_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

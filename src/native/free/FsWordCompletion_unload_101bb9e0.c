@@ -8,8 +8,8 @@
 uint32_t FsWordCompletion_unload(struct o_101bb9e0_0 *self, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t eax;
-    struct o_10003710_v50 *edi;
+    uintptr_t eax = in_eax;
+    struct o_10003710_v53 *edi;
     uint32_t edx;
     uint32_t t1;
     uintptr_t t10;

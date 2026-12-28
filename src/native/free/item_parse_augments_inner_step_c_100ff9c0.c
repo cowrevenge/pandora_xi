@@ -15,7 +15,7 @@ void item_parse_augments_inner_step_c(uint32_t pnx_entry, uint32_t arg2, uint32_
 unsigned cf;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_4;
@@ -321,7 +321,7 @@ E_100ffb04:
 E_100ffb0a:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    *out_eax = (item_parse_augments_inner_step_c_inner_step_c(0u, esi, eax - 0x200u, ecx + 1u, cf, eax, in_ebx, ecx, edi, edx, of, in_pf, in_sf, in_zf, (pnx_esp - 0x10u), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+    *out_eax = item_parse_augments_inner_step_c_inner_step_c(0u, esi, eax - 0x200u, ecx + 1u, cf, eax, in_ebx, ecx, edi, edx, of, in_pf, in_sf, in_zf, (pnx_esp - 0x10u), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     t13 = (*out_edx);
     edx = t13;
     goto L_10100056;
@@ -426,7 +426,7 @@ E_100ffc40:
 E_100ffc46:
     *out_ebx = 1u;
     pnx_esp = pnx_sp0_src - 0x0u;
-    *out_eax = (item_parse_augments_inner_step_c_inner_step_a(esi, eax - 0x300u, ecx + 1u, 0u), 0u);
+    *out_eax = item_parse_augments_inner_step_c_inner_step_a(esi, eax - 0x300u, ecx + 1u, 0u);
     t16 = (*out_edx);
     edx = t16;
     goto L_10100056;

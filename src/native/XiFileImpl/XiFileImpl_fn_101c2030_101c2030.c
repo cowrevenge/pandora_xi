@@ -18,7 +18,7 @@ void XiFileImpl_fn_101c2030(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *ou
 {
     XI_ENTER
     *out_eax = param_1;
-    *out_eax = ((uint32_t)TextInputFiles_GetFileSizeByName(-16, (uintptr_t)((struct o_101c2030_3 *)(*out_ecx)), (*out_eax), 36u, 1u, 0u, 0u, 0u, 0u, out_eax, out_edx));
+    *out_eax = TextInputFiles_GetFileSizeByName(-16, (uintptr_t)((struct o_101c2030_3 *)(*out_ecx)), (*out_eax), 36u, 1u, 0u, 0u, 0u, 0u, out_eax, out_edx);
     return;
 }
 

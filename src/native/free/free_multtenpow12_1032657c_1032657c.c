@@ -15,7 +15,7 @@ void free_multtenpow12_1032657c(uint32_t arg1, uint32_t arg3, uint32_t in_df, ui
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
     uint32_t ebx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t sf;

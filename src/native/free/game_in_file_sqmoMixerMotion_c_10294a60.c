@@ -15,11 +15,11 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-void game_in_file_sqmoMixerMotion_c(struct o_10294a60_0 *arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t game_in_file_sqmoMixerMotion_c(struct o_10294a60_0 *arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t ecx;
     uint32_t edx;
     uintptr_t t1;
@@ -45,7 +45,7 @@ void game_in_file_sqmoMixerMotion_c(struct o_10294a60_0 *arg1, uint32_t in_edx, 
         eax = arg1->f_30;
         ((uint32_t)sqMemFree(-20, eax, (uintptr_t)(&g_103bb674), 0x6fu, 0u, &pnx_callee_eax, out_ecx, out_edx));
     }
-    return;
+    return (uint32_t)eax;
 }
 
 #undef sqMemFree

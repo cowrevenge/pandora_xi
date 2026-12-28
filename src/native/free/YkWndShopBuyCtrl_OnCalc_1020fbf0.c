@@ -99,7 +99,7 @@ E_1020fc49:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(eax));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t4 = (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), eax, 0u, eax, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), eax, 0u, eax, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -127,7 +127,7 @@ E_1020fc59:
         xi_st32(pnx_sp0 + (-32), (uint32_t)(1u));
         *out_edx = t6;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t8 = (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, ecx), 1u, t7, t6, 0u, 0u, 0u, 0u, 0u, 0u, esi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, ecx), 1u, t7, t6, 0u, 0u, 0u, 0u, 0u, 0u, esi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t9 = (*out_edx);
         eax = t8;
         edx = t9;

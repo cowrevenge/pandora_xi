@@ -10,7 +10,7 @@ uint32_t send_0x052_equipset_check(unsigned char *self, uint32_t arg1, uint32_t 
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t10;

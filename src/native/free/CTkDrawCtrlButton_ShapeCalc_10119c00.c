@@ -17,11 +17,11 @@ void CTkDrawCtrlButton_ShapeCalc(uint32_t pnx_entry, unsigned char *self, uint32
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x40u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_28;
     uint32_t loc_2c;
@@ -228,7 +228,7 @@ E_10119cb1:
         *out_eax = eax;
         *out_ecx = ecx;
         pnx_esp = pnx_sp0_src - 0x38u;
-        t10 = (menu_button_kind_is_clickable(t9, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t10 = (menu_button_kind_is_clickable(t9, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t11 = (*out_ecx);
         if ((uint32_t)(int16_t)t11 != t10)
         {

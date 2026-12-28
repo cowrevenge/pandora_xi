@@ -39,29 +39,29 @@ extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *)
 void XiEvent_CodeSetSoundVolume(struct o_100b34c0_0 *self, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax;
-    uint32_t ebx;
+    uintptr_t eax;
+    uintptr_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t loc_4;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    uint32_t t12;
+    uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
     uint32_t t15;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)((XI_AT(-8) XiEvent_getwork((uintptr_t)self, 0u, out_eax, out_ecx, out_edx)), 0u));
+    t1 = ((XI_AT(-8) XiEvent_getwork((uintptr_t)self, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
     t2 = (*out_edx);
     if (self->f_20->a_1[self->f_256] == 0u)
     {
@@ -79,56 +79,56 @@ void XiEvent_CodeSetSoundVolume(struct o_100b34c0_0 *self, uintptr_t in_edx, dou
         ebx = t1;
         loc_4 = 0u;
     }
-    if (!(ebx & 1u))
+    if (!((uint32_t)ebx & 1u))
     {
         edi = loc_4;
     }
     else
     {
         edi = loc_4;
-        *out_eax = eax;
+        *out_eax = (uint32_t)eax;
         *out_ecx = ecx;
-        t3 = (YmSoundElem_SetEffectVolume(-24, edi, edx, edi, out_eax, out_edx), 0u);
+        t3 = (YmSoundElem_SetEffectVolume(-24, edi, edx, edi, out_eax, out_edx), (*out_eax));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         eax = t3;
         ecx = t4;
         edx = t5;
     }
-    if ((ebx & 2u) != 0u)
+    if (((uint32_t)ebx & 2u) != 0u)
     {
         *out_eax = eax;
         *out_ecx = ecx;
-        t6 = (YmSoundElem_SetSystemVolume(-24, edi, edx, edi, out_eax, out_edx), 0u);
+        t6 = (YmSoundElem_SetSystemVolume(-24, edi, edx, edi, out_eax, out_edx), (*out_eax));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         eax = t6;
         ecx = t7;
         edx = t8;
     }
-    if ((ebx & 4u) != 0u)
+    if (((uint32_t)ebx & 4u) != 0u)
     {
         *out_eax = eax;
         *out_ecx = ecx;
-        t9 = ((XI_AT(-24) YmSoundElem_SetZoneVolume(edi, (void *)edx, edi, out_eax, out_edx)), 0u);
+        t9 = ((XI_AT(-24) YmSoundElem_SetZoneVolume(edi, (void *)edx, edi, out_eax, out_edx)), (*out_eax));
         t10 = (*out_ecx);
         t11 = (*out_edx);
         eax = t9;
         ecx = t10;
         edx = t11;
     }
-    if ((ebx & 8u) != 0u)
+    if (((uint32_t)ebx & 8u) != 0u)
     {
         *out_eax = eax;
         *out_ecx = ecx;
-        t12 = ((XI_AT(-24) MoTask_KillAllGlobalSlots(edi, (*out_eax), edx, out_eax, out_ecx, out_edx)), 0u);
+        t12 = ((XI_AT(-24) MoTask_KillAllGlobalSlots(edi, (*out_eax), edx, out_eax, out_ecx, out_edx)), (*out_eax));
         t13 = (*out_ecx);
         t14 = (*out_edx);
         eax = t12;
         ecx = t13;
         edx = t14;
     }
-    if ((ebx & 0x10u) != 0u)
+    if (((uint32_t)ebx & 0x10u) != 0u)
     {
         xi_fpush(pnx_st, pnx_top, cow_bits2f((uint32_t)loc_4));
         t15 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));

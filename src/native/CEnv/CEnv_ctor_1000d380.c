@@ -19,8 +19,6 @@ void CEnv_ctor(struct o_1000d380_0 *param_1, uintptr_t *out_eax, uintptr_t *out_
     param_1->f_18 = 0;
     param_1->f_14 = (uint8_t)0;
     (CEnv_CEnv_wraps_cpu_detect_vendor((struct x_CEnv *)param_1, 0u, &pnx_callee_ecx, &pnx_callee_esi), 0u);
-    *out_ecx = pnx_callee_ecx;
-    *out_esi = pnx_callee_esi;
     *out_eax = (uintptr_t)param_1;
     return;
 }

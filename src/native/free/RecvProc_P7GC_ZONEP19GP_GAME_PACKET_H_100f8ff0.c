@@ -17,8 +17,8 @@ uint32_t RecvProc_P7GC_ZONEP19GP_GAME_PACKET_H(uint32_t pnx_entry, uint32_t arg3
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x148u;
 uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -88,7 +88,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x128u);
     xi_st32(pnx_sp0 + (-312), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-252))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-252));
     pnx_esp = pnx_sp0_src - 0x134u;
-    t3 = (chat_sender_is_blacklisted(t2, ebp, ebx, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (chat_sender_is_blacklisted(t2, ebp, ebx, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 != 0u)

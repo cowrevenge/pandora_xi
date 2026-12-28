@@ -18,7 +18,7 @@ uintptr_t operator_delete(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
-    *out_eax = (fn_10312eed(-8, (*out_ecx), param_1, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (fn_10312eed(-8, (*out_ecx), param_1, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, &pnx_callee_edx), (uint32_t)(*out_eax));
     return (*out_eax);
     return 0u;
 }

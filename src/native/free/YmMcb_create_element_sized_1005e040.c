@@ -31,7 +31,7 @@ uintptr_t YmMcb_create_element_sized(uint32_t pnx_entry, uintptr_t arg1, uint32_
 #endif
     uintptr_t eax;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uintptr_t t2;
     switch (pnx_entry)

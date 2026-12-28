@@ -355,7 +355,7 @@ E_10111225:
 E_1011122b:
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x34u;
-            *out_eax = (NetCellFont_Release(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            *out_eax = (NetCellFont_Release(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t15 = (*out_edx);
             xi_st32(pnx_sp0 + (-56), (uint32_t)(0xffffffffu));
             xi_st32(pnx_sp0 + (-60), (uint32_t)(ebp + 1u));
@@ -440,7 +440,7 @@ E_101112ae:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x34u;
-            t19 = (NetCellFont_Release(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t19 = (NetCellFont_Release(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t20 = (*out_edx);
             xi_st32(pnx_sp0 + (-56), (uint32_t)(ebx));
             *out_edx = t20;
@@ -654,7 +654,7 @@ E_101113e1:
     t30 = (*out_edx);
     xi_st32(pnx_sp0 + (-56), (uint32_t)(0xcu));
     xi_st8(XI_PTR(unsigned char *, esi) + (24), (uint8_t)(1u));
-    t31 = (FDtDataSet_fn_101085e0(0xcu, ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t31 = (FDtDataSet_fn_101085e0(0xcu, ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t32 = (*out_edx);
     if (t31 == 0u)
     {

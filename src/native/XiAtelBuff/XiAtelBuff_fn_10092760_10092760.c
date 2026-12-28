@@ -6,12 +6,12 @@
 #ifdef XI_JUDGE32
 #include "XiAtelBuff_fn_10092780_10092780.h"
 #ifdef XI_STACK
-#define XiAtelBuff_fn_10092780(sp, a0, a1) (XiAtelBuff_fn_10092780)((struct XiAtelBuff *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)))
+#define XiAtelBuff_fn_10092780(sp, a0, a1) ((uintptr_t)(uint32_t)(XiAtelBuff_fn_10092780)((struct XiAtelBuff *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp))))
 #else
-#define XiAtelBuff_fn_10092780(sp, a0, a1) (XiAtelBuff_fn_10092780)((struct XiAtelBuff *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
+#define XiAtelBuff_fn_10092780(sp, a0, a1) ((uintptr_t)(uint32_t)(XiAtelBuff_fn_10092780)((struct XiAtelBuff *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
 #endif
 #else
-extern void XiAtelBuff_fn_10092780(uintptr_t, uintptr_t);
+extern uintptr_t XiAtelBuff_fn_10092780(uintptr_t, uintptr_t);
 #define XiAtelBuff_fn_10092780(sp, ...) (XiAtelBuff_fn_10092780)(__VA_ARGS__)
 #endif
 uint32_t XiAtelBuff_fn_10092760(void *self, struct o_10092760_1 *in_edi, uintptr_t in_esi, uint32_t saved_edi, uintptr_t saved_esi, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_esi)
@@ -21,7 +21,7 @@ uint32_t XiAtelBuff_fn_10092760(void *self, struct o_10092760_1 *in_edi, uintptr
     *out_esi = 0u;
     for (; ; )
     {
-        *out_eax = (XiAtelBuff_fn_10092780(-8, (uintptr_t)in_edi, in_esi), 0u);
+        *out_eax = ((uint32_t)XiAtelBuff_fn_10092780(-8, (uintptr_t)in_edi, in_esi));
         *out_esi = (uint32_t)((uint32_t)in_esi + 1u);
         if (((int32_t)in_esi) >= ((int32_t)10))
         {

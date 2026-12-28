@@ -2,14 +2,14 @@
 #define XI_TYPED
 #include "Shader_forward_indirect_shared_step_10018e90.h"
 
-void Shader_forward_indirect_shared_step(struct o_10018e90_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t Shader_forward_indirect_shared_step(struct o_10018e90_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t ecx;
     uint32_t edi;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
     uintptr_t t4;
@@ -26,7 +26,7 @@ void Shader_forward_indirect_shared_step(struct o_10018e90_0 *self, uintptr_t in
     {
         eax = t1;
         edi = t2;
-        if (((int32_t)((uint32_t)eax)) > 2)
+        if (((int32_t)eax) > 2)
         {
             ecx = (uintptr_t)self;
             edx = in_edx;
@@ -57,8 +57,8 @@ void Shader_forward_indirect_shared_step(struct o_10018e90_0 *self, uintptr_t in
         XI_CALL_AT(-8, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
         self->f_4 = 0u;
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Shader_forward_indirect_shared_step(a0, a1, a2, a3, a4) (XI_SP(a2) Shader_forward_indirect_shared_step((struct o_10018e90_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define Shader_forward_indirect_shared_step(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) Shader_forward_indirect_shared_step((struct o_10018e90_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

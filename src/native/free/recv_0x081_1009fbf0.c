@@ -10,7 +10,7 @@ uint32_t recv_0x081(void *self, struct o_1009fbf0_1 *arg3, uint32_t in_edx, uint
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edx;
-    struct o_10003710_v50 *t1;
+    struct o_10003710_v53 *t1;
     uintptr_t t10;
     uint32_t t11;
     uint32_t t12;
@@ -39,7 +39,7 @@ uint32_t recv_0x081(void *self, struct o_1009fbf0_1 *arg3, uint32_t in_edx, uint
         edx = in_edx;
         goto L_1009fd1f;
     }
-    t1 = ((struct o_10003710_v50 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(4u), out_eax, out_ecx, out_edx)));
+    t1 = ((struct o_10003710_v53 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(4u), out_eax, out_ecx, out_edx)));
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     g_10487edc = (uintptr_t)t1;

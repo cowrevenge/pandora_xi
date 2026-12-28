@@ -14,7 +14,7 @@
 extern void CTkMenuCtrlData_SetCursol(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkMenuCtrlData_SetCursol(sp, ...) (CTkMenuCtrlData_SetCursol)(__VA_ARGS__)
 #endif
-void CTkMenuCtrlData_SetCursol_wrapper_b(struct o_10141400_0 *self, uint32_t arg1, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t *out_edx)
+uintptr_t CTkMenuCtrlData_SetCursol_wrapper_b(struct o_10141400_0 *self, uint32_t arg1, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -23,17 +23,17 @@ void CTkMenuCtrlData_SetCursol_wrapper_b(struct o_10141400_0 *self, uint32_t arg
     uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     if (((int16_t)arg1) > ((int16_t)self->f_14))
     {
         eax = self->f_14;
         (CTkMenuCtrlData_SetCursol(-12, 0x0u, self->f_8, 1u, 0u, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, 1u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
     }
     self->f_3c = (uint8_t)1u;
-    return;
+    return eax;
 }
 
 #undef CTkMenuCtrlData_SetCursol
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuCtrlData_SetCursol_wrapper_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a12) CTkMenuCtrlData_SetCursol_wrapper_b((struct o_10141400_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13)))
+#define CTkMenuCtrlData_SetCursol_wrapper_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a12) CTkMenuCtrlData_SetCursol_wrapper_b((struct o_10141400_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13))))

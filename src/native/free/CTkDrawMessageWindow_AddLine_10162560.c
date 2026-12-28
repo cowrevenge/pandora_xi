@@ -5,16 +5,16 @@
 #include "CTkSpoolMsgBase_EnableDraw_10136560.h"
 #include "CTkSpoolMsg_EnableChatDraw_101371e0.h"
 
-void CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
-uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+uint32_t eax = in_eax;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -371,7 +371,7 @@ E_101626d6:
     *out_edi = loc_18;
     *out_ebp = loc_10;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 L_1016264d: ;
 E_1016264d:
     ebx = loc_4;

@@ -3,14 +3,14 @@
 #include "CTkMenuCtrlData_SetButtonStatus_wrapper_a_1011a430.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 
-void CTkMenuCtrlData_SetButtonStatus_wrapper_a(struct o_101190f0_0 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
+uint32_t CTkMenuCtrlData_SetButtonStatus_wrapper_a(struct o_101190f0_0 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;
@@ -38,7 +38,7 @@ L_1011a43f:;
     edx = t1;
 L_1011a452:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -17,8 +17,8 @@ void DmsgText_AppendNodeType2(uint32_t pnx_entry, struct o_102591a0_1 *self, uin
     uint32_t edx;
     struct o_102591a0_7 *t1;
     uint32_t t2;
-    uint32_t t3;
-    struct o_10003710_v50 *t4;
+    uintptr_t t3;
+    struct o_10003710_v53 *t4;
     uintptr_t t5;
     uintptr_t t6;
     switch (pnx_entry)
@@ -70,8 +70,8 @@ E_102591a0:;
 E_102591d1:;
     *out_eax = (uintptr_t)((struct o_10018310_3 *)eax);
     *out_edx = edx;
-    t3 = (uint32_t)((uint32_t)(DmsgText_Append((struct o_10259120_0 *)self, ((struct o_10018310_3 *)eax), out_edx), 0u));
-    t4 = ((struct o_10003710_v50 *)(*out_ecx));
+    t3 = DmsgText_Append((struct o_10259120_0 *)self, ((struct o_10018310_3 *)eax), out_edx);
+    t4 = ((struct o_10003710_v53 *)(*out_ecx));
     t5 = (*out_edx);
     self->f_0 = 1u;
     *out_edx = t5;

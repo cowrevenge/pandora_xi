@@ -106,7 +106,7 @@ E_101bb6cd:
 E_101bb6d7:
     xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-76))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x54u);
-    t8 = (uint32_t)(uintptr_t)((FsWordCompletion_CountSupported(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t8 = (uint32_t)(uintptr_t)((FsWordCompletion_CountSupported(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t9 = (*out_edx);
     if (xi_ld32(self + (528)) == 0u)
     {

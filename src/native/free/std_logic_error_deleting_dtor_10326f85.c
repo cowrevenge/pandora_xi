@@ -21,7 +21,7 @@ uintptr_t std_logic_error_deleting_dtor(void *self, uint32_t arg1, uint32_t in_e
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;

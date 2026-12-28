@@ -6,23 +6,23 @@
 /* not converted yet: forward_to_CTkMenuResource_dtor_stub */
 #ifdef XI_JUDGE32
 #include "forward_to_CTkMenuResource_dtor_stub_10161150.h"
-#define forward_to_CTkMenuResource_dtor_stub(a0, a1, a2) (forward_to_CTkMenuResource_dtor_stub)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2))
+#define forward_to_CTkMenuResource_dtor_stub(a0, a1, a2) ((uintptr_t)(uint32_t)(forward_to_CTkMenuResource_dtor_stub)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2)))
 #else
-extern void forward_to_CTkMenuResource_dtor_stub(uintptr_t, uintptr_t, uintptr_t);
+extern uintptr_t forward_to_CTkMenuResource_dtor_stub(uintptr_t, uintptr_t, uintptr_t);
 #endif
 uintptr_t CTkMenuResourceSubA_deleting_dtor(struct o_10161130_0 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)(forward_to_CTkMenuResource_dtor_stub((uintptr_t)self, eax, edx), 0u));
+    t1 = ((uint32_t)forward_to_CTkMenuResource_dtor_stub((uintptr_t)self, eax, edx));
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (!(arg1 & 1u))

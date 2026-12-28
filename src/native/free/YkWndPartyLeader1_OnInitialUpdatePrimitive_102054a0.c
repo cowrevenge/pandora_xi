@@ -45,7 +45,7 @@ void YkWndPartyLeader1_OnInitialUpdatePrimitive(struct o_102054a0_0 *self, uintp
     *out_edi = arg1;
     *out_edx = edx;
     t4 = self->f_8;
-    ((XI_AT(-20) CTkMenuCtrlData_set_button_state((struct o_1011a400_0 *)t4, arg1, loc_c, out_eax, out_ecx, out_edx)), (*out_eax));
+    ((XI_AT(-20) CTkMenuCtrlData_set_button_state((struct o_1011adb0_0 *)t4, arg1, loc_c, out_eax, out_ecx, out_edx)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (((int32_t)arg3) < 0)
@@ -60,12 +60,12 @@ void YkWndPartyLeader1_OnInitialUpdatePrimitive(struct o_102054a0_0 *self, uintp
     t7 = XI_CALL_AT(-8, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)0xeu, (uintptr_t)arg3);
     t8 = (*out_edx);
     *out_edi = arg1;
-    ((XI_AT(-20) CTkMenuCtrlData_SetButtonHelpString((struct o_1011a400_0 *)self->f_8, arg1, t7, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_edx)), (*out_eax));
+    ((XI_AT(-20) CTkMenuCtrlData_SetButtonHelpString((struct o_1011adb0_0 *)self->f_8, arg1, t7, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_edx)), (*out_eax));
     *out_edi = in_edi;
     return;
 L_102054ef:;
     *out_edi = arg1;
-    ((XI_AT(-20) CTkMenuCtrlData_SetButtonHelpString((struct o_1011a400_0 *)self->f_8, arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_edx)), (*out_eax));
+    ((XI_AT(-20) CTkMenuCtrlData_SetButtonHelpString((struct o_1011adb0_0 *)self->f_8, arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_edx)), (*out_eax));
     *out_edi = in_edi;
     return;
 }

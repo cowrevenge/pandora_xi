@@ -26,9 +26,9 @@ double d119;
     double d157;
     double d88;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_14;
     uint32_t loc_1c;
@@ -501,7 +501,7 @@ E_100884dc:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t151 = (XiAtelBuff_do_HaveActiveWindow((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t151 = (XiAtelBuff_do_HaveActiveWindow((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t152 = (*out_ecx);
     t153 = (*out_edx);
     eax = t151;
@@ -573,7 +573,7 @@ E_10088545:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t159 = (XiAtelBuff_do_HaveActiveWindow_a((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t159 = (XiAtelBuff_do_HaveActiveWindow_a((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t160 = (*out_ecx);
     t161 = (*out_edx);
     eax = t159;
@@ -750,7 +750,7 @@ E_10088689:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t109 = (XiAtelBuff_do_HaveActiveWindow_a((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t109 = (XiAtelBuff_do_HaveActiveWindow_a((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t110 = (*out_ecx);
     t111 = (*out_edx);
     eax = t109;
@@ -770,7 +770,7 @@ E_10088695:
     *out_ebx = 0u;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t112 = (input_action_check_wrapper((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t112 = (input_action_check_wrapper((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t113 = (*out_ecx);
     t114 = (*out_edx);
     eax = t112;

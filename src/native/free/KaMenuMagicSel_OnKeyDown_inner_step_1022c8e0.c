@@ -3,12 +3,12 @@
 #include "KaMenuMagicSel_OnKeyDown_inner_step_1022c8e0.h"
 #include "KaMenuMagicSel_OnKeyDown_inner_step_inner_step_1022c690.h"
 
-void KaMenuMagicSel_OnKeyDown_inner_step(unsigned char *self, uint32_t in_df, uint32_t in_esi, uint32_t pnx_sp0_src)
+uint32_t KaMenuMagicSel_OnKeyDown_inner_step(unsigned char *self, uint32_t in_df, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t cf;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -94,7 +94,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             (KaMenuMagicSel_OnKeyDown_inner_step_inner_step((unsigned char *)(uintptr_t)(uintptr_t)(self), t5, t4, t3), 0u);
         }
     }
-    return;
+    return (uint32_t)(eax);
 L_1022c8fb: ;
     ecx = 0u;
     goto L_1022c8fd;

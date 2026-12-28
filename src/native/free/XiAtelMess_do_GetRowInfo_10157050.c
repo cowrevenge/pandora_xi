@@ -1,6 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10157050 */
 #define XI_TYPED
 #include "XiAtelMess_do_GetRowInfo_10157050.h"
+#include "DmsgText_GetRowInfo_10257ca0.h"
+#include "XiAtelMess_do_FileMngFindFileNumKind1_101c5b30.h"
 
 /* not converted yet: TargetMenu_do_GetEntryPtr_method */
 #ifdef XI_JUDGE32
@@ -26,18 +28,6 @@ extern void TargetMenu_do_GetEntryPtr_method(uintptr_t, uintptr_t, uintptr_t, ui
 extern uintptr_t XiAtelMess_do_readFile(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define XiAtelMess_do_readFile(sp, ...) (XiAtelMess_do_readFile)(__VA_ARGS__)
 #endif
-/* not converted yet: XiAtelMess_do_FileMngFindFileNumKind1 */
-#ifdef XI_JUDGE32
-#include "XiAtelMess_do_FileMngFindFileNumKind1_101c5b30.h"
-#ifdef XI_STACK
-#define XiAtelMess_do_FileMngFindFileNumKind1(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10) ((uintptr_t)(uint32_t)(XiAtelMess_do_FileMngFindFileNumKind1)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
-#else
-#define XiAtelMess_do_FileMngFindFileNumKind1(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10) ((uintptr_t)(uint32_t)(XiAtelMess_do_FileMngFindFileNumKind1)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
-#endif
-#else
-extern uintptr_t XiAtelMess_do_FileMngFindFileNumKind1(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define XiAtelMess_do_FileMngFindFileNumKind1(sp, ...) (XiAtelMess_do_FileMngFindFileNumKind1)(__VA_ARGS__)
-#endif
 /* not converted yet: DmsgText_do_GetRowInfo_shared_step */
 #ifdef XI_JUDGE32
 #include "DmsgText_do_GetRowInfo_shared_step_101c5b90.h"
@@ -45,23 +35,16 @@ extern uintptr_t XiAtelMess_do_FileMngFindFileNumKind1(uint32_t, uintptr_t, uint
 #else
 extern uintptr_t DmsgText_do_GetRowInfo_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #endif
-/* not converted yet: DmsgText_GetRowInfo */
-#ifdef XI_JUDGE32
-#include "DmsgText_GetRowInfo_10257ca0.h"
-#define DmsgText_GetRowInfo(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(DmsgText_GetRowInfo)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#else
-extern uintptr_t DmsgText_GetRowInfo(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
 /* not converted yet: XiAtelMess_do_InvertBytes */
 #ifdef XI_JUDGE32
 #include "XiAtelMess_do_InvertBytes_10257d00.h"
 #ifdef XI_STACK
-#define XiAtelMess_do_InvertBytes(sp, a0, a1, a2, a3, a5, a6) (XiAtelMess_do_InvertBytes)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define XiAtelMess_do_InvertBytes(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(XiAtelMess_do_InvertBytes)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #else
-#define XiAtelMess_do_InvertBytes(sp, a0, a1, a2, a3, a5, a6) (XiAtelMess_do_InvertBytes)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define XiAtelMess_do_InvertBytes(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(XiAtelMess_do_InvertBytes)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #endif
 #else
-extern void XiAtelMess_do_InvertBytes(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+extern uintptr_t XiAtelMess_do_InvertBytes(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiAtelMess_do_InvertBytes(sp, ...) (XiAtelMess_do_InvertBytes)(__VA_ARGS__)
 #endif
 uint32_t XiAtelMess_do_GetRowInfo(uint32_t pnx_entry, struct o_10157050_1 *self, struct o_10156fd0_1 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10157050_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
@@ -91,7 +74,7 @@ uint32_t XiAtelMess_do_GetRowInfo(uint32_t pnx_entry, struct o_10157050_1 *self,
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t loc_4;
     uintptr_t loc_8;
     uintptr_t loc_c;
@@ -104,7 +87,7 @@ uint32_t XiAtelMess_do_GetRowInfo(uint32_t pnx_entry, struct o_10157050_1 *self,
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
     struct o_10156fd0_v11 *t9;
@@ -174,7 +157,7 @@ E_10157050:;
     l_c = in_edi;
     l_10 = 0u;
     *out_edx = in_edx;
-    t1 = ((struct o_10157050_12 *)DmsgText_do_GetRowInfo_shared_step((uintptr_t)(&self->f_860), 0u, (uintptr_t)(&self->f_860), (uint32_t)edx, &pnx_callee_ecx, out_edx));
+    t1 = ((struct o_10157050_12 *)DmsgText_do_GetRowInfo_shared_step((uintptr_t)(&self->f_860), 0u, (uintptr_t)(&self->f_860), edx, &pnx_callee_ecx, out_edx));
     t2 = (*out_edx);
     if (t1 != 0)
     {
@@ -196,7 +179,7 @@ E_10157074:;
     l_14 = (uintptr_t)(&a_8);
     self->f_874 = 0xffffffffu;
     self->f_878 = arg2;
-    DmsgText_GetRowInfo((uintptr_t)(&self->f_810), (uintptr_t)(&a_8), arg2, out_edx);
+    DmsgText_GetRowInfo((struct o_10257ca0_0 *)(&self->p_810), &a_8, arg2, out_edx);
     t3 = self->f_86c;
     l_10 = t3;
     l_14 = arg2;
@@ -226,9 +209,9 @@ E_101570b1:;
     l_10 = 0u;
     *out_eax = (uintptr_t)((struct o_10157050_12 *)eax);
     *out_edx = edx;
-    t6 = ((uint32_t)XiAtelMess_do_FileMngFindFileNumKind1(-20, 0x0u, (uintptr_t)(&self->f_860), 0u, in_edi, in_esi, in_esi, out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t6 = (XI_AT(-20) XiAtelMess_do_FileMngFindFileNumKind1(0u, (struct o_101c5b30_1 *)(&self->f_860), 0u, in_edi, in_esi, (struct o_101c5b30_1 *)in_esi, out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t7 = (*out_edx);
-    if (t6 == 0u)
+    if (t6 == 0)
     {
         edx = t7;
     }
@@ -242,7 +225,7 @@ E_101570b1:;
         l_10 = t10;
         l_14 = (uintptr_t)t9;
         *out_edx = t10;
-        (XiAtelMess_do_InvertBytes(-24, (uintptr_t)(&self->f_810), (uintptr_t)t9, t10, eax, &pnx_callee_ecx, out_edx), 0u);
+        (XiAtelMess_do_InvertBytes(-24, (uintptr_t)(&self->p_810), (uintptr_t)t9, t10, eax, &pnx_callee_ecx, out_edx), 0u);
         t11 = (*out_edx);
         edx = t11;
     }
@@ -267,9 +250,7 @@ E_101570f3:;
 
 #undef TargetMenu_do_GetEntryPtr_method
 #undef XiAtelMess_do_readFile
-#undef XiAtelMess_do_FileMngFindFileNumKind1
 #undef DmsgText_do_GetRowInfo_shared_step
-#undef DmsgText_GetRowInfo
 #undef XiAtelMess_do_InvertBytes
 #undef a_8
 #undef l_10

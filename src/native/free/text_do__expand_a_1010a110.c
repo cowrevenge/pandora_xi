@@ -14,7 +14,7 @@
 extern uintptr_t GNString__expand(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define GNString__expand(sp, ...) (GNString__expand)(__VA_ARGS__)
 #endif
-void text_do__expand_a(struct o_1010a030_0 *self, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uint32_t text_do__expand_a(struct o_1010a030_0 *self, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -25,7 +25,7 @@ void text_do__expand_a(struct o_1010a030_0 *self, uint32_t arg2, uint32_t in_af,
     uintptr_t pnx_callee_esi = 0u;
     double d1;
     double d2;
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t edx;
     uintptr_t t3;
     uintptr_t t4;
@@ -67,7 +67,7 @@ L_1010a166:;
     t3 = GNString__expand(-8, 0x0u, (uintptr_t)self, edx, in_af, in_cf, in_df, eax, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t4 = (*out_edx);
     *out_edx = t4;
-    return;
+    return (uint32_t)eax;
 }
 
 #undef GNString__expand

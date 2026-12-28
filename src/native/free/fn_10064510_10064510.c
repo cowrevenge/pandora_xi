@@ -20,11 +20,11 @@ unsigned af;
     double d9;
     uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     uint32_t loc_14;
     uint32_t loc_1c;
@@ -164,7 +164,7 @@ E_10064569:
         *out_ecx = ecx;
         *out_edx = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-        t3 = (script_eval_logical_expression_shared_step_c(t2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t3 = (script_eval_logical_expression_shared_step_c(t2, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         if ((uint8_t)t3 == 0u)
@@ -300,7 +300,7 @@ E_10064593:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x30u;
-    t13 = (script_eval_logical_expression_shared_step_b(loc_34, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t13 = (script_eval_logical_expression_shared_step_b(loc_34, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if ((uint8_t)t13 == 0u)
@@ -319,7 +319,7 @@ E_1006459f:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x30u;
-    t16 = (fn_100644a0(edx, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = fn_100644a0(edx, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t17 = (*out_ecx);
     t18 = (*out_edx);
     eax = t16;

@@ -13,7 +13,7 @@ uint32_t XiSkeletonActor_XiSkeletonActor_GetResCount(uint32_t pnx_entry, struct 
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x48u;
 uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t edi;
     uint32_t edx;
     uint32_t esi;
@@ -257,7 +257,7 @@ E_100ce836:
             *out_eax = eax;
             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-            t11 = (YmResourceFile_FindFile(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t11 = (YmResourceFile_FindFile(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t12 = (*out_edx);
             if (t11 == 0u) goto L_100ce855;
             eax = t11;
@@ -366,7 +366,7 @@ E_100ce8d3:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x38u;
-    t23 = (YmResourceFile_FindFile(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t23 = (YmResourceFile_FindFile(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t24 = (*out_edx);
     if (t23 == 0u)
     {
@@ -473,7 +473,7 @@ E_100ce96c:
             *out_eax = eax;
             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-            t33 = (YmResourceFile_FindFile(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t33 = (YmResourceFile_FindFile(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t34 = (*out_edx);
             if (t33 == 0u)
             {

@@ -35,21 +35,21 @@ uintptr_t CMoSchedularTask_Interpret_inner_step(uint32_t pnx_entry, struct o_100
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
-    uint32_t eax;
+    uint32_t eax = (uint32_t)(*out_eax);
     uintptr_t edx;
     uintptr_t t1;
-    struct o_100617b0_v36 *t10;
+    struct o_100617b0_v37 *t10;
     uintptr_t t11;
     uintptr_t t12;
     struct o_102684d0_v17 **t13;
     uint32_t t2;
     uint32_t t3;
-    struct o_100617b0_v27 **t4;
+    struct o_100617b0_v28 **t4;
     uint32_t t5;
-    struct o_100617b0_v27 *t6;
+    struct o_100617b0_v28 *t6;
     uintptr_t t7;
     uintptr_t t8;
-    struct o_100617b0_v36 **t9;
+    struct o_100617b0_v37 **t9;
     switch (pnx_entry)
     {
         case 1:
@@ -85,13 +85,13 @@ E_100617b0:;
         edx = t3;
     E_100617e8:;
         *out_eax = eax;
-        t4 = (forward_to_YmAttachments_GetCaster_stub(-8, eax, &pnx_callee_ecx, out_edx), (struct o_100617b0_v27 **)0);
+        t4 = (forward_to_YmAttachments_GetCaster_stub(-8, eax, &pnx_callee_ecx, out_edx), (struct o_100617b0_v28 **)0);
         t5 = self->f_78;
         *out_edx = (uintptr_t)(*t4);
         t6 = *t4;
         t7 = XI_CALL_AT(-4, (uintptr_t)t6->f_64, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)t5);
         t8 = (*out_edx);
-        t9 = (forward_to_YmAttachments_GetCaster_stub(-8, eax, &pnx_callee_ecx, out_edx), (struct o_100617b0_v36 **)0);
+        t9 = (forward_to_YmAttachments_GetCaster_stub(-8, eax, &pnx_callee_ecx, out_edx), (struct o_100617b0_v37 **)0);
         *out_edx = (uintptr_t)(*t9);
         t10 = *t9;
         t11 = XI_CALL_AT(-4, (uintptr_t)t10->f_7c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t9, (uintptr_t)arg5);

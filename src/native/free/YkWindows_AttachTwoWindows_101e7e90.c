@@ -3,7 +3,7 @@
 #include "YkWindows_AttachTwoWindows_101e7e90.h"
 #include "CTkMenuMng_CTkMenuMng_OpenDrawMenu_1015e530.h"
 
-void YkWindows_AttachTwoWindows(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t YkWindows_AttachTwoWindows(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -13,7 +13,7 @@ void YkWindows_AttachTwoWindows(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ed
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t loc_4;
     uint32_t t1;
@@ -45,5 +45,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = (CTkMenuMng_CTkMenuMng_OpenDrawMenu(0u, XI_CAST(struct CTkMenuMng *, 0x10621838u), t3, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), t3, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t6 = (*out_edx);
     *out_edx = t6;
-    return;
+    return (uint32_t)(eax);
 }

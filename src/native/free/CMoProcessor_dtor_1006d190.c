@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "CMoProcessor_dtor_1006d190.h"
 
-void CMoProcessor_dtor(struct x_KzFQuat *arg1, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uint32_t CMoProcessor_dtor(struct x_KzFQuat *arg1, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uintptr_t ebp;
     uint32_t ebx;
     uintptr_t ecx;
@@ -37,7 +37,7 @@ L_1006d1b7:;
         x0 = (double)g_1032c140;
     }
     eax = 4u;
-    edx = (uintptr_t)((struct o_10003710_v50 *)ebp);
+    edx = (uintptr_t)((struct o_10003710_v53 *)ebp);
     x0 = xi_fr(pnx_fcw, ((double)g_1032961c) / x0);
 L_1006d1db:;
     d1 = xi_fr(pnx_fcw, x0 * ((double)(*((float *)edx))));
@@ -60,7 +60,7 @@ L_1006d1f4:;
     {
         eax = 0u;
         ecx = (uintptr_t)((struct o_10045800_v28 *)edi);
-        edx = (uintptr_t)((struct o_10003710_v50 *)ebp);
+        edx = (uintptr_t)((struct o_10003710_v53 *)ebp);
         x1 = (double)((struct o_10045800_v30 *)esi)->f_0;
     L_1006d200:;
         if (eax == loc_10)
@@ -94,15 +94,15 @@ L_1006d1f4:;
     }
     if (((int32_t)(((uint32_t)ecx) + 1u)) < 4)
     {
-        ebp = (uintptr_t)((struct o_10003710_v50 *)edx);
+        ebp = (uintptr_t)((struct o_10003710_v53 *)edx);
         loc_10 = ((uint32_t)ecx) + 1u;
         ecx = ((uint32_t)ecx) + 1u;
         loc_8 = (uintptr_t)((((struct o_10045800_v23 *)loc_8) + (1)));
         loc_c = (uint32_t)loc_c + 0x14u;
         goto L_1006d1af;
     }
-    *out_edx = (uintptr_t)((struct o_10003710_v50 *)edx);
-    return;
+    *out_edx = (uintptr_t)((struct o_10003710_v53 *)edx);
+    return eax;
 L_1006d1af:;
     esi = loc_c;
     goto L_1006d1b7;

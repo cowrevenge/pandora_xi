@@ -48,14 +48,14 @@ uint32_t cmd_focustarget(uint32_t pnx_entry, uint32_t arg3, uintptr_t in_af, uin
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_1007eb60_v93 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_1007eb60_v96 *)(uintptr_t)(xi_my + (-16)))
 #define l_8 (*(struct o_1006bba0_0 *)(uintptr_t)(xi_my + (-8)))
 #else
     uintptr_t l_20;
     uint32_t l_1c;
     uintptr_t l_18;
     uintptr_t l_14;
-    struct o_1007eb60_v93 l_10;
+    struct o_1007eb60_v96 l_10;
     struct o_1006bba0_0 l_8;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
@@ -65,8 +65,8 @@ uint32_t cmd_focustarget(uint32_t pnx_entry, uint32_t arg3, uintptr_t in_af, uin
     uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;
-    uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t eax = (*out_eax);
+    uintptr_t edx = (*out_edx);
     uint32_t loc_c;
     uintptr_t t1;
     uintptr_t t10;
@@ -79,44 +79,44 @@ uint32_t cmd_focustarget(uint32_t pnx_entry, uint32_t arg3, uintptr_t in_af, uin
     struct o_10003710_t3 *t6;
     uintptr_t t7;
     uintptr_t t8;
-    struct o_1000da80_t3 *t9;
+    struct o_1007eb60_v45 *t9;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_1007eb60_15 *)(*out_eax));
+            eax = (*out_eax);
             edx = (*out_edx);
             goto E_1007eb7e;
         case 2:
-            eax = (uintptr_t)((struct o_1007eb60_15 *)(*out_eax));
+            eax = (*out_eax);
             edx = (*out_edx);
             goto E_1007eb82;
         case 3:
-            eax = (uintptr_t)((struct o_1007eb60_15 *)(*out_eax));
+            eax = (*out_eax);
             edx = (*out_edx);
             loc_c = (uint32_t)(*(&l_10.f_4));
             goto E_1007eb93;
         case 4:
-            eax = (uintptr_t)((struct o_1007eb60_15 *)(*out_eax));
+            eax = (*out_eax);
             edx = (*out_edx);
             goto E_1007ebab;
         case 5:
-            eax = (uintptr_t)((struct o_1007eb60_15 *)(*out_eax));
+            eax = (*out_eax);
             edx = (*out_edx);
             goto E_1007ebb1;
         case 6:
-            eax = (uintptr_t)((struct o_1007eb60_15 *)(*out_eax));
+            eax = (*out_eax);
             edx = (*out_edx);
             goto E_1007ebc4;
         case 7:
-            eax = (uintptr_t)((struct o_1007eb60_15 *)(*out_eax));
+            eax = (*out_eax);
             edx = (*out_edx);
             goto E_1007ebdf;
         case 8:
-            eax = (uintptr_t)((struct o_1007eb60_15 *)(*out_eax));
+            eax = (*out_eax);
             edx = (*out_edx);
             goto E_1007ebe9;
         case 9:
-            eax = (uintptr_t)((struct o_1007eb60_15 *)(*out_eax));
+            eax = (*out_eax);
             edx = (*out_edx);
             loc_c = (uint32_t)(*(&l_10.f_4));
             goto E_1007ebf9;
@@ -129,7 +129,7 @@ E_1007eb60:;
     l_18 = t1;
     *out_eax = (uintptr_t)(&l_8);
     *out_edx = t1;
-    t2 = ((uint32_t)cmd_do_gcGroupLookStart(-28, g_103551e0, t1, (uintptr_t)(&l_8), in_cf, in_df, eax, in_ebp, in_edi, (uint32_t)edx, out_eax, &pnx_callee_ecx, out_edx));
+    t2 = ((uint32_t)cmd_do_gcGroupLookStart(-28, g_103551e0, t1, (uintptr_t)(&l_8), in_cf, in_df, eax, in_ebp, in_edi, edx, out_eax, &pnx_callee_ecx, out_edx));
     t3 = (*out_edx);
     if (((uint8_t)t2) == 0u)
     {
@@ -154,7 +154,7 @@ E_1007eb82:;
 E_1007eb93:;
     *out_eax = eax;
     *out_edx = edx;
-    t9 = (CTkInputCtrl_CTkInputCtrl_get_ptr_isJustMove(g_1057876c, out_eax), (struct o_1000da80_t3 *)0);
+    t9 = (CTkInputCtrl_CTkInputCtrl_get_ptr_isJustMove(g_1057876c, out_eax), ((struct o_1007eb60_v45 *)(*out_eax)));
     t10 = (*out_edx);
     l_8.f_0 = t9->f_0;
     if (t9->f_4 == 0u)

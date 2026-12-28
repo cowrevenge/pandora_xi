@@ -63,7 +63,7 @@ E_10078170:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x224u);
 
-    t2 = (XiFileManager_getVersionString(t1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (XiFileManager_getVersionString(t1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
@@ -118,7 +118,7 @@ E_10078194:
         t4 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x224u);
 
-        t5 = (XiFileManager_getVersionString(t4, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t5 = (XiFileManager_getVersionString(t4, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t6 = (*out_ecx);
         eax = t5;
         ecx = t6;

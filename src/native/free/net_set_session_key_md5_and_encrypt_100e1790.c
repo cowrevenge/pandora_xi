@@ -14,24 +14,24 @@ extern void MD5Init(uintptr_t);
 #ifdef XI_JUDGE32
 #include "MD5Update_100ddec0.h"
 #ifdef XI_STACK
-#define MD5Update(sp, a0, a1, a2, a3, a4, a5, a6, a8) (MD5Update)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8))
+#define MD5Update(sp, a0, a1, a2, a3, a4, a5, a6, a8) ((uintptr_t)(uint32_t)(MD5Update)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8)))
 #else
-#define MD5Update(sp, a0, a1, a2, a3, a4, a5, a6, a8) (MD5Update)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8))
+#define MD5Update(sp, a0, a1, a2, a3, a4, a5, a6, a8) ((uintptr_t)(uint32_t)(MD5Update)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8)))
 #endif
 #else
-extern void MD5Update(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t MD5Update(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define MD5Update(sp, ...) (MD5Update)(__VA_ARGS__)
 #endif
 /* not converted yet: MD5Final */
 #ifdef XI_JUDGE32
 #include "MD5Final_100ddf60.h"
 #ifdef XI_STACK
-#define MD5Final(sp, a0, a1, a2, a4, a5, a6) (MD5Final)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define MD5Final(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(MD5Final)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #else
-#define MD5Final(sp, a0, a1, a2, a4, a5, a6) (MD5Final)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define MD5Final(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(MD5Final)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #endif
 #else
-extern void MD5Final(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+extern uintptr_t MD5Final(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define MD5Final(sp, ...) (MD5Final)(__VA_ARGS__)
 #endif
 uint32_t net_set_session_key_md5_and_encrypt(struct o_100e1790_0 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
@@ -48,7 +48,7 @@ uint32_t net_set_session_key_md5_and_encrypt(struct o_100e1790_0 *arg1, uint32_t
 #define l_74 (*(uintptr_t *)(uintptr_t)(xi_my + (-116)))
 #define l_70 (*(uint32_t *)(uintptr_t)(xi_my + (-112)))
 #define l_6c (*(uint32_t *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct o_n8528 *)(uintptr_t)(xi_my + (-104)))
+#define l_68 (*(struct o_n7309 *)(uintptr_t)(xi_my + (-104)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
@@ -64,7 +64,7 @@ uint32_t net_set_session_key_md5_and_encrypt(struct o_100e1790_0 *arg1, uint32_t
     uintptr_t l_74;
     uint32_t l_70;
     uint32_t l_6c;
-    struct o_n8528 l_68;
+    struct o_n7309 l_68;
     uint32_t l_10;
     uint32_t l_c;
     uint32_t l_8;
@@ -73,7 +73,7 @@ uint32_t net_set_session_key_md5_and_encrypt(struct o_100e1790_0 *arg1, uint32_t
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t t1;
-    uint32_t t10;
+    uintptr_t t10;
     uintptr_t t11;
     uint32_t t2;
     uint32_t t3;
@@ -82,7 +82,7 @@ uint32_t net_set_session_key_md5_and_encrypt(struct o_100e1790_0 *arg1, uint32_t
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    struct o_100e1790_v30 *t9;
+    uintptr_t t9;
     l_6c = (uint32_t)in_esi;
     if (arg1 != 0)
     {
@@ -100,10 +100,10 @@ L_100e17a3:;
     l_7c = (uintptr_t)(&arg1->f_1e8c);
     l_80 = (uintptr_t)(&l_68);
     *out_ecx = (uintptr_t)(&l_68);
-    t3 = (MD5Update(-128, (uintptr_t)(&l_68), (uintptr_t)(&arg1->f_1e8c), 0x14u, 0u, 0u, in_edi, in_esi, out_edx), 0u);
+    t3 = ((uint32_t)MD5Update(-128, (uintptr_t)(&l_68), (uintptr_t)(&arg1->f_1e8c), 0x14u, 0u, 0u, in_edi, in_esi, out_edx));
     t4 = (*out_ecx);
     l_84 = (uintptr_t)(&l_68);
-    *out_eax = (MD5Final(-124, (uintptr_t)(&l_68), in_edi, in_esi, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    *out_eax = ((uint32_t)MD5Final(-124, (uintptr_t)(&l_68), in_edi, in_esi, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t5 = l_10;
     t6 = l_c;
     t7 = l_4;
@@ -114,15 +114,15 @@ L_100e17a3:;
     arg1->f_1e88 = t8;
     l_88 = (uintptr_t)c_100e1820;
     l_8c = (uintptr_t)arg1;
-    l_90 = (uintptr_t)arg1->f_0;
+    l_90 = arg1->f_0;
     t9 = arg1->f_0;
     arg1->f_1e98 = t7;
-    *out_eax = (uintptr_t)t9;
-    t10 = ((XI_AT(-144) net_socket_set_nonblocking_with_callback(0u, (struct o_100d8a20_1 *)t9, (uintptr_t)arg1, (uintptr_t)c_100e1820, (uint32_t)in_edi, (uint32_t)in_esi, (uint32_t)in_edi, out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+    *out_eax = t9;
+    t10 = ((XI_AT(-144) net_socket_set_nonblocking_with_callback(0u, (struct o_100d8a20_1 *)t9, (uintptr_t)arg1, (uintptr_t)c_100e1820, (uint32_t)in_edi, (uint32_t)in_esi, (uint32_t)in_edi, out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
     t11 = (*out_edx);
     arg1->f_4 = arg2;
     arg1->f_8 = (uint16_t)((uint16_t)arg3);
-    return (t10 & 0xffffff00u) | 1u;
+    return ((uint32_t)t10 & 0xffffff00u) | 1u;
     return 0u;
 }
 

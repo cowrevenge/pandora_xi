@@ -428,7 +428,7 @@ E_1024f8c9:
                 d51 = xi_fr(pnx_fcw, d50 / (double)xi_ldf32(XI_PTR(unsigned char *, edx) + (36)));
                 arg_0x4 = xi_as_u32((float)((float)d51));
                 pnx_esp = pnx_sp0_src - 0x30u;
-                t52 = (Chn_GetSubIndex(XI_CAST(uint32_t *, t49), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t52 = (Chn_GetSubIndex(XI_CAST(uint32_t *, t49), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 eax = t52;
 E_1024f8de:
                 xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));

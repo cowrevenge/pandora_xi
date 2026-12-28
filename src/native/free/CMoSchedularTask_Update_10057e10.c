@@ -27,7 +27,7 @@ double d10;
     double d9;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_8;
     uint32_t t1;
     uint32_t t13;

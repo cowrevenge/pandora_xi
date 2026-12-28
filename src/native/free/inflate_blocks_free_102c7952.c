@@ -14,7 +14,7 @@
 extern void inflate_blocks_reset(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define inflate_blocks_reset(sp, ...) (inflate_blocks_reset)(__VA_ARGS__)
 #endif
-void inflate_blocks_free(struct o_10221d10_0 *param_1, struct o_100722c0_v179 *param_2, struct o_102c3d20_v11 *in_edi, struct o_102c7952_3 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void inflate_blocks_free(struct o_10221d10_0 *param_1, struct o_100722c0_v180 *param_2, struct o_102c3d20_v11 *in_edi, struct o_102c7952_3 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     *out_eax = (inflate_blocks_reset(-16, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)in_edi, (uintptr_t)in_esi, 0u, (uintptr_t)in_edi, (uint32_t)(*out_edx), (uintptr_t)in_esi, out_eax, out_edx), (uint32_t)(*out_eax));
@@ -28,4 +28,4 @@ void inflate_blocks_free(struct o_10221d10_0 *param_1, struct o_100722c0_v179 *p
 #undef inflate_blocks_reset
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define inflate_blocks_free(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) inflate_blocks_free((struct o_10221d10_0 *)(uintptr_t)(a0), (struct o_100722c0_v179 *)(uintptr_t)(a1), (struct o_102c3d20_v11 *)(uintptr_t)(a2), (struct o_102c7952_3 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define inflate_blocks_free(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) inflate_blocks_free((struct o_10221d10_0 *)(uintptr_t)(a0), (struct o_100722c0_v180 *)(uintptr_t)(a1), (struct o_102c3d20_v11 *)(uintptr_t)(a2), (struct o_102c7952_3 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

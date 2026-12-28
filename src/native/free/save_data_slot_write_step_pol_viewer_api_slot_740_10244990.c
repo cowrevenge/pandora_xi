@@ -49,8 +49,8 @@ uint32_t save_data_slot_write_step_pol_viewer_api_slot_740(uint32_t pnx_entry, v
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edi;
-    uintptr_t edx;
-    uint32_t esi;
+    uintptr_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_114;
     uint32_t loc_118;
     uint32_t t1;

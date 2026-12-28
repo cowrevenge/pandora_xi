@@ -16,7 +16,7 @@ uint32_t KaMenuAbilitySel_make_ability_index(uint32_t pnx_entry, unsigned char *
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -41,7 +41,7 @@ E_10223c90:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = (known_abilities_bits_get((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (known_abilities_bits_get((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     if (t1 != 0u)
     {
         eax = t1;

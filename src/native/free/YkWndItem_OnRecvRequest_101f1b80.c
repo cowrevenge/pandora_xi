@@ -25,7 +25,7 @@ uint32_t YkWndItem_OnRecvRequest(uint32_t param_1, uint32_t edx, uintptr_t in_eb
         return (uint32_t)(*out_eax);
     }
     *out_ecx = g_10621808;
-    uint32_t eax = (CTkItemData_RemoveItemDataALL(-4, 0x0u, (*out_ecx), in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    uint32_t eax = (CTkItemData_RemoveItemDataALL(-4, 0x0u, (*out_ecx), in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
     *out_eax = eax;
     *out_edx = (uint32_t)(*out_edx);
     return eax;

@@ -17,7 +17,7 @@ uint32_t StChannelItem_Load(uint32_t pnx_entry, struct o_10250dd0_1 *arg1, uintp
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
@@ -69,7 +69,7 @@ E_10250dee:;
     *out_eax = (uintptr_t)arg1;
     *out_edx = in_edx;
     t2 = g_10662dcc;
-    t3 = ((XI_AT(-68) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)t2, arg2, 0u, (uintptr_t)arg1, (uintptr_t)c_10250ee0, (uintptr_t)c_10250e30, (uintptr_t)c_10250ee0, (uintptr_t)c_10250e30)), 0u);
+    t3 = (XI_AT(-68) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)t2, arg2, 0u, (uintptr_t)arg1, (uintptr_t)c_10250ee0, (uintptr_t)c_10250e30, (uintptr_t)c_10250ee0, (uintptr_t)c_10250e30));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (((int32_t)t3) >= 0)

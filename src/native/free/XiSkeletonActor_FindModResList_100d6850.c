@@ -16,7 +16,7 @@ void XiSkeletonActor_FindModResList(uint32_t pnx_entry, unsigned char *self, uin
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -93,7 +93,7 @@ E_100d68a7:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(12))));
     pnx_esp = pnx_sp0_src - 0x10u;
-    t3 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_find_model_resource_ids(0u, (struct XiSkeletonActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(12)), eax, 0xffffffu, arg2, arg3, ecx, 1u, in_edi, arg4, esi, in_fswx, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x20u), eax, arg2, ecx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t3 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_find_model_resource_ids(0u, (struct XiSkeletonActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(12)), eax, 0xffffffu, arg2, arg3, ecx, 1u, in_edi, arg4, esi, in_fswx, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x20u), eax, arg2, ecx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t4 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t3) + (0)) != 0u)
     {
@@ -112,7 +112,7 @@ E_100d68c4:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x7400u));
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(16))));
     pnx_esp = pnx_sp0_src - 0x10u;
-    t5 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_find_model_resource_ids(0u, (struct XiSkeletonActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(16)), 0x7400u, 0xffffffu, arg2, arg3, arg4, 0u, in_edi, arg4, esi, in_fswx, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x20u), 0x7400u, arg2, arg4, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t5 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_find_model_resource_ids(0u, (struct XiSkeletonActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(16)), 0x7400u, 0xffffffu, arg2, arg3, arg4, 0u, in_edi, arg4, esi, in_fswx, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x20u), 0x7400u, arg2, arg4, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

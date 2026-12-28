@@ -3,7 +3,7 @@
 #include "CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a_1008a970.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-uint32_t CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a(uintptr_t self, struct o_10065250_v108 *arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a(uintptr_t self, struct o_10065250_v113 *arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t cf;
     uintptr_t eax;
@@ -67,4 +67,4 @@ L_1008a9b3:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a(a0, a1, a2, a3, a4, a5, a6) CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a((uintptr_t)(uintptr_t)(a0), (struct o_10065250_v108 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a(a0, a1, a2, a3, a4, a5, a6) CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a((uintptr_t)(uintptr_t)(a0), (struct o_10065250_v113 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

@@ -11,7 +11,7 @@ uint32_t XiModelActor_XiModelActor_Create(uint32_t pnx_entry, uint32_t arg1, uin
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

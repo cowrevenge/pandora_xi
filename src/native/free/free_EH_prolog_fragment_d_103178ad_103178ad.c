@@ -31,7 +31,7 @@ uint32_t free_EH_prolog_fragment_d_103178ad(struct o_103178ad_0 *ebp, uintptr_t 
     b = ebp->f_c;
     c = ebp->f_1c;
     d = ebp->f_18;
-    uint32_t eax = (eh_vector_destructor_cleanup(-20, 0x0u, (*out_ecx), a, b, c, d, in_esi, in_fs_base, in_ebx, in_edi, in_esi, a, b, c, d, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx), 0u);
+    uint32_t eax = (eh_vector_destructor_cleanup(-20, 0x0u, (*out_ecx), a, b, c, d, in_esi, in_fs_base, in_ebx, in_edi, in_esi, a, b, c, d, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx), (uint32_t)(*out_eax));
     *out_eax = eax;
     return eax;
     return eax;

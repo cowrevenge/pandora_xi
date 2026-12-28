@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "XiSkeletonActor_fn_100cbd90_100cbd90.h"
 
-void XiSkeletonActor_fn_100cbd90(struct o_100cbd90_0 *arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uint32_t XiSkeletonActor_fn_100cbd90(struct o_100cbd90_0 *arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     XI_ENTER
     double d1;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t edx;
     uint32_t t2;
     if (arg1 == 0)
@@ -29,7 +29,7 @@ void XiSkeletonActor_fn_100cbd90(struct o_100cbd90_0 *arg1, uint32_t in_eax, uin
     }
     eax = xi_fsw(d1, (double)g_103295d8, (*pnx_top), 0u, in_fswx) & 0x100u;
     (void)XI_CALL_AT(0, (uintptr_t)c_100cbde0, 0xfu, (uintptr_t)eax, (uintptr_t)arg1, (uintptr_t)in_edx, 0u);
-    return;
+    return eax;
 L_100cbdbc:;
     t2 = arg1->f_b2_1;
     arg1->f_b0 = (uint8_t)1u;
@@ -38,7 +38,7 @@ L_100cbdbc:;
     edx = ((in_edx & 0xffffff00u) | t2) | 1u;
 L_100cbdd2:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

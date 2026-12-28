@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "TextInputFiles_CopyRecord6x3D_101a1790.h"
 
-void TextInputFiles_CopyRecord6x3D(struct o_101a1790_0 *self, struct o_10003710_v50 *arg1, uintptr_t in_df)
+uintptr_t TextInputFiles_CopyRecord6x3D(struct o_101a1790_0 *self, struct o_10003710_v53 *arg1, uintptr_t in_df)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uintptr_t edi;
@@ -40,8 +40,8 @@ L_101a17a2:;
     t1 = ((struct o_101a1790_v1 *)eax)->f_4;
     self->f_176 = t1;
     self->f_17a = (uint8_t)((struct o_101a1790_v1 *)eax)->f_8;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_CopyRecord6x3D(a0, a1, a2) TextInputFiles_CopyRecord6x3D((struct o_101a1790_0 *)(uintptr_t)(a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))
+#define TextInputFiles_CopyRecord6x3D(a0, a1, a2) ((uint32_t)(uintptr_t)TextInputFiles_CopyRecord6x3D((struct o_101a1790_0 *)(uintptr_t)(a0), (struct o_10003710_v53 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

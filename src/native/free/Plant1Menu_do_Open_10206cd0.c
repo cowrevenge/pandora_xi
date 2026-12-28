@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10206cd0 */
 #define XI_TYPED
 #include "Plant1Menu_do_Open_10206cd0.h"
+#include "YkWndList_SetCurPos_101f7080.h"
 
 /* not converted yet: system_message_decode_and_put */
 #ifdef XI_JUDGE32
@@ -26,25 +27,13 @@ extern void system_message_decode_and_put(uint32_t, uintptr_t, uintptr_t, uintpt
 extern void YkWndItem_Open(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YkWndItem_Open(sp, ...) (YkWndItem_Open)(__VA_ARGS__)
 #endif
-/* not converted yet: YkWndList_SetCurPos */
-#ifdef XI_JUDGE32
-#include "YkWndList_SetCurPos_101f7080.h"
-#ifdef XI_STACK
-#define YkWndList_SetCurPos(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a16, a17, a18, a19) (YkWndList_SetCurPos)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19))
-#else
-#define YkWndList_SetCurPos(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a16, a17, a18, a19) (YkWndList_SetCurPos)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19))
-#endif
-#else
-extern void YkWndList_SetCurPos(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkWndList_SetCurPos(sp, ...) (YkWndList_SetCurPos)(__VA_ARGS__)
-#endif
 void Plant1Menu_do_Open(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg2, uintptr_t in_df, uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t10;
@@ -52,10 +41,10 @@ void Plant1Menu_do_Open(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg2, uintp
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     switch (pnx_entry)
     {
         case 1:
@@ -83,14 +72,14 @@ E_10206cd0:;
         t1 = (*out_edx);
         *out_eax = (uintptr_t)g_10664424;
         t2 = (uintptr_t)g_10664424;
-        t3 = (YkWndItem_Open(-8, 0x0u, g_10663740, t2, in_df, in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
+        t3 = (YkWndItem_Open(-8, 0x0u, g_10663740, t2, in_df, in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
         t4 = (uint32_t)((int16_t)g_10664424->f_8);
         t5 = g_10663740;
-        t6 = (YkWndList_SetCurPos(-12, t5, t4, 0u, in_df, t3, in_ebp, in_ebx, in_edi, t4, in_esi, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx), 0u);
+        t6 = ((XI_AT(-12) YkWndList_SetCurPos((struct o_101f7080_0 *)t5, t4, 0u, in_df, t3, in_ebp, in_ebx, in_edi, t4, in_esi, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx)), (*out_eax));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         *out_edx = t8;
-        t9 = (system_message_decode_and_put(-8, 0x0u, 0x4bu, in_df, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+        t9 = (system_message_decode_and_put(-8, 0x0u, 0x4bu, in_df, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
         t10 = (*out_edx);
         eax = t9;
         edx = t10;
@@ -102,7 +91,6 @@ E_10206d19:;
 
 #undef system_message_decode_and_put
 #undef YkWndItem_Open
-#undef YkWndList_SetCurPos
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define Plant1Menu_do_Open(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a11) Plant1Menu_do_Open(((a0) == 0x10206cd8u ? 1u : (a0) == 0x10206d19u ? 2u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

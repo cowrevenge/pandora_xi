@@ -47,7 +47,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
     t4 = xi_ld8(XI_PTR(unsigned char *, arg1) + (0));
     xi_st8(self + (12), (uint8_t)((uint8_t)t4));
     *out_edx = t3;
-    t5 = (uint32_t)(uintptr_t)((std_string_Tidy((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), 0u, (t2 & 0xffffff00u) | t4, (*out_edx), (pnx_esp - 0x8u)), 0u));
+    t5 = (uint32_t)(uintptr_t)(std_string_Tidy((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), 0u, (t2 & 0xffffff00u) | t4, (*out_edx), (pnx_esp - 0x8u)));
     t6 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-40), (uint32_t)((XI_GLOBAL(uint32_t, 0x1034b498u))));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));

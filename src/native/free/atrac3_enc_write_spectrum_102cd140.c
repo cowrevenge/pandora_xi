@@ -164,7 +164,7 @@ E_102cd25c:
                     t15 = xi_ld32(XI_PTR(unsigned char *, t14) + (20));
                     *out_eax = t15;
                     pnx_esp = pnx_sp0_src - 0x30u;
-                    t16 = (atrac3_enc_put_bits(t15, 6u, t13, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t16 = (atrac3_enc_put_bits(t15, 6u, t13, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                     t17 = xi_ld32(XI_PTR(unsigned char *, edi) + (2904));
                     t18 = xi_ld32(XI_PTR(unsigned char *, t14) + (16)) & 0x3fu;
                     pnx_esp = pnx_sp0_src - 0x40u;

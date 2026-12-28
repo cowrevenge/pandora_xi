@@ -3,7 +3,7 @@
 #include "SqgxShape_FillBuffers_1028ab70.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void SqgxShape_FillBuffers(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t SqgxShape_FillBuffers(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x28u;
@@ -11,7 +11,7 @@ double d27;
     double d31;
     double d35;
     double d39;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t ebp;
     uint32_t ecx;
     uint32_t edi;
@@ -142,7 +142,7 @@ E_1028ab95:
     case 0x1028abbeu: goto L_1028abbe;
     default: XI_TRAP(0x1028ab95u, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_1028ab9c: ;
 E_1028ab9c:
     q3 = (int64_t)cow_muls(0x55555556u, edx);
@@ -482,7 +482,7 @@ E_1028afdd:
     *out_esi = esi;
     *out_edi = edi;
     *out_ebp = ebp;
-    return;
+    return (uint32_t)(eax);
 L_1028abae: ;
 E_1028abae:
     ebp = edx - 2u;

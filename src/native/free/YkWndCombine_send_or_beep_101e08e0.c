@@ -9,12 +9,12 @@
 #ifdef XI_JUDGE32
 #include "YmSePlayBeep_10037c50.h"
 #ifdef XI_STACK
-#define YmSePlayBeep(sp, a0, a1, a2, a4, a5, a6, a7, a8) (YmSePlayBeep)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define YmSePlayBeep(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(YmSePlayBeep)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #else
-#define YmSePlayBeep(sp, a0, a1, a2, a4, a5, a6, a7, a8) (YmSePlayBeep)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define YmSePlayBeep(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(YmSePlayBeep)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #endif
 #else
-extern void YmSePlayBeep(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+extern uintptr_t YmSePlayBeep(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
 #define YmSePlayBeep(sp, ...) (YmSePlayBeep)(__VA_ARGS__)
 #endif
 /* not converted yet: YkWndCombine_Send */
@@ -33,12 +33,12 @@ extern uintptr_t YkWndCombine_Send(uintptr_t, uintptr_t, uintptr_t, uintptr_t, u
 #ifdef XI_JUDGE32
 #include "YkWndCombine_try_send_101e0f20.h"
 #ifdef XI_STACK
-#define YkWndCombine_try_send(sp, a0, a1, a3, a4) (YkWndCombine_try_send)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#define YkWndCombine_try_send(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(YkWndCombine_try_send)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
 #else
-#define YkWndCombine_try_send(sp, a0, a1, a3, a4) (YkWndCombine_try_send)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#define YkWndCombine_try_send(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(YkWndCombine_try_send)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
 #endif
 #else
-extern void YkWndCombine_try_send(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t YkWndCombine_try_send(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define YkWndCombine_try_send(sp, ...) (YkWndCombine_try_send)(__VA_ARGS__)
 #endif
 uint32_t YkWndCombine_send_or_beep(struct o_101e08e0_0 *self, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
@@ -57,10 +57,10 @@ uint32_t YkWndCombine_send_or_beep(struct o_101e08e0_0 *self, uintptr_t in_eax, 
     uint32_t t11;
     uint32_t t12;
     uint32_t t13;
-    uint32_t t14;
+    uintptr_t t14;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t6;
     uint32_t t7;
     uintptr_t t8;
@@ -78,10 +78,10 @@ uint32_t YkWndCombine_send_or_beep(struct o_101e08e0_0 *self, uintptr_t in_eax, 
     ecx = t2;
     edx = t3;
     *out_eax = eax;
-    t4 = (YmSePlayBeep(-12, ecx, edx, 0u, pnx_st, pnx_top, 0u, out_ecx, out_edx), 0u);
+    t4 = YmSePlayBeep(-12, ecx, edx, 0u, pnx_st, pnx_top, 0u, out_ecx, out_edx);
     d5 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d5);
-    return t4 & 0xffffff00u;
+    return (uint32_t)t4 & 0xffffff00u;
 L_101e08fe:;
     *out_esi = (uintptr_t)self;
     *out_edx = edx;
@@ -116,9 +116,9 @@ L_101e092a:;
     *out_edx = (uint32_t)edx;
     t12 = (uint32_t)((uint32_t)(YkWndCombine_save_ingredients((uintptr_t)self, out_ecx), 0u));
     t13 = (uint32_t)(*out_edx);
-    t14 = (uint32_t)((uint32_t)(YkWndCombine_try_send(-16, (uintptr_t)self, 0u, 0u, out_edx), 0u));
+    t14 = YkWndCombine_try_send(-16, (uintptr_t)self, 0u, 0u, out_edx);
     *out_esi = in_esi;
-    return (t14 & 0xffffff00u) | 1u;
+    return ((uint32_t)t14 & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
 

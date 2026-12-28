@@ -2,11 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoProcessor_fn_1006d270_1006d270.h"
 
-void CMoProcessor_fn_1006d270(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CMoProcessor_fn_1006d270(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d2;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -117,7 +117,7 @@ E_1006d2dc:
     *out_edi = xi_ld32(pnx_sp0 + (-84));
     *out_ebp = xi_ld32(pnx_sp0 + (-76));
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 L_1006d293: ;
 E_1006d293:
     ebx = loc_44;

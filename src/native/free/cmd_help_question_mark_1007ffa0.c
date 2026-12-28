@@ -16,7 +16,7 @@ unsigned af;
     unsigned cf;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_14;
@@ -159,7 +159,7 @@ E_10080058:
 E_1008005e:
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(int16_t)eax));
     pnx_esp = pnx_sp0_src - 0x18u;
-    *out_eax = (showHelpText((uint32_t)(int16_t)eax, edi, (uint32_t)(int16_t)eax, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (showHelpText((uint32_t)(int16_t)eax, edi, (uint32_t)(int16_t)eax, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t9 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-24));
     *out_edi = in_edi;

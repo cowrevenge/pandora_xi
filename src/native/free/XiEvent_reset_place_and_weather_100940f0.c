@@ -54,7 +54,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_eax = t6;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = (XiEvent_set_area_weather(XI_CAST(unsigned char *, ecx), t6, 0u, 0u, 0u, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = XiEvent_set_area_weather(XI_CAST(unsigned char *, ecx), t6, 0u, 0u, 0u, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     if ((uint8_t)t7 != 0u)
     {

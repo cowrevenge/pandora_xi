@@ -18,11 +18,11 @@ void sqinIOMakeSqoFileName(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uin
 unsigned af;
     unsigned cf;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = (*out_edx);
+    uint32_t esi = in_esi;
     unsigned of;
     unsigned pf;
     unsigned sf;
@@ -270,7 +270,7 @@ E_102b11db:
     *out_eax = t22;
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t24 = (sqinIOSaveInfluenceFile(XI_CAST(unsigned char *, (ecx & 0xffffff00u) | t23), xi_ld32(pnx_sp0 + (-32)), xi_ld32(pnx_sp0 + (-28)), af, cf, in_df, 0u, ebx, edi, edx, esi, of, pf, sf, zf, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = (sqinIOSaveInfluenceFile(XI_CAST(unsigned char *, (ecx & 0xffffff00u) | t23), xi_ld32(pnx_sp0 + (-32)), xi_ld32(pnx_sp0 + (-28)), af, cf, in_df, 0u, ebx, edi, edx, esi, of, pf, sf, zf, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t25 = (*out_ecx);
     t26 = (*out_edx);
     eax = t24;

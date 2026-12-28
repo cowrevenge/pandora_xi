@@ -15,9 +15,9 @@ uint32_t font_print_string(uint32_t pnx_entry, unsigned char *self, uint32_t arg
 unsigned af;
     unsigned cf;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     unsigned of;
     unsigned pf;
@@ -69,7 +69,7 @@ E_1011be10:
     arg_0x8 = (uint32_t)(arg1);
     *out_eax = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t4 = (Gfx_SetAdditiveBlend(0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (Gfx_SetAdditiveBlend(0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -135,7 +135,7 @@ E_1011be91:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(edi));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t12 = (uint32_t)(uintptr_t)((font_draw_glyph((uint32_t)(uintptr_t)(self), edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0x3f800000u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t12 = (uint32_t)(uintptr_t)((font_draw_glyph((uint32_t)(uintptr_t)(self), edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0x3f800000u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t13 = (*out_ecx);
     eax = t12;
     ecx = t13;

@@ -11,7 +11,7 @@ uint32_t gcCacheProc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uin
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_4;
     uint32_t loc_8;
@@ -246,7 +246,7 @@ L_100e0dfe: ;
 E_100e0dfe:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t35 = (Entry_ResetFields(XI_CAST(unsigned char *, esi), (pnx_esp - 0x4u)), 0u);
+    t35 = Entry_ResetFields(XI_CAST(unsigned char *, esi), (pnx_esp - 0x4u));
     t36 = (*out_edx);
     if (edi != 1u)
     {
@@ -422,7 +422,7 @@ L_100e0fc7: ;
 E_100e0fc7:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t30 = (Entry_ResetFields(XI_CAST(unsigned char *, esi), (pnx_esp - 0x4u)), 0u);
+    t30 = Entry_ResetFields(XI_CAST(unsigned char *, esi), (pnx_esp - 0x4u));
     t31 = (*out_edx);
     if (edi != 1u)
     {
@@ -448,7 +448,7 @@ L_100e0ff0: ;
 E_100e0ff0:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t26 = (Entry_ResetFields(XI_CAST(unsigned char *, esi), (pnx_esp - 0x4u)), 0u);
+    t26 = Entry_ResetFields(XI_CAST(unsigned char *, esi), (pnx_esp - 0x4u));
     t27 = (*out_edx);
     if (edi != 1u)
     {

@@ -4,11 +4,11 @@
 #include "KaListBox_KaListBox_SetCursorIndex_10221e10.h"
 #include "KaListBox_KaListBox_SetDrawIdx_inner_step_10221dc0.h"
 
-void KaListBox_SetDrawIdx(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t KaListBox_SetDrawIdx(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -76,11 +76,11 @@ L_10221e96: ;
     t10 = xi_ld32(self + (64));
     xi_st32(XI_PTR(unsigned char *, eax) + (16), (uint32_t)(t10));
     *out_edx = t9;
-    return;
+    return (uint32_t)(eax);
 L_10221eb8: ;
     xi_st32(XI_PTR(unsigned char *, eax) + (20), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, eax) + (16), (uint32_t)(1u));
 L_10221ec6: ;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

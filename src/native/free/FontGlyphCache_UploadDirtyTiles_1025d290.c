@@ -9,11 +9,11 @@ void FontGlyphCache_UploadDirtyTiles(uint32_t pnx_entry, unsigned char *self, ui
     uint32_t pnx_esp = pnx_sp0_src - 0x44u;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_14;
     uint32_t loc_18;
     uint32_t loc_1c;
@@ -68,7 +68,7 @@ E_1025d290:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(uintptr_t)(self));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-    t1 = (uint32_t)(uintptr_t)((FontGlyphCache_upload_dirty_tiles((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)((FontGlyphCache_upload_dirty_tiles((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t2 = (*out_edx);
     if (xi_ld8(self + (64)) == 0u)
     {

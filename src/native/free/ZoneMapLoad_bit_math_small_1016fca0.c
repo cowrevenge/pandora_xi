@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "ZoneMapLoad_bit_math_small_1016fca0.h"
 
-void ZoneMapLoad_bit_math_small(struct o_1016fca0_0 *self, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t ZoneMapLoad_bit_math_small(struct o_1016fca0_0 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     uintptr_t ecx;
     uint32_t edx;
     if (self->f_4 == 0)
@@ -34,7 +34,7 @@ L_1016fca9:;
     }
 L_1016fcc0:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

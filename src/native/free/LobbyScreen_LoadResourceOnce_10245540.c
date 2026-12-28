@@ -14,7 +14,7 @@
 extern void Lobby_load_and_execute_scheduler(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define Lobby_load_and_execute_scheduler(sp, ...) (Lobby_load_and_execute_scheduler)(__VA_ARGS__)
 #endif
-void LobbyScreen_LoadResourceOnce(struct o_n9019 **arg1, uintptr_t *out_eax)
+void LobbyScreen_LoadResourceOnce(struct o_n9077 **arg1, uintptr_t *out_eax)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -29,14 +29,14 @@ void LobbyScreen_LoadResourceOnce(struct o_n9019 **arg1, uintptr_t *out_eax)
 #endif
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_10245540_v6 *t1;
+    uintptr_t **t1;
     if (g_10669094 == 0)
     {
         l_4 = (uintptr_t)arg1;
         l_8 = (uintptr_t)(&a_4);
         *out_eax = (uintptr_t)arg1;
-        t1 = (Lobby_load_and_execute_scheduler(0, (uintptr_t)(&a_4), (uintptr_t)arg1, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)(&a_4), (uintptr_t)arg1), ((struct o_10245540_v6 *)(*out_eax)));
-        g_10669094 = (struct o_n9018 *)t1->f_0;
+        t1 = (Lobby_load_and_execute_scheduler(0, (uintptr_t)(&a_4), (uintptr_t)arg1, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)(&a_4), (uintptr_t)arg1), ((uintptr_t **)(*out_eax)));
+        g_10669094 = *t1;
     }
     return;
 }
@@ -47,4 +47,4 @@ void LobbyScreen_LoadResourceOnce(struct o_n9019 **arg1, uintptr_t *out_eax)
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define LobbyScreen_LoadResourceOnce(a0, a1, a2) (XI_SP(a1) LobbyScreen_LoadResourceOnce((struct o_n9019 **)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))
+#define LobbyScreen_LoadResourceOnce(a0, a1, a2) (XI_SP(a1) LobbyScreen_LoadResourceOnce((struct o_n9077 **)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))

@@ -86,7 +86,7 @@ E_100a0f15:
     *out_ecx = (uint16_t)t2;
     *out_edx = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-    t3 = (spell_id_is_valid((uint16_t)t2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (spell_id_is_valid((uint16_t)t2, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if ((uint8_t)t3 != 0u)
@@ -259,7 +259,7 @@ E_100a100e:
     xi_st32(pnx_sp0 + (-132), (uint32_t)(ebp));
     xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
     pnx_esp = pnx_sp0_src - 0x68u;
-    t16 = (EventMessDecodePutMoute(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-76))), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), ebp, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), 0u, 1u, t15, t15, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), t15, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = EventMessDecodePutMoute(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-76))), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), ebp, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), 0u, 1u, t15, t15, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), t15, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t17 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-80));
     *out_esi = xi_ld32(pnx_sp0 + (-88));
@@ -277,7 +277,7 @@ E_100a1046:
     xi_st32(pnx_sp0 + (-116), (uint32_t)(ebp));
     xi_st32(pnx_sp0 + (-120), (uint32_t)(0x103d3c84u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-    t18 = (XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, ecx), 0x103d3c84u, ebp, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), edx, (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t18 = XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, ecx), 0x103d3c84u, ebp, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), edx, (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t19 = (*out_edx);
     eax = t18;
     edx = t19;

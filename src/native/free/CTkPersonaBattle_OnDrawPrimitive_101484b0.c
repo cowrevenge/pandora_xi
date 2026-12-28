@@ -18,8 +18,8 @@ void CTkPersonaBattle_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, u
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x64u;
 uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -100,7 +100,7 @@ E_101484c3:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-        t4 = (get_font_by_index(2u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t4 = (get_font_by_index(2u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t5 = (*out_edx);
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t4));
         if (t4 == 0u)
@@ -189,7 +189,7 @@ E_1014857a:
             *out_edx = loc_14;
             t13 = xi_ld32(XI_PTR(unsigned char *, loc_14) + (0));
             pnx_esp = pnx_sp0_src - 0x3cu;
-            t14 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx + t13))), t12, (uint32_t)(int16_t)edx, 0x80808080u, 0u, 0u, ebx, edi, edx, in_esi, in_fswx, ebp, ebx, edi, in_esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t14 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx + t13))), t12, (uint32_t)(int16_t)edx, 0x80808080u, 0u, 0u, ebx, edi, edx, in_esi, in_fswx, ebp, ebx, edi, in_esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t15 = (*out_edx);
             xi_st32(pnx_sp0 + (-64), (uint32_t)(edi & 0x7fffu));
             xi_st32(pnx_sp0 + (-68), (uint32_t)(0x10352ff0u));

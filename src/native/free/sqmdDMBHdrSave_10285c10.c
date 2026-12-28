@@ -48,7 +48,7 @@ uint32_t sqmdDMBHdrSave(void *self, uint32_t arg1, uintptr_t arg2, uintptr_t in_
     uint32_t t9;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (SqScriptRead_ReturnZero(out_eax), 0u);
+    t1 = (uint32_t)(SqScriptRead_ReturnZero(out_eax), (*out_eax));
     t2 = ((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     if (t1 == 0u)
@@ -62,7 +62,7 @@ uint32_t sqmdDMBHdrSave(void *self, uint32_t arg1, uintptr_t arg2, uintptr_t in_
         edx = t3;
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = (uint32_t)edx;
-        *out_eax = (sqIOSwapBytes(-24, (uintptr_t)((void *)(*out_ecx)), arg1 + 4u, 4u, 1u, arg1 + 4u, 1u, out_eax, out_ecx, out_edx), 0u);
+        *out_eax = (sqIOSwapBytes(-24, (uintptr_t)((void *)(*out_ecx)), arg1 + 4u, 4u, 1u, arg1 + 4u, 1u, out_eax, out_ecx, out_edx), (*out_eax));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         ecx = t4;
@@ -83,7 +83,7 @@ uint32_t sqmdDMBHdrSave(void *self, uint32_t arg1, uintptr_t arg2, uintptr_t in_
         ecx = t7;
         edx = t8;
         esi = t6;
-        t9 = ((XI_AT(-16) fn_10313de9(arg2, 0u, in_edi, esi, 0u, out_eax, out_ecx, out_edx)), 0u);
+        t9 = (uint32_t)((XI_AT(-16) fn_10313de9(arg2, 0u, in_edi, esi, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
         t10 = (*out_edx);
         t11 = ((uint32_t)fn_10314d95(-24, (*out_ecx), g_109a2788, (uintptr_t)(&g_103b7ed8), 0u, in_edi, t10, esi, out_eax, out_ecx, out_edx, g_109a2788, (uintptr_t)(&g_103b7ed8)));
         eax = t11;

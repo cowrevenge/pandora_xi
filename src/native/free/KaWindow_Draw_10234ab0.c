@@ -28,17 +28,17 @@ extern void Menu_GetGlobalTableEntry(uintptr_t, uintptr_t *);
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void KaWindow_Draw(struct o_10234ab0_0 *self, uint32_t arg4, uintptr_t arg5, uint32_t arg6, uint32_t arg2, uint32_t arg3, uintptr_t in_ebx, uint32_t in_edx, uintptr_t arg_0x4, float arg_0xc, float arg_0x10, uint32_t arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t KaWindow_Draw(struct o_10234ab0_0 *self, uint32_t arg4, uintptr_t arg5, uint32_t arg6, uint32_t arg2, uint32_t arg3, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t arg_0x4, float arg_0xc, float arg_0x10, uint32_t arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     double d2;
     double d6;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebp;
     uintptr_t ecx;
     uint32_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     struct o_10220cf0_r *t11;
@@ -200,7 +200,7 @@ void KaWindow_Draw(struct o_10234ab0_0 *self, uint32_t arg4, uintptr_t arg5, uin
         eax = t52;
     }
     *out_ebx = in_ebx;
-    return;
+    return eax;
 }
 
 #undef Cell_DrawFirstStretched
@@ -208,4 +208,4 @@ void KaWindow_Draw(struct o_10234ab0_0 *self, uint32_t arg4, uintptr_t arg5, uin
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaWindow_Draw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a8) KaWindow_Draw((struct o_10234ab0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define KaWindow_Draw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a8) KaWindow_Draw((struct o_10234ab0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

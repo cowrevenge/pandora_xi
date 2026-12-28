@@ -13,11 +13,11 @@ uint32_t sqIOWrite(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint3
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -94,7 +94,7 @@ E_10292267:
 E_10292273:
     *out_eax = arg4;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t7 = (SqMem_AllocZeroed((uint32_t)(uintptr_t)(arg3), arg2, 0x103bb100u, 0x6eu, 0u, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (SqMem_AllocZeroed((uint32_t)(uintptr_t)(arg3), arg2, 0x103bb100u, 0x6eu, 0u, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     esi = arg1;
     edi = t7;
     ecx = arg2 * (uint32_t)(uintptr_t)(arg3) >> 2u;
@@ -132,14 +132,14 @@ E_102922b2:
 E_102922bb:
         *out_eax = arg2;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t11 = (sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), ebx, arg2, (uint32_t)(uintptr_t)(arg3), (pnx_esp - 0x10u), ebx, (uint32_t)(uintptr_t)(arg3), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t11 = (sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), ebx, arg2, (uint32_t)(uintptr_t)(arg3), (pnx_esp - 0x10u), ebx, (uint32_t)(uintptr_t)(arg3), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         eax = t11;
     }
 E_102922ca:
     *out_eax = eax;
     *out_ecx = arg4;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t12 = (fn_103122d6(ebx, arg2, (uint32_t)(uintptr_t)(arg3), arg4, ebx, edi, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (fn_103122d6(ebx, arg2, (uint32_t)(uintptr_t)(arg3), arg4, ebx, edi, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x20u;

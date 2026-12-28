@@ -14,7 +14,7 @@ uint32_t send_0x118_unity_toggle(void *self, uint32_t arg1, uint32_t in_edx, uin
 {
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -32,7 +32,7 @@ uint32_t send_0x118_unity_toggle(void *self, uint32_t arg1, uint32_t in_edx, uin
     eax = t1;
     ecx = t2;
     edx = t3;
-    ((struct o_100fd680_v10 *)eax)->f_4 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100fd680_v11 *)eax)->f_4 = (uint8_t)((uint8_t)arg1);
     *out_eax = eax;
     t4 = (enQueSet((struct o_100ddd20_0 *)eax, 8u, 0u, out_edx), 0u);
     return (t4 & 0xffffff00u) | 1u;

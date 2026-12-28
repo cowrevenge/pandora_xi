@@ -19,12 +19,12 @@ void MenuPanels_LoadNamedEntries(uint32_t pnx_entry, unsigned char *self, uint32
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t cf;
-    uint32_t eax;
+    uint32_t eax = (*out_eax);
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -68,7 +68,7 @@ uint32_t cf;
 E_102271d0:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t1 = (uint32_t)(uintptr_t)((TextInputFiles_AllocEntries(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0x4au, in_edi, edx, esi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t1 = (uint32_t)(uintptr_t)((TextInputFiles_AllocEntries(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0x4au, in_edi, edx, esi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     t4 = Scene_GetTableValue(0x3au, t3, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
@@ -121,7 +121,7 @@ E_10227232:
             *out_edx = edx;
             t21 = xi_ld32(self + (16));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-            t22 = (DmsgText_GetDMsgTable((uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t22 = (DmsgText_GetDMsgTable((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t23 = (*out_edx);
             eax = t22;
             ecx = t21;
@@ -169,7 +169,7 @@ E_1022726b:
                 *out_ebx = ebx;
                 *out_eax = eax;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t24 = (uint32_t)(uintptr_t)((DmsgText_Bind((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, ebx), ebp, cf, ebp, ebx, 0u, edx, esi, ebx, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t24 = (uint32_t)(uintptr_t)((DmsgText_Bind((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, ebx), ebp, cf, ebp, ebx, 0u, edx, esi, ebx, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
                 eax = t24;
             }
         }

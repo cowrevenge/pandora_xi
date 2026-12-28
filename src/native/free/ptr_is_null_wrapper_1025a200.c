@@ -4,7 +4,7 @@
 #include "ptr_is_null_10259f40.h"
 #include "ptr_is_null_wrapper_shared_step_10259ee0.h"
 
-void ptr_is_null_wrapper(uint32_t pnx_entry, struct o_1025a200_1 *self, struct o_10018310_3 *arg1, struct o_1025a200_3 *in_eax, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_edi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t ptr_is_null_wrapper(uint32_t pnx_entry, struct o_1025a200_1 *self, struct o_10018310_3 *arg1, struct o_1025a200_3 *in_eax, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_edi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -15,7 +15,7 @@ void ptr_is_null_wrapper(uint32_t pnx_entry, struct o_1025a200_1 *self, struct o
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (uintptr_t)in_eax;
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
@@ -114,17 +114,17 @@ E_1025a200:;
         ecx = (uintptr_t)t2;
         edx = t3;
     E_1025a210:;
-        if (((struct o_1025a200_v34 *)ecx)->f_4 == 0)
+        if (((struct o_1025a200_v35 *)ecx)->f_4 == 0)
         {
-            eax = (uintptr_t)((struct o_1025a200_v34 *)ecx)->f_4;
+            eax = (uintptr_t)((struct o_1025a200_v35 *)ecx)->f_4;
         }
         else
         {
-            eax = (uintptr_t)((struct o_1025a200_v34 *)ecx)->f_4;
+            eax = (uintptr_t)((struct o_1025a200_v35 *)ecx)->f_4;
         E_1025a217:;
         L_1025a21d:;
         E_1025a21d:;
-            if (((struct o_1025a200_v37 *)eax)->f_8 == 2u)
+            if (((struct o_1025a200_v38 *)eax)->f_8 == 2u)
             {
             E_1025a222:;
                 if (((struct o_101875c0_0 *)eax)->f_10 == 0)
@@ -134,12 +134,12 @@ E_1025a200:;
                 }
             }
         E_1025a22c:;
-            if (((struct o_1025a200_v41 *)eax)->f_4 != 0)
+            if (((struct o_1025a200_v42 *)eax)->f_4 != 0)
             {
-                eax = (uintptr_t)((struct o_1025a200_v41 *)eax)->f_4;
+                eax = (uintptr_t)((struct o_1025a200_v42 *)eax)->f_4;
                 goto L_1025a21d;
             }
-            eax = (uintptr_t)((struct o_1025a200_v41 *)eax)->f_4;
+            eax = (uintptr_t)((struct o_1025a200_v42 *)eax)->f_4;
         E_1025a233:;
             edx = 2u;
         }
@@ -150,11 +150,11 @@ E_1025a23a:;
     (ptr_is_null((uint32_t *)((struct o_100a2cd0_2 *)ecx), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return;
+    return eax;
 }
 
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ptr_is_null_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) ptr_is_null_wrapper(((a0) == 0x1025a210u ? 1u : (a0) == 0x1025a217u ? 2u : (a0) == 0x1025a21du ? 3u : (a0) == 0x1025a222u ? 4u : (a0) == 0x1025a229u ? 5u : (a0) == 0x1025a22cu ? 6u : (a0) == 0x1025a233u ? 7u : (a0) == 0x1025a234u ? 8u : (a0) == 0x1025a23au ? 9u : 0u), (struct o_1025a200_1 *)(uintptr_t)(a1), (struct o_10018310_3 *)(uintptr_t)(a2), (struct o_1025a200_3 *)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define ptr_is_null_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a8) ptr_is_null_wrapper(((a0) == 0x1025a210u ? 1u : (a0) == 0x1025a217u ? 2u : (a0) == 0x1025a21du ? 3u : (a0) == 0x1025a222u ? 4u : (a0) == 0x1025a229u ? 5u : (a0) == 0x1025a22cu ? 6u : (a0) == 0x1025a233u ? 7u : (a0) == 0x1025a234u ? 8u : (a0) == 0x1025a23au ? 9u : 0u), (struct o_1025a200_1 *)(uintptr_t)(a1), (struct o_10018310_3 *)(uintptr_t)(a2), (struct o_1025a200_3 *)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

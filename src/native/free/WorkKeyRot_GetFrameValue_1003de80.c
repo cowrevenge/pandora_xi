@@ -31,7 +31,7 @@ uintptr_t WorkKeyRot_GetFrameValue(uint32_t pnx_entry, struct o_1003de80_1 *self
     double d16;
     double d17;
     double d6;
-    uintptr_t eax;
+    uintptr_t eax = (uintptr_t)((struct o_1003de80_9 *)(*out_eax));
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t loc_4;
@@ -140,13 +140,13 @@ E_1003de80:;
 E_1003de87:;
     if ((self->f_4 & 0xfu) == 0u)
     {
-        eax = (uintptr_t)(*((struct o_1003de80_v34 **)eax));
+        eax = (uintptr_t)(*((struct o_1003de80_v35 **)eax));
     E_1003dea9:;
         t7 = self->f_8;
         t8 = arg_0x4;
-        *out_eax = (uintptr_t)((struct o_1003de80_v34 *)eax);
+        *out_eax = (uintptr_t)((struct o_1003de80_v35 *)eax);
         *out_edx = t8;
-        t9 = (ElemCurve_EvaluateWithFlag34(-16, (uintptr_t)((struct o_1003de80_v34 *)eax), t8, t7, 0u, pnx_st, pnx_top, 0u, out_edx), 0u);
+        t9 = (ElemCurve_EvaluateWithFlag34(-16, (uintptr_t)((struct o_1003de80_v35 *)eax), t8, t7, 0u, pnx_st, pnx_top, 0u, out_edx), 0u);
         t10 = (uintptr_t)((struct o_1003de80_1 *)(*out_ecx));
         t11 = (*out_edx);
         d12 = xi_fpop(pnx_st, pnx_top);
@@ -158,13 +158,13 @@ E_1003de87:;
     }
     else
     {
-        eax = (uintptr_t)(*((struct o_1003de80_v34 **)eax));
+        eax = (uintptr_t)(*((struct o_1003de80_v35 **)eax));
     E_1003de91:;
         t1 = self->f_8;
         t2 = arg_0x4;
-        *out_eax = (uintptr_t)((struct o_1003de80_v34 *)eax);
+        *out_eax = (uintptr_t)((struct o_1003de80_v35 *)eax);
         *out_edx = t1;
-        t3 = ElemCurve_EvaluateEaseIn(0u, (struct o_100546f0_1 *)((struct o_1003de80_v34 *)eax), t2, t1, (struct o_100546f0_1 *)((struct o_1003de80_v34 *)eax), (struct o_10054500_10 *)in_esi, in_fswx, t2, pnx_st, pnx_top, 0u, out_edx, &pnx_callee_esi);
+        t3 = ElemCurve_EvaluateEaseIn(0u, (struct o_100546f0_1 *)((struct o_1003de80_v35 *)eax), t2, t1, (struct o_100546f0_1 *)((struct o_1003de80_v35 *)eax), (struct o_10054500_10 *)in_esi, in_fswx, t2, pnx_st, pnx_top, 0u, out_edx, &pnx_callee_esi);
         t4 = (uintptr_t)((struct o_1003de80_1 *)(*out_ecx));
         t5 = (*out_edx);
         d6 = xi_fpop(pnx_st, pnx_top);

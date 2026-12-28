@@ -9,14 +9,14 @@
 #include "gcGroupComlinkActiveGet_100e9730.h"
 #include "linkshell_slot_list_contains_101e4ce0.h"
 
-void menu_link_update_member_buttons(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_link_update_member_buttons(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ebp;
     uint32_t ecx;
     uint32_t edi;
@@ -85,7 +85,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
     *out_esi = xi_ld32(pnx_sp0 + (-24));
     *out_edi = xi_ld32(pnx_sp0 + (-28));
     *out_ebp = xi_ld32(pnx_sp0 + (-20));
-    return;
+    return (uint32_t)(eax);
 L_101e6825: ;
     t9 = (eax & 0xffffff00u) | xi_ld8(self + (20));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t9));
@@ -119,7 +119,7 @@ L_101e6825: ;
     *out_esi = xi_ld32(pnx_sp0 + (-24));
     *out_edi = xi_ld32(pnx_sp0 + (-28));
     *out_ebp = xi_ld32(pnx_sp0 + (-20));
-    return;
+    return (uint32_t)(eax);
 L_101e6865: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x1cu;
@@ -141,5 +141,5 @@ L_101e6865: ;
         }
     }
 L_101e688e: ;
-    return;
+    return (uint32_t)(eax);
 }

@@ -76,7 +76,7 @@ E_101da60b:
 E_101da61b:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t11 = (YkWndAuctionMain_YkWndAuctionMain_do_sys_get_frame_delta_clamped(XI_CAST(struct YkWndAuctionMain *, (*out_ecx)), 0u, 0u, eax, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = YkWndAuctionMain_YkWndAuctionMain_do_sys_get_frame_delta_clamped(XI_CAST(struct YkWndAuctionMain *, (*out_ecx)), 0u, 0u, eax, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t12;

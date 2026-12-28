@@ -36,7 +36,7 @@ double d1;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t sf;
     uint32_t t10;
     uint32_t t11;
@@ -141,7 +141,7 @@ E_10019ef2:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x70u);
-    t5 = (Quat_SetIdentityChained((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (Quat_SetIdentityChained((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t6 = (*out_edx);
     edx = t6;
     ebx = eax;
@@ -189,7 +189,7 @@ E_10019f7b:
     xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-124), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-48))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x70u);
-    t28 = (Quat_NLerp(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t27, esi, 0u, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t27, pnx_st, pnx_top, 0u), 0u);
+    t28 = Quat_NLerp(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t27, esi, 0u, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t27, pnx_st, pnx_top, 0u);
     eax = t28;
 E_10019f96:
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-32), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
@@ -207,7 +207,7 @@ E_10019fba:
     xi_st32(pnx_sp0 + (-124), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-48))));
     t32 = arg6 + arg3 * 0x34u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x70u);
-    t33 = (Quat_NLerp(XI_CAST(unsigned char *, t32), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), arg5, esi, 0u, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), arg5, pnx_st, pnx_top, 0u), 0u);
+    t33 = Quat_NLerp(XI_CAST(unsigned char *, t32), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), arg5, esi, 0u, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), arg5, pnx_st, pnx_top, 0u);
     eax = t33;
     ebp = t32;
 E_10019fe7:
@@ -350,7 +350,7 @@ E_1001a05a:
         xi_st32(pnx_sp0 + (-124), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-48))));
         t7 = arg6 + arg3 * 0x34u;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x70u);
-        t8 = (Quat_NLerp(XI_CAST(unsigned char *, t7), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), arg5, esi, 0u, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), arg5, pnx_st, pnx_top, 0u), 0u);
+        t8 = Quat_NLerp(XI_CAST(unsigned char *, t7), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), arg5, esi, 0u, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), arg5, pnx_st, pnx_top, 0u);
         eax = t8;
         esi = t7;
 E_1001a087:

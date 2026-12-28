@@ -6,12 +6,12 @@
 #ifdef XI_JUDGE32
 #include "YmSePlayWindowSelect_10037e90.h"
 #ifdef XI_STACK
-#define YmSePlayWindowSelect(sp, a0, a1, a2, a4, a5, a6, a7, a8) (YmSePlayWindowSelect)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define YmSePlayWindowSelect(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(YmSePlayWindowSelect)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #else
-#define YmSePlayWindowSelect(sp, a0, a1, a2, a4, a5, a6, a7, a8) (YmSePlayWindowSelect)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define YmSePlayWindowSelect(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(YmSePlayWindowSelect)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #endif
 #else
-extern void YmSePlayWindowSelect(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+extern uintptr_t YmSePlayWindowSelect(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
 #define YmSePlayWindowSelect(sp, ...) (YmSePlayWindowSelect)(__VA_ARGS__)
 #endif
 /* not converted yet: gcItemTrophyAbsenceSet_wrapper */
@@ -39,11 +39,11 @@ void menu_lnowin_OnKeyDown(void *self, uint32_t arg1, uint32_t arg2, uint32_t in
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;
     uint32_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
@@ -72,7 +72,7 @@ L_1013f2f5:;
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = (YmSePlayWindowSelect(-4, t2, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx), 0u);
+    t4 = YmSePlayWindowSelect(-4, t2, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
     t5 = (*out_edx);
     *out_edx = t5;
     return;

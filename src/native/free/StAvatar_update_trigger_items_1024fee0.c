@@ -6,7 +6,7 @@
 #include "StTrigger_ProcessOpcodesUpToTime_10252ce0.h"
 #include "sqopSystemActivate_102531d0.h"
 
-void StAvatar_update_trigger_items(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t StAvatar_update_trigger_items(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -17,7 +17,7 @@ void StAvatar_update_trigger_items(uint32_t pnx_entry, unsigned char *self, uint
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x38u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -146,5 +146,5 @@ E_1024ff65:
     *out_ebx = loc_14;
     *out_esi = loc_18;
     *out_edi = loc_1c;
-    return;
+    return (uint32_t)(eax);
 }

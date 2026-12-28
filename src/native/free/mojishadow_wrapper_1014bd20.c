@@ -9,7 +9,7 @@ uint32_t mojishadow_wrapper(uint32_t pnx_entry, uintptr_t arg5, uint32_t arg1, u
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -50,7 +50,7 @@ E_1014bd20:;
         E_1014bd2f:;
             *out_eax = arg5;
             *out_edx = in_edx;
-            t1 = ((XI_AT(-8) CTkMenuMng_fn_10161720((struct o_10161720_0 *)g_10578448, arg5, 0u, 0u, (struct o_10160e40_v25 *)edx, 0u, arg5)), 0u);
+            t1 = (XI_AT(-8) CTkMenuMng_fn_10161720((struct o_10161720_0 *)g_10578448, arg5, 0u, 0u, (struct o_10160e40_t3 *)edx, 0u, arg5));
             t2 = (uint32_t)(*out_edx);
             if (t1 == 0)
             {

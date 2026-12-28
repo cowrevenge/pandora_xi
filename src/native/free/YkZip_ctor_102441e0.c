@@ -16,11 +16,11 @@ uint32_t YkZip_ctor(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t 
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x128u;
 uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -84,7 +84,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x12cu);
             xi_st32(pnx_sp0 + (-284), (uint32_t)(t5));
             *out_edx = arg2;
             pnx_esp = pnx_sp0_src - 0x10cu;
-            *out_eax = (YkZip_ctor_inner_step(edi, t5, t4, arg2, t6, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            *out_eax = (YkZip_ctor_inner_step(edi, t5, t4, arg2, t6, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t7 = (*out_edx);
             edx = t7;
         }

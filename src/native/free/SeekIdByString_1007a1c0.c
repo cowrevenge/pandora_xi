@@ -29,11 +29,11 @@ uint32_t SeekIdByString(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, 
 unsigned af;
     unsigned cf;
     double d24;
-    uint32_t eax;
+    uint32_t eax = (*out_eax);
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_1c;
     uint32_t loc_20;
     uint32_t loc_24;
@@ -194,7 +194,7 @@ E_1007a20c:
     *out_eax = eax;
     *out_edx = 0u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t2 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, eax), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, eax), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_edx);
     if (t2 == 0u) goto L_1007a235;
     eax = t2;
@@ -204,13 +204,13 @@ E_1007a217:
     *out_edx = edx;
     t4 = (XI_GLOBAL(uint32_t, 0x1057876cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t5 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, t4), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t5 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, t4), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t5 + 0x74u));
     *out_ecx = t6;
     *out_edx = t7;
-    t8 = (Acter_CopyNameToBuffer(t5 + 0x74u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = Acter_CopyNameToBuffer(t5 + 0x74u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;
@@ -415,7 +415,7 @@ E_1007a41e:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t44 = (Acter_GetCurrentIdRef((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t44 = (Acter_GetCurrentIdRef((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t45 = (*out_ecx);
     t46 = (*out_edx);
     if (t44 != 0u)
@@ -590,7 +590,7 @@ E_1007a2e6:
     *out_eax = 0u;
     *out_edx = 0u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t20 = (gcTrackingPosGet((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t20 = (gcTrackingPosGet((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t21 = (*out_edx);
     if (t20 == 0u)
     {

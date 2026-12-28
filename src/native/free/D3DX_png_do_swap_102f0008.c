@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "D3DX_png_do_swap_102f0008.h"
 
-void D3DX_png_do_swap(uintptr_t arg1, struct o_10065250_v108 *arg2, uintptr_t *out_edx)
+uintptr_t D3DX_png_do_swap(uintptr_t arg1, struct o_10065250_v113 *arg2, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ecx;
     uintptr_t edx;
     uint32_t esi;
@@ -43,8 +43,8 @@ void D3DX_png_do_swap(uintptr_t arg1, struct o_10065250_v108 *arg2, uintptr_t *o
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_do_swap(a0, a1, a2) D3DX_png_do_swap((uintptr_t)(uintptr_t)(a0), (struct o_10065250_v108 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define D3DX_png_do_swap(a0, a1, a2) ((uint32_t)(uintptr_t)D3DX_png_do_swap((uintptr_t)(uintptr_t)(a0), (struct o_10065250_v113 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

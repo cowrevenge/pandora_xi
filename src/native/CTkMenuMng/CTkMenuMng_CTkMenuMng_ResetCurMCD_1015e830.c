@@ -15,18 +15,18 @@
 extern uintptr_t CTkMenuMng_SearchCurMCD(uintptr_t);
 #define CTkMenuMng_SearchCurMCD(sp, ...) (CTkMenuMng_SearchCurMCD)(__VA_ARGS__)
 #endif
-uint32_t CTkMenuMng_CTkMenuMng_ResetCurMCD(struct o_1015dbb0_0 *self, uintptr_t eax, uintptr_t ecx, uintptr_t *out_eax)
+uintptr_t CTkMenuMng_CTkMenuMng_ResetCurMCD(struct o_1015dbb0_0 *self, uintptr_t eax, uintptr_t ecx, uintptr_t *out_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t r;
     r = CTkMenuMng_SearchCurMCD(-8, (uintptr_t)self);
-    *out_eax = (CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)self, r, 0u, 0u, &pnx_callee_edx), 0u);
-    return (uint32_t)(*out_eax);
+    *out_eax = CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)self, r, 0u, 0u, &pnx_callee_edx);
+    return (*out_eax);
     return 0u;
 }
 
 #undef CTkMenuMng_SearchCurMCD
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuMng_CTkMenuMng_ResetCurMCD(a0, a1, a2, a3, a4) (XI_SP(a3) CTkMenuMng_CTkMenuMng_ResetCurMCD((struct o_1015dbb0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))
+#define CTkMenuMng_CTkMenuMng_ResetCurMCD(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) CTkMenuMng_CTkMenuMng_ResetCurMCD((struct o_1015dbb0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

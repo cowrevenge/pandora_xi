@@ -43,7 +43,7 @@ double d103;
     double d83;
     double d93;
     double d95;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t100;

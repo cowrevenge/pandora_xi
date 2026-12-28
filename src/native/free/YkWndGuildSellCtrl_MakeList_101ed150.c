@@ -21,7 +21,7 @@ void YkWndGuildSellCtrl_MakeList(uint32_t pnx_entry, unsigned char *self, uint32
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -155,7 +155,7 @@ E_101ed18f:
     *out_esi = (uint32_t)(uintptr_t)(self);
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t14 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), 0u, 0u, 1u, edx, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), 0u, 0u, 1u, edx, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t15 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -249,7 +249,7 @@ E_101ed212:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t25 = (FaqHelp_GetSlotForEntry((XI_GLOBAL(uint32_t, 0x10666e2cu)), eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t25 = (FaqHelp_GetSlotForEntry((XI_GLOBAL(uint32_t, 0x10666e2cu)), eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t26 = (*out_edx);
     if (t25 == 0u)
     {
@@ -349,7 +349,7 @@ E_101ed2de:
     *out_edi = edi;
     *out_eax = t43;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t44 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t43, t42, 1u, t42, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t44 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t43, t42, 1u, t42, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t45 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

@@ -13,7 +13,7 @@ uint32_t sqmdIOLoadFile(unsigned char *self, uint32_t arg1, uint32_t in_af, uint
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -148,7 +148,7 @@ L_1028bf84: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t19 = (sqmdIOLoadFile_in_file_sqmdModel(0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t19 = (sqmdIOLoadFile_in_file_sqmdModel(0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t20 = (*out_ecx);
     t21 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(esi));

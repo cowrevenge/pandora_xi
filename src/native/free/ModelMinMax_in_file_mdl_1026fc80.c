@@ -17,7 +17,7 @@ uint32_t ModelMinMax_in_file_mdl(uint32_t pnx_entry, uint32_t in_ebp, uint32_t i
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 double d16;
-    uint32_t eax;
+    uint32_t eax = (*out_eax);
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -265,7 +265,7 @@ E_1026fdb5:
         *out_edx = t26;
         t27 = xi_ld32(pnx_sp0 + (-4));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-        t28 = (StAvatar_SelectEntry(t26, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t28 = (StAvatar_SelectEntry(t26, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t29 = (*out_ecx);
         t30 = (*out_edx);
         eax = t28;

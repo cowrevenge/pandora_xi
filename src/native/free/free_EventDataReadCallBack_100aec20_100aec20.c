@@ -28,7 +28,7 @@ void free_EventDataReadCallBack_100aec20(void *self, struct o_100aec20_1 *arg1, 
     return;
 L_100aec47:;
     *arg3 = (uint8_t)1u;
-    g_10489904 = (struct o_n8492 *)arg1;
+    g_10489904 = (struct o_n8542 *)arg1;
     *out_edx = (uintptr_t)arg3;
     return;
 }

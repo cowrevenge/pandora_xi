@@ -20,8 +20,8 @@ double d30;
     uint32_t ebp;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_4;
     uint32_t loc_8;
     uint32_t t1;
@@ -110,7 +110,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
     t2 = (*out_edx);
     t3 = arg_0x4;
     *out_edx = t2;
-    t4 = (XiActor_XiActor_GetRenderFlags0_Bit13(t3, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (XiActor_XiActor_GetRenderFlags0_Bit13(t3, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t5 = (*out_edx);
     arg_0x4 = (uint32_t)((uint8_t)t4 == 1u);
     if (t1 == 0u)
@@ -209,7 +209,7 @@ E_100834cb:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t13 = (config_get_value(0x97u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (config_get_value(0x97u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if (t13 == 0u)
@@ -280,7 +280,7 @@ L_10083525: ;
 E_10083525:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t20 = (config_get_value(0xaau, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (config_get_value(0xaau, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t21 = (*out_edx);
     if (t20 == 0u)
     {
@@ -320,7 +320,7 @@ E_10083562:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-            t22 = (XiActor_XiActor_test_member_for_CXiActor_ComputeDrawState(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t22 = (XiActor_XiActor_test_member_for_CXiActor_ComputeDrawState(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t23 = (*out_edx);
             if ((uint8_t)t22 == 0u)
             {
@@ -356,7 +356,7 @@ E_10083582:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t26 = (XiActor_GetGameStatus(edi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t26 = (XiActor_GetGameStatus(edi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t27 = (*out_ecx);
     t28 = (*out_edx);
     if (arg_0x4 == 0u)
@@ -416,7 +416,7 @@ L_100835e2: ;
 E_100835e2:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t29 = (XiActor_CXiActor_IsModelMissingOrSuppressed(edi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t29 = (XiActor_CXiActor_IsModelMissingOrSuppressed(edi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     if (t29 == 0u)
     {
         eax = t29;

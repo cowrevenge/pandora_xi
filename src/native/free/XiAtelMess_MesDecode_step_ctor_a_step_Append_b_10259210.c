@@ -12,8 +12,8 @@ void XiAtelMess_MesDecode_step_ctor_a_step_Append_b(struct o_102591a0_1 *self, u
     uint32_t edx;
     struct o_10259210_v1 *t1;
     uint32_t t2;
-    uint32_t t3;
-    struct o_10003710_v50 *t4;
+    uintptr_t t3;
+    struct o_10003710_v53 *t4;
     uintptr_t t5;
     t1 = ((struct o_10259210_v1 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(0x18u), out_eax, out_ecx, out_edx)));
     t2 = (uint32_t)(*out_edx);
@@ -35,8 +35,8 @@ void XiAtelMess_MesDecode_step_ctor_a_step_Append_b(struct o_102591a0_1 *self, u
     }
     *out_eax = (uintptr_t)((struct o_10018310_3 *)eax);
     *out_edx = edx;
-    t3 = (uint32_t)((uint32_t)(DmsgText_Append((struct o_10259120_0 *)self, ((struct o_10018310_3 *)eax), out_edx), 0u));
-    t4 = ((struct o_10003710_v50 *)(*out_ecx));
+    t3 = DmsgText_Append((struct o_10259120_0 *)self, ((struct o_10018310_3 *)eax), out_edx);
+    t4 = ((struct o_10003710_v53 *)(*out_ecx));
     t5 = (*out_edx);
     self->f_0 = 1u;
     (DmsgText_IsEmpty((uint32_t *)t4, out_eax), 0u);

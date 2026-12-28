@@ -15,7 +15,7 @@ uint32_t send_0x113_sitchair(unsigned char *self, uint32_t arg3, uint32_t in_eax
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;

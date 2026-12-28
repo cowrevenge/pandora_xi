@@ -101,7 +101,7 @@ E_101a6d92:
     *out_edi = edi;
     *out_edx = t11;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t12 = (uint32_t)(uintptr_t)((NetCellFont_AddEntry(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x25u), 0u, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t12 = (uint32_t)(uintptr_t)(NetCellFont_AddEntry(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x25u), 0u, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)));
     t13 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -117,7 +117,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t15 = (*out_edx);
     *out_edi = edi;
     *out_edx = t15;
-    t16 = (NetCellFont_AddEntry(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0u, 0u, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = NetCellFont_AddEntry(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0u, 0u, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t17 = (*out_edx);
     eax = t16;
     edx = t17;

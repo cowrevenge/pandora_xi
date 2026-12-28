@@ -78,7 +78,7 @@ void YkDrawBar2(uintptr_t arg4, uintptr_t arg5, uintptr_t arg7, uintptr_t arg8, 
     *out_edi = (uintptr_t)edi;
     *out_eax = arg1;
     *out_edx = arg2;
-    t9 = ((XI_AT(-44) YkCommon_DrawFractionRange(arg1, arg2, arg3, arg4, cow_f2bits(loc_4_f), (struct o_101c9550_v149 *)t8, arg7, arg8, arg9, arg10, 0u, 0u, arg2, cow_f2bits(loc_4_f), (uintptr_t)t8, arg7, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+    t9 = ((XI_AT(-44) YkCommon_DrawFractionRange(arg1, arg2, arg3, arg4, cow_f2bits(loc_4_f), (struct o_101c9550_v150 *)t8, arg7, arg8, arg9, arg10, 0u, 0u, arg2, cow_f2bits(loc_4_f), (uintptr_t)t8, arg7, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
     t10 = (*out_edx);
     t11 = (in_ebx & 0xffffff00u) | (*edi);
     t12 = ((uint8_t)arg5) - ((uint8_t)t11);

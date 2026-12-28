@@ -12,7 +12,7 @@ uint32_t script_do_script_eval_logical_expression_inner_step_a_shared_step(unsig
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

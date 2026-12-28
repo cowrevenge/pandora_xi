@@ -5,7 +5,7 @@
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void CTkMenuWind_menu_level_a(uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkMenuWind_menu_level_a(uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -13,7 +13,7 @@ void CTkMenuWind_menu_level_a(uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -80,5 +80,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
         }
     }
     *out_esi = xi_ld32(pnx_sp0 + (-12));
-    return;
+    return (uint32_t)(eax);
 }

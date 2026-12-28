@@ -49,7 +49,7 @@ void D3DX_h2v2_fancy_upsample(struct o_1030555f_v82 *arg1, struct o_1030587a_1 *
         else
         {
             edx = (uintptr_t)((struct o_1030587a_v8 *)eax)->f_0;
-            edi = (uintptr_t)((struct o_n9248 *)((unsigned char *)((struct o_1030587a_v8 *)eax) - XI_BY(4, 8)))->f_0;
+            edi = (uintptr_t)((struct o_n9299 *)((unsigned char *)((struct o_1030587a_v8 *)eax) - XI_BY(4, 8)))->f_0;
         }
         t2 = ((struct o_1030587a_v12 *)edi)->f_1;
         t3 = ((struct o_1030587a_v12 *)edx)->f_1;

@@ -14,7 +14,7 @@ void Mdl_do_GetFlagByte14(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, ui
     int iVar2;
     iVar2 = param_1 * 0xc0 + (XI_GLOBAL(uint32_t, 0x1099aedcu));
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar2) + (188)) != 0) {
-        cVar1 = (SqDebug_GetFlagByte14(XI_CAST(uint32_t *, in_eax), &pnx_callee_eax), 0u);
+        cVar1 = (SqDebug_GetFlagByte14(XI_CAST(uint32_t *, in_eax), &pnx_callee_eax), pnx_callee_eax);
         if (cVar1 == '\0') {
           (SqDebug_SetByte14(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, iVar2) + (188))), 0xff), 0u);
           pnx_gcall(0x10285810u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, iVar2) + (188))));

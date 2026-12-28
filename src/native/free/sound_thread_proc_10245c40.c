@@ -99,7 +99,7 @@ E_10245c40:;
     E_10245c53:;
         *out_eax = eax;
         t1 = g_106690b0;
-        t2 = ((XI_AT(-16) sound_thread_proc_inner_step((struct o_100493f0_v7 *)t1, 1u, 0u, edi, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+        t2 = ((XI_AT(-16) sound_thread_proc_inner_step((struct o_100493f0_v7 *)t1, 1u, 0u, edi, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
         t3 = (uint32_t)(*out_ecx);
         t4 = (uint32_t)(*out_edx);
         eax = t2;

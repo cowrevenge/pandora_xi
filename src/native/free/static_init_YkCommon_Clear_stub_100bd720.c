@@ -11,7 +11,7 @@ void static_init_YkCommon_Clear_stub(uint32_t pnx_sp0_src, uint32_t *out_eax, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (YkCommon_Clear_on_static_object((*out_eax), (pnx_esp - 0x4u), out_edx), 0u);
+    *out_eax = YkCommon_Clear_on_static_object((*out_eax), (pnx_esp - 0x4u), out_edx);
     pnx_tail_100bd740_100bd720((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(out_edx));
     return;
       return;

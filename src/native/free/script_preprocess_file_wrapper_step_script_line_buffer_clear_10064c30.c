@@ -33,7 +33,7 @@ uint32_t script_preprocess_file_wrapper_step_script_line_buffer_clear(uint32_t p
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;

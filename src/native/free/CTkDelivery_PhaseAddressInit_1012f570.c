@@ -57,7 +57,7 @@ E_1012f58b:
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (CTkStringDlg_SetString(XI_CAST(unsigned char *, ecx), 0x103d3c84u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (CTkStringDlg_SetString(XI_CAST(unsigned char *, ecx), 0x103d3c84u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = (XI_GLOBAL(uint32_t, 0x10578470u));
@@ -79,7 +79,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t12 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578470u))) + (8));
     *out_eax = (XI_GLOBAL(uint32_t, 0x10578470u));
     t13 = (XI_GLOBAL(uint32_t, 0x10578470u));
-    t14 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t12, 0u, t11, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t12, 0u, t11, (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     (SendReqPost_work(2u, 0xffffffffu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);

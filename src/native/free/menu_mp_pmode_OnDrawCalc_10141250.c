@@ -19,7 +19,7 @@ void menu_mp_pmode_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t 
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -106,7 +106,7 @@ E_101412ad:
     t8 = xi_ld32(self + (8));
     *out_edx = t8;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t9 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t8, 1u, eax, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t8, 1u, eax, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t10 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t10;
@@ -119,7 +119,7 @@ E_101412c8:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t11 = (menu_mp_pmode_OnDrawCalc_step_GetActor((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t11 = (menu_mp_pmode_OnDrawCalc_step_GetActor((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t12 = (*out_edx);
         xi_st32(self + (24), (uint32_t)(t11));
         if (t11 != 0xffffffffu)
@@ -134,7 +134,7 @@ E_101412d7:
             t13 = xi_ld32(self + (8));
             *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-            t14 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t13, 1u, t13, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t14 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t13, 1u, t13, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t15 = (*out_edx);
             eax = t14;
             edx = t15;
@@ -148,7 +148,7 @@ E_101412e7:
         t18 = (*out_edx);
         xi_st8(self + (20), (uint8_t)((uint8_t)t17));
         *out_edx = t18;
-    t19 = (uint32_t)(uintptr_t)((menu_mp_pmode_OnDrawCalc_step_HaveTarget(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t19 = (uint32_t)(uintptr_t)((menu_mp_pmode_OnDrawCalc_step_HaveTarget(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
         t20 = (*out_edx);
         eax = t19;
         edx = t20;

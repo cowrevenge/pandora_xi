@@ -38,7 +38,7 @@ extern uintptr_t png_zalloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t
 extern void png_free_data(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define png_free_data(sp, ...) (png_free_data)(__VA_ARGS__)
 #endif
-void png_set_PLTE(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_102c845a_3 *arg1, struct o_102c845a_4 *arg2, uint32_t arg3, struct o_102c36dc_4 *in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void png_set_PLTE(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_102c845a_3 *arg1, struct o_102c845a_4 *arg2, uint32_t arg3, struct o_102bca45_v45 *in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -57,7 +57,7 @@ void png_set_PLTE(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_102c8
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     void *t2;
     uintptr_t t3;
     uint32_t t4;
@@ -69,7 +69,7 @@ void png_set_PLTE(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_102c8
     switch (pnx_entry)
     {
         case 1:
-            in_eax = ((struct o_102c36dc_4 *)(*out_eax));
+            in_eax = ((struct o_102bca45_v45 *)(*out_eax));
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -79,7 +79,7 @@ void png_set_PLTE(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_102c8
             *out_esi = l_4;
             goto E_102c8464;
         case 2:
-            in_eax = ((struct o_102c36dc_4 *)(*out_eax));
+            in_eax = ((struct o_102bca45_v45 *)(*out_eax));
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -89,7 +89,7 @@ void png_set_PLTE(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_102c8
             *out_esi = l_4;
             goto E_102c846c;
         case 3:
-            eax = (uintptr_t)((struct o_102c36dc_4 *)(*out_eax));
+            eax = (uintptr_t)((struct o_102bca45_v45 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -99,7 +99,7 @@ void png_set_PLTE(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_102c8
             *out_esi = l_4;
             goto E_102c847a;
         case 4:
-            eax = (uintptr_t)((struct o_102c36dc_4 *)(*out_eax));
+            eax = (uintptr_t)((struct o_102bca45_v45 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -109,7 +109,7 @@ void png_set_PLTE(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_102c8
             *out_esi = l_4;
             goto E_102c8487;
         case 5:
-            eax = (uintptr_t)((struct o_102c36dc_4 *)(*out_eax));
+            eax = (uintptr_t)((struct o_102bca45_v45 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -119,7 +119,7 @@ void png_set_PLTE(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_102c8
             *out_esi = l_4;
             goto E_102c8494;
         case 6:
-            eax = (uintptr_t)((struct o_102c36dc_4 *)(*out_eax));
+            eax = (uintptr_t)((struct o_102bca45_v45 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -129,7 +129,7 @@ void png_set_PLTE(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_102c8
             *out_esi = l_4;
             goto E_102c849f;
         case 7:
-            eax = (uintptr_t)((struct o_102c36dc_4 *)(*out_eax));
+            eax = (uintptr_t)((struct o_102bca45_v45 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -139,7 +139,7 @@ void png_set_PLTE(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_102c8
             *out_esi = l_4;
             goto E_102c84a1;
         case 8:
-            eax = (uintptr_t)((struct o_102c36dc_4 *)(*out_eax));
+            eax = (uintptr_t)((struct o_102bca45_v45 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_ebx = l_c;
@@ -150,7 +150,7 @@ void png_set_PLTE(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_102c8
             *out_esi = l_4;
             goto E_102c84b9;
         case 9:
-            eax = (uintptr_t)((struct o_102c36dc_4 *)(*out_eax));
+            eax = (uintptr_t)((struct o_102bca45_v45 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -170,7 +170,7 @@ E_102c845a:;
         {
         E_102c846c:;
             *out_eax = (uintptr_t)in_eax;
-            t1 = (uint32_t)((uint32_t)(png_free_data(-28, 0x0u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)arg2, 0x1000u, 0u, in_ebx, in_edi, in_edx, in_esi, in_edi, in_esi, (uintptr_t)arg2, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u));
+            t1 = (png_free_data(-28, 0x0u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)arg2, 0x1000u, 0u, in_ebx, in_edi, in_edx, in_esi, in_edi, in_esi, (uintptr_t)arg2, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
             t2 = ((void *)(*out_ecx));
             t3 = (*out_edx);
             eax = t1;
@@ -222,4 +222,4 @@ E_102c84dc:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_set_PLTE(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a12) png_set_PLTE(((a0) == 0x102c8464u ? 1u : (a0) == 0x102c846cu ? 2u : (a0) == 0x102c847au ? 3u : (a0) == 0x102c8487u ? 4u : (a0) == 0x102c8494u ? 5u : (a0) == 0x102c849fu ? 6u : (a0) == 0x102c84a1u ? 7u : (a0) == 0x102c84b9u ? 8u : (a0) == 0x102c84dcu ? 9u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_102c845a_3 *)(uintptr_t)(a3), (struct o_102c845a_4 *)(uintptr_t)(a4), (a5), (struct o_102c36dc_4 *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define png_set_PLTE(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a12) png_set_PLTE(((a0) == 0x102c8464u ? 1u : (a0) == 0x102c846cu ? 2u : (a0) == 0x102c847au ? 3u : (a0) == 0x102c8487u ? 4u : (a0) == 0x102c8494u ? 5u : (a0) == 0x102c849fu ? 6u : (a0) == 0x102c84a1u ? 7u : (a0) == 0x102c84b9u ? 8u : (a0) == 0x102c84dcu ? 9u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_102c845a_3 *)(uintptr_t)(a3), (struct o_102c845a_4 *)(uintptr_t)(a4), (a5), (struct o_102bca45_v45 *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

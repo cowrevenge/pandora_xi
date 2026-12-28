@@ -325,7 +325,7 @@ L_1018a92f: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x58u;
-    t40 = (uint32_t)(uintptr_t)((Time_Normalize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u), arg3, eax, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t40 = (uint32_t)(uintptr_t)(Time_Normalize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u), arg3, eax, edx, (uint32_t *)(uintptr_t)(out_edx)));
     t41 = (*out_edx);
     t42 = xi_ld32(self + (24));
     xi_st32(pnx_sp0 + (-92), (uint32_t)(t42));

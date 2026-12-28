@@ -19,12 +19,12 @@ void FindHandler(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint3
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x54u;
 uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_14;
     uint32_t loc_20;
     uint32_t loc_24;
@@ -200,7 +200,7 @@ E_1032106e:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
 
-    t4 = (free_inconsistency_10321895(0u, XI_CAST(unsigned char *, ecx), ebp, ebx, edi, in_edx, esi, in_fs_base, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (free_inconsistency_10321895(0u, XI_CAST(unsigned char *, ecx), ebp, ebx, edi, in_edx, esi, in_fs_base, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     t7 = machine_ebp;
@@ -317,7 +317,7 @@ E_103210d0:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x28u;
 
-        t27 = (free_inconsistency_10321895(0u, XI_CAST(unsigned char *, ecx), ebp, ebx, edi, edx, esi, in_fs_base, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t27 = (free_inconsistency_10321895(0u, XI_CAST(unsigned char *, ecx), ebp, ebx, edi, edx, esi, in_fs_base, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t28 = (*out_ecx);
         t29 = (*out_edx);
         t30 = machine_ebp;
@@ -381,7 +381,7 @@ E_103210ee:
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0x28u;
 
-                t36 = (free_inconsistency_10321895(0u, XI_CAST(unsigned char *, ecx), ebp, ebx, edi, edx, esi, in_fs_base, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t36 = (free_inconsistency_10321895(0u, XI_CAST(unsigned char *, ecx), ebp, ebx, edi, edx, esi, in_fs_base, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t37 = (*out_ecx);
                 t38 = (*out_edx);
                 t39 = machine_ebp;
@@ -532,7 +532,7 @@ E_1032118f:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x28u;
 
-    *out_eax = (CatchIt(0u, XI_CAST(unsigned char *, ecx), esi, t71, t70, t69, t68, t67, xi_ld32(XI_PTR(unsigned char *, edi) + (0)), ebx, ebx, edi, esi, (pnx_esp - 0x30u), esi, t71, t69, t68, t67, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (0))), ebx, t65, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (CatchIt(0u, XI_CAST(unsigned char *, ecx), esi, t71, t70, t69, t68, t67, xi_ld32(XI_PTR(unsigned char *, edi) + (0)), ebx, ebx, edi, esi, (pnx_esp - 0x30u), esi, t71, t69, t68, t67, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (0))), ebx, t65, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t72 = (*out_ecx);
     t73 = (*out_edx);
     ecx = t72;
@@ -583,7 +583,7 @@ E_103211dc:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(esi));
     pnx_esp = pnx_sp0_src - 0x28u;
 
-    *out_eax = (FindHandlerForForeignException(0u, XI_CAST(unsigned char *, ecx), esi, t86, t85, t84, t83, t82, t81, t80, ebp, ebx, edi, edx, esi, in_fs_base, esi, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (FindHandlerForForeignException(0u, XI_CAST(unsigned char *, ecx), esi, t86, t85, t84, t83, t82, t81, t80, ebp, ebx, edi, edx, esi, in_fs_base, esi, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
 E_103211f7:
     goto L_103211d1;
 L_103211fc: ;

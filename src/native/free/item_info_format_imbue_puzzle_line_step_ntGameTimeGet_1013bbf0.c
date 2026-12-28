@@ -19,7 +19,7 @@ void item_info_format_imbue_puzzle_line_step_ntGameTimeGet(uint32_t pnx_entry, u
 unsigned af;
     unsigned cf;
     uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -206,7 +206,7 @@ E_1013bc36:
                     t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
                     t3 = xi_ld16(XI_PTR(unsigned char *, eax) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
-                    t4 = (ntGameTimeGet((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t4 = (ntGameTimeGet((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                     t5 = (*out_ecx);
                     t6 = (*out_edx);
                     eax = t4;
@@ -228,7 +228,7 @@ E_1013bc52:
                     *out_ecx = t7;
                     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
-                    t8 = (item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_b(t7, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                    t8 = (item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_b(t7, esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                     t9 = (*out_ecx);
                     t10 = (*out_edx);
                     eax = t8;
@@ -240,7 +240,7 @@ E_1013bc5d:
                     *out_ecx = ecx;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x44u;
-                    t11 = (ntGameTimeDiff(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t11 = (ntGameTimeDiff(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                     t12 = (*out_ecx);
                     t13 = (*out_edx);
                     eax = t11;
@@ -306,7 +306,7 @@ E_1013bcb0:
                     *out_edx = xi_ld32(pnx_sp0 + (-44));
                     t19 = xi_ld32(pnx_sp0 + (-44));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
-                    t20 = (item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_a(t18, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                    t20 = (item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_a(t18, esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                     t21 = (*out_ecx);
                     t22 = (*out_edx);
                     eax = t20;
@@ -318,7 +318,7 @@ E_1013bcbf:
                     *out_ecx = ecx;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x44u;
-                    t23 = (ntGameTimeDiff(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t23 = (ntGameTimeDiff(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                     t24 = (*out_ecx);
                     t25 = (*out_edx);
                     eax = t23;

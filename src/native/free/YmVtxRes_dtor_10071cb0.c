@@ -13,11 +13,11 @@ extern void YmVtxRes_release_buffer(uintptr_t, uintptr_t, uintptr_t *, uintptr_t
 uintptr_t YmVtxRes_dtor(struct o_10071cb0_0 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uintptr_t t5;
@@ -31,10 +31,10 @@ uintptr_t YmVtxRes_dtor(struct o_10071cb0_0 *self, uint32_t arg1, uint32_t in_ea
         ecx = (uintptr_t)(&self->p_30);
     }
     *out_eax = in_eax;
-    t1 = (YmVtxRes_release_buffer((uintptr_t)((struct o_10071cb0_v1 *)ecx), eax, out_ecx, out_edx), 0u);
-    t2 = (uint32_t)(*out_edx);
+    t1 = (YmVtxRes_release_buffer((uintptr_t)((struct o_10071cb0_v2 *)ecx), eax, out_ecx, out_edx), 0u);
+    t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (uint32_t)((uint32_t)((XI_AT(-4) YmScheduler_dtor((struct o_10071a40_0 *)self, t1, (*out_edx), out_edx)), 0u));
+    t3 = (XI_AT(-4) YmScheduler_dtor((struct o_10071a40_0 *)self, t1, (*out_edx), out_edx));
     t4 = (uint32_t)(*out_ecx);
     t5 = (*out_edx);
     if (!(arg1 & 1u))

@@ -147,7 +147,7 @@ E_1031c98c:
 E_1031c994:
                     *out_eax = eax;
                     pnx_esp = pnx_sp0_src - 0xcu;
-                    t5 = (free_old_sbh_release_region_1031c89a(XI_CAST(unsigned char *, ecx), ecx, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t5 = (free_old_sbh_release_region_1031c89a(XI_CAST(unsigned char *, ecx), ecx, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                     t6 = (*out_edx);
                     eax = t5;
                     edx = t6;

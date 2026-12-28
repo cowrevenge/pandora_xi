@@ -6,8 +6,8 @@
 uintptr_t Allocator_Generic(uintptr_t size, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t eax = (uint32_t)(*out_eax);
+    uintptr_t edx = (uint32_t)(*out_edx);
     *out_eax = (XI_AT(-12) free_nh_malloc_10312fe8((void *)(*out_ecx), size, 1u, eax, edx, out_eax, out_edx));
     eax = (uint32_t)(*out_eax);
     edx = (uint32_t)(*out_edx);

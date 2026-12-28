@@ -38,7 +38,7 @@ void CD3DXCodec_A2B10G10R10_Decode(uint32_t pnx_entry, struct o_102e4327_1 *self
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             self = ((struct o_102e4327_1 *)(*out_ecx));
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -50,7 +50,7 @@ void CD3DXCodec_A2B10G10R10_Decode(uint32_t pnx_entry, struct o_102e4327_1 *self
             *out_edi = l_8;
             goto E_102e469a;
         case 2:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             self = ((struct o_102e4327_1 *)(*out_ecx));
             edx = (*out_edx);
             edi = machine_edi;
@@ -66,7 +66,7 @@ void CD3DXCodec_A2B10G10R10_Decode(uint32_t pnx_entry, struct o_102e4327_1 *self
             *out_esi = l_10;
             goto E_102e46a7;
         case 3:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             self = ((struct o_102e4327_1 *)(*out_ecx));
             edx = (*out_edx);
             edi = machine_edi;
@@ -83,7 +83,7 @@ void CD3DXCodec_A2B10G10R10_Decode(uint32_t pnx_entry, struct o_102e4327_1 *self
             *out_esi = l_10;
             goto E_102e46b5;
         case 4:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             self = ((struct o_102e4327_1 *)(*out_ecx));
             edx = (*out_edx);
             edi = machine_edi;
@@ -100,7 +100,7 @@ void CD3DXCodec_A2B10G10R10_Decode(uint32_t pnx_entry, struct o_102e4327_1 *self
             *out_esi = l_10;
             goto E_102e46bb;
         case 5:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             self = ((struct o_102e4327_1 *)(*out_ecx));
             edx = (*out_edx);
             edi = machine_edi;
@@ -117,7 +117,7 @@ void CD3DXCodec_A2B10G10R10_Decode(uint32_t pnx_entry, struct o_102e4327_1 *self
             *out_esi = l_10;
             goto E_102e46d0;
         case 6:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             self = ((struct o_102e4327_1 *)(*out_ecx));
             edx = (*out_edx);
             edi = machine_edi;
@@ -134,7 +134,7 @@ void CD3DXCodec_A2B10G10R10_Decode(uint32_t pnx_entry, struct o_102e4327_1 *self
             *out_esi = l_10;
             goto E_102e46d6;
         case 7:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             self = ((struct o_102e4327_1 *)(*out_ecx));
             edx = (*out_edx);
             edi = machine_edi;
@@ -151,7 +151,7 @@ void CD3DXCodec_A2B10G10R10_Decode(uint32_t pnx_entry, struct o_102e4327_1 *self
             *out_esi = l_10;
             goto E_102e46ec;
         case 8:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             self = ((struct o_102e4327_1 *)(*out_ecx));
             edx = (*out_edx);
             edi = machine_edi;
@@ -168,7 +168,7 @@ void CD3DXCodec_A2B10G10R10_Decode(uint32_t pnx_entry, struct o_102e4327_1 *self
             *out_esi = l_10;
             goto E_102e46f2;
         case 9:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             self = ((struct o_102e4327_1 *)(*out_ecx));
             edx = (*out_edx);
             edi = machine_edi;
@@ -185,7 +185,7 @@ void CD3DXCodec_A2B10G10R10_Decode(uint32_t pnx_entry, struct o_102e4327_1 *self
             *out_esi = l_10;
             goto E_102e4706;
         case 10:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             self = ((struct o_102e4327_1 *)(*out_ecx));
             edx = (*out_edx);
             edi = machine_edi;
@@ -202,7 +202,7 @@ void CD3DXCodec_A2B10G10R10_Decode(uint32_t pnx_entry, struct o_102e4327_1 *self
             *out_esi = l_10;
             goto E_102e470c;
         case 11:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             self = ((struct o_102e4327_1 *)(*out_ecx));
             edx = (*out_edx);
             edi = machine_edi;
@@ -218,7 +218,7 @@ void CD3DXCodec_A2B10G10R10_Decode(uint32_t pnx_entry, struct o_102e4327_1 *self
             *out_esi = l_10;
             goto E_102e471f;
         case 12:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             self = ((struct o_102e4327_1 *)(*out_ecx));
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -230,7 +230,7 @@ void CD3DXCodec_A2B10G10R10_Decode(uint32_t pnx_entry, struct o_102e4327_1 *self
             *out_edi = l_8;
             goto E_102e4723;
         case 13:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             self = ((struct o_102e4327_1 *)(*out_ecx));
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -240,7 +240,7 @@ void CD3DXCodec_A2B10G10R10_Decode(uint32_t pnx_entry, struct o_102e4327_1 *self
             *out_ebp = l_4;
             goto E_102e472a;
         case 14:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             edx = (*out_edx);
             in_ebx = machine_ebx;
             in_esi = machine_esi;
@@ -310,7 +310,7 @@ E_102e4669:;
             x1 = xi_fr(pnx_fcw, x1 + ((double)g_10345da4));
         }
     E_102e46f2:;
-        ((struct o_10052b70_0 *)edx)->f_8 = (float)((float)xi_fr(pnx_fcw, x1 * x0));
+        ((struct o_1000be50_v31 *)edx)->f_8 = (float)((float)xi_fr(pnx_fcw, x1 * x0));
         t7 = (*((uint32_t *)eax)) >> 0x1eu;
         t8 = *((uint32_t *)eax);
         arg_0xc = t7;

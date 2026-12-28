@@ -4,7 +4,7 @@
 #include "CMoTask_Destructor_100747c0.h"
 #include "YmTask_YmTask_ctor_step_release_owned_object_1006b3b0.h"
 
-void YmTask_ctor(struct o_1006b250_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YmTask_ctor(struct o_1006b250_0 *self, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -20,4 +20,4 @@ void YmTask_ctor(struct o_1006b250_0 *self, uint32_t in_eax, uint32_t in_edx, ui
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmTask_ctor(a0, a1, a2, a3, a4, a5) (XI_SP(a3) YmTask_ctor((struct o_1006b250_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define YmTask_ctor(a0, a1, a2, a3, a4, a5) (XI_SP(a3) YmTask_ctor((struct o_1006b250_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

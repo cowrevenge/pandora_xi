@@ -3,13 +3,13 @@
 #include "YkMyroom_FreeFurniture_101d3dc0.h"
 #include "YkFurniture_dtor_101cd900.h"
 
-void YkMyroom_FreeFurniture(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkMyroom_FreeFurniture(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t edi;
@@ -55,5 +55,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         ebp = ebp - 1u;
         goto L_101d3dd5;
     }
-    return;
+    return (uint32_t)(eax);
 }

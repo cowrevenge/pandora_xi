@@ -12,9 +12,9 @@ uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     uint32_t loc_14;
     uint32_t loc_18;
@@ -153,7 +153,7 @@ E_1028c25b:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t9 = (SqmdModel_GetItemKind3(esi, edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (SqmdModel_GetItemKind3(esi, edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t10 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t9) + (52)) == 0u)
     {

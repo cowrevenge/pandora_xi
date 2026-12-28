@@ -19,11 +19,11 @@ uint32_t CTkSubWindow_do_strstr(uint32_t arg4, uint32_t arg5, uint32_t arg6, uin
 unsigned af;
     unsigned cf;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     unsigned of;
     unsigned pf;
     unsigned sf;

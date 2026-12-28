@@ -154,9 +154,9 @@ double d1;
     double d95;
     uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_1c;
     uint32_t loc_20;
@@ -1051,7 +1051,7 @@ E_100497da:
 E_100497f8:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-    t374 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t374 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t374;
 E_100497fd:
     d375 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (68)) - (double)xi_ldf32(pnx_sp0 + (-12)));
@@ -1153,7 +1153,7 @@ E_100498a4:
 E_100498ae:
         xi_st32(pnx_sp0 + (-96), (uint32_t)(0u));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-    t395 = (uint32_t)(uintptr_t)((Generator_ClearSubobjectOrSetFlag((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t395 = (uint32_t)(uintptr_t)((Generator_ClearSubobjectOrSetFlag((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
         t396 = (*out_edx);
         eax = t395;
         edx = t396;
@@ -1255,7 +1255,7 @@ E_1004992a:
                 *out_eax = eax;
                 *out_edx = edx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-                t350 = (CMoSpline_GetData(eax + 0x30u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t350 = (CMoSpline_GetData(eax + 0x30u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 t351 = (*out_edx);
                 eax = t350;
                 edx = t351;
@@ -1273,7 +1273,7 @@ E_1004994e:
                 *out_eax = eax;
                 *out_edx = edx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-                t353 = (CMoSpline_GetData(eax + 0x30u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t353 = (CMoSpline_GetData(eax + 0x30u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 t354 = (*out_edx);
                 eax = t353;
                 edx = t354;
@@ -1290,7 +1290,7 @@ L_10049973: ;
 E_10049973:
                 *out_eax = eax;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-                t356 = (CMoSpline_GetData(eax + 0x30u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t356 = (CMoSpline_GetData(eax + 0x30u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 eax = t356;
 E_1004997b:
                 d357 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (8)) + (double)xi_ldf32(XI_PTR(unsigned char *, ebp) + (56)));

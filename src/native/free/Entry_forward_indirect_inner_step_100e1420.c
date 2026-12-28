@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Entry_forward_indirect_inner_step_100e1420.h"
 
-void Entry_forward_indirect_inner_step(uint32_t *out_edx)
+uint32_t Entry_forward_indirect_inner_step(uint32_t *out_edx)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
 
     eax = 0x104b0f78u;
@@ -29,5 +29,5 @@ L_100e142c: ;
     eax = eax + 0x7d4u;
     edx = edx - 1u;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

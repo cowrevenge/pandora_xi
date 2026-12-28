@@ -62,7 +62,7 @@ L_1015bbab:;
         edx = t8;
     }
     *out_eax = eax;
-    t9 = ((XI_AT(-8) TargetMenu_ResetState((struct o_1015afa0_0 *)arg3, 0u, out_edx)), 0u);
+    t9 = (XI_AT(-8) TargetMenu_ResetState((struct o_1015afa0_0 *)arg3, 0u, out_edx));
     t10 = (uint32_t)(*out_edx);
     arg3->f_15a9 = (uint8_t)1u;
     *out_edx = t10;

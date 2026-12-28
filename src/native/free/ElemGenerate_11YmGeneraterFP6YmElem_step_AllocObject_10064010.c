@@ -5,7 +5,7 @@
 #include "Mem_AllocObject_10028640.h"
 #include "Rand_SignedUniformTimes_1006bfd0.h"
 
-void ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject(uint32_t pnx_entry, struct o_10064010_1 *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_ebx, struct o_10064010_8 *machine_edi, struct o_10064010_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject(uint32_t pnx_entry, struct o_10064010_1 *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_ebx, struct o_10064010_8 *machine_edi, struct o_10064010_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -67,7 +67,7 @@ void ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject(uint32_t pnx_entry, st
     double d7;
     double d8;
     double d9;
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uint32_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
@@ -193,19 +193,19 @@ E_1006406d:;
     *(uint32_t *)&l_34 = t22;
     l_24 = (float)((float)((double)((float)d21)));
     d23 = xi_fr(pnx_fcw, ((double)l_2c) * ((double)l_44));
-    ((struct o_10064010_v39 *)edi)->f_0 = (uint32_t)cow_f2bits((double)((float)d21));
+    ((struct o_10064010_v40 *)edi)->f_0 = (uint32_t)cow_f2bits((double)((float)d21));
     l_20 = (float)((float)((double)((float)d23)));
     d24 = xi_fr(pnx_fcw, ((double)l_28) * ((double)l_40));
-    ((struct o_10064010_v39 *)edi)->f_4 = (uint32_t)cow_f2bits((double)((float)d23));
+    ((struct o_10064010_v40 *)edi)->f_4 = (uint32_t)cow_f2bits((double)((float)d23));
     l_1c = (float)((float)((double)((float)d24)));
-    ((struct o_10064010_v39 *)edi)->f_8 = (uint32_t)cow_f2bits((double)((float)d24));
+    ((struct o_10064010_v40 *)edi)->f_8 = (uint32_t)cow_f2bits((double)((float)d24));
     (ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject_shared_step(eax, out_ecx, out_edx), 0u);
     t25 = *(uint32_t *)&l_3c;
-    ((struct o_10064010_v39 *)edi)->f_c = t25;
+    ((struct o_10064010_v40 *)edi)->f_c = t25;
     t26 = *(uint32_t *)&l_38;
-    ((struct o_10064010_v39 *)edi)->f_10 = t26;
+    ((struct o_10064010_v40 *)edi)->f_10 = t26;
     t27 = *(uint32_t *)&l_34;
-    ((struct o_10064010_v39 *)edi)->f_14 = t27;
+    ((struct o_10064010_v40 *)edi)->f_14 = t27;
     d28 = xi_fr(pnx_fcw, ((double)l_3c) * ((double)self->f_8));
     l_18 = (float)((float)((double)((float)d28)));
     d29 = xi_fr(pnx_fcw, ((double)l_38) * ((double)self->f_8));
@@ -214,16 +214,16 @@ E_1006406d:;
     d31 = xi_fr(pnx_fcw, ((double)((float)d28)) + ((double)self->f_1c));
     d32 = xi_fr(pnx_fcw, ((double)((float)d29)) + ((double)self->f_20));
     l_4 = (float)((float)((double)((float)d30)));
-    ((struct o_10064010_v39 *)edi)->f_18 = (float)((float)d31);
-    ((struct o_10064010_v39 *)edi)->f_20 = (uint32_t)cow_f2bits((double)((float)d30));
-    ((struct o_10064010_v39 *)edi)->f_1c = (float)((float)d32);
+    ((struct o_10064010_v40 *)edi)->f_18 = (float)((float)d31);
+    ((struct o_10064010_v40 *)edi)->f_20 = (uint32_t)cow_f2bits((double)((float)d30));
+    ((struct o_10064010_v40 *)edi)->f_1c = (float)((float)d32);
     if (((int32_t)(ebx + 1u)) < ((int16_t)self->f_44))
     {
         eax = t27;
         ecx = cow_f2bits((double)((float)d30));
         edx = (uint32_t)((int16_t)self->f_44);
         ebx = ebx + 1u;
-        edi = (uintptr_t)((((struct o_10064010_v39 *)edi) + (1)));
+        edi = (uintptr_t)((((struct o_10064010_v40 *)edi) + (1)));
         loc_30_f = (double)l_30;
         loc_2c_f = (double)l_2c;
         loc_28_f = (double)l_28;
@@ -236,7 +236,7 @@ E_10064158:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef l_14
@@ -261,4 +261,4 @@ E_10064158:;
 #undef l_5c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a10) ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject(((a0) == 0x1006406du ? 1u : (a0) == 0x10064158u ? 2u : 0u), (struct o_10064010_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (struct o_10064010_8 *)(uintptr_t)(a8), (struct o_10064010_1 *)(uintptr_t)(a9), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) ((uint32_t)(uintptr_t)(XI_SP(a10) ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject(((a0) == 0x1006406du ? 1u : (a0) == 0x10064158u ? 2u : 0u), (struct o_10064010_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (struct o_10064010_8 *)(uintptr_t)(a8), (struct o_10064010_1 *)(uintptr_t)(a9), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18))))

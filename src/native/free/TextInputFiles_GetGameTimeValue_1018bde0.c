@@ -13,12 +13,12 @@ uint32_t TextInputFiles_GetGameTimeValue(uintptr_t self, uint32_t in_edx, uintpt
     XI_ENTER
 #ifdef XI_STACK
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_1002d680_1 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_1002d680_1 *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10042660_0 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10042660_0 *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_c;
-    struct o_1002d680_1 l_8;
-    struct o_1002d680_1 l_4;
+    struct o_10042660_0 l_8;
+    struct o_10042660_0 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -71,7 +71,7 @@ L_1018be0a:;
     (Time_Normalize(&l_8, t6, eax, (*out_edx), out_edx), 0u);
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = XiDateTime_GetTotalDays((struct o_100741e0_1 *)(&l_8));
+    t9 = XiDateTime_GetTotalDays((struct o_1018bd30_0 *)(&l_8));
     t10 = (*out_edx);
     q11 = (int64_t)cow_muls(0x92492493u, (uint32_t)t9);
     t12 = (uint32_t)(((int32_t)((uint32_t)t9 + cow_qhi(q11))) >> 2u);

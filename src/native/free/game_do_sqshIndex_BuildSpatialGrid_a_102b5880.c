@@ -47,8 +47,8 @@ uintptr_t game_do_sqshIndex_BuildSpatialGrid_a(uint32_t pnx_entry, struct o_102b
     uintptr_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
-    uint32_t edx;
-    uintptr_t esi;
+    uint32_t edx = in_edx;
+    uintptr_t esi = in_esi;
     void *t1;
     uint32_t t10;
     uint32_t t11;

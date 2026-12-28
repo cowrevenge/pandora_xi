@@ -97,7 +97,7 @@ E_10315d1f:
         *out_eax = t6;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
 
-        t8 = (free_freeptd_1031a0b4(XI_CAST(unsigned char *, t7), t6, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (free_freeptd_1031a0b4(XI_CAST(unsigned char *, t7), t6, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t9 = (*out_edx);
         eax = t8;
         edx = t9;

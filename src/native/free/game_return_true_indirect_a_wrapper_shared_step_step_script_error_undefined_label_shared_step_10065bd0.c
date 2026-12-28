@@ -27,7 +27,7 @@ void game_return_true_indirect_a_wrapper_shared_step_step_script_error_undefined
     uintptr_t edx;
     uintptr_t esi;
     struct x_menu_lnowin *t1;
-    struct o_10003710_v50 *t10;
+    struct o_10003710_v53 *t10;
     struct o_10065bd0_16 *t11;
     struct x_menu_lnowin *t12;
     uint32_t t13;

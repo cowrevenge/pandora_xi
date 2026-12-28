@@ -21,8 +21,8 @@ uint32_t faq_knowledge_base_load(uint32_t pnx_entry, uint32_t in_ebp, uint32_t i
     uint32_t pnx_esp = pnx_sp0_src - 0x220u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -104,7 +104,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x208u);
     *out_edx = t2;
     t3 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     pnx_esp = pnx_sp0_src - 0x20cu;
-    t4 = (XiFileManager_getSaveDataFileSize(t3, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (XiFileManager_getSaveDataFileSize(t3, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if ((int32_t)t4 >= 0)
@@ -155,7 +155,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x208u);
     *out_edx = t12;
     t13 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     pnx_esp = pnx_sp0_src - 0x20cu;
-    t14 = (XiFileManager_getSaveDataFileSize(t13, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (XiFileManager_getSaveDataFileSize(t13, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     if ((int32_t)t14 >= 0)
@@ -206,7 +206,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x208u);
     *out_edx = t22;
     t23 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     pnx_esp = pnx_sp0_src - 0x20cu;
-    t24 = (XiFileManager_getSaveDataFileSize(t23, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = (XiFileManager_getSaveDataFileSize(t23, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t25 = (*out_ecx);
     t26 = (*out_edx);
     if ((int32_t)t24 >= 0)

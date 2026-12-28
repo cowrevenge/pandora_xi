@@ -14,7 +14,7 @@ uint32_t send_0x0D1(void *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uin
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -37,12 +37,12 @@ uint32_t send_0x0D1(void *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uin
     *out_edx = edx;
     return (uint32_t)eax & 0xffffff00u;
 L_100f0ba8:;
-    ((struct o_100f0b90_v10 *)eax)->f_4 = (uint16_t)((uint16_t)arg1);
-    ((struct o_100f0b90_v10 *)eax)->f_a = (uint8_t)((uint8_t)arg2);
-    ((struct o_100f0b90_v10 *)eax)->f_6 = (uint8_t)((uint8_t)arg3);
-    ((struct o_100f0b90_v10 *)eax)->f_7 = (uint8_t)((uint8_t)arg4);
-    ((struct o_100f0b90_v10 *)eax)->f_8 = (uint8_t)((uint8_t)arg5);
-    ((struct o_100f0b90_v10 *)eax)->f_9 = (uint8_t)((uint8_t)arg6);
+    ((struct o_100f0b90_v11 *)eax)->f_4 = (uint16_t)((uint16_t)arg1);
+    ((struct o_100f0b90_v11 *)eax)->f_a = (uint8_t)((uint8_t)arg2);
+    ((struct o_100f0b90_v11 *)eax)->f_6 = (uint8_t)((uint8_t)arg3);
+    ((struct o_100f0b90_v11 *)eax)->f_7 = (uint8_t)((uint8_t)arg4);
+    ((struct o_100f0b90_v11 *)eax)->f_8 = (uint8_t)((uint8_t)arg5);
+    ((struct o_100f0b90_v11 *)eax)->f_9 = (uint8_t)((uint8_t)arg6);
     *out_eax = eax;
     *out_edx = ((uint32_t)edx & 0xffffff00u) | ((uint8_t)arg6);
     t4 = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0xcu, (uintptr_t)0u);

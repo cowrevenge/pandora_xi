@@ -3,12 +3,12 @@
 #include "sqLocalTime_101c8d10.h"
 #include "localtime_10314dd1.h"
 
-void sqLocalTime(uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqLocalTime(uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -53,5 +53,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu);
     t5 = esi + xi_ld32(XI_PTR(unsigned char *, t3) + (20));
     xi_st32(XI_PTR(unsigned char *, t3) + (20), (uint32_t)(t5));
     *out_edx = t4;
-    return;
+    return (uint32_t)(eax);
 }

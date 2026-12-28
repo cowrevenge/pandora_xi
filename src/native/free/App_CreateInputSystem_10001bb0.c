@@ -26,7 +26,7 @@ uint32_t App_CreateInputSystem(void *self, uint32_t arg1, uint32_t in_edx, uintp
     edx = t2;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = (Input_InitState((struct o_10005660_0 *)eax, out_eax), 0u);
+    t3 = (Input_InitState((struct o_10005660_0 *)eax, out_eax), (*out_eax));
     t4 = (uint32_t)(*out_edx);
     g_10455c20 = t3;
     if (t3 == 0)

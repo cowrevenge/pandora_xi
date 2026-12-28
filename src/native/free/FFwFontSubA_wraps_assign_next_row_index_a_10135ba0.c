@@ -14,7 +14,7 @@ uint32_t FFwFontSubA_wraps_assign_next_row_index_a(uint32_t *param_1, uint32_t p
 
     if ((int32_t)(*(uint32_t *)((char *)(param_1) + 28u)) == 1) {
         xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781c8u))) + (4), (uint8_t)(0));
-        *out_eax = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))) + (8)), 0, (*out_edx), out_edx), 0u);
+        *out_eax = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))) + (8)), 0, (*out_edx), out_edx);
         return 0;
       }
       return (FFwFont_menu_mcresed(pnx_esp, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));

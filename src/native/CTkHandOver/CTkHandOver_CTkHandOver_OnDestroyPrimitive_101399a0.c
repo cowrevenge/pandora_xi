@@ -25,7 +25,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     *out_edx = in_edx;
-    t1 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036f718u, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036f718u, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x10663740u)) == 0u)
     {

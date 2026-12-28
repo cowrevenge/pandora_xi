@@ -59,7 +59,7 @@ E_1006a325:
         *out_eax = eax;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
-        t3 = (CAcc_fn_10009e00((uint32_t)(uintptr_t)(xi_ld32(self + (3528))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t3 = (CAcc_fn_10009e00((uint32_t)(uintptr_t)(xi_ld32(self + (3528))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t4 = (*out_edx);
         t5 = xi_ld32(XI_PTR(unsigned char *, t3) + (8));
         t6 = xi_ld32(self + (3528));
@@ -68,7 +68,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
         arg_0x10 = (float)((float)(double)(int32_t)t7);
         *out_eax = t5;
         *out_edx = t4;
-        t8 = (CAcc_fn_10009e00(t6, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t8 = (CAcc_fn_10009e00(t6, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t9 = (*out_edx);
         d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x10 / (double)(int32_t)xi_ld32(XI_PTR(unsigned char *, t8) + (12))) * (double)(XI_GLOBAL(float, 0x1032c0f4u)));
         arg_0x10 = (float)((float)d10);

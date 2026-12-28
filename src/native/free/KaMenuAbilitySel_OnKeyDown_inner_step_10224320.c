@@ -3,7 +3,7 @@
 #include "KaMenuAbilitySel_OnKeyDown_inner_step_10224320.h"
 #include "KaMenuAbilitySel_OnKeyDown_inner_step_inner_step_102240b0.h"
 
-void KaMenuAbilitySel_OnKeyDown_inner_step(unsigned char *self, uint32_t in_df, uint32_t pnx_sp0_src)
+uint32_t KaMenuAbilitySel_OnKeyDown_inner_step(unsigned char *self, uint32_t in_df, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -12,7 +12,7 @@ void KaMenuAbilitySel_OnKeyDown_inner_step(unsigned char *self, uint32_t in_df, 
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t cf;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -89,7 +89,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             (KaMenuAbilitySel_OnKeyDown_inner_step_inner_step((uint32_t *)(uintptr_t)(uintptr_t)(self), t3, t2, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
         }
     }
-    return;
+    return (uint32_t)(eax);
 L_10224338: ;
     ecx = 0u;
     goto L_1022433a;

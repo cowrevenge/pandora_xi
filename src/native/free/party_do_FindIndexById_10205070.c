@@ -3,11 +3,11 @@
 #include "party_do_FindIndexById_10205070.h"
 #include "YkPartyListBase_fn_10203540_10203540.h"
 
-void party_do_FindIndexById(uint32_t arg1, uint32_t *out_edx)
+uint32_t party_do_FindIndexById(uint32_t arg1, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 unsigned cf;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t edx;
     unsigned of;
     int64_t q6;
@@ -38,5 +38,5 @@ unsigned cf;
     XI_GLOBAL(uint8_t, 0x106643f5u) = (uint8_t)((uint8_t)((uint8_t)eax + (uint8_t)edx));
 ;
     *out_edx = edx;
-    (eax & 0xffffff00u) | (uint8_t)((uint8_t)eax + (uint8_t)edx); return;
+    return (uint32_t)((eax & 0xffffff00u) | (uint8_t)((uint8_t)eax + (uint8_t)edx));
 }

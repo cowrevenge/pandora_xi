@@ -11,8 +11,8 @@ void ElemFog_ComputeWorldPos(unsigned char *self, uint32_t arg1, uint32_t in_edi
 double d11;
     double d13;
     double d8;
-    uint32_t eax;
-    uint32_t edx;
+    uint32_t eax = (*out_eax);
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t10;
     uint32_t t12;

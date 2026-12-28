@@ -24,7 +24,7 @@ uint32_t SqinSkin_ResizeItemArray(struct o_1029a350_0 *arg1, uint32_t arg2, uint
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t t1;
     uintptr_t t2;
     if (arg1 == 0)
@@ -37,7 +37,7 @@ uint32_t SqinSkin_ResizeItemArray(struct o_1029a350_0 *arg1, uint32_t arg2, uint
         eax = in_eax;
         goto L_1029a38f;
     }
-    t1 = arg1->f_38;
+    t1 = arg1->a_0[3].f_8;
     t2 = sqMemRealloc(-20, 0x0u, t1, t1, arg2 * 4u, (uintptr_t)(&g_103bc310), 0x195u, eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, t1, arg2 * 4u, (uintptr_t)(&g_103bc310), 0x195u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     if (t2 == 0)
     {
@@ -46,7 +46,7 @@ uint32_t SqinSkin_ResizeItemArray(struct o_1029a350_0 *arg1, uint32_t arg2, uint
     }
     eax = t2;
     arg1->f_40 = arg2;
-    arg1->f_38 = eax;
+    arg1->a_0[3].f_8 = eax;
     return ((uint32_t)eax & 0xffffff00u) | ((uint8_t)((uint32_t)eax | 0xffu));
 L_1029a38f:;
     return (uint32_t)eax & 0xffffff00u;

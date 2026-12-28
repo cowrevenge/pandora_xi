@@ -382,7 +382,7 @@ E_101bb8d7:
     t34 = xi_ld32(self + (548));
     t35 = xi_ld32(pnx_sp0 + (-4));
     pnx_esp = pnx_sp0_src - 0x6cu;
-    *out_eax = (uint32_t)(uintptr_t)((FsWordCategory_init((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + t34 * 0x1f0u + 0x22cu), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    *out_eax = (uint32_t)(uintptr_t)((FsWordCategory_init((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + t34 * 0x1f0u + 0x22cu), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     xi_st32(pnx_sp0 + (-112), (uint32_t)(0u));
     t36 = xi_ld32(self + (548));
     t37 = xi_ld32(pnx_sp0 + (-4));

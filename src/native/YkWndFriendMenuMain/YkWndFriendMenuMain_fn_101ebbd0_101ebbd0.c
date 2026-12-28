@@ -3,10 +3,10 @@
 #include "YkWndFriendMenuMain_fn_101ebbd0_101ebbd0.h"
 #include "POLSTAT_OnlineStatGet_100f7a80.h"
 
-void YkWndFriendMenuMain_fn_101ebbd0(uintptr_t self, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YkWndFriendMenuMain_fn_101ebbd0(uintptr_t self, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ecx;
     uintptr_t edx;
     uintptr_t t1;
@@ -38,13 +38,13 @@ L_101ebbe8:;
         goto L_101ebbe8;
     }
     *out_edx = (uint32_t)edx;
-    return;
+    return eax;
 L_101ebbff:;
     ((struct o_101ebbd0_0 *)self)->a_0[5].f_0 = edx;
 L_101ebc02:;
     *out_edx = (uint32_t)edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndFriendMenuMain_fn_101ebbd0(a0, a1, a2, a3) YkWndFriendMenuMain_fn_101ebbd0((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define YkWndFriendMenuMain_fn_101ebbd0(a0, a1, a2, a3) ((uint32_t)(uintptr_t)YkWndFriendMenuMain_fn_101ebbd0((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

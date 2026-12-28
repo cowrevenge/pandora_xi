@@ -29,7 +29,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    t2 = (uint32_t)(uintptr_t)((std_string_Tidy((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), 1u, 0x10327008u, in_edx, (pnx_esp - 0x8u)), 0u));
+    t2 = (uint32_t)(uintptr_t)(std_string_Tidy((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), 1u, 0x10327008u, in_edx, (pnx_esp - 0x8u)));
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));
     exception_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));

@@ -12,7 +12,7 @@ uintptr_t wave_read_loop_markers(uint32_t pnx_entry, void *self, struct o_102491
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10003710_v50 **)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10003710_v53 **)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
@@ -21,7 +21,7 @@ uintptr_t wave_read_loop_markers(uint32_t pnx_entry, void *self, struct o_102491
     uint32_t l_1c;
     uint32_t l_18;
     uint32_t l_14;
-    struct o_10003710_v50 *l_10;
+    struct o_10003710_v53 *l_10;
     uintptr_t l_c;
     uint32_t l_8;
     uintptr_t l_4;
@@ -42,7 +42,7 @@ uintptr_t wave_read_loop_markers(uint32_t pnx_entry, void *self, struct o_102491
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    struct o_10003710_v50 *t1;
+    struct o_10003710_v53 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uint32_t t12;
@@ -1786,7 +1786,7 @@ uintptr_t wave_read_loop_markers(uint32_t pnx_entry, void *self, struct o_102491
             break;
     }
 E_10249150:;
-    t1 = ((struct o_10003710_v50 *)(XI_AT(-40) Allocator_Generic(XI_ROOM(0x104u), out_eax, out_ecx, out_edx)));
+    t1 = ((struct o_10003710_v53 *)(XI_AT(-40) Allocator_Generic(XI_ROOM(0x104u), out_eax, out_ecx, out_edx)));
     t2 = (*out_edx);
     if (t1 == 0)
     {
@@ -1851,7 +1851,7 @@ E_102491c4:;
         t6 = ((struct o_10249150_v827 *)edx)->f_3;
         t7 = ((struct o_10249150_v827 *)edx)->f_4;
         t8 = ((struct o_10249150_v827 *)edx)->f_5;
-        edi = (uintptr_t)((struct o_10003710_v50 *)loc_10);
+        edi = (uintptr_t)((struct o_10003710_v53 *)loc_10);
         eax = 0u;
         ecx = t4 >> 2u;
         while ((uint32_t)ecx)
@@ -1869,7 +1869,7 @@ E_102491c4:;
         }
         t9 = ((struct o_10249150_v827 *)edx)->f_6;
         esi = (uintptr_t)(&((struct o_10249150_v827 *)edx)->p_7);
-        edi = (uintptr_t)((struct o_10003710_v50 *)loc_10);
+        edi = (uintptr_t)((struct o_10003710_v53 *)loc_10);
         ecx = t9 >> 2u;
         while ((uint32_t)ecx)
         {
@@ -1895,7 +1895,7 @@ E_102491c4:;
         edx = (uintptr_t)(&((struct o_10249150_v827 *)edx)->f_6);
         ebx = (((t5 * 0x1000000u) + (t6 * 0x10000u)) + (t7 * 0x100u)) + t8;
     E_10249268:;
-        esi = (uintptr_t)((struct o_10003710_v50 *)loc_10);
+        esi = (uintptr_t)((struct o_10003710_v53 *)loc_10);
         edi = (uintptr_t)(&g_10388c84);
         ecx = 5u;
         cf = 0u;
@@ -1930,7 +1930,7 @@ E_102491c4:;
             goto L_102492a4;
         }
     E_1024927c:;
-        esi = (uintptr_t)((struct o_10003710_v50 *)loc_10);
+        esi = (uintptr_t)((struct o_10003710_v53 *)loc_10);
         edi = (uintptr_t)(&g_10388c78);
         ecx = 9u;
         cf = 0u;
@@ -1965,7 +1965,7 @@ E_102491c4:;
             goto L_102492a4;
         }
     E_10249290:;
-        esi = (uintptr_t)((struct o_10003710_v50 *)loc_10);
+        esi = (uintptr_t)((struct o_10003710_v53 *)loc_10);
         edi = (uintptr_t)(&g_10388c6c);
         ecx = 9u;
         cf = 0u;
@@ -2169,7 +2169,7 @@ E_102492b4:;
     goto L_10249300;
 L_102492b9:;
 E_102492b9:;
-    esi = (uintptr_t)((struct o_10003710_v50 *)loc_10);
+    esi = (uintptr_t)((struct o_10003710_v53 *)loc_10);
     edi = (uintptr_t)(&g_10388c84);
     ecx = 5u;
     cf = 0u;
@@ -2204,7 +2204,7 @@ E_102492b9:;
         goto L_102492f5;
     }
 E_102492cd:;
-    esi = (uintptr_t)((struct o_10003710_v50 *)loc_10);
+    esi = (uintptr_t)((struct o_10003710_v53 *)loc_10);
     edi = (uintptr_t)(&g_10388c60);
     ecx = 9u;
     cf = 0u;
@@ -2239,7 +2239,7 @@ E_102492cd:;
         goto L_102492f5;
     }
 E_102492e1:;
-    esi = (uintptr_t)((struct o_10003710_v50 *)loc_10);
+    esi = (uintptr_t)((struct o_10003710_v53 *)loc_10);
     edi = (uintptr_t)(&g_10388c54);
     ecx = 9u;
     cf = 0u;
@@ -2341,7 +2341,7 @@ E_10249428:;
         goto L_1024943a;
     }
 E_1024942e:;
-    if (((struct o_100f8930_v14 *)ebp)->f_6 != 0x46u)
+    if (((struct o_100f8930_v15 *)ebp)->f_6 != 0x46u)
     {
         goto L_1024943a;
     }
@@ -2362,7 +2362,7 @@ E_1024943e:;
         goto L_1024945e;
     }
 E_10249444:;
-    if (((struct o_100f8930_v14 *)ebp)->f_6 != 0x46u)
+    if (((struct o_100f8930_v15 *)ebp)->f_6 != 0x46u)
     {
         goto L_1024945e;
     }

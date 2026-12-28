@@ -36,7 +36,7 @@ void SqmdModel_in_file_sqmdModel_c(void *self, uintptr_t arg4, struct o_10279910
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t10;
     uint32_t t11;

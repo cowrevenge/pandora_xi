@@ -75,7 +75,7 @@ E_101fc9d0:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
-    t1 = (menu_maplist_menu_maplist_step_Set_shared_step((uint16_t)arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0x20u), 0u);
+    t1 = menu_maplist_menu_maplist_step_Set_shared_step((uint16_t)arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0x20u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-260), (uint32_t)(t1));

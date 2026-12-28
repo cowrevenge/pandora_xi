@@ -2,13 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshSuQuadMeshPrepareControlPoints_do__CIpow_d_inner_step_102bb4b0.h"
 
-void sqshSuQuadMeshPrepareControlPoints_do__CIpow_d_inner_step(uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t sqshSuQuadMeshPrepareControlPoints_do__CIpow_d_inner_step(uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
     double d2;
     double d3;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -52,5 +52,5 @@ L_102bb4df: ;
     edi = arg1;
     ecx = 9u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    return;
+    return (uint32_t)(eax);
 }

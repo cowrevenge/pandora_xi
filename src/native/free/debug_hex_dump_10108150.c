@@ -14,7 +14,7 @@ void debug_hex_dump(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, ui
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x74u;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -283,7 +283,7 @@ E_10108276:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x64u;
-            t13 = (NetCellFont_GetNextBlock(esi, ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t13 = (NetCellFont_GetNextBlock(esi, ecx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t14 = (*out_ecx);
             t15 = (*out_edx);
             eax = t13;
@@ -316,7 +316,7 @@ E_101082a0:
             *out_ebx = ebx;
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x5cu;
-            t19 = (fn_10312eed(XI_CAST(unsigned char *, ecx), loc_68, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t19 = (fn_10312eed(XI_CAST(unsigned char *, ecx), loc_68, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t20 = (*out_ecx);
             t21 = (*out_edx);
             eax = t19;

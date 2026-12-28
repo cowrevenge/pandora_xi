@@ -4,7 +4,7 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "YkWindows_InitFields1CTo3C_101ec3c0.h"
 
-void CTkPersonaMain_menu_bluehelp(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t CTkPersonaMain_menu_bluehelp(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -13,7 +13,7 @@ void CTkPersonaMain_menu_bluehelp(unsigned char *self, uint32_t arg4, uint32_t a
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
@@ -38,5 +38,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         xi_st16(XI_PTR(unsigned char *, esi) + (56), (uint16_t)((uint16_t)arg3));
         eax = (eax & 0xffff0000u) | (uint16_t)arg3;
     }
-    return;
+    return (uint32_t)(eax);
 }

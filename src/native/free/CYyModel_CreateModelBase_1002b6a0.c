@@ -10,13 +10,13 @@ struct o_10029d30_v14 *CYyModel_CreateModelBase(void *self, uintptr_t in_edx, ui
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
-    uintptr_t edx;
-    struct o_1002b6a0_v3 *t1;
+    uintptr_t edx = in_edx;
+    struct o_1002b6a0_v4 *t1;
     uintptr_t t2;
     struct o_10029d30_v14 *t3;
     struct o_10029d30_v14 *t4;
     *out_edx = in_edx;
-    t1 = ((struct o_1002b6a0_v3 *)(XI_AT(-8) Mem_AllocDefault(0xc8u, edx, &pnx_callee_ecx, out_edx)));
+    t1 = ((struct o_1002b6a0_v4 *)(XI_AT(-8) Mem_AllocDefault(0xc8u, edx, &pnx_callee_ecx, out_edx)));
     t2 = (*out_edx);
     if (t1 == 0)
     {
@@ -24,8 +24,8 @@ struct o_10029d30_v14 *CYyModel_CreateModelBase(void *self, uintptr_t in_edx, ui
     }
     eax = (uintptr_t)t1;
     edx = t2;
-    *out_eax = (uintptr_t)((struct o_1002b6a0_v3 *)eax);
-    t3 = KzOSM_fn_10029d30((struct o_10029d30_0 *)((struct o_1002b6a0_v3 *)eax), edx, out_eax, out_edx);
+    *out_eax = (uintptr_t)((struct o_1002b6a0_v4 *)eax);
+    t3 = KzOSM_fn_10029d30((struct o_10029d30_0 *)((struct o_1002b6a0_v4 *)eax), edx, out_eax, out_edx);
     if (t3 != 0)
     {
         eax = (uintptr_t)t3;

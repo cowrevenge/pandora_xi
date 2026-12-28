@@ -56,7 +56,7 @@ E_10041a74:
             }
 E_10041a7a:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-            t1 = (YmVumElem_GetCameraDistance_read_members_helper(XI_CAST(uint32_t *, eax), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t1 = (YmVumElem_GetCameraDistance_read_members_helper(XI_CAST(uint32_t *, eax), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             xi_st32(pnx_sp0 + (-16), (uint32_t)((uint16_t)t1));
             x0 = (double)(int32_t)(uint16_t)t1;
         }

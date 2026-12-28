@@ -74,21 +74,21 @@ E_101eaec0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t1 = (YkWndFriendMain_fn_100e78d0(arg3, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (YkWndFriendMain_fn_100e78d0(arg3, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     xi_st16(XI_PTR(unsigned char *, arg2) + (50), (uint16_t)((uint16_t)t1));
     *out_ecx = t2;
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t4 = (gcFriendFfxiWorldNoGet(arg3, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (gcFriendFfxiWorldNoGet(arg3, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     xi_st16(XI_PTR(unsigned char *, arg2) + (52), (uint16_t)((uint16_t)t4));
     *out_ecx = t5;
     *out_edx = t6;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t7 = (gcFriendFfxiCharValidCheck(arg3, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t7 = (gcFriendFfxiCharValidCheck(arg3, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if ((uint8_t)t7 != 0u)
@@ -104,7 +104,7 @@ E_101eaef2:
     *out_eax = t10;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t11 = (NT_NT_SYS_getWorldNameForKita((XI_GLOBAL(uint32_t, 0x103601bcu)), t10, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (NT_NT_SYS_getWorldNameForKita((XI_GLOBAL(uint32_t, 0x103601bcu)), t10, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t12 = (*out_edx);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 5u, 0x24u, t11, 0x80808080u, t12, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -153,7 +153,7 @@ E_101eaf5d:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t15 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, edx, (pnx_esp - 0x14u), eax, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t15 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, edx, (pnx_esp - 0x14u), eax, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t16 = (*out_edx);
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
             t17 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 5u, 0x23u, t15, 0x80808080u, t16, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -169,7 +169,7 @@ E_101eaf79:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t20 = (gcFriendFfxiCharName(arg3, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t20 = (gcFriendFfxiCharName(arg3, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     if (t20 != 0u)
@@ -180,7 +180,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 E_101eaf86:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t23 = (gcFriendFfxiCharName(arg3, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t23 = (gcFriendFfxiCharName(arg3, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         xi_st32(XI_PTR(unsigned char *, arg2) + (60), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t23) + (0))));
         t24 = xi_ld32(XI_PTR(unsigned char *, t23) + (4));
         xi_st32(XI_PTR(unsigned char *, arg2) + (64), (uint32_t)(t24));
@@ -216,7 +216,7 @@ E_101eafda:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t27 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, edx, (pnx_esp - 0x14u), eax, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t27 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, edx, (pnx_esp - 0x14u), eax, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t28 = (*out_edx);
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
             t29 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 5u, 0x23u, t27, 0x80808080u, t28, (uint32_t *)(uintptr_t)(out_edx)), 0u);

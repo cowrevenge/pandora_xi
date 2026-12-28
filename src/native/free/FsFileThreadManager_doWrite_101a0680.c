@@ -9,7 +9,7 @@ uint32_t FsFileThreadManager_doWrite(unsigned char *self, uint32_t arg68, uint32
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -60,7 +60,7 @@ L_101a06b2: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t6));
     *out_eax = t6;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = (XiFileBase_close(t6, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (XiFileBase_close(t6, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t8 = (*out_edx);
     *out_edx = t8;
     return 0xffffffffu;
@@ -69,7 +69,7 @@ L_101a06e9: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t9));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t10 = (XiFileBase_close(t9, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (XiFileBase_close(t9, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t11 = ((int32_t)t10 >= 0) * 2u - 1u;
     *out_edx = t11;
     return t11;

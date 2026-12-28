@@ -31,7 +31,7 @@ uintptr_t D3DXLoadVolumeFromResourceA(uintptr_t arg4, uint32_t arg5, struct o_10
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n9195 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_n9246 *)(uintptr_t)(xi_my + (-16)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_38;
@@ -44,7 +44,7 @@ uintptr_t D3DXLoadVolumeFromResourceA(uintptr_t arg4, uint32_t arg5, struct o_10
     uint32_t l_1c;
     uint32_t l_18;
     uintptr_t l_14;
-    struct o_n9195 l_10;
+    struct o_n9246 l_10;
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;

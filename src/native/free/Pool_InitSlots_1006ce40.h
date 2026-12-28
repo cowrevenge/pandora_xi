@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Pool_InitSlots(unsigned char *self);
+uint32_t Pool_InitSlots(unsigned char *self);

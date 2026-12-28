@@ -13,8 +13,8 @@ uint32_t FDtHist_free_head_node(uint32_t pnx_entry, unsigned char *self, uint32_
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -48,7 +48,7 @@ E_1010e37a:
         *out_eax = in_eax;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t1 = (NetCellFont_Release(XI_CAST(unsigned char *, edi + 0x18u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t1 = (NetCellFont_Release(XI_CAST(unsigned char *, edi + 0x18u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         t4 = operator_delete(edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));

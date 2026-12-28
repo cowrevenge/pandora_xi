@@ -11,7 +11,7 @@ void CTkTrade_ShowInvalidTargetMessage(uint32_t pnx_entry, uint32_t arg1, uint32
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t t1;
     ;
     switch (pnx_entry)

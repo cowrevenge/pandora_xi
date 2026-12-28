@@ -17,7 +17,7 @@
 extern uintptr_t XiTextInputContext_getString(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiTextInputContext_getString(sp, ...) (XiTextInputContext_getString)(__VA_ARGS__)
 #endif
-void FsMacroEditMenu__updateCurrent(uint32_t pnx_entry, struct o_101a5da0_1 *self, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_ebp, struct o_n7207 **machine_ebx, uintptr_t machine_edi, struct o_101a5da0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void FsMacroEditMenu__updateCurrent(uint32_t pnx_entry, struct o_101a5da0_1 *self, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_ebp, struct o_n7230 **machine_ebx, uintptr_t machine_edi, struct o_101a5da0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -195,9 +195,9 @@ E_101a5dd8:;
     eax = (uintptr_t)t8;
     edx = t9;
 E_101a5de1:;
-    *out_eax = (uintptr_t)((struct o_101a1b90_3 *)eax);
+    *out_eax = eax;
     *out_edx = edx;
-    t10 = FsMacroContainer_FsMacroContainer_setLine((struct o_101a1b90_0 *)self->f_14, ebp, edi, (uintptr_t)((struct o_101a1b90_3 *)eax), out_edx);
+    t10 = FsMacroContainer_FsMacroContainer_setLine((struct o_101a1b90_0 *)self->f_14, ebp, edi, eax, out_edx);
     t11 = (*out_edx);
     eax = t10;
     edx = t11;
@@ -223,4 +223,4 @@ E_101a5df5:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMacroEditMenu__updateCurrent(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a11) FsMacroEditMenu__updateCurrent(((a0) == 0x101a5dbau ? 1u : (a0) == 0x101a5dc9u ? 2u : (a0) == 0x101a5dd3u ? 3u : (a0) == 0x101a5dd8u ? 4u : (a0) == 0x101a5de1u ? 5u : (a0) == 0x101a5decu ? 6u : (a0) == 0x101a5df5u ? 7u : 0u), (struct o_101a5da0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_n7207 **)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (struct o_101a5da0_1 *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define FsMacroEditMenu__updateCurrent(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a11) FsMacroEditMenu__updateCurrent(((a0) == 0x101a5dbau ? 1u : (a0) == 0x101a5dc9u ? 2u : (a0) == 0x101a5dd3u ? 3u : (a0) == 0x101a5dd8u ? 4u : (a0) == 0x101a5de1u ? 5u : (a0) == 0x101a5decu ? 6u : (a0) == 0x101a5df5u ? 7u : 0u), (struct o_101a5da0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_n7230 **)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (struct o_101a5da0_1 *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

@@ -176,7 +176,7 @@ E_1021ca27:
 E_1021ca30:
         *out_eax = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-        t15 = (send_0x03A_item_stack(arg3, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t15 = (send_0x03A_item_stack(arg3, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         eax = t15;
     }
 L_1021ca39: ;

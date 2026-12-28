@@ -48,7 +48,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     eax = t2;
     edx = t3;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (LobbyThread_ConstructQueue(eax, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (LobbyThread_ConstructQueue(eax, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     XI_GLOBAL(uint32_t, 0x10669144u) = (uint32_t)(t4);
 ;
     return (uint32_t)(uintptr_t)(self);

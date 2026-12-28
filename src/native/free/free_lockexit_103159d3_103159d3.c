@@ -14,7 +14,7 @@
 extern void free_lock_1031d016(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define free_lock_1031d016(sp, ...) (free_lock_1031d016)(__VA_ARGS__)
 #endif
-void free_lockexit_103159d3(uintptr_t param_1, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_edx)
+uint32_t free_lockexit_103159d3(uintptr_t param_1, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -22,8 +22,7 @@ void free_lockexit_103159d3(uintptr_t param_1, uintptr_t in_eax, uintptr_t in_eb
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    (free_lock_1031d016(-8, 0x0u, 0u, param_1, 13u, in_ebx, in_edi, (*out_edx), in_esi, in_edi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
-    return;
+    return (free_lock_1031d016(-8, 0x0u, 0u, param_1, 13u, in_ebx, in_edi, (*out_edx), in_esi, in_edi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
 }
 
 #undef free_lock_1031d016

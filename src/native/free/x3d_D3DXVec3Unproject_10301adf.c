@@ -14,8 +14,8 @@ uint32_t x3d_D3DXVec3Unproject(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint
     memset(pnx_xmm, 0, sizeof pnx_xmm);
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x5cu;
-uint32_t ecx;
-    uint32_t edx;
+uint32_t ecx = (*out_ecx);
+    uint32_t edx = (*out_edx);
     uint32_t loc_4c;
     uint32_t t1;
     uint32_t t10;

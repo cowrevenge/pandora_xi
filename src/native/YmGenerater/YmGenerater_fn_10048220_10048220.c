@@ -13,8 +13,8 @@ void YmGenerater_fn_10048220(uint32_t pnx_entry, struct YmGenerater *self, uint3
     uint32_t pnx_esp = pnx_sp0_src - 0x138u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_128;
     uint32_t loc_12c;
     uint32_t loc_130;

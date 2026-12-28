@@ -6,15 +6,15 @@
 #ifdef XI_JUDGE32
 #include "sqshQuadMeshCalcVertexIndices_float_math_routine_102bc2d0.h"
 #ifdef XI_STACK
-#define sqshQuadMeshCalcVertexIndices_float_math_routine(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) (sqshQuadMeshCalcVertexIndices_float_math_routine)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (a5), (uint32_t)(uintptr_t)(a6), (a7), (a8), (a9))
+#define sqshQuadMeshCalcVertexIndices_float_math_routine(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(sqshQuadMeshCalcVertexIndices_float_math_routine)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (a5), (uint32_t)(uintptr_t)(a6), (a7), (a8), (a9)))
 #else
-#define sqshQuadMeshCalcVertexIndices_float_math_routine(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) (sqshQuadMeshCalcVertexIndices_float_math_routine)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a5), (uint32_t)(uintptr_t)(a6), (a7), (a8), (a9))
+#define sqshQuadMeshCalcVertexIndices_float_math_routine(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(sqshQuadMeshCalcVertexIndices_float_math_routine)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a5), (uint32_t)(uintptr_t)(a6), (a7), (a8), (a9)))
 #endif
 #else
-extern void sqshQuadMeshCalcVertexIndices_float_math_routine(uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, uintptr_t, double *, unsigned *, uint32_t);
+extern uintptr_t sqshQuadMeshCalcVertexIndices_float_math_routine(uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, uintptr_t, double *, unsigned *, uint32_t);
 #define sqshQuadMeshCalcVertexIndices_float_math_routine(sp, ...) (sqshQuadMeshCalcVertexIndices_float_math_routine)(__VA_ARGS__)
 #endif
-void sqshQuadMeshCalcVertexIndices_float_math_routine_a(uint32_t arg4, struct o_1001e7d0_1 *arg5, uintptr_t arg2, uintptr_t arg3, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t sqshQuadMeshCalcVertexIndices_float_math_routine_a(uint32_t arg4, struct o_1001e7d0_1 *arg5, uintptr_t arg2, uintptr_t arg3, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -23,8 +23,8 @@ void sqshQuadMeshCalcVertexIndices_float_math_routine_a(uint32_t arg4, struct o_
 #define l_3c (*(uint32_t *)(uintptr_t)(xi_my + (-60)))
 #define l_38 (*(uintptr_t *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(uint32_t *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_n9177 *)(uintptr_t)(xi_my + (-48)))
-#define l_20 (*(struct o_n9177 *)(uintptr_t)(xi_my + (-32)))
+#define l_30 (*(struct o_n9228 *)(uintptr_t)(xi_my + (-48)))
+#define l_20 (*(struct o_n9228 *)(uintptr_t)(xi_my + (-32)))
 #define l_8 (*(float *)(uintptr_t)(xi_my + (-8)))
 #else
     uint32_t l_44;
@@ -32,16 +32,16 @@ void sqshQuadMeshCalcVertexIndices_float_math_routine_a(uint32_t arg4, struct o_
     uint32_t l_3c;
     uintptr_t l_38;
     uint32_t l_34;
-    struct o_n9177 l_30;
-    struct o_n9177 l_20;
+    struct o_n9228 l_30;
+    struct o_n9228 l_20;
     float l_8;
 #endif
     double d2;
     double d3;
     double d4;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     double x0;
     double x1;
@@ -93,7 +93,7 @@ L_102bc3fa:;
         goto L_102bc3e6;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef sqshQuadMeshCalcVertexIndices_float_math_routine
@@ -107,4 +107,4 @@ L_102bc3fa:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqshQuadMeshCalcVertexIndices_float_math_routine_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) sqshQuadMeshCalcVertexIndices_float_math_routine_a((a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define sqshQuadMeshCalcVertexIndices_float_math_routine_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a5) sqshQuadMeshCalcVertexIndices_float_math_routine_a((a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

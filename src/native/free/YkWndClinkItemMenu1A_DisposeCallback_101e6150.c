@@ -11,7 +11,7 @@ void YkWndClinkItemMenu1A_DisposeCallback(uint32_t arg1, uint32_t arg2, uint32_t
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -68,7 +68,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t7 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
             *out_eax = t7;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t8 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t7, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t8 = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t7, 0u, edx, (uint32_t *)(uintptr_t)(out_edx));
             t9 = (*out_edx);
             eax = t8;
             edx = t9;

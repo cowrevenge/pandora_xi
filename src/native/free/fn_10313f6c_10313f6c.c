@@ -12,7 +12,7 @@ uint32_t fn_10313f6c(uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t i
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -20,7 +20,7 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    *out_eax = (free_lock_file_103171ad(arg1, 0u, 0u, edi, in_edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (free_lock_file_103171ad(arg1, 0u, 0u, edi, in_edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t1 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) - 1u));
     if ((int32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) - 1u) < 0)
@@ -43,7 +43,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edi = t3;
     }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    *out_eax = (free_unlock_file_103171ff(0u, arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (free_unlock_file_103171ff(0u, arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     return edi;
     return eax;
 }

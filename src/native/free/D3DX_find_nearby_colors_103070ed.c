@@ -2,10 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_find_nearby_colors_103070ed.h"
 
-void D3DX_find_nearby_colors(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src)
+uint32_t D3DX_find_nearby_colors(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t esi;
     uint32_t loc_10;
@@ -139,7 +139,7 @@ L_10307249: ;
         goto L_10307249;
     }
 L_10307262: ;
-    return;
+    return (uint32_t)(eax);
 L_10307162: ;
     if ((int32_t)eax <= (int32_t)(arg1 + 0x18u)) goto L_1030719e;
     esi = ((uint32_t)(uintptr_t)(eax) * 2u - arg1 * 2u - 0x30u) * ((uint32_t)(uintptr_t)(eax) * 2u - arg1 * 2u - 0x30u);

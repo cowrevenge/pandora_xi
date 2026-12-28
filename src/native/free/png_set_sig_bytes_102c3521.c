@@ -14,7 +14,7 @@
 extern void png_error(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define png_error(sp, ...) (png_error)(__VA_ARGS__)
 #endif
-void png_set_sig_bytes(struct o_102c3521_0 *arg1, uint32_t arg2, uint32_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx)
+uint32_t png_set_sig_bytes(struct o_102c3521_0 *arg1, uint32_t arg2, uint32_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -22,7 +22,7 @@ void png_set_sig_bytes(struct o_102c3521_0 *arg1, uint32_t arg2, uint32_t in_eax
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     if (((int32_t)arg2) > 8)
     {
         (png_error(-12, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c8408), in_ebx, in_edi, in_edx, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)arg1, (uintptr_t)(&g_103c8408), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, &pnx_callee_edx), pnx_callee_eax);
@@ -36,7 +36,7 @@ void png_set_sig_bytes(struct o_102c3521_0 *arg1, uint32_t arg2, uint32_t in_eax
         eax = arg2;
     }
     arg1->f_12c = (uint8_t)((uint8_t)eax);
-    return;
+    return eax;
 }
 
 #undef png_error

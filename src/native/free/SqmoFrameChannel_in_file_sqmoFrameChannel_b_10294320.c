@@ -16,7 +16,7 @@ uint32_t SqmoFrameChannel_in_file_sqmoFrameChannel_b(uint32_t pnx_entry, unsigne
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_14;
@@ -149,7 +149,7 @@ E_10294395:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(esi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t14 = (sqmoFrameChannel_GetFramePtr(XI_CAST(uint32_t *, esi), edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (sqmoFrameChannel_GetFramePtr(XI_CAST(uint32_t *, esi), edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t14;
 E_1029439c:
     *out_esi = xi_ld32(pnx_sp0 + (-4));

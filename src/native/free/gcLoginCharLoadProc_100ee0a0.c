@@ -11,7 +11,7 @@ uint32_t gcLoginCharLoadProc(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx,
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t sf;
     uint32_t t1;
     uint32_t t10;
@@ -118,7 +118,7 @@ E_100ee105:
     t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (79528));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t3 = (sqPlayOnlineLoadCharacterListCheck(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
+    t3 = sqPlayOnlineLoadCharacterListCheck(XI_CAST(unsigned char *, (*out_ecx)), edx);
     eax = t3;
 E_100ee111:
     if (eax == 0u) goto L_100ee101;

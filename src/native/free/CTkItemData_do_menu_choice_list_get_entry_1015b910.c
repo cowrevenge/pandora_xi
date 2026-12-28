@@ -12,7 +12,7 @@ void CTkItemData_do_menu_choice_list_get_entry(uint32_t pnx_entry, unsigned char
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_4;
     uint32_t loc_8;
     uint32_t t1;

@@ -126,11 +126,11 @@ E_10235564:
     *out_ecx = 0x64u;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t4 = (Add_Random_Syllables(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, in_df, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg2, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t4 = (Add_Random_Syllables(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, in_df, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg2, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
-    t7 = (Add_Random_Syllables(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, in_df, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg2, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t7 = (Add_Random_Syllables(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, in_df, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg2, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -148,11 +148,11 @@ E_10235586:
     *out_ecx = 0x64u;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t15 = (Add_Random_Syllables(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, in_df, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg2, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t15 = (Add_Random_Syllables(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, in_df, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg2, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
-    t18 = (Add_Random_Syllables(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, in_df, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg2, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t18 = (Add_Random_Syllables(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, in_df, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg2, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -167,17 +167,17 @@ E_102355a2:
     *out_ecx = 0x64u;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t8 = (Add_Random_Syllables(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, in_df, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg2, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t8 = (Add_Random_Syllables(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, in_df, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg2, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     *out_ecx = t9;
     *out_edx = t10;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t11 = (Add_Random_Syllables(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, in_df, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg2, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t11 = (Add_Random_Syllables(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, in_df, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg2, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t14 = (Add_Random_Syllables(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, in_df, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg2, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t14 = (Add_Random_Syllables(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, in_df, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg2, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -200,7 +200,7 @@ L_102355d7: ;
 E_102355d7:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t19 = (Add_Random_Syllables(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, in_df, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg2, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t19 = (Add_Random_Syllables(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, in_df, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg2, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     eax = t19;
 L_102355e1: ;
 E_102355e1:

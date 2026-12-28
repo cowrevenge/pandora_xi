@@ -40,6 +40,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_eax = (uint32_t)(int16_t)arg3;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested(XI_CAST(unsigned char *, xi_ld32(self + (76))), arg1, (uint32_t)(int16_t)arg2, (uint32_t)(int16_t)arg3, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested(XI_CAST(unsigned char *, xi_ld32(self + (76))), arg1, (uint32_t)(int16_t)arg2, (uint32_t)(int16_t)arg3, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     return;
 }

@@ -113,7 +113,7 @@ uintptr_t free_cftoe2_10318141(struct o_10318141_0 *arg4, uintptr_t arg5, struct
             ecx = (uint32_t)ecx + 1u;
             t10 = xi_divs(ebx, 0xau);
             t11 = xi_mods(ebx, 0xau);
-            ((struct o_10067de0_1 *)ecx)->f_0 = (uint8_t)((uint8_t)(((struct o_10067de0_1 *)ecx)->f_0 + ((uint8_t)t10)));
+            ((struct o_10064440_0 *)ecx)->f_0 = (uint8_t)((uint8_t)(((struct o_10064440_0 *)ecx)->f_0 + ((uint8_t)t10)));
             t12 = xi_divs(ebx, 0xau);
             t13 = xi_mods(ebx, 0xau);
             ebx = t13;

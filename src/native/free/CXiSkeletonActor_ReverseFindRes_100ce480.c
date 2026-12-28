@@ -154,7 +154,7 @@ E_100ce480:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t1 = (List_GetTail((uint32_t)(uintptr_t)(xi_ld32(self + (2020))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (List_GetTail((uint32_t)(uintptr_t)(xi_ld32(self + (2020))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -289,7 +289,7 @@ E_100ce555:
     *out_edx = edx;
     t9 = xi_ld32(pnx_sp0 + (-36));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t10 = (YmResourceFile_FindFile(xi_ld32(XI_PTR(unsigned char *, t9) + (0)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t10 = (YmResourceFile_FindFile(xi_ld32(XI_PTR(unsigned char *, t9) + (0)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t11 = (*out_edx);
     if (t10 == 0u)
     {
@@ -505,7 +505,7 @@ E_100ce678:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t24 = (YmResourceFile_FindFile(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t24 = (YmResourceFile_FindFile(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t25 = (*out_edx);
     if (t24 == 0u) goto L_100ce69a;
     eax = t24;
@@ -610,7 +610,7 @@ L_100ce74a: ;
 E_100ce74a:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t43 = (YmResourceFile_FindFile(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t43 = (YmResourceFile_FindFile(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     if (t43 == 0u) goto L_100ce76c;
     eax = t43;
 E_100ce755:

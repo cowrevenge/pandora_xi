@@ -13,7 +13,7 @@ uintptr_t MenuPanelsSubD_OnDrawPrimitive_inner_step_shared_step(uintptr_t arg1, 
 {
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (uint32_t)(*out_eax);
     uint8_t *t1;
     *out_eax = arg1;
     t1 = (MenuPanelsSubC_OnDrawPrimitive_forward_helper(eax, &pnx_callee_ecx, &pnx_callee_edx), (uint8_t *)0);

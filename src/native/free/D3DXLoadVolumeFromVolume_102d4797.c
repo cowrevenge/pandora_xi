@@ -18,7 +18,7 @@ uint32_t D3DXLoadVolumeFromVolume(uint32_t arg4, uint32_t arg5, uint32_t arg6, u
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_4;
     uint32_t loc_58;
     uint32_t t1;

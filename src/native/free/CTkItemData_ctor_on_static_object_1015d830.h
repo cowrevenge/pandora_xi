@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkItemData_ctor_on_static_object(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
+uint32_t CTkItemData_ctor_on_static_object(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);

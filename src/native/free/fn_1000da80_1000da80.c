@@ -20,7 +20,7 @@ void fn_1000da80(struct o_1000da80_0 *self, uintptr_t in_ebx, uint32_t in_edi, u
     XI_ENTER
     uintptr_t ebp;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -70,7 +70,7 @@ void fn_1000da80(struct o_1000da80_0 *self, uintptr_t in_ebx, uint32_t in_edi, u
     }
     t12 = (uintptr_t)self->f_0;
     self->f_4 = 0u;
-    *out_eax = (fn_10312eed(-32, ecx, t12, ebp, in_ebx, edi, edx, 0u, 0u, out_eax, out_ecx, out_edx), 0u);
+    *out_eax = (fn_10312eed(-32, ecx, t12, ebp, in_ebx, edi, edx, 0u, 0u, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     return;
 }
 

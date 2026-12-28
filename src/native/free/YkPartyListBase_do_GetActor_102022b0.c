@@ -27,34 +27,34 @@ extern void TargetMenu_wraps_GetSelectedActer(uintptr_t, uintptr_t, uintptr_t *,
 void YkPartyListBase_do_GetActor(struct o_102022b0_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ebx;
     uintptr_t edi;
-    struct o_102022b0_v13 *t1;
+    struct o_102022b0_v14 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uint32_t t12;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_102022b0_v8 *t4;
+    struct o_102022b0_v9 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uintptr_t t9;
     *out_edx = in_edx;
     t1 = g_103852ac;
     t2 = XiActorHandle_GetActor(-4, (uintptr_t)(&g_1047d600), (*out_edx), 0u, out_eax, out_edx);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = (TargetMenu_wraps_GetSelectedActer(0u, 0u, out_eax, out_ecx, out_edx), ((struct o_102022b0_v8 *)(*out_eax)));
+    t4 = (TargetMenu_wraps_GetSelectedActer(0u, 0u, out_eax, out_ecx, out_edx), ((struct o_102022b0_v9 *)(*out_eax)));
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = (XI_AT(-24) CTkTarget_get_name_color((uintptr_t)g_10578478, t2, (struct o_101505a0_2 *)t4, (struct o_101505a0_2 *)t1, 0xe0d04040u, (uint32_t)eax, (*out_edx), out_ecx, out_edx));
+    t6 = (XI_AT(-24) CTkTarget_get_name_color(g_10578478, t2, (struct o_101505a0_2 *)t4, (struct o_101505a0_2 *)t1, 0xe0d04040u, eax, (*out_edx), out_ecx, out_edx));
     t7 = (*out_edx);
     *out_eax = arg2;
     *out_edx = t7;
-    t8 = (uint32_t)((uint32_t)((XI_AT(-16) YkPartyListBase_do_GetCursolShape(self, arg1, arg2, t6, 0u, ebx, edi, (*out_edx), 0u, 0u)), 0u));
+    t8 = (XI_AT(-16) YkPartyListBase_do_GetCursolShape(self, arg1, arg2, t6, 0u, ebx, edi, (*out_edx), 0u, 0u));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     t11 = (KaMenuBuff_fn_10193890(7u, out_eax, out_ecx, out_edx), (*out_eax));
@@ -67,10 +67,10 @@ void YkPartyListBase_do_GetActor(struct o_102022b0_0 *self, uintptr_t arg1, uint
         {
             if (ebx != 0xe0d04040u)
             {
-                if (((struct o_102022b0_v8 *)edi) != 0)
+                if (((struct o_102022b0_v9 *)edi) != 0)
                 {
-                    t12 = ((((struct o_102022b0_v8 *)edi)->f_88 & 0xffff00ffu) | (((((struct o_102022b0_v8 *)edi)->f_88 >> 8u) & 0xf9u) << 8u)) ^ 0x600u;
-                    ((struct o_102022b0_v8 *)edi)->f_88 = t12;
+                    t12 = ((((struct o_102022b0_v9 *)edi)->f_88 & 0xffff00ffu) | (((((struct o_102022b0_v9 *)edi)->f_88 >> 8u) & 0xf9u) << 8u)) ^ 0x600u;
+                    ((struct o_102022b0_v9 *)edi)->f_88 = t12;
                 }
             }
         }

@@ -31,11 +31,11 @@ uint32_t StringPageLoad(uint32_t arg1, uintptr_t arg2, uint32_t in_ebx, uint32_t
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t edx = in_edx;
+    uintptr_t esi = in_esi;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;

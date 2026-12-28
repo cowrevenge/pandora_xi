@@ -12,12 +12,12 @@ extern void get_font_by_index(uintptr_t, uintptr_t *);
 uintptr_t YkWndFriendMenuStar_OnInitialUpdatePrimitive(struct o_101ebb60_0 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    struct o_n8911 **t1;
+    struct o_n8971 **t1;
     uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
     *out_edx = in_edx;
-    t1 = (get_font_by_index(2u, &pnx_callee_eax), ((struct o_n8911 **)pnx_callee_eax));
+    t1 = (get_font_by_index(2u, &pnx_callee_eax), ((struct o_n8971 **)pnx_callee_eax));
     t2 = (uint32_t)(*out_edx);
     t3 = (*t1)->f_194;
     t4 = (uintptr_t)(*t1);

@@ -20,7 +20,7 @@ uint32_t YkWndSearchList_do_search_menu_get_string_id_shared_step_wrapper(struct
     uint32_t t4;
     *out_eax = arg2;
     *out_edx = in_edx;
-    t1 = (YkWndSearchList_do_search_menu_get_string_id_shared_step((uintptr_t)arg1, arg2, out_eax), 0u);
+    t1 = (YkWndSearchList_do_search_menu_get_string_id_shared_step((uintptr_t)arg1, arg2, out_eax), (uint32_t)(*out_eax));
     t2 = (uint32_t)(*out_edx);
     if (((int32_t)t1) <= 0)
     {
@@ -30,7 +30,7 @@ uint32_t YkWndSearchList_do_search_menu_get_string_id_shared_step_wrapper(struct
     eax = t1;
     edx = t2;
     *out_eax = eax;
-    t3 = (FFWCaClrQueryRank_wrapper_inner_step_shared_step_wrapper((struct o_10107720_0 *)arg1, arg3, (uint32_t)(*out_eax), edx), 0u);
+    t3 = FFWCaClrQueryRank_wrapper_inner_step_shared_step_wrapper((struct o_10107720_0 *)arg1, arg3, (uint32_t)(*out_eax), edx);
     t4 = (uint32_t)(*out_edx);
     if (t3 == 0u)
     {

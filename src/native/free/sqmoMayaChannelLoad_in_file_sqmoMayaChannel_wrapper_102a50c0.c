@@ -15,7 +15,7 @@
 extern void sqmoMayaChannelLoad_in_file_sqmoMayaChannel(uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqmoMayaChannelLoad_in_file_sqmoMayaChannel(sp, ...) (sqmoMayaChannelLoad_in_file_sqmoMayaChannel)(__VA_ARGS__)
 #endif
-void sqmoMayaChannelLoad_in_file_sqmoMayaChannel_wrapper(uint32_t param_1, struct o_10003710_v50 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqmoMayaChannelLoad_in_file_sqmoMayaChannel_wrapper(uint32_t param_1, struct o_10003710_v53 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -32,4 +32,4 @@ void sqmoMayaChannelLoad_in_file_sqmoMayaChannel_wrapper(uint32_t param_1, struc
 #undef sqmoMayaChannelLoad_in_file_sqmoMayaChannel
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmoMayaChannelLoad_in_file_sqmoMayaChannel_wrapper(a0, a1, a2, a3, a4, a5) (XI_SP(a2) sqmoMayaChannelLoad_in_file_sqmoMayaChannel_wrapper((a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define sqmoMayaChannelLoad_in_file_sqmoMayaChannel_wrapper(a0, a1, a2, a3, a4, a5) (XI_SP(a2) sqmoMayaChannelLoad_in_file_sqmoMayaChannel_wrapper((a0), (struct o_10003710_v53 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

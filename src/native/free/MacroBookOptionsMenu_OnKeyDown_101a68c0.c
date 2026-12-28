@@ -19,7 +19,7 @@ void MacroBookOptionsMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -154,7 +154,7 @@ L_101a698d: ;
     eax = xi_ld32(self + (32));
 L_101a6994: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t14 = (uint32_t)(uintptr_t)((MacroBookOptionsMenu_format_title_wrapper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t14 = (uint32_t)(uintptr_t)(MacroBookOptionsMenu_format_title_wrapper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;

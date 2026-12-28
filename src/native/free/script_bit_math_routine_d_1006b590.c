@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "script_bit_math_routine_d_1006b590.h"
 
-void script_bit_math_routine_d(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+uint32_t script_bit_math_routine_d(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -69,5 +69,5 @@ L_1006b5c8: ;
 L_1006b5e6: ;
     xi_st8(XI_PTR(unsigned char *, eax + esi), (uint8_t)(0u));
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

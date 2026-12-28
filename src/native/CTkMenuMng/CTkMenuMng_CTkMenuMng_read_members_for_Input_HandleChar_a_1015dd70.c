@@ -12,7 +12,7 @@ uint32_t CTkMenuMng_CTkMenuMng_read_members_for_Input_HandleChar_a(uint32_t *par
     if ((*(uint32_t *)((char *)(param_1) + 84u)) == 0) {
         return 0;
       }
-      return (CTkMenuCtrlData_CTkMenuCtrlData_forward_a(XI_CAST(struct CTkMenuCtrlData *, (*out_ecx)), (*out_edx), arg_0x4, out_edx), 0u);
+      return CTkMenuCtrlData_CTkMenuCtrlData_forward_a(XI_CAST(struct CTkMenuCtrlData *, (*out_ecx)), (*out_edx), arg_0x4, out_edx);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

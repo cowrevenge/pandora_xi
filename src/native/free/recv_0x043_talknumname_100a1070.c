@@ -18,7 +18,7 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_250;
     uint32_t loc_254;
     uint32_t loc_258;
@@ -119,7 +119,7 @@ E_100a10ce:
     *out_ecx = (uint16_t)t5;
     *out_edx = t5;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x25cu);
-    t6 = (spell_id_is_valid((uint16_t)t5, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t6 = (spell_id_is_valid((uint16_t)t5, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if ((uint8_t)t6 != 0u)
@@ -301,7 +301,7 @@ E_100a126d:
         xi_st32(pnx_sp0 + (-628), (uint32_t)(ebp));
         xi_st32(pnx_sp0 + (-632), (uint32_t)(0x103d3c84u));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x25cu);
-        t21 = (XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, ecx), 0x103d3c84u, ebp, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-588)), 0u, 0u, eax, edx, eax, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t21 = XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, ecx), 0x103d3c84u, ebp, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-588)), 0u, 0u, eax, edx, eax, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t22 = (*out_edx);
         eax = t21;
         edx = t22;
@@ -355,7 +355,7 @@ E_100a120b:
         xi_st32(pnx_sp0 + (-632), (uint32_t)(ebp));
         xi_st32(pnx_sp0 + (-636), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-576))));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x25cu);
-        t18 = (EventMessDecodePutMoute(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-576))), (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), ebp, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-588)), 0u, 1u, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-588)), edx, (uint32_t)(pnx_sp0_src + (uint32_t)(-588)), (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t18 = EventMessDecodePutMoute(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-576))), (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), ebp, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-588)), 0u, 1u, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-588)), edx, (uint32_t)(pnx_sp0_src + (uint32_t)(-588)), (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t19 = (*out_edx);
         eax = t18;
         edx = t19;

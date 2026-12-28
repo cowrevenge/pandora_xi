@@ -15,7 +15,7 @@ uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
@@ -128,7 +128,7 @@ E_1010e118:
             *out_eax = eax;
             *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-            t3 = (NetCellFont_Release(XI_CAST(unsigned char *, ebp + 0x18u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t3 = (NetCellFont_Release(XI_CAST(unsigned char *, ebp + 0x18u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t4 = (*out_ecx);
             t5 = (*out_edx);
             t6 = operator_delete(ebp, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
@@ -189,7 +189,7 @@ E_1010e168:
         *out_eax = 0u;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t14 = (NetCellFont_Release(XI_CAST(unsigned char *, edi + 0x18u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t14 = (NetCellFont_Release(XI_CAST(unsigned char *, edi + 0x18u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t15 = (*out_ecx);
         t16 = (*out_edx);
         t17 = operator_delete(edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
@@ -223,7 +223,7 @@ E_1010e19d:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t24 = (NetCellFont_Release(XI_CAST(unsigned char *, esi + 0x18u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t24 = (NetCellFont_Release(XI_CAST(unsigned char *, esi + 0x18u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t25 = (*out_ecx);
         t26 = (*out_edx);
         t27 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));

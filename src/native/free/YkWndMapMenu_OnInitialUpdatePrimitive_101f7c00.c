@@ -4,7 +4,7 @@
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "gcConfGmLevelGet_101cc350.h"
 
-void YkWndMapMenu_OnInitialUpdatePrimitive(struct o_10145810_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YkWndMapMenu_OnInitialUpdatePrimitive(struct o_1014de70_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -30,4 +30,4 @@ void YkWndMapMenu_OnInitialUpdatePrimitive(struct o_10145810_0 *param_1, uintptr
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndMapMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) (XI_SP(a1) YkWndMapMenu_OnInitialUpdatePrimitive((struct o_10145810_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define YkWndMapMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) (XI_SP(a1) YkWndMapMenu_OnInitialUpdatePrimitive((struct o_1014de70_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

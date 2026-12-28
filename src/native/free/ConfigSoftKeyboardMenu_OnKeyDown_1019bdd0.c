@@ -9,8 +9,8 @@ void ConfigSoftKeyboardMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, u
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
-    uint32_t edx;
+uint32_t eax = in_eax;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -72,7 +72,7 @@ L_1019bdf8: ;
 E_1019bdf8:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t18 = (FsConfig_setConfigValue(0xc9u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t18 = (FsConfig_setConfigValue(0xc9u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t19 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t19;
@@ -81,7 +81,7 @@ L_1019be0b: ;
 E_1019be0b:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t16 = (FsConfig_setConfigValue(0xc9u, 1u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (FsConfig_setConfigValue(0xc9u, 1u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t17 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t17;
@@ -90,7 +90,7 @@ L_1019be1e: ;
 E_1019be1e:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t14 = (FsConfig_setConfigValue(0xc9u, 2u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (FsConfig_setConfigValue(0xc9u, 2u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t15 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t15;
@@ -99,7 +99,7 @@ L_1019be31: ;
 E_1019be31:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t10 = (FsConfig_setConfigValue(0xceu, 1u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (FsConfig_setConfigValue(0xceu, 1u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t11 = (*out_edx);
     *out_edx = t11;
     t12 = (uint32_t)(uintptr_t)((ConfigSoftKeyboardMenu_OnKeyDown_call_helper_helper((uint32_t)(uintptr_t)(self), eax, edx), 0u));
@@ -111,7 +111,7 @@ L_1019be4b: ;
 E_1019be4b:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t6 = (FsConfig_setConfigValue(0xceu, 2u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (FsConfig_setConfigValue(0xceu, 2u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t7 = (*out_edx);
     *out_edx = t7;
     t8 = (uint32_t)(uintptr_t)((ConfigSoftKeyboardMenu_OnKeyDown_call_helper_helper((uint32_t)(uintptr_t)(self), eax, edx), 0u));
@@ -123,7 +123,7 @@ L_1019be65: ;
 E_1019be65:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t2 = (FsConfig_setConfigValue(0xceu, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (FsConfig_setConfigValue(0xceu, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t3 = (*out_edx);
     *out_edx = t3;
     t4 = (uint32_t)(uintptr_t)((ConfigSoftKeyboardMenu_OnKeyDown_call_helper_helper((uint32_t)(uintptr_t)(self), eax, edx), 0u));
@@ -144,7 +144,7 @@ E_1019be85:
         *out_eax = (in_eax & 0xffff0000u) | (uint16_t)arg1;
         *out_edx = in_edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t20 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037a6ccu, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t20 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037a6ccu, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
         t21 = (*out_edx);
         eax = t20;
         edx = t21;

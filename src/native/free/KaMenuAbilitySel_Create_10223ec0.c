@@ -23,7 +23,7 @@ uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     uint32_t loc_14;
     uint32_t loc_18;
@@ -114,7 +114,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
         *out_eax = (XI_GLOBAL(uint32_t, 0x10667150u));
         *out_edx = t1;
         t3 = (XI_GLOBAL(uint32_t, 0x10667150u));
-    t4 = (uint32_t)(uintptr_t)((KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0x10224a80u, t2, 0u, 0u, 0u, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t4 = (uint32_t)(uintptr_t)((KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0x10224a80u, t2, 0u, 0u, 0u, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
         t5 = (*out_edx);
         t6 = xi_ld32(XI_PTRP(unsigned char *, arg1 * 4u + (uint32_t)(uintptr_t)(self) + 0x70u));
         if ((int32_t)t2 <= 0)
@@ -165,7 +165,7 @@ E_10223f64:
 E_10223f6d:
             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-            t11 = (MenuPanels_IsListedIdFlagged(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t11 = (MenuPanels_IsListedIdFlagged(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t12 = (*out_edx);
             if ((uint8_t)t11 == 0u) goto L_10223fc2;
             edx = t12;
@@ -295,7 +295,7 @@ E_10224034:
             *out_eax = eax;
             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t22 = (uint32_t)(uintptr_t)((KaListBox_SetCursor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t22 = (uint32_t)(uintptr_t)((KaListBox_SetCursor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
             t23 = (*out_edx);
             eax = t22;
             edx = t23;

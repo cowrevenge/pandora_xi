@@ -12,8 +12,8 @@ uint32_t sqVtxLoad(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uin
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t10;
@@ -215,7 +215,7 @@ E_102a9c43:
     *out_eax = eax;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t14 = (SqVtx_Create((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (SqVtx_Create((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t15 = (*out_ecx);
     eax = t14;
     ecx = t15;

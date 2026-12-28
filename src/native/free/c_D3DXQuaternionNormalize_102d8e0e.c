@@ -3,7 +3,7 @@
 #include "c_D3DXQuaternionNormalize_102d8e0e.h"
 #include "WithinEpsilon_102d6203.h"
 
-void c_D3DXQuaternionNormalize(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t c_D3DXQuaternionNormalize(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
@@ -18,7 +18,7 @@ double d1;
     double d4;
     double d6;
     double d9;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t edi;
     uint32_t edx;
     uint32_t esi;
@@ -62,7 +62,7 @@ L_102d8e66: ;
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u);
 L_102d8ec1: ;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 L_102d8e6e: ;
     d9 = (double)arg_0x8;
     if ((xi_fsw(d9, (double)(XI_GLOBAL(float, 0x1032ac8cu)), (*pnx_top), 0u, in_fswx) >> 8u & 0x41u) != 0u) goto L_102d8eae;

@@ -11,9 +11,9 @@ void YkWndBank_OnDestroy(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *ou
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

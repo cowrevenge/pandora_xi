@@ -30,17 +30,17 @@ void YkWndMap3_OnDrawPrimitive(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, u
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     double d5;
-    struct o_n8267 **eax;
+    struct o_n8326 **eax;
     uintptr_t ebx;
     uintptr_t ecx;
-    struct o_n8267 **t1;
+    struct o_n8326 **t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    t1 = (get_font_by_index(1u, out_eax), ((struct o_n8267 **)(*out_eax)));
+    t1 = (get_font_by_index(1u, out_eax), ((struct o_n8326 **)(*out_eax)));
     if (t1 != 0)
     {
         eax = t1;

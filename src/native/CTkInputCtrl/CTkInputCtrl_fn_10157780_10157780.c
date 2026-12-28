@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "CTkInputCtrl_fn_10157780_10157780.h"
 
-void CTkInputCtrl_fn_10157780(struct o_10157780_0 *self, uint32_t *arg1, uint32_t arg2)
+uint32_t CTkInputCtrl_fn_10157780(struct o_10157780_0 *self, uint32_t *arg1, uint32_t arg2)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     uintptr_t ecx;
     uint32_t t1;
     self->f_6c = 0u;
@@ -42,7 +42,7 @@ void CTkInputCtrl_fn_10157780(struct o_10157780_0 *self, uint32_t *arg1, uint32_
             }
         }
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

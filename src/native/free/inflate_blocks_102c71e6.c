@@ -455,7 +455,7 @@ E_102c72b3:
     *out_ecx = ecx;
     *out_edx = 3u;
     pnx_esp = pnx_sp0_src - 0x40u;
-    t108 = (inflate_trees_fixed(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-40))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-36))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t108 = (inflate_trees_fixed(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-40))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-36))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t109 = (*out_ecx);
     t110 = (*out_edx);
     xi_st32(pnx_sp0 + (-84), (uint32_t)(edi));
@@ -468,7 +468,7 @@ E_102c72b3:
     t114 = xi_ld32(pnx_sp0 + (-40));
     xi_st32(pnx_sp0 + (-100), (uint32_t)(t114));
     pnx_esp = pnx_sp0_src - 0x48u;
-    t115 = (inflate_codes_new(0u, XI_CAST(unsigned char *, t109), t114, t113, t112, t111, edi, in_ebp, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t115 = (inflate_codes_new(0u, XI_CAST(unsigned char *, t109), t114, t113, t112, t111, edi, in_ebp, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
     t116 = (*out_ecx);
     t117 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(t115));
@@ -901,7 +901,7 @@ E_102c773d:
     xi_st32(pnx_sp0 + (-80), (uint32_t)(9u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x34u;
-    t36 = (inflate_codes_new(0u, XI_CAST(unsigned char *, ecx), 9u, 6u, t35, t34, edi, in_ebp, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t36 = (inflate_codes_new(0u, XI_CAST(unsigned char *, ecx), 9u, 6u, t35, t34, edi, in_ebp, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
     t37 = (*out_ecx);
     t38 = (*out_edx);
     if (t36 == 0u)
@@ -951,7 +951,7 @@ E_102c776e:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-    t46 = (inflate_codes(esi, edi, t42, loc_3c, ebx, edi, esi, (pnx_esp - 0x14u), esi, edi, t42, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t46 = (inflate_codes(esi, edi, t42, loc_3c, ebx, edi, esi, (pnx_esp - 0x14u), esi, edi, t42, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t47 = (*out_ecx);
     t48 = (*out_edx);
     if (t46 != 1u)

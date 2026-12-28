@@ -12,7 +12,7 @@ void CMoTask_CreateMode1(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint3
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -61,7 +61,7 @@ E_10035db3:
 E_10035dca:
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x4u;
-            t7 = (glow_tasks_walk(eax, 5u, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t7 = (glow_tasks_walk(eax, 5u, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             eax = t7;
         }
     }

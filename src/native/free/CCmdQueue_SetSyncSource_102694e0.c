@@ -104,7 +104,7 @@ uint32_t CCmdQueue_SetSyncSource(struct o_102694e0_0 *self, struct o_1025cd50_v1
     }
     self->f_60 = (struct o_10263550_v2 **)arg1;
     *out_eax = eax;
-    t10 = (uint32_t)((uint32_t)((XI_AT(-32) CCmdQueue_SetTimeAdvise((struct o_10269570_0 *)self, edx, out_ecx, out_edx)), 0u));
+    t10 = (XI_AT(-32) CCmdQueue_SetTimeAdvise((struct o_10269570_0 *)self, edx, out_ecx, out_edx));
     t11 = (uint32_t)(*out_ecx);
     t12 = (*out_edx);
     l_20 = (uintptr_t)(&self->p_8);

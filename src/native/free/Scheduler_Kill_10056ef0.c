@@ -4,11 +4,11 @@
 #include "YmSchedulerTask_IsCasterKindOf_10062770.h"
 #include "YmSchedulerTask_IsTargetKindOf_100627d0.h"
 
-void Scheduler_Kill(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t Scheduler_Kill(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
@@ -69,7 +69,7 @@ L_10056f48: ;
         goto L_10056f0d;
     }
 L_10056f4f: ;
-    return;
+    return (uint32_t)(eax);
 L_10056f56: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;

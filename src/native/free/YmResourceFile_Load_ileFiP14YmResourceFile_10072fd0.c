@@ -24,7 +24,7 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     uint32_t loc_14;
     uint32_t loc_18;
@@ -118,7 +118,7 @@ E_10072ff8:
     *out_edx = edx;
     t2 = xi_ld32(XI_PTR(unsigned char *, edx) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t3 = (YmResourceFile_FindFile(t2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (YmResourceFile_FindFile(t2, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t4 = (*out_edx);
     if (t3 != t2)
     {
@@ -207,7 +207,7 @@ E_10073053:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t17 = (uint32_t)(uintptr_t)((MeshResourceMng_ResolveTree(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, xi_ld32(pnx_sp0 + (-28)), in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t17 = (uint32_t)(uintptr_t)((MeshResourceMng_ResolveTree(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, xi_ld32(pnx_sp0 + (-28)), in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-28), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t17) + (0))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
@@ -231,7 +231,7 @@ E_10073080:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t22 = (YmResourceFile_fn_10072fb0(arg2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t22 = (YmResourceFile_fn_10072fb0(arg2, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t23 = (*out_ecx);
     t24 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));

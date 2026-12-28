@@ -2,11 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_XiEvent_read_password_digits_100b8460.h"
 
-void XiEvent_XiEvent_read_password_digits(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t XiEvent_XiEvent_read_password_digits(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x28u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -56,5 +56,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
     XI_GLOBAL(uint8_t, 0x10489940u) = (uint8_t)(0u);
 ;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

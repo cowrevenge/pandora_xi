@@ -43,7 +43,7 @@ uint32_t EquipSetMenuSubA_OnKeyDown_step_Open(uintptr_t arg1, uintptr_t in_df, u
     struct o_10134d90_t3 *t3;
     uintptr_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
     uint32_t t9;
@@ -92,7 +92,7 @@ L_10134daa:;
     t4 = XI_CALL_AT(-4, (uintptr_t)t3->f_58, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10134d90_v13 *)ecx), (uintptr_t)0u);
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = (YkWndItem_Open(-12, 0x0u, g_10663740, g_105781c8, in_df, in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
+    t6 = (YkWndItem_Open(-12, 0x0u, g_10663740, g_105781c8, in_df, in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
     t7 = (*out_edx);
     *out_edx = t7;
     t8 = g_105781bc;

@@ -10,7 +10,7 @@ void XiLiftActor_dtor(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ebx;
     uint32_t edi;
     uint32_t edx;
@@ -70,7 +70,7 @@ L_100c3a22: ;
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t9 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), t8, (pnx_esp - 0x8u), t8), 0u);
+        t9 = YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), t8, (pnx_esp - 0x8u), t8);
         t10 = (*out_edx);
         eax = t9;
         edx = t10;

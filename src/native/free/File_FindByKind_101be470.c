@@ -70,7 +70,7 @@ L_101be4e1:;
 L_101be4a5:;
     *out_eax = arg3 - 1u;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-24) fn_1031201e(arg2, (uintptr_t)(&g_1034f7fc), out_eax, out_ecx, out_edx)), 0u);
+    t1 = ((XI_AT(-24) fn_1031201e(arg2, (uintptr_t)(&g_1034f7fc), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t2 = (uint32_t)(*out_edx);
     *arg1 = t1;
     if (t1 != 0)
@@ -84,7 +84,7 @@ L_101be4a5:;
     t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
-    t6 = ((XI_AT(-36) fn_1031201e(arg2, (uintptr_t)(&g_1034f7fc), out_eax, out_ecx, out_edx)), 0u);
+    t6 = ((XI_AT(-36) fn_1031201e(arg2, (uintptr_t)(&g_1034f7fc), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t7 = (uint32_t)(*out_edx);
     eax = t6;
     edx = t7;

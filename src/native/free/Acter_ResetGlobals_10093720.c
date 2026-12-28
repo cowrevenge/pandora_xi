@@ -257,7 +257,7 @@ E_10093720:
     XI_GLOBAL(uint32_t, 0x10485170u) = (uint32_t)(0u);
 ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = (XiAtelMess_XiAtelMess_list_singleton((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (XiAtelMess_XiAtelMess_list_singleton((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = (XiAtelMess_fn_100c3200(XI_CAST(uint32_t *, t1)), 0u);
@@ -265,7 +265,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t5 = (*out_edx);
     *out_ecx = t4;
     *out_edx = t5;
-    t6 = (TkZoneIn((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (TkZoneIn((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     *out_ecx = t7;

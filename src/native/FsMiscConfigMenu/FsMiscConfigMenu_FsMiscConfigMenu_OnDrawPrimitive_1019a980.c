@@ -37,7 +37,7 @@ uint32_t t1;
     *out_eax = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (FsKeyLayoutMenu_OnDrawPrimitive(XI_PTRP(unsigned char *, self), t1, 1u, 2u, 5u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = FsKeyLayoutMenu_OnDrawPrimitive(XI_PTRP(unsigned char *, self), t1, 1u, 2u, 5u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     t4 = (self->field_0x38);
     t5 = (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t4, 3u, 4u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));

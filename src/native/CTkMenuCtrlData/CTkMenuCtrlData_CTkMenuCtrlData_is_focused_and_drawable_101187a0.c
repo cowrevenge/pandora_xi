@@ -10,7 +10,7 @@ uint32_t CTkMenuCtrlData_CTkMenuCtrlData_is_focused_and_drawable(uint32_t pnx_en
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -31,7 +31,7 @@ uint32_t eax;
 E_101187a0:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (Menu_GetFocusedItem(XI_CAST(uint32_t *, 0x10621838u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (Menu_GetFocusedItem(XI_CAST(uint32_t *, 0x10621838u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_edx);
     if (t1 != self) goto L_101187e1;
     edx = t2;

@@ -8,11 +8,11 @@ void YmTask_ctor_step_release_owned_object_step_thunk_1002c8b0(uintptr_t in_eax,
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uint32_t *t1;
+    uintptr_t t1;
     uint32_t *t10;
     uintptr_t t11;
     uintptr_t t12;
-    uint32_t *t13;
+    uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
     struct o_10001cc0_1 *t16;
@@ -23,7 +23,7 @@ void YmTask_ctor_step_release_owned_object_step_thunk_1002c8b0(uintptr_t in_eax,
     uint32_t *t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t *t7;
+    uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
     if (g_1047bba0 == 0)
@@ -34,10 +34,10 @@ void YmTask_ctor_step_release_owned_object_step_thunk_1002c8b0(uintptr_t in_eax,
     else
     {
         ecx = (uintptr_t)g_1047bba0;
-        *out_eax = (uintptr_t)((struct o_10044490_v2 *)ecx)->f_0;
+        *out_eax = ((struct o_10044490_v2 *)ecx)->f_0;
         *out_edx = in_edx;
         t1 = ((struct o_10044490_v2 *)ecx)->f_0;
-        t2 = XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044490_v2 *)ecx), (uintptr_t)1u);
+        t2 = XI_CALL_AT(0, (uintptr_t)(*((uint32_t *)t1)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044490_v2 *)ecx), (uintptr_t)1u);
         t3 = (*out_edx);
         g_1047bba0 = 0;
         eax = t2;
@@ -47,9 +47,9 @@ void YmTask_ctor_step_release_owned_object_step_thunk_1002c8b0(uintptr_t in_eax,
     {
         ecx = (uintptr_t)g_1047bba4;
         *out_eax = eax;
-        *out_edx = (uintptr_t)((struct o_10044490_v2 *)ecx)->f_0;
-        t4 = ((struct o_10044490_v2 *)ecx)->f_0;
-        t5 = XI_CALL_AT(-4, (uintptr_t)(*t4), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044490_v2 *)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_10044490_v10 *)ecx)->f_0;
+        t4 = ((struct o_10044490_v10 *)ecx)->f_0;
+        t5 = XI_CALL_AT(-4, (uintptr_t)(*t4), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044490_v10 *)ecx), (uintptr_t)1u);
         t6 = (*out_edx);
         g_1047bba4 = 0;
         eax = t5;
@@ -58,10 +58,10 @@ void YmTask_ctor_step_release_owned_object_step_thunk_1002c8b0(uintptr_t in_eax,
     if (g_1047bba8 != 0)
     {
         ecx = (uintptr_t)g_1047bba8;
-        *out_eax = (uintptr_t)((struct o_10044490_v2 *)ecx)->f_0;
+        *out_eax = ((struct o_10044490_v2 *)ecx)->f_0;
         *out_edx = edx;
         t7 = ((struct o_10044490_v2 *)ecx)->f_0;
-        t8 = XI_CALL_AT(-4, (uintptr_t)(*t7), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044490_v2 *)ecx), (uintptr_t)1u);
+        t8 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t7)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044490_v2 *)ecx), (uintptr_t)1u);
         t9 = (*out_edx);
         g_1047bba8 = 0;
         eax = t8;
@@ -71,9 +71,9 @@ void YmTask_ctor_step_release_owned_object_step_thunk_1002c8b0(uintptr_t in_eax,
     {
         ecx = (uintptr_t)g_1047bbac;
         *out_eax = eax;
-        *out_edx = (uintptr_t)((struct o_10044490_v2 *)ecx)->f_0;
-        t10 = ((struct o_10044490_v2 *)ecx)->f_0;
-        t11 = XI_CALL_AT(-4, (uintptr_t)(*t10), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044490_v2 *)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_10044490_v10 *)ecx)->f_0;
+        t10 = ((struct o_10044490_v10 *)ecx)->f_0;
+        t11 = XI_CALL_AT(-4, (uintptr_t)(*t10), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044490_v10 *)ecx), (uintptr_t)1u);
         t12 = (*out_edx);
         g_1047bbac = 0;
         eax = t11;
@@ -82,10 +82,10 @@ void YmTask_ctor_step_release_owned_object_step_thunk_1002c8b0(uintptr_t in_eax,
     if (g_1047bbb0 != 0)
     {
         ecx = (uintptr_t)g_1047bbb0;
-        *out_eax = (uintptr_t)((struct o_10044490_v33 *)ecx)->f_0;
+        *out_eax = ((struct o_10044490_v33 *)ecx)->f_0;
         *out_edx = edx;
         t13 = ((struct o_10044490_v33 *)ecx)->f_0;
-        t14 = XI_CALL_AT(-4, (uintptr_t)(*t13), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044490_v33 *)ecx), (uintptr_t)1u);
+        t14 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t13)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10044490_v33 *)ecx), (uintptr_t)1u);
         t15 = (*out_edx);
         g_1047bbb0 = 0;
         eax = t14;

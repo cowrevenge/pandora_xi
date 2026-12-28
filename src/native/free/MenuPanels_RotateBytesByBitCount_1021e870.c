@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanels_RotateBytesByBitCount_1021e870.h"
 
-void MenuPanels_RotateBytesByBitCount(uint32_t arg1, uint32_t arg2)
+uint32_t MenuPanels_RotateBytesByBitCount(uint32_t arg1, uint32_t arg2)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -48,7 +48,7 @@ L_1021e975: ;
     case 0x1021e9c2u: goto L_1021e9c2;
     default: XI_TRAP(0x1021e989u, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_1021e990: ;
     eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1 + ecx)) >> 7u;
     edx = (edx & 0xffffff00u) | (uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg1 + ecx)) * 2u);
@@ -62,7 +62,7 @@ L_1021e9d2: ;
         goto L_1021e975;
     }
 L_1021e9d7: ;
-    return;
+    return (uint32_t)(eax);
 L_1021e99c: ;
     eax = (eax & 0xffffff00u) | (uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg1 + ecx)) << 7u);
     edx = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1 + ecx)) >> 1u;

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CBaseAllocator_SetNotify_10265010.h"
 
-uint32_t CBaseAllocator_SetNotify(uint32_t pnx_entry, void *self, struct o_1000f790_v127 **arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, struct o_10265010_8 *machine_edi, uint32_t machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t CBaseAllocator_SetNotify(uint32_t pnx_entry, void *self, struct o_1000be50_v51 **arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, struct o_10265010_8 *machine_edi, uint32_t machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -38,7 +38,7 @@ uint32_t CBaseAllocator_SetNotify(uint32_t pnx_entry, void *self, struct o_1000f
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
-    struct o_1000f790_v127 *t5;
+    struct o_1000be50_v51 *t5;
     uintptr_t t6;
     uint32_t t7;
     struct o_100030c0_v5 *t8;
@@ -219,4 +219,4 @@ E_10265068:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseAllocator_SetNotify(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a10) CBaseAllocator_SetNotify(((a0) == 0x10265033u ? 1u : (a0) == 0x10265038u ? 2u : (a0) == 0x1026503au ? 3u : (a0) == 0x10265055u ? 4u : (a0) == 0x1026505bu ? 5u : (a0) == 0x10265062u ? 6u : (a0) == 0x10265068u ? 7u : 0u), (void *)(uintptr_t)(a1), (struct o_1000f790_v127 **)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (struct o_10265010_8 *)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define CBaseAllocator_SetNotify(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a10) CBaseAllocator_SetNotify(((a0) == 0x10265033u ? 1u : (a0) == 0x10265038u ? 2u : (a0) == 0x1026503au ? 3u : (a0) == 0x10265055u ? 4u : (a0) == 0x1026505bu ? 5u : (a0) == 0x10265062u ? 6u : (a0) == 0x10265068u ? 7u : 0u), (void *)(uintptr_t)(a1), (struct o_1000be50_v51 **)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (struct o_10265010_8 *)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

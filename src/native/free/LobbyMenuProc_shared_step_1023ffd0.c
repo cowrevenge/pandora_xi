@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "LobbyMenuProc_shared_step_1023ffd0.h"
 
-void LobbyMenuProc_shared_step(unsigned char *self, uint32_t in_eax)
+uint32_t LobbyMenuProc_shared_step(unsigned char *self, uint32_t in_eax)
 {
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t edx;
     uint32_t t1;
 
@@ -29,21 +29,21 @@ uint32_t eax;
     case 0x10240002u: goto L_10240002;
     default: XI_TRAP(0x1023ffe3u, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_1023ffea: ;
     xi_st32(XI_PTR(unsigned char *, edx) + (44), (uint32_t)(0xdu));
-    return;
+    return (uint32_t)(eax);
 L_1023fff2: ;
     xi_st32(XI_PTR(unsigned char *, edx) + (44), (uint32_t)(0xeu));
-    return;
+    return (uint32_t)(eax);
 L_1023fffa: ;
     xi_st32(XI_PTR(unsigned char *, edx) + (44), (uint32_t)(0xfu));
-    return;
+    return (uint32_t)(eax);
 L_10240002: ;
     xi_st32(XI_PTR(unsigned char *, edx) + (44), (uint32_t)(0x23u));
-    return;
+    return (uint32_t)(eax);
 L_1024000a: ;
     xi_st32(XI_PTR(unsigned char *, edx) + (44), (uint32_t)(0xcu));
 L_10240011: ;
-    return;
+    return (uint32_t)(eax);
 }

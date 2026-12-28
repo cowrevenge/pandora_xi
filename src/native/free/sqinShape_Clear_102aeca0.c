@@ -35,7 +35,7 @@ void sqinShape_Clear(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, 
             }
         }
         ((struct o_102aeca0_0 *)param_1)->f_c_4 = (uint32_t)(((struct o_102aeca0_0 *)param_1)->f_c_4 & 0xfffffffe);
-        *out_eax = ((XI_AT(-8) SqdfShape_in_file_sqdfShape_d(((void *)(*out_ecx)), param_1, (uint32_t)(*out_edx), &pnx_callee_ecx, out_edx)), 0u);
+        *out_eax = (XI_AT(-8) SqdfShape_in_file_sqdfShape_d(((void *)(*out_ecx)), param_1, (uint32_t)(*out_edx), &pnx_callee_ecx, out_edx));
     }
     return;
 }

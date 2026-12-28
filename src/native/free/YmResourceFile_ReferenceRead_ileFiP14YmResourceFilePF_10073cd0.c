@@ -13,10 +13,10 @@ void YmResourceFile_ReferenceRead_ileFiP14YmResourceFilePF(uint32_t arg4, uint32
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t eax;
-    uint32_t ecx;
+uint32_t eax = (*out_eax);
+    uint32_t ecx = (*out_ecx);
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -39,7 +39,7 @@ uint32_t eax;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(12));
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t1 = (YmResourceFile_YmResourceFile_AddTexture(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), arg2, arg3, eax, ecx), 0u);
+    t1 = YmResourceFile_YmResourceFile_AddTexture(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), arg2, arg3, eax, ecx);
     t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) != 0u)
     {

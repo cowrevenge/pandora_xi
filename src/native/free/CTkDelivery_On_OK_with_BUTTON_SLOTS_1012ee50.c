@@ -71,7 +71,7 @@ L_1012ee9e: ;
     ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (XI_GLOBAL(uint32_t, 0x10578470u));
     xi_st16(XI_PTR(unsigned char *, t2) + (348), (uint16_t)(0u));
     *out_edx = t2;

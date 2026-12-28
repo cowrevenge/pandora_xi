@@ -284,7 +284,7 @@ E_102184e3:
             t16 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg4) + (2)) + (xi_ld16(XI_PTR(unsigned char *, arg4) + (10)) >> 1u);
             xi_st32(pnx_sp0 + (-4), (uint32_t)(t16));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-            t17 = (CTkMouse_CTkMouse_SetMousePoint(XI_CAST(struct CTkMouse *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, edi, 0u, 0u, (pnx_esp - 0xcu), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t17 = (CTkMouse_CTkMouse_SetMousePoint(XI_CAST(struct CTkMouse *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, edi, 0u, 0u, (pnx_esp - 0xcu), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             xi_st8(self + (75), (uint8_t)(0u));
             xi_st32(pnx_sp0 + (-8), (uint32_t)(1u));
             eax = t17;

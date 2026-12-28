@@ -4,7 +4,7 @@
 
 void YkFurniture_SetPosInt_shared_step(uintptr_t param_1, uintptr_t *out_eax)
 {
-    if (((int16_t)((struct o_n8860 *)g_106631d4)->f_26) == 0x121)
+    if (((int16_t)((struct o_n8918 *)g_106631d4)->f_26) == 0x121)
     {
         *out_eax = (uintptr_t)g_10337df8[(int32_t)((uint32_t)((uint32_t)param_1 * 2))];
         return;

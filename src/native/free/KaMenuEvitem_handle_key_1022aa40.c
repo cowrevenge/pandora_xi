@@ -5,15 +5,15 @@
 #include "KaListBox_OnKeyDown_10222150.h"
 #include "TargetMenu_SetText_10150ce0.h"
 
-void KaMenuEvitem_handle_key(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
+uint32_t KaMenuEvitem_handle_key(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -28,7 +28,7 @@ uint32_t eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (KaListBox_OnKeyDown((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, t1, edx, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
 L_1022aa5a: ;
-    return;
+    return (uint32_t)(eax);
 L_1022aa5e: ;
     t2 = xi_ld32(self + (8));
     *out_edx = t2;
@@ -44,6 +44,6 @@ L_1022aa5e: ;
     arg_0x4 = (uint32_t)(0u);
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = edx;
-    TargetMenu_SetText(XI_CAST(unsigned char *, ecx), arg_0x4, arg_0x8, eax, edx, 0u, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
-    return;
+    TargetMenu_SetText(XI_CAST(unsigned char *, ecx), arg_0x4, arg_0x8, eax, edx, 0u, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return (uint32_t)(eax);
+    return 0u;
 }

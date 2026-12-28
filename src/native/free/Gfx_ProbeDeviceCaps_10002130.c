@@ -284,7 +284,7 @@ E_10002250:
     *out_edx = edx;
     t27 = xi_ld8(XI_PTR(unsigned char *, edi) + (0));
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t28 = (AppMainLoop_SwapRedBlue((uint32_t)(int8_t)t27, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t28 = (AppMainLoop_SwapRedBlue((uint32_t)(int8_t)t27, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t29 = (*out_ecx);
     t30 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t28));
@@ -337,7 +337,7 @@ E_100022a7:
         *out_edx = xi_ld16(XI_PTR(unsigned char *, edi) + (0)) & 0x3e0u;
         t23 = xi_ld16(XI_PTR(unsigned char *, edi) + (0));
         pnx_esp = pnx_sp0_src - 0x3cu;
-        t24 = (AppMainLoop_SwapRedBlue(t22, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t24 = (AppMainLoop_SwapRedBlue(t22, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t25 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t24));
         if (ebx != 1u)
@@ -388,7 +388,7 @@ E_10002321:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x3cu;
-        t18 = (AppMainLoop_SwapRedBlue(t17, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t18 = (AppMainLoop_SwapRedBlue(t17, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t19 = (*out_ecx);
         t20 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t18));
@@ -442,7 +442,7 @@ E_1000237a:
         *out_edx = edx;
         t13 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
         pnx_esp = pnx_sp0_src - 0x3cu;
-        t14 = (AppMainLoop_SwapRedBlue(t13, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t14 = (AppMainLoop_SwapRedBlue(t13, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t15 = (*out_ecx);
         t16 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t14));

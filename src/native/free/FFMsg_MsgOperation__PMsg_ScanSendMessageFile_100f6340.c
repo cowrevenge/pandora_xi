@@ -33,8 +33,8 @@ void FFMsg_MsgOperation__PMsg_ScanSendMessageFile(uint32_t pnx_entry, struct o_1
     uintptr_t pnx_callee_esi = 0u;
     uint32_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edi = in_edi;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
@@ -178,7 +178,7 @@ E_100f6393:;
                 ecx = (uintptr_t)arg1->f_0;
             E_100f63a8:;
                 t6 = arg1->f_c8;
-                ((struct o_100f6340_v79 *)ecx)->f_16 = (uint16_t)((uint16_t)t6);
+                ((struct o_100f6340_v81 *)ecx)->f_16 = (uint16_t)((uint16_t)t6);
                 edx = ((uint32_t)edx & 0xffff0000u) | t6;
             }
         }

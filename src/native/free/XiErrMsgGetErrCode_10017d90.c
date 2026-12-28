@@ -16,7 +16,7 @@ uintptr_t XiErrMsgGetErrCode(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, 
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
@@ -285,10 +285,10 @@ E_10017dec:;
         goto L_10017e02;
     }
 E_10017df0:;
-    if (((struct o_10017d90_v152 *)ecx)[1].f_0 != 0x270fu)
+    if (((struct o_10017d90_v153 *)ecx)[1].f_0 != 0x270fu)
     {
-        eax = ((struct o_10017d90_v152 *)ecx)[1].f_0;
-        ecx = (uintptr_t)((((struct o_10017d90_v152 *)ecx) + (1)));
+        eax = ((struct o_10017d90_v153 *)ecx)[1].f_0;
+        ecx = (uintptr_t)((((struct o_10017d90_v153 *)ecx) + (1)));
         edx = edx + 1u;
         goto L_10017dec;
     }

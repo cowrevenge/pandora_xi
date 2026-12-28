@@ -16,8 +16,8 @@ void YkWndMacroButtonEdit_YkWndMacroButtonEdit_OnKeyDown(uint32_t pnx_entry, str
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
-    uint32_t edx;
+uint32_t eax = (*out_eax);
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -116,14 +116,14 @@ L_101a6199: ;
 E_101a6199:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    *out_eax = (YmSePlayWindowSelect(XI_PTRP(unsigned char *, self), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = YmSePlayWindowSelect(XI_PTRP(unsigned char *, self), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t1 = (*out_edx);
     edx = t1;
 E_101a619e:
     t2 = (uint32_t)(int8_t)(uintptr_t)(self->field_0x1c);
     *out_eax = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t3 = (FsMacroEditor_ctor(t2, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (FsMacroEditor_ctor(t2, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
@@ -165,7 +165,7 @@ E_101a61f5:
     t9 = (uint32_t)(int8_t)(uintptr_t)(self->field_0x1c);
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t10 = (FsMacroEditor_ctor(t9, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (FsMacroEditor_ctor(t9, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t11 = (*out_edx);
     eax = t10;
     edx = t11;
@@ -194,7 +194,7 @@ E_101a622f:
     t16 = (uint32_t)(int8_t)(uintptr_t)(self->field_0x1c);
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t17 = (FsMacroEditor_ctor(t16, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (FsMacroEditor_ctor(t16, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t18 = (*out_edx);
     eax = t17;
     edx = t18;
@@ -215,7 +215,7 @@ E_101a6247:
     t21 = (uint32_t)(int8_t)(uintptr_t)(self->field_0x1c);
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t22 = (FsMacroEditor_ctor(t21, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t22 = (FsMacroEditor_ctor(t21, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t23 = (*out_edx);
     eax = t22;
     edx = t23;
@@ -248,7 +248,7 @@ E_101a626c:
     t27 = (uint32_t)(int8_t)(uintptr_t)(self->field_0x1c);
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t28 = (FsMacroEditor_ctor(t27, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t28 = (FsMacroEditor_ctor(t27, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t29 = (*out_edx);
     eax = t28;
     edx = t29;
@@ -270,7 +270,7 @@ E_101a6288:
     t33 = (uint32_t)(int8_t)(uintptr_t)(self->field_0x1c);
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t34 = (FsMacroEditor_ctor(t33, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t34 = (FsMacroEditor_ctor(t33, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t35 = (*out_edx);
     eax = t34;
     edx = t35;
@@ -293,7 +293,7 @@ E_101a62a4:
     t39 = (uint32_t)(int8_t)(uintptr_t)(self->field_0x1c);
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t40 = (FsMacroEditor_ctor(t39, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t40 = (FsMacroEditor_ctor(t39, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t41 = (*out_edx);
     eax = t40;
     edx = t41;

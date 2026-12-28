@@ -13,7 +13,7 @@ extern void StAvatar_StoreEntry(void);
 void StAvatar_SelectEntry(uintptr_t arg1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -50,7 +50,7 @@ void StAvatar_SelectEntry(uintptr_t arg1, uintptr_t *out_eax, uintptr_t *out_ecx
     t11 = (uint32_t)(*out_edx);
     if ((((uint32_t)g_1099b0d8.f_0 >> 8u) & 2u) != 0u)
     {
-        eax = (uint32_t)g_1099b0d8.f_0;
+        eax = g_1099b0d8.f_0;
         ecx = t10;
         edx = t11;
         *out_eax = eax;

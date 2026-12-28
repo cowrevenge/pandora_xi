@@ -293,7 +293,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_1024d920:
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            *out_eax = (StAvatarRegisterHead(0u, XI_CAST(unsigned char *, ecx), arg1, in_cf, in_df, eax, in_ebp, ebx, edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, ebx, edi, in_esi, (pnx_esp - 0x8u), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            *out_eax = (StAvatarRegisterHead(0u, XI_CAST(unsigned char *, ecx), arg1, in_cf, in_df, eax, in_ebp, ebx, edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, ebx, edi, in_esi, (pnx_esp - 0x8u), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t22 = (*out_ecx);
             t23 = (*out_edx);
             ecx = t22;
@@ -353,7 +353,7 @@ E_1024d97b:
             *out_eax = eax;
             *out_ecx = t32;
             pnx_esp = pnx_sp0_src - 0xcu;
-            t33 = (StAvatar_StoreMode(arg1, t32, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t33 = (StAvatar_StoreMode(arg1, t32, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t34 = (*out_ecx);
             eax = t33;
             ecx = t34;
@@ -412,7 +412,7 @@ E_1024d9ae:
                 *out_eax = eax;
                 *out_ecx = ecx;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                t48 = (YmMusicServer_PlayNow(0xa9u, edx, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t48 = (YmMusicServer_PlayNow(0xa9u, edx, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t49 = (*out_ecx);
                 t50 = (*out_edx);
                 eax = t48;

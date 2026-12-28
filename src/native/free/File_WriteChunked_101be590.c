@@ -20,7 +20,7 @@ uint32_t File_WriteChunked(uint32_t pnx_entry, struct o_100de9a0_0 *arg1, uint32
     uint32_t l_4;
 #endif
     uintptr_t eax;
-    uintptr_t ebx;
+    uintptr_t ebx = in_ebx;
     uintptr_t ecx;
     uintptr_t edi;
     uint32_t edx;
@@ -273,7 +273,7 @@ E_101be5bf:;
 L_101be5cf:;
 E_101be5cf:;
     *out_eax = eax;
-    t3 = ((XI_AT(-40) fn_103121bf(edi, 1u, 0x40000u, (uintptr_t)arg1, ebx, edi, esi, out_eax, out_ecx, out_edx)), 0u);
+    t3 = ((XI_AT(-40) fn_103121bf(edi, 1u, 0x40000u, (uintptr_t)arg1, ebx, edi, esi, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t4 = (uint32_t)(*out_edx);
     eax = t3;
     edx = t4;
@@ -314,7 +314,7 @@ E_101be608:;
     }
 E_101be60c:;
     *out_eax = eax;
-    t8 = ((XI_AT(-40) fn_103121bf(edi, 1u, ecx, (uintptr_t)arg1, ebx, edi, esi, out_eax, out_ecx, out_edx)), 0u);
+    t8 = ((XI_AT(-40) fn_103121bf(edi, 1u, ecx, (uintptr_t)arg1, ebx, edi, esi, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t9 = (uint32_t)(*out_edx);
     eax = t8;
     edx = t9;

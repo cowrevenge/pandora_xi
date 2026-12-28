@@ -201,11 +201,11 @@ E_101a4b3c:
                         *out_edi = edi;
                         *out_eax = t6;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-                        t7 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, esi), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t6, 1u, 1u, ebx, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t7 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, esi), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t6, 1u, 1u, ebx, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
                         xi_st32(pnx_sp0 + (-48), (uint32_t)(ebx));
                         t8 = xi_ld32(pnx_sp0 + (-12));
                         t9 = xi_ld32(pnx_sp0 + (-16));
-                        t10 = (macro_palette_key_char_is_valid(ebx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                        t10 = (macro_palette_key_char_is_valid(ebx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                         if ((uint8_t)t10 == 0u)
                         {
                             esi = (uint32_t)(int16_t)(t8 - t9);

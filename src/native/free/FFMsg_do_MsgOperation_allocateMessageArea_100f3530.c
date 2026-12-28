@@ -4,7 +4,7 @@
 #include "FFMsg_MsgOperation_allocateMessageArea_100f3050.h"
 #include "FFMsg_fn_100f32b0_100f32b0.h"
 
-uintptr_t FFMsg_do_MsgOperation_allocateMessageArea(struct o_100f3530_0 *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, struct o_10065250_v108 *arg7, struct o_10065250_v108 *arg8, uintptr_t arg9, uintptr_t arg10, void *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_edx)
+uintptr_t FFMsg_do_MsgOperation_allocateMessageArea(struct o_100f3530_0 *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, struct o_10065250_v113 *arg7, struct o_10065250_v113 *arg8, uintptr_t arg9, uintptr_t arg10, void *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -63,4 +63,4 @@ L_100f35d6:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFMsg_do_MsgOperation_allocateMessageArea(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) ((uint32_t)(uintptr_t)(XI_SP(a22) FFMsg_do_MsgOperation_allocateMessageArea((struct o_100f3530_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10065250_v108 *)(uintptr_t)(a4), (struct o_10065250_v108 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (void *)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a16), (uintptr_t)(uintptr_t)(a17), (a18), (a19), (a20), (a21), (uintptr_t *)(uintptr_t)(a23))))
+#define FFMsg_do_MsgOperation_allocateMessageArea(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) ((uint32_t)(uintptr_t)(XI_SP(a22) FFMsg_do_MsgOperation_allocateMessageArea((struct o_100f3530_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10065250_v113 *)(uintptr_t)(a4), (struct o_10065250_v113 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (void *)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a16), (uintptr_t)(uintptr_t)(a17), (a18), (a19), (a20), (a21), (uintptr_t *)(uintptr_t)(a23))))

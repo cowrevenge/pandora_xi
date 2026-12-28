@@ -14,11 +14,11 @@
 extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkInputCtrl_fn_10123a70(sp, ...) (CTkInputCtrl_fn_10123a70)(__VA_ARGS__)
 #endif
-void YkWndClinkName_OnDrawCalc(struct o_101e5280_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YkWndClinkName_OnDrawCalc(struct o_101e5280_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
@@ -28,7 +28,7 @@ void YkWndClinkName_OnDrawCalc(struct o_101e5280_0 *self, uint32_t in_edx, uintp
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uint32_t t9;
     if (((int32_t)self->f_14) < 2)
     {
@@ -37,7 +37,7 @@ void YkWndClinkName_OnDrawCalc(struct o_101e5280_0 *self, uint32_t in_edx, uintp
         goto L_101e52ff;
     }
     eax = self->f_14;
-    if (((int32_t)((uint32_t)eax)) > 4)
+    if (((int32_t)eax) > 4)
     {
         edx = in_edx;
         goto L_101e52ff;
@@ -54,19 +54,19 @@ void YkWndClinkName_OnDrawCalc(struct o_101e5280_0 *self, uint32_t in_edx, uintp
         goto L_101e52c9;
     }
     edx = t3;
-    t4 = self->a_2e[(int32_t)(self->f_14)];
-    self->a_2e[(int32_t)(self->f_14)] = (uint8_t)((uint8_t)(t4 - 1u));
-    if (((int8_t)self->a_2e[(int32_t)(self->f_14)]) >= 0)
+    t4 = self->a_2e[(int32_t)((uint32_t)self->f_14)];
+    self->a_2e[(int32_t)((uint32_t)self->f_14)] = (uint8_t)((uint8_t)(t4 - 1u));
+    if (((int8_t)self->a_2e[(int32_t)((uint32_t)self->f_14)]) >= 0)
     {
-        eax = (uintptr_t)(&self->a_2e[(int32_t)(self->f_14)]);
+        eax = (uintptr_t)(&self->a_2e[(int32_t)((uint32_t)self->f_14)]);
         edx = ((uint32_t)edx & 0xffffff00u) | ((uint8_t)(t4 - 1u));
         goto L_101e52ff;
     }
-    eax = (uintptr_t)(&self->a_2e[(int32_t)(self->f_14)]);
+    eax = (uintptr_t)(&self->a_2e[(int32_t)((uint32_t)self->f_14)]);
     edx = ((uint32_t)edx & 0xffffff00u) | ((uint8_t)(t4 - 1u));
     *((uint8_t *)eax) = (uint8_t)0u;
     *out_edx = (uint32_t)edx;
-    return;
+    return (uintptr_t)((uint8_t *)eax);
 L_101e52c9:;
     *out_edx = edx;
     t5 = CTkInputCtrl_fn_10123a70(-24, 0x3eu, 2u, 0u, (*out_edx), 2u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
@@ -81,26 +81,26 @@ L_101e52c9:;
     {
         ecx = t6;
         t8 = self->f_14;
-        t9 = self->a_2e[(int32_t)(self->f_14)];
-        self->a_2e[(int32_t)t8] = (uint8_t)((uint8_t)(t9 + 1u));
-        if (((int8_t)self->a_2e[(int32_t)(self->f_14)]) <= 15)
+        t9 = self->a_2e[(int32_t)((uint32_t)self->f_14)];
+        self->a_2e[(int32_t)((uint32_t)t8)] = (uint8_t)((uint8_t)(t9 + 1u));
+        if (((int8_t)self->a_2e[(int32_t)((uint32_t)self->f_14)]) <= 15)
         {
-            eax = (uintptr_t)(&self->a_2e[(int32_t)(self->f_14)]);
-            edx = (t8 & 0xffffff00u) | ((uint8_t)(t9 + 1u));
+            eax = (uintptr_t)(&self->a_2e[(int32_t)((uint32_t)self->f_14)]);
+            edx = ((uint32_t)t8 & 0xffffff00u) | ((uint8_t)(t9 + 1u));
         }
         else
         {
-            eax = (uintptr_t)(&self->a_2e[(int32_t)(self->f_14)]);
-            edx = (t8 & 0xffffff00u) | ((uint8_t)(t9 + 1u));
+            eax = (uintptr_t)(&self->a_2e[(int32_t)((uint32_t)self->f_14)]);
+            edx = ((uint32_t)t8 & 0xffffff00u) | ((uint8_t)(t9 + 1u));
             *((uint8_t *)eax) = (uint8_t)0xfu;
         }
     }
 L_101e52ff:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef CTkInputCtrl_fn_10123a70
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndClinkName_OnDrawCalc(a0, a1, a2, a3, a4) (XI_SP(a2) YkWndClinkName_OnDrawCalc((struct o_101e5280_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define YkWndClinkName_OnDrawCalc(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) YkWndClinkName_OnDrawCalc((struct o_101e5280_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

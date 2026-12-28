@@ -8,24 +8,24 @@
 #ifdef XI_JUDGE32
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #ifdef XI_STACK
-#define CTkMoneyCtrl_fn_10037b90(sp, a0, a1, a2, a4, a5, a6, a7, a8) (CTkMoneyCtrl_fn_10037b90)((struct CTkMoneyCtrl *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define CTkMoneyCtrl_fn_10037b90(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkMoneyCtrl_fn_10037b90)((struct CTkMoneyCtrl *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #else
-#define CTkMoneyCtrl_fn_10037b90(sp, a0, a1, a2, a4, a5, a6, a7, a8) (CTkMoneyCtrl_fn_10037b90)((struct CTkMoneyCtrl *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define CTkMoneyCtrl_fn_10037b90(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkMoneyCtrl_fn_10037b90)((struct CTkMoneyCtrl *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #endif
 #else
-extern void CTkMoneyCtrl_fn_10037b90(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+extern uintptr_t CTkMoneyCtrl_fn_10037b90(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
 #define CTkMoneyCtrl_fn_10037b90(sp, ...) (CTkMoneyCtrl_fn_10037b90)(__VA_ARGS__)
 #endif
 /* not converted yet: SetMusicTrackVolume_B */
 #ifdef XI_JUDGE32
 #include "SetMusicTrackVolume_B_10037bf0.h"
 #ifdef XI_STACK
-#define SetMusicTrackVolume_B(sp, a0, a1, a2, a4, a5, a6, a7, a8) (SetMusicTrackVolume_B)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define SetMusicTrackVolume_B(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(SetMusicTrackVolume_B)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #else
-#define SetMusicTrackVolume_B(sp, a0, a1, a2, a4, a5, a6, a7, a8) (SetMusicTrackVolume_B)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define SetMusicTrackVolume_B(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(SetMusicTrackVolume_B)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #endif
 #else
-extern void SetMusicTrackVolume_B(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+extern uintptr_t SetMusicTrackVolume_B(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
 #define SetMusicTrackVolume_B(sp, ...) (SetMusicTrackVolume_B)(__VA_ARGS__)
 #endif
 /* not converted yet: CIwPassMenu_wraps_GetCurPos */
@@ -40,7 +40,7 @@ extern void SetMusicTrackVolume_B(uintptr_t, uintptr_t, uintptr_t, double *, uns
 extern uintptr_t CIwPassMenu_wraps_GetCurPos(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define CIwPassMenu_wraps_GetCurPos(sp, ...) (CIwPassMenu_wraps_GetCurPos)(__VA_ARGS__)
 #endif
-uint32_t LobbyUiSubA_OnKey_step_EnableDrawButtonALL(struct o_10238a10_0 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t LobbyUiSubA_OnKey_step_EnableDrawButtonALL(struct o_10238a10_0 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
@@ -48,14 +48,14 @@ uint32_t LobbyUiSubA_OnKey_step_EnableDrawButtonALL(struct o_10238a10_0 *self, u
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uintptr_t t11;
-    uint32_t t12;
+    uintptr_t t12;
     uintptr_t t2;
-    struct o_102054a0_v13 *t3;
-    uint32_t t4;
+    struct o_10238a10_t3 *t3;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;
@@ -87,13 +87,13 @@ uint32_t LobbyUiSubA_OnKey_step_EnableDrawButtonALL(struct o_10238a10_0 *self, u
         ecx = (uintptr_t)((struct o_10164b80_v74 *)g_10668fc4)->f_8;
         *out_eax = eax;
         *out_edx = in_edx;
-        t1 = ((XI_AT(-4) CTkMenuCtrlData_EnableDrawButtonALL((struct o_1011a400_0 *)((struct o_102054a0_v13 *)ecx), eax, 0u, edx, &pnx_callee_edi, out_edx)), 0u);
+        t1 = ((XI_AT(-4) CTkMenuCtrlData_EnableDrawButtonALL((struct o_1011a400_0 *)((struct o_10238a10_t3 *)ecx), eax, 0u, edx, &pnx_callee_edi, out_edx)), 0u);
         t2 = (*out_edx);
         *out_ecx = (uintptr_t)((struct o_10164b80_v74 *)g_10668fc4)->f_8;
         *out_edx = t2;
         t3 = ((struct o_10164b80_v74 *)g_10668fc4)->f_8;
-        t4 = ((XI_AT(-12) CTkMenuCtrlData_DisableDrawButton((void *)((struct o_102054a0_v13 *)(*out_ecx)), 2u, 0u, edx, out_edx)), 0u);
-        t5 = (uintptr_t)((struct o_102054a0_v13 *)(*out_ecx));
+        t4 = (XI_AT(-12) CTkMenuCtrlData_DisableDrawButton((void *)((struct o_10238a10_t3 *)(*out_ecx)), 2u, 0u, edx, out_edx));
+        t5 = (uintptr_t)((struct o_10238a10_t3 *)(*out_ecx));
         t6 = (*out_edx);
         eax = t4;
         ecx = t5;
@@ -102,7 +102,7 @@ uint32_t LobbyUiSubA_OnKey_step_EnableDrawButtonALL(struct o_10238a10_0 *self, u
     self->f_3c = 0xffffffffu;
     self->f_14 = 1u;
     *out_eax = eax;
-    t7 = (SetMusicTrackVolume_B(-12, ecx, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx), 0u);
+    t7 = ((uint32_t)SetMusicTrackVolume_B(-12, ecx, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx));
     return (t7 & 0xffffff00u) | 1u;
 L_10238a64:;
     *out_eax = ((uint32_t)((int16_t)arg1)) - 5u;
@@ -131,10 +131,10 @@ L_10238a82:;
     self->f_3c = 1u;
     self->f_14 = 1u;
     *out_eax = eax;
-    t12 = (CTkMoneyCtrl_fn_10037b90(-12, ecx, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx), 0u);
+    t12 = CTkMoneyCtrl_fn_10037b90(-12, ecx, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
     eax = t12;
 L_10238a8d:;
-    return (((uint32_t)eax) & 0xffffff00u) | 1u;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
 
@@ -143,4 +143,4 @@ L_10238a8d:;
 #undef CIwPassMenu_wraps_GetCurPos
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define LobbyUiSubA_OnKey_step_EnableDrawButtonALL(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) LobbyUiSubA_OnKey_step_EnableDrawButtonALL((struct o_10238a10_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define LobbyUiSubA_OnKey_step_EnableDrawButtonALL(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) LobbyUiSubA_OnKey_step_EnableDrawButtonALL((struct o_10238a10_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

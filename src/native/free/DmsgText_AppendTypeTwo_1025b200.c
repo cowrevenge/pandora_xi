@@ -13,7 +13,7 @@ void DmsgText_AppendTypeTwo(struct o_102591a0_1 *self, uint32_t arg1, uint32_t i
     struct o_102591a0_v13 *t1;
     uint32_t t2;
     uint32_t t3;
-    struct o_10003710_v50 *t4;
+    struct o_10003710_v53 *t4;
     uintptr_t t5;
     uintptr_t t6;
     t1 = ((struct o_102591a0_v13 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(0x14u), out_eax, out_ecx, out_edx)));
@@ -36,7 +36,7 @@ void DmsgText_AppendTypeTwo(struct o_102591a0_1 *self, uint32_t arg1, uint32_t i
     *out_eax = (uintptr_t)((struct o_10018310_3 *)eax);
     *out_edx = edx;
     t3 = (uint32_t)((uint32_t)(DmsgText_AppendNode((struct o_10259120_0 *)self, ((struct o_10018310_3 *)eax), out_edx), 0u));
-    t4 = ((struct o_10003710_v50 *)(*out_ecx));
+    t4 = ((struct o_10003710_v53 *)(*out_ecx));
     t5 = (*out_edx);
     self->f_0 = 1u;
     *out_edx = t5;

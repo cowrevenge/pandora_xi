@@ -9,7 +9,7 @@ uintptr_t Gfx_CompilePixelShader(uint32_t pnx_entry, struct o_101772e0_1 *self, 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
@@ -18,7 +18,7 @@ uintptr_t Gfx_CompilePixelShader(uint32_t pnx_entry, struct o_101772e0_1 *self, 
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_101772e0_1 **)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_20;
+    uintptr_t l_20;
     uintptr_t l_1c;
     uint32_t l_18;
     uintptr_t l_14;
@@ -39,7 +39,7 @@ uintptr_t Gfx_CompilePixelShader(uint32_t pnx_entry, struct o_101772e0_1 *self, 
     uint32_t t4;
     uint32_t t5;
     uintptr_t t6;
-    struct o_100057d0_v233 *t7;
+    struct o_100057d0_v235 *t7;
     uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
@@ -74,10 +74,10 @@ E_101772e0:;
     t2 = (uint32_t)(*out_edx);
     l_1c = t1;
     *out_edx = t2;
-    t3 = (uint32_t)((uint32_t)(Gfx_CompilePixelShader_get_member_helper((struct o_1001b0f0_v29 *)self, out_eax), 0u));
+    t3 = (Gfx_CompilePixelShader_get_member_helper((struct o_1001b0f0_v30 *)self, out_eax), (*out_eax));
     t4 = (uint32_t)(*out_ecx);
     t5 = (uint32_t)(*out_edx);
-    l_20 = (uint32_t)t3;
+    l_20 = t3;
     t6 = (XI_AT(-36) D3DXAssembleShader(t3, l_1c, 2u, 0, (uintptr_t *)(&l_4), 0, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u));
     if (((int32_t)t6) < 0)
     {

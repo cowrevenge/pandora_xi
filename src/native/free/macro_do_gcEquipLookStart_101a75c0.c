@@ -35,7 +35,7 @@ void macro_do_gcEquipLookStart(void *self, struct o_101a75c0_1 *arg1, uintptr_t 
     uintptr_t eax;
     uint32_t ebp;
     uint32_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uint32_t t1;
     uint32_t t10;
@@ -60,7 +60,7 @@ void macro_do_gcEquipLookStart(void *self, struct o_101a75c0_1 *arg1, uintptr_t 
     {
         *out_eax = (uintptr_t)(&arg1->a_10[0]);
         *out_ecx = (uintptr_t)self;
-        t1 = (macro_set_default_name_shared_step((uintptr_t)(&arg1->a_10[0]), 2u, in_edx, 2u), 0u);
+        t1 = macro_set_default_name_shared_step((uintptr_t)(&arg1->a_10[0]), 2u, in_edx, 2u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_edx = t3;
@@ -108,7 +108,7 @@ void macro_do_gcEquipLookStart(void *self, struct o_101a75c0_1 *arg1, uintptr_t 
         }
         *out_eax = eax;
         *out_edx = edx;
-        t18 = (gcEquipLookNext(out_eax), (struct o_10067160_1 *)0);
+        t18 = (gcEquipLookNext(out_eax), ((struct o_10067160_1 *)(*out_eax)));
         t19 = (*out_edx);
         if (((int32_t)(ebp + 1u)) < 16)
         {

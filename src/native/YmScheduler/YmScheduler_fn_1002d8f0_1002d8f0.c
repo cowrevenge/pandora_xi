@@ -11,7 +11,7 @@ void YmScheduler_fn_1002d8f0(uint32_t pnx_entry, struct YmScheduler *self, uint3
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;

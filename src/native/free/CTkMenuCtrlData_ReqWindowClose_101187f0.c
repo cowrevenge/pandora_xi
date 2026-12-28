@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "CTkMenuCtrlData_ReqWindowClose_101187f0.h"
 
-void CTkMenuCtrlData_ReqWindowClose(struct o_101187f0_0 *self, uint32_t arg1, uintptr_t *out_edx)
+uint32_t CTkMenuCtrlData_ReqWindowClose(struct o_101187f0_0 *self, uint32_t arg1, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t t1;
     uint32_t t2;
     if (self->f_10 == 0xeu)
@@ -28,11 +28,11 @@ void CTkMenuCtrlData_ReqWindowClose(struct o_101187f0_0 *self, uint32_t arg1, ui
     t2 = g_1036c190.f_0_2;
     self->f_64 = (uint16_t)((uint16_t)t2);
     *out_edx = 0u;
-    return;
+    return eax;
 L_1011881f:;
     self->f_64 = (uint16_t)0u;
     *out_edx = 0u;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

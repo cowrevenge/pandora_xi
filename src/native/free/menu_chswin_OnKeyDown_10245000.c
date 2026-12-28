@@ -29,7 +29,7 @@ uint32_t eax;
     *out_eax = (uint32_t)(int16_t)arg1 - 6u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10388888u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10388888u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     *out_edx = t2;
     return;

@@ -60,7 +60,7 @@ uint32_t SjisFontDrawInRectHSpace(struct o_1011e6d0_0 *self, uintptr_t in_ebp, u
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
     uint32_t loc_14;
     uint32_t t1;
@@ -99,27 +99,27 @@ L_1011e710:;
     l_14 = t5;
     if (self->f_1c & 1u)
     {
-        ecx = ((struct o_1011e6d0_v26 *)eax)->f_24;
-        edx = ((struct o_1011e6d0_v26 *)eax)->f_26;
+        ecx = ((struct o_1011e6d0_v27 *)eax)->f_24;
+        edx = ((struct o_1011e6d0_v27 *)eax)->f_26;
         eax = ((uint32_t)eax & 0xffffff00u) | self->f_1c;
         edi = t5;
         loc_14 = t5;
-        l_10.f_0 = (struct o_n7100 *)ecx;
+        l_10.f_0 = (struct o_n7113 *)ecx;
         l_c = 0u;
         t7 = ((uint32_t)edi) + ((uint32_t)((int16_t)self->f_8));
-        l_10.f_0 = (struct o_n7100 *)t7;
+        l_10.f_0 = (struct o_n7113 *)t7;
         self->f_9c = (float)((float)xi_fr(pnx_fcw, ((double)((int32_t)t7)) / ((double)((int64_t)cow_i64((uint32_t)ecx, 0u)))));
         self->f_64 = (float)((float)xi_fr(pnx_fcw, ((double)((int32_t)t7)) / ((double)((int64_t)cow_i64((uint32_t)ecx, 0u)))));
         x0 = xi_fr(pnx_fcw, ((double)((int32_t)loc_14)) / ((double)((int64_t)cow_i64((uint32_t)ecx, 0u))));
     }
     else
     {
-        ecx = ((struct o_1011e6d0_v26 *)eax)->f_24;
-        edx = ((struct o_1011e6d0_v26 *)eax)->f_26;
+        ecx = ((struct o_1011e6d0_v27 *)eax)->f_24;
+        edx = ((struct o_1011e6d0_v27 *)eax)->f_26;
         eax = ((uint32_t)eax & 0xffffff00u) | self->f_1c;
         edi = t5;
         loc_14 = t5;
-        l_10.f_0 = (struct o_n7100 *)ecx;
+        l_10.f_0 = (struct o_n7113 *)ecx;
         l_c = 0u;
         t6 = ((uint32_t)edi) + ((uint32_t)((int16_t)self->f_8));
         l_14 = t6;
@@ -135,10 +135,10 @@ L_1011e710:;
     {
         eax = t8;
         loc_14 = t8;
-        l_10.f_0 = (struct o_n7100 *)edx;
+        l_10.f_0 = (struct o_n7113 *)edx;
         l_c = 0u;
         t10 = ((uint32_t)eax) + ((uint32_t)((int16_t)self->f_a));
-        l_10.f_0 = (struct o_n7100 *)t10;
+        l_10.f_0 = (struct o_n7113 *)t10;
         self->f_84 = (float)((float)xi_fr(pnx_fcw, ((double)((int32_t)t10)) / ((double)((int64_t)cow_i64((uint32_t)edx, 0u)))));
         self->f_68 = (float)((float)xi_fr(pnx_fcw, ((double)((int32_t)t10)) / ((double)((int64_t)cow_i64((uint32_t)edx, 0u)))));
         x0 = xi_fr(pnx_fcw, ((double)((int32_t)loc_14)) / ((double)((int64_t)cow_i64((uint32_t)edx, 0u))));
@@ -147,10 +147,10 @@ L_1011e710:;
     {
         eax = t8;
         loc_14 = t8;
-        l_10.f_0 = (struct o_n7100 *)edx;
+        l_10.f_0 = (struct o_n7113 *)edx;
         l_c = 0u;
         t9 = ((uint32_t)eax) + ((uint32_t)((int16_t)self->f_a));
-        l_10.f_0 = (struct o_n7100 *)t9;
+        l_10.f_0 = (struct o_n7113 *)t9;
         self->f_84 = (float)((float)xi_fr(pnx_fcw, ((double)((int32_t)loc_14)) / ((double)((int64_t)cow_i64((uint32_t)edx, 0u)))));
         self->f_68 = (float)((float)xi_fr(pnx_fcw, ((double)((int32_t)loc_14)) / ((double)((int64_t)cow_i64((uint32_t)edx, 0u)))));
         x0 = xi_fr(pnx_fcw, ((double)((int32_t)t9)) / ((double)((int64_t)cow_i64((uint32_t)edx, 0u))));

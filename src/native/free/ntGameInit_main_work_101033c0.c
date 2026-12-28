@@ -84,7 +84,7 @@ uint32_t ntGameInit_main_work(void *self, struct o_101033c0_1 *arg1, uint32_t in
     edx = t13;
     *out_ecx = ecx;
     *out_edx = edx;
-    t14 = (ntGameInit_main_work_return_true_helper(out_eax), 0u);
+    t14 = (ntGameInit_main_work_return_true_helper(out_eax), (uint32_t)(*out_eax));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     if (((uint8_t)t14) == 1u)
@@ -99,7 +99,7 @@ L_10103425:;
     return eax & 0xffffff00u;
 L_10103429:;
     *out_eax = eax;
-    t17 = ((XI_AT(-8) ntGameTimeGet(out_eax, out_ecx, out_edx)), 0u);
+    t17 = ((XI_AT(-8) ntGameTimeGet(out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     g_104e0af0->f_79c = t17;
     return (t17 & 0xffffff00u) | 1u;
     return eax;

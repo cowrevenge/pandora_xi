@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcStepRecvReply_inner_step_10106de0.h"
 
-void gcStepRecvReply_inner_step(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx)
+uint32_t gcStepRecvReply_inner_step(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -66,5 +66,5 @@ L_10106e19: ;
     xi_st16(XI_PTR(unsigned char *, arg3) + (0), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg3) + (0)) + 1u)));
     if (eax < arg2) goto L_10106e19;
 L_10106ea7: ;
-    return;
+    return (uint32_t)(eax);
 }

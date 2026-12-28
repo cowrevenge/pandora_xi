@@ -277,7 +277,7 @@ E_1018f13d:
 E_1018f148:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t45 = (uint32_t)(uintptr_t)((FsCandidateList_getCandidateNum((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t45 = (uint32_t)(uintptr_t)((FsCandidateList_getCandidateNum((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     ebx = eax;
     eax = t45;
 E_1018f152:

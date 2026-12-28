@@ -25,7 +25,7 @@ void YkFurniture_MoveChild(struct o_101cd290_0 *self, uintptr_t arg1, uint32_t a
     uint32_t pnx_callee_top = 0u;
     uintptr_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     t1 = (uint32_t)arg1 + (uint32_t)self->f_14;
     t2 = self->f_1c;

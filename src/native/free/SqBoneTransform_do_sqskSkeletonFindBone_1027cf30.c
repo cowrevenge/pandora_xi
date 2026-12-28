@@ -14,7 +14,7 @@ void SqBoneTransform_do_sqskSkeletonFindBone(uint32_t arg4, uint32_t arg1, uint3
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;

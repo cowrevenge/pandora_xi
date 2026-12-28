@@ -28,7 +28,7 @@ E_100f8b00:
     *out_eax = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t2 = (enQueAddSizeGet(0x14u, t1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (enQueAddSizeGet(0x14u, t1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_edx);
     q4 = (uint64_t)cow_mulu(0xaaaaaaabu, t2);
     if ((int32_t)((cow_qhi(q4) >> 3u) + 1u) <= 0)

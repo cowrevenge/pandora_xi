@@ -18,7 +18,7 @@ uint32_t XiAtelMess_MesDecode_step_ctor_b_step_GetInstance(uint32_t pnx_entry, u
 #endif
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    struct o_100be700_v15 *t1;
+    struct o_100be700_v14 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -77,9 +77,9 @@ E_100be70f:;
     return (uint32_t)arg2 & 0xffffff00u;
 L_100be71d:;
 E_100be71d:;
-    t1 = ((XI_AT(-24) CTkSocial_fn_10153ff0(out_eax, out_ecx, out_edx)), (struct o_100be700_v15 *)0);
+    t1 = ((XI_AT(-24) CTkSocial_fn_10153ff0(out_eax, out_ecx, out_edx)), ((struct o_100be700_v14 *)(*out_eax)));
     t2 = (*out_edx);
-    t3 = (XI_AT(-24) TargetMenu_IndexOf_wrapper(0u, t1, arg2, self + 0x72cu, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, (struct o_100be700_v15 *)in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi));
+    t3 = (XI_AT(-24) TargetMenu_IndexOf_wrapper(0u, t1, arg2, self + 0x72cu, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, (struct o_100be700_v14 *)in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi));
     if (((uint8_t)t3) == 0u)
     {
         eax = t3;

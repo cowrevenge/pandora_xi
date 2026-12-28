@@ -9,7 +9,7 @@
 #else
 extern void FFWCaGetAreaType(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-void FFWCaGetAreaType_wrapper_a(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t FFWCaGetAreaType_wrapper_a(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t puVar1;
@@ -18,8 +18,7 @@ void FFWCaGetAreaType_wrapper_a(uint32_t param_1, uint32_t param_2, uint32_t par
     {
         puVar1 = (uintptr_t)(&g_10364990);
     }
-    (FFWCaGetAreaType(param_3, 0x1f, param_2, puVar1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
-    return;
+    return (FFWCaGetAreaType(param_3, 0x1f, param_2, puVar1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
 }
 
 #undef FFWCaGetAreaType

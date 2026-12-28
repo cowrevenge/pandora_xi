@@ -88,7 +88,7 @@ void ZoneMap_do_FindSubArea(uint32_t pnx_entry, struct o_1017b310_1 *self, uint3
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
@@ -101,70 +101,70 @@ void ZoneMap_do_FindSubArea(uint32_t pnx_entry, struct o_1017b310_1 *self, uint3
             *out_esi = l_40;
             goto E_1017b35b;
         case 2:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b3b7;
         case 3:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b3de;
         case 4:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b3e3;
         case 5:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b3e5;
         case 6:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b3eb;
         case 7:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b416;
         case 8:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b41c;
         case 9:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b423;
         case 10:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b430;
         case 11:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
@@ -253,7 +253,7 @@ E_1017b3eb:;
     E_1017b416:;
         l_48 = eax;
         *out_eax = eax;
-        t21 = (XiZone_FindSubArea(eax, out_eax, out_ecx, out_edx), (void *)0);
+        t21 = (XiZone_FindSubArea(eax, out_eax, out_ecx, out_edx), ((void *)(*out_eax)));
         eax = (uintptr_t)t21;
     E_1017b41c:;
         if (eax != 0)
@@ -264,28 +264,28 @@ E_1017b3eb:;
             (XiZone_fn_10188e00(-80, 0x0u, (uintptr_t)((void *)eax), (uintptr_t)(&a_4), 0u, in_fswx, in_esi, (uintptr_t)(&a_4), 0u, 0u, 0u, pnx_st, pnx_top, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
         E_1017b430:;
             t22 = (uintptr_t)arg_0x4;
-            ((struct o_1017b310_v120 *)edi)->f_40 = t22;
+            ((struct o_1017b310_v121 *)edi)->f_40 = t22;
         }
     }
 E_1017b437:;
     t23 = self->f_3949c;
-    ((struct o_1017b310_v122 *)edi)->f_44 = t23;
+    ((struct o_1017b310_v123 *)edi)->f_44 = t23;
     t24 = self->f_37528;
-    ((struct o_1017b310_v122 *)edi)->f_48 = t24;
+    ((struct o_1017b310_v123 *)edi)->f_48 = t24;
     t25 = self->f_37529;
-    ((struct o_1017b310_v122 *)edi)->f_4c = t25;
+    ((struct o_1017b310_v123 *)edi)->f_4c = t25;
     t26 = self->f_3752a;
-    ((struct o_1017b310_v122 *)edi)->f_50 = t26;
+    ((struct o_1017b310_v123 *)edi)->f_50 = t26;
     t27 = self->f_3752b;
-    ((struct o_1017b310_v122 *)edi)->f_54 = t27;
-    ((struct o_1017b310_v122 *)edi)->f_58 = g_10631f30;
-    ((struct o_1017b310_v122 *)edi)->f_5c = g_10631f2c;
+    ((struct o_1017b310_v123 *)edi)->f_54 = t27;
+    ((struct o_1017b310_v123 *)edi)->f_58 = g_10631f30;
+    ((struct o_1017b310_v123 *)edi)->f_5c = g_10631f2c;
     t28 = g_10631f28;
-    ((struct o_1017b310_v122 *)edi)->f_60 = t28;
+    ((struct o_1017b310_v123 *)edi)->f_60 = t28;
     t29 = self->f_39430;
-    ((struct o_1017b310_v122 *)edi)->f_64 = t29;
+    ((struct o_1017b310_v123 *)edi)->f_64 = t29;
     t30 = self->f_37524;
-    ((struct o_1017b310_v122 *)edi)->f_68 = t30;
+    ((struct o_1017b310_v123 *)edi)->f_68 = t30;
     *out_ebx = l_3c;
     *out_esi = l_40;
     *out_edi = l_44;

@@ -135,7 +135,7 @@ E_1001ad00:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-    t1 = (uint32_t)(uintptr_t)((KzMotionQueList_GetTail((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t1 = (uint32_t)(uintptr_t)((KzMotionQueList_GetTail((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -261,7 +261,7 @@ E_1001add6:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-    t22 = (YmResource_AddRef(xi_ld32(XI_PTR(unsigned char *, ebx) + (0)), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ebx) + (0))), (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t22 = (YmResource_AddRef(xi_ld32(XI_PTR(unsigned char *, ebx) + (0)), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ebx) + (0))), (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t23 = (*out_edx);
     eax = t22;
     edx = t23;
@@ -309,7 +309,7 @@ E_1001ae31:
                 *out_eax = eax;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-                t27 = (YmResourceFile_fn_10072fb0(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t27 = (YmResourceFile_fn_10072fb0(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 eax = t27;
 E_1001ae3d:
                 t28 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (52));
@@ -323,7 +323,7 @@ E_1001ae3d:
                 *out_edx = t29;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-                t32 = (YmResourceFile_fn_10072fb0(t29, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t32 = (YmResourceFile_fn_10072fb0(t29, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 t33 = (*out_edx);
                 eax = t32;
                 edx = t33;
@@ -407,7 +407,7 @@ E_1001af1d:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-        t50 = (KzQue_Kill_f(XI_CAST(unsigned char *, edi), t49, 0u, (pnx_esp - 0x8u), t49, pnx_st, pnx_top, 0u), 0u);
+        t50 = KzQue_Kill_f(XI_CAST(unsigned char *, edi), t49, 0u, (pnx_esp - 0x8u), t49, pnx_st, pnx_top, 0u);
         t51 = (*out_edx);
         eax = t50;
         edx = t51;
@@ -418,7 +418,7 @@ E_1001af29:
     t52 = xi_ld32(self + (4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-    t53 = (uint32_t)(uintptr_t)((CYyMotionQue_IsActive((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t53 = (uint32_t)(uintptr_t)((CYyMotionQue_IsActive((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t54 = (*out_edx);
     eax = t53;
     edx = t54;
@@ -435,7 +435,7 @@ E_1001af3b:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-        t55 = (KzQue_Kill_f(XI_CAST(unsigned char *, esi), 0x3f800000u, 0u, (pnx_esp - 0x8u), 0x3f800000u, pnx_st, pnx_top, 0u), 0u);
+        t55 = KzQue_Kill_f(XI_CAST(unsigned char *, esi), 0x3f800000u, 0u, (pnx_esp - 0x8u), 0x3f800000u, pnx_st, pnx_top, 0u);
         t56 = (*out_edx);
         eax = t55;
         edx = t56;

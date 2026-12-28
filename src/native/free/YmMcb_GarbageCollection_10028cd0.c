@@ -14,9 +14,9 @@ void YmMcb_GarbageCollection(uint32_t pnx_entry, uint32_t arg2, uint32_t in_ebp,
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
@@ -113,7 +113,7 @@ E_10028d08:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t1 = (MemBlock_GetSize(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (MemBlock_GetSize(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
@@ -136,7 +136,7 @@ E_10028d2a:
 E_10028d3c:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t7 = (MemBlock_GetSize(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t7 = (MemBlock_GetSize(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t8 = xi_ld32(XI_PTR(unsigned char *, esi) + (32));
     arg_0x4 = (uint32_t)(t7);
     pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (16))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi + 0x20u), (uint32_t)(uintptr_t)(edi + 0x20u));
@@ -227,7 +227,7 @@ E_10028db5:
     *out_eax = arg2;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t14 = (MemBlock_GetSize(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t14 = (MemBlock_GetSize(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     *out_edx = t16;
@@ -250,7 +250,7 @@ E_10028dd3:
 E_10028de5:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t20 = (MemBlock_GetSize(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t20 = (MemBlock_GetSize(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t21 = xi_ld32(XI_PTR(unsigned char *, esi) + (32));
     arg_0x4 = (uint32_t)(t20);
     pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t21) + (16))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi + 0x20u), (uint32_t)(uintptr_t)(edi + 0x20u));

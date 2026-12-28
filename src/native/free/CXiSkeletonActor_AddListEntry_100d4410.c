@@ -18,7 +18,7 @@ void CXiSkeletonActor_AddListEntry(uintptr_t param_1, uintptr_t param_2, uint32_
         {
             ((struct o_100d4410_v3 *)pvVar1)->f_10 = param_3;
             ((struct o_100d4410_v3 *)pvVar1)->f_14 = param_4;
-            ((struct o_100d4410_v3 *)pvVar1)->f_1c = (struct o_10062ed0_10 *)param_2;
+            ((struct o_100d4410_v3 *)pvVar1)->f_1c = (struct o_n7131 *)param_2;
             ((struct o_100d4410_v3 *)pvVar1)->f_c = param_5;
             (KzNode_GetTail_wrapper((struct o_1002c7e0_0 *)((struct o_100d4410_v3 *)pvVar1), ((int)param_1) + 0x7e4, out_edx), 0u);
             *out_eax = (uintptr_t)((struct o_100d4410_v3 *)pvVar1);

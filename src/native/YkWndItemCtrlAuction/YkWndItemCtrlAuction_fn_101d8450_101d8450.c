@@ -3,14 +3,14 @@
 #include "YkWndItemCtrlAuction_fn_101d8450_101d8450.h"
 #include "YkWndList_SetCurPos_101f7080.h"
 
-void YkWndItemCtrlAuction_fn_101d8450(struct YkWndItemCtrlAuction *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t YkWndItemCtrlAuction_fn_101d8450(struct YkWndItemCtrlAuction *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -57,7 +57,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     self->field_0x89a = (uint8_t)(1u);
 ;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 L_101d8489: ;
     eax = 0u;
     goto L_101d848b;

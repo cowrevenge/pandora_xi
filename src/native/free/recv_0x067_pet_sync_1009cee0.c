@@ -164,7 +164,7 @@ L_1009cfcc: ;
                     t10 = xi_ld32(XI_PTR(unsigned char *, arg3) + (32));
                     *out_ecx = t9;
                     *out_edx = t10;
-                    t11 = (recv_0x067_pet_sync_inner_step_d(arg1, t10), 0u);
+                    t11 = recv_0x067_pet_sync_inner_step_d(arg1, t10);
                     t12 = (*out_ecx);
                     t13 = (*out_edx);
                     t14 = (t11 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (36));

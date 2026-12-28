@@ -15,7 +15,7 @@ uint32_t chnItemRegister(unsigned char *self, uint32_t arg1, uint32_t in_edx, ui
 double d10;
     double d17;
     double d21;
-    uint32_t eax;
+    uint32_t eax = (*out_eax);
     uint32_t ebp;
     uint32_t ecx;
     uint32_t edx;

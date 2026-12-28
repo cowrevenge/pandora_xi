@@ -18,7 +18,7 @@ void write_char(uintptr_t arg1, struct o_1031943c_1 *arg2, uint32_t *arg3, uintp
 {
     XI_ENTER
     uint32_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uint32_t t2;
     uint32_t t3;

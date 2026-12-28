@@ -30,7 +30,7 @@ extern void SqgxContext_SetFloat76C(uintptr_t);
 #else
 extern void Drawable_wraps_SetInverseFactor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #endif
-void SqgxLighting_ApplyLighting(struct o_102a34f0_0 *arg1, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SqgxLighting_ApplyLighting(struct o_102a34f0_0 *arg1, uintptr_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -38,19 +38,19 @@ void SqgxLighting_ApplyLighting(struct o_102a34f0_0 *arg1, uint32_t in_esi, doub
 #define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n9143 *)(uintptr_t)(xi_my + (-16)))
+#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_n9194 *)(uintptr_t)(xi_my + (-16)))
 #else
     uint32_t l_2c;
     uintptr_t l_28;
     uint32_t l_24;
     uintptr_t l_20;
-    uint32_t l_1c;
+    uintptr_t l_1c;
     uintptr_t l_18;
-    uint32_t l_14;
-    struct o_n9143 l_10;
+    uintptr_t l_14;
+    struct o_n9194 l_10;
 #endif
     double d4;
     uintptr_t t1;
@@ -64,7 +64,7 @@ void SqgxLighting_ApplyLighting(struct o_102a34f0_0 *arg1, uint32_t in_esi, doub
     uintptr_t t6;
     uintptr_t t7;
     uint32_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     l_14 = in_esi;
     t1 = arg1->f_14;
     l_10.f_0 = t1;
@@ -80,10 +80,10 @@ void SqgxLighting_ApplyLighting(struct o_102a34f0_0 *arg1, uint32_t in_esi, doub
     t5 = (sqgxColor((uintptr_t)(&l_10)), 0u);
     t6 = (*out_edx);
     t7 = *(uint32_t *)&arg1->f_20;
-    l_1c = (uint32_t)t7;
+    l_1c = t7;
     *out_ecx = t7;
     t8 = (sqgxAmbient(t7), 0u);
-    t9 = (uint32_t)(*out_ecx);
+    t9 = (*out_ecx);
     t10 = *(uint32_t *)&arg1->f_24;
     l_20 = t10;
     (SqgxContext_SetFloat76C(t10), 0u);
@@ -111,4 +111,4 @@ void SqgxLighting_ApplyLighting(struct o_102a34f0_0 *arg1, uint32_t in_esi, doub
 #undef l_2c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqgxLighting_ApplyLighting(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a2) SqgxLighting_ApplyLighting((struct o_102a34f0_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define SqgxLighting_ApplyLighting(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a2) SqgxLighting_ApplyLighting((struct o_102a34f0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

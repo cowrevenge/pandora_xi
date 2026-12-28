@@ -46,7 +46,7 @@ E_1014e220:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(in_edi));
     *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t1 = (menu_query_fn_101620d0((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (menu_query_fn_101620d0((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_ecx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));

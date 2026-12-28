@@ -55,7 +55,7 @@ E_100cd3d8:
     *out_eax = eax;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t4 = (app_get_view_matrix((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (app_get_view_matrix((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;

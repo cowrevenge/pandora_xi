@@ -37,7 +37,7 @@ void ntUdpClose(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint3
       if ((iVar1 != 0) && ((int8_t)xi_ld8(XI_PTR(unsigned char *, iVar1) + (4)) == '\x02')) {
         *out_eax = call_closesocket(0u, 0u, iVar1, (pnx_esp - 0x8u), out_eax, &pnx_callee_esi);
       }
-      *out_eax = (FDtXiGmParamEnd(0u, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx), 0u);
+      *out_eax = FDtXiGmParamEnd(0u, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx);
       *out_eax = (gcSwitchEnd(out_eax), (*out_eax));
       *out_eax = (gcBazaarEnd(out_eax), (*out_eax));
       *out_eax = (gcTrackingEnd(out_eax), (*out_eax));

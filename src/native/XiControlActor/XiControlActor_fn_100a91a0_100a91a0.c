@@ -13,7 +13,7 @@ void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct XiControlActor *self,
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;

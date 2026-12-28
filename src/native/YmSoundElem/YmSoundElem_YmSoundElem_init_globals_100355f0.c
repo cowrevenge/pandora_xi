@@ -60,7 +60,7 @@ uint32_t YmSoundElem_YmSoundElem_init_globals(uint32_t pnx_entry, uintptr_t arg1
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uintptr_t t1;
     uintptr_t t10;
     uint32_t t11;
@@ -462,7 +462,7 @@ E_100355f0:;
     ecx = 8u;
     while ((uint32_t)ecx)
     {
-        ((struct o_100355f0_v139 *)edi)->f_0 = eax;
+        ((struct o_100355f0_v140 *)edi)->f_0 = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -526,9 +526,9 @@ E_100355f0:;
     eax = t1;
     edx = t2;
 E_1003576e:;
-    *out_eax = (uintptr_t)((struct o_10016150_v35 *)eax);
+    *out_eax = (uintptr_t)((struct o_10016150_v38 *)eax);
     *out_edx = edx;
-    t3 = YmSoundElem_init_globals_inner_step_c(-12, (uintptr_t)((struct o_10016150_v35 *)eax), 0u, edx, (uint32_t)esi, out_eax, out_ecx, out_edx);
+    t3 = YmSoundElem_init_globals_inner_step_c(-12, (uintptr_t)((struct o_10016150_v38 *)eax), 0u, edx, (uint32_t)esi, out_eax, out_ecx, out_edx);
     t4 = (uint32_t)(*out_ecx);
     t5 = (uint32_t)(*out_edx);
     g_1046393c = (struct o_100355f0_t3 *)t3;
@@ -640,7 +640,7 @@ E_100357f7:;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        t19 = (YmSoundElem_init_globals_inner_step_a((uintptr_t)(&g_104637f0), esi, out_eax), 0u);
+        t19 = (YmSoundElem_init_globals_inner_step_a((uintptr_t)(&g_104637f0), esi, out_eax), (uint32_t)(*out_eax));
         t20 = (*out_ecx);
         t21 = (*out_edx);
         eax = t19;
@@ -720,7 +720,7 @@ E_1003588c:;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        t33 = (YmSoundElem_init_globals_inner_step_a((uintptr_t)(&g_104637f0), esi, out_eax), 0u);
+        t33 = (YmSoundElem_init_globals_inner_step_a((uintptr_t)(&g_104637f0), esi, out_eax), (uint32_t)(*out_eax));
         t34 = (*out_ecx);
         t35 = (*out_edx);
         eax = t33;

@@ -45,7 +45,7 @@ uint32_t SqimImage_do_fclose_wrapper(void *self, void *arg1, uint32_t in_edx, ui
     uintptr_t t8;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (XI_AT(-8) fclose_wrapper(arg1, (uint32_t)eax, out_ecx));
+    t1 = (XI_AT(-8) fclose_wrapper(arg1, eax, out_ecx));
     t2 = ((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) == 0u)

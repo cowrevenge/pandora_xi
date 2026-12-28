@@ -7,7 +7,7 @@ uint32_t FsTextInput_currentTextInputStep(uint32_t eax, uint32_t edx, uintptr_t 
 {
     uint32_t EAX_new = 0u;
     uint8_t al;
-    *out_eax = (FsTextInput_get_wordCompletionOn(0, out_eax), 0u);
+    *out_eax = (FsTextInput_get_wordCompletionOn(0, out_eax), (uint32_t)(*out_eax));
     eax = (uint32_t)(*out_eax);
     al = (uint8_t)(al - 1u);
     eax = (eax & 0xFFFFFF00u) | al;

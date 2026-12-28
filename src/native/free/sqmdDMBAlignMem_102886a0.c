@@ -21,7 +21,7 @@ uintptr_t sqmdDMBAlignMem(void *self, uintptr_t arg1, uintptr_t in_eax, uintptr_
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     uintptr_t t3;

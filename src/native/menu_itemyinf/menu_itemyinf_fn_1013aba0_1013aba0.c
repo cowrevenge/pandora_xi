@@ -23,7 +23,7 @@ void menu_itemyinf_fn_1013aba0(uint32_t param_1, uint32_t param_2, uint32_t in_e
     char cVar1;
     uint8_t uVar2;
     *out_eax = (menu_iteminfo_fn_1013bfc0(0u, XI_CAST(struct menu_iteminfo *, 0u), param_1, in_ebx, in_edi, param_2, in_esi, in_ebp, in_ebx, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-      *out_eax = (menu_itemyinf_fn_1013ad50(XI_CAST(struct menu_itemyinf *, in_esi), 0u, in_ebx, in_edi, 0u, (pnx_esp - 0x4u), &pnx_callee_ebp, out_edx, &pnx_callee_esi), 0u);
+      *out_eax = menu_itemyinf_fn_1013ad50(XI_CAST(struct menu_itemyinf *, in_esi), 0u, in_ebx, in_edi, 0u, (pnx_esp - 0x4u), &pnx_callee_ebp, out_edx, &pnx_callee_esi);
       xi_st8(XI_PTR(unsigned char *, param_1) + (936), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, param_1) + (936)) & 0xfc));
       cVar1 = (CTkMenuMng_CTkMenuMng_IsHideMode(XI_CAST(uint32_t *, 274864184u), out_eax), (*out_eax));
       if (cVar1 == '\0') {

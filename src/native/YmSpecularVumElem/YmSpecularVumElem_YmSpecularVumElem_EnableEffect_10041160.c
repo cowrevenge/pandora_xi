@@ -171,7 +171,7 @@ E_10041284:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t18 = (TextureHolder_BindTinted(0u, XI_CAST(unsigned char *, eax + 0x30u), t17, edx, in_ebp, in_ebx, in_edi, in_esi, in_edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t18 = (TextureHolder_BindTinted(0u, XI_CAST(unsigned char *, eax + 0x30u), t17, edx, in_ebp, in_ebx, in_edi, in_esi, in_edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t19 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -185,7 +185,7 @@ E_1004129a:
     *out_eax = eax;
     *out_edx = t20;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t21 = (env_cubemap_spec_get(t20, edx, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t21 = (env_cubemap_spec_get(t20, edx, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t22 = (*out_edx);
     eax = t21;
     edx = t22;

@@ -10,7 +10,7 @@ void LockColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster(struct o_10061c3
 {
     XI_ENTER
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     struct o_10061c30_t3 *t3;

@@ -14,7 +14,7 @@ uint32_t DebugReqCharSend(void *self, uint32_t arg4, uint32_t arg5, uint32_t arg
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -32,11 +32,11 @@ uint32_t DebugReqCharSend(void *self, uint32_t arg4, uint32_t arg5, uint32_t arg
     eax = t1;
     ecx = t2;
     edx = t3;
-    ((struct o_100fc830_v10 *)eax)->f_4 = (uint16_t)((uint16_t)arg1);
-    ((struct o_100fc830_v10 *)eax)->f_10 = (uint16_t)((uint16_t)arg4);
-    ((struct o_100fc830_v10 *)eax)->f_12 = (uint16_t)((uint16_t)arg5);
-    ((struct o_100fc830_v10 *)eax)->f_8 = arg2;
-    ((struct o_100fc830_v10 *)eax)->f_c = arg3;
+    ((struct o_100fc830_v11 *)eax)->f_4 = (uint16_t)((uint16_t)arg1);
+    ((struct o_100fc830_v11 *)eax)->f_10 = (uint16_t)((uint16_t)arg4);
+    ((struct o_100fc830_v11 *)eax)->f_12 = (uint16_t)((uint16_t)arg5);
+    ((struct o_100fc830_v11 *)eax)->f_8 = arg2;
+    ((struct o_100fc830_v11 *)eax)->f_c = arg3;
     *out_eax = eax;
     t4 = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0x14u, (uintptr_t)0u);
     return ((uint32_t)t4 & 0xffffff00u) | 1u;

@@ -6,14 +6,14 @@
 #include "CD3DXFont_ctor_102e793d.h"
 #include "CD3DXFont_scalar_deleting_dtor_102da74b.h"
 
-uintptr_t D3DXCreateFontIndirect(void *self, struct o_n7434 **arg1, struct o_10003710_v50 *arg2, uintptr_t *arg3, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t D3DXCreateFontIndirect(void *self, struct o_n7464 **arg1, struct o_10003710_v53 *arg2, uintptr_t *arg3, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
     struct o_102da74b_0 *esi;
     uintptr_t t1;
@@ -82,4 +82,4 @@ L_102dadbe:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXCreateFontIndirect(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a8) D3DXCreateFontIndirect((void *)(uintptr_t)(a0), (struct o_n7434 **)(uintptr_t)(a1), (struct o_10003710_v50 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define D3DXCreateFontIndirect(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a8) D3DXCreateFontIndirect((void *)(uintptr_t)(a0), (struct o_n7464 **)(uintptr_t)(a1), (struct o_10003710_v53 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

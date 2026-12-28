@@ -4,11 +4,11 @@
 #include "GeneratorClone_SetDwordAndCopyOut_10052870.h"
 #include "YmResource_GetPrev_10071fd0.h"
 
-void YmResource_YmResource_Unlink(struct YmResource *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t YmResource_YmResource_Unlink(struct YmResource *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -132,5 +132,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     }
     *out_edi = edi;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

@@ -49,7 +49,7 @@ void CBaseRenderer_SendRepaint(uint32_t pnx_entry, uintptr_t self, uint32_t in_e
     uint32_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
     uint32_t t8;
     uintptr_t t9;
@@ -222,7 +222,7 @@ E_1025f750:;
                         t4 = CBaseFilter_NotifyEvent(-40, self, 5u, eax, 0u, out_eax);
                         t5 = (*out_edx);
                         l_1c = 0u;
-                        t6 = (uint32_t)((uint32_t)((XI_AT(-32) CBaseRenderer_SetRepaintStatus((struct o_1025f6d0_0 *)self, 0u, t5, out_ecx, out_edx)), 0u));
+                        t6 = (XI_AT(-32) CBaseRenderer_SetRepaintStatus((struct o_1025f6d0_0 *)self, 0u, t5, out_ecx, out_edx));
                         t7 = (*out_ecx);
                         t8 = (uint32_t)(*out_edx);
                         eax = t6;

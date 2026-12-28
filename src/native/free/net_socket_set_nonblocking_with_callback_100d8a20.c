@@ -14,11 +14,11 @@ void net_socket_set_nonblocking_with_callback(uint32_t pnx_entry, struct o_100d8
 #endif
     uintptr_t eax;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     switch (pnx_entry)
     {
         case 1:

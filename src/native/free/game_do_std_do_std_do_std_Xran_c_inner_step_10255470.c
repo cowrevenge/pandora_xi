@@ -23,13 +23,13 @@ void game_do_std_do_std_do_std_Xran_c_inner_step(struct o_10255470_0 *arg1, uint
 L_1025547e:;
     *out_eax = eax;
     *out_edx = edx;
-    t1 = ((XI_AT(-4) png_bit_math_routine_a((struct o_102545b0_0 *)((struct o_10254da0_v9 *)esi), edx, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), 0u);
+    t1 = ((XI_AT(-4) png_bit_math_routine_a((struct o_102545b0_0 *)((struct o_10254da0_v10 *)esi), edx, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), 0u);
     t2 = (uint32_t)(*out_edx);
-    if ((uintptr_t)((((struct o_10254da0_v9 *)esi) + (1))) != arg2)
+    if ((uintptr_t)((((struct o_10254da0_v10 *)esi) + (1))) != arg2)
     {
         eax = t1;
         edx = t2;
-        esi = (uintptr_t)((((struct o_10254da0_v9 *)esi) + (1)));
+        esi = (uintptr_t)((((struct o_10254da0_v10 *)esi) + (1)));
         goto L_1025547e;
     }
 L_1025548c:;

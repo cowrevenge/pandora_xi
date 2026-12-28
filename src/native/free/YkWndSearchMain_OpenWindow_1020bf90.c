@@ -16,7 +16,7 @@ void YkWndSearchMain_OpenWindow(uint32_t pnx_entry, unsigned char *self, uint32_
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_8;
     uint32_t t1;
     uint32_t t10;
@@ -43,7 +43,7 @@ uint32_t eax;
 E_1020bf90:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (uint32_t)(uintptr_t)((YkWndSearchMain_fn_1020be90((struct YkWndSearchMain *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)((YkWndSearchMain_fn_1020be90((struct YkWndSearchMain *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t2 = (*out_edx);
     t3 = (uint32_t)(uintptr_t)((YkWndList_SetLine((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xfu), 0u));
     t4 = (*out_edx);
@@ -68,7 +68,7 @@ E_1020bfd8:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t6 = (uint32_t)(uintptr_t)((YkWndSearchMain_YkWndSearchMain_is_anonymous_search((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t6 = (uint32_t)(uintptr_t)((YkWndSearchMain_YkWndSearchMain_is_anonymous_search((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         if ((uint8_t)t6 == 0u)

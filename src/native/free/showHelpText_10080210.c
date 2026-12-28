@@ -3,6 +3,7 @@
 #include "showHelpText_10080210.h"
 #include "DmsgText_BindSource_10257bc0.h"
 #include "DmsgText_GetEntryPtr_method_10257d60.h"
+#include "DmsgText_GetRowInfo_10257ca0.h"
 #include "showHelpText_inner_step_10080300.h"
 
 /* not converted yet: ChatLog_AddFormattedMessage */
@@ -29,23 +30,16 @@ extern uintptr_t ChatLog_AddFormattedMessage(uintptr_t, uintptr_t, uintptr_t, ui
 extern uintptr_t TextInputFiles_ForwardOrExit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define TextInputFiles_ForwardOrExit(sp, ...) (TextInputFiles_ForwardOrExit)(__VA_ARGS__)
 #endif
-/* not converted yet: DmsgText_GetRowInfo */
-#ifdef XI_JUDGE32
-#include "DmsgText_GetRowInfo_10257ca0.h"
-#define DmsgText_GetRowInfo(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(DmsgText_GetRowInfo)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#else
-extern uintptr_t DmsgText_GetRowInfo(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
 /* not converted yet: XiAtelMess_do_InvertBytes */
 #ifdef XI_JUDGE32
 #include "XiAtelMess_do_InvertBytes_10257d00.h"
 #ifdef XI_STACK
-#define XiAtelMess_do_InvertBytes(sp, a0, a1, a2, a3, a5, a6) (XiAtelMess_do_InvertBytes)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define XiAtelMess_do_InvertBytes(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(XiAtelMess_do_InvertBytes)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #else
-#define XiAtelMess_do_InvertBytes(sp, a0, a1, a2, a3, a5, a6) (XiAtelMess_do_InvertBytes)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define XiAtelMess_do_InvertBytes(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(XiAtelMess_do_InvertBytes)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #endif
 #else
-extern void XiAtelMess_do_InvertBytes(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+extern uintptr_t XiAtelMess_do_InvertBytes(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiAtelMess_do_InvertBytes(sp, ...) (XiAtelMess_do_InvertBytes)(__VA_ARGS__)
 #endif
 /* not converted yet: Scene_GetTableValue */
@@ -71,7 +65,7 @@ void showHelpText(uintptr_t arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t 
 #define l_34c (*(uintptr_t *)(uintptr_t)(xi_my + (-844)))
 #define l_348 (*(uintptr_t *)(uintptr_t)(xi_my + (-840)))
 #define l_344 (*(uintptr_t *)(uintptr_t)(xi_my + (-836)))
-#define l_340 (*(struct o_n8440 *)(uintptr_t)(xi_my + (-832)))
+#define l_340 (*(struct o_n8492 *)(uintptr_t)(xi_my + (-832)))
 #define l_300 (*(struct o_10156fd0_v11 *)(uintptr_t)(xi_my + (-768)))
 #else
     uintptr_t l_35c;
@@ -81,7 +75,7 @@ void showHelpText(uintptr_t arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t 
     uintptr_t l_34c;
     uintptr_t l_348;
     uintptr_t l_344;
-    struct o_n8440 l_340;
+    struct o_n8492 l_340;
     struct o_10156fd0_v11 l_300;
 #endif
     uintptr_t pnx_callee_edi = 0u;
@@ -89,7 +83,7 @@ void showHelpText(uintptr_t arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t 
     uintptr_t eax;
     uintptr_t edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
@@ -144,7 +138,7 @@ void showHelpText(uintptr_t arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t 
                     l_350 = t8;
                     l_354 = (uintptr_t)(&l_344);
                     *out_edx = (uintptr_t)(&l_344);
-                    t9 = DmsgText_GetRowInfo((uintptr_t)(&g_1047d220), (uintptr_t)(&l_344), t8, out_edx);
+                    t9 = DmsgText_GetRowInfo((struct o_10257ca0_0 *)(&g_1047d220), &l_344, t8, out_edx);
                     t10 = (*out_edx);
                     if ((uint32_t)t9 <= 0x300u)
                     {
@@ -170,7 +164,7 @@ void showHelpText(uintptr_t arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t 
                             *out_eax = (uintptr_t)(&l_300);
                             *out_ecx = (uintptr_t)(&g_1047d220);
                             *out_edx = t13;
-                            t14 = (DmsgText_GetEntryPtr_method((uintptr_t)(&l_300), 0u, out_eax, out_ecx, out_edx), 0u);
+                            t14 = (DmsgText_GetEntryPtr_method((uintptr_t)(&l_300), 0u, out_eax, out_ecx, out_edx), (*out_eax));
                             t15 = (*out_ecx);
                             t16 = (*out_edx);
                             l_350 = t14;
@@ -187,7 +181,6 @@ void showHelpText(uintptr_t arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t 
 
 #undef ChatLog_AddFormattedMessage
 #undef TextInputFiles_ForwardOrExit
-#undef DmsgText_GetRowInfo
 #undef XiAtelMess_do_InvertBytes
 #undef Scene_GetTableValue
 #undef l_300

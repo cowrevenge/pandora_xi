@@ -153,7 +153,7 @@ E_10257a5e:
         t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (40)) << 3u;
         t3 = xi_ld16(XI_PTR(unsigned char *, eax) + (10));
         pnx_esp = pnx_sp0_src - 0x10u;
-        *out_eax = (DmsgText_InvertBytes(t3, eax + 0x40u, t2, t2, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = DmsgText_InvertBytes(t3, eax + 0x40u, t2, t2, (uint32_t *)(uintptr_t)(out_edx));
     }
 E_10257a8c:
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (40)) == 0u)
@@ -193,7 +193,7 @@ E_10257ac8:
     *out_eax = t7;
     t8 = xi_ld32(self + (4));
     pnx_esp = pnx_sp0_src - 0x10u;
-    t9 = (DmsgText_InvertBytes(t7, t6, eax, t8, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = DmsgText_InvertBytes(t7, t6, eax, t8, (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     if (xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (8)) != 1u)
     {
@@ -203,7 +203,7 @@ E_10257ac8:
         esi = t6;
 E_10257aeb:
         pnx_esp = pnx_sp0_src - 0x10u;
-        *out_eax = (DmsgText_swap_header_endian(esi, eax, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (DmsgText_swap_header_endian(esi, eax, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     }
 E_10257af4:
     if (ebx + 1u < xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (40)))

@@ -259,7 +259,7 @@ E_10108c55:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x160u;
-        t12 = (NetCellFont_GetNextBlock(loc_140, ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t12 = (NetCellFont_GetNextBlock(loc_140, ecx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t13 = (*out_edx);
         xi_st32(pnx_sp0 + (-328), (uint32_t)(t12));
         if (t12 != 0u)
@@ -419,7 +419,7 @@ E_10108d4c:
         xi_st32(pnx_sp0 + (-356), (uint32_t)(esi));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x160u;
-        t17 = (NetCellFont_GetNextBlock(loc_140, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t17 = (NetCellFont_GetNextBlock(loc_140, esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t18 = (*out_ecx);
         if (t17 != 0u)
         {

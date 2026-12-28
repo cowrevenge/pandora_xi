@@ -26,7 +26,7 @@ struct o_10029d30_v14 *KzOSM_fn_10029d30(struct o_10029d30_0 *self, uintptr_t in
 L_10029d4b:;
     *out_eax = (uintptr_t)eax;
     *out_edx = edx;
-    t3 = (CYyMotionQueList_Init((struct o_10018e50_0 *)((struct o_10029d30_v6 *)edi)), (struct o_10029d30_t3 *)0);
+    t3 = (CYyMotionQueList_Init((struct o_1001abf0_0 *)((struct o_10029d30_v6 *)edi)), (struct o_10029d30_t3 *)0);
     t4 = (*out_edx);
     if (ebx != 1u)
     {

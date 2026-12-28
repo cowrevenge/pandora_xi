@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "CMoSchedularTask_logic_small_100ac260.h"
 
-void CMoSchedularTask_logic_small(struct o_100ac260_0 *self, uint32_t arg1, uintptr_t *out_edx)
+uintptr_t CMoSchedularTask_logic_small(struct o_100ac260_0 *self, uint32_t arg1, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ecx;
     self->f_424 = (uint8_t)0u;
     self->f_404 = arg1;
@@ -20,8 +20,8 @@ L_100ac27c:;
     }
     eax = (uintptr_t)((((struct o_100ac260_v1 *)eax) + (1)));
     *out_edx = arg1;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoSchedularTask_logic_small(a0, a1, a2) CMoSchedularTask_logic_small((struct o_100ac260_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define CMoSchedularTask_logic_small(a0, a1, a2) ((uint32_t)(uintptr_t)CMoSchedularTask_logic_small((struct o_100ac260_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2)))

@@ -60,7 +60,7 @@ uintptr_t fn_103187e8(void *self, uintptr_t arg1, uintptr_t in_edi, uintptr_t in
     return t1;
 L_103187fa:;
     *out_ecx = (uintptr_t)self;
-    *out_eax = (free_lock_file_103171ad(-12, arg1, 0u, 0u, in_edi, in_edx, 0u, out_eax, out_edx), 0u);
+    *out_eax = (free_lock_file_103171ad(-12, arg1, 0u, 0u, in_edi, in_edx, 0u, out_eax, out_edx), (uint32_t)(*out_eax));
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     *out_ecx = t3;
@@ -68,7 +68,7 @@ L_103187fa:;
     t5 = XI_CALL_AT(-8, (uintptr_t)c_10318817, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)arg1, (uintptr_t)in_edi);
     t6 = (*out_ecx);
     t7 = (*out_edx);
-    *out_eax = (free_unlock_file_103171ff(-12, 0x0u, arg1, t7, out_eax, out_edx), 0u);
+    *out_eax = (free_unlock_file_103171ff(-12, 0x0u, arg1, t7, out_eax, out_edx), (uint32_t)(*out_eax));
     t8 = (uint32_t)(*out_edx);
     *out_edx = t8;
     return t5;

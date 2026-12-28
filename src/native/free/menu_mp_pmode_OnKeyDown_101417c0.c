@@ -87,7 +87,7 @@ E_101417df:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t12 = (uint32_t)(uintptr_t)((CTkMenuCtrlData_SetCursol_wrapper_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t12 = (uint32_t)(uintptr_t)(CTkMenuCtrlData_SetCursol_wrapper_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)));
     t13 = (*out_edx);
     eax = t12;
     edx = t13;
@@ -97,7 +97,7 @@ E_101417e9:
 L_101417ec: ;
 E_101417ec:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t10 = (uint32_t)(uintptr_t)((CTkMenuCtrlData_SetCursol_wrapper_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, 0u, arg2, 0u, 0u, 0u, in_edx, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t10 = (uint32_t)(uintptr_t)(CTkMenuCtrlData_SetCursol_wrapper_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, 0u, arg2, 0u, 0u, 0u, in_edx, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)));
     t11 = (*out_edx);
     eax = t10;
     edx = t11;

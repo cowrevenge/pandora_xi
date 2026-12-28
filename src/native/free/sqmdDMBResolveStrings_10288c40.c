@@ -21,12 +21,12 @@ uintptr_t sqmdDMBResolveStrings(void *self, struct o_10288c40_1 *arg1, uintptr_t
     XI_ENTER
     uint32_t af;
     uint32_t cf;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uint32_t ebp;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
@@ -67,7 +67,7 @@ uintptr_t sqmdDMBResolveStrings(void *self, struct o_10288c40_1 *arg1, uintptr_t
         edx = g_109a2788;
         *out_ecx = (uintptr_t)self;
         *out_edx = edx;
-        t1 = (SqmdDMB_TraceDelta(arg2, out_eax), 0u);
+        t1 = (uint32_t)(SqmdDMB_TraceDelta(arg2, out_eax), (*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_ecx = t2;
@@ -95,17 +95,17 @@ L_10288c85:;
     {
         *out_ecx = ecx;
         *out_edx = edx;
-        t8 = (SqmdDMB_TraceDelta((uintptr_t)((struct o_10288c40_v31 *)esi), out_eax), 0u);
+        t8 = (uint32_t)(SqmdDMB_TraceDelta((uintptr_t)((struct o_10288c40_v35 *)esi), out_eax), (*out_eax));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         *out_ebx = (uintptr_t)arg1;
         *out_ecx = t9;
-        *out_eax = ((uint32_t)fn_10314d95(-44, (*out_ecx), t10, (uintptr_t)(&g_103b9174), 0u, edi, t10, (uintptr_t)((struct o_10288c40_v31 *)esi), out_eax, out_ecx, out_edx, t10, (uintptr_t)(&g_103b9174)));
+        *out_eax = ((uint32_t)fn_10314d95(-44, (*out_ecx), t10, (uintptr_t)(&g_103b9174), 0u, edi, t10, (uintptr_t)((struct o_10288c40_v35 *)esi), out_eax, out_ecx, out_edx, t10, (uintptr_t)(&g_103b9174)));
         t11 = (uint32_t)(*out_ecx);
         ecx = t11;
     }
-    arg1->f_70[(int32_t)ebp] = (uintptr_t)((struct o_10288c40_v31 *)esi);
-    edi = (uintptr_t)((struct o_10288c40_v31 *)esi);
+    arg1->f_70[(int32_t)ebp] = (uintptr_t)((struct o_10288c40_v35 *)esi);
+    edi = (uintptr_t)((struct o_10288c40_v35 *)esi);
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;
@@ -134,7 +134,7 @@ L_10288c85:;
             break;
         }
     }
-    t12 = (uintptr_t)(&((struct o_10288c40_v31 *)esi)->a_0[(int32_t)(~((uint32_t)ecx))]);
+    t12 = (uintptr_t)(&((struct o_10288c40_v35 *)esi)->a_0[(int32_t)(~((uint32_t)ecx))]);
     if (((uint32_t)t12 & 3u) == 0u)
     {
         ecx = (~((uint32_t)ecx)) - 1u;
@@ -156,7 +156,7 @@ L_10288c85:;
             edi = 4u - ((uint32_t)eax);
             *out_ecx = (uint32_t)ecx;
             *out_edx = edx;
-            t13 = (SqmdDMB_TraceDelta(esi, out_eax), 0u);
+            t13 = (uint32_t)(SqmdDMB_TraceDelta(esi, out_eax), (*out_eax));
             t14 = (uint32_t)(*out_ecx);
             t15 = (*out_edx);
             *out_ebx = (uintptr_t)arg1;
@@ -203,18 +203,18 @@ L_10288d32:;
     {
         *out_ecx = (uint32_t)ecx;
         *out_edx = edx;
-        t17 = (SqmdDMB_TraceDelta((uintptr_t)((struct o_10288c40_v31 *)esi), out_eax), 0u);
+        t17 = (uint32_t)(SqmdDMB_TraceDelta((uintptr_t)((struct o_10288c40_v35 *)esi), out_eax), (*out_eax));
         t18 = (uint32_t)(*out_ecx);
         t19 = (*out_edx);
         *out_ebx = (uintptr_t)arg1;
         *out_ecx = t18;
-        *out_eax = ((uint32_t)fn_10314d95(-44, (*out_ecx), t19, (uintptr_t)(&g_103b9158), 0u, edi, t19, (uintptr_t)((struct o_10288c40_v31 *)esi), out_eax, out_ecx, out_edx, t19, (uintptr_t)(&g_103b9158)));
+        *out_eax = ((uint32_t)fn_10314d95(-44, (*out_ecx), t19, (uintptr_t)(&g_103b9158), 0u, edi, t19, (uintptr_t)((struct o_10288c40_v35 *)esi), out_eax, out_ecx, out_edx, t19, (uintptr_t)(&g_103b9158)));
         t20 = (uint32_t)(*out_ecx);
         ecx = t20;
     }
-    arg1->f_84[(int32_t)ebp] = (uintptr_t)((struct o_10288c40_v31 *)esi);
+    arg1->f_84[(int32_t)ebp] = (uintptr_t)((struct o_10288c40_v35 *)esi);
     t21 = g_109a2788;
-    edi = (uintptr_t)((struct o_10288c40_v31 *)esi);
+    edi = (uintptr_t)((struct o_10288c40_v35 *)esi);
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;
@@ -243,7 +243,7 @@ L_10288d32:;
             break;
         }
     }
-    t22 = (uintptr_t)(&((struct o_10288c40_v31 *)esi)->a_0[(int32_t)(~((uint32_t)ecx))]);
+    t22 = (uintptr_t)(&((struct o_10288c40_v35 *)esi)->a_0[(int32_t)(~((uint32_t)ecx))]);
     if (((uint32_t)t22 & 3u) == 0u)
     {
         ecx = (~((uint32_t)ecx)) - 1u;
@@ -265,7 +265,7 @@ L_10288d32:;
             edi = 4u - ((uint32_t)eax);
             *out_ecx = (uint32_t)ecx;
             *out_edx = edx;
-            t23 = (SqmdDMB_TraceDelta(esi, out_eax), 0u);
+            t23 = (uint32_t)(SqmdDMB_TraceDelta(esi, out_eax), (*out_eax));
             t24 = (uint32_t)(*out_ecx);
             t25 = (*out_edx);
             *out_ebx = (uintptr_t)arg1;
@@ -300,7 +300,7 @@ L_10288dc0:;
     }
 L_10288dd9:;
     *out_ebx = in_ebx;
-    return (uintptr_t)((struct o_10288c40_v31 *)esi);
+    return (uintptr_t)((struct o_10288c40_v35 *)esi);
     return eax;
 }
 

@@ -25,7 +25,7 @@ void MenuPanelsSubD_do_roe_get_timed_record_id_a(uint32_t pnx_entry, unsigned ch
     uint32_t pnx_esp = pnx_sp0_src - 0x44u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_20;
     uint32_t loc_24;
@@ -113,7 +113,7 @@ E_10232770:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t1 = (MenuPanelsSubD_test_global_indirect((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (MenuPanelsSubD_test_global_indirect((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 == 0u)
@@ -189,7 +189,7 @@ E_102328d9:
         xi_st16(pnx_sp0 + (-14), (uint16_t)(0u));
         xi_st16(pnx_sp0 + (-12), (uint16_t)(0u));
         xi_st16(pnx_sp0 + (-10), (uint16_t)(0u));
-        t46 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t45), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t46 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t45), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
         *out_edx = (XI_GLOBAL(uint32_t, 0x10664520u));
         t47 = (XI_GLOBAL(uint32_t, 0x10664520u));
@@ -216,7 +216,7 @@ E_102327c1:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t10 = (roe_get_timed_record_id((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t10 = (roe_get_timed_record_id((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if (arg1 == (uint16_t)t10 + 0xe000u)
@@ -234,7 +234,7 @@ E_102327d8:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t13 = (roe_touch_globals_indirect((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t13 = (roe_touch_globals_indirect((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if (arg1 == (uint16_t)t13 + 0xe000u)
@@ -267,7 +267,7 @@ E_1023280a:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t18 = (roe_get_timed_record_id((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t18 = (roe_get_timed_record_id((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t19 = (*out_ecx);
     t20 = (*out_edx);
     if (arg1 == (uint16_t)t18 + 0xe000u)
@@ -285,7 +285,7 @@ E_10232825:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t21 = (roe_touch_globals_indirect((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t21 = (roe_touch_globals_indirect((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t22 = (*out_ecx);
     t23 = (*out_edx);
     if (arg1 == (uint16_t)t21 + 0xe000u)
@@ -408,7 +408,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
     *out_eax = arg1 + 0x2000u;
     *out_edx = t34;
     pnx_esp = pnx_sp0_src - 0x30u;
-    t35 = (MenuPanelsSubD_do_confirm_clear_furniture_close_shared_step(arg1 + 0x2000u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t35 = (MenuPanelsSubD_do_confirm_clear_furniture_close_shared_step(arg1 + 0x2000u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t36 = (*out_edx);
     if ((uint8_t)t35 == 0u)
     {

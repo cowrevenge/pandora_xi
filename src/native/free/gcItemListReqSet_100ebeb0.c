@@ -14,8 +14,8 @@ uint32_t gcItemListReqSet(uint32_t pnx_entry, void *self, uint32_t in_df, uint32
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edi = in_edi;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;

@@ -10,7 +10,7 @@ uint32_t CEnumPins_ctor_eh_unwind(struct o_1005e140_0 *ebp, uintptr_t *out_eax, 
     uintptr_t ecx_val = 0u;
     ecx_val = (uint32_t)((uint32_t)((uint32_t)((uint32_t)(ebp->f_10 + 0x18u))));
     *out_ecx = ecx_val;
-    *out_eax = ((XI_AT(-4) CGenericList_dtor((struct o_10269ac0_0 *)ecx_val, (*out_edx), 0u, 0, out_eax, &pnx_callee_ecx, out_edx)), 0u);
+    *out_eax = ((XI_AT(-4) CGenericList_dtor((struct o_10269ac0_0 *)ecx_val, (*out_edx), 0u, 0, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
     return (uint32_t)(*out_eax);
     return 0u;
 }

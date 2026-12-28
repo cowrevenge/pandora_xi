@@ -4,12 +4,12 @@
 #include "menu_abisortw_fn_10225370_10225370.h"
 #include "menu_abisortw_fn_102258b0_102258b0.h"
 
-void menu_abisortw_fn_10225aa0(struct menu_abisortw *self, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t menu_abisortw_fn_10225aa0(struct menu_abisortw *self, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     uint32_t t1;
@@ -38,8 +38,8 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st16(XI_PTR(unsigned char *, 0x10666eacu + (uint8_t)(t4 + 1u) * 2u), (uint16_t)((uint16_t)t6));
     pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = (uint8_t)(t4 + 1u);
-    menu_abisortw_fn_102258b0(pnx_esp, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
-    return;
+    menu_abisortw_fn_102258b0(pnx_esp, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return (uint32_t)(eax);
+    return 0u;
 L_10225af5: ;
-    return;
+    return (uint32_t)(eax);
 }

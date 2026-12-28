@@ -16,7 +16,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void sqArrayPrint(uint32_t pnx_entry, void *self, uint32_t arg2, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, struct o_102a3930_10 *machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void sqArrayPrint(uint32_t pnx_entry, void *self, uint32_t arg2, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, struct o_102a3930_10 *machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -35,13 +35,13 @@ void sqArrayPrint(uint32_t pnx_entry, void *self, uint32_t arg2, uint32_t in_ebp
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ebp;
     uintptr_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t edx = in_edx;
+    uintptr_t esi = in_esi;
     uintptr_t loc_14;
     uintptr_t loc_1c;
     uintptr_t t1;
@@ -50,7 +50,7 @@ void sqArrayPrint(uint32_t pnx_entry, void *self, uint32_t arg2, uint32_t in_ebp
     uintptr_t t12;
     void *t13;
     uintptr_t t14;
-    uint32_t t15;
+    uintptr_t t15;
     uintptr_t t16;
     uint32_t t17;
     uintptr_t t18;
@@ -63,7 +63,7 @@ void sqArrayPrint(uint32_t pnx_entry, void *self, uint32_t arg2, uint32_t in_ebp
     uintptr_t t24;
     uintptr_t t25;
     uintptr_t t26;
-    uint32_t t27;
+    uintptr_t t27;
     uintptr_t t28;
     uintptr_t t29;
     uintptr_t t3;
@@ -71,29 +71,29 @@ void sqArrayPrint(uint32_t pnx_entry, void *self, uint32_t arg2, uint32_t in_ebp
     void *t31;
     uintptr_t t32;
     uintptr_t t33;
-    uint32_t t34;
+    uintptr_t t34;
     uintptr_t t35;
     uintptr_t t36;
     uintptr_t t37;
     void *t38;
     uintptr_t t39;
     uint32_t t4;
-    uint32_t t40;
+    uintptr_t t40;
     uintptr_t t41;
     uintptr_t t42;
     void *t43;
     uintptr_t t44;
     uintptr_t t45;
-    uint32_t t46;
+    uintptr_t t46;
     uintptr_t t47;
     uintptr_t t48;
     uintptr_t t49;
     struct o_102a3930_13 *t5;
-    struct x_YkAlbum *t50;
+    struct o_10294aa0_v254 *t50;
     uintptr_t t51;
     void *t52;
     uintptr_t t53;
-    uint32_t t54;
+    uintptr_t t54;
     uintptr_t t55;
     uintptr_t t56;
     uintptr_t t57;
@@ -101,7 +101,7 @@ void sqArrayPrint(uint32_t pnx_entry, void *self, uint32_t arg2, uint32_t in_ebp
     uintptr_t t6;
     void *t7;
     uintptr_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     switch (pnx_entry)
     {
         case 1:
@@ -782,7 +782,7 @@ E_102a3951:;
     E_102a395d:;
         *out_eax = eax;
         *out_edx = edx;
-        t9 = ((XI_AT(-24) sq_debug_print_indent(0u, ((void *)(*out_ecx)), (uint32_t)ebp + 1u, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+        t9 = ((XI_AT(-24) sq_debug_print_indent(0u, ((void *)(*out_ecx)), (uint32_t)ebp + 1u, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
         t10 = (*out_edx);
         eax = t9;
         edx = t10;
@@ -790,7 +790,7 @@ E_102a3951:;
     E_102a3966:;
         t11 = ((struct o_10049520_v4 *)edi)->f_14;
         *out_ebx = ebx;
-        *out_eax = (uint32_t)eax;
+        *out_eax = eax;
         *out_ecx = t11;
         *out_edx = edx;
         t12 = sq_debug_printf(-32, (uintptr_t)(&g_103bd7b8), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bd7b8));
@@ -802,14 +802,14 @@ E_102a3951:;
     E_102a3974:;
         *out_eax = eax;
         *out_ecx = (uintptr_t)((void *)ecx);
-        t15 = ((XI_AT(-36) sq_debug_print_indent(0u, ((void *)(*out_ecx)), ebx, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+        t15 = ((XI_AT(-36) sq_debug_print_indent(0u, ((void *)(*out_ecx)), ebx, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
         t16 = (*out_ecx);
         eax = t15;
         ecx = t16;
     E_102a397a:;
         t17 = ((struct o_10001cc0_1 *)edi)->f_18;
         *out_ebx = ebx;
-        *out_eax = (uint32_t)eax;
+        *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = t17;
         t18 = sq_debug_printf(-44, (uintptr_t)(&g_103bd7ac), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bd7ac));
@@ -841,14 +841,14 @@ E_102a3951:;
     E_102a399c:;
         *out_eax = eax;
         *out_edx = edx;
-        t27 = ((XI_AT(-60) sq_debug_print_indent(0u, ((void *)(*out_ecx)), ebx, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+        t27 = ((XI_AT(-60) sq_debug_print_indent(0u, ((void *)(*out_ecx)), ebx, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
         t28 = (*out_edx);
         eax = t27;
         edx = t28;
     E_102a39a2:;
         t29 = ((struct o_101ce0e0_0 *)edi)->f_20;
         *out_ebx = ebx;
-        *out_eax = (uint32_t)eax;
+        *out_eax = eax;
         *out_ecx = t29;
         *out_edx = edx;
         t30 = sq_debug_printf(-68, (uintptr_t)(&g_103bd78c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bd78c));
@@ -905,7 +905,7 @@ E_102a39b3:;
             *out_eax = eax;
             *out_ecx = (uintptr_t)((void *)ecx);
             *out_edx = edx;
-            t34 = ((XI_AT(-24) sq_debug_print_indent(0u, ((void *)(*out_ecx)), (uint32_t)ebp + 1u, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+            t34 = ((XI_AT(-24) sq_debug_print_indent(0u, ((void *)(*out_ecx)), (uint32_t)ebp + 1u, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
             t35 = (*out_ecx);
             t36 = (*out_edx);
             eax = t34;
@@ -915,7 +915,7 @@ E_102a39b3:;
             ebp = (uint32_t)ebp + 1u;
         E_102a3a02:;
             *out_ebx = ebx;
-            *out_eax = (uint32_t)eax;
+            *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
             t37 = sq_debug_printf(-28, (uintptr_t)(&g_103bd784), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bd784));
@@ -928,7 +928,7 @@ E_102a39b3:;
             *out_eax = eax;
             *out_ecx = (uintptr_t)((void *)ecx);
             *out_edx = edx;
-            t40 = ((XI_AT(-32) sq_debug_print_indent(0u, ((void *)(*out_ecx)), ebp, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+            t40 = ((XI_AT(-32) sq_debug_print_indent(0u, ((void *)(*out_ecx)), ebp, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
             t41 = (*out_ecx);
             t42 = (*out_edx);
             eax = t40;
@@ -963,7 +963,7 @@ E_102a39b3:;
                 *out_eax = eax;
                 *out_ecx = (uintptr_t)((void *)ecx);
                 *out_edx = edx;
-                t46 = ((XI_AT(-24) sq_debug_print_indent(0u, ((void *)(*out_ecx)), ebp, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+                t46 = ((XI_AT(-24) sq_debug_print_indent(0u, ((void *)(*out_ecx)), ebp, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
                 t47 = (*out_ecx);
                 t48 = (*out_edx);
                 eax = t46;
@@ -974,23 +974,23 @@ E_102a39b3:;
                 sq_debug_printf(-32, (uintptr_t)(&g_103b4134), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b4134));
             E_102a3a49:;
                 t49 = arg_0xc;
-                t50 = ((struct o_102a3930_v475 *)edi)->f_20[(int32_t)((uint32_t)esi)];
+                t50 = ((struct o_102a3930_v484 *)edi)->f_20[(int32_t)((uint32_t)esi)];
                 *out_ecx = t49;
-                *out_edx = (uintptr_t)((struct o_102a3930_v475 *)edi)->f_20;
-                t51 = (uintptr_t)((struct o_102a3930_v475 *)edi)->f_20;
+                *out_edx = (uintptr_t)((struct o_102a3930_v484 *)edi)->f_20;
+                t51 = (uintptr_t)((struct o_102a3930_v484 *)edi)->f_20;
                 ((XI_AT(-44) sqObjectPrint((void *)(*out_ecx), (uintptr_t)t50, ebx, t49, edx, out_ecx, out_edx)), 0u);
                 t52 = ((void *)(*out_ecx));
                 t53 = (*out_edx);
                 ecx = (uintptr_t)t52;
                 edx = t53;
             E_102a3a5b:;
-                if (((int32_t)((uint32_t)esi + 1u)) < ((int32_t)((struct o_102a3930_v475 *)edi)->f_1c))
+                if (((int32_t)((uint32_t)esi + 1u)) < ((int32_t)((struct o_102a3930_v484 *)edi)->f_1c))
                 {
-                    eax = ((struct o_102a3930_v475 *)edi)->f_1c;
+                    eax = ((struct o_102a3930_v484 *)edi)->f_1c;
                     esi = (uint32_t)esi + 1u;
                     goto L_102a3a38;
                 }
-                eax = ((struct o_102a3930_v475 *)edi)->f_1c;
+                eax = ((struct o_102a3930_v484 *)edi)->f_1c;
             E_102a3a66:;
                 ebp = arg_0x4;
             }
@@ -998,7 +998,7 @@ E_102a39b3:;
             *out_eax = eax;
             *out_ecx = (uintptr_t)((void *)ecx);
             *out_edx = edx;
-            t54 = ((XI_AT(-24) sq_debug_print_indent(0u, ((void *)(*out_ecx)), ebp, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+            t54 = ((XI_AT(-24) sq_debug_print_indent(0u, ((void *)(*out_ecx)), ebp, eax, edx, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
             t55 = (*out_ecx);
             t56 = (*out_edx);
             eax = t54;
@@ -1007,7 +1007,7 @@ E_102a39b3:;
             loc_14 = ebp;
         E_102a3a70:;
             *out_ebx = ebx;
-            *out_eax = (uint32_t)eax;
+            *out_eax = eax;
             *out_edx = edx;
             t57 = sq_debug_printf(-28, (uintptr_t)(&g_103b3238), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b3238));
             t58 = (*out_edx);
@@ -1034,4 +1034,4 @@ E_102a3a7d:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqArrayPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) (XI_SP(a12) sqArrayPrint(((a0) == 0x102a393eu ? 1u : (a0) == 0x102a3951u ? 2u : (a0) == 0x102a395du ? 3u : (a0) == 0x102a3966u ? 4u : (a0) == 0x102a3974u ? 5u : (a0) == 0x102a397au ? 6u : (a0) == 0x102a3988u ? 7u : (a0) == 0x102a398eu ? 8u : (a0) == 0x102a399cu ? 9u : (a0) == 0x102a39a2u ? 10u : (a0) == 0x102a39b0u ? 11u : (a0) == 0x102a39b3u ? 12u : (a0) == 0x102a39bcu ? 13u : (a0) == 0x102a39c7u ? 14u : (a0) == 0x102a39ccu ? 15u : (a0) == 0x102a39d0u ? 16u : (a0) == 0x102a39d5u ? 17u : (a0) == 0x102a39dcu ? 18u : (a0) == 0x102a39e1u ? 19u : (a0) == 0x102a39e8u ? 20u : (a0) == 0x102a39f7u ? 21u : (a0) == 0x102a3a02u ? 22u : (a0) == 0x102a3a0cu ? 23u : (a0) == 0x102a3a12u ? 24u : (a0) == 0x102a3a1cu ? 25u : (a0) == 0x102a3a28u ? 26u : (a0) == 0x102a3a38u ? 27u : (a0) == 0x102a3a3eu ? 28u : (a0) == 0x102a3a49u ? 29u : (a0) == 0x102a3a5bu ? 30u : (a0) == 0x102a3a66u ? 31u : (a0) == 0x102a3a6au ? 32u : (a0) == 0x102a3a70u ? 33u : (a0) == 0x102a3a7au ? 34u : (a0) == 0x102a3a7du ? 35u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (struct o_102a3930_10 *)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21)))
+#define sqArrayPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) (XI_SP(a12) sqArrayPrint(((a0) == 0x102a393eu ? 1u : (a0) == 0x102a3951u ? 2u : (a0) == 0x102a395du ? 3u : (a0) == 0x102a3966u ? 4u : (a0) == 0x102a3974u ? 5u : (a0) == 0x102a397au ? 6u : (a0) == 0x102a3988u ? 7u : (a0) == 0x102a398eu ? 8u : (a0) == 0x102a399cu ? 9u : (a0) == 0x102a39a2u ? 10u : (a0) == 0x102a39b0u ? 11u : (a0) == 0x102a39b3u ? 12u : (a0) == 0x102a39bcu ? 13u : (a0) == 0x102a39c7u ? 14u : (a0) == 0x102a39ccu ? 15u : (a0) == 0x102a39d0u ? 16u : (a0) == 0x102a39d5u ? 17u : (a0) == 0x102a39dcu ? 18u : (a0) == 0x102a39e1u ? 19u : (a0) == 0x102a39e8u ? 20u : (a0) == 0x102a39f7u ? 21u : (a0) == 0x102a3a02u ? 22u : (a0) == 0x102a3a0cu ? 23u : (a0) == 0x102a3a12u ? 24u : (a0) == 0x102a3a1cu ? 25u : (a0) == 0x102a3a28u ? 26u : (a0) == 0x102a3a38u ? 27u : (a0) == 0x102a3a3eu ? 28u : (a0) == 0x102a3a49u ? 29u : (a0) == 0x102a3a5bu ? 30u : (a0) == 0x102a3a66u ? 31u : (a0) == 0x102a3a6au ? 32u : (a0) == 0x102a3a70u ? 33u : (a0) == 0x102a3a7au ? 34u : (a0) == 0x102a3a7du ? 35u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (struct o_102a3930_10 *)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21)))

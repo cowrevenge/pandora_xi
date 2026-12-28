@@ -21,9 +21,9 @@ void FDtXiRemoveGmNotice(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
-    struct o_1000f790_v127 *iVar1;
+    struct o_1000be50_v51 *iVar1;
     *out_eax = (FDtXi_clear_work_area(out_eax, &pnx_callee_ecx, &pnx_callee_edi), (uint32_t)(*out_eax));
-    iVar1 = ((struct o_1000f790_v127 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 213u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 213u, out_eax, &pnx_callee_ecx, out_edx, 213u, 213u, 0u));
+    iVar1 = ((struct o_1000be50_v51 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 213u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 213u, out_eax, &pnx_callee_ecx, out_edx, 213u, 213u, 0u));
     if (iVar1 != 0)
     {
         iVar1->f_4 = 0;

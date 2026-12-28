@@ -17,7 +17,7 @@ uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t sf;
     uint32_t t1;
@@ -194,7 +194,7 @@ E_100f52fa:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t10 = (gcFrinedNumGet((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t10 = (gcFrinedNumGet((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     arg_0x4 = (uint32_t)(t10);

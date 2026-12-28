@@ -5,14 +5,14 @@
 #include "DmsgText_IsEmpty_10259150.h"
 #include "TextInputFiles_AssignCStr_1018d2d0.h"
 
-void DmsgText_AppendString(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t DmsgText_AppendString(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -69,5 +69,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (DmsgText_IsEmpty(XI_CAST(uint32_t *, t3), &pnx_callee_eax), pnx_callee_eax);
     t5 = (*out_edx);
     *out_edx = t5;
-    return;
+    return (uint32_t)(eax);
 }

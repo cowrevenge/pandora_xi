@@ -20,7 +20,7 @@ uint32_t cmd_chat_assist_e(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, ui
 unsigned af;
     unsigned cf;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;

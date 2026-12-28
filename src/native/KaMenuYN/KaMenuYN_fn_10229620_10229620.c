@@ -10,7 +10,7 @@ uintptr_t KaMenuYN_fn_10229620(struct o_10229620_0 *self, uint32_t arg1, uint32_
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uintptr_t t1;
     uint32_t t2;
     uint32_t t3;

@@ -208,7 +208,7 @@ L_10226bd7: ;
     *out_eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     t11 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     pnx_esp = pnx_sp0_src - 0x10u;
-    t12 = (menu_abisortw_fn_102265e0(XI_PTRP(struct menu_abisortw *, self), t11, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = menu_abisortw_fn_102265e0(XI_PTRP(struct menu_abisortw *, self), t11, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_edx);
     if (t12 == 0u)
     {

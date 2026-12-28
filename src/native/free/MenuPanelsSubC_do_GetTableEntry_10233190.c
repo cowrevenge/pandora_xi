@@ -65,7 +65,7 @@ void MenuPanelsSubC_do_GetTableEntry(uint32_t pnx_entry, struct o_10233190_1 *se
     uintptr_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -186,7 +186,7 @@ E_102331e7:;
     t6 = (uint32_t)(*out_edx);
     t7 = self->f_14;
     *out_edx = t6;
-    t8 = (uint32_t)((uint32_t)(XiString_c_str((uintptr_t)(&self->a_1c[0]), out_eax), 0u));
+    t8 = (XiString_c_str((uintptr_t)(&self->a_1c[0]), out_eax), (*out_eax));
     t9 = (uint32_t)(*out_edx);
     *out_ebx = ebx;
     *out_edi = (uint32_t)edi + 0x12u;

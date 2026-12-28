@@ -17,8 +17,8 @@ void XiSkeletonActor_fn_100c51c0(uintptr_t param_1, uintptr_t param_2, uintptr_t
             *out_eax = (uint32_t)iVar1;
             return;
         case 2:
-            iVar1 = (uintptr_t)XI_CALL_AT(0, (uintptr_t)c_100c5290, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)(*out_ecx), (uintptr_t)(*out_edx), 1u, (uintptr_t)param_2);
-            *out_eax = (uintptr_t)((struct x_XiDateTime *)iVar1);
+            iVar1 = XI_CALL_AT(0, (uintptr_t)c_100c5290, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)(*out_ecx), (uintptr_t)(*out_edx), 1u, (uintptr_t)param_2);
+            *out_eax = iVar1;
             return;
         case 3:
             iVar1 = (XiSkeletonActor_XiSkeletonActor_compute_for_ModelCodeIndex_MapCodeIndex_b(param_2, out_eax), (uint32_t)(*out_eax));
@@ -30,17 +30,17 @@ void XiSkeletonActor_fn_100c51c0(uintptr_t param_1, uintptr_t param_2, uintptr_t
             return;
     }
     iVar1 = 0x514;
-    if (0xdab < (int32_t)(uint32_t)param_2)
+    if (0xdab < (uint32_t)param_2)
     {
         *out_eax = (uint32_t)((uint32_t)param_2 + 0x17fbf);
         return;
     }
-    if (2999 < (int32_t)(uint32_t)param_2)
+    if (2999 < (uint32_t)param_2)
     {
         *out_eax = (uint32_t)((uint32_t)param_2 + 0x17a8b);
         return;
     }
-    if (0x5db < (int32_t)(uint32_t)param_2)
+    if (0x5db < (uint32_t)param_2)
     {
         iVar1 = 0xca53;
         param_2 = (uint32_t)param_2 + (-0x5dc);

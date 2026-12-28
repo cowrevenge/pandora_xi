@@ -23,11 +23,11 @@ uint32_t YmResourceFile_YmResourceFile_load_children(uint32_t pnx_entry, struct 
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x42cu;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_40c;
     uint32_t loc_410;
     uint32_t loc_414;
@@ -408,7 +408,7 @@ E_100739be:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x424u;
-    t49 = (YmResourceFile_fn_10073a60(edi, 1u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t49 = (YmResourceFile_fn_10073a60(edi, 1u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t50 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, edi) + (8)) == 0u)
     {
@@ -453,7 +453,7 @@ E_100739f4:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x424u;
-    t51 = (YmResourceFile_fn_10073a60(edi, 2u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t51 = (YmResourceFile_fn_10073a60(edi, 2u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t52 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, edi) + (8)) == 0u)
     {
@@ -494,7 +494,7 @@ E_10073a21:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x424u;
-    t53 = (YmResourceFile_fn_10073a60(edi, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t53 = (YmResourceFile_fn_10073a60(edi, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t54 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, edi) + (8)) == 0u)
     {

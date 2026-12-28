@@ -14,13 +14,13 @@
 extern uintptr_t CD3DXDwStack_Push(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define CD3DXDwStack_Push(sp, ...) (CD3DXDwStack_Push)(__VA_ARGS__)
 #endif
-void CD3DXAssembler_UpdateDebugText(uint32_t pnx_entry, struct o_102eb712_1 *self, uint32_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, struct o_102eb712_1 *machine_ebx, uintptr_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void CD3DXAssembler_UpdateDebugText(uint32_t pnx_entry, struct o_102eb712_1 *self, uint32_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_102eb712_1 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
@@ -28,7 +28,7 @@ void CD3DXAssembler_UpdateDebugText(uint32_t pnx_entry, struct o_102eb712_1 *sel
 #else
     uintptr_t l_1c;
     uintptr_t l_18;
-    uint32_t l_14;
+    uintptr_t l_14;
     uintptr_t l_10;
     uintptr_t l_c;
     uintptr_t l_8;
@@ -37,7 +37,7 @@ void CD3DXAssembler_UpdateDebugText(uint32_t pnx_entry, struct o_102eb712_1 *sel
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uintptr_t loc_10;
     uint32_t loc_4;
@@ -338,7 +338,7 @@ E_102eb712:;
     }
 E_102eb7e5:;
     *out_ebx = loc_10;
-    *out_esi = (uint32_t)esi;
+    *out_esi = esi;
     *out_edi = edi;
     *out_ebp = loc_4;
     return;
@@ -354,4 +354,4 @@ E_102eb7e5:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXAssembler_UpdateDebugText(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a11) CD3DXAssembler_UpdateDebugText(((a0) == 0x102eb727u ? 1u : (a0) == 0x102eb75du ? 2u : (a0) == 0x102eb76au ? 3u : (a0) == 0x102eb776u ? 4u : (a0) == 0x102eb77eu ? 5u : (a0) == 0x102eb788u ? 6u : (a0) == 0x102eb79au ? 7u : (a0) == 0x102eb79du ? 8u : (a0) == 0x102eb7a1u ? 9u : (a0) == 0x102eb7c3u ? 10u : (a0) == 0x102eb7cdu ? 11u : (a0) == 0x102eb7d4u ? 12u : (a0) == 0x102eb7deu ? 13u : (a0) == 0x102eb7e5u ? 14u : 0u), (struct o_102eb712_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (struct o_102eb712_1 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define CD3DXAssembler_UpdateDebugText(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a11) CD3DXAssembler_UpdateDebugText(((a0) == 0x102eb727u ? 1u : (a0) == 0x102eb75du ? 2u : (a0) == 0x102eb76au ? 3u : (a0) == 0x102eb776u ? 4u : (a0) == 0x102eb77eu ? 5u : (a0) == 0x102eb788u ? 6u : (a0) == 0x102eb79au ? 7u : (a0) == 0x102eb79du ? 8u : (a0) == 0x102eb7a1u ? 9u : (a0) == 0x102eb7c3u ? 10u : (a0) == 0x102eb7cdu ? 11u : (a0) == 0x102eb7d4u ? 12u : (a0) == 0x102eb7deu ? 13u : (a0) == 0x102eb7e5u ? 14u : 0u), (struct o_102eb712_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_102eb712_1 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

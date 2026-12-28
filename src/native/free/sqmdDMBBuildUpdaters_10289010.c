@@ -324,7 +324,7 @@ E_10289026:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-        t1 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t1 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         eax = t1;
@@ -765,7 +765,7 @@ E_102891cb:
                             *out_ecx = ecx;
                             *out_edx = edx;
                             pnx_esp = pnx_sp0_src - 0x24u;
-                            t45 = (SqhiNode_Create(ebp, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                            t45 = (SqhiNode_Create(ebp, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                             t46 = (*out_ecx);
                             t47 = (*out_edx);
                             eax = t45;
@@ -775,7 +775,7 @@ E_102891d0:
                             *out_eax = eax;
                             *out_edx = edx;
                             pnx_esp = pnx_sp0_src - 0x24u;
-                            t48 = (sqskJointNew(ebp, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                            t48 = (sqskJointNew(ebp, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                             t49 = (*out_edx);
                             edx = t49;
                             loc_14 = eax;
@@ -809,7 +809,7 @@ E_1028920d:
                             *out_eax = loc_14;
                             *out_edx = t54;
                             pnx_esp = pnx_sp0_src - 0x44u;
-                            t55 = (SqhiNode_AppendChild(loc_14, t54), 0u);
+                            t55 = SqhiNode_AppendChild(loc_14, t54);
                             t56 = (*out_edx);
                             eax = t55;
                             edx = t56;
@@ -849,7 +849,7 @@ E_10289249:
                         *out_ecx = ecx;
                         *out_edx = edx;
                         pnx_esp = pnx_sp0_src - 0x2cu;
-                        t64 = (sqmdDMBResolveSkelRefs(ebx, loc_10, ebp, ebp, edi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t64 = (sqmdDMBResolveSkelRefs(ebx, loc_10, ebp, ebp, edi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                         t65 = (*out_ecx);
                         t66 = (*out_edx);
                         eax = t64;

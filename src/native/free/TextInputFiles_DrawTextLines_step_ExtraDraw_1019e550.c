@@ -29,7 +29,7 @@ unsigned af;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     uint32_t loc_14;
     uint32_t loc_18;
@@ -256,7 +256,7 @@ E_1019e616:
                 xi_st32(pnx_sp0 + (-60), (uint32_t)(ebx - t22));
                 *out_eax = arg4;
                 *out_edx = arg2;
-                t23 = (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, t20), ebx - t22, arg2, arg3, arg4, arg6, 0u, 0u, 0u, ebx, edi, edx, esi, in_fswx, in_ebp, ebx, edi, esi, (pnx_esp - 0x24u), arg3, arg4, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                t23 = (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, t20), ebx - t22, arg2, arg3, arg4, arg6, 0u, 0u, 0u, ebx, edi, edx, esi, in_fswx, in_ebp, ebx, edi, esi, (pnx_esp - 0x24u), arg3, arg4, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                 t24 = (*out_edx);
                 eax = t23;
                 edx = t24;
@@ -397,7 +397,7 @@ E_1019e769:
             *out_ecx = ecx;
             *out_edx = (uint8_t)(eax >> 8u);
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-            t48 = (Font_DrawStringDefault((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t48 = (Font_DrawStringDefault((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t49 = (*out_ecx);
             t50 = (*out_edx);
             arg_0x4 = (uint32_t)(t48);
@@ -475,7 +475,7 @@ E_1019e701:
             *out_ecx = (uint8_t)(eax >> 8u);
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-            t40 = (Font_DrawStringDefault((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t40 = (Font_DrawStringDefault((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t41 = (*out_ecx);
             t42 = (*out_edx);
             arg_0x4 = (uint32_t)(t40);

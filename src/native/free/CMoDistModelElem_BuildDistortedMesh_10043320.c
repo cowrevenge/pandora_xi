@@ -29,7 +29,7 @@ double d17;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_10;
@@ -220,7 +220,7 @@ E_100433c3:
         }
 E_100433c9:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-        t12 = (YmScheduler_fn_1003fd70(ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t12 = (YmScheduler_fn_1003fd70(ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         eax = t12;
 E_100433ce:
         esi = eax;
@@ -262,7 +262,7 @@ E_1004343c:
         edx = t23;
 E_1004344a:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-        t24 = (CMoDistModelElem_IsDistortedMode(XI_CAST(uint32_t *, loc_1c), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t24 = (CMoDistModelElem_IsDistortedMode(XI_CAST(uint32_t *, loc_1c), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t25 = (*out_edx);
         eax = t24;
         edx = t25;
@@ -301,7 +301,7 @@ E_1004349b:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-        t29 = (CMoDX_SetWorldMatrix((XI_GLOBAL(uint32_t, 0x1047bfa8u)), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t29 = (CMoDX_SetWorldMatrix((XI_GLOBAL(uint32_t, 0x1047bfa8u)), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t30 = (*out_edx);
         eax = t29;
         edx = t30;

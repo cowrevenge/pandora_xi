@@ -88,7 +88,7 @@ E_1012a4f0:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (uint32_t)(uintptr_t)((CTkMsgWinData_get_line_count((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t1 = (uint32_t)(uintptr_t)((CTkMsgWinData_get_line_count((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -215,7 +215,7 @@ E_1012a60e:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t22 = (char_is_double_byte_lead(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t22 = (char_is_double_byte_lead(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t23 = (*out_ecx);
         t24 = (*out_edx);
         eax = t22;

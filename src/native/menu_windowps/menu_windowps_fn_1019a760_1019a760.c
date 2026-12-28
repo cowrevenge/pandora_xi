@@ -48,13 +48,13 @@ E_1019a760:
     *out_eax = arg1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t1 = (menu_windowps_fn_1019a720((uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = (menu_windowps_fn_1019a720((uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t2 = (*out_edx);
     t3 = (menu_windowps_fn_1019a6e0((uint32_t)(uintptr_t)(self), t1, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_ecx);
     t5 = (self->field_0x38);
     *out_edx = t5;
-    t6 = (FsGlobalConfigMenu_GlobalConfigCallback(t5, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t6 = (FsGlobalConfigMenu_GlobalConfigCallback(t5, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t7 = (*out_edx);
     self->field_0x3c = (void *)(uintptr_t)(t6);
 ;

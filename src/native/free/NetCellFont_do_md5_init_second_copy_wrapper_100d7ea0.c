@@ -14,7 +14,7 @@
 extern void NetCellFont_do_md5_init_second_copy(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define NetCellFont_do_md5_init_second_copy(sp, ...) (NetCellFont_do_md5_init_second_copy)(__VA_ARGS__)
 #endif
-void NetCellFont_do_md5_init_second_copy_wrapper(uint32_t arg1, uintptr_t arg2, struct o_10003710_v50 *arg3, uint32_t in_df)
+void NetCellFont_do_md5_init_second_copy_wrapper(uint32_t arg1, uintptr_t arg2, struct o_10003710_v53 *arg3, uint32_t in_df)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -66,4 +66,4 @@ void NetCellFont_do_md5_init_second_copy_wrapper(uint32_t arg1, uintptr_t arg2, 
 #undef NetCellFont_do_md5_init_second_copy
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_do_md5_init_second_copy_wrapper(a0, a1, a2, a3, a4) (XI_SP(a4) NetCellFont_do_md5_init_second_copy_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (struct o_10003710_v50 *)(uintptr_t)(a2), (a3)))
+#define NetCellFont_do_md5_init_second_copy_wrapper(a0, a1, a2, a3, a4) (XI_SP(a4) NetCellFont_do_md5_init_second_copy_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (struct o_10003710_v53 *)(uintptr_t)(a2), (a3)))

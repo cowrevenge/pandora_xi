@@ -47,7 +47,7 @@ uint32_t free_cfltcvt_10318392(void *self, uintptr_t arg4, uintptr_t arg5, uintp
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

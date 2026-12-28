@@ -2,13 +2,13 @@
 #define XI_TYPED
 #include "png_do_read_intrapixel_102c26c3.h"
 
-void png_do_read_intrapixel(uintptr_t self, uintptr_t arg_0x4, uint32_t arg_0x8)
+uintptr_t png_do_read_intrapixel(uintptr_t self, uintptr_t arg_0x4, uint32_t arg_0x8)
 {
     uintptr_t a_4;
     uint32_t a_8;
     a_4 = arg_0x4;
     a_8 = arg_0x8;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -28,7 +28,7 @@ void png_do_read_intrapixel(uintptr_t self, uintptr_t arg_0x4, uint32_t arg_0x8)
         {
             edi = ((struct o_102c26c3_2 *)eax)->f_0;
             eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_102c26c3_2 *)eax)->f_9;
-            if (((uint8_t)((uint32_t)eax)) == 0x10u)
+            if (((uint8_t)eax) == 0x10u)
             {
                 if (((uint8_t)ecx) != 2u)
                 {
@@ -90,7 +90,7 @@ void png_do_read_intrapixel(uintptr_t self, uintptr_t arg_0x4, uint32_t arg_0x8)
         }
     }
 L_102c2781:;
-    return;
+    return eax;
 L_102c26eb:;
     if (((uint8_t)ecx) != 6u)
     {
@@ -109,4 +109,4 @@ L_102c2726:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_do_read_intrapixel(a0, a1, a2, a3) png_do_read_intrapixel((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (a3))
+#define png_do_read_intrapixel(a0, a1, a2, a3) ((uint32_t)(uintptr_t)png_do_read_intrapixel((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (a3)))

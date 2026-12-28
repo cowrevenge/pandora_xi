@@ -36,7 +36,7 @@ double d18;
     double d48;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_c4;
     uint32_t loc_c8;
     uint32_t t1;

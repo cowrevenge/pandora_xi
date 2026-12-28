@@ -14,13 +14,13 @@ uintptr_t YkWndMacroButtonEdit_YkWndMacroButtonEdit_OnDestroyPrimitive(struct o_
     uintptr_t t5;
     uintptr_t t6;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-12) CTkMenuCtrlData_SetButtonHelpString((struct o_1011a400_0 *)self->f_8, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_edx)), pnx_callee_eax);
+    t1 = ((XI_AT(-12) CTkMenuCtrlData_SetButtonHelpString((struct o_1011adb0_0 *)self->f_8, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = ((XI_AT(-12) CTkMenuCtrlData_SetButtonHelpString((struct o_1011a400_0 *)self->f_8, 2u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_edx)), pnx_callee_eax);
+    t3 = ((XI_AT(-12) CTkMenuCtrlData_SetButtonHelpString((struct o_1011adb0_0 *)self->f_8, 2u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_edx)), pnx_callee_eax);
     t4 = (*out_edx);
     *out_edx = t4;
-    t5 = ((XI_AT(-12) CTkMenuCtrlData_SetButtonHelpString((struct o_1011a400_0 *)self->f_8, 3u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_edx)), pnx_callee_eax);
+    t5 = ((XI_AT(-12) CTkMenuCtrlData_SetButtonHelpString((struct o_1011adb0_0 *)self->f_8, 3u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_edx)), pnx_callee_eax);
     t6 = (*out_edx);
     *out_edx = t6;
     return t5;

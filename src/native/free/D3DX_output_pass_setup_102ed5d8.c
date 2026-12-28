@@ -215,7 +215,7 @@ E_102ed60c:;
     {
         ecx = (uintptr_t)((struct o_102ed5d8_v58 *)in_esi)->f_8;
     E_102ed613:;
-        ((struct o_1001b0f0_v29 *)ecx)->f_4 = eax;
+        ((struct o_1001b0f0_v30 *)ecx)->f_4 = eax;
         t2 = ((struct o_102ed5d8_v58 *)in_esi)->f_60;
         ((struct o_102ed5d8_v58 *)in_esi)->f_8->f_8 = t2;
         *out_edx = edx;

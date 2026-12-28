@@ -4,7 +4,7 @@
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuCtrlData_RePosition_10119110.h"
 
-void menu_itemyinf_fn_1013ad50(struct menu_itemyinf *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_itemyinf_fn_1013ad50(struct menu_itemyinf *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -16,11 +16,11 @@ void menu_itemyinf_fn_1013ad50(struct menu_itemyinf *self, uint32_t in_ebp, uint
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x38u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ebp;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
 ;
@@ -93,5 +93,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x3cu);
     }
     *out_esi = esi;
     *out_ebp = ebp;
-    return;
+    return (uint32_t)(eax);
 }

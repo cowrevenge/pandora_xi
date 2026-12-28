@@ -2,12 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmTask_YmTask_OnMove_step_ntTimeGetSec_100a2a20.h"
 
-void YmTask_YmTask_OnMove_step_ntTimeGetSec(struct YmTask *self, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YmTask_YmTask_OnMove_step_ntTimeGetSec(struct YmTask *self, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
     unsigned char *const pnx_sp0 = pnx_frame + 32;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -93,5 +93,5 @@ L_100a2a33: ;
             goto L_100a2a33;
         }
     }
-    return;
+    return (uint32_t)(eax);
 }

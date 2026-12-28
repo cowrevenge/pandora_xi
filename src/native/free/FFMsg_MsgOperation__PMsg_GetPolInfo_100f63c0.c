@@ -10,7 +10,7 @@ uint32_t FFMsg_MsgOperation__PMsg_GetPolInfo(uint32_t pnx_entry, uint32_t arg1, 
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x80u;
 unsigned cf;
-    uint32_t eax;
+    uint32_t eax = (*out_eax);
     uint32_t ebp;
     uint32_t ecx;
     uint32_t edi;

@@ -3,7 +3,7 @@
 #include "eh_vector_copy_constructor_iterator_10317843.h"
 #include "free_EH_prolog_fragment_d_103178ad_103178ad.h"
 
-void eh_vector_copy_constructor_iterator(void *self, uintptr_t arg4, uint32_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *in_fs_base, uintptr_t arg_0x4, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t eh_vector_copy_constructor_iterator(void *self, uintptr_t arg4, uint32_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *in_fs_base, uintptr_t arg_0x4, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -30,7 +30,7 @@ void eh_vector_copy_constructor_iterator(void *self, uintptr_t arg4, uint32_t ar
     uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t loc_14;
@@ -88,7 +88,7 @@ L_1031788c:;
     *in_fs_base = t7;
     *out_ebp = in_ebp;
     *out_edx = t6;
-    return;
+    return eax;
 }
 
 #undef l_10

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YkWndShop_set_sell_item(struct o_10065250_v108 *self, uint32_t arg1, uintptr_t arg2, uintptr_t *out_ecx);
+void YkWndShop_set_sell_item(struct o_10065250_v113 *self, uint32_t arg1, uintptr_t arg2, uintptr_t *out_ecx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkWndShop_set_sell_item(a0, a1, a2, a3) YkWndShop_set_sell_item((struct o_10065250_v108 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define YkWndShop_set_sell_item(a0, a1, a2, a3) YkWndShop_set_sell_item((struct o_10065250_v113 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
 #endif

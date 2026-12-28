@@ -20,7 +20,7 @@ void YkWndItemUse_SetUse(uint32_t pnx_entry, uint32_t in_edi, uint32_t in_edx, u
     uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_1c;
@@ -127,11 +127,11 @@ E_101f32f8:
         *out_eax = eax;
         t11 = (XI_GLOBAL(uint32_t, 0x1057876cu));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t12 = (CTkInputCtrl_SetTargetCancelCallBack(XI_CAST(uint32_t *, t11), 0x101f3230u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t12 = (CTkInputCtrl_SetTargetCancelCallBack(XI_CAST(uint32_t *, t11), 0x101f3230u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t13 = (*out_ecx);
         *out_edx = xi_ld16(XI_PTR(unsigned char *, esi) + (0));
         t14 = xi_ld16(XI_PTR(unsigned char *, esi) + (0));
-        t15 = (YkWndItemUse_wraps_SetFields78D0(t14, (pnx_esp - 0x8u)), 0u);
+        t15 = YkWndItemUse_wraps_SetFields78D0(t14, (pnx_esp - 0x8u));
         t16 = (*out_edx);
         *out_ecx = (XI_GLOBAL(uint32_t, 0x10663740u));
         *out_edx = t16;
@@ -159,7 +159,7 @@ E_101f334d:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t22 = (CTkMenuMng_CTkMenuMng_CloseDrawMenu(XI_CAST(struct CTkMenuMng *, 0x10621838u), loc_1c, 1u, 1u, 0u, 0u, eax, edx, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t22 = (CTkMenuMng_CTkMenuMng_CloseDrawMenu(XI_CAST(struct CTkMenuMng *, 0x10621838u), loc_1c, 1u, 1u, 0u, 0u, eax, edx, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t23 = (*out_ecx);
         t24 = (*out_edx);
         *out_edx = t24;

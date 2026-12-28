@@ -37,7 +37,7 @@ uint32_t t1;
     t1 = (XI_GLOBAL(uint32_t, 0x103879d8u));
     t2 = (XI_GLOBAL(uint32_t, 0x103879dcu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t3 = (CTkMenuMng_fn_101602f0(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, 1u, 1u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = CTkMenuMng_fn_101602f0(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, 1u, 1u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t4 = xi_ld32(pnx_sp0 + (-4));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t4));
     t5 = xi_ld32(pnx_sp0 + (-8));

@@ -277,7 +277,7 @@ L_103241aa: ;
 L_103241d3: ;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t27 = (free_errno_10319c89((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t27 = (free_errno_10319c89((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     xi_st32(XI_PTR(unsigned char *, t27) + (0), (uint32_t)(0x2au));
     eax = 0xffffffffu;
     goto L_103241e1;

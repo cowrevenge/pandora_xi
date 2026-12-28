@@ -164,7 +164,7 @@ E_1018b5a1:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x0u;
 
-    t12 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t12 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t13 = (*out_edx);
     eax = t12;
     edx = t13;

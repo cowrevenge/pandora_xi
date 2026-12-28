@@ -5,16 +5,16 @@
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 #include "YmResource_dtor_1003b5c0.h"
 
-void LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster(struct o_10061db0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster(struct o_10061db0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_10061db0_v10 **t3;
+    uintptr_t *t3;
     uintptr_t t4;
-    struct o_10061db0_v10 *t5;
+    uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -32,11 +32,11 @@ void LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster(struct o_10061db0_0
     else
     {
         edx = t2;
-        t3 = ((struct o_10061db0_v10 **)(XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->f_34), edx, out_edx)));
+        t3 = ((uintptr_t *)(XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->f_34), edx, out_edx)));
         t4 = self->f_78;
-        *out_edx = (uintptr_t)(*t3);
+        *out_edx = *t3;
         t5 = *t3;
-        t6 = XI_CALL_AT(-8, (uintptr_t)t5->f_324, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t3, (uintptr_t)0u, (uintptr_t)t4);
+        t6 = XI_CALL_AT(-8, (uintptr_t)((struct o_10061db0_v11 *)t5)->f_324, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t3, (uintptr_t)0u, (uintptr_t)t4);
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
@@ -52,4 +52,4 @@ void LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster(struct o_10061db0_0
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster(a0, a1, a2, a3, a4) (XI_SP(a2) LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster((struct o_10061db0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster(a0, a1, a2, a3, a4) (XI_SP(a2) LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster((struct o_10061db0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

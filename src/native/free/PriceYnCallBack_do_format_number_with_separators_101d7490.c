@@ -10,7 +10,7 @@ void PriceYnCallBack_do_format_number_with_separators(uint32_t arg1, uint32_t ar
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;

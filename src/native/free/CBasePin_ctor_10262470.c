@@ -6,14 +6,14 @@
 #include "CUnknown_ctor_102659d0.h"
 #include "wide_string_length_102661a0.h"
 
-uintptr_t CBasePin_ctor(struct o_10262470_0 *self, uintptr_t arg0, uint32_t arg1, uint32_t arg2, uintptr_t arg3, struct o_10003710_v50 *arg4, uint32_t arg5)
+uintptr_t CBasePin_ctor(struct o_10262470_0 *self, uintptr_t arg0, uint32_t arg1, uint32_t arg2, uintptr_t arg3, struct o_10003710_v53 *arg4, uint32_t arg5)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     (void)arg3;
-    (CUnknown_ctor((struct o_10018e50_0 *)self, arg0, 0u, 0u, 0u, 0u, &pnx_callee_eax), pnx_callee_eax);
+    (CUnknown_ctor((struct o_1001abf0_0 *)self, arg0, 0u, 0u, 0u, 0u, &pnx_callee_eax), pnx_callee_eax);
     self->f_1c = arg5;
     self->f_14 = 0u;
     self->f_18 = 0u;
@@ -36,7 +36,7 @@ uintptr_t CBasePin_ctor(struct o_10262470_0 *self, uintptr_t arg0, uint32_t arg1
         uint32_t n = (wide_string_length((uint16_t *)arg4), 0u);
         n = n + 1u;
         uintptr_t size = n + n;
-        uintptr_t dst = (uintptr_t)((struct o_10003710_v50 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(size), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)));
+        uintptr_t dst = (uintptr_t)((struct o_10003710_v53 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(size), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)));
         self->f_14 = dst;
         if (dst != 0)
         {
@@ -64,4 +64,4 @@ uintptr_t CBasePin_ctor(struct o_10262470_0 *self, uintptr_t arg0, uint32_t arg1
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBasePin_ctor(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a7) CBasePin_ctor((struct o_10262470_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_10003710_v50 *)(uintptr_t)(a5), (a6))))
+#define CBasePin_ctor(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a7) CBasePin_ctor((struct o_10262470_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_10003710_v53 *)(uintptr_t)(a5), (a6))))

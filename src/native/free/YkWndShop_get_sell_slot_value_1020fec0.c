@@ -3,7 +3,7 @@
 #include "YkWndShop_get_sell_slot_value_1020fec0.h"
 #include "YkWndShop_get_sell_slot_value_inner_step_1020fe50.h"
 
-void YkWndShop_get_sell_slot_value(struct o_10065250_v108 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YkWndShop_get_sell_slot_value(struct o_10065250_v113 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_eax = param_2;
     uint32_t iVar1;
@@ -18,4 +18,4 @@ void YkWndShop_get_sell_slot_value(struct o_10065250_v108 *param_1, uint32_t par
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndShop_get_sell_slot_value(a0, a1, a2, a3, a4) YkWndShop_get_sell_slot_value((struct o_10065250_v108 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define YkWndShop_get_sell_slot_value(a0, a1, a2, a3, a4) YkWndShop_get_sell_slot_value((struct o_10065250_v113 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

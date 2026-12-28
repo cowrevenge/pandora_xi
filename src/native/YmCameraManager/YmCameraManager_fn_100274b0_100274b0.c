@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmCameraManager_fn_100274b0_100274b0.h"
 
-void YmCameraManager_fn_100274b0(struct o_1001e7d0_1 *arg1, uintptr_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t YmCameraManager_fn_100274b0(struct o_1001e7d0_1 *arg1, uintptr_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -10,7 +10,7 @@ void YmCameraManager_fn_100274b0(struct o_1001e7d0_1 *arg1, uintptr_t in_eax, ui
     double d4;
     double d5;
     double d6;
-    uint32_t eax;
+    uintptr_t eax = in_eax;
     double x0;
     d1 = (double)arg1->f_4;
     d2 = (double)arg1->f_8;
@@ -33,7 +33,7 @@ void YmCameraManager_fn_100274b0(struct o_1001e7d0_1 *arg1, uintptr_t in_eax, ui
     arg1->f_4 = (float)((float)d5);
     d6 = xi_fr(pnx_fcw, x0 * ((double)arg1->f_8));
     arg1->f_8 = (float)((float)d6);
-    return;
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

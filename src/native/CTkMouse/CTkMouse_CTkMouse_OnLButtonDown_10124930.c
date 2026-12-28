@@ -5,12 +5,12 @@
 #include "config_get_value_10193850.h"
 #include "mouse_wheel_mode_is_camera_1025e070.h"
 
-void CTkMouse_CTkMouse_OnLButtonDown(struct CTkMouse *self, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkMouse_CTkMouse_OnLButtonDown(struct CTkMouse *self, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
@@ -117,5 +117,5 @@ L_1012498e: ;
         }
     }
 L_101249d1: ;
-    return;
+    return (uint32_t)(eax);
 }

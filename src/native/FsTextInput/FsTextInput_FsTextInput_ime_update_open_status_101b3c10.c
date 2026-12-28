@@ -256,7 +256,7 @@ E_101b3d0c:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10cu);
 
-    t30 = (FsTextInput_FsTextInput_getWorkingCursorPos(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t30 = (FsTextInput_FsTextInput_getWorkingCursorPos(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t31 = (*out_edx);
     eax = t30;
     edx = t31;

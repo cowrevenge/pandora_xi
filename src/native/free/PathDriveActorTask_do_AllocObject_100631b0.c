@@ -43,7 +43,7 @@ void PathDriveActorTask_do_AllocObject(struct o_100631b0_0 *self, uint32_t in_ed
     struct o_100631b0_v30 *t17;
     uint32_t t2;
     struct x_YmKeyFrame *t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
     uint32_t t7;
@@ -65,7 +65,7 @@ void PathDriveActorTask_do_AllocObject(struct o_100631b0_0 *self, uint32_t in_ed
         t3 = self->f_8;
         *out_eax = (uintptr_t)t3;
         *out_edx = t2;
-        t4 = (YmFreeMem_prefixed((void *)((struct o_100631b0_0 *)(*out_ecx)), (uintptr_t)t3, (uintptr_t)t3), 0u);
+        t4 = YmFreeMem_prefixed((void *)((struct o_100631b0_0 *)(*out_ecx)), (uintptr_t)t3, (uintptr_t)t3);
         t5 = (uint32_t)(*out_edx);
         eax = t4;
         edx = t5;

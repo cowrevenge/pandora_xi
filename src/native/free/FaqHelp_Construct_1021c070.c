@@ -17,7 +17,7 @@ uint32_t FaqHelp_Construct(unsigned char *self, uint32_t arg1, uint32_t arg2, ui
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     xi_st32(self + (0), (uint32_t)(arg1));

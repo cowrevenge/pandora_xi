@@ -17,8 +17,8 @@ void FsBufferedLog_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, 
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -105,7 +105,7 @@ E_1018edc5:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t9 = (FsBufferedLog_pager_is_loaded(t8, 0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t9 = (FsBufferedLog_pager_is_loaded(t8, 0u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t10 = (*out_ecx);
         t11 = (*out_edx);
         if ((uint8_t)t9 != 0u)

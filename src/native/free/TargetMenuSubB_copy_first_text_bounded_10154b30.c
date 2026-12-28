@@ -14,11 +14,11 @@
 extern uintptr_t TargetMenuSubB_do_IsTypeOne(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define TargetMenuSubB_do_IsTypeOne(sp, ...) (TargetMenuSubB_do_IsTypeOne)(__VA_ARGS__)
 #endif
-void TargetMenuSubB_copy_first_text_bounded(struct o_10154b30_0 *self, uintptr_t arg4, uint8_t *arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_edx)
+uint32_t TargetMenuSubB_copy_first_text_bounded(struct o_10154b30_0 *self, uintptr_t arg4, uint8_t *arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;
@@ -42,7 +42,7 @@ void TargetMenuSubB_copy_first_text_bounded(struct o_10154b30_0 *self, uintptr_t
     t4 = ((uint32_t)TargetMenuSubB_do_IsTypeOne(-40, arg3, (uintptr_t)(&arg1[(int32_t)eax]), (uint32_t)arg2 - eax, arg3, arg4, 0u, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_ecx, out_edx));
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
-    return;
+    return eax;
 }
 
 #undef TargetMenuSubB_do_IsTypeOne

@@ -41,11 +41,11 @@ uintptr_t Font_MeasureTextAll2_wrapper(void *self, struct o_1006bba0_0 *arg1, ui
             edx = t3;
             edi = eax;
         }
-        if (((struct o_10153a40_v56 *)esi)[1].f_0 != 0u)
+        if (((struct o_10153a40_v57 *)esi)[1].f_0 != 0u)
         {
-            eax = (uintptr_t)((((struct o_10153a40_v56 *)esi) + (1)));
-            ecx = ((struct o_10153a40_v56 *)esi)[1].f_0;
-            esi = (uintptr_t)((((struct o_10153a40_v56 *)esi) + (1)));
+            eax = (uintptr_t)((((struct o_10153a40_v57 *)esi) + (1)));
+            ecx = ((struct o_10153a40_v57 *)esi)[1].f_0;
+            esi = (uintptr_t)((((struct o_10153a40_v57 *)esi) + (1)));
             goto L_1023bfcf;
         }
     }

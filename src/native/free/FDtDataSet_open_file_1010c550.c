@@ -14,9 +14,9 @@ void FDtDataSet_open_file(struct o_1010c550_0 *param_1, uintptr_t param_2, uintp
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_esi = (uintptr_t)((struct o_n7254 **)(*out_ecx));
+    *out_esi = (uintptr_t)((struct o_n7278 **)(*out_ecx));
     uint32_t uVar1;
-    *out_eax = (GNString_fn_10109110((uintptr_t)((struct o_n7254 **)(*out_ecx)), out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+    *out_eax = (GNString_fn_10109110((uintptr_t)((struct o_n7278 **)(*out_ecx)), out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
     uVar1 = ((XI_AT(-12) fn_1031201e(param_2, (uintptr_t)(&g_1036bf68), out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
     param_1->f_0 = uVar1;
     param_1->f_1008 = 0;

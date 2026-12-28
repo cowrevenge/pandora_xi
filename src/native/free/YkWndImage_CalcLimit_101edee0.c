@@ -3,7 +3,7 @@
 #include "YkWndImage_CalcLimit_101edee0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 
-void YkWndImage_CalcLimit(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndImage_CalcLimit(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -18,7 +18,7 @@ double d1;
     double d7;
     double d8;
     double d9;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t edx;
     uint32_t t10;
     uint32_t t13;
@@ -89,7 +89,7 @@ L_101edf90: ;
     t13 = (uint32_t)(int16_t)((XI_GLOBAL(uint16_t, 0x106218bau)) - (XI_GLOBAL(uint16_t, 0x106218b6u)));
     d14 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (192)) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t13 * d12) * (double)(XI_GLOBAL(float, 0x10329a08u))));
     xi_stf32(self + (40), (float)((float)d14));
-    return;
+    return (uint32_t)(eax);
 L_101ee01b: ;
     x1 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)xi_ldf32(self + (232)));
     goto L_101edf7c;

@@ -33,8 +33,8 @@ void FFMsg_MsgOperation__PMsg_ScanRecvMessageFile(uint32_t pnx_entry, struct o_1
     uintptr_t pnx_callee_esi = 0u;
     uint32_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edi = in_edi;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;

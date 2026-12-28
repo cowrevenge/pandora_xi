@@ -19,12 +19,12 @@ extern uintptr_t SeekIdByString(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintp
 #ifdef XI_JUDGE32
 #include "TargetMenu_SetValues3_wrapper_1013f630.h"
 #ifdef XI_STACK
-#define TargetMenu_SetValues3_wrapper(sp, a0, a2, a3, a4, a5, ...) (TargetMenu_SetValues3_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5))
+#define TargetMenu_SetValues3_wrapper(sp, a0, a2, a3, a4, a5, ...) ((uintptr_t)(uint32_t)(TargetMenu_SetValues3_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5)))
 #else
-#define TargetMenu_SetValues3_wrapper(sp, a0, a2, a3, a4, a5, ...) (TargetMenu_SetValues3_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5))
+#define TargetMenu_SetValues3_wrapper(sp, a0, a2, a3, a4, a5, ...) ((uintptr_t)(uint32_t)(TargetMenu_SetValues3_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5)))
 #endif
 #else
-extern void TargetMenu_SetValues3_wrapper(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, ...);
+extern uintptr_t TargetMenu_SetValues3_wrapper(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, ...);
 #define TargetMenu_SetValues3_wrapper(sp, ...) (TargetMenu_SetValues3_wrapper)(__VA_ARGS__)
 #endif
 uint32_t cmd_shoot(uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
@@ -76,13 +76,13 @@ L_1007a756:;
     }
     eax = ((uint32_t)eax & 0xffffff00u) | g_1047d498;
     *out_edx = edx;
-    (TargetMenu_SetValues3_wrapper(-12, 1u, 1u, 0u, 0u, 0u, 0u), 0u);
+    (((uint32_t)TargetMenu_SetValues3_wrapper(-12, 1u, 1u, 0u, 0u, 0u, 0u)), 0u);
     t6 = (*out_edx);
     *out_edx = t6;
     return -arg3;
 L_1007a771:;
     *out_ecx = ecx;
-    (TargetMenu_SetValues3_wrapper(-12, 0xffffffffu, 0xffffffffu, 0u, 0u, 0u, 0u), 0u);
+    (((uint32_t)TargetMenu_SetValues3_wrapper(-12, 0xffffffffu, 0xffffffffu, 0u, 0u, 0u, 0u)), 0u);
     t7 = (*out_ecx);
     t8 = ((struct o_1007a730_t3 *)esi)->f_4;
     *out_edx = t8;

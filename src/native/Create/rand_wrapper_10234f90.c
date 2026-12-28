@@ -3,10 +3,10 @@
 #include "rand_wrapper_10234f90.h"
 #include "fn_103149e0_103149e0.h"
 
-void rand_wrapper(uint32_t pnx_entry, void *self, struct x_menu_conf1 *arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t rand_wrapper(uint32_t pnx_entry, void *self, struct x_menu_conf1 *arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
@@ -33,7 +33,7 @@ E_10234f90:;
     t2 = xi_divs(t1, g_10386c70[(int32_t)((uint32_t)arg2)]);
     t3 = xi_mods(t1, g_10386c70[(int32_t)((uint32_t)arg2)]);
     eax = t3 * 3u;
-    ecx = (uintptr_t)((struct o_n9010 *)&g_10386a60.a_0[(int32_t)t3])->a_0[(int32_t)((uint32_t)arg2)];
+    ecx = (uintptr_t)((struct o_n9070 *)&g_10386a60.a_0[(int32_t)t3])->a_0[(int32_t)((uint32_t)arg2)];
     edx = (uintptr_t)arg1;
 L_10234fb2:;
 E_10234fb2:;
@@ -47,8 +47,8 @@ E_10234fb2:;
         goto L_10234fb2;
     }
 E_10234fbc:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define rand_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) rand_wrapper(((a0) == 0x10234fb2u ? 1u : (a0) == 0x10234fbcu ? 2u : 0u), (void *)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define rand_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) rand_wrapper(((a0) == 0x10234fb2u ? 1u : (a0) == 0x10234fbcu ? 2u : 0u), (void *)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

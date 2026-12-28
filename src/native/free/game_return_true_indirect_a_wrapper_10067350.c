@@ -45,7 +45,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
         arg_0x6 = (uint32_t)((uint8_t)eax);
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = (uint32_t)(uintptr_t)((game_return_true_indirect_a_wrapper_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 4u, eax, in_ebp, ebx, in_edi, edx, in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_edi, &pnx_callee_esi), 0u));
+    t4 = (uint32_t)(uintptr_t)(game_return_true_indirect_a_wrapper_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 4u, eax, in_ebp, ebx, in_edi, edx, in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_edi, &pnx_callee_esi));
         eax = t4;
     }
     return (eax & 0xffffff00u) | (uint8_t)ebx;

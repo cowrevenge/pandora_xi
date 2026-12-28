@@ -85,11 +85,11 @@ double d10;
     double d90;
     double d91;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_1ac;
     uint32_t loc_1bc;
     uint32_t loc_1c0;
@@ -1869,7 +1869,7 @@ E_1017d5c1:
         xi_st32(pnx_sp0 + (-476), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39260u));
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1d4u);
-    t139 = (uint32_t)(uintptr_t)((XiZone_fn_10188ca0(XI_CAST(struct XiZone *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39260u), 0u, ebx, edi, esi, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t139 = (uint32_t)(uintptr_t)((XiZone_fn_10188ca0(XI_CAST(struct XiZone *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39260u), 0u, ebx, edi, esi, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
         eax = t139;
 E_1017d5c9:
         xi_st32(pnx_sp0 + (-472), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39260u));

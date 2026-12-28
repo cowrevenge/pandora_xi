@@ -9,8 +9,8 @@ void KzObject_KzObject_play_blend_motion(uint32_t pnx_entry, struct KzObject *se
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
 uint32_t eax;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = (*out_edx);
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -76,7 +76,7 @@ E_1002ab21:
     *out_eax = eax;
     *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t5 = (CYyMotionQue_SetSlotMotion(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u), arg1, eax, 0x3f800000u, 0x3f800000u, 0u, arg3, 0x3f800000u, 0u, 0u, 0u, edx, (pnx_esp - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (CYyMotionQue_SetSlotMotion(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u), arg1, eax, 0x3f800000u, 0x3f800000u, 0u, arg3, 0x3f800000u, 0u, 0u, 0u, edx, (pnx_esp - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

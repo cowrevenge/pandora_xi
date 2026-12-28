@@ -16,7 +16,7 @@ uint32_t free_getdcwd_lk_10323d09(uint32_t pnx_entry, unsigned char *self, uint3
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -83,11 +83,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x108u);
 E_10323d25:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x110u;
-    t3 = (free_doserrno_10319c92((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (free_doserrno_10319c92((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t3) + (0), (uint32_t)(0xfu));
-    t6 = (free_errno_10319c89((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (free_errno_10319c89((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t7 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t6) + (0), (uint32_t)(0xdu));
     edx = t7;
@@ -151,7 +151,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x108u);
 E_10323da8:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x110u;
-    t14 = (free_errno_10319c89((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (free_errno_10319c89((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t15 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t14) + (0), (uint32_t)(0xcu));
     edx = t15;
@@ -178,7 +178,7 @@ E_10323db5:
 E_10323dba:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x110u;
-    t16 = (free_errno_10319c89((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (free_errno_10319c89((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t17 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t16) + (0), (uint32_t)(0x22u));
     edx = t17;

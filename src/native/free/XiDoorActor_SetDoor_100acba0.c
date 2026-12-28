@@ -15,11 +15,11 @@ void XiDoorActor_SetDoor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1,
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 unsigned af;
     unsigned cf;
-    uint32_t eax;
+    uint32_t eax = (*out_eax);
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     uint32_t loc_14;
     uint32_t loc_4;
@@ -82,7 +82,7 @@ E_100acba0:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t1 = (VCalibrate2_VCalibrate2_forward_to_zone_map_find_object_by_id(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = VCalibrate2_VCalibrate2_forward_to_zone_map_find_object_by_id(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     xi_st32(self + (2160), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
@@ -108,7 +108,7 @@ E_100acbf1:
     xi_st32(self + (1640), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x66cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t8 = (uint32_t)(uintptr_t)((XiDoorActor_GetModelNum((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t8 = (uint32_t)(uintptr_t)((XiDoorActor_GetModelNum((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     if ((int32_t)t8 > 0)
     {
         eax = t8;
@@ -126,7 +126,7 @@ E_100acc0c:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     t10 = (uint32_t)(uintptr_t)(XiDoorActor_GetDoorMatrix((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
         t11 = (*out_edx);
-    t12 = (uint32_t)(uintptr_t)((XiDoorActor_GetModelNum((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t12 = (uint32_t)(uintptr_t)((XiDoorActor_GetModelNum((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         if ((int32_t)(esi + 1u) < (int32_t)t12)
         {
             eax = t12;
@@ -170,13 +170,13 @@ E_100acc58:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(7u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t14 = (YmResourceFile_FindResourceUnder(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 7u, 0x6e65706fu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (YmResourceFile_FindResourceUnder(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 7u, 0x6e65706fu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x736f6c63u));
     t15 = xi_ld32(XI_PTR(unsigned char *, t14) + (0));
     xi_st32(self + (2180), (uint32_t)(t15));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(7u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
-    t16 = (YmResourceFile_FindResourceUnder(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 7u, 0x736f6c63u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (YmResourceFile_FindResourceUnder(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 7u, 0x736f6c63u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t16;
 L_100acce0: ;
 E_100acce0:

@@ -28,7 +28,7 @@ uint32_t cf;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_c;
@@ -330,7 +330,7 @@ E_10075d6f:
     *out_edx = edx;
     t28 = xi_ld32(XI_PTR(unsigned char *, esi) + (3528));
     pnx_esp = pnx_sp0_src - 0x18u;
-    t29 = (Gfx_CalcFVFStride(0x144u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t29 = (Gfx_CalcFVFStride(0x144u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t30 = (*out_edx);
     eax = t29;
     edx = t30;
@@ -432,7 +432,7 @@ E_10075ead:
     *out_edx = edx;
     t47 = xi_ld32(XI_PTR(unsigned char *, edi) + (3528));
     pnx_esp = pnx_sp0_src - 0x18u;
-    t48 = (Gfx_CalcFVFStride(0x144u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t48 = (Gfx_CalcFVFStride(0x144u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t49 = (*out_edx);
     eax = t48;
     edx = t49;
@@ -511,7 +511,7 @@ E_10075f2d:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x10354bb0u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t62 = (StateBlockHolder_ApplyRenderStates(0u, XI_CAST(unsigned char *, 0x1047d204u), 0x10354bb0u, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t62 = (StateBlockHolder_ApplyRenderStates(0u, XI_CAST(unsigned char *, 0x1047d204u), 0x10354bb0u, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t63 = (*out_edx);
     eax = t62;
     edx = t63;

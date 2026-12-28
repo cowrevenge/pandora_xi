@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqsIopCommandEntry_1024c080.h"
 
-uint32_t SqsIopCommandEntry(uint32_t pnx_entry, uint32_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg7, uintptr_t arg8, uintptr_t arg1, struct o_1024c080_7 *arg2, uintptr_t arg3, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_ecx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t SqsIopCommandEntry(uint32_t pnx_entry, uint32_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg7, uintptr_t arg8, uintptr_t arg1, struct o_1024c080_7 *arg2, uintptr_t arg3, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_ecx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     uint32_t l_c;
     uint32_t l_8;
@@ -235,8 +235,8 @@ L_1024c174:;
 E_1024c174:;
     *out_edx = edx;
     return (uint32_t)(((int32_t)((uint32_t)eax - (uint32_t)g_106690e8)) >> 5u);
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqsIopCommandEntry(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) SqsIopCommandEntry(((a0) == 0x1024c08fu ? 1u : (a0) == 0x1024c095u ? 2u : (a0) == 0x1024c09fu ? 3u : (a0) == 0x1024c0aau ? 4u : (a0) == 0x1024c0f0u ? 5u : (a0) == 0x1024c100u ? 6u : (a0) == 0x1024c10au ? 7u : (a0) == 0x1024c12cu ? 8u : (a0) == 0x1024c13cu ? 9u : (a0) == 0x1024c13eu ? 10u : (a0) == 0x1024c152u ? 11u : (a0) == 0x1024c164u ? 12u : (a0) == 0x1024c166u ? 13u : (a0) == 0x1024c174u ? 14u : 0u), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct o_1024c080_7 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))
+#define SqsIopCommandEntry(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)SqsIopCommandEntry(((a0) == 0x1024c08fu ? 1u : (a0) == 0x1024c095u ? 2u : (a0) == 0x1024c09fu ? 3u : (a0) == 0x1024c0aau ? 4u : (a0) == 0x1024c0f0u ? 5u : (a0) == 0x1024c100u ? 6u : (a0) == 0x1024c10au ? 7u : (a0) == 0x1024c12cu ? 8u : (a0) == 0x1024c13cu ? 9u : (a0) == 0x1024c13eu ? 10u : (a0) == 0x1024c152u ? 11u : (a0) == 0x1024c164u ? 12u : (a0) == 0x1024c166u ? 13u : (a0) == 0x1024c174u ? 14u : 0u), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct o_1024c080_7 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))

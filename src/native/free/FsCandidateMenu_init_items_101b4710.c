@@ -3,9 +3,9 @@
 #include "FsCandidateMenu_init_items_101b4710.h"
 #include "FsCandidateItem_ctor_101b45e0.h"
 
-uintptr_t FsCandidateMenu_init_items(struct o_101b4710_0 *self, uintptr_t in_df, uint32_t in_eax, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t FsCandidateMenu_init_items(struct o_101b4710_0 *self, uintptr_t in_df, uintptr_t in_eax, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t edx;
@@ -33,11 +33,11 @@ L_101b471c:;
     ecx = 0x780u;
     while (ecx)
     {
-        ((struct o_101a1790_v4 *)edi)->f_0_4 = eax;
+        ((struct o_101a1790_v4 *)edi)->f_0_4 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    ((struct o_101a1790_v4 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)eax));
+    ((struct o_101a1790_v4 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)((uint32_t)eax)));
     edi = (uint32_t)edi + (in_df ? (-1) : 1u);
     self->f_21cc = 0u;
     self->f_21e0 = (uint8_t)0u;
@@ -46,4 +46,4 @@ L_101b471c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsCandidateMenu_init_items(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)FsCandidateMenu_init_items((struct o_101b4710_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define FsCandidateMenu_init_items(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)FsCandidateMenu_init_items((struct o_101b4710_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

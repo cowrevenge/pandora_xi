@@ -27,7 +27,7 @@ void XiSkeletonActor_CXiSkeletonActor_DrawNameIfVisible(struct o_100d0880_0 *par
     uint32_t pnx_callee_top = 0u;
     if (((int16_t)param_1->f_b2) == 0)
     {
-        (Actor_DrawWorldText(-24, 0x0u, 0u, param_2, (uintptr_t)param_3, param_4, param_5, param_6, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, param_4, param_6, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, param_2, (uintptr_t)param_3, 0u, 0u, param_6), (uint32_t)pnx_callee_eax);
+        (Actor_DrawWorldText(-24, 0x0u, 0u, param_2, (uintptr_t)param_3, param_4, param_5, param_6, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, param_4, param_6, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, param_2, (uintptr_t)param_3, 0u, 0u, param_6), pnx_callee_eax);
     }
     return;
 }

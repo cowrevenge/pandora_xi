@@ -7,22 +7,22 @@
 #ifdef XI_JUDGE32
 #include "sqLocalTime_101c8d10.h"
 #ifdef XI_STACK
-#define sqLocalTime(sp, a0, a1, a3, a4, a5, ...) (sqLocalTime)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#define sqLocalTime(sp, a0, a1, a3, a4, a5, ...) ((uintptr_t)(uint32_t)(sqLocalTime)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
 #else
-#define sqLocalTime(sp, a0, a1, a3, a4, a5, ...) (sqLocalTime)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#define sqLocalTime(sp, a0, a1, a3, a4, a5, ...) ((uintptr_t)(uint32_t)(sqLocalTime)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
 #endif
 #else
-extern void sqLocalTime(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
+extern uintptr_t sqLocalTime(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
 #define sqLocalTime(sp, ...) (sqLocalTime)(__VA_ARGS__)
 #endif
 void YkGetYear(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t uVar1;
+    struct o_10049520_v4 *uVar1;
     struct o_10049520_v4 *iVar2;
-    uVar1 = (XI_AT(-4) xiGetTime(0u, 0, (*out_ecx), &pnx_callee_ecx, out_edx));
-    iVar2 = (sqLocalTime(-8, uVar1, 0u, uVar1, &pnx_callee_ecx, out_edx, uVar1), (struct o_10049520_v4 *)0);
+    uVar1 = ((struct o_10049520_v4 *)(XI_AT(-4) xiGetTime(0u, 0, (*out_ecx), &pnx_callee_ecx, out_edx)));
+    iVar2 = ((struct o_10049520_v4 *)sqLocalTime(-8, (uintptr_t)uVar1, 0u, (uintptr_t)uVar1, &pnx_callee_ecx, out_edx, (uintptr_t)uVar1));
     if (iVar2 == 0)
     {
         *out_eax = 0x76c;

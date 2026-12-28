@@ -14,7 +14,7 @@
 extern uintptr_t gcGroupSolicitReqSet(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define gcGroupSolicitReqSet(sp, ...) (gcGroupSolicitReqSet)(__VA_ARGS__)
 #endif
-void cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struct o_10065250_v108 *arg1, struct o_1007d5b0_3 *arg2, uint32_t in_cf, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, struct o_1007d5b0_10 *machine_edi, struct o_10065250_v108 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struct o_10065250_v113 *arg1, struct o_1007d5b0_3 *arg2, uint32_t in_cf, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, struct o_1007d5b0_10 *machine_edi, struct o_10065250_v113 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -70,7 +70,7 @@ void cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struct o_1
             *out_edi = l_4;
             goto E_1007d5be;
         case 3:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -85,7 +85,7 @@ void cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struct o_1
             *out_esi = l_c;
             goto E_1007d5ca;
         case 4:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -100,7 +100,7 @@ void cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struct o_1
             *out_esi = l_c;
             goto E_1007d5d4;
         case 5:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -115,7 +115,7 @@ void cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struct o_1
             *out_esi = l_c;
             goto E_1007d5d8;
         case 6:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -130,7 +130,7 @@ void cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struct o_1
             *out_esi = l_c;
             goto E_1007d5e4;
         case 7:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -145,7 +145,7 @@ void cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struct o_1
             *out_esi = l_c;
             goto E_1007d5ee;
         case 8:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -160,7 +160,7 @@ void cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struct o_1
             *out_esi = l_c;
             goto E_1007d5f2;
         case 9:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -175,7 +175,7 @@ void cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struct o_1
             *out_esi = l_c;
             goto E_1007d5f7;
         case 10:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -187,7 +187,7 @@ void cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struct o_1
             *out_edi = l_4;
             goto E_1007d5fd;
         case 11:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -199,7 +199,7 @@ void cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struct o_1
             *out_edi = l_4;
             goto E_1007d603;
         case 12:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -211,7 +211,7 @@ void cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struct o_1
             *out_edi = l_4;
             goto E_1007d60d;
         case 13:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -224,7 +224,7 @@ void cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struct o_1
             *out_edi = l_4;
             goto E_1007d615;
         case 14:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -237,7 +237,7 @@ void cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struct o_1
             *out_edi = l_4;
             goto E_1007d621;
         case 15:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -387,4 +387,4 @@ E_1007d5f2:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmdf_do_gcGroupSolicitReqSet(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a12) cmdf_do_gcGroupSolicitReqSet(((a0) == 0x1007d5b9u ? 1u : (a0) == 0x1007d5beu ? 2u : (a0) == 0x1007d5cau ? 3u : (a0) == 0x1007d5d4u ? 4u : (a0) == 0x1007d5d8u ? 5u : (a0) == 0x1007d5e4u ? 6u : (a0) == 0x1007d5eeu ? 7u : (a0) == 0x1007d5f2u ? 8u : (a0) == 0x1007d5f7u ? 9u : (a0) == 0x1007d5fdu ? 10u : (a0) == 0x1007d603u ? 11u : (a0) == 0x1007d60du ? 12u : (a0) == 0x1007d615u ? 13u : (a0) == 0x1007d621u ? 14u : (a0) == 0x1007d633u ? 15u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10065250_v108 *)(uintptr_t)(a2), (struct o_1007d5b0_3 *)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (struct o_1007d5b0_10 *)(uintptr_t)(a10), (struct o_10065250_v108 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define cmdf_do_gcGroupSolicitReqSet(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a12) cmdf_do_gcGroupSolicitReqSet(((a0) == 0x1007d5b9u ? 1u : (a0) == 0x1007d5beu ? 2u : (a0) == 0x1007d5cau ? 3u : (a0) == 0x1007d5d4u ? 4u : (a0) == 0x1007d5d8u ? 5u : (a0) == 0x1007d5e4u ? 6u : (a0) == 0x1007d5eeu ? 7u : (a0) == 0x1007d5f2u ? 8u : (a0) == 0x1007d5f7u ? 9u : (a0) == 0x1007d5fdu ? 10u : (a0) == 0x1007d603u ? 11u : (a0) == 0x1007d60du ? 12u : (a0) == 0x1007d615u ? 13u : (a0) == 0x1007d621u ? 14u : (a0) == 0x1007d633u ? 15u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10065250_v113 *)(uintptr_t)(a2), (struct o_1007d5b0_3 *)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (struct o_1007d5b0_10 *)(uintptr_t)(a10), (struct o_10065250_v113 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

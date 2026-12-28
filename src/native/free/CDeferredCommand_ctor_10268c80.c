@@ -15,9 +15,9 @@ uint32_t CDeferredCommand_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
 double d5;
-    uint32_t eax;
+    uint32_t eax = (*out_eax);
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_14;
     uint32_t loc_18;
     uint32_t loc_1c;

@@ -10,9 +10,9 @@ uint32_t free_dt__Q215YmSchedulerTask38LiftMoveDriveTask_2957ymschdecript_cppFv_
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -44,7 +44,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t4 = (*out_edx);
         *out_eax = t3 + 0x5fcu;
         *out_edx = t4;
-        t5 = (Time_Normalize(XI_CAST(unsigned char *, t3 + 0x5fcu), 0u, eax, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = Time_Normalize(XI_CAST(unsigned char *, t3 + 0x5fcu), 0u, eax, edx, (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;
@@ -55,7 +55,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t7 = (uint32_t)(uintptr_t)((YmResource_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = (uint32_t)(uintptr_t)((CMoTask_Destructor((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t9 = (uint32_t)(uintptr_t)(CMoTask_Destructor((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (arg1 & 1u)

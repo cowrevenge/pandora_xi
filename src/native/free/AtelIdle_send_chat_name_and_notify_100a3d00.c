@@ -8,7 +8,7 @@
 #include "player_get_display_name_100a3ea0.h"
 #include "send_0x0B6_chat_name_100e3570.h"
 
-void AtelIdle_send_chat_name_and_notify(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t AtelIdle_send_chat_name_and_notify(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -17,7 +17,7 @@ void AtelIdle_send_chat_name_and_notify(uint32_t pnx_entry, unsigned char *self,
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x120u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -152,8 +152,8 @@ E_100a3e3e:
     t37 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x0u;
     *out_edx = t37;
-    gmtell_close_window(pnx_esp, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)); return;
-    return;
+    gmtell_close_window(pnx_esp, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)); return (uint32_t)(eax);
+    return 0u;
 L_100a3dac: ;
 E_100a3dac:
     t1 = xi_ld32(XI_PTR(unsigned char *, 0x10485a90u + (XI_GLOBAL(uint32_t, 0x10487f10u)) * 0x140u));
@@ -192,8 +192,8 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x100u);
     t13 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x0u;
     *out_edx = t13;
-    gmtell_close_window(pnx_esp, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)); return;
-    return;
+    gmtell_close_window(pnx_esp, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)); return (uint32_t)(eax);
+    return 0u;
 L_100a3e09: ;
 E_100a3e09:
     t25 = xi_ld32(XI_PTR(unsigned char *, 0x10485a90u + (XI_GLOBAL(uint32_t, 0x10487f10u)) * 0x140u));
@@ -235,7 +235,7 @@ E_100a3e75:
         goto L_100a3e70;
     }
 E_100a3e82:
-    return;
+    return (uint32_t)(eax);
 L_100a3e89: ;
 E_100a3e89:
     xi_st32(pnx_sp0 + (-260), (uint32_t)(ecx));
@@ -243,5 +243,5 @@ E_100a3e89:
     gmtell_open_from_text(0u, XI_CAST(unsigned char *, (*out_ecx)), ecx, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 L_100a3e92: ;
 E_100a3e92:
-    return;
+    return (uint32_t)(eax);
 }

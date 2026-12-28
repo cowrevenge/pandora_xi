@@ -14,16 +14,15 @@
 extern void ZoneMap_ReleaseBuffers(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define ZoneMap_ReleaseBuffers(sp, ...) (ZoneMap_ReleaseBuffers)(__VA_ARGS__)
 #endif
-void forward_to_ZoneMap_ReleaseBuffers_stub(uintptr_t *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t forward_to_ZoneMap_ReleaseBuffers_stub(uintptr_t *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *param_1 = (uintptr_t)c_10336634;
-    (ZoneMap_ReleaseBuffers(0, (uintptr_t)((struct o_101678d0_3 *)(*out_ecx)), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
-    return;
-    return;
+    return (ZoneMap_ReleaseBuffers(0, (uintptr_t)((struct o_101678d0_3 *)(*out_ecx)), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    return 0u;
 }
 
 #undef ZoneMap_ReleaseBuffers

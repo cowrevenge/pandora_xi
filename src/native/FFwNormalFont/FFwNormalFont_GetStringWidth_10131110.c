@@ -8,12 +8,12 @@ uint32_t FFwNormalFont_GetStringWidth(uint32_t pnx_entry, uint32_t in_ebp, uint3
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x44u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t esi;
     uint32_t loc_14;
     uint32_t loc_24;

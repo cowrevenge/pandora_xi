@@ -5,13 +5,13 @@
 #include "ZoneMap_ForEachFindKind5A_101875e0.h"
 #include "ZoneMap_ForEachFindKind5B_101875c0.h"
 
-void XiZone_SetTreeState1BC(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t XiZone_SetTreeState1BC(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -63,5 +63,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
     }
     *out_edi = in_edi;
-    return;
+    return (uint32_t)(eax);
 }

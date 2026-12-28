@@ -57,16 +57,16 @@ uintptr_t YmScheduler_IsLoadedSchedulerMoving(void *self, uintptr_t arg4, struct
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_1002d680_1 *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_n8383 *)(uintptr_t)(xi_my + (4)))
-#define a_8 (*(struct o_10062ed0_v32 *)(uintptr_t)(xi_my + (8)))
+#define l_4 (*(struct o_10042660_0 *)(uintptr_t)(xi_my + (-4)))
+#define a_4 (*(struct o_n8444 *)(uintptr_t)(xi_my + (4)))
+#define a_8 (*(struct o_10062ed0_v33 *)(uintptr_t)(xi_my + (8)))
 #else
     uintptr_t l_10;
     uintptr_t l_c;
     uintptr_t l_8;
-    struct o_1002d680_1 l_4;
-    struct o_n8383 a_4;
-    struct o_10062ed0_v32 a_8;
+    struct o_10042660_0 l_4;
+    struct o_n8444 a_4;
+    struct o_10062ed0_v33 a_8;
     a_4.a_0[0].f_0 = arg_0x4;
     a_8.a_0[0].f_0 = (uintptr_t)arg2;
 #endif
@@ -76,24 +76,24 @@ uintptr_t YmScheduler_IsLoadedSchedulerMoving(void *self, uintptr_t arg4, struct
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t edx;
-    uintptr_t t1;
+    uintptr_t edx = in_edx;
+    struct o_10062ed0_10 *t1;
     uintptr_t *t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    struct o_10062ed0_v32 *t6;
+    struct o_10062ed0_v33 *t6;
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
     l_4.a_0[0].f_0 = (uintptr_t)self;
     l_8 = 1u;
-    t1 = arg_0x4;
-    l_c = t1;
+    t1 = ((struct o_10062ed0_10 *)arg_0x4);
+    l_c = (uintptr_t)t1;
     l_10 = (uintptr_t)(&l_4);
-    *out_eax = t1;
+    *out_eax = (uintptr_t)t1;
     *out_edx = in_edx;
-    t2 = (ResourceIter_FindOrStartTask(4, (uintptr_t)(&l_4), t1, 1u, 0u, (uint32_t)edx, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_4), t1, 1u), ((uintptr_t *)(*out_eax)));
+    t2 = (ResourceIter_FindOrStartTask(4, (uintptr_t)(&l_4), (uintptr_t)t1, 1u, 0u, edx, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_4), (uintptr_t)t1, 1u), ((uintptr_t *)(*out_eax)));
     t3 = (*out_edx);
     t4 = *t2;
     arg_0x4 = t4;
@@ -117,7 +117,7 @@ L_10062f03:;
     l_c = 7u;
     l_10 = (uintptr_t)(&a_8);
     *out_eax = (uintptr_t)arg2;
-    t6 = ((struct o_10062ed0_v32 *)SqsSePlay(-20, *((uintptr_t *)arg_0x4), (uintptr_t)(&a_8), 7u, (uintptr_t)arg2, in_ebp, in_ebx, in_edi, in_esi, out_edx));
+    t6 = ((struct o_10062ed0_v33 *)SqsSePlay(-20, ((struct o_1002d680_1 *)arg_0x4)->a_0[0].f_0, (uintptr_t)(&a_8), 7u, (uintptr_t)arg2, in_ebp, in_ebx, in_edi, in_esi, out_edx));
     t7 = t6->a_0[0].f_0;
     arg_0x4 = t7;
     if (t7 == 0)
@@ -128,8 +128,8 @@ L_10062f03:;
     eax = t7;
     l_8 = arg4;
     l_c = (uintptr_t)arg3;
-    *out_eax = ((struct o_10062ed0_v33 *)eax)->a_0[0].f_0;
-    t8 = ((struct o_10062ed0_v33 *)eax)->a_0[0].f_0;
+    *out_eax = ((struct o_10062ed0_v34 *)eax)->a_0[0].f_0;
+    t8 = ((struct o_10062ed0_v34 *)eax)->a_0[0].f_0;
     t9 = Scheduler_IsMoving(-16, 0x0u, t8, (uintptr_t)arg3, arg4, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     return t9;
 L_10062f39:;

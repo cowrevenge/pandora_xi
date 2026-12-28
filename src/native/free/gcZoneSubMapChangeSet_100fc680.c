@@ -14,7 +14,7 @@ uint32_t gcZoneSubMapChangeSet(void *self, uint32_t arg1, uintptr_t arg2, uintpt
 {
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -42,8 +42,8 @@ uint32_t gcZoneSubMapChangeSet(void *self, uint32_t arg1, uintptr_t arg2, uintpt
 L_100fc69e:;
     return (uint32_t)eax & 0xffffff00u;
 L_100fc6a1:;
-    ((struct o_100fc680_v11 *)eax)->f_4 = (uint16_t)((uint16_t)arg1);
-    ((struct o_100fc680_v11 *)eax)->f_6 = (uint16_t)((uint16_t)arg2);
+    ((struct o_100fc680_v12 *)eax)->f_4 = (uint16_t)((uint16_t)arg1);
+    ((struct o_100fc680_v12 *)eax)->f_6 = (uint16_t)((uint16_t)arg2);
     *out_eax = eax;
     t4 = (enQueSet((struct o_100ddd20_0 *)eax, 8u, 0u, out_edx), 0u);
     return (t4 & 0xffffff00u) | 1u;

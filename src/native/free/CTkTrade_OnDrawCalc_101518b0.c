@@ -193,7 +193,7 @@ E_1015190b:
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x18u;
 
-            t8 = (get_font_by_index(loc_1c, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t8 = (get_font_by_index(loc_1c, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t9 = (*out_edx);
             eax = t8;
             edx = t9;
@@ -317,7 +317,7 @@ E_101519d7:
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-            t20 = (CTkMouse_IsLockedByMenu((XI_GLOBAL(uint32_t, 0x104e1d4cu)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t20 = (CTkMouse_IsLockedByMenu((XI_GLOBAL(uint32_t, 0x104e1d4cu)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t21 = (*out_edx);
             eax = t20;
             edx = t21;

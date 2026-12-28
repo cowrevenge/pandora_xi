@@ -18,7 +18,7 @@ void CTkPersonaMagic_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, ui
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x64u;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -90,7 +90,7 @@ E_101486c3:
         xi_st32(pnx_sp0 + (-52), (uint32_t)(2u));
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-        t4 = (get_font_by_index(2u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t4 = (get_font_by_index(2u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t4));
         if (t4 == 0u)
         {

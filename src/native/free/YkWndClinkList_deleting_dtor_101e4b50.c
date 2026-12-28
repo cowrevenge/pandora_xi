@@ -9,7 +9,7 @@ uint32_t YkWndClinkList_deleting_dtor(unsigned char *self, uint32_t arg1, uint32
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;

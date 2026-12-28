@@ -4,13 +4,13 @@
 #include "KaHelpMes_SetLoadMes_10221270.h"
 #include "gcMapGroup_100f06c0.h"
 
-void YkWndMapMain_LoadGroup(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+uint32_t YkWndMapMain_LoadGroup(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
@@ -35,5 +35,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         (gcMapGroup(t3, t2, 0x101f7ec0u, eax, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), pnx_callee_eax);
         xi_st8(self + (2629), (uint8_t)(1u));
     }
-    return;
+    return (uint32_t)(eax);
 }

@@ -14,7 +14,7 @@ void YmGenerater_AddRef_v(struct o_10048100_0 *param_1, struct o_10048100_1 *par
     uVar1 = (uintptr_t)param_1->f_b0;
     param_2->f_14c = 0;
     param_2->f_150 = uVar1;
-    param_1->f_b0 = (struct o_n8361 *)param_2;
+    param_1->f_b0 = (struct o_n8417 *)param_2;
     (YmResource_AddRef((*out_ecx), (uintptr_t)param_2, (*out_ecx), (*out_edx), out_eax, out_edx), (*out_eax));
     return;
 }

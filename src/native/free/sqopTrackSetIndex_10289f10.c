@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqopTrackSetIndex_10289f10.h"
 
-uintptr_t sqopTrackSetIndex(struct o_10289f10_0 *arg1, uintptr_t arg2)
+uintptr_t sqopTrackSetIndex(struct o_101602f0_v35 *arg1, uintptr_t arg2)
 {
     if (((int32_t)arg2) < 0)
     {
@@ -21,4 +21,4 @@ L_10289f24:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqopTrackSetIndex(a0, a1) ((uint32_t)(uintptr_t)sqopTrackSetIndex((struct o_10289f10_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))
+#define sqopTrackSetIndex(a0, a1) ((uint32_t)(uintptr_t)sqopTrackSetIndex((struct o_101602f0_v35 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

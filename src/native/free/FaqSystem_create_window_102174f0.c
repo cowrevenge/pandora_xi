@@ -4,14 +4,14 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "menu_windowps_ctor_10216570.h"
 
-void FaqSystem_create_window(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t FaqSystem_create_window(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -36,10 +36,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = (menu_windowps_ctor(eax, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     XI_GLOBAL(uint32_t, 0x10664530u) = (uint32_t)(t3);
 ;
-    return;
+    return (uint32_t)(eax);
 L_10217514: ;
     XI_GLOBAL(uint32_t, 0x10664530u) = (uint32_t)(0u);
 ;
 L_1021751e: ;
-    return;
+    return (uint32_t)(eax);
 }

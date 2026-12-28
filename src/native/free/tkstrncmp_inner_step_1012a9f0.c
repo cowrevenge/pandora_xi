@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "tkstrncmp_inner_step_1012a9f0.h"
 
-void tkstrncmp_inner_step(uintptr_t self, struct o_10067de0_1 *arg1)
+void tkstrncmp_inner_step(uintptr_t self, struct o_10064440_0 *arg1)
 {
     uintptr_t eax;
     uint32_t ecx;
@@ -26,10 +26,10 @@ L_1012a9fa:;
         goto L_1012aa11;
     }
 L_1012aa09:;
-    if (((struct o_10067de0_v9 *)eax)[1].f_0 != 0u)
+    if (((struct o_10064440_v2 *)eax)[1].f_0 != 0u)
     {
-        ecx = (ecx & 0xffffff00u) | ((struct o_10067de0_v9 *)eax)[1].f_0;
-        eax = (uintptr_t)((((struct o_10067de0_v9 *)eax) + (1)));
+        ecx = (ecx & 0xffffff00u) | ((struct o_10064440_v2 *)eax)[1].f_0;
+        eax = (uintptr_t)((((struct o_10064440_v2 *)eax) + (1)));
         goto L_1012a9fa;
     }
 L_1012aa11:;
@@ -37,4 +37,4 @@ L_1012aa11:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define tkstrncmp_inner_step(a0, a1) tkstrncmp_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_10067de0_1 *)(uintptr_t)(a1))
+#define tkstrncmp_inner_step(a0, a1) tkstrncmp_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_10064440_0 *)(uintptr_t)(a1))

@@ -24,7 +24,7 @@ uint32_t gcGmCommandSend(void *self, uintptr_t arg1, uint32_t in_df, uint32_t in
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uint32_t of;
     uint32_t pf;
@@ -57,7 +57,7 @@ L_100e8599:;
     ((uint32_t)fn_10312090(esi + 4u, arg1, 0x96u, arg1, (*out_edx), out_edx));
     t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
-    ((struct o_100e8580_v11 *)esi)->f_9a = (uint8_t)0u;
+    ((struct o_100e8580_v12 *)esi)->f_9a = (uint8_t)0u;
     edi = esi + 4u;
     eax = 0u;
     ecx = 0xffffffffu;

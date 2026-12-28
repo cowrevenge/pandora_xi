@@ -6,8 +6,8 @@
 void YmAttachments_GetCaster_wrapper_d(struct o_100abdb0_0 *self, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_100608b0_v10 **t1;
-    t1 = ((struct o_100608b0_v10 **)(XI_AT(-4) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->p_c4), 0u, out_edx)));
+    struct o_100608b0_v11 **t1;
+    t1 = ((struct o_100608b0_v11 **)(XI_AT(-4) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->p_c4), 0u, out_edx)));
     *out_edx = (uintptr_t)(*t1);
     (void)XI_CALL_AT(0, (uintptr_t)(*t1)->f_164, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)t1, (uintptr_t)(*t1));
     return;

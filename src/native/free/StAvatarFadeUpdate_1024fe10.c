@@ -4,7 +4,7 @@
 #include "SqsnScene_SetItemFloat14_wrapper_10271bf0.h"
 #include "StAvatar_Unload_1024d630.h"
 
-void StAvatarFadeUpdate(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t StAvatarFadeUpdate(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -22,7 +22,7 @@ double d11;
     double d7;
     double d8;
     double d9;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -82,8 +82,8 @@ L_1024fec5: ;
     arg_0x4 = (uint32_t)(0xffffffffu);
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = edx;
-    SqsnScene_SetItemFloat14_wrapper(XI_CAST(unsigned char *, t19), pnx_esp, arg_0x4, arg_0x8, (uint32_t *)(uintptr_t)(out_edx)); return;
-    return;
+    SqsnScene_SetItemFloat14_wrapper(XI_CAST(unsigned char *, t19), pnx_esp, arg_0x4, arg_0x8, (uint32_t *)(uintptr_t)(out_edx)); return (uint32_t)(eax);
+    return 0u;
 L_1024fe5a: ;
     d7 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (116));
     if (!(d7 < (double)(XI_GLOBAL(float, 0x103295d8u))))

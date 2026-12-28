@@ -12,7 +12,7 @@ void AuctionMenu_do_printWelcomeToWorld(unsigned char *self, uint32_t arg1, uint
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -101,7 +101,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t7 = (AuctionMenu_InitRecord(arg1, 0u, 0u, 0u, 0x10485178u, 0x400u, 0u), 0u);
+        t7 = AuctionMenu_InitRecord(arg1, 0u, 0u, 0u, 0x10485178u, 0x400u, 0u);
         t8 = (*out_edx);
         eax = t7;
         edx = t8;

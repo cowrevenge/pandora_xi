@@ -15,12 +15,12 @@ void AddSearchListItem(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xb4u;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_84;
     uint32_t loc_88;
     uint32_t loc_8c;
@@ -329,7 +329,7 @@ E_1020acaf:
                 *out_ebx = arg2;
                 *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa0u);
-                *out_eax = (SetTitleStr(eax, t9, eax, ebp, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                *out_eax = SetTitleStr(eax, t9, eax, ebp, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t10 = (*out_edx);
                 edx = t10;
 E_1020acb9:
@@ -340,7 +340,7 @@ E_1020acb9:
                 xi_st32(pnx_sp0 + (-172), (uint32_t)(t12));
                 *out_esi = arg1;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa0u);
-                *out_eax = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t12, t11, 1u, t11, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                *out_eax = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t12, t11, 1u, t11, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t13 = (*out_ecx);
                 t14 = (*out_edx);
                 ecx = t13;
@@ -464,7 +464,7 @@ E_1020ac6f:
         *out_esi = arg1;
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa0u);
-        t4 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), 0u, 0u, 1u, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), 0u, 0u, 1u, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         eax = t4;
@@ -773,7 +773,7 @@ E_1020af56:
                     *out_esi = esi;
                     *out_edi = 0u;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa0u);
-                    *out_eax = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t47, t46, xi_ld32(pnx_sp0 + (-164)), t47, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    *out_eax = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t47, t46, xi_ld32(pnx_sp0 + (-164)), t47, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
 E_1020af74:
                     if ((int32_t)(xi_ld16(XI_PTR(unsigned char *, esi) + (0)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106644e4u))) + (8))) < 10)
                     {
@@ -1005,7 +1005,7 @@ E_1020aedf:
     *out_edi = edi;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xa0u;
-    t73 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t72, t71, 1u, t72, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t73 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t72, t71, 1u, t72, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t74 = (*out_edx);
     eax = t73;
     edx = t74;
@@ -1231,7 +1231,7 @@ E_1020b2c0:
         *out_eax = (XI_GLOBAL(uint32_t, 0x106644e4u));
         t110 = (XI_GLOBAL(uint32_t, 0x106644e4u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa0u);
-        t111 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t109, t108, 1u, t109, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t111 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t109, t108, 1u, t109, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t112 = (*out_edx);
         eax = t111;
         edx = t112;

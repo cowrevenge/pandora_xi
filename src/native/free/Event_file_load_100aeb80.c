@@ -11,7 +11,7 @@ void Event_file_load(uint32_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintpt
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
@@ -42,7 +42,7 @@ void Event_file_load(uint32_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintpt
     *out_eax = eax;
     *out_edx = in_edx;
     t1 = g_10662dcc;
-    t2 = ((XI_AT(-64) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)t1, eax, 0u, (uintptr_t)(&g_10487fc8), (uintptr_t)c_100aec20, 0u, (uintptr_t)c_100aec20, 0u)), 0u);
+    t2 = (XI_AT(-64) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)t1, eax, 0u, (uintptr_t)(&g_10487fc8), (uintptr_t)c_100aec20, 0u, (uintptr_t)c_100aec20, 0u));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (((int32_t)t2) >= 0)
@@ -54,7 +54,7 @@ void Event_file_load(uint32_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintpt
         eax = t2;
         ecx = t3;
         edx = t4;
-        *out_eax = (uint32_t)eax;
+        *out_eax = eax;
         t5 = (ErrorReport_NoOpVarargsA(), 0u);
         g_10487fc8 = (uint8_t)0xffu;
         eax = t5;

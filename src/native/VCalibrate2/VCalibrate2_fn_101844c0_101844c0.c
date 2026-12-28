@@ -24,7 +24,7 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_100;
     uint32_t loc_104;
     uint32_t loc_108;
@@ -280,7 +280,7 @@ E_101844ef:
             xi_st32(pnx_sp0 + (-256), (uint32_t)(0x31305f6cu));
             *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xfcu);
-            t1 = (KO_ClearFakePointLight(0x31305f6cu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t1 = (KO_ClearFakePointLight(0x31305f6cu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             eax = t1;
 E_101844f9:
             xi_st32(pnx_sp0 + (-220), (uint32_t)(eax));
@@ -355,7 +355,7 @@ E_101845ec:
             xi_st32(pnx_sp0 + (-264), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-208))));
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-208));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xfcu);
-            t17 = (XiZone_XiZone_GetDirLight(XI_CAST(struct XiZone *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-208)), 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t17 = (XiZone_XiZone_GetDirLight(XI_CAST(struct XiZone *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-208)), 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             eax = t17;
 E_101845f6:
             xi_st32(pnx_sp0 + (-256), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-208))));

@@ -2,10 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_jpeg_idct_2x2_1030ae0d.h"
 
-void D3DX_jpeg_idct_2x2(uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t D3DX_jpeg_idct_2x2(uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -117,5 +117,5 @@ L_1030af2c: ;
     }
     eax = eax + 0x20u;
     *out_edx = 0x3ffu;
-    return;
+    return (uint32_t)(eax);
 }

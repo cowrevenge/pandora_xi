@@ -12,7 +12,7 @@ void gcPolMessagePause(uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, u
     *out_ecx = g_104df908;
     if (g_104df908 != 0)
     {
-        *out_eax = (XI_AT(-4) FFPMsg_Ctrl_DoPause(0u, 0, (*out_ecx), in_edi, (uint32_t)(*out_edx), in_esi, (struct o_100f1e70_1 *)in_edi, (struct o_100f1e70_7 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        *out_eax = (XI_AT(-4) FFPMsg_Ctrl_DoPause(0u, 0, (*out_ecx), in_edi, (*out_edx), in_esi, (struct o_100f1e70_1 *)in_edi, (struct o_100f1e70_7 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
     return;

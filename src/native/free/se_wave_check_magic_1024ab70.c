@@ -23,11 +23,11 @@ uintptr_t se_wave_check_magic(uintptr_t param_1, uintptr_t in_ebp, uintptr_t in_
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = (uintptr_t)((struct o_1024a7c0_v373 **)param_1);
+    *out_eax = (uintptr_t)((struct o_1024a7c0_v375 **)param_1);
     uint32_t iVar1;
     uintptr_t psVar2;
     _Bool bVar3;
-    if (((struct o_1024a7c0_v373 **)param_1) == 0)
+    if (((struct o_1024a7c0_v375 **)param_1) == 0)
     {
         return 0;
     }
@@ -48,7 +48,7 @@ uintptr_t se_wave_check_magic(uintptr_t param_1, uintptr_t in_ebp, uintptr_t in_
     while (bVar3);
     if (bVar3)
     {
-        return ((XI_AT(0) sound_command_set_listener_a_step_se_open_wave_file_inner_step(0u, 0, (*out_ecx), (struct o_1024a7c0_3 *)((struct o_10248c00_2 *)(*out_edx)), (void *)((struct o_1024a7c0_v373 **)(*out_eax)), arg_0x4, arg_0x8, in_ebp, in_ebx, in_edi, (uintptr_t)((struct o_10248c00_2 *)(*out_edx)), in_esi, in_ebp, (struct o_1024a7c0_13 *)in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+        return ((XI_AT(0) sound_command_set_listener_a_step_se_open_wave_file_inner_step(0u, 0, (*out_ecx), (struct o_1024a7c0_3 *)((struct o_10248c00_2 *)(*out_edx)), (void *)((struct o_1024a7c0_v375 **)(*out_eax)), arg_0x4, arg_0x8, in_ebp, in_ebx, in_edi, (uintptr_t)((struct o_10248c00_2 *)(*out_edx)), in_esi, in_ebp, (struct o_1024a7c0_13 *)in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
         return 1;
     }
     return (se_wave_check_magic_step_bgm_stream_open_wave_file(0, 0x0u, 0u, (*out_ecx), (uintptr_t)((struct o_10248c00_2 *)(*out_edx)), (uintptr_t)((uint16_t *)param_1), arg_0x4, arg_0x8, in_ebp, in_ebx, in_edi, (uintptr_t)((struct o_10248c00_2 *)(*out_edx)), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (uintptr_t)arg_0x10, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));

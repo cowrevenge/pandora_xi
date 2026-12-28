@@ -19,12 +19,12 @@ void FsWordCompletion_CountSupported(uint32_t pnx_entry, void *self, struct o_10
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_10;
     uint32_t l_c;
     uint32_t l_8;
-    uint32_t l_4;
+    uintptr_t l_4;
 #endif
     uintptr_t eax;
     uintptr_t ebx;
@@ -32,18 +32,18 @@ void FsWordCompletion_CountSupported(uint32_t pnx_entry, void *self, struct o_10
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
-    uint32_t loc_4;
+    uintptr_t loc_4;
     struct o_10018310_3 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     switch (pnx_entry)
     {
         case 1:
@@ -170,10 +170,10 @@ void FsWordCompletion_CountSupported(uint32_t pnx_entry, void *self, struct o_10
             break;
     }
 E_101bb430:;
-    t1 = ((XI_AT(-20) CTkSocial_fn_10153ff0(out_eax, out_ecx, out_edx)), (struct o_10018310_3 *)0);
+    t1 = ((XI_AT(-20) CTkSocial_fn_10153ff0(out_eax, out_ecx, out_edx)), ((struct o_10018310_3 *)(*out_eax)));
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (TargetMenu_GetCount((uintptr_t *)t1, out_eax), 0u);
+    t3 = (TargetMenu_GetCount((uintptr_t *)t1, out_eax), (*out_eax));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (((int32_t)t3) <= 0)
@@ -193,7 +193,7 @@ L_101bb44e:;
 E_101bb44e:;
     *out_eax = eax;
     *out_edx = edx;
-    t6 = ((XI_AT(-24) MenuPanels_IsBitSetForId(ecx, out_eax, out_ecx, out_edx)), 0u);
+    t6 = ((XI_AT(-24) MenuPanels_IsBitSetForId(ecx, out_eax, out_ecx, out_edx)), (*out_eax));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (((uint8_t)t6) == 0u)
@@ -207,7 +207,7 @@ E_101bb44e:;
 E_101bb45b:;
     *out_eax = eax;
     *out_edx = edx;
-    t9 = (TargetMenu_GetWordAt((uintptr_t)((struct o_10018310_3 *)edi), esi, out_eax), 0u);
+    t9 = (TargetMenu_GetWordAt((uintptr_t)((struct o_10018310_3 *)edi), esi, out_eax), (*out_eax));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (((int32_t)((uint16_t)t9)) < 385)

@@ -30,7 +30,7 @@ void YmMusicServer_PlayNow(uintptr_t arg1, uintptr_t in_edx, double *pnx_st, uns
     uintptr_t t15;
     uint32_t t16;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
     uintptr_t t8;
@@ -68,7 +68,7 @@ void YmMusicServer_PlayNow(uintptr_t arg1, uintptr_t in_edx, double *pnx_st, uns
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
-            t3 = (SqsMusicVolumeFadeOut(0xffffffffu, 0u, 0u, edi, 0u, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+            t3 = (SqsMusicVolumeFadeOut(0xffffffffu, 0u, 0u, edi, 0u, out_eax, out_ecx, out_edx), (*out_eax));
             t4 = (uint32_t)(*out_ecx);
             t5 = (*out_edx);
             eax = t3;
@@ -101,7 +101,7 @@ void YmMusicServer_PlayNow(uintptr_t arg1, uintptr_t in_edx, double *pnx_st, uns
         xi_fpush(pnx_st, pnx_top, d14);
         t15 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
         t16 = (uint32_t)(*out_edx);
-        (SqsMusicVolumeTranslate(0xffffffffu, t15, 0u, 0u, edi, 0u, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+        (SqsMusicVolumeTranslate(0xffffffffu, t15, 0u, 0u, edi, 0u, out_eax, out_ecx, out_edx), (*out_eax));
     }
     g_10463940 = arg1;
     ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;

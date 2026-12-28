@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void LobbyMenuProc_shared_step(unsigned char *self, uint32_t in_eax);
+uint32_t LobbyMenuProc_shared_step(unsigned char *self, uint32_t in_eax);

@@ -19,10 +19,10 @@ uint32_t YkWndMessageList_YkWndMessageList_MakeList(uint32_t pnx_entry, struct Y
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_10;
     uint32_t loc_c;
@@ -99,12 +99,12 @@ E_102007d4:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_edi));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t1 = (YkWndMessageList_YkWndMessageList_free_lists((uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = (YkWndMessageList_YkWndMessageList_free_lists((uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_ecx = t2;
     *out_edx = t3;
-    t4 = (gcPMsgNumberOfUnreadMessage((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (gcPMsgNumberOfUnreadMessage((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     t7 = (uint16_t)t4 + 8u;
@@ -259,7 +259,7 @@ E_102008c6:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t29 = (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x10u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t29 = (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x10u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t30 = (*out_ecx);
         t31 = (*out_edx);
         eax = t29;

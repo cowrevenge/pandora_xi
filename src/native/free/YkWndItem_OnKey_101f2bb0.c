@@ -23,7 +23,7 @@ uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_14;
     uint32_t loc_24;
@@ -148,7 +148,7 @@ E_101f2bbb:
 E_101f2bc9:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t4 = (item_index_is_none(ebx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (item_index_is_none(ebx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -286,7 +286,7 @@ E_101f2c84:
                 *out_eax = eax;
                 *out_edx = edx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-                t21 = (YkWndItem_get_row_color(ecx, 1u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t21 = (YkWndItem_get_row_color(ecx, 1u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 t22 = (*out_ecx);
                 t23 = (*out_edx);
                 eax = t21;
@@ -309,7 +309,7 @@ E_101f2caf:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t24 = (YkWndItem_get_rent_message(ebx, (pnx_esp - 0x8u), ebx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = (YkWndItem_get_rent_message(ebx, (pnx_esp - 0x8u), ebx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t25 = (*out_edx);
     eax = t24;
     edx = t25;
@@ -374,7 +374,7 @@ E_101f2d0f:
             *out_edi = edi;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-            t39 = (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578204u))), eax, loc_28, loc_24, 0u, 0u, 0u, 0u, ebx, edi, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t39 = (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578204u))), eax, loc_28, loc_24, 0u, 0u, 0u, 0u, ebx, edi, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t40 = (*out_edx);
             eax = t39;
             edx = t40;
@@ -387,7 +387,7 @@ E_101f2d0f:
 E_101f2ce0:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t30 = (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), ebx, 1u, eax, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t30 = CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), ebx, 1u, eax, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t31 = (*out_edx);
         eax = t30;
         edx = t31;

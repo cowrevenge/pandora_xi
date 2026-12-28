@@ -10,7 +10,7 @@
 #include "XiString_c_str_1018d470.h"
 #include "forward_to_XiString_dtor_stub_10233120.h"
 
-void KaListBox_do_GetInstance(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t KaListBox_do_GetInstance(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -19,7 +19,7 @@ void KaListBox_do_GetInstance(unsigned char *self, uint32_t in_eax, uint32_t in_
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x50u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -125,5 +125,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
         ebx = xi_ld32(pnx_sp0 + (-52));
     }
     *out_ebx = ebx;
-    return;
+    return (uint32_t)(eax);
 }

@@ -19,9 +19,9 @@ uint32_t MotionQueue_UpdateAllChannels(uint32_t pnx_entry, unsigned char *self, 
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
-    uint32_t ecx;
+    uint32_t ecx = (*out_ecx);
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_14;
     uint32_t loc_18;
@@ -108,7 +108,7 @@ E_1001a436:
         *out_eax = eax;
         *out_edx = (in_edx & 0xffffff00u) | (uint8_t)(eax | 1u);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-        t1 = (Quat_SetIdentityChained(0x10456d2cu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t1 = (Quat_SetIdentityChained(0x10456d2cu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         xi_st32(pnx_sp0 + (-48), (uint32_t)(0x1001a650u));
@@ -168,7 +168,7 @@ E_1001a4c3:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x2cu;
-    t11 = (CYyMotionQue_IsActive(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t11 = (CYyMotionQue_IsActive(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t12 = (*out_edx);
     if (ebx != 1u)
     {
@@ -319,7 +319,7 @@ E_1001a5ab:
                     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
                     t18 = 0x1045f030u + esi;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-                    t19 = (Quat_NLerp(XI_CAST(unsigned char *, t18), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t17, ebx, esi, 0u, (pnx_esp - 0x10u), t17, ebx, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+                    t19 = Quat_NLerp(XI_CAST(unsigned char *, t18), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t17, ebx, esi, 0u, (pnx_esp - 0x10u), t17, ebx, &pnx_callee_st, &pnx_callee_top, 0u);
                     xi_st32(XI_PTR(unsigned char *, t18) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (0))));
                     t20 = xi_ld32(XI_PTR(unsigned char *, t19) + (4));
                     xi_st32(XI_PTR(unsigned char *, t18) + (4), (uint32_t)(t20));

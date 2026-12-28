@@ -14,10 +14,10 @@ void menu_rem4line_fn_10136800(struct menu_rem4line *self, uint32_t in_ebx, uint
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ebx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -39,14 +39,14 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t1 = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t1));
     t3 = (self->field_0x50);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t3));
     *out_eax = t3;
     *out_edx = t2;
-    t4 = (CTkMsgWinData_RemoveEventFlg(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (self->field_0x64)) + (24))), t3, eax, edi, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = CTkMsgWinData_RemoveEventFlg(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (self->field_0x64)) + (24))), t3, eax, edi, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     if (xi_ld32(pnx_sp0 + (-4)) == 0u)
     {
@@ -64,7 +64,7 @@ L_1013682b: ;
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(ebx));
     *out_edx = t7;
-    t8 = (CTkMenuMng_fn_10126580(XI_CAST(struct CTkMenuMng *, (uint32_t)(uintptr_t)(self) + 0x14u), ebx, ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = CTkMenuMng_fn_10126580(XI_CAST(struct CTkMenuMng *, (uint32_t)(uintptr_t)(self) + 0x14u), ebx, ebx, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     if (t6 == 0u)
     {

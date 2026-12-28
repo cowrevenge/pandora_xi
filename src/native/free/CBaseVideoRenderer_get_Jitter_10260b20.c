@@ -30,7 +30,7 @@ uint32_t CBaseVideoRenderer_get_Jitter(struct o_10260b20_0 *arg1, uintptr_t arg2
     t3 = arg1->f_64;
     t4 = arg1->f_60;
     t5 = arg1->f_44 - 2u;
-    t6 = ((uint32_t)CBaseVideoRenderer_GetStdDev(-28, (uintptr_t)(((struct o_n9054 *)((unsigned char *)arg1 - 224))), t5, arg2, t4, t3, t2, t1, 0u, 0u, t5, 0u, 0u, 0u, 0u, 0u, arg2, &pnx_callee_ecx, out_edx));
+    t6 = ((uint32_t)CBaseVideoRenderer_GetStdDev(-28, (uintptr_t)(((struct o_n9113 *)((unsigned char *)arg1 - 224))), t5, arg2, t4, t3, t2, t1, 0u, 0u, t5, 0u, 0u, 0u, 0u, 0u, arg2, &pnx_callee_ecx, out_edx));
     t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
     return t6;

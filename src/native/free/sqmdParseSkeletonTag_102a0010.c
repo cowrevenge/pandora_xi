@@ -25,11 +25,11 @@ uint32_t sqmdParseSkeletonTag(uint32_t pnx_entry, unsigned char *self, uint32_t 
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24cu;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_22c;
     uint32_t loc_230;
     uint32_t t1;
@@ -379,12 +379,12 @@ E_102a0108:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x21cu);
-    t29 = (SqhiNode_Create(ebp, ebx, 0u, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t29 = (SqhiNode_Create(ebp, ebx, 0u, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t30 = (*out_ecx);
     t31 = (*out_edx);
     *out_ecx = t30;
     *out_edx = t31;
-    t32 = (sqskJointNew(ebp, ebx, 0u, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t32 = (sqskJointNew(ebp, ebx, 0u, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t33 = (*out_ecx);
     t34 = (*out_edx);
     xi_st32(pnx_sp0 + (-544), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-524))));
@@ -603,7 +603,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x21cu);
     *out_ecx = t81;
     *out_edx = t82;
     pnx_esp = pnx_sp0_src - 0x220u;
-    t83 = (sqmdParseShapeTag_return_constant_helper((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t83 = (sqmdParseShapeTag_return_constant_helper((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t84 = (*out_ecx);
     t85 = (*out_edx);
     xi_st32(pnx_sp0 + (-548), (uint32_t)(t83));
@@ -617,7 +617,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x21cu);
     *out_edi = arg1;
     *out_edx = t87;
     pnx_esp = pnx_sp0_src - 0x228u;
-    t88 = (sqmdParseShapeTag_do_mdlview_printf_to_output((uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t88 = (sqmdParseShapeTag_do_mdlview_printf_to_output((uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t89 = (*out_ecx);
     t90 = (*out_edx);
     if ((uint8_t)t88 == 0u)
@@ -634,7 +634,7 @@ E_102a0251:
     *out_eax = eax;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-512));
     pnx_esp = pnx_sp0_src - 0x214u;
-    t91 = (sqskIOLoadByFormat(ecx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t91 = (sqskIOLoadByFormat(ecx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t92 = (*out_ecx);
     t93 = (*out_edx);
     if (t91 == 0u)
@@ -665,7 +665,7 @@ E_102a026c:
         xi_st32(pnx_sp0 + (-556), (uint32_t)(ebp));
         *out_eax = t96;
         pnx_esp = pnx_sp0_src - 0x224u;
-        t97 = (SqhiNode_AppendChild(ebp, t96), 0u);
+        t97 = SqhiNode_AppendChild(ebp, t96);
         eax = t97;
     }
 E_102a0280:

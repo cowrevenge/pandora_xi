@@ -58,7 +58,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
     }
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));
     pnx_esp = pnx_sp0_src - 0x18u;
-    *out_eax = (uint32_t)(uintptr_t)((CD3DXCodec_dtor((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    *out_eax = (uint32_t)(uintptr_t)(CD3DXCodec_dtor((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
     t6 = xi_ld32(pnx_sp0 + (-16));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t6));
     return;

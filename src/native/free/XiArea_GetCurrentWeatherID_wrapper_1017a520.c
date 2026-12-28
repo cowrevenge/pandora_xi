@@ -24,7 +24,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     *out_edx = t2;
-    t3 = (uint32_t)(uintptr_t)((KO_do_rand((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34428u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), t1, (pnx_esp - 0xcu)), 0u));
+    t3 = (uint32_t)(uintptr_t)(KO_do_rand((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34428u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), t1, (pnx_esp - 0xcu)));
     t4 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (352), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (0))));
     *out_edx = t4;

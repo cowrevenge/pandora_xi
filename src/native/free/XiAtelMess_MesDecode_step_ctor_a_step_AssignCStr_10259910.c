@@ -52,7 +52,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t4 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1033cec4u));
     *out_edx = t4;
-    t5 = (uint32_t)(uintptr_t)((DmsgText_Append((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t5 = (uint32_t)(uintptr_t)(DmsgText_Append((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, (uint32_t *)(uintptr_t)(out_edx)));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     (DmsgText_IsEmpty(XI_CAST(uint32_t *, t6), (uint32_t *)(uintptr_t)(out_eax)), 0u);
@@ -64,7 +64,7 @@ E_1025995d:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t8 = (uint32_t)(uintptr_t)((DmsgText_Append((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t8 = (uint32_t)(uintptr_t)(DmsgText_Append((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t *)(uintptr_t)(out_edx)));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     (DmsgText_IsEmpty(XI_CAST(uint32_t *, t9), (uint32_t *)(uintptr_t)(out_eax)), 0u);

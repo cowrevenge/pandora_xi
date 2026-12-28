@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaHelpMes_fn_10220de0_10220de0.h"
 
-void KaHelpMes_fn_10220de0(struct KaHelpMes *self, uint32_t arg1, uint32_t arg2)
+uint32_t KaHelpMes_fn_10220de0(struct KaHelpMes *self, uint32_t arg1, uint32_t arg2)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
@@ -50,5 +50,5 @@ L_10220e19: ;
     t1 = (self->field_0x10);
     self->field_0x10 = (uint16_t)((uint16_t)(uint32_t)((int32_t)((uint32_t)(int16_t)t1 - (uint32_t)((int32_t)(uint32_t)(int16_t)t1 >> 0x1fu)) >> 1u));
 ;
-    (uint32_t)((int32_t)((uint32_t)(int16_t)t1 - (uint32_t)((int32_t)(uint32_t)(int16_t)t1 >> 0x1fu)) >> 1u); return;
+    return (uint32_t)((uint32_t)((int32_t)((uint32_t)(int16_t)t1 - (uint32_t)((int32_t)(uint32_t)(int16_t)t1 >> 0x1fu)) >> 1u));
 }

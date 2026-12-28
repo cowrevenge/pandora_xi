@@ -19,7 +19,7 @@ uintptr_t POL_HANDLE_OpenLevelGet(uint32_t pnx_entry, uintptr_t in_edx, uintptr_
     uint32_t l_10;
 #endif
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;

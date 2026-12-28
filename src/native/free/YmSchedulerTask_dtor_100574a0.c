@@ -21,8 +21,8 @@ void YmSchedulerTask_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t in_e
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -161,7 +161,7 @@ E_1005751e:
 E_10057528:
         *out_ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u);
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t12 = (YmParentTask_Resume(XI_CAST(unsigned char *, ecx), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t12 = YmParentTask_Resume(XI_CAST(unsigned char *, ecx), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
         t13 = (*out_edx);
         eax = t12;
         edx = t13;
@@ -173,7 +173,7 @@ E_1005752d:
 E_10057537:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t14 = (CXiSchStatus_Release(ecx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t14 = (CXiSchStatus_Release(ecx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t15 = (*out_edx);
         eax = t14;
         edx = t15;
@@ -208,7 +208,7 @@ E_10057560:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t22 = (uint32_t)(uintptr_t)((YmAttachments_YmAttachments_are_both_valid((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t22 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_are_both_valid((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
     t23 = (*out_edx);
     eax = t22;
     edx = t23;
@@ -233,7 +233,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 E_1005757f:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t26 = (uint32_t)(uintptr_t)((YmSchedulerTask_free_buffers((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xb4u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t26 = (uint32_t)(uintptr_t)((YmSchedulerTask_free_buffers((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xb4u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t27 = (*out_edx);
     *out_edx = t27;
     t28 = (uint32_t)(uintptr_t)((YmResource_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));

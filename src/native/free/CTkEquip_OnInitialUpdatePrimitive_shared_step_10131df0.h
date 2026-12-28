@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkEquip_OnInitialUpdatePrimitive_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2);
+uint32_t CTkEquip_OnInitialUpdatePrimitive_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2);

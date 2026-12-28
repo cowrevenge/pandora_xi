@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YkWndClinkItem_OnDestroy_inner_step(uint32_t param_1, uintptr_t *out_eax);
+void YkWndClinkItem_OnDestroy_inner_step(uintptr_t param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkWndClinkItem_OnDestroy_inner_step(a0, a1) YkWndClinkItem_OnDestroy_inner_step((a0), (uintptr_t *)(uintptr_t)(a1))
+#define YkWndClinkItem_OnDestroy_inner_step(a0, a1) YkWndClinkItem_OnDestroy_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

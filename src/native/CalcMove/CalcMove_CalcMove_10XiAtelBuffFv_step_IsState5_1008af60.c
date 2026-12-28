@@ -6,7 +6,7 @@
 #include "enDirCli_100dd9d0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void CalcMove_CalcMove_10XiAtelBuffFv_step_IsState5(struct CalcMove *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CalcMove_CalcMove_10XiAtelBuffFv_step_IsState5(struct CalcMove *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -14,7 +14,7 @@ double d15;
     double d16;
     double d8;
     double d9;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -54,7 +54,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = arg1;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = (enDirCli(arg1, 0u, (pnx_esp - 0x8u), arg1, pnx_st, pnx_top, 0u), 0u);
+    t5 = enDirCli(arg1, 0u, (pnx_esp - 0x8u), arg1, pnx_st, pnx_top, 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     d8 = xi_fpop(pnx_st, pnx_top);
@@ -66,7 +66,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t11 = (*out_ecx);
     *out_ecx = t11;
     *out_edx = arg2;
-    t12 = (enDirCli(arg2, 0u, (pnx_esp - 0x8u), arg2, pnx_st, pnx_top, 0u), 0u);
+    t12 = enDirCli(arg2, 0u, (pnx_esp - 0x8u), arg2, pnx_st, pnx_top, 0u);
     t13 = (*out_ecx);
     t14 = (*out_edx);
     d15 = xi_fpop(pnx_st, pnx_top);
@@ -87,8 +87,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     if ((int32_t)ecx <= 512) goto L_1008b04c;
     t19 = ((uint32_t)(uintptr_t)self->field_0xa0);
     pnx_esp = pnx_sp0_src - 0x8u;
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t19) + (0))) + (664))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t19), 0x306c7440u, (uint32_t)(uintptr_t)(t19), 0u);
-    return;
+    return (uint32_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t19) + (0))) + (664))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t19), 0x306c7440u, (uint32_t)(uintptr_t)(t19), 0u));
 L_1008b028: ;
     if ((int32_t)(eax - esi & 0xfffu) > 512)
     {
@@ -98,5 +97,5 @@ L_1008b028: ;
         pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t20) + (0))) + (664))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t20), 0x30727440u, (uint32_t)(uintptr_t)(t20), 0u);
     }
 L_1008b04c: ;
-    return;
+    return (uint32_t)(eax);
 }

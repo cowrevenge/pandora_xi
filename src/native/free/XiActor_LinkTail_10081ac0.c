@@ -19,7 +19,7 @@ uint32_t r;
     /* 10081ac3: call 0x10085220
        ecx is still the original `this` on entry, matching the original register state. */
     *out_ecx = (uint32_t)(uintptr_t)(self);
-    r = (XiActor_GetTail((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    r = (XiActor_GetTail((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
 
     /* 10081ac8: test eax, eax
        10081aca: je 0x10081ad6 */

@@ -16,7 +16,7 @@ void XiEvent_CodeCopyString(struct o_100afec0_0 *self, uintptr_t in_edx, uintptr
     struct o_100bc000_v16 *t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     *out_edx = in_edx;
     t1 = ((XI_AT(-8) XiEvent_getwork((uintptr_t)self, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));

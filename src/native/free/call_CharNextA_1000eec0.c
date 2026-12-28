@@ -11,7 +11,7 @@ uint32_t call_CharNextA(uint8_t **self, uint8_t *q, uintptr_t *out_eax)
     }
     uint32_t target = g_10329370;
     *out_eax = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)p);
-    if ((*(uint8_t *)(uintptr_t)*out_eax) == 0x27u)
+    if ((*q) == 0x27u)
     {
         return 0u;
     }

@@ -70,7 +70,7 @@ void SortConfirmMenu_OnInitialUpdatePrimitive(struct o_102227d0_0 *self, uint32_
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     struct o_1012aa30_3 *t1;
     uintptr_t t2;
     uintptr_t t3;

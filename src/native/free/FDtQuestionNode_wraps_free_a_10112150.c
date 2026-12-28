@@ -33,7 +33,7 @@ void FDtQuestionNode_wraps_free_a(struct o_10112150_0 *self, uint32_t in_edx, ui
     {
         esi = self->f_8;
         *out_eax = eax;
-        t3 = ((XI_AT(-8) FDtQuestionNode_wraps_free_a((struct o_10112150_0 *)esi, edx, out_eax, out_ecx, out_edx)), 0u);
+        t3 = ((XI_AT(-8) FDtQuestionNode_wraps_free_a((struct o_10112150_0 *)esi, edx, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
         t4 = (*out_ecx);
         t5 = (uint32_t)(*out_edx);
         XI_CALL_AT(-4, (uintptr_t)c_101086b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)esi);

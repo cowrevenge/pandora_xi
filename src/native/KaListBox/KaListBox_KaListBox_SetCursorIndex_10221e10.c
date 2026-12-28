@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaListBox_KaListBox_SetCursorIndex_10221e10.h"
 
-void KaListBox_KaListBox_SetCursorIndex(struct KaListBox *self, uint32_t arg1, uint32_t *out_edx)
+uint32_t KaListBox_KaListBox_SetCursorIndex(struct KaListBox *self, uint32_t arg1, uint32_t *out_edx)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -44,5 +44,5 @@ uint32_t eax;
         edx = t2;
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

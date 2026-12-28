@@ -6,7 +6,7 @@
 #include "TextInputFiles_CloseTextInput_101c68a0.h"
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 
-void CTkDbAccount_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkDbAccount_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -15,7 +15,7 @@ void CTkDbAccount_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t ar
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -100,7 +100,7 @@ E_1012dbdd:
     case 0x1012dd2du: eax = (uint32_t)(int16_t)arg2 - 1u; edx = in_edx; goto L_1012dd2d;
     default: XI_TRAP(0x1012dbddu, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_1012dbe4: ;
 E_1012dbe4:
     t23 = xi_ld32(self + (8));
@@ -117,7 +117,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t28;
-    return;
+    return (uint32_t)(eax);
 L_1012dc1d: ;
 E_1012dc1d:
     t17 = xi_ld32(self + (8));
@@ -134,7 +134,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t22;
-    return;
+    return (uint32_t)(eax);
 L_1012dc56: ;
 E_1012dc56:
     t11 = xi_ld32(self + (8));
@@ -151,7 +151,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t16;
-    return;
+    return (uint32_t)(eax);
 L_1012dc8f: ;
 E_1012dc8f:
     t5 = xi_ld32(self + (8));
@@ -168,7 +168,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t10;
-    return;
+    return (uint32_t)(eax);
 L_1012dcc8: ;
 E_1012dcc8:
     t2 = xi_ld32(self + (8));
@@ -180,7 +180,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t4;
-    return;
+    return (uint32_t)(eax);
 L_1012dce1: ;
 E_1012dce1:
     if ((uint32_t)(int16_t)arg1 - 1u > 5u)
@@ -197,7 +197,7 @@ E_1012dcec:
     case 0x1012dd09u: goto L_1012dd09;
     default: XI_TRAP(0x1012dcecu, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_1012dcf3: ;
 E_1012dcf3:
     t35 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | xi_ld16(self + (328)));
@@ -209,7 +209,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t37;
-    return;
+    return (uint32_t)(eax);
 L_1012dd09: ;
 E_1012dd09:
     t30 = xi_ld32(self + (8));
@@ -228,5 +228,5 @@ E_1012dd2d:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

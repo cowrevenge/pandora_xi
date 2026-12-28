@@ -33,7 +33,7 @@ uint32_t sqParserReadNumber(void *self, uintptr_t arg1, float *arg2, uintptr_t i
     double d4;
     uint32_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uintptr_t t10;
     uintptr_t t11;

@@ -21,7 +21,7 @@ void YmSoundElem__SetZoneVolume(void *self, uintptr_t in_edx, uint32_t in_fswx, 
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     double x0;
     t1 = g_10463914;
     d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)g_103516fc) * ((double)g_103516f8)) * ((double)arg_0x4));
@@ -56,7 +56,7 @@ void YmSoundElem__SetZoneVolume(void *self, uintptr_t in_edx, uint32_t in_fswx, 
     t7 = (*out_edx);
     *out_eax = g_10463910;
     t8 = g_10463910;
-    t9 = (SqsSeVolumeDirect(t8, t5, 0u, (uint32_t)eax, out_eax), (uint32_t)(*out_eax));
+    t9 = (SqsSeVolumeDirect(t8, t5, 0u, (uint32_t)eax, out_eax), (*out_eax));
     return;
 L_1003600e:;
 L_10036010:;

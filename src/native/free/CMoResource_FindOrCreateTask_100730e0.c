@@ -16,7 +16,7 @@ uint32_t CMoResource_FindOrCreateTask(uint32_t pnx_entry, uint32_t arg1, uint32_
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t10;
@@ -87,7 +87,7 @@ E_100730f8:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (YmResourceFile_FindFile(edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (YmResourceFile_FindFile(edx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_edx);
     if (t1 != t2)
     {
@@ -183,7 +183,7 @@ E_10073180:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(8));
-    t16 = (ResourceLoadTask_Start(XI_CAST(unsigned char *, esi), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), arg2, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (ResourceLoadTask_Start(XI_CAST(unsigned char *, esi), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), arg2, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t17 = (*out_edx);
     t18 = xi_ld32(pnx_sp0 + (-8));
     t19 = xi_ld32(pnx_sp0 + (-4));

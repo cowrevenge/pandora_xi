@@ -112,7 +112,7 @@ E_1000981a:
     *out_edx = in_edx;
     t2 = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
     pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = (CTkMouse_fn_101245c0(XI_CAST(uint32_t *, t2), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (CTkMouse_fn_101245c0(XI_CAST(uint32_t *, t2), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     ecx = t4;

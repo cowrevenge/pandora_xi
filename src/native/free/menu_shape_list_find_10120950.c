@@ -9,7 +9,7 @@ void menu_shape_list_find(unsigned char *self, uint32_t in_edi, uint32_t in_edx,
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t edi;
     uint32_t edx;
     uint32_t loc_4;
@@ -27,7 +27,7 @@ uint32_t eax;
     *out_edx = in_edx;
     t1 = xi_ld32(self + (16));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
-    t2 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t2 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t2));
     if ((int32_t)t1 <= 0)
@@ -46,7 +46,7 @@ L_10120965: ;
     t4 = CTkObList_GetNext((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), edx, (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = (sprite_composite_release(XI_CAST(unsigned char *, t4), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (sprite_composite_release(XI_CAST(unsigned char *, t4), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t7 = (*out_edx);
     if (edi != 1u)
     {

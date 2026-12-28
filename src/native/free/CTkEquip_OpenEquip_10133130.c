@@ -10,7 +10,7 @@
 #include "gcZoneSendQue_SetIfNotQueued_10097fd0.h"
 #include "player_container_is_available_100fd6e0.h"
 
-void CTkEquip_OpenEquip(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkEquip_OpenEquip(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -19,7 +19,7 @@ void CTkEquip_OpenEquip(unsigned char *self, uint32_t in_df, uint32_t in_eax, ui
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -60,8 +60,7 @@ uint32_t eax;
     }
     edx = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x4eu, 0u, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, 0u, 0u, 0u, in_zf, (pnx_esp - 0x8u), 0x4eu, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
-    return;
+    return (uint32_t)(ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x4eu, 0u, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, 0u, 0u, 0u, in_zf, (pnx_esp - 0x8u), 0x4eu, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
 L_10133147: ;
     *out_ecx = ecx;
     *out_edx = edx;
@@ -77,8 +76,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     edx = t6;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x4du, 0u, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, 0u, 0u, 0u, in_zf, (pnx_esp - 0x8u), 0x4du, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
-    return;
+    return (uint32_t)(ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x4du, 0u, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, 0u, 0u, 0u, in_zf, (pnx_esp - 0x8u), 0x4du, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
 L_1013315e: ;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
@@ -91,8 +89,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     edx = t8;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xa8u, 0u, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, 0u, 0u, 0u, in_zf, (pnx_esp - 0x8u), 0xa8u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
-    return;
+    return (uint32_t)(ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0xa8u, 0u, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, 0u, 0u, 0u, in_zf, (pnx_esp - 0x8u), 0xa8u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
 L_1013317d: ;
     if ((XI_GLOBAL(uint32_t, 0x105781a8u)) != 0u)
     {
@@ -146,5 +143,5 @@ L_1013317d: ;
             gcZoneSendQue_SetIfNotQueued(XI_CAST(unsigned char *, (*out_ecx)), 0u, 1u, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         }
     }
-    return;
+    return (uint32_t)(eax);
 }

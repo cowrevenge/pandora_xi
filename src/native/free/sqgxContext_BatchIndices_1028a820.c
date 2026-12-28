@@ -17,12 +17,12 @@ void sqgxContext_BatchIndices(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, 
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -201,7 +201,7 @@ E_1028a8d7:
 E_1028a8e1:
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t10 = (sqgxShapeIndexBufferBegin((pnx_esp - 0x4u)), 0u);
+            t10 = sqgxShapeIndexBufferBegin((pnx_esp - 0x4u));
             eax = t10;
             esi = (XI_GLOBAL(uint32_t, 0x1099d200u));
         }
@@ -249,7 +249,7 @@ E_1028a93d:
                 *out_ecx = ecx;
                 *out_edx = arg1;
                 pnx_esp = pnx_sp0_src - 0x10u;
-                t11 = (SqgxShape_FillBuffers(0u, eax, ebp, edi, esi, ebp, edi, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                t11 = SqgxShape_FillBuffers(0u, eax, ebp, edi, esi, ebp, edi, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t12 = (*out_ecx);
                 t13 = (*out_edx);
                 (sqgxShapeIndexBufferBegin((pnx_esp - 0x4u)), 0u);

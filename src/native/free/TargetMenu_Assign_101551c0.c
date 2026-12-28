@@ -4,7 +4,7 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "Entry_SetFields4_10154fc0.h"
 
-void TargetMenu_Assign(uint32_t pnx_entry, struct o_101551c0_1 *self, struct o_10003710_v50 *arg4, uint32_t arg5, uintptr_t arg1, uintptr_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_101551c0_1 *machine_ebp, uintptr_t machine_ebx, uint32_t machine_edi, struct o_10003710_v50 *machine_esi, uintptr_t arg_0x8, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void TargetMenu_Assign(uint32_t pnx_entry, struct o_101551c0_1 *self, struct o_10003710_v53 *arg4, uint32_t arg5, uintptr_t arg1, uintptr_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_101551c0_1 *machine_ebp, uintptr_t machine_ebx, uint32_t machine_edi, struct o_10003710_v53 *machine_esi, uintptr_t arg_0x8, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -55,14 +55,14 @@ void TargetMenu_Assign(uint32_t pnx_entry, struct o_101551c0_1 *self, struct o_1
     uintptr_t t17;
     struct o_1000fe50_1 *t18;
     uintptr_t t19;
-    struct o_10003710_v50 *t2;
+    struct o_10003710_v53 *t2;
     uintptr_t t20;
     uint32_t t3;
     uint32_t t4;
     uintptr_t t5;
-    struct o_10003710_v50 *t6;
+    struct o_10003710_v53 *t6;
     uintptr_t t7;
-    struct o_10003710_v50 *t8;
+    struct o_10003710_v53 *t8;
     uint32_t t9;
     uint32_t zf;
     switch (pnx_entry)
@@ -362,7 +362,7 @@ E_101551c0:;
     t1 = (*out_ecx);
     ecx = t1;
 E_101551cf:;
-    t2 = ((struct o_10003710_v50 *)arg_0x8);
+    t2 = ((struct o_10003710_v53 *)arg_0x8);
     edi = (uintptr_t)t2;
     eax = 0u;
     ecx = 0xffffffffu;
@@ -393,7 +393,7 @@ E_101551cf:;
         }
     }
     t3 = (~((uint32_t)ecx)) - 1u;
-    edi = (uintptr_t)((struct o_10003710_v50 *)arg_0xc);
+    edi = (uintptr_t)((struct o_10003710_v53 *)arg_0xc);
     ecx = 0xffffffffu;
     cf = 0u;
     pf = PARITY((uint8_t)(t3 + 1u));
@@ -472,11 +472,11 @@ E_101551cf:;
 E_1015520f:;
     t5 = ((uint32_t)ebx + (uint32_t)ecx) + ((uint32_t)edx);
     *out_eax = eax;
-    t6 = ((struct o_10003710_v50 *)(XI_AT(-32) Allocator_Generic(XI_ROOM(t5), out_eax, out_ecx, out_edx)));
+    t6 = ((struct o_10003710_v53 *)(XI_AT(-32) Allocator_Generic(XI_ROOM(t5), out_eax, out_ecx, out_edx)));
     eax = (uintptr_t)t6;
 E_10155219:;
-    self->f_4 = (uintptr_t)((struct o_10003710_v50 *)eax);
-    edi = (uintptr_t)((struct o_10003710_v50 *)eax);
+    self->f_4 = (uintptr_t)((struct o_10003710_v53 *)eax);
+    edi = (uintptr_t)((struct o_10003710_v53 *)eax);
     ecx = (uint32_t)ebx >> 2u;
     while ((uint32_t)ecx)
     {
@@ -494,7 +494,7 @@ E_10155219:;
         ecx--;
     }
     t7 = self->f_4;
-    t8 = ((struct o_10003710_v50 *)arg_0xc);
+    t8 = ((struct o_10003710_v53 *)arg_0xc);
     arg_0x8 = t7;
     esi = (uintptr_t)t8;
     edi = (uint32_t)ebx + (uint32_t)t7;
@@ -615,4 +615,4 @@ E_101552b9:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_Assign(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29) (XI_SP(a20) TargetMenu_Assign(((a0) == 0x101551cfu ? 1u : (a0) == 0x10155209u ? 2u : (a0) == 0x1015520fu ? 3u : (a0) == 0x10155219u ? 4u : (a0) == 0x10155267u ? 5u : (a0) == 0x10155275u ? 6u : (a0) == 0x1015529fu ? 7u : (a0) == 0x101552a7u ? 8u : (a0) == 0x101552afu ? 9u : (a0) == 0x101552b4u ? 10u : (a0) == 0x101552b9u ? 11u : 0u), (struct o_101551c0_1 *)(uintptr_t)(a1), (struct o_10003710_v50 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t)(uintptr_t)(a11), (a12), (a13), (a14), (a15), (struct o_101551c0_1 *)(uintptr_t)(a16), (uintptr_t)(uintptr_t)(a17), (a18), (struct o_10003710_v50 *)(uintptr_t)(a19), (uintptr_t)(uintptr_t)(a21), (uintptr_t)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27), (uintptr_t *)(uintptr_t)(a28), (uintptr_t *)(uintptr_t)(a29)))
+#define TargetMenu_Assign(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29) (XI_SP(a20) TargetMenu_Assign(((a0) == 0x101551cfu ? 1u : (a0) == 0x10155209u ? 2u : (a0) == 0x1015520fu ? 3u : (a0) == 0x10155219u ? 4u : (a0) == 0x10155267u ? 5u : (a0) == 0x10155275u ? 6u : (a0) == 0x1015529fu ? 7u : (a0) == 0x101552a7u ? 8u : (a0) == 0x101552afu ? 9u : (a0) == 0x101552b4u ? 10u : (a0) == 0x101552b9u ? 11u : 0u), (struct o_101551c0_1 *)(uintptr_t)(a1), (struct o_10003710_v53 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t)(uintptr_t)(a11), (a12), (a13), (a14), (a15), (struct o_101551c0_1 *)(uintptr_t)(a16), (uintptr_t)(uintptr_t)(a17), (a18), (struct o_10003710_v53 *)(uintptr_t)(a19), (uintptr_t)(uintptr_t)(a21), (uintptr_t)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27), (uintptr_t *)(uintptr_t)(a28), (uintptr_t *)(uintptr_t)(a29)))

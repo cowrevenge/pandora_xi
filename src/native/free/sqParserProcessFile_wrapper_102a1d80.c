@@ -15,7 +15,7 @@
 extern uintptr_t sqParserProcessFile(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqParserProcessFile(sp, ...) (sqParserProcessFile)(__VA_ARGS__)
 #endif
-void sqParserProcessFile_wrapper(struct o_10279910_3 *param_1, struct o_102795c0_v21 *param_2, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqParserProcessFile_wrapper(struct o_102a1d80_0 *param_1, struct o_102a1d80_0 *param_2, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -26,7 +26,7 @@ void sqParserProcessFile_wrapper(struct o_10279910_3 *param_1, struct o_102795c0
     *out_eax = (uintptr_t)param_1;
     *out_ecx = (uintptr_t)param_2;
     uint8_t uVar1;
-    uVar1 = ((uint32_t)sqParserProcessFile(-16, 0x0u, 0u, (uintptr_t)((struct o_102795c0_v21 *)(*out_ecx)), (uintptr_t)param_2, (uintptr_t)(&g_103bc858), (uintptr_t)param_1, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    uVar1 = ((uint32_t)sqParserProcessFile(-16, 0x0u, 0u, (uintptr_t)((struct o_102a1d80_0 *)(*out_ecx)), (uintptr_t)param_2, (uintptr_t)(&g_103bc858), (uintptr_t)param_1, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     ((XI_AT(-4) game_in_file_sqmdScript_a((*out_edx), &pnx_callee_ecx, out_edx)), 0u);
     *out_eax = (uint32_t)uVar1;
     return;
@@ -35,4 +35,4 @@ void sqParserProcessFile_wrapper(struct o_10279910_3 *param_1, struct o_102795c0
 #undef sqParserProcessFile
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqParserProcessFile_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a12) sqParserProcessFile_wrapper((struct o_10279910_3 *)(uintptr_t)(a0), (struct o_102795c0_v21 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define sqParserProcessFile_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a12) sqParserProcessFile_wrapper((struct o_102a1d80_0 *)(uintptr_t)(a0), (struct o_102a1d80_0 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

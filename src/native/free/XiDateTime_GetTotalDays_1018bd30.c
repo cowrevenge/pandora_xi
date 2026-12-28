@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiDateTime_GetTotalDays_1018bd30.h"
 
-uintptr_t XiDateTime_GetTotalDays(struct o_100741e0_1 *self)
+uintptr_t XiDateTime_GetTotalDays(struct o_1018bd30_0 *self)
 {
     uintptr_t ecx = self->a_0[0].f_0;
     int64_t p = ((int64_t)((int32_t)0x679024D1u)) * ((int64_t)((int32_t)ecx));
@@ -29,4 +29,4 @@ uintptr_t XiDateTime_GetTotalDays(struct o_100741e0_1 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiDateTime_GetTotalDays(a0) ((uint32_t)(uintptr_t)XiDateTime_GetTotalDays((struct o_100741e0_1 *)(uintptr_t)(a0)))
+#define XiDateTime_GetTotalDays(a0) ((uint32_t)(uintptr_t)XiDateTime_GetTotalDays((struct o_1018bd30_0 *)(uintptr_t)(a0)))

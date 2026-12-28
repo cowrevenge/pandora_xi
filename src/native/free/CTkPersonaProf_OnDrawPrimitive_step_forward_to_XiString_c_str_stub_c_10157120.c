@@ -191,7 +191,7 @@ L_101571fd: ;
         *out_eax = eax;
         *out_edx = arg1;
         pnx_esp = pnx_sp0_src - 0x24u;
-        t10 = (XiString_c_str_wrapper_a(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), arg1, arg2, 0xffffffffu, 0u, (pnx_esp - 0x14u)), 0u);
+        t10 = XiString_c_str_wrapper_a(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), arg1, arg2, 0xffffffffu, 0u, (pnx_esp - 0x14u));
         t11 = (*out_edx);
         eax = t10;
         edx = t11;

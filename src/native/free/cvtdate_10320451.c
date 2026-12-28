@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "cvtdate_10320451.h"
 
-void cvtdate(uint32_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg7, uintptr_t arg8, uintptr_t arg9, uintptr_t arg10, uintptr_t arg11, uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t arg_0xc, uintptr_t *out_edx)
+uint32_t cvtdate(uint32_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg7, uintptr_t arg8, uintptr_t arg9, uintptr_t arg10, uintptr_t arg11, uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t arg_0xc, uintptr_t *out_edx)
 {
     uintptr_t a_c;
     a_c = arg_0xc;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uintptr_t ebx;
     uintptr_t ecx;
     uintptr_t edx;
@@ -102,7 +102,7 @@ void cvtdate(uint32_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg7, uint
         g_103d2df0 = t3;
     }
     *out_edx = edx;
-    return;
+    return eax;
 L_10320570:;
     if (((int32_t)eax) < 86400000)
     {

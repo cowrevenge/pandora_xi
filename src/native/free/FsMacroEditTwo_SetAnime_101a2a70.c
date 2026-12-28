@@ -3,7 +3,7 @@
 #include "FsMacroEditTwo_SetAnime_101a2a70.h"
 #include "FsMacroContainer_setPage_101a2890.h"
 
-void FsMacroEditTwo_SetAnime(struct o_101a2a70_0 *self, uint32_t arg_0x4, uintptr_t *out_edx)
+uintptr_t FsMacroEditTwo_SetAnime(struct o_101a2a70_0 *self, uint32_t arg_0x4, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t t1;
@@ -12,10 +12,9 @@ void FsMacroEditTwo_SetAnime(struct o_101a2a70_0 *self, uint32_t arg_0x4, uintpt
     t2 = arg_0x4;
     arg_0x4 = t1;
     *out_edx = t2;
-    (XI_AT(0) FsMacroContainer_setPage((struct o_101a2890_0 *)t2, (uintptr_t)self));
-    return;
-    return;
+    return (XI_AT(0) FsMacroContainer_setPage((struct o_101a2890_0 *)t2, (uintptr_t)self));
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMacroEditTwo_SetAnime(a0, a1, a2, a3) (XI_SP(a1) FsMacroEditTwo_SetAnime((struct o_101a2a70_0 *)(uintptr_t)(a0), (a2), (uintptr_t *)(uintptr_t)(a3)))
+#define FsMacroEditTwo_SetAnime(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) FsMacroEditTwo_SetAnime((struct o_101a2a70_0 *)(uintptr_t)(a0), (a2), (uintptr_t *)(uintptr_t)(a3))))

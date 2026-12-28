@@ -17,11 +17,11 @@ void XiAtelMess_MesDecode_step_ctor_a_step_Append(uint32_t pnx_entry, struct o_1
     uint32_t edx;
     struct o_10259340_7 *t1;
     uint32_t t2;
-    uint32_t t3;
-    struct o_10003710_v50 *t4;
+    uintptr_t t3;
+    struct o_10003710_v53 *t4;
     uintptr_t t5;
-    uint32_t t6;
-    struct o_10003710_v50 *t7;
+    uintptr_t t6;
+    struct o_10003710_v53 *t7;
     uint32_t t8;
     switch (pnx_entry)
     {
@@ -59,8 +59,8 @@ E_10259351:;
     ((struct o_10259340_v11 *)eax)->f_0 = (uintptr_t)c_1033ceb8;
     *out_eax = (uintptr_t)((struct o_10259340_v11 *)eax);
     *out_edx = edx;
-    t3 = (uint32_t)((uint32_t)(DmsgText_Append((struct o_10259120_0 *)self, (struct o_10018310_3 *)((struct o_10259340_v11 *)eax), out_edx), 0u));
-    t4 = ((struct o_10003710_v50 *)(*out_ecx));
+    t3 = DmsgText_Append((struct o_10259120_0 *)self, (struct o_10018310_3 *)((struct o_10259340_v11 *)eax), out_edx);
+    t4 = ((struct o_10003710_v53 *)(*out_ecx));
     t5 = (*out_edx);
     (DmsgText_IsEmpty((uint32_t *)t4, out_eax), 0u);
     *out_esi = in_esi;
@@ -69,8 +69,8 @@ L_1025937d:;
 E_1025937d:;
     *out_eax = 0u;
     *out_edx = edx;
-    t6 = (uint32_t)((uint32_t)(DmsgText_Append((struct o_10259120_0 *)self, 0, out_edx), 0u));
-    t7 = ((struct o_10003710_v50 *)(*out_ecx));
+    t6 = DmsgText_Append((struct o_10259120_0 *)self, 0, out_edx);
+    t7 = ((struct o_10003710_v53 *)(*out_ecx));
     t8 = (uint32_t)(*out_edx);
     (DmsgText_IsEmpty((uint32_t *)t7, out_eax), 0u);
     *out_esi = in_esi;

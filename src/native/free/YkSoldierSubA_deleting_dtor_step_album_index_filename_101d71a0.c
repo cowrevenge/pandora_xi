@@ -13,7 +13,7 @@ void YkSoldierSubA_deleting_dtor_step_album_index_filename(struct o_101d71a0_0 *
     param_1->a_0[0].f_0 = (uintptr_t)c_10338608;
     if (iVar1 != 0)
     {
-        *out_eax = ((XI_AT(-4) album_index_filename(in_edi, (uint32_t)(*out_eax), 0u, 0u, out_edx)), 0u);
+        *out_eax = (XI_AT(-4) album_index_filename(in_edi, (uint32_t)(*out_eax), 0u, 0u, out_edx));
         *out_eax = XI_CALL_AT(0, (uintptr_t)c_1002c8b0, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 1u, (uintptr_t)in_edi);
         param_1->f_20 = 0;
     }

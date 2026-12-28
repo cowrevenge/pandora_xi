@@ -150,7 +150,7 @@ E_100ad361:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-    t5 = (CXiSkeletonActor_do_GetTargetableElemPos(XI_CAST(unsigned char *, arg3), arg2, eax, 0u, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t5 = (CXiSkeletonActor_do_GetTargetableElemPos(XI_CAST(unsigned char *, arg3), arg2, eax, 0u, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t5;
 E_100ad372:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x1035be18u));
@@ -179,7 +179,7 @@ E_100ad38d:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-    t12 = (Mat4_TransformCoordInPlace(XI_CAST(unsigned char *, arg3), arg1, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u), 0u);
+    t12 = Mat4_TransformCoordInPlace(XI_CAST(unsigned char *, arg3), arg1, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u);
     t13 = (*out_edx);
     eax = t12;
     edx = t13;
@@ -257,7 +257,7 @@ E_100ad441:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-    t28 = (Mat4_TransformCoordInPlace(XI_CAST(unsigned char *, arg3), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u), 0u);
+    t28 = Mat4_TransformCoordInPlace(XI_CAST(unsigned char *, arg3), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u);
     t29 = (*out_edx);
     eax = t28;
     edx = t29;

@@ -26,9 +26,9 @@ double d54;
     uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_1c;
     uint32_t loc_20;
     uint32_t loc_24;
@@ -246,7 +246,7 @@ double d54;
 E_10040670:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t1 = (uint32_t)(uintptr_t)((YmElem_GetRgbInt((uint32_t)(uintptr_t)(self), (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)((YmElem_GetRgbInt((uint32_t)(uintptr_t)(self), (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -359,7 +359,7 @@ E_10040757: ;
 E_1004075a:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t20 = (StateBlock_ApplyTSS(0u, XI_CAST(unsigned char *, 0x1047ba74u), 0x103526b8u, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t20 = (StateBlock_ApplyTSS(0u, XI_CAST(unsigned char *, 0x1047ba74u), 0x103526b8u, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     eax = t20;
@@ -410,7 +410,7 @@ E_100407ae:
     t30 = xi_ld16(self + (54));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t31 = (YmElem_GetRgbInt(0u, t30, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t31 = (YmElem_GetRgbInt(0u, t30, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t32 = (*out_edx);
     eax = t31;
     edx = t32;
@@ -459,7 +459,7 @@ E_100407fc: ;
 E_100407ff:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t38 = (StateBlock_ApplyTSS(0u, XI_CAST(unsigned char *, 0x1047ba80u), 0x10352740u, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t38 = (StateBlock_ApplyTSS(0u, XI_CAST(unsigned char *, 0x1047ba80u), 0x10352740u, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t39 = (*out_ecx);
     t40 = (*out_edx);
     eax = t38;
@@ -503,7 +503,7 @@ E_10040841: ;
 E_10040844:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t47 = (StateBlock_ApplyTSS(0u, XI_CAST(unsigned char *, 0x1047ba0cu), 0x10352848u, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t47 = (StateBlock_ApplyTSS(0u, XI_CAST(unsigned char *, 0x1047ba0cu), 0x10352848u, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t48 = (*out_ecx);
         t49 = (*out_edx);
         eax = t47;
@@ -575,7 +575,7 @@ E_10040900:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-    t65 = (uint32_t)(uintptr_t)((YmScheduler_fn_1003fce0((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t65 = (uint32_t)(uintptr_t)((YmScheduler_fn_1003fce0((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t66 = (*out_edx);
         eax = t65;
         edx = t66;
@@ -597,7 +597,7 @@ E_10040911:
             t69 = xi_ld32(XI_PTR(unsigned char *, arg_0xc) + (320));
             *out_edx = t68;
             pnx_esp = pnx_sp0_src - 0x18u;
-            t70 = (YmElem_GetRgbInt(1u, t69, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t70 = (YmElem_GetRgbInt(1u, t69, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t71 = (*out_edx);
             eax = t70;
             edx = t71;
@@ -607,7 +607,7 @@ E_10040911:
 E_10040933:
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x18u;
-            t72 = (TextureHolder_BindWarped(0u, XI_CAST(unsigned char *, eax), 1u, loc_24, loc_20, loc_1c, edi, esi, in_fswx, esi, (pnx_esp - 0x14u), loc_24, loc_20, loc_1c, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t72 = (TextureHolder_BindWarped(0u, XI_CAST(unsigned char *, eax), 1u, loc_24, loc_20, loc_1c, edi, esi, in_fswx, esi, (pnx_esp - 0x14u), loc_24, loc_20, loc_1c, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t73 = (*out_edx);
             eax = t72;
             edx = t73;
@@ -681,7 +681,7 @@ E_100409aa: ;
 E_100409ad:
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x18u;
-            t82 = (StateBlock_ApplyTSS(0u, XI_CAST(unsigned char *, 0x1047ba98u), 0x10352860u, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t82 = (StateBlock_ApplyTSS(0u, XI_CAST(unsigned char *, 0x1047ba98u), 0x10352860u, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t83 = (*out_edx);
             eax = t82;
             edx = t83;
@@ -695,7 +695,7 @@ E_10040a39:
             if ((uint8_t)eax != 0u) goto L_10040b1c;
 E_10040a41:
             pnx_esp = pnx_sp0_src - 0x18u;
-    t91 = (uint32_t)(uintptr_t)((CMoDistModelElem_IsDistortedMode((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t91 = (uint32_t)(uintptr_t)((CMoDistModelElem_IsDistortedMode((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
             t92 = (*out_edx);
             eax = t91;
             edx = t92;
@@ -705,7 +705,7 @@ E_10040a50:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x18u;
-    t93 = (uint32_t)(uintptr_t)((YmScheduler_fn_1003fce0((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t93 = (uint32_t)(uintptr_t)((YmScheduler_fn_1003fce0((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
             t94 = (*out_edx);
             eax = t93;
             edx = t94;
@@ -717,7 +717,7 @@ E_10040a57:
 E_10040a64:
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x18u;
-                t96 = (YmElem_GetRgbInt(esi + 3u, eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t96 = (YmElem_GetRgbInt(esi + 3u, eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t97 = (*out_edx);
                 edx = t97;
                 loc_28 = eax;
@@ -739,7 +739,7 @@ E_100409c8:
             if ((uint8_t)eax != 0u) goto L_10040a0e;
 E_100409cc:
             pnx_esp = pnx_sp0_src - 0x18u;
-    t84 = (uint32_t)(uintptr_t)((CMoDistModelElem_IsDistortedMode((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t84 = (uint32_t)(uintptr_t)((CMoDistModelElem_IsDistortedMode((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
             t85 = (*out_edx);
             eax = t84;
             edx = t85;
@@ -827,7 +827,7 @@ L_10040b1c: ;
 E_10040b1c:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t99 = (uint32_t)(uintptr_t)((YmScheduler_fn_1003fce0((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t99 = (uint32_t)(uintptr_t)((YmScheduler_fn_1003fce0((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t100 = (*out_ecx);
     eax = t99;
     ecx = t100;
@@ -835,7 +835,7 @@ E_10040b29:
     t101 = xi_ld16(XI_PTR(unsigned char *, eax + edi * 2u));
     *out_edx = t101;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t102 = (YmElem_GetRgbInt(esi, t101, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t102 = (YmElem_GetRgbInt(esi, t101, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t103 = (*out_edx);
     eax = t102;
     edx = t103;

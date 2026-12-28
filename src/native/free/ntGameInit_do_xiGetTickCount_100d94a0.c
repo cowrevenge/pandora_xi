@@ -15,12 +15,12 @@ uint32_t ntGameInit_do_xiGetTickCount(uint32_t arg1, uint32_t in_ebp, uint32_t i
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t cf;
     uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_4;
     uint32_t loc_8;
     uint32_t t1;

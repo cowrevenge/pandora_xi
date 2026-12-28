@@ -26,7 +26,7 @@ void YmAnmElem_fn_1003fb70(struct o_1003fb70_0 *param_1, uintptr_t *out_eax, uin
     (CMoElem_Constructor(-4, (uintptr_t)param_1, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
     param_1->f_0 = (struct o_10047520_v6 *)c_1032ac90;
     param_1->f_176 = (uint16_t)0x1c0;
-    puVar1 = (uintptr_t)(&param_1->a_1a8[0]);
+    puVar1 = (uintptr_t)(&param_1->p_1a8);
     iVar2 = 5;
     do
     {

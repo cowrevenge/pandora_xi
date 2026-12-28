@@ -116,7 +116,7 @@ E_10225998:
             *out_eax = eax;
             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-            t9 = (YkCommon_Init(eax, in_ebp, in_ebx, in_edi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t9 = (YkCommon_Init(eax, in_ebp, in_ebx, in_edi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t10 = (*out_edx);
             eax = t9;
             edx = t10;
@@ -129,7 +129,7 @@ E_102259a6:
     *out_edx = edx;
     t11 = xi_ld32(self + (104));
     pnx_esp = pnx_sp0_src - 0x4u;
-    t12 = (file_buffer_alloc_and_read(0u, XI_CAST(unsigned char *, t11), 0x20u, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), 0x20u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t12 = (file_buffer_alloc_and_read(0u, XI_CAST(unsigned char *, t11), 0x20u, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), 0x20u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     t15 = Scene_GetTableValue(0x23u, t14, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
@@ -172,7 +172,7 @@ E_102259f1:
 E_10225a12:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t23 = (KaMenuAbility_category_is_loaded((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t23 = (KaMenuAbility_category_is_loaded((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t24 = xi_ld16(XI_PTR(unsigned char *, 0x10666eacu + (XI_GLOBAL(uint8_t, 0x1066716eu)) * 2u));
     (KaMenuAbility_set_list_count_and_cursor(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t24, (uint8_t)t23, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_esi = in_esi;

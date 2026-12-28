@@ -4,11 +4,11 @@
 #include "MenuPanelsSubD_test_global_indirect_10232760.h"
 #include "recv_do_gcZoneSendQueSearch_10098fe0.h"
 
-void recv_do_gcZoneSendQueSearch_wrapper(void *self, uintptr_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t recv_do_gcZoneSendQueSearch_wrapper(void *self, uintptr_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
@@ -37,8 +37,8 @@ void recv_do_gcZoneSendQueSearch_wrapper(void *self, uintptr_t arg1, uint32_t ar
         {
             ecx = t2;
             edx = t3;
-            *out_edx = (uint32_t)edx;
-            t4 = (XI_AT(-12) recv_do_gcZoneSendQueSearch(((void *)(*out_ecx)), 1u, arg1, (uint32_t)edx, &pnx_callee_eax, out_ecx, out_edx));
+            *out_edx = edx;
+            t4 = (XI_AT(-12) recv_do_gcZoneSendQueSearch(((void *)(*out_ecx)), 1u, arg1, edx, &pnx_callee_eax, out_ecx, out_edx));
             t5 = (*out_edx);
             g_10668edc = 0u;
             eax = t4;
@@ -46,7 +46,7 @@ void recv_do_gcZoneSendQueSearch_wrapper(void *self, uintptr_t arg1, uint32_t ar
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

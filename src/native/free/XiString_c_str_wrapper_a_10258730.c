@@ -21,7 +21,7 @@ extern void XiString_c_str(uintptr_t, uintptr_t *);
 extern uintptr_t TargetMenuSubB_do_IsTypeOne(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define TargetMenuSubB_do_IsTypeOne(sp, ...) (TargetMenuSubB_do_IsTypeOne)(__VA_ARGS__)
 #endif
-void XiString_c_str_wrapper_a(struct o_10258730_0 *self, uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3)
+uint32_t XiString_c_str_wrapper_a(struct o_10258730_0 *self, uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -29,8 +29,7 @@ void XiString_c_str_wrapper_a(struct o_10258730_0 *self, uintptr_t arg4, uintptr
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t t1;
     t1 = (XiString_c_str((uintptr_t)(&self->a_c[0]), &pnx_callee_eax), pnx_callee_eax);
-    ((uint32_t)TargetMenuSubB_do_IsTypeOne(-24, arg3, arg1, arg2, arg3, arg4, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx));
-    return;
+    return ((uint32_t)TargetMenuSubB_do_IsTypeOne(-24, arg3, arg1, arg2, arg3, arg4, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx));
 }
 
 #undef XiString_c_str

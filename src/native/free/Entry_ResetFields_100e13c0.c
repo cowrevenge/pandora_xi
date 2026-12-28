@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "Entry_ResetFields_100e13c0.h"
 
-void Entry_ResetFields(struct o_100e13c0_0 *self)
+uintptr_t Entry_ResetFields(struct o_100e13c0_0 *self)
 {
     XI_ENTER
-    uint32_t eax;
+    uintptr_t eax = 0u;
     uint32_t t1;
-    if (self->f_14 != 0u)
+    if (self->f_14 != 0)
     {
         eax = self->f_14;
         t1 = self->f_18;
@@ -23,8 +23,8 @@ void Entry_ResetFields(struct o_100e13c0_0 *self)
     self->f_7b0 = (uint16_t)0u;
     self->f_7b2 = (uint16_t)2u;
     self->f_7b4 = 0u;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Entry_ResetFields(a0, a1) (XI_SP(a1) Entry_ResetFields((struct o_100e13c0_0 *)(uintptr_t)(a0)))
+#define Entry_ResetFields(a0, a1) ((uint32_t)(uintptr_t)(XI_SP(a1) Entry_ResetFields((struct o_100e13c0_0 *)(uintptr_t)(a0))))

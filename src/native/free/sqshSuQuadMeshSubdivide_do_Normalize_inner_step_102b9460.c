@@ -2,14 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshSuQuadMeshSubdivide_do_Normalize_inner_step_102b9460.h"
 
-void sqshSuQuadMeshSubdivide_do_Normalize_inner_step(uint32_t arg5, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0x4, float arg_0xc, float arg_0x10, uint32_t arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t sqshSuQuadMeshSubdivide_do_Normalize_inner_step(uint32_t arg5, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0x4, float arg_0xc, float arg_0x10, uint32_t arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d4;
     double d5;
     double d6;
     double d7;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -59,5 +59,5 @@ L_102b94d3: ;
             goto L_102b94d3;
         }
     }
-    return;
+    return (uint32_t)(eax);
 }

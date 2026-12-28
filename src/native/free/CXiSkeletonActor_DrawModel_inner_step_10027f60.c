@@ -2,14 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSkeletonActor_DrawModel_inner_step_10027f60.h"
 
-void CXiSkeletonActor_DrawModel_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t CXiSkeletonActor_DrawModel_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
     double d2;
     double d3;
     double d4;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t edi;
     uint32_t edx;
     uint32_t esi;
@@ -77,5 +77,5 @@ L_10028027: ;
         edx = edx - 1u;
         goto L_10028027;
     }
-    return;
+    return (uint32_t)(eax);
 }

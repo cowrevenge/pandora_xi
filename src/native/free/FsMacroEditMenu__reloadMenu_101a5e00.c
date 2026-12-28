@@ -15,7 +15,7 @@ void FsMacroEditMenu__reloadMenu(unsigned char *self, uint32_t in_eax, uint32_t 
 uint32_t ebp;
     uint32_t ebx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t10;
     uint32_t t2;

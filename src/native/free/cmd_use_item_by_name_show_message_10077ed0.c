@@ -37,7 +37,7 @@ uint32_t cmd_use_item_by_name_show_message(uint32_t pnx_entry, uintptr_t in_df, 
 #define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(uint32_t *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(uint32_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10077ed0_v111 *)(uintptr_t)(xi_my + (-84)))
+#define l_54 (*(struct o_10077ed0_v112 *)(uintptr_t)(xi_my + (-84)))
 #else
     uintptr_t l_70;
     uintptr_t l_6c;
@@ -46,7 +46,7 @@ uint32_t cmd_use_item_by_name_show_message(uint32_t pnx_entry, uintptr_t in_df, 
     uintptr_t l_60;
     uint32_t l_5c;
     uint32_t l_58;
-    struct o_10077ed0_v111 l_54;
+    struct o_10077ed0_v112 l_54;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -54,7 +54,7 @@ uint32_t cmd_use_item_by_name_show_message(uint32_t pnx_entry, uintptr_t in_df, 
     uintptr_t eax;
     uint32_t ebx;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = (uint32_t)in_edi;
     uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;

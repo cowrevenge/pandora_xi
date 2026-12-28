@@ -58,7 +58,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xf4u);
     xi_st32(pnx_sp0 + (-232), (uint32_t)(0x100u));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
     *out_edx = t5;
-    t6 = (KO_MapLocation_fn_1000bdb0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0x100u, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0u), 0u);
+    t6 = KO_MapLocation_fn_1000bdb0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0x100u, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0u);
     t7 = (*out_edx);
     *out_edx = t7;
     t8 = (matrix44_set_identity(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-192)))), 0u);

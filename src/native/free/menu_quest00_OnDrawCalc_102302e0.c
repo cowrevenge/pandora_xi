@@ -11,7 +11,7 @@ void menu_quest00_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t a
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -49,7 +49,7 @@ E_102302f5:
 E_102302f8:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t2 = (uint32_t)(uintptr_t)((menu_quest00_OnDrawCalc_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t2 = (uint32_t)(uintptr_t)((menu_quest00_OnDrawCalc_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t3 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t3;

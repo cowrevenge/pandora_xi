@@ -21,7 +21,7 @@ void nt_resolve_host(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uin
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_18;
     uint32_t t1;
     uint32_t t10;
@@ -124,7 +124,7 @@ E_1026ce6a:
         *out_eax = eax;
         *out_edx = arg1 + 0x4034u;
         pnx_esp = pnx_sp0_src - 0x1cu;
-        t13 = (ntTcpClient_do_perror_fragment(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-20))), arg1 + 0x4034u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+        t13 = ntTcpClient_do_perror_fragment(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-20))), arg1 + 0x4034u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf);
         t14 = (*out_ecx);
         t15 = (*out_edx);
         eax = t13;

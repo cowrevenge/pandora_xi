@@ -82,7 +82,7 @@ void sqErrorOpenLogFile(void *self, uintptr_t arg1, uint32_t in_edx, uintptr_t *
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = (uint32_t)edx;
-    t7 = ((XI_AT(-16) fn_1031201e(arg1, (uintptr_t)(&g_1034f7fc), out_eax, out_ecx, out_edx)), 0u);
+    t7 = ((XI_AT(-16) fn_1031201e(arg1, (uintptr_t)(&g_1034f7fc), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t8 = (uint32_t)(*out_ecx);
     t9 = (uint32_t)(*out_edx);
     g_109a2748 = t7;

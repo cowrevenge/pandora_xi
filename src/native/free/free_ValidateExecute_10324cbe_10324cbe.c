@@ -11,7 +11,7 @@ uint32_t free_ValidateExecute_10324cbe(uintptr_t param, uintptr_t eax, uint32_t 
     {
         *out_esi = 0u;
     }
-    uint32_t result = (uint32_t)(*out_esi) & 0xFFu;
+    uint32_t result = in_esi & 0xFFu;
     *out_esi = saved_esi;
     return result;
     return 0u;

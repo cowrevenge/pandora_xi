@@ -35,7 +35,7 @@ void sqmdModel_ptr_list_append(void *self, uintptr_t arg4, struct o_102799e0_2 *
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t10;
     uint32_t t11;
@@ -80,7 +80,7 @@ void sqmdModel_ptr_list_append(void *self, uintptr_t arg4, struct o_102799e0_2 *
     }
     *out_eax = arg2;
     t12 = sqMemPoolAlloc_wrapper(-40, arg2, (uintptr_t)(&g_103b37ec), 0x648u, 0u, 0u, in_ebx, edx, out_edx);
-    ((struct o_102799e0_v7 *)arg1->f_70)->a_0[(int32_t)((uint32_t)edi)] = t12;
+    ((struct o_102799e0_v8 *)arg1->f_70)->a_0[(int32_t)((uint32_t)edi)] = t12;
     arg1->f_74[(int32_t)((uint32_t)edi)] = arg3;
     arg1->f_78[(int32_t)((uint32_t)edi)] = arg4;
     t13 = (uint32_t)arg1->f_7c + 1u;

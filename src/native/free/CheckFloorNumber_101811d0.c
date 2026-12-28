@@ -26,7 +26,7 @@ uint32_t eax;
     *out_eax = arg1;
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t1 = (uint32_t)(uintptr_t)((VCalibrate2_fn_10181290((struct VCalibrate2 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, arg3, 0x41200000u, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), arg2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx), 0u));
+    t1 = (uint32_t)(uintptr_t)(VCalibrate2_fn_10181290((struct VCalibrate2 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, arg3, 0x41200000u, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), arg2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx));
     t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {

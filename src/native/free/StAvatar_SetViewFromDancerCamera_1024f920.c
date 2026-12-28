@@ -149,7 +149,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x12cu);
 E_1024f979:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x12cu);
-        t8 = (app_get_projection_matrix((uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t8 = (app_get_projection_matrix((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t9 = (XI_GLOBAL(uint32_t, 0x1099d200u));
         esi = t8;
         edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-204));
@@ -297,7 +297,7 @@ E_1024fa9b:
         t41 = (*out_edx);
         *out_edx = t41;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x12cu);
-        t42 = (app_get_view_matrix((uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t42 = (app_get_view_matrix((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t43 = (*out_edx);
         xi_st32(pnx_sp0 + (-304), (uint32_t)(t42));
         xi_st32(pnx_sp0 + (-308), (uint32_t)(2u));

@@ -34,7 +34,7 @@ uintptr_t NetCellFont_InitTextLayout(struct o_1012a360_0 *self, uintptr_t in_edx
     *out_eax = 0u;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-8) Font_GetCharWidthAt((uintptr_t)((struct o_1012a360_0 *)(*out_ecx)), (uintptr_t)(&g_1036f120), (uintptr_t)(&g_1036f120), out_ecx, out_edx)), 0u);
+    t1 = (XI_AT(-8) Font_GetCharWidthAt((uintptr_t)((struct o_1012a360_0 *)(*out_ecx)), (uintptr_t)(&g_1036f120), (uintptr_t)(&g_1036f120), out_ecx, out_edx));
     t2 = (uintptr_t)((struct o_1012a360_0 *)(*out_ecx));
     t3 = (*out_edx);
     self->f_4 = (uint16_t)((uint16_t)t1);

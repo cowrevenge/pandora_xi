@@ -24,8 +24,8 @@ uintptr_t scanf_is_digit(void *self, uintptr_t arg1, uintptr_t in_ebp, uintptr_t
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t eax;
-    uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t edx = in_edx;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     if (((int32_t)g_103d023c) <= 1)

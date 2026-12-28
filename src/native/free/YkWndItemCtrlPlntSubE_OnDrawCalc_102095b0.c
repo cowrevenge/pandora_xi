@@ -5,7 +5,7 @@
 #include "XiEvent_CodeDeliveryBox_touch_globals_helper_10014d60.h"
 #include "gcItemStackSet_100ec080.h"
 
-void YkWndItemCtrlPlntSubE_OnDrawCalc(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndItemCtrlPlntSubE_OnDrawCalc(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -14,7 +14,7 @@ void YkWndItemCtrlPlntSubE_OnDrawCalc(unsigned char *self, uint32_t in_ebp, uint
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     int64_t q6;
@@ -102,5 +102,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

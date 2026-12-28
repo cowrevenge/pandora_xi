@@ -52,7 +52,7 @@ void CTkMoneyCtrl_CTkMoneyCtrl_OnDrawPrimitive(struct o_101409f0_0 *self, uintpt
 #define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_n8653 *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_n8705 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
 #else
     uintptr_t l_68;
@@ -75,7 +75,7 @@ void CTkMoneyCtrl_CTkMoneyCtrl_OnDrawPrimitive(struct o_101409f0_0 *self, uintpt
     uint32_t l_24;
     uintptr_t l_20;
     uintptr_t l_1c;
-    struct o_n8653 l_18;
+    struct o_n8705 l_18;
     uint32_t l_14;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
@@ -89,8 +89,8 @@ void CTkMoneyCtrl_CTkMoneyCtrl_OnDrawPrimitive(struct o_101409f0_0 *self, uintpt
     uintptr_t eax;
     uintptr_t ebx;
     uintptr_t ecx;
-    uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edi = in_edi;
+    uintptr_t edx = in_edx;
     uint32_t of;
     uint32_t pf;
     int64_t q7;

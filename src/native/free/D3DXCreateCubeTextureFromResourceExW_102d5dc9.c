@@ -25,7 +25,7 @@ uintptr_t D3DXCreateCubeTextureFromResourceExW(uint32_t arg4, uint32_t arg5, uin
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n9194 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_n9245 *)(uintptr_t)(xi_my + (-16)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_4c;
@@ -43,14 +43,14 @@ uintptr_t D3DXCreateCubeTextureFromResourceExW(uint32_t arg4, uint32_t arg5, uin
     uint32_t l_1c;
     uint32_t l_18;
     uintptr_t l_14;
-    struct o_n9194 l_10;
+    struct o_n9245 l_10;
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
@@ -59,7 +59,7 @@ uintptr_t D3DXCreateCubeTextureFromResourceExW(uint32_t arg4, uint32_t arg5, uin
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
     l_4 = in_ebp;
@@ -102,7 +102,7 @@ uintptr_t D3DXCreateCubeTextureFromResourceExW(uint32_t arg4, uint32_t arg5, uin
         l_4c = arg1;
         *out_eax = eax;
         *out_edx = edx;
-        t7 = (D3DXCreateCubeTextureFromFileInMemoryEx(arg1, t6, t5, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14, eax, ecx, edx), 0u);
+        t7 = D3DXCreateCubeTextureFromFileInMemoryEx(arg1, t6, t5, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14, eax, ecx, edx);
         t8 = (*out_edx);
         eax = t7;
         edx = t8;

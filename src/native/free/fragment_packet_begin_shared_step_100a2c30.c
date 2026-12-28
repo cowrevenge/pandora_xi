@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "fragment_packet_begin_shared_step_100a2c30.h"
 
-uintptr_t fragment_packet_begin_shared_step(struct o_100a2c30_0 *self, uintptr_t arg1, uint32_t in_ebx)
+uintptr_t fragment_packet_begin_shared_step(struct o_100a2c30_0 *self, uintptr_t arg1, uintptr_t in_ebx)
 {
     uintptr_t eax;
     uint32_t ebx;
@@ -24,7 +24,7 @@ uintptr_t fragment_packet_begin_shared_step(struct o_100a2c30_0 *self, uintptr_t
         goto L_100a2c67;
     }
     edx = (edx & 0xffffff00u) | ((struct o_100a2c30_1 *)arg1)->f_4;
-    ebx = (in_ebx & 0xffffff00u) | self->f_58;
+    ebx = ((uint32_t)in_ebx & 0xffffff00u) | self->f_58;
     if (((struct o_100a2c30_1 *)arg1)->f_6 != self->f_5a)
     {
         eax = arg1;
@@ -44,4 +44,4 @@ L_100a2c67:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fragment_packet_begin_shared_step(a0, a1, a2) ((uint32_t)(uintptr_t)fragment_packet_begin_shared_step((struct o_100a2c30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2)))
+#define fragment_packet_begin_shared_step(a0, a1, a2) ((uint32_t)(uintptr_t)fragment_packet_begin_shared_step((struct o_100a2c30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

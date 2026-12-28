@@ -104,7 +104,7 @@ void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors(struct o_101fe650
     esi = 0u;
 L_101fe900:;
     *out_edx = edx;
-    t10 = (menu_bluinven_fn_101fda20(g_10663aac, (uint32_t)esi, out_eax), 0u);
+    t10 = (menu_bluinven_fn_101fda20(g_10663aac, (uint32_t)esi, out_eax), (*out_eax));
     t11 = (*out_edx);
     if (t10 == 0xffffu)
     {
@@ -114,7 +114,7 @@ L_101fe900:;
     {
         eax = t10;
         edx = t11;
-        *out_eax = (uint32_t)((uint32_t)(YkWndTrackMenu_do_Set(-24, (uintptr_t)self, eax, 0x80509050u, 0xffffffffu, edx, out_eax, out_ecx, out_edx), 0u));
+        *out_eax = (YkWndTrackMenu_do_Set(-24, (uintptr_t)self, eax, 0x80509050u, 0xffffffffu, edx, out_eax, out_ecx, out_edx), (*out_eax));
         t12 = (*out_edx);
         edx = t12;
     }

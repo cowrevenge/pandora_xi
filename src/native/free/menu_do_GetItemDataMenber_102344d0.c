@@ -27,7 +27,7 @@ extern uintptr_t menu_button_draw_text_shadow(uintptr_t, uintptr_t, uintptr_t, u
 extern uintptr_t CTkItemData_GetItemDataMenber(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkItemData_GetItemDataMenber(sp, ...) (CTkItemData_GetItemDataMenber)(__VA_ARGS__)
 #endif
-void menu_do_GetItemDataMenber(uintptr_t self, struct o_1022f5c0_1 *arg1, uint32_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
+uintptr_t menu_do_GetItemDataMenber(uintptr_t self, struct o_1022f5c0_1 *arg1, uint32_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -36,15 +36,15 @@ void menu_do_GetItemDataMenber(uintptr_t self, struct o_1022f5c0_1 *arg1, uint32
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
-    struct o_102341b0_v5 *ecx;
+    uintptr_t eax = 0u;
+    struct o_102341b0_v6 *ecx;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     struct o_102344d0_v25 *t4;
     uintptr_t t5;
-    struct o_10233dc0_v31 *t6;
+    struct o_10233dc0_v33 *t6;
     if (g_10668ed4 != 0)
     {
         ecx = g_10668ed4;
@@ -69,13 +69,13 @@ void menu_do_GetItemDataMenber(uintptr_t self, struct o_1022f5c0_1 *arg1, uint32
                     if (((uintptr_t *)eax)[(int32_t)arg2] != 0)
                     {
                         eax = ((uintptr_t *)eax)[(int32_t)arg2];
-                        t6 = ((struct o_10233dc0_v31 *)CTkItemData_GetItemDataMenber(-8, 0x0u, g_10621808, eax, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                        t6 = ((struct o_10233dc0_v33 *)CTkItemData_GetItemDataMenber(-8, 0x0u, g_10621808, eax, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                         if (t6 != 0)
                         {
                             eax = (uintptr_t)t6;
-                            if (((struct o_10233dc0_v31 *)eax)->f_14c8 != 0u)
+                            if (((struct o_10233dc0_v33 *)eax)->f_14c8 != 0u)
                             {
-                                eax = ((struct o_10233dc0_v31 *)eax)->f_14c8;
+                                eax = ((struct o_10233dc0_v33 *)eax)->f_14c8;
                                 ((uint32_t)menu_button_draw_text_shadow(-20, (uintptr_t)arg1, 0x10u, 0u, eax, arg3, 0u));
                             }
                         }
@@ -84,11 +84,11 @@ void menu_do_GetItemDataMenber(uintptr_t self, struct o_1022f5c0_1 *arg1, uint32
             }
         }
     }
-    return;
+    return eax;
 }
 
 #undef menu_button_draw_text_shadow
 #undef CTkItemData_GetItemDataMenber
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_do_GetItemDataMenber(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a9) menu_do_GetItemDataMenber((uintptr_t)(uintptr_t)(a0), (struct o_1022f5c0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10)))
+#define menu_do_GetItemDataMenber(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a9) menu_do_GetItemDataMenber((uintptr_t)(uintptr_t)(a0), (struct o_1022f5c0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10))))

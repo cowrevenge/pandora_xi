@@ -85,7 +85,7 @@ E_101d604f:
     *out_eax = in_eax;
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (YkMyroom_YkMyroom_IsRent((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (YkMyroom_YkMyroom_IsRent((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_ecx);
     if (arg1 != xi_ld32(XI_PTR(unsigned char *, t2) + (56)))
     {
@@ -113,7 +113,7 @@ E_101d6072:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t3 = (YkMyroom_fn_100f1080((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (YkMyroom_fn_100f1080((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 != 0u)
@@ -146,7 +146,7 @@ E_101d6084:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t9 = (gm_debug_prefix_wrapper((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (gm_debug_prefix_wrapper((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if ((uint8_t)t9 == 0u)
@@ -203,7 +203,7 @@ E_101d60c1:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t14 = (gcConfInvisGet((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (gcConfInvisGet((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     if ((uint8_t)t14 == 0u)

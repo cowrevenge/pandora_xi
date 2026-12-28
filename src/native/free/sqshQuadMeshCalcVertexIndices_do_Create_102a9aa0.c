@@ -57,7 +57,7 @@ E_102a9aaf:
         *out_edx = in_edx;
         t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-        t2 = (SqVtx_Create((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (SqVtx_Create((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t3 = (*out_edx);
         t4 = arg_0x14;
         xi_st32(XI_PTR(unsigned char *, t2) + (20), (uint32_t)(t4));

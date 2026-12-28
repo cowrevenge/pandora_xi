@@ -3,7 +3,7 @@
 #include "AfterimageTask_Destructor_10060010.h"
 #include "CMoTask_Destructor_100747c0.h"
 
-uintptr_t AfterimageTask_Destructor(struct o_10060010_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t AfterimageTask_Destructor(struct o_10060010_0 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -13,7 +13,7 @@ uintptr_t AfterimageTask_Destructor(struct o_10060010_0 *self, uint32_t arg1, ui
     struct o_100030c0_v5 *t10;
     uintptr_t t11;
     uintptr_t t12;
-    uint32_t t13;
+    uintptr_t t13;
     uint32_t t14;
     uintptr_t t15;
     uintptr_t t16;
@@ -90,7 +90,7 @@ uintptr_t AfterimageTask_Destructor(struct o_10060010_0 *self, uint32_t arg1, ui
         g_1047bf1c = 0u;
     }
     *out_eax = eax;
-    t13 = (uint32_t)((uint32_t)((XI_AT(-12) CMoTask_Destructor((uintptr_t)self, eax, out_edx)), 0u));
+    t13 = (XI_AT(-12) CMoTask_Destructor((uintptr_t)self, eax, out_edx));
     t14 = (uint32_t)(*out_ecx);
     t15 = (*out_edx);
     if (!(arg1 & 1u))
@@ -113,4 +113,4 @@ uintptr_t AfterimageTask_Destructor(struct o_10060010_0 *self, uint32_t arg1, ui
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define AfterimageTask_Destructor(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) AfterimageTask_Destructor((struct o_10060010_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
+#define AfterimageTask_Destructor(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) AfterimageTask_Destructor((struct o_10060010_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

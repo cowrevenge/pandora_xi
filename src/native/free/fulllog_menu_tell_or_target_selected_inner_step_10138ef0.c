@@ -10,7 +10,7 @@ uint32_t fulllog_menu_tell_or_target_selected_inner_step(uintptr_t self, uintptr
     uintptr_t ecx;
     uint32_t edx;
     uintptr_t esi;
-    if (((struct o_10138ef0_0 *)self)->f_1c == ((struct o_100057d0_v233 *)((struct o_10138ef0_0 *)self)->f_50)->f_8)
+    if (((struct o_10138ef0_0 *)self)->f_1c == ((struct o_100057d0_v235 *)((struct o_10138ef0_0 *)self)->f_50)->f_8)
     {
         eax = ((struct o_10138ef0_0 *)self)->f_50;
         goto L_10138f00;
@@ -18,7 +18,7 @@ uint32_t fulllog_menu_tell_or_target_selected_inner_step(uintptr_t self, uintptr
     eax = ((struct o_10138ef0_0 *)self)->f_50;
     return (uint32_t)eax & 0xffffff00u;
 L_10138f00:;
-    if (((struct o_10138ef0_0 *)self)->f_20 == ((struct o_100057d0_v233 *)eax)->f_c)
+    if (((struct o_10138ef0_0 *)self)->f_20 == ((struct o_100057d0_v235 *)eax)->f_c)
     {
         edx = ((struct o_10138ef0_0 *)self)->f_20;
         goto L_10138f0e;

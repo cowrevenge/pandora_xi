@@ -1,24 +1,42 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cbbe0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cbbe0 */
+#define XI_TYPED
 #include "CTkItemData_do_GetItemDataMenber_inner_step_101cbbe0.h"
 #include "CTkItemData_do_GetItemDataMenber_inner_step_inner_step_101cbb80.h"
 
-uint32_t CTkItemData_do_GetItemDataMenber_inner_step(uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4)
+uintptr_t CTkItemData_do_GetItemDataMenber_inner_step(uintptr_t arg2, uintptr_t in_edx, uintptr_t arg_0x4)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    if (arg_0x4 == 0u) goto L_101cbc07;
-    ecx = arg_0x4;
-    if ((int32_t)xi_ld16(XI_PTR(unsigned char *, ecx) + (0)) < 513) goto L_101cbc07;
-    eax = xi_ld16(XI_PTR(unsigned char *, ecx) + (0));
-    if ((int32_t)eax > 515) goto L_101cbc07;
-    arg_0x4 = (uint32_t)(ecx + 0x10u);
-    xi_st32(pnx_sp0 + 4u, ecx + 0x10u);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    return CTkItemData_do_GetItemDataMenber_inner_step_inner_step(ecx + 0x10u, in_edx);
-L_101cbc07: ;
+    XI_ENTER
+#ifdef XI_STACK
+#define a_4 (*(uintptr_t *)(uintptr_t)(xi_my + (4)))
+#else
+    uintptr_t a_4;
+    a_4 = arg_0x4;
+#endif
+    uint32_t eax;
+    struct o_101cbbe0_3 *ecx;
+    if (((struct o_101cbbe0_3 *)arg_0x4) == 0)
+    {
+        goto L_101cbc07;
+    }
+    ecx = ((struct o_101cbbe0_3 *)arg_0x4);
+    if (((int32_t)ecx->f_0) < 513)
+    {
+        goto L_101cbc07;
+    }
+    eax = ecx->f_0;
+    if (((int32_t)eax) > 515)
+    {
+        goto L_101cbc07;
+    }
+    arg_0x4 = (uintptr_t)(&ecx->p_10);
+    a_4 = (uintptr_t)(&ecx->p_10);
+    return CTkItemData_do_GetItemDataMenber_inner_step_inner_step((struct o_101cbb80_0 *)(&ecx->p_10), in_edx);
+L_101cbc07:;
     return arg2;
     return eax;
 }
+
+#undef a_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkItemData_do_GetItemDataMenber_inner_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) CTkItemData_do_GetItemDataMenber_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3))))

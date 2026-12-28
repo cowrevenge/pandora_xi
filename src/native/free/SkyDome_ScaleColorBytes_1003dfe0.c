@@ -9,7 +9,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void SkyDome_ScaleColorBytes(struct o_1003df90_0 *self, uint32_t *arg1, uint32_t in_edx, uint32_t in_fswx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t SkyDome_ScaleColorBytes(struct o_1003df90_0 *self, uint32_t *arg1, uint32_t in_edx, uint32_t in_fswx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -21,7 +21,7 @@ void SkyDome_ScaleColorBytes(struct o_1003df90_0 *self, uint32_t *arg1, uint32_t
     double d2;
     double d6;
     double d9;
-    uint32_t eax;
+    uintptr_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t loc_8;
@@ -62,8 +62,8 @@ void SkyDome_ScaleColorBytes(struct o_1003df90_0 *self, uint32_t *arg1, uint32_t
     if (!(d6 < ((double)g_103295d8)))
     {
         ecx = t5;
-        loc_8 = (l_8 & 0xff00ffffu) | (((uint8_t)eax) << 0x10u);
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d6, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
+        loc_8 = (l_8 & 0xff00ffffu) | (((uint8_t)((uint32_t)eax)) << 0x10u);
+        eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw(d6, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
         x0 = d6;
         *out_ecx = ecx;
         xi_fpush(pnx_st, pnx_top, x0);
@@ -75,7 +75,7 @@ void SkyDome_ScaleColorBytes(struct o_1003df90_0 *self, uint32_t *arg1, uint32_t
     else
     {
         ecx = t5;
-        loc_8 = (l_8 & 0xff00ffffu) | (((uint8_t)eax) << 0x10u);
+        loc_8 = (l_8 & 0xff00ffffu) | (((uint8_t)((uint32_t)eax)) << 0x10u);
         x0 = d6;
         eax = 0u;
     }
@@ -83,8 +83,8 @@ void SkyDome_ScaleColorBytes(struct o_1003df90_0 *self, uint32_t *arg1, uint32_t
     if (!(d9 < ((double)g_103295d8)))
     {
         edx = self->f_0;
-        loc_8 = (loc_8 & 0xffff00ffu) | (((uint8_t)eax) << 8u);
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d9, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
+        loc_8 = (loc_8 & 0xffff00ffu) | (((uint8_t)((uint32_t)eax)) << 8u);
+        eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw(d9, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
         x0 = d9;
         *out_ecx = ecx;
         *out_edx = edx;
@@ -99,7 +99,7 @@ void SkyDome_ScaleColorBytes(struct o_1003df90_0 *self, uint32_t *arg1, uint32_t
     else
     {
         edx = self->f_0;
-        loc_8 = (loc_8 & 0xffff00ffu) | (((uint8_t)eax) << 8u);
+        loc_8 = (loc_8 & 0xffff00ffu) | (((uint8_t)((uint32_t)eax)) << 8u);
         x0 = d9;
         eax = 0u;
     }
@@ -115,17 +115,17 @@ void SkyDome_ScaleColorBytes(struct o_1003df90_0 *self, uint32_t *arg1, uint32_t
     loc_8 = (loc_8 & 0xffffff00u) | ((uint8_t)eax);
     x0 = d14;
     *arg1 = (uint32_t)(loc_8 & 0xffffffu);
-    return;
+    return eax;
 L_1003e0b2:;
     xi_fpush(pnx_st, pnx_top, x0);
     t15 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
     t16 = (loc_8 & 0xffffffu) | (((uint8_t)t15) << 0x18u);
     *arg1 = t16;
-    return;
+    return eax;
 }
 
 #undef free_ftol_10311c6c
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SkyDome_ScaleColorBytes(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a4) SkyDome_ScaleColorBytes((struct o_1003df90_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define SkyDome_ScaleColorBytes(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a4) SkyDome_ScaleColorBytes((struct o_1003df90_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

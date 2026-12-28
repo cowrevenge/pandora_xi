@@ -21,13 +21,13 @@ uint32_t sqimTM2LoadFile(uint32_t pnx_entry, unsigned char *self, uint32_t arg1,
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x98u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_5c;
     uint32_t loc_64;
     uint32_t loc_68;
@@ -218,7 +218,7 @@ E_102a652c:
         xi_st32(pnx_sp0 + (-116), (uint32_t)(esi));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x68u;
-        t8 = (fn_10313de9(esi, ebx, edi, esi, in_zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (fn_10313de9(esi, ebx, edi, esi, in_zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t9 = (*out_edx);
         if ((int32_t)(0x80u - t8) <= 0)
         {
@@ -645,7 +645,7 @@ E_102a6792:
     *out_ecx = t73;
     *out_edx = t74;
     pnx_esp = pnx_sp0_src - 0x48u;
-    t75 = (SqimImage_in_file_sqimImage_b(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0u, ebp, ebx, edi, edx, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t75 = (SqimImage_in_file_sqimImage_b(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0u, ebp, ebx, edi, edx, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t76 = (*out_ecx);
     t77 = (*out_edx);
     if (ebp == 0u)
@@ -662,7 +662,7 @@ E_102a67a9:
     xi_st32(pnx_sp0 + (-124), (uint32_t)(arg1));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x60u;
-    t78 = (sqimTM2Composite(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, ebp, eax, ebp, ebx, edi, edx, esi, edi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t78 = (sqimTM2Composite(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, ebp, eax, ebp, ebx, edi, edx, esi, edi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     *out_ebx = xi_ld32(pnx_sp0 + (-100));
     *out_esi = xi_ld32(pnx_sp0 + (-108));
     *out_edi = xi_ld32(pnx_sp0 + (-112));

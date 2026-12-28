@@ -6,7 +6,7 @@ void CBasePin_NonDelegatingRelease(uint32_t in_edx, uintptr_t arg_0x4)
 {
     XI_ENTER
     uintptr_t t1;
-    t1 = ((struct o_100722c0_v179 *)arg_0x4)->f_28 + 0xcu;
+    t1 = ((struct o_100722c0_v180 *)arg_0x4)->f_28 + 0xcu;
     arg_0x4 = t1;
     (void)XI_CALL_AT(0, (uintptr_t)(*((struct o_100030c0_v5 **)t1))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)(*((struct o_100030c0_v5 **)t1)), (uintptr_t)in_edx);
     return;

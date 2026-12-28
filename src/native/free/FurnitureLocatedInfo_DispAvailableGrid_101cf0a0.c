@@ -48,7 +48,7 @@ uint32_t FurnitureLocatedInfo_DispAvailableGrid(struct o_101cf0a0_0 *self, uintp
     struct o_101cf0a0_6 *t2;
     uintptr_t t3;
     uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -69,9 +69,9 @@ uint32_t FurnitureLocatedInfo_DispAvailableGrid(struct o_101cf0a0_0 *self, uintp
     return ((uint32_t)t4 & 0xffffff00u) | (self->a_1042[(int32_t)((uint32_t)t4)].f_0 == 4u);
 L_101cf0d3:;
     *out_edx = edx;
-    t5 = (uint32_t)(YkFurniture_GetY((struct o_101cead0_0 *)ecx, &pnx_callee_eax), pnx_callee_eax);
+    t5 = (YkFurniture_GetY((struct o_101cead0_0 *)ecx, &pnx_callee_eax), pnx_callee_eax);
     t6 = (*out_edx);
-    if (t5 != 0u)
+    if (t5 != 0)
     {
         edx = t6;
         loc_c = 2u;

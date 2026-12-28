@@ -10,9 +10,9 @@
 #else
 extern uintptr_t YkMyroom_SetJobChange(uintptr_t);
 #endif
-void CTkMenuData_menu_frames(struct o_1011b910_0 *self, struct o_1011b910_1 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t CTkMenuData_menu_frames(struct o_1011b910_0 *self, struct o_1011b910_1 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -156,7 +156,7 @@ void CTkMenuData_menu_frames(struct o_1011b910_0 *self, struct o_1011b910_1 *arg
     self->f_20 = (uint16_t)arg1->f_2;
     self->f_24 = (uint16_t)((uint16_t)arg2);
     self->f_22 = (uint16_t)((uint16_t)arg3);
-    return;
+    return eax;
 }
 
 #undef YkMyroom_SetJobChange

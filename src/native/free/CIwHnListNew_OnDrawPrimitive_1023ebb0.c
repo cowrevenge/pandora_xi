@@ -55,10 +55,10 @@ void CIwHnListNew_OnDrawPrimitive(uint32_t pnx_entry, struct o_1023ebb0_1 *self,
     uintptr_t pnx_callee_edi = 0u;
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t edx;
     struct o_1012aa30_3 *t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
@@ -68,7 +68,7 @@ void CIwHnListNew_OnDrawPrimitive(uint32_t pnx_entry, struct o_1023ebb0_1 *self,
     switch (pnx_entry)
     {
         case 1:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             edx = (uint32_t)(*out_edx);
             in_edi = l_10;
             in_esi = l_c;
@@ -76,7 +76,7 @@ void CIwHnListNew_OnDrawPrimitive(uint32_t pnx_entry, struct o_1023ebb0_1 *self,
             *out_esi = l_c;
             goto E_1023ebdf;
         case 2:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             edx = (uint32_t)(*out_edx);
             in_edi = l_10;
             in_esi = l_c;
@@ -96,7 +96,7 @@ E_1023ebb0:;
     l_4 = (uint16_t)0u;
     l_2 = (uint16_t)0u;
     *out_edx = in_edx;
-    t2 = (CTkMenuCtrlData_GetWindowLocate(-24, (uintptr_t)t1, (uintptr_t)(&l_8), 0u, (uintptr_t)(&l_8), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, out_edx), 0u);
+    t2 = (CTkMenuCtrlData_GetWindowLocate(-24, (uintptr_t)t1, (uintptr_t)(&l_8), 0u, (uintptr_t)(&l_8), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, out_edx), (*out_eax));
     t3 = (*out_edx);
     if (self->f_18 == 0u)
     {

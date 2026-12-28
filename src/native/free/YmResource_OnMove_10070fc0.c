@@ -20,7 +20,7 @@ uintptr_t YmResource_OnMove(struct o_10070fc0_0 *self, uint32_t in_edx, uintptr_
     XI_ENTER
     uintptr_t eax;
     uintptr_t edx;
-    struct o_10070fc0_v1 *t1;
+    struct o_10062ed0_10 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t2;

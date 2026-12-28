@@ -125,7 +125,7 @@ E_100bd1b9:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t4 = (XiEvent_XiEvent_return_this(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t4 = (XiEvent_XiEvent_return_this(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         eax = t4;

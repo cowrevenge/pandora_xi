@@ -21,7 +21,7 @@ void KaComDataBuf_deleting_dtor(struct x_KaMenuMagicSel *param_1, uint32_t param
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (KaComDataBuf_dtor(-4, (uintptr_t)param_1, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    *out_eax = (KaComDataBuf_dtor(-4, (uintptr_t)param_1, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
     if ((param_2 & 1) != 0)
     {
         *out_eax = (XI_AT(-8) operator_delete(in_esi, out_eax, &pnx_callee_ecx));

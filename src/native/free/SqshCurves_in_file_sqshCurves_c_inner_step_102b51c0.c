@@ -44,7 +44,7 @@ uint32_t SqshCurves_in_file_sqshCurves_c_inner_step(uint32_t pnx_entry, uint32_t
     double d4;
     double d6;
     double d9;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_4;
     uint32_t loc_c;
     uintptr_t t1;

@@ -28,18 +28,18 @@ void FsCSKLogic_getSelectShapeRow(struct o_10191960_0 *param_1, uintptr_t *out_e
             *out_eax = 0x0;
             return;
         case 0x20:
-            *out_eax = (uintptr_t)(&g_10379450.a_0[(int32_t)((int32_t)param_1->f_14)]);
+            *out_eax = (uintptr_t)(&((struct o_10379450 *)&g_10379448.a_8[0])->a_0[(int32_t)((int32_t)param_1->f_14)]);
             return;
         case 0x21:
-            *out_eax = (uintptr_t)(&g_10379660.a_0[(int32_t)((int32_t)param_1->f_14)]);
+            *out_eax = (uintptr_t)(&((struct o_10379660 *)&g_10379658.a_8[0])->a_0[(int32_t)((int32_t)param_1->f_14)]);
             return;
         case 0x22:
-            *out_eax = (uintptr_t)(&g_10379240.a_0[(int32_t)((int32_t)param_1->f_14)]);
+            *out_eax = (uintptr_t)(&((struct o_10379240 *)&g_10379238.a_8[0])->a_0[(int32_t)((int32_t)param_1->f_14)]);
             return;
     }
     if (((int32_t)param_1->f_c) == 0)
     {
-        *out_eax = (uintptr_t)(&g_103786d0.a_0[(int32_t)((int32_t)param_1->f_14)]);
+        *out_eax = (uintptr_t)(&((struct o_103786d0 *)&g_103785ec.a_e4[0])->a_0[(int32_t)((int32_t)param_1->f_14)]);
         return;
     }
     *out_eax = (uintptr_t)(&g_103788b0.a_0[(int32_t)((int32_t)param_1->f_14)]);

@@ -15,7 +15,7 @@ double d10;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_20;
     uint32_t loc_24;
@@ -224,7 +224,7 @@ E_101ee896:
         t22 = arg_0x4;
         *out_eax = t20;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-        t23 = (menu_cnqframe_fn_101ee650(XI_PTRP(struct menu_cnqframe *, self), t22, ebx, t21, t20, ebp, 0u, ebx, 0u, edx, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t23 = (menu_cnqframe_fn_101ee650(XI_PTRP(struct menu_cnqframe *, self), t22, ebx, t21, t20, ebp, 0u, ebx, 0u, edx, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         eax = t23;
     }
 E_101ee8b0:
@@ -262,7 +262,7 @@ E_101ee8e9:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t30 = (menu_cnqframe_fn_101ee650(XI_PTRP(struct menu_cnqframe *, self), loc_34, loc_30, loc_2c, loc_28, loc_24, loc_20, ebx, 0u, edx, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t30 = (menu_cnqframe_fn_101ee650(XI_PTRP(struct menu_cnqframe *, self), loc_34, loc_30, loc_2c, loc_28, loc_24, loc_20, ebx, 0u, edx, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t31 = (*out_ecx);
     t32 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, ebp) + (5)) == 0u)

@@ -35,8 +35,8 @@ uintptr_t game_do_sqshIndex_BuildSpatialGrid(uint32_t pnx_entry, uint32_t in_ebp
     uint32_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
-    uint32_t edx;
-    uintptr_t esi;
+    uint32_t edx = in_edx;
+    uintptr_t esi = in_esi;
     uintptr_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -282,13 +282,13 @@ E_102b62c0:;
     }
 E_102b62ea:;
     ((struct o_10259280_v17 *)esi)->f_c = eax;
-    if (((struct o_102b62c0_v95 *)ebp)->f_4c == 0u)
+    if (((struct o_102b62c0_v97 *)ebp)->f_4c == 0u)
     {
         goto L_102b635f;
     }
-    eax = ((struct o_102b62c0_v95 *)ebp)->f_4c;
+    eax = ((struct o_102b62c0_v97 *)ebp)->f_4c;
 E_102b62f4:;
-    t7 = ((struct o_102b62c0_v97 *)ebp)->f_44;
+    t7 = ((struct o_102b62c0_v99 *)ebp)->f_44;
     arg_0x4 = 0u;
     if (((int32_t)t7) <= 0)
     {
@@ -317,7 +317,7 @@ E_102b630b:;
     XI_CALL_AT(-36, (uintptr_t)c_102ba9d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)esi, (uintptr_t)((uint32_t)((uint32_t)(ebx + 1u))), (uintptr_t)t15, (uintptr_t)esi, (uintptr_t)ebx, (uintptr_t)t13, (uintptr_t)esi);
     t16 = (uint32_t)(*out_edx);
     t17 = (uint32_t)arg_0x4 + 1u;
-    t18 = ((struct o_102b62c0_v97 *)ebp)->f_44;
+    t18 = ((struct o_102b62c0_v99 *)ebp)->f_44;
     t19 = arg_0x4;
     arg_0x4 = t17;
     if (((int32_t)((uint32_t)t19 + 1u)) < ((int32_t)t18))
@@ -337,7 +337,7 @@ E_102b6358:;
     return esi;
 L_102b635f:;
 E_102b635f:;
-    if (((int32_t)((struct o_102b62c0_v97 *)ebp)->f_44) > 0)
+    if (((int32_t)((struct o_102b62c0_v99 *)ebp)->f_44) > 0)
     {
     E_102b6364:;
         ebx = 0u;
@@ -365,7 +365,7 @@ E_102b635f:;
         XI_CALL_AT(-36, (uintptr_t)c_102ba9d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)esi, (uintptr_t)((uint32_t)((uint32_t)((uint32_t)edi + 1u))), (uintptr_t)((uint32_t)((uint32_t)((uint32_t)edi + 1u))), (uintptr_t)esi, (uintptr_t)edi, (uintptr_t)edi, (uintptr_t)esi);
         t27 = (*out_ecx);
         t28 = (uint32_t)(*out_edx);
-        if (((int32_t)(ebx + 1u)) < ((int32_t)((struct o_102b62c0_v97 *)ebp)->f_44))
+        if (((int32_t)(ebx + 1u)) < ((int32_t)((struct o_102b62c0_v99 *)ebp)->f_44))
         {
             ecx = t27;
             edx = t28;

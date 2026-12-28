@@ -13,16 +13,16 @@ void CBaseList_AddTailI(uint32_t pnx_entry, struct o_10269cb0_1 *self, uintptr_t
 #endif
     uintptr_t eax;
     uintptr_t ecx;
-    struct o_10265e80_v20 *t1;
+    struct o_10269cb0_v20 *t1;
     uint32_t t2;
-    struct o_101c5930_1 *t3;
+    struct o_10017520_4 *t3;
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10269c30_v5 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10269cb0_7 *)(*out_eax));
             ecx = (uintptr_t)((struct o_1010b6d0_v19 *)(*out_ecx));
             in_edx = (*out_edx);
             self = machine_esi;
@@ -30,7 +30,7 @@ void CBaseList_AddTailI(uint32_t pnx_entry, struct o_10269cb0_1 *self, uintptr_t
             *out_esi = l_4;
             goto E_10269cba;
         case 2:
-            eax = (uintptr_t)((struct o_10269c30_v5 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10269cb0_7 *)(*out_eax));
             ecx = (uintptr_t)((struct o_1010b6d0_v19 *)(*out_ecx));
             in_edx = (*out_edx);
             self = machine_esi;
@@ -38,27 +38,27 @@ void CBaseList_AddTailI(uint32_t pnx_entry, struct o_10269cb0_1 *self, uintptr_t
             *out_esi = l_4;
             goto E_10269ccb;
         case 3:
-            eax = (uintptr_t)((struct o_10269c30_v5 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10269cb0_7 *)(*out_eax));
             ecx = (uintptr_t)((struct o_1010b6d0_v19 *)(*out_ecx));
             in_esi = l_4;
             *out_esi = l_4;
             goto E_10269cd9;
         case 4:
-            eax = (uintptr_t)((struct o_10269c30_v5 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10269cb0_7 *)(*out_eax));
             ecx = (uintptr_t)((struct o_1010b6d0_v19 *)(*out_ecx));
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
             goto E_10269cdd;
         case 5:
-            eax = (uintptr_t)((struct o_10269c30_v5 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10269cb0_7 *)(*out_eax));
             ecx = (uintptr_t)((struct o_1010b6d0_v19 *)(*out_ecx));
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
             goto E_10269cf7;
         case 6:
-            eax = (uintptr_t)((struct o_10269c30_v5 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10269cb0_7 *)(*out_eax));
             ecx = (uintptr_t)((struct o_1010b6d0_v19 *)(*out_ecx));
             self = machine_esi;
             in_esi = l_4;
@@ -76,11 +76,11 @@ E_10269cb0:;
     }
     eax = (uintptr_t)self->f_14;
 E_10269cba:;
-    t1 = ((struct o_10269b20_v1 *)eax)->f_4;
+    t1 = ((struct o_10269cb0_v19 *)eax)->f_4;
     self->f_14 = t1;
     t2 = self->f_10 - 1u;
     self->f_10 = t2;
-    if (((struct o_10269b20_v1 *)eax) != 0)
+    if (((struct o_10269cb0_v19 *)eax) != 0)
     {
         goto L_10269cdd;
     }
@@ -88,7 +88,7 @@ E_10269cba:;
 L_10269ccb:;
 E_10269ccb:;
     *out_eax = eax;
-    t3 = ((struct o_101c5930_1 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0xcu), out_eax, out_ecx, out_edx)));
+    t3 = ((struct o_10017520_4 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0xcu), out_eax, out_ecx, out_edx)));
     if (t3 != 0)
     {
         eax = (uintptr_t)t3;
@@ -99,10 +99,10 @@ E_10269cd9:;
     return;
 L_10269cdd:;
 E_10269cdd:;
-    ((struct o_10055640_0 *)eax)->f_4 = 0u;
-    ((struct o_10055640_0 *)eax)->f_8 = arg1;
+    ((struct o_10018e50_0 *)eax)->f_4 = 0u;
+    ((struct o_10018e50_0 *)eax)->f_8 = arg1;
     t4 = (uintptr_t)self->f_4;
-    ((struct o_10055640_0 *)eax)->f_0 = t4;
+    ((struct o_10018e50_0 *)eax)->f_0 = t4;
     if (self->f_4 != 0)
     {
         ecx = (uintptr_t)self->f_4;

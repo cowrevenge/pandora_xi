@@ -208,7 +208,7 @@ L_100fdcce: ;
 E_100fdcce:
     *out_eax = arg6;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t13 = (net_cipher_encrypt_shared_step(ebx, ecx, arg6, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t13 = (net_cipher_encrypt_shared_step(ebx, ecx, arg6, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t13;
 E_100fdcda:
     if (eax + loc_8 + 4u >= xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e0af4u))) + (1096)) - 0x31u) goto L_100fdd84;

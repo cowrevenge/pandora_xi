@@ -7,7 +7,7 @@ void DmsgText_BindSource(uintptr_t param_1, uintptr_t param_2, struct o_10257bc0
 {
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    ((struct o_10019030_0 *)param_1)->f_4 = param_2;
+    ((struct o_10039410_0 *)param_1)->f_4 = param_2;
     if (((struct o_10257bc0_1 *)param_2)->f_8 != 1)
     {
         DmsgText_swap_header(param_1, (struct o_10257330_1 *)in_eax, param_2, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);

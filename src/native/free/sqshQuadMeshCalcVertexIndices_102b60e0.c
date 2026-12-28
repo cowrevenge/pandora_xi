@@ -18,11 +18,11 @@ void sqshQuadMeshCalcVertexIndices(uint32_t pnx_entry, unsigned char *self, uint
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x54u;
 uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t10;
@@ -107,7 +107,7 @@ E_102b60ff:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t1));
     *out_eax = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t2 = (SqMem_AllocZeroed(t1, 4u, 0x103c2074u, 0x141u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (SqMem_AllocZeroed(t1, 4u, 0x103c2074u, 0x141u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t2));
     xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg2));
@@ -212,7 +212,7 @@ E_102b61ca:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t14 = (SqMem_AllocZeroed(t13, 4u, 0x103c2074u, 0x16bu, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (SqMem_AllocZeroed(t13, 4u, 0x103c2074u, 0x16bu, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t15 = (*out_edx);
     t16 = xi_ld32(XI_PTR(unsigned char *, esi) + (68));
     arg_0x4 = (uint32_t)(t14);

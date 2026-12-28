@@ -82,8 +82,8 @@ void sound_command_set_listener_a_step_se_open_wave_file(void *self, uintptr_t a
     edx = t6;
     esi = (uintptr_t)t4;
 L_1024abc4:;
-    *out_eax = (sound_command_set_listener_a_step_se_open_wave_file_shared_step(-20, (uintptr_t)((void *)ecx), 1u, arg1, edx, out_eax, out_ecx, out_edx), 0u);
-    *out_eax = ((XI_AT(-28) sound_command_set_listener_a_step_se_open_wave_file_inner_step(0u, arg3, ((struct o_1024aba0_v51 *)esi)->a_0[0].f_0, (struct o_1024a7c0_3 *)arg2, arg3, arg4, in_df, in_ebp, in_ebx, in_edi, (uintptr_t)arg2, (uintptr_t)((struct o_1024aba0_v51 *)esi), in_ebp, (struct o_1024a7c0_13 *)in_ebx, in_edi, (uintptr_t)((struct o_1024aba0_v51 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+    *out_eax = (uintptr_t)(sound_command_set_listener_a_step_se_open_wave_file_shared_step(-20, (uintptr_t)((void *)ecx), 1u, arg1, edx, out_eax, out_ecx, out_edx), ((struct o_1024a7c0_v375 **)(*out_eax)));
+    *out_eax = ((XI_AT(-28) sound_command_set_listener_a_step_se_open_wave_file_inner_step(0u, arg3, ((struct o_1024aba0_v52 *)esi)->a_0[0].f_0, (struct o_1024a7c0_3 *)arg2, arg3, arg4, in_df, in_ebp, in_ebx, in_edi, (uintptr_t)arg2, (uintptr_t)((struct o_1024aba0_v52 *)esi), in_ebp, (struct o_1024a7c0_13 *)in_ebx, in_edi, (uintptr_t)((struct o_1024aba0_v52 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
 L_1024abe6:;
     return;
 }

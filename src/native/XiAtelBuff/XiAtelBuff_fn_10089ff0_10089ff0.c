@@ -3,11 +3,11 @@
 #include "XiAtelBuff_fn_10089ff0_10089ff0.h"
 #include "XiAtelBuff_fn_1008a080_1008a080.h"
 
-void XiAtelBuff_fn_10089ff0(uint32_t pnx_entry, struct XiAtelBuff *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiAtelBuff_fn_10089ff0(uint32_t pnx_entry, struct XiAtelBuff *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t t1;
     uint32_t t10;
@@ -67,5 +67,5 @@ E_1008a05f:
     }
 E_1008a06f:
     *out_esi = in_esi;
-    return;
+    return (uint32_t)(eax);
 }

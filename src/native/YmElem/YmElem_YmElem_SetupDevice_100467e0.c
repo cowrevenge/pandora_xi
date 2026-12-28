@@ -33,12 +33,12 @@ double d125;
     double d128;
     double d129;
     uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = (*out_edx);
+    uint32_t esi = in_esi;
     uint32_t loc_e8;
     uint32_t loc_ec;
     uint32_t t1;
@@ -589,7 +589,7 @@ E_10046e6e:
 E_10046a72:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0xe8u;
-        t66 = (ElemFog_GetFlaggedMatrix(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t66 = (ElemFog_GetFlaggedMatrix(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         eax = t66;
 E_10046a79:
         esi = eax;
@@ -1107,7 +1107,7 @@ E_10047018:
         *out_edx = edx;
         t146 = (XI_GLOBAL(uint32_t, 0x1065cb04u));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xe4u);
-        t147 = (XiZone_XiZone_GetFog(XI_CAST(struct XiZone *, t146), 0x1047bbe0u, 0x1047bbdcu, 0x1047bbf8u, 0u, loc_e8, (pnx_esp - 0x18u)), 0u);
+        t147 = XiZone_XiZone_GetFog(XI_CAST(struct XiZone *, t146), 0x1047bbe0u, 0x1047bbdcu, 0x1047bbf8u, 0u, loc_e8, (pnx_esp - 0x18u));
         t148 = (*out_ecx);
         t149 = (*out_edx);
         eax = t147;

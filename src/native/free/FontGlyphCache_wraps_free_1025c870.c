@@ -67,7 +67,7 @@ void FontGlyphCache_wraps_free(struct o_1025c870_0 *self, uintptr_t in_edx, uint
     if (self->f_20 != 0u)
     {
         esi = self->f_20;
-        *out_eax = (fn_10312eed(-12, ecx, esi, 0u, 0u, 0u, edx, esi, 0u, out_eax, out_ecx, out_edx), 0u);
+        *out_eax = (fn_10312eed(-12, ecx, esi, 0u, 0u, 0u, edx, esi, 0u, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     }
     return;
 }

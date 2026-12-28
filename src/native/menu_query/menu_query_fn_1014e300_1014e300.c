@@ -4,7 +4,7 @@
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "CTkMenuCtrlData_ResizeWindow_1011a5a0.h"
 
-void menu_query_fn_1014e300(struct menu_query *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_query_fn_1014e300(struct menu_query *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -16,7 +16,7 @@ void menu_query_fn_1014e300(struct menu_query *self, uint32_t in_edi, uint32_t i
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t loc_10;
@@ -138,5 +138,5 @@ L_1014e3b6: ;
     }
     *out_esi = loc_c;
     *out_edi = loc_10;
-    return;
+    return (uint32_t)(eax);
 }

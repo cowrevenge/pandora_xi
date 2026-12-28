@@ -124,7 +124,7 @@ L_102993fb: ;
     *out_eax = eax;
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4cu);
-    t1 = (SqsdPassTest_TestSeparationHalf(eax, (pnx_esp - 0x8u), eax, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = SqsdPassTest_TestSeparationHalf(eax, (pnx_esp - 0x8u), eax, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     if (t1 != 2u)
     {
@@ -177,7 +177,7 @@ L_1029942b: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x34u;
-    *out_eax = (SqgxLighting_ApplyLighting(arg1 + 0x14u, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (SqgxLighting_ApplyLighting(arg1 + 0x14u, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (96)) == 0u)
@@ -190,7 +190,7 @@ L_1029942b: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x34u;
-        *out_eax = (sqgxContext_SelectShaderMode(t19, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (sqgxContext_SelectShaderMode(t19, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t20 = (*out_ecx);
         t21 = (*out_edx);
         ecx = t20;
@@ -224,7 +224,7 @@ L_1029942b: ;
         xi_st32(pnx_sp0 + (-68), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-72), (uint32_t)(edi | 6u));
         pnx_esp = pnx_sp0_src - 0x3cu;
-        *out_eax = (sqgxContext_SelectShaderMode(edi | 6u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (sqgxContext_SelectShaderMode(edi | 6u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (96))) + (28))) + (36)) == 2u)
         {
             eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (96))) + (28))) + (36));
@@ -344,7 +344,7 @@ L_102994d8: ;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(edi | 0x100000u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x34u;
-    *out_eax = (sqgxContext_SelectShaderMode(edi | 0x100000u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (sqgxContext_SelectShaderMode(edi | 0x100000u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t47 = (*out_edx);
     t48 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (100))) + (20));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t48));
@@ -388,7 +388,7 @@ L_102995e9: ;
     *out_ecx = ecx;
     *out_edx = arg2;
     pnx_esp = pnx_sp0_src - 0x34u;
-    *out_eax = (sqDrawableDraw(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (0))), eax, ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    *out_eax = (sqDrawableDraw(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (0))), eax, ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
     t56 = (*out_ecx);
     t57 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (84)) == 0u)

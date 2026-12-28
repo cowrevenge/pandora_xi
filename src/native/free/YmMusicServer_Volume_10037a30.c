@@ -27,7 +27,7 @@ void YmMusicServer_Volume(uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, doub
             xi_fpush(pnx_st, pnx_top, d1);
             t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
             t3 = (*out_edx);
-            (SqsMusicVolumeTranslate(0xffffffffu, t2, arg2, 0u, 0u, esi, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+            (SqsMusicVolumeTranslate(0xffffffffu, t2, arg2, 0u, 0u, esi, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
         }
     }
     return;

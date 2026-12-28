@@ -14,7 +14,7 @@
 extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
 #endif
-uint32_t CTkInputCtrl_fn_101576f0(void)
+uintptr_t CTkInputCtrl_fn_101576f0(void)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -47,10 +47,10 @@ uint32_t CTkInputCtrl_fn_101576f0(void)
     return (uint32_t)eax & 0xffffff00u;
 L_10157718:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 #undef XiActorHandle_GetActor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkInputCtrl_fn_101576f0(a0) (XI_SP(a0) CTkInputCtrl_fn_101576f0())
+#define CTkInputCtrl_fn_101576f0(a0) ((uint32_t)(uintptr_t)(XI_SP(a0) CTkInputCtrl_fn_101576f0()))

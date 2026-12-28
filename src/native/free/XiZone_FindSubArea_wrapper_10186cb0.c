@@ -3,12 +3,12 @@
 #include "XiZone_FindSubArea_wrapper_10186cb0.h"
 #include "XiZone_FindSubArea_101889c0.h"
 
-void XiZone_FindSubArea_wrapper(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiZone_FindSubArea_wrapper(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -52,5 +52,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
     }
-    return;
+    return (uint32_t)(eax);
 }

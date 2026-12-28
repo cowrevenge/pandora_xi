@@ -145,7 +145,7 @@ uintptr_t chasmPreallocate(struct o_10273c40_0 *self, uintptr_t count1, uintptr_
                     *out_ecx = (uintptr_t)((struct o_10273c40_v115 *)ecx);
                     *out_eax = eax;
                     *out_esi = (uintptr_t)self;
-                    *out_eax = (Chn_InitDefaults_wrapper((void *)((struct o_10273c40_v115 *)(*out_ecx)), (struct o_10273fc0_1 *)((struct o_10273c40_v115 *)ecx), edx, out_eax, out_ecx, out_edx), 0u);
+                    *out_eax = (Chn_InitDefaults_wrapper((void *)((struct o_10273c40_v115 *)(*out_ecx)), (struct o_10273fc0_1 *)((struct o_10273c40_v115 *)ecx), edx, out_eax, out_ecx, out_edx), (*out_eax));
                     eax = self->f_1c;
                     ++ebx;
                     edi = (uint32_t)edi + (0xd8u);

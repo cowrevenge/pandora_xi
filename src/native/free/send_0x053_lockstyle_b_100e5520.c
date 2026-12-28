@@ -14,7 +14,7 @@ uintptr_t send_0x053_lockstyle_b(void *self, uint32_t arg1, uintptr_t arg2, uint
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -35,10 +35,10 @@ uintptr_t send_0x053_lockstyle_b(void *self, uint32_t arg1, uintptr_t arg2, uint
     eax = t1;
     return (uint32_t)eax & 0xffffff00u;
 L_100e5535:;
-    ((struct o_100e5340_v12 *)eax)->f_5 = (uint8_t)((uint8_t)arg1);
-    t4 = ((struct o_100e5340_v12 *)eax)->f_6;
-    ((struct o_100e5340_v12 *)eax)->f_4 = (uint8_t)0u;
-    ((struct o_100e5340_v12 *)eax)->f_6 = (uint8_t)((uint8_t)(((t4 ^ (uint32_t)arg2) & 1u) ^ t4));
+    ((struct o_100e5340_v13 *)eax)->f_5 = (uint8_t)((uint8_t)arg1);
+    t4 = ((struct o_100e5340_v13 *)eax)->f_6;
+    ((struct o_100e5340_v13 *)eax)->f_4 = (uint8_t)0u;
+    ((struct o_100e5340_v13 *)eax)->f_6 = (uint8_t)((uint8_t)(((t4 ^ (uint32_t)arg2) & 1u) ^ t4));
     *out_eax = eax;
     t5 = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0x88u, (uintptr_t)0u);
     return ((uint32_t)t5 & 0xffffff00u) | 1u;

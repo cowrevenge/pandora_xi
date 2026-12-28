@@ -68,7 +68,7 @@ E_10273efe:
     *out_eax = t1;
     *out_edx = arg3;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t2 = (Mdl_SetChannelActive(0u, XI_CAST(unsigned char *, ecx), t1, 4u, 1u, esi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t2 = (Mdl_SetChannelActive(0u, XI_CAST(unsigned char *, ecx), t1, 4u, 1u, esi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t3 = (*out_edx);
     t4 = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
     pnx_esp = pnx_sp0_src - 0x14u;

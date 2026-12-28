@@ -2,12 +2,11 @@
 #define XI_TYPED
 #include "YkWndBazarSellCtrl_GetTitle_101de6d0.h"
 
-void YkWndBazarSellCtrl_GetTitle(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YkWndBazarSellCtrl_GetTitle(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x7u, (uintptr_t)in_eax, (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 2u, (uintptr_t)13u, (uintptr_t)15u);
-    return;
+    return XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x7u, (uintptr_t)in_eax, (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 2u, (uintptr_t)13u, (uintptr_t)15u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndBazarSellCtrl_GetTitle(a0, a1, a2, a3) (XI_SP(a1) YkWndBazarSellCtrl_GetTitle((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define YkWndBazarSellCtrl_GetTitle(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) YkWndBazarSellCtrl_GetTitle((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))

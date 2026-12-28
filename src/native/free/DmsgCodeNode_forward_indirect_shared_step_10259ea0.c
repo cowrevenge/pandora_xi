@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "DmsgCodeNode_forward_indirect_shared_step_10259ea0.h"
 
-void DmsgCodeNode_forward_indirect_shared_step(uint32_t pnx_entry, struct o_10259ea0_1 *self, uintptr_t in_eax, uintptr_t in_esi, struct o_10259ea0_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_esi)
+uintptr_t DmsgCodeNode_forward_indirect_shared_step(uint32_t pnx_entry, struct o_10259ea0_1 *self, uintptr_t in_eax, uintptr_t in_esi, struct o_10259ea0_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -10,9 +10,9 @@ void DmsgCodeNode_forward_indirect_shared_step(uint32_t pnx_entry, struct o_1025
 #else
     uint32_t l_4;
 #endif
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t ecx;
-    struct o_10259ea0_v13 *t1;
+    struct o_10259ea0_v14 *t1;
     switch (pnx_entry)
     {
         case 1:
@@ -54,9 +54,9 @@ E_10259ea0:;
     ecx = (uintptr_t)self->f_4;
 L_10259eaa:;
 E_10259eaa:;
-    t1 = ((struct o_10259ea0_v12 *)ecx)->f_4;
+    t1 = ((struct o_10259ea0_v13 *)ecx)->f_4;
     self->f_4 = t1;
-    if (((struct o_10259ea0_v12 *)ecx) != 0)
+    if (((struct o_10259ea0_v13 *)ecx) != 0)
     {
         eax = (uintptr_t)t1;
     E_10259eb4:;
@@ -73,10 +73,10 @@ E_10259ec1:;
     self->f_8 = 0u;
     self->f_0 = 0u;
     *out_esi = in_esi;
-    return;
+    return eax;
 }
 
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgCodeNode_forward_indirect_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) DmsgCodeNode_forward_indirect_shared_step(((a0) == 0x10259eaau ? 1u : (a0) == 0x10259eb4u ? 2u : (a0) == 0x10259ebau ? 3u : (a0) == 0x10259ec1u ? 4u : 0u), (struct o_10259ea0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10259ea0_1 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define DmsgCodeNode_forward_indirect_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) DmsgCodeNode_forward_indirect_shared_step(((a0) == 0x10259eaau ? 1u : (a0) == 0x10259eb4u ? 2u : (a0) == 0x10259ebau ? 3u : (a0) == 0x10259ec1u ? 4u : 0u), (struct o_10259ea0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10259ea0_1 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

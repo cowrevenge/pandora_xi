@@ -17,13 +17,13 @@ void menu_shape_sheet_remove(uint32_t pnx_entry, unsigned char *self, uint32_t a
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x28u;
-uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+uint32_t eax = (*out_eax);
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     uint32_t loc_14;
     uint32_t loc_18;
@@ -133,7 +133,7 @@ E_1012030f:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x1cu;
-            t5 = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, 0x10621854u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t5 = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, 0x10621854u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t6 = (*out_edx);
             xi_st32(pnx_sp0 + (-8), (uint32_t)(t5));
             if (t5 == 0u)
@@ -164,7 +164,7 @@ E_1012033a:
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x1cu;
-                t9 = (CTkMenuData_GetFrame(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t9 = (CTkMenuData_GetFrame(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 t10 = (*out_ecx);
                 t11 = (*out_edx);
                 if (t9 == 0u)
@@ -209,7 +209,7 @@ E_1012035f:
 E_10120379:
                                     *out_eax = eax;
                                     pnx_esp = pnx_sp0_src - 0x1cu;
-                                    t16 = (CTkMenuData_GetFrame(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                                    t16 = (CTkMenuData_GetFrame(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                                     xi_st32(XI_PTR(unsigned char *, esi + xi_ld32(XI_PTR(unsigned char *, t16) + (4)) + 0x18u), (uint32_t)(0u));
                                 }
                             }
@@ -245,7 +245,7 @@ E_101203b2:
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x1cu;
-                t17 = (menu_do_GetHeadPosition_a(XI_CAST(unsigned char *, esi), ebp, ebx, edi, edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                t17 = (menu_do_GetHeadPosition_a(XI_CAST(unsigned char *, esi), ebp, ebx, edi, edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                 t18 = (*out_ecx);
                 t19 = (*out_edx);
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(esi));

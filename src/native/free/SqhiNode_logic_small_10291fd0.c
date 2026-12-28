@@ -26,7 +26,7 @@ L_10291fd5:;
     {
         eax = (uintptr_t)t1;
         *out_eax = (uintptr_t)((struct o_1027ca70_v17 *)eax);
-        t2 = (SqhiNode_logic_small(ecx, (struct o_1027ca10_3 *)((struct o_1027ca70_v17 *)eax), edx, out_eax, out_ecx, out_edx), 0u);
+        t2 = (SqhiNode_logic_small(ecx, (struct o_1027ca10_3 *)((struct o_1027ca70_v17 *)eax), edx, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
         t3 = ((void *)(*out_ecx));
         t4 = (uint32_t)(*out_edx);
         eax = t2;

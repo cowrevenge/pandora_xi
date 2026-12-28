@@ -55,7 +55,7 @@ E_10204daa:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t1 = (gcCacheGetQueryGrpInfoArea((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t1 = (gcCacheGetQueryGrpInfoArea((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if (t1 == 0u)
@@ -84,7 +84,7 @@ E_10204db5:
             *out_edx = t7;
             t8 = (XI_GLOBAL(uint32_t, 0x106643b4u));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-            t9 = (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, t8), 3u, esi, 0u, 0u, 0u, 0u, in_df, t6, in_ebp, in_ebx, in_edi, (*out_edx), esi, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t9 = (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, t8), 3u, esi, 0u, 0u, 0u, 0u, in_df, t6, in_ebp, in_ebx, in_edi, (*out_edx), esi, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t10 = (*out_ecx);
             t11 = (*out_edx);
             *out_edx = t11;

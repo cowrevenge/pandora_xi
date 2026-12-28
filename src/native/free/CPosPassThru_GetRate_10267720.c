@@ -37,7 +37,7 @@ uintptr_t CPosPassThru_GetRate(struct o_10267720_0 *arg1, uintptr_t arg2, uint32
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    struct o_1024a7c0_v373 *t3;
+    struct o_1024a7c0_v375 *t3;
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;

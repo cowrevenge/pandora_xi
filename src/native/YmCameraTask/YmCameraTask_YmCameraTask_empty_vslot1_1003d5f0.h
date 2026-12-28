@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YmCameraTask_YmCameraTask_empty_vslot1(struct x_YmCameraTask *self, uintptr_t arg_0x4, uintptr_t *out_edx);
+uint32_t YmCameraTask_YmCameraTask_empty_vslot1(struct x_YmCameraTask *self, uintptr_t arg_0x4, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
 #define YmCameraTask_YmCameraTask_empty_vslot1(a0, a1, a2, a3) (XI_SP(a1) YmCameraTask_YmCameraTask_empty_vslot1((struct x_YmCameraTask *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
 #endif

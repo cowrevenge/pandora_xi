@@ -14,7 +14,7 @@
 extern uintptr_t FsUserData_save(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FsUserData_save(sp, ...) (FsUserData_save)(__VA_ARGS__)
 #endif
-uint32_t FsUserDataArchive_saveAll(struct o_101b9ff0_0 *self, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t FsUserDataArchive_saveAll(struct o_101b9ff0_0 *self, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
@@ -22,7 +22,7 @@ uint32_t FsUserDataArchive_saveAll(struct o_101b9ff0_0 *self, uint32_t in_af, ui
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uint32_t t1;
     uintptr_t t2;
@@ -48,13 +48,13 @@ uint32_t FsUserDataArchive_saveAll(struct o_101b9ff0_0 *self, uint32_t in_af, ui
         L_101ba013:;
             *out_eax = eax;
             *out_edx = edx;
-            t3 = ((uint32_t)FsUserData_save(-12, 0x0u, (uintptr_t)((struct o_101b9ff0_v31 *)esi), in_af, in_cf, in_df, in_ebx, in_edi, edx, (uintptr_t)((struct o_101b9ff0_v31 *)esi), in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, (uintptr_t)((struct o_101b9ff0_v31 *)esi), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t3 = ((uint32_t)FsUserData_save(-12, 0x0u, (uintptr_t)((struct o_101b9ff0_v32 *)esi), in_af, in_cf, in_df, in_ebx, in_edi, edx, (uintptr_t)((struct o_101b9ff0_v32 *)esi), in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, (uintptr_t)((struct o_101b9ff0_v32 *)esi), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t4 = (*out_edx);
-            if (((struct o_101b9ff0_v31 *)esi)->f_120 != 0)
+            if (((struct o_101b9ff0_v32 *)esi)->f_120 != 0)
             {
                 eax = t3;
                 edx = t4;
-                esi = (uintptr_t)((struct o_101b9ff0_v31 *)esi)->f_120;
+                esi = (uintptr_t)((struct o_101b9ff0_v32 *)esi)->f_120;
                 goto L_101ba013;
             }
         L_101ba024:;
@@ -68,4 +68,4 @@ uint32_t FsUserDataArchive_saveAll(struct o_101b9ff0_0 *self, uint32_t in_af, ui
 #undef FsUserData_save
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsUserDataArchive_saveAll(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a12) FsUserDataArchive_saveAll((struct o_101b9ff0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define FsUserDataArchive_saveAll(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a12) FsUserDataArchive_saveAll((struct o_101b9ff0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

@@ -18,7 +18,7 @@ void menu_mp_fn_10143e90(uint32_t pnx_entry, struct menu_mp *self, uint32_t arg1
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
@@ -53,7 +53,7 @@ E_10143e90:
     t2 = (XI_GLOBAL(uint32_t, 0x10578294u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-    t3 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t1, 0u, in_edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t1, 0u, in_edx, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     eax = t3;
@@ -101,7 +101,7 @@ E_10143ed7:
     *out_ebx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-    t11 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t10), t9, 0u, in_df, eax, in_ebp, in_ebx, edi, t9, esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, esi, (pnx_esp - 0xcu), t9, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t11 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t10), t9, 0u, in_df, eax, in_ebp, in_ebx, edi, t9, esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, esi, (pnx_esp - 0xcu), t9, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t12 = (*out_edx);
     eax = t11;
     edx = t12;

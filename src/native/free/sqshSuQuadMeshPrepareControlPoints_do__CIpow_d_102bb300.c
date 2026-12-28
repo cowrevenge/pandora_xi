@@ -29,12 +29,12 @@ double d10;
     double d8;
     double d9;
     uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     double loc_1c_f;
     double loc_20_f;
     double loc_24_f;
@@ -88,7 +88,7 @@ E_102bb300:
     t1 = arg_0x8;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(t1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x50u);
-    t2 = (sqshQuadMeshCalcVertexIndices_float_math_routine(t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-68)), edi, esi, (pnx_esp - 0xcu), t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-68)), pnx_st, pnx_top, 0u), 0u);
+    t2 = sqshQuadMeshCalcVertexIndices_float_math_routine(t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-68)), edi, esi, (pnx_esp - 0xcu), t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-68)), pnx_st, pnx_top, 0u);
     eax = t2;
 E_102bb313:
     d3 = (double)arg_0xc;
@@ -170,7 +170,7 @@ E_102bb3c9:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-36));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x5cu;
-    t11 = (sqshSuQuadMeshPrepareControlPoints_do__CIpow_d_inner_step((uint32_t)(pnx_sp0_src + (uint32_t)(-36)), 0u, ebp, ebx, edi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u), 0u);
+    t11 = sqshSuQuadMeshPrepareControlPoints_do__CIpow_d_inner_step((uint32_t)(pnx_sp0_src + (uint32_t)(-36)), 0u, ebp, ebx, edi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u);
     t12 = (*out_edx);
     eax = t11;
     edx = t12;

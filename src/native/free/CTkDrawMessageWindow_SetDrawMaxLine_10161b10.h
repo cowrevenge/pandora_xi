@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkDrawMessageWindow_SetDrawMaxLine(unsigned char *self, uint32_t arg1, uint32_t *out_edx);
+uint32_t CTkDrawMessageWindow_SetDrawMaxLine(unsigned char *self, uint32_t arg1, uint32_t *out_edx);

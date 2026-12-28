@@ -16,7 +16,7 @@ void XiControlActor_XiControlActor_start_magic_resource_read(struct XiControlAct
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t10;
@@ -60,7 +60,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(uintptr_t)(self));
         xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(arg2));
         *out_edx = t6;
-        t7 = (XiActorHandle_SetActor(XI_CAST(unsigned char *, esi + 8u), (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = XiActorHandle_SetActor(XI_CAST(unsigned char *, esi + 8u), (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_edx);
         xi_st32(pnx_sp0 + (-24), (uint32_t)(arg2));
         (XiActorHandle_SetActor(XI_CAST(unsigned char *, esi + 0x14u), arg2, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);

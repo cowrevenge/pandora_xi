@@ -107,7 +107,7 @@ E_102f62bc:
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-        t2 = (D3DX_jpeg_mem_available(arg1, esi, ebx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t2 = (D3DX_jpeg_mem_available(arg1, esi, ebx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t3 = (*out_edx);
         if ((int32_t)t2 < (int32_t)ebx)
         {

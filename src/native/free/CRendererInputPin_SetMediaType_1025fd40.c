@@ -45,7 +45,7 @@ void CRendererInputPin_SetMediaType(uint32_t pnx_entry, struct o_1025fd40_1 *sel
     }
 E_1025fd40:;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)((XI_AT(-16) CBasePin_SetMediaType((uintptr_t)self, arg1, out_eax, &pnx_callee_ecx, out_edx)), 0u));
+    t1 = ((XI_AT(-16) CBasePin_SetMediaType((uintptr_t)self, arg1, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
     t2 = (uint32_t)(*out_edx);
     if (((int32_t)t1) < 0)
     {

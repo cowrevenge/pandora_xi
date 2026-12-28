@@ -71,7 +71,7 @@ E_101c9605:
     *out_eax = in_eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t1 = (get_font_by_index(0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (get_font_by_index(0u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_edx);
     if (t1 != 0u)
     {

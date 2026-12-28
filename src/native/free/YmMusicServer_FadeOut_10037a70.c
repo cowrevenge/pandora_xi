@@ -14,7 +14,7 @@ void YmMusicServer_FadeOut(uint32_t arg1)
         if (g_1046393c != 0)
         {
             ecx = (uintptr_t)g_1046393c;
-            (SqsMusicVolumeFadeOut(0xffffffffu, arg1, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), (uint32_t)pnx_callee_eax);
+            (SqsMusicVolumeFadeOut(0xffffffffu, arg1, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         }
     }
     return;

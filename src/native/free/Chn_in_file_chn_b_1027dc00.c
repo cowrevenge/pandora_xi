@@ -21,7 +21,7 @@ void Chn_in_file_chn_b(uint32_t *param_1, struct o_1027dc00_1 *in_esi, uintptr_t
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t uVar1;
     uVar1 = *param_1;
-    *out_eax = ((XI_AT(-8) Chn_ReleaseRefs((uintptr_t)in_esi, (uintptr_t)in_esi, out_edx)), 0u);
+    *out_eax = (XI_AT(-8) Chn_ReleaseRefs((uintptr_t)in_esi, (uintptr_t)in_esi, out_edx));
     *out_eax = ((uint32_t)sqMemFree(-16, (uintptr_t)in_esi, (uintptr_t)(&g_103b46c0), 284u, 0u, out_eax, &pnx_callee_ecx, out_edx));
     *param_1 = 0;
     return;

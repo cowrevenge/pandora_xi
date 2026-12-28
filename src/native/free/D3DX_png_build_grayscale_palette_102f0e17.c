@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "D3DX_png_build_grayscale_palette_102f0e17.h"
 
-void D3DX_png_build_grayscale_palette(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t D3DX_png_build_grayscale_palette(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -66,7 +66,7 @@ void D3DX_png_build_grayscale_palette(uint32_t arg1, uint32_t arg2, uint32_t in_
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 L_102f0e44:;
     eax = arg1 - 4u;
     edx = 0x10u;
@@ -82,4 +82,4 @@ L_102f0e4c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_build_grayscale_palette(a0, a1, a2, a3, a4) D3DX_png_build_grayscale_palette((a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))
+#define D3DX_png_build_grayscale_palette(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)D3DX_png_build_grayscale_palette((a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4)))

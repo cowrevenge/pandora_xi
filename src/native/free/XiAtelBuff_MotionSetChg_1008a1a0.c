@@ -8,12 +8,12 @@
 #include "XiAtelBuff_fn_1008e130_1008e130.h"
 #include "XiAtelBuff_fn_10095790_10095790.h"
 
-void XiAtelBuff_MotionSetChg(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiAtelBuff_MotionSetChg(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -141,7 +141,7 @@ L_1008a29d: ;
     xi_st32(self + (428), (uint32_t)(t14));
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = edx;
-    XiAtelBuff_MotionSetReset((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, pnx_esp); return;
+    XiAtelBuff_MotionSetReset((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, pnx_esp); return (uint32_t)(eax);
 L_1008a21b: ;
     eax = xi_ld32(self + (416));
     goto L_1008a23a;
@@ -155,5 +155,5 @@ L_1008a2b1: ;
 L_1008a2e0: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
-    XiAtelBuff_MotionSetReset((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, pnx_esp); return;
+    XiAtelBuff_MotionSetReset((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, pnx_esp); return (uint32_t)(eax);
 }

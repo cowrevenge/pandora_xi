@@ -69,7 +69,7 @@ L_1001b10f:;
 E_1001b10f:;
     *out_eax = eax;
     *out_edx = in_edx;
-    t2 = (KzMotionQueList_read_members_for_GetPrev((struct o_1001b1a0_0 *)self, (uintptr_t)arg1, out_eax), (struct o_10018310_3 *)0);
+    t2 = (KzMotionQueList_read_members_for_GetPrev((struct o_1001b1a0_0 *)self, (uintptr_t)arg1, out_eax), ((struct o_10018310_3 *)(*out_eax)));
     t3 = ((struct o_1001b0f0_1 *)(*out_ecx));
     t4 = (*out_edx);
     if (t2 == 0)
@@ -82,7 +82,7 @@ E_1001b10f:;
     eax = (uintptr_t)t2;
 E_1001b119:;
     t5 = (uintptr_t)arg1->f_4;
-    ((struct o_1001b0f0_v29 *)eax)->f_4 = t5;
+    ((struct o_1001b0f0_v30 *)eax)->f_4 = t5;
     XI_CALL_AT(-4, (uintptr_t)arg1->f_0->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)1u);
     *out_esi = in_esi;
     return;

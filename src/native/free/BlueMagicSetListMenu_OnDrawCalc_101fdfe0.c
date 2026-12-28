@@ -5,7 +5,7 @@
 #include "menu_bluinven_fn_101fd290_101fd290.h"
 #include "menu_bluinven_fn_101fd980_101fd980.h"
 
-void BlueMagicSetListMenu_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t BlueMagicSetListMenu_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -14,7 +14,7 @@ void BlueMagicSetListMenu_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint3
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -105,8 +105,8 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     arg_0x4 = (uint32_t)(eax + 0x7081u);
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = (edx & 0xffffff00u) | (uint8_t)((t12 & 0xfu) ^ t13 << 4u);
-    CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, (edx & 0xffffff00u) | (uint8_t)((t12 & 0xfu) ^ t13 << 4u)), t11, eax + 0x7081u, in_ebp, in_ebx, in_edi, (edx & 0xffffff00u) | (uint8_t)((t12 & 0xfu) ^ t13 << 4u), esi, in_ebp, in_edi, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
+    return (uint32_t)(CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, (edx & 0xffffff00u) | (uint8_t)((t12 & 0xfu) ^ t13 << 4u)), t11, eax + 0x7081u, in_ebp, in_ebx, in_edi, (edx & 0xffffff00u) | (uint8_t)((t12 & 0xfu) ^ t13 << 4u), esi, in_ebp, in_edi, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
 L_101fe09e: ;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

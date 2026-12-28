@@ -59,7 +59,7 @@ uintptr_t FFWCaBuildQueryBlock_do_TakeFreeBlock(uint32_t pnx_entry, void *self, 
     uintptr_t eax;
     uintptr_t ebx;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
     uintptr_t esi;
     uintptr_t loc_10;
@@ -291,17 +291,17 @@ E_10108487:;
         goto L_10108539;
     }
 E_1010848f:;
-    if (((struct o_1000f790_v127 *)esi)->f_4 != 0u)
+    if (((struct o_1000be50_v51 *)esi)->f_4 != 0u)
     {
-        ebx = (uintptr_t)((struct o_1000f790_v127 *)esi);
-        esi = ((struct o_1000f790_v127 *)esi)->f_4;
+        ebx = (uintptr_t)((struct o_1000be50_v51 *)esi);
+        esi = ((struct o_1000be50_v51 *)esi)->f_4;
         loc_10 = l_10;
         loc_14 = l_14;
         loc_18 = l_18;
         loc_1c = l_1c;
         goto L_10108478;
     }
-    ebx = (uintptr_t)((struct o_1000f790_v127 *)esi);
+    ebx = (uintptr_t)((struct o_1000be50_v51 *)esi);
 E_10108498:;
     if (eax != 0)
     {

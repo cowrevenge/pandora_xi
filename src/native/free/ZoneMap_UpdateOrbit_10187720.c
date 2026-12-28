@@ -424,7 +424,7 @@ E_1018786f:
     xi_st32(pnx_sp0 + (-200), (uint32_t)(in_ebx));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc8u);
-    t26 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t26 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t27 = (*out_ecx);
     eax = t26;
     ecx = t27;
@@ -487,7 +487,7 @@ E_10187907:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc8u);
-    t40 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t40 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t41 = (*out_ecx);
     t42 = (*out_edx);
     eax = t40;
@@ -500,7 +500,7 @@ E_1018790c:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc8u);
-    t44 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t44 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t45 = (*out_ecx);
     t46 = (*out_edx);
     eax = t44;
@@ -511,7 +511,7 @@ E_10187923:
     xi_stf32(self + (216), (float)((float)d47));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc8u);
-    t48 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t48 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t48;
 E_1018793d:
     t49 = xi_ld32(self + (212));
@@ -592,7 +592,7 @@ E_10187a09:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xc4u;
-    t64 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t64 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t65 = (*out_ecx);
     t66 = (*out_edx);
     eax = t64;
@@ -605,7 +605,7 @@ E_10187a0e:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xc4u;
-    t68 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t68 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t69 = (*out_ecx);
     t70 = (*out_edx);
     eax = t68;
@@ -616,7 +616,7 @@ E_10187a24:
     xi_stf32(self + (184), (float)((float)d71));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xc4u;
-    t72 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t72 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t72;
 E_10187a3e:
     t73 = xi_ld32(self + (184));
@@ -780,7 +780,7 @@ E_10187eec:
             *out_eax = eax;
             *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-180));
             pnx_esp = pnx_sp0_src - 0xd4u;
-            t178 = (vec3_scale_inplace((uint32_t)(pnx_sp0_src + (uint32_t)(-180)), 0x3dcccccdu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t178 = (vec3_scale_inplace((uint32_t)(pnx_sp0_src + (uint32_t)(-180)), 0x3dcccccdu, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t179 = (*out_ecx);
             eax = t178;
             ecx = t179;
@@ -875,7 +875,7 @@ E_10187fa0:
                 *out_eax = eax;
                 *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x16cu);
                 pnx_esp = pnx_sp0_src - 0xc4u;
-    t201 = (uint32_t)(uintptr_t)((vec3_scale_inplace((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x16cu), 0x3f333333u, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t201 = (uint32_t)(uintptr_t)((vec3_scale_inplace((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x16cu), 0x3f333333u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
                 t202 = (*out_ecx);
                 eax = t201;
                 ecx = t202;
@@ -963,7 +963,7 @@ E_10187fee:
             xi_st32(pnx_sp0 + (-232), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17cu));
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xe4u;
-    t211 = (uint32_t)(uintptr_t)((YmCameraManager_fn_100274b0((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17cu), eax, 0u, pnx_st, pnx_top, 0u), 0u));
+    t211 = (uint32_t)(uintptr_t)(YmCameraManager_fn_100274b0((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17cu), eax, 0u, pnx_st, pnx_top, 0u));
             t212 = (*out_edx);
             eax = t211;
             edx = t212;
@@ -997,7 +997,7 @@ E_10188017:
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-132));
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xf8u;
-            t218 = (vec3_scale_inplace((uint32_t)(pnx_sp0_src + (uint32_t)(-132)), 0x3dcccccdu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t218 = (vec3_scale_inplace((uint32_t)(pnx_sp0_src + (uint32_t)(-132)), 0x3dcccccdu, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t219 = (*out_edx);
             eax = t218;
             edx = t219;
@@ -1038,7 +1038,7 @@ E_10188088:
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0xc4u;
-    t230 = (uint32_t)(uintptr_t)((vec3_scale_inplace((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x19cu), 0x3f333333u, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t230 = (uint32_t)(uintptr_t)((vec3_scale_inplace((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x19cu), 0x3f333333u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
                 t231 = (*out_edx);
                 eax = t230;
                 edx = t231;
@@ -1064,7 +1064,7 @@ E_10188069:
                 *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-116));
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0xccu;
-                t226 = (vec3_scale_inplace((uint32_t)(pnx_sp0_src + (uint32_t)(-116)), 0x3dcccccdu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t226 = (vec3_scale_inplace((uint32_t)(pnx_sp0_src + (uint32_t)(-116)), 0x3dcccccdu, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 t227 = (*out_edx);
                 eax = t226;
                 edx = t227;

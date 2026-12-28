@@ -4,7 +4,7 @@
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "TextInputFiles_FileMngQueueFileNumKind2_101c4820.h"
 
-uint32_t StTrigger_RegisterCallbacks(uint32_t pnx_entry, struct o_10252f20_1 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t StTrigger_RegisterCallbacks(uint32_t pnx_entry, struct o_10252f20_1 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -17,10 +17,10 @@ uint32_t StTrigger_RegisterCallbacks(uint32_t pnx_entry, struct o_10252f20_1 *ar
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
     uint32_t t7;
@@ -52,11 +52,11 @@ E_10252f20:;
     arg1->f_10 = arg2;
     *out_eax = arg3;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-72) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)g_10662dcc, arg3, 0u, (uintptr_t)arg1, (uintptr_t)c_10253040, (uintptr_t)c_10252f90, (uintptr_t)c_10253040, (uintptr_t)c_10252f90)), 0u);
+    t1 = (XI_AT(-72) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)g_10662dcc, arg3, 0u, (uintptr_t)arg1, (uintptr_t)c_10253040, (uintptr_t)c_10252f90, (uintptr_t)c_10253040, (uintptr_t)c_10252f90));
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = g_10662dcc;
-    t4 = ((XI_AT(-72) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)t3, arg2, 0u, (uintptr_t)arg1, (uintptr_t)c_102530e0, (uintptr_t)c_10252f90, (uintptr_t)c_102530e0, (uintptr_t)c_10252f90)), 0u);
+    t4 = (XI_AT(-72) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)t3, arg2, 0u, (uintptr_t)arg1, (uintptr_t)c_102530e0, (uintptr_t)c_10252f90, (uintptr_t)c_102530e0, (uintptr_t)c_10252f90));
     t5 = (uint32_t)(*out_ecx);
     t6 = (*out_edx);
     if (((int32_t)t4) >= 0)
@@ -77,11 +77,11 @@ E_10252f82:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     return 0u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define StTrigger_RegisterCallbacks(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a7) StTrigger_RegisterCallbacks(((a0) == 0x10252f6eu ? 1u : (a0) == 0x10252f82u ? 2u : 0u), (struct o_10252f20_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define StTrigger_RegisterCallbacks(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a7) StTrigger_RegisterCallbacks(((a0) == 0x10252f6eu ? 1u : (a0) == 0x10252f82u ? 2u : 0u), (struct o_10252f20_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

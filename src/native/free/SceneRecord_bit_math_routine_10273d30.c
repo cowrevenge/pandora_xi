@@ -4,13 +4,13 @@
 #include "Chasm_float_math_routine_10273f60.h"
 #include "SqVec_bit_math_small_10274360.h"
 
-void SceneRecord_bit_math_routine(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SceneRecord_bit_math_routine(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -72,5 +72,5 @@ L_10273d60: ;
     edx = t4;
 L_10273d73: ;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

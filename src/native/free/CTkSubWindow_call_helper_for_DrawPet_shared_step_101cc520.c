@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkSubWindow_call_helper_for_DrawPet_shared_step_101cc520.h"
 
-void CTkSubWindow_call_helper_for_DrawPet_shared_step(struct o_100875d0_v0 *param_1, uintptr_t *out_eax)
+void CTkSubWindow_call_helper_for_DrawPet_shared_step(struct o_101cc520_0 *param_1, uintptr_t *out_eax)
 {
     if ((param_1 == 0) || (param_1->f_1fa == 0))
     {
@@ -14,4 +14,4 @@ void CTkSubWindow_call_helper_for_DrawPet_shared_step(struct o_100875d0_v0 *para
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkSubWindow_call_helper_for_DrawPet_shared_step(a0, a1) CTkSubWindow_call_helper_for_DrawPet_shared_step((struct o_100875d0_v0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define CTkSubWindow_call_helper_for_DrawPet_shared_step(a0, a1) CTkSubWindow_call_helper_for_DrawPet_shared_step((struct o_101cc520_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

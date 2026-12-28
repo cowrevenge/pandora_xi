@@ -14,7 +14,7 @@
 extern void D3DX_inflate_blocks_reset(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define D3DX_inflate_blocks_reset(sp, ...) (D3DX_inflate_blocks_reset)(__VA_ARGS__)
 #endif
-uint32_t D3DX_inflate_blocks_free(uint32_t pnx_entry, void *self, struct o_10308d6d_2 *arg1, struct o_10308d6d_3 *arg2, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t D3DX_inflate_blocks_free(uint32_t pnx_entry, void *self, struct o_10308d6d_2 *arg1, struct o_10308d6d_3 *arg2, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -30,7 +30,7 @@ uint32_t D3DX_inflate_blocks_free(uint32_t pnx_entry, void *self, struct o_10308
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -87,7 +87,7 @@ uint32_t D3DX_inflate_blocks_free(uint32_t pnx_entry, void *self, struct o_10308
             break;
     }
 E_10308d6d:;
-    t1 = (uint32_t)((uint32_t)(D3DX_inflate_blocks_reset(-32, 0x0u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)arg2, 0u, in_ebx, in_edi, in_edx, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u));
+    t1 = (D3DX_inflate_blocks_reset(-32, 0x0u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)arg2, 0u, in_ebx, in_edi, in_edx, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -134,4 +134,4 @@ E_10308d99:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_inflate_blocks_free(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) D3DX_inflate_blocks_free(((a0) == 0x10308d80u ? 1u : (a0) == 0x10308d89u ? 2u : (a0) == 0x10308d92u ? 3u : (a0) == 0x10308d99u ? 4u : 0u), (void *)(uintptr_t)(a1), (struct o_10308d6d_2 *)(uintptr_t)(a2), (struct o_10308d6d_3 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define D3DX_inflate_blocks_free(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) D3DX_inflate_blocks_free(((a0) == 0x10308d80u ? 1u : (a0) == 0x10308d89u ? 2u : (a0) == 0x10308d92u ? 3u : (a0) == 0x10308d99u ? 4u : 0u), (void *)(uintptr_t)(a1), (struct o_10308d6d_2 *)(uintptr_t)(a2), (struct o_10308d6d_3 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

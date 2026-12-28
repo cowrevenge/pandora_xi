@@ -5,7 +5,7 @@
 #include "KaCompass_CheckJob_1021ef60.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void KaCompass_Exec(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t KaCompass_Exec(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -17,7 +17,7 @@ double d1;
     double d20;
     double d5;
     double d6;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t loc_4;
     uint32_t t12;
@@ -71,14 +71,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st8(self + (13), (uint8_t)(0u));
     xi_st32(self + (32), (uint32_t)(0u));
     xi_st32(self + (36), (uint32_t)(0u));
-    return;
+    return (uint32_t)(eax);
 L_1021f28a: ;
     t8 = xi_divs(eax << 7u, (XI_GLOBAL(uint32_t, 0x10385eccu)));
     t9 = xi_mods(eax << 7u, (XI_GLOBAL(uint32_t, 0x10385eccu)));
     xi_st32(self + (32), (uint32_t)(t8));
     d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - xi_fr(pnx_fcw, (double)(int32_t)loc_4 / (double)(int32_t)(XI_GLOBAL(uint32_t, 0x10385eccu)))) * (double)(XI_GLOBAL(float, 0x103295d8u))) + xi_fr(pnx_fcw, (double)(int32_t)loc_4 / (double)(int32_t)(XI_GLOBAL(uint32_t, 0x10385eccu))));
     xi_stf32(self + (36), (float)((float)d10));
-    return;
+    return (uint32_t)(eax);
 L_1021f2b9: ;
     d11 = (double)(float)(double)(int32_t)xi_ld32(self + (28));
     *out_ecx = (uint32_t)(uintptr_t)(self);
@@ -102,14 +102,14 @@ L_1021f2b9: ;
     xi_st8(self + (13), (uint8_t)(3u));
     xi_st32(self + (32), (uint32_t)(0x80u));
     xi_st32(self + (36), (uint32_t)(0x3f800000u));
-    return;
+    return (uint32_t)(eax);
 L_1021f2f0: ;
     t18 = xi_divs((XI_GLOBAL(uint32_t, 0x10385eccu)) * 0x80u - ecx * 0x80u, (XI_GLOBAL(uint32_t, 0x10385eccu)));
     t19 = xi_mods((XI_GLOBAL(uint32_t, 0x10385eccu)) * 0x80u - ecx * 0x80u, (XI_GLOBAL(uint32_t, 0x10385eccu)));
     xi_st32(self + (32), (uint32_t)(t18));
     d20 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - xi_fr(pnx_fcw, (double)(int32_t)loc_4 / (double)(int32_t)(XI_GLOBAL(uint32_t, 0x10385eccu)))) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)loc_4 / (double)(int32_t)(XI_GLOBAL(uint32_t, 0x10385eccu))) * (double)(XI_GLOBAL(float, 0x103295d8u))));
     xi_stf32(self + (36), (float)((float)d20));
-    return;
+    return (uint32_t)(eax);
 L_1021f327: ;
     if ((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u)
     {
@@ -121,5 +121,5 @@ L_1021f327: ;
         xi_st8(self + (13), (uint8_t)(2u));
     }
 L_1021f354: ;
-    return;
+    return (uint32_t)(eax);
 }

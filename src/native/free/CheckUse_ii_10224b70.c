@@ -219,7 +219,7 @@ E_10224bdc:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t13 = (YkMyroom_fn_101cbe90((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (YkMyroom_fn_101cbe90((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if ((uint8_t)t13 == 0u)
@@ -240,7 +240,7 @@ E_10224bef:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t16 = (player_status_blocks_action((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (player_status_blocks_action((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t17 = (*out_ecx);
     t18 = (*out_edx);
     if ((uint8_t)t16 == 0u)
@@ -438,7 +438,7 @@ E_10224d50:
     *out_eax = eax;
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t34 = (CheckUse_i_shared_step(t33, t33, 0x63u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t34 = CheckUse_i_shared_step(t33, t33, 0x63u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx));
     t35 = (*out_ecx);
     t36 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x20u;

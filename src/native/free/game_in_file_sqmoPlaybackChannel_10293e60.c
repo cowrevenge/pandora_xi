@@ -12,7 +12,7 @@ void game_in_file_sqmoPlaybackChannel(uint32_t arg1, uint32_t arg2, uint32_t in_
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;

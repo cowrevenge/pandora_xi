@@ -92,7 +92,7 @@ E_101f106d:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t1 = (YkWindows_Return8((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (YkWindows_Return8((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     arg_0x10 = (uint32_t)(t1);
@@ -119,7 +119,7 @@ E_101f108c:
             *out_ecx = ecx;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-            t4 = (YkWndItem_container_string_id(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t4 = (YkWndItem_container_string_id(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t5 = (*out_ecx);
             t6 = (*out_edx);
             pnx_esp = pnx_sp0_src - 0x1cu;
@@ -170,7 +170,7 @@ E_101f10cb:
     *out_eax = arg2 - ebx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t15 = (item_window_draw_gil_and_counts(arg2 - ebx, edi, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = item_window_draw_gil_and_counts(arg2 - ebx, edi, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t16 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

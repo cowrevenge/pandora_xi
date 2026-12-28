@@ -26,7 +26,7 @@ extern uintptr_t CTkMenuCtrlData_GetCursolShape(uintptr_t, uintptr_t, uintptr_t,
 extern void YmMenuShape_Draw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YmMenuShape_Draw(sp, ...) (YmMenuShape_Draw)(__VA_ARGS__)
 #endif
-void YkPartyListBase_do_GetCursolShape(struct o_102022b0_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx)
+uintptr_t YkPartyListBase_do_GetCursolShape(struct o_102022b0_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -36,7 +36,7 @@ void YkPartyListBase_do_GetCursolShape(struct o_102022b0_0 *self, uintptr_t arg1
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t t1;
     t1 = CTkMenuCtrlData_GetCursolShape(-4, (uintptr_t)self->f_8, (uintptr_t)self->f_8, (uintptr_t)self->f_8, in_esi, &pnx_callee_ecx, &pnx_callee_esi);
     if (t1 != 0)
@@ -44,11 +44,11 @@ void YkPartyListBase_do_GetCursolShape(struct o_102022b0_0 *self, uintptr_t arg1
         eax = t1;
         (YmMenuShape_Draw(-24, 0x0u, eax, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), arg3, 0u, 0u, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     }
-    return;
+    return eax;
 }
 
 #undef CTkMenuCtrlData_GetCursolShape
 #undef YmMenuShape_Draw
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkPartyListBase_do_GetCursolShape(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a10) YkPartyListBase_do_GetCursolShape((struct o_102022b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9)))
+#define YkPartyListBase_do_GetCursolShape(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a10) YkPartyListBase_do_GetCursolShape((struct o_102022b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9))))

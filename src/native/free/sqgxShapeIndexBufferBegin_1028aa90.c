@@ -3,12 +3,12 @@
 #include "sqgxShapeIndexBufferBegin_1028aa90.h"
 #include "fn_10312fd6_10312fd6.h"
 
-void sqgxShapeIndexBufferBegin(uint32_t pnx_sp0_src)
+uint32_t sqgxShapeIndexBufferBegin(uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
@@ -52,8 +52,8 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t7 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2448));
     pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2448))) + (0))) + (44))), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(t7), 0u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5), 0x2000u);
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2456), (uint32_t)(0u));
-    return;
+    return (uint32_t)(eax);
 L_1028ab5e: ;
     xi_st32(XI_PTR(unsigned char *, eax) + (2456), (uint32_t)(0u));
-    return;
+    return (uint32_t)(eax);
 }

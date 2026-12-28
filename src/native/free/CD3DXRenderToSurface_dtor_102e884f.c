@@ -3,12 +3,12 @@
 #include "CD3DXRenderToSurface_dtor_102e884f.h"
 #include "CD3DXRenderToSurface_OnLostDevice_102e87d1.h"
 
-void CD3DXRenderToSurface_dtor(struct o_102e884f_0 *self, uintptr_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CD3DXRenderToSurface_dtor(struct o_102e884f_0 *self, uintptr_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_n7785 **eax;
+    uintptr_t eax = in_eax;
     uint32_t edx;
     uint32_t t1;
     self->f_0 = (uintptr_t)c_103464bc;
@@ -16,13 +16,13 @@ void CD3DXRenderToSurface_dtor(struct o_102e884f_0 *self, uintptr_t in_eax, uint
     t1 = (uint32_t)(*out_edx);
     if (self->f_8 != 0)
     {
-        eax = self->f_8;
+        eax = (uintptr_t)self->f_8;
         edx = t1;
-        XI_CALL_AT(-4, (uintptr_t)(*eax)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*eax), (uintptr_t)eax);
+        XI_CALL_AT(-4, (uintptr_t)(*((struct o_n7846 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_n7846 **)eax)), (uintptr_t)((struct o_n7846 **)eax));
         self->f_8 = 0;
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXRenderToSurface_dtor(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) CD3DXRenderToSurface_dtor((struct o_102e884f_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define CD3DXRenderToSurface_dtor(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) CD3DXRenderToSurface_dtor((struct o_102e884f_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

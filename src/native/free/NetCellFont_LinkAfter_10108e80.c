@@ -103,7 +103,7 @@ L_10108f13: ;
     xi_st16(self + (8), (uint16_t)((uint16_t)t1));
     *out_eax = (eax & 0xffff0000u) | t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)((GNString_Compare_RC8GNString(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (uint32_t)(uintptr_t)(GNString_Compare_RC8GNString(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_edx)));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     eax = t2;

@@ -13,7 +13,7 @@ uint32_t gmtell_open_from_text(uint32_t pnx_entry, unsigned char *self, uint32_t
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -67,7 +67,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     xi_st32(XI_PTR(unsigned char *, 0x10485a90u + arg1 * 0x140u), (uint32_t)(t3));
     *out_eax = t3;
     *out_edx = t2;
-    t4 = (gmtell_next_token(XI_CAST(unsigned char *, t1), t3, (pnx_esp - 0x8u), t3), 0u);
+    t4 = gmtell_next_token(XI_CAST(unsigned char *, t1), t3, (pnx_esp - 0x8u), t3);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10485a90u + arg1 * 0x140u))) + (0)) != 0x20u)
@@ -96,7 +96,7 @@ E_100a3f5b:
 E_100a3f66:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t7 = (gmtell_close_window((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (gmtell_close_window((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -108,7 +108,7 @@ E_100a3f71:
     *out_edx = edx;
     t8 = (XI_GLOBAL(uint32_t, 0x10487f14u));
     pnx_esp = pnx_sp0_src - 0x10u;
-    t9 = (NpcChoiceListMenu_begin(t8, esi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t9 = (NpcChoiceListMenu_begin(t8, esi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     eax = t9;
@@ -123,7 +123,7 @@ E_100a3f85:
     *out_ebx = ebx;
     *out_eax = arg1 * 0x50u + ebx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t12 = (gmtell_next_token(XI_CAST(unsigned char *, ecx), edi, (pnx_esp - 0x8u), edi), 0u);
+    t12 = gmtell_next_token(XI_CAST(unsigned char *, ecx), edi, (pnx_esp - 0x8u), edi);
     if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10485a94u + arg1 * 0x140u + ebx * 4u))) + (0)) != 0x20u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, 0x10485a94u + arg1 * 0x140u + ebx * 4u));
@@ -167,7 +167,7 @@ E_100a3fc4:
 E_100a3fc9:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t18 = (gmtell_close_window((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t18 = (gmtell_close_window((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

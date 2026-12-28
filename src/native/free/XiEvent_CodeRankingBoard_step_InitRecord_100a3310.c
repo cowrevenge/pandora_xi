@@ -87,7 +87,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st32(XI_PTR(unsigned char *, t9) + (84), (uint32_t)(0x100a33d0u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t10 = (YmTask_fn_100a28e0(XI_CAST(struct YmTask *, (XI_GLOBAL(uint32_t, 0x10487f08u))), 0u, 0u, t9, (pnx_esp - 0x4u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = YmTask_fn_100a28e0(XI_CAST(struct YmTask *, (XI_GLOBAL(uint32_t, 0x10487f08u))), 0u, 0u, t9, (pnx_esp - 0x4u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     return (t10 & 0xffffff00u) | 1u;
 L_100a33bd: ;
     XI_GLOBAL(uint32_t, 0x10487f08u) = (uint32_t)(0u);

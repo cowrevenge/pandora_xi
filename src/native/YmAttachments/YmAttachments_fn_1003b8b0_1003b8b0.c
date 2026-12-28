@@ -10,7 +10,7 @@ uint32_t YmAttachments_fn_1003b8b0(struct YmAttachments *self, uint32_t in_edx, 
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;

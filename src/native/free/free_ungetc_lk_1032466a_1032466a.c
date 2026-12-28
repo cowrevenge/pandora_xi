@@ -7,7 +7,7 @@ uint32_t free_ungetc_lk_1032466a(uintptr_t arg1, struct o_1032466a_1 *arg2, uint
 {
     XI_ENTER
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uint32_t t2;
     uint32_t t3;

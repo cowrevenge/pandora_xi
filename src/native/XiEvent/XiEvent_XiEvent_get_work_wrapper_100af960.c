@@ -9,7 +9,7 @@ void XiEvent_XiEvent_get_work_wrapper(uintptr_t param_1, uintptr_t *out_eax, uin
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     *out_eax = param_1;
-    *out_eax = (uintptr_t)((struct o_101b4710_v2 *)XiEvent_get_work((struct o_100af970_0 *)((struct o_100af960_3 *)(*out_ecx)), (*out_eax), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
+    *out_eax = (uintptr_t)((struct x_CTkEquip *)XiEvent_get_work((struct o_100af970_0 *)((struct o_100af960_3 *)(*out_ecx)), (*out_eax), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     return;
 }
 

@@ -19,7 +19,7 @@ void YkWndSearchMenuZone_YkWndSearchMenuZone_menu_arealist(uint32_t pnx_entry, s
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -59,7 +59,7 @@ E_1020f3ab:
         *out_edx = in_edx;
         t1 = (XI_GLOBAL(uint32_t, 0x10664494u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t2 = (YkWndSearchList_InitInfo(XI_CAST(unsigned char *, t1), 0u, in_edi, edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (YkWndSearchList_InitInfo(XI_CAST(unsigned char *, t1), 0u, in_edi, edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         eax = t2;
@@ -78,7 +78,7 @@ E_1020f3c0:
         *out_eax = t5;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t6 = (FFWCaClrQueryZone(XI_CAST(uint32_t *, t5), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t6 = (FFWCaClrQueryZone(XI_CAST(uint32_t *, t5), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
@@ -88,11 +88,11 @@ E_1020f3d1:
 ;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t8 = (YkWndSearchMenuZone_CloseZone(XI_PTRP(unsigned char *, self), edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t8 = (YkWndSearchMenuZone_CloseZone(XI_PTRP(unsigned char *, self), edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     *out_edx = t10;
-    t11 = (get_font_by_index(1u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t11 = (get_font_by_index(1u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t12 = (*out_edx);
     t13 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t11) + (0))) + (300));
     self->field_0x68 = (uint32_t)(t13);
@@ -109,7 +109,7 @@ E_1020f3d1:
 ;
     self->field_0x26 = (uint16_t)(0x10u);
 ;
-    t16 = (YkWndSearchMenuZone_menu_arealist_step_SetItem(0u, XI_PTRP(unsigned char *, self), in_ebp, in_ebx, in_edi, t15, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t16 = (YkWndSearchMenuZone_menu_arealist_step_SetItem(0u, XI_PTRP(unsigned char *, self), in_ebp, in_ebx, in_edi, t15, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t17 = (*out_edx);
     CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10385b64u, 1u, 0u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 0x10385b64u, 1u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     *out_esi = in_esi;

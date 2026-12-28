@@ -16,7 +16,7 @@ void YkCommon_DrawFractionDefault(uintptr_t param_1, uintptr_t param_2, uintptr_
     *out_eax = param_6;
     *out_ecx = param_5;
     *out_edx = param_4;
-    ((XI_AT(-44) YkCommon_DrawFractionRange(param_1, param_2, param_3, param_4, param_5, (struct o_101c9550_v149 *)param_6, 0x3f800000, 0x3f800000, 0x3f800000, 0x3f800000, 0u, 0u, param_2, param_5, param_6, 0x3f800000, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+    ((XI_AT(-44) YkCommon_DrawFractionRange(param_1, param_2, param_3, param_4, param_5, (struct o_101c9550_v150 *)param_6, 0x3f800000, 0x3f800000, 0x3f800000, 0x3f800000, 0u, 0u, param_2, param_5, param_6, 0x3f800000, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
     return;
 }
 

@@ -11,7 +11,7 @@ void Tex_DrawNamedTexturePreview_step_DrawPrimitiveUP(uint32_t pnx_entry, uint32
 double d1;
     double d2;
     uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t10;
     uint32_t t11;
     uint32_t t12;

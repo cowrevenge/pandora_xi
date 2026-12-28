@@ -417,7 +417,7 @@ E_102f5b66:;
                 edx = ebx;
             }
         E_102f5c86:;
-            ((struct o_100859d0_v4 *)ecx)->f_48 = edx;
+            ((struct o_100859d0_v5 *)ecx)->f_48 = edx;
             if (((int32_t)(edi + ((struct o_102f5b66_v183 *)in_esi)->f_13c)) > 10)
             {
             E_102f5c96:;
@@ -481,7 +481,7 @@ E_102f5b66:;
             edx = ebx;
         }
     E_102f5bb4:;
-        ((struct o_100859d0_v4 *)ecx)->f_48 = edx;
+        ((struct o_100859d0_v5 *)ecx)->f_48 = edx;
         ((struct o_102f5b66_v228 *)in_esi)->f_140 = 0u;
         ((struct o_102f5b66_v228 *)in_esi)->f_13c = 1u;
     }

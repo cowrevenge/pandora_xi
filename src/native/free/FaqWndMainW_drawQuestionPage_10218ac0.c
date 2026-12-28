@@ -473,7 +473,7 @@ E_10218c2d:
         xi_st16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint16_t)ebp * 0xeu + 0x76u), (uint16_t)((uint16_t)((uint16_t)(t44 - t45) - t46)));
         *out_edx = (edx & 0xffff0000u) | (uint16_t)((uint16_t)(t44 - t45) - t46);
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xccu);
-        t47 = (FDtNodeSlotIter_Slot(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-112))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t47 = (FDtNodeSlotIter_Slot(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-112))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t48 = (*out_edx);
         *out_edx = t48;
         t49 = FDtSlot_DispText(XI_CAST(unsigned char *, t47));
@@ -650,7 +650,7 @@ E_102190c0:
         xi_st16(self + (600), (uint16_t)((uint16_t)(xi_ld16(self + (600)) + 1u)));
         *out_ebx = t106;
         *out_edx = t104;
-        t107 = (FDtHistIter_Next(0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t107 = (FDtHistIter_Next(0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t108 = (*out_edx);
         xi_st32(pnx_sp0 + (-172), (uint32_t)(t106 + 1u));
         *out_edx = t108;
@@ -796,7 +796,7 @@ E_10219252:
     *out_eax = (t132 & 0xffff0000u) | (uint16_t)(t133 + (uint16_t)(t134 + t135));
     *out_edx = (edx & 0xffff0000u) | (uint16_t)((uint16_t)(t138 - t139) - t140);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xccu);
-    t141 = (FDtBrowser_CurDepth(arg1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t141 = (FDtBrowser_CurDepth(arg1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t142 = (*out_ecx);
     t143 = (*out_edx);
     if ((uint16_t)t141 == 0u)
@@ -1008,16 +1008,16 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xccu);
 E_10218dcd:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xccu);
-    t72 = (FDtNodeSlotIter_Slot(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-112))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t72 = (FDtNodeSlotIter_Slot(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-112))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t73 = (*out_edx);
     xi_st32(pnx_sp0 + (-208), (uint32_t)(t72 + 0x1cu));
     *out_eax = t72 + 0x1cu;
     *out_edx = t73;
-    t74 = (GNString_ctor_RC8GNString((uint32_t)(pnx_sp0_src + (uint32_t)(-124)), t72 + 0x1cu, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t74 = (GNString_ctor_RC8GNString((uint32_t)(pnx_sp0_src + (uint32_t)(-124)), t72 + 0x1cu, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t75 = (*out_edx);
     xi_st32(pnx_sp0 + (-208), (uint32_t)(t74));
     *out_edx = t75;
-    t76 = (FaqWndMainW_do_char_equals_nonzero(0u, XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-188))), t74, ebx, in_edi, edx, in_esi, ebx, in_edi, in_esi, (pnx_esp - 0x8u), t74, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t76 = FaqWndMainW_do_char_equals_nonzero(0u, XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-188))), t74, ebx, in_edi, edx, in_esi, ebx, in_edi, in_esi, (pnx_esp - 0x8u), t74, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t77 = (*out_edx);
     xi_st32(pnx_sp0 + (-188), (uint32_t)(t76));
     *out_edx = t77;

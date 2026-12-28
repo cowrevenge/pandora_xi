@@ -18,7 +18,7 @@ void XiSkeletonActor_fn_100c5410(uint32_t in_edx, uintptr_t *out_eax, uintptr_t 
 {
     XI_ENTER
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     struct o_100c5410_t3 **t1;
     uintptr_t t2;
     struct o_100c5410_t3 *t3;

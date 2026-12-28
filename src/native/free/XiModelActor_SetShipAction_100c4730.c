@@ -181,7 +181,7 @@ E_100c47c0:
                     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg2 - arg1));
                     xi_st32(pnx_sp0 + (-16), (uint32_t)(uintptr_t)(self));
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t17 = (uint32_t)(uintptr_t)((YmScheduler_OffsetExecute(ecx, (uint32_t)(uintptr_t)(self), arg2 - arg1, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t17 = (uint32_t)(uintptr_t)((YmScheduler_OffsetExecute(ecx, (uint32_t)(uintptr_t)(self), arg2 - arg1, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
                     eax = t17;
 L_100c47d4: ;
 E_100c47d4:

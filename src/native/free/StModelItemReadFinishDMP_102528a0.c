@@ -14,12 +14,12 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-void StModelItemReadFinishDMP(uintptr_t arg1, uint32_t arg2, struct o_102528a0_2 *arg3, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t StModelItemReadFinishDMP(uintptr_t arg1, uint32_t arg2, struct o_102528a0_2 *arg3, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -37,7 +37,7 @@ void StModelItemReadFinishDMP(uintptr_t arg1, uint32_t arg2, struct o_102528a0_2
     arg3->f_1c = arg1;
     t1 = (eax & 0xffffff00u) | ((uint8_t)(eax | 2u));
     arg3->f_0 = t1;
-    return;
+    return eax;
 L_102528c3:;
     if (arg1 == 0)
     {
@@ -53,7 +53,7 @@ L_102528c3:;
     t3 = (arg3->f_0 & 0xffffff00u) | (arg3->f_0 & 0xefu);
     arg3->f_0 = t3;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef sqMemFree

@@ -34,8 +34,8 @@ void FsMacroContainer_title_file_name(struct o_101a27e0_0 *self, uint32_t in_af,
 #define l_24c (*(uint32_t *)(uintptr_t)(xi_my + (-588)))
 #define l_248 (*(uint32_t *)(uintptr_t)(xi_my + (-584)))
 #define l_244 (*(uintptr_t *)(uintptr_t)(xi_my + (-580)))
-#define l_240 (*(struct o_n8802 *)(uintptr_t)(xi_my + (-576)))
-#define l_120 (*(struct o_n8802 *)(uintptr_t)(xi_my + (-288)))
+#define l_240 (*(struct o_n8858 *)(uintptr_t)(xi_my + (-576)))
+#define l_120 (*(struct o_n8858 *)(uintptr_t)(xi_my + (-288)))
 #else
     uint32_t l_260;
     uintptr_t l_25c;
@@ -45,8 +45,8 @@ void FsMacroContainer_title_file_name(struct o_101a27e0_0 *self, uint32_t in_af,
     uint32_t l_24c;
     uint32_t l_248;
     uintptr_t l_244;
-    struct o_n8802 l_240;
-    struct o_n8802 l_120;
+    struct o_n8858 l_240;
+    struct o_n8858 l_120;
 #endif
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_ecx = 0u;

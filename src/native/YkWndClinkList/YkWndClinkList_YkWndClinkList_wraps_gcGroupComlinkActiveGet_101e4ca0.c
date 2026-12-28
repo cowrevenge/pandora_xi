@@ -17,22 +17,22 @@ uintptr_t YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet(struct x_X
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_100741e0_1 **)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_1018bd30_0 **)(uintptr_t)(xi_my + (-4)))
 #define a_4 (*(uintptr_t *)(uintptr_t)(xi_my + (4)))
 #else
     uintptr_t l_14;
     uintptr_t l_10;
     uint32_t l_c;
     uintptr_t l_8;
-    struct o_100741e0_1 *l_4;
+    struct o_1018bd30_0 *l_4;
     uintptr_t a_4;
     a_4 = arg1;
 #endif
     uintptr_t pnx_callee_edx = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t t1;
     uintptr_t t2;
-    l_4 = (struct o_100741e0_1 *)self;
+    l_4 = (struct o_1018bd30_0 *)self;
     if (((uint8_t)arg1) < 1u)
     {
         eax = arg1;

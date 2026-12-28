@@ -9,7 +9,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void ZoneMap_UnlinkSlotCells(uint32_t pnx_entry, struct o_101679a0_1 *self, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_eax, struct o_101679a0_1 *machine_ebp, uintptr_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t ZoneMap_UnlinkSlotCells(uint32_t pnx_entry, struct o_101679a0_1 *self, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uintptr_t machine_eax, struct o_101679a0_1 *machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uint32_t machine_esi, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -31,7 +31,7 @@ void ZoneMap_UnlinkSlotCells(uint32_t pnx_entry, struct o_101679a0_1 *self, uint
 #endif
     double d16;
     double d9;
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
@@ -362,8 +362,8 @@ E_101679a0:;
         ebx = (uintptr_t)((struct o_101679a0_13 *)arg_0x4);
         loc_4 = t1;
     E_101679bb:;
-        t2 = ((struct o_100030c0_v5 *)ebx)->f_8 + ((struct o_101679a0_v110 *)ecx)->f_c;
-        t3 = ((struct o_101679a0_v110 *)ecx)->f_8;
+        t2 = ((struct o_100030c0_v5 *)ebx)->f_8 + ((struct o_101679a0_v111 *)ecx)->f_c;
+        t3 = ((struct o_101679a0_v111 *)ecx)->f_8;
         arg_0x4 = t2;
         if (((int32_t)t3) <= 0)
         {
@@ -410,12 +410,12 @@ E_101679a0:;
                     esi = 0u;
                 L_10167a72:;
                 E_10167a72:;
-                    if (((struct o_101679a0_v162 *)eax)->a_4[(int32_t)(((struct o_101679a0_v162 *)eax)->f_0 & 0x7ffu)].f_0 == 0u)
+                    if (((struct o_101679a0_v163 *)eax)->a_4[(int32_t)(((struct o_101679a0_v163 *)eax)->f_0 & 0x7ffu)].f_0 == 0u)
                     {
                         goto L_10167a8c;
                     }
-                    ecx = (uintptr_t)(&((struct o_101679a0_v162 *)eax)->a_4[(int32_t)(((struct o_101679a0_v162 *)eax)->f_0 & 0x7ffu)]);
-                    edx = ((struct o_101679a0_v162 *)eax)->a_4[(int32_t)(((struct o_101679a0_v162 *)eax)->f_0 & 0x7ffu)].f_0;
+                    ecx = (uintptr_t)(&((struct o_101679a0_v163 *)eax)->a_4[(int32_t)(((struct o_101679a0_v163 *)eax)->f_0 & 0x7ffu)]);
+                    edx = ((struct o_101679a0_v163 *)eax)->a_4[(int32_t)(((struct o_101679a0_v163 *)eax)->f_0 & 0x7ffu)].f_0;
                 E_10167a86:;
                     eax = edx;
                     esi = ecx;
@@ -445,7 +445,7 @@ E_10167ac6:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 L_101679dd:;
 E_101679dd:;
     eax = arg_0x4;
@@ -474,4 +474,4 @@ E_10167a8c:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ZoneMap_UnlinkSlotCells(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) (XI_SP(a12) ZoneMap_UnlinkSlotCells(((a0) == 0x101679bbu ? 1u : (a0) == 0x101679dau ? 2u : (a0) == 0x101679ddu ? 3u : (a0) == 0x101679e1u ? 4u : (a0) == 0x10167a61u ? 5u : (a0) == 0x10167a68u ? 6u : (a0) == 0x10167a70u ? 7u : (a0) == 0x10167a72u ? 8u : (a0) == 0x10167a86u ? 9u : (a0) == 0x10167a8cu ? 10u : (a0) == 0x10167a93u ? 11u : (a0) == 0x10167a97u ? 12u : (a0) == 0x10167a9du ? 13u : (a0) == 0x10167ac5u ? 14u : (a0) == 0x10167ac6u ? 15u : 0u), (struct o_101679a0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (struct o_101679a0_1 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (uintptr_t)(uintptr_t)(a13), (a14), (a15), (a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22)))
+#define ZoneMap_UnlinkSlotCells(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a12) ZoneMap_UnlinkSlotCells(((a0) == 0x101679bbu ? 1u : (a0) == 0x101679dau ? 2u : (a0) == 0x101679ddu ? 3u : (a0) == 0x101679e1u ? 4u : (a0) == 0x10167a61u ? 5u : (a0) == 0x10167a68u ? 6u : (a0) == 0x10167a70u ? 7u : (a0) == 0x10167a72u ? 8u : (a0) == 0x10167a86u ? 9u : (a0) == 0x10167a8cu ? 10u : (a0) == 0x10167a93u ? 11u : (a0) == 0x10167a97u ? 12u : (a0) == 0x10167a9du ? 13u : (a0) == 0x10167ac5u ? 14u : (a0) == 0x10167ac6u ? 15u : 0u), (struct o_101679a0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (struct o_101679a0_1 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t)(uintptr_t)(a13), (a14), (a15), (a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))

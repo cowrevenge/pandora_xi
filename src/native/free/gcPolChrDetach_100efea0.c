@@ -11,7 +11,7 @@ uint32_t gcPolChrDetach(uint32_t pnx_entry, uint32_t arg1, uint32_t in_cf, uint3
 unsigned cf;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_6c;
     uint32_t loc_70;

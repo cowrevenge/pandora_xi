@@ -27,7 +27,7 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     switch (pnx_entry)
     {
@@ -312,9 +312,9 @@ L_101c955d:;
 E_101c955d:;
     *out_eax = in_eax;
     *out_ecx = self;
-    t1 = (get_font_by_index(0u, out_eax), 0u);
+    t1 = (get_font_by_index(0u, out_eax), (*out_eax));
     t2 = (*out_ecx);
-    if (t1 != 0u)
+    if (t1 != 0)
     {
         eax = t1;
         ecx = t2;
@@ -363,22 +363,22 @@ E_101c9585:;
             goto L_101c95a2;
         }
     E_101c9598:;
-        ecx = (*((struct o_n8851 **)eax))->a_0[95];
+        ecx = (*((struct o_n8909 **)eax))->a_0[95];
     L_101c95cf:;
     E_101c95cf:;
         if (ecx != 0)
         {
         E_101c95d3:;
-            edi = (((uint32_t)edi + ((uint32_t)((int16_t)((struct o_101c9550_v149 *)ecx)->f_22))) - ((uint32_t)((int16_t)((struct o_101c9550_v149 *)ecx)->f_20))) - 1u;
-            ecx = (uint32_t)((int16_t)((struct o_101c9550_v149 *)ecx)->f_20);
+            edi = (((uint32_t)edi + ((uint32_t)((int16_t)((struct o_101c9550_v150 *)ecx)->f_22))) - ((uint32_t)((int16_t)((struct o_101c9550_v150 *)ecx)->f_20))) - 1u;
+            ecx = (uint32_t)((int16_t)((struct o_101c9550_v150 *)ecx)->f_20);
         }
     }
 L_101c95e1:;
 E_101c95e1:;
-    if (((struct o_101c9550_v152 *)esi)->f_1 != 0u)
+    if (((struct o_101c9550_v153 *)esi)->f_1 != 0u)
     {
-        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_101c9550_v152 *)esi)->f_1;
-        esi = (uintptr_t)(&((struct o_101c9550_v152 *)esi)->f_1);
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_101c9550_v153 *)esi)->f_1;
+        esi = (uintptr_t)(&((struct o_101c9550_v153 *)esi)->f_1);
         goto L_101c9579;
     }
 L_101c95e9:;
@@ -394,7 +394,7 @@ E_101c95a2:;
         goto L_101c95b1;
     }
 E_101c95a7:;
-    ecx = (*((struct o_n8851 **)eax))->a_0[96];
+    ecx = (*((struct o_n8909 **)eax))->a_0[96];
     goto L_101c95cf;
 L_101c95b1:;
 E_101c95b1:;
@@ -410,7 +410,7 @@ E_101c95c2:;
         goto L_101c95e1;
     }
 E_101c95ca:;
-    ecx = (*((struct o_n8851 **)eax))->a_0[(int32_t)((uint32_t)ecx)];
+    ecx = (*((struct o_n8909 **)eax))->a_0[(int32_t)((uint32_t)ecx)];
     goto L_101c95cf;
     return eax;
 }

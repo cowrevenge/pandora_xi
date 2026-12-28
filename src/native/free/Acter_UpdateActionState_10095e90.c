@@ -7,11 +7,11 @@
 #include "XiAtelBuff_fn_100956c0_100956c0.h"
 #include "XiAtelBuff_fn_10095790_10095790.h"
 
-void Acter_UpdateActionState(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t Acter_UpdateActionState(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
@@ -52,7 +52,7 @@ uint32_t eax;
     case 0x10095eceu: loc_4 = ((uint32_t)(uintptr_t)(self) & 0xffffffu) | 0x1000000u; goto L_10095ece;
     default: XI_TRAP(0x10095ebeu, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_10095ec5: ;
     if ((uint8_t)ebx == 0u)
     {
@@ -139,7 +139,7 @@ L_10095f16: ;
     t16 = (t15 & 0xffffff00u) | (t15 & 0xcfu);
     xi_st32(XI_PTR(unsigned char *, arg1) + (288), (uint32_t)(t16));
     xi_st8(XI_PTR(unsigned char *, arg1) + (238), (uint8_t)(0u));
-    return;
+    return (uint32_t)(eax);
 L_10095f12: ;
     ecx = (ecx & 0xffffff00u) | loc_4 >> 0x18u;
     goto L_10095f16;
@@ -153,7 +153,7 @@ L_10095f72: ;
     xi_st32(XI_PTR(unsigned char *, arg1) + (296), (uint32_t)(t18 | 0x40000000u));
     t19 = (t17 & 0xffffff00u) | (t17 & 0xefu) | 0x20u;
     xi_st32(XI_PTR(unsigned char *, arg1) + (288), (uint32_t)(t19));
-    return;
+    return (uint32_t)(eax);
 L_10095fab: ;
     if ((uint8_t)ebx != 0u)
     {
@@ -168,5 +168,5 @@ L_10095fab: ;
         }
     }
 L_10095fd3: ;
-    return;
+    return (uint32_t)(eax);
 }

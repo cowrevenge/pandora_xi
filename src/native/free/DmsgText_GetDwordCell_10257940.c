@@ -24,7 +24,7 @@ uintptr_t DmsgText_GetDwordCell(struct o_1007bb90_v29 *self, uintptr_t arg1, uin
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    if ((uint32_t)arg1 < self->f_4->f_28)
+    if ((uint32_t)arg1 < (uint32_t)self->f_4->f_28)
     {
         goto L_10257955;
     }

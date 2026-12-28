@@ -174,7 +174,7 @@ L_1019bae8: ;
         *out_eax = (in_eax & 0xffff0000u) | (uint16_t)arg1;
         *out_edx = in_edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t32 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037a6e0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t32 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037a6e0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
         t33 = (*out_edx);
         eax = t32;
         edx = t33;

@@ -19,7 +19,7 @@ void ConquestPointsMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, ui
     uint32_t pnx_esp = pnx_sp0_src - 0x4cu;
 uint32_t eax;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -95,7 +95,7 @@ L_101e979e: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x30u;
-    t10 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10381e94u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10381e94u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t11;

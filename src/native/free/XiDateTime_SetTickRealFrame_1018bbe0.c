@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "XiDateTime_SetTickRealFrame_1018bbe0.h"
 
-void XiDateTime_SetTickRealFrame(struct o_1002d680_1 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
+uintptr_t XiDateTime_SetTickRealFrame(struct o_10042660_0 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uint32_t ebx;
     uint32_t edi;
     uintptr_t edx;
@@ -63,8 +63,8 @@ L_1018bc10:;
     }
     self->a_0[0].f_0 = esi;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiDateTime_SetTickRealFrame(a0, a1, a2, a3, a4) XiDateTime_SetTickRealFrame((struct o_1002d680_1 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define XiDateTime_SetTickRealFrame(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)XiDateTime_SetTickRealFrame((struct o_10042660_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

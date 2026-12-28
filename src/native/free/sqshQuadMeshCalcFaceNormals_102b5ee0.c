@@ -16,7 +16,7 @@ uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t esi;
     uint32_t t1;
     uint32_t t10;
@@ -94,7 +94,7 @@ E_102b5f1a:
         xi_st32(pnx_sp0 + (-80), (uint32_t)(ebx));
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
-        t3 = (SqMem_AllocZeroed(ebx, 0xcu, 0x103c2074u, 0xb4u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (SqMem_AllocZeroed(ebx, 0xcu, 0x103c2074u, 0xb4u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         xi_st32(XI_PTR(unsigned char *, ebp) + (80), (uint32_t)(t3));
     }
 E_102b5f32:

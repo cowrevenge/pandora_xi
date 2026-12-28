@@ -14,7 +14,7 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -146,7 +146,7 @@ L_10143bc5: ;
     *out_ebx = 0u;
     *out_edx = t21;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t22 = (FFwNumLabel_DrawNumber(XI_CAST(unsigned char *, esi), t21, 0x80808080u, 0u, 0u, edi, esi, (pnx_esp - 0xcu), t21), 0u);
+    t22 = FFwNumLabel_DrawNumber(XI_CAST(unsigned char *, esi), t21, 0x80808080u, 0u, 0u, edi, esi, (pnx_esp - 0xcu), t21);
     t23 = (*out_edx);
     if (edi != 1u)
     {

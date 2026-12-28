@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "D3DX_median_cut_10306dd5.h"
 
-void D3DX_median_cut(uint32_t arg4, uintptr_t arg1, uintptr_t arg2, uint32_t in_esi, uint32_t arg_0xc, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t D3DX_median_cut(uint32_t arg4, uintptr_t arg1, uintptr_t arg2, uint32_t in_esi, uint32_t arg_0xc, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
@@ -186,7 +186,7 @@ void D3DX_median_cut(uint32_t arg4, uintptr_t arg1, uintptr_t arg2, uint32_t in_
     L_10306f23:;
     }
     *out_esi = in_esi;
-    return;
+    return eax;
 L_10306dfd:;
     goto L_10306e00;
 }

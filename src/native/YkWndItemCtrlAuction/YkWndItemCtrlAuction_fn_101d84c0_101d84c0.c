@@ -124,7 +124,7 @@ L_101d855f: ;
 L_101d8569: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t14 = (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), 0u, 0u, eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), 0u, 0u, eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;

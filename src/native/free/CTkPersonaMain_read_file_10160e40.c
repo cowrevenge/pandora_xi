@@ -66,9 +66,9 @@ void CTkPersonaMain_read_file(struct o_10160e40_0 *self, uintptr_t in_ebp, uintp
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t2;
-    uint32_t t3;
+    struct o_10160e40_t3 *t3;
     uint32_t t4;
-    struct o_10160e40_v25 *t5;
+    struct o_10160e40_t3 *t5;
     uint32_t t6;
     uint32_t t7;
     uintptr_t t8;
@@ -83,28 +83,28 @@ void CTkPersonaMain_read_file(struct o_10160e40_0 *self, uintptr_t in_ebp, uintp
         ecx = t1;
         edx = t2;
         *out_eax = eax;
-        t3 = (uint32_t)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x68u), out_eax, out_ecx, out_edx));
+        t3 = ((struct o_10160e40_t3 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x68u), out_eax, out_ecx, out_edx)));
         t4 = (uint32_t)(*out_edx);
-        if (t3 == 0u)
+        if (t3 == 0)
         {
             edx = t4;
             eax = 0u;
         }
         else
         {
-            eax = t3;
+            eax = (uintptr_t)t3;
             edx = t4;
-            *out_eax = eax;
+            *out_eax = (uintptr_t)((struct o_10160e40_t3 *)eax);
             *out_edx = (uint32_t)edx;
-            t5 = (YkCommon_Init(-8, eax, in_ebp, in_ebx, in_edi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi), (struct o_10160e40_v25 *)0);
+            t5 = (YkCommon_Init(-8, (uintptr_t)((struct o_10160e40_t3 *)eax), in_ebp, in_ebx, in_edi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi), ((struct o_10160e40_t3 *)(*out_eax)));
             t6 = (uint32_t)(*out_edx);
             eax = (uintptr_t)t5;
             edx = t6;
         }
-        self->f_61c = (struct o_10160e40_v25 *)((struct o_10160e40_v27 *)eax);
-        *out_eax = (uintptr_t)((struct o_10160e40_v27 *)eax);
+        self->f_61c = (struct o_10160e40_t3 *)((struct o_10160e40_v28 *)eax);
+        *out_eax = (uintptr_t)((struct o_10160e40_v28 *)eax);
         *out_edx = edx;
-        t7 = (file_buffer_alloc_and_read(-12, 0x0u, (uintptr_t)((struct o_10160e40_v27 *)eax), 0x20u, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, 0x20u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+        t7 = (uint32_t)(file_buffer_alloc_and_read(-12, 0x0u, (uintptr_t)((struct o_10160e40_v28 *)eax), 0x20u, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, 0x20u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         t10 = Scene_GetTableValue(-12, 0x1du, t9, out_edx);

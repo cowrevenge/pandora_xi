@@ -34,7 +34,7 @@ uint32_t eax;
             *out_eax = t1;
             *out_edx = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t3 = (SqBounds_ComputeBounds(arg1 + 0x14u, t2, t1, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+            t3 = SqBounds_ComputeBounds(arg1 + 0x14u, t2, t1, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u);
             t4 = (*out_edx);
             eax = t3;
             edx = t4;

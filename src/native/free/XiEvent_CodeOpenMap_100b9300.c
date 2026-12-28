@@ -7,12 +7,12 @@
 #ifdef XI_JUDGE32
 #include "XiEvent_open_mapframe_menu_100b2570.h"
 #ifdef XI_STACK
-#define XiEvent_open_mapframe_menu(sp, a0, a1, a2, a3, a4, a5, a7, a8) (XiEvent_open_mapframe_menu)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define XiEvent_open_mapframe_menu(sp, a0, a1, a2, a3, a4, a5, a7, a8) ((uintptr_t)(uint32_t)(XiEvent_open_mapframe_menu)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #else
-#define XiEvent_open_mapframe_menu(sp, a0, a1, a2, a3, a4, a5, a7, a8) (XiEvent_open_mapframe_menu)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define XiEvent_open_mapframe_menu(sp, a0, a1, a2, a3, a4, a5, a7, a8) ((uintptr_t)(uint32_t)(XiEvent_open_mapframe_menu)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #endif
 #else
-extern void XiEvent_open_mapframe_menu(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+extern uintptr_t XiEvent_open_mapframe_menu(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiEvent_open_mapframe_menu(sp, ...) (XiEvent_open_mapframe_menu)(__VA_ARGS__)
 #endif
 void XiEvent_CodeOpenMap(struct o_100afec0_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
@@ -22,7 +22,7 @@ void XiEvent_CodeOpenMap(struct o_100afec0_0 *param_1, uintptr_t in_eax, uintptr
     uintptr_t pnx_callee_ecx = 0u;
     short sVar1;
     sVar1 = ((XI_AT(-8) XiEvent_getwork(1, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
-    (XiEvent_open_mapframe_menu(-24, 1, (int)sVar1, 0xffffffff, 0, 0, (*out_edx), &pnx_callee_ecx, out_edx), 0u);
+    (((uint32_t)XiEvent_open_mapframe_menu(-24, 1, (int)sVar1, 0xffffffff, 0, 0, (*out_edx), &pnx_callee_ecx, out_edx)), 0u);
     param_1->f_256 = (uint16_t)(((int16_t)param_1->f_256) + 3);
     return;
 }

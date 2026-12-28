@@ -22,7 +22,7 @@ void ZoneMap_Update(uint32_t param_1, uint32_t in_esi, uint32_t in_fswx, uint32_
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (4)) != 0) {
         *out_eax = (ZoneMap_Update((*out_ecx), 0u, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
       }
-      *out_eax = (ZoneMap_SaveState((*out_ecx), (*out_eax), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx), 0u);
+      *out_eax = ZoneMap_SaveState((*out_ecx), (*out_eax), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx);
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (16)) != 0) {
         *out_eax = pnx_gcall_at(pnx_esp, 0x1018add0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 0u);
       }

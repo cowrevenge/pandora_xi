@@ -284,7 +284,7 @@ E_102f723d:
     *out_edx = edx;
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t5 = (D3DX_inflate_blocks(t3, arg1, edi, in_edi, 0u, ebx, edi, edx, 0u, 0u, 0u, 0u, 0u, ebx, edi, 0u, (pnx_esp - 0x14u), t3, edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t5 = (D3DX_inflate_blocks(t3, arg1, edi, in_edi, 0u, ebx, edi, edx, 0u, 0u, 0u, 0u, 0u, ebx, edi, 0u, (pnx_esp - 0x14u), t3, edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (t5 != 0xfffffffdu)

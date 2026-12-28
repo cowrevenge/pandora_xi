@@ -1,27 +1,19 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102acf40 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102acf40.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqshCurves_Create_102acf40.h"
 #include "SqMem_AllocZeroed_10275d60.h"
-
-/* not converted yet: SqshCurves_Init */
-#ifdef XI_JUDGE32
 #include "SqshCurves_Init_102acf60.h"
-#define SqshCurves_Init(a0, a1, a2, a3) (SqshCurves_Init)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void SqshCurves_Init(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
-void SqshCurves_Create(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+void SqshCurves_Create(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    struct o_102acf40_v3 *uVar1;
-    uVar1 = ((XI_AT(-20) SqMem_AllocZeroed(1u, 108u, (uintptr_t)(&g_103bef68), 36u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_102acf40_v3 *)(*out_eax)));
-    (SqshCurves_Init((uintptr_t)uVar1, (uintptr_t)((struct o_102acf40_v3 *)(*out_eax)), &pnx_callee_ecx, out_edx), 0u);
-    *out_eax = (uintptr_t)uVar1;
-    return;
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_ecx = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t uVar1;
+    uVar1 = (SqMem_AllocZeroed(1u, 108u, 272363368u, 36u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+      (SqshCurves_Init(uVar1, (*out_eax), &pnx_callee_ecx, out_edx), 0u);
+      *out_eax = (uint32_t)(uVar1); return;
+/* COW_LIFTED END */
 }
-
-#undef SqshCurves_Init
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define SqshCurves_Create(a0, a1, a2, a3) (XI_SP(a0) SqshCurves_Create((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

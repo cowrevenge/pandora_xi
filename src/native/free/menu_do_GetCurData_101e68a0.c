@@ -34,7 +34,7 @@ uint32_t menu_do_GetCurData(uint32_t pnx_entry, struct x_XiDateTime *arg1, uintp
     uint8_t l_5;
     uintptr_t l_4;
 #endif
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;

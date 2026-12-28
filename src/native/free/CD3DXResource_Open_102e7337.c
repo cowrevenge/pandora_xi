@@ -18,11 +18,11 @@ uintptr_t CD3DXResource_Open(uint32_t pnx_entry, struct o_102e72fd_0 *self, uint
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uintptr_t t10;
     uintptr_t t11;
@@ -241,7 +241,7 @@ E_102e7337:;
     {
     E_102e7345:;
         *out_eax = in_eax;
-        t1 = (XI_AT(-20) CD3DXResource_Close(0u, self, (uint32_t)eax, esi, (struct o_102e72fd_0 *)esi, out_ecx, &pnx_callee_esi));
+        t1 = (XI_AT(-20) CD3DXResource_Close(0u, self, eax, esi, (struct o_102e72fd_0 *)esi, out_ecx, &pnx_callee_esi));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         eax = t1;

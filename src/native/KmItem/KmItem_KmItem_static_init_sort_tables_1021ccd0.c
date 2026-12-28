@@ -15,8 +15,8 @@ void KmItem_KmItem_static_init_sort_tables(uint32_t in_eax, uint32_t in_ebx, uin
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
-    uint32_t ebx;
-    uint32_t edx;
+    uint32_t ebx = in_ebx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;

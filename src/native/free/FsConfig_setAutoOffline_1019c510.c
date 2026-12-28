@@ -24,7 +24,7 @@ void FsConfig_setAutoOffline(uint32_t pnx_entry, void *self, uint32_t in_eax, ui
 #else
     uint32_t l_4;
 #endif
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t esi;
@@ -36,12 +36,12 @@ void FsConfig_setAutoOffline(uint32_t pnx_entry, void *self, uint32_t in_eax, ui
     uint32_t t5;
     void *t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     void *t9;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
@@ -49,7 +49,7 @@ void FsConfig_setAutoOffline(uint32_t pnx_entry, void *self, uint32_t in_eax, ui
             *out_esi = l_4;
             goto E_1019c519;
         case 2:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
@@ -57,7 +57,7 @@ void FsConfig_setAutoOffline(uint32_t pnx_entry, void *self, uint32_t in_eax, ui
             *out_esi = l_4;
             goto E_1019c534;
         case 3:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
@@ -73,7 +73,7 @@ void FsConfig_setAutoOffline(uint32_t pnx_entry, void *self, uint32_t in_eax, ui
             *out_esi = l_4;
             goto E_1019c557;
         case 5:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
@@ -118,7 +118,7 @@ L_1019c557:;
 E_1019c557:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t8 = (FsConfig_setConfigValue(-16, 0x41u, 0xffffffffu, out_eax, out_ecx, out_edx), 0u);
+    t8 = (FsConfig_setConfigValue(-16, 0x41u, 0xffffffffu, out_eax, out_ecx, out_edx), (*out_eax));
     t9 = ((void *)(*out_ecx));
     t10 = (*out_edx);
     eax = t8;

@@ -2,10 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_null_convert_10305bf2.h"
 
-void D3DX_null_convert(uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x14, uint32_t *out_edx)
+uint32_t D3DX_null_convert(uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x14, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -80,5 +80,5 @@ L_10305c4d: ;
         edx = edx + 4u;
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

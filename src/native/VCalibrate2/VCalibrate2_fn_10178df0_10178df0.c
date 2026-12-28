@@ -22,7 +22,7 @@ uint32_t VCalibrate2_fn_10178df0(struct VCalibrate2 *self, uint32_t arg1, uint32
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_10;
     uint32_t loc_4;
     uint32_t loc_8;

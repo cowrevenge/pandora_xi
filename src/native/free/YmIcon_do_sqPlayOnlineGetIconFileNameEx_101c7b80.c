@@ -55,7 +55,7 @@ E_101c7b80:
     xi_st32(pnx_sp0 + (-528), (uint32_t)(arg1));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20cu);
-    t1 = (uint32_t)(uintptr_t)((YmIcon_do_sqPlayOnlineGetIconFileNameEx_inner_step((uint32_t)(uintptr_t)(self), arg1, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t1 = (uint32_t)(uintptr_t)((YmIcon_do_sqPlayOnlineGetIconFileNameEx_inner_step((uint32_t)(uintptr_t)(self), arg1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t2 = (*out_edx);
     if (t1 != 0u)
     {

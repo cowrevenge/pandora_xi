@@ -2,11 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_parse_augments_inner_step_c_inner_step_c_10100cc0.h"
 
-void item_parse_augments_inner_step_c_inner_step_c(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t item_parse_augments_inner_step_c_inner_step_c(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t cf;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -116,7 +116,7 @@ E_10100d3b:
         goto L_10100d16;
     }
 E_10100d41:
-    return;
+    return (uint32_t)(eax);
 L_10100d02: ;
 E_10100d02:
     ebx = arg3;

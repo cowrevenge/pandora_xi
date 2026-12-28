@@ -123,7 +123,7 @@ E_10057c91:
     *out_eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = (uint32_t)(uintptr_t)((YmSchedulerTask_fn_100573e0((struct YmSchedulerTask *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t2, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (uint32_t)(uintptr_t)(YmSchedulerTask_fn_100573e0((struct YmSchedulerTask *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t2, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -132,7 +132,7 @@ L_10057ca4: ;
 E_10057ca4:
     *out_eax = 0u;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = (uint32_t)(uintptr_t)((YmSchedulerTask_fn_100573e0((struct YmSchedulerTask *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t4 = (uint32_t)(uintptr_t)(YmSchedulerTask_fn_100573e0((struct YmSchedulerTask *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)));
     eax = t4;
 L_10057cb0: ;
 E_10057cb0:

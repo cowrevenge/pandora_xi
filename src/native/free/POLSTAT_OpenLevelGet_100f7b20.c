@@ -4,7 +4,7 @@
 
 void POLSTAT_OpenLevelGet(uintptr_t *out_eax)
 {
-    *out_eax = ((struct o_100f7790_v61 *)g_104df90c)->f_38;
+    *out_eax = ((struct o_100f7790_v62 *)g_104df90c)->f_38;
     return;
 }
 

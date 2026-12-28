@@ -7,7 +7,7 @@
 void YmAttachments_YmAttachments_OnDeleteCaster(struct o_1003b750_0 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     if (((uint8_t)arg1) == 0u)
     {
@@ -16,7 +16,7 @@ void YmAttachments_YmAttachments_OnDeleteCaster(struct o_1003b750_0 *self, uint3
     else
     {
         *out_edx = in_edx;
-        ((XI_AT(-4) YmAttachments_fn_1003c6e0((void *)self, (uint32_t)edx, out_edx)), 0u);
+        ((XI_AT(-4) YmAttachments_fn_1003c6e0((void *)self, edx, out_edx)), 0u);
         t1 = (*out_edx);
         edx = t1;
     }

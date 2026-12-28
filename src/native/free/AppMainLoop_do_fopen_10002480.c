@@ -174,7 +174,7 @@ E_10002480:;
     *out_eax = t6;
     *out_ecx = t7;
     *out_edx = t5;
-    t8 = ((XI_AT(-24) fn_1031201e((uintptr_t)t1, (uintptr_t)(&g_1034f2d0), out_eax, out_ecx, out_edx)), 0u);
+    t8 = ((XI_AT(-24) fn_1031201e((uintptr_t)t1, (uintptr_t)(&g_1034f2d0), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t9 = (uint32_t)(*out_ecx);
     t10 = (uint32_t)(*out_edx);
     if (t8 == 0u)

@@ -31,14 +31,14 @@ uintptr_t D3DX_jpeg_start_decompress(uint32_t pnx_entry, struct o_10018310_3 *se
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
-    struct o_102ed879_v154 *t10;
+    struct o_102ed879_v155 *t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_102ed879_v92 *t4;
+    struct o_102ed879_v93 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;
@@ -189,7 +189,7 @@ E_102ed879:;
     }
 E_102ed887:;
     *out_eax = in_eax;
-    t1 = (uint32_t)((uint32_t)(D3DX_jinit_master_decompress(-12, (uintptr_t)self, (uintptr_t)arg1, 0u, in_ebp, in_ebx, in_edi, in_edx, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u));
+    t1 = (D3DX_jinit_master_decompress(-12, (uintptr_t)self, (uintptr_t)arg1, 0u, in_ebp, in_ebx, in_edi, in_edx, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
     t2 = (*out_edx);
     if (arg1->f_40 == 0u)
     {
@@ -271,7 +271,7 @@ E_102ed8da:;
         }
     L_102ed8eb:;
     E_102ed8eb:;
-        ((struct o_102ed879_v108 *)ecx)->f_4 = (uint32_t)((uint32_t)((struct o_102ed879_v108 *)ecx)->f_4 + 1u);
+        ((struct o_102ed879_v109 *)ecx)->f_4 = (uint32_t)((uint32_t)((struct o_102ed879_v109 *)ecx)->f_4 + 1u);
         if (((int32_t)arg1->f_8->f_4) < ((int32_t)arg1->f_8->f_8))
         {
             ecx = arg1->f_8->f_8;
@@ -282,7 +282,7 @@ E_102ed8da:;
             ecx = arg1->f_8->f_8;
         E_102ed8f9:;
             t7 = (uint32_t)ecx + arg1->f_118;
-            ((struct o_102ed879_v117 *)eax)->f_8 = t7;
+            ((struct o_102ed879_v118 *)eax)->f_8 = t7;
             edx = t7;
         }
     }

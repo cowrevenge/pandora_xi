@@ -25,7 +25,7 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t10;
@@ -99,7 +99,7 @@ E_101d3aae:
         {
 E_101d3ab8:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-            t2 = (PlantMenu_GetWord58(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t2 = (PlantMenu_GetWord58(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t3 = (*out_ecx);
             if ((self->field_0x7e6) != (uint16_t)t2)
             {
@@ -131,7 +131,7 @@ E_101d3ad6:
 E_101d3ae4:
             *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-            t5 = (YkFurniture_dtor(XI_CAST(unsigned char *, esi), eax, edi, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t5 = (YkFurniture_dtor(XI_CAST(unsigned char *, esi), eax, edi, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t6 = (*out_ecx);
             t7 = (*out_edx);
             *out_ecx = t6;
@@ -195,7 +195,7 @@ E_101d3b43:
         *out_edx = edx;
         t17 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
         pnx_esp = pnx_sp0_src - 0x14u;
-        t18 = (YkMyroom_YkMyroom_Locate(XI_PTRP(struct YkMyroom *, self), t17, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t18 = (YkMyroom_YkMyroom_Locate(XI_PTRP(struct YkMyroom *, self), t17, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t19 = (*out_edx);
         eax = t18;
         edx = t19;
@@ -217,7 +217,7 @@ E_101d3b4d:
 E_101d3b5d:
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t22 = (PlantMenu_GetWord58(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, edi) + (0))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t22 = (PlantMenu_GetWord58(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, edi) + (0))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t23 = (*out_edx);
         self->field_0x7e6 = (uint16_t)((uint16_t)t22);
 ;

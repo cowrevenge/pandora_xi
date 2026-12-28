@@ -20,11 +20,11 @@ void system_message_show_formatted_wrapper(uint32_t arg1, uintptr_t in_df, uint3
 #ifdef XI_STACK
 #define l_5c (*(uintptr_t *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(uint32_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10077ed0_v111 *)(uintptr_t)(xi_my + (-84)))
+#define l_54 (*(struct o_10077ed0_v112 *)(uintptr_t)(xi_my + (-84)))
 #else
     uintptr_t l_5c;
     uint32_t l_58;
-    struct o_10077ed0_v111 l_54;
+    struct o_10077ed0_v112 l_54;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ecx = 0u;
@@ -33,7 +33,7 @@ void system_message_show_formatted_wrapper(uint32_t arg1, uintptr_t in_df, uint3
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = (uint32_t)(*out_edx);
     uintptr_t t1;
     uintptr_t t2;
     if (((uint16_t)arg1) == 0u)

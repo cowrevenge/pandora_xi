@@ -13,7 +13,7 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -198,7 +198,7 @@ E_1010ba04:
         *out_edi = (uint32_t)(uintptr_t)(self) + 8u;
         *out_ebp = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t15 = (FDtBrowser_wraps_free_c(0u, XI_CAST(unsigned char *, esi), eax, edx, esi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t15 = (FDtBrowser_wraps_free_c(0u, XI_CAST(unsigned char *, esi), eax, edx, esi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t16 = (*out_ecx);
         t17 = (*out_edx);
         *out_edx = t17;
@@ -238,7 +238,7 @@ E_1010ba2e:
         *out_edi = edi;
         *out_ebp = (uint32_t)(uintptr_t)(self);
         pnx_esp = pnx_sp0_src - 0xcu;
-        t24 = (FDtBrowser_wraps_free_c(0u, XI_CAST(unsigned char *, edi), eax, edx, esi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t24 = (FDtBrowser_wraps_free_c(0u, XI_CAST(unsigned char *, edi), eax, edx, esi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t25 = (*out_ecx);
         t26 = (*out_edx);
         *out_ecx = t25;

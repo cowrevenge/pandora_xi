@@ -21,7 +21,7 @@ uintptr_t XiString_do_c_str(struct o_10155e00_t3 *self, struct o_1018d410_1 *sta
     uintptr_t pnx_callee_esi = 0u;
     struct x_menu_conf1 *r1;
     *out_ecx = (uintptr_t)stack_arg;
-    r1 = (XiString_c_str((uintptr_t)stack_arg, out_eax), (struct x_menu_conf1 *)0);
+    r1 = (XiString_c_str((uintptr_t)stack_arg, out_eax), ((struct x_menu_conf1 *)(*out_eax)));
     *out_eax = (uintptr_t)r1;
     *out_eax = (XI_AT(-12) XiString_Assign_n(0u, (uintptr_t)self, (uintptr_t)r1, 0xFFFFFFFFu, in_af, in_cf, in_df, (*out_eax), in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     return (*out_eax);

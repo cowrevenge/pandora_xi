@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsChatFilterConfigMenu_fn_10198fa0_10198fa0.h"
 
-void FsChatFilterConfigMenu_fn_10198fa0(struct o_10198fa0_0 *param_1, uint32_t param_2)
+void FsChatFilterConfigMenu_fn_10198fa0(struct o_10053860_0 *param_1, uint32_t param_2)
 {
     if (param_2 == 8)
     {
@@ -12,4 +12,4 @@ void FsChatFilterConfigMenu_fn_10198fa0(struct o_10198fa0_0 *param_1, uint32_t p
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsChatFilterConfigMenu_fn_10198fa0(a0, a1) FsChatFilterConfigMenu_fn_10198fa0((struct o_10198fa0_0 *)(uintptr_t)(a0), (a1))
+#define FsChatFilterConfigMenu_fn_10198fa0(a0, a1) FsChatFilterConfigMenu_fn_10198fa0((struct o_10053860_0 *)(uintptr_t)(a0), (a1))

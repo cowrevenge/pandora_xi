@@ -2,10 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqgxVertexShaderRelease_10284f10.h"
 
-void sqgxVertexShaderRelease(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t sqgxVertexShaderRelease(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -39,5 +39,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
 E_10284f3e:
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

@@ -11,8 +11,8 @@ void XiModelActor_XiModelActor_release_resources(uint32_t pnx_entry, struct XiMo
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
-uint32_t eax;
-    uint32_t edx;
+uint32_t eax = (*out_eax);
+    uint32_t edx = in_edx;
     uint32_t loc_4;
     uint32_t loc_8;
     uint32_t pf;

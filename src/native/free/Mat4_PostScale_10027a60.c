@@ -15,7 +15,7 @@
 extern void KzObject_fn_10027d10(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, ...);
 #define KzObject_fn_10027d10(sp, ...) (KzObject_fn_10027d10)(__VA_ARGS__)
 #endif
-void Mat4_PostScale(void *self, struct o_1000f790_1 *arg1, uintptr_t *out_edx)
+uint32_t Mat4_PostScale(void *self, struct o_1000f790_1 *arg1, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -43,8 +43,7 @@ void Mat4_PostScale(void *self, struct o_1000f790_1 *arg1, uintptr_t *out_edx)
     t4 = arg1->f_c;
     *(&l_40.f_3c) = t4;
     l_44 = (uintptr_t)(&l_40);
-    (KzObject_fn_10027d10(64, t1, (uintptr_t)(&l_40), 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, out_edx, (uintptr_t)(&l_40)), (uint32_t)pnx_callee_eax);
-    return;
+    return (KzObject_fn_10027d10(64, t1, (uintptr_t)(&l_40), 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, out_edx, (uintptr_t)(&l_40)), (uint32_t)pnx_callee_eax);
 }
 
 #undef KzObject_fn_10027d10

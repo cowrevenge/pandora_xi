@@ -15,7 +15,7 @@ uint32_t RecvMessageTalk(uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x1b4u;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

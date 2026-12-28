@@ -11,7 +11,7 @@ uint32_t fn_1031474c(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uin
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

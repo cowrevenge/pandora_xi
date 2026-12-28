@@ -9,9 +9,9 @@
 #else
 extern void YkJpgBit_WriteBits(uintptr_t, uintptr_t);
 #endif
-void YkJpeg_HuffBlock(struct x_YkAlbum *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t arg_0x8, uintptr_t *out_ebx, uintptr_t *out_edx)
+uint32_t YkJpeg_HuffBlock(struct x_YkAlbum *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t arg_0x8, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t edi;
     uint32_t edx;
     uint32_t t1;
@@ -40,7 +40,7 @@ void YkJpeg_HuffBlock(struct x_YkAlbum *self, uint32_t arg1, uint32_t in_ebx, ui
         }
     }
     *out_ebx = in_ebx;
-    return;
+    return eax;
 L_101d0997:;
     eax = arg_0x8;
     goto L_101d099b;

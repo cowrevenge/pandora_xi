@@ -169,7 +169,7 @@ L_100873f7: ;
     *out_edx = t31;
     t32 = (XI_GLOBAL(uint32_t, 0x105781fcu));
     pnx_esp = pnx_sp0_src - 0x8u;
-    t33 = (AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk(XI_CAST(unsigned char *, t32), 0u, t30, t27, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t33 = AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk(XI_CAST(unsigned char *, t32), 0u, t30, t27, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t34 = (*out_ecx);
     t35 = (*out_edx);
     (content_flag_clear((uint32_t)(uint8_t)(4u)), 0u);

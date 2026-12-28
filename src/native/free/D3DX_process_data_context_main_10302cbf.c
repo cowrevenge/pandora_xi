@@ -23,7 +23,7 @@ void D3DX_process_data_context_main(void *self, uint32_t arg4, struct o_10302cbf
     uintptr_t ebx;
     uintptr_t ecx;
     uint32_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -49,11 +49,11 @@ void D3DX_process_data_context_main(void *self, uint32_t arg4, struct o_10302cbf
         goto L_10302cf5;
     }
     ebx = (uintptr_t)arg1->f_180;
-    t1 = ((struct o_10302cbf_v4 *)ebx)->a_38[(int32_t)(((struct o_10302cbf_v4 *)ebx)->a_38[2])];
+    t1 = ((struct o_10302cbf_v5 *)ebx)->a_38[(int32_t)(((struct o_10302cbf_v5 *)ebx)->a_38[2])];
     *out_eax = (uintptr_t)arg1->f_184;
     *out_edx = in_edx;
     t2 = arg1->f_184;
-    t3 = XI_CALL_AT(0, (uintptr_t)t2->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10302cbf_v4 *)ebx)->a_38[2]);
+    t3 = XI_CALL_AT(0, (uintptr_t)t2->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10302cbf_v5 *)ebx)->a_38[2]);
     t4 = (uint32_t)(*out_edx);
     if (t3 == 0)
     {
@@ -63,14 +63,14 @@ void D3DX_process_data_context_main(void *self, uint32_t arg4, struct o_10302cbf
     }
     ecx = t1;
     edx = t4;
-    ((struct o_10302cbf_v4 *)ebx)->a_38[5] = (uint32_t)(((struct o_10302cbf_v4 *)ebx)->a_38[5] + 1u);
-    ((struct o_10302cbf_v4 *)ebx)->f_30 = (uint8_t)1u;
+    ((struct o_10302cbf_v5 *)ebx)->a_38[5] = (uint32_t)(((struct o_10302cbf_v5 *)ebx)->a_38[5] + 1u);
+    ((struct o_10302cbf_v5 *)ebx)->f_30 = (uint8_t)1u;
 L_10302cf5:;
-    if (((struct o_10302cbf_v18 *)ebx)->a_38[3] == 0u)
+    if (((struct o_10302cbf_v19 *)ebx)->a_38[3] == 0u)
     {
         goto L_10302d45;
     }
-    eax = ((struct o_10302cbf_v18 *)ebx)->a_38[3];
+    eax = ((struct o_10302cbf_v19 *)ebx)->a_38[3];
     if (((uint32_t)eax) == 1u)
     {
         goto L_10302d6c;
@@ -81,19 +81,19 @@ L_10302cf5:;
         eax = ((uint32_t)eax) - 1u;
         goto L_10302dc2;
     }
-    t5 = ((struct o_10302cbf_v18 *)ebx)->a_38[4];
-    t6 = ((struct o_10302cbf_v18 *)ebx)->a_38[(int32_t)(((struct o_10302cbf_v18 *)ebx)->a_38[2])];
+    t5 = ((struct o_10302cbf_v19 *)ebx)->a_38[4];
+    t6 = ((struct o_10302cbf_v19 *)ebx)->a_38[(int32_t)(((struct o_10302cbf_v19 *)ebx)->a_38[2])];
     *out_edx = edx;
-    XI_CALL_AT(-20, (uintptr_t)arg1->f_188->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10302cbf_v18 *)ebx)->a_38[2]);
+    XI_CALL_AT(-20, (uintptr_t)arg1->f_188->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10302cbf_v19 *)ebx)->a_38[2]);
     t7 = (uint32_t)(*out_edx);
-    if (((struct o_10302cbf_v18 *)ebx)->f_34 < ((struct o_10302cbf_v18 *)ebx)->a_38[4])
+    if (((struct o_10302cbf_v19 *)ebx)->f_34 < ((struct o_10302cbf_v19 *)ebx)->a_38[4])
     {
-        eax = ((struct o_10302cbf_v18 *)ebx)->f_34;
+        eax = ((struct o_10302cbf_v19 *)ebx)->f_34;
         edx = t7;
         goto L_10302dc2;
     }
     edx = t7;
-    ((struct o_10302cbf_v18 *)ebx)->a_38[3] = 0u;
+    ((struct o_10302cbf_v19 *)ebx)->a_38[3] = 0u;
     if ((*arg3) >= arg4)
     {
         eax = arg4;
@@ -101,39 +101,39 @@ L_10302cf5:;
     }
     ecx = (uintptr_t)arg3;
 L_10302d45:;
-    ((struct o_10302cbf_v18 *)ebx)->f_34 = 0u;
+    ((struct o_10302cbf_v19 *)ebx)->f_34 = 0u;
     t8 = arg1->f_114 - 1u;
-    ((struct o_10302cbf_v18 *)ebx)->a_38[4] = t8;
-    if (((struct o_10302cbf_v18 *)ebx)->a_38[5] == arg1->f_118)
+    ((struct o_10302cbf_v19 *)ebx)->a_38[4] = t8;
+    if (((struct o_10302cbf_v19 *)ebx)->a_38[5] == arg1->f_118)
     {
-        eax = ((struct o_10302cbf_v18 *)ebx)->a_38[5];
+        eax = ((struct o_10302cbf_v19 *)ebx)->a_38[5];
         *out_esi = (uintptr_t)arg1;
         *out_edx = edx;
         (D3DX_set_bottom_pointers(esi), 0u);
         t9 = (uint32_t)(*out_edx);
         edx = t9;
     }
-    ((struct o_10302cbf_v18 *)ebx)->a_38[3] = 1u;
+    ((struct o_10302cbf_v19 *)ebx)->a_38[3] = 1u;
 L_10302d6c:;
-    t10 = ((struct o_10302cbf_v18 *)ebx)->a_38[4];
-    t11 = ((struct o_10302cbf_v18 *)ebx)->a_38[(int32_t)(((struct o_10302cbf_v18 *)ebx)->a_38[2])];
+    t10 = ((struct o_10302cbf_v19 *)ebx)->a_38[4];
+    t11 = ((struct o_10302cbf_v19 *)ebx)->a_38[(int32_t)(((struct o_10302cbf_v19 *)ebx)->a_38[2])];
     *out_edx = edx;
-    t12 = ((struct o_10302cbf_v18 *)ebx)->a_38[2];
+    t12 = ((struct o_10302cbf_v19 *)ebx)->a_38[2];
     XI_CALL_AT(-16, (uintptr_t)arg1->f_188->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t12);
     t13 = (uint32_t)(*out_ecx);
     t14 = (uint32_t)(*out_edx);
-    if (((struct o_10302cbf_v18 *)ebx)->f_34 < ((struct o_10302cbf_v18 *)ebx)->a_38[4])
+    if (((struct o_10302cbf_v19 *)ebx)->f_34 < ((struct o_10302cbf_v19 *)ebx)->a_38[4])
     {
-        eax = ((struct o_10302cbf_v18 *)ebx)->f_34;
+        eax = ((struct o_10302cbf_v19 *)ebx)->f_34;
         edx = t14;
     }
     else
     {
-        eax = ((struct o_10302cbf_v18 *)ebx)->f_34;
+        eax = ((struct o_10302cbf_v19 *)ebx)->f_34;
         ecx = t13;
         edx = t14;
-        esi = (uintptr_t)(&((struct o_10302cbf_v18 *)ebx)->f_34);
-        if (((struct o_10302cbf_v18 *)ebx)->a_38[5] == 1u)
+        esi = (uintptr_t)(&((struct o_10302cbf_v19 *)ebx)->f_34);
+        if (((struct o_10302cbf_v19 *)ebx)->a_38[5] == 1u)
         {
             *out_edi = (uintptr_t)arg1;
             *out_edx = edx;
@@ -141,13 +141,13 @@ L_10302d6c:;
             t15 = (uint32_t)(*out_edx);
             edx = t15;
         }
-        ((struct o_10302cbf_v18 *)ebx)->a_38[2] = (uint32_t)(((struct o_10302cbf_v18 *)ebx)->a_38[2] ^ 1u);
-        ((struct o_10302cbf_v18 *)ebx)->f_30 = (uint8_t)0u;
+        ((struct o_10302cbf_v19 *)ebx)->a_38[2] = (uint32_t)(((struct o_10302cbf_v19 *)ebx)->a_38[2] ^ 1u);
+        ((struct o_10302cbf_v19 *)ebx)->f_30 = (uint8_t)0u;
         t16 = arg1->f_114 + 1u;
         *((uint32_t *)esi) = t16;
         t17 = arg1->f_114 + 2u;
-        ((struct o_10302cbf_v18 *)ebx)->a_38[4] = t17;
-        ((struct o_10302cbf_v18 *)ebx)->a_38[3] = 2u;
+        ((struct o_10302cbf_v19 *)ebx)->a_38[4] = t17;
+        ((struct o_10302cbf_v19 *)ebx)->a_38[3] = 2u;
         eax = 2u;
     }
 L_10302dc2:;

@@ -27,7 +27,7 @@ uint32_t eax;
     *out_edx = in_edx;
     t1 = xi_ld32(self + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (MenuPanels_RotateBytesByBitCount(t1, 0x1fcu), 0u);
+    t2 = MenuPanels_RotateBytesByBitCount(t1, 0x1fcu);
     t3 = (*out_edx);
     t4 = xi_ld32(self + (0)) + 4u;
     t5 = xi_ld32(self + (0));

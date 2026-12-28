@@ -53,7 +53,7 @@ L_103202d7:;
         *out_eax = eax;
         *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-        t5 = (cvtdate(1u, 1u, eax, 4u, 1u, 0u, 0u, 2u, 0u, 0u, 0u, eax, out_edx), 0u);
+        t5 = cvtdate(1u, 1u, eax, 4u, 1u, 0u, 0u, 2u, 0u, 0u, 0u, eax, out_edx);
         t6 = (*out_ecx);
         t7 = (uint32_t)(*out_edx);
         t8 = arg1->f_14;

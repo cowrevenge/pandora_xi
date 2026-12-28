@@ -28,7 +28,7 @@ uintptr_t YmGetMem_or_error(uint32_t pnx_entry, void *self, uintptr_t arg1, uint
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;

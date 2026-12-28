@@ -14,16 +14,15 @@
 extern void CMoTask_DetachAndRecycle(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define CMoTask_DetachAndRecycle(sp, ...) (CMoTask_DetachAndRecycle)(__VA_ARGS__)
 #endif
-void CMoTask_Destructor(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_edx)
+uintptr_t CMoTask_Destructor(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     ((struct o_100747c0_0 *)param_1)->f_0 = (uintptr_t)c_1032c978;
-    (CMoTask_DetachAndRecycle(-8, param_1, 1u, in_eax, (*out_edx), 0u, &pnx_callee_eax, out_edx), pnx_callee_eax);
-    return;
+    return (CMoTask_DetachAndRecycle(-8, param_1, 1u, in_eax, (*out_edx), 0u, &pnx_callee_eax, out_edx), pnx_callee_eax);
 }
 
 #undef CMoTask_DetachAndRecycle
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoTask_Destructor(a0, a1, a2, a3) (XI_SP(a2) CMoTask_Destructor((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))
+#define CMoTask_Destructor(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) CMoTask_Destructor((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

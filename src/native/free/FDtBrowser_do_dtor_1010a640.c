@@ -29,7 +29,7 @@ void FDtBrowser_do_dtor(struct o_1010a640_0 *param_1, uintptr_t in_ebp, uint32_t
     iVar1 = param_1->f_8f0;
     if (((uint32_t)iVar1) != 0)
     {
-        *out_eax = (FDtHist_dtor(-4, 0x0u, 0u, in_edi, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+        *out_eax = (FDtHist_dtor(-4, 0x0u, 0u, in_edi, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
         *out_eax = (XI_AT(-8) operator_delete(in_edi, out_eax, &pnx_callee_ecx));
     }
     param_1->f_8f0 = 0;

@@ -15,7 +15,7 @@ uint32_t send_0x03D_black_edit(uintptr_t *arg1, uint32_t arg2, uint32_t in_df, u
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
@@ -42,7 +42,7 @@ L_100e0c45:;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    ((struct o_100e0c30_v10 *)eax)->f_18 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100e0c30_v11 *)eax)->f_18 = (uint8_t)((uint8_t)arg2);
     *out_eax = eax;
     t3 = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0x1cu, (uintptr_t)0u);
     return ((uint32_t)t3 & 0xffffff00u) | 1u;

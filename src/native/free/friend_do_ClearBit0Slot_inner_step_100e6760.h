@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void friend_do_ClearBit0Slot_inner_step(uint32_t arg1, uint32_t arg2, uint32_t in_df);
+uint32_t friend_do_ClearBit0Slot_inner_step(uint32_t arg1, uint32_t arg2, uint32_t in_df);

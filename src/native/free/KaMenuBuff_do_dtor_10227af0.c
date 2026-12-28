@@ -29,12 +29,12 @@ uintptr_t KaMenuBuff_do_dtor(struct o_10227af0_0 *self, uintptr_t arg1, uint32_t
     uintptr_t esi;
     uintptr_t loc_4;
     uintptr_t t1;
-    struct o_102277e0_v22 *t10;
-    uint32_t t11;
+    struct o_102277e0_v23 *t10;
+    uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
     struct o_10227af0_6 *t14;
-    uint32_t t15;
+    uintptr_t t15;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;

@@ -213,7 +213,7 @@ E_101dbcbf:
     *out_eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     t19 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t20 = (menu_roomlist_fn_100f97a0(t19, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (menu_roomlist_fn_100f97a0(t19, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t20;
     zf = t20 == 0u;
     goto L_101dbd22;

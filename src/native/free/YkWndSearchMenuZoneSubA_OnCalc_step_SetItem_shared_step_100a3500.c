@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step_100a3500.h"
 
-struct o_10003710_v50 *YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(uint32_t arg1)
+struct o_10003710_v53 *YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(uint32_t arg1)
 {
     uintptr_t eax;
     if (((int32_t)(arg1 * 0x24u)) < 0)
@@ -41,8 +41,8 @@ struct o_10003710_v50 *YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(u
             }
         }
     }
-    return ((struct o_10003710_v50 *)eax);
-    return ((struct o_10003710_v50 *)eax);
+    return ((struct o_10003710_v53 *)eax);
+    return ((struct o_10003710_v53 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

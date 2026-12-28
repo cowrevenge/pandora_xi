@@ -14,13 +14,12 @@
 extern uintptr_t fn_103134c6(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define fn_103134c6(sp, ...) (fn_103134c6)(__VA_ARGS__)
 #endif
-void static_init_register_dmsg_cleanup(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_edx)
+uint32_t static_init_register_dmsg_cleanup(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    ((uint32_t)fn_103134c6(-8, 270889712u, in_eax, (*out_edx), in_eax, param_1, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
-    return;
+    return ((uint32_t)fn_103134c6(-8, 270889712u, in_eax, (*out_edx), in_eax, param_1, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
 }
 
 #undef fn_103134c6

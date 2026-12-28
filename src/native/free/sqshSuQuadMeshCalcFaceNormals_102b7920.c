@@ -47,7 +47,7 @@ void sqshSuQuadMeshCalcFaceNormals(void *self, uintptr_t in_edx, uintptr_t arg_0
     uint32_t pnx_callee_top = 0u;
     uint32_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
@@ -113,7 +113,7 @@ L_102b7958:;
     (sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords(-24, (uintptr_t)(&((struct o_102b7920_3 *)esi)->a_8[0]), (uintptr_t)(&((struct o_102b7920_3 *)esi)->a_254[0]), 0u, edx, (uintptr_t)((struct o_102b7920_3 *)esi), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
     return;
 L_102b7993:;
-    (sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a(-20, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&((struct o_102b7920_v51 *)esi)->a_8[0]), (uintptr_t)(&((struct o_102b7920_v51 *)esi)->a_254[0]), ((struct o_102b7920_v51 *)esi)->f_0, 0u, 0u, (uint32_t)edx, (uintptr_t)((struct o_102b7920_v51 *)esi), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    (sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a(-20, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&((struct o_102b7920_v52 *)esi)->a_8[0]), (uintptr_t)(&((struct o_102b7920_v52 *)esi)->a_254[0]), ((struct o_102b7920_v52 *)esi)->f_0, 0u, 0u, edx, (uintptr_t)((struct o_102b7920_v52 *)esi), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     return;
 }
 

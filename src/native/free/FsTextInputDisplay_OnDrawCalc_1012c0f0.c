@@ -23,7 +23,7 @@ double d13;
     double d7;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t10;

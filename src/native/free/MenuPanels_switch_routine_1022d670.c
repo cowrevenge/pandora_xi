@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanels_switch_routine_1022d670.h"
 
-void MenuPanels_switch_routine(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t MenuPanels_switch_routine(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -47,7 +47,7 @@ L_1022d730: ;
     case 0x1022d76au: goto L_1022d76a;
     default: XI_TRAP(0x1022d735u, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_1022d73c: ;
     eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) >> 1u;
     edx = (edx & 0xffffff00u) | (uint8_t)(xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) << 7u);
@@ -64,7 +64,7 @@ L_1022d778: ;
     eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ecx) + (1));
 L_1022d780: ;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 L_1022d747: ;
     eax = (eax & 0xffffff00u) | (uint8_t)(xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) * 2u);
     edx = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) >> 7u;

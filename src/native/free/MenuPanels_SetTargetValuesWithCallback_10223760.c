@@ -55,7 +55,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     *out_eax = 1u;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     pnx_esp = pnx_sp0_src - 0xcu;
-    t3 = (CTkInputCtrl_fn_10157780(XI_CAST(struct CTkInputCtrl *, t2), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 1u), 0u);
+    t3 = CTkInputCtrl_fn_10157780(XI_CAST(struct CTkInputCtrl *, t2), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 1u);
     t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(edi));

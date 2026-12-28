@@ -4,7 +4,7 @@
 #include "CTkMenuResource_dtor_101c7fd0.h"
 #include "CTkPersonaMainSubB_do_free_buffers_10160ea0.h"
 
-void CTkPersonaMainSubD_deleting_dtor_inner_step(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t CTkPersonaMainSubD_deleting_dtor_inner_step(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -18,6 +18,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = t2;
-    CTkMenuResource_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self), t1, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
-    return;
+    return (uint32_t)(CTkMenuResource_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self), t1, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
+    return 0u;
 }

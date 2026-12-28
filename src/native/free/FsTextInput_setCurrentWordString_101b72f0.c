@@ -190,7 +190,7 @@ uint32_t eax;
 E_101b72f0:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t1 = (uint32_t)(uintptr_t)((FsTextInput_get_wordCompletionOn((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t1 = (uint32_t)(uintptr_t)((FsTextInput_get_wordCompletionOn((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -202,7 +202,7 @@ E_101b731e:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t4 = (FsTextInput_getCurrentCompletedWord(ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (FsTextInput_getCurrentCompletedWord(ecx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -265,7 +265,7 @@ E_101b738e:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t10 = (TextInputFiles_GetUsed(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t10 = (TextInputFiles_GetUsed(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t11 = (*out_edx);
     edx = t11;
     ebx = eax;
@@ -417,7 +417,7 @@ E_101b74c7:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t36 = (uint32_t)(uintptr_t)((FsPhraseConstructor_get_ptr_completionBuffer((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7e30u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t36 = (uint32_t)(uintptr_t)((FsPhraseConstructor_get_ptr_completionBuffer((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7e30u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t37 = (*out_edx);
     eax = t36;
     edx = t37;
@@ -702,7 +702,7 @@ E_101b7720:
         *out_ecx = ecx;
         *out_edx = t66;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-        t67 = (menu_cnqframe_fn_1011c900(t66, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t67 = (menu_cnqframe_fn_1011c900(t66, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t68 = (*out_ecx);
         t69 = (*out_edx);
         eax = t67;

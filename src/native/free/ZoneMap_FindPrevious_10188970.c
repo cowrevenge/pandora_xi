@@ -20,14 +20,14 @@ struct o_10003710_t3 *ZoneMap_FindPrevious(void *self, uintptr_t *out_edx)
     eax = t1;
     edx = t2;
 L_1018897e:;
-    if ((uintptr_t)((struct o_1000f790_v127 *)eax) == (uintptr_t)self)
+    if ((uintptr_t)((struct o_1000be50_v51 *)eax) == (uintptr_t)self)
     {
         goto L_1018898f;
     }
-    if (((struct o_1000f790_v127 *)eax)->f_4 != 0u)
+    if (((struct o_1000be50_v51 *)eax)->f_4 != 0u)
     {
-        edx = (uintptr_t)((struct o_1000f790_v127 *)eax);
-        eax = ((struct o_1000f790_v127 *)eax)->f_4;
+        edx = (uintptr_t)((struct o_1000be50_v51 *)eax);
+        eax = ((struct o_1000be50_v51 *)eax)->f_4;
         goto L_1018897e;
     }
 L_1018898b:;

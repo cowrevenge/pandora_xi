@@ -16,7 +16,7 @@ uint32_t script_file_stack_push(unsigned char *self, uint32_t arg1, uint32_t in_
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -70,7 +70,7 @@ L_100647e8: ;
     t10 = (*out_edx);
     *out_edi = (uint32_t)(uintptr_t)(self);
     *out_edx = t10;
-    t11 = (script_file_close_and_free(esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t11 = (script_file_close_and_free(esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     t14 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));

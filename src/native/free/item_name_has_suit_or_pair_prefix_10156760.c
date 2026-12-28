@@ -5,12 +5,12 @@
 #include "XiString_Assign_cstr_1018d430.h"
 #include "XiString_XiString_clear_1018d3d0.h"
 
-void item_name_has_suit_or_pair_prefix(struct o_10156760_0 *self, uintptr_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void item_name_has_suit_or_pair_prefix(struct o_10156760_0 *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t eax = (*out_eax);
+    uintptr_t edx = in_edx;
     uintptr_t loc_c;
     uintptr_t t1;
     uintptr_t t2;
@@ -53,4 +53,4 @@ L_10156781:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_name_has_suit_or_pair_prefix(a0, a1, a2, a3, a4, a5) (XI_SP(a3) item_name_has_suit_or_pair_prefix((struct o_10156760_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define item_name_has_suit_or_pair_prefix(a0, a1, a2, a3, a4, a5) (XI_SP(a3) item_name_has_suit_or_pair_prefix((struct o_10156760_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

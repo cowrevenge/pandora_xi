@@ -47,7 +47,7 @@ uint32_t FsConfig_add_change_callback(void *self, uintptr_t arg1, uintptr_t arg2
         if (esi->f_24 != 0)
         {
             ecx = (uintptr_t)esi->f_24;
-            *out_eax = ((XI_AT(-16) FsConfig_add_chat_filter_callback((struct o_10193b60_0 *)((struct o_10195240_v12 *)ecx), arg2, arg3, (uint32_t)in_edi, arg3, (uintptr_t)esi, out_eax, out_edx)), 0u);
+            *out_eax = ((XI_AT(-16) FsConfig_add_chat_filter_callback((struct o_10193b60_0 *)((struct o_10195240_v12 *)ecx), arg2, arg3, (uint32_t)in_edi, arg3, (uintptr_t)esi, out_eax, out_edx)), (*out_eax));
         }
         else
         {

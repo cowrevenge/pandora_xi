@@ -14,7 +14,7 @@ uintptr_t gcFriendAllListAdd(uint32_t pnx_entry, uintptr_t arg4, uint32_t arg5, 
     uint32_t l_4;
 #endif
     uintptr_t eax;
-    uintptr_t ecx;
+    uintptr_t ecx = (*out_ecx);
     uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;
@@ -85,7 +85,7 @@ E_100e7b69:;
     *out_eax = arg3;
     *out_ecx = arg2;
     *out_edx = arg4;
-    t1 = ((XI_AT(-32) POL_FRIEND_AddNormal(0xffffffffu, arg2, arg3, arg4, arg5, arg6, (void *)ecx, out_eax, out_ecx, out_edx)), 0u);
+    t1 = ((XI_AT(-32) POL_FRIEND_AddNormal(0xffffffffu, arg2, arg3, arg4, arg5, arg6, (void *)ecx, out_eax, out_ecx, out_edx)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -110,7 +110,7 @@ E_100e7b90:;
     *out_eax = arg2;
     *out_ecx = arg4;
     *out_edx = arg3;
-    t4 = ((XI_AT(-32) POL_FRIEND_AddBlack(0xffffffffu, arg2, arg3, arg4, arg5, arg6, (void *)ecx, out_eax, out_ecx, out_edx)), 0u);
+    t4 = ((XI_AT(-32) POL_FRIEND_AddBlack(0xffffffffu, arg2, arg3, arg4, arg5, arg6, (void *)ecx, out_eax, out_ecx, out_edx)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (((int32_t)t4) < 0)

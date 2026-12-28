@@ -13,7 +13,7 @@ uint32_t KO_MapLocation_GetModelLOD(uint32_t pnx_entry, unsigned char *self, uin
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t esi;
     uint32_t loc_10;
     uint32_t loc_14;

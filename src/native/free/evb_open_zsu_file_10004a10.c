@@ -16,8 +16,8 @@ uint32_t evb_open_zsu_file(uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, ui
     uint32_t pnx_esp = pnx_sp0_src - 0x11cu;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -54,7 +54,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x120u);
         *out_ecx = t4;
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-260));
         pnx_esp = pnx_sp0_src - 0x110u;
-        t5 = (fn_1031201e((uint32_t)(pnx_sp0_src + (uint32_t)(-260)), 0x1034f7fcu, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = (fn_1031201e((uint32_t)(pnx_sp0_src + (uint32_t)(-260)), 0x1034f7fcu, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t6 = (*out_ecx);
         t7 = (*out_edx);
         if (t5 == 0u)
@@ -74,7 +74,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x120u);
             *out_ecx = ecx;
             t8 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
             pnx_esp = pnx_sp0_src - 0x108u;
-            *out_eax = (fn_103122d6(t8, 0x40e38u, 1u, esi, 0u, 0u, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            *out_eax = (fn_103122d6(t8, 0x40e38u, 1u, esi, 0u, 0u, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t9 = (*out_ecx);
             t10 = (*out_edx);
             xi_st32(pnx_sp0 + (-284), (uint32_t)(esi));

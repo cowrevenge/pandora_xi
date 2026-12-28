@@ -32,7 +32,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t6 = (*out_edx);
     d7 = xi_fpop(pnx_st, pnx_top);
     pnx_esp = pnx_sp0_src - 0x8u;
-    t8 = (camera_manager_set_aspect_scaled(cow_f2bits((double)(float)d7), cow_f2bits((double)(float)d3), cow_f2bits((double)(float)d3), pnx_st, pnx_top, 0u), 0u);
+    t8 = camera_manager_set_aspect_scaled(cow_f2bits((double)(float)d7), cow_f2bits((double)(float)d3), cow_f2bits((double)(float)d3), pnx_st, pnx_top, 0u);
     return t8;
     return 0u;
 }

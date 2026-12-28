@@ -30,9 +30,9 @@ void DancerJobChange(uint32_t pnx_entry, uint32_t in_cf, uint32_t in_ebp, uint32
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_c;
     uint32_t t1;
     uint32_t t10;
@@ -119,7 +119,7 @@ E_1024cb00:
 ;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = (YmScheduler_LoadAndExecute(0x81a9u, 0x746f6666u, 0u, 0u, 0u, 0u, 0u, edi, edx, esi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (YmScheduler_LoadAndExecute(0x81a9u, 0x746f6666u, 0u, 0u, 0u, 0u, 0u, edi, edx, esi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -160,7 +160,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t14 = free_JkJobChangeInit_1024cc50(0u, XI_CAST(unsigned char *, (*out_ecx)), in_ebp, in_ebx, edi, edx, esi, in_zf, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t15 = (*out_edx);
     *out_edx = t15;
-    t16 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103502e8u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103502e8u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t17 = (*out_ecx);
     t18 = (*out_edx);
     if (t14 != 0u)
@@ -183,7 +183,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t21 = (*out_ecx);
     t22 = (*out_edx);
     *out_edx = t22;
-    t23 = (DancerJobChange_get_global_helper((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t23 = (DancerJobChange_get_global_helper((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t24 = (*out_edx);
     if (t23 != 2u)
     {
@@ -214,7 +214,7 @@ E_1024cba1:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t27 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385460u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t27 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385460u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t28 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x10668fd8u)) == 0u)
     {
@@ -242,12 +242,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t32 = (*out_ecx);
     t33 = (*out_edx);
     *out_ecx = t32;
-    t34 = (YmSoundElem_SetEffectVolume(0u, t33, (pnx_esp - 0x8u), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t34 = (YmSoundElem_SetEffectVolume(0u, t33, (pnx_esp - 0x8u), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t35 = (*out_ecx);
     t36 = (*out_edx);
     *out_edx = t36;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t37 = (YmScheduler_LoadAndExecute(0x81a9u, 0x746f6666u, 0u, 0u, 0u, 0u, 0u, edi, edx, esi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t37 = (YmScheduler_LoadAndExecute(0x81a9u, 0x746f6666u, 0u, 0u, 0u, 0u, 0u, edi, edx, esi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t38 = (*out_edx);
     eax = t37;
     edx = t38;
@@ -275,7 +275,7 @@ E_1024cc06:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t43 = (config_get_value(0x17u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t43 = (config_get_value(0x17u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t44 = (*out_ecx);
     t45 = (*out_edx);
     if (t43 != 0u)
@@ -298,7 +298,7 @@ E_1024cc19:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t46 = (App_InitScene_shared_step(loc_c, edx, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t46 = App_InitScene_shared_step(loc_c, edx, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u);
     t47 = (*out_edx);
     *out_edx = t47;
     t48 = (XI_GLOBAL(uint32_t, 0x106693fcu));
@@ -307,7 +307,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t51 = (*out_edx);
     *out_ecx = t50;
     *out_edx = t51;
-    t52 = (StDancer_SetVisible_wrapper(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t52 = StDancer_SetVisible_wrapper(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t53 = (*out_ecx);
     t54 = (*out_edx);
     eax = t52;

@@ -56,7 +56,7 @@ L_101dcfdd: ;
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     d5 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t4;

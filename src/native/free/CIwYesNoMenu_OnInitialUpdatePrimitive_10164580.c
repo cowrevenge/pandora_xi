@@ -8,12 +8,12 @@
 #ifdef XI_JUDGE32
 #include "CTkMenuCtrlData_CenteringWindow_1011acc0.h"
 #ifdef XI_STACK
-#define CTkMenuCtrlData_CenteringWindow(sp, a0, a1, a2) (CTkMenuCtrlData_CenteringWindow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)))
+#define CTkMenuCtrlData_CenteringWindow(sp, a0, a1, a2) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_CenteringWindow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp))))
 #else
-#define CTkMenuCtrlData_CenteringWindow(sp, a0, a1, a2) (CTkMenuCtrlData_CenteringWindow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
+#define CTkMenuCtrlData_CenteringWindow(sp, a0, a1, a2) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_CenteringWindow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
 #endif
 #else
-extern void CTkMenuCtrlData_CenteringWindow(uintptr_t, uintptr_t, uintptr_t);
+extern uintptr_t CTkMenuCtrlData_CenteringWindow(uintptr_t, uintptr_t, uintptr_t);
 #define CTkMenuCtrlData_CenteringWindow(sp, ...) (CTkMenuCtrlData_CenteringWindow)(__VA_ARGS__)
 #endif
 void CIwYesNoMenu_OnInitialUpdatePrimitive(struct o_10164580_0 *self, uintptr_t *out_eax, uintptr_t *out_edx)
@@ -22,22 +22,22 @@ void CIwYesNoMenu_OnInitialUpdatePrimitive(struct o_10164580_0 *self, uintptr_t 
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t eax;
-    uintptr_t edx;
-    struct o_10164580_v0 *t1;
-    uint32_t t10;
+    uintptr_t eax;
+    uintptr_t edx = (*out_edx);
+    struct o_10164580_v1 *t1;
+    uintptr_t t10;
     uintptr_t t11;
-    uint32_t t12;
+    uintptr_t t12;
     uintptr_t t13;
-    uint32_t t14;
+    uintptr_t t14;
     uintptr_t t15;
-    struct o_10164580_v0 *t2;
+    struct o_10164580_v1 *t2;
     uint32_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uintptr_t t9;
     self->f_8->f_5d = (uint8_t)0u;
     self->f_8->f_85 = (uint8_t)0u;
@@ -47,7 +47,7 @@ void CIwYesNoMenu_OnInitialUpdatePrimitive(struct o_10164580_0 *self, uintptr_t 
     t2->f_84 = (uint8_t)0u;
     *out_eax = (uintptr_t)t2;
     *out_edx = (uintptr_t)t1;
-    t3 = (CTkMenuCtrlData_CenteringWindow(-4, (uintptr_t)self->f_8, 0u, 0u), 0u);
+    t3 = ((uint32_t)CTkMenuCtrlData_CenteringWindow(-4, (uintptr_t)self->f_8, 0u, 0u));
     t4 = (*out_edx);
     *out_edx = t4;
     t5 = ((XI_AT(-12) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->f_8, 0x10u, 3u, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
@@ -63,9 +63,9 @@ void CIwYesNoMenu_OnInitialUpdatePrimitive(struct o_10164580_0 *self, uintptr_t 
     {
         eax = ((uint32_t)t5 & 0xffffff00u) | t7;
         edx = t6;
-        *out_eax = eax;
+        *out_eax = (uint32_t)eax;
         *out_edx = edx;
-        t8 = ((XI_AT(-20) CTkMenuCtrlData_DisableDrawButton((void *)self->f_8, 3u, 0u, edx, out_edx)), 0u);
+        t8 = (XI_AT(-20) CTkMenuCtrlData_DisableDrawButton((void *)self->f_8, 3u, 0u, edx, out_edx));
         t9 = (*out_edx);
         self->f_a5e1 = (uint8_t)1u;
         eax = t8;
@@ -75,13 +75,13 @@ void CIwYesNoMenu_OnInitialUpdatePrimitive(struct o_10164580_0 *self, uintptr_t 
     {
         *out_eax = eax;
         *out_edx = edx;
-        t10 = ((XI_AT(-20) CTkMenuCtrlData_DisableDrawButton((void *)self->f_8, 1u, 0u, edx, out_edx)), 0u);
+        t10 = (XI_AT(-20) CTkMenuCtrlData_DisableDrawButton((void *)self->f_8, 1u, 0u, edx, out_edx));
         t11 = (*out_edx);
         *out_edx = t11;
-        t12 = ((XI_AT(-20) CTkMenuCtrlData_DisableDrawButton((void *)self->f_8, 2u, 0u, edx, out_edx)), 0u);
+        t12 = (XI_AT(-20) CTkMenuCtrlData_DisableDrawButton((void *)self->f_8, 2u, 0u, edx, out_edx));
         t13 = (*out_edx);
         *out_edx = t13;
-        t14 = ((XI_AT(-20) CTkMenuCtrlData_DisableDrawButton((void *)self->f_8, 3u, 0u, edx, out_edx)), 0u);
+        t14 = (XI_AT(-20) CTkMenuCtrlData_DisableDrawButton((void *)self->f_8, 3u, 0u, edx, out_edx));
         t15 = (*out_edx);
         eax = t14;
         edx = t15;

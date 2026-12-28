@@ -311,7 +311,7 @@ E_102e0ba2:
         xi_st32(pnx_sp0 + (-56), (uint32_t)(eax + 4u));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x54u);
 
-        *out_eax = (eh_vector_copy_constructor_iterator(XI_CAST(unsigned char *, ecx), eax + 4u, 0xcu, xi_ld32(pnx_sp0 + (-96)), xi_ld32(pnx_sp0 + (-92)), 0u, edi, edx, esi, 0u, (pnx_esp - 0x18u), eax + 4u, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = eh_vector_copy_constructor_iterator(XI_CAST(unsigned char *, ecx), eax + 4u, 0xcu, xi_ld32(pnx_sp0 + (-96)), xi_ld32(pnx_sp0 + (-92)), 0u, edi, edx, esi, 0u, (pnx_esp - 0x18u), eax + 4u, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t24 = (*out_ecx);
         t25 = (*out_edx);
         ecx = t24;

@@ -18,7 +18,7 @@ uint32_t FsConfig_FsConfig_readConfigFile(uint32_t pnx_entry, struct FsConfig *s
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_10;
     uint32_t sf;
@@ -168,7 +168,7 @@ E_10195754:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t18 = (FsConfig_fn_10196040(esi, loc_10, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t18 = (FsConfig_fn_10196040(esi, loc_10, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t19 = (*out_ecx);
     t20 = (*out_edx);
     eax = t18;

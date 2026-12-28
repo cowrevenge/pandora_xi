@@ -40,7 +40,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_eax = arg1;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = (uint32_t)(uintptr_t)((XiAtelMess_do_GetCell((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x10667194u, arg1, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t5 = (uint32_t)(uintptr_t)(XiAtelMess_do_GetCell((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x10667194u, arg1, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
     t6 = (*out_edx);
     (forward_to_XiString_c_str_stub_b(0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;

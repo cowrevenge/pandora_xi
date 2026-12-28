@@ -3,7 +3,7 @@
 #include "menu_abisortw_fn_10222110_10222110.h"
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
 
-void menu_abisortw_fn_10222110(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_abisortw_fn_10222110(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -27,7 +27,6 @@ void menu_abisortw_fn_10222110(uint32_t param_1, uint32_t param_2, uint32_t in_e
       }
       xi_st16(XI_PTR(unsigned char *, param_1) + (96), (uint16_t)(0));
     L_1022213f:
-      pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (96))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param_2));
-      return;
+      return (uint32_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (96))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param_2)));
 /* COW_LIFTED END */
 }

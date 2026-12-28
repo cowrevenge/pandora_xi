@@ -9,7 +9,7 @@ uint32_t SqimImage_do_mdlview_printf_to_output(unsigned char *self, uint32_t arg
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;

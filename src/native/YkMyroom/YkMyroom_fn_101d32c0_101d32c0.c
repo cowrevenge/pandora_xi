@@ -18,7 +18,7 @@ void YkMyroom_fn_101d32c0(struct YkMyroom *self, uint32_t arg1, uint32_t arg2, u
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;

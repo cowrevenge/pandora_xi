@@ -14,7 +14,7 @@ void send_0x0E8_camp_b(struct o_10098140_0 *self, uint32_t in_edx, uintptr_t *ou
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;

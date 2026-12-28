@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiAtelBuff_NameColorSet_inner_step_1008e920.h"
 
-uint32_t XiAtelBuff_NameColorSet_inner_step(uintptr_t self, uintptr_t arg1, uintptr_t in_eax, uint32_t in_ebx)
+uint32_t XiAtelBuff_NameColorSet_inner_step(uintptr_t self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ebx)
 {
     uintptr_t eax;
     uint32_t ebx;
@@ -40,7 +40,7 @@ uint32_t XiAtelBuff_NameColorSet_inner_step(uintptr_t self, uintptr_t arg1, uint
     {
         goto L_1008e953;
     }
-    ebx = in_ebx & 0xffffff00u;
+    ebx = (uint32_t)in_ebx & 0xffffff00u;
 L_1008e955:;
     if (((uint8_t)edx) == 0x29u)
     {
@@ -82,7 +82,7 @@ L_1008e988:;
     }
     return 0u;
 L_1008e953:;
-    ebx = (in_ebx & 0xffffff00u) | 1u;
+    ebx = ((uint32_t)in_ebx & 0xffffff00u) | 1u;
     goto L_1008e955;
 L_1008e963:;
     ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | 1u));
@@ -101,4 +101,4 @@ L_1008e999:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_NameColorSet_inner_step(a0, a1, a2, a3) XiAtelBuff_NameColorSet_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3))
+#define XiAtelBuff_NameColorSet_inner_step(a0, a1, a2, a3) XiAtelBuff_NameColorSet_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))

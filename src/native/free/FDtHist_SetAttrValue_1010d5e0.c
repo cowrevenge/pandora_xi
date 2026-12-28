@@ -338,7 +338,7 @@ L_1010d834: ;
         edx = t23;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x30u;
-        t24 = (text_ctor_wrapper(eax, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t24 = (text_ctor_wrapper(eax, esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t25 = (*out_ecx);
         t26 = (*out_edx);
         if (t24 != 0u)
@@ -350,7 +350,7 @@ L_1010d834: ;
             xi_st32(pnx_sp0 + (-60), (uint32_t)(0xcu));
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x38u;
-            t27 = (FDtDataSet_fn_101085e0(0xcu, ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t27 = (FDtDataSet_fn_101085e0(0xcu, ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t28 = (*out_edx);
             if (t27 == 0u)
             {

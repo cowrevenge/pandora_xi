@@ -27,12 +27,12 @@ void YmDistVumElem_fn_1003f440(uint32_t pnx_entry, struct YmDistVumElem *self, u
 double d86;
     double d87;
     uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -412,7 +412,7 @@ E_1003f726:
     t69 = (*out_ecx);
     t70 = (*out_edx);
     *out_edx = t70;
-    t71 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_esp - 0x8u), edi), 0u);
+    t71 = YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_esp - 0x8u), edi);
     t72 = (*out_edx);
     if ((XI_GLOBAL(uint8_t, 0x1047b9e4u)) & 1u)
     {

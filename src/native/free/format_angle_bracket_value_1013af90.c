@@ -4,7 +4,7 @@
 #include "XiAtelMess_expand_entry_text_101c8450.h"
 #include "fn_10312031_10312031.h"
 
-void format_angle_bracket_value(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t format_angle_bracket_value(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -13,7 +13,7 @@ void format_angle_bracket_value(unsigned char *self, uint32_t arg1, uint32_t arg
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x21cu;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -51,7 +51,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x220u);
     pnx_esp = pnx_sp0_src - 0x204u;
     t5 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x1036fdccu, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     *out_esi = xi_ld32(pnx_sp0 + (-516));
-    return;
+    return (uint32_t)(eax);
 L_1013afd7: ;
     xi_st32(pnx_sp0 + (-520), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-524), (uint32_t)(0x1036fdc4u));
@@ -67,5 +67,5 @@ L_1013afd7: ;
     t7 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     eax = t7;
 L_1013b003: ;
-    return;
+    return (uint32_t)(eax);
 }

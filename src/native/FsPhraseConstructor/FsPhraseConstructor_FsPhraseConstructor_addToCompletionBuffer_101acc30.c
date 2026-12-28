@@ -150,7 +150,7 @@ E_101acc55:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x54u);
     t5 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (16))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t3));
     t6 = (*out_edx);
-    t7 = (TextInputFiles_GetUsed(XI_CAST(uint32_t *, t3), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t7 = (TextInputFiles_GetUsed(XI_CAST(uint32_t *, t3), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t8 = xi_ld32(XI_PTR(unsigned char *, t3) + (20));
     xi_st8(pnx_sp0 + (-64), (uint8_t)(0u));
     xi_st8(pnx_sp0 + (-63), (uint8_t)(0u));
@@ -161,10 +161,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x54u);
     t9 = xi_ld32(pnx_sp0 + (-64));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t9));
     *out_edx = t9;
-    t10 = (FsPhraseConstructor_fn_101acf60(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t10 = (FsPhraseConstructor_fn_101acf60(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t11 = (*out_edx);
     *out_edx = t11;
-    t12 = (FsPhraseConstructor_fn_101acf60(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-56))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t12 = (FsPhraseConstructor_fn_101acf60(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-56))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if ((uint8_t)t12 != (uint8_t)t10)

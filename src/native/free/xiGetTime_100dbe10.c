@@ -13,7 +13,7 @@ uintptr_t xiGetTime(uint32_t pnx_entry, void *self, uintptr_t in_edx, uintptr_t 
     uintptr_t l_8;
     void *l_4;
 #endif
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     switch (pnx_entry)
     {
@@ -28,7 +28,7 @@ E_100dbe10:;
     l_4 = self;
     l_8 = (uintptr_t)(&l_4);
     *out_edx = in_edx;
-    (sqGetCalendarTime(((void *)(*out_ecx)), (uint32_t)edx), 0u);
+    (sqGetCalendarTime(((void *)(*out_ecx)), edx), 0u);
     t1 = (*out_edx);
     edx = t1;
 E_100dbe1b:;

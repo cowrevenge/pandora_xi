@@ -21,10 +21,10 @@ void menu_windowps_fn_1019a720(struct o_1019a720_0 *param_1, uintptr_t *out_eax,
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     *out_esi = (*out_ecx);
-    *out_eax = (FsConfig_setConfigValue(-12, 185u, (*out_eax), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    *out_eax = (FsConfig_setConfigValue(-12, 0xba, param_1->a_0[10].f_0, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    *out_eax = (FsConfig_setConfigValue(-12, 0xbb, param_1->a_0[11].f_0, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    *out_eax = (FsConfig_setConfigValue(-12, 0xbc, param_1->a_0[12].f_0, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (FsConfig_setConfigValue(-12, 185u, (*out_eax), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    *out_eax = (FsConfig_setConfigValue(-12, 0xba, param_1->a_0[10].f_0, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    *out_eax = (FsConfig_setConfigValue(-12, 0xbb, param_1->a_0[11].f_0, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+    *out_eax = (FsConfig_setConfigValue(-12, 0xbc, param_1->a_0[12].f_0, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     return;
 }
 

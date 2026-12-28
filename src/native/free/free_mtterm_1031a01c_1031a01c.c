@@ -14,11 +14,11 @@
 extern void free_mtdeletelocks_1031cfaa(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define free_mtdeletelocks_1031cfaa(sp, ...) (free_mtdeletelocks_1031cfaa)(__VA_ARGS__)
 #endif
-void free_mtterm_1031a01c(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t free_mtterm_1031a01c(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -34,10 +34,10 @@ void free_mtterm_1031a01c(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uint
         XI_CALL_AT(0, (uintptr_t)g_103290c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
         g_103d0900 = 0xffffffffu;
     }
-    return;
+    return eax;
 }
 
 #undef free_mtdeletelocks_1031cfaa
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_mtterm_1031a01c(a0, a1, a2, a3, a4) (XI_SP(a2) free_mtterm_1031a01c((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define free_mtterm_1031a01c(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) free_mtterm_1031a01c((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

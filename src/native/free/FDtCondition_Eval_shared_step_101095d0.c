@@ -9,7 +9,7 @@
 #else
 extern uintptr_t GNString_GetAt(uintptr_t, uintptr_t, uintptr_t);
 #endif
-uintptr_t FDtCondition_Eval_shared_step(struct o_10065250_v108 *self, struct o_101095d0_1 *in_edx, uintptr_t arg_0x4)
+uintptr_t FDtCondition_Eval_shared_step(struct o_n7278 **self, struct o_101095d0_1 *in_edx, uintptr_t arg_0x4)
 {
     uintptr_t eax;
     uintptr_t t1;
@@ -37,4 +37,4 @@ L_101095f6:;
 #undef GNString_GetAt
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtCondition_Eval_shared_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)FDtCondition_Eval_shared_step((struct o_10065250_v108 *)(uintptr_t)(a0), (struct o_101095d0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3)))
+#define FDtCondition_Eval_shared_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)FDtCondition_Eval_shared_step((struct o_n7278 **)(uintptr_t)(a0), (struct o_101095d0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3)))

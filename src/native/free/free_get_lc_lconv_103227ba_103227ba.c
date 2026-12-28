@@ -79,7 +79,7 @@ uint32_t free_get_lc_lconv_103227ba(void *self, struct o_103227ba_1 *arg1, uint3
         t15 = (uint32_t)(*out_edx);
         t16 = arg1->f_1c;
         *out_ecx = t14;
-        (fix_grouping(0u, (struct o_10067de0_1 *)t16, t13, (struct o_10065250_v108 *)(*out_ecx), t15, t13, t15, &pnx_callee_esi), 0u);
+        (fix_grouping(0u, (struct o_10064440_0 *)t16, t13, (struct o_10065250_v113 *)(*out_ecx), t15, t13, t15, &pnx_callee_esi), 0u);
         t17 = (*out_ecx);
         t18 = (uint32_t)(*out_edx);
         *out_ebx = ((((uint32_t)t1 | (uint32_t)t4) | (uint32_t)t7) | (uint32_t)t10) | (uint32_t)t13;

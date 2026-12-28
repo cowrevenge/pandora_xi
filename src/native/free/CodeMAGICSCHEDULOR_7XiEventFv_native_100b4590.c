@@ -14,7 +14,7 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_14;
     uint32_t loc_18;
     uint32_t loc_1c;
@@ -83,7 +83,7 @@ E_100b4590:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     *out_edx = arg1 + 3u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t1 = (uint32_t)(uintptr_t)((XiEvent_XiEvent_get_operand_value((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1 + 3u, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t1 = (uint32_t)(uintptr_t)((XiEvent_XiEvent_get_operand_value((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1 + 3u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t1));
     pnx_esp = pnx_sp0_src - 0x20u;
@@ -103,7 +103,7 @@ E_100b45c2:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     *out_edx = arg1 + 7u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t4 = (uint32_t)(uintptr_t)((XiEvent_XiEvent_get_operand_value((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1 + 7u, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t4 = (uint32_t)(uintptr_t)((XiEvent_XiEvent_get_operand_value((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1 + 7u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t4));
     pnx_esp = pnx_sp0_src - 0x20u;
@@ -184,7 +184,7 @@ E_100b4666:
     t9 = xi_ld32(XI_PTR(unsigned char *, ecx) + (160));
     t10 = xi_ld32(XI_PTR(unsigned char *, eax) + (160));
     pnx_esp = pnx_sp0_src - 0x20u;
-    t11 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t11 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     if (arg2 > 0x12u)
     {
         loc_14 = xi_ld32(pnx_sp0 + (-20));

@@ -20,12 +20,12 @@ extern uintptr_t Occlusion_QueryScreenRectImpl(uintptr_t, uintptr_t, uintptr_t, 
 #ifdef XI_JUDGE32
 #include "OcclusionMng_Prepare_1006c9b0.h"
 #ifdef XI_STACK
-#define OcclusionMng_Prepare(sp, a0, a1, a2, a4) (OcclusionMng_Prepare)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4))
+#define OcclusionMng_Prepare(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(OcclusionMng_Prepare)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4)))
 #else
-#define OcclusionMng_Prepare(sp, a0, a1, a2, a4) (OcclusionMng_Prepare)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4))
+#define OcclusionMng_Prepare(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(OcclusionMng_Prepare)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4)))
 #endif
 #else
-extern void OcclusionMng_Prepare(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t OcclusionMng_Prepare(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define OcclusionMng_Prepare(sp, ...) (OcclusionMng_Prepare)(__VA_ARGS__)
 #endif
 uint32_t occlusion_query_entry(struct o_10003710_t3 *self, uintptr_t arg4, uintptr_t arg5, uint32_t arg6, uint32_t arg7, uintptr_t arg8, uintptr_t arg9, struct x_KzFQuat *arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
@@ -50,7 +50,7 @@ uint32_t occlusion_query_entry(struct o_10003710_t3 *self, uintptr_t arg4, uintp
     ((struct o_10002be0_v0 *)t1)->f_828 = (uint8_t)0u;
     *out_eax = t1;
     *out_edx = in_edx;
-    t3 = (uint32_t)((uint32_t)(OcclusionMng_Prepare(-4, (uintptr_t)self, (uint32_t)(*out_edx), 0u, out_edx), 0u));
+    t3 = ((uint32_t)OcclusionMng_Prepare(-4, (uintptr_t)self, (uint32_t)(*out_edx), 0u, out_edx));
     t4 = (uint32_t)(*out_edx);
     (KO_MapLocation_fn_1000bb20(), 0u);
     *out_edx = (uintptr_t)arg1;

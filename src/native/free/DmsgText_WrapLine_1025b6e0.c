@@ -21,9 +21,9 @@ uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     uint32_t loc_14;
     uint32_t loc_18;
@@ -284,7 +284,7 @@ E_1025b761:
                     *out_ecx = (ecx & 0xffffff00u) | t7;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x28u;
-                    t8 = (char_is_double_byte_lead(ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t8 = (char_is_double_byte_lead(ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                     t9 = (*out_ecx);
                     t10 = (*out_edx);
                     eax = t8;
@@ -356,7 +356,7 @@ E_1025b779:
     *out_ecx = ecx;
     *out_edx = arg3 + edi;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t11 = (char_is_double_byte_lead(arg3 + edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (char_is_double_byte_lead(arg3 + edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     eax = t11;
@@ -424,7 +424,7 @@ E_1025b804:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t24 = (char_is_double_byte_lead(ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = (char_is_double_byte_lead(ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t25 = (*out_ecx);
     t26 = (*out_edx);
     eax = t24;
@@ -703,7 +703,7 @@ E_1025b87f:
     *out_eax = eax;
     *out_ecx = arg3 + edi;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t27 = (char_is_double_byte_lead(arg3 + edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t27 = (char_is_double_byte_lead(arg3 + edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t28 = (*out_ecx);
     eax = t27;
     ecx = t28;
@@ -785,7 +785,7 @@ E_1025bae6:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t55 = (char_is_double_byte_lead(arg3 + edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t55 = (char_is_double_byte_lead(arg3 + edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t56 = (*out_ecx);
     t57 = (*out_edx);
     eax = t55;

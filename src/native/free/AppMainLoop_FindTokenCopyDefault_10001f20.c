@@ -20,7 +20,7 @@ void AppMainLoop_FindTokenCopyDefault(struct x_menu_conf1 *param_1, uintptr_t pa
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = param_2;
     *out_ecx = (uintptr_t)param_1;
-    *out_eax = ((uint32_t)AppMainLoop_FindTokenCopy(-16, (uintptr_t)((struct x_menu_conf1 *)(*out_ecx)), (*out_eax), 0u, 0u, &pnx_callee_ecx, out_edx));
+    *out_eax = AppMainLoop_FindTokenCopy(-16, (uintptr_t)((struct x_menu_conf1 *)(*out_ecx)), (*out_eax), 0u, 0u, &pnx_callee_ecx, out_edx);
     return;
 }
 

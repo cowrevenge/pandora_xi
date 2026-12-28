@@ -18,12 +18,12 @@ extern uintptr_t MainFlow_enter_zone_as_client(uint32_t, uintptr_t, uintptr_t, u
 #ifdef XI_JUDGE32
 #include "FsGameOut_101ab7d0.h"
 #ifdef XI_STACK
-#define FsGameOut(sp, a0, a1, a3) (FsGameOut)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3))
+#define FsGameOut(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(FsGameOut)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3)))
 #else
-#define FsGameOut(sp, a0, a1, a3) (FsGameOut)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3))
+#define FsGameOut(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(FsGameOut)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
 #endif
 #else
-extern void FsGameOut(uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t FsGameOut(uintptr_t, uintptr_t, uintptr_t *);
 #define FsGameOut(sp, ...) (FsGameOut)(__VA_ARGS__)
 #endif
 void WinMain_RunStepThenLoadAll(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uint32_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
@@ -44,7 +44,7 @@ void WinMain_RunStepThenLoadAll(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in
         return;
     }
     g_104570e0 = 0;
-    *out_eax = (FsGameOut(-4, (*out_eax), (*out_edx), out_edx), 0u);
+    *out_eax = FsGameOut(-4, (*out_eax), (*out_edx), out_edx);
     if (g_1045690c != 0)
     {
         XI_CALL_AT(0, (uintptr_t)g_1045690c->f_0->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)1u);

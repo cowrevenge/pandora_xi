@@ -6,15 +6,15 @@
 uintptr_t CYyTexBase_CYyTexBase_deleting_dtor(struct x_CYyTexBase *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
-    uintptr_t edx;
-    uint32_t t1;
+    uintptr_t edx = in_edx;
+    uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-4) CYyTexBase_fn_10039970(self, (uint32_t)edx, out_ecx, out_edx)), 0u);
+    t1 = (XI_AT(-4) CYyTexBase_fn_10039970(self, (uint32_t)edx, out_ecx, out_edx));
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (!(arg1 & 1u))

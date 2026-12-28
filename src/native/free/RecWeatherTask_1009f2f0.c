@@ -7,7 +7,7 @@
 #include "XiDateTime_ctor_v_1018bbb0.h"
 #include "XiEvent_get_actor_slot_1018bb10.h"
 
-void RecWeatherTask(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t RecWeatherTask(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -16,7 +16,7 @@ void RecWeatherTask(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t 
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -84,5 +84,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
 ;
         }
     }
-    return;
+    return (uint32_t)(eax);
 }

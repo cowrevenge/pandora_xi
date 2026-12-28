@@ -60,7 +60,7 @@ E_100ab469:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-    t4 = (YkMyroom_YkMyroom_IsRent((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (YkMyroom_YkMyroom_IsRent((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -69,7 +69,7 @@ E_100ab474:
 E_100ab47a:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-    t6 = (XiActor_Hide(XI_PTRP(unsigned char *, self), 1u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (XiActor_Hide(XI_PTRP(unsigned char *, self), 1u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

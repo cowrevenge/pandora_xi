@@ -21,7 +21,7 @@ void png_create_struct(uint32_t param_1, uint32_t in_ebp, uint32_t in_edi, uint3
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = png_create_struct_2(-16, 0x0u, 0u, (*out_ecx), param_1, 0, 0, in_ebp, in_edi, (*out_edx), in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    *out_eax = (uintptr_t)((struct o_102bca45_v45 *)png_create_struct_2(-16, 0x0u, 0u, (*out_ecx), param_1, 0, 0, in_ebp, in_edi, (*out_edx), in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
 }
 

@@ -23,8 +23,8 @@ unsigned af;
     uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_14;
     uint32_t loc_18;
@@ -235,12 +235,12 @@ E_101a3c26:
                         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
                         *out_edx = t12;
                         pnx_esp = pnx_sp0_src - 0x2cu;
-                        t13 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, esi), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t12, 1u, 1u, 0u, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t13 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, esi), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t12, 1u, 1u, 0u, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
                         t14 = (*out_edx);
                         xi_st32(pnx_sp0 + (-48), (uint32_t)(ebp));
                         t15 = xi_ld32(pnx_sp0 + (-12));
                         t16 = xi_ld32(pnx_sp0 + (-16));
-                        t17 = (macro_palette_key_char_is_valid(ebp, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                        t17 = (macro_palette_key_char_is_valid(ebp, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                         if ((uint8_t)t17 == 0u)
                         {
                             esi = (uint32_t)(int16_t)(t15 - t16);

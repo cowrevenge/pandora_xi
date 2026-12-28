@@ -11,7 +11,7 @@ uint32_t com_registrar_update_typelib_keys_shared_step(uint32_t pnx_entry, unsig
     uint32_t pnx_esp = pnx_sp0_src - 0x140u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_118;

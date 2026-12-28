@@ -3,9 +3,9 @@
 #include "MenuPanels_reset_buff_list_102282c0.h"
 #include "MenuPanels_reset_buff_list_reset_member_helper_10228250.h"
 
-void MenuPanels_reset_buff_list(unsigned char *self, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t MenuPanels_reset_buff_list(unsigned char *self, uint32_t *out_ecx, uint32_t *out_edx)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -29,5 +29,5 @@ L_102282dd: ;
     eax = eax + 1u;
     edx = edx + 2u;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "input_action_table_press_1025df90.h"
 
-void input_action_table_press(struct o_1025df90_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax)
+uintptr_t input_action_table_press(struct o_1025df90_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax)
 {
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     if (((int16_t)arg1) < 0)
     {
         eax = (in_eax & 0xffff0000u) | ((uint16_t)arg1);
@@ -22,8 +22,8 @@ void input_action_table_press(struct o_1025df90_0 *self, uint32_t arg1, uint32_t
             eax = (uintptr_t)(&self->a_0[(int32_t)((uint32_t)((int16_t)arg1))]);
         }
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define input_action_table_press(a0, a1, a2, a3) input_action_table_press((struct o_1025df90_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define input_action_table_press(a0, a1, a2, a3) ((uint32_t)(uintptr_t)input_action_table_press((struct o_1025df90_0 *)(uintptr_t)(a0), (a1), (a2), (a3)))

@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkSpoolMsgBase_PresetEventMessageMode_10136870.h"
 
-void CTkSpoolMsgBase_PresetEventMessageMode(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+uint32_t CTkSpoolMsgBase_PresetEventMessageMode(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t esi;
     int64_t q1;
     int64_t q3;
@@ -34,5 +34,5 @@ uint32_t eax;
     }
     xi_st16(self + (74), (uint16_t)((uint16_t)esi));
     xi_st16(self + (76), (uint16_t)((uint16_t)eax));
-    return;
+    return (uint32_t)(eax);
 }

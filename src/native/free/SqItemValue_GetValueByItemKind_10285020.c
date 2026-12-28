@@ -5,7 +5,7 @@
 void SqItemValue_GetValueByItemKind(struct o_10284ff0_0 *param_1, uintptr_t *param_2)
 {
     uintptr_t iVar1;
-    iVar1 = param_1->f_0;
+    iVar1 = param_1->a_0[0].f_0;
     if (iVar1 == 0x50001)
     {
         *param_2 = param_1->f_28;

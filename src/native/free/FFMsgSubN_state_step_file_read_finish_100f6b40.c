@@ -12,7 +12,7 @@ uint32_t FFMsgSubN_state_step_file_read_finish(uint32_t pnx_entry, uint32_t arg1
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;

@@ -96,7 +96,7 @@ L_10223470: ;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t6 = (CTkInputCtrl_fn_10157780(XI_CAST(struct CTkInputCtrl *, t5), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 2u), 0u);
+    t6 = CTkInputCtrl_fn_10157780(XI_CAST(struct CTkInputCtrl *, t5), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 2u);
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));

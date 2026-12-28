@@ -19,7 +19,7 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -73,7 +73,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
     xi_st32(pnx_sp0 + (-108), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-52))));
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x68u;
-    t4 = (chat_sender_is_blacklisted((uint32_t)(pnx_sp0_src + (uint32_t)(-52)), in_ebp, 0u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (chat_sender_is_blacklisted((uint32_t)(pnx_sp0_src + (uint32_t)(-52)), in_ebp, 0u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 != 0u)

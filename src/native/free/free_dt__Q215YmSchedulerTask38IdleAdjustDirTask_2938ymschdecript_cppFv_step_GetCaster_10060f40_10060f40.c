@@ -6,7 +6,7 @@
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 #include "YmResource_dtor_1003b5c0.h"
 
-void free_dt__Q215YmSchedulerTask38IdleAdjustDirTask_2938ymschdecript_cppFv_step_GetCaster_10060f40(struct o_100602d0_0 *self, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t free_dt__Q215YmSchedulerTask38IdleAdjustDirTask_2938ymschdecript_cppFv_step_GetCaster_10060f40(struct o_100602d0_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     struct o_10060f40_v5 *t1;
@@ -27,10 +27,9 @@ void free_dt__Q215YmSchedulerTask38IdleAdjustDirTask_2938ymschdecript_cppFv_step
     t5 = (uint32_t)((uint32_t)((XI_AT(-4) YmResource_dtor((struct o_1003b5c0_0 *)(&self->f_34), (*out_edx), out_edx)), 0u));
     t6 = (*out_edx);
     *out_edx = t6;
-    (XI_AT(-8) CMoTask_Destructor((uintptr_t)self, t5, out_edx));
-    return;
-    return;
+    return (XI_AT(-8) CMoTask_Destructor((uintptr_t)self, t5, out_edx));
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_dt__Q215YmSchedulerTask38IdleAdjustDirTask_2938ymschdecript_cppFv_step_GetCaster_10060f40(a0, a1, a2, a3) (XI_SP(a2) free_dt__Q215YmSchedulerTask38IdleAdjustDirTask_2938ymschdecript_cppFv_step_GetCaster_10060f40((struct o_100602d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))
+#define free_dt__Q215YmSchedulerTask38IdleAdjustDirTask_2938ymschdecript_cppFv_step_GetCaster_10060f40(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) free_dt__Q215YmSchedulerTask38IdleAdjustDirTask_2938ymschdecript_cppFv_step_GetCaster_10060f40((struct o_100602d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

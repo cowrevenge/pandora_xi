@@ -8,19 +8,19 @@
 #include "YmTask_fn_100748f0_100748f0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void MusicFont_Create(uint32_t arg1, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t MusicFont_Create(uint32_t arg1, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 double d11;
     double d17;
-    uint32_t eax;
-    uint32_t ebx;
+    uint32_t eax = 0u;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t12;
@@ -122,7 +122,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
     *out_edi = t18;
     *out_edx = t16;
     xi_fpush(pnx_st, pnx_top, d17);
-    return;
+    return (uint32_t)(eax);
 L_100381b6: ;
     t19 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(XI_PTR(unsigned char *, esi) + (52), (uint32_t)(0u));
@@ -133,5 +133,5 @@ L_100381c6: ;
     *out_ebx = ebx;
     *out_edi = edi;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

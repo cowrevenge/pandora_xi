@@ -20,7 +20,7 @@ void KaMenuAbilitySelSubA_OnKeyDown_inner_step(struct o_1002c520_0 *self, uint32
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uintptr_t t1;
     uint32_t t2;
     uint32_t t3;

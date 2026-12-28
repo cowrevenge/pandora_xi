@@ -71,7 +71,7 @@ uintptr_t input_camera_axis_positive(uint32_t pnx_entry, uintptr_t self, uintptr
 E_1025e120:;
     *out_ecx = self;
     *out_edx = in_edx;
-    t1 = (input_get_action_block_flag(out_eax), 0u);
+    t1 = (input_get_action_block_flag(out_eax), (uint32_t)(*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) != 1u)

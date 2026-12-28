@@ -63,7 +63,7 @@ uintptr_t CDynamicOutputPin_block_sync(uint32_t pnx_entry, uintptr_t self, uintp
     uintptr_t t25;
     uint32_t t26;
     uintptr_t t27;
-    struct o_100617b0_v27 *t28;
+    struct o_100617b0_v28 *t28;
     uintptr_t t29;
     uint32_t t3;
     uintptr_t t30;
@@ -392,7 +392,7 @@ E_10264574:;
     {
     E_10264578:;
         *out_eax = eax;
-        t32 = (uint32_t)((uint32_t)((XI_AT(-28) CDynamicOutputPin_BlockOutputPin((struct o_102645a0_0 *)self, edx, out_eax, out_ecx, out_edx)), 0u));
+        t32 = ((XI_AT(-28) CDynamicOutputPin_BlockOutputPin((struct o_102645a0_0 *)self, edx, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
         t33 = (*out_ecx);
         t34 = (*out_edx);
         eax = t32;

@@ -11,8 +11,8 @@ extern uintptr_t ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_st
 #endif
 void ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step_a(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    struct o_1002c800_v8 *iVar1;
-    iVar1 = ((struct o_1002c800_v8 *)ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step((uintptr_t)((struct o_101d7600_2 *)(*out_ecx)), in_eax));
+    struct o_1002c800_v10 *iVar1;
+    iVar1 = ((struct o_1002c800_v10 *)ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step((uintptr_t)((struct o_101d7600_2 *)(*out_ecx)), in_eax));
     if (iVar1 != 0)
     {
         iVar1->f_4 = 0xffffffff;

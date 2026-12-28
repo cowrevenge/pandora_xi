@@ -133,7 +133,7 @@ E_10234fd8:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), (pnx_esp - 0xcu));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     eax = 0u;
@@ -154,7 +154,7 @@ E_10234ff6:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(3u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 3u, edx, (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 3u, edx, (pnx_esp - 0xcu));
     t7 = (*out_ecx);
     xi_st32(pnx_sp0 + (-52), (uint32_t)(5u));
     ecx = t7;
@@ -189,7 +189,7 @@ E_10235124:
     ecx = ~ecx & 3u;
     while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
     pnx_esp = pnx_sp0_src - 0x30u;
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), loc_34, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), loc_34, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (pnx_esp - 0xcu));
     t29 = (*out_ecx);
     ecx = t29;
 L_10235280: ;
@@ -237,7 +237,7 @@ E_10235012:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 1u, edx, (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 1u, edx, (pnx_esp - 0xcu));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = 0u;
@@ -261,7 +261,7 @@ L_10235118: ;
 E_10235118:
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), loc_2c, edx, (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), loc_2c, edx, (pnx_esp - 0xcu));
     t27 = (*out_ecx);
     xi_st32(pnx_sp0 + (-52), (uint32_t)(6u));
     ecx = t27;
@@ -274,7 +274,7 @@ E_10235038:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 2u, edx, (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 2u, edx, (pnx_esp - 0xcu));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     eax = 0u;
@@ -295,7 +295,7 @@ E_10235052:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(3u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 3u, edx, (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 3u, edx, (pnx_esp - 0xcu));
     t14 = (*out_ecx);
     xi_st32(pnx_sp0 + (-52), (uint32_t)(5u));
     ecx = t14;
@@ -308,7 +308,7 @@ E_1023506a:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 2u, edx, (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 2u, edx, (pnx_esp - 0xcu));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     eax = 0u;
@@ -336,7 +336,7 @@ E_10235090:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(3u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 3u, edx, (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 3u, edx, (pnx_esp - 0xcu));
     t18 = (*out_ecx);
     t19 = (*out_edx);
     eax = 0u;
@@ -357,7 +357,7 @@ E_102350aa:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 0u, edx, (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 0u, edx, (pnx_esp - 0xcu));
     t21 = (*out_ecx);
     edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-28));
     eax = 0u;
@@ -388,7 +388,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
     ecx = ~ecx & 3u;
     while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
     pnx_esp = pnx_sp0_src - 0x30u;
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 5u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 5u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (pnx_esp - 0xcu));
     t23 = (*out_ecx);
     ecx = t23;
     goto L_10235280;
@@ -399,7 +399,7 @@ E_102350f7:
     if ((int32_t)edx >= 42) goto L_10235163;
 E_102350ff:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 0u, edx, (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 0u, edx, (pnx_esp - 0xcu));
     t24 = (*out_ecx);
     t25 = (*out_edx);
     eax = 0u;
@@ -425,7 +425,7 @@ E_10235163:
     if ((int32_t)edx >= 62) goto L_10235183;
 E_10235168:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 0u, edx, (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 0u, edx, (pnx_esp - 0xcu));
     t30 = (*out_ecx);
     t31 = (*out_edx);
     eax = 0u;
@@ -449,7 +449,7 @@ L_102351a1: ;
 E_102351a1:
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), loc_2c, edx, (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), loc_2c, edx, (pnx_esp - 0xcu));
     t36 = (*out_ecx);
     edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-28));
     eax = 0u;
@@ -480,7 +480,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
     ecx = ~ecx & 3u;
     while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
     pnx_esp = pnx_sp0_src - 0x30u;
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (pnx_esp - 0xcu));
     t38 = (*out_ecx);
     xi_st32(pnx_sp0 + (-60), (uint32_t)(5u));
     ecx = t38;
@@ -515,7 +515,7 @@ E_10235246:
     ecx = ~ecx & 3u;
     while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
     pnx_esp = pnx_sp0_src - 0x38u;
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), loc_3c, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), loc_3c, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (pnx_esp - 0xcu));
     t46 = (*out_ecx);
     ecx = t46;
     goto L_10235280;
@@ -524,7 +524,7 @@ E_10235183:
     if ((int32_t)edx >= 82) goto L_102351e8;
 E_10235188:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 0u, edx, (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 0u, edx, (pnx_esp - 0xcu));
     t33 = (*out_ecx);
     t34 = (*out_edx);
     eax = 0u;
@@ -548,7 +548,7 @@ E_1023519f:
 L_102351e8: ;
 E_102351e8:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 0u, edx, (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, 0x66u), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 0u, edx, (pnx_esp - 0xcu));
     t39 = (*out_ecx);
     t40 = (*out_edx);
     eax = 0u;
@@ -569,7 +569,7 @@ E_102351ff:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 2u, edx, (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 2u, edx, (pnx_esp - 0xcu));
     t42 = (*out_ecx);
     edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-28));
     eax = 0u;
@@ -600,7 +600,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
     ecx = ~ecx & 3u;
     while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
     pnx_esp = pnx_sp0_src - 0x30u;
-    *out_eax = (Create_wraps_rand(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 4u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (pnx_esp - 0xcu)), 0u);
+    *out_eax = Create_wraps_rand(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 4u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (pnx_esp - 0xcu));
     t44 = (*out_ecx);
     xi_st32(pnx_sp0 + (-60), (uint32_t)(6u));
     ecx = t44;

@@ -14,11 +14,11 @@ void StMemWindowDraw(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x80u;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t10;
@@ -329,7 +329,7 @@ L_10252354: ;
     *out_ecx = t31;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-80));
     pnx_esp = pnx_sp0_src - 0x60u;
-    *out_eax = (StMemWindowDraw_step__vsnprintf(0x10361dc0u, 0u, edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = StMemWindowDraw_step__vsnprintf(0x10361dc0u, 0u, edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t32 = (*out_ecx);
     t33 = (*out_edx);
     xi_st32(pnx_sp0 + (-120), (uint32_t)(edi));
@@ -395,7 +395,7 @@ L_102523b4: ;
             xi_st32(pnx_sp0 + (-116), (uint32_t)(0x10361dc0u));
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-80));
             pnx_esp = pnx_sp0_src - 0x60u;
-            *out_eax = (StMemWindowDraw_step__vsnprintf(0x10361dc0u, 0u, edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            *out_eax = StMemWindowDraw_step__vsnprintf(0x10361dc0u, 0u, edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t44 = (*out_edx);
             if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (56)))
             {

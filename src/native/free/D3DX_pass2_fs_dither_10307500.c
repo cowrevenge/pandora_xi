@@ -3,7 +3,7 @@
 #include "D3DX_pass2_fs_dither_10307500.h"
 #include "D3DX_fill_inverse_cmap_10307387.h"
 
-void D3DX_pass2_fs_dither(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x10, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DX_pass2_fs_dither(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x10, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -11,7 +11,7 @@ void D3DX_pass2_fs_dither(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x78u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -279,7 +279,7 @@ E_1030776b:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 L_10307562: ;
 E_10307562:
     goto L_10307565;

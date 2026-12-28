@@ -5,7 +5,7 @@
 uintptr_t FsChatFilterConfigMenu_fn_10197b10(struct x_menu_mes2frnd *self, uint32_t eax, uint32_t edx, uint32_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_100859d0_v4 *vtable = self->f_0;
+    struct o_100859d0_v5 *vtable = self->f_0;
     uint32_t target = vtable->f_48;
     *out_eax = (uintptr_t)vtable;
     uint32_t arg0 = arg_0x4;

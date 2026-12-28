@@ -12,7 +12,7 @@ uint32_t D3DX_jpeg_finish_decompress(void *self, struct o_102ed4ce_1 *arg1, uint
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
-    struct o_102ed4ce_v55 *t11;
+    struct o_102ed4ce_v56 *t11;
     uintptr_t t12;
     uint32_t t13;
     uint32_t t2;
@@ -22,7 +22,7 @@ uint32_t D3DX_jpeg_finish_decompress(void *self, struct o_102ed4ce_1 *arg1, uint
     uintptr_t t6;
     void *t7;
     uint32_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     if (arg1->f_10 == 0xcdu)
     {
         eax = arg1->f_10;
@@ -70,10 +70,10 @@ L_102ed552:;
     t6 = XI_CALL_AT(-8, (uintptr_t)t5->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx);
     t7 = ((void *)(*out_ecx));
     t8 = (uint32_t)(*out_edx);
-    t9 = ((XI_AT(-24) D3DX_jpeg_abort(0u, t7, (struct o_102f68ed_2 *)arg1, t8, in_esi, out_eax, out_edx, &pnx_callee_esi)), 0u);
+    t9 = ((XI_AT(-24) D3DX_jpeg_abort(0u, t7, (struct o_102f68ed_2 *)arg1, t8, in_esi, out_eax, out_edx, &pnx_callee_esi)), (*out_eax));
     t10 = (uint32_t)(*out_edx);
     *out_edx = t10;
-    return (t9 & 0xffffff00u) | 1u;
+    return ((uint32_t)t9 & 0xffffff00u) | 1u;
 L_102ed514:;
     if (eax != 0xcfu)
     {

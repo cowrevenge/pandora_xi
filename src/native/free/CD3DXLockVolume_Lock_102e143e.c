@@ -15,7 +15,7 @@ uint32_t CD3DXLockVolume_Lock(uint32_t pnx_entry, unsigned char *self, uint32_t 
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_24;
@@ -335,7 +335,7 @@ E_102e1557:
     xi_st32(pnx_sp0 + (-124), (uint32_t)(1u));
     pnx_esp = pnx_sp0_src - 0x78u;
 
-    *out_eax = (D3DXDebugMute(0u, XI_CAST(unsigned char *, 0x200u), 1u, (*out_eax), in_ebp, ebx, edi, 0u, esi, in_ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (D3DXDebugMute(0u, XI_CAST(unsigned char *, 0x200u), 1u, (*out_eax), in_ebp, ebx, edi, 0u, esi, in_ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
 E_102e155e:
     xi_st32(pnx_sp0 + (-124), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     xi_st32(pnx_sp0 + (-128), (uint32_t)(0x103428ecu));
@@ -415,7 +415,7 @@ E_102e159f:
     xi_st32(pnx_sp0 + (-124), (uint32_t)(0u));
     pnx_esp = pnx_sp0_src - 0x78u;
 
-    *out_eax = (D3DXDebugMute(0u, XI_CAST(unsigned char *, ecx), 0u, (*out_eax), in_ebp, ebx, edi, edx, esi, in_ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (D3DXDebugMute(0u, XI_CAST(unsigned char *, ecx), 0u, (*out_eax), in_ebp, ebx, edi, edx, esi, in_ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
 E_102e15a5:
     loc_2c = xi_ld32(pnx_sp0 + (-44));
     loc_28 = xi_ld32(pnx_sp0 + (-40));

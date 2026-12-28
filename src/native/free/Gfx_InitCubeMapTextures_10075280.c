@@ -19,7 +19,7 @@ uint32_t cf;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
@@ -283,7 +283,7 @@ E_10075406:
         *out_edx = edx;
         t40 = xi_ld32(XI_PTR(unsigned char *, esi) + (3528));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-        t41 = (Gfx_CalcFVFStride(0x44u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t41 = (Gfx_CalcFVFStride(0x44u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t42 = (*out_edx);
         eax = t41;
         edx = t42;

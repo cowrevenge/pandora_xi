@@ -19,7 +19,7 @@ uint32_t YkWndGuildMain_RecvGuildOpen(uint32_t pnx_entry, uint32_t arg3, uint32_
 uint32_t cf;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t loc_104;
     uint32_t of;
     uint32_t pf;
@@ -317,7 +317,7 @@ E_101ed978:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x104u);
-    t24 = (gcZoneActIndex((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t24 = (gcZoneActIndex((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t25 = (*out_edx);
     if ((uint16_t)t24 == 0u)
     {

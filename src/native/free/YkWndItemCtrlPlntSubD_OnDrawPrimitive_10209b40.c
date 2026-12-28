@@ -44,7 +44,7 @@ L_10209b5a: ;
             *out_eax = t4;
             *out_edx = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t5 = (YkWndItemCtrlPlntSubD_OnDrawPrimitive_step_draw_string(t4, t3, t2, t1, ebp, ebx, edi, 0u, (pnx_esp - 0x14u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t5 = YkWndItemCtrlPlntSubD_OnDrawPrimitive_step_draw_string(t4, t3, t2, t1, ebp, ebx, edi, 0u, (pnx_esp - 0x14u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
             t6 = (*out_edx);
             if ((int32_t)(edi + 0xcu) < 96)
             {

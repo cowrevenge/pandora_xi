@@ -3,11 +3,11 @@
 #include "TexObj_Release_100399d0.h"
 #include "TexObj_wraps_GetField8_1003ab10.h"
 
-void TexObj_Release(struct o_100399d0_0 *self, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t TexObj_Release(struct o_100399d0_0 *self, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t ecx;
     uintptr_t edx;
     struct o_100399d0_t3 **t1;
@@ -56,8 +56,8 @@ void TexObj_Release(struct o_100399d0_0 *self, uintptr_t *out_ecx, uintptr_t *ou
         self->f_38 = 0u;
         XI_CALL_AT(-4, (uintptr_t)self->f_0->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TexObj_Release(a0, a1, a2, a3) (XI_SP(a1) TexObj_Release((struct o_100399d0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define TexObj_Release(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) TexObj_Release((struct o_100399d0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))

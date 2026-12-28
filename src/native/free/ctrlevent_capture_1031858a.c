@@ -33,9 +33,9 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uint32_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t loc_10;
     uint32_t t1;
     uint32_t t2;
@@ -47,7 +47,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -60,7 +60,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
             *out_esi = l_8;
             goto E_1031859e;
         case 2:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -73,7 +73,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
             *out_esi = l_8;
             goto E_103185ad;
         case 3:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -86,7 +86,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
             *out_esi = l_8;
             goto E_103185ba;
         case 4:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -99,7 +99,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
             *out_esi = l_8;
             goto E_103185bf;
         case 5:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -112,7 +112,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
             *out_esi = l_8;
             goto E_103185ca;
         case 6:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -125,7 +125,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
             *out_esi = l_8;
             goto E_103185ce;
         case 7:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -138,7 +138,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
             *out_esi = l_8;
             goto E_103185dd;
         case 8:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -150,7 +150,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
             *out_esi = l_8;
             goto E_103185e3;
         case 9:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -167,7 +167,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
     }
 E_1031858a:;
     *out_ebx = 1u;
-    *out_eax = (uint32_t)((uint32_t)(free_lock_1031d016(-20, 0x0u, (uintptr_t)self, 1u, in_ebp, in_ebx, edi, in_edx, esi, edi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u));
+    *out_eax = (free_lock_1031d016(-20, 0x0u, (uintptr_t)self, 1u, in_ebp, in_ebx, edi, in_edx, esi, edi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
     t1 = (uint32_t)(*out_edx);
     if (arg1 != 0u)
     {

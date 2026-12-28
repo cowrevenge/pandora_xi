@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "KaMenuAbilitySel_clear_block_small_10222bf0.h"
 
-void KaMenuAbilitySel_clear_block_small(uint32_t in_df, uintptr_t *out_edx)
+uint32_t KaMenuAbilitySel_clear_block_small(uint32_t in_df, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ecx;
     uintptr_t edi;
     uint32_t t1;
@@ -27,7 +27,7 @@ L_102250cf:;
     }
     eax = eax + 1u;
     *out_edx = (uintptr_t)(&g_10666ec0);
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

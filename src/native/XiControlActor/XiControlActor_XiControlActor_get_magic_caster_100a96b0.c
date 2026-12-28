@@ -8,9 +8,9 @@ uint32_t XiControlActor_XiControlActor_get_magic_caster(struct XiControlActor *s
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ebx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

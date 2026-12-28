@@ -64,7 +64,7 @@ uint32_t t1;
     xi_st32(XI_PTR(unsigned char *, arg1) + (5424), (uint32_t)(arg1 + 0xb8u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (5360), (uint32_t)(arg1 + 0x14afu));
     *out_eax = arg1;
-    t1 = (CTkItemData_do_GetEntryPtr_a(0u, arg1, arg1 + 0x2e8u, 1u, in_cf, in_ebp, in_ebx, in_edi, arg1 + 0x14afu, in_esi, in_zf, in_edi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = (CTkItemData_do_GetEntryPtr_a(0u, arg1, arg1 + 0x2e8u, 1u, in_cf, in_ebp, in_ebx, in_edi, arg1 + 0x14afu, in_esi, in_zf, in_edi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;

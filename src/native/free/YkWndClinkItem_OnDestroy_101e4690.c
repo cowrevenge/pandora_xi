@@ -43,11 +43,11 @@ E_101e469b:
         *out_eax = in_eax;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (uint32_t)(uintptr_t)((YkWndClinkItem_fn_101e34d0((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)((YkWndClinkItem_fn_101e34d0((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_edx = t3;
-        t4 = (YkWndClinkItem_OnDestroy_inner_step(t1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t4 = (YkWndClinkItem_OnDestroy_inner_step(t1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t5 = (*out_edx);
         if (xi_ld32(self + (108)) == 0u)
         {

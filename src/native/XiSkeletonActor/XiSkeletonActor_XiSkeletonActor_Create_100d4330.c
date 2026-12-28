@@ -17,7 +17,7 @@ uint32_t XiSkeletonActor_XiSkeletonActor_Create(uint32_t pnx_entry, struct XiSke
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -121,7 +121,7 @@ E_100d439b:
         edi = t6;
 E_100d438c:
         pnx_esp = pnx_sp0_src - 0xcu;
-        t10 = (XiSkeletonActor_fn_100d7020(edi, (uint32_t)(uintptr_t)(self), 0x100d2f40u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t10 = (XiSkeletonActor_fn_100d7020(edi, (uint32_t)(uintptr_t)(self), 0x100d2f40u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t11 = (*out_edx);
         eax = t10;
         edx = t11;

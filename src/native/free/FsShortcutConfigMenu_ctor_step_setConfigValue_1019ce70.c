@@ -4,12 +4,12 @@
 #include "FsConfig_setConfigValue_10193830.h"
 #include "FsShortcutConfigMenu_keyboardStoreToAssin_1019cfa0.h"
 
-void FsShortcutConfigMenu_ctor_step_setConfigValue(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsShortcutConfigMenu_ctor_step_setConfigValue(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edi;
     uint32_t edx;
     uint32_t t1;
@@ -92,6 +92,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t3;
     pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = edx;
-    FsShortcutConfigMenu_keyboardStoreToAssin((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, edx, pnx_esp, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
-    return;
+    FsShortcutConfigMenu_keyboardStoreToAssin((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, edx, pnx_esp, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return (uint32_t)(eax);
+    return 0u;
 }

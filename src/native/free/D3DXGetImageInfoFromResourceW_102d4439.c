@@ -26,7 +26,7 @@ uintptr_t D3DXGetImageInfoFromResourceW(uint32_t arg1, uintptr_t arg2, uintptr_t
 #define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n9194 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_n9245 *)(uintptr_t)(xi_my + (-16)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_24;
@@ -34,7 +34,7 @@ uintptr_t D3DXGetImageInfoFromResourceW(uint32_t arg1, uintptr_t arg2, uintptr_t
     uintptr_t l_1c;
     uintptr_t l_18;
     uintptr_t l_14;
-    struct o_n9194 l_10;
+    struct o_n9245 l_10;
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;

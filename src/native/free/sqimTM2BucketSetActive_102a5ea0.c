@@ -34,8 +34,8 @@ void sqimTM2BucketSetActive(void *self, uint32_t in_edx, uintptr_t arg_0x4, uint
     uintptr_t eax;
     uintptr_t ebx;
     uintptr_t ecx;
-    uint32_t edx;
-    struct o_102a5e20_v144 *t1;
+    uint32_t edx = in_edx;
+    struct o_102a5e20_v149 *t1;
     uint32_t t2;
     struct o_102a5e20_10 *t3;
     uint32_t t4;
@@ -51,7 +51,7 @@ void sqimTM2BucketSetActive(void *self, uint32_t in_edx, uintptr_t arg_0x4, uint
     }
 L_102a5eb2:;
     *out_edx = in_edx;
-    t1 = ((struct o_102a5e20_v144 *)(XI_AT(-4) sqimTM2BucketNew_in_file_sqimImageTM2(((void *)(*out_ecx)), 0u, 0u, ebx, 0u, edx, out_ecx, out_edx)));
+    t1 = ((struct o_102a5e20_v149 *)(XI_AT(-4) sqimTM2BucketNew_in_file_sqimImageTM2(((void *)(*out_ecx)), 0u, 0u, ebx, 0u, edx, out_ecx, out_edx)));
     t2 = (uint32_t)(*out_edx);
     g_109a2864 = (struct o_102a5e20_10 *)t1;
     *out_edx = t2;
@@ -93,11 +93,11 @@ L_102a5ee8:;
         ecx = (uintptr_t)self;
         edx = in_edx;
     L_102a5f5c:;
-        t3 = ((struct o_102a5e20_v144 *)eax)->f_104;
-        ((struct o_102a5e20_v144 *)eax)->f_104 = 0;
+        t3 = ((struct o_102a5e20_v149 *)eax)->f_104;
+        ((struct o_102a5e20_v149 *)eax)->f_104 = 0;
         *out_ecx = ecx;
         *out_edx = edx;
-        ((uint32_t)sqMemFree(-16, (uintptr_t)((struct o_102a5e20_v144 *)eax), (uintptr_t)(&g_103bde10), 0x57u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        ((uint32_t)sqMemFree(-16, (uintptr_t)((struct o_102a5e20_v149 *)eax), (uintptr_t)(&g_103bde10), 0x57u, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t4 = (uint32_t)(*out_ecx);
         t5 = (uint32_t)(*out_edx);
         if (t3 != 0)

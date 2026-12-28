@@ -27,7 +27,7 @@ uintptr_t free_EH_prolog_fragment_103177b7(uint32_t *ebp, uintptr_t in_ebx, uint
     uintptr_t a2 = ebp[3];
     uintptr_t a3 = ebp[4];
     uintptr_t a4 = ebp[5];
-    *out_eax = (eh_vector_destructor_cleanup(-20, 0x0u, (*out_ecx), a1, a2, a3, a4, in_esi, in_fs_base, in_ebx, in_edi, in_esi, a1, a2, a3, a4, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (eh_vector_destructor_cleanup(-20, 0x0u, (*out_ecx), a1, a2, a3, a4, in_esi, in_fs_base, in_ebx, in_edi, in_esi, a1, a2, a3, a4, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx), (uint32_t)(*out_eax));
     return (*out_eax);
     return 0u;
 }

@@ -9,7 +9,7 @@ void CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(uintptr_t in_eax, uintptr
     uintptr_t pnx_callee_eax = 0u;
     struct o_101cc510_v0 *uVar1;
     uVar1 = ((struct o_101cc510_v0 *)menu_fulllog_fn_101cc4f0());
-    (CTkSubWindow_call_helper_for_DrawPet_shared_step((struct o_100875d0_v0 *)uVar1, &pnx_callee_eax), 0u);
+    (CTkSubWindow_call_helper_for_DrawPet_shared_step((struct o_101cc520_0 *)uVar1, &pnx_callee_eax), 0u);
     return;
 }
 

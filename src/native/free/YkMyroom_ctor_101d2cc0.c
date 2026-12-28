@@ -22,8 +22,8 @@ uint32_t YkMyroom_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, u
 double d18;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -121,7 +121,7 @@ E_101d2cdd:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t3 = (XiAtelBuff_SetName(eax, 0x1000000u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t3 = (XiAtelBuff_SetName(eax, 0x1000000u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
@@ -146,7 +146,7 @@ E_101d2d21:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t9 = (uint32_t)(uintptr_t)((YkMyroom_YkMyroom_LoadMyroomFile((struct YkMyroom *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_ebp, 0u, edi, edx, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t9 = (uint32_t)(uintptr_t)((YkMyroom_YkMyroom_LoadMyroomFile((struct YkMyroom *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_ebp, 0u, edi, edx, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     eax = t9;
@@ -172,7 +172,7 @@ E_101d2d42:
 E_101d2d39:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t15 = (FurnitureLocatedInfo_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t15 = (FurnitureLocatedInfo_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t16 = (*out_ecx);
         t17 = (*out_edx);
         eax = t15;
@@ -239,7 +239,7 @@ E_101d2dd5:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t19 = (uint32_t)(uintptr_t)((YkMyroom_YkMyroom_CreateDoorActor(0u, (struct YkMyroom *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_af, in_cf, in_df, in_ebp, in_ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t19 = (uint32_t)(uintptr_t)((YkMyroom_YkMyroom_CreateDoorActor(0u, (struct YkMyroom *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_af, in_cf, in_df, in_ebp, in_ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t20 = (*out_edx);
     eax = t19;
     edx = t20;
@@ -326,7 +326,7 @@ E_101d2e82:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-            t32 = (YkMyroom_wraps_InitBase(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t32 = (YkMyroom_wraps_InitBase(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t33 = (*out_ecx);
             t34 = (*out_edx);
             eax = t32;
@@ -351,7 +351,7 @@ E_101d2ea5:
 E_101d2eac:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t37 = (YkMyroom_ctor_step_ClearWords(eax, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t37 = (YkMyroom_ctor_step_ClearWords(eax, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     eax = t37;
 E_101d2eb3:
     XI_GLOBAL(uint32_t, 0x106631e4u) = (uint32_t)(eax);

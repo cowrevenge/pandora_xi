@@ -110,7 +110,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x70u);
                 *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-52));
                 *out_edx = 0u;
                 pnx_esp = pnx_sp0_src - 0x44u;
-                t10 = (menu_button_rect_get(XI_CAST(unsigned char *, arg2), (uint32_t)(pnx_sp0_src + (uint32_t)(-52)), (uint32_t)(pnx_sp0_src + (uint32_t)(-52)), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t10 = menu_button_rect_get(XI_CAST(unsigned char *, arg2), (uint32_t)(pnx_sp0_src + (uint32_t)(-52)), (uint32_t)(pnx_sp0_src + (uint32_t)(-52)), (uint32_t *)(uintptr_t)(out_edx));
                 t11 = (*out_edx);
                 xi_st32(pnx_sp0 + (-72), (uint32_t)(t9));
                 xi_st32(pnx_sp0 + (-76), (uint32_t)(0x10352ff0u));

@@ -16,10 +16,10 @@ void CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit(uint32_t pnx_entry,
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_10;
     uint32_t loc_14;
@@ -131,7 +131,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
     *out_edx = t2;
     t3 = merit_do_RecvEquipList(arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
-    t5 = (CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit_inner_step((XI_GLOBAL(uint32_t, 0x106218fcu)), arg1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t5 = (CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit_inner_step((XI_GLOBAL(uint32_t, 0x106218fcu)), arg1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     if (t5 == 0u) goto L_10149480;
     eax = t5;
     loc_14 = t1;
@@ -169,7 +169,7 @@ E_1014921b:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-        t9 = (Acter_TestFlagBit(0xc98u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t9 = (Acter_TestFlagBit(0xc98u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t10 = (*out_ecx);
         t11 = (*out_edx);
         if ((uint8_t)t9 == 0u)
@@ -191,7 +191,7 @@ E_10149231:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-        t12 = (Acter_TestFlagBit(0xc99u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t12 = (Acter_TestFlagBit(0xc99u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t13 = (*out_ecx);
         t14 = (*out_edx);
         if ((uint8_t)t12 == 0u)
@@ -258,7 +258,7 @@ E_10149308:
         *out_eax = eax;
         *out_edx = loc_28;
         pnx_esp = pnx_sp0_src - 0x3cu;
-        t23 = (CTkPersonaMainSubB_OnCalc_step_reset_thunk_a_shared_step(ecx, loc_28, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t23 = (CTkPersonaMainSubB_OnCalc_step_reset_thunk_a_shared_step(ecx, loc_28, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t24 = (*out_edx);
         edx = t24;
         ebp = t23;
@@ -272,7 +272,7 @@ E_10149308:
 E_101492fa:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x3cu;
-        t21 = (CTkMenuResource_get_entry(ecx, ebx, ebp, ebx, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t21 = (CTkMenuResource_get_entry(ecx, ebx, ebp, ebx, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t22 = (*out_edx);
         edx = t22;
         ebp = t21;
@@ -336,7 +336,7 @@ E_10149375:
 E_1014937e:
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0x3cu;
-                t30 = (Acter_TestFlagBit(0x80bu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t30 = (Acter_TestFlagBit(0x80bu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 if ((uint8_t)t30 == 0u)
                 {
                     eax = loc_1c;

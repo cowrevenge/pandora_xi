@@ -51,7 +51,7 @@ extern void cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_a(uintptr_t, uin
 extern void cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub(sp, ...) (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub)(__VA_ARGS__)
 #endif
-void cloth_skin_apply_step_sceVu0Normalize(uint32_t pnx_entry, struct o_10024900_1 *self, uintptr_t arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_zf, struct o_10024900_1 *machine_ebx, struct o_10003710_v50 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void cloth_skin_apply_step_sceVu0Normalize(uint32_t pnx_entry, struct o_10024900_1 *self, uintptr_t arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_zf, struct o_10024900_1 *machine_ebx, struct o_10003710_v53 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -611,7 +611,7 @@ E_1002495d:;
             E_100249fa:;
                 *out_esi = esi;
                 *out_edi = edi;
-                t5 = (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub(-32, esi, (uint32_t)edi + 4u, arg1, esi, esi, (uint32_t)edi + 4u, arg1, out_eax, out_ecx, out_edx), 0u);
+                t5 = (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub(-32, esi, (uint32_t)edi + 4u, arg1, esi, esi, (uint32_t)edi + 4u, arg1, out_eax, out_ecx, out_edx), (*out_eax));
                 eax = t5;
             E_10024a07:;
                 edx = ((uint16_t)esi) * 5u;
@@ -631,7 +631,7 @@ E_1002495d:;
                 *out_esi = esi;
                 *out_edi = edi;
                 *out_edx = edx;
-                t3 = (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_a(-32, esi, (uint32_t)edi + 4u, arg1, esi, esi, (uint32_t)edi + 4u, arg1, out_eax, out_ecx, out_edx), 0u);
+                t3 = (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_a(-32, esi, (uint32_t)edi + 4u, arg1, esi, esi, (uint32_t)edi + 4u, arg1, out_eax, out_ecx, out_edx), (*out_eax));
                 t4 = (uint32_t)(*out_edx);
                 eax = t3;
                 edx = t4;
@@ -647,7 +647,7 @@ E_1002495d:;
                 E_100249be:;
                     *out_esi = esi;
                     *out_eax = eax;
-                    t2 = (uint32_t)((uint32_t)(cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_c(-32, (uintptr_t)self, esi, (uint32_t)edi + 4u, arg1, edi, esi, esi, (uint32_t)edi + 4u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u));
+                    t2 = (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_c(-32, (uintptr_t)self, esi, (uint32_t)edi + 4u, arg1, edi, esi, esi, (uint32_t)edi + 4u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
                     eax = t2;
                 E_100249cb:;
                     edx = ((uint16_t)esi) * 5u;
@@ -747,4 +747,4 @@ E_10024a5b:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cloth_skin_apply_step_sceVu0Normalize(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a11) cloth_skin_apply_step_sceVu0Normalize(((a0) == 0x10024923u ? 1u : (a0) == 0x10024926u ? 2u : (a0) == 0x1002494cu ? 3u : (a0) == 0x10024950u ? 4u : (a0) == 0x1002495du ? 5u : (a0) == 0x10024961u ? 6u : (a0) == 0x1002496cu ? 7u : (a0) == 0x10024973u ? 8u : (a0) == 0x1002497bu ? 9u : (a0) == 0x10024983u ? 10u : (a0) == 0x10024993u ? 11u : (a0) == 0x10024995u ? 12u : (a0) == 0x1002499au ? 13u : (a0) == 0x1002499fu ? 14u : (a0) == 0x100249acu ? 15u : (a0) == 0x100249beu ? 16u : (a0) == 0x100249cbu ? 17u : (a0) == 0x100249dau ? 18u : (a0) == 0x100249e7u ? 19u : (a0) == 0x100249f3u ? 20u : (a0) == 0x100249fau ? 21u : (a0) == 0x10024a07u ? 22u : (a0) == 0x10024a14u ? 23u : (a0) == 0x10024a21u ? 24u : (a0) == 0x10024a37u ? 25u : (a0) == 0x10024a3au ? 26u : (a0) == 0x10024a40u ? 27u : (a0) == 0x10024a5bu ? 28u : 0u), (struct o_10024900_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (struct o_10024900_1 *)(uintptr_t)(a8), (struct o_10003710_v50 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define cloth_skin_apply_step_sceVu0Normalize(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a11) cloth_skin_apply_step_sceVu0Normalize(((a0) == 0x10024923u ? 1u : (a0) == 0x10024926u ? 2u : (a0) == 0x1002494cu ? 3u : (a0) == 0x10024950u ? 4u : (a0) == 0x1002495du ? 5u : (a0) == 0x10024961u ? 6u : (a0) == 0x1002496cu ? 7u : (a0) == 0x10024973u ? 8u : (a0) == 0x1002497bu ? 9u : (a0) == 0x10024983u ? 10u : (a0) == 0x10024993u ? 11u : (a0) == 0x10024995u ? 12u : (a0) == 0x1002499au ? 13u : (a0) == 0x1002499fu ? 14u : (a0) == 0x100249acu ? 15u : (a0) == 0x100249beu ? 16u : (a0) == 0x100249cbu ? 17u : (a0) == 0x100249dau ? 18u : (a0) == 0x100249e7u ? 19u : (a0) == 0x100249f3u ? 20u : (a0) == 0x100249fau ? 21u : (a0) == 0x10024a07u ? 22u : (a0) == 0x10024a14u ? 23u : (a0) == 0x10024a21u ? 24u : (a0) == 0x10024a37u ? 25u : (a0) == 0x10024a3au ? 26u : (a0) == 0x10024a40u ? 27u : (a0) == 0x10024a5bu ? 28u : 0u), (struct o_10024900_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (struct o_10024900_1 *)(uintptr_t)(a8), (struct o_10003710_v53 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

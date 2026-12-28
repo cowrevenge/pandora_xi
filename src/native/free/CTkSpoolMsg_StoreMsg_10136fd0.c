@@ -22,9 +22,9 @@ void CTkSpoolMsg_StoreMsg(unsigned char *self, uint32_t arg5, uint32_t arg1, uin
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = (*out_edx);
+    uint32_t esi = in_esi;
     uint32_t loc_22c;
     uint32_t t1;
     uint32_t t10;
@@ -65,7 +65,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x254u);
 L_10137011: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x23cu;
-    t4 = (CTkMsgWinData_get_line_count(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-548))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (CTkMsgWinData_get_line_count(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-548))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 != 0u)
@@ -118,7 +118,7 @@ L_10137011: ;
     xi_st32(pnx_sp0 + (-576), (uint32_t)(ebx));
     xi_st32(XI_PTR(unsigned char *, ebx) + (272), (uint32_t)(t14 + t15));
     *out_edx = t14 + t15;
-    *out_eax = (uint32_t)(uintptr_t)((CTkMenuMng_fn_10126480((struct CTkMenuMng *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), ebx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    *out_eax = (uint32_t)(uintptr_t)(CTkMenuMng_fn_10126480((struct CTkMenuMng *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), ebx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)));
     t16 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) == 0u)
     {
@@ -138,7 +138,7 @@ L_10137011: ;
 L_101370cb: ;
     xi_st32(self + (80), (uint32_t)(arg5));
     pnx_esp = pnx_sp0_src - 0x23cu;
-    *out_eax = (NetCellFont_ClearBuffers(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-548))), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (NetCellFont_ClearBuffers(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-548))), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     *out_ebx = xi_ld32(pnx_sp0 + (-560));
     *out_esi = xi_ld32(pnx_sp0 + (-568));
     *out_edi = xi_ld32(pnx_sp0 + (-572));

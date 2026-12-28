@@ -49,14 +49,14 @@ uint32_t RecvMessage(struct o_100fbd40_0 *arg3, uintptr_t in_df, uintptr_t in_eb
 #define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(uint32_t *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(uintptr_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_n8555 *)(uintptr_t)(xi_my + (-84)))
+#define l_54 (*(struct o_n8603 *)(uintptr_t)(xi_my + (-84)))
 #else
     uintptr_t l_68;
     uintptr_t l_64;
     uintptr_t l_60;
     uint32_t l_5c;
     uintptr_t l_58;
-    struct o_n8555 l_54;
+    struct o_n8603 l_54;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -151,7 +151,7 @@ uint32_t RecvMessage(struct o_100fbd40_0 *arg3, uintptr_t in_df, uintptr_t in_eb
     *out_eax = (uint32_t)eax;
     *out_ecx = t2;
     *out_edx = in_edx;
-    t3 = (gcCheckBlack_wrapper(100, t2, out_eax, out_ecx, out_edx), 0u);
+    t3 = (gcCheckBlack_wrapper(100, t2, out_eax, out_ecx, out_edx), (*out_eax));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 == 1u)
@@ -398,7 +398,7 @@ L_100fbd7b:;
         l_68 = (uintptr_t)((&l_54.a_c[5]));
         *out_eax = (uintptr_t)((struct x_menu_conf1 *)eax);
         *out_edx = (uintptr_t)((&l_54.a_c[5]));
-        t51 = (RecvMessage_inner_step((uintptr_t)((void *)ecx), (&l_54.a_c[5]), ((struct x_menu_conf1 *)eax), 0x18u), 0u);
+        t51 = (uint32_t)RecvMessage_inner_step((uintptr_t)((void *)ecx), (&l_54.a_c[5]), ((struct x_menu_conf1 *)eax), 0x18u);
         t52 = ((void *)(*out_ecx));
         t53 = (*out_edx);
         eax = t51;
@@ -427,7 +427,7 @@ L_100fbd7b:;
         l_68 = (uintptr_t)((&l_54.a_c[11]));
         *out_eax = (uintptr_t)((&l_54.a_c[11]));
         *out_edx = edx;
-        t57 = (RecvMessage_inner_step((uintptr_t)((void *)ecx), (&l_54.a_c[11]), (struct x_menu_conf1 *)eax, 0x18u), 0u);
+        t57 = RecvMessage_inner_step((uintptr_t)((void *)ecx), (&l_54.a_c[11]), (struct x_menu_conf1 *)eax, 0x18u);
         t58 = (*out_edx);
         eax = t57;
         edx = t58;

@@ -3,11 +3,11 @@
 #include "Create_wraps_rand_102352d0.h"
 #include "fn_103149e0_103149e0.h"
 
-void Create_wraps_rand(void *self, struct x_menu_conf1 *arg1, uintptr_t arg2, uintptr_t in_edx)
+uint32_t Create_wraps_rand(void *self, struct x_menu_conf1 *arg1, uintptr_t arg2, uintptr_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
@@ -18,7 +18,7 @@ void Create_wraps_rand(void *self, struct x_menu_conf1 *arg1, uintptr_t arg2, ui
     t2 = xi_divs(t1, g_103873dc[(int32_t)((uint32_t)arg2)]);
     t3 = xi_mods(t1, g_103873dc[(int32_t)((uint32_t)arg2)]);
     eax = (uint32_t)arg2 + (t3 * 7u);
-    ecx = (uintptr_t)((struct o_n9011 *)&g_10386c88.a_0[(int32_t)t3])->a_0[(int32_t)((uint32_t)arg2)];
+    ecx = (uintptr_t)((struct o_n9071 *)&g_10386c88.a_0[(int32_t)t3])->a_0[(int32_t)((uint32_t)arg2)];
     edx = (uintptr_t)arg1;
 L_102352f7:;
     t4 = *((uint8_t *)ecx);
@@ -30,7 +30,7 @@ L_102352f7:;
         edx = (uintptr_t)(((uint8_t *)edx) + (1));
         goto L_102352f7;
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

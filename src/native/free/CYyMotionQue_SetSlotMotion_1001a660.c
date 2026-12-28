@@ -7,13 +7,13 @@
 void CYyMotionQue_SetSlotMotion(struct o_1001a660_0 *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uint32_t arg7, uint32_t arg8, uintptr_t arg9, uintptr_t arg10, struct o_1001a660_8 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t2;
     struct o_1001a660_t3 *t3;
     uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     *out_edx = in_edx;
     t1 = (XiActor_GetMotStop((struct o_1001a3e0_1 *)arg1, out_eax), (uint32_t)(*out_eax));
     t2 = (*out_edx);
@@ -35,7 +35,7 @@ L_1001a682:;
         if (((int32_t)arg8) < 7)
         {
             *out_eax = arg8 * 5u;
-            t5 = (uint32_t)((uint32_t)((XI_AT(-48) CYyMotionQue_AppendSync((struct o_1001acb0_0 *)(&self->a_0[(int32_t)arg8]), arg2, arg3, arg4, arg5, arg6, arg7, arg9, arg10, 0u, 0u, out_edx)), 0u));
+            t5 = (XI_AT(-48) CYyMotionQue_AppendSync((struct o_1001acb0_0 *)(&self->a_0[(int32_t)arg8]), arg2, arg3, arg4, arg5, arg6, arg7, arg9, arg10, 0u, 0u, out_edx));
             if (arg8 == 0u)
             {
                 eax = t5;

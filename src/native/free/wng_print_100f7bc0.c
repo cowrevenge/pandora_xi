@@ -14,7 +14,7 @@ uintptr_t wng_print(void *self, uint32_t arg4, uint32_t arg1, uintptr_t arg2, ui
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
@@ -43,19 +43,19 @@ uintptr_t wng_print(void *self, uint32_t arg4, uint32_t arg1, uintptr_t arg2, ui
         t4 = XI_CALL_AT(-8, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)esi, (uintptr_t)0x20u, (uintptr_t)0u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
-        ((struct o_100f7bc0_v10 *)esi)->f_4 = (uint8_t)((uint8_t)arg1);
-        ((struct o_100f7bc0_v10 *)esi)->f_6 = (uint8_t)((uint8_t)arg3);
-        ((struct o_100f7bc0_v10 *)esi)->f_5 = (uint8_t)((uint8_t)arg2);
-        ((struct o_100f7bc0_v10 *)esi)->f_7 = (uint8_t)((uint8_t)arg4);
-        ((struct o_100f7bc0_v10 *)esi)->f_8 = 0xffffffffu;
-        ((struct o_100f7bc0_v10 *)esi)->f_c = (uint8_t)0u;
-        ((struct o_100f7bc0_v10 *)esi)->f_d = (uint8_t)0u;
-        ((struct o_100f7bc0_v10 *)esi)->f_e = (uint8_t)0u;
-        ((struct o_100f7bc0_v10 *)esi)->f_f = (uint8_t)0u;
-        ((struct o_100f7bc0_v10 *)esi)->f_10 = 0u;
-        ((struct o_100f7bc0_v10 *)esi)->f_14 = 0u;
-        ((struct o_100f7bc0_v10 *)esi)->f_18 = 0u;
-        ((struct o_100f7bc0_v10 *)esi)->f_1c = 0u;
+        ((struct o_100f7bc0_v11 *)esi)->f_4 = (uint8_t)((uint8_t)arg1);
+        ((struct o_100f7bc0_v11 *)esi)->f_6 = (uint8_t)((uint8_t)arg3);
+        ((struct o_100f7bc0_v11 *)esi)->f_5 = (uint8_t)((uint8_t)arg2);
+        ((struct o_100f7bc0_v11 *)esi)->f_7 = (uint8_t)((uint8_t)arg4);
+        ((struct o_100f7bc0_v11 *)esi)->f_8 = 0xffffffffu;
+        ((struct o_100f7bc0_v11 *)esi)->f_c = (uint8_t)0u;
+        ((struct o_100f7bc0_v11 *)esi)->f_d = (uint8_t)0u;
+        ((struct o_100f7bc0_v11 *)esi)->f_e = (uint8_t)0u;
+        ((struct o_100f7bc0_v11 *)esi)->f_f = (uint8_t)0u;
+        ((struct o_100f7bc0_v11 *)esi)->f_10 = 0u;
+        ((struct o_100f7bc0_v11 *)esi)->f_14 = 0u;
+        ((struct o_100f7bc0_v11 *)esi)->f_18 = 0u;
+        ((struct o_100f7bc0_v11 *)esi)->f_1c = 0u;
     }
     return esi;
     return eax;

@@ -4,7 +4,7 @@
 #include "CXiSkeletonActor_SetMotionFromSources_100cd920.h"
 #include "XiActor_GetGameStatus_10084390.h"
 
-void BlowBackProc_15XiSkeletonActorFv_native(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t BlowBackProc_15XiSkeletonActorFv_native(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -16,7 +16,7 @@ void BlowBackProc_15XiSkeletonActorFv_native(unsigned char *self, uint32_t in_eb
     uint32_t pnx_esp = pnx_sp0_src;
 double d4;
     double d5;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -37,7 +37,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     case 0x100ca943u: goto L_100ca943;
     default: XI_TRAP(0x100ca8d5u, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_100ca8dc: ;
     d4 = (double)xi_ldf32(self + (324));
     if (d4 <= (double)(XI_GLOBAL(float, 0x103295d8u)))
@@ -52,5 +52,5 @@ L_100ca8dc: ;
         }
     }
 L_100ca943: ;
-    return;
+    return (uint32_t)(eax);
 }

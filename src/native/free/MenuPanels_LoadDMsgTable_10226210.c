@@ -44,12 +44,12 @@ extern uintptr_t YkCommon_Load(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintp
 #ifdef XI_JUDGE32
 #include "DmsgText_Assign_102579a0.h"
 #ifdef XI_STACK
-#define DmsgText_Assign(sp, a0, a1, a2, a3) (DmsgText_Assign)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)))
+#define DmsgText_Assign(sp, a0, a1, a2, a3) ((uintptr_t)(uint32_t)(DmsgText_Assign)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp))))
 #else
-#define DmsgText_Assign(sp, a0, a1, a2, a3) (DmsgText_Assign)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
+#define DmsgText_Assign(sp, a0, a1, a2, a3) ((uintptr_t)(uint32_t)(DmsgText_Assign)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
 #endif
 #else
-extern void DmsgText_Assign(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+extern uintptr_t DmsgText_Assign(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #define DmsgText_Assign(sp, ...) (DmsgText_Assign)(__VA_ARGS__)
 #endif
 /* not converted yet: Scene_GetTableValue */
@@ -71,12 +71,12 @@ void MenuPanels_LoadDMsgTable(struct o_10226210_0 *self, uint32_t in_ebx, uint32
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t cf;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ebp;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t edx = in_edx;
+    uintptr_t esi = in_esi;
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
@@ -137,7 +137,7 @@ void MenuPanels_LoadDMsgTable(struct o_10226210_0 *self, uint32_t in_ebx, uint32
             ebp = t7;
             *out_eax = eax;
             *out_edx = edx;
-            t13 = (DmsgText_GetDMsgTable(out_eax), 0u);
+            t13 = (DmsgText_GetDMsgTable(out_eax), (*out_eax));
             t14 = (*out_edx);
             eax = t13;
             ecx = ebp;
@@ -179,12 +179,12 @@ void MenuPanels_LoadDMsgTable(struct o_10226210_0 *self, uint32_t in_ebx, uint32
             {
                 *out_ebx = (uintptr_t)self;
                 *out_eax = (uint32_t)eax;
-                t15 = (uint32_t)((uint32_t)(DmsgText_Assign(-28, (uintptr_t)self, ebp, edi, edx), 0u));
+                t15 = ((uint32_t)DmsgText_Assign(-28, (uintptr_t)self, ebp, edi, edx));
                 t16 = (*out_ecx);
                 t17 = (*out_edx);
                 t18 = Scene_GetTableValue(-24, 0x62u, t17, out_edx);
                 t19 = (uint32_t)(*out_edx);
-                t20 = YkCommon_Load(-24, (uintptr_t)(&self->f_10), t18, ebp, 0u, edi, edx, (uintptr_t)((struct o_10065910_v9 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_edx, &pnx_callee_esi, t18);
+                t20 = YkCommon_Load(-24, (uintptr_t)(&self->p_10), t18, ebp, 0u, edi, edx, (uintptr_t)((struct o_10065910_v9 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_edx, &pnx_callee_esi, t18);
                 eax = t20;
             }
         }

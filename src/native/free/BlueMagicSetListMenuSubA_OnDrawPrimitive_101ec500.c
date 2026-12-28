@@ -20,10 +20,10 @@ void BlueMagicSetListMenuSubA_OnDrawPrimitive(uint32_t pnx_entry, unsigned char 
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     uint32_t loc_14;
     uint32_t loc_18;
@@ -278,7 +278,7 @@ E_101ec590:
             xi_st32(pnx_sp0 + (-48), (uint32_t)(ebp));
             *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-            t9 = (BlueMagicSetListMenuSubA_do_strchr_wrapper(0u, XI_CAST(unsigned char *, t8), ebp, esi, eax, t8, 0u, ebx, in_edi, edx, esi, ebp, ebx, in_edi, esi, (pnx_esp - 0x18u), ebp, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t9 = (BlueMagicSetListMenuSubA_do_strchr_wrapper(0u, XI_CAST(unsigned char *, t8), ebp, esi, eax, t8, 0u, ebx, in_edi, edx, esi, ebp, ebx, in_edi, esi, (pnx_esp - 0x18u), ebp, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             eax = t9;
             edx = (uint32_t)(int16_t)xi_ld16(self + (38));
             esi = esi + (uint32_t)(int16_t)xi_ld16(self + (38));

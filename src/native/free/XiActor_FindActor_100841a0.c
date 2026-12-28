@@ -75,7 +75,7 @@ L_100841e3: ;
 L_100841ec: ;
     if (eax == 0u) goto L_10084204;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t7 = (XiActor_GetNext(XI_CAST(uint32_t *, edi), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (XiActor_GetNext(XI_CAST(uint32_t *, edi), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t8 = (*out_edx);
     if (t7 != 0u)
     {

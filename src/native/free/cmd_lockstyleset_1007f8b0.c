@@ -46,9 +46,9 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
     uintptr_t cf;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;

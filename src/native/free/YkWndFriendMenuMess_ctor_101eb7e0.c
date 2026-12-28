@@ -19,12 +19,12 @@ void YkWndFriendMenuMess_ctor(struct o_101eb7e0_0 *param_1, uintptr_t *out_eax, 
     param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1;
     param_1->a_0[0].f_0 = (uintptr_t)c_10339de8;
-    piVar1 = (uintptr_t)(get_font_by_index(1u, out_eax), ((struct o_n8910 **)(*out_eax)));
-    if (((struct o_n8910 **)piVar1) != 0)
+    piVar1 = (uintptr_t)(get_font_by_index(1u, out_eax), ((struct o_n8970 **)(*out_eax)));
+    if (((struct o_n8970 **)piVar1) != 0)
     {
-        param_1->f_50 = (*((struct o_n8910 **)piVar1))->f_20c;
-        piVar1 = (uintptr_t)(get_font_by_index(2u, out_eax), ((struct o_n8909 **)(*out_eax)));
-        param_1->f_54 = (*((struct o_n8909 **)piVar1))->f_170;
+        param_1->f_50 = (*((struct o_n8970 **)piVar1))->f_20c;
+        piVar1 = (uintptr_t)(get_font_by_index(2u, out_eax), ((struct o_n8969 **)(*out_eax)));
+        param_1->f_54 = (*((struct o_n8969 **)piVar1))->f_170;
     }
     param_1->f_58 = (uint16_t)0;
     *out_eax = (uintptr_t)param_1;

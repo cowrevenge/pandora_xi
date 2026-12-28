@@ -41,8 +41,8 @@ extern void free_unlock_file_103171ff(uint32_t, uintptr_t, uintptr_t, uintptr_t 
 uintptr_t fn_10311f70(void *self, struct o_10311f70_1 *arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edi = in_edi;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -52,7 +52,7 @@ uintptr_t fn_10311f70(void *self, struct o_10311f70_1 *arg1, uintptr_t in_edi, u
     if ((arg1->f_c_1 & 0x40u) == 0u)
     {
         *out_ecx = (uintptr_t)self;
-        *out_eax = (free_lock_file_103171ad(-8, (uintptr_t)arg1, 0u, 0u, edi, in_edx, 0u, out_eax, out_edx), 0u);
+        *out_eax = (free_lock_file_103171ad(-8, (uintptr_t)arg1, 0u, 0u, edi, in_edx, 0u, out_eax, out_edx), (uint32_t)(*out_eax));
         t1 = (*out_ecx);
         t2 = (uint32_t)(*out_edx);
         *out_edi = 0xffffffffu;
@@ -61,7 +61,7 @@ uintptr_t fn_10311f70(void *self, struct o_10311f70_1 *arg1, uintptr_t in_edi, u
         t3 = ((uint32_t)free_fclose_lk_10311fa1(-24, (*out_ecx), (uintptr_t)arg1, (*out_eax), 0u, edi, edx, 0u, out_eax, out_ecx, out_edx));
         t4 = (uint32_t)(*out_ecx);
         t5 = (*out_edx);
-        *out_eax = (free_unlock_file_103171ff(-12, 0x0u, (uintptr_t)arg1, t5, out_eax, out_edx), 0u);
+        *out_eax = (free_unlock_file_103171ff(-12, 0x0u, (uintptr_t)arg1, t5, out_eax, out_edx), (uint32_t)(*out_eax));
         t6 = (uint32_t)(*out_edx);
         edx = t6;
         edi = t3;

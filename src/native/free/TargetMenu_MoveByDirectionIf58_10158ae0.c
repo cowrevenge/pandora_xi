@@ -6,12 +6,12 @@
 #ifdef XI_JUDGE32
 #include "BINDATAtoMenber_10159970.h"
 #ifdef XI_STACK
-#define BINDATAtoMenber(sp, a0, a1, a3) (BINDATAtoMenber)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3))
+#define BINDATAtoMenber(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(BINDATAtoMenber)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3)))
 #else
-#define BINDATAtoMenber(sp, a0, a1, a3) (BINDATAtoMenber)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3))
+#define BINDATAtoMenber(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(BINDATAtoMenber)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
 #endif
 #else
-extern void BINDATAtoMenber(uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t BINDATAtoMenber(uintptr_t, uintptr_t, uintptr_t *);
 #define BINDATAtoMenber(sp, ...) (BINDATAtoMenber)(__VA_ARGS__)
 #endif
 uint32_t TargetMenu_MoveByDirectionIf58(struct o_10158ae0_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
@@ -21,7 +21,7 @@ uint32_t TargetMenu_MoveByDirectionIf58(struct o_10158ae0_0 *param_1, uint32_t i
     {
         return 0;
     }
-    return (BINDATAtoMenber(0, (uintptr_t)((void *)(*out_ecx)), (uint32_t)(*out_edx), out_edx), 0u);
+    return ((uint32_t)BINDATAtoMenber(0, (uintptr_t)((void *)(*out_ecx)), (uint32_t)(*out_edx), out_edx));
     return 1;
     return 0;
     return 0u;

@@ -6,7 +6,7 @@
 uint32_t CYySoundElem_IsTimerPositive(struct o_100367c0_0 *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax)
 {
     double d1;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     struct x_XiDateTime *t2;
     uint32_t t3;
     d1 = (double)self->f_1e4;

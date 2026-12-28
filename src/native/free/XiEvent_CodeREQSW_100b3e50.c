@@ -16,8 +16,8 @@ void XiEvent_CodeREQSW(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, ui
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;

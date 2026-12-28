@@ -11,8 +11,8 @@ uint32_t sqmoMayaChannelLoad_step_sqIOReadItems_step_sqIOReadItems(uint32_t pnx_
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -115,7 +115,7 @@ E_102b3e8d:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t14 = (sqmoChannel_get_key_ptr(arg1, ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+        t14 = (sqmoChannel_get_key_ptr(arg1, ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
         t15 = (*out_ecx);
         t16 = (*out_edx);
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t14));

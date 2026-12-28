@@ -143,7 +143,7 @@ E_10299aa2:;
         *out_ecx = ecx;
         *out_edx = (uintptr_t)(*arg2);
         t7 = *arg2;
-        t8 = (sqDrawableDraw((struct o_1018a2f0_0 *)t7, eax, ecx, out_eax, out_ecx), 0u);
+        t8 = (sqDrawableDraw((struct o_1018a2f0_0 *)t7, eax, ecx, out_eax, out_ecx), (uint32_t)(*out_eax));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         eax = t8;

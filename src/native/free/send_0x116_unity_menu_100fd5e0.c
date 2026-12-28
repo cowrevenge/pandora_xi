@@ -13,8 +13,8 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 void send_0x116_unity_menu(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
-    struct o_100fc7b0_v10 *iVar1;
-    iVar1 = ((struct o_100fc7b0_v10 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x116, param_1 & 0xff, 0, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 0x116, out_eax, &pnx_callee_ecx, out_edx, 0x116, 0x116, param_1 & 0xff));
+    struct o_100fc7b0_v11 *iVar1;
+    iVar1 = ((struct o_100fc7b0_v11 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x116, param_1 & 0xff, 0, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 0x116, out_eax, &pnx_callee_ecx, out_edx, 0x116, 0x116, param_1 & 0xff));
     if (iVar1 == 0)
     {
         *out_eax = 0;

@@ -52,7 +52,7 @@ E_101e0690:
     t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106634acu))) + (8));
     *out_eax = (XI_GLOBAL(uint32_t, 0x106634acu));
     t7 = (XI_GLOBAL(uint32_t, 0x106634acu));
-    t8 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t6, 0u, t5, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t6, 0u, t5, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     *out_edx = t9;
     return;

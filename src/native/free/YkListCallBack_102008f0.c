@@ -17,9 +17,9 @@ uint32_t YkListCallBack(uint32_t pnx_entry, unsigned char *self, uint32_t arg5, 
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -155,7 +155,7 @@ E_10200936:
     *out_eax = (t13 & 0xffffff00u) | t17;
     *out_ecx = (uint16_t)arg2;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t18 = (YkListCallBack_inner_step((uint16_t)arg2, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t18 = (YkListCallBack_inner_step((uint16_t)arg2, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t19 = (*out_ecx);
     xi_st32(XI_PTR(unsigned char *, arg3) + (72), (uint32_t)(t18));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
@@ -209,7 +209,7 @@ E_10200936:
     xi_st32(XI_PTR(unsigned char *, t27) + (72), (uint32_t)(arg3));
     *out_esi = arg3;
     *out_edx = t34;
-    t35 = (YkWndMessageList_SetData(XI_CAST(unsigned char *, arg1), 0u, eax, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_esi), 0u);
+    t35 = YkWndMessageList_SetData(XI_CAST(unsigned char *, arg1), 0u, eax, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_esi);
     t36 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-8));

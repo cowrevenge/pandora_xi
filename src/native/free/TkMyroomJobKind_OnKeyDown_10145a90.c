@@ -16,7 +16,7 @@ void TkMyroomJobKind_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_8;
     uint32_t loc_c;
     uint32_t t1;
@@ -134,7 +134,7 @@ L_10145b37: ;
     *out_eax = arg2;
     *out_edx = (uint32_t)(int16_t)arg2;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t14 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;

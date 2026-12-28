@@ -202,7 +202,7 @@ E_103061c3:
             t13 = xi_ld32(XI_PTR(unsigned char *, t8) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
 
-            t14 = (D3DX_MYCbCr2RGB(ebx, t10, t12, t9, t13), 0u);
+            t14 = D3DX_MYCbCr2RGB(ebx, t10, t12, t9, t13);
             t15 = (*out_edx);
             edx = t15;
             edi = t13;

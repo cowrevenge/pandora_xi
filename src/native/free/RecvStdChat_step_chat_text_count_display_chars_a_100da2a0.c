@@ -4,7 +4,7 @@
 #include "chat_text_count_display_chars_1018fc40.h"
 #include "ntSysChatPrint_100d9b20.h"
 
-void RecvStdChat_step_chat_text_count_display_chars_a(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg12, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_edx, uint32_t in_of, uint32_t pnx_sp0_src, uint32_t arg_0x1c, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t RecvStdChat_step_chat_text_count_display_chars_a(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg12, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_edx, uint32_t in_of, uint32_t pnx_sp0_src, uint32_t arg_0x1c, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -13,7 +13,7 @@ void RecvStdChat_step_chat_text_count_display_chars_a(unsigned char *self, uint3
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 unsigned cf;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ecx;
     unsigned of;
     uint32_t t1;
@@ -55,11 +55,9 @@ L_100da2da: ;
     if ((uint8_t)arg12 == 0u) goto L_100da32e;
     t8 = (uint8_t)arg_0x1c;
     pnx_esp = pnx_sp0_src - 0xcu;
-    ntSysChatPrint(arg1, arg2, arg3, arg4, arg5, 0x10360214u, arg9, 0u, cf, 0u, 0u, 0u, 0u, 0u, of, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    return;
+    return (uint32_t)(ntSysChatPrint(arg1, arg2, arg3, arg4, arg5, 0x10360214u, arg9, 0u, cf, 0u, 0u, 0u, 0u, 0u, of, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
 L_100da32e: ;
     t9 = (uint8_t)arg_0x1c;
     pnx_esp = pnx_sp0_src - 0x24u;
-    ntSysChatPrint(arg1, arg2, arg3, arg4, arg5, 0x10360200u, arg9, 0u, cf, 0u, 0u, 0u, 0u, 0u, of, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    return;
+    return (uint32_t)(ntSysChatPrint(arg1, arg2, arg3, arg4, arg5, 0x10360200u, arg9, 0u, cf, 0u, 0u, 0u, 0u, 0u, of, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
 }

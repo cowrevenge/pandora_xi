@@ -2,10 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_color_quantize_10307ebb.h"
 
-void D3DX_color_quantize(uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x10, uint32_t *out_edx)
+uint32_t D3DX_color_quantize(uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x10, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
@@ -91,5 +91,5 @@ L_10307f23: ;
         }
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

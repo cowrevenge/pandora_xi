@@ -2,10 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiActor_XiActor_set_sub_actor_position_10084910.h"
 
-void XiActor_XiActor_set_sub_actor_position(struct XiActor *self, uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
+uint32_t XiActor_XiActor_set_sub_actor_position(struct XiActor *self, uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
 {
 uint32_t cf;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
@@ -27,12 +27,12 @@ uint32_t cf;
     xi_st16(XI_PTR(unsigned char *, eax) + (244), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, eax) + (244)) | 1u << (arg1 & 0x1fu))));
     xi_st16(XI_PTR(unsigned char *, 0x1047d61cu + arg1 * 2u), (uint16_t)((uint16_t)arg2));
     *out_edx = arg2;
-    return;
+    return (uint32_t)(eax);
 L_10084951: ;
     xi_st16(XI_PTR(unsigned char *, 0x1047d61cu + arg1 * 2u), (uint16_t)((uint16_t)arg2));
     *out_edx = arg2;
-    return;
+    return (uint32_t)(eax);
 L_1008495d: ;
     xi_st16(XI_PTR(unsigned char *, 0x1047d61cu + arg1 * 2u), (uint16_t)((uint16_t)arg2));
-    return;
+    return (uint32_t)(eax);
 }

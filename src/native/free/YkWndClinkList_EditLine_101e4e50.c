@@ -11,7 +11,7 @@ uint32_t YkWndClinkList_EditLine(uint32_t pnx_entry, unsigned char *self, uint32
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -186,7 +186,7 @@ E_101e4f4e:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t18 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, edx, (pnx_esp - 0x14u), eax, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t18 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, edx, (pnx_esp - 0x14u), eax, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t19 = (*out_edx);
             xi_st32(pnx_sp0 + (-28), (uint32_t)(t18));
             xi_st32(pnx_sp0 + (-32), (uint32_t)(0x23u));

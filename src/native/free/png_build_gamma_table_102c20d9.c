@@ -50,7 +50,7 @@ uint32_t cf;
     double d8;
     double d99;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;

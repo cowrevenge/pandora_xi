@@ -7,7 +7,7 @@ uint32_t YkWndClinkItem_OnKeyOK_step_gcGroupComlinkActiveGet(unsigned char *self
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;

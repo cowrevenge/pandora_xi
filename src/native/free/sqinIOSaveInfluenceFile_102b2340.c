@@ -58,7 +58,7 @@ void sqinIOSaveInfluenceFile(void *self, struct o_102b2340_1 *arg1, uintptr_t ar
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
@@ -144,7 +144,7 @@ L_102b23c1:;
     }
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    *out_eax = (sqinIOWriteInfluenceObject(-36, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)arg1, esi, in_df, eax, in_ebp, in_ebx, in_edi, edx, esi, in_ebx, in_edi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    *out_eax = (sqinIOWriteInfluenceObject(-36, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)arg1, esi, in_df, eax, in_ebp, in_ebx, in_edi, edx, esi, in_ebx, in_edi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     *out_edi = (uintptr_t)arg1;

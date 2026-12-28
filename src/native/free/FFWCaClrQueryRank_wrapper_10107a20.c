@@ -28,7 +28,7 @@ uint32_t FFWCaClrQueryRank_wrapper(uint32_t arg4, struct o_10107a20_1 *arg1, uin
     eax = (uint32_t)t1;
     ecx = t2;
     *out_eax = eax;
-    t4 = (FFWCaClrQueryRank_wrapper_inner_step((struct o_10107720_0 *)arg1, arg4, out_eax, out_ecx, out_edx), 0u);
+    t4 = (FFWCaClrQueryRank_wrapper_inner_step((struct o_10107720_0 *)arg1, arg4, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     t5 = (uint32_t)(*out_edx);
     if (t4 == 0u)
     {

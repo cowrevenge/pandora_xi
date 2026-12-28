@@ -1,20 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10274d40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10274d40 */
+#define XI_TYPED
 #include "StAvatarGetMonolith_shared_step_10274d40.h"
 
-void StAvatarGetMonolith_shared_step(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx)
+void StAvatarGetMonolith_shared_step(struct o_10274d40_0 *param_1, struct o_101433c0_0 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-*out_eax = param_2;
-*out_ecx = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (0))));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (4))));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (8))));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (12))));
-      return;
-/* COW_LIFTED END */
+    *out_eax = (uintptr_t)param_2;
+    *out_ecx = (uintptr_t)param_1;
+    param_1->f_0 = param_2->f_0;
+    param_1->f_4 = param_2->f_4;
+    param_1->f_8 = param_2->f_8;
+    param_1->f_c = param_2->f_c;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define StAvatarGetMonolith_shared_step(a0, a1, a2, a3) StAvatarGetMonolith_shared_step((struct o_10274d40_0 *)(uintptr_t)(a0), (struct o_101433c0_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

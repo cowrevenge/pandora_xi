@@ -4,7 +4,7 @@
 #include "XiArea_dtor_10187470.h"
 #include "XiZone_ResetState_1018b620.h"
 
-void XiZone_XiZone_ctor_alt(struct XiZone *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t XiZone_XiZone_ctor_alt(struct XiZone *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -16,10 +16,10 @@ uint32_t t1;
 ;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (XiZone_ResetState(XI_PTRP(unsigned char *, self), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = XiZone_ResetState(XI_PTRP(unsigned char *, self), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = t2;
-    XiArea_dtor(XI_PTRP(unsigned char *, self), t2, 0u, pnx_esp, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
-    return;
+    return (uint32_t)(XiArea_dtor(XI_PTRP(unsigned char *, self), t2, 0u, pnx_esp, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    return 0u;
 }

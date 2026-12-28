@@ -17,7 +17,7 @@
 extern uintptr_t FsFileThreadSync_ctor(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FsFileThreadSync_ctor(sp, ...) (FsFileThreadSync_ctor)(__VA_ARGS__)
 #endif
-uint32_t FsFileThreadManager_init(uint32_t pnx_entry, struct o_1019f740_1 *self, uintptr_t arg1, uintptr_t in_df, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_1019f740_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t FsFileThreadManager_init(uint32_t pnx_entry, struct o_1019f740_1 *self, uintptr_t arg1, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_1019f740_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -30,11 +30,11 @@ uint32_t FsFileThreadManager_init(uint32_t pnx_entry, struct o_1019f740_1 *self,
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
-    struct o_1000f790_v127 **t10;
+    struct o_1000be50_v51 **t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
-    struct o_1000f790_v127 *t14;
+    struct o_1000be50_v51 *t14;
     uintptr_t t15;
     uint32_t t16;
     uint32_t t2;
@@ -213,7 +213,7 @@ E_1019f76b:;
         t9 = self->f_8;
         *out_eax = eax;
         *out_edx = t9;
-        t10 = (FsThread_ctor((struct o_101b93d0_0 *)eax, (uintptr_t)c_1019fb10, t9), (struct o_1000f790_v127 **)0);
+        t10 = (FsThread_ctor((struct o_101b93d0_0 *)eax, (uintptr_t)c_1019fb10, t9), (struct o_1000be50_v51 **)0);
         t11 = (*out_edx);
         eax = (uintptr_t)t10;
         edx = t11;
@@ -221,7 +221,7 @@ E_1019f76b:;
     }
 E_1019f786:;
     t12 = self->f_8;
-    self->f_4 = ((struct o_1000f790_v127 **)eax);
+    self->f_4 = ((struct o_1000be50_v51 **)eax);
     if (t12 == 0)
     {
         goto L_1019f7b7;
@@ -256,4 +256,4 @@ E_1019f7b7:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsFileThreadManager_init(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a10) FsFileThreadManager_init(((a0) == 0x1019f74au ? 1u : (a0) == 0x1019f751u ? 2u : (a0) == 0x1019f75du ? 3u : (a0) == 0x1019f75fu ? 4u : (a0) == 0x1019f761u ? 5u : (a0) == 0x1019f76bu ? 6u : (a0) == 0x1019f772u ? 7u : (a0) == 0x1019f782u ? 8u : (a0) == 0x1019f784u ? 9u : (a0) == 0x1019f786u ? 10u : (a0) == 0x1019f790u ? 11u : (a0) == 0x1019f794u ? 12u : (a0) == 0x1019f79eu ? 13u : (a0) == 0x1019f7a6u ? 14u : (a0) == 0x1019f7b7u ? 15u : 0u), (struct o_1019f740_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (struct o_1019f740_1 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define FsFileThreadManager_init(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a10) FsFileThreadManager_init(((a0) == 0x1019f74au ? 1u : (a0) == 0x1019f751u ? 2u : (a0) == 0x1019f75du ? 3u : (a0) == 0x1019f75fu ? 4u : (a0) == 0x1019f761u ? 5u : (a0) == 0x1019f76bu ? 6u : (a0) == 0x1019f772u ? 7u : (a0) == 0x1019f782u ? 8u : (a0) == 0x1019f784u ? 9u : (a0) == 0x1019f786u ? 10u : (a0) == 0x1019f790u ? 11u : (a0) == 0x1019f794u ? 12u : (a0) == 0x1019f79eu ? 13u : (a0) == 0x1019f7a6u ? 14u : (a0) == 0x1019f7b7u ? 15u : 0u), (struct o_1019f740_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (struct o_1019f740_1 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

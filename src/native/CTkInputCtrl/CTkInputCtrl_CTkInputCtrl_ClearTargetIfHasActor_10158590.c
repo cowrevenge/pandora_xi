@@ -44,7 +44,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = (CTkInputCtrl_fn_10157780(XI_PTRP(struct CTkInputCtrl *, self), 0u, 0u), 0u);
+    t5 = CTkInputCtrl_fn_10157780(XI_PTRP(struct CTkInputCtrl *, self), 0u, 0u);
     t6 = (*out_edx);
     (CTkInputCtrl_fn_10157860(XI_PTRP(uint32_t *, self), 0u, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t7 = (XI_GLOBAL(uint32_t, 0x1057876cu));

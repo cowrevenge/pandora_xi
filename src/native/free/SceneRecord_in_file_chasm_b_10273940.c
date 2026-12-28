@@ -4,12 +4,12 @@
 #include "Chn_ReleaseIfSet_1027e0f0.h"
 #include "sqMemFree_10276110.h"
 
-void SceneRecord_in_file_chasm_b(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SceneRecord_in_file_chasm_b(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t edi;
     uint32_t edx;
@@ -80,5 +80,5 @@ L_1027398a: ;
             xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(0u));
         }
     }
-    return;
+    return (uint32_t)(eax);
 }

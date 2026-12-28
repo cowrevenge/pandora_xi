@@ -9,7 +9,7 @@ uint32_t TargetMenu_LoadStringTable_wrapper(uint32_t pnx_entry, uintptr_t arg1, 
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     switch (pnx_entry)

@@ -3,13 +3,13 @@
 #include "a_sin_1030a700.h"
 #include "pnx_simd.h"
 
-void a_sin(unsigned char *self, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_esi)
+uint32_t a_sin(unsigned char *self, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_esi)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
@@ -99,5 +99,5 @@ uint32_t eax;
     { /* punpckhdq mm0, mm0 */ pnx_mm[0] = mmx_punpckhdq(pnx_mm[0], pnx_mm[0]); }
     *out_ebx = ebx;
     *out_esi = esi;
-    return;
+    return (uint32_t)(eax);
 }

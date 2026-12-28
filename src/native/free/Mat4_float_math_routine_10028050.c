@@ -2,14 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Mat4_float_math_routine_10028050.h"
 
-void Mat4_float_math_routine(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t Mat4_float_math_routine(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
     double d2;
     double d3;
     double d4;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t edi;
     uint32_t edx;
@@ -81,5 +81,5 @@ L_10028117: ;
     eax = eax + 0x10u;
     edx = edx - 1u;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

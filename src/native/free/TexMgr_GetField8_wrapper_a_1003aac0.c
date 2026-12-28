@@ -3,10 +3,10 @@
 #include "TexMgr_GetField8_wrapper_a_1003aac0.h"
 #include "TexMgr_GetField8_1003aab0.h"
 
-void TexMgr_GetField8_wrapper_a(void *self, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t TexMgr_GetField8_wrapper_a(void *self, uint32_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t ecx;
     uintptr_t edx;
     struct o_1003aac0_v9 **t1;
@@ -40,8 +40,8 @@ void TexMgr_GetField8_wrapper_a(void *self, uint32_t in_edx, uintptr_t *out_edx)
     }
 L_1003aae1:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TexMgr_GetField8_wrapper_a(a0, a1, a2) TexMgr_GetField8_wrapper_a((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define TexMgr_GetField8_wrapper_a(a0, a1, a2) ((uint32_t)(uintptr_t)TexMgr_GetField8_wrapper_a((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2)))

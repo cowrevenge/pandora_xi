@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "main_inner_step_b_10016f10.h"
 
-void main_inner_step_b(void *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t main_inner_step_b(void *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax;
+    uint32_t eax = 0u;
     uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -29,7 +29,7 @@ void main_inner_step_b(void *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_
         }
         XI_CALL_AT(0, (uintptr_t)g_10329130, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)g_10456a34);
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

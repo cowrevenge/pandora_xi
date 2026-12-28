@@ -14,7 +14,7 @@
 extern uintptr_t diary_write_index_header(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define diary_write_index_header(sp, ...) (diary_write_index_header)(__VA_ARGS__)
 #endif
-void diary_index_filename(uintptr_t *param_1, uint32_t in_eax, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_edx)
+uint32_t diary_index_filename(uintptr_t *param_1, uint32_t in_eax, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -23,8 +23,7 @@ void diary_index_filename(uintptr_t *param_1, uint32_t in_eax, uint32_t in_edi, 
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *param_1 = (uintptr_t)c_10337da4;
-    ((uint32_t)diary_write_index_header(-8, 0x0u, 0u, (uintptr_t)param_1, (uintptr_t)(&g_1037d7a0), in_edi, (uint32_t)(*out_edx), in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    return;
+    return ((uint32_t)diary_write_index_header(-8, 0x0u, 0u, (uintptr_t)param_1, (uintptr_t)(&g_1037d7a0), in_edi, (uint32_t)(*out_edx), in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
 }
 
 #undef diary_write_index_header

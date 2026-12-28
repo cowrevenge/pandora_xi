@@ -8,11 +8,11 @@ void CTkDrawMessageWindow_CTkDrawMessageWindow_wraps_OpenOrCloseByFlag_a(uintptr
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     *out_eax = g_1062193c;
     t1 = g_1062193c;
-    t2 = ((XI_AT(-12) CTkDrawMessageWindow_fn_10162f30(0u, (struct o_10162f30_1 *)t1, arg1, in_ebx, in_edx, in_ebx, out_eax, &pnx_callee_ebx, out_ecx, out_edx)), 0u);
+    t2 = ((XI_AT(-12) CTkDrawMessageWindow_fn_10162f30(0u, (struct o_10162f30_1 *)t1, arg1, in_ebx, in_edx, in_ebx, out_eax, &pnx_callee_ebx, out_ecx, out_edx)), (*out_eax));
     t3 = (*out_edx);
     ((XI_AT(-12) CTkDrawMessageWindow_fn_10162f30(0u, (struct o_10162f30_1 *)g_10621940, arg1, in_ebx, t3, in_ebx, out_eax, &pnx_callee_ebx, out_ecx, out_edx)), 0u);
     return;

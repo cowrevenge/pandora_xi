@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CD3DXText_dtor_102f4813.h"
 
-void CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o_102f4813_v172 **in_eax, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, struct o_102f4813_9 *machine_edi, struct o_102f4813_1 *machine_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o_102f4813_v173 **in_eax, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, struct o_102f4813_9 *machine_edi, struct o_102f4813_1 *machine_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -16,7 +16,7 @@ void CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o_102f
     uint32_t l_8;
     uint32_t l_4;
 #endif
-    uintptr_t eax;
+    uintptr_t eax = (uintptr_t)in_eax;
     uint32_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
@@ -29,10 +29,10 @@ void CD3DXText_dtor(uint32_t pnx_entry, struct o_102f4813_1 *self, struct o_102f
     uintptr_t t14;
     uintptr_t t15;
     uintptr_t t16;
-    struct o_102f4813_v172 *t2;
+    struct o_102f4813_v173 *t2;
     uintptr_t t3;
     uintptr_t t4;
-    struct o_102f4813_v172 *t5;
+    struct o_102f4813_v173 *t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -484,23 +484,23 @@ E_102f4841:;
     edi = (uintptr_t)(&self->f_10);
 L_102f4849:;
 E_102f4849:;
-    if (((struct o_102f4813_v183 *)edi)->f_20 != 0)
+    if (((struct o_102f4813_v184 *)edi)->f_20 != 0)
     {
-        eax = (uintptr_t)((struct o_102f4813_v183 *)edi)->f_20;
+        eax = (uintptr_t)((struct o_102f4813_v184 *)edi)->f_20;
     E_102f4850:;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_102f4813_v172 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_102f4813_v172 **)eax)), (uintptr_t)((struct o_102f4813_v172 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_102f4813_v173 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_102f4813_v173 **)eax)), (uintptr_t)((struct o_102f4813_v173 **)eax));
         t7 = (*out_edx);
-        ((struct o_102f4813_v190 *)edi)->f_20 = 0u;
+        ((struct o_102f4813_v191 *)edi)->f_20 = 0u;
         edx = t7;
     }
 E_102f4859:;
-    if ((*((struct o_102f4813_v172 ***)edi)) != 0)
+    if ((*((struct o_102f4813_v173 ***)edi)) != 0)
     {
-        eax = (uintptr_t)(*((struct o_102f4813_v172 ***)edi));
+        eax = (uintptr_t)(*((struct o_102f4813_v173 ***)edi));
     E_102f485f:;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_102f4813_v172 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_102f4813_v172 **)eax)), (uintptr_t)((struct o_102f4813_v172 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_102f4813_v173 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_102f4813_v173 **)eax)), (uintptr_t)((struct o_102f4813_v173 **)eax));
         t8 = (*out_edx);
         *((uintptr_t *)edi) = 0u;
         edx = t8;
@@ -518,7 +518,7 @@ E_102f486d:;
         eax = (uintptr_t)self->f_c;
     E_102f4874:;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_102f4813_v172 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_102f4813_v172 **)eax)), (uintptr_t)((struct o_102f4813_v172 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_102f4813_v173 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_102f4813_v173 **)eax)), (uintptr_t)((struct o_102f4813_v173 **)eax));
         t9 = (*out_edx);
         self->f_c = 0;
         edx = t9;
@@ -529,7 +529,7 @@ E_102f487d:;
         eax = (uintptr_t)self->f_4;
     E_102f4884:;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_102f4813_v172 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_102f4813_v172 **)eax)), (uintptr_t)((struct o_102f4813_v172 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_102f4813_v173 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_102f4813_v173 **)eax)), (uintptr_t)((struct o_102f4813_v173 **)eax));
         t10 = (*out_edx);
         self->f_4 = 0;
         edx = t10;
@@ -609,19 +609,19 @@ E_102f48eb:;
     }
     ecx = (uintptr_t)(*((struct o_102f4813_14 **)eax));
 E_102f48f1:;
-    if (((struct o_102f4813_v242 *)ecx)->f_ac != 0)
+    if (((struct o_102f4813_v243 *)ecx)->f_ac != 0)
     {
-        eax = (uintptr_t)(&((struct o_102f4813_v242 *)ecx)->f_ac);
+        eax = (uintptr_t)(&((struct o_102f4813_v243 *)ecx)->f_ac);
         goto L_102f48eb;
     }
-    eax = (uintptr_t)(&((struct o_102f4813_v242 *)ecx)->f_ac);
+    eax = (uintptr_t)(&((struct o_102f4813_v243 *)ecx)->f_ac);
 L_102f48fb:;
 E_102f48fb:;
-    if ((*((struct o_n7399 **)eax)) != 0)
+    if ((*((struct o_n7427 **)eax)) != 0)
     {
-        ecx = (uintptr_t)(*((struct o_n7399 **)eax));
+        ecx = (uintptr_t)(*((struct o_n7427 **)eax));
     E_102f4901:;
-        t16 = ((struct o_102f4813_v247 *)ecx)->f_ac;
+        t16 = ((struct o_102f4813_v248 *)ecx)->f_ac;
         *((uintptr_t *)eax) = t16;
     }
 L_102f4909:;
@@ -630,7 +630,7 @@ E_102f4909:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 }
 
 #undef l_10
@@ -639,4 +639,4 @@ E_102f4909:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXText_dtor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a11) CD3DXText_dtor(((a0) == 0x102f4820u ? 1u : (a0) == 0x102f482du ? 2u : (a0) == 0x102f4834u ? 3u : (a0) == 0x102f4841u ? 4u : (a0) == 0x102f4849u ? 5u : (a0) == 0x102f4850u ? 6u : (a0) == 0x102f4859u ? 7u : (a0) == 0x102f485fu ? 8u : (a0) == 0x102f4867u ? 9u : (a0) == 0x102f486du ? 10u : (a0) == 0x102f4874u ? 11u : (a0) == 0x102f487du ? 12u : (a0) == 0x102f4884u ? 13u : (a0) == 0x102f488du ? 14u : (a0) == 0x102f489au ? 15u : (a0) == 0x102f48a4u ? 16u : (a0) == 0x102f48a8u ? 17u : (a0) == 0x102f48afu ? 18u : (a0) == 0x102f48b9u ? 19u : (a0) == 0x102f48bdu ? 20u : (a0) == 0x102f48c9u ? 21u : (a0) == 0x102f48d0u ? 22u : (a0) == 0x102f48d7u ? 23u : (a0) == 0x102f48deu ? 24u : (a0) == 0x102f48ebu ? 25u : (a0) == 0x102f48f1u ? 26u : (a0) == 0x102f48fbu ? 27u : (a0) == 0x102f4901u ? 28u : (a0) == 0x102f4909u ? 29u : 0u), (struct o_102f4813_1 *)(uintptr_t)(a1), (struct o_102f4813_v172 **)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (struct o_102f4813_9 *)(uintptr_t)(a9), (struct o_102f4813_1 *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define CD3DXText_dtor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a11) CD3DXText_dtor(((a0) == 0x102f4820u ? 1u : (a0) == 0x102f482du ? 2u : (a0) == 0x102f4834u ? 3u : (a0) == 0x102f4841u ? 4u : (a0) == 0x102f4849u ? 5u : (a0) == 0x102f4850u ? 6u : (a0) == 0x102f4859u ? 7u : (a0) == 0x102f485fu ? 8u : (a0) == 0x102f4867u ? 9u : (a0) == 0x102f486du ? 10u : (a0) == 0x102f4874u ? 11u : (a0) == 0x102f487du ? 12u : (a0) == 0x102f4884u ? 13u : (a0) == 0x102f488du ? 14u : (a0) == 0x102f489au ? 15u : (a0) == 0x102f48a4u ? 16u : (a0) == 0x102f48a8u ? 17u : (a0) == 0x102f48afu ? 18u : (a0) == 0x102f48b9u ? 19u : (a0) == 0x102f48bdu ? 20u : (a0) == 0x102f48c9u ? 21u : (a0) == 0x102f48d0u ? 22u : (a0) == 0x102f48d7u ? 23u : (a0) == 0x102f48deu ? 24u : (a0) == 0x102f48ebu ? 25u : (a0) == 0x102f48f1u ? 26u : (a0) == 0x102f48fbu ? 27u : (a0) == 0x102f4901u ? 28u : (a0) == 0x102f4909u ? 29u : 0u), (struct o_102f4813_1 *)(uintptr_t)(a1), (struct o_102f4813_v173 **)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (struct o_102f4813_9 *)(uintptr_t)(a9), (struct o_102f4813_1 *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))

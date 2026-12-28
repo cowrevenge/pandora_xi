@@ -32,12 +32,12 @@ extern void XiZone_GetInstance(uintptr_t *, uintptr_t *, uintptr_t *);
 #ifdef XI_JUDGE32
 #include "XiZone_ResetState_1018b620.h"
 #ifdef XI_STACK
-#define XiZone_ResetState(sp, a0, a1, a2, a4, a5, a6) (XiZone_ResetState)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define XiZone_ResetState(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(XiZone_ResetState)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #else
-#define XiZone_ResetState(sp, a0, a1, a2, a4, a5, a6) (XiZone_ResetState)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define XiZone_ResetState(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(XiZone_ResetState)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #endif
 #else
-extern void XiZone_ResetState(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+extern uintptr_t XiZone_ResetState(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define XiZone_ResetState(sp, ...) (XiZone_ResetState)(__VA_ARGS__)
 #endif
 uint32_t LobbyThread_ResetZone(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
@@ -50,8 +50,8 @@ uint32_t LobbyThread_ResetZone(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t
     {
         return 0;
     }
-    *out_eax = (XiZone_ResetState(-4, (*out_ecx), (*out_edx), 0u, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
-    *out_eax = (CAtelIdleTask_class_name(-4, (*out_edx), out_eax, out_edx), (uint32_t)(*out_eax));
+    *out_eax = XiZone_ResetState(-4, (*out_ecx), (*out_edx), 0u, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+    *out_eax = (CAtelIdleTask_class_name(-4, (*out_edx), out_eax, out_edx), (*out_eax));
     *out_eax = (XiZone_GetInstance(-4, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     *out_eax = ((XI_AT(-4) CYyCamMng2_CreateGlobal((*out_edx), out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     return (Actor_ResetDrawLists(out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));

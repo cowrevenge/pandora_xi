@@ -25,7 +25,7 @@ void CTkItemData_dtor(struct o_1015b890_0 *self, uintptr_t ecx, uintptr_t esi, u
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uintptr_t)self;
-    (CTkItemData_RemoveItemDataALL(-4, 0x0u, (uintptr_t)self, in_ebx, in_edi, in_edx, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    (CTkItemData_RemoveItemDataALL(-4, 0x0u, (uintptr_t)self, in_ebx, in_edi, in_edx, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     *out_ecx = (uintptr_t)self;
     *out_esi = saved_esi;
     ((XI_AT(-4) CTkObList_dtor((struct o_10126370_0 *)self, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx)), (uint32_t)pnx_callee_eax);

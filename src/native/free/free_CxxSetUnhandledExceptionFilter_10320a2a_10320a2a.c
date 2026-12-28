@@ -6,8 +6,8 @@ uint32_t free_CxxSetUnhandledExceptionFilter_10320a2a(uint32_t eax, uintptr_t *o
 {
     uint32_t target = g_103292cc;
     *out_eax = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)c_103209e4);
-    g_109b28c8 = (uint32_t)*out_eax;
-    return (uint32_t)*out_eax;
+    g_109b28c8 = eax;
+    return eax;
     return 0u;
 }
 

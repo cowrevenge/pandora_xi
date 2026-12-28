@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "macro_set_default_name_shared_step_101a74f0.h"
 
-void macro_set_default_name_shared_step(uintptr_t arg1, uint32_t in_ebx, uintptr_t in_edx, uint32_t arg_0x8)
+uint32_t macro_set_default_name_shared_step(uintptr_t arg1, uint32_t in_ebx, uintptr_t in_edx, uint32_t arg_0x8)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t edx;
     uint32_t t1;
@@ -26,7 +26,7 @@ void macro_set_default_name_shared_step(uintptr_t arg1, uint32_t in_ebx, uintptr
             goto L_101a74ff;
         }
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

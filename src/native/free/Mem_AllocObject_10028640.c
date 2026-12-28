@@ -32,9 +32,9 @@ uintptr_t Mem_AllocObject(uintptr_t self, uintptr_t arg1, uintptr_t arg2, uintpt
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
-    struct o_10028640_v18 *t2;
+    struct o_10028640_v19 *t2;
     uint32_t t3;
     uintptr_t t4;
     if (g_10456fa8 & 1u)
@@ -52,7 +52,7 @@ uintptr_t Mem_AllocObject(uintptr_t self, uintptr_t arg1, uintptr_t arg2, uintpt
         edx = t1;
     }
     *out_edx = edx;
-    t2 = ((struct o_10028640_v18 *)Mem_AllocFromArea(-12, (*out_ecx), (uint32_t)arg1 + 4u, arg2, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+    t2 = ((struct o_10028640_v19 *)Mem_AllocFromArea(-12, (*out_ecx), (uint32_t)arg1 + 4u, arg2, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx));
     t3 = (uint32_t)(*out_edx);
     if (t2 != 0)
     {
@@ -65,9 +65,9 @@ uintptr_t Mem_AllocObject(uintptr_t self, uintptr_t arg1, uintptr_t arg2, uintpt
     return eax;
 L_10028689:;
     t4 = g_10456fac;
-    ((struct o_10028640_v18 *)eax)->f_0 = t4;
+    ((struct o_10028640_v19 *)eax)->f_0 = t4;
     *out_edx = t4;
-    return (uintptr_t)(&((struct o_10028640_v18 *)eax)->p_4);
+    return (uintptr_t)(&((struct o_10028640_v19 *)eax)->p_4);
     return eax;
 }
 

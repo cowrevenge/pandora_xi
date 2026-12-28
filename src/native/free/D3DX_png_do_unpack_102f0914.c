@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "D3DX_png_do_unpack_102f0914.h"
 
-void D3DX_png_do_unpack(uintptr_t self, uintptr_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t D3DX_png_do_unpack(uintptr_t self, uintptr_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t cf;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uintptr_t ebx;
     uint32_t ecx;
     uintptr_t edi;
@@ -99,7 +99,7 @@ void D3DX_png_do_unpack(uintptr_t self, uintptr_t arg1, uint32_t arg2, uint32_t 
         edx = (edx & 0xffffff00u) | ((uint8_t)(t4 << 3u));
     }
     *out_edx = edx;
-    return;
+    return eax;
 L_102f0987:;
     if (eax == 0u)
     {

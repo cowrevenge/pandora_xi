@@ -2,10 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_bit_math_routine_10253e10.h"
 
-void png_bit_math_routine(uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_edx)
+uint32_t png_bit_math_routine(uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -57,5 +57,5 @@ L_10253e47: ;
     xi_st8(XI_PTR(unsigned char *, edx) + (9), (uint8_t)(4u));
     xi_st8(XI_PTR(unsigned char *, edx) + (11), (uint8_t)(4u));
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

@@ -15,7 +15,7 @@ void YkWindows_GetItemEntryState(uint32_t arg4, uint32_t arg5, uint32_t arg6, ui
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x5cu;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -107,7 +107,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x60u);
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-40));
             *out_edx = arg3;
             pnx_esp = pnx_sp0_src - 0x28u;
-            t10 = (MenuPanels_DecodeEntryState(0u, XI_CAST(unsigned char *, arg4), (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), arg2, arg3, arg4, arg5, arg6, arg7, arg8, in_ebx, arg4, edx, in_esi, (pnx_esp - 0x24u), arg5, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+            t10 = MenuPanels_DecodeEntryState(0u, XI_CAST(unsigned char *, arg4), (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), arg2, arg3, arg4, arg5, arg6, arg7, arg8, in_ebx, arg4, edx, in_esi, (pnx_esp - 0x24u), arg5, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
             t11 = (*out_edx);
             eax = t10;
             edx = t11;

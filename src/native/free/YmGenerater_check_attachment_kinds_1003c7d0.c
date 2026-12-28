@@ -26,26 +26,26 @@ extern uintptr_t YmAttachments_fn_1003b8b0(uintptr_t, uintptr_t, uintptr_t *);
 extern uintptr_t YmAttachments_fn_1003b900(uintptr_t, uintptr_t, uintptr_t *);
 #define YmAttachments_fn_1003b900(sp, ...) (YmAttachments_fn_1003b900)(__VA_ARGS__)
 #endif
-uint32_t YmGenerater_check_attachment_kinds(void *self, uint8_t *arg1, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uint32_t YmGenerater_check_attachment_kinds(void *self, uint8_t *arg1, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_edx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     XI_ENTER
     double d13;
     double d14;
     uintptr_t eax;
     uint32_t ebx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
-    struct o_1003c7d0_v15 *t10;
+    struct o_1003c7d0_v16 *t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t2;
-    struct o_1003c7d0_v15 **t3;
-    struct o_1003c7d0_v15 *t4;
+    uintptr_t *t3;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    struct o_1003c7d0_v15 **t9;
+    struct o_1003c7d0_v16 **t9;
     double x0;
     if (((*arg1) & 2u) != 0u)
     {
@@ -67,10 +67,10 @@ uint32_t YmGenerater_check_attachment_kinds(void *self, uint8_t *arg1, uintptr_t
         else
         {
             edx = t2;
-            t3 = ((struct o_1003c7d0_v15 **)YmAttachments_fn_1003b8b0(-16, (uintptr_t)self, edx, out_edx));
-            *out_edx = (uintptr_t)(*t3);
+            t3 = ((uintptr_t *)YmAttachments_fn_1003b8b0(-16, (uintptr_t)self, edx, out_edx));
+            *out_edx = *t3;
             t4 = *t3;
-            t5 = XI_CALL_AT(-12, (uintptr_t)t4->f_304, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t3);
+            t5 = XI_CALL_AT(-12, (uintptr_t)((struct o_1003c7d0_v16 *)t4)->f_304, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t3);
             t6 = (*out_edx);
             eax = t5;
             edx = t6;
@@ -90,7 +90,7 @@ uint32_t YmGenerater_check_attachment_kinds(void *self, uint8_t *arg1, uintptr_t
         else
         {
             edx = t8;
-            t9 = ((struct o_1003c7d0_v15 **)YmAttachments_fn_1003b900(-16, (uintptr_t)self, edx, out_edx));
+            t9 = ((struct o_1003c7d0_v16 **)YmAttachments_fn_1003b900(-16, (uintptr_t)self, edx, out_edx));
             *out_edx = (uintptr_t)(*t9);
             t10 = *t9;
             t11 = XI_CALL_AT(-12, (uintptr_t)t10->f_304, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t9);
@@ -143,4 +143,4 @@ L_1003c84c:;
 #undef YmAttachments_fn_1003b900
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmGenerater_check_attachment_kinds(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) YmGenerater_check_attachment_kinds((void *)(uintptr_t)(a0), (uint8_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10)))
+#define YmGenerater_check_attachment_kinds(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) YmGenerater_check_attachment_kinds((void *)(uintptr_t)(a0), (uint8_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10)))

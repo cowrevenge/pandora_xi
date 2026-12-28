@@ -4,10 +4,10 @@
 
 void CTkMouse_fn_101249e0(struct o_101249e0_0 *param_1)
 {
-    if (((uint32_t)param_1->a_0[25].f_0 & 1) == 0)
+    if (((uint32_t)param_1->a_0[25] & 1) == 0)
     {
-        param_1->a_0[22].f_0 = (uint32_t)((uint32_t)((uint32_t)param_1->a_0[22].f_0 ^ 1));
-        param_1->a_0[25].f_0 = (uint32_t)((uint32_t)((uint32_t)param_1->a_0[25].f_0 | 1));
+        param_1->a_0[22] = (uint32_t)((uint32_t)((uint32_t)param_1->a_0[22] ^ 1));
+        param_1->a_0[25] = (uint32_t)((uint32_t)((uint32_t)param_1->a_0[25] | 1));
     }
     return;
 }

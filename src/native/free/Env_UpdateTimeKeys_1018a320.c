@@ -8,12 +8,12 @@
 #ifdef XI_JUDGE32
 #include "YmCombineWeather_fn_1018a220_1018a220.h"
 #ifdef XI_STACK
-#define YmCombineWeather_fn_1018a220(sp, a0, a2) (YmCombineWeather_fn_1018a220)((struct YmCombineWeather *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2))
+#define YmCombineWeather_fn_1018a220(sp, a0, a2) ((uintptr_t)(uint32_t)(YmCombineWeather_fn_1018a220)((struct YmCombineWeather *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2)))
 #else
-#define YmCombineWeather_fn_1018a220(sp, a0, a2) (YmCombineWeather_fn_1018a220)((struct YmCombineWeather *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2))
+#define YmCombineWeather_fn_1018a220(sp, a0, a2) ((uintptr_t)(uint32_t)(YmCombineWeather_fn_1018a220)((struct YmCombineWeather *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2)))
 #endif
 #else
-extern void YmCombineWeather_fn_1018a220(uintptr_t, uintptr_t *);
+extern uintptr_t YmCombineWeather_fn_1018a220(uintptr_t, uintptr_t *);
 #define YmCombineWeather_fn_1018a220(sp, ...) (YmCombineWeather_fn_1018a220)(__VA_ARGS__)
 #endif
 /* not converted yet: YmCombineWeather_fn_1018a260 */
@@ -36,15 +36,15 @@ void Env_UpdateTimeKeys(struct x_YmCombineWeather *self, uintptr_t in_eax, uintp
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)(YmCombineWeather_fn_1018a220(-4, (uintptr_t)self, &pnx_callee_ecx), 0u));
+    t1 = ((uint32_t)YmCombineWeather_fn_1018a220(-4, (uintptr_t)self, &pnx_callee_ecx));
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = (uint32_t)((uint32_t)(YmCombineWeather_fn_1018a260(-4, 0x0u, (uintptr_t)self, in_eax, (*out_edx), in_esi, in_esi, out_edx, &pnx_callee_esi), 0u));
-    t4 = (uint32_t)(*out_edx);
+    t4 = (*out_edx);
     *out_edx = t4;
     t5 = (uint32_t)((uint32_t)((XI_AT(-4) YmCombineWeather_fn_1018a2a0((uintptr_t)self, 0u, (struct x_KzFQuat *)self, 0, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u));
     t6 = (*out_edx);

@@ -12,7 +12,7 @@ uint32_t sqmoUtilReadFromFile(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, 
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -178,7 +178,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 E_1027d7a8:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-    *out_eax = (fn_103158ee(0u, eax, 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = fn_103158ee(0u, eax, 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     XI_TRAP(0x1027d7adu, "no way on");
     return 0;
 L_1027d7b2: ;
@@ -191,7 +191,7 @@ E_1027d7bb:
 E_1027d7c4:
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-            *out_eax = (sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), arg2, arg3, (uint32_t)(uintptr_t)(arg4), (pnx_esp - 0x10u), arg2, (uint32_t)(uintptr_t)(arg4), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            *out_eax = (sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), arg2, arg3, (uint32_t)(uintptr_t)(arg4), (pnx_esp - 0x10u), arg2, (uint32_t)(uintptr_t)(arg4), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
 E_1027d7d0: ;
         }
     }

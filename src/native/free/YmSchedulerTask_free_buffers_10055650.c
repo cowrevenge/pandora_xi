@@ -26,7 +26,7 @@ void YmSchedulerTask_free_buffers(struct o_10055650_0 *self, uintptr_t in_edx, u
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     if (self->f_4 == 0u)
@@ -60,7 +60,7 @@ void YmSchedulerTask_free_buffers(struct o_10055650_0 *self, uintptr_t in_edx, u
     {
         esi = self->f_0;
         *out_edx = edx;
-        t5 = (CXiSchStatus_Destructor(-8, esi, eax, (*out_edx), out_eax, out_ecx, out_edx), 0u);
+        t5 = (CXiSchStatus_Destructor(-8, esi, eax, (*out_edx), out_eax, out_ecx, out_edx), (*out_eax));
         t6 = (*out_ecx);
         t7 = (*out_edx);
         *out_eax = (XI_AT(-12) operator_delete(esi, out_eax, out_ecx));

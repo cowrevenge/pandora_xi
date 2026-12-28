@@ -4,8 +4,19 @@
 #include "fn_10311f70_10311f70.h"
 #include "fn_103122d6_103122d6.h"
 #include "mdlview_do_fwrite_step_sqop_do_ReturnZero_10289d80.h"
-#include "sqop_do_ReturnZero_102895d0.h"
 
+/* not converted yet: sqop_do_ReturnZero */
+#ifdef XI_JUDGE32
+#include "sqop_do_ReturnZero_102895d0.h"
+#ifdef XI_STACK
+#define sqop_do_ReturnZero(sp, a0, a1, a2, a4, a5, a6, a7, ...) ((uintptr_t)(uint32_t)(sqop_do_ReturnZero)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#else
+#define sqop_do_ReturnZero(sp, a0, a1, a2, a4, a5, a6, a7, ...) ((uintptr_t)(uint32_t)(sqop_do_ReturnZero)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#endif
+#else
+extern uintptr_t sqop_do_ReturnZero(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define sqop_do_ReturnZero(sp, ...) (sqop_do_ReturnZero)(__VA_ARGS__)
+#endif
 /* not converted yet: mdlview_printf_to_output */
 #ifdef XI_JUDGE32
 #include "mdlview_printf_to_output_10291220.h"
@@ -35,13 +46,13 @@ uint32_t mdlview_printf_to_output_wrapper(struct o_10289a30_0 *arg0, uintptr_t a
     *out_edi = r;
     ((XI_AT(-24) fn_103122d6((uintptr_t)(&g_103b95b4), 8u, 1u, r, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     edx = (*out_edx);
-    (XI_AT(-16) sqop_do_ReturnZero(((void *)(*out_ecx)), arg0->f_14, r, arg0->f_14, &pnx_callee_eax, out_ecx, out_edx));
+    ((uint32_t)sqop_do_ReturnZero(-16, (uintptr_t)((void *)(*out_ecx)), arg0->f_14, r, arg0->f_14, &pnx_callee_eax, out_ecx, out_edx, arg0->f_14, arg0->f_14));
     edx = (*out_edx);
-    (XI_AT(-16) sqop_do_ReturnZero(((void *)(*out_ecx)), arg0->f_18, r, arg0->f_18, &pnx_callee_eax, out_ecx, out_edx));
+    ((uint32_t)sqop_do_ReturnZero(-16, (uintptr_t)((void *)(*out_ecx)), arg0->f_18, r, arg0->f_18, &pnx_callee_eax, out_ecx, out_edx, arg0->f_18, arg0->f_18));
     edx = (*out_edx);
-    (XI_AT(-16) sqop_do_ReturnZero(((void *)(*out_ecx)), arg0->f_1c, r, arg0->f_1c, &pnx_callee_eax, out_ecx, out_edx));
+    ((uint32_t)sqop_do_ReturnZero(-16, (uintptr_t)((void *)(*out_ecx)), arg0->f_1c, r, arg0->f_1c, &pnx_callee_eax, out_ecx, out_edx, arg0->f_1c, arg0->f_1c));
     edx = (*out_edx);
-    (XI_AT(-16) sqop_do_ReturnZero(((void *)(*out_ecx)), arg0->f_20, r, arg0->f_20, &pnx_callee_eax, out_ecx, out_edx));
+    ((uint32_t)sqop_do_ReturnZero(-16, (uintptr_t)((void *)(*out_ecx)), arg0->f_20, r, arg0->f_20, &pnx_callee_eax, out_ecx, out_edx, arg0->f_20, arg0->f_20));
     edx = (uint32_t)(*out_edx);
     node = arg0->f_24;
     if (node != 0)
@@ -68,6 +79,7 @@ uint32_t mdlview_printf_to_output_wrapper(struct o_10289a30_0 *arg0, uintptr_t a
     return 0u;
 }
 
+#undef sqop_do_ReturnZero
 #undef mdlview_printf_to_output
 
 /* the judge's shim includes this file and calls it with 32-bit words */

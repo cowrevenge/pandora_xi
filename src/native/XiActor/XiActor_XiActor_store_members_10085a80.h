@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiActor_XiActor_store_members(struct XiActor *self, uint32_t arg1);
+uint32_t XiActor_XiActor_store_members(struct XiActor *self, uint32_t arg1);

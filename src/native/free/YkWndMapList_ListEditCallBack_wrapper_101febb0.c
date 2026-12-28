@@ -4,7 +4,7 @@
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "YkWndMapList_ListEditCallBack_101fd1f0.h"
 
-void YkWndMapList_ListEditCallBack_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t YkWndMapList_ListEditCallBack_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     double pnx_callee_st = 0.0;
@@ -25,7 +25,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = (XI_GLOBAL(uint32_t, 0x10663ab4u));
     xi_st8(XI_PTR(unsigned char *, t3) + (17), (uint8_t)(0xffu));
     *out_edx = t1;
-    CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t3), t1, 0u, pnx_esp, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    return (uint32_t)(CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t3), t1, 0u, pnx_esp, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
 L_101febe6: ;
-    return;
+    return in_eax;
 }

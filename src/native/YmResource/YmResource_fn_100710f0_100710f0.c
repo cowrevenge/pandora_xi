@@ -15,8 +15,8 @@ void YmResource_fn_100710f0(uint32_t pnx_entry, struct YmResource *self, uint32_
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -59,7 +59,7 @@ E_1007113a:
         esi = t1;
 E_10071119:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t5 = (CMoTask_InitVariant12(esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t5 = (CMoTask_InitVariant12(esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t6 = (*out_edx);
         (CMoAttachments_Construct(esi + 0x44u, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         xi_st32(XI_PTR(unsigned char *, esi) + (68), (uint32_t)(0x1032c4e8u));
@@ -73,10 +73,10 @@ E_1007113c:
     t8 = (*out_edx);
     *out_eax = arg3;
     *out_edx = t8;
-    t9 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, esi + 0x44u), arg3, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, esi + 0x44u), arg3, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t10 = (*out_edx);
     *out_edx = t10;
-    t11 = (CMoAttachments_SetTarget(XI_CAST(unsigned char *, esi + 0x44u), arg4, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (CMoAttachments_SetTarget(XI_CAST(unsigned char *, esi + 0x44u), arg4, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t12 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

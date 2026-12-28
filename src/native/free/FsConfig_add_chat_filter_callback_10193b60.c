@@ -42,11 +42,11 @@ L_10193b7e:;
         goto L_10193bb7;
     }
 L_10193b8b:;
-    if (((struct o_1002c800_v8 *)esi)->f_4 != 0)
+    if (((struct o_1002c800_v10 *)esi)->f_4 != 0)
     {
         goto L_10193b7e;
     }
-    eax = ((struct o_1002c800_v8 *)esi)->f_4;
+    eax = ((struct o_1002c800_v10 *)esi)->f_4;
 L_10193b92:;
     *out_eax = eax;
     t1 = ((struct o_10193b60_v12 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(0x10u), out_eax, &pnx_callee_ecx, out_edx)));
@@ -59,10 +59,10 @@ L_10193b92:;
     edx = t2;
     *out_eax = (uintptr_t)((struct o_10193b60_v12 *)eax);
     t3 = (GetChatFilterValue((struct o_10193b00_0 *)((struct o_10193b60_v12 *)eax), arg1, arg2), 0u);
-    ((struct o_1002c800_v8 *)esi)->f_4 = t3;
+    ((struct o_1002c800_v10 *)esi)->f_4 = t3;
     return;
 L_10193bb2:;
-    ((struct o_1002c800_v8 *)esi)->f_4 = 0u;
+    ((struct o_1002c800_v10 *)esi)->f_4 = 0u;
 L_10193bb7:;
     return;
 }

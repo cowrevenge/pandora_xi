@@ -47,7 +47,7 @@ uint32_t TkCheckExecluseArea(struct o_1015e090_0 *self, uint32_t arg1, uint32_t 
     l_c = in_esi;
     l_10 = in_edi;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)(CTkObList_GetHeadPosition((uint32_t *)(&self->p_38), out_eax), 0u));
+    t1 = (CTkObList_GetHeadPosition((uint32_t *)(&self->p_38), out_eax), (uint32_t)(*out_eax));
     t2 = (*out_edx);
     l_4 = t1;
     if (t1 == 0)

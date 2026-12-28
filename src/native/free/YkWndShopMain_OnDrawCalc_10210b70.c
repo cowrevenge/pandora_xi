@@ -32,7 +32,7 @@ double d3;
 E_10210b70:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t1 = (gcZoneActIndex((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (gcZoneActIndex((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_edx);
     if ((uint16_t)t1 == 0u)
     {

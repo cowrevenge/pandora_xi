@@ -3,7 +3,7 @@
 #include "CD3DXFile_dtor_102e72f2.h"
 #include "CD3DXFile_Close_102e72b1.h"
 
-void CD3DXFile_dtor(struct o_101f7300_v2 *self, uint32_t in_eax, uint32_t in_edx)
+void CD3DXFile_dtor(struct o_100764c0_v11 *self, uint32_t in_eax, uint32_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -20,4 +20,4 @@ L_102e72fc:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXFile_dtor(a0, a1, a2, a3) (XI_SP(a3) CD3DXFile_dtor((struct o_101f7300_v2 *)(uintptr_t)(a0), (a1), (a2)))
+#define CD3DXFile_dtor(a0, a1, a2, a3) (XI_SP(a3) CD3DXFile_dtor((struct o_100764c0_v11 *)(uintptr_t)(a0), (a1), (a2)))

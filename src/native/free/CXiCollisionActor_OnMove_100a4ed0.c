@@ -516,7 +516,7 @@ E_100a4fd1:
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-156));
         pnx_esp = pnx_sp0_src - 0xb4u;
 
-        t24 = (vec3_sub((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), (uint32_t)(pnx_sp0_src + (uint32_t)(-116)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t24 = (vec3_sub((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), (uint32_t)(pnx_sp0_src + (uint32_t)(-116)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t25 = (*out_edx);
         eax = t24;
         edx = t25;
@@ -674,7 +674,7 @@ E_100a5484:
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0xb4u;
 
-    t127 = (uint32_t)(uintptr_t)((XiActor_SetDepth((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t127 = (uint32_t)(uintptr_t)((XiActor_SetDepth((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
                 t128 = (*out_edx);
                 eax = t127;
                 edx = t128;
@@ -686,7 +686,7 @@ E_100a548f:
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0xb4u;
 
-    t129 = (uint32_t)(uintptr_t)((XiActor_GetEnvironmentAreaId((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t129 = (uint32_t)(uintptr_t)((XiActor_GetEnvironmentAreaId((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
                     t130 = (*out_edx);
                     eax = t129;
                     edx = t130;
@@ -701,7 +701,7 @@ E_100a549a:
                         *out_eax = eax;
                         pnx_esp = pnx_sp0_src - 0xb4u;
 
-    t131 = (uint32_t)(uintptr_t)((XiActor_GetEnvironmentAreaId((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t131 = (uint32_t)(uintptr_t)((XiActor_GetEnvironmentAreaId((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
                         eax = t131;
 E_100a54a1:
                         xi_st32(pnx_sp0 + (-52), (uint32_t)(eax));
@@ -1031,7 +1031,7 @@ E_100a51d5:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
     pnx_esp = pnx_sp0_src - 0xccu;
 
-    t73 = (YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere((uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t73 = (YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere((uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     d74 = xi_fpop(pnx_st, pnx_top);
     eax = t73;
     x0 = d74;
@@ -1202,7 +1202,7 @@ E_100a538a:
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xb4u;
 
-    t100 = (uint32_t)(uintptr_t)((XiActor_SetDepth((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t100 = (uint32_t)(uintptr_t)((XiActor_SetDepth((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t101 = (*out_edx);
         eax = t100;
         edx = t101;
@@ -1214,7 +1214,7 @@ E_100a5395:
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xb4u;
 
-    t102 = (uint32_t)(uintptr_t)((XiActor_GetEnvironmentAreaId((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t102 = (uint32_t)(uintptr_t)((XiActor_GetEnvironmentAreaId((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
             t103 = (*out_edx);
             eax = t102;
             edx = t103;
@@ -1229,7 +1229,7 @@ E_100a53a0:
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0xb4u;
 
-    t104 = (uint32_t)(uintptr_t)((XiActor_GetEnvironmentAreaId((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t104 = (uint32_t)(uintptr_t)((XiActor_GetEnvironmentAreaId((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
                 eax = t104;
 E_100a53a7:
                 xi_st32(pnx_sp0 + (-52), (uint32_t)(eax));
@@ -1280,7 +1280,7 @@ E_100a53ee:
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0xb4u;
 
-    t115 = (uint32_t)(uintptr_t)((XiCollisionActor_CorrectNormal((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t115 = (uint32_t)(uintptr_t)((XiCollisionActor_CorrectNormal((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
             t116 = (*out_ecx);
             t117 = (*out_edx);
             eax = t115;

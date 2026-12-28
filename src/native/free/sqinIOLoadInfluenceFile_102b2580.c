@@ -18,7 +18,7 @@ void sqinIOLoadInfluenceFile(unsigned char *self, uint32_t arg1, uint32_t arg2, 
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -158,7 +158,7 @@ L_102b25fc: ;
     *out_ecx = ecx;
     *out_edx = arg1;
     pnx_esp = pnx_sp0_src - 0x8u;
-    *out_eax = (SqinSkinAppend_Append(arg1, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (SqinSkinAppend_Append(arg1, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t22 = (*out_ecx);
     t23 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(esi));

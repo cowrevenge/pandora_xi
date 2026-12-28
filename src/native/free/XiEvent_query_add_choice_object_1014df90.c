@@ -47,7 +47,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st16(XI_PTR(unsigned char *, esi) + (260), (uint16_t)((uint16_t)arg2));
     xi_st8(XI_PTR(unsigned char *, esi) + (263), (uint8_t)(1u));
     *out_edx = t6;
-    t7 = (uint32_t)(uintptr_t)((CTkMenuMng_fn_10126480((struct CTkMenuMng *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t7 = (uint32_t)(uintptr_t)(CTkMenuMng_fn_10126480((struct CTkMenuMng *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     t10 = pnx_gcall_at(pnx_esp, 0x1011d010u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));

@@ -3,7 +3,7 @@
 #include "XiSkeletonActor_XiSkeletonActor_refresh_part_visibility_100cf0b0.h"
 #include "XiSkeletonActor_XiSkeletonActor_release_status_by_tag_100cef00.h"
 
-void XiSkeletonActor_XiSkeletonActor_refresh_part_visibility(struct XiSkeletonActor *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t XiSkeletonActor_XiSkeletonActor_refresh_part_visibility(struct XiSkeletonActor *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -11,7 +11,7 @@ void XiSkeletonActor_XiSkeletonActor_refresh_part_visibility(struct XiSkeletonAc
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -40,5 +40,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t4;
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

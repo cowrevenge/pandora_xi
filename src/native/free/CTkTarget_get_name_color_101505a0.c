@@ -16,7 +16,7 @@
 extern uintptr_t CTkTarget_get_name_color_step_GetPositionIfValid(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define CTkTarget_get_name_color_step_GetPositionIfValid(sp, ...) (CTkTarget_get_name_color_step_GetPositionIfValid)(__VA_ARGS__)
 #endif
-uint32_t CTkTarget_get_name_color(uintptr_t arg4, uintptr_t arg5, struct o_101505a0_2 *arg1, struct o_101505a0_2 *arg2, uint32_t arg3, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t CTkTarget_get_name_color(uintptr_t arg4, uintptr_t arg5, struct o_101505a0_2 *arg1, struct o_101505a0_2 *arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -46,7 +46,7 @@ uint32_t CTkTarget_get_name_color(uintptr_t arg4, uintptr_t arg5, struct o_10150
     t1 = arg1->f_70;
     *out_edx = in_edx;
     t2 = arg2->f_70;
-    t3 = (CTkSubWindow_call_helper_for_DrawPet_shared_step((struct o_100875d0_v0 *)t1, &pnx_callee_eax), ((struct o_101505a0_t3 *)pnx_callee_eax));
+    t3 = (CTkSubWindow_call_helper_for_DrawPet_shared_step((struct o_101cc520_0 *)t1, &pnx_callee_eax), ((struct o_101505a0_t3 *)pnx_callee_eax));
     t4 = (*out_edx);
     if (t1 == 0)
     {
@@ -71,4 +71,4 @@ L_101505fb:;
 #undef CTkTarget_get_name_color_step_GetPositionIfValid
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkTarget_get_name_color(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) CTkTarget_get_name_color((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_101505a0_2 *)(uintptr_t)(a2), (struct o_101505a0_2 *)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define CTkTarget_get_name_color(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) CTkTarget_get_name_color((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_101505a0_2 *)(uintptr_t)(a2), (struct o_101505a0_2 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

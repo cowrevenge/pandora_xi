@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "wide_string_copy_10266090.h"
 
-uintptr_t wide_string_copy(uintptr_t self, struct o_10065250_v108 *arg1, struct o_10065250_v108 *arg2)
+uintptr_t wide_string_copy(uintptr_t self, struct o_10065250_v113 *arg1, struct o_10065250_v113 *arg2)
 {
     uintptr_t ecx;
     uintptr_t edx;
@@ -26,4 +26,4 @@ L_1026609b:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define wide_string_copy(a0, a1, a2) ((uint32_t)(uintptr_t)wide_string_copy((uintptr_t)(uintptr_t)(a0), (struct o_10065250_v108 *)(uintptr_t)(a1), (struct o_10065250_v108 *)(uintptr_t)(a2)))
+#define wide_string_copy(a0, a1, a2) ((uint32_t)(uintptr_t)wide_string_copy((uintptr_t)(uintptr_t)(a0), (struct o_10065250_v113 *)(uintptr_t)(a1), (struct o_10065250_v113 *)(uintptr_t)(a2)))

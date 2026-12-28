@@ -15,7 +15,7 @@ void CMsgThread_dtor(struct o_10265e80_0 *self, uint32_t in_ebx, uint32_t in_edi
 #define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10265e80_v20 **)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_10269b20_v4 **)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
@@ -26,7 +26,7 @@ void CMsgThread_dtor(struct o_10265e80_0 *self, uint32_t in_ebx, uint32_t in_edi
     uint32_t l_20;
     uint32_t l_1c;
     uint32_t l_18;
-    struct o_10265e80_v20 *l_14;
+    struct o_10269b20_v4 *l_14;
     uintptr_t l_10;
     uintptr_t l_c;
     uintptr_t l_8;
@@ -97,7 +97,7 @@ void CMsgThread_dtor(struct o_10265e80_0 *self, uint32_t in_ebx, uint32_t in_edi
         edx = t5;
     }
     t6 = self->f_c;
-    l_14 = t6;
+    l_14 = (struct o_10269b20_v4 *)t6;
     if (self->f_c == 0)
     {
         eax = (uintptr_t)t6;

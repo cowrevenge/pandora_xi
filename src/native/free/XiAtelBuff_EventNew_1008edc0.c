@@ -37,13 +37,13 @@ void XiAtelBuff_EventNew(struct o_1008edc0_0 *self, uintptr_t arg1, struct o_100
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uint32_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
     if (((int8_t)self->f_120) >= 0)
@@ -73,7 +73,7 @@ void XiAtelBuff_EventNew(struct o_1008edc0_0 *self, uintptr_t arg1, struct o_100
             if (esi != 0)
             {
                 *out_eax = (uint32_t)eax;
-                t6 = (XiEvent_RestoreActer(-12, esi, out_eax, out_edx), 0u);
+                t6 = (XiEvent_RestoreActer(-12, esi, out_eax, out_edx), (*out_eax));
                 t7 = (*out_ecx);
                 t8 = (*out_edx);
                 (XI_AT(-16) operator_delete(esi, out_eax, out_ecx));

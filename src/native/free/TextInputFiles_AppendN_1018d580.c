@@ -120,7 +120,7 @@ E_1018d5e5:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t6 = (TextInputFiles_GrowCapacity(ecx, eax + 1u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t6 = (TextInputFiles_GrowCapacity(ecx, eax + 1u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     xi_st32(self + (8), (uint32_t)(t6));

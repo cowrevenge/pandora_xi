@@ -226,7 +226,7 @@ E_1007cdfa:
         *out_ecx = t8;
         *out_edx = t7;
         t9 = (XI_GLOBAL(uint32_t, 0x103551e0u));
-        t10 = (cmd_parse_on_off(t8, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t10 = (cmd_parse_on_off(t8, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t11 = (*out_ecx);
         t12 = (*out_edx);
         xi_st16(XI_PTR(unsigned char *, esi) + (4), (uint16_t)((uint16_t)t10));

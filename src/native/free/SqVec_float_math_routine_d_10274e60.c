@@ -3,7 +3,7 @@
 #include "SqVec_float_math_routine_d_10274e60.h"
 #include "SqVec_logic_small_c_10274db0.h"
 
-void SqVec_float_math_routine_d(struct o_10026ef0_0 *arg1, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t SqVec_float_math_routine_d(struct o_10026ef0_0 *arg1, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d4;
     double d5;
@@ -11,7 +11,7 @@ void SqVec_float_math_routine_d(struct o_10026ef0_0 *arg1, uint32_t in_edx, uint
     double d7;
     double d8;
     double d9;
-    uint32_t eax;
+    uint32_t eax = 0u;
     struct o_10026ef0_0 *ecx;
     uint32_t edx;
     uint32_t t1;
@@ -48,7 +48,7 @@ void SqVec_float_math_routine_d(struct o_10026ef0_0 *arg1, uint32_t in_edx, uint
     }
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

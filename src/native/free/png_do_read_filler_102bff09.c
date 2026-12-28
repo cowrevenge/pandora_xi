@@ -618,7 +618,7 @@ E_102bff73:;
     eax = (uint32_t)eax * 2u;
 L_102c0138:;
 E_102c0138:;
-    ((struct o_1001b0f0_v29 *)esi)->f_4 = eax;
+    ((struct o_1001b0f0_v30 *)esi)->f_4 = eax;
 L_102c013b:;
 E_102c013b:;
     return;

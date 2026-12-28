@@ -8,7 +8,7 @@
 #include "YkFurniture_YkFurniture_get_third_actor_model_101cd9a0.h"
 #include "YkMyroom_Dislocate_101d5ea0.h"
 
-void YkFurniture_ChangeMode(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkFurniture_ChangeMode(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -19,7 +19,7 @@ void YkFurniture_ChangeMode(unsigned char *self, uint32_t arg1, uint32_t in_eax,
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ebp;
     uint32_t ecx;
     uint32_t edi;
@@ -160,7 +160,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
     case 0x101ce31fu: goto L_101ce31f;
     default: XI_TRAP(0x101ce26eu, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_101ce275: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
@@ -182,7 +182,7 @@ L_101ce343: ;
     xi_st8(self + (4), (uint8_t)((uint8_t)arg1));
 L_101ce346: ;
     *out_ebx = in_ebx;
-    return;
+    return (uint32_t)(eax);
 L_101ce295: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
@@ -202,7 +202,7 @@ L_101ce295: ;
     xi_st8(self + (4), (uint8_t)((uint8_t)arg1));
     *out_ebx = xi_ld32(pnx_sp0 + (-20));
     *out_esi = xi_ld32(pnx_sp0 + (-24));
-    return;
+    return (uint32_t)(eax);
 L_101ce2c3: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(in_ebp));
     *out_edx = edx;
@@ -257,7 +257,7 @@ L_101ce2dc: ;
     *out_ebx = xi_ld32(pnx_sp0 + (-20));
     *out_esi = xi_ld32(pnx_sp0 + (-24));
     *out_ebp = t32;
-    return;
+    return (uint32_t)(eax);
 L_101ce31f: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x1cu;

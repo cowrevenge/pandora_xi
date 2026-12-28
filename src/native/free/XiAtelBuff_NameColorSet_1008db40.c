@@ -19,10 +19,10 @@ void XiAtelBuff_NameColorSet(uint32_t pnx_entry, unsigned char *self, uint32_t i
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 double d34;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_4;
     uint32_t loc_8;
     uint32_t t1;
@@ -233,7 +233,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     t5 = menu_fulllog_fn_101cc4f0();
     t6 = (*out_edx);
     *out_edx = t6;
-    t7 = (uint32_t)(uintptr_t)((XiActor_XiActor_test_member_for_CXiActor_ComputeDrawState((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t7 = (uint32_t)(uintptr_t)((XiActor_XiActor_test_member_for_CXiActor_ComputeDrawState((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if ((uint8_t)t7 == 0u)
@@ -319,7 +319,7 @@ E_1008dcbe:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t18 = (uint32_t)(uintptr_t)((XiActor_XiActor_test_member_for_CXiActor_ComputeDrawState((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t18 = (uint32_t)(uintptr_t)((XiActor_XiActor_test_member_for_CXiActor_ComputeDrawState((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t19 = (*out_edx);
     if ((uint8_t)t18 == 0u)
     {
@@ -468,7 +468,7 @@ E_1008dd51:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t23 = (uint32_t)(uintptr_t)((CTkTarget_OnDrawPrimitive_shared_step_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t23 = (uint32_t)(uintptr_t)((CTkTarget_OnDrawPrimitive_shared_step_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t24 = (*out_ecx);
     t25 = (*out_edx);
     if ((xi_ld32(self + (288)) >> 8u & 0x20u) != 0u)
@@ -596,7 +596,7 @@ E_1008de89:
 E_1008de95:
     *out_eax = eax + 4u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t33 = (uint32_t)(uintptr_t)((YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere(eax + 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t33 = (uint32_t)(uintptr_t)((YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere(eax + 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     d34 = xi_fpop(pnx_st, pnx_top);
     if (!(d34 < (double)(XI_GLOBAL(float, 0x1032d6bcu)))) goto L_1008e0c2;
 E_1008deb6:
@@ -707,7 +707,7 @@ E_1008dfa3:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t39 = (uint32_t)(uintptr_t)((XiActor_XiActor_test_member_for_CXiActor_ComputeDrawState((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t39 = (uint32_t)(uintptr_t)((XiActor_XiActor_test_member_for_CXiActor_ComputeDrawState((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t40 = (*out_edx);
     if ((uint8_t)t39 != 0u)
     {
@@ -719,7 +719,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 E_1008dfae:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t41 = (uint32_t)(uintptr_t)((XiActor_CXiActor_IsFlag1d0Clear((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t41 = (uint32_t)(uintptr_t)((XiActor_CXiActor_IsFlag1d0Clear((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     if ((uint8_t)t41 != 0u)
     {
         eax = t41;
@@ -755,7 +755,7 @@ E_1008e002:
     *out_esi = (uint32_t)(uintptr_t)(self);
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t42 = (uint32_t)(uintptr_t)((CTkTarget_OnDrawPrimitive_shared_step_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t42 = (uint32_t)(uintptr_t)((CTkTarget_OnDrawPrimitive_shared_step_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     if (t42 == 0u) goto L_1008e038;
     eax = t42;
     edi = t42;
@@ -784,7 +784,7 @@ E_1008e04e:
 E_1008e055:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t45 = (uint32_t)(uintptr_t)((XiActor_owner_is_player((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t45 = (uint32_t)(uintptr_t)((XiActor_owner_is_player((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     if ((uint8_t)t45 == 0u) goto L_1008e0b3;
 E_1008e060:
     xi_st32(XI_PTR(unsigned char *, xi_ld32(self + (160))) + (120), (uint32_t)((XI_GLOBAL(uint32_t, 0x104e1b9cu))));

@@ -10,7 +10,7 @@ uint32_t sqshQuadMeshCalcVertexIndices_logic_small_x(struct o_102bc560_2 *param1
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = (uintptr_t)param1;
     *out_esi = (uintptr_t)param2;
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small((struct o_102bc450_0 *)param1, (struct o_100dc2d0_v97 *)param2, out_eax, &pnx_callee_ecx), 0u);
+    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small((struct o_102bc450_0 *)param1, (struct o_100dc2d0_v97 *)param2, out_eax, &pnx_callee_ecx), (*out_eax));
     *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_s((uintptr_t)param2, 0, 0u, &pnx_callee_esi), 0u);
     *out_esi = saved_esi;
     return (uint32_t)(*out_eax);

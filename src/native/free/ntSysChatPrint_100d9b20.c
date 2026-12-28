@@ -20,8 +20,8 @@ uint32_t ntSysChatPrint(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = (*out_edx);
     uint32_t esi;
     uint32_t t1;
     uint32_t t10;
@@ -265,7 +265,7 @@ E_100d9d45:
     xi_st32(pnx_sp0 + (-536), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-540), (uint32_t)(0x103d3c84u));
     pnx_esp = pnx_sp0_src - 0x200u;
-    *out_eax = (XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-504))), 0x103d3c84u, eax, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-504)), 0u, 0u, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-500)), eax, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-504))), 0x103d3c84u, eax, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-504)), 0u, 0u, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-500)), eax, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = xi_ld32(pnx_sp0 + (-508));
     *out_esi = xi_ld32(pnx_sp0 + (-512));
     *out_edi = in_edi;
@@ -394,7 +394,7 @@ E_100d9da2:
     xi_st32(pnx_sp0 + (-516), (uint32_t)(edx));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x200u;
-    *out_eax = (YkRecvCallBack_wraps_sqPlayOnlineVulgarReplaceOffensiveWord_wrapper(edx, in_cf, in_df, edi, esi, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (YkRecvCallBack_wraps_sqPlayOnlineVulgarReplaceOffensiveWord_wrapper(edx, in_cf, in_df, edi, esi, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t11 = (*out_edx);
     edx = t11;
 L_100d9dab: ;

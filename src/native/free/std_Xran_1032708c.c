@@ -50,7 +50,7 @@ E_10327096:
     xi_st8(pnx_sp0 + (-36), (uint8_t)(0x10327096u >> 0x18u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
 
-    t1 = (std_string_Tidy(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-36))), 0u, (0x10327096u & 0xffffff00u) | 0x10327096u >> 0x18u, in_edx, (pnx_esp - 0x8u)), 0u);
+    t1 = std_string_Tidy(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-36))), 0u, (0x10327096u & 0xffffff00u) | 0x10327096u >> 0x18u, in_edx, (pnx_esp - 0x8u));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;

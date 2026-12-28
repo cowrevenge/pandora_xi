@@ -36,12 +36,12 @@ extern void get_font_by_index(uintptr_t, uintptr_t *);
 void get_do_menu_button_draw_shape(struct o_1022f5c0_1 *arg4, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_eax)
 {
     XI_ENTER
-    struct o_n8267 **esi;
-    struct o_n8267 **t1;
+    struct o_n8326 **esi;
+    struct o_n8326 **t1;
     uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
-    t1 = (get_font_by_index(1u, out_eax), ((struct o_n8267 **)(*out_eax)));
+    t1 = (get_font_by_index(1u, out_eax), ((struct o_n8326 **)(*out_eax)));
     if (t1 != 0)
     {
         esi = t1;

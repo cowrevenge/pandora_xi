@@ -14,7 +14,7 @@
 extern uintptr_t atrac3_enc_encode_frame_impl(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define atrac3_enc_encode_frame_impl(sp, ...) (atrac3_enc_encode_frame_impl)(__VA_ARGS__)
 #endif
-uint32_t atrac3_enc_encode_frame(uint32_t *arg4, uint32_t *arg5, struct o_102c9e30_2 *arg1, struct o_10003710_v50 *arg2, uint32_t arg3, uintptr_t *out_edx)
+uint32_t atrac3_enc_encode_frame(uint32_t *arg4, uint32_t *arg5, struct o_102c9e30_2 *arg1, struct o_10003710_v53 *arg2, uint32_t arg3, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -66,4 +66,4 @@ L_102c9e7e:;
 #undef atrac3_enc_encode_frame_impl
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define atrac3_enc_encode_frame(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) atrac3_enc_encode_frame((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (struct o_102c9e30_2 *)(uintptr_t)(a2), (struct o_10003710_v50 *)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6)))
+#define atrac3_enc_encode_frame(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) atrac3_enc_encode_frame((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (struct o_102c9e30_2 *)(uintptr_t)(a2), (struct o_10003710_v53 *)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6)))

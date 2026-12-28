@@ -79,14 +79,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t14 = xi_ld32(XI_PTR(unsigned char *, t12) + (4));
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t14));
     *out_eax = t14;
-    t15 = (gcZoneActIndex((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t15 = (gcZoneActIndex((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     xi_st16(XI_PTR(unsigned char *, arg3) + (0), (uint16_t)((uint16_t)t15));
     return (t15 & 0xffffff00u) | 1u;
 L_100af1bf: ;
 E_100af1bf:
     *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t9 = (XiEvent_find_group_member_index(arg1 - 0x7fffffc0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (XiEvent_find_group_member_index(arg1 - 0x7fffffc0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t9;
 L_100af1fa: ;
 E_100af1fa:
@@ -97,7 +97,7 @@ L_100af1c8: ;
 E_100af1c8:
     *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t7 = (XiEvent_find_group_member_index(arg1 - 0x7fffffc0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (XiEvent_find_group_member_index(arg1 - 0x7fffffc0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t7;
 L_100af224: ;
 E_100af224:
@@ -108,21 +108,21 @@ L_100af1d1: ;
 E_100af1d1:
     *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t6 = (XiEvent_find_group_member_index(arg1 - 0x7fffffc0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (XiEvent_find_group_member_index(arg1 - 0x7fffffc0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t6;
     goto L_100af1fa;
 L_100af1da: ;
 E_100af1da:
     *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = (XiEvent_find_group_member_index(arg1 - 0x7fffffc0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (XiEvent_find_group_member_index(arg1 - 0x7fffffc0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t5;
     goto L_100af224;
 L_100af1e3: ;
 E_100af1e3:
     *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = (XiEvent_find_group_member_index(arg1 - 0x7fffffc0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (XiEvent_find_group_member_index(arg1 - 0x7fffffc0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t4;
     goto L_100af1fa;
 L_100af1ec: ;
@@ -132,14 +132,14 @@ L_100af21e: ;
 E_100af21e:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (XiAtelMess_fn_100e8df0(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (XiAtelMess_fn_100e8df0(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t3;
     goto L_100af224;
 L_100af1f1: ;
 E_100af1f1:
     *out_eax = arg1 + 0x44u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (XiAtelMess_fn_100e8df0(arg1 + 0x44u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (XiAtelMess_fn_100e8df0(arg1 + 0x44u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t2;
     goto L_100af1fa;
 L_100af204: ;

@@ -16,7 +16,7 @@ uint32_t SendReqPost_query(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, u
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t10;
     uint32_t t2;

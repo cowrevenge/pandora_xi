@@ -31,9 +31,9 @@ uint32_t gcLoginChrSelectProc(uint32_t pnx_entry, unsigned char *self, uint32_t 
     uint32_t pnx_esp = pnx_sp0_src - 0x8cu;
 unsigned cf;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_6c;
     uint32_t loc_70;
@@ -357,7 +357,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x74u);
     t105 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79504));
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t105));
     pnx_esp = pnx_sp0_src - 0x80u;
-    t106 = (ntTcpDLLCheckError(XI_CAST(uint32_t *, t105), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t106 = (ntTcpDLLCheckError(XI_CAST(uint32_t *, t105), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     if (t106 != 0u)
     {
         loc_6c = in_ebx;
@@ -495,7 +495,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x74u);
     *out_ecx = t74;
     *out_edx = arg2;
     pnx_esp = pnx_sp0_src - 0x80u;
-    t75 = (gcPolChrIndexGetByIx(arg2, eax, ebx, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t75 = gcPolChrIndexGetByIx(arg2, eax, ebx, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t76 = (*out_ecx);
     t77 = (*out_edx);
     if ((int32_t)t75 < 0)
@@ -644,7 +644,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x74u);
     *out_ecx = t39;
     *out_edx = t40;
     pnx_esp = pnx_sp0_src - 0x80u;
-    t41 = (gcPolChrIndexGetByIx(arg2, eax, ebx, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t41 = gcPolChrIndexGetByIx(arg2, eax, ebx, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t42 = (*out_ecx);
     t43 = (*out_edx);
     if ((int32_t)t41 >= 0)

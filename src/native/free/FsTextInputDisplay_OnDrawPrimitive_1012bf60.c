@@ -6,7 +6,7 @@
 #include "FsTextInputDisplay_draw_counter_1012c060.h"
 #include "FsTextInputDisplay_wraps_DrawFractionItem1A_1012c030.h"
 
-void FsTextInputDisplay_OnDrawPrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t FsTextInputDisplay_OnDrawPrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -14,7 +14,7 @@ void FsTextInputDisplay_OnDrawPrimitive(unsigned char *self, uint32_t in_edi, ui
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -57,10 +57,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t4));
     *out_edx = t4;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t5 = (uint32_t)(uintptr_t)((FsTextInputDisplay_FsTextInputDisplay_draw_time((struct FsTextInputDisplay *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t4, t3, eax, 0u, 0u, in_edi, (*out_edx), in_esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t5 = (uint32_t)(uintptr_t)(FsTextInputDisplay_FsTextInputDisplay_draw_time((struct FsTextInputDisplay *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t4, t3, eax, 0u, 0u, in_edi, (*out_edx), in_esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
     t6 = (*out_edx);
     *out_edx = t6;
-    return;
+    return (uint32_t)(eax);
 L_1012bfb2: ;
     t7 = xi_ld32(pnx_sp0 + (-6));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t7));
@@ -79,5 +79,5 @@ L_1012bfb2: ;
     edx = t12;
 L_1012bfd4: ;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

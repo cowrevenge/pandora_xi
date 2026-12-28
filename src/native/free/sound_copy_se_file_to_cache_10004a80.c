@@ -16,7 +16,7 @@ uint32_t sound_copy_se_file_to_cache(uint32_t pnx_entry, uint32_t arg1, uint32_t
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_20c;
     uint32_t loc_210;
     int64_t q14;
@@ -139,7 +139,7 @@ E_10004af3:
     *out_ecx = ecx;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-520));
     pnx_esp = pnx_sp0_src - 0x224u;
-    t11 = (fn_1031201e((uint32_t)(pnx_sp0_src + (uint32_t)(-520)), 0x1034f2d0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (fn_1031201e((uint32_t)(pnx_sp0_src + (uint32_t)(-520)), 0x1034f2d0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     eax = t11;
@@ -174,7 +174,7 @@ E_10004b32:
     *out_ecx = ecx;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-520));
     pnx_esp = pnx_sp0_src - 0x214u;
-    t20 = (fn_1031201e((uint32_t)(pnx_sp0_src + (uint32_t)(-520)), 0x1034f2d0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (fn_1031201e((uint32_t)(pnx_sp0_src + (uint32_t)(-520)), 0x1034f2d0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     eax = t20;
@@ -213,7 +213,7 @@ E_10004b73:
     *out_ecx = ecx;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-520));
     pnx_esp = pnx_sp0_src - 0x218u;
-    t29 = (fn_1031201e((uint32_t)(pnx_sp0_src + (uint32_t)(-520)), 0x1034f2d0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t29 = (fn_1031201e((uint32_t)(pnx_sp0_src + (uint32_t)(-520)), 0x1034f2d0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t30 = (*out_ecx);
     t31 = (*out_edx);
     eax = t29;

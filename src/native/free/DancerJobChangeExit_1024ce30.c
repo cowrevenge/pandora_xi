@@ -16,7 +16,7 @@ void DancerJobChangeExit(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_edx, u
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -44,7 +44,7 @@ uint32_t eax;
 E_1024ce30:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (gcMyroomDancerGet((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (gcMyroomDancerGet((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_edx);
     if (t1 == 0u)
     {

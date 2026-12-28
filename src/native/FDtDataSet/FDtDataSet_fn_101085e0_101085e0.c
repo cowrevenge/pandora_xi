@@ -13,7 +13,7 @@ void FDtDataSet_fn_101085e0(uintptr_t param_1, uintptr_t in_ebp, uintptr_t in_eb
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = g_104e0b00;
     *out_ecx = param_1;
-    *out_eax = (uintptr_t)((struct o_10108460_v288 *)(XI_AT(-12) FFWCaBuildQueryBlock_do_TakeFreeBlock(0u, 0, (*out_ecx), (struct o_10108460_3 *)(*out_ecx), (*out_eax), g_104e0b00, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
+    *out_eax = (uintptr_t)((struct o_10108460_v289 *)(XI_AT(-12) FFWCaBuildQueryBlock_do_TakeFreeBlock(0u, 0, (*out_ecx), (struct o_10108460_3 *)(*out_ecx), (*out_eax), g_104e0b00, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
     return;
 }
 

@@ -16,9 +16,9 @@ uint32_t Shader_do__snprintf_a(unsigned char *self, uint32_t in_df, uint32_t in_
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_118;
     uint32_t t1;
     uint32_t t10;

@@ -14,26 +14,26 @@
 extern uintptr_t XiSkeletonActor_XiSkeletonActor_release_status_by_tag(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define XiSkeletonActor_XiSkeletonActor_release_status_by_tag(sp, ...) (XiSkeletonActor_XiSkeletonActor_release_status_by_tag)(__VA_ARGS__)
 #endif
-void XiSkeletonActor_XiSkeletonActor_part_is_shown(struct o_100d6180_0 *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
+uintptr_t XiSkeletonActor_XiSkeletonActor_part_is_shown(struct o_100d6180_0 *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t eax;
+    uintptr_t eax = 0u;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
-    uint32_t t3;
-    if ((((self->f_840 >> 8u) & (1u << ((uint32_t)arg1 & 0x1fu))) & 0x3ffu) != 0u)
+    uintptr_t t3;
+    if (((((uint32_t)self->f_840 >> 8u) & (1u << ((uint32_t)arg1 & 0x1fu))) & 0x3ffu) != 0u)
     {
-        eax = (self->f_840 >> 8u) & (1u << ((uint32_t)arg1 & 0x1fu));
+        eax = ((uint32_t)self->f_840 >> 8u) & (1u << ((uint32_t)arg1 & 0x1fu));
         edx = in_edx;
     }
     else
     {
-        eax = (self->f_840 >> 8u) & (1u << ((uint32_t)arg1 & 0x1fu));
+        eax = ((uint32_t)self->f_840 >> 8u) & (1u << ((uint32_t)arg1 & 0x1fu));
         if (arg1 != 0)
         {
             goto L_100d61ac;
@@ -41,7 +41,7 @@ void XiSkeletonActor_XiSkeletonActor_part_is_shown(struct o_100d6180_0 *self, ui
         eax = 0x32307721u;
     L_100d61b6:;
         *out_edx = in_edx;
-        t1 = ((uint32_t)XiSkeletonActor_XiSkeletonActor_release_status_by_tag(-16, (uintptr_t)self, eax, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, eax, 0u, 0u));
+        t1 = XiSkeletonActor_XiSkeletonActor_release_status_by_tag(-16, (uintptr_t)self, (uint32_t)eax, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uint32_t)eax, 0u, 0u);
         t2 = (*out_edx);
         if (((uint8_t)t1) == 0u)
         {
@@ -51,14 +51,14 @@ void XiSkeletonActor_XiSkeletonActor_part_is_shown(struct o_100d6180_0 *self, ui
         else
         {
             edx = t2;
-            t3 = self->f_840 | (((1u << ((uint32_t)arg1 & 0x1fu)) & 0x3ffu) << 8u);
+            t3 = (uint32_t)self->f_840 | (((1u << ((uint32_t)arg1 & 0x1fu)) & 0x3ffu) << 8u);
             self->f_840 = t3;
             eax = t3;
         }
     }
 L_100d61dd:;
     *out_edx = edx;
-    return;
+    return eax;
 L_100d61ac:;
     if (arg1 != 1u)
     {
@@ -72,4 +72,4 @@ L_100d61ac:;
 #undef XiSkeletonActor_XiSkeletonActor_release_status_by_tag
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_XiSkeletonActor_part_is_shown(a0, a1, a2, a3, a4) (XI_SP(a3) XiSkeletonActor_XiSkeletonActor_part_is_shown((struct o_100d6180_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))
+#define XiSkeletonActor_XiSkeletonActor_part_is_shown(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) XiSkeletonActor_XiSkeletonActor_part_is_shown((struct o_100d6180_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

@@ -17,7 +17,7 @@
 extern uintptr_t CTkMenuData_Store(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkMenuData_Store(sp, ...) (CTkMenuData_Store)(__VA_ARGS__)
 #endif
-void CTkMenuMng_AddResourceMenu(struct o_1015df80_0 *self, uintptr_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
+uintptr_t CTkMenuMng_AddResourceMenu(struct o_1015df80_0 *self, uintptr_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -26,7 +26,7 @@ void CTkMenuMng_AddResourceMenu(struct o_1015df80_0 *self, uintptr_t arg1, uint3
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_1015df80_t3 *eax;
+    uintptr_t eax = in_eax;
     uint32_t edx;
     struct o_1015df80_t3 *esi;
     struct o_1015df80_t3 *t1;
@@ -39,10 +39,10 @@ void CTkMenuMng_AddResourceMenu(struct o_1015df80_0 *self, uintptr_t arg1, uint3
     t2 = (uint32_t)(*out_edx);
     if (t1 != 0)
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         edx = t2;
         *out_edx = edx;
-        t3 = (CTkMenuData_ctor((struct o_1011aeb0_0 *)eax, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_1015df80_t3 *)pnx_callee_eax));
+        t3 = (CTkMenuData_ctor((struct o_1011aeb0_0 *)((struct o_1015df80_t3 *)eax), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_1015df80_t3 *)pnx_callee_eax));
         t4 = (uint32_t)(*out_edx);
         if (t3 != 0)
         {
@@ -54,10 +54,10 @@ void CTkMenuMng_AddResourceMenu(struct o_1015df80_0 *self, uintptr_t arg1, uint3
             ((XI_AT(-16) CTkMenuMng_fn_10126480((struct o_10126480_0 *)(&self->f_1c), (uintptr_t)esi, out_edx)), 0u);
         }
     }
-    return;
+    return eax;
 }
 
 #undef CTkMenuData_Store
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuMng_AddResourceMenu(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a8) CTkMenuMng_AddResourceMenu((struct o_1015df80_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9)))
+#define CTkMenuMng_AddResourceMenu(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a8) CTkMenuMng_AddResourceMenu((struct o_1015df80_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9))))

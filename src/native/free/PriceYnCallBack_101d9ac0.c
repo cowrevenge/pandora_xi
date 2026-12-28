@@ -21,7 +21,7 @@ void PriceYnCallBack(uintptr_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uint32_t t2;
     uint32_t t3;

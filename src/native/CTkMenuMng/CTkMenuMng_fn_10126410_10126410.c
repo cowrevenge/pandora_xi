@@ -7,7 +7,7 @@ void CTkMenuMng_fn_10126410(struct o_10126410_0 *self, struct o_10126410_1 *arg1
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_10028850_v108 *t3;
+    struct o_10028850_v109 *t3;
     uintptr_t t4;
     arg1->f_14 = (uint8_t)1u;
     t1 = (uint32_t)self->f_18 + 1u;
@@ -17,13 +17,13 @@ void CTkMenuMng_fn_10126410(struct o_10126410_0 *self, struct o_10126410_1 *arg1
     if (self->f_8 != 0)
     {
         edx = (uintptr_t)self->f_8;
-        ((struct o_10028850_v108 *)edx)->f_c = (uintptr_t)arg1;
+        ((struct o_10028850_v109 *)edx)->f_c = (uintptr_t)arg1;
     }
     t3 = self->f_8;
     arg1->f_c = 0u;
     arg1->f_8 = (uintptr_t)t3;
     t4 = self->f_c;
-    self->f_8 = (struct o_10028850_v108 *)arg1;
+    self->f_8 = (struct o_10028850_v109 *)arg1;
     if (t4 != 0)
     {
         edx = t4;

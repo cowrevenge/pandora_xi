@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "TargetMenu_ResetState_1015afa0.h"
 
-void TargetMenu_ResetState(struct o_1015afa0_0 *self, uint32_t in_df, uintptr_t *out_edx)
+uint32_t TargetMenu_ResetState(struct o_1015afa0_0 *self, uint32_t in_df, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax;
+    uint32_t eax = 0u;
     uintptr_t ebp;
     uintptr_t ecx;
     uintptr_t edi;
@@ -114,7 +114,7 @@ L_1015b13c:;
     self->f_15a8 = (uint8_t)0u;
     self->f_15a9 = (uint8_t)0u;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

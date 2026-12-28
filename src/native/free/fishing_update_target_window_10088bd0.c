@@ -31,7 +31,7 @@ double d123;
     double d87;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_10;
     uint32_t loc_4;
@@ -914,7 +914,7 @@ E_10089082:
 ;
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t47 = (XiEvent_CodeDeliveryBox_touch_globals_helper((uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t47 = (XiEvent_CodeDeliveryBox_touch_globals_helper((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         eax = t47;
 E_1008908d:
         if ((int32_t)eax >= 4)

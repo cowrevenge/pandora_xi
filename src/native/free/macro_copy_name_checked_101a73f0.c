@@ -2,11 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "macro_copy_name_checked_101a73f0.h"
 
-void macro_copy_name_checked(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t *out_edx)
+uint32_t macro_copy_name_checked(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t *out_edx)
 {
 unsigned af;
     unsigned cf;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -64,5 +64,5 @@ L_101a7425: ;
         }
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

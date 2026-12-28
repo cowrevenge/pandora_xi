@@ -3,7 +3,7 @@
 #include "ntTcpClient_do_perror_fragment_1026d0ea.h"
 #include "perror_fragment_10316dab.h"
 
-void ntTcpClient_do_perror_fragment(void *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_ebp, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
+uintptr_t ntTcpClient_do_perror_fragment(void *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_ebp, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -19,7 +19,7 @@ void ntTcpClient_do_perror_fragment(void *self, uintptr_t arg1, uintptr_t arg2, 
     uintptr_t l_8;
     uint32_t l_4;
 #endif
-    uint32_t eax;
+    uintptr_t eax = 0u;
     uint32_t ecx;
     uintptr_t loc_8;
     uintptr_t t1;
@@ -46,7 +46,7 @@ void ntTcpClient_do_perror_fragment(void *self, uintptr_t arg1, uintptr_t arg2, 
     }
     else
     {
-        eax = (uint32_t)t1;
+        eax = t1;
         ecx = (uint32_t)t1;
         eax = 0xffffffffu;
     }
@@ -57,7 +57,7 @@ void ntTcpClient_do_perror_fragment(void *self, uintptr_t arg1, uintptr_t arg2, 
     *out_sf = 0u;
     *out_of = 0u;
     (perror_fragment(0u), 0u);
-    return;
+    return eax;
 }
 
 #undef l_10
@@ -67,4 +67,4 @@ void ntTcpClient_do_perror_fragment(void *self, uintptr_t arg1, uintptr_t arg2, 
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ntTcpClient_do_perror_fragment(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a4) ntTcpClient_do_perror_fragment((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define ntTcpClient_do_perror_fragment(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a4) ntTcpClient_do_perror_fragment((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

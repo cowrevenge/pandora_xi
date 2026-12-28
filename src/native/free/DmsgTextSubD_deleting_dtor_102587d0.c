@@ -9,7 +9,7 @@ uintptr_t DmsgTextSubD_deleting_dtor(uintptr_t *self, uint32_t arg1, uint32_t in
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;

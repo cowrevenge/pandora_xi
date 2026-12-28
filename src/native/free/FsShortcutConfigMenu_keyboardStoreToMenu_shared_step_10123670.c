@@ -6,7 +6,7 @@ uintptr_t FsShortcutConfigMenu_keyboardStoreToMenu_shared_step(uint32_t arg)
 {
     uint32_t eax = (uint32_t)((int32_t)((int16_t)arg));
     eax = (uint32_t)(eax + (eax * 2u));
-    struct o_10067de0_1 *addr = &g_1036d6b0.a_0[(int32_t)eax];
+    struct o_10064440_0 *addr = &g_1036d6b0.a_0[(int32_t)eax];
     return (eax & 0xFFFFFF00u) | ((uint32_t)addr->f_0);
     return eax;
 }

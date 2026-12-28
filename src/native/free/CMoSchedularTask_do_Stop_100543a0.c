@@ -19,7 +19,7 @@ void CMoSchedularTask_do_Stop(uint32_t pnx_entry, unsigned char *self, uint32_t 
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t pf;
     uint32_t sf;
     uint32_t t1;
@@ -69,7 +69,7 @@ E_100543b5:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-    t4 = (YmAttachments_YmAttachments_are_both_valid(XI_CAST(struct YmAttachments *, esi + 0x30u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = YmAttachments_YmAttachments_are_both_valid(XI_CAST(struct YmAttachments *, esi + 0x30u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -106,7 +106,7 @@ E_100543e0:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-    t10 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, esi), in_edi, edx, esi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t10 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, esi), in_edi, edx, esi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t11 = (*out_edx);
     eax = t10;
     edx = t11;

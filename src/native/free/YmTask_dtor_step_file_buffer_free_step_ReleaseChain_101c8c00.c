@@ -10,16 +10,16 @@ void YmTask_dtor_step_file_buffer_free_step_ReleaseChain(uintptr_t in_edi, uintp
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_1002d680_1 *eax;
+    uintptr_t *eax;
     uintptr_t ecx;
     uintptr_t t1;
     uintptr_t t2;
     if (g_10662f18 != 0)
     {
         eax = g_10662f18;
-        if (eax->a_0[0].f_0 != 0)
+        if ((*eax) != 0)
         {
-            ecx = eax->a_0[0].f_0;
+            ecx = *eax;
             *out_eax = (uintptr_t)eax;
             *out_edx = in_edx;
             t1 = ((XI_AT(-4) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)ecx, in_edi, (*out_edx), in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));

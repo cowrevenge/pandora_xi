@@ -13,7 +13,7 @@ void DmsgText_GetEntryPtr_method(uintptr_t param_1, uint32_t param_2, uintptr_t 
 {
     *out_eax = param_2;
     *out_ecx = param_1;
-    *out_eax = (uintptr_t)((struct o_10156630_2 *)DmsgText_GetEntryPtr(0x0u, 0u, (*out_ecx), (*out_eax), out_edx));
+    *out_eax = (uintptr_t)((struct o_10155ea0_1 *)DmsgText_GetEntryPtr(0x0u, 0u, (*out_ecx), (*out_eax), out_edx));
     return;
 }
 

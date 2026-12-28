@@ -14,8 +14,8 @@ uint32_t format_quest_number(uint32_t pnx_entry, unsigned char *self, uint32_t i
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = (*out_edx);
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -48,7 +48,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     pnx_esp = pnx_sp0_src - 0x10u;
-    t4 = (pol_viewer_api_slot_698_wrapper_wrapper((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (pol_viewer_api_slot_698_wrapper_wrapper((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     if ((int32_t)t4 <= 0)
     {
         edi = t4;

@@ -14,10 +14,10 @@ void menu_windowps_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_18;
     uint32_t loc_1c;
@@ -103,7 +103,7 @@ L_1019a3b1: ;
 E_1019a3b1:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t6 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, ecx), loc_28, loc_24, 0x80808080u, 0u, 0u, ebx, edi, edx, in_esi, in_fswx, ebp, ebx, edi, in_esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t6 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, ecx), loc_28, loc_24, 0x80808080u, 0u, 0u, ebx, edi, edx, in_esi, in_fswx, ebp, ebx, edi, in_esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     eax = t6;
 L_1019a3b6: ;
 E_1019a3b6:
@@ -172,7 +172,7 @@ E_1019a41a:
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t17));
         *out_eax = t17;
         pnx_esp = pnx_sp0_src - 0x1cu;
-    t18 = (uint32_t)(uintptr_t)((FsColorConfirmMenu_OnKeyDown((uint32_t)(uintptr_t)(self), t17, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t18 = (uint32_t)(uintptr_t)((FsColorConfirmMenu_OnKeyDown((uint32_t)(uintptr_t)(self), t17, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
         eax = t18;
 E_1019a42c:
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));

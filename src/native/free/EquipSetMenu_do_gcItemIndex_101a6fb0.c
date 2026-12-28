@@ -27,11 +27,11 @@ void EquipSetMenu_do_gcItemIndex(uintptr_t arg1, uintptr_t in_df, uint32_t in_ea
 #ifdef XI_STACK
 #define l_5c (*(uintptr_t *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(uintptr_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10077ed0_v111 *)(uintptr_t)(xi_my + (-84)))
+#define l_54 (*(struct o_10077ed0_v112 *)(uintptr_t)(xi_my + (-84)))
 #else
     uintptr_t l_5c;
     uintptr_t l_58;
-    struct o_10077ed0_v111 l_54;
+    struct o_10077ed0_v112 l_54;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ecx = 0u;

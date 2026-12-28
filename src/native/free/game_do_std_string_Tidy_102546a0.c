@@ -42,9 +42,9 @@ void game_do_std_string_Tidy(uint32_t pnx_entry, struct o_102546a0_1 *self, uint
     struct o_102546a0_v60 *t1;
     uint32_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
-    struct o_10003710_v50 *t6;
+    struct o_10003710_v53 *t6;
     struct o_10003710_t3 *t7;
     uint32_t t8;
     switch (pnx_entry)
@@ -229,7 +229,7 @@ E_102546c4:;
     edi = (uintptr_t)((struct o_102546a0_v97 *)ebx);
 L_102546cd:;
 E_102546cd:;
-    t4 = ((XI_AT(-24) std_string_Tidy((uintptr_t)((struct o_102546a0_v62 *)edi), 1u, eax, edx)), 0u);
+    t4 = (XI_AT(-24) std_string_Tidy((uintptr_t)((struct o_102546a0_v62 *)edi), 1u, eax, edx));
     t5 = (*out_edx);
     if ((uintptr_t)((((struct o_102546a0_v62 *)edi) + (1))) != ebp)
     {
@@ -262,7 +262,7 @@ E_102546ec:;
     ecx = (uintptr_t)(((uint32_t *)ecx) + (1));
 L_102546fa:;
 E_102546fa:;
-    self->f_18 = ((struct o_10003710_v50 *)ecx);
+    self->f_18 = ((struct o_10003710_v53 *)ecx);
     t7 = self->f_28;
     if (1u)
     {

@@ -95,7 +95,7 @@ E_10004f2e:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t3 = (fn_10004ee0(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (fn_10004ee0(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 == 0u)
@@ -150,7 +150,7 @@ E_10004f69:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t11 = (fn_10004ee0(t10, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t11 = (fn_10004ee0(t10, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if (t11 == 0u)
@@ -204,7 +204,7 @@ E_10004fad:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t19 = (fn_10004ee0(t18, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t19 = (fn_10004ee0(t18, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t20 = (*out_ecx);
     t21 = (*out_edx);
     if (t19 == 0u)

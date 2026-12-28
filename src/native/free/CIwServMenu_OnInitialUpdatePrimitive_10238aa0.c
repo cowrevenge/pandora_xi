@@ -75,7 +75,7 @@ L_10238ac4: ;
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-8), (uint32_t)((XI_GLOBAL(uint32_t, 0x103879d8u))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     t9 = (XI_GLOBAL(uint32_t, 0x103879d8u));
-    t10 = (CTkMenuMng_fn_101602f0(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, 1u, 1u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = CTkMenuMng_fn_101602f0(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, 1u, 1u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t11 = xi_ld32(pnx_sp0 + (-4));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t11));
     t12 = xi_ld32(pnx_sp0 + (-8));

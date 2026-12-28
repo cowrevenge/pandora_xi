@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoProcessor_fn_1006f730_1006f730.h"
 
-void CMoProcessor_fn_1006f730(struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *arg2, uint32_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t CMoProcessor_fn_1006f730(struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *arg2, uint32_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -11,7 +11,7 @@ void CMoProcessor_fn_1006f730(struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *ar
     double d5;
     double d6;
     double d7;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     double x0;
     d1 = (double)arg2->f_4;
     d2 = (double)arg2->f_8;
@@ -30,9 +30,9 @@ void CMoProcessor_fn_1006f730(struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *ar
     arg1->f_4 = (float)((float)d6);
     d7 = xi_fr(pnx_fcw, d4 * ((double)arg2->f_8));
     arg1->f_8 = (float)((float)d7);
-    return;
+    return eax;
 L_1006f784:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -4,7 +4,7 @@
 #include "CTkItemData_GetItemDataMenber_1015b9e0.h"
 #include "XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step_100936c0.h"
 
-void XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber(struct XiAtelBuff *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber(struct XiAtelBuff *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -14,8 +14,8 @@ void XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber(struct XiAtelBuff *self, 
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
+uint32_t eax = 0u;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -47,5 +47,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             }
         }
     }
-    return;
+    return (uint32_t)(eax);
 }

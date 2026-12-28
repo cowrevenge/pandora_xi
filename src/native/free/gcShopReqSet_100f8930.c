@@ -14,7 +14,7 @@ uint32_t gcShopReqSet(void *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -45,7 +45,7 @@ L_100f8958:;
     *out_edx = edx;
     return (uint32_t)eax & 0xffffff00u;
 L_100f895c:;
-    ((struct o_100f8930_v14 *)eax)->f_6 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100f8930_v15 *)eax)->f_6 = (uint8_t)((uint8_t)arg1);
     *out_eax = eax;
     *out_edx = edx;
     t4 = XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)8u, (uintptr_t)0u);

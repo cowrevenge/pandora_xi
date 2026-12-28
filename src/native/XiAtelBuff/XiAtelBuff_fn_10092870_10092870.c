@@ -3,14 +3,14 @@
 #include "XiAtelBuff_fn_10092870_10092870.h"
 #include "CXiSkeletonActor_ReleaseListEntriesMatching_100d44b0.h"
 
-void XiAtelBuff_fn_10092870(struct XiAtelBuff *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t XiAtelBuff_fn_10092870(struct XiAtelBuff *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_8;
     uint32_t t1;
     uint32_t t2;
@@ -54,7 +54,7 @@ L_100928a5: ;
         xi_st32(XI_PTR(unsigned char *, t3) + (2008), (uint32_t)(0x20202020u));
         eax = t2;
     }
-    return;
+    return (uint32_t)(eax);
 L_1009288a: ;
     if (eax != 1u) goto L_10092893;
     loc_8 = 8u;

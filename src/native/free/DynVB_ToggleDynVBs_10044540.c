@@ -32,7 +32,7 @@ void DynVB_ToggleDynVBs(uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
     if (g_1047bba4 != 0)
     {
         ecx = (uintptr_t)g_1047bba4;
-        t3 = (DynVBCtor_ToggleByte45((struct o_10043dd0_0 *)((struct o_10044490_v2 *)ecx)), 0u);
+        t3 = (DynVBCtor_ToggleByte45((struct o_10043dd0_0 *)((struct o_10044490_v10 *)ecx)), 0u);
         t4 = (uint32_t)(*out_edx);
         eax = t3;
         edx = t4;
@@ -48,7 +48,7 @@ void DynVB_ToggleDynVBs(uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
     if (g_1047bbac != 0)
     {
         ecx = (uintptr_t)g_1047bbac;
-        t7 = (DynVBCtor_ToggleByte45((struct o_10043dd0_0 *)((struct o_10044490_v2 *)ecx)), 0u);
+        t7 = (DynVBCtor_ToggleByte45((struct o_10043dd0_0 *)((struct o_10044490_v10 *)ecx)), 0u);
         t8 = (uint32_t)(*out_edx);
         eax = t7;
         edx = t8;

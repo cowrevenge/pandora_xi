@@ -23,28 +23,28 @@ uintptr_t FDtNode_addSlot(struct o_101114d0_0 *self, uintptr_t arg1, uintptr_t a
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     struct o_101114d0_t3 *t3;
     uint32_t t4;
     uintptr_t t5;
-    struct o_101114d0_v27 *t6;
-    struct o_101114d0_v35 *t7;
+    struct o_101114d0_v29 *t6;
+    struct o_101114d0_v38 *t7;
     if (arg1 == 0)
     {
         goto L_10111563;
     }
     *out_eax = in_eax;
-    t1 = ((XI_AT(-8) FDtDataSet_fn_101085e0(0x5cu, 0u, 0u, edi, 0u, out_eax, out_ecx, out_edx)), 0u);
+    t1 = ((XI_AT(-8) FDtDataSet_fn_101085e0(0x5cu, 0u, 0u, edi, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
     t2 = (uint32_t)(*out_edx);
-    if (t1 == 0u)
+    if (t1 == 0)
     {
         goto L_10111522;
     }
     eax = t1;
     edx = t2;
     *out_edx = (uint32_t)edx;
-    t3 = (FDtNode_createSlot(-24, eax, arg1, arg2, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), (struct o_101114d0_t3 *)0);
+    t3 = (FDtNode_createSlot(-24, eax, arg1, arg2, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), ((struct o_101114d0_t3 *)(*out_eax)));
     t4 = (uint32_t)(*out_ecx);
     t5 = (*out_edx);
     if (t3 == 0)
@@ -58,7 +58,7 @@ uintptr_t FDtNode_addSlot(struct o_101114d0_0 *self, uintptr_t arg1, uintptr_t a
         edx = t5;
         edi = (uintptr_t)t3;
         *out_eax = eax;
-        t6 = ((XI_AT(-20) FDtDataSet_fn_101085e0(0xcu, 0u, 0u, (uintptr_t)((struct o_101114d0_t3 *)edi), 0u, out_eax, out_ecx, out_edx)), (struct o_101114d0_v27 *)0);
+        t6 = ((XI_AT(-20) FDtDataSet_fn_101085e0(0xcu, 0u, 0u, (uintptr_t)((struct o_101114d0_t3 *)edi), 0u, out_eax, out_ecx, out_edx)), ((struct o_101114d0_v29 *)(*out_eax)));
         if (t6 == 0)
         {
             eax = 0u;
@@ -66,22 +66,22 @@ uintptr_t FDtNode_addSlot(struct o_101114d0_0 *self, uintptr_t arg1, uintptr_t a
         else
         {
             eax = (uintptr_t)t6;
-            ((struct o_101114d0_v27 *)eax)->f_0 = (struct o_n7139 *)((struct o_101114d0_t3 *)edi);
-            ((struct o_101114d0_v27 *)eax)->f_8 = 0;
-            ((struct o_101114d0_v27 *)eax)->f_4 = 0u;
+            ((struct o_101114d0_v29 *)eax)->f_0 = (struct o_n7157 *)((struct o_101114d0_t3 *)edi);
+            ((struct o_101114d0_v29 *)eax)->f_8 = 0;
+            ((struct o_101114d0_v29 *)eax)->f_4 = 0u;
         }
         t7 = self->f_3c;
-        ((struct o_101114d0_v33 *)eax)->f_8 = (struct o_1010b690_v0 *)(&self->f_38);
-        ((struct o_101114d0_v33 *)eax)->f_4 = (uintptr_t)t7;
+        ((struct o_101114d0_v36 *)eax)->f_8 = (struct o_1010b690_v0 *)(&self->f_38);
+        ((struct o_101114d0_v36 *)eax)->f_4 = (uintptr_t)t7;
         if (t7 != 0)
         {
             ecx = (uintptr_t)t7;
-            ((struct o_101114d0_v35 *)ecx)->f_8 = (struct o_n7140 *)((struct o_101114d0_v33 *)eax);
+            ((struct o_101114d0_v38 *)ecx)->f_8 = (struct o_n7158 *)((struct o_101114d0_v36 *)eax);
         }
-        if (((struct o_101114d0_v33 *)eax)->f_8 != 0)
+        if (((struct o_101114d0_v36 *)eax)->f_8 != 0)
         {
-            ecx = (uintptr_t)((struct o_101114d0_v33 *)eax)->f_8;
-            ((struct o_1010b690_v0 *)ecx)->f_4 = (uintptr_t)((struct o_101114d0_v33 *)eax);
+            ecx = (uintptr_t)((struct o_101114d0_v36 *)eax)->f_8;
+            ((struct o_1010b690_v0 *)ecx)->f_4 = (uintptr_t)((struct o_101114d0_v36 *)eax);
         }
         self->f_2a = (uint16_t)((uint16_t)(self->f_2a + 1u));
         if ((uint32_t)arg1 > (uint32_t)self->f_20)

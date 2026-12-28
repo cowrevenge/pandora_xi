@@ -13,7 +13,7 @@ void YmParentTask_Link(struct o_100747d0_0 *self, struct o_100747d0_1 *in_edx, u
     ecx = ((struct o_10060990_3 *)arg_0x4);
     self->f_10 = (uintptr_t)ecx;
     arg_0x4 = (uintptr_t)self;
-    CMoTask_Clone_shared_step((struct o_10074850_0 *)ecx, (struct o_100747f0_v27 *)in_edx);
+    CMoTask_Clone_shared_step((struct o_10074850_0 *)ecx, (struct o_100747f0_v29 *)in_edx);
     return;
     return;
 L_100747e6:;

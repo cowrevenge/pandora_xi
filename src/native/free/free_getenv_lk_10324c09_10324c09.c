@@ -18,7 +18,7 @@ uintptr_t free_getenv_lk_10324c09(void *self, uintptr_t arg1, uintptr_t in_eax, 
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
     uintptr_t esi;
     uint32_t t1;
@@ -77,11 +77,11 @@ L_10324c3a:;
     edx = t5;
     edi = t4;
 L_10324c4b:;
-    if ((*((struct o_n7372 **)esi)) == 0)
+    if ((*((struct o_n7400 **)esi)) == 0)
     {
         goto L_10324c80;
     }
-    eax = (uintptr_t)(*((struct o_n7372 **)esi));
+    eax = (uintptr_t)(*((struct o_n7400 **)esi));
     *out_edx = edx;
     t6 = ((uint32_t)fn_10317480(eax, eax, (*out_edx), out_edx));
     t7 = (*out_edx);
@@ -93,11 +93,11 @@ L_10324c4b:;
     }
     ecx = eax;
     edx = t7;
-    if ((*((struct o_n7372 **)esi))->a_0[(int32_t)((uint32_t)edi)] != 0x3du)
+    if ((*((struct o_n7400 **)esi))->a_0[(int32_t)((uint32_t)edi)] != 0x3du)
     {
         goto L_10324c73;
     }
-    eax = (uintptr_t)(*((struct o_n7372 **)esi));
+    eax = (uintptr_t)(*((struct o_n7400 **)esi));
     *out_ecx = ecx;
     *out_edx = edx;
     t8 = (XI_AT(-36) free_mbsnbicoll_103265f8((void *)(*out_ecx), eax, arg1, edi, eax, edx, &pnx_callee_eax, out_edx));
@@ -111,10 +111,10 @@ L_10324c4b:;
     ecx = t9;
     edx = t10;
 L_10324c73:;
-    esi = (uintptr_t)(((struct o_n7372 **)esi) + (1));
+    esi = (uintptr_t)(((struct o_n7400 **)esi) + (1));
     goto L_10324c4b;
 L_10324c78:;
-    eax = (uintptr_t)(&(*((struct o_n7372 **)esi))->a_1[(int32_t)((uint32_t)edi)]);
+    eax = (uintptr_t)(&(*((struct o_n7400 **)esi))->a_1[(int32_t)((uint32_t)edi)]);
 L_10324c82:;
     *out_edx = edx;
     return eax;

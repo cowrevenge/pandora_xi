@@ -22,7 +22,7 @@ uint32_t YNCallBack_do_ctor_a_wrapper(struct o_100255c0_10 *arg0, uintptr_t arg1
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = (uintptr_t)arg3;
     *out_edx = arg1;
-    *out_eax = (YNCallBack_do_ctor_a(-16, 0x0u, (uintptr_t)arg0, arg1, arg2, (uintptr_t)arg3, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    *out_eax = (YNCallBack_do_ctor_a(-16, 0x0u, (uintptr_t)arg0, arg1, arg2, (uintptr_t)arg3, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
     return (uint32_t)(*out_eax);
     return 0u;
 }

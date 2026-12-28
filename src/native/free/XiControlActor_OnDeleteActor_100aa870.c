@@ -5,9 +5,9 @@
 /* not converted yet: XiActorHandle_SetActor */
 #ifdef XI_JUDGE32
 #include "XiActorHandle_SetActor_100814f0.h"
-#define XiActorHandle_SetActor(a0, a1, a2, a3) (XiActorHandle_SetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#define XiActorHandle_SetActor(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(XiActorHandle_SetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
 #else
-extern void XiActorHandle_SetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t XiActorHandle_SetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
 /* not converted yet: XiActorHandle_GetActor */
 #ifdef XI_JUDGE32
@@ -33,12 +33,12 @@ extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr
 extern uintptr_t ActorHandle_ResolveObject(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define ActorHandle_ResolveObject(sp, ...) (ActorHandle_ResolveObject)(__VA_ARGS__)
 #endif
-void XiControlActor_OnDeleteActor(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
+uintptr_t XiControlActor_OnDeleteActor(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t eax = 0u;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -69,7 +69,7 @@ void XiControlActor_OnDeleteActor(uintptr_t arg1, uintptr_t in_edx, uintptr_t *o
         edx = t5;
         (XiActorHandle_SetActor((uintptr_t)(&g_10487f58), 0u, edx, out_edx), 0u);
     }
-    return;
+    return eax;
 }
 
 #undef XiActorHandle_SetActor
@@ -77,4 +77,4 @@ void XiControlActor_OnDeleteActor(uintptr_t arg1, uintptr_t in_edx, uintptr_t *o
 #undef ActorHandle_ResolveObject
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiControlActor_OnDeleteActor(a0, a1, a2, a3) (XI_SP(a2) XiControlActor_OnDeleteActor((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))
+#define XiControlActor_OnDeleteActor(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) XiControlActor_OnDeleteActor((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

@@ -15,7 +15,7 @@
 extern void KzObject_KzObject_play_motion_with_sound(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define KzObject_KzObject_play_motion_with_sound(sp, ...) (KzObject_KzObject_play_motion_with_sound)(__VA_ARGS__)
 #endif
-uintptr_t XiSkeletonActor_get_member_ptr_for_SetAttack_wrapper(uint32_t arg0, struct o_10003710_v50 *arg1, uintptr_t arg2, uint32_t edx, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ecx)
+uintptr_t XiSkeletonActor_get_member_ptr_for_SetAttack_wrapper(uint32_t arg0, struct o_10003710_v53 *arg1, uintptr_t arg2, uint32_t edx, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -23,7 +23,7 @@ uintptr_t XiSkeletonActor_get_member_ptr_for_SetAttack_wrapper(uint32_t arg0, st
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((*out_ecx), out_eax), 0u);
+    *out_eax = (uintptr_t)(XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((*out_ecx), out_eax), ((uint32_t *)(*out_eax)));
     uint32_t ecx = *((uint32_t *)(*out_eax));
     if (ecx == 0u)
     {
@@ -32,7 +32,7 @@ uintptr_t XiSkeletonActor_get_member_ptr_for_SetAttack_wrapper(uint32_t arg0, st
     uintptr_t eax = arg2;
     arg_0xc = eax;
     *out_eax = eax;
-    uint32_t result = (KzObject_KzObject_play_motion_with_sound(-16, (*out_ecx), arg0, (uintptr_t)arg1, arg2, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, arg0, (uintptr_t)arg1, arg2), 0u);
+    uintptr_t result = (KzObject_KzObject_play_motion_with_sound(-16, (*out_ecx), arg0, (uintptr_t)arg1, arg2, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, arg0, (uintptr_t)arg1, arg2), (uint32_t)(*out_eax));
     return result;
     return eax;
 }
@@ -40,4 +40,4 @@ uintptr_t XiSkeletonActor_get_member_ptr_for_SetAttack_wrapper(uint32_t arg0, st
 #undef KzObject_KzObject_play_motion_with_sound
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_get_member_ptr_for_SetAttack_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) XiSkeletonActor_get_member_ptr_for_SetAttack_wrapper((a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))
+#define XiSkeletonActor_get_member_ptr_for_SetAttack_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) XiSkeletonActor_get_member_ptr_for_SetAttack_wrapper((a0), (struct o_10003710_v53 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

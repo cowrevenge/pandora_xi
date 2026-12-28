@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_jpeg_idct_4x4_1030aaf8.h"
 
-void D3DX_jpeg_idct_4x4(uint32_t *arg4, uint32_t arg5, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uint32_t arg_0xc, uintptr_t *out_edx)
+uintptr_t D3DX_jpeg_idct_4x4(uint32_t *arg4, uint32_t arg5, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uint32_t arg_0xc, uintptr_t *out_edx)
 {
     uint32_t l_a8;
     uint32_t l_a4;
@@ -18,7 +18,7 @@ void D3DX_jpeg_idct_4x4(uint32_t *arg4, uint32_t arg5, uint32_t in_ebp, uint32_t
     uint32_t l_4;
     struct o_1002d9a0_2 a_c;
     *(uint32_t *)((unsigned char *)&a_c + 0) = arg_0xc;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
@@ -224,8 +224,8 @@ L_1030accb:;
         goto L_1030accb;
     }
     *out_edx = (uintptr_t)((uint8_t *)edx);
-    return;
+    return (uintptr_t)((struct o_1005e2a0_0 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_jpeg_idct_4x4(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) D3DX_jpeg_idct_4x4((uint32_t *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t *)(uintptr_t)(a10))
+#define D3DX_jpeg_idct_4x4(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)D3DX_jpeg_idct_4x4((uint32_t *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t *)(uintptr_t)(a10)))

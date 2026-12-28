@@ -24,10 +24,10 @@ void NpcChoiceListMenu_begin(struct o_1014df50_0 *param_1, struct o_100a29f0_2 *
     *out_esi = (*out_ecx);
     uint16_t uVar1;
     uintptr_t iVar2;
-    *out_eax = (menu_query_fn_1014def0(-4, (uintptr_t)param_1, 0u, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (uint32_t)(*out_eax));
+    *out_eax = (menu_query_fn_1014def0(-4, (uintptr_t)param_1, 0u, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (*out_eax));
     uVar1 = CTkMsgWinData_fn_101284f0((uintptr_t)param_2, (uintptr_t)(&param_1->p_38), 0x80, 0, 0, 0u, &pnx_callee_ecx);
     param_1->f_36 = (uint16_t)uVar1;
-    iVar2 = XI_CALL_AT(0, (uintptr_t)c_1011d010, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)(*out_ecx), (uintptr_t)(*out_edx), 1u, (uintptr_t)param_2);
+    iVar2 = XI_CALL_AT(0, (uintptr_t)c_1011d010, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)(*out_ecx), (uintptr_t)(*out_edx), 1u, (uintptr_t)param_2);
     if (((int16_t)param_1->f_34) < (uint32_t)iVar2)
     {
         param_1->f_34 = (uint16_t)((short)iVar2);

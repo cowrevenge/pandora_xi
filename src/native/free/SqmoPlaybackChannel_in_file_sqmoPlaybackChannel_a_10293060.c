@@ -19,7 +19,7 @@ void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_a(uint32_t arg1, uint32_t i
 double d4;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;

@@ -7,8 +7,8 @@
 void XiDateTime_XiDateTime_call_helper(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t uVar1;
-    uVar1 = XiDateTime_GetTotalDays((struct o_100741e0_1 *)((struct x_XiDateTime *)(*out_ecx)));
-    (XiDateTime_XiDateTime_split_game_time((struct o_100741e0_1 *)(&g_1065cb1c), uVar1), 0u);
+    uVar1 = XiDateTime_GetTotalDays((struct o_1018bd30_0 *)((struct x_XiDateTime *)(*out_ecx)));
+    (XiDateTime_XiDateTime_split_game_time((struct o_1018bd30_0 *)(&g_1065cb1c), uVar1), 0u);
     return;
 }
 

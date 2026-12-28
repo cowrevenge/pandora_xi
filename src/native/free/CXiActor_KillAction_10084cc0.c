@@ -112,7 +112,7 @@ L_10084d29: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t8 = (uint32_t)(uintptr_t)((Scheduler_Kill(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)(self), arg2, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t8 = (uint32_t)(uintptr_t)(Scheduler_Kill(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)(self), arg2, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
     t9 = (*out_edx);
     eax = t8;
     edx = t9;

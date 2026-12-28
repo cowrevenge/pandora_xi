@@ -6,7 +6,7 @@
 #include "CTkMenuCtrlData_SetCursol_10118db0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -14,7 +14,7 @@ void CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 double d14;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -188,7 +188,7 @@ E_1013a672:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 L_1013a67f: ;
 E_1013a67f:
     if ((int8_t)ecx >= 1) goto L_1013a6b1;
@@ -199,7 +199,7 @@ E_1013a684:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 L_1013a692: ;
 E_1013a692:
     t22 = xi_ld32(self + (8));
@@ -228,5 +228,5 @@ E_1013a6b1:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

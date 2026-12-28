@@ -126,7 +126,7 @@ E_1009e8d0:
     *out_ecx = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t2 = (spell_id_is_valid(t1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (spell_id_is_valid(t1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((uint8_t)t2 != 0u)
@@ -151,7 +151,7 @@ E_1009e904:
     *out_ecx = ecx;
     *out_edx = t5;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t6 = (spell_id_is_valid(t5, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t6 = (spell_id_is_valid(t5, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if ((uint8_t)t6 != 0u)
@@ -378,7 +378,7 @@ E_1009ea71:
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     *out_edx = t32;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t33 = (MessageFilter(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t32, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), edi, in_esi, ebp, in_ebx, edi, in_esi, (pnx_esp - 0x18u), t32, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t33 = (MessageFilter(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t32, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), edi, in_esi, ebp, in_ebx, edi, in_esi, (pnx_esp - 0x18u), t32, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t34 = (*out_ecx);
     t35 = (*out_edx);
     if ((uint8_t)t33 != 0u)
@@ -450,7 +450,7 @@ E_1009eaf0:
             xi_st32(pnx_sp0 + (-60), (uint32_t)(edi));
             xi_st32(pnx_sp0 + (-64), (uint32_t)(0x10487f04u));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-            t45 = (XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, ecx), 0x10487f04u, edi, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), loc_30, 0u, eax, edx, eax, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t45 = XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, ecx), 0x10487f04u, edi, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), loc_30, 0u, eax, edx, eax, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t46 = (*out_edx);
             eax = t45;
             edx = t46;

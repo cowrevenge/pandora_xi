@@ -193,7 +193,7 @@ E_100faa98:
     *out_edx = edx;
     t8 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     pnx_esp = pnx_sp0_src - 0x271cu;
-    t9 = (call_return_constant_indirect((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t9 = (call_return_constant_indirect((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     eax = t9;

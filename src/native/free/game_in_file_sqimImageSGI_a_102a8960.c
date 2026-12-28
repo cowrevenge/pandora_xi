@@ -74,7 +74,7 @@ uintptr_t game_in_file_sqimImageSGI_a(void *self, struct o_102a8960_1 *arg2, uin
     uintptr_t t4;
     uintptr_t t40;
     uint32_t t5;
-    struct o_10003710_v50 *t6;
+    struct o_10003710_v53 *t6;
     uint32_t t7;
     uint32_t t8;
     uintptr_t t9;
@@ -97,7 +97,7 @@ uintptr_t game_in_file_sqimImageSGI_a(void *self, struct o_102a8960_1 *arg2, uin
         t5 = (uint32_t)(*out_edx);
         arg2->f_20 = t3;
         *out_edx = t5;
-        t6 = ((struct o_10003710_v50 *)sqMemPoolAlloc(-48, 0x0u, 1u, t1, (uintptr_t)(&g_103be560), 0xa9u, in_df, in_ebp, in_ebx, edi, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t6 = ((struct o_10003710_v53 *)sqMemPoolAlloc(-48, 0x0u, 1u, t1, (uintptr_t)(&g_103be560), 0xa9u, in_df, in_ebp, in_ebx, edi, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t7 = (uint32_t)(*out_edx);
         t8 = (uint32_t)arg2->f_20;
         arg2->f_24 = t6;

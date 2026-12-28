@@ -10,7 +10,7 @@ uint32_t FDtXi_fn_10114120(uint32_t pnx_entry, struct FDtXi *self, uint32_t arg1
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -167,7 +167,7 @@ E_101141b1:
                         *out_ebx = ebx;
                         *out_eax = eax;
                         pnx_esp = pnx_sp0_src - 0x18u;
-                        t6 = (fn_10312eed(XI_CAST(unsigned char *, ecx), eax, ebp, ebx, 0u, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t6 = (fn_10312eed(XI_CAST(unsigned char *, ecx), eax, ebp, ebx, 0u, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                         t7 = (*out_edx);
                         eax = t6;
                         edx = t7;
@@ -239,7 +239,7 @@ E_10114225:
                 *out_ebx = in_ebx;
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0x14u;
-                t16 = (fn_10312eed(XI_CAST(unsigned char *, ecx), eax, ebp, ebx, 0u, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t16 = (fn_10312eed(XI_CAST(unsigned char *, ecx), eax, ebp, ebx, 0u, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t17 = (*out_ecx);
                 t18 = (*out_edx);
                 eax = t16;

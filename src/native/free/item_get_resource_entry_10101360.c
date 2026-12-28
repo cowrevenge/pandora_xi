@@ -66,7 +66,7 @@ uintptr_t item_get_resource_entry(struct o_10101360_0 *arg1, uintptr_t in_esi, u
     {
         eax = t6;
         edx = (t6 >> 0x12u) & 0x1fu;
-        t7 = ((struct o_n8560 *)&((struct o_10101360_v25 *)ebp)->a_0[(int32_t)((eax >> 0x1au) & 3u)])->a_0[(int32_t)edx] - ((uint16_t)(eax >> 2u));
+        t7 = ((struct o_n8608 *)&((struct o_10101360_v25 *)ebp)->a_0[(int32_t)((eax >> 0x1au) & 3u)])->a_0[(int32_t)edx] - ((uint16_t)(eax >> 2u));
         arg1->f_13c = t7;
     }
     else
@@ -80,11 +80,11 @@ uintptr_t item_get_resource_entry(struct o_10101360_0 *arg1, uintptr_t in_esi, u
         arg_0x8 = (uintptr_t)(&arg1->a_144[0]);
         edi = 0u;
     L_10101417:;
-        if (((struct o_n8561 *)&((struct o_10101360_v25 *)ebp)->a_80[(int32_t)((uint32_t)((int16_t)((struct o_10101360_v20 *)esi)->f_8))])->a_0[(int32_t)edi] == 0u)
+        if (((struct o_n8609 *)&((struct o_10101360_v25 *)ebp)->a_80[(int32_t)((uint32_t)((int16_t)((struct o_10101360_v20 *)esi)->f_8))])->a_0[(int32_t)edi] == 0u)
         {
             goto L_1010145f;
         }
-        eax = ((edi + (((uint32_t)((int16_t)((struct o_10101360_v20 *)esi)->f_8)) * 6u)) & 0xffff0000u) | ((struct o_n8561 *)&((struct o_10101360_v25 *)ebp)->a_80[(int32_t)((uint32_t)((int16_t)((struct o_10101360_v20 *)esi)->f_8))])->a_0[(int32_t)edi];
+        eax = ((edi + (((uint32_t)((int16_t)((struct o_10101360_v20 *)esi)->f_8)) * 6u)) & 0xffff0000u) | ((struct o_n8609 *)&((struct o_10101360_v25 *)ebp)->a_80[(int32_t)((uint32_t)((int16_t)((struct o_10101360_v20 *)esi)->f_8))])->a_0[(int32_t)edi];
         t9 = &((struct o_10101360_v25 *)ebp)->a_3080[(int32_t)((uint32_t)((int16_t)eax))];
         *out_esi = (uintptr_t)((struct o_10101360_v20 *)esi);
         *out_eax = (uintptr_t)t9;

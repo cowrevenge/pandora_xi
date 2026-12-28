@@ -2,11 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_1023f450_1023f450.h"
 
-void fn_1023f450(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df)
+uint32_t fn_1023f450(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df)
 {
 unsigned af;
     unsigned cf;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     unsigned of;
@@ -54,7 +54,7 @@ L_1023f485: ;
     xi_st8(XI_PTR(unsigned char *, arg1) + (7), (uint8_t)(0x2eu));
     xi_st8(XI_PTR(unsigned char *, arg1) + (8), (uint8_t)(0x2eu));
     xi_st8(XI_PTR(unsigned char *, arg1) + (9), (uint8_t)(0u));
-    return;
+    return (uint32_t)(eax);
 L_1023f4a8: ;
     edi = arg1;
     eax = 0u;
@@ -73,5 +73,5 @@ L_1023f4a8: ;
         xi_st8(XI_PTR(unsigned char *, arg1) + (8), (uint8_t)(0x2eu));
     }
 L_1023f4c5: ;
-    return;
+    return (uint32_t)(eax);
 }

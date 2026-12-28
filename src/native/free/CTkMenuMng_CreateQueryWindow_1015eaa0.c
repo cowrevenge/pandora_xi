@@ -36,7 +36,7 @@ void CTkMenuMng_CreateQueryWindow(void *param_1, uintptr_t in_ebx, uintptr_t in_
     *out_esi = (*out_ecx);
     *out_eax = query_window_get_or_create(-4, (uintptr_t)param_1, (*out_eax), (*out_edx), out_edx);
     *out_eax = CTkMenuMng_CreateDrawMenu(-16, 0x0u, 0u, in_esi, (uintptr_t)(&g_103762b0), 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (uintptr_t)(&g_103762b0), 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_103762b0), 1u, 0u);
-    *out_eax = (uintptr_t)g_1057845c;
+    *out_eax = g_1057845c;
     return;
 }
 

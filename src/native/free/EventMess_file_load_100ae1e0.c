@@ -47,7 +47,7 @@ void EventMess_file_load(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in_eax, u
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
-    uint32_t t13;
+    uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
     uint32_t t16;
@@ -240,7 +240,7 @@ E_100ae284:;
     t12 = g_10662dcc;
     g_104897f0 = t10;
     *out_edx = t11;
-    t13 = ((XI_AT(-72) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)t12, edi, 0u, (uintptr_t)(&g_104896e4), (uintptr_t)c_100ae2d0, 0u, (uintptr_t)c_100ae2d0, 0u)), 0u);
+    t13 = (XI_AT(-72) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)t12, edi, 0u, (uintptr_t)(&g_104896e4), (uintptr_t)c_100ae2d0, 0u, (uintptr_t)c_100ae2d0, 0u));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if (((int32_t)t13) >= 0)

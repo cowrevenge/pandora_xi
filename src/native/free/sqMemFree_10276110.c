@@ -59,7 +59,7 @@ L_1027617e: ;
     *out_eax = eax;
     *out_edx = arg1;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t1 = (SqMem_ClassifyBlock(arg1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (SqMem_ClassifyBlock(arg1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -76,7 +76,7 @@ L_1027617e: ;
     t5 = (*out_ecx);
     t6 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0xcu;
-    *out_eax = (SqMem_HexDump(arg1 - 0x10u, 0x100u, ebx, edi, t6, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (SqMem_HexDump(arg1 - 0x10u, 0x100u, ebx, edi, t6, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     return 0u;
 L_102761ba: ;
     t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (-12));
@@ -114,7 +114,7 @@ L_10276209: ;
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xcu;
-            t11 = (SqMem_GetPayloadEnd(edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t11 = (SqMem_GetPayloadEnd(edx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t12 = (*out_ecx);
             t13 = (*out_edx);
             if (t11 >= esi)
@@ -136,7 +136,7 @@ L_10276216: ;
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t16 = (SqMem_GetPayloadEnd(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t16 = (SqMem_GetPayloadEnd(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t17 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(0xeeeeeeeeu));
             xi_st32(XI_PTR(unsigned char *, eax) + (4), (uint32_t)(0xeeeeeeeeu));
@@ -161,7 +161,7 @@ L_1027625b: ;
             *out_eax = eax;
             *out_ecx = ecx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t18 = (SqMem_GetPayloadEnd(edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t18 = (SqMem_GetPayloadEnd(edx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t19 = (*out_ecx);
             if (t18 < xi_ld32(XI_PTR(unsigned char *, ebx) + (88)))
             {

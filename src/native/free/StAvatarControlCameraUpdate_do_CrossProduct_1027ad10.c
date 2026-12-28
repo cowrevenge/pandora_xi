@@ -250,7 +250,7 @@ E_1027ae02:
             xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-            t26 = (SqVec_SetXyz((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, 0u, 0x3f800000u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t26 = (SqVec_SetXyz((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, 0u, 0x3f800000u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             eax = t26;
 E_1027ae15: ;
         }

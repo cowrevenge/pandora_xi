@@ -8,7 +8,7 @@
 #include "XiTextInputContext_getString_101c5e50.h"
 #include "XiTextInputManager_doKeydown_101c6920.h"
 
-void CTkStringDlg_SendOpe(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkStringDlg_SendOpe(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -17,7 +17,7 @@ void CTkStringDlg_SendOpe(unsigned char *self, uint32_t in_df, uint32_t in_ebp, 
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -47,7 +47,7 @@ uint32_t eax;
     case 0x1014f697u: goto L_1014f697;
     default: XI_TRAP(0x1014f53au, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_1014f541: ;
     if (xi_ld8(self + (356)) != 0u)
     {
@@ -80,8 +80,8 @@ L_1014f69f: ;
     arg_0x4 = (uint32_t)(eax);
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = edx;
-    CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), arg_0x4, arg_0x8, edx, (uint32_t *)(uintptr_t)(out_edx)); return;
-    return;
+    return (uint32_t)(CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), arg_0x4, arg_0x8, edx, (uint32_t *)(uintptr_t)(out_edx)));
+    return 0u;
 L_1014f577: ;
     if (xi_ld8(self + (356)) != 0u)
     {
@@ -199,5 +199,5 @@ L_1014f680: ;
     }
     goto L_1014f68e;
 L_1014f6c5: ;
-    return;
+    return (uint32_t)(eax);
 }

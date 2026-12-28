@@ -4,13 +4,13 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "XiEvent_open_map_for_actor_101f78e0.h"
 
-void XiEvent_open_mapframe_menu(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiEvent_open_mapframe_menu(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     if ((XI_GLOBAL(uint32_t, 0x10663888u)) != 0u)
@@ -49,5 +49,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 ;
     }
 L_100b25ec: ;
-    return;
+    return (uint32_t)(eax);
 }

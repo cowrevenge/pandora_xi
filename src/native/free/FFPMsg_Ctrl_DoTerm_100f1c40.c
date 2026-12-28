@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f1c40 */
 #define XI_TYPED
 #include "FFPMsg_Ctrl_DoTerm_100f1c40.h"
+#include "FFMsg_MsgOperation_dtor_100f2a40.h"
 #include "FFPMsg_Ctrl_DoPause_100f1e70.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: FFMsg_MsgOperation_dtor */
-#ifdef XI_JUDGE32
-#include "FFMsg_MsgOperation_dtor_100f2a40.h"
-#ifdef XI_STACK
-#define FFMsg_MsgOperation_dtor(sp, a0, a1, a2, a4, a5, a6) (FFMsg_MsgOperation_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define FFMsg_MsgOperation_dtor(sp, a0, a1, a2, a4, a5, a6) (FFMsg_MsgOperation_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void FFMsg_MsgOperation_dtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FFMsg_MsgOperation_dtor(sp, ...) (FFMsg_MsgOperation_dtor)(__VA_ARGS__)
-#endif
 /* not converted yet: FFMsg_MsgOperation_DoStep */
 #ifdef XI_JUDGE32
 #include "FFMsg_MsgOperation_DoStep_100f2c80.h"
@@ -46,25 +35,25 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edi = in_edi;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t10;
     struct o_100f1c40_8 *t11;
-    uint32_t t12;
+    uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
     struct o_100f1c40_11 *t15;
     uintptr_t t16;
     struct o_100f1c40_8 *t17;
-    uint32_t t18;
+    uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
     uintptr_t t20;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
     struct o_100f1c40_11 *t9;
@@ -249,7 +238,7 @@ uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uint
     }
 E_100f1c40:;
     *out_edx = in_edx;
-    t1 = (XI_AT(-12) FFPMsg_Ctrl_DoPause(0u, (struct o_100f1e70_1 *)self, in_ebx, edi, (uint32_t)edx, in_esi, (struct o_100f1e70_1 *)edi, (struct o_100f1e70_7 *)in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = (XI_AT(-12) FFPMsg_Ctrl_DoPause(0u, (struct o_100f1e70_1 *)self, in_ebx, edi, edx, in_esi, (struct o_100f1e70_1 *)edi, (struct o_100f1e70_7 *)in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     self->f_7 = (uint8_t)((uint8_t)(self->f_7 + 1u));
@@ -304,7 +293,7 @@ E_100f1c83:;
         *out_ebx = 0u;
         *out_edi = (uintptr_t)((struct o_100f1c40_8 *)edi);
         *out_eax = (uintptr_t)((struct o_100f1c40_11 *)eax);
-        t6 = (FFMsg_MsgOperation_dtor(-16, (uintptr_t)((struct o_100f1c40_8 *)edi), 0u, edx, out_eax, out_ecx, out_edx), 0u);
+        t6 = ((XI_AT(-16) FFMsg_MsgOperation_dtor(((struct o_100f1c40_8 *)edi), 0u, edx, out_eax, out_ecx, out_edx)), (*out_eax));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         t9 = ((struct o_100f1c40_11 *)(XI_AT(-20) operator_delete((uintptr_t)((struct o_100f1c40_8 *)edi), out_eax, out_ecx)));
@@ -322,7 +311,7 @@ E_100f1c9b:;
         *out_ebx = 0u;
         *out_edi = (uintptr_t)((struct o_100f1c40_8 *)edi);
         *out_eax = (uintptr_t)((struct o_100f1c40_11 *)eax);
-        t12 = (FFMsg_MsgOperation_dtor(-16, (uintptr_t)((struct o_100f1c40_8 *)edi), 0u, edx, out_eax, out_ecx, out_edx), 0u);
+        t12 = ((XI_AT(-16) FFMsg_MsgOperation_dtor(((struct o_100f1c40_8 *)edi), 0u, edx, out_eax, out_ecx, out_edx)), (*out_eax));
         t13 = (*out_ecx);
         t14 = (*out_edx);
         t15 = ((struct o_100f1c40_11 *)(XI_AT(-20) operator_delete((uintptr_t)((struct o_100f1c40_8 *)edi), out_eax, out_ecx)));
@@ -340,7 +329,7 @@ E_100f1cb5:;
         *out_ebx = 0u;
         *out_edi = (uintptr_t)((struct o_100f1c40_8 *)edi);
         *out_eax = (uintptr_t)((struct o_100f1c40_11 *)eax);
-        t18 = (FFMsg_MsgOperation_dtor(-16, (uintptr_t)((struct o_100f1c40_8 *)edi), 0u, edx, out_eax, out_ecx, out_edx), 0u);
+        t18 = ((XI_AT(-16) FFMsg_MsgOperation_dtor(((struct o_100f1c40_8 *)edi), 0u, edx, out_eax, out_ecx, out_edx)), (*out_eax));
         t19 = (*out_ecx);
         t20 = (*out_edx);
         (XI_AT(-20) operator_delete((uintptr_t)((struct o_100f1c40_8 *)edi), out_eax, out_ecx));
@@ -373,7 +362,6 @@ E_100f1cf0:;
     return eax;
 }
 
-#undef FFMsg_MsgOperation_dtor
 #undef FFMsg_MsgOperation_DoStep
 #undef l_4
 #undef l_8

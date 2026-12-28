@@ -25,10 +25,10 @@ void FsPs2TextInput_FsPs2TextInput_process_key_input(uint32_t pnx_entry, struct 
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x944u;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_90c;
     uint32_t loc_910;
@@ -308,7 +308,7 @@ E_101b20e0:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x924u);
 
-    t1 = (FsTextInput_get_wordCompletionOn(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (FsTextInput_get_wordCompletionOn(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -326,7 +326,7 @@ E_101b2112:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x924u);
 
-    t3 = (FsTextInput_isInputOn(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (FsTextInput_isInputOn(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
@@ -517,7 +517,7 @@ E_101b2249:
 ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x924u);
 
-    *out_eax = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), xi_ld32(pnx_sp0 + (-2344)), 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), xi_ld32(pnx_sp0 + (-2344)), 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
 E_101b2266:
     self->field_0xf128 = (void *)(uintptr_t)(0u);
 ;
@@ -549,7 +549,7 @@ E_101b2291:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x924u);
 
-    t40 = (WinMain_GetSceneStateByte68((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t40 = (WinMain_GetSceneStateByte68((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t41 = (*out_edx);
     eax = t40;
     edx = t41;
@@ -772,7 +772,7 @@ E_101b2456:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x924u);
 
-    t57 = (TextInputFiles_IsModeThree(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t57 = (TextInputFiles_IsModeThree(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t58 = (*out_edx);
     eax = t57;
     edx = t58;
@@ -811,7 +811,7 @@ E_101b2498:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x924u);
 
-    t61 = (FsTextInput_isInputOn(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t61 = (FsTextInput_isInputOn(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t62 = (*out_edx);
     eax = t61;
     edx = t62;
@@ -866,7 +866,7 @@ E_101b24e4:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x924u);
 
-    t73 = (FsTextInput_get_wordCompletionOn(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t73 = (FsTextInput_get_wordCompletionOn(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t74 = (*out_edx);
     edx = t74;
     edi = eax;
@@ -1026,7 +1026,7 @@ E_101b25b6:
     *out_edx = t98;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x924u);
 
-    t99 = (free_ismbclegal_10315c54(t98, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t99 = (free_ismbclegal_10315c54(t98, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t100 = (*out_ecx);
     t101 = (*out_edx);
     eax = t99;
@@ -1138,7 +1138,7 @@ E_101b2623:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x924u);
 
-    t107 = (WinMain_GetSceneStateByte68((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t107 = (WinMain_GetSceneStateByte68((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t108 = (*out_edx);
     eax = t107;
     edx = t108;

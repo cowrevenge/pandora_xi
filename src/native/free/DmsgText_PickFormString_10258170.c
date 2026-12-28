@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "DmsgText_PickFormString_10258170.h"
 
-uintptr_t **DmsgText_PickFormString(uintptr_t arg4, uintptr_t arg5, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_edx)
+struct o_101bb740_7 *DmsgText_PickFormString(uintptr_t arg4, uintptr_t arg5, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_edx)
 {
     uintptr_t ecx;
     if (arg1 == 0xffffffffu)
@@ -36,7 +36,7 @@ L_102581a5:;
         goto L_102581b9;
     }
     *out_edx = arg3;
-    return ((struct o_10258170_v7 *)ecx)->a_0[(int32_t)((uint32_t)arg2)].f_c;
+    return (struct o_101bb740_7 *)((struct o_10258170_v7 *)ecx)->a_0[(int32_t)((uint32_t)arg2)].f_c;
 L_102581b9:;
     if (arg4 == 0)
     {
@@ -51,7 +51,7 @@ L_102581b9:;
         goto L_102581ca;
     }
     *out_edx = arg3;
-    return (uintptr_t **)(&g_103d3c84);
+    return (struct o_101bb740_7 *)(&g_103d3c84);
 L_102581ca:;
     *out_edx = (uint32_t)arg2 << 4u;
     return ((struct o_10258170_v7 *)ecx)->a_0[(int32_t)((uint32_t)arg2)].f_8;

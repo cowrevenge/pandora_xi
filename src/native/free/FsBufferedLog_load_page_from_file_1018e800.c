@@ -14,7 +14,7 @@ uint32_t FsBufferedLog_load_page_from_file(unsigned char *self, uint32_t arg1, u
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x118u;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -40,7 +40,7 @@ uint32_t eax;
     *out_ecx = 0x14u;
     *out_edx = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x11cu);
-    *out_eax = (chat_log_make_filename(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), t3, t2, edx, 0u, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), t3, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = chat_log_make_filename(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), t3, t2, edx, 0u, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), t3, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-280), (uint32_t)(0xe0u));
@@ -59,7 +59,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x11cu);
         xi_st32(pnx_sp0 + (-268), (uint32_t)(t8));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x10cu;
-        t9 = (FsLogPage_InitPage(XI_CAST(uint32_t *, eax), t8, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+        t9 = (FsLogPage_InitPage(XI_CAST(uint32_t *, eax), t8, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
         eax = t9;
     }
     xi_st32(pnx_sp0 + (-268), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));

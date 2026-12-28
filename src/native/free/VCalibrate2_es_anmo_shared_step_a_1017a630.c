@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "VCalibrate2_es_anmo_shared_step_a_1017a630.h"
 
-void VCalibrate2_es_anmo_shared_step_a(struct o_1017a630_0 *self)
+uintptr_t VCalibrate2_es_anmo_shared_step_a(struct o_1017a630_0 *self)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t edi;
     uintptr_t edx;
     uint32_t esi;
@@ -53,8 +53,8 @@ L_1017a63f:;
         edi = edi - 1u;
         goto L_1017a63f;
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define VCalibrate2_es_anmo_shared_step_a(a0) VCalibrate2_es_anmo_shared_step_a((struct o_1017a630_0 *)(uintptr_t)(a0))
+#define VCalibrate2_es_anmo_shared_step_a(a0) ((uint32_t)(uintptr_t)VCalibrate2_es_anmo_shared_step_a((struct o_1017a630_0 *)(uintptr_t)(a0)))

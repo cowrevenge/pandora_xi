@@ -27,13 +27,13 @@ extern void CTkHelp_timer_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintpt
 extern void TargetMenu_ResetHelpAndTitle(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define TargetMenu_ResetHelpAndTitle(sp, ...) (TargetMenu_ResetHelpAndTitle)(__VA_ARGS__)
 #endif
-void TargetMenu_TickHelp(struct o_10139f90_3 *self, uint32_t in_eax, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax)
+void TargetMenu_TickHelp(struct o_10139f90_3 *self, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uint32_t r = 0u;
-    r = (XI_AT(-4) TargetMenu_AdvanceHelpTimer((struct o_100e0c30_v10 *)self, in_edx, &pnx_callee_ecx, &pnx_callee_edx));
+    r = (XI_AT(-4) TargetMenu_AdvanceHelpTimer((struct o_1013a070_0 *)self, in_edx, &pnx_callee_ecx, &pnx_callee_edx));
     if (((uint8_t)r) != 0u)
     {
         *out_eax = r;
@@ -42,7 +42,7 @@ void TargetMenu_TickHelp(struct o_10139f90_3 *self, uint32_t in_eax, uint32_t in
     else
     {
         *out_eax = r;
-        (TargetMenu_ResetHelpAndTitle(-4, (uintptr_t)self, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edx), (uint32_t)(*out_eax));
+        (TargetMenu_ResetHelpAndTitle(-4, (uintptr_t)self, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edx), (*out_eax));
     }
 }
 
@@ -50,4 +50,4 @@ void TargetMenu_TickHelp(struct o_10139f90_3 *self, uint32_t in_eax, uint32_t in
 #undef TargetMenu_ResetHelpAndTitle
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_TickHelp(a0, a1, a2, a3, a4, a5) (XI_SP(a4) TargetMenu_TickHelp((struct o_10139f90_3 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))
+#define TargetMenu_TickHelp(a0, a1, a2, a3, a4, a5) (XI_SP(a4) TargetMenu_TickHelp((struct o_10139f90_3 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

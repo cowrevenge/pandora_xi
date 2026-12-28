@@ -14,7 +14,7 @@
 extern void YmTask_dtor_thunk(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define YmTask_dtor_thunk(sp, ...) (YmTask_dtor_thunk)(__VA_ARGS__)
 #endif
-void YmResource_fn_10070f60(struct o_1003f420_0 *param_1, uint32_t param_2, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void YmResource_fn_10070f60(struct o_10070f60_0 *param_1, uint32_t param_2, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -31,4 +31,4 @@ void YmResource_fn_10070f60(struct o_1003f420_0 *param_1, uint32_t param_2, uint
 #undef YmTask_dtor_thunk
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResource_fn_10070f60(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) YmResource_fn_10070f60((struct o_1003f420_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define YmResource_fn_10070f60(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) YmResource_fn_10070f60((struct o_10070f60_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

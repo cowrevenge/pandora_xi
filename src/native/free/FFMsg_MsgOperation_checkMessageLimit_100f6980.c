@@ -13,9 +13,9 @@ void FFMsg_MsgOperation_checkMessageLimit(uint32_t pnx_entry, unsigned char *sel
     uint32_t pnx_esp = pnx_sp0_src - 0x64u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = (*out_edx);
+    uint32_t esi = in_esi;
     uint32_t loc_4c;
     uint32_t loc_50;
     uint32_t loc_54;

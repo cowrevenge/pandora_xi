@@ -25,12 +25,12 @@ unsigned af;
     double d58;
     double d66;
     uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_258;
     uint32_t loc_260;
     uint32_t loc_264;
@@ -755,7 +755,7 @@ E_102b2964:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x26cu;
 
-    t71 = (sqinClusterNew(ebp, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t71 = (sqinClusterNew(ebp, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t71;
 E_102b296c:
     xi_st32(XI_PTR(unsigned char *, eax) + (56), (uint32_t)(edi));

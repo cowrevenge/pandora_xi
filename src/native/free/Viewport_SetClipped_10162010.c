@@ -15,7 +15,7 @@
 extern void KO_MapLocation_fn_10009dc0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define KO_MapLocation_fn_10009dc0(sp, ...) (KO_MapLocation_fn_10009dc0)(__VA_ARGS__)
 #endif
-void Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -28,12 +28,12 @@ void Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, uin
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
-    uintptr_t esi;
-    uintptr_t *t1;
+    uintptr_t esi = in_esi;
+    struct o_10162010_v64 *t1;
     uintptr_t t2;
     switch (pnx_entry)
     {
@@ -161,15 +161,15 @@ void Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, uin
             break;
     }
 E_10162010:;
-    t1 = (CAcc_fn_10009e00((struct o_10009e00_0 *)g_1045666c, &pnx_callee_eax), ((uintptr_t *)pnx_callee_eax));
+    t1 = (CAcc_fn_10009e00((struct o_10009e00_0 *)g_1045666c, &pnx_callee_eax), ((struct o_10162010_v64 *)pnx_callee_eax));
     eax = (uintptr_t)t1;
 E_1016201d:;
-    esi = (uintptr_t)((uintptr_t *)eax);
+    esi = (uintptr_t)((struct o_10162010_v64 *)eax);
     edi = (uintptr_t)(&g_10621904);
     ecx = 6u;
     while ((uint32_t)ecx)
     {
-        *((uintptr_t *)edi) = *((uintptr_t *)esi);
+        *((uintptr_t *)edi) = ((struct o_10162010_v69 *)esi)->a_0[0].f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -241,7 +241,7 @@ E_1016208f:;
 E_101620ac:;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return;
+    return eax;
 }
 
 #undef KO_MapLocation_fn_10009dc0
@@ -249,4 +249,4 @@ E_101620ac:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Viewport_SetClipped(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a9) Viewport_SetClipped(((a0) == 0x1016201du ? 1u : (a0) == 0x10162045u ? 2u : (a0) == 0x10162047u ? 3u : (a0) == 0x10162055u ? 4u : (a0) == 0x10162057u ? 5u : (a0) == 0x10162060u ? 6u : (a0) == 0x10162062u ? 7u : (a0) == 0x10162071u ? 8u : (a0) == 0x10162073u ? 9u : (a0) == 0x10162085u ? 10u : (a0) == 0x1016208fu ? 11u : (a0) == 0x101620acu ? 12u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define Viewport_SetClipped(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a9) Viewport_SetClipped(((a0) == 0x1016201du ? 1u : (a0) == 0x10162045u ? 2u : (a0) == 0x10162047u ? 3u : (a0) == 0x10162055u ? 4u : (a0) == 0x10162057u ? 5u : (a0) == 0x10162060u ? 6u : (a0) == 0x10162062u ? 7u : (a0) == 0x10162071u ? 8u : (a0) == 0x10162073u ? 9u : (a0) == 0x10162085u ? 10u : (a0) == 0x1016208fu ? 11u : (a0) == 0x101620acu ? 12u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

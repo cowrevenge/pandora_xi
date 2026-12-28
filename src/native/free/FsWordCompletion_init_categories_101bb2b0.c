@@ -131,7 +131,7 @@ E_101bb308:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-76));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
-    t8 = (FsWordCompletion_CountEntries((uint32_t)(pnx_sp0_src + (uint32_t)(-76)), 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (FsWordCompletion_CountEntries((uint32_t)(pnx_sp0_src + (uint32_t)(-76)), 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t9 = (*out_edx);
     if (xi_ld32(self + (524)) == 0u)
     {

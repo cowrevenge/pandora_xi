@@ -5,7 +5,7 @@
 
 void SqMatrixConnect_Zero_wrapper(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    SqMatrixConnect_Zero((struct o_10003710_v50 *)((struct o_1027ebf0_0 *)(*out_edx)), (uintptr_t)((struct o_1027ebf0_0 *)(*out_edx)), 0u, (uintptr_t)((struct o_1027ebf0_0 *)(*out_edx)));
+    SqMatrixConnect_Zero((struct o_10003710_v53 *)((struct o_1027ebf0_0 *)(*out_edx)), (uintptr_t)((struct o_1027ebf0_0 *)(*out_edx)), 0u, (uintptr_t)((struct o_1027ebf0_0 *)(*out_edx)));
     ((struct o_1027ebf0_0 *)(*out_edx))->f_0 = param_2;
     ((struct o_1027ebf0_0 *)(*out_edx))->f_14 = param_3;
     ((struct o_1027ebf0_0 *)(*out_edx))->f_28 = param_4;

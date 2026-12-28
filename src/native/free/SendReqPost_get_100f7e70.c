@@ -3,7 +3,7 @@
 #include "SendReqPost_get_100f7e70.h"
 #include "wng_print_100f7bc0.h"
 
-uint32_t SendReqPost_get(uint32_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_eax, uintptr_t *out_ecx)
+uint32_t SendReqPost_get(uint32_t arg1, uintptr_t arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t *out_ecx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -17,11 +17,11 @@ uint32_t SendReqPost_get(uint32_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t 
     }
     if (((int32_t)arg2) <= 7)
     {
-        eax = (in_eax & 0xffffff00u) | 1u;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | 1u;
         goto L_100f7e82;
     }
 L_100f7e80:;
-    eax = in_eax & 0xffffff00u;
+    eax = (uint32_t)in_eax & 0xffffff00u;
 L_100f7e82:;
     if (((int32_t)arg3) < (-1))
     {
@@ -62,4 +62,4 @@ L_100f7eaf:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SendReqPost_get(a0, a1, a2, a3, a4, a5) (XI_SP(a4) SendReqPost_get((a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))
+#define SendReqPost_get(a0, a1, a2, a3, a4, a5) (XI_SP(a4) SendReqPost_get((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

@@ -4,7 +4,7 @@
 
 void D3DXCOLOR_ctor_QAEMMMMZ(struct o_1000f790_1 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = (uintptr_t)param_1;
+    *out_eax = (uint32_t)(*out_ecx);
     *out_ecx = param_2;
     param_1->f_0 = param_2;
     param_1->f_4 = param_3;

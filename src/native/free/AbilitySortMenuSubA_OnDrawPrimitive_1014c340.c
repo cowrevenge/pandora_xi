@@ -86,7 +86,7 @@ void AbilitySortMenuSubA_OnDrawPrimitive(struct o_1014c340_0 *self, uintptr_t in
     uint32_t pnx_callee_top = 0u;
     uint32_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = (uint32_t)(*out_edx);
     uint32_t t1;
     uintptr_t t10;
     struct o_1012aa30_3 *t2;

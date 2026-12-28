@@ -15,12 +15,12 @@
 extern uintptr_t font_usgaiji_shape_find(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define font_usgaiji_shape_find(sp, ...) (font_usgaiji_shape_find)(__VA_ARGS__)
 #endif
-void Font_GetCharWidthAt(uintptr_t self, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t Font_GetCharWidthAt(uintptr_t self, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t ecx;
     uintptr_t edx;
     struct o_1011c940_1 *esi;
@@ -51,20 +51,18 @@ void Font_GetCharWidthAt(uintptr_t self, uintptr_t in_edx, uintptr_t arg_0x4, ui
     t5 = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)((uint32_t)((int8_t)esi->f_0)));
     arg_0x4 = t5;
     *out_edx = edx;
-    font_usgaiji_shape_find(-4, ecx, ecx, (uintptr_t)esi, &pnx_callee_eax, out_edx, &pnx_callee_esi);
-    return;
-    return;
+    return font_usgaiji_shape_find(-4, ecx, ecx, (uintptr_t)esi, &pnx_callee_eax, out_edx, &pnx_callee_esi);
+    return 0u;
 L_1011d9b0:;
     t6 = ((esi->f_0 << 8u) | ((uint32_t)edx & 0xffff0000u)) | ((uint16_t)((uint32_t)((int8_t)esi->f_1)));
     t7 = esi->f_1;
     arg_0x4 = t6;
     *out_edx = ((uint32_t)edx & 0xffff0000u) | ((uint16_t)((uint32_t)((int8_t)t7)));
-    font_usgaiji_shape_find(0, t6, t6, (uintptr_t)esi, &pnx_callee_eax, out_edx, &pnx_callee_esi);
-    return;
-    return;
+    return font_usgaiji_shape_find(0, t6, t6, (uintptr_t)esi, &pnx_callee_eax, out_edx, &pnx_callee_esi);
+    return 0u;
 }
 
 #undef font_usgaiji_shape_find
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Font_GetCharWidthAt(a0, a1, a2, a3, a4, a5) (XI_SP(a2) Font_GetCharWidthAt((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define Font_GetCharWidthAt(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) Font_GetCharWidthAt((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

@@ -39,7 +39,7 @@ extern void Acter_update_player_target_state_inner_step(uint32_t, uintptr_t, uin
 extern uintptr_t CTkItemData_GetItemDataMenber(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkItemData_GetItemDataMenber(sp, ...) (CTkItemData_GetItemDataMenber)(__VA_ARGS__)
 #endif
-void Acter_update_player_target_state(void *self, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t Acter_update_player_target_state(void *self, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -47,12 +47,12 @@ void Acter_update_player_target_state(void *self, uint32_t in_df, uintptr_t in_e
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t loc_4;
     uintptr_t t1;
-    struct o_100997b0_v60 *t10;
+    struct o_100997b0_v61 *t10;
     uint32_t t11;
     uintptr_t t2;
     uintptr_t t3;
@@ -112,7 +112,7 @@ void Acter_update_player_target_state(void *self, uint32_t in_df, uintptr_t in_e
             eax = g_10482f98;
             edx = t8;
             t9 = (uint16_t)(((uint32_t)eax & 0x1ffu) - 0x1000u);
-            t10 = ((struct o_100997b0_v60 *)CTkItemData_GetItemDataMenber(-8, 0x0u, g_10621808, t9, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t10 = ((struct o_100997b0_v61 *)CTkItemData_GetItemDataMenber(-8, 0x0u, g_10621808, t9, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             if (t10 == 0)
             {
                 loc_4 = (uintptr_t)self;
@@ -121,8 +121,8 @@ void Acter_update_player_target_state(void *self, uint32_t in_df, uintptr_t in_e
             eax = (uintptr_t)t10;
             ecx = 0u;
         L_10099832:;
-            t11 = ((struct o_100997b0_v60 *)eax)->f_1548[(int32_t)((uint32_t)ecx)];
-            if (((uint16_t)((struct o_100997b0_v60 *)eax)->f_1548[(int32_t)((uint32_t)ecx)]) == 0u)
+            t11 = ((struct o_100997b0_v61 *)eax)->f_1548[(int32_t)((uint32_t)ecx)];
+            if (((uint16_t)((struct o_100997b0_v61 *)eax)->f_1548[(int32_t)((uint32_t)ecx)]) == 0u)
             {
                 loc_4 = t11;
                 edx = 0u;
@@ -152,7 +152,7 @@ void Acter_update_player_target_state(void *self, uint32_t in_df, uintptr_t in_e
     }
 L_1009988f:;
     *out_ebx = in_ebx;
-    return;
+    return eax;
 }
 
 #undef Acter_ResolveEntryNames
@@ -160,4 +160,4 @@ L_1009988f:;
 #undef CTkItemData_GetItemDataMenber
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Acter_update_player_target_state(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a11) Acter_update_player_target_state((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define Acter_update_player_target_state(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a11) Acter_update_player_target_state((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

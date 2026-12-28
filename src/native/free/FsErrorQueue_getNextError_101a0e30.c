@@ -54,7 +54,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             in_edx = (uint32_t)(*out_edx);
             in_ebx = machine_ebx;
@@ -66,7 +66,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0e45;
         case 2:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -85,7 +85,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0e64;
         case 3:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -104,7 +104,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0e6f;
         case 4:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -124,7 +124,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0e84;
         case 5:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -144,7 +144,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0e8a;
         case 6:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -164,7 +164,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0e92;
         case 7:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -184,7 +184,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0e96;
         case 8:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -204,7 +204,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0ea0;
         case 9:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -224,7 +224,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0eaa;
         case 10:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -244,7 +244,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0eae;
         case 11:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -264,7 +264,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0eb3;
         case 12:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -284,7 +284,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0eb7;
         case 13:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -304,7 +304,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0ec1;
         case 14:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -324,7 +324,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0ec9;
         case 15:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -344,7 +344,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0ed3;
         case 16:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -364,7 +364,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0edb;
         case 17:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -383,7 +383,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0ee3;
         case 18:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -402,7 +402,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0eeb;
         case 19:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -421,7 +421,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0eed;
         case 20:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -440,7 +440,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0ef5;
         case 21:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -460,7 +460,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0ef7;
         case 22:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
@@ -479,7 +479,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0eff;
         case 23:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -499,7 +499,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0f03;
         case 24:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -519,7 +519,7 @@ void FsErrorQueue_getNextError(uint32_t pnx_entry, struct o_101a0e30_1 *self, st
             *out_esi = l_10;
             goto E_101a0f14;
         case 25:
-            eax = (uintptr_t)((struct o_10065250_v108 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10065250_v113 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             in_ebx = machine_ebx;

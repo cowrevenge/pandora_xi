@@ -14,7 +14,7 @@
 extern uintptr_t CMoTask_Constructor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define CMoTask_Constructor(sp, ...) (CMoTask_Constructor)(__VA_ARGS__)
 #endif
-void XiSkeletonActor_fn_100d7020(struct o_100d6fe0_0 *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t *out_eax, uintptr_t *out_edx)
+void XiSkeletonActor_fn_100d7020(struct o_100d7020_0 *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -32,4 +32,4 @@ void XiSkeletonActor_fn_100d7020(struct o_100d6fe0_0 *param_1, uintptr_t param_2
 #undef CMoTask_Constructor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_fn_100d7020(a0, a1, a2, a3, a4, a5) (XI_SP(a3) XiSkeletonActor_fn_100d7020((struct o_100d6fe0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define XiSkeletonActor_fn_100d7020(a0, a1, a2, a3, a4, a5) (XI_SP(a3) XiSkeletonActor_fn_100d7020((struct o_100d7020_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

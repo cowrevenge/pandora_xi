@@ -98,7 +98,7 @@ E_101955e2:
 E_101955d7:
                 xi_st32(pnx_sp0 + (-3332), (uint32_t)(edi));
                 pnx_esp = pnx_sp0_src - 0xd00u;
-                t2 = (config_get_value(edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t2 = (config_get_value(edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 eax = t2;
             }
 E_101955e8:

@@ -25,7 +25,7 @@ uintptr_t MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step(struct o_101
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t arg = arg_0x4;
-    struct o_10160e40_v25 *new_self = self->f_18;
+    struct o_10160e40_t3 *new_self = self->f_18;
     arg = ((uint32_t)arg & 0xFFFFu) << 1;
     arg_0x4 = arg;
     return XiAtelMess_expand_entry_text(-8, 0x0u, (uintptr_t)new_self, arg, in_ebp, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, arg);

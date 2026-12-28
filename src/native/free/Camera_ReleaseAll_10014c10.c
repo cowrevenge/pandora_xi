@@ -21,7 +21,7 @@ void Camera_ReleaseAll(uint32_t param_1, uint32_t in_ebp, uint32_t in_ebx, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    *out_eax = (TextInputFiles_RunPairB(0u, XI_CAST(unsigned char *, 0u), param_1, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx), 0u);
+    *out_eax = TextInputFiles_RunPairB(0u, XI_CAST(unsigned char *, 0u), param_1, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx);
       if ((XI_GLOBAL(uint32_t, 0x106693fcu)) != 0) {
         *out_eax = (StAvatar_SetActive(XI_CAST(uint32_t *, (*out_ecx)), 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
       }

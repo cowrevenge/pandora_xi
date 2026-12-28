@@ -109,7 +109,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
         t3 = CTkMenuCtrlData_GetOrignalRect(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)));
         t4 = (*out_edx);
         *out_edx = t4;
-        t5 = (FsCSKLogic_getSelectShapeRow(XI_CAST(uint32_t *, xi_ld32(self + (24))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t5 = (FsCSKLogic_getSelectShapeRow(XI_CAST(uint32_t *, xi_ld32(self + (24))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t6 = (*out_edx);
         if (t5 == 0u)
         {

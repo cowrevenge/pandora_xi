@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndClinkItem_OnDestroy_inner_step_10087cd0.h"
 
-void YkWndClinkItem_OnDestroy_inner_step(uint32_t param_1, uintptr_t *out_eax)
+void YkWndClinkItem_OnDestroy_inner_step(uintptr_t param_1, uintptr_t *out_eax)
 {
     uint32_t iVar1;
     uintptr_t puVar2;
@@ -24,4 +24,4 @@ void YkWndClinkItem_OnDestroy_inner_step(uint32_t param_1, uintptr_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndClinkItem_OnDestroy_inner_step(a0, a1) YkWndClinkItem_OnDestroy_inner_step((a0), (uintptr_t *)(uintptr_t)(a1))
+#define YkWndClinkItem_OnDestroy_inner_step(a0, a1) YkWndClinkItem_OnDestroy_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -16,7 +16,7 @@ void AbilitySortMenuSubI_menu_dead(uint32_t pnx_entry, unsigned char *self, uint
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;

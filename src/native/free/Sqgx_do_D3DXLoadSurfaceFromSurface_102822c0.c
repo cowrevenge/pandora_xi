@@ -12,7 +12,7 @@ void Sqgx_do_D3DXLoadSurfaceFromSurface(uint32_t pnx_entry, uint32_t in_ebx, uin
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

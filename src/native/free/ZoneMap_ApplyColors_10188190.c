@@ -17,7 +17,7 @@
 #include "ZoneMap_GetAddrRef18Plus3C_10186fb0.h"
 #include "ZoneMap_GetAddrRef18Plus40_10186fc0.h"
 
-void ZoneMap_ApplyColors(struct o_10188190_0 *self, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t ZoneMap_ApplyColors(struct o_10188190_0 *self, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     double d10;
@@ -65,7 +65,7 @@ void ZoneMap_ApplyColors(struct o_10188190_0 *self, uintptr_t arg_0x4, double *p
     double d94;
     double d96;
     double d99;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     struct o_10188190_6 *ebx;
     uintptr_t edx;
     uintptr_t esi;
@@ -545,7 +545,7 @@ L_101887a8:;
     self->f_1a0 = t146;
     self->f_1a4 = t147;
     self->f_1a8 = t148;
-    return;
+    return eax;
 L_10188857:;
     t149 = ((struct o_10188190_v6 *)esi)->f_10;
     arg_0x4 = t149;
@@ -573,8 +573,8 @@ L_10188857:;
     arg_0x4 = t159;
     d160 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10329e94));
     self->f_fc = (float)((float)d160);
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ZoneMap_ApplyColors(a0, a1, a2, a3, a4, a5, a6, a7) ZoneMap_ApplyColors((struct o_10188190_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define ZoneMap_ApplyColors(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)ZoneMap_ApplyColors((struct o_10188190_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

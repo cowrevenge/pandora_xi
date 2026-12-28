@@ -35,7 +35,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t1 = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t1));
     if (t1 == 0u)
@@ -61,7 +61,7 @@ L_1014df09: ;
         t4 = (*out_edx);
         xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
         *out_edx = t4;
-        t5 = (CTkMenuMng_fn_10126580(XI_CAST(struct CTkMenuMng *, (uint32_t)(uintptr_t)(self) + 0x14u), eax, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = CTkMenuMng_fn_10126580(XI_CAST(struct CTkMenuMng *, (uint32_t)(uintptr_t)(self) + 0x14u), eax, eax, (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_edx);
         if (t3 == 0u)
         {

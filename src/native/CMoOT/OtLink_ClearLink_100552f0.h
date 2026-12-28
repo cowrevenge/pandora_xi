@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void OtLink_ClearLink(struct o_1000be50_v51 *param_1);
+void OtLink_ClearLink(struct o_1000d400_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define OtLink_ClearLink(a0) OtLink_ClearLink((struct o_1000be50_v51 *)(uintptr_t)(a0))
+#define OtLink_ClearLink(a0) OtLink_ClearLink((struct o_1000d400_0 *)(uintptr_t)(a0))
 #endif

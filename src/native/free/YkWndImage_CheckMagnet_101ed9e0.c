@@ -4,7 +4,7 @@
 #include "YkWndImage_SetPosAuto_101ef990.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void YkWndImage_CheckMagnet(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndImage_CheckMagnet(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
@@ -14,7 +14,7 @@ double d13;
     double d3;
     double d4;
     double d9;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -116,5 +116,5 @@ L_101eda79: ;
             (YkWndImage_SetPosAuto((unsigned char *)(uintptr_t)(uintptr_t)(self), cow_f2bits(d21), cow_f2bits((double)(float)(double)(int32_t)t20), cow_f2bits(d21), cow_f2bits((double)(float)(double)(int32_t)t20), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         }
     }
-    return;
+    return (uint32_t)(eax);
 }

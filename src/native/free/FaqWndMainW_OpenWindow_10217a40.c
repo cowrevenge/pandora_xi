@@ -23,7 +23,7 @@ uint32_t cf;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -184,7 +184,7 @@ E_10217b68:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t11 = (FDtXiRequestGmParam((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t11 = (FDtXiRequestGmParam((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
     t12 = (*out_edx);
     *out_ebx = 0u;
     *out_edx = t12;
@@ -210,7 +210,7 @@ E_10217ba6:
     if (eax != 7u) goto L_10217c40;
 E_10217baf:
     pnx_esp = pnx_sp0_src - 0x10u;
-    *out_eax = (FDtBrowser_ResetAll(XI_CAST(unsigned char *, ecx), 0u, eax, ebp, 0u, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (FDtBrowser_ResetAll(XI_CAST(unsigned char *, ecx), 0u, eax, ebp, 0u, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -294,7 +294,7 @@ E_10217c21:
     pnx_esp = pnx_sp0_src - 0x10u;
     t18 = FDtXiGetGmNoticeFile();
     t19 = (*out_edx);
-    t20 = (FaqWndMainW_OpenWindow_step_ctor(edi, esi, 0u, t18, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t20 = (FaqWndMainW_OpenWindow_step_ctor(edi, esi, 0u, t18, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     XI_GLOBAL(uint32_t, 0x104e170cu) = (uint32_t)(t20);
 ;
     *out_ebx = in_ebx;

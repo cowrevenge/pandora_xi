@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "SqMatrix3_float_math_small_a_10296ce0.h"
 
-void SqMatrix3_float_math_small_a(uint32_t arg1, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t SqMatrix3_float_math_small_a(uint32_t arg1, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ecx;
     eax = arg1 + 0xcu;
     ecx = 2u;
@@ -22,8 +22,8 @@ L_10296cec:;
         goto L_10296cec;
     }
     eax = (uintptr_t)((((struct o_10296ce0_v1 *)eax) + (1)));
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqMatrix3_float_math_small_a(a0, a1, a2, a3, a4, a5, a6, a7) SqMatrix3_float_math_small_a((a0), (a2), (a3), (a4), (a5), (a6), (a7))
+#define SqMatrix3_float_math_small_a(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)SqMatrix3_float_math_small_a((a0), (a2), (a3), (a4), (a5), (a6), (a7)))

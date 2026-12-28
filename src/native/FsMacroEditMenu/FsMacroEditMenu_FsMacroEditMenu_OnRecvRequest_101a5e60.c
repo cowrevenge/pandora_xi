@@ -16,7 +16,7 @@ void FsMacroEditMenu_FsMacroEditMenu_OnRecvRequest(struct FsMacroEditMenu *self,
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t2;
@@ -53,7 +53,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t3 = (FsMacroEditMenu_OnDestroyPrimitive(XI_PTRP(uint32_t *, self), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         t4 = (*out_edx);
         *out_edx = t4;
-        t5 = (FsMacroEditMenu_switch_menu(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_macroEditor)), 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = FsMacroEditMenu_switch_menu(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_macroEditor)), 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_edx);
         *out_edx = t6;
         t7 = (FsMacroEdit_close_edit_menus((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);

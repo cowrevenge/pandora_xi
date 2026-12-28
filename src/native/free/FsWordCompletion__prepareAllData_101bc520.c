@@ -16,9 +16,9 @@ uint32_t FsWordCompletion__prepareAllData(uint32_t pnx_entry, unsigned char *sel
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_204;
     uint32_t loc_208;
     uint32_t loc_20c;
@@ -133,7 +133,7 @@ E_101bc540:
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x224u);
-        t1 = (FsWordCompletion_GetCount18(XI_CAST(uint32_t *, edi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t1 = (FsWordCompletion_GetCount18(XI_CAST(uint32_t *, edi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
@@ -142,7 +142,7 @@ E_101bc547:
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x224u);
-        t3 = (FsWordCategory_getWordEntryListNum(XI_CAST(uint32_t *, edi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t3 = (FsWordCategory_getWordEntryListNum(XI_CAST(uint32_t *, edi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         eax = t3;
@@ -271,7 +271,7 @@ E_101bc605:
             *out_eax = eax;
             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x224u);
-            t17 = (TextInputFiles_GetUsed(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t17 = (TextInputFiles_GetUsed(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t18 = (*out_edx);
             eax = t17;
             edx = t18;
@@ -285,7 +285,7 @@ L_101bc611: ;
 E_101bc611:
             *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x224u);
-            t19 = (TextInputFiles_GetUsed(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t19 = (TextInputFiles_GetUsed(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             eax = t19;
 E_101bc618:
             if (eax == 0u)

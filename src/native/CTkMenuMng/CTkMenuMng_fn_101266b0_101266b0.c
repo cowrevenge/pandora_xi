@@ -12,7 +12,7 @@ void CTkMenuMng_fn_101266b0(struct o_101266b0_0 *param_1, struct o_101266b0_1 *p
     struct o_101266b0_v13 *piVar2;
     if (param_2 == 0)
     {
-        *out_eax = ((XI_AT(-8) CTkMenuMng_fn_10126480((struct o_10126480_0 *)param_1, param_3, out_edx)), 0u);
+        *out_eax = (XI_AT(-8) CTkMenuMng_fn_10126480((struct o_10126480_0 *)param_1, param_3, out_edx));
         return;
     }
     piVar2 = ((struct o_101266b0_v13 *)(XI_AT(-4) CTkMenuMng_fn_101263b0((struct o_101263b0_0 *)((struct o_101266b0_5 *)(*out_ecx)), 0u, (*out_edx), 0u, out_eax, out_edx)));

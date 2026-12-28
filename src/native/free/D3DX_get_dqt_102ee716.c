@@ -250,7 +250,7 @@ E_102ee7e7:
 E_102ee7f6:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x24u;
-        t19 = (D3DX_jpeg_alloc_quant_table(in_ebx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t19 = (D3DX_jpeg_alloc_quant_table(in_ebx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t20 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, loc_14) + (0), (uint32_t)(t19));
         eax = loc_14;

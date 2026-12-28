@@ -230,7 +230,7 @@ E_1011b0dd:
     *out_ebx = arg1;
     *out_edx = t26;
     pnx_esp = pnx_sp0_src - 0x28u;
-    *out_eax = (CTkMenuData_menu_frames(XI_CAST(unsigned char *, eax), ebp, t26, t25, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = CTkMenuData_menu_frames(XI_CAST(unsigned char *, eax), ebp, t26, t25, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t27 = (*out_ecx);
     t28 = (*out_edx);
     xi_st8(pnx_sp0 + (-21), (uint8_t)(1u));

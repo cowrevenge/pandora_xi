@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "gcPMsgDbg_compare_small_10065dc0.h"
 
-void gcPMsgDbg_compare_small(struct o_10065dc0_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t *out_edx)
+uint32_t gcPMsgDbg_compare_small(struct o_10065dc0_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t edx;
     if (arg2 == 0u)
     {
@@ -34,7 +34,7 @@ L_10065dea:;
         self->f_4 = eax;
     }
     *out_edx = edx;
-    return;
+    return eax;
 L_10065dda:;
     eax = arg1 + self->f_0;
     goto L_10065de8;

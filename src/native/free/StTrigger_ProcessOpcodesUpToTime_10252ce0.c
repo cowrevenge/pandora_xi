@@ -18,7 +18,7 @@ unsigned af;
     unsigned cf;
     uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -306,7 +306,7 @@ E_10252e28:
                     *out_ecx = ecx;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x2cu;
-                    t21 = (sqopTrackAdvance(edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t21 = (sqopTrackAdvance(edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                     t22 = (*out_ecx);
                     t23 = (*out_edx);
                     if (t21 != 0xffffffffu)

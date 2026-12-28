@@ -22,9 +22,9 @@ void FsGlobalConfigMenu_ctor(struct o_1019c190_0 *param_1, uintptr_t *out_eax, u
     uintptr_t uVar1;
     *out_eax = (NetCellFont_ClearWords(((struct o_10024900_v209 *)(*out_ecx))), 0u);
     param_1->f_e = (uint16_t)0xffff;
-    param_1->f_8 = 0;
+    param_1->a_0[2].f_0 = 0;
     param_1->f_c = (uint8_t)1;
-    param_1->f_0 = (uintptr_t)c_10336f78;
+    param_1->a_0[0].f_0 = (uintptr_t)c_10336f78;
     uVar1 = menu_conf3win_fn_101addc0(-12, 1684957559u, 387u, (uintptr_t)((struct o_10024900_v209 *)(*out_ecx)), (*out_edx), out_eax, out_edx, 1684957559u, 387u);
     param_1->f_14 = uVar1;
     uVar1 = menu_conf3win_fn_101addc0(-12, 1684957559u, 483u, (uintptr_t)((struct o_10024900_v209 *)(*out_ecx)), (*out_edx), out_eax, out_edx, 1684957559u, 483u);

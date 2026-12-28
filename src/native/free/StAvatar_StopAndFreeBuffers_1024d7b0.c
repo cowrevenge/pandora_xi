@@ -12,12 +12,12 @@ uint32_t StAvatar_StopAndFreeBuffers(uint32_t pnx_entry, uint32_t arg1, uint32_t
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
-uint32_t eax;
-    uint32_t ebx;
+uint32_t eax = in_eax;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_c;
     uint32_t t1;
     uint32_t t10;
@@ -105,7 +105,7 @@ L_1024d7e0: ;
 E_1024d7e0:
             *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-            t7 = (StAvatar_ResolveItemsAndStart(0u, XI_CAST(unsigned char *, ecx), arg1, in_cf, in_df, (*out_eax), in_ebp, ebx, edi, edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t7 = (StAvatar_ResolveItemsAndStart(0u, XI_CAST(unsigned char *, ecx), arg1, in_cf, in_df, (*out_eax), in_ebp, ebx, edi, edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t8 = (*out_ecx);
             t9 = (*out_edx);
             eax = t7;

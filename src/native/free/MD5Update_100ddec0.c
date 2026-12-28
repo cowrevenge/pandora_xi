@@ -3,11 +3,11 @@
 #include "MD5Update_100ddec0.h"
 #include "MD5Final_shared_step_100de010.h"
 
-void MD5Update(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t MD5Update(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x58u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t edx;
@@ -81,5 +81,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x5cu);
             goto L_100ddefc;
         }
     }
-    return;
+    return (uint32_t)(eax);
 }

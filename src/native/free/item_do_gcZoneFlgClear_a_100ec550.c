@@ -9,7 +9,7 @@ uint32_t item_do_gcZoneFlgClear_a(uint32_t arg3, uint32_t in_df, uint32_t pnx_sp
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;

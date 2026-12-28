@@ -22,12 +22,12 @@ void CTkEquip_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t 
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_14;
     uint32_t loc_18;
     uint32_t loc_1c;
@@ -164,7 +164,7 @@ E_10132fa8:
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-            t4 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, edi), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), ebp, 1u, 1u, ebx, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t4 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, edi), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), ebp, 1u, 1u, ebx, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
             t5 = (*out_ecx);
             t6 = (*out_edx);
             t7 = xi_ld8(XI_PTRP(unsigned char *, ebx + (uint32_t)(uintptr_t)(self) + 0x22u));
@@ -246,7 +246,7 @@ E_10133017:
                         *out_edx = t18;
                         t21 = (XI_GLOBAL(uint32_t, 0x10621808u));
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-                        t22 = (CTkItemData_CTkItemData_do_GetItemDataMenber(XI_CAST(struct CTkItemData *, t21), edi, t20, t19, 0x3f800000u, t18, 0x80808080u, 0u, eax, ebp, ebx, edi, edx, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                        t22 = (CTkItemData_CTkItemData_do_GetItemDataMenber(XI_CAST(struct CTkItemData *, t21), edi, t20, t19, 0x3f800000u, t18, 0x80808080u, 0u, eax, ebp, ebx, edi, edx, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                         t23 = (*out_ecx);
                         t24 = (*out_edx);
                         eax = t22;
@@ -259,7 +259,7 @@ E_10133066:
                         *out_ecx = ecx;
                         *out_edx = edx;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-                        t32 = (CTkEquip_OnDrawPrimitive_inner_step(ebx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t32 = (CTkEquip_OnDrawPrimitive_inner_step(ebx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                         t33 = (*out_ecx);
                         t34 = (*out_edx);
                         if (t32 == 0u)
@@ -321,7 +321,7 @@ E_101330bc:
                 xi_st32(pnx_sp0 + (-52), (uint32_t)(t44));
                 *out_eax = t43;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-                t45 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, xi_ld32(self + (456))), t44, t43, 0x80808080u, 0u, 0u, ebx, edi, edx, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                t45 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, xi_ld32(self + (456))), t44, t43, 0x80808080u, 0u, 0u, ebx, edi, edx, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                 eax = t45;
             }
         }
@@ -371,7 +371,7 @@ E_1013310c:
             *out_ebx = ebx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x1cu;
-            t47 = (FFwNumLabel_DrawNumber(XI_CAST(unsigned char *, esi), t46, 0x80808080u, ebp, ebx, edi, esi, (pnx_esp - 0xcu), t46), 0u);
+            t47 = FFwNumLabel_DrawNumber(XI_CAST(unsigned char *, esi), t46, 0x80808080u, ebp, ebx, edi, esi, (pnx_esp - 0xcu), t46);
             t48 = (*out_edx);
             if (edi != 1u)
             {

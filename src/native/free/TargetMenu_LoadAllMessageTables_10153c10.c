@@ -35,7 +35,7 @@ uint32_t TargetMenu_LoadAllMessageTables(void *self, uint32_t in_ebx, uintptr_t 
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
@@ -178,7 +178,7 @@ uint32_t TargetMenu_LoadAllMessageTables(void *self, uint32_t in_ebx, uintptr_t 
     uintptr_t t99;
     *out_ebx = in_ebx & 0xffffff00u;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)(TargetMenu_load_string_tables_group(-4, (uintptr_t)self, out_eax, out_ecx, out_edx), 0u));
+    t1 = (TargetMenu_load_string_tables_group(-4, (uintptr_t)self, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     t2 = (*out_edx);
     if (((uint8_t)t1) != 0u)
     {
@@ -214,7 +214,7 @@ L_10153c3b:;
     *out_eax = (uint32_t)eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t3 = ((XI_AT(-8) TargetMenu_LoadMessageBlocksSetA(out_eax, out_ecx, out_edx)), 0u);
+    t3 = ((XI_AT(-8) TargetMenu_LoadMessageBlocksSetA(out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (((uint8_t)t3) != 0u)
@@ -250,7 +250,7 @@ L_10153c5d:;
     *out_eax = (uint32_t)eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t6 = ((XI_AT(-8) TargetMenu_LoadMessageBlocksSetB(out_eax, out_ecx, out_edx)), 0u);
+    t6 = ((XI_AT(-8) TargetMenu_LoadMessageBlocksSetB(out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (((uint8_t)t6) != 0u)

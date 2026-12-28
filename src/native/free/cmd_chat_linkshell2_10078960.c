@@ -81,7 +81,7 @@ E_10078960:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x814u);
-    t1 = (player_get_linkshell_id((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (player_get_linkshell_id((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;

@@ -3,7 +3,7 @@
 #include "YkWndImage_SetPosAuto_101ef990.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 
-void YkWndImage_SetPosAuto(struct o_101ef990_0 *self, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t YkWndImage_SetPosAuto(struct o_101ef990_0 *self, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d10;
     double d11;
@@ -20,7 +20,7 @@ void YkWndImage_SetPosAuto(struct o_101ef990_0 *self, uint32_t in_fswx, uint32_t
     double d5;
     double d8;
     double d9;
-    uint32_t eax;
+    uint32_t eax = 0u;
     struct o_101ef990_v28 *esi;
     double loc_4_f;
     uint32_t t1;
@@ -113,7 +113,7 @@ void YkWndImage_SetPosAuto(struct o_101ef990_0 *self, uint32_t in_fswx, uint32_t
             esi->f_62 = (uint8_t)0u;
         }
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

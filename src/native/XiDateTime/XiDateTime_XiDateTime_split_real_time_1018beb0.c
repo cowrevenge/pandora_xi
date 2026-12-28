@@ -3,7 +3,7 @@
 #include "XiDateTime_XiDateTime_split_real_time_1018beb0.h"
 #include "Time_Normalize_1018bc40.h"
 
-void XiDateTime_XiDateTime_split_real_time(struct XiDateTime *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t XiDateTime_XiDateTime_split_real_time(struct XiDateTime *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 int64_t q1;
@@ -18,6 +18,6 @@ int64_t q1;
     t5 = t2 * 0xe10u + t4 + (t2 >> 0x1fu) * 0xe10u + arg_0x4 * 0x3cu;
     arg_0x4 = (uint32_t)(t5);
     *out_edx = t5;
-    Time_Normalize(XI_CAST(unsigned char *, t5), (uint32_t)(uintptr_t)(self), t3, t5, (uint32_t *)(uintptr_t)(out_edx)); return;
-    return;
+    return (uint32_t)(Time_Normalize(XI_CAST(unsigned char *, t5), (uint32_t)(uintptr_t)(self), t3, t5, (uint32_t *)(uintptr_t)(out_edx)));
+    return 0u;
 }

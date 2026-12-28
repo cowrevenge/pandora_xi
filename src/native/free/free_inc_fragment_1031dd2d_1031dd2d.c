@@ -12,7 +12,7 @@ uint32_t free_inc_fragment_1031dd2d(uintptr_t param1, uintptr_t param2, uint32_t
         return in_eax;
     }
     uintptr_t eax = (XI_AT(-12) free_ungetc_lk_1032466a(param1, (struct o_1032466a_1 *)param2, eax, (*out_edx), out_edx));
-    *out_edx = (uint32_t)(*out_edx);
+    *out_edx = (*out_edx);
     return (uint32_t)eax;
     return (uint32_t)eax;
 }

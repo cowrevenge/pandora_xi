@@ -211,7 +211,7 @@ E_1000395a:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xe4u);
 
-    t12 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-192)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t12 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-192)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t13 = (*out_edx);
     eax = t12;
     edx = t13;
@@ -220,7 +220,7 @@ E_10003963:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xe4u);
 
-    t14 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t14 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;
@@ -229,7 +229,7 @@ E_1000396c:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xe4u);
 
-    t16 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t16 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t17 = (*out_edx);
     eax = t16;
     edx = t17;
@@ -375,7 +375,7 @@ E_10003a7e:
                     *out_edx = t39;
                     pnx_esp = pnx_sp0_src - 0xecu;
 
-                    t40 = (vec3_sub(0x1034f730u, (uint32_t)(pnx_sp0_src + (uint32_t)(-208)), t39, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t40 = (vec3_sub(0x1034f730u, (uint32_t)(pnx_sp0_src + (uint32_t)(-208)), t39, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                     t41 = (*out_edx);
                     eax = t40;
                     edx = t41;

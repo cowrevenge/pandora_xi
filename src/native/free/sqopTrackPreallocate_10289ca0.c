@@ -26,7 +26,7 @@ extern uintptr_t sqMemPoolAlloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintp
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void sqopTrackPreallocate(void *self, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t sqopTrackPreallocate(void *self, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -34,7 +34,7 @@ void sqopTrackPreallocate(void *self, uintptr_t in_df, uintptr_t in_ebp, uintptr
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uintptr_t edi;
     struct o_10289ca0_7 *esi;
     uintptr_t t1;
@@ -62,20 +62,19 @@ void sqopTrackPreallocate(void *self, uintptr_t in_df, uintptr_t in_ebp, uintptr
     arg_0x8 = t3;
     arg_0x4 = (uintptr_t)(&g_103b96a4);
     *out_edx = t2;
-    sq_debug_printf(-4, t1, &pnx_callee_eax, out_ecx, out_edx, t1);
-    return;
-    return;
+    return sq_debug_printf(-4, t1, &pnx_callee_eax, out_ecx, out_edx, t1);
+    return 0u;
 L_10289cd8:;
     t4 = ((uint32_t)sqMemPoolAlloc(-20, 0x0u, 1u, (uint32_t)edi * 0xcu, (uintptr_t)(&g_103b9698), 0xa3u, in_df, in_ebp, in_ebx, edi, (uintptr_t)esi, edi, (uintptr_t)esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     esi->f_c = t4;
     esi->f_8 = edi;
     esi->f_4 = 0u;
 L_10289d00:;
-    return;
+    return eax;
 }
 
 #undef sqMemPoolAlloc
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqopTrackPreallocate(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) sqopTrackPreallocate((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define sqopTrackPreallocate(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) sqopTrackPreallocate((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

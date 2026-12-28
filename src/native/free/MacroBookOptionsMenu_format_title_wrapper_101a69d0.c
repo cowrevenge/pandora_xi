@@ -14,7 +14,7 @@
 extern void menu_mcrselop_fn_101a6510(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define menu_mcrselop_fn_101a6510(sp, ...) (menu_mcrselop_fn_101a6510)(__VA_ARGS__)
 #endif
-void MacroBookOptionsMenu_format_title_wrapper(struct o_101a69d0_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t MacroBookOptionsMenu_format_title_wrapper(struct o_101a69d0_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -28,8 +28,7 @@ void MacroBookOptionsMenu_format_title_wrapper(struct o_101a69d0_0 *param_1, uin
     {
         param_1->f_6c = (uint8_t)0;
     }
-    (menu_mcrselop_fn_101a6510(-8, (uintptr_t)((struct o_101a69d0_3 *)(*out_ecx)), param_1->a_2c[15].f_0, 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (uint32_t)pnx_callee_eax);
-    return;
+    return (menu_mcrselop_fn_101a6510(-8, (uintptr_t)((struct o_101a69d0_3 *)(*out_ecx)), param_1->a_0[26].f_0, 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (uint32_t)pnx_callee_eax);
 }
 
 #undef menu_mcrselop_fn_101a6510

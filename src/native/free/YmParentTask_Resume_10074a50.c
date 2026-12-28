@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "YmParentTask_Resume_10074a50.h"
 
-void YmParentTask_Resume(struct o_10074a50_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
+uintptr_t YmParentTask_Resume(struct o_10074a50_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;
@@ -19,7 +19,7 @@ void YmParentTask_Resume(struct o_10074a50_0 *self, uintptr_t in_eax, uintptr_t 
     edx = in_edx;
     esi = (uintptr_t)self->f_24;
 L_10074a5b:;
-    t1 = (YmParentTask_Resume((struct o_10074a50_0 *)((struct o_10074a30_v1 *)esi), eax, edx, out_edx), 0u);
+    t1 = YmParentTask_Resume((struct o_10074a50_0 *)((struct o_10074a30_v1 *)esi), eax, edx, out_edx);
     t2 = (*out_edx);
     if (((struct o_10074a30_v1 *)esi)->f_28 != 0)
     {
@@ -42,8 +42,8 @@ L_10074a69:;
         eax = ((uint32_t)eax) - 1u;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmParentTask_Resume(a0, a1, a2, a3, a4) YmParentTask_Resume((struct o_10074a50_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))
+#define YmParentTask_Resume(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)YmParentTask_Resume((struct o_10074a50_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

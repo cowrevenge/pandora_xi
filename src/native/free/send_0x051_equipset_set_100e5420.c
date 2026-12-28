@@ -15,7 +15,7 @@ uint32_t send_0x051_equipset_set(void *self, uint32_t arg1, uintptr_t arg2, uint
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t esi;
     uintptr_t t1;
     uintptr_t t2;

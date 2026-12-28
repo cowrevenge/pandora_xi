@@ -12,9 +12,9 @@ void RecvStdChat_step_send_0x0B6_chat_name(uint32_t pnx_entry, unsigned char *se
     uint32_t pnx_callee_esi = 0u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

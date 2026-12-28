@@ -20,9 +20,9 @@ void D3DXVec2LengthSq_do_sq_debug_print_indent(uint32_t pnx_entry, void *self, s
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
     double d3;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t4;

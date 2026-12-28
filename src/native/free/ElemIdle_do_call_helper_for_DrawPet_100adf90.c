@@ -264,7 +264,7 @@ E_100ae032:
 E_100ae036:
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t12 = (XiAtelBuff_fn_1008e130(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t12 = (XiAtelBuff_fn_1008e130(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t13 = (*out_ecx);
         t14 = (*out_edx);
         if ((uint8_t)t12 == 0u)
@@ -280,7 +280,7 @@ E_100ae041:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t15 = (XiActor_get_target_actor(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t15 = (XiActor_get_target_actor(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t16 = (*out_ecx);
         t17 = (*out_edx);
         if (t15 == 0u)
@@ -455,7 +455,7 @@ E_100ae0fd:
 E_100ae101:
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t39 = (XiAtelBuff_fn_1008e130(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t39 = (XiAtelBuff_fn_1008e130(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t40 = (*out_ecx);
         t41 = (*out_edx);
         if ((uint8_t)t39 == 0u)
@@ -471,7 +471,7 @@ E_100ae10c:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t42 = (XiActor_get_target_actor(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t42 = (XiActor_get_target_actor(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t43 = (*out_ecx);
         t44 = (*out_edx);
         if (t42 == 0u)

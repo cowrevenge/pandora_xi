@@ -11,11 +11,11 @@ uint32_t FFPMsg_Ctrl_SetMessageLimitChecker(struct o_100f2190_0 *self, uintptr_t
     uintptr_t eax;
     uint32_t ebp;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t10;
-    struct o_100f2020_v129 *t11;
+    struct o_100f2020_v132 *t11;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -35,16 +35,16 @@ L_100f219d:;
     }
     ecx = (uintptr_t)self->f_1c;
 L_100f21a4:;
-    if (((struct o_100f2020_v87 *)ecx)->f_1058 == 0u)
+    if (((struct o_100f2020_v90 *)ecx)->f_1058 == 0u)
     {
         goto L_100f2216;
     }
-    if (((struct o_100f2020_v87 *)ecx)->f_4 != 0)
+    if (((struct o_100f2020_v90 *)ecx)->f_4 != 0)
     {
-        ecx = (uintptr_t)((struct o_100f2020_v87 *)ecx)->f_4;
+        ecx = (uintptr_t)((struct o_100f2020_v90 *)ecx)->f_4;
         goto L_100f21a4;
     }
-    ecx = (uintptr_t)((struct o_100f2020_v87 *)ecx)->f_4;
+    ecx = (uintptr_t)((struct o_100f2020_v90 *)ecx)->f_4;
 L_100f21b5:;
     if (self->f_18 >= 0x1eu)
     {
@@ -90,8 +90,8 @@ L_100f21b5:;
     eax = t10;
     t11 = self->f_1c;
     self->f_18 = (uint16_t)((uint16_t)(self->f_18 + 1u));
-    ((struct o_100f2020_v105 *)edi)->f_4 = t11;
-    self->f_1c = (struct o_100f2020_v129 *)edi;
+    ((struct o_100f2020_v108 *)edi)->f_4 = t11;
+    self->f_1c = (struct o_100f2020_v132 *)edi;
     edx = (uintptr_t)t11;
 L_100f2208:;
     if (((uint16_t)(ebp + 1u)) < 2u)
@@ -109,7 +109,7 @@ L_100f2216:;
     t1 = ((uint32_t)eax & 0xffff0000u) | self->f_8;
     *out_eax = t1;
     *out_edx = edx;
-    t2 = (XI_AT(-32) FFMsg_MsgOperation_InitCheckMessageLimitOperation((struct o_100f3380_0 *)((struct o_100f2020_v87 *)ecx), (uintptr_t)self, t1, ebp, edi, in_esi));
+    t2 = (XI_AT(-32) FFMsg_MsgOperation_InitCheckMessageLimitOperation((struct o_100f3380_0 *)((struct o_100f2020_v90 *)ecx), (uintptr_t)self, t1, ebp, edi, in_esi));
     t3 = (*out_edx);
     if (t2 != 0)
     {

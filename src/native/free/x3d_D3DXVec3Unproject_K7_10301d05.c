@@ -15,7 +15,7 @@ uint32_t x3d_D3DXVec3Unproject_K7(uint32_t pnx_entry, uint32_t in_eax, uint32_t 
     memset(pnx_xmm, 0, sizeof pnx_xmm);
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x5cu;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;

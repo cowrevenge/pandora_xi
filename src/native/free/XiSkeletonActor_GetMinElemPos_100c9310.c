@@ -41,7 +41,7 @@ void XiSkeletonActor_GetMinElemPos(uint32_t pnx_entry, struct o_100c9310_t3 **se
 E_100c9310:;
     *out_eax = arg1;
     *out_ecx = (uintptr_t)self;
-    t1 = (XiSkeletonActor_XiSkeletonActor_elem_slot_table(arg1, out_eax), 0u);
+    t1 = (XiSkeletonActor_XiSkeletonActor_elem_slot_table(arg1, out_eax), (uint32_t)(*out_eax));
     t2 = ((struct o_100c9310_t3 **)(*out_ecx));
     eax = t1;
     ecx = (uintptr_t)t2;

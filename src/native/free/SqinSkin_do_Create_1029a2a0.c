@@ -3,12 +3,12 @@
 #include "SqinSkin_do_Create_1029a2a0.h"
 #include "SqdfShape_Create_102aeeb0.h"
 
-void SqinSkin_do_Create(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SqinSkin_do_Create(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
+uint32_t eax = in_eax;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     if (arg1 == 0u)
@@ -41,5 +41,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

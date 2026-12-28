@@ -6,12 +6,12 @@
 #ifdef XI_JUDGE32
 #include "menu_button_rect_get_10117020.h"
 #ifdef XI_STACK
-#define menu_button_rect_get(sp, a0, a2, a3) (menu_button_rect_get)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#define menu_button_rect_get(sp, a0, a2, a3) ((uintptr_t)(uint32_t)(menu_button_rect_get)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
 #else
-#define menu_button_rect_get(sp, a0, a2, a3) (menu_button_rect_get)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#define menu_button_rect_get(sp, a0, a2, a3) ((uintptr_t)(uint32_t)(menu_button_rect_get)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
 #endif
 #else
-extern void menu_button_rect_get(uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t menu_button_rect_get(uintptr_t, uintptr_t, uintptr_t *);
 #define menu_button_rect_get(sp, ...) (menu_button_rect_get)(__VA_ARGS__)
 #endif
 /* not converted yet: draw_string_right */
@@ -53,7 +53,7 @@ void get_do_menu_button_rect_get(struct o_102314a0_0 *arg1, struct o_10117210_1 
 #define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_n9007 *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_n9067 *)(uintptr_t)(xi_my + (-24)))
 #define l_10 (*(uint8_t *)(uintptr_t)(xi_my + (-16)))
 #define l_f (*(uint32_t *)(uintptr_t)(xi_my + (-15)))
 #define l_b (*(uint32_t *)(uintptr_t)(xi_my + (-11)))
@@ -72,7 +72,7 @@ void get_do_menu_button_rect_get(struct o_102314a0_0 *arg1, struct o_10117210_1 
     uintptr_t l_24;
     uintptr_t l_20;
     uintptr_t l_1c;
-    struct o_n9007 l_18;
+    struct o_n9067 l_18;
     uint8_t l_10;
     uint32_t l_f;
     uint32_t l_b;
@@ -87,7 +87,7 @@ void get_do_menu_button_rect_get(struct o_102314a0_0 *arg1, struct o_10117210_1 
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;

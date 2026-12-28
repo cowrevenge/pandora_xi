@@ -21,7 +21,7 @@ void FsCSKLogic__handleToolButton(uint32_t pnx_entry, unsigned char *self, uint3
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -184,7 +184,7 @@ E_10191256:
     *out_eax = arg1 - 1u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t42 = (uint32_t)(uintptr_t)((FsCSKLogic__changeKeyboard((uint32_t)(uintptr_t)(self), 0xeu, t41, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t42 = (uint32_t)(uintptr_t)((FsCSKLogic__changeKeyboard((uint32_t)(uintptr_t)(self), 0xeu, t41, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t43 = (*out_ecx);
     t44 = (*out_edx);
     if ((int32_t)t42 < 0)
@@ -259,7 +259,7 @@ E_101912b9:
     *out_eax = arg1 - 1u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t25 = (uint32_t)(uintptr_t)((FsCSKLogic__changeKeyboard((uint32_t)(uintptr_t)(self), 0xfu, t24, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t25 = (uint32_t)(uintptr_t)((FsCSKLogic__changeKeyboard((uint32_t)(uintptr_t)(self), 0xfu, t24, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t26 = (*out_ecx);
     t27 = (*out_edx);
     eax = t25;
@@ -315,7 +315,7 @@ E_10191300:
     *out_eax = arg1 - 1u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t12 = (uint32_t)(uintptr_t)((FsCSKLogic__changeKeyboard((uint32_t)(uintptr_t)(self), 0x10u, t11, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t12 = (uint32_t)(uintptr_t)((FsCSKLogic__changeKeyboard((uint32_t)(uintptr_t)(self), 0x10u, t11, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if ((int32_t)t12 < 0)
@@ -361,7 +361,7 @@ E_1019134d:
     *out_eax = arg1 - 1u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t8 = (uint32_t)(uintptr_t)((FsCSKLogic__shift((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t7, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t8 = (uint32_t)(uintptr_t)((FsCSKLogic__shift((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t7, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;
@@ -433,7 +433,7 @@ E_101913d3:
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t2 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10379908u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10379908u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x103798f4u, 1u, 0u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 0x103798f4u, 1u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     xi_st32(self + (8), (uint32_t)(0u));

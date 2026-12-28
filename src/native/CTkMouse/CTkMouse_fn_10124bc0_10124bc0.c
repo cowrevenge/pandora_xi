@@ -254,7 +254,7 @@ E_10124cc0:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x2cu;
-    t29 = (config_get_value(0x8fu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t29 = (config_get_value(0x8fu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t30 = (*out_ecx);
     t31 = (*out_edx);
     if (t29 != 0u)
@@ -276,7 +276,7 @@ E_10124cd5:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x2cu;
-        t32 = (mouse_wheel_mode_is_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t32 = (mouse_wheel_mode_is_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t33 = (*out_ecx);
         t34 = (*out_edx);
         if ((uint8_t)t32 != 0u)
@@ -466,7 +466,7 @@ E_10124e08:
     self->field_0x94 = (uint32_t)(t47);
 ;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t48 = (config_get_value(0x8du, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t48 = (config_get_value(0x8du, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     if (t48 == 0u)
     {
         loc_24 = xi_ld32(pnx_sp0 + (-36));
@@ -495,7 +495,7 @@ E_10124e3a:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t52 = (config_get_value(0x8bu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t52 = (config_get_value(0x8bu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t53 = (*out_ecx);
     t54 = (*out_edx);
     if (t52 == 0u)
@@ -517,7 +517,7 @@ E_10124e6d:
 E_10124e7f:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x8cu));
     pnx_esp = pnx_sp0_src - 0x24u;
-    t56 = (config_get_value(0x8cu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t56 = (config_get_value(0x8cu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     if (t56 == 0u)
     {
         loc_24 = xi_ld32(pnx_sp0 + (-36));

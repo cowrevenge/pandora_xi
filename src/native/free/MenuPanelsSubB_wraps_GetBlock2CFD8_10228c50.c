@@ -30,7 +30,7 @@ void MenuPanelsSubB_wraps_GetBlock2CFD8(struct o_10228c50_0 *self, uintptr_t *ou
     struct o_10019030_0 *edx = l_4;
     uintptr_t ecx = self->f_64;
     edx->f_4 = ecx;
-    *out_eax = (send_0x0DB_config_language_wrapper_b(-8, out_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (send_0x0DB_config_language_wrapper_b(-8, out_eax, &pnx_callee_ecx, &pnx_callee_edx), (uint32_t)(*out_eax));
     if ((((uint32_t)(*out_eax)) & 0xFFu) == 0u)
     {
         struct o_10019030_0 *ecx2 = l_4;

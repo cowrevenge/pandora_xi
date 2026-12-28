@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndItemCtrlEquip_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_df, uint32_t *out_edx);
+uint32_t YkWndItemCtrlEquip_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_df, uint32_t *out_edx);

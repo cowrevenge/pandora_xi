@@ -99,7 +99,7 @@ E_10188e32:
 E_10188e59:
             *out_eax = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-            t5 = (Env_GetAmbientColorPtr((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t5 = (Env_GetAmbientColorPtr((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             eax = t5;
 E_10188e5e:
             d6 = (double)(float)(double)xi_ldf32(XI_PTR(unsigned char *, eax) + (8));
@@ -134,7 +134,7 @@ E_10188e74:
 E_10188e3e:
                 *out_eax = arg2 - 1u;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-                t2 = (Env_GetColorPtr84((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t2 = (Env_GetColorPtr84((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 eax = t2;
 E_10188e43:
                 d3 = (double)(float)(double)xi_ldf32(XI_PTR(unsigned char *, eax) + (8));

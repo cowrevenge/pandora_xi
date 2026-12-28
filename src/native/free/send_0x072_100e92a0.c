@@ -25,7 +25,7 @@ uint32_t send_0x072(void *self, uint32_t arg1, struct x_menu_conf1 *arg2, uint32
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uint32_t of;
     uint32_t pf;
@@ -59,7 +59,7 @@ uint32_t send_0x072(void *self, uint32_t arg1, struct x_menu_conf1 *arg2, uint32
     eax = t1;
     ecx = t2;
     esi = t1;
-    ((struct o_100e92a0_v12 *)esi)->f_a = (uint8_t)((uint8_t)arg1);
+    ((struct o_100e92a0_v13 *)esi)->f_a = (uint8_t)((uint8_t)arg1);
     edi = (uintptr_t)arg2;
     eax = 0u;
     ecx = 0xffffffffu;

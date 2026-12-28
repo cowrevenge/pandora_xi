@@ -27,7 +27,7 @@ double d1;
     uint32_t eax;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     double loc_10_f;
     double loc_14_f;
     double loc_18_f;

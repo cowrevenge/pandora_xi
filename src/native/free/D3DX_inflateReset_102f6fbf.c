@@ -14,7 +14,7 @@
 extern void D3DX_inflate_blocks_reset(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define D3DX_inflate_blocks_reset(sp, ...) (D3DX_inflate_blocks_reset)(__VA_ARGS__)
 #endif
-uint32_t D3DX_inflateReset(struct o_102f6fbf_0 *arg1, uint32_t in_eax, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uintptr_t *out_edx)
+uint32_t D3DX_inflateReset(struct o_102f6fbf_0 *arg1, uint32_t in_eax, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -54,4 +54,4 @@ L_102f6ffa:;
 #undef D3DX_inflate_blocks_reset
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_inflateReset(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) D3DX_inflateReset((struct o_102f6fbf_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6)))
+#define D3DX_inflateReset(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) D3DX_inflateReset((struct o_102f6fbf_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6)))

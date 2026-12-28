@@ -12,7 +12,7 @@ uint32_t free_ungetwc_lk_10324484(uint32_t arg1, uint32_t arg2, uint32_t in_eax,
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_4;
     uint32_t loc_8;
     uint32_t loc_c;
@@ -101,7 +101,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     edx = t3;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t4 = (free_errno_10319c89((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (free_errno_10319c89((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     xi_st32(XI_PTR(unsigned char *, t4) + (0), (uint32_t)(0x2au));
     eax = t4;
     loc_4 = xi_ld32(pnx_sp0 + (-4));

@@ -49,7 +49,7 @@ E_100fcf30:;
 E_100fcf3a:;
     *out_ebx = arg1;
     *out_eax = in_eax;
-    t1 = (YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step(out_eax), (struct o_100fcf30_7 *)0);
+    t1 = (YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step(out_eax), ((struct o_100fcf30_7 *)(*out_eax)));
     if (t1 == 0)
     {
         goto L_100fcf50;
@@ -57,7 +57,7 @@ E_100fcf3a:;
     eax = (uintptr_t)t1;
 E_100fcf43:;
     *out_ebx = in_ebx;
-    return (uint32_t)((uint32_t)((uint32_t)((int16_t)((struct o_100fcf30_v12 *)eax)->a_7e[(uint8_t)arg1].f_0)));
+    return (uint32_t)((uint32_t)((uint32_t)((int16_t)((struct o_100fcf30_v13 *)eax)->a_7e[(uint8_t)arg1].f_0)));
 L_100fcf50:;
 E_100fcf50:;
     *out_ebx = in_ebx;

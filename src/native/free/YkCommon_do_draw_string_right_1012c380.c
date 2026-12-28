@@ -18,7 +18,7 @@ void YkCommon_do_draw_string_right(unsigned char *self, uint32_t arg1, uint32_t 
 double d1;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t10;
     uint32_t t11;
     uint32_t t12;

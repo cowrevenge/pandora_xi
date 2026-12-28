@@ -25,7 +25,7 @@ uint32_t gcGroupStrike2Set(void *self, uint32_t arg1, uintptr_t arg2, uint32_t i
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uint32_t of;
     uint32_t pf;
@@ -35,7 +35,7 @@ uint32_t gcGroupStrike2Set(void *self, uint32_t arg1, uintptr_t arg2, uint32_t i
     uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
     uint32_t zf;
     if (g_104dfd98 == 0)
@@ -62,9 +62,9 @@ uint32_t gcGroupStrike2Set(void *self, uint32_t arg1, uintptr_t arg2, uint32_t i
     ecx = t2;
     edx = t3;
     esi = t1;
-    ((struct o_100e9220_v12 *)esi)->f_a = (uint8_t)((uint8_t)arg1);
-    ((struct o_100e9220_v12 *)esi)->f_8 = (uint16_t)0u;
-    ((struct o_100e9220_v12 *)esi)->f_4 = 0u;
+    ((struct o_100e9220_v13 *)esi)->f_a = (uint8_t)((uint8_t)arg1);
+    ((struct o_100e9220_v13 *)esi)->f_8 = (uint16_t)0u;
+    ((struct o_100e9220_v13 *)esi)->f_4 = 0u;
     edi = arg2;
     eax = 0u;
     ecx = 0xffffffffu;
@@ -105,7 +105,7 @@ L_100e9278:;
     *out_edx = edx;
     t4 = ((uint32_t)fn_10312090(esi + 0xcu, arg2, 0xfu, eax, (*out_edx), out_edx));
     t5 = (*out_ecx);
-    t6 = (uint32_t)(*out_edx);
+    t6 = (*out_edx);
     t7 = XI_CALL_AT(-8, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)esi, (uintptr_t)0x1cu, (uintptr_t)0u);
     return ((uint32_t)t7 & 0xffffff00u) | 1u;
     return (uint32_t)eax;

@@ -16,7 +16,7 @@ uint32_t XiFileImpl_fn_101c2e70(uint32_t pnx_entry, struct XiFileImpl *self, uin
     uint32_t pnx_esp = pnx_sp0_src - 0x4d8u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_4c4;
     uint32_t t1;
     uint32_t t2;
@@ -109,7 +109,7 @@ E_101c2ee7:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4c8u;
 
-    t9 = (XiFileImpl_fileThreadResume(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = XiFileImpl_fileThreadResume(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t9;
 E_101c2eee:
     *out_ebp = xi_ld32(pnx_sp0 + (-1224));

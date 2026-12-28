@@ -159,7 +159,7 @@ E_1025c0ad:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg3));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t11 = (char_is_double_byte_lead(arg3, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (char_is_double_byte_lead(arg3, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     esi = arg3;
     edi = arg1;
     ecx = t11 >> 2u;

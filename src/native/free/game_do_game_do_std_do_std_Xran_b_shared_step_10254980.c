@@ -18,7 +18,7 @@ void game_do_game_do_std_do_std_Xran_b_shared_step(uint32_t pnx_entry, unsigned 
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_8;
     uint32_t t1;
@@ -101,7 +101,7 @@ E_1025499b:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(1u));
     *out_edx = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    *out_eax = (uint32_t)(uintptr_t)((game_do_std_do_std_Xran_b_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), t1, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), in_ebx, edi, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x10u), 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    *out_eax = (uint32_t)(uintptr_t)((game_do_std_do_std_Xran_b_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), t1, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), in_ebx, edi, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x10u), 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t2 = (*out_edx);
     t3 = xi_ld32(self + (24));
     if ((uint32_t)((int32_t)(xi_ld32(self + (28)) - xi_ld32(self + (24))) >> 2u) >= 1u)

@@ -3,7 +3,7 @@
 #include "free_ctrandisp2_1031de3a_1031de3a.h"
 #include "free_87except_10324571_10324571.h"
 
-void free_ctrandisp2_1031de3a(uint32_t pnx_entry, uint32_t in_c0, uint32_t in_c1, uint32_t in_c2, uint32_t in_c3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_c0, uint32_t *out_c2, uint32_t *out_c3, uint32_t *out_df, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t free_ctrandisp2_1031de3a(uint32_t pnx_entry, uint32_t in_c0, uint32_t in_c1, uint32_t in_c2, uint32_t in_c3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_c0, uint32_t *out_c2, uint32_t *out_c3, uint32_t *out_df, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -16,10 +16,10 @@ void free_ctrandisp2_1031de3a(uint32_t pnx_entry, uint32_t in_c0, uint32_t in_c1
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 double d2;
     double d3;
-    uint32_t eax;
-    uint32_t ebx;
-    uint32_t edi;
-    uint32_t esi;
+    uint32_t eax = in_eax;
+    uint32_t ebx = in_ebx;
+    uint32_t edi = in_edi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t4;
     uint32_t t5;
@@ -128,7 +128,7 @@ E_1031de8f:
     *out_ebx = ebx;
     *out_esi = esi;
     *out_edi = edi;
-    return;                                   /* the pop and the push moved to 1031df3b and 1031df63 */
+    return (uint32_t)(eax);                                   /* the pop and the push moved to 1031df3b and 1031df63 */
 L_1031de6d: ;
 E_1031de6d:
     if ((xi_ld16(XI_PTR(unsigned char *, in_ebp) + (-164)) & 0x20u) != 0u)

@@ -20,7 +20,7 @@ uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t sf;
     uint32_t t1;
     uint32_t t10;
@@ -236,7 +236,7 @@ E_100f5f0f:
         *out_edx = edx;
         t13 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t14 = (FFPMsg_Ctrl_StartRecvProc(0u, XI_CAST(unsigned char *, t13), edi, in_af, in_cf, in_df, in_ebp, ebx, edi, in_esi, in_of, in_pf, sf, in_zf, ebx, edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t14 = (FFPMsg_Ctrl_StartRecvProc(0u, XI_CAST(unsigned char *, t13), edi, in_af, in_cf, in_df, in_ebp, ebx, edi, in_esi, in_of, in_pf, sf, in_zf, ebx, edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t15 = (*out_ecx);
         t16 = (*out_edx);
         eax = t14;

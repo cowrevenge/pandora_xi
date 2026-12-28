@@ -68,7 +68,7 @@ L_100cef37: ;
     {
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t12 = (CXiSchStatus_Destructor(XI_CAST(unsigned char *, arg3), eax, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t12 = (CXiSchStatus_Destructor(XI_CAST(unsigned char *, arg3), eax, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t13 = (*out_ecx);
         t14 = (*out_edx);
         xi_st32(pnx_sp0 + (-12), (uint32_t)(arg3));
@@ -107,7 +107,7 @@ L_100cef6e: ;
     *out_eax = eax;
     *out_edx = arg2;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t8 = (YmResourceFile_fn_10072fb0(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t8 = (YmResourceFile_fn_10072fb0(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t9 = (*out_edx);
     *out_edx = t9;
     pnx_esp = pnx_sp0_src - 0x18u;

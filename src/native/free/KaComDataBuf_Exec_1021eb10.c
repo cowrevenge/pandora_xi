@@ -221,7 +221,7 @@ E_1021ec4b:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t10 = (uint32_t)(uintptr_t)((KaComDataBuf_ctor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t10 = (uint32_t)(uintptr_t)((KaComDataBuf_ctor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t11 = (*out_edx);
     if (t10 != 0xffffffffu)
     {
@@ -240,7 +240,7 @@ E_1021ec64:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t12 = (uint32_t)(uintptr_t)((KaComDataBuf_ReqSearch((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t12 = (uint32_t)(uintptr_t)((KaComDataBuf_ReqSearch((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t13 = (*out_edx);
     if (t12 == 0xffffffffu) goto L_1021ec93;
     edx = t13;

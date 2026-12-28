@@ -19,7 +19,7 @@ void SqmdSort_in_file_sqmdSort(uintptr_t *param_1, uintptr_t *out_eax, uintptr_t
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = ((XI_AT(-8) SqmdSort_in_file_sqmdSort_a(((void *)(*out_ecx)), (struct o_1029b1f0_1 *)((struct o_1029b1c0_2 *)(*out_eax)), (uint32_t)(*out_edx), out_edx)), 0u);
+    *out_eax = (XI_AT(-8) SqmdSort_in_file_sqmdSort_a(((void *)(*out_ecx)), (struct o_1029b1f0_1 *)((struct o_1029b1c0_2 *)(*out_eax)), (uint32_t)(*out_edx), out_edx));
     *out_eax = ((uint32_t)sqMemFree(-16, *param_1, (uintptr_t)(&g_103bc66c), 0x59, 0u, out_eax, &pnx_callee_ecx, out_edx));
     *param_1 = 0;
     return;

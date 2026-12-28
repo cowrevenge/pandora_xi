@@ -33,7 +33,7 @@ double d18;
     uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -310,7 +310,7 @@ E_1006c70e:
     t46 = xi_ld32(XI_PTR(unsigned char *, esi) + (3528));
     pnx_esp = pnx_sp0_src - 0x8u;
 
-    t47 = (Gfx_CalcFVFStride(0x44u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t47 = (Gfx_CalcFVFStride(0x44u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t48 = (*out_edx);
     eax = t47;
     edx = t48;
@@ -351,7 +351,7 @@ E_1006c75e:
     t59 = xi_ld32(XI_PTR(unsigned char *, esi) + (3528));
     pnx_esp = pnx_sp0_src - 0x8u;
 
-    t60 = (Gfx_CalcFVFStride(0x44u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t60 = (Gfx_CalcFVFStride(0x44u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t61 = (*out_edx);
     eax = t60;
     edx = t61;
@@ -386,7 +386,7 @@ E_1006c7ce:
     t68 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
     pnx_esp = pnx_sp0_src - 0x8u;
 
-    t69 = (KO_MapLocation_fn_1000a390(xi_ld32(XI_PTR(unsigned char *, t68) + (3528)), 1u, 0u, 0x3f800000u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t69 = (KO_MapLocation_fn_1000a390(xi_ld32(XI_PTR(unsigned char *, t68) + (3528)), 1u, 0u, 0x3f800000u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t70 = (*out_edx);
     eax = t69;
     edx = t70;
@@ -449,7 +449,7 @@ E_1006c843:
     t83 = xi_ld32(XI_PTR(unsigned char *, esi) + (3528));
     pnx_esp = pnx_sp0_src - 0x8u;
 
-    t84 = (Gfx_CalcFVFStride(0x104u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t84 = (Gfx_CalcFVFStride(0x104u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t85 = (*out_edx);
     eax = t84;
     edx = t85;

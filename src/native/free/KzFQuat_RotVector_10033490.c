@@ -14,9 +14,9 @@ void KzFQuat_RotVector(struct o_1000f790_1 *self, struct o_10033490_1 *arg1, str
 #define l_5c (*(uintptr_t *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(uintptr_t *)(uintptr_t)(xi_my + (-88)))
 #define l_54 (*(uintptr_t *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(struct o_101f7300_v2 *)(uintptr_t)(xi_my + (-80)))
-#define l_40 (*(struct o_101f7300_v2 *)(uintptr_t)(xi_my + (-64)))
-#define l_30 (*(struct o_n8331 *)(uintptr_t)(xi_my + (-48)))
+#define l_50 (*(struct o_100764c0_v11 *)(uintptr_t)(xi_my + (-80)))
+#define l_40 (*(struct o_100764c0_v11 *)(uintptr_t)(xi_my + (-64)))
+#define l_30 (*(struct o_n8389 *)(uintptr_t)(xi_my + (-48)))
 #define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct x_KzFQuat *)(uintptr_t)(xi_my + (-32)))
 #define l_10 (*(struct x_KzFQuat *)(uintptr_t)(xi_my + (-16)))
@@ -26,9 +26,9 @@ void KzFQuat_RotVector(struct o_1000f790_1 *self, struct o_10033490_1 *arg1, str
     uintptr_t l_5c;
     uintptr_t l_58;
     uintptr_t l_54;
-    struct o_101f7300_v2 l_50;
-    struct o_101f7300_v2 l_40;
-    struct o_n8331 l_30;
+    struct o_100764c0_v11 l_50;
+    struct o_100764c0_v11 l_40;
+    struct o_n8389 l_30;
     uint32_t l_24;
     struct x_KzFQuat l_20;
     struct x_KzFQuat l_10;

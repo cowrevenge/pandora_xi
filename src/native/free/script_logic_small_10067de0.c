@@ -9,7 +9,7 @@
 #else
 extern uintptr_t script_string_scan_small_a(uintptr_t, uintptr_t, uintptr_t);
 #endif
-uintptr_t script_logic_small(struct o_10067de0_0 *self, struct o_10067de0_1 *arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t script_logic_small(struct o_10067de0_0 *self, struct o_10064440_0 *arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t eax;
     uint32_t edx;
@@ -28,11 +28,11 @@ L_10067dee:;
     *out_edx = edx;
     t1 = ((uint32_t)script_string_scan_small_a((uintptr_t)self, eax, 0u));
     t2 = (uint32_t)(*out_edx);
-    if (((struct o_10067de0_v9 *)esi)[1].f_0 != 0u)
+    if (((struct o_10064440_v2 *)esi)[1].f_0 != 0u)
     {
-        eax = (t1 & 0xffffff00u) | ((struct o_10067de0_v9 *)esi)[1].f_0;
+        eax = (t1 & 0xffffff00u) | ((struct o_10064440_v2 *)esi)[1].f_0;
         edx = t2;
-        esi = (uintptr_t)((((struct o_10067de0_v9 *)esi) + (1)));
+        esi = (uintptr_t)((((struct o_10064440_v2 *)esi) + (1)));
         goto L_10067dee;
     }
     edx = t2;
@@ -45,4 +45,4 @@ L_10067dfe:;
 #undef script_string_scan_small_a
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_logic_small(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)script_logic_small((struct o_10067de0_0 *)(uintptr_t)(a0), (struct o_10067de0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))
+#define script_logic_small(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)script_logic_small((struct o_10067de0_0 *)(uintptr_t)(a0), (struct o_10064440_0 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))

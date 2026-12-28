@@ -53,7 +53,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
         *out_eax = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
         *out_edx = t4;
         t5 = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
-        t6 = (Time_Normalize(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), t5, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t6 = Time_Normalize(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), t5, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
         t7 = (*out_edx);
         xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
         t8 = (Time_FromHours(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), arg1, (pnx_esp - 0x8u)), 0u);

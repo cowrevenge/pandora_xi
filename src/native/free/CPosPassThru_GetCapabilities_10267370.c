@@ -37,7 +37,7 @@ uintptr_t CPosPassThru_GetCapabilities(struct o_10267370_0 *arg1, uintptr_t arg2
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    struct o_100057d0_v233 *t3;
+    struct o_100057d0_v235 *t3;
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;

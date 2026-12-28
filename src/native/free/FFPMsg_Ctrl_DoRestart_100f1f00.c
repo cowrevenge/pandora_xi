@@ -56,7 +56,7 @@ uint32_t FFPMsg_Ctrl_DoRestart(uint32_t pnx_entry, uintptr_t self, uint32_t arg1
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_1007eb60_v93 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_1007eb60_v96 *)(uintptr_t)(xi_my + (-8)))
 #else
     uintptr_t l_24;
     uintptr_t l_20;
@@ -65,14 +65,14 @@ uint32_t FFPMsg_Ctrl_DoRestart(uint32_t pnx_entry, uintptr_t self, uint32_t arg1
     uintptr_t l_14;
     uintptr_t l_10;
     uintptr_t l_c;
-    struct o_1007eb60_v93 l_8;
+    struct o_1007eb60_v96 l_8;
 #endif
     uintptr_t eax;
     uintptr_t ebp;
     uintptr_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uintptr_t loc_10;
     uintptr_t loc_14;
     uintptr_t loc_c;
@@ -106,7 +106,7 @@ uint32_t FFPMsg_Ctrl_DoRestart(uint32_t pnx_entry, uintptr_t self, uint32_t arg1
     struct x_FFMsg *t6;
     uint32_t t7;
     uint32_t t8;
-    struct o_100f1f00_v194 *t9;
+    struct o_100f1f00_v195 *t9;
     switch (pnx_entry)
     {
         case 1:
@@ -397,7 +397,7 @@ E_100f1f00:;
                 E_100f1f4a:;
                     *out_eax = (uintptr_t)((struct x_FFMsg *)eax);
                     *out_edx = edx;
-                    t9 = (FFMsg_MsgOperation_ctor((struct o_100f29e0_0 *)((struct x_FFMsg *)eax)), (struct o_100f1f00_v194 *)0);
+                    t9 = (FFMsg_MsgOperation_ctor((struct o_100f29e0_0 *)((struct x_FFMsg *)eax)), (struct o_100f1f00_v195 *)0);
                     t10 = (*out_ecx);
                     t11 = (uint32_t)(*out_edx);
                     eax = (uintptr_t)t9;
@@ -405,7 +405,7 @@ E_100f1f00:;
                     edx = t11;
                 }
             E_100f1f55:;
-                ((struct o_100f1f00_1 *)self)->f_20 = ((struct o_100f1f00_v194 *)eax);
+                ((struct o_100f1f00_1 *)self)->f_20 = ((struct o_100f1f00_v195 *)eax);
             }
         E_100f1f58:;
             if (((struct o_100f1f00_1 *)self)->f_24 != 0)
@@ -459,7 +459,7 @@ E_100f1f00:;
                 *out_eax = eax;
                 *out_ecx = ecx;
                 *out_edx = edx;
-                t18 = (gcFrinedNumGet(out_eax), 0u);
+                t18 = (gcFrinedNumGet(out_eax), (*out_eax));
                 t19 = (*out_ecx);
                 t20 = (uint32_t)(*out_edx);
                 if (((int16_t)t18) <= 0)
@@ -494,11 +494,11 @@ E_100f1f00:;
                     ecx = t22;
                     edx = t23;
                 E_100f1fa1:;
-                    l_18 = (uintptr_t)((struct o_100f1f00_v239 *)eax);
-                    *out_eax = (uintptr_t)((struct o_100f1f00_v239 *)eax);
+                    l_18 = (uintptr_t)((struct o_100f1f00_v241 *)eax);
+                    *out_eax = (uintptr_t)((struct o_100f1f00_v241 *)eax);
                     *out_ecx = ecx;
                     *out_edx = edx;
-                    t24 = (gcFriendSttsFlgMsgClear((struct o_100e63c0_0 *)((struct o_100f1f00_v239 *)eax)), 0u);
+                    t24 = (gcFriendSttsFlgMsgClear((struct o_100e63c0_0 *)((struct o_100f1f00_v241 *)eax)), 0u);
                     t25 = (*out_ecx);
                     t26 = (uint32_t)(*out_edx);
                     eax = t24;
@@ -537,7 +537,7 @@ E_100f1f00:;
                 *out_eax = (uintptr_t)(&l_8);
                 *out_edx = edx;
                 t27 = ((struct o_100f1f00_1 *)self)->f_6;
-                t28 = (XI_AT(-40) FFPMsg_Ctrl_ScanMessage((struct o_100f25f0_0 *)self, (struct o_100647c0_v7 *)(&l_8), 0xffffffffu, (uintptr_t)c_100f2020, self, out_eax));
+                t28 = (XI_AT(-40) FFPMsg_Ctrl_ScanMessage((struct o_100f25f0_0 *)self, (struct o_100647c0_v8 *)(&l_8), 0xffffffffu, (uintptr_t)c_100f2020, self, out_eax));
                 t29 = (uint32_t)(*out_edx);
                 if (t28 != 0)
                 {

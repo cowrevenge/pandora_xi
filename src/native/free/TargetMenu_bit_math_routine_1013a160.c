@@ -14,7 +14,7 @@
 extern void CTkHelp_do_SetTextFwd(uintptr_t);
 #define CTkHelp_do_SetTextFwd(sp, ...) (CTkHelp_do_SetTextFwd)(__VA_ARGS__)
 #endif
-void TargetMenu_bit_math_routine(uint32_t pnx_entry, struct o_1013a160_1 *self, uint32_t in_eax, uint32_t in_ebx, uintptr_t in_edx, uint32_t machine_eax, uint32_t machine_ebx, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void TargetMenu_bit_math_routine(uint32_t pnx_entry, struct o_1013a160_1 *self, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_edx, uintptr_t machine_eax, uint32_t machine_ebx, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -24,7 +24,7 @@ void TargetMenu_bit_math_routine(uint32_t pnx_entry, struct o_1013a160_1 *self, 
     uint32_t l_8;
     uint32_t l_4;
 #endif
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ebx;
     uintptr_t edx;
     switch (pnx_entry)
@@ -107,15 +107,15 @@ void TargetMenu_bit_math_routine(uint32_t pnx_entry, struct o_1013a160_1 *self, 
 E_1013a160:;
     if (((int8_t)(self->f_8 + 1u)) < 1)
     {
-        eax = (in_eax & 0xffffff00u) | ((uint8_t)(self->f_8 + 1u));
+        eax = ((uint32_t)in_eax & 0xffffff00u) | ((uint8_t)(self->f_8 + 1u));
         ebx = (in_ebx & 0xffffff00u) | self->f_8;
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | ((uint8_t)(self->f_8 + 1u));
+        eax = ((uint32_t)in_eax & 0xffffff00u) | ((uint8_t)(self->f_8 + 1u));
         ebx = (in_ebx & 0xffffff00u) | self->f_8;
     E_1013a16d:;
-        eax = eax & 0xffffff00u;
+        eax = (uint32_t)eax & 0xffffff00u;
     }
 E_1013a16f:;
     if (((uint8_t)eax) == ((uint8_t)ebx))
@@ -139,13 +139,13 @@ E_1013a17e:;
 E_1013a186:;
     if (((int8_t)(((uint8_t)eax) + 1u)) < 1)
     {
-        eax = (eax & 0xffffff00u) | ((uint8_t)(((uint8_t)eax) + 1u));
+        eax = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)(((uint8_t)eax) + 1u));
     }
     else
     {
-        eax = (eax & 0xffffff00u) | ((uint8_t)(((uint8_t)eax) + 1u));
+        eax = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)(((uint8_t)eax) + 1u));
     E_1013a18c:;
-        eax = eax & 0xffffff00u;
+        eax = (uint32_t)eax & 0xffffff00u;
     }
 E_1013a18e:;
     if (((uint8_t)eax) != ((uint8_t)ebx))
@@ -166,4 +166,4 @@ E_1013a192:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_bit_math_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) TargetMenu_bit_math_routine(((a0) == 0x1013a16du ? 1u : (a0) == 0x1013a16fu ? 2u : (a0) == 0x1013a173u ? 3u : (a0) == 0x1013a17eu ? 4u : (a0) == 0x1013a186u ? 5u : (a0) == 0x1013a18cu ? 6u : (a0) == 0x1013a18eu ? 7u : (a0) == 0x1013a192u ? 8u : 0u), (struct o_1013a160_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define TargetMenu_bit_math_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) TargetMenu_bit_math_routine(((a0) == 0x1013a16du ? 1u : (a0) == 0x1013a16fu ? 2u : (a0) == 0x1013a173u ? 3u : (a0) == 0x1013a17eu ? 4u : (a0) == 0x1013a186u ? 5u : (a0) == 0x1013a18cu ? 6u : (a0) == 0x1013a18eu ? 7u : (a0) == 0x1013a192u ? 8u : 0u), (struct o_1013a160_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

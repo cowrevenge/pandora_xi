@@ -518,7 +518,7 @@ E_102ee6ce:
         xi_st32(pnx_sp0 + (-320), (uint32_t)(in_ebx));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x13cu;
-        t60 = (D3DX_jpeg_alloc_huff_table(in_ebx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t60 = (D3DX_jpeg_alloc_huff_table(in_ebx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t61 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t60));
         edx = t61;

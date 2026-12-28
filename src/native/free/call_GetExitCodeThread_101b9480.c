@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "call_GetExitCodeThread_101b9480.h"
 
-uint32_t call_GetExitCodeThread(struct o_1000f790_v127 *self, uint32_t eax, uint32_t edx, uintptr_t *out_eax)
+uint32_t call_GetExitCodeThread(struct o_1000be50_v51 *self, uint32_t eax, uint32_t edx, uintptr_t *out_eax)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -26,4 +26,4 @@ uint32_t call_GetExitCodeThread(struct o_1000f790_v127 *self, uint32_t eax, uint
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define call_GetExitCodeThread(a0, a1, a2, a3, a4) (XI_SP(a3) call_GetExitCodeThread((struct o_1000f790_v127 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4)))
+#define call_GetExitCodeThread(a0, a1, a2, a3, a4) (XI_SP(a3) call_GetExitCodeThread((struct o_1000be50_v51 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

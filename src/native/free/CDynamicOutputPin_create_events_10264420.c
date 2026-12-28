@@ -22,7 +22,7 @@ uintptr_t CDynamicOutputPin_create_events(uint32_t pnx_entry, struct o_10264420_
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
     uintptr_t esi;
     uintptr_t loc_c;

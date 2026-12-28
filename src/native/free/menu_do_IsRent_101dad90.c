@@ -43,7 +43,7 @@ uint32_t menu_do_IsRent(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in_af, uin
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -62,7 +62,7 @@ uint32_t menu_do_IsRent(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in_af, uin
     }
 E_101dad90:;
     *out_edx = in_edx;
-    t1 = (YkMyroom_YkMyroom_IsRent(out_eax), 0u);
+    t1 = (YkMyroom_YkMyroom_IsRent(out_eax), (uint32_t)(*out_eax));
     t2 = (*out_edx);
     if (((uint8_t)t1) == 0u)
     {
@@ -74,7 +74,7 @@ E_101dad90:;
 E_101dad9f:;
     *out_eax = arg1;
     *out_edx = edx;
-    t3 = (YkWndItem_Open(-8, 0x0u, g_10663740, arg1, in_df, in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
+    t3 = (YkWndItem_Open(-8, 0x0u, g_10663740, arg1, in_df, in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
     t4 = (*out_edx);
     *out_edx = t4;
     t5 = CTkMsgWinData_CTkMsgWinData_AddErrMsg(-8, 0x0u, g_10578158, 5u, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);

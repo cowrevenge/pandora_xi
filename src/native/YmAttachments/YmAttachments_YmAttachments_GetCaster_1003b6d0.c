@@ -19,7 +19,7 @@ uintptr_t YmAttachments_YmAttachments_GetCaster(struct o_1003b6d0_0 *self, uintp
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;

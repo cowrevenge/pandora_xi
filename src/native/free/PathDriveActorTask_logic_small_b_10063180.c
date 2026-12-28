@@ -3,9 +3,9 @@
 #include "PathDriveActorTask_logic_small_b_10063180.h"
 #include "YmFreeMem_prefixed_10028700.h"
 
-void PathDriveActorTask_logic_small_b(struct o_10019210_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t PathDriveActorTask_logic_small_b(struct o_10019210_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
@@ -23,7 +23,7 @@ void PathDriveActorTask_logic_small_b(struct o_10019210_0 *self, uint32_t in_edx
         t4 = self->f_8;
         (YmFreeMem_prefixed((void *)((struct o_10019210_0 *)(*out_ecx)), t4, t4), 0u);
     }
-    return;
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

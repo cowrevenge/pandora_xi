@@ -2,11 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_abisortw_fn_1021e830_1021e830.h"
 
-void menu_abisortw_fn_1021e830(struct menu_abisortw *self, uint32_t pnx_sp0_src)
+uint32_t menu_abisortw_fn_1021e830(struct menu_abisortw *self, uint32_t pnx_sp0_src)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     if ((int32_t)(uintptr_t)(self->field_0x24) <= 0) goto L_1021e860;
@@ -28,5 +28,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_1021e860: ;
     self->field_0x34 = (uint8_t)(0u);
 ;
-    return;
+    return (uint32_t)(eax);
 }

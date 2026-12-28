@@ -1,7 +1,6 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10204cd0 */
 #define XI_TYPED
 #include "YkWndParty_InfoCallBack_10204cd0.h"
-#include "FFWCaInitQueryGroupInfo_10103f60.h"
 #include "FFWCaSetAllianceID_10107650.h"
 #include "FFWCaSetPartyID_10107640.h"
 
@@ -11,6 +10,13 @@
 #define gcCacheGetQueryGrpInfoArea(a0, a1, a2) (gcCacheGetQueryGrpInfoArea)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
 #else
 extern void gcCacheGetQueryGrpInfoArea(uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: FFWCaInitQueryGroupInfo */
+#ifdef XI_JUDGE32
+#include "FFWCaInitQueryGroupInfo_10103f60.h"
+#define FFWCaInitQueryGroupInfo(a0) (FFWCaInitQueryGroupInfo)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void FFWCaInitQueryGroupInfo(uintptr_t);
 #endif
 /* not converted yet: TargetMenu_SetText */
 #ifdef XI_JUDGE32
@@ -51,10 +57,10 @@ void YkWndParty_InfoCallBack(uint32_t pnx_entry, void *self, uint32_t arg1, uint
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_10030c40_0 *t1;
+    struct o_10204cd0_v30 *t1;
     uintptr_t t10;
     uintptr_t t11;
-    uint32_t t12;
+    uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
@@ -66,7 +72,7 @@ void YkWndParty_InfoCallBack(uint32_t pnx_entry, void *self, uint32_t arg1, uint
     uint32_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     uint32_t t9;
     switch (pnx_entry)
@@ -135,7 +141,7 @@ E_10204cd0:;
         *out_eax = eax;
         *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-        t1 = (gcCacheGetQueryGrpInfoArea(out_eax, out_ecx, out_edx), (struct o_10030c40_0 *)0);
+        t1 = (gcCacheGetQueryGrpInfoArea(out_eax, out_ecx, out_edx), ((struct o_10204cd0_v30 *)(*out_eax)));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if (t1 == 0)
@@ -153,7 +159,7 @@ E_10204cd0:;
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
-            t4 = (FFWCaInitQueryGroupInfo((struct o_10030c20_0 *)((struct o_10030c40_0 *)esi)), 0u);
+            t4 = (FFWCaInitQueryGroupInfo((uintptr_t)((struct o_10204cd0_v30 *)esi)), 0u);
             t5 = (*out_ecx);
             t6 = (*out_edx);
             if (((uint8_t)arg1) != 5u)
@@ -163,7 +169,7 @@ E_10204cd0:;
             E_10204d03:;
                 *out_eax = eax;
                 *out_edx = edx;
-                t9 = (FFWCaSetPartyID(((uintptr_t *)esi), arg2), 0u);
+                t9 = (FFWCaSetPartyID((struct o_100e1770_0 *)((struct o_100182e0_0 *)esi), arg2), 0u);
                 t10 = (*out_edx);
                 eax = t9;
                 edx = t10;
@@ -175,7 +181,7 @@ E_10204cd0:;
             E_10204cf6:;
                 *out_eax = arg2;
                 *out_edx = edx;
-                t7 = (FFWCaSetAllianceID((struct o_1001b0f0_v29 *)((struct o_10018310_3 *)esi), arg2, out_eax, out_ecx), 0u);
+                t7 = (FFWCaSetAllianceID((struct o_10107650_0 *)((struct o_10204cd0_v59 *)esi), arg2, out_eax, out_ecx), (*out_eax));
                 t8 = (*out_edx);
                 eax = t7;
                 edx = t8;
@@ -183,7 +189,7 @@ E_10204cd0:;
         E_10204d0e:;
             *out_edx = edx;
             t11 = g_10664494;
-            t12 = (YkWndSearchList_OpenSearch(-32, 0x0u, t11, 3u, esi, 0u, 0u, 0u, 0u, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), esi, esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+            t12 = (YkWndSearchList_OpenSearch(-32, 0x0u, t11, 3u, esi, 0u, 0u, 0u, 0u, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), esi, esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
             t13 = (*out_ecx);
             t14 = (*out_edx);
             *out_edx = t14;
@@ -203,6 +209,7 @@ E_10204d41:;
 }
 
 #undef gcCacheGetQueryGrpInfoArea
+#undef FFWCaInitQueryGroupInfo
 #undef TargetMenu_SetText
 #undef YkWndSearchList_OpenSearch
 #undef l_4

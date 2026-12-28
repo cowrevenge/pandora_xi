@@ -26,14 +26,14 @@ extern uintptr_t ChatLog_AddMessage7Code37B(uintptr_t, uintptr_t, uintptr_t, uin
 extern void ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex(sp, ...) (ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex)(__VA_ARGS__)
 #endif
-void ChatLog_AddMessage7Code37B_wrapper_a(uintptr_t arg1, uint32_t in_edx)
+void ChatLog_AddMessage7Code37B_wrapper_a(uintptr_t arg1, uintptr_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     struct o_101d7600_2 *ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;
@@ -45,7 +45,7 @@ void ChatLog_AddMessage7Code37B_wrapper_a(uintptr_t arg1, uint32_t in_edx)
     ecx = g_10663444;
     if (((struct o_101d7bc0_0 *)arg1)->f_6 != 1u)
     {
-        edx = (in_edx & 0xffffff00u) | ((struct o_101d7bc0_0 *)arg1)->f_6;
+        edx = ((uint32_t)in_edx & 0xffffff00u) | ((struct o_101d7bc0_0 *)arg1)->f_6;
         goto L_101d7bf2;
     }
     t1 = (((struct o_101d7bc0_0 *)arg1)->f_10 & 0xffffff00u) | (((struct o_101d7bc0_0 *)arg1)->f_10 == 0u);
@@ -67,4 +67,4 @@ L_101d7c04:;
 #undef ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ChatLog_AddMessage7Code37B_wrapper_a(a0, a1, a2) (XI_SP(a2) ChatLog_AddMessage7Code37B_wrapper_a((uintptr_t)(uintptr_t)(a0), (a1)))
+#define ChatLog_AddMessage7Code37B_wrapper_a(a0, a1, a2) (XI_SP(a2) ChatLog_AddMessage7Code37B_wrapper_a((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

@@ -309,7 +309,7 @@ E_10304f6c:
         t17 = xi_ld32(XI_PTR(unsigned char *, edi * 4u + esi + 0xa0u));
         *out_ecx = ecx;
         pnx_esp = pnx_sp0_src - 0x1cu;
-        *out_eax = (D3DX_jpeg_make_d_derived_tbl(0u, esi, t17, t16, in_df, in_ebp, ebx, edi, esi, in_of, in_pf, in_sf, zf, ebx, edi, esi, (pnx_esp - 0x18u), t16, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        *out_eax = (D3DX_jpeg_make_d_derived_tbl(0u, esi, t17, t16, in_df, in_ebp, ebx, edi, esi, in_of, in_pf, in_sf, zf, ebx, edi, esi, (pnx_esp - 0x18u), t16, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t18 = (*out_ecx);
         t19 = (*out_edx);
         ecx = t18;
@@ -400,7 +400,7 @@ E_10304fad:
     t22 = xi_ld32(XI_PTR(unsigned char *, edi * 4u + esi + 0xb0u));
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    *out_eax = (D3DX_jpeg_make_d_derived_tbl(0u, esi, t22, t21, in_df, in_ebp, ebx, edi, esi, in_of, in_pf, in_sf, zf, ebx, edi, esi, (pnx_esp - 0x18u), t21, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (D3DX_jpeg_make_d_derived_tbl(0u, esi, t22, t21, in_df, in_ebp, ebx, edi, esi, in_of, in_pf, in_sf, zf, ebx, edi, esi, (pnx_esp - 0x18u), t21, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t23 = (*out_ecx);
     t24 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, loc_c) + (72), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t21) + (0))));

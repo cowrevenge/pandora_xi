@@ -34,16 +34,16 @@ void M3fPrint(uint32_t pnx_entry, void *self, struct o_10297260_2 *arg1, uintptr
     double d23;
     double d4;
     double d5;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ecx;
-    uintptr_t edx;
-    uint32_t t1;
+    uintptr_t edx = in_edx;
+    uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t15;
     void *t16;
     uintptr_t t17;
-    uint32_t t18;
+    uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
     uintptr_t t20;
@@ -51,7 +51,7 @@ void M3fPrint(uint32_t pnx_entry, void *self, struct o_10297260_2 *arg1, uintptr
     uintptr_t t6;
     void *t7;
     uintptr_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     switch (pnx_entry)
     {
         case 1:
@@ -114,7 +114,7 @@ void M3fPrint(uint32_t pnx_entry, void *self, struct o_10297260_2 *arg1, uintptr
 E_10297260:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-16) sq_debug_print_indent(0u, ((void *)(*out_ecx)), arg3, eax, edx, in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+    t1 = ((XI_AT(-16) sq_debug_print_indent(0u, ((void *)(*out_ecx)), arg3, eax, edx, in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -136,7 +136,7 @@ E_10297290:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t9 = ((XI_AT(-44) sq_debug_print_indent(0u, ((void *)(*out_ecx)), arg3, eax, edx, in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+    t9 = ((XI_AT(-44) sq_debug_print_indent(0u, ((void *)(*out_ecx)), arg3, eax, edx, in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     eax = t9;
@@ -159,7 +159,7 @@ E_102972b7:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t18 = ((XI_AT(-44) sq_debug_print_indent(0u, ((void *)(*out_ecx)), arg3, eax, edx, in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+    t18 = ((XI_AT(-44) sq_debug_print_indent(0u, ((void *)(*out_ecx)), arg3, eax, edx, in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     t19 = (*out_ecx);
     t20 = (*out_edx);
     eax = t18;

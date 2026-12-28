@@ -370,7 +370,7 @@ E_101d57ec:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
-    t13 = (YkFurniture_GetY(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t13 = (YkFurniture_GetY(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t14 = (*out_edx);
     eax = t13;
     edx = t14;
@@ -449,7 +449,7 @@ E_101d591e:
 E_101d5928:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
-    t37 = (YkFurniture_YkFurniture_get_third_actor_model(ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t37 = (YkFurniture_YkFurniture_get_third_actor_model(ecx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t38 = (*out_ecx);
     t39 = (*out_edx);
     eax = t37;
@@ -471,7 +471,7 @@ E_101d592d:
 E_101d5937:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
-    t40 = (XiActor_GetHead((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t40 = (XiActor_GetHead((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t41 = (*out_edx);
     eax = t40;
     edx = t41;
@@ -493,7 +493,7 @@ E_101d5944:
 E_101d5948:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
-    t42 = (XiActor_GetNext(XI_CAST(uint32_t *, eax), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t42 = (XiActor_GetNext(XI_CAST(uint32_t *, eax), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t43 = (*out_edx);
     eax = t42;
     edx = t43;
@@ -955,7 +955,7 @@ E_101d5bf9:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
-    t89 = (YkFurniture_GetY(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, ebx) + (0))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t89 = (YkFurniture_GetY(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, ebx) + (0))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t90 = (*out_edx);
     eax = t89;
     edx = t90;

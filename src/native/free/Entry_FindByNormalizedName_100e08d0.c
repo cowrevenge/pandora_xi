@@ -9,7 +9,7 @@ uint32_t Entry_FindByNormalizedName(uint32_t pnx_entry, unsigned char *self, uin
     uint32_t pnx_esp = pnx_sp0_src - 0x40u;
 uint32_t cf;
     uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;

@@ -17,9 +17,9 @@ void YkWndTrackMenu_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t esi;
     uint32_t t1;
     uint32_t t10;
@@ -96,7 +96,7 @@ E_101feaf0:
 E_101feaf8:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t3 = (YkWndItemCtrlPlntSubC_update_cursor_help_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), esi, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = YkWndItemCtrlPlntSubC_update_cursor_help_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), esi, esi, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
@@ -121,7 +121,7 @@ E_101feb7f:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t15 = (menu_bluinven_fn_101fd9f0(ecx, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t15 = (menu_bluinven_fn_101fd9f0(ecx, esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     if (t15 == 0u)
@@ -169,7 +169,7 @@ E_101feb23:
         t9 = XiAtelMess_expand_entry_text(0u, XI_CAST(unsigned char *, xi_ld32(self + (20))), t7, in_ebp, in_ebx, in_edi, esi, in_ebx, in_edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t10 = (*out_edx);
         *out_edx = t10;
-        t11 = (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t9, t9, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t11 = CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t9, t9, (uint32_t *)(uintptr_t)(out_edx));
         t12 = (*out_edx);
         eax = t11;
         edx = t12;
@@ -180,7 +180,7 @@ E_101feb23:
 E_101feb15:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t5 = (YkWndItemCtrlPlntSubC_update_cursor_help_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), esi, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = YkWndItemCtrlPlntSubC_update_cursor_help_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), esi, esi, (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;

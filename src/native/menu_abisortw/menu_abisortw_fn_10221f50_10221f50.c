@@ -165,7 +165,7 @@ E_10221fdd:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t5 = (menu_sortyn_fn_102225f0(0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t5 = (menu_sortyn_fn_102225f0(0u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-40), (uint32_t)(2u));
@@ -173,7 +173,7 @@ E_10221fdd:
     *out_ecx = t6;
     *out_edx = t7;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t8 = (menu_sortyn_fn_102225f0(2u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t8 = (menu_sortyn_fn_102225f0(2u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t8));
@@ -195,7 +195,7 @@ E_1022204e:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x20u;
-        t17 = (CTkMenuCtrlData_CTkMenuCtrlData_get_button_text_slot((uint32_t)(uintptr_t)((self->field_0x8)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t17 = (CTkMenuCtrlData_CTkMenuCtrlData_get_button_text_slot((uint32_t)(uintptr_t)((self->field_0x8)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t18 = (*out_edx);
         if (edi == (self->field_0x30))
         {

@@ -125,7 +125,7 @@ E_102c71c5:
     xi_st32(XI_PTR(unsigned char *, edi) + (44), (uint32_t)(arg3 + eax));
     xi_st32(XI_PTR(unsigned char *, edi) + (56), (uint32_t)(arg2));
     pnx_esp = pnx_sp0_src - 0x4u;
-    *out_eax = (inflate_blocks_reset(XI_CAST(unsigned char *, ecx), edi, arg1, 0u, edi, edx, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (inflate_blocks_reset(XI_CAST(unsigned char *, ecx), edi, arg1, 0u, edi, edx, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = edi;
     goto L_102c71e2;
     return eax;

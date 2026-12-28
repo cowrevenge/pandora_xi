@@ -21,7 +21,7 @@ void CMoElemFamily_SharedEarlyExit(unsigned char *self, uint32_t in_df, uint32_t
     uint32_t pnx_esp = pnx_sp0_src;
 double d5;
     double d6;
-    uint32_t eax;
+    uint32_t eax = (*out_eax);
     uint32_t edx;
     uint32_t loc_8;
     uint32_t loc_c;

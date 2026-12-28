@@ -22,7 +22,7 @@ void XiSkeletonActor_fn_100d7160(struct o_100d7160_0 *param_1, uint32_t param_2,
     *out_eax = param_2;
     *out_esi = (uint32_t)(*out_ecx);
     (CXiSkeletonActor_Constructor_1Arg(-8, (uintptr_t)param_1, param_2, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-    param_1->f_0 = (struct o_n7877 *)c_103313e8;
+    param_1->f_0 = (struct o_n7938 *)c_103313e8;
     *out_eax = (uintptr_t)param_1;
     return;
 }

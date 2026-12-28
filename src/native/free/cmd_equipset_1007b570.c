@@ -17,10 +17,10 @@ uint32_t cmd_equipset(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32
 unsigned af;
     unsigned cf;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_4;
     unsigned of;

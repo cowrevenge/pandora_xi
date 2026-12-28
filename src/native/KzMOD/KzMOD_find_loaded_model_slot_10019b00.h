@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KzMOD_find_loaded_model_slot(uint32_t in_edx, uint32_t *out_edx);
+uint32_t KzMOD_find_loaded_model_slot(uint32_t in_edx, uint32_t *out_edx);

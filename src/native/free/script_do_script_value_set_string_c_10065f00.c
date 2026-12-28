@@ -18,7 +18,7 @@ uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_1618;
     uint32_t loc_1620;
     uint32_t loc_1624;
@@ -90,7 +90,7 @@ E_10065f00:
     xi_st32(pnx_sp0 + (-5696), (uint32_t)(0x103d3c84u));
     *out_eax = 0x1630u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x163cu);
-    t1 = (uint32_t)(uintptr_t)((script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x103d3c84u, 0u, 0u, in_edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)(script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x103d3c84u, 0u, 0u, in_edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
     *out_edx = t2;
     (gcPMsgDbg_ScanMessageCB_return_constant_helper((uint32_t)(pnx_sp0_src + (uint32_t)(-5636)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
@@ -132,7 +132,7 @@ E_10065f4a:
         xi_st32(pnx_sp0 + (-5700), (uint32_t)(loc_162c));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x1640u;
-        t6 = (gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(pnx_sp0_src + (uint32_t)(-5636)), loc_162c, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t6 = (gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(pnx_sp0_src + (uint32_t)(-5636)), loc_162c, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         xi_st32(pnx_sp0 + (-5700), (uint32_t)(t6));
         xi_st32(pnx_sp0 + (-5704), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-5652))));
         *out_ebx = ebx;

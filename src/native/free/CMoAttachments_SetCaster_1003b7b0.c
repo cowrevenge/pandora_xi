@@ -9,29 +9,29 @@
 /* not converted yet: XiActorHandle_SetActor */
 #ifdef XI_JUDGE32
 #include "XiActorHandle_SetActor_100814f0.h"
-#define XiActorHandle_SetActor(a0, a1, a2, a3) (XiActorHandle_SetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#define XiActorHandle_SetActor(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(XiActorHandle_SetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
 #else
-extern void XiActorHandle_SetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t XiActorHandle_SetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
 void CMoAttachments_SetCaster(struct o_1003b7b0_0 *self, struct o_1003b7b0_1 *arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t10;
     uint32_t t11;
     uintptr_t t12;
-    struct o_1003b7b0_v48 *t13;
-    uint32_t t14;
+    struct o_1003b7b0_v49 *t13;
+    uintptr_t t14;
     uintptr_t t15;
     uint32_t t16;
     uintptr_t t17;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    struct o_1003b7b0_v22 **t5;
-    struct o_1003b7b0_v22 *t6;
+    uintptr_t *t5;
+    uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
     uint32_t t9;
@@ -60,10 +60,10 @@ void CMoAttachments_SetCaster(struct o_1003b7b0_0 *self, struct o_1003b7b0_1 *ar
             eax = t3;
             edx = t4;
             *out_eax = eax;
-            t5 = ((struct o_1003b7b0_v22 **)(XI_AT(-16) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)self, edx, out_edx)));
-            *out_edx = (uintptr_t)(*t5);
+            t5 = ((uintptr_t *)(XI_AT(-16) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)self, edx, out_edx)));
+            *out_edx = *t5;
             t6 = *t5;
-            XI_CALL_AT(-12, (uintptr_t)t6->f_3e8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t5, (uintptr_t)self);
+            XI_CALL_AT(-12, (uintptr_t)((struct o_1003b7b0_v23 *)t6)->f_3e8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t5, (uintptr_t)self);
             t7 = (*out_edx);
             edx = t7;
         }
@@ -72,7 +72,7 @@ void CMoAttachments_SetCaster(struct o_1003b7b0_0 *self, struct o_1003b7b0_1 *ar
         t8 = g_10351d1c;
         t9 = (uint32_t)((uint32_t)(ActorHandle_SetFields((struct o_10081530_0 *)(&self->f_14), g_10351d18, t8), 0u));
         t10 = (*out_edx);
-        self->f_c = (struct o_1003b7b0_v48 *)arg1;
+        self->f_c = (struct o_1003b7b0_v49 *)arg1;
         if (arg1 == 0)
         {
             eax = t9;
@@ -90,7 +90,7 @@ void CMoAttachments_SetCaster(struct o_1003b7b0_0 *self, struct o_1003b7b0_1 *ar
                 eax = (uintptr_t)arg1->f_70;
                 *out_eax = eax;
                 *out_edx = edx;
-                t11 = (XiActor_fn_10085500((struct o_10081fb0_0 *)arg1, out_eax), (uint32_t)(*out_eax));
+                t11 = (XiActor_fn_10085500((struct o_10085500_0 *)arg1, out_eax), (uint32_t)(*out_eax));
                 t12 = (*out_edx);
                 if (((uint8_t)t11) != 0u)
                 {
@@ -103,7 +103,7 @@ void CMoAttachments_SetCaster(struct o_1003b7b0_0 *self, struct o_1003b7b0_1 *ar
                     t13 = self->f_c;
                     *out_eax = (uint32_t)eax;
                     *out_edx = (uintptr_t)t13;
-                    t14 = (uint32_t)((uint32_t)(XiActorHandle_SetActor((uintptr_t)(&self->f_14), (uintptr_t)t13, edx, out_edx), 0u));
+                    t14 = XiActorHandle_SetActor((uintptr_t)(&self->f_14), (uintptr_t)t13, edx, out_edx);
                     t15 = (*out_edx);
                     eax = t14;
                     edx = t15;

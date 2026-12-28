@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "XiControlActor_XiControlActor_empty_vslot131_100aa820.h"
 
-void XiControlActor_XiControlActor_empty_vslot131(struct o_100aa820_0 *self, struct o_100aa820_1 *arg1, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t XiControlActor_XiControlActor_empty_vslot131(struct o_100aa820_0 *self, struct o_100aa820_1 *arg1, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
@@ -32,8 +32,8 @@ L_100aa846:;
     self->a_34[78].f_0 = t5;
     eax = t4;
 L_100aa869:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiControlActor_XiControlActor_empty_vslot131(a0, a1, a2, a3, a4, a5) XiControlActor_XiControlActor_empty_vslot131((struct o_100aa820_0 *)(uintptr_t)(a0), (struct o_100aa820_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5))
+#define XiControlActor_XiControlActor_empty_vslot131(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)XiControlActor_XiControlActor_empty_vslot131((struct o_100aa820_0 *)(uintptr_t)(a0), (struct o_100aa820_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5)))

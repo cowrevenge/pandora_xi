@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CTkPostSubB_OnActive(struct o_1014db10_0 *self, uint32_t arg1);
+uintptr_t CTkPostSubB_OnActive(struct o_1014db10_0 *self, uint32_t arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CTkPostSubB_OnActive(a0, a1) CTkPostSubB_OnActive((struct o_1014db10_0 *)(uintptr_t)(a0), (a1))
+#define CTkPostSubB_OnActive(a0, a1) ((uint32_t)(uintptr_t)CTkPostSubB_OnActive((struct o_1014db10_0 *)(uintptr_t)(a0), (a1)))
 #endif

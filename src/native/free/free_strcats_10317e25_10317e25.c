@@ -3,12 +3,12 @@
 #include "free_strcats_10317e25_10317e25.h"
 #include "fn_10317510_10317510.h"
 
-void free_strcats_10317e25(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t free_strcats_10317e25(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -49,5 +49,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
         esi = xi_ld32(pnx_sp0 + (-8));
     }
     *out_esi = esi;
-    return;
+    return (uint32_t)(eax);
 }

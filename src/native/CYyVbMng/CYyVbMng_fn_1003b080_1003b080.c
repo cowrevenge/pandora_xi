@@ -17,7 +17,7 @@ uint32_t CYyVbMng_fn_1003b080(uint32_t pnx_entry, struct CYyVbMng *self, uint32_
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_14;
     uint32_t loc_18;

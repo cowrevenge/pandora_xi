@@ -41,7 +41,7 @@ uint32_t FsBufferedLog_flush_and_free_page(struct o_1018e780_0 *self, uint32_t i
         {
             esi = *edi;
             *out_eax = eax;
-            t1 = (FsBufferedLog_write_page_to_file(-4, 0x0u, (uintptr_t)esi, ebx, (uintptr_t)edi, edx, (uintptr_t)esi, ebx, (uintptr_t)edi, (uintptr_t)esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+            t1 = (FsBufferedLog_write_page_to_file(-4, 0x0u, (uintptr_t)esi, ebx, (uintptr_t)edi, edx, (uintptr_t)esi, ebx, (uintptr_t)edi, (uintptr_t)esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
             t2 = (uint32_t)(*out_ecx);
             t3 = (uint32_t)(*out_edx);
             (XI_AT(-8) operator_delete((uintptr_t)esi, out_eax, out_ecx));

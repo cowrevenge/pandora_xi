@@ -4,7 +4,7 @@
 #include "YmMenuShape_Draw_1011fb60.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void OpeningSubtitle_UpdateRangeEntries(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t OpeningSubtitle_UpdateRangeEntries(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -22,7 +22,7 @@ double d1;
     double d2;
     double d3;
     double d4;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t loc_4;
     uint32_t t11;
@@ -100,5 +100,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             }
         }
     }
-    return;
+    return (uint32_t)(eax);
 }

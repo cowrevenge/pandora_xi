@@ -37,7 +37,7 @@ uintptr_t CPosPassThru_IsFormatSupported(struct o_102673f0_0 *arg1, uintptr_t ar
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    struct o_10110a70_2 *t3;
+    struct o_102673f0_t3 *t3;
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;

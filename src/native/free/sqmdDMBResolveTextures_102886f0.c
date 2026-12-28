@@ -16,9 +16,9 @@ uint32_t sqmdDMBResolveTextures(uint32_t pnx_entry, unsigned char *self, uint32_
     uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_4;
@@ -136,7 +136,7 @@ E_10288703:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t1 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t1 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_ecx = t2;
@@ -194,7 +194,7 @@ E_1028877a:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x20u;
-            t10 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t10 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t11 = (*out_ecx);
             t12 = (*out_edx);
             *out_ebx = ebx;
@@ -227,7 +227,7 @@ E_102887d8:
                 *out_ecx = arg1;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x1cu;
-                t13 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t13 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 t14 = (*out_ecx);
                 t15 = (*out_edx);
                 *out_ebx = ebx;
@@ -278,7 +278,7 @@ E_10288826:
                 *out_ecx = ecx;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x20u;
-                t23 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t23 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 t24 = (*out_ecx);
                 t25 = (*out_edx);
                 *out_ebx = ebx;
@@ -334,7 +334,7 @@ E_10288915:
                     *out_ecx = ecx;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x20u;
-                    t54 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                    t54 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                     t55 = (*out_ecx);
                     t56 = (*out_edx);
                     *out_ebx = ebx;

@@ -16,7 +16,7 @@ void XiEvent_CodeClearEventNpc(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t 
 
     if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2))))) != 0) {
         *out_eax = (XiActor_clear_event_npc_mode(XI_CAST(uint32_t *, (*out_ecx))), 0u);
-        *out_eax = (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
+        *out_eax = XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_edx);
       }
       xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 1));
       return;

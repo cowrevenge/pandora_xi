@@ -35,7 +35,7 @@ void CTkPost_PhaseSelectWay(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *o
 ;
           return;
         }
-        *out_eax = (YmSePlayBeep(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u);
+        *out_eax = YmSePlayBeep(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
         *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(5);
 ;
         return;
@@ -66,7 +66,7 @@ void CTkPost_PhaseSelectWay(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *o
       default:
         return;
       }
-      *out_eax = (YmSePlayBeep(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u);
+      *out_eax = YmSePlayBeep(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
     switchD_1014d431_caseD_4:
       *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(5);
 ;

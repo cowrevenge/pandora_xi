@@ -23,10 +23,10 @@ void KO_ctor_alt(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uin
     uint32_t pnx_callee_zf = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ebx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -188,7 +188,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t35 = (uint32_t)(uintptr_t)((forward_to_ZoneMap_FreeDbgBoxList_stub((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34330u), eax, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t36 = (*out_edx);
     *out_edx = t36;
-    t37 = (uint32_t)(uintptr_t)((forward_to_ZoneMap_ReleaseBuffers_stub((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), eax, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t37 = (uint32_t)(uintptr_t)(forward_to_ZoneMap_ReleaseBuffers_stub((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), eax, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
     t38 = (*out_edx);
     eax = t37;
     edx = t38;
@@ -197,7 +197,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_101781b1: ;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t39 = (CYyObject_fn_1016fc80(edi - 0x78u, eax, 0u, ebx, edi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t39 = CYyObject_fn_1016fc80(edi - 0x78u, eax, 0u, ebx, edi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     t40 = (*out_edx);
     if (ebx != 1u)
     {

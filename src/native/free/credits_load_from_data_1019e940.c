@@ -102,7 +102,7 @@ L_1019e965:;
     return 0xffffffffu;
 L_1019e984:;
     t5 = (((uint32_t)edi + self->f_55) + self->f_56) + 1u;
-    ((XI_AT(-32) TextInputFiles_AllocZeroed(0u, ((void *)(*out_ecx)), (uintptr_t)(&self->f_2c), t5, in_df, eax, edi, edx, in_esi, (struct o_10003710_v50 *)edi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+    ((XI_AT(-32) TextInputFiles_AllocZeroed(0u, ((void *)(*out_ecx)), (uintptr_t)(&self->f_2c), t5, in_df, eax, edi, edx, in_esi, (struct o_10003710_v53 *)edi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     t6 = (((uint32_t)edi + self->f_55) + self->f_56) + 1u;
     t7 = self->f_55;
     self->f_30 = t6;

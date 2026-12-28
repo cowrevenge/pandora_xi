@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "YkWndItemCtrlAuction_YkWndItemCtrlAuction_remember_selected_item_101d8a40.h"
 
-void YkWndItemCtrlAuction_YkWndItemCtrlAuction_remember_selected_item(uintptr_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t YkWndItemCtrlAuction_YkWndItemCtrlAuction_remember_selected_item(uintptr_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -25,8 +25,8 @@ void YkWndItemCtrlAuction_YkWndItemCtrlAuction_remember_selected_item(uintptr_t 
         edx = t1;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemCtrlAuction_YkWndItemCtrlAuction_remember_selected_item(a0, a1, a2, a3) YkWndItemCtrlAuction_YkWndItemCtrlAuction_remember_selected_item((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define YkWndItemCtrlAuction_YkWndItemCtrlAuction_remember_selected_item(a0, a1, a2, a3) ((uint32_t)(uintptr_t)YkWndItemCtrlAuction_YkWndItemCtrlAuction_remember_selected_item((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3)))

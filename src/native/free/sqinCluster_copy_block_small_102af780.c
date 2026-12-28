@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "sqinCluster_copy_block_small_102af780.h"
 
-void sqinCluster_copy_block_small(struct o_102af780_0 *arg1, uint32_t arg2, uint32_t in_df)
+uintptr_t sqinCluster_copy_block_small(struct o_102af780_0 *arg1, uint32_t arg2, uint32_t in_df)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t esi;
@@ -24,7 +24,7 @@ void sqinCluster_copy_block_small(struct o_102af780_0 *arg1, uint32_t arg2, uint
             esi = (uintptr_t)arg1->f_38;
             ((struct o_101e28b0_0 *)esi)->f_0 = arg2;
             edi = (uintptr_t)(&((struct o_101e28b0_0 *)esi)->p_4);
-            ecx = ((((uint32_t)eax) * 4u) - 1u) >> 2u;
+            ecx = (((uint32_t)eax * 4u) - 1u) >> 2u;
             while (ecx)
             {
                 *((uint32_t *)edi) = *((uint32_t *)esi);
@@ -34,8 +34,8 @@ void sqinCluster_copy_block_small(struct o_102af780_0 *arg1, uint32_t arg2, uint
             }
         }
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqinCluster_copy_block_small(a0, a1, a2) sqinCluster_copy_block_small((struct o_102af780_0 *)(uintptr_t)(a0), (a1), (a2))
+#define sqinCluster_copy_block_small(a0, a1, a2) ((uint32_t)(uintptr_t)sqinCluster_copy_block_small((struct o_102af780_0 *)(uintptr_t)(a0), (a1), (a2)))

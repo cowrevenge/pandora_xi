@@ -19,9 +19,9 @@ uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -120,7 +120,7 @@ E_10256263:
     *out_esi = arg3;
     *out_ebp = ebp;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    *out_eax = (std_Xran(0u, ebp, ebx, edi, edx, esi, 0u, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (std_Xran(0u, ebp, ebx, edi, edx, esi, 0u, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     XI_TRAP(0x10256263u, "no way on");
 L_10256268: ;
 E_10256268:
@@ -174,7 +174,7 @@ E_102562a7:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t10 = (std_do_std_Xran_shared_step(XI_CAST(uint32_t *, ebp), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t10 = (std_do_std_Xran_shared_step(XI_CAST(uint32_t *, ebp), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t11 = (*out_edx);
         eax = t10;
         edx = t11;

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FsChatFilterConfigMenu_fn_10198fa0(struct o_10198fa0_0 *param_1, uint32_t param_2);
+void FsChatFilterConfigMenu_fn_10198fa0(struct o_10053860_0 *param_1, uint32_t param_2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FsChatFilterConfigMenu_fn_10198fa0(a0, a1) FsChatFilterConfigMenu_fn_10198fa0((struct o_10198fa0_0 *)(uintptr_t)(a0), (a1))
+#define FsChatFilterConfigMenu_fn_10198fa0(a0, a1) FsChatFilterConfigMenu_fn_10198fa0((struct o_10053860_0 *)(uintptr_t)(a0), (a1))
 #endif

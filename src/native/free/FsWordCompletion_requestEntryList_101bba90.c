@@ -17,11 +17,11 @@ uint32_t FsWordCompletion_requestEntryList(uint32_t pnx_entry, unsigned char *se
 unsigned af;
     unsigned cf;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     unsigned of;
     unsigned pf;
     unsigned sf;
@@ -113,7 +113,7 @@ E_101bbae0:
     xi_st8(self + (507), (uint8_t)((uint8_t)(eax >> 8u)));
     *out_ebx = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t1 = (uint32_t)(uintptr_t)((FsWordCompletion_SetupActive((uint32_t)(uintptr_t)(self), 0u, ebx, (uint32_t)(uintptr_t)(self), edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t1 = (uint32_t)(uintptr_t)((FsWordCompletion_SetupActive((uint32_t)(uintptr_t)(self), 0u, ebx, (uint32_t)(uintptr_t)(self), edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -143,10 +143,10 @@ E_101bbb39:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t4 = (FsWordCompletion_get_entry_count(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t4 = (FsWordCompletion_get_entry_count(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t5 = (*out_edx);
         xi_st32(self + (512), (uint32_t)(t4));
-        t6 = (FsWordCompletion_get_entry_list(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t6 = (FsWordCompletion_get_entry_list(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         xi_st32(self + (508), (uint32_t)(t6));
         eax = t6;
     }

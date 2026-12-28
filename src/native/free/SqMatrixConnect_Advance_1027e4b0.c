@@ -50,7 +50,7 @@ E_1027e4b0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = (SqMatrixConnect_IsConnected(XI_CAST(uint32_t *, arg1), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (SqMatrixConnect_IsConnected(XI_CAST(uint32_t *, arg1), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)
@@ -62,7 +62,7 @@ E_1027e4c7:
         *out_eax = eax;
         *out_ecx = ecx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t4 = (SqDebug_GetFlagByte14(XI_CAST(uint32_t *, arg1 + 0x20u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t4 = (SqDebug_GetFlagByte14(XI_CAST(uint32_t *, arg1 + 0x20u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t5 = (*out_ecx);
         if ((uint8_t)t4 != 0u)
         {

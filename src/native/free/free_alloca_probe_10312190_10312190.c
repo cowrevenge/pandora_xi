@@ -2,10 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_alloca_probe_10312190_10312190.h"
 
-void free_alloca_probe_10312190(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t machine_eax, uint32_t pnx_sp0_src, uint32_t arg_0x0)
+uint32_t free_alloca_probe_10312190(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t machine_eax, uint32_t pnx_sp0_src, uint32_t arg_0x0)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t sp2;
     uint32_t t1;
@@ -45,5 +45,5 @@ E_103121b0:
     sp2 = ecx - eax;
     xi_st32(XI_PTR(unsigned char *, sp2) + (-4), (uint32_t)(arg_0x0));
     if (sp2 - 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x103121beu, "returns from another frame");
-    return;
+    return (uint32_t)(eax);
 }

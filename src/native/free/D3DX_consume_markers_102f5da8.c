@@ -23,17 +23,17 @@ uintptr_t D3DX_consume_markers(void *self, struct o_102f5da8_1 *arg1, uint32_t i
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ebp;
-    struct o_102f5da8_v14 *edi;
+    struct o_102f5da8_v15 *edi;
     uint32_t edx;
-    uintptr_t esi;
-    struct o_102f5da8_v5 *t1;
+    uintptr_t esi = in_esi;
+    struct o_102f5da8_v6 *t1;
     uint32_t t10;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    struct o_102f5da8_v52 *t7;
+    struct o_102f5da8_v53 *t7;
     uintptr_t t8;
     uint32_t t9;
     if (arg1->f_18c->f_11 == 0u)

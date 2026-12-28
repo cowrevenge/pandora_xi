@@ -17,12 +17,12 @@ void FDtXiReportXiError(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, 
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_14;
     uint32_t loc_18;
     uint32_t loc_1c;
@@ -260,7 +260,7 @@ E_10114fd7:
             xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
             t22 = (XI_GLOBAL(uint32_t, 0x104e1b6cu));
             pnx_esp = pnx_sp0_src - 0x20u;
-            *out_eax = (FDtXi_fn_10114250(0u, XI_CAST(struct FDtXi *, t22), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            *out_eax = (FDtXi_fn_10114250(0u, XI_CAST(struct FDtXi *, t22), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t23 = (*out_ecx);
             t24 = (*out_edx);
             ecx = t23;
@@ -303,7 +303,7 @@ E_10114fff:
                         *out_ebx = ebx;
                         *out_eax = eax;
                         pnx_esp = pnx_sp0_src - 0x14u;
-                        t27 = (fn_10312eed(XI_CAST(unsigned char *, ecx), eax, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t27 = (fn_10312eed(XI_CAST(unsigned char *, ecx), eax, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                         t28 = (*out_ecx);
                         t29 = (*out_edx);
                         eax = t27;

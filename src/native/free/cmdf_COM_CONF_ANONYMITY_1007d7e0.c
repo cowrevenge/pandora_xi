@@ -41,7 +41,7 @@ uint32_t cmdf_COM_CONF_ANONYMITY(uint32_t pnx_entry, uint32_t arg3, uint32_t in_
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uint32_t of;
     uint32_t pf;

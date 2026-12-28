@@ -49,7 +49,7 @@ uint32_t CBaseFilter_JoinFilterGraph(uint32_t pnx_entry, void *self, uint32_t **
     uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
-    struct o_10003710_v50 *t20;
+    struct o_10003710_v53 *t20;
     uint32_t t21;
     uint32_t t22;
     uintptr_t t23;
@@ -306,7 +306,7 @@ E_1026198c:;
         t19 = ((uint32_t)eax * 2u) + 2u;
         l_20 = t19;
         *out_eax = (uint32_t)eax + 1u;
-        t20 = ((struct o_10003710_v50 *)(XI_AT(-36) Allocator_Generic(XI_ROOM(t19), out_eax, out_ecx, out_edx)));
+        t20 = ((struct o_10003710_v53 *)(XI_AT(-36) Allocator_Generic(XI_ROOM(t19), out_eax, out_ecx, out_edx)));
         t21 = (uint32_t)(*out_ecx);
         t22 = (uint32_t)(*out_edx);
         eax = (uintptr_t)t20;
@@ -320,7 +320,7 @@ E_1026198c:;
         E_102619ae:;
             t23 = edi;
             esi = arg3;
-            edi = (uintptr_t)((struct o_10003710_v50 *)eax);
+            edi = (uintptr_t)((struct o_10003710_v53 *)eax);
             ecx = (uint32_t)t23 >> 2u;
             while ((uint32_t)ecx)
             {

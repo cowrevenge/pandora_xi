@@ -15,7 +15,7 @@
 extern uintptr_t YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_step_get_job_level(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_step_get_job_level(sp, ...) (YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_step_get_job_level)(__VA_ARGS__)
 #endif
-void YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row(uintptr_t param_1, struct o_100db910_0 *param_2, uintptr_t param_3, struct o_10003710_v50 *in_ebx, struct o_10003710_v50 *in_edi, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row(uintptr_t param_1, struct o_100db910_0 *param_2, uintptr_t param_3, struct o_10003710_v53 *in_ebx, struct o_10003710_v53 *in_edi, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -39,4 +39,4 @@ void YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row(uintptr_t param_1, struct o_100db
 #undef YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_step_get_job_level
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row((uintptr_t)(uintptr_t)(a0), (struct o_100db910_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10003710_v50 *)(uintptr_t)(a3), (struct o_10003710_v50 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row((uintptr_t)(uintptr_t)(a0), (struct o_100db910_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10003710_v53 *)(uintptr_t)(a3), (struct o_10003710_v53 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

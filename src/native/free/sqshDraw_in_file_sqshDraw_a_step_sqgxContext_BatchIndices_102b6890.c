@@ -35,9 +35,9 @@ void sqshDraw_in_file_sqshDraw_a_step_sqgxContext_BatchIndices(uint32_t pnx_entr
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
-    uint32_t ebp;
-    uintptr_t ebx;
-    uintptr_t esi;
+    uint32_t ebp = in_ebp;
+    uintptr_t ebx = in_ebx;
+    uintptr_t esi = (uint32_t)in_esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -150,15 +150,15 @@ E_102b68af:;
         *out_eax = arg3;
         *out_ecx = (uintptr_t)arg2;
         *out_edx = arg1;
-        t1 = (game_do_Sub(-40, 0x0u, (uintptr_t)((struct o_102b6890_v62 *)esi), arg1, (uintptr_t)arg2, arg3, arg4, ebp, ebx, in_edi, (uintptr_t)((struct o_102b6890_v62 *)esi), ebx, in_edi, (uintptr_t)((struct o_102b6890_v62 *)esi), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+        t1 = (game_do_Sub(-40, 0x0u, (uintptr_t)((struct o_102b6890_v65 *)esi), arg1, (uintptr_t)arg2, arg3, arg4, ebp, ebx, in_edi, (uintptr_t)((struct o_102b6890_v65 *)esi), ebx, in_edi, (uintptr_t)((struct o_102b6890_v65 *)esi), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
         t2 = (uint32_t)(*out_ecx);
         t3 = (uint32_t)(*out_edx);
         XI_CALL_AT(-36, (uintptr_t)c_1028a820, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)5u, (uintptr_t)ebp, (uintptr_t)ebx);
-        if ((uintptr_t)((((struct o_102b6890_v62 *)esi) + (1))) <= arg4)
+        if ((uintptr_t)((((struct o_102b6890_v65 *)esi) + (1))) <= arg4)
         {
             ebx = (uint32_t)ebx + 4u;
             ebp = ebp - 2u;
-            esi = (uintptr_t)((((struct o_102b6890_v62 *)esi) + (1)));
+            esi = (uintptr_t)((((struct o_102b6890_v65 *)esi) + (1)));
             goto L_102b68e3;
         }
     E_102b6910:;

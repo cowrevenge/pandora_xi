@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmResourceFile_FindResourceUnder_100724c0.h"
 
-void YmResourceFile_FindResourceUnder(uintptr_t param_1, struct o_1002d680_1 *param_2, uint32_t param_3, uintptr_t param_4, uintptr_t *out_eax, uintptr_t *out_edx)
+void YmResourceFile_FindResourceUnder(uintptr_t param_1, struct o_10042660_0 *param_2, uint32_t param_3, uintptr_t param_4, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     *out_edx = param_4;
     *out_eax = (uintptr_t)param_2;
@@ -59,4 +59,4 @@ void YmResourceFile_FindResourceUnder(uintptr_t param_1, struct o_1002d680_1 *pa
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResourceFile_FindResourceUnder(a0, a1, a2, a3, a4, a5) YmResourceFile_FindResourceUnder((uintptr_t)(uintptr_t)(a0), (struct o_1002d680_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define YmResourceFile_FindResourceUnder(a0, a1, a2, a3, a4, a5) YmResourceFile_FindResourceUnder((uintptr_t)(uintptr_t)(a0), (struct o_10042660_0 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

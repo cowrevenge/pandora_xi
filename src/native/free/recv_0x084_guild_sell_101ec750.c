@@ -26,19 +26,19 @@ extern uintptr_t system_message_show_formatted(uint32_t, uintptr_t, uintptr_t, u
 extern uintptr_t ChatLog_AddMessage7Code37B(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
 #define ChatLog_AddMessage7Code37B(sp, ...) (ChatLog_AddMessage7Code37B)(__VA_ARGS__)
 #endif
-uint32_t recv_0x084_guild_sell(struct o_101ec660_0 *arg3, uintptr_t in_df, uint32_t in_eax, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t recv_0x084_guild_sell(struct o_101ec660_0 *arg3, uintptr_t in_df, uint32_t in_eax, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(uint32_t *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(uint32_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10077ed0_v111 *)(uintptr_t)(xi_my + (-84)))
+#define l_54 (*(struct o_10077ed0_v112 *)(uintptr_t)(xi_my + (-84)))
 #else
     uintptr_t l_60;
     uint32_t l_5c;
     uint32_t l_58;
-    struct o_10077ed0_v111 l_54;
+    struct o_10077ed0_v112 l_54;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ecx = 0u;
@@ -46,9 +46,9 @@ uint32_t recv_0x084_guild_sell(struct o_101ec660_0 *arg3, uintptr_t in_df, uint3
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uint32_t ecx;
-    uintptr_t edi;
-    uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t edi = in_edi;
+    uintptr_t edx = in_edx;
+    uintptr_t esi = in_esi;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -158,4 +158,4 @@ L_101ec799:;
 #undef l_60
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x084_guild_sell(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) recv_0x084_guild_sell((struct o_101ec660_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define recv_0x084_guild_sell(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) recv_0x084_guild_sell((struct o_101ec660_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

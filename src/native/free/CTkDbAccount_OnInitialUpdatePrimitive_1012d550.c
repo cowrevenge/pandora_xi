@@ -360,7 +360,7 @@ L_1012d7bb: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t47 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), edi + 1u, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t47 = CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), edi + 1u, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
     t48 = (*out_edx);
     if ((int32_t)(edi + 1u) < 9)
     {
@@ -374,7 +374,7 @@ L_1012d7bb: ;
     *out_edx = xi_ld32(self + (8));
     t50 = xi_ld32(self + (8));
     pnx_esp = pnx_sp0_src - 0x8u;
-    t51 = (uint32_t)(uintptr_t)((CTkDbAccount_CTkDbAccount_InputFildInit((struct CTkDbAccount *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t49, (pnx_esp - 0x8u)), 0u));
+    t51 = (uint32_t)(uintptr_t)(CTkDbAccount_CTkDbAccount_InputFildInit((struct CTkDbAccount *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t49, (pnx_esp - 0x8u)));
     t52 = (*out_edx);
     *out_edi = in_edi;
     *out_edx = t52;

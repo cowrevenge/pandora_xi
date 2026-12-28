@@ -29,10 +29,10 @@ uintptr_t sqmdDMBAlignFile(uint32_t pnx_entry, void *self, uint32_t in_ebx, uint
     uint32_t l_4;
 #endif
     uintptr_t eax;
-    uintptr_t ebx;
+    uintptr_t ebx = in_ebx;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uintptr_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -174,7 +174,7 @@ uintptr_t sqmdDMBAlignFile(uint32_t pnx_entry, void *self, uint32_t in_ebx, uint
     }
 E_10285f40:;
     *out_ecx = (uintptr_t)self;
-    t1 = ((XI_AT(-20) fn_10313de9(in_edi, ebx, 0u, esi, 0u, out_eax, out_ecx, out_edx)), 0u);
+    t1 = ((XI_AT(-20) fn_10313de9(in_edi, ebx, 0u, esi, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     eax = t1;
@@ -204,7 +204,7 @@ E_10285f57:;
     E_10285f67:;
         *out_eax = eax;
         *out_ecx = ecx;
-        t4 = ((XI_AT(-24) fn_10313de9(in_edi, ebx, 0u, esi, 0u, out_eax, out_ecx, out_edx)), 0u);
+        t4 = ((XI_AT(-24) fn_10313de9(in_edi, ebx, 0u, esi, 0u, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
         t5 = (*out_ecx);
         t6 = (uint32_t)(*out_edx);
         eax = t4;

@@ -70,7 +70,7 @@ E_101411d0:
 E_101411e3:
                         t1 = (XI_GLOBAL(uint32_t, 0x1057876cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-                        t2 = (CTkInputCtrl_HaveTarget((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t2 = (CTkInputCtrl_HaveTarget((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                         t3 = (*out_ecx);
                         t4 = (*out_edx);
                         if ((uint8_t)t2 == 0u)
@@ -88,7 +88,7 @@ E_101411f2:
                             *out_edx = edx;
                             t5 = (XI_GLOBAL(uint32_t, 0x1057876cu));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-                            t6 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, t5), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                            t6 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, t5), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                             t7 = (*out_ecx);
                             t8 = (*out_edx);
                             if (t6 == 0u)

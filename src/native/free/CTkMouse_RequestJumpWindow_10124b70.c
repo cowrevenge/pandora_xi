@@ -6,7 +6,7 @@
 #include "CTkMouse_CTkMouse_SetMousePoint_10124700.h"
 #include "Menu_GetFocusedItem_10160c90.h"
 
-void CTkMouse_RequestJumpWindow(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t CTkMouse_RequestJumpWindow(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -16,7 +16,7 @@ void CTkMouse_RequestJumpWindow(unsigned char *self, uint32_t in_edx, uint32_t i
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -58,5 +58,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
             eax = t6;
         }
     }
-    return;
+    return (uint32_t)(eax);
 }

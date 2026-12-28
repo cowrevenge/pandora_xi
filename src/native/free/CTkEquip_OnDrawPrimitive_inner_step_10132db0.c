@@ -11,8 +11,8 @@ extern void get_font_by_index(uintptr_t, uintptr_t *);
 #endif
 void CTkEquip_OnDrawPrimitive_inner_step(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    struct o_n8625 **piVar1;
-    piVar1 = (get_font_by_index(4u, out_eax), ((struct o_n8625 **)(*out_eax)));
+    struct o_n8676 **piVar1;
+    piVar1 = (get_font_by_index(4u, out_eax), ((struct o_n8676 **)(*out_eax)));
     switch ((uint32_t)param_1)
     {
         default:

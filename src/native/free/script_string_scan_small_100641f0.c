@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "script_string_scan_small_100641f0.h"
 
-void script_string_scan_small(struct o_1003ac40_2 *self, uintptr_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
+uintptr_t script_string_scan_small(struct o_1003ac40_2 *self, uintptr_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t af;
     uint32_t cf;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t ecx;
     uintptr_t edi;
     uint32_t edx;
@@ -73,8 +73,8 @@ void script_string_scan_small(struct o_1003ac40_2 *self, uintptr_t arg1, uint32_
         eax = ((uint32_t)eax & 0xffffff00u) | t3;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_string_scan_small(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) script_string_scan_small((struct o_1003ac40_2 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7)))
+#define script_string_scan_small(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a6) script_string_scan_small((struct o_1003ac40_2 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7))))

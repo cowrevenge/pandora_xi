@@ -15,12 +15,12 @@ uint32_t recv_0x02A_talknumwork(uint32_t pnx_entry, unsigned char *self, uint32_
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x190u;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_150;
     uint32_t loc_158;
     uint32_t loc_15c;
@@ -137,7 +137,7 @@ E_100a12d3:
     *out_ecx = (uint16_t)t1;
     *out_edx = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x15cu);
-    t2 = (spell_id_is_valid((uint16_t)t1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (spell_id_is_valid((uint16_t)t1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((uint8_t)t2 != 0u)
@@ -180,7 +180,7 @@ E_100a1311:
     *out_ecx = (uint16_t)t5;
     *out_edx = t5;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x15cu);
-    t6 = (spell_id_is_valid((uint16_t)t5, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t6 = (spell_id_is_valid((uint16_t)t5, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if ((uint8_t)t6 != 0u)

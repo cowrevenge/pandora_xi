@@ -19,7 +19,7 @@ uint32_t sqmdDMBShaderSave(unsigned char *self, uint32_t arg1, uint32_t in_ebp, 
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -48,7 +48,7 @@ uint32_t eax;
         ebx = arg_0x8;
         *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (fn_10313de9(ebx, ebx, edi, in_esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t1 = (fn_10313de9(ebx, ebx, edi, in_esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_ebx = ebx;

@@ -106,7 +106,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
         xi_st32(pnx_sp0 + (-48), (uint32_t)(arg4));
         xi_st32(pnx_sp0 + (-52), (uint32_t)(edi));
         pnx_esp = pnx_sp0_src - 0x2cu;
-        t4 = (NetCellFont_MeasureTextWidthAll(edi, arg4, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (NetCellFont_MeasureTextWidthAll(edi, arg4, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t5 = (*out_edx);
         if ((int32_t)t4 >= (int32_t)t2)
         {
@@ -173,7 +173,7 @@ E_1011d797:
             xi_st32(pnx_sp0 + (-44), (uint32_t)(0x80808080u));
             xi_st32(pnx_sp0 + (-48), (uint32_t)(0u));
             *out_edx = t14;
-            t15 = (XiString_c_str(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t15 = (XiString_c_str(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t16 = (*out_edx);
             xi_st32(pnx_sp0 + (-52), (uint32_t)(t15));
             xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(int16_t)ebp));
@@ -199,7 +199,7 @@ E_1011d768:
             xi_st32(pnx_sp0 + (-44), (uint32_t)(0x80808080u));
             xi_st32(pnx_sp0 + (-48), (uint32_t)(0u));
             *out_edx = t7;
-            t8 = (XiString_c_str(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t8 = (XiString_c_str(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t9 = (*out_ecx);
             t10 = (*out_edx);
             xi_st32(pnx_sp0 + (-52), (uint32_t)(t8));

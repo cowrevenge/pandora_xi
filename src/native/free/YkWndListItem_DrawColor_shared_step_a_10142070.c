@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndListItem_DrawColor_shared_step_a_10142070.h"
 
-uintptr_t YkWndListItem_DrawColor_shared_step_a(uint32_t pnx_entry, uintptr_t arg2)
+uintptr_t YkWndListItem_DrawColor_shared_step_a(uint32_t pnx_entry, uint32_t arg2)
 {
     switch (pnx_entry)
     {
@@ -21,4 +21,4 @@ E_10142085:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndListItem_DrawColor_shared_step_a(a0, a1) ((uint32_t)(uintptr_t)YkWndListItem_DrawColor_shared_step_a(((a0) == 0x10142080u ? 1u : (a0) == 0x10142085u ? 2u : 0u), (uintptr_t)(uintptr_t)(a1)))
+#define YkWndListItem_DrawColor_shared_step_a(a0, a1) ((uint32_t)(uintptr_t)YkWndListItem_DrawColor_shared_step_a(((a0) == 0x10142080u ? 1u : (a0) == 0x10142085u ? 2u : 0u), (a1)))

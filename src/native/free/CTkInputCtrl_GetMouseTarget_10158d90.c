@@ -25,7 +25,7 @@ void CTkInputCtrl_GetMouseTarget(struct o_10158d90_0 *param_1, uint32_t in_eax, 
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;
     *out_esi = (*out_ecx);
-    ((uint32_t)CXiActor_FindNearestToPoint(-16, 0x0u, 0u, (*out_ecx), (uintptr_t)(&param_1->p_8c), param_1->f_60, param_1->f_64, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_fswx, in_ebx, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    CXiActor_FindNearestToPoint(-16, 0x0u, 0u, (*out_ecx), (uintptr_t)(&param_1->p_8c), param_1->f_60, param_1->f_64, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_fswx, in_ebx, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     param_1->f_55 = (uint8_t)0;
     return;
 }

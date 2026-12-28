@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FsCSKLogic_initialUpdate(unsigned char *self);
+uint32_t FsCSKLogic_initialUpdate(unsigned char *self);

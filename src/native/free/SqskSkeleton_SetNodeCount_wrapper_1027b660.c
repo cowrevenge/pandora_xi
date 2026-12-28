@@ -23,7 +23,7 @@ void SqskSkeleton_SetNodeCount_wrapper(uintptr_t param_1, uintptr_t in_ebp, uint
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_1;
-    (SqskSkeleton_SetNodeCount(-12, 0x0u, 0u, (uintptr_t)((struct o_100747d0_1 *)(*out_ecx)), (*out_eax), 0u, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    (SqskSkeleton_SetNodeCount(-12, 0x0u, 0u, (uintptr_t)((struct o_102795c0_v21 *)(*out_ecx)), (*out_eax), 0u, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     return;
 }
 

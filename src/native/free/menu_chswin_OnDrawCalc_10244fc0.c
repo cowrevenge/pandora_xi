@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_chswin_OnDrawCalc_10244fc0.h"
 
-void menu_chswin_OnDrawCalc(unsigned char *self, uint32_t *out_edx)
+uint32_t menu_chswin_OnDrawCalc(unsigned char *self, uint32_t *out_edx)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -24,5 +24,5 @@ uint32_t eax;
         edx = t1;
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

@@ -8,10 +8,10 @@ void OnMoveSubA_vector_deleting_dtor(uint32_t pnx_entry, unsigned char *self, ui
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t10;
@@ -84,7 +84,7 @@ E_10061170:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
         t1 = (YmResource_dtor(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t2 = (*out_edx);
-        t3 = (CMoTask_Destructor(esi, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = CMoTask_Destructor(esi, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         if (edi != 1u)
@@ -134,7 +134,7 @@ E_100611a1:
     pnx_esp = pnx_sp0_src - 0x8u;
     t7 = (YmResource_dtor(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
-    t9 = (uint32_t)(uintptr_t)((CMoTask_Destructor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t9 = (uint32_t)(uintptr_t)(CMoTask_Destructor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (!(arg1 & 1u))

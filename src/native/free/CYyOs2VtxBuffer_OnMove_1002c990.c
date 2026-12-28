@@ -22,7 +22,7 @@ uint32_t CYyOs2VtxBuffer_OnMove(uint32_t pnx_entry, unsigned char *self, uint32_
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t10;

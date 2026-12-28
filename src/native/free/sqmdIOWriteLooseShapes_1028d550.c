@@ -20,12 +20,12 @@ void sqmdIOWriteLooseShapes(uint32_t pnx_entry, unsigned char *self, uint32_t ar
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x58u;
 uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     uint32_t loc_14;
     uint32_t loc_4;
@@ -176,7 +176,7 @@ E_1028d5be:
                 *out_ecx = ecx;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x14u;
-                t6 = (sqmdModelGetObjectByIndex_wrapper(edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t6 = (sqmdModelGetObjectByIndex_wrapper(edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t7 = (*out_ecx);
                 t8 = (*out_edx);
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(t6));
@@ -190,7 +190,7 @@ E_1028d5be:
                 *out_ecx = t10;
                 *out_edx = t11;
                 pnx_esp = pnx_sp0_src - 0x20u;
-                t12 = (SqmdModel_GetItemNameKind3(edi, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t12 = (SqmdModel_GetItemNameKind3(edi, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t13 = (*out_ecx);
                 t14 = (*out_edx);
                 xi_st32(pnx_sp0 + (-44), (uint32_t)(esi));
@@ -259,7 +259,7 @@ E_1028d5be:
                 *out_ecx = t32;
                 *out_edx = t33;
                 pnx_esp = pnx_sp0_src - 0x2cu;
-                t34 = (sqmdIOWriteShadowFlags(edi, ebx, esi, 0u, ebp, edi, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+                t34 = sqmdIOWriteShadowFlags(edi, ebx, esi, 0u, ebp, edi, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx));
                 t35 = (*out_ecx);
                 t36 = (*out_edx);
                 xi_st32(pnx_sp0 + (-60), (uint32_t)(0x103b3238u));

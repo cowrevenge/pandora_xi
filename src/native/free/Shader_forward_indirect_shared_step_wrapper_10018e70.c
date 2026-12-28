@@ -9,7 +9,7 @@ void Shader_forward_indirect_shared_step_wrapper(struct o_10017520_4 *param_1, u
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = ((XI_AT(-4) Shader_forward_indirect_shared_step((struct o_10018e90_0 *)param_1, (*out_edx), &pnx_callee_ecx, out_edx)), 0u);
+    *out_eax = (XI_AT(-4) Shader_forward_indirect_shared_step((struct o_10018e90_0 *)param_1, (*out_edx), &pnx_callee_ecx, out_edx));
     if ((param_2 & 1) != 0)
     {
         *out_eax = (XI_AT(-8) operator_delete(in_esi, out_eax, &pnx_callee_ecx));

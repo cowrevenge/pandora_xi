@@ -9,14 +9,13 @@
 #else
 extern void FsPhraseConstructor_clear(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #endif
-void FsTextInput_clearDecidedString(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t FsTextInput_clearDecidedString(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    (FsPhraseConstructor_clear((uintptr_t)((struct o_101b7890_1 *)(*out_ecx)), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
-    return;
-    return;
+    return (FsPhraseConstructor_clear((uintptr_t)((struct o_101b7890_1 *)(*out_ecx)), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    return 0u;
 }
 
 #undef FsPhraseConstructor_clear

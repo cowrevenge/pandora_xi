@@ -22,7 +22,7 @@ void YmVuAnmElem_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uin
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t2;
@@ -51,7 +51,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t4 = xi_ld32(self + (557));
         *out_eax = t4;
         *out_edx = t3;
-        t5 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), t4, (pnx_esp - 0x8u), t4), 0u);
+        t5 = YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), t4, (pnx_esp - 0x8u), t4);
         t6 = (*out_edx);
         xi_st8(self + (476), (uint8_t)(0u));
         eax = t5;

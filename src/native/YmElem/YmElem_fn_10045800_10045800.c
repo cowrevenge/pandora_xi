@@ -50,7 +50,7 @@ L_10045827:;
         x0 = (double)g_1032961c;
     }
     eax = 4u;
-    edx = (uintptr_t)((struct o_10003710_v50 *)ebp);
+    edx = (uintptr_t)((struct o_10003710_v53 *)ebp);
 L_10045862:;
     d2 = xi_fr(pnx_fcw, x0 * ((double)(*((float *)edx))));
     *((float *)edx) = (float)((float)d2);
@@ -72,7 +72,7 @@ L_1004587b:;
     {
         eax = 0u;
         ecx = (uintptr_t)((struct o_10045800_v28 *)edi);
-        edx = (uintptr_t)((struct o_10003710_v50 *)ebp);
+        edx = (uintptr_t)((struct o_10003710_v53 *)ebp);
         x1 = (double)((struct o_10045800_v30 *)esi)->f_0;
     L_10045887:;
         if (eax == loc_10)
@@ -106,7 +106,7 @@ L_1004587b:;
     }
     if (((int32_t)(((uint32_t)ecx) + 1u)) < 4)
     {
-        ebp = (uintptr_t)((struct o_10003710_v50 *)edx);
+        ebp = (uintptr_t)((struct o_10003710_v53 *)edx);
         loc_10 = ((uint32_t)ecx) + 1u;
         ecx = ((uint32_t)ecx) + 1u;
         loc_8 = (uintptr_t)((((struct o_10045800_v23 *)loc_8) + (1)));

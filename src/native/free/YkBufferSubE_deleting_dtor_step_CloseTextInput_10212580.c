@@ -18,7 +18,7 @@ void YkBufferSubE_deleting_dtor_step_CloseTextInput(struct o_10212580_0 *self, u
     uint32_t *t10;
     uintptr_t t11;
     uintptr_t t12;
-    uint32_t t13;
+    uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
     uint32_t t16;
@@ -106,14 +106,14 @@ L_102125c5:;
     }
     if (self->f_10c != 0u)
     {
-        t13 = ((XI_AT(-12) TextInputFiles_CloseTextInput((struct o_101c68a0_0 *)g_10662da0, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+        t13 = ((XI_AT(-12) TextInputFiles_CloseTextInput((struct o_101c68a0_0 *)g_10662da0, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
         t14 = (*out_edx);
         eax = t13;
         edx = t14;
     }
     *out_edx = edx;
     t15 = (uintptr_t)g_10662da0;
-    *out_eax = ((XI_AT(-16) XiTextInputManager_textInputManagerOn(t15, 0, 0u, (uintptr_t)esi, out_eax, out_ecx, out_edx)), 0u);
+    *out_eax = ((XI_AT(-16) XiTextInputManager_textInputManagerOn(t15, 0, 0u, (uintptr_t)esi, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t16 = (uint32_t)(*out_ecx);
     t17 = (*out_edx);
     t18 = self->f_140;

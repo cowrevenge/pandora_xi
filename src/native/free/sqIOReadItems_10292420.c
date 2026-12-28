@@ -1,7 +1,6 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10292420 */
 #define XI_TYPED
 #include "sqIOReadItems_10292420.h"
-#include "sqIORead_10292320.h"
 
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
@@ -14,6 +13,18 @@
 #else
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
+#endif
+/* not converted yet: sqIORead */
+#ifdef XI_JUDGE32
+#include "sqIORead_10292320.h"
+#ifdef XI_STACK
+#define sqIORead(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) ((uintptr_t)(uint32_t)(sqIORead)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#else
+#define sqIORead(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) ((uintptr_t)(uint32_t)(sqIORead)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#endif
+#else
+extern uintptr_t sqIORead(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define sqIORead(sp, ...) (sqIORead)(__VA_ARGS__)
 #endif
 /* not converted yet: SqNibbleSwap_SwapNibblesXor */
 #ifdef XI_JUDGE32
@@ -28,7 +39,7 @@ uintptr_t sqIOReadItems(void *self, uintptr_t arg4, struct o_10292420_2 *arg1, u
     uintptr_t eax;
     uintptr_t ebx;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -40,7 +51,7 @@ uintptr_t sqIOReadItems(void *self, uintptr_t arg4, struct o_10292420_2 *arg1, u
     uintptr_t t9;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (XI_AT(-20) sqIORead(((void *)(*out_ecx)), (struct o_10292320_1 *)arg1, (uintptr_t *)arg2, arg3, arg4, 0u, (uint32_t)edx, 0u, out_eax, out_ecx, out_edx));
+    t1 = sqIORead(-20, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)arg1, arg2, arg3, arg4, 0u, edx, 0u, out_eax, out_ecx, out_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == arg3)
@@ -87,6 +98,7 @@ uintptr_t sqIOReadItems(void *self, uintptr_t arg4, struct o_10292420_2 *arg1, u
 }
 
 #undef sq_debug_printf
+#undef sqIORead
 #undef SqNibbleSwap_SwapNibblesXor
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -3,7 +3,7 @@
 #include "KaMenuAbilitySelSubA_do_chat_parse_command_line_10225b90.h"
 #include "fn_10312031_10312031.h"
 
-void KaMenuAbilitySelSubA_do_chat_parse_command_line(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t KaMenuAbilitySelSubA_do_chat_parse_command_line(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -12,10 +12,10 @@ void KaMenuAbilitySelSubA_do_chat_parse_command_line(uint32_t pnx_entry, uint32_
     uint32_t pnx_esp = pnx_sp0_src - 0x58u;
 unsigned af;
     unsigned cf;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t loc_44;
     uint32_t loc_48;
     unsigned of;
@@ -117,5 +117,5 @@ E_10225bf7:
 E_10225c06:
     *out_esi = loc_44;
     *out_edi = loc_48;
-    return;
+    return (uint32_t)(eax);
 }

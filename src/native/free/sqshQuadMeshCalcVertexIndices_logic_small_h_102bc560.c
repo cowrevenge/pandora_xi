@@ -12,10 +12,10 @@ void sqshQuadMeshCalcVertexIndices_logic_small_h(uint32_t pnx_entry, void *self,
 #else
     uint32_t l_4;
 #endif
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
     switch (pnx_entry)
@@ -41,7 +41,7 @@ E_102bc560:;
     *out_eax = (uintptr_t)arg1;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (sqshQuadMeshCalcVertexIndices_logic_small((struct o_102bc450_0 *)arg1, (struct o_100dc2d0_v97 *)arg2, out_eax, out_ecx), 0u);
+    t1 = (sqshQuadMeshCalcVertexIndices_logic_small((struct o_102bc450_0 *)arg1, (struct o_100dc2d0_v97 *)arg2, out_eax, out_ecx), (*out_eax));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     eax = t1;

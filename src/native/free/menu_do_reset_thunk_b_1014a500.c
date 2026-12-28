@@ -16,7 +16,7 @@ uint32_t menu_do_reset_thunk_b(uintptr_t arg1, uint32_t in_edx, uintptr_t *out_e
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t ecx;
+    uintptr_t ecx = (*out_ecx);
     uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;

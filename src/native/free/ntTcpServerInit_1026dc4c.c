@@ -21,8 +21,8 @@ void ntTcpServerInit(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, ui
     uint32_t pnx_callee_zf = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
-uint32_t eax;
-    uint32_t ecx;
+uint32_t eax = in_eax;
+    uint32_t ecx = (*out_ecx);
     uint32_t edx;
     uint32_t loc_4;
     uint32_t loc_8;
@@ -147,13 +147,13 @@ E_1026dc6f:
     t4 = (*out_edx);
     *out_ecx = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t5 = (tcpCloseList(0u, 0u, 0u, 0u, t4, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    t5 = (tcpCloseList(0u, 0u, 0u, 0u, t4, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0x1068a328u));
     *out_ecx = t6;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t8 = (ntTcp_init_socket_state(0x1068a328u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (ntTcp_init_socket_state(0x1068a328u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (t8 != 0u)

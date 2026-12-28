@@ -40,7 +40,7 @@ void sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uint32_t *arg1, struct x
 #endif
     uintptr_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;

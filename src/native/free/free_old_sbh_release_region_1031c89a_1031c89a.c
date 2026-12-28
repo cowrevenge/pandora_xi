@@ -28,14 +28,14 @@ void free_old_sbh_release_region_1031c89a(void *self, struct o_1031c89a_1 *arg1,
     {
         edx = t3;
         t4 = arg1->f_4;
-        g_103d29d8 = (struct o_n7240 *)t4;
+        g_103d29d8 = (struct o_n7258 *)t4;
         eax = (uintptr_t)t4;
     }
     if ((uintptr_t)arg1 == (uintptr_t)(&g_103d09b8))
     {
         goto L_1031c8e7;
     }
-    arg1->f_4->f_0 = (struct o_n7240 *)arg1->f_0;
+    arg1->f_4->f_0 = (struct o_n7258 *)arg1->f_0;
     t5 = (uintptr_t)arg1->f_4;
     t6 = arg1->f_0;
     t6->f_4 = t5;

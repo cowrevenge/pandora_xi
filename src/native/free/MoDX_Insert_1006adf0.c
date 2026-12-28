@@ -4,7 +4,7 @@
 
 void MoDX_Insert(struct o_1006adf0_0 *param_1)
 {
-    param_1->f_8 = (struct o_1002c800_v8 *)g_1047bff4->f_c;
+    param_1->f_8 = (struct o_1002c800_v10 *)g_1047bff4->f_c;
     g_1047bff4->f_c = (struct o_1002c800_v1 *)param_1;
     if (param_1->f_8 != 0)
     {

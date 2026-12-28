@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Sq_float_math_routine_a_1027b540.h"
 
-void Sq_float_math_routine_a(struct o_10026ef0_0 *arg1, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t Sq_float_math_routine_a(struct o_10026ef0_0 *arg1, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -10,7 +10,7 @@ void Sq_float_math_routine_a(struct o_10026ef0_0 *arg1, uint32_t in_fswx, double
     double d4;
     double d5;
     double d6;
-    uint32_t eax;
+    uint32_t eax = 0u;
     double x0;
     double x1;
     d1 = (double)arg1->f_4;
@@ -35,7 +35,7 @@ void Sq_float_math_routine_a(struct o_10026ef0_0 *arg1, uint32_t in_fswx, double
     d6 = xi_fr(pnx_fcw, x1 * ((double)arg1->f_8));
     arg1->f_8 = (float)((float)d6);
     arg1->f_c = (float)((float)xi_fr(pnx_fcw, cos(x0)));
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

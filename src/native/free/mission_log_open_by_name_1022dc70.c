@@ -3,12 +3,12 @@
 #include "mission_log_open_by_name_1022dc70.h"
 #include "menu_miss00_fn_1022dad0_1022dad0.h"
 
-void mission_log_open_by_name(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t mission_log_open_by_name(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t cf;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -80,11 +80,11 @@ L_1022dcca: ;
     }
     t5 = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x1047fe8eu));
     xi_st32(XI_PTR(unsigned char *, edx) + (112), (uint32_t)(t5));
-    return;
+    return (uint32_t)(eax);
 L_1022dcc1: ;
     eax = -cf + 1u - cf;
     goto L_1022dcc6;
 L_1022dce1: ;
     xi_st32(XI_PTR(unsigned char *, edx) + (112), (uint32_t)(edi));
-    return;
+    return (uint32_t)(eax);
 }

@@ -27,7 +27,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
 #define l_20 (*(struct o_10024410_9 **)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(float *)(uintptr_t)(xi_my + (-28)))
 #define l_10 (*(float *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_101d4080_v21 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_n7655 *)(uintptr_t)(xi_my + (-12)))
 #else
     uintptr_t l_38;
     uintptr_t l_34;
@@ -38,7 +38,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
     struct o_10024410_9 *l_20;
     float l_1c;
     float l_10;
-    struct o_101d4080_v21 l_c;
+    struct o_n7655 l_c;
 #endif
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -77,7 +77,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
     uint32_t t3;
     uintptr_t t4;
     uint32_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     switch (pnx_entry)
     {
         case 1:
@@ -448,7 +448,7 @@ E_1016f1fc:;
     l_38 = (uintptr_t)((struct o_100aaf70_v5 *)ebp);
     *out_eax = eax;
     *out_edx = edx;
-    t9 = (uint32_t)((uint32_t)(InterpolatePosition_FPfPfPfPf_native(-60, (uintptr_t)self, (uintptr_t)((struct o_100aaf70_v5 *)ebp), (uintptr_t)(&l_c), 0u, 0u, (uintptr_t)((struct o_100aaf70_v5 *)ebp), (uintptr_t)(&l_c), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u));
+    t9 = (InterpolatePosition_FPfPfPfPf_native(-60, (uintptr_t)self, (uintptr_t)((struct o_100aaf70_v5 *)ebp), (uintptr_t)(&l_c), 0u, 0u, (uintptr_t)((struct o_100aaf70_v5 *)ebp), (uintptr_t)(&l_c), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     t10 = (uint32_t)(*out_edx);
     if (((int32_t)((uint32_t)edi + 1u)) < ((int32_t)self->f_34120))
     {
@@ -494,7 +494,7 @@ E_1016f237:;
     d12 = (double)((float)xi_fr(pnx_fcw, loc_1c_f + cow_bits2f(loc_10)));
     l_10 = (float)((float)d12);
     d13 = xi_fr(pnx_fcw, loc_1c_f + cow_bits2f(loc_10));
-    d14 = (double)((struct o_10052b70_0 *)edi)->f_8;
+    d14 = (double)((struct o_1000be50_v31 *)edi)->f_8;
     if ((xi_fsw(d13, d14, (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u)
     {
     E_1016f253:;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KaListBox_KaListBox_SetCursorIndex(struct KaListBox *self, uint32_t arg1, uint32_t *out_edx);
+uint32_t KaListBox_KaListBox_SetCursorIndex(struct KaListBox *self, uint32_t arg1, uint32_t *out_edx);

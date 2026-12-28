@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "KaListBox_get_entry_get_member_helper_102295d0.h"
 
-void KaListBox_get_entry_get_member_helper(struct o_1003de40_v43 *param_1, uintptr_t *out_eax)
+void KaListBox_get_entry_get_member_helper(struct o_1003de40_v44 *param_1, uintptr_t *out_eax)
 {
     *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)(*out_eax) & 0xffff0000u) | (((uint32_t)param_1->f_4) & 0xffffu))));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaListBox_get_entry_get_member_helper(a0, a1) KaListBox_get_entry_get_member_helper((struct o_1003de40_v43 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define KaListBox_get_entry_get_member_helper(a0, a1) KaListBox_get_entry_get_member_helper((struct o_1003de40_v44 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

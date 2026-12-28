@@ -9,10 +9,9 @@
 #else
 extern uintptr_t FFWCaClrQueryRank_wrapper_inner_step_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #endif
-void FFWCaSetQueryLevel_wrapper_inner_step(struct o_10107720_0 *arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx)
+uint32_t FFWCaSetQueryLevel_wrapper_inner_step(struct o_10107720_0 *arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx)
 {
-    ((uint32_t)FFWCaClrQueryRank_wrapper_inner_step_shared_step((uintptr_t)arg1, 4u, arg2, 0u, in_edx));
-    return;
+    return ((uint32_t)FFWCaClrQueryRank_wrapper_inner_step_shared_step((uintptr_t)arg1, 4u, arg2, 0u, in_edx));
 }
 
 #undef FFWCaClrQueryRank_wrapper_inner_step_shared_step

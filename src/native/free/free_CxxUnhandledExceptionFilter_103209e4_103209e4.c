@@ -15,7 +15,7 @@
 extern void fn_1032181c(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define fn_1032181c(sp, ...) (fn_1032181c)(__VA_ARGS__)
 #endif
-uintptr_t free_CxxUnhandledExceptionFilter_103209e4(uint32_t pnx_entry, void *self, struct o_n9267 **arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fs_base, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t free_CxxUnhandledExceptionFilter_103209e4(uint32_t pnx_entry, void *self, struct o_n9318 **arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fs_base, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -187,4 +187,4 @@ E_10320a24:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_CxxUnhandledExceptionFilter_103209e4(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a9) free_CxxUnhandledExceptionFilter_103209e4(((a0) == 0x103209f3u ? 1u : (a0) == 0x103209f9u ? 2u : (a0) == 0x10320a02u ? 3u : (a0) == 0x10320a07u ? 4u : (a0) == 0x10320a10u ? 5u : (a0) == 0x10320a16u ? 6u : (a0) == 0x10320a1bu ? 7u : (a0) == 0x10320a22u ? 8u : (a0) == 0x10320a24u ? 9u : (a0) == 0x10320a26u ? 10u : 0u), (void *)(uintptr_t)(a1), (struct o_n9267 **)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))
+#define free_CxxUnhandledExceptionFilter_103209e4(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a9) free_CxxUnhandledExceptionFilter_103209e4(((a0) == 0x103209f3u ? 1u : (a0) == 0x103209f9u ? 2u : (a0) == 0x10320a02u ? 3u : (a0) == 0x10320a07u ? 4u : (a0) == 0x10320a10u ? 5u : (a0) == 0x10320a16u ? 6u : (a0) == 0x10320a1bu ? 7u : (a0) == 0x10320a22u ? 8u : (a0) == 0x10320a24u ? 9u : (a0) == 0x10320a26u ? 10u : 0u), (void *)(uintptr_t)(a1), (struct o_n9318 **)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

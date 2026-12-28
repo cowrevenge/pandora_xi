@@ -3,7 +3,7 @@
 #include "sqmdParseSkeletonTag_step_sqmdParseFloat_102afd50.h"
 #include "sqmdParseFloat_102afce0.h"
 
-uint32_t sqmdParseSkeletonTag_step_sqmdParseFloat(uint32_t pnx_entry, struct o_10003710_v50 *self, uintptr_t arg1, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t sqmdParseSkeletonTag_step_sqmdParseFloat(uint32_t pnx_entry, struct o_10003710_v53 *self, uintptr_t arg1, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -13,7 +13,7 @@ uint32_t sqmdParseSkeletonTag_step_sqmdParseFloat(uint32_t pnx_entry, struct o_1
 #endif
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -123,4 +123,4 @@ E_102afd96:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdParseSkeletonTag_step_sqmdParseFloat(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) sqmdParseSkeletonTag_step_sqmdParseFloat(((a0) == 0x102afd62u ? 1u : (a0) == 0x102afd72u ? 2u : (a0) == 0x102afd82u ? 3u : (a0) == 0x102afd92u ? 4u : (a0) == 0x102afd96u ? 5u : 0u), (struct o_10003710_v50 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define sqmdParseSkeletonTag_step_sqmdParseFloat(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) sqmdParseSkeletonTag_step_sqmdParseFloat(((a0) == 0x102afd62u ? 1u : (a0) == 0x102afd72u ? 2u : (a0) == 0x102afd82u ? 3u : (a0) == 0x102afd92u ? 4u : (a0) == 0x102afd96u ? 5u : 0u), (struct o_10003710_v53 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

@@ -179,7 +179,7 @@ E_10285453:
     *out_eax = eax;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x34u;
-    t6 = (SqmoPlaybackChannel_Create(0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (SqmoPlaybackChannel_Create(0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t7 = (*out_ecx);
     xi_st32(pnx_sp0 + (-56), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(ebx + 0x50u));
@@ -295,7 +295,7 @@ E_1028566c:
         xi_st32(XI_PTR(unsigned char *, edi) + (44), (uint32_t)(t72));
         *out_ecx = t74;
         pnx_esp = pnx_sp0_src - 0x24u;
-        t75 = (SqScriptRead_ReadBlock(t72, 4u, t70 * (uint32_t)(uintptr_t)(t71), t74, esi, (pnx_esp - 0x38u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t75 = (SqScriptRead_ReadBlock(t72, 4u, t70 * (uint32_t)(uintptr_t)(t71), t74, esi, (pnx_esp - 0x38u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t76 = (*out_ecx);
         arg_0x4 = (uint32_t)(t75);
         eax = t75;

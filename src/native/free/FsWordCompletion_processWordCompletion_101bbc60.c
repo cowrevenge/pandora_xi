@@ -294,14 +294,14 @@ E_101bbcd2:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t5 = (FsWordCompletion_get_entry_count(XI_CAST(uint32_t *, edi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t5 = (FsWordCompletion_get_entry_count(XI_CAST(uint32_t *, edi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
 E_101bbcd9:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t7 = (FsWordCompletion_get_entry_list(XI_CAST(uint32_t *, edi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t7 = (FsWordCompletion_get_entry_list(XI_CAST(uint32_t *, edi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     ebx = eax;
     eax = t7;
     goto L_101bbce2;

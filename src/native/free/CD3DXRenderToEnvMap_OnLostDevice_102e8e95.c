@@ -122,7 +122,7 @@ uint32_t CD3DXRenderToEnvMap_OnLostDevice(struct o_102e8e95_0 *arg1, uint32_t in
     {
         eax = (uintptr_t)arg1->f_30;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_n7850 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_n7850 **)eax)), (uintptr_t)((struct o_n7850 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_n7910 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_n7910 **)eax)), (uintptr_t)((struct o_n7910 **)eax));
         t14 = (*out_edx);
         arg1->f_30 = 0;
         edx = t14;

@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsCSKLogic_initialUpdate_10190bb0.h"
 
-void FsCSKLogic_initialUpdate(unsigned char *self)
+uint32_t FsCSKLogic_initialUpdate(unsigned char *self)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t zf;
@@ -25,7 +25,7 @@ uint32_t eax;
 L_10190bcb: ;
     xi_st32(self + (4), (uint32_t)(0xeu));
     xi_st32(self + (12), (uint32_t)(0u));
-    return;
+    return (uint32_t)(eax);
 L_10190bdb: ;
     if (eax != 1u) goto L_10190c4a;
     if (xi_ld32(XI_PTR(unsigned char *, edx) + (61712)) > 5u) goto L_10190c4a;
@@ -40,7 +40,7 @@ L_10190bdb: ;
     case 0x10190c40u: goto L_10190c40;
     default: XI_TRAP(0x10190befu, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_10190bf6: ;
     if (xi_ld32(self + (4)) == 0xfu) goto L_10190c1c;
     eax = xi_ld32(self + (4));
@@ -49,7 +49,7 @@ L_10190c0e: ;
     if (zf) goto L_10190c1c;
     xi_st32(self + (12), (uint32_t)(1u));
     xi_st32(self + (4), (uint32_t)(0xfu));
-    return;
+    return (uint32_t)(eax);
 L_10190c03: ;
     if (xi_ld32(self + (4)) == 0xfu) goto L_10190c1c;
     eax = xi_ld32(self + (4));
@@ -63,18 +63,18 @@ L_10190c1c: ;
     }
     eax = xi_ld32(self + (12));
     xi_st32(self + (12), (uint32_t)(1u));
-    return;
+    return (uint32_t)(eax);
 L_10190c28: ;
     xi_st32(self + (12), (uint32_t)(1u));
     xi_st32(self + (4), (uint32_t)(0x22u));
-    return;
+    return (uint32_t)(eax);
 L_10190c34: ;
     xi_st32(self + (12), (uint32_t)(1u));
     xi_st32(self + (4), (uint32_t)(0x20u));
-    return;
+    return (uint32_t)(eax);
 L_10190c40: ;
     xi_st32(self + (4), (uint32_t)(0x21u));
     xi_st32(self + (12), (uint32_t)(1u));
 L_10190c4a: ;
-    return;
+    return (uint32_t)(eax);
 }

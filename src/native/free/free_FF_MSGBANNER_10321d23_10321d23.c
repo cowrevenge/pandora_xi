@@ -55,9 +55,9 @@ L_10321d3a:;
     {
         eax = (uintptr_t)g_109b29d8;
         edx = t1;
-        *out_eax = (uintptr_t)((struct o_10316696_v154 *)eax);
+        *out_eax = (uintptr_t)((struct o_10316696_v156 *)eax);
         *out_edx = edx;
-        t2 = XI_CALL_AT(0, (uintptr_t)((struct o_10316696_v154 *)eax), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)0xfcu);
+        t2 = XI_CALL_AT(0, (uintptr_t)((struct o_10316696_v156 *)eax), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)0xfcu);
         t3 = (*out_ecx);
         t4 = (uint32_t)(*out_edx);
         eax = t2;

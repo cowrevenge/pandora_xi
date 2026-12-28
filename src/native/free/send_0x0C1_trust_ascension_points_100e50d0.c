@@ -14,7 +14,7 @@ uint32_t send_0x0C1_trust_ascension_points(void *self, uint32_t arg1, uint32_t i
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;

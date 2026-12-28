@@ -14,7 +14,7 @@
 extern void CTkMenuCtrlData_GetWindowLocate(uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkMenuCtrlData_GetWindowLocate(sp, ...) (CTkMenuCtrlData_GetWindowLocate)(__VA_ARGS__)
 #endif
-uint32_t CTkPersona_OnUpdatePrimitive(struct o_10146fb0_0 *self, uint32_t eax, uintptr_t edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CTkPersona_OnUpdatePrimitive(struct o_10146fb0_0 *self, uintptr_t eax, uintptr_t edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -23,7 +23,7 @@ uint32_t CTkPersona_OnUpdatePrimitive(struct o_10146fb0_0 *self, uint32_t eax, u
     uintptr_t ecx = 0u;
     ecx = (uintptr_t)self;
     uint8_t b = ((struct o_10146fb0_0 *)ecx)->f_10;
-    eax = (eax & 0xFFFFFF00u) | ((uint32_t)b);
+    eax = (((uint32_t)eax) & 0xFFFFFF00u) | ((uint32_t)b);
     if (b != 0)
     {
         uintptr_t arg = (uintptr_t)(&((struct o_10146fb0_0 *)ecx)->p_14);
@@ -31,8 +31,8 @@ uint32_t CTkPersona_OnUpdatePrimitive(struct o_10146fb0_0 *self, uint32_t eax, u
         *out_eax = arg;
         *out_ecx = (uintptr_t)callee_self;
         *out_edx = (uint32_t)edx;
-        *out_eax = (CTkMenuCtrlData_GetWindowLocate(-8, (uintptr_t)callee_self, arg, 0u, arg, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx), 0u);
-        eax = (uint32_t)(*out_eax);
+        *out_eax = (CTkMenuCtrlData_GetWindowLocate(-8, (uintptr_t)callee_self, arg, 0u, arg, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+        eax = (*out_eax);
         edx = (*out_edx);
     }
     *out_eax = eax;
@@ -44,4 +44,4 @@ uint32_t CTkPersona_OnUpdatePrimitive(struct o_10146fb0_0 *self, uint32_t eax, u
 #undef CTkMenuCtrlData_GetWindowLocate
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkPersona_OnUpdatePrimitive(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) CTkPersona_OnUpdatePrimitive((struct o_10146fb0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define CTkPersona_OnUpdatePrimitive(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) CTkPersona_OnUpdatePrimitive((struct o_10146fb0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

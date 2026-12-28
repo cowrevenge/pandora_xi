@@ -36,7 +36,7 @@ uint32_t free_ctrandisp1_1031df6b(uint32_t pnx_entry, void *self, uint32_t in_ea
     double d12;
     double d6;
     uintptr_t eax;
-    uintptr_t ebx;
+    uintptr_t ebx = in_ebx;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
@@ -121,7 +121,7 @@ E_1031df96:;
     *out_ebp = (uintptr_t)(&l_4);
     *out_eax = eax;
     *out_edx = edx;
-    t13 = (free_cintrindisp1_fragment_1031de33((void *)(*out_ecx), eax, 0, edx), 0u);
+    t13 = (uint32_t)free_cintrindisp1_fragment_1031de33((void *)(*out_ecx), eax, 0, edx);
     t14 = (*out_edx);
     eax = t13;
     edx = t14;

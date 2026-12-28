@@ -344,7 +344,7 @@ E_1021872a:
         xi_st16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint16_t)edi * 0xeu + 0x76u), (uint16_t)((uint16_t)((uint16_t)(t44 - t45) - t46)));
         *out_edx = (edx & 0xffff0000u) | (uint16_t)((uint16_t)(t44 - t45) - t46);
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
-        t47 = (FDtNodeSlotIter_Slot(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t47 = (FDtNodeSlotIter_Slot(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t48 = (*out_edx);
         *out_edx = t48;
         t49 = FDtSlot_DispText(XI_CAST(unsigned char *, t47));
@@ -436,7 +436,7 @@ E_10218831:
         xi_st16(self + (600), (uint16_t)((uint16_t)(xi_ld16(self + (600)) + 1u)));
         *out_ebx = ebx;
         *out_edx = t63;
-        t64 = (FDtHistIter_Next(0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t64 = (FDtHistIter_Next(0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t65 = (*out_edx);
         xi_st32(pnx_sp0 + (-68), (uint32_t)(ebx + 1u));
         *out_edx = t65;
@@ -471,7 +471,7 @@ E_10218888:
     *out_eax = ((uint16_t)edi * 8u - (uint16_t)edi & 0xffff0000u) | (uint16_t)(t68 + (uint16_t)(t69 + t70));
     *out_edx = (edx & 0xffff0000u) | (uint16_t)((uint16_t)(t73 - t74) - t75);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
-    t76 = (FDtBrowser_CurDepth(arg1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t76 = (FDtBrowser_CurDepth(arg1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t77 = (*out_ecx);
     t78 = (*out_edx);
     if ((uint16_t)t76 == 0u)

@@ -14,7 +14,7 @@ uint32_t gcMyroomPlantAddSet(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -35,12 +35,12 @@ uint32_t gcMyroomPlantAddSet(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32
     eax = t1;
     return (uint32_t)eax & 0xffffff00u;
 L_100f0dd1:;
-    ((struct o_100f0da0_v14 *)eax)->f_a = (uint8_t)((uint8_t)arg1);
-    ((struct o_100f0da0_v14 *)eax)->f_b = (uint8_t)((uint8_t)arg4);
-    ((struct o_100f0da0_v14 *)eax)->f_8 = (uint8_t)((uint8_t)arg2);
-    ((struct o_100f0da0_v14 *)eax)->f_4 = (uint16_t)((uint16_t)arg3);
-    ((struct o_100f0da0_v14 *)eax)->f_9 = (uint8_t)((uint8_t)arg5);
-    ((struct o_100f0da0_v14 *)eax)->f_6 = (uint16_t)((uint16_t)arg6);
+    ((struct o_100f0da0_v15 *)eax)->f_a = (uint8_t)((uint8_t)arg1);
+    ((struct o_100f0da0_v15 *)eax)->f_b = (uint8_t)((uint8_t)arg4);
+    ((struct o_100f0da0_v15 *)eax)->f_8 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100f0da0_v15 *)eax)->f_4 = (uint16_t)((uint16_t)arg3);
+    ((struct o_100f0da0_v15 *)eax)->f_9 = (uint8_t)((uint8_t)arg5);
+    ((struct o_100f0da0_v15 *)eax)->f_6 = (uint16_t)((uint16_t)arg6);
     *out_eax = eax;
     t4 = XI_CALL_AT(-8, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0xcu, (uintptr_t)0u);
     return ((uint32_t)t4 & 0xffffff00u) | 1u;

@@ -132,7 +132,7 @@ E_1011a2cb:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t13 = (KaWindow_Draw(XI_CAST(unsigned char *, arg1), t12, t11, cow_f2bits((double)(float)d10), cow_f2bits((double)(float)d9), 0x80808080u, 0u, 0u, (pnx_esp - 0x20u), t12, cow_f2bits((double)(float)d10), cow_f2bits((double)(float)d9), 0u, pnx_st, pnx_top, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = KaWindow_Draw(XI_CAST(unsigned char *, arg1), t12, t11, cow_f2bits((double)(float)d10), cow_f2bits((double)(float)d9), 0x80808080u, 0u, 0u, (pnx_esp - 0x20u), t12, cow_f2bits((double)(float)d10), cow_f2bits((double)(float)d9), 0u, pnx_st, pnx_top, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     eax = t13;

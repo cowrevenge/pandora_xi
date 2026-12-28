@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_prepare_for_output_pass_102f6dde.h"
 
-void D3DX_prepare_for_output_pass(uint32_t pnx_entry, void *self, struct o_102f6dde_2 *arg1, struct x_KzFQuat *in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_102f6dde_8 *machine_edi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t D3DX_prepare_for_output_pass(uint32_t pnx_entry, void *self, struct o_102f6dde_2 *arg1, struct x_KzFQuat *in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_102f6dde_8 *machine_edi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -14,7 +14,7 @@ void D3DX_prepare_for_output_pass(uint32_t pnx_entry, void *self, struct o_102f6
     uint32_t l_8;
     uint32_t l_4;
 #endif
-    uintptr_t eax;
+    uintptr_t eax = (uintptr_t)in_eax;
     uintptr_t ecx;
     uintptr_t edi;
     uint32_t edx;
@@ -32,12 +32,12 @@ void D3DX_prepare_for_output_pass(uint32_t pnx_entry, void *self, struct o_102f6
     uint32_t t2;
     uint32_t t20;
     uint32_t t21;
-    struct o_102f6dde_v164 *t22;
+    struct o_102f6dde_v165 *t22;
     void *t3;
     uint32_t t4;
     uint32_t t5;
-    struct o_10003710_v50 *t6;
-    struct o_10003710_v50 *t7;
+    struct o_10003710_v53 *t6;
+    struct o_10003710_v53 *t7;
     uint32_t t8;
     uintptr_t t9;
     switch (pnx_entry)
@@ -313,9 +313,9 @@ E_102f6dde:;
                     goto L_102f6e40;
                 }
             E_102f6e31:;
-                t6 = ((struct o_102f6dde_v85 *)edi)->f_18;
+                t6 = ((struct o_102f6dde_v86 *)edi)->f_18;
                 arg1->f_1a4 = (uint32_t *)t6;
-                ((struct o_102f6dde_v85 *)edi)->f_8 = (uint8_t)1u;
+                ((struct o_102f6dde_v86 *)edi)->f_8 = (uint8_t)1u;
                 ecx = (uintptr_t)self;
                 edx = in_edx;
             }
@@ -404,9 +404,9 @@ E_102f6ec9:;
     {
         eax = (uintptr_t)arg1->f_8;
     E_102f6ed0:;
-        t20 = ((struct o_102f6dde_v152 *)edi)->f_c;
+        t20 = ((struct o_102f6dde_v153 *)edi)->f_c;
         ((struct o_10009710_1 *)eax)->f_c = t20;
-        t21 = (((struct o_102f6dde_v152 *)edi)->f_c + (((struct o_102f6dde_v152 *)edi)->f_8 != 0u)) + 1u;
+        t21 = (((struct o_102f6dde_v153 *)edi)->f_c + (((struct o_102f6dde_v153 *)edi)->f_8 != 0u)) + 1u;
         arg1->f_8->f_10 = t21;
         if (arg1->f_40 == 0u)
         {
@@ -433,7 +433,7 @@ E_102f6f07:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_102f6e40:;
 E_102f6e40:;
     if (arg1->f_58 == 0u)
@@ -449,7 +449,7 @@ E_102f6e40:;
     else
     {
     E_102f6e45:;
-        t7 = ((struct o_102f6dde_v179 *)edi)->f_14;
+        t7 = ((struct o_102f6dde_v181 *)edi)->f_14;
         arg1->f_1a4 = (uint32_t *)t7;
         ecx = (uintptr_t)self;
         edx = in_edx;
@@ -462,4 +462,4 @@ E_102f6e40:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_prepare_for_output_pass(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a9) D3DX_prepare_for_output_pass(((a0) == 0x102f6df2u ? 1u : (a0) == 0x102f6e1du ? 2u : (a0) == 0x102f6e22u ? 3u : (a0) == 0x102f6e27u ? 4u : (a0) == 0x102f6e2cu ? 5u : (a0) == 0x102f6e31u ? 6u : (a0) == 0x102f6e40u ? 7u : (a0) == 0x102f6e45u ? 8u : (a0) == 0x102f6e50u ? 9u : (a0) == 0x102f6e5fu ? 10u : (a0) == 0x102f6e79u ? 11u : (a0) == 0x102f6e7eu ? 12u : (a0) == 0x102f6e88u ? 13u : (a0) == 0x102f6e97u ? 14u : (a0) == 0x102f6ea8u ? 15u : (a0) == 0x102f6ec9u ? 16u : (a0) == 0x102f6ed0u ? 17u : (a0) == 0x102f6eedu ? 18u : (a0) == 0x102f6ef8u ? 19u : (a0) == 0x102f6f07u ? 20u : 0u), (void *)(uintptr_t)(a1), (struct o_102f6dde_2 *)(uintptr_t)(a2), (struct x_KzFQuat *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (struct o_102f6dde_8 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define D3DX_prepare_for_output_pass(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a9) D3DX_prepare_for_output_pass(((a0) == 0x102f6df2u ? 1u : (a0) == 0x102f6e1du ? 2u : (a0) == 0x102f6e22u ? 3u : (a0) == 0x102f6e27u ? 4u : (a0) == 0x102f6e2cu ? 5u : (a0) == 0x102f6e31u ? 6u : (a0) == 0x102f6e40u ? 7u : (a0) == 0x102f6e45u ? 8u : (a0) == 0x102f6e50u ? 9u : (a0) == 0x102f6e5fu ? 10u : (a0) == 0x102f6e79u ? 11u : (a0) == 0x102f6e7eu ? 12u : (a0) == 0x102f6e88u ? 13u : (a0) == 0x102f6e97u ? 14u : (a0) == 0x102f6ea8u ? 15u : (a0) == 0x102f6ec9u ? 16u : (a0) == 0x102f6ed0u ? 17u : (a0) == 0x102f6eedu ? 18u : (a0) == 0x102f6ef8u ? 19u : (a0) == 0x102f6f07u ? 20u : 0u), (void *)(uintptr_t)(a1), (struct o_102f6dde_2 *)(uintptr_t)(a2), (struct x_KzFQuat *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (struct o_102f6dde_8 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

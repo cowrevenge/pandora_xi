@@ -72,7 +72,7 @@ E_10079336:
     *out_edx = t4;
     t5 = (XI_GLOBAL(uint32_t, 0x103551e0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t6 = (cmd_parse_on_off(t4, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t6 = (cmd_parse_on_off(t4, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     eax = t6;

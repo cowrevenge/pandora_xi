@@ -32,7 +32,7 @@ uint32_t send_0x077_group_change2(void *self, uint32_t arg1, uintptr_t arg2, uin
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uintptr_t t6;
     uint32_t zf;
     if (g_104dfd98 == 0)
@@ -93,7 +93,7 @@ L_100e945c:;
     *out_edx = arg2;
     t3 = ((uint32_t)fn_10312090(esi + 4u, arg2, 0xfu, esi + 4u, (*out_edx), out_edx));
     t4 = (uint32_t)(*out_ecx);
-    t5 = (uint32_t)(*out_edx);
+    t5 = (*out_edx);
     ((struct o_100e9420_v10 *)esi)->f_14 = (uint8_t)((uint8_t)arg1);
     ((struct o_100e9420_v10 *)esi)->f_15 = (uint8_t)((uint8_t)arg3);
     t6 = XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)esi, (uintptr_t)0x16u, (uintptr_t)0u);

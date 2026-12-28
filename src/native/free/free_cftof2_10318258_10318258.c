@@ -11,7 +11,7 @@ uintptr_t free_cftof2_10318258(void *self, uintptr_t arg4, struct o_10318258_2 *
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     struct o_100769f0_0 *t1;
     uintptr_t t10;
     uintptr_t t11;
@@ -55,19 +55,19 @@ uintptr_t free_cftof2_10318258(void *self, uintptr_t arg4, struct o_10318258_2 *
     {
         eax = arg3->f_4;
         edx = in_edx;
-        edi = (uintptr_t)(&((struct o_10318258_v18 *)edi)->a_0[(int32_t)((uint32_t)eax)]);
+        edi = (uintptr_t)(&((struct o_10318258_v19 *)edi)->a_0[(int32_t)((uint32_t)eax)]);
     }
     else
     {
         eax = arg3->f_4;
         *out_edx = in_edx;
-        t2 = ((XI_AT(-20) free_shift_103183e3((void *)(*out_ecx), (uintptr_t)((struct o_10318258_v18 *)edi), 1u, eax, (*out_edx), esi, out_ecx, out_edx)), 0u);
+        t2 = ((XI_AT(-20) free_shift_103183e3((void *)(*out_ecx), (uintptr_t)((struct o_10318258_v19 *)edi), 1u, eax, (*out_edx), esi, out_ecx, out_edx)), 0u);
         t3 = (*out_edx);
-        ((struct o_10318258_v18 *)edi)->a_0[0].f_0 = (uint8_t)0x30u;
+        ((struct o_10318258_v19 *)edi)->a_0[0].f_0 = (uint8_t)0x30u;
         eax = t2;
         ecx = 1u;
         edx = t3;
-        edi = (uintptr_t)(&((struct o_10318258_v18 *)edi)->p_1);
+        edi = (uintptr_t)(&((struct o_10318258_v19 *)edi)->p_1);
     }
     if (((int32_t)arg_0x8) > 0)
     {

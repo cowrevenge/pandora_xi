@@ -9,9 +9,9 @@ uint32_t localtime(unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t sf;
     uint32_t t1;
@@ -55,7 +55,7 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
-        *out_eax = (free_tzset_1031ffb9(XI_CAST(unsigned char *, (*out_ecx)), 0u, eax, in_ebp, 0u, in_edi, edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (free_tzset_1031ffb9(XI_CAST(unsigned char *, (*out_ecx)), 0u, eax, in_ebp, 0u, in_edi, edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t1 = (*out_ecx);
         t2 = (*out_edx);
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (0)) <= 259200)
@@ -86,7 +86,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
             xi_st32(pnx_sp0 + (-12), (uint32_t)(esi));
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t6 = (free_isindst_10320284(esi, 0u, in_edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t6 = (free_isindst_10320284(esi, 0u, in_edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t7 = (*out_edx);
             if (t6 == 0u)
             {
@@ -124,7 +124,7 @@ L_10314e4a: ;
     t12 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t10));
     pnx_esp = pnx_sp0_src - 0x8u;
-    t13 = (free_isindst_10320284(t10, 0u, in_edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (free_isindst_10320284(t10, 0u, in_edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     if (t13 == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, t10) + (0));

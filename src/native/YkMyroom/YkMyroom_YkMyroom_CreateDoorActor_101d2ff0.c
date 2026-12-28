@@ -75,7 +75,7 @@ E_101d301c:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t5 = (XiDoorActor_ctor(edi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t5 = (XiDoorActor_ctor(edi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;
@@ -91,7 +91,7 @@ E_101d3027:
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    t7 = (XiDoorActor_XiDoorActor_get_door_position((uint32_t)(uintptr_t)((self->field_0x38)), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t7 = (XiDoorActor_XiDoorActor_get_door_position((uint32_t)(uintptr_t)((self->field_0x38)), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t8 = (*out_edx);
     if ((uint8_t)t7 != 0u) goto L_101d305e;
     eax = t7;

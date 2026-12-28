@@ -7,7 +7,7 @@
 #include "YmCameraManager_fn_100274b0_100274b0.h"
 #include "sceVu0InnerProduct_10027530.h"
 
-void XiControlActor_ChangeVectorLengthByDirection(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiControlActor_ChangeVectorLengthByDirection(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -19,7 +19,7 @@ double d17;
     double d5;
     double d8;
     double d9;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t edi;
     uint32_t edx;
     uint32_t t1;
@@ -78,7 +78,7 @@ L_100a8033: ;
     xi_stf32(XI_PTR(unsigned char *, edi) + (4), (float)((float)d26));
     d27 = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (8)));
     xi_stf32(XI_PTR(unsigned char *, edi) + (8), (float)((float)d27));
-    return;
+    return (uint32_t)(eax);
 L_100a804c: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;

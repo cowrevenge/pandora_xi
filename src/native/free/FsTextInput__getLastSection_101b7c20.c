@@ -14,9 +14,9 @@ uint32_t FsTextInput__getLastSection(uint32_t pnx_entry, unsigned char *self, ui
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_4;
@@ -62,7 +62,7 @@ E_101b7c20:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-    t1 = (uint32_t)(uintptr_t)((FsTextInput_GetActiveBuffer((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7e30u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t1 = (uint32_t)(uintptr_t)((FsTextInput_GetActiveBuffer((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7e30u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -71,7 +71,7 @@ E_101b7c32:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-    t3 = (uint32_t)(uintptr_t)((FsPhraseConstructor_getIndexedStringLen((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7e30u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t3 = (uint32_t)(uintptr_t)((FsPhraseConstructor_getIndexedStringLen((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7e30u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     ecx = t4;

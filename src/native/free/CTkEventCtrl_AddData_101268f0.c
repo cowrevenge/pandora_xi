@@ -103,7 +103,7 @@ E_10126931:
             *out_eax = arg3;
             *out_edx = arg1;
             pnx_esp = pnx_sp0_src - 0xcu;
-            t7 = (CTkEventMenber_StoreEventData(XI_CAST(unsigned char *, edi), arg1, arg2, arg3, 0u, 0u, 0u, 0u, pf, sf, zf, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t7 = (CTkEventMenber_StoreEventData(XI_CAST(unsigned char *, edi), arg1, arg2, arg3, 0u, 0u, 0u, 0u, pf, sf, zf, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t8 = (*out_edx);
             xi_st8(self + (52), (uint8_t)(0u));
             *out_edx = t8;

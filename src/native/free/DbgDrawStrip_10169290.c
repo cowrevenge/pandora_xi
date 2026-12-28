@@ -21,7 +21,7 @@ double d1;
     double d4;
     double d9;
     uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t11;
     uint32_t t12;
     uint32_t t13;

@@ -14,13 +14,13 @@
 extern void YkWndMapList_DisableEdit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YkWndMapList_DisableEdit(sp, ...) (YkWndMapList_DisableEdit)(__VA_ARGS__)
 #endif
-void YkWndMapList_OnDestroyPrimitive(struct o_101fbd00_0 *self, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
+uintptr_t YkWndMapList_OnDestroyPrimitive(struct o_101fbd00_0 *self, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
@@ -39,10 +39,10 @@ void YkWndMapList_OnDestroyPrimitive(struct o_101fbd00_0 *self, uintptr_t in_edx
     ((struct o_10123060_v1 *)t2)->f_94 = 0u;
     ((struct o_10123060_v1 *)t2)->f_7a = (uint16_t)0u;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef YkWndMapList_DisableEdit
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndMapList_OnDestroyPrimitive(a0, a1, a2, a3, a4) (XI_SP(a3) YkWndMapList_OnDestroyPrimitive((struct o_101fbd00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))
+#define YkWndMapList_OnDestroyPrimitive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndMapList_OnDestroyPrimitive((struct o_101fbd00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

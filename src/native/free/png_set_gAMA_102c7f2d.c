@@ -6,12 +6,12 @@
 #ifdef XI_JUDGE32
 #include "png_warning_102bca0a.h"
 #ifdef XI_STACK
-#define png_warning(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) (png_warning)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#define png_warning(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(png_warning)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
 #else
-#define png_warning(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) (png_warning)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#define png_warning(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(png_warning)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
 #endif
 #else
-extern void png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+extern uintptr_t png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define png_warning(sp, ...) (png_warning)(__VA_ARGS__)
 #endif
 /* not converted yet: free_ftol_10311c6c */
@@ -31,7 +31,7 @@ void png_set_gAMA(void *self, struct o_102c3756_1 *arg1, struct o_102c7f2d_2 *ar
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     uintptr_t t5;
     uintptr_t t6;
@@ -54,7 +54,7 @@ void png_set_gAMA(void *self, struct o_102c3756_1 *arg1, struct o_102c7f2d_2 *ar
                 eax = (in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, g_103433d8, (*pnx_top), 0u, in_fswx));
                 *out_eax = eax;
                 *out_edx = in_edx;
-                t2 = (png_warning(-12, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c9690), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi), 0u);
+                t2 = png_warning(-12, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c9690), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi);
                 t3 = (*out_edx);
                 eax = t2;
                 ecx = (uintptr_t)(&g_103c9690);

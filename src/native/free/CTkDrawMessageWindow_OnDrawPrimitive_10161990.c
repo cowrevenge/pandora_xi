@@ -20,7 +20,7 @@ void CTkDrawMessageWindow_OnDrawPrimitive(unsigned char *self, uint32_t in_eax, 
 double d14;
     double d18;
     uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -48,7 +48,7 @@ double d14;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_edi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
-    t1 = (uint32_t)(uintptr_t)((CTkDrawMessageWindow_fn_10162510((struct CTkDrawMessageWindow *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, ebp, in_ebx, in_edi, in_edx, in_esi, 0u, (pnx_esp - 0x4u)), 0u));
+    t1 = (uint32_t)(uintptr_t)(CTkDrawMessageWindow_fn_10162510((struct CTkDrawMessageWindow *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, ebp, in_ebx, in_edi, in_edx, in_esi, 0u, (pnx_esp - 0x4u)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((int8_t)xi_ld8(self + (49)) <= 0)

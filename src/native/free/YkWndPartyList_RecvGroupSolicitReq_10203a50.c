@@ -187,7 +187,7 @@ L_10203b32: ;
     xi_st32(pnx_sp0 + (-172), (uint32_t)(t21));
     *out_edx = t23;
     pnx_esp = pnx_sp0_src - 0xa4u;
-    t24 = (party_solicit_play_sound(t21, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = party_solicit_play_sound(t21, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t25 = (*out_edx);
     eax = t24;
     edx = t25;

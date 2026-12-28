@@ -18,12 +18,12 @@ extern uintptr_t fn_10317500(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 #ifdef XI_JUDGE32
 #include "free_strcats_10317e25_10317e25.h"
 #ifdef XI_STACK
-#define free_strcats_10317e25(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, ...) (free_strcats_10317e25)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#define free_strcats_10317e25(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, ...) ((uintptr_t)(uint32_t)(free_strcats_10317e25)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
 #else
-#define free_strcats_10317e25(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, ...) (free_strcats_10317e25)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#define free_strcats_10317e25(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, ...) ((uintptr_t)(uint32_t)(free_strcats_10317e25)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
 #endif
 #else
-extern void free_strcats_10317e25(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+extern uintptr_t free_strcats_10317e25(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define free_strcats_10317e25(sp, ...) (free_strcats_10317e25)(__VA_ARGS__)
 #endif
 void free_lc_lctostr_10317f16(uintptr_t arg1, struct o_10317f16_1 *arg2, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
@@ -32,7 +32,7 @@ void free_lc_lctostr_10317f16(uintptr_t arg1, struct o_10317f16_1 *arg2, uint32_
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
@@ -48,7 +48,7 @@ void free_lc_lctostr_10317f16(uintptr_t arg1, struct o_10317f16_1 *arg2, uint32_
     {
         edx = t1;
         *out_ecx = (uintptr_t)arg2;
-        (free_strcats_10317e25(-20, (*out_ecx), arg1, 2u, (uintptr_t)(&arg2->f_40), 0u, edx, in_esi, out_ecx, out_edx, &pnx_callee_esi, arg1, 2u), 0u);
+        (((uint32_t)free_strcats_10317e25(-20, (*out_ecx), arg1, 2u, (uintptr_t)(&arg2->f_40), 0u, edx, in_esi, out_ecx, out_edx, &pnx_callee_esi, arg1, 2u)), 0u);
         t2 = (*out_ecx);
         t3 = (uint32_t)(*out_edx);
         ecx = t2;
@@ -56,7 +56,7 @@ void free_lc_lctostr_10317f16(uintptr_t arg1, struct o_10317f16_1 *arg2, uint32_
     }
     if (arg2->f_80 != 0u)
     {
-        (free_strcats_10317e25(-24, (*out_ecx), arg1, 2u, (uintptr_t)(&arg2->f_80), 0u, edx, in_esi, out_ecx, out_edx, &pnx_callee_esi, arg1, 2u), 0u);
+        (((uint32_t)free_strcats_10317e25(-24, (*out_ecx), arg1, 2u, (uintptr_t)(&arg2->f_80), 0u, edx, in_esi, out_ecx, out_edx, &pnx_callee_esi, arg1, 2u)), 0u);
     }
     return;
 }

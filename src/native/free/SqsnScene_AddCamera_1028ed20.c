@@ -33,7 +33,7 @@ uint32_t SqsnScene_AddCamera(struct o_1028ed20_0 *arg1, uint32_t arg2, uint32_t 
     arg1->f_14 = t1;
     *out_eax = t1 * 0xcu;
     t4 = ((struct o_1028ed20_v29 *)sqMemRealloc(-20, 0x0u, t2, t2, t1 * 0xcu, (uintptr_t)(&g_103ba694), 0x186u, in_eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, t2, t1 * 0xcu, (uintptr_t)(&g_103ba694), 0x186u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
-    arg1->f_18 = (struct o_n9094 *)t4;
+    arg1->f_18 = (struct o_n9153 *)t4;
     t4->a_0[(int32_t)t3].f_0 = arg2;
     arg1->f_18->a_4[(int32_t)t3].f_0 = arg3;
     return t3;

@@ -17,7 +17,7 @@ uint32_t FsConfig_do_pol_viewer_api_slot_310_a(uint32_t pnx_entry, struct o_1019
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t sf;
     uint32_t t1;
     uintptr_t t10;

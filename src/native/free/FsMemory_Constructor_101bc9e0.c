@@ -13,7 +13,7 @@ void FsMemory_Constructor(struct o_101bc9e0_0 *param_1, uint32_t param_2, uintpt
     *out_edx = 0x0u;
     uint32_t uVar1;
     uintptr_t puVar2;
-    ((XI_AT(-16) TextInputFiles_AllocZeroed(0u, in_esi, (uintptr_t)in_ebx, (uintptr_t)in_ebx, in_df, (*out_eax), in_edi, (*out_edx), (uintptr_t)in_esi, (struct o_10003710_v50 *)in_edi, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+    ((XI_AT(-16) TextInputFiles_AllocZeroed(0u, in_esi, (uintptr_t)in_ebx, (uintptr_t)in_ebx, in_df, (*out_eax), in_edi, (*out_edx), (uintptr_t)in_esi, (struct o_10003710_v53 *)in_edi, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     if (param_1->f_0 == 0)
     {
         param_1->f_4 = 0;

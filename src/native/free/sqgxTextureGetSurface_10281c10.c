@@ -20,7 +20,7 @@ void sqgxTextureGetSurface(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uin
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edx;
-    struct o_10281c10_v16 **t1;
+    uintptr_t t1;
     struct o_10281c10_v16 *t2;
     uintptr_t t3;
     uint32_t t4;
@@ -54,9 +54,9 @@ void sqgxTextureGetSurface(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uin
     }
 E_10281c10:;
     t1 = ((struct o_1099d638 *)&g_1099d608.a_30[0])->a_0[(int32_t)arg1].f_0;
-    *out_eax = (uintptr_t)t1;
+    *out_eax = t1;
     *out_edx = arg2;
-    t2 = *t1;
+    t2 = *((struct o_10281c10_v16 **)t1);
     t3 = XI_CALL_AT(0, (uintptr_t)t2->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t2, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)arg2);
     t4 = (uint32_t)(*out_ecx);
     t5 = (uint32_t)(*out_edx);

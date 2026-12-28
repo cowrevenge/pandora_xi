@@ -11,7 +11,7 @@ uint32_t Acter_CheckIdAgainstBlockBits(uintptr_t arg, uintptr_t edx_after_call, 
     struct o_1003e640_0 *l_4;
 #endif
     struct o_1003e640_0 **local = &l_4;
-    l_4 = (struct o_1003e640_0 *)((struct o_10065250_v108 *)(*out_ecx));
+    l_4 = (struct o_1003e640_0 *)((struct o_10065250_v113 *)(*out_ecx));
     uintptr_t callee_eax = XI_CALL_AT(-4, (uintptr_t)c_100e47a0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)local);
     if (((uint8_t)callee_eax) == 0u)
     {

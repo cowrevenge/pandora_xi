@@ -5,13 +5,13 @@
 #include "YkWndMapList_YkWndMapList_menu_prvdungp_101fcec0.h"
 #include "item_container_is_accessible_101cb7a0.h"
 
-void YkWndMapList_YkWndMapList_do_item_container_is_accessible(struct YkWndMapList *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t YkWndMapList_YkWndMapList_do_item_container_is_accessible(struct YkWndMapList *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t t1;
     uint32_t t10;
     uint32_t t2;
@@ -45,5 +45,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t10 = YkWndMapList_YkWndMapList_menu_prvdungp(XI_PTRP(struct YkWndMapList *, self), arg1, t8, t7, t6, t5, t4, t3, t2, arg2, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
         eax = t10;
     }
-    return;
+    return (uint32_t)(eax);
 }

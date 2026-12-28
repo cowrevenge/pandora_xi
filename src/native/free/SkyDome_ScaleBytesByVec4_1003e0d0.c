@@ -59,7 +59,7 @@ void SkyDome_ScaleBytesByVec4(struct o_1003df90_0 *self, uint32_t *arg1, uint32_
     }
     t5 = self->f_1;
     arg_0x8 = t5;
-    d6 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x8))) * ((double)((struct o_1003e0d0_v15 *)edi)->f_4));
+    d6 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x8))) * ((double)((struct o_1000be50_v41 *)edi)->f_4));
     if (!(d6 < ((double)g_103295d8)))
     {
         ecx = t5;
@@ -82,7 +82,7 @@ void SkyDome_ScaleBytesByVec4(struct o_1003df90_0 *self, uint32_t *arg1, uint32_
     }
     t9 = self->f_0;
     arg_0x8 = t9;
-    d10 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x8))) * ((double)((struct o_1003e0d0_v15 *)edi)->f_8));
+    d10 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x8))) * ((double)((struct o_1000be50_v41 *)edi)->f_8));
     if (!(d10 < ((double)g_103295d8)))
     {
         edx = t9;
@@ -108,7 +108,7 @@ void SkyDome_ScaleBytesByVec4(struct o_1003df90_0 *self, uint32_t *arg1, uint32_
     }
     t14 = self->f_3;
     arg_0x8 = t14;
-    d15 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x8))) * ((double)((struct o_1003e0d0_v15 *)edi)->f_c));
+    d15 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x8))) * ((double)((struct o_1000be50_v41 *)edi)->f_c));
     if (!(d15 < ((double)g_103295d8)))
     {
         loc_8 = (loc_8 & 0xffffff00u) | ((uint8_t)eax);

@@ -4,7 +4,7 @@
 #include "YkWindows_UpdateScreenTransform_101ee040.h"
 #include "YkWndImage_MovePos_101edaf0.h"
 
-void YkWndImage_Zoom(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t YkWndImage_Zoom(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -22,7 +22,7 @@ double d11;
     double d3;
     double d5;
     double d6;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t edx;
     uint32_t loc_4;
     uint32_t t1;
@@ -76,5 +76,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     d15 = (double)(int32_t)arg_0x4;
     d16 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d15 * d11) - xi_fr(pnx_fcw, d15 * d13)) * (double)xi_ldf32(self + (88)));
     (YkWndImage_MovePos((unsigned char *)(uintptr_t)(uintptr_t)(self), cow_f2bits(d16), cow_f2bits(d14), 1u, 0u, 0u, 0u, (pnx_esp - 0x10u), cow_f2bits(d16), cow_f2bits(d14), 1u, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
-    return;
+    return (uint32_t)(eax);
 }

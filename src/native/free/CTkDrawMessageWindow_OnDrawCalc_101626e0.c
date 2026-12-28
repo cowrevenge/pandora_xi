@@ -422,7 +422,7 @@ E_1016275b:
     xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x34u;
-    t13 = (CTkMsgWinData_CTkMsgWinData_GetPrevString((uint32_t)(uintptr_t)(xi_ld32(self + (24))), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (CTkMsgWinData_CTkMsgWinData_GetPrevString((uint32_t)(uintptr_t)(xi_ld32(self + (24))), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t14 = (*out_edx);
     eax = t13;
     edx = t14;
@@ -686,7 +686,7 @@ E_101628a8:
 E_101628ac:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x34u;
-    t38 = (uint32_t)(uintptr_t)((CTkDrawMessageWindow_fn_101624b0((struct CTkDrawMessageWindow *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
+    t38 = (uint32_t)(uintptr_t)(CTkDrawMessageWindow_fn_101624b0((struct CTkDrawMessageWindow *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
         t39 = (*out_ecx);
         eax = t38;
         ecx = t39;
@@ -983,7 +983,7 @@ E_10162a69:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x34u;
-        t93 = (Menu_GetFocusedItem(XI_CAST(uint32_t *, 0x10621838u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t93 = (Menu_GetFocusedItem(XI_CAST(uint32_t *, 0x10621838u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t94 = (*out_ecx);
         t95 = (*out_edx);
         eax = t93;
@@ -1013,7 +1013,7 @@ E_10162a99:
                         t97 = (uint32_t)(int16_t)ebp + xi_ld32(pnx_sp0 + (-16)) - (uint32_t)(int16_t)edi;
                         xi_st32(pnx_sp0 + (-16), (uint32_t)(t97));
                         pnx_esp = pnx_sp0_src - 0x34u;
-                        t98 = (CTkMouse_CTkMouse_SetMousePoint(XI_CAST(struct CTkMouse *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, edi, 0u, 0u, (pnx_esp - 0xcu), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                        t98 = (CTkMouse_CTkMouse_SetMousePoint(XI_CAST(struct CTkMouse *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, edi, 0u, 0u, (pnx_esp - 0xcu), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                         eax = t98;
                     }
                 }
@@ -1158,7 +1158,7 @@ E_10162b5e:
     xi_st8(self + (48), (uint8_t)((uint8_t)(t110 - (uint8_t)ebx)));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x34u;
-    t112 = (CTkMsgWinData_CTkMsgWinData_GetTailBufferLineNo(XI_CAST(uint32_t *, t111), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t112 = (CTkMsgWinData_CTkMsgWinData_GetTailBufferLineNo(XI_CAST(uint32_t *, t111), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t113 = (*out_edx);
     eax = t112;
     edx = t113;

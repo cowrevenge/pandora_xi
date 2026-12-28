@@ -8,7 +8,7 @@ void send_0x0BF_job_points_spend_wrapper(uint32_t arg1, uint32_t arg2, uint32_t 
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uintptr_t t2;
     if (((uint8_t)arg2) == 0u)

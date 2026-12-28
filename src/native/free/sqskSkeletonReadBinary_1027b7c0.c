@@ -28,11 +28,11 @@ uint32_t sqskSkeletonReadBinary(uint32_t pnx_entry, unsigned char *self, uint32_
 double d50;
     double d54;
     uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_80;
     uint32_t loc_84;
     uint32_t loc_88;
@@ -220,7 +220,7 @@ E_1027b88b:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x9cu;
-    t14 = (sqskSkeletonNew(ebp, ebx, 0u, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (sqskSkeletonNew(ebp, ebx, 0u, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     t17 = xi_ld32(pnx_sp0 + (-140));
@@ -229,7 +229,7 @@ E_1027b88b:
     *out_eax = t17;
     *out_edx = t16;
     pnx_esp = pnx_sp0_src - 0x88u;
-    t18 = (SqskSkeleton_SetNodeCount(0u, XI_CAST(unsigned char *, (*out_ecx)), t14, t17, ebp, ebx, in_edi, edx, esi, ebp, ebx, in_edi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t18 = (SqskSkeleton_SetNodeCount(0u, XI_CAST(unsigned char *, (*out_ecx)), t14, t17, ebp, ebx, in_edi, edx, esi, ebp, ebx, in_edi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t19 = (*out_edx);
     xi_st32(pnx_sp0 + (-168), (uint32_t)(0xf0u));
     xi_st32(pnx_sp0 + (-172), (uint32_t)(0x103b40ecu));
@@ -321,7 +321,7 @@ E_1027b8ed:
         *out_eax = t41;
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-120));
         pnx_esp = pnx_sp0_src - 0xd0u;
-        t42 = (SqVec_SetXyz((uint32_t)(pnx_sp0_src + (uint32_t)(-120)), t41, t40, t39, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t42 = (SqVec_SetXyz((uint32_t)(pnx_sp0_src + (uint32_t)(-120)), t41, t40, t39, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t43 = (*out_ecx);
         xi_st32(pnx_sp0 + (-160), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-120))));
         xi_st32(pnx_sp0 + (-164), (uint32_t)(loc_84 + t30));

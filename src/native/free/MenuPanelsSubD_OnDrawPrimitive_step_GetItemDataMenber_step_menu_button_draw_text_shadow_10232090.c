@@ -15,12 +15,12 @@ void MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x1c0u;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_18c;
     uint32_t loc_190;
     uint32_t loc_194;
@@ -208,7 +208,7 @@ E_10232142:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x1a4u;
-        t8 = (MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step(arg1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t8 = (MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step(arg1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         xi_st32(pnx_sp0 + (-400), (uint32_t)(t8));

@@ -23,8 +23,8 @@ void EventTimerMenuSubA_OnDrawPrimitive_step_ntGameTimeDiff(uint32_t pnx_entry, 
 double d28;
     double d31;
     uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -130,7 +130,7 @@ E_1012c673:
         xi_st32(pnx_sp0 + (-96), (uint32_t)(t5 + t8));
         *out_ecx = t9;
         *out_edx = t10;
-        t11 = (ntGameTimeDiff(t5 + t8, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t11 = (ntGameTimeDiff(t5 + t8, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t12 = (*out_ecx);
         t13 = (*out_edx);
         xi_st32(pnx_sp0 + (-100), (uint32_t)(t11));

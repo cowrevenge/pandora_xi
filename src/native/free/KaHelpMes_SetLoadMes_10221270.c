@@ -6,9 +6,9 @@
 /* not converted yet: KaHelpMes_fn_10220de0 */
 #ifdef XI_JUDGE32
 #include "KaHelpMes_fn_10220de0_10220de0.h"
-#define KaHelpMes_fn_10220de0(a0, a1, a2) (KaHelpMes_fn_10220de0)((struct KaHelpMes *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2))
+#define KaHelpMes_fn_10220de0(a0, a1, a2) ((uintptr_t)(uint32_t)(KaHelpMes_fn_10220de0)((struct KaHelpMes *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2)))
 #else
-extern void KaHelpMes_fn_10220de0(uintptr_t, uintptr_t, uintptr_t);
+extern uintptr_t KaHelpMes_fn_10220de0(uintptr_t, uintptr_t, uintptr_t);
 #endif
 void KaHelpMes_SetLoadMes(struct o_10221270_0 *self, uint32_t arg1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
@@ -35,7 +35,7 @@ void KaHelpMes_SetLoadMes(struct o_10221270_0 *self, uint32_t arg1, uintptr_t *o
     *out_edx = t3;
     t4 = (help_message_table_get(t3, out_eax), ((uintptr_t **)(*out_eax)));
     t5 = (uint32_t)(*out_edx);
-    t6 = (uint32_t)((uint32_t)(KaHelpMes_fn_10220de0((uintptr_t)self, (uintptr_t)t4, (uintptr_t)t2), 0u));
+    t6 = ((uint32_t)KaHelpMes_fn_10220de0((uintptr_t)self, (uintptr_t)t4, (uintptr_t)t2));
     return;
 }
 

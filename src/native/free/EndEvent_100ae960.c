@@ -52,11 +52,11 @@ void EndEvent(void *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, 
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
-    struct o_100ae960_v33 *t10;
-    uint32_t t11;
+    struct o_100ae960_v34 *t10;
+    uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
-    uint32_t t14;
+    uintptr_t t14;
     uintptr_t t15;
     struct x_KzFQuat *t16;
     uintptr_t t2;
@@ -92,7 +92,7 @@ void EndEvent(void *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, 
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        t4 = (XiEvent_ResetActersAndGlobals(-4, 0x0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+        t4 = (XiEvent_ResetActersAndGlobals(-4, 0x0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
         t5 = (uint32_t)(*out_ecx);
         t6 = (*out_edx);
         eax = t4;
@@ -105,10 +105,10 @@ void EndEvent(void *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, 
     t8 = XI_CALL_AT(0, (uintptr_t)c_100ae9b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t7);
     t9 = (*out_edx);
     t10 = g_106671b8;
-    t11 = (KaListBox_EnableDraw(-4, (uintptr_t)t10, t9, out_eax, out_edx), 0u);
+    t11 = (KaListBox_EnableDraw(-4, (uintptr_t)t10, t9, out_eax, out_edx), (*out_eax));
     t12 = (*out_ecx);
     t13 = (*out_edx);
-    t14 = ((XI_AT(-4) XiActor_fn_100852d0(0u, (*out_eax), t13, 0u, 0, out_eax, out_edx, &pnx_callee_esi)), 0u);
+    t14 = ((XI_AT(-4) XiActor_fn_100852d0(0u, (*out_eax), t13, 0u, 0, out_eax, out_edx, &pnx_callee_esi)), (*out_eax));
     t15 = (*out_edx);
     t16 = g_10621944;
     g_1065cb20 = (uint8_t)0u;

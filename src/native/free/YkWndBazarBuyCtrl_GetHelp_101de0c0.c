@@ -68,7 +68,7 @@ uintptr_t YkWndBazarBuyCtrl_GetHelp(uint32_t pnx_entry, struct o_101de0c0_1 *sel
 E_101de0c0:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (menu_itemctrl_fn_100e0350(out_eax), 0u);
+    t1 = (menu_itemctrl_fn_100e0350(out_eax), (uint32_t)(*out_eax));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     q4 = (int64_t)cow_muls(0x51eb851fu, (uint16_t)t1);

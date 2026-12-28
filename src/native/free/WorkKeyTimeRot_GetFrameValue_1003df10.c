@@ -16,7 +16,7 @@ double d10;
     double d14;
     double d15;
     double d5;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;

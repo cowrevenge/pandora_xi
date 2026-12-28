@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FDtNode_GetLinkedNodeID(struct o_101116b0_0 *param_1, uintptr_t param_2, struct o_10003710_v50 *param_3, uintptr_t *out_eax);
+void FDtNode_GetLinkedNodeID(struct o_101116b0_0 *param_1, uintptr_t param_2, struct o_10003710_v53 *param_3, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FDtNode_GetLinkedNodeID(a0, a1, a2, a3) FDtNode_GetLinkedNodeID((struct o_101116b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10003710_v50 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define FDtNode_GetLinkedNodeID(a0, a1, a2, a3) FDtNode_GetLinkedNodeID((struct o_101116b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10003710_v53 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
 #endif

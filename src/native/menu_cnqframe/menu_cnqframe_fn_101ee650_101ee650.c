@@ -20,7 +20,7 @@ void menu_cnqframe_fn_101ee650(struct menu_cnqframe *self, uint32_t arg4, uint32
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t10;

@@ -729,7 +729,7 @@ E_10079751:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x468u;
-    t2 = (FsPreParser_get_currentIndex(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (FsPreParser_get_currentIndex(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_edx);
     if (t2 - 3u > 9u)
     {

@@ -1,18 +1,21 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10097a60 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10097a60.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_is_dead_status_10097a60.h"
 
-uintptr_t XiAtelBuff_is_dead_status(struct o_10095680_0 *self, uint32_t edx, uintptr_t *out_edx)
+uint32_t XiAtelBuff_is_dead_status(unsigned char *self, uint32_t edx, uint32_t *out_edx)
 {
-    uintptr_t v = self->f_170;
+uint32_t v = xi_ld32(self + (368));
+
+    /* The original never writes edx, so leave it exactly as it was on entry. */
     *out_edx = (*out_edx);
-    if ((v == 2u) || (v == 3u))
+
+    if (v == 2u || v == 3u)
     {
-        return ((uint32_t)v & 0xFFFFFF00u) | 1u;
+        /* mov al, 1: set low byte to 1, preserve upper 24 bits */
+        return (v & 0xFFFFFF00u) | 1u;
     }
-    return (uint32_t)v & 0xFFFFFF00u;
+
+    /* xor al, al: clear low byte, preserve upper 24 bits */
+    return v & 0xFFFFFF00u;
     return 0u;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_is_dead_status(a0, a1, a2) ((uint32_t)(uintptr_t)XiAtelBuff_is_dead_status((struct o_10095680_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2)))

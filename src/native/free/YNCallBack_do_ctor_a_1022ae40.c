@@ -87,7 +87,7 @@ E_1022ae5b:
                     eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
 E_1022ae61:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-                    t1 = (KaListBox_get_entry_get_member_helper(XI_CAST(uint32_t *, eax), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                    t1 = (KaListBox_get_entry_get_member_helper(XI_CAST(uint32_t *, eax), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                     if ((int16_t)t1 < 0)
                     {
                         edi = in_edi;
@@ -107,7 +107,7 @@ E_1022ae6f:
                         t3 = (*out_ecx);
                         t4 = (*out_edx);
                         xi_st32(pnx_sp0 + (-32), (uint32_t)(esi));
-                        t5 = (CTkSocial_fn_10153ff0((pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t5 = (CTkSocial_fn_10153ff0((pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                         t6 = (*out_edx);
                         *out_edx = t6;
                         t7 = TargetMenu_GetEntryOrEmpty(XI_CAST(unsigned char *, t5), xi_ld32(pnx_sp0 + (-32)), eax, t5, edx, (pnx_esp - 0x8u), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))), (uint32_t *)(uintptr_t)(out_edx));
@@ -142,7 +142,7 @@ E_1022aeaa:
                         *out_eax = eax;
                         *out_edx = edx;
                         pnx_esp = pnx_sp0_src - 0x1cu;
-                        t12 = (KaBuffEntry_do_GetTableEntry(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-20))), 0x12u, 0u, loc_24, loc_20, 0u, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t12 = (KaBuffEntry_do_GetTableEntry(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-20))), 0x12u, 0u, loc_24, loc_20, 0u, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                         t13 = (*out_edx);
                         (KaBuffEntry_dtor(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         edi = xi_ld32(pnx_sp0 + (-28));

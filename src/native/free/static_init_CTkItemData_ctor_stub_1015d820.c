@@ -11,7 +11,7 @@ void static_init_CTkItemData_ctor_stub(uint32_t pnx_sp0_src, uint32_t *out_eax, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (CTkItemData_ctor_on_static_object((*out_eax), out_edx), 0u);
+    *out_eax = CTkItemData_ctor_on_static_object((*out_eax), out_edx);
     pnx_tail_1015d840_1015d820((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(out_edx));
     return;
       return;

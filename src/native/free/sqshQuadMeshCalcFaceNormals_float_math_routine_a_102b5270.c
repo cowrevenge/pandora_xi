@@ -38,7 +38,7 @@ uint32_t sqshQuadMeshCalcFaceNormals_float_math_routine_a(uint32_t pnx_entry, ui
     double d9;
     uint32_t eax;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_4;
     uint32_t loc_c;
     uint32_t t1;

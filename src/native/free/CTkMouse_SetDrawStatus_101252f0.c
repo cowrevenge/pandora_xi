@@ -56,7 +56,7 @@ E_1012530b:
         *out_eax = eax;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t1 = (KO_MapLocation_fn_10009780(XI_CAST(struct KO_MapLocation *, ecx), arg1, (pnx_esp - 0x8u), arg1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t1 = (KO_MapLocation_fn_10009780(XI_CAST(struct KO_MapLocation *, ecx), arg1, (pnx_esp - 0x8u), arg1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t2 = (*out_edx);
         eax = t1;
         ecx = (XI_GLOBAL(uint32_t, 0x1045666cu));
@@ -75,7 +75,7 @@ E_10125325:
                 t3 = xi_ld8(self + (76));
                 *out_eax = t3;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-                t4 = (KO_MapLocation_fn_100097f0(ecx, XI_CAST(struct KO_MapLocation *, t3), 1u, 0u, edx, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                t4 = (KO_MapLocation_fn_100097f0(ecx, XI_CAST(struct KO_MapLocation *, t3), 1u, 0u, edx, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                 t5 = (*out_edx);
                 eax = t4;
                 edx = t5;
@@ -96,7 +96,7 @@ E_10125341:
     *out_eax = eax;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t6 = (KO_MapLocation_fn_10009780(XI_CAST(struct KO_MapLocation *, ecx), 0u, (pnx_esp - 0x8u), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (KO_MapLocation_fn_10009780(XI_CAST(struct KO_MapLocation *, ecx), 0u, (pnx_esp - 0x8u), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     xi_st8(self + (78), (uint8_t)((uint8_t)arg1));

@@ -16,8 +16,8 @@ void CIwPatchSub4_menu_lobbywin_step_GetHeadPosition(uint32_t pnx_entry, unsigne
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 uint32_t eax;
-    uint32_t ebp;
-    uint32_t edi;
+    uint32_t ebp = in_ebp;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_10;
@@ -56,7 +56,7 @@ E_1011fbf0:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t1));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t2 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t2 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t2));
     if ((int32_t)arg5 <= 0)

@@ -6,14 +6,14 @@
 uintptr_t item_bit_math_small_q(void *self, struct o_1006b270_1 *arg1, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
     uint32_t t5;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (item_bit_math_routine_a((struct o_101003e0_0 *)arg1, 0x8eu, (uint16_t)arg3), 0u);
+    t1 = item_bit_math_routine_a((struct o_101003e0_0 *)arg1, 0x8eu, (uint16_t)arg3);
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;

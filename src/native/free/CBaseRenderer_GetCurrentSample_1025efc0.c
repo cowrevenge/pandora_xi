@@ -29,7 +29,7 @@ uintptr_t CBaseRenderer_GetCurrentSample(struct o_1025efc0_0 *self, uint32_t in_
     uintptr_t t10;
     uintptr_t t2;
     uint32_t t3;
-    struct o_1000f790_v127 *t4;
+    struct o_1000be50_v51 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;
@@ -61,11 +61,11 @@ uintptr_t CBaseRenderer_GetCurrentSample(struct o_1025efc0_0 *self, uint32_t in_
     {
         eax = (uintptr_t)self->f_6c;
         edx = t3;
-        l_1c = (uintptr_t)((struct o_1000f790_v127 **)eax);
-        *out_eax = (uintptr_t)((struct o_1000f790_v127 **)eax);
+        l_1c = (uintptr_t)((struct o_1000be50_v51 **)eax);
+        *out_eax = (uintptr_t)((struct o_1000be50_v51 **)eax);
         *out_edx = edx;
-        t4 = *((struct o_1000f790_v127 **)eax);
-        t5 = XI_CALL_AT(-24, (uintptr_t)t4->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)((struct o_1000f790_v127 **)eax));
+        t4 = *((struct o_1000be50_v51 **)eax);
+        t5 = XI_CALL_AT(-24, (uintptr_t)t4->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)((struct o_1000be50_v51 **)eax));
         t6 = (*out_ecx);
         t7 = (uint32_t)(*out_edx);
         eax = t5;

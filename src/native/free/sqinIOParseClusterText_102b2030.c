@@ -16,10 +16,10 @@ void sqinIOParseClusterText(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, ui
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x7cu;
 uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_2c;
     uint32_t loc_30;
@@ -377,7 +377,7 @@ E_102b226b:
 E_102b228e:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x4cu;
-        t39 = (sqinClusterNew(ebp, ebx, edi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t39 = (sqinClusterNew(ebp, ebx, edi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t39));
         t40 = xi_ld32(pnx_sp0 + (-52));
         xi_st32(XI_PTR(unsigned char *, t39) + (80), (uint32_t)(arg2));
@@ -390,7 +390,7 @@ E_102b228e:
         xi_st32(pnx_sp0 + (-84), (uint32_t)(arg1));
         *out_eax = t41;
         *out_edx = t42;
-        t43 = (sqskSkeleton_GetNodeByIndex(arg1, t42, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t43 = (sqskSkeleton_GetNodeByIndex(arg1, t42, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t44 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-60))) + (156), (uint32_t)(t43));
         if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-60))) + (156)) == 0u)
@@ -427,7 +427,7 @@ E_102b2301:
             xi_st32(pnx_sp0 + (-80), (uint32_t)(eax));
             xi_st32(pnx_sp0 + (-84), (uint32_t)(arg1));
             pnx_esp = pnx_sp0_src - 0x40u;
-            *out_eax = (SqinSkinAppend_Append(arg1, eax, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            *out_eax = (SqinSkinAppend_Append(arg1, eax, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         }
 E_102b231a:
         t45 = xi_ld32(pnx_sp0 + (-44)) + 1u;

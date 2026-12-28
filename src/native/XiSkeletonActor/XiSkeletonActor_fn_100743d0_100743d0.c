@@ -203,7 +203,7 @@ E_10074456:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t2 = (YmResourceFile_FindFile(ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (YmResourceFile_FindFile(ecx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t2) + (56), (uint32_t)(esi));
     t4 = xi_ld32(XI_PTR(unsigned char *, t3) + (24)) - 1u;
@@ -311,7 +311,7 @@ E_10074500:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t7 = (YmResourceFile_FindFile(ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t7 = (YmResourceFile_FindFile(ecx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t8 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t7) + (56), (uint32_t)(esi));
     t9 = xi_ld32(XI_PTR(unsigned char *, t8) + (24)) - 1u;

@@ -23,7 +23,7 @@ uint32_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_step_GetIte
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uint32_t ecx;
     uintptr_t esi;
     uintptr_t t1;
@@ -37,11 +37,11 @@ uint32_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_step_GetIte
         goto L_101fe530;
     }
     eax = t2;
-    if (((struct o_101fe4d0_v18 *)eax)->f_1530 == 0)
+    if (((struct o_101fe4d0_v19 *)eax)->f_1530 == 0)
     {
         goto L_101fe530;
     }
-    esi = (uintptr_t)((struct o_101fe4d0_v18 *)eax)->f_1530;
+    esi = (uintptr_t)((struct o_101fe4d0_v19 *)eax)->f_1530;
     if (((int32_t)(((uint32_t)arg1 - 0x7080u) & 0x80000007u)) >= 0)
     {
         ecx = ((uint32_t)arg1 - 0x7080u) & 0x80000007u;

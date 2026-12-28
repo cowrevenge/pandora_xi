@@ -38,10 +38,10 @@ void sqinShape_Blend4Bone(uintptr_t arg4, uintptr_t arg5, struct o_102aeb60_1 *a
 #define l_4c (*(uintptr_t *)(uintptr_t)(xi_my + (-76)))
 #define l_48 (*(uint32_t *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_n8737 *)(uintptr_t)(xi_my + (-64)))
-#define l_30 (*(struct o_n8737 *)(uintptr_t)(xi_my + (-48)))
-#define l_20 (*(struct o_n8737 *)(uintptr_t)(xi_my + (-32)))
-#define l_10 (*(struct o_n8737 *)(uintptr_t)(xi_my + (-16)))
+#define l_40 (*(struct o_n9212 *)(uintptr_t)(xi_my + (-64)))
+#define l_30 (*(struct o_n9212 *)(uintptr_t)(xi_my + (-48)))
+#define l_20 (*(struct o_n9212 *)(uintptr_t)(xi_my + (-32)))
+#define l_10 (*(struct o_n9212 *)(uintptr_t)(xi_my + (-16)))
 #else
     uintptr_t l_a0;
     uint32_t l_9c;
@@ -67,10 +67,10 @@ void sqinShape_Blend4Bone(uintptr_t arg4, uintptr_t arg5, struct o_102aeb60_1 *a
     uintptr_t l_4c;
     uint32_t l_48;
     uint32_t l_44;
-    struct o_n8737 l_40;
-    struct o_n8737 l_30;
-    struct o_n8737 l_20;
-    struct o_n8737 l_10;
+    struct o_n9212 l_40;
+    struct o_n9212 l_30;
+    struct o_n9212 l_20;
+    struct o_n9212 l_10;
 #endif
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;

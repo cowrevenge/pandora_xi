@@ -9,7 +9,7 @@
 #else
 extern uintptr_t fn_10313560(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-uint32_t user_dir_name(struct o_101c2800_0 *self, struct o_10003710_v50 *arg1, uint32_t in_df, uintptr_t *out_ecx)
+uint32_t user_dir_name(struct o_101c2800_0 *self, struct o_10003710_v53 *arg1, uint32_t in_df, uintptr_t *out_ecx)
 {
     uintptr_t pnx_callee_edx = 0u;
     uint32_t ecx;
@@ -34,4 +34,4 @@ uint32_t user_dir_name(struct o_101c2800_0 *self, struct o_10003710_v50 *arg1, u
 #undef fn_10313560
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define user_dir_name(a0, a1, a2, a3, a4) user_dir_name((struct o_101c2800_0 *)(uintptr_t)(a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4))
+#define user_dir_name(a0, a1, a2, a3, a4) user_dir_name((struct o_101c2800_0 *)(uintptr_t)(a0), (struct o_10003710_v53 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4))

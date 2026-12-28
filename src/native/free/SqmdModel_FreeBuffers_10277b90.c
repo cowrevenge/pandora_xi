@@ -169,7 +169,7 @@ E_10277b90:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    *out_eax = (SqmdModel_FreeItems(arg1, 0u, (pnx_esp - 0x8u), arg1), 0u);
+    *out_eax = SqmdModel_FreeItems(arg1, 0u, (pnx_esp - 0x8u), arg1);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) != 0u)
@@ -208,7 +208,7 @@ E_10277bc8:
 E_10277bd5:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t3 = (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, ecx), eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+        t3 = (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, ecx), eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         eax = t3;

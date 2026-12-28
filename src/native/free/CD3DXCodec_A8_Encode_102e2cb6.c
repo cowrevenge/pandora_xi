@@ -14,8 +14,8 @@ void CD3DXCodec_A8_Encode(unsigned char *self, uint32_t arg1, uint32_t arg2, uin
 double d8;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = (*out_edx);
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

@@ -44,7 +44,7 @@ uint32_t fn_10317079(uintptr_t arg1, struct o_10317079_1 *arg2, uintptr_t in_eax
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
     uintptr_t t1;
     uint32_t t2;

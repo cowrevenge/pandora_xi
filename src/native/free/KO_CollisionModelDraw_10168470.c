@@ -804,7 +804,7 @@ E_101688e3:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb8u);
 
-        t63 = (YkMyroom_YkMyroom_IsRent((uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t63 = (YkMyroom_YkMyroom_IsRent((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t64 = (*out_ecx);
         t65 = (*out_edx);
         eax = t63;
@@ -816,7 +816,7 @@ E_101688e8:
 E_101688f0:
             *out_eax = eax;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb8u);
-            t66 = (XiActor_GetHead((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t66 = (XiActor_GetHead((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t67 = (*out_edx);
             eax = t66;
             edx = t67;
@@ -846,7 +846,7 @@ E_1016891b:
                     *out_edx = edx;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb8u);
 
-                    t70 = (XiModelActor_fn_100c4bc0(esi, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-96))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                    t70 = (XiModelActor_fn_100c4bc0(esi, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-96))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                     t71 = (*out_edx);
                     eax = t70;
                     edx = t71;
@@ -1125,7 +1125,7 @@ E_10168cf9:
             *out_eax = eax;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb8u);
 
-            t136 = (XiActor_GetNext(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t136 = (XiActor_GetNext(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t137 = (*out_edx);
             eax = t136;
             edx = t137;

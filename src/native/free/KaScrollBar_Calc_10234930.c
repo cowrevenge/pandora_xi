@@ -4,12 +4,12 @@
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "CTkMenuMng_OnKeyDown_1015dd00.h"
 
-void KaScrollBar_Calc(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t KaScrollBar_Calc(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
@@ -55,7 +55,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     if ((uint8_t)ebx != 3u) goto L_10234978;
     xi_st8(self + (41), (uint8_t)((uint8_t)eax));
     *out_ebx = in_ebx;
-    return;
+    return (uint32_t)(eax);
 L_10234978: ;
     *out_ebx = ebx;
     *out_edx = edx;
@@ -76,31 +76,31 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     case 0x10234a06u: goto L_10234a06;
     default: XI_TRAP(0x102349a1u, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_102349a8: ;
     *out_ebx = ebx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     CTkMenuMng_OnKeyDown(XI_CAST(unsigned char *, 0x10621838u), 0x16u, 0u, 0u, 0u, 0u, ebx, 0u, edx, in_esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = in_ebx;
-    return;
+    return (uint32_t)(eax);
 L_102349b8: ;
     *out_ebx = ebx;
     pnx_esp = pnx_sp0_src - 0xcu;
     CTkMenuMng_OnKeyDown(XI_CAST(unsigned char *, 0x10621838u), 0x17u, 0u, 0u, 0u, 0u, ebx, 0u, edx, in_esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = in_ebx;
-    return;
+    return (uint32_t)(eax);
 L_102349c8: ;
     *out_ebx = ebx;
     pnx_esp = pnx_sp0_src - 0xcu;
     CTkMenuMng_OnKeyDown(XI_CAST(unsigned char *, 0x10621838u), 0x18u, 0u, 0u, 0u, 0u, ebx, 0u, edx, in_esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = in_ebx;
-    return;
+    return (uint32_t)(eax);
 L_102349d8: ;
     *out_ebx = ebx;
     pnx_esp = pnx_sp0_src - 0xcu;
     CTkMenuMng_OnKeyDown(XI_CAST(unsigned char *, 0x10621838u), 0x19u, 0u, 0u, 0u, 0u, ebx, 0u, edx, in_esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = in_ebx;
-    return;
+    return (uint32_t)(eax);
 L_102349e8: ;
     *out_ebx = ebx;
     pnx_esp = pnx_sp0_src - 0xcu;
@@ -111,5 +111,5 @@ L_10234a02: ;
     xi_st8(self + (41), (uint8_t)(0u));
 L_10234a06: ;
     *out_ebx = in_ebx;
-    return;
+    return (uint32_t)(eax);
 }

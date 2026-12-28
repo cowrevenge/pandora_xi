@@ -12,7 +12,7 @@ uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t10;

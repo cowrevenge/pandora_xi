@@ -4,7 +4,7 @@
 #include "CTkLoot_CTkLoot_wraps_CloseDrawMenu_1013f130.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 
-void CTkLoot_OnKeyDown_inner_step(unsigned char *self, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
+uint32_t CTkLoot_OnKeyDown_inner_step(unsigned char *self, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -38,6 +38,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     arg_0x4 = (uint32_t)(0x1036ff54u);
     pnx_esp = pnx_sp0_src - 0xcu;
     *out_edx = t1;
-    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), in_cf, in_ebp, in_ebx, edi, esi, in_zf, in_ebx, edi, esi, pnx_esp, arg_0x4, arg_0x8, arg_0xc, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
-    return;
+    return (uint32_t)(CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), in_cf, in_ebp, in_ebx, edi, esi, in_zf, in_ebx, edi, esi, pnx_esp, arg_0x4, arg_0x8, arg_0xc, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    return 0u;
 }

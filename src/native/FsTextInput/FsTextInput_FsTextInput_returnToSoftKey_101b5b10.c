@@ -54,7 +54,7 @@ E_101b5b2c:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t5 = (FsCSKLogic_openCSK(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066269cu))), loc_8, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t5 = (FsCSKLogic_openCSK(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066269cu))), loc_8, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t6 = (*out_edx);
     self->field_0xf100 = (uint8_t)(1u);
 ;

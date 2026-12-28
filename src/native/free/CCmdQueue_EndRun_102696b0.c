@@ -45,7 +45,7 @@ uint32_t CCmdQueue_EndRun(struct o_102696b0_0 *self, uint32_t in_edi, uint32_t i
     t2 = (*out_edx);
     l_4 = 0u;
     self->f_64 = 0u;
-    t3 = (uint32_t)((uint32_t)((XI_AT(28) CCmdQueue_SetTimeAdvise((struct o_10269570_0 *)self, t2, out_ecx, out_edx)), 0u));
+    t3 = (XI_AT(28) CCmdQueue_SetTimeAdvise((struct o_10269570_0 *)self, t2, out_ecx, out_edx));
     t4 = (uint32_t)(*out_ecx);
     t5 = (*out_edx);
     l_1c = (uintptr_t)(&self->p_8);

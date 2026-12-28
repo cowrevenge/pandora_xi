@@ -10,7 +10,7 @@ void CTkItemInfo_fn_1013e520(uint32_t pnx_entry, struct CTkItemInfo *self, uint3
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -29,7 +29,7 @@ E_1013e530:
     *out_eax = arg3;
     *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (CTkItemInfo_CTkItemInfo_do_reset_state(XI_PTRP(struct CTkItemInfo *, self), arg1, arg2, arg3, 0u, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx), 0u);
+    t1 = (CTkItemInfo_CTkItemInfo_do_reset_state(XI_PTRP(struct CTkItemInfo *, self), arg1, arg2, arg3, 0u, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx), (*out_eax));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;

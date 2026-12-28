@@ -129,7 +129,7 @@ E_1025a950:
     *out_eax = t1;
     *out_edx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t2 = (DmsgText_FindNextTyped9(t1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (DmsgText_FindNextTyped9(t1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
@@ -159,7 +159,7 @@ E_1025a985:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t7 = (DmsgText_FindNextTyped9(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t7 = (DmsgText_FindNextTyped9(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t8 = (*out_edx);
         eax = t7;
         edx = t8;
@@ -173,7 +173,7 @@ E_1025a995:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t9 = (XiString_c_str(XI_CAST(uint32_t *, eax + 0xcu), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t9 = (XiString_c_str(XI_CAST(uint32_t *, eax + 0xcu), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t10 = (*out_ecx);
         t11 = (*out_edx);
         eax = t9;
@@ -192,7 +192,7 @@ E_1025a973:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t4 = (XiString_c_str(XI_CAST(uint32_t *, eax + 0xcu), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t4 = (XiString_c_str(XI_CAST(uint32_t *, eax + 0xcu), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         eax = t4;
@@ -227,7 +227,7 @@ E_1025a9e7:
         *out_eax = eax;
         *out_ecx = ecx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t24 = (char_is_double_byte_lead(loc_10, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t24 = (char_is_double_byte_lead(loc_10, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t25 = (*out_ecx);
         eax = t24;
         ecx = t25;
@@ -327,7 +327,7 @@ E_1025a9af:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t12 = (XiString_c_str(XI_CAST(uint32_t *, eax + 0x18u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t12 = (XiString_c_str(XI_CAST(uint32_t *, eax + 0x18u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t13 = (*out_ecx);
         t14 = (*out_edx);
         eax = t12;
@@ -389,7 +389,7 @@ E_1025aa63:
         *out_eax = eax;
         *out_ecx = ecx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t37 = (char_is_double_byte_lead(loc_10, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t37 = (char_is_double_byte_lead(loc_10, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t38 = (*out_ecx);
         eax = t37;
         ecx = t38;

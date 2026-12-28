@@ -360,7 +360,7 @@ E_10036706:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t40));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t41 = (SqsSeVolumeDirect(t40, eax, 0u, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t41 = (SqsSeVolumeDirect(t40, eax, 0u, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     *out_esi = xi_ld32(pnx_sp0 + (-36));
     *out_edi = in_edi;
     return t41 & 0xffffff00u;

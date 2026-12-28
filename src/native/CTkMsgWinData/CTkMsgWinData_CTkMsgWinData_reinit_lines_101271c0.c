@@ -54,7 +54,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 ;
     *out_ecx = t1;
     *out_edx = t2;
-    t3 = (Font_GetCharWidthAt(XI_CAST(unsigned char *, (*out_ecx)), 0x1036f120u, (pnx_esp - 0x8u), 0x1036f120u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = Font_GetCharWidthAt(XI_CAST(unsigned char *, (*out_ecx)), 0x1036f120u, (pnx_esp - 0x8u), 0x1036f120u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     self->field_0x64052 = (uint16_t)((uint16_t)t3);

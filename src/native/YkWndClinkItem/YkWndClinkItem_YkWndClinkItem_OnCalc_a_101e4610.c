@@ -13,7 +13,7 @@ void YkWndClinkItem_YkWndClinkItem_OnCalc_a(struct YkWndClinkItem *self, uint32_
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -33,7 +33,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     t2 = (*out_edx);
     *out_esi = (uint32_t)(uintptr_t)(self);
     *out_edx = t2;
-    t3 = (YkWndClinkItem_OnCalc(XI_PTRP(unsigned char *, self), 0u, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x4u)), 0u);
+    t3 = YkWndClinkItem_OnCalc(XI_PTRP(unsigned char *, self), 0u, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x4u));
     t4 = (*out_edx);
     if ((uint8_t)arg1 == 0u)
     {

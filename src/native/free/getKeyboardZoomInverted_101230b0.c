@@ -18,7 +18,7 @@ uintptr_t getKeyboardZoomInverted(void *self, uint32_t in_eax, uint32_t in_edx, 
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
@@ -37,7 +37,7 @@ uintptr_t getKeyboardZoomInverted(void *self, uint32_t in_eax, uint32_t in_edx, 
         goto L_101230ce;
     }
     xi_fpush(pnx_st, pnx_top, (double)g_1032961c);
-    return eax;
+    return (uint32_t)eax;
 L_101230ce:;
     t4 = CTkInputCtrl_fn_10123a70(-20, 0x3fu, 0xa5u, 4u, (*out_edx), 0xa5u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
     if (((uint8_t)t4) == 0u)

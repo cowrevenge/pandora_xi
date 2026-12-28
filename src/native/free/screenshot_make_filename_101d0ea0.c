@@ -16,8 +16,8 @@ uint32_t screenshot_make_filename(uint32_t pnx_entry, unsigned char *self, uint3
     uint32_t pnx_esp = pnx_sp0_src - 0x23cu;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -152,7 +152,7 @@ E_101d0f2d:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x238u;
-        t19 = (ntGameTimeGet((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t19 = (ntGameTimeGet((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t20 = (*out_ecx);
         t21 = (*out_edx);
         eax = t19;
@@ -163,7 +163,7 @@ E_101d0f32:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x238u;
-        t22 = (ntGameMinGet(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t22 = (ntGameMinGet(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t23 = (*out_edx);
         eax = t22;
         edx = t23;
@@ -190,7 +190,7 @@ E_101d0f55:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x204u);
-        t25 = (ntGameTimeGet((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t25 = (ntGameTimeGet((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t26 = (*out_ecx);
         t27 = (*out_edx);
         eax = t25;
@@ -201,7 +201,7 @@ E_101d0f5a:
         *out_eax = eax;
         *out_ecx = ecx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x204u);
-        t28 = (ntGameMinGet(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t28 = (ntGameMinGet(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t29 = (*out_ecx);
         eax = t28;
         ecx = t29;
@@ -232,7 +232,7 @@ E_101d0f97:
     *out_ebx = 0u;
     *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x204u);
-    t33 = (screenshot_write_jpeg_alt((uint32_t)(pnx_sp0_src + (uint32_t)(-256)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t33 = (screenshot_write_jpeg_alt((uint32_t)(pnx_sp0_src + (uint32_t)(-256)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t33;
 E_101d0fa4:
     *out_ebx = xi_ld32(pnx_sp0 + (-516));
@@ -277,7 +277,7 @@ E_101d0fdb:
     *out_esi = esi;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x210u;
-    t38 = (screenshot_write_jpeg((uint32_t)(pnx_sp0_src + (uint32_t)(-256)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t38 = (screenshot_write_jpeg((uint32_t)(pnx_sp0_src + (uint32_t)(-256)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t38;
 E_101d0fe8:
     *out_ebx = xi_ld32(pnx_sp0 + (-516));

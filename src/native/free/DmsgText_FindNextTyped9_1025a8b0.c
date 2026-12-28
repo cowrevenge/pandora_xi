@@ -8,14 +8,14 @@ void DmsgText_FindNextTyped9(uintptr_t param_1, uintptr_t *out_eax)
     {
         while (1)
         {
-            param_1 = (uintptr_t)((struct o_10259170_0 *)param_1)->f_4;
-            if (((struct o_10259170_v2 *)param_1) == 0)
+            param_1 = (uintptr_t)((struct o_1025a8b0_0 *)param_1)->f_4;
+            if (((struct o_1025a8b0_v2 *)param_1) == 0)
             {
                 break;
             }
-            if ((((struct o_10259170_v2 *)param_1)->f_8 != 0) && (((struct o_10259170_v2 *)param_1)->f_8 != 9))
+            if ((((struct o_1025a8b0_v2 *)param_1)->f_8 != 0) && (((struct o_1025a8b0_v2 *)param_1)->f_8 != 9))
             {
-                *out_eax = (uintptr_t)((struct o_10259170_v2 *)param_1);
+                *out_eax = (uintptr_t)((struct o_1025a8b0_v2 *)param_1);
                 return;
             }
         }

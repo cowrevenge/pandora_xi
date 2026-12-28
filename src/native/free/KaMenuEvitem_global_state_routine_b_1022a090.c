@@ -12,7 +12,7 @@ void KaMenuEvitem_global_state_routine_b(uint32_t arg1, uint32_t in_eax, uint32_
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;

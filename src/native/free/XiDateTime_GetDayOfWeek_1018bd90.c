@@ -11,10 +11,10 @@ uint32_t XiDateTime_GetDayOfWeek(uintptr_t self, uint32_t in_edx, uintptr_t *out
     XI_ENTER
 #ifdef XI_STACK
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_1002d680_1 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10042660_0 *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_8;
-    struct o_1002d680_1 l_4;
+    struct o_10042660_0 l_4;
 #endif
     uintptr_t eax;
     uint32_t ecx;
@@ -52,7 +52,7 @@ L_1018bdb6:;
     *out_edx = in_edx;
     t5 = ((XI_AT(-72) XiDateTime_GetCurrentDateTime((void *)(&l_4), &l_4)), (struct x_XiDateTime *)0);
     t6 = (uint32_t)(*out_edx);
-    t7 = XiDateTime_GetTotalDays((struct o_100741e0_1 *)t5);
+    t7 = XiDateTime_GetTotalDays((struct o_1018bd30_0 *)t5);
     if (((int32_t)((uint32_t)t7 & 0x80000007u)) >= 0)
     {
         eax = (uint32_t)t7 & 0x80000007u;

@@ -31,7 +31,7 @@ uintptr_t fn_10311ef0(uint32_t pnx_entry, struct x_menu_conf1 *arg1, struct o_10
             goto E_10311f01;
         case 2:
             eax = machine_eax;
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (*out_edx);
             esi = (uintptr_t)in_esi;
             edi = (uintptr_t)in_edi;
@@ -77,7 +77,7 @@ uintptr_t fn_10311ef0(uint32_t pnx_entry, struct x_menu_conf1 *arg1, struct o_10
             goto E_10311f20;
         case 7:
             eax = machine_eax;
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (*out_edx);
             esi = (uintptr_t)in_esi;
             edi = (uintptr_t)in_edi;
@@ -105,7 +105,7 @@ uintptr_t fn_10311ef0(uint32_t pnx_entry, struct x_menu_conf1 *arg1, struct o_10
             goto E_10311f31;
         case 10:
             eax = machine_eax;
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (*out_edx);
             esi = (uintptr_t)in_esi;
             edi = (uintptr_t)in_edi;
@@ -115,7 +115,7 @@ uintptr_t fn_10311ef0(uint32_t pnx_entry, struct x_menu_conf1 *arg1, struct o_10
             goto E_10311f34;
         case 11:
             eax = machine_eax;
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (*out_edx);
             esi = (uintptr_t)in_esi;
             edi = (uintptr_t)in_edi;
@@ -125,7 +125,7 @@ uintptr_t fn_10311ef0(uint32_t pnx_entry, struct x_menu_conf1 *arg1, struct o_10
             goto E_10311f3b;
         case 12:
             eax = machine_eax;
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (*out_edx);
             esi = (uintptr_t)in_esi;
             edi = (uintptr_t)in_edi;
@@ -135,7 +135,7 @@ uintptr_t fn_10311ef0(uint32_t pnx_entry, struct x_menu_conf1 *arg1, struct o_10
             goto E_10311f44;
         case 13:
             eax = machine_eax;
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (*out_edx);
             esi = (uintptr_t)in_esi;
             edi = (uintptr_t)in_edi;
@@ -145,7 +145,7 @@ uintptr_t fn_10311ef0(uint32_t pnx_entry, struct x_menu_conf1 *arg1, struct o_10
             goto E_10311f4b;
         case 14:
             eax = machine_eax;
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (*out_edx);
             esi = (uintptr_t)in_esi;
             edi = (uintptr_t)in_edi;
@@ -164,7 +164,7 @@ uintptr_t fn_10311ef0(uint32_t pnx_entry, struct x_menu_conf1 *arg1, struct o_10
             goto E_10311f57;
         case 16:
             eax = machine_eax;
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (*out_edx);
             esi = (uintptr_t)in_esi;
             edi = (uintptr_t)in_edi;
@@ -174,7 +174,7 @@ uintptr_t fn_10311ef0(uint32_t pnx_entry, struct x_menu_conf1 *arg1, struct o_10
             goto E_10311f63;
         case 17:
             eax = machine_eax;
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (*out_edx);
             esi = (uintptr_t)in_esi;
             *out_ebx = l_8;

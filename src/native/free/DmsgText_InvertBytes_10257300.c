@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DmsgText_InvertBytes_10257300.h"
 
-void DmsgText_InvertBytes(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+uint32_t DmsgText_InvertBytes(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
 
@@ -38,5 +38,5 @@ L_10257316: ;
         }
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

@@ -28,13 +28,13 @@ unsigned af;
     unsigned cf;
     double d75;
     double d82;
-    uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t eax = (*out_eax);
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_404;
     uint32_t loc_40c;
     uint32_t loc_418;
@@ -803,7 +803,7 @@ E_102b1ce1:
 E_102b1cf1:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x43cu;
-    t87 = (sqinClusterNew(ebp, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t87 = (sqinClusterNew(ebp, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t87;
 E_102b1cf6:
     xi_st32(pnx_sp0 + (-1056), (uint32_t)(eax));
@@ -820,7 +820,7 @@ E_102b1cf6:
     *out_eax = t89;
     *out_edx = t91;
     pnx_esp = pnx_sp0_src - 0x43cu;
-    t92 = (sqskSkeleton_GetNodeByIndex(t91, t90, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t92 = (sqskSkeleton_GetNodeByIndex(t91, t90, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t93 = (*out_edx);
     eax = t92;
     edx = t93;
@@ -861,7 +861,7 @@ E_102b1d5f:
         t94 = arg_0x4;
         xi_st32(pnx_sp0 + (-1080), (uint32_t)(t94));
         pnx_esp = pnx_sp0_src - 0x424u;
-        t95 = (SqinSkinAppend_Append(t94, eax, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t95 = (SqinSkinAppend_Append(t94, eax, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         eax = t95;
 E_102b1d6d: ;
     }

@@ -15,10 +15,10 @@ void FsPs2TextInput__insertSJIS(uint32_t pnx_entry, unsigned char *self, uint32_
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
 uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_24;
@@ -248,7 +248,7 @@ E_101b168c:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-        t16 = (FsPs2TextInput_sjis_is_hiragana(ebp, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t16 = (FsPs2TextInput_sjis_is_hiragana(ebp, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t17 = (*out_ecx);
         t18 = (*out_edx);
         eax = t16;
@@ -412,7 +412,7 @@ E_101b1759:
     *out_edx = edx;
     t37 = xi_ld32(self + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t38 = (config_get_value(3u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t38 = (config_get_value(3u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t39 = (*out_edx);
     eax = t38;
     edx = t39;

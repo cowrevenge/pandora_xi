@@ -19,7 +19,7 @@ uint32_t sq_do_fclose(void *self, uintptr_t arg1, uintptr_t in_af, uintptr_t in_
 {
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     void *ecx;
     uintptr_t edx;
     void *t1;

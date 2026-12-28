@@ -190,8 +190,8 @@ void YmTask_dtor_inner_step(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out
     {
         ecx = (uintptr_t)g_106627c4;
         *out_eax = eax;
-        *out_edx = ((struct o_101ab520_v84 *)ecx)->f_0;
-        t34 = ((struct o_101ab520_v84 *)ecx)->f_0;
+        *out_edx = ((struct o_101ab520_v84 *)ecx)->a_0[0].f_0;
+        t34 = ((struct o_101ab520_v84 *)ecx)->a_0[0].f_0;
         t35 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t34)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101ab520_v84 *)ecx), (uintptr_t)1u);
         t36 = (*out_edx);
         g_106627c4 = 0;

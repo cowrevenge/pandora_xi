@@ -24,11 +24,11 @@ void lobby_set_time(uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t 
     XI_ENTER
 #ifdef XI_STACK
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_1002d680_1 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10042660_0 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_c;
-    struct o_1002d680_1 l_8;
+    struct o_10042660_0 l_8;
     struct x_XiDateTime l_4;
 #endif
     void *t1;
@@ -49,16 +49,16 @@ void lobby_set_time(uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t 
     l_c = (uintptr_t)(&l_4);
     *out_eax = (uintptr_t)(&l_4);
     *out_edx = t2;
-    t3 = ((XI_AT(-76) XiDateTime_GetCurrentDateTime(t1, (struct o_1002d680_1 *)(&l_4))), (uintptr_t *)0);
+    t3 = ((XI_AT(-76) XiDateTime_GetCurrentDateTime(t1, (struct o_10042660_0 *)(&l_4))), (uintptr_t *)0);
     t4 = (*out_edx);
     l_c = *t3;
     *out_eax = *t3;
     *out_edx = t4;
     t5 = *t3;
-    t6 = (Time_Normalize(&l_8, t5, 0u, (*out_edx), out_edx), 0u);
+    t6 = (uint32_t)Time_Normalize(&l_8, t5, 0u, (*out_edx), out_edx);
     t7 = (*out_edx);
     l_c = arg1;
-    t8 = (Time_FromHours((struct o_100741e0_1 *)(&l_8), arg1), 0u);
+    t8 = (Time_FromHours((struct o_1018bd30_0 *)(&l_8), arg1), 0u);
     l_c = arg2;
     *out_edx = arg2;
     (XiDateTime_SetMinute(8, (uintptr_t)(&l_8), arg2), 0u);

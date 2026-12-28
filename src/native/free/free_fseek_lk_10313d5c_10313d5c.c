@@ -17,8 +17,8 @@ uint32_t free_fseek_lk_10313d5c(unsigned char *self, uint32_t arg1, uint32_t arg
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;

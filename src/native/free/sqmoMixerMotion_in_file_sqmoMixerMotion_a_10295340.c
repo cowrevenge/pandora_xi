@@ -265,7 +265,7 @@ E_1029541d:
     t12 = xi_ld32(pnx_sp0 + (-188));
     pnx_esp = pnx_sp0_src - 0xccu;
 
-    t13 = (sqmoMotionDispatchByType(arg_0x4, t11, ebp, ebx, edi, esi, 0u, of, pf, sf, zf, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (sqmoMotionDispatchByType(arg_0x4, t11, ebp, ebx, edi, esi, 0u, of, pf, sf, zf, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t13;
     esi = t12;
 E_1029543c:
@@ -482,7 +482,7 @@ E_10295521:
         *out_eax = t21;
         pnx_esp = pnx_sp0_src - 0xccu;
 
-        t22 = (sqmoMotionDispatchByType(arg_0x4, t21, ebp, ebx, edi, esi, 0u, of, pf, sf, zf, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t22 = (sqmoMotionDispatchByType(arg_0x4, t21, ebp, ebx, edi, esi, 0u, of, pf, sf, zf, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         eax = t22;
 E_1029553c:
         if ((int32_t)ebp <= 0)

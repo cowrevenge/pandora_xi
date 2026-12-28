@@ -135,7 +135,7 @@ L_10019c04: ;
     xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
     t18 = arg5 + edi * 0x34u;
     pnx_esp = pnx_sp0_src - 0x5cu;
-    t19 = (Quat_NLerp(XI_CAST(unsigned char *, t18), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t17, 0u, 0u, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t17, pnx_st, pnx_top, 0u), 0u);
+    t19 = Quat_NLerp(XI_CAST(unsigned char *, t18), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t17, 0u, 0u, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t17, pnx_st, pnx_top, 0u);
     xi_st32(XI_PTR(unsigned char *, t18) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (0))));
     t20 = xi_ld32(XI_PTR(unsigned char *, t19) + (4));
     xi_st32(XI_PTR(unsigned char *, t18) + (4), (uint32_t)(t20));

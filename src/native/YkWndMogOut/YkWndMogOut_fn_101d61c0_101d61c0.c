@@ -3,12 +3,12 @@
 #include "YkWndMogOut_fn_101d61c0_101d61c0.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 
-void YkWndMogOut_fn_101d61c0(struct YkWndMogOut *self, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t YkWndMogOut_fn_101d61c0(struct YkWndMogOut *self, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t edx;
     uint32_t t1;
@@ -60,7 +60,7 @@ L_101d61ed: ;
     self->field_0x1a = (uint8_t)(0u);
 ;
     *out_edx = 0u;
-    return;
+    return (uint32_t)(eax);
 L_101d620a: ;
     t3 = ((uint32_t)(uintptr_t)self->field_0x8);
     *out_edx = 0u;
@@ -71,5 +71,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t5;
 L_101d621a: ;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

@@ -20,12 +20,12 @@ unsigned af;
     double d83;
     double d89;
     uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     uint32_t loc_14;
     uint32_t loc_18;
@@ -271,7 +271,7 @@ unsigned af;
 E_10065320:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t1 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), 0u, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t1 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), 0u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -303,7 +303,7 @@ E_10065354:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t8 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), eax, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t8 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;
@@ -456,7 +456,7 @@ E_10065526:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t97 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t97 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t98 = (*out_edx);
         eax = t97;
         edx = t98;
@@ -548,7 +548,7 @@ E_1006554c:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t90 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t90 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t91 = (*out_edx);
         eax = t90;
         edx = t91;
@@ -587,7 +587,7 @@ E_100654bc:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t84 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t84 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t85 = (*out_edx);
         eax = t84;
         edx = t85;
@@ -635,7 +635,7 @@ E_100654fe:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t77 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t77 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t78 = (*out_edx);
         eax = t77;
         edx = t78;
@@ -682,7 +682,7 @@ E_10065583:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t61 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t61 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t62 = (*out_edx);
         eax = t61;
         edx = t62;
@@ -723,7 +723,7 @@ E_100655c3:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t66 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t66 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t67 = (*out_edx);
         eax = t66;
         edx = t67;
@@ -765,7 +765,7 @@ E_100655f9:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t71 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t71 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t72 = (*out_edx);
         eax = t71;
         edx = t72;
@@ -806,7 +806,7 @@ E_10065820:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t55 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t55 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t56 = (*out_edx);
         eax = t55;
         edx = t56;
@@ -844,7 +844,7 @@ E_10065649:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t36 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t36 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t37 = (*out_edx);
         eax = t36;
         edx = t37;
@@ -875,7 +875,7 @@ E_10065679:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t41 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t41 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t42 = (*out_edx);
         eax = t41;
         edx = t42;
@@ -908,7 +908,7 @@ E_100656aa:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t46 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t46 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t47 = (*out_edx);
         eax = t46;
         edx = t47;
@@ -941,7 +941,7 @@ E_100656e5:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t51 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t51 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t52 = (*out_edx);
         eax = t51;
         edx = t52;
@@ -976,7 +976,7 @@ E_10065716:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t29 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t29 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t30 = (*out_edx);
         eax = t29;
         edx = t30;
@@ -1018,7 +1018,7 @@ E_10065777:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t22 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t22 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t23 = (*out_edx);
         eax = t22;
         edx = t23;
@@ -1060,7 +1060,7 @@ E_100657d5:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t14 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t14 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x330u), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t15 = (*out_edx);
         eax = t14;
         edx = t15;

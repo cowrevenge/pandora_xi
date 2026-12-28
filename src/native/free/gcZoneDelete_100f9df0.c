@@ -29,7 +29,7 @@ uint32_t gcZoneDelete(uintptr_t param, uintptr_t eax, uintptr_t ecx, uintptr_t *
         return ((uint32_t)param & 0xFFFFFF00u) | 1u;
     }
     *out_eax = param;
-    *out_eax = (ntUdpClose(-8, param, out_eax, out_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (ntUdpClose(-8, param, out_eax, out_ecx, &pnx_callee_edx), (uint32_t)(*out_eax));
     return (((uint32_t)(*out_eax)) & 0xFFFFFF00u) | 1u;
     return (uint32_t)eax;
 }

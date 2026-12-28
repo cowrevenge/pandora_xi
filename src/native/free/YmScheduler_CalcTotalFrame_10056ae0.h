@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmScheduler_CalcTotalFrame(unsigned char *self);
+uint32_t YmScheduler_CalcTotalFrame(unsigned char *self);

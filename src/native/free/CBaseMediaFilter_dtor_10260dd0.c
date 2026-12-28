@@ -28,7 +28,7 @@ void CBaseMediaFilter_dtor(uint32_t pnx_entry, struct o_10260dd0_1 *self, uint32
     uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
     switch (pnx_entry)
@@ -86,7 +86,7 @@ E_10260dd0:;
 E_10260e09:;
     l_4 = 0xffffffffu;
     *out_eax = eax;
-    t4 = (uint32_t)((uint32_t)((XI_AT(-24) CBaseObject_dtor((void *)(&self->p_4), edx, &pnx_callee_ecx, out_edx)), 0u));
+    t4 = (XI_AT(-24) CBaseObject_dtor((void *)(&self->p_4), edx, &pnx_callee_ecx, out_edx));
     t5 = (uint32_t)(*out_edx);
     t6 = l_c;
     *in_fs_base = t6;

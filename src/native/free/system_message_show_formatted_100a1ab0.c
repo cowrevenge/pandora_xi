@@ -16,7 +16,7 @@ uint32_t system_message_show_formatted(uint32_t pnx_entry, uint32_t arg1, uint32
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_628;
     uint32_t t1;
@@ -218,7 +218,7 @@ E_100a1bc7:
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x624u);
-    t9 = (ActerBuff_GetStringByIdLookup(loc_628, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (ActerBuff_GetStringByIdLookup(loc_628, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t10 = (*out_edx);
     esi = t9;
     edi = 0x10488d08u;
@@ -240,7 +240,7 @@ E_100a1bee:
 E_100a1c00:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x624u);
-        t13 = (ActerBuff_GetStringByIdLookup(loc_628, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t13 = (ActerBuff_GetStringByIdLookup(loc_628, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         eax = t13;
     }
     else
@@ -293,7 +293,7 @@ E_100a1c66:
     *out_edx = edx;
     t15 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x624u);
-    t16 = (RecvWeather(t15, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t16 = (RecvWeather(t15, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t17 = (*out_edx);
     XI_GLOBAL(uint16_t, 0x10482f40u) = (uint16_t)((uint16_t)t16);
 ;
@@ -302,7 +302,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x624u);
     *out_ecx = t18;
     *out_edx = t17;
     pnx_esp = pnx_sp0_src - 0x628u;
-    t19 = (RecvWeather(t18, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t19 = (RecvWeather(t18, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t20 = (*out_ecx);
     t21 = (*out_edx);
     XI_GLOBAL(uint16_t, 0x104855aau) = (uint16_t)((uint16_t)t19);

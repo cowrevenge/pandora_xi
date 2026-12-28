@@ -12,8 +12,8 @@ uintptr_t OnDeleteCasterSubF_vector_deleting_dtor(void *self, uint32_t flag, uin
     uint8_t bl = (uint8_t)(flag & 0xFF);
     if (bl & 2)
     {
-        uintptr_t eax = ((struct o_n8384 *)((unsigned char *)((struct o_10063090_v1 *)esi) - XI_BY(4, 8)))->f_0;
-        uintptr_t ebp = (uintptr_t)(((struct o_n8384 *)((unsigned char *)((struct o_10063090_v1 *)esi) - XI_BY(4, 8))));
+        uintptr_t eax = ((struct o_n8445 *)((unsigned char *)((struct o_10063090_v1 *)esi) - XI_BY(4, 8)))->f_0;
+        uintptr_t ebp = (uintptr_t)(((struct o_n8445 *)((unsigned char *)((struct o_10063090_v1 *)esi) - XI_BY(4, 8))));
         uint32_t ecx_val = (uint32_t)eax * 15u;
         uintptr_t loop_esi = (uintptr_t)(&((struct o_10063090_v1 *)esi)->a_0[(int32_t)ecx_val]);
         eax--;

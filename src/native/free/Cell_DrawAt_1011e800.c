@@ -107,7 +107,7 @@ void Cell_DrawAt(struct o_1011e800_0 *self, uint32_t arg2, uintptr_t in_ebp, uin
     uintptr_t t36;
     uint32_t t38;
     struct o_1011e800_v25 *t4;
-    uint32_t t40;
+    uintptr_t t40;
     uintptr_t t41;
     uintptr_t t5;
     uintptr_t t6;
@@ -131,7 +131,7 @@ void Cell_DrawAt(struct o_1011e800_0 *self, uint32_t arg2, uintptr_t in_ebp, uin
     *out_edx = t3;
     t4 = ((struct o_1011e800_v25 *)CYyTexMng_FindByName(36, g_1047b970, (uintptr_t)(&l_10), 0u, out_edx));
     t5 = (*out_edx);
-    self->f_4c = (struct o_1011e800_v86 *)t4;
+    self->f_4c = (struct o_1011e800_v87 *)t4;
     if (t4 == 0)
     {
         eax = (uintptr_t)t4;
@@ -194,7 +194,7 @@ L_1011e865:;
     d39 = xi_fr(pnx_fcw, ((double)((int32_t)arg_0x4)) - ((double)g_10329a08));
     self->a_60[18].f_0 = (float)((float)d39);
     *out_eax = t36;
-    t40 = (uint32_t)((uint32_t)(Cell_DrawQuadBlended(-48, (uintptr_t)self, (uintptr_t)(&self->f_50), t38, t36, t35, t33, 0u, in_edi, t38, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u));
+    t40 = (Cell_DrawQuadBlended(-48, (uintptr_t)self, (uintptr_t)(&self->f_50), t38, t36, t35, t33, 0u, in_edi, t38, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     t41 = (*out_edx);
     eax = t40;
     edx = t41;
@@ -203,13 +203,13 @@ L_1011e96b:;
     *out_edx = edx;
     return;
 L_1011e842:;
-    if (((struct o_1011e800_v86 *)eax)->f_40 == 0)
+    if (((struct o_1011e800_v87 *)eax)->f_40 == 0)
     {
-        eax = ((struct o_1011e800_v86 *)eax)->f_44;
+        eax = ((struct o_1011e800_v87 *)eax)->f_44;
     }
     else
     {
-        ecx = ((struct o_1011e800_v86 *)eax)->f_40;
+        ecx = ((struct o_1011e800_v87 *)eax)->f_40;
         eax = ecx;
     }
     l_18 = eax;

@@ -4,7 +4,7 @@
 
 void POLSTAT_touch_globals_indirect(uintptr_t *out_eax)
 {
-    *out_eax = ((struct o_100f7790_v61 *)g_104df90c)->f_10;
+    *out_eax = ((struct o_100f7790_v62 *)g_104df90c)->f_10;
     return;
 }
 

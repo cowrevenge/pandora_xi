@@ -21,14 +21,14 @@ uintptr_t FDtDataSet_do_AllocFromPool0(uintptr_t arg1, uint32_t arg2, uintptr_t 
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     void *t1;
     uint32_t t2;
     struct o_1010b750_t3 *t3;
     uint32_t t4;
     uint32_t *t5;
     uintptr_t t6;
-    t1 = ((XI_AT(-8) FDtDataSet_fn_101085e0(0x70u, in_ebp, in_ebx, in_edi, in_esi, out_eax, out_ecx, out_edx)), (void *)0);
+    t1 = ((XI_AT(-8) FDtDataSet_fn_101085e0(0x70u, in_ebp, in_ebx, in_edi, in_esi, out_eax, out_ecx, out_edx)), ((void *)(*out_eax)));
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {
@@ -45,11 +45,11 @@ uintptr_t FDtDataSet_do_AllocFromPool0(uintptr_t arg1, uint32_t arg2, uintptr_t 
         eax = (uintptr_t)t3;
         edx = t4;
     }
-    if (((struct o_1010b750_v29 *)eax)->f_4 == 0u)
+    if (((struct o_1010b750_v31 *)eax)->f_4 == 0u)
     {
-        *out_edx = (uintptr_t)((struct o_1010b750_v29 *)eax)->f_0;
-        t5 = ((struct o_1010b750_v29 *)eax)->f_0;
-        XI_CALL_AT(0, (uintptr_t)(*t5), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1010b750_v29 *)eax), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_1010b750_v31 *)eax)->f_0;
+        t5 = ((struct o_1010b750_v31 *)eax)->f_0;
+        XI_CALL_AT(0, (uintptr_t)(*t5), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1010b750_v31 *)eax), (uintptr_t)1u);
         t6 = (*out_edx);
         eax = 0u;
         edx = t6;

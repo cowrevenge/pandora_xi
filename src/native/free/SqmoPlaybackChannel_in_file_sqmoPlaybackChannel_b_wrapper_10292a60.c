@@ -24,7 +24,7 @@ uint32_t SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_b_wrapper(void *self, s
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;
     uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

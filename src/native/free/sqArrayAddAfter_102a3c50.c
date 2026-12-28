@@ -131,7 +131,7 @@ uint32_t sqArrayAddAfter(uint32_t pnx_entry, void *self, struct o_102a3c50_2 *ar
 E_102a3c50:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (sqArrayAddAfter_shared_step((struct o_102a3b00_0 *)arg1, arg2, out_eax, out_ecx), 0u);
+    t1 = (sqArrayAddAfter_shared_step((struct o_102a3b00_0 *)arg1, arg2, out_eax, out_ecx), (uint32_t)(*out_eax));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     eax = t1;

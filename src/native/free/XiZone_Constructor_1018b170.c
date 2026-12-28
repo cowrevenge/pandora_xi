@@ -26,7 +26,7 @@ void XiZone_Constructor(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, ui
 ;
       xi_st32(XI_PTR(unsigned char *, param_1) + (452), (uint32_t)(0));
       xi_st8(XI_PTR(unsigned char *, param_1) + (462), (uint8_t)(0));
-      *out_eax = (Time_Normalize(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x1c8)), 0xffffffff, (*out_eax), (*out_edx), out_edx), 0u);
+      *out_eax = Time_Normalize(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x1c8)), 0xffffffff, (*out_eax), (*out_edx), out_edx);
       xi_st16(XI_PTR(unsigned char *, param_1) + (460), (uint16_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (464), (uint32_t)(0x422c0000));
       xi_st32(XI_PTR(unsigned char *, param_1) + (468), (uint32_t)(0));

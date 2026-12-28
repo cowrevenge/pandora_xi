@@ -30,7 +30,7 @@ void YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested(struct o_101c7
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n8850 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_n8908 *)(uintptr_t)(xi_my + (-16)))
 #else
     uint32_t l_3c;
     uintptr_t l_38;
@@ -43,14 +43,14 @@ void YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested(struct o_101c7
     uint32_t l_1c;
     uint32_t l_18;
     uintptr_t l_14;
-    struct o_n8850 l_10;
+    struct o_n8908 l_10;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uint32_t edx;
+    uintptr_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t2;
     uintptr_t t3;
@@ -72,7 +72,7 @@ void YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested(struct o_101c7
         l_1c = 0u;
         l_20 = (uintptr_t)(&l_10);
         l_24 = (uint32_t)arg1;
-        *out_edx = edx;
+        *out_edx = (uint32_t)edx;
         (YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested_inner_step(arg1, (struct o_101c7a90_1 *)(&l_10), 0u), 0u);
         t2 = (uint32_t)(*out_edx);
         l_1c = 0x80808080u;

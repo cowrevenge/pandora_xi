@@ -21,7 +21,7 @@ uint32_t FDtSelectionNode_ParseLine(unsigned char *self, uint32_t arg4, uint32_t
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -209,7 +209,7 @@ L_10111996: ;
             edx = t18;
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t19 = (FDtCondition_ctor(eax, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t19 = (FDtCondition_ctor(eax, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             eax = t19;
         }
         xi_st32(XI_PTR(unsigned char *, esi) + (36), (uint32_t)(eax));
@@ -267,7 +267,7 @@ L_101119f9: ;
             edx = t24;
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t25 = (FDtCondition_ctor(eax, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t25 = (FDtCondition_ctor(eax, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             eax = t25;
         }
         xi_st32(XI_PTR(unsigned char *, esi) + (40), (uint32_t)(eax));

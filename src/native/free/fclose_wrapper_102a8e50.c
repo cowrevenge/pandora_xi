@@ -15,17 +15,17 @@
 extern uintptr_t fclose_do_mdlview_printf_to_output(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define fclose_do_mdlview_printf_to_output(sp, ...) (fclose_do_mdlview_printf_to_output)(__VA_ARGS__)
 #endif
-uintptr_t fclose_wrapper(void *arg1, uint32_t in_eax, uintptr_t *out_ecx)
+uintptr_t fclose_wrapper(void *arg1, uintptr_t in_eax, uintptr_t *out_ecx)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_n9154 *)(uintptr_t)(xi_my + (-40)))
+#define l_28 (*(struct o_n9207 *)(uintptr_t)(xi_my + (-40)))
 #else
     uintptr_t l_30;
     uintptr_t l_2c;
-    struct o_n9154 l_28;
+    struct o_n9207 l_28;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -61,4 +61,4 @@ L_102a8e6f:;
 #undef l_30
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fclose_wrapper(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) fclose_wrapper((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))))
+#define fclose_wrapper(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) fclose_wrapper((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

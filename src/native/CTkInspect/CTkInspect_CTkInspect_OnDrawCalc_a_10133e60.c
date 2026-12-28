@@ -20,7 +20,7 @@ void CTkInspect_CTkInspect_OnDrawCalc_a(struct CTkInspect *self, uint32_t arg1, 
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_18;
     uint32_t t1;
     uint32_t t10;

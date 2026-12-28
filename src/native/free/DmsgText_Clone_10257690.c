@@ -93,7 +93,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     xi_st16(XI_PTR(unsigned char *, t4) + (8), (uint16_t)(0x10u));
     *out_edx = t4;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t5 = (DmsgText_GetWord40(XI_CAST(uint32_t *, arg1), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t5 = (DmsgText_GetWord40(XI_CAST(uint32_t *, arg1), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t6 = (*out_edx);
     t7 = xi_ld32(XI_PTR(unsigned char *, t6) + (40));
     xi_st16(XI_PTR(unsigned char *, t6) + (62), (uint16_t)((uint16_t)t5));

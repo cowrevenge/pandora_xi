@@ -68,7 +68,7 @@ E_100a1de3:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x190u);
 
-    t3 = (spell_id_is_valid(t2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (spell_id_is_valid(t2, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     eax = t3;

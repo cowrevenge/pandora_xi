@@ -4,7 +4,7 @@
 #include "Mem_AllocObject_10028640.h"
 #include "OtLink_RelinkEntries_100554b0.h"
 
-void OtLink_Init(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t OtLink_Init(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -13,7 +13,7 @@ double d11;
     double d14;
     double d4;
     double d7;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t t1;
     uint32_t t10;
@@ -71,5 +71,5 @@ L_10055371: ;
         }
         eax = eax + 0x20u;
     }
-    return;
+    return (uint32_t)(eax);
 }

@@ -392,7 +392,7 @@ E_10089873:
     *out_eax = eax;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t2 = (XiEvent_CodeDeliveryBox_touch_globals_helper((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (XiEvent_CodeDeliveryBox_touch_globals_helper((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
@@ -676,7 +676,7 @@ E_10089a08:
 E_10089a28:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t120 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t120 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t120;
 E_10089a2f:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(eax));
@@ -738,7 +738,7 @@ E_10089ab0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t133 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t133 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t134 = (*out_ecx);
     t135 = (*out_edx);
     eax = t133;
@@ -992,7 +992,7 @@ E_10089d70:
     *out_eax = eax;
     t39 = xi_ld32(XI_PTR(unsigned char *, ecx) + (24));
     pnx_esp = pnx_sp0_src - 0x18u;
-    t40 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t40 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t40;
     edi = t39;
 E_10089d7a:
@@ -1009,7 +1009,7 @@ E_10089d80:
 ;
     *out_eax = t42;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t43 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t43 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t43;
 E_10089d9a:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(eax));
@@ -1059,7 +1059,7 @@ E_10089db0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t46 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t46 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t47 = (*out_ecx);
     t48 = (*out_edx);
     eax = t46;
@@ -1093,7 +1093,7 @@ E_10089ddd:
     *out_eax = t52;
     *out_edx = t51;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t53 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t53 = (XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step_inner_step((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t54 = (*out_edx);
     eax = t53;
     edx = t54;

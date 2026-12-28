@@ -20,8 +20,8 @@ extern void XiSkeletonActor_ShowWeapon(uintptr_t, uintptr_t, uintptr_t, uintptr_
 void OnDeleteCasterSubB_vector_deleting_dtor_step_GetCaster(struct o_10061920_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t eax = (*out_eax);
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;

@@ -258,7 +258,7 @@ E_102c3fb4:
     t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t5 = (inflate_blocks(t4, esi, ebx, in_edi, 0u, edx, esi, 0u, 0u, 0u, 0u, ebx, 0u, esi, (pnx_esp - 0x14u), t4, esi, ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t5 = (inflate_blocks(t4, esi, ebx, in_edi, 0u, edx, esi, 0u, 0u, 0u, 0u, ebx, 0u, esi, (pnx_esp - 0x14u), t4, esi, ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t6 = (*out_edx);
     if (t5 != 0xfffffffdu)
     {

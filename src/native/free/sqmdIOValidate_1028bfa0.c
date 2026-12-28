@@ -44,9 +44,9 @@ void sqmdIOValidate(void *self, struct o_1028bfa0_1 *arg1, uintptr_t arg2, uintp
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
     uintptr_t esi;
     uint32_t t1;

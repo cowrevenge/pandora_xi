@@ -155,7 +155,7 @@ E_10143569:
     *out_edi = edi;
     *out_eax = t15;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t16 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t15, t14, 0u, t14, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t15, t14, 0u, t14, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t17 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

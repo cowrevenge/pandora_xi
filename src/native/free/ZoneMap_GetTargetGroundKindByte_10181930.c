@@ -11,7 +11,7 @@ uint32_t ZoneMap_GetTargetGroundKindByte(uint32_t pnx_entry, unsigned char *self
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 double d3;
     uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t2;
     uint32_t t4;
@@ -76,7 +76,7 @@ L_10181991: ;
 E_10181991:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t8 = (uint32_t)(uintptr_t)((ZoneMap_GetTargetGroundKindByte_get_member_helper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t8 = (uint32_t)(uintptr_t)((ZoneMap_GetTargetGroundKindByte_get_member_helper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     return (t8 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, 0x10377328u + t8));
     return eax;

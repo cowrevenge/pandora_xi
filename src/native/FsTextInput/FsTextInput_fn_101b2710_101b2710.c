@@ -147,7 +147,7 @@ E_101b276c:
 L_101b2771: ;
 E_101b2771:
     pnx_esp = pnx_sp0_src - 0x8u;
-    t11 = (WinMain_GetSceneStateByte68((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t11 = (WinMain_GetSceneStateByte68((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t11;
 E_101b2776:
     if ((uint8_t)eax != 1u) goto L_101b27e9;

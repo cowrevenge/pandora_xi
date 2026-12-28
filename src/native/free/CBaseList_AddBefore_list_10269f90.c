@@ -36,7 +36,7 @@ uint32_t eax;
 E_10269f90:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t1 = (CBaseList_GetTailPositionI(XI_CAST(uint32_t *, arg2), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (CBaseList_GetTailPositionI(XI_CAST(uint32_t *, arg2), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -52,9 +52,9 @@ E_10269faa:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t3 = (CBaseList_GetI(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (CBaseList_GetI(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t4 = (*out_edx);
-    t5 = (uint32_t)(uintptr_t)((CBaseList_AddHead(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t4, t3, in_edi, edx, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t5 = (uint32_t)(uintptr_t)((CBaseList_AddHead(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t4, t3, in_edi, edx, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     if (t5 == 0u)
     {
         edx = t5;

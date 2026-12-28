@@ -12,8 +12,8 @@ void XiZone_open_by_dvd_pos_load_step_dtor(uint32_t pnx_entry, unsigned char *se
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 double d16;
-    uint32_t eax;
-    uint32_t edi;
+    uint32_t eax = in_eax;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;

@@ -13,7 +13,7 @@ void search_send_request_common_inner_step(uint32_t pnx_entry, uint32_t arg4, ui
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -41,7 +41,7 @@ E_10106f40:
     *out_edx = arg4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-    t1 = (FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo(arg2, XI_CAST(unsigned char *, arg1), arg2, arg3, arg4, arg5, arg6, in_edi, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), arg1, arg6, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = (FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo(arg2, XI_CAST(unsigned char *, arg1), arg2, arg3, arg4, arg5, arg6, in_edi, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), arg1, arg6, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;

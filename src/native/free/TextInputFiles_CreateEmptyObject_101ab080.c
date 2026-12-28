@@ -4,12 +4,12 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "TextInputFiles_ReturnThis_101ab810.h"
 
-void TextInputFiles_CreateEmptyObject(void *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
+uint32_t TextInputFiles_CreateEmptyObject(void *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    uint32_t eax;
+    uintptr_t eax = in_eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -23,12 +23,12 @@ void TextInputFiles_CreateEmptyObject(void *self, uintptr_t in_eax, uintptr_t in
     }
     eax = t1;
     edx = t2;
-    t3 = (TextInputFiles_ReturnThis(eax, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t3 = (TextInputFiles_ReturnThis((uint32_t)eax, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     g_106627ec = t3;
-    return;
+    return (uint32_t)eax;
 L_101ab09b:;
     g_106627ec = 0u;
-    return;
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

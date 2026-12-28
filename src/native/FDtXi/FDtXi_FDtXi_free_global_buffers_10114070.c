@@ -52,7 +52,7 @@ L_1011409b: ;
                 eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (4));
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0x8u;
-                t3 = (fn_10312eed(XI_CAST(unsigned char *, ecx), eax, 0u, 0u, edi, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t3 = (fn_10312eed(XI_CAST(unsigned char *, ecx), eax, 0u, 0u, edi, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t4 = (*out_edx);
                 eax = t3;
                 edx = t4;

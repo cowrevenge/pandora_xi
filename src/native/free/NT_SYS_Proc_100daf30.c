@@ -29,9 +29,9 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, unsigned char *self, uint32_t in_cf, ui
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_10;
     uint32_t t1;
     uint32_t t10;
@@ -292,7 +292,7 @@ E_100dafe4:
     }
 E_100dafe7:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t61 = (CliLocalTask(0u, XI_CAST(unsigned char *, (*out_ecx)), eax, in_ebp, ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t61 = (CliLocalTask(0u, XI_CAST(unsigned char *, (*out_ecx)), eax, in_ebp, ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     return (t61 & 0xffffff00u) | (uint8_t)ebx;
@@ -311,7 +311,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     xi_st32(self + (184), (uint32_t)(t44));
     *out_ecx = t45;
     *out_edx = t46;
-    t47 = (CliLocalTask(0u, XI_CAST(unsigned char *, (*out_ecx)), t44, in_ebp, ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t47 = (CliLocalTask(0u, XI_CAST(unsigned char *, (*out_ecx)), t44, in_ebp, ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t48 = (*out_ecx);
     t49 = (*out_edx);
     *out_ecx = t48;
@@ -353,7 +353,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     t39 = xi_ld32(self + (8)) + 1u;
     xi_st32(self + (8), (uint32_t)(t39));
     *out_eax = t39;
-    t40 = (App_SetGlobalAndClearCamera((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t40 = (App_SetGlobalAndClearCamera((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     return (t40 & 0xffffff00u) | (uint8_t)t36;
@@ -363,7 +363,7 @@ E_100db051:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t2 = (CApp_get_instance((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (CApp_get_instance((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 != 0u)
@@ -399,12 +399,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_ecx = t12;
     *out_edx = t13;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t14 = (NT_SYS_Proc_step_pol_viewer_api_slot_330_thunk((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (NT_SYS_Proc_step_pol_viewer_api_slot_330_thunk((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     *out_ecx = t15;
     *out_edx = t16;
-    t17 = (POLSTAT_OnlineStatGet((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t17 = (POLSTAT_OnlineStatGet((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t18 = (*out_ecx);
     t19 = (*out_edx);
     if (t17 != 1u)

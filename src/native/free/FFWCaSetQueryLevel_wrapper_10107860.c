@@ -29,7 +29,7 @@ uint32_t FFWCaSetQueryLevel_wrapper(uint32_t arg4, struct o_10107720_0 *arg1, ui
     eax = t1;
     ecx = t2;
     *out_eax = eax;
-    t4 = (FFWCaSetQueryLevel_wrapper_inner_step(arg1, arg4, (uint32_t)(*out_eax), arg4), 0u);
+    t4 = FFWCaSetQueryLevel_wrapper_inner_step(arg1, arg4, (uint32_t)(*out_eax), arg4);
     t5 = (uint32_t)(*out_edx);
     if (t4 == 0u)
     {

@@ -43,12 +43,12 @@ void YkWndConquestData_DrawData(uint32_t pnx_entry, struct o_101e9010_1 *self, u
     double d11;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = (*out_edx);
     uintptr_t t1;
     uintptr_t t10;
     uint32_t t12;
     uintptr_t t13;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
@@ -247,7 +247,7 @@ E_101e903d:;
     *out_eax = eax;
     *out_edx = (uint32_t)((int16_t)arg1);
     t1 = self->a_40[(int32_t)((uint32_t)arg3)];
-    t2 = (YmMenuShape_Draw(-40, 0x0u, t1, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), eax, 0u, 0u, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    t2 = (YmMenuShape_Draw(-40, 0x0u, t1, (uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), eax, 0u, 0u, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (self->f_14 == 0u)

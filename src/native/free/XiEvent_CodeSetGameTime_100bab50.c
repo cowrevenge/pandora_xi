@@ -30,14 +30,14 @@ void XiEvent_CodeSetGameTime(struct o_100afec0_0 *self, uintptr_t in_edi, uintpt
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_1002d680_1 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10042660_0 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_18;
     uintptr_t l_14;
     uintptr_t l_10;
     uintptr_t l_c;
-    struct o_1002d680_1 l_8;
+    struct o_10042660_0 l_8;
     struct x_XiDateTime l_4;
 #endif
     uint32_t t1;
@@ -88,21 +88,21 @@ void XiEvent_CodeSetGameTime(struct o_100afec0_0 *self, uintptr_t in_edi, uintpt
     l_18 = (uintptr_t)(&l_4);
     *out_eax = (uintptr_t)(&l_4);
     *out_edx = t10;
-    t11 = ((XI_AT(-88) XiDateTime_GetCurrentDateTime(t9, (struct o_1002d680_1 *)(&l_4))), (uintptr_t *)0);
+    t11 = ((XI_AT(-88) XiDateTime_GetCurrentDateTime(t9, (struct o_10042660_0 *)(&l_4))), (uintptr_t *)0);
     t12 = (*out_edx);
     l_14 = *t11;
     *out_eax = *t11;
     *out_edx = t12;
     t13 = *t11;
-    t14 = (Time_Normalize(&l_8, t13, 0u, (*out_edx), out_edx), 0u);
+    t14 = (uint32_t)Time_Normalize(&l_8, t13, 0u, (*out_edx), out_edx);
     t15 = (*out_edx);
     l_14 = 0u;
     *out_edx = t15;
-    t16 = (Time_Normalize(&l_8, 0u, 0u, (*out_edx), out_edx), 0u);
+    t16 = (uint32_t)Time_Normalize(&l_8, 0u, 0u, (*out_edx), out_edx);
     t17 = (*out_edx);
     l_14 = t6;
     *out_edx = t17;
-    t18 = (XiDateTime_XiDateTime_split_game_time((struct o_100741e0_1 *)(&l_8), t6), 0u);
+    t18 = (XiDateTime_XiDateTime_split_game_time((struct o_1018bd30_0 *)(&l_8), t6), 0u);
     t19 = (*out_edx);
     l_14 = 0x1eu;
     *out_edx = t19;

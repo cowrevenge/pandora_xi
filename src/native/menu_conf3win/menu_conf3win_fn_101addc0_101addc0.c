@@ -13,7 +13,7 @@ uint32_t menu_conf3win_fn_101addc0(uint32_t arg1, uint32_t arg2, uint32_t in_ecx
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -25,7 +25,7 @@ uint32_t eax;
     *out_eax = arg1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
-    t1 = (YmResourceFile_YmResourceFile_AddTexture(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0x31u, arg1, eax, in_ecx), 0u);
+    t1 = YmResourceFile_YmResourceFile_AddTexture(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0x31u, arg1, eax, in_ecx);
     t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == 0u) goto L_101addfb;
     eax = xi_ld32(XI_PTR(unsigned char *, t1) + (0));

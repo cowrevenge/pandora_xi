@@ -61,10 +61,10 @@ double d2;
     double d9;
     double d91;
     uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_64;
     double loc_74_f;
@@ -310,7 +310,7 @@ E_1001bd4b:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb4u);
-    t12 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(eax + 0x674u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t12 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(eax + 0x674u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t13 = (*out_edx);
     edx = t13;
     ebp = eax;
@@ -325,7 +325,7 @@ E_1001bd5c:
 E_1001bd66:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb4u);
-    t14 = (KzMotionQueList_GetTail(XI_CAST(uint32_t *, eax + 0x24u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t14 = (KzMotionQueList_GetTail(XI_CAST(uint32_t *, eax + 0x24u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t14;
 L_1001bd6e: ;
 E_1001bd6e:
@@ -351,7 +351,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb4u);
 E_1001bd94:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb4u);
-    t20 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t20 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t20;
 E_1001bd9d:
     xi_st32(pnx_sp0 + (-184), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
@@ -806,7 +806,7 @@ E_1001c221:
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1530u);
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb4u);
-        t92 = (CXiSkeletonActor_do_IsFloatClassAccepted(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bc94u))), xi_ld32(pnx_sp0 + (-184)), 0u, 0u, (pnx_esp - 0x8u), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-184))), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t92 = (CXiSkeletonActor_do_IsFloatClassAccepted(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bc94u))), xi_ld32(pnx_sp0 + (-184)), 0u, 0u, (pnx_esp - 0x8u), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-184))), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t93 = (*out_edx);
         eax = t92;
         edx = t93;

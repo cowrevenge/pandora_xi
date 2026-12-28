@@ -19,7 +19,7 @@ void VCalibrate2_es_anmo_inner_step_g(uint32_t pnx_entry, struct o_10167ad0_1 *s
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10003710_v50 **)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10003710_v53 **)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_1c;
     uint32_t l_18;
@@ -27,7 +27,7 @@ void VCalibrate2_es_anmo_inner_step_g(uint32_t pnx_entry, struct o_10167ad0_1 *s
     uint32_t l_10;
     uint32_t l_c;
     uint32_t l_8;
-    struct o_10003710_v50 *l_4;
+    struct o_10003710_v53 *l_4;
 #endif
     double d1;
     double d5;

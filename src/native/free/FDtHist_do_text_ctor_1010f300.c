@@ -23,17 +23,17 @@ extern void GNString_fn_10109110(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t 
 extern void GNString_ctor_RC8GNString(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define GNString_ctor_RC8GNString(sp, ...) (GNString_ctor_RC8GNString)(__VA_ARGS__)
 #endif
-uintptr_t FDtHist_do_text_ctor(struct o_1010f300_0 *self, struct o_n7254 **arg1, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
+uintptr_t FDtHist_do_text_ctor(struct o_1010f300_0 *self, struct o_n7278 **arg1, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_n8586 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_n8634 *)(uintptr_t)(xi_my + (-8)))
 #else
     uintptr_t l_10;
     uint32_t l_c;
-    struct o_n8586 l_8;
+    struct o_n8634 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -71,4 +71,4 @@ uintptr_t FDtHist_do_text_ctor(struct o_1010f300_0 *self, struct o_n7254 **arg1,
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtHist_do_text_ctor(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) FDtHist_do_text_ctor((struct o_1010f300_0 *)(uintptr_t)(a0), (struct o_n7254 **)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))))
+#define FDtHist_do_text_ctor(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) FDtHist_do_text_ctor((struct o_1010f300_0 *)(uintptr_t)(a0), (struct o_n7278 **)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))))

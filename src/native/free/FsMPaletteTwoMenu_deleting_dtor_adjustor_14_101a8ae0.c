@@ -14,18 +14,17 @@
 extern void FsMPaletteTwoMenu_deleting_dtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FsMPaletteTwoMenu_deleting_dtor(sp, ...) (FsMPaletteTwoMenu_deleting_dtor)(__VA_ARGS__)
 #endif
-void FsMPaletteTwoMenu_deleting_dtor_adjustor_14(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t FsMPaletteTwoMenu_deleting_dtor_adjustor_14(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    (FsMPaletteTwoMenu_deleting_dtor(0, (uintptr_t)((struct o_101a8ae0_2 *)(*out_ecx)), (uint32_t)(*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
-    return;
-    return;
+    return (FsMPaletteTwoMenu_deleting_dtor(0, (uintptr_t)((struct o_101a8ae0_2 *)(*out_ecx)), (uint32_t)(*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    return 0u;
 }
 
 #undef FsMPaletteTwoMenu_deleting_dtor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMPaletteTwoMenu_deleting_dtor_adjustor_14(a0, a1, a2, a3) (XI_SP(a1) FsMPaletteTwoMenu_deleting_dtor_adjustor_14((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define FsMPaletteTwoMenu_deleting_dtor_adjustor_14(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) FsMPaletteTwoMenu_deleting_dtor_adjustor_14((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))

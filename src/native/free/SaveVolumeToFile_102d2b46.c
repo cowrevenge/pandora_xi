@@ -19,7 +19,7 @@ uint32_t SaveVolumeToFile(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t 
     uint32_t pnx_esp = pnx_sp0_src - 0xd4u;
 uint32_t eax;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_4;
     uint32_t loc_b8;
     uint32_t loc_bc;

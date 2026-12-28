@@ -46,10 +46,10 @@ void SqmdModel_AppendPair68(void *self, struct o_102796c0_1 *arg1, uintptr_t arg
         t5 = (uintptr_t)arg1->f_60;
         arg1->f_64 = (uint32_t *)t3;
         t6 = ((uint32_t)sqMemRealloc(-52, 0x0u, t5, t5, t1, (uintptr_t)(&g_103b37ec), 0x591u, t2, t1, (uintptr_t)(&g_103b37ec), in_edi, (*out_edx), in_esi, in_ebp, ebx, in_edi, in_esi, t5, t1, (uintptr_t)(&g_103b37ec), 0x591u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-        arg1->f_60 = (struct o_n7236 **)t6;
+        arg1->f_60 = (uintptr_t *)t6;
     }
     arg1->f_64[(int32_t)((uint32_t)ebx)] = 0u;
-    arg1->f_60[(int32_t)((uint32_t)ebx)] = (struct o_n7236 *)arg2;
+    arg1->f_60[(int32_t)((uint32_t)ebx)] = arg2;
     t7 = (uint32_t)arg1->f_68 + 1u;
     arg1->f_68 = t7;
     return;

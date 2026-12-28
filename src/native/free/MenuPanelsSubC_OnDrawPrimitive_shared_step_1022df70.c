@@ -11,7 +11,7 @@ void MenuPanelsSubC_OnDrawPrimitive_shared_step(struct o_10224120_0 *param_1, ui
         *out_eax = 0xfffffffa;
         return;
     }
-    *out_eax = *((uint32_t *)puVar1);
+    *out_eax = *((uintptr_t *)puVar1);
     return;
 }
 

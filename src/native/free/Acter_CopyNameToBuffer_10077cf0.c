@@ -3,11 +3,11 @@
 #include "Acter_CopyNameToBuffer_10077cf0.h"
 #include "Acter_ClearCurrentName_10077d70.h"
 
-void Acter_CopyNameToBuffer(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t Acter_CopyNameToBuffer(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -56,9 +56,9 @@ L_10077d2e: ;
     edx = edx + 1u;
 L_10077d38: ;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 L_10077d39: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
-    Acter_ClearCurrentName(); return;
+    Acter_ClearCurrentName(); return (uint32_t)(eax);
 }

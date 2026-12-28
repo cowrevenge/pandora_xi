@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KzFQuat_KzFQuat_normalize_10032da0.h"
 
-void KzFQuat_KzFQuat_normalize(struct o_10026ef0_0 *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t KzFQuat_KzFQuat_normalize(struct o_10026ef0_0 *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -12,7 +12,7 @@ void KzFQuat_KzFQuat_normalize(struct o_10026ef0_0 *self, uint32_t in_fswx, doub
     double d6;
     double d7;
     double d8;
-    uint32_t eax;
+    uint32_t eax = 0u;
     double x0;
     d1 = (double)self->f_4;
     d2 = (double)self->f_8;
@@ -38,7 +38,7 @@ void KzFQuat_KzFQuat_normalize(struct o_10026ef0_0 *self, uint32_t in_fswx, doub
     self->f_8 = (float)((float)d7);
     d8 = xi_fr(pnx_fcw, x0 * ((double)self->f_c));
     self->f_c = (float)((float)d8);
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -8,7 +8,7 @@
 #include "XiString_Assign_cstr_wrapper_b_10258a80.h"
 #include "forward_to_XiString_Assign_cstr_stub_b_10258c40.h"
 
-void KaMenuBuff_do_GetCell(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t KaMenuBuff_do_GetCell(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -16,7 +16,7 @@ void KaMenuBuff_do_GetCell(unsigned char *self, uint32_t arg1, uint32_t arg2, ui
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t cf;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -65,7 +65,7 @@ L_102275be: ;
     case 0x1022762du: goto L_1022762d;
     default: XI_TRAP(0x102275beu, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_102275b5: ;
     cf = eax < 3u;
     zf = eax == 3u;
@@ -81,7 +81,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     forward_to_XiString_Assign_cstr_stub_b(XI_CAST(unsigned char *, arg1), t17, arg1, edx, (pnx_esp - 0x8u), t17, &pnx_callee_ecx);
     t19 = (*out_edx);
     *out_edx = t19;
-    return;
+    return (uint32_t)(eax);
 L_102275e2: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
@@ -92,7 +92,7 @@ L_102275e2: ;
     (KaBuffData_do_Assign_cstr(XI_CAST(unsigned char *, arg1), 2u, t14, 0xffffffffu, edx, (pnx_esp - 0x10u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t16 = (*out_edx);
     *out_edx = t16;
-    return;
+    return (uint32_t)(eax);
 L_10227603: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
@@ -107,7 +107,7 @@ L_10227603: ;
     (TargetMenuSubB_wraps_Assign_cstr(arg1, 3u, t11, t9, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t13 = (*out_edx);
     *out_edx = t13;
-    return;
+    return (uint32_t)(eax);
 L_1022762d: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
@@ -128,5 +128,5 @@ L_1022762d: ;
     edx = t8;
 L_1022765f: ;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

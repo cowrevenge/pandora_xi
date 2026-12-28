@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "CTkDrawCtrlButton_SetResourceData_10119a50.h"
 
-void CTkDrawCtrlButton_SetResourceData(uintptr_t self, struct o_10119a50_1 *arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi)
+uintptr_t CTkDrawCtrlButton_SetResourceData(uintptr_t self, struct o_10119a50_1 *arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi)
 {
     uint32_t af;
     uint32_t cf;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     struct x_menu_conf1 *ebx;
     uint32_t ecx;
     uintptr_t edi;
@@ -57,7 +57,7 @@ void CTkDrawCtrlButton_SetResourceData(uintptr_t self, struct o_10119a50_1 *arg1
         while (ecx)
         {
             {
-                uint8_t a = (uint8_t)((uint32_t)eax);
+                uint8_t a = (uint8_t)eax;
                 uint8_t b = *((uint8_t *)edi);
                 uint8_t r = (uint8_t)(a - b);
                 cf = a < b;
@@ -100,7 +100,7 @@ void CTkDrawCtrlButton_SetResourceData(uintptr_t self, struct o_10119a50_1 *arg1
         while (ecx)
         {
             {
-                uint8_t a = (uint8_t)((uint32_t)eax);
+                uint8_t a = (uint8_t)eax;
                 uint8_t b = *((uint8_t *)edi);
                 uint8_t r = (uint8_t)(a - b);
                 cf = a < b;
@@ -122,8 +122,8 @@ void CTkDrawCtrlButton_SetResourceData(uintptr_t self, struct o_10119a50_1 *arg1
             ((struct o_10119a50_0 *)self)->f_44 = (uintptr_t)esi;
         }
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkDrawCtrlButton_SetResourceData(a0, a1, a2, a3, a4) CTkDrawCtrlButton_SetResourceData((uintptr_t)(uintptr_t)(a0), (struct o_10119a50_1 *)(uintptr_t)(a1), (a2), (a3), (a4))
+#define CTkDrawCtrlButton_SetResourceData(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)CTkDrawCtrlButton_SetResourceData((uintptr_t)(uintptr_t)(a0), (struct o_10119a50_1 *)(uintptr_t)(a1), (a2), (a3), (a4)))

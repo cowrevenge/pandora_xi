@@ -44,7 +44,7 @@ uint32_t IwSetErrorString2(struct o_1023da20_0 *self, uint32_t eax0, uint32_t ec
     *out_eax = eax;
     *out_edx = edx;
     *out_ecx = (uintptr_t)self;
-    *out_eax = (uint32_t)((uint32_t)(IwErrorList_add_line(-4, (uintptr_t)self, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u));
+    *out_eax = (IwErrorList_add_line(-4, (uintptr_t)self, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
     *out_edx = (uint32_t)(*out_edx);
     return (uint32_t)(*out_eax);
     return eax;

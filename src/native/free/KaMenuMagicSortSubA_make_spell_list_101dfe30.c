@@ -124,7 +124,7 @@ uint32_t eax;
 E_101dfe30:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t1 = (get_font_by_index(4u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (get_font_by_index(4u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_edx);
     t3 = (XI_GLOBAL(uint32_t, 0x10667a7cu));
     *out_eax = (KaMenuMagicSel_merge_spell_lists(t3, eax, ebp, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -291,7 +291,7 @@ E_101dffe2:
             *out_eax = eax;
             t37 = (XI_GLOBAL(uint32_t, 0x106631e8u));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-            t38 = (CTkMenuResource_get_entry(t37, ebp - 0x200u, ebp, ebx, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t38 = (CTkMenuResource_get_entry(t37, ebp - 0x200u, ebp, ebx, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t39 = (*out_ecx);
             t40 = (*out_edx);
             if (t38 != 0u)
@@ -404,7 +404,7 @@ E_101e0109:
     *out_edi = edi;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t51 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t50, t49, 1u, t50, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t51 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t50, t49, 1u, t50, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t52 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

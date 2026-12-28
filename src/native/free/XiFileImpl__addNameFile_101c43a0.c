@@ -16,7 +16,7 @@ uint32_t XiFileImpl__addNameFile(unsigned char *self, uint32_t arg1, uint32_t in
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -59,7 +59,7 @@ L_101c4413: ;
     xi_st32(pnx_sp0 + (-312), (uint32_t)(arg1));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x144u);
-    t1 = (uint32_t)(uintptr_t)((XiFileImpl__getFileSize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, in_af, in_cf, in_df, 0u, 0u, edi, edx, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x8u)), 0u));
+    t1 = (uint32_t)(uintptr_t)(XiFileImpl__getFileSize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, in_af, in_cf, in_df, 0u, 0u, edi, edx, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x8u)));
     if ((int32_t)t1 >= 0)
     {
         edi = t1;

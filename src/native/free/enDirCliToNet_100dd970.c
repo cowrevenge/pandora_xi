@@ -10,7 +10,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void enDirCliToNet(void *self, uintptr_t arg1, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t enDirCliToNet(void *self, uintptr_t arg1, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d4;
     uint32_t t1;
@@ -18,15 +18,14 @@ void enDirCliToNet(void *self, uintptr_t arg1, uintptr_t in_edx, double *pnx_st,
     uintptr_t t3;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (enDirCli(arg1, 0u, arg1, pnx_st, pnx_top, 0u), 0u);
+    t1 = enDirCli(arg1, 0u, arg1, pnx_st, pnx_top, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t3;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 * ((double)g_1032a344)) * ((double)g_10331814)));
-    ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
-    return;
-    return;
+    return ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+    return 0u;
 }
 
 #undef free_ftol_10311c6c

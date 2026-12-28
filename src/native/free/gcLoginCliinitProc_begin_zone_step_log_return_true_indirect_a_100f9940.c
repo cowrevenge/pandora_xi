@@ -38,7 +38,7 @@ uint32_t eax;
 ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = (fn_100da4f0((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (fn_100da4f0((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 == 1u)

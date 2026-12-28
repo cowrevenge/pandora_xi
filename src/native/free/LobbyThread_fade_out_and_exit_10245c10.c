@@ -7,12 +7,12 @@
 
 void LobbyThread_fade_out_and_exit(uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
     *out_edx = in_edx;
@@ -29,10 +29,10 @@ void LobbyThread_fade_out_and_exit(uint32_t in_edx, uintptr_t *out_eax, uintptr_
         eax = t1;
         ecx = (uintptr_t)g_1046393c;
         edx = t2;
-        *out_eax = eax;
+        *out_eax = (uint32_t)eax;
         *out_ecx = ecx;
         *out_edx = (uint32_t)edx;
-        t3 = (SqsMusicVolumeFadeOut(0xffffffffu, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+        t3 = (SqsMusicVolumeFadeOut(0xffffffffu, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx), (*out_eax));
         t4 = (uint32_t)(*out_ecx);
         t5 = (*out_edx);
         eax = t3;

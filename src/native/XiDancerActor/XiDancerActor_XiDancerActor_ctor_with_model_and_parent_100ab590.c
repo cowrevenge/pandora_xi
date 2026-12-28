@@ -42,7 +42,7 @@ void XiDancerActor_XiDancerActor_ctor_with_model_and_parent(uint32_t param_1, ui
       if (-1 < param_5) {
         xi_st16(XI_PTR(unsigned char *, param_4) + (16), (uint16_t)((short)param_5));
       }
-      *out_eax = (XiDancerActor_CXiDancerActor_InitBind(XI_CAST(struct XiDancerActor *, param_1), param_2, param_3, param_4, iVar3, iVar3, out_edx), 0u);
+      *out_eax = XiDancerActor_CXiDancerActor_InitBind(XI_CAST(struct XiDancerActor *, param_1), param_2, param_3, param_4, iVar3, iVar3, out_edx);
       iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (112));
       if (iVar1 != 0) {
         xi_st32(XI_PTR(unsigned char *, iVar1) + (364), (uint32_t)(0x31));

@@ -21,14 +21,14 @@ uintptr_t script_copy_block_routine(uint32_t pnx_entry, struct o_10067ae0_1 *sel
     uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
-    struct o_10003710_v50 *t3;
+    struct o_10003710_v53 *t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             self = ((struct o_10067ae0_1 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             in_esi = machine_esi;
@@ -39,7 +39,7 @@ uintptr_t script_copy_block_routine(uint32_t pnx_entry, struct o_10067ae0_1 *sel
             *out_ebx = l_4;
             goto E_10067aeb;
         case 2:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10067ae0_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             self = machine_ebx;
@@ -51,7 +51,7 @@ uintptr_t script_copy_block_routine(uint32_t pnx_entry, struct o_10067ae0_1 *sel
             *out_ebx = l_4;
             goto E_10067af4;
         case 3:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10067ae0_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             self = machine_ebx;
@@ -63,7 +63,7 @@ uintptr_t script_copy_block_routine(uint32_t pnx_entry, struct o_10067ae0_1 *sel
             *out_ebx = l_4;
             goto E_10067b0b;
         case 4:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10067ae0_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             self = machine_ebx;
@@ -95,7 +95,7 @@ E_10067ae0:;
     }
 E_10067af4:;
     *out_eax = arg1 + 1u;
-    t3 = ((struct o_10003710_v50 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(arg1 + 1u), out_eax, out_ecx, out_edx)));
+    t3 = ((struct o_10003710_v53 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(arg1 + 1u), out_eax, out_ecx, out_edx)));
     t4 = (uint32_t)(*out_edx);
     self->f_8 = (uint8_t *)t3;
     if (t3 == 0)
@@ -109,7 +109,7 @@ E_10067af4:;
         t5 = self->f_4;
         t6 = self->f_0;
         esi = ((t6 + t5) - arg1) - 1u;
-        edi = (uintptr_t)((struct o_10003710_v50 *)eax);
+        edi = (uintptr_t)((struct o_10003710_v53 *)eax);
         ecx = arg1 >> 2u;
         while ((uint32_t)ecx)
         {

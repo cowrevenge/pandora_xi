@@ -448,7 +448,7 @@ E_101197d8:
             xi_st32(pnx_sp0 + (-60), (uint32_t)(t57));
             *out_eax = t57;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-            t58 = (menu_button_kind_is_clickable(t57, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t58 = (menu_button_kind_is_clickable(t57, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             if ((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, edi) + (0)) != t58)
             {
                 loc_24 = xi_ld32(pnx_sp0 + (-36));

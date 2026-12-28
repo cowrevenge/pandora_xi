@@ -27,7 +27,7 @@ L_1001b17d: ;
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (KzQue_Kill_f(XI_CAST(unsigned char *, esi), arg1, 0u, (pnx_esp - 0x8u), arg1, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        t1 = KzQue_Kill_f(XI_CAST(unsigned char *, esi), arg1, 0u, (pnx_esp - 0x8u), arg1, &pnx_callee_st, &pnx_callee_top, 0u);
         t2 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u)
         {

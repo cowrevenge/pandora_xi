@@ -9,7 +9,7 @@ void YkWndItemCtrl_assign_next_row_index_wrapper_a(uint32_t arg2, uint32_t in_ea
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -35,7 +35,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 ;
         t3 = xi_ld32(XI_PTR(unsigned char *, t2) + (8));
         *out_eax = t2;
-        t4 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t3, 0u, t1, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t3, 0u, t1, (uint32_t *)(uintptr_t)(out_edx));
         t5 = (*out_edx);
         eax = t4;
         edx = t5;

@@ -18,7 +18,7 @@ void SetWalkOffCallBack(uint32_t pnx_entry, uint32_t in_edx, uintptr_t *out_eax,
 {
     XI_ENTER
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     struct o_100a8c20_t3 **t1;
     uintptr_t t2;
     struct o_100a8c20_t3 *t3;

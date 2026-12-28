@@ -21,7 +21,7 @@ uint32_t sqmdDMBBuildShapes(uint32_t pnx_entry, unsigned char *self, uint32_t ar
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -134,7 +134,7 @@ E_10288e92:
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-        t1 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t1 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         eax = t1;

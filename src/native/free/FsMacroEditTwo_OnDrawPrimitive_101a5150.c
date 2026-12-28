@@ -23,7 +23,7 @@ unsigned af;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_18;
     uint32_t loc_1c;
@@ -196,7 +196,7 @@ E_101a521b:
                         xi_st32(pnx_sp0 + (-52), (uint32_t)(ebx));
                         t8 = xi_ld32(pnx_sp0 + (-12));
                         t9 = xi_ld32(pnx_sp0 + (-16));
-                        t10 = (macro_palette_key_char_is_valid(ebx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                        t10 = (macro_palette_key_char_is_valid(ebx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                         if ((uint8_t)t10 == 0u)
                         {
                             esi = (uint32_t)(int16_t)(t8 - t9);

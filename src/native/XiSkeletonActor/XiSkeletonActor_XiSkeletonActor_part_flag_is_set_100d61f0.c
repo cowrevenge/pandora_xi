@@ -14,7 +14,7 @@
 extern uintptr_t XiSkeletonActor_XiSkeletonActor_release_status_by_tag(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define XiSkeletonActor_XiSkeletonActor_release_status_by_tag(sp, ...) (XiSkeletonActor_XiSkeletonActor_release_status_by_tag)(__VA_ARGS__)
 #endif
-void XiSkeletonActor_XiSkeletonActor_part_flag_is_set(struct o_1005e7e0_0 *param_1, uint32_t param_2, uintptr_t *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void XiSkeletonActor_XiSkeletonActor_part_flag_is_set(struct o_1005e7e0_0 *param_1, uint32_t param_2, struct x_XiDateTime *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -37,4 +37,4 @@ void XiSkeletonActor_XiSkeletonActor_part_flag_is_set(struct o_1005e7e0_0 *param
 #undef XiSkeletonActor_XiSkeletonActor_release_status_by_tag
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_XiSkeletonActor_part_flag_is_set(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) XiSkeletonActor_XiSkeletonActor_part_flag_is_set((struct o_1005e7e0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define XiSkeletonActor_XiSkeletonActor_part_flag_is_set(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) XiSkeletonActor_XiSkeletonActor_part_flag_is_set((struct o_1005e7e0_0 *)(uintptr_t)(a0), (a1), (struct x_XiDateTime *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

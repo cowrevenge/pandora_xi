@@ -35,7 +35,7 @@ void CDeferredCommand_dtor(uint32_t pnx_entry, struct o_10268e10_1 *self, uint32
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t eax;
+    uint32_t eax = (uint32_t)(*out_eax);
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
@@ -85,7 +85,7 @@ E_10268e10:;
     t2 = (uint32_t)((uint32_t)(CUnknown_release_inner((uintptr_t)(&self->f_48), eax, out_ecx, out_edx), 0u));
     t3 = (uint32_t)(*out_edx);
     l_4.f_0_1 = (uint8_t)0u;
-    t4 = (uint32_t)((uint32_t)(CDispParams_dtor(-24, 0x0u, (uintptr_t)(&self->p_34), in_ebx, in_edi, t3, in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u));
+    t4 = (CDispParams_dtor(-24, 0x0u, (uintptr_t)(&self->p_34), in_ebx, in_edi, t3, in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
     t5 = (uint32_t)(*out_edx);
     l_4.f_0_4 = 0xffffffffu;
     if (self == 0)

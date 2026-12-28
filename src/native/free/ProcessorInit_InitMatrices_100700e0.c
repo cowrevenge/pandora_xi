@@ -5,9 +5,9 @@
 /* not converted yet: Pool_InitSlots */
 #ifdef XI_JUDGE32
 #include "Pool_InitSlots_1006ce40.h"
-#define Pool_InitSlots(a0) (Pool_InitSlots)((unsigned char *)(uintptr_t)(a0))
+#define Pool_InitSlots(a0) ((uintptr_t)(uint32_t)(Pool_InitSlots)((unsigned char *)(uintptr_t)(a0)))
 #else
-extern void Pool_InitSlots(uintptr_t);
+extern uintptr_t Pool_InitSlots(uintptr_t);
 #endif
 /* not converted yet: fn_103134c6 */
 #ifdef XI_JUDGE32
@@ -21,15 +21,15 @@ extern void Pool_InitSlots(uintptr_t);
 extern uintptr_t fn_103134c6(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define fn_103134c6(sp, ...) (fn_103134c6)(__VA_ARGS__)
 #endif
-void ProcessorInit_InitMatrices(uintptr_t self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t ProcessorInit_InitMatrices(uintptr_t self, uint32_t in_df, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
@@ -58,7 +58,7 @@ void ProcessorInit_InitMatrices(uintptr_t self, uint32_t in_df, uint32_t in_eax,
         g_1047cc6c = 0u;
         g_1047cc70 = 0u;
         g_1047cc74 = 0x3f800000u;
-        *out_edx = (in_edx & 0xffffff00u) | ((uint8_t)((uint32_t)ecx | 1u));
+        *out_edx = ((uint32_t)in_edx & 0xffffff00u) | ((uint8_t)((uint32_t)ecx | 1u));
         t1 = ((uint32_t)fn_103134c6(-8, (uintptr_t)c_10070200, eax, edx, eax, ecx, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
         t2 = (uint32_t)(*out_edx);
         eax = t1;
@@ -106,11 +106,11 @@ void ProcessorInit_InitMatrices(uintptr_t self, uint32_t in_df, uint32_t in_eax,
     }
     *out_edx = (uint32_t)edx;
     Pool_InitSlots(self);
-    return;
+    return (uint32_t)eax;
 }
 
 #undef Pool_InitSlots
 #undef fn_103134c6
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ProcessorInit_InitMatrices(a0, a1, a2, a3, a4, a5) (XI_SP(a4) ProcessorInit_InitMatrices((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))
+#define ProcessorInit_InitMatrices(a0, a1, a2, a3, a4, a5) (XI_SP(a4) ProcessorInit_InitMatrices((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

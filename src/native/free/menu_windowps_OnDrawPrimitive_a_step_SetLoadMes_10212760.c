@@ -194,7 +194,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uintptr_t param_1, uint32_t
         case 5:
             if (((int8_t)((struct o_10212760_0 *)param_1)->f_120) == '\x01')
             {
-                *out_eax = XI_CALL_AT(0, (uintptr_t)c_10216240, 0x7u, (uintptr_t)((struct o_10157050_12 *)(*out_eax)), (uintptr_t)((struct o_10212760_14 *)(*out_ecx)), (uintptr_t)(*out_edx), 0u);
+                *out_eax = XI_CALL_AT(0, (uintptr_t)c_10216240, 0x7u, (uintptr_t)((struct o_10212760_12 *)(*out_eax)), (uintptr_t)((struct o_10212760_14 *)(*out_ecx)), (uintptr_t)(*out_edx), 0u);
             }
             else
             {
@@ -223,7 +223,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uintptr_t param_1, uint32_t
             ((struct o_10212760_0 *)param_1)->f_120 = (uint8_t)0;
             break;
         case 6:
-            *out_eax = (menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a((uintptr_t)((struct o_10212760_14 *)(*out_ecx)), (uintptr_t)((struct o_10157050_12 *)(*out_eax)), &pnx_callee_ecx, out_edx), 0u);
+            *out_eax = (menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a((uintptr_t)((struct o_10212760_14 *)(*out_ecx)), (uintptr_t)((struct o_10212760_12 *)(*out_eax)), &pnx_callee_ecx, out_edx), 0u);
             ((struct o_10212760_0 *)param_1)->f_110 = 8;
             ((struct o_10212760_0 *)param_1)->f_114 = (uint8_t)0;
             ((struct o_10212760_0 *)param_1)->f_120 = (uint8_t)0;
@@ -235,7 +235,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uintptr_t param_1, uint32_t
             ((struct o_10212760_0 *)param_1)->f_120 = (uint8_t)0;
             break;
         case 8:
-            *out_eax = ((XI_AT(-4) game_call_helper_indirect_h(0u, 0u, (uintptr_t)((struct o_10157050_12 *)(*out_eax)), in_ebp, 0u, in_edi, 0u, 0u, 0u, in_sf, in_zf, &pnx_callee_ecx, out_edx)), 0u);
+            *out_eax = (XI_AT(-4) game_call_helper_indirect_h(0u, 0u, (uintptr_t)((struct o_10212760_12 *)(*out_eax)), in_ebp, 0u, in_edi, 0u, 0u, 0u, in_sf, in_zf, &pnx_callee_ecx, out_edx));
             break;
         case 9:
             iVar1 = format_quest_number(-4, 0x0u, 0u, (uintptr_t)((struct o_10212760_14 *)(*out_ecx)), in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
@@ -257,7 +257,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uintptr_t param_1, uint32_t
         case 10:
             if (((int8_t)((struct o_10212760_0 *)param_1)->f_120) == '\x01')
             {
-                *out_eax = XI_CALL_AT(0, (uintptr_t)c_10216240, 0x7u, (uintptr_t)((struct o_10157050_12 *)(*out_eax)), (uintptr_t)((struct o_10212760_14 *)(*out_ecx)), (uintptr_t)(*out_edx), 0u);
+                *out_eax = XI_CALL_AT(0, (uintptr_t)c_10216240, 0x7u, (uintptr_t)((struct o_10212760_12 *)(*out_eax)), (uintptr_t)((struct o_10212760_14 *)(*out_ecx)), (uintptr_t)(*out_edx), 0u);
             }
             else
             {

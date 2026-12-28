@@ -281,7 +281,7 @@ L_1022e015: ;
 E_1022e015:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t102 = (game_get_global_indirect_a((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t102 = (game_get_global_indirect_a((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     if (!(t102 & 1u))
     {
     loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
@@ -305,7 +305,7 @@ L_1022e02f: ;
 E_1022e02f:
     *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t82 = (XiAtelBuff_test_global_indirect((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t82 = (XiAtelBuff_test_global_indirect((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t83 = (*out_ecx);
     if ((uint8_t)t82 == 0u) goto L_1022e355;
     ecx = t83;
@@ -315,7 +315,7 @@ E_1022e03c:
     *out_edx = xi_ld32(self + (108)) * 9u;
     t84 = xi_ld32(self + (108));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t85 = (XiAtelBuff_get_global_indirect((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t85 = (XiAtelBuff_get_global_indirect((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t86 = (*out_ecx);
     t87 = (*out_edx);
     if (t85 != 0u)
@@ -336,7 +336,7 @@ E_1022e05d:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t88 = (game_get_global_indirect_a((uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t88 = (game_get_global_indirect_a((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t89 = (*out_edx);
         if ((t88 & 8u) == 0u)
         {
@@ -355,7 +355,7 @@ E_1022e06b:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t90 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t90 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t91 = (*out_edx);
     if ((int32_t)t90 <= 0)
     {
@@ -423,7 +423,7 @@ E_1022e0b3:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t100 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t100 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t101 = (*out_edx);
     if ((int32_t)(edi + 1u) < (int32_t)t100)
     {
@@ -450,7 +450,7 @@ E_1022e0d1:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t78 = (game_test_global_indirect((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t78 = (game_test_global_indirect((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t79 = (*out_ecx);
     t80 = (*out_edx);
     if ((uint8_t)t78 == 0u) goto L_1022e10f;
@@ -460,7 +460,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 E_1022e0da:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t81 = (game_get_global_indirect_b((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t81 = (game_get_global_indirect_b((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     esi = t81;
 L_1022e113: ;
 E_1022e113:
@@ -480,7 +480,7 @@ E_1022e0e3:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t74 = (game_test_global_indirect((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t74 = (game_test_global_indirect((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t75 = (*out_ecx);
     t76 = (*out_edx);
     if ((uint8_t)t74 == 0u) goto L_1022e355;
@@ -490,7 +490,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 E_1022e0f0:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t77 = (game_get_global_indirect_c((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t77 = (game_get_global_indirect_c((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -501,7 +501,7 @@ E_1022e0fd:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t70 = (game_test_global_indirect_a((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t70 = (game_test_global_indirect_a((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t71 = (*out_ecx);
     t72 = (*out_edx);
     if ((uint8_t)t70 == 0u) goto L_1022e10f;
@@ -511,7 +511,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 E_1022e106:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t73 = (game_get_global_indirect_e((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t73 = (game_get_global_indirect_e((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     esi = t73;
     goto L_1022e113;
 L_1022e10f: ;
@@ -523,7 +523,7 @@ E_1022e128:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t66 = (game_test_global_indirect_a((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t66 = (game_test_global_indirect_a((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t67 = (*out_ecx);
     t68 = (*out_edx);
     if ((uint8_t)t66 == 0u) goto L_1022e355;
@@ -533,7 +533,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 E_1022e135:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t69 = (game_get_global_indirect_d((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t69 = (game_get_global_indirect_d((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -544,7 +544,7 @@ E_1022e142:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t59 = (game_test_global_indirect_b((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t59 = (game_test_global_indirect_b((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t60 = (*out_ecx);
     t61 = (*out_edx);
     if ((uint8_t)t59 == 0u) goto L_1022e355;
@@ -556,7 +556,7 @@ E_1022e14f:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t62 = (game_get_global_indirect_f((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t62 = (game_get_global_indirect_f((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t63 = (*out_ecx);
     t64 = (*out_edx);
     if ((t62 & 0xfu) != 0u)
@@ -572,7 +572,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 E_1022e15f:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t65 = (game_get_global_indirect_a((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t65 = (game_get_global_indirect_a((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     if ((t65 & 2u) == 0u)
     {
     loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
@@ -589,7 +589,7 @@ E_1022e179:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t54 = (game_test_global_indirect_b((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t54 = (game_test_global_indirect_b((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t55 = (*out_ecx);
     t56 = (*out_edx);
     if ((uint8_t)t54 == 0u) goto L_1022e355;
@@ -599,7 +599,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 E_1022e186:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t57 = (game_get_global_indirect_f((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t57 = (game_get_global_indirect_f((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t58 = t57 >> 4u & 0xfu;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -611,7 +611,7 @@ E_1022e19b:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t47 = (game_test_global_indirect_b((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t47 = (game_test_global_indirect_b((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t48 = (*out_ecx);
     t49 = (*out_edx);
     if ((uint8_t)t47 == 0u) goto L_1022e355;
@@ -623,7 +623,7 @@ E_1022e1a8:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t50 = (game_get_global_indirect_f((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t50 = (game_get_global_indirect_f((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t51 = (*out_ecx);
     t52 = (*out_edx);
     if ((t50 >> 8u & 0xfu) != 0u)
@@ -639,7 +639,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 E_1022e1bb:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t53 = (game_get_global_indirect_a((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t53 = (game_get_global_indirect_a((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     if ((t53 & 4u) == 0u)
     {
     loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
@@ -656,7 +656,7 @@ E_1022e1d5:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t32 = (game_test_global_indirect_d((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t32 = (game_test_global_indirect_d((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t33 = (*out_ecx);
     t34 = (*out_edx);
     if ((uint8_t)t32 == 0u)
@@ -673,7 +673,7 @@ E_1022e1e7:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t35 = (game_get_global_indirect_g((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t35 = (game_get_global_indirect_g((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t36 = (*out_ecx);
     t37 = (*out_edx);
     if (t35 != 0x3e7u)
@@ -697,7 +697,7 @@ E_1022e1fe:
 E_1022e202:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t38 = (game_get_global_indirect_a((uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t38 = (game_get_global_indirect_a((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         if ((t38 & 0x20u) != 0u)
         {
 E_1022e20b:
@@ -710,7 +710,7 @@ E_1022e210:
     *out_edx = xi_ld32(self + (108)) * 0x25u;
     t40 = xi_ld32(self + (108));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t41 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, t39), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t41 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, t39), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t42 = (*out_edx);
     if ((int32_t)t41 <= 0)
     {
@@ -746,7 +746,7 @@ E_1022e23f:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t45 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t45 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t46 = (*out_edx);
     if ((int32_t)(edi + 1u) < (int32_t)t45)
     {
@@ -766,7 +766,7 @@ E_1022e253:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t17 = (game_test_global_indirect_e((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t17 = (game_test_global_indirect_e((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t18 = (*out_ecx);
     t19 = (*out_edx);
     if ((uint8_t)t17 == 0u)
@@ -783,7 +783,7 @@ E_1022e265:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t20 = (mission_log_get_data((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t20 = (mission_log_get_data((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     if (t20 != 0x3e7u)
@@ -807,7 +807,7 @@ E_1022e27c:
 E_1022e280:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t23 = (game_get_global_indirect_a((uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t23 = (game_get_global_indirect_a((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         if ((t23 & 0x40u) != 0u)
         {
 E_1022e289:
@@ -820,7 +820,7 @@ E_1022e28e:
     *out_edx = xi_ld32(self + (108)) * 0x25u;
     t25 = xi_ld32(self + (108));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t26 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, t24), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t26 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, t24), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t27 = (*out_edx);
     if ((int32_t)t26 <= 0)
     {
@@ -856,7 +856,7 @@ E_1022e2bd:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t30 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t30 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t31 = (*out_edx);
     if ((int32_t)(edi + 1u) < (int32_t)t30)
     {
@@ -876,7 +876,7 @@ E_1022e2d1:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t2 = (mission_test_global_indirect((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (mission_test_global_indirect((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((uint8_t)t2 == 0u)
@@ -893,7 +893,7 @@ E_1022e2df:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t5 = (mission_touch_globals_indirect((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t5 = (mission_touch_globals_indirect((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (t5 != 0x3e7u)
@@ -914,7 +914,7 @@ L_1022e2f6: ;
 E_1022e2f6:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t8 = (mission_touch_globals_indirect_a((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t8 = (mission_touch_globals_indirect_a((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     if ((uint8_t)t8 == 0u) goto L_1022e30c;
 E_1022e2ff:
     *out_ebx = in_ebx;
@@ -929,7 +929,7 @@ E_1022e30c:
     *out_edx = xi_ld32(self + (108)) * 0x25u;
     t10 = xi_ld32(self + (108));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t11 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, t9), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t11 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, t9), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t12 = (*out_edx);
     if ((int32_t)t11 <= 0)
     {
@@ -965,7 +965,7 @@ E_1022e337:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t15 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t15 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t16 = (*out_edx);
     if ((int32_t)(edi + 1u) < (int32_t)t15)
     {

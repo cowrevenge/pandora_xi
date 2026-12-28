@@ -21,7 +21,7 @@ void TargetMenuSubE_wraps_FreeStrings(struct o_10155500_0 *self, uint32_t in_edx
     uint32_t t4;
     self->f_0 = (uintptr_t)c_10335174;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)((XI_AT(-4) TargetMenu_FreeStrings((uintptr_t)self, 0u, out_edx)), 0u));
+    t1 = (XI_AT(-4) TargetMenu_FreeStrings((uintptr_t)self, 0u, out_edx));
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     t3 = (uint32_t)((uint32_t)(forward_to_DmsgTextSubH_reset_member_indirect_stub((uintptr_t)(&self->f_8), 0u, &pnx_callee_ecx, out_edx), 0u));

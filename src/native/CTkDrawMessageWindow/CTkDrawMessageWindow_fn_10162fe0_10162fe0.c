@@ -30,7 +30,7 @@ uint32_t CTkDrawMessageWindow_fn_10162fe0(uint32_t pnx_entry, struct o_10162f30_
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
-    uint32_t t1;
+    uintptr_t t1;
     switch (pnx_entry)
     {
         case 1:
@@ -51,7 +51,7 @@ E_10162ff1:;
     }
 E_10162ff6:;
     *out_eax = (uintptr_t)arg1;
-    t1 = (CTkDrawMessageWindow_fn_10163050(-8, (uintptr_t)arg1, (uintptr_t)arg1, out_eax, &pnx_callee_edx), 0u);
+    t1 = (CTkDrawMessageWindow_fn_10163050(-8, (uintptr_t)arg1, (uintptr_t)arg1, out_eax, &pnx_callee_edx), (*out_eax));
     *out_ebx = in_ebx;
     return 0xffffffffu;
 L_10163001:;

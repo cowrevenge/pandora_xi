@@ -42,7 +42,7 @@ double d130;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_100;
     uint32_t loc_104;
     uint32_t loc_108;
@@ -1199,7 +1199,7 @@ E_1017bcdb:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x120u);
-    t116 = (uint32_t)(uintptr_t)((XiZone_XiZone_GetDirLight(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39180u), 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t116 = (uint32_t)(uintptr_t)((XiZone_XiZone_GetDirLight(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39180u), 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t117 = (*out_edx);
         eax = t116;
         edx = t117;
@@ -1374,7 +1374,7 @@ E_1017bef6:
     *out_edx = edx;
     t140 = (XI_GLOBAL(uint32_t, 0x1045666cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x120u);
-    t141 = (uint32_t)(uintptr_t)((KO_MapLocation_fn_1000bdb0(XI_CAST(struct KO_MapLocation *, t140), 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38d9cu), in_df), 0u));
+    t141 = (uint32_t)(uintptr_t)(KO_MapLocation_fn_1000bdb0(XI_CAST(struct KO_MapLocation *, t140), 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38d9cu), in_df));
     t142 = (*out_ecx);
     t143 = (*out_edx);
     eax = t141;
@@ -1383,7 +1383,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x120u);
 E_1017bf0a:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x120u);
-    t144 = (app_get_projection_matrix((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t144 = (app_get_projection_matrix((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t144;
 E_1017bf0f:
     esi = eax;
@@ -1509,7 +1509,7 @@ E_1017c0d0:
     *out_eax = eax;
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x120u);
-    t166 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t166 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t167 = (*out_ecx);
     eax = t166;
     ecx = t167;

@@ -14,10 +14,10 @@
 extern void YkMyroom_fn_101d6110(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define YkMyroom_fn_101d6110(sp, ...) (YkMyroom_fn_101d6110)(__VA_ARGS__)
 #endif
-void Acter_UpdateFrame_step_OpenMyroomMenu(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t Acter_UpdateFrame_step_OpenMyroomMenu(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax;
+    uint32_t eax = in_eax;
     if (g_10482f44 == 0u)
     {
         eax = (in_eax & 0xffffff00u) | g_10487e48;
@@ -35,7 +35,7 @@ void Acter_UpdateFrame_step_OpenMyroomMenu(uint32_t in_eax, uintptr_t *out_ecx, 
     eax = (eax & 0xffffff00u) | g_1047faae.f_0_1;
     (YkMyroom_fn_101d6110(-8, 0u, 0u, 0u, (*out_edx), 0u, 0u, out_edx), 0u);
     g_1047faae.f_0_1 = (uint8_t)0u;
-    return;
+    return eax;
 L_10097b1d:;
     if (((uint8_t)eax) == 0u)
     {
@@ -47,7 +47,7 @@ L_10097b1d:;
         }
     }
 L_10097b3b:;
-    return;
+    return eax;
 }
 
 #undef YkMyroom_fn_101d6110

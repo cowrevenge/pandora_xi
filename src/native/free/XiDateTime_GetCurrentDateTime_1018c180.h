@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void XiDateTime_GetCurrentDateTime(void *self, struct o_1002d680_1 *arg_0x4);
+void XiDateTime_GetCurrentDateTime(void *self, struct o_10042660_0 *arg_0x4);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiDateTime_GetCurrentDateTime(a0, a1, a2) (XI_SP(a1) XiDateTime_GetCurrentDateTime((void *)(uintptr_t)(a0), (struct o_1002d680_1 *)(uintptr_t)(a2)))
+#define XiDateTime_GetCurrentDateTime(a0, a1, a2) (XI_SP(a1) XiDateTime_GetCurrentDateTime((void *)(uintptr_t)(a0), (struct o_10042660_0 *)(uintptr_t)(a2)))
 #endif

@@ -97,7 +97,7 @@ E_103152ef:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0x19u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-    t1 = (uint32_t)(uintptr_t)((free_lock_1031d016(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x19u, in_ebp, ebx, edi, in_edx, esi, edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t1 = (uint32_t)(uintptr_t)((free_lock_1031d016(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x19u, in_ebp, ebx, edi, in_edx, esi, edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     t4 = arg_0x4;
@@ -240,7 +240,7 @@ E_1031544b:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x28u;
-        t12 = (CPtoLCID(ebx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t12 = (CPtoLCID(ebx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t13 = (*out_edx);
         t14 = xi_ld32(pnx_sp0 + (-44));
         XI_GLOBAL(uint32_t, 0x109f9664u) = (uint32_t)(t12);
@@ -260,7 +260,7 @@ L_10315480: ;
 E_10315480:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t22 = (setSBUpLow(0u, XI_CAST(unsigned char *, ecx), in_df, in_ebp, ebx, edi, edx, esi, in_ebp, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t22 = (setSBUpLow(0u, XI_CAST(unsigned char *, ecx), in_df, in_ebp, ebx, edi, edx, esi, in_ebp, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t23 = (*out_ecx);
     t24 = (*out_edx);
     eax = t22;
@@ -341,7 +341,7 @@ E_10315400:
     *out_eax = t15;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t16 = (CPtoLCID(t15, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t16 = (CPtoLCID(t15, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t17 = (*out_edx);
     esi = 0x103d025cu + esi;
     edi = 0x109f9450u;

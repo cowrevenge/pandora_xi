@@ -44,14 +44,14 @@ void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a(uint32_t pnx_en
     XI_ENTER
 #ifdef XI_STACK
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_18;
-    uint32_t l_14;
+    uintptr_t l_14;
     uint32_t l_10;
     uint32_t l_c;
     uint32_t l_8;
@@ -59,25 +59,25 @@ void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a(uint32_t pnx_en
 #endif
     uintptr_t eax;
     uintptr_t ebp;
-    uintptr_t ebx;
+    uintptr_t ebx = in_ebx;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
-    uint32_t loc_14;
+    uintptr_t loc_14;
     uintptr_t loc_18;
     uintptr_t t1;
-    uint32_t t10;
+    uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
-    uint32_t t13;
-    uint32_t t14;
+    uintptr_t t13;
+    uintptr_t t14;
     uintptr_t t15;
     uint32_t t16;
     uintptr_t t17;
     uintptr_t t18;
     uint32_t t19;
     uintptr_t t2;
-    struct o_101fe760_v210 *t20;
+    struct o_101fe760_v211 *t20;
     uintptr_t t21;
     uintptr_t t3;
     uintptr_t t4;
@@ -628,11 +628,11 @@ E_101fe784:;
 E_101fe7cc:;
     *out_eax = eax;
     *out_edx = edx;
-    t10 = (uint32_t)((uint32_t)(YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_step_Set(-20, self, out_eax, out_ecx, out_edx), 0u));
+    t10 = (YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_step_Set(-20, self, out_eax, out_ecx, out_edx), (*out_eax));
     t11 = (*out_ecx);
     t12 = (*out_edx);
-    t13 = (YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step(0u, out_eax), 0u);
-    if (t13 != 0u)
+    t13 = (YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step(0u, out_eax), (*out_eax));
+    if (t13 != 0)
     {
         ebp = t13;
     E_101fe7e7:;
@@ -678,24 +678,24 @@ E_101fe7cc:;
                     *out_eax = eax;
                     *out_edx = edx;
                     t18 = g_10663aac;
-                    t19 = (menu_bluinven_fn_101fd9f0(t18, esi, out_eax), 0u);
-                    t20 = ((struct o_101fe760_v210 *)(*out_ecx));
+                    t19 = (menu_bluinven_fn_101fd9f0(t18, esi, out_eax), (uint32_t)(*out_eax));
+                    t20 = ((struct o_101fe760_v211 *)(*out_ecx));
                     t21 = (*out_edx);
                     if (t19 == 0u)
                     {
                         eax = t19;
                         ecx = (uintptr_t)t20;
                     E_101fe85b:;
-                        if (((struct o_101fe760_v259 *)ecx)->f_32 != esi)
+                        if (((struct o_101fe760_v263 *)ecx)->f_32 != esi)
                         {
-                            edx = ((struct o_101fe760_v259 *)ecx)->f_32;
+                            edx = ((struct o_101fe760_v263 *)ecx)->f_32;
                         E_101fe86c:;
                             loc_14 = 0x2a6u;
                             loc_18 = 0x80808080u;
                         }
                         else
                         {
-                            edx = ((struct o_101fe760_v259 *)ecx)->f_32;
+                            edx = ((struct o_101fe760_v263 *)ecx)->f_32;
                         E_101fe865:;
                             loc_14 = 0x2a6u;
                             loc_18 = 0x80804020u;
@@ -719,7 +719,7 @@ E_101fe7cc:;
                     loc_18 = 0x80404040u;
                 }
             E_101fe871:;
-                *out_eax = (uint32_t)((uint32_t)(YkWndTrackMenu_do_Set(-32, self, esi, loc_18, loc_14, edx, out_eax, out_ecx, out_edx), 0u));
+                *out_eax = (YkWndTrackMenu_do_Set(-32, self, esi, loc_18, loc_14, edx, out_eax, out_ecx, out_edx), (*out_eax));
             }
         }
     E_101fe879:;

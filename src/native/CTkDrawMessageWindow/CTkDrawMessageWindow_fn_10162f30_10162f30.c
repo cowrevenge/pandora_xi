@@ -31,8 +31,8 @@ void CTkDrawMessageWindow_fn_10162f30(uint32_t pnx_entry, struct o_10162f30_1 *a
     XI_ENTER
     uintptr_t eax;
     uintptr_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t t1;
+    uintptr_t t2;
     switch (pnx_entry)
     {
         case 1:
@@ -64,7 +64,7 @@ E_10162f30:;
     edx = ((uint32_t)in_edx & 0xffffff00u) | arg1->f_4d;
 E_10162f41:;
     *out_eax = (uintptr_t)arg1;
-    t1 = (CTkDrawMessageWindow_fn_10163050(-8, (uintptr_t)arg1, (uintptr_t)arg1, out_eax, out_edx), 0u);
+    t1 = (CTkDrawMessageWindow_fn_10163050(-8, (uintptr_t)arg1, (uintptr_t)arg1, out_eax, out_edx), (*out_eax));
     *out_ebx = in_ebx;
     return;
 L_10162f4a:;
@@ -77,7 +77,7 @@ E_10162f4a:;
     {
     E_10162f4e:;
         *out_eax = (uintptr_t)arg1;
-        t2 = (TargetMenu_open_by_object(-8, (uintptr_t)arg1, 0u, edx, 0u, 0u, (uintptr_t)arg1, out_eax, out_edx), 0u);
+        t2 = (TargetMenu_open_by_object(-8, (uintptr_t)arg1, 0u, edx, 0u, 0u, (uintptr_t)arg1, out_eax, out_edx), (*out_eax));
         eax = t2;
     }
 E_10162f54:;

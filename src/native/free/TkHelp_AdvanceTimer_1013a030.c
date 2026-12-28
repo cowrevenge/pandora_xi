@@ -10,7 +10,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-uint32_t TkHelp_AdvanceTimer(struct o_10049520_v4 *self, uintptr_t in_eax, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t TkHelp_AdvanceTimer(struct o_1013a030_0 *self, uintptr_t in_eax, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d4;
     uint32_t eax;
@@ -45,4 +45,4 @@ L_1013a05a:;
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TkHelp_AdvanceTimer(a0, a1, a2, a3, a4, a5, a6, a7, a8) TkHelp_AdvanceTimer((struct o_10049520_v4 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define TkHelp_AdvanceTimer(a0, a1, a2, a3, a4, a5, a6, a7, a8) TkHelp_AdvanceTimer((struct o_1013a030_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

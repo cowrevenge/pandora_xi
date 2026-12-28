@@ -108,7 +108,7 @@ E_100af4c0:
     *out_eax = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t2 = (uint32_t)(uintptr_t)((XiEvent_eventgetcode((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t2 = (uint32_t)(uintptr_t)((XiEvent_eventgetcode((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((int8_t)((arg2 + t2) >> 8u) < 0)
@@ -262,7 +262,7 @@ E_100af62a:
     *out_ecx = t6;
     *out_edx = t7;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t8 = (enDirCli(t6, 0u, (pnx_esp - 0x8u), t6, pnx_st, pnx_top, 0u), 0u);
+    t8 = enDirCli(t6, 0u, (pnx_esp - 0x8u), t6, pnx_st, pnx_top, 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     d11 = xi_fpop(pnx_st, pnx_top);
@@ -369,7 +369,7 @@ E_100af72c:
     *out_ecx = ecx;
     *out_edx = t22;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t23 = (enDirCli(t22, 0u, (pnx_esp - 0x8u), t22, pnx_st, pnx_top, 0u), 0u);
+    t23 = enDirCli(t22, 0u, (pnx_esp - 0x8u), t22, pnx_st, pnx_top, 0u);
     t24 = (*out_ecx);
     t25 = (*out_edx);
     d26 = xi_fpop(pnx_st, pnx_top);

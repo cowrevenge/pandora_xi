@@ -18,7 +18,7 @@ uintptr_t CMoDX_do_CreateElemMcb(struct o_10074db0_0 *self, struct o_10074ed0_1 
     struct o_10074ed0_5 *t3;
     uintptr_t t4;
     uintptr_t t5;
-    struct o_10028850_v108 *t6;
+    struct o_10028850_v109 *t6;
     uint32_t t7;
     t1 = self->f_d58->f_c;
     t2 = (uintptr_t)self->f_d58;
@@ -42,7 +42,7 @@ uintptr_t CMoDX_do_CreateElemMcb(struct o_10074db0_0 *self, struct o_10074ed0_1 
         edx = t4;
         self->f_d50 = ecx;
     }
-    arg1->f_8 = (struct o_10028850_v108 *)((struct o_10074ed0_v17 *)ecx);
+    arg1->f_8 = (struct o_10028850_v109 *)((struct o_10074ed0_v17 *)ecx);
     ((struct o_10074ed0_v17 *)ecx)->f_4 = arg2;
     t7 = self->f_d44 + 1u;
     self->f_d44 = t7;

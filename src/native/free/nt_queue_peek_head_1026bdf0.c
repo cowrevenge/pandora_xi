@@ -4,10 +4,10 @@
 
 void nt_queue_peek_head(struct o_1026bdf0_0 *arg1)
 {
-    struct o_10073ba0_v57 *loc_8;
+    struct o_1026bdf0_v3 *loc_8;
     uintptr_t loc_c;
     struct o_1026bdf0_v2 *t1;
-    struct o_10073ba0_v57 *t2;
+    struct o_1026bdf0_v3 *t2;
     t1 = arg1->f_14;
     t2 = arg1->f_18;
     t1->f_18 = (uintptr_t)t2;

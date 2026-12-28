@@ -18,13 +18,13 @@ uint32_t CBaseList_AddHead_list(uint32_t pnx_entry, struct o_10269de0_1 *self, s
     uint32_t l_4;
 #endif
     uintptr_t eax;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t esi;
     struct o_10269de0_8 *t1;
     uint32_t t2;
-    uintptr_t t3;
+    struct o_10269d20_1 *t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
     switch (pnx_entry)
     {
@@ -115,7 +115,7 @@ uint32_t CBaseList_AddHead_list(uint32_t pnx_entry, struct o_10269de0_1 *self, s
     }
 E_10269de0:;
     *out_edx = in_edx;
-    t1 = (CBaseList_GetTailPositionI((struct o_1002c800_v8 *)arg1, out_eax), (struct o_10269de0_8 *)0);
+    t1 = (CBaseList_GetTailPositionI((struct o_10269b70_0 *)arg1, out_eax), ((struct o_10269de0_8 *)(*out_eax)));
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {
@@ -129,12 +129,12 @@ L_10269df6:;
 E_10269df6:;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = (CBaseList_GetI((struct o_10269bb0_0 *)((struct o_10269410_v17 *)esi), out_eax), 0u);
+    t3 = (CBaseList_GetI((struct o_10269bb0_0 *)((struct o_10269410_v17 *)esi), out_eax), ((struct o_10269d20_1 *)(*out_eax)));
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
-    t5 = (uint32_t)((uint32_t)((XI_AT(-20) CBaseList_AddHeadI((struct o_10269d20_0 *)self, t3, eax, edx)), 0u));
+    t5 = (uintptr_t)(XI_AT(-20) CBaseList_AddHeadI((struct o_10269d20_0 *)self, t3, (struct o_10269d20_2 *)eax, edx));
     t6 = (uint32_t)(*out_edx);
-    if (t5 == 0u)
+    if (t5 == 0)
     {
         edx = t6;
         goto L_10269e24;
@@ -162,14 +162,14 @@ E_10269e19:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    *out_edx = edx;
+    *out_edx = (uint32_t)edx;
     return 1u;
 L_10269e24:;
 E_10269e24:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    *out_edx = edx;
+    *out_edx = (uint32_t)edx;
     return 0u;
     return (uint32_t)eax;
 }

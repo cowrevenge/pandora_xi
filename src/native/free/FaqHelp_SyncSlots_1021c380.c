@@ -20,7 +20,7 @@ uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_20;
     uint32_t loc_24;
     uint32_t loc_4;

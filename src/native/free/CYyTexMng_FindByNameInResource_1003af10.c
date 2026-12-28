@@ -141,7 +141,7 @@ E_1003af7a:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t2 = (TexMgr_GetField8(xi_ld32(pnx_sp0 + (-4)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (TexMgr_GetField8(xi_ld32(pnx_sp0 + (-4)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t2) + (0)) == 0u)
     {

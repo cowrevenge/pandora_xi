@@ -18,7 +18,7 @@
 extern void KzModelHd_SendTexture(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define KzModelHd_SendTexture(sp, ...) (KzModelHd_SendTexture)(__VA_ARGS__)
 #endif
-uint32_t KzObject_GetElem(struct o_1002c400_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t KzObject_GetElem(struct o_1002c400_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -63,7 +63,7 @@ uint32_t KzObject_GetElem(struct o_1002c400_0 *self, uintptr_t arg1, uintptr_t a
     uintptr_t t1;
     uintptr_t t10;
     uint32_t t11;
-    uint32_t t12;
+    uintptr_t t12;
     uint32_t t2;
     struct o_1002c400_t3 *t3;
     uint32_t t4;
@@ -167,12 +167,12 @@ L_1002c4e5:;
     l_30 = arg3;
     l_34 = arg2;
     *out_eax = (uintptr_t)((struct o_1002c400_t3 **)eax);
-    t12 = ((XI_AT(-56) KzObject_fn_1002a750((void *)(*((struct o_1002c400_t3 **)eax)), (uint32_t)arg2, arg3, edx, out_edx)), 0u);
+    t12 = (XI_AT(-56) KzObject_fn_1002a750((void *)(*((struct o_1002c400_t3 **)eax)), (uint32_t)arg2, arg3, edx, out_edx));
     *out_ebx = l_24;
     *out_esi = l_28;
     *out_edi = l_2c;
-    return (t12 & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
+    return ((uint32_t)t12 & 0xffffff00u) | 1u;
+    return eax;
 }
 
 #undef KzModelHd_SendTexture
@@ -193,4 +193,4 @@ L_1002c4e5:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzObject_GetElem(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a8) KzObject_GetElem((struct o_1002c400_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define KzObject_GetElem(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a8) KzObject_GetElem((struct o_1002c400_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

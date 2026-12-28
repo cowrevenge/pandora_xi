@@ -10,7 +10,7 @@ void menu_shape_sheet_load_step_SjisFontDrawInRectHSpace(uint32_t pnx_entry, uns
     uint32_t pnx_esp = pnx_sp0_src - 0x50u;
 double d31;
     uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;

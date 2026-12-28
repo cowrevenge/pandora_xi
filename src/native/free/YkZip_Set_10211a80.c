@@ -161,7 +161,7 @@ E_10211aca:
         *out_ecx = ecx;
         *out_edx = t6;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb8u);
-        t7 = (ByteSwap_ByteSwap32(t6, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t7 = (ByteSwap_ByteSwap32(t6, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         xi_st32(pnx_sp0 + (-168), (uint32_t)(t7));
@@ -209,7 +209,7 @@ E_10211aca:
         *out_ecx = t25;
         *out_edx = t26;
         pnx_esp = pnx_sp0_src - 0xd0u;
-        t27 = (ByteSwap_ByteSwap32(t26, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t27 = (ByteSwap_ByteSwap32(t26, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t28 = (*out_ecx);
         t29 = (*out_edx);
         xi_st32(pnx_sp0 + (-152), (uint32_t)(t27));
@@ -218,14 +218,14 @@ E_10211aca:
         *out_eax = t30;
         *out_edx = t29;
         pnx_esp = pnx_sp0_src - 0xd4u;
-        t31 = (ByteSwap_ByteSwap32(t30, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t31 = (ByteSwap_ByteSwap32(t30, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t32 = (*out_edx);
         xi_st32(pnx_sp0 + (-148), (uint32_t)(t31));
         t33 = xi_ld32(pnx_sp0 + (-144));
         xi_st32(pnx_sp0 + (-220), (uint32_t)(t33));
         *out_ecx = t33;
         pnx_esp = pnx_sp0_src - 0xd8u;
-        t34 = (ByteSwap_ByteSwap32(t33, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t34 = (ByteSwap_ByteSwap32(t33, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t35 = (*out_ecx);
         t36 = xi_ld32(pnx_sp0 + (-140));
         xi_st32(pnx_sp0 + (-224), (uint32_t)(t36));
@@ -357,14 +357,14 @@ E_10211c1e:
     *out_eax = arg2;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb8u);
-    t49 = (uint32_t)(uintptr_t)((YkZip_checksum((uint32_t)(uintptr_t)(self), arg1, edi, ebx, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t49 = (uint32_t)(uintptr_t)((YkZip_checksum((uint32_t)(uintptr_t)(self), arg1, edi, ebx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t50 = (*out_ecx);
     t51 = (*out_edx);
     xi_st32(pnx_sp0 + (-188), (uint32_t)(ebx));
     xi_st32(pnx_sp0 + (-192), (uint32_t)(arg1));
     *out_edx = t51;
     pnx_esp = pnx_sp0_src - 0xb0u;
-    t52 = (YkWndMapMain_fn_101c8c50(arg1, ebx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t52 = (YkWndMapMain_fn_101c8c50(arg1, ebx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
     t53 = (*out_edx);
     if (xi_ld32(pnx_sp0 + (-152)) == t52)
     {

@@ -18,7 +18,7 @@ uint32_t YmSchedulerTask_YmSchedulerTask_interpret_actor_opcode(struct YmSchedul
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_10;
     uint32_t loc_14;

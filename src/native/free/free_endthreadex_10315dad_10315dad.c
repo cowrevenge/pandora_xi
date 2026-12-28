@@ -12,7 +12,7 @@ void free_endthreadex_10315dad(uint32_t pnx_entry, unsigned char *self, uint32_t
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -85,7 +85,7 @@ E_10315dcc:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4u;
 
-    t7 = (free_freeptd_1031a0b4(XI_CAST(unsigned char *, ecx), esi, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (free_freeptd_1031a0b4(XI_CAST(unsigned char *, ecx), esi, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t8 = (*out_edx);
     eax = t7;
     edx = t8;

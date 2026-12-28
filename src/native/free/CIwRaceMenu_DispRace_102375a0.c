@@ -17,14 +17,14 @@ void CIwRaceMenu_DispRace(uint32_t *param_1, uint32_t param_2, uint32_t in_ebx, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272138420u, in_esi, (pnx_esp - 0x8u), out_edx), 0u);
-      *out_eax = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272138400u, in_esi, (pnx_esp - 0x8u), out_edx), 0u);
-      *out_eax = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272138380u, in_esi, (pnx_esp - 0x8u), out_edx), 0u);
-      *out_eax = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272138360u, in_esi, (pnx_esp - 0x8u), out_edx), 0u);
-      *out_eax = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272138340u, in_esi, (pnx_esp - 0x8u), out_edx), 0u);
-      *out_eax = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272138320u, in_esi, (pnx_esp - 0x8u), out_edx), 0u);
-      *out_eax = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272138300u, in_esi, (pnx_esp - 0x8u), out_edx), 0u);
-      *out_eax = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272138280u, in_esi, (pnx_esp - 0x8u), out_edx), 0u);
+    *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272138420u, in_esi, (pnx_esp - 0x8u), out_edx);
+      *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272138400u, in_esi, (pnx_esp - 0x8u), out_edx);
+      *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272138380u, in_esi, (pnx_esp - 0x8u), out_edx);
+      *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272138360u, in_esi, (pnx_esp - 0x8u), out_edx);
+      *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272138340u, in_esi, (pnx_esp - 0x8u), out_edx);
+      *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272138320u, in_esi, (pnx_esp - 0x8u), out_edx);
+      *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272138300u, in_esi, (pnx_esp - 0x8u), out_edx);
+      *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272138280u, in_esi, (pnx_esp - 0x8u), out_edx);
       switch(param_2) {
       case 0:
         *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272138420u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272138420u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);

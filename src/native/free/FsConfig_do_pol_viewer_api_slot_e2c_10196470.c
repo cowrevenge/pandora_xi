@@ -32,7 +32,7 @@ uintptr_t FsConfig_do_pol_viewer_api_slot_e2c(uint32_t pnx_entry, void *self, ui
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uintptr_t loc_10;
     uint32_t loc_14;
@@ -245,7 +245,7 @@ E_10196470:;
     l_14 = in_edi;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (pol_viewer_api_slot_e2c(((void *)(*out_ecx)), (uint32_t)edx), 0u);
+    t1 = (pol_viewer_api_slot_e2c(((void *)(*out_ecx)), edx), 0u);
     t2 = ((void *)(*out_ecx));
     t3 = (*out_edx);
     eax = t1;

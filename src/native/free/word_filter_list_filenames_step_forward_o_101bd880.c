@@ -1142,7 +1142,7 @@ E_101bde64:
     t67 = xi_ld32(pnx_sp0 + (-16124));
     t68 = xi_ld32(pnx_sp0 + (-16136));
     pnx_esp = pnx_sp0_src - 0x3f1cu;
-    t69 = (word_filter_list_filenames_step_forward_o_shared_step(t66, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t69 = (word_filter_list_filenames_step_forward_o_shared_step(t66, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t70 = (*out_ecx);
     eax = t69;
     ecx = t70;
@@ -1234,7 +1234,7 @@ E_101bdfe4:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x3f18u;
-    t76 = (XiFileManager_XiFileManager_read_members(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t76 = (XiFileManager_XiFileManager_read_members(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t77 = (*out_ecx);
     t78 = (*out_edx);
     eax = t76;

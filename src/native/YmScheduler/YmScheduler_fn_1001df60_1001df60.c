@@ -15,7 +15,7 @@ void YmScheduler_fn_1001df60(uint32_t pnx_entry, struct YmScheduler *self, uint3
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_14;
     uint32_t loc_18;
@@ -75,7 +75,7 @@ E_1001df7f:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-        t6 = (texture_object_ctor(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t6 = (texture_object_ctor(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t7 = (*out_edx);
         if (t6 == 0u)
         {
@@ -108,7 +108,7 @@ E_1001df8c:
             xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));
             *out_eax = (((t8 & 0xffff0000u) | t10) & 0xffffff00u) | 0x20u;
             *out_edx = t11 | 8u;
-            t12 = (TexMgr_Enqueue(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t12 = (TexMgr_Enqueue(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t13 = (*out_edx);
             t14 = (YmResource_YmResource_add_root_ref(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b970u))) + (16)) != 1u)
@@ -124,7 +124,7 @@ E_1001dfe1:
                 *out_eax = eax;
                 *out_edx = edx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-                t15 = (TexObj_CreateAndUpload(esi, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                t15 = (TexObj_CreateAndUpload(esi, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                 t16 = (*out_edx);
                 eax = t15;
                 edx = t16;

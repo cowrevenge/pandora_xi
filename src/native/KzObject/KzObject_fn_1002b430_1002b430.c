@@ -3,12 +3,12 @@
 #include "KzObject_fn_1002b430_1002b430.h"
 #include "KzObject_GetOsmResFile_10029e70.h"
 
-void KzObject_fn_1002b430(struct KzObject *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t KzObject_fn_1002b430(struct KzObject *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -55,5 +55,5 @@ L_1002b455: ;
     }
 L_1002b463: ;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

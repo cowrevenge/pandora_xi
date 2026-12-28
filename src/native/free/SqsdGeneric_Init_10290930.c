@@ -3,11 +3,11 @@
 #include "SqsdGeneric_Init_10290930.h"
 #include "SqrdMaterial_Init_102a33b0.h"
 
-void SqsdGeneric_Init(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t SqsdGeneric_Init(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edi;
     uint32_t edx;
     uint32_t esi;
@@ -65,6 +65,6 @@ L_102909ec: ;
     arg_0x4 = (uint32_t)(eax + 0x14u);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
-    SqrdMaterial_Init(XI_CAST(uint32_t *, 0u)); return;
-    return;
+    SqrdMaterial_Init(XI_CAST(uint32_t *, 0u)); return (uint32_t)(eax);
+    return 0u;
 }

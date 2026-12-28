@@ -39,7 +39,7 @@ void game_do_std_do_std_do_std_Xran_c_step_game_do_std_Xran_b(uint32_t pnx_entry
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = (uint32_t)in_esi;
     int64_t q1;
     uintptr_t t10;
     uint32_t t11;
@@ -47,7 +47,7 @@ void game_do_std_do_std_do_std_Xran_c_step_game_do_std_Xran_b(uint32_t pnx_entry
     uint32_t t13;
     uint32_t t14;
     uint32_t t15;
-    struct o_10003710_v50 *t16;
+    struct o_10003710_v53 *t16;
     struct o_10003710_t3 *t17;
     uint32_t t18;
     uint32_t t2;
@@ -497,7 +497,7 @@ E_10256ad0:;
         *out_eax = eax;
         t3 = ((struct o_1000b3f0_v38 *)(XI_AT(-24) Allocator_Generic(XI_ROOM((uint32_t)eax * 0x1cu), out_eax, out_ecx, out_edx)));
         t4 = (*out_edx);
-        ((struct o_1002c800_v8 *)ebp)->f_4 = (uintptr_t)t3;
+        ((struct o_1002c800_v10 *)ebp)->f_4 = (uintptr_t)t3;
         t5 = arg2->f_8;
         t6 = arg2->f_4;
         t7 = arg2->f_8;
@@ -519,18 +519,18 @@ E_10256ad0:;
         {
         E_10256b40:;
             *out_edx = edx;
-            t8 = ((uint32_t)game_do_std_Xran_b(-24, 0x0u, (uintptr_t)((struct o_10256ad0_v208 *)edi), (uintptr_t)((struct o_10256ad0_v208 *)ebx), in_af, in_cf, in_df, ebp, (uintptr_t)((struct o_10256ad0_v208 *)ebx), (uintptr_t)((struct o_10256ad0_v208 *)edi), (*out_edx), (uint32_t)esi, in_of, in_pf, in_sf, in_zf, ebp, (uintptr_t)((struct o_10256ad0_v208 *)ebx), (uintptr_t)((struct o_10256ad0_v208 *)edi), (uint32_t)esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t8 = ((uint32_t)game_do_std_Xran_b(-24, 0x0u, (uintptr_t)((struct o_10256ad0_v209 *)edi), (uintptr_t)((struct o_10256ad0_v209 *)ebx), in_af, in_cf, in_df, ebp, (uintptr_t)((struct o_10256ad0_v209 *)ebx), (uintptr_t)((struct o_10256ad0_v209 *)edi), (*out_edx), (uint32_t)esi, in_of, in_pf, in_sf, in_zf, ebp, (uintptr_t)((struct o_10256ad0_v209 *)ebx), (uintptr_t)((struct o_10256ad0_v209 *)edi), (uint32_t)esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t9 = (*out_ecx);
             t10 = (*out_edx);
-            t11 = ((struct o_10256ad0_v208 *)ebx)->f_10;
-            ((struct o_10256ad0_v208 *)edi)->f_10 = (uint16_t)((uint16_t)t11);
-            ((struct o_10256ad0_v208 *)edi)->f_12 = (uint16_t)((struct o_10256ad0_v208 *)ebx)->f_12;
-            t12 = ((struct o_10256ad0_v208 *)ebx)->f_14;
-            ((struct o_10256ad0_v208 *)edi)->f_14 = (uint16_t)((uint16_t)t12);
-            t13 = ((struct o_10256ad0_v208 *)ebx)->f_16;
-            ((struct o_10256ad0_v208 *)edi)->f_16 = (uint16_t)((uint16_t)t13);
-            t14 = ((struct o_10256ad0_v208 *)ebx)->f_18;
-            ((struct o_10256ad0_v208 *)edi)->f_18 = t14;
+            t11 = ((struct o_10256ad0_v209 *)ebx)->f_10;
+            ((struct o_10256ad0_v209 *)edi)->f_10 = (uint16_t)((uint16_t)t11);
+            ((struct o_10256ad0_v209 *)edi)->f_12 = (uint16_t)((struct o_10256ad0_v209 *)ebx)->f_12;
+            t12 = ((struct o_10256ad0_v209 *)ebx)->f_14;
+            ((struct o_10256ad0_v209 *)edi)->f_14 = (uint16_t)((uint16_t)t12);
+            t13 = ((struct o_10256ad0_v209 *)ebx)->f_16;
+            ((struct o_10256ad0_v209 *)edi)->f_16 = (uint16_t)((uint16_t)t13);
+            t14 = ((struct o_10256ad0_v209 *)ebx)->f_18;
+            ((struct o_10256ad0_v209 *)edi)->f_18 = t14;
             eax = ((t8 | t11) & 0xffff0000u) | t13;
             ecx = arg_0x4;
             edx = ((uint32_t)t10 & 0xffff0000u) | t12;
@@ -545,10 +545,10 @@ E_10256ad0:;
         edi = (uint32_t)edi + 0x1cu;
     L_10256b7c:;
     E_10256b7c:;
-        ((struct o_10256ad0_v260 *)ebp)->f_8 = edi;
-        ((struct o_10256ad0_v260 *)ebp)->f_c = edi;
+        ((struct o_10256ad0_v261 *)ebp)->f_8 = edi;
+        ((struct o_10256ad0_v261 *)ebp)->f_c = edi;
         t15 = arg2->f_10;
-        ((struct o_10256ad0_v260 *)ebp)->f_10 = (uint8_t)((uint8_t)t15);
+        ((struct o_10256ad0_v261 *)ebp)->f_10 = (uint8_t)((uint8_t)t15);
         if (arg2->f_14 != 0)
         {
             ecx = arg2->f_14;
@@ -571,8 +571,8 @@ E_10256ad0:;
         }
     E_10256ba1:;
         *out_eax = (uint32_t)eax << 2u;
-        t16 = ((struct o_10003710_v50 *)(XI_AT(-24) Allocator_Generic(XI_ROOM((uint32_t)eax << 2u), out_eax, out_ecx, out_edx)));
-        ((struct o_10256ad0_v279 *)ebp)->f_14 = (uintptr_t)t16;
+        t16 = ((struct o_10003710_v53 *)(XI_AT(-24) Allocator_Generic(XI_ROOM((uint32_t)eax << 2u), out_eax, out_ecx, out_edx)));
+        ((struct o_10256ad0_v280 *)ebp)->f_14 = (uintptr_t)t16;
         if (arg2->f_14 == arg2->f_18)
         {
             eax = (uintptr_t)t16;
@@ -600,9 +600,9 @@ E_10256ad0:;
         ecx = (uint32_t)ecx + 4u;
     L_10256bcc:;
     E_10256bcc:;
-        ((struct o_10256ad0_v297 *)ebp)->f_18 = eax;
-        ((struct o_10256ad0_v297 *)ebp)->f_1c = eax;
-        ((struct o_10256ad0_v297 *)ebp)->f_20 = (uint8_t)arg2->f_20;
+        ((struct o_10256ad0_v298 *)ebp)->f_18 = eax;
+        ((struct o_10256ad0_v298 *)ebp)->f_1c = eax;
+        ((struct o_10256ad0_v298 *)ebp)->f_20 = (uint8_t)arg2->f_20;
         if (arg2->f_24 != 0)
         {
             ecx = arg2->f_24;
@@ -624,7 +624,7 @@ E_10256ad0:;
     E_10256bf3:;
         *out_eax = eax;
         t17 = ((struct o_10003710_t3 *)(XI_AT(-16) Allocator_Generic(XI_ROOM((uint32_t)eax * 8u), out_eax, out_ecx, out_edx)));
-        ((struct o_10256ad0_v311 *)ebp)->f_24 = (uintptr_t)t17;
+        ((struct o_10256ad0_v312 *)ebp)->f_24 = (uintptr_t)t17;
         if (arg2->f_24 == arg2->f_28)
         {
             eax = (uintptr_t)t17;
@@ -652,8 +652,8 @@ E_10256ad0:;
         eax = (uint32_t)eax + 8u;
     L_10256c28:;
     E_10256c28:;
-        ((struct o_10256ad0_v330 *)ebp)->f_28 = eax;
-        ((struct o_10256ad0_v330 *)ebp)->f_2c = eax;
+        ((struct o_10256ad0_v331 *)ebp)->f_28 = eax;
+        ((struct o_10256ad0_v331 *)ebp)->f_2c = eax;
     }
 E_10256c2f:;
     *out_ebx = in_ebx;

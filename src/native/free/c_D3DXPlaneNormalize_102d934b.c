@@ -3,7 +3,7 @@
 #include "c_D3DXPlaneNormalize_102d934b.h"
 #include "WithinEpsilon_102d6203.h"
 
-void c_D3DXPlaneNormalize(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t c_D3DXPlaneNormalize(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -16,7 +16,7 @@ double d1;
     double d5;
     double d8;
     double d9;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t edi;
     uint32_t edx;
     uint32_t esi;
@@ -82,5 +82,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
         }
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

@@ -3,11 +3,11 @@
 #include "CTkMenuWind_CTkMenuWind_send_trade_reply_10140850.h"
 #include "CTkInputCtrl_fn_10157780_10157780.h"
 
-void CTkMenuWind_CTkMenuWind_send_trade_reply(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7)
+uint32_t CTkMenuWind_CTkMenuWind_send_trade_reply(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t t1;
 ;
     if ((int32_t)arg_0x4 < 0)
@@ -26,6 +26,5 @@ uint32_t eax;
     t1 = (XI_GLOBAL(uint32_t, 0x1057876cu));
     arg_0x6 = (uint32_t)(0u);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu);
-    (CTkInputCtrl_fn_10157780(XI_CAST(struct CTkInputCtrl *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 1u), 0u);
-    return;
+    return (uint32_t)(CTkInputCtrl_fn_10157780(XI_CAST(struct CTkInputCtrl *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 1u));
 }

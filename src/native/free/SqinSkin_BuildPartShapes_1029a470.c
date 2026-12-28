@@ -23,11 +23,11 @@ void SqinSkin_BuildPartShapes(uint32_t pnx_entry, unsigned char *self, uint32_t 
 uint32_t af;
     uint32_t cf;
     uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_94;
     uint32_t loc_98;
     uint32_t loc_9c;

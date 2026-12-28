@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_png_info_destroy_102f2146.h"
 
-uint32_t D3DX_png_info_destroy(uint32_t param_1, struct o_10003710_v50 *param_2, uint32_t edx, uintptr_t *out_ecx)
+uint32_t D3DX_png_info_destroy(uint32_t param_1, struct o_10003710_v53 *param_2, uint32_t edx, uintptr_t *out_ecx)
 {
     (void)param_1;
     uintptr_t dest = (uintptr_t)param_2;
@@ -17,4 +17,4 @@ uint32_t D3DX_png_info_destroy(uint32_t param_1, struct o_10003710_v50 *param_2,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_info_destroy(a0, a1, a2, a3) D3DX_png_info_destroy((a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define D3DX_png_info_destroy(a0, a1, a2, a3) D3DX_png_info_destroy((a0), (struct o_10003710_v53 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))

@@ -4,7 +4,7 @@
 #include "CTkMenuCtrlData_RePosition_10119110.h"
 #include "CTkMenuMng_fn_101602f0_101602f0.h"
 
-void CTkItemInfo_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t CTkItemInfo_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -16,7 +16,7 @@ void CTkItemInfo_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ebp, 
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t loc_4;
     uint32_t loc_8;
@@ -49,7 +49,7 @@ uint32_t eax;
     case 0x1013e61bu: goto L_1013e61b;
     default: XI_TRAP(0x1013e5a7u, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_1013e5ae: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x82u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0xf0u));
@@ -77,8 +77,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t10));
     t11 = xi_ld32(self + (8));
     xi_st16(self + (882), (uint16_t)((uint16_t)t9));
-    (CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, t11), t10, t9, t9, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
-    return;
+    return (uint32_t)((CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, t11), t10, t9, t9, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax));
 L_1013e5ca: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x82u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0xf0u));

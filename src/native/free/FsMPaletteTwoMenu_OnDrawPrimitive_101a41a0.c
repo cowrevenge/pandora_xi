@@ -23,11 +23,11 @@ void FsMPaletteTwoMenu_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, 
 unsigned af;
     unsigned cf;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_18;
     uint32_t loc_1c;
     uint32_t loc_20;
@@ -170,7 +170,7 @@ E_101a41fb:
             t11 = xi_ld32(self + (32));
             t12 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (32))) + (7608));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-            t13 = (TextInputFiles_GetEntryPtr(t11, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t13 = (TextInputFiles_GetEntryPtr(t11, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t14 = (*out_ecx);
             xi_st32(pnx_sp0 + (-48), (uint32_t)(t13));
             t15 = (uint32_t)((int32_t)(t12 - (uint32_t)((int32_t)t12 >> 0x1fu)) >> 1u);
@@ -282,7 +282,7 @@ E_101a42e3:
                         xi_st32(pnx_sp0 + (-48), (uint32_t)(ebx));
                         t24 = xi_ld32(pnx_sp0 + (-12));
                         t25 = xi_ld32(pnx_sp0 + (-16));
-                        t26 = (macro_palette_key_char_is_valid(ebx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                        t26 = (macro_palette_key_char_is_valid(ebx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                         if ((uint8_t)t26 == 0u)
                         {
                             esi = (uint32_t)(int16_t)(t24 - t25);
@@ -306,7 +306,7 @@ E_101a435e:
                             *out_edx = xi_ld32(pnx_sp0 + (-28));
                             t36 = xi_ld32(pnx_sp0 + (-28));
                     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-                            t37 = (draw_string_with_gaiji_shapes(t33, t35, t34, ebx, t33, esi, 1u, edx, esi, of, pf, sf, zf, 0u, ebx, edi, esi, (pnx_esp - 0x1cu), t35, t34, ebx, t33, esi, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                            t37 = (draw_string_with_gaiji_shapes(t33, t35, t34, ebx, t33, esi, 1u, edx, esi, of, pf, sf, zf, 0u, ebx, edi, esi, (pnx_esp - 0x1cu), t35, t34, ebx, t33, esi, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                             t38 = (*out_edx);
                             eax = t37;
                             edx = t38;

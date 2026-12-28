@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void OtLink_RelinkEntries(unsigned char *self);
+uint32_t OtLink_RelinkEntries(unsigned char *self);

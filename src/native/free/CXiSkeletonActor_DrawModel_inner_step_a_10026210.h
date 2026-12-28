@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CXiSkeletonActor_DrawModel_inner_step_a(uint32_t param_1, struct o_10003710_v50 *param_2, uint32_t param_3, uint32_t param_4);
+void CXiSkeletonActor_DrawModel_inner_step_a(uint32_t param_1, struct o_10003710_v53 *param_2, uint32_t param_3, uint32_t param_4);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CXiSkeletonActor_DrawModel_inner_step_a(a0, a1, a2, a3) CXiSkeletonActor_DrawModel_inner_step_a((a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2), (a3))
+#define CXiSkeletonActor_DrawModel_inner_step_a(a0, a1, a2, a3) CXiSkeletonActor_DrawModel_inner_step_a((a0), (struct o_10003710_v53 *)(uintptr_t)(a1), (a2), (a3))
 #endif

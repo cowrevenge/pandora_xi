@@ -30,12 +30,12 @@ double d13;
     double d6;
     double d9;
     uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     double loc_18_f;
     double loc_20_f;
     uint32_t loc_34;
@@ -143,7 +143,7 @@ E_1003ec10:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
 
-    t7 = (CAcc_fn_10009e00(t5, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t7 = (CAcc_fn_10009e00(t5, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t8 = (*out_edx);
     eax = t7;
     edx = t8;
@@ -155,7 +155,7 @@ E_1003ec3b:
     t10 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
 
-    t11 = (CAcc_fn_10009e00(xi_ld32(XI_PTR(unsigned char *, t10) + (3528)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t11 = (CAcc_fn_10009e00(xi_ld32(XI_PTR(unsigned char *, t10) + (3528)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t12 = (*out_edx);
     eax = t11;
     edx = t12;
@@ -303,7 +303,7 @@ E_1003ed7c:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
 
-        t35 = (texture_find_by_name(XI_CAST(unsigned char *, esi + 0x38u), 0u, 0u, 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), eax, edi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t35 = (texture_find_by_name(XI_CAST(unsigned char *, esi + 0x38u), 0u, 0u, 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), eax, edi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t36 = (*out_ecx);
         t37 = (*out_edx);
         eax = t35;
@@ -349,7 +349,7 @@ E_1003edbe:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
 
-        t43 = (CMoDistMorphElem_do_Insert(0u, XI_CAST(unsigned char *, 0x1047b9acu), 0x10352180u, 0x103520a8u, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0xcu), 0x10352180u, 0x103520a8u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t43 = (CMoDistMorphElem_do_Insert(0u, XI_CAST(unsigned char *, 0x1047b9acu), 0x10352180u, 0x103520a8u, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0xcu), 0x10352180u, 0x103520a8u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t44 = (*out_edx);
         eax = t43;
         edx = t44;

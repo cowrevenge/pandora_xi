@@ -26,7 +26,7 @@ extern uintptr_t cmd_query_player_by_name(uintptr_t, uintptr_t, uintptr_t, uintp
 extern void YkWndBlackMain_YkWndBlackMain_OpenBlack(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define YkWndBlackMain_YkWndBlackMain_OpenBlack(sp, ...) (YkWndBlackMain_YkWndBlackMain_OpenBlack)(__VA_ARGS__)
 #endif
-uint32_t cmd_blacklist(uint32_t arg3, uint32_t in_df, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t cmd_blacklist(uint32_t arg3, uint32_t in_df, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -35,7 +35,7 @@ uint32_t cmd_blacklist(uint32_t arg3, uint32_t in_df, uint32_t in_edx, uintptr_t
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uint32_t of;
     uint32_t pf;
@@ -141,7 +141,7 @@ L_1007c701:;
     return arg3;
 L_1007c72b:;
     *out_edx = in_edx;
-    (YkWndBlackMain_YkWndBlackMain_OpenBlack(-12, (uintptr_t)g_10663494, 0u, 0u, edi, (uint32_t)edx, esi, zf, out_ecx, out_edx), 0u);
+    (YkWndBlackMain_YkWndBlackMain_OpenBlack(-12, (uintptr_t)g_10663494, 0u, 0u, edi, edx, esi, zf, out_ecx, out_edx), 0u);
     t7 = (*out_edx);
     edx = t7;
 L_1007c736:;
@@ -154,4 +154,4 @@ L_1007c736:;
 #undef YkWndBlackMain_YkWndBlackMain_OpenBlack
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmd_blacklist(a0, a1, a2, a3, a4, a5) (XI_SP(a3) cmd_blacklist((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define cmd_blacklist(a0, a1, a2, a3, a4, a5) (XI_SP(a3) cmd_blacklist((a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

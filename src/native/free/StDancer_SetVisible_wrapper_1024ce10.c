@@ -3,7 +3,7 @@
 #include "StDancer_SetVisible_wrapper_1024ce10.h"
 #include "StAvatar_SetActive_10251640.h"
 
-void StDancer_SetVisible_wrapper(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t StDancer_SetVisible_wrapper(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -15,7 +15,6 @@ void StDancer_SetVisible_wrapper(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (StAvatar_SetActive(XI_CAST(uint32_t *, (*out_ecx)), 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
-      return;
+    return (uint32_t)((StAvatar_SetActive(XI_CAST(uint32_t *, (*out_ecx)), 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax));
 /* COW_LIFTED END */
 }

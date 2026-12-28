@@ -19,7 +19,7 @@ void XiFileManager_getSaveDataFileSize(uintptr_t param_1, uintptr_t param_2, uin
     XI_ENTER
     *out_eax = param_3;
     *out_edx = param_2;
-    *out_eax = ((uint32_t)TextInputFiles_GetFileSizeByName(-16, (uintptr_t)((struct o_101c2030_3 *)(*out_ecx)), (*out_edx), (*out_eax), 0u, 0u, 0u, 0u, 0u, out_eax, out_edx));
+    *out_eax = TextInputFiles_GetFileSizeByName(-16, (uintptr_t)((struct o_101c2030_3 *)(*out_ecx)), (*out_edx), (*out_eax), 0u, 0u, 0u, 0u, 0u, out_eax, out_edx);
     return;
 }
 

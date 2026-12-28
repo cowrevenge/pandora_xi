@@ -3,12 +3,12 @@
 #include "ConquestPointsMenuSubB_wraps_SetHelpString_101e6c60.h"
 #include "CTkHelp_SetHelpString_1013a320.h"
 
-void ConquestPointsMenuSubB_wraps_SetHelpString(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t ConquestPointsMenuSubB_wraps_SetHelpString(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
@@ -30,5 +30,5 @@ L_101e6c80: ;
         esi = esi - 1u;
         goto L_101e6c80;
     }
-    return;
+    return (uint32_t)(eax);
 }

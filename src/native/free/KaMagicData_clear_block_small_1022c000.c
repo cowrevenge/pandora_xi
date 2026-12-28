@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "KaMagicData_clear_block_small_1022c000.h"
 
-void KaMagicData_clear_block_small(uint32_t arg1, struct o_1022c000_1 *arg2, uint32_t in_df)
+uint32_t KaMagicData_clear_block_small(uint32_t arg1, struct o_1022c000_1 *arg2, uint32_t in_df)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ecx;
     uintptr_t edi;
     if (arg1 != 0u)
@@ -31,7 +31,7 @@ L_1022c01e:;
         ecx--;
     }
 L_1022c027:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

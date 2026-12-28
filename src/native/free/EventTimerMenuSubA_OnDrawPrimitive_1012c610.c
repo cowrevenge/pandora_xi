@@ -4,7 +4,7 @@
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "EventTimerMenuSubA_OnDrawPrimitive_step_ntGameTimeDiff_1012c660.h"
 
-void EventTimerMenuSubA_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t EventTimerMenuSubA_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -16,7 +16,7 @@ void EventTimerMenuSubA_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, ui
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -56,5 +56,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
         edx = t6;
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

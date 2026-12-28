@@ -5,7 +5,7 @@
 #include "Mem_AllocObject_10028640.h"
 #include "YmFreeMem_prefixed_10028700.h"
 
-void VCalibrate2_es_anmo_step_AllocObject(uint32_t pnx_entry, uintptr_t self, uint32_t in_df, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, struct o_10003710_v50 *machine_ebp, struct o_10003710_v50 *machine_ebx, struct o_10186b80_10 *machine_edi, uint32_t machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void VCalibrate2_es_anmo_step_AllocObject(uint32_t pnx_entry, uintptr_t self, uint32_t in_df, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, struct o_10003710_v53 *machine_ebp, struct o_10003710_v53 *machine_ebx, struct o_10186b80_10 *machine_edi, uint32_t machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -28,13 +28,13 @@ void VCalibrate2_es_anmo_step_AllocObject(uint32_t pnx_entry, uintptr_t self, ui
     uintptr_t esi;
     uint32_t t1;
     struct o_10186b80_13 *t2;
-    struct o_10003710_v50 *t3;
+    struct o_10003710_v53 *t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
     uintptr_t t8;
-    struct o_10003710_v50 *t9;
+    struct o_10003710_v53 *t9;
     switch (pnx_entry)
     {
         case 1:
@@ -373,7 +373,7 @@ E_10186b80:;
         eax = t1;
         edi = (uintptr_t)t2;
     E_10186b9a:;
-        t3 = ((struct o_10003710_v50 *)(XI_AT(-24) Mem_AllocObject(self, ((uint32_t)eax) << 2u, 4u, in_edx, out_ecx, out_edx)));
+        t3 = ((struct o_10003710_v53 *)(XI_AT(-24) Mem_AllocObject(self, ((uint32_t)eax) << 2u, 4u, in_edx, out_ecx, out_edx)));
         t4 = ((struct o_10186b80_v148 *)edi)->f_28;
         t5 = ((struct o_10186b80_v148 *)edi)->f_24;
         arg_0x4 = 0u;
@@ -413,7 +413,7 @@ E_10186b80:;
         L_10186bff:;
         E_10186bff:;
             t6 = (uint32_t)arg_0x4 + 1u;
-            t7 = ((struct o_100722c0_v229 *)edi)->f_24;
+            t7 = ((struct o_100722c0_v231 *)edi)->f_24;
             t8 = arg_0x4;
             arg_0x4 = t6;
             if (((int32_t)((uint32_t)t8 + 1u)) < ((int32_t)t7))
@@ -431,9 +431,9 @@ E_10186b80:;
         {
         E_10186c1d:;
             *out_eax = (uint32_t)eax;
-            t9 = ((struct o_10003710_v50 *)(XI_AT(-20) Allocator_Generic(XI_ROOM((uint32_t)ecx * 4u), out_eax, out_ecx, out_edx)));
+            t9 = ((struct o_10003710_v53 *)(XI_AT(-20) Allocator_Generic(XI_ROOM((uint32_t)ecx * 4u), out_eax, out_ecx, out_edx)));
             ((struct o_10186b80_v175 *)edi)->f_6c = (uintptr_t)t9;
-            esi = (uintptr_t)((struct o_10003710_v50 *)ebx);
+            esi = (uintptr_t)((struct o_10003710_v53 *)ebx);
             edi = (uintptr_t)t9;
             ecx = ((uint32_t)ecx * 4u) >> 2u;
             while ((uint32_t)ecx)
@@ -511,4 +511,4 @@ E_10186bfb:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define VCalibrate2_es_anmo_step_AllocObject(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a12) VCalibrate2_es_anmo_step_AllocObject(((a0) == 0x10186b9au ? 1u : (a0) == 0x10186bbau ? 2u : (a0) == 0x10186bc1u ? 3u : (a0) == 0x10186bc8u ? 4u : (a0) == 0x10186bcfu ? 5u : (a0) == 0x10186bd3u ? 6u : (a0) == 0x10186bdcu ? 7u : (a0) == 0x10186be2u ? 8u : (a0) == 0x10186be8u ? 9u : (a0) == 0x10186bedu ? 10u : (a0) == 0x10186bf2u ? 11u : (a0) == 0x10186bf7u ? 12u : (a0) == 0x10186bfbu ? 13u : (a0) == 0x10186bffu ? 14u : (a0) == 0x10186c15u ? 15u : (a0) == 0x10186c16u ? 16u : (a0) == 0x10186c1du ? 17u : (a0) == 0x10186c44u ? 18u : (a0) == 0x10186c48u ? 19u : (a0) == 0x10186c51u ? 20u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (struct o_10003710_v50 *)(uintptr_t)(a8), (struct o_10003710_v50 *)(uintptr_t)(a9), (struct o_10186b80_10 *)(uintptr_t)(a10), (a11), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define VCalibrate2_es_anmo_step_AllocObject(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a12) VCalibrate2_es_anmo_step_AllocObject(((a0) == 0x10186b9au ? 1u : (a0) == 0x10186bbau ? 2u : (a0) == 0x10186bc1u ? 3u : (a0) == 0x10186bc8u ? 4u : (a0) == 0x10186bcfu ? 5u : (a0) == 0x10186bd3u ? 6u : (a0) == 0x10186bdcu ? 7u : (a0) == 0x10186be2u ? 8u : (a0) == 0x10186be8u ? 9u : (a0) == 0x10186bedu ? 10u : (a0) == 0x10186bf2u ? 11u : (a0) == 0x10186bf7u ? 12u : (a0) == 0x10186bfbu ? 13u : (a0) == 0x10186bffu ? 14u : (a0) == 0x10186c15u ? 15u : (a0) == 0x10186c16u ? 16u : (a0) == 0x10186c1du ? 17u : (a0) == 0x10186c44u ? 18u : (a0) == 0x10186c48u ? 19u : (a0) == 0x10186c51u ? 20u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (struct o_10003710_v53 *)(uintptr_t)(a8), (struct o_10003710_v53 *)(uintptr_t)(a9), (struct o_10186b80_10 *)(uintptr_t)(a10), (a11), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))

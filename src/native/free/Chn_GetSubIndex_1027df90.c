@@ -10,7 +10,7 @@ void Chn_GetSubIndex(struct o_1027df90_0 *param_1, uintptr_t *out_eax)
     piVar1 = param_1->a_0[0].f_b4;
     if (piVar1 != 0)
     {
-        if ((piVar1->f_0 != 0x50001) && (piVar1->f_0 != 0x50003))
+        if ((piVar1->a_0[0].f_0 != 0x50001) && (piVar1->a_0[0].f_0 != 0x50003))
         {
             *out_eax = -1;
             return;

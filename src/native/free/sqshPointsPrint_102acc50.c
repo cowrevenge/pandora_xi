@@ -34,9 +34,9 @@ void sqshPointsPrint(void *self, struct o_102acc50_1 *arg1, uintptr_t arg2, uint
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;

@@ -8,7 +8,7 @@ void menu_iteminfo_fn_1013c130(struct o_1013c130_0 *self, uint32_t in_eax, uint3
 {
     XI_ENTER
     uint32_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uint32_t t1;
     uint32_t t10;

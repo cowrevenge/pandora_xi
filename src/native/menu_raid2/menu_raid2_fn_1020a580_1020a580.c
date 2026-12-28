@@ -9,10 +9,10 @@ void menu_raid2_fn_1020a580(uint32_t pnx_entry, struct menu_raid2 *self, uint32_
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     ;
@@ -111,7 +111,7 @@ E_1020a5e0:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t1 = (menu_roomlist_fn_101f6c70(XI_PTRP(struct menu_roomlist *, self), arg1, arg2, 0u, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (menu_roomlist_fn_101f6c70(XI_PTRP(struct menu_roomlist *, self), arg1, arg2, 0u, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

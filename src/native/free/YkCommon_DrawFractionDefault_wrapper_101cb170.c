@@ -15,8 +15,8 @@ void YkCommon_DrawFractionDefault_wrapper(uintptr_t param_1, uintptr_t param_2, 
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    struct o_n8854 **piVar1;
-    piVar1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n8854 **)pnx_callee_eax));
+    struct o_n8912 **piVar1;
+    piVar1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n8912 **)pnx_callee_eax));
     ((XI_AT(-28) YkCommon_DrawFractionDefault(param_1, param_2, (*piVar1)->f_188, (*piVar1)->f_9c, param_3, 0, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
     return;
 }

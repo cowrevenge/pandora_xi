@@ -29,7 +29,7 @@ uint32_t CTkMoney_CTkMoney_OnUpdatePrimitive(struct o_101408a0_0 *self, uint32_t
     }
     uintptr_t arg = (uintptr_t)(&self->p_14);
     struct o_1012aa30_3 *new_ecx = self->f_8;
-    *out_eax = (CTkMenuCtrlData_GetWindowLocate(-8, (uintptr_t)new_ecx, arg, 0u, arg, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx), 0u);
+    *out_eax = (CTkMenuCtrlData_GetWindowLocate(-8, (uintptr_t)new_ecx, arg, 0u, arg, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     *out_edx = final_edx;
     return final_eax;
     return 0u;

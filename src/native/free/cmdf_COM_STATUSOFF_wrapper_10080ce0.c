@@ -6,7 +6,7 @@
 
 uint32_t cmdf_COM_STATUSOFF_wrapper(uint32_t eax, uint32_t ecx, uintptr_t *out_eax)
 {
-    *out_eax = (AbilitySortMenuSubI_OnDestroyPrimitive_get_global_helper(out_eax), 0u);
+    *out_eax = (AbilitySortMenuSubI_OnDestroyPrimitive_get_global_helper(out_eax), (uint32_t)(*out_eax));
     *out_eax = (uint32_t)(*out_eax) & (0xFFBFu);
     *out_eax = (cmdf_COM_STATUSOFF((uint32_t)((uint16_t)((uint32_t)(*out_eax)))), 0u);
     return (uint32_t)(*out_eax);

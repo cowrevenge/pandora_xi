@@ -33,7 +33,7 @@ void SqhiNode_logic_routine(struct o_102920b0_0 *arg1, uintptr_t arg2, uint32_t 
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;

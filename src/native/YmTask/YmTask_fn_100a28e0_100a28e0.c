@@ -3,12 +3,12 @@
 #include "YmTask_fn_100a28e0_100a28e0.h"
 #include "YmTask_fn_100a2b70_100a2b70.h"
 
-void YmTask_fn_100a28e0(struct YmTask *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_edx)
+uint32_t YmTask_fn_100a28e0(struct YmTask *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -71,7 +71,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     self->field_0x6c = (void *)(uintptr_t)(t2 + t3);
 ;
     *out_ebx = in_ebx;
-    return;
+    return (uint32_t)(eax);
 L_100a2958: ;
     self->field_0x58 = (uint8_t)((uint8_t)ecx);
 ;
@@ -116,5 +116,5 @@ L_100a2958: ;
 ;
 L_100a29a4: ;
     *out_ebx = in_ebx;
-    return;
+    return (uint32_t)(eax);
 }

@@ -13,7 +13,7 @@ void D3DX_jinit_d_main_controller(uint32_t pnx_entry, unsigned char *self, uint3
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
@@ -114,7 +114,7 @@ E_10302ea0:
 E_10302eaf:
         *out_esi = esi;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        *out_eax = (D3DX_alloc_funny_pointers(0u, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (D3DX_alloc_funny_pointers(0u, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t11 = (*out_edx);
         t12 = xi_ld32(XI_PTR(unsigned char *, esi) + (276)) + 2u;
         arg_0x8 = (uint32_t)(t12);

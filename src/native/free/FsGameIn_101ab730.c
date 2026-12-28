@@ -6,13 +6,13 @@
 #include "TextInputFiles_BuildSlotLinks_101a8410.h"
 #include "TextInputFiles_NoOpC_101aff30.h"
 
-void FsGameIn(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t FsGameIn(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -56,5 +56,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         (TextInputFiles_BuildSlotLinks(ecx, 0xffffffffu, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
-    return;
+    return (uint32_t)(eax);
 }

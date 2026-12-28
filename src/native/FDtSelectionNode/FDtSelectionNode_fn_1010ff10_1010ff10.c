@@ -195,7 +195,7 @@ E_1010ffaa:
         *out_ebp = (uint32_t)(uintptr_t)(self);
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t14 = (FDtHistPathIter_wraps_free_a(XI_CAST(unsigned char *, esi), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t14 = (FDtHistPathIter_wraps_free_a(XI_CAST(unsigned char *, esi), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t15 = (*out_ecx);
         t16 = (*out_edx);
         *out_ecx = t15;
@@ -236,7 +236,7 @@ E_1010ffd7:
         *out_ebp = (uint32_t)(uintptr_t)(self);
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t22 = (FDtHistPathIter_wraps_free_a(XI_CAST(unsigned char *, edi), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t22 = (FDtHistPathIter_wraps_free_a(XI_CAST(unsigned char *, edi), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t23 = (*out_ecx);
         t24 = (*out_edx);
         *out_ecx = t23;

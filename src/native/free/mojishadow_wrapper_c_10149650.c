@@ -10,7 +10,7 @@ uint32_t mojishadow_wrapper_c(uintptr_t arg5, uint32_t arg1, uintptr_t arg2, uin
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;

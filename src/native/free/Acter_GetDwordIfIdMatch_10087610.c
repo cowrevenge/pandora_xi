@@ -1,8 +1,14 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10087610 */
 #define XI_TYPED
 #include "Acter_GetDwordIfIdMatch_10087610.h"
-#include "Acter_IsIdMatchGlobal_100875d0.h"
 
+/* not converted yet: Acter_IsIdMatchGlobal */
+#ifdef XI_JUDGE32
+#include "Acter_IsIdMatchGlobal_100875d0.h"
+#define Acter_IsIdMatchGlobal(a0, a1, a2) (Acter_IsIdMatchGlobal)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
+#else
+extern void Acter_IsIdMatchGlobal(uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
 void Acter_GetDwordIfIdMatch(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
@@ -13,6 +19,8 @@ void Acter_GetDwordIfIdMatch(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *
     *out_eax = (uint32_t)((-((uint32_t)(cVar1 != '\0'))) & g_10482f34);
     return;
 }
+
+#undef Acter_IsIdMatchGlobal
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define Acter_GetDwordIfIdMatch(a0, a1, a2) Acter_GetDwordIfIdMatch((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

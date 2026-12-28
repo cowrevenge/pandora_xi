@@ -9,10 +9,10 @@ void CTkMenuData_dtor_shared_step(uintptr_t param_1, uintptr_t in_eax, uintptr_t
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    if (((struct o_1000f790_v127 *)param_1)->f_4 != 0)
+    if (((struct o_1000be50_v51 *)param_1)->f_4 != 0)
     {
         (XI_AT(-8) operator_delete(in_eax, &pnx_callee_eax, &pnx_callee_ecx));
-        ((struct o_1000f790_v127 *)param_1)->f_4 = 0;
+        ((struct o_1000be50_v51 *)param_1)->f_4 = 0;
     }
     return;
 }

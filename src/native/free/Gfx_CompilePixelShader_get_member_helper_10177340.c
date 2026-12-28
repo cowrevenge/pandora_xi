@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "Gfx_CompilePixelShader_get_member_helper_10177340.h"
 
-void Gfx_CompilePixelShader_get_member_helper(struct o_1001b0f0_v29 *param_1, uintptr_t *out_eax)
+void Gfx_CompilePixelShader_get_member_helper(struct o_1001b0f0_v30 *param_1, uintptr_t *out_eax)
 {
     *out_eax = param_1->f_4;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Gfx_CompilePixelShader_get_member_helper(a0, a1) Gfx_CompilePixelShader_get_member_helper((struct o_1001b0f0_v29 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define Gfx_CompilePixelShader_get_member_helper(a0, a1) Gfx_CompilePixelShader_get_member_helper((struct o_1001b0f0_v30 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "item_bit_math_routine_a_101003e0.h"
 
-void item_bit_math_routine_a(struct o_101003e0_0 *arg1, uint32_t arg2, uint32_t arg3)
+uintptr_t item_bit_math_routine_a(struct o_101003e0_0 *arg1, uint32_t arg2, uint32_t arg3)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t edx;
@@ -46,8 +46,8 @@ void item_bit_math_routine_a(struct o_101003e0_0 *arg1, uint32_t arg2, uint32_t 
     arg1->a_c4[(int32_t)(arg1->f_c0)].f_4 = ebx;
     t3 = arg1->f_c0 + 1u;
     arg1->f_c0 = t3;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_bit_math_routine_a(a0, a1, a2) item_bit_math_routine_a((struct o_101003e0_0 *)(uintptr_t)(a0), (a1), (a2))
+#define item_bit_math_routine_a(a0, a1, a2) ((uint32_t)(uintptr_t)item_bit_math_routine_a((struct o_101003e0_0 *)(uintptr_t)(a0), (a1), (a2)))

@@ -180,7 +180,7 @@ E_1018c9e3:;
         eax = ((uint32_t)arg1 * 0x34u) + ((struct o_1000fe50_1 *)ecx)->f_20;
     }
 E_1018c9fb:;
-    if (((struct o_1018c980_v75 *)esi)->f_78 != ((struct o_1000f790_v127 *)eax)->f_4)
+    if (((struct o_1018c980_v75 *)esi)->f_78 != ((struct o_1000be50_v51 *)eax)->f_4)
     {
         edx = ((struct o_1018c980_v75 *)esi)->f_78;
         goto L_1018ca0f;

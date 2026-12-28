@@ -14,7 +14,7 @@ void registry_save_pad_config_step_strtok(uint32_t pnx_entry, uintptr_t arg1, ui
 #define l_1f (*(uint8_t *)(uintptr_t)(xi_my + (-31)))
 #define l_1e (*(uint8_t *)(uintptr_t)(xi_my + (-30)))
 #define l_1d (*(uint8_t *)(uintptr_t)(xi_my + (-29)))
-#define l_1c (*(struct o_n8278 *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_n8337 *)(uintptr_t)(xi_my + (-28)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
@@ -27,7 +27,7 @@ void registry_save_pad_config_step_strtok(uint32_t pnx_entry, uintptr_t arg1, ui
     uint8_t l_1f;
     uint8_t l_1e;
     uint8_t l_1d;
-    struct o_n8278 l_1c;
+    struct o_n8337 l_1c;
     uintptr_t l_14;
     uintptr_t l_10;
     uintptr_t l_c;
@@ -37,7 +37,7 @@ void registry_save_pad_config_step_strtok(uint32_t pnx_entry, uintptr_t arg1, ui
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = (uint32_t)in_esi;
     uint32_t t1;
     uintptr_t t10;
     uint32_t t11;
@@ -157,13 +157,13 @@ E_10005490:;
 L_100054ed:;
 E_100054ed:;
     *((uint8_t *)eax) = (uint8_t)0u;
-    if (((struct o_10005490_v60 *)ecx)[1].f_0 != 0)
+    if (((struct o_10005490_v61 *)ecx)[1].f_0 != 0)
     {
-        eax = ((struct o_10005490_v60 *)ecx)[1].f_0;
-        ecx = (uintptr_t)((((struct o_10005490_v60 *)ecx) + (1)));
+        eax = ((struct o_10005490_v61 *)ecx)[1].f_0;
+        ecx = (uintptr_t)((((struct o_10005490_v61 *)ecx) + (1)));
         goto L_100054ed;
     }
-    ecx = (uintptr_t)((((struct o_10005490_v60 *)ecx) + (1)));
+    ecx = (uintptr_t)((((struct o_10005490_v61 *)ecx) + (1)));
 E_100054f9:;
     if (arg1 == 0)
     {
@@ -207,7 +207,7 @@ E_100054f9:;
             ecx = t7;
             edx = t8;
         E_1000552a:;
-            t9 = ((struct o_10005490_v92 *)esi)->a_0[0].f_0;
+            t9 = ((struct o_10005490_v93 *)esi)->a_0[0].f_0;
             *((uint8_t *)t9) = (uint8_t)1u;
             eax = t9;
         }
@@ -215,18 +215,18 @@ E_100054f9:;
         l_28 = (uintptr_t)(&g_1034f9ec);
         l_2c = 0u;
         *out_eax = eax;
-        t10 = (XI_AT(-48) fn_103129b8((void *)ecx, 0, (uintptr_t)(&g_1034f9ec), 0u, 0u, 0u, edx, (uintptr_t)((struct o_10005490_v60 *)esi), (uintptr_t)(&g_1034f9ec), out_edx));
+        t10 = (XI_AT(-48) fn_103129b8((void *)ecx, 0, (uintptr_t)(&g_1034f9ec), 0u, 0u, 0u, edx, (uintptr_t)((struct o_10005490_v61 *)esi), (uintptr_t)(&g_1034f9ec), out_edx));
         t11 = (uint32_t)(*out_edx);
-        if (((struct o_10005490_v60 *)esi)[1].f_0 != 0)
+        if (((struct o_10005490_v61 *)esi)[1].f_0 != 0)
         {
             eax = t10;
-            ecx = ((struct o_10005490_v60 *)esi)[1].f_0;
+            ecx = ((struct o_10005490_v61 *)esi)[1].f_0;
             edx = t11;
-            esi = (uintptr_t)((((struct o_10005490_v60 *)esi) + (1)));
+            esi = (uintptr_t)((((struct o_10005490_v61 *)esi) + (1)));
             goto L_10005518;
         }
         eax = t10;
-        ecx = ((struct o_10005490_v60 *)esi)[1].f_0;
+        ecx = ((struct o_10005490_v61 *)esi)[1].f_0;
         edx = t11;
     L_10005548:;
     E_10005548:;

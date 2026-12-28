@@ -8,8 +8,8 @@ void TargetMenu_Assign_wrapper_shared_step(struct o_10154f60_0 *param_1, uintptr
     *out_edx = 0u;
     *out_ecx = (uintptr_t)(&g_103d3c84);
     param_1->f_4 = 0;
-    param_1->f_8 = (struct o_n7946 *)(&g_103d3c84);
-    param_1->f_c = (struct o_n7946 *)(&g_103d3c84);
+    param_1->f_8 = (struct o_n8002 *)(&g_103d3c84);
+    param_1->f_c = (struct o_n8002 *)(&g_103d3c84);
     param_1->f_10 = 0;
     param_1->f_0 = (uintptr_t)c_10335138;
     return;

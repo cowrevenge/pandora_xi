@@ -14,13 +14,12 @@
 extern void CodeOPENPASSWIN_do_ZeroDwords(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define CodeOPENPASSWIN_do_ZeroDwords(sp, ...) (CodeOPENPASSWIN_do_ZeroDwords)(__VA_ARGS__)
 #endif
-void TkEnd_inner_step(void *self)
+uint32_t TkEnd_inner_step(void *self)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    (CodeOPENPASSWIN_do_ZeroDwords(-4, (uintptr_t)self, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), (uint32_t)pnx_callee_eax);
-    return;
+    return (CodeOPENPASSWIN_do_ZeroDwords(-4, (uintptr_t)self, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), (uint32_t)pnx_callee_eax);
 }
 
 #undef CodeOPENPASSWIN_do_ZeroDwords

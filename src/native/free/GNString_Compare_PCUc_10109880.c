@@ -7,7 +7,7 @@ uint32_t GNString_Compare_PCUc(struct o_10109880_0 *self, uint32_t in_ebx, uint3
     uintptr_t eax;
     uint8_t *ebp;
     uint32_t ebx;
-    struct o_10067de0_v9 *ecx;
+    struct o_10064440_v2 *ecx;
     uint32_t edi;
     uintptr_t edx;
     uintptr_t esi;
@@ -47,7 +47,7 @@ L_101098a5:;
         edx = (uintptr_t)ebp;
         goto L_101098dc;
     }
-    ecx = ((struct o_10067de0_v9 *)esi);
+    ecx = ((struct o_10064440_v2 *)esi);
     edx = (uintptr_t)ebp;
 L_101098b1:;
     if ((*((uint8_t *)edx)) == 0u)
@@ -84,25 +84,25 @@ L_101098ce:;
 L_101098dc:;
     if (((int8_t)((uint32_t)eax)) < 0)
     {
-        if (((struct o_10067de0_v9 *)esi)[1].f_0 == 0u)
+        if (((struct o_10064440_v2 *)esi)[1].f_0 == 0u)
         {
-            eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10067de0_v9 *)esi)[1].f_0;
+            eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10064440_v2 *)esi)[1].f_0;
         }
         else
         {
-            eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10067de0_v9 *)esi)[1].f_0;
-            esi = (uintptr_t)((((struct o_10067de0_v9 *)esi) + (1)));
+            eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10064440_v2 *)esi)[1].f_0;
+            esi = (uintptr_t)((((struct o_10064440_v2 *)esi) + (1)));
             edi = edi + 1u;
         }
     }
-    if (((struct o_10067de0_v9 *)esi)[1].f_0 != 0u)
+    if (((struct o_10064440_v2 *)esi)[1].f_0 != 0u)
     {
-        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10067de0_v9 *)esi)[1].f_0;
-        esi = (uintptr_t)((((struct o_10067de0_v9 *)esi) + (1)));
+        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10064440_v2 *)esi)[1].f_0;
+        esi = (uintptr_t)((((struct o_10064440_v2 *)esi) + (1)));
         edi = edi + 1u;
         goto L_101098a5;
     }
-    eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10067de0_v9 *)esi)[1].f_0;
+    eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10064440_v2 *)esi)[1].f_0;
 L_101098f2:;
     *out_edx = edx;
     return (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)(((uint32_t)eax) | 0xffffu));

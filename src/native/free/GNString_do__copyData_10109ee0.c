@@ -30,7 +30,7 @@ void GNString_do__copyData(struct o_10109700_7 *self, struct o_10109e50_0 *arg1,
     else
     {
         eax = (uintptr_t)self->f_4;
-        eax = ((struct o_1000f790_v127 *)eax)->f_4;
+        eax = ((struct o_1000be50_v51 *)eax)->f_4;
     }
     *out_edx = in_edx;
     GNString__copyData(-8, (uintptr_t)arg1, eax, 0u, eax, 0u, (*out_edx), out_eax, &pnx_callee_ecx, out_edx);

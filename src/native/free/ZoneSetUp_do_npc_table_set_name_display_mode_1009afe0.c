@@ -182,7 +182,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     if (xi_ld8(XI_PTR(unsigned char *, eax) + (238)) != 0u) goto L_1009b29a;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t11 = (config_get_value(0xa5u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (config_get_value(0xa5u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t12 = (*out_ecx);
     if (t11 == 0u)
     {

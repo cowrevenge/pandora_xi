@@ -4,16 +4,16 @@
 #include "D3DX_find_best_colors_1030726d.h"
 #include "D3DX_find_nearby_colors_103070ed.h"
 
-void D3DX_fill_inverse_cmap(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DX_fill_inverse_cmap(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x1c0u;
-uint32_t eax;
-    uint32_t ebx;
+uint32_t eax = in_eax;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -67,7 +67,7 @@ E_10307387:
     t6 = arg_0x4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x198u);
 
-    t7 = (D3DX_find_nearby_colors(t5, t4, (uint32_t)(pnx_sp0_src + (uint32_t)(-396)), t6, 0u, ebx, edi, esi, (pnx_esp - 0x10u)), 0u);
+    t7 = D3DX_find_nearby_colors(t5, t4, (uint32_t)(pnx_sp0_src + (uint32_t)(-396)), t6, 0u, ebx, edi, esi, (pnx_esp - 0x10u));
     t8 = (*out_edx);
     eax = t7;
     edx = t8;
@@ -142,5 +142,5 @@ E_10307452:
     *out_esi = xi_ld32(pnx_sp0 + (-404));
     *out_edi = xi_ld32(pnx_sp0 + (-408));
     *out_ebp = xi_ld32(pnx_sp0 + (-4));
-    return;
+    return (uint32_t)(eax);
 }

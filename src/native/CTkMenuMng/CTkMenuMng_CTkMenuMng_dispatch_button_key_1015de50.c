@@ -5,7 +5,7 @@
 #include "CTkMenuMng_OnKeyDown_1015dd00.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void CTkMenuMng_CTkMenuMng_dispatch_button_key(struct CTkMenuMng *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkMenuMng_CTkMenuMng_dispatch_button_key(struct CTkMenuMng *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -15,7 +15,7 @@ void CTkMenuMng_CTkMenuMng_dispatch_button_key(struct CTkMenuMng *self, uint32_t
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -67,7 +67,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
 ;
     *out_ebx = xi_ld32(pnx_sp0 + (-12));
     *out_esi = xi_ld32(pnx_sp0 + (-16));
-    return;
+    return (uint32_t)(eax);
 L_1015deb4: ;
     if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))) + (135)) == 0u)
     {
@@ -78,5 +78,5 @@ L_1015deb4: ;
 L_1015dec7: ;
     self->field_0xb0 = (uint16_t)(0u);
 ;
-    return;
+    return (uint32_t)(eax);
 }

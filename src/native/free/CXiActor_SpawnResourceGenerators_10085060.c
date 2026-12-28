@@ -26,7 +26,7 @@ void CXiActor_SpawnResourceGenerators(uint32_t pnx_entry, unsigned char *self, u
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_23c;
     uint32_t loc_240;
     uint32_t loc_244;
@@ -137,11 +137,11 @@ E_1008509a:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x244u);
-    t4 = (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-540))), XI_CAST(uint32_t *, eax), 5u, 0u, 0xffffffffu, in_ebx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t4 = (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-540))), XI_CAST(uint32_t *, eax), 5u, 0u, 0xffffffffu, in_ebx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-584), (uint32_t)(0u));
     *out_edx = t5;
-    t6 = (ResourceIter_FindNext((uint32_t)(pnx_sp0_src + (uint32_t)(-540)), 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (ResourceIter_FindNext((uint32_t)(pnx_sp0_src + (uint32_t)(-540)), 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (t6 == 0u)
@@ -196,7 +196,7 @@ E_1008510e:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x244u);
-    t12 = (ResourceIter_FindNext((uint32_t)(pnx_sp0_src + (uint32_t)(-540)), 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (ResourceIter_FindNext((uint32_t)(pnx_sp0_src + (uint32_t)(-540)), 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if (t12 != 0u)
@@ -227,11 +227,11 @@ E_10085129:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x244u);
-    t15 = (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-568))), XI_CAST(uint32_t *, eax), 5u, 0u, 0xffffffffu, in_ebx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t15 = (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-568))), XI_CAST(uint32_t *, eax), 5u, 0u, 0xffffffffu, in_ebx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t16 = (*out_edx);
     xi_st32(pnx_sp0 + (-584), (uint32_t)(0u));
     *out_edx = t16;
-    t17 = (ResourceIter_FindNext((uint32_t)(pnx_sp0_src + (uint32_t)(-568)), 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (ResourceIter_FindNext((uint32_t)(pnx_sp0_src + (uint32_t)(-568)), 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t18 = (*out_ecx);
     t19 = (*out_edx);
     if (t17 == 0u)
@@ -289,7 +289,7 @@ E_10085199:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x244u);
-    t23 = (ResourceIter_FindNext((uint32_t)(pnx_sp0_src + (uint32_t)(-568)), 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t23 = (ResourceIter_FindNext((uint32_t)(pnx_sp0_src + (uint32_t)(-568)), 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t24 = (*out_ecx);
     t25 = (*out_edx);
     if (t23 != 0u)

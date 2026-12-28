@@ -3,12 +3,12 @@
 #include "CTkTarget_MakeTargetShape_10150a70.h"
 #include "get_font_by_index_101c8c30.h"
 
-void CTkTarget_MakeTargetShape(unsigned char *self, uint32_t pnx_sp0_src)
+uint32_t CTkTarget_MakeTargetShape(unsigned char *self, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -38,5 +38,5 @@ L_10150a8b: ;
     }
     xi_st32(XI_PTRP(unsigned char *, edx * 4u + (uint32_t)(uintptr_t)(self) + 0x78u), (uint32_t)(0u));
     xi_st8(self + (185), (uint8_t)((uint8_t)edx));
-    return;
+    return (uint32_t)(eax);
 }

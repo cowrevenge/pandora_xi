@@ -131,7 +131,7 @@ E_1009d9d0:
     *out_ecx = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t2 = (spell_id_is_valid(t1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (spell_id_is_valid(t1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((uint8_t)t2 != 0u)
@@ -155,7 +155,7 @@ E_1009d9f6:
     *out_ecx = ecx;
     *out_edx = t5;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t6 = (spell_id_is_valid(t5, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t6 = (spell_id_is_valid(t5, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if ((uint8_t)t6 != 0u)

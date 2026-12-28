@@ -506,7 +506,7 @@ E_103086db:
     t113 = xi_ld32(pnx_sp0 + (-44));
     xi_st32(pnx_sp0 + (-108), (uint32_t)(t113));
     pnx_esp = pnx_sp0_src - 0x50u;
-    t114 = (D3DX_inflate_codes_new(0u, XI_CAST(unsigned char *, t108), t113, t112, t111, t110, arg2, in_ebp, t109, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t114 = (D3DX_inflate_codes_new(0u, XI_CAST(unsigned char *, t108), t113, t112, t111, t110, arg2, in_ebp, t109, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t115 = (*out_ecx);
     t116 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, ebx) + (4), (uint32_t)(t114));
@@ -923,7 +923,7 @@ E_10308b5c:
     xi_st32(pnx_sp0 + (-88), (uint32_t)(9u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t35 = (D3DX_inflate_codes_new(0u, XI_CAST(unsigned char *, ecx), 9u, 6u, t34, t33, arg2, in_ebp, edx, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t35 = (D3DX_inflate_codes_new(0u, XI_CAST(unsigned char *, ecx), 9u, 6u, t34, t33, arg2, in_ebp, edx, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t36 = (*out_ecx);
     t37 = (*out_edx);
     if (t35 == 0u)
@@ -962,7 +962,7 @@ E_10308b82:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40u);
-    t40 = (D3DX_inflate_codes(ebx, arg2, t38, loc_44, pf, sf, zf, ebx, edi, esi, (pnx_esp - 0x14u), ebx, arg2, t38, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t40 = (D3DX_inflate_codes(ebx, arg2, t38, loc_44, pf, sf, zf, ebx, edi, esi, (pnx_esp - 0x14u), ebx, arg2, t38, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t41 = (*out_ecx);
     t42 = (*out_edx);
     if (t40 != 1u)

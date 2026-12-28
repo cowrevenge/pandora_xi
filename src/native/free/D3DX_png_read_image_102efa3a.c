@@ -29,7 +29,7 @@ uint32_t eax;
     t1 = arg_0x4;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (D3DX_png_set_interlace_handling(XI_CAST(uint32_t *, t1), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (D3DX_png_set_interlace_handling(XI_CAST(uint32_t *, t1), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_edx);
     t4 = xi_ld32(XI_PTR(unsigned char *, t1) + (188));
     xi_st32(XI_PTR(unsigned char *, t1) + (192), (uint32_t)(t4));

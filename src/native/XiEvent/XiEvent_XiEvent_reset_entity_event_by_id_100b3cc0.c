@@ -10,7 +10,7 @@ uint32_t XiEvent_XiEvent_reset_entity_event_by_id(uint32_t pnx_entry, struct XiE
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
@@ -125,7 +125,7 @@ E_100b3d49:
 L_100b3d4f: ;
 E_100b3d4f:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t5 = (XiEvent_XiEvent_begin_frame_stack(xi_ld32(XI_PTR(unsigned char *, ecx) + (212)), arg2, arg3, arg4, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t5 = (XiEvent_XiEvent_begin_frame_stack(xi_ld32(XI_PTR(unsigned char *, ecx) + (212)), arg2, arg3, arg4, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     *out_esi = in_esi;
     *out_edi = in_edi;
     return t5;

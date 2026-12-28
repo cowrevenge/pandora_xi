@@ -20,9 +20,9 @@ uint32_t D3DXLoadVolumeFromMemory(uint32_t arg4, uint32_t arg5, uint32_t arg6, u
     uint32_t pnx_esp = pnx_sp0_src - 0xc8u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_4;
     uint32_t loc_b0;
     uint32_t t1;

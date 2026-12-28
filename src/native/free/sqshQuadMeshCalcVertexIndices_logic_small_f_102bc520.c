@@ -18,13 +18,13 @@ extern void sqshQuadMeshCalcVertexIndices_logic_small_d(uintptr_t, uintptr_t, ui
 #endif
 void sqshQuadMeshCalcVertexIndices_logic_small_f(void *self, struct x_StDancer *arg1, struct x_StDancer *arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
     *out_eax = (uintptr_t)arg1;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (sqshQuadMeshCalcVertexIndices_logic_small_d((uintptr_t)arg1, (uintptr_t)arg2, out_eax, out_ecx), 0u);
+    t1 = (sqshQuadMeshCalcVertexIndices_logic_small_d((uintptr_t)arg1, (uintptr_t)arg2, out_eax, out_ecx), (*out_eax));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     (sqshQuadMeshCalcVertexIndices_logic_small_a((uintptr_t)arg2), 0u);

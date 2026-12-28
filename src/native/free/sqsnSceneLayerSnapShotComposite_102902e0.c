@@ -14,7 +14,7 @@
 extern void SqgxTextureImage_CompositeBlendPasses(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define SqgxTextureImage_CompositeBlendPasses(sp, ...) (SqgxTextureImage_CompositeBlendPasses)(__VA_ARGS__)
 #endif
-void sqsnSceneLayerSnapShotComposite(struct o_102902e0_0 *arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx)
+uint32_t sqsnSceneLayerSnapShotComposite(struct o_102902e0_0 *arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -22,8 +22,8 @@ void sqsnSceneLayerSnapShotComposite(struct o_102902e0_0 *arg1, uint32_t arg2, u
 #define l_10c (*(float *)(uintptr_t)(xi_my + (-268)))
 #define l_108 (*(uintptr_t *)(uintptr_t)(xi_my + (-264)))
 #define l_104 (*(uint32_t *)(uintptr_t)(xi_my + (-260)))
-#define l_100 (*(struct o_n9110 *)(uintptr_t)(xi_my + (-256)))
-#define l_fc (*(struct o_n9110 *)(uintptr_t)(xi_my + (-252)))
+#define l_100 (*(struct o_n9169 *)(uintptr_t)(xi_my + (-256)))
+#define l_fc (*(struct o_n9169 *)(uintptr_t)(xi_my + (-252)))
 #define l_f8 (*(uint32_t *)(uintptr_t)(xi_my + (-248)))
 #define l_f4 (*(uint32_t *)(uintptr_t)(xi_my + (-244)))
 #define l_f0 (*(uint32_t *)(uintptr_t)(xi_my + (-240)))
@@ -61,8 +61,8 @@ void sqsnSceneLayerSnapShotComposite(struct o_102902e0_0 *arg1, uint32_t arg2, u
     float l_10c;
     uintptr_t l_108;
     uint32_t l_104;
-    struct o_n9110 l_100;
-    struct o_n9110 l_fc;
+    struct o_n9169 l_100;
+    struct o_n9169 l_fc;
     uint32_t l_f8;
     uint32_t l_f4;
     uint32_t l_f0;
@@ -102,7 +102,7 @@ void sqsnSceneLayerSnapShotComposite(struct o_102902e0_0 *arg1, uint32_t arg2, u
     uintptr_t pnx_callee_esi = 0u;
     double d1;
     double d2;
-    uint32_t eax;
+    uint32_t eax = 0u;
     struct o_102902e0_v11 *ecx;
     uint32_t t3;
     double x0;
@@ -158,8 +158,7 @@ L_10290408:;
     *(uint32_t *)&l_10c = t3;
     l_10c = (float)((float)((double)((float)((double)((int32_t)t3)))));
     l_110 = t3;
-    (SqgxTextureImage_CompositeBlendPasses(264, 0x0u, (uintptr_t)((void *)(*out_ecx)), t3, cow_f2bits((double)((float)((double)((int32_t)t3)))), in_esi, in_edi, in_esi, t3, cow_f2bits((double)((float)((double)((int32_t)t3)))), pnx_st, pnx_top, 0u, &pnx_callee_eax, out_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
-    return;
+    return (SqgxTextureImage_CompositeBlendPasses(264, 0x0u, (uintptr_t)((void *)(*out_ecx)), t3, cow_f2bits((double)((float)((double)((int32_t)t3)))), in_esi, in_edi, in_esi, t3, cow_f2bits((double)((float)((double)((int32_t)t3)))), pnx_st, pnx_top, 0u, &pnx_callee_eax, out_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
 }
 
 #undef SqgxTextureImage_CompositeBlendPasses

@@ -16,10 +16,10 @@ uint32_t file_read_whole_now(uint32_t pnx_entry, unsigned char *self, uint32_t i
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_14;
     uint32_t t1;
     uint32_t t10;
@@ -93,7 +93,7 @@ E_101c83dd:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t9 = (uint32_t)(uintptr_t)((DmsgText_GetRowBytes((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x58u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t9 = (uint32_t)(uintptr_t)((DmsgText_GetRowBytes((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x58u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     arg_0x4 = (uint32_t)(t9);
@@ -153,7 +153,7 @@ L_101c8428: ;
 E_101c8428:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t21 = (uint32_t)(uintptr_t)((file_read_whole_now_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x58u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t21 = (uint32_t)(uintptr_t)((file_read_whole_now_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x58u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     xi_st32(self + (0), (uint32_t)(t21));
     *out_ebx = in_ebx;
     *out_esi = in_esi;

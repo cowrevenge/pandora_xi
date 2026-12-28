@@ -24,7 +24,7 @@ uint32_t recv_0x05A_motionmes(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_e
     uint32_t pnx_esp = pnx_sp0_src - 0x50u;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -202,7 +202,7 @@ E_100a0709:
     *out_ecx = (uint16_t)t3;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-    t4 = (spell_id_is_valid((uint16_t)t3, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (spell_id_is_valid((uint16_t)t3, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if ((uint8_t)t4 != 0u)
@@ -264,7 +264,7 @@ E_100a0760:
     *out_ecx = t8;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-    t9 = (spell_id_is_valid(t8, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t9 = (spell_id_is_valid(t8, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if ((uint8_t)t9 != 0u)
@@ -795,7 +795,7 @@ E_100a0adc:
         xi_st32(pnx_sp0 + (-72), (uint32_t)(t65));
         xi_st32(pnx_sp0 + (-76), (uint32_t)(0x103d3c84u));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-        t66 = (XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-36))), 0x103d3c84u, t65, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), 0u, 0u, eax, t65, eax, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t66 = XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-36))), 0x103d3c84u, t65, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), 0u, 0u, eax, t65, eax, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t67 = (*out_edx);
         eax = t66;
         edx = t67;

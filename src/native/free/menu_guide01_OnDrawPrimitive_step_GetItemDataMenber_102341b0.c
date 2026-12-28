@@ -59,13 +59,13 @@ void menu_guide01_OnDrawPrimitive_step_GetItemDataMenber(struct o_102341b0_0 *se
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    struct o_102341b0_v5 *ecx;
+    struct o_102341b0_v6 *ecx;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_102341b0_v28 *t4;
+    struct o_102341b0_v29 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -84,19 +84,19 @@ void menu_guide01_OnDrawPrimitive_step_GetItemDataMenber(struct o_102341b0_0 *se
             eax = t2;
             edx = t3;
             l_14 = eax;
-            t4 = ((struct o_102341b0_v28 *)CTkItemData_GetItemDataMenber(-24, 0x0u, g_10621808, eax, eax, in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t4 = ((struct o_102341b0_v29 *)CTkItemData_GetItemDataMenber(-24, 0x0u, g_10621808, eax, eax, in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             if (t4 != 0)
             {
                 esi = (uintptr_t)t4;
-                if (((struct o_102341b0_v28 *)esi)->f_14c8 != 0)
+                if (((struct o_102341b0_v29 *)esi)->f_14c8 != 0)
                 {
-                    eax = ((struct o_102341b0_v28 *)esi)->f_14c8;
+                    eax = ((struct o_102341b0_v29 *)esi)->f_14c8;
                     l_14 = (uintptr_t)(&l_8);
                     l_18 = (uintptr_t)(&l_4);
                     (KaListBox_GetXY(-28, (uintptr_t)self, (uintptr_t)(&l_4), (uintptr_t)(&l_8), out_edx), 0u);
                     l_14 = 0x80808080u;
                     l_18 = 0u;
-                    t5 = ((struct o_102341b0_v28 *)esi)->f_14c8;
+                    t5 = ((struct o_102341b0_v29 *)esi)->f_14c8;
                     l_1c = t5;
                     t6 = (uint32_t)l_8 + 0xau;
                     l_20 = t6;

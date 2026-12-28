@@ -87,7 +87,7 @@ uint32_t fn_1031400a(void *self, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_
     t3 = (*out_ecx);
     t4 = (*out_edx);
     *out_ecx = t3;
-    *out_eax = (free_lock_file_103171ad(-24, arg2, 0u, in_ebx, in_edi, t4, in_esi, out_eax, out_edx), 0u);
+    *out_eax = (free_lock_file_103171ad(-24, arg2, 0u, in_ebx, in_edi, t4, in_esi, out_eax, out_edx), (*out_eax));
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     *out_ecx = t5;
@@ -106,7 +106,7 @@ uint32_t fn_1031400a(void *self, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_
     t14 = (free_ftbuf_1031f0c6(-36, t7, arg2, 0u, 0u, (*out_edx), 0u, out_edx), 0u);
     t15 = (uint32_t)(*out_ecx);
     t16 = (*out_edx);
-    *out_eax = (free_unlock_file_103171ff(-52, 0x0u, arg2, t16, out_eax, out_edx), 0u);
+    *out_eax = (free_unlock_file_103171ff(-52, 0x0u, arg2, t16, out_eax, out_edx), (uint32_t)(*out_eax));
     return (arg_0x4 == t2) - 1u;
     return 0u;
 }

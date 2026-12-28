@@ -14,12 +14,12 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-void SqmdSort_in_file_sqmdSort_a(void *self, struct o_1029b1f0_1 *arg1, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t SqmdSort_in_file_sqmdSort_a(void *self, struct o_1029b1f0_1 *arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -53,8 +53,7 @@ L_1029b1ff:;
     }
 L_1029b22b:;
     t3 = arg1->f_34;
-    ((uint32_t)sqMemFree(-24, (uintptr_t)t3, (uintptr_t)(&g_103bc66c), 0x69u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
-    return;
+    return ((uint32_t)sqMemFree(-24, (uintptr_t)t3, (uintptr_t)(&g_103bc66c), 0x69u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
 }
 
 #undef sqMemFree

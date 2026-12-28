@@ -29,7 +29,7 @@ void sqgxDrawShadowVolume_inner_step_a(uint32_t pnx_entry, struct o_10024410_9 *
 #define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_n9121 *)(uintptr_t)(xi_my + (-36)))
+#define l_24 (*(struct o_n9181 *)(uintptr_t)(xi_my + (-36)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
@@ -46,7 +46,7 @@ void sqgxDrawShadowVolume_inner_step_a(uint32_t pnx_entry, struct o_10024410_9 *
     uintptr_t l_30;
     uintptr_t l_2c;
     uint32_t l_28;
-    struct o_n9121 l_24;
+    struct o_n9181 l_24;
     uint32_t l_18;
     uint32_t l_14;
     uint32_t l_10;
@@ -504,7 +504,7 @@ E_10297abb:;
     l_18 = t3;
     l_14 = ((struct o_10297a00_v193 *)esi)->f_0;
     *(&l_24.f_4) = edx;
-    ebx = ((struct o_n8331 *)((unsigned char *)((struct o_10297a00_v193 *)esi) - 4))->f_0;
+    ebx = ((struct o_n8389 *)((unsigned char *)((struct o_10297a00_v193 *)esi) - 4))->f_0;
     goto L_10297ad3;
 }
 

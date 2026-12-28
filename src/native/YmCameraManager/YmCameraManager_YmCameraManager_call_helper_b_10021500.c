@@ -36,7 +36,7 @@ uintptr_t YmCameraManager_YmCameraManager_call_helper_b(struct x_YmCameraManager
     uint32_t esp = 0u;
     *out_esi = (uintptr_t)self;
     *out_eax = arg0;
-    *out_eax = (Camera_SetTargetIfMoved(-8, (uintptr_t)self, arg0, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (Camera_SetTargetIfMoved(-8, (uintptr_t)self, arg0, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx), (*out_eax));
     *out_esi = (uintptr_t)self;
     *out_eax = YmCameraManager_CloseUp(-12, (uintptr_t)self, arg1, 0u, 0u, 0u, arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
     *out_esi = entry_esi;

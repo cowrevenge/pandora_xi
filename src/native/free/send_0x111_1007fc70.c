@@ -14,8 +14,8 @@ void send_0x111(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintpt
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = 0u;
-    struct o_1000f790_v127 *iVar1;
-    iVar1 = ((struct o_1000f790_v127 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x111, 0, 0, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 0x111, out_eax, &pnx_callee_ecx, out_edx, 0x111, 0x111, 0));
+    struct o_1000be50_v51 *iVar1;
+    iVar1 = ((struct o_1000be50_v51 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x111, 0, 0, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 0x111, out_eax, &pnx_callee_ecx, out_edx, 0x111, 0x111, 0));
     if (iVar1 == 0)
     {
         *out_eax = 0xffffffff;

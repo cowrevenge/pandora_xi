@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "MoDX_ClearByteTables_10069ea0.h"
 
-void MoDX_ClearByteTables(struct o_10069ea0_0 *self)
+uintptr_t MoDX_ClearByteTables(struct o_10069ea0_0 *self)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t edx;
     eax = (uintptr_t)(&self->p_110);
     edx = (uintptr_t)(&self->p_310);
@@ -20,8 +20,8 @@ L_10069eb7:;
         goto L_10069eb7;
     }
     eax = (uintptr_t)((((struct o_10069ea0_v0 *)eax) + (1)));
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MoDX_ClearByteTables(a0) MoDX_ClearByteTables((struct o_10069ea0_0 *)(uintptr_t)(a0))
+#define MoDX_ClearByteTables(a0) ((uint32_t)(uintptr_t)MoDX_ClearByteTables((struct o_10069ea0_0 *)(uintptr_t)(a0)))

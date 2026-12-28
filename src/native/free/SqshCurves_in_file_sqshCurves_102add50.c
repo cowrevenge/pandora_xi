@@ -113,7 +113,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     const uint32_t idx2 = arg2 + 2u;
 
     pnx_esp = pnx_sp0_src - 0x10u;
-    *out_eax = (SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(storage, count, idx2, arg3, (pnx_esp - 0x14u), storage, count, idx2, arg3, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    *out_eax = (SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(storage, count, idx2, arg3, (pnx_esp - 0x14u), storage, count, idx2, arg3, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), (*out_eax));
 
     pnx_esp = pnx_sp0_src - 0x10u;
     return (*out_eax);

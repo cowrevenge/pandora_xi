@@ -4,14 +4,14 @@
 #include "SqObject_Release_10285760.h"
 #include "sqMemFree_10276110.h"
 
-void SqmdModel_FreeItems(uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4)
+uint32_t SqmdModel_FreeItems(uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -88,5 +88,5 @@ L_1027a2b9: ;
         goto L_1027a2b9;
     }
 L_1027a307: ;
-    return;
+    return (uint32_t)(eax);
 }

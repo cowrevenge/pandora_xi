@@ -164,7 +164,7 @@ E_1007852d:
     xi_st32(pnx_sp0 + (-1048), (uint32_t)(t10));
     *out_eax = t10;
     pnx_esp = pnx_sp0_src - 0x408u;
-    t11 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), t10, 0u, edx, (pnx_esp - 0x14u), t10, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), t10, 0u, edx, (pnx_esp - 0x14u), t10, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     xi_st32(pnx_sp0 + (-1044), (uint32_t)(t11));
     t12 = (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x3c3a4u;
     xi_st32(pnx_sp0 + (-1048), (uint32_t)(t12));

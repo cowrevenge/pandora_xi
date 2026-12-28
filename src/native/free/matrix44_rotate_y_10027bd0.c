@@ -20,10 +20,10 @@ uint32_t matrix44_rotate_y(void *self, float arg_0x4, double *pnx_st, unsigned *
     XI_ENTER
 #ifdef XI_STACK
 #define l_44 (*(uintptr_t *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_n8318 *)(uintptr_t)(xi_my + (-64)))
+#define l_40 (*(struct o_n8375 *)(uintptr_t)(xi_my + (-64)))
 #else
     uintptr_t l_44;
-    struct o_n8318 l_40;
+    struct o_n8375 l_40;
 #endif
     double d1;
     double d2;

@@ -4,12 +4,12 @@
 #include "KaHelpMes_SetLoadMes_10221270.h"
 #include "send_0x05A_reqconquest_10098010.h"
 
-void YkWndConquestMain_OnZoneChange(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndConquestMain_OnZoneChange(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -99,5 +99,5 @@ L_101e80d2: ;
             }
         }
     }
-    return;
+    return (uint32_t)(eax);
 }

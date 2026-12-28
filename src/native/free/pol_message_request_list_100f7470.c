@@ -11,13 +11,13 @@ uintptr_t pol_message_request_list(uintptr_t arg1, uintptr_t arg2, uintptr_t *ou
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_1007eb60_v93 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_1007eb60_v96 *)(uintptr_t)(xi_my + (-8)))
 #else
     uintptr_t l_18;
     uint32_t l_14;
     uintptr_t l_10;
     uintptr_t l_c;
-    struct o_1007eb60_v93 l_8;
+    struct o_1007eb60_v96 l_8;
 #endif
     uintptr_t ecx;
     uintptr_t t1;
@@ -35,7 +35,7 @@ L_100f7488:;
     l_14 = 0xffffffffu;
     l_18 = (uintptr_t)(&l_8);
     *out_eax = (uintptr_t)(&l_8);
-    t1 = (XI_AT(8) FFPMsg_Ctrl_ScanMessage((struct o_100f25f0_0 *)ecx, (struct o_100647c0_v7 *)(&l_8), 0xffffffffu, arg1, arg2, out_eax));
+    t1 = (XI_AT(8) FFPMsg_Ctrl_ScanMessage((struct o_100f25f0_0 *)ecx, (struct o_100647c0_v8 *)(&l_8), 0xffffffffu, arg1, arg2, out_eax));
     return t1;
     return 0u;
 }

@@ -14,7 +14,7 @@ void get_do_GetItemDataMenber_wrapper_a(uint32_t pnx_entry, unsigned char *self,
     uint32_t pnx_esp = pnx_sp0_src - 0x58u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_44;
     uint32_t loc_48;
@@ -49,7 +49,7 @@ E_10231080:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(in_edi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
-    t1 = (get_do_GetItemDataMenber_wrapper_a_inner_step((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (get_do_GetItemDataMenber_wrapper_a_inner_step((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
@@ -74,7 +74,7 @@ E_1023109d:
 E_102310a8:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
-    t3 = (uint32_t)(uintptr_t)((CTkItemData_GetItemDataMenber_wrapper_a((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x70u), 0u, 0u, edi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t3 = (uint32_t)(uintptr_t)((CTkItemData_GetItemDataMenber_wrapper_a((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x70u), 0u, 0u, edi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
         if (t3 == 0u)
         {
             loc_44 = in_esi;
@@ -112,7 +112,7 @@ E_102310be:
                 xi_st32(pnx_sp0 + (-84), (uint32_t)(t6));
                 xi_st32(pnx_sp0 + (-88), (uint32_t)(0u));
                 *out_edx = t5;
-    t7 = (uint32_t)(uintptr_t)((KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0u, t6, 0u, 0u, edi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t7 = (uint32_t)(uintptr_t)((KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0u, t6, 0u, 0u, edi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
                 t8 = (*out_edx);
                 xi_st32(pnx_sp0 + (-76), (uint32_t)(0u));
                 xi_st32(pnx_sp0 + (-80), (uint32_t)(t6));

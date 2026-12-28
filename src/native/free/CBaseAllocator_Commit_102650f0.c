@@ -31,7 +31,7 @@ uintptr_t CBaseAllocator_Commit(void *self, uint32_t in_ebx, uint32_t in_edi, ui
     uintptr_t loc_c;
     uintptr_t t1;
     uintptr_t t10;
-    struct o_1000f790_v127 *t11;
+    struct o_1000be50_v51 *t11;
     uintptr_t t12;
     uint32_t t13;
     uintptr_t t14;
@@ -110,9 +110,9 @@ L_10265184:;
     return 0u;
 L_1026514b:;
     *out_eax = (uint32_t)eax;
-    *out_edx = (uintptr_t)((struct o_n9057 *)((unsigned char *)((struct o_102650f0_v20 *)esi) - XI_BY(12, 16)))->f_0;
-    t5 = ((struct o_n9057 *)((unsigned char *)((struct o_102650f0_v20 *)esi) - XI_BY(12, 16)))->f_0;
-    t6 = XI_CALL_AT(-24, (uintptr_t)t5->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_n9057 *)((unsigned char *)((struct o_102650f0_v20 *)esi) - XI_BY(12, 16)))));
+    *out_edx = (uintptr_t)((struct o_n9116 *)((unsigned char *)((struct o_102650f0_v20 *)esi) - XI_BY(12, 16)))->f_0;
+    t5 = ((struct o_n9116 *)((unsigned char *)((struct o_102650f0_v20 *)esi) - XI_BY(12, 16)))->f_0;
+    t6 = XI_CALL_AT(-24, (uintptr_t)t5->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_n9116 *)((unsigned char *)((struct o_102650f0_v20 *)esi) - XI_BY(12, 16)))));
     t7 = (uint32_t)(*out_ecx);
     t8 = (*out_edx);
     if (((int32_t)t6) >= 0)

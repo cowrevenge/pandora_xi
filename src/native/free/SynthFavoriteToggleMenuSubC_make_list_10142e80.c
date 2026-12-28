@@ -22,8 +22,8 @@ void SynthFavoriteToggleMenuSubC_make_list(uint32_t pnx_entry, unsigned char *se
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
 uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -174,7 +174,7 @@ E_10142ea9:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t5 = (SynthFavoriteToggleMenuSubC_make_list_inner_step_b((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (SynthFavoriteToggleMenuSubC_make_list_inner_step_b((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     xi_st32(self + (8), (uint32_t)(t5 + 3u));
@@ -264,7 +264,7 @@ E_10142f3a:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x24u;
-        t22 = (get_font_by_index(4u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t22 = (get_font_by_index(4u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t23 = (*out_edx);
         t24 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t22) + (0))) + (520));
         eax = xi_ld32(XI_PTR(unsigned char *, t22) + (0));
@@ -279,7 +279,7 @@ E_10142f3a:
 E_10142f22:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x24u;
-        t20 = (get_font_by_index(4u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t20 = (get_font_by_index(4u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t21 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t20) + (0))) + (520));
         eax = t20;
         edx = t21;
@@ -308,7 +308,7 @@ E_10142fa7:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x24u;
-        t33 = (get_font_by_index(4u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t33 = (get_font_by_index(4u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t34 = (*out_edx);
         t35 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t33) + (0))) + (744));
         eax = xi_ld32(XI_PTR(unsigned char *, t33) + (0));
@@ -325,7 +325,7 @@ E_10142fa7:
 E_10142f8f:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x24u;
-        t31 = (get_font_by_index(4u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t31 = (get_font_by_index(4u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t32 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t31) + (0))) + (744));
         eax = t31;
         edx = t32;
@@ -498,7 +498,7 @@ E_1014318f:
     *out_edi = edi;
     *out_eax = t62;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t63 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t62, t61, 0u, t61, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t63 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t62, t61, 0u, t61, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t64 = (*out_edx);
     eax = t63;
     edx = t64;

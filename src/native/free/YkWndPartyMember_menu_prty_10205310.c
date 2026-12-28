@@ -6,12 +6,12 @@
 #include "YkWndPartyLeader1_fn_100e8b80_100e8b80.h"
 #include "send_0x077_group_change2_100e9420.h"
 
-void YkWndPartyMember_menu_prty(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndPartyMember_menu_prty(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -64,6 +64,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t8;
 L_1020533d: ;
     pnx_esp = pnx_sp0_src - 0x0u;
-    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385498u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    return;
+    return (uint32_t)(CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385498u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)));
 }

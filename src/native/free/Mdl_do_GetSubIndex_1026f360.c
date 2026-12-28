@@ -4,13 +4,13 @@
 #include "Chn_GetSubIndex_1027df90.h"
 #include "Mdl_do_GetFlagByte14_1026f490.h"
 
-void Mdl_do_GetSubIndex(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t Mdl_do_GetSubIndex(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 double d1;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -86,5 +86,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         eax = (XI_GLOBAL(uint32_t, 0x1099aed8u));
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

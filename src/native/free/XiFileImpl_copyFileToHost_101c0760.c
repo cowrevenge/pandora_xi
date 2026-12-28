@@ -20,7 +20,7 @@ unsigned af;
     uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_328;
     uint32_t loc_32c;
     uint32_t loc_330;
@@ -129,7 +129,7 @@ E_101c0814:
         *out_eax = eax;
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
         pnx_esp = pnx_sp0_src - 0x334u;
-    t2 = (uint32_t)(uintptr_t)((TextInputFiles_CopyPathByMode((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0x100u, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (uint32_t)(uintptr_t)((TextInputFiles_CopyPathByMode((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0x100u, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
         t3 = (*out_edx);
         if ((int32_t)t2 <= 0)
         {
@@ -163,7 +163,7 @@ E_101c0843:
     *out_ebx = 0u;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x334u;
-    t6 = (uint32_t)(uintptr_t)((path_join_slash((uint32_t)(uintptr_t)(self), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-796)), 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t6 = (uint32_t)(uintptr_t)((path_join_slash((uint32_t)(uintptr_t)(self), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-796)), 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     if ((int32_t)t6 >= 0) goto L_101c0864;
     eax = t6;
 E_101c0854:
@@ -184,7 +184,7 @@ E_101c0864:
     xi_st32(pnx_sp0 + (-532), (uint32_t)(arg3));
     *out_eax = arg3;
     pnx_esp = pnx_sp0_src - 0x334u;
-    t7 = (XiFileImpl__convertToOpenMode(arg4, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t7 = (XiFileImpl__convertToOpenMode(arg4, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     xi_st32(pnx_sp0 + (-824), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-804))));
     xi_st32(pnx_sp0 + (-528), (uint32_t)(t7));
     t8 = pnx_gcall_at(pnx_esp, 0x1019f960u, 0x6u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (496))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-804))), 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-804))));

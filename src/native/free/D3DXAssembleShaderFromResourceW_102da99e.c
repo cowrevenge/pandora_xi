@@ -57,7 +57,7 @@ uintptr_t D3DXAssembleShaderFromResourceW(uint32_t pnx_entry, uintptr_t arg4, ui
 #define l_400 (*(uint32_t *)(uintptr_t)(xi_my + (-1024)))
 #define l_3fc (*(uintptr_t *)(uintptr_t)(xi_my + (-1020)))
 #define l_3f8 (*(struct o_102daa2d_buf *)(uintptr_t)(xi_my + (-1016)))
-#define l_10 (*(struct o_n9194 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_n9245 *)(uintptr_t)(xi_my + (-16)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_424;
@@ -72,7 +72,7 @@ uintptr_t D3DXAssembleShaderFromResourceW(uint32_t pnx_entry, uintptr_t arg4, ui
     uint32_t l_400;
     uintptr_t l_3fc;
     struct o_102daa2d_buf l_3f8;
-    struct o_n9194 l_10;
+    struct o_n9245 l_10;
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
@@ -80,9 +80,9 @@ uintptr_t D3DXAssembleShaderFromResourceW(uint32_t pnx_entry, uintptr_t arg4, ui
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uintptr_t t11;
@@ -249,7 +249,7 @@ E_102daa11:;
     *out_ebp = (uintptr_t)(&l_4);
     *out_eax = eax;
     *out_edx = edx;
-    t10 = (CD3DXAssembler_dtor(-1032, (uintptr_t)(&l_3f8), 0u, edx, esi, 0u, out_eax, out_edx), 0u);
+    t10 = (CD3DXAssembler_dtor(-1032, (uintptr_t)(&l_3f8), 0u, edx, esi, 0u, out_eax, out_edx), (uint32_t)(*out_eax));
     t11 = (*out_edx);
     eax = t10;
     edx = t11;

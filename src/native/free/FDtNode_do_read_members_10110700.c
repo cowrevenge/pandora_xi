@@ -15,7 +15,7 @@ uint32_t FDtNode_do_read_members(uint32_t pnx_entry, unsigned char *self, uint32
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -142,7 +142,7 @@ E_1011078c:
             *out_eax = eax;
             *out_edx = t18;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-            t19 = (text_ctor_wrapper_a(eax, t18, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t19 = (text_ctor_wrapper_a(eax, t18, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t20 = (*out_ecx);
             t21 = (*out_edx);
             eax = t19;
@@ -185,7 +185,7 @@ E_101107d2:
     t29 = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t30 = (text_ctor_wrapper_a(eax, t29, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t30 = (text_ctor_wrapper_a(eax, t29, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     xi_st32(self + (40), (uint32_t)(t30));
     *out_ebx = in_ebx;
     *out_esi = in_esi;

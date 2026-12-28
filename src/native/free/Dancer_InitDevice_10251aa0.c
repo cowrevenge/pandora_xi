@@ -23,9 +23,9 @@ uint32_t Dancer_InitDevice(uint32_t pnx_entry, unsigned char *self, uint32_t in_
     uint32_t pnx_esp = pnx_sp0_src - 0x490u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_484;
     uint32_t loc_488;
     uint32_t t1;
@@ -224,7 +224,7 @@ E_10251b65:
     t18 = (XI_GLOBAL(uint32_t, 0x10669410u));
     t19 = (XI_GLOBAL(uint32_t, 0x1066940cu));
     pnx_esp = pnx_sp0_src - 0x480u;
-    t20 = (sqMemPoolRegister(XI_CAST(unsigned char *, (*out_ecx)), 1u, t18, t19, 0x1038992cu, eax, in_ebp, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (sqMemPoolRegister(XI_CAST(unsigned char *, (*out_ecx)), 1u, t18, t19, 0x1038992cu, eax, in_ebp, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     eax = t20;
@@ -233,7 +233,7 @@ E_10251b65:
 E_10251b82:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x454u);
-    t23 = (sqgxContext_Create(0u, 0u, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t23 = (sqgxContext_Create(0u, 0u, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t23;
 E_10251b8a:
     t24 = (XI_GLOBAL(uint32_t, 0x1066941cu));
@@ -388,7 +388,7 @@ E_10251cdf:
     xi_st32(pnx_sp0 + (-1124), (uint32_t)(0u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x450u;
-    t52 = (sqgxTextureDraw(0u, 0u, 1u, 0x10389874u, xi_ld32(pnx_sp0 + (-1112)), xi_ld32(pnx_sp0 + (-1108)), esi, in_ebx, edi, (pnx_esp - 0x18u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t52 = sqgxTextureDraw(0u, 0u, 1u, 0x10389874u, xi_ld32(pnx_sp0 + (-1112)), xi_ld32(pnx_sp0 + (-1108)), esi, in_ebx, edi, (pnx_esp - 0x18u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     eax = t52;
 E_10251ce7:
     *out_esi = xi_ld32(pnx_sp0 + (-1104));

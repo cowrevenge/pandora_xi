@@ -20,12 +20,12 @@ extern void png_error(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uint
 #ifdef XI_JUDGE32
 #include "png_warning_102bca0a.h"
 #ifdef XI_STACK
-#define png_warning(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) (png_warning)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#define png_warning(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(png_warning)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
 #else
-#define png_warning(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) (png_warning)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#define png_warning(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(png_warning)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
 #endif
 #else
-extern void png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+extern uintptr_t png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define png_warning(sp, ...) (png_warning)(__VA_ARGS__)
 #endif
 /* not converted yet: png_get_int_32 */
@@ -92,10 +92,10 @@ void png_handle_oFFs(uint32_t pnx_entry, void *self, struct o_102c4c1a_2 *arg1, 
     uintptr_t t15;
     uintptr_t t16;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     void *t7;
     uintptr_t t8;
     uintptr_t t9;
@@ -244,7 +244,7 @@ E_102c5bb8:;
     l_1c = (uintptr_t)(&g_103c90c4);
     l_20 = (uintptr_t)arg1;
     *out_eax = eax;
-    t1 = (png_error(-36, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c90c4), in_ebx, in_edi, in_edx, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)arg1, (uintptr_t)(&g_103c90c4), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), 0u);
+    t1 = (png_error(-36, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c90c4), in_ebx, in_edi, in_edx, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)arg1, (uintptr_t)(&g_103c90c4), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
     t2 = (*out_edx);
     eax = t1;
     ecx = (uintptr_t)(&g_103c90c4);
@@ -264,7 +264,7 @@ E_102c5bd0:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t3 = (png_warning(-36, 0x0u, (uintptr_t)arg1, (uintptr_t)((uintptr_t *)loc_1c), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi), 0u);
+    t3 = png_warning(-36, 0x0u, (uintptr_t)arg1, (uintptr_t)((uintptr_t *)loc_1c), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi);
     t4 = (uintptr_t)((void *)(*out_ecx));
     t5 = (*out_edx);
     l_24 = arg3;
@@ -316,7 +316,7 @@ E_102c5c00:;
     l_24 = (uintptr_t)arg1;
     *out_eax = (uintptr_t)(&l_10);
     *out_ecx = (uintptr_t)((void *)ecx);
-    t6 = ((XI_AT(-40) png_crc_read((struct o_102c4595_0 *)arg1, &l_10, 9u, 0u, 0u, out_eax, out_ecx, out_edx)), 0u);
+    t6 = ((XI_AT(-40) png_crc_read((struct o_102c4595_0 *)arg1, &l_10, 9u, 0u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
     t7 = ((void *)(*out_ecx));
     t8 = (*out_edx);
     l_28 = 0u;

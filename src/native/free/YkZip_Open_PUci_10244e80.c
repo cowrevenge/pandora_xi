@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkZip_Open_PUci_10244e80.h"
 
-void YkZip_Open_PUci(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t YkZip_Open_PUci(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t edx;
 
     if ((uint8_t)arg1 == 0u)
@@ -27,5 +27,5 @@ uint32_t eax;
         xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669078u))) + (44), (uint32_t)(edx));
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

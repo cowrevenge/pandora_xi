@@ -26,9 +26,9 @@ uintptr_t YkWndListItem_do_reset_thunk_a(struct o_10160e40_0 *self, uintptr_t ar
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t edx;
-    struct o_10065250_v108 *t1;
+    struct o_10065250_v113 *t1;
     uintptr_t t2;
-    struct o_10065250_v108 *t3;
+    struct o_10065250_v113 *t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -39,7 +39,7 @@ uintptr_t YkWndListItem_do_reset_thunk_a(struct o_10160e40_0 *self, uintptr_t ar
     if (((int32_t)arg1) >= 32)
     {
         *out_eax = arg1;
-        t3 = ((XI_AT(-8) CTkMenuResource_get_entry((struct o_101c8020_0 *)self, arg1, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), ((struct o_10065250_v108 *)(*out_eax)));
+        t3 = ((XI_AT(-8) CTkMenuResource_get_entry((struct o_101c8020_0 *)self, arg1, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), ((struct o_10065250_v113 *)(*out_eax)));
         t4 = (*out_edx);
         eax = (uintptr_t)t3;
         edx = t4;
@@ -47,7 +47,7 @@ uintptr_t YkWndListItem_do_reset_thunk_a(struct o_10160e40_0 *self, uintptr_t ar
     else
     {
         *out_edx = in_edx;
-        t1 = (CTkPersonaMainSubB_OnCalc_step_reset_thunk_a_shared_step((uintptr_t)self, arg1, out_eax), ((struct o_10065250_v108 *)(*out_eax)));
+        t1 = (CTkPersonaMainSubB_OnCalc_step_reset_thunk_a_shared_step((uintptr_t)self, arg1, out_eax), ((struct o_10065250_v113 *)(*out_eax)));
         t2 = (*out_edx);
         eax = (uintptr_t)t1;
         edx = t2;

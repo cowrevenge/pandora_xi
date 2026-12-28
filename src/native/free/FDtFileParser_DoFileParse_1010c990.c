@@ -249,7 +249,7 @@ E_1010caa2:
                         *out_eax = eax;
                         *out_ecx = ecx;
                     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-                        t17 = (FDtDataSet_fn_101085e0(0x70u, 0u, 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t17 = (FDtDataSet_fn_101085e0(0x70u, 0u, 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                         t18 = (*out_ecx);
                         t19 = (*out_edx);
                         if (t17 == 0u)
@@ -267,7 +267,7 @@ E_1010cab0:
                             *out_eax = eax;
                             *out_edx = t20;
                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-                            t21 = (FDtDataSet_ctor(eax, t20, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                            t21 = (FDtDataSet_ctor(eax, t20, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                             t22 = (*out_ecx);
                             t23 = (*out_edx);
                             eax = t21;

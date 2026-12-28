@@ -18,7 +18,7 @@ uint32_t cmd_chatmode(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -70,7 +70,7 @@ E_1008084c:
     *out_eax = in_eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (FsPreParser_get_ptr_defaultHeader(ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (FsPreParser_get_ptr_defaultHeader(ecx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;

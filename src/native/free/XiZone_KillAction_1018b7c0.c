@@ -74,7 +74,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    *out_eax = (YmResourceFile_fn_10072fb0(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    *out_eax = (YmResourceFile_fn_10072fb0(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
 
     /*
        After FUN_10072fb0 returns with ret 4, the original stack is:
@@ -90,7 +90,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    *out_eax = (Scheduler_Kill(XI_CAST(unsigned char *, ecx), edx, arg_0xc, edx, (pnx_esp - 0xcu), out_edx), 0u);
+    *out_eax = Scheduler_Kill(XI_CAST(unsigned char *, ecx), edx, arg_0xc, edx, (pnx_esp - 0xcu), out_edx);
 
     /*
        The original ends with ret 0xc.  The final eax and edx are

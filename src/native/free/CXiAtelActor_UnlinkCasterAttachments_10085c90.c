@@ -117,7 +117,7 @@ E_10085cb7:;
 L_10085cd1:;
 E_10085cd1:;
     t2 = ((struct o_10085c90_v37 *)eax)->f_2c;
-    self->f_68 = (struct o_n7175 *)t2;
+    self->f_68 = (struct o_n7197 *)t2;
     arg1->f_2c = 0u;
     ((XI_AT(-12) YmAttachments_YmAttachments_OnDeleteCaster((struct o_1003b750_0 *)arg1, 0u, (uintptr_t)((struct o_10085c90_7 *)(*out_edx)), out_edx)), 0u);
 L_10085ce7:;

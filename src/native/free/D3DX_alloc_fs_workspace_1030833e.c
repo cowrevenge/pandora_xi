@@ -20,7 +20,7 @@ void D3DX_alloc_fs_workspace(uint32_t pnx_entry, void *self, uint32_t in_ebp, ui
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    struct o_1000f790_v127 *t1;
+    struct o_1000be50_v51 *t1;
     uintptr_t t2;
     void *t3;
     uintptr_t t4;

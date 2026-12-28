@@ -24,7 +24,7 @@ uint32_t gcSwitchProposal(void *self, uintptr_t arg1, uintptr_t arg2, uint32_t i
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uint32_t of;
     uint32_t pf;
@@ -59,7 +59,7 @@ uint32_t gcSwitchProposal(void *self, uintptr_t arg1, uintptr_t arg2, uint32_t i
 L_100f8ce1:;
     return (uint32_t)eax & 0xffffff00u;
 L_100f8ce5:;
-    ((struct o_100f8cc0_v11 *)esi)->f_4 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100f8cc0_v12 *)esi)->f_4 = (uint8_t)((uint8_t)arg1);
     if (arg2 == 0)
     {
         edi = esi + 5u;
@@ -76,7 +76,7 @@ L_100f8ce5:;
         ecx = t4;
         edx = t5;
     }
-    ((struct o_100f8cc0_v11 *)esi)->f_9b = (uint8_t)0u;
+    ((struct o_100f8cc0_v12 *)esi)->f_9b = (uint8_t)0u;
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;

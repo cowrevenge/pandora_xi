@@ -13,7 +13,7 @@ uint32_t gcLoginCliinitProc(uint32_t pnx_entry, unsigned char *self, uint32_t ar
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_48;
     uint32_t t1;
     uint32_t t2;
@@ -110,7 +110,7 @@ E_100ef174:
     xi_st32(pnx_sp0 + (-76), (uint32_t)(0xbb9u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
-    t9 = (XiErrDispose(0xbb9u, 0u, 0u, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (XiErrDispose(0xbb9u, 0u, 0u, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     *out_esi = xi_ld32(pnx_sp0 + (-72));
     return 0xffffffffu;
 L_100ef14e: ;

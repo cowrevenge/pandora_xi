@@ -43,7 +43,7 @@ uint32_t save_data_slot_read_zip(uint32_t pnx_entry, struct o_10244140_1 *arg1, 
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (uint32_t)(*out_eax);
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
@@ -52,7 +52,7 @@ uint32_t save_data_slot_read_zip(uint32_t pnx_entry, struct o_10244140_1 *arg1, 
     uintptr_t t12;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
     uint32_t t7;
@@ -155,7 +155,7 @@ uint32_t save_data_slot_read_zip(uint32_t pnx_entry, struct o_10244140_1 *arg1, 
     }
 E_10244140:;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-16) XiFileManager_XiFileManager_forward_to_TextInputFiles_GetFileSize24((uint32_t)eax, out_ecx, out_edx)), 0u);
+    t1 = (XI_AT(-16) XiFileManager_XiFileManager_forward_to_TextInputFiles_GetFileSize24((uint32_t)eax, out_ecx, out_edx));
     t2 = (uint32_t)(*out_edx);
     arg1->f_4 = t1;
     if (((int32_t)t1) >= 0)
@@ -180,7 +180,7 @@ E_10244162:;
         arg1->f_10 = t3;
     }
 E_10244175:;
-    t4 = (uint32_t)arg1->f_4;
+    t4 = arg1->f_4;
     t5 = arg1->f_10;
     *out_eax = t4;
     *out_edx = (uintptr_t)(&arg1->p_118);

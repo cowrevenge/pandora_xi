@@ -2,10 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcPMsgDbg_ScanMessageCB_shared_step_a_10067e70.h"
 
-void gcPMsgDbg_ScanMessageCB_shared_step_a(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src)
+uint32_t gcPMsgDbg_ScanMessageCB_shared_step_a(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -56,7 +56,7 @@ L_10067ea6: ;
     case 0x10067eeau: goto L_10067eea;
     default: XI_TRAP(0x10067eb9u, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_10067ec0: ;
     if (xi_ld8(XI_PTR(unsigned char *, eax) + (1)) == 0x3du)
     {
@@ -109,7 +109,7 @@ L_10067f03: ;
     case 0x10067fa9u: goto L_10067fa9;
     default: XI_TRAP(0x10067f15u, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_10067edb: ;
     if (xi_ld8(XI_PTR(unsigned char *, eax) + (1)) != 0x3du) goto L_10067eea;
     xi_st8(XI_PTR(unsigned char *, ecx) + (1), (uint8_t)(0x3du));
@@ -222,5 +222,5 @@ L_10067fa9: ;
     }
     xi_st8(XI_PTR(unsigned char *, ecx) + (0), (uint8_t)(0u));
     xi_st32(self + (1536), (uint32_t)(eax));
-    return;
+    return (uint32_t)(eax);
 }

@@ -10,7 +10,7 @@
 #else
 extern uintptr_t ZoneMap_GetTail(uintptr_t *);
 #endif
-void ZoneMap_AppendToList(struct o_1000f790_v127 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
+void ZoneMap_AppendToList(struct o_1000be50_v51 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     *out_eax = g_1065cb04;
     uintptr_t iVar1;
@@ -19,8 +19,8 @@ void ZoneMap_AppendToList(struct o_1000f790_v127 *param_1, uintptr_t *out_eax, u
         iVar1 = (ZoneMap_GetCurrent(out_eax), (*out_eax));
         if (iVar1 != (uintptr_t)param_1)
         {
-            iVar1 = (uintptr_t)((struct o_1002c800_v8 *)ZoneMap_GetTail(out_edx));
-            ((struct o_1002c800_v8 *)iVar1)->f_4 = (uintptr_t)param_1;
+            iVar1 = (uintptr_t)((struct o_1002c800_v10 *)ZoneMap_GetTail(out_edx));
+            ((struct o_1002c800_v10 *)iVar1)->f_4 = (uintptr_t)param_1;
             param_1->f_4 = 0;
         }
     }
@@ -30,4 +30,4 @@ void ZoneMap_AppendToList(struct o_1000f790_v127 *param_1, uintptr_t *out_eax, u
 #undef ZoneMap_GetTail
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ZoneMap_AppendToList(a0, a1, a2) ZoneMap_AppendToList((struct o_1000f790_v127 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define ZoneMap_AppendToList(a0, a1, a2) ZoneMap_AppendToList((struct o_1000be50_v51 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -14,8 +14,8 @@ uint32_t diary_entry_delete(unsigned char *self, uint32_t arg1, uint32_t in_df, 
     uint32_t pnx_esp = pnx_sp0_src - 0x38u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

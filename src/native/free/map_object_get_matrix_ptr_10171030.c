@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "map_object_get_matrix_ptr_10171030.h"
 
-void map_object_get_matrix_ptr(struct o_10171030_0 *self, uintptr_t arg1, struct o_100279b0_0 *arg2)
+uintptr_t map_object_get_matrix_ptr(struct o_10171030_0 *self, uintptr_t arg1, struct o_100279b0_0 *arg2)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -67,8 +67,8 @@ void map_object_get_matrix_ptr(struct o_10171030_0 *self, uintptr_t arg1, struct
         arg2->f_3c = t15;
         eax = t15;
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define map_object_get_matrix_ptr(a0, a1, a2) map_object_get_matrix_ptr((struct o_10171030_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_100279b0_0 *)(uintptr_t)(a2))
+#define map_object_get_matrix_ptr(a0, a1, a2) ((uint32_t)(uintptr_t)map_object_get_matrix_ptr((struct o_10171030_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_100279b0_0 *)(uintptr_t)(a2)))

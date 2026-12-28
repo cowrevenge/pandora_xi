@@ -70,7 +70,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
     *out_eax = (eax & 0xffffff00u) | loc_4 >> 0x18u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t4 = (CTkInputCtrl_fn_10157780(XI_CAST(struct CTkInputCtrl *, t3), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 1u), 0u);
+    t4 = CTkInputCtrl_fn_10157780(XI_CAST(struct CTkInputCtrl *, t3), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 1u);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(esi));

@@ -148,7 +148,7 @@ E_1019c65e:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4cu;
 
-    t9 = (FsKeyLayoutMenu_menu_key_topu_shared_step(t8, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (FsKeyLayoutMenu_menu_key_topu_shared_step(t8, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t9;
 E_1019c68e:
     xi_st8(pnx_sp0 + (-48), (uint8_t)((uint8_t)eax));
@@ -194,7 +194,7 @@ E_1019c744:
     *out_ecx = t13;
     pnx_esp = pnx_sp0_src - 0x54u;
 
-    t14 = (YmDrawString_wrapper(t13, t12, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0x80808080u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (YmDrawString_wrapper(t13, t12, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0x80808080u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t15 = (*out_ecx);
     eax = t14;
     ecx = t15;
@@ -215,7 +215,7 @@ E_1019c76c:
     *out_edx = (uint32_t)((int32_t)eax >> 0x1fu);
     pnx_esp = pnx_sp0_src - 0x68u;
 
-    t19 = (YmDrawString_wrapper(t18, t17, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), 0x80808080u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t19 = (YmDrawString_wrapper(t18, t17, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), 0x80808080u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t20 = (*out_edx);
     eax = t19;
     edx = t20;
@@ -284,7 +284,7 @@ E_1019c796:
     *out_edx = t21;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
 
-    t23 = (YmDrawString_wrapper(t22, t21, 0x1037a800u, 0x80808080u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t23 = (YmDrawString_wrapper(t22, t21, 0x1037a800u, 0x80808080u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t24 = (*out_edx);
     eax = t23;
     edx = t24;

@@ -6,12 +6,12 @@
 #ifdef XI_JUDGE32
 #include "CTkMenuCtrlData_GetButtonScale_10118980.h"
 #ifdef XI_STACK
-#define CTkMenuCtrlData_GetButtonScale(sp, a0, a1, a2, a3, a4, a5, a7, a8) (CTkMenuCtrlData_GetButtonScale)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define CTkMenuCtrlData_GetButtonScale(sp, a0, a1, a2, a3, a4, a5, a7, a8) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_GetButtonScale)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #else
-#define CTkMenuCtrlData_GetButtonScale(sp, a0, a1, a2, a3, a4, a5, a7, a8) (CTkMenuCtrlData_GetButtonScale)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define CTkMenuCtrlData_GetButtonScale(sp, a0, a1, a2, a3, a4, a5, a7, a8) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_GetButtonScale)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #endif
 #else
-extern void CTkMenuCtrlData_GetButtonScale(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+extern uintptr_t CTkMenuCtrlData_GetButtonScale(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define CTkMenuCtrlData_GetButtonScale(sp, ...) (CTkMenuCtrlData_GetButtonScale)(__VA_ARGS__)
 #endif
 /* not converted yet: CTkMenuCtrlData_BlurFrame_P8KaWindowssss */
@@ -26,7 +26,7 @@ extern void CTkMenuCtrlData_GetButtonScale(uintptr_t, uintptr_t, uintptr_t, uint
 extern void CTkMenuCtrlData_BlurFrame_P8KaWindowssss(uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkMenuCtrlData_BlurFrame_P8KaWindowssss(sp, ...) (CTkMenuCtrlData_BlurFrame_P8KaWindowssss)(__VA_ARGS__)
 #endif
-void menu_button_rect_set(struct o_10117070_0 *self, struct o_10117070_2 *arg_0x4, uintptr_t *out_edx)
+uintptr_t menu_button_rect_set(struct o_10117070_0 *self, struct o_10117070_2 *arg_0x4, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -34,7 +34,7 @@ void menu_button_rect_set(struct o_10117070_0 *self, struct o_10117070_2 *arg_0x
     uintptr_t pnx_callee_edi = 0u;
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;
-    struct o_10117070_2 *eax;
+    uintptr_t eax = 0u;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
@@ -42,7 +42,7 @@ void menu_button_rect_set(struct o_10117070_0 *self, struct o_10117070_2 *arg_0x
     {
         goto L_10117099;
     }
-    eax = arg_0x4;
+    eax = (uintptr_t)arg_0x4;
     if (self->f_0 == 0)
     {
         edx = self->f_0;
@@ -53,27 +53,26 @@ void menu_button_rect_set(struct o_10117070_0 *self, struct o_10117070_2 *arg_0x
     {
         goto L_1011709c;
     }
-    eax->f_0 = (uint16_t)0u;
-    eax->f_2 = (uint16_t)0u;
-    eax->f_4 = (uint16_t)0u;
-    eax->f_6 = (uint16_t)0u;
+    ((struct o_10117070_2 *)eax)->f_0 = (uint16_t)0u;
+    ((struct o_10117070_2 *)eax)->f_2 = (uint16_t)0u;
+    ((struct o_10117070_2 *)eax)->f_4 = (uint16_t)0u;
+    ((struct o_10117070_2 *)eax)->f_6 = (uint16_t)0u;
 L_10117099:;
-    return;
+    return eax;
 L_1011709c:;
     t1 = (uint32_t)((int16_t)self->f_4->f_3a);
-    (CTkMenuCtrlData_GetButtonScale(-12, (uintptr_t)self->f_4->f_5c, (uintptr_t)eax, t1, 0u, edx, 0u, &pnx_callee_edi, out_edx), 0u);
-    return;
+    return CTkMenuCtrlData_GetButtonScale(-12, (uintptr_t)self->f_4->f_5c, (uintptr_t)((struct o_10117070_2 *)eax), t1, 0u, edx, 0u, &pnx_callee_edi, out_edx);
 L_101170b0:;
     t2 = (uintptr_t)self->f_4;
-    arg_0x4 = eax;
+    arg_0x4 = ((struct o_10117070_2 *)eax);
     *out_edx = edx;
     CTkMenuCtrlData_BlurFrame_P8KaWindowssss(0, edx, t2, 0u, (uintptr_t)arg_0x4, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx);
-    return;
-    return;
+    return (uintptr_t)((struct o_10117070_2 *)eax);
+    return 0u;
 }
 
 #undef CTkMenuCtrlData_GetButtonScale
 #undef CTkMenuCtrlData_BlurFrame_P8KaWindowssss
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_button_rect_set(a0, a1, a2, a3) (XI_SP(a1) menu_button_rect_set((struct o_10117070_0 *)(uintptr_t)(a0), (struct o_10117070_2 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define menu_button_rect_set(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) menu_button_rect_set((struct o_10117070_0 *)(uintptr_t)(a0), (struct o_10117070_2 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))

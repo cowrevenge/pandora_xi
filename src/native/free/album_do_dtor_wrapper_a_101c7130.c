@@ -72,7 +72,7 @@ E_101c7150:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t1 = (uint32_t)(uintptr_t)((YkBitmap_dtor_wrapper_a((uint32_t)(uintptr_t)(self), XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)((YkBitmap_dtor_wrapper_a((uint32_t)(uintptr_t)(self), XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;

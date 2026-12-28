@@ -110,7 +110,7 @@ E_10275229:
     *out_eax = eax;
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa0u);
-    t1 = (SqMem_ClassifyBlock(XI_CAST(uint32_t *, esi + 0x10u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (SqMem_ClassifyBlock(XI_CAST(uint32_t *, esi + 0x10u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_ecx);
     if (t1 != 0u)
     {
@@ -178,7 +178,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa0u);
     *out_ecx = t10;
     *out_edx = t11;
     pnx_esp = pnx_sp0_src - 0xb4u;
-    t12 = (SqMem_GetPayloadEnd(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t12 = (SqMem_GetPayloadEnd(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if (t12 < xi_ld32(XI_PTR(unsigned char *, edi) + (88)))

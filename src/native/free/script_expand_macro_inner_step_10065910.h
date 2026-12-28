@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t script_expand_macro_inner_step(struct o_10065910_0 *self, struct o_10065250_v108 *arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx);
+uintptr_t script_expand_macro_inner_step(struct o_10065910_0 *self, struct o_10065250_v113 *arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define script_expand_macro_inner_step(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)script_expand_macro_inner_step((struct o_10065910_0 *)(uintptr_t)(a0), (struct o_10065250_v108 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define script_expand_macro_inner_step(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)script_expand_macro_inner_step((struct o_10065910_0 *)(uintptr_t)(a0), (struct o_10065250_v113 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
 #endif

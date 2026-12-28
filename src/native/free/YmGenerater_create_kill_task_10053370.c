@@ -6,12 +6,12 @@
 #include "YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object_10074a00.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 
-void YmGenerater_create_kill_task(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YmGenerater_create_kill_task(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -43,7 +43,7 @@ uint32_t eax;
     xi_st8(self + (220), (uint8_t)(xi_ld8(self + (220)) & 0xfeu));
     t2 = (xi_ld32(self + (216)) & 0xffff00ffu) | (uint8_t)(xi_ld32(self + (216)) >> 8u | 8u) << 8u;
     xi_st32(self + (216), (uint32_t)(t2));
-    return;
+    return (uint32_t)(eax);
 L_100533b8: ;
     xi_st8(self + (220), (uint8_t)(xi_ld8(self + (220)) & 0xfeu));
     t3 = (xi_ld32(self + (216)) & 0xffff00ffu) | (uint8_t)(xi_ld32(self + (216)) >> 8u | 8u) << 8u;
@@ -106,5 +106,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st32(XI_PTR(unsigned char *, edi) + (24), (uint32_t)(t15));
     xi_st32(XI_PTR(unsigned char *, edi) + (28), (uint32_t)(0x4d670000u));
     *out_edx = t12;
-    return;
+    return (uint32_t)(eax);
 }

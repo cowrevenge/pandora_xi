@@ -2,10 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Sqgx_CopyBlockToContext_1029bcf0.h"
 
-void Sqgx_CopyBlockToContext(uint32_t pnx_sp0_src, uint32_t arg_0x4)
+uint32_t Sqgx_CopyBlockToContext(uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
@@ -35,5 +35,5 @@ L_1029bd11: ;
         eax = eax + 0x10u;
         goto L_1029bd11;
     }
-    return;
+    return (uint32_t)(eax);
 }

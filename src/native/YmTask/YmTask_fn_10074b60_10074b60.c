@@ -52,7 +52,7 @@ L_10074b8d: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = (CMoTask_Destructor(esi - 0x34u, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = CMoTask_Destructor(esi - 0x34u, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     if (edi != 1u)
     {

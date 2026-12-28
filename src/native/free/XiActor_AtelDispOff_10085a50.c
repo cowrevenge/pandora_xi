@@ -26,13 +26,13 @@ extern void XiActor_XiActor_SuspendAllGenerater(uintptr_t, uintptr_t, uintptr_t,
 extern void XiActor_XiActor_SuspendAllScheduler(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define XiActor_XiActor_SuspendAllScheduler(sp, ...) (XiActor_XiActor_SuspendAllScheduler)(__VA_ARGS__)
 #endif
-void XiActor_AtelDispOff(struct o_100859d0_0 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void XiActor_AtelDispOff(struct o_100859d0_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t eax;
-    struct o_100859d0_v4 *t1;
+    uintptr_t eax = in_eax;
+    struct o_100859d0_v5 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -64,4 +64,4 @@ void XiActor_AtelDispOff(struct o_100859d0_0 *self, uint32_t in_eax, uintptr_t i
 #undef XiActor_XiActor_SuspendAllScheduler
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_AtelDispOff(a0, a1, a2, a3, a4, a5) (XI_SP(a3) XiActor_AtelDispOff((struct o_100859d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define XiActor_AtelDispOff(a0, a1, a2, a3, a4, a5) (XI_SP(a3) XiActor_AtelDispOff((struct o_100859d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

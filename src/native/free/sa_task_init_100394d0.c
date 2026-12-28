@@ -81,7 +81,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 L_10039519: ;
 E_10039519:
     pnx_esp = pnx_sp0_src - 0x8u;
-    *out_eax = (ThreadPool_CreateSuspendedThread(esi, XI_CAST(unsigned char *, arg1), arg2, arg3, esi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi), 0u);
+    *out_eax = (ThreadPool_CreateSuspendedThread(esi, XI_CAST(unsigned char *, arg1), arg2, arg3, esi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi), (*out_eax));
     xi_st32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (8)) * 4u + 0xcu), (uint32_t)(esi));
     t7 = xi_ld32(self + (8)) + 1u;
     xi_st32(self + (8), (uint32_t)(t7));

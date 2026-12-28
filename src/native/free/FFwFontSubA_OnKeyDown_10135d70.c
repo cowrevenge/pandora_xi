@@ -84,7 +84,7 @@ void FFwFontSubA_OnKeyDown(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_
             *out_eax = (FFwFontSubA_OnKeyDown_step_ClipCursor(-8, (uintptr_t)((struct o_10135d70_4 *)(*out_ecx)), param_2, 0u, (*out_edx), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (*out_eax));
             return;
         case 6:
-            *out_eax = ((uint32_t)FFwFontSubA_wraps_assign_next_row_index_a(-4, (uintptr_t)((struct o_10135d70_4 *)(*out_ecx)), out_eax, &pnx_callee_ecx, out_edx));
+            *out_eax = FFwFontSubA_wraps_assign_next_row_index_a(-4, (uintptr_t)((struct o_10135d70_4 *)(*out_ecx)), out_eax, &pnx_callee_ecx, out_edx);
             return;
         case 8:
             *out_eax = (FFwFontSubA_wraps_assign_next_row_index(-4, (uintptr_t)((struct o_10135d70_4 *)(*out_ecx)), (*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));

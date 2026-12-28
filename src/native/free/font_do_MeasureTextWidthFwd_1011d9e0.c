@@ -40,7 +40,7 @@ E_1011d9e0:
     *out_eax = arg2;
     *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t1 = (NetCellFont_MeasureTextWidthFwd(arg1, arg2, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (NetCellFont_MeasureTextWidthFwd(arg1, arg2, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, arg1 + t1)) == 0u)
@@ -75,11 +75,11 @@ E_1011da0e:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-            t7 = (char_is_double_byte_lead(edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t7 = (char_is_double_byte_lead(edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t8 = (*out_edx);
             t9 = arg1 + esi + t7;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t10 = (NetCellFont_MeasureTextWidthFwd(t9, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t10 = (NetCellFont_MeasureTextWidthFwd(t9, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t11 = (*out_edx);
             edx = t11;
             esi = esi + t10 + t7;

@@ -39,11 +39,11 @@ uintptr_t bgm_stream_open_wave_file(uint32_t pnx_entry, uintptr_t self, struct o
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
-    uintptr_t ebx;
-    uintptr_t ecx;
-    uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t eax = (*out_eax);
+    uintptr_t ebx = in_ebx;
+    uintptr_t ecx = (*out_ecx);
+    uintptr_t edi = in_edi;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
@@ -469,7 +469,7 @@ E_10249bc7:;
     *out_eax = 0u;
     *out_ecx = (uintptr_t)((struct o_1000d950_0 *)edi);
     *out_edx = edx;
-    t5 = ((XI_AT(-28) fn_1031201e((uintptr_t)arg2, (uintptr_t)(&g_1034f2d0), out_eax, out_ecx, out_edx)), 0u);
+    t5 = ((XI_AT(-28) fn_1031201e((uintptr_t)arg2, (uintptr_t)(&g_1034f2d0), out_eax, out_ecx, out_edx)), (*out_eax));
     t6 = (*out_ecx);
     t7 = (uint32_t)(*out_edx);
     if (t5 == 0)
@@ -487,7 +487,7 @@ E_10249bc7:;
     E_10249bec:;
         *out_eax = eax;
         *out_ecx = ecx;
-        t8 = ((XI_AT(-36) fn_103121bf(edi, 1u, 0xcu, ebx, ebx, edi, 0u, out_eax, out_ecx, out_edx)), 0u);
+        t8 = (uint32_t)((XI_AT(-36) fn_103121bf(edi, 1u, 0xcu, ebx, ebx, edi, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         *out_edi = edi;
@@ -539,7 +539,7 @@ E_10249c25:;
         goto L_10249c52;
     }
 E_10249c2b:;
-    if (((struct o_10249af0_v243 *)edi)->f_b != 0x45u)
+    if (((struct o_10249af0_v250 *)edi)->f_b != 0x45u)
     {
         goto L_10249c52;
     }

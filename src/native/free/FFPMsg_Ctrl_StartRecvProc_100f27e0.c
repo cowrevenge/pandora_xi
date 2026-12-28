@@ -25,9 +25,9 @@ void FFPMsg_Ctrl_StartRecvProc(uint32_t pnx_entry, struct o_100f27e0_1 *self, st
     uint32_t cf;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
@@ -442,11 +442,11 @@ E_100f27f3:;
         goto L_100f2816;
     }
 E_100f27fd:;
-    if (((struct o_100f27e0_v205 *)eax)->f_a0 == 0)
+    if (((struct o_100f27e0_v207 *)eax)->f_a0 == 0)
     {
         goto L_100f2816;
     }
-    esi = (uintptr_t)((struct o_100f27e0_v205 *)eax)->f_a0;
+    esi = (uintptr_t)((struct o_100f27e0_v207 *)eax)->f_a0;
 E_100f2807:;
     edi = (uintptr_t)arg1;
     ecx = 0x12u;
@@ -484,12 +484,12 @@ E_100f2807:;
 E_100f2812:;
 L_100f2816:;
 E_100f2816:;
-    if (((struct o_100f27e0_v232 *)eax)->f_4 != 0)
+    if (((struct o_100f27e0_v234 *)eax)->f_4 != 0)
     {
-        eax = ((struct o_100f27e0_v232 *)eax)->f_4;
+        eax = ((struct o_100f27e0_v234 *)eax)->f_4;
         goto L_100f27f3;
     }
-    eax = ((struct o_100f27e0_v232 *)eax)->f_4;
+    eax = ((struct o_100f27e0_v234 *)eax)->f_4;
 L_100f281d:;
 E_100f281d:;
     if (((struct o_100f27e0_21 *)edx) == 0)
@@ -505,12 +505,12 @@ E_100f2823:;
         goto L_100f288c;
     }
 E_100f282d:;
-    if (((struct o_100f27e0_v239 *)ecx)->f_4 != 0)
+    if (((struct o_100f27e0_v241 *)ecx)->f_4 != 0)
     {
-        ecx = (uintptr_t)((struct o_100f27e0_v239 *)ecx)->f_4;
+        ecx = (uintptr_t)((struct o_100f27e0_v241 *)ecx)->f_4;
         goto L_100f2823;
     }
-    ecx = (uintptr_t)((struct o_100f27e0_v239 *)ecx)->f_4;
+    ecx = (uintptr_t)((struct o_100f27e0_v241 *)ecx)->f_4;
 L_100f2834:;
 E_100f2834:;
     if (self->f_18 < 0x1eu)
@@ -569,7 +569,7 @@ E_100f288c:;
     }
 E_100f289d:;
     t2 = ((uint32_t)eax & 0xffff0000u) | self->f_8;
-    (XI_AT(-32) FFPMsg_Ctrl_StartRecvProc_step_MsgOperation_launch(0u, (struct o_100f3310_1 *)((struct o_100f27e0_v276 *)ecx), (uintptr_t)self, t2, arg1, in_ebx, edi, edx, esi, (struct o_100f3310_1 *)esi, out_eax, &pnx_callee_ebx, out_edx, &pnx_callee_esi));
+    (XI_AT(-32) FFPMsg_Ctrl_StartRecvProc_step_MsgOperation_launch(0u, (struct o_100f3310_1 *)((struct o_100f27e0_v278 *)ecx), (uintptr_t)self, t2, arg1, in_ebx, edi, edx, esi, (struct o_100f3310_1 *)esi, out_eax, &pnx_callee_ebx, out_edx, &pnx_callee_esi));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

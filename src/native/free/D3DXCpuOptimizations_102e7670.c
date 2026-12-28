@@ -97,7 +97,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
                 edx = t7;
                 xi_st32(pnx_sp0 + (-20), (uint32_t)(0x103cc410u));
                 pnx_esp = pnx_sp0_src - 0x10u;
-                *out_eax = (x3d_D3DXInitFastTable(0x103cc410u), 0u);
+                *out_eax = x3d_D3DXInitFastTable(0x103cc410u);
                 XI_GLOBAL(uint32_t, 0x103ccc54u) = (uint32_t)(1u);
 ;
 L_102e7740: ;

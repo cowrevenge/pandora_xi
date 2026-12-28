@@ -38,7 +38,7 @@ extern uintptr_t sqmdIO_path_has_extension(uintptr_t, uintptr_t, uintptr_t, uint
 extern uintptr_t sqshIOLoad(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sqshIOLoad(sp, ...) (sqshIOLoad)(__VA_ARGS__)
 #endif
-void sqshIOLoadByFormat(uintptr_t param_1, uintptr_t in_cf, uintptr_t in_df, uint32_t in_edi, struct o_102795c0_v21 *in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqshIOLoadByFormat(uintptr_t param_1, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_edi, struct o_102795c0_v21 *in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
@@ -69,4 +69,4 @@ void sqshIOLoadByFormat(uintptr_t param_1, uintptr_t in_cf, uintptr_t in_df, uin
 #undef sqshIOLoad
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqshIOLoadByFormat(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) sqshIOLoadByFormat((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_102795c0_v21 *)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define sqshIOLoadByFormat(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) sqshIOLoadByFormat((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_102795c0_v21 *)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

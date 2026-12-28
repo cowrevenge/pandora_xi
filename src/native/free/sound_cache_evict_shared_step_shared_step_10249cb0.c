@@ -5,7 +5,7 @@
 void sound_cache_evict_shared_step_shared_step(uintptr_t arg1)
 {
     uintptr_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     if (arg1 != 0)
     {
         eax = g_106690fc;
@@ -14,8 +14,8 @@ void sound_cache_evict_shared_step_shared_step(uintptr_t arg1)
         {
             if (((int32_t)((struct o_10249c80_v0 *)eax)->f_8) > ((int32_t)arg1))
             {
-                ecx = (uint32_t)((struct o_10249c80_v0 *)eax)->f_8;
-                ((struct o_10249c80_v0 *)eax)->f_8 = (uint32_t)(ecx - 1u);
+                ecx = ((struct o_10249c80_v0 *)eax)->f_8;
+                ((struct o_10249c80_v0 *)eax)->f_8 = (uint32_t)((uint32_t)ecx - 1u);
             }
         }
         if ((uintptr_t)((((struct o_10249c80_v0 *)eax) + (1))) < (g_106690fc + 0x108u))

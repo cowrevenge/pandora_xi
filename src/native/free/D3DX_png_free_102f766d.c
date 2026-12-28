@@ -19,7 +19,7 @@ uintptr_t D3DX_png_free(uintptr_t param1, uintptr_t param2, uintptr_t eax, uintp
     XI_ENTER
     if ((param1 != 0) && (param2 != 0))
     {
-        *out_eax = (fn_10312eed(-8, (*out_ecx), param2, 0u, 0u, 0u, (*out_edx), 0u, 0u, out_eax, out_ecx, out_edx), 0u);
+        *out_eax = (fn_10312eed(-8, (*out_ecx), param2, 0u, 0u, 0u, (*out_edx), 0u, 0u, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
         *out_ecx = param2;
         *out_edx = (uint32_t)(*out_edx);
     }

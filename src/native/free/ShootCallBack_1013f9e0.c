@@ -5,16 +5,16 @@
 #include "ShootCancelCallBack_1013f970.h"
 #include "fn_10312031_10312031.h"
 
-void ShootCallBack(uint32_t arg2, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ShootCallBack(uint32_t arg2, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x58u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -29,12 +29,12 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-72), (uint32_t)(0u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x5cu);
-    t1 = (ShootCancelCallBack(0u, 0u, 0u, edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = ShootCancelCallBack(0u, 0u, 0u, edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0x1036f5a0u));
     *out_edx = t2;
     pnx_esp = pnx_sp0_src - 0x48u;
-    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036f5a0u, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1036f5a0u, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0x1036ff80u));
     *out_edx = t4;
@@ -75,5 +75,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x5cu);
         }
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

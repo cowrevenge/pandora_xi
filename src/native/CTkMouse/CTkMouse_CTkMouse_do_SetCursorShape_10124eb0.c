@@ -23,9 +23,9 @@ void CTkMouse_CTkMouse_do_SetCursorShape(uint32_t pnx_entry, struct CTkMouse *se
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_58;
     uint32_t loc_5c;
     uint32_t loc_60;
@@ -128,7 +128,7 @@ E_10124f60:
                 *out_eax = eax;
                 *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x64u);
-                t5 = (KO_MapLocation_fn_10009780(XI_CAST(struct KO_MapLocation *, ecx), 0u, (pnx_esp - 0x8u), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t5 = (KO_MapLocation_fn_10009780(XI_CAST(struct KO_MapLocation *, ecx), 0u, (pnx_esp - 0x8u), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t6 = (*out_edx);
                 eax = t5;
                 edx = t6;
@@ -137,7 +137,7 @@ E_10124f66:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x64u;
-            t7 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t7 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t8 = (*out_edx);
             *out_edx = t8;
             *out_eax = (matrix44_set_identity(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)))), 0u);
@@ -155,7 +155,7 @@ E_10124f66:
             *out_eax = t11;
             *out_edx = (uint32_t)(uintptr_t)(self->field_0x4c) << 6u;
             t12 = (self->field_0x4c);
-            t13 = (Mat4_PostScale(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t13 = Mat4_PostScale(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
             t14 = (*out_edx);
             if (ebx == 0u)
             {
@@ -212,7 +212,7 @@ E_10124f36:
                 xi_st32(pnx_sp0 + (-108), (uint32_t)(t2));
                 *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x64u);
-                t3 = (KO_MapLocation_fn_100097f0(ecx, XI_CAST(struct KO_MapLocation *, t2), 0u, edi, t2, esi, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                t3 = (KO_MapLocation_fn_100097f0(ecx, XI_CAST(struct KO_MapLocation *, t2), 0u, edi, t2, esi, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                 t4 = (*out_edx);
                 if ((XI_GLOBAL(uint32_t, 0x1045666cu)) == 0u)
                 {
@@ -229,7 +229,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x64u);
 E_10124f50:
                     xi_st32(pnx_sp0 + (-104), (uint32_t)(1u));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x64u);
-                    *out_eax = (KO_MapLocation_fn_10009780(XI_CAST(struct KO_MapLocation *, ecx), 1u, (pnx_esp - 0x8u), 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    *out_eax = (KO_MapLocation_fn_10009780(XI_CAST(struct KO_MapLocation *, ecx), 1u, (pnx_esp - 0x8u), 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                     loc_58 = xi_ld32(pnx_sp0 + (-88));
                     loc_5c = xi_ld32(pnx_sp0 + (-92));
                     loc_60 = xi_ld32(pnx_sp0 + (-96));
@@ -252,7 +252,7 @@ E_10125007:
             t21 = (self->field_0x2c);
             xi_st32(pnx_sp0 + (-132), (uint32_t)(t21));
             pnx_esp = pnx_sp0_src - 0x64u;
-            *out_eax = (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)self->field_0x40)) + (uint32_t)(int16_t)(uintptr_t)(self->field_0x44) * 4u))), t21, t20, 0x3f800000u, 0x3f800000u, 0x80808080u, 0u, 0u, 0u, ebx, edi, edx, esi, in_fswx, in_ebp, ebx, edi, esi, (pnx_esp - 0x24u), 0x3f800000u, 0x3f800000u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            *out_eax = (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)self->field_0x40)) + (uint32_t)(int16_t)(uintptr_t)(self->field_0x44) * 4u))), t21, t20, 0x3f800000u, 0x3f800000u, 0x80808080u, 0u, 0u, 0u, ebx, edi, edx, esi, in_fswx, in_ebp, ebx, edi, esi, (pnx_esp - 0x24u), 0x3f800000u, 0x3f800000u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             loc_58 = xi_ld32(pnx_sp0 + (-88));
             loc_5c = xi_ld32(pnx_sp0 + (-92));
             loc_60 = xi_ld32(pnx_sp0 + (-96));

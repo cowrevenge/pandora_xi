@@ -19,9 +19,9 @@ uint32_t sqsdSampling_BakeOntoShape(uint32_t pnx_entry, uint32_t in_edi, uint32_
     uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_8;
     uint32_t t1;
     uint32_t t10;
@@ -80,7 +80,7 @@ E_10299289:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    t1 = (sqgxContext_SelectShaderMode(loc_8, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (sqgxContext_SelectShaderMode(loc_8, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -106,7 +106,7 @@ E_10299298:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
 
-    t7 = (sqDrawableDraw(XI_CAST(unsigned char *, t6), eax, ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t7 = (sqDrawableDraw(XI_CAST(unsigned char *, t6), eax, ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = t7;
@@ -129,7 +129,7 @@ E_102992a9:
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x10u;
 
-    t13 = (SqshDispList_Create((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (SqshDispList_Create((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t14 = (*out_ecx);
     ecx = t14;
     edi = eax;
@@ -143,7 +143,7 @@ E_102992b0:
     *out_edx = t15;
     pnx_esp = pnx_sp0_src - 0x10u;
 
-    t16 = (SqBounds_Copy(eax + 0x14u, t15, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t16 = (SqBounds_Copy(eax + 0x14u, t15, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
     t17 = (*out_edx);
     edx = t17;
     esi = eax;

@@ -14,7 +14,7 @@
 extern uintptr_t menu_holdtime_fn_10210e30(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define menu_holdtime_fn_10210e30(sp, ...) (menu_holdtime_fn_10210e30)(__VA_ARGS__)
 #endif
-void SellCallBack(uint32_t arg1, uintptr_t arg2, uint32_t in_edx, uintptr_t *out_edx)
+void SellCallBack(uint32_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -44,4 +44,4 @@ L_1021028d:;
 #undef menu_holdtime_fn_10210e30
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SellCallBack(a0, a1, a2, a3, a4) (XI_SP(a3) SellCallBack((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))
+#define SellCallBack(a0, a1, a2, a3, a4) (XI_SP(a3) SellCallBack((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

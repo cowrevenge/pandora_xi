@@ -14,7 +14,7 @@ uint32_t MenuPanelsSubD_do_GetItemDataMenber(uint32_t pnx_entry, uint32_t arg1, 
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t t1;
     ;
     switch (pnx_entry)

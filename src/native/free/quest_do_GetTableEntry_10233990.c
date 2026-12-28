@@ -23,11 +23,11 @@ void quest_do_GetTableEntry(uint32_t pnx_entry, unsigned char *self, uint32_t ar
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xd4u;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_98;
     uint32_t loc_9c;
     uint32_t loc_a0;
@@ -173,7 +173,7 @@ E_10233a0b:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa4u);
-        t20 = (KaListBox_fn_10233910(XI_CAST(struct KaListBox *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t20 = (KaListBox_fn_10233910(XI_CAST(struct KaListBox *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t21 = (*out_edx);
         eax = t20;
         edx = t21;
@@ -202,7 +202,7 @@ E_10233a2f:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa4u);
-    t26 = (menu_sortyn_fn_102225f0(1u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t26 = (menu_sortyn_fn_102225f0(1u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t27 = (*out_edx);
     eax = t26;
     edx = t27;
@@ -233,7 +233,7 @@ E_10233ace:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa4u);
-    t39 = (uint32_t)(uintptr_t)((quest_window_draw_text((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_df, ebp, 0u, edi, edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t39 = (uint32_t)(uintptr_t)((quest_window_draw_text((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_df, ebp, 0u, edi, edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
         t40 = (*out_edx);
         xi_st32(pnx_sp0 + (-168), (uint32_t)(2u));
         xi_st32(pnx_sp0 + (-172), (uint32_t)(0u));
@@ -265,7 +265,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa4u);
     t30 = (*out_edx);
     *out_ecx = t29;
     *out_edx = t30;
-    t31 = (roe_get_timed_record_id((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t31 = (roe_get_timed_record_id((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t32 = (*out_ecx);
     t33 = (*out_edx);
     if ((uint16_t)t31 == 0u)
@@ -288,7 +288,7 @@ E_10233a6b:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa4u);
-    t34 = (roe_touch_globals_indirect((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t34 = (roe_touch_globals_indirect((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t35 = (*out_edx);
     if ((uint16_t)t34 == 0u)
     {

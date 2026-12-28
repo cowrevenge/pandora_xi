@@ -3,10 +3,10 @@
 #include "FsLanguageConfigMenuSubA_OnInitialUpdatePrimitive_1019c0c0.h"
 #include "config_get_value_10193850.h"
 
-void FsLanguageConfigMenuSubA_OnInitialUpdatePrimitive(struct o_1019c0c0_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t FsLanguageConfigMenuSubA_OnInitialUpdatePrimitive(struct o_1019c0c0_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uintptr_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -32,7 +32,7 @@ L_1019c0c6:;
     eax = (uint32_t)(((int32_t)(esi - ((uint32_t)(((int32_t)esi) >> 0x1fu)))) >> 1u);
     edx = (uint32_t)(((int32_t)esi) >> 0x1fu);
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -129,7 +129,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t20 = (uint32_t)(uintptr_t)((YkWndClinkItem_OnCalc((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, in_ebp, in_ebx, edi, edx, 0u, (pnx_esp - 0x4u)), 0u));
+    t20 = (uint32_t)(uintptr_t)(YkWndClinkItem_OnCalc((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, in_ebp, in_ebx, edi, edx, 0u, (pnx_esp - 0x4u)));
     t21 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x1066352cu)) == 0u)
     {

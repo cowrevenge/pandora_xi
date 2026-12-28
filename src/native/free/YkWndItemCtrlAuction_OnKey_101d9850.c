@@ -26,10 +26,10 @@ void YkWndItemCtrlAuction_OnKey(uint32_t pnx_entry, unsigned char *self, uint32_
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xa4u;
 uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_88;
     uint32_t loc_8c;
     uint32_t loc_90;
@@ -148,7 +148,7 @@ L_101d9885: ;
 E_101d9885:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x94u);
-    t3 = (YkWndAuctionMain_fn_1020a410((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (YkWndAuctionMain_fn_1020a410((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t4 = (*out_edx);
     if ((uint8_t)t3 != 0u)
     {
@@ -244,7 +244,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x94u);
     t31 = (*out_ecx);
     t32 = (*out_edx);
     *out_edx = t32;
-    t33 = (YmSePlayBeep(XI_CAST(unsigned char *, t31), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t33 = YmSePlayBeep(XI_CAST(unsigned char *, t31), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t34 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-136));
     *out_esi = xi_ld32(pnx_sp0 + (-144));
@@ -390,12 +390,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x94u);
     *out_ebx = ebx;
     *out_eax = t46;
     *out_edx = t45;
-    t48 = (CTkMoneyCtrl_Open(t47, 0u, 0x3b9ac9ffu, 0x101d9a20u, arg4, ebx, 0u, esi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t48 = (CTkMoneyCtrl_Open(t47, 0u, 0x3b9ac9ffu, 0x101d9a20u, arg4, ebx, 0u, esi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t49 = (*out_edx);
     t50 = (XI_GLOBAL(uint32_t, 0x1057824cu));
     xi_st32(XI_PTR(unsigned char *, t50) + (52), (uint32_t)(0x101d97b0u));
     *out_edx = t49;
-    t51 = (CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t50), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t51 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t50), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t52 = (*out_edx);
     eax = t51;
     edx = t52;

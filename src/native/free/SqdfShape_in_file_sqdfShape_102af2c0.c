@@ -15,7 +15,7 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-void SqdfShape_in_file_sqdfShape(void *self, struct o_n9164 **arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SqdfShape_in_file_sqdfShape(void *self, struct o_n9216 **arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -56,4 +56,4 @@ void SqdfShape_in_file_sqdfShape(void *self, struct o_n9164 **arg1, uint32_t in_
 #undef sqMemFree
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqdfShape_in_file_sqdfShape(a0, a1, a2, a3, a4, a5) (XI_SP(a3) SqdfShape_in_file_sqdfShape((void *)(uintptr_t)(a0), (struct o_n9164 **)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define SqdfShape_in_file_sqdfShape(a0, a1, a2, a3, a4, a5) (XI_SP(a3) SqdfShape_in_file_sqdfShape((void *)(uintptr_t)(a0), (struct o_n9216 **)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

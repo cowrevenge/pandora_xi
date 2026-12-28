@@ -5,7 +5,7 @@
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 #include "YmResource_fn_10071060_10071060.h"
 
-void CYyMotionQue_StartMotion(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t CYyMotionQue_StartMotion(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -15,8 +15,8 @@ void CYyMotionQue_StartMotion(unsigned char *self, uint32_t arg4, uint32_t arg1,
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
+uint32_t eax = 0u;
+    uint32_t edx = in_edx;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t2;
@@ -65,12 +65,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t6 = (YmResourceFile_fn_10072fb0(t5, &pnx_callee_eax), pnx_callee_eax);
             t7 = (*out_edx);
             pnx_esp = pnx_sp0_src - 0x20u;
-            t8 = (MotionQueue_ApplyPolicy(0u, XI_CAST(unsigned char *, t7), t6, arg1, t4, loc_4, arg3, in_ebp, in_ebx, in_edi, t7, in_esi, in_sf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), loc_4, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t8 = MotionQueue_ApplyPolicy(0u, XI_CAST(unsigned char *, t7), t6, arg1, t4, loc_4, arg3, in_ebp, in_ebx, in_edi, t7, in_esi, in_sf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), loc_4, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t9 = (*out_edx);
             eax = t8;
             edx = t9;
         }
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

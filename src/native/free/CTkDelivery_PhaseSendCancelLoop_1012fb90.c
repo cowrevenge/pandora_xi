@@ -55,7 +55,7 @@ L_1012fbbb: ;
         t4 = xi_ld32(self + (8));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t5 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t4, 0u, t4, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t4, 0u, t4, (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;

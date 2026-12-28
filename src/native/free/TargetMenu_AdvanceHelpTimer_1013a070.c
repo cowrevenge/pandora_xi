@@ -6,7 +6,7 @@
 #include "TargetMenu_wraps_IsEmpty_10150d60.h"
 #include "TkHelp_AdvanceTimer_1013a030.h"
 
-uint32_t TargetMenu_AdvanceHelpTimer(struct o_100e0c30_v10 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t TargetMenu_AdvanceHelpTimer(struct o_1013a070_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -71,7 +71,7 @@ L_1013a099:;
     eax = t5;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_1013a0bb:;
-    t7 = TkHelp_AdvanceTimer((struct o_10049520_v4 *)self, eax, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
+    t7 = TkHelp_AdvanceTimer((struct o_1013a030_0 *)self, eax, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
     return (t7 & 0xffffff00u) | (((uint8_t)t7) != 0u);
 L_1013a0c9:;
     return (uint32_t)eax & 0xffffff00u;
@@ -79,4 +79,4 @@ L_1013a0c9:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_AdvanceHelpTimer(a0, a1, a2, a3, a4) (XI_SP(a2) TargetMenu_AdvanceHelpTimer((struct o_100e0c30_v10 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define TargetMenu_AdvanceHelpTimer(a0, a1, a2, a3, a4) (XI_SP(a2) TargetMenu_AdvanceHelpTimer((struct o_1013a070_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

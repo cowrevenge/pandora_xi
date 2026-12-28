@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KaHelpMes_fn_10220de0(struct KaHelpMes *self, uint32_t arg1, uint32_t arg2);
+uint32_t KaHelpMes_fn_10220de0(struct KaHelpMes *self, uint32_t arg1, uint32_t arg2);

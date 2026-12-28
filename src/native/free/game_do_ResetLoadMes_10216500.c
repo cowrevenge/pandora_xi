@@ -66,7 +66,7 @@ E_1021651d:
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t3 = (KaHelpMes_ClearHelpMes_wrapper(XI_CAST(unsigned char *, ecx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t3 = (KaHelpMes_ClearHelpMes_wrapper(XI_CAST(unsigned char *, ecx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
@@ -83,12 +83,12 @@ E_10216522:
     *out_ecx = t6;
     *out_edx = t7;
     t9 = (XI_GLOBAL(uint32_t, 0x10664494u));
-    t10 = (FFWCaClrQueryZone(XI_CAST(uint32_t *, t8), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t10 = (FFWCaClrQueryZone(XI_CAST(uint32_t *, t8), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     *out_edx = t12;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t13 = (FFWCaSetQueryStatus(XI_CAST(uint32_t *, t8), 1u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t13 = (FFWCaSetQueryStatus(XI_CAST(uint32_t *, t8), 1u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t14 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x4u;
     (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664494u))), 1u, t8, 1u, 0u, 0u, 0u, in_df, t13, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);

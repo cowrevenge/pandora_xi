@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step_10104e50.h"
 
-void FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step(struct o_10104e50_0 *arg1, uint32_t arg2, uint32_t in_ebx)
+uint32_t FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step(struct o_10104e50_0 *arg1, uint32_t arg2, uint32_t in_ebx)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     if (((int32_t)arg1->f_20) <= 0)
@@ -30,7 +30,7 @@ L_10104e7c:;
     arg1->a_4[(int32_t)eax] = (uint8_t)((uint8_t)arg2);
     arg1->f_20 = (uint16_t)((uint16_t)(arg1->f_20 + 1u));
 L_10104e84:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

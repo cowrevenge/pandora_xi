@@ -3,12 +3,12 @@
 #include "CheckUse_i_shared_step_10101d00.h"
 #include "CheckUse_i_shared_step_inner_step_10101f00.h"
 
-void CheckUse_i_shared_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+uint32_t CheckUse_i_shared_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t esi;
     uint32_t loc_10;
     uint32_t loc_14;
@@ -57,7 +57,7 @@ L_10101db7: ;
     }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = CheckUse_i_shared_step_inner_step(arg1, arg2, arg3, loc_1c, loc_4, loc_20, loc_24, loc_8, loc_c, loc_10, loc_14, loc_18, arg3, arg1, (pnx_esp - 0x34u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
-    return;
+    return (uint32_t)(eax);
 L_10101d64: ;
     loc_1c = (loc_1c & 0xffffff00u) | 1u;
     goto L_10101db7;
@@ -92,7 +92,7 @@ L_10101d86: ;
     case 0x10101db7u: goto L_10101db7;
     default: XI_TRAP(0x10101d9au, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_10101da1: ;
     loc_14 = (loc_14 & 0xffffff00u) | 1u;
     goto L_10101db7;

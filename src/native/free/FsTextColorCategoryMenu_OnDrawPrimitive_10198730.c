@@ -101,7 +101,7 @@ E_10198783:
                 *out_edi = (uint32_t)(uintptr_t)(self);
                 *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
                 pnx_esp = pnx_sp0_src - 0x20u;
-                t4 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), loc_10, 1u, 1u, ebx, 0u, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t4 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), loc_10, 1u, 1u, ebx, 0u, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(0x80808080u));
                 t5 = xi_ld32(XI_PTR(unsigned char *, ebp + xi_ld32(self + (24))));
                 xi_st32(pnx_sp0 + (-40), (uint32_t)(t5));

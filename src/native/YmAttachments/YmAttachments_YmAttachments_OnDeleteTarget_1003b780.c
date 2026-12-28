@@ -18,7 +18,7 @@ extern void YmAttachments_fn_1003c700(uintptr_t, uintptr_t, uintptr_t *);
 void YmAttachments_YmAttachments_OnDeleteTarget(struct o_1003b780_0 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     if (((uint8_t)arg1) == 0u)
     {
@@ -27,7 +27,7 @@ void YmAttachments_YmAttachments_OnDeleteTarget(struct o_1003b780_0 *self, uint3
     else
     {
         *out_edx = in_edx;
-        (YmAttachments_fn_1003c700(-4, (uintptr_t)self, (uint32_t)edx, out_edx), 0u);
+        (YmAttachments_fn_1003c700(-4, (uintptr_t)self, edx, out_edx), 0u);
         t1 = (*out_edx);
         edx = t1;
     }

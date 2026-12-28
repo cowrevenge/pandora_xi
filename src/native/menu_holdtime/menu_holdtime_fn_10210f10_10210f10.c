@@ -8,9 +8,9 @@ uint32_t menu_holdtime_fn_10210f10(struct menu_holdtime *self, uint32_t arg4, ui
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -89,7 +89,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t4 = -((uint8_t)eax != 0u) + 2u;
     *out_eax = t4;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = (YkWndYesno_close(XI_PTRP(unsigned char *, self), t4, (pnx_esp - 0x8u), t4, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = YkWndYesno_close(XI_PTRP(unsigned char *, self), t4, (pnx_esp - 0x8u), t4, (uint32_t *)(uintptr_t)(out_edx));
     return (t5 & 0xffffff00u) | 1u;
     return eax;
 }

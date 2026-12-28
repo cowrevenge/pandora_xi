@@ -5,12 +5,12 @@
 #include "NetCellFont_LinkBefore_10108f40.h"
 #include "NetCellFont_UnlinkBlock_10108d80.h"
 
-void NetCellFont_InsertAndCoalesce(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t NetCellFont_InsertAndCoalesce(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -101,7 +101,7 @@ L_10108857: ;
     xi_st16(XI_PTRP(unsigned char *, self) + (8), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1) + (6))));
 L_1010885f: ;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 L_101087ef: ;
     if (ebp == 0u)
     {

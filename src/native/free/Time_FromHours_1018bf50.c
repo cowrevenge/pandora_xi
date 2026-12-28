@@ -3,7 +3,7 @@
 #include "Time_FromHours_1018bf50.h"
 #include "Time_Normalize_1018bc40.h"
 
-void Time_FromHours(struct o_100741e0_1 *self, uintptr_t arg1)
+void Time_FromHours(struct o_1018bd30_0 *self, uintptr_t arg1)
 {
     uintptr_t pnx_callee_edx = 0u;
     int64_t q1;
@@ -16,9 +16,9 @@ void Time_FromHours(struct o_100741e0_1 *self, uintptr_t arg1)
     t3 = xi_divs((uint32_t)self->a_0[0].f_0, 0x34bc0u);
     t4 = xi_mods((uint32_t)self->a_0[0].f_0, 0x34bc0u);
     t5 = ((((uint32_t)arg1 * 0x34bc0u) + (t2 * 0x4f1a00u)) + t4) + ((t2 >> 0x1fu) * 0x4f1a00u);
-    (Time_Normalize((struct o_1002d680_1 *)self, t5, 0u, 0u, &pnx_callee_edx), 0u);
+    (Time_Normalize((struct o_10042660_0 *)self, t5, 0u, 0u, &pnx_callee_edx), 0u);
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Time_FromHours(a0, a1, a2) Time_FromHours((struct o_100741e0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define Time_FromHours(a0, a1, a2) Time_FromHours((struct o_1018bd30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

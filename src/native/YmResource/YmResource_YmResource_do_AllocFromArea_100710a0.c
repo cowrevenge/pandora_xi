@@ -13,7 +13,7 @@ void YmResource_YmResource_do_AllocFromArea(uint32_t pnx_entry, struct YmResourc
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -60,7 +60,7 @@ E_100710cf:
     {
 E_100710c6:
         pnx_esp = pnx_sp0_src - 0x8u;
-        t5 = (CMoTask_InitVariant12(esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t5 = (CMoTask_InitVariant12(esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         eax = t5;
 E_100710cd: ;
     }
@@ -68,7 +68,7 @@ E_100710d1:
     *out_eax = eax;
     *out_edx = arg1;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = (CMoTask_InitAndRegister(eax, (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x0)), arg1, arg2, 1u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (CMoTask_InitAndRegister(eax, (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x0)), arg1, arg2, 1u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

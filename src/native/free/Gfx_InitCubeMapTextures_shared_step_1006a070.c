@@ -18,16 +18,16 @@ uint32_t Gfx_InitCubeMapTextures_shared_step(struct o_1006a070_0 *self, uintptr_
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    struct o_10025f70_v203 **t1;
-    struct o_10025f70_v203 **t10;
+    struct o_10025f70_v204 **t1;
+    struct o_10025f70_v204 **t10;
     uint32_t t11;
-    struct o_10025f70_v203 *t2;
+    struct o_10025f70_v204 *t2;
     uint32_t t3;
-    struct o_10025f70_v203 **t4;
-    struct o_10025f70_v203 *t5;
+    struct o_10025f70_v204 **t4;
+    struct o_10025f70_v204 *t5;
     uintptr_t t6;
-    struct o_10025f70_v203 **t7;
-    struct o_10025f70_v203 *t8;
+    struct o_10025f70_v204 **t7;
+    struct o_10025f70_v204 *t8;
     uint32_t t9;
     t1 = self->f_ebc;
     t2 = *t1;

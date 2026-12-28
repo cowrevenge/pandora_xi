@@ -20,7 +20,7 @@ void MenuPanels_DrawEntryRows(uint32_t pnx_entry, unsigned char *self, uint32_t 
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -85,7 +85,7 @@ E_1021f950:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t1 = (MenuPanels_GetWindowRect((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = (MenuPanels_GetWindowRect((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -111,7 +111,7 @@ E_1021f98d:
     xi_st8(pnx_sp0 + (-12), (uint8_t)((uint8_t)eax));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t9 = (YkWindows_GetEntryFieldBPercent(1u, 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t9 = (YkWindows_GetEntryFieldBPercent(1u, 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
     eax = t9;
 E_1021f998:
     xi_st8(pnx_sp0 + (-16), (uint8_t)((uint8_t)eax));
@@ -134,7 +134,7 @@ E_1021f998:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t12;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t13 = (uint32_t)(uintptr_t)((MenuPanels_DrawLabelledRow(ebp, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), t12, t11, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 1u), t10, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), edi, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t13 = (uint32_t)(uintptr_t)((MenuPanels_DrawLabelledRow(ebp, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), t12, t11, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 1u), t10, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), edi, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     eax = t13;
@@ -166,7 +166,7 @@ E_1021f9e0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t17;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t18 = (uint32_t)(uintptr_t)((GetCameraDirection(ebp, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), t17, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 6u), (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t18 = (uint32_t)(uintptr_t)((GetCameraDirection(ebp, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), t17, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 6u), (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t19 = (*out_ecx);
     t20 = (*out_edx);
     eax = t18;
@@ -189,7 +189,7 @@ E_1021fa29:
     xi_st8(pnx_sp0 + (-20), (uint8_t)((uint8_t)eax));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t24 = (YkWindows_GetEntryFieldBPercent(2u, 2u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t24 = (YkWindows_GetEntryFieldBPercent(2u, 2u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
     eax = t24;
 E_1021fa34:
     xi_st8(pnx_sp0 + (-12), (uint8_t)((uint8_t)eax));
@@ -212,7 +212,7 @@ E_1021fa34:
     *out_edx = t26;
     t27 = (XI_GLOBAL(uint32_t, 0x104e1be0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t28 = (uint32_t)(uintptr_t)((MenuPanels_DrawLabelledRow(ebp, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t27, t26, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 2u), t25, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 5u), edi, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t28 = (uint32_t)(uintptr_t)((MenuPanels_DrawLabelledRow(ebp, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t27, t26, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 2u), t25, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 5u), edi, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t29 = (*out_ecx);
     t30 = (*out_edx);
     eax = t28;

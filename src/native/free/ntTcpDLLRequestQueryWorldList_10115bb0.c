@@ -17,7 +17,7 @@ uint32_t ntTcpDLLRequestQueryWorldList(unsigned char *self, uint32_t arg1, uint3
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

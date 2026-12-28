@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Occlusion_AreAll16FloatsAccepted_1006ca60.h"
 
-uint32_t Occlusion_AreAll16FloatsAccepted(void *self, struct o_10003710_v50 *arg1, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t Occlusion_AreAll16FloatsAccepted(void *self, struct o_10003710_v53 *arg1, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -46,4 +46,4 @@ L_1006ca85:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Occlusion_AreAll16FloatsAccepted(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) Occlusion_AreAll16FloatsAccepted((void *)(uintptr_t)(a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define Occlusion_AreAll16FloatsAccepted(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) Occlusion_AreAll16FloatsAccepted((void *)(uintptr_t)(a0), (struct o_10003710_v53 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

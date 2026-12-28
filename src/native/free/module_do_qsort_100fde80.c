@@ -23,7 +23,7 @@ extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *)
 extern void fn_103156f3(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define fn_103156f3(sp, ...) (fn_103156f3)(__VA_ARGS__)
 #endif
-void module_do_qsort(void *self, struct o_100fde80_1 *arg1, uintptr_t *arg2, uintptr_t in_edi, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t module_do_qsort(void *self, struct o_100fde80_1 *arg1, uintptr_t *arg2, uintptr_t in_edi, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -32,7 +32,7 @@ void module_do_qsort(void *self, struct o_100fde80_1 *arg1, uintptr_t *arg2, uin
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     double d6;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t ebx;
     uintptr_t ecx;
     uintptr_t edx;
@@ -47,7 +47,7 @@ void module_do_qsort(void *self, struct o_100fde80_1 *arg1, uintptr_t *arg2, uin
     uintptr_t t5;
     uintptr_t t7;
     uint32_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     if (arg1 != 0)
     {
         if (arg2 != 0)
@@ -90,7 +90,7 @@ void module_do_qsort(void *self, struct o_100fde80_1 *arg1, uintptr_t *arg2, uin
                 xi_fpush(pnx_st, pnx_top, d6);
                 t7 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
                 t8 = (uint32_t)(*out_ecx);
-                t9 = (uint32_t)(*out_edx);
+                t9 = (*out_edx);
                 arg1->a_0[(int32_t)((uint32_t)ebx)].a_0[0].f_4 = t7;
                 eax = t7;
                 ecx = t8;
@@ -115,11 +115,11 @@ void module_do_qsort(void *self, struct o_100fde80_1 *arg1, uintptr_t *arg2, uin
             }
         }
     }
-    return;
+    return eax;
 }
 
 #undef free_ftol_10311c6c
 #undef fn_103156f3
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define module_do_qsort(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) module_do_qsort((void *)(uintptr_t)(a0), (struct o_100fde80_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define module_do_qsort(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a5) module_do_qsort((void *)(uintptr_t)(a0), (struct o_100fde80_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

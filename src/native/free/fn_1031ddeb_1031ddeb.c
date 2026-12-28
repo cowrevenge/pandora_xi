@@ -40,7 +40,7 @@ uint32_t fn_1031ddeb(uint32_t pnx_entry, void *self, uintptr_t in_eax, uintptr_t
     double d19;
     double d6;
     uintptr_t eax;
-    uintptr_t ebx;
+    uintptr_t ebx = in_ebx;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
@@ -163,7 +163,7 @@ E_1031de2b:;
     *out_ebp = (uintptr_t)(&l_4);
     *out_eax = eax;
     *out_edx = edx;
-    t20 = (free_cintrindisp1_fragment_1031de33((void *)(*out_ecx), eax, 0, edx), 0u);
+    t20 = (uint32_t)free_cintrindisp1_fragment_1031de33((void *)(*out_ecx), eax, 0, edx);
     t21 = (*out_edx);
     eax = t20;
     edx = t21;

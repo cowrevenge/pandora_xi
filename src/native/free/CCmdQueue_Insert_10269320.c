@@ -122,7 +122,7 @@ E_10269382:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
 
-    t5 = (CBaseList_GetI(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t5 = (CBaseList_GetI(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t5;
 E_1026938a:
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, eax) + (28)) > (int32_t)xi_ld32(XI_PTR(unsigned char *, edi) + (28)))
@@ -161,7 +161,7 @@ E_102693b4:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
 
-    t7 = (CBaseList_AddTailI(0u, XI_CAST(unsigned char *, esi), edi, edx, esi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t7 = (CBaseList_AddTailI(0u, XI_CAST(unsigned char *, esi), edi, edx, esi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t8 = (*out_edx);
     eax = t7;
     edx = t8;
@@ -172,7 +172,7 @@ E_102693d9:
     t13 = xi_ld32(pnx_sp0 + (-32));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
 
-    t14 = (CCmdQueue_SetTimeAdvise(XI_CAST(unsigned char *, t13), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = CCmdQueue_SetTimeAdvise(XI_CAST(unsigned char *, t13), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_ecx);
     eax = t14;
     ecx = t15;
@@ -209,7 +209,7 @@ E_102693c6:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
 
-    t11 = (CBaseList_AddTailI(0u, XI_CAST(unsigned char *, esi), edi, edx, esi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t11 = (CBaseList_AddTailI(0u, XI_CAST(unsigned char *, esi), edi, edx, esi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t12 = (*out_edx);
     eax = t11;
     edx = t12;
@@ -223,7 +223,7 @@ E_102693d0:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
 
-    t9 = (CBaseList_AddHead(0u, XI_CAST(unsigned char *, esi), eax, edi, edi, edx, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t9 = (CBaseList_AddHead(0u, XI_CAST(unsigned char *, esi), eax, edi, edi, edx, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t10 = (*out_edx);
     eax = t9;
     edx = t10;

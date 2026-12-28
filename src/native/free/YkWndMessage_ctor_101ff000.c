@@ -97,7 +97,7 @@ E_101ff058:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-            t7 = (YkWndMessageList_ctor(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t7 = (YkWndMessageList_ctor(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t8 = (*out_ecx);
             t9 = (*out_edx);
             XI_GLOBAL(uint32_t, 0x10663abcu) = (uint32_t)(t7);

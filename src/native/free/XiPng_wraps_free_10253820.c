@@ -21,7 +21,7 @@ void XiPng_wraps_free(void *self, uintptr_t in_edx, uintptr_t in_esi, uintptr_t 
     uintptr_t t10;
     uint32_t t11;
     struct o_10253820_4 *t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
@@ -31,10 +31,10 @@ void XiPng_wraps_free(void *self, uintptr_t in_edx, uintptr_t in_esi, uintptr_t 
     t1 = ((struct o_10253820_4 *)arg_0x4)->f_1c;
     *out_eax = t1;
     t2 = ((struct o_10253820_4 *)arg_0x4);
-    t3 = (uint32_t)((uint32_t)(fn_10312eed(-8, (uintptr_t)self, t1, 0u, 0u, 0u, in_edx, in_esi, 0u, out_eax, out_ecx, out_edx), 0u));
+    t3 = (fn_10312eed(-8, (uintptr_t)self, t1, 0u, 0u, 0u, in_edx, in_esi, 0u, out_eax, out_ecx, out_edx), (*out_eax));
     t4 = (*out_edx);
     t5 = t2->f_20;
-    t6 = (fn_10312eed(-20, t5, t5, 0u, 0u, 0u, t4, in_esi, 0u, out_eax, out_ecx, out_edx), 0u);
+    t6 = (uint32_t)(fn_10312eed(-20, t5, t5, 0u, 0u, 0u, t4, in_esi, 0u, out_eax, out_ecx, out_edx), (*out_eax));
     t7 = (*out_ecx);
     t8 = t2->f_24;
     (fn_10312eed(-16, t7, t8, 0u, 0u, 0u, t8, in_esi, 0u, out_eax, out_ecx, out_edx), 0u);

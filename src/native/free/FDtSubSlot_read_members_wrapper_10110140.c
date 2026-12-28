@@ -8,7 +8,7 @@ void FDtSubSlot_read_members_wrapper(struct o_10110140_0 *param_1, struct o_1011
     *out_esi = (uint32_t)(*out_ecx);
     if (param_1 != param_2)
     {
-        (FDtSubSlot_FDtSubSlot_read_members((struct o_1000f790_v127 *)param_1, (struct o_1000f790_v127 *)in_edi), 0u);
+        (FDtSubSlot_FDtSubSlot_read_members((struct o_1000be50_v51 *)param_1, (struct o_1000be50_v51 *)in_edi), 0u);
         param_1->f_8 = param_2->f_8;
         param_1->f_c = param_2->f_c;
         param_1->f_10 = param_2->f_10;

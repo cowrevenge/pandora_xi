@@ -5,9 +5,9 @@
 void KaMenuMount_do_free_buffers_inner_step(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_ecx = param_1;
-    *out_edx = (uintptr_t)g_10667160;
+    *out_edx = g_10667160;
     *out_eax = 0u;
-    *out_eax = (uint32_t)((0x0u & 0xffff0000u) | (((uint32_t)g_10667160->a_0[(int32_t)param_1]) & 0xffffu));
+    *out_eax = (uint32_t)((0x0u & 0xffff0000u) | (((uint32_t)((struct o_n9046 *)g_10667160)->a_0[(int32_t)param_1]) & 0xffffu));
     return;
 }
 

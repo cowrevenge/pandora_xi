@@ -169,7 +169,7 @@ uint32_t credits_load_from_install_dir(uint32_t pnx_entry, struct o_1019e880_1 *
     }
 E_1019e880:;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)(credits_find_menu_shape_file(-16, (uintptr_t)(&self->p_4), out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u));
+    t1 = (credits_find_menu_shape_file(-16, (uintptr_t)(&self->p_4), out_eax, out_ecx, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
     t2 = (*out_edx);
     if (((int32_t)t1) >= 0)
     {
@@ -207,7 +207,7 @@ E_1019e8b0:;
 L_1019e8b9:;
 E_1019e8b9:;
     t5 = (((uint32_t)edi + self->f_55) + self->f_56) + 1u;
-    *out_eax = (uint32_t)((uint32_t)((XI_AT(-28) TextInputFiles_AllocZeroed(0u, ((void *)(*out_ecx)), (uintptr_t)(&self->f_2c), t5, in_df, eax, edi, edx, in_esi, (struct o_10003710_v50 *)edi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u));
+    *out_eax = (XI_AT(-28) TextInputFiles_AllocZeroed(0u, ((void *)(*out_ecx)), (uintptr_t)(&self->f_2c), t5, in_df, eax, edi, edx, in_esi, (struct o_10003710_v53 *)edi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t6 = (((uint32_t)edi + self->f_55) + self->f_56) + 1u;
     t7 = self->f_55;
     t8 = self->f_2c;

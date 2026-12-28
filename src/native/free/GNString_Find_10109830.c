@@ -32,21 +32,21 @@ L_1010984b:;
     }
     if (((int8_t)edx) < 0)
     {
-        if (((struct o_10067de0_v9 *)ecx)[1].f_0 == 0u)
+        if (((struct o_10064440_v2 *)ecx)[1].f_0 == 0u)
         {
-            edx = (edx & 0xffffff00u) | ((struct o_10067de0_v9 *)ecx)[1].f_0;
+            edx = (edx & 0xffffff00u) | ((struct o_10064440_v2 *)ecx)[1].f_0;
         }
         else
         {
-            edx = (edx & 0xffffff00u) | ((struct o_10067de0_v9 *)ecx)[1].f_0;
-            ecx = (uintptr_t)((((struct o_10067de0_v9 *)ecx) + (1)));
+            edx = (edx & 0xffffff00u) | ((struct o_10064440_v2 *)ecx)[1].f_0;
+            ecx = (uintptr_t)((((struct o_10064440_v2 *)ecx) + (1)));
             esi = esi + 1u;
         }
     }
-    if (((struct o_10067de0_v9 *)ecx)[1].f_0 != 0u)
+    if (((struct o_10064440_v2 *)ecx)[1].f_0 != 0u)
     {
-        edx = (edx & 0xffffff00u) | ((struct o_10067de0_v9 *)ecx)[1].f_0;
-        ecx = (uintptr_t)((((struct o_10067de0_v9 *)ecx) + (1)));
+        edx = (edx & 0xffffff00u) | ((struct o_10064440_v2 *)ecx)[1].f_0;
+        ecx = (uintptr_t)((((struct o_10064440_v2 *)ecx) + (1)));
         esi = esi + 1u;
         goto L_1010984b;
     }

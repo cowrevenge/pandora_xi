@@ -15,20 +15,20 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-void game_in_file_sqmoPlaybackChannel_a(void *self, uintptr_t arg4, uint32_t arg5, uint32_t arg6, struct o_10293620_4 *arg1, struct o_10003710_v50 *arg3, uintptr_t in_df, uint32_t in_edi, uint32_t in_edx, float arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
+void game_in_file_sqmoPlaybackChannel_a(void *self, uintptr_t arg4, uint32_t arg5, uint32_t arg6, struct o_10293620_4 *arg1, struct o_10003710_v53 *arg3, uintptr_t in_df, uint32_t in_edi, uint32_t in_edx, float arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     double d2;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uint32_t edx;
     uintptr_t esi;
     uintptr_t t1;
     uint32_t t3;
     uint32_t t4;
-    struct o_10003710_v50 *t5;
+    struct o_10003710_v53 *t5;
     t1 = arg1->f_4;
     d2 = (double)arg_0x8;
     arg1->f_0 = (float)((float)d2);
@@ -48,7 +48,7 @@ void game_in_file_sqmoPlaybackChannel_a(void *self, uintptr_t arg4, uint32_t arg
         ecx = t3;
         edx = t4;
     }
-    t5 = ((XI_AT(-28) SqMem_AllocZeroed(arg4, 1u, (uintptr_t)(&g_103bb254), 0xefu, 0u, 0u, edi, esi, &pnx_callee_eax, out_ecx, out_edx)), ((struct o_10003710_v50 *)pnx_callee_eax));
+    t5 = ((XI_AT(-28) SqMem_AllocZeroed(arg4, 1u, (uintptr_t)(&g_103bb254), 0xefu, 0u, 0u, edi, esi, &pnx_callee_eax, out_ecx, out_edx)), ((struct o_10003710_v53 *)pnx_callee_eax));
     arg1->f_4 = (uintptr_t)t5;
     esi = (uintptr_t)arg3;
     edi = (uintptr_t)t5;
@@ -111,4 +111,4 @@ L_102936ce:;
 #undef sqMemFree
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_in_file_sqmoPlaybackChannel_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) game_in_file_sqmoPlaybackChannel_a((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (struct o_10293620_4 *)(uintptr_t)(a4), (struct o_10003710_v50 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define game_in_file_sqmoPlaybackChannel_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) game_in_file_sqmoPlaybackChannel_a((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (struct o_10293620_4 *)(uintptr_t)(a4), (struct o_10003710_v53 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

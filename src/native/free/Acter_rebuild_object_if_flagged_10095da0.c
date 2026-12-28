@@ -19,7 +19,7 @@ void Acter_rebuild_object_if_flagged(uint32_t *param_1, uint32_t in_cf, uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (((*(uint8_t *)((char *)(param_1) + 300u)) & 1) != 0) {
-        *out_eax = (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, in_esi), (*out_edx), in_esi, (pnx_esp - 0x4u), out_edx), 0u);
+        *out_eax = XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, in_esi), (*out_edx), in_esi, (pnx_esp - 0x4u), out_edx);
         *out_eax = (XiAtelBuff_ObjectNew(0u, XI_CAST(unsigned char *, 0u), in_esi, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
         *(uint32_t *)((char *)(param_1) + 300u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 300u)) & 0xfffffffe);
 ;

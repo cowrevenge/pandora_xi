@@ -56,7 +56,7 @@ uintptr_t script_do_script_value_set_string_b(struct o_10067c60_0 *self, struct 
     }
     ecx = ~ecx;
     edi = (uint32_t)edi - ecx;
-    esi = (uintptr_t)((struct o_10003710_v50 *)edi);
+    esi = (uintptr_t)((struct o_10003710_v53 *)edi);
     ebp = ecx;
     edi = buf;
     ecx = 0xFFFFFFFFu;

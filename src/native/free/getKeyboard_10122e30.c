@@ -136,7 +136,7 @@ E_10122e49:
     t2 = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
     t3 = xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))) + (77));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t4 = (mouse_wheel_mode_is_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (mouse_wheel_mode_is_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if ((uint8_t)t4 != 0u)
@@ -187,7 +187,7 @@ E_10122e88:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t7 = (input_return_false((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t7 = (input_return_false((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t8 = (*out_edx);
     if ((uint8_t)t7 != 0u)
     {
@@ -272,7 +272,7 @@ E_10122f3f:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t22 = (FsTextInput_isInputOn(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t22 = (FsTextInput_isInputOn(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t23 = (*out_edx);
     if ((uint8_t)t22 == 0u)
     {
@@ -286,7 +286,7 @@ E_10122f48:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t24 = (Cursor_GetFlagBit4_wrapper(edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = (Cursor_GetFlagBit4_wrapper(edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t25 = (*out_edx);
     if ((uint8_t)t24 != 0u)
     {

@@ -256,7 +256,7 @@ E_101bc003:
 E_101bc00b:
                 *out_eax = eax;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-                t14 = (FsWordCompletion_GetCount18(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t14 = (FsWordCompletion_GetCount18(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 t15 = arg_0x4;
                 esi = xi_ld32(XI_PTR(unsigned char *, t14) + (0));
                 edi = arg_0x4;

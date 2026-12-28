@@ -4,7 +4,7 @@
 #include "Env_FindPrevKey_10189ca0.h"
 #include "YmCombineWeather_YmCombineWeather_set_next_weather_1018a2e0.h"
 
-void YmCombineWeather_fn_1018a220(struct YmCombineWeather *self, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+uint32_t YmCombineWeather_fn_1018a220(struct YmCombineWeather *self, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -32,4 +32,5 @@ void YmCombineWeather_fn_1018a220(struct YmCombineWeather *self, uint32_t pnx_sp
         self->field_0x35 = (uint8_t)(1u);
 ;
     }
+    return (uint32_t)(eax);
 }

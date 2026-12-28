@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "YkWndConquestPow_OnInitialUpdatePrimitive_101e8200.h"
 
-void YkWndConquestPow_OnInitialUpdatePrimitive(uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t YkWndConquestPow_OnInitialUpdatePrimitive(uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uint32_t ecx;
     uintptr_t edx;
     uint32_t t1;
@@ -19,7 +19,7 @@ void YkWndConquestPow_OnInitialUpdatePrimitive(uint32_t arg2, uint32_t in_eax, u
         eax = (uintptr_t)(&g_10381833);
         edx = arg2 + 0x24u;
     L_101e8216:;
-        if (!(((struct o_101e8200_v5 *)edx)->f_0_1 & 1u))
+        if (!(((struct o_101e8200_v6 *)edx)->f_0_1 & 1u))
         {
             ((uint8_t *)eax)[-2] = (uint8_t)(((uint8_t *)eax)[-2] & 0xfdu);
             ((uint8_t *)eax)[-1] = (uint8_t)0xffu;
@@ -29,7 +29,7 @@ void YkWndConquestPow_OnInitialUpdatePrimitive(uint32_t arg2, uint32_t in_eax, u
             ((uint8_t *)eax)[-2] = (uint8_t)(((uint8_t *)eax)[-2] | 2u);
             ((uint8_t *)eax)[-1] = (uint8_t)0x16u;
         }
-        t1 = ((struct o_101e8200_v5 *)edx)->f_0_4;
+        t1 = ((struct o_101e8200_v6 *)edx)->f_0_4;
         *((uint8_t *)eax) = (uint8_t)((t1 >> 1u) & 7u);
         if (((int8_t)((t1 >> 1u) & 7u)) <= 3)
         {
@@ -44,15 +44,15 @@ void YkWndConquestPow_OnInitialUpdatePrimitive(uint32_t arg2, uint32_t in_eax, u
         if ((uintptr_t)(((uint8_t *)eax) + (32)) < (uintptr_t)(&g_10381b73))
         {
             eax = (uintptr_t)(((uint8_t *)eax) + (32));
-            edx = (uintptr_t)((((struct o_101e8200_v5 *)edx) + (1)));
+            edx = (uintptr_t)((((struct o_101e8200_v6 *)edx) + (1)));
             goto L_101e8216;
         }
         eax = (uintptr_t)(((uint8_t *)eax) + (32));
-        edx = (uintptr_t)((((struct o_101e8200_v5 *)edx) + (1)));
+        edx = (uintptr_t)((((struct o_101e8200_v6 *)edx) + (1)));
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndConquestPow_OnInitialUpdatePrimitive(a0, a1, a2, a3) YkWndConquestPow_OnInitialUpdatePrimitive((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define YkWndConquestPow_OnInitialUpdatePrimitive(a0, a1, a2, a3) ((uint32_t)(uintptr_t)YkWndConquestPow_OnInitialUpdatePrimitive((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3)))

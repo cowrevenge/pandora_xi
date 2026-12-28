@@ -17,7 +17,7 @@ void CTkStringDlg_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t in_e
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -114,7 +114,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
                                 *out_eax = t9;
                                 *out_edx = edx;
                                 pnx_esp = pnx_sp0_src - 0xcu;
-    t10 = (uint32_t)(uintptr_t)((CTkStringDlg_SendOpe((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 2u, 1u, 0u, 0u, edx, in_esi, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), 2u, 1u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t10 = (uint32_t)(uintptr_t)(CTkStringDlg_SendOpe((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 2u, 1u, 0u, 0u, edx, in_esi, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), 2u, 1u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
                                 t11 = (*out_edx);
                                 eax = t10;
                                 edx = t11;

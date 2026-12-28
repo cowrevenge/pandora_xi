@@ -247,7 +247,7 @@ E_100e6f99:
 E_100e6fa1:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t38 = (gcFriendSortFunc_shared_step(0u, eax, edi, ebx, edi, esi, ebp, ebx, edi, esi, (pnx_esp - 0xcu), eax, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t38 = (gcFriendSortFunc_shared_step(0u, eax, edi, ebx, edi, esi, ebp, ebx, edi, esi, (pnx_esp - 0xcu), eax, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         eax = t38;
     }
 E_100e6fab:

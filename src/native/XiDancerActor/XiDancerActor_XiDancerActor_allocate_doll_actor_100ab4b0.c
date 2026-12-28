@@ -10,7 +10,7 @@ uint32_t XiDancerActor_XiDancerActor_allocate_doll_actor(uint32_t pnx_entry, uin
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t esi;
+uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

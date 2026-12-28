@@ -9,7 +9,7 @@ uint32_t FsConfig_changeConfig(uint32_t pnx_entry, uint32_t arg1, uint32_t in_es
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t esi;
     uint32_t loc_c;
     uint32_t sf;

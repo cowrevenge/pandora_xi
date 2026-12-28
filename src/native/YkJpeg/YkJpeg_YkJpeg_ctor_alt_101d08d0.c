@@ -3,17 +3,16 @@
 #include "YkJpeg_YkJpeg_ctor_alt_101d08d0.h"
 #include "YkJpeg_YkJpeg_Dispose_101d0880.h"
 
-void YkJpeg_YkJpeg_ctor_alt(uintptr_t *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YkJpeg_YkJpeg_ctor_alt(uintptr_t *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *param_1 = (uintptr_t)c_10337e80;
-    ((XI_AT(0) YkJpeg_YkJpeg_Dispose((struct o_101d0880_0 *)((struct o_101d08d0_3 *)(*out_ecx)), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
-    return;
-    return;
+    return ((XI_AT(0) YkJpeg_YkJpeg_Dispose((struct o_101d0880_0 *)((struct o_101d08d0_3 *)(*out_ecx)), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkJpeg_YkJpeg_ctor_alt(a0, a1, a2, a3, a4) (XI_SP(a2) YkJpeg_YkJpeg_ctor_alt((uintptr_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define YkJpeg_YkJpeg_ctor_alt(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) YkJpeg_YkJpeg_ctor_alt((uintptr_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

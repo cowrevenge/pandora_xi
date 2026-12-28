@@ -34,7 +34,7 @@ uint32_t png_get_IHDR(uint32_t pnx_entry, uint32_t *arg4, uint32_t *arg5, uintpt
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -568,7 +568,7 @@ E_102c2cb4:;
     }
 L_102c2cb8:;
 E_102c2cb8:;
-    *out_eax = (png_error(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c80f0), in_ebx, in_edi, in_edx, esi, in_ebx, in_edi, esi, (uintptr_t)arg1, (uintptr_t)(&g_103c80f0), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), 0u);
+    *out_eax = (png_error(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c80f0), in_ebx, in_edi, in_edx, esi, in_ebx, in_edi, esi, (uintptr_t)arg1, (uintptr_t)(&g_103c80f0), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
     t3 = (*out_edx);
     edx = t3;
 E_102c2cc5:;
@@ -580,7 +580,7 @@ E_102c2cc7:;
     {
         eax = t4;
     E_102c2cd6:;
-        *out_eax = (png_error(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c80dc), in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (uintptr_t)arg1, (uintptr_t)(&g_103c80dc), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), 0u);
+        *out_eax = (png_error(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c80dc), in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (uintptr_t)arg1, (uintptr_t)(&g_103c80dc), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
         t5 = (*out_edx);
         edx = t5;
     E_102c2ce3:;
@@ -634,7 +634,7 @@ E_102c2d29:;
     {
         esi = (uint32_t)(((int32_t)(((*arg5) * (uint32_t)eax) + 7u)) >> 3u);
     E_102c2d3d:;
-        *out_eax = (png_error(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c80c8), in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (uintptr_t)arg1, (uintptr_t)(&g_103c80c8), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), 0u);
+        *out_eax = (png_error(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c80c8), in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (uintptr_t)arg1, (uintptr_t)(&g_103c80c8), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
         t9 = (*out_edx);
         edx = t9;
     E_102c2d4a:;
@@ -644,7 +644,7 @@ E_102c2d4c:;
     if ((*arg4) > 0x7fffffffu)
     {
     E_102c2d53:;
-        *out_eax = (png_error(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c80b0), in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (uintptr_t)arg1, (uintptr_t)(&g_103c80b0), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), 0u);
+        *out_eax = (png_error(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c80b0), in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (uintptr_t)arg1, (uintptr_t)(&g_103c80b0), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
     E_102c2d60:;
         ecx = (uintptr_t)(&g_103c80b0);
     }
@@ -656,7 +656,7 @@ E_102c2d62:;
         eax = t10 - 0x40u;
         edx = t11;
     E_102c2d6f:;
-        *out_eax = (png_error(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c807c), in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (uintptr_t)arg1, (uintptr_t)(&g_103c807c), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), 0u);
+        *out_eax = (png_error(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c807c), in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (uintptr_t)arg1, (uintptr_t)(&g_103c807c), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
     E_102c2d7c:;
     }
 E_102c2d7e:;

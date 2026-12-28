@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "RecvMessage_inner_step_100fc8e0.h"
 
-void RecvMessage_inner_step(uintptr_t self, uintptr_t *arg1, struct x_menu_conf1 *arg2, uint32_t arg3)
+uintptr_t RecvMessage_inner_step(uintptr_t self, uintptr_t *arg1, struct x_menu_conf1 *arg2, uint32_t arg3)
 {
-    uint32_t eax;
+    uintptr_t eax = 0u;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
@@ -29,17 +29,17 @@ void RecvMessage_inner_step(uintptr_t self, uintptr_t *arg1, struct x_menu_conf1
             goto L_100fc90d;
         }
         *((uint8_t *)edx) = (uint8_t)((uint8_t)ecx);
-        if (((int32_t)(eax + 1u)) < ((int32_t)arg3))
+        if (((int32_t)((uint32_t)eax + 1u)) < ((int32_t)arg3))
         {
-            eax = eax + 1u;
+            eax = (uint32_t)eax + 1u;
             edx = (uintptr_t)(((uint8_t *)edx) + (1));
             esi = (uintptr_t)(((uint8_t *)esi) + (1));
             goto L_100fc8f4;
         }
     }
 L_100fc90d:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvMessage_inner_step(a0, a1, a2, a3) RecvMessage_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (a3))
+#define RecvMessage_inner_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)RecvMessage_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (a3)))

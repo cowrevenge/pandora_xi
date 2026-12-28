@@ -34,7 +34,7 @@ void registry_save_pad_config_step_strtok_a(uint32_t pnx_entry, uintptr_t arg1, 
     uint32_t l_18;
 #endif
     uintptr_t eax;
-    uintptr_t ebx;
+    uintptr_t ebx = in_ebx;
     uintptr_t ecx;
     uintptr_t edi;
     uint32_t edx;

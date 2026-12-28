@@ -19,8 +19,8 @@ uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_pol_viewer_api_slo
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10d4u;
 uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
+    uint32_t ecx = (*out_ecx);
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_10c0;
     uint32_t loc_10c4;

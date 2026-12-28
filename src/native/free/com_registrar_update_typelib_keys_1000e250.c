@@ -676,7 +676,7 @@ E_1000e25d:
     t2 = arg_0x4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t3 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t3 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
@@ -863,7 +863,7 @@ E_1000e385:
     t38 = arg_0x4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t39 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t39 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t40 = (*out_edx);
     eax = t39;
     edx = t40;
@@ -1184,7 +1184,7 @@ E_1000e557:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t94 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t94 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t95 = (*out_edx);
     eax = t94;
     edx = t95;
@@ -1340,7 +1340,7 @@ E_1000e639:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t123 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t123 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t124 = (*out_edx);
     eax = t123;
     edx = t124;
@@ -1453,7 +1453,7 @@ E_1000e30c:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t22 = (com_registrar_update_typelib_keys_shared_step_a(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t22 = (com_registrar_update_typelib_keys_shared_step_a(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t23 = (*out_ecx);
     t24 = (*out_edx);
     eax = t22;
@@ -1512,7 +1512,7 @@ E_1000e41c:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t60 = (com_registrar_update_typelib_keys_shared_step_a(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t60 = (com_registrar_update_typelib_keys_shared_step_a(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t61 = (*out_ecx);
     t62 = (*out_edx);
     eax = t60;
@@ -1574,7 +1574,7 @@ E_1000e5ed:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t113 = (com_registrar_update_typelib_keys_shared_step_a(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t113 = (com_registrar_update_typelib_keys_shared_step_a(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t114 = (*out_ecx);
     t115 = (*out_edx);
     eax = t113;
@@ -1655,7 +1655,7 @@ E_1000e696:
     t139 = arg_0x4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t140 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t140 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t141 = (*out_edx);
     eax = t140;
     edx = t141;
@@ -1815,7 +1815,7 @@ E_1000e77d:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t171 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t171 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t172 = (*out_edx);
     eax = t171;
     edx = t172;
@@ -1970,7 +1970,7 @@ E_1000e845:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t196 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t196 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t197 = (*out_edx);
     eax = t196;
     edx = t197;
@@ -2160,7 +2160,7 @@ E_1000e730:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t159 = (com_registrar_update_typelib_keys_shared_step_a(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t159 = (com_registrar_update_typelib_keys_shared_step_a(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t160 = (*out_ecx);
     t161 = (*out_edx);
     eax = t159;
@@ -2219,7 +2219,7 @@ E_1000e812:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t189 = (com_registrar_update_typelib_keys_shared_step_a(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t189 = (com_registrar_update_typelib_keys_shared_step_a(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t190 = (*out_ecx);
     t191 = (*out_edx);
     eax = t189;
@@ -2280,7 +2280,7 @@ E_1000e8db:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t217 = (com_registrar_update_typelib_keys_shared_step_a(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t217 = (com_registrar_update_typelib_keys_shared_step_a(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t218 = (*out_ecx);
     t219 = (*out_edx);
     eax = t217;
@@ -2383,7 +2383,7 @@ E_1000e9d7:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t242 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t242 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     eax = t242;
 E_1000e9de:
     xi_st32(XI_PTR(unsigned char *, sp2) + (-4), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8752))));
@@ -2494,7 +2494,7 @@ E_1000ea60:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t256 = (com_registrar_update_typelib_keys_inner_step_d(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), edi, ebx, 0u, 0u, 0xf003fu, 0u, 0u, (pnx_esp - 0x20u), 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t256 = (com_registrar_update_typelib_keys_inner_step_d(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), edi, ebx, 0u, 0u, 0xf003fu, 0u, 0u, (pnx_esp - 0x20u), 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t257 = (*out_edx);
     eax = t256;
     edx = t257;

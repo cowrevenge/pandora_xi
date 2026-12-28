@@ -19,17 +19,17 @@ extern void sqIOSwapBytes(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 uint32_t sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(void *self, struct o_10285a10_1 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     *out_ecx = (uintptr_t)self;
-    t1 = ((XI_AT(-20) fn_103121bf((uintptr_t)arg1, 1u, 0x10u, arg2, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), 0u);
+    t1 = ((XI_AT(-20) fn_103121bf((uintptr_t)arg1, 1u, 0x10u, arg2, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
     t2 = (uintptr_t)((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     if (t1 != 0x10u)
@@ -40,9 +40,9 @@ uint32_t sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(void *self,
     ecx = t2;
     edx = t3;
     *out_edx = edx;
-    t4 = (SqScriptRead_ReturnZero(out_eax), 0u);
+    t4 = (SqScriptRead_ReturnZero(out_eax), (*out_eax));
     t5 = (uint32_t)(*out_edx);
-    if (t4 == 0u)
+    if (t4 == 0)
     {
         eax = t4;
     }
@@ -51,7 +51,7 @@ uint32_t sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(void *self,
         eax = t4;
         edx = t5;
         *out_eax = eax;
-        t6 = (sqIOSwapBytes(-20, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg1->f_4), 4u, 1u, (uintptr_t)(&arg1->f_4), 1u, out_eax, out_ecx, out_edx), 0u);
+        t6 = (sqIOSwapBytes(-20, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg1->a_4[0]), 4u, 1u, (uintptr_t)(&arg1->a_4[0]), 1u, out_eax, out_ecx, out_edx), (*out_eax));
         eax = t6;
     }
     if (arg1->f_0 != 0x44u)
@@ -68,14 +68,14 @@ uint32_t sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(void *self,
     }
     if (arg1->f_3 != 0u)
     {
-        eax = (eax & 0xffffff00u) | arg1->f_3;
+        eax = ((uint32_t)eax & 0xffffff00u) | arg1->f_3;
         goto L_10285a61;
     }
-    eax = (eax & 0xffffff00u) | arg1->f_3;
-    return (eax & 0xffffff00u) | ((uint8_t)(eax | 0xffu));
+    eax = ((uint32_t)eax & 0xffffff00u) | arg1->f_3;
+    return (((uint32_t)eax) & 0xffffff00u) | ((uint8_t)(((uint32_t)eax) | 0xffu));
 L_10285a61:;
-    return eax & 0xffffff00u;
-    return eax;
+    return (uint32_t)eax & 0xffffff00u;
+    return (uint32_t)eax;
 }
 
 #undef sqIOSwapBytes

@@ -12,7 +12,7 @@ double d20;
     double d7;
     uint32_t eax;
     uint32_t ebx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;

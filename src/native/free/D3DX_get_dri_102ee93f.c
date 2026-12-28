@@ -417,7 +417,7 @@ E_102ee9db:;
     arg1->f_0->f_14 = 0x51u;
     arg1->f_0->f_18 = t12;
     XI_CALL_AT(-28, (uintptr_t)arg1->f_0->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1->f_0);
-    arg1->f_fc = (uint32_t)t12;
+    arg1->f_fc = t12;
     ((struct o_102ee93f_v169 *)esi)->f_0 = (uintptr_t)(&((struct o_102ee93f_v161 *)edi)->p_1);
     ((struct o_102ee93f_v169 *)esi)->f_4 = (uint32_t)((uint32_t)ebx - 1u);
     eax = ((uint32_t)t12 & 0xffffff00u) | 1u;

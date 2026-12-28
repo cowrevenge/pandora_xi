@@ -9,14 +9,14 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void SqVec_float_math_routine_a(void *self, struct o_10274bc0_1 *arg1, struct o_1001e7d0_1 *arg2, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t SqVec_float_math_routine_a(void *self, struct o_10274bc0_1 *arg1, struct o_1001e7d0_1 *arg2, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d1;
     double d11;
     double d2;
     double d3;
     double d7;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t t10;
     uint32_t t12;
     uint32_t t13;
@@ -83,7 +83,7 @@ void SqVec_float_math_routine_a(void *self, struct o_10274bc0_1 *arg1, struct o_
     t13 = (uint32_t)(*out_edx);
     arg1->f_4 = (uint16_t)((uint16_t)t12);
     *out_edx = t13;
-    return;
+    return eax;
 }
 
 #undef free_ftol_10311c6c

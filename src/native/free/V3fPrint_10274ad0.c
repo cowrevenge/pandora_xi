@@ -23,7 +23,7 @@ void V3fPrint(uint32_t pnx_entry, void *self, struct o_10274ad0_2 *arg1, uintptr
     double d3;
     double d4;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     switch (pnx_entry)

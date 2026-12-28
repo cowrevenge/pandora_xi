@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CBaseVideoRenderer_ThrottleWait_102600b0.h"
 
-void CBaseVideoRenderer_ThrottleWait(struct o_102600b0_0 *self)
+uintptr_t CBaseVideoRenderer_ThrottleWait(struct o_102600b0_0 *self)
 {
     XI_ENTER
     uint32_t ecx;
@@ -18,12 +18,10 @@ void CBaseVideoRenderer_ThrottleWait(struct o_102600b0_0 *self)
     q1 = (int64_t)cow_muls(0x68db8badu, ecx);
     t2 = (uint32_t)(((int32_t)cow_qhi(q1)) >> 0xcu);
     t3 = t2 + (t2 >> 0x1fu);
-    XI_CALL_AT(0, (uintptr_t)g_103290f8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)t3);
-    return;
+    return XI_CALL_AT(0, (uintptr_t)g_103290f8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)t3);
 L_102600d3:;
-    XI_CALL_AT(0, (uintptr_t)g_103290f8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)0u);
-    return;
+    return XI_CALL_AT(0, (uintptr_t)g_103290f8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseVideoRenderer_ThrottleWait(a0, a1) (XI_SP(a1) CBaseVideoRenderer_ThrottleWait((struct o_102600b0_0 *)(uintptr_t)(a0)))
+#define CBaseVideoRenderer_ThrottleWait(a0, a1) ((uint32_t)(uintptr_t)(XI_SP(a1) CBaseVideoRenderer_ThrottleWait((struct o_102600b0_0 *)(uintptr_t)(a0))))

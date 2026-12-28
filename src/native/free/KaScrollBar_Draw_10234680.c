@@ -22,18 +22,18 @@ extern void Cell_DrawFirstStretched(uintptr_t, uintptr_t, uintptr_t, uintptr_t, 
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void KaScrollBar_Draw(struct o_10234680_0 *self, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t KaScrollBar_Draw(struct o_10234680_0 *self, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     double d1;
     double d6;
-    uint32_t eax;
+    uintptr_t eax = 0u;
     uint32_t ebp;
     uint32_t ebx;
-    uint32_t ecx;
+    uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t loc_8;
     uint32_t loc_c;
     struct o_10220cf0_r *t10;
@@ -72,7 +72,7 @@ void KaScrollBar_Draw(struct o_10234680_0 *self, uintptr_t in_edx, double *pnx_s
     uint32_t t7;
     uintptr_t t8;
     uint32_t t9;
-    if (self->f_10 != 0u)
+    if (self->f_10 != 0)
     {
         eax = self->f_10;
         *out_ecx = (uintptr_t)self;
@@ -96,8 +96,8 @@ void KaScrollBar_Draw(struct o_10234680_0 *self, uintptr_t in_edx, double *pnx_s
         t13 = *(uint32_t *)&self->f_24;
         t14 = *(uint32_t *)&self->f_20;
         (Cell_DrawFirstStretched(-48, (uintptr_t)t10, t2, t7, 0u, 0u, 8u, 4u, t14, t13, t12, t11, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
-        t15 = xi_divs(self->f_10 + ((self->f_8 - 9u) * self->f_c), self->f_10);
-        t16 = xi_mods(self->f_10 + ((self->f_8 - 9u) * self->f_c), self->f_10);
+        t15 = xi_divs((uint32_t)self->f_10 + ((self->f_8 - 9u) * self->f_c), (uint32_t)self->f_10);
+        t16 = xi_mods((uint32_t)self->f_10 + ((self->f_8 - 9u) * self->f_c), (uint32_t)self->f_10);
         if (((int32_t)self->f_10) <= ((int32_t)self->f_c))
         {
             ecx = self->f_10;
@@ -116,9 +116,9 @@ void KaScrollBar_Draw(struct o_10234680_0 *self, uintptr_t in_edx, double *pnx_s
             ebp = t7;
             edi = self->f_8 - 8u;
             loc_8 = t15;
-            t17 = xi_divs(((uint32_t)edi - (uint32_t)edx) * self->f_14, ecx - self->f_c);
-            t18 = xi_mods(((uint32_t)edi - (uint32_t)edx) * self->f_14, ecx - self->f_c);
-            ecx = ecx - self->f_c;
+            t17 = xi_divs(((uint32_t)edi - (uint32_t)edx) * self->f_14, (uint32_t)ecx - self->f_c);
+            t18 = xi_mods(((uint32_t)edi - (uint32_t)edx) * self->f_14, (uint32_t)ecx - self->f_c);
+            ecx = (uint32_t)ecx - self->f_c;
             edx = t18;
             loc_c = t17;
         }
@@ -148,11 +148,11 @@ void KaScrollBar_Draw(struct o_10234680_0 *self, uintptr_t in_edx, double *pnx_s
         t38 = *(uint32_t *)&self->f_20;
         (Cell_DrawFirstStretched(-76, (uintptr_t)t34, ebx, ebp, 0u, t33 - 4u, 8u, 4u, t38, t37, t36, t35, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
     }
-    return;
+    return eax;
 }
 
 #undef Cell_DrawFirstStretched
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaScrollBar_Draw(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a2) KaScrollBar_Draw((struct o_10234680_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define KaScrollBar_Draw(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a2) KaScrollBar_Draw((struct o_10234680_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

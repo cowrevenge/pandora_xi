@@ -5,7 +5,7 @@
 void SceneRecord_ClearCurrentField4(void)
 {
     struct o_102738c0_v0 *iVar1;
-    iVar1 = &(*((struct o_n7862 **)&g_1099b13c.f_40))->a_0[(int32_t)g_1099b100];
+    iVar1 = &(*((struct o_n7922 **)&g_1099b13c.f_40))->a_0[(int32_t)g_1099b100];
     if (((int32_t)iVar1->f_8) != 0)
     {
         iVar1->f_4 = 0;

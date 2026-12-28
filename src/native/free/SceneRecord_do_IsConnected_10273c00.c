@@ -12,10 +12,10 @@ void SceneRecord_do_IsConnected(uint32_t param_1, uint32_t param_2, uint32_t in_
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     int iVar2;
-    iVar2 = (SqMatrixConnect_IsConnected(XI_CAST(uint32_t *, in_esi), &pnx_callee_eax), 0u);
+    iVar2 = (SqMatrixConnect_IsConnected(XI_CAST(uint32_t *, in_esi), &pnx_callee_eax), pnx_callee_eax);
       if (iVar2 != 0) {
         pnx_gcall(0x1027e4b0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)(param_2));
-        cVar1 = (SqDebug_GetFlagByte14(XI_CAST(uint32_t *, (in_esi + 32u)), &pnx_callee_eax), 0u);
+        cVar1 = (SqDebug_GetFlagByte14(XI_CAST(uint32_t *, (in_esi + 32u)), &pnx_callee_eax), pnx_callee_eax);
         if (cVar1 != '\0') {
           pnx_gcall(0x10285810u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((in_esi + 32u)));
         }

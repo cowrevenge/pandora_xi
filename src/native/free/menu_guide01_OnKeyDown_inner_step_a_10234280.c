@@ -23,7 +23,7 @@ void menu_guide01_OnKeyDown_inner_step_a(struct o_10234280_0 *self, uintptr_t in
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_102341b0_v5 *ecx;
+    struct o_102341b0_v6 *ecx;
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;

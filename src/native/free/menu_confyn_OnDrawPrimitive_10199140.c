@@ -14,14 +14,14 @@
 extern void TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define TargetMenu_SetText(sp, ...) (TargetMenu_SetText)(__VA_ARGS__)
 #endif
-void menu_confyn_OnDrawPrimitive(struct o_10199140_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void menu_confyn_OnDrawPrimitive(struct o_10199140_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
     if (((int32_t)self->a_0[5].f_0) >= 2)
@@ -36,7 +36,7 @@ void menu_confyn_OnDrawPrimitive(struct o_10199140_0 *self, uint32_t in_edx, uin
         *out_eax = t1;
         *out_edx = in_edx;
         t2 = XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)0xdu, (uintptr_t)t1);
-        t3 = (uint32_t)(*out_edx);
+        t3 = (*out_edx);
         *out_edx = t3;
         t4 = (TargetMenu_SetText(-16, g_1057847c, t2, 0u, eax, edx, 0u, out_edx), 0u);
         t5 = (*out_edx);
@@ -50,4 +50,4 @@ void menu_confyn_OnDrawPrimitive(struct o_10199140_0 *self, uint32_t in_edx, uin
 #undef TargetMenu_SetText
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_confyn_OnDrawPrimitive(a0, a1, a2, a3, a4) (XI_SP(a2) menu_confyn_OnDrawPrimitive((struct o_10199140_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define menu_confyn_OnDrawPrimitive(a0, a1, a2, a3, a4) (XI_SP(a2) menu_confyn_OnDrawPrimitive((struct o_10199140_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

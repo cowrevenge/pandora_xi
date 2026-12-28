@@ -318,9 +318,9 @@ E_101524c8:;
         goto L_1015256e;
     }
 E_101524d0:;
-    if (((struct o_1000f790_v127 *)eax)->f_4 == 0u)
+    if (((struct o_1000be50_v51 *)eax)->f_4 == 0u)
     {
-        ecx = ((struct o_1000f790_v127 *)eax)->f_4;
+        ecx = ((struct o_1000be50_v51 *)eax)->f_4;
         goto L_1015256e;
     }
 E_101524db:;
@@ -408,7 +408,7 @@ E_10152569:;
 L_1015256e:;
 E_1015256e:;
     *out_eax = eax;
-    t12 = (CTkTrade_AddSystemMessage(-24, 0x0u, 9u, (uintptr_t)arg1, edi, in_df, eax, in_ebp, edi, in_esi, edi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    t12 = (CTkTrade_AddSystemMessage(-24, 0x0u, 9u, (uintptr_t)arg1, edi, in_df, eax, in_ebp, edi, in_esi, edi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     eax = t12;
 E_10152577:;
     *out_esi = in_esi;

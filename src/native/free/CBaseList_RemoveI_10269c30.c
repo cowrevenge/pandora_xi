@@ -1,71 +1,67 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10269c30 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10269c30.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CBaseList_RemoveI_10269c30.h"
 #include "operator_delete_10311bf0.h"
 
-uintptr_t CBaseList_RemoveI(struct o_10269c30_0 *self, struct o_10269c30_1 *arg1)
+uint32_t CBaseList_RemoveI(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t ecx;
-    uintptr_t edi;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t ecx;
+    uint32_t edi;
     uint32_t edx;
-    uintptr_t t1;
-    struct o_10265e80_v20 *t2;
-    struct o_10265e80_v20 *t3;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    if (arg1 != 0)
+    if (arg1 != 0u) goto L_10269c3f;
+    return arg1;
+L_10269c3f: ;
+    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) != 0u)
     {
-        goto L_10269c3f;
-    }
-    return (uintptr_t)arg1;
-L_10269c3f:;
-    if (arg1->f_0 != 0)
-    {
-        ecx = (uintptr_t)arg1->f_0;
-        t2 = arg1->f_4;
-        ((struct o_10269c30_v5 *)ecx)->f_4 = t2;
+        ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+        t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+        xi_st32(XI_PTR(unsigned char *, ecx) + (4), (uint32_t)(t2));
     }
     else
     {
-        t1 = (uintptr_t)arg1->f_4;
-        self->f_0 = t1;
+        t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+        xi_st32(self + (0), (uint32_t)(t1));
     }
-    if (arg1->f_4 != 0)
+    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) != 0u)
     {
-        ecx = (uintptr_t)arg1->f_4;
-        ((struct o_10265e80_v20 *)ecx)->f_0 = arg1->f_0;
+        ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+        xi_st32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
     }
     else
     {
-        self->f_4 = (uintptr_t)arg1->f_0;
+        xi_st32(XI_PTRP(unsigned char *, self) + (4), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
     }
-    if (((int32_t)self->f_10) >= ((int32_t)self->f_c))
+    if ((int32_t)xi_ld32(self + (16)) >= (int32_t)xi_ld32(self + (12)))
     {
-        ecx = self->f_10;
-        edx = self->f_c;
-        edi = (uintptr_t)arg1->f_8;
+        ecx = xi_ld32(self + (16));
+        edx = xi_ld32(self + (12));
+        edi = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
         goto L_10269c90;
     }
-    edi = (uintptr_t)arg1->f_8;
-    t3 = self->f_14;
-    arg1->f_4 = t3;
-    self->f_14 = (struct o_10265e80_v20 *)arg1;
-    t4 = self->f_10 + 1u;
-    self->f_10 = t4;
-    t5 = self->f_8 - 1u;
-    self->f_8 = t5;
+    edi = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
+    t3 = xi_ld32(self + (20));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t3));
+    xi_st32(self + (20), (uint32_t)(arg1));
+    t4 = xi_ld32(self + (16)) + 1u;
+    xi_st32(self + (16), (uint32_t)(t4));
+    t5 = xi_ld32(self + (8)) - 1u;
+    xi_st32(self + (8), (uint32_t)(t5));
     return edi;
-L_10269c90:;
-    (XI_AT(-8) operator_delete((uintptr_t)arg1, &pnx_callee_eax, &pnx_callee_ecx));
-    t6 = self->f_8 - 1u;
-    self->f_8 = t6;
+L_10269c90: ;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    operator_delete(arg1, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
+    t6 = xi_ld32(self + (8)) - 1u;
+    xi_st32(self + (8), (uint32_t)(t6));
     return edi;
     return 0u;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseList_RemoveI(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a2) CBaseList_RemoveI((struct o_10269c30_0 *)(uintptr_t)(a0), (struct o_10269c30_1 *)(uintptr_t)(a1))))

@@ -6,17 +6,17 @@
 uintptr_t LobbyUi_WaitForState1(void *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     *out_ecx = (uintptr_t)self;
-    t1 = ((XI_AT(-64) LobbyThread_IsSystemState1(out_eax, out_ecx, out_edx)), 0u);
+    t1 = ((XI_AT(-64) LobbyThread_IsSystemState1(out_eax, out_ecx, out_edx)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (arg1 != 0)
@@ -44,7 +44,7 @@ L_1023e4eb:;
     }
     *out_eax = eax;
     *out_ecx = ecx;
-    t4 = ((XI_AT(-64) LobbyThread_IsSystemState1(out_eax, out_ecx, out_edx)), 0u);
+    t4 = ((XI_AT(-64) LobbyThread_IsSystemState1(out_eax, out_ecx, out_edx)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (((uint8_t)t4) != 1u)

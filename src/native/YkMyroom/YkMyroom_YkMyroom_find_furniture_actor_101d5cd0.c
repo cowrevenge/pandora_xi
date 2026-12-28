@@ -1,9 +1,21 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d5cd0 */
 #define XI_TYPED
 #include "YkMyroom_YkMyroom_find_furniture_actor_101d5cd0.h"
-#include "XiActor_GetHead_10085240.h"
-#include "XiActor_GetNext_10085270.h"
 
+/* not converted yet: XiActor_GetHead */
+#ifdef XI_JUDGE32
+#include "XiActor_GetHead_10085240.h"
+#define XiActor_GetHead(a0, a1, a2, a3) (XiActor_GetHead)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void XiActor_GetHead(uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: XiActor_GetNext */
+#ifdef XI_JUDGE32
+#include "XiActor_GetNext_10085270.h"
+#define XiActor_GetNext(a0, a1, a2, a3) (XiActor_GetNext)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void XiActor_GetNext(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
 /* not converted yet: YkFurniture_YkFurniture_get_third_actor_model */
 #ifdef XI_JUDGE32
 #include "YkFurniture_YkFurniture_get_third_actor_model_101cd9a0.h"
@@ -62,12 +74,12 @@ uint32_t YkMyroom_YkMyroom_find_furniture_actor(uint32_t pnx_entry, struct o_101
     uintptr_t t15;
     uintptr_t t16;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uintptr_t t9;
     double x0;
     switch (pnx_entry)
@@ -367,14 +379,14 @@ E_101d5d04:;
         ecx = *((uint32_t *)edi);
     E_101d5d0a:;
         *out_edx = edx;
-        t3 = (YkFurniture_YkFurniture_get_third_actor_model(ecx, out_eax), 0u);
+        t3 = (YkFurniture_YkFurniture_get_third_actor_model(ecx, out_eax), (*out_eax));
         t4 = (uint32_t)(*out_ecx);
         t5 = (*out_edx);
         eax = t3;
         ecx = t4;
         edx = t5;
     E_101d5d0f:;
-        if (((uint32_t)eax) == 0u)
+        if (eax == 0)
         {
             loc_14 = l_14;
             loc_18 = l_18;
@@ -386,10 +398,10 @@ E_101d5d04:;
         }
         else
         {
-            esi = (uint32_t)eax;
+            esi = eax;
         E_101d5d15:;
-            *out_eax = (uint32_t)eax;
-            t6 = (XiActor_GetHead(out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
+            *out_eax = eax;
+            t6 = (XiActor_GetHead(out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
             t7 = (*out_edx);
             eax = t6;
             edx = t7;
@@ -412,8 +424,8 @@ E_101d5d04:;
                 goto L_101d5d2f;
             }
         E_101d5d22:;
-            *out_eax = (uintptr_t)((struct o_10085240_v0 *)eax);
-            t8 = (XiActor_GetNext((struct o_10085220_v0 *)((struct o_10085240_v0 *)eax), out_eax, out_ecx, out_edx), 0u);
+            *out_eax = (uintptr_t)((struct o_101d5cd0_v187 *)eax);
+            t8 = (XiActor_GetNext((uintptr_t)((struct o_101d5cd0_v187 *)eax), out_eax, out_ecx, out_edx), (*out_eax));
             t9 = (*out_edx);
             eax = t8;
             edx = t9;
@@ -458,18 +470,18 @@ E_101d5d8e:;
         goto L_101d5da7;
     }
 E_101d5d92:;
-    if (((struct o_101d5cd0_v204 *)ebp)->f_70 == 0)
+    if (((struct o_101d5cd0_v207 *)ebp)->f_70 == 0)
     {
-        eax = ((struct o_101d5cd0_v204 *)ebp)->f_70;
+        eax = ((struct o_101d5cd0_v207 *)ebp)->f_70;
         goto L_101d5da7;
     }
-    eax = ((struct o_101d5cd0_v204 *)ebp)->f_70;
+    eax = ((struct o_101d5cd0_v207 *)ebp)->f_70;
 E_101d5d99:;
     *out_ebx = loc_14;
     *out_esi = loc_1c;
     *out_edi = loc_20;
     *out_ebp = loc_18;
-    return ((uint32_t)eax & 0xffff0000u) | ((struct o_101d5cd0_v211 *)eax)->f_74;
+    return ((uint32_t)eax & 0xffff0000u) | ((struct o_101d5cd0_v214 *)eax)->f_74;
 L_101d5d2f:;
 E_101d5d2f:;
     *out_eax = eax;
@@ -490,7 +502,7 @@ E_101d5d39:;
     eax = t15;
     edx = t16;
 E_101d5d4d:;
-    d17 = xi_fr(pnx_fcw, ((double)((struct o_10052b70_0 *)eax)->f_8) - ((double)l_4));
+    d17 = xi_fr(pnx_fcw, ((double)((struct o_1000be50_v31 *)eax)->f_8) - ((double)l_4));
     d18 = (double)arg_0x4;
     d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d17 * d17) + xi_fr(pnx_fcw, d18 * d18));
     d20 = (double)l_10;
@@ -533,6 +545,8 @@ E_101d5da7:;
     return (uint32_t)eax;
 }
 
+#undef XiActor_GetHead
+#undef XiActor_GetNext
 #undef YkFurniture_YkFurniture_get_third_actor_model
 #undef l_10
 #undef l_14

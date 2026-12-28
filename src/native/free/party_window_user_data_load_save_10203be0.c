@@ -45,7 +45,7 @@ void party_window_user_data_load_save(uint32_t arg1, uint32_t in_af, uint32_t in
 #define l_12c (*(uintptr_t *)(uintptr_t)(xi_my + (-300)))
 #define l_128 (*(uint32_t *)(uintptr_t)(xi_my + (-296)))
 #define l_124 (*(uint32_t *)(uintptr_t)(xi_my + (-292)))
-#define l_120 (*(struct o_n8799 *)(uintptr_t)(xi_my + (-288)))
+#define l_120 (*(struct o_n8855 *)(uintptr_t)(xi_my + (-288)))
 #else
     uint32_t l_13c;
     uintptr_t l_138;
@@ -54,7 +54,7 @@ void party_window_user_data_load_save(uint32_t arg1, uint32_t in_af, uint32_t in
     uintptr_t l_12c;
     uint32_t l_128;
     uint32_t l_124;
-    struct o_n8799 l_120;
+    struct o_n8855 l_120;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;

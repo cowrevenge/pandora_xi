@@ -32,12 +32,12 @@ extern uintptr_t FileMng_ResolveOrExit(uint32_t, uintptr_t, uintptr_t, uintptr_t
 #ifdef XI_JUDGE32
 #include "DmsgText_Assign_102579a0.h"
 #ifdef XI_STACK
-#define DmsgText_Assign(sp, a0, a1, a2, a3) (DmsgText_Assign)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)))
+#define DmsgText_Assign(sp, a0, a1, a2, a3) ((uintptr_t)(uint32_t)(DmsgText_Assign)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp))))
 #else
-#define DmsgText_Assign(sp, a0, a1, a2, a3) (DmsgText_Assign)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
+#define DmsgText_Assign(sp, a0, a1, a2, a3) ((uintptr_t)(uint32_t)(DmsgText_Assign)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
 #endif
 #else
-extern void DmsgText_Assign(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+extern uintptr_t DmsgText_Assign(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #define DmsgText_Assign(sp, ...) (DmsgText_Assign)(__VA_ARGS__)
 #endif
 uintptr_t TargetMenu_LoadStringTable(void *arg1, uintptr_t arg2, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
@@ -45,12 +45,12 @@ uintptr_t TargetMenu_LoadStringTable(void *arg1, uintptr_t arg2, uint32_t in_ebx
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
     uint32_t cf;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ebp;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t edx = in_edx;
+    uintptr_t esi = in_esi;
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
@@ -99,7 +99,7 @@ uintptr_t TargetMenu_LoadStringTable(void *arg1, uintptr_t arg2, uint32_t in_ebx
     ebp = t5;
     *out_eax = eax;
     *out_edx = edx;
-    t11 = (DmsgText_GetDMsgTable(out_eax), 0u);
+    t11 = (DmsgText_GetDMsgTable(out_eax), (*out_eax));
     t12 = (*out_edx);
     eax = t11;
     ecx = ebp;
@@ -143,7 +143,7 @@ L_10153f5d:;
     }
     *out_ebx = in_ebx & 0xffffff00u;
     *out_eax = eax;
-    t13 = (DmsgText_Assign(-28, (uintptr_t)arg1, ebp, edi, edx), 0u);
+    t13 = ((uint32_t)DmsgText_Assign(-28, (uintptr_t)arg1, ebp, edi, edx));
     *out_ebx = in_ebx;
     return (t13 & 0xffffff00u) | 1u;
 L_10153f58:;

@@ -30,7 +30,7 @@ uint32_t CalcMove_10XiAtelBuffFv_inner_step(void *self, uintptr_t arg1, uintptr_
     uintptr_t t9;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (enDirCli(arg1, 0u, arg1, pnx_st, pnx_top, 0u), 0u);
+    t1 = enDirCli(arg1, 0u, arg1, pnx_st, pnx_top, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
@@ -41,7 +41,7 @@ uint32_t CalcMove_10XiAtelBuffFv_inner_step(void *self, uintptr_t arg1, uintptr_
     t7 = (uint32_t)(*out_edx);
     *out_ecx = arg2;
     *out_edx = t7;
-    t8 = (enDirCli(arg2, 0u, arg2, pnx_st, pnx_top, 0u), 0u);
+    t8 = enDirCli(arg2, 0u, arg2, pnx_st, pnx_top, 0u);
     t9 = (*out_ecx);
     t10 = (uint32_t)(*out_edx);
     d11 = xi_fpop(pnx_st, pnx_top);

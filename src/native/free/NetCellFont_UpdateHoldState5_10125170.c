@@ -102,7 +102,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     *out_ecx = t2;
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t4 = (mouse_wheel_mode_is_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (mouse_wheel_mode_is_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if ((uint8_t)t4 == 0u)
@@ -209,7 +209,7 @@ E_1012526d:
 E_10125274:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t20 = (menu_keytops3_fn_102394b0((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t20 = (menu_keytops3_fn_102394b0((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     if (t20 != 0u)
     {
         eax = t20;

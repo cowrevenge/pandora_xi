@@ -50,7 +50,7 @@ L_100f9dc9:;
     edx = t3;
 L_100f9de3:;
     *out_eax = eax;
-    t4 = (gcZoneEnd_touch_globals_helper(out_eax), 0u);
+    t4 = (gcZoneEnd_touch_globals_helper(out_eax), (uint32_t)(*out_eax));
     return (t4 & 0xffffff00u) | 1u;
     return eax;
 }

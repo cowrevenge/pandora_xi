@@ -21,9 +21,9 @@ uint32_t YkRecvCallBack_FPvUs15FFPolMsg_STATUSUsPC18FFPolMsg_MsgStruct_native(ui
 unsigned af;
     unsigned cf;
     uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_1b8;
     uint32_t loc_1bc;
@@ -104,7 +104,7 @@ E_10200dfb:
     *out_eax = (uint16_t)arg2;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1bcu);
-    t1 = (YkListCallBack_inner_step_shared_step((uint16_t)arg2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (YkListCallBack_inner_step_shared_step((uint16_t)arg2, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_edx);
     if (t1 != 0xbu)
     {
@@ -195,7 +195,7 @@ E_10200eaa:
         t11 = (*out_edx);
         xi_st32(pnx_sp0 + (-464), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-428))));
         pnx_esp = pnx_sp0_src - 0x1ccu;
-        t12 = (YkRecvCallBack_wraps_sqPlayOnlineVulgarReplaceOffensiveWord_wrapper((uint32_t)(pnx_sp0_src + (uint32_t)(-428)), cf, in_df, edi, 0u, of, pf, sf, zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t12 = (YkRecvCallBack_wraps_sqPlayOnlineVulgarReplaceOffensiveWord_wrapper((uint32_t)(pnx_sp0_src + (uint32_t)(-428)), cf, in_df, edi, 0u, of, pf, sf, zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         xi_st32(pnx_sp0 + (-452), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-456), (uint32_t)(1u));
         xi_st32(pnx_sp0 + (-460), (uint32_t)(0u));

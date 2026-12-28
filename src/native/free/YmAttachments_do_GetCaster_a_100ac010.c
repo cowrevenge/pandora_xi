@@ -4,16 +4,16 @@
 #include "CXiSkeletonActor_SubSchRef_100833a0.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 
-void YmAttachments_do_GetCaster_a(struct o_100ac010_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void YmAttachments_do_GetCaster_a(struct o_100ac010_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t2;
-    struct o_100ac010_v12 **t3;
-    struct o_100ac010_v12 *t4;
+    struct o_100ac010_v13 **t3;
+    struct o_100ac010_v13 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -32,7 +32,7 @@ void YmAttachments_do_GetCaster_a(struct o_100ac010_0 *self, uint32_t in_edx, ui
         eax = t1;
         edx = t2;
         *out_eax = eax;
-        t3 = ((struct o_100ac010_v12 **)(XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->p_c4), edx, out_edx)));
+        t3 = ((struct o_100ac010_v13 **)(XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->p_c4), edx, out_edx)));
         *out_edx = (uintptr_t)(*t3);
         t4 = *t3;
         t5 = XI_CALL_AT(-8, (uintptr_t)t4->f_16c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t3);
@@ -78,4 +78,4 @@ void YmAttachments_do_GetCaster_a(struct o_100ac010_0 *self, uint32_t in_edx, ui
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmAttachments_do_GetCaster_a(a0, a1, a2, a3, a4) (XI_SP(a2) YmAttachments_do_GetCaster_a((struct o_100ac010_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define YmAttachments_do_GetCaster_a(a0, a1, a2, a3, a4) (XI_SP(a2) YmAttachments_do_GetCaster_a((struct o_100ac010_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

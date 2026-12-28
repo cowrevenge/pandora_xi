@@ -15,7 +15,7 @@ void Debug_DrawTextTable(uint32_t pnx_entry, unsigned char *self, uint32_t in_eb
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t ebp;
     uint32_t ebx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t esi;
     uint32_t loc_4;
     uint32_t t1;

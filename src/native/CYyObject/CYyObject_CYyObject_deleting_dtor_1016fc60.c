@@ -9,7 +9,7 @@ void CYyObject_CYyObject_deleting_dtor(uintptr_t *param_1, uint32_t param_2, uin
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = ((XI_AT(-4) CYyObject_fn_1016fc80((uintptr_t)param_1, (uint32_t)(*out_eax), 0u, 0u, 0u, 0u, out_edx)), 0u);
+    *out_eax = (XI_AT(-4) CYyObject_fn_1016fc80((uintptr_t)param_1, (*out_eax), 0u, 0u, 0u, 0u, out_edx));
     if ((param_2 & 1) != 0)
     {
         *out_eax = (XI_AT(-8) operator_delete(in_esi, out_eax, &pnx_callee_ecx));

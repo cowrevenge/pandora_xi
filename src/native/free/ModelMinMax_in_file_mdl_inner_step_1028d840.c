@@ -10,7 +10,7 @@ void ModelMinMax_in_file_mdl_inner_step(struct o_1028d840_0 *arg1, uint32_t in_d
     uintptr_t esi;
     uint32_t t1;
     uintptr_t t2;
-    struct o_10003710_v50 *t3;
+    struct o_10003710_v53 *t3;
     uint32_t t4;
     if (arg1->f_14 == 0u)
     {

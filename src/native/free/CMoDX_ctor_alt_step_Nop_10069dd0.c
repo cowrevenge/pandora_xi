@@ -139,7 +139,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 E_10069e7e:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t15 = (uint32_t)(uintptr_t)((MoDX_ClearByteTables((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
+    t15 = (uint32_t)(uintptr_t)(MoDX_ClearByteTables((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     eax = t15;
 E_10069e85:
     *out_esi = xi_ld32(pnx_sp0 + (-12));

@@ -275,7 +275,7 @@ L_100e74cc: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t35 = (free_strnicmp_wrapper_100e7580(ecx, edi, 0u, eax, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t35 = free_strnicmp_wrapper_100e7580(ecx, edi, 0u, eax, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx));
     t36 = (*out_ecx);
     t37 = (*out_edx);
     if (t35 != 0u)
@@ -311,7 +311,7 @@ L_100e74fc: ;
     *out_eax = eax + 0x1c8u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t38 = (free_strnicmp_wrapper_100e7580(ecx, edi, 0u, eax, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t38 = free_strnicmp_wrapper_100e7580(ecx, edi, 0u, eax, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx));
     t39 = (*out_ecx);
     t40 = (*out_edx);
     if (t38 != 0u)

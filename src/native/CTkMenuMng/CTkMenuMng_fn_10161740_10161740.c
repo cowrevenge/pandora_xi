@@ -14,7 +14,7 @@
 extern uintptr_t XiAtelMess_expand_entry_text(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define XiAtelMess_expand_entry_text(sp, ...) (XiAtelMess_expand_entry_text)(__VA_ARGS__)
 #endif
-void CTkMenuMng_fn_10161740(struct o_10161720_0 *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t *out_edx)
+uintptr_t CTkMenuMng_fn_10161740(struct o_10161720_0 *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -31,12 +31,11 @@ void CTkMenuMng_fn_10161740(struct o_10161720_0 *self, uintptr_t in_ebp, uintptr
     t3 = self->f_18;
     arg_0x4 = t1;
     *out_edx = t1;
-    XiAtelMess_expand_entry_text(0, 0x0u, t1, t3, in_ebp, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t3);
-    return;
-    return;
+    return XiAtelMess_expand_entry_text(0, 0x0u, t1, t3, in_ebp, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t3);
+    return 0u;
 }
 
 #undef XiAtelMess_expand_entry_text
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuMng_fn_10161740(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) CTkMenuMng_fn_10161740((struct o_10161720_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define CTkMenuMng_fn_10161740(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) CTkMenuMng_fn_10161740((struct o_10161720_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

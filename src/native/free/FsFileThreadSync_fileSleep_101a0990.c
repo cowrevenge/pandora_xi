@@ -9,7 +9,7 @@ void FsFileThreadSync_fileSleep(uint32_t param_1, uint32_t param_2, uintptr_t in
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_2;
     uint32_t iVar1;
-    iVar1 = (XI_AT(-8) FsSleeper_sleep(0u, 0, (*out_ecx), (uint32_t)(*out_eax), in_esi, (struct o_1000f790_v127 *)in_esi, out_eax, out_edx, &pnx_callee_esi));
+    iVar1 = (XI_AT(-8) FsSleeper_sleep(0u, 0, (*out_ecx), (uint32_t)(*out_eax), in_esi, (struct o_1000be50_v51 *)in_esi, out_eax, out_edx, &pnx_callee_esi));
     *out_eax = (uint32_t)((((uint32_t)((-1) < iVar1)) * 2) + (-1));
     return;
 }

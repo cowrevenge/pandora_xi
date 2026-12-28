@@ -19,7 +19,7 @@ extern uintptr_t StringPageDestroy(uintptr_t, uintptr_t, uintptr_t, uintptr_t, u
 void StringPageDestroyAll(struct o_1006eb70_5 *self, uintptr_t arg2, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     struct o_1006eb70_5 *ecx;
     uint32_t edi;
     uintptr_t edx;
@@ -61,7 +61,7 @@ L_10152f45:;
     }
     ecx = ((struct o_10371dac *)&g_10371da8.a_0[0].f_4)->a_0[(int32_t)((uint32_t)esi)].f_0;
     *out_edx = in_edx;
-    t1 = DmsgText_IsBound((struct o_100493f0_v7 *)ecx, (uint32_t)eax, (uintptr_t)ecx);
+    t1 = DmsgText_IsBound((struct o_100493f0_v7 *)ecx, eax, (uintptr_t)ecx);
     t2 = ((struct o_1006eb70_5 *)(*out_ecx));
     t3 = (*out_edx);
     if (((uint8_t)t1) == 0u)

@@ -7,7 +7,7 @@
 #include "StDancer_SetJobLock_102518b0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void JkJobChangeRoot_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t JkJobChangeRoot_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -15,7 +15,7 @@ void JkJobChangeRoot_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t i
 double d19;
     double d23;
     double d4;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t loc_10;
@@ -163,5 +163,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
     }
     *out_esi = loc_10;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

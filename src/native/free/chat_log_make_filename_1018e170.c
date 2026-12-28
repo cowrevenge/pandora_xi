@@ -14,13 +14,13 @@
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-void chat_log_make_filename(void *self, uintptr_t arg1, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t chat_log_make_filename(void *self, uintptr_t arg1, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t t1;
     if (arg_0x8 != 0)
     {
@@ -29,18 +29,17 @@ void chat_log_make_filename(void *self, uintptr_t arg1, uintptr_t arg3, uintptr_
     }
     eax = arg_0x8;
     arg_0x8 = (uintptr_t)(&g_10377c98);
-    ((uint32_t)fn_10312031(0, 0x0u, (uintptr_t)self, arg_0x4, arg_0x8, in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg_0x4, arg_0x8));
-    return;
-    return;
+    return fn_10312031(0, 0x0u, (uintptr_t)self, arg_0x4, arg_0x8, in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg_0x4, arg_0x8);
+    return 0u;
 L_1018e185:;
     *out_edx = arg3;
     ((uint32_t)fn_10312031(-20, 0x0u, (*out_ecx), arg1, (uintptr_t)(&g_10377c8c), in_ebp, (*out_edx), in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg1, (uintptr_t)(&g_10377c8c)));
     t1 = (uint32_t)(*out_edx);
     *out_edx = t1;
-    return;
+    return eax;
 }
 
 #undef fn_10312031
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define chat_log_make_filename(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) chat_log_make_filename((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define chat_log_make_filename(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) chat_log_make_filename((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

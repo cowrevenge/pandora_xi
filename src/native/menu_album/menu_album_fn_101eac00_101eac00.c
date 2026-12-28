@@ -7,7 +7,7 @@
 void menu_album_fn_101eac00(struct o_101eac00_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uint32_t edx;
     struct o_101eab70_v9 *esi;
     uint32_t t1;
@@ -26,7 +26,7 @@ void menu_album_fn_101eac00(struct o_101eac00_0 *self, uint32_t in_eax, uint32_t
         esi = g_10662f68;
         *out_eax = in_eax;
         *out_edx = in_edx;
-        t1 = ((XI_AT(-4) diary_index_filename((uintptr_t *)esi, (uint32_t)eax, 0u, (uintptr_t)esi, out_edx)), 0u);
+        t1 = (XI_AT(-4) diary_index_filename((uintptr_t *)esi, (uint32_t)eax, 0u, (uintptr_t)esi, out_edx));
         t2 = (uint32_t)(*out_ecx);
         t3 = (uint32_t)(*out_edx);
         *out_edx = t3;

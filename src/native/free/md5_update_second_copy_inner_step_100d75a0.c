@@ -180,7 +180,7 @@ void md5_update_second_copy_inner_step(struct o_100d75a0_0 *arg1, uint32_t in_df
     t2 = arg1->f_c;
     t3 = arg1->f_4;
     t4 = arg1->f_8;
-    esi = (uintptr_t)((struct o_10003710_v50 *)arg_0x8);
+    esi = (uintptr_t)((struct o_10003710_v53 *)arg_0x8);
     edi = (uintptr_t)(&l_40);
     ecx = 0x10u;
     while (ecx)

@@ -21,7 +21,7 @@ extern uintptr_t NetCellFont_GetBlock2CF54IfFlag(void);
 extern uintptr_t KaComMakeIndex(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define KaComMakeIndex(sp, ...) (KaComMakeIndex)(__VA_ARGS__)
 #endif
-void KaMenuMagicSel_merge_spell_lists(struct o_1022c030_0 *param_1, uintptr_t in_eax, uint32_t in_ebp, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void KaMenuMagicSel_merge_spell_lists(struct o_1022c030_0 *param_1, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -44,4 +44,4 @@ void KaMenuMagicSel_merge_spell_lists(struct o_1022c030_0 *param_1, uintptr_t in
 #undef KaComMakeIndex
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaMenuMagicSel_merge_spell_lists(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) KaMenuMagicSel_merge_spell_lists((struct o_1022c030_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define KaMenuMagicSel_merge_spell_lists(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) KaMenuMagicSel_merge_spell_lists((struct o_1022c030_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

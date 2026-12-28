@@ -3,7 +3,7 @@
 #include "CTkLootMenu_CTkLootMenu_DestroyMenu_1013f3a0.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 
-void CTkLootMenu_CTkLootMenu_DestroyMenu(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t CTkLootMenu_CTkLootMenu_DestroyMenu(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -11,7 +11,6 @@ void CTkLootMenu_CTkLootMenu_DestroyMenu(uint32_t in_eax, uint32_t pnx_sp0_src, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), in_eax, 1u, in_eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, out_edx), pnx_callee_eax);
-      return;
+    return (uint32_t)((CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), in_eax, 1u, in_eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, out_edx), pnx_callee_eax));
 /* COW_LIFTED END */
 }

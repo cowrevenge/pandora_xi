@@ -14,7 +14,7 @@ uint32_t FDtXiReadErrorInfo(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, ui
     uint32_t pnx_esp = pnx_sp0_src - 0x38u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_24;
     uint32_t loc_28;
     int64_t q7;

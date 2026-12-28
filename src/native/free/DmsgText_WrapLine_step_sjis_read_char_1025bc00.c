@@ -16,7 +16,7 @@ unsigned af;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_10;
@@ -244,7 +244,7 @@ E_1025bcee:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t11 = (DmsgText_IsDashNotDigit(XI_CAST(uint32_t *, t10), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t11 = (DmsgText_IsDashNotDigit(XI_CAST(uint32_t *, t10), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     eax = t11;
@@ -409,7 +409,7 @@ E_1025bd11:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t14 = (DmsgText_IsDashNotDigit(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t14 = (DmsgText_IsDashNotDigit(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     eax = t14;
@@ -442,7 +442,7 @@ E_1025bd1e:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-        t17 = (char_is_double_byte_lead(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t17 = (char_is_double_byte_lead(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t18 = (*out_ecx);
         t19 = (*out_edx);
         eax = t17;
@@ -491,7 +491,7 @@ E_1025bd6f:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t26 = (char_is_double_byte_lead(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t26 = (char_is_double_byte_lead(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t27 = (*out_ecx);
     t28 = (*out_edx);
     eax = t26;

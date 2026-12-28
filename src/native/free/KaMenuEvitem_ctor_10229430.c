@@ -6,14 +6,14 @@
 #include "KaMenuBuffInit_10229670.h"
 #include "MenuPanels_FindForIds_1021e480.h"
 
-void KaMenuEvitem_ctor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t KaMenuEvitem_ctor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -84,5 +84,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     pnx_esp = pnx_sp0_src - 0x4u;
     t13 = MenuPanels_FindForIds(XI_CAST(unsigned char *, (*out_ecx)), 0x103862c4u, 0x106671d0u, 0x51u, 0u, eax, 0u, (*out_edx), (pnx_esp - 0x10u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    return;
+    return (uint32_t)(eax);
 }

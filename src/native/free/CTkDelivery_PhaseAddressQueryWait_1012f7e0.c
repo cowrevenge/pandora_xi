@@ -14,7 +14,7 @@ void CTkDelivery_PhaseAddressQueryWait(unsigned char *self, uint32_t in_edx, uin
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -45,7 +45,7 @@ uint32_t eax;
     t1 = xi_ld32(self + (8));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t1, 0u, in_edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t1, 0u, in_edx, (uint32_t *)(uintptr_t)(out_edx));
     t3 = xi_ld32(self + (8));
     xi_st8(XI_PTR(unsigned char *, t3) + (93), (uint8_t)(0u));
     xi_st16(self + (436), (uint16_t)(9u));

@@ -14,7 +14,7 @@ uint32_t CopyMediaType(struct o_1026a6a0_0 *arg1, uintptr_t arg2, uint32_t in_df
     uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;
-    struct o_10003710_v50 *t4;
+    struct o_10003710_v53 *t4;
     esi = arg2;
     edi = (uintptr_t)arg1;
     ecx = 0x12u;

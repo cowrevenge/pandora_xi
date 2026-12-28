@@ -11,7 +11,7 @@ void sqshSuQuadMeshSubdivide_do_Normalize(unsigned char *self, uint32_t arg4, ui
     uint32_t pnx_esp = pnx_sp0_src;
 double d10;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t11;
     uint32_t t12;
@@ -40,7 +40,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_edx = arg1;
         t4 = xi_ld32(XI_PTR(unsigned char *, arg5) + (0));
         pnx_esp = pnx_sp0_src - 0xcu;
-        t5 = (sqshSuQuadMeshSubdivide_do_Normalize_inner_step(arg1, arg2, arg3, arg4, t3, 1u, 1u, pnx_st, pnx_top, 0u), 0u);
+        t5 = sqshSuQuadMeshSubdivide_do_Normalize_inner_step(arg1, arg2, arg3, arg4, t3, 1u, 1u, pnx_st, pnx_top, 0u);
         t6 = (*out_ecx);
         t7 = (*out_edx);
         *out_ecx = t6;

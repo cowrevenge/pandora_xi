@@ -18,7 +18,7 @@ void CTkSubWindow_DrawPetStd(uint32_t pnx_entry, unsigned char *self, uint32_t i
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t10;
@@ -107,7 +107,7 @@ E_1014fdaa:
     t8 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) + 0x30u & 0xffff0000u) | (uint16_t)(xi_ld16(self + (20)) + 0x1cu));
         *out_eax = t8;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t9 = (uint32_t)(uintptr_t)((CTkTarget_fn_101cb090(t8, t7, loc_4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t9 = (uint32_t)(uintptr_t)(CTkTarget_fn_101cb090(t8, t7, loc_4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
         eax = t9;
     }
 E_1014fdcd:

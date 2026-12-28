@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkCommon_bit_math_routine_101c8b30.h"
 
-uint32_t YkCommon_bit_math_routine(uintptr_t self, struct o_10065250_v108 *arg1, struct o_10065250_v108 *arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t YkCommon_bit_math_routine(uintptr_t self, struct o_10065250_v113 *arg1, struct o_10065250_v113 *arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t cf;
     uintptr_t eax;
@@ -60,4 +60,4 @@ L_101c8b70:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkCommon_bit_math_routine(a0, a1, a2, a3, a4, a5, a6) YkCommon_bit_math_routine((uintptr_t)(uintptr_t)(a0), (struct o_10065250_v108 *)(uintptr_t)(a1), (struct o_10065250_v108 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))
+#define YkCommon_bit_math_routine(a0, a1, a2, a3, a4, a5, a6) YkCommon_bit_math_routine((uintptr_t)(uintptr_t)(a0), (struct o_10065250_v113 *)(uintptr_t)(a1), (struct o_10065250_v113 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))

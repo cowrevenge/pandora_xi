@@ -15,7 +15,7 @@ void ease_do_Start_step_shared_step(uint32_t pnx_entry, unsigned char *self, uin
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ebp;
     uint32_t ecx;
     uint32_t edi;

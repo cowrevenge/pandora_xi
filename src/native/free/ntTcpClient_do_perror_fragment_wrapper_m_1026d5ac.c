@@ -29,9 +29,9 @@ void ntTcpClient_do_perror_fragment_wrapper_m(void *self, struct o_1026d2f9_1 *a
     uintptr_t edx;
     uint32_t loc_8;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     l_4 = in_ebp;
@@ -48,7 +48,7 @@ void ntTcpClient_do_perror_fragment_wrapper_m(void *self, struct o_1026d2f9_1 *a
         t1 = arg1->f_10;
         l_c = t1;
         *out_eax = (uintptr_t)arg1;
-        t2 = ((XI_AT(0) perror_fragment_wrapper_m(0u, (void *)arg1, (uint32_t)t1, in_ebp, (uint32_t)t1, in_esi, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), 0u);
+        t2 = ((XI_AT(0) perror_fragment_wrapper_m(0u, (void *)arg1, (uint32_t)t1, in_ebp, (uint32_t)t1, in_esi, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), (*out_eax));
         t3 = (uint32_t)(*out_edx);
         if (t2 != 0xffffffffu)
         {
@@ -72,10 +72,10 @@ void ntTcpClient_do_perror_fragment_wrapper_m(void *self, struct o_1026d2f9_1 *a
         l_c = (uintptr_t)arg1;
         *out_eax = (uintptr_t)arg1;
         *out_ecx = (uintptr_t)arg1;
-        t4 = ((XI_AT(-16) perror_fragment_wrapper_l(0u, (struct o_1026d62d_1 *)arg1, in_ebp, (uintptr_t)arg1, in_esi, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), 0u);
+        t4 = ((XI_AT(-16) perror_fragment_wrapper_l(0u, (struct o_1026d62d_1 *)arg1, in_ebp, (uintptr_t)arg1, in_esi, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), (*out_eax));
         t5 = (*out_ecx);
         t6 = (*out_edx);
-        if (t4 != 0u)
+        if (t4 != 0)
         {
             ecx = t5;
             edx = t6;

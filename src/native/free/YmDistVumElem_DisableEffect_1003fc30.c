@@ -17,7 +17,7 @@ void YmDistVumElem_DisableEffect(uint32_t pnx_entry, unsigned char *self, uint32
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t2;
@@ -68,7 +68,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
             t7 = (*out_edx);
             t8 = xi_ld32(self + (444));
             *out_edx = t7;
-            t9 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), t8, (pnx_esp - 0x8u), t8), 0u);
+            t9 = YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), t8, (pnx_esp - 0x8u), t8);
             t10 = (*out_edx);
             xi_st32(self + (444), (uint32_t)(0u));
             eax = t9;

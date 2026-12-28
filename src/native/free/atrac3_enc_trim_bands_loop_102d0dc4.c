@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "atrac3_enc_trim_bands_loop_102d0dc4.h"
 
-uint32_t atrac3_enc_trim_bands_loop(uint32_t pnx_entry, uintptr_t in_eax, struct o_10003710_v50 *in_ebp, struct o_10003710_v50 *in_ebx, uintptr_t in_ecx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, struct o_1019f940_6 *machine_edi, uint32_t arg_0x4, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t atrac3_enc_trim_bands_loop(uint32_t pnx_entry, uintptr_t in_eax, struct o_10003710_v53 *in_ebp, struct o_10003710_v53 *in_ebx, uintptr_t in_ecx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, struct o_1019f940_6 *machine_edi, uint32_t arg_0x4, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     uint32_t l_10;
     uint32_t l_c;
@@ -23,7 +23,7 @@ uint32_t atrac3_enc_trim_bands_loop(uint32_t pnx_entry, uintptr_t in_eax, struct
         case 1:
             eax = in_eax;
             ecx = in_ecx;
-            in_edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            in_edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = (uintptr_t)in_ebx;
             ebp = (uintptr_t)in_ebp;
             esi = in_esi;
@@ -35,7 +35,7 @@ uint32_t atrac3_enc_trim_bands_loop(uint32_t pnx_entry, uintptr_t in_eax, struct
         case 2:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = (uintptr_t)in_ebx;
             ebp = (uintptr_t)in_ebp;
             esi = in_esi;
@@ -47,7 +47,7 @@ uint32_t atrac3_enc_trim_bands_loop(uint32_t pnx_entry, uintptr_t in_eax, struct
         case 3:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = (uintptr_t)in_ebx;
             ebp = (uintptr_t)in_ebp;
             esi = in_esi;
@@ -59,7 +59,7 @@ uint32_t atrac3_enc_trim_bands_loop(uint32_t pnx_entry, uintptr_t in_eax, struct
         case 4:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = (uintptr_t)in_ebx;
             ebp = (uintptr_t)in_ebp;
             esi = in_esi;
@@ -70,7 +70,7 @@ uint32_t atrac3_enc_trim_bands_loop(uint32_t pnx_entry, uintptr_t in_eax, struct
             goto E_102d0dfc;
         case 5:
             eax = in_eax;
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = (uintptr_t)in_ebx;
             ebp = (uintptr_t)in_ebp;
             esi = in_esi;
@@ -82,7 +82,7 @@ uint32_t atrac3_enc_trim_bands_loop(uint32_t pnx_entry, uintptr_t in_eax, struct
         case 6:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = (uintptr_t)in_ebx;
             ebp = (uintptr_t)in_ebp;
             esi = in_esi;
@@ -94,7 +94,7 @@ uint32_t atrac3_enc_trim_bands_loop(uint32_t pnx_entry, uintptr_t in_eax, struct
         case 7:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = (uintptr_t)in_ebx;
             ebp = (uintptr_t)in_ebp;
             esi = in_esi;
@@ -106,7 +106,7 @@ uint32_t atrac3_enc_trim_bands_loop(uint32_t pnx_entry, uintptr_t in_eax, struct
         case 8:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = (uintptr_t)in_ebx;
             ebp = (uintptr_t)in_ebp;
             esi = in_esi;
@@ -118,7 +118,7 @@ uint32_t atrac3_enc_trim_bands_loop(uint32_t pnx_entry, uintptr_t in_eax, struct
         case 9:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = (uintptr_t)in_ebx;
             ebp = (uintptr_t)in_ebp;
             esi = in_esi;
@@ -130,7 +130,7 @@ uint32_t atrac3_enc_trim_bands_loop(uint32_t pnx_entry, uintptr_t in_eax, struct
         case 10:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = (uintptr_t)in_ebx;
             ebp = (uintptr_t)in_ebp;
             esi = in_esi;
@@ -174,7 +174,7 @@ E_102d0dc4:;
         esi = ((struct o_10052a90_0 *)in_edi)->f_10c;
     E_102d0e08:;
         ecx = 0u;
-        edx = (uintptr_t)((struct o_10003710_v50 *)ebx);
+        edx = (uintptr_t)((struct o_10003710_v53 *)ebx);
     L_102d0e0a:;
     E_102d0e0a:;
         t3 = *((uint32_t *)edx);
@@ -219,4 +219,4 @@ E_102d0df2:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define atrac3_enc_trim_bands_loop(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) atrac3_enc_trim_bands_loop(((a0) == 0x102d0dd8u ? 1u : (a0) == 0x102d0df2u ? 2u : (a0) == 0x102d0df6u ? 3u : (a0) == 0x102d0dfcu ? 4u : (a0) == 0x102d0e08u ? 5u : (a0) == 0x102d0e0au ? 6u : (a0) == 0x102d0e0fu ? 7u : (a0) == 0x102d0e1au ? 8u : (a0) == 0x102d0e28u ? 9u : (a0) == 0x102d0e2cu ? 10u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10003710_v50 *)(uintptr_t)(a2), (struct o_10003710_v50 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (struct o_1019f940_6 *)(uintptr_t)(a8), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))
+#define atrac3_enc_trim_bands_loop(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) atrac3_enc_trim_bands_loop(((a0) == 0x102d0dd8u ? 1u : (a0) == 0x102d0df2u ? 2u : (a0) == 0x102d0df6u ? 3u : (a0) == 0x102d0dfcu ? 4u : (a0) == 0x102d0e08u ? 5u : (a0) == 0x102d0e0au ? 6u : (a0) == 0x102d0e0fu ? 7u : (a0) == 0x102d0e1au ? 8u : (a0) == 0x102d0e28u ? 9u : (a0) == 0x102d0e2cu ? 10u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10003710_v53 *)(uintptr_t)(a2), (struct o_10003710_v53 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (struct o_1019f940_6 *)(uintptr_t)(a8), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))

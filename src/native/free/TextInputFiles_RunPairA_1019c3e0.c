@@ -8,7 +8,7 @@ void TextInputFiles_RunPairA(uint32_t pnx_entry, void *self, uint32_t in_eax, ui
 {
     uint32_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;

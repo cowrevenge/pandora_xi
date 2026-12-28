@@ -42,7 +42,7 @@ uint32_t save_data_slot_compress(uint32_t pnx_entry, struct o_102447e0_1 *arg1, 
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t10;

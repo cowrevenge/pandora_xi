@@ -16,8 +16,8 @@ uint32_t sqmoUtilEndianTag(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uin
 unsigned af;
     unsigned cf;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t esi = in_esi;
     unsigned of;
     unsigned pf;
     unsigned sf;

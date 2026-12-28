@@ -138,7 +138,7 @@ E_10202e23:
                 *out_edx = edx;
                 t4 = (XI_GLOBAL(uint32_t, 0x106643a8u));
                 pnx_esp = pnx_sp0_src - 0x8u;
-                t5 = (YkPartyListBase_fn_10203540(t3, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t5 = (YkPartyListBase_fn_10203540(t3, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 t6 = (*out_ecx);
                 t7 = (*out_edx);
                 XI_GLOBAL(uint32_t, 0x106643e0u) = (uint32_t)(t5);
@@ -203,7 +203,7 @@ E_10202edb:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t16 = (CTkInputCtrl_fn_10157780(XI_CAST(struct CTkInputCtrl *, (XI_GLOBAL(uint32_t, 0x1057876cu))), 0u, 0u), 0u);
+    t16 = CTkInputCtrl_fn_10157780(XI_CAST(struct CTkInputCtrl *, (XI_GLOBAL(uint32_t, 0x1057876cu))), 0u, 0u);
     t17 = (*out_edx);
     (CTkInputCtrl_fn_10157860(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1057876cu))), 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))) + (88), (uint8_t)(0u));

@@ -31,7 +31,7 @@ double d27;
     double d37;
     uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -218,7 +218,7 @@ E_100c34a5:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t2 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t2 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 == 1u)
@@ -234,7 +234,7 @@ E_100c34af:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t5 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t5 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (t5 == 9u)
@@ -250,7 +250,7 @@ E_100c34b9:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t8 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t8 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (t8 == 0xbu)
@@ -266,7 +266,7 @@ E_100c34c3:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t11 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t11 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if (t11 == 0x32u)
@@ -282,7 +282,7 @@ E_100c34cd:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t14 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t14 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     if (t14 == 0x2cfu)
@@ -298,7 +298,7 @@ E_100c34d9:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t17 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t17 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t18 = (*out_ecx);
     t19 = (*out_edx);
     if (t17 == 0x32bu)
@@ -314,7 +314,7 @@ E_100c34e5:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t20 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t20 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t21 = (*out_edx);
     if (t20 == 0x32du)
     {
@@ -333,7 +333,7 @@ E_100c34f1:
 L_100c3508: ;
 E_100c3508:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t22 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_b((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t22 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_b((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)t22 * 4u)) != 0u) goto L_100c3536;
 E_100c351d:
     xi_st16(self + (88), (uint16_t)(0x3cu));
@@ -384,7 +384,7 @@ E_100c3584:
 E_100c358b:
     *out_edx = 2u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t30 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_b((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t30 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_b((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t31 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)t30 * 4u)) != 0u)
     {
@@ -444,7 +444,7 @@ E_100c3600:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t41 = (XiAtelMess_XiAtelMess_get_member_for_idle(XI_CAST(uint32_t *, t40), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t41 = (XiAtelMess_XiAtelMess_get_member_for_idle(XI_CAST(uint32_t *, t40), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t42 = (*out_edx);
     if (t41 != 2u) goto L_100c35a9;
     eax = t41;
@@ -453,13 +453,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
 E_100c360f:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t43 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_return_this((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t43 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_return_this((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t44 = (*out_ecx);
     xi_st32(pnx_sp0 + (-1584), (uint32_t)(t43));
     xi_st32(pnx_sp0 + (-1588), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1564))));
     t45 = XiAtelMess_XiAtelMess_copy_text_escaped((uint32_t)(pnx_sp0_src + (uint32_t)(-1564)), t43, (uint32_t)(pnx_sp0_src + (uint32_t)(-1564)));
     *out_edx = t45;
-    t46 = (XiAtelMess_XiAtelMess_get_member_ptr_for_XiEvent_StepTimedMessage(edi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t46 = (XiAtelMess_XiAtelMess_get_member_ptr_for_XiEvent_StepTimedMessage(edi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t47 = (*out_ecx);
     t48 = (*out_edx);
     xi_st32(pnx_sp0 + (-1584), (uint32_t)(t46));
@@ -468,7 +468,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
     t50 = (*out_edx);
     xi_st32(pnx_sp0 + (-1568), (uint32_t)(0xffffffffu));
     *out_edx = 0xffffffffu;
-    t51 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t51 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t52 = (*out_ecx);
     t53 = (*out_edx);
     if (t51 == 9u)
@@ -485,7 +485,7 @@ E_100c364a:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t54 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t54 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t55 = (*out_ecx);
     t56 = (*out_edx);
     if (t54 == 0xbu)
@@ -502,7 +502,7 @@ E_100c3654:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t57 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t57 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t58 = (*out_ecx);
     t59 = (*out_edx);
     if (t57 == 0x32u)
@@ -519,7 +519,7 @@ E_100c365e:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t60 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t60 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t61 = (*out_ecx);
     t62 = (*out_edx);
     if (t60 == 0x2cfu)
@@ -536,7 +536,7 @@ E_100c366a:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t63 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t63 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t64 = (*out_ecx);
     t65 = (*out_edx);
     if (t63 == 0x2du)
@@ -553,7 +553,7 @@ E_100c3674:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t66 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t66 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t67 = (*out_ecx);
     t68 = (*out_edx);
     if (t66 == 0x32bu)
@@ -570,7 +570,7 @@ E_100c3680:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t69 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t69 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t70 = (*out_edx);
     if (t69 != 0x32du)
     {
@@ -586,7 +586,7 @@ L_100c3690: ;
 E_100c3690:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t71 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_c((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t71 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_c((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t72 = (*out_ecx);
     t73 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)t71 * 4u)) == 0u)
@@ -629,7 +629,7 @@ E_100c36d4:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x630u;
-    t74 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t74 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t75 = (*out_edx);
     if (t74 > 0x32u)
     {
@@ -680,7 +680,7 @@ E_100c37af:
         t77 = xi_ld32(XI_PTR(unsigned char *, edi) + (160));
         t78 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (160))) + (0));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t79 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_ptr_for_XiEvent_StepTimedMessage_a((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t79 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_ptr_for_XiEvent_StepTimedMessage_a((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t80 = (*out_edx);
         xi_st32(pnx_sp0 + (-1584), (uint32_t)(t79));
         xi_st32(pnx_sp0 + (-1588), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1564))));
@@ -702,7 +702,7 @@ L_100c37de: ;
 E_100c37de:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t84 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t84 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t85 = (*out_ecx);
     t86 = (*out_edx);
     if ((uint8_t)t84 != 0u)
@@ -717,7 +717,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
 E_100c37e9:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-    t87 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_d(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t87 = (XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_d(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t88 = (*out_edx);
     if ((uint16_t)t87 == 0u)
     {
@@ -741,7 +741,7 @@ E_100c3803:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x62cu);
-            t89 = (XiAtelMess_XiAtelMess_get_member_ptr_for_XiEvent_StepTimedMessage((uint32_t)(uintptr_t)(xi_ld32(self + (64))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t89 = (XiAtelMess_XiAtelMess_get_member_ptr_for_XiEvent_StepTimedMessage((uint32_t)(uintptr_t)(xi_ld32(self + (64))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t90 = (*out_edx);
             xi_st32(pnx_sp0 + (-1584), (uint32_t)(t89));
             *out_edx = t90;
@@ -758,7 +758,7 @@ E_100c3813:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x638u;
-    t93 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_ptr_for_XiEvent_StepTimedMessage_a((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t93 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_get_member_ptr_for_XiEvent_StepTimedMessage_a((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t94 = (*out_edx);
     xi_st32(pnx_sp0 + (-1596), (uint32_t)(t93));
     xi_st32(pnx_sp0 + (-1600), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1564))));

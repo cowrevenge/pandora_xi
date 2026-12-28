@@ -7,7 +7,7 @@ uint32_t recv_0x0F6_tracking_state(struct o_100f95e0_0 *arg0, uint32_t arg1, uin
     (void)arg1;
     *out_eax = arg2;
     *out_edx = (uintptr_t)arg0;
-    uint32_t ecx = ((struct o_1000f790_v127 *)arg2)->f_4;
+    uint32_t ecx = ((struct o_1000be50_v51 *)arg2)->f_4;
     *out_ecx = ecx;
     uint32_t eax = ((uint32_t)arg2 & 0xFFFFFF00u) | 1u;
     *out_eax = eax;

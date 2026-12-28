@@ -21,7 +21,7 @@ void CTkInputCtrl_TargetON(unsigned char *self, uint32_t arg1, uint32_t in_ebx, 
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t10;
@@ -83,7 +83,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                t17 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1035bad8u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t17 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1035bad8u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
                 t18 = (*out_edx);
                 eax = t17;
                 edx = t18;
@@ -138,7 +138,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t19 = (XiActorHandle_SetActor(XI_CAST(unsigned char *, 0x10487f58u), arg1, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t19 = XiActorHandle_SetActor(XI_CAST(unsigned char *, 0x10487f58u), arg1, edx, (uint32_t *)(uintptr_t)(out_edx));
         eax = t19;
     }
     *out_ebx = in_ebx;

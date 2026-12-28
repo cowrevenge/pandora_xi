@@ -24,32 +24,32 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
     {
         case 1:
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             in_ebx = l_4;
             *out_ebx = l_4;
             goto E_10315228;
         case 2:
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             in_ebx = l_4;
             *out_ebx = l_4;
             goto E_1031522f;
         case 3:
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             in_ebx = l_4;
             *out_ebx = l_4;
             goto E_10315233;
         case 4:
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             in_ebx = l_4;
             *out_ebx = l_4;
             goto E_1031523b;
         case 5:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -60,7 +60,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 6:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -71,7 +71,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 7:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -82,7 +82,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 8:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -93,7 +93,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 9:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -104,7 +104,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 10:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             in_ebx = l_4;
             *out_ebx = l_4;
@@ -112,7 +112,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 11:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -123,7 +123,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 12:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -134,7 +134,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 13:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -145,7 +145,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 14:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -156,7 +156,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 15:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -167,7 +167,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 16:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -178,7 +178,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 17:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -189,7 +189,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 18:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -200,7 +200,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 19:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -211,7 +211,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 20:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -222,7 +222,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 21:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -233,7 +233,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 22:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -244,7 +244,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
         case 23:
             eax = in_eax;
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             ebx = machine_ebx;
             esi = in_esi;
             in_ebx = l_4;
@@ -254,7 +254,7 @@ uintptr_t fn_10315210(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32
             goto E_103152c5;
         case 24:
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             in_ebx = l_4;
             *out_ebx = l_4;
             goto E_10010315200;
@@ -271,14 +271,14 @@ E_10315210:;
     edx = arg1;
 L_10315228:;
 E_10315228:;
-    if (((struct o_102eb95f_v1505 *)edx)->f_0 == ((uint8_t)arg2))
+    if (((struct o_102eb95f_v1507 *)edx)->f_0 == ((uint8_t)arg2))
     {
-        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102eb95f_v1505 *)edx)->f_0;
-        edx = (uintptr_t)((((struct o_102eb95f_v1505 *)edx) + (1)));
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102eb95f_v1507 *)edx)->f_0;
+        edx = (uintptr_t)((((struct o_102eb95f_v1507 *)edx) + (1)));
         goto L_10010315200;
     }
-    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102eb95f_v1505 *)edx)->f_0;
-    edx = (uintptr_t)((((struct o_102eb95f_v1505 *)edx) + (1)));
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102eb95f_v1507 *)edx)->f_0;
+    edx = (uintptr_t)((((struct o_102eb95f_v1507 *)edx) + (1)));
 E_1031522f:;
     if (((uint8_t)ecx) == 0u)
     {

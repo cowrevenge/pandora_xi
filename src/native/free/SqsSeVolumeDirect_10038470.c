@@ -9,7 +9,7 @@ void SqsSeVolumeDirect(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t 
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t t1;
+    uintptr_t t1;
     if (((int32_t)arg1) < 0)
     {
         eax = in_eax;
@@ -35,7 +35,7 @@ void SqsSeVolumeDirect(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t 
         {
             ecx = (uintptr_t)g_1046393c;
             *out_eax = eax;
-            t1 = (SqsSeVolumeDirect_send_command(arg1, eax, arg3, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx), (uint32_t)(*out_eax));
+            t1 = (SqsSeVolumeDirect_send_command(arg1, eax, arg3, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx), (*out_eax));
             eax = t1;
         }
     }

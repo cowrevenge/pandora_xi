@@ -232,7 +232,7 @@ E_100f9fe6:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t26 = (enQueSpecialSet(edi, 0xcu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t26 = (enQueSpecialSet(edi, 0xcu, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t27 = (*out_ecx);
     t28 = (*out_edx);
     eax = t26;
@@ -244,7 +244,7 @@ E_100f9ff5:
     *out_eax = eax;
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t29 = (enQueSpecialSet(edi, 0xf2u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t29 = (enQueSpecialSet(edi, 0xf2u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t30 = (*out_ecx);
     eax = t29;
     ecx = t30;

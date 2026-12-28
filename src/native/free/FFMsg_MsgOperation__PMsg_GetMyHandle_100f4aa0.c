@@ -11,7 +11,7 @@ uint32_t FFMsg_MsgOperation__PMsg_GetMyHandle(uint32_t pnx_entry, unsigned char 
     uint32_t pnx_esp = pnx_sp0_src - 0x38u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t2;

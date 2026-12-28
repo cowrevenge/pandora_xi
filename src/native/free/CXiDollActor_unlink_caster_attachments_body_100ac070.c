@@ -10,7 +10,7 @@ void CXiDollActor_unlink_caster_attachments_body(uint32_t pnx_entry, unsigned ch
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
+uint32_t eax = in_eax;
     ;
     switch (pnx_entry)
     {

@@ -90,7 +90,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
             xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
             xi_st8(XI_PTR(unsigned char *, esi) + (3), (uint8_t)(0u));
             pnx_esp = pnx_sp0_src - 0x10u;
-            *out_eax = (XiSkeletonActor_FindModResList(0u, XI_PTRP(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), esi, arg2, 0u, in_ebp, in_ebx, in_edi, esi, in_fswx, in_edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            *out_eax = (XiSkeletonActor_FindModResList(0u, XI_PTRP(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), esi, arg2, 0u, in_ebp, in_ebx, in_edi, esi, in_fswx, in_edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t7 = (*out_edx);
             if (arg2 == 0u)
             {
@@ -110,7 +110,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
                 *out_eax = arg2;
                 *out_edx = t8;
                 pnx_esp = pnx_sp0_src - 0x10u;
-                t9 = (YmResourceFile_fn_10072fb0(arg2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t9 = (YmResourceFile_fn_10072fb0(arg2, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 t10 = (*out_edx);
                 *out_edx = t10;
                 pnx_esp = pnx_sp0_src - 0x20u;
@@ -121,7 +121,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
             }
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t13 = (CXiSchStatus_Destructor(XI_CAST(unsigned char *, esi), eax, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t13 = (CXiSchStatus_Destructor(XI_CAST(unsigned char *, esi), eax, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t14 = (*out_ecx);
             t15 = (*out_edx);
             xi_st32(pnx_sp0 + (-20), (uint32_t)(esi));

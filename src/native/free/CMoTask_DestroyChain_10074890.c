@@ -13,8 +13,8 @@ void CMoTask_DestroyChain(uint32_t pnx_entry, struct o_10074890_1 *self, uintptr
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t ecx;
     uintptr_t edx;
-    uint32_t t1;
-    struct o_10001cc0_1 *t2;
+    uintptr_t t1;
+    uintptr_t t2;
     uintptr_t t3;
     switch (pnx_entry)
     {
@@ -46,14 +46,14 @@ E_10074890:;
         ecx = (uintptr_t)self->f_28;
     E_1007489a:;
         ((XI_AT(-8) CMoTask_DestroyChain(0u, (struct o_10074890_1 *)((struct o_10074890_8 *)ecx), in_eax, in_edx, in_esi, (struct o_10074890_1 *)in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
-        t1 = (uint32_t)(*out_edx);
+        t1 = (*out_edx);
         edx = t1;
     }
 E_1007489f:;
     self->f_10 = 0u;
-    *out_eax = (uintptr_t)self->f_0;
+    *out_eax = self->f_0;
     t2 = self->f_0;
-    t3 = XI_CALL_AT(-4, (uintptr_t)t2->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+    t3 = XI_CALL_AT(-4, (uintptr_t)((struct o_10001cc0_1 *)t2)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
     *out_esi = in_esi;
     return;
 }

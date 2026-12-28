@@ -2,12 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fdiv_fix_dispatch_case_r_1031e24e.h"
 
-void fdiv_fix_dispatch_case_r(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t fdiv_fix_dispatch_case_r(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
 double d3;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -39,5 +39,5 @@ E_1031e25c:
     (*pnx_top) = ((*pnx_top) + 3u) & 7u;
     xi_fpush(pnx_st, pnx_top, x1);
     xi_fpush(pnx_st, pnx_top, xin1);
-    return;
+    return (uint32_t)(eax);
 }

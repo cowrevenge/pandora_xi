@@ -4,7 +4,7 @@
 
 void YkBitmap_ctor(struct o_100af970_v15 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = (uintptr_t)param_1;
+    *out_eax = (uint32_t)(*out_ecx);
     *out_ecx = 0u;
     param_1->f_0 = (uintptr_t)c_10337d0c;
     param_1->f_c = 0;

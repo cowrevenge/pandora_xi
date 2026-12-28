@@ -24,7 +24,7 @@ void FsChatFilterConfigMenu_ctor(struct o_10197a90_0 *param_1, uintptr_t *out_ea
     param_1->f_e = (uint16_t)0xffff;
     param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1;
-    param_1->f_0 = (struct o_n7943 *)c_10336b10;
+    param_1->f_0 = (struct o_n8000 *)c_10336b10;
     param_1->f_14 = 0;
     param_1->f_18 = 0;
     uVar1 = menu_conf3win_fn_101addc0(-12, 1835102822u, 88u, (uintptr_t)((struct o_10024900_v209 *)(*out_ecx)), (*out_edx), out_eax, out_edx, 1835102822u, 88u);

@@ -35,11 +35,11 @@ uintptr_t fn_103129b8(void *self, struct x_menu_conf1 *arg1, uintptr_t in_df, ui
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
-    uintptr_t ebx;
+    uintptr_t ebx = in_ebx;
     uint32_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     struct x_menu_conf1 *t1;
     uintptr_t t2;
     uint32_t t3;
@@ -84,7 +84,7 @@ L_103129d9:;
     else
     {
         eax = arg_0x8;
-        edx = (uintptr_t)((struct o_103129b8_v14 *)arg_0x8)->f_18;
+        edx = (uintptr_t)((struct o_103129b8_v17 *)arg_0x8)->f_18;
     }
 L_10312a01:;
     l_34 = 1u;
@@ -120,7 +120,7 @@ L_10312a43:;
     *((uint8_t *)edx) = (uint8_t)0u;
     edx = (uintptr_t)(((uint8_t *)edx) + (1));
 L_10312a47:;
-    ((struct o_103129b8_v14 *)arg_0x8)->f_18 = ((struct x_menu_conf1 *)edx);
+    ((struct o_103129b8_v17 *)arg_0x8)->f_18 = ((struct x_menu_conf1 *)edx);
     return (-(ebx != (uintptr_t)((struct x_menu_conf1 *)edx))) & (uint32_t)ebx;
     return eax;
 }

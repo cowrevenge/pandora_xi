@@ -47,12 +47,12 @@ void KaListBoxSubA_do_GetTableEntry(uintptr_t arg4, struct o_1022f5c0_1 *arg2, u
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t eax = (*out_eax);
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_10233dc0_v31 *t4;
+    struct o_10233dc0_v33 *t4;
     uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
@@ -64,7 +64,7 @@ void KaListBoxSubA_do_GetTableEntry(uintptr_t arg4, struct o_1022f5c0_1 *arg2, u
     t3 = (*out_edx);
     *out_eax = arg3 + 0xf620u;
     *out_edx = t3;
-    t4 = ((struct o_10233dc0_v31 *)CTkItemData_GetItemDataMenber(-8, 0x0u, g_10621808, arg3 + 0xf620u, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t4 = ((struct o_10233dc0_v33 *)CTkItemData_GetItemDataMenber(-8, 0x0u, g_10621808, arg3 + 0xf620u, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t5 = (*out_edx);
     if (t4 == 0)
     {
@@ -75,13 +75,13 @@ void KaListBoxSubA_do_GetTableEntry(uintptr_t arg4, struct o_1022f5c0_1 *arg2, u
     {
         eax = (uintptr_t)t4;
         edx = t5;
-        if (((struct o_10233dc0_v31 *)eax)->f_14c8 == 0u)
+        if (((struct o_10233dc0_v33 *)eax)->f_14c8 == 0u)
         {
-            eax = ((struct o_10233dc0_v31 *)eax)->f_14c8;
+            eax = ((struct o_10233dc0_v33 *)eax)->f_14c8;
         }
         else
         {
-            eax = ((struct o_10233dc0_v31 *)eax)->f_14c8;
+            eax = ((struct o_10233dc0_v33 *)eax)->f_14c8;
             *out_eax = eax;
             *out_edx = edx;
             t6 = ((uint32_t)menu_button_draw_text_shadow(-24, (uintptr_t)arg2, 0x10u, 0u, eax, arg4, 0u));

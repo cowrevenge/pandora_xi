@@ -15,10 +15,10 @@ void x3d_D3DXQuaternionSquad(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_es
     memset(pnx_xmm, 0, sizeof pnx_xmm);
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
-uint32_t eax;
-    uint32_t ebx;
-    uint32_t edx;
-    uint32_t esi;
+uint32_t eax = (*out_eax);
+    uint32_t ebx = in_ebx;
+    uint32_t edx = (*out_edx);
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -92,7 +92,7 @@ E_102fc51d:
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
 
-    t12 = (x3d_D3DXQuaternionSlerp(t11, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), xi_ld32(pnx_sp0 + (-36)), 0u, edx, eax, ebx, esi, ebx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t12 = (x3d_D3DXQuaternionSlerp(t11, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), xi_ld32(pnx_sp0 + (-36)), 0u, edx, eax, ebx, esi, ebx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t13 = (*out_edx);
     t14 = in_ebx;
     t15 = in_esi;

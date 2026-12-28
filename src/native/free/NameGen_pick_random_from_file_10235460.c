@@ -48,7 +48,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = xi_divs(t4, xi_ld32(XI_PTR(unsigned char *, 0x1038747cu + esi * 4u)));
     t6 = xi_mods(t4, xi_ld32(XI_PTR(unsigned char *, 0x1038747cu + esi * 4u)));
     *out_eax = t5;
-    t7 = (TextInputFiles_FileMngQueueFileNumKind2(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662dccu))), esi + 0x7c00u, t6 << 4u, 0x10u, arg1, 0x102374f0u, 0x102374c0u, 0x102374f0u, 0x102374c0u), 0u);
+    t7 = TextInputFiles_FileMngQueueFileNumKind2(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662dccu))), esi + 0x7c00u, t6 << 4u, 0x10u, arg1, 0x102374f0u, 0x102374c0u, 0x102374f0u, 0x102374c0u);
     if ((int32_t)t7 < 0)
     {
         xi_st8(XI_PTR(unsigned char *, arg1) + (0), (uint8_t)(0u));

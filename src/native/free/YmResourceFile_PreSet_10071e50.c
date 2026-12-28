@@ -5,7 +5,7 @@
 #include "XiSkeletonActor_fn_100742b0_100742b0.h"
 #include "YmGenerater_fn_10048220_10048220.h"
 
-void YmResourceFile_PreSet(unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t YmResourceFile_PreSet(unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -13,7 +13,7 @@ void YmResourceFile_PreSet(unsigned char *self, uint32_t in_ebp, uint32_t in_edi
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -58,5 +58,5 @@ L_10071e72: ;
     }
     eax = t5;
 L_10071e88: ;
-    return;
+    return (uint32_t)(eax);
 }

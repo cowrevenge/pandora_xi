@@ -9,7 +9,8 @@ void LoadOLEAut32(uintptr_t *out_eax)
     if (handle == 0)
     {
         uint32_t target = g_10329134;
-        handle = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&g_10340914));
+        (void)XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&g_10340914));
+        handle = (*out_eax);
         *handle_global = handle;
     }
     *out_eax = handle;

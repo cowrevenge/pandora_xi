@@ -22,7 +22,7 @@ uint32_t CTkItemData_LoadItemDataNow_NOICON_wrapper(struct o_10134ec0_0 *arg1, s
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;

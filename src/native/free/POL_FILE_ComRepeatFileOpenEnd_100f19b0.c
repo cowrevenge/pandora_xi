@@ -8,7 +8,7 @@ void POL_FILE_ComRepeatFileOpenEnd(uint32_t param_1, uint32_t *param_2, void *in
     *out_eax = param_1;
     *out_ecx = (uintptr_t)param_2;
     *param_2 = param_1;
-    (pol_viewer_api_slot_e68(in_ecx, (uint32_t)(*out_edx)), 0u);
+    (pol_viewer_api_slot_e68(in_ecx, (*out_edx)), 0u);
     return;
 }
 

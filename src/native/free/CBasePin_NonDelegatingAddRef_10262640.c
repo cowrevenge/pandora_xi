@@ -6,9 +6,9 @@ void CBasePin_NonDelegatingAddRef(uint32_t in_edx, uintptr_t arg_0x4)
 {
     XI_ENTER
     uintptr_t t1;
-    t1 = ((struct o_100722c0_v179 *)arg_0x4)->f_28 + 0xcu;
+    t1 = ((struct o_100722c0_v180 *)arg_0x4)->f_28 + 0xcu;
     arg_0x4 = t1;
-    (void)XI_CALL_AT(0, (uintptr_t)(*((struct o_1000f790_v127 **)t1))->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)(*((struct o_1000f790_v127 **)t1)), (uintptr_t)in_edx);
+    (void)XI_CALL_AT(0, (uintptr_t)(*((struct o_1000be50_v51 **)t1))->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)(*((struct o_1000be50_v51 **)t1)), (uintptr_t)in_edx);
     return;
 }
 

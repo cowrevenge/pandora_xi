@@ -53,7 +53,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x4u;
-            t4 = (CTkMenuMng_fn_10161740(XI_CAST(struct CTkMenuMng *, (XI_GLOBAL(uint32_t, 0x10578448u))), esi, 0u, 0u, esi, (pnx_esp - 0x8u), esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t4 = CTkMenuMng_fn_10161740(XI_CAST(struct CTkMenuMng *, (XI_GLOBAL(uint32_t, 0x10578448u))), esi, 0u, 0u, esi, (pnx_esp - 0x8u), esi, (uint32_t *)(uintptr_t)(out_edx));
             t5 = (*out_edx);
             *out_edx = t5;
             (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t4, t4, (uint32_t *)(uintptr_t)(out_edx)), 0u);

@@ -180,7 +180,7 @@ L_10033f86: ;
         *out_ecx = ecx;
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
         pnx_esp = pnx_sp0_src - 0x14u;
-        t24 = (YmCameraManager_fn_100274b0((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, 0u, pnx_st, pnx_top, 0u), 0u);
+        t24 = YmCameraManager_fn_100274b0((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, 0u, pnx_st, pnx_top, 0u);
         t25 = (*out_ecx);
         t26 = (*out_edx);
         eax = t24;

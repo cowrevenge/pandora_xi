@@ -25,7 +25,7 @@ uint32_t ntGameEnd(void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *o
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ecx;
     uintptr_t edx;
     void *t1;
@@ -48,7 +48,7 @@ uint32_t ntGameEnd(void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *o
         eax = g_104e0af4;
         goto L_10103512;
     }
-    *out_eax = gcMainEnd(-4, (uintptr_t)self, (uint32_t)eax, 0u, 0u, in_edx, 0u, 0u, out_ecx, out_edx);
+    *out_eax = gcMainEnd(-4, (uintptr_t)self, eax, 0u, 0u, in_edx, 0u, 0u, out_ecx, out_edx);
     t1 = ((void *)(*out_ecx));
     t2 = (*out_edx);
     *out_ecx = (uintptr_t)t1;
@@ -75,7 +75,7 @@ uint32_t ntGameEnd(void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *o
     edx = t8;
     *out_ecx = ecx;
     *out_edx = (uint32_t)edx;
-    t9 = (ntTimeEnd(out_eax, out_ecx, out_edx), 0u);
+    t9 = (ntTimeEnd(out_eax, out_ecx, out_edx), (*out_eax));
     t10 = (*out_ecx);
     t11 = (uint32_t)(*out_edx);
     if (((uint8_t)t9) != 1u)
@@ -98,7 +98,7 @@ uint32_t ntGameEnd(void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *o
 L_10103512:;
     return (uint32_t)eax & 0xffffff00u;
 L_10103515:;
-    t15 = (ntGameEnd_return_false_helper(out_eax), 0u);
+    t15 = (ntGameEnd_return_false_helper(out_eax), (uint32_t)(*out_eax));
     return (t15 & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }

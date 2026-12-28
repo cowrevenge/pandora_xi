@@ -96,7 +96,7 @@ E_1015582b:
     *out_eax = arg7;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t5 = (DmsgText_GetFormString(arg7, 1u, arg8, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t5 = (DmsgText_GetFormString(arg7, 1u, arg8, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t6 = (*out_ecx);
     eax = t5;
     ecx = t6;

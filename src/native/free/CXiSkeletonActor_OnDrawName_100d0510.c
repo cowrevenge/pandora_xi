@@ -20,7 +20,7 @@ void CXiSkeletonActor_OnDrawName(uint32_t pnx_entry, unsigned char *self, uint32
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_118;
     uint32_t loc_11c;
     uint32_t loc_120;
@@ -169,7 +169,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x120u);
 E_100d0552:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x120u);
-    t8 = (uint32_t)(uintptr_t)((XiActor_GetTargetName((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t8 = (uint32_t)(uintptr_t)((XiActor_GetTargetName((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t9 = (*out_edx);
     if (t8 != 0u)
     {
@@ -214,7 +214,7 @@ E_100d0579:
 E_100d057d:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x120u);
-    t17 = (actor_model_is_mount_range(XI_CAST(uint32_t *, edi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t17 = (actor_model_is_mount_range(XI_CAST(uint32_t *, edi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t18 = (*out_ecx);
     t19 = (*out_edx);
     if ((uint8_t)t17 != 0u)

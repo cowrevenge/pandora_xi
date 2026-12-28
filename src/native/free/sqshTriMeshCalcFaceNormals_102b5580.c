@@ -13,9 +13,9 @@ void sqshTriMeshCalcFaceNormals(uint32_t pnx_entry, unsigned char *self, uint32_
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
@@ -77,7 +77,7 @@ E_102b55ac:
 E_102b55b6:
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t3 = (SqMem_AllocZeroed(ebp, 0xcu, 0x103c1fb0u, 0xb4u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (SqMem_AllocZeroed(ebp, 0xcu, 0x103c1fb0u, 0xb4u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         xi_st32(XI_PTR(unsigned char *, esi) + (80), (uint32_t)(t3));
     }
 E_102b55ce:

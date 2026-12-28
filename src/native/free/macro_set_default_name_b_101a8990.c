@@ -4,7 +4,7 @@
 #include "fn_10312031_10312031.h"
 #include "macro_copy_name_checked_101a73f0.h"
 
-void macro_set_default_name_b(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+uint32_t macro_set_default_name_b(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -38,8 +38,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
     t3 = (uint8_t)arg2 * 0x50u + xi_ld32(self + (4)) + 4u;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t3));
     pnx_esp = pnx_sp0_src - 0x10u;
-    (macro_copy_name_checked(t3, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, &pnx_callee_edx), 0u);
-    return;
+    return (uint32_t)(macro_copy_name_checked(t3, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, &pnx_callee_edx));
 L_101a8a15: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg3));
     t4 = (uint8_t)arg2 * 0x50u + xi_ld32(self + (4)) + 4u;
@@ -47,5 +46,5 @@ L_101a8a15: ;
     pnx_esp = pnx_sp0_src - 0x24u;
     (macro_copy_name_checked(t4, arg3, 0u, &pnx_callee_edx), 0u);
 L_101a8a2c: ;
-    return;
+    return 0u;
 }

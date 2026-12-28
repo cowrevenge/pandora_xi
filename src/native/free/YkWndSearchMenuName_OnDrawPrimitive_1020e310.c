@@ -1,22 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1020e310 */
 #define XI_TYPED
 #include "YkWndSearchMenuName_OnDrawPrimitive_1020e310.h"
+#include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "XiTextInputContext_getDisplayStringLen_101c6060.h"
 #include "XiTextInputContext_getDisplayString_101c6020.h"
 #include "YkWndFriendMenuMess_fn_101c9d50_101c9d50.h"
 
-/* not converted yet: CTkMenuCtrlData_GetButtonLocate */
-#ifdef XI_JUDGE32
-#include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
-#ifdef XI_STACK
-#define CTkMenuCtrlData_GetButtonLocate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) (CTkMenuCtrlData_GetButtonLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9))
-#else
-#define CTkMenuCtrlData_GetButtonLocate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) (CTkMenuCtrlData_GetButtonLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9))
-#endif
-#else
-extern void CTkMenuCtrlData_GetButtonLocate(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define CTkMenuCtrlData_GetButtonLocate(sp, ...) (CTkMenuCtrlData_GetButtonLocate)(__VA_ARGS__)
-#endif
 void YkWndSearchMenuName_OnDrawPrimitive(struct o_1020e310_0 *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -48,7 +37,7 @@ void YkWndSearchMenuName_OnDrawPrimitive(struct o_1020e310_0 *self, uintptr_t in
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = (*out_edx);
     uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
@@ -70,7 +59,7 @@ void YkWndSearchMenuName_OnDrawPrimitive(struct o_1020e310_0 *self, uintptr_t in
     l_4 = (uint16_t)0u;
     l_2 = (uint16_t)0u;
     *out_edi = 0u;
-    (CTkMenuCtrlData_GetButtonLocate(24, t1, (uintptr_t)(&l_8), 1u, 1u, 1u, in_ebx, 0u, edx, out_edx), 0u);
+    ((XI_AT(24) CTkMenuCtrlData_GetButtonLocate((struct o_10118900_0 *)t1, (uintptr_t)(&l_8), 1u, 1u, 1u, in_ebx, 0u, edx, out_edx)), 0u);
     if (self->f_14 == 0)
     {
         eax = l_8.f_0_4 + 2u;
@@ -114,7 +103,6 @@ L_1020e37e:;
     return;
 }
 
-#undef CTkMenuCtrlData_GetButtonLocate
 #undef l_10
 #undef l_14
 #undef l_18

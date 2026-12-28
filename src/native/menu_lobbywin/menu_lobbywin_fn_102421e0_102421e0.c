@@ -745,7 +745,7 @@ E_1024270b:
     xi_stf32(pnx_sp0 + (-72), (float)((float)(double)(float)d81));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-80));
     pnx_esp = pnx_sp0_src - 0x68u;
-    t82 = (vec3_scale_to((uint32_t)(pnx_sp0_src + (uint32_t)(-80)), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 0x3f000000u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t82 = (vec3_scale_to((uint32_t)(pnx_sp0_src + (uint32_t)(-80)), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 0x3f000000u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
     eax = t82;
     loc_50_f = (double)xi_ldf32(pnx_sp0 + (-80));
     loc_4c = xi_ld32(pnx_sp0 + (-76));

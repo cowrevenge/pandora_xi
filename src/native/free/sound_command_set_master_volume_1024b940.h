@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sound_command_set_master_volume(uint32_t arg1, uint32_t in_df);
+uint32_t sound_command_set_master_volume(uint32_t arg1, uint32_t in_df);

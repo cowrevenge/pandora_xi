@@ -16,10 +16,10 @@ void FDtXiErrorReportCtrl_WriteOut(uint32_t pnx_entry, unsigned char *self, uint
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_14;
@@ -232,7 +232,7 @@ E_1011441e:
                                 *out_ebx = (uint32_t)(uintptr_t)(self);
                                 *out_eax = eax;
                                 pnx_esp = pnx_sp0_src - 0x1cu;
-                                t12 = (fn_10312eed(XI_CAST(unsigned char *, ecx), eax, ebp, 0u, edi, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                                t12 = (fn_10312eed(XI_CAST(unsigned char *, ecx), eax, ebp, 0u, edi, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                                 t13 = (*out_edx);
                                 eax = t12;
                                 edx = t13;

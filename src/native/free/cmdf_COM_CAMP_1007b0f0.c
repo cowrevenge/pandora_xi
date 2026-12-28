@@ -25,7 +25,7 @@ void cmdf_COM_CAMP(uintptr_t in_df, uint32_t in_eax, uint32_t in_ebp, uintptr_t 
 #define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(uint32_t *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(uint32_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10077ed0_v111 *)(uintptr_t)(xi_my + (-84)))
+#define l_54 (*(struct o_10077ed0_v112 *)(uintptr_t)(xi_my + (-84)))
 #else
     uint32_t l_6c;
     uintptr_t l_68;
@@ -33,7 +33,7 @@ void cmdf_COM_CAMP(uintptr_t in_df, uint32_t in_eax, uint32_t in_ebp, uintptr_t 
     uintptr_t l_60;
     uint32_t l_5c;
     uint32_t l_58;
-    struct o_10077ed0_v111 l_54;
+    struct o_10077ed0_v112 l_54;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -43,7 +43,7 @@ void cmdf_COM_CAMP(uintptr_t in_df, uint32_t in_eax, uint32_t in_ebp, uintptr_t 
     uintptr_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uint32_t t1;
     uint32_t t10;
@@ -104,12 +104,12 @@ L_1007b135:;
     t4 = ((uint32_t)ecx & 0xffff0000u) | ((struct o_1007b0f0_8 *)ebp)->f_4;
     l_68 = t4;
     l_6c = (uint32_t)(*((uint16_t *)ecx));
-    *out_edi = (uintptr_t)((struct o_1007b0f0_v31 *)edi);
+    *out_edi = (uintptr_t)((struct o_1007b0f0_v32 *)edi);
     *out_eax = *((uint16_t *)ecx);
     *out_ecx = t4;
     *out_edx = edx;
     t5 = *((uint16_t *)ecx);
-    t6 = ((struct o_1007b0f0_v31 *)edi)->f_2;
+    t6 = ((struct o_1007b0f0_v32 *)edi)->f_2;
     t7 = XI_CALL_AT(-92, (uintptr_t)c_101f01e0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t5, (uintptr_t)t4, (uintptr_t)in_esi, (uintptr_t)in_ebx, (uintptr_t)in_edi, (uintptr_t)in_ebp);
     t8 = (*out_ecx);
     t9 = (*out_edx);
@@ -133,7 +133,7 @@ L_1007b135:;
             *out_eax = (uintptr_t)(&l_54);
             *out_edx = *((uint16_t *)eax);
             t10 = *((uint16_t *)eax);
-            t11 = system_message_show_formatted(-92, 0x0u, (uintptr_t)(&l_54), in_df, (uintptr_t)((struct o_1007b0f0_8 *)ebp), (uintptr_t)((struct o_1007b0f0_v31 *)edi), edx, esi, (uintptr_t)((struct o_1007b0f0_v31 *)edi), esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            t11 = system_message_show_formatted(-92, 0x0u, (uintptr_t)(&l_54), in_df, (uintptr_t)((struct o_1007b0f0_8 *)ebp), (uintptr_t)((struct o_1007b0f0_v32 *)edi), edx, esi, (uintptr_t)((struct o_1007b0f0_v32 *)edi), esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
             t12 = (*out_edx);
             eax = t11;
             edx = t12;
@@ -144,19 +144,19 @@ L_1007b135:;
         *out_ebx = (uint32_t)ebx;
         *out_eax = eax;
         *out_edx = edx;
-        t13 = system_message_show_formatted(-108, 0x0u, (uintptr_t)(&l_54), in_df, (uintptr_t)((struct o_1007b0f0_8 *)ebp), (uintptr_t)((struct o_1007b0f0_v31 *)edi), edx, esi, (uintptr_t)((struct o_1007b0f0_v31 *)edi), esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t13 = system_message_show_formatted(-108, 0x0u, (uintptr_t)(&l_54), in_df, (uintptr_t)((struct o_1007b0f0_8 *)ebp), (uintptr_t)((struct o_1007b0f0_v32 *)edi), edx, esi, (uintptr_t)((struct o_1007b0f0_v32 *)edi), esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         t14 = (*out_edx);
         arg_0x8 = 1u;
         eax = t13;
         edx = t14;
     }
-    if (((struct o_1007b0f0_v31 *)edi)[1].f_0 != 0x12u)
+    if (((struct o_1007b0f0_v32 *)edi)[1].f_0 != 0x12u)
     {
-        ecx = (uintptr_t)((((struct o_1007b0f0_v31 *)edi) + (1)));
-        edi = (uintptr_t)((((struct o_1007b0f0_v31 *)edi) + (1)));
+        ecx = (uintptr_t)((((struct o_1007b0f0_v32 *)edi) + (1)));
+        edi = (uintptr_t)((((struct o_1007b0f0_v32 *)edi) + (1)));
         goto L_1007b135;
     }
-    ecx = (uintptr_t)((((struct o_1007b0f0_v31 *)edi) + (1)));
+    ecx = (uintptr_t)((((struct o_1007b0f0_v32 *)edi) + (1)));
     if (((uint32_t)arg_0x8) != 0u)
     {
         eax = ((uint32_t)eax & 0xffffff00u) | ((uint32_t)arg_0x8);

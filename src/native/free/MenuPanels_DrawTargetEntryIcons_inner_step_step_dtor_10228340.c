@@ -30,12 +30,12 @@ uintptr_t MenuPanels_DrawTargetEntryIcons_inner_step_step_dtor(struct o_10228340
     uintptr_t esi;
     uintptr_t loc_4;
     uintptr_t t1;
-    struct o_102277e0_v22 *t10;
-    uint32_t t11;
+    struct o_102277e0_v23 *t10;
+    uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
     struct o_10227a20_v6 *t14;
-    uint32_t t15;
+    uintptr_t t15;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;

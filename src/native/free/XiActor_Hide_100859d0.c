@@ -31,8 +31,8 @@ void XiActor_Hide(struct o_100859d0_0 *self, uint32_t arg1, uintptr_t in_eax, ui
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t eax;
-    struct o_100859d0_v4 *t1;
+    uintptr_t eax = in_eax;
+    struct o_100859d0_v5 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;

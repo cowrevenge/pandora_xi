@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_maplist_menu_maplist_step_Set_shared_step_101fc970.h"
 
-void menu_maplist_menu_maplist_step_Set_shared_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+uint32_t menu_maplist_menu_maplist_step_Set_shared_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -38,5 +38,5 @@ L_101fc997: ;
         }
     }
 L_101fc9c1: ;
-    return;
+    return (uint32_t)(eax);
 }

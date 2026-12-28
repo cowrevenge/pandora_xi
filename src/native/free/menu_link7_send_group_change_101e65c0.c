@@ -19,7 +19,7 @@ void menu_link7_send_group_change(uint32_t pnx_sp0_src, uint32_t *out_eax, uint3
       if (iVar1 != 0) {
         *out_eax = send_0x077_group_change2(XI_CAST(unsigned char *, (*out_ecx)), 1, iVar1 + 8, 2, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx);
       }
-      *out_eax = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272102372u, 0u, (pnx_esp - 0x8u), out_edx), 0u);
+      *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272102372u, 0u, (pnx_esp - 0x8u), out_edx);
       return;
 /* COW_LIFTED END */
 }

@@ -12,8 +12,8 @@ void Gfx_NdcToScreen(struct o_10026f50_0 *arg1, double *pnx_st, unsigned *pnx_to
     uint32_t t2;
     uint32_t t3;
     t1 = (CAcc_fn_10009e00((struct o_10009e00_0 *)g_1045666c, &pnx_callee_eax), ((struct o_100278e0_v1 *)pnx_callee_eax));
-    t2 = (uint32_t)t1->f_8 >> 1u;
-    t3 = (uint32_t)t1->f_c >> 1u;
+    t2 = (uint32_t)t1->a_0[0].f_8 >> 1u;
+    t3 = (uint32_t)t1->a_0[0].f_c >> 1u;
     d4 = xi_fr(pnx_fcw, ((double)((int32_t)t2)) * xi_fr(pnx_fcw, ((double)arg1->f_0) + ((double)g_1032961c)));
     arg1->f_0 = (float)((float)d4);
     d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)g_1032961c) - ((double)arg1->f_4)) * ((double)((int32_t)t3)));

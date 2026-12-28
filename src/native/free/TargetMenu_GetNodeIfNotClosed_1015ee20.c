@@ -12,7 +12,7 @@ extern uintptr_t CTkMenuMng_fn_10126550(uintptr_t, uintptr_t);
 void TargetMenu_GetNodeIfNotClosed(uint32_t param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t uVar1;
-    uVar1 = CTkMenuMng_fn_10126550((uintptr_t)((struct o_n7192 **)(*out_eax)), (*out_edx));
+    uVar1 = CTkMenuMng_fn_10126550((uintptr_t)((struct o_n7214 **)(*out_eax)), (*out_edx));
     if (uVar1 == 0)
     {
         *out_eax = 0;

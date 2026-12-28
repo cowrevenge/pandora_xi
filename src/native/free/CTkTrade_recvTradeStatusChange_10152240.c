@@ -12,9 +12,9 @@ void CTkTrade_recvTradeStatusChange(uint32_t pnx_entry, unsigned char *self, uin
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -142,7 +142,7 @@ E_1015228e:
             *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7cu);
             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t13 = (uint32_t)(uintptr_t)((CTkTrade_AddSystemMessage(0u, 0x1au, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6cu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7cu), in_df, eax, in_ebp, in_edi, in_esi, in_edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t13 = (uint32_t)(uintptr_t)((CTkTrade_AddSystemMessage(0u, 0x1au, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6cu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7cu), in_df, eax, in_ebp, in_edi, in_esi, in_edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
             t14 = (*out_edx);
             eax = t13;
             edx = t14;
@@ -243,7 +243,7 @@ E_10152355:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6cu);
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7cu);
     pnx_esp = pnx_sp0_src - 0x10u;
-    t8 = (uint32_t)(uintptr_t)((CTkTrade_AddSystemMessage(0u, 0x1eu, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6cu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7cu), in_df, eax, in_ebp, in_edi, in_esi, in_edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t8 = (uint32_t)(uintptr_t)((CTkTrade_AddSystemMessage(0u, 0x1eu, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6cu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7cu), in_df, eax, in_ebp, in_edi, in_esi, in_edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t9 = (*out_edx);
     eax = t8;
     edx = t9;

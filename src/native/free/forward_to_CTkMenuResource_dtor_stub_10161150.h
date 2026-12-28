@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void forward_to_CTkMenuResource_dtor_stub(unsigned char *self, uint32_t in_eax, uint32_t in_edx);
+uint32_t forward_to_CTkMenuResource_dtor_stub(unsigned char *self, uint32_t in_eax, uint32_t in_edx);

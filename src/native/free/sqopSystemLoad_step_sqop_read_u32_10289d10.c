@@ -9,9 +9,9 @@ uint32_t sqopSystemLoad_step_sqop_read_u32(uint32_t pnx_entry, unsigned char *se
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x28u;
 uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_10;
     uint32_t loc_4;
@@ -47,7 +47,7 @@ E_10289d10:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
     *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    *out_eax = (sqop_read_u32(arg1, arg2, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (sqop_read_u32(arg1, arg2, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t1 = (*out_ecx);
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg2));
@@ -55,14 +55,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(8));
     *out_ecx = t1;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t3 = (sqop_read_u32((uint32_t)(pnx_sp0_src + (uint32_t)(8)), arg2, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (sqop_read_u32((uint32_t)(pnx_sp0_src + (uint32_t)(8)), arg2, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg1 + 8u));
     *out_ecx = t4;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    *out_eax = (sqop_read_u32(arg1 + 8u, arg2, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (sqop_read_u32(arg1 + 8u, arg2, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (8)) <= 0)
@@ -83,7 +83,7 @@ E_10289d41:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x0u;
-        *out_eax = (sqopTrackPreallocate(XI_CAST(unsigned char *, (*out_ecx)), arg1, eax, ebx, edi, edx, (pnx_esp - 0x1cu), arg1, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = sqopTrackPreallocate(XI_CAST(unsigned char *, (*out_ecx)), arg1, eax, ebx, edi, edx, (pnx_esp - 0x1cu), arg1, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         t10 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));

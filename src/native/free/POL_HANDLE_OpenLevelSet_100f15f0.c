@@ -35,7 +35,7 @@ uintptr_t POL_HANDLE_OpenLevelSet(uint32_t pnx_entry, void *self, uintptr_t arg1
 #endif
     uint32_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t10;

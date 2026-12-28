@@ -14,7 +14,7 @@ uintptr_t ReqChrData(void *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *ou
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -34,9 +34,9 @@ uintptr_t ReqChrData(void *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *ou
     eax = t1;
     ecx = t2;
     edx = t3;
-    t4 = ((struct o_100aec70_v13 *)eax)->f_0;
-    ((struct o_100aec70_v13 *)eax)->f_0 = (uint16_t)((t4 & 0xfe16u) | 0x16u);
-    ((struct o_100aec70_v13 *)eax)->f_4 = (uint16_t)((uint16_t)arg1);
+    t4 = ((struct o_100aec70_v14 *)eax)->f_0;
+    ((struct o_100aec70_v14 *)eax)->f_0 = (uint16_t)((t4 & 0xfe16u) | 0x16u);
+    ((struct o_100aec70_v14 *)eax)->f_4 = (uint16_t)((uint16_t)arg1);
     *out_eax = eax;
     t5 = XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)8u, (uintptr_t)0u);
     return ((uint32_t)t5 & 0xffffff00u) | 1u;

@@ -4,19 +4,19 @@
 
 void DmsgText_AppendNode(struct o_10259120_0 *self, struct o_10018310_3 *arg1, uintptr_t *out_edx)
 {
-    struct o_1001b0f0_v29 *eax;
+    struct o_1001b0f0_v30 *eax;
     if (self->f_8 == 0)
     {
         goto L_1025a894;
     }
     eax = self->f_8;
     eax->f_4 = (uintptr_t)arg1;
-    self->f_8 = (struct o_1001b0f0_v29 *)arg1;
+    self->f_8 = (struct o_1001b0f0_v30 *)arg1;
     *out_edx = (uintptr_t)arg1;
     return;
 L_1025a894:;
     self->f_4 = (uintptr_t)arg1;
-    self->f_8 = (struct o_1001b0f0_v29 *)arg1;
+    self->f_8 = (struct o_1001b0f0_v30 *)arg1;
     return;
 }
 

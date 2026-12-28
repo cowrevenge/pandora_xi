@@ -35,7 +35,7 @@ uintptr_t CMoSchedularTask_Interpret_step_GetCaster_b(uint32_t pnx_entry, struct
     uint32_t l_c;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t edx;
     uintptr_t t1;
     struct o_1001b230_v8 **t2;

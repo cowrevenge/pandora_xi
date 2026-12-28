@@ -22,9 +22,9 @@ void KaCompass_DrawTime(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, 
     uint32_t pnx_esp = pnx_sp0_src - 0x74u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_44;
     uint32_t loc_48;
     uint32_t loc_4c;
@@ -112,7 +112,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40u);
         *out_ecx = t5;
         *out_edx = t6;
         pnx_esp = pnx_sp0_src - 0x50u;
-        t7 = (ntGameMinGet(t4, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t7 = (ntGameMinGet(t4, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         xi_st32(pnx_sp0 + (-84), (uint32_t)(t7));
@@ -140,14 +140,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40u);
         *out_eax = arg1 - 0x32u;
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
         *out_edx = arg2 + 0x1au;
-        t16 = (draw_string(arg1 - 0x32u, arg2 + 0x1au, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0x80808080u, in_ebp, 0u, edi, esi, 0u, 0u, 0u, 0u, zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t16 = (draw_string(arg1 - 0x32u, arg2 + 0x1au, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0x80808080u, in_ebp, 0u, edi, esi, 0u, 0u, 0u, 0u, zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t17 = (*out_ecx);
         t18 = (*out_edx);
         xi_st32(pnx_sp0 + (-116), (uint32_t)(4u));
         *out_ecx = t17;
         *out_edx = t18;
         pnx_esp = pnx_sp0_src - 0x70u;
-        t19 = (get_font_by_index(4u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t19 = (get_font_by_index(4u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t20 = (*out_ecx);
         t21 = (*out_edx);
         if (t19 == 0u)
@@ -167,11 +167,11 @@ E_10220267:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x4cu;
-            t22 = (ntGameTimeGet((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t22 = (ntGameTimeGet((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t23 = (*out_ecx);
             t24 = (*out_edx);
             xi_st32(pnx_sp0 + (-80), (uint32_t)(t22));
-            t25 = (ntGameDayWeekGet(t22, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t25 = (ntGameDayWeekGet(t22, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0)) + xi_ld16(XI_PTR(unsigned char *, 0x10385ee8u + t25 * 2u)) * 4u)) == 0u)
             {
                 eax = t25;
@@ -192,7 +192,7 @@ E_10220288:
                 *out_eax = t26;
                 *out_edx = t27;
                 pnx_esp = pnx_sp0_src - 0x4cu;
-                t28 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, ecx), t27, t26, 0x80808080u, 0u, 0u, in_ebx, edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                t28 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, ecx), t27, t26, 0x80808080u, 0u, 0u, in_ebx, edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                 t29 = (*out_ecx);
                 t30 = (*out_edx);
                 eax = t28;
@@ -203,7 +203,7 @@ E_102202a4:
             xi_st32(pnx_sp0 + (-80), (uint32_t)(0xeu));
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x4cu;
-            t31 = (get_font_by_index(0xeu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t31 = (get_font_by_index(0xeu, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             if (t31 == 0u)
             {
                 loc_44 = xi_ld32(pnx_sp0 + (-68));

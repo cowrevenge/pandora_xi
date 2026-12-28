@@ -20,11 +20,11 @@ void YkWndFriendMenuMess_OnKeyDown(uint32_t pnx_entry, uint32_t arg1, uint32_t a
 unsigned af;
     unsigned cf;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     unsigned of;
     unsigned pf;
@@ -118,7 +118,7 @@ E_101eb9eb:
     *out_eax = in_eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (YkWndFriendMenuMess_fn_101eacf0(ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (YkWndFriendMenuMess_fn_101eacf0(ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -203,7 +203,7 @@ E_101eba6a:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t35 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10381fd8u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t35 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10381fd8u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t36 = (*out_edx);
     eax = t35;
     edx = t36;
@@ -225,7 +225,7 @@ E_101eba95:
     t16 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
     *out_edx = t15;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t17 = (YkWndMessage_YkWndMessage_menu_msgline_a(XI_CAST(struct YkWndMessage *, ecx), t16, t15, t14, ebx, edi, esi, zf, (pnx_esp - 0x10u)), 0u);
+    t17 = YkWndMessage_YkWndMessage_menu_msgline_a(XI_CAST(struct YkWndMessage *, ecx), t16, t15, t14, ebx, edi, esi, zf, (pnx_esp - 0x10u));
     t18 = (*out_edx);
     eax = t17;
     edx = t18;
@@ -233,7 +233,7 @@ E_101ebaa8:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t19 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10381fd8u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t19 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10381fd8u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t20 = (*out_edx);
     eax = t19;
     edx = t20;
@@ -290,7 +290,7 @@ E_101ebaff:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t37 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10381fd8u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t37 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10381fd8u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t38 = (*out_edx);
     eax = t37;
     edx = t38;

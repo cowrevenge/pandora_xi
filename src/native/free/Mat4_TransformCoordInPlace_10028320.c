@@ -14,7 +14,7 @@
 extern uintptr_t KzObject_fn_10028140(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define KzObject_fn_10028140(sp, ...) (KzObject_fn_10028140)(__VA_ARGS__)
 #endif
-void Mat4_TransformCoordInPlace(void *self, struct o_10026ef0_0 *arg1, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t Mat4_TransformCoordInPlace(void *self, struct o_10026ef0_0 *arg1, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -23,7 +23,7 @@ void Mat4_TransformCoordInPlace(void *self, struct o_10026ef0_0 *arg1, uint32_t 
     double d3;
     double d4;
     double d5;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t t1;
     double x0;
     t1 = ((uint32_t)KzObject_fn_10028140(-8, (uintptr_t)self, (uintptr_t)arg1, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx));
@@ -44,7 +44,7 @@ void Mat4_TransformCoordInPlace(void *self, struct o_10026ef0_0 *arg1, uint32_t 
     arg1->f_4 = (float)((float)d4);
     d5 = xi_fr(pnx_fcw, x0 * ((double)arg1->f_8));
     arg1->f_8 = (float)((float)d5);
-    return;
+    return eax;
 }
 
 #undef KzObject_fn_10028140

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "TextInputFiles_GetMcrEntryLine_101a1910.h"
 
-struct o_10065250_v108 *TextInputFiles_GetMcrEntryLine(struct o_101a1910_0 *self, uintptr_t arg1, uintptr_t *out_edx)
+struct o_10065250_v113 *TextInputFiles_GetMcrEntryLine(struct o_101a1910_0 *self, uintptr_t arg1, uintptr_t *out_edx)
 {
     if (((int32_t)arg1) < 0)
     {
@@ -13,7 +13,7 @@ struct o_10065250_v108 *TextInputFiles_GetMcrEntryLine(struct o_101a1910_0 *self
         goto L_101a192c;
     }
     *out_edx = (uint32_t)arg1 * 0xfu;
-    return (struct o_10065250_v108 *)(&self->a_4[(int32_t)((uint32_t)arg1)]);
+    return (struct o_10065250_v113 *)(&self->a_4[(int32_t)((uint32_t)arg1)]);
 L_101a192c:;
     return 0;
     return 0;

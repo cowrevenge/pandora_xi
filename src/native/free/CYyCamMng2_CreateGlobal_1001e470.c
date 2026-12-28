@@ -11,7 +11,7 @@ void CYyCamMng2_CreateGlobal(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *ou
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
     struct o_1001e470_t3 *eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     struct o_1001e470_t3 *t1;
     uint32_t t2;
     struct o_1001e470_t3 *t3;

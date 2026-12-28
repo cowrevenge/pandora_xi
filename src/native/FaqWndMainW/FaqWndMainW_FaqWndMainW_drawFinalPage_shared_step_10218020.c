@@ -5,7 +5,7 @@
 void FaqWndMainW_FaqWndMainW_drawFinalPage_shared_step(struct o_10218020_0 *param_1, uint32_t param_2, uintptr_t *out_esi)
 {
     *out_esi = 0u;
-    struct o_10139f90_0 *iVar1;
+    struct o_102148e0_v2 *iVar1;
     uint32_t iVar2;
     uint32_t uVar3;
     iVar1 = param_1->f_8->f_88;

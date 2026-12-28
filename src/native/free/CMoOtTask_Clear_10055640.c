@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoOtTask_Clear_10055640.h"
 
-void CMoOtTask_Clear(struct o_10055640_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
+void CMoOtTask_Clear(struct o_10018e50_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     *out_eax = (uint32_t)(*out_ecx);
     *out_ecx = 0u;
@@ -13,4 +13,4 @@ void CMoOtTask_Clear(struct o_10055640_0 *param_1, uintptr_t *out_eax, uintptr_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoOtTask_Clear(a0, a1, a2) CMoOtTask_Clear((struct o_10055640_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define CMoOtTask_Clear(a0, a1, a2) CMoOtTask_Clear((struct o_10018e50_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

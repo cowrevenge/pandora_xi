@@ -60,7 +60,7 @@ L_10043b34: ;
     t11 = xi_ld32(self + (124));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t11));
     *out_edx = t11;
-    t12 = (XiDoorActor_SetDoorAngle(XI_CAST(unsigned char *, t10), t11, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u), 0u);
+    t12 = XiDoorActor_SetDoorAngle(XI_CAST(unsigned char *, t10), t11, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u);
     t13 = (*out_edx);
     *out_edx = t13;
     return t12 & 0xffffff00u;

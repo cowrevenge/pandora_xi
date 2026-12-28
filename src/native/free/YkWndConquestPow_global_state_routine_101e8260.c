@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "YkWndConquestPow_global_state_routine_101e8260.h"
 
-void YkWndConquestPow_global_state_routine(struct o_101e8260_0 *arg1, uintptr_t *out_edx)
+uintptr_t YkWndConquestPow_global_state_routine(struct o_101e8260_0 *arg1, uintptr_t *out_edx)
 {
     uint32_t cf;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ebx;
     uintptr_t ecx;
     uintptr_t esi;
@@ -81,8 +81,8 @@ L_101e8295:;
         eax = ((t2 >> 0xau) & 0xffffff00u) | ((t2 >> 0xau) & 7u);
     }
     *out_edx = 3u;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndConquestPow_global_state_routine(a0, a1) YkWndConquestPow_global_state_routine((struct o_101e8260_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define YkWndConquestPow_global_state_routine(a0, a1) ((uint32_t)(uintptr_t)YkWndConquestPow_global_state_routine((struct o_101e8260_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

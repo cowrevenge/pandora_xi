@@ -56,7 +56,7 @@ uintptr_t CD3DXText_OnResetDevice(uint32_t pnx_entry, struct o_102f4a63_1 *self,
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t *t5;
@@ -280,7 +280,7 @@ E_102f4a63:;
         *out_eax = (uintptr_t)(&self->f_58);
         *out_ecx = 0u;
         *out_edx = in_edx;
-        t2 = (uint32_t)((uint32_t)((XI_AT(-68) D3DXCheckTextureRequirements(t1, (void **)(&self->f_58), (uintptr_t)(&self->f_5c), 0, loc_10, (uintptr_t *)(&self->f_54), loc_c, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), 0u));
+        t2 = ((XI_AT(-68) D3DXCheckTextureRequirements(t1, (void **)(&self->f_58), (uintptr_t)(&self->f_5c), 0, loc_10, (uintptr_t *)(&self->f_54), loc_c, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         if (((int32_t)t2) < 0)
@@ -314,11 +314,11 @@ E_102f4a63:;
                 goto L_102f4b18;
             }
         E_102f4af2:;
-            *out_eax = (uintptr_t)((struct o_102f4a63_v87 *)loc_8)->f_0;
-            *out_edx = *((struct o_102f4a63_v87 *)loc_8)->f_0;
-            t10 = (uintptr_t)((struct o_102f4a63_v87 *)loc_8)->f_0;
-            t11 = *((struct o_102f4a63_v87 *)loc_8)->f_0;
-            t12 = XI_CALL_AT(-36, (uintptr_t)((struct o_100035b0_v27 *)t11)->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(&((struct o_102f4a63_v87 *)loc_8)->p_20), (uintptr_t)t10, (uintptr_t)0u, (uintptr_t)(&((struct o_102f4a63_v87 *)loc_8)->p_20));
+            *out_eax = (uintptr_t)((struct o_102f4a63_v88 *)loc_8)->f_0;
+            *out_edx = *((struct o_102f4a63_v88 *)loc_8)->f_0;
+            t10 = (uintptr_t)((struct o_102f4a63_v88 *)loc_8)->f_0;
+            t11 = *((struct o_102f4a63_v88 *)loc_8)->f_0;
+            t12 = XI_CALL_AT(-36, (uintptr_t)((struct o_100035b0_v27 *)t11)->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(&((struct o_102f4a63_v88 *)loc_8)->p_20), (uintptr_t)t10, (uintptr_t)0u, (uintptr_t)(&((struct o_102f4a63_v88 *)loc_8)->p_20));
             t13 = (*out_ecx);
             t14 = (*out_edx);
             if (((int32_t)t12) < 0)

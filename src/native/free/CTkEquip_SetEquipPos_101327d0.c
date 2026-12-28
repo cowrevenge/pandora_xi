@@ -23,8 +23,8 @@ uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_10;
     uint32_t loc_4;
@@ -215,7 +215,7 @@ E_10132826:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-    t8 = (gcEquipLookNext((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t8 = (gcEquipLookNext((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (t8 != 0u)
@@ -471,7 +471,7 @@ E_10132a27:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-    t42 = (CTkEquip_CTkEquip_SetEquipPos_step_player_get_equip_lock_flags(ebp, arg2, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t42 = (CTkEquip_CTkEquip_SetEquipPos_step_player_get_equip_lock_flags(ebp, arg2, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t43 = (*out_edx);
     if ((uint8_t)t42 != 0u)
     {

@@ -13,7 +13,7 @@ void menu_mp_fn_10143950(uint32_t pnx_entry, struct menu_mp *self, uint32_t arg1
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -102,7 +102,7 @@ E_1014399b:
 E_101439a2:
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t10 = (CTkItemInfo_CTkItemInfo_open_or_reset(XI_CAST(struct CTkItemInfo *, ecx), eax + 0x7400u, 0u, 0u, 0u, eax + 0x7400u, (*out_edx), (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t10 = (CTkItemInfo_CTkItemInfo_open_or_reset(XI_CAST(struct CTkItemInfo *, ecx), eax + 0x7400u, 0u, 0u, 0u, eax + 0x7400u, (*out_edx), (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t11 = (*out_ecx);
         t12 = (*out_edx);
         eax = t10;
@@ -132,7 +132,7 @@ E_101439c7:
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t19 = (menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(XI_CAST(unsigned char *, ecx), 0u, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t19 = menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(XI_CAST(unsigned char *, ecx), 0u, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t20 = (*out_ecx);
         t21 = (*out_edx);
         eax = t19;
@@ -176,7 +176,7 @@ L_101439b5: ;
 E_101439b5:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t13 = (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), 0u, 0u, eax, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), 0u, 0u, eax, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     eax = t13;

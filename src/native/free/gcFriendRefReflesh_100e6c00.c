@@ -25,7 +25,7 @@ void gcFriendRefReflesh(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_e
       else {
         uVar1 = gcFriendSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx);
       }
-      *out_eax = (gcFriendSortFunc(0x100e6ce0u, 0xffffffff, 0u, 0u, (pnx_esp - 0xcu), 0x100e6ce0u, 0xffffffff, out_edx), 0u);
+      *out_eax = gcFriendSortFunc(0x100e6ce0u, 0xffffffff, 0u, 0u, (pnx_esp - 0xcu), 0x100e6ce0u, 0xffffffff, out_edx);
       *out_eax = (uint32_t)(((*out_eax) & 0xffff0000u) | ((uint32_t)((uint32_t)(uVar1) & 0xffffu))); return;
 /* COW_LIFTED END */
 }

@@ -36,7 +36,7 @@ uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, 
     uintptr_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;

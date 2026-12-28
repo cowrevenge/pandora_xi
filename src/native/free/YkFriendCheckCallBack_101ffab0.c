@@ -15,7 +15,7 @@ uint32_t YkFriendCheckCallBack(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3,
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -84,7 +84,7 @@ L_101ffafe: ;
 E_101ffafe:
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t8 = (YkWndMessage_SendFriend(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663ab8u))), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u)), 0u);
+    t8 = YkWndMessage_SendFriend(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663ab8u))), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u));
     t9 = (*out_edx);
     *out_edx = t9;
     return (t8 & 0xffffff00u) | 1u;
@@ -112,7 +112,7 @@ E_101ffb28:
 E_101ffb30:
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t12 = (YkWndMessage_SendNormal(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663ab8u))), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u)), 0u);
+    t12 = YkWndMessage_SendNormal(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663ab8u))), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u));
     t13 = (*out_edx);
     *out_edx = t13;
     return (t12 & 0xffffff00u) | 1u;

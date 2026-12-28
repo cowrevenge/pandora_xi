@@ -17,8 +17,8 @@ void CTkMenuMng_CTkMenuMng_CloseDrawMenu(struct o_1015e6e0_0 *self, uintptr_t ar
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
-    uint32_t t1;
+    uintptr_t edx = in_edx;
+    uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -39,7 +39,7 @@ void CTkMenuMng_CTkMenuMng_CloseDrawMenu(struct o_1015e6e0_0 *self, uintptr_t ar
     }
     *out_eax = in_eax;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-4) CTkMenuCtrlData_CTkMenuCtrlData_SaveCursolInfo((struct o_10118830_0 *)arg1, edx, out_ecx, out_edx)), 0u);
+    t1 = (XI_AT(-4) CTkMenuCtrlData_CTkMenuCtrlData_SaveCursolInfo((struct o_10118830_0 *)arg1, edx, out_ecx, out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (arg1->f_10 != 0xeu)
@@ -63,7 +63,7 @@ L_1015e710:;
     *out_edx = edx;
     return;
 L_1015e719:;
-    *out_eax = (uint32_t)eax;
+    *out_eax = eax;
     *out_ecx = ecx;
     t4 = (CTkMenuMng_fn_10123ea0(), 0u);
     t5 = (*out_ecx);
@@ -71,7 +71,7 @@ L_1015e719:;
     arg1->f_72 = (uint8_t)((uint8_t)arg4);
     *out_eax = (t4 & 0xffffff00u) | ((uint8_t)arg4);
     *out_edx = arg2;
-    t6 = (CTkMenuCtrlData_ReqWindowClose((struct o_101187f0_0 *)arg1, arg2, out_edx), 0u);
+    t6 = CTkMenuCtrlData_ReqWindowClose((struct o_101187f0_0 *)arg1, arg2, out_edx);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (arg1->f_34 & 1u)

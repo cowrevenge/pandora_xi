@@ -18,7 +18,7 @@ void CTkDrawCtrlCursol_SetResourceData(struct o_10119e20_0 *param_1, struct o_10
 {
     XI_ENTER
     *out_eax = (uintptr_t)param_2;
-    param_1->f_14 = (struct o_n8610 *)param_2;
+    param_1->f_14 = (struct o_n8659 *)param_2;
     (CTkDrawCtrlCursol_ShapeInit(-4, (uintptr_t)param_1, 0u), 0u);
     return;
 }

@@ -61,7 +61,7 @@ E_101c094c:
     *out_eax = arg5;
     *out_edx = arg4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x12cu);
-    t2 = (XiFileImpl__convertToOpenMode(arg5, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (XiFileImpl__convertToOpenMode(arg5, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t2));
     xi_st32(pnx_sp0 + (-304), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-292))));

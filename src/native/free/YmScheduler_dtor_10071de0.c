@@ -18,15 +18,15 @@ extern void CMoResource_Destroy(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uint
 #ifdef XI_JUDGE32
 #include "YmResourceFile_fn_10074180_10074180.h"
 #ifdef XI_STACK
-#define YmResourceFile_fn_10074180(sp, a0, a1, a2, a3, a4, a6, a7) (YmResourceFile_fn_10074180)((a0), (struct YmResourceFile *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#define YmResourceFile_fn_10074180(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(YmResourceFile_fn_10074180)((a0), (struct YmResourceFile *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
 #else
-#define YmResourceFile_fn_10074180(sp, a0, a1, a2, a3, a4, a6, a7) (YmResourceFile_fn_10074180)((a0), (struct YmResourceFile *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#define YmResourceFile_fn_10074180(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(YmResourceFile_fn_10074180)((a0), (struct YmResourceFile *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
 #endif
 #else
-extern void YmResourceFile_fn_10074180(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+extern uintptr_t YmResourceFile_fn_10074180(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define YmResourceFile_fn_10074180(sp, ...) (YmResourceFile_fn_10074180)(__VA_ARGS__)
 #endif
-void YmScheduler_dtor(struct o_10071a40_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
+uint32_t YmScheduler_dtor(struct o_10071a40_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -34,13 +34,12 @@ void YmScheduler_dtor(struct o_10071a40_0 *self, uintptr_t in_eax, uintptr_t in_
     uintptr_t t1;
     uintptr_t t2;
     struct o_10071de0_t3 *t3;
-    self->f_0 = (struct o_n7079 *)c_1032c8dc;
+    self->f_0 = (struct o_n7934 *)c_1032c8dc;
     *out_edx = in_edx;
     t1 = (CMoResource_Destroy(-4, (uintptr_t)self, in_eax, (*out_edx), 0u, &pnx_callee_eax, out_edx), pnx_callee_eax);
     t2 = (*out_edx);
     t3 = self->f_14;
-    (YmResourceFile_fn_10074180(-8, 0x0u, g_1047d128, (uintptr_t)t3, in_eax, g_1047d128, out_edx, &pnx_callee_esi), 0u);
-    return;
+    return ((uint32_t)YmResourceFile_fn_10074180(-8, 0x0u, g_1047d128, (uintptr_t)t3, in_eax, g_1047d128, out_edx, &pnx_callee_esi));
 }
 
 #undef CMoResource_Destroy

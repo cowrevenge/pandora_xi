@@ -20,7 +20,7 @@ void cmd_mission(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t 
 
     if ((XI_GLOBAL(uint32_t, 0x10668378u)) != 0) {
         if ((XI_GLOBAL(uint32_t, 0x1047d490u)) == 2) {
-          *out_eax = (mission_log_open_by_name(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4)), in_ebx, (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx), 0u);
+          *out_eax = mission_log_open_by_name(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4)), in_ebx, (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx);
         }
         else {
           *out_eax = (mission_log_open(XI_CAST(unsigned char *, (*out_ecx)), 0u, (pnx_esp - 0x8u)), 0u);

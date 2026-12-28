@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_copy_block_routine_b_100ec9f0.h"
 
-void item_copy_block_routine_b(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t *out_edx)
+uint32_t item_copy_block_routine_b(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t *out_edx)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     uint32_t esi;
@@ -35,5 +35,5 @@ uint32_t eax;
     xi_st32(XI_PTR(unsigned char *, t5) + (103696), (uint32_t)(3u));
     xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (103707), (uint8_t)(1u));
     *out_edx = t5;
-    return;
+    return (uint32_t)(eax);
 }

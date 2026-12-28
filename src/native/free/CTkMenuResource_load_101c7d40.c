@@ -16,16 +16,16 @@ void CTkMenuResource_load(uint32_t pnx_entry, struct o_101c7d40_1 *self, uintptr
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t t1;
-    struct o_10003710_v50 *t10;
+    struct o_10003710_v53 *t10;
     uintptr_t t11;
-    struct o_10003710_v50 *t12;
+    struct o_10003710_v53 *t12;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    struct o_10003710_v50 *t8;
+    struct o_10003710_v53 *t8;
     uint32_t t9;
     switch (pnx_entry)
     {
@@ -89,11 +89,11 @@ void CTkMenuResource_load(uint32_t pnx_entry, struct o_101c7d40_1 *self, uintptr
 E_101c7d40:;
     *out_eax = self->f_0;
     t1 = self->f_0;
-    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_100057d0_v233 *)t1)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_100057d0_v235 *)t1)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
     t3 = self->f_0;
     self->f_4 = t2;
     *out_edx = t3;
-    t4 = XI_CALL_AT(-4, (uintptr_t)((struct o_100057d0_v233 *)t3)->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    t4 = XI_CALL_AT(-4, (uintptr_t)((struct o_100057d0_v235 *)t3)->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
     t5 = (*out_edx);
     t6 = (uintptr_t)self->f_c;
     self->f_8 = t4;
@@ -104,7 +104,7 @@ E_101c7d40:;
     E_101c7d5c:;
         t7 = (uint32_t)self->f_4 * (uint32_t)eax;
         *out_eax = eax;
-        t8 = ((struct o_10003710_v50 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(t7), out_eax, out_ecx, out_edx)));
+        t8 = ((struct o_10003710_v53 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(t7), out_eax, out_ecx, out_edx)));
         self->f_c = t8;
     }
 E_101c7d6e:;
@@ -132,7 +132,7 @@ E_101c7d6e:;
     E_101c7d91:;
         t11 = (uint32_t)self->f_8 << 2u;
         *out_eax = t11;
-        t12 = ((struct o_10003710_v50 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(t11), out_eax, out_ecx, out_edx)));
+        t12 = ((struct o_10003710_v53 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(t11), out_eax, out_ecx, out_edx)));
         self->f_10 = (uint32_t *)t12;
     }
 E_101c7da3:;

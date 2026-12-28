@@ -14,7 +14,7 @@ uint32_t send_0x0BE_merits(void *self, uint32_t arg4, uint32_t arg1, uint32_t ar
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -42,10 +42,10 @@ uint32_t send_0x0BE_merits(void *self, uint32_t arg4, uint32_t arg1, uint32_t ar
 L_100e4b1e:;
     return (uint32_t)eax & 0xffffff00u;
 L_100e4b21:;
-    ((struct o_100e4b00_v11 *)eax)->f_5 = (uint8_t)((uint8_t)arg2);
-    ((struct o_100e4b00_v11 *)eax)->f_4 = (uint8_t)((uint8_t)arg1);
-    ((struct o_100e4b00_v11 *)eax)->f_6 = (uint16_t)((uint16_t)arg3);
-    ((struct o_100e4b00_v11 *)eax)->f_8 = (uint32_t)((uint16_t)arg4);
+    ((struct o_100e4b00_v12 *)eax)->f_5 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100e4b00_v12 *)eax)->f_4 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100e4b00_v12 *)eax)->f_6 = (uint16_t)((uint16_t)arg3);
+    ((struct o_100e4b00_v12 *)eax)->f_8 = (uint32_t)((uint16_t)arg4);
     *out_eax = eax;
     t4 = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0xcu, (uintptr_t)0u);
     return ((uint32_t)t4 & 0xffffff00u) | 1u;

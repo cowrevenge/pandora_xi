@@ -18,7 +18,7 @@ uint32_t StAvatar_CheckBuffersReady(struct o_10253180_0 *arg1, uint32_t in_edx, 
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    uint32_t eax;
+    uint32_t eax = (uint32_t)(*out_eax);
     uintptr_t edx;
     uint32_t t1;
     uint32_t t2;

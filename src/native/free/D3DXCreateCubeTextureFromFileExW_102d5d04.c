@@ -106,7 +106,7 @@ E_102d5d24:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-        t21 = (D3DXCreateCubeTextureFromFileInMemoryEx(t20, t19, t18, t17, t16, t15, t14, t13, t12, t11, t10, t9, t8, t7, eax, ecx, edx), 0u);
+        t21 = D3DXCreateCubeTextureFromFileInMemoryEx(t20, t19, t18, t17, t16, t15, t14, t13, t12, t11, t10, t9, t8, t7, eax, ecx, edx);
         t22 = (*out_edx);
         eax = t21;
         edx = t22;

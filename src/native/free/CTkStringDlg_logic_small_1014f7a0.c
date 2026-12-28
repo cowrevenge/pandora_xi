@@ -9,9 +9,9 @@
 #else
 extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-void CTkStringDlg_logic_small(struct o_1014f7a0_0 *self, uintptr_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CTkStringDlg_logic_small(struct o_1014f7a0_0 *self, uintptr_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -30,10 +30,10 @@ void CTkStringDlg_logic_small(struct o_1014f7a0_0 *self, uintptr_t arg1, uint32_
         edx = t2;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef fn_10312090
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkStringDlg_logic_small(a0, a1, a2, a3, a4, a5) CTkStringDlg_logic_small((struct o_1014f7a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define CTkStringDlg_logic_small(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)CTkStringDlg_logic_small((struct o_1014f7a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

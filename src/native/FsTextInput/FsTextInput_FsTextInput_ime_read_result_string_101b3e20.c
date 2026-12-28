@@ -161,7 +161,7 @@ E_101b3ecc:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x110u);
-    t15 = (FsTextInput_ime_read_result_string_get_member_helper(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t15 = (FsTextInput_ime_read_result_string_get_member_helper(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t16 = (*out_edx);
     eax = t15;
     edx = t16;

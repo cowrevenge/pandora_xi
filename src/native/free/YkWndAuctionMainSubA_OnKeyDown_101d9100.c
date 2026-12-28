@@ -81,7 +81,7 @@ E_101d911a:
     *out_eax = in_eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = (YkWndAuctionItem_wraps_GetCurPos(ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (YkWndAuctionItem_wraps_GetCurPos(ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_edx);
     if ((int32_t)t1 < 0)
     {
@@ -101,7 +101,7 @@ E_101d9179:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xcu;
-            t9 = (YkWndAuctionMain_fn_1020a410((uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t9 = (YkWndAuctionMain_fn_1020a410((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t10 = (*out_ecx);
             t11 = (*out_edx);
             if ((uint8_t)t9 == 0u)
@@ -118,7 +118,7 @@ E_101d9189:
 E_101d9192:
                     *out_eax = eax;
                     pnx_esp = pnx_sp0_src - 0xcu;
-                    t14 = (YkWndSearchList_CloseSearch(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))), edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                    t14 = (YkWndSearchList_CloseSearch(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))), edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                     t15 = (*out_edx);
                     t16 = (t15 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi) + (22)) != 1u;
                     t17 = (t14 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, edi) + (20));
@@ -137,7 +137,7 @@ E_101d9182:
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                t12 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t12 = YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t13 = (*out_edx);
                 eax = t12;
                 edx = t13;
@@ -177,7 +177,7 @@ E_101d914a:
                     *out_eax = (uint32_t)(int16_t)arg2 - 2u;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0xcu;
-                    t3 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t3 = YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                     t4 = (*out_edx);
                     eax = t3;
                     edx = t4;
@@ -188,7 +188,7 @@ E_101d91ba:
         t20 = xi_ld32(self + (8));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t21 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t20, 1u, eax, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t21 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t20, 1u, eax, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t22 = (*out_edx);
         eax = t21;
         edx = t22;

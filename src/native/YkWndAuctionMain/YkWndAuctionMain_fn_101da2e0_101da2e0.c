@@ -46,13 +46,13 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
 #endif
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ebp;
     uintptr_t ebx;
     uintptr_t ecx;
-    uintptr_t edi;
-    uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t edi = in_edi;
+    uintptr_t edx = in_edx;
+    uintptr_t esi = (uint32_t)in_esi;
     uintptr_t t1;
     uint32_t t10;
     uintptr_t t11;
@@ -89,7 +89,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -98,7 +98,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             in_edi = machine_edi;
             goto E_101d7870;
         case 2:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -111,7 +111,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             *out_esi = l_8;
             goto E_101d7890;
         case 3:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -124,7 +124,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             *out_esi = l_8;
             goto E_101d78aa;
         case 4:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -137,7 +137,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             *out_esi = l_8;
             goto E_101d78ae;
         case 5:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = (uintptr_t)machine_ebx;
@@ -152,7 +152,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             *out_esi = l_8;
             goto E_101d78da;
         case 6:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = (uintptr_t)machine_ebx;
@@ -167,7 +167,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             *out_esi = l_8;
             goto E_101d78f9;
         case 7:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -180,7 +180,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             *out_esi = l_8;
             goto E_101d7903;
         case 8:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -193,7 +193,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             *out_esi = l_8;
             goto E_101d7907;
         case 9:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -206,7 +206,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             *out_esi = l_8;
             goto E_101d790f;
         case 10:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -219,7 +219,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             *out_esi = l_8;
             goto E_101d7927;
         case 11:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -232,7 +232,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             *out_esi = l_8;
             goto E_101d7930;
         case 12:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -243,7 +243,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             *out_ebp = l_4;
             goto E_101d7949;
         case 13:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -254,7 +254,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             *out_ebp = l_4;
             goto E_101d7951;
         case 14:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -263,7 +263,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             in_edi = machine_edi;
             goto E_101da301;
         case 15:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -272,7 +272,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             in_edi = machine_edi;
             goto E_101da30f;
         case 16:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -281,7 +281,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             in_edi = machine_edi;
             goto E_101da31d;
         case 17:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -290,7 +290,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             in_edi = machine_edi;
             goto E_101da327;
         case 18:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -301,7 +301,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             *out_esi = l_4;
             goto E_101da332;
         case 19:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -312,7 +312,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             *out_esi = l_4;
             goto E_101da345;
         case 20:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -323,7 +323,7 @@ void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df
             *out_esi = l_4;
             goto E_101da35a;
         case 21:
-            eax = (uintptr_t)((struct o_10003710_t3 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_101da2e0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = (uintptr_t)machine_ebx;
@@ -451,12 +451,12 @@ E_101d7907:;
         goto L_101d7927;
     }
 E_101d790f:;
-    *out_edx = (uintptr_t)(&((struct o_101da2e0_v222 *)ebp)->f_8);
-    t30 = (YkWndMapMain_fn_101c8c50((uintptr_t)(&((struct o_101da2e0_v222 *)ebp)->f_8), 0x528u, out_eax, out_ecx), 0u);
+    *out_edx = (uintptr_t)(&((struct o_101da2e0_v226 *)ebp)->f_8);
+    t30 = (YkWndMapMain_fn_101c8c50((uintptr_t)(&((struct o_101da2e0_v226 *)ebp)->f_8), 0x528u, out_eax, out_ecx), (uint32_t)(*out_eax));
     t31 = (*out_edx);
-    if (((struct o_101da2e0_v222 *)ebp)->f_0 == t30)
+    if (((struct o_101da2e0_v226 *)ebp)->f_0 == t30)
     {
-        ecx = ((struct o_101da2e0_v222 *)ebp)->f_0;
+        ecx = ((struct o_101da2e0_v226 *)ebp)->f_0;
         edx = t31;
         goto L_101d7930;
     }
@@ -499,12 +499,12 @@ E_101d78ae:;
         edx = t24;
         ebx = (uintptr_t)t19;
     E_101d78da:;
-        t25 = ((struct o_101da2e0_v264 *)ebx)->f_0;
-        ((struct o_101da2e0_v265 *)ebp)->f_0 = t25;
-        t26 = ((struct o_101da2e0_v264 *)ebx)->f_8;
-        ((struct o_101da2e0_v265 *)ebp)->f_4 = t26;
-        esi = (uintptr_t)(&((struct o_101da2e0_v264 *)ebx)->f_10);
-        edi = (uintptr_t)(&((struct o_101da2e0_v265 *)ebp)->f_8);
+        t25 = ((struct o_101da2e0_v269 *)ebx)->f_0;
+        ((struct o_101da2e0_v270 *)ebp)->f_0 = t25;
+        t26 = ((struct o_101da2e0_v269 *)ebx)->f_8;
+        ((struct o_101da2e0_v270 *)ebp)->f_4 = t26;
+        esi = (uintptr_t)(&((struct o_101da2e0_v269 *)ebx)->f_10);
+        edi = (uintptr_t)(&((struct o_101da2e0_v270 *)ebp)->f_8);
         ecx = 0x150u;
         while ((uint32_t)ecx)
         {
@@ -528,9 +528,9 @@ E_101d78f9:;
 L_101d7930:;
 E_101d7930:;
     *out_edx = edx;
-    t32 = (YkWndMapMain_fn_101c8c50((uintptr_t)(&((struct o_101da2e0_v289 *)ebp)->f_530), 0x42u, out_eax, out_ecx), 0u);
+    t32 = (YkWndMapMain_fn_101c8c50((uintptr_t)(&((struct o_101da2e0_v294 *)ebp)->f_530), 0x42u, out_eax, out_ecx), (uint32_t)(*out_eax));
     t33 = (*out_edx);
-    if (((struct o_101da2e0_v289 *)ebp)->f_4 == t32)
+    if (((struct o_101da2e0_v294 *)ebp)->f_4 == t32)
     {
         eax = t32;
         edx = t33;

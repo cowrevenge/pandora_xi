@@ -13,12 +13,12 @@ extern void XiAtelBuff_XiAtelBuff_can_dig(uintptr_t, uintptr_t *, uintptr_t *, u
 #ifdef XI_JUDGE32
 #include "XiAtelBuff_call_helper_for_SetStatusMotion_shared_step_1009ab60.h"
 #ifdef XI_STACK
-#define XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(sp, a0, a1, a2, a3, a4, a6) (XiAtelBuff_call_helper_for_SetStatusMotion_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6))
+#define XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(sp, a0, a1, a2, a3, a4, a6) ((uintptr_t)(uint32_t)(XiAtelBuff_call_helper_for_SetStatusMotion_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6)))
 #else
-#define XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(sp, a0, a1, a2, a3, a4, a6) (XiAtelBuff_call_helper_for_SetStatusMotion_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6))
+#define XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(sp, a0, a1, a2, a3, a4, a6) ((uintptr_t)(uint32_t)(XiAtelBuff_call_helper_for_SetStatusMotion_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6)))
 #endif
 #else
-extern void XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(sp, ...) (XiAtelBuff_call_helper_for_SetStatusMotion_shared_step)(__VA_ARGS__)
 #endif
 void XiAtelBuff_can_dig_wrapper_a(void *self, struct x_StDancer *arg0, uintptr_t *out_eax, uintptr_t *out_ecx)

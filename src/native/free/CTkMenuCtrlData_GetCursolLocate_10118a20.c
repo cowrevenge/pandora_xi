@@ -10,7 +10,7 @@
 #else
 extern uintptr_t CTkObList_GetNext(uintptr_t, uintptr_t, uintptr_t *);
 #endif
-void CTkMenuCtrlData_GetCursolLocate(struct o_101181d0_0 *self, uint32_t *arg1, uint32_t *arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CTkMenuCtrlData_GetCursolLocate(struct o_101181d0_0 *self, uint32_t *arg1, uint32_t *arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -25,7 +25,7 @@ void CTkMenuCtrlData_GetCursolLocate(struct o_101181d0_0 *self, uint32_t *arg1, 
     uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t edx;
     uint32_t loc_4;
     uintptr_t t1;
@@ -74,7 +74,7 @@ L_10118a53:;
     *out_esi = l_8;
     *out_edi = l_c;
     *out_edx = edx;
-    return;
+    return eax;
 L_10118a61:;
     t5 = ((struct o_10118a20_t3 *)eax)->f_1c;
     *arg1 = t5;
@@ -84,7 +84,7 @@ L_10118a61:;
     edx = t6;
 L_10118a73:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef CTkObList_GetNext
@@ -94,4 +94,4 @@ L_10118a73:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuCtrlData_GetCursolLocate(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) CTkMenuCtrlData_GetCursolLocate((struct o_101181d0_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define CTkMenuCtrlData_GetCursolLocate(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a8) CTkMenuCtrlData_GetCursolLocate((struct o_101181d0_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

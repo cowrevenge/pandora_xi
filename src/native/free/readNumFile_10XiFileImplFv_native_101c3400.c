@@ -17,11 +17,11 @@ uint32_t readNumFile_10XiFileImplFv_native(uint32_t pnx_entry, unsigned char *se
     uint32_t pnx_esp = pnx_sp0_src - 0x25cu;
 uint32_t cf;
     uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
@@ -181,7 +181,7 @@ E_101c3400:
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x244u);
-    t1 = (uint32_t)(uintptr_t)((XiFileImpl__getFileSize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x1037cca4u, in_af, cf, in_df, ebp, ebx, edi, edx, 0u, of, pf, sf, zf, (pnx_esp - 0x8u)), 0u));
+    t1 = (uint32_t)(uintptr_t)(XiFileImpl__getFileSize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x1037cca4u, in_af, cf, in_df, ebp, ebx, edi, edx, 0u, of, pf, sf, zf, (pnx_esp - 0x8u)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     xi_st32(self + (204), (uint32_t)(t1));
@@ -208,7 +208,7 @@ E_101c347c:
     xi_st32(pnx_sp0 + (-552), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc4u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x240u;
-    *out_eax = (uint32_t)(uintptr_t)((TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc4u), t4, in_df, eax, edi, edx, in_esi, edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    *out_eax = (uint32_t)(uintptr_t)(TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc4u), t4, in_df, eax, edi, edx, in_esi, edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-584), (uint32_t)(0x1037cca4u));
     xi_st32(pnx_sp0 + (-588), (uint32_t)(0x100u));
@@ -252,7 +252,7 @@ E_101c34fc:
     *out_eax = eax;
     *out_edx = t12;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x244u);
-    t13 = (uint32_t)(uintptr_t)((XiFileImpl__getFileSize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x1037cc8cu, in_af, cf, in_df, ebp, ebx, edi, edx, 0u, of, pf, sf, zf, (pnx_esp - 0x8u)), 0u));
+    t13 = (uint32_t)(uintptr_t)(XiFileImpl__getFileSize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x1037cc8cu, in_af, cf, in_df, ebp, ebx, edi, edx, 0u, of, pf, sf, zf, (pnx_esp - 0x8u)));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     xi_st32(self + (192), (uint32_t)(t13));
@@ -271,7 +271,7 @@ E_101c352f:
     xi_st32(pnx_sp0 + (-588), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-592), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbcu));
     pnx_esp = pnx_sp0_src - 0x240u;
-    *out_eax = (uint32_t)(uintptr_t)((TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbcu), eax, in_df, eax, edi, edx, in_esi, edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    *out_eax = (uint32_t)(uintptr_t)(TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbcu), eax, in_df, eax, edi, edx, in_esi, edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t16 = xi_ld32(self + (192));
     t17 = xi_ld32(self + (188));
     edi = t17;
@@ -320,7 +320,7 @@ E_101c35cb:
     xi_st32(pnx_sp0 + (-592), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-560))));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-560));
     pnx_esp = pnx_sp0_src - 0x240u;
-    *out_eax = (TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-560)), t25, in_df, eax, edi, edx, in_esi, edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-560)), t25, in_df, eax, edi, edx, in_esi, edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t26 = (*out_ecx);
     xi_st32(pnx_sp0 + (-596), (uint32_t)(0x1037cc5cu));
     t27 = xi_ld32(self + (192));
@@ -329,7 +329,7 @@ E_101c35cb:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-564));
     *out_edx = t27;
     pnx_esp = pnx_sp0_src - 0x24cu;
-    t28 = (TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-564)), t27, in_df, eax, edi, edx, in_esi, edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t28 = TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-564)), t27, in_df, eax, edi, edx, in_esi, edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t29 = (*out_edx);
     xi_st32(self + (128), (uint32_t)(1u));
     eax = t28;
@@ -350,7 +350,7 @@ E_101c3606:
     t31 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0x1037cc48u, ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     xi_st32(pnx_sp0 + (-584), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x244u);
-    t32 = (uint32_t)(uintptr_t)((XiFileImpl__getFileSize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), in_af, cf, in_df, ebp, ebx, edi, edx, 0u, of, pf, sf, zf, (pnx_esp - 0x8u)), 0u));
+    t32 = (uint32_t)(uintptr_t)(XiFileImpl__getFileSize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), in_af, cf, in_df, ebp, ebx, edi, edx, 0u, of, pf, sf, zf, (pnx_esp - 0x8u)));
     t33 = (*out_ecx);
     if ((int32_t)t32 < 0)
     {
@@ -392,7 +392,7 @@ E_101c3599:
     xi_st32(pnx_sp0 + (-592), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbcu));
     xi_st32(self + (192), (uint32_t)(t22));
     pnx_esp = pnx_sp0_src - 0x240u;
-    *out_eax = (uint32_t)(uintptr_t)((TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbcu), t22, in_df, eax, edi, edx, in_esi, edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    *out_eax = (uint32_t)(uintptr_t)(TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbcu), t22, in_df, eax, edi, edx, in_esi, edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     goto L_101c35af;
 L_101c3660: ;
 E_101c3660:

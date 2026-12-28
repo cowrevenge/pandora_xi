@@ -16,8 +16,8 @@ void CTkEquip_CloseEquip(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     *out_eax = YkWndItem_Close(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), out_edx);
-      *out_eax = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272037656u, 0u, (pnx_esp - 0x8u), out_edx), 0u);
-      *out_eax = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272037912u, 0u, (pnx_esp - 0x8u), out_edx), 0u);
+      *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272037656u, 0u, (pnx_esp - 0x8u), out_edx);
+      *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272037912u, 0u, (pnx_esp - 0x8u), out_edx);
       *out_eax = (uint32_t)(uintptr_t)((CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, (*out_eax), (*out_edx), (pnx_esp - 0xcu), out_eax, out_edx), (*out_eax)));
       return;
 /* COW_LIFTED END */

@@ -3,7 +3,7 @@
 #include "YkWndMapMain_YkWndMapMain_Close_wrapper_101fb310.h"
 #include "YkWndMapMain_Close_101fa420.h"
 
-void YkWndMapMain_YkWndMapMain_Close_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndMapMain_YkWndMapMain_Close_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -17,7 +17,6 @@ void YkWndMapMain_YkWndMapMain_Close_wrapper(uint32_t param_1, uint32_t in_eax, 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) != 0) {
         xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (124), (uint32_t)(0x101f7b40u));
       }
-      (YkWndMapMain_Close(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), (pnx_esp - 0x8u), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      return;
+      return (uint32_t)((YkWndMapMain_Close(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), (pnx_esp - 0x8u), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax));
 /* COW_LIFTED END */
 }

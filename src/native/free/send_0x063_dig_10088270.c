@@ -15,12 +15,12 @@ uint32_t send_0x063_dig(void *self, uint32_t arg1, uint32_t arg2, uint32_t in_ed
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_10088270_v17 *t4;
+    struct o_10088270_v18 *t4;
     uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
@@ -40,14 +40,14 @@ uint32_t send_0x063_dig(void *self, uint32_t arg1, uint32_t arg2, uint32_t in_ed
     edx = t3;
     esi = t1;
     *out_edx = edx;
-    t4 = ((struct o_10088270_v17 *)menu_fulllog_fn_101cc4f0());
+    t4 = ((struct o_10088270_v18 *)menu_fulllog_fn_101cc4f0());
     t5 = (*out_edx);
     t6 = t4->f_78;
-    ((struct o_10088270_v10 *)esi)->f_4 = t6;
+    ((struct o_10088270_v11 *)esi)->f_4 = t6;
     t7 = t4->f_74;
-    ((struct o_10088270_v10 *)esi)->f_c = (uint16_t)((uint16_t)t7);
-    ((struct o_10088270_v10 *)esi)->f_8 = arg1;
-    ((struct o_10088270_v10 *)esi)->f_e = (uint8_t)((uint8_t)arg2);
+    ((struct o_10088270_v11 *)esi)->f_c = (uint16_t)((uint16_t)t7);
+    ((struct o_10088270_v11 *)esi)->f_8 = arg1;
+    ((struct o_10088270_v11 *)esi)->f_e = (uint8_t)((uint8_t)arg2);
     *out_eax = arg1;
     t8 = XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)esi, (uintptr_t)0x10u, (uintptr_t)0u);
     return ((uint32_t)t8 & 0xffffff00u) | 1u;

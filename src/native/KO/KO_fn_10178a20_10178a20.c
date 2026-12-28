@@ -75,7 +75,7 @@ E_10178a5b:
         xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
         *out_eax = arg1 * 0xfu;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-        t1 = (KO_fn_10178ac0(XI_PTRP(struct KO *, self), arg1, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t1 = (KO_fn_10178ac0(XI_PTRP(struct KO *, self), arg1, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         eax = t1;

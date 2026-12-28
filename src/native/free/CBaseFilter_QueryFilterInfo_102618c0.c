@@ -26,7 +26,7 @@ L_102618d2:;
     {
         eax = (uintptr_t)arg1->f_30;
         *out_edx = in_edx;
-        wide_string_copy_bounded((uintptr_t)self, (struct o_10065250_v108 *)arg2, ((struct o_10065250_v108 *)eax), 0x80u);
+        wide_string_copy_bounded((uintptr_t)self, (struct o_10065250_v113 *)arg2, ((struct o_10065250_v113 *)eax), 0x80u);
         t1 = (uint32_t)(*out_edx);
         edx = t1;
     }
@@ -36,7 +36,7 @@ L_102618d2:;
     {
         eax = (uintptr_t)arg1->f_34;
         *out_edx = edx;
-        XI_CALL_AT(-8, (uintptr_t)(*((struct o_1000f790_v127 **)eax))->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_1000f790_v127 **)eax)), (uintptr_t)((struct o_1000f790_v127 **)eax));
+        XI_CALL_AT(-8, (uintptr_t)(*((struct o_1000be50_v51 **)eax))->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_1000be50_v51 **)eax)), (uintptr_t)((struct o_1000be50_v51 **)eax));
         t3 = (uint32_t)(*out_edx);
         edx = t3;
     }

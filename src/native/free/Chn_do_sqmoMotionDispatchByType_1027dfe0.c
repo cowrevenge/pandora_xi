@@ -30,7 +30,7 @@ double d10;
         *out_eax = arg2;
         *out_edx = t4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t5 = (game_in_file_sqmoMixerMotion_b_shared_step(XI_CAST(unsigned char *, (*out_ecx)), arg2, t4, arg2, t4), 0u);
+        t5 = game_in_file_sqmoMixerMotion_b_shared_step(XI_CAST(unsigned char *, (*out_ecx)), arg2, t4, arg2, t4);
         t6 = (*out_edx);
         eax = t5;
         edx = t6;

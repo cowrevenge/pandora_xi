@@ -14,7 +14,7 @@ void CTkTrade_AddSystemMessage(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2,
     uint32_t pnx_esp = pnx_sp0_src - 0xe4u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

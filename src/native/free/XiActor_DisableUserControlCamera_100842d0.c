@@ -14,12 +14,12 @@
 extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
 #endif
-void XiActor_DisableUserControlCamera(uintptr_t in_edx, uintptr_t *out_edx)
+uintptr_t XiActor_DisableUserControlCamera(uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t eax = 0u;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     struct o_1005e2f0_0 *t3;
@@ -46,10 +46,10 @@ void XiActor_DisableUserControlCamera(uintptr_t in_edx, uintptr_t *out_edx)
         }
     }
     g_10351220 = (uint8_t)0u;
-    return;
+    return eax;
 }
 
 #undef XiActorHandle_GetActor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_DisableUserControlCamera(a0, a1, a2) (XI_SP(a1) XiActor_DisableUserControlCamera((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))
+#define XiActor_DisableUserControlCamera(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a1) XiActor_DisableUserControlCamera((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))))

@@ -16,7 +16,7 @@ uint32_t cf;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_10;
@@ -247,7 +247,7 @@ E_1010fb4e:
         xi_st32(pnx_sp0 + (-48), (uint32_t)(0xcu));
         xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(0u));
         xi_st32(XI_PTR(unsigned char *, esi) + (32), (uint32_t)(0u));
-        t14 = (FDtDataSet_fn_101085e0(0xcu, ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t14 = (FDtDataSet_fn_101085e0(0xcu, ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t15 = (*out_edx);
         if (t14 == 0u)
         {

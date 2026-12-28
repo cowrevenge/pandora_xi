@@ -11,13 +11,13 @@ uintptr_t FFMsg_MsgOperation_InitMessageScanReadMsgOperation_wrapper_wrapper(uin
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_1007eb60_v93 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_1007eb60_v96 *)(uintptr_t)(xi_my + (-8)))
 #else
     uintptr_t l_18;
     uint32_t l_14;
     uint32_t l_10;
     uintptr_t l_c;
-    struct o_1007eb60_v93 l_8;
+    struct o_1007eb60_v96 l_8;
 #endif
     uintptr_t ecx;
     uintptr_t t1;
@@ -36,7 +36,7 @@ L_100f74f8:;
     l_14 = 0xffffffffu;
     l_18 = (uintptr_t)(&l_8);
     *out_edx = arg1;
-    t1 = (XI_AT(8) FFMsg_MsgOperation_InitMessageScanReadMsgOperation_wrapper((struct o_100f24b0_0 *)ecx, (struct o_100647c0_v7 *)(&l_8), 0xffffffffu, arg1, arg2));
+    t1 = (XI_AT(8) FFMsg_MsgOperation_InitMessageScanReadMsgOperation_wrapper((struct o_100f24b0_0 *)ecx, (struct o_100647c0_v8 *)(&l_8), 0xffffffffu, arg1, arg2));
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return t1;

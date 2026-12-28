@@ -13,7 +13,7 @@ uint32_t ecx;
     ecx = (XI_GLOBAL(uint32_t, 0x104e1b6cu));
     *out_eax = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (FDtXi_fn_10114910(XI_CAST(struct FDtXi *, ecx), arg1, arg2, 0u), 0u);
+    t1 = FDtXi_fn_10114910(XI_CAST(struct FDtXi *, ecx), arg1, arg2, 0u);
     return t1;
 L_10114b5a: ;
     return in_eax & 0xffff0000u;

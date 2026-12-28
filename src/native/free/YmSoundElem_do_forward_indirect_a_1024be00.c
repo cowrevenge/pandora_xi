@@ -307,7 +307,7 @@ E_1024be8f:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        *out_eax = (sound_command_play_effect_shared_step(0xffffffffu, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        *out_eax = (sound_command_play_effect_shared_step(0xffffffffu, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t26 = (*out_ecx);
         t27 = (*out_edx);
         ecx = t26;

@@ -5,9 +5,9 @@ field,CTkInspect,field_0x8,uint32_t,6,used as an address
 field,XiAtelBuff,field_0xa0,uint32_t,6,used as an address
 field,CIwFaceMenu,field_0x8,uint32_t,5,used as an address
 field,CIwRaceMenu,field_0x8,uint32_t,5,used as an address
+field,menu_mcrselop,field_0x8,uint32_t,5,used as an address
 field,CIwOnePic,field_0x8,uint32_t,4,used as an address
 field,KaListBox,field_0x8,uint32_t,4,used as an address
-field,menu_mcrselop,field_0x8,uint32_t,4,used as an address
 field,menu_raid1,field_0x8,uint32_t,4,used as an address
 field,CTkMenuMng,m_pCurMCD,uint8_t,3,used as an address
 field,XiSkeletonActor,sema,float,3,used as an address
@@ -36,7 +36,6 @@ field,KaHelpMes,field_0x4,uint16_t,1,passed on or copied as one
 field,KaMenuMagicSel,field_0x8,uint32_t,1,used as an address
 field,XiModelActor,field_0x5c4,uint32_t,1,used as an address
 field,XiSkeletonActor,field_0xa4,uint32_t,1,passed on or copied as one
-field,XiSkeletonActor,mod_resf,uint32_t,1,passed on or copied as one
 field,XiTextInputContext,m_textManager,uint32_t,1,used as an address
 field,YkWndMessage,field_0x8,uint32_t,1,used as an address
 field,YkWndPartySolo1,field_0x34,uint32_t,1,used as an address
@@ -55,9 +54,8 @@ field,menu_rem4line,field_0x68,uint32_t,1,used as an address
 field,o_10003660_0,f_10,?,1,passed on or copied as one
 field,o_10003660_0,f_14,?,1,passed on or copied as one
 field,o_10003660_0,f_18,?,1,passed on or copied as one
+field,o_1000be50_v51,f_4,?,1,passed on or copied as one
 field,o_1000f790_v123,f_8,?,1,passed on or copied as one
-field,o_1000f790_v127,f_4,?,1,passed on or copied as one
-field,o_100151a0_0,f_50,?,1,passed on or copied as one
 field,o_10019030_0,f_4,?,1,passed on or copied as one
 field,o_1002d680_0,f_34,?,1,passed on or copied as one
 field,o_10034270_0,f_14,?,1,passed on or copied as one
@@ -81,7 +79,7 @@ field,o_100742b0_0,f_0,?,1,passed on or copied as one
 field,o_100742b0_0,f_10,?,1,passed on or copied as one
 field,o_100742b0_0,f_14,?,1,passed on or copied as one
 field,o_100742b0_0,f_8,?,1,passed on or copied as one
-field,o_100747f0_v27,f_28,?,1,passed on or copied as one
+field,o_100747f0_v29,f_28,?,1,passed on or copied as one
 field,o_10074850_0,f_24,?,1,passed on or copied as one
 field,o_10074870_0,f_28,?,1,passed on or copied as one
 field,o_10081b30_0,f_54,?,1,passed on or copied as one
@@ -91,8 +89,6 @@ field,o_10085010_0,f_b4,?,1,passed on or copied as one
 field,o_100a2fd0_3,f_14,?,1,passed on or copied as one
 field,o_100a2fd0_3,f_3,?,1,passed on or copied as one
 field,o_100aa3b0_0,f_110,?,1,passed on or copied as one
-field,o_100c3260_0,f_0,?,1,passed on or copied as one
-field,o_100c3260_0,f_4,?,1,passed on or copied as one
 field,o_100d8a20_1,f_1c,?,1,passed on or copied as one
 field,o_100f1380_0,f_1c,?,1,passed on or copied as one
 field,o_100f3380_0,f_0,?,1,passed on or copied as one
@@ -115,7 +111,6 @@ field,o_100f3d70_0,f_1048,?,1,passed on or copied as one
 field,o_100f3d70_0,f_104c,?,1,passed on or copied as one
 field,o_100f98a0_0,f_40c42,?,1,passed on or copied as one
 field,o_100f98e0_0,f_40c43,?,1,passed on or copied as one
-field,o_100fecd0_1,f_4,?,1,passed on or copied as one
 field,o_101086c0_0,f_c,?,1,passed on or copied as one
 field,o_1010ba90_0,f_8,?,1,passed on or copied as one
 field,o_1010ba90_v2,f_8,?,1,passed on or copied as one
@@ -143,6 +138,7 @@ field,o_1013f5e0_1,f_8,?,1,passed on or copied as one
 field,o_101409c0_0,f_8,?,1,passed on or copied as one
 field,o_10141400_0,f_8,?,1,passed on or copied as one
 field,o_10141430_0,f_8,?,1,passed on or copied as one
+field,o_10144070_0,f_8,?,1,passed on or copied as one
 field,o_10148b50_0,f_8,?,1,passed on or copied as one
 field,o_101498f0_0,f_8,?,1,passed on or copied as one
 field,o_10154840_0,f_7c,?,1,passed on or copied as one
@@ -187,18 +183,16 @@ field,o_101a1210_0,f_1c,?,1,passed on or copied as one
 field,o_101a1300_0,f_90,?,1,passed on or copied as one
 field,o_101a1360_0,f_90,?,1,passed on or copied as one
 field,o_101a1390_0,f_90,?,1,passed on or copied as one
-field,o_101a2e00_0,f_4,?,1,passed on or copied as one
 field,o_101a3300_0,f_4,?,1,passed on or copied as one
 field,o_101a3930_0,f_8,?,1,passed on or copied as one
 field,o_101a3d90_0,f_8,?,1,passed on or copied as one
 field,o_101a43b0_0,f_8,?,1,passed on or copied as one
-field,o_101a4410_0,f_8,?,1,passed on or copied as one
-field,o_101a4440_0,f_4,?,1,passed on or copied as one
 field,o_101a47e0_0,f_8,?,1,passed on or copied as one
 field,o_101a5f10_0,f_8,?,1,passed on or copied as one
 field,o_101a6c10_0,f_14,?,1,passed on or copied as one
 field,o_101a7280_0,f_14,?,1,passed on or copied as one
 field,o_101a8a60_0,f_4,?,1,passed on or copied as one
+field,o_101bb050_0,f_4,?,1,passed on or copied as one
 field,o_101bb5a0_0,f_210,?,1,passed on or copied as one
 field,o_101c4bb0_0,f_4,?,1,passed on or copied as one
 field,o_101c6810_0,f_c,?,1,passed on or copied as one
@@ -224,6 +218,7 @@ field,o_1020fee0_0,f_14,?,1,passed on or copied as one
 field,o_102117b0_0,f_8,?,1,passed on or copied as one
 field,o_1021cb80_0,f_0,?,1,passed on or copied as one
 field,o_102227d0_0,f_8,?,1,passed on or copied as one
+field,o_1022ed10_0,f_8,?,1,passed on or copied as one
 field,o_102324f0_0,f_8,?,1,passed on or copied as one
 field,o_102440f0_0,f_10,?,1,passed on or copied as one
 field,o_102450e0_1,f_8,?,1,passed on or copied as one
@@ -238,6 +233,9 @@ field,o_102528a0_2,f_1c,?,1,passed on or copied as one
 field,o_10252f20_1,f_10,?,1,passed on or copied as one
 field,o_10252f20_1,f_c,?,1,passed on or copied as one
 field,o_10254bb0_0,f_4,?,1,passed on or copied as one
+field,o_10257b40_0,f_4,?,1,passed on or copied as one
+field,o_10257b40_0,f_c,?,1,passed on or copied as one
+field,o_10257c10_0,f_c,?,1,passed on or copied as one
 field,o_10259120_0,f_4,?,1,passed on or copied as one
 field,o_10259120_0,f_8,?,1,passed on or copied as one
 field,o_10259ee0_0,f_4,?,1,passed on or copied as one
@@ -245,8 +243,6 @@ field,o_10259ee0_0,f_8,?,1,passed on or copied as one
 field,o_10262790_0,f_18,?,1,passed on or copied as one
 field,o_10263a00_0,f_3c,?,1,passed on or copied as one
 field,o_102694e0_0,f_60,?,1,passed on or copied as one
-field,o_10269c10_0,f_0,?,1,passed on or copied as one
-field,o_10269c30_0,f_14,?,1,passed on or copied as one
 field,o_10269ff0_2,f_4,?,1,passed on or copied as one
 field,o_1026a070_2,f_0,?,1,passed on or copied as one
 field,o_1026be32_0,f_18,?,1,passed on or copied as one
@@ -254,11 +250,6 @@ field,o_1026be32_1,f_14,?,1,passed on or copied as one
 field,o_1027caf0_0,f_1c,?,1,passed on or copied as one
 field,o_1027e1b0_0,f_64,?,1,passed on or copied as one
 field,o_10286170_0,f_14,?,1,passed on or copied as one
-field,o_10289a30_0,f_14,?,1,passed on or copied as one
-field,o_10289a30_0,f_18,?,1,passed on or copied as one
-field,o_10289a30_0,f_1c,?,1,passed on or copied as one
-field,o_10289a30_0,f_20,?,1,passed on or copied as one
-field,o_10289d80_0,f_0,?,1,passed on or copied as one
 field,o_1028dcf0_0,f_2c,?,1,passed on or copied as one
 field,o_1028dcf0_0,f_30,?,1,passed on or copied as one
 field,o_1028f4e0_1,f_18,?,1,passed on or copied as one
@@ -361,25 +352,25 @@ global,0x10456a28,,uint32_t,578,used as an address
 global,0x1047cf7c,,uint32_t,413,used as an address
 global,0x104df770,,uint32_t,340,used as an address
 global,0x1066941c,,uint32_t,334,used as an address
+global,0x1047bfa8,,uint32_t,332,used as an address
 global,0x104e1d44,,uint32_t,332,used as an address
-global,0x1047bfa8,,uint32_t,331,used as an address
 global,0x103d3c64,,uint32_t,238,used as an address
 global,0x10578158,,uint32_t,147,used as an address
 global,0x10663740,,uint32_t,140,used as an address
 global,0x1065cb04,,uint32_t,101,used as an address
-global,0x1057876c,,uint32_t,95,used as an address
+global,0x1057876c,,uint32_t,98,used as an address
 global,0x104e1d4c,,uint32_t,94,used as an address
 global,0x103551e0,,uint32_t,92,used as an address
 global,0x10578204,,uint32_t,83,used as an address
+global,0x104568fc,,uint32_t,81,used as an address
 global,0x103601bc,,uint32_t,79,used as an address
-global,0x104568fc,,uint32_t,78,used as an address
 global,0x10662d40,,uint32_t,72,used as an address
 global,0x10664520,,uint32_t,65,used as an address
 global,0x10669080,,uint32_t,65,used as an address
 global,0x10631f24,,uint32_t,64,used as an address
 global,0x1057847c,,uint32_t,63,used as an address
-global,0x1047d128,,uint32_t,62,used as an address
-global,0x10621808,,uint32_t,62,used as an address
+global,0x10621808,,uint32_t,63,used as an address
+global,0x1047d128,,uint32_t,61,used as an address
 global,0x10664420,,uint32_t,47,used as an address
 global,0x106644e4,,uint32_t,46,used as an address
 global,0x10663468,,uint32_t,43,used as an address
@@ -407,13 +398,13 @@ global,0x104dfd94,,uint32_t,18,used as an address
 global,0x10669078,,uint32_t,18,used as an address
 global,0x10578194,,uint32_t,17,used as an address
 global,0x10578484,,uint32_t,17,used as an address
-global,0x1066442c,,uint32_t,17,used as an address
 global,0x10667144,,uint32_t,17,used as an address
 global,0x10667a70,,uint32_t,17,used as an address
 global,0x10669004,,uint32_t,17,used as an address
 global,0x109a2858,,uint32_t,17,used as an address
 global,0x10663aac,,uint32_t,16,used as an address
 global,0x106643a8,,uint32_t,16,used as an address
+global,0x1066442c,,uint32_t,16,used as an address
 global,0x106690b8,,uint32_t,16,used as an address
 global,0x105783ec,,uint32_t,15,used as an address
 global,0x10621940,,uint32_t,15,used as an address
@@ -590,6 +581,7 @@ global,0x10578248,,uint32_t,2,used as an address
 global,0x10578288,,uint32_t,2,used as an address
 global,0x10578294,,uint32_t,2,used as an address
 global,0x105783e4,,uint32_t,2,used as an address
+global,0x1066276c,,uint32_t,2,used as an address
 global,0x10662d98,,uint32_t,2,used as an address
 global,0x10663400,,uint32_t,2,used as an address
 global,0x10663440,,uint32_t,2,used as an address
@@ -683,6 +675,7 @@ global,0x1057842c,,uint32_t,1,used as an address
 global,0x10578440,,uint32_t,1,used as an address
 global,0x10578454,,uint32_t,1,passed on or copied as one
 global,0x1057845c,,uint32_t,1,used as an address
+global,0x10578488,,uint32_t,1,passed on or copied as one
 global,0x10579c40,,uint32_t,1,passed on or copied as one
 global,0x1062180c,,uint32_t,1,used as an address
 global,0x106218f4,,uint32_t,1,used as an address
@@ -1189,6 +1182,7 @@ parameter,1020a9d0 YkWndSearchList_OpenSearch,machine_esi,uint32_t,25,used as an
 parameter,102185d0 FaqWndMainW_drawNormalPage,machine_esi,uint32_t,25,used as an address
 parameter,1021d9b0 MenuPanels_do_ConstructWithBase,machine_edi,uint32_t,25,used as an address
 parameter,10221f50 menu_abisortw_fn_10221f50,machine_esi,uint32_t,25,used as an address
+parameter,10250f30 StChannelItemResolve,arg1,uint32_t,25,used as an address
 parameter,10288e80 sqmdDMBBuildShapes,arg1,uint32_t,25,used as an address
 parameter,102a8d50 game_in_file_sqimImageSGI,arg1,uint32_t,25,used as an address
 parameter,102efb87 D3DX_png_read_destroy,arg1,uint32_t,25,used as an address
@@ -1334,6 +1328,7 @@ parameter,100fbc30 send_do_DebugReqCharSend,arg3,uint32_t,20,used as an address
 parameter,10110680 FDtNode_createSlot,param_1,uint32_t,20,used as an address
 parameter,1013b280 item_info_format_imbue_puzzle_line_step_SetupInfo,machine_edi,uint32_t,20,used as an address
 parameter,10148ed0 YkWndList_Construct,param_1,uint32_t,20,used as an address
+parameter,101581e0 CTkInputCtrl_ExecDefaultTask,machine_esi,uint32_t,20,used as an address
 parameter,1016b1d0 ZoneMapLoad_SegmentHitWithObjects,arg1,uint32_t,20,used as an address
 parameter,1018e310 FsLogPage_save,machine_ebx,uint32_t,20,used as an address
 parameter,101956f0 FsConfig_FsConfig_readConfigFile,machine_edi,uint32_t,20,used as an address
@@ -1557,6 +1552,7 @@ parameter,10211a80 YkZip_Set,machine_ebp,uint32_t,16,used as an address
 parameter,102175c0 FaqWndMainW_ctor,param_1,uint32_t,16,used as an address
 parameter,10234370 menu_guide01_OnKeyDown,machine_esi,uint32_t,16,used as an address
 parameter,10240e90 CIwPatchSub3_OnDrawPrimitive,machine_esi,uint32_t,16,used as an address
+parameter,102512d0 StChannelItemClear,arg1,uint32_t,16,used as an address
 parameter,10254f70 game_do_std_do_std_do_std_Xran_c,machine_esi,uint32_t,16,used as an address
 parameter,1027f000 Mat4x4_TransformVec4,arg2,uint32_t,16,used as an address
 parameter,1027f000 Mat4x4_TransformVec4,arg3,uint32_t,16,used as an address
@@ -1566,6 +1562,7 @@ parameter,10293a20 sqmoPlaybackChannelSave,arg1,uint32_t,16,used as an address
 parameter,10298370 sqgxShadowPlaneMatrix,arg1,uint32_t,16,used as an address
 parameter,102a6970 sqimTM2LoadFile_step_ReturnZero,arg_0x4,uint32_t,16,used as an address
 parameter,102b7fa0 sqshSuQuadMeshPrepareControlPoints_step_sq_vec3_copy_e,arg3,uint32_t,16,used as an address
+parameter,102be224 png_set_crc_action_native,arg1,uint32_t,16,used as an address
 parameter,102d847a D3DXMatrixPerspectiveFovLH,arg1,uint32_t,16,used as an address
 parameter,102df400 CD3DXBlt_BltPoint,machine_ebx,uint32_t,16,used as an address
 parameter,1030bf60 D3DX_inflate_flush,arg2,uint32_t,16,used as an address
@@ -1894,6 +1891,7 @@ parameter,1025c230 FontGlyphCache_draw_glyph_quad,arg2,uint32_t,11,used as an ad
 parameter,1025c4a0 FontGlyphCache_draw_glyph_quad_clipped,arg2,uint32_t,11,used as an address
 parameter,10268c10 CDispParams_dtor,machine_esi,uint32_t,11,used as an address
 parameter,10268f40 CDeferredCommand_Postpone,arg1,uint32_t,11,used as an address
+parameter,10269c30 CBaseList_RemoveI,arg1,uint32_t,11,used as an address
 parameter,10273d30 SceneRecord_bit_math_routine,arg1,uint32_t,11,used as an address
 parameter,10274070 chasmLinkAdd,arg1,uint32_t,11,used as an address
 parameter,10278a40 sqmdModelAddIllumLightInLayer,arg1,uint32_t,11,used as an address
@@ -1904,6 +1902,7 @@ parameter,10287300 sqmdDMBMaterialSave,arg1,uint32_t,11,used as an address
 parameter,10289720 sqopSystemPrint,arg1,uint32_t,11,used as an address
 parameter,1028ed70 SqsnScene_AddLight,arg1,uint32_t,11,used as an address
 parameter,102999c0 SqsdGlow_ApplyShader,arg1,uint32_t,11,used as an address
+parameter,102a2450 SqShadowVolumeDraw_in_file_sqsnShadow,arg1,uint32_t,11,used as an address
 parameter,102a5a90 sqmoMayaChannelLoad_float_math_large_routine,arg2,uint32_t,11,used as an address
 parameter,102a6970 sqimTM2LoadFile_step_ReturnZero,arg_0x8,uint32_t,11,used as an address
 parameter,102c1700 png_do_gamma,arg1,uint32_t,11,used as an address
@@ -1925,7 +1924,6 @@ parameter,10041020 YmSpecularVumElem_YmSpecularVumElem_ctor,machine_esi,uint32_t
 parameter,10041160 YmSpecularVumElem_YmSpecularVumElem_EnableEffect,machine_esi,uint32_t,10,used as an address
 parameter,100473f0 YmGenerater_MakeRefMatrix,in_ecx,uint32_t,10,used as an address
 parameter,10062900 YmSchedulerTask_YmSchedulerTask_interpret_actor_opcode,arg1,uint32_t,10,used as an address
-parameter,10064230 script_do_script_define_list_pop,machine_edi,uint32_t,10,used as an address
 parameter,10074180 YmResourceFile_fn_10074180,in_ecx,uint32_t,10,used as an address
 parameter,100751b0 cmdf_COM_TARGNPC,arg1,uint32_t,10,used as an address
 parameter,100a1dc0 recv_0x027_talknumwork2,arg3,uint32_t,10,used as an address
@@ -2013,6 +2011,7 @@ parameter,10026990 CYyIcon_Draw,machine_esi,uint32_t,9,used as an address
 parameter,10056eb0 YmSchedulerTask_fn_10056eb0,machine_esi,uint32_t,9,used as an address
 parameter,100572e0 YmSchedulerTask_YmSchedulerTask_ctor_base_a,arg1,uint32_t,9,used as an address
 parameter,1005f820 ActorColorDriveTask_OnMove,machine_esi,uint32_t,9,used as an address
+parameter,10061530 free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530,machine_esi,uint32_t,9,used as an address
 parameter,100642b0 script_parse_number_token,machine_ebx,uint32_t,9,used as an address
 parameter,10072fd0 YmResourceFile_Load_ileFiP14YmResourceFile,machine_ebp,uint32_t,9,used as an address
 parameter,100731b0 YmResourceFile_ReferenceLoad,machine_ebp,uint32_t,9,used as an address
@@ -2079,7 +2078,6 @@ parameter,101fb710 YkWndTrack_ctor,param_1,uint32_t,9,used as an address
 parameter,101fcbc0 YkWndMapMain_init_fields,param_1,uint32_t,9,used as an address
 parameter,101feab0 YkWndTrackMenu_OnInitialUpdatePrimitive,machine_edi,uint32_t,9,used as an address
 parameter,10200370 YkWndMessageReply1_OnCreate,machine_esi,uint32_t,9,used as an address
-parameter,10205500 YkWndParty_ctor,param_1,uint32_t,9,used as an address
 parameter,1020a740 YkWndSearchMenuZone_MakeListBase,arg1,uint32_t,9,used as an address
 parameter,1020ed00 YkWndSearchMain_wraps_InitBase,param_1,uint32_t,9,used as an address
 parameter,10211370 YkWndYesno_OnDecide,machine_esi,uint32_t,9,used as an address
@@ -2107,6 +2105,7 @@ parameter,10286f00 sqmdDMBShaderSave,arg1,uint32_t,9,used as an address
 parameter,10287640 sqmdDMBMatrixSave,arg1,uint32_t,9,used as an address
 parameter,1028cf60 sqmdIOWriteShadowFlags,arg1,uint32_t,9,used as an address
 parameter,10297550 sqgxDrawShadowVolume_do_sq_vec3_copy,arg2,uint32_t,9,used as an address
+parameter,1029a3a0 SqinSkinAppend_Append,param_1,uint32_t,9,used as an address
 parameter,1029b270 sqshTriStrip_ThrottledZSortUpdate,arg1,uint32_t,9,used as an address
 parameter,102a3c10 sqmoMixerMotionAddInputMotion_inner_step,param_1,uint32_t,9,used as an address
 parameter,102b2cc0 Drawable_DrawTwoPass,arg2,uint32_t,9,used as an address
@@ -2135,6 +2134,7 @@ parameter,1001d940 CYyIcon_do_Copy16Bytes,arg2,uint32_t,8,used as an address
 parameter,10020ba0 YmCameraManager_GetOwnViewCamera,arg2,uint32_t,8,used as an address
 parameter,100215c0 YmCameraManager_GetCameraPos,arg2,uint32_t,8,used as an address
 parameter,1002b140 ModelBaseDraw_ClampPointToLocalEllipse,arg1,uint32_t,8,used as an address
+parameter,10033220 Quat_NLerp,arg1,uint32_t,8,used as an address
 parameter,10034f30 Skel_do_D3DXMatrixLookAtLH,arg1,uint32_t,8,used as an address
 parameter,1003efc0 YmVuAnmElem_YmVuAnmElem_setup_frame,arg3,uint32_t,8,used as an address
 parameter,10045bb0 YmElem_VumOnMove,machine_esi,uint32_t,8,used as an address
@@ -2249,6 +2249,7 @@ parameter,102a2c20 SqPlanarShadow_DrawShadowedShape,arg1,uint32_t,8,used as an a
 parameter,102a3e20 fn_102a3e20,param_1,uint32_t,8,used as an address
 parameter,102a8890 fclose_do_mdlview_printf_to_output,arg2,uint32_t,8,used as an address
 parameter,102acd00 SqshPoints_Create_wrapper_step_Create,arg1,uint32_t,8,used as an address
+parameter,102af590 sqinCluster_Init,arg1,uint32_t,8,used as an address
 parameter,102b2cc0 Drawable_DrawTwoPass,arg1,uint32_t,8,used as an address
 parameter,102b7c10 sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a,arg1,uint32_t,8,used as an address
 parameter,102c3d5f inflateEnd,arg1,uint32_t,8,used as an address
@@ -2359,6 +2360,7 @@ parameter,10192e50 FsCSKTools_ctor,param_1,uint32_t,7,used as an address
 parameter,10198c30 FsTextColorSampleMenu_OnDrawPrimitive,machine_esi,uint32_t,7,used as an address
 parameter,1019f4a0 FsFepPalette_OnInitialUpdatePrimitive,machine_esi,uint32_t,7,used as an address
 parameter,1019f5b0 FsFepPalette_OnKeyDown,machine_esi,uint32_t,7,used as an address
+parameter,101a69f0 MacroBookOptionsMenu_format_title_once,param_1,uint32_t,7,used as an address
 parameter,101b38a0 FsTextInput_FsTextInput_ime_update_candidate_list,machine_esi,uint32_t,7,used as an address
 parameter,101b5080 TextInputFiles_ApplySetting,arg3,uint32_t,7,used as an address
 parameter,101b9980 TextInputFiles_CopyFrom,param_2,uint32_t,7,used as an address
@@ -2474,7 +2476,6 @@ parameter,100ae3f0 XiEvent_ResetActersAndGlobals,pnx_sp0_src,uint32_t,6,used as 
 parameter,100afb00 XiEvent_GetActorIndex,arg2,uint32_t,6,used as an address
 parameter,100afc80 XiEvent_CodeEnd,param_1,uint32_t,6,used as an address
 parameter,100b3500 XiEvent_CodeSetEventHideFlag,param_1,uint32_t,6,used as an address
-parameter,100b37d0 XiEvent_XiEvent_begin_frame_stack,param_1,uint32_t,6,used as an address
 parameter,100c3990 XiLiftActor_ctor,param_1,uint32_t,6,used as an address
 parameter,100c42f0 XiModelActor_XiModelActor_release_resources,machine_esi,uint32_t,6,used as an address
 parameter,100c4410 XiModelActor_XiModelActor_load_model,pnx_sp0_src,uint32_t,6,used as an address
@@ -2559,6 +2560,7 @@ parameter,101eaec0 YkWndFriendMain_YkWndFriendMain_GetFFxiInfo,arg1,uint32_t,6,u
 parameter,101f6720 YkWndList_YkWndList_PrintHelp,machine_esi,uint32_t,6,used as an address
 parameter,101fb2c0 YkWndMapMain_click_and_close,param_1,uint32_t,6,used as an address
 parameter,101fe930 YkWndTrackMenu_reset_list,machine_esi,uint32_t,6,used as an address
+parameter,10200b60 YkWndMessageList_ctor,param_1,uint32_t,6,used as an address
 parameter,10201ff0 YkPartyListBase_DrawLeader,arg4,uint32_t,6,used as an address
 parameter,102064f0 YkWndPasswd_OnDestroyPrimitive,machine_esi,uint32_t,6,used as an address
 parameter,10207510 YkWndItemCtrlPlnt_OnKey,arg4,uint32_t,6,used as an address
@@ -2585,7 +2587,6 @@ parameter,10252480 StMemWindowProcess_inner_step,arg1,uint32_t,6,used as an addr
 parameter,10252ec0 StTrigger_FindIndexAtLeast,arg1,uint32_t,6,used as an address
 parameter,102530e0 StTrigger_BuildFromFXT,arg3,uint32_t,6,used as an address
 parameter,10253970 XiPng_ctor_alt,param_1,uint32_t,6,used as an address
-parameter,10257b40 file_buffer_release_data,param_1,uint32_t,6,used as an address
 parameter,1025d690 FontGlyphCache_tile_rect,arg3,uint32_t,6,used as an address
 parameter,10262390 CEnumMediaTypes_Skip,in_fs_base,uint32_t,6,used as an address
 parameter,10262cd0 CBasePin_ConnectionMediaType,in_fs_base,uint32_t,6,used as an address
@@ -2595,7 +2596,6 @@ parameter,10265500 CMemAllocator_Alloc,in_fs_base,uint32_t,6,used as an address
 parameter,10265710 AMovieSetupRegisterFilter,pnx_sp0_src,uint32_t,6,used as an address
 parameter,10266bc0 CBaseDispatch_GetTypeInfo,arg1,uint32_t,6,used as an address
 parameter,10268c80 CDeferredCommand_ctor,machine_esi,uint32_t,6,used as an address
-parameter,10269eb0 CBaseList_AddAfter_list,machine_ebx,uint32_t,6,used as an address
 parameter,10269f90 CBaseList_AddBefore_list,machine_ebx,uint32_t,6,used as an address
 parameter,10273e40 chasmNodeAdd,param_1,uint32_t,6,used as an address
 parameter,10278810 SqmdModel_LinkShape,arg3,uint32_t,6,used as an address
@@ -2610,6 +2610,7 @@ parameter,10289d10 sqopSystemLoad_step_sqop_read_u32,arg1,uint32_t,6,used as an 
 parameter,10289e40 sqopSystemBuild_step_ReadBlock,arg1,uint32_t,6,used as an address
 parameter,10289ec0 sqopOpcodeGet,arg1,uint32_t,6,used as an address
 parameter,1028ce40 sqmdIOFindShapeForSkin,arg1,uint32_t,6,used as an address
+parameter,1028ced0 sqmdIOFindSkeletonForSkin,arg1,uint32_t,6,used as an address
 parameter,1028da40 SqBounds_ComputeBounds,arg1,uint32_t,6,used as an address
 parameter,1028e9a0 SqsnScene_float_math_large_routine,arg2,uint32_t,6,used as an address
 parameter,1028f010 SqsnScene_in_file_sqsnScene,arg1,uint32_t,6,used as an address
@@ -2787,6 +2788,7 @@ parameter,101ade80 FsTextInput_SetName,param_1,uint32_t,5,used as an address
 parameter,101adec0 TextInputFiles_ShortcutSet,param_1,uint32_t,5,used as an address
 parameter,101b4910 FsTextInput_getCandidateList_step_convertPhrase,arg1,uint32_t,5,used as an address
 parameter,101b56d0 FsTextInput_FsTextInput_getCandidateList,param_1,uint32_t,5,used as an address
+parameter,101b5800 FsTextInput_FsTextInput_closeCommandline,param_1,uint32_t,5,used as an address
 parameter,101c59b0 TextInputFiles_AllocEntries,machine_esi,uint32_t,5,used as an address
 parameter,101d0210 YkJpeg_YkJpeg_EncodeBlock,arg1,uint32_t,5,used as an address
 parameter,101d2ff0 YkMyroom_YkMyroom_CreateDoorActor,machine_esi,uint32_t,5,used as an address
@@ -2843,10 +2845,12 @@ parameter,102304e0 MenuPanelsSubD_do_SetCursor_inner_step,param_1,uint32_t,5,use
 parameter,10231ec0 MenuPanelsSubD_do_free_buffers_a_inner_step,machine_esi,uint32_t,5,used as an address
 parameter,10234540 KaListBox_KaListBox_do_GetItemDataMenber,machine_edi,uint32_t,5,used as an address
 parameter,102386b0 NameGen,arg4,uint32_t,5,used as an address
+parameter,10245db0 sound_stream_thread_stop,arg1,uint32_t,5,used as an address
 parameter,1024d630 StAvatar_Unload,arg1,uint32_t,5,used as an address
 parameter,1024dd30 StAvatar_UpdateInput,arg1,uint32_t,5,used as an address
 parameter,102504f0 StAvatarFini,arg1,uint32_t,5,used as an address
 parameter,10251430 StAvatar_ComputeRatioValue,arg1,uint32_t,5,used as an address
+parameter,10252be0 StModelItem_do_GetItemKind2,arg1,uint32_t,5,used as an address
 parameter,10257400 DmsgText_swap_header_endian,arg1,uint32_t,5,used as an address
 parameter,102599b0 DmsgText_ComposeTextA,arg1,uint32_t,5,used as an address
 parameter,1025bfd0 XiAtelMess_fn_1025bfd0,arg1,uint32_t,5,used as an address
@@ -2877,6 +2881,7 @@ parameter,1027a8c0 SqBoneTransform_ComputeTransform_shared_step,arg1,uint32_t,5,
 parameter,1027c000 sqskIOSaveFile_in_file_sqskSkeleton,arg1,uint32_t,5,used as an address
 parameter,1027cc90 sqskSkeleton_CountAnimChannels,param_1,uint32_t,5,used as an address
 parameter,1027e8f0 SqMatrixConnect_do_sqmoMotionDispatchByType,arg1,uint32_t,5,used as an address
+parameter,10285fb0 sqmdDMBWordSave,pnx_sp0_src,uint32_t,5,used as an address
 parameter,1028c430 sqmdIOWriteTextures,arg1,uint32_t,5,used as an address
 parameter,1028c560 sqmdIOWriteShaders,arg1,uint32_t,5,used as an address
 parameter,1028e080 SqSnapRef_do_ComputeTransform,arg2,uint32_t,5,used as an address
@@ -2889,6 +2894,7 @@ parameter,102a96e0 sqVtxPrint,arg1,uint32_t,5,used as an address
 parameter,102aa670 sqshTriStripCalcVertexNormals,pnx_sp0_src,uint32_t,5,used as an address
 parameter,102b14d0 sqinIOPrintClusters,pnx_sp0_src,uint32_t,5,used as an address
 parameter,102b2a30 sqsdAmbientMapNew_step_Init,param_1,uint32_t,5,used as an address
+parameter,102b3840 game_do_sqgxShapeBegin,param_2,uint32_t,5,used as an address
 parameter,102bce4a png_read_init_2,arg1,uint32_t,5,used as an address
 parameter,102be297 png_set_background,arg2,uint32_t,5,used as an address
 parameter,102c558a png_handle_sPLT,arg1,uint32_t,5,used as an address
@@ -2997,6 +3003,7 @@ parameter,100b9100 XiEvent_CodeSetOwnRenderFlags3,param_1,uint32_t,4,used as an 
 parameter,100bd820 XiEvent_GetSingleton_step_ClearListHeader,param_1,uint32_t,4,used as an address
 parameter,100bf3e0 XiAtelMess_XiAtelMess_MesDecode_step_ctor_a,arg1,uint32_t,4,used as an address
 parameter,100c0500 XiAtelMess_XiAtelMess_MesDecode_step_ctor,arg1,uint32_t,4,used as an address
+parameter,100c3290 XiAtelMess_list_remove,arg1,uint32_t,4,used as an address
 parameter,100c41f0 XiModelActor_ctor_iP10XiAtelBuff,param_1,uint32_t,4,used as an address
 parameter,100c4290 XiModelActor_SetModel,param_2,uint32_t,4,used as an address
 parameter,100c46b0 XiModelActor_XiModelActor_find_model_resource,arg1,uint32_t,4,used as an address
@@ -3051,7 +3058,6 @@ parameter,10115bb0 ntTcpDLLRequestQueryWorldList,arg1,uint32_t,4,used as an addr
 parameter,10115c30 ntTcpDLLRequestRenameChr,arg1,uint32_t,4,used as an address
 parameter,10115cc0 ntTcpDLLRequestMoveGMChr,arg1,uint32_t,4,used as an address
 parameter,10118170 CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol,machine_esi,uint32_t,4,used as an address
-parameter,10118900 CTkMenuCtrlData_GetButtonLocate,arg1,uint32_t,4,used as an address
 parameter,10118cb0 CTkMenuCtrlData_IsOnButton,arg1,uint32_t,4,used as an address
 parameter,1011bbd0 font_draw_letter,arg2,uint32_t,4,used as an address
 parameter,1011fc80 YmMenuShape_ExtraDraw,machine_esi,uint32_t,4,used as an address
@@ -3121,6 +3127,7 @@ parameter,101ca180 YkCommon_DrawTruncated,arg3,uint32_t,4,used as an address
 parameter,101cc720 diary_entry_read,machine_esi,uint32_t,4,used as an address
 parameter,101ccec0 YkFurniture_YkFurniture_Move_step_compute,arg1,uint32_t,4,used as an address
 parameter,101ccec0 YkFurniture_YkFurniture_Move_step_compute,arg3,uint32_t,4,used as an address
+parameter,101d4080 YkMyroom_SetCamera,arg1,uint32_t,4,used as an address
 parameter,101d6be0 YkMyroom_ctor_step_ClearWords,param_1,uint32_t,4,used as an address
 parameter,101d7490 PriceYnCallBack_do_format_number_with_separators,arg1,uint32_t,4,used as an address
 parameter,101d8930 YkWndItemCtrlAuction_YkWndItemCtrlAuction_set_list_item_for_bid,arg1,uint32_t,4,used as an address
@@ -3229,8 +3236,6 @@ parameter,10274760 SqVec_do_Dot,arg1,uint32_t,4,used as an address
 parameter,10274760 SqVec_do_Dot,arg2,uint32_t,4,used as an address
 parameter,10274810 SqVec_do_Sub,arg1,uint32_t,4,used as an address
 parameter,10274810 SqVec_do_Sub,arg2,uint32_t,4,used as an address
-parameter,10274d40 StAvatarGetMonolith_shared_step,param_1,uint32_t,4,used as an address
-parameter,10274d40 StAvatarGetMonolith_shared_step,param_2,uint32_t,4,used as an address
 parameter,10274e00 SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone_inner_step,arg1,uint32_t,4,used as an address
 parameter,10274e00 SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone_inner_step,arg2,uint32_t,4,used as an address
 parameter,10276110 sqMemFree,arg1,uint32_t,4,used as an address
@@ -3247,6 +3252,8 @@ parameter,102851e0 sqmoBuildFrameChannel,pnx_sp0_src,uint32_t,4,used as an addre
 parameter,102867c0 sqmdDMBMatrixArraySave,pnx_sp0_src,uint32_t,4,used as an address
 parameter,10286b90 sqmdDMBTextureSave,arg1,uint32_t,4,used as an address
 parameter,10288970 sqmdDMBResolveShaders,arg1,uint32_t,4,used as an address
+parameter,1028c510 sqmdIOWriteTextures_step_GetItemKind1,arg1,uint32_t,4,used as an address
+parameter,1028d050 sqmdIOWriteSnap,arg1,uint32_t,4,used as an address
 parameter,1028f3e0 SqsnScene_ShadowAddMember,arg1,uint32_t,4,used as an address
 parameter,1028f510 SqsnScene_do_SetCurrentIndex,arg2,uint32_t,4,used as an address
 parameter,102915e0 SqQuat_QuatFromEuler_wrapper,param_2,uint32_t,4,used as an address
@@ -3274,6 +3281,7 @@ parameter,102ba7c0 game_in_file_sqshIndex_shared_step_step_sqshUtil_WeldVertices
 parameter,102c3266 png_do_packswap,arg1,uint32_t,4,used as an address
 parameter,102c35cd png_zalloc,arg1,uint32_t,4,used as an address
 parameter,102c3afb png_info_destroy,arg1,uint32_t,4,used as an address
+parameter,102c43fc png_malloc,arg1,uint32_t,4,used as an address
 parameter,102c44bf png_malloc_warn,arg1,uint32_t,4,used as an address
 parameter,102c453c png_get_uint_32,param_1,uint32_t,4,used as an address
 parameter,102c455f png_get_int_32,arg1,uint32_t,4,used as an address
@@ -3460,12 +3468,12 @@ parameter,100b6980 XiEvent_CodeSetStatusEvent45,param_1,uint32_t,3,used as an ad
 parameter,100b6a00 XiEvent_CodeSetStatusEvent9,param_1,uint32_t,3,used as an address
 parameter,100b6a30 XiEvent_CodeSetStatusEvent46,param_1,uint32_t,3,used as an address
 parameter,100b9c70 XiEvent_CodeClearEventNpc,param_1,uint32_t,3,used as an address
-parameter,100bab20 XiEvent_XiEvent_actor_is_registered,param_1,uint32_t,3,used as an address
 parameter,100bdad0 XiAtelMess_FieldSep,arg2,uint32_t,3,used as an address
 parameter,100bdb80 XiAtelMess_MesDecode_step_ctor_shared_step,arg3,uint32_t,3,used as an address
 parameter,100bdbe0 XiAtelMess_MesDecode_step_ctor_shared_step_c,arg3,uint32_t,3,used as an address
 parameter,100bdc50 XiAtelMess_format_braced,arg1,uint32_t,3,used as an address
 parameter,100c04a0 XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance,arg1,uint32_t,3,used as an address
+parameter,100c3260 XiAtelMess_list_append,arg1,uint32_t,3,used as an address
 parameter,100c41b0 XiModelActor_ctor_P10YmResource,param_1,uint32_t,3,used as an address
 parameter,100c4b00 XiModelActor_CopyRectFromSlot,machine_esi,uint32_t,3,used as an address
 parameter,100c52a0 CXiSkeletonActor_Constructor_1Arg,in_esi,uint32_t,3,used as an address
@@ -3630,7 +3638,6 @@ parameter,101b9a10 FsUserData_save,machine_ebx,uint32_t,3,used as an address
 parameter,101ba5d0 FsWordCategory_FsWordCategory_parse_eng_entries,arg1,uint32_t,3,used as an address
 parameter,101ba830 FsWordCategory_FsWordCategory_load_entries,pnx_sp0_src,uint32_t,3,used as an address
 parameter,101be6c0 TextInputFiles_FillSizeAndThreeDates,arg2,uint32_t,3,used as an address
-parameter,101c5b30 XiAtelMess_do_FileMngFindFileNumKind1,machine_esi,uint32_t,3,used as an address
 parameter,101c6ff0 album_photo_delete_files,pnx_sp0_src,uint32_t,3,used as an address
 parameter,101c73d0 album_photo_write_and_remove_old,machine_edi,uint32_t,3,used as an address
 parameter,101c8ef0 player_name_normalize_case,arg1,uint32_t,3,used as an address
@@ -3803,10 +3810,12 @@ parameter,10297550 sqgxDrawShadowVolume_do_sq_vec3_copy,arg4,uint32_t,3,used as 
 parameter,102988f0 SqimImage_in_file_sqimImage,pnx_sp0_src,uint32_t,3,used as an address
 parameter,10299270 sqsdSampling_BakeOntoShape,arg_0x4,uint32_t,3,used as an address
 parameter,102993d0 SqsdAniso_DrawPasses,pnx_sp0_src,uint32_t,3,used as an address
+parameter,10299f00 sqshCurvesNew,pnx_sp0_src,uint32_t,3,used as an address
 parameter,1029b640 sqgxDlistEnd,pnx_sp0_src,uint32_t,3,used as an address
 parameter,1029cc00 sqSQORead,arg2,uint32_t,3,used as an address
 parameter,102a1ee0 sqsdShaderNewByType,arg1,uint32_t,3,used as an address
 parameter,102a2c20 SqPlanarShadow_DrawShadowedShape,arg2,uint32_t,3,used as an address
+parameter,102a4040 fn_102a4040,param_1,uint32_t,3,used as an address
 parameter,102a49a0 sqmoMayaChannelPrint,pnx_sp0_src,uint32_t,3,used as an address
 parameter,102a53a0 sqmoMayaChannelLoad_step_sqIOReadItems,in_edi,uint32_t,3,used as an address
 parameter,102a63e0 sqimTM2LoadFile_inner_step,arg2,uint32_t,3,used as an address
@@ -3943,6 +3952,7 @@ parameter,1002b6e0 CXiSkeletonActor_DrawModel,arg6,uint32_t,2,used as an address
 parameter,1002ce20 CYyOs2VtxBuffer_CYyOs2VtxBuffer_OnMove_step_AllocObject_a,pnx_sp0_src,uint32_t,2,used as an address
 parameter,1002d310 CYyOs2VtxBuffer_CYyOs2VtxBuffer_OnMove_inner_step,in_ecx,uint32_t,2,used as an address
 parameter,1002d860 YmScheduler_fn_1002d860,machine_esi,uint32_t,2,used as an address
+parameter,10033220 Quat_NLerp,pnx_sp0_src,uint32_t,2,used as an address
 parameter,10033800 Model_BeginOffscreenPass,arg1,uint32_t,2,used as an address
 parameter,10034620 Skel_LoadBoneRotTrans,pnx_sp0_src,uint32_t,2,used as an address
 parameter,100347d0 skeleton_pose_compose,pnx_sp0_src,uint32_t,2,used as an address
@@ -3976,7 +3986,6 @@ parameter,10047590 CMoSkeletonElem_UpdateBoneTransform,pnx_sp0_src,uint32_t,2,us
 parameter,10047960 YmSkeletonElem_ctor,arg2,uint32_t,2,used as an address
 parameter,10048000 YmGenerater_dtor,pnx_sp0_src,uint32_t,2,used as an address
 parameter,100496f0 Idle_11YmGeneraterFP6YmElem_native,pnx_sp0_src,uint32_t,2,used as an address
-parameter,10052e20 YmDistVumElem_YmDistVumElem_ctor,param_1,uint32_t,2,used as an address
 parameter,10055040 XiZone_open_by_dvd_pos_load_step_dtor,arg1,uint32_t,2,used as an address
 parameter,10055b90 ease_do_Start,pnx_sp0_src,uint32_t,2,used as an address
 parameter,10056ce0 Scheduler_CreateTask,arg1,uint32_t,2,used as an address
@@ -4004,7 +4013,6 @@ parameter,10073430 MeshResourceMng_ResolveTree,machine_ebx,uint32_t,2,used as an
 parameter,10073cd0 YmResourceFile_ReferenceRead_ileFiP14YmResourceFilePF,arg1,uint32_t,2,used as an address
 parameter,10073d80 ResourceIter_FindOrStartTask,arg1,uint32_t,2,used as an address
 parameter,10073ff0 YmResourceFile_do_ReferenceRead_ileFiP14YmResourceFilePF,arg1,uint32_t,2,used as an address
-parameter,10074220 YmResourceFile_do_FindFile,arg1,uint32_t,2,used as an address
 parameter,10074790 YmTask_ctor_P12YmParentTask,param_1,uint32_t,2,used as an address
 parameter,10074e60 CMoDX_get_ot_by_priority_step_CreateElemMcb,arg1,uint32_t,2,used as an address
 parameter,10076ff0 getNounFromPronoun,arg1,uint32_t,2,used as an address
@@ -4022,7 +4030,6 @@ parameter,10083a10 XiActor_XiActor_world_to_screen_with_offset,arg1,uint32_t,2,u
 parameter,10083b40 CXiActor_FindNearestLowerInView,arg1,uint32_t,2,used as an address
 parameter,10083d00 CXiActor_FindNearestHigherInView,arg1,uint32_t,2,used as an address
 parameter,10084500 XiActor_GetGraphSize,param_1,uint32_t,2,used as an address
-parameter,100846b0 XiActor_GetMou4,param_1,uint32_t,2,used as an address
 parameter,10084720 XiActor_CXiActor_GetModelByte1DB,param_1,uint32_t,2,used as an address
 parameter,10084980 XiActor_SetModelSize,param_1,uint32_t,2,used as an address
 parameter,10084a10 XiActor_GetRenderFlags4_Bit1,param_1,uint32_t,2,used as an address
@@ -4215,7 +4222,6 @@ parameter,10128680 CTkMsgWinData_MallocLine,arg1,uint32_t,2,used as an address
 parameter,10128830 CTkMsgWinData_fn_10128830,arg3,uint32_t,2,used as an address
 parameter,10128950 CTkMsgWinData_fn_10128950,arg3,uint32_t,2,used as an address
 parameter,10128ce0 CTkMsgWinData_AddLogString,pnx_sp0_src,uint32_t,2,used as an address
-parameter,1012aed0 menu_actionm1_fn_1012aed0,arg1,uint32_t,2,used as an address
 parameter,1012dd70 CTkDbAccount__displayLine,arg2,uint32_t,2,used as an address
 parameter,1012e1a0 YkWndItemCtrlDelivery_DispFilter,arg1,uint32_t,2,used as an address
 parameter,1012eff0 CTkDelivery_RequestEnterDeliveryMode,machine_esi,uint32_t,2,used as an address
@@ -4259,6 +4265,7 @@ parameter,1014e220 menu_query_fn_1014e220,machine_esi,uint32_t,2,used as an addr
 parameter,1014f080 CTkStringDlg_OnDrawPrimitive,pnx_sp0_src,uint32_t,2,used as an address
 parameter,10150610 CTkTarget_get_name_color_step_GetPositionIfValid,pnx_sp0_src,uint32_t,2,used as an address
 parameter,10150fb0 YkWndItemCtrlTrade_TradeCallBack,arg2,uint32_t,2,used as an address
+parameter,10151100 CTkTrade_dtor,param_1,uint32_t,2,used as an address
 parameter,101513d0 CTkTrade_OnDrawPrimitive,pnx_sp0_src,uint32_t,2,used as an address
 parameter,101515e0 CTkTrade_OnKeyDown,pnx_sp0_src,uint32_t,2,used as an address
 parameter,10152100 CTkTrade_ShowInvalidTargetMessage,arg1,uint32_t,2,used as an address
@@ -4341,6 +4348,7 @@ parameter,101a2480 TextInputFiles_ParseWaitCommand,arg2,uint32_t,2,used as an ad
 parameter,101a2480 TextInputFiles_ParseWaitCommand,arg3,uint32_t,2,used as an address
 parameter,101a25d0 FsMacroContainer_setMacro,param_1,uint32_t,2,used as an address
 parameter,101a3b20 FsMPaletteOneMenu_OnDrawPrimitive,pnx_sp0_src,uint32_t,2,used as an address
+parameter,101a6610 menu_mcrselop_fn_101a6610,arg1,uint32_t,2,used as an address
 parameter,101a7040 equip_window_OnInitialUpdatePrimitive_step_GetButtonLocate,arg1,uint32_t,2,used as an address
 parameter,101a7df0 EquipSetMenuSubA_do_player_can_use_item_gate,pnx_sp0_src,uint32_t,2,used as an address
 parameter,101a83c0 MacroBookOptionsMenu_wraps_BuildSlotLinks,param_1,uint32_t,2,used as an address
@@ -4367,6 +4375,7 @@ parameter,101ccba0 diary_entry_delete,pnx_sp0_src,uint32_t,2,used as an address
 parameter,101ccc90 diary_do_forward_for_album_photo_make_filenames,machine_ebx,uint32_t,2,used as an address
 parameter,101d0ea0 screenshot_make_filename,pnx_sp0_src,uint32_t,2,used as an address
 parameter,101d39e0 YkMyroom_OpenFurniture,param_1,uint32_t,2,used as an address
+parameter,101d4080 YkMyroom_SetCamera,pnx_sp0_src,uint32_t,2,used as an address
 parameter,101d4500 YkMyroom_LookAtFurniture,pnx_sp0_src,uint32_t,2,used as an address
 parameter,101d4760 YkMyroom_YkMyroom_move_selected_furniture,pnx_sp0_src,uint32_t,2,used as an address
 parameter,101d5410 YkMyroom_YkMyroom_CheckMogTimer,pnx_sp0_src,uint32_t,2,used as an address
@@ -4486,7 +4495,6 @@ parameter,1023c000 CIwLicenceMenu_OnDrawPrimitive_shared_step,pnx_sp0_src,uint32
 parameter,1023c0d0 CIwYesNoMenu_DrawMessageText,arg2,uint32_t,2,used as an address
 parameter,1023f280 CIwHnWarning_OnDrawPrimitive,machine_esi,uint32_t,2,used as an address
 parameter,1023f560 CIwHnYesNo_OnDrawPrimitive,pnx_sp0_src,uint32_t,2,used as an address
-parameter,1023f990 CIwHnName_dtor,machine_esi,uint32_t,2,used as an address
 parameter,102441e0 YkZip_ctor,pnx_sp0_src,uint32_t,2,used as an address
 parameter,1024b850 sound_command_start_bgm_stream,arg1,uint32_t,2,used as an address
 parameter,1024b940 sound_command_set_master_volume,arg1,uint32_t,2,used as an address
@@ -4506,7 +4514,6 @@ parameter,10253e90 XiPng_read_header,arg2,uint32_t,2,used as an address
 parameter,10254b90 png_bit_math_small_b,param_1,uint32_t,2,used as an address
 parameter,102555e0 game_do_std_do_std_Xran_b_shared_step,machine_esi,uint32_t,2,used as an address
 parameter,10257510 DmsgText_GetEntryPtr,arg1,uint32_t,2,used as an address
-parameter,10257ca0 DmsgText_GetRowInfo,arg1,uint32_t,2,used as an address
 parameter,10258450 DmsgText_ExpandFormCodes,arg4,uint32_t,2,used as an address
 parameter,10259650 XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_b,machine_ebp,uint32_t,2,used as an address
 parameter,102596e0 XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_a,arg3,uint32_t,2,used as an address
@@ -4573,7 +4580,6 @@ parameter,10269250 CCmdQueue_New,pnx_sp0_src,uint32_t,2,used as an address
 parameter,10269710 CCmdQueue_GetDueCommand,pnx_sp0_src,uint32_t,2,used as an address
 parameter,10269890 CCmdQueue_GetCommandDueFor,arg3,uint32_t,2,used as an address
 parameter,10269890 CCmdQueue_GetCommandDueFor,pnx_sp0_src,uint32_t,2,used as an address
-parameter,10269eb0 CBaseList_AddAfter_list,arg2,uint32_t,2,used as an address
 parameter,10269f90 CBaseList_AddBefore_list,arg2,uint32_t,2,used as an address
 parameter,1026cf0d nt_do_perror_fragment,arg1,uint32_t,2,used as an address
 parameter,1026d32b nt_tcp_wait_network_events,pnx_sp0_src,uint32_t,2,used as an address
@@ -4607,6 +4613,7 @@ parameter,10294720 sqmoFrameChannelLoad,pnx_sp0_src,uint32_t,2,used as an addres
 parameter,10294fb0 game_do_vec4_copy,arg1,uint32_t,2,used as an address
 parameter,102958d0 sqmoKeyChannelPrint,pnx_sp0_src,uint32_t,2,used as an address
 parameter,10297340 sqgxShapeBegin_step_M4fTranspose_a,pnx_sp0_src,uint32_t,2,used as an address
+parameter,10299c50 sqshTriStripNew,pnx_sp0_src,uint32_t,2,used as an address
 parameter,10299d80 SqshBuild_Read,arg_0x8,uint32_t,2,used as an address
 parameter,1029af40 sqskBuildBinary,pnx_sp0_src,uint32_t,2,used as an address
 parameter,1029d3e0 sqmdParseTextureTag,arg1,uint32_t,2,used as an address
@@ -4919,7 +4926,7 @@ parameter,100089d0 DirectInput_PollMouse,in_df,uintptr_t,1,passed on or copied a
 parameter,10008ab0 DirectInput_do_wcsstr,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10008d90 XInput_ProbeDll,in_df,uint32_t,1,passed on or copied as one
 parameter,10008d90 XInput_ProbeDll,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10009120 KO_MapLocation_dtor,in_edx,uint32_t,1,passed on or copied as one
+parameter,10009100 KO_MapLocation_fn_10009100,param_1,uint32_t,1,used as an address
 parameter,10009120 KO_MapLocation_dtor,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100091b0 KO_MapLocation_fn_100091b0,in_df,uint32_t,1,passed on or copied as one
 parameter,100091b0 KO_MapLocation_fn_100091b0,pnx_sp0_src,uint32_t,1,used as an address
@@ -5021,8 +5028,6 @@ parameter,1000cdf0 KO_BgDmaSend,in_ebx,uint32_t,1,passed on or copied as one
 parameter,1000cdf0 KO_BgDmaSend,in_esi,uint32_t,1,passed on or copied as one
 parameter,1000cdf0 KO_BgDmaSend,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1000cf20 KO_MapLocation_fn_1000cf20,in_esi,uint32_t,1,passed on or copied as one
-parameter,1000cff0 CAcc_ctor_alt,in_edx,uint32_t,1,passed on or copied as one
-parameter,1000cff0 CAcc_ctor_alt,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1000d980 fn_1000d980,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1000da80 fn_1000da80,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,1000de20 fn_1000de20,pnx_sp0_src,uint32_t,1,used as an address
@@ -5113,7 +5118,6 @@ parameter,100150d0 YmDB_set_camera_from_manager,pnx_sp0_src,uint32_t,1,used as a
 parameter,10015120 YmDB_SetCamera_PA4_f,in_esi,uint32_t,1,used as an address
 parameter,10015120 YmDB_SetCamera_PA4_f,param_2,uint32_t,1,passed on or copied as one
 parameter,10015120 YmDB_SetCamera_PA4_f,pnx_sp0_src,uint32_t,1,used as an address
-parameter,100151a0 YmDB_SetCamera_P15YmCameraManager,arg1,uintptr_t,1,passed on or copied as one
 parameter,100151a0 YmDB_SetCamera_P15YmCameraManager,in_ebx,uint32_t,1,passed on or copied as one
 parameter,100151f0 camera_manager_set_view_matrix,in_df,uint32_t,1,passed on or copied as one
 parameter,100151f0 camera_manager_set_view_matrix,pnx_sp0_src,uint32_t,1,used as an address
@@ -5207,9 +5211,8 @@ parameter,10018a50 load_screens_subtitles_menu,in_esi,uint32_t,1,passed on or co
 parameter,10018a50 load_screens_subtitles_menu,in_fswx,uint32_t,1,passed on or copied as one
 parameter,10018a50 load_screens_subtitles_menu,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10018ae0 OpeningSubtitleSubA_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
-parameter,10018b00 OpeningSubtitleSubA_wraps_ReleaseChain,in_edi,uint32_t,1,passed on or copied as one
-parameter,10018b00 OpeningSubtitleSubA_wraps_ReleaseChain,in_esi,uint32_t,1,passed on or copied as one
-parameter,10018b00 OpeningSubtitleSubA_wraps_ReleaseChain,pnx_sp0_src,uint32_t,1,used as an address
+parameter,10018b00 OpeningSubtitleSubA_wraps_ReleaseChain,in_edi,uintptr_t,1,passed on or copied as one
+parameter,10018b00 OpeningSubtitleSubA_wraps_ReleaseChain,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10018b50 OpeningSubtitle_UpdateRangeEntries,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10018b50 OpeningSubtitle_UpdateRangeEntries,in_ebx,uint32_t,1,passed on or copied as one
 parameter,10018b50 OpeningSubtitle_UpdateRangeEntries,in_edi,uint32_t,1,passed on or copied as one
@@ -5320,7 +5323,8 @@ parameter,1001e000 YmScheduler_fn_1001e000,pnx_sp0_src,uint32_t,1,used as an add
 parameter,1001e0a0 TexObj_Upload_inner_step,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1001e320 YmCameraManager_YmCameraManager_copy_position_if_far,arg1,uint32_t,1,passed on or copied as one
 parameter,1001e320 YmCameraManager_YmCameraManager_copy_position_if_far,pnx_sp0_src,uint32_t,1,used as an address
-parameter,1001e380 YmCameraManager_YmCameraManager_read_members,arg1,uintptr_t,1,passed on or copied as one
+parameter,1001e380 YmCameraManager_YmCameraManager_read_members,arg1,uint32_t,1,used as an address
+parameter,1001e380 YmCameraManager_YmCameraManager_read_members,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1001e3f0 YmCameraManager_YmCameraManager_call_helper,arg,uintptr_t,1,passed on or copied as one
 parameter,1001e4f0 CYyCamMng2_Reset,in_edx,uint32_t,1,passed on or copied as one
 parameter,1001e4f0 CYyCamMng2_Reset,pnx_sp0_src,uint32_t,1,used as an address
@@ -5347,14 +5351,17 @@ parameter,1001ecb0 YmCameraManager_CloseUp,pnx_sp0_src,uint32_t,1,used as an add
 parameter,1001ed40 YmCameraManager_YmCameraManager_rotate_view_x,in_esi,uint32_t,1,passed on or copied as one
 parameter,1001edf0 YmCameraManager_YmCameraManager_set_position_xyz,in_esi,uint32_t,1,passed on or copied as one
 parameter,1001edf0 YmCameraManager_YmCameraManager_set_position_xyz,pnx_sp0_src,uint32_t,1,used as an address
+parameter,1001ee60 YmCameraManager_Follow,in_ebp,uint32_t,1,passed on or copied as one
 parameter,1001ee60 YmCameraManager_Follow,in_edi,uint32_t,1,passed on or copied as one
 parameter,1001ee60 YmCameraManager_Follow,in_fswx,uint32_t,1,passed on or copied as one
+parameter,1001ee60 YmCameraManager_Follow,machine_ebp,uint32_t,1,passed on or copied as one
 parameter,10020ba0 YmCameraManager_GetOwnViewCamera,in_eax,uint32_t,1,passed on or copied as one
 parameter,10020ba0 YmCameraManager_GetOwnViewCamera,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10020ba0 YmCameraManager_GetOwnViewCamera,machine_ebp,uint32_t,1,passed on or copied as one
-parameter,10021110 YmCameraManager_SetEye_P7XiActor,arg1,uintptr_t,1,passed on or copied as one
-parameter,10021110 YmCameraManager_SetEye_P7XiActor,in_edi,uintptr_t,1,passed on or copied as one
-parameter,10021110 YmCameraManager_SetEye_P7XiActor,in_fswx,uint32_t,1,passed on or copied as one
+parameter,10021110 YmCameraManager_SetEye_P7XiActor,arg1,uint32_t,1,passed on or copied as one
+parameter,10021110 YmCameraManager_SetEye_P7XiActor,in_ebp,uint32_t,1,passed on or copied as one
+parameter,10021110 YmCameraManager_SetEye_P7XiActor,in_edi,uint32_t,1,passed on or copied as one
+parameter,10021110 YmCameraManager_SetEye_P7XiActor,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10021280 YmCameraManager_GetDefaultCamera,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10021280 YmCameraManager_GetDefaultCamera,in_esi,uint32_t,1,passed on or copied as one
 parameter,10021280 YmCameraManager_GetDefaultCamera,pnx_sp0_src,uint32_t,1,used as an address
@@ -5363,9 +5370,10 @@ parameter,100213e0 YmCameraManager_YmCameraManager_rotate_view_y,pnx_sp0_src,uin
 parameter,10021470 YmCameraManager_YmCameraManager_rotate_view_z,arg1,uint32_t,1,used as an address
 parameter,10021470 YmCameraManager_YmCameraManager_rotate_view_z,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10021500 YmCameraManager_YmCameraManager_call_helper_b,arg0,uintptr_t,1,passed on or copied as one
-parameter,10021520 YmCameraManager_YmCameraManager_move_toward_target,arg1,uintptr_t,1,passed on or copied as one
-parameter,10021520 YmCameraManager_YmCameraManager_move_toward_target,in_edi,uintptr_t,1,passed on or copied as one
-parameter,10021520 YmCameraManager_YmCameraManager_move_toward_target,in_esi,uintptr_t,1,passed on or copied as one
+parameter,10021520 YmCameraManager_YmCameraManager_move_toward_target,arg1,uint32_t,1,passed on or copied as one
+parameter,10021520 YmCameraManager_YmCameraManager_move_toward_target,in_edi,uint32_t,1,passed on or copied as one
+parameter,10021520 YmCameraManager_YmCameraManager_move_toward_target,in_esi,uint32_t,1,passed on or copied as one
+parameter,10021520 YmCameraManager_YmCameraManager_move_toward_target,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100215c0 YmCameraManager_GetCameraPos,arg1,uint32_t,1,used as an address
 parameter,10021680 Camera_PlaceRelativeToActor,in_ebx,uint32_t,1,passed on or copied as one
 parameter,10021680 Camera_PlaceRelativeToActor,in_edi,uint32_t,1,passed on or copied as one
@@ -5373,7 +5381,6 @@ parameter,10021680 Camera_PlaceRelativeToActor,in_edx,uint32_t,1,passed on or co
 parameter,10021680 Camera_PlaceRelativeToActor,in_esi,uint32_t,1,passed on or copied as one
 parameter,10021680 Camera_PlaceRelativeToActor,in_fswx,uint32_t,1,passed on or copied as one
 parameter,10021680 Camera_PlaceRelativeToActor,machine_ebx,uint32_t,1,passed on or copied as one
-parameter,10021c10 YmCameraManager_MakeMatrix,in_ebx,uint32_t,1,passed on or copied as one
 parameter,10021c10 YmCameraManager_MakeMatrix,in_edi,uint32_t,1,passed on or copied as one
 parameter,10021c10 YmCameraManager_MakeMatrix,in_esi,uint32_t,1,passed on or copied as one
 parameter,10021c10 YmCameraManager_MakeMatrix,pnx_sp0_src,uint32_t,1,used as an address
@@ -5540,6 +5547,7 @@ parameter,1002a140 Model_AnimateAndPose,arg_0x4,uint32_t,1,passed on or copied a
 parameter,1002a140 Model_AnimateAndPose,in_ebp,uint32_t,1,passed on or copied as one
 parameter,1002a140 Model_AnimateAndPose,in_esi,uint32_t,1,passed on or copied as one
 parameter,1002a140 Model_AnimateAndPose,pnx_sp0_src,uint32_t,1,used as an address
+parameter,1002a380 KzOSM_HideModelProc,arg_0x4,uint32_t,1,passed on or copied as one
 parameter,1002a380 KzOSM_HideModelProc,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1002a3b0 KzObject_fn_1002a3b0,arg3,uint32_t,1,passed on or copied as one
 parameter,1002a3b0 KzObject_fn_1002a3b0,in_cf,uint32_t,1,passed on or copied as one
@@ -5588,7 +5596,6 @@ parameter,1002c270 KzObject_fn_1002c270,in_ebx,uint32_t,1,passed on or copied as
 parameter,1002c270 KzObject_fn_1002c270,param_1,uintptr_t,1,passed on or copied as one
 parameter,1002c2d0 XiSkeletonActor_fn_1002c2d0,param_2,uint32_t,1,passed on or copied as one
 parameter,1002c2d0 XiSkeletonActor_fn_1002c2d0,param_5,uint32_t,1,passed on or copied as one
-parameter,1002c330 Model_do_get_member_ptr_for_SetAttack,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1002c360 XiSkeletonActor_CXiSkeletonActor_PrepareModelsOnce,in_ebp,uint32_t,1,passed on or copied as one
 parameter,1002c360 XiSkeletonActor_CXiSkeletonActor_PrepareModelsOnce,param_2,uintptr_t,1,passed on or copied as one
 parameter,1002c3e0 KzObject_GetElemLocal,param_3,uintptr_t,1,passed on or copied as one
@@ -5720,11 +5727,10 @@ parameter,10036af0 YmSoundElem_ctor_alt,in_ebp,uint32_t,1,passed on or copied as
 parameter,10036af0 YmSoundElem_ctor_alt,in_esi,uint32_t,1,passed on or copied as one
 parameter,10036af0 YmSoundElem_ctor_alt,in_pf,uint32_t,1,passed on or copied as one
 parameter,10036af0 YmSoundElem_ctor_alt,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10036c70 SoundVolume_ComputeDistanceVolumeAndPan,arg_0xc,uint32_t,1,passed on or copied as one
-parameter,10036c70 SoundVolume_ComputeDistanceVolumeAndPan,in_esi,uint32_t,1,passed on or copied as one
 parameter,10036c70 SoundVolume_ComputeDistanceVolumeAndPan,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10036f50 SoundVolume_SetVolumeVector,arg1,uint32_t,1,passed on or copied as one
 parameter,10036f50 SoundVolume_SetVolumeVector,pnx_sp0_src,uint32_t,1,used as an address
+parameter,10036fa0 YmSepRes_PlayHere,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10037020 SoundVolume_CreateSoundElem,in_eax,uint32_t,1,passed on or copied as one
 parameter,10037020 SoundVolume_CreateSoundElem,in_esi,uint32_t,1,passed on or copied as one
 parameter,10037020 SoundVolume_CreateSoundElem,param_1,uint32_t,1,used as an address
@@ -6041,10 +6047,9 @@ parameter,10044250 env_cubemap_spec_get,param_1,uint32_t,1,passed on or copied a
 parameter,10044270 Mo_InitSharedRenderResources,in_esi,uint32_t,1,passed on or copied as one
 parameter,10044270 Mo_InitSharedRenderResources,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100446a0 Lobby_release_resources,in_ebp,uint32_t,1,passed on or copied as one
-parameter,100446a0 Lobby_release_resources,in_edi,uint32_t,1,passed on or copied as one
+parameter,100446a0 Lobby_release_resources,in_edx,uint32_t,1,passed on or copied as one
 parameter,100446a0 Lobby_release_resources,in_esi,uint32_t,1,passed on or copied as one
 parameter,100446a0 Lobby_release_resources,in_fswx,uint32_t,1,passed on or copied as one
-parameter,100446a0 Lobby_release_resources,machine_edi,uint32_t,1,passed on or copied as one
 parameter,100446a0 Lobby_release_resources,machine_esi,uint32_t,1,passed on or copied as one
 parameter,10044800 XiDoorActor_ActivateEntModel_inner_step_step_FindInScope,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10044890 CMoElem_Constructor,in_esi,uint32_t,1,used as an address
@@ -6481,6 +6486,7 @@ parameter,100601f0 CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_m,arg1,u
 parameter,100601f0 CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_m,arg2,uint32_t,1,passed on or copied as one
 parameter,100601f0 CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_m,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100602a0 OnMove__Q215YmSchedulerTask36LockActorStatus_3052ymschdecript_cppFv,pnx_sp0_src,uint32_t,1,used as an address
+parameter,100605e0 OnMove__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100607e0 CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_l,arg1,uint32_t,1,passed on or copied as one
 parameter,100607e0 CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_l,arg2,uint32_t,1,passed on or copied as one
 parameter,100607e0 CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_l,pnx_sp0_src,uint32_t,1,used as an address
@@ -6518,6 +6524,7 @@ parameter,10061240 CMoSchedularTask_Interpret_step_GetCaster_a,pnx_sp0_src,uint3
 parameter,10061380 ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,100613d0 CMoSchedularTask_Interpret_step_GetCaster_b,arg3,uint32_t,1,passed on or copied as one
 parameter,10061450 OnMove__Q215YmSchedulerTask44SpecularPowerDriveActor_2626ymschdecript_cppFv,pnx_sp0_src,uint32_t,1,used as an address
+parameter,10061530 free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100615b0 CMoSchedularTask_Interpret_step_GetCaster_c,arg3,uint32_t,1,passed on or copied as one
 parameter,10061630 OnMove__Q215YmSchedulerTask38EffectScrollActor_2635ymschdecript_cppFv,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10061730 ActorColorDriveTaskSubD_vector_deleting_dtor_step_dtor,pnx_sp0_src,uint32_t,1,used as an address
@@ -6569,17 +6576,14 @@ parameter,100628d0 YmSchedulerTask_YmSchedulerTask_compute_for_CMoSchedularTask_
 parameter,10062d50 YmSchedulerTask_ResetActorAttach,arg2,uint32_t,1,passed on or copied as one
 parameter,10062d50 YmSchedulerTask_ResetActorAttach,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10062de0 YmSchedulerTask_SetNextTag,arg1,uint32_t,1,used as an address
-parameter,10062e20 YmScheduler_LoadAndExecute,arg1,uint32_t,1,passed on or copied as one
-parameter,10062e20 YmScheduler_LoadAndExecute,arg2,uint32_t,1,passed on or copied as one
-parameter,10062e20 YmScheduler_LoadAndExecute,arg3,uint32_t,1,passed on or copied as one
-parameter,10062e20 YmScheduler_LoadAndExecute,arg4,uint32_t,1,passed on or copied as one
-parameter,10062e20 YmScheduler_LoadAndExecute,arg5,uint32_t,1,passed on or copied as one
-parameter,10062e20 YmScheduler_LoadAndExecute,in_ebp,uint32_t,1,passed on or copied as one
-parameter,10062e20 YmScheduler_LoadAndExecute,in_ebx,uint32_t,1,passed on or copied as one
-parameter,10062e20 YmScheduler_LoadAndExecute,in_edi,uint32_t,1,passed on or copied as one
-parameter,10062e20 YmScheduler_LoadAndExecute,in_esi,uint32_t,1,passed on or copied as one
+parameter,10062e20 YmScheduler_LoadAndExecute,arg3,uintptr_t,1,passed on or copied as one
+parameter,10062e20 YmScheduler_LoadAndExecute,arg4,uintptr_t,1,passed on or copied as one
+parameter,10062e20 YmScheduler_LoadAndExecute,in_ebp,uintptr_t,1,passed on or copied as one
+parameter,10062e20 YmScheduler_LoadAndExecute,in_ebx,uintptr_t,1,passed on or copied as one
+parameter,10062e20 YmScheduler_LoadAndExecute,in_edi,uintptr_t,1,passed on or copied as one
+parameter,10062e20 YmScheduler_LoadAndExecute,in_edx,uintptr_t,1,passed on or copied as one
+parameter,10062e20 YmScheduler_LoadAndExecute,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10062e20 YmScheduler_LoadAndExecute,in_fswx,uint32_t,1,passed on or copied as one
-parameter,10062e20 YmScheduler_LoadAndExecute,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10062ed0 YmScheduler_IsLoadedSchedulerMoving,arg4,uintptr_t,1,passed on or copied as one
 parameter,10062ed0 YmScheduler_IsLoadedSchedulerMoving,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,10062ed0 YmScheduler_IsLoadedSchedulerMoving,in_ebx,uintptr_t,1,passed on or copied as one
@@ -6609,14 +6613,13 @@ parameter,10063c30 CMoSpline_SetValue,in_esi,uintptr_t,1,passed on or copied as 
 parameter,10063c60 CMoDisintegrateProgElem_ScalarDeletingDtor_shared_step,in_eax,uintptr_t,1,passed on or copied as one
 parameter,10063c80 YmElem_ForEachInstance,in_eax,uint32_t,1,passed on or copied as one
 parameter,10063c80 YmElem_ForEachInstance,in_ebx,uint32_t,1,passed on or copied as one
-parameter,10064230 script_do_script_define_list_pop,arg1,uint32_t,1,passed on or copied as one
-parameter,10064230 script_do_script_define_list_pop,pnx_sp0_src,uint32_t,1,used as an address
+parameter,10064230 script_do_script_define_list_pop,in_edi,uintptr_t,1,passed on or copied as one
 parameter,100642b0 script_parse_number_token,arg2,uint32_t,1,passed on or copied as one
 parameter,100642b0 script_parse_number_token,in_df,uint32_t,1,passed on or copied as one
 parameter,100642b0 script_parse_number_token,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10064360 script_define_set_name,in_df,uint32_t,1,passed on or copied as one
 parameter,10064410 script_eval_logical_expression_shared_step_c,param_1,uintptr_t,1,passed on or copied as one
-parameter,10064440 script_eval_logical_expression_shared_step_b,param_1,uint32_t,1,passed on or copied as one
+parameter,10064440 script_eval_logical_expression_shared_step_b,param_1,uintptr_t,1,passed on or copied as one
 parameter,100644a0 fn_100644a0,param_1,uintptr_t,1,passed on or copied as one
 parameter,10064510 fn_10064510,arg1,uint32_t,1,used as an address
 parameter,10064510 fn_10064510,pnx_sp0_src,uint32_t,1,used as an address
@@ -6651,7 +6654,7 @@ parameter,10065ee0 script_call_helper_indirect,param_1,uint32_t,1,passed on or c
 parameter,100660a0 script_eval_logical_expression_shared_step_a,arg2,uint32_t,1,passed on or copied as one
 parameter,10066160 script_eval_logical_expression,machine_edi,uint32_t,1,used as an address
 parameter,100667a0 script_do_script_do_script_define_get_int,arg4,uint32_t,1,passed on or copied as one
-parameter,100668f0 script_do_script_define_get_int,in_esi,uintptr_t,1,passed on or copied as one
+parameter,100668f0 script_do_script_define_get_int,in_edi,uintptr_t,1,passed on or copied as one
 parameter,100669d0 gcPMsgDebug_native,arg2,uint32_t,1,passed on or copied as one
 parameter,100669d0 gcPMsgDebug_native,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10067130 gcPMsgDebug_inner_step_b,arg1,uint32_t,1,passed on or copied as one
@@ -6668,7 +6671,7 @@ parameter,10067630 script_parse_function_call,machine_edi,uint32_t,1,passed on o
 parameter,10067630 script_parse_function_call,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100677a0 script_do_script_value_ctor_empty_string,in_ebp,uint32_t,1,passed on or copied as one
 parameter,100677a0 script_do_script_value_ctor_empty_string,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10067910 gcPMsgDebug_inner_step,in_esi,uintptr_t,1,passed on or copied as one
+parameter,10067910 gcPMsgDebug_inner_step,in_edi,uintptr_t,1,passed on or copied as one
 parameter,10067990 script_eval_logical_expression_inner_step_a_shared_step,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10067a30 script_bit_math_routine,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10067a90 script_bit_math_routine_a,pnx_sp0_src,uint32_t,1,used as an address
@@ -6685,7 +6688,6 @@ parameter,10067e70 gcPMsgDbg_ScanMessageCB_shared_step_a,in_df,uint32_t,1,passed
 parameter,10067e70 gcPMsgDbg_ScanMessageCB_shared_step_a,in_ebx,uint32_t,1,passed on or copied as one
 parameter,10067e70 gcPMsgDbg_ScanMessageCB_shared_step_a,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10068050 gcPMsgDbg_ScanMessageCB_read_members_helper,param_1,uintptr_t,1,passed on or copied as one
-parameter,10068060 script_bit_math_routine_b,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100683f0 script_value_assign,arg_0x4,uint32_t,1,passed on or copied as one
 parameter,100683f0 script_value_assign,in_df,uint32_t,1,passed on or copied as one
 parameter,100683f0 script_value_assign,in_ebx,uint32_t,1,passed on or copied as one
@@ -6768,8 +6770,6 @@ parameter,1006ba40 gcPMsgDbg_forward_indirect_call_helper_helper_shared_step,pnx
 parameter,1006bc80 YmElem_ForEachInstance_inner_step,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1006c140 CMoOcclusionMng_CMoOcclusionMng_ctor,in_esi,uint32_t,1,passed on or copied as one
 parameter,1006c140 CMoOcclusionMng_CMoOcclusionMng_ctor,pnx_sp0_src,uint32_t,1,used as an address
-parameter,1006c1e0 CMoOcclusionMng_ctor_alt,in_edx,uint32_t,1,passed on or copied as one
-parameter,1006c1e0 CMoOcclusionMng_ctor_alt,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1006c220 CMoOcclusionMng_OcclusionMng_CreateTarget,in_esi,uintptr_t,1,passed on or copied as one
 parameter,1006c280 occlusion_query_entry,arg2,uint32_t,1,passed on or copied as one
 parameter,1006c280 occlusion_query_entry,arg4,uintptr_t,1,passed on or copied as one
@@ -6965,6 +6965,7 @@ parameter,100731b0 YmResourceFile_ReferenceLoad,arg2,uint32_t,1,passed on or cop
 parameter,100731b0 YmResourceFile_ReferenceLoad,in_ebp,uint32_t,1,passed on or copied as one
 parameter,100731b0 YmResourceFile_ReferenceLoad,in_ebx,uint32_t,1,passed on or copied as one
 parameter,100731b0 YmResourceFile_ReferenceLoad,in_edi,uint32_t,1,passed on or copied as one
+parameter,100731b0 YmResourceFile_ReferenceLoad,in_edx,uint32_t,1,passed on or copied as one
 parameter,100731b0 YmResourceFile_ReferenceLoad,in_esi,uint32_t,1,passed on or copied as one
 parameter,100731b0 YmResourceFile_ReferenceLoad,in_fswx,uint32_t,1,passed on or copied as one
 parameter,100731b0 YmResourceFile_ReferenceLoad,machine_edi,uint32_t,1,passed on or copied as one
@@ -6991,6 +6992,7 @@ parameter,10073cd0 YmResourceFile_ReferenceRead_ileFiP14YmResourceFilePF,arg3,ui
 parameter,10073cd0 YmResourceFile_ReferenceRead_ileFiP14YmResourceFilePF,arg4,uint32_t,1,passed on or copied as one
 parameter,10073cd0 YmResourceFile_ReferenceRead_ileFiP14YmResourceFilePF,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10073d80 ResourceIter_FindOrStartTask,arg2,uint32_t,1,passed on or copied as one
+parameter,10073d80 ResourceIter_FindOrStartTask,arg3,uint32_t,1,passed on or copied as one
 parameter,10073d80 ResourceIter_FindOrStartTask,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10073e50 YmResourceFile_SubTexture,arg3,uintptr_t,1,passed on or copied as one
 parameter,10073f20 YmResourceFile_DeleteAllChild,arg3,uint32_t,1,passed on or copied as one
@@ -7003,7 +7005,6 @@ parameter,100740c0 YmResourceFile_FindResourceNext,in_edi,uint32_t,1,passed on o
 parameter,100740c0 YmResourceFile_FindResourceNext,in_esi,uint32_t,1,passed on or copied as one
 parameter,100740c0 YmResourceFile_FindResourceNext,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10074180 YmResourceFile_fn_10074180,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10074220 YmResourceFile_do_FindFile,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10074280 YmResourceFile_fn_10074280,param_1,uintptr_t,1,passed on or copied as one
 parameter,100742b0 XiSkeletonActor_fn_100742b0,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,100742b0 XiSkeletonActor_fn_100742b0,in_esi,uintptr_t,1,passed on or copied as one
@@ -7080,7 +7081,6 @@ parameter,10075280 Gfx_InitCubeMapTextures,in_esi,uint32_t,1,passed on or copied
 parameter,10075280 Gfx_InitCubeMapTextures,machine_esi,uint32_t,1,passed on or copied as one
 parameter,10075490 YmTask_ctor_step_release_owned_object_inner_step,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10075520 TexRef_ResolveByName,arg1,uint32_t,1,passed on or copied as one
-parameter,10075520 TexRef_ResolveByName,in_ebx,uint32_t,1,passed on or copied as one
 parameter,10075520 TexRef_ResolveByName,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100755a0 TexRef_EnsureRenderTarget,in_ebx,uint32_t,1,passed on or copied as one
 parameter,100755a0 TexRef_EnsureRenderTarget,machine_ebx,uint32_t,1,passed on or copied as one
@@ -7098,7 +7098,6 @@ parameter,10075700 TextureHolder_BindWarped,pnx_sp0_src,uint32_t,1,used as an ad
 parameter,10075950 construct_static_CMoDistModelElem_forward_indirect_forward_helper_stub_b,in_esi,uint32_t,1,passed on or copied as one
 parameter,10075960 TexRef_SetTexture,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100759c0 TextureHolder_BindTinted,in_ebp,uint32_t,1,passed on or copied as one
-parameter,100759c0 TextureHolder_BindTinted,in_ebx,uint32_t,1,passed on or copied as one
 parameter,100759c0 TextureHolder_BindTinted,in_edi,uint32_t,1,passed on or copied as one
 parameter,100759c0 TextureHolder_BindTinted,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10075c30 construct_static_CMoDistModelElem_forward_indirect_forward_helper_stub_c,in_esi,uint32_t,1,passed on or copied as one
@@ -8155,6 +8154,7 @@ parameter,100a5770 XiControlActor_CXiControlActor_FillHistory,arg1,uint32_t,1,pa
 parameter,100a5770 XiControlActor_CXiControlActor_FillHistory,in_esi,uint32_t,1,passed on or copied as one
 parameter,100a5770 XiControlActor_CXiControlActor_FillHistory,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100a57f0 OnMove_14XiControlActorFv_native,in_fswx,uint32_t,1,passed on or copied as one
+parameter,100a5e10 XiControlActor_UpdateCamera,in_ebp,uint32_t,1,passed on or copied as one
 parameter,100a5e10 XiControlActor_UpdateCamera,in_edi,uint32_t,1,passed on or copied as one
 parameter,100a5e10 XiControlActor_UpdateCamera,in_fswx,uint32_t,1,passed on or copied as one
 parameter,100a5e10 XiControlActor_UpdateCamera,pnx_sp0_src,uint32_t,1,used as an address
@@ -8350,9 +8350,15 @@ parameter,100ad1e0 XiDoorActor_OpenDoor,pnx_sp0_src,uint32_t,1,used as an addres
 parameter,100ad270 XiDoorActor_CloseDoor,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100ad320 XiDoorActor_GetTargetableBBX,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100ad550 ReqEventInfo,pnx_sp0_src,uint32_t,1,used as an address
-parameter,100ad5e0 EventMessDecodePutMoute,arg2,uintptr_t,1,passed on or copied as one
-parameter,100ad660 XiEvent_CreateAndAddIfListNotEmpty,arg2,uintptr_t,1,passed on or copied as one
-parameter,100ad6d0 XiEvent_Spawn,arg2,uintptr_t,1,passed on or copied as one
+parameter,100ad5e0 EventMessDecodePutMoute,arg3,uint32_t,1,passed on or copied as one
+parameter,100ad5e0 EventMessDecodePutMoute,arg5,uint32_t,1,passed on or copied as one
+parameter,100ad5e0 EventMessDecodePutMoute,pnx_sp0_src,uint32_t,1,used as an address
+parameter,100ad660 XiEvent_CreateAndAddIfListNotEmpty,arg3,uint32_t,1,passed on or copied as one
+parameter,100ad660 XiEvent_CreateAndAddIfListNotEmpty,arg5,uint32_t,1,passed on or copied as one
+parameter,100ad660 XiEvent_CreateAndAddIfListNotEmpty,pnx_sp0_src,uint32_t,1,used as an address
+parameter,100ad6d0 XiEvent_Spawn,arg3,uint32_t,1,passed on or copied as one
+parameter,100ad6d0 XiEvent_Spawn,arg5,uint32_t,1,passed on or copied as one
+parameter,100ad6d0 XiEvent_Spawn,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100ad750 XiEvent_query_append_message,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100ad8f0 gcConfGet_inner_step_a,in_eax,uintptr_t,1,passed on or copied as one
 parameter,100ad950 MessageFilter,arg5,uint32_t,1,used as an address
@@ -8940,6 +8946,7 @@ parameter,100c2e20 XiEvent_Init,arg5,uint32_t,1,passed on or copied as one
 parameter,100c2e20 XiEvent_Init,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100c3050 XiAtelMess_fn_100c3050,in_eax,uintptr_t,1,passed on or copied as one
 parameter,100c3060 XiAtelMess_XiAtelMess_set_line,param_2,uint32_t,1,passed on or copied as one
+parameter,100c3290 XiAtelMess_list_remove,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100c33d0 XiAtelMess_idle,in_af,uint32_t,1,passed on or copied as one
 parameter,100c33d0 XiAtelMess_idle,in_cf,uint32_t,1,passed on or copied as one
 parameter,100c33d0 XiAtelMess_idle,in_df,uint32_t,1,passed on or copied as one
@@ -9159,7 +9166,6 @@ parameter,100cf060 XiSkeletonActor_XiSkeletonActor_refresh_parts_if_modeled,pnx_
 parameter,100cf0b0 XiSkeletonActor_XiSkeletonActor_refresh_part_visibility,arg1,uint32_t,1,passed on or copied as one
 parameter,100cf0b0 XiSkeletonActor_XiSkeletonActor_refresh_part_visibility,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100cf100 XiSkeletonActor_GetDvdPosUpperBodyLayer_ii,pnx_sp0_src,uint32_t,1,used as an address
-parameter,100cf160 XiSkeletonActor_XiSkeletonActor_any_part_shown,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100cf180 XiSkeletonActor_XiSkeletonActor_is_in_cutscene_state,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100cf1c0 XiSkeletonActor_XiSkeletonActor_forward,in_eax,uint32_t,1,passed on or copied as one
 parameter,100cf1c0 XiSkeletonActor_XiSkeletonActor_forward,pnx_sp0_src,uint32_t,1,used as an address
@@ -9260,13 +9266,8 @@ parameter,100d4bc0 PlayFootSteps_15XiSkeletonActorFv_native,in_fswx,uint32_t,1,p
 parameter,100d59a0 XiSkeletonActor_GetFootMarkMatrix,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100d5b10 CXiSkeletonActor_UpdateHeadLook,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100d5ef0 XiSkeletonActor_XiSkeletonActor_ShowWeapon_wrapper,pnx_sp0_src,uint32_t,1,used as an address
-parameter,100d5f10 XiSkeletonActor_ShowWeapon,arg1,uint32_t,1,passed on or copied as one
 parameter,100d5f10 XiSkeletonActor_ShowWeapon,pnx_sp0_src,uint32_t,1,used as an address
-parameter,100d5fe0 XiSkeletonActor_XiSkeletonActor_part_is_hidden,arg1,uint32_t,1,passed on or copied as one
 parameter,100d5fe0 XiSkeletonActor_XiSkeletonActor_part_is_hidden,pnx_sp0_src,uint32_t,1,used as an address
-parameter,100d60e0 XiSkeletonActor_HideWeapon,arg1,uint32_t,1,passed on or copied as one
-parameter,100d60e0 XiSkeletonActor_HideWeapon,pnx_sp0_src,uint32_t,1,used as an address
-parameter,100d6180 XiSkeletonActor_XiSkeletonActor_part_is_shown,arg1,uintptr_t,1,passed on or copied as one
 parameter,100d6240 XiSkeletonActor_CXiSkeletonActor_FindPartValue,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100d62c0 CXiSkeletonActor_DrawResourceShadows,in_ebp,uint32_t,1,passed on or copied as one
 parameter,100d62c0 CXiSkeletonActor_DrawResourceShadows,in_ebx,uint32_t,1,passed on or copied as one
@@ -9940,7 +9941,6 @@ parameter,100f28d0 FFPMsg_Ctrl_GetMessageTitle,in_ecx,uint32_t,1,used as an addr
 parameter,100f28d0 FFPMsg_Ctrl_GetMessageTitle,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100f2990 FFPMsg_Ctrl_GetMessageBody,arg1,uint32_t,1,passed on or copied as one
 parameter,100f2990 FFPMsg_Ctrl_GetMessageBody,in_edx,uint32_t,1,passed on or copied as one
-parameter,100f2a40 FFMsg_MsgOperation_dtor,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100f2b80 FFMsg_MsgOperation_AbortStep,in_edx,uint32_t,1,passed on or copied as one
 parameter,100f2b80 FFMsg_MsgOperation_AbortStep,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100f2c80 FFMsg_MsgOperation_DoStep,in_edx,uint32_t,1,passed on or copied as one
@@ -10571,7 +10571,8 @@ parameter,1010c440 FDtBrowser_do_IsDone_step_free_do_realloc,arg3,uint32_t,1,pas
 parameter,1010c440 FDtBrowser_do_IsDone_step_free_do_realloc,in_df,uint32_t,1,passed on or copied as one
 parameter,1010c440 FDtBrowser_do_IsDone_step_free_do_realloc,in_edx,uint32_t,1,passed on or copied as one
 parameter,1010c440 FDtBrowser_do_IsDone_step_free_do_realloc,pnx_sp0_src,uint32_t,1,used as an address
-parameter,1010c4d0 BuildReportAttrLine_do__copyData,arg1,uintptr_t,1,passed on or copied as one
+parameter,1010c4d0 BuildReportAttrLine_do__copyData,arg1,uint32_t,1,used as an address
+parameter,1010c4d0 BuildReportAttrLine_do__copyData,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1010c520 FDtDataSet_close_file,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1010c550 FDtDataSet_open_file,param_2,uintptr_t,1,passed on or copied as one
 parameter,1010c590 FDtDataSet_do_Empty,in_edi,uint32_t,1,passed on or copied as one
@@ -10757,7 +10758,9 @@ parameter,10113d30 FDtXiErrorReportCtrl_ctor,machine_edi,uint32_t,1,passed on or
 parameter,10113d30 FDtXiErrorReportCtrl_ctor,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10114070 FDtXi_FDtXi_free_global_buffers,in_edi,uint32_t,1,passed on or copied as one
 parameter,10114070 FDtXi_FDtXi_free_global_buffers,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101140e0 FDtXi_FDtXi_wait_and_restart,in_esi,uintptr_t,1,passed on or copied as one
+parameter,101140e0 FDtXi_FDtXi_wait_and_restart,in_esi,uint32_t,1,passed on or copied as one
+parameter,101140e0 FDtXi_FDtXi_wait_and_restart,machine_esi,uint32_t,1,used as an address
+parameter,101140e0 FDtXi_FDtXi_wait_and_restart,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10114250 FDtXi_fn_10114250,in_edi,uint32_t,1,passed on or copied as one
 parameter,10114250 FDtXi_fn_10114250,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10114320 FDtXiErrorReportCtrl_WriteOut,in_ebp,uint32_t,1,passed on or copied as one
@@ -10888,7 +10891,6 @@ parameter,101177d0 CTkMenuCtrlData_OnDraw,in_fswx,uint32_t,1,passed on or copied
 parameter,101180f0 CTkMenuCtrlData_RemoveResourceData,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10118170 CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol,in_esi,uint32_t,1,passed on or copied as one
 parameter,10118170 CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101181d0 CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton,arg1,uintptr_t,1,passed on or copied as one
 parameter,101181d0 CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton,in_edi,uintptr_t,1,passed on or copied as one
 parameter,101181d0 CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10118220 CTkMenuCtrlData_GetDrawCtrlFrame,eax,uint32_t,1,passed on or copied as one
@@ -10932,7 +10934,6 @@ parameter,101186a0 CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp,in_zf,uint32_t,
 parameter,101186a0 CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp,machine_edi,uint32_t,1,passed on or copied as one
 parameter,101186a0 CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp,machine_esi,uint32_t,1,passed on or copied as one
 parameter,101186a0 CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101187a0 CTkMenuCtrlData_CTkMenuCtrlData_is_focused_and_drawable,arg1,uint32_t,1,passed on or copied as one
 parameter,101187a0 CTkMenuCtrlData_CTkMenuCtrlData_is_focused_and_drawable,in_esi,uint32_t,1,passed on or copied as one
 parameter,101187a0 CTkMenuCtrlData_CTkMenuCtrlData_is_focused_and_drawable,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10118870 CTkMenuCtrlData_LoadCursolInfo,in_af,uint32_t,1,passed on or copied as one
@@ -10947,12 +10948,10 @@ parameter,10118870 CTkMenuCtrlData_LoadCursolInfo,in_pf,uint32_t,1,passed on or 
 parameter,10118870 CTkMenuCtrlData_LoadCursolInfo,in_sf,uint32_t,1,passed on or copied as one
 parameter,10118870 CTkMenuCtrlData_LoadCursolInfo,in_zf,uint32_t,1,passed on or copied as one
 parameter,10118870 CTkMenuCtrlData_LoadCursolInfo,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10118900 CTkMenuCtrlData_GetButtonLocate,arg2,uint32_t,1,passed on or copied as one
-parameter,10118900 CTkMenuCtrlData_GetButtonLocate,in_ebx,uint32_t,1,passed on or copied as one
-parameter,10118900 CTkMenuCtrlData_GetButtonLocate,in_edi,uint32_t,1,passed on or copied as one
-parameter,10118900 CTkMenuCtrlData_GetButtonLocate,in_edx,uint32_t,1,passed on or copied as one
-parameter,10118900 CTkMenuCtrlData_GetButtonLocate,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10118980 CTkMenuCtrlData_GetButtonScale,arg2,uint32_t,1,passed on or copied as one
+parameter,10118900 CTkMenuCtrlData_GetButtonLocate,arg1,uintptr_t,1,passed on or copied as one
+parameter,10118900 CTkMenuCtrlData_GetButtonLocate,in_ebx,uintptr_t,1,passed on or copied as one
+parameter,10118900 CTkMenuCtrlData_GetButtonLocate,in_edi,uintptr_t,1,passed on or copied as one
+parameter,10118900 CTkMenuCtrlData_GetButtonLocate,in_edx,uintptr_t,1,passed on or copied as one
 parameter,10118980 CTkMenuCtrlData_GetButtonScale,in_esi,uint32_t,1,passed on or copied as one
 parameter,10118980 CTkMenuCtrlData_GetButtonScale,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10118a80 CTkMenuCtrlData_GetButtonShape,pnx_sp0_src,uint32_t,1,used as an address
@@ -11038,7 +11037,6 @@ parameter,10119200 CTkMenuCtrlData_OnActive,in_pf,uint32_t,1,passed on or copied
 parameter,10119200 CTkMenuCtrlData_OnActive,in_sf,uint32_t,1,passed on or copied as one
 parameter,10119200 CTkMenuCtrlData_OnActive,in_zf,uint32_t,1,passed on or copied as one
 parameter,10119200 CTkMenuCtrlData_OnActive,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101192b0 CTkMenuCtrlData_DisableDrawButton,arg1,uintptr_t,1,passed on or copied as one
 parameter,101192e0 CTkMenuCtrlData_EnableDrawButton,param_1,uintptr_t,1,passed on or copied as one
 parameter,101193f0 CTkMenuCtrlData_PlaceFrame,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10119550 NetCellFont_UpdateLayout,in_fswx,uint32_t,1,passed on or copied as one
@@ -11230,7 +11228,6 @@ parameter,1011e230 YmMenuShape_Draw_wrapper,in_ebx,uintptr_t,1,passed on or copi
 parameter,1011e230 YmMenuShape_Draw_wrapper,in_edi,uintptr_t,1,passed on or copied as one
 parameter,1011e230 YmMenuShape_Draw_wrapper,in_esi,uintptr_t,1,passed on or copied as one
 parameter,1011e230 YmMenuShape_Draw_wrapper,in_fswx,uint32_t,1,passed on or copied as one
-parameter,1011e2a0 sprite_composite_release,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1011e2f0 menu_do_GetHeadPosition,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1011e360 menu_shape_sheet_load,in_esi,uint32_t,1,passed on or copied as one
 parameter,1011e360 menu_shape_sheet_load,pnx_sp0_src,uint32_t,1,used as an address
@@ -11297,15 +11294,14 @@ parameter,1011fde0 YmMenuShape_do_GetHeadPosition,arg5,uint32_t,1,passed on or c
 parameter,1011fde0 YmMenuShape_do_GetHeadPosition,arg7,uint32_t,1,passed on or copied as one
 parameter,1011fde0 YmMenuShape_do_GetHeadPosition,in_fswx,uint32_t,1,passed on or copied as one
 parameter,1011fde0 YmMenuShape_do_GetHeadPosition,pnx_sp0_src,uint32_t,1,used as an address
-parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,arg2,uint32_t,1,passed on or copied as one
-parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,arg3,uint32_t,1,passed on or copied as one
-parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,arg4,uint32_t,1,passed on or copied as one
-parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,arg5,uint32_t,1,passed on or copied as one
-parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,in_ebx,uint32_t,1,passed on or copied as one
-parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,in_edi,uint32_t,1,passed on or copied as one
-parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,machine_ebx,uint32_t,1,passed on or copied as one
-parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,machine_edi,uint32_t,1,passed on or copied as one
-parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,pnx_sp0_src,uint32_t,1,used as an address
+parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,arg2,uintptr_t,1,passed on or copied as one
+parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,arg3,uintptr_t,1,passed on or copied as one
+parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,arg4,uintptr_t,1,passed on or copied as one
+parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,arg5,uintptr_t,1,passed on or copied as one
+parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,in_ebx,uintptr_t,1,passed on or copied as one
+parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,in_edi,uintptr_t,1,passed on or copied as one
+parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,machine_ebx,uintptr_t,1,passed on or copied as one
+parameter,1011ff00 BlueMagicSetListMenu_do_GetHeadPosition,machine_edi,uintptr_t,1,passed on or copied as one
 parameter,10120000 Cell_DrawFirstStretched,arg1,uint32_t,1,passed on or copied as one
 parameter,10120000 Cell_DrawFirstStretched,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10120070 Cell_ResolveTextureList,pnx_sp0_src,uint32_t,1,used as an address
@@ -11612,7 +11608,6 @@ parameter,1012ab00 CTkMagicSelect_Open,in_zf,uint32_t,1,passed on or copied as o
 parameter,1012ac00 CTkMenuPrimitive_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,1012ac90 FsTextInputDisplay_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,1012ae80 CTkBattleMode_CTkBattleMode_OnUpdatePrimitive,pnx_sp0_src,uint32_t,1,used as an address
-parameter,1012aed0 menu_actionm1_fn_1012aed0,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1012af30 menu_actionm1_fn_1012af30,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1012b2d0 menu_actionm1_fn_1012b2d0,in_af,uint32_t,1,passed on or copied as one
 parameter,1012b2d0 menu_actionm1_fn_1012b2d0,in_cf,uint32_t,1,passed on or copied as one
@@ -12152,6 +12147,7 @@ parameter,10135190 CTkInspect_EndLine_step_GetItemDataMenber,in_esi,uint32_t,1,p
 parameter,10135190 CTkInspect_EndLine_step_GetItemDataMenber,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10135270 CTkInspect_EndLine_step_assign_next_row_index,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101352c0 CTkInspect_CTkInspect_EndLine,arg3,uintptr_t,1,passed on or copied as one
+parameter,101352c0 CTkInspect_CTkInspect_EndLine,arg4,uintptr_t,1,passed on or copied as one
 parameter,10135300 CTkInspect_item_row_is_valid_step_Set_b,in_edx,uint32_t,1,passed on or copied as one
 parameter,10135300 CTkInspect_item_row_is_valid_step_Set_b,in_esi,uint32_t,1,passed on or copied as one
 parameter,10135300 CTkInspect_item_row_is_valid_step_Set_b,pnx_sp0_src,uint32_t,1,used as an address
@@ -12690,7 +12686,7 @@ parameter,10140400 OnKeyDown_11CTkMenuWindFss_native,in_pf,uint32_t,1,passed on 
 parameter,10140400 OnKeyDown_11CTkMenuWindFss_native,in_sf,uint32_t,1,passed on or copied as one
 parameter,10140400 OnKeyDown_11CTkMenuWindFss_native,in_zf,uint32_t,1,passed on or copied as one
 parameter,10140400 OnKeyDown_11CTkMenuWindFss_native,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10140750 CIwOkMenuSubB_OnKeyDown,pnx_sp0_src,uint32_t,1,used as an address
+parameter,10140750 CIwOkMenuSubB_OnKeyDown,in_edx,uintptr_t,1,passed on or copied as one
 parameter,10140830 CIwOkMenuSubA_OnDestroyPrimitive,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10140830 CIwOkMenuSubA_OnDestroyPrimitive,in_ebx,uint32_t,1,passed on or copied as one
 parameter,10140830 CIwOkMenuSubA_OnDestroyPrimitive,in_edi,uint32_t,1,passed on or copied as one
@@ -12828,11 +12824,12 @@ parameter,10141e90 CTkItemData_GetItemDataMenber_wrapper,in_ebp,uintptr_t,1,pass
 parameter,10141e90 CTkItemData_GetItemDataMenber_wrapper,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,10141e90 CTkItemData_GetItemDataMenber_wrapper,in_edi,uintptr_t,1,passed on or copied as one
 parameter,10141e90 CTkItemData_GetItemDataMenber_wrapper,in_esi,uintptr_t,1,passed on or copied as one
-parameter,10141ed0 YkWndListItem_do_GetItemDataMenber,arg1,uintptr_t,1,passed on or copied as one
-parameter,10141ed0 YkWndListItem_do_GetItemDataMenber,in_eax,uintptr_t,1,passed on or copied as one
-parameter,10141ed0 YkWndListItem_do_GetItemDataMenber,in_ebp,uintptr_t,1,passed on or copied as one
-parameter,10141ed0 YkWndListItem_do_GetItemDataMenber,in_ebx,uintptr_t,1,passed on or copied as one
-parameter,10141ed0 YkWndListItem_do_GetItemDataMenber,in_edi,uintptr_t,1,passed on or copied as one
+parameter,10141ed0 YkWndListItem_do_GetItemDataMenber,arg1,uint32_t,1,passed on or copied as one
+parameter,10141ed0 YkWndListItem_do_GetItemDataMenber,in_eax,uint32_t,1,passed on or copied as one
+parameter,10141ed0 YkWndListItem_do_GetItemDataMenber,in_ebp,uint32_t,1,passed on or copied as one
+parameter,10141ed0 YkWndListItem_do_GetItemDataMenber,in_ebx,uint32_t,1,passed on or copied as one
+parameter,10141ed0 YkWndListItem_do_GetItemDataMenber,in_edi,uint32_t,1,passed on or copied as one
+parameter,10141ed0 YkWndListItem_do_GetItemDataMenber,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101420d0 menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10142170 CTkMenuWind_menu_level_a,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10142210 CTkMenuWind_menu_level,in_ebx,uint32_t,1,passed on or copied as one
@@ -13702,6 +13699,7 @@ parameter,10150ff0 YkWndItemCtrlTrade_OnKey,in_esi,uint32_t,1,passed on or copie
 parameter,10150ff0 YkWndItemCtrlTrade_OnKey,in_zf,uint32_t,1,passed on or copied as one
 parameter,10150ff0 YkWndItemCtrlTrade_OnKey,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10151040 CTkTrade_ctor,pnx_sp0_src,uint32_t,1,used as an address
+parameter,10151100 CTkTrade_dtor,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101511a0 CTkTrade_SetTrade,in_esi,uint32_t,1,passed on or copied as one
 parameter,101511a0 CTkTrade_SetTrade,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10151380 CTkTrade_OnInitialUpdatePrimitive,pnx_sp0_src,uint32_t,1,used as an address
@@ -14139,7 +14137,8 @@ parameter,10157c60 CKaTarget_CheckValidChar,pnx_sp0_src,uint32_t,1,used as an ad
 parameter,10157cf0 CTkInputCtrl_GetTargetACTORwithCheck,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10157e20 CTkInputCtrl_InputModeCtrl,in_esi,uint32_t,1,passed on or copied as one
 parameter,10157e20 CTkInputCtrl_InputModeCtrl,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101581e0 CTkInputCtrl_ExecDefaultTask,in_esi,uintptr_t,1,passed on or copied as one
+parameter,101581e0 CTkInputCtrl_ExecDefaultTask,in_esi,uint32_t,1,passed on or copied as one
+parameter,101581e0 CTkInputCtrl_ExecDefaultTask,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101582f0 Target_InvokeFieldCallback,in_ebp,uint32_t,1,passed on or copied as one
 parameter,101582f0 Target_InvokeFieldCallback,in_edi,uint32_t,1,passed on or copied as one
 parameter,101582f0 Target_InvokeFieldCallback,in_esi,uint32_t,1,passed on or copied as one
@@ -14285,10 +14284,12 @@ parameter,1015bbd0 CTkItemData_CTkItemData_do_BitFilterCalc,in_ebp,uintptr_t,1,p
 parameter,1015bbd0 CTkItemData_CTkItemData_do_BitFilterCalc,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,1015bbd0 CTkItemData_CTkItemData_do_BitFilterCalc,in_edi,uintptr_t,1,passed on or copied as one
 parameter,1015bbd0 CTkItemData_CTkItemData_do_BitFilterCalc,in_esi,uintptr_t,1,passed on or copied as one
-parameter,1015bc10 TargetMenu_IsCachedPtrMatch_wrapper,in_ebp,uintptr_t,1,passed on or copied as one
-parameter,1015bc10 TargetMenu_IsCachedPtrMatch_wrapper,in_ebx,uintptr_t,1,passed on or copied as one
-parameter,1015bc10 TargetMenu_IsCachedPtrMatch_wrapper,in_edi,uintptr_t,1,passed on or copied as one
-parameter,1015bc10 TargetMenu_IsCachedPtrMatch_wrapper,in_esi,uintptr_t,1,passed on or copied as one
+parameter,1015bc10 TargetMenu_IsCachedPtrMatch_wrapper,arg1,uint32_t,1,passed on or copied as one
+parameter,1015bc10 TargetMenu_IsCachedPtrMatch_wrapper,in_ebp,uint32_t,1,passed on or copied as one
+parameter,1015bc10 TargetMenu_IsCachedPtrMatch_wrapper,in_ebx,uint32_t,1,passed on or copied as one
+parameter,1015bc10 TargetMenu_IsCachedPtrMatch_wrapper,in_edi,uint32_t,1,passed on or copied as one
+parameter,1015bc10 TargetMenu_IsCachedPtrMatch_wrapper,in_esi,uint32_t,1,passed on or copied as one
+parameter,1015bc10 TargetMenu_IsCachedPtrMatch_wrapper,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1015bc40 CTkItemData_LoadItemDataNow_NOICON,arg1,uint32_t,1,passed on or copied as one
 parameter,1015bc40 CTkItemData_LoadItemDataNow_NOICON,in_edi,uint32_t,1,passed on or copied as one
 parameter,1015bc40 CTkItemData_LoadItemDataNow_NOICON,in_esi,uint32_t,1,passed on or copied as one
@@ -14304,13 +14305,12 @@ parameter,1015bd70 CTkItemData_IsLoaded,in_esi,uintptr_t,1,passed on or copied a
 parameter,1015bd70 CTkItemData_IsLoaded,param_1,uintptr_t,1,passed on or copied as one
 parameter,1015bd70 CTkItemData_IsLoaded,param_5,uint32_t,1,passed on or copied as one
 parameter,1015bd70 CTkItemData_IsLoaded,param_7,uintptr_t,1,passed on or copied as one
-parameter,1015bdb0 CTkItemData_CTkItemData_do_GetItemDataMenber,arg1,uint32_t,1,used as an address
-parameter,1015bdb0 CTkItemData_CTkItemData_do_GetItemDataMenber,arg6,uint32_t,1,passed on or copied as one
-parameter,1015bdb0 CTkItemData_CTkItemData_do_GetItemDataMenber,in_ebp,uint32_t,1,passed on or copied as one
-parameter,1015bdb0 CTkItemData_CTkItemData_do_GetItemDataMenber,in_ebx,uint32_t,1,passed on or copied as one
-parameter,1015bdb0 CTkItemData_CTkItemData_do_GetItemDataMenber,in_edi,uint32_t,1,passed on or copied as one
-parameter,1015bdb0 CTkItemData_CTkItemData_do_GetItemDataMenber,in_edx,uint32_t,1,passed on or copied as one
-parameter,1015bdb0 CTkItemData_CTkItemData_do_GetItemDataMenber,pnx_sp0_src,uint32_t,1,used as an address
+parameter,1015bdb0 CTkItemData_CTkItemData_do_GetItemDataMenber,arg6,uintptr_t,1,passed on or copied as one
+parameter,1015bdb0 CTkItemData_CTkItemData_do_GetItemDataMenber,arg7,uint32_t,1,passed on or copied as one
+parameter,1015bdb0 CTkItemData_CTkItemData_do_GetItemDataMenber,in_ebp,uintptr_t,1,passed on or copied as one
+parameter,1015bdb0 CTkItemData_CTkItemData_do_GetItemDataMenber,in_ebx,uintptr_t,1,passed on or copied as one
+parameter,1015bdb0 CTkItemData_CTkItemData_do_GetItemDataMenber,in_edi,uintptr_t,1,passed on or copied as one
+parameter,1015bdb0 CTkItemData_CTkItemData_do_GetItemDataMenber,in_edx,uintptr_t,1,passed on or copied as one
 parameter,1015be00 CTkItemData_do_GetEntryPtr_a,arg2,uint32_t,1,passed on or copied as one
 parameter,1015be00 CTkItemData_do_GetEntryPtr_a,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1015c050 CTkItemData_do_GetEntryPtr,arg1,uintptr_t,1,passed on or copied as one
@@ -15468,6 +15468,7 @@ parameter,10196770 OnKeyDown_16FsMainConfigMenuFss_native,in_zf,uint32_t,1,passe
 parameter,10196770 OnKeyDown_16FsMainConfigMenuFss_native,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101969f0 FsGameConfigMenuSubA_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,101969f0 FsGameConfigMenuSubA_deleting_dtor,param_1,uintptr_t,1,passed on or copied as one
+parameter,10196a20 FsConfigMenu_DrawButtonShape,arg1,uint32_t,1,passed on or copied as one
 parameter,10196a20 FsConfigMenu_DrawButtonShape,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10196a20 FsConfigMenu_DrawButtonShape,in_ebx,uint32_t,1,passed on or copied as one
 parameter,10196a20 FsConfigMenu_DrawButtonShape,in_edi,uint32_t,1,passed on or copied as one
@@ -15826,7 +15827,6 @@ parameter,1019b800 menu_keylayou_fn_1019b800,param_2,uintptr_t,1,passed on or co
 parameter,1019b830 KeyLayoutMenu_draw_buttons_step_GetButtonStatus,arg1,uintptr_t,1,passed on or copied as one
 parameter,1019b890 ConfigEffectsMenu_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,1019b900 ConfigEffectsMenu_OnDrawCalc,pnx_sp0_src,uint32_t,1,used as an address
-parameter,1019b950 ConfigEffectsMenu_OnDrawPrimitive,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1019b9c0 ConfigEffectsMenu_OnKeyDown,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1019bb40 ConfigEffectsMenu_do_TestBit,arg1,uint32_t,1,passed on or copied as one
 parameter,1019bb40 ConfigEffectsMenu_do_TestBit,arg2,uint32_t,1,passed on or copied as one
@@ -15849,8 +15849,8 @@ parameter,1019c060 FsLanguageConfigMenuSubA_OnDrawPrimitive_step_GetButtonLocate
 parameter,1019c060 FsLanguageConfigMenuSubA_OnDrawPrimitive_step_GetButtonLocate,in_esi,uint32_t,1,passed on or copied as one
 parameter,1019c060 FsLanguageConfigMenuSubA_OnDrawPrimitive_step_GetButtonLocate,in_fswx,uint32_t,1,passed on or copied as one
 parameter,1019c060 FsLanguageConfigMenuSubA_OnDrawPrimitive_step_GetButtonLocate,pnx_sp0_src,uint32_t,1,used as an address
-parameter,1019c100 FsLanguageConfigMenuSubA_OnDrawPrimitive,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1019c1e0 FsGlobalConfigMenu_dtor,in_esi,uintptr_t,1,passed on or copied as one
+parameter,1019c210 FsGlobalConfigMenu_OnInitialUpdatePrimitive,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1019c260 FsGlobalConfigMenu_OnDrawPrimitive,in_ebp,uint32_t,1,passed on or copied as one
 parameter,1019c260 FsGlobalConfigMenu_OnDrawPrimitive,in_ebx,uint32_t,1,passed on or copied as one
 parameter,1019c260 FsGlobalConfigMenu_OnDrawPrimitive,in_edi,uint32_t,1,passed on or copied as one
@@ -15958,6 +15958,7 @@ parameter,1019dc60 FsKeyboardConfigMenu_select_key_entry,in_zf,uint32_t,1,passed
 parameter,1019dc60 FsKeyboardConfigMenu_select_key_entry,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1019ddd0 FsKeyboardConfigMenu_keyboardStoreToMenu,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1019de50 FsKeyboardConfigMenu_do_set_master_volume_and_reset,pnx_sp0_src,uint32_t,1,used as an address
+parameter,1019df40 FsShortcutConfigMenu_OnDrawPrimitive_step_GetButtonLocate,arg1,uintptr_t,1,passed on or copied as one
 parameter,1019df40 FsShortcutConfigMenu_OnDrawPrimitive_step_GetButtonLocate,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,1019df40 FsShortcutConfigMenu_OnDrawPrimitive_step_GetButtonLocate,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,1019df40 FsShortcutConfigMenu_OnDrawPrimitive_step_GetButtonLocate,in_edi,uintptr_t,1,passed on or copied as one
@@ -16138,7 +16139,7 @@ parameter,101a2a90 FsMacroContainer_clearMacro,pnx_sp0_src,uint32_t,1,used as an
 parameter,101a2be0 YkWndMacroButtonEdit_do_incrementPage_a,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,101a2c80 YkWndMacroButtonEdit_do_incrementPage,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,101a2d30 FsMacroEdit_open_editors_step_incrementPage,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101a2e00 MacroBookOptionsMenu_ctor_inner_step_b,param_2,uintptr_t,1,passed on or copied as one
+parameter,101a2e00 MacroBookOptionsMenu_ctor_inner_step_b,param_2,uint32_t,1,passed on or copied as one
 parameter,101a2e30 FsMPaletteOneMenu_FsMPaletteOneMenu_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,101a2e80 FsMacroController_onKeyDown,in_ebx,uint32_t,1,passed on or copied as one
 parameter,101a2e80 FsMacroController_onKeyDown,in_edi,uint32_t,1,passed on or copied as one
@@ -16199,7 +16200,7 @@ parameter,101a4410 FsMPaletteTwoMenu_do_SetCursol,in_of,uint32_t,1,passed on or 
 parameter,101a4410 FsMPaletteTwoMenu_do_SetCursol,in_pf,uint32_t,1,passed on or copied as one
 parameter,101a4410 FsMPaletteTwoMenu_do_SetCursol,in_sf,uint32_t,1,passed on or copied as one
 parameter,101a4410 FsMPaletteTwoMenu_do_SetCursol,in_zf,uintptr_t,1,passed on or copied as one
-parameter,101a4440 MacroBookOptionsMenu_ctor_inner_step_a,param_2,uintptr_t,1,passed on or copied as one
+parameter,101a4440 MacroBookOptionsMenu_ctor_inner_step_a,param_2,uint32_t,1,passed on or copied as one
 parameter,101a4460 FsMPaletteTwoMenu_fn_101a4460,in_esi,uintptr_t,1,passed on or copied as one
 parameter,101a44d0 FsMacroEditor_openMacroEditSelect,in_ebx,uint32_t,1,passed on or copied as one
 parameter,101a44d0 FsMacroEditor_openMacroEditSelect,in_edi,uint32_t,1,passed on or copied as one
@@ -16320,14 +16321,15 @@ parameter,101a64b0 menu_mcres20_OnKeyDown,in_edx,uint32_t,1,passed on or copied 
 parameter,101a64b0 menu_mcres20_OnKeyDown,in_esi,uint32_t,1,passed on or copied as one
 parameter,101a64b0 menu_mcres20_OnKeyDown,in_zf,uint32_t,1,passed on or copied as one
 parameter,101a64b0 menu_mcres20_OnKeyDown,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101a6510 menu_mcrselop_fn_101a6510,arg1,uint32_t,1,passed on or copied as one
 parameter,101a6510 menu_mcrselop_fn_101a6510,in_ebp,uint32_t,1,passed on or copied as one
 parameter,101a6510 menu_mcrselop_fn_101a6510,in_esi,uint32_t,1,passed on or copied as one
 parameter,101a6510 menu_mcrselop_fn_101a6510,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101a6580 MacroBookOptionsMenu_OnInitialUpdatePrimitive,pnx_sp0_src,uint32_t,1,used as an address
+parameter,101a65e0 MacroBookOptionsMenu_OnDestroyPrimitive,in_edx,uint32_t,1,passed on or copied as one
+parameter,101a65e0 MacroBookOptionsMenu_OnDestroyPrimitive,pnx_sp0_src,uint32_t,1,used as an address
+parameter,101a6610 menu_mcrselop_fn_101a6610,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101a6670 menu_mcrselop_fn_101a6670,in_esi,uint32_t,1,passed on or copied as one
 parameter,101a6670 menu_mcrselop_fn_101a6670,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101a6750 menu_mcrselop_fn_101a6750,arg1,uint32_t,1,passed on or copied as one
 parameter,101a6750 menu_mcrselop_fn_101a6750,in_ebp,uint32_t,1,passed on or copied as one
 parameter,101a6750 menu_mcrselop_fn_101a6750,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101a67c0 MacroBookOptionsMenu_OnDrawPrimitive,in_esi,uint32_t,1,passed on or copied as one
@@ -16589,7 +16591,6 @@ parameter,101ae3e0 MainFlow_keyboard_shortcut_dispatch,in_esi,uintptr_t,1,passed
 parameter,101ae570 FsShortcutManager_OpenCommandline,in_ebp,uint32_t,1,passed on or copied as one
 parameter,101ae570 FsShortcutManager_OpenCommandline,in_esi,uint32_t,1,passed on or copied as one
 parameter,101ae570 FsShortcutManager_OpenCommandline,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101ae600 FsShortcutManager_copy_decided_text,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101ae790 FsShortcutManager_store_command_text,arg1,uintptr_t,1,passed on or copied as one
 parameter,101ae840 FsShortcutManager_DoItemOpen,in_ebp,uint32_t,1,passed on or copied as one
 parameter,101ae840 FsShortcutManager_DoItemOpen,in_ebx,uint32_t,1,passed on or copied as one
@@ -16764,7 +16765,7 @@ parameter,101b53c0 FsTextInput_FsTextInput_onCandidateListEvent,pnx_sp0_src,uint
 parameter,101b56d0 FsTextInput_FsTextInput_getCandidateList,in_esi,uint32_t,1,passed on or copied as one
 parameter,101b56d0 FsTextInput_FsTextInput_getCandidateList,param_2,uint32_t,1,used as an address
 parameter,101b5760 FsTextInput_FsTextInput_openCommandline,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101b5800 FsTextInput_FsTextInput_closeCommandline,in_esi,uintptr_t,1,passed on or copied as one
+parameter,101b5800 FsTextInput_FsTextInput_closeCommandline,in_esi,uint32_t,1,passed on or copied as one
 parameter,101b5850 FsTextInput_FsTextInput_changeMode,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101b5aa0 FsTextInput_FsTextInput_closeSoftkey,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101b5b10 FsTextInput_FsTextInput_returnToSoftKey,pnx_sp0_src,uint32_t,1,used as an address
@@ -17545,7 +17546,7 @@ parameter,101c5a70 XiAtelMess_do_readFile,arg2,uint32_t,1,passed on or copied as
 parameter,101c5a70 XiAtelMess_do_readFile,arg3,uint32_t,1,passed on or copied as one
 parameter,101c5a70 XiAtelMess_do_readFile,in_ebx,uint32_t,1,passed on or copied as one
 parameter,101c5a70 XiAtelMess_do_readFile,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101c5b30 XiAtelMess_do_FileMngFindFileNumKind1,pnx_sp0_src,uint32_t,1,used as an address
+parameter,101c5b30 XiAtelMess_do_FileMngFindFileNumKind1,in_esi,uintptr_t,1,passed on or copied as one
 parameter,101c5be0 XiTextInputContext_ctor,arg5,uint32_t,1,passed on or copied as one
 parameter,101c5be0 XiTextInputContext_ctor,arg6,uint32_t,1,passed on or copied as one
 parameter,101c5be0 XiTextInputContext_ctor,pnx_sp0_src,uint32_t,1,used as an address
@@ -17583,10 +17584,10 @@ parameter,101c6e50 YkAlbum_ctor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,101c6e70 album_index_filename,in_esi,uintptr_t,1,passed on or copied as one
 parameter,101c6ff0 album_photo_delete_files,arg1,uint32_t,1,passed on or copied as one
 parameter,101c6ff0 album_photo_delete_files,in_ebp,uint32_t,1,passed on or copied as one
-parameter,101c70d0 album_do_dtor,arg1,uint32_t,1,passed on or copied as one
-parameter,101c70d0 album_do_dtor,arg3,uint32_t,1,passed on or copied as one
-parameter,101c70d0 album_do_dtor,in_ebp,uint32_t,1,passed on or copied as one
-parameter,101c70d0 album_do_dtor,in_esi,uint32_t,1,passed on or copied as one
+parameter,101c70d0 album_do_dtor,arg1,uintptr_t,1,passed on or copied as one
+parameter,101c70d0 album_do_dtor,arg3,uintptr_t,1,passed on or copied as one
+parameter,101c70d0 album_do_dtor,in_ebp,uintptr_t,1,passed on or copied as one
+parameter,101c70d0 album_do_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,101c7130 album_do_dtor_wrapper_a,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101c71d0 YkBitmap_dtor_wrapper,arg1,uint32_t,1,passed on or copied as one
 parameter,101c71d0 YkBitmap_dtor_wrapper,arg2,uint32_t,1,used as an address
@@ -17674,6 +17675,8 @@ parameter,101c8910 YkLocalTime,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101c8b80 free_strcmpi_wrapper_101c8b80,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101c8c00 YmTask_dtor_step_file_buffer_free_step_ReleaseChain,in_edi,uintptr_t,1,passed on or copied as one
 parameter,101c8c00 YmTask_dtor_step_file_buffer_free_step_ReleaseChain,in_esi,uintptr_t,1,passed on or copied as one
+parameter,101c8d10 sqLocalTime,arg_0x4,uint32_t,1,passed on or copied as one
+parameter,101c8d10 sqLocalTime,in_esi,uint32_t,1,passed on or copied as one
 parameter,101c8d10 sqLocalTime,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101c8da0 YkMyroom_draw_cursor_model,arg1,uint32_t,1,used as an address
 parameter,101c8da0 YkMyroom_draw_cursor_model,arg2,uint32_t,1,used as an address
@@ -17964,10 +17967,9 @@ parameter,101cba20 YkWndBazarSellCtrl_DispFilter_shared_step,arg2,uint32_t,1,use
 parameter,101cba20 YkWndBazarSellCtrl_DispFilter_shared_step,arg3,uint32_t,1,passed on or copied as one
 parameter,101cba80 CTkLootMenu_count_items,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101cbb80 CTkItemData_do_GetItemDataMenber_inner_step_inner_step,arg2,uintptr_t,1,passed on or copied as one
-parameter,101cbbe0 CTkItemData_do_GetItemDataMenber_inner_step,arg2,uint32_t,1,passed on or copied as one
-parameter,101cbbe0 CTkItemData_do_GetItemDataMenber_inner_step,arg_0x4,uint32_t,1,passed on or copied as one
-parameter,101cbbe0 CTkItemData_do_GetItemDataMenber_inner_step,in_edx,uint32_t,1,passed on or copied as one
-parameter,101cbbe0 CTkItemData_do_GetItemDataMenber_inner_step,pnx_sp0_src,uint32_t,1,used as an address
+parameter,101cbbe0 CTkItemData_do_GetItemDataMenber_inner_step,arg2,uintptr_t,1,passed on or copied as one
+parameter,101cbbe0 CTkItemData_do_GetItemDataMenber_inner_step,arg_0x4,uintptr_t,1,passed on or copied as one
+parameter,101cbbe0 CTkItemData_do_GetItemDataMenber_inner_step,in_edx,uintptr_t,1,passed on or copied as one
 parameter,101cc0d0 YkMyroom_fn_101cc0d0,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,101cc0d0 YkMyroom_fn_101cc0d0,in_edx,uintptr_t,1,passed on or copied as one
 parameter,101cc1d0 YkCommon_ActorTest1D0,pnx_sp0_src,uint32_t,1,used as an address
@@ -18733,7 +18735,8 @@ parameter,101dfbb0 KaMenuMagicSortSubC_OnDrawPrimitive,in_sf,uint32_t,1,passed o
 parameter,101dfbb0 KaMenuMagicSortSubC_OnDrawPrimitive,in_zf,uint32_t,1,passed on or copied as one
 parameter,101dfbb0 KaMenuMagicSortSubC_OnDrawPrimitive,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101dfc40 KaMenuMagicSortSubB_OnKeyDown,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101dfc80 KaMenuMagicSortSubB_do_get_entry_a,in_ebp,uintptr_t,1,passed on or copied as one
+parameter,101dfc80 KaMenuMagicSortSubB_do_get_entry_a,in_ebp,uint32_t,1,passed on or copied as one
+parameter,101dfc80 KaMenuMagicSortSubB_do_get_entry_a,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101dfd60 KaMenuMagicSortSubB_do_get_entry,in_ebp,uint32_t,1,passed on or copied as one
 parameter,101dfd60 KaMenuMagicSortSubB_do_get_entry,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101dfe30 KaMenuMagicSortSubA_make_spell_list,arg1,uint32_t,1,used as an address
@@ -19724,6 +19727,7 @@ parameter,101f4bb0 YkWndListItem_DrawColor,in_sf,uint32_t,1,passed on or copied 
 parameter,101f4bb0 YkWndListItem_DrawColor,in_zf,uint32_t,1,passed on or copied as one
 parameter,101f4bb0 YkWndListItem_DrawColor,machine_ebp,uint32_t,1,passed on or copied as one
 parameter,101f66b0 menu_roomlist_fn_101f66b0,in_edx,uintptr_t,1,passed on or copied as one
+parameter,101f6720 YkWndList_YkWndList_PrintHelp,arg1,uint32_t,1,passed on or copied as one
 parameter,101f6720 YkWndList_YkWndList_PrintHelp,in_esi,uint32_t,1,passed on or copied as one
 parameter,101f6720 YkWndList_YkWndList_PrintHelp,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101f68b0 YkWndList_OnInitialUpdatePrimitive,in_edx,uint32_t,1,passed on or copied as one
@@ -19763,20 +19767,19 @@ parameter,101f6c70 menu_roomlist_fn_101f6c70,pnx_sp0_src,uint32_t,1,used as an a
 parameter,101f7020 YkWndList_SetItem,in_edx,uint32_t,1,passed on or copied as one
 parameter,101f7020 YkWndList_SetItem,in_esi,uint32_t,1,passed on or copied as one
 parameter,101f7020 YkWndList_SetItem,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101f7080 YkWndList_SetCurPos,arg2,uint32_t,1,passed on or copied as one
-parameter,101f7080 YkWndList_SetCurPos,in_df,uint32_t,1,passed on or copied as one
-parameter,101f7080 YkWndList_SetCurPos,in_eax,uint32_t,1,passed on or copied as one
-parameter,101f7080 YkWndList_SetCurPos,in_ebp,uint32_t,1,passed on or copied as one
-parameter,101f7080 YkWndList_SetCurPos,in_ebx,uint32_t,1,passed on or copied as one
-parameter,101f7080 YkWndList_SetCurPos,in_edi,uint32_t,1,passed on or copied as one
-parameter,101f7080 YkWndList_SetCurPos,in_edx,uint32_t,1,passed on or copied as one
-parameter,101f7080 YkWndList_SetCurPos,in_esi,uint32_t,1,passed on or copied as one
+parameter,101f7080 YkWndList_SetCurPos,arg2,uintptr_t,1,passed on or copied as one
+parameter,101f7080 YkWndList_SetCurPos,in_df,uintptr_t,1,passed on or copied as one
+parameter,101f7080 YkWndList_SetCurPos,in_eax,uintptr_t,1,passed on or copied as one
+parameter,101f7080 YkWndList_SetCurPos,in_ebp,uintptr_t,1,passed on or copied as one
+parameter,101f7080 YkWndList_SetCurPos,in_ebx,uintptr_t,1,passed on or copied as one
+parameter,101f7080 YkWndList_SetCurPos,in_edi,uintptr_t,1,passed on or copied as one
+parameter,101f7080 YkWndList_SetCurPos,in_edx,uintptr_t,1,passed on or copied as one
+parameter,101f7080 YkWndList_SetCurPos,in_esi,uintptr_t,1,passed on or copied as one
 parameter,101f7080 YkWndList_SetCurPos,in_fswx,uint32_t,1,passed on or copied as one
 parameter,101f7080 YkWndList_SetCurPos,in_of,uint32_t,1,passed on or copied as one
 parameter,101f7080 YkWndList_SetCurPos,in_pf,uint32_t,1,passed on or copied as one
 parameter,101f7080 YkWndList_SetCurPos,in_sf,uint32_t,1,passed on or copied as one
-parameter,101f7080 YkWndList_SetCurPos,in_zf,uint32_t,1,passed on or copied as one
-parameter,101f7080 YkWndList_SetCurPos,pnx_sp0_src,uint32_t,1,used as an address
+parameter,101f7080 YkWndList_SetCurPos,in_zf,uintptr_t,1,passed on or copied as one
 parameter,101f7100 YkWndList_GetCurPos,ecx,uint32_t,1,passed on or copied as one
 parameter,101f7120 YkWndListItem_wraps_InitFourSlots,arg3,uint32_t,1,passed on or copied as one
 parameter,101f7120 YkWndListItem_wraps_InitFourSlots,pnx_sp0_src,uint32_t,1,used as an address
@@ -21205,6 +21208,7 @@ parameter,10211690 YkZip_ctor_inner_step_step_clamp_length,in_ebx,uint32_t,1,pas
 parameter,10211690 YkZip_ctor_inner_step_step_clamp_length,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102117e0 YkZip_ctor_inner_step,param_4,uintptr_t,1,passed on or copied as one
 parameter,10211830 YkZip_Open_PUcii,pnx_sp0_src,uint32_t,1,used as an address
+parameter,10211990 YkZip_Close,arg3,uint32_t,1,passed on or copied as one
 parameter,10211990 YkZip_Close,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10211a80 YkZip_Set,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10211c60 YkZip_Get,arg3,uint32_t,1,passed on or copied as one
@@ -22932,8 +22936,7 @@ parameter,1023f7a0 CIwHnCancel_OnDrawCalc,in_zf,uint32_t,1,passed on or copied a
 parameter,1023f7a0 CIwHnCancel_OnDrawCalc,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1023f8b0 CIwHnName_ctor,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1023f970 CIwHnName_CIwHnName_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
-parameter,1023f990 CIwHnName_dtor,in_eax,uint32_t,1,passed on or copied as one
-parameter,1023f990 CIwHnName_dtor,pnx_sp0_src,uint32_t,1,used as an address
+parameter,1023f990 CIwHnName_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,1023f9c0 CIwHnName_OnInitialUpdatePrimitive,in_esi,uint32_t,1,passed on or copied as one
 parameter,1023f9c0 CIwHnName_OnInitialUpdatePrimitive,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1023fa60 CIwHnName_OnUpdatePrimitive,in_esi,uint32_t,1,passed on or copied as one
@@ -23034,6 +23037,7 @@ parameter,10244680 XiFileImpl_execUserDirectory_step_Checksum,arg_0x4,uint32_t,1
 parameter,10244680 XiFileImpl_execUserDirectory_step_Checksum,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102447a0 XiFileImpl_wraps_Swap16,arg1,uintptr_t,1,passed on or copied as one
 parameter,102447e0 save_data_slot_compress,in_ebp,uintptr_t,1,passed on or copied as one
+parameter,10244930 XiFileManager_do_getUserFileSize,arg1,uint32_t,1,passed on or copied as one
 parameter,10244930 XiFileManager_do_getUserFileSize,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10244aa0 save_data_show_progress_menu,in_ebx,uint32_t,1,passed on or copied as one
 parameter,10244aa0 save_data_show_progress_menu,in_zf,uint32_t,1,passed on or copied as one
@@ -23062,11 +23066,8 @@ parameter,10245480 Lobby_load_and_execute_scheduler,in_ebx,uint32_t,1,passed on 
 parameter,10245480 Lobby_load_and_execute_scheduler,in_edi,uint32_t,1,passed on or copied as one
 parameter,10245480 Lobby_load_and_execute_scheduler,in_fswx,uint32_t,1,passed on or copied as one
 parameter,10245480 Lobby_load_and_execute_scheduler,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10245500 LobbyScreen_ReleaseResource,in_ebp,uint32_t,1,passed on or copied as one
-parameter,10245500 LobbyScreen_ReleaseResource,in_edi,uint32_t,1,passed on or copied as one
-parameter,10245500 LobbyScreen_ReleaseResource,in_esi,uint32_t,1,passed on or copied as one
-parameter,10245500 LobbyScreen_ReleaseResource,in_fswx,uint32_t,1,passed on or copied as one
-parameter,10245500 LobbyScreen_ReleaseResource,pnx_sp0_src,uint32_t,1,used as an address
+parameter,10245500 LobbyScreen_ReleaseResource,in_edi,uintptr_t,1,passed on or copied as one
+parameter,10245500 LobbyScreen_ReleaseResource,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10245620 LobbyThread_Start,in_esi,uint32_t,1,passed on or copied as one
 parameter,10245670 LobbyThread_Proc,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10245670 LobbyThread_Proc,in_fswx,uint32_t,1,passed on or copied as one
@@ -23074,7 +23075,7 @@ parameter,10245670 LobbyThread_Proc,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10245a90 lobby_set_weather_and_time,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10245a90 lobby_set_weather_and_time,in_edi,uint32_t,1,passed on or copied as one
 parameter,10245c80 YmSoundElem_init_globals_inner_step_c,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10245d50 YmSoundElem_shutdown_stream_step_sound_stream_thread_stop,pnx_sp0_src,uint32_t,1,used as an address
+parameter,10245db0 sound_stream_thread_stop,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10245ed0 YmSoundElem_shutdown_stream_step_SendCmd6,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10246050 se_sep_check_magic,arg1,uint32_t,1,used as an address
 parameter,10246050 se_sep_check_magic,arg2,uint32_t,1,passed on or copied as one
@@ -23278,6 +23279,7 @@ parameter,10250e30 StChannel_AllocFromPool,in_ebx,uint32_t,1,passed on or copied
 parameter,10250e30 StChannel_AllocFromPool,in_edi,uint32_t,1,passed on or copied as one
 parameter,10250e30 StChannel_AllocFromPool,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10250ee0 StChannelItemAssignBuffer,arg1,uintptr_t,1,passed on or copied as one
+parameter,10250f30 StChannelItemResolve,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10251040 StChannelItem_debug_printf,arg1,uint32_t,1,passed on or copied as one
 parameter,10251040 StChannelItem_debug_printf,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10251040 StChannelItem_debug_printf,in_esi,uint32_t,1,passed on or copied as one
@@ -23286,6 +23288,7 @@ parameter,10251090 StChannel_RegisterItem,pnx_sp0_src,uint32_t,1,used as an addr
 parameter,102511d0 StChannel_SetValue9C,arg_0x4,uint32_t,1,used as an address
 parameter,102511d0 StChannel_SetValue9C,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10251220 StChannel_ApplyItem,pnx_sp0_src,uint32_t,1,used as an address
+parameter,102512d0 StChannelItemClear,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10251340 StAvatar_UpdateFlag2,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10251390 StAvatar_GetValue2B,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102513e0 StAvatar_GetValue2A,pnx_sp0_src,uint32_t,1,used as an address
@@ -23335,6 +23338,7 @@ parameter,102528a0 StModelItemReadFinishDMP,arg1,uintptr_t,1,passed on or copied
 parameter,102528f0 StModelItem_Resolve,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10252ae0 StModelItem_SetPositionAndScale,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10252b70 StModelItem_SetVec78,pnx_sp0_src,uint32_t,1,used as an address
+parameter,10252be0 StModelItem_do_GetItemKind2,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10252c30 StModelItem_ClearModelItem,param_1,uint32_t,1,used as an address
 parameter,10252c50 StModelItem_Refresh,machine_esi,uint32_t,1,passed on or copied as one
 parameter,10252c50 StModelItem_Refresh,pnx_sp0_src,uint32_t,1,used as an address
@@ -23447,12 +23451,9 @@ parameter,10257ba0 DmsgText_BindSource_wrapper,param_2,uint32_t,1,passed on or c
 parameter,10257ba0 DmsgText_BindSource_wrapper,param_3,uint32_t,1,passed on or copied as one
 parameter,10257bc0 DmsgText_BindSource,param_1,uintptr_t,1,passed on or copied as one
 parameter,10257bc0 DmsgText_BindSource,param_2,uintptr_t,1,passed on or copied as one
-parameter,10257be0 DmsgText_GetRowBytes,param_1,uint32_t,1,used as an address
-parameter,10257bf0 DmsgText_BindDataAndMark,arg1,uint32_t,1,passed on or copied as one
-parameter,10257bf0 DmsgText_BindDataAndMark,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10257c10 DmsgText_BindData,arg1,uint32_t,1,passed on or copied as one
-parameter,10257c10 DmsgText_BindData,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10257ca0 DmsgText_GetRowInfo,arg2,uint32_t,1,passed on or copied as one
+parameter,10257bf0 DmsgText_BindDataAndMark,arg1,uintptr_t,1,passed on or copied as one
+parameter,10257c10 DmsgText_BindData,arg1,uintptr_t,1,passed on or copied as one
+parameter,10257ca0 DmsgText_GetRowInfo,arg2,uintptr_t,1,passed on or copied as one
 parameter,10257d00 XiAtelMess_do_InvertBytes,arg1,uint32_t,1,passed on or copied as one
 parameter,10257d00 XiAtelMess_do_InvertBytes,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10257d60 DmsgText_GetEntryPtr_method,param_1,uintptr_t,1,passed on or copied as one
@@ -23899,14 +23900,11 @@ parameter,10269250 CCmdQueue_New,arg7,uint32_t,1,passed on or copied as one
 parameter,10269250 CCmdQueue_New,arg8,uint32_t,1,passed on or copied as one
 parameter,10269250 CCmdQueue_New,arg9,uint32_t,1,passed on or copied as one
 parameter,10269250 CCmdQueue_New,machine_esi,uint32_t,1,used as an address
-parameter,10269bd0 CBaseList_FindI,pnx_sp0_src,uint32_t,1,used as an address
+parameter,10269c30 CBaseList_RemoveI,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10269cb0 CBaseList_AddTailI,arg1,uintptr_t,1,passed on or copied as one
 parameter,10269cb0 CBaseList_AddTailI,in_esi,uintptr_t,1,passed on or copied as one
-parameter,10269d20 CBaseList_AddHeadI,arg1,uintptr_t,1,passed on or copied as one
 parameter,10269d90 CBaseList_AddTail_list,in_esi,uintptr_t,1,passed on or copied as one
-parameter,10269e30 CBaseList_AddTail,arg2,uintptr_t,1,passed on or copied as one
 parameter,10269e30 CBaseList_AddTail,in_esi,uintptr_t,1,passed on or copied as one
-parameter,10269eb0 CBaseList_AddAfter_list,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10269f90 CBaseList_AddBefore_list,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1026a2a0 CMediaType_operator_ne,param_1,uintptr_t,1,passed on or copied as one
 parameter,1026a2d0 CMediaType_Set,in_eax,uintptr_t,1,passed on or copied as one
@@ -23967,16 +23965,13 @@ parameter,1026e480 StAvatar_AllocArrays,in_ebp,uint32_t,1,passed on or copied as
 parameter,1026e480 StAvatar_AllocArrays,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1026e550 StAvatar_InitModel,in_esi,uint32_t,1,used as an address
 parameter,1026e5b0 StAvatar_UpdateModels,arg1,uint32_t,1,passed on or copied as one
-parameter,1026e5b0 StAvatar_UpdateModels,in_ebp,uint32_t,1,passed on or copied as one
 parameter,1026e5b0 StAvatar_UpdateModels,in_ebx,uint32_t,1,passed on or copied as one
 parameter,1026e750 StAvatar_do_sqgxContext_SelectShaderMode,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1026e920 StAvatar_in_file_mdl,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1026ea20 mdlLoadDMB,arg3,uint32_t,1,passed on or copied as one
 parameter,1026ea20 mdlLoadDMB,in_edx,uint32_t,1,passed on or copied as one
-parameter,1026ea20 mdlLoadDMB,in_zf,uint32_t,1,passed on or copied as one
 parameter,1026ea20 mdlLoadDMB,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1026ec10 mdlRegister,pnx_sp0_src,uint32_t,1,used as an address
-parameter,1026ece0 Mdl_FreeAllSlots,in_zf,uint32_t,1,passed on or copied as one
 parameter,1026ece0 Mdl_FreeAllSlots,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1026ee80 mdlChannelAdd,arg2,uint32_t,1,passed on or copied as one
 parameter,1026ee80 mdlChannelAdd,in_cf,uint32_t,1,passed on or copied as one
@@ -24033,7 +24028,6 @@ parameter,10270310 Mdl_global_state_small_m,arg2,uint32_t,1,used as an address
 parameter,10270340 Mdl_do_GetItemKind2,arg2,uint32_t,1,used as an address
 parameter,10270340 Mdl_do_GetItemKind2,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102703b0 Mdl_global_state_small_n,arg2,uint32_t,1,used as an address
-parameter,10270430 Mdl_SetSlotVisible,in_zf,uint32_t,1,passed on or copied as one
 parameter,102704e0 ModelMinMax_in_file_mdl_step_GetItemKind2,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10270570 ModelMinMax_global_state_routine,arg2,uint32_t,1,passed on or copied as one
 parameter,10270570 ModelMinMax_global_state_routine,pnx_sp0_src,uint32_t,1,used as an address
@@ -24100,7 +24094,6 @@ parameter,10273700 SceneCamera_ApplySceneToModel,arg1,uint32_t,1,passed on or co
 parameter,10273700 SceneCamera_ApplySceneToModel,arg2,uint32_t,1,passed on or copied as one
 parameter,10273700 SceneCamera_ApplySceneToModel,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10273830 Mdl_do_sqmdModelShow,in_ebp,uintptr_t,1,passed on or copied as one
-parameter,10273830 Mdl_do_sqmdModelShow,in_zf,uint32_t,1,passed on or copied as one
 parameter,10273920 SceneRecord_in_file_chasm_a,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,10273920 SceneRecord_in_file_chasm_a,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,10273920 SceneRecord_in_file_chasm_a,in_edi,uintptr_t,1,passed on or copied as one
@@ -24140,7 +24133,6 @@ parameter,102750b0 sqTimerNow,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10275170 sqMemInit,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102751f0 sqMemPoolAlloc_do_ClassifyBlock,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10275310 SqMem_ClassifyBlock,param_1,uintptr_t,1,passed on or copied as one
-parameter,10275340 SqMem_GetPayloadEnd,param_1,uint32_t,1,used as an address
 parameter,10275350 SqMem_do_ClassifyBlock,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10275470 sqMemPrintTotals,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10275530 sqMemCheck,pnx_sp0_src,uint32_t,1,used as an address
@@ -24191,10 +24183,10 @@ parameter,10276110 sqMemFree,arg2,uint32_t,1,passed on or copied as one
 parameter,10276110 sqMemFree,arg3,uint32_t,1,passed on or copied as one
 parameter,10276110 sqMemFree,in_df,uint32_t,1,passed on or copied as one
 parameter,10276110 sqMemFree,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10276280 sqgxContext_Create,in_ebp,uintptr_t,1,passed on or copied as one
-parameter,10276280 sqgxContext_Create,in_ebx,uintptr_t,1,passed on or copied as one
-parameter,10276280 sqgxContext_Create,in_edi,uintptr_t,1,passed on or copied as one
-parameter,10276280 sqgxContext_Create,in_esi,uintptr_t,1,passed on or copied as one
+parameter,10276280 sqgxContext_Create,in_ebp,uint32_t,1,passed on or copied as one
+parameter,10276280 sqgxContext_Create,in_ebx,uint32_t,1,passed on or copied as one
+parameter,10276280 sqgxContext_Create,in_edi,uint32_t,1,passed on or copied as one
+parameter,10276280 sqgxContext_Create,in_esi,uint32_t,1,passed on or copied as one
 parameter,102762b0 sqgxContext_Init,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10276900 sqgxContextPrint,arg3,uint32_t,1,passed on or copied as one
 parameter,10277980 sqmdModelNew,in_ebp,uint32_t,1,passed on or copied as one
@@ -24210,12 +24202,13 @@ parameter,10278010 sqmdModelPrint,arg3,uint32_t,1,passed on or copied as one
 parameter,10278010 sqmdModelPrint,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102784b0 sqmdModelUpdate,arg_0x4,uint32_t,1,passed on or copied as one
 parameter,102784b0 sqmdModelUpdate,in_ebx,uint32_t,1,passed on or copied as one
-parameter,102784b0 sqmdModelUpdate,machine_ebp,uint32_t,1,passed on or copied as one
 parameter,102784b0 sqmdModelUpdate,machine_ebx,uint32_t,1,passed on or copied as one
 parameter,102784b0 sqmdModelUpdate,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10278730 SqmdModel_Link,arg2,uint32_t,1,passed on or copied as one
+parameter,10278730 SqmdModel_Link,arg3,uint32_t,1,passed on or copied as one
 parameter,10278730 SqmdModel_Link,arg4,uint32_t,1,passed on or copied as one
 parameter,10278730 SqmdModel_Link,pnx_sp0_src,uint32_t,1,used as an address
+parameter,10278810 SqmdModel_LinkShape,arg2,uint32_t,1,passed on or copied as one
 parameter,10278810 SqmdModel_LinkShape,arg4,uint32_t,1,passed on or copied as one
 parameter,10278810 SqmdModel_LinkShape,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102789b0 sqmdModelAddIllumLight,arg2,uint32_t,1,passed on or copied as one
@@ -24237,9 +24230,7 @@ parameter,10278d20 sqmdModelHide,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10278e30 sqmdModelSetLayerSort,arg_0x8,uintptr_t,1,passed on or copied as one
 parameter,10278e30 sqmdModelSetLayerSort,in_edx,uintptr_t,1,passed on or copied as one
 parameter,10278eb0 sqmdModelLookAt,arg4,uint32_t,1,used as an address
-parameter,10278eb0 sqmdModelLookAt,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10278eb0 sqmdModelLookAt,in_ebx,uint32_t,1,passed on or copied as one
-parameter,10278eb0 sqmdModelLookAt,machine_ebp,uint32_t,1,passed on or copied as one
 parameter,10278eb0 sqmdModelLookAt,machine_ebx,uint32_t,1,passed on or copied as one
 parameter,10278eb0 sqmdModelLookAt,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102790e0 sqmdParseItemCount_in_file_sqmdModel_f,in_edi,uintptr_t,1,passed on or copied as one
@@ -24280,7 +24271,20 @@ parameter,102796c0 SqmdModel_AppendPair68,in_eax,uintptr_t,1,passed on or copied
 parameter,102796c0 SqmdModel_AppendPair68,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,102796c0 SqmdModel_AppendPair68,in_edi,uintptr_t,1,passed on or copied as one
 parameter,102796c0 SqmdModel_AppendPair68,in_esi,uintptr_t,1,passed on or copied as one
+parameter,10279730 sqmdModelGetObjectByIndex,in_eax,uint32_t,1,passed on or copied as one
 parameter,10279730 sqmdModelGetObjectByIndex,pnx_sp0_src,uint32_t,1,used as an address
+parameter,10279850 SqmdModel_GetItemKind0,param_1,uint32_t,1,passed on or copied as one
+parameter,10279850 SqmdModel_GetItemKind0,param_2,uint32_t,1,passed on or copied as one
+parameter,10279870 SqmdModel_GetItemKind1,param_1,uint32_t,1,passed on or copied as one
+parameter,10279870 SqmdModel_GetItemKind1,param_2,uint32_t,1,passed on or copied as one
+parameter,10279890 SqmdModel_GetItemKind2,param_1,uint32_t,1,passed on or copied as one
+parameter,10279890 SqmdModel_GetItemKind2,param_2,uint32_t,1,passed on or copied as one
+parameter,102798b0 SqmdModel_GetItemKind3,param_1,uint32_t,1,passed on or copied as one
+parameter,102798b0 SqmdModel_GetItemKind3,param_2,uint32_t,1,passed on or copied as one
+parameter,102798d0 SqmdModel_GetItemKind4,param_1,uint32_t,1,passed on or copied as one
+parameter,102798d0 SqmdModel_GetItemKind4,param_2,uint32_t,1,passed on or copied as one
+parameter,102798f0 sqmdModelGetObjectByIndex_wrapper,param_1,uint32_t,1,passed on or copied as one
+parameter,102798f0 sqmdModelGetObjectByIndex_wrapper,param_2,uint32_t,1,passed on or copied as one
 parameter,10279910 SqmdModel_in_file_sqmdModel_c,arg2,uintptr_t,1,passed on or copied as one
 parameter,10279910 SqmdModel_in_file_sqmdModel_c,arg4,uintptr_t,1,passed on or copied as one
 parameter,10279910 SqmdModel_in_file_sqmdModel_c,in_eax,uintptr_t,1,passed on or copied as one
@@ -24300,8 +24304,10 @@ parameter,10279b40 sqmdModel_GetShaderName,in_esi,uintptr_t,1,passed on or copie
 parameter,10279b40 sqmdModel_GetShaderName,param_1,uintptr_t,1,passed on or copied as one
 parameter,10279b60 SqmdModel_GetItemNameKind3,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10279b60 SqmdModel_GetItemNameKind3,param_1,uintptr_t,1,passed on or copied as one
+parameter,10279b60 SqmdModel_GetItemNameKind3,param_2,uintptr_t,1,passed on or copied as one
 parameter,10279b80 sqmdModel_GetItemName_wrapper_b,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10279b80 sqmdModel_GetItemName_wrapper_b,param_1,uintptr_t,1,passed on or copied as one
+parameter,10279b80 sqmdModel_GetItemName_wrapper_b,param_2,uintptr_t,1,passed on or copied as one
 parameter,10279ba0 sqmdModel_GetItemName_wrapper,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10279c10 sqmdModelFindObjectByName,arg2,uint32_t,1,passed on or copied as one
 parameter,10279c10 sqmdModelFindObjectByName,arg4,uint32_t,1,used as an address
@@ -24309,7 +24315,6 @@ parameter,10279c10 sqmdModelFindObjectByName,pnx_sp0_src,uint32_t,1,used as an a
 parameter,10279d50 sqmdModelFindShapeByName,param_1,uint32_t,1,passed on or copied as one
 parameter,10279d70 SqmdModel_LookupKind2,param_1,uint32_t,1,passed on or copied as one
 parameter,10279d90 sqmdModelFindSnapByName,param_1,uint32_t,1,passed on or copied as one
-parameter,10279db0 SqmdModel_in_file_sqmdModel,in_edi,uint32_t,1,passed on or copied as one
 parameter,10279db0 SqmdModel_in_file_sqmdModel,in_esi,uint32_t,1,passed on or copied as one
 parameter,10279db0 SqmdModel_in_file_sqmdModel,param_1,uint32_t,1,used as an address
 parameter,10279db0 SqmdModel_in_file_sqmdModel,param_2,uint32_t,1,passed on or copied as one
@@ -24319,7 +24324,6 @@ parameter,10279ef0 sqmdModelFindShaderTag,arg2,uint32_t,1,passed on or copied as
 parameter,10279ef0 sqmdModelFindShaderTag,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10279f60 sqmdModelFindUpdaterTag,arg2,uint32_t,1,passed on or copied as one
 parameter,10279f60 sqmdModelFindUpdaterTag,in_ebx,uint32_t,1,passed on or copied as one
-parameter,10279f60 sqmdModelFindUpdaterTag,in_edi,uint32_t,1,passed on or copied as one
 parameter,10279f60 sqmdModelFindUpdaterTag,in_esi,uint32_t,1,passed on or copied as one
 parameter,10279f60 sqmdModelFindUpdaterTag,machine_esi,uint32_t,1,passed on or copied as one
 parameter,10279f60 sqmdModelFindUpdaterTag,pnx_sp0_src,uint32_t,1,used as an address
@@ -24539,16 +24543,18 @@ parameter,10285970 sq_do_fclose,in_of,uint32_t,1,passed on or copied as one
 parameter,10285970 sq_do_fclose,in_pf,uint32_t,1,passed on or copied as one
 parameter,10285970 sq_do_fclose,in_sf,uint32_t,1,passed on or copied as one
 parameter,10285970 sq_do_fclose,in_zf,uintptr_t,1,passed on or copied as one
-parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,arg1,uintptr_t,1,passed on or copied as one
-parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,in_af,uintptr_t,1,passed on or copied as one
-parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,in_cf,uintptr_t,1,passed on or copied as one
-parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,in_df,uintptr_t,1,passed on or copied as one
-parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,in_edi,uintptr_t,1,passed on or copied as one
-parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,in_esi,uintptr_t,1,passed on or copied as one
+parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,arg1,uint32_t,1,passed on or copied as one
+parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,in_af,uint32_t,1,passed on or copied as one
+parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,in_cf,uint32_t,1,passed on or copied as one
+parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,in_df,uint32_t,1,passed on or copied as one
+parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,in_ebx,uint32_t,1,passed on or copied as one
+parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,in_edi,uint32_t,1,passed on or copied as one
+parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,in_edx,uint32_t,1,passed on or copied as one
 parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,in_of,uint32_t,1,passed on or copied as one
 parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,in_pf,uint32_t,1,passed on or copied as one
 parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,in_sf,uint32_t,1,passed on or copied as one
-parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,in_zf,uintptr_t,1,passed on or copied as one
+parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,in_zf,uint32_t,1,passed on or copied as one
+parameter,102859c0 sqmdIOLoadByFormat_step_mdlview_printf_to_output,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10285a10 sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread,arg2,uintptr_t,1,passed on or copied as one
 parameter,10285a70 sq_in_file_sqmdDMB,arg1,uint32_t,1,passed on or copied as one
 parameter,10285a70 sq_in_file_sqmdDMB,arg2,uint32_t,1,passed on or copied as one
@@ -24569,11 +24575,12 @@ parameter,10285c80 sqmdDMBModelSave,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10285c80 sqmdDMBModelSave,in_edi,uint32_t,1,passed on or copied as one
 parameter,10285c80 sqmdDMBModelSave,in_esi,uint32_t,1,passed on or copied as one
 parameter,10285c80 sqmdDMBModelSave,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10285fb0 sqmdDMBWordSave,arg2,uintptr_t,1,passed on or copied as one
-parameter,10285fb0 sqmdDMBWordSave,arg_0x4,uintptr_t,1,passed on or copied as one
-parameter,10285fb0 sqmdDMBWordSave,in_ebx,uintptr_t,1,passed on or copied as one
-parameter,10285fb0 sqmdDMBWordSave,in_edi,uintptr_t,1,passed on or copied as one
-parameter,10285fb0 sqmdDMBWordSave,in_esi,uintptr_t,1,passed on or copied as one
+parameter,10285fb0 sqmdDMBWordSave,arg2,uint32_t,1,passed on or copied as one
+parameter,10285fb0 sqmdDMBWordSave,arg_0x4,uint32_t,1,passed on or copied as one
+parameter,10285fb0 sqmdDMBWordSave,in_ebx,uint32_t,1,passed on or copied as one
+parameter,10285fb0 sqmdDMBWordSave,in_edi,uint32_t,1,passed on or copied as one
+parameter,10285fb0 sqmdDMBWordSave,in_edx,uint32_t,1,passed on or copied as one
+parameter,10285fb0 sqmdDMBWordSave,in_esi,uint32_t,1,passed on or copied as one
 parameter,102860e0 sqmdDMBObjectSlotsSave,arg2,uintptr_t,1,passed on or copied as one
 parameter,102860e0 sqmdDMBObjectSlotsSave,in_edi,uintptr_t,1,passed on or copied as one
 parameter,102860e0 sqmdDMBObjectSlotsSave,in_esi,uintptr_t,1,passed on or copied as one
@@ -24677,12 +24684,13 @@ parameter,10287d80 sqmdDMBLoad,in_af,uint32_t,1,passed on or copied as one
 parameter,10287d80 sqmdDMBLoad,in_cf,uint32_t,1,passed on or copied as one
 parameter,10287d80 sqmdDMBLoad,in_df,uint32_t,1,passed on or copied as one
 parameter,10287d80 sqmdDMBLoad,in_ebp,uint32_t,1,passed on or copied as one
+parameter,10287d80 sqmdDMBLoad,in_edi,uint32_t,1,passed on or copied as one
 parameter,10287d80 sqmdDMBLoad,in_edx,uint32_t,1,passed on or copied as one
 parameter,10287d80 sqmdDMBLoad,in_of,uint32_t,1,passed on or copied as one
 parameter,10287d80 sqmdDMBLoad,in_pf,uint32_t,1,passed on or copied as one
 parameter,10287d80 sqmdDMBLoad,in_sf,uint32_t,1,passed on or copied as one
 parameter,10287d80 sqmdDMBLoad,in_zf,uint32_t,1,passed on or copied as one
-parameter,10287d80 sqmdDMBLoad,machine_ebp,uint32_t,1,passed on or copied as one
+parameter,10287d80 sqmdDMBLoad,machine_edi,uint32_t,1,passed on or copied as one
 parameter,10287d80 sqmdDMBLoad,machine_esi,uint32_t,1,passed on or copied as one
 parameter,10287d80 sqmdDMBLoad,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102886f0 sqmdDMBResolveTextures,pnx_sp0_src,uint32_t,1,used as an address
@@ -24693,8 +24701,8 @@ parameter,10289010 sqmdDMBBuildUpdaters,in_df,uint32_t,1,passed on or copied as 
 parameter,10289010 sqmdDMBBuildUpdaters,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10289500 sqmdDMBResolveSkelRefs,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10289580 sqop_read_u32,param_1,uintptr_t,1,passed on or copied as one
-parameter,102895d0 sqop_do_ReturnZero,arg2,uintptr_t,1,passed on or copied as one
-parameter,102895d0 sqop_do_ReturnZero,arg_0x4,uintptr_t,1,passed on or copied as one
+parameter,102895d0 sqop_do_ReturnZero,arg2,uint32_t,1,passed on or copied as one
+parameter,102895d0 sqop_do_ReturnZero,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10289620 sqopSystemNew,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10289620 sqopSystemNew,in_ebx,uint32_t,1,passed on or copied as one
 parameter,10289620 sqopSystemNew,in_edi,uint32_t,1,passed on or copied as one
@@ -24807,11 +24815,11 @@ parameter,1028aa90 sqgxShapeIndexBufferBegin,pnx_sp0_src,uint32_t,1,used as an a
 parameter,1028bc10 sqgxShapeBegin_global_state_virtual_call_routine,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1028bd30 sqmdIOLoadByFormat,in_cf,uintptr_t,1,passed on or copied as one
 parameter,1028bd30 sqmdIOLoadByFormat,in_df,uintptr_t,1,passed on or copied as one
-parameter,1028bd30 sqmdIOLoadByFormat,in_edi,uint32_t,1,passed on or copied as one
+parameter,1028bd30 sqmdIOLoadByFormat,in_ebx,uintptr_t,1,passed on or copied as one
+parameter,1028bd30 sqmdIOLoadByFormat,in_edi,uintptr_t,1,passed on or copied as one
 parameter,1028bd30 sqmdIOLoadByFormat,in_of,uint32_t,1,passed on or copied as one
 parameter,1028bd30 sqmdIOLoadByFormat,in_pf,uint32_t,1,passed on or copied as one
 parameter,1028bd30 sqmdIOLoadByFormat,in_sf,uint32_t,1,passed on or copied as one
-parameter,1028bd30 sqmdIOLoadByFormat,in_zf,uint32_t,1,passed on or copied as one
 parameter,1028bd30 sqmdIOLoadByFormat,param_1,uintptr_t,1,passed on or copied as one
 parameter,1028be00 sqmdIOLoadByFormat_wrapper_a,param_1,uintptr_t,1,passed on or copied as one
 parameter,1028be30 sqmdIOSaveByFormat,in_ebx,uint32_t,1,passed on or copied as one
@@ -24860,6 +24868,7 @@ parameter,1028c210 sqmdIOWriteStatistics,arg2,uint32_t,1,passed on or copied as 
 parameter,1028c210 sqmdIOWriteStatistics,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1028c430 sqmdIOWriteTextures,arg2,uint32_t,1,passed on or copied as one
 parameter,1028c430 sqmdIOWriteTextures,pnx_sp0_src,uint32_t,1,used as an address
+parameter,1028c510 sqmdIOWriteTextures_step_GetItemKind1,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1028c560 sqmdIOWriteShaders,arg2,uint32_t,1,passed on or copied as one
 parameter,1028cb50 sqmdIOWriteMaterial,arg1,uintptr_t,1,passed on or copied as one
 parameter,1028cb50 sqmdIOWriteMaterial,in_edi,uintptr_t,1,passed on or copied as one
@@ -24867,15 +24876,19 @@ parameter,1028cb50 sqmdIOWriteMaterial,in_edx,uintptr_t,1,passed on or copied as
 parameter,1028cc00 sqmdIOWriteSkeleton,arg2,uint32_t,1,passed on or copied as one
 parameter,1028cc00 sqmdIOWriteSkeleton,in_zf,uint32_t,1,passed on or copied as one
 parameter,1028cc00 sqmdIOWriteSkeleton,pnx_sp0_src,uint32_t,1,used as an address
+parameter,1028ce40 sqmdIOFindShapeForSkin,arg2,uint32_t,1,passed on or copied as one
 parameter,1028ce40 sqmdIOFindShapeForSkin,pnx_sp0_src,uint32_t,1,used as an address
+parameter,1028ced0 sqmdIOFindSkeletonForSkin,arg2,uint32_t,1,passed on or copied as one
+parameter,1028ced0 sqmdIOFindSkeletonForSkin,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1028cf60 sqmdIOWriteShadowFlags,arg2,uint32_t,1,passed on or copied as one
 parameter,1028cf60 sqmdIOWriteShadowFlags,in_ebp,uint32_t,1,passed on or copied as one
 parameter,1028cf60 sqmdIOWriteShadowFlags,in_edx,uint32_t,1,passed on or copied as one
 parameter,1028cf60 sqmdIOWriteShadowFlags,in_esi,uint32_t,1,passed on or copied as one
 parameter,1028cf60 sqmdIOWriteShadowFlags,pnx_sp0_src,uint32_t,1,used as an address
-parameter,1028d050 sqmdIOWriteSnap,arg2,uintptr_t,1,passed on or copied as one
-parameter,1028d050 sqmdIOWriteSnap,in_ebx,uintptr_t,1,passed on or copied as one
-parameter,1028d050 sqmdIOWriteSnap,in_esi,uintptr_t,1,passed on or copied as one
+parameter,1028d050 sqmdIOWriteSnap,arg2,uint32_t,1,passed on or copied as one
+parameter,1028d050 sqmdIOWriteSnap,in_ebx,uint32_t,1,passed on or copied as one
+parameter,1028d050 sqmdIOWriteSnap,in_esi,uint32_t,1,passed on or copied as one
+parameter,1028d050 sqmdIOWriteSnap,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1028d280 sqmdIOWriteSnap_step_fprintf,arg1,uintptr_t,1,passed on or copied as one
 parameter,1028d280 sqmdIOWriteSnap_step_fprintf,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,1028d280 sqmdIOWriteSnap_step_fprintf,in_edi,uintptr_t,1,passed on or copied as one
@@ -24896,7 +24909,6 @@ parameter,1028d930 sqmoMotionDispatchByType,in_esi,uintptr_t,1,passed on or copi
 parameter,1028d930 sqmoMotionDispatchByType,param_2,uintptr_t,1,passed on or copied as one
 parameter,1028d9a0 chnBlendBuild_forward_helper,arg_0x4,uintptr_t,1,passed on or copied as one
 parameter,1028d9a0 chnBlendBuild_forward_helper,in_edx,uintptr_t,1,passed on or copied as one
-parameter,1028da40 SqBounds_ComputeBounds,arg3,uint32_t,1,passed on or copied as one
 parameter,1028da40 SqBounds_ComputeBounds,in_ebx,uint32_t,1,passed on or copied as one
 parameter,1028dc20 sqmdSnapNew,in_ebp,uint32_t,1,passed on or copied as one
 parameter,1028dc20 sqmdSnapNew,in_ebx,uint32_t,1,passed on or copied as one
@@ -25045,9 +25057,13 @@ parameter,10292200 sqIOWrite,machine_ebx,uint32_t,1,passed on or copied as one
 parameter,10292200 sqIOWrite,machine_edi,uint32_t,1,passed on or copied as one
 parameter,10292200 sqIOWrite,machine_esi,uint32_t,1,passed on or copied as one
 parameter,10292200 sqIOWrite,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10292320 sqIORead,arg2,uintptr_t,1,passed on or copied as one
-parameter,10292320 sqIORead,arg3,uintptr_t,1,passed on or copied as one
-parameter,10292320 sqIORead,in_esi,uintptr_t,1,passed on or copied as one
+parameter,10292320 sqIORead,arg1,uint32_t,1,passed on or copied as one
+parameter,10292320 sqIORead,arg2,uint32_t,1,passed on or copied as one
+parameter,10292320 sqIORead,arg3,uint32_t,1,passed on or copied as one
+parameter,10292320 sqIORead,arg4,uint32_t,1,used as an address
+parameter,10292320 sqIORead,in_edi,uint32_t,1,passed on or copied as one
+parameter,10292320 sqIORead,in_esi,uint32_t,1,passed on or copied as one
+parameter,10292320 sqIORead,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10292420 sqIOReadItems,arg2,uintptr_t,1,passed on or copied as one
 parameter,10292420 sqIOReadItems,arg3,uintptr_t,1,passed on or copied as one
 parameter,10292420 sqIOReadItems,arg4,uintptr_t,1,passed on or copied as one
@@ -25115,7 +25131,6 @@ parameter,102942d0 SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper,pnx_sp0_s
 parameter,10294320 SqmoFrameChannel_in_file_sqmoFrameChannel_b,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102943d0 sqmoFrameChannel_GetFramePtr,param_2,uintptr_t,1,passed on or copied as one
 parameter,10294420 sqmoFrameChannel_in_file_sqmoFrameChannel,arg2,uintptr_t,1,passed on or copied as one
-parameter,10294540 SqmoFrameChannel_Create_wrapper,param_4,uintptr_t,1,passed on or copied as one
 parameter,10294570 SqmoFrameChannel_in_file_sqmoFrameChannel_e_wrapper,in_ebx,uint32_t,1,passed on or copied as one
 parameter,10294570 SqmoFrameChannel_in_file_sqmoFrameChannel_e_wrapper,in_edi,uint32_t,1,passed on or copied as one
 parameter,102945c0 SqmoFrameChannel_in_file_sqmoFrameChannel_e,param_2,uintptr_t,1,passed on or copied as one
@@ -25179,6 +25194,7 @@ parameter,10295f50 sqmoChannelMotionPrint,arg3,uintptr_t,1,passed on or copied a
 parameter,10296040 sqmoChannelMotion_Dispatch,in_edi,uintptr_t,1,passed on or copied as one
 parameter,10296040 sqmoChannelMotion_Dispatch,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10296040 sqmoChannelMotion_Dispatch,param_2,uintptr_t,1,passed on or copied as one
+parameter,102960e0 forward_to_SqChannelMotion_CreateWithOwner_stub,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10296110 sqmoChannelReadSQO,arg1,uint32_t,1,passed on or copied as one
 parameter,10296110 sqmoChannelReadSQO,in_af,uint32_t,1,passed on or copied as one
 parameter,10296110 sqmoChannelReadSQO,in_cf,uint32_t,1,passed on or copied as one
@@ -25327,10 +25343,9 @@ parameter,10299ad0 sqsdGlow_BakeOntoShape,arg1,uint32_t,1,passed on or copied as
 parameter,10299ad0 sqsdGlow_BakeOntoShape,in_edi,uint32_t,1,passed on or copied as one
 parameter,10299ad0 sqsdGlow_BakeOntoShape,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10299b50 sqshBuildSQO,arg_0x4,uint32_t,1,used as an address
-parameter,10299b50 sqshBuildSQO,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10299b50 sqshBuildSQO,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10299c50 sqshTriStripNew,machine_ebp,uintptr_t,1,passed on or copied as one
 parameter,10299d80 SqshBuild_Read,pnx_sp0_src,uint32_t,1,used as an address
+parameter,10299e60 sqshPointsNew,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1029a000 sqinSkinNew,in_ebp,uint32_t,1,passed on or copied as one
 parameter,1029a000 sqinSkinNew,in_ebx,uint32_t,1,passed on or copied as one
 parameter,1029a000 sqinSkinNew,in_edi,uint32_t,1,passed on or copied as one
@@ -25357,7 +25372,9 @@ parameter,1029a730 SqinSkin_in_file_sqinSkin,pnx_sp0_src,uint32_t,1,used as an a
 parameter,1029a9d0 SqinSkin_do_sqTimerNow,in_edx,uint32_t,1,passed on or copied as one
 parameter,1029a9d0 SqinSkin_do_sqTimerNow,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1029aaa0 sqinBuildSQO,pnx_sp0_src,uint32_t,1,used as an address
-parameter,1029abf0 sqinSkinBuildBinary,in_df,uintptr_t,1,passed on or copied as one
+parameter,1029abf0 sqinSkinBuildBinary,arg1,uint32_t,1,passed on or copied as one
+parameter,1029abf0 sqinSkinBuildBinary,in_df,uint32_t,1,passed on or copied as one
+parameter,1029abf0 sqinSkinBuildBinary,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1029ae10 sqskBuildSQO,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1029b120 sqmdSortNew,in_ebp,uint32_t,1,passed on or copied as one
 parameter,1029b120 sqmdSortNew,in_ebx,uint32_t,1,passed on or copied as one
@@ -25459,6 +25476,8 @@ parameter,102a1f40 SqsnScene_DrawPassByKind,pnx_sp0_src,uint32_t,1,used as an ad
 parameter,102a1fc0 SqsdPassTest_TestSeparationHalf,in_esi,uintptr_t,1,passed on or copied as one
 parameter,102a2040 SqshDispList_Init,in_eax,uint32_t,1,used as an address
 parameter,102a20f0 sqshDispListPrint,arg3,uintptr_t,1,passed on or copied as one
+parameter,102a2450 SqShadowVolumeDraw_in_file_sqsnShadow,in_df,uint32_t,1,passed on or copied as one
+parameter,102a2450 SqShadowVolumeDraw_in_file_sqsnShadow,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102a28e0 sqgx_do_sqgxColor,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102a2a50 Sqgx_SetTextureAt,param1,uint32_t,1,used as an address
 parameter,102a2a70 Sqgx_CheckShadowGroupMember,param_1,uintptr_t,1,passed on or copied as one
@@ -25627,8 +25646,6 @@ parameter,102a96e0 sqVtxPrint,arg3,uint32_t,1,passed on or copied as one
 parameter,102a96e0 sqVtxPrint,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102a9910 sqVtxCheckFieldSize,in_df,uintptr_t,1,passed on or copied as one
 parameter,102a9910 sqVtxCheckFieldSize,in_ebp,uintptr_t,1,passed on or copied as one
-parameter,102a99a0 sqVtxAllocateField,param_1,uint32_t,1,used as an address
-parameter,102a99a0 sqVtxAllocateField,param_2,uint32_t,1,passed on or copied as one
 parameter,102a9aa0 sqshQuadMeshCalcVertexIndices_do_Create,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102a9bb0 sqVtxLoad,arg_0x4,uint32_t,1,passed on or copied as one
 parameter,102a9bb0 sqVtxLoad,in_ebx,uint32_t,1,passed on or copied as one
@@ -25642,7 +25659,7 @@ parameter,102a9dd0 sqVtxSave,in_eax,uint32_t,1,passed on or copied as one
 parameter,102a9dd0 sqVtxSave,in_ebp,uint32_t,1,passed on or copied as one
 parameter,102a9dd0 sqVtxSave,in_ebx,uint32_t,1,passed on or copied as one
 parameter,102a9dd0 sqVtxSave,pnx_sp0_src,uint32_t,1,used as an address
-parameter,102a9f50 SqVtx_ClearEntriesAlt,pnx_sp0_src,uint32_t,1,used as an address
+parameter,102a9f90 sqVtxAllocateField_wrapper,in_esi,uint32_t,1,passed on or copied as one
 parameter,102a9fd0 SqVtx_PackFloatsToBytes,in_df,uintptr_t,1,passed on or copied as one
 parameter,102a9fd0 SqVtx_PackFloatsToBytes,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,102aa440 sqshTriStripPrint,arg2,uintptr_t,1,passed on or copied as one
@@ -25669,7 +25686,6 @@ parameter,102acb40 sqshTriStripSwapPhases,in_edx,uintptr_t,1,passed on or copied
 parameter,102acc30 sqObjectDestroy_wrapper,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102acc50 sqshPointsPrint,arg2,uintptr_t,1,passed on or copied as one
 parameter,102acc50 sqshPointsPrint,arg3,uintptr_t,1,passed on or copied as one
-parameter,102acd00 SqshPoints_Create_wrapper_step_Create,arg2,uint32_t,1,passed on or copied as one
 parameter,102acd00 SqshPoints_Create_wrapper_step_Create,in_edi,uint32_t,1,passed on or copied as one
 parameter,102acd00 SqshPoints_Create_wrapper_step_Create,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102acd60 sqshPointsLoad,arg1,uint32_t,1,passed on or copied as one
@@ -25688,15 +25704,10 @@ parameter,102ad1f0 SqshCurves_ComputeNormals,in_edx,uint32_t,1,passed on or copi
 parameter,102ad1f0 SqshCurves_ComputeNormals,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102ad2e0 SqshCurves_in_file_sqshCurves_c,arg3,uintptr_t,1,passed on or copied as one
 parameter,102ad2e0 SqshCurves_in_file_sqshCurves_c,in_edi,uintptr_t,1,passed on or copied as one
-parameter,102ad2e0 SqshCurves_in_file_sqshCurves_c,in_esi,uintptr_t,1,passed on or copied as one
-parameter,102ad2e0 SqshCurves_in_file_sqshCurves_c,machine_esi,uintptr_t,1,passed on or copied as one
 parameter,102ad790 SqshCurves_ComputeTangents,arg_0x4,uint32_t,1,passed on or copied as one
 parameter,102ad790 SqshCurves_ComputeTangents,pnx_sp0_src,uint32_t,1,used as an address
-parameter,102ad970 SqshCurves_Create_wrapper,param_3,uint32_t,1,passed on or copied as one
-parameter,102ad970 SqshCurves_Create_wrapper,param_6,uintptr_t,1,passed on or copied as one
+parameter,102ad970 SqshCurves_Create_wrapper,param_4,uint32_t,1,passed on or copied as one
 parameter,102ad9b0 SqshCurves_RebuildIndex,in_edi,uintptr_t,1,passed on or copied as one
-parameter,102ada50 SqshCurves_in_file_sqshCurves_b,arg2,uint32_t,1,passed on or copied as one
-parameter,102ada50 SqshCurves_in_file_sqshCurves_b,arg7,uint32_t,1,passed on or copied as one
 parameter,102ada50 SqshCurves_in_file_sqshCurves_b,in_df,uint32_t,1,passed on or copied as one
 parameter,102ada50 SqshCurves_in_file_sqshCurves_b,in_ebp,uint32_t,1,passed on or copied as one
 parameter,102ada50 SqshCurves_in_file_sqshCurves_b,in_ebx,uint32_t,1,passed on or copied as one
@@ -25727,7 +25738,6 @@ parameter,102ae930 game_in_file_sqshCurves,pnx_sp0_src,uint32_t,1,used as an add
 parameter,102aea30 game_in_file_sqshCurves_shared_step,in_fswx,uint32_t,1,passed on or copied as one
 parameter,102aea30 game_in_file_sqshCurves_shared_step,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102aeb00 sqshCurvesAssignUVs,in_edi,uintptr_t,1,passed on or copied as one
-parameter,102aeb00 sqshCurvesAssignUVs,in_esi,uintptr_t,1,passed on or copied as one
 parameter,102aeb60 sqinShape_Blend4Bone,arg5,uintptr_t,1,passed on or copied as one
 parameter,102aeb60 sqinShape_Blend4Bone,arg7,uintptr_t,1,passed on or copied as one
 parameter,102aec50 sqinShapeNew,in_ebp,uint32_t,1,passed on or copied as one
@@ -25753,10 +25763,11 @@ parameter,102af160 SqdfShape_in_file_sqdfShape_a,in_esi,uintptr_t,1,passed on or
 parameter,102af300 sqdfShapePrint,arg2,uint32_t,1,passed on or copied as one
 parameter,102af300 sqdfShapePrint,arg3,uint32_t,1,passed on or copied as one
 parameter,102af300 sqdfShapePrint,pnx_sp0_src,uint32_t,1,used as an address
-parameter,102af560 sqinClusterNew,in_ebp,uintptr_t,1,passed on or copied as one
-parameter,102af560 sqinClusterNew,in_ebx,uintptr_t,1,passed on or copied as one
-parameter,102af560 sqinClusterNew,in_edi,uintptr_t,1,passed on or copied as one
-parameter,102af560 sqinClusterNew,in_esi,uintptr_t,1,passed on or copied as one
+parameter,102af560 sqinClusterNew,in_ebp,uint32_t,1,passed on or copied as one
+parameter,102af560 sqinClusterNew,in_ebx,uint32_t,1,passed on or copied as one
+parameter,102af560 sqinClusterNew,in_edi,uint32_t,1,passed on or copied as one
+parameter,102af560 sqinClusterNew,in_esi,uint32_t,1,passed on or copied as one
+parameter,102af590 sqinCluster_Init,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102af650 sqinClusterPrint,arg2,uint32_t,1,passed on or copied as one
 parameter,102af650 sqinClusterPrint,arg3,uint32_t,1,passed on or copied as one
 parameter,102af650 sqinClusterPrint,pnx_sp0_src,uint32_t,1,used as an address
@@ -25969,6 +25980,7 @@ parameter,102b2cc0 Drawable_DrawTwoPass,machine_esi,uint32_t,1,passed on or copi
 parameter,102b3080 sqgxContext_BatchIndices_wrapper,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102b3360 sqshDraw_in_file_sqshDraw,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102b3500 game_in_file_sqshDraw_b,pnx_sp0_src,uint32_t,1,used as an address
+parameter,102b3840 game_do_sqgxShapeBegin,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102b3a00 game_in_file_sqStructArray,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,102b3a00 game_in_file_sqStructArray,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,102b3a00 game_in_file_sqStructArray,in_edi,uintptr_t,1,passed on or copied as one
@@ -26035,10 +26047,8 @@ parameter,102b5580 sqshTriMeshCalcFaceNormals,pnx_sp0_src,uint32_t,1,used as an 
 parameter,102b56d0 sqshTriMeshCalcVertexIndices,arg_0x4,uint32_t,1,passed on or copied as one
 parameter,102b56d0 sqshTriMeshCalcVertexIndices,in_ebp,uint32_t,1,passed on or copied as one
 parameter,102b56d0 sqshTriMeshCalcVertexIndices,pnx_sp0_src,uint32_t,1,used as an address
-parameter,102b5930 game_do_sqshTriMeshLoad_in_file_sqshTriMesh_a,param_3,uint32_t,1,passed on or copied as one
-parameter,102b5930 game_do_sqshTriMeshLoad_in_file_sqshTriMesh_a,param_4,uintptr_t,1,passed on or copied as one
-parameter,102b5970 game_in_file_sqshTriMesh,arg2,uint32_t,1,passed on or copied as one
-parameter,102b5970 game_in_file_sqshTriMesh,arg3,uint32_t,1,passed on or copied as one
+parameter,102b5930 game_do_sqshTriMeshLoad_in_file_sqshTriMesh_a,param_2,uint32_t,1,passed on or copied as one
+parameter,102b5930 game_do_sqshTriMeshLoad_in_file_sqshTriMesh_a,param_5,uint32_t,1,passed on or copied as one
 parameter,102b5970 game_in_file_sqshTriMesh,in_df,uint32_t,1,passed on or copied as one
 parameter,102b5970 game_in_file_sqshTriMesh,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102b5a60 sqshTriMeshLoad,arg1,uint32_t,1,passed on or copied as one
@@ -26058,10 +26068,7 @@ parameter,102b60e0 sqshQuadMeshCalcVertexIndices,in_ebx,uint32_t,1,passed on or 
 parameter,102b60e0 sqshQuadMeshCalcVertexIndices,machine_ebp,uint32_t,1,passed on or copied as one
 parameter,102b60e0 sqshQuadMeshCalcVertexIndices,machine_ebx,uint32_t,1,passed on or copied as one
 parameter,102b60e0 sqshQuadMeshCalcVertexIndices,pnx_sp0_src,uint32_t,1,used as an address
-parameter,102b63b0 game_do_sqshQuadMeshLoad_in_file_sqshQuadMesh_a,param_4,uintptr_t,1,passed on or copied as one
-parameter,102b63f0 game_in_file_sqshQuadMesh,arg2,uint32_t,1,passed on or copied as one
-parameter,102b63f0 game_in_file_sqshQuadMesh,arg3,uint32_t,1,passed on or copied as one
-parameter,102b63f0 game_in_file_sqshQuadMesh,arg6,uint32_t,1,passed on or copied as one
+parameter,102b63b0 game_do_sqshQuadMeshLoad_in_file_sqshQuadMesh_a,param_3,uint32_t,1,passed on or copied as one
 parameter,102b63f0 game_in_file_sqshQuadMesh,in_df,uint32_t,1,passed on or copied as one
 parameter,102b63f0 game_in_file_sqshQuadMesh,in_ebp,uint32_t,1,passed on or copied as one
 parameter,102b63f0 game_in_file_sqshQuadMesh,in_ebx,uint32_t,1,passed on or copied as one
@@ -26091,7 +26098,6 @@ parameter,102b7580 game_in_file_sqshSuQuadMesh_a,in_df,uint32_t,1,passed on or c
 parameter,102b7580 game_in_file_sqshSuQuadMesh_a,in_edi,uint32_t,1,passed on or copied as one
 parameter,102b7580 game_in_file_sqshSuQuadMesh_a,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102b7840 game_in_file_sqshSuQuadMesh_a_inner_step,pnx_sp0_src,uint32_t,1,used as an address
-parameter,102b7920 sqshSuQuadMeshCalcFaceNormals,arg_0x4,uintptr_t,1,passed on or copied as one
 parameter,102b7920 sqshSuQuadMeshCalcFaceNormals,in_edx,uintptr_t,1,passed on or copied as one
 parameter,102b79b0 sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102b7a70 sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords,pnx_sp0_src,uint32_t,1,used as an address
@@ -26188,7 +26194,10 @@ parameter,102bcf0d png_read_init_3,in_edi,uint32_t,1,passed on or copied as one
 parameter,102bcf0d png_read_init_3,in_esi,uint32_t,1,passed on or copied as one
 parameter,102bcf0d png_read_init_3,machine_esi,uint32_t,1,passed on or copied as one
 parameter,102bcf0d png_read_init_3,pnx_sp0_src,uint32_t,1,used as an address
-parameter,102bd4d1 png_read_update_info,in_esi,uintptr_t,1,passed on or copied as one
+parameter,102bd4d1 png_read_update_info,arg1,uint32_t,1,used as an address
+parameter,102bd4d1 png_read_update_info,arg2,uint32_t,1,passed on or copied as one
+parameter,102bd4d1 png_read_update_info,in_esi,uint32_t,1,passed on or copied as one
+parameter,102bd4d1 png_read_update_info,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102bd511 png_read_row,arg_0x4,uint32_t,1,used as an address
 parameter,102bd511 png_read_row,in_eax,uint32_t,1,passed on or copied as one
 parameter,102bd91e png_read_rows,arg1,uint32_t,1,passed on or copied as one
@@ -26196,6 +26205,7 @@ parameter,102bd91e png_read_rows,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102bddd9 png_destroy_read_struct,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102bde94 png_read_destroy,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102be0d5 png_read_png,pnx_sp0_src,uint32_t,1,used as an address
+parameter,102be224 png_set_crc_action_native,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102be297 png_set_background,in_esi,uint32_t,1,passed on or copied as one
 parameter,102be297 png_set_background,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102bfa9f png_do_unpack,pnx_sp0_src,uint32_t,1,used as an address
@@ -26218,22 +26228,18 @@ parameter,102c365f png_calculate_crc,arg2,uint32_t,1,passed on or copied as one
 parameter,102c365f png_calculate_crc,arg3,uint32_t,1,passed on or copied as one
 parameter,102c365f png_calculate_crc,in_edx,uint32_t,1,passed on or copied as one
 parameter,102c365f png_calculate_crc,pnx_sp0_src,uint32_t,1,used as an address
-parameter,102c369e png_create_info_struct,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102c3756 png_data_freer,in_esi,uintptr_t,1,passed on or copied as one
 parameter,102c379b png_free_data,arg1,uint32_t,1,passed on or copied as one
 parameter,102c379b png_free_data,arg3,uint32_t,1,passed on or copied as one
 parameter,102c379b png_free_data,arg4,uint32_t,1,passed on or copied as one
 parameter,102c379b png_free_data,arg_0x8,uint32_t,1,passed on or copied as one
-parameter,102c379b png_free_data,in_ebx,uint32_t,1,passed on or copied as one
 parameter,102c379b png_free_data,in_esi,uint32_t,1,passed on or copied as one
 parameter,102c379b png_free_data,machine_esi,uint32_t,1,passed on or copied as one
 parameter,102c379b png_free_data,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102c3afb png_info_destroy,arg2,uint32_t,1,passed on or copied as one
-parameter,102c3afb png_info_destroy,in_ebx,uint32_t,1,passed on or copied as one
 parameter,102c3afb png_info_destroy,in_esi,uint32_t,1,passed on or copied as one
 parameter,102c3afb png_info_destroy,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102c3b60 png_convert_to_rfc1123,in_ebp,uint32_t,1,passed on or copied as one
-parameter,102c3b60 png_convert_to_rfc1123,in_ebx,uint32_t,1,passed on or copied as one
 parameter,102c3b60 png_convert_to_rfc1123,in_edi,uint32_t,1,passed on or copied as one
 parameter,102c3b60 png_convert_to_rfc1123,in_esi,uint32_t,1,passed on or copied as one
 parameter,102c3bfa png_handle_as_unknown,arg2,uintptr_t,1,passed on or copied as one
@@ -26252,20 +26258,22 @@ parameter,102c3d9d inflateInit2_,in_cf,uint32_t,1,passed on or copied as one
 parameter,102c3d9d inflateInit2_,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102c3e9e inflate,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102c4278 inflateSync,pnx_sp0_src,uint32_t,1,used as an address
+parameter,102c4359 png_create_struct_2,arg1,uint32_t,1,passed on or copied as one
 parameter,102c4359 png_create_struct_2,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102c43b8 png_destroy_struct,in_eax,uintptr_t,1,passed on or copied as one
 parameter,102c43c9 png_destroy_struct_2,arg1,uint32_t,1,passed on or copied as one
 parameter,102c43c9 png_destroy_struct_2,in_ebp,uint32_t,1,passed on or copied as one
 parameter,102c43c9 png_destroy_struct_2,in_edx,uint32_t,1,passed on or copied as one
 parameter,102c43c9 png_destroy_struct_2,pnx_sp0_src,uint32_t,1,used as an address
-parameter,102c43fc png_malloc,arg2,uintptr_t,1,passed on or copied as one
-parameter,102c43fc png_malloc,in_ebx,uintptr_t,1,passed on or copied as one
-parameter,102c43fc png_malloc,in_edi,uintptr_t,1,passed on or copied as one
-parameter,102c43fc png_malloc,in_esi,uintptr_t,1,passed on or copied as one
-parameter,102c43fc png_malloc,machine_edi,uintptr_t,1,passed on or copied as one
-parameter,102c4450 png_malloc_default,arg2,uintptr_t,1,passed on or copied as one
-parameter,102c4450 png_malloc_default,in_ebx,uintptr_t,1,passed on or copied as one
-parameter,102c4450 png_malloc_default,in_edi,uintptr_t,1,passed on or copied as one
+parameter,102c43fc png_malloc,arg2,uint32_t,1,passed on or copied as one
+parameter,102c43fc png_malloc,in_edi,uint32_t,1,passed on or copied as one
+parameter,102c43fc png_malloc,in_esi,uint32_t,1,passed on or copied as one
+parameter,102c43fc png_malloc,machine_edi,uint32_t,1,passed on or copied as one
+parameter,102c43fc png_malloc,pnx_sp0_src,uint32_t,1,used as an address
+parameter,102c4450 png_malloc_default,arg1,uint32_t,1,used as an address
+parameter,102c4450 png_malloc_default,arg2,uint32_t,1,passed on or copied as one
+parameter,102c4450 png_malloc_default,in_edi,uint32_t,1,passed on or copied as one
+parameter,102c4450 png_malloc_default,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102c447c png_free,arg2,uintptr_t,1,passed on or copied as one
 parameter,102c44a6 png_free_default,eax,uint32_t,1,passed on or copied as one
 parameter,102c44a6 png_free_default,edx,uint32_t,1,passed on or copied as one
@@ -26331,8 +26339,8 @@ parameter,102c69ef png_read_filter_row,in_esi,uintptr_t,1,passed on or copied as
 parameter,102c6b68 png_read_finish_row,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102c6d9f png_read_start_row,arg_0x4,uint32_t,1,passed on or copied as one
 parameter,102c6d9f png_read_start_row,in_ebp,uint32_t,1,passed on or copied as one
-parameter,102c6d9f png_read_start_row,in_ebx,uint32_t,1,passed on or copied as one
-parameter,102c6d9f png_read_start_row,machine_ebx,uint32_t,1,passed on or copied as one
+parameter,102c6d9f png_read_start_row,in_esi,uint32_t,1,passed on or copied as one
+parameter,102c6d9f png_read_start_row,machine_esi,uint32_t,1,passed on or copied as one
 parameter,102c6d9f png_read_start_row,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102c6fe0 crc32,arg_0xc,uint32_t,1,passed on or copied as one
 parameter,102c6fe0 crc32,len,uint32_t,1,passed on or copied as one
@@ -26351,7 +26359,6 @@ parameter,102c7b06 png_set_bKGD,param_1,uintptr_t,1,passed on or copied as one
 parameter,102c7b06 png_set_bKGD,param_3,uintptr_t,1,passed on or copied as one
 parameter,102c7b2e png_set_cHRM,in_esi,uintptr_t,1,passed on or copied as one
 parameter,102c7f2d png_set_gAMA,in_esi,uintptr_t,1,passed on or copied as one
-parameter,102c801d png_set_hIST,in_ebx,uint32_t,1,passed on or copied as one
 parameter,102c801d png_set_hIST,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102c828e png_set_oFFs,param_1,uintptr_t,1,passed on or copied as one
 parameter,102c82b6 png_set_pCAL,arg5,uintptr_t,1,passed on or copied as one
@@ -26379,7 +26386,6 @@ parameter,102c86b9 png_set_text_2,machine_esi,uint32_t,1,passed on or copied as 
 parameter,102c86b9 png_set_text_2,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102c886d png_set_tIME,in_eax,uintptr_t,1,passed on or copied as one
 parameter,102c88a1 png_set_tRNS,arg5,uint32_t,1,passed on or copied as one
-parameter,102c88a1 png_set_tRNS,in_ebx,uint32_t,1,passed on or copied as one
 parameter,102c88a1 png_set_tRNS,in_esi,uint32_t,1,passed on or copied as one
 parameter,102c88a1 png_set_tRNS,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102c892a png_set_sPLT,arg4,uint32_t,1,passed on or copied as one

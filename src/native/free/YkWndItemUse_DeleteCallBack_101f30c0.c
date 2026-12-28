@@ -18,8 +18,8 @@ void YkWndItemUse_DeleteCallBack(uint32_t pnx_entry, uint32_t arg1, uint32_t in_
     uint32_t pnx_esp = pnx_sp0_src - 0x28u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_28;
     uint32_t t1;
     uint32_t t10;
@@ -149,7 +149,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 E_101f3156:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t16 = (YkWndItemUse_DeleteCallBackLast(arg1, 1u, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = YkWndItemUse_DeleteCallBackLast(arg1, 1u, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t17 = (*out_edx);
     t18 = xi_ld8(XI_PTR(unsigned char *, esi) + (435));
     xi_st8(XI_PTR(unsigned char *, esi) + (435), (uint8_t)((uint8_t)(t18 - 1u)));

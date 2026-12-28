@@ -9,7 +9,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void YkWndImage_MovePos(struct o_101edaf0_0 *self, uint32_t in_eax, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uint32_t in_fswx, uintptr_t arg_0x4, float arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YkWndImage_MovePos(struct o_101edaf0_0 *self, uintptr_t in_eax, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uint32_t in_fswx, uintptr_t arg_0x4, float arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -63,17 +63,17 @@ void YkWndImage_MovePos(struct o_101edaf0_0 *self, uint32_t in_eax, uintptr_t in
     double d84;
     double d85;
     double d9;
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t ebp;
     uint32_t ebx;
     uintptr_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uintptr_t edx;
     uint32_t loc_10;
     uint32_t loc_14;
     uintptr_t loc_18;
     uintptr_t loc_c;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
     uint32_t t12;
@@ -93,10 +93,10 @@ void YkWndImage_MovePos(struct o_101edaf0_0 *self, uint32_t in_eax, uintptr_t in
     uint32_t t30;
     uintptr_t t31;
     uint32_t t32;
-    uint32_t t34;
+    uintptr_t t34;
     uintptr_t t35;
     uint32_t t36;
-    uint32_t t38;
+    uintptr_t t38;
     uintptr_t t39;
     uint32_t t4;
     uint32_t t40;
@@ -134,19 +134,19 @@ void YkWndImage_MovePos(struct o_101edaf0_0 *self, uint32_t in_eax, uintptr_t in
     {
         goto L_101edd94;
     }
-    eax = (in_eax & 0xffffff00u) | arg_0xc;
-    t1 = (((uint32_t)eax) & 0xffff0000u) | self->f_14;
-    if ((t1 & 0x100u) == 0u)
+    eax = ((uint32_t)in_eax & 0xffffff00u) | arg_0xc;
+    t1 = ((uint32_t)eax & 0xffff0000u) | self->f_14;
+    if (((uint32_t)t1 & 0x100u) == 0u)
     {
         goto L_101edd94;
     }
     eax = t1;
-    if ((((uint32_t)eax) & 0x200u) != 0u)
+    if (((uint32_t)eax & 0x200u) != 0u)
     {
         goto L_101edd94;
     }
-    edx = ((uint32_t)eax) & 0x200u;
-    if ((((uint32_t)eax) & 8u) != 0u)
+    edx = (uint32_t)eax & 0x200u;
+    if (((uint32_t)eax & 8u) != 0u)
     {
         goto L_101edd94;
     }
@@ -202,7 +202,7 @@ void YkWndImage_MovePos(struct o_101edaf0_0 *self, uint32_t in_eax, uintptr_t in
     t18 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
     t19 = (*out_ecx);
     t20 = (uint32_t)(*out_edx);
-    if (((int32_t)edi) > ((int32_t)t18))
+    if (((int32_t)((uint32_t)edi)) > ((int32_t)t18))
     {
         eax = t18;
         ecx = t19;
@@ -235,7 +235,7 @@ L_101edc35:;
     *out_edx = t32;
     d33 = (double)l_8;
     xi_fpush(pnx_st, pnx_top, d33);
-    t34 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+    t34 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
     t35 = (*out_ecx);
     t36 = (uint32_t)(*out_edx);
     if (((int32_t)t34) < ((int32_t)t30))
@@ -255,7 +255,7 @@ L_101edc35:;
     *out_edx = (uint32_t)edx;
     d37 = (double)self->f_50;
     xi_fpush(pnx_st, pnx_top, d37);
-    t38 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+    t38 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
     t39 = (*out_ecx);
     t40 = (uint32_t)(*out_edx);
     if (((int32_t)edi) > ((int32_t)t38))
@@ -371,7 +371,7 @@ L_101eddbd:;
     *out_esi = loc_14;
     *out_edi = loc_18;
     *out_ebp = ebp;
-    return;
+    return (uint32_t)eax;
 L_101edbac:;
     d25 = (double)xi_as_f32((uint32_t)arg_0x4);
     if (!(d25 < ((double)g_103295d8)))
@@ -431,13 +431,13 @@ L_101edc6c:;
     d45 = (double)arg_0x8;
     if (!(d45 < ((double)g_103295d8)))
     {
-        eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw(d45, (double)g_103295d8, (*pnx_top), 2u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d45, (double)g_103295d8, (*pnx_top), 2u, in_fswx));
         x1 = xi_fr(pnx_fcw, ((double)arg_0x8) / ((double)self->f_58));
         x1 = xi_fr(pnx_fcw, x1 + ((double)g_10329a08));
     }
     else
     {
-        eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw(d45, (double)g_103295d8, (*pnx_top), 2u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d45, (double)g_103295d8, (*pnx_top), 2u, in_fswx));
         x1 = xi_fr(pnx_fcw, ((double)arg_0x8) / ((double)self->f_58));
         x1 = xi_fr(pnx_fcw, x1 - ((double)g_10329a08));
     }
@@ -490,7 +490,7 @@ L_101edd24:;
     t55 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
     t56 = (*out_ecx);
     t57 = (uint32_t)(*out_edx);
-    if (((int32_t)edi) <= ((int32_t)t55))
+    if (((int32_t)((uint32_t)edi)) <= ((int32_t)t55))
     {
         eax = t55;
         ecx = t56;
@@ -512,7 +512,7 @@ L_101edd61:;
     t65 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
     t66 = (*out_ecx);
     t67 = (*out_edx);
-    if (((int32_t)edi) <= ((int32_t)t65))
+    if (((int32_t)((uint32_t)edi)) <= ((int32_t)t65))
     {
         eax = t65;
         goto L_101edd82;
@@ -525,7 +525,7 @@ L_101edd61:;
     goto L_101edd79;
 L_101edd94:;
     t71 = self->f_8c;
-    d72 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x4)) * xi_fr(pnx_fcw, ((double)g_1032961c) / ((double)self->f_58))) + ((double)self->f_24));
+    d72 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x4) * xi_fr(pnx_fcw, ((double)g_1032961c) / ((double)self->f_58))) + ((double)self->f_24));
     d73 = xi_fr(pnx_fcw, ((double)g_1032961c) / ((double)self->f_58));
     self->f_24 = (float)((float)d72);
     d74 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d73 * ((double)arg_0x8)) + ((double)self->f_28));
@@ -557,7 +557,7 @@ L_101ede03:;
     *out_esi = loc_14;
     *out_edi = loc_18;
     *out_ebp = ebp;
-    return;
+    return eax;
 L_101ede21:;
     loc_10 = l_10;
     loc_14 = l_14;
@@ -567,7 +567,7 @@ L_101ede23:;
     *out_esi = loc_14;
     *out_edi = loc_18;
     *out_ebp = ebp;
-    return;
+    return eax;
 }
 
 #undef free_ftol_10311c6c
@@ -580,4 +580,4 @@ L_101ede23:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndImage_MovePos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a7) YkWndImage_MovePos((struct o_101edaf0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))
+#define YkWndImage_MovePos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a7) YkWndImage_MovePos((struct o_101edaf0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

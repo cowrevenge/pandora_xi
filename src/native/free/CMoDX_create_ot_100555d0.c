@@ -25,8 +25,8 @@ void CMoDX_create_ot(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx,
         XI_GLOBAL(uint32_t, 0x1047bc94u) = (uint32_t)((CMoOT_ctor((*out_ecx), out_eax, out_edx), (*out_eax)));
 ;
       }
-      *out_eax = (OtLink_Init(XI_CAST(unsigned char *, (*out_ecx)), 512u, 0u, 1140850688u, 1140850688u, &pnx_callee_st, &pnx_callee_top, 0u, out_edx), 0u);
-      *out_eax = (YmTask_fn_10074cc0(XI_CAST(struct YmTask *, (*out_ecx)), 268785184u, 12u, 268785184u, 12u, out_edx), 0u);
+      *out_eax = OtLink_Init(XI_CAST(unsigned char *, (*out_ecx)), 512u, 0u, 1140850688u, 1140850688u, &pnx_callee_st, &pnx_callee_top, 0u, out_edx);
+      *out_eax = YmTask_fn_10074cc0(XI_CAST(struct YmTask *, (*out_ecx)), 268785184u, 12u, 268785184u, 12u, out_edx);
       return;
 /* COW_LIFTED END */
 }

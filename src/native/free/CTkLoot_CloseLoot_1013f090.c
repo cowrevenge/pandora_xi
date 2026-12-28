@@ -15,7 +15,7 @@ void CTkLoot_CloseLoot(uint32_t *param_1, uint32_t in_esi, uint32_t pnx_sp0_src,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (CTkLootMenu_CTkLootMenu_DestroyMenu((*out_eax), (pnx_esp - 0x4u), out_edx), 0u);
+    *out_eax = CTkLootMenu_CTkLootMenu_DestroyMenu((*out_eax), (pnx_esp - 0x4u), out_edx);
       *out_eax = (CTkLoot_destroy_notice_menu(in_esi, (*out_eax), (pnx_esp - 0x4u), out_edx), 0u);
       *(uint32_t *)((char *)(param_1) + 356u) = (uint32_t)(0);
 ;

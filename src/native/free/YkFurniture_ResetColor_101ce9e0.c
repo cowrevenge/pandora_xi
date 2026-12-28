@@ -4,11 +4,11 @@
 #include "YkFurniture_CanBePut_101cebf0.h"
 #include "YkFurniture_ResetColor_101ce9e0.h"
 
-void YkFurniture_ResetColor(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t YkFurniture_ResetColor(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -50,5 +50,5 @@ L_101cea0f: ;
             }
         }
     }
-    return;
+    return (uint32_t)(eax);
 }

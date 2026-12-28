@@ -16,7 +16,7 @@ void CIwYesNoMenu_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint3
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8dcu;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
@@ -707,7 +707,7 @@ E_1023cce3:
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1280))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-2184));
     pnx_esp = pnx_sp0_src - 0x8a8u;
-    t166 = (IwMenu_DrawMessageText(edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-2184)), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t166 = (IwMenu_DrawMessageText(edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-2184)), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t167 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -958,7 +958,7 @@ E_1023cef6:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-2184));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x89cu);
-    t168 = (IwMenu_DrawMessageText(edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-2184)), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t168 = (IwMenu_DrawMessageText(edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-2184)), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t169 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-2192));
     *out_esi = xi_ld32(pnx_sp0 + (-2200));
@@ -1051,7 +1051,7 @@ E_1023cf0f:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x89cu);
-    t154 = (CIwYesNoMenu_DrawMessageText(edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-2184)), edi, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t154 = (CIwYesNoMenu_DrawMessageText(edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-2184)), edi, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t155 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-2192));
     *out_esi = xi_ld32(pnx_sp0 + (-2200));

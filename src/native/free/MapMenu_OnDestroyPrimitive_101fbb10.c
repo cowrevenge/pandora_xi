@@ -14,11 +14,11 @@
 extern uintptr_t YkWndTrack_YkWndTrack_GetCurEntry(uintptr_t, uintptr_t *);
 #define YkWndTrack_YkWndTrack_GetCurEntry(sp, ...) (YkWndTrack_YkWndTrack_GetCurEntry)(__VA_ARGS__)
 #endif
-void MapMenu_OnDestroyPrimitive(uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t MapMenu_OnDestroyPrimitive(uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t edx;
     struct o_101fbb10_v11 **t1;
     uint32_t t2;
@@ -46,10 +46,10 @@ void MapMenu_OnDestroyPrimitive(uint32_t in_edx, uintptr_t *out_edx)
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef YkWndTrack_YkWndTrack_GetCurEntry
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MapMenu_OnDestroyPrimitive(a0, a1, a2) (XI_SP(a1) MapMenu_OnDestroyPrimitive((a0), (uintptr_t *)(uintptr_t)(a2)))
+#define MapMenu_OnDestroyPrimitive(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a1) MapMenu_OnDestroyPrimitive((a0), (uintptr_t *)(uintptr_t)(a2))))

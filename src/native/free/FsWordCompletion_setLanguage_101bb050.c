@@ -14,7 +14,7 @@
 extern uintptr_t FsWordCompletion_load(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FsWordCompletion_load(sp, ...) (FsWordCompletion_load)(__VA_ARGS__)
 #endif
-void FsWordCompletion_setLanguage(struct o_100fecd0_1 *param_1, uint32_t param_2, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_edx)
+void FsWordCompletion_setLanguage(struct o_101bb050_0 *param_1, uint32_t param_2, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -35,4 +35,4 @@ void FsWordCompletion_setLanguage(struct o_100fecd0_1 *param_1, uint32_t param_2
 #undef FsWordCompletion_load
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsWordCompletion_setLanguage(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) FsWordCompletion_setLanguage((struct o_100fecd0_1 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7)))
+#define FsWordCompletion_setLanguage(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) FsWordCompletion_setLanguage((struct o_101bb050_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7)))

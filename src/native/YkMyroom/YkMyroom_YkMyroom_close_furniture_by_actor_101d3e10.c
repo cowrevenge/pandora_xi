@@ -42,13 +42,13 @@ L_101d3e3c:;
     }
     else
     {
-        t3 = ((struct o_n8870 *)&self->a_4c[(int32_t)(arg3 == 9u)])->a_0[(int32_t)arg2].f_0;
-        t4 = ((struct o_n8870 *)&self->a_4c[(int32_t)(arg3 == 9u)])->a_0[(uint8_t)arg1].f_0;
-        ((struct o_n8870 *)&self->a_4c[(int32_t)(arg3 == 9u)])->a_0[(uint8_t)arg1].f_0 = t3;
-        ((struct o_n8870 *)&self->a_4c[(int32_t)(arg3 == 9u)])->a_0[(int32_t)arg2].f_0 = t4;
+        t3 = ((struct o_n8928 *)&self->a_4c[(int32_t)(arg3 == 9u)])->a_0[(int32_t)arg2].f_0;
+        t4 = ((struct o_n8928 *)&self->a_4c[(int32_t)(arg3 == 9u)])->a_0[(uint8_t)arg1].f_0;
+        ((struct o_n8928 *)&self->a_4c[(int32_t)(arg3 == 9u)])->a_0[(uint8_t)arg1].f_0 = t3;
+        ((struct o_n8928 *)&self->a_4c[(int32_t)(arg3 == 9u)])->a_0[(int32_t)arg2].f_0 = t4;
         t4->f_5 = (uint8_t)((uint8_t)arg2);
-        eax = (uintptr_t)(&((struct o_n8870 *)&self->a_4c[(int32_t)(arg3 == 9u)])->a_0[(int32_t)arg2]);
-        edx = (uintptr_t)(&((struct o_n8870 *)&self->a_4c[(int32_t)(arg3 == 9u)])->a_0[(uint8_t)arg1]);
+        eax = (uintptr_t)(&((struct o_n8928 *)&self->a_4c[(int32_t)(arg3 == 9u)])->a_0[(int32_t)arg2]);
+        edx = (uintptr_t)(&((struct o_n8928 *)&self->a_4c[(int32_t)(arg3 == 9u)])->a_0[(uint8_t)arg1]);
     }
     *out_edx = edx;
     return;

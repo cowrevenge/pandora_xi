@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "LobbyThread_global_state_small_a_10245fe0.h"
 
-void LobbyThread_global_state_small_a(uint32_t arg1, struct o_10060910_0 *arg2, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t LobbyThread_global_state_small_a(uint32_t arg1, struct o_10060910_0 *arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     if (((int32_t)(arg1 & 0x80000003u)) >= 0)
@@ -27,7 +27,7 @@ void LobbyThread_global_state_small_a(uint32_t arg1, struct o_10060910_0 *arg2, 
         edx = t1;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

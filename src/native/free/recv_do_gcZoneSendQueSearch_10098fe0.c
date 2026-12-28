@@ -9,12 +9,12 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t recv_do_gcZoneSendQueSearch(void *self, uint32_t arg1, uintptr_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t recv_do_gcZoneSendQueSearch(void *self, uint32_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t loc_c;
     uintptr_t t1;
     uintptr_t t2;
@@ -49,7 +49,7 @@ L_10099038:;
     {
         eax = t4;
         edx = t5;
-        ((struct o_1000f790_v127 *)eax)->f_4 = (uint32_t)((uint16_t)arg2);
+        ((struct o_1000be50_v51 *)eax)->f_4 = (uint32_t)((uint16_t)arg2);
         *out_eax = eax;
         t6 = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)8u, (uintptr_t)0u);
         eax = t6;
@@ -67,7 +67,7 @@ L_10098ffd:;
     }
     eax = t1;
     ecx = t2;
-    ((struct o_1000f790_v127 *)eax)->f_4 = (uint32_t)((uint16_t)arg2);
+    ((struct o_1000be50_v51 *)eax)->f_4 = (uint32_t)((uint16_t)arg2);
     *out_eax = eax;
     t3 = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)8u, (uintptr_t)0u);
     return ((uint32_t)t3 & 0xffffff00u) | 1u;
@@ -80,4 +80,4 @@ L_1009902f:;
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_do_gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) recv_do_gcZoneSendQueSearch((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define recv_do_gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) recv_do_gcZoneSendQueSearch((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

@@ -11,7 +11,7 @@ uint32_t t1;
     uint32_t t3;
     t1 = arg_0x10;
     *out_edx = arg2;
-    t2 = (NetCellFont_CeilDiv10Max10_wrapper_a(XI_CAST(unsigned char *, arg3), arg1, arg2, arg3, t1, arg1), 0u);
+    t2 = NetCellFont_CeilDiv10Max10_wrapper_a(XI_CAST(unsigned char *, arg3), arg1, arg2, arg3, t1, arg1);
     t3 = (*out_edx);
     arg_0x10 = (uint32_t)((uint8_t)t2);
     *out_edx = t3;

@@ -197,7 +197,7 @@ E_101c7ed0:;
 E_101c7ee3:;
     *out_eax = eax;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)(IsGameStatus((struct o_101c7e20_0 *)self, out_eax), 0u));
+    t1 = (IsGameStatus((struct o_101c7e20_0 *)self, out_eax), (*out_eax));
     t2 = (*out_edx);
     *out_eax = (uintptr_t)self->f_0;
     t3 = self->f_0;

@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "CTkDrawMessageWindow_fn_101624b0_101624b0.h"
 
-void CTkDrawMessageWindow_fn_101624b0(struct o_101624b0_0 *self)
+uint32_t CTkDrawMessageWindow_fn_101624b0(struct o_101624b0_0 *self)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t edi;
     uint32_t edx;
     uintptr_t esi;
@@ -51,7 +51,7 @@ void CTkDrawMessageWindow_fn_101624b0(struct o_101624b0_0 *self)
         eax = t7;
         self->f_3c = 0u;
     }
-    return;
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

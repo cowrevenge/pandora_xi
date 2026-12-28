@@ -13,12 +13,12 @@
 #ifdef XI_JUDGE32
 #include "gcPMsgDbg_ScanMessageCB_shared_step_a_10067e70.h"
 #ifdef XI_STACK
-#define gcPMsgDbg_ScanMessageCB_shared_step_a(sp, a0, a1, a2, a3, a4, a5, a6, a7) (gcPMsgDbg_ScanMessageCB_shared_step_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)))
+#define gcPMsgDbg_ScanMessageCB_shared_step_a(sp, a0, a1, a2, a3, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(gcPMsgDbg_ScanMessageCB_shared_step_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp))))
 #else
-#define gcPMsgDbg_ScanMessageCB_shared_step_a(sp, a0, a1, a2, a3, a4, a5, a6, a7) (gcPMsgDbg_ScanMessageCB_shared_step_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
+#define gcPMsgDbg_ScanMessageCB_shared_step_a(sp, a0, a1, a2, a3, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(gcPMsgDbg_ScanMessageCB_shared_step_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
 #endif
 #else
-extern void gcPMsgDbg_ScanMessageCB_shared_step_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+extern uintptr_t gcPMsgDbg_ScanMessageCB_shared_step_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #define gcPMsgDbg_ScanMessageCB_shared_step_a(sp, ...) (gcPMsgDbg_ScanMessageCB_shared_step_a)(__VA_ARGS__)
 #endif
 /* not converted yet: gcPMsgDbg_do_fgets */
@@ -54,16 +54,16 @@ uint32_t gcPMsgDbg_ScanMessageCB(uint32_t pnx_entry, struct o_10064c30_1 *self, 
 #define l_61c (*(uintptr_t *)(uintptr_t)(xi_my + (-1564)))
 #define l_618 (*(uintptr_t *)(uintptr_t)(xi_my + (-1560)))
 #define l_614 (*(uintptr_t *)(uintptr_t)(xi_my + (-1556)))
-#define l_610 (*(struct o_n8388 *)(uintptr_t)(xi_my + (-1552)))
-#define l_604 (*(struct o_n8389 *)(uintptr_t)(xi_my + (-1540)))
+#define l_610 (*(struct o_n8449 *)(uintptr_t)(xi_my + (-1552)))
+#define l_604 (*(struct o_n8450 *)(uintptr_t)(xi_my + (-1540)))
 #else
     uintptr_t l_624;
     uintptr_t l_620;
     uintptr_t l_61c;
     uintptr_t l_618;
     uintptr_t l_614;
-    struct o_n8388 l_610;
-    struct o_n8389 l_604;
+    struct o_n8449 l_610;
+    struct o_n8450 l_604;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -73,26 +73,26 @@ uint32_t gcPMsgDbg_ScanMessageCB(uint32_t pnx_entry, struct o_10064c30_1 *self, 
     uint32_t cf;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
-    uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t edi = in_edi;
+    uintptr_t edx = in_edx;
+    uintptr_t esi = in_esi;
     uintptr_t loc_61c;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
     uint32_t t1;
     uintptr_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uintptr_t t12;
-    struct o_10064cd0_v155 *t13;
-    uint32_t t14;
+    struct o_10064cd0_v161 *t13;
+    uintptr_t t14;
     uintptr_t t15;
     struct x_menu_conf1 *t16;
     uintptr_t t17;
     uint32_t t18;
     uintptr_t t19;
     uintptr_t t2;
-    uint32_t t20;
+    uintptr_t t20;
     uintptr_t t21;
     uint32_t t22;
     uintptr_t t23;
@@ -103,7 +103,7 @@ uint32_t gcPMsgDbg_ScanMessageCB(uint32_t pnx_entry, struct o_10064c30_1 *self, 
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     uint32_t zf;
     switch (pnx_entry)
     {
@@ -274,7 +274,7 @@ E_10064cff:;
     *out_eax = (uint32_t)eax;
     t6 = ((uint32_t)fn_10313cef(-1572, ecx, (uintptr_t)(&g_10353ad8), 0u, edi, edx, esi, out_eax, out_ecx, out_edx, (uintptr_t)(&g_10353ad8)));
     t7 = (uint32_t)(*out_edx);
-    t8 = ((XI_AT(-1564) script_file_close_and_free((struct o_1006b820_0 *)(&l_610), out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+    t8 = ((XI_AT(-1564) script_file_close_and_free((struct o_1006b820_0 *)(&l_610), out_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -283,13 +283,13 @@ L_10064d23:;
 E_10064d23:;
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t9 = (gcPMsgDbg_ScanMessageCB_return_constant_helper((uintptr_t)(&l_604), out_eax), 0u);
+    t9 = (gcPMsgDbg_ScanMessageCB_return_constant_helper((uintptr_t)(&l_604), out_eax), (*out_eax));
     t10 = (*out_edx);
     l_61c = 0u;
     *out_edx = t10;
-    t11 = (gcPMsgDbg_do_fgets(-1568, (uintptr_t)(&l_610), 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
+    t11 = (gcPMsgDbg_do_fgets(-1568, (uintptr_t)(&l_610), 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
     t12 = (*out_edx);
-    if (t11 == 0u)
+    if (t11 == 0)
     {
         eax = t11;
         edx = t12;
@@ -303,12 +303,12 @@ E_10064d23:;
         loc_61c = in_edi;
     L_10064d3c:;
     E_10064d3c:;
-        t13 = *((struct o_10064cd0_v155 **)&l_610.f_4);
+        t13 = *((struct o_10064cd0_v161 **)&l_610.f_4);
         l_620 = (uintptr_t)t13;
         *out_eax = (uintptr_t)t13;
-        t14 = (gcPMsgDbg_ScanMessageCB_shared_step_a(-1572, (uintptr_t)(&l_604), (uintptr_t)t13, in_df, in_ebp, 0u, edi, edx, esi), 0u);
+        t14 = gcPMsgDbg_ScanMessageCB_shared_step_a(-1572, (uintptr_t)(&l_604), (uintptr_t)t13, in_df, in_ebp, 0u, edi, edx, esi);
         t15 = (*out_edx);
-        if (t14 == 0u)
+        if (t14 == 0)
         {
             eax = t14;
             edx = t15;
@@ -319,8 +319,8 @@ E_10064d23:;
             edx = t15;
         E_10064d4e:;
             l_620 = 0u;
-            *out_eax = (uint32_t)eax;
-            t16 = (gcPMsgDbg_ScanMessageCB_read_members_helper((uintptr_t)(&l_604), 0u, out_eax), (struct x_menu_conf1 *)0);
+            *out_eax = eax;
+            t16 = (gcPMsgDbg_ScanMessageCB_read_members_helper((uintptr_t)(&l_604), 0u, out_eax), ((struct x_menu_conf1 *)(*out_eax)));
             esi = (uintptr_t)t16;
             edi = (uintptr_t)(&g_10353b70);
             ecx = 8u;
@@ -359,11 +359,11 @@ E_10064d23:;
             else
             {
             E_10064d6b:;
-                t17 = (uintptr_t)(&(*((struct o_10064cd0_v155 **)&l_610.f_4))->p_7);
+                t17 = (uintptr_t)(&(*((struct o_10064cd0_v161 **)&l_610.f_4))->p_7);
                 l_620 = t17;
                 *out_eax = t17;
                 *out_edx = 0u;
-                t18 = (uint32_t)((uint32_t)((XI_AT(-1572) gcPMsgDbg_ScanMessageCB_inner_step(0u, (struct o_10065250_1 *)self, (struct x_menu_conf1 *)t17, af, cf, in_df, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, (struct o_10065250_1 *)in_ebp, in_ebx, (struct o_10003710_v50 *)edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u));
+                t18 = ((XI_AT(-1572) gcPMsgDbg_ScanMessageCB_inner_step(0u, (struct o_10065250_1 *)self, (struct x_menu_conf1 *)t17, af, cf, in_df, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, (struct o_10065250_1 *)in_ebp, in_ebx, (struct o_10003710_v53 *)edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
                 t19 = (*out_edx);
                 eax = t18;
                 edx = t19;
@@ -373,9 +373,9 @@ E_10064d23:;
         l_620 = 0u;
         *out_eax = eax;
         *out_edx = edx;
-        t20 = (gcPMsgDbg_do_fgets(-1572, (uintptr_t)(&l_610), 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
+        t20 = (gcPMsgDbg_do_fgets(-1572, (uintptr_t)(&l_610), 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
         t21 = (*out_edx);
-        if (t20 != 0u)
+        if (t20 != 0)
         {
             edx = t21;
             loc_61c = l_61c;
@@ -387,12 +387,12 @@ E_10064d23:;
         edi = l_61c;
     }
 E_10064d8a:;
-    *out_eax = (uint32_t)eax;
+    *out_eax = eax;
     *out_edx = edx;
     t22 = (gcPMsgDbg_ScanMessageCB_noop_helper(), 0u);
     t23 = (*out_edx);
     *out_edi = edi;
-    t24 = ((XI_AT(-1564) script_file_close_and_free((struct o_1006b820_0 *)(&l_610), out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+    t24 = ((XI_AT(-1564) script_file_close_and_free((struct o_1006b820_0 *)(&l_610), out_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
     *out_ebx = l_614;
     *out_esi = l_618;
     *out_edi = edi;

@@ -21,7 +21,7 @@ uintptr_t CD3DXCodecDXT_scalar_deleting_dtor(struct o_102e6075_0 *self, uint32_t
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

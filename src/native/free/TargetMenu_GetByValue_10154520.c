@@ -23,7 +23,7 @@ uintptr_t TargetMenu_GetByValue(struct o_10154520_0 *self, uintptr_t arg1, uint3
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     *out_esi = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = TargetMenu_IndexOf((struct o_101544f0_0 *)self, arg1, out_edx);
@@ -41,7 +41,7 @@ uintptr_t TargetMenu_GetByValue(struct o_10154520_0 *self, uintptr_t arg1, uint3
 L_10154537:;
     *out_edx = edx;
     t3 = TargetMenu_GetEntryOrEmpty(-12, (uintptr_t)self, eax, eax, (uintptr_t)self, edx, eax, out_edx);
-    t4 = (uint32_t)(*out_edx);
+    t4 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t4;
     return t3;

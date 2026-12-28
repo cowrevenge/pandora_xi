@@ -10,7 +10,7 @@ uint32_t gcPolAttachedHandleGet2(uint32_t pnx_entry, uint32_t arg1, uint32_t in_
 unsigned cf;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     unsigned of;
     unsigned pf;
     unsigned sf;

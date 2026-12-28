@@ -100,7 +100,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t19 = xi_ld32(XI_PTR(unsigned char *, t16) + (4));
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t19));
     *out_eax = t19;
-    t20 = (gcZoneActIndex((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t20 = (gcZoneActIndex((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t20;
 L_100afbd8: ;
 E_100afbd8:
@@ -122,7 +122,7 @@ E_100afb3b:
     *out_eax = arg1;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t13 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t13 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t14 = (*out_edx);
     eax = t13;
     edx = t14;
@@ -137,7 +137,7 @@ E_100afb44:
     *out_eax = arg1;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t11 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t11 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t12 = (*out_edx);
     eax = t11;
     edx = t12;
@@ -147,7 +147,7 @@ E_100afb4d:
     *out_eax = arg1;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t9 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t9 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t10 = (*out_edx);
     eax = t9;
     edx = t10;
@@ -157,7 +157,7 @@ E_100afb56:
     *out_eax = arg1;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t7 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t7 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t8 = (*out_edx);
     eax = t7;
     edx = t8;
@@ -167,7 +167,7 @@ E_100afb5f:
     *out_eax = arg1;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t5 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t5 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
@@ -187,7 +187,7 @@ E_100afb8b:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t2 = (XiAtelMess_fn_100e8df0(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (XiAtelMess_fn_100e8df0(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
@@ -223,7 +223,7 @@ L_100afbf5: ;
 E_100afbf5:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t22 = (XiAtelBuff_CheckId(ecx, xi_ld32(XI_PTR(unsigned char *, arg2) + (0)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t22 = (XiAtelBuff_CheckId(ecx, xi_ld32(XI_PTR(unsigned char *, arg2) + (0)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     *out_esi = in_esi;
     return (t22 & 0xffffff00u) | t22 != 0u;
     return eax;

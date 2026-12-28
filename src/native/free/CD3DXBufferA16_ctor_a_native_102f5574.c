@@ -4,7 +4,7 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "operator_delete_10311bf0.h"
 
-uintptr_t CD3DXBufferA16_ctor_a_native(uint32_t pnx_entry, struct o_102f5574_1 *self, uintptr_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10003710_v50 *machine_ebp, struct o_102f5574_1 *machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CD3DXBufferA16_ctor_a_native(uint32_t pnx_entry, struct o_102f5574_1 *self, uintptr_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10003710_v53 *machine_ebp, struct o_102f5574_1 *machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -27,10 +27,10 @@ uintptr_t CD3DXBufferA16_ctor_a_native(uint32_t pnx_entry, struct o_102f5574_1 *
     uint32_t edx;
     uintptr_t esi;
     uintptr_t loc_14;
-    struct o_10003710_v50 *t1;
+    struct o_10003710_v53 *t1;
     uint32_t t2;
     uintptr_t t3;
-    struct o_10003710_v50 *t4;
+    struct o_10003710_v53 *t4;
     uintptr_t t5;
     uint32_t t6;
     switch (pnx_entry)
@@ -47,7 +47,7 @@ uintptr_t CD3DXBufferA16_ctor_a_native(uint32_t pnx_entry, struct o_102f5574_1 *
             *out_ebx = l_4;
             goto E_102f5581;
         case 2:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (uintptr_t)((struct o_102f5574_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             self = machine_ebx;
@@ -60,7 +60,7 @@ uintptr_t CD3DXBufferA16_ctor_a_native(uint32_t pnx_entry, struct o_102f5574_1 *
             *out_ebx = l_4;
             goto E_102f5587;
         case 3:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (uintptr_t)((struct o_102f5574_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebp = (uintptr_t)machine_ebp;
@@ -72,7 +72,7 @@ uintptr_t CD3DXBufferA16_ctor_a_native(uint32_t pnx_entry, struct o_102f5574_1 *
             *out_ebx = l_4;
             goto E_102f558e;
         case 4:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (uintptr_t)((struct o_102f5574_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             self = machine_ebx;
@@ -85,7 +85,7 @@ uintptr_t CD3DXBufferA16_ctor_a_native(uint32_t pnx_entry, struct o_102f5574_1 *
             *out_ebx = l_4;
             goto E_102f5595;
         case 5:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (uintptr_t)((struct o_102f5574_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             self = machine_ebx;
@@ -103,7 +103,7 @@ uintptr_t CD3DXBufferA16_ctor_a_native(uint32_t pnx_entry, struct o_102f5574_1 *
             *out_esi = l_c;
             goto E_102f55b5;
         case 6:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (uintptr_t)((struct o_102f5574_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebp = (uintptr_t)machine_ebp;
@@ -116,7 +116,7 @@ uintptr_t CD3DXBufferA16_ctor_a_native(uint32_t pnx_entry, struct o_102f5574_1 *
             *out_ebx = l_4;
             goto E_102f55c2;
         case 7:
-            eax = (uintptr_t)((struct o_10003710_v50 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
             ecx = (uintptr_t)((struct o_102f5574_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebp = (uintptr_t)machine_ebp;
@@ -139,14 +139,14 @@ E_102f5574:;
     }
 E_102f5581:;
     *out_eax = arg1;
-    t1 = ((struct o_10003710_v50 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(arg1), out_eax, out_ecx, out_edx)));
+    t1 = ((struct o_10003710_v53 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(arg1), out_eax, out_ecx, out_edx)));
     t2 = (uint32_t)(*out_edx);
     eax = (uintptr_t)t1;
     edx = t2;
 E_102f5587:;
-    if (((struct o_10003710_v50 *)eax) != 0)
+    if (((struct o_10003710_v53 *)eax) != 0)
     {
-        ebp = (uintptr_t)((struct o_10003710_v50 *)eax);
+        ebp = (uintptr_t)((struct o_10003710_v53 *)eax);
         goto L_102f5595;
     }
 E_102f558e:;
@@ -164,7 +164,7 @@ E_102f5595:;
     t3 = self->f_8;
     t4 = self->f_c;
     esi = (uintptr_t)t4;
-    edi = (uintptr_t)((struct o_10003710_v50 *)ebp);
+    edi = (uintptr_t)((struct o_10003710_v53 *)ebp);
     ecx = (uint32_t)t3 >> 2u;
     while ((uint32_t)ecx)
     {
@@ -187,7 +187,7 @@ E_102f5595:;
     edx = t6;
     loc_14 = t5;
 E_102f55b5:;
-    self->f_c = ((struct o_10003710_v50 *)ebp);
+    self->f_c = ((struct o_10003710_v53 *)ebp);
     self->f_8 = arg1;
 L_102f55c2:;
 E_102f55c2:;
@@ -203,4 +203,4 @@ E_102f55c2:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXBufferA16_ctor_a_native(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a13) CD3DXBufferA16_ctor_a_native(((a0) == 0x102f5581u ? 1u : (a0) == 0x102f5587u ? 2u : (a0) == 0x102f558eu ? 3u : (a0) == 0x102f5595u ? 4u : (a0) == 0x102f55b5u ? 5u : (a0) == 0x102f55c2u ? 6u : (a0) == 0x102f55c4u ? 7u : 0u), (struct o_102f5574_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (struct o_10003710_v50 *)(uintptr_t)(a9), (struct o_102f5574_1 *)(uintptr_t)(a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))
+#define CD3DXBufferA16_ctor_a_native(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a13) CD3DXBufferA16_ctor_a_native(((a0) == 0x102f5581u ? 1u : (a0) == 0x102f5587u ? 2u : (a0) == 0x102f558eu ? 3u : (a0) == 0x102f5595u ? 4u : (a0) == 0x102f55b5u ? 5u : (a0) == 0x102f55c2u ? 6u : (a0) == 0x102f55c4u ? 7u : 0u), (struct o_102f5574_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (struct o_10003710_v53 *)(uintptr_t)(a9), (struct o_102f5574_1 *)(uintptr_t)(a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))

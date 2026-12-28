@@ -12,8 +12,8 @@ uint32_t FFMsgSubN_state_step_begin_file_read(uint32_t pnx_entry, unsigned char 
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t eax;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     uint32_t loc_4;
     uint32_t loc_8;

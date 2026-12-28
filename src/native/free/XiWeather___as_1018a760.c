@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiWeather___as_1018a760.h"
 
-uintptr_t XiWeather___as(struct o_10003710_v50 *self, uintptr_t src, uint32_t in_df)
+uintptr_t XiWeather___as(struct o_10003710_v53 *self, uintptr_t src, uint32_t in_df)
 {
     uintptr_t dst = 0u;
     dst = (uintptr_t)self;
@@ -18,4 +18,4 @@ uintptr_t XiWeather___as(struct o_10003710_v50 *self, uintptr_t src, uint32_t in
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiWeather___as(a0, a1, a2) ((uint32_t)(uintptr_t)XiWeather___as((struct o_10003710_v50 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2)))
+#define XiWeather___as(a0, a1, a2) ((uint32_t)(uintptr_t)XiWeather___as((struct o_10003710_v53 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2)))

@@ -10,7 +10,7 @@ void YmGenerater_fn_10053860(struct o_10053860_0 *self, uintptr_t in_edx, uintpt
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     if ((*((uint32_t *)arg_0x4)) == 1u)
     {
@@ -30,7 +30,7 @@ L_1005386e:;
     arg_0x4 = t1;
     *out_eax = eax;
     *out_edx = in_edx;
-    t2 = ((XI_AT(0) YmResource_fn_10071050(eax, 0u, 0u, &pnx_callee_ecx, out_edx)), 0u);
+    t2 = (XI_AT(0) YmResource_fn_10071050(eax, 0u, 0u, &pnx_callee_ecx, out_edx));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;

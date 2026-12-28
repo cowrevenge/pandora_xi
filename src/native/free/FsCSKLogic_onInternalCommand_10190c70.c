@@ -266,7 +266,7 @@ E_10190ca8:
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t52 = (uint32_t)(uintptr_t)((FsCSKLogic__getSelectionNum((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t52 = (uint32_t)(uintptr_t)((FsCSKLogic__getSelectionNum((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t53 = (*out_edx);
     eax = t52;
     edx = t53;
@@ -276,7 +276,7 @@ E_10190cb4:
     xi_st32(self + (16), (uint32_t)(eax));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t55 = (uint32_t)(uintptr_t)((FsCSKLogic__getSelectPage((uint32_t)(uintptr_t)(self), edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t55 = (uint32_t)(uintptr_t)((FsCSKLogic__getSelectPage((uint32_t)(uintptr_t)(self), edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     eax = t55;
 E_10190cc3:
     t56 = xi_ld32(self + (16));
@@ -363,7 +363,7 @@ E_10190d68:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t58 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103798a4u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t58 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103798a4u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t59 = (*out_edx);
     eax = t58;
     edx = t59;
@@ -371,7 +371,7 @@ E_10190d77:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t60 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103798f4u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t60 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103798f4u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t61 = (*out_edx);
     eax = t60;
     edx = t61;
@@ -406,7 +406,7 @@ L_10190e42: ;
 E_10190e42:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t45 = (uint32_t)(uintptr_t)((FsCSKLogic__getAscii((uint32_t)(uintptr_t)(self), loc_10, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t45 = (uint32_t)(uintptr_t)((FsCSKLogic__getAscii((uint32_t)(uintptr_t)(self), loc_10, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     eax = t45;
 E_10190e49:
     ecx = xi_ld32(self + (24));
@@ -456,7 +456,7 @@ E_10190ddc:
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t29 = (uint32_t)(uintptr_t)((FsCSKLogic__getSJIS((uint32_t)(uintptr_t)(self), t28, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t29 = (uint32_t)(uintptr_t)((FsCSKLogic__getSJIS((uint32_t)(uintptr_t)(self), t28, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t30 = (*out_ecx);
     t31 = (*out_edx);
     eax = t29;
@@ -494,7 +494,7 @@ E_10190e0b:
     t36 = arg_0x8;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t37 = (uint32_t)(uintptr_t)((FsCSKLogic__getSJIS((uint32_t)(uintptr_t)(self), t36, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t37 = (uint32_t)(uintptr_t)((FsCSKLogic__getSJIS((uint32_t)(uintptr_t)(self), t36, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     eax = t37;
 E_10190e17:
     if ((uint16_t)eax != 0x4081u)
@@ -835,7 +835,7 @@ E_1019107c:
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t3 = (uint32_t)(uintptr_t)((FsCSKLogic__getSelectionNum((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (uint32_t)(uintptr_t)((FsCSKLogic__getSelectionNum((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
@@ -846,7 +846,7 @@ E_10191088:
     *out_eax = t5;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t6 = (uint32_t)(uintptr_t)((FsCSKLogic__getSelectPage((uint32_t)(uintptr_t)(self), edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t6 = (uint32_t)(uintptr_t)((FsCSKLogic__getSelectPage((uint32_t)(uintptr_t)(self), edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

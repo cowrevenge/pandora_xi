@@ -14,7 +14,7 @@
 extern void ZoneMap_UpdateOrbit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define ZoneMap_UpdateOrbit(sp, ...) (ZoneMap_UpdateOrbit)(__VA_ARGS__)
 #endif
-void ZoneMap_SaveState(struct o_10187600_0 *param_1, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t ZoneMap_SaveState(struct o_10187600_0 *param_1, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -51,13 +51,12 @@ void ZoneMap_SaveState(struct o_10187600_0 *param_1, uintptr_t in_eax, uint32_t 
         param_1->f_1a0 = param_1->f_68;
         param_1->f_1a4 = param_1->f_6c;
         param_1->f_1a8 = param_1->f_70;
-        return;
+        return in_eax;
     }
-    (ZoneMap_UpdateOrbit(-8, 0x0u, 0u, (uint32_t)(*out_ecx), *(uint32_t *)&g_1065cb18, in_ebx, in_edi, in_esi, in_fswx, in_ebx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
-    return;
+    return (ZoneMap_UpdateOrbit(-8, 0x0u, 0u, (uint32_t)(*out_ecx), *(uint32_t *)&g_1065cb18, in_ebx, in_edi, in_esi, in_fswx, in_ebx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
 }
 
 #undef ZoneMap_UpdateOrbit
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ZoneMap_SaveState(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) ZoneMap_SaveState((struct o_10187600_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define ZoneMap_SaveState(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) ZoneMap_SaveState((struct o_10187600_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

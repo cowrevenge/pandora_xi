@@ -79,7 +79,7 @@ E_1027549b:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t1 = (SqMem_ClassifyBlock(ecx + 0x10u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (SqMem_ClassifyBlock(ecx + 0x10u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -108,7 +108,7 @@ E_102754c6:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t4 = (SqMem_GetPayloadEnd(ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (SqMem_GetPayloadEnd(ecx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;

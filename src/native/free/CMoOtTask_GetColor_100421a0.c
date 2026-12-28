@@ -32,7 +32,7 @@ unsigned af;
     double d47;
     double d50;
     double d51;
-    uint32_t eax;
+    uint32_t eax = (*out_eax);
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -210,7 +210,7 @@ E_10042289:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x130u);
-    t19 = (CMoDX_SetWorldMatrix((XI_GLOBAL(uint32_t, 0x1047bfa8u)), ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t19 = (CMoDX_SetWorldMatrix((XI_GLOBAL(uint32_t, 0x1047bfa8u)), ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t20 = (*out_edx);
     eax = t19;
     edx = t20;
@@ -250,7 +250,7 @@ E_100422c0:
     xi_st32(pnx_sp0 + (-312), (uint32_t)(0x10352f00u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x130u);
-    t26 = (CMoDistMorphElem_do_Insert(0u, XI_CAST(unsigned char *, 0x1047bad0u), 0x10352f00u, 0x10352e30u, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0xcu), 0x10352f00u, 0x10352e30u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t26 = (CMoDistMorphElem_do_Insert(0u, XI_CAST(unsigned char *, 0x1047bad0u), 0x10352f00u, 0x10352e30u, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0xcu), 0x10352f00u, 0x10352e30u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t27 = (*out_edx);
     eax = t26;
     edx = t27;
@@ -389,7 +389,7 @@ E_1004243a:
         *out_edx = edx;
         t57 = xi_ld32(XI_PTR(unsigned char *, edi) + (3528));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x130u);
-        t58 = (Gfx_CalcFVFStride(0x142u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t58 = (Gfx_CalcFVFStride(0x142u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t59 = (*out_edx);
         eax = t58;
         edx = t59;

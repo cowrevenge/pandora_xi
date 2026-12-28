@@ -25,7 +25,7 @@ unsigned af;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_328;
     uint32_t loc_32c;
@@ -234,7 +234,7 @@ E_101c0d13:
     *out_eax = eax;
     t14 = (self->m_threadManager);
     pnx_esp = pnx_sp0_src - 0x33cu;
-    t15 = (TextInputFiles_WaitEvent18At8((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (TextInputFiles_WaitEvent18At8((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     eax = t15;
@@ -281,7 +281,7 @@ E_101c0d34:
 L_101c0d3f: ;
 E_101c0d3f:
     pnx_esp = pnx_sp0_src - 0x33cu;
-    *out_eax = (TextInputFiles_SignalMember8((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (TextInputFiles_SignalMember8((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t24 = (*out_edx);
     edx = t24;
 E_101c0d4a:
@@ -352,7 +352,7 @@ E_101c0daa:
         *out_eax = eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         pnx_esp = pnx_sp0_src - 0x33cu;
-        t33 = (XiFileImpl__convertToOpenMode(arg5, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t33 = (XiFileImpl__convertToOpenMode(arg5, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t34 = (*out_ecx);
         eax = t33;
         ecx = t34;
@@ -363,7 +363,7 @@ E_101c0dcf:
         *out_ebx = ebx;
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-796));
         pnx_esp = pnx_sp0_src - 0x33cu;
-        *out_eax = (XiFileImpl_XiFileImpl_debug_printf(ecx, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (XiFileImpl_XiFileImpl_debug_printf(ecx, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t35 = (*out_edx);
         edx = t35;
 E_101c0de5:

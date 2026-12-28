@@ -19,10 +19,10 @@ void YkWndClinkName_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, uint32
     uint32_t pnx_esp = pnx_sp0_src - 0x40u;
 double d11;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t10;
     uint32_t t12;

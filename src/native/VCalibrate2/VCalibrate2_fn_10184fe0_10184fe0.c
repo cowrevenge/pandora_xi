@@ -502,7 +502,7 @@ E_101851ba:
     xi_stf32(pnx_sp0 + (-72), (float)((float)(double)(float)d34));
     *out_eax = t31;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x134u);
-    t35 = (CTsZoneMap_DrawProjectedShadow_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t35 = (CTsZoneMap_DrawProjectedShadow_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t36 = (*out_ecx);
     eax = t35;
     ecx = t36;

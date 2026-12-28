@@ -25,7 +25,7 @@ void SqdfShape_in_file_sqdfShape_c(struct o_102af1e0_0 *param_1, uint32_t in_esi
     {
         if (param_1->f_38 != 0)
         {
-            *out_eax = ((XI_AT(-8) SqdfShape_in_file_sqdfShape_d(((void *)(*out_ecx)), in_esi + 56u, (uint32_t)(*out_edx), &pnx_callee_ecx, out_edx)), 0u);
+            *out_eax = (XI_AT(-8) SqdfShape_in_file_sqdfShape_d(((void *)(*out_ecx)), in_esi + 56u, (uint32_t)(*out_edx), &pnx_callee_ecx, out_edx));
         }
         if (param_1->f_14 != 0)
         {

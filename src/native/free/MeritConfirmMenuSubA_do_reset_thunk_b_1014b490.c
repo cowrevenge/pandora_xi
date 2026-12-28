@@ -19,7 +19,7 @@ uint32_t MeritConfirmMenuSubA_do_reset_thunk_b(uintptr_t in_edx, uintptr_t arg_0
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ebx;
-    uintptr_t ecx;
+    uintptr_t ecx = (*out_ecx);
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
@@ -57,12 +57,12 @@ uint32_t MeritConfirmMenuSubA_do_reset_thunk_b(uintptr_t in_edx, uintptr_t arg_0
     eax = t5;
     ecx = t6;
     esi = t5;
-    if ((((struct o_1014a460_v21 *)esi)->f_0_1 & 0x3fu) >= ((struct o_1003e660_0 *)ebx)->f_3)
+    if ((((struct o_1014a460_v22 *)esi)->f_0_1 & 0x3fu) >= ((struct o_1003e660_0 *)ebx)->f_3)
     {
         eax = ((uint32_t)eax & 0xffff0000u) | ((struct o_1003e660_0 *)ebx)->f_3;
         goto L_1014b51a;
     }
-    ecx = ((struct o_1014a460_v21 *)esi)->f_0_1 & 0x3fu;
+    ecx = ((struct o_1014a460_v22 *)esi)->f_0_1 & 0x3fu;
     arg_0x4 = (uint32_t)((uint8_t)((uint32_t)(((int32_t)((uint32_t)edi + (((uint32_t)(((int32_t)edi) >> 0x1fu)) & 0x1fu))) >> 5u)));
     if (((uint8_t)((uint32_t)(((int32_t)((uint32_t)edi + (((uint32_t)(((int32_t)edi) >> 0x1fu)) & 0x1fu))) >> 5u))) == 0u)
     {
@@ -94,7 +94,7 @@ uint32_t MeritConfirmMenuSubA_do_reset_thunk_b(uintptr_t in_edx, uintptr_t arg_0
         goto L_1014b51a;
     }
     ecx = t10;
-    return ((((((uint8_t)((uint32_t)arg_0x4)) + 1u) & 0xffff0000u) | (((struct o_1014a460_v21 *)esi)->f_0_2 >> 6u)) & 0xffffff00u) | (((struct o_1014a460_v46 *)ecx)->a_6[(uint8_t)((uint32_t)arg_0x4)].f_0 >= (((struct o_1014a460_v21 *)esi)->f_0_2 >> 6u));
+    return ((((((uint8_t)((uint32_t)arg_0x4)) + 1u) & 0xffff0000u) | (((struct o_1014a460_v22 *)esi)->f_0_2 >> 6u)) & 0xffffff00u) | (((struct o_1014a460_v47 *)ecx)->a_6[(uint8_t)((uint32_t)arg_0x4)].f_0 >= (((struct o_1014a460_v22 *)esi)->f_0_2 >> 6u));
 L_1014b51a:;
     return (uint32_t)eax & 0xffffff00u;
     return (uint32_t)eax;

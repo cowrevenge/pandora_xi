@@ -89,7 +89,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t11 = pnx_gcall_at(pnx_esp, 0x10307b3cu, 0x0u, 0u, 0u, 0u, 0u);
     t12 = (*out_ecx);
     t13 = (*out_edx);
-    t14 = (D3DX_create_colorindex(0u, arg1, in_ebp, in_cf, in_ebp, in_ebx, in_edi, t13, in_esi, in_of, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t14 = (D3DX_create_colorindex(0u, arg1, in_ebp, in_cf, in_ebp, in_ebx, in_edi, t13, in_esi, in_of, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t15 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (76)) != 2u)
     {
@@ -101,7 +101,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t15;
         *out_esi = arg1;
         pnx_esp = pnx_sp0_src - 0x4u;
-        *out_eax = (D3DX_alloc_fs_workspace(0u, XI_CAST(unsigned char *, arg1), in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (D3DX_alloc_fs_workspace(0u, XI_CAST(unsigned char *, arg1), in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t16 = (*out_edx);
         edx = t16;
     }

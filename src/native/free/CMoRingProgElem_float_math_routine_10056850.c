@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoRingProgElem_float_math_routine_10056850.h"
 
-void CMoRingProgElem_float_math_routine(uint32_t arg1, uint32_t arg2, struct x_KzFQuat *arg3, uint32_t in_edx, uint32_t in_fswx, uintptr_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uintptr_t CMoRingProgElem_float_math_routine(uint32_t arg1, uint32_t arg2, struct x_KzFQuat *arg3, uint32_t in_edx, uint32_t in_fswx, uintptr_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d11;
@@ -14,7 +14,7 @@ void CMoRingProgElem_float_math_routine(uint32_t arg1, uint32_t arg2, struct x_K
     double d7;
     double d8;
     double d9;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t ebp;
     uintptr_t ecx;
     uintptr_t edx;
@@ -92,8 +92,8 @@ void CMoRingProgElem_float_math_routine(uint32_t arg1, uint32_t arg2, struct x_K
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoRingProgElem_float_math_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) CMoRingProgElem_float_math_routine((a0), (a1), (struct x_KzFQuat *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10))
+#define CMoRingProgElem_float_math_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)CMoRingProgElem_float_math_routine((a0), (a1), (struct x_KzFQuat *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10)))

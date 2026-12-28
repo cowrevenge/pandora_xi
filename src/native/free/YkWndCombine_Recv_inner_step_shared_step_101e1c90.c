@@ -42,7 +42,7 @@ void YkWndCombine_Recv_inner_step_shared_step(uint32_t pnx_entry, struct o_101e1
     uintptr_t pnx_callee_pf = 0u;
     uintptr_t pnx_callee_sf = 0u;
     uintptr_t pnx_callee_zf = 0u;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t2;

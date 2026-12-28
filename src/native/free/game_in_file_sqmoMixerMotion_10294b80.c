@@ -59,7 +59,7 @@ uint32_t game_in_file_sqmoMixerMotion(uint32_t pnx_entry, uint32_t arg2, uint32_
     double loc_4_f;
     struct o_10294b80_19 *t1;
     uintptr_t t10;
-    struct o_10003710_v50 *t11;
+    struct o_10003710_v53 *t11;
     uintptr_t t12;
     uint32_t t13;
     uintptr_t t14;

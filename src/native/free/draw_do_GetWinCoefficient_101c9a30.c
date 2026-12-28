@@ -90,7 +90,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     *out_ecx = t2;
     *out_edx = t3;
-    t4 = (get_font_by_index(0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (get_font_by_index(0u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     edi = arg3;

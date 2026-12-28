@@ -14,7 +14,7 @@ uintptr_t POL_BES_GetLeftMessage(uint32_t pnx_entry, uint32_t arg4, uint32_t arg
 #endif
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = (*out_edx);
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
@@ -60,7 +60,7 @@ E_100f1a00:;
     *out_eax = arg2;
     *out_ecx = (uintptr_t)arg1;
     *out_edx = arg3;
-    t1 = (sqPolbesGetLeftMessage(((void *)(*out_ecx)), (uint32_t)edx), 0u);
+    t1 = (sqPolbesGetLeftMessage(((void *)(*out_ecx)), edx), 0u);
     t2 = (uintptr_t)((void *)(*out_ecx));
     t3 = (*out_edx);
     eax = t1;

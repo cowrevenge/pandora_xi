@@ -57,11 +57,11 @@ uint32_t al_mac;
     double d19;
     double d215;
     uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t loc_4;
     uint32_t pf;
     int64_t q60;
@@ -932,7 +932,7 @@ E_100c17de:
     *out_ebx = ebx;
     *out_eax = t321;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    t322 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_wraps_GetObjectOnce((struct XiAtelMess *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t321, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t322 = (uint32_t)(uintptr_t)(XiAtelMess_XiAtelMess_wraps_GetObjectOnce((struct XiAtelMess *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t321, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t323 = (*out_ecx);
     xi_st32(pnx_sp0 + (-220), (uint32_t)(t322));
     t324 = xi_ld32(self + (1796));
@@ -1304,7 +1304,7 @@ E_100c1b67:
     xi_st32(pnx_sp0 + (-220), (uint32_t)(ecx));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    t248 = (XiAtelMess_MesDecode_shared_step_a(ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t248 = (XiAtelMess_MesDecode_shared_step_a(ecx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     if (t248 != 0u) goto L_100c1bb4;
     eax = t248;
 E_100c1b74:
@@ -1383,7 +1383,7 @@ E_100c1c39:
     xi_st32(pnx_sp0 + (-220), (uint32_t)(ecx));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    t262 = (XiAtelMess_MesDecode_shared_step_a(ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t262 = (XiAtelMess_MesDecode_shared_step_a(ecx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t262;
 L_100c21ca: ;
 E_100c21ca:
@@ -2082,7 +2082,7 @@ E_100c21c4:
     xi_st32(pnx_sp0 + (-220), (uint32_t)(eax));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    t123 = (XiAtelMess_MesDecode_shared_step(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t123 = (XiAtelMess_MesDecode_shared_step(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t123;
     goto L_100c21ca;
 L_100c2211: ;
@@ -2144,7 +2144,7 @@ E_100c22ef:
     xi_st32(pnx_sp0 + (-228), (uint32_t)(1u));
     t111 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e2150u))) + (48));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    t112 = (CTkSpoolMsgBase_PresetEventMessageMode(XI_CAST(unsigned char *, t111), 1u, t110, t109), 0u);
+    t112 = CTkSpoolMsgBase_PresetEventMessageMode(XI_CAST(unsigned char *, t111), 1u, t110, t109);
     t113 = (*out_ecx);
     t114 = (t112 & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x104899b2u));
     xi_st32(pnx_sp0 + (-220), (uint32_t)(t114));
@@ -2152,7 +2152,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
     xi_st32(pnx_sp0 + (-224), (uint32_t)(t115));
     xi_st32(pnx_sp0 + (-228), (uint32_t)(1u));
     t116 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e2154u))) + (48));
-    *out_eax = (CTkSpoolMsgBase_PresetEventMessageMode(XI_CAST(unsigned char *, t116), 1u, t115, t114), 0u);
+    *out_eax = CTkSpoolMsgBase_PresetEventMessageMode(XI_CAST(unsigned char *, t116), 1u, t115, t114);
     t117 = (*out_ecx);
     ecx = t117;
     loc_4 = xi_ld32(pnx_sp0 + (-4));
@@ -2235,7 +2235,7 @@ E_100c23c3:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    t85 = (XiAtelMess_fn_100bd8f0(t84, t84, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t85 = (XiAtelMess_fn_100bd8f0(t84, t84, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t86 = (*out_ecx);
     t87 = (*out_edx);
     if (t85 == 0u)
@@ -2288,7 +2288,7 @@ E_100c2402:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t76;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    t77 = (XiAtelMess_fn_100bd910(t76, t76, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t77 = (XiAtelMess_fn_100bd910(t76, t76, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t78 = (*out_ecx);
     t79 = (*out_edx);
     if (t77 == 0u)
@@ -2514,7 +2514,7 @@ E_100c261e:
         *out_ebx = ebx;
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    t46 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_wraps_GetObjectOnce_a((struct XiAtelMess *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t46 = (uint32_t)(uintptr_t)(XiAtelMess_XiAtelMess_wraps_GetObjectOnce_a((struct XiAtelMess *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
         t47 = xi_ld32(self + (12));
         xi_st32(pnx_sp0 + (-220), (uint32_t)(t47));
         xi_st32(pnx_sp0 + (-224), (uint32_t)(t46));
@@ -2561,7 +2561,7 @@ E_100c2681:
     *out_ebx = ebx;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    t40 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_wraps_GetSingleton(t39, eax, (uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u));
+    t40 = (uint32_t)(uintptr_t)((XiAtelMess_XiAtelMess_wraps_GetSingleton(t39, eax, (uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax)));
     t41 = (*out_ecx);
     t42 = xi_ld32(self + (12));
     xi_st32(pnx_sp0 + (-220), (uint32_t)(t42));
@@ -2676,7 +2676,7 @@ E_100c2772:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-        t15 = (enDirCli(cow_f2bits((double)(float)d14), 0u, (pnx_esp - 0x8u), cow_f2bits((double)(float)d14), pnx_st, pnx_top, 0u), 0u);
+        t15 = enDirCli(cow_f2bits((double)(float)d14), 0u, (pnx_esp - 0x8u), cow_f2bits((double)(float)d14), pnx_st, pnx_top, 0u);
         t16 = (*out_ecx);
         t17 = (*out_edx);
         d18 = xi_fpop(pnx_st, pnx_top);

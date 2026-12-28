@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void item_bit_math_routine_a(struct o_101003e0_0 *arg1, uint32_t arg2, uint32_t arg3);
+uintptr_t item_bit_math_routine_a(struct o_101003e0_0 *arg1, uint32_t arg2, uint32_t arg3);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define item_bit_math_routine_a(a0, a1, a2) item_bit_math_routine_a((struct o_101003e0_0 *)(uintptr_t)(a0), (a1), (a2))
+#define item_bit_math_routine_a(a0, a1, a2) ((uint32_t)(uintptr_t)item_bit_math_routine_a((struct o_101003e0_0 *)(uintptr_t)(a0), (a1), (a2)))
 #endif

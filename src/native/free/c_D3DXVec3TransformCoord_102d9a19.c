@@ -3,7 +3,7 @@
 #include "c_D3DXVec3TransformCoord_102d9a19.h"
 #include "WithinEpsilon_102d6203.h"
 
-void c_D3DXVec3TransformCoord(uint32_t pnx_entry, struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *arg2, struct o_10028170_0 *arg3, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t c_D3DXVec3TransformCoord(uint32_t pnx_entry, struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *arg2, struct o_10028170_0 *arg3, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -21,7 +21,7 @@ void c_D3DXVec3TransformCoord(uint32_t pnx_entry, struct o_1001e7d0_1 *arg1, str
     double d7;
     double d8;
     double d9;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uintptr_t edx;
     double loc_8_f;
     uint32_t t5;
@@ -77,7 +77,7 @@ E_102d9ab1:;
     }
 E_102d9ad4:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef l_4

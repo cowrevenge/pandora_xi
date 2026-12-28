@@ -15,7 +15,7 @@
 extern uintptr_t CTkMenuCtrlData_GetButtonStatus(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkMenuCtrlData_GetButtonStatus(sp, ...) (CTkMenuCtrlData_GetButtonStatus)(__VA_ARGS__)
 #endif
-void FsMainConfigMenu_FsMainConfigMenu_OnInitialUpdatePrimitive(struct o_10145810_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void FsMainConfigMenu_FsMainConfigMenu_OnInitialUpdatePrimitive(struct o_10145810_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -23,7 +23,7 @@ void FsMainConfigMenu_FsMainConfigMenu_OnInitialUpdatePrimitive(struct o_1014581
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -72,4 +72,4 @@ void FsMainConfigMenu_FsMainConfigMenu_OnInitialUpdatePrimitive(struct o_1014581
 #undef CTkMenuCtrlData_GetButtonStatus
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMainConfigMenu_FsMainConfigMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) (XI_SP(a2) FsMainConfigMenu_FsMainConfigMenu_OnInitialUpdatePrimitive((struct o_10145810_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define FsMainConfigMenu_FsMainConfigMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) (XI_SP(a2) FsMainConfigMenu_FsMainConfigMenu_OnInitialUpdatePrimitive((struct o_10145810_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

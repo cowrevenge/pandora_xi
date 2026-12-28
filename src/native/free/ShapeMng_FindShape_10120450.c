@@ -14,7 +14,7 @@ uint32_t ShapeMng_FindShape(unsigned char *self, uint32_t arg1, uint32_t in_eax,
 uint32_t ebp;
     uint32_t ebx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t2;

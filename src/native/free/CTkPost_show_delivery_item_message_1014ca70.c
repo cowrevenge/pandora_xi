@@ -16,7 +16,7 @@ void CTkPost_show_delivery_item_message(uint32_t arg1, uint32_t in_df, uint32_t 
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;

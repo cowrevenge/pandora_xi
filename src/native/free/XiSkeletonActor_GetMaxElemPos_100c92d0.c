@@ -3,7 +3,7 @@
 #include "XiSkeletonActor_GetMaxElemPos_100c92d0.h"
 #include "XiSkeletonActor_XiSkeletonActor_elem_slot_table_100c9300.h"
 
-uint32_t XiSkeletonActor_GetMaxElemPos(uint32_t pnx_entry, struct o_100c92d0_v10 **self, uint32_t arg1, uint32_t arg2, uint32_t in_esi, struct o_100c92d0_v10 **machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t XiSkeletonActor_GetMaxElemPos(uint32_t pnx_entry, struct o_100c92d0_v11 **self, uint32_t arg1, uint32_t arg2, uint32_t in_esi, struct o_100c92d0_v11 **machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -14,7 +14,7 @@ uint32_t XiSkeletonActor_GetMaxElemPos(uint32_t pnx_entry, struct o_100c92d0_v10
     uintptr_t eax;
     uintptr_t edx;
     uint32_t t1;
-    struct o_100c92d0_v10 *t2;
+    struct o_100c92d0_v11 *t2;
     uintptr_t t3;
     uintptr_t t4;
     switch (pnx_entry)
@@ -37,7 +37,7 @@ uint32_t XiSkeletonActor_GetMaxElemPos(uint32_t pnx_entry, struct o_100c92d0_v10
     }
 E_100c92d0:;
     *out_eax = arg1;
-    t1 = (XiSkeletonActor_XiSkeletonActor_elem_slot_table(arg1, out_eax), 0u);
+    t1 = (XiSkeletonActor_XiSkeletonActor_elem_slot_table(arg1, out_eax), (uint32_t)(*out_eax));
     eax = t1;
 E_100c92dd:;
     *out_eax = eax;
@@ -57,4 +57,4 @@ E_100c92f0:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_GetMaxElemPos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) XiSkeletonActor_GetMaxElemPos(((a0) == 0x100c92ddu ? 1u : (a0) == 0x100c92f0u ? 2u : 0u), (struct o_100c92d0_v10 **)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_100c92d0_v10 **)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define XiSkeletonActor_GetMaxElemPos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) XiSkeletonActor_GetMaxElemPos(((a0) == 0x100c92ddu ? 1u : (a0) == 0x100c92f0u ? 2u : 0u), (struct o_100c92d0_v11 **)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_100c92d0_v11 **)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

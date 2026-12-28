@@ -13,7 +13,7 @@ void YmAttachments_fn_1003b5e0(struct o_1003b5e0_0 *self, uintptr_t in_edx, uint
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    struct o_1003b7b0_v22 **t6;
+    struct o_1003b7b0_v23 **t6;
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = in_edx;
     t1 = self->f_0;
@@ -32,7 +32,7 @@ void YmAttachments_fn_1003b5e0(struct o_1003b5e0_0 *self, uintptr_t in_edx, uint
             eax = t4;
             edx = t5;
             *out_eax = eax;
-            t6 = ((struct o_1003b7b0_v22 **)(XI_AT(-8) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)self, edx, out_edx)));
+            t6 = ((struct o_1003b7b0_v23 **)(XI_AT(-8) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)self, edx, out_edx)));
             XI_CALL_AT(-4, (uintptr_t)(*t6)->f_3e8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t6, (uintptr_t)self);
         }
     }

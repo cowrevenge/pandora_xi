@@ -17,9 +17,9 @@ void FsTextColorColorMenu_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *sel
 double d10;
     double d9;
     uint32_t eax;
-    uint32_t ebx;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t ebx = in_ebx;
+    uint32_t edx = (*out_edx);
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t11;
     uint32_t t12;
@@ -105,7 +105,7 @@ E_10198e76:
     t12 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8)) + 0xdu;
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t12));
     *out_eax = t11;
-    t13 = (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, xi_ld32(self + (36))), t12, t11, cow_f2bits((double)(float)d10), 0x3f800000u, xi_ld32(XI_PTR(unsigned char *, ebx) + (0)), 0u, 8u, 0u, ebx, in_edi, edx, esi, in_fswx, in_ebp, ebx, in_edi, esi, (pnx_esp - 0x24u), cow_f2bits((double)(float)d10), 0x3f800000u, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t13 = (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, xi_ld32(self + (36))), t12, t11, cow_f2bits((double)(float)d10), 0x3f800000u, xi_ld32(XI_PTR(unsigned char *, ebx) + (0)), 0u, 8u, 0u, ebx, in_edi, edx, esi, in_fswx, in_ebp, ebx, in_edi, esi, (pnx_esp - 0x24u), cow_f2bits((double)(float)d10), 0x3f800000u, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     if ((int32_t)(uintptr_t)(esi - (uint32_t)(uintptr_t)(self) - 0x3bu) < 3)
     {
         ebx = ebx + 4u;

@@ -1,31 +1,23 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f04b0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f04b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "NetCellFont_copy_block_small_a_100f04b0.h"
 
-uint32_t NetCellFont_copy_block_small_a(uintptr_t *arg1, uint32_t in_df, uint32_t in_eax)
+uint32_t NetCellFont_copy_block_small_a(uint32_t arg1, uint32_t in_df, uint32_t in_eax)
 {
-    uint32_t ecx;
-    uintptr_t edi;
-    uintptr_t esi;
-    if (g_104df770 != 0)
+uint32_t ecx;
+    uint32_t edi;
+    uint32_t esi;
+
+    if ((XI_GLOBAL(uint32_t, 0x104df770u)) != 0u)
     {
-        esi = g_104df770;
+        esi = (XI_GLOBAL(uint32_t, 0x104df770u));
         goto L_100f04bf;
     }
     return in_eax & 0xffffff00u;
-L_100f04bf:;
-    edi = (uintptr_t)arg1;
+L_100f04bf: ;
+    edi = arg1;
     ecx = 0x5448u;
-    while (ecx)
-    {
-        *((uintptr_t *)edi) = *((uintptr_t *)esi);
-        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
-        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-        ecx--;
-    }
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     return (in_eax & 0xffffff00u) | 1u;
     return 0u;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_copy_block_small_a(a0, a1, a2) NetCellFont_copy_block_small_a((uintptr_t *)(uintptr_t)(a0), (a1), (a2))

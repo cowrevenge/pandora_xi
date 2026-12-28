@@ -13,7 +13,7 @@ uint32_t FFMsg_MsgOperation_fileRead(uint32_t pnx_entry, unsigned char *self, ui
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t sf;
     uint32_t t1;
     uint32_t t10;

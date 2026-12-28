@@ -2,7 +2,6 @@
 #define XI_TYPED
 #include "NetCellFont_UpdateHoldState4_10125040.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
-#include "mouse_wheel_mode_is_camera_1025e070.h"
 
 /* not converted yet: CTkInputCtrl_fn_10123a70 */
 #ifdef XI_JUDGE32
@@ -15,6 +14,13 @@
 #else
 extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkInputCtrl_fn_10123a70(sp, ...) (CTkInputCtrl_fn_10123a70)(__VA_ARGS__)
+#endif
+/* not converted yet: mouse_wheel_mode_is_camera */
+#ifdef XI_JUDGE32
+#include "mouse_wheel_mode_is_camera_1025e070.h"
+#define mouse_wheel_mode_is_camera(a0) (mouse_wheel_mode_is_camera)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void mouse_wheel_mode_is_camera(uintptr_t *);
 #endif
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
@@ -205,6 +211,7 @@ L_101250cd:;
 }
 
 #undef CTkInputCtrl_fn_10123a70
+#undef mouse_wheel_mode_is_camera
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -48,7 +48,7 @@ extern void YkWndFriendMain_fn_100e78d0(uintptr_t, uintptr_t *);
 #endif
 uint32_t gcCacheCollectFriendID(uintptr_t *arg2, uintptr_t arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uint32_t ebx;
     uintptr_t ecx;
     uint32_t edi;

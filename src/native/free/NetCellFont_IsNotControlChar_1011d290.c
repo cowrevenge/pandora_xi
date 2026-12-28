@@ -4,7 +4,7 @@
 
 uint32_t NetCellFont_IsNotControlChar(uint32_t arg1, uint32_t in_eax)
 {
-    struct o_10067de0_1 l_20;
+    struct o_10064440_0 l_20;
     uint8_t l_1e;
     uint8_t l_1d;
     uint8_t l_1c;
@@ -72,13 +72,13 @@ L_1011d333:;
     {
         goto L_1011d345;
     }
-    if (((struct o_10067de0_v9 *)ecx)[1].f_0 != 0u)
+    if (((struct o_10064440_v2 *)ecx)[1].f_0 != 0u)
     {
-        eax = (eax & 0xffffff00u) | ((struct o_10067de0_v9 *)ecx)[1].f_0;
-        ecx = (uintptr_t)((((struct o_10067de0_v9 *)ecx) + (1)));
+        eax = (eax & 0xffffff00u) | ((struct o_10064440_v2 *)ecx)[1].f_0;
+        ecx = (uintptr_t)((((struct o_10064440_v2 *)ecx) + (1)));
         goto L_1011d333;
     }
-    eax = (eax & 0xffffff00u) | ((struct o_10067de0_v9 *)ecx)[1].f_0;
+    eax = (eax & 0xffffff00u) | ((struct o_10064440_v2 *)ecx)[1].f_0;
     return (eax & 0xffffff00u) | 1u;
 L_1011d345:;
     return eax & 0xffffff00u;

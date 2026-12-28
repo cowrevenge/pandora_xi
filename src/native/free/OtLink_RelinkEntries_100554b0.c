@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OtLink_RelinkEntries_100554b0.h"
 
-void OtLink_RelinkEntries(unsigned char *self)
+uint32_t OtLink_RelinkEntries(unsigned char *self)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
@@ -44,5 +44,5 @@ L_100554c8: ;
     }
     XI_GLOBAL(uint32_t, 0x1047bc90u) = (uint32_t)(0u);
 ;
-    return;
+    return (uint32_t)(eax);
 }

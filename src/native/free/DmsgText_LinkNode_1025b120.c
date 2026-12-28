@@ -4,10 +4,10 @@
 #include "DmsgText_AppendNode_1025a880.h"
 #include "DmsgText_HasNoHead_1025aab0.h"
 
-void DmsgText_LinkNode(struct o_10259340_1 *self, struct o_10018310_3 *arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t DmsgText_LinkNode(struct o_10259340_1 *self, struct o_10018310_3 *arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
@@ -77,11 +77,11 @@ void DmsgText_LinkNode(struct o_10259340_1 *self, struct o_10018310_3 *arg1, uin
         ((struct o_1025b120_4 *)ecx)->f_0 = 0u;
     }
     *out_edx = edx;
-    (DmsgText_HasNoHead((uint32_t *)((struct o_10003710_v50 *)ecx), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    (DmsgText_HasNoHead((uint32_t *)((struct o_10003710_v53 *)ecx), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t4 = (*out_edx);
     *out_edx = t4;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_LinkNode(a0, a1, a2, a3, a4, a5) DmsgText_LinkNode((struct o_10259340_1 *)(uintptr_t)(a0), (struct o_10018310_3 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define DmsgText_LinkNode(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)DmsgText_LinkNode((struct o_10259340_1 *)(uintptr_t)(a0), (struct o_10018310_3 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

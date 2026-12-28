@@ -55,7 +55,7 @@ E_101c96dd:
     *out_eax = in_eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t1 = (get_font_by_index(0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (get_font_by_index(0u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_ecx);
     if (xi_ld8(XI_PTR(unsigned char *, arg2) + (0)) == 0u)
     {

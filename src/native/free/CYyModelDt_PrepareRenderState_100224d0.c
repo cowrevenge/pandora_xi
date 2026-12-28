@@ -34,7 +34,7 @@ double d29;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t loc_14;
@@ -400,7 +400,7 @@ E_1002253e:
             xi_st32(pnx_sp0 + (-52), (uint32_t)(t10));
             *out_eax = t10;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-    t11 = (uint32_t)(uintptr_t)((cloth_skin_apply((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t10, arg2, t9, eax, esi, edi, esi, 0u, zf, (pnx_esp - 0x18u), arg2, esi, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t11 = (uint32_t)(uintptr_t)((cloth_skin_apply((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t10, arg2, t9, eax, esi, edi, esi, 0u, zf, (pnx_esp - 0x18u), arg2, esi, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
             if (xi_ld8(XI_PTR(unsigned char *, esi) + (60)) == 0u)
             {
                 loc_14 = in_ebx;

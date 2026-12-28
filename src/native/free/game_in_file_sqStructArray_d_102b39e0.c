@@ -14,7 +14,7 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-void game_in_file_sqStructArray_d(struct o_1006d9c0_v114 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void game_in_file_sqStructArray_d(struct o_1006d9c0_v116 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -29,4 +29,4 @@ void game_in_file_sqStructArray_d(struct o_1006d9c0_v114 *param_1, uintptr_t *ou
 #undef sqMemFree
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_in_file_sqStructArray_d(a0, a1, a2, a3, a4) (XI_SP(a1) game_in_file_sqStructArray_d((struct o_1006d9c0_v114 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define game_in_file_sqStructArray_d(a0, a1, a2, a3, a4) (XI_SP(a1) game_in_file_sqStructArray_d((struct o_1006d9c0_v116 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

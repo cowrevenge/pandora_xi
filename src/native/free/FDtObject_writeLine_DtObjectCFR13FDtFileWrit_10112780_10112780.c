@@ -41,7 +41,7 @@ uint32_t FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112780(void *self, uintp
     uint32_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;

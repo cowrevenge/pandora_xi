@@ -19,7 +19,7 @@ uint32_t cmdf_COM_RECAST(uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_210;
     uint32_t loc_214;
     uint32_t loc_218;
@@ -138,7 +138,7 @@ L_1007bc8a: ;
     xi_st32(pnx_sp0 + (-528), (uint32_t)(eax));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-516));
     pnx_esp = pnx_sp0_src - 0x1ecu;
-    t18 = (MenuPanels_GetSlotInfo(ecx, XI_CAST(uint32_t *, eax), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t18 = (MenuPanels_GetSlotInfo(ecx, XI_CAST(uint32_t *, eax), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t19 = (*out_edx);
     if ((int32_t)t18 < 0)
     {

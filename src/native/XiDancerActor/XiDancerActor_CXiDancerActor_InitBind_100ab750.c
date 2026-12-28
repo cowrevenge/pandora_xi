@@ -3,13 +3,13 @@
 #include "XiDancerActor_CXiDancerActor_InitBind_100ab750.h"
 #include "XiDancerActor_CXiDancerActor_ApplyStateBlock_100ab9a0.h"
 
-void XiDancerActor_CXiDancerActor_InitBind(struct XiDancerActor *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_edx)
+uint32_t XiDancerActor_CXiDancerActor_InitBind(struct XiDancerActor *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -48,8 +48,8 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0cu);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = (uint32_t)(uintptr_t)(self) + 0xa0cu;
-    XiDancerActor_CXiDancerActor_ApplyStateBlock(XI_PTRP(struct XiDancerActor *, self), arg_0x4, arg_0x8, arg_0xc, (uint32_t)(uintptr_t)(self + 0xa0cu), pnx_esp, arg_0x10, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
-    return;
+    XiDancerActor_CXiDancerActor_ApplyStateBlock(XI_PTRP(struct XiDancerActor *, self), arg_0x4, arg_0x8, arg_0xc, (uint32_t)(uintptr_t)(self + 0xa0cu), pnx_esp, arg_0x10, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return (uint32_t)(eax);
+    return 0u;
 L_100ab7b9: ;
     t6 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edx * 4u));
     self->field_0x70 = (uint32_t)(t6);
@@ -65,5 +65,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (XiDancerActor_CXiDancerActor_ApplyStateBlock(XI_PTRP(struct XiDancerActor *, self), t6, t10, t9, t8, (pnx_esp - 0x14u), t8, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
     t11 = (xi_ld32(XI_PTR(unsigned char *, t6) + (288)) & 0xffff00ffu) | (uint8_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (288)) >> 8u | 2u) << 8u;
     xi_st32(XI_PTR(unsigned char *, t6) + (288), (uint32_t)(t11));
-    return;
+    return (uint32_t)(eax);
 }

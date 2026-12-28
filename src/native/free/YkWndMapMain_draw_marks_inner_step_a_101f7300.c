@@ -9,7 +9,7 @@ uint32_t YkWndMapMain_draw_marks_inner_step_a(uintptr_t arg_0x4)
         return 0xFFFFFFFFu;
     }
     uintptr_t index = arg_0x4;
-    struct o_101f7300_v2 *addr = &((struct o_106637ec *)&g_106637e4.a_0[0].p_8)->a_0[(int32_t)((uint32_t)index)];
+    struct o_100764c0_v11 *addr = &((struct o_106637ec *)&g_106637e4.a_0[0].p_8)->a_0[(int32_t)((uint32_t)index)];
     return addr->f_0;
     return 0u;
 }

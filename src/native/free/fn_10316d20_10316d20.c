@@ -62,7 +62,7 @@ void fn_10316d20(uint32_t pnx_entry, uint8_t *arg1, uintptr_t in_ebx, uintptr_t 
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uintptr_t loc_14;
     uintptr_t loc_c;
     uint32_t t1;
@@ -305,7 +305,7 @@ void fn_10316d20(uint32_t pnx_entry, uint8_t *arg1, uintptr_t in_ebx, uintptr_t 
             break;
     }
 E_10316d20:;
-    t1 = (free_lock_fhandle_10320d4f(-16, 2u, 0u, in_ebx, 0u, in_edx, esi, out_eax, &pnx_callee_ebx, out_ecx, out_edx), 0u);
+    t1 = (free_lock_fhandle_10320d4f(-16, 2u, 0u, in_ebx, 0u, in_edx, esi, out_eax, &pnx_callee_ebx, out_ecx, out_edx), (uint32_t)(*out_eax));
     t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;
@@ -353,7 +353,7 @@ E_10316d2b:;
     }
 E_10316d56:;
     *out_eax = eax;
-    t12 = ((XI_AT(-12) free_errno_10319c89(out_eax, out_ecx, out_edx)), (uintptr_t *)0);
+    t12 = ((XI_AT(-12) free_errno_10319c89(out_eax, out_ecx, out_edx)), ((uintptr_t *)(*out_eax)));
     t13 = (*out_ecx);
     t14 = (uint32_t)(*out_edx);
     eax = (uintptr_t)t12;
@@ -366,7 +366,7 @@ E_10316d5b:;
     }
 E_10316d60:;
     *out_eax = eax;
-    t15 = ((XI_AT(-12) free_errno_10319c89(out_eax, out_ecx, out_edx)), (uintptr_t *)0);
+    t15 = ((XI_AT(-12) free_errno_10319c89(out_eax, out_ecx, out_edx)), ((uintptr_t *)(*out_eax)));
     t16 = (*out_ecx);
     t17 = (uint32_t)(*out_edx);
     eax = (uintptr_t)t15;
@@ -380,7 +380,7 @@ E_10316d65:;
     eax = *((uintptr_t *)eax);
 E_10316d6f:;
     *out_eax = eax;
-    t18 = ((XI_AT(-12) free_errno_10319c89(out_eax, out_ecx, out_edx)), (uintptr_t *)0);
+    t18 = ((XI_AT(-12) free_errno_10319c89(out_eax, out_ecx, out_edx)), ((uintptr_t *)(*out_eax)));
     t19 = (*out_ecx);
     t20 = (uint32_t)(*out_edx);
     eax = (uintptr_t)t18;

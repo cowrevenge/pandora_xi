@@ -1,9 +1,20 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101444b0 */
 #define XI_TYPED
 #include "YkWndListItem_DrawColor_inner_step_a_shared_step_101444b0.h"
-#include "YkWndListItem_do_GetItemDataMenber_10141ed0.h"
 #include "menu_mp_fn_10141c20_10141c20.h"
 
+/* not converted yet: YkWndListItem_do_GetItemDataMenber */
+#ifdef XI_JUDGE32
+#include "YkWndListItem_do_GetItemDataMenber_10141ed0.h"
+#ifdef XI_STACK
+#define YkWndListItem_do_GetItemDataMenber(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(YkWndListItem_do_GetItemDataMenber)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7)))
+#else
+#define YkWndListItem_do_GetItemDataMenber(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(YkWndListItem_do_GetItemDataMenber)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7)))
+#endif
+#else
+extern uintptr_t YkWndListItem_do_GetItemDataMenber(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#define YkWndListItem_do_GetItemDataMenber(sp, ...) (YkWndListItem_do_GetItemDataMenber)(__VA_ARGS__)
+#endif
 void YkWndListItem_DrawColor_inner_step_a_shared_step(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -24,7 +35,7 @@ void YkWndListItem_DrawColor_inner_step_a_shared_step(uintptr_t *out_eax, uintpt
         }
         else
         {
-            iVar2 = (uint32_t)(XI_AT(-8) YkWndListItem_do_GetItemDataMenber(uVar1 + 0x7400, (*out_eax), 0u, 0u, 0u, (*out_edx), out_edx));
+            iVar2 = ((uint32_t)YkWndListItem_do_GetItemDataMenber(-8, uVar1 + 0x7400, (*out_eax), 0u, 0u, 0u, (*out_edx), out_edx));
         }
         iVar4 = iVar4 + iVar2;
         iVar3 = (uint32_t)iVar3 + 1;
@@ -33,6 +44,8 @@ void YkWndListItem_DrawColor_inner_step_a_shared_step(uintptr_t *out_eax, uintpt
     *out_eax = iVar4;
     return;
 }
+
+#undef YkWndListItem_do_GetItemDataMenber
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndListItem_DrawColor_inner_step_a_shared_step(a0, a1, a2, a3, a4, a5) (XI_SP(a0) YkWndListItem_DrawColor_inner_step_a_shared_step((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

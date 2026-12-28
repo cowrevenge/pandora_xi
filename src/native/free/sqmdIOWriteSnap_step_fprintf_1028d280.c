@@ -20,7 +20,7 @@ void sqmdIOWriteSnap_step_fprintf(void *self, uintptr_t arg1, uintptr_t arg2, ui
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

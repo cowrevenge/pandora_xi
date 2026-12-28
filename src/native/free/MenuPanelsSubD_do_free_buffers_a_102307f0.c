@@ -16,8 +16,8 @@ void MenuPanelsSubD_do_free_buffers_a(uint32_t pnx_entry, unsigned char *self, u
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
-    uint32_t edi;
+    uint32_t ebx = in_ebx;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -60,10 +60,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
             xi_st32(self + (108), (uint32_t)(arg1));
             *out_eax = arg1 * 9u;
             *out_edx = t1;
-            t2 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, 0x10668380u + arg1 * 0x94u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t2 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, 0x10668380u + arg1 * 0x94u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t3 = (*out_edx);
             *out_edx = t3;
-    t4 = (uint32_t)(uintptr_t)((KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0u, t2, 0u, ebx, edi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t4 = (uint32_t)(uintptr_t)((KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0u, t2, 0u, ebx, edi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
             t5 = (*out_edx);
             xi_st32(self + (28), (uint32_t)(0x10233b00u));
             if ((int32_t)t2 <= 0)

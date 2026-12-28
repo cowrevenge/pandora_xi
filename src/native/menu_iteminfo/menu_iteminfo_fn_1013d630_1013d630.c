@@ -9,13 +9,13 @@
 #include "CTkItemInfo_draw_text_block_b_1013d4d0.h"
 #include "CTkItemInfo_draw_text_block_c_1013d560.h"
 
-void menu_iteminfo_fn_1013d630(struct menu_iteminfo *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_iteminfo_fn_1013d630(struct menu_iteminfo *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edi;
     uint32_t edx;
     uint32_t loc_4;
@@ -27,8 +27,8 @@ uint32_t eax;
         goto L_1013d74f;
     }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, 0x1013cec0u, 0xfu, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(in_edx), 0u); return;
-    return;
+    return (uint32_t)(pnx_gcall_at(pnx_esp, 0x1013cec0u, 0xfu, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(in_edx), 0u));
+    return 0u;
 L_1013d661: ;
     edi = 0u;
     loc_4 = (uint32_t)(uintptr_t)(self);
@@ -60,7 +60,7 @@ L_1013d744: ;
 L_1013d74f: ;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return;
+    return (uint32_t)(eax);
 L_1013d6a7: ;
     if ((uint8_t)eax < 0x1eu) goto L_1013d6c1;
     if ((uint8_t)eax > 0x27u) goto L_1013d6c1;

@@ -59,7 +59,7 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t1 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax), 0u);
+            t1 = YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax);
             t2 = (*out_edx);
             xi_st32(XI_PTRP(unsigned char *, arg1 * 0x78u + (uint32_t)(uintptr_t)(self) + 0x88u), (uint32_t)(0u));
             eax = t1;

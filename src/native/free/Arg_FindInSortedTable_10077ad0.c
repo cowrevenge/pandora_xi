@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Arg_FindInSortedTable_10077ad0.h"
 
-uintptr_t Arg_FindInSortedTable(struct o_10077ad0_0 *arg1, struct o_10065250_v108 *arg2, uint32_t in_ebx, uintptr_t in_edx)
+uintptr_t Arg_FindInSortedTable(struct o_10077ad0_0 *arg1, struct o_10065250_v113 *arg2, uint32_t in_ebx, uintptr_t in_edx)
 {
     uint32_t cf;
     uintptr_t eax;
@@ -87,4 +87,4 @@ L_10077b37:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Arg_FindInSortedTable(a0, a1, a2, a3) ((uint32_t)(uintptr_t)Arg_FindInSortedTable((struct o_10077ad0_0 *)(uintptr_t)(a0), (struct o_10065250_v108 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3)))
+#define Arg_FindInSortedTable(a0, a1, a2, a3) ((uint32_t)(uintptr_t)Arg_FindInSortedTable((struct o_10077ad0_0 *)(uintptr_t)(a0), (struct o_10065250_v113 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3)))

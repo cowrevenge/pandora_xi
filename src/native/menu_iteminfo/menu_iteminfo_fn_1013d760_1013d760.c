@@ -20,7 +20,7 @@ uint32_t menu_iteminfo_fn_1013d760(uint32_t param_1, uint32_t esi, uint32_t in_e
         cVar1 = TargetMenu_IsCachedPtrMatch(XI_CAST(unsigned char *, (*out_ecx)));
         if ((cVar1 != '\0') && (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (28))) + (5300)) != 0)) {
           { uint32_t v = arg_0x0; pnx_esp = pnx_sp0_src - 0x0u; *out_esi = v; } /* pop esi */
-          return (menu_iteminfo_fn_1013d630(XI_CAST(struct menu_iteminfo *, (*out_ecx)), 0u, (*out_edx), 0u, pnx_esp, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+          return menu_iteminfo_fn_1013d630(XI_CAST(struct menu_iteminfo *, (*out_ecx)), 0u, (*out_edx), 0u, pnx_esp, &pnx_callee_edi, out_edx, &pnx_callee_esi);
           return 1;
         }
       }

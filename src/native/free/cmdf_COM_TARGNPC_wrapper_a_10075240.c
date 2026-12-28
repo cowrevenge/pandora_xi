@@ -14,7 +14,7 @@ void cmdf_COM_TARGNPC_wrapper_a(uint32_t param_1, uint32_t in_esi, uint32_t pnx_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (cmdf_COM_TARGNPC(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1, (*out_ecx), (pnx_esp - 0x8u), out_edx, &pnx_callee_esi), 0u);
+    *out_eax = cmdf_COM_TARGNPC(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1, (*out_ecx), (pnx_esp - 0x8u), out_edx, &pnx_callee_esi);
       *out_eax = (YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a((*out_ecx), in_esi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (*out_eax));
       return;
 /* COW_LIFTED END */

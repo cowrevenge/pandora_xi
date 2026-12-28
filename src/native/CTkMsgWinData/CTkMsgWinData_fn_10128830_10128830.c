@@ -3,12 +3,12 @@
 #include "CTkMsgWinData_fn_10128830_10128830.h"
 #include "char_is_double_byte_lead_1011da80.h"
 
-void CTkMsgWinData_fn_10128830(struct CTkMsgWinData *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkMsgWinData_fn_10128830(struct CTkMsgWinData *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
@@ -55,7 +55,7 @@ L_10128855: ;
     case 0x101288a7u: goto L_101288a7;
     default: XI_TRAP(0x1012886du, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_10128874: ;
     t6 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) + 2u;
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t6));
@@ -72,7 +72,7 @@ L_101288e5: ;
     }
 L_101288ef: ;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 L_10128885: ;
     t4 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) + 3u;
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t4));

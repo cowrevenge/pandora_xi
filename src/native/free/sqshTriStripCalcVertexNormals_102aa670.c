@@ -48,11 +48,11 @@ double d10;
     double d7;
     double d8;
     uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_20;
     uint32_t loc_24;
     uint32_t loc_30;
@@ -157,7 +157,7 @@ E_102aa6a0:
         xi_st32(pnx_sp0 + (-92), (uint32_t)(t3));
         *out_eax = t3;
         pnx_esp = pnx_sp0_src - 0x48u;
-        t4 = (SqMem_AllocZeroed(t3, 0xcu, 0x103be980u, 0xe8u, ebp, 0u, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (SqMem_AllocZeroed(t3, 0xcu, 0x103be980u, 0xe8u, ebp, 0u, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         xi_st32(XI_PTR(unsigned char *, arg1) + (84), (uint32_t)(t4));
     }
 E_102aa6bb:

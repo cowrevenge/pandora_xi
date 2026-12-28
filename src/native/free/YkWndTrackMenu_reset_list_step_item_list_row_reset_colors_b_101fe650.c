@@ -492,7 +492,7 @@ E_101fe67d:;
     }
 E_101fe6c5:;
     *out_eax = eax;
-    t12 = (YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step(0u, out_eax), (struct x_menu_conf1 *)0);
+    t12 = (YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step(0u, out_eax), ((struct x_menu_conf1 *)(*out_eax)));
     if (t12 != 0)
     {
         ebp = (uintptr_t)t12;
@@ -530,7 +530,7 @@ E_101fe6ef:;
             eax = (uint32_t)edi + 0x7040u;
             edx = ((struct o_100b9470_v1 *)g_10663aac)->f_30;
         E_101fe736:;
-            *out_eax = (uint32_t)((uint32_t)(YkWndTrackMenu_do_Set(-36, self, eax, 0x80808080u, 0x2a5u, edx, out_eax, out_ecx, out_edx), 0u));
+            *out_eax = (YkWndTrackMenu_do_Set(-36, self, eax, 0x80808080u, 0x2a5u, edx, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
         }
         else
         {
@@ -538,7 +538,7 @@ E_101fe6ef:;
             edx = ((struct o_100b9470_v1 *)g_10663aac)->f_30;
         E_101fe725:;
             *out_eax = eax;
-            t13 = (uint32_t)((uint32_t)(YkWndTrackMenu_do_Set(-36, self, eax, 0x80509050u, 0x2a5u, edx, out_eax, out_ecx, out_edx), 0u));
+            t13 = (YkWndTrackMenu_do_Set(-36, self, eax, 0x80509050u, 0x2a5u, edx, out_eax, out_ecx, out_edx), (*out_eax));
             loc_4 = t13;
         }
     }

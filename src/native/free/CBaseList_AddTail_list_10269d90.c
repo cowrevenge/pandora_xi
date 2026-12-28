@@ -12,13 +12,13 @@ uint32_t CBaseList_AddTail_list(struct o_10269d90_0 *self, uintptr_t in_edi, uin
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_10265e80_v20 **)(uintptr_t)(xi_my + (4)))
+#define a_4 (*(struct o_10269b20_v4 **)(uintptr_t)(xi_my + (4)))
 #else
     uintptr_t l_c;
     uintptr_t l_8;
     uintptr_t l_4;
-    struct o_10265e80_v20 *a_4;
-    a_4 = (struct o_10265e80_v20 *)arg_0x4;
+    struct o_10269b20_v4 *a_4;
+    a_4 = (struct o_10269b20_v4 *)arg_0x4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
@@ -30,13 +30,13 @@ uint32_t CBaseList_AddTail_list(struct o_10269d90_0 *self, uintptr_t in_edi, uin
     uint32_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t7;
     l_4 = in_esi;
     l_8 = in_edi;
     t1 = ((struct o_10269d90_5 *)arg_0x4);
     *out_edx = in_edx;
-    t2 = (CBaseList_GetHeadPositionI((struct o_10269c30_v5 **)t1, &pnx_callee_eax), pnx_callee_eax);
+    t2 = (CBaseList_GetHeadPositionI((struct o_10269eb0_9 **)t1, &pnx_callee_eax), pnx_callee_eax);
     t3 = (uint32_t)(*out_edx);
     arg_0x4 = t2;
     if (t2 == 0)
@@ -48,12 +48,12 @@ uint32_t CBaseList_AddTail_list(struct o_10269d90_0 *self, uintptr_t in_edi, uin
 L_10269da7:;
     l_c = (uintptr_t)(&a_4);
     *out_edx = edx;
-    t4 = (uintptr_t)(CBaseList_GetNextI(&a_4, &pnx_callee_eax), ((struct o_10269c30_v5 *)pnx_callee_eax));
+    t4 = (uintptr_t)(CBaseList_GetNextI(&a_4, &pnx_callee_eax), ((struct o_10269cb0_7 *)pnx_callee_eax));
     t5 = (*out_edx);
     l_c = t4;
-    t6 = ((XI_AT(-16) CBaseList_AddTailI(0u, (struct o_10269cb0_1 *)self, t4, t5, in_esi, (struct o_10269cb0_1 *)in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
+    t6 = ((XI_AT(-16) CBaseList_AddTailI(0u, (struct o_10269cb0_1 *)self, t4, t5, in_esi, (struct o_10269cb0_1 *)in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t7 = (uint32_t)(*out_edx);
-    if (t6 == 0u)
+    if (t6 == 0)
     {
         goto L_10269dd1;
     }

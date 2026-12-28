@@ -20,12 +20,12 @@ void menu_itemctrl_fn_101dd780(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2,
 unsigned af;
     unsigned cf;
     uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_c0;
     uint32_t loc_c4;
     uint32_t loc_c8;
@@ -441,7 +441,7 @@ E_101dd997:
         *out_ecx = t43;
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-84));
         pnx_esp = pnx_sp0_src - 0xd0u;
-        *out_eax = (YkRecvCallBack_wraps_sqPlayOnlineVulgarReplaceOffensiveWord_wrapper((uint32_t)(pnx_sp0_src + (uint32_t)(-84)), cf, in_df, edi, esi, of, pf, sf, zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (YkRecvCallBack_wraps_sqPlayOnlineVulgarReplaceOffensiveWord_wrapper((uint32_t)(pnx_sp0_src + (uint32_t)(-84)), cf, in_df, edi, esi, of, pf, sf, zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t44 = (*out_ecx);
         t45 = (*out_edx);
         xi_st32(pnx_sp0 + (-216), (uint32_t)(0u));

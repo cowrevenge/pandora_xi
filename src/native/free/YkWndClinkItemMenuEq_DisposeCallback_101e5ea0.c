@@ -15,11 +15,11 @@ void YkWndClinkItemMenuEq_DisposeCallback(uint32_t arg1, uint32_t arg2, uint32_t
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     struct o_1003e640_0 *t1;
     uint32_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     if (((uint8_t)arg2) == 0u)
     {
@@ -41,7 +41,7 @@ void YkWndClinkItemMenuEq_DisposeCallback(uint32_t arg1, uint32_t arg2, uint32_t
             eax = (uintptr_t)t1;
             t3 = ((struct o_1003e640_0 *)eax)->f_1;
             *out_edx = t3;
-            t4 = (XI_AT(-16) gcItemDumpSet(((void *)(*out_ecx)), t3, (uint8_t)arg1, 1u, (uint32_t)edx, &pnx_callee_eax, out_ecx, out_edx));
+            t4 = (XI_AT(-16) gcItemDumpSet(((void *)(*out_ecx)), t3, (uint8_t)arg1, 1u, edx, &pnx_callee_eax, out_ecx, out_edx));
             t5 = (*out_edx);
             if (((uint8_t)t4) == 0u)
             {
@@ -58,7 +58,7 @@ void YkWndClinkItemMenuEq_DisposeCallback(uint32_t arg1, uint32_t arg2, uint32_t
                 else
                 {
                     eax = g_10663520;
-                    ((struct o_101e5ea0_v25 *)eax)->f_65 = (uint8_t)(((struct o_101e5ea0_v25 *)eax)->f_65 | 2u);
+                    ((struct o_101e5ea0_v26 *)eax)->f_65 = (uint8_t)(((struct o_101e5ea0_v26 *)eax)->f_65 | 2u);
                 }
             }
         }

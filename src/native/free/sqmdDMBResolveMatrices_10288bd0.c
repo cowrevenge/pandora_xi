@@ -20,9 +20,9 @@ void sqmdDMBResolveMatrices(void *self, struct o_10288bd0_1 *arg1, uintptr_t arg
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t2;

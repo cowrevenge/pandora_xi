@@ -4,7 +4,7 @@
 #include "YkWndBazarMessage_draw_text_line_101ca250.h"
 #include "mojishadow_10129f00.h"
 
-void CTkPostSubB_OnDrawPrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkPostSubB_OnDrawPrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -12,7 +12,7 @@ void CTkPostSubB_OnDrawPrimitive(unsigned char *self, uint32_t in_edx, uint32_t 
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -58,5 +58,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t8;
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

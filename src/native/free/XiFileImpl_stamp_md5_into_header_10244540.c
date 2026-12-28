@@ -13,24 +13,24 @@ extern void MD5Init(uintptr_t);
 #ifdef XI_JUDGE32
 #include "MD5Update_100ddec0.h"
 #ifdef XI_STACK
-#define MD5Update(sp, a0, a1, a2, a3, a4, a5, a6, a8) (MD5Update)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8))
+#define MD5Update(sp, a0, a1, a2, a3, a4, a5, a6, a8) ((uintptr_t)(uint32_t)(MD5Update)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8)))
 #else
-#define MD5Update(sp, a0, a1, a2, a3, a4, a5, a6, a8) (MD5Update)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8))
+#define MD5Update(sp, a0, a1, a2, a3, a4, a5, a6, a8) ((uintptr_t)(uint32_t)(MD5Update)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8)))
 #endif
 #else
-extern void MD5Update(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t MD5Update(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define MD5Update(sp, ...) (MD5Update)(__VA_ARGS__)
 #endif
 /* not converted yet: MD5Final */
 #ifdef XI_JUDGE32
 #include "MD5Final_100ddf60.h"
 #ifdef XI_STACK
-#define MD5Final(sp, a0, a1, a2, a4, a5, a6) (MD5Final)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define MD5Final(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(MD5Final)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #else
-#define MD5Final(sp, a0, a1, a2, a4, a5, a6) (MD5Final)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define MD5Final(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(MD5Final)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #endif
 #else
-extern void MD5Final(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+extern uintptr_t MD5Final(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define MD5Final(sp, ...) (MD5Final)(__VA_ARGS__)
 #endif
 void XiFileImpl_stamp_md5_into_header(struct o_10244540_0 *arg1, uint32_t arg2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
@@ -43,7 +43,7 @@ void XiFileImpl_stamp_md5_into_header(struct o_10244540_0 *arg1, uint32_t arg2, 
 #define l_74 (*(uint32_t *)(uintptr_t)(xi_my + (-116)))
 #define l_70 (*(uintptr_t *)(uintptr_t)(xi_my + (-112)))
 #define l_6c (*(uint32_t *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct o_n8528 *)(uintptr_t)(xi_my + (-104)))
+#define l_68 (*(struct o_n7309 *)(uintptr_t)(xi_my + (-104)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
@@ -55,7 +55,7 @@ void XiFileImpl_stamp_md5_into_header(struct o_10244540_0 *arg1, uint32_t arg2, 
     uint32_t l_74;
     uintptr_t l_70;
     uint32_t l_6c;
-    struct o_n8528 l_68;
+    struct o_n7309 l_68;
     uint32_t l_10;
     uint32_t l_c;
     uint32_t l_8;
@@ -77,10 +77,10 @@ void XiFileImpl_stamp_md5_into_header(struct o_10244540_0 *arg1, uint32_t arg2, 
     l_7c = (uintptr_t)(&l_68);
     *out_eax = (uintptr_t)(&l_68);
     *out_edx = (uintptr_t)(&arg1->p_18);
-    t1 = (MD5Update(-124, (uintptr_t)(&l_68), (uintptr_t)(&arg1->p_18), arg2 - 0x18u, 0u, 0u, 0u, in_esi, out_edx), 0u);
+    t1 = ((uint32_t)MD5Update(-124, (uintptr_t)(&l_68), (uintptr_t)(&arg1->p_18), arg2 - 0x18u, 0u, 0u, 0u, in_esi, out_edx));
     t2 = (uint32_t)(*out_edx);
     l_80 = (uintptr_t)(&l_68);
-    (MD5Final(-120, (uintptr_t)(&l_68), 0u, in_esi, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    (((uint32_t)MD5Final(-120, (uintptr_t)(&l_68), 0u, in_esi, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     t3 = l_10;
     t4 = l_c;
     t5 = l_8;

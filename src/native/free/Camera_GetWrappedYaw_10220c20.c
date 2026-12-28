@@ -11,10 +11,10 @@ uintptr_t Camera_GetWrappedYaw(uint32_t pnx_entry, void *self, uint32_t in_edx, 
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
     double x0;
@@ -88,14 +88,14 @@ uintptr_t Camera_GetWrappedYaw(uint32_t pnx_entry, void *self, uint32_t in_edx, 
 E_10220c20:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (camera_manager_get_current_camera(out_eax), 0u);
+    t1 = (camera_manager_get_current_camera(out_eax), (*out_eax));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;
 E_10220c2e:;
-    if (((uint32_t)eax) == 0u)
+    if (eax == 0)
     {
     E_10220c40:;
         x0 = cow_bits2f(0u);
@@ -103,14 +103,14 @@ E_10220c2e:;
     else
     {
     E_10220c32:;
-        *out_eax = (uint32_t)eax;
+        *out_eax = eax;
         *out_edx = edx;
-        t4 = (camera_manager_get_current_camera(out_eax), 0u);
+        t4 = (camera_manager_get_current_camera(out_eax), (*out_eax));
         t5 = (uint32_t)(*out_edx);
         eax = t4;
         edx = t5;
     E_10220c37:;
-        *out_eax = (uint32_t)eax;
+        *out_eax = eax;
         t6 = YmCameraManager_fn_1001e4d0(((void *)(*out_ecx)), edx, pnx_st, pnx_top, 0u, out_ecx, out_edx);
         d7 = xi_fpop(pnx_st, pnx_top);
         eax = t6;

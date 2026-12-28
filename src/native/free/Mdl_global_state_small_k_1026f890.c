@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "Mdl_global_state_small_k_1026f890.h"
 
-void Mdl_global_state_small_k(uint32_t *arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t Mdl_global_state_small_k(uint32_t *arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uintptr_t ecx;
     uint32_t edx;
     if (arg1 == 0)
@@ -36,12 +36,12 @@ L_1026f8b1:;
     }
     eax = eax + 1u;
     *out_edx = edx;
-    return;
+    return eax;
 L_1026f8c3:;
     *arg1 = eax;
 L_1026f8c5:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -113,7 +113,7 @@ E_100a0c02:
                 xi_st32(pnx_sp0 + (-24), (uint32_t)(edx));
                 *out_eax = arg4;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-                t5 = (event_do_IsStateGroup3F_inner_step(edx, arg4, arg6, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t5 = (event_do_IsStateGroup3F_inner_step(edx, arg4, arg6, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 eax = t5;
             }
         }
@@ -126,7 +126,7 @@ E_100a0be4:
             xi_st32(pnx_sp0 + (-24), (uint32_t)(edx));
             *out_eax = arg4;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-            t4 = (event_do_IsStateGroup3F_inner_step_a(edx, arg4, arg6, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t4 = (event_do_IsStateGroup3F_inner_step_a(edx, arg4, arg6, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             eax = t4;
         }
 E_100a0c2f:

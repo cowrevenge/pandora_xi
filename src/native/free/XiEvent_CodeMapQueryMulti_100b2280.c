@@ -138,7 +138,7 @@ L_100b2301: ;
     *out_eax = eax;
     *out_edx = t40;
     pnx_esp = pnx_sp0_src - 0x30u;
-    t41 = (XiEvent_open_mapframe_menu(6u, t40, 0xffffffffu, 1u, 1u, edx, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t41 = XiEvent_open_mapframe_menu(6u, t40, 0xffffffffu, 1u, 1u, edx, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t42 = (*out_edx);
     t43 = query_window_get_or_create(XI_CAST(unsigned char *, 0x10621838u), eax, t42, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     XI_GLOBAL(uint32_t, 0x1047d3e8u) = (uint32_t)(t43);

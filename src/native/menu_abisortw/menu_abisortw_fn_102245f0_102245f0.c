@@ -10,7 +10,7 @@ void menu_abisortw_fn_102245f0(uint32_t pnx_entry, struct menu_abisortw *self, u
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -38,7 +38,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t5 = (t3 & 0xffffff00u) | (self->field_0xd1);
     *out_eax = arg1;
     *out_edx = t5;
-    t6 = (menu_abisortw_fn_10222b90(arg1, t5, t4, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (menu_abisortw_fn_10222b90(arg1, t5, t4, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t7 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x1057876cu)) == 0u)
     {
@@ -55,7 +55,7 @@ E_10224629:
 E_10224635:
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x0u;
-            t8 = (CTkInputCtrl_ResetCallBack(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t8 = (CTkInputCtrl_ResetCallBack(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             eax = t8;
         }
     }

@@ -27,7 +27,7 @@ uintptr_t free_flush_10318845(uint32_t pnx_entry, struct o_10318845_1 *arg1, uin
     uint32_t l_4;
 #endif
     uintptr_t eax;
-    uintptr_t ebx;
+    uintptr_t ebx = in_ebx;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;

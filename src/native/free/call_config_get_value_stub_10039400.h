@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void call_config_get_value_stub(uint32_t param_1, uint32_t in_eax, uintptr_t *out_edx);
+uintptr_t call_config_get_value_stub(uint32_t param_1, uint32_t in_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define call_config_get_value_stub(a0, a1, a2) call_config_get_value_stub((a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define call_config_get_value_stub(a0, a1, a2) ((uint32_t)(uintptr_t)call_config_get_value_stub((a0), (a1), (uintptr_t *)(uintptr_t)(a2)))
 #endif

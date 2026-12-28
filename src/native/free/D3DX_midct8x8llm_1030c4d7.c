@@ -3,14 +3,14 @@
 #include "D3DX_midct8x8llm_1030c4d7.h"
 #include "pnx_simd.h"
 
-void D3DX_midct8x8llm(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t ebp, uint32_t edi, uint32_t esi, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src)
+uint32_t D3DX_midct8x8llm(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t ebp, uint32_t edi, uint32_t esi, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t edx;
     uint32_t loc_10;
@@ -479,5 +479,5 @@ L_1030c9e3: ;
         goto L_1030c9e3;
     }
     { /* emms  */  }
-    return;
+    return (uint32_t)(eax);
 }

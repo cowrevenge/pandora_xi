@@ -5,17 +5,17 @@
 /* not converted yet: FsCSKLogic_initialUpdate */
 #ifdef XI_JUDGE32
 #include "FsCSKLogic_initialUpdate_10190bb0.h"
-#define FsCSKLogic_initialUpdate(a0) (FsCSKLogic_initialUpdate)((unsigned char *)(uintptr_t)(a0))
+#define FsCSKLogic_initialUpdate(a0) ((uintptr_t)(uint32_t)(FsCSKLogic_initialUpdate)((unsigned char *)(uintptr_t)(a0)))
 #else
-extern void FsCSKLogic_initialUpdate(uintptr_t);
+extern uintptr_t FsCSKLogic_initialUpdate(uintptr_t);
 #endif
 void FsCSKLogic_init(struct o_10190950_0 *param_1, struct o_10190950_1 *param_2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     param_1->f_4 = 0xe;
-    param_1->f_18 = (struct o_n8769 *)param_2;
+    param_1->f_18 = (struct o_n8823 *)param_2;
     param_1->f_c = 0;
     param_1->f_8 = 0;
-    (FsCSKLogic_initialUpdate((uintptr_t)param_1), 0u);
+    (((uint32_t)FsCSKLogic_initialUpdate((uintptr_t)param_1)), 0u);
     *out_eax = 1;
     return;
 }

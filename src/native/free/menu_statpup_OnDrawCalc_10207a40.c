@@ -23,11 +23,11 @@ void menu_statpup_OnDrawCalc(unsigned char *self, uint32_t in_af, uint32_t in_df
     uint32_t pnx_esp = pnx_sp0_src - 0x28u;
 uint32_t cf;
     uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     uint32_t loc_14;
     uint32_t loc_18;
@@ -219,7 +219,7 @@ L_10207b6a: ;
             xi_st32(XI_PTR(unsigned char *, t26) + (48), (uint32_t)(0x10208d90u));
             xi_st32(XI_PTR(unsigned char *, t26) + (56), (uint32_t)(eax));
             pnx_esp = pnx_sp0_src - 0x1cu;
-            t27 = (YkWndItemCtrlPlntSubC_update_cursor_help_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), eax, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t27 = YkWndItemCtrlPlntSubC_update_cursor_help_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), eax, eax, (uint32_t *)(uintptr_t)(out_edx));
             eax = t27;
         }
         if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066369cu))) + (8)) == 0u)

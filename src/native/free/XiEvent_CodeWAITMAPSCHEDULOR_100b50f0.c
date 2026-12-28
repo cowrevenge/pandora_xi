@@ -14,7 +14,7 @@ void XiEvent_CodeWAITMAPSCHEDULOR(unsigned char *self, uint32_t in_ebx, uint32_t
 uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;

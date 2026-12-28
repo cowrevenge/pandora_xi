@@ -22,10 +22,10 @@ void CTkStringDlg_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, uint32_t
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x38u;
 uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_24;
     uint32_t loc_2c;
@@ -122,7 +122,7 @@ L_1014f192: ;
     *out_eax = loc_c;
     t21 = xi_ld32(XI_PTR(unsigned char *, loc_c) + (0));
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t22 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t20), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), edi, 1u, 1u, ebx, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t22 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t20), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), edi, 1u, 1u, ebx, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
     if ((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (76)) != edi)
     {
         ebp = t21;

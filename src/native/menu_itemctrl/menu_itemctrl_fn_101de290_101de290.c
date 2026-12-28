@@ -444,7 +444,7 @@ E_101de462:
     *out_edi = edi;
     *out_eax = t58;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x148u);
-    t60 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t59, t58, 1u, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t60 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t59, t58, 1u, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t61 = (*out_edx);
     if ((uint16_t)esi == 0u)
     {

@@ -27,9 +27,9 @@ uint32_t FFPMsg_Ctrl__CountUnreadMessageCB(uintptr_t arg5, uintptr_t arg1, uintp
     uintptr_t ebp;
     uintptr_t ebx;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uintptr_t t1;
     uint32_t t10;
     uintptr_t t11;
@@ -42,7 +42,7 @@ uint32_t FFPMsg_Ctrl__CountUnreadMessageCB(uintptr_t arg5, uintptr_t arg1, uintp
     uint32_t t18;
     uintptr_t t19;
     uint32_t t2;
-    struct o_100f2020_v129 *t20;
+    struct o_100f2020_v132 *t20;
     uint32_t t3;
     uintptr_t t4;
     uint32_t t5;
@@ -77,7 +77,7 @@ L_100f2056:;
     *out_eax = arg1;
     *out_ecx = (uint32_t)ecx;
     *out_edx = in_edx;
-    t1 = (gcFrinedNumGet(out_eax), 0u);
+    t1 = (gcFrinedNumGet(out_eax), (*out_eax));
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (((int16_t)t1) <= 0)
@@ -107,42 +107,42 @@ L_100f206c:;
     {
         edx = t6;
         esi = t4;
-        if (((struct o_100f2020_v29 *)esi)->f_0 != ((struct o_100f2020_0 *)arg5)->f_18->f_0)
+        if (((struct o_100f2020_v32 *)esi)->f_0 != ((struct o_100f2020_0 *)arg5)->f_18->f_0)
         {
             eax = arg5;
-            ecx = ((struct o_100f2020_v29 *)esi)->f_0;
+            ecx = ((struct o_100f2020_v32 *)esi)->f_0;
         }
         else
         {
-            ecx = ((struct o_100f2020_v29 *)esi)->f_0;
+            ecx = ((struct o_100f2020_v32 *)esi)->f_0;
             edi = (uintptr_t)((struct o_100f2020_0 *)arg5)->f_18;
-            if (((struct o_100f2020_v29 *)esi)->f_4 != ((struct o_100f2020_v42 *)edi)->f_4)
+            if (((struct o_100f2020_v32 *)esi)->f_4 != ((struct o_100f2020_v45 *)edi)->f_4)
             {
-                eax = ((struct o_100f2020_v42 *)edi)->f_4;
-                edx = ((struct o_100f2020_v29 *)esi)->f_4;
+                eax = ((struct o_100f2020_v45 *)edi)->f_4;
+                edx = ((struct o_100f2020_v32 *)esi)->f_4;
             }
             else
             {
-                if (!(((struct o_100f2020_v29 *)esi)->f_98 & 1u))
+                if (!(((struct o_100f2020_v32 *)esi)->f_98 & 1u))
                 {
-                    eax = ((struct o_100f2020_v29 *)esi)->f_98 & 1u;
-                    ecx = ((struct o_100f2020_v29 *)esi)->f_9c;
+                    eax = ((struct o_100f2020_v32 *)esi)->f_98 & 1u;
+                    ecx = ((struct o_100f2020_v32 *)esi)->f_9c;
                     edx = 0u;
                 }
                 else
                 {
-                    ecx = ((struct o_100f2020_v29 *)esi)->f_9c;
-                    if ((((uint32_t)ecx >> 0xdu) & 0x3fu) != ((struct o_100f2020_v42 *)edi)->f_3c)
+                    ecx = ((struct o_100f2020_v32 *)esi)->f_9c;
+                    if ((((uint32_t)ecx >> 0xdu) & 0x3fu) != ((struct o_100f2020_v45 *)edi)->f_3c)
                     {
-                        eax = ((struct o_100f2020_v42 *)edi)->f_3c;
+                        eax = ((struct o_100f2020_v45 *)edi)->f_3c;
                         ecx = ((uint32_t)ecx >> 0xdu) & 0x3fu;
-                        edx = (uint32_t)(((int32_t)((struct o_100f2020_v42 *)edi)->f_3c) >> 0x1fu);
+                        edx = (uint32_t)(((int32_t)((struct o_100f2020_v45 *)edi)->f_3c) >> 0x1fu);
                     }
                     else
                     {
-                        eax = ((struct o_100f2020_v42 *)edi)->f_3c;
+                        eax = ((struct o_100f2020_v45 *)edi)->f_3c;
                         ecx = ((uint32_t)ecx >> 0xdu) & 0x3fu;
-                        edx = (uint32_t)(((int32_t)((struct o_100f2020_v42 *)edi)->f_3c) >> 0x1fu);
+                        edx = (uint32_t)(((int32_t)((struct o_100f2020_v45 *)edi)->f_3c) >> 0x1fu);
                         if (0u == ((uint32_t)edx))
                         {
                             *out_eax = eax;
@@ -195,16 +195,16 @@ L_100f20d3:;
     }
     ecx = (uintptr_t)((struct o_100f2020_1 *)arg1)->f_1c;
 L_100f20fa:;
-    if (((struct o_100f2020_v87 *)ecx)->f_1058 == 0u)
+    if (((struct o_100f2020_v90 *)ecx)->f_1058 == 0u)
     {
         goto L_100f2160;
     }
-    if (((struct o_100f2020_v87 *)ecx)->f_4 != 0)
+    if (((struct o_100f2020_v90 *)ecx)->f_4 != 0)
     {
-        ecx = (uintptr_t)((struct o_100f2020_v87 *)ecx)->f_4;
+        ecx = (uintptr_t)((struct o_100f2020_v90 *)ecx)->f_4;
         goto L_100f20fa;
     }
-    ecx = (uintptr_t)((struct o_100f2020_v87 *)ecx)->f_4;
+    ecx = (uintptr_t)((struct o_100f2020_v90 *)ecx)->f_4;
 L_100f210b:;
     if (((struct o_100f2020_1 *)arg1)->f_18 >= 0x1eu)
     {
@@ -250,8 +250,8 @@ L_100f210b:;
                 t19 = (XI_AT(-28) FFMsg_MsgOperation_InitCheckMessageOperation((struct o_100f3380_0 *)edi, arg1, t18, edi, esi, out_eax));
                 t20 = ((struct o_100f2020_1 *)arg1)->f_1c;
                 ((struct o_100f2020_1 *)arg1)->f_18 = (uint16_t)((uint16_t)(((struct o_100f2020_1 *)arg1)->f_18 + 1u));
-                ((struct o_100f2020_v105 *)edi)->f_4 = t20;
-                ((struct o_100f2020_1 *)arg1)->f_1c = (struct o_100f2020_v129 *)edi;
+                ((struct o_100f2020_v108 *)edi)->f_4 = t20;
+                ((struct o_100f2020_1 *)arg1)->f_1c = (struct o_100f2020_v132 *)edi;
                 eax = t19;
                 edx = (uintptr_t)t20;
             }
@@ -269,7 +269,7 @@ L_100f2160:;
     t10 = ((uint32_t)eax & 0xffff0000u) | ((struct o_100f2020_1 *)arg1)->f_8;
     *out_eax = t10;
     *out_edx = in_edx;
-    t11 = (XI_AT(-28) FFMsg_MsgOperation_InitCheckMessageOperation((struct o_100f3380_0 *)((struct o_100f2020_v87 *)ecx), arg1, t10, edi, esi, out_eax));
+    t11 = (XI_AT(-28) FFMsg_MsgOperation_InitCheckMessageOperation((struct o_100f3380_0 *)((struct o_100f2020_v90 *)ecx), arg1, t10, edi, esi, out_eax));
     t12 = (uint32_t)(*out_edx);
     *out_edx = t12;
     return ((uint32_t)t11 & 0xffffff00u) | 1u;

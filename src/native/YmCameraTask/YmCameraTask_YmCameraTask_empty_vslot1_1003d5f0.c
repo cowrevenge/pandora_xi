@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "YmCameraTask_YmCameraTask_empty_vslot1_1003d5f0.h"
 
-void YmCameraTask_YmCameraTask_empty_vslot1(struct x_YmCameraTask *self, uintptr_t arg_0x4, uintptr_t *out_edx)
+uint32_t YmCameraTask_YmCameraTask_empty_vslot1(struct x_YmCameraTask *self, uintptr_t arg_0x4, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax;
+    uint32_t eax = 0u;
     struct o_1003d5f0_v6 *t1;
     if ((*((uint32_t *)arg_0x4)) == 1u)
     {
@@ -28,9 +28,9 @@ L_1003d5fe:;
     arg_0x4 = 1u;
     *out_edx = (uintptr_t)t1;
     (void)XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)self, (uintptr_t)t1);
-    return;
+    return eax;
 L_1003d60f:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -10,7 +10,7 @@
 #else
 extern void XiString_c_str(uintptr_t, uintptr_t *);
 #endif
-uint32_t KaBuffData_do_c_str(struct o_10258820_0 *self, uint32_t eax, uint32_t edx, uint32_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx)
+uintptr_t KaBuffData_do_c_str(struct o_10258820_0 *self, uint32_t eax, uint32_t edx, uint32_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -18,15 +18,15 @@ uint32_t KaBuffData_do_c_str(struct o_10258820_0 *self, uint32_t eax, uint32_t e
     uintptr_t ecx;
     ecx = (uintptr_t)(&self->a_4[0]);
     *out_ecx = (uintptr_t)((struct o_1018d410_1 *)ecx);
-    *out_eax = (XiString_c_str((uintptr_t)((struct o_1018d410_1 *)ecx), out_eax), 0u);
+    *out_eax = (XiString_c_str((uintptr_t)((struct o_1018d410_1 *)ecx), out_eax), (*out_eax));
     ecx = arg_0x4;
     *out_ecx = ecx;
-    *out_eax = ((XI_AT(-8) XiString_Assign_cstr(ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
-    return (uint32_t)(*out_eax);
+    *out_eax = ((XI_AT(-8) XiString_Assign_cstr(ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx)), (*out_eax));
+    return (*out_eax);
     return 0u;
 }
 
 #undef XiString_c_str
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaBuffData_do_c_str(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) KaBuffData_do_c_str((struct o_10258820_0 *)(uintptr_t)(a0), (a1), (a2), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define KaBuffData_do_c_str(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) KaBuffData_do_c_str((struct o_10258820_0 *)(uintptr_t)(a0), (a1), (a2), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void enDirCli(uintptr_t in_eax, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+uint32_t enDirCli(uintptr_t in_eax, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
 #define enDirCli(a0, a1, a2, a3, a4, a5, a6) enDirCli((uintptr_t)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6))
 #endif

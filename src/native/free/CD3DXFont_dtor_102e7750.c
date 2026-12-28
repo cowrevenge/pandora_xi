@@ -13,10 +13,10 @@ void CD3DXFont_dtor(uint32_t pnx_entry, struct o_102e7750_1 *self, uint32_t in_e
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     struct o_102e7750_8 *t1;
     uint32_t t2;
     uintptr_t t3;
@@ -92,7 +92,7 @@ E_102e7750:;
     E_102e7760:;
         *out_eax = in_eax;
         *out_edx = in_edx;
-        t2 = (XI_AT(-8) CD3DXText_OnDeleteFont(0u, (struct o_102f4b1d_1 *)((struct o_102e7750_8 *)ecx), eax, (uint32_t)esi, (uint32_t)esi, out_ecx, out_edx, &pnx_callee_esi));
+        t2 = (XI_AT(-8) CD3DXText_OnDeleteFont(0u, (struct o_102f4b1d_1 *)((struct o_102e7750_8 *)ecx), eax, esi, esi, out_ecx, out_edx, &pnx_callee_esi));
         t3 = (*out_edx);
         t4 = self->f_48;
         ((XI_AT(-8) CD3DXText_Release((uint32_t *)t4, eax, out_edx)), 0u);

@@ -23,7 +23,7 @@ uint32_t VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndRet
 #define l_48 (*(uintptr_t *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(uint32_t *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_n8331 *)(uintptr_t)(xi_my + (-60)))
+#define l_3c (*(struct o_n8389 *)(uintptr_t)(xi_my + (-60)))
 #define l_30 (*(float *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(float *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(float *)(uintptr_t)(xi_my + (-40)))
@@ -31,14 +31,14 @@ uint32_t VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndRet
 #define l_20 (*(float *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(float *)(uintptr_t)(xi_my + (-28)))
 #define l_10 (*(float *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_101d4080_v21 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_n7655 *)(uintptr_t)(xi_my + (-12)))
 #else
     uintptr_t l_50;
     uintptr_t l_4c;
     uintptr_t l_48;
     uint32_t l_44;
     uint32_t l_40;
-    struct o_n8331 l_3c;
+    struct o_n8389 l_3c;
     float l_30;
     float l_2c;
     float l_28;
@@ -46,7 +46,7 @@ uint32_t VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndRet
     float l_20;
     float l_1c;
     float l_10;
-    struct o_101d4080_v21 l_c;
+    struct o_n7655 l_c;
 #endif
     double d1;
     double d10;

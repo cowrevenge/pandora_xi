@@ -49,7 +49,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = (BlueMagicSetListMenu_do_C(XI_PTRP(unsigned char *, self), 0u, 0u, 0u), 0u);
+    t5 = BlueMagicSetListMenu_do_C(XI_PTRP(unsigned char *, self), 0u, 0u, 0u);
     return (t5 & 0xffffff00u) | 1u;
     return eax;
 }

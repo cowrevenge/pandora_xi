@@ -12,8 +12,8 @@ void free_cftog_103182ff(uint32_t pnx_entry, unsigned char *self, uint32_t arg4,
 double d1;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;

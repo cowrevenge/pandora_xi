@@ -166,7 +166,7 @@ E_10019773:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x30u;
-        t7 = (CMoGeneratorClone_FixupClonedPointers_get_global_helper((uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t7 = (CMoGeneratorClone_FixupClonedPointers_get_global_helper((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         t10 = (uint32_t)(int16_t)xi_ld16(self + (50));
@@ -278,7 +278,7 @@ E_10019873:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x30u;
-        t12 = (XiSkeletonActor_fn_100c51c0(0u, 8u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t12 = (XiSkeletonActor_fn_100c51c0(0u, 8u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t13 = (*out_ecx);
         t14 = (*out_edx);
         if (ebx < t12)
@@ -296,7 +296,7 @@ E_10019883:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x30u;
-        t15 = (XiSkeletonActor_fn_100c51c0(0u, 0xfu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t15 = (XiSkeletonActor_fn_100c51c0(0u, 0xfu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t16 = (*out_ecx);
         t17 = (*out_edx);
         if (ebx <= t15)
@@ -313,7 +313,7 @@ E_10019893:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x30u;
-        t18 = (XiSkeletonActor_fn_100c51c0(0u, 0x1b4u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t18 = (XiSkeletonActor_fn_100c51c0(0u, 0x1b4u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t19 = (*out_ecx);
         t20 = (*out_edx);
         if (ebx < t18)
@@ -331,7 +331,7 @@ E_100198a6:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x30u;
-        t21 = (XiSkeletonActor_fn_100c51c0(0u, 0x1bbu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t21 = (XiSkeletonActor_fn_100c51c0(0u, 0x1bbu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t22 = (*out_ecx);
         t23 = (*out_edx);
         if (ebx <= t21)
@@ -348,7 +348,7 @@ E_100198b9:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x30u;
-        t24 = (XiSkeletonActor_fn_100c51c0(1u, 8u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t24 = (XiSkeletonActor_fn_100c51c0(1u, 8u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t25 = (*out_ecx);
         t26 = (*out_edx);
         if (ebx < t24)
@@ -364,7 +364,7 @@ E_100198cd:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x30u;
-        t27 = (XiSkeletonActor_fn_100c51c0(1u, 0xfu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t27 = (XiSkeletonActor_fn_100c51c0(1u, 0xfu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t28 = (*out_edx);
         if (ebx > t27)
         {

@@ -14,7 +14,7 @@ uint32_t gcItemDebugMakeSet(void *self, uint32_t arg1, uint32_t arg2, uint32_t i
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -43,8 +43,8 @@ L_100ebf1b:;
     *out_edx = edx;
     return (uint32_t)eax & 0xffffff00u;
 L_100ebf1e:;
-    ((struct o_100a2720_v10 *)eax)->f_8 = (uint16_t)((uint16_t)arg1);
-    ((struct o_100a2720_v10 *)eax)->f_4 = arg2;
+    ((struct o_100a2720_v11 *)eax)->f_8 = (uint16_t)((uint16_t)arg1);
+    ((struct o_100a2720_v11 *)eax)->f_4 = arg2;
     *out_eax = eax;
     *out_edx = arg2;
     t4 = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0xcu, (uintptr_t)0u);

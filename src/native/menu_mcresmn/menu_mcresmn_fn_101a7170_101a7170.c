@@ -7,12 +7,12 @@
 #ifdef XI_JUDGE32
 #include "macro_set_default_name_b_101a8990.h"
 #ifdef XI_STACK
-#define macro_set_default_name_b(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) (macro_set_default_name_b)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9))
+#define macro_set_default_name_b(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) ((uintptr_t)(uint32_t)(macro_set_default_name_b)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9)))
 #else
-#define macro_set_default_name_b(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) (macro_set_default_name_b)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9))
+#define macro_set_default_name_b(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) ((uintptr_t)(uint32_t)(macro_set_default_name_b)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9)))
 #endif
 #else
-extern void macro_set_default_name_b(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t macro_set_default_name_b(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define macro_set_default_name_b(sp, ...) (macro_set_default_name_b)(__VA_ARGS__)
 #endif
 /* not converted yet: XiTextInputContext_getString */
@@ -37,7 +37,7 @@ void menu_mcresmn_fn_101a7170(uint32_t pnx_entry, struct o_101a7170_1 *self, uin
 #endif
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t2;
@@ -118,7 +118,7 @@ E_101a7170:;
             t5 = ((uint32_t)t2 & 0xffffff00u) | self->f_24;
             *out_eax = t4;
             *out_edx = t3;
-            t6 = (macro_set_default_name_b(-20, (uintptr_t)self->f_14, t5, t4, t1, 0u, 0u, edx, 0u, out_ecx), 0u);
+            t6 = macro_set_default_name_b(-20, (uintptr_t)self->f_14, t5, t4, t1, 0u, 0u, edx, 0u, out_ecx);
             t7 = (*out_edx);
             eax = t6;
             edx = t7;
@@ -144,7 +144,7 @@ E_101a71af:;
     {
         eax = (uintptr_t)self->f_8;
     E_101a71c3:;
-        ((struct o_101a7170_v57 *)eax)->f_61 = (uint8_t)1u;
+        ((struct o_101a7170_v58 *)eax)->f_61 = (uint8_t)1u;
         self->f_8->f_62 = (uint8_t)1u;
     }
 E_101a71ce:;

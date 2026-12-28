@@ -121,7 +121,7 @@ E_1018b3b1:
             *out_eax = t4;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-            t5 = (XiZone_Open_set_global_helper_a(t4, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t5 = (XiZone_Open_set_global_helper_a(t4, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t6 = (*out_edx);
             t7 = xi_ld32(XI_PTR(unsigned char *, 0x10377a48u + arg1 * 4u));
             *out_ecx = t7;
@@ -183,7 +183,7 @@ E_1018b422:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t22 = (XiZone_Open_set_global_helper_b(loc_8, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t22 = (XiZone_Open_set_global_helper_b(loc_8, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t23 = (*out_ecx);
     t24 = (*out_edx);
     if ((int32_t)arg1 < 100)
@@ -272,12 +272,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t36 = (*out_edx);
     *out_ecx = t35;
     *out_edx = t36;
-    t37 = (Actor_ResetDrawLists((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t37 = (Actor_ResetDrawLists((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t38 = (*out_ecx);
     t39 = (*out_edx);
     *out_ecx = t38;
     *out_edx = t39;
-    t40 = (OpenByDvdPos_6XiZoneFi_native(0u, arg1, edx, in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t40 = (OpenByDvdPos_6XiZoneFi_native(0u, arg1, edx, in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t41 = (*out_ecx);
     t42 = (*out_edx);
     *out_edx = t42;
@@ -293,7 +293,7 @@ E_1018b3f5:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t15 = (XiZone_Open_set_global_helper_a(0x42200000u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t15 = (XiZone_Open_set_global_helper_a(0x42200000u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     eax = t15;

@@ -14,11 +14,11 @@ void xtoa(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t par
         ((struct o_100a3fe0_3 *)param_2)->f_0 = (uint8_t)'-';
         param_2 = (uintptr_t)(&((struct o_100a3fe0_3 *)param_2)->p_1);
         param_1 = -(uint32_t)param_1;
-        pcVar1 = (uintptr_t)((struct o_10065250_v108 *)param_2);
+        pcVar1 = (uintptr_t)((struct o_10065250_v113 *)param_2);
     }
     do
     {
-        pcVar2 = (uintptr_t)((struct o_10067de0_v9 *)pcVar1);
+        pcVar2 = (uintptr_t)((struct o_10064440_v2 *)pcVar1);
         uVar3 = (uint32_t)param_1 % (uint32_t)param_3;
         param_1 = (uint32_t)param_1 / (uint32_t)param_3;
         cVar4 = (char)uVar3;
@@ -30,11 +30,11 @@ void xtoa(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t par
         {
             cVar4 = cVar4 + 'W';
         }
-        ((struct o_10067de0_v9 *)pcVar2)->f_0 = (uint8_t)cVar4;
-        pcVar1 = (uintptr_t)((((struct o_10067de0_v9 *)pcVar2) + (1)));
+        ((struct o_10064440_v2 *)pcVar2)->f_0 = (uint8_t)cVar4;
+        pcVar1 = (uintptr_t)((((struct o_10064440_v2 *)pcVar2) + (1)));
     }
     while (((uint32_t)param_1) != 0);
-    ((struct o_10067de0_v9 *)pcVar2)[1].f_0 = (uint8_t)'\0';
+    ((struct o_10064440_v2 *)pcVar2)[1].f_0 = (uint8_t)'\0';
     do
     {
         cVar4 = *((uint8_t *)pcVar2);

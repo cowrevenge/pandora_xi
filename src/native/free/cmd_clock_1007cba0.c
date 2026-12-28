@@ -29,9 +29,9 @@ unsigned af;
     unsigned cf;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_610;
     unsigned of;
     unsigned pf;
@@ -166,7 +166,7 @@ E_1007cbbe:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x610u;
 
-    t4 = (ntGameMinGet(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (ntGameMinGet(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;
@@ -221,7 +221,7 @@ E_1007cbea:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x628u;
 
-    t16 = (ntGameTimeGet((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (ntGameTimeGet((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t17 = (*out_ecx);
     t18 = (*out_edx);
     eax = t16;
@@ -298,7 +298,7 @@ E_1007cc1a:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x618u;
 
-    t33 = (ntGameDayWeekGet(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t33 = (ntGameDayWeekGet(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t34 = (*out_ecx);
     t35 = (*out_edx);
     eax = t33;

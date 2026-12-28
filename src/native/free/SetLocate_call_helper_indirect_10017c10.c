@@ -3,11 +3,10 @@
 #include "SetLocate_call_helper_indirect_10017c10.h"
 #include "AppMainLoop_return_true_indirect_10002030.h"
 
-void SetLocate_call_helper_indirect(uintptr_t param_1, uint32_t in_eax, uintptr_t *out_edx)
+uint32_t SetLocate_call_helper_indirect(uintptr_t param_1, uint32_t in_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    (AppMainLoop_return_true_indirect(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
-    return;
+    return (AppMainLoop_return_true_indirect(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -30,7 +30,7 @@ void FsShortcutConfigMenu_ctor(uint32_t param_1, uint32_t in_ebx, uint32_t pnx_s
         puVar3 = puVar3 + 4u * (uint32_t)(1);
       }
       *out_eax = (FsShortcutConfigMenu_keyboardStoreToAssin(XI_CAST(unsigned char *, in_ebx), (*out_eax), (*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      *out_eax = (FsShortcutConfigMenu_ctor_step_setConfigValue(XI_CAST(unsigned char *, in_ebx), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx), 0u);
+      *out_eax = FsShortcutConfigMenu_ctor_step_setConfigValue(XI_CAST(unsigned char *, in_ebx), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

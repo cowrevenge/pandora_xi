@@ -21,9 +21,9 @@ uint32_t FaqHelp_Update(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, u
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t cf;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_4;
     uint32_t t1;
@@ -174,7 +174,7 @@ L_1021c519: ;
                 {
                     eax = (eax & 0xffffff00u) | xi_ld8(self + (6));
                     pnx_esp = pnx_sp0_src - 0x8u;
-    t18 = (uint32_t)(uintptr_t)((KmItem_fn_1021c7c0((struct KmItem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 1u, (uint32_t)(uintptr_t)(xi_ld32(self + (0))), 0u, eax, 0u, ebx, edi, 0u, (pnx_esp - 0x10u)), 0u));
+    t18 = (uint32_t)(uintptr_t)(KmItem_fn_1021c7c0((struct KmItem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 1u, (uint32_t)(uintptr_t)(xi_ld32(self + (0))), 0u, eax, 0u, ebx, edi, 0u, (pnx_esp - 0x10u)));
                     eax = t18;
                 }
             }

@@ -38,7 +38,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x58u);
     xi_st32(pnx_sp0 + (-84), (uint32_t)(arg1));
     *out_eax = arg1;
     *out_edx = t1;
-    t2 = (XiSkeletonActor_XiSkeletonActor_get_origin_vector(XI_PTRP(struct XiSkeletonActor *, self), arg1, arg2, in_esi, (pnx_esp - 0xcu)), 0u);
+    t2 = XiSkeletonActor_XiSkeletonActor_get_origin_vector(XI_PTRP(struct XiSkeletonActor *, self), arg1, arg2, in_esi, (pnx_esp - 0xcu));
     t3 = (*out_edx);
     *out_edx = t3;
     t4 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), out_eax), (*out_eax));

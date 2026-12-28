@@ -44,7 +44,7 @@ void sqskIOSaveByFormat(uint32_t pnx_entry, void *self, uintptr_t arg1, struct o
     uint32_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    uint32_t t12;
+    uintptr_t t12;
     uintptr_t t13;
     void *t2;
     uint32_t t3;
@@ -167,7 +167,7 @@ L_102b0a6a:;
 E_102b0a6a:;
     *out_eax = arg1;
     *out_edx = (uint32_t)edx;
-    t12 = ((XI_AT(-16) sqskIOSaveFile(0u, ((void *)ecx), (uint32_t *)arg1, (uintptr_t)arg2, in_af, in_cf, in_df, (uint32_t)in_ebx, in_edi, (uint32_t)edx, in_esi, in_of, in_pf, in_sf, in_zf, (uint32_t)in_ebx, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+    t12 = ((XI_AT(-16) sqskIOSaveFile(0u, ((void *)ecx), (uint32_t *)arg1, (uintptr_t)arg2, in_af, in_cf, in_df, (uint32_t)in_ebx, in_edi, (uint32_t)edx, in_esi, in_of, in_pf, in_sf, in_zf, (uint32_t)in_ebx, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
     t13 = (*out_edx);
     eax = t12;
     edx = t13;

@@ -11,7 +11,7 @@ uint32_t registry_create_ffxi_key(uint32_t pnx_entry, unsigned char *self, uint3
     uint32_t pnx_esp = pnx_sp0_src - 0x130u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t loc_108;
     uint32_t t1;
     uint32_t t2;

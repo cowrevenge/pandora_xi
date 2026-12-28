@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoResource_FindInScope_10072430.h"
 
-void CMoResource_FindInScope(struct o_1002d680_1 *param_1, uintptr_t param_2, uint32_t param_3, uintptr_t param_4)
+void CMoResource_FindInScope(struct o_10042660_0 *param_1, uintptr_t param_2, uint32_t param_3, uintptr_t param_4)
 {
     uint32_t iVar1;
     uint32_t uVar2;
@@ -57,4 +57,4 @@ void CMoResource_FindInScope(struct o_1002d680_1 *param_1, uintptr_t param_2, ui
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoResource_FindInScope(a0, a1, a2, a3) CMoResource_FindInScope((struct o_1002d680_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3))
+#define CMoResource_FindInScope(a0, a1, a2, a3) CMoResource_FindInScope((struct o_10042660_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3))

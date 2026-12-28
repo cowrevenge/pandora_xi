@@ -79,7 +79,7 @@ E_101d4cb5:
 E_101d4cc6:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-    t2 = (YkMyroom_YkMyroom_IsRent((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (YkMyroom_YkMyroom_IsRent((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     if ((uint8_t)t2 == 0u)
     {
 E_101d4cd8:
@@ -125,7 +125,7 @@ E_101d4d25:
                             ecx = esi;
 E_101d4d32:
                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-                            t4 = (XiActor_Hide(XI_CAST(unsigned char *, ecx), 0u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                            t4 = (XiActor_Hide(XI_CAST(unsigned char *, ecx), 0u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                             eax = t4;
                         }
                         else
@@ -133,7 +133,7 @@ E_101d4d32:
                             ecx = esi;
 E_101d4d2b:
                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-                            t3 = (XiActor_XiActor_Show(ecx, ebp, ebx, edi, esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                            t3 = (XiActor_XiActor_Show(ecx, ebp, ebx, edi, esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                             eax = t3;
                         }
                     }

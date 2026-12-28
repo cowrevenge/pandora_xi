@@ -14,11 +14,11 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-void SqmoKeyChannel_in_file_sqmoKeyChannel_c(void *self, struct o_10295880_1 *arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t SqmoKeyChannel_in_file_sqmoKeyChannel_c(void *self, struct o_10295880_1 *arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -57,7 +57,7 @@ void SqmoKeyChannel_in_file_sqmoKeyChannel_c(void *self, struct o_10295880_1 *ar
         eax = arg1->f_34;
         ((uint32_t)sqMemFree(-20, eax, (uintptr_t)(&g_103bb964), 0x64u, 0u, &pnx_callee_eax, out_ecx, out_edx));
     }
-    return;
+    return (uint32_t)eax;
 }
 
 #undef sqMemFree

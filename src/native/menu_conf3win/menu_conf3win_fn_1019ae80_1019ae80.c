@@ -15,7 +15,7 @@ void menu_conf3win_fn_1019ae80(struct menu_conf3win *self, uint32_t arg1, uint32
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_1c;
     uint32_t t1;
     uint32_t t2;
@@ -44,7 +44,7 @@ L_1019aec6: ;
     *out_edi = 0u;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-    t1 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), loc_1c, 1u, 1u, in_ebx, 0u, edx, (pnx_esp - 0x14u), &pnx_callee_edx), 0u);
+    t1 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), loc_1c, 1u, 1u, in_ebx, 0u, edx, (pnx_esp - 0x14u), &pnx_callee_edx);
     eax = t1;
 L_1019aece: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));

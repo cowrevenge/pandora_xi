@@ -41,7 +41,7 @@ void CTkBattleMode_CTkBattleMode_OnInitialUpdatePrimitive(uint32_t param_1, uint
       xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(uVar3));
       iVar2 = 1;
       do {
-        *out_eax = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, (*out_ecx)), iVar2, 0, (*out_edx), (pnx_esp - 0xcu), out_edx), 0u);
+        *out_eax = CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, (*out_ecx)), iVar2, 0, (*out_edx), (pnx_esp - 0xcu), out_edx);
         iVar2 = iVar2 + 1;
       } while (iVar2 < 0xe);
       xi_st16(XI_PTR(unsigned char *, param_1) + (80), (uint16_t)(0));

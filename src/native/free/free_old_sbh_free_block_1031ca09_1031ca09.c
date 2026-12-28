@@ -48,7 +48,7 @@ void free_old_sbh_free_block_1031ca09(struct o_1031ca09_0 *arg1, uint32_t arg2, 
         if (g_109b2740 == 0x20u)
         {
             *out_eax = (uintptr_t)((struct o_1031ca09_v24 *)eax);
-            t4 = (free_old_sbh_decommit_pages_1031c8f0(-8, 0x0u, (uintptr_t)arg3, 0x10u, in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, 0x10u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+            t4 = (free_old_sbh_decommit_pages_1031c8f0(-8, 0x0u, (uintptr_t)arg3, 0x10u, in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, 0x10u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
             t5 = (uint32_t)(*out_edx);
             eax = t4;
             edx = t5;

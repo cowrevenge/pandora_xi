@@ -14,7 +14,7 @@ uint32_t send_0x035(void *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uin
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -38,9 +38,9 @@ uint32_t send_0x035(void *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uin
     *out_edx = edx;
     return (uint32_t)eax & 0xffffff00u;
 L_100ecb00:;
-    ((struct o_100e5340_v12 *)eax)->f_5 = (uint8_t)((uint8_t)arg1);
-    ((struct o_100e5340_v12 *)eax)->f_4 = (uint8_t)((uint8_t)arg2);
-    ((struct o_100e5340_v12 *)eax)->f_6 = (uint8_t)((uint8_t)arg3);
+    ((struct o_100e5340_v13 *)eax)->f_5 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100e5340_v13 *)eax)->f_4 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100e5340_v13 *)eax)->f_6 = (uint8_t)((uint8_t)arg3);
     *out_eax = eax;
     *out_edx = ((uint32_t)edx & 0xffffff00u) | ((uint8_t)arg3);
     t4 = XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)8u, (uintptr_t)0u);

@@ -19,9 +19,9 @@ unsigned af;
     unsigned cf;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     unsigned of;
     unsigned pf;
     unsigned sf;
@@ -96,7 +96,7 @@ E_1023be5e:
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x103601bcu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x404u);
-    t2 = (NT_SYS_getPOLCON(XI_CAST(uint32_t *, t1), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (NT_SYS_getPOLCON(XI_CAST(uint32_t *, t1), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 != 0u)
@@ -112,7 +112,7 @@ E_1023be6d:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x404u);
-    t5 = (gcPolMessageProc((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (gcPolMessageProc((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if ((uint8_t)t5 == 0u)
@@ -129,12 +129,12 @@ E_1023be76:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x404u);
-    t8 = (XiErrDispose(arg1, 0u, 0u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (XiErrDispose(arg1, 0u, 0u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     *out_ecx = t9;
     *out_edx = t10;
-    t11 = (XiErrDisplayPolMsgBusyCheck((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t11 = (XiErrDisplayPolMsgBusyCheck((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if ((uint8_t)t11 == 0u) goto L_1023bf38;
@@ -151,7 +151,7 @@ E_1023bea2:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x404u);
-        t17 = (gcPolMessageProc((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t17 = (gcPolMessageProc((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t18 = (*out_ecx);
         t19 = (*out_edx);
         eax = t17;
@@ -177,7 +177,7 @@ E_1023bea7:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x404u);
-    t20 = (XiErrDisplayPolMsgBusyCheck((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t20 = (XiErrDisplayPolMsgBusyCheck((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     if ((uint8_t)t20 != 0u)

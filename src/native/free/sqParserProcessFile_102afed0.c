@@ -22,12 +22,12 @@ uint32_t sqParserProcessFile(uint32_t pnx_entry, unsigned char *self, uint32_t a
     uint32_t pnx_esp = pnx_sp0_src - 0xc3cu;
 unsigned af;
     unsigned cf;
-    uint32_t eax;
-    uint32_t ebp;
+    uint32_t eax = (*out_eax);
+    uint32_t ebp = in_ebp;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_c08;
     uint32_t loc_c20;
     unsigned of;
@@ -455,7 +455,7 @@ E_102b0061:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc1cu);
-    t33 = (sqParserPushToken(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t33 = (sqParserPushToken(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t34 = (*out_ecx);
     t35 = (*out_edx);
     if ((uint8_t)t33 == 0u)
@@ -675,7 +675,7 @@ E_102b01b7:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc1cu);
-    t67 = (sqParserPushToken(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t67 = (sqParserPushToken(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t68 = (*out_ecx);
     t69 = (*out_edx);
     if ((uint8_t)t67 == 0u)
@@ -790,7 +790,7 @@ E_102b0250:
     *out_edi = edi;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc1cu);
-    t94 = (sqParserError(edi, 0x103bf6f0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t94 = (sqParserError(edi, 0x103bf6f0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     *out_ebx = xi_ld32(pnx_sp0 + (-3088));
     *out_esi = xi_ld32(pnx_sp0 + (-3096));
     *out_edi = xi_ld32(pnx_sp0 + (-3100));
@@ -803,7 +803,7 @@ E_102b026b:
     *out_edi = edi;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc1cu);
-    t93 = (sqParserError(edi, 0x103bf6dcu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t93 = (sqParserError(edi, 0x103bf6dcu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     *out_ebx = xi_ld32(pnx_sp0 + (-3088));
     *out_esi = xi_ld32(pnx_sp0 + (-3096));
     *out_edi = xi_ld32(pnx_sp0 + (-3100));
@@ -816,7 +816,7 @@ E_102b0286:
     *out_edi = edi;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc1cu);
-    t45 = (sqParserError(edi, 0x103bf6b8u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t45 = (sqParserError(edi, 0x103bf6b8u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     *out_ebx = xi_ld32(pnx_sp0 + (-3088));
     *out_esi = xi_ld32(pnx_sp0 + (-3096));
     *out_edi = xi_ld32(pnx_sp0 + (-3100));

@@ -6,12 +6,12 @@
 #ifdef XI_JUDGE32
 #include "YmResource_fn_10072030_10072030.h"
 #ifdef XI_STACK
-#define YmResource_fn_10072030(sp, a0, a1, a2, a4) (YmResource_fn_10072030)((struct YmResource *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4))
+#define YmResource_fn_10072030(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(YmResource_fn_10072030)((struct YmResource *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4)))
 #else
-#define YmResource_fn_10072030(sp, a0, a1, a2, a4) (YmResource_fn_10072030)((struct YmResource *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4))
+#define YmResource_fn_10072030(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(YmResource_fn_10072030)((struct YmResource *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4)))
 #endif
 #else
-extern void YmResource_fn_10072030(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t YmResource_fn_10072030(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define YmResource_fn_10072030(sp, ...) (YmResource_fn_10072030)(__VA_ARGS__)
 #endif
 void YmResourceFile_fn_10073a60(struct o_10073a60_0 *arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
@@ -19,14 +19,14 @@ void YmResourceFile_fn_10073a60(struct o_10073a60_0 *arg1, uint32_t arg2, uint32
     XI_ENTER
     uintptr_t eax;
     uint32_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     struct o_1000fe50_1 *t3;
     uintptr_t t4;
     uintptr_t t5;
     *out_edx = in_edx;
-    (YmResource_fn_10072030(-4, (uintptr_t)arg1, edx, 0u, out_edx), 0u);
+    (((uint32_t)YmResource_fn_10072030(-4, (uintptr_t)arg1, edx, 0u, out_edx)), 0u);
     t1 = (uint32_t)(*out_ecx);
     t2 = (uint32_t)(*out_edx);
     if (!(arg2 & 1u))

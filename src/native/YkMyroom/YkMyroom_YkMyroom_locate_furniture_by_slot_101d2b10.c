@@ -22,7 +22,7 @@ void YkMyroom_YkMyroom_locate_furniture_by_slot(uint32_t pnx_entry, struct YkMyr
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t esi;
     uint32_t loc_10;
     uint32_t loc_14;
@@ -111,7 +111,7 @@ E_101d2b75:
         *out_eax = loc_14;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-        t2 = (FaqHelp_GetSlotForEntry(ecx, loc_14, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (FaqHelp_GetSlotForEntry(ecx, loc_14, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t3 = (*out_edx);
         if (t2 == 0u)
         {
@@ -191,7 +191,7 @@ E_101d2bed:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t7 = (YkMyroom_locate_furniture_by_slot_inner_step(ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t7 = (YkMyroom_locate_furniture_by_slot_inner_step(ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t8 = (*out_edx);
     if ((uint8_t)t7 != 0u)
     {
@@ -258,7 +258,7 @@ E_101d2c51:
         *out_ecx = ecx;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-        t14 = (YkMyroom_fn_100f1080((uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t14 = (YkMyroom_fn_100f1080((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t15 = (*out_ecx);
         t16 = (*out_edx);
         if (t14 == (xi_ld8(XI_PTR(unsigned char *, esi) + (17)) & 3u))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void TextInputFiles_CopyRecord6x3D(struct o_101a1790_0 *self, struct o_10003710_v50 *arg1, uintptr_t in_df);
+uintptr_t TextInputFiles_CopyRecord6x3D(struct o_101a1790_0 *self, struct o_10003710_v53 *arg1, uintptr_t in_df);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define TextInputFiles_CopyRecord6x3D(a0, a1, a2) TextInputFiles_CopyRecord6x3D((struct o_101a1790_0 *)(uintptr_t)(a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))
+#define TextInputFiles_CopyRecord6x3D(a0, a1, a2) ((uint32_t)(uintptr_t)TextInputFiles_CopyRecord6x3D((struct o_101a1790_0 *)(uintptr_t)(a0), (struct o_10003710_v53 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))
 #endif

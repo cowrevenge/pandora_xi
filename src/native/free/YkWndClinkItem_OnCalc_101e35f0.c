@@ -26,7 +26,7 @@ extern void YkWndClinkItem_YkWndClinkItem_do_free_lists(uint32_t, uintptr_t, uin
 extern void YkWndClinkItem_MakeList(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YkWndClinkItem_MakeList(sp, ...) (YkWndClinkItem_MakeList)(__VA_ARGS__)
 #endif
-void YkWndClinkItem_OnCalc(struct o_101e35f0_0 *self, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi)
+uint32_t YkWndClinkItem_OnCalc(struct o_101e35f0_0 *self, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -36,7 +36,7 @@ void YkWndClinkItem_OnCalc(struct o_101e35f0_0 *self, uint32_t in_df, uintptr_t 
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t eax;
+    uint32_t eax = 0u;
     if (self->f_68 == 0u)
     {
         eax = self->f_68;
@@ -49,14 +49,14 @@ void YkWndClinkItem_OnCalc(struct o_101e35f0_0 *self, uint32_t in_df, uintptr_t 
     }
     eax = eax - 1u;
     YkWndClinkItem_YkWndClinkItem_do_free_lists(0, 0x0u, (uintptr_t)self, in_df, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    return;
-    return;
+    return eax;
+    return 0u;
 L_101e3600:;
     YkWndClinkItem_MakeList(0, 0x0u, (uintptr_t)self, in_df, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    return;
-    return;
+    return eax;
+    return 0u;
 L_101e3605:;
-    return;
+    return eax;
 }
 
 #undef YkWndClinkItem_YkWndClinkItem_do_free_lists

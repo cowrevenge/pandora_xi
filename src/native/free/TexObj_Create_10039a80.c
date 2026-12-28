@@ -469,7 +469,7 @@ E_10039c4a:
     *out_eax = t11;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-48));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
-    t12 = (D3DXCheckTextureRequirements(t11, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), 1u, ebx, edi, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (D3DXCheckTextureRequirements(t11, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), 1u, ebx, edi, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t13 = (*out_edx);
     eax = t12;
     edx = t13;
@@ -550,7 +550,7 @@ E_10039cdb:
     *out_eax = t18;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-44));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
-    t19 = (D3DXCheckTextureRequirements(t18, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), 1u, ebx, edi, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t19 = (D3DXCheckTextureRequirements(t18, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), 1u, ebx, edi, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t20 = (*out_edx);
     eax = t19;
     edx = t20;

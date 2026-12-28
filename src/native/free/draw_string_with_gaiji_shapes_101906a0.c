@@ -118,7 +118,7 @@ E_101906f5:
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1052));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x42cu);
 
-    t7 = (Text_CountChars_wrapper(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1052)), ebx, eax, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi), 0u);
+    t7 = Text_CountChars_wrapper(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1052)), ebx, eax, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = t7;

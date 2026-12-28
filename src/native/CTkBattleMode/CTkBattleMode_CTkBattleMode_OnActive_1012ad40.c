@@ -26,12 +26,12 @@ extern void CTkHelp_SetHelpString(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, 
 extern void TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define TargetMenu_SetText(sp, ...) (TargetMenu_SetText)(__VA_ARGS__)
 #endif
-void CTkBattleMode_CTkBattleMode_OnActive(struct o_1012ad40_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void CTkBattleMode_CTkBattleMode_OnActive(struct o_1012ad40_0 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t eax = (uint32_t)(*out_eax);
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
@@ -52,7 +52,7 @@ void CTkBattleMode_CTkBattleMode_OnActive(struct o_1012ad40_0 *self, uint32_t ar
     ((struct o_1007a600_v18 *)t1)->f_74 = (uint8_t)(((struct o_1007a600_v18 *)t1)->f_74 | 1u);
     self->f_50 = (uint16_t)0u;
     self->f_52 = (uint8_t)1u;
-    *out_edx = (in_edx & 0xffffff00u) | 1u;
+    *out_edx = ((uint32_t)in_edx & 0xffffff00u) | 1u;
     return;
 L_1012ad6e:;
     t2 = g_1057876c;
@@ -75,4 +75,4 @@ L_1012ad9a:;
 #undef TargetMenu_SetText
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkBattleMode_CTkBattleMode_OnActive(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CTkBattleMode_CTkBattleMode_OnActive((struct o_1012ad40_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define CTkBattleMode_CTkBattleMode_OnActive(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CTkBattleMode_CTkBattleMode_OnActive((struct o_1012ad40_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

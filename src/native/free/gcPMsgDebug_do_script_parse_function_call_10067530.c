@@ -16,7 +16,7 @@ uint32_t gcPMsgDebug_do_script_parse_function_call(uint32_t pnx_entry, unsigned 
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;

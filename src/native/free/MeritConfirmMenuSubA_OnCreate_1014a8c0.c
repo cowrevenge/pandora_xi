@@ -23,7 +23,7 @@ void MeritConfirmMenuSubA_OnCreate(struct o_1014a8c0_0 *self, uint32_t in_edx, u
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uint32_t t10;
     uintptr_t t11;

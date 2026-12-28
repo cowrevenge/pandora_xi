@@ -78,7 +78,7 @@ double d11;
     double d9;
     uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -917,7 +917,7 @@ E_1016bd41:
             *out_ecx = ecx;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xe0u);
-            t96 = (YkMyroom_YkMyroom_IsRent((uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t96 = (YkMyroom_YkMyroom_IsRent((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t97 = (*out_ecx);
             t98 = (*out_edx);
             eax = t96;
@@ -929,7 +929,7 @@ E_1016bd46:
 E_1016bd4a:
                 *out_eax = eax;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xe0u);
-                t99 = (XiActor_GetHead((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                t99 = (XiActor_GetHead((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                 t100 = (*out_edx);
                 eax = t99;
                 edx = t100;
@@ -957,7 +957,7 @@ E_1016bd69:
                         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
                         *out_edx = edx;
                     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xe0u);
-                        t103 = (XiModelActor_fn_100c4bc0(esi, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                        t103 = (XiModelActor_fn_100c4bc0(esi, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                         t104 = (*out_edx);
                         eax = t103;
                         edx = t104;
@@ -975,7 +975,7 @@ E_1016bd84:
                             *out_eax = eax;
                             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-188));
                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xe0u);
-    t105 = (uint32_t)(uintptr_t)((ZoneMapLoad_SegmentHitObjectTriangles(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-188)), eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg1, arg2, arg3, ebp, ebx, in_edi, esi, in_fswx, ebp, ebx, in_edi, esi, (pnx_esp - 0x20u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t105 = (uint32_t)(uintptr_t)((ZoneMapLoad_SegmentHitObjectTriangles(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-188)), eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg1, arg2, arg3, ebp, ebx, in_edi, esi, in_fswx, ebp, ebx, in_edi, esi, (pnx_esp - 0x20u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
                             t106 = (*out_edx);
                             eax = t105;
                             edx = t106;
@@ -991,7 +991,7 @@ E_1016bdb6:
 E_1016bdbb:
                 *out_eax = eax;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xe0u);
-                t107 = (XiActor_GetNext(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t107 = (XiActor_GetNext(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t108 = (*out_edx);
                 eax = t107;
                 edx = t108;

@@ -78,7 +78,7 @@ double d35;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0x3f800000u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x48u);
-    *out_eax = (StAvatar_UpdateNodes(arg1, in_esi, 0u, (pnx_esp - 0x8u), arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (StAvatar_UpdateNodes(arg1, in_esi, 0u, (pnx_esp - 0x8u), arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t1 = (*out_edx);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) >= 2)
     {
@@ -140,7 +140,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x48u);
         t25 = pnx_gcall_at(pnx_esp, 0x10271810u, 0x0u, 0u, 0u, 0u, 0u);
         t26 = (*out_edx);
         *out_edx = t26;
-        t27 = (StAvatar_IsFlag20(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x106693fcu))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t27 = (StAvatar_IsFlag20(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x106693fcu))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t28 = (*out_edx);
         if ((uint8_t)t27 != 0u)
         {
@@ -187,7 +187,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x48u);
             *out_ecx = t40;
             *out_edx = t41;
             pnx_esp = pnx_sp0_src - 0x18u;
-            t42 = (SqsnScene_do_sqgxZMask(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0x1bfu, 0x17fu, 0u, 0u, 0xffffffffu, 0xffffffffu, edx, in_esi, (pnx_esp - 0x24u), 0u, 0x1bfu, 0x17fu, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t42 = (SqsnScene_do_sqgxZMask(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0x1bfu, 0x17fu, 0u, 0u, 0xffffffffu, 0xffffffffu, edx, in_esi, (pnx_esp - 0x24u), 0u, 0x1bfu, 0x17fu, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t43 = (*out_ecx);
             t44 = (*out_edx);
             xi_st32(pnx_sp0 + (-68), (uint32_t)(1u));

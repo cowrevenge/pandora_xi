@@ -63,7 +63,7 @@ extern uintptr_t fn_103147f1(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 extern uintptr_t fn_10314841(uintptr_t, uintptr_t);
 #define fn_10314841(sp, ...) (fn_10314841)(__VA_ARGS__)
 #endif
-uintptr_t CD3DXAssembler_Token(uint32_t pnx_entry, uintptr_t self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebx, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CD3DXAssembler_Token(uint32_t pnx_entry, uintptr_t self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebx, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -97,10 +97,10 @@ uintptr_t CD3DXAssembler_Token(uint32_t pnx_entry, uintptr_t self, uint32_t in_a
     uintptr_t pnx_callee_esi = 0u;
     uint32_t af;
     uint32_t cf;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uint32_t loc_118;
     uint32_t loc_11c;
@@ -1833,7 +1833,7 @@ E_102ebe72:;
 L_102eb979:;
 E_102eb979:;
     t1 = ((struct o_102eb95f_1 *)self)->f_c0;
-    t2 = ((struct o_102eb95f_v1505 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0;
+    t2 = ((struct o_102eb95f_v1507 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0;
     l_d = (uint8_t)((uint8_t)t2);
     if (((uint8_t)t2) != 0xau)
     {
@@ -2281,14 +2281,14 @@ E_102ebba2:;
     }
 L_102ebbaf:;
 E_102ebbaf:;
-    if (((struct o_102eb95f_v1505 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0 != 0x2au)
+    if (((struct o_102eb95f_v1507 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0 != 0x2au)
     {
         eax = ((struct o_102eb95f_1 *)self)->f_c0;
-        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_102eb95f_v1505 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0;
+        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_102eb95f_v1507 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0;
         goto L_102ebbc8;
     }
     eax = ((struct o_102eb95f_1 *)self)->f_c0;
-    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_102eb95f_v1505 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0;
+    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_102eb95f_v1507 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0;
 E_102ebbbc:;
     if (((uint32_t)eax + 1u) >= (uint32_t)esi)
     {
@@ -2410,15 +2410,15 @@ E_102ebc66:;
         E_102ebd81:;
             l_c = 0x10au;
             t34 = ((struct o_102eb95f_1 *)self)->f_c4;
-            ((struct o_102eb95f_1 *)self)->f_c0 = (uintptr_t)((((struct o_102eb95f_v1505 *)eax) + (1)));
-            if ((uintptr_t)((((struct o_102eb95f_v1505 *)eax) + (1))) >= t34)
+            ((struct o_102eb95f_1 *)self)->f_c0 = (uintptr_t)((((struct o_102eb95f_v1507 *)eax) + (1)));
+            if ((uintptr_t)((((struct o_102eb95f_v1507 *)eax) + (1))) >= t34)
             {
-                esi = (uintptr_t)((struct o_102eb95f_v1505 *)eax);
+                esi = (uintptr_t)((struct o_102eb95f_v1507 *)eax);
                 loc_c = 0x10au;
                 goto L_102ebdf4;
             }
-            esi = (uintptr_t)((struct o_102eb95f_v1505 *)eax);
-            eax = (uintptr_t)((((struct o_102eb95f_v1505 *)eax) + (1)));
+            esi = (uintptr_t)((struct o_102eb95f_v1507 *)eax);
+            eax = (uintptr_t)((((struct o_102eb95f_v1507 *)eax) + (1)));
             loc_c = 0x10au;
         L_102ebd99:;
         E_102ebd99:;
@@ -2443,11 +2443,11 @@ E_102ebc66:;
                 goto L_102ebdbf;
             }
         E_102ebdaf:;
-            if (((struct o_102eb95f_v1505 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0 == 0x2eu)
+            if (((struct o_102eb95f_v1507 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0 == 0x2eu)
             {
                 goto L_102ebdd7;
             }
-            eax = ((uint32_t)((struct o_102eb95f_1 *)self)->f_c0 & 0xffffff00u) | ((struct o_102eb95f_v1505 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0;
+            eax = ((uint32_t)((struct o_102eb95f_1 *)self)->f_c0 & 0xffffff00u) | ((struct o_102eb95f_v1507 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0;
         E_102ebdbb:;
             if (((uint8_t)eax) == 0x65u)
             {
@@ -2455,13 +2455,13 @@ E_102ebc66:;
             }
         L_102ebdbf:;
         E_102ebdbf:;
-            if (((struct o_102eb95f_v1505 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0 == 0x2bu)
+            if (((struct o_102eb95f_v1507 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0 == 0x2bu)
             {
                 eax = ((struct o_102eb95f_1 *)self)->f_c0;
                 goto L_102ebdd1;
             }
             eax = ((struct o_102eb95f_1 *)self)->f_c0;
-            ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102eb95f_v1505 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0;
+            ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102eb95f_v1507 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0;
         E_102ebdcc:;
             if (((uint8_t)ecx) != 0x2du)
             {
@@ -2470,7 +2470,7 @@ E_102ebc66:;
             }
         L_102ebdd1:;
         E_102ebdd1:;
-            if (((struct o_102eb95f_v1505 *)eax)[-1].f_0 != 0x65u)
+            if (((struct o_102eb95f_v1507 *)eax)[-1].f_0 != 0x65u)
             {
                 loc_c = l_c;
                 goto L_102ebdf4;
@@ -2574,7 +2574,7 @@ E_102ebc66:;
         }
         edx = t29;
     E_102ebc9d:;
-        if (((struct o_102eb95f_v1505 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0 != 0x5fu)
+        if (((struct o_102eb95f_v1507 *)((struct o_102eb95f_1 *)self)->f_c0)->f_0 != 0x5fu)
         {
             goto L_102ebcbe;
         }
@@ -2794,4 +2794,4 @@ E_102ebc66:;
 #undef l_d
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXAssembler_Token(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) ((uint32_t)(uintptr_t)(XI_SP(a17) CD3DXAssembler_Token(((a0) == 0x102eb979u ? 1u : (a0) == 0x102eb989u ? 2u : (a0) == 0x102eb9a1u ? 3u : (a0) == 0x102eb9afu ? 4u : (a0) == 0x102eb9bau ? 5u : (a0) == 0x102eb9c6u ? 6u : (a0) == 0x102eb9d8u ? 7u : (a0) == 0x102eb9eau ? 8u : (a0) == 0x102eb9efu ? 9u : (a0) == 0x102eba00u ? 10u : (a0) == 0x102eba0eu ? 11u : (a0) == 0x102eba23u ? 12u : (a0) == 0x102eba28u ? 13u : (a0) == 0x102eba39u ? 14u : (a0) == 0x102eba47u ? 15u : (a0) == 0x102eba49u ? 16u : (a0) == 0x102eba5au ? 17u : (a0) == 0x102eba5du ? 18u : (a0) == 0x102eba68u ? 19u : (a0) == 0x102eba6fu ? 20u : (a0) == 0x102eba80u ? 21u : (a0) == 0x102eba86u ? 22u : (a0) == 0x102eba8eu ? 23u : (a0) == 0x102eba9du ? 24u : (a0) == 0x102ebaa2u ? 25u : (a0) == 0x102ebaabu ? 26u : (a0) == 0x102ebab2u ? 27u : (a0) == 0x102ebab7u ? 28u : (a0) == 0x102ebabcu ? 29u : (a0) == 0x102ebac5u ? 30u : (a0) == 0x102ebadbu ? 31u : (a0) == 0x102ebae0u ? 32u : (a0) == 0x102ebae5u ? 33u : (a0) == 0x102ebaecu ? 34u : (a0) == 0x102ebaf0u ? 35u : (a0) == 0x102ebb22u ? 36u : (a0) == 0x102ebb2cu ? 37u : (a0) == 0x102ebb38u ? 38u : (a0) == 0x102ebb42u ? 39u : (a0) == 0x102ebb47u ? 40u : (a0) == 0x102ebb4bu ? 41u : (a0) == 0x102ebb4cu ? 42u : (a0) == 0x102ebb4du ? 43u : (a0) == 0x102ebb52u ? 44u : (a0) == 0x102ebb5au ? 45u : (a0) == 0x102ebb64u ? 46u : (a0) == 0x102ebb6du ? 47u : (a0) == 0x102ebb76u ? 48u : (a0) == 0x102ebb8du ? 49u : (a0) == 0x102ebb91u ? 50u : (a0) == 0x102ebb99u ? 51u : (a0) == 0x102ebba2u ? 52u : (a0) == 0x102ebbafu ? 53u : (a0) == 0x102ebbbcu ? 54u : (a0) == 0x102ebbc3u ? 55u : (a0) == 0x102ebbc8u ? 56u : (a0) == 0x102ebbcdu ? 57u : (a0) == 0x102ebbdcu ? 58u : (a0) == 0x102ebbebu ? 59u : (a0) == 0x102ebbf0u ? 60u : (a0) == 0x102ebbfau ? 61u : (a0) == 0x102ebc03u ? 62u : (a0) == 0x102ebc17u ? 63u : (a0) == 0x102ebc1cu ? 64u : (a0) == 0x102ebc2du ? 65u : (a0) == 0x102ebc3fu ? 66u : (a0) == 0x102ebc4bu ? 67u : (a0) == 0x102ebc66u ? 68u : (a0) == 0x102ebc78u ? 69u : (a0) == 0x102ebc8fu ? 70u : (a0) == 0x102ebc9du ? 71u : (a0) == 0x102ebca8u ? 72u : (a0) == 0x102ebcbeu ? 73u : (a0) == 0x102ebccdu ? 74u : (a0) == 0x102ebcd2u ? 75u : (a0) == 0x102ebd10u ? 76u : (a0) == 0x102ebd1au ? 77u : (a0) == 0x102ebd2au ? 78u : (a0) == 0x102ebd34u ? 79u : (a0) == 0x102ebd44u ? 80u : (a0) == 0x102ebd4eu ? 81u : (a0) == 0x102ebd60u ? 82u : (a0) == 0x102ebd6cu ? 83u : (a0) == 0x102ebd81u ? 84u : (a0) == 0x102ebd99u ? 85u : (a0) == 0x102ebda7u ? 86u : (a0) == 0x102ebdafu ? 87u : (a0) == 0x102ebdbbu ? 88u : (a0) == 0x102ebdbfu ? 89u : (a0) == 0x102ebdccu ? 90u : (a0) == 0x102ebdd1u ? 91u : (a0) == 0x102ebdd7u ? 92u : (a0) == 0x102ebddeu ? 93u : (a0) == 0x102ebdf4u ? 94u : (a0) == 0x102ebe03u ? 95u : (a0) == 0x102ebe08u ? 96u : (a0) == 0x102ebe2fu ? 97u : (a0) == 0x102ebe3du ? 98u : (a0) == 0x102ebe42u ? 99u : (a0) == 0x102ebe50u ? 100u : (a0) == 0x102ebe55u ? 101u : (a0) == 0x102ebe5au ? 102u : (a0) == 0x102ebe64u ? 103u : (a0) == 0x102ebe6fu ? 104u : (a0) == 0x102ebe72u ? 105u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t)(uintptr_t)(a14), (a15), (uintptr_t)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24))))
+#define CD3DXAssembler_Token(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) ((uint32_t)(uintptr_t)(XI_SP(a17) CD3DXAssembler_Token(((a0) == 0x102eb979u ? 1u : (a0) == 0x102eb989u ? 2u : (a0) == 0x102eb9a1u ? 3u : (a0) == 0x102eb9afu ? 4u : (a0) == 0x102eb9bau ? 5u : (a0) == 0x102eb9c6u ? 6u : (a0) == 0x102eb9d8u ? 7u : (a0) == 0x102eb9eau ? 8u : (a0) == 0x102eb9efu ? 9u : (a0) == 0x102eba00u ? 10u : (a0) == 0x102eba0eu ? 11u : (a0) == 0x102eba23u ? 12u : (a0) == 0x102eba28u ? 13u : (a0) == 0x102eba39u ? 14u : (a0) == 0x102eba47u ? 15u : (a0) == 0x102eba49u ? 16u : (a0) == 0x102eba5au ? 17u : (a0) == 0x102eba5du ? 18u : (a0) == 0x102eba68u ? 19u : (a0) == 0x102eba6fu ? 20u : (a0) == 0x102eba80u ? 21u : (a0) == 0x102eba86u ? 22u : (a0) == 0x102eba8eu ? 23u : (a0) == 0x102eba9du ? 24u : (a0) == 0x102ebaa2u ? 25u : (a0) == 0x102ebaabu ? 26u : (a0) == 0x102ebab2u ? 27u : (a0) == 0x102ebab7u ? 28u : (a0) == 0x102ebabcu ? 29u : (a0) == 0x102ebac5u ? 30u : (a0) == 0x102ebadbu ? 31u : (a0) == 0x102ebae0u ? 32u : (a0) == 0x102ebae5u ? 33u : (a0) == 0x102ebaecu ? 34u : (a0) == 0x102ebaf0u ? 35u : (a0) == 0x102ebb22u ? 36u : (a0) == 0x102ebb2cu ? 37u : (a0) == 0x102ebb38u ? 38u : (a0) == 0x102ebb42u ? 39u : (a0) == 0x102ebb47u ? 40u : (a0) == 0x102ebb4bu ? 41u : (a0) == 0x102ebb4cu ? 42u : (a0) == 0x102ebb4du ? 43u : (a0) == 0x102ebb52u ? 44u : (a0) == 0x102ebb5au ? 45u : (a0) == 0x102ebb64u ? 46u : (a0) == 0x102ebb6du ? 47u : (a0) == 0x102ebb76u ? 48u : (a0) == 0x102ebb8du ? 49u : (a0) == 0x102ebb91u ? 50u : (a0) == 0x102ebb99u ? 51u : (a0) == 0x102ebba2u ? 52u : (a0) == 0x102ebbafu ? 53u : (a0) == 0x102ebbbcu ? 54u : (a0) == 0x102ebbc3u ? 55u : (a0) == 0x102ebbc8u ? 56u : (a0) == 0x102ebbcdu ? 57u : (a0) == 0x102ebbdcu ? 58u : (a0) == 0x102ebbebu ? 59u : (a0) == 0x102ebbf0u ? 60u : (a0) == 0x102ebbfau ? 61u : (a0) == 0x102ebc03u ? 62u : (a0) == 0x102ebc17u ? 63u : (a0) == 0x102ebc1cu ? 64u : (a0) == 0x102ebc2du ? 65u : (a0) == 0x102ebc3fu ? 66u : (a0) == 0x102ebc4bu ? 67u : (a0) == 0x102ebc66u ? 68u : (a0) == 0x102ebc78u ? 69u : (a0) == 0x102ebc8fu ? 70u : (a0) == 0x102ebc9du ? 71u : (a0) == 0x102ebca8u ? 72u : (a0) == 0x102ebcbeu ? 73u : (a0) == 0x102ebccdu ? 74u : (a0) == 0x102ebcd2u ? 75u : (a0) == 0x102ebd10u ? 76u : (a0) == 0x102ebd1au ? 77u : (a0) == 0x102ebd2au ? 78u : (a0) == 0x102ebd34u ? 79u : (a0) == 0x102ebd44u ? 80u : (a0) == 0x102ebd4eu ? 81u : (a0) == 0x102ebd60u ? 82u : (a0) == 0x102ebd6cu ? 83u : (a0) == 0x102ebd81u ? 84u : (a0) == 0x102ebd99u ? 85u : (a0) == 0x102ebda7u ? 86u : (a0) == 0x102ebdafu ? 87u : (a0) == 0x102ebdbbu ? 88u : (a0) == 0x102ebdbfu ? 89u : (a0) == 0x102ebdccu ? 90u : (a0) == 0x102ebdd1u ? 91u : (a0) == 0x102ebdd7u ? 92u : (a0) == 0x102ebddeu ? 93u : (a0) == 0x102ebdf4u ? 94u : (a0) == 0x102ebe03u ? 95u : (a0) == 0x102ebe08u ? 96u : (a0) == 0x102ebe2fu ? 97u : (a0) == 0x102ebe3du ? 98u : (a0) == 0x102ebe42u ? 99u : (a0) == 0x102ebe50u ? 100u : (a0) == 0x102ebe55u ? 101u : (a0) == 0x102ebe5au ? 102u : (a0) == 0x102ebe64u ? 103u : (a0) == 0x102ebe6fu ? 104u : (a0) == 0x102ebe72u ? 105u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t)(uintptr_t)(a14), (a15), (uintptr_t)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24))))

@@ -30,7 +30,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
     arg_0x24 = (uint32_t)(eax);
 
     /* call 0x1031201e */
-    const uint32_t result = (fn_1031201e(0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    const uint32_t result = (fn_1031201e(0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
 
     /* mov ebp, eax */
     *out_ebp = result;

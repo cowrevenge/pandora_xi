@@ -12,7 +12,7 @@ void Font_ReleaseHighResTexture(struct o_1011c810_0 *param_1, uintptr_t in_eax, 
     *out_ebx = 0u;
     if (param_1->f_78 != 0)
     {
-        XI_CALL_AT(0, (uintptr_t)((struct o_1011bae0_v16 *)param_1->f_78)->f_0->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        XI_CALL_AT(0, (uintptr_t)((struct o_1011bae0_v17 *)param_1->f_78)->f_0->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)1u);
         param_1->f_78 = 0;
     }
     if (((int32_t)param_1->f_7c) != 0)

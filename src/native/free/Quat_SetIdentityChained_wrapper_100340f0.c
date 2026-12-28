@@ -7,10 +7,8 @@ void Quat_SetIdentityChained_wrapper(uint32_t in_edi, uintptr_t in_esi, uint32_t
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    in_esi = (uintptr_t)(&g_1045b820);
-    in_edi = 0x100u;
-    *out_esi = in_esi;
-    *out_edi = in_edi;
+    *out_esi = (uintptr_t)(&g_1045b820);
+    *out_edi = 0x100u;
     for (; ; )
     {
         (Quat_SetIdentityChained((struct x_KzFQuat *)in_esi, &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);

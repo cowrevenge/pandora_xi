@@ -87,20 +87,20 @@ void menu_persona_OnCreate(struct o_101df620_0 *self, uintptr_t in_ebp, uintptr_
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
-    struct o_101df620_v36 *t15;
+    struct o_101611a0_t3 *t15;
     uint32_t t16;
     uintptr_t t17;
     uintptr_t t18;
-    struct o_n8890 **t19;
+    struct o_n8949 **t19;
     uint32_t t2;
     uint32_t t20;
     void *t3;
     uint32_t t4;
-    uint32_t t5;
+    struct o_101611a0_t3 *t5;
     uint32_t t6;
-    struct o_101df620_v36 *t7;
+    struct o_101611a0_t3 *t7;
     uint32_t t8;
-    struct o_101df620_v36 *t9;
+    struct o_101611a0_t3 *t9;
     ecx = (uintptr_t)self;
     edx = in_edx;
     edi = 0u;
@@ -130,30 +130,30 @@ L_101df626:;
     {
         eax = (uintptr_t)self->f_98;
         *out_eax = eax;
-        t5 = (uint32_t)(XI_AT(-24) Allocator_Generic(XI_ROOM(0x68u), out_eax, out_ecx, out_edx));
+        t5 = ((struct o_101611a0_t3 *)(XI_AT(-24) Allocator_Generic(XI_ROOM(0x68u), out_eax, out_ecx, out_edx)));
         t6 = (uint32_t)(*out_edx);
-        if (t5 == 0u)
+        if (t5 == 0)
         {
             edx = t6;
             eax = 0u;
         }
         else
         {
-            eax = t5;
+            eax = (uintptr_t)t5;
             edx = t6;
-            *out_eax = eax;
+            *out_eax = (uintptr_t)((struct o_101611a0_t3 *)eax);
             *out_edx = (uint32_t)edx;
-            t7 = (YkCommon_Init(-4, eax, in_ebp, in_ebx, edi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi), (struct o_101df620_v36 *)0);
+            t7 = (YkCommon_Init(-4, (uintptr_t)((struct o_101611a0_t3 *)eax), in_ebp, in_ebx, edi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi), ((struct o_101611a0_t3 *)(*out_eax)));
             t8 = (uint32_t)(*out_edx);
             eax = (uintptr_t)t7;
             edx = t8;
         }
-        self->f_98 = ((struct o_101df620_v36 *)eax);
+        self->f_98 = ((struct o_101611a0_t3 *)eax);
     }
     *out_eax = eax;
     *out_edx = edx;
     t9 = self->f_98;
-    t10 = (file_buffer_alloc_and_read(-16, 0x0u, (uintptr_t)t9, 0xau, in_ebx, edi, edx, in_esi, in_ebp, in_ebx, edi, in_esi, 0xau, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    t10 = (uint32_t)(file_buffer_alloc_and_read(-16, 0x0u, (uintptr_t)t9, 0xau, in_ebx, edi, edx, in_esi, in_ebp, in_ebx, edi, in_esi, 0xau, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     t13 = Scene_GetTableValue(-16, 0x1au, t12, out_edx);
@@ -163,7 +163,7 @@ L_101df626:;
     t16 = ((uint32_t)file_read_whole_now(-16, 0x0u, (uintptr_t)t15, t13, in_ebx, edi, edx, in_esi, in_ebx, in_esi, t13, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t17 = (*out_ecx);
     t18 = (*out_edx);
-    t19 = (get_font_by_index(2u, out_eax), (struct o_n8890 **)0);
+    t19 = (get_font_by_index(2u, out_eax), ((struct o_n8949 **)(*out_eax)));
     t20 = (*t19)->f_6b0;
     self->f_49 = (uint8_t)0u;
     self->f_34 = t20;

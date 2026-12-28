@@ -14,13 +14,13 @@
 extern void FDtBrowser_dtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FDtBrowser_dtor(sp, ...) (FDtBrowser_dtor)(__VA_ARGS__)
 #endif
-void FDtDataSet_FDtDataSet_dtor_wrapper(struct o_10112b90_0 *self, uint32_t in_edx)
+uintptr_t FDtDataSet_FDtDataSet_dtor_wrapper(struct o_10112b90_0 *self, uint32_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     self->f_0 = (struct x_KzFQuat *)c_10332f50;
     if ((uintptr_t)self != (uintptr_t)g_104e170c)
     {
@@ -32,11 +32,11 @@ void FDtDataSet_FDtDataSet_dtor_wrapper(struct o_10112b90_0 *self, uint32_t in_e
         g_104e170c = 0;
     }
     FDtBrowser_dtor(0, (uintptr_t)self, eax, 0u, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    return;
-    return;
+    return eax;
+    return 0u;
 }
 
 #undef FDtBrowser_dtor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtDataSet_FDtDataSet_dtor_wrapper(a0, a1, a2) (XI_SP(a2) FDtDataSet_FDtDataSet_dtor_wrapper((struct o_10112b90_0 *)(uintptr_t)(a0), (a1)))
+#define FDtDataSet_FDtDataSet_dtor_wrapper(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a2) FDtDataSet_FDtDataSet_dtor_wrapper((struct o_10112b90_0 *)(uintptr_t)(a0), (a1))))

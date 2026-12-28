@@ -20,7 +20,7 @@ void CTkItemInfo_flip_page(struct o_1013c220_0 *self, uintptr_t in_edx, uintptr_
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;

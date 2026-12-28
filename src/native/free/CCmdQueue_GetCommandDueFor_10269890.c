@@ -110,7 +110,7 @@ E_102698d3:
         *out_eax = t2;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-        t3 = (CBaseList_GetI(t2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t3 = (CBaseList_GetI(t2, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
@@ -133,7 +133,7 @@ E_102698ea:
     *out_eax = t5;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-    t6 = (CBaseList_GetI(t5, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t6 = (CBaseList_GetI(t5, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

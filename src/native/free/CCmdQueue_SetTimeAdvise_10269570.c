@@ -3,14 +3,14 @@
 #include "CCmdQueue_SetTimeAdvise_10269570.h"
 #include "CBaseList_GetI_10269bb0.h"
 
-void CCmdQueue_SetTimeAdvise(struct o_10269570_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t CCmdQueue_SetTimeAdvise(struct o_10269570_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uintptr_t edx;
     uint32_t of;
     uint32_t sf;
@@ -58,14 +58,14 @@ void CCmdQueue_SetTimeAdvise(struct o_10269570_0 *self, uintptr_t in_edx, uintpt
             {
                 t6 = self->f_38;
                 t7 = (CBaseList_GetI((struct o_10269bb0_0 *)t6, &pnx_callee_eax), ((struct o_10269570_v14 *)pnx_callee_eax));
-                if ((edi | ebx) == 0u)
+                if (((uint32_t)edi | ebx) == 0u)
                 {
-                    eax = (self->f_6c + t7->f_1c) + ((self->f_68 + t7->f_18) < t7->f_18);
-                    ecx = self->f_68 + t7->f_18;
+                    eax = (self->f_6c + t7->f_1c) + ((self->f_68 + (uint32_t)t7->f_18) < (uint32_t)t7->f_18);
+                    ecx = self->f_68 + (uint32_t)t7->f_18;
                     goto L_102695e1;
                 }
-                eax = (self->f_6c + t7->f_1c) + ((self->f_68 + t7->f_18) < t7->f_18);
-                ecx = self->f_68 + t7->f_18;
+                eax = (self->f_6c + t7->f_1c) + ((self->f_68 + (uint32_t)t7->f_18) < (uint32_t)t7->f_18);
+                ecx = self->f_68 + (uint32_t)t7->f_18;
                 if (((int32_t)eax) > ((int32_t)ebx))
                 {
                     goto L_102695e5;
@@ -76,7 +76,7 @@ void CCmdQueue_SetTimeAdvise(struct o_10269570_0 *self, uintptr_t in_edx, uintpt
                 {
                     goto L_102695e1;
                 }
-                if (ecx >= edi)
+                if (ecx >= (uint32_t)edi)
                 {
                     goto L_102695e5;
                 }
@@ -94,7 +94,7 @@ void CCmdQueue_SetTimeAdvise(struct o_10269570_0 *self, uintptr_t in_edx, uintpt
             {
                 goto L_102695ef;
             }
-            if (edi == 0u)
+            if (edi == 0)
             {
                 goto L_10269631;
             }
@@ -128,7 +128,7 @@ void CCmdQueue_SetTimeAdvise(struct o_10269570_0 *self, uintptr_t in_edx, uintpt
         }
     }
 L_10269631:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

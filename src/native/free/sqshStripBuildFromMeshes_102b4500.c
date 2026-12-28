@@ -17,12 +17,12 @@ void sqshStripBuildFromMeshes(uint32_t pnx_entry, unsigned char *self, uint32_t 
     uint32_t pnx_esp = pnx_sp0_src - 0x118u;
 double d40;
     uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_88;
     uint32_t loc_b0;
     uint32_t loc_d0;
@@ -336,7 +336,7 @@ E_102b452f:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x100u;
-    t4 = (SqMem_AllocZeroed(arg3, 0x18u, 0x103bff60u, 0x7du, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (SqMem_AllocZeroed(arg3, 0x18u, 0x103bff60u, 0x7du, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-240), (uint32_t)(t4));
@@ -381,7 +381,7 @@ E_102b455e:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x104u;
-    t7 = (SqMem_AllocZeroed(arg1, 0x28u, 0x103bff60u, 0x84u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (SqMem_AllocZeroed(arg1, 0x28u, 0x103bff60u, 0x84u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-232), (uint32_t)(t7));
     xi_st32(pnx_sp0 + (-248), (uint32_t)(0u));

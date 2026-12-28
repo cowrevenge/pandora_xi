@@ -21,7 +21,7 @@ void SqgxTexture_FreeSlot_wrapper(struct o_10298bf0_0 *param_1, uintptr_t *out_e
     uintptr_t pnx_callee_ecx = 0u;
     if (param_1->f_1c != 0)
     {
-        *out_eax = ((XI_AT(-8) sqrdTextureFind_in_file_sqimImage(((struct o_n7575 **)(*out_eax)), out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+        *out_eax = ((XI_AT(-8) sqrdTextureFind_in_file_sqimImage(((struct o_n7619 **)(*out_eax)), out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
     }
     if (((int32_t)(-1)) < ((int32_t)param_1->f_14))
     {

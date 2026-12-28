@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "ElemCurve_float_math_small_10054860.h"
 
-void ElemCurve_float_math_small(uint32_t pnx_entry, struct o_10054860_1 *self, uint32_t in_eax, struct o_10003710_v50 *in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uint32_t ElemCurve_float_math_small(uint32_t pnx_entry, struct o_10054860_1 *self, uint32_t in_eax, struct o_10003710_v53 *in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uintptr_t ecx;
     uintptr_t edx;
     switch (pnx_entry)
@@ -12,32 +12,32 @@ void ElemCurve_float_math_small(uint32_t pnx_entry, struct o_10054860_1 *self, u
         case 1:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             goto E_10054863;
         case 2:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             goto E_10054872;
         case 3:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             goto E_10054879;
         case 4:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             goto E_10054888;
         case 5:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             goto E_1005488c;
         case 6:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_v53 *)(*out_edx));
             goto E_10054890;
         default:
             break;
@@ -72,14 +72,14 @@ E_10054879:;
     {
         eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)(*((float *)ecx)), (double)g_1032961c, (*pnx_top), 0u, in_fswx));
     E_10054888:;
-        ecx = (uintptr_t)((struct o_10003710_v50 *)edx);
+        ecx = (uintptr_t)((struct o_10003710_v53 *)edx);
     }
     goto L_10054863;
 L_10054890:;
 E_10054890:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ElemCurve_float_math_small(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ElemCurve_float_math_small(((a0) == 0x10054863u ? 1u : (a0) == 0x10054872u ? 2u : (a0) == 0x10054879u ? 3u : (a0) == 0x10054888u ? 4u : (a0) == 0x1005488cu ? 5u : (a0) == 0x10054890u ? 6u : 0u), (struct o_10054860_1 *)(uintptr_t)(a1), (a2), (struct o_10003710_v50 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10))
+#define ElemCurve_float_math_small(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ElemCurve_float_math_small(((a0) == 0x10054863u ? 1u : (a0) == 0x10054872u ? 2u : (a0) == 0x10054879u ? 3u : (a0) == 0x10054888u ? 4u : (a0) == 0x1005488cu ? 5u : (a0) == 0x10054890u ? 6u : 0u), (struct o_10054860_1 *)(uintptr_t)(a1), (a2), (struct o_10003710_v53 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10))

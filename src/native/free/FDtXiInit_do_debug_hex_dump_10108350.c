@@ -27,13 +27,13 @@ void FDtXiInit_do_debug_hex_dump(struct o_10108350_0 *self, uint32_t arg1, uintp
     uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;
-    struct o_10108350_v19 *t4;
-    *out_eax = (uint32_t)((uint32_t)(debug_hex_dump(-4, 0x0u, (uintptr_t)self, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u));
+    struct o_10108350_v20 *t4;
+    *out_eax = (debug_hex_dump(-4, 0x0u, (uintptr_t)self, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     t1 = (*out_ecx);
     t2 = (uint32_t)(*out_edx);
     t3 = ((uint16_t)arg1) * 0x14u;
     *out_eax = t3;
-    t4 = ((struct o_10108350_v19 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(t3), out_eax, out_ecx, out_edx)));
+    t4 = ((struct o_10108350_v20 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(t3), out_eax, out_ecx, out_edx)));
     g_104e0b00 = (uintptr_t)t4;
     if (t4 == 0)
     {
@@ -49,18 +49,18 @@ void FDtXiInit_do_debug_hex_dump(struct o_10108350_0 *self, uint32_t arg1, uintp
         }
         ecx = 0u;
     L_10108389:;
-        ((struct o_10108350_v25 *)eax)->f_8 = 0u;
-        ((struct o_10108350_v25 *)eax)->f_c = 0u;
-        ((struct o_10108350_v25 *)eax)->f_10 = (uint16_t)0u;
-        ((struct o_10108350_v25 *)eax)->f_0 = 0u;
-        ((struct o_10108350_v25 *)eax)->f_4 = 0;
+        ((struct o_10108350_v26 *)eax)->f_8 = 0u;
+        ((struct o_10108350_v26 *)eax)->f_c = 0u;
+        ((struct o_10108350_v26 *)eax)->f_10 = (uint16_t)0u;
+        ((struct o_10108350_v26 *)eax)->f_0 = 0u;
+        ((struct o_10108350_v26 *)eax)->f_4 = 0;
         if (((uint16_t)(ecx + 1u)) < g_104e0afc.f_0_2)
         {
-            eax = (uintptr_t)((((struct o_10108350_v25 *)eax) + (1)));
+            eax = (uintptr_t)((((struct o_10108350_v26 *)eax) + (1)));
             ecx = ecx + 1u;
             goto L_10108389;
         }
-        eax = (uintptr_t)((((struct o_10108350_v25 *)eax) + (1)));
+        eax = (uintptr_t)((((struct o_10108350_v26 *)eax) + (1)));
     }
 L_101083a5:;
     *out_edx = 0u;

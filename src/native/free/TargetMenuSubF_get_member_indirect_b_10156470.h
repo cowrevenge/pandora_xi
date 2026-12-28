@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void TargetMenuSubF_get_member_indirect_b(struct o_1006d9c0_v114 *param_1, uintptr_t *out_eax);
+void TargetMenuSubF_get_member_indirect_b(struct o_1006d9c0_v116 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define TargetMenuSubF_get_member_indirect_b(a0, a1) TargetMenuSubF_get_member_indirect_b((struct o_1006d9c0_v114 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define TargetMenuSubF_get_member_indirect_b(a0, a1) TargetMenuSubF_get_member_indirect_b((struct o_1006d9c0_v116 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

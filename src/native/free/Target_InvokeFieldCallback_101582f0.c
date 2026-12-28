@@ -95,26 +95,26 @@ E_10158311:
 E_1015833f:
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x20u;
-    t6 = (uint32_t)(uintptr_t)((TargetMenu_GetByte75((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t6 = (uint32_t)(uintptr_t)((TargetMenu_GetByte75((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         *out_edx = t8;
         t9 = xi_ld32(pnx_sp0 + (-8));
-        t10 = (TargetMenu_GetByte77(XI_CAST(uint32_t *, t7), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t10 = (TargetMenu_GetByte77(XI_CAST(uint32_t *, t7), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t11 = (*out_ecx);
         t12 = (*out_edx);
         *out_edx = t12;
         t13 = xi_ld32(pnx_sp0 + (-12));
-        t14 = (TargetMenu_GetByte76(XI_CAST(uint32_t *, t11), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t14 = (TargetMenu_GetByte76(XI_CAST(uint32_t *, t11), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t15 = (*out_ecx);
         t16 = (*out_edx);
         *out_edx = t16;
         t17 = xi_ld32(pnx_sp0 + (-16));
-        t18 = (TargetMenu_GetWord80(XI_CAST(uint32_t *, t15), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t18 = (TargetMenu_GetWord80(XI_CAST(uint32_t *, t15), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t19 = (*out_ecx);
         t20 = (*out_edx);
         *out_edx = t20;
-        t21 = (Target_InvokeFieldCallback_get_member_helper(XI_CAST(uint32_t *, t19), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t21 = (Target_InvokeFieldCallback_get_member_helper(XI_CAST(uint32_t *, t19), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t22 = (*out_ecx);
         t23 = (*out_edx);
         if (xi_ld32(self + (208)) == 0u)
@@ -140,7 +140,7 @@ E_10158379:
         eax = (eax & 0xffffff00u) | xi_ld8(self + (34));
 E_10158380:
         pnx_esp = pnx_sp0_src - 0x20u;
-        t24 = (config_get_value(0xc0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t24 = (config_get_value(0xc0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         if (t24 != 1u) goto L_101583a9;
         eax = t24;
 E_10158392:

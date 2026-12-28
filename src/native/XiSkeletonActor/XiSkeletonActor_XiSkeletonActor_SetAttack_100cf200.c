@@ -10,12 +10,12 @@ uintptr_t XiSkeletonActor_XiSkeletonActor_SetAttack(struct o_100cf200_0 *self, u
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t adjusted_self = (uintptr_t)(&self->p_674);
-    *out_eax = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(adjusted_self, out_eax), 0u);
+    *out_eax = (uintptr_t)(XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(adjusted_self, out_eax), ((uint32_t *)(*out_eax)));
     uint32_t loaded_ecx = *((uint32_t *)(*out_eax));
     if (loaded_ecx != 0)
     {
         uint32_t arg1 = arg_0x4;
-        *out_eax = ((XI_AT(-64) KzObject_KzObject_call_helper_for_XiSkeletonActor_SetAttack(loaded_ecx, arg1, out_eax, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
+        *out_eax = ((XI_AT(-64) KzObject_KzObject_call_helper_for_XiSkeletonActor_SetAttack(loaded_ecx, arg1, out_eax, &pnx_callee_ecx, &pnx_callee_edx)), (*out_eax));
     }
     return (*out_eax);
     return 0u;

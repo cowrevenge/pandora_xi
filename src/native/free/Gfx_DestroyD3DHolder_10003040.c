@@ -19,7 +19,7 @@ void Gfx_DestroyD3DHolder(uint32_t in_edx, uintptr_t *out_edx)
         {
             ecx = (uintptr_t)g_103d3cbc;
             edx = t1;
-            XI_CALL_AT(0, (uintptr_t)(*((struct o_10002f20_v38 *)ecx)->f_0), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10002f20_v38 *)ecx), (uintptr_t)1u);
+            XI_CALL_AT(0, (uintptr_t)(*((struct o_10002f20_v39 *)ecx)->f_0), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10002f20_v39 *)ecx), (uintptr_t)1u);
             g_103d3cbc = 0;
         }
     }

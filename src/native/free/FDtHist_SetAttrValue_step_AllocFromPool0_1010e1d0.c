@@ -3,7 +3,7 @@
 #include "FDtHist_SetAttrValue_step_AllocFromPool0_1010e1d0.h"
 #include "FDtDataSet_fn_101085e0_101085e0.h"
 
-uint32_t FDtHist_SetAttrValue_step_AllocFromPool0(struct o_1010e1d0_0 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx)
+uintptr_t FDtHist_SetAttrValue_step_AllocFromPool0(struct o_1010e1d0_0 *self, uintptr_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -27,7 +27,7 @@ uint32_t FDtHist_SetAttrValue_step_AllocFromPool0(struct o_1010e1d0_0 *self, uin
     }
     t2 = self->f_8;
     t3 = self->f_8->f_4;
-    ((struct o_1010e1d0_v3 *)eax)->f_8 = (struct o_1002c800_v8 *)t2;
+    ((struct o_1010e1d0_v3 *)eax)->f_8 = (struct o_10019030_0 *)t2;
     ((struct o_1010e1d0_v3 *)eax)->f_4 = (uintptr_t)t3;
     if (t3 != 0)
     {
@@ -37,12 +37,12 @@ uint32_t FDtHist_SetAttrValue_step_AllocFromPool0(struct o_1010e1d0_0 *self, uin
     if (((struct o_1010e1d0_v3 *)eax)->f_8 != 0)
     {
         ecx = (uintptr_t)((struct o_1010e1d0_v3 *)eax)->f_8;
-        ((struct o_1002c800_v8 *)ecx)->f_4 = (uintptr_t)((struct o_1010e1d0_v3 *)eax);
+        ((struct o_10019030_0 *)ecx)->f_4 = (uintptr_t)((struct o_1010e1d0_v3 *)eax);
     }
     self->f_4->f_6 = (uint16_t)((uint16_t)(self->f_4->f_6 + 1u));
     return ((struct o_1010e1d0_v3 *)eax)->f_0;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtHist_SetAttrValue_step_AllocFromPool0(a0, a1, a2, a3, a4, a5) (XI_SP(a4) FDtHist_SetAttrValue_step_AllocFromPool0((struct o_1010e1d0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))
+#define FDtHist_SetAttrValue_step_AllocFromPool0(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) FDtHist_SetAttrValue_step_AllocFromPool0((struct o_1010e1d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))))

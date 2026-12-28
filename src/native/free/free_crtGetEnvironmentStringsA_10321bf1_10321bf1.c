@@ -15,7 +15,7 @@ uint32_t free_crtGetEnvironmentStringsA_10321bf1(uint32_t pnx_entry, unsigned ch
     uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -238,7 +238,7 @@ E_10321cac:
                 *out_eax = eax;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-                t23 = (fn_10312eed(XI_CAST(unsigned char *, ecx), loc_8, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t23 = (fn_10312eed(XI_CAST(unsigned char *, ecx), loc_8, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t24 = (*out_edx);
                 eax = t23;
                 edx = t24;

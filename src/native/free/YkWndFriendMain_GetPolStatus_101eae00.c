@@ -4,13 +4,13 @@
 #include "YkWndListItem_Set_101f4b20.h"
 #include "gcFriendStatusGet_100e76c0.h"
 
-void YkWndFriendMain_GetPolStatus(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src)
+uint32_t YkWndFriendMain_GetPolStatus(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -29,14 +29,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     case 0x101eae44u: goto L_101eae44;
     default: XI_TRAP(0x101eae21u, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_101eae28: ;
     eax = 1u;
 L_101eae46: ;
     t3 = xi_ld32(XI_PTRP(unsigned char *, eax * 4u + (uint32_t)(uintptr_t)(self) + 0x68u));
     pnx_esp = pnx_sp0_src - 0x4u;
     (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0u, 0xeu, t3, 0x80808080u, t3, &pnx_callee_edx), 0u);
-    return;
+    return (uint32_t)(eax);
 L_101eae2f: ;
     eax = 3u;
     goto L_101eae46;

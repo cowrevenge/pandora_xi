@@ -12,7 +12,7 @@ void YmSoundElem_set_master_volume_and_reset(void *self, uint32_t in_edx, uint32
     uint32_t t1;
     uintptr_t t10;
     void *t11;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     void *t4;
     uint32_t t6;
@@ -24,7 +24,7 @@ void YmSoundElem_set_master_volume_and_reset(void *self, uint32_t in_edx, uint32
     *out_eax = t1;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t2 = (YmSoundElem__SetZoneVolume(((void *)(*out_ecx)), 0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+    t2 = (YmSoundElem__SetZoneVolume(((void *)(*out_ecx)), 0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, out_eax, out_ecx, out_edx), (*out_eax));
     t3 = (*out_ecx);
     t4 = ((void *)(*out_edx));
     d5 = xi_fpop(pnx_st, pnx_top);

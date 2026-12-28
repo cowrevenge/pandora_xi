@@ -72,7 +72,7 @@ uintptr_t fn_10323bf7(void *self, uintptr_t arg1, uintptr_t in_ebp, uintptr_t in
         t4 = XI_CALL_AT(-16, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&g_109f8410));
         t5 = (*out_ecx);
         t6 = (*out_edx);
-        *out_eax = (free_lock_1031d016(-32, 0x0u, t5, 0x13u, in_ebp, ebx, edi, t6, in_esi, edi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+        *out_eax = (free_lock_1031d016(-32, 0x0u, t5, 0x13u, in_ebp, ebx, edi, t6, in_esi, edi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
         t7 = (uint32_t)(*out_edx);
         ecx = 0x13u;
         edx = t7;

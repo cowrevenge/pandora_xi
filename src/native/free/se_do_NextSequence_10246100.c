@@ -11,7 +11,7 @@ uint32_t se_do_NextSequence(unsigned char *self, uint32_t arg4, uint32_t arg1, u
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;

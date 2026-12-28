@@ -29,8 +29,8 @@ void screenshot_write_jpeg_alt(uintptr_t param_1, uintptr_t *out_eax, uintptr_t 
             {
                 uVar2 = (XI_AT(-12) JpegScreenshot_WriteWithFileMngA(0u, 0, iVar3, param_1, out_eax, &pnx_callee_ebx, out_edx));
             }
-            *out_eax = ((XI_AT(-4) YkJpeg_YkJpeg_ctor_alt(((uintptr_t *)(*out_ecx)), (*out_eax), &pnx_callee_ecx, out_edx)), 0u);
-            *out_eax = XI_CALL_AT(0, (uintptr_t)c_1002c8b0, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)((uintptr_t *)(*out_ecx)), (uintptr_t)(*out_edx), 1u, (uintptr_t)iVar3);
+            *out_eax = (XI_AT(-4) YkJpeg_YkJpeg_ctor_alt(((uintptr_t *)(*out_ecx)), (*out_eax), &pnx_callee_ecx, out_edx));
+            *out_eax = XI_CALL_AT(0, (uintptr_t)c_1002c8b0, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((uintptr_t *)(*out_ecx)), (uintptr_t)(*out_edx), 1u, (uintptr_t)iVar3);
         }
     }
     *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)uVar2) & 0xffu));

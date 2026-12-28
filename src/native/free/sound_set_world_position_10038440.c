@@ -22,7 +22,7 @@ void sound_set_world_position(uintptr_t arg1, float *arg2, uintptr_t arg3, doubl
         d1 = (double)(*arg2);
         xi_fpush(pnx_st, pnx_top, d1);
         t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
-        (LobbyThread_SendCmd3(arg1, t2, arg3, 0u, 0u, esi, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        (LobbyThread_SendCmd3(arg1, t2, arg3, 0u, 0u, esi, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     return;
 }

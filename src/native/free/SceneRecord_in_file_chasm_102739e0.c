@@ -6,12 +6,12 @@
 #ifdef XI_JUDGE32
 #include "SceneRecord_in_file_chasm_b_10273940.h"
 #ifdef XI_STACK
-#define SceneRecord_in_file_chasm_b(sp, a0, a1, a3, a4) (SceneRecord_in_file_chasm_b)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#define SceneRecord_in_file_chasm_b(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(SceneRecord_in_file_chasm_b)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
 #else
-#define SceneRecord_in_file_chasm_b(sp, a0, a1, a3, a4) (SceneRecord_in_file_chasm_b)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#define SceneRecord_in_file_chasm_b(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(SceneRecord_in_file_chasm_b)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
 #endif
 #else
-extern void SceneRecord_in_file_chasm_b(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+extern uintptr_t SceneRecord_in_file_chasm_b(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define SceneRecord_in_file_chasm_b(sp, ...) (SceneRecord_in_file_chasm_b)(__VA_ARGS__)
 #endif
 /* not converted yet: sqMemFree */
@@ -39,7 +39,7 @@ uint32_t SceneRecord_in_file_chasm(void *self, struct o_102739e0_v2 **arg1, uint
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = *arg1;
-    t2 = (SceneRecord_in_file_chasm_b(-8, (uintptr_t)t1, (*out_edx), out_ecx, out_edx), 0u);
+    t2 = ((uint32_t)SceneRecord_in_file_chasm_b(-8, (uintptr_t)t1, (*out_edx), out_ecx, out_edx));
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;

@@ -301,7 +301,7 @@ E_1016227b:
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
 
-        t26 = (CTkDrawMessageWindow_kaipageDraw(loc_8, loc_4 + 4u, eax, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t26 = CTkDrawMessageWindow_kaipageDraw(loc_8, loc_4 + 4u, eax, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
         t27 = (*out_ecx);
         t28 = (*out_edx);
         eax = t26;

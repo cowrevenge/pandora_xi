@@ -3,7 +3,7 @@
 #include "CTkItemData_ctor_on_static_object_1015d830.h"
 #include "CTkItemData_ctor_1015d890.h"
 
-void CTkItemData_ctor_on_static_object(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkItemData_ctor_on_static_object(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -14,8 +14,7 @@ void CTkItemData_ctor_on_static_object(uint32_t in_eax, uint32_t *out_ecx, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CTkItemData_ctor(0x10621838u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
-    return;
-      return;
+    return (uint32_t)((CTkItemData_ctor(0x10621838u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax));
+      return 0u;
 /* COW_LIFTED END */
 }

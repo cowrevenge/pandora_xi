@@ -7,7 +7,7 @@ void KO_Rid_Draw(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ebp;
     uint32_t ebx;
     uint32_t edx;
@@ -63,7 +63,7 @@ L_10176f36: ;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
-    t2 = (uint32_t)(uintptr_t)((KO_RectData_Draw(ebp, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), esi, t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), eax, ebp, edx), 0u));
+    t2 = (uint32_t)(uintptr_t)(KO_RectData_Draw(ebp, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), esi, t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), eax, ebp, edx));
     t3 = (*out_edx);
     xi_st32(self + (48), (uint32_t)(t2));
     *out_edx = t3;

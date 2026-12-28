@@ -31,16 +31,16 @@ void menu_shape_sheet_add(struct o_10120290_0 *self, uintptr_t arg1, uint32_t in
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_10003710_v50 *eax;
+    struct o_10003710_v53 *eax;
     uint32_t edx;
     void *esi;
-    struct o_10003710_v50 *t1;
+    struct o_10003710_v53 *t1;
     uint32_t t2;
     void *t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    t1 = ((struct o_10003710_v50 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(0x40u), out_eax, &pnx_callee_ecx, out_edx)));
+    t1 = ((struct o_10003710_v53 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(0x40u), out_eax, &pnx_callee_ecx, out_edx)));
     t2 = (uint32_t)(*out_edx);
     if (t1 != 0)
     {
@@ -48,7 +48,7 @@ void menu_shape_sheet_add(struct o_10120290_0 *self, uintptr_t arg1, uint32_t in
         edx = t2;
         *out_eax = (uintptr_t)eax;
         *out_edx = edx;
-        t3 = (menu_shape_sheet_add_step_ClearWords((uintptr_t)eax, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (void *)0);
+        t3 = (menu_shape_sheet_add_step_ClearWords((uintptr_t)eax, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((void *)(*out_eax)));
         t4 = (uint32_t)(*out_edx);
         if (t3 != 0)
         {

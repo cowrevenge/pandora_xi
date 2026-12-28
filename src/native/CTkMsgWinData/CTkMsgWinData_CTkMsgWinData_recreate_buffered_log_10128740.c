@@ -69,7 +69,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x168u);
     *out_edx = (uint16_t)arg5;
     t6 = (self->field_0x64044);
     pnx_esp = pnx_sp0_src - 0x158u;
-    t7 = (FsBufferedLog_dtor(0u, XI_CAST(unsigned char *, t6), t4, in_af, in_cf, in_df, in_ebp, in_ebx, edi, (*out_edx), esi, in_of, in_pf, in_sf, in_zf, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t7 = (FsBufferedLog_dtor(0u, XI_CAST(unsigned char *, t6), t4, in_af, in_cf, in_df, in_ebp, in_ebx, edi, (*out_edx), esi, in_of, in_pf, in_sf, in_zf, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     xi_st32(pnx_sp0 + (-288), (uint32_t)(t4));

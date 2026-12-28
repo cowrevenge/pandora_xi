@@ -5,13 +5,13 @@
 #include "XiActor_GetNext_10085270.h"
 #include "XiAtelBuff_dtor_1008a7b0.h"
 
-void XiModelActor_fn_100c3e70(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiModelActor_fn_100c3e70(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
@@ -41,7 +41,7 @@ L_100c3e7e: ;
         edx = t4;
         goto L_100c3e7e;
     }
-    return;
+    return (uint32_t)(eax);
 L_100c3e8f: ;
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (112)) != 0u)
     {
@@ -56,5 +56,5 @@ L_100c3e8f: ;
         xi_st32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)t5 * 4u), (uint32_t)(0u));
     }
 L_100c3ebd: ;
-    return;
+    return (uint32_t)(eax);
 }

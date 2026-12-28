@@ -2,12 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "dbg_draw_1016c060.h"
 
-void dbg_draw(uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t dbg_draw(uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d14;
     double d2;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -111,7 +111,7 @@ L_1016c0a7: ;
     t20 = xi_ld32(pnx_sp0 + (-4));
     xi_st32(XI_PTR(unsigned char *, arg1) + (56), (uint32_t)(t19));
     xi_st32(XI_PTR(unsigned char *, arg1) + (60), (uint32_t)(t20));
-    return;
+    return (uint32_t)(eax);
 L_1016c083: ;
     ebx = loc_44;
     goto L_1016c087;

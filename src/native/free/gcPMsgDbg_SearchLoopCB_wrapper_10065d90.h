@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void gcPMsgDbg_SearchLoopCB_wrapper(struct o_10065d90_0 *self, struct o_10003710_v50 *arg1, uint32_t arg2, uintptr_t *out_edx);
+uint32_t gcPMsgDbg_SearchLoopCB_wrapper(struct o_10065d90_0 *self, struct o_10003710_v53 *arg1, uint32_t arg2, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define gcPMsgDbg_SearchLoopCB_wrapper(a0, a1, a2, a3, a4) gcPMsgDbg_SearchLoopCB_wrapper((struct o_10065d90_0 *)(uintptr_t)(a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4))
+#define gcPMsgDbg_SearchLoopCB_wrapper(a0, a1, a2, a3, a4) gcPMsgDbg_SearchLoopCB_wrapper((struct o_10065d90_0 *)(uintptr_t)(a0), (struct o_10003710_v53 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4))
 #endif

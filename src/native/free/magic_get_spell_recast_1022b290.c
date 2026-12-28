@@ -11,10 +11,10 @@
 #else
 extern void NetCellFont_FindTimerKind10(uintptr_t *);
 #endif
-void magic_get_spell_recast(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t magic_get_spell_recast(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
@@ -70,11 +70,11 @@ L_1022b296:;
     }
     (KaMenuMagicCancelCallBack(0x3cu), 0u);
     g_10667a88 = (uint32_t)esi;
-    return;
+    return eax;
 L_1022b2df:;
     g_10667a88 = 0u;
 L_1022b2e9:;
-    return;
+    return eax;
 }
 
 #undef NetCellFont_FindTimerKind10

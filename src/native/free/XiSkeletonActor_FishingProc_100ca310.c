@@ -184,7 +184,7 @@ E_100ca321:
             ecx = xi_ld32(XI_PTR(unsigned char *, ebx) + (112));
 E_100ca32c:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-            t1 = (Acter_GetPartnerIfKind(ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t1 = (Acter_GetPartnerIfKind(ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t2 = (*out_edx);
             if (t1 == 0u)
             {

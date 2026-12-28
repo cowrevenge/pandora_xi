@@ -12,8 +12,8 @@ uint32_t KaMenuMagicSortSubB_do_get_entry(uint32_t pnx_entry, uint32_t arg5, uin
     uint32_t pnx_esp = pnx_sp0_src - 0xacu;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t2;
@@ -59,7 +59,7 @@ E_101dfd7e:
             t1 = (XI_GLOBAL(uint32_t, 0x106631e8u));
             t2 = (XI_GLOBAL(uint32_t, 0x10667a74u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x84u);
-            t3 = (CTkMenuResource_get_entry(t1, arg5 - 0x200u, in_ebp, 0u, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t3 = (CTkMenuResource_get_entry(t1, arg5 - 0x200u, in_ebp, 0u, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t4 = (*out_ecx);
             if (t3 == 0u)
             {

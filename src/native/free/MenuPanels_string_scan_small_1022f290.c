@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "MenuPanels_string_scan_small_1022f290.h"
 
-uint32_t MenuPanels_string_scan_small(struct o_10003710_v50 *arg1, uint32_t in_df, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t MenuPanels_string_scan_small(struct o_10003710_v53 *arg1, uint32_t in_df, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t af;
     uint32_t cf;
@@ -73,4 +73,4 @@ L_1022f2c6:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_string_scan_small(a0, a1, a2, a3) MenuPanels_string_scan_small((struct o_10003710_v50 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define MenuPanels_string_scan_small(a0, a1, a2, a3) MenuPanels_string_scan_small((struct o_10003710_v53 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))

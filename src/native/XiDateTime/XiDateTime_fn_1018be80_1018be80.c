@@ -3,7 +3,7 @@
 #include "XiDateTime_fn_1018be80_1018be80.h"
 #include "Time_Normalize_1018bc40.h"
 
-void XiDateTime_fn_1018be80(struct XiDateTime *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t XiDateTime_fn_1018be80(struct XiDateTime *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 int64_t q1;
@@ -16,6 +16,6 @@ int64_t q1;
     t4 = arg_0x4;
     arg_0x4 = (uint32_t)(t3);
     *out_edx = t3;
-    Time_Normalize(XI_CAST(unsigned char *, t3), (uint32_t)(uintptr_t)(self), t4, t3, (uint32_t *)(uintptr_t)(out_edx)); return;
-    return;
+    return (uint32_t)(Time_Normalize(XI_CAST(unsigned char *, t3), (uint32_t)(uintptr_t)(self), t4, t3, (uint32_t *)(uintptr_t)(out_edx)));
+    return 0u;
 }

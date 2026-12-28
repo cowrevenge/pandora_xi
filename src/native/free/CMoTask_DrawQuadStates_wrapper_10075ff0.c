@@ -20,11 +20,11 @@ uintptr_t CMoTask_DrawQuadStates_wrapper(struct o_10025860_0 **self, uint32_t ar
 #ifdef XI_STACK
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_101f7300_v2 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_100764c0_v11 *)(uintptr_t)(xi_my + (-16)))
 #else
     uintptr_t l_18;
     uint32_t l_14;
-    struct o_101f7300_v2 l_10;
+    struct o_100764c0_v11 l_10;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
     double pnx_callee_st = 0.0;

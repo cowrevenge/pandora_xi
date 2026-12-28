@@ -14,7 +14,7 @@ uint32_t TextInputFiles_do_wcsstr(unsigned char *self, uint32_t arg4, uint32_t a
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t esi;
     uint32_t loc_14;
     uint32_t loc_18;

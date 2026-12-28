@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "D3DX_prescan_quantize_103069e5.h"
 
-void D3DX_prescan_quantize(uint32_t arg4, struct o_100e5e80_8 **arg2, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_edx)
+uintptr_t D3DX_prescan_quantize(uint32_t arg4, struct o_100e5e80_8 **arg2, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ebx;
     uintptr_t ecx;
     uint32_t edi;
@@ -63,8 +63,8 @@ L_10306a01:;
     }
 L_10306a4c:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_prescan_quantize(a0, a1, a2, a3, a4, a5) D3DX_prescan_quantize((a0), (struct o_100e5e80_8 **)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define D3DX_prescan_quantize(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)D3DX_prescan_quantize((a0), (struct o_100e5e80_8 **)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

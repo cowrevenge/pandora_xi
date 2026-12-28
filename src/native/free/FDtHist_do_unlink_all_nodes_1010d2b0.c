@@ -15,7 +15,7 @@
 extern void FDtHist_unlink_all_nodes(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FDtHist_unlink_all_nodes(sp, ...) (FDtHist_unlink_all_nodes)(__VA_ARGS__)
 #endif
-void FDtHist_do_unlink_all_nodes(struct o_1010d2b0_0 *self, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
+uintptr_t FDtHist_do_unlink_all_nodes(struct o_1010d2b0_0 *self, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -23,7 +23,7 @@ void FDtHist_do_unlink_all_nodes(struct o_1010d2b0_0 *self, uintptr_t in_ebp, ui
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     struct o_1010d2b0_v4 *ecx;
     uintptr_t edi;
     uintptr_t edx;
@@ -31,7 +31,7 @@ void FDtHist_do_unlink_all_nodes(struct o_1010d2b0_0 *self, uintptr_t in_ebp, ui
     uintptr_t t1;
     uintptr_t t2;
     struct x_menu_lnowin *t3;
-    uintptr_t t4;
+    uint32_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -113,7 +113,7 @@ L_1010d2d4:;
             }
             *out_edi = edi;
             *out_ebp = (uintptr_t)self;
-            t4 = (FDtHist_unlink_all_nodes(-20, 0x0u, (uintptr_t)((struct o_1010d2b0_v33 *)esi), eax, in_ebp, in_ebx, edi, edx, (uintptr_t)((struct o_1010d2b0_v33 *)esi), in_ebp, edi, (uintptr_t)((struct o_1010d2b0_v33 *)esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+            t4 = (FDtHist_unlink_all_nodes(-20, 0x0u, (uintptr_t)((struct o_1010d2b0_v33 *)esi), eax, in_ebp, in_ebx, edi, edx, (uintptr_t)((struct o_1010d2b0_v33 *)esi), in_ebp, edi, (uintptr_t)((struct o_1010d2b0_v33 *)esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
             t5 = (*out_ecx);
             t6 = (*out_edx);
             *out_edx = t6;
@@ -129,10 +129,10 @@ L_1010d33e:;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef FDtHist_unlink_all_nodes
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtHist_do_unlink_all_nodes(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a4) FDtHist_do_unlink_all_nodes((struct o_1010d2b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define FDtHist_do_unlink_all_nodes(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a4) FDtHist_do_unlink_all_nodes((struct o_1010d2b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

@@ -149,7 +149,7 @@ E_100e8072:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x0u;
-        t19 = (NetCellFont_InitEntry(eax, loc_c, loc_8, 0x100e8090u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t19 = (NetCellFont_InitEntry(eax, loc_c, loc_8, 0x100e8090u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t20 = (*out_edx);
         eax = t19;
         edx = t20;

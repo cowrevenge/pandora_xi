@@ -1027,7 +1027,7 @@ E_10076fc6:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
 
-    t71 = (CommandCalcCancelCallBack(0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t71 = (CommandCalcCancelCallBack(0u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t72 = (*out_edx);
     eax = t71;
     edx = t72;

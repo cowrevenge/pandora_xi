@@ -18,7 +18,7 @@ void CTkDrawMessageWindow_fn_10161d60(struct CTkDrawMessageWindow *self, uint32_
 double d10;
     double d14;
     uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t edx;
     uint32_t t1;
     uint32_t t11;
@@ -42,7 +42,7 @@ double d10;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
-    t1 = (CTkDrawMessageWindow_fn_10162510(XI_PTRP(struct CTkDrawMessageWindow *, self), in_eax, ebp, in_ebx, in_edi, in_edx, in_esi, 0u, (pnx_esp - 0x4u)), 0u);
+    t1 = CTkDrawMessageWindow_fn_10162510(XI_PTRP(struct CTkDrawMessageWindow *, self), in_eax, ebp, in_ebx, in_edi, in_edx, in_esi, 0u, (pnx_esp - 0x4u));
     t2 = (*out_edx);
     if ((int8_t)(uintptr_t)(self->field_0x31) <= 0)
     {

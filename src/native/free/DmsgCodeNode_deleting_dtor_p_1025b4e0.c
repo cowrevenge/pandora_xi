@@ -20,7 +20,7 @@ uintptr_t DmsgCodeNode_deleting_dtor_p(struct o_10259e50_0 *self, uint32_t arg1,
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;

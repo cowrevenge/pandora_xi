@@ -74,42 +74,42 @@ void SynthFavoriteToggleMenu_update_cursor_help_inner_step_inner_step(struct o_1
         ebx = (in_ebx & 0xffffff00u) | 1u;
         edi = 3u;
     L_101e23a7:;
-        if (((struct o_101e2320_v32 *)ecx)->f_0_2 != 0u)
+        if (((struct o_100b3720_v0 *)ecx)->f_0_2 != 0u)
         {
-            if (((struct o_101e2320_v32 *)ecx)[-1].f_0_2 != 0u)
+            if (((struct o_100b3720_v0 *)ecx)[-1].f_0_2 != 0u)
             {
-                if (((struct o_101e2320_v32 *)ecx)[1].f_0_1 != 0u)
+                if (((struct o_100b3720_v0 *)ecx)[1].f_0_1 != 0u)
                 {
                     if (((int32_t)edi) < 10)
                     {
-                        eax = (uintptr_t)((((struct o_101e2320_v32 *)ecx) + (4)));
+                        eax = (uintptr_t)((((struct o_100b3720_v0 *)ecx) + (4)));
                         esi = 0xau - (uint32_t)edi;
                     L_101e23c8:;
-                        if (((struct o_101e2320_v32 *)ecx)->f_0_2 != ((struct o_101e2320_v32 *)eax)[-1].f_0_2)
+                        if (((struct o_100b3720_v0 *)ecx)->f_0_2 != ((struct o_100b3720_v0 *)eax)[-1].f_0_2)
                         {
-                            ebx = (ebx & 0xffff0000u) | ((struct o_101e2320_v32 *)ecx)->f_0_2;
+                            ebx = (ebx & 0xffff0000u) | ((struct o_100b3720_v0 *)ecx)->f_0_2;
                         }
                         else
                         {
-                            ebx = (ebx & 0xffff0000u) | ((struct o_101e2320_v32 *)ecx)->f_0_2;
-                            if (((struct o_101e2320_v32 *)ecx)[-1].f_0_2 != ((struct o_101e2320_v32 *)eax)[-2].f_0_2)
+                            ebx = (ebx & 0xffff0000u) | ((struct o_100b3720_v0 *)ecx)->f_0_2;
+                            if (((struct o_100b3720_v0 *)ecx)[-1].f_0_2 != ((struct o_100b3720_v0 *)eax)[-2].f_0_2)
                             {
-                                ebx = (ebx & 0xffff0000u) | ((struct o_101e2320_v32 *)ecx)[-1].f_0_2;
+                                ebx = (ebx & 0xffff0000u) | ((struct o_100b3720_v0 *)ecx)[-1].f_0_2;
                             }
                             else
                             {
-                                ebx = (ebx & 0xffff0000u) | ((struct o_101e2320_v32 *)ecx)[-1].f_0_2;
-                                t5 = ((struct o_101e2320_v32 *)eax)->f_0_1;
-                                ((struct o_101e2320_v32 *)ecx)[1].f_0_1 = (uint8_t)((uint8_t)(t5 + ((struct o_101e2320_v32 *)ecx)[1].f_0_1));
-                                ((struct o_101e2320_v32 *)eax)[-1].f_0_2 = (uint16_t)0u;
-                                ((struct o_101e2320_v32 *)eax)[-2].f_0_2 = (uint16_t)0u;
-                                ((struct o_101e2320_v32 *)eax)->f_0_1 = (uint8_t)0u;
+                                ebx = (ebx & 0xffff0000u) | ((struct o_100b3720_v0 *)ecx)[-1].f_0_2;
+                                t5 = ((struct o_100b3720_v0 *)eax)->f_0_1;
+                                ((struct o_100b3720_v0 *)ecx)[1].f_0_1 = (uint8_t)((uint8_t)(t5 + ((struct o_100b3720_v0 *)ecx)[1].f_0_1));
+                                ((struct o_100b3720_v0 *)eax)[-1].f_0_2 = (uint16_t)0u;
+                                ((struct o_100b3720_v0 *)eax)[-2].f_0_2 = (uint16_t)0u;
+                                ((struct o_100b3720_v0 *)eax)->f_0_1 = (uint8_t)0u;
                                 ebx = (ebx & 0xffffff00u) | t5;
                             }
                         }
                         if (esi != 1u)
                         {
-                            eax = (uintptr_t)((((struct o_101e2320_v32 *)eax) + (3)));
+                            eax = (uintptr_t)((((struct o_100b3720_v0 *)eax) + (3)));
                             esi = esi - 1u;
                             goto L_101e23c8;
                         }
@@ -120,7 +120,7 @@ void SynthFavoriteToggleMenu_update_cursor_help_inner_step_inner_step(struct o_1
         if (((int32_t)edi) < 9)
         {
             eax = edi;
-            ecx = (uintptr_t)((((struct o_101e2320_v32 *)ecx) + (3)));
+            ecx = (uintptr_t)((((struct o_100b3720_v0 *)ecx) + (3)));
             edi = (uint32_t)edi + 1u;
             goto L_101e23a7;
         }

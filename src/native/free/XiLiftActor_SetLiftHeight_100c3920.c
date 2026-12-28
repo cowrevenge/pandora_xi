@@ -27,7 +27,7 @@ void XiLiftActor_SetLiftHeight(struct o_100c3920_0 *self, uintptr_t arg1, uint32
     uintptr_t esi;
     uint32_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
     uint32_t t6;

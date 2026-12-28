@@ -12,8 +12,8 @@ extern void FsPhraseConstructor_resolveHistory(uintptr_t, uintptr_t, uintptr_t, 
 void FsTextInput_onFinish(struct o_101b6e40_0 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t eax;
-    uint32_t edx;
+    uintptr_t eax = in_eax;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

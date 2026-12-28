@@ -14,7 +14,7 @@
 extern void menu_query_fn_1014def0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define menu_query_fn_1014def0(sp, ...) (menu_query_fn_1014def0)(__VA_ARGS__)
 #endif
-void CTkMenuMng_reset_gmtell_choices(struct o_1014e1c0_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CTkMenuMng_reset_gmtell_choices(struct o_1014e1c0_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -22,12 +22,11 @@ void CTkMenuMng_reset_gmtell_choices(struct o_1014e1c0_0 *param_1, uintptr_t in_
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     param_1->f_548 = (uint16_t)0xffff;
-    (menu_query_fn_1014def0(0, (*out_ecx), 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (uint32_t)pnx_callee_eax);
-    return;
-    return;
+    return (menu_query_fn_1014def0(0, (*out_ecx), 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+    return 0u;
 }
 
 #undef menu_query_fn_1014def0
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuMng_reset_gmtell_choices(a0, a1, a2, a3, a4) (XI_SP(a2) CTkMenuMng_reset_gmtell_choices((struct o_1014e1c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define CTkMenuMng_reset_gmtell_choices(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) CTkMenuMng_reset_gmtell_choices((struct o_1014e1c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

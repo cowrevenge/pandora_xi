@@ -17,9 +17,9 @@ uint32_t game_do_std_Xran_b(uint32_t pnx_entry, unsigned char *self, uint32_t ar
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -140,7 +140,7 @@ E_10256cb5:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t11 = (uint32_t)(uintptr_t)((std_do_std_Xran_shared_step((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t11 = (uint32_t)(uintptr_t)((std_do_std_Xran_shared_step((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t12 = (*out_edx);
         eax = t11;
         edx = t12;

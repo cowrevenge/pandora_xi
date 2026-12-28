@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "ykGetMessageTypeID_101fe540.h"
 
-uint32_t ykGetMessageTypeID(uintptr_t self, uintptr_t arg1, uintptr_t in_eax)
+uintptr_t ykGetMessageTypeID(uintptr_t self, uintptr_t arg1, uintptr_t in_eax)
 {
     uint32_t ecx;
     if (((int8_t)((struct o_101fe540_0 *)self)->f_11) >= 0)
@@ -23,4 +23,4 @@ L_101fe564:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ykGetMessageTypeID(a0, a1, a2) ykGetMessageTypeID((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))
+#define ykGetMessageTypeID(a0, a1, a2) ((uint32_t)(uintptr_t)ykGetMessageTypeID((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

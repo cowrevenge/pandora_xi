@@ -23,10 +23,10 @@ void CIwNameMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_df, uint32_t i
     uint32_t pnx_esp = pnx_sp0_src - 0x138u;
 unsigned af;
     unsigned cf;
-    uint32_t eax;
+    uint32_t eax = (*out_eax);
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_114;
     uint32_t loc_118;

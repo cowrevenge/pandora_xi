@@ -38,14 +38,14 @@ uintptr_t sqmdParseTextureTag_step_sqimImageNew(void *self, uintptr_t arg1, uint
     uint32_t pnx_callee_top = 0u;
     uint32_t eax;
     uintptr_t ebx;
-    uint32_t edx;
-    uintptr_t esi;
-    struct o_10298dc0_v6 *t1;
+    uintptr_t edx = in_edx;
+    uintptr_t esi = in_esi;
+    struct o_10298dc0_v8 *t1;
     uintptr_t t10;
     uint32_t t11;
     void *t2;
     uint32_t t3;
-    struct o_10298dc0_v15 *t4;
+    struct o_10298dc0_v17 *t4;
     uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
@@ -53,12 +53,12 @@ uintptr_t sqmdParseTextureTag_step_sqimImageNew(void *self, uintptr_t arg1, uint
     uint32_t t9;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (sqimImageNew(-4, 0u, ebx, 0u, esi, out_eax, out_ecx, out_edx), ((struct o_10298dc0_v6 *)(*out_eax)));
+    t1 = (sqimImageNew(-4, 0u, ebx, 0u, esi, out_eax, out_ecx, out_edx), ((struct o_10298dc0_v8 *)(*out_eax)));
     t2 = ((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     *out_ecx = (uintptr_t)t2;
     *out_edx = t3;
-    t4 = ((XI_AT(-4) sqrdTextureNew(0u, ebx, 0u, esi, out_eax, out_ecx, out_edx)), ((struct o_10298dc0_v15 *)(*out_eax)));
+    t4 = ((XI_AT(-4) sqrdTextureNew(0u, ebx, 0u, esi, out_eax, out_ecx, out_edx)), ((struct o_10298dc0_v17 *)(*out_eax)));
     t5 = (uintptr_t)((void *)(*out_ecx));
     t6 = (uint32_t)(*out_edx);
     *out_eax = arg2;
@@ -80,16 +80,16 @@ uintptr_t sqmdParseTextureTag_step_sqimImageNew(void *self, uintptr_t arg1, uint
         edx = t8;
         ebx = (uintptr_t)t4;
         esi = (uintptr_t)t1;
-        t9 = (uint32_t)((struct o_10298dc0_v6 *)esi)->f_28;
-        *out_esi = (uintptr_t)((struct o_10298dc0_v6 *)esi);
+        t9 = (uint32_t)((struct o_10298dc0_v8 *)esi)->f_28;
+        *out_esi = (uintptr_t)((struct o_10298dc0_v8 *)esi);
         *out_eax = eax;
         t10 = XI_CALL_AT(-12, (uintptr_t)c_10281850, 0x2u, (uintptr_t)0u, (uintptr_t)t9, (uintptr_t)0u, 5u, (uintptr_t)arg1, (uintptr_t)arg1, (uintptr_t)1u, (uintptr_t)t9, (uintptr_t)0u);
-        ((struct o_10298dc0_v15 *)ebx)->f_14 = t10;
+        ((struct o_10298dc0_v17 *)ebx)->f_14 = t10;
     }
-    t11 = (((struct o_10298dc0_v65 *)ebx)->f_20 & 0xffffff00u) | ((uint8_t)(((struct o_10298dc0_v65 *)ebx)->f_20 | 2u));
-    ((struct o_10298dc0_v65 *)ebx)->f_20 = t11;
+    t11 = (((struct o_10298dc0_v67 *)ebx)->f_20 & 0xffffff00u) | ((uint8_t)(((struct o_10298dc0_v67 *)ebx)->f_20 | 2u));
+    ((struct o_10298dc0_v67 *)ebx)->f_20 = t11;
     *out_esi = in_esi;
-    return (uintptr_t)((struct o_10298dc0_v65 *)ebx);
+    return (uintptr_t)((struct o_10298dc0_v67 *)ebx);
     return eax;
 }
 

@@ -19,14 +19,14 @@ L_100b3842:;
     eax = 0u;
     edx = (uintptr_t)(&self->a_24[0].f_16);
 L_100b3848:;
-    if ((uint32_t)((int8_t)((struct o_100b3830_v4 *)edx)->f_0) == arg1)
+    if ((uint32_t)((int8_t)((struct o_100b36d0_v1 *)edx)->f_0) == arg1)
     {
         goto L_100b385f;
     }
     if (((int32_t)(eax + 1u)) < 16)
     {
         eax = eax + 1u;
-        edx = (uintptr_t)((((struct o_100b3830_v4 *)edx) + (1)));
+        edx = (uintptr_t)((((struct o_100b36d0_v1 *)edx) + (1)));
         goto L_100b3848;
     }
     return 0u;

@@ -20,7 +20,7 @@ void free_ioterm_1031f384(void *self, uint32_t in_edi, uintptr_t in_edx, uint32_
     uintptr_t eax;
     uintptr_t ebx;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;
@@ -63,7 +63,7 @@ L_1031f38c:;
             eax = (*((uintptr_t *)esi)) + 0x480u;
         }
         t3 = *((uintptr_t *)esi);
-        *out_eax = (fn_10312eed(-28, ecx, t3, 0u, ebx, edi, edx, (uintptr_t)((uintptr_t *)esi), 0u, out_eax, out_ecx, out_edx), 0u);
+        *out_eax = (fn_10312eed(-28, ecx, t3, 0u, ebx, edi, edx, (uintptr_t)((uintptr_t *)esi), 0u, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
         t4 = (uint32_t)(*out_edx);
         *((uintptr_t *)esi) = 0u;
         ecx = t3;

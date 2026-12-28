@@ -44,7 +44,7 @@ void png_set_text(uint32_t pnx_entry, void *self, uint32_t arg4, uintptr_t arg1,
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     switch (pnx_entry)
     {
@@ -81,7 +81,7 @@ E_102c868d:;
         edx = t3;
     E_102c86a8:;
         *out_eax = eax;
-        t4 = (png_error(-16, 0x0u, arg1, (uintptr_t)(&g_103c9988), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, arg1, (uintptr_t)(&g_103c9988), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), 0u);
+        t4 = (png_error(-16, 0x0u, arg1, (uintptr_t)(&g_103c9988), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, arg1, (uintptr_t)(&g_103c9988), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
         t5 = (*out_edx);
         eax = t4;
         edx = t5;

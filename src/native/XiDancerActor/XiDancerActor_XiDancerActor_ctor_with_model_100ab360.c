@@ -38,7 +38,7 @@ void XiDancerActor_XiDancerActor_ctor_with_model(uint32_t param_1, uint32_t para
         uVar2 = (XiActor_CXiActor_Construct(this_00, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
       }
       xi_st32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(iVar3)), (uint32_t)(uVar2));
-      *out_eax = (XiDancerActor_CXiDancerActor_InitBind(XI_CAST(struct XiDancerActor *, param_1), param_2, param_3, param_4, iVar3, iVar3, out_edx), 0u);
+      *out_eax = XiDancerActor_CXiDancerActor_InitBind(XI_CAST(struct XiDancerActor *, param_1), param_2, param_3, param_4, iVar3, iVar3, out_edx);
       iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (112));
       if (iVar1 != 0) {
         xi_st8(XI_PTR(unsigned char *, iVar1) + (238), (uint8_t)((uint8_t)param_5));

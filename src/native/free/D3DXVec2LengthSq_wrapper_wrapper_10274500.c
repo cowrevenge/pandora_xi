@@ -3,13 +3,13 @@
 #include "D3DXVec2LengthSq_wrapper_wrapper_10274500.h"
 #include "D3DXVec2LengthSq_wrapper_10274480.h"
 
-void D3DXVec2LengthSq_wrapper_wrapper(struct o_10026f50_0 *arg1, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t D3DXVec2LengthSq_wrapper_wrapper(struct o_10026f50_0 *arg1, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d4;
     double d5;
     double d6;
     double d7;
-    uint32_t eax;
+    uint32_t eax = 0u;
     struct o_10026f50_0 *ecx;
     uint32_t edx;
     uint32_t t1;
@@ -42,7 +42,7 @@ void D3DXVec2LengthSq_wrapper_wrapper(struct o_10026f50_0 *arg1, uint32_t in_edx
     }
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -4,11 +4,11 @@
 #include "XiZone_XiZone_GetAmbient_1018b9e0.h"
 #include "XiZone_XiZone_GetFog_1018ba20.h"
 
-void YmElem_fn_10046380(uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YmElem_fn_10046380(uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     uint32_t loc_8;
@@ -102,11 +102,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
     t4 = xi_ld32(pnx_sp0 + (-8));
     XI_GLOBAL(uint32_t, 0x1047bbd8u) = (uint32_t)(t4);
 ;
-    return;
+    return (uint32_t)(eax);
 L_100464b2: ;
     xi_st8(pnx_sp0 + (-5), (uint8_t)((uint8_t)((uint8_t)xi_ld32(pnx_sp0 + (-5)) * 2u)));
     t5 = xi_ld32(pnx_sp0 + (-8));
     XI_GLOBAL(uint32_t, 0x1047bbd8u) = (uint32_t)(t5);
 ;
-    return;
+    return (uint32_t)(eax);
 }

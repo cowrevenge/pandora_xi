@@ -9,7 +9,7 @@ uintptr_t CBaseMediaFilter_ctor(struct o_10260d80_0 *self, struct o_1000f790_1 *
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    (CUnknown_ctor((struct o_10018e50_0 *)self, arg1, arg2, 0u, 0u, 0u, &pnx_callee_eax), pnx_callee_eax);
+    (CUnknown_ctor((struct o_1001abf0_0 *)self, arg1, arg2, 0u, 0u, 0u, &pnx_callee_eax), pnx_callee_eax);
     self->f_10 = 0u;
     self->f_14 = 0u;
     self->f_18 = 0u;

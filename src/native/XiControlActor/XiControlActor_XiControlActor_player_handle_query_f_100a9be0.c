@@ -18,7 +18,7 @@ uint32_t XiControlActor_XiControlActor_player_handle_query_f(uint32_t arg1, uint
 {
     XI_ENTER
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     struct o_100a9be0_t3 *t3;

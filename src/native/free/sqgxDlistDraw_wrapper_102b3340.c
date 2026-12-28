@@ -46,7 +46,7 @@ E_102b3340:;
     E_102b334b:;
         *out_eax = (uintptr_t)((struct o_10003710_t3 *)eax);
         *out_edx = in_edx;
-        t1 = (sqgxDlistDraw(-8, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((struct o_10003710_t3 *)eax), (uintptr_t)((struct o_10003710_t3 *)eax), out_eax, out_ecx, out_edx), 0u);
+        t1 = (sqgxDlistDraw(-8, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((struct o_10003710_t3 *)eax), (uintptr_t)((struct o_10003710_t3 *)eax), out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
         t2 = (uint32_t)(*out_edx);
         eax = t1;
         edx = t2;

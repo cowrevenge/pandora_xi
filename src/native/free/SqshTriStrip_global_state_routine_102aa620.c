@@ -28,7 +28,7 @@ void SqshTriStrip_global_state_routine(uintptr_t arg_0x4, uintptr_t arg_0x8, uin
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    struct o_1001e380_0 *t7;
+    struct o_102aa620_v15 *t7;
     uintptr_t t8;
     if (((struct o_101db9e0_v12 *)arg_0x10) == 0)
     {

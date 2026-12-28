@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "CBaseList_Reverse_1026a0f0.h"
 
-void CBaseList_Reverse(struct o_1026a0f0_0 *self, uintptr_t *out_edx)
+uintptr_t CBaseList_Reverse(struct o_1026a0f0_0 *self, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     struct o_1026a0f0_t3 *t1;
     struct o_1026a0f0_v0 *t2;
     struct o_1026a0f0_t3 *t3;
@@ -26,8 +26,8 @@ void CBaseList_Reverse(struct o_1026a0f0_0 *self, uintptr_t *out_edx)
     self->f_0 = (struct o_1026a0f0_t3 *)t2;
     self->f_4 = (struct o_1026a0f0_v0 *)t3;
     *out_edx = (uintptr_t)t2;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseList_Reverse(a0, a1) CBaseList_Reverse((struct o_1026a0f0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define CBaseList_Reverse(a0, a1) ((uint32_t)(uintptr_t)CBaseList_Reverse((struct o_1026a0f0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

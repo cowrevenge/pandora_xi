@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Mdl_global_state_small_n_102703b0.h"
 
-void Mdl_global_state_small_n(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t *out_edx)
+uint32_t Mdl_global_state_small_n(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t *out_edx)
 {
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t t1;
     uint32_t t2;
 
@@ -20,5 +20,5 @@ uint32_t eax;
         eax = t2;
     }
     *out_edx = arg2;
-    return;
+    return (uint32_t)(eax);
 }

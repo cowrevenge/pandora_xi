@@ -19,7 +19,7 @@ void FsCSKButtons_OnRecvRequest(unsigned char *self, uint32_t in_ebx, uint32_t i
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;

@@ -21,14 +21,14 @@ uintptr_t CMoTask_do_DrawQuadDynVB(struct o_10025860_0 **self, uint32_t arg4, ui
 #define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_101f7300_v2 *)(uintptr_t)(xi_my + (-32)))
-#define l_10 (*(struct o_101f7300_v2 *)(uintptr_t)(xi_my + (-16)))
+#define l_20 (*(struct o_100764c0_v11 *)(uintptr_t)(xi_my + (-32)))
+#define l_10 (*(struct o_100764c0_v11 *)(uintptr_t)(xi_my + (-16)))
 #else
     uintptr_t l_2c;
     uintptr_t l_28;
     uint32_t l_24;
-    struct o_101f7300_v2 l_20;
-    struct o_101f7300_v2 l_10;
+    struct o_100764c0_v11 l_20;
+    struct o_100764c0_v11 l_10;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
     double pnx_callee_st = 0.0;

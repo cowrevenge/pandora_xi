@@ -27,9 +27,9 @@ void sqimImageTIFFRead_in_file_sqimImageTIFF(void *self, uintptr_t in_edi, uintp
     uint32_t eax;
     uintptr_t ebx;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uint32_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t loc_4;
     uint32_t loc_8;
     uintptr_t t1;

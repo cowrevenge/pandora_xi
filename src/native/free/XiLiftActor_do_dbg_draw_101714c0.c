@@ -6,12 +6,12 @@
 #ifdef XI_JUDGE32
 #include "dbg_draw_1016c060.h"
 #ifdef XI_STACK
-#define dbg_draw(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10) (dbg_draw)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a7), (a8), (a9), (a10))
+#define dbg_draw(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10) ((uintptr_t)(uint32_t)(dbg_draw)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a7), (a8), (a9), (a10)))
 #else
-#define dbg_draw(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10) (dbg_draw)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a7), (a8), (a9), (a10))
+#define dbg_draw(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10) ((uintptr_t)(uint32_t)(dbg_draw)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a7), (a8), (a9), (a10)))
 #endif
 #else
-extern void dbg_draw(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t);
+extern uintptr_t dbg_draw(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t);
 #define dbg_draw(sp, ...) (dbg_draw)(__VA_ARGS__)
 #endif
 void XiLiftActor_do_dbg_draw(struct o_101714c0_0 *self, uintptr_t arg1, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
@@ -53,7 +53,7 @@ void XiLiftActor_do_dbg_draw(struct o_101714c0_0 *self, uintptr_t arg1, uintptr_
 #define l_4c (*(uint32_t *)(uintptr_t)(xi_my + (-76)))
 #define l_48 (*(uint32_t *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_n8735 *)(uintptr_t)(xi_my + (-64)))
+#define l_40 (*(struct o_n8786 *)(uintptr_t)(xi_my + (-64)))
 #else
     uintptr_t l_cc;
     uintptr_t l_c8;
@@ -90,7 +90,7 @@ void XiLiftActor_do_dbg_draw(struct o_101714c0_0 *self, uintptr_t arg1, uintptr_
     uint32_t l_4c;
     uint32_t l_48;
     uint32_t l_44;
-    struct o_n8735 l_40;
+    struct o_n8786 l_40;
 #endif
     double d10;
     double d11;
@@ -120,7 +120,7 @@ void XiLiftActor_do_dbg_draw(struct o_101714c0_0 *self, uintptr_t arg1, uintptr_
     l_40.f_0 = 0x3f800000u;
     *(&l_40.f_4) = 0u;
     *(&l_40.f_8) = 0u;
-    *(&l_40.f_c) = 0u;
+    *((uint32_t *)&l_40.p_c) = 0u;
     t1 = *(uint32_t *)&self->a_68[(int32_t)((uint32_t)arg1)].f_0;
     *(uint32_t *)&l_80 = t1;
     t2 = *(uint32_t *)&self->a_68[(int32_t)((uint32_t)arg1)].f_4;
@@ -132,16 +132,16 @@ void XiLiftActor_do_dbg_draw(struct o_101714c0_0 *self, uintptr_t arg1, uintptr_
     l_9c = (uintptr_t)(&l_40);
     *(&l_40.f_10) = 0u;
     *(&l_40.f_14) = 0x3f800000u;
-    *(&l_40.f_18) = 0u;
-    *(&l_40.f_1c) = 0u;
+    *((uint32_t *)&l_40.p_18) = 0u;
+    *((uint32_t *)&l_40.p_1c) = 0u;
     *(&l_40.f_20) = 0u;
     *(&l_40.f_24) = 0u;
     *(&l_40.f_28) = 0x3f800000u;
     *(&l_40.f_2c) = 0u;
-    *(&l_40.f_30) = 0u;
+    *((uint32_t *)&l_40.p_30) = 0u;
     *(&l_40.f_34) = 0u;
     *(&l_40.f_38) = 0u;
-    *(&l_40.f_3c) = 0x3f800000u;
+    *((uint32_t *)&l_40.p_3c) = 0x3f800000u;
     *(uint32_t *)&l_7c = 0u;
     *(uint32_t *)&l_78 = 0u;
     l_74 = 0u;

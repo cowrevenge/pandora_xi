@@ -15,7 +15,7 @@ void Acter_SnapHeightToZoneMap(unsigned char *self, uint32_t in_eax, uint32_t in
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -114,7 +114,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
                 *out_eax = t4;
                 *out_edx = t3;
                 pnx_esp = pnx_sp0_src - 0x14u;
-                t5 = (VCalibrate2_fn_10181290(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t4, t3, t2, 0x42480000u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t3, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+                t5 = VCalibrate2_fn_10181290(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t4, t3, t2, 0x42480000u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t3, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx));
                 t6 = (*out_edx);
                 if ((uint8_t)t5 != 1u)
                 {

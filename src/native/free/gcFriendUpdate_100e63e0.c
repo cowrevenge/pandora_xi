@@ -19,8 +19,8 @@ unsigned cf;
     uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edx;
+    uint32_t ecx = (*out_ecx);
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_10;
     uint32_t loc_4;
@@ -133,7 +133,7 @@ E_100e640f:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t2 = (gcFriendChrUpdateTimingCheck(eax, ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t2 = (gcFriendChrUpdateTimingCheck(eax, ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         eax = t2;
@@ -287,7 +287,7 @@ E_100e6560:
                                 *out_edi = 0u;
                                 *out_eax = eax;
                                 pnx_esp = pnx_sp0_src - 0x20u;
-                                t20 = (gcCacheGetQueryIdInfoArea((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                                t20 = (gcCacheGetQueryIdInfoArea((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                                 eax = t20;
 E_100e6565:
                                 t21 = (XI_GLOBAL(uint32_t, 0x104df770u));

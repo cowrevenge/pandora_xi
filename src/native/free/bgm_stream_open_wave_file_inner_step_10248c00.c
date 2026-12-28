@@ -611,7 +611,7 @@ E_10248d63:;
         goto L_10248d83;
     }
 E_10248d69:;
-    if (((struct o_100f8930_v14 *)eax)->f_6 != 0x56u)
+    if (((struct o_100f8930_v15 *)eax)->f_6 != 0x56u)
     {
         goto L_10248d83;
     }

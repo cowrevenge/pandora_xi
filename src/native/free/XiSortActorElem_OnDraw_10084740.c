@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiSortActorElem_OnDraw_10084740.h"
 
-void XiSortActorElem_OnDraw(unsigned char *self, uint32_t arg1)
+uint32_t XiSortActorElem_OnDraw(unsigned char *self, uint32_t arg1)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
 
     if (xi_ld32(self + (112)) == 0u) goto L_10084773;
@@ -17,12 +17,12 @@ uint32_t eax;
     }
     ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (300));
     xi_st32(XI_PTR(unsigned char *, eax) + (300), (uint32_t)(ecx | 0x40u));
-    return;
+    return (uint32_t)(eax);
 L_10084767: ;
     xi_st32(XI_PTR(unsigned char *, eax) + (300), (uint32_t)(ecx & 0xffffffbfu));
-    return;
+    return (uint32_t)(eax);
 L_10084773: ;
     XI_GLOBAL(uint32_t, 0x1047d614u) = (uint32_t)(arg1);
 ;
-    return;
+    return (uint32_t)(eax);
 }

@@ -363,7 +363,7 @@ E_1000b905:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-    t43 = (uint32_t)(uintptr_t)((CAcc_fn_10009e00((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t43 = (uint32_t)(uintptr_t)((CAcc_fn_10009e00((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t44 = (*out_edx);
     eax = t43;
     edx = t44;
@@ -376,7 +376,7 @@ E_1000b90c:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-    t46 = (uint32_t)(uintptr_t)((CAcc_fn_10009e00((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t46 = (uint32_t)(uintptr_t)((CAcc_fn_10009e00((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t47 = (*out_ecx);
     eax = t46;
     ecx = t47;
@@ -390,7 +390,7 @@ E_1000b929:
     *out_edx = t48;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-    t49 = (CAcc_fn_10009e00(ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t49 = (CAcc_fn_10009e00(ecx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t50 = (*out_ecx);
     t51 = (*out_edx);
     eax = t49;
@@ -406,7 +406,7 @@ E_1000b942:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-    t53 = (CAcc_fn_10009e00(ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t53 = (CAcc_fn_10009e00(ecx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t54 = (*out_edx);
     eax = t53;
     edx = t54;
@@ -419,7 +419,7 @@ E_1000b95c:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-    t56 = (uint32_t)(uintptr_t)((CAcc_fn_10009e00((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t56 = (uint32_t)(uintptr_t)((CAcc_fn_10009e00((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t57 = (*out_ecx);
     eax = t56;
     ecx = t57;
@@ -433,7 +433,7 @@ E_1000b978:
     *out_edx = t58;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-    t59 = (CAcc_fn_10009e00(ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t59 = (CAcc_fn_10009e00(ecx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t60 = (*out_ecx);
     t61 = (*out_edx);
     eax = t59;
@@ -449,7 +449,7 @@ E_1000b992:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-    t63 = (CAcc_fn_10009e00(ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t63 = (CAcc_fn_10009e00(ecx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t64 = (*out_edx);
     eax = t63;
     edx = t64;
@@ -462,7 +462,7 @@ E_1000b9ac:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-    t66 = (uint32_t)(uintptr_t)((CAcc_fn_10009e00((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t66 = (uint32_t)(uintptr_t)((CAcc_fn_10009e00((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     eax = t66;
 E_1000b9c8:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));

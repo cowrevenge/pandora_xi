@@ -29,7 +29,7 @@ void XiTextInputManager_textInputManagerOn(uintptr_t param_1, struct o_101c6870_
         *out_eax = (XiTextInputContext_XiTextInputContext_store_members_for_XiTextInputManager_textInputManagerOn((struct o_101c60a0_0 *)((struct o_101c6870_1 *)(*out_ecx)), (uintptr_t)((struct o_1002c800_v1 *)(*out_edx))), 0u);
         param_1 = (uintptr_t)((struct o_1002c800_v1 *)(*out_edx));
     }
-    *out_eax = (XiTextInputManager__setTextInput(-8, 0x0u, 0u, (uintptr_t)((struct o_101c6870_1 *)(*out_ecx)), ((struct o_1002c800_v8 *)param_1)->f_4, in_esi, in_edi, out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    *out_eax = (XiTextInputManager__setTextInput(-8, 0x0u, 0u, (uintptr_t)((struct o_101c6870_1 *)(*out_ecx)), ((struct o_1002c800_v10 *)param_1)->f_4, in_esi, in_edi, out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
     *out_eax = 1;
     return;
 }

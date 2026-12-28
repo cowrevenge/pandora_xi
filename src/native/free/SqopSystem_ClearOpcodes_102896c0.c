@@ -15,11 +15,11 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-void SqopSystem_ClearOpcodes(void *self, uintptr_t arg1, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t SqopSystem_ClearOpcodes(void *self, uintptr_t arg1, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ebx;
     uintptr_t ecx;
     uint32_t edi;
@@ -76,11 +76,10 @@ void SqopSystem_ClearOpcodes(void *self, uintptr_t arg1, uint32_t in_ebx, uintpt
         ecx = t6;
         edx = t7;
     }
-    (SqopSystem_Init((struct o_10289640_0 *)arg1, &pnx_callee_eax, out_ecx), pnx_callee_eax);
-    return;
+    return (SqopSystem_Init((struct o_10289640_0 *)arg1, &pnx_callee_eax, out_ecx), pnx_callee_eax);
 }
 
 #undef sqMemFree
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqopSystem_ClearOpcodes(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) SqopSystem_ClearOpcodes((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define SqopSystem_ClearOpcodes(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) SqopSystem_ClearOpcodes((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void free_cropzeros_1031803c(uintptr_t self, struct o_10067de0_1 *arg1, uint32_t in_edx, uintptr_t *out_edx);
+void free_cropzeros_1031803c(uintptr_t self, struct o_10064440_0 *arg1, uint32_t in_edx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define free_cropzeros_1031803c(a0, a1, a2, a3) free_cropzeros_1031803c((uintptr_t)(uintptr_t)(a0), (struct o_10067de0_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define free_cropzeros_1031803c(a0, a1, a2, a3) free_cropzeros_1031803c((uintptr_t)(uintptr_t)(a0), (struct o_10064440_0 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))
 #endif

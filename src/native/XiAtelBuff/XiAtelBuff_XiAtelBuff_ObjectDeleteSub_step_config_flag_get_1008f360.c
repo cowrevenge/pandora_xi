@@ -146,7 +146,7 @@ E_1008f3d7:
 E_1008f3e7:
                         *out_eax = eax;
                         pnx_esp = pnx_sp0_src - 0x28u;
-                        t9 = (XiAtelBuff_ObjectDeleteSub_step_config_flag_get_shared_step(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                        t9 = (XiAtelBuff_ObjectDeleteSub_step_config_flag_get_shared_step(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                         t10 = (*out_edx);
                         if (t9 == 0u)
                         {
@@ -164,7 +164,7 @@ E_1008f3f6:
                         *out_eax = eax;
                         *out_edx = edx;
                         pnx_esp = pnx_sp0_src - 0x28u;
-                        t11 = (CTkTarget_OnDrawPrimitive_shared_step_a(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                        t11 = (CTkTarget_OnDrawPrimitive_shared_step_a(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                         t12 = (*out_edx);
                         if (t11 != 0u)
                         {
@@ -173,7 +173,7 @@ E_1008f3f6:
 E_1008f401:
                             *out_eax = eax;
                             pnx_esp = pnx_sp0_src - 0x28u;
-                            t13 = (CTkTarget_OnDrawPrimitive_shared_step_a(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                            t13 = (CTkTarget_OnDrawPrimitive_shared_step_a(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                             ebx = t13;
                         }
                     }

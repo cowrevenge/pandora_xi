@@ -32,11 +32,11 @@ unsigned af;
     double d9;
     uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_308;
     uint32_t loc_320;
     uint32_t loc_324;
@@ -116,7 +116,7 @@ E_10041c20:
     xi_st32(pnx_sp0 + (-820), (uint32_t)(in_edi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x334u);
-    t1 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-752)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-752)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-796), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-792), (uint32_t)(0u));
@@ -140,7 +140,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x334u);
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-796));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-796));
     pnx_esp = pnx_sp0_src - 0x33cu;
-    t7 = (Gfx_ProjectViewToClip((uint32_t)(pnx_sp0_src + (uint32_t)(-796)), (uint32_t)(pnx_sp0_src + (uint32_t)(-796)), edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (Gfx_ProjectViewToClip((uint32_t)(pnx_sp0_src + (uint32_t)(-796)), (uint32_t)(pnx_sp0_src + (uint32_t)(-796)), edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t8 = (*out_ecx);
     d9 = (double)xi_ldf32(pnx_sp0 + (-788));
     t10 = xi_ld32(pnx_sp0 + (-788));
@@ -245,7 +245,7 @@ E_10041d41:
             xi_st32(pnx_sp0 + (-824), (uint32_t)(0x10352d30u));
             *out_eax = eax;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x334u);
-            t22 = (StateBlock_ApplyTSS(0u, XI_CAST(unsigned char *, 0x1047badcu), 0x10352d30u, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t22 = (StateBlock_ApplyTSS(0u, XI_CAST(unsigned char *, 0x1047badcu), 0x10352d30u, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             if ((int32_t)esi <= 0)
             {
                 ebx = 0u;

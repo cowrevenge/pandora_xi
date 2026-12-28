@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsHistory_addString_101a1470.h"
 
-uint32_t FsHistory_addString(struct o_101a1470_0 *self, struct o_10003710_v50 *arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t FsHistory_addString(struct o_101a1470_0 *self, struct o_10003710_v53 *arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t eax;
@@ -50,4 +50,4 @@ L_101a14e8:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsHistory_addString(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a7) FsHistory_addString((struct o_101a1470_0 *)(uintptr_t)(a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8)))
+#define FsHistory_addString(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a7) FsHistory_addString((struct o_101a1470_0 *)(uintptr_t)(a0), (struct o_10003710_v53 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8)))

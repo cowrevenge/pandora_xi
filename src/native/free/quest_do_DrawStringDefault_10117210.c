@@ -26,7 +26,7 @@ extern uintptr_t menu_button_draw_text_shadow(uintptr_t, uintptr_t, uintptr_t, u
 extern void Font_DrawStringDefault(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define Font_DrawStringDefault(sp, ...) (Font_DrawStringDefault)(__VA_ARGS__)
 #endif
-void quest_do_DrawStringDefault(uint32_t pnx_entry, struct o_10117210_1 *self, uintptr_t arg4, uint32_t arg1, uintptr_t arg2, struct x_menu_conf1 *arg3, uint32_t in_eax, uint32_t in_edi, uintptr_t in_esi, struct o_10117210_1 *machine_esi, uintptr_t *out_edi, uintptr_t *out_esi)
+uint32_t quest_do_DrawStringDefault(uint32_t pnx_entry, struct o_10117210_1 *self, uintptr_t arg4, uint32_t arg1, uintptr_t arg2, struct x_menu_conf1 *arg3, uint32_t in_eax, uint32_t in_edi, uintptr_t in_esi, struct o_10117210_1 *machine_esi, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -39,7 +39,7 @@ void quest_do_DrawStringDefault(uint32_t pnx_entry, struct o_10117210_1 *self, u
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t t1;
     switch (pnx_entry)
     {
@@ -70,7 +70,7 @@ E_1011721e:;
 E_1011723a:;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return;
+    return eax;
 }
 
 #undef menu_button_draw_text_shadow

@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "YkWndShop_clear_sell_slots_1020fea0.h"
 
-void YkWndShop_clear_sell_slots(struct o_1020fea0_0 *self, uintptr_t *out_edx)
+uint32_t YkWndShop_clear_sell_slots(struct o_1020fea0_0 *self, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     uintptr_t edx;
     eax = 0u;
     edx = (uintptr_t)(&self->a_0[82]);
@@ -20,7 +20,7 @@ L_1020fea8:;
     eax = eax + 1u;
     edx = (uintptr_t)(((uint32_t *)edx) + (1));
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

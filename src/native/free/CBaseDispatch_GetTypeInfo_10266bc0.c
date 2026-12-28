@@ -107,7 +107,7 @@ E_10266bf3:
 E_10266c00:
     *out_eax = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t2 = (LoadOLEAut32((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (LoadOLEAut32((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     eax = t2;

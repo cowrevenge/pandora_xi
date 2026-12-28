@@ -76,11 +76,11 @@ void YkWndTrackMenu_build_title_text(uint32_t pnx_entry, struct o_101fe9a0_1 *se
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (uintptr_t)((struct o_101613d0_t3 *)(*out_eax));
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
-    uint32_t t10;
+    struct o_101613d0_t3 *t10;
     uint32_t t11;
     struct o_101613d0_t3 *t12;
     uint32_t t13;
@@ -187,9 +187,9 @@ E_101fe9a0:;
         edx = t8;
     E_101fe9de:;
         *out_eax = eax;
-        t10 = (uint32_t)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x68u), out_eax, out_ecx, out_edx));
+        t10 = ((struct o_101613d0_t3 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x68u), out_eax, out_ecx, out_edx)));
         t11 = (uint32_t)(*out_edx);
-        if (t10 == 0u)
+        if (t10 == 0)
         {
             edx = t11;
         E_101fe9f5:;
@@ -197,12 +197,12 @@ E_101fe9a0:;
         }
         else
         {
-            eax = t10;
+            eax = (uintptr_t)t10;
             edx = t11;
         E_101fe9ec:;
-            *out_eax = eax;
+            *out_eax = (uintptr_t)((struct o_101613d0_t3 *)eax);
             *out_edx = (uint32_t)edx;
-            t12 = (YkCommon_Init(-8, eax, in_ebp, in_ebx, in_edi, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), (struct o_101613d0_t3 *)0);
+            t12 = (YkCommon_Init(-8, (uintptr_t)((struct o_101613d0_t3 *)eax), in_ebp, in_ebx, in_edi, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), ((struct o_101613d0_t3 *)(*out_eax)));
             t13 = (uint32_t)(*out_edx);
             eax = (uintptr_t)t12;
             edx = t13;
@@ -214,7 +214,7 @@ E_101fe9fa:;
     *out_eax = eax;
     *out_edx = edx;
     t14 = self->f_14;
-    t15 = (file_buffer_alloc_and_read(-12, 0x0u, (uintptr_t)t14, 0xau, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, 0xau, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    t15 = (uint32_t)(file_buffer_alloc_and_read(-12, 0x0u, (uintptr_t)t14, 0xau, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, 0xau, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     t18 = Scene_GetTableValue(-12, 0x26u, t17, out_edx);

@@ -2,11 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMenuMng_MenuPrimitiveLink_1015e950.h"
 
-void CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_ebx, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t cf;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -99,7 +99,7 @@ E_1015e99d:
     }
     eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi) + (44));
 E_1015e9aa:
-    return;
+    return (uint32_t)(eax);
 L_1015e994: ;
 E_1015e994:
     eax = -cf + 1u - cf;
@@ -131,11 +131,11 @@ E_1015e9fd:
     if ((xi_ld32(XI_PTR(unsigned char *, arg1) + (52)) & 0x100000u) == 0u) goto L_1015ea14;
 E_1015ea06:
     xi_st8(XI_PTR(unsigned char *, arg1) + (153), (uint8_t)(1u));
-    return;
+    return (uint32_t)(eax);
 L_1015ea14: ;
 E_1015ea14:
     xi_st8(XI_PTR(unsigned char *, arg1) + (153), (uint8_t)(0u));
 L_1015ea1a: ;
 E_1015ea1a:
-    return;
+    return (uint32_t)(eax);
 }

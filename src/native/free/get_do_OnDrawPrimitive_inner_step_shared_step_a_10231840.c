@@ -79,7 +79,7 @@ void get_do_OnDrawPrimitive_inner_step_shared_step_a(struct o_10231840_0 *self, 
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = (uint32_t)(*out_edx);
     uint32_t t1;
     uintptr_t t10;
     uint32_t t11;
@@ -161,7 +161,7 @@ void get_do_OnDrawPrimitive_inner_step_shared_step_a(struct o_10231840_0 *self, 
     l_28 = 0u;
     l_2c = t3;
     *out_edx = t16;
-    t17 = ((XI_AT(-44) XiAtelMess_format_braced_shared_step(t3, 0u, 0)), 0u);
+    t17 = (XI_AT(-44) XiAtelMess_format_braced_shared_step(t3, 0u, 0));
     t18 = (uint32_t)(*out_edx);
     l_24 = t17;
     l_28 = 0u;

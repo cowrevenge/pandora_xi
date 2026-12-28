@@ -5,7 +5,7 @@
 void isShortcutAssined(uintptr_t param_1, uintptr_t *out_eax)
 {
     char cVar1;
-    cVar1 = ((struct o_10067de0_1 *)param_1)->f_0;
+    cVar1 = ((struct o_10064440_0 *)param_1)->f_0;
     while (1)
     {
         if (cVar1 == '\0')
@@ -21,16 +21,16 @@ void isShortcutAssined(uintptr_t param_1, uintptr_t *out_eax)
         {
             goto L_1019ed9b;
         }
-        cVar1 = ((struct o_10067de0_v9 *)param_1)[1].f_0;
-        param_1 = (uintptr_t)((((struct o_10067de0_v9 *)param_1) + (1)));
+        cVar1 = ((struct o_10064440_v2 *)param_1)[1].f_0;
+        param_1 = (uintptr_t)((((struct o_10064440_v2 *)param_1) + (1)));
     }
-    if (((struct o_10067de0_v9 *)param_1)[1].f_0 == '\n')
+    if (((struct o_10064440_v2 *)param_1)[1].f_0 == '\n')
     {
-        *out_eax = (uintptr_t)((((struct o_10067de0_v9 *)param_1) + (2)));
+        *out_eax = (uintptr_t)((((struct o_10064440_v2 *)param_1) + (2)));
         return;
     }
 L_1019ed9b:;
-    *out_eax = (uintptr_t)((((struct o_10067de0_v9 *)param_1) + (1)));
+    *out_eax = (uintptr_t)((((struct o_10064440_v2 *)param_1) + (1)));
     return;
 }
 

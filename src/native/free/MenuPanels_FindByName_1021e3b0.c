@@ -15,7 +15,7 @@
 extern void ResourceIter_Start(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define ResourceIter_Start(sp, ...) (ResourceIter_Start)(__VA_ARGS__)
 #endif
-uint32_t MenuPanels_FindByName(uint32_t pnx_entry, struct o_10065250_v108 *arg1, uint32_t arg2, uint32_t in_cf, struct o_10065250_v108 *in_eax, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, struct o_10065250_v108 *machine_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t MenuPanels_FindByName(uint32_t pnx_entry, struct o_10065250_v113 *arg1, uint32_t arg2, uint32_t in_cf, struct o_10065250_v113 *in_eax, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, struct o_10065250_v113 *machine_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -27,7 +27,7 @@ uint32_t MenuPanels_FindByName(uint32_t pnx_entry, struct o_10065250_v108 *arg1,
 #define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_n8977 *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_n9035 *)(uintptr_t)(xi_my + (-28)))
 #else
     uintptr_t l_3c;
     uint32_t l_38;
@@ -37,7 +37,7 @@ uint32_t MenuPanels_FindByName(uint32_t pnx_entry, struct o_10065250_v108 *arg1,
     uintptr_t l_28;
     uint32_t l_24;
     uint32_t l_20;
-    struct o_n8977 l_1c;
+    struct o_n9035 l_1c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uint32_t cf;
@@ -45,7 +45,7 @@ uint32_t MenuPanels_FindByName(uint32_t pnx_entry, struct o_10065250_v108 *arg1,
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -358,4 +358,4 @@ E_1021e42c:;
 #undef l_3c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_FindByName(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a12) MenuPanels_FindByName(((a0) == 0x1021e3d9u ? 1u : (a0) == 0x1021e3ddu ? 2u : (a0) == 0x1021e3e2u ? 3u : (a0) == 0x1021e3eau ? 4u : (a0) == 0x1021e3eeu ? 5u : (a0) == 0x1021e3f8u ? 6u : (a0) == 0x1021e402u ? 7u : (a0) == 0x1021e406u ? 8u : (a0) == 0x1021e40bu ? 9u : (a0) == 0x1021e40fu ? 10u : (a0) == 0x1021e422u ? 11u : (a0) == 0x1021e42cu ? 12u : 0u), (struct o_10065250_v108 *)(uintptr_t)(a1), (a2), (a3), (struct o_10065250_v108 *)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (struct o_10065250_v108 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define MenuPanels_FindByName(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a12) MenuPanels_FindByName(((a0) == 0x1021e3d9u ? 1u : (a0) == 0x1021e3ddu ? 2u : (a0) == 0x1021e3e2u ? 3u : (a0) == 0x1021e3eau ? 4u : (a0) == 0x1021e3eeu ? 5u : (a0) == 0x1021e3f8u ? 6u : (a0) == 0x1021e402u ? 7u : (a0) == 0x1021e406u ? 8u : (a0) == 0x1021e40bu ? 9u : (a0) == 0x1021e40fu ? 10u : (a0) == 0x1021e422u ? 11u : (a0) == 0x1021e42cu ? 12u : 0u), (struct o_10065250_v113 *)(uintptr_t)(a1), (a2), (a3), (struct o_10065250_v113 *)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (struct o_10065250_v113 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

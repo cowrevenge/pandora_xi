@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "XiLiftActor_SetLift_inner_step_101710d0.h"
 
-void XiLiftActor_SetLift_inner_step(struct o_101710d0_0 *self, uint32_t arg1, float arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t XiLiftActor_SetLift_inner_step(struct o_101710d0_0 *self, uint32_t arg1, float arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d2;
     double d3;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     struct o_101710d0_v3 *t1;
     if (((int32_t)arg1) >= ((int32_t)self->f_1a9))
     {
@@ -27,8 +27,8 @@ void XiLiftActor_SetLift_inner_step(struct o_101710d0_0 *self, uint32_t arg1, fl
         t1->f_14c = (float)((float)d3);
         eax = (uintptr_t)t1;
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiLiftActor_SetLift_inner_step(a0, a1, a2, a3, a4, a5, a6, a7) XiLiftActor_SetLift_inner_step((struct o_101710d0_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6), (a7))
+#define XiLiftActor_SetLift_inner_step(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)XiLiftActor_SetLift_inner_step((struct o_101710d0_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6), (a7)))

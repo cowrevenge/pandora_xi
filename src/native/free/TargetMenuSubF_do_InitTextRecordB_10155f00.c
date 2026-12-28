@@ -26,7 +26,7 @@ void TargetMenuSubF_do_InitTextRecordB(struct o_10155ea0_0 *param_1, struct x_me
     param_1->a_8[1] = param_4;
     param_1->f_10 = (struct o_10155e00_t3 *)param_5;
     param_1->f_20 = param_6;
-    param_1->f_0 = (struct o_n7328 *)c_10335180;
+    param_1->f_0 = (struct o_n7355 *)c_10335180;
     (TargetMenu_InitTextRecordB(-32, (uintptr_t)param_1, (uintptr_t)param_2, param_3, param_4, param_5, param_6, param_7, param_8, &pnx_callee_ecx, out_edx), 0u);
     *out_eax = (uintptr_t)param_1;
     return;

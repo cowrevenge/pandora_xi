@@ -3,7 +3,7 @@
 #include "StMemWindowDraw_step__vsnprintf_10252400.h"
 #include "Font_QueueText_100384b0.h"
 
-void StMemWindowDraw_step__vsnprintf(uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t StMemWindowDraw_step__vsnprintf(uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x114u;
@@ -11,7 +11,7 @@ unsigned af;
     unsigned cf;
     double d3;
     double d4;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     unsigned of;
@@ -62,5 +62,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x118u);
         XI_GLOBAL(uint32_t, 0x103899ecu) = (uint32_t)(t6 + 0xcu);
 ;
     }
-    return;
+    return (uint32_t)(eax);
 }

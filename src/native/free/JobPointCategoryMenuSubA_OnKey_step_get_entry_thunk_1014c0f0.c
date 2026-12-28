@@ -15,8 +15,8 @@ void JobPointCategoryMenuSubA_OnKey_step_get_entry_thunk(uint32_t pnx_entry, uin
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
-    uint32_t edi;
-    uint32_t edx;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -45,13 +45,13 @@ E_1014c0f0:
 E_1014c0fb:
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t1 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x10578448u)), arg1, 0u, 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t1 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x10578448u)), arg1, 0u, 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t2 = (*out_edx);
         *out_edx = t2;
-        t3 = (CTkMenuMng_fn_10161720(XI_CAST(struct CTkMenuMng *, (XI_GLOBAL(uint32_t, 0x10578448u))), arg1, 0u, edi, edx, 0u, (pnx_esp - 0x8u), arg1), 0u);
+        t3 = CTkMenuMng_fn_10161720(XI_CAST(struct CTkMenuMng *, (XI_GLOBAL(uint32_t, 0x10578448u))), arg1, 0u, edi, edx, 0u, (pnx_esp - 0x8u), arg1);
         t4 = (*out_edx);
         *out_edx = t4;
-        t5 = (CTkMenuMng_fn_101617a0((uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t5 = (CTkMenuMng_fn_101617a0((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t6 = (*out_edx);
         if (t5 != 0u)
         {

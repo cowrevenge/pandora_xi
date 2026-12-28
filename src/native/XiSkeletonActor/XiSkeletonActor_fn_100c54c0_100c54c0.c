@@ -14,7 +14,7 @@ void XiSkeletonActor_fn_100c54c0(uint32_t in_edi, uint32_t in_edx, uint32_t pnx_
     uint32_t pnx_esp = pnx_sp0_src;
 double d16;
     uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t10;

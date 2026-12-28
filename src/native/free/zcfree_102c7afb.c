@@ -18,7 +18,7 @@ uint32_t zcfree(uint32_t param_1, uintptr_t param_2, uint32_t eax, uint32_t edx,
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
-    *out_eax = (fn_10312eed(-8, (*out_ecx), param_2, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (fn_10312eed(-8, (*out_ecx), param_2, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, &pnx_callee_edx), (uint32_t)(*out_eax));
     return (uint32_t)(*out_eax);
     return 0u;
 }

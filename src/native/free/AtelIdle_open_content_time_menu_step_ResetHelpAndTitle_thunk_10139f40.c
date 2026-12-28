@@ -15,25 +15,25 @@
 extern void TargetMenu_ResetHelpAndTitle(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define TargetMenu_ResetHelpAndTitle(sp, ...) (TargetMenu_ResetHelpAndTitle)(__VA_ARGS__)
 #endif
-void AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk(struct o_10139f40_0 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk(struct o_10139f40_0 *self, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    uint32_t eax;
+    uintptr_t eax = 0u;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
-    if (arg2 != 0u)
+    if (arg2 != 0)
     {
-        if (arg3 != 0u)
+        if (arg3 != 0)
         {
-            if (self->a_1c[(int32_t)arg1] != 0u)
+            if (self->a_1c[(int32_t)arg1] != 0)
             {
                 eax = self->a_1c[(int32_t)arg1];
                 goto L_10139f6a;
             }
-            if (self->a_20[(int32_t)arg1] == 0u)
+            if (self->a_20[(int32_t)arg1] == 0)
             {
                 eax = self->a_20[(int32_t)arg1];
                 edx = in_edx;
@@ -42,7 +42,7 @@ void AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk(struct o_10139
             eax = self->a_20[(int32_t)arg1];
         L_10139f6a:;
             *out_edx = in_edx;
-            t1 = (TargetMenu_ResetHelpAndTitle(-4, (uintptr_t)self, 0u, 0u, 0u, eax, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_edx), (uint32_t)pnx_callee_eax);
+            t1 = (TargetMenu_ResetHelpAndTitle(-4, (uintptr_t)self, 0u, 0u, 0u, eax, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_edx), pnx_callee_eax);
             t2 = (*out_edx);
             eax = t1;
             edx = t2;
@@ -53,10 +53,10 @@ void AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk(struct o_10139
             ((XI_AT(-20) AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk_inner_step((struct o_10139f90_0 *)self, eax, &pnx_callee_ecx, out_edx)), 0u);
         }
     }
-    return;
+    return eax;
 }
 
 #undef TargetMenu_ResetHelpAndTitle
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk((struct o_10139f40_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6)))
+#define AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a5) AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk((struct o_10139f40_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6))))

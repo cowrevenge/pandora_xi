@@ -9,7 +9,7 @@ void CTkObList_GetAt(struct o_10126460_0 *param_1, uintptr_t *out_eax)
         *out_eax = 0;
         return;
     }
-    *out_eax = param_1->a_0[4].f_0;
+    *out_eax = param_1->f_10;
     return;
 }
 

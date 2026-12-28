@@ -3,7 +3,7 @@
 #include "FFPMsg_do_do_MsgOperation_allocateMessageArea_100f2240.h"
 #include "FFMsg_do_MsgOperation_allocateMessageArea_100f3530.h"
 
-uintptr_t FFPMsg_do_do_MsgOperation_allocateMessageArea(struct o_100f2240_0 *self, uint32_t arg4, uint32_t arg5, void *arg6, uint32_t arg7, uint32_t arg8, uintptr_t arg1, struct o_10065250_v108 *arg2, struct o_10065250_v108 *arg3)
+uintptr_t FFPMsg_do_do_MsgOperation_allocateMessageArea(struct o_100f2240_0 *self, uint32_t arg4, uint32_t arg5, void *arg6, uint32_t arg7, uint32_t arg8, uintptr_t arg1, struct o_10065250_v113 *arg2, struct o_10065250_v113 *arg3)
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
@@ -29,4 +29,4 @@ L_100f2251:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFPMsg_do_do_MsgOperation_allocateMessageArea(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a9) FFPMsg_do_do_MsgOperation_allocateMessageArea((struct o_100f2240_0 *)(uintptr_t)(a0), (a1), (a2), (void *)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (struct o_10065250_v108 *)(uintptr_t)(a7), (struct o_10065250_v108 *)(uintptr_t)(a8))))
+#define FFPMsg_do_do_MsgOperation_allocateMessageArea(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a9) FFPMsg_do_do_MsgOperation_allocateMessageArea((struct o_100f2240_0 *)(uintptr_t)(a0), (a1), (a2), (void *)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (struct o_10065250_v113 *)(uintptr_t)(a7), (struct o_10065250_v113 *)(uintptr_t)(a8))))

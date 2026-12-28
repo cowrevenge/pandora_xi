@@ -18,7 +18,7 @@ uint32_t game_do_fread(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t
     uint32_t eax;
     uintptr_t ecx;
     uint32_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;

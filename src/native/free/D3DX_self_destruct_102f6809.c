@@ -19,11 +19,11 @@ extern void D3DX_free_pool(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t
 void D3DX_self_destruct(void *self, struct o_102f6809_1 *arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     struct o_102f6809_t3 *t3;
     uint32_t t4;
@@ -37,7 +37,7 @@ void D3DX_self_destruct(void *self, struct o_102f6809_1 *arg1, uint32_t in_eax, 
     edi = 1u;
 L_102f6812:;
     *out_eax = eax;
-    t1 = (D3DX_free_pool(-20, (uintptr_t)((void *)ecx), (uintptr_t)arg1, edi, edx, out_eax, out_edx), 0u);
+    t1 = (D3DX_free_pool(-20, (uintptr_t)((void *)ecx), (uintptr_t)arg1, edi, edx, out_eax, out_edx), (*out_eax));
     t2 = (uint32_t)(*out_edx);
     if (((int32_t)(edi - 1u)) >= 0)
     {

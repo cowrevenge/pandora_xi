@@ -2,11 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqgxShapeBegin_global_state_virtual_call_routine_1028bc10.h"
 
-void sqgxShapeBegin_global_state_virtual_call_routine(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t sqgxShapeBegin_global_state_virtual_call_routine(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -80,11 +80,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st32(XI_PTR(unsigned char *, t6) + (2448), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2452), (uint32_t)(0u));
     *out_edx = t5;
-    return;
+    return (uint32_t)(eax);
 L_1028bd03: ;
     xi_st32(XI_PTR(unsigned char *, eax) + (2448), (uint32_t)(0u));
     t7 = (XI_GLOBAL(uint32_t, 0x1099d200u));
     xi_st32(XI_PTR(unsigned char *, t7) + (2452), (uint32_t)(0u));
     *out_edx = t7;
-    return;
+    return (uint32_t)(eax);
 }

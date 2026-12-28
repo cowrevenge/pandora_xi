@@ -130,7 +130,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10cu);
     xi_st32(pnx_sp0 + (-256), (uint32_t)(2u));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-192));
     *out_edx = t17;
-    t18 = (KO_MapLocation_fn_1000bdb0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-192)), 0u), 0u);
+    t18 = KO_MapLocation_fn_1000bdb0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-192)), 0u);
     t19 = (*out_edx);
     *out_edx = t19;
     t20 = (Mat4_InvertOrthonormal(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-192))), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), out_eax), (*out_eax));

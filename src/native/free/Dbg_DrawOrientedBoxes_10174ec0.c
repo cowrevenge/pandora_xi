@@ -452,7 +452,7 @@ E_101754ab:
                 xi_stf32(pnx_sp0 + (-88), (float)((float)d23));
                 *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-192));
                 pnx_esp = pnx_sp0_src - 0xf8u;
-                t24 = (dbg_draw((uint32_t)(pnx_sp0_src + (uint32_t)(-192)), (uint32_t)(pnx_sp0_src + (uint32_t)(-192)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), ebx, edi, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-192)), pnx_st, pnx_top, 0u), 0u);
+                t24 = dbg_draw((uint32_t)(pnx_sp0_src + (uint32_t)(-192)), (uint32_t)(pnx_sp0_src + (uint32_t)(-192)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), ebx, edi, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-192)), pnx_st, pnx_top, 0u);
                 xi_st32(pnx_sp0 + (-264), (uint32_t)(ebx));
                 xi_st32(pnx_sp0 + (-268), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-192))));
                 xi_st32(pnx_sp0 + (-272), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-192))));

@@ -21,7 +21,7 @@ void KO_fn_10178ac0(struct KO *self, uint32_t arg1, uint32_t in_ebp, uint32_t in
     uint32_t pnx_callee_zf = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -38,7 +38,7 @@ uint32_t eax;
         *out_eax = t1;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = (ZoneMap_UnlinkSlotCells(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x178u), t1, in_ebp, in_ebx, in_edi, in_esi, eax, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), t1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t2 = ZoneMap_UnlinkSlotCells(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x178u), t1, in_ebp, in_ebx, in_edi, in_esi, eax, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), t1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t3 = (*out_edx);
         eax = t2;
         edx = t3;

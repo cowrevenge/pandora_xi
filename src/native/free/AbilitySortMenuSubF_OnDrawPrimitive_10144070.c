@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10144070 */
 #define XI_TYPED
 #include "AbilitySortMenuSubF_OnDrawPrimitive_10144070.h"
-
-/* not converted yet: CTkMenuCtrlData_GetButtonLocate */
-#ifdef XI_JUDGE32
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
-#ifdef XI_STACK
-#define CTkMenuCtrlData_GetButtonLocate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) (CTkMenuCtrlData_GetButtonLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9))
-#else
-#define CTkMenuCtrlData_GetButtonLocate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) (CTkMenuCtrlData_GetButtonLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9))
-#endif
-#else
-extern void CTkMenuCtrlData_GetButtonLocate(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define CTkMenuCtrlData_GetButtonLocate(sp, ...) (CTkMenuCtrlData_GetButtonLocate)(__VA_ARGS__)
-#endif
+
 /* not converted yet: draw_string_right */
 #ifdef XI_JUDGE32
 #include "draw_string_right_101c9b50.h"
@@ -117,7 +106,7 @@ void AbilitySortMenuSubF_OnDrawPrimitive(struct o_10144070_0 *self, uintptr_t in
     l_1c = 1u;
     l_20 = 1u;
     l_24 = (uintptr_t)(&l_10);
-    (CTkMenuCtrlData_GetButtonLocate(-32, self->f_8, (uintptr_t)(&l_10), 1u, 1u, 1u, in_ebx, in_edi, (*out_edx), out_edx), 0u);
+    ((XI_AT(-32) CTkMenuCtrlData_GetButtonLocate((struct o_10118900_0 *)self->f_8, (uintptr_t)(&l_10), 1u, 1u, 1u, in_ebx, in_edi, (*out_edx), out_edx)), 0u);
     l_18 = 0x3f800000u;
     l_1c = 0x3f800000u;
     l_20 = 1u;
@@ -152,7 +141,7 @@ void AbilitySortMenuSubF_OnDrawPrimitive(struct o_10144070_0 *self, uintptr_t in
     l_1c = 1u;
     l_20 = 2u;
     l_24 = (uintptr_t)(&l_10);
-    (CTkMenuCtrlData_GetButtonLocate(-32, self->f_8, (uintptr_t)(&l_10), 2u, 1u, 1u, in_ebx, in_edi, (*out_edx), out_edx), 0u);
+    ((XI_AT(-32) CTkMenuCtrlData_GetButtonLocate((struct o_10118900_0 *)self->f_8, (uintptr_t)(&l_10), 2u, 1u, 1u, in_ebx, in_edi, (*out_edx), out_edx)), 0u);
     l_14 = 0x3f800000u;
     l_18 = 0x3f800000u;
     l_1c = 1u;
@@ -187,7 +176,6 @@ L_10144170:;
     return;
 }
 
-#undef CTkMenuCtrlData_GetButtonLocate
 #undef draw_string_right
 #undef fn_10312031
 #undef l_1

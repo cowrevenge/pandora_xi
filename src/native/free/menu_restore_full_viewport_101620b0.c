@@ -14,7 +14,7 @@
 extern void KO_MapLocation_fn_10009dc0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define KO_MapLocation_fn_10009dc0(sp, ...) (KO_MapLocation_fn_10009dc0)(__VA_ARGS__)
 #endif
-void menu_restore_full_viewport(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t menu_restore_full_viewport(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -22,11 +22,10 @@ void menu_restore_full_viewport(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_ecx = g_1045666c;
-    (KO_MapLocation_fn_10009dc0(-8, 0x0u, 0u, (*out_ecx), (uintptr_t)(&g_10621904), in_edi, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi), pnx_callee_eax);
-    return;
+    return (KO_MapLocation_fn_10009dc0(-8, 0x0u, 0u, (*out_ecx), (uintptr_t)(&g_10621904), in_edi, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi), pnx_callee_eax);
 }
 
 #undef KO_MapLocation_fn_10009dc0
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_restore_full_viewport(a0, a1, a2, a3, a4, a5) (XI_SP(a3) menu_restore_full_viewport((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define menu_restore_full_viewport(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) menu_restore_full_viewport((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

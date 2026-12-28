@@ -197,7 +197,7 @@ L_10157ba3: ;
             xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x18u;
-    t24 = (uint32_t)(uintptr_t)((CTkInputCtrl_FreeNotice((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t24 = (uint32_t)(uintptr_t)(CTkInputCtrl_FreeNotice((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
             eax = t24;
         }
     }

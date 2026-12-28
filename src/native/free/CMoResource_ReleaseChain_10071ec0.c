@@ -17,10 +17,10 @@ void CMoResource_ReleaseChain(uint32_t pnx_entry, struct o_10071ec0_1 *self, uin
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
-    struct x_XiDateTime *t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct x_XiDateTime *t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     switch (pnx_entry)
@@ -224,9 +224,9 @@ E_10071ec0:;
 L_10071ec9:;
 E_10071ec9:;
     t1 = ((struct o_10071ec0_v77 *)esi)->f_14;
-    *out_eax = (uintptr_t)t1;
+    *out_eax = t1;
     *out_edx = edx;
-    t2 = YmResourceFile_SubRef((struct o_1002a9b0_0 *)g_1047d128, (uintptr_t)t1, out_edx);
+    t2 = YmResourceFile_SubRef((struct o_1002a9b0_0 *)g_1047d128, t1, out_edx);
     t3 = (*out_edx);
     if (((uint8_t)t2) != 0u)
     {
@@ -236,9 +236,9 @@ E_10071ec9:;
     edx = t3;
 E_10071edc:;
     t4 = ((struct o_10071ec0_v77 *)esi)->f_14;
-    *out_eax = (uintptr_t)t4;
+    *out_eax = t4;
     *out_edx = edx;
-    t5 = YmResourceFile_SubRef((struct o_1002a9b0_0 *)g_1047d128, (uintptr_t)t4, out_edx);
+    t5 = YmResourceFile_SubRef((struct o_1002a9b0_0 *)g_1047d128, t4, out_edx);
     t6 = (*out_edx);
     if (((uint8_t)t5) == 0u)
     {

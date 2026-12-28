@@ -16,7 +16,7 @@ uint32_t MeritConfirmMenuSubA_do_reset_thunk_b_a(uintptr_t arg1, uintptr_t in_ed
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t ecx;
+    uintptr_t ecx = (*out_ecx);
     uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;

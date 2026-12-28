@@ -12,8 +12,8 @@ uintptr_t LockColorDriveTaskSubA_vector_deleting_dtor(void *self, uint32_t flag,
     adjusted_self = (uintptr_t)(((struct o_100630c0_v1 *)((unsigned char *)self - XI_BY(52, 76))));
     if (flag & 2u)
     {
-        uintptr_t count = ((struct o_n8384 *)((unsigned char *)((struct o_100630c0_v1 *)adjusted_self) - XI_BY(4, 8)))->f_0;
-        uintptr_t ebp_val = (uintptr_t)(((struct o_n8384 *)((unsigned char *)((struct o_100630c0_v1 *)adjusted_self) - XI_BY(4, 8))));
+        uintptr_t count = ((struct o_n8445 *)((unsigned char *)((struct o_100630c0_v1 *)adjusted_self) - XI_BY(4, 8)))->f_0;
+        uintptr_t ebp_val = (uintptr_t)(((struct o_n8445 *)((unsigned char *)((struct o_100630c0_v1 *)adjusted_self) - XI_BY(4, 8))));
         uint32_t ecx_val = (uint32_t)count * 3u;
         ecx_val = ecx_val * 5u;
         uintptr_t esi_val = (uintptr_t)(&((struct o_100630c0_v1 *)adjusted_self)->a_0[(int32_t)ecx_val]);

@@ -39,8 +39,8 @@ struct o_100027f0_1;
 struct o_10002820_0;
 struct o_10002bc0_v1;
 struct o_10002be0_v0;
-struct o_10002f20_v38;
-struct o_10002f20_v50;
+struct o_10002f20_v39;
+struct o_10002f20_v51;
 struct o_10003070_0;
 struct o_100030a0_0;
 struct o_100030c0_0;
@@ -59,30 +59,29 @@ struct o_10003660_0;
 struct o_10003700_0;
 struct o_10003710_0;
 struct o_10003710_t3;
-struct o_10003710_v50;
+struct o_10003710_v53;
 struct o_10004d80_v2;
 struct o_10004e90_0;
 struct o_10004eb0_0;
 struct o_10005080_0;
 struct o_10005320_8;
 struct o_10005490_5;
-struct o_10005490_v60;
-struct o_10005490_v92;
+struct o_10005490_v61;
+struct o_10005490_v93;
 struct o_10005600_0;
 struct o_10005660_0;
 struct o_10005720_0;
 struct o_10005720_v10;
 struct o_10005720_v26;
 struct o_10005720_v4;
-struct o_100057d0_v230;
-struct o_100057d0_v233;
-struct o_100057d0_v300;
+struct o_100057d0_v232;
+struct o_100057d0_v235;
+struct o_100057d0_v302;
 struct o_10007830_0;
 struct o_100083a0_0;
 struct o_10008770_1;
 struct o_100089d0_0;
 struct o_100089d0_v3;
-struct o_10009100_0;
 struct o_10009640_0;
 struct o_10009670_0;
 struct o_10009680_0;
@@ -110,11 +109,12 @@ struct o_1000be50_v31;
 struct o_1000be50_v36;
 struct o_1000be50_v41;
 struct o_1000be50_v51;
-struct o_1000be50_v55;
-struct o_1000be50_v59;
+struct o_1000cfb0_0;
 struct o_1000cfd0_0;
+struct o_1000cff0_0;
 struct o_1000d040_0;
 struct o_1000d380_0;
+struct o_1000d400_0;
 struct o_1000d600_0;
 struct o_1000d630_0;
 struct o_1000d660_0;
@@ -133,7 +133,6 @@ struct o_1000f5a0_v229;
 struct o_1000f790_1;
 struct o_1000f790_11;
 struct o_1000f790_v123;
-struct o_1000f790_v127;
 struct o_1000f790_v142;
 struct o_1000f790_v156;
 struct o_1000fe50_1;
@@ -158,7 +157,6 @@ struct o_10014cf0_v5;
 struct o_10014db0_0;
 struct o_10014e20_0;
 struct o_10014f90_0;
-struct o_100150c0_0;
 struct o_100151a0_0;
 struct o_100152b0_0;
 struct o_10015430_0;
@@ -187,7 +185,8 @@ struct o_10017bd0_0;
 struct o_10017bf0_0;
 struct o_10017c20_0;
 struct o_10017c20_13;
-struct o_10017d90_v152;
+struct o_10017d90_v153;
+struct o_100182e0_0;
 struct o_10018310_3;
 struct o_10018350_0;
 struct o_10018370_0;
@@ -197,6 +196,7 @@ struct o_10018430_v9;
 struct o_10018550_0;
 struct o_10018840_0;
 struct o_10018ae0_0;
+struct o_10018b00_0;
 struct o_10018b30_0;
 struct o_10018c80_0;
 struct o_10018ce0_0;
@@ -204,6 +204,8 @@ struct o_10018e50_0;
 struct o_10018e90_0;
 struct o_10019030_0;
 struct o_10019210_0;
+struct o_10019230_0;
+struct o_10019240_0;
 struct o_10019250_0;
 struct o_10019270_0;
 struct o_10019360_1;
@@ -231,12 +233,13 @@ struct o_1001a850_0;
 struct o_1001a870_0;
 struct o_1001a890_0;
 struct o_1001a8a0_0;
+struct o_1001abf0_0;
 struct o_1001acb0_0;
 struct o_1001acb0_v29;
 struct o_1001b0f0_1;
 struct o_1001b0f0_2;
 struct o_1001b0f0_v14;
-struct o_1001b0f0_v29;
+struct o_1001b0f0_v30;
 struct o_1001b140_0;
 struct o_1001b140_v12;
 struct o_1001b140_v2;
@@ -271,8 +274,6 @@ struct o_1001d1d0_0;
 struct o_1001d1f0_0;
 struct o_1001d240_0;
 struct o_1001d350_0;
-struct o_1001e380_0;
-struct o_1001e3d0_0;
 struct o_1001e3f0_0;
 struct o_1001e410_v3;
 struct o_1001e470_t3;
@@ -284,8 +285,7 @@ struct o_1001e600_0;
 struct o_1001e7d0_0;
 struct o_1001e7d0_1;
 struct o_1001e8f0_0;
-struct o_10021110_0;
-struct o_10021520_0;
+struct o_1001ee30_0;
 struct o_10021900_1;
 struct o_10021ae0_0;
 struct o_10021ba0_0;
@@ -323,9 +323,9 @@ struct o_100252f0_0;
 struct o_100255c0_1;
 struct o_100255c0_10;
 struct o_100255c0_6;
-struct o_100255c0_v203;
+struct o_100255c0_v204;
 struct o_10025860_0;
-struct o_10025f70_v203;
+struct o_10025f70_v204;
 struct o_10026950_0;
 struct o_10026970_0;
 struct o_10026970_v0;
@@ -345,26 +345,26 @@ struct o_10027cd0_0;
 struct o_10027cf0_0;
 struct o_10028170_0;
 struct o_100282c0_0;
-struct o_10028640_v18;
+struct o_10028640_v19;
 struct o_100287b0_0;
 struct o_10028850_10;
 struct o_10028850_12;
 struct o_10028850_2;
-struct o_10028850_v102;
 struct o_10028850_v103;
-struct o_10028850_v108;
-struct o_10028850_v114;
-struct o_10028850_v121;
+struct o_10028850_v104;
+struct o_10028850_v109;
+struct o_10028850_v115;
 struct o_10028850_v122;
-struct o_10028850_v131;
-struct o_10028850_v139;
-struct o_10028850_v141;
-struct o_10028850_v81;
-struct o_10028850_v88;
-struct o_10028850_v95;
+struct o_10028850_v123;
+struct o_10028850_v132;
+struct o_10028850_v140;
+struct o_10028850_v142;
+struct o_10028850_v82;
+struct o_10028850_v89;
+struct o_10028850_v96;
 struct o_100289f0_0;
 struct o_100289f0_v2;
-struct o_10028a50_v1;
+struct o_10028a50_v2;
 struct o_10028aa0_v12;
 struct o_10028aa0_v17;
 struct o_10028aa0_v21;
@@ -374,8 +374,8 @@ struct o_10028aa0_v37;
 struct o_10028aa0_v4;
 struct o_10028aa0_v47;
 struct o_10028aa0_v52;
-struct o_10028aa0_v62;
 struct o_10028aa0_v63;
+struct o_10028aa0_v64;
 struct o_10028bf0_1;
 struct o_10028bf0_v1;
 struct o_10029220_0;
@@ -414,19 +414,20 @@ struct o_1002b5b0_v1;
 struct o_1002b5e0_0;
 struct o_1002b600_0;
 struct o_1002b640_1;
-struct o_1002b6a0_v3;
+struct o_1002b6a0_v4;
 struct o_1002c360_0;
 struct o_1002c400_0;
 struct o_1002c400_t3;
 struct o_1002c400_v15;
 struct o_1002c520_0;
 struct o_1002c7c0_0;
+struct o_1002c7c0_v0;
 struct o_1002c7e0_0;
 struct o_1002c7e0_v5;
 struct o_1002c800_0;
 struct o_1002c800_v1;
-struct o_1002c800_v5;
-struct o_1002c800_v8;
+struct o_1002c800_v10;
+struct o_1002c800_v6;
 struct o_1002c8f0_v6;
 struct o_1002d640_0;
 struct o_1002d680_0;
@@ -461,7 +462,7 @@ struct o_10035370_0;
 struct o_10035370_v3;
 struct o_10035390_0;
 struct o_10035390_v5;
-struct o_100355f0_v139;
+struct o_100355f0_v140;
 struct o_10035ae0_0;
 struct o_10035f00_v10;
 struct o_10035f00_v2;
@@ -511,12 +512,13 @@ struct o_1003aaf0_v4;
 struct o_1003ab10_v4;
 struct o_1003ab50_0;
 struct o_1003abb0_1;
-struct o_1003abb0_v108;
-struct o_1003abb0_v137;
+struct o_1003abb0_v109;
+struct o_1003abb0_v122;
 struct o_1003abb0_v138;
-struct o_1003abb0_v140;
-struct o_1003abb0_v142;
-struct o_1003abb0_v146;
+struct o_1003abb0_v139;
+struct o_1003abb0_v141;
+struct o_1003abb0_v143;
+struct o_1003abb0_v147;
 struct o_1003ac40_0;
 struct o_1003ac40_2;
 struct o_1003ac40_v8;
@@ -542,24 +544,23 @@ struct o_1003b750_0;
 struct o_1003b780_0;
 struct o_1003b7b0_0;
 struct o_1003b7b0_1;
-struct o_1003b7b0_v22;
-struct o_1003b7b0_v48;
+struct o_1003b7b0_v23;
+struct o_1003b7b0_v49;
 struct o_1003b980_0;
 struct o_1003b980_v6;
 struct o_1003c740_0;
 struct o_1003c740_1;
-struct o_1003c7d0_v15;
+struct o_1003c7d0_v16;
 struct o_1003cb30_0;
 struct o_1003cb30_1;
 struct o_1003d010_0;
 struct o_1003d5f0_v6;
 struct o_1003de40_1;
-struct o_1003de40_v43;
+struct o_1003de40_v44;
 struct o_1003de80_1;
-struct o_1003de80_v34;
+struct o_1003de80_v35;
 struct o_1003df90_0;
 struct o_1003e0d0_5;
-struct o_1003e0d0_v15;
 struct o_1003e2c0_1;
 struct o_1003e450_2;
 struct o_1003e630_0;
@@ -567,7 +568,6 @@ struct o_1003e640_0;
 struct o_1003e660_0;
 struct o_1003ef90_0;
 struct o_1003efa0_0;
-struct o_1003f420_0;
 struct o_1003fb50_0;
 struct o_1003fb70_0;
 struct o_1003fcb0_0;
@@ -579,13 +579,14 @@ struct o_10041f40_0;
 struct o_10041f40_1;
 struct o_10041f40_v21;
 struct o_100425f0_0;
+struct o_10042660_0;
 struct o_10043dd0_0;
 struct o_10043e20_0;
 struct o_10043f00_0;
 struct o_10043f00_v2;
 struct o_10044070_2;
 struct o_10044070_v4;
-struct o_10044250_1;
+struct o_10044490_v10;
 struct o_10044490_v2;
 struct o_10044490_v33;
 struct o_10044490_v41;
@@ -642,7 +643,6 @@ struct o_10052a90_0;
 struct o_10052ab0_0;
 struct o_10052ad0_0;
 struct o_10052af0_0;
-struct o_10052b70_0;
 struct o_10052bb0_0;
 struct o_10052bc0_0;
 struct o_10052c30_0;
@@ -650,6 +650,7 @@ struct o_10052c50_0;
 struct o_10052c90_0;
 struct o_10052d40_0;
 struct o_10052da0_0;
+struct o_10052e20_0;
 struct o_10052e90_0;
 struct o_10052f20_0;
 struct o_10052f80_0;
@@ -693,7 +694,6 @@ struct o_10055520_0;
 struct o_10055520_v12;
 struct o_10055520_v3;
 struct o_10055620_v2;
-struct o_10055640_0;
 struct o_10055650_0;
 struct o_10055a60_0;
 struct o_10055a60_1;
@@ -764,9 +764,10 @@ struct o_1005e7d0_0;
 struct o_1005e7e0_0;
 struct o_1005e880_0;
 struct o_1005ee90_0;
+struct o_1005ee90_1;
 struct o_1005eec0_0;
 struct o_1005f2c0_0;
-struct o_1005f2c0_v10;
+struct o_1005f2c0_v11;
 struct o_1005f3c0_0;
 struct o_1005f660_0;
 struct o_1005ffd0_0;
@@ -778,11 +779,9 @@ struct o_10060330_0;
 struct o_10060450_1;
 struct o_100604b0_0;
 struct o_10060590_0;
-struct o_100605e0_0;
 struct o_10060750_1;
-struct o_100608b0_v10;
+struct o_100608b0_v11;
 struct o_10060910_0;
-struct o_10060940_0;
 struct o_10060960_0;
 struct o_10060960_t3;
 struct o_10060990_0;
@@ -800,12 +799,10 @@ struct o_100612b0_v22;
 struct o_10061380_1;
 struct o_10061380_7;
 struct o_100613d0_1;
-struct o_10061530_1;
-struct o_10061530_v72;
 struct o_100615b0_1;
 struct o_100617b0_1;
-struct o_100617b0_v27;
-struct o_100617b0_v36;
+struct o_100617b0_v28;
+struct o_100617b0_v37;
 struct o_10061920_0;
 struct o_10061ab0_0;
 struct o_10061ab0_t3;
@@ -813,20 +810,24 @@ struct o_10061b50_0;
 struct o_10061c30_0;
 struct o_10061c30_t3;
 struct o_10061db0_0;
-struct o_10061db0_v10;
+struct o_10061db0_v11;
 struct o_10062140_0;
 struct o_10062140_v4;
-struct o_100622c0_v18;
-struct o_100622c0_v25;
-struct o_10062460_v10;
+struct o_100622c0_v19;
+struct o_100622c0_v26;
+struct o_10062460_v11;
+struct o_10062e20_1;
+struct o_10062e20_t3;
+struct o_10062e20_v28;
 struct o_10062e80_1;
 struct o_10062e80_3;
 struct o_10062e80_t3;
-struct o_10062e80_v21;
+struct o_10062e80_v12;
+struct o_10062e80_v19;
 struct o_10062ed0_10;
 struct o_10062ed0_2;
-struct o_10062ed0_v32;
 struct o_10062ed0_v33;
+struct o_10062ed0_v34;
 struct o_10063010_v1;
 struct o_10063010_v12;
 struct o_10063040_v2;
@@ -849,26 +850,31 @@ struct o_10063b20_0;
 struct o_10063b50_0;
 struct o_10063b50_r;
 struct o_10063b80_13;
-struct o_10063b80_v61;
-struct o_10063b80_v82;
-struct o_10063b80_v91;
+struct o_10063b80_v65;
+struct o_10063b80_v86;
+struct o_10063b80_v95;
 struct o_10063c60_0;
 struct o_10064010_1;
 struct o_10064010_8;
-struct o_10064010_v39;
+struct o_10064010_v40;
 struct o_10064190_0;
 struct o_100641b0_0;
+struct o_10064230_1;
+struct o_10064230_v94;
+struct o_10064230_v97;
 struct o_10064360_0;
 struct o_100643b0_0;
 struct o_100643f0_0;
 struct o_10064400_0;
+struct o_10064440_0;
+struct o_10064440_v2;
 struct o_10064760_0;
-struct o_100647c0_v7;
+struct o_100647c0_v8;
 struct o_10064c30_1;
-struct o_10064cd0_v155;
+struct o_10064cd0_v161;
 struct o_10065250_1;
-struct o_10065250_v108;
-struct o_10065250_v78;
+struct o_10065250_v113;
+struct o_10065250_v82;
 struct o_10065910_0;
 struct o_10065910_v9;
 struct o_10065990_0;
@@ -881,12 +887,11 @@ struct o_10065d60_1;
 struct o_10065d90_0;
 struct o_10065dc0_0;
 struct o_10065e00_0;
-struct o_10065e00_v22;
+struct o_10065e00_v26;
 struct o_100668f0_1;
-struct o_100668f0_12;
 struct o_100668f0_2;
 struct o_100668f0_3;
-struct o_100668f0_v42;
+struct o_100668f0_v43;
 struct o_10067160_1;
 struct o_10067160_v281;
 struct o_10067160_v282;
@@ -903,9 +908,8 @@ struct o_10067c60_0;
 struct o_10067c60_1;
 struct o_10067c60_frame;
 struct o_10067de0_0;
-struct o_10067de0_1;
-struct o_10067de0_v9;
 struct o_10068050_0;
+struct o_10068060_0;
 struct o_10068300_0;
 struct o_10068380_v23;
 struct o_100683d0_0;
@@ -951,8 +955,8 @@ struct o_1006b120_0;
 struct o_1006b120_v22;
 struct o_1006b250_0;
 struct o_1006b270_1;
-struct o_1006b3b0_v30;
-struct o_1006b3b0_v39;
+struct o_1006b3b0_v32;
+struct o_1006b3b0_v41;
 struct o_1006b480_0;
 struct o_1006b7a0_0;
 struct o_1006b7c0_0;
@@ -965,12 +969,12 @@ struct o_1006baf0_0;
 struct o_1006baf0_1;
 struct o_1006bb20_0;
 struct o_1006bb20_v0;
-struct o_1006bb40_0;
 struct o_1006bb40_v0;
 struct o_1006bba0_0;
 struct o_1006bc10_0;
 struct o_1006be20_v15;
 struct o_1006c1c0_0;
+struct o_1006c1e0_0;
 struct o_1006c220_1;
 struct o_1006cc40_0;
 struct o_1006cc40_v0;
@@ -982,16 +986,16 @@ struct o_1006cc90_0;
 struct o_1006d3e0_1;
 struct o_1006d9c0_1;
 struct o_1006d9c0_10;
-struct o_1006d9c0_v107;
-struct o_1006d9c0_v114;
+struct o_1006d9c0_v109;
+struct o_1006d9c0_v116;
 struct o_1006e7d0_0;
 struct o_1006e7d0_v6;
 struct o_1006eb70_2;
 struct o_1006eb70_5;
 struct o_1006eb70_v113;
+struct o_10070f60_0;
 struct o_10070f90_0;
 struct o_10070fc0_0;
-struct o_10070fc0_v1;
 struct o_10071180_0;
 struct o_100711b0_0;
 struct o_10071240_0;
@@ -999,13 +1003,13 @@ struct o_10071a20_0;
 struct o_10071a40_0;
 struct o_10071b20_0;
 struct o_10071cb0_0;
-struct o_10071ce0_0;
 struct o_10071de0_t3;
 struct o_10071e90_v0;
 struct o_10071ec0_1;
 struct o_10071ec0_v100;
 struct o_10071ec0_v105;
 struct o_10071ec0_v77;
+struct o_10071ec0_v78;
 struct o_10071ec0_v94;
 struct o_10071f50_v2;
 struct o_10071f70_v2;
@@ -1013,10 +1017,10 @@ struct o_10071fc0_0;
 struct o_10072240_0;
 struct o_10072270_0;
 struct o_100722c0_1;
-struct o_100722c0_v179;
-struct o_100722c0_v193;
-struct o_100722c0_v229;
-struct o_100722c0_v239;
+struct o_100722c0_v180;
+struct o_100722c0_v195;
+struct o_100722c0_v231;
+struct o_100722c0_v241;
 struct o_10072430_1;
 struct o_10072430_v2;
 struct o_100724c0_0;
@@ -1036,10 +1040,10 @@ struct o_10072c30_0;
 struct o_10072db0_0;
 struct o_100732c0_v0;
 struct o_10073a60_0;
-struct o_10073b20_v75;
+struct o_10073b20_v76;
 struct o_10073b20_v84;
-struct o_10073b20_v90;
-struct o_10073ba0_v57;
+struct o_10073b20_v92;
+struct o_10073ba0_v61;
 struct o_10073c30_2;
 struct o_10073c30_v21;
 struct o_10073c30_v27;
@@ -1049,7 +1053,6 @@ struct o_10073e50_v23;
 struct o_10074110_0;
 struct o_10074110_v0;
 struct o_10074140_0;
-struct o_100741e0_1;
 struct o_100742b0_0;
 struct o_10074380_1;
 struct o_10074380_v20;
@@ -1063,15 +1066,15 @@ struct o_100747d0_1;
 struct o_100747f0_1;
 struct o_100747f0_2;
 struct o_100747f0_3;
-struct o_100747f0_v27;
-struct o_100747f0_v32;
-struct o_100747f0_v33;
+struct o_100747f0_v29;
+struct o_100747f0_v35;
+struct o_100747f0_v36;
 struct o_10074850_0;
 struct o_10074870_0;
 struct o_10074890_1;
 struct o_10074890_8;
 struct o_10074920_1;
-struct o_10074920_v51;
+struct o_10074920_v53;
 struct o_10074a30_0;
 struct o_10074a30_v1;
 struct o_10074a50_0;
@@ -1103,11 +1106,12 @@ struct o_10074f60_v0;
 struct o_10075000_v3;
 struct o_10075020_0;
 struct o_10075020_1;
+struct o_100764c0_v11;
 struct o_100769f0_0;
 struct o_10077a00_v1;
 struct o_10077ad0_0;
 struct o_10077ad0_v7;
-struct o_10077ed0_v111;
+struct o_10077ed0_v112;
 struct o_100780d0_v8;
 struct o_100799d0_v0;
 struct o_1007a150_v29;
@@ -1117,7 +1121,7 @@ struct o_1007a730_t3;
 struct o_1007a9a0_v1;
 struct o_1007a9d0_v22;
 struct o_1007b0f0_8;
-struct o_1007b0f0_v31;
+struct o_1007b0f0_v32;
 struct o_1007bb90_v29;
 struct o_1007ca90_v0;
 struct o_1007d5b0_10;
@@ -1126,7 +1130,8 @@ struct o_1007d5b0_v147;
 struct o_1007d5b0_v148;
 struct o_1007d5b0_v151;
 struct o_1007dd40_3;
-struct o_1007eb60_v93;
+struct o_1007eb60_v45;
+struct o_1007eb60_v96;
 struct o_100800a0_v14;
 struct o_100800a0_v3;
 struct o_100800a0_v5;
@@ -1181,6 +1186,7 @@ struct o_10084640_v0;
 struct o_10084670_0;
 struct o_10084690_0;
 struct o_10084690_v0;
+struct o_100846b0_0;
 struct o_100846d0_0;
 struct o_100847c0_2;
 struct o_10084aa0_1;
@@ -1190,7 +1196,6 @@ struct o_10084b00_v0;
 struct o_10084f70_0;
 struct o_10085010_0;
 struct o_10085220_v0;
-struct o_10085240_v0;
 struct o_100852a0_0;
 struct o_100852d0_4;
 struct o_100852d0_v11;
@@ -1200,15 +1205,16 @@ struct o_100852f0_v1;
 struct o_10085450_0;
 struct o_10085490_0;
 struct o_10085490_v0;
+struct o_10085500_0;
 struct o_10085510_0;
 struct o_10085510_v2;
 struct o_10085570_v2;
 struct o_10085570_v75;
 struct o_10085990_0;
 struct o_100859d0_0;
-struct o_100859d0_v4;
+struct o_100859d0_v5;
 struct o_10085ad0_0;
-struct o_10085b50_v44;
+struct o_10085b50_v45;
 struct o_10085bf0_0;
 struct o_10085c90_1;
 struct o_10085c90_2;
@@ -1218,12 +1224,11 @@ struct o_10085c90_v37;
 struct o_10085cf0_1;
 struct o_10085cf0_2;
 struct o_10085cf0_3;
-struct o_10085cf0_v29;
-struct o_10085cf0_v37;
+struct o_10085cf0_v31;
+struct o_10085cf0_v40;
 struct o_10085d50_1;
 struct o_10085d60_0;
 struct o_10085d60_1;
-struct o_100875d0_v0;
 struct o_10087990_v7;
 struct o_10087d80_0;
 struct o_10087db0_0;
@@ -1231,11 +1236,11 @@ struct o_10087dc0_0;
 struct o_10087df0_0;
 struct o_10088240_0;
 struct o_10088250_0;
-struct o_10088270_v10;
-struct o_10088270_v17;
+struct o_10088270_v11;
+struct o_10088270_v18;
 struct o_100882d0_v0;
-struct o_10088320_v10;
-struct o_10088380_v10;
+struct o_10088320_v11;
+struct o_10088380_v11;
 struct o_10089f50_3;
 struct o_1008a160_0;
 struct o_1008a750_0;
@@ -1257,7 +1262,7 @@ struct o_1008e240_0;
 struct o_1008e4b0_0;
 struct o_1008e8d0_0;
 struct o_1008eda0_0;
-struct o_1008eda0_v2;
+struct o_1008eda0_v3;
 struct o_1008edc0_0;
 struct o_1008edc0_2;
 struct o_1008ef60_1;
@@ -1267,11 +1272,11 @@ struct o_1008f200_v0;
 struct o_10092760_1;
 struct o_100929a0_0;
 struct o_10093e30_0;
-struct o_10095680_0;
 struct o_100956c0_0;
 struct o_10095820_0;
 struct o_100961d0_0;
 struct o_10096200_0;
+struct o_100964a0_v10;
 struct o_10097370_0;
 struct o_100973b0_0;
 struct o_10097730_0;
@@ -1292,7 +1297,7 @@ struct o_10099070_0;
 struct o_10099150_1;
 struct o_10099430_2;
 struct o_10099430_v1;
-struct o_100997b0_v60;
+struct o_100997b0_v61;
 struct o_100998d0_2;
 struct o_100998d0_3;
 struct o_100999a0_1;
@@ -1320,12 +1325,13 @@ struct o_1009fd30_v59;
 struct o_1009fd30_v6;
 struct o_1009fd30_v7;
 struct o_100a00c0_0;
-struct o_100a0510_v9;
-struct o_100a05e0_v9;
+struct o_100a0510_v10;
+struct o_100a05e0_v10;
 struct o_100a2160_0;
+struct o_100a2160_v16;
 struct o_100a2160_v5;
 struct o_100a23a0_6;
-struct o_100a2720_v10;
+struct o_100a2720_v11;
 struct o_100a27f0_0;
 struct o_100a2810_v0;
 struct o_100a29b0_0;
@@ -1425,7 +1431,7 @@ struct o_100abc20_2;
 struct o_100abdb0_0;
 struct o_100abfe0_0;
 struct o_100ac010_0;
-struct o_100ac010_v12;
+struct o_100ac010_v13;
 struct o_100ac260_0;
 struct o_100ac260_v1;
 struct o_100ac290_0;
@@ -1436,12 +1442,10 @@ struct o_100acff0_0;
 struct o_100ad010_0;
 struct o_100ad2e0_0;
 struct o_100ad300_0;
-struct o_100ad5e0_v14;
-struct o_100ad5e0_v27;
-struct o_100ad5e0_v31;
-struct o_100ae960_v33;
+struct o_100ae960_v34;
 struct o_100aec20_1;
-struct o_100aec70_v13;
+struct o_100aec70_v14;
+struct o_100af7e0_2;
 struct o_100af7e0_4;
 struct o_100af800_2;
 struct o_100af800_v18;
@@ -1454,11 +1458,15 @@ struct o_100b0380_0;
 struct o_100b04c0_0;
 struct o_100b0510_0;
 struct o_100b34c0_0;
+struct o_100b36d0_0;
+struct o_100b36d0_v1;
+struct o_100b3720_0;
+struct o_100b3720_v0;
 struct o_100b37a0_0;
 struct o_100b37a0_v2;
+struct o_100b37d0_0;
 struct o_100b3820_0;
 struct o_100b3830_0;
-struct o_100b3830_v4;
 struct o_100b38a0_0;
 struct o_100b38a0_v9;
 struct o_100b3e20_0;
@@ -1483,9 +1491,10 @@ struct o_100bda10_v0;
 struct o_100bda30_v0;
 struct o_100be680_0;
 struct o_100be690_0;
-struct o_100be6a0_v22;
+struct o_100be6a0_v23;
 struct o_100be700_1;
-struct o_100be700_v15;
+struct o_100be700_v14;
+struct o_100c1610_0;
 struct o_100c3010_0;
 struct o_100c3020_0;
 struct o_100c3030_0;
@@ -1496,24 +1505,14 @@ struct o_100c3120_0;
 struct o_100c3130_0;
 struct o_100c3140_0;
 struct o_100c3150_0;
-struct o_100c3210_0;
+struct o_100c3170_1;
+struct o_100c3200_0;
 struct o_100c3220_0;
 struct o_100c3220_v11;
 struct o_100c3220_v3;
-struct o_100c3260_0;
-struct o_100c3260_1;
-struct o_100c3260_v6;
-struct o_100c3290_1;
-struct o_100c3290_2;
-struct o_100c3290_t3;
-struct o_100c3290_v28;
-struct o_100c3290_v29;
-struct o_100c3290_v32;
-struct o_100c3290_v33;
-struct o_100c3290_v44;
 struct o_100c3300_0;
-struct o_100c3300_v57;
-struct o_100c3300_v74;
+struct o_100c3300_11;
+struct o_100c3300_v63;
 struct o_100c3920_0;
 struct o_100c39e0_0;
 struct o_100c3bc0_0;
@@ -1525,7 +1524,7 @@ struct o_100c4400_0;
 struct o_100c4b00_v29;
 struct o_100c4bc0_0;
 struct o_100c5410_t3;
-struct o_100c92d0_v10;
+struct o_100c92d0_v11;
 struct o_100c9310_t3;
 struct o_100cbd90_0;
 struct o_100cd3d0_v24;
@@ -1533,6 +1532,7 @@ struct o_100ce0b0_0;
 struct o_100ce0c0_0;
 struct o_100cf030_1;
 struct o_100cf030_v8;
+struct o_100cf160_0;
 struct o_100cf1d0_0;
 struct o_100cf200_0;
 struct o_100cfa50_1;
@@ -1560,11 +1560,13 @@ struct o_100d53f0_0;
 struct o_100d5400_0;
 struct o_100d5460_0;
 struct o_100d5490_0;
-struct o_100d60c0_0;
+struct o_100d60e0_0;
+struct o_100d60e0_v13;
 struct o_100d6180_0;
 struct o_100d6760_0;
 struct o_100d6780_t3;
 struct o_100d6fe0_0;
+struct o_100d7020_0;
 struct o_100d7090_0;
 struct o_100d7160_0;
 struct o_100d73e0_0;
@@ -1638,6 +1640,7 @@ struct o_100dfcf0_1;
 struct o_100dfd40_0;
 struct o_100dfd40_1;
 struct o_100dfda0_1;
+struct o_100dfde0_6;
 struct o_100dfe10_2;
 struct o_100dfe60_0;
 struct o_100dfe60_2;
@@ -1645,13 +1648,13 @@ struct o_100e0370_0;
 struct o_100e0370_1;
 struct o_100e0370_v2;
 struct o_100e0740_v0;
-struct o_100e0c30_v10;
+struct o_100e0c30_v11;
 struct o_100e13c0_0;
 struct o_100e16a0_v28;
 struct o_100e1710_2;
 struct o_100e1710_t3;
+struct o_100e1770_0;
 struct o_100e1790_0;
-struct o_100e1790_v30;
 struct o_100e1c00_v4;
 struct o_100e2990_0;
 struct o_100e2a90_3;
@@ -1662,7 +1665,7 @@ struct o_100e3ee0_0;
 struct o_100e4240_0;
 struct o_100e4340_0;
 struct o_100e43f0_1;
-struct o_100e4b00_v11;
+struct o_100e4b00_v12;
 struct o_100e4be0_0;
 struct o_100e4c00_0;
 struct o_100e4c30_0;
@@ -1671,9 +1674,9 @@ struct o_100e4c80_0;
 struct o_100e4f20_0;
 struct o_100e4f20_1;
 struct o_100e5140_0;
-struct o_100e5340_v12;
-struct o_100e5660_v12;
-struct o_100e5660_v24;
+struct o_100e5340_v13;
+struct o_100e5660_v13;
+struct o_100e5660_v25;
 struct o_100e5900_0;
 struct o_100e5a80_0;
 struct o_100e5ac0_v1;
@@ -1707,29 +1710,29 @@ struct o_100e7970_0;
 struct o_100e79a0_0;
 struct o_100e79f0_0;
 struct o_100e7a10_0;
-struct o_100e8580_v11;
+struct o_100e8580_v12;
 struct o_100e8620_v0;
 struct o_100e88c0_v5;
 struct o_100e8e80_v0;
-struct o_100e9220_v12;
-struct o_100e92a0_v12;
+struct o_100e9220_v13;
+struct o_100e92a0_v13;
 struct o_100e9420_v10;
 struct o_100e9590_v6;
-struct o_100e96f0_v10;
+struct o_100e96f0_v11;
 struct o_100ea780_0;
 struct o_100ea7f0_4;
-struct o_100eac70_v13;
-struct o_100eace0_v13;
+struct o_100eac70_v14;
+struct o_100eace0_v14;
 struct o_100eaf70_0;
 struct o_100eaf70_1;
 struct o_100eaf70_v6;
 struct o_100eafc0_v8;
 struct o_100eaff0_v3;
 struct o_100eb1b0_v3;
-struct o_100eb230_v10;
+struct o_100eb230_v11;
 struct o_100eb5e0_v7;
-struct o_100eb6c0_v10;
-struct o_100eb710_v10;
+struct o_100eb6c0_v11;
+struct o_100eb710_v11;
 struct o_100eb800_v9;
 struct o_100ec4a0_0;
 struct o_100ec4a0_1;
@@ -1739,14 +1742,14 @@ struct o_100f00c0_0;
 struct o_100f0550_0;
 struct o_100f0940_0;
 struct o_100f0940_1;
-struct o_100f0a40_v10;
-struct o_100f0a80_v10;
-struct o_100f0b20_v10;
-struct o_100f0b90_v10;
+struct o_100f0a40_v11;
+struct o_100f0a80_v11;
+struct o_100f0b20_v11;
+struct o_100f0b90_v11;
 struct o_100f0c80_v7;
-struct o_100f0cc0_v14;
-struct o_100f0da0_v14;
-struct o_100f0e70_v14;
+struct o_100f0cc0_v15;
+struct o_100f0da0_v15;
+struct o_100f0e70_v15;
 struct o_100f1380_0;
 struct o_100f1540_0;
 struct o_100f1b20_1;
@@ -1765,17 +1768,17 @@ struct o_100f1d20_v79;
 struct o_100f1e70_1;
 struct o_100f1e70_7;
 struct o_100f1e70_t3;
-struct o_100f1e70_v128;
+struct o_100f1e70_v132;
 struct o_100f1f00_1;
-struct o_100f1f00_v194;
-struct o_100f1f00_v239;
+struct o_100f1f00_v195;
+struct o_100f1f00_v241;
 struct o_100f2020_0;
 struct o_100f2020_1;
-struct o_100f2020_v105;
-struct o_100f2020_v129;
-struct o_100f2020_v29;
-struct o_100f2020_v42;
-struct o_100f2020_v87;
+struct o_100f2020_v108;
+struct o_100f2020_v132;
+struct o_100f2020_v32;
+struct o_100f2020_v45;
+struct o_100f2020_v90;
 struct o_100f2190_0;
 struct o_100f2240_0;
 struct o_100f2240_v1;
@@ -1790,11 +1793,12 @@ struct o_100f27e0_16;
 struct o_100f27e0_18;
 struct o_100f27e0_2;
 struct o_100f27e0_21;
-struct o_100f27e0_v205;
-struct o_100f27e0_v232;
-struct o_100f27e0_v239;
+struct o_100f27e0_v207;
+struct o_100f27e0_v234;
+struct o_100f27e0_v241;
 struct o_100f28b0_0;
 struct o_100f29e0_0;
+struct o_100f2a40_v14;
 struct o_100f2a70_1;
 struct o_100f2c40_0;
 struct o_100f3050_1;
@@ -1817,14 +1821,14 @@ struct o_100f5060_0;
 struct o_100f5200_1;
 struct o_100f5500_0;
 struct o_100f5740_1;
-struct o_100f5740_v41;
+struct o_100f5740_v42;
 struct o_100f5d10_1;
 struct o_100f5d10_12;
-struct o_100f5d10_v259;
+struct o_100f5d10_v265;
 struct o_100f6230_1;
 struct o_100f62c0_1;
 struct o_100f6340_1;
-struct o_100f6340_v79;
+struct o_100f6340_v81;
 struct o_100f6cf0_4;
 struct o_100f6df0_3;
 struct o_100f6df0_v162;
@@ -1832,21 +1836,21 @@ struct o_100f7020_v1;
 struct o_100f7680_0;
 struct o_100f7790_t3;
 struct o_100f7790_v60;
-struct o_100f7790_v61;
-struct o_100f7790_v72;
-struct o_100f7bc0_v10;
+struct o_100f7790_v62;
+struct o_100f7790_v74;
+struct o_100f7bc0_v11;
 struct o_100f7fe0_0;
 struct o_100f80f0_0;
 struct o_100f8240_0;
 struct o_100f8400_0;
 struct o_100f8400_1;
 struct o_100f8660_2;
-struct o_100f87e0_v11;
-struct o_100f8930_v14;
-struct o_100f8970_v13;
+struct o_100f87e0_v12;
+struct o_100f8930_v15;
+struct o_100f8970_v14;
 struct o_100f8ad0_0;
-struct o_100f8cc0_v11;
-struct o_100f8d30_v11;
+struct o_100f8cc0_v12;
+struct o_100f8d30_v12;
 struct o_100f91e0_0;
 struct o_100f9220_1;
 struct o_100f9510_0;
@@ -1870,11 +1874,11 @@ struct o_100fbb80_v51;
 struct o_100fbd40_0;
 struct o_100fc140_0;
 struct o_100fc540_v14;
-struct o_100fc680_v11;
-struct o_100fc730_v9;
-struct o_100fc7b0_v10;
-struct o_100fc7f0_v10;
-struct o_100fc830_v10;
+struct o_100fc680_v12;
+struct o_100fc730_v10;
+struct o_100fc7b0_v11;
+struct o_100fc7f0_v11;
+struct o_100fc830_v11;
 struct o_100fc9c0_v6;
 struct o_100fca00_0;
 struct o_100fcb70_2;
@@ -1885,12 +1889,12 @@ struct o_100fce80_v1;
 struct o_100fcea0_v3;
 struct o_100fced0_v4;
 struct o_100fcf00_1;
-struct o_100fcf00_v12;
+struct o_100fcf00_v13;
 struct o_100fcf30_7;
-struct o_100fcf30_v12;
+struct o_100fcf30_v13;
 struct o_100fcf60_v1;
-struct o_100fd0b0_v11;
-struct o_100fd680_v10;
+struct o_100fd0b0_v12;
+struct o_100fd680_v11;
 struct o_100fd860_0;
 struct o_100fd9d0_1;
 struct o_100fd9d0_v23;
@@ -1953,8 +1957,8 @@ struct o_10104060_1;
 struct o_10104170_0;
 struct o_101041e0_1;
 struct o_10104e50_0;
-struct o_10105930_v1;
-struct o_10105930_v27;
+struct o_10105930_v29;
+struct o_10105930_v3;
 struct o_101061b0_1;
 struct o_10106c80_1;
 struct o_10106c80_2;
@@ -1967,6 +1971,8 @@ struct o_10106eb0_2;
 struct o_10106eb0_v27;
 struct o_10106f20_0;
 struct o_10107610_0;
+struct o_10107650_0;
+struct o_10107660_0;
 struct o_10107670_0;
 struct o_101076e0_0;
 struct o_10107720_0;
@@ -1994,14 +2000,14 @@ struct o_10107f70_0;
 struct o_10108040_0;
 struct o_101080a0_0;
 struct o_10108350_0;
-struct o_10108350_v19;
-struct o_10108350_v25;
+struct o_10108350_v20;
+struct o_10108350_v26;
 struct o_10108460_3;
 struct o_101086c0_0;
 struct o_101088c0_1;
 struct o_101088c0_2;
 struct o_101088c0_t3;
-struct o_101088c0_v55;
+struct o_101088c0_v56;
 struct o_10109000_0;
 struct o_10109000_v21;
 struct o_101090a0_0;
@@ -2045,7 +2051,7 @@ struct o_1010b6d0_v13;
 struct o_1010b6d0_v19;
 struct o_1010b6d0_v36;
 struct o_1010b750_t3;
-struct o_1010b750_v29;
+struct o_1010b750_v31;
 struct o_1010ba90_0;
 struct o_1010ba90_1;
 struct o_1010ba90_v2;
@@ -2076,9 +2082,9 @@ struct o_1010e1d0_0;
 struct o_1010e1d0_v11;
 struct o_1010e1d0_v3;
 struct o_1010f270_0;
-struct o_1010f270_v19;
-struct o_1010f270_v38;
-struct o_1010f270_v66;
+struct o_1010f270_v20;
+struct o_1010f270_v39;
+struct o_1010f270_v67;
 struct o_1010f300_0;
 struct o_1010f350_0;
 struct o_1010f350_2;
@@ -2114,9 +2120,9 @@ struct o_10111450_1;
 struct o_10111450_v25;
 struct o_101114d0_0;
 struct o_101114d0_t3;
-struct o_101114d0_v27;
-struct o_101114d0_v33;
-struct o_101114d0_v35;
+struct o_101114d0_v29;
+struct o_101114d0_v36;
+struct o_101114d0_v38;
 struct o_10111580_0;
 struct o_101115b0_0;
 struct o_101115b0_v0;
@@ -2154,7 +2160,7 @@ struct o_10112fe0_0;
 struct o_10113000_0;
 struct o_10113090_0;
 struct o_101130c0_0;
-struct o_101140e0_1;
+struct o_10114910_0;
 struct o_10115500_1;
 struct o_10115520_0;
 struct o_10115720_0;
@@ -2198,8 +2204,10 @@ struct o_10118530_v3;
 struct o_101185c0_0;
 struct o_101187f0_0;
 struct o_10118830_0;
-struct o_10118830_v12;
+struct o_10118830_v13;
 struct o_101188c0_0;
+struct o_10118900_0;
+struct o_10118900_v12;
 struct o_101189e0_0;
 struct o_101189e0_v11;
 struct o_10118a20_t3;
@@ -2212,9 +2220,10 @@ struct o_10118c50_1;
 struct o_10118f10_0;
 struct o_10118f20_0;
 struct o_10118f30_0;
+struct o_10118f30_v6;
 struct o_10118f40_0;
 struct o_101190f0_0;
-struct o_101192b0_v9;
+struct o_101192b0_v10;
 struct o_10119300_0;
 struct o_101193a0_0;
 struct o_101193c0_0;
@@ -2247,6 +2256,7 @@ struct o_1011aa30_0;
 struct o_1011aae0_0;
 struct o_1011ad50_v10;
 struct o_1011ad50_v8;
+struct o_1011adb0_0;
 struct o_1011adb0_v14;
 struct o_1011ade0_v14;
 struct o_1011ae10_v11;
@@ -2268,9 +2278,9 @@ struct o_1011b910_v16;
 struct o_1011ba30_0;
 struct o_1011ba90_0;
 struct o_1011bae0_0;
-struct o_1011bae0_v16;
-struct o_1011bae0_v43;
-struct o_1011bae0_v56;
+struct o_1011bae0_v17;
+struct o_1011bae0_v44;
+struct o_1011bae0_v57;
 struct o_1011c5d0_v11;
 struct o_1011c810_0;
 struct o_1011c850_0;
@@ -2282,15 +2292,17 @@ struct o_1011d1b0_v123;
 struct o_1011d1b0_v98;
 struct o_1011e230_0;
 struct o_1011e270_0;
+struct o_1011e2a0_0;
+struct o_1011e2a0_v6;
 struct o_1011e6d0_0;
-struct o_1011e6d0_v26;
-struct o_1011e6d0_v37;
+struct o_1011e6d0_v27;
 struct o_1011e800_0;
 struct o_1011e800_v25;
-struct o_1011e800_v86;
+struct o_1011e800_v87;
 struct o_1011f2d0_0;
 struct o_1011fa80_0;
 struct o_1011fa80_t3;
+struct o_1011ff00_1;
 struct o_10120290_0;
 struct o_10120590_0;
 struct o_101207b0_0;
@@ -2365,6 +2377,9 @@ struct o_1012aa30_0;
 struct o_1012aa30_3;
 struct o_1012aa50_1;
 struct o_1012ad40_0;
+struct o_1012aed0_0;
+struct o_1012aed0_t3;
+struct o_1012aed0_v5;
 struct o_1012b380_0;
 struct o_1012bef0_0;
 struct o_1012c210_0;
@@ -2411,7 +2426,6 @@ struct o_10131f10_0;
 struct o_10132140_1;
 struct o_10132180_0;
 struct o_101333c0_0;
-struct o_101339f0_v6;
 struct o_10134d90_t3;
 struct o_10134d90_v13;
 struct o_10134d90_v6;
@@ -2457,6 +2471,8 @@ struct o_10139f40_0;
 struct o_10139f90_0;
 struct o_10139f90_3;
 struct o_10139fb0_0;
+struct o_1013a030_0;
+struct o_1013a070_0;
 struct o_1013a160_1;
 struct o_1013a330_0;
 struct o_1013a330_v4;
@@ -2497,7 +2513,6 @@ struct o_10141430_0;
 struct o_10141470_0;
 struct o_10141a20_0;
 struct o_10141e90_v22;
-struct o_10141ed0_v19;
 struct o_10142280_v12;
 struct o_10142280_v19;
 struct o_10142280_v34;
@@ -2560,8 +2575,8 @@ struct o_10149040_0;
 struct o_101498f0_0;
 struct o_101498f0_v2;
 struct o_1014a230_0;
-struct o_1014a460_v21;
-struct o_1014a460_v46;
+struct o_1014a460_v22;
+struct o_1014a460_v47;
 struct o_1014a890_0;
 struct o_1014a8c0_0;
 struct o_1014b720_0;
@@ -2606,7 +2621,6 @@ struct o_101509d0_0;
 struct o_10150c50_0;
 struct o_10150cd0_0;
 struct o_10150e30_0;
-struct o_10151100_0;
 struct o_10151140_0;
 struct o_10151310_0;
 struct o_10151340_0;
@@ -2619,10 +2633,10 @@ struct o_10152490_v116;
 struct o_10152490_v138;
 struct o_10152490_v89;
 struct o_10152710_0;
-struct o_10152f20_v32;
-struct o_10152ff0_v21;
+struct o_10152f20_v33;
+struct o_10152ff0_v24;
 struct o_10153100_0;
-struct o_10153a40_v56;
+struct o_10153a40_v57;
 struct o_10153fb0_0;
 struct o_10154040_0;
 struct o_101544f0_0;
@@ -2633,7 +2647,6 @@ struct o_10154a00_v19;
 struct o_10154a90_0;
 struct o_10154ab0_0;
 struct o_10154ad0_0;
-struct o_10154b10_0;
 struct o_10154b30_0;
 struct o_10154b90_0;
 struct o_10154cb0_0;
@@ -2677,7 +2690,6 @@ struct o_10156460_0;
 struct o_101564f0_1;
 struct o_10156600_0;
 struct o_10156620_0;
-struct o_10156630_2;
 struct o_101566e0_0;
 struct o_101566e0_1;
 struct o_10156760_0;
@@ -2714,9 +2726,6 @@ struct o_101578d0_0;
 struct o_101578e0_0;
 struct o_101579b0_0;
 struct o_10157b10_0;
-struct o_101581e0_1;
-struct o_101581e0_v147;
-struct o_101581e0_v183;
 struct o_101583f0_1;
 struct o_101583f0_10;
 struct o_101583f0_7;
@@ -2737,6 +2746,7 @@ struct o_10159600_1;
 struct o_10159640_0;
 struct o_10159640_v0;
 struct o_101597f0_0;
+struct o_101598a0_0;
 struct o_10159910_v1;
 struct o_10159ba0_1;
 struct o_10159c80_0;
@@ -2751,12 +2761,14 @@ struct o_1015b190_0;
 struct o_1015b1e0_0;
 struct o_1015b240_0;
 struct o_1015b300_1;
-struct o_1015b300_v28;
+struct o_1015b300_v29;
 struct o_1015b6c0_0;
 struct o_1015b6f0_0;
 struct o_1015b890_0;
 struct o_1015bb80_1;
 struct o_1015bbd0_v34;
+struct o_1015bd70_13;
+struct o_1015bdb0_5;
 struct o_1015bedd_1;
 struct o_1015c050_0;
 struct o_1015ccc0_0;
@@ -2773,7 +2785,7 @@ struct o_1015dce0_v0;
 struct o_1015df80_0;
 struct o_1015df80_t3;
 struct o_1015dfd0_0;
-struct o_1015dfd0_v12;
+struct o_1015dfd0_v13;
 struct o_1015e090_0;
 struct o_1015e6e0_0;
 struct o_1015e6e0_3;
@@ -2795,6 +2807,7 @@ struct o_10160290_0;
 struct o_101602c0_0;
 struct o_101602f0_0;
 struct o_101602f0_8;
+struct o_101602f0_v35;
 struct o_101606a0_0;
 struct o_101606d0_0;
 struct o_101606e0_0;
@@ -2805,7 +2818,7 @@ struct o_10160ca0_0;
 struct o_10160db0_0;
 struct o_10160e00_0;
 struct o_10160e40_0;
-struct o_10160e40_v25;
+struct o_10160e40_t3;
 struct o_10160ea0_0;
 struct o_10160f00_v4;
 struct o_101610c0_0;
@@ -2837,10 +2850,12 @@ struct o_101618e0_0;
 struct o_10161bf0_0;
 struct o_10161c20_0;
 struct o_10161c20_v0;
-struct o_101622a0_v2;
+struct o_10162010_v64;
+struct o_10162010_v69;
+struct o_101622a0_v3;
 struct o_101624b0_0;
 struct o_10162510_0;
-struct o_10162510_v4;
+struct o_10162510_v5;
 struct o_10162540_0;
 struct o_10162e00_0;
 struct o_10162ea0_0;
@@ -2860,7 +2875,7 @@ struct o_10163fa0_0;
 struct o_101641b0_0;
 struct o_10164560_0;
 struct o_10164580_0;
-struct o_10164580_v0;
+struct o_10164580_v1;
 struct o_10164660_0;
 struct o_101646a0_0;
 struct o_10164730_0;
@@ -2903,8 +2918,8 @@ struct o_101674c0_v0;
 struct o_10167940_0;
 struct o_101679a0_1;
 struct o_101679a0_13;
-struct o_101679a0_v110;
-struct o_101679a0_v162;
+struct o_101679a0_v111;
+struct o_101679a0_v163;
 struct o_10167ad0_1;
 struct o_10167ad0_2;
 struct o_10167ad0_3;
@@ -3029,8 +3044,8 @@ struct o_1017af80_v23;
 struct o_1017b310_1;
 struct o_1017b310_6;
 struct o_1017b310_9;
-struct o_1017b310_v120;
-struct o_1017b310_v122;
+struct o_1017b310_v121;
+struct o_1017b310_v123;
 struct o_1017b310_v75;
 struct o_1017b310_v83;
 struct o_1017b310_v93;
@@ -3069,7 +3084,7 @@ struct o_10187000_0;
 struct o_10187010_0;
 struct o_10187460_0;
 struct o_101874f0_1;
-struct o_101874f0_v127;
+struct o_101874f0_v131;
 struct o_101875c0_0;
 struct o_101875e0_0;
 struct o_10187600_0;
@@ -3088,20 +3103,22 @@ struct o_10188b10_v35;
 struct o_10189400_0;
 struct o_10189bd0_0;
 struct o_1018a2f0_0;
+struct o_1018ad50_0;
 struct o_1018ad60_0;
 struct o_1018ad70_0;
 struct o_1018ad80_0;
 struct o_1018ada0_0;
 struct o_1018ada0_v1;
 struct o_1018ade0_1;
-struct o_1018ade0_v123;
-struct o_1018ade0_v129;
-struct o_1018ade0_v145;
+struct o_1018ade0_v125;
+struct o_1018ade0_v131;
+struct o_1018ade0_v148;
 struct o_1018b8c0_0;
 struct o_1018b8d0_0;
 struct o_1018b9a0_1;
 struct o_1018bb10_0;
 struct o_1018bb20_0;
+struct o_1018bd30_0;
 struct o_1018c0c0_v2;
 struct o_1018c610_0;
 struct o_1018c690_0;
@@ -3214,7 +3231,6 @@ struct o_10197f50_0;
 struct o_10197f90_0;
 struct o_10198320_0;
 struct o_10198370_0;
-struct o_10198fa0_0;
 struct o_10199090_0;
 struct o_101990c0_0;
 struct o_10199140_0;
@@ -3234,13 +3250,14 @@ struct o_1019ad20_0;
 struct o_1019af50_0;
 struct o_1019b5e0_0;
 struct o_1019b890_0;
+struct o_1019b950_0;
 struct o_1019bc10_0;
 struct o_1019bcb0_0;
 struct o_1019bfa0_0;
 struct o_1019bfe0_0;
 struct o_1019c0c0_0;
+struct o_1019c100_0;
 struct o_1019c190_0;
-struct o_1019c210_0;
 struct o_1019c800_0;
 struct o_1019ccf0_t3;
 struct o_1019cdc0_v13;
@@ -3254,7 +3271,6 @@ struct o_1019d6b0_0;
 struct o_1019d790_0;
 struct o_1019d8b0_0;
 struct o_1019df40_0;
-struct o_1019df40_1;
 struct o_1019dfa0_0;
 struct o_1019e260_0;
 struct o_1019e800_1;
@@ -3268,6 +3284,7 @@ struct o_1019ebb0_v2;
 struct o_1019ec00_0;
 struct o_1019ed00_0;
 struct o_1019ed10_0;
+struct o_1019ed40_0;
 struct o_1019ed50_0;
 struct o_1019ed60_0;
 struct o_1019f670_0;
@@ -3344,7 +3361,6 @@ struct o_101a2b60_0;
 struct o_101a2bc0_0;
 struct o_101a2be0_0;
 struct o_101a2c80_0;
-struct o_101a2e00_0;
 struct o_101a2e60_0;
 struct o_101a32b0_0;
 struct o_101a3300_0;
@@ -3355,8 +3371,6 @@ struct o_101a3cf0_0;
 struct o_101a3d90_0;
 struct o_101a43b0_0;
 struct o_101a43b0_v4;
-struct o_101a4410_0;
-struct o_101a4440_0;
 struct o_101a4480_0;
 struct o_101a47d0_0;
 struct o_101a47e0_0;
@@ -3368,15 +3382,10 @@ struct o_101a5da0_v63;
 struct o_101a5ec0_0;
 struct o_101a5f10_0;
 struct o_101a6430_0;
-struct o_101a6560_0;
-struct o_101a6560_v4;
-struct o_101a65e0_0;
-struct o_101a6610_0;
 struct o_101a69d0_0;
-struct o_101a69f0_0;
 struct o_101a6c10_0;
 struct o_101a7170_1;
-struct o_101a7170_v57;
+struct o_101a7170_v58;
 struct o_101a7280_0;
 struct o_101a74f0_0;
 struct o_101a75a0_2;
@@ -3387,11 +3396,14 @@ struct o_101a8750_0;
 struct o_101a8a40_0;
 struct o_101a8a40_v1;
 struct o_101a8a60_0;
+struct o_101a8c80_0;
 struct o_101a8c80_v10;
 struct o_101a8c80_v17;
 struct o_101a8c80_v37;
 struct o_101a8c80_v44;
 struct o_101aa000_6;
+struct o_101aa000_7;
+struct o_101aa000_v353;
 struct o_101aa000_v358;
 struct o_101aaa50_2;
 struct o_101ab4b0_0;
@@ -3426,6 +3438,8 @@ struct o_101ad840_0;
 struct o_101adf20_1;
 struct o_101adf20_7;
 struct o_101ae3e0_3;
+struct o_101ae600_v127;
+struct o_101ae600_v130;
 struct o_101ae720_7;
 struct o_101ae720_v125;
 struct o_101aebe0_0;
@@ -3443,6 +3457,7 @@ struct o_101b4630_0;
 struct o_101b4630_1;
 struct o_101b4660_0;
 struct o_101b46a0_0;
+struct o_101b46d0_0;
 struct o_101b4710_0;
 struct o_101b48b0_0;
 struct o_101b4bb0_0;
@@ -3452,7 +3467,6 @@ struct o_101b4f20_0;
 struct o_101b4f60_0;
 struct o_101b5020_0;
 struct o_101b56c0_0;
-struct o_101b5800_0;
 struct o_101b5c70_0;
 struct o_101b5cc0_0;
 struct o_101b5cd0_0;
@@ -3502,8 +3516,8 @@ struct o_101b9f90_v20;
 struct o_101b9f90_v27;
 struct o_101b9f90_v35;
 struct o_101b9ff0_0;
-struct o_101b9ff0_v31;
-struct o_101ba030_v32;
+struct o_101b9ff0_v32;
+struct o_101ba030_v33;
 struct o_101ba080_0;
 struct o_101ba080_v2;
 struct o_101ba080_v7;
@@ -3528,8 +3542,10 @@ struct o_101ba570_0;
 struct o_101ba5c0_0;
 struct o_101ba6e0_0;
 struct o_101badd0_0;
+struct o_101bae20_0;
 struct o_101bae30_0;
 struct o_101baec0_0;
+struct o_101bb050_0;
 struct o_101bb070_0;
 struct o_101bb070_v1;
 struct o_101bb100_0;
@@ -3540,6 +3556,7 @@ struct o_101bb5a0_0;
 struct o_101bb5a0_8;
 struct o_101bb740_0;
 struct o_101bb740_3;
+struct o_101bb740_7;
 struct o_101bb9e0_0;
 struct o_101bbe50_0;
 struct o_101bc6f0_0;
@@ -3586,7 +3603,8 @@ struct o_101c4a50_0;
 struct o_101c4a50_v0;
 struct o_101c4bb0_0;
 struct o_101c4ca0_0;
-struct o_101c5930_1;
+struct o_101c5b30_1;
+struct o_101c5b30_v15;
 struct o_101c5bb0_0;
 struct o_101c5bb0_v1;
 struct o_101c6020_1;
@@ -3628,14 +3646,15 @@ struct o_101c80a0_0;
 struct o_101c8150_1;
 struct o_101c8230_0;
 struct o_101c86e0_0;
-struct o_101c8c90_v8;
-struct o_101c9550_v149;
-struct o_101c9550_v152;
+struct o_101c8c90_1;
+struct o_101c9550_v150;
+struct o_101c9550_v153;
 struct o_101cb230_v3;
 struct o_101cb740_v0;
 struct o_101cbac0_1;
 struct o_101cbb50_v6;
 struct o_101cbb80_0;
+struct o_101cbbe0_3;
 struct o_101cbcb0_v0;
 struct o_101cbcf0_v0;
 struct o_101cbd30_v0;
@@ -3647,6 +3666,7 @@ struct o_101cc3a0_1;
 struct o_101cc3e0_v0;
 struct o_101cc400_v4;
 struct o_101cc510_v0;
+struct o_101cc520_0;
 struct o_101cc550_v0;
 struct o_101cc560_0;
 struct o_101cc830_0;
@@ -3674,7 +3694,7 @@ struct o_101cfa00_v82;
 struct o_101d0740_0;
 struct o_101d0740_v0;
 struct o_101d0780_0;
-struct o_101d0780_v26;
+struct o_101d0780_v27;
 struct o_101d0860_0;
 struct o_101d0880_0;
 struct o_101d08c0_0;
@@ -3693,17 +3713,15 @@ struct o_101d3b90_0;
 struct o_101d3e10_0;
 struct o_101d3e10_t3;
 struct o_101d3f60_0;
-struct o_101d4080_v21;
-struct o_101d4080_v33;
-struct o_101d4080_v54;
 struct o_101d4ba0_0;
 struct o_101d4be0_0;
 struct o_101d4c20_v0;
 struct o_101d5680_0;
 struct o_101d5cd0_1;
-struct o_101d5cd0_v204;
-struct o_101d5cd0_v211;
+struct o_101d5cd0_v207;
+struct o_101d5cd0_v214;
 struct o_101d5dd0_1;
+struct o_101d5dd0_2;
 struct o_101d5e00_0;
 struct o_101d5e50_0;
 struct o_101d5e50_1;
@@ -3749,10 +3767,10 @@ struct o_101da160_v76;
 struct o_101da160_v81;
 struct o_101da2e0_8;
 struct o_101da2e0_9;
-struct o_101da2e0_v222;
-struct o_101da2e0_v264;
-struct o_101da2e0_v265;
-struct o_101da2e0_v289;
+struct o_101da2e0_v226;
+struct o_101da2e0_v269;
+struct o_101da2e0_v270;
+struct o_101da2e0_v294;
 struct o_101da730_0;
 struct o_101db9e0_v12;
 struct o_101db9e0_v8;
@@ -3763,6 +3781,7 @@ struct o_101dc230_0;
 struct o_101dc230_v5;
 struct o_101dc5a0_0;
 struct o_101dc610_0;
+struct o_101dc630_0;
 struct o_101dcc50_2;
 struct o_101dcf00_0;
 struct o_101dcf00_v2;
@@ -3784,9 +3803,7 @@ struct o_101deca0_0;
 struct o_101df180_0;
 struct o_101df1a0_0;
 struct o_101df620_0;
-struct o_101df620_v36;
-struct o_101dfc80_v27;
-struct o_101dfc80_v69;
+struct o_101e0190_0;
 struct o_101e0700_0;
 struct o_101e08e0_0;
 struct o_101e0c10_0;
@@ -3813,13 +3830,12 @@ struct o_101e1d20_v0;
 struct o_101e1eb0_1;
 struct o_101e1eb0_2;
 struct o_101e1eb0_3;
-struct o_101e1eb0_v40;
+struct o_101e1eb0_v43;
 struct o_101e1f20_v2;
 struct o_101e1f40_0;
 struct o_101e1f40_t3;
 struct o_101e2320_0;
 struct o_101e2320_1;
-struct o_101e2320_v32;
 struct o_101e2320_v68;
 struct o_101e2320_v77;
 struct o_101e2320_v9;
@@ -3847,13 +3863,13 @@ struct o_101e5750_0;
 struct o_101e5b40_0;
 struct o_101e5b80_0;
 struct o_101e5ba0_0;
-struct o_101e5ea0_v25;
+struct o_101e5ea0_v26;
 struct o_101e6510_0;
 struct o_101e6ac0_0;
 struct o_101e6d80_0;
 struct o_101e6d80_v13;
 struct o_101e6d80_v4;
-struct o_101e8200_v5;
+struct o_101e8200_v6;
 struct o_101e8260_0;
 struct o_101e8da0_0;
 struct o_101e9010_1;
@@ -3903,7 +3919,7 @@ struct o_101f11e0_0;
 struct o_101f2780_0;
 struct o_101f2d70_0;
 struct o_101f36d0_0;
-struct o_101f3780_v1;
+struct o_101f3780_v2;
 struct o_101f44b0_0;
 struct o_101f4af0_0;
 struct o_101f4af0_v1;
@@ -3915,9 +3931,11 @@ struct o_101f67c0_0;
 struct o_101f6870_0;
 struct o_101f6870_3;
 struct o_101f6940_1;
-struct o_101f7300_v2;
+struct o_101f7080_0;
+struct o_101f7080_v46;
 struct o_101f7430_v2;
 struct o_101f7b40_t3;
+struct o_101f7bf0_0;
 struct o_101f8890_0;
 struct o_101f8da0_0;
 struct o_101f8e30_0;
@@ -3958,12 +3976,12 @@ struct o_101fdb40_0;
 struct o_101fdb40_v9;
 struct o_101fe3c0_0;
 struct o_101fe430_0;
-struct o_101fe4d0_v18;
+struct o_101fe4d0_v19;
 struct o_101fe540_0;
 struct o_101fe650_1;
 struct o_101fe760_1;
-struct o_101fe760_v210;
-struct o_101fe760_v259;
+struct o_101fe760_v211;
+struct o_101fe760_v263;
 struct o_101fe9a0_1;
 struct o_101fea40_0;
 struct o_101fea40_3;
@@ -3980,7 +3998,6 @@ struct o_10200280_0;
 struct o_10200280_v8;
 struct o_10200650_0;
 struct o_10200780_0;
-struct o_10200b60_0;
 struct o_10201020_0;
 struct o_102010a0_0;
 struct o_102010e0_0;
@@ -3990,17 +4007,19 @@ struct o_10201670_0;
 struct o_10201c90_0;
 struct o_10201cc0_0;
 struct o_102022b0_0;
-struct o_102022b0_v13;
-struct o_102022b0_v8;
+struct o_102022b0_v14;
+struct o_102022b0_v9;
 struct o_10203520_0;
 struct o_10204c60_10;
+struct o_10204cd0_v30;
 struct o_10205470_0;
 struct o_102054a0_0;
 struct o_102054a0_v13;
+struct o_10205500_0;
 struct o_10205ba0_0;
 struct o_10205d40_0;
 struct o_10205e20_1;
-struct o_10205e20_v36;
+struct o_10205e20_v39;
 struct o_10205e70_0;
 struct o_10205ff0_0;
 struct o_10206420_0;
@@ -4010,6 +4029,7 @@ struct o_102073f0_0;
 struct o_10207830_0;
 struct o_102078b0_0;
 struct o_102078b0_v17;
+struct o_10207920_0;
 struct o_10208500_0;
 struct o_10208550_0;
 struct o_102085c0_0;
@@ -4023,11 +4043,11 @@ struct o_102098d0_0;
 struct o_102098f0_0;
 struct o_10209920_0;
 struct o_10209920_3;
-struct o_10209920_v176;
+struct o_10209920_v177;
 struct o_10209b90_0;
 struct o_10209bc0_0;
-struct o_1020b330_v11;
-struct o_1020b330_v13;
+struct o_1020b330_v12;
+struct o_1020b330_v14;
 struct o_1020b4a0_0;
 struct o_1020b980_0;
 struct o_1020b9a0_0;
@@ -4058,6 +4078,7 @@ struct o_1020fe70_3;
 struct o_1020fea0_0;
 struct o_1020fec0_3;
 struct o_1020fee0_0;
+struct o_1020fee0_v12;
 struct o_10210260_v9;
 struct o_10210d60_0;
 struct o_102117b0_0;
@@ -4084,6 +4105,7 @@ struct o_10214470_0;
 struct o_102146f0_0;
 struct o_10214760_0;
 struct o_102148e0_0;
+struct o_102148e0_v2;
 struct o_10215700_0;
 struct o_10215700_v5;
 struct o_10215a20_0;
@@ -4102,11 +4124,11 @@ struct o_102175a0_0;
 struct o_10218020_0;
 struct o_102180b0_0;
 struct o_10218110_0;
-struct o_102197d0_0;
 struct o_1021bbd0_v2;
 struct o_1021c160_0;
 struct o_1021c680_0;
 struct o_1021cb80_0;
+struct o_1021cb80_v7;
 struct o_1021d270_0;
 struct o_1021d290_0;
 struct o_1021d290_1;
@@ -4196,7 +4218,7 @@ struct o_102271b0_0;
 struct o_102272b0_0;
 struct o_102272b0_1;
 struct o_102277e0_v10;
-struct o_102277e0_v22;
+struct o_102277e0_v23;
 struct o_10227900_0;
 struct o_10227910_0;
 struct o_10227920_0;
@@ -4209,6 +4231,7 @@ struct o_10227af0_0;
 struct o_10227af0_6;
 struct o_10227ea0_0;
 struct o_10227eb0_0;
+struct o_10227f40_0;
 struct o_10228300_0;
 struct o_10228340_0;
 struct o_10228a90_v5;
@@ -4228,6 +4251,7 @@ struct o_1022b1a0_v16;
 struct o_1022b1a0_v2;
 struct o_1022b260_v2;
 struct o_1022b330_v11;
+struct o_1022b5a0_v11;
 struct o_1022bfb0_0;
 struct o_1022c000_1;
 struct o_1022c030_0;
@@ -4236,6 +4260,7 @@ struct o_1022d9f0_v0;
 struct o_1022dad0_v1;
 struct o_1022de70_1;
 struct o_1022eab0_0;
+struct o_1022ed10_0;
 struct o_1022ed30_0;
 struct o_1022edf0_0;
 struct o_1022ee80_0;
@@ -4254,7 +4279,7 @@ struct o_10230310_1;
 struct o_10230410_0;
 struct o_102305e0_1;
 struct o_102305e0_13;
-struct o_102305e0_v131;
+struct o_102305e0_v135;
 struct o_102306d0_0;
 struct o_102306e0_0;
 struct o_10230700_0;
@@ -4275,14 +4300,14 @@ struct o_10233190_1;
 struct o_10233b00_0;
 struct o_10233b20_0;
 struct o_10233c20_0;
-struct o_10233dc0_v31;
+struct o_10233dc0_v33;
 struct o_10233ed0_0;
 struct o_10233f70_0;
 struct o_10233f90_0;
 struct o_102340e0_0;
 struct o_102341b0_0;
-struct o_102341b0_v28;
-struct o_102341b0_v5;
+struct o_102341b0_v29;
+struct o_102341b0_v6;
 struct o_10234280_0;
 struct o_102342a0_0;
 struct o_102344d0_0;
@@ -4296,6 +4321,7 @@ struct o_10234ab0_0;
 struct o_102381a0_1;
 struct o_102381a0_v8;
 struct o_10238a10_0;
+struct o_10238a10_t3;
 struct o_10238c30_1;
 struct o_10239190_0;
 struct o_10239190_1;
@@ -4314,6 +4340,7 @@ struct o_1023eb80_0;
 struct o_1023ebb0_1;
 struct o_1023f860_0;
 struct o_1023f940_1;
+struct o_1023f990_1;
 struct o_1023f990_8;
 struct o_1023f990_v15;
 struct o_10241c10_3;
@@ -4324,8 +4351,8 @@ struct o_10244620_0;
 struct o_102447a0_v3;
 struct o_102447e0_1;
 struct o_10244870_0;
-struct o_10244870_v29;
-struct o_10244870_v46;
+struct o_10244870_v30;
+struct o_10244870_v47;
 struct o_10244990_2;
 struct o_10244e10_0;
 struct o_10244e70_0;
@@ -4333,12 +4360,12 @@ struct o_10244f50_0;
 struct o_10245050_0;
 struct o_102450e0_1;
 struct o_102450e0_3;
-struct o_102450e0_v15;
-struct o_102450e0_v17;
-struct o_102450e0_v4;
-struct o_10245540_v6;
+struct o_102450e0_v16;
+struct o_102450e0_v18;
+struct o_102450e0_v5;
 struct o_10245620_5;
-struct o_10245db0_2;
+struct o_10245d50_0;
+struct o_10245d50_v1;
 struct o_102464c0_14;
 struct o_10246970_0;
 struct o_10246a10_0;
@@ -4365,11 +4392,11 @@ struct o_10249150_v827;
 struct o_10249150_v916;
 struct o_10249150_v993;
 struct o_10249615_2;
-struct o_10249615_v1025;
-struct o_10249615_v1368;
+struct o_10249615_v1028;
+struct o_10249615_v1378;
 struct o_10249af0_2;
 struct o_10249af0_3;
-struct o_10249af0_v243;
+struct o_10249af0_v250;
 struct o_10249c80_v0;
 struct o_10249d60_0;
 struct o_1024a370_v14;
@@ -4377,26 +4404,26 @@ struct o_1024a370_v47;
 struct o_1024a7c0_13;
 struct o_1024a7c0_3;
 struct o_1024a7c0_t3;
-struct o_1024a7c0_v328;
 struct o_1024a7c0_v330;
-struct o_1024a7c0_v370;
-struct o_1024a7c0_v373;
-struct o_1024a7c0_v397;
-struct o_1024a7c0_v404;
-struct o_1024a7c0_v408;
+struct o_1024a7c0_v332;
+struct o_1024a7c0_v372;
+struct o_1024a7c0_v375;
+struct o_1024a7c0_v399;
+struct o_1024a7c0_v406;
 struct o_1024a7c0_v410;
-struct o_1024a7c0_v418;
-struct o_1024a7c0_v425;
-struct o_1024a7c0_v437;
-struct o_1024a7c0_v458;
-struct o_1024a7c0_v481;
-struct o_1024a7c0_v511;
-struct o_1024a7c0_v515;
-struct o_1024a7c0_v552;
-struct o_1024a7c0_v593;
+struct o_1024a7c0_v412;
+struct o_1024a7c0_v420;
+struct o_1024a7c0_v427;
+struct o_1024a7c0_v439;
+struct o_1024a7c0_v460;
+struct o_1024a7c0_v483;
+struct o_1024a7c0_v513;
+struct o_1024a7c0_v517;
+struct o_1024a7c0_v554;
+struct o_1024a7c0_v595;
 struct o_1024aba0_v39;
 struct o_1024aba0_v5;
-struct o_1024aba0_v51;
+struct o_1024aba0_v52;
 struct o_1024b7a0_0;
 struct o_1024b7c0_0;
 struct o_1024c080_7;
@@ -4415,14 +4442,7 @@ struct o_10250a60_v8;
 struct o_10250da0_0;
 struct o_10250dd0_1;
 struct o_10250ee0_2;
-struct o_10250f30_14;
-struct o_10250f30_2;
-struct o_10250f30_t32;
-struct o_10250f30_v145;
-struct o_10250f30_v219;
 struct o_102511a0_1;
-struct o_102512d0_0;
-struct o_102512d0_t3;
 struct o_102514e0_0;
 struct o_10251d60_0;
 struct o_10252020_0;
@@ -4435,8 +4455,6 @@ struct o_10252630_2;
 struct o_10252860_2;
 struct o_102528a0_2;
 struct o_10252ab0_0;
-struct o_10252be0_1;
-struct o_10252be0_v14;
 struct o_10252f20_1;
 struct o_10253180_0;
 struct o_10253290_3;
@@ -4461,7 +4479,7 @@ struct o_10254740_0;
 struct o_10254bb0_0;
 struct o_10254bd0_0;
 struct o_10254da0_0;
-struct o_10254da0_v9;
+struct o_10254da0_v10;
 struct o_102551b0_0;
 struct o_10255220_0;
 struct o_10255380_0;
@@ -4469,22 +4487,30 @@ struct o_10255470_0;
 struct o_102554b0_frame;
 struct o_10256ad0_14;
 struct o_10256ad0_2;
-struct o_10256ad0_v208;
-struct o_10256ad0_v260;
-struct o_10256ad0_v279;
-struct o_10256ad0_v297;
-struct o_10256ad0_v311;
-struct o_10256ad0_v330;
+struct o_10256ad0_v209;
+struct o_10256ad0_v261;
+struct o_10256ad0_v280;
+struct o_10256ad0_v298;
+struct o_10256ad0_v312;
+struct o_10256ad0_v331;
 struct o_10257330_1;
 struct o_102575f0_0;
 struct o_10257880_0;
 struct o_10257b10_0;
 struct o_10257b20_0;
+struct o_10257b40_0;
 struct o_10257b80_0;
 struct o_10257bc0_1;
 struct o_10257bc0_2;
+struct o_10257be0_0;
+struct o_10257bf0_0;
+struct o_10257c10_0;
+struct o_10257c10_v1;
 struct o_10257c80_0;
 struct o_10257c90_0;
+struct o_10257ca0_0;
+struct o_10257ca0_v5;
+struct o_10257ca0_v9;
 struct o_10257e50_0;
 struct o_10257e50_t3;
 struct o_10257e50_v2;
@@ -4517,36 +4543,38 @@ struct o_10259780_2;
 struct o_10259780_3;
 struct o_10259780_7;
 struct o_10259780_9;
-struct o_10259780_v61;
-struct o_10259780_v67;
-struct o_10259780_v73;
-struct o_10259780_v83;
-struct o_10259780_v89;
+struct o_10259780_v62;
+struct o_10259780_v68;
+struct o_10259780_v74;
+struct o_10259780_v85;
 struct o_10259780_v91;
+struct o_10259780_v93;
 struct o_10259820_0;
 struct o_10259e00_1;
 struct o_10259e00_7;
-struct o_10259e00_v18;
+struct o_10259e00_v19;
 struct o_10259e50_0;
 struct o_10259e90_0;
 struct o_10259ea0_1;
-struct o_10259ea0_v12;
 struct o_10259ea0_v13;
+struct o_10259ea0_v14;
 struct o_10259ee0_0;
 struct o_1025a200_1;
 struct o_1025a200_3;
 struct o_1025a200_9;
-struct o_1025a200_v34;
-struct o_1025a200_v37;
-struct o_1025a200_v41;
+struct o_1025a200_v35;
+struct o_1025a200_v38;
+struct o_1025a200_v42;
 struct o_1025a250_1;
 struct o_1025a250_9;
-struct o_1025a250_v17;
+struct o_1025a250_v18;
 struct o_1025a400_0;
+struct o_1025a8b0_0;
+struct o_1025a8b0_v2;
 struct o_1025b060_0;
 struct o_1025b120_4;
 struct o_1025b120_v12;
-struct o_1025b180_v1;
+struct o_1025b180_v2;
 struct o_1025bba0_2;
 struct o_1025bba0_v17;
 struct o_1025bba0_v6;
@@ -4682,14 +4710,15 @@ struct o_10261cc0_0;
 struct o_10261da0_1;
 struct o_10261dd0_0;
 struct o_10261dd0_t3;
-struct o_10261dd0_v16;
-struct o_10261dd0_v24;
+struct o_10261dd0_v17;
+struct o_10261dd0_v25;
 struct o_10261f80_1;
 struct o_10261fc0_1;
 struct o_10261ff0_0;
 struct o_10262020_1;
 struct o_10262020_2;
 struct o_10262020_3;
+struct o_102620a0_1;
 struct o_10262140_0;
 struct o_10262170_0;
 struct o_10262170_t3;
@@ -4786,7 +4815,7 @@ struct o_102652a0_v0;
 struct o_102653c0_0;
 struct o_10265660_1;
 struct o_10265660_7;
-struct o_10265660_v20;
+struct o_10265660_v21;
 struct o_10265a10_0;
 struct o_10265aa0_0;
 struct o_10265ac0_0;
@@ -4803,6 +4832,7 @@ struct o_10267370_0;
 struct o_102673b0_0;
 struct o_102673b0_t3;
 struct o_102673f0_0;
+struct o_102673f0_t3;
 struct o_10267430_0;
 struct o_10267470_0;
 struct o_102674b0_0;
@@ -4859,14 +4889,21 @@ struct o_10269ac0_v10;
 struct o_10269ac0_v15;
 struct o_10269b20_0;
 struct o_10269b20_v1;
+struct o_10269b20_v4;
+struct o_10269b70_0;
 struct o_10269bb0_0;
+struct o_10269bd0_7;
+struct o_10269bd0_v44;
 struct o_10269c10_0;
 struct o_10269c20_0;
-struct o_10269c30_0;
-struct o_10269c30_1;
-struct o_10269c30_v5;
 struct o_10269cb0_1;
+struct o_10269cb0_v19;
+struct o_10269cb0_v20;
 struct o_10269d20_0;
+struct o_10269d20_1;
+struct o_10269d20_2;
+struct o_10269d20_t3;
+struct o_10269d20_v7;
 struct o_10269d90_0;
 struct o_10269d90_5;
 struct o_10269de0_1;
@@ -4874,8 +4911,15 @@ struct o_10269de0_2;
 struct o_10269de0_8;
 struct o_10269e30_0;
 struct o_10269e30_1;
-struct o_10269f10_3;
-struct o_10269f10_v44;
+struct o_10269e30_v15;
+struct o_10269eb0_1;
+struct o_10269eb0_9;
+struct o_10269eb0_t3;
+struct o_10269f10_2;
+struct o_10269f10_t3;
+struct o_10269f10_v47;
+struct o_10269f10_v56;
+struct o_10269f10_v60;
 struct o_10269ff0_0;
 struct o_10269ff0_1;
 struct o_10269ff0_2;
@@ -4887,7 +4931,6 @@ struct o_1026a0f0_0;
 struct o_1026a0f0_t3;
 struct o_1026a0f0_v0;
 struct o_1026a120_0;
-struct o_1026a120_v0;
 struct o_1026a120_v3;
 struct o_1026a150_0;
 struct o_1026a160_0;
@@ -4907,6 +4950,7 @@ struct o_1026bdb3_v1;
 struct o_1026bdb3_v2;
 struct o_1026bdf0_0;
 struct o_1026bdf0_v2;
+struct o_1026bdf0_v3;
 struct o_1026be32_0;
 struct o_1026be32_1;
 struct o_1026be32_v6;
@@ -4936,7 +4980,7 @@ struct o_1026db8d_0;
 struct o_1026dbee_0;
 struct o_1026dc2d_0;
 struct o_1026dc2d_1;
-struct o_1026ddcd_v12;
+struct o_1026ddcd_v13;
 struct o_1026df00_v14;
 struct o_1026df20_1;
 struct o_1026df70_0;
@@ -4945,7 +4989,6 @@ struct o_1026e2b0_v13;
 struct o_1026e310_0;
 struct o_1026e370_2;
 struct o_1026f180_0;
-struct o_1026f180_v4;
 struct o_1026f550_v0;
 struct o_1026f830_0;
 struct o_1026fe80_v0;
@@ -4959,7 +5002,7 @@ struct o_10273830_2;
 struct o_102738c0_v0;
 struct o_102739e0_v2;
 struct o_10273a10_2;
-struct o_10273a10_v454;
+struct o_10273a10_v462;
 struct o_10273bc0_0;
 struct o_10273c40_0;
 struct o_10273c40_v115;
@@ -4973,9 +5016,10 @@ struct o_102742e0_v36;
 struct o_10274670_0;
 struct o_10274ad0_2;
 struct o_10274bc0_1;
+struct o_10274d40_0;
 struct o_10274d60_0;
 struct o_102751b0_0;
-struct o_10276280_v13;
+struct o_10275340_0;
 struct o_10276790_v2;
 struct o_102767c0_1;
 struct o_102767c0_v2;
@@ -4997,9 +5041,10 @@ struct o_102796c0_1;
 struct o_10279910_2;
 struct o_10279910_3;
 struct o_102799e0_2;
-struct o_102799e0_v7;
+struct o_102799e0_v8;
 struct o_10279a80_0;
 struct o_10279ad0_1;
+struct o_10279ad0_v31;
 struct o_10279d30_0;
 struct o_10279d30_1;
 struct o_10279e80_0;
@@ -5042,6 +5087,7 @@ struct o_1027e0f0_0;
 struct o_1027e140_0;
 struct o_1027e1b0_0;
 struct o_1027e470_0;
+struct o_1027e470_v8;
 struct o_1027ebf0_0;
 struct o_1027ec10_0;
 struct o_1027ed10_1;
@@ -5052,7 +5098,7 @@ struct o_10281c10_v16;
 struct o_10284f40_0;
 struct o_10284f70_2;
 struct o_10284ff0_0;
-struct o_102859c0_v25;
+struct o_102857a0_1;
 struct o_10285a10_1;
 struct o_10285bf0_0;
 struct o_102860e0_1;
@@ -5066,9 +5112,10 @@ struct o_10287d00_2;
 struct o_10288b90_0;
 struct o_10288bd0_1;
 struct o_10288c40_1;
-struct o_10288c40_v31;
+struct o_10288c40_v35;
 struct o_10288de0_0;
 struct o_10288e20_0;
+struct o_10289580_2;
 struct o_10289640_0;
 struct o_102896c0_1;
 struct o_102897e0_7;
@@ -5079,17 +5126,10 @@ struct o_10289ca0_7;
 struct o_10289d80_0;
 struct o_10289de0_0;
 struct o_10289de0_t3;
-struct o_10289f10_0;
 struct o_10289f50_v3;
 struct o_10289f70_3;
 struct o_1028bfa0_1;
-struct o_1028c510_1;
-struct o_1028c510_v10;
 struct o_1028cb50_2;
-struct o_1028ced0_1;
-struct o_1028ced0_v6;
-struct o_1028d050_1;
-struct o_1028d050_v12;
 struct o_1028d6f0_v3;
 struct o_1028d790_2;
 struct o_1028d840_0;
@@ -5101,6 +5141,7 @@ struct o_1028db60_0;
 struct o_1028dc40_0;
 struct o_1028dcf0_0;
 struct o_1028dde0_v4;
+struct o_1028de30_1;
 struct o_1028de30_v3;
 struct o_1028e170_v13;
 struct o_1028e370_2;
@@ -5149,7 +5190,6 @@ struct o_10290a30_1;
 struct o_102910d0_v13;
 struct o_10291130_0;
 struct o_10291190_1;
-struct o_10291280_v9;
 struct o_10291310_2;
 struct o_102916f0_0;
 struct o_102916f0_1;
@@ -5172,7 +5212,6 @@ struct o_10292000_v110;
 struct o_102920b0_0;
 struct o_10292110_0;
 struct o_10292110_v2;
-struct o_10292320_1;
 struct o_10292420_2;
 struct o_10292540_0;
 struct o_10292a60_1;
@@ -5192,12 +5231,12 @@ struct o_102943d0_0;
 struct o_10294420_1;
 struct o_10294500_0;
 struct o_10294520_0;
-struct o_10294540_v5;
 struct o_102945c0_0;
 struct o_10294990_v3;
 struct o_102949b0_0;
 struct o_10294a60_0;
 struct o_10294aa0_2;
+struct o_10294aa0_v254;
 struct o_10294b80_19;
 struct o_10294b80_v189;
 struct o_10295630_3;
@@ -5205,10 +5244,10 @@ struct o_10295630_v15;
 struct o_10295670_3;
 struct o_10295670_v13;
 struct o_102956b0_1;
-struct o_102956b0_v54;
-struct o_102956b0_v61;
+struct o_102956b0_v56;
+struct o_102956b0_v63;
 struct o_10295740_1;
-struct o_10295740_v85;
+struct o_10295740_v84;
 struct o_102957d0_v3;
 struct o_102957f0_0;
 struct o_10295880_1;
@@ -5221,6 +5260,7 @@ struct o_10296040_0;
 struct o_10296040_v2;
 struct o_102960a0_2;
 struct o_102960b0_1;
+struct o_102960c0_0;
 struct o_102960c0_v4;
 struct o_10296430_0;
 struct o_102964c0_3;
@@ -5230,7 +5270,6 @@ struct o_10296ce0_v1;
 struct o_10297260_2;
 struct o_10297a00_11;
 struct o_10297a00_v193;
-struct o_10298350_0;
 struct o_10298590_0;
 struct o_102985c0_2;
 struct o_10298930_1;
@@ -5241,38 +5280,26 @@ struct o_10298c70_4;
 struct o_10298d50_0;
 struct o_10298d50_1;
 struct o_10298d50_v7;
-struct o_10298dc0_v15;
-struct o_10298dc0_v6;
-struct o_10298dc0_v65;
+struct o_10298dc0_v17;
+struct o_10298dc0_v67;
+struct o_10298dc0_v8;
+struct o_10298ec0_v13;
 struct o_10298fe0_0;
 struct o_10298fe0_v5;
 struct o_10299390_2;
 struct o_102997c0_1;
 struct o_102997c0_v49;
-struct o_102997c0_v69;
+struct o_102997c0_v70;
 struct o_10299930_1;
-struct o_10299c50_7;
-struct o_10299c50_9;
-struct o_10299c50_v259;
-struct o_10299c50_v276;
-struct o_10299c50_v292;
-struct o_10299c50_v335;
-struct o_10299e60_8;
-struct o_10299e60_v143;
-struct o_10299f00_9;
-struct o_10299f00_v158;
 struct o_1029a130_0;
 struct o_1029a250_0;
 struct o_1029a250_v10;
 struct o_1029a300_0;
 struct o_1029a350_0;
-struct o_1029a3a0_0;
 struct o_1029a400_0;
 struct o_1029a440_0;
 struct o_1029a440_v4;
 struct o_1029a710_0;
-struct o_1029abf0_2;
-struct o_1029abf0_v291;
 struct o_1029b140_0;
 struct o_1029b190_0;
 struct o_1029b1f0_1;
@@ -5280,33 +5307,22 @@ struct o_1029b330_2;
 struct o_1029b3c0_v16;
 struct o_1029b960_1;
 struct o_1029d140_2;
+struct o_102a1d80_0;
 struct o_102a1fc0_2;
 struct o_102a2020_v3;
 struct o_102a2180_0;
 struct o_102a21b0_1;
 struct o_102a21b0_v6;
-struct o_102a2450_1;
-struct o_102a2450_12;
-struct o_102a2450_7;
-struct o_102a2450_8;
-struct o_102a2450_9;
-struct o_102a2450_v152;
-struct o_102a2450_v156;
-struct o_102a2450_v175;
-struct o_102a2450_v178;
-struct o_102a2450_v194;
-struct o_102a2450_v232;
-struct o_102a2450_v270;
 struct o_102a2a70_2;
 struct o_102a2aa0_6;
 struct o_102a2b30_1;
 struct o_102a2b30_5;
 struct o_102a2b30_7;
 struct o_102a2b30_t3;
-struct o_102a2b30_v107;
-struct o_102a2b30_v13;
-struct o_102a2b30_v147;
-struct o_102a2b30_v37;
+struct o_102a2b30_v112;
+struct o_102a2b30_v153;
+struct o_102a2b30_v16;
+struct o_102a2b30_v40;
 struct o_102a33b0_0;
 struct o_102a3410_2;
 struct o_102a34f0_0;
@@ -5314,7 +5330,7 @@ struct o_102a37c0_0;
 struct o_102a3860_0;
 struct o_102a3930_10;
 struct o_102a3930_13;
-struct o_102a3930_v475;
+struct o_102a3930_v484;
 struct o_102a3af0_0;
 struct o_102a3b00_0;
 struct o_102a3b30_1;
@@ -5323,9 +5339,7 @@ struct o_102a3d10_1;
 struct o_102a3e70_3;
 struct o_102a3e70_v14;
 struct o_102a3f10_2;
-struct o_102a3f10_v339;
-struct o_102a4010_v3;
-struct o_102a4040_0;
+struct o_102a3f10_v348;
 struct o_102a4070_3;
 struct o_102a4070_v26;
 struct o_102a42d0_0;
@@ -5334,6 +5348,7 @@ struct o_102a4800_0;
 struct o_102a4860_4;
 struct o_102a4bd0_0;
 struct o_102a5080_0;
+struct o_102a5080_v4;
 struct o_102a5080_v5;
 struct o_102a50c0_v3;
 struct o_102a50f0_0;
@@ -5342,14 +5357,13 @@ struct o_102a5150_1;
 struct o_102a5180_1;
 struct o_102a5180_v12;
 struct o_102a5e20_10;
-struct o_102a5e20_v144;
+struct o_102a5e20_v149;
 struct o_102a5f00_r;
 struct o_102a5f30_0;
-struct o_102a5f90_v41;
+struct o_102a5f90_v42;
 struct o_102a5ff0_0;
 struct o_102a60a0_1;
 struct o_102a61a0_2;
-struct o_102a6330_0;
 struct o_102a8010_5;
 struct o_102a81f0_0;
 struct o_102a8270_v115;
@@ -5361,10 +5375,11 @@ struct o_102a9570_0;
 struct o_102a9600_1;
 struct o_102a9600_v15;
 struct o_102a9910_2;
+struct o_102a99a0_0;
 struct o_102a9a10_0;
 struct o_102a9a70_0;
-struct o_102a9f90_0;
-struct o_102a9f90_2;
+struct o_102a9f10_7;
+struct o_102a9f50_0;
 struct o_102a9fd0_0;
 struct o_102aa0c0_0;
 struct o_102aa0c0_v36;
@@ -5375,17 +5390,18 @@ struct o_102aa3c0_5;
 struct o_102aa3c0_v19;
 struct o_102aa440_13;
 struct o_102aa440_2;
+struct o_102aa620_v15;
 struct o_102acba0_0;
 struct o_102acc50_1;
-struct o_102acf40_v3;
 struct o_102ad010_0;
 struct o_102ad0b0_2;
 struct o_102ad2e0_19;
 struct o_102ad2e0_2;
 struct o_102ad2e0_v216;
 struct o_102ad2e0_v290;
-struct o_102ad970_3;
+struct o_102ad9b0_1;
 struct o_102ad9b0_2;
+struct o_102ad9b0_v49;
 struct o_102adc30_2;
 struct o_102adcc0_2;
 struct o_102aeb00_0;
@@ -5396,13 +5412,13 @@ struct o_102aeed0_0;
 struct o_102aef20_0;
 struct o_102af190_2;
 struct o_102af1e0_0;
-struct o_102af590_0;
 struct o_102af780_0;
 struct o_102b2340_1;
 struct o_102b29a0_3;
 struct o_102b29c0_v13;
 struct o_102b2aa0_1;
 struct o_102b2b40_2;
+struct o_102b2b40_9;
 struct o_102b2bf0_v13;
 struct o_102b2c50_2;
 struct o_102b32e0_0;
@@ -5410,14 +5426,13 @@ struct o_102b32e0_v2;
 struct o_102b32e0_v5;
 struct o_102b3340_1;
 struct o_102b3690_9;
-struct o_102b3690_v111;
-struct o_102b3690_v78;
+struct o_102b3690_v114;
 struct o_102b3690_v81;
-struct o_102b3690_v95;
+struct o_102b3690_v84;
+struct o_102b3690_v98;
 struct o_102b3790_10;
 struct o_102b3790_8;
-struct o_102b3790_v57;
-struct o_102b3840_1;
+struct o_102b3790_v60;
 struct o_102b3a00_0;
 struct o_102b3a30_0;
 struct o_102b3a30_1;
@@ -5437,14 +5452,12 @@ struct o_102b5400_0;
 struct o_102b5460_2;
 struct o_102b5880_1;
 struct o_102b5880_10;
-struct o_102b5930_1;
 struct o_102b62c0_11;
 struct o_102b62c0_6;
 struct o_102b62c0_9;
-struct o_102b62c0_v95;
 struct o_102b62c0_v97;
-struct o_102b63b0_2;
-struct o_102b6890_v62;
+struct o_102b62c0_v99;
+struct o_102b6890_v65;
 struct o_102b6cd0_v3;
 struct o_102b6d00_0;
 struct o_102b6d90_0;
@@ -5457,17 +5470,15 @@ struct o_102b7320_3;
 struct o_102b7320_v103;
 struct o_102b78f0_0;
 struct o_102b7920_3;
-struct o_102b7920_v51;
+struct o_102b7920_v52;
 struct o_102b9310_0;
 struct o_102ba9b0_v0;
 struct o_102bc450_0;
 struct o_102bc560_2;
 struct o_102bc7c0_0;
+struct o_102bca45_v45;
 struct o_102bcc09_0;
-struct o_102bd4d1_1;
-struct o_102bd4d1_2;
 struct o_102bd998_4;
-struct o_102be224_1;
 struct o_102be319_0;
 struct o_102be322_0;
 struct o_102beb98_0;
@@ -5503,7 +5514,6 @@ struct o_102c2f32_1;
 struct o_102c2f5b_2;
 struct o_102c2fc7_1;
 struct o_102c302d_2;
-struct o_102c30ea_0;
 struct o_102c30f3_0;
 struct o_102c311e_0;
 struct o_102c3130_0;
@@ -5524,8 +5534,8 @@ struct o_102c3440_v78;
 struct o_102c34ff_0;
 struct o_102c3521_0;
 struct o_102c3647_0;
+struct o_102c369e_7;
 struct o_102c36dc_2;
-struct o_102c36dc_4;
 struct o_102c36dc_9;
 struct o_102c3756_1;
 struct o_102c3756_2;
@@ -5541,8 +5551,6 @@ struct o_102c3e87_0;
 struct o_102c41ff_0;
 struct o_102c41ff_v33;
 struct o_102c41ff_v6;
-struct o_102c43fc_2;
-struct o_102c4450_0;
 struct o_102c447c_1;
 struct o_102c450e_0;
 struct o_102c4595_0;
@@ -5595,11 +5603,11 @@ struct o_102cbf00_v31;
 struct o_102cd470_0;
 struct o_102cea40_1;
 struct o_102cea40_7;
-struct o_102cea40_v108;
-struct o_102cea40_v38;
-struct o_102cea40_v57;
-struct o_102cea40_v76;
-struct o_102cea40_v88;
+struct o_102cea40_v109;
+struct o_102cea40_v39;
+struct o_102cea40_v58;
+struct o_102cea40_v77;
+struct o_102cea40_v89;
 struct o_102cf4a0_0;
 struct o_102d0da0_2;
 struct o_102d0da0_3;
@@ -5643,9 +5651,9 @@ struct o_102e1799_0;
 struct o_102e23f6_0;
 struct o_102e328e_0;
 struct o_102e328e_9;
-struct o_102e328e_v12;
-struct o_102e328e_v31;
+struct o_102e328e_v13;
 struct o_102e328e_v32;
+struct o_102e328e_v33;
 struct o_102e4327_1;
 struct o_102e4327_v47;
 struct o_102e4327_v59;
@@ -5691,7 +5699,7 @@ struct o_102eb227_1;
 struct o_102eb669_1;
 struct o_102eb712_1;
 struct o_102eb95f_1;
-struct o_102eb95f_v1505;
+struct o_102eb95f_v1507;
 struct o_102ed12a_0;
 struct o_102ed12a_t3;
 struct o_102ed251_1;
@@ -5700,7 +5708,7 @@ struct o_102ed3c4_1;
 struct o_102ed45e_1;
 struct o_102ed496_0;
 struct o_102ed4ce_1;
-struct o_102ed4ce_v55;
+struct o_102ed4ce_v56;
 struct o_102ed575_1;
 struct o_102ed575_v13;
 struct o_102ed5d8_7;
@@ -5713,10 +5721,10 @@ struct o_102ed705_1;
 struct o_102ed7a2_0;
 struct o_102ed7fc_1;
 struct o_102ed879_2;
-struct o_102ed879_v108;
-struct o_102ed879_v117;
-struct o_102ed879_v154;
-struct o_102ed879_v92;
+struct o_102ed879_v109;
+struct o_102ed879_v118;
+struct o_102ed879_v155;
+struct o_102ed879_v93;
 struct o_102ed93a_2;
 struct o_102ed93a_v25;
 struct o_102edf75_7;
@@ -5756,7 +5764,7 @@ struct o_102ef121_v0;
 struct o_102ef212_0;
 struct o_102ef252_1;
 struct o_102ef5e7_2;
-struct o_102efcb9_v9;
+struct o_102efcb9_v10;
 struct o_102efdbf_1;
 struct o_102efdea_6;
 struct o_102efdea_7;
@@ -5781,35 +5789,34 @@ struct o_102f2279_v3;
 struct o_102f35dd_1;
 struct o_102f35dd_10;
 struct o_102f3660_10;
-struct o_102f3660_v172;
-struct o_102f3660_v183;
+struct o_102f3660_v173;
+struct o_102f3660_v184;
 struct o_102f3d1a_0;
 struct o_102f3d1a_1;
 struct o_102f3dd0_0;
 struct o_102f3ee0_0;
-struct o_102f461b_v103;
-struct o_102f461b_v113;
-struct o_102f461b_v146;
-struct o_102f461b_v96;
+struct o_102f461b_v104;
+struct o_102f461b_v114;
+struct o_102f461b_v148;
+struct o_102f461b_v97;
 struct o_102f478c_0;
 struct o_102f47c8_0;
 struct o_102f4813_1;
 struct o_102f4813_14;
 struct o_102f4813_9;
-struct o_102f4813_v172;
-struct o_102f4813_v183;
-struct o_102f4813_v190;
-struct o_102f4813_v242;
-struct o_102f4813_v247;
+struct o_102f4813_v173;
+struct o_102f4813_v184;
+struct o_102f4813_v191;
+struct o_102f4813_v243;
+struct o_102f4813_v248;
 struct o_102f492b_0;
 struct o_102f492b_v6;
 struct o_102f49b8_0;
 struct o_102f4a63_1;
-struct o_102f4a63_v87;
+struct o_102f4a63_v88;
 struct o_102f4b1d_1;
 struct o_102f51a0_t3;
-struct o_102f51a0_v0;
-struct o_102f51a0_v2;
+struct o_102f51a0_v1;
 struct o_102f52a1_0;
 struct o_102f52d5_0;
 struct o_102f52dd_0;
@@ -5817,6 +5824,7 @@ struct o_102f52f0_0;
 struct o_102f5408_0;
 struct o_102f54f8_0;
 struct o_102f550d_0;
+struct o_102f5533_0;
 struct o_102f5540_0;
 struct o_102f5560_0;
 struct o_102f5574_1;
@@ -5838,30 +5846,30 @@ struct o_102f5b66_v183;
 struct o_102f5b66_v200;
 struct o_102f5b66_v204;
 struct o_102f5b66_v228;
-struct o_102f5cdc_v29;
 struct o_102f5da8_1;
-struct o_102f5da8_v14;
-struct o_102f5da8_v5;
-struct o_102f5da8_v52;
+struct o_102f5da8_v15;
+struct o_102f5da8_v53;
+struct o_102f5da8_v6;
 struct o_102f5e3b_1;
 struct o_102f5e3b_v1;
 struct o_102f5e72_0;
 struct o_102f6063_1;
+struct o_102f6063_9;
 struct o_102f63d4_2;
 struct o_102f6809_1;
 struct o_102f6809_t3;
 struct o_102f6839_1;
-struct o_102f6839_v12;
+struct o_102f6839_v13;
 struct o_102f68ed_2;
 struct o_102f690f_0;
 struct o_102f6962_1;
 struct o_102f6962_v22;
 struct o_102f6dde_2;
 struct o_102f6dde_8;
-struct o_102f6dde_v152;
-struct o_102f6dde_v164;
-struct o_102f6dde_v179;
-struct o_102f6dde_v85;
+struct o_102f6dde_v153;
+struct o_102f6dde_v165;
+struct o_102f6dde_v181;
+struct o_102f6dde_v86;
 struct o_102f6f0b_0;
 struct o_102f6f2c_1;
 struct o_102f6f2c_v18;
@@ -5881,11 +5889,11 @@ struct o_10302c57_v10;
 struct o_10302c57_v15;
 struct o_10302c57_v22;
 struct o_10302cbf_2;
-struct o_10302cbf_v18;
-struct o_10302cbf_v4;
+struct o_10302cbf_v19;
+struct o_10302cbf_v5;
 struct o_10302dc7_2;
 struct o_10302dea_1;
-struct o_10302dea_v4;
+struct o_10302dea_v5;
 struct o_10302f25_0;
 struct o_10302f25_v0;
 struct o_10302f25_v2;
@@ -5954,10 +5962,10 @@ struct o_1030833e_6;
 struct o_1030833e_v33;
 struct o_10308374_12;
 struct o_10308374_2;
-struct o_10308374_v109;
-struct o_10308374_v126;
-struct o_10308374_v154;
-struct o_10308374_v174;
+struct o_10308374_v111;
+struct o_10308374_v128;
+struct o_10308374_v157;
+struct o_10308374_v178;
 struct o_10308d6d_2;
 struct o_10308d6d_3;
 struct o_10308da1_0;
@@ -5974,7 +5982,7 @@ struct o_1030b0a0_v99;
 struct o_10311ef0_2;
 struct o_10311f70_1;
 struct o_10312782_0;
-struct o_103129b8_v14;
+struct o_103129b8_v17;
 struct o_10312c8d_v7;
 struct o_10314d45_frame;
 struct o_10315519_v2;
@@ -5989,7 +5997,7 @@ struct o_10318141_v20;
 struct o_10318141_v44;
 struct o_10318258_2;
 struct o_10318258_3;
-struct o_10318258_v18;
+struct o_10318258_v19;
 struct o_103187bd_1;
 struct o_10318845_1;
 struct o_1031894e_1;
@@ -6027,7 +6035,7 @@ struct o_10323b8a_0;
 struct o_1032466a_1;
 struct o_10325e62_1;
 struct o_10325f1b_13;
-struct o_10325f1b_v187;
+struct o_10325f1b_v189;
 struct o_10327074_0;
 struct o_1032715c_0;
 struct o_103274a8_1;
@@ -6287,6 +6295,7 @@ struct o_1034f4a4;
 struct o_1034f4d0;
 struct o_1034f6bc;
 struct o_1034f7b0;
+struct o_1034f7b4;
 struct o_1034f7e0;
 struct o_1034f7fc;
 struct o_1034f8d4;
@@ -6505,11 +6514,6 @@ struct o_103781c0;
 struct o_10378400;
 struct o_103784f8;
 struct o_103785ec;
-struct o_10378618;
-struct o_10378644;
-struct o_10378670;
-struct o_1037869c;
-struct o_103786c8;
 struct o_103786d0;
 struct o_103788b0;
 struct o_10378a90;
@@ -6588,6 +6592,9 @@ struct o_1037cd24;
 struct o_1037cdcc;
 struct o_1037cdf4;
 struct o_1037ce40;
+struct o_1037ce4c;
+struct o_1037ce54;
+struct o_1037ce68;
 struct o_1037d4e0;
 struct o_1037d4f4;
 struct o_1037d500;
@@ -6767,7 +6774,6 @@ struct o_103b4550;
 struct o_103b4558;
 struct o_103b4584;
 struct o_103b45b4;
-struct o_103b464c;
 struct o_103b4674;
 struct o_103b467c;
 struct o_103b46a8;
@@ -6787,10 +6793,6 @@ struct o_103b7d68;
 struct o_103b7d70;
 struct o_103b7ed8;
 struct o_103b7f58;
-struct o_103b7f88;
-struct o_103b7fb8;
-struct o_103b7ff0;
-struct o_103b8028;
 struct o_103b8060;
 struct o_103b8084;
 struct o_103b83cc;
@@ -6843,21 +6845,6 @@ struct o_103ba0e0;
 struct o_103ba0f8;
 struct o_103ba110;
 struct o_103ba128;
-struct o_103ba280;
-struct o_103ba2e0;
-struct o_103ba2f8;
-struct o_103ba314;
-struct o_103ba32c;
-struct o_103ba348;
-struct o_103ba368;
-struct o_103ba380;
-struct o_103ba39c;
-struct o_103ba3b4;
-struct o_103ba3cc;
-struct o_103ba3e8;
-struct o_103ba404;
-struct o_103ba424;
-struct o_103ba43c;
 struct o_103ba458;
 struct o_103ba45c;
 struct o_103ba524;
@@ -6890,9 +6877,6 @@ struct o_103bae90;
 struct o_103baf34;
 struct o_103baf68;
 struct o_103bb0a4;
-struct o_103bb1a8;
-struct o_103bb1d4;
-struct o_103bb1f8;
 struct o_103bb218;
 struct o_103bb254;
 struct o_103bb290;
@@ -6971,23 +6955,10 @@ struct o_103bc0e0;
 struct o_103bc0f0;
 struct o_103bc100;
 struct o_103bc118;
-struct o_103bc1a4;
-struct o_103bc1d8;
-struct o_103bc238;
-struct o_103bc26c;
-struct o_103bc2a4;
-struct o_103bc2d8;
 struct o_103bc310;
 struct o_103bc33c;
 struct o_103bc368;
 struct o_103bc390;
-struct o_103bc414;
-struct o_103bc440;
-struct o_103bc478;
-struct o_103bc4ac;
-struct o_103bc4dc;
-struct o_103bc514;
-struct o_103bc554;
 struct o_103bc66c;
 struct o_103bc69c;
 struct o_103bc6c0;
@@ -7018,7 +6989,6 @@ struct o_103bd4cc;
 struct o_103bd4fc;
 struct o_103bd510;
 struct o_103bd530;
-struct o_103bd5d4;
 struct o_103bd604;
 struct o_103bd640;
 struct o_103bd670;
@@ -7106,6 +7076,7 @@ struct o_103be750;
 struct o_103be77c;
 struct o_103be7a8;
 struct o_103be8c0;
+struct o_103be8e8;
 struct o_103be980;
 struct o_103be9b4;
 struct o_103be9e4;
@@ -7309,7 +7280,6 @@ struct o_10480aab;
 struct o_10480ae4;
 struct o_10480b30;
 struct o_10482f18;
-struct o_10482f30;
 struct o_10482f40;
 struct o_10482fac;
 struct o_10482fec;
@@ -7362,6 +7332,7 @@ struct o_1048beb8;
 struct o_1048f490;
 struct o_1048fed0;
 struct o_10492e18;
+struct o_104adde0;
 struct o_104adde4;
 struct o_104ae334;
 struct o_104b1770;
@@ -7508,24 +7479,15 @@ struct o_109f7640;
 struct o_109f81c0;
 struct o_109f82e0;
 struct o_109f9560;
-struct o_n7075;
-struct o_n7076;
-struct o_n7077;
-struct o_n7078;
-struct o_n7079;
-struct o_n7080;
-struct o_n7081;
-struct o_n7082;
-struct o_n7083;
-struct o_n7084;
-struct o_n7085;
 struct o_n7086;
 struct o_n7087;
 struct o_n7088;
+struct o_n7089;
 struct o_n7090;
-struct o_n7091;
 struct o_n7092;
+struct o_n7093;
 struct o_n7094;
+struct o_n7095;
 struct o_n7096;
 struct o_n7097;
 struct o_n7098;
@@ -7534,340 +7496,340 @@ struct o_n7100;
 struct o_n7101;
 struct o_n7102;
 struct o_n7103;
+struct o_n7104;
 struct o_n7105;
-struct o_n7106;
+struct o_n7108;
+struct o_n7109;
 struct o_n7110;
 struct o_n7111;
 struct o_n7112;
 struct o_n7113;
+struct o_n7114;
 struct o_n7116;
-struct o_n7119;
+struct o_n7117;
+struct o_n7121;
+struct o_n7122;
+struct o_n7124;
 struct o_n7126;
 struct o_n7127;
-struct o_n7129;
-struct o_n7130;
 struct o_n7131;
 struct o_n7132;
-struct o_n7134;
-struct o_n7135;
 struct o_n7138;
 struct o_n7139;
 struct o_n7140;
 struct o_n7141;
+struct o_n7143;
 struct o_n7144;
+struct o_n7145;
 struct o_n7146;
+struct o_n7147;
+struct o_n7148;
+struct o_n7150;
 struct o_n7151;
-struct o_n7155;
-struct o_n7161;
+struct o_n7153;
+struct o_n7154;
+struct o_n7156;
+struct o_n7157;
+struct o_n7158;
+struct o_n7159;
 struct o_n7162;
 struct o_n7164;
-struct o_n7166;
 struct o_n7169;
-struct o_n7171;
-struct o_n7172;
-struct o_n7173;
-struct o_n7175;
 struct o_n7176;
-struct o_n7179;
-struct o_n7181;
 struct o_n7182;
 struct o_n7183;
-struct o_n7184;
-struct o_n7189;
+struct o_n7185;
+struct o_n7187;
+struct o_n7188;
+struct o_n7191;
 struct o_n7193;
 struct o_n7194;
+struct o_n7195;
 struct o_n7197;
 struct o_n7198;
-struct o_n7199;
 struct o_n7201;
 struct o_n7203;
+struct o_n7204;
+struct o_n7205;
 struct o_n7206;
-struct o_n7207;
-struct o_n7208;
-struct o_n7209;
-struct o_n7210;
 struct o_n7211;
-struct o_n7213;
-struct o_n7214;
+struct o_n7215;
+struct o_n7216;
 struct o_n7217;
-struct o_n7218;
 struct o_n7220;
 struct o_n7221;
 struct o_n7222;
-struct o_n7223;
+struct o_n7224;
+struct o_n7226;
+struct o_n7229;
+struct o_n7230;
+struct o_n7231;
 struct o_n7232;
 struct o_n7233;
 struct o_n7234;
-struct o_n7235;
 struct o_n7236;
+struct o_n7237;
 struct o_n7239;
 struct o_n7240;
 struct o_n7242;
+struct o_n7243;
 struct o_n7244;
-struct o_n7246;
+struct o_n7245;
 struct o_n7254;
 struct o_n7255;
 struct o_n7257;
+struct o_n7258;
 struct o_n7261;
-struct o_n7262;
 struct o_n7263;
-struct o_n7264;
-struct o_n7265;
-struct o_n7266;
-struct o_n7268;
+struct o_n7267;
+struct o_n7274;
 struct o_n7275;
-struct o_n7276;
+struct o_n7278;
+struct o_n7279;
+struct o_n7280;
 struct o_n7281;
-struct o_n7283;
 struct o_n7286;
+struct o_n7287;
+struct o_n7288;
+struct o_n7289;
+struct o_n7290;
+struct o_n7291;
 struct o_n7293;
-struct o_n7294;
 struct o_n7300;
+struct o_n7301;
 struct o_n7302;
-struct o_n7303;
-struct o_n7305;
-struct o_n7306;
-struct o_n7307;
 struct o_n7308;
+struct o_n7309;
+struct o_n7311;
 struct o_n7314;
-struct o_n7315;
-struct o_n7316;
-struct o_n7319;
-struct o_n7321;
-struct o_n7322;
-struct o_n7323;
-struct o_n7324;
-struct o_n7328;
-struct o_n7329;
+struct o_n7317;
+struct o_n7325;
+struct o_n7326;
+struct o_n7333;
+struct o_n7334;
 struct o_n7335;
-struct o_n7337;
-struct o_n7340;
+struct o_n7342;
+struct o_n7343;
 struct o_n7344;
-struct o_n7345;
-struct o_n7347;
+struct o_n7346;
 struct o_n7348;
-struct o_n7352;
+struct o_n7349;
+struct o_n7350;
+struct o_n7351;
+struct o_n7354;
 struct o_n7355;
 struct o_n7356;
-struct o_n7357;
 struct o_n7361;
-struct o_n7362;
 struct o_n7363;
-struct o_n7364;
-struct o_n7367;
-struct o_n7368;
-struct o_n7369;
-struct o_n7372;
+struct o_n7366;
+struct o_n7370;
+struct o_n7371;
 struct o_n7373;
+struct o_n7374;
+struct o_n7378;
+struct o_n7381;
+struct o_n7382;
+struct o_n7383;
 struct o_n7388;
+struct o_n7389;
 struct o_n7390;
 struct o_n7391;
-struct o_n7393;
+struct o_n7392;
 struct o_n7394;
 struct o_n7395;
 struct o_n7396;
 struct o_n7397;
-struct o_n7399;
 struct o_n7400;
-struct o_n7406;
-struct o_n7407;
-struct o_n7408;
-struct o_n7409;
-struct o_n7410;
-struct o_n7412;
-struct o_n7413;
-struct o_n7414;
+struct o_n7401;
 struct o_n7415;
-struct o_n7416;
-struct o_n7419;
+struct o_n7417;
+struct o_n7418;
+struct o_n7420;
+struct o_n7421;
+struct o_n7422;
 struct o_n7423;
 struct o_n7424;
-struct o_n7431;
-struct o_n7432;
-struct o_n7433;
-struct o_n7434;
-struct o_n7435;
+struct o_n7425;
+struct o_n7427;
+struct o_n7429;
+struct o_n7436;
+struct o_n7437;
 struct o_n7438;
+struct o_n7439;
+struct o_n7440;
+struct o_n7441;
 struct o_n7442;
 struct o_n7443;
 struct o_n7444;
+struct o_n7445;
 struct o_n7446;
+struct o_n7447;
 struct o_n7448;
-struct o_n7450;
 struct o_n7451;
-struct o_n7452;
-struct o_n7460;
-struct o_n7466;
-struct o_n7469;
+struct o_n7453;
+struct o_n7454;
+struct o_n7461;
+struct o_n7462;
+struct o_n7463;
+struct o_n7464;
+struct o_n7465;
+struct o_n7468;
+struct o_n7474;
 struct o_n7475;
 struct o_n7476;
-struct o_n7477;
-struct o_n7484;
-struct o_n7491;
-struct o_n7493;
-struct o_n7496;
-struct o_n7497;
-struct o_n7499;
+struct o_n7478;
+struct o_n7480;
+struct o_n7482;
+struct o_n7483;
+struct o_n7485;
+struct o_n7486;
+struct o_n7495;
 struct o_n7501;
-struct o_n7502;
 struct o_n7504;
-struct o_n7509;
-struct o_n7515;
-struct o_n7517;
-struct o_n7520;
-struct o_n7524;
-struct o_n7525;
+struct o_n7505;
+struct o_n7511;
+struct o_n7512;
+struct o_n7513;
+struct o_n7514;
+struct o_n7521;
+struct o_n7529;
 struct o_n7532;
 struct o_n7533;
-struct o_n7534;
 struct o_n7535;
-struct o_n7536;
-struct o_n7537;
+struct o_n7538;
+struct o_n7539;
 struct o_n7540;
-struct o_n7542;
+struct o_n7543;
 struct o_n7545;
-struct o_n7549;
-struct o_n7550;
-struct o_n7551;
-struct o_n7552;
+struct o_n7547;
 struct o_n7553;
-struct o_n7554;
 struct o_n7555;
-struct o_n7562;
-struct o_n7568;
+struct o_n7558;
+struct o_n7559;
+struct o_n7563;
+struct o_n7564;
 struct o_n7571;
 struct o_n7572;
 struct o_n7573;
-struct o_n7575;
-struct o_n7577;
+struct o_n7574;
+struct o_n7576;
+struct o_n7578;
+struct o_n7581;
+struct o_n7584;
+struct o_n7587;
+struct o_n7588;
 struct o_n7589;
+struct o_n7590;
 struct o_n7591;
+struct o_n7592;
+struct o_n7593;
 struct o_n7594;
-struct o_n7596;
-struct o_n7598;
-struct o_n7599;
-struct o_n7600;
-struct o_n7605;
-struct o_n7608;
+struct o_n7602;
+struct o_n7611;
+struct o_n7612;
 struct o_n7613;
-struct o_n7615;
+struct o_n7616;
+struct o_n7617;
+struct o_n7618;
 struct o_n7619;
+struct o_n7621;
 struct o_n7622;
-struct o_n7624;
-struct o_n7625;
-struct o_n7627;
-struct o_n7633;
 struct o_n7634;
-struct o_n7635;
-struct o_n7648;
-struct o_n7650;
-struct o_n7658;
-struct o_n7662;
-struct o_n7665;
-struct o_n7666;
-struct o_n7667;
+struct o_n7636;
+struct o_n7638;
+struct o_n7641;
+struct o_n7643;
+struct o_n7645;
+struct o_n7646;
+struct o_n7647;
+struct o_n7652;
+struct o_n7655;
+struct o_n7656;
+struct o_n7661;
+struct o_n7663;
 struct o_n7668;
-struct o_n7669;
-struct o_n7672;
 struct o_n7673;
 struct o_n7675;
-struct o_n7676;
-struct o_n7678;
-struct o_n7679;
-struct o_n7691;
-struct o_n7695;
-struct o_n7696;
-struct o_n7699;
-struct o_n7704;
-struct o_n7713;
+struct o_n7677;
+struct o_n7683;
+struct o_n7684;
+struct o_n7685;
+struct o_n7698;
+struct o_n7700;
+struct o_n7702;
+struct o_n7708;
+struct o_n7710;
+struct o_n7714;
+struct o_n7718;
+struct o_n7721;
+struct o_n7722;
+struct o_n7723;
+struct o_n7724;
 struct o_n7725;
-struct o_n7726;
+struct o_n7728;
+struct o_n7729;
 struct o_n7731;
-struct o_n7737;
-struct o_n7746;
-struct o_n7762;
-struct o_n7763;
-struct o_n7767;
-struct o_n7771;
-struct o_n7776;
-struct o_n7777;
-struct o_n7778;
-struct o_n7781;
-struct o_n7783;
+struct o_n7732;
+struct o_n7734;
+struct o_n7735;
+struct o_n7747;
+struct o_n7751;
+struct o_n7752;
+struct o_n7755;
+struct o_n7773;
 struct o_n7784;
-struct o_n7785;
-struct o_n7796;
-struct o_n7801;
-struct o_n7805;
-struct o_n7809;
-struct o_n7811;
-struct o_n7814;
-struct o_n7815;
+struct o_n7789;
+struct o_n7794;
+struct o_n7795;
+struct o_n7806;
+struct o_n7808;
 struct o_n7822;
 struct o_n7823;
-struct o_n7824;
-struct o_n7825;
-struct o_n7835;
+struct o_n7827;
+struct o_n7831;
 struct o_n7837;
 struct o_n7838;
 struct o_n7839;
-struct o_n7841;
-struct o_n7850;
-struct o_n7851;
-struct o_n7852;
+struct o_n7842;
+struct o_n7844;
+struct o_n7845;
+struct o_n7846;
 struct o_n7856;
-struct o_n7860;
 struct o_n7861;
-struct o_n7862;
-struct o_n7863;
-struct o_n7864;
-struct o_n7870;
+struct o_n7865;
+struct o_n7869;
 struct o_n7871;
-struct o_n7873;
 struct o_n7874;
 struct o_n7875;
-struct o_n7876;
-struct o_n7877;
-struct o_n7878;
-struct o_n7879;
-struct o_n7880;
 struct o_n7882;
 struct o_n7883;
 struct o_n7884;
 struct o_n7885;
-struct o_n7887;
-struct o_n7888;
-struct o_n7889;
-struct o_n7890;
-struct o_n7891;
-struct o_n7893;
+struct o_n7894;
+struct o_n7896;
 struct o_n7897;
 struct o_n7898;
-struct o_n7899;
-struct o_n7903;
-struct o_n7907;
-struct o_n7908;
-struct o_n7912;
+struct o_n7901;
+struct o_n7906;
+struct o_n7910;
+struct o_n7911;
 struct o_n7913;
-struct o_n7914;
-struct o_n7918;
-struct o_n7919;
+struct o_n7916;
+struct o_n7920;
+struct o_n7921;
+struct o_n7922;
 struct o_n7923;
 struct o_n7924;
-struct o_n7925;
-struct o_n7926;
-struct o_n7927;
-struct o_n7928;
-struct o_n7929;
 struct o_n7930;
 struct o_n7931;
 struct o_n7933;
+struct o_n7934;
+struct o_n7935;
 struct o_n7936;
 struct o_n7937;
 struct o_n7938;
 struct o_n7939;
 struct o_n7940;
-struct o_n7941;
 struct o_n7942;
 struct o_n7943;
 struct o_n7944;
@@ -7876,382 +7838,362 @@ struct o_n7947;
 struct o_n7948;
 struct o_n7949;
 struct o_n7950;
+struct o_n7952;
 struct o_n7956;
+struct o_n7957;
 struct o_n7958;
-struct o_n7959;
-struct o_n7960;
-struct o_n7964;
-struct o_n7965;
+struct o_n7962;
 struct o_n7966;
 struct o_n7967;
-struct o_n7968;
-struct o_n7970;
 struct o_n7971;
-struct o_n7979;
-struct o_n7980;
-struct o_n7981;
-struct o_n7990;
-struct o_n7991;
-struct o_n7993;
+struct o_n7972;
+struct o_n7973;
+struct o_n7978;
+struct o_n7982;
+struct o_n7983;
+struct o_n7984;
+struct o_n7985;
+struct o_n7986;
+struct o_n7987;
+struct o_n7988;
+struct o_n7989;
+struct o_n7994;
+struct o_n7995;
+struct o_n7996;
 struct o_n7997;
-struct o_n8018;
-struct o_n8019;
+struct o_n7998;
+struct o_n7999;
+struct o_n8000;
+struct o_n8002;
+struct o_n8003;
+struct o_n8004;
+struct o_n8005;
+struct o_n8012;
+struct o_n8015;
+struct o_n8016;
+struct o_n8017;
+struct o_n8021;
+struct o_n8022;
+struct o_n8023;
+struct o_n8024;
 struct o_n8025;
-struct o_n8050;
-struct o_n8069;
-struct o_n8100;
-struct o_n8101;
-struct o_n8103;
-struct o_n8106;
-struct o_n8112;
-struct o_n8130;
-struct o_n8134;
-struct o_n8137;
-struct o_n8138;
-struct o_n8139;
-struct o_n8148;
-struct o_n8163;
+struct o_n8027;
+struct o_n8028;
+struct o_n8033;
+struct o_n8034;
+struct o_n8035;
+struct o_n8045;
+struct o_n8047;
+struct o_n8052;
+struct o_n8065;
+struct o_n8075;
+struct o_n8076;
+struct o_n8082;
+struct o_n8108;
+struct o_n8126;
+struct o_n8159;
+struct o_n8160;
+struct o_n8162;
+struct o_n8165;
 struct o_n8166;
-struct o_n8180;
-struct o_n8186;
-struct o_n8199;
-struct o_n8209;
-struct o_n8213;
-struct o_n8214;
-struct o_n8220;
-struct o_n8222;
-struct o_n8223;
+struct o_n8173;
+struct o_n8194;
+struct o_n8198;
+struct o_n8202;
+struct o_n8203;
+struct o_n8204;
+struct o_n8212;
 struct o_n8227;
-struct o_n8231;
+struct o_n8229;
 struct o_n8233;
-struct o_n8235;
-struct o_n8240;
-struct o_n8247;
-struct o_n8248;
+struct o_n8243;
 struct o_n8249;
-struct o_n8266;
-struct o_n8267;
-struct o_n8273;
-struct o_n8274;
+struct o_n8257;
+struct o_n8261;
+struct o_n8271;
 struct o_n8275;
-struct o_n8277;
-struct o_n8278;
-struct o_n8280;
+struct o_n8276;
+struct o_n8282;
 struct o_n8284;
-struct o_n8307;
-struct o_n8318;
-struct o_n8325;
-struct o_n8331;
+struct o_n8285;
+struct o_n8289;
+struct o_n8293;
+struct o_n8295;
+struct o_n8297;
+struct o_n8302;
+struct o_n8308;
+struct o_n8309;
+struct o_n8310;
+struct o_n8316;
+struct o_n8326;
+struct o_n8327;
+struct o_n8332;
 struct o_n8333;
+struct o_n8334;
+struct o_n8336;
+struct o_n8337;
+struct o_n8338;
 struct o_n8342;
-struct o_n8344;
-struct o_n8348;
-struct o_n8356;
-struct o_n8361;
-struct o_n8362;
-struct o_n8372;
-struct o_n8378;
-struct o_n8379;
+struct o_n8364;
+struct o_n8375;
 struct o_n8382;
-struct o_n8383;
 struct o_n8384;
-struct o_n8388;
 struct o_n8389;
-struct o_n8392;
-struct o_n8402;
-struct o_n8407;
-struct o_n8410;
+struct o_n8391;
+struct o_n8399;
+struct o_n8401;
+struct o_n8405;
 struct o_n8417;
 struct o_n8418;
 struct o_n8428;
-struct o_n8430;
-struct o_n8438;
+struct o_n8435;
+struct o_n8436;
 struct o_n8439;
-struct o_n8440;
+struct o_n8444;
 struct o_n8445;
-struct o_n8446;
-struct o_n8448;
 struct o_n8449;
 struct o_n8450;
-struct o_n8452;
-struct o_n8453;
-struct o_n8460;
-struct o_n8465;
+struct o_n8459;
+struct o_n8464;
+struct o_n8467;
+struct o_n8473;
 struct o_n8474;
-struct o_n8475;
-struct o_n8484;
-struct o_n8485;
-struct o_n8486;
+struct o_n8476;
+struct o_n8482;
+struct o_n8483;
+struct o_n8490;
+struct o_n8491;
+struct o_n8492;
 struct o_n8496;
 struct o_n8497;
+struct o_n8499;
 struct o_n8500;
-struct o_n8507;
+struct o_n8501;
+struct o_n8503;
+struct o_n8504;
 struct o_n8511;
-struct o_n8514;
-struct o_n8515;
 struct o_n8516;
-struct o_n8521;
-struct o_n8527;
-struct o_n8528;
+struct o_n8525;
+struct o_n8526;
+struct o_n8535;
+struct o_n8536;
 struct o_n8537;
-struct o_n8540;
-struct o_n8541;
-struct o_n8542;
-struct o_n8547;
+struct o_n8546;
 struct o_n8548;
-struct o_n8555;
-struct o_n8556;
-struct o_n8557;
-struct o_n8559;
-struct o_n8560;
+struct o_n8550;
 struct o_n8561;
-struct o_n8563;
-struct o_n8579;
-struct o_n8583;
-struct o_n8584;
-struct o_n8586;
-struct o_n8599;
-struct o_n8600;
-struct o_n8601;
-struct o_n8602;
+struct o_n8564;
+struct o_n8565;
+struct o_n8566;
+struct o_n8571;
+struct o_n8576;
+struct o_n8585;
+struct o_n8588;
+struct o_n8589;
+struct o_n8590;
+struct o_n8595;
+struct o_n8596;
 struct o_n8603;
+struct o_n8604;
 struct o_n8605;
-struct o_n8610;
-struct o_n8612;
-struct o_n8613;
-struct o_n8614;
-struct o_n8620;
-struct o_n8622;
-struct o_n8625;
-struct o_n8642;
-struct o_n8644;
-struct o_n8653;
-struct o_n8668;
+struct o_n8607;
+struct o_n8608;
+struct o_n8609;
+struct o_n8611;
+struct o_n8626;
+struct o_n8630;
+struct o_n8631;
+struct o_n8634;
+struct o_n8647;
+struct o_n8648;
+struct o_n8649;
+struct o_n8650;
+struct o_n8651;
+struct o_n8652;
+struct o_n8654;
+struct o_n8659;
+struct o_n8661;
+struct o_n8662;
+struct o_n8663;
+struct o_n8670;
+struct o_n8673;
+struct o_n8676;
+struct o_n8693;
 struct o_n8695;
-struct o_n8699;
-struct o_n8725;
-struct o_n8728;
-struct o_n8729;
-struct o_n8732;
-struct o_n8735;
-struct o_n8737;
-struct o_n8753;
-struct o_n8756;
-struct o_n8757;
-struct o_n8764;
-struct o_n8765;
-struct o_n8766;
-struct o_n8769;
-struct o_n8771;
-struct o_n8772;
+struct o_n8705;
+struct o_n8719;
+struct o_n8745;
+struct o_n8749;
+struct o_n8776;
+struct o_n8779;
+struct o_n8780;
 struct o_n8783;
-struct o_n8785;
-struct o_n8794;
-struct o_n8795;
-struct o_n8799;
-struct o_n8801;
-struct o_n8802;
-struct o_n8804;
-struct o_n8805;
+struct o_n8786;
+struct o_n8803;
 struct o_n8806;
-struct o_n8807;
-struct o_n8816;
+struct o_n8809;
+struct o_n8810;
+struct o_n8811;
+struct o_n8818;
+struct o_n8819;
+struct o_n8820;
 struct o_n8823;
+struct o_n8825;
 struct o_n8826;
-struct o_n8832;
-struct o_n8833;
-struct o_n8834;
-struct o_n8838;
+struct o_n8827;
+struct o_n8839;
 struct o_n8841;
-struct o_n8843;
-struct o_n8845;
-struct o_n8846;
-struct o_n8848;
 struct o_n8850;
 struct o_n8851;
-struct o_n8852;
-struct o_n8853;
-struct o_n8854;
+struct o_n8855;
+struct o_n8857;
+struct o_n8858;
 struct o_n8860;
-struct o_n8864;
+struct o_n8861;
+struct o_n8862;
 struct o_n8870;
-struct o_n8871;
-struct o_n8872;
-struct o_n8875;
-struct o_n8880;
+struct o_n8881;
+struct o_n8889;
 struct o_n8890;
-struct o_n8898;
+struct o_n8891;
+struct o_n8895;
 struct o_n8899;
+struct o_n8901;
+struct o_n8903;
+struct o_n8904;
+struct o_n8906;
 struct o_n8908;
 struct o_n8909;
 struct o_n8910;
 struct o_n8911;
+struct o_n8912;
+struct o_n8918;
+struct o_n8922;
 struct o_n8928;
 struct o_n8929;
-struct o_n8933;
+struct o_n8930;
 struct o_n8934;
-struct o_n8935;
-struct o_n8939;
-struct o_n8940;
-struct o_n8944;
+struct o_n8938;
 struct o_n8949;
-struct o_n8956;
-struct o_n8967;
+struct o_n8957;
+struct o_n8958;
 struct o_n8968;
-struct o_n8972;
-struct o_n8976;
-struct o_n8977;
-struct o_n8982;
-struct o_n8983;
-struct o_n8994;
+struct o_n8969;
+struct o_n8970;
+struct o_n8971;
+struct o_n8987;
+struct o_n8988;
+struct o_n8991;
+struct o_n8992;
+struct o_n8993;
+struct o_n8997;
 struct o_n8998;
+struct o_n9002;
 struct o_n9007;
-struct o_n9010;
-struct o_n9011;
 struct o_n9014;
-struct o_n9017;
-struct o_n9018;
-struct o_n9019;
-struct o_n9020;
 struct o_n9025;
 struct o_n9026;
-struct o_n9038;
-struct o_n9044;
+struct o_n9030;
+struct o_n9034;
+struct o_n9035;
+struct o_n9040;
 struct o_n9046;
-struct o_n9049;
-struct o_n9050;
 struct o_n9053;
-struct o_n9054;
-struct o_n9055;
-struct o_n9056;
 struct o_n9057;
-struct o_n9058;
-struct o_n9061;
-struct o_n9062;
-struct o_n9063;
-struct o_n9064;
-struct o_n9065;
-struct o_n9068;
-struct o_n9069;
+struct o_n9067;
 struct o_n9070;
-struct o_n9073;
-struct o_n9083;
+struct o_n9071;
+struct o_n9074;
+struct o_n9077;
+struct o_n9078;
 struct o_n9084;
 struct o_n9085;
-struct o_n9091;
-struct o_n9092;
-struct o_n9093;
-struct o_n9094;
-struct o_n9095;
-struct o_n9096;
-struct o_n9101;
-struct o_n9102;
+struct o_n9097;
 struct o_n9103;
-struct o_n9104;
 struct o_n9105;
-struct o_n9106;
-struct o_n9107;
 struct o_n9108;
 struct o_n9109;
-struct o_n9110;
+struct o_n9112;
+struct o_n9113;
+struct o_n9114;
+struct o_n9115;
+struct o_n9116;
 struct o_n9117;
 struct o_n9120;
 struct o_n9121;
+struct o_n9122;
+struct o_n9123;
+struct o_n9126;
+struct o_n9128;
 struct o_n9131;
+struct o_n9132;
+struct o_n9133;
 struct o_n9136;
 struct o_n9137;
-struct o_n9138;
-struct o_n9140;
-struct o_n9141;
+struct o_n9142;
 struct o_n9143;
+struct o_n9144;
+struct o_n9146;
 struct o_n9150;
 struct o_n9151;
 struct o_n9152;
+struct o_n9153;
 struct o_n9154;
+struct o_n9155;
+struct o_n9160;
+struct o_n9161;
+struct o_n9162;
 struct o_n9163;
 struct o_n9164;
+struct o_n9165;
+struct o_n9166;
 struct o_n9167;
 struct o_n9168;
+struct o_n9169;
 struct o_n9177;
-struct o_n9190;
+struct o_n9180;
+struct o_n9181;
+struct o_n9188;
+struct o_n9193;
 struct o_n9194;
-struct o_n9195;
-struct o_n9199;
-struct o_n9200;
-struct o_n9201;
 struct o_n9202;
-struct o_n9203;
-struct o_n9208;
+struct o_n9204;
+struct o_n9205;
+struct o_n9207;
+struct o_n9212;
+struct o_n9215;
 struct o_n9216;
-struct o_n9220;
-struct o_n9222;
 struct o_n9223;
-struct o_n9225;
-struct o_n9226;
-struct o_n9227;
+struct o_n9224;
 struct o_n9228;
-struct o_n9229;
-struct o_n9236;
-struct o_n9237;
+struct o_n9241;
 struct o_n9245;
-struct o_n9247;
-struct o_n9248;
-struct o_n9249;
+struct o_n9246;
+struct o_n9250;
+struct o_n9251;
+struct o_n9252;
 struct o_n9253;
 struct o_n9254;
-struct o_n9258;
+struct o_n9259;
 struct o_n9267;
+struct o_n9271;
 struct o_n9273;
 struct o_n9274;
-struct o_n9275;
 struct o_n9276;
 struct o_n9277;
 struct o_n9278;
 struct o_n9279;
 struct o_n9280;
-struct o_n9281;
-struct o_n9282;
-struct o_n9283;
-struct o_n9284;
-struct o_n9285;
-struct o_n9286;
 struct o_n9287;
 struct o_n9288;
-struct o_n9289;
-struct o_n9290;
-struct o_n9291;
-struct o_n9292;
-struct o_n9293;
-struct o_n9294;
-struct o_n9295;
 struct o_n9296;
-struct o_n9297;
 struct o_n9298;
 struct o_n9299;
 struct o_n9300;
-struct o_n9301;
-struct o_n9302;
-struct o_n9303;
 struct o_n9304;
 struct o_n9305;
-struct o_n9306;
-struct o_n9307;
-struct o_n9308;
 struct o_n9309;
-struct o_n9310;
-struct o_n9311;
-struct o_n9312;
-struct o_n9313;
-struct o_n9314;
-struct o_n9315;
-struct o_n9316;
-struct o_n9317;
 struct o_n9318;
-struct o_n9319;
-struct o_n9320;
-struct o_n9321;
-struct o_n9322;
-struct o_n9323;
 struct o_n9324;
 struct o_n9325;
 struct o_n9326;
@@ -8376,6 +8318,64 @@ struct o_n9444;
 struct o_n9445;
 struct o_n9446;
 struct o_n9447;
+struct o_n9448;
+struct o_n9449;
+struct o_n9450;
+struct o_n9451;
+struct o_n9452;
+struct o_n9453;
+struct o_n9454;
+struct o_n9455;
+struct o_n9456;
+struct o_n9457;
+struct o_n9458;
+struct o_n9459;
+struct o_n9460;
+struct o_n9461;
+struct o_n9462;
+struct o_n9463;
+struct o_n9464;
+struct o_n9465;
+struct o_n9466;
+struct o_n9467;
+struct o_n9468;
+struct o_n9469;
+struct o_n9470;
+struct o_n9471;
+struct o_n9472;
+struct o_n9473;
+struct o_n9474;
+struct o_n9475;
+struct o_n9476;
+struct o_n9477;
+struct o_n9478;
+struct o_n9479;
+struct o_n9480;
+struct o_n9481;
+struct o_n9482;
+struct o_n9483;
+struct o_n9484;
+struct o_n9485;
+struct o_n9486;
+struct o_n9487;
+struct o_n9488;
+struct o_n9489;
+struct o_n9490;
+struct o_n9491;
+struct o_n9492;
+struct o_n9493;
+struct o_n9494;
+struct o_n9495;
+struct o_n9496;
+struct o_n9497;
+struct o_n9498;
+struct o_n9499;
+struct o_n9500;
+struct o_n9501;
+struct o_n9502;
+struct o_n9503;
+struct o_n9504;
+struct o_n9505;
 struct x_CAcc;
 struct x_CEnv;
 struct x_CIwHnName;
@@ -8515,7 +8515,7 @@ struct o_10002790_0 {
     XI_PAD(84, 8)
     uintptr_t f_8c;
     uintptr_t f_90;
-    XI_PAD(94, 4)
+    uintptr_t f_94;
 };
 struct o_10002790_1 {
     XI_PAD(0, 128)
@@ -8523,12 +8523,13 @@ struct o_10002790_1 {
     XI_PAD(84, 8)
     uintptr_t f_8c;
     struct x_menu_conf1 *f_90;
-    XI_PAD(94, 8)
+    uintptr_t f_94;
+    XI_PAD(98, 4)
     uintptr_t f_9c;
     XI_PAD(a0, 8)
     uintptr_t f_a8;
     uintptr_t f_ac;
-    XI_PAD(b0, 4)
+    uintptr_t f_b0;
 };
 struct o_100027d0_0 {
     uintptr_t f_0;
@@ -8543,7 +8544,7 @@ struct o_100027d0_0 {
     XI_PAD(84, 8)
     uintptr_t f_8c;
     uintptr_t f_90;
-    XI_PAD(94, 4)
+    uintptr_t f_94;
 };
 struct o_100027f0_0 {
     uintptr_t f_0;
@@ -8558,7 +8559,8 @@ struct o_100027f0_0 {
     XI_PAD(84, 8)
     uintptr_t f_8c;
     uintptr_t f_90;
-    XI_PAD(94, 8)
+    uintptr_t f_94;
+    XI_PAD(98, 4)
     unsigned char p_9c[1];
 };
 struct o_100027f0_1 {
@@ -8566,7 +8568,7 @@ struct o_100027f0_1 {
     XI_PAD(4, 8)
     uintptr_t f_c;
     uintptr_t f_10;
-    XI_PAD(14, 4)
+    uintptr_t f_14;
 };
 struct o_10002820_0 {
     XI_PAD(0, 128)
@@ -8574,7 +8576,7 @@ struct o_10002820_0 {
     XI_PAD(84, 8)
     uintptr_t f_8c;
     struct x_menu_conf1 *f_90;
-    uint32_t f_94;
+    uintptr_t f_94;
 };
 struct o_10002bc0_v1 {
     uint32_t *f_0;
@@ -8596,14 +8598,16 @@ struct o_10002bc0_v1 {
     XI_PAD(60, 8)
     uint32_t f_68;
 };
-struct o_n9290 {
+struct o_n9461 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
-    uint32_t f_10;
-    uint32_t f_14;
-    XI_PAD(18, 4)
+    XI_PAD(10, 4)
+};
+struct o_n8338 {
+    struct o_n9461 a_0[1];
+    XI_PAD(14, 8)
 };
 struct o_10002be0_v0 {
     struct o_10001cc0_1 *f_0;
@@ -8634,12 +8638,12 @@ struct o_10002be0_v0 {
     uintptr_t f_68;
     uintptr_t f_6c;
     struct o_100035b0_v27 **a_70[10];
-    struct o_n9290 a_98[8];
+    struct o_n8338 a_98[8];
     uint8_t f_158;
     XI_PAD(159, 59)
     uintptr_t f_194;
     uintptr_t f_198;
-    XI_PAD(19c, 4)
+    uint32_t a_19c[1];
     uintptr_t f_1a0;
     struct o_100035b0_v27 **f_1a4;
     struct o_100035b0_v27 **f_1a8;
@@ -8660,10 +8664,10 @@ struct o_10002be0_v0 {
     uint8_t f_931;
     XI_PAD(932, 10)
 };
-struct o_10002f20_v38 {
+struct o_10002f20_v39 {
     uint32_t *f_0;
     uintptr_t f_4;
-    struct o_n7591 **f_8;
+    struct o_n7636 **f_8;
     XI_PAD(c, 52)
     uintptr_t f_40;
     XI_PAD(44, 1036)
@@ -8672,7 +8676,7 @@ struct o_10002f20_v38 {
     XI_PAD(458, 28)
     uint8_t f_474;
 };
-struct o_10002f20_v50 {
+struct o_10002f20_v51 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -8689,22 +8693,27 @@ struct o_10003070_0 {
     struct o_100030c0_v5 **f_4;
     struct o_100030c0_v5 **f_8;
     XI_PAD(c, 52)
-    uint32_t f_40;
+    uintptr_t f_40;
     uint32_t f_44;
-    unsigned char p_48[1068];
+    unsigned char p_48[1036];
+    uintptr_t f_454;
+    XI_PAD(458, 28)
     uint8_t f_474;
 };
 struct o_100030a0_0 {
     uintptr_t f_0;
     struct o_100030c0_v5 **f_4;
     struct o_100030c0_v5 **f_8;
-    XI_PAD(c, 60)
+    XI_PAD(c, 52)
+    uintptr_t f_40;
+    XI_PAD(44, 4)
 };
 struct o_100030c0_0 {
     uintptr_t f_0;
     struct o_100030c0_v5 **f_4;
     struct o_100030c0_v5 **f_8;
-    XI_PAD(c, 56)
+    XI_PAD(c, 52)
+    uintptr_t f_40;
     uint32_t f_44;
 };
 struct o_100030c0_v5 {
@@ -8713,7 +8722,7 @@ struct o_100030c0_v5 {
 };
 struct o_10003460_0 {
     XI_PAD(0, 4)
-    struct o_n8273 **f_4;
+    struct o_n8332 **f_4;
 };
 struct o_100034b0_0 {
     XI_PAD(0, 4)
@@ -8803,9 +8812,9 @@ struct o_10003710_0 {
     uint8_t f_4;
     XI_PAD(5, 3)
     uint32_t f_8;
-    struct o_n8274 *f_c;
-    struct o_n8275 *f_10;
-    struct o_10003710_v50 *f_14;
+    struct o_n8333 *f_c;
+    struct o_n8334 *f_10;
+    struct o_10003710_v53 *f_14;
     uint32_t *f_18;
 };
 struct o_10003710_t3 {
@@ -8830,24 +8839,25 @@ struct o_10005080_0 {
 struct o_10005320_8 {
     uintptr_t a_0[1];
 };
-struct o_10005490_v60 {
+struct o_10005490_v61 {
     uintptr_t f_0;
 };
 struct o_10005490_5 {
-    struct o_10005490_v60 a_0[2];
+    struct o_10005490_v61 a_0[2];
 };
-struct o_10005490_v92 {
-    struct o_10005490_v60 a_0[1];
+struct o_10005490_v93 {
+    struct o_10005490_v61 a_0[1];
 };
 struct o_10005600_0 {
     XI_PAD(0, 144)
     uint32_t f_90;
 };
 struct o_10005660_0 {
-    XI_PAD(0, 136)
-    uint32_t f_88;
-    uint32_t f_8c;
-    uint32_t f_90;
+    XI_PAD(0, 132)
+    uintptr_t f_84;
+    uintptr_t f_88;
+    uintptr_t f_8c;
+    uintptr_t f_90;
     uint32_t f_94;
     unsigned char p_98[256];
     unsigned char p_198[512];
@@ -8877,7 +8887,7 @@ struct o_10005660_0 {
 };
 struct o_10005720_0 {
     XI_PAD(0, 132)
-    struct o_100057d0_v233 **f_84;
+    struct o_100057d0_v235 **f_84;
     struct o_10005720_v4 **f_88;
     struct o_10005720_v26 **f_8c;
     struct o_10005720_v4 **f_90;
@@ -8903,18 +8913,18 @@ struct o_10005720_v4 {
     uint32_t f_1c;
     uint32_t f_20;
 };
-struct o_100057d0_v230 {
+struct o_100057d0_v232 {
     XI_PAD(0, 132)
-    struct o_100057d0_v233 **f_84;
+    struct o_100057d0_v235 **f_84;
     XI_PAD(88, 8)
     unsigned char p_90[1];
 };
-struct o_100057d0_v233 {
+struct o_100057d0_v235 {
     XI_PAD(0, 8)
     uint32_t f_8;
     uint32_t f_c;
 };
-struct o_100057d0_v300 {
+struct o_100057d0_v302 {
     XI_PAD(0, 132)
     uintptr_t f_84;
     uintptr_t f_88;
@@ -8923,13 +8933,13 @@ struct o_100057d0_v300 {
     XI_PAD(94, 3077)
     uint8_t f_c99;
 };
-struct o_n9347 {
+struct o_n9406 {
     uint8_t f_0;
     uint8_t f_1;
 };
 struct o_10007830_0 {
     uint8_t f_0;
-    struct o_n9347 a_1[1];
+    struct o_n9406 a_1[1];
 };
 struct o_100083a0_0 {
     XI_PAD(0, 3496)
@@ -8957,43 +8967,6 @@ struct o_100089d0_v3 {
     XI_PAD(20, 8)
     uint32_t f_28;
     uint32_t f_2c;
-};
-struct o_n9448 {
-    uintptr_t f_0;
-    struct o_100030c0_v5 **f_4;
-    XI_PAD(8, 4)
-    struct o_100030c0_v5 **f_c;
-    XI_PAD(10, 16)
-    uintptr_t f_20;
-};
-struct o_n9449 {
-    struct o_1018a2f0_0 **f_0;
-    struct o_100030c0_v5 **f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-};
-struct o_n9450 {
-    XI_PAD(0, 4)
-    struct o_n9449 a_4[1];
-};
-struct o_10009100_0 {
-    uintptr_t f_0;
-    XI_PAD(4, 8)
-    struct o_102e7a78_v8 **f_c;
-    struct o_100035b0_v27 **a_10[34];
-    struct o_n9290 a_98[11];
-    XI_PAD(1a0, 12)
-    struct o_n9448 a_1ac[3];
-    struct o_n9450 a_1dc[50];
-    struct o_100030c0_v5 **f_81c;
-    struct o_100030c0_v5 **f_820;
-    struct o_100030c0_v5 **f_824;
-    XI_PAD(828, 4)
-    struct o_100030c0_v5 **f_82c;
 };
 struct o_10009640_0 {
     uintptr_t f_0;
@@ -9024,7 +8997,7 @@ struct o_10009640_0 {
     uintptr_t f_68;
     uintptr_t f_6c;
     struct o_100035b0_v27 **a_70[10];
-    struct o_n9290 a_98[8];
+    struct o_n8338 a_98[8];
     XI_PAD(158, 12)
     uintptr_t f_164;
     uintptr_t f_168;
@@ -9051,7 +9024,21 @@ struct o_100096b0_0 {
 };
 struct o_100096b0_v7 {
     uintptr_t f_0;
-    XI_PAD(4, 140)
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 8)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
+    XI_PAD(30, 8)
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    XI_PAD(48, 72)
     uint32_t f_90;
 };
 struct o_10009710_1 {
@@ -9073,27 +9060,28 @@ struct o_10009780_0 {
 };
 struct o_10009780_t3 {
     uintptr_t f_0;
-    XI_PAD(4, 44)
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 8)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
     uint32_t f_30;
 };
 struct o_100098e0_0 {
     uintptr_t f_0;
     XI_PAD(4, 8)
-    struct o_n7805 **f_c;
-};
-struct o_n8280 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    XI_PAD(10, 12)
+    struct o_n7865 **f_c;
 };
 struct o_10009e00_0 {
     uintptr_t f_0;
     XI_PAD(4, 8)
     uintptr_t f_c;
     struct o_100035b0_v27 **a_10[34];
-    struct o_n8280 a_98[8];
+    struct o_n8338 a_98[8];
     uint8_t f_158;
 };
 struct o_1000abe0_0 {
@@ -9101,12 +9089,26 @@ struct o_1000abe0_0 {
     XI_PAD(4, 8)
     struct o_1000abe0_t3 **f_c;
     struct o_100035b0_v27 **a_10[34];
-    struct o_n9290 a_98[8];
+    struct o_n8338 a_98[8];
     XI_PAD(158, 1)
 };
 struct o_1000abe0_t3 {
     uintptr_t f_0;
-    XI_PAD(4, 196)
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 8)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
+    XI_PAD(30, 8)
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    XI_PAD(48, 128)
     uint32_t f_c8;
     XI_PAD(cc, 48)
     uint32_t f_fc;
@@ -9144,49 +9146,54 @@ struct o_1000bd50_0 {
 };
 struct o_1000be10_0 {
     XI_PAD(0, 12)
-    struct o_n8284 **f_c;
+    struct o_n8342 **f_c;
     XI_PAD(10, 2540)
     uint32_t f_9fc;
 };
 struct o_1000be50_1 {
-    uintptr_t f_0;
-    XI_PAD(4, 496)
+    XI_PAD(0, 500)
     unsigned char p_1f4[1286];
 };
 struct o_1000be50_4 {
-    uintptr_t f_0;
+    XI_PAD(0, 4)
     float f_4;
     XI_PAD(8, 8)
 };
 struct o_1000be50_v31 {
-    uintptr_t f_0;
-    XI_PAD(4, 4)
+    XI_PAD(0, 8)
     float f_8;
 };
 struct o_1000be50_v36 {
-    uintptr_t f_0;
-    XI_PAD(4, 8)
+    XI_PAD(0, 12)
     float f_c;
 };
 struct o_1000be50_v41 {
-    uintptr_t f_0;
+    XI_PAD(0, 4)
     float f_4;
     float f_8;
     float f_c;
 };
 struct o_1000be50_v51 {
-    uintptr_t f_0;
+    XI_PAD(0, 4)
     uint32_t f_4;
 };
-struct o_1000be50_v55 {
+struct o_1000cfb0_0 {
     uintptr_t f_0;
-    XI_PAD(4, 4)
-    uint32_t f_8;
+    struct o_100030c0_v5 **f_4;
+    struct o_100030c0_v5 **f_8;
+    struct o_100030c0_v5 **f_c;
 };
-struct o_1000be50_v59 {
+struct o_1000cfd0_0 {
     uintptr_t f_0;
-    XI_PAD(4, 8)
-    uint32_t f_c;
+    struct o_100030c0_v5 **f_4;
+    struct o_100030c0_v5 **f_8;
+    struct o_100030c0_v5 **f_c;
+};
+struct o_1000cff0_0 {
+    uintptr_t f_0;
+    struct o_100030c0_v5 **f_4;
+    struct o_100030c0_v5 **f_8;
+    struct o_100030c0_v5 **f_c;
 };
 struct o_1000d040_0 {
     void *f_0;
@@ -9212,6 +9219,10 @@ struct o_1000d380_0 {
     uintptr_t f_18;
     XI_PAD(1c, 8)
 };
+struct o_1000d400_0 {
+    uintptr_t f_0;
+    uint32_t f_4;
+};
 struct o_1000d600_0 {
     uintptr_t f_0;
     XI_PAD(4, 16)
@@ -9234,7 +9245,7 @@ struct o_1000d660_0 {
     uintptr_t f_18;
 };
 struct o_1000d670_v0 {
-    struct o_n7111 *f_0;
+    struct o_n7545 *f_0;
     XI_PAD(4, 4)
     uint8_t f_8;
     uint8_t f_9;
@@ -9290,7 +9301,7 @@ struct o_1000f5a0_v168 {
     struct o_1000f5a0_v174 **f_10;
 };
 struct o_1000f5a0_v174 {
-    struct o_n7432 *f_0;
+    struct o_n7462 *f_0;
     XI_PAD(4, 4)
     uint32_t f_8;
 };
@@ -9324,23 +9335,19 @@ struct o_1000f790_11 {
     XI_PAD(4, 4)
     uintptr_t f_8;
     XI_PAD(c, 4)
-    struct o_n7432 **f_10;
+    struct o_n7462 **f_10;
 };
 struct o_1000f790_v123 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
 };
-struct o_1000f790_v127 {
-    XI_PAD(0, 4)
-    uint32_t f_4;
-};
 struct o_1000f790_v142 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
     XI_PAD(c, 4)
-    struct o_n7432 **f_10;
+    struct o_n7462 **f_10;
 };
 struct o_1000f790_v156 {
     uintptr_t f_0;
@@ -9407,15 +9414,14 @@ struct o_10043f00_v2 {
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
-    XI_PAD(10, 12)
-    uintptr_t f_1c;
+    XI_PAD(10, 16)
 };
-struct o_n9349 {
+struct o_n9408 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uint32_t f_8;
     uint32_t f_c;
-    uintptr_t f_10;
+    XI_PAD(10, 4)
     uintptr_t f_14;
     uintptr_t f_18;
     uintptr_t f_1c;
@@ -9427,13 +9433,13 @@ struct o_10011950_0 {
     uintptr_t f_34;
     XI_PAD(38, 28)
     uintptr_t f_54;
-    XI_PAD(58, 4)
-    uintptr_t f_5c;
-    XI_PAD(60, 16)
-    struct o_n9349 a_70[100];
+    XI_PAD(58, 8)
+    uintptr_t f_60;
+    XI_PAD(64, 12)
+    struct o_n9408 a_70[100];
     XI_PAD(cf0, 20)
     uintptr_t a_d04[19];
-    struct o_n7110 *f_d50;
+    struct o_n7121 *f_d50;
 };
 struct o_100119a0_0 {
     uintptr_t f_0;
@@ -9468,7 +9474,7 @@ struct o_100149b0_0 {
     uint32_t f_334;
 };
 struct o_10014cf0_v5 {
-    struct o_n7111 *f_0;
+    struct o_n7545 *f_0;
     XI_PAD(4, 4)
     uint8_t f_8;
     uint8_t f_9;
@@ -9488,7 +9494,7 @@ struct o_10014cf0_v5 {
     uintptr_t f_34;
     uintptr_t f_38;
     XI_PAD(3c, 20)
-    struct o_n7622 *f_50;
+    struct o_n7673 *f_50;
     XI_PAD(54, 648)
     float f_2dc;
     float f_2e0;
@@ -9547,9 +9553,6 @@ struct o_10014f90_0 {
     uint8_t f_325;
     uint8_t f_326;
     uint8_t f_327;
-};
-struct o_100150c0_0 {
-    XI_PAD(0, 168)
 };
 struct o_100151a0_0 {
     uintptr_t f_0;
@@ -10794,7 +10797,7 @@ struct o_10017520_0 {
     XI_PAD(4, 8)
     uintptr_t f_c;
     uintptr_t f_10;
-    XI_PAD(14, 4)
+    uintptr_t f_14;
 };
 struct o_10017520_1 {
     XI_PAD(0, 12)
@@ -10802,17 +10805,12 @@ struct o_10017520_1 {
     uintptr_t f_10;
     uintptr_t f_14;
 };
-struct o_10017520_4 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    XI_PAD(8, 4)
-};
 struct o_10017570_0 {
     uintptr_t f_0;
     XI_PAD(4, 8)
     uintptr_t f_c;
     uintptr_t f_10;
-    XI_PAD(14, 4)
+    uintptr_t f_14;
 };
 struct o_10017590_0 {
     XI_PAD(0, 12)
@@ -10852,9 +10850,21 @@ struct o_10017810_0 {
 };
 struct o_10017810_v6 {
     uintptr_t f_0;
-    XI_PAD(4, 24)
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 4)
     uint32_t f_1c;
-    XI_PAD(20, 40)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
+    XI_PAD(30, 8)
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
     uint32_t f_48;
     XI_PAD(4c, 4)
     uint32_t f_50;
@@ -10904,7 +10914,7 @@ struct o_10017850_0 {
     XI_PAD(4, 8)
     uintptr_t f_c;
     uintptr_t f_10;
-    XI_PAD(14, 4)
+    uintptr_t f_14;
     uint8_t f_18;
 };
 struct o_10017850_1 {
@@ -10937,9 +10947,21 @@ struct o_10017c20_0 {
 struct o_10017c20_13 {
     XI_PAD(0, 14)
 };
-struct o_10017d90_v152 {
+struct o_10017d90_v153 {
     uint32_t f_0;
     XI_PAD(4, 12)
+};
+struct o_100182e0_0 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 960)
+    uintptr_t f_3d0;
+    XI_PAD(3d4, 516)
+    uintptr_t f_5d8;
+    uintptr_t f_5dc;
+    XI_PAD(5e0, 436)
 };
 struct o_10018310_3 {
     uintptr_t f_0;
@@ -10985,11 +11007,15 @@ struct o_10018840_0 {
 };
 struct o_10018ae0_0 {
     uintptr_t f_0;
-    struct o_1002d680_1 *f_4;
+    uintptr_t *f_4;
+};
+struct o_10018b00_0 {
+    uintptr_t f_0;
+    uintptr_t *f_4;
 };
 struct o_10018b30_0 {
     uintptr_t f_0;
-    struct o_1002d680_1 *f_4;
+    uintptr_t *f_4;
     uintptr_t f_8;
     uint32_t f_c;
     uint32_t f_10;
@@ -10998,24 +11024,24 @@ struct o_10018c80_0 {
     uintptr_t f_0;
     uint32_t *a_4[1];
 };
-struct o_n9280 {
+struct o_n9334 {
     uintptr_t f_0;
 };
 struct o_10018ce0_0 {
     uintptr_t f_0;
-    struct o_n9280 a_4[12];
+    struct o_n9334 a_4[12];
     uint32_t f_34;
     uint32_t f_38;
 };
 struct o_10018e50_0 {
     uintptr_t f_0;
     uintptr_t f_4;
-    uint32_t f_8;
+    uintptr_t f_8;
 };
 struct o_10018e90_0 {
     uintptr_t f_0;
     uintptr_t f_4;
-    uint32_t f_8;
+    uintptr_t f_8;
 };
 struct o_10019030_0 {
     uintptr_t f_0;
@@ -11024,6 +11050,16 @@ struct o_10019030_0 {
 struct o_10019210_0 {
     uintptr_t f_0;
     uint32_t f_4;
+    uint32_t f_8;
+};
+struct o_10019230_0 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    float f_8;
+};
+struct o_10019240_0 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
     uint32_t f_8;
 };
 struct o_10019250_0 {
@@ -11153,7 +11189,7 @@ struct o_1001a800_0 {
     uint32_t f_28;
     uintptr_t f_2c;
     uint32_t f_30;
-    struct o_n7517 *f_34;
+    struct o_n7555 *f_34;
     uint32_t f_38;
     uint32_t f_3c;
 };
@@ -11172,7 +11208,7 @@ struct o_1001a840_0 {
     uintptr_t f_2c;
     uint32_t f_30;
 };
-struct o_n8344 {
+struct o_n8401 {
     uintptr_t f_0;
 };
 struct o_1001a850_0 {
@@ -11182,7 +11218,7 @@ struct o_1001a850_0 {
     XI_PAD(14, 24)
     uintptr_t f_2c;
     XI_PAD(30, 4)
-    struct o_n8344 a_34[1];
+    struct o_n8401 a_34[1];
 };
 struct o_1001a870_0 {
     uintptr_t f_0;
@@ -11205,8 +11241,13 @@ struct o_1001a8a0_0 {
     XI_PAD(14, 24)
     uintptr_t f_2c;
     XI_PAD(30, 4)
-    struct o_n7517 *f_34;
+    struct o_n7555 *f_34;
     XI_PAD(38, 8)
+};
+struct o_1001abf0_0 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uint32_t f_8;
 };
 struct o_1001acb0_0 {
     struct x_KzMotionQueList a_0[1];
@@ -11226,12 +11267,12 @@ struct o_1001b0f0_2 {
     XI_PAD(8, 12)
 };
 struct o_1001b0f0_v14 {
-    struct o_n7144 *f_0;
+    struct o_n7162 *f_0;
     struct o_1001b140_v12 *f_4;
     XI_PAD(8, 28)
     uintptr_t f_24;
 };
-struct o_1001b0f0_v29 {
+struct o_1001b0f0_v30 {
     uintptr_t f_0;
     uintptr_t f_4;
 };
@@ -11241,7 +11282,7 @@ struct o_1001b140_0 {
     XI_PAD(8, 12)
 };
 struct o_1001b140_v12 {
-    struct o_n7146 *f_0;
+    struct o_n7164 *f_0;
     struct o_1001b140_v12 *f_4;
     XI_PAD(8, 28)
     uintptr_t f_24;
@@ -11296,19 +11337,19 @@ struct o_1001b230_v8 {
 };
 struct o_1001b340_0 {
     XI_PAD(0, 4)
-    struct o_n7695 *f_4;
+    struct o_n7751 *f_4;
 };
 struct o_1001b340_v0 {
     uintptr_t f_0;
-    struct o_n7695 *f_4;
+    struct o_n7751 *f_4;
 };
 struct o_1001b360_0 {
     XI_PAD(0, 4)
-    struct o_n7499 *f_4;
+    struct o_n7535 *f_4;
 };
 struct o_1001b360_v2 {
     struct o_100035b0_v27 *f_0;
-    struct o_n7499 *f_4;
+    struct o_n7535 *f_4;
 };
 struct o_1001b3d0_0 {
     uintptr_t f_0;
@@ -11374,10 +11415,10 @@ struct o_1001b7d0_0 {
 struct o_1001b870_0 {
     uintptr_t f_0;
     XI_PAD(4, 5308)
-    struct o_n7619 **f_14c0;
+    struct o_n7668 **f_14c0;
     XI_PAD(14c4, 108)
     uintptr_t f_1530;
-    struct o_n7888 *f_1534;
+    struct o_n7947 *f_1534;
     uintptr_t f_1538;
     uintptr_t f_153c;
     struct o_10029f50_0 *f_1540;
@@ -11435,14 +11476,14 @@ struct o_1001d000_1 {
     float f_8;
     uint32_t f_c;
 };
-struct o_n9333 {
+struct o_n9391 {
     uint16_t f_0;
     uint16_t f_2;
     uint16_t f_4;
     XI_PAD(6, 2)
 };
 struct o_1001d000_v5 {
-    struct o_n9333 a_0[1];
+    struct o_n9391 a_0[1];
 };
 struct o_1001d050_0 {
     XI_PAD(0, 4)
@@ -11473,37 +11514,23 @@ struct o_1001d350_0 {
     XI_PAD(0, 8)
     uint32_t f_8;
 };
-struct o_10024410_9 {
-    uint8_t f_0;
-    XI_PAD(1, 11)
-};
-struct o_1001e380_0 {
-    struct o_10024410_9 a_0[1];
-};
-struct o_1001e3d0_0 {
-    XI_PAD(0, 48)
-    uint8_t a_30[1];
-    XI_PAD(31, 2)
-    unsigned char p_33[1];
-};
 struct o_1001e3f0_0 {
     XI_PAD(0, 12)
     unsigned char p_c[1];
 };
 struct o_1001e410_v3 {
-    uint8_t f_0;
-    XI_PAD(1, 79)
+    struct o_n8401 a_0[20];
 };
 struct o_1001e470_t3 {
     struct o_1001e5b0_v25 *f_0;
     XI_PAD(4, 241)
 };
 struct o_1001e4d0_v2 {
-    XI_PAD(0, 36)
+    struct o_n8401 a_0[9];
     float f_24;
 };
 struct o_1001e4d0_v6 {
-    XI_PAD(0, 44)
+    struct o_n8401 a_0[11];
     float f_2c;
 };
 struct o_1001e590_0 {
@@ -11545,22 +11572,17 @@ struct o_1001e8f0_0 {
     XI_PAD(4c, 8)
     float f_54;
 };
-struct o_10021110_0 {
-    XI_PAD(0, 68)
-    unsigned char p_44[4];
+struct o_1001ee30_0 {
+    struct o_n8401 a_0[17];
+    float f_44;
     float f_48;
-    XI_PAD(4c, 4)
-    unsigned char p_50[4];
+    float f_4c;
+    float f_50;
     float f_54;
-    XI_PAD(58, 4)
-};
-struct o_10021520_0 {
-    XI_PAD(0, 68)
-    unsigned char p_44[12];
-    unsigned char p_50[12];
+    float f_58;
 };
 struct o_10021900_1 {
-    XI_PAD(0, 92)
+    struct o_n8401 a_0[23];
     float f_5c;
     XI_PAD(60, 28)
     float f_7c;
@@ -11603,7 +11625,7 @@ struct o_10021ba0_0 {
     uint32_t f_84;
 };
 struct o_10021d90_0 {
-    XI_PAD(0, 92)
+    struct o_n8401 a_0[23];
     float f_5c;
     XI_PAD(60, 152)
     unsigned char p_f8[12];
@@ -11670,7 +11692,7 @@ struct o_10022fd0_0 {
     uint32_t f_10;
     uint32_t f_14;
 };
-struct o_n9445 {
+struct o_n9503 {
     XI_PAD(0, 12)
     uint32_t f_c;
     uint32_t f_10;
@@ -11682,7 +11704,7 @@ struct o_n9445 {
     XI_PAD(3c, 16)
 };
 struct o_10022fd0_v4 {
-    struct o_n9445 a_0[1];
+    struct o_n9503 a_0[1];
 };
 struct o_10023010_0 {
     XI_PAD(0, 52)
@@ -11746,9 +11768,13 @@ struct o_10024410_12 {
     float f_4;
     float f_8;
 };
+struct o_10024410_9 {
+    uint8_t f_0;
+    XI_PAD(1, 11)
+};
 struct o_10024900_1 {
     XI_PAD(0, 54)
-    struct o_10003710_v50 *f_36;
+    struct o_10003710_v53 *f_36;
     XI_PAD(3a, 8)
     uintptr_t f_42;
 };
@@ -11827,11 +11853,39 @@ struct o_100255c0_10 {
 };
 struct o_100255c0_6 {
     uintptr_t f_0;
-    XI_PAD(4, 244)
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 8)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
+    XI_PAD(30, 8)
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    XI_PAD(48, 176)
 };
-struct o_100255c0_v203 {
+struct o_100255c0_v204 {
     uintptr_t f_0;
-    XI_PAD(4, 240)
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 8)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
+    XI_PAD(30, 8)
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    XI_PAD(48, 172)
     uint32_t f_f4;
 };
 struct o_10025860_0 {
@@ -11839,7 +11893,7 @@ struct o_10025860_0 {
     uint32_t f_40;
     uint32_t f_44;
 };
-struct o_10025f70_v203 {
+struct o_10025f70_v204 {
     XI_PAD(0, 244)
     uint32_t f_f4;
 };
@@ -11854,7 +11908,7 @@ struct o_10026970_0 {
     struct o_10026970_v0 *f_8;
 };
 struct o_10026970_v0 {
-    struct o_n7183 *f_0;
+    struct o_n7205 *f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
     uintptr_t f_c;
@@ -11910,10 +11964,7 @@ struct o_100277c0_0 {
     float f_4;
 };
 struct o_100278e0_v1 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
+    struct o_n9461 a_0[1];
 };
 struct o_100279b0_0 {
     uint32_t f_0;
@@ -12013,11 +12064,11 @@ struct o_100282c0_0 {
     float f_24;
     float f_28;
 };
-struct o_10028640_v18 {
+struct o_10028640_v19 {
     uintptr_t f_0;
     unsigned char p_4[1];
 };
-struct o_n9447 {
+struct o_n9505 {
     XI_PAD(0, 12)
     uintptr_t f_c;
     XI_PAD(10, 4)
@@ -12025,7 +12076,7 @@ struct o_n9447 {
     XI_PAD(18, 8)
 };
 struct o_100287b0_0 {
-    struct o_n9447 a_0[8];
+    struct o_n9505 a_0[8];
     uintptr_t f_8;
     XI_PAD(c, 4)
     uintptr_t f_10;
@@ -12046,84 +12097,84 @@ struct o_10028850_12 {
 };
 struct o_10028850_2 {
     XI_PAD(0, 8)
-    struct o_10028850_v95 *f_8;
+    struct o_10028850_v96 *f_8;
     XI_PAD(c, 4)
-    struct o_10028850_v114 *f_10;
+    struct o_10028850_v115 *f_10;
     struct o_10028850_12 *f_14;
     XI_PAD(18, 8)
     struct o_10028850_10 a_20[1];
 };
-struct o_10028850_v102 {
+struct o_10028850_v103 {
     XI_PAD(0, 4)
     uint32_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
     uintptr_t f_10;
 };
-struct o_10028850_v103 {
+struct o_10028850_v104 {
     XI_PAD(0, 8)
     uintptr_t f_8;
     XI_PAD(c, 4)
-    struct o_10028850_v114 *f_10;
+    struct o_10028850_v115 *f_10;
     struct o_10028850_12 *f_14;
 };
-struct o_10028850_v108 {
+struct o_10028850_v109 {
     XI_PAD(0, 8)
     uintptr_t f_8;
     uintptr_t f_c;
 };
-struct o_10028850_v114 {
+struct o_10028850_v115 {
     XI_PAD(0, 8)
-    struct o_10028850_v95 *f_8;
+    struct o_10028850_v96 *f_8;
     XI_PAD(c, 4)
-    struct o_10028850_v114 *f_10;
+    struct o_10028850_v115 *f_10;
     struct o_10028850_12 *f_14;
     XI_PAD(18, 8)
     struct o_10028850_10 a_20[1];
-};
-struct o_10028850_v121 {
-    XI_PAD(0, 8)
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
 };
 struct o_10028850_v122 {
     XI_PAD(0, 8)
     uintptr_t f_8;
     uintptr_t f_c;
     uintptr_t f_10;
+    uintptr_t f_14;
 };
-struct o_10028850_v131 {
+struct o_10028850_v123 {
+    XI_PAD(0, 8)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    uintptr_t f_10;
+};
+struct o_10028850_v132 {
     XI_PAD(0, 8)
     uintptr_t f_8;
     XI_PAD(c, 4)
     uintptr_t f_10;
 };
-struct o_10028850_v139 {
+struct o_10028850_v140 {
     XI_PAD(0, 8)
     uintptr_t f_8;
     XI_PAD(c, 4)
     uintptr_t f_10;
     struct o_10028850_12 *f_14;
 };
-struct o_10028850_v141 {
+struct o_10028850_v142 {
     XI_PAD(0, 8)
     uintptr_t f_8;
     XI_PAD(c, 4)
-    struct o_10028850_v114 *f_10;
+    struct o_10028850_v115 *f_10;
     struct o_10028850_12 *f_14;
 };
-struct o_10028850_v81 {
+struct o_10028850_v82 {
     XI_PAD(0, 8)
     uintptr_t f_8;
     XI_PAD(c, 4)
     struct o_10028850_2 *f_10;
 };
-struct o_10028850_v88 {
+struct o_10028850_v89 {
     XI_PAD(0, 4)
     uint32_t f_4;
-    struct o_10028850_v95 *f_8;
+    struct o_10028850_v96 *f_8;
     XI_PAD(c, 4)
     uintptr_t f_10;
     uintptr_t f_14;
@@ -12131,7 +12182,7 @@ struct o_10028850_v88 {
     uint32_t f_1c;
     struct o_10028850_10 a_20[1];
 };
-struct o_10028850_v95 {
+struct o_10028850_v96 {
     XI_PAD(0, 8)
     uintptr_t f_8;
     uintptr_t f_c;
@@ -12149,35 +12200,37 @@ struct o_100289f0_v2 {
     XI_PAD(c, 4)
     struct o_100289f0_0 *f_10;
 };
-struct o_10028a50_v1 {
+struct o_10028a50_v2 {
     uintptr_t f_0;
     uint32_t f_4;
     uint16_t f_8;
 };
 struct o_10028aa0_v12 {
-    XI_PAD(0, 4)
+    struct o_n7112 *f_0;
     uint32_t f_4;
     struct o_10028aa0_v23 *f_8;
-    struct o_n7361 *f_c;
+    struct o_n7388 *f_c;
     uintptr_t f_10;
     uintptr_t f_14;
 };
 struct o_10028aa0_v17 {
-    XI_PAD(0, 8)
+    uintptr_t f_0;
+    XI_PAD(4, 4)
     struct o_10028aa0_v17 *f_8;
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
 };
 struct o_10028aa0_v21 {
-    XI_PAD(0, 8)
+    uintptr_t f_0;
+    XI_PAD(4, 4)
     struct o_10028aa0_v23 *f_8;
-    struct o_n7361 *f_c;
+    struct o_n7388 *f_c;
     uintptr_t f_10;
     uintptr_t f_14;
 };
 struct o_10028aa0_v23 {
-    XI_PAD(0, 4)
+    uintptr_t f_0;
     uint32_t f_4;
     struct o_10028aa0_v17 *f_8;
     uintptr_t f_c;
@@ -12185,20 +12238,21 @@ struct o_10028aa0_v23 {
     uintptr_t f_14;
 };
 struct o_10028aa0_v32 {
-    XI_PAD(0, 4)
+    uintptr_t f_0;
     uint32_t f_4;
     uintptr_t f_8;
-    struct o_n7361 *f_c;
+    struct o_n7388 *f_c;
     uintptr_t f_10;
 };
 struct o_10028aa0_v37 {
-    XI_PAD(0, 8)
+    uintptr_t f_0;
+    XI_PAD(4, 4)
     uintptr_t f_8;
     uintptr_t f_c;
     uintptr_t f_10;
 };
 struct o_10028aa0_v4 {
-    XI_PAD(0, 4)
+    struct o_n7112 *f_0;
     uint32_t f_4;
     struct o_10028aa0_v17 *f_8;
     struct o_10028aa0_v12 *f_c;
@@ -12206,34 +12260,37 @@ struct o_10028aa0_v4 {
     uintptr_t f_14;
 };
 struct o_10028aa0_v47 {
-    XI_PAD(0, 4)
+    uintptr_t f_0;
     uint32_t f_4;
-    struct o_n7362 *f_8;
+    struct o_n7389 *f_8;
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
 };
 struct o_10028aa0_v52 {
-    XI_PAD(0, 8)
+    uintptr_t f_0;
+    XI_PAD(4, 4)
     uintptr_t f_8;
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
 };
-struct o_10028aa0_v62 {
-    XI_PAD(0, 8)
-    uintptr_t f_8;
-    struct o_10028850_12 *f_c;
-};
 struct o_10028aa0_v63 {
-    XI_PAD(0, 8)
-    struct o_n7363 *f_8;
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    struct o_n7390 *f_c;
+};
+struct o_10028aa0_v64 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    struct o_n7391 *f_8;
 };
 struct o_10028bf0_1 {
     XI_PAD(0, 8)
     struct o_10028bf0_1 *f_8;
     XI_PAD(c, 20)
-    struct o_1000f790_v127 *f_20;
+    struct o_1000be50_v51 *f_20;
 };
 struct o_10028bf0_v1 {
     XI_PAD(0, 4)
@@ -12242,7 +12299,7 @@ struct o_10028bf0_v1 {
     XI_PAD(c, 12)
     uint32_t f_18;
     XI_PAD(1c, 4)
-    struct o_1000f790_v127 *f_20;
+    struct o_1000be50_v51 *f_20;
 };
 struct o_10029220_0 {
     uintptr_t f_0;
@@ -12299,7 +12356,7 @@ struct o_10029cb0_0 {
 struct o_10029d20_0 {
     XI_PAD(0, 4)
     uintptr_t f_4;
-    struct o_n7169 **f_8;
+    struct o_n7191 **f_8;
 };
 struct o_10029d30_0 {
     void *f_0;
@@ -12310,7 +12367,7 @@ struct o_10029d30_0 {
     uintptr_t f_14;
     XI_PAD(18, 4)
     uintptr_t f_1c;
-    struct o_n7696 *f_20;
+    struct o_n7752 *f_20;
     struct o_10001cc0_1 *f_24;
     struct o_1001b0f0_v14 *f_28;
     XI_PAD(2c, 132)
@@ -12350,7 +12407,7 @@ struct o_10029db0_0 {
     uintptr_t f_14;
     XI_PAD(18, 4)
     uintptr_t f_1c;
-    struct o_n7696 *f_20;
+    struct o_n7752 *f_20;
     struct o_10001cc0_1 *f_24;
     struct o_1001b0f0_v14 *f_28;
     XI_PAD(2c, 12)
@@ -12434,7 +12491,7 @@ struct o_1002b380_v2 {
 };
 struct o_1002b470_v9 {
     XI_PAD(0, 4)
-    struct o_n7171 *f_4;
+    struct o_n7193 *f_4;
 };
 struct o_1002b5b0_0 {
     XI_PAD(0, 68)
@@ -12456,7 +12513,7 @@ struct o_1002b640_1 {
     XI_PAD(0, 68)
     struct o_1026a120_v3 *f_44;
 };
-struct o_1002b6a0_v3 {
+struct o_1002b6a0_v4 {
     void *f_0;
     struct x_YmMusicLoadTask *f_4;
     uintptr_t f_8;
@@ -12465,7 +12522,7 @@ struct o_1002b6a0_v3 {
     uintptr_t f_14;
     XI_PAD(18, 4)
     uintptr_t f_1c;
-    struct o_n7696 *f_20;
+    struct o_n7752 *f_20;
     struct o_10001cc0_1 *f_24;
     struct o_1001b0f0_v14 *f_28;
     XI_PAD(2c, 140)
@@ -12501,25 +12558,34 @@ struct o_1002c520_0 {
 struct o_1002c7c0_0 {
     XI_PAD(0, 4)
     struct o_1002c7c0_0 *f_4;
-    struct o_n7119 *f_8;
+    struct o_n7132 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     XI_PAD(18, 4)
-    struct o_10062ed0_10 *f_1c;
+    struct o_n7131 *f_1c;
+};
+struct o_1002c7c0_v0 {
+    XI_PAD(0, 4)
+    struct o_1002c7c0_0 *f_4;
+    struct o_n7132 *f_8;
+    XI_PAD(c, 8)
+    uintptr_t f_14;
+    XI_PAD(18, 4)
+    struct o_n7131 *f_1c;
 };
 struct o_1002c7e0_0 {
     XI_PAD(0, 4)
     struct o_1002c7c0_0 *f_4;
-    struct o_n7119 *f_8;
+    struct o_n7132 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     XI_PAD(18, 4)
-    struct o_10062ed0_10 *f_1c;
+    struct o_n7131 *f_1c;
 };
 struct o_1002c7e0_v5 {
     XI_PAD(0, 4)
     uintptr_t f_4;
-    struct o_n7119 *f_8;
+    struct o_n7132 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     XI_PAD(18, 4)
@@ -12527,21 +12593,21 @@ struct o_1002c7e0_v5 {
 };
 struct o_1002c800_0 {
     uintptr_t f_0;
-    struct o_1002c800_v5 *f_4;
+    struct o_1002c800_v6 *f_4;
     uintptr_t f_8;
 };
 struct o_1002c800_v1 {
     XI_PAD(0, 4)
     uintptr_t f_4;
 };
-struct o_1002c800_v5 {
+struct o_1002c800_v10 {
+    XI_PAD(0, 4)
+    uintptr_t f_4;
+};
+struct o_1002c800_v6 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-};
-struct o_1002c800_v8 {
-    XI_PAD(0, 4)
-    uintptr_t f_4;
 };
 struct o_1002c8f0_v6 {
     XI_PAD(0, 8)
@@ -12553,12 +12619,12 @@ struct o_1002d640_0 {
     uintptr_t f_34;
     uintptr_t f_38;
     uintptr_t f_3c;
-    struct o_101bc9d0_0 **f_40;
+    struct o_1022ed10_0 **f_40;
     XI_PAD(44, 8)
     uintptr_t f_4c;
     XI_PAD(50, 8)
     uintptr_t f_58;
-    struct o_10065250_v108 *f_5c;
+    struct o_10065250_v113 *f_5c;
     XI_PAD(60, 4)
 };
 struct o_1002d680_0 {
@@ -12567,14 +12633,14 @@ struct o_1002d680_0 {
     uintptr_t f_34;
     uintptr_t f_38;
     uintptr_t f_3c;
-    struct o_101bc9d0_0 **f_40;
+    struct o_1022ed10_0 **f_40;
     uint32_t f_44;
     uint32_t f_48;
     uintptr_t f_4c;
     uint32_t f_50;
     uint32_t f_54;
     uintptr_t f_58;
-    struct o_10065250_v108 *f_5c;
+    struct o_10065250_v113 *f_5c;
     uint32_t f_60;
     unsigned char p_64[4];
     uint8_t f_68;
@@ -12585,8 +12651,11 @@ struct o_1002d680_0 {
     uint32_t f_76;
     uint32_t f_7a;
 };
+struct o_n9465 {
+    uintptr_t f_0;
+};
 struct o_1002d680_1 {
-    struct o_n8344 a_0[1];
+    struct o_n9465 a_0[1];
 };
 struct o_1002d980_0 {
     XI_PAD(0, 54)
@@ -12599,12 +12668,12 @@ struct o_1002d9a0_2 {
     uint16_t f_0;
     unsigned char p_2[2];
 };
-struct o_n9287 {
+struct o_n9342 {
     uintptr_t f_0;
     XI_PAD(4, 16)
 };
 struct o_10030090_0 {
-    struct o_n9287 a_0[1];
+    struct o_n9342 a_0[1];
 };
 struct o_10030c20_0 {
     uintptr_t f_0;
@@ -12629,26 +12698,26 @@ struct o_10030c60_0 {
 };
 struct o_10030da0_0 {
     uintptr_t f_0;
-    struct o_n8101 *f_4;
+    struct o_n8160 *f_4;
     uintptr_t *f_8;
     uint32_t *f_c;
     uint32_t f_10;
 };
 struct o_10030ea0_1 {
     uintptr_t f_0;
-    struct o_n8100 *f_4;
+    struct o_n8159 *f_4;
     uintptr_t *f_8;
 };
 struct o_10031050_0 {
     uintptr_t f_0;
-    struct o_n7876 *f_4;
+    struct o_n7937 *f_4;
     uintptr_t f_8;
     uintptr_t f_c;
     XI_PAD(10, 4)
 };
 struct o_10031070_0 {
     uintptr_t f_0;
-    struct o_n7876 *f_4;
+    struct o_n7937 *f_4;
     uintptr_t f_8;
     uintptr_t f_c;
     XI_PAD(10, 16456)
@@ -12738,21 +12807,21 @@ struct o_100351f0_3 {
     uint32_t *f_4;
 };
 struct o_10035210_1 {
-    struct o_n8344 a_0[1];
+    struct o_n8401 a_0[1];
 };
 struct o_10035210_v3 {
     XI_PAD(0, 50)
     uint16_t f_32;
     struct o_10023010_1 a_34[1];
 };
-struct o_n8333 {
+struct o_n8391 {
     uint8_t f_0;
     XI_PAD(1, 25)
 };
 struct o_10035250_v3 {
     uint16_t f_0;
     XI_PAD(2, 2)
-    struct o_n8333 a_4[1];
+    struct o_n8391 a_4[1];
 };
 struct o_100352f0_0 {
     XI_PAD(0, 20)
@@ -12775,14 +12844,14 @@ struct o_10035390_0 {
     XI_PAD(0, 4)
     struct o_10023010_1 **f_4;
 };
-struct o_n9330 {
+struct o_n9388 {
     uint8_t f_0;
     XI_PAD(1, 29)
 };
 struct o_10035390_v5 {
-    struct o_n9330 a_0[1];
+    struct o_n9388 a_0[1];
 };
-struct o_100355f0_v139 {
+struct o_100355f0_v140 {
     uintptr_t f_0;
 };
 struct o_10035ae0_0 {
@@ -12790,31 +12859,31 @@ struct o_10035ae0_0 {
     XI_PAD(4, 68)
 };
 struct o_10035f00_v10 {
-    struct o_n8344 a_0[1];
+    struct o_n8401 a_0[1];
 };
 struct o_10035f00_v2 {
     struct o_10001cc0_1 *f_0;
 };
 struct o_10035fb0_v0 {
-    struct o_n8344 a_0[15];
+    struct o_n8401 a_0[15];
 };
 struct o_10036360_0 {
-    struct o_n7783 *f_0;
+    struct o_n7844 *f_0;
 };
 struct o_100367c0_0 {
-    struct o_n8344 a_0[120];
+    struct o_n8401 a_0[120];
     struct x_XiDateTime *f_1e0;
     float f_1e4;
 };
 struct o_10036870_0 {
-    struct o_n7783 *f_0;
+    struct o_n7844 *f_0;
 };
 struct o_10036980_0 {
     struct o_10047520_v6 *f_0;
     XI_PAD(4, 248)
-    struct o_n7078 *f_fc;
-    struct o_n7078 *f_100;
-    struct o_n7077 *f_104;
+    struct o_n7090 *f_fc;
+    struct o_n7090 *f_100;
+    struct o_n7089 *f_104;
     XI_PAD(108, 140)
     struct o_100369a0_t3 *f_194;
     XI_PAD(198, 72)
@@ -12822,15 +12891,15 @@ struct o_10036980_0 {
     XI_PAD(1e4, 4)
 };
 struct o_100369a0_0 {
-    struct o_n8344 a_0[101];
+    struct o_n8401 a_0[101];
     struct o_100369a0_t3 *f_194;
 };
 struct o_100369a0_t3 {
     struct o_10047520_v6 *f_0;
     XI_PAD(4, 248)
-    struct o_n7078 *f_fc;
-    struct o_n7078 *f_100;
-    struct o_n7077 *f_104;
+    struct o_n7090 *f_fc;
+    struct o_n7090 *f_100;
+    struct o_n7089 *f_104;
     XI_PAD(108, 140)
     struct o_100369a0_t3 *f_194;
     XI_PAD(198, 72)
@@ -12838,10 +12907,10 @@ struct o_100369a0_t3 {
     XI_PAD(1e4, 4)
 };
 struct o_100369a0_v1 {
-    struct o_n8344 a_0[102];
+    struct o_n8401 a_0[102];
 };
 struct o_10036b90_0 {
-    struct o_n8344 a_0[15];
+    struct o_n8401 a_0[15];
 };
 struct o_10037760_0 {
     struct o_10001cc0_1 *f_0;
@@ -12905,14 +12974,14 @@ struct o_10039490_v3 {
     XI_PAD(7, 1)
     uintptr_t f_8;
 };
-struct o_n9420 {
+struct o_n9479 {
     struct o_100395b0_v5 *f_0;
 };
 struct o_100395b0_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
-    struct o_n9420 a_c[1];
+    struct o_n9479 a_c[1];
 };
 struct o_100395b0_v5 {
     uint32_t *f_0;
@@ -12999,7 +13068,7 @@ struct o_100398e0_1 {
     uintptr_t f_c;
 };
 struct o_10039920_0 {
-    struct o_n7135 *f_0;
+    struct o_n7151 *f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
     uintptr_t f_c;
@@ -13090,7 +13159,7 @@ struct o_1003aac0_v9 {
 };
 struct o_1003aaf0_v4 {
     XI_PAD(0, 56)
-    struct o_n7515 *f_38;
+    struct o_n7553 *f_38;
 };
 struct o_1003ab10_v4 {
     XI_PAD(0, 56)
@@ -13105,7 +13174,7 @@ struct o_1003abb0_1 {
     uintptr_t f_c;
     uint8_t f_10;
 };
-struct o_1003abb0_v108 {
+struct o_1003abb0_v109 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
@@ -13120,7 +13189,7 @@ struct o_1003abb0_v108 {
     uintptr_t f_38;
     uintptr_t f_3c;
 };
-struct o_1003abb0_v137 {
+struct o_1003abb0_v122 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
@@ -13132,9 +13201,11 @@ struct o_1003abb0_v137 {
     XI_PAD(24, 8)
     uintptr_t f_2c;
     XI_PAD(30, 8)
-    uintptr_t f_38;
+    struct o_1003abb0_v122 *f_38;
     uintptr_t f_3c;
-    uintptr_t f_40;
+    uintptr_t *f_40;
+    uintptr_t *f_44;
+    XI_PAD(48, 292)
 };
 struct o_1003abb0_v138 {
     uintptr_t f_0;
@@ -13151,9 +13222,25 @@ struct o_1003abb0_v138 {
     uintptr_t f_38;
     uintptr_t f_3c;
     uintptr_t f_40;
+};
+struct o_1003abb0_v139 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 8)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
+    XI_PAD(30, 8)
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
     uintptr_t f_44;
 };
-struct o_1003abb0_v140 {
+struct o_1003abb0_v141 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
@@ -13169,7 +13256,7 @@ struct o_1003abb0_v140 {
     uintptr_t f_3c;
     uintptr_t *f_40;
 };
-struct o_1003abb0_v142 {
+struct o_1003abb0_v143 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
@@ -13186,11 +13273,23 @@ struct o_1003abb0_v142 {
     uintptr_t f_40;
     uintptr_t *f_44;
 };
-struct o_1003abb0_v146 {
+struct o_1003abb0_v147 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    uint32_t f_8;
-    XI_PAD(c, 352)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 8)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
+    XI_PAD(30, 8)
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    XI_PAD(48, 292)
 };
 struct o_1003ac40_0 {
     uintptr_t f_0;
@@ -13204,14 +13303,14 @@ struct o_1003ac40_2 {
 };
 struct o_1003ac40_v8 {
     XI_PAD(0, 56)
-    struct o_n7493 *f_38;
+    struct o_n7529 *f_38;
     uint32_t f_3c;
 };
 struct o_1003ae50_v8 {
     XI_PAD(0, 8)
     uint32_t f_8;
     XI_PAD(c, 44)
-    struct o_n7515 *f_38;
+    struct o_n7553 *f_38;
 };
 struct o_1003b1c0_v1 {
     struct o_10001cc0_1 *f_0;
@@ -13242,7 +13341,7 @@ struct o_1003b3c0_v5 {
 struct o_1003b400_v0 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_n7625 *f_8;
+    struct o_1010a640_6 *f_8;
 };
 struct o_1003b420_0 {
     void *f_0;
@@ -13289,7 +13388,7 @@ struct o_1003b4e0_v34 {
     uintptr_t f_8;
 };
 struct o_1003b5c0_0 {
-    struct o_n8344 a_0[14];
+    struct o_n8401 a_0[14];
 };
 struct o_1003b5e0_0 {
     struct o_1003b5e0_v1 *f_0;
@@ -13300,7 +13399,7 @@ struct o_1003b5e0_v1 {
     uint32_t f_14;
 };
 struct o_1003b6d0_0 {
-    struct o_n8344 a_0[8];
+    struct o_n8401 a_0[8];
 };
 struct o_1003b730_v3 {
     XI_PAD(0, 112)
@@ -13320,17 +13419,17 @@ struct o_1003b740_v3 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[16];
+    struct o_n8401 a_34[16];
 };
 struct o_1003b750_0 {
-    struct o_n8344 a_0[8];
+    struct o_n8401 a_0[8];
 };
 struct o_1003b780_0 {
-    struct o_n8344 a_0[11];
+    struct o_n8401 a_0[11];
 };
 struct o_1003b7b0_0 {
     XI_PAD(0, 12)
-    struct o_1003b7b0_v48 *f_c;
+    struct o_1003b7b0_v49 *f_c;
     XI_PAD(10, 4)
     uintptr_t f_14;
     uintptr_t f_18;
@@ -13352,15 +13451,15 @@ struct o_1003b7b0_1 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[15];
-    struct o_n7276 *f_70;
+    struct o_n8401 a_34[15];
+    struct o_n7302 *f_70;
     XI_PAD(74, 24)
 };
-struct o_1003b7b0_v22 {
+struct o_1003b7b0_v23 {
     XI_PAD(0, 1000)
     uint32_t f_3e8;
 };
-struct o_1003b7b0_v48 {
+struct o_1003b7b0_v49 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -13374,22 +13473,22 @@ struct o_1003b7b0_v48 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[15];
-    struct o_n7276 *f_70;
+    struct o_n8401 a_34[15];
+    struct o_n7302 *f_70;
 };
-struct o_n9301 {
+struct o_n9356 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
-    uintptr_t f_10;
+    uint32_t f_10;
     uintptr_t f_14;
     uintptr_t f_18;
     float f_1c;
     float f_20;
 };
 struct o_1003b980_0 {
-    struct o_n9301 a_0[1];
+    struct o_n9356 a_0[1];
     XI_PAD(24, 12)
     float f_30;
     float f_34;
@@ -13437,7 +13536,7 @@ struct o_1003c740_1 {
         struct { char over_7_1[3]; uint8_t f_7_1; };
     };
 };
-struct o_1003c7d0_v15 {
+struct o_1003c7d0_v16 {
     XI_PAD(0, 772)
     uint32_t f_304;
 };
@@ -13469,10 +13568,10 @@ struct o_1003cb30_1 {
 struct o_1003d010_0 {
     struct o_1003d5f0_v6 *f_0;
     XI_PAD(4, 112)
-    struct o_n7990 *f_74;
-    struct o_n7672 *f_78;
+    struct o_n8045 *f_74;
+    struct o_n7728 *f_78;
     XI_PAD(7c, 68)
-    struct o_n7431 *f_c0;
+    struct o_n7461 *f_c0;
     XI_PAD(c4, 4)
 };
 struct o_1003d5f0_v6 {
@@ -13488,17 +13587,17 @@ struct o_1003de40_1 {
     uintptr_t f_0;
     XI_PAD(4, 2)
 };
-struct o_1003de40_v43 {
+struct o_1003de40_v44 {
     uintptr_t f_0;
     uint16_t f_4;
 };
 struct o_1003de80_1 {
-    struct o_1003de80_v34 **f_0;
+    struct o_1003de80_v35 **f_0;
     uint8_t f_4;
     XI_PAD(5, 3)
     uint32_t f_8;
 };
-struct o_1003de80_v34 {
+struct o_1003de80_v35 {
     uintptr_t f_0;
     XI_PAD(4, 48)
     uintptr_t f_34;
@@ -13516,12 +13615,6 @@ struct o_1003e0d0_5 {
     unsigned char p_4[4];
     unsigned char p_8[4];
     unsigned char p_c[4];
-};
-struct o_1003e0d0_v15 {
-    XI_PAD(0, 4)
-    float f_4;
-    float f_8;
-    float f_c;
 };
 struct o_1003e2c0_1 {
     uint8_t f_0;
@@ -13551,75 +13644,61 @@ struct o_1003e660_0 {
     uint8_t f_3;
 };
 struct o_1003ef90_0 {
-    struct o_n7997 *f_0;
+    struct o_n8052 *f_0;
 };
-struct o_n9369 {
+struct o_n9429 {
     XI_PAD(0, 4)
-    struct o_n7477 **f_4;
+    struct o_n7514 **f_4;
     XI_PAD(8, 28)
 };
 struct o_1003efa0_0 {
     struct o_10047520_v6 *f_0;
     XI_PAD(4, 256)
-    struct o_n7890 *f_104;
+    struct o_n7949 *f_104;
     XI_PAD(108, 213)
-    struct o_n9369 a_1dd[2];
+    struct o_n9429 a_1dd[2];
     XI_PAD(21d, 20)
-};
-struct o_1003f420_0 {
-    struct o_n8344 a_0[17];
-};
-struct o_n8356 {
-    float f_0;
-    float f_4;
-};
-struct o_n9300 {
-    struct o_n8356 a_0[1];
 };
 struct o_1003fb50_0 {
     struct o_10047520_v6 *f_0;
-    XI_PAD(4, 44)
-    struct o_n9300 a_30[16];
-    struct o_n7533 *f_40;
+    XI_PAD(4, 60)
+    struct o_n7572 *f_40;
     XI_PAD(44, 184)
-    struct o_n7534 *f_fc;
+    struct o_n7573 *f_fc;
     XI_PAD(100, 4)
-    struct o_n7535 *f_104;
-    XI_PAD(108, 160)
-    struct o_n8356 a_1a8[3];
+    struct o_n7574 *f_104;
+    XI_PAD(108, 180)
+    uintptr_t f_1bc;
 };
 struct o_1003fb70_0 {
     struct o_10047520_v6 *f_0;
-    XI_PAD(4, 44)
-    struct o_n9300 a_30[16];
-    struct o_n7533 *f_40;
+    XI_PAD(4, 60)
+    struct o_n7572 *f_40;
     XI_PAD(44, 184)
-    struct o_n7534 *f_fc;
+    struct o_n7573 *f_fc;
     XI_PAD(100, 4)
-    struct o_n7535 *f_104;
+    struct o_n7574 *f_104;
     XI_PAD(108, 110)
     uint16_t f_176;
     XI_PAD(178, 48)
-    struct o_n8356 a_1a8[2];
-    XI_PAD(1b8, 4)
-    struct o_n7536 *f_1bc;
+    unsigned char p_1a8[20];
+    struct o_10064010_8 *f_1bc;
 };
 struct o_1003fcb0_0 {
-    struct o_n8344 a_0[12];
+    struct o_n8401 a_0[12];
     uint8_t f_30;
     XI_PAD(31, 3)
     uint8_t f_34;
-    XI_PAD(35, 15)
 };
 struct o_1003fcd0_0 {
-    struct o_n8344 a_0[12];
+    struct o_n8401 a_0[12];
     uint16_t f_30;
 };
 struct o_1003fcf0_0 {
-    struct o_n8344 a_0[12];
+    struct o_n8401 a_0[12];
     uint8_t f_30;
     XI_PAD(31, 19)
-    struct o_n7198 *f_44;
+    struct o_n7221 *f_44;
 };
 struct o_1003fcf0_3 {
     XI_PAD(0, 52)
@@ -13629,9 +13708,9 @@ struct o_1003fcf0_3 {
 struct o_100410f0_0 {
     struct o_10047520_v6 *f_0;
     XI_PAD(4, 248)
-    struct o_n7883 *f_fc;
+    struct o_n7943 *f_fc;
     XI_PAD(100, 4)
-    struct o_n7882 *f_104;
+    struct o_n7942 *f_104;
     XI_PAD(108, 116)
 };
 struct o_10041f40_0 {
@@ -13657,15 +13736,16 @@ struct o_10041f40_v21 {
     uint32_t f_a8;
 };
 struct o_100425f0_0 {
-    struct o_n8344 a_0[45];
-    struct o_n7837 **f_b4;
+    struct o_n8401 a_0[45];
+    struct o_n7896 **f_b4;
     XI_PAD(b8, 4)
+};
+struct o_10042660_0 {
+    struct o_n8401 a_0[1];
 };
 struct o_10043dd0_0 {
     uintptr_t f_0;
-    XI_PAD(4, 28)
-    uintptr_t f_20;
-    XI_PAD(24, 33)
+    XI_PAD(4, 65)
     uint8_t f_45;
 };
 struct o_10043f00_0 {
@@ -13685,25 +13765,17 @@ struct o_10044070_v4 {
 struct o_10044070_2 {
     struct o_10044070_v4 a_0[1];
 };
-struct o_10044250_1 {
-    uintptr_t f_0;
-    XI_PAD(4, 8)
-    struct o_100030c0_v5 **f_c;
-    XI_PAD(10, 16)
-    uintptr_t f_20;
-    XI_PAD(24, 4)
+struct o_10044490_v10 {
+    uint32_t *f_0;
+    XI_PAD(4, 66)
 };
 struct o_10044490_v2 {
-    uint32_t *f_0;
-    XI_PAD(4, 28)
-    uintptr_t f_20;
-    XI_PAD(24, 34)
+    uintptr_t f_0;
+    XI_PAD(4, 66)
 };
 struct o_10044490_v33 {
-    uint32_t *f_0;
-    XI_PAD(4, 28)
-    uintptr_t f_20;
-    XI_PAD(24, 34)
+    uintptr_t f_0;
+    XI_PAD(4, 66)
 };
 struct o_10044490_v41 {
     struct o_10001cc0_1 *f_0;
@@ -13712,13 +13784,13 @@ struct o_10044490_v41 {
     uintptr_t f_c;
 };
 struct o_10044aa0_0 {
-    struct o_n8344 a_0[64];
+    struct o_n8401 a_0[64];
 };
 struct o_10044aa0_2 {
     XI_PAD(0, 20)
     struct o_10044aa0_v3 *f_14;
     XI_PAD(18, 152)
-    struct o_n8361 *f_b0;
+    struct o_n8417 *f_b0;
 };
 struct o_10044aa0_v3 {
     XI_PAD(0, 332)
@@ -13737,7 +13809,7 @@ struct o_10044c20_2 {
     XI_PAD(0, 20)
     struct o_10044c20_v2 *f_14;
     XI_PAD(18, 148)
-    struct o_n8362 *f_ac;
+    struct o_n8418 *f_ac;
 };
 struct o_10044c20_v2 {
     XI_PAD(0, 340)
@@ -13760,7 +13832,7 @@ struct o_10045d00_0 {
     float f_190;
 };
 struct o_10047450_0 {
-    struct o_n8344 a_0[63];
+    struct o_n8401 a_0[63];
     struct x_XiDateTime *f_fc;
     struct x_XiDateTime *f_100;
     XI_PAD(104, 4)
@@ -13770,28 +13842,28 @@ struct o_10047520_0 {
     struct o_10047520_v6 *f_0;
 };
 struct o_10047520_v6 {
-    struct o_n8344 a_0[41];
-    struct o_n7545 *f_a4;
+    struct o_n8401 a_0[41];
+    struct o_n7584 *f_a4;
     XI_PAD(a8, 55)
 };
 struct o_10047940_0 {
     struct o_10047520_v6 *f_0;
     XI_PAD(4, 248)
-    struct o_n7197 *f_fc;
-    struct o_n7078 *f_100;
+    struct o_n7220 *f_fc;
+    struct o_n7090 *f_100;
     uintptr_t *f_104;
     XI_PAD(108, 205)
-    struct o_n7949 *f_1d5;
+    struct o_n8005 *f_1d5;
 };
 struct o_10047b80_1 {
     XI_PAD(0, 4)
-    struct o_10003710_v50 *f_4;
+    struct o_10003710_v53 *f_4;
 };
 struct o_10048100_0 {
     XI_PAD(0, 20)
     uintptr_t f_14;
     XI_PAD(18, 152)
-    struct o_n8361 *f_b0;
+    struct o_n8417 *f_b0;
 };
 struct o_10048100_1 {
     XI_PAD(0, 332)
@@ -13803,15 +13875,15 @@ struct o_10048140_0 {
     uintptr_t f_b0;
 };
 struct o_10048140_1 {
-    struct o_n8344 a_0[83];
-    struct o_n7927 *f_14c;
-    struct o_n7928 *f_150;
+    struct o_n8401 a_0[83];
+    struct o_n7986 *f_14c;
+    struct o_n7987 *f_150;
 };
 struct o_10048190_0 {
     XI_PAD(0, 20)
     uintptr_t f_14;
     XI_PAD(18, 148)
-    struct o_n8362 *f_ac;
+    struct o_n8418 *f_ac;
 };
 struct o_10048190_1 {
     XI_PAD(0, 340)
@@ -13823,12 +13895,12 @@ struct o_100481d0_0 {
     uintptr_t f_ac;
 };
 struct o_100481d0_1 {
-    struct o_n8344 a_0[85];
-    struct o_n7925 *f_154;
-    struct o_n7926 *f_158;
+    struct o_n8401 a_0[85];
+    struct o_n7984 *f_154;
+    struct o_n7985 *f_158;
 };
 struct o_100493c0_0 {
-    struct o_n8344 a_0[58];
+    struct o_n8401 a_0[58];
 };
 struct o_100493f0_v7 {
     XI_PAD(0, 4)
@@ -13876,10 +13948,10 @@ struct o_1004e460_0 {
     uint8_t f_187;
 };
 struct o_1004e470_0 {
-    struct o_n8344 a_0[55];
+    struct o_n8401 a_0[55];
 };
 struct o_1004e4e0_0 {
-    struct o_1003de80_v34 **f_0;
+    struct o_1003de80_v35 **f_0;
     uint8_t f_4;
     XI_PAD(5, 3)
     uint32_t f_8;
@@ -13945,10 +14017,6 @@ struct o_10052af0_0 {
     XI_PAD(0, 164)
     uint32_t f_a4;
 };
-struct o_10052b70_0 {
-    XI_PAD(0, 8)
-    float f_8;
-};
 struct o_10052bb0_0 {
     XI_PAD(0, 70)
     uint16_t f_46;
@@ -13976,7 +14044,7 @@ struct o_10052c50_0 {
 struct o_10052c90_0 {
     struct o_10047520_v6 *f_0;
     XI_PAD(4, 256)
-    struct o_n7890 *f_104;
+    struct o_n7949 *f_104;
     XI_PAD(108, 106)
 };
 struct o_10052d40_0 {
@@ -13996,12 +14064,26 @@ struct o_10052da0_0 {
     XI_PAD(1dc, 2)
     uint16_t f_1de;
 };
+struct o_10052e20_0 {
+    struct o_10047520_v6 *f_0;
+    XI_PAD(4, 60)
+    struct o_n7572 *f_40;
+    XI_PAD(44, 184)
+    struct o_n7573 *f_fc;
+    XI_PAD(100, 4)
+    struct o_n7574 *f_104;
+    XI_PAD(108, 110)
+    uint16_t f_176;
+    XI_PAD(178, 68)
+    uintptr_t f_1bc;
+    XI_PAD(1c0, 4)
+};
 struct o_10052e90_0 {
     struct o_10047520_v6 *f_0;
     XI_PAD(4, 248)
-    struct o_n7883 *f_fc;
-    struct o_n7078 *f_100;
-    struct o_n7882 *f_104;
+    struct o_n7943 *f_fc;
+    struct o_n7090 *f_100;
+    struct o_n7942 *f_104;
     XI_PAD(108, 110)
     uint16_t f_176;
     XI_PAD(178, 36)
@@ -14078,10 +14160,10 @@ struct o_10053180_0 {
     XI_PAD(4, 312)
 };
 struct o_10053860_0 {
-    struct o_n8344 a_0[6];
+    struct o_n8401 a_0[6];
 };
 struct o_10053890_0 {
-    struct o_n8344 a_0[42];
+    struct o_n8401 a_0[42];
     struct o_10053890_v3 *f_a8;
     XI_PAD(ac, 44)
     uintptr_t f_d8;
@@ -14093,14 +14175,14 @@ struct o_10053890_v3 {
     uint32_t f_14;
 };
 struct o_100539e0_0 {
-    struct o_n8344 a_0[57];
-    struct o_n8106 *f_e4;
+    struct o_n8401 a_0[57];
+    struct o_n8165 *f_e4;
 };
 struct o_10053e00_0 {
-    struct o_n8344 a_0[42];
+    struct o_n8401 a_0[42];
 };
 struct o_10054360_0 {
-    struct o_n8344 a_0[63];
+    struct o_n8401 a_0[63];
 };
 struct o_100544a0_0 {
     XI_PAD(0, 36)
@@ -14199,7 +14281,7 @@ struct o_10055240_0 {
 };
 struct o_10055250_0 {
     uintptr_t f_0;
-    struct o_n7888 *f_4;
+    struct o_n7947 *f_4;
     uintptr_t f_8;
     uintptr_t f_c;
     struct o_10029f50_0 *f_10;
@@ -14230,11 +14312,6 @@ struct o_10055520_v3 {
 struct o_10055620_v2 {
     struct o_10001cc0_1 *f_0;
     XI_PAD(4, 20)
-};
-struct o_10055640_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
 };
 struct o_10055650_0 {
     uint32_t f_0;
@@ -14306,7 +14383,7 @@ struct o_10056850_v42 {
     XI_PAD(4, 3516)
     float f_dc0;
     float f_dc4;
-    struct o_n7161 *f_dc8;
+    struct o_n7182 *f_dc8;
     XI_PAD(dcc, 152)
     uint32_t f_e64;
     XI_PAD(e68, 68)
@@ -14321,29 +14398,29 @@ struct o_10056850_v7 {
     float f_8;
     float f_c;
 };
-struct o_n9279 {
-    struct o_100722c0_v179 *f_0;
+struct o_n9333 {
+    struct o_100722c0_v180 *f_0;
     XI_PAD(4, 4)
     uint8_t f_8;
     XI_PAD(9, 7)
     uintptr_t f_10;
     XI_PAD(14, 4)
-    struct o_n7517 *f_18;
+    struct o_n7555 *f_18;
     XI_PAD(1c, 4)
     uintptr_t f_20;
     XI_PAD(24, 12)
     float f_30;
 };
-struct o_n8372 {
+struct o_n8428 {
     uintptr_t f_0;
     uintptr_t f_4;
 };
 struct o_10068380_v23 {
-    struct o_n8372 a_0[1];
+    struct o_n8428 a_0[1];
 };
 struct o_100573b0_0 {
-    struct o_n9279 a_0[1];
-    struct o_n8344 a_34[1];
+    struct o_n9333 a_0[1];
+    struct o_n8401 a_34[1];
     struct o_10068380_v23 a_38[33];
     uint8_t f_140;
     uint8_t f_141;
@@ -14590,9 +14667,15 @@ struct o_1005e880_0 {
 struct o_1005ee90_0 {
     XI_PAD(0, 228)
     uint32_t f_e4;
-    uint32_t f_e8;
+    uintptr_t f_e8;
     uint32_t f_ec;
     uint32_t f_f0;
+};
+struct o_1005ee90_1 {
+    uint32_t f_0;
+    uintptr_t f_4;
+    uint32_t f_8;
+    uint32_t f_c;
 };
 struct o_1005eec0_0 {
     XI_PAD(0, 1860)
@@ -14609,7 +14692,7 @@ struct o_1005f2c0_0 {
     struct o_1001b230_v8 **f_74;
     XI_PAD(78, 41)
 };
-struct o_1005f2c0_v10 {
+struct o_1005f2c0_v11 {
     XI_PAD(0, 380)
     uint32_t f_17c;
 };
@@ -14660,7 +14743,7 @@ struct o_100602d0_t3 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[16];
+    struct o_n8401 a_34[16];
 };
 struct o_10060330_0 {
     struct o_10001cc0_1 *f_0;
@@ -14707,31 +14790,13 @@ struct o_10060590_0 {
     XI_PAD(4, 88)
     uint8_t f_5c;
 };
-struct o_100605e0_0 {
-    struct o_10001cc0_1 *f_0;
-    XI_PAD(4, 48)
-    float f_34;
-    float f_38;
-    uint16_t f_3c;
-    uint16_t f_3e;
-    uint16_t f_40;
-    uint16_t f_42;
-    union {
-        uint32_t f_44_4;
-        uint8_t f_44_1;
-        struct { char over_45_1[1]; uint8_t f_45_1; };
-        struct { char over_46_1[2]; uint8_t f_46_1; };
-        struct { char over_47_1[3]; uint8_t f_47_1; };
-    };
-    uintptr_t f_48;
-};
 struct o_10060750_1 {
     struct o_10001cc0_1 *f_0;
     XI_PAD(4, 64)
-    uint32_t f_44;
+    uintptr_t f_44;
     uintptr_t f_48;
 };
-struct o_100608b0_v10 {
+struct o_100608b0_v11 {
     XI_PAD(0, 356)
     uint32_t f_164;
 };
@@ -14739,15 +14804,11 @@ struct o_10060910_0 {
     XI_PAD(0, 8)
     uint16_t f_8;
 };
-struct o_10060940_0 {
-    XI_PAD(0, 12)
-    float f_c;
-};
 struct o_10060960_0 {
     struct o_10001cc0_1 *f_0;
     XI_PAD(4, 60)
     float f_40;
-    struct o_10060960_t3 *f_44;
+    uintptr_t f_44;
     uint8_t f_48;
 };
 struct o_10060960_t3 {
@@ -14941,72 +15002,6 @@ struct o_100613d0_1 {
     float f_80;
     XI_PAD(84, 4)
 };
-struct o_n9421 {
-    uintptr_t f_0;
-    XI_PAD(4, 4)
-    uintptr_t f_8;
-    XI_PAD(c, 4)
-    uintptr_t f_10;
-    XI_PAD(14, 4)
-    uintptr_t f_18;
-    XI_PAD(1c, 4)
-    uintptr_t f_20;
-    XI_PAD(24, 4)
-    uintptr_t f_28;
-    XI_PAD(2c, 8)
-    uintptr_t f_34;
-    uintptr_t f_38;
-    uintptr_t f_3c;
-    uintptr_t f_40;
-    uintptr_t f_44;
-    uintptr_t f_48;
-    uintptr_t f_4c;
-    uintptr_t f_50;
-    uintptr_t f_54;
-    uintptr_t f_58;
-    uintptr_t f_5c;
-    uintptr_t f_60;
-    uintptr_t f_64;
-    uintptr_t f_68;
-    uintptr_t f_6c;
-    uintptr_t f_70;
-    uintptr_t f_74;
-    uintptr_t f_78;
-    uintptr_t f_7c;
-    uintptr_t f_80;
-    XI_PAD(84, 1)
-};
-struct o_10061530_1 {
-    struct o_n9421 a_0[6];
-    XI_PAD(30, 4)
-    uintptr_t f_34;
-    XI_PAD(38, 4)
-    uintptr_t f_3c;
-    XI_PAD(40, 4)
-    uintptr_t f_44;
-    XI_PAD(48, 4)
-    uintptr_t f_4c;
-    XI_PAD(50, 4)
-    uintptr_t f_54;
-    XI_PAD(58, 4)
-    uintptr_t f_5c;
-    XI_PAD(60, 4)
-    uintptr_t f_64;
-    XI_PAD(68, 4)
-    uintptr_t f_6c;
-    XI_PAD(70, 4)
-    uintptr_t f_74;
-    XI_PAD(78, 4)
-    float f_7c;
-    XI_PAD(80, 4)
-    uint8_t f_84;
-};
-struct o_10061530_v72 {
-    XI_PAD(0, 1040)
-    uint32_t f_410;
-    XI_PAD(414, 4)
-    uint32_t f_418;
-};
 struct o_100615b0_1 {
     struct o_10001cc0_1 *f_0;
     XI_PAD(4, 48)
@@ -15054,11 +15049,11 @@ struct o_100617b0_1 {
     uintptr_t f_74;
     uint32_t f_78;
 };
-struct o_100617b0_v27 {
+struct o_100617b0_v28 {
     XI_PAD(0, 100)
     uint32_t f_64;
 };
-struct o_100617b0_v36 {
+struct o_100617b0_v37 {
     XI_PAD(0, 124)
     uint32_t f_7c;
 };
@@ -15139,7 +15134,7 @@ struct o_10061db0_0 {
     uintptr_t f_74;
     uintptr_t f_78;
 };
-struct o_10061db0_v10 {
+struct o_10061db0_v11 {
     XI_PAD(0, 804)
     uint32_t f_324;
 };
@@ -15152,12 +15147,12 @@ struct o_10062140_v4 {
     XI_PAD(0, 2240)
     uint32_t f_8c0;
 };
-struct o_100622c0_v18 {
+struct o_100622c0_v19 {
     XI_PAD(0, 780)
     uint32_t f_30c;
 };
-struct o_100622c0_v25 {
-    struct o_n8382 *f_0;
+struct o_100622c0_v26 {
+    struct o_n8439 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -15170,35 +15165,62 @@ struct o_100622c0_v25 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[15];
-    struct o_n7127 *f_70;
+    struct o_n8401 a_34[15];
+    struct o_n7141 *f_70;
     XI_PAD(74, 2124)
 };
-struct o_10062460_v10 {
+struct o_10062460_v11 {
     XI_PAD(0, 788)
     uint32_t f_314;
 };
+struct o_10062e20_1 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    uintptr_t f_10;
+    uintptr_t f_14;
+    uintptr_t f_18;
+    uintptr_t f_1c;
+    uintptr_t f_20;
+    uintptr_t f_24;
+    uintptr_t f_28;
+    uintptr_t f_2c;
+    uintptr_t f_30;
+    struct o_n8401 a_34[15];
+    struct o_n7617 *f_70;
+    XI_PAD(74, 24)
+};
+struct o_10062e20_t3 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    XI_PAD(c, 14)
+    uint8_t f_1a;
+};
+struct o_10062e20_v28 {
+    struct o_10042660_0 *f_0;
+};
 struct o_10062e80_1 {
-    struct o_10062e80_v21 *f_0;
+    struct o_n9465 a_0[1];
 };
 struct o_10062e80_t3 {
-    struct o_10062e80_1 *f_0;
+    struct o_10062e80_v19 *f_0;
 };
-struct o_10062e80_v21 {
-    struct o_n8344 a_0[6];
+struct o_10062e80_v12 {
+    struct o_n9465 a_0[1];
 };
-struct o_10062ed0_10 {
-    struct o_n8344 a_0[45];
-    struct o_n7092 *f_b4;
+struct o_10062e80_v19 {
+    struct o_n9465 a_0[1];
 };
 struct o_10062ed0_2 {
-    struct o_n8344 a_0[1];
-};
-struct o_10062ed0_v32 {
-    struct o_n8344 a_0[1];
+    struct o_n8401 a_0[1];
 };
 struct o_10062ed0_v33 {
-    struct o_n8344 a_0[1];
+    struct o_n8401 a_0[1];
+};
+struct o_10062ed0_v34 {
+    struct o_n8401 a_0[1];
 };
 struct o_10063010_v1 {
     struct o_10063010_v12 a_0[6];
@@ -15235,25 +15257,25 @@ struct o_100631b0_v20 {
     uint8_t f_0;
     XI_PAD(1, 31)
 };
-struct o_n9398 {
+struct o_n9455 {
     float f_0;
     float f_4;
     XI_PAD(8, 4)
 };
-struct o_n9399 {
+struct o_n9456 {
     float f_0;
     float f_4;
     XI_PAD(8, 8)
 };
-struct o_n9336 {
+struct o_n9394 {
     float f_0;
     float f_4;
 };
 struct o_100631b0_v30 {
-    struct o_n9398 a_0[1];
-    struct o_n9398 a_8[1];
-    struct o_n9399 a_10[1];
-    struct o_n9336 a_18[1];
+    struct o_n9455 a_0[1];
+    struct o_n9455 a_8[1];
+    struct o_n9456 a_10[1];
+    struct o_n9394 a_18[1];
 };
 struct o_100631b0_v34 {
     uint32_t f_0;
@@ -15363,17 +15385,17 @@ struct o_10063b80_13 {
     uintptr_t f_18;
     XI_PAD(1c, 10)
 };
-struct o_10063b80_v61 {
+struct o_10063b80_v65 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 8)
     struct o_102f3d1a_1 a_10[1];
 };
-struct o_10063b80_v82 {
+struct o_10063b80_v86 {
     XI_PAD(0, 4)
     uintptr_t f_4;
 };
-struct o_10063b80_v91 {
+struct o_10063b80_v95 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     uint32_t f_8;
@@ -15417,7 +15439,7 @@ struct o_10064010_8 {
     uint8_t f_0;
     XI_PAD(1, 35)
 };
-struct o_10064010_v39 {
+struct o_10064010_v40 {
     uint32_t f_0;
     uint32_t f_4;
     uint32_t f_8;
@@ -15443,6 +15465,24 @@ struct o_100641b0_0 {
     XI_PAD(14, 4)
     uint32_t f_18;
 };
+struct o_10064230_1 {
+    XI_PAD(0, 4)
+    uintptr_t f_4;
+};
+struct o_n9385 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    uintptr_t f_10;
+};
+struct o_10064230_v94 {
+    struct o_n9385 a_0[7];
+};
+struct o_10064230_v97 {
+    XI_PAD(0, 24)
+    uintptr_t f_18;
+};
 struct o_10064360_0 {
     XI_PAD(0, 12)
     uintptr_t f_c;
@@ -15455,27 +15495,27 @@ struct o_100643b0_0 {
     XI_PAD(14, 4)
     uint32_t f_18;
 };
-struct o_n8392 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-};
 struct o_100643f0_0 {
-    struct o_n8392 a_0[6];
+    struct o_n9385 a_0[6];
     float f_18;
 };
 struct o_10064400_0 {
-    struct o_n8392 a_0[6];
+    struct o_n9385 a_0[6];
     float f_18;
+};
+struct o_10064440_0 {
+    uint8_t f_0;
+    unsigned char p_1[1];
+};
+struct o_10064440_v2 {
+    uint8_t f_0;
 };
 struct o_10064760_0 {
     XI_PAD(0, 268)
     unsigned char p_10c[292];
     unsigned char p_230[4];
 };
-struct o_100647c0_v7 {
+struct o_100647c0_v8 {
     XI_PAD(0, 4)
     uintptr_t f_4;
 };
@@ -15485,7 +15525,7 @@ struct o_10064c30_1 {
     XI_PAD(104, 4)
     struct o_1006baa0_0 *f_108;
 };
-struct o_10064cd0_v155 {
+struct o_10064cd0_v161 {
     XI_PAD(0, 7)
     unsigned char p_7[1];
 };
@@ -15495,7 +15535,7 @@ struct o_10065250_1 {
     XI_PAD(104, 4)
     struct o_1006baa0_0 *f_108;
 };
-struct o_10065250_v78 {
+struct o_10065250_v82 {
     uint32_t f_0;
     uint32_t f_4;
     uint32_t f_8;
@@ -15512,12 +15552,11 @@ struct o_10065910_v9 {
 struct o_10065990_0 {
     XI_PAD(0, 268)
     unsigned char p_10c[4];
-    struct o_1006bb40_v0 *f_110;
+    uintptr_t f_110;
 };
 struct o_10065990_v11 {
-    XI_PAD(0, 8)
-    uintptr_t f_8;
-    struct o_10065250_v108 *f_c;
+    XI_PAD(0, 12)
+    struct o_10065250_v113 *f_c;
 };
 struct o_10065bd0_1 {
     XI_PAD(0, 8)
@@ -15531,12 +15570,12 @@ struct o_10065bd0_v109 {
     XI_PAD(0, 8)
     struct o_10065bd0_16 *f_8;
 };
-struct o_10003710_v50 {
+struct o_10003710_v53 {
     uint8_t f_0;
     XI_PAD(1, 3)
 };
 struct o_10065bd0_v146 {
-    struct o_10003710_v50 a_0[4];
+    struct o_10003710_v53 a_0[4];
 };
 struct o_10065d60_1 {
     uintptr_t f_0;
@@ -15560,7 +15599,7 @@ struct o_10065e00_0 {
     unsigned char p_8[8];
     struct o_10065bd0_1 *f_10;
 };
-struct o_10065e00_v22 {
+struct o_10065e00_v26 {
     XI_PAD(0, 8)
     struct o_10065bd0_1 *f_8;
     unsigned char p_c[1];
@@ -15571,18 +15610,15 @@ struct o_100668f0_1 {
     XI_PAD(5, 3)
     float f_8;
 };
-struct o_100668f0_12 {
-    struct o_n8392 a_0[7];
-};
 struct o_100668f0_2 {
     uint8_t f_0;
-    struct o_n8392 a_1[1];
+    unsigned char p_1[1];
 };
 struct o_100668f0_3 {
     XI_PAD(0, 4)
-    struct o_1006bb40_v0 *f_4;
+    uintptr_t f_4;
 };
-struct o_100668f0_v42 {
+struct o_100668f0_v43 {
     uint32_t f_0;
     uint32_t f_4;
     uint32_t f_8;
@@ -15623,7 +15659,7 @@ struct o_100673c0_0 {
     uintptr_t f_34;
 };
 struct o_100673c0_r {
-    struct o_n8392 a_0[5];
+    struct o_n9385 a_0[5];
 };
 struct o_10067930_0 {
     uint32_t f_0;
@@ -15660,29 +15696,27 @@ struct o_10067de0_0 {
     XI_PAD(0, 4)
     struct x_menu_conf1 *f_4;
 };
-struct o_10067de0_1 {
-    uint8_t f_0;
-    unsigned char p_1[1];
-};
-struct o_10067de0_v9 {
-    uint8_t f_0;
-};
 struct o_10068050_0 {
     XI_PAD(0, 1024)
-    struct o_100668f0_12 *a_400[1];
+    struct o_10065250_v113 *a_400[1];
+};
+struct o_10068060_0 {
+    XI_PAD(0, 1024)
+    struct o_10065250_v113 *a_400[128];
+    uint32_t f_600;
 };
 struct o_10068300_0 {
-    struct o_n8372 a_0[1];
+    struct o_n8428 a_0[1];
 };
 struct o_100683d0_0 {
-    struct o_n8372 a_0[1];
+    struct o_n8428 a_0[1];
 };
 struct o_10068530_0 {
     uintptr_t f_0;
     uint32_t f_4;
 };
 struct o_10068f80_0 {
-    struct o_n8372 a_0[1];
+    struct o_n8428 a_0[1];
 };
 struct o_10069b60_0 {
     XI_PAD(0, 512)
@@ -15707,7 +15741,7 @@ struct o_10069d30_0 {
 struct o_10069d70_1 {
     void *f_0;
     XI_PAD(4, 3768)
-    struct o_10025f70_v203 **f_ebc;
+    struct o_10025f70_v204 **f_ebc;
     uint8_t a_ec0[1];
 };
 struct o_10069ea0_0 {
@@ -15726,7 +15760,7 @@ struct o_10069ee0_0 {
 };
 struct o_10069ee0_v2 {
     XI_PAD(0, 132)
-    struct o_100057d0_v233 **f_84;
+    struct o_100057d0_v235 **f_84;
     struct o_10005720_v4 **f_88;
     struct o_10005720_v26 **f_8c;
     struct o_10005720_v4 **f_90;
@@ -15749,15 +15783,15 @@ struct o_10069f90_0 {
 };
 struct o_1006a070_0 {
     XI_PAD(0, 3528)
-    struct o_n8402 *f_dc8;
+    struct o_n8459 *f_dc8;
     XI_PAD(dcc, 240)
-    struct o_10025f70_v203 **f_ebc;
+    struct o_10025f70_v204 **f_ebc;
 };
 struct o_1006a0e0_0 {
     XI_PAD(0, 3528)
     uintptr_t f_dc8;
     XI_PAD(dcc, 240)
-    struct o_10025f70_v203 **f_ebc;
+    struct o_10025f70_v204 **f_ebc;
 };
 struct o_1006a150_1 {
     XI_PAD(0, 3528)
@@ -15890,24 +15924,24 @@ struct o_1006adc0_1 {
     struct o_1010ba90_v2 *f_4;
     struct o_10029f50_0 *f_8;
 };
-struct o_n9430 {
+struct o_n9488 {
     uintptr_t f_0;
     float f_4;
-    struct o_100030c0_v5 **f_8;
-    struct o_100030c0_v5 **f_c;
-    uintptr_t f_10;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
     float f_14;
     float f_18;
     float f_1c;
     float f_20;
-    uintptr_t f_24;
+    uint32_t f_24;
     uintptr_t f_28;
     uintptr_t f_2c;
     float f_30;
     float f_34;
 };
 struct o_1006adc0_v3 {
-    struct o_n9430 a_0[1];
+    struct o_n9488 a_0[1];
 };
 struct o_1006adc0_v6 {
     XI_PAD(0, 92)
@@ -15934,7 +15968,7 @@ struct o_1006adc0_v6 {
 struct o_1006adf0_0 {
     XI_PAD(0, 4)
     uintptr_t f_4;
-    struct o_1002c800_v8 *f_8;
+    struct o_1002c800_v10 *f_8;
 };
 struct o_1006ae10_0 {
     XI_PAD(0, 4)
@@ -15966,14 +16000,14 @@ struct o_1006b0e0_0 {
     uint8_t a_8[32];
     struct o_1006b0e0_v5 a_28[1];
 };
-struct o_n8407 {
+struct o_n8464 {
     struct o_1006b0e0_v5 a_0[1];
 };
 struct o_1006b120_0 {
     uintptr_t f_0;
     uint32_t f_4;
     uint8_t a_8[32];
-    struct o_n8407 a_28[32];
+    struct o_n8464 a_28[32];
     uint32_t a_428[1];
 };
 struct o_1006b120_v22 {
@@ -15987,14 +16021,14 @@ struct o_1006b250_0 {
 struct o_1006b270_1 {
     XI_PAD(0, 204)
 };
-struct o_1006b3b0_v30 {
+struct o_1006b3b0_v32 {
     struct o_10001cc0_1 *f_0;
     XI_PAD(4, 8)
     struct o_100035b0_v27 **f_c;
     uint32_t f_10;
     struct o_100035b0_v27 **f_14;
 };
-struct o_1006b3b0_v39 {
+struct o_1006b3b0_v41 {
     struct o_10001cc0_1 *f_0;
     XI_PAD(4, 8)
     struct o_1002c800_v1 *f_c;
@@ -16050,18 +16084,13 @@ struct o_1006bb20_0 {
     struct o_1006bb20_v0 *f_4;
 };
 struct o_1006bb20_v0 {
-    struct o_10065250_v108 **f_0;
+    struct o_10065250_v113 **f_0;
     XI_PAD(4, 4)
     struct o_1006bb20_v0 *f_8;
-};
-struct o_1006bb40_0 {
-    XI_PAD(0, 4)
-    struct o_1006bb40_v0 *f_4;
 };
 struct o_1006bb40_v0 {
     XI_PAD(0, 8)
     struct o_1006bb40_v0 *f_8;
-    struct o_10065250_v108 *f_c;
 };
 struct o_1006bba0_0 {
     uint32_t f_0;
@@ -16080,11 +16109,18 @@ struct o_1006c1c0_0 {
     XI_PAD(4, 4)
     uintptr_t f_8;
     struct o_100030c0_v5 **f_c;
-    XI_PAD(10, 4)
+    struct o_100030c0_v5 **f_10;
     struct o_100030c0_v5 **f_14;
     struct o_100030c0_v5 **f_18;
-    XI_PAD(1c, 12)
-    uintptr_t f_28;
+};
+struct o_1006c1e0_0 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    struct o_100030c0_v5 **f_c;
+    struct o_100030c0_v5 **f_10;
+    struct o_100030c0_v5 **f_14;
+    struct o_100030c0_v5 **f_18;
 };
 struct o_1006c220_1 {
     uintptr_t f_0;
@@ -16133,17 +16169,16 @@ struct o_1006d3e0_1 {
     uint32_t f_38;
 };
 struct o_1006d9c0_1 {
-    struct o_1006d9c0_v107 *f_0;
+    struct o_1006d9c0_v109 *f_0;
 };
 struct o_1006d9c0_10 {
-    uint8_t f_0;
-    XI_PAD(1, 39)
+    XI_PAD(0, 40)
 };
-struct o_1006d9c0_v107 {
+struct o_1006d9c0_v109 {
     XI_PAD(0, 36)
     uint32_t f_24;
 };
-struct o_1006d9c0_v114 {
+struct o_1006d9c0_v116 {
     XI_PAD(0, 36)
     uint32_t f_24;
 };
@@ -16184,20 +16219,24 @@ struct o_1006eb70_v113 {
     float f_1c;
     float f_20;
 };
+struct o_10070f60_0 {
+    struct o_n8401 a_0[16];
+    XI_PAD(40, 1)
+};
 struct o_10070f90_0 {
-    struct o_n8344 a_0[16];
+    struct o_n8401 a_0[16];
     uint8_t f_40;
-    XI_PAD(41, 3)
 };
 struct o_10070fc0_0 {
     struct o_10001cc0_1 *f_0;
     XI_PAD(4, 48)
-    struct o_10070fc0_v1 *f_34;
+    struct o_10062ed0_10 *f_34;
     uint32_t f_38;
     uint32_t f_3c;
 };
 struct o_10071180_0 {
-    struct o_n8344 a_0[17];
+    struct o_n8401 a_0[16];
+    XI_PAD(40, 4)
     unsigned char p_44[1];
 };
 struct o_100711b0_0 {
@@ -16226,42 +16265,33 @@ struct o_10071a20_0 {
     XI_PAD(4c, 4)
 };
 struct o_10071a40_0 {
-    struct o_n7079 *f_0;
-    struct o_n7086 *f_4;
-    struct o_n7087 *f_8;
-    struct o_n7084 *f_c;
-    struct o_n7085 *f_10;
+    struct o_n7934 *f_0;
+    struct o_n7103 *f_4;
+    struct o_n7104 *f_8;
+    struct o_n7101 *f_c;
+    struct o_n7102 *f_10;
     struct o_10071de0_t3 *f_14;
-    XI_PAD(18, 44)
+    XI_PAD(18, 24)
 };
 struct o_10071b20_0 {
-    struct o_n7079 *f_0;
-    struct o_n7086 *f_4;
-    struct o_n7087 *f_8;
-    struct o_n7084 *f_c;
-    struct o_n7085 *f_10;
+    struct o_n7934 *f_0;
+    struct o_n7103 *f_4;
+    struct o_n7104 *f_8;
+    struct o_n7101 *f_c;
+    struct o_n7102 *f_10;
     struct o_10071de0_t3 *f_14;
     XI_PAD(18, 24)
-    unsigned char p_30[20];
+    unsigned char p_30[1];
 };
 struct o_10071cb0_0 {
-    struct o_n7079 *f_0;
-    struct o_n7086 *f_4;
-    struct o_n7087 *f_8;
-    struct o_n7084 *f_c;
-    struct o_n7085 *f_10;
+    struct o_n7934 *f_0;
+    struct o_n7103 *f_4;
+    struct o_n7104 *f_8;
+    struct o_n7101 *f_c;
+    struct o_n7102 *f_10;
     struct o_10071de0_t3 *f_14;
     XI_PAD(18, 24)
-    unsigned char p_30[20];
-};
-struct o_10071ce0_0 {
-    struct o_n7079 *f_0;
-    struct o_n7086 *f_4;
-    struct o_n7087 *f_8;
-    struct o_n7084 *f_c;
-    struct o_n7085 *f_10;
-    struct o_10071de0_t3 *f_14;
-    XI_PAD(18, 44)
+    unsigned char p_30[8];
 };
 struct o_10071e90_v0 {
     XI_PAD(0, 24)
@@ -16271,7 +16301,7 @@ struct o_10071e90_v0 {
 };
 struct o_10071ec0_1 {
     XI_PAD(0, 20)
-    struct x_XiDateTime *f_14;
+    uintptr_t f_14;
     XI_PAD(18, 16)
     struct o_10071ec0_1 **f_28;
 };
@@ -16289,7 +16319,10 @@ struct o_10071ec0_v105 {
 };
 struct o_10071ec0_v77 {
     XI_PAD(0, 20)
-    struct x_XiDateTime *f_14;
+    uintptr_t f_14;
+};
+struct o_10071ec0_v78 {
+    struct o_n9465 a_0[1];
 };
 struct o_10071ec0_v94 {
     XI_PAD(0, 20)
@@ -16315,7 +16348,7 @@ struct o_10072240_0 {
 };
 struct o_10072270_0 {
     XI_PAD(0, 40)
-    struct o_n8417 **f_28;
+    struct o_n8473 **f_28;
 };
 struct o_100722c0_1 {
     XI_PAD(0, 20)
@@ -16323,28 +16356,28 @@ struct o_100722c0_1 {
     XI_PAD(18, 12)
     uint32_t f_24;
 };
-struct o_100722c0_v179 {
+struct o_100722c0_v180 {
     XI_PAD(0, 40)
     uint32_t f_28;
 };
-struct o_100722c0_v193 {
+struct o_100722c0_v195 {
     XI_PAD(0, 40)
     uint32_t f_28;
     XI_PAD(2c, 12)
     uintptr_t f_38;
 };
-struct o_100722c0_v229 {
+struct o_100722c0_v231 {
     XI_PAD(0, 36)
     uint32_t f_24;
 };
-struct o_100722c0_v239 {
+struct o_100722c0_v241 {
     XI_PAD(0, 20)
     uintptr_t f_14;
 };
 struct o_10072430_1 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_n7105 **f_8;
+    struct o_n7116 **f_8;
     uintptr_t f_c;
     XI_PAD(10, 4)
     uintptr_t f_14;
@@ -16357,7 +16390,7 @@ struct o_10072430_1 {
 struct o_10072430_v2 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_n7105 **f_8;
+    struct o_n7116 **f_8;
     uintptr_t f_c;
     XI_PAD(10, 4)
     uintptr_t f_14;
@@ -16368,7 +16401,7 @@ struct o_10072430_v2 {
 };
 struct o_100724c0_0 {
     XI_PAD(0, 8)
-    struct o_n7443 **f_8;
+    struct o_n7475 **f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     XI_PAD(18, 12)
@@ -16377,7 +16410,7 @@ struct o_100724c0_0 {
 };
 struct o_100724c0_v4 {
     XI_PAD(0, 8)
-    struct o_n7443 **f_8;
+    struct o_n7475 **f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     XI_PAD(18, 8)
@@ -16443,9 +16476,9 @@ struct o_100729e0_0 {
     uintptr_t f_18;
     XI_PAD(1c, 24)
     uintptr_t f_34;
-    struct o_n7438 *f_38;
+    struct o_n7468 *f_38;
     XI_PAD(3c, 1)
-    uintptr_t f_3d;
+    struct o_n7354 *f_3d;
     XI_PAD(41, 4)
     struct o_100493f0_v7 *f_45;
 };
@@ -16455,9 +16488,9 @@ struct o_10072a30_0 {
     uintptr_t f_18;
     XI_PAD(1c, 24)
     uintptr_t f_34;
-    struct o_n7438 *f_38;
+    struct o_n7468 *f_38;
     XI_PAD(3c, 1)
-    uintptr_t f_3d;
+    struct o_n7354 *f_3d;
     XI_PAD(41, 4)
     struct o_100493f0_v7 *f_45;
 };
@@ -16491,7 +16524,7 @@ struct o_10072db0_0 {
     uint32_t f_4000c;
 };
 struct o_100732c0_v0 {
-    struct o_n7100 *f_0;
+    struct o_n7113 *f_0;
 };
 struct o_10073a60_0 {
     struct o_1000fe50_1 *f_0;
@@ -16500,20 +16533,22 @@ struct o_10073a60_0 {
     XI_PAD(1b, 9)
     uint32_t f_24;
 };
-struct o_10073b20_v75 {
+struct o_10073b20_v76 {
     XI_PAD(0, 26)
     uint8_t f_1a;
 };
 struct o_10073b20_v84 {
-    XI_PAD(0, 24)
+    struct o_n7088 *f_0;
+    XI_PAD(4, 20)
     uint16_t f_18;
 };
-struct o_10073b20_v90 {
+struct o_10073b20_v92 {
     XI_PAD(0, 8)
     uintptr_t f_8;
 };
-struct o_10073ba0_v57 {
-    XI_PAD(0, 20)
+struct o_10073ba0_v61 {
+    uint32_t *f_0;
+    XI_PAD(4, 16)
     uintptr_t f_14;
 };
 struct o_10073c30_2 {
@@ -16571,9 +16606,6 @@ struct o_10074140_0 {
     uintptr_t a_8[65537];
     uint32_t f_4000c;
 };
-struct o_100741e0_1 {
-    struct o_n8344 a_0[1];
-};
 struct o_100742b0_0 {
     uintptr_t f_0;
     uint32_t f_4;
@@ -16604,11 +16636,11 @@ struct o_100745c0_0 {
 };
 struct o_10074650_0 {
     XI_PAD(0, 8)
-    struct o_n7746 **f_8;
+    struct o_n7806 **f_8;
 };
 struct o_10074650_v3 {
     XI_PAD(0, 8)
-    struct o_n7746 **f_8;
+    struct o_n7806 **f_8;
     XI_PAD(c, 20)
     uint32_t f_20;
     uint32_t f_24;
@@ -16620,7 +16652,7 @@ struct o_100746c0_2 {
 struct o_100747c0_0 {
     uintptr_t f_0;
     XI_PAD(4, 12)
-    struct o_n7907 *f_10;
+    struct o_n7966 *f_10;
     XI_PAD(14, 16)
     struct o_10074890_8 *f_24;
     XI_PAD(28, 4)
@@ -16649,15 +16681,15 @@ struct o_100747f0_3 {
     XI_PAD(0, 40)
     struct o_100747f0_3 *f_28;
 };
-struct o_100747f0_v27 {
+struct o_100747f0_v29 {
     XI_PAD(0, 40)
     uintptr_t f_28;
 };
-struct o_100747f0_v32 {
+struct o_100747f0_v35 {
     XI_PAD(0, 40)
-    struct o_100747f0_v33 *f_28;
+    struct o_100747f0_v36 *f_28;
 };
-struct o_100747f0_v33 {
+struct o_100747f0_v36 {
     XI_PAD(0, 40)
     struct o_100747f0_3 *f_28;
 };
@@ -16670,23 +16702,23 @@ struct o_10074870_0 {
     uintptr_t f_28;
 };
 struct o_10074890_1 {
-    struct o_10001cc0_1 *f_0;
+    uintptr_t f_0;
     XI_PAD(4, 12)
     uint32_t f_10;
     XI_PAD(14, 20)
     struct o_10074890_8 *f_28;
 };
 struct o_10074890_8 {
-    struct o_10001cc0_1 *f_0;
+    uintptr_t f_0;
     XI_PAD(4, 36)
     struct o_10074890_8 *f_28;
 };
 struct o_10074920_1 {
-    struct o_100722c0_v179 *f_0;
+    struct o_100722c0_v180 *f_0;
     XI_PAD(4, 12)
     uintptr_t f_10;
 };
-struct o_10074920_v51 {
+struct o_10074920_v53 {
     XI_PAD(0, 8)
     uint32_t f_8;
     uint32_t f_c;
@@ -16698,27 +16730,27 @@ struct o_10074920_v51 {
 struct o_10074a30_0 {
     XI_PAD(0, 34)
     unsigned char p_22[2];
-    struct o_n7355 *f_24;
+    struct o_n7381 *f_24;
 };
 struct o_10074a30_v1 {
     XI_PAD(0, 36)
-    struct o_n7355 *f_24;
-    struct o_n7355 *f_28;
+    struct o_n7381 *f_24;
+    struct o_n7381 *f_28;
 };
 struct o_10074a50_0 {
     XI_PAD(0, 34)
     uint16_t f_22;
-    struct o_n7355 *f_24;
+    struct o_n7381 *f_24;
 };
 struct o_10074a80_0 {
     XI_PAD(0, 34)
     uint16_t f_22;
-    struct o_n7355 *f_24;
+    struct o_n7381 *f_24;
 };
 struct o_10074ab0_0 {
     struct o_10001cc0_1 *f_0;
     XI_PAD(4, 12)
-    struct o_n7907 *f_10;
+    struct o_n7966 *f_10;
     XI_PAD(14, 12)
     uint8_t f_20;
     XI_PAD(21, 3)
@@ -16826,7 +16858,7 @@ struct o_10074db0_v0 {
 };
 struct o_10074ed0_1 {
     XI_PAD(0, 8)
-    struct o_10028850_v108 *f_8;
+    struct o_10028850_v109 *f_8;
 };
 struct o_10074ed0_5 {
     XI_PAD(0, 8)
@@ -16866,6 +16898,12 @@ struct o_10075020_1 {
     XI_PAD(10, 16)
     uint8_t f_20;
 };
+struct o_100764c0_v11 {
+    uint32_t f_0;
+    unsigned char p_4[4];
+    unsigned char p_8[4];
+    unsigned char p_c[4];
+};
 struct o_100769f0_0 {
     uint8_t f_0;
     uint8_t f_1;
@@ -16886,7 +16924,7 @@ struct o_10077ad0_v7 {
     uint16_t f_14;
     XI_PAD(16, 2)
 };
-struct o_10077ed0_v111 {
+struct o_10077ed0_v112 {
     uintptr_t f_0;
     uintptr_t f_4;
     unsigned char p_8[4];
@@ -16904,7 +16942,7 @@ struct o_100780d0_v8 {
     uintptr_t f_18;
 };
 struct o_100799d0_v0 {
-    struct o_n7345 *a_0[1];
+    struct o_n7371 *a_0[1];
     uintptr_t f_4;
     uintptr_t f_8;
 };
@@ -16913,7 +16951,7 @@ struct o_1007a150_v29 {
     uintptr_t f_4;
 };
 struct o_1007a600_v12 {
-    struct o_n7182 *f_0;
+    struct o_n7204 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -16926,15 +16964,15 @@ struct o_1007a600_v12 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[15];
-    struct o_n7181 *f_70;
+    struct o_n8401 a_34[15];
+    struct o_n7203 *f_70;
     XI_PAD(74, 24)
 };
 struct o_1007a600_v18 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    struct o_n7094 *f_c;
+    struct o_n7188 *f_c;
     XI_PAD(10, 16)
     uint8_t f_20;
     XI_PAD(21, 1)
@@ -16953,8 +16991,7 @@ struct o_1007a600_v18 {
     uint8_t f_58;
     uint8_t f_59;
     XI_PAD(5a, 2)
-    uint8_t f_5c;
-    XI_PAD(5d, 3)
+    uintptr_t f_5c;
     uintptr_t f_60;
     XI_PAD(64, 4)
     uint16_t f_68;
@@ -16986,19 +17023,19 @@ struct o_1007b0f0_8 {
     uint16_t f_4;
     uint8_t f_6;
 };
-struct o_1007b0f0_v31 {
+struct o_1007b0f0_v32 {
     uint16_t f_0;
     uint16_t f_2;
 };
 struct o_1007bb90_v29 {
     uintptr_t f_0;
-    struct o_1030587a_1 *f_4;
-    struct o_n7116 *f_8;
+    struct o_n7126 *f_4;
+    struct o_n7127 *f_8;
     uintptr_t f_c;
 };
 struct o_1007ca90_v0 {
-    struct o_n8344 a_0[23];
-    struct o_101dc230_v5 *f_5c;
+    struct o_n8401 a_0[23];
+    struct o_n7308 *f_5c;
     XI_PAD(60, 52)
 };
 struct o_1007d5b0_10 {
@@ -17009,7 +17046,7 @@ struct o_1007d5b0_10 {
 struct o_1007d5b0_3 {
     uint32_t f_0;
     XI_PAD(4, 4)
-    struct o_n8438 *f_8;
+    struct o_n8490 *f_8;
 };
 struct o_1007d5b0_v147 {
     XI_PAD(0, 24)
@@ -17028,9 +17065,15 @@ struct o_1007d5b0_v151 {
 struct o_1007dd40_3 {
     uint32_t f_0;
     XI_PAD(4, 4)
-    struct o_n8439 *f_8;
+    struct o_n8491 *f_8;
 };
-struct o_1007eb60_v93 {
+struct o_1007eb60_v45 {
+    uint32_t f_0;
+    uint32_t f_4;
+    XI_PAD(8, 112)
+    uintptr_t f_78;
+};
+struct o_1007eb60_v96 {
     uint32_t f_0;
     uintptr_t f_4;
 };
@@ -17051,14 +17094,14 @@ struct o_100800a0_v3 {
     XI_PAD(1c, 100)
     uintptr_t f_80;
     XI_PAD(84, 409536)
-    struct o_n7466 *f_64044;
+    struct o_n7501 *f_64044;
     XI_PAD(64048, 4)
     uint32_t f_6404c;
     XI_PAD(64050, 1)
 };
 struct o_100800a0_v5 {
     uintptr_t f_0;
-    struct o_n7778 *f_4;
+    struct o_n7839 *f_4;
 };
 struct o_10080d20_1 {
     XI_PAD(0, 20)
@@ -17084,7 +17127,7 @@ struct o_10081530_0 {
 };
 struct o_10081b30_0 {
     XI_PAD(0, 84)
-    struct o_n8445 *f_54;
+    struct o_n8496 *f_54;
 };
 struct o_10081b30_1 {
     XI_PAD(0, 84)
@@ -17099,7 +17142,7 @@ struct o_10081b30_1 {
 struct o_10081b60_0 {
     XI_PAD(0, 84)
     struct o_100852f0_v0 *f_54;
-    struct o_n8446 *f_58;
+    struct o_n8497 *f_58;
     XI_PAD(5c, 44)
     union {
         uint32_t f_88_4;
@@ -17120,7 +17163,7 @@ struct o_10081fb0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[22];
+    struct o_n8401 a_34[22];
 };
 struct o_10082080_0 {
     uintptr_t f_0;
@@ -17136,7 +17179,7 @@ struct o_10082080_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[26];
+    struct o_n8401 a_34[26];
 };
 struct o_100820a0_0 {
     uintptr_t f_0;
@@ -17152,7 +17195,7 @@ struct o_100820a0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[25];
+    struct o_n8401 a_34[25];
 };
 struct o_100820c0_0 {
     uintptr_t f_0;
@@ -17168,7 +17211,7 @@ struct o_100820c0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[27];
+    struct o_n8401 a_34[27];
 };
 struct o_10082100_0 {
     uintptr_t f_0;
@@ -17184,7 +17227,7 @@ struct o_10082100_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[4];
+    struct o_n8401 a_34[4];
 };
 struct o_10082100_1 {
     uintptr_t f_0;
@@ -17210,7 +17253,7 @@ struct o_10082200_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[33];
+    struct o_n8401 a_34[33];
 };
 struct o_100822d0_0 {
     uintptr_t f_0;
@@ -17226,7 +17269,7 @@ struct o_100822d0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[1];
+    struct o_n8401 a_34[1];
     float f_38;
 };
 struct o_10082370_0 {
@@ -17243,7 +17286,7 @@ struct o_10082370_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[30];
+    struct o_n8401 a_34[30];
 };
 struct o_10082780_0 {
     uintptr_t f_0;
@@ -17259,7 +17302,7 @@ struct o_10082780_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[29];
+    struct o_n8401 a_34[29];
 };
 struct o_100827a0_0 {
     uintptr_t f_0;
@@ -17275,7 +17318,7 @@ struct o_100827a0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[29];
+    struct o_n8401 a_34[29];
 };
 struct o_10082b10_1 {
     XI_PAD(0, 104)
@@ -17287,7 +17330,7 @@ struct o_10082c60_0 {
     struct o_10082c60_0 *f_58;
 };
 struct o_10082fa0_0 {
-    struct o_n8344 a_0[28];
+    struct o_n8401 a_0[28];
     struct o_1008e140_0 *f_70;
 };
 struct o_10083240_0 {
@@ -17296,7 +17339,7 @@ struct o_10083240_0 {
 };
 struct o_10083290_0 {
     XI_PAD(0, 112)
-    struct o_n8448 *f_70;
+    struct o_n8499 *f_70;
 };
 struct o_100832d0_0 {
     uintptr_t f_0;
@@ -17312,7 +17355,7 @@ struct o_100832d0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[20];
+    struct o_n8401 a_34[20];
 };
 struct o_100832e0_0 {
     uintptr_t f_0;
@@ -17328,11 +17371,11 @@ struct o_100832e0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[20];
+    struct o_n8401 a_34[20];
 };
 struct o_10083340_0 {
     XI_PAD(0, 112)
-    struct o_n8449 *f_70;
+    struct o_n8500 *f_70;
 };
 struct o_10083390_0 {
     uintptr_t f_0;
@@ -17348,7 +17391,7 @@ struct o_10083390_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[21];
+    struct o_n8401 a_34[21];
 };
 struct o_10083410_0 {
     XI_PAD(0, 112)
@@ -17360,11 +17403,11 @@ struct o_10083410_v0 {
 };
 struct o_10084140_0 {
     XI_PAD(0, 112)
-    struct o_n7446 *f_70;
+    struct o_n7478 *f_70;
 };
 struct o_10084390_0 {
     XI_PAD(0, 112)
-    struct o_n8450 *f_70;
+    struct o_n8501 *f_70;
 };
 struct o_10084420_1 {
     uintptr_t f_0;
@@ -17398,11 +17441,11 @@ struct o_10084480_1 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[15];
+    struct o_n8401 a_34[15];
     struct o_10084480_6 *f_70;
 };
-struct o_n9296 {
-    struct o_n7096 *f_0;
+struct o_n9351 {
+    struct o_n7108 *f_0;
 };
 struct o_10084480_6 {
     uintptr_t f_0;
@@ -17448,7 +17491,7 @@ struct o_10084480_6 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[20];
+    struct o_n9351 a_ac[20];
     XI_PAD(fc, 2)
 };
 struct o_10084480_v10 {
@@ -17501,7 +17544,7 @@ struct o_10084480_v26 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[20];
+    struct o_n9351 a_ac[20];
     uint16_t a_fc[1];
 };
 struct o_100844e0_0 {
@@ -17518,8 +17561,8 @@ struct o_100844e0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[15];
-    struct o_n8199 *f_70;
+    struct o_n8401 a_34[15];
+    struct o_n8261 *f_70;
 };
 struct o_100845b0_0 {
     uintptr_t f_0;
@@ -17562,6 +17605,23 @@ struct o_10084690_v0 {
     XI_PAD(0, 358)
     uint16_t f_166;
 };
+struct o_100846b0_0 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    uintptr_t f_10;
+    uintptr_t f_14;
+    uintptr_t f_18;
+    uintptr_t f_1c;
+    uintptr_t f_20;
+    uintptr_t f_24;
+    uintptr_t f_28;
+    uintptr_t f_2c;
+    uintptr_t f_30;
+    struct o_n8401 a_34[15];
+    struct o_n8166 *f_70;
+};
 struct o_100846d0_0 {
     uintptr_t f_0;
     uintptr_t f_4;
@@ -17576,8 +17636,8 @@ struct o_100846d0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[15];
-    struct o_n7878 *f_70;
+    struct o_n8401 a_34[15];
+    struct o_n7939 *f_70;
 };
 struct o_100847c0_2 {
     XI_PAD(0, 264)
@@ -17643,7 +17703,7 @@ struct o_10084b00_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[16];
+    struct o_n8401 a_34[16];
 };
 struct o_10084b00_v0 {
     uintptr_t f_0;
@@ -17686,13 +17746,13 @@ struct o_10084b00_v0 {
     uintptr_t f_94;
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7824 *f_a0;
+    struct o_n7884 *f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[68];
+    struct o_n9351 a_ac[68];
     XI_PAD(1bc, 1)
     uint8_t f_1bd;
-    XI_PAD(1be, 232)
+    XI_PAD(1be, 84)
 };
 struct o_10084f70_0 {
     struct o_10001cc0_1 *f_0;
@@ -17708,7 +17768,7 @@ struct o_10084f70_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[17];
+    struct o_n8401 a_34[17];
 };
 struct o_10085010_0 {
     XI_PAD(0, 180)
@@ -17728,25 +17788,8 @@ struct o_10085220_v0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[8];
-    struct o_10085240_v0 *f_54;
-};
-struct o_10085240_v0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    uintptr_t f_30;
-    struct o_n8344 a_34[8];
-    struct o_10085240_v0 *f_54;
+    struct o_n8401 a_34[8];
+    struct o_n7621 *f_54;
 };
 struct o_100852a0_0 {
     XI_PAD(0, 88)
@@ -17766,7 +17809,7 @@ struct o_100852d0_4 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[8];
+    struct o_n8401 a_34[8];
     struct o_100852d0_4 *f_54;
 };
 struct o_100852d0_v11 {
@@ -17784,6 +17827,7 @@ struct o_100852d0_v11 {
     uint32_t f_288;
     XI_PAD(28c, 112)
     uint32_t f_2fc;
+    XI_PAD(300, 200)
 };
 struct o_100852d0_v8 {
     uintptr_t f_0;
@@ -17799,7 +17843,7 @@ struct o_100852d0_v8 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[8];
+    struct o_n8401 a_34[8];
     struct o_100852d0_4 *f_54;
 };
 struct o_100852f0_v0 {
@@ -17816,10 +17860,12 @@ struct o_100852f0_v0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[8];
-    struct o_n7172 *f_54;
-    struct o_n7173 *f_58;
-    XI_PAD(5c, 88)
+    struct o_n8401 a_34[8];
+    struct o_n7194 *f_54;
+    struct o_n7195 *f_58;
+    XI_PAD(5c, 20)
+    struct o_n7141 *f_70;
+    XI_PAD(74, 1340)
 };
 struct o_100852f0_v1 {
     uintptr_t f_0;
@@ -17835,13 +17881,13 @@ struct o_100852f0_v1 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[8];
-    struct o_n7172 *f_54;
+    struct o_n8401 a_34[8];
+    struct o_n7194 *f_54;
 };
 struct o_10085450_0 {
     struct o_100cf030_v8 *f_0;
     XI_PAD(4, 156)
-    uint32_t f_a0;
+    uintptr_t f_a0;
 };
 struct o_10085490_0 {
     XI_PAD(0, 112)
@@ -17862,6 +17908,22 @@ struct o_10085490_v0 {
     uintptr_t f_cc;
     uintptr_t f_d0;
 };
+struct o_10085500_0 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    uintptr_t f_10;
+    uintptr_t f_14;
+    uintptr_t f_18;
+    uintptr_t f_1c;
+    uintptr_t f_20;
+    uintptr_t f_24;
+    uintptr_t f_28;
+    uintptr_t f_2c;
+    uintptr_t f_30;
+    struct o_n8401 a_34[22];
+};
 struct o_10085510_0 {
     uintptr_t f_0;
     uintptr_t f_4;
@@ -17876,7 +17938,7 @@ struct o_10085510_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[14];
+    struct o_n8401 a_34[14];
 };
 struct o_10085510_v2 {
     struct o_10001cc0_1 *f_0;
@@ -17888,15 +17950,15 @@ struct o_10085510_v2 {
 struct o_10085570_v2 {
     struct o_10001cc0_1 *f_0;
     XI_PAD(4, 40)
-    struct o_n7175 *f_2c;
+    struct o_n7197 *f_2c;
 };
 struct o_10085570_v75 {
     uintptr_t f_0;
     XI_PAD(4, 44)
-    struct o_n7624 *f_30;
+    struct o_n7675 *f_30;
 };
 struct o_10085990_0 {
-    struct o_n8453 *f_0;
+    struct o_n8504 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -17909,14 +17971,14 @@ struct o_10085990_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[13];
-    struct o_n7175 *f_68;
-    struct o_n7176 *f_6c;
+    struct o_n8401 a_34[13];
+    struct o_n7197 *f_68;
+    struct o_n7198 *f_6c;
     XI_PAD(70, 66)
     uint8_t f_b2;
 };
 struct o_100859d0_0 {
-    struct o_100859d0_v4 *f_0;
+    struct o_100859d0_v5 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -17929,18 +17991,18 @@ struct o_100859d0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[13];
-    struct o_n7179 *f_68;
-    struct o_n7176 *f_6c;
+    struct o_n8401 a_34[13];
+    struct o_n7201 *f_68;
+    struct o_n7198 *f_6c;
     XI_PAD(70, 66)
     uint8_t f_b2;
 };
-struct o_100859d0_v4 {
+struct o_100859d0_v5 {
     XI_PAD(0, 72)
     uint32_t f_48;
 };
 struct o_10085ad0_0 {
-    struct o_n8453 *f_0;
+    struct o_n8504 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -17953,13 +18015,13 @@ struct o_10085ad0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[13];
-    struct o_n7175 *f_68;
-    struct o_n7176 *f_6c;
+    struct o_n8401 a_34[13];
+    struct o_n7197 *f_68;
+    struct o_n7198 *f_6c;
     XI_PAD(70, 67)
     uint8_t f_b3;
 };
-struct o_10085b50_v44 {
+struct o_10085b50_v45 {
     XI_PAD(0, 120)
     uint32_t f_78;
 };
@@ -17981,17 +18043,17 @@ struct o_10085c90_1 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[13];
-    struct o_n7175 *f_68;
+    struct o_n8401 a_34[13];
+    struct o_n7197 *f_68;
 };
 struct o_10085c90_2 {
-    struct o_n8344 a_0[11];
+    struct o_n8401 a_0[11];
     uint32_t f_2c;
 };
 struct o_10085c90_3 {
     uintptr_t f_0;
     XI_PAD(4, 40)
-    struct o_n7175 *f_2c;
+    struct o_n7197 *f_2c;
 };
 struct o_10085c90_v29 {
     uintptr_t f_0;
@@ -18017,24 +18079,24 @@ struct o_10085cf0_1 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[14];
-    struct o_n7624 *f_6c;
+    struct o_n8401 a_34[14];
+    struct o_n7675 *f_6c;
 };
 struct o_10085cf0_2 {
-    struct o_n8344 a_0[12];
+    struct o_n8401 a_0[12];
     uint32_t f_30;
 };
 struct o_10085cf0_3 {
     uintptr_t f_0;
     XI_PAD(4, 44)
-    struct o_n7624 *f_30;
+    struct o_n7675 *f_30;
 };
-struct o_10085cf0_v29 {
+struct o_10085cf0_v31 {
     uintptr_t f_0;
     XI_PAD(4, 44)
     uintptr_t f_30;
 };
-struct o_10085cf0_v37 {
+struct o_10085cf0_v40 {
     uintptr_t f_0;
     XI_PAD(4, 44)
     struct o_10085570_v75 *f_30;
@@ -18063,7 +18125,7 @@ struct o_10085d60_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[15];
+    struct o_n8401 a_34[15];
 };
 struct o_10085d60_1 {
     XI_PAD(0, 16)
@@ -18074,10 +18136,6 @@ struct o_10085d60_1 {
     uintptr_t f_28;
     XI_PAD(2c, 4)
     uintptr_t f_30;
-};
-struct o_100875d0_v0 {
-    XI_PAD(0, 506)
-    uint16_t f_1fa;
 };
 struct o_10087990_v7 {
     XI_PAD(0, 312)
@@ -18126,7 +18184,7 @@ struct o_10087d80_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[32];
+    struct o_n9351 a_ac[32];
     uintptr_t f_12c;
 };
 struct o_10087db0_0 {
@@ -18177,7 +18235,7 @@ struct o_10087dc0_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[30];
+    struct o_n9351 a_ac[30];
     uintptr_t f_124;
     XI_PAD(128, 4)
     uintptr_t f_12c;
@@ -18226,7 +18284,7 @@ struct o_10087df0_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[40];
+    struct o_n9351 a_ac[40];
     XI_PAD(14c, 2)
     uint16_t f_14e;
     uint16_t f_150;
@@ -18275,21 +18333,21 @@ struct o_10088240_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[36];
+    struct o_n9351 a_ac[36];
     uintptr_t f_13c;
 };
 struct o_10088250_0 {
     XI_PAD(0, 316)
     uint32_t f_13c;
 };
-struct o_10088270_v10 {
+struct o_10088270_v11 {
     XI_PAD(0, 4)
     uint32_t f_4;
     uint32_t f_8;
     uint16_t f_c;
     uint8_t f_e;
 };
-struct o_10088270_v17 {
+struct o_10088270_v18 {
     XI_PAD(0, 116)
     uint16_t f_74;
     XI_PAD(76, 2)
@@ -18302,7 +18360,7 @@ struct o_100882d0_v0 {
     XI_PAD(7c, 164)
     uint32_t f_120;
 };
-struct o_10088320_v10 {
+struct o_10088320_v11 {
     XI_PAD(0, 4)
     uint32_t f_4;
     uintptr_t f_8;
@@ -18311,7 +18369,7 @@ struct o_10088320_v10 {
     uint8_t f_f;
     uint32_t f_10;
 };
-struct o_10088380_v10 {
+struct o_10088380_v11 {
     XI_PAD(0, 4)
     uint32_t f_4;
     uintptr_t f_8;
@@ -18361,10 +18419,10 @@ struct o_10089f50_3 {
     uintptr_t f_94;
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_1009fd30_v59 **f_a0;
+    struct o_n7559 *f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[37];
+    struct o_n9351 a_ac[37];
 };
 struct o_1008a160_0 {
     uintptr_t f_0;
@@ -18410,7 +18468,7 @@ struct o_1008a160_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[57];
+    struct o_n9351 a_ac[57];
     uintptr_t f_190;
     uintptr_t f_194;
     uintptr_t f_198;
@@ -18419,7 +18477,7 @@ struct o_1008a160_0 {
 };
 struct o_1008a750_0 {
     XI_PAD(0, 160)
-    struct o_n8460 *f_a0;
+    struct o_n8511 *f_a0;
 };
 struct o_1008a790_0 {
     XI_PAD(0, 160)
@@ -18585,7 +18643,7 @@ struct o_1008cce0_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[29];
+    struct o_n9351 a_ac[29];
     uintptr_t f_120;
     XI_PAD(124, 66)
     uint16_t f_166;
@@ -18667,7 +18725,7 @@ struct o_1008e150_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[73];
+    struct o_n9351 a_ac[73];
     uintptr_t f_1d0;
     XI_PAD(1d4, 43)
     uint8_t f_1ff;
@@ -18703,20 +18761,7 @@ struct o_1008e220_0 {
     uintptr_t f_6c;
     uintptr_t f_70;
     uintptr_t f_74;
-    uintptr_t f_78;
-    uintptr_t f_7c;
-    uintptr_t f_80;
-    uintptr_t f_84;
-    uintptr_t f_88;
-    uintptr_t f_8c;
-    uintptr_t f_90;
-    uintptr_t f_94;
-    uintptr_t f_98;
-    uintptr_t f_9c;
-    uintptr_t f_a0;
-    uintptr_t f_a4;
-    uintptr_t f_a8;
-    struct o_n9296 a_ac[126];
+    XI_PAD(78, 556)
     uint16_t f_2a4;
 };
 struct o_1008e240_0 {
@@ -18767,7 +18812,7 @@ struct o_1008e4b0_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[29];
+    struct o_n9351 a_ac[29];
     uintptr_t f_120;
 };
 struct o_1008e8d0_0 {
@@ -18814,7 +18859,7 @@ struct o_1008e8d0_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[84];
+    struct o_n9351 a_ac[84];
     XI_PAD(1fc, 3)
     uint8_t f_1ff;
 };
@@ -18824,7 +18869,7 @@ struct o_1008eda0_0 {
     XI_PAD(d8, 72)
     uint8_t f_120;
 };
-struct o_1008eda0_v2 {
+struct o_1008eda0_v3 {
     uint16_t f_0;
     uint16_t f_2;
     XI_PAD(4, 18)
@@ -18877,7 +18922,7 @@ struct o_1008edc0_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[10];
+    struct o_n9351 a_ac[10];
     uintptr_t f_d4;
     XI_PAD(d8, 72)
     uint8_t f_120;
@@ -18950,7 +18995,7 @@ struct o_1008f1d0_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[30];
+    struct o_n9351 a_ac[30];
     uintptr_t f_124;
 };
 struct o_1008f200_v0 {
@@ -18999,10 +19044,10 @@ struct o_10092760_1 {
     uintptr_t f_94;
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n8130 *f_a0;
+    struct o_n8194 *f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[35];
+    struct o_n9351 a_ac[35];
 };
 struct o_100929a0_0 {
     XI_PAD(0, 4)
@@ -19023,55 +19068,8 @@ struct o_100929a0_0 {
     uint32_t f_3c;
 };
 struct o_10093e30_0 {
-    struct o_n9273 *f_0;
-    struct o_100c3290_v33 *f_4;
-};
-struct o_10095680_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    uintptr_t f_30;
-    uintptr_t f_34;
-    uintptr_t f_38;
-    uintptr_t f_3c;
-    uintptr_t f_40;
-    uintptr_t f_44;
-    uintptr_t f_48;
-    uintptr_t f_4c;
-    uintptr_t f_50;
-    uintptr_t f_54;
-    uintptr_t f_58;
-    uintptr_t f_5c;
-    uintptr_t f_60;
-    uintptr_t f_64;
-    uintptr_t f_68;
-    uintptr_t f_6c;
-    uintptr_t f_70;
-    uintptr_t f_74;
-    uintptr_t f_78;
-    uintptr_t f_7c;
-    uintptr_t f_80;
-    uintptr_t f_84;
-    uintptr_t f_88;
-    uintptr_t f_8c;
-    uintptr_t f_90;
-    uintptr_t f_94;
-    uintptr_t f_98;
-    uintptr_t f_9c;
-    uintptr_t f_a0;
-    uintptr_t f_a4;
-    uintptr_t f_a8;
-    struct o_n9296 a_ac[49];
-    uintptr_t f_170;
+    struct o_n9325 *f_0;
+    struct o_n7638 *f_4;
 };
 struct o_100956c0_0 {
     uintptr_t f_0;
@@ -19117,23 +19115,35 @@ struct o_100956c0_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[50];
+    struct o_n9351 a_ac[50];
 };
 struct o_10095820_0 {
     XI_PAD(0, 368)
     uint32_t f_170;
 };
 struct o_100961d0_0 {
-    struct o_n8344 a_0[60];
+    struct o_n8401 a_0[60];
     XI_PAD(f0, 2)
     uint16_t f_f2;
     XI_PAD(f4, 44)
     uintptr_t f_120;
 };
 struct o_10096200_0 {
-    struct o_n8344 a_0[59];
+    struct o_n8401 a_0[59];
     XI_PAD(ec, 2)
     uint8_t f_ee;
+};
+struct o_n9466 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+};
+struct o_n9434 {
+    struct o_n9466 a_0[1];
+    XI_PAD(8, 4)
+};
+struct o_100964a0_v10 {
+    struct o_n9434 a_0[1];
 };
 struct o_10097370_0 {
     uint8_t f_0;
@@ -19190,7 +19200,7 @@ struct o_10097730_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[30];
+    struct o_n9351 a_ac[30];
     uintptr_t f_124;
     XI_PAD(128, 8)
     uintptr_t f_130;
@@ -19245,7 +19255,7 @@ struct o_100977a0_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[36];
+    struct o_n9351 a_ac[36];
     uintptr_t f_13c;
     XI_PAD(140, 191)
     uint8_t f_1ff;
@@ -19418,7 +19428,7 @@ struct o_10099430_v1 {
     uint32_t f_0;
     uint32_t f_4;
 };
-struct o_100997b0_v60 {
+struct o_100997b0_v61 {
     XI_PAD(0, 5448)
     uint32_t *f_1548;
 };
@@ -19491,7 +19501,7 @@ struct o_1009ab20_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[29];
+    struct o_n9351 a_ac[29];
     XI_PAD(120, 3)
     uint8_t f_123;
 };
@@ -19565,7 +19575,7 @@ struct o_1009acb0_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[32];
+    struct o_n9351 a_ac[32];
     uintptr_t f_12c;
     XI_PAD(130, 224)
     uint16_t f_210;
@@ -19614,7 +19624,7 @@ struct o_1009ace0_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[32];
+    struct o_n9351 a_ac[32];
     uintptr_t f_12c;
     XI_PAD(130, 226)
     uint8_t a_212[1];
@@ -19667,7 +19677,7 @@ struct o_1009af20_0 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[35];
+    struct o_n9351 a_ac[35];
     uintptr_t f_138;
 };
 struct o_1009e370_0 {
@@ -19718,7 +19728,7 @@ struct o_1009e370_1 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[85];
+    struct o_n9351 a_ac[85];
     uint8_t f_200;
     uint8_t f_201;
 };
@@ -19819,13 +19829,13 @@ struct o_1009fd30_v21 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
+    uint32_t f_c;
+    uint32_t f_10;
+    uint32_t f_14;
+    uint32_t f_18;
+    uint32_t f_1c;
     uintptr_t f_20;
-    uintptr_t f_24;
+    uint32_t f_24;
     uintptr_t f_28;
     uintptr_t f_2c;
 };
@@ -19845,13 +19855,9 @@ struct o_1009fd30_v6 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
+    XI_PAD(c, 20)
     uintptr_t f_20;
-    uintptr_t f_24;
+    XI_PAD(24, 4)
     uintptr_t f_28;
     uintptr_t f_2c;
 };
@@ -19864,7 +19870,7 @@ struct o_100a00c0_0 {
     uint32_t f_4;
     uint8_t f_8;
 };
-struct o_100a0510_v9 {
+struct o_100a0510_v10 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     uint32_t f_8;
@@ -19873,7 +19879,7 @@ struct o_100a0510_v9 {
     uint16_t f_10;
     uint16_t f_12;
 };
-struct o_100a05e0_v9 {
+struct o_100a05e0_v10 {
     XI_PAD(0, 4)
     uint32_t f_4;
     uint32_t f_8;
@@ -19891,6 +19897,12 @@ struct o_100a2160_0 {
     uint16_t f_6;
     XI_PAD(8, 4)
     uint32_t f_c;
+};
+struct o_100a2160_v16 {
+    XI_PAD(0, 16)
+    uintptr_t f_10;
+    XI_PAD(14, 588)
+    struct o_n7906 *f_260;
 };
 struct o_100a2160_v5 {
     uintptr_t f_0;
@@ -19936,7 +19948,7 @@ struct o_100a2160_v5 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[10];
+    struct o_n9351 a_ac[10];
     uintptr_t f_d4;
 };
 struct o_100a23a0_6 {
@@ -19944,7 +19956,7 @@ struct o_100a23a0_6 {
     XI_PAD(4, 4)
     float f_8;
 };
-struct o_100a2720_v10 {
+struct o_100a2720_v11 {
     XI_PAD(0, 4)
     uint32_t f_4;
     uint16_t f_8;
@@ -19958,17 +19970,16 @@ struct o_100a27f0_0 {
     struct o_100a2810_v0 *f_48;
     XI_PAD(4c, 8)
     uintptr_t f_54;
-    XI_PAD(58, 4)
-    uintptr_t f_5c;
-    XI_PAD(60, 12)
+    XI_PAD(58, 8)
+    uintptr_t f_60;
+    XI_PAD(64, 8)
     struct o_10279210_v2 *f_6c;
-    struct o_n9349 a_70[1];
+    struct o_n9408 a_70[1];
 };
 struct o_100a2810_v0 {
     XI_PAD(0, 1)
     uint8_t f_1;
-    XI_PAD(2, 2)
-    uintptr_t f_4;
+    XI_PAD(2, 6)
     uintptr_t f_8;
     uintptr_t f_c;
     XI_PAD(10, 4)
@@ -19981,13 +19992,13 @@ struct o_100a29b0_0 {
     XI_PAD(24, 16)
     uintptr_t f_34;
     XI_PAD(38, 16)
-    struct o_n8474 *f_48;
+    struct o_n8525 *f_48;
     XI_PAD(4c, 4)
     uintptr_t f_50;
     uintptr_t f_54;
     uint8_t f_58;
     XI_PAD(59, 3)
-    uintptr_t f_5c;
+    uint32_t f_5c;
     uintptr_t f_60;
 };
 struct o_100a29f0_1 {
@@ -20060,8 +20071,7 @@ struct o_100a2cd0_2 {
     XI_PAD(0, 4)
 };
 struct o_100a2cd0_v0 {
-    XI_PAD(0, 4)
-    uintptr_t f_4;
+    XI_PAD(0, 8)
     uintptr_t f_8;
     uintptr_t f_c;
     uint32_t f_10;
@@ -20081,7 +20091,7 @@ struct o_100a2fd0_3 {
     unsigned char p_1c[4];
 };
 struct o_100a3800_0 {
-    struct o_n8344 a_0[1];
+    struct o_n8401 a_0[1];
 };
 struct o_100a3800_v3 {
     XI_PAD(0, 511)
@@ -20116,15 +20126,9 @@ struct o_100a4250_v62 {
     XI_PAD(0, 712)
     uint32_t f_2c8;
 };
-struct o_101f7300_v2 {
-    uint32_t f_0;
-    unsigned char p_4[4];
-    unsigned char p_8[4];
-    unsigned char p_c[4];
-};
 struct o_100a4250_v64 {
     XI_PAD(0, 712)
-    struct o_101f7300_v2 a_2c8[1];
+    struct o_100764c0_v11 a_2c8[1];
 };
 struct x_KzFQuat {
     uint8_t f_0;
@@ -20175,7 +20179,7 @@ struct o_100a43d0_v0 {
     uint16_t f_2d4;
 };
 struct o_100a4430_0 {
-    struct o_n7897 *f_0;
+    struct o_n7956 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -20188,13 +20192,13 @@ struct o_100a4430_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[13];
-    struct o_n7175 *f_68;
-    struct o_n7624 *f_6c;
-    struct o_n7878 *f_70;
+    struct o_n8401 a_34[13];
+    struct o_n7197 *f_68;
+    struct o_n7675 *f_6c;
+    struct o_n7939 *f_70;
     XI_PAD(74, 1776)
     struct o_10054360_0 **f_764;
-    struct o_n7242 *a_768[169];
+    struct o_n7261 *a_768[169];
     uint8_t f_a0c;
     XI_PAD(a0d, 1)
     union {
@@ -20215,7 +20219,7 @@ struct o_100a4430_0 {
 };
 struct o_100a4430_2 {
     XI_PAD(0, 160)
-    struct o_n8231 *f_a0;
+    struct o_n8293 *f_a0;
     XI_PAD(a4, 428)
     unsigned char p_250[20];
 };
@@ -20246,7 +20250,7 @@ struct o_100a45a0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[80];
+    struct o_n8401 a_34[80];
 };
 struct o_100a45b0_0 {
     XI_PAD(0, 368)
@@ -20266,7 +20270,7 @@ struct o_100a45c0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[81];
+    struct o_n8401 a_34[81];
 };
 struct o_100a45e0_0 {
     uintptr_t f_0;
@@ -20282,7 +20286,7 @@ struct o_100a45e0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[82];
+    struct o_n8401 a_34[82];
 };
 struct o_100a46c0_0 {
     uintptr_t f_0;
@@ -20298,7 +20302,7 @@ struct o_100a46c0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[51];
+    struct o_n8401 a_34[51];
 };
 struct o_100a4790_0 {
     XI_PAD(0, 2220)
@@ -20377,7 +20381,7 @@ struct o_100a4bc0_0 {
     uint16_t a_a12[1];
 };
 struct o_100a4bd0_0 {
-    struct o_n7877 *f_0;
+    struct o_n7938 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -20390,13 +20394,13 @@ struct o_100a4bd0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[13];
-    struct o_n7175 *f_68;
-    struct o_n7624 *f_6c;
-    struct o_n7878 *f_70;
+    struct o_n8401 a_34[13];
+    struct o_n7197 *f_68;
+    struct o_n7675 *f_6c;
+    struct o_n7939 *f_70;
     XI_PAD(74, 1776)
     struct o_10054360_0 **f_764;
-    struct o_n7242 *a_768[167];
+    struct o_n7261 *a_768[167];
     XI_PAD(a04, 1)
 };
 struct o_100a5620_1 {
@@ -20408,7 +20412,7 @@ struct o_100a57c0_0 {
     uint32_t f_d4;
     uint32_t f_d8;
     uint32_t f_dc;
-    uintptr_t f_e0;
+    uint32_t f_e0;
 };
 struct o_100a78d0_0 {
     struct o_100a78d0_v16 *f_0;
@@ -20477,7 +20481,7 @@ struct o_100a9d30_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[19];
+    struct o_n8401 a_34[19];
 };
 struct o_100a9db0_0 {
     struct o_1000b3f0_v38 *f_0;
@@ -20493,7 +20497,7 @@ struct o_100a9db0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[19];
+    struct o_n8401 a_34[19];
 };
 struct o_100aa380_0 {
     XI_PAD(0, 259)
@@ -20527,7 +20531,7 @@ struct o_100aa820_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[79];
+    struct o_n8401 a_34[79];
 };
 struct o_100aa820_1 {
     uintptr_t f_0;
@@ -20549,10 +20553,10 @@ struct o_100aa8b0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[51];
+    struct o_n8401 a_34[51];
 };
 struct o_100aab70_1 {
-    struct o_100608b0_v10 *f_0;
+    struct o_100608b0_v11 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -20565,7 +20569,7 @@ struct o_100aab70_1 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[51];
+    struct o_n8401 a_34[51];
     XI_PAD(100, 2)
     uint8_t f_102;
     XI_PAD(103, 45)
@@ -20601,7 +20605,7 @@ struct o_100aaee0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[82];
+    struct o_n8401 a_34[82];
     uint8_t f_17c;
 };
 struct o_100aaf50_2 {
@@ -20647,7 +20651,7 @@ struct o_100aafb0_1 {
 };
 struct o_100ab140_v13 {
     XI_PAD(0, 112)
-    struct o_n7151 *f_70;
+    struct o_n7169 *f_70;
     XI_PAD(74, 2)
 };
 struct o_100ab140_v16 {
@@ -20656,7 +20660,7 @@ struct o_100ab140_v16 {
     uint16_t f_74;
 };
 struct o_100ab270_0 {
-    struct o_n7877 *f_0;
+    struct o_n7938 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -20669,17 +20673,20 @@ struct o_100ab270_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[13];
-    struct o_n7175 *f_68;
-    struct o_n7624 *f_6c;
-    struct o_n7887 *f_70;
+    struct o_n8401 a_34[13];
+    struct o_n7197 *f_68;
+    struct o_n7675 *f_6c;
+    struct o_n7946 *f_70;
     XI_PAD(74, 1776)
     struct o_10054360_0 **f_764;
-    struct o_n7242 *a_768[160];
+    struct o_n7261 *a_768[160];
     XI_PAD(9e8, 1)
 };
+struct o_n9441 {
+    struct o_n7109 *f_0;
+};
 struct o_100ab420_0 {
-    struct o_n7889 *f_0;
+    struct o_n7948 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -20692,21 +20699,22 @@ struct o_100ab420_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[13];
-    struct o_n7175 *f_68;
-    struct o_n7624 *f_6c;
-    struct o_n7887 *f_70;
+    struct o_n8401 a_34[13];
+    struct o_n7197 *f_68;
+    struct o_n7675 *f_6c;
+    struct o_n7946 *f_70;
     XI_PAD(74, 1776)
     struct o_10054360_0 **f_764;
-    struct o_n7242 *a_768[212];
-    struct o_n9296 a_ab8[128];
+    struct o_n7261 *a_768[212];
+    struct o_n9351 a_ab8[90];
+    struct o_n9441 a_c20[38];
     XI_PAD(cb8, 1)
 };
 struct o_100ab510_4 {
     XI_PAD(0, 18)
 };
 struct o_100ab690_0 {
-    struct o_n7877 *f_0;
+    struct o_n7938 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -20719,13 +20727,13 @@ struct o_100ab690_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[13];
-    struct o_n7175 *f_68;
-    struct o_n7624 *f_6c;
-    struct o_n7887 *f_70;
+    struct o_n8401 a_34[13];
+    struct o_n7197 *f_68;
+    struct o_n7675 *f_6c;
+    struct o_n7946 *f_70;
     XI_PAD(74, 1776)
     struct o_10054360_0 **f_764;
-    struct o_n7242 *a_768[167];
+    struct o_n7261 *a_768[167];
     XI_PAD(a04, 1)
 };
 struct o_100abc20_0 {
@@ -20757,7 +20765,7 @@ struct o_100abfe0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[21];
+    struct o_n8401 a_34[21];
     XI_PAD(88, 60)
     unsigned char p_c4[1];
 };
@@ -20775,11 +20783,11 @@ struct o_100ac010_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[21];
+    struct o_n8401 a_34[21];
     XI_PAD(88, 60)
     unsigned char p_c4[1];
 };
-struct o_100ac010_v12 {
+struct o_100ac010_v13 {
     XI_PAD(0, 364)
     uint32_t f_16c;
 };
@@ -20809,7 +20817,7 @@ struct o_100ac2c0_0 {
     uint8_t f_426;
 };
 struct o_100aca10_0 {
-    struct o_n7908 *f_0;
+    struct o_n7967 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -20822,46 +20830,33 @@ struct o_100aca10_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[13];
-    struct o_n7175 *f_68;
-    struct o_n7624 *f_6c;
-    struct o_n7887 *f_70;
+    struct o_n8401 a_34[13];
+    struct o_n7197 *f_68;
+    struct o_n7675 *f_6c;
+    struct o_n7946 *f_70;
     XI_PAD(74, 1520)
     struct o_101710d0_0 *f_664;
     XI_PAD(668, 552)
     struct o_100030c0_v5 **f_890;
 };
-struct o_n9393 {
+struct o_n9450 {
     uint32_t f_0;
     uint32_t f_4;
     uint32_t f_8;
     uint32_t f_c;
 };
 struct o_100acdb0_0 {
-    struct o_n8344 a_0[377];
-    struct o_n9393 a_5e4[8];
+    struct o_n8401 a_0[377];
+    struct o_n9450 a_5e4[8];
     XI_PAD(664, 8)
 };
 struct o_100acff0_0 {
-    struct o_n8344 a_0[409];
+    struct o_n8401 a_0[409];
     uint32_t f_664;
 };
 struct o_100ad010_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    uintptr_t f_30;
-    struct o_n8344 a_34[527];
-    struct o_n7162 *f_870;
+    struct o_n8401 a_0[540];
+    struct o_n7183 *f_870;
 };
 struct o_100ad2e0_0 {
     uintptr_t f_0;
@@ -20877,7 +20872,7 @@ struct o_100ad2e0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[396];
+    struct o_n8401 a_34[396];
     struct o_101710d0_0 *f_664;
 };
 struct o_100ad300_0 {
@@ -20894,37 +20889,31 @@ struct o_100ad300_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[396];
+    struct o_n8401 a_34[396];
     uintptr_t f_664;
 };
-struct o_100ad5e0_v14 {
-    XI_PAD(0, 4616)
-};
-struct o_100ad5e0_v27 {
-    XI_PAD(0, 3074)
-};
-struct o_100ad5e0_v31 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-};
-struct o_100ae960_v33 {
+struct o_100ae960_v34 {
     uint32_t *f_0;
     uintptr_t f_4;
-    struct o_n7658 *f_8;
+    struct o_n7714 *f_8;
     XI_PAD(c, 90)
 };
-struct o_n9348 {
+struct o_n9407 {
     uintptr_t f_0;
     XI_PAD(4, 6)
 };
 struct o_100aec20_1 {
     uintptr_t f_0;
-    struct o_n9348 a_4[1];
+    struct o_n9407 a_4[1];
 };
-struct o_100aec70_v13 {
+struct o_100aec70_v14 {
     uint16_t f_0;
     XI_PAD(2, 2)
     uint16_t f_4;
+};
+struct o_100af7e0_2 {
+    uintptr_t f_0;
+    XI_PAD(4, 12)
 };
 struct o_100af7e0_4 {
     XI_PAD(0, 608)
@@ -20952,43 +20941,43 @@ struct o_100af970_v15 {
     uint32_t f_8;
     uint32_t f_c;
 };
-struct o_n9387 {
+struct o_n9444 {
     uintptr_t f_0;
     XI_PAD(4, 28)
 };
-struct o_n9309 {
+struct o_n9363 {
     uint16_t f_0;
     uint16_t f_2;
     XI_PAD(4, 24)
     uintptr_t f_1c;
 };
 struct o_100afc70_0 {
-    struct o_n9387 a_0[1];
+    struct o_n9444 a_0[1];
     XI_PAD(20, 4)
-    struct o_n9309 a_24[17];
+    struct o_n9363 a_24[17];
     XI_PAD(244, 22)
     uint8_t f_25a;
 };
 struct o_100afec0_0 {
-    struct o_n9387 a_0[1];
+    struct o_n9444 a_0[1];
     XI_PAD(20, 4)
-    struct o_n9309 a_24[17];
+    struct o_n9363 a_24[17];
     XI_PAD(244, 18)
     uint16_t f_256;
 };
 struct o_100b02a0_0 {
-    struct o_n9387 a_0[1];
+    struct o_n9444 a_0[1];
     XI_PAD(20, 4)
-    struct o_n9309 a_24[17];
+    struct o_n9363 a_24[17];
     XI_PAD(244, 18)
     uint16_t f_256;
     XI_PAD(258, 8)
-    struct o_n8497 *f_260;
+    struct o_n8546 *f_260;
 };
 struct o_100b0380_0 {
-    struct o_n9387 a_0[1];
+    struct o_n9444 a_0[1];
     XI_PAD(20, 4)
-    struct o_n9309 a_24[17];
+    struct o_n9363 a_24[17];
     XI_PAD(244, 18)
     uint16_t f_256;
     XI_PAD(258, 2)
@@ -20999,19 +20988,55 @@ struct o_100b04c0_0 {
     unsigned char p_256[1];
 };
 struct o_100b0510_0 {
-    struct o_n9387 a_0[1];
+    struct o_n9444 a_0[1];
     XI_PAD(20, 4)
-    struct o_n9309 a_24[17];
+    struct o_n9363 a_24[17];
     uint16_t f_244;
     uint16_t a_246[10];
     uint8_t f_25a;
 };
 struct o_100b34c0_0 {
-    struct o_n9387 a_0[1];
-    struct o_n8249 *f_20;
-    struct o_n9309 a_24[17];
+    struct o_n9444 a_0[1];
+    struct o_n8310 *f_20;
+    struct o_n9363 a_24[17];
     XI_PAD(244, 18)
     uint16_t f_256;
+};
+struct o_n8548 {
+    uint8_t f_0;
+    XI_PAD(1, 31)
+};
+struct o_100b36d0_0 {
+    XI_PAD(0, 16)
+    uintptr_t f_10;
+    XI_PAD(14, 38)
+    struct o_n8548 a_3a[16];
+    XI_PAD(23a, 30)
+    uint16_t f_258;
+};
+struct o_100b36d0_v1 {
+    uint8_t f_0;
+    XI_PAD(1, 31)
+};
+struct o_n9413 {
+    uint16_t f_0;
+    uint16_t f_2;
+    XI_PAD(4, 18)
+    uint8_t f_16;
+    XI_PAD(17, 5)
+    uint32_t f_1c;
+};
+struct o_100b3720_0 {
+    XI_PAD(0, 16)
+    uint16_t *f_10;
+    XI_PAD(14, 16)
+    struct o_n9413 a_24[1];
+};
+struct o_100b3720_v0 {
+    union {
+        uint16_t f_0_2;
+        uint8_t f_0_1;
+    };
 };
 struct o_100b37a0_v2 {
     XI_PAD(0, 36)
@@ -21026,11 +21051,24 @@ struct o_100b37a0_0 {
     XI_PAD(23b, 29)
     uint16_t f_258;
 };
+struct o_100b37d0_0 {
+    XI_PAD(0, 16)
+    uint16_t *f_10;
+    XI_PAD(14, 528)
+    uint16_t f_224;
+    uint16_t f_226;
+    XI_PAD(228, 18)
+    uint8_t f_23a;
+    XI_PAD(23b, 5)
+    uint32_t f_240;
+};
 struct o_100b3820_0 {
-    struct o_n8344 a_0[137];
+    XI_PAD(0, 16)
+    uintptr_t f_10;
+    XI_PAD(14, 528)
     uint16_t f_224;
 };
-struct o_n9292 {
+struct o_n9347 {
     uint16_t f_0;
     uint16_t f_2;
     XI_PAD(4, 18)
@@ -21041,12 +21079,8 @@ struct o_n9292 {
 };
 struct o_100b3830_0 {
     XI_PAD(0, 36)
-    struct o_n9292 a_24[17];
+    struct o_n9347 a_24[17];
     XI_PAD(244, 22)
-};
-struct o_100b3830_v4 {
-    uint8_t f_0;
-    XI_PAD(1, 31)
 };
 struct o_100b38a0_0 {
     XI_PAD(0, 36)
@@ -21073,17 +21107,17 @@ struct o_100b38a0_v9 {
     uint32_t f_1c;
 };
 struct o_100b3e20_0 {
-    struct o_n9387 a_0[1];
+    struct o_n9444 a_0[1];
     XI_PAD(20, 4)
-    struct o_n9309 a_24[17];
+    struct o_n9363 a_24[17];
     XI_PAD(244, 18)
     uint16_t f_256;
     uint16_t f_258;
 };
 struct o_100b9220_0 {
-    struct o_n9387 a_0[1];
-    struct o_n8249 *f_20;
-    struct o_n9309 a_24[17];
+    struct o_n9444 a_0[1];
+    struct o_n8310 *f_20;
+    struct o_n9363 a_24[17];
     XI_PAD(244, 18)
     uint16_t f_256;
     XI_PAD(258, 2)
@@ -21094,7 +21128,7 @@ struct o_100b9470_0 {
     uint16_t f_256;
 };
 struct o_100b9470_v1 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     void *f_8;
     XI_PAD(c, 10)
     uint8_t f_16;
@@ -21105,52 +21139,52 @@ struct o_100b9470_v1 {
     XI_PAD(3c, 48)
 };
 struct o_100bb9c0_v25 {
-    XI_PAD(0, 84)
+    struct o_n8401 a_0[21];
     float f_54;
 };
 struct o_100bb9c0_v42 {
-    XI_PAD(0, 88)
+    struct o_n8401 a_0[22];
     float f_58;
 };
 struct o_100bb9c0_v59 {
-    XI_PAD(0, 68)
+    struct o_n8401 a_0[17];
     float f_44;
 };
 struct o_100bb9c0_v76 {
-    XI_PAD(0, 72)
+    struct o_n8401 a_0[18];
     float f_48;
 };
 struct o_100bb9c0_v8 {
-    XI_PAD(0, 80)
+    struct o_n8401 a_0[20];
     float f_50;
 };
 struct o_100bb9c0_v93 {
-    XI_PAD(0, 76)
+    struct o_n8401 a_0[19];
     float f_4c;
 };
 struct o_100bc000_t3 {
-    uintptr_t f_0;
+    uint32_t f_0;
     uint32_t f_4;
     uint32_t f_8;
-    uint32_t f_c;
+    uintptr_t f_c;
 };
 struct o_100bc000_v16 {
-    uintptr_t f_0;
+    uint32_t f_0;
     uint32_t f_4;
     uint32_t f_8;
-    uint32_t f_c;
+    uintptr_t f_c;
     uintptr_t f_10;
 };
 struct o_100bccd0_0 {
-    struct o_n9387 a_0[1];
-    struct o_100bccd0_v2 *f_20;
-    struct o_n9309 a_24[17];
+    struct o_n9444 a_0[1];
+    uintptr_t f_20;
+    struct o_n9363 a_24[17];
     XI_PAD(244, 18)
     uint16_t f_256;
     XI_PAD(258, 2)
     uint8_t f_25a;
     XI_PAD(25b, 5)
-    struct o_n8163 *f_260;
+    struct o_n8227 *f_260;
 };
 struct o_100bccd0_v2 {
     uint8_t a_0[24];
@@ -21179,7 +21213,7 @@ struct o_100bd9f0_v0 {
     uintptr_t f_8;
     uintptr_t f_c;
     XI_PAD(10, 1548)
-    struct o_10160e40_v25 *f_61c;
+    struct o_10160e40_t3 *f_61c;
 };
 struct o_100bda10_v0 {
     struct o_10001cc0_1 *f_0;
@@ -21211,7 +21245,7 @@ struct o_100be690_0 {
     uint8_t f_1;
     unsigned char p_2[1];
 };
-struct o_100be6a0_v22 {
+struct o_100be6a0_v23 {
     XI_PAD(0, 5324)
     uint32_t f_14cc;
 };
@@ -21219,23 +21253,27 @@ struct o_100be700_1 {
     XI_PAD(0, 1836)
     struct o_100030c0_v5 *f_72c;
 };
-struct o_100be700_v15 {
+struct o_100be700_v14 {
     uintptr_t f_0;
-    struct o_10065250_v108 *f_4;
-    XI_PAD(8, 8)
+    struct o_10065250_v113 *f_4;
+    uintptr_t f_8;
+    XI_PAD(c, 4)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 76)
-    uintptr_t f_64;
+    uintptr_t f_18;
+    XI_PAD(1c, 76)
     uintptr_t f_68;
-    uintptr_t f_6c;
-    struct o_n7308 *f_70;
+    XI_PAD(6c, 4)
+    struct o_10257ca0_v9 *f_70;
     XI_PAD(74, 4)
     uintptr_t f_78;
     uintptr_t f_7c;
     uintptr_t f_80;
     uintptr_t f_84;
     XI_PAD(88, 4)
+};
+struct o_100c1610_0 {
+    struct o_n9434 a_0[1];
 };
 struct o_100c3010_0 {
     XI_PAD(0, 3069)
@@ -21250,85 +21288,38 @@ struct o_100c3030_0 {
     uint16_t f_c00;
 };
 struct o_100c3050_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
+    struct o_n9434 a_0[8];
     uintptr_t f_40;
 };
 struct o_100c30e0_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    struct o_n7568 *f_40;
+    struct o_n9434 a_0[8];
+    struct o_n7613 *f_40;
 };
 struct o_100c3110_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    uintptr_t f_40;
-    uint32_t f_44;
+    struct o_n9434 a_0[9];
 };
 struct o_100c3120_0 {
     XI_PAD(0, 71)
     uint8_t f_47;
 };
 struct o_100c3130_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    uintptr_t f_40;
-    XI_PAD(44, 12)
+    struct o_n9434 a_0[10];
     uintptr_t f_50;
 };
 struct o_100c3140_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    uintptr_t f_40;
-    XI_PAD(44, 4)
+    struct o_n9434 a_0[9];
     uint16_t f_48;
 };
 struct o_100c3150_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    uintptr_t f_40;
-    XI_PAD(44, 6)
+    struct o_n9434 a_0[9];
+    XI_PAD(48, 2)
     uint16_t f_4a;
 };
-struct o_100c3210_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
+struct o_100c3170_1 {
+    struct o_n9434 a_0[1];
+};
+struct o_100c3200_0 {
+    struct o_n9434 a_0[1];
     uint32_t f_8;
 };
 struct o_100c3220_0 {
@@ -21336,166 +21327,27 @@ struct o_100c3220_0 {
     uint32_t f_4;
 };
 struct o_100c3220_v11 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    uintptr_t f_40;
-    XI_PAD(44, 24)
+    struct o_n9434 a_0[11];
+    XI_PAD(58, 4)
     struct o_100c3220_v11 *f_5c;
 };
 struct o_100c3220_v3 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    uintptr_t f_40;
-    XI_PAD(44, 24)
+    struct o_n9434 a_0[11];
+    XI_PAD(58, 4)
     struct o_100c3220_v11 *f_5c;
 };
-struct o_100c3260_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-};
-struct o_100c3260_1 {
-    XI_PAD(0, 92)
-    uintptr_t f_5c;
-    uintptr_t f_60;
-};
-struct o_100c3260_v6 {
-    XI_PAD(0, 92)
-    uintptr_t f_5c;
-};
-struct o_100c3290_1 {
-    struct o_n8507 *f_0;
-    struct o_100c3290_v33 *f_4;
-};
-struct o_100c3290_2 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    uintptr_t f_40;
-    XI_PAD(44, 12)
-    uintptr_t f_50;
-    uintptr_t f_54;
-    XI_PAD(58, 4)
-    struct o_100c3290_v44 *f_5c;
-    struct o_100c3290_t3 *f_60;
-};
-struct o_100c3290_t3 {
-    XI_PAD(0, 92)
-    uintptr_t f_5c;
-};
-struct o_100c3290_v28 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    uintptr_t f_40;
-    XI_PAD(44, 12)
-    uintptr_t f_50;
-    uintptr_t f_54;
-    XI_PAD(58, 4)
-    struct o_100c3290_v29 *f_5c;
-};
-struct o_100c3290_v29 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    struct o_n7568 *f_40;
-    XI_PAD(44, 12)
-    uintptr_t f_50;
-    uintptr_t f_54;
-    XI_PAD(58, 4)
-    struct o_100c3290_v29 *f_5c;
-    struct o_100c3290_t3 *f_60;
-};
-struct o_100c3290_v32 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    uintptr_t f_40;
-    XI_PAD(44, 12)
-    uintptr_t f_50;
-    uintptr_t f_54;
-    XI_PAD(58, 4)
-    uintptr_t f_5c;
-    struct o_100c3290_v33 *f_60;
-};
-struct o_100c3290_v33 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    uintptr_t f_40;
-    XI_PAD(44, 12)
-    uintptr_t f_50;
-    uintptr_t f_54;
-    XI_PAD(58, 4)
-    uintptr_t f_5c;
-    struct o_100c3290_v33 *f_60;
-};
-struct o_100c3290_v44 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    struct o_n7568 *f_40;
-    XI_PAD(44, 12)
-    uintptr_t f_50;
-    uintptr_t f_54;
-    XI_PAD(58, 4)
-    struct o_100c3290_v44 *f_5c;
-    struct o_100c3290_t3 *f_60;
-};
 struct o_100c3300_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
+    struct o_n9434 a_0[1];
 };
-struct o_100c3300_v57 {
+struct o_100c3300_11 {
+    XI_PAD(0, 3074)
+};
+struct o_100c3300_v63 {
     XI_PAD(0, 64)
     uintptr_t f_40;
     XI_PAD(44, 12)
     uintptr_t f_50;
-    XI_PAD(54, 6)
-};
-struct o_100c3300_v74 {
-    XI_PAD(0, 92)
+    XI_PAD(54, 8)
     uintptr_t f_5c;
     uintptr_t f_60;
 };
@@ -21513,14 +21365,14 @@ struct o_100c3920_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[356];
-    struct o_n7980 *f_5c4;
+    struct o_n8401 a_34[356];
+    struct o_n8034 *f_5c4;
     XI_PAD(5c8, 36)
     uint32_t f_5ec;
     uint32_t f_5f0;
 };
 struct o_100c39e0_0 {
-    struct o_n7937 *f_0;
+    struct o_n7994 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -21533,12 +21385,12 @@ struct o_100c39e0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[13];
-    struct o_n7175 *f_68;
-    struct o_n7624 *f_6c;
-    struct o_n7887 *f_70;
+    struct o_n8401 a_34[13];
+    struct o_n7197 *f_68;
+    struct o_n7675 *f_6c;
+    struct o_n7946 *f_70;
     XI_PAD(74, 1360)
-    struct o_n7980 *f_5c4;
+    struct o_n8034 *f_5c4;
     XI_PAD(5c8, 4)
 };
 struct o_100c3bc0_0 {
@@ -21563,8 +21415,8 @@ struct o_100c3be0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[356];
-    struct o_n7980 *f_5c4;
+    struct o_n8401 a_34[356];
+    struct o_n8034 *f_5c4;
 };
 struct o_100c3c00_0 {
     uintptr_t f_0;
@@ -21580,11 +21432,11 @@ struct o_100c3c00_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[356];
+    struct o_n8401 a_34[356];
     uintptr_t f_5c4;
 };
 struct o_100c3fd0_0 {
-    struct o_n7964 *f_0;
+    struct o_n8021 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -21597,20 +21449,18 @@ struct o_100c3fd0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[13];
-    struct o_n7175 *f_68;
-    struct o_n7624 *f_6c;
-    struct o_n7887 *f_70;
-    XI_PAD(74, 1360)
-    struct o_1018a2f0_0 *f_5c4;
-    XI_PAD(5c8, 444)
+    struct o_n8401 a_34[13];
+    struct o_n7197 *f_68;
+    struct o_n7675 *f_6c;
+    struct o_n7946 *f_70;
+    XI_PAD(74, 1808)
     struct o_100030c0_v5 **f_784;
     struct o_100030c0_v5 **f_788;
     struct o_100030c0_v5 **f_78c;
     struct o_100030c0_v5 **f_790;
 };
 struct o_100c4400_0 {
-    struct o_n8344 a_0[478];
+    struct o_n8401 a_0[478];
     uint8_t f_778;
 };
 struct o_100c4b00_v29 {
@@ -21633,7 +21483,7 @@ struct o_100c5410_t3 {
     XI_PAD(0, 820)
     uint32_t f_334;
 };
-struct o_100c92d0_v10 {
+struct o_100c92d0_v11 {
     XI_PAD(0, 460)
     uint32_t f_1cc;
 };
@@ -21670,7 +21520,7 @@ struct o_100ce0b0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[541];
+    struct o_n8401 a_34[541];
     XI_PAD(8a8, 2)
     uint8_t f_8aa;
 };
@@ -21682,11 +21532,14 @@ struct o_100cf030_1 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     XI_PAD(8, 4)
-    struct o_n8514 *f_c;
+    struct o_n8564 *f_c;
 };
 struct o_100cf030_v8 {
     XI_PAD(0, 664)
     uint32_t f_298;
+};
+struct o_100cf160_0 {
+    struct o_n8401 a_0[529];
 };
 struct o_100cf1d0_0 {
     uintptr_t f_0;
@@ -21702,7 +21555,7 @@ struct o_100cf1d0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[506];
+    struct o_n8401 a_34[506];
     uint32_t f_81c;
     uint32_t f_820;
 };
@@ -21724,7 +21577,7 @@ struct o_100cfa50_1 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[31];
+    struct o_n8401 a_34[31];
     XI_PAD(b0, 3)
 };
 struct o_100d06f0_0 {
@@ -21745,7 +21598,7 @@ struct o_100d0880_0 {
     uint16_t f_b2;
 };
 struct o_100d0fc0_0 {
-    struct o_n7762 *f_0;
+    struct o_n7822 *f_0;
     XI_PAD(4, 108)
     struct o_1009adb0_0 *f_70;
 };
@@ -21767,8 +21620,8 @@ struct o_100d1c30_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[15];
-    struct o_n7127 *f_70;
+    struct o_n8401 a_34[15];
+    struct o_n7141 *f_70;
     XI_PAD(74, 2092)
     uint32_t f_8a0;
     uint8_t f_8a4;
@@ -21787,7 +21640,7 @@ struct o_100d2d70_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[529];
+    struct o_n8401 a_34[529];
     XI_PAD(878, 3)
     uint8_t f_87b;
     XI_PAD(87c, 5)
@@ -21814,33 +21667,20 @@ struct o_100d2f40_1 {
 struct o_100d4410_v3 {
     XI_PAD(0, 4)
     struct o_1002c7c0_0 *f_4;
-    struct o_n7119 *f_8;
+    struct o_n7132 *f_8;
     uint32_t f_c;
     uint32_t f_10;
     uintptr_t f_14;
     XI_PAD(18, 4)
-    struct o_10062ed0_10 *f_1c;
+    struct o_n7131 *f_1c;
 };
 struct o_100d44b0_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    uintptr_t f_30;
-    struct o_n8344 a_34[492];
+    struct o_n8401 a_0[505];
     uintptr_t f_7e4;
 };
 struct o_100d44b0_v3 {
     uintptr_t f_0;
-    struct o_1002c800_v5 *f_4;
+    struct o_1002c800_v6 *f_4;
     uintptr_t f_8;
     uint32_t f_c;
 };
@@ -21858,12 +21698,12 @@ struct o_100d44f0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[461];
-    struct o_n7242 *a_768[31];
-    struct o_n7891 *f_7e4;
+    struct o_n8401 a_34[461];
+    struct o_n7261 *a_768[31];
+    struct o_n7950 *f_7e4;
 };
 struct o_100d44f0_t3 {
-    struct o_n8344 a_0[63];
+    struct o_n8401 a_0[63];
 };
 struct o_100d44f0_v3 {
     struct o_100d44f0_t3 *f_0;
@@ -21884,7 +21724,7 @@ struct o_100d4520_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[492];
+    struct o_n8401 a_34[492];
     struct o_10055520_v12 *f_7e4;
 };
 struct o_100d4520_v0 {
@@ -21907,7 +21747,7 @@ struct o_100d4540_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[492];
+    struct o_n8401 a_34[492];
     struct o_10193bc0_1 *f_7e4;
 };
 struct o_100d4540_v0 {
@@ -21930,7 +21770,7 @@ struct o_100d53f0_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[541];
+    struct o_n8401 a_34[541];
     XI_PAD(8a8, 3)
     uint8_t f_8ab;
 };
@@ -21946,38 +21786,16 @@ struct o_100d5490_0 {
     XI_PAD(0, 2156)
     uint32_t f_86c;
 };
-struct o_100d60c0_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    uintptr_t f_30;
-    struct o_n8344 a_34[516];
+struct o_100d60e0_0 {
+    struct o_n8401 a_0[529];
+};
+struct o_100d60e0_v13 {
+    XI_PAD(0, 4)
+    struct o_1026a120_v3 *f_4;
 };
 struct o_100d6180_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    uintptr_t f_30;
-    struct o_n8344 a_34[515];
-    uint32_t f_840;
+    struct o_n8401 a_0[528];
+    uintptr_t f_840;
 };
 struct o_100d6760_0 {
     XI_PAD(0, 2168)
@@ -21991,18 +21809,6 @@ struct o_100d6780_t3 {
 };
 struct o_100d6fe0_0 {
     struct o_10001cc0_1 *f_0;
-    XI_PAD(4, 48)
-    uintptr_t f_34;
-    uintptr_t f_38;
-    uintptr_t f_3c;
-    uint32_t f_40;
-};
-struct o_100d7090_0 {
-    XI_PAD(0, 52)
-    struct o_n8521 *f_34;
-};
-struct o_100d7160_0 {
-    struct o_n7877 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -22015,13 +21821,55 @@ struct o_100d7160_0 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[13];
-    struct o_n7175 *f_68;
-    struct o_n7624 *f_6c;
-    struct o_n7878 *f_70;
+    uintptr_t f_34;
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uint32_t f_40;
+};
+struct o_100d7020_0 {
+    struct o_10001cc0_1 *f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    uintptr_t f_10;
+    uintptr_t f_14;
+    uintptr_t f_18;
+    uintptr_t f_1c;
+    uintptr_t f_20;
+    uintptr_t f_24;
+    uintptr_t f_28;
+    uintptr_t f_2c;
+    uintptr_t f_30;
+    uintptr_t f_34;
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+};
+struct o_100d7090_0 {
+    XI_PAD(0, 52)
+    struct o_n8571 *f_34;
+};
+struct o_100d7160_0 {
+    struct o_n7938 *f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    uintptr_t f_10;
+    uintptr_t f_14;
+    uintptr_t f_18;
+    uintptr_t f_1c;
+    uintptr_t f_20;
+    uintptr_t f_24;
+    uintptr_t f_28;
+    uintptr_t f_2c;
+    uintptr_t f_30;
+    struct o_n8401 a_34[13];
+    struct o_n7197 *f_68;
+    struct o_n7675 *f_6c;
+    struct o_n7939 *f_70;
     XI_PAD(74, 1776)
     struct o_10054360_0 **f_764;
-    struct o_n7242 *a_768[167];
+    struct o_n7261 *a_768[167];
     XI_PAD(a04, 1)
 };
 struct o_100d73e0_0 {
@@ -22039,6 +21887,10 @@ struct o_100d75a0_0 {
     uint32_t f_8;
     uint32_t f_c;
 };
+struct o_100dfde0_6 {
+    uint8_t f_0;
+    XI_PAD(1, 79)
+};
 struct o_100d80b0_v8 {
     uint8_t f_0;
     uint8_t f_1;
@@ -22046,7 +21898,7 @@ struct o_100d80b0_v8 {
     XI_PAD(3, 77)
 };
 struct o_100d7f60_v6 {
-    struct o_1001e410_v3 a_0[30];
+    struct o_100dfde0_6 a_0[30];
     struct o_100d80b0_v8 a_960[30];
     uint32_t f_12c0;
     uint32_t f_12c4;
@@ -22091,7 +21943,7 @@ struct o_100d8a20_1 {
     uint16_t f_2c;
     uint16_t f_2e;
     XI_PAD(30, 1084)
-    uint32_t f_46c;
+    uintptr_t f_46c;
 };
 struct o_100d8aa0_1 {
     uint32_t f_0;
@@ -22237,7 +22089,9 @@ struct o_100d9a40_v9 {
     uintptr_t f_8c;
     XI_PAD(90, 8)
     uint32_t f_98;
-    XI_PAD(9c, 16)
+    XI_PAD(9c, 8)
+    uintptr_t f_a4;
+    XI_PAD(a8, 4)
     uint32_t f_ac;
     uint32_t f_b0;
     uint32_t f_b4;
@@ -22320,7 +22174,7 @@ struct o_100dbaa0_0 {
     uintptr_t f_88;
     uintptr_t f_8c;
     XI_PAD(90, 20)
-    uint32_t f_a4;
+    uintptr_t f_a4;
 };
 struct o_100dbc70_v6 {
     uint32_t a_0[3000];
@@ -22348,13 +22202,13 @@ struct o_100dc2d0_v76 {
     XI_PAD(0, 110532)
     uint8_t f_1afc4;
 };
-struct o_n8527 {
+struct o_n8576 {
     XI_PAD(0, 4)
     uint8_t f_4;
     XI_PAD(5, 27631)
 };
 struct o_100dc2d0_v85 {
-    struct o_n8527 a_0[4];
+    struct o_n8576 a_0[4];
     XI_PAD(1afc0, 4)
     uint8_t f_1afc4;
 };
@@ -22602,7 +22456,7 @@ struct o_100dfe10_2 {
     uint8_t f_5;
     XI_PAD(6, 1)
 };
-struct o_n9391 {
+struct o_n9448 {
     uint8_t f_0;
     XI_PAD(1, 3)
     uint32_t f_4;
@@ -22621,7 +22475,7 @@ struct o_100dfe60_0 {
     XI_PAD(0, 12)
     uint32_t f_c;
     XI_PAD(10, 24)
-    struct o_n9391 a_28[1];
+    struct o_n9448 a_28[1];
 };
 struct o_100dfe60_2 {
     XI_PAD(0, 20)
@@ -22670,7 +22524,7 @@ struct o_100e0740_v0 {
     uint16_t f_0;
     XI_PAD(2, 26)
 };
-struct o_100e0c30_v10 {
+struct o_100e0c30_v11 {
     XI_PAD(0, 24)
     uint8_t f_18;
 };
@@ -22680,7 +22534,7 @@ struct o_100e13c0_0 {
     uint8_t f_5;
     uint16_t f_6;
     XI_PAD(8, 12)
-    uint32_t f_14;
+    uintptr_t f_14;
     uint32_t f_18;
     uint16_t f_1c;
     XI_PAD(1e, 1938)
@@ -22701,8 +22555,20 @@ struct o_100e1710_2 {
 struct o_100e1710_t3 {
     XI_PAD(0, 1140)
 };
+struct o_100e1770_0 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 960)
+    uintptr_t f_3d0;
+    XI_PAD(3d4, 516)
+    uintptr_t f_5d8;
+    uintptr_t f_5dc;
+    XI_PAD(5e0, 436)
+};
 struct o_100e1790_0 {
-    struct o_100e1790_v30 *f_0;
+    uintptr_t f_0;
     uint32_t f_4;
     uint16_t f_8;
     XI_PAD(a, 7806)
@@ -22712,19 +22578,12 @@ struct o_100e1790_0 {
     uint32_t f_1e94;
     uint32_t f_1e98;
 };
-struct o_100e1790_v30 {
-    XI_PAD(0, 24)
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    XI_PAD(24, 1100)
-};
 struct o_100e1c00_v4 {
     uint16_t f_0;
     XI_PAD(2, 2)
     unsigned char p_4[1936];
 };
-struct o_n9341 {
+struct o_n9399 {
     uintptr_t f_0;
     XI_PAD(4, 12)
     uintptr_t f_10;
@@ -22743,7 +22602,7 @@ struct o_100e2990_0 {
     uintptr_t f_4;
     uintptr_t f_8;
     XI_PAD(c, 7936)
-    struct o_n9341 a_1f0c[1];
+    struct o_n9399 a_1f0c[1];
 };
 struct o_100e2a90_3 {
     uintptr_t f_0;
@@ -22754,7 +22613,7 @@ struct o_100e2ee0_0 {
     uintptr_t f_4;
     uintptr_t f_8;
     XI_PAD(c, 7936)
-    struct o_n9341 a_1f0c[1];
+    struct o_n9399 a_1f0c[1];
 };
 struct o_100e3e70_0 {
     uint16_t f_0;
@@ -22795,10 +22654,10 @@ struct o_100e4240_0 {
     uint16_t a_a[8];
     uint8_t a_1a[1];
 };
-struct o_n9304 {
-    struct o_n7075 *f_0;
+struct o_n9358 {
+    struct o_n7086 *f_0;
 };
-struct o_n9326 {
+struct o_n9383 {
     XI_PAD(0, 20)
     uintptr_t f_14;
     uint16_t f_18;
@@ -22806,11 +22665,11 @@ struct o_n9326 {
     uint32_t f_34;
     XI_PAD(38, 56)
 };
-struct o_n9325 {
-    struct o_n9326 a_0[20];
+struct o_n9382 {
+    struct o_n9383 a_0[20];
     XI_PAD(8c0, 28)
 };
-struct o_n9402 {
+struct o_n9459 {
     uint8_t f_0;
     XI_PAD(1, 3)
     uint16_t f_4;
@@ -22828,11 +22687,11 @@ struct o_n9402 {
     uint32_t f_54;
     XI_PAD(58, 64)
 };
-struct o_n9390 {
+struct o_n9447 {
     uintptr_t f_0;
     XI_PAD(4, 68)
 };
-struct o_n9426 {
+struct o_n9484 {
     uint16_t f_0;
     XI_PAD(2, 2)
     uintptr_t f_4;
@@ -22847,13 +22706,13 @@ struct o_100e4340_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n9304 a_18[5616];
-    struct o_n9325 a_57d8[36];
+    struct o_n9358 a_18[5616];
+    struct o_n9382 a_57d8[36];
     XI_PAD(19368, 436)
-    struct o_n9402 a_1951c[15];
+    struct o_n9459 a_1951c[15];
     XI_PAD(19a44, 40)
-    struct o_n9304 a_19a6c[19291];
-    struct o_n9390 a_2c7d8[28];
+    struct o_n9358 a_19a6c[19291];
+    struct o_n9447 a_2c7d8[28];
     XI_PAD(2cfb8, 68)
     uint32_t f_2cffc;
     XI_PAD(2d000, 16)
@@ -22862,7 +22721,7 @@ struct o_100e4340_0 {
     unsigned char p_2d614[100];
     uintptr_t f_2d678;
     XI_PAD(2d67c, 55348)
-    struct o_n9426 a_3aeb0[506];
+    struct o_n9484 a_3aeb0[506];
     XI_PAD(40d90, 37)
     uint8_t f_40db5;
 };
@@ -22882,7 +22741,7 @@ struct o_100e43f0_1 {
     XI_PAD(2d67c, 79673)
     uint8_t f_40db5;
 };
-struct o_100e4b00_v11 {
+struct o_100e4b00_v12 {
     XI_PAD(0, 4)
     uint8_t f_4;
     uint8_t f_5;
@@ -22896,13 +22755,13 @@ struct o_100e4be0_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n9304 a_18[5616];
-    struct o_n9325 a_57d8[36];
+    struct o_n9358 a_18[5616];
+    struct o_n9382 a_57d8[36];
     XI_PAD(19368, 436)
-    struct o_n9402 a_1951c[15];
+    struct o_n9459 a_1951c[15];
     XI_PAD(19a44, 40)
-    struct o_n9304 a_19a6c[19291];
-    struct o_n9390 a_2c7d8[28];
+    struct o_n9358 a_19a6c[19291];
+    struct o_n9447 a_2c7d8[28];
     XI_PAD(2cfb8, 70)
     uint16_t f_2cffe;
 };
@@ -22913,13 +22772,13 @@ struct o_100e4c00_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n9304 a_18[5616];
-    struct o_n9325 a_57d8[36];
+    struct o_n9358 a_18[5616];
+    struct o_n9382 a_57d8[36];
     XI_PAD(19368, 436)
-    struct o_n9402 a_1951c[15];
+    struct o_n9459 a_1951c[15];
     XI_PAD(19a44, 40)
-    struct o_n9304 a_19a6c[19291];
-    struct o_n9390 a_2c7d8[28];
+    struct o_n9358 a_19a6c[19291];
+    struct o_n9447 a_2c7d8[28];
     XI_PAD(2cfb8, 70)
     uint16_t f_2cffe;
     uintptr_t f_2d000;
@@ -22936,13 +22795,13 @@ struct o_100e4c60_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n9304 a_18[5616];
-    struct o_n9325 a_57d8[36];
+    struct o_n9358 a_18[5616];
+    struct o_n9382 a_57d8[36];
     XI_PAD(19368, 436)
-    struct o_n9402 a_1951c[15];
+    struct o_n9459 a_1951c[15];
     XI_PAD(19a44, 40)
-    struct o_n9304 a_19a6c[19291];
-    struct o_n9390 a_2c7d8[29];
+    struct o_n9358 a_19a6c[19291];
+    struct o_n9447 a_2c7d8[29];
     XI_PAD(2d000, 4)
     uintptr_t f_2d004;
 };
@@ -22976,19 +22835,19 @@ struct o_100e5140_0 {
     XI_PAD(2d67c, 79673)
     uint8_t f_40db5;
 };
-struct o_100e5340_v12 {
+struct o_100e5340_v13 {
     XI_PAD(0, 4)
     uint8_t f_4;
     uint8_t f_5;
     uint8_t f_6;
 };
-struct o_100e5660_v12 {
+struct o_100e5660_v13 {
     XI_PAD(0, 4)
     uint32_t f_4;
     uint32_t f_8;
     uint8_t f_c;
 };
-struct o_100e5660_v24 {
+struct o_100e5660_v25 {
     XI_PAD(0, 712)
     uint32_t f_2c8;
     uint32_t f_2cc;
@@ -22999,14 +22858,14 @@ struct o_100e5900_0 {
     XI_PAD(0, 127)
     uint8_t f_7f;
 };
-struct o_n9377 {
+struct o_n9435 {
     uint8_t f_0;
     uint8_t f_1;
     XI_PAD(2, 6)
 };
 struct o_100e5a80_0 {
     XI_PAD(0, 105048)
-    struct o_n9377 a_19a58[1];
+    struct o_n9435 a_19a58[1];
 };
 struct o_100e5ac0_v1 {
     union {
@@ -23085,14 +22944,14 @@ struct o_100e63c0_0 {
     XI_PAD(d4, 40)
     uint32_t f_fc;
 };
-struct o_n9415 {
-    struct o_10065250_v108 *f_0;
+struct o_n9474 {
+    struct o_10065250_v113 *f_0;
     XI_PAD(4, 80)
 };
 struct o_101d83b0_0 {
     XI_PAD(0, 40)
     uintptr_t a_28[8];
-    struct o_n9415 a_48[1];
+    struct o_n9474 a_48[1];
 };
 struct o_100e63d0_0 {
     struct o_101d83b0_0 a_0[3];
@@ -23154,7 +23013,7 @@ struct o_100e7740_0 {
     uint32_t f_8;
     uintptr_t f_c;
 };
-struct o_n9378 {
+struct o_n9436 {
     uint16_t f_0;
     XI_PAD(2, 14)
 };
@@ -23163,7 +23022,7 @@ struct o_100e7760_0 {
     uint32_t f_8;
     uint32_t f_c;
     XI_PAD(10, 10)
-    struct o_n9378 a_1a[1];
+    struct o_n9436 a_1a[1];
 };
 struct o_100e7830_0 {
     XI_PAD(0, 8)
@@ -23175,7 +23034,7 @@ struct o_100e7950_0 {
     XI_PAD(a8, 8)
     uint8_t f_b0;
     XI_PAD(b1, 3)
-    unsigned char p_b4[1];
+    unsigned char p_b4[16];
 };
 struct o_100e7970_0 {
     XI_PAD(0, 176)
@@ -23198,17 +23057,17 @@ struct o_100e7a10_0 {
     XI_PAD(0, 211)
     uint32_t f_d3;
 };
-struct o_100e8580_v11 {
+struct o_100e8580_v12 {
     XI_PAD(0, 154)
     uint8_t f_9a;
 };
-struct o_n9363 {
+struct o_n9423 {
     uint8_t f_0;
     XI_PAD(1, 43)
 };
 struct o_100e8620_v0 {
     XI_PAD(0, 28)
-    struct o_n9363 a_1c[2305];
+    struct o_n9423 a_1c[2305];
     XI_PAD(18c48, 31)
     uint8_t f_18c67;
 };
@@ -23221,13 +23080,13 @@ struct o_100e8e80_v0 {
     XI_PAD(4, 88)
     unsigned char p_5c[20];
 };
-struct o_100e9220_v12 {
+struct o_100e9220_v13 {
     XI_PAD(0, 4)
     uint32_t f_4;
     uint16_t f_8;
     uint8_t f_a;
 };
-struct o_100e92a0_v12 {
+struct o_100e92a0_v13 {
     XI_PAD(0, 10)
     uint8_t f_a;
 };
@@ -23242,7 +23101,7 @@ struct o_100e9590_v6 {
     uint16_t f_8;
     uint8_t f_a;
 };
-struct o_100e96f0_v10 {
+struct o_100e96f0_v11 {
     XI_PAD(0, 4)
     uint8_t f_4;
     uint8_t f_5;
@@ -23257,7 +23116,7 @@ struct o_100ea7f0_4 {
     XI_PAD(0, 39008)
     uint32_t f_9860;
 };
-struct o_100eac70_v13 {
+struct o_100eac70_v14 {
     XI_PAD(0, 4)
     uint8_t f_4;
     uint8_t f_5;
@@ -23267,7 +23126,7 @@ struct o_100eac70_v13 {
     uint16_t f_a;
     uint32_t f_c;
 };
-struct o_100eace0_v13 {
+struct o_100eace0_v14 {
     XI_PAD(0, 4)
     uint8_t f_4;
     uint8_t f_5;
@@ -23278,7 +23137,7 @@ struct o_100eace0_v13 {
     XI_PAD(c, 131)
     uint8_t f_8f;
 };
-struct o_n8537 {
+struct o_n8585 {
     uint32_t f_0;
     uint32_t f_4;
 };
@@ -23286,7 +23145,7 @@ struct o_100eaf70_0 {
     XI_PAD(0, 1)
     uint8_t f_1;
     XI_PAD(2, 2)
-    struct o_n8537 a_4[1];
+    struct o_n8585 a_4[1];
 };
 struct o_100eaf70_1 {
     union {
@@ -23313,7 +23172,7 @@ struct o_100eb1b0_v3 {
     uint8_t f_0;
     uint8_t f_1;
 };
-struct o_100eb230_v10 {
+struct o_100eb230_v11 {
     XI_PAD(0, 4)
     uint16_t f_4;
     uint8_t f_6;
@@ -23328,13 +23187,13 @@ struct o_100eb5e0_v7 {
     XI_PAD(f, 1)
     uint32_t f_10;
 };
-struct o_100eb6c0_v10 {
+struct o_100eb6c0_v11 {
     XI_PAD(0, 4)
     uint32_t f_4;
     uint8_t f_8;
     uint8_t f_9;
 };
-struct o_100eb710_v10 {
+struct o_100eb710_v11 {
     XI_PAD(0, 4)
     uint32_t f_4;
     uint8_t f_8;
@@ -23417,26 +23276,26 @@ struct o_100f0940_1 {
     uint32_t f_68;
     unsigned char p_6c[4];
 };
-struct o_100f0a40_v10 {
+struct o_100f0a40_v11 {
     XI_PAD(0, 4)
     uint8_t f_4;
     uint8_t f_5;
     uint16_t f_6;
 };
-struct o_100f0a80_v10 {
+struct o_100f0a80_v11 {
     XI_PAD(0, 4)
     uint16_t f_4;
     uint16_t f_6;
     uint8_t f_8;
     uint8_t f_9;
 };
-struct o_100f0b20_v10 {
+struct o_100f0b20_v11 {
     XI_PAD(0, 4)
     uint16_t f_4;
     XI_PAD(6, 2)
     uint8_t f_8;
 };
-struct o_100f0b90_v10 {
+struct o_100f0b90_v11 {
     XI_PAD(0, 4)
     uint16_t f_4;
     uint8_t f_6;
@@ -23456,7 +23315,7 @@ struct o_100f0c80_v7 {
     uint8_t f_b;
     uint8_t f_c;
 };
-struct o_100f0cc0_v14 {
+struct o_100f0cc0_v15 {
     XI_PAD(0, 4)
     uint16_t f_4;
     uint8_t f_6;
@@ -23467,7 +23326,7 @@ struct o_100f0cc0_v14 {
     uint8_t f_b;
     uint8_t f_c;
 };
-struct o_100f0da0_v14 {
+struct o_100f0da0_v15 {
     XI_PAD(0, 4)
     uint16_t f_4;
     uint16_t f_6;
@@ -23476,7 +23335,7 @@ struct o_100f0da0_v14 {
     uint8_t f_a;
     uint8_t f_b;
 };
-struct o_100f0e70_v14 {
+struct o_100f0e70_v15 {
     XI_PAD(0, 4)
     uint16_t f_4;
     uint8_t f_6;
@@ -23519,7 +23378,7 @@ struct o_100f1b20_6 {
     XI_PAD(64, 52)
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7199 *f_a0;
+    struct o_n7222 *f_a0;
     uintptr_t f_a4;
     XI_PAD(a8, 16)
     uintptr_t f_b8;
@@ -23549,7 +23408,7 @@ struct o_100f1b20_t3 {
     XI_PAD(64, 52)
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7199 *f_a0;
+    struct o_n7222 *f_a0;
     uintptr_t f_a4;
     XI_PAD(a8, 16)
     uintptr_t f_b8;
@@ -23604,7 +23463,7 @@ struct o_100f1c40_1 {
     uint16_t f_18;
     XI_PAD(1a, 2)
     struct o_100f1c40_8 *f_1c;
-    struct o_n8542 *f_20;
+    struct o_n8590 *f_20;
     struct o_100f1c40_8 *f_24;
     uintptr_t f_28;
 };
@@ -23613,7 +23472,7 @@ struct o_100f1c40_11 {
 };
 struct o_100f1c40_8 {
     uintptr_t f_0;
-    struct o_n7704 *f_4;
+    struct o_100f2a40_v14 *f_4;
     uintptr_t f_8;
     XI_PAD(c, 16)
     uintptr_t f_1c;
@@ -23666,7 +23525,7 @@ struct o_100f1d20_v118 {
     XI_PAD(64, 52)
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7199 *f_a0;
+    struct o_n7222 *f_a0;
     uintptr_t f_a4;
     XI_PAD(a8, 16)
     uintptr_t f_b8;
@@ -23697,7 +23556,7 @@ struct o_100f1d20_v137 {
     XI_PAD(64, 52)
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7199 *f_a0;
+    struct o_n7222 *f_a0;
     uintptr_t f_a4;
     XI_PAD(a8, 16)
     uintptr_t f_b8;
@@ -23727,7 +23586,7 @@ struct o_100f1d20_v3 {
     XI_PAD(64, 52)
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7199 *f_a0;
+    struct o_n7222 *f_a0;
     uintptr_t f_a4;
     XI_PAD(a8, 16)
     uintptr_t f_b8;
@@ -23758,7 +23617,7 @@ struct o_100f1d20_v79 {
     XI_PAD(64, 52)
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7199 *f_a0;
+    struct o_n7222 *f_a0;
     uintptr_t f_a4;
     XI_PAD(a8, 16)
     uintptr_t f_b8;
@@ -23830,7 +23689,7 @@ struct o_100f1e70_t3 {
     XI_PAD(64, 52)
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7199 *f_a0;
+    struct o_n7222 *f_a0;
     uintptr_t f_a4;
     XI_PAD(a8, 16)
     uintptr_t f_b8;
@@ -23845,7 +23704,7 @@ struct o_100f1e70_t3 {
     XI_PAD(1058, 4)
     uintptr_t *f_105c;
 };
-struct o_100f1e70_v128 {
+struct o_100f1e70_v132 {
     uintptr_t f_0;
     struct o_100f1e70_7 *f_4;
 };
@@ -23858,10 +23717,10 @@ struct o_100f1f00_1 {
     uint16_t f_a;
     XI_PAD(c, 16)
     struct o_100f1b20_6 *f_1c;
-    struct o_100f1f00_v194 *f_20;
+    struct o_100f1f00_v195 *f_20;
     uintptr_t f_24;
 };
-struct o_100f1f00_v194 {
+struct o_100f1f00_v195 {
     void *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -23876,7 +23735,7 @@ struct o_100f1f00_v194 {
     XI_PAD(64, 52)
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7199 *f_a0;
+    struct o_n7222 *f_a0;
     uintptr_t f_a4;
     XI_PAD(a8, 16)
     uintptr_t f_b8;
@@ -23891,7 +23750,7 @@ struct o_100f1f00_v194 {
     XI_PAD(1058, 4)
     uintptr_t f_105c;
 };
-struct o_100f1f00_v239 {
+struct o_100f1f00_v241 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -23917,7 +23776,7 @@ struct o_100f1f00_v239 {
 };
 struct o_100f2020_0 {
     XI_PAD(0, 24)
-    struct o_100f2020_v42 *f_18;
+    struct o_100f2020_v45 *f_18;
 };
 struct o_100f2020_1 {
     XI_PAD(0, 6)
@@ -23928,12 +23787,12 @@ struct o_100f2020_1 {
     XI_PAD(c, 12)
     uint16_t f_18;
     XI_PAD(1a, 2)
-    struct o_100f2020_v129 *f_1c;
+    struct o_100f2020_v132 *f_1c;
     uintptr_t f_20;
 };
-struct o_100f2020_v105 {
+struct o_100f2020_v108 {
     uintptr_t f_0;
-    struct o_100f2020_v129 *f_4;
+    struct o_100f2020_v132 *f_4;
     uintptr_t f_8;
     XI_PAD(c, 16)
     uintptr_t f_1c;
@@ -23961,9 +23820,9 @@ struct o_100f2020_v105 {
     XI_PAD(1058, 4)
     uintptr_t f_105c;
 };
-struct o_100f2020_v129 {
+struct o_100f2020_v132 {
     uintptr_t f_0;
-    struct o_100f2020_v129 *f_4;
+    struct o_100f2020_v132 *f_4;
     uintptr_t f_8;
     XI_PAD(c, 16)
     uintptr_t f_1c;
@@ -23991,7 +23850,7 @@ struct o_100f2020_v129 {
     XI_PAD(1058, 4)
     uintptr_t f_105c;
 };
-struct o_100f2020_v29 {
+struct o_100f2020_v32 {
     uint32_t f_0;
     uint32_t f_4;
     XI_PAD(8, 144)
@@ -23999,15 +23858,15 @@ struct o_100f2020_v29 {
     uintptr_t f_9c;
     XI_PAD(a0, 96)
 };
-struct o_100f2020_v42 {
+struct o_100f2020_v45 {
     uint32_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 52)
     uint8_t f_3c;
 };
-struct o_100f2020_v87 {
+struct o_100f2020_v90 {
     uintptr_t f_0;
-    struct o_100f2020_v129 *f_4;
+    struct o_100f2020_v132 *f_4;
     uintptr_t f_8;
     XI_PAD(c, 16)
     uintptr_t f_1c;
@@ -24042,7 +23901,7 @@ struct o_100f2190_0 {
     XI_PAD(a, 14)
     uint16_t f_18;
     XI_PAD(1a, 2)
-    struct o_100f2020_v129 *f_1c;
+    struct o_100f2020_v132 *f_1c;
 };
 struct o_100f2240_0 {
     XI_PAD(0, 8)
@@ -24111,7 +23970,7 @@ struct o_100f25f0_0 {
     uint16_t f_8;
     XI_PAD(a, 18)
     uintptr_t f_1c;
-    struct o_100f1f00_v194 *f_20;
+    struct o_100f1f00_v195 *f_20;
 };
 struct o_100f2760_0 {
     XI_PAD(0, 8)
@@ -24144,7 +24003,7 @@ struct o_100f27e0_16 {
     XI_PAD(64, 52)
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7679 *f_a0;
+    struct o_n7735 *f_a0;
     uintptr_t f_a4;
     XI_PAD(a8, 16)
     uintptr_t f_b8;
@@ -24174,7 +24033,7 @@ struct o_100f27e0_18 {
     XI_PAD(64, 52)
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7678 *f_a0;
+    struct o_n7734 *f_a0;
     uintptr_t f_a4;
     XI_PAD(a8, 16)
     uintptr_t f_b8;
@@ -24209,7 +24068,7 @@ struct o_100f27e0_21 {
     XI_PAD(64, 52)
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7679 *f_a0;
+    struct o_n7735 *f_a0;
     uintptr_t f_a4;
     XI_PAD(a8, 16)
     uintptr_t f_b8;
@@ -24224,7 +24083,7 @@ struct o_100f27e0_21 {
     XI_PAD(1058, 4)
     uintptr_t f_105c;
 };
-struct o_100f27e0_v205 {
+struct o_100f27e0_v207 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -24239,13 +24098,13 @@ struct o_100f27e0_v205 {
     XI_PAD(64, 52)
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7678 *f_a0;
+    struct o_n7734 *f_a0;
 };
-struct o_100f27e0_v232 {
+struct o_100f27e0_v234 {
     uintptr_t f_0;
     uintptr_t f_4;
 };
-struct o_100f27e0_v239 {
+struct o_100f27e0_v241 {
     uintptr_t f_0;
     struct o_100f27e0_21 *f_4;
 };
@@ -24286,6 +24145,36 @@ struct o_100f29e0_0 {
     uint16_t f_1058;
     uint16_t f_105a;
     uintptr_t f_105c;
+};
+struct o_100f2a40_v14 {
+    uintptr_t f_0;
+    struct o_100f2a40_v14 *f_4;
+    uintptr_t f_8;
+    XI_PAD(c, 16)
+    uintptr_t f_1c;
+    uintptr_t f_20;
+    XI_PAD(24, 24)
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    XI_PAD(44, 28)
+    uintptr_t f_60;
+    XI_PAD(64, 52)
+    uintptr_t f_98;
+    uintptr_t f_9c;
+    struct o_n7222 *f_a0;
+    uintptr_t f_a4;
+    XI_PAD(a8, 16)
+    uintptr_t f_b8;
+    uintptr_t f_bc;
+    XI_PAD(c0, 16)
+    uintptr_t f_d0;
+    XI_PAD(d4, 3956)
+    uintptr_t f_1048;
+    struct o_100f1c40_11 *f_104c;
+    XI_PAD(1050, 4)
+    struct o_100f1c40_11 *f_1054;
+    XI_PAD(1058, 4)
+    uintptr_t *f_105c;
 };
 struct o_100f2a70_1 {
     uintptr_t f_0;
@@ -24429,7 +24318,7 @@ struct o_100f3310_1 {
     XI_PAD(89, 15)
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7679 *f_a0;
+    struct o_n7735 *f_a0;
     uintptr_t f_a4;
     XI_PAD(a8, 16)
     uintptr_t f_b8;
@@ -24882,7 +24771,7 @@ struct o_100f5060_0 {
     uint16_t f_10;
 };
 struct o_100f5200_1 {
-    struct o_100f6340_v79 *f_0;
+    struct o_100f6340_v81 *f_0;
     XI_PAD(4, 4)
     unsigned char p_8[152];
     uint32_t f_a0;
@@ -24906,7 +24795,7 @@ struct o_100f5740_1 {
     unsigned char p_c48[512];
     unsigned char p_e48[1];
 };
-struct o_100f5740_v41 {
+struct o_100f5740_v42 {
     XI_PAD(0, 16)
     uint16_t f_10;
 };
@@ -24944,13 +24833,13 @@ struct o_100f5d10_12 {
     uintptr_t f_9c;
     XI_PAD(a0, 96)
 };
-struct o_100f5d10_v259 {
+struct o_100f5d10_v265 {
     XI_PAD(0, 152)
     uint32_t f_98;
     uintptr_t f_9c;
 };
 struct o_100f6230_1 {
-    struct o_n8213 *f_0;
+    struct o_n8275 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     XI_PAD(c, 16)
@@ -25048,7 +24937,7 @@ struct o_100f6340_1 {
     XI_PAD(21c, 2604)
     unsigned char p_c48[1040];
 };
-struct o_100f6340_v79 {
+struct o_100f6340_v81 {
     XI_PAD(0, 22)
     uint16_t f_16;
 };
@@ -25113,7 +25002,7 @@ struct o_100f7790_v60 {
     uintptr_t f_24;
     XI_PAD(28, 4)
 };
-struct o_100f7790_v61 {
+struct o_100f7790_v62 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -25134,7 +25023,7 @@ struct o_100f7790_v61 {
     uintptr_t f_40;
     uint8_t f_44;
 };
-struct o_100f7790_v72 {
+struct o_100f7790_v74 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -25149,7 +25038,7 @@ struct o_100f7790_v72 {
     uintptr_t f_2c;
     struct o_100f7790_v60 *f_30;
 };
-struct o_100f7bc0_v10 {
+struct o_100f7bc0_v11 {
     XI_PAD(0, 4)
     uint8_t f_4;
     uint8_t f_5;
@@ -25215,18 +25104,18 @@ struct o_100f8660_2 {
     XI_PAD(e, 2)
     unsigned char p_10[1];
 };
-struct o_100f87e0_v11 {
+struct o_100f87e0_v12 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     uint32_t f_8;
     XI_PAD(c, 50)
     uint8_t f_3e;
 };
-struct o_100f8930_v14 {
+struct o_100f8930_v15 {
     XI_PAD(0, 6)
     uint8_t f_6;
 };
-struct o_100f8970_v13 {
+struct o_100f8970_v14 {
     XI_PAD(0, 4)
     uint32_t f_4;
     XI_PAD(8, 2)
@@ -25239,13 +25128,13 @@ struct o_100f8ad0_0 {
     uint16_t f_6;
     uint16_t f_8;
 };
-struct o_100f8cc0_v11 {
+struct o_100f8cc0_v12 {
     XI_PAD(0, 4)
     uint8_t f_4;
     XI_PAD(5, 150)
     uint8_t f_9b;
 };
-struct o_100f8d30_v11 {
+struct o_100f8d30_v12 {
     XI_PAD(0, 4)
     uint8_t f_4;
     uint8_t f_5;
@@ -25305,15 +25194,15 @@ struct o_100f9740_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n9304 a_18[5616];
-    struct o_n9325 a_57d8[36];
+    struct o_n9358 a_18[5616];
+    struct o_n9382 a_57d8[36];
     XI_PAD(19368, 436)
-    struct o_n9402 a_1951c[15];
+    struct o_n9459 a_1951c[15];
     XI_PAD(19a44, 40)
-    struct o_n9304 a_19a6c[19291];
-    struct o_n9390 a_2c7d8[820];
+    struct o_n9358 a_19a6c[19291];
+    struct o_n9447 a_2c7d8[820];
     XI_PAD(3ae78, 56)
-    struct o_n9426 a_3aeb0[499];
+    struct o_n9484 a_3aeb0[499];
     uint8_t f_40c40;
 };
 struct o_100f98a0_0 {
@@ -25327,33 +25216,33 @@ struct o_100f98e0_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n9304 a_18[5616];
-    struct o_n9325 a_57d8[36];
+    struct o_n9358 a_18[5616];
+    struct o_n9382 a_57d8[36];
     XI_PAD(19368, 436)
-    struct o_n9402 a_1951c[15];
+    struct o_n9459 a_1951c[15];
     XI_PAD(19a44, 40)
-    struct o_n9304 a_19a6c[19291];
-    struct o_n9390 a_2c7d8[820];
+    struct o_n9358 a_19a6c[19291];
+    struct o_n9447 a_2c7d8[820];
     XI_PAD(3ae78, 56)
-    struct o_n9426 a_3aeb0[499];
+    struct o_n9484 a_3aeb0[499];
     XI_PAD(40c40, 3)
     uint8_t f_40c43;
 };
 struct o_100f9d70_v0 {
     uintptr_t f_0;
     XI_PAD(4, 22488)
-    struct o_n9325 a_57dc[35];
+    struct o_n9382 a_57dc[35];
     XI_PAD(18aa8, 2144)
     uintptr_t f_19308;
     XI_PAD(1930c, 532)
-    struct o_n9402 a_19520[15];
+    struct o_n9459 a_19520[15];
     XI_PAD(19a48, 40)
-    struct o_n9304 a_19a70[27];
+    struct o_n9358 a_19a70[27];
     uintptr_t f_19adc;
     XI_PAD(19ae0, 77052)
-    struct o_n9390 a_2c7dc[820];
+    struct o_n9447 a_2c7dc[820];
     XI_PAD(3ae7c, 56)
-    struct o_n9426 a_3aeb4[110];
+    struct o_n9484 a_3aeb4[110];
     uintptr_t f_3c354;
     XI_PAD(3c358, 8)
     uintptr_t f_3c360;
@@ -25366,7 +25255,7 @@ struct o_100f9d70_v0 {
     uint32_t f_44bb0;
 };
 struct o_100f9db0_v6 {
-    struct o_n9304 a_0[1];
+    struct o_n9358 a_0[1];
 };
 struct o_100f9df0_0 {
     struct o_1005e2b0_0 *f_0;
@@ -25425,7 +25314,7 @@ struct o_100fc540_v14 {
     XI_PAD(1a, 242)
     struct o_100ddd20_v36 *f_10c;
 };
-struct o_100fc680_v11 {
+struct o_100fc680_v12 {
     XI_PAD(0, 4)
     uint16_t f_4;
     uint16_t f_6;
@@ -25434,7 +25323,7 @@ struct o_100fc680_v11 {
     XI_PAD(10, 252)
     struct o_100ddd20_v36 *f_10c;
 };
-struct o_100fc730_v9 {
+struct o_100fc730_v10 {
     XI_PAD(0, 4)
     uint32_t f_4;
     uint16_t f_8;
@@ -25443,7 +25332,7 @@ struct o_100fc730_v9 {
     XI_PAD(10, 252)
     struct o_100ddd20_v36 *f_10c;
 };
-struct o_100fc7b0_v10 {
+struct o_100fc7b0_v11 {
     XI_PAD(0, 4)
     uint32_t f_4;
     XI_PAD(8, 4)
@@ -25451,13 +25340,13 @@ struct o_100fc7b0_v10 {
     XI_PAD(10, 252)
     struct o_100ddd20_v36 *f_10c;
 };
-struct o_100fc7f0_v10 {
+struct o_100fc7f0_v11 {
     XI_PAD(0, 12)
     uintptr_t f_c;
     XI_PAD(10, 252)
     struct o_100ddd20_v36 *f_10c;
 };
-struct o_100fc830_v10 {
+struct o_100fc830_v11 {
     XI_PAD(0, 4)
     uint16_t f_4;
     XI_PAD(6, 2)
@@ -25513,14 +25402,14 @@ struct o_100fcf00_1 {
     uint8_t f_0;
     XI_PAD(1, 127)
 };
-struct o_100fcf00_v12 {
+struct o_100fcf00_v13 {
     XI_PAD(0, 124)
     struct o_1002d9a0_2 a_7c[1];
 };
 struct o_100fcf30_7 {
     XI_PAD(0, 130)
 };
-struct o_100fcf30_v12 {
+struct o_100fcf30_v13 {
     XI_PAD(0, 126)
     struct o_1002d9a0_2 a_7e[1];
 };
@@ -25528,7 +25417,7 @@ struct o_100fcf60_v1 {
     XI_PAD(0, 152)
     uint8_t f_98;
 };
-struct o_100fd0b0_v11 {
+struct o_100fd0b0_v12 {
     XI_PAD(0, 4)
     uint8_t f_4;
     uint8_t f_5;
@@ -25537,7 +25426,7 @@ struct o_100fd0b0_v11 {
     XI_PAD(10, 252)
     struct o_100ddd20_v36 *f_10c;
 };
-struct o_100fd680_v10 {
+struct o_100fd680_v11 {
     XI_PAD(0, 4)
     uint8_t f_4;
     XI_PAD(5, 7)
@@ -25570,27 +25459,27 @@ struct o_100fde10_0 {
     XI_PAD(1, 3)
     uint32_t f_4;
 };
-struct o_n9437 {
+struct o_n9495 {
     uint8_t f_0;
     XI_PAD(1, 3)
     uintptr_t f_4;
 };
-struct o_n9433 {
-    struct o_n9437 a_0[1];
+struct o_n9491 {
+    struct o_n9495 a_0[1];
 };
 struct o_100fde80_1 {
-    struct o_n9433 a_0[1];
+    struct o_n9491 a_0[1];
 };
 struct o_100fdf20_0 {
-    struct o_n9433 a_0[1];
+    struct o_n9491 a_0[1];
     XI_PAD(8, 4)
     unsigned char p_c[1];
 };
-struct o_n9411 {
-    struct o_n9437 a_0[1];
+struct o_n9470 {
+    struct o_n9495 a_0[1];
 };
 struct o_100fdf80_0 {
-    struct o_n9411 a_0[1];
+    struct o_n9470 a_0[1];
 };
 struct o_100fe5c0_2 {
     XI_PAD(0, 18)
@@ -25613,19 +25502,20 @@ struct o_100feb30_0 {
 struct o_100fecd0_1 {
     uint8_t f_0;
     XI_PAD(1, 3)
-    uint32_t f_4;
+    uintptr_t f_4;
 };
 struct o_100fed20_1 {
     uint8_t f_0;
-    XI_PAD(1, 7)
-    uint32_t f_8;
+    XI_PAD(1, 3)
+    uintptr_t f_4;
+    uintptr_t f_8;
 };
 struct o_100ff110_2 {
     XI_PAD(0, 4)
     uint32_t a_4[1];
 };
 struct o_100ff920_3 {
-    struct o_n8537 a_0[1];
+    struct o_n8585 a_0[1];
 };
 struct o_10100120_0 {
     XI_PAD(0, 20)
@@ -25688,7 +25578,7 @@ struct o_10100850_0 {
     uint32_t f_204;
     uint32_t f_208;
     XI_PAD(20c, 4)
-    struct o_n8537 a_210[1];
+    struct o_n8585 a_210[1];
 };
 struct o_10100850_v11 {
     uint32_t f_0;
@@ -25707,8 +25597,8 @@ struct o_10100df0_0 {
     uint8_t a_20[1];
 };
 struct o_10100ed0_0 {
-    struct o_n8537 a_0[1];
-    struct o_n8537 a_8[31];
+    struct o_n8585 a_0[1];
+    struct o_n8585 a_8[31];
     uint32_t f_100;
     uint32_t a_104[3];
     uint32_t a_110[3];
@@ -25825,10 +25715,10 @@ struct o_10101360_v20 {
     uint32_t f_4;
     uint16_t f_8;
 };
-struct o_n8560 {
+struct o_n8608 {
     uint16_t a_0[32];
 };
-struct o_n8561 {
+struct o_n8609 {
     uint16_t a_0[4];
     uint32_t f_8;
     XI_PAD(c, 8)
@@ -25838,8 +25728,8 @@ struct o_10101360_v49 {
     XI_PAD(1, 75)
 };
 struct o_10101360_v25 {
-    struct o_n8560 a_0[2];
-    struct o_n8561 a_80[1024];
+    struct o_n8608 a_0[2];
+    struct o_n8609 a_80[1024];
     struct o_10101360_v49 a_3080[1];
 };
 struct o_10101950_5 {
@@ -25965,10 +25855,10 @@ struct o_10104000_0 {
     XI_PAD(0, 2)
     uint16_t f_2;
     XI_PAD(4, 4)
-    struct o_n8537 a_8[1];
-    struct o_n8537 a_10[1];
+    struct o_n8585 a_8[1];
+    struct o_n8585 a_10[1];
 };
-struct o_n9305 {
+struct o_n9359 {
     uint32_t f_0;
     uint32_t f_4;
 };
@@ -25976,13 +25866,13 @@ struct o_10104060_1 {
     XI_PAD(0, 2)
     uint16_t f_2;
     XI_PAD(4, 4)
-    struct o_n9305 a_8[1];
+    struct o_n9359 a_8[1];
 };
 struct o_10104170_0 {
     XI_PAD(0, 2)
     uint16_t f_2;
     XI_PAD(4, 4)
-    struct o_n8537 a_8[1];
+    struct o_n8585 a_8[1];
 };
 struct o_101041e0_1 {
     XI_PAD(0, 80)
@@ -25997,12 +25887,12 @@ struct o_10104e50_0 {
     uint8_t a_4[28];
     uint16_t f_20;
 };
-struct o_10105930_v1 {
+struct o_10105930_v3 {
     uint32_t f_0;
     uintptr_t f_4;
 };
-struct o_10105930_v27 {
-    struct o_10105930_v1 a_0[1];
+struct o_10105930_v29 {
+    struct o_10105930_v3 a_0[1];
 };
 struct o_101061b0_1 {
     XI_PAD(0, 20)
@@ -26019,7 +25909,7 @@ struct o_10106c80_1 {
     uint32_t f_6;
     unsigned char p_a[1];
 };
-struct o_n9412 {
+struct o_n9471 {
     uint16_t f_0;
     XI_PAD(2, 2)
     uint32_t f_4;
@@ -26028,7 +25918,7 @@ struct o_n9412 {
 struct o_10106c80_2 {
     uint16_t f_0;
     XI_PAD(2, 2)
-    struct o_n9412 a_4[1];
+    struct o_n9471 a_4[1];
 };
 struct o_10106cd0_0 {
     uint16_t f_0;
@@ -26046,7 +25936,7 @@ struct o_10106d30_0 {
     uint16_t f_6;
     unsigned char p_8[40];
 };
-struct o_n9323 {
+struct o_n9380 {
     uint32_t f_0;
     uint32_t f_4;
     uint32_t f_8;
@@ -26064,7 +25954,7 @@ struct o_10106d30_1 {
     uint32_t f_4;
     uint16_t f_8;
     XI_PAD(a, 2)
-    struct o_n9323 a_c[1];
+    struct o_n9380 a_c[1];
 };
 struct o_10106d30_v17 {
     uint32_t f_0;
@@ -26100,11 +25990,41 @@ struct o_10107610_0 {
     XI_PAD(2, 2)
     uint32_t a_4[1];
 };
+struct o_10107650_0 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 960)
+    uintptr_t f_3d0;
+    XI_PAD(3d4, 516)
+    uintptr_t f_5d8;
+    uintptr_t f_5dc;
+    XI_PAD(5e0, 436)
+};
+struct o_10107660_0 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 960)
+    uintptr_t f_3d0;
+    XI_PAD(3d4, 516)
+    uintptr_t f_5d8;
+    uintptr_t f_5dc;
+    XI_PAD(5e0, 436)
+};
 struct o_10107670_0 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
+    XI_PAD(10, 960)
+    uintptr_t f_3d0;
+    XI_PAD(3d4, 516)
+    uintptr_t f_5d8;
+    uintptr_t f_5dc;
+    XI_PAD(5e0, 436)
 };
 struct o_101076e0_0 {
     uint32_t f_0;
@@ -26263,7 +26183,7 @@ struct o_101080a0_0 {
     uintptr_t f_60;
     uintptr_t f_64;
 };
-struct o_n9429 {
+struct o_n9487 {
     uintptr_t f_0;
     uint16_t f_4;
     XI_PAD(6, 2)
@@ -26285,22 +26205,22 @@ struct o_n9429 {
     XI_PAD(44, 4)
 };
 struct o_10108350_0 {
-    struct o_n9429 a_0[1];
+    struct o_n9487 a_0[1];
 };
-struct o_10108350_v25 {
+struct o_10108350_v26 {
     uint32_t f_0;
-    struct o_n7347 *f_4;
+    struct o_n7373 *f_4;
     uint32_t f_8;
     uint32_t f_c;
     uint16_t f_10;
     XI_PAD(12, 2)
 };
-struct o_n9451 {
-    struct o_10108350_v25 a_0[1];
+struct o_n9506 {
+    struct o_10108350_v26 a_0[1];
     XI_PAD(14, 4)
 };
-struct o_10108350_v19 {
-    struct o_n9451 a_0[1];
+struct o_10108350_v20 {
+    struct o_n9506 a_0[1];
 };
 struct o_10108460_3 {
     XI_PAD(0, 4)
@@ -26324,7 +26244,7 @@ struct o_101086c0_0 {
 };
 struct o_101088c0_1 {
     uintptr_t f_0;
-    struct o_101088c0_2 *f_4;
+    uintptr_t f_4;
     uint16_t f_8;
 };
 struct o_101088c0_2 {
@@ -26337,7 +26257,7 @@ struct o_101088c0_t3 {
     struct o_101088c0_2 *f_4;
     XI_PAD(8, 2)
 };
-struct o_101088c0_v55 {
+struct o_101088c0_v56 {
     uintptr_t f_0;
     uintptr_t f_4;
     uint16_t f_8;
@@ -26368,20 +26288,20 @@ struct o_101093f0_v1 {
     uintptr_t f_4;
 };
 struct o_101095d0_3 {
-    struct o_n7254 *a_0[1];
+    struct o_n7278 *a_0[1];
     struct o_101095d0_v4 *f_4;
 };
 struct o_101095d0_v4 {
     uintptr_t f_0;
-    uintptr_t **f_4;
+    struct o_n7280 *f_4;
 };
 struct o_10109700_4 {
     XI_PAD(0, 4)
-    struct o_n9274 *f_4;
+    struct o_n9326 *f_4;
 };
 struct o_10109700_7 {
     XI_PAD(0, 4)
-    struct o_1000f790_v127 *f_4;
+    struct o_1000be50_v51 *f_4;
 };
 struct o_10109730_0 {
     XI_PAD(0, 4)
@@ -26389,14 +26309,14 @@ struct o_10109730_0 {
 };
 struct o_10109730_v0 {
     XI_PAD(0, 4)
-    struct o_10065250_v108 *f_4;
+    struct o_10065250_v113 *f_4;
 };
 struct o_10109880_0 {
     XI_PAD(0, 4)
     uintptr_t f_4;
 };
 struct o_10109e50_0 {
-    struct o_n7254 *a_0[1];
+    struct o_n7278 *a_0[1];
     struct o_10109e50_v1 *f_4;
 };
 struct o_10109e50_v1 {
@@ -26405,7 +26325,7 @@ struct o_10109e50_v1 {
     uintptr_t f_4;
 };
 struct o_1010a030_0 {
-    struct o_n7254 *a_0[1];
+    struct o_n7278 *a_0[1];
     uintptr_t f_4;
 };
 struct o_1010a270_0 {
@@ -26424,12 +26344,15 @@ struct o_1010a270_0 {
     uintptr_t f_40;
     XI_PAD(44, 28)
     uintptr_t f_60;
-    XI_PAD(64, 1960)
+    XI_PAD(64, 1952)
+    uintptr_t f_804;
+    XI_PAD(808, 4)
     uint32_t **f_80c;
-    XI_PAD(810, 216)
+    uintptr_t f_810;
+    XI_PAD(814, 212)
     uintptr_t f_8e8;
     uintptr_t f_8ec;
-    struct o_n7879 *f_8f0;
+    struct o_n7425 *f_8f0;
 };
 struct o_1010a290_0 {
     uintptr_t f_0;
@@ -26447,22 +26370,25 @@ struct o_1010a290_0 {
     uintptr_t f_40;
     XI_PAD(44, 28)
     uintptr_t f_60;
-    XI_PAD(64, 1960)
+    XI_PAD(64, 1952)
+    uintptr_t f_804;
+    XI_PAD(808, 4)
     uint32_t **f_80c;
-    XI_PAD(810, 216)
+    uintptr_t f_810;
+    XI_PAD(814, 212)
     uintptr_t f_8e8;
     uintptr_t f_8ec;
-    struct o_n7879 *f_8f0;
+    struct o_n7425 *f_8f0;
 };
 struct o_1010c8b0_v4 {
-    struct o_n7254 *a_0[2];
+    struct o_n7278 *a_0[2];
 };
 struct o_1010a290_4 {
     uintptr_t f_0;
     XI_PAD(4, 2136)
     struct o_1010c8b0_v4 a_85c[16];
     XI_PAD(8dc, 4)
-    struct o_n7254 *a_8e0[2];
+    struct o_n7278 *a_8e0[2];
 };
 struct o_1010a470_0 {
     XI_PAD(0, 2280)
@@ -26474,26 +26400,43 @@ struct o_1010a4a0_0 {
     XI_PAD(0, 2280)
     uint32_t f_8e8;
     XI_PAD(8ec, 4)
-    struct o_n8579 *f_8f0;
+    struct o_n8626 *f_8f0;
 };
 struct o_1010a4d0_0 {
     uintptr_t f_0;
-    XI_PAD(4, 2048)
+    uintptr_t f_4;
+    XI_PAD(8, 8)
+    uintptr_t f_10;
+    uintptr_t f_14;
+    uintptr_t f_18;
+    XI_PAD(1c, 4)
+    uintptr_t f_20;
+    XI_PAD(24, 16)
+    uintptr_t f_34;
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    XI_PAD(44, 28)
+    uintptr_t f_60;
+    XI_PAD(64, 1952)
     uintptr_t f_804;
     XI_PAD(808, 4)
     uintptr_t f_80c;
     uintptr_t f_810;
-    XI_PAD(814, 220)
+    XI_PAD(814, 212)
+    uintptr_t f_8e8;
+    uintptr_t f_8ec;
     uintptr_t f_8f0;
 };
 struct o_1010a4d0_v3 {
     struct o_1005e140_0 *f_0;
-    XI_PAD(4, 16)
-    struct o_10220cf0_r *f_14;
+    uintptr_t f_4;
+    XI_PAD(8, 12)
+    struct o_n7217 *f_14;
 };
 struct o_1010a4f0_0 {
     XI_PAD(0, 2288)
-    struct o_n8579 *f_8f0;
+    struct o_n8626 *f_8f0;
 };
 struct o_1010a510_0 {
     XI_PAD(0, 2288)
@@ -26517,7 +26460,7 @@ struct o_1010a640_6 {
 };
 struct o_1010a6e0_2 {
     XI_PAD(0, 32)
-    struct o_n7254 *a_20[1];
+    struct o_n7278 *a_20[1];
 };
 struct o_1010a780_0 {
     uint32_t f_0;
@@ -26543,7 +26486,7 @@ struct o_1010b130_0 {
     void *f_50;
     uintptr_t f_54;
     XI_PAD(58, 8)
-    struct o_n7141 *f_60;
+    struct o_n7159 *f_60;
     uintptr_t f_64;
     uintptr_t f_68;
 };
@@ -26559,12 +26502,12 @@ struct o_1010b690_0 {
     XI_PAD(24, 16)
     uintptr_t f_34;
     uintptr_t f_38;
-    struct o_n7140 *f_3c;
+    struct o_n7158 *f_3c;
 };
 struct o_1010b690_v0 {
-    struct o_n7139 *f_0;
+    struct o_n7157 *f_0;
     uintptr_t f_4;
-    struct o_n7140 *f_8;
+    struct o_n7158 *f_8;
 };
 struct o_1010b6d0_0 {
     uintptr_t f_0;
@@ -26578,7 +26521,7 @@ struct o_1010b6d0_0 {
     XI_PAD(24, 16)
     uintptr_t f_34;
     uintptr_t f_38;
-    struct o_n7140 *f_3c;
+    struct o_n7158 *f_3c;
     uintptr_t f_40;
     XI_PAD(44, 28)
     struct o_1010b6d0_v36 *f_60;
@@ -26598,9 +26541,9 @@ struct o_1010b6d0_v1 {
 };
 struct o_1010b6d0_v13 {
     XI_PAD(0, 12)
-    uint32_t f_c;
+    uintptr_t f_c;
     XI_PAD(10, 4)
-    uint32_t f_14;
+    uintptr_t f_14;
 };
 struct o_1010b6d0_v36 {
     struct o_1010b6d0_v13 *f_0;
@@ -26611,14 +26554,14 @@ struct o_1010b750_t3 {
     uint32_t *f_0;
     XI_PAD(4, 4)
 };
-struct o_1010b750_v29 {
+struct o_1010b750_v31 {
     uint32_t *f_0;
     uint32_t f_4;
 };
 struct o_1010ba90_0 {
     XI_PAD(0, 4)
     uintptr_t f_4;
-    struct o_1002c800_v8 *f_8;
+    struct o_1002c800_v10 *f_8;
 };
 struct o_1010ba90_1 {
     XI_PAD(0, 4)
@@ -26652,7 +26595,7 @@ struct o_1010c8b0_0 {
     struct o_1010c8b0_v4 a_85c[16];
     XI_PAD(8dc, 2)
     uint16_t f_8de;
-    struct o_n7254 *a_8e0[2];
+    struct o_n7278 *a_8e0[2];
 };
 struct o_1010c950_0 {
     uintptr_t f_0;
@@ -26670,9 +26613,11 @@ struct o_1010c950_0 {
     uintptr_t f_40;
     XI_PAD(44, 28)
     uintptr_t f_60;
-    XI_PAD(64, 1960)
+    XI_PAD(64, 1952)
+    uintptr_t f_804;
+    XI_PAD(808, 4)
     uint32_t **f_80c;
-    uint32_t f_810;
+    uintptr_t f_810;
     uint32_t f_814;
     uint16_t f_818;
 };
@@ -26680,20 +26625,20 @@ struct o_1010d220_0 {
     XI_PAD(0, 42)
     uint16_t f_2a;
     XI_PAD(2c, 8)
-    struct o_n7316 *f_34;
+    struct o_n7344 *f_34;
     XI_PAD(38, 12)
     uint16_t f_44;
 };
 struct o_1010d220_v3 {
-    struct o_n7315 *f_0;
+    struct o_n7343 *f_0;
     XI_PAD(4, 4)
-    struct o_n7316 *f_8;
+    struct o_n7344 *f_8;
 };
 struct o_1010d250_0 {
     XI_PAD(0, 42)
     uint16_t f_2a;
     XI_PAD(2c, 8)
-    struct o_n7410 *f_34;
+    struct o_n7440 *f_34;
     XI_PAD(38, 12)
     uint16_t f_44;
     uint16_t f_46;
@@ -26702,7 +26647,7 @@ struct o_1010d250_0 {
 struct o_1010d250_v3 {
     struct o_1010d250_v5 *f_0;
     XI_PAD(4, 4)
-    struct o_n7410 *f_8;
+    struct o_n7440 *f_8;
 };
 struct o_1010d250_v5 {
     uint8_t f_0;
@@ -26717,7 +26662,7 @@ struct o_1010d2b0_0 {
     XI_PAD(29, 1)
     uint16_t f_2a;
     XI_PAD(2c, 8)
-    struct o_n8584 *f_34;
+    struct o_n8631 *f_34;
     XI_PAD(38, 12)
     uint16_t f_44;
 };
@@ -26727,7 +26672,7 @@ struct o_1010d2b0_v0 {
     struct o_1010d2b0_v4 *f_8;
 };
 struct o_1010d2b0_v12 {
-    struct o_n7413 *f_0;
+    struct o_n7444 *f_0;
     struct o_1006baf0_1 *f_4;
     struct o_1010d2b0_v37 *f_8;
 };
@@ -26737,12 +26682,12 @@ struct o_1010d2b0_v33 {
     struct o_1010d2b0_v37 *f_8;
 };
 struct o_1010d2b0_v37 {
-    struct o_n7413 *f_0;
+    struct o_n7444 *f_0;
     struct o_1006baf0_1 *f_4;
     struct o_1010d2b0_v37 *f_8;
 };
 struct o_1010d2b0_v4 {
-    struct o_n7413 *f_0;
+    struct o_n7444 *f_0;
     struct o_1006baf0_1 *f_4;
     struct o_1010d2b0_v4 *f_8;
 };
@@ -26796,35 +26741,35 @@ struct o_1010e1d0_0 {
     struct o_1010e1d0_v11 *f_8;
 };
 struct o_1010e1d0_v11 {
-    XI_PAD(0, 4)
+    uintptr_t f_0;
     struct o_1010ba90_v2 *f_4;
 };
 struct o_1010e1d0_v3 {
-    uint32_t f_0;
+    uintptr_t f_0;
     uintptr_t f_4;
-    struct o_1002c800_v8 *f_8;
+    struct o_10019030_0 *f_8;
 };
 struct o_1010f270_0 {
     XI_PAD(0, 52)
-    struct o_1010f270_v66 *f_34;
+    struct o_1010f270_v67 *f_34;
 };
-struct o_1010f270_v19 {
-    struct o_n7662 *f_0;
+struct o_1010f270_v20 {
+    struct o_n7718 *f_0;
     uint32_t f_4;
-    struct o_1010f270_v66 *f_8;
+    struct o_1010f270_v67 *f_8;
 };
-struct o_1010f270_v38 {
+struct o_1010f270_v39 {
     uintptr_t f_0;
-    struct o_1000f790_v127 *f_4;
+    struct o_1000be50_v51 *f_4;
 };
-struct o_1010f270_v66 {
-    struct o_n7662 *f_0;
+struct o_1010f270_v67 {
+    struct o_n7718 *f_0;
     XI_PAD(4, 4)
-    struct o_1010f270_v66 *f_8;
+    struct o_1010f270_v67 *f_8;
 };
 struct o_1010f300_0 {
     XI_PAD(0, 52)
-    struct o_1010f270_v66 *f_34;
+    struct o_1010f270_v67 *f_34;
 };
 struct o_1010f350_0 {
     struct o_1010f350_2 *f_0;
@@ -26837,7 +26782,7 @@ struct o_1010f350_0 {
 };
 struct o_1010f350_2 {
     XI_PAD(0, 52)
-    struct o_n7424 *f_34;
+    struct o_n7454 *f_34;
     XI_PAD(38, 14)
 };
 struct o_1010f520_0 {
@@ -26912,9 +26857,9 @@ struct o_1010f680_0 {
     uintptr_t f_8;
 };
 struct o_1010f680_v0 {
-    struct o_n7781 *f_0;
+    struct o_n7842 *f_0;
     uint32_t f_4;
-    struct o_n7524 *f_8;
+    struct o_n7563 *f_8;
 };
 struct o_1010f910_v141 {
     void *f_0;
@@ -26937,14 +26882,14 @@ struct o_1010f910_v204 {
     uint32_t f_14;
     uintptr_t f_18;
 };
-struct o_n9395 {
+struct o_n9452 {
     uint16_t f_0;
     uint16_t f_2;
     uintptr_t f_4;
 };
 struct o_1010fbd0_0 {
     XI_PAD(0, 32)
-    struct o_n9395 a_20[8];
+    struct o_n9452 a_20[8];
     uint16_t f_60;
     union {
         uint16_t f_62_2;
@@ -26972,7 +26917,8 @@ struct o_10110140_0 {
 };
 struct o_10110a70_0 {
     uintptr_t f_0;
-    XI_PAD(4, 16)
+    uintptr_t f_4;
+    XI_PAD(8, 12)
     uintptr_t f_14;
     XI_PAD(18, 28)
     uintptr_t f_34;
@@ -26984,8 +26930,9 @@ struct o_10110a70_0 {
 struct o_10110a70_2 {
     XI_PAD(0, 8)
     uint32_t f_8;
-    XI_PAD(c, 8)
-    uint32_t f_14;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
 };
 struct o_10110ac0_0 {
     XI_PAD(0, 12)
@@ -27000,12 +26947,12 @@ struct o_10110ac0_v0 {
 };
 struct o_10110b00_0 {
     XI_PAD(0, 12)
-    struct o_n7254 *a_c[18];
-    struct o_100493f0_v7 *f_54;
+    struct o_n7278 *a_c[18];
+    struct o_100255c0_1 *f_54;
 };
 struct o_10110b10_0 {
     XI_PAD(0, 12)
-    struct o_n7254 *a_c[18];
+    struct o_n7278 *a_c[18];
     uintptr_t f_54;
 };
 struct o_10110b50_0 {
@@ -27017,8 +26964,8 @@ struct o_10110b50_0 {
 struct o_10110bf0_0 {
     XI_PAD(0, 8)
     uint32_t f_8;
-    struct o_n7254 *a_c[1];
-    struct o_n7864 *f_10;
+    struct o_n7278 *a_c[1];
+    struct o_n7924 *f_10;
     uint8_t f_14;
 };
 struct o_10110bf0_1 {
@@ -27038,9 +26985,9 @@ struct o_10111450_0 {
     uintptr_t f_20;
     XI_PAD(24, 16)
     uintptr_t f_34;
-    struct o_n7139 *f_38;
-    struct o_101114d0_v35 *f_3c;
-    struct o_n7140 *f_40;
+    struct o_n7157 *f_38;
+    struct o_101114d0_v38 *f_3c;
+    struct o_n7158 *f_40;
 };
 struct o_10111450_1 {
     XI_PAD(0, 4)
@@ -27063,9 +27010,9 @@ struct o_101114d0_0 {
     uint16_t f_2a;
     XI_PAD(2c, 8)
     uintptr_t f_34;
-    struct o_n7139 *f_38;
-    struct o_101114d0_v35 *f_3c;
-    struct o_n7140 *f_40;
+    struct o_n7157 *f_38;
+    struct o_101114d0_v38 *f_3c;
+    struct o_n7158 *f_40;
 };
 struct o_101114d0_t3 {
     uintptr_t f_0;
@@ -27075,20 +27022,20 @@ struct o_101114d0_t3 {
     uintptr_t f_64;
     uintptr_t f_68;
 };
-struct o_101114d0_v27 {
-    struct o_n7139 *f_0;
+struct o_101114d0_v29 {
+    struct o_n7157 *f_0;
     uintptr_t f_4;
     struct o_1010b690_v0 *f_8;
 };
-struct o_101114d0_v33 {
-    struct o_n7139 *f_0;
+struct o_101114d0_v36 {
+    struct o_n7157 *f_0;
     uintptr_t f_4;
     struct o_1010b690_v0 *f_8;
 };
-struct o_101114d0_v35 {
-    struct o_n7139 *f_0;
+struct o_101114d0_v38 {
+    struct o_n7157 *f_0;
     uintptr_t f_4;
-    struct o_n7140 *f_8;
+    struct o_n7158 *f_8;
 };
 struct o_10111580_0 {
     XI_PAD(0, 52)
@@ -27096,15 +27043,16 @@ struct o_10111580_0 {
 };
 struct o_101115b0_0 {
     uintptr_t f_0;
-    XI_PAD(4, 16)
+    uintptr_t f_4;
+    XI_PAD(8, 12)
     uintptr_t f_14;
     XI_PAD(18, 28)
-    struct o_n7214 *f_34;
+    struct o_n7237 *f_34;
 };
 struct o_101115b0_v0 {
-    struct o_n7213 *f_0;
+    struct o_n7236 *f_0;
     uint32_t f_4;
-    struct o_n7214 *f_8;
+    struct o_n7237 *f_8;
 };
 struct o_101115e0_0 {
     uintptr_t f_0;
@@ -27116,9 +27064,9 @@ struct o_101115e0_0 {
 };
 struct o_101115e0_2 {
     XI_PAD(0, 12)
-    uint32_t f_c;
+    uintptr_t f_c;
     uint32_t f_10;
-    XI_PAD(14, 4)
+    uintptr_t f_14;
 };
 struct o_10111620_0 {
     XI_PAD(0, 100)
@@ -27127,12 +27075,12 @@ struct o_10111620_0 {
 };
 struct o_101116b0_0 {
     XI_PAD(0, 84)
-    struct o_n7691 *f_54;
+    struct o_n7747 *f_54;
 };
 struct o_101116b0_v0 {
     uintptr_t f_0;
     uint32_t f_4;
-    struct o_n7691 *f_8;
+    struct o_n7747 *f_8;
 };
 struct o_101116b0_v5 {
     XI_PAD(0, 12)
@@ -27156,10 +27104,10 @@ struct o_101117c0_0 {
     XI_PAD(1c, 4)
     uintptr_t f_20;
     XI_PAD(24, 16)
-    struct o_n7348 *f_34;
-    struct o_n7139 *f_38;
-    struct o_101114d0_v35 *f_3c;
-    struct o_n7140 *f_40;
+    struct o_n7374 *f_34;
+    struct o_n7157 *f_38;
+    struct o_101114d0_v38 *f_3c;
+    struct o_n7158 *f_40;
 };
 struct o_10111b10_0 {
     uintptr_t f_0;
@@ -27169,12 +27117,12 @@ struct o_10111b10_0 {
     uintptr_t f_14;
     uintptr_t f_18;
     XI_PAD(1c, 4)
-    struct o_n7880 *f_20;
+    struct o_n7940 *f_20;
     XI_PAD(24, 16)
-    struct o_n7460 *f_34;
-    struct o_n7139 *f_38;
-    struct o_101114d0_v35 *f_3c;
-    struct o_n7140 *f_40;
+    struct o_n7495 *f_34;
+    struct o_n7157 *f_38;
+    struct o_101114d0_v38 *f_3c;
+    struct o_n7158 *f_40;
 };
 struct o_10111b20_0 {
     uintptr_t f_0;
@@ -27184,12 +27132,12 @@ struct o_10111b20_0 {
     uintptr_t f_14;
     uintptr_t f_18;
     XI_PAD(1c, 4)
-    struct o_n7880 *f_20;
+    struct o_n7940 *f_20;
     XI_PAD(24, 16)
-    struct o_n7460 *f_34;
-    struct o_n7139 *f_38;
-    struct o_101114d0_v35 *f_3c;
-    struct o_n7140 *f_40;
+    struct o_n7495 *f_34;
+    struct o_n7157 *f_38;
+    struct o_101114d0_v38 *f_3c;
+    struct o_n7158 *f_40;
 };
 struct o_10112150_0 {
     uintptr_t f_0;
@@ -27218,8 +27166,8 @@ struct o_101122c0_2 {
 };
 struct o_101122c0_v6 {
     uintptr_t f_0;
-    struct o_n7400 *f_4;
-    struct o_n7400 *f_8;
+    struct o_n7429 *f_4;
+    struct o_n7429 *f_8;
 };
 struct o_10112420_0 {
     uintptr_t f_0;
@@ -27231,9 +27179,9 @@ struct o_10112420_0 {
     uintptr_t f_10;
 };
 struct o_10112420_v1 {
-    struct o_n7613 *f_0;
-    struct o_n7400 *f_4;
-    struct o_n7400 *f_8;
+    struct o_n7661 *f_0;
+    struct o_n7429 *f_4;
+    struct o_n7429 *f_8;
 };
 struct o_10112440_0 {
     uintptr_t f_0;
@@ -27246,7 +27194,7 @@ struct o_10112440_0 {
 };
 struct o_10112440_v1 {
     uintptr_t f_0;
-    struct o_n7400 *f_4;
+    struct o_n7429 *f_4;
     uintptr_t f_8;
 };
 struct o_10112470_0 {
@@ -27261,7 +27209,7 @@ struct o_10112470_0 {
 struct o_10112470_v1 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_n7400 *f_8;
+    struct o_n7429 *f_8;
 };
 struct o_101124b0_0 {
     uintptr_t f_0;
@@ -27273,12 +27221,12 @@ struct o_101124b0_0 {
     struct o_101124b0_v0 *f_10;
 };
 struct o_101124b0_v0 {
-    struct o_n7613 *f_0;
-    struct o_n7400 *f_4;
-    struct o_n7400 *f_8;
+    struct o_n7661 *f_0;
+    struct o_n7429 *f_4;
+    struct o_n7429 *f_8;
 };
 struct o_101124b0_v1 {
-    struct o_n7613 *f_0;
+    struct o_n7661 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
 };
@@ -27298,12 +27246,15 @@ struct o_10112b90_0 {
     uintptr_t f_40;
     XI_PAD(44, 28)
     uintptr_t f_60;
-    XI_PAD(64, 1960)
+    XI_PAD(64, 1952)
+    uintptr_t f_804;
+    XI_PAD(808, 4)
     uint32_t **f_80c;
-    XI_PAD(810, 216)
+    uintptr_t f_810;
+    XI_PAD(814, 212)
     uintptr_t f_8e8;
     uintptr_t f_8ec;
-    struct o_n7879 *f_8f0;
+    struct o_n7425 *f_8f0;
     uintptr_t f_8f4;
     uintptr_t f_8f8;
     void *f_8fc;
@@ -27325,12 +27276,15 @@ struct o_10112bd0_0 {
     uintptr_t f_40;
     XI_PAD(44, 28)
     uintptr_t f_60;
-    XI_PAD(64, 1960)
+    XI_PAD(64, 1952)
+    uintptr_t f_804;
+    XI_PAD(808, 4)
     uint32_t **f_80c;
-    XI_PAD(810, 216)
+    uintptr_t f_810;
+    XI_PAD(814, 212)
     uintptr_t f_8e8;
     uintptr_t f_8ec;
-    struct o_n7879 *f_8f0;
+    struct o_n7425 *f_8f0;
     uintptr_t f_8f4;
     uintptr_t f_8f8;
     void *f_8fc;
@@ -27352,9 +27306,12 @@ struct o_10112c20_0 {
     uintptr_t f_40;
     XI_PAD(44, 28)
     uintptr_t f_60;
-    XI_PAD(64, 1960)
+    XI_PAD(64, 1952)
+    uintptr_t f_804;
+    XI_PAD(808, 4)
     uintptr_t f_80c;
-    XI_PAD(810, 216)
+    uintptr_t f_810;
+    XI_PAD(814, 212)
     uintptr_t f_8e8;
     uintptr_t f_8ec;
     uintptr_t f_8f0;
@@ -27379,9 +27336,12 @@ struct o_10112c90_0 {
     uintptr_t f_40;
     XI_PAD(44, 28)
     uintptr_t f_60;
-    XI_PAD(64, 1960)
+    XI_PAD(64, 1952)
+    uintptr_t f_804;
+    XI_PAD(808, 4)
     uintptr_t f_80c;
-    XI_PAD(810, 216)
+    uintptr_t f_810;
+    XI_PAD(814, 212)
     uintptr_t f_8e8;
     uintptr_t f_8ec;
     uintptr_t f_8f0;
@@ -27405,9 +27365,12 @@ struct o_10112fa0_0 {
     uintptr_t f_40;
     XI_PAD(44, 28)
     uintptr_t f_60;
-    XI_PAD(64, 1960)
+    XI_PAD(64, 1952)
+    uintptr_t f_804;
+    XI_PAD(808, 4)
     uintptr_t f_80c;
-    XI_PAD(810, 216)
+    uintptr_t f_810;
+    XI_PAD(814, 212)
     uintptr_t f_8e8;
     uintptr_t f_8ec;
     uintptr_t f_8f0;
@@ -27431,9 +27394,12 @@ struct o_10112fd0_0 {
     uintptr_t f_40;
     XI_PAD(44, 28)
     uintptr_t f_60;
-    XI_PAD(64, 1960)
+    XI_PAD(64, 1952)
+    uintptr_t f_804;
+    XI_PAD(808, 4)
     uintptr_t f_80c;
-    XI_PAD(810, 216)
+    uintptr_t f_810;
+    XI_PAD(814, 212)
     uintptr_t f_8e8;
     uintptr_t f_8ec;
     uintptr_t f_8f0;
@@ -27457,9 +27423,12 @@ struct o_10112fe0_0 {
     uintptr_t f_40;
     XI_PAD(44, 28)
     uintptr_t f_60;
-    XI_PAD(64, 1960)
+    XI_PAD(64, 1952)
+    uintptr_t f_804;
+    XI_PAD(808, 4)
     uintptr_t f_80c;
-    XI_PAD(810, 216)
+    uintptr_t f_810;
+    XI_PAD(814, 212)
     uintptr_t f_8e8;
     struct o_1006bba0_0 **f_8ec;
     uintptr_t f_8f0;
@@ -27486,9 +27455,12 @@ struct o_10113000_0 {
     uintptr_t f_40;
     XI_PAD(44, 28)
     uintptr_t f_60;
-    XI_PAD(64, 1960)
+    XI_PAD(64, 1952)
+    uintptr_t f_804;
+    XI_PAD(808, 4)
     uintptr_t f_80c;
-    XI_PAD(810, 216)
+    uintptr_t f_810;
+    XI_PAD(814, 212)
     uintptr_t f_8e8;
     struct o_1006bba0_0 **f_8ec;
     uintptr_t f_8f0;
@@ -27515,9 +27487,12 @@ struct o_10113090_0 {
     uintptr_t f_40;
     XI_PAD(44, 28)
     uintptr_t f_60;
-    XI_PAD(64, 1960)
+    XI_PAD(64, 1952)
+    uintptr_t f_804;
+    XI_PAD(808, 4)
     uintptr_t f_80c;
-    XI_PAD(810, 216)
+    uintptr_t f_810;
+    XI_PAD(814, 212)
     uintptr_t f_8e8;
     uintptr_t f_8ec;
     uintptr_t f_8f0;
@@ -27545,9 +27520,12 @@ struct o_101130c0_0 {
     uintptr_t f_40;
     XI_PAD(44, 28)
     uintptr_t f_60;
-    XI_PAD(64, 1960)
+    XI_PAD(64, 1952)
+    uintptr_t f_804;
+    XI_PAD(808, 4)
     uintptr_t f_80c;
-    XI_PAD(810, 216)
+    uintptr_t f_810;
+    XI_PAD(814, 212)
     uintptr_t f_8e8;
     uintptr_t f_8ec;
     uintptr_t f_8f0;
@@ -27558,11 +27536,21 @@ struct o_101130c0_0 {
     XI_PAD(904, 124)
     uintptr_t f_980;
 };
-struct o_101140e0_1 {
-    void *f_0;
-    XI_PAD(4, 260)
-    uint16_t f_108;
-    uint16_t f_10a;
+struct o_n9378 {
+    uintptr_t f_0;
+    uint32_t f_4;
+    uintptr_t f_8;
+    XI_PAD(c, 4)
+};
+struct o_n8647 {
+    XI_PAD(0, 4)
+    uintptr_t f_4;
+    XI_PAD(8, 24)
+};
+struct o_10114910_0 {
+    struct o_n9378 a_0[17];
+    struct o_100f91e0_0 *a_110[92];
+    struct o_n8647 a_280[1];
 };
 struct o_10115500_1 {
     uintptr_t f_0;
@@ -27575,13 +27563,13 @@ struct o_10115520_0 {
     XI_PAD(0, 192724)
     unsigned char p_2f0d4[131284];
     uint32_t f_4f1a8;
-    struct o_n8220 *f_4f1ac;
+    struct o_n8282 *f_4f1ac;
 };
 struct o_10115720_0 {
     XI_PAD(0, 192724)
     unsigned char p_2f0d4[131284];
     uint32_t f_4f1a8;
-    struct o_n8214 *f_4f1ac;
+    struct o_n8276 *f_4f1ac;
 };
 struct o_101157e0_0 {
     XI_PAD(0, 192724)
@@ -27610,7 +27598,7 @@ struct o_10115870_0 {
 struct o_101158a0_0 {
     XI_PAD(0, 324008)
     uint32_t f_4f1a8;
-    struct o_n8599 *f_4f1ac;
+    struct o_n8648 *f_4f1ac;
 };
 struct o_101158e0_0 {
     XI_PAD(0, 324008)
@@ -27626,7 +27614,7 @@ struct o_10115930_0 {
     uintptr_t f_3f138;
     XI_PAD(3f13c, 65644)
     uint32_t f_4f1a8;
-    struct o_10003710_v50 *f_4f1ac;
+    struct o_10003710_v53 *f_4f1ac;
 };
 struct o_101163a0_0 {
     XI_PAD(0, 192760)
@@ -27652,15 +27640,15 @@ struct o_101163f0_v0 {
 };
 struct o_10116420_0 {
     XI_PAD(0, 324012)
-    struct o_n8600 *f_4f1ac;
+    struct o_n8649 *f_4f1ac;
 };
 struct o_10116440_0 {
     XI_PAD(0, 324012)
-    struct o_n8601 *f_4f1ac;
+    struct o_n8650 *f_4f1ac;
 };
 struct o_10116460_0 {
     XI_PAD(0, 324012)
-    struct o_n8602 *f_4f1ac;
+    struct o_n8651 *f_4f1ac;
 };
 struct o_10116480_0 {
     XI_PAD(0, 324012)
@@ -27676,7 +27664,7 @@ struct o_101164b0_0 {
     XI_PAD(0, 258360)
     uintptr_t f_3f138;
     XI_PAD(3f13c, 65648)
-    struct o_n7266 *f_4f1ac;
+    struct o_n7291 *f_4f1ac;
 };
 struct o_101164d0_0 {
     XI_PAD(0, 324012)
@@ -27691,7 +27679,7 @@ struct o_101164d0_v3 {
 };
 struct o_10116500_0 {
     XI_PAD(0, 324012)
-    struct o_n8603 *f_4f1ac;
+    struct o_n8652 *f_4f1ac;
 };
 struct o_10116d10_0 {
     XI_PAD(0, 308)
@@ -27705,7 +27693,7 @@ struct o_10116d80_0 {
 };
 struct o_10117070_0 {
     uintptr_t f_0;
-    struct o_n8605 *f_4;
+    struct o_n8654 *f_4;
 };
 struct o_10117070_2 {
     uint16_t f_0;
@@ -27726,7 +27714,9 @@ struct o_10117510_0 {
     uint8_t f_5c;
 };
 struct o_10117ee0_0 {
-    XI_PAD(0, 110)
+    XI_PAD(0, 16)
+    uintptr_t f_10;
+    XI_PAD(14, 90)
     uint8_t f_6e;
     uint8_t f_6f;
     uint8_t f_70;
@@ -27803,7 +27793,7 @@ struct o_10118830_0 {
     uint16_t f_4c;
     uint16_t f_4e;
 };
-struct o_10118830_v12 {
+struct o_10118830_v13 {
     XI_PAD(0, 16)
     uint32_t f_10;
     uintptr_t f_14;
@@ -27815,8 +27805,28 @@ struct o_101188c0_0 {
     uintptr_t f_8;
     struct o_1000fe50_1 **f_c;
 };
+struct o_10118900_0 {
+    XI_PAD(0, 76)
+    uint16_t f_4c;
+    XI_PAD(4e, 16)
+    uint16_t f_5e;
+    XI_PAD(60, 3)
+    uint8_t f_63;
+};
+struct o_10118900_v12 {
+    XI_PAD(0, 16)
+    uint32_t f_10;
+    uintptr_t f_14;
+    XI_PAD(18, 18)
+    uint16_t f_2a;
+    uint16_t f_2c;
+    uint16_t f_2e;
+    uint16_t f_30;
+    XI_PAD(32, 8)
+    uint16_t f_3a;
+};
 struct o_101189e0_0 {
-    struct o_n8344 a_0[20];
+    struct o_n8401 a_0[20];
     XI_PAD(50, 2)
     uint16_t f_52;
     uint16_t f_54;
@@ -27864,7 +27874,7 @@ struct o_10118c10_1 {
     uintptr_t f_4;
 };
 struct o_10118c50_0 {
-    struct o_n8344 a_0[14];
+    struct o_n8401 a_0[14];
     XI_PAD(38, 2)
     uint16_t f_3a;
     uint16_t f_3c;
@@ -27876,7 +27886,7 @@ struct o_10118c50_1 {
     uint32_t f_4;
 };
 struct o_10118f10_0 {
-    struct o_n8344 a_0[19];
+    struct o_n8401 a_0[19];
     uint16_t f_4c;
 };
 struct o_10118f20_0 {
@@ -27887,15 +27897,51 @@ struct o_10118f30_0 {
     XI_PAD(0, 12)
     struct o_100030c0_v5 **f_c;
 };
+struct o_10118f30_v6 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    uintptr_t f_10;
+    uintptr_t f_14;
+    uintptr_t f_18;
+    uintptr_t f_1c;
+    uintptr_t f_20;
+    uintptr_t f_24;
+    uintptr_t f_28;
+    uintptr_t f_2c;
+    uintptr_t f_30;
+    uintptr_t f_34;
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    uintptr_t f_48;
+    uintptr_t f_4c;
+    uintptr_t f_50;
+    uintptr_t f_54;
+    uintptr_t f_58;
+    uintptr_t f_5c;
+    uintptr_t f_60;
+    uintptr_t f_64;
+    uintptr_t f_68;
+    uintptr_t f_6c;
+    uintptr_t f_70;
+    uintptr_t f_74;
+    uintptr_t f_78;
+    XI_PAD(7c, 388)
+};
 struct o_10118f40_0 {
-    struct o_n8344 a_0[3];
-    struct o_n7763 *f_c;
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    struct o_n7823 *f_c;
 };
 struct o_101190f0_0 {
     XI_PAD(0, 88)
     uint16_t f_58;
 };
-struct o_101192b0_v9 {
+struct o_101192b0_v10 {
     XI_PAD(0, 20)
     uintptr_t f_14;
     XI_PAD(18, 36)
@@ -28066,11 +28112,11 @@ struct o_10119e00_0 {
 };
 struct o_10119e20_0 {
     XI_PAD(0, 4)
-    struct o_n7155 ***f_4;
+    struct o_n7176 ***f_4;
     XI_PAD(8, 4)
     uintptr_t f_c;
     XI_PAD(10, 4)
-    struct o_n8610 *f_14;
+    struct o_n8659 *f_14;
     XI_PAD(18, 25)
 };
 struct o_10119e20_1 {
@@ -28089,7 +28135,7 @@ struct o_10119e30_1 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     XI_PAD(8, 4)
-    struct o_n7166 **f_c;
+    struct o_n7187 **f_c;
     XI_PAD(10, 8)
     uintptr_t f_18;
     XI_PAD(1c, 4)
@@ -28129,7 +28175,7 @@ struct o_1011a3b0_1 {
     uintptr_t f_80;
 };
 struct o_1011a400_0 {
-    struct o_n8344 a_0[22];
+    uintptr_t a_0[22];
     uint16_t f_58;
 };
 struct o_1011a560_0 {
@@ -28140,18 +28186,18 @@ struct o_1011a560_0 {
     uint8_t f_6d;
 };
 struct o_1011a710_0 {
-    struct o_n8344 a_0[16];
+    uintptr_t a_0[16];
     XI_PAD(40, 2)
     uint32_t f_42;
     uint32_t f_46;
 };
 struct o_1011a770_v7 {
     XI_PAD(0, 48)
-    struct o_n8612 **f_30;
+    struct o_n8661 **f_30;
 };
 struct o_1011a790_v7 {
     XI_PAD(0, 48)
-    struct o_100f5740_v41 **f_30;
+    struct o_100f5740_v42 **f_30;
 };
 struct o_1011a8d0_0 {
     XI_PAD(0, 136)
@@ -28183,6 +28229,10 @@ struct o_1011ad50_v8 {
     XI_PAD(1e, 4)
     uint16_t f_22;
     uint16_t f_24;
+};
+struct o_1011adb0_0 {
+    struct o_n8401 a_0[22];
+    uint16_t f_58;
 };
 struct o_1011adb0_v14 {
     XI_PAD(0, 20)
@@ -28260,7 +28310,7 @@ struct o_1011b2e0_0 {
 };
 struct o_1011b310_0 {
     XI_PAD(0, 8)
-    uintptr_t f_8;
+    struct o_10003710_t3 *f_8;
 };
 struct o_1011b360_0 {
     XI_PAD(0, 26)
@@ -28344,17 +28394,17 @@ struct o_1011bae0_0 {
     uintptr_t f_7c;
     uint8_t f_80;
 };
-struct o_1011bae0_v16 {
+struct o_1011bae0_v17 {
     struct o_10001cc0_1 *f_0;
     XI_PAD(4, 4)
-    struct o_1011bae0_v43 *f_8;
+    struct o_1011bae0_v44 *f_8;
 };
-struct o_1011bae0_v43 {
+struct o_1011bae0_v44 {
     XI_PAD(0, 64)
     void *f_40;
     void *f_44;
 };
-struct o_1011bae0_v56 {
+struct o_1011bae0_v57 {
     XI_PAD(0, 56)
     uintptr_t f_38;
     XI_PAD(3c, 4)
@@ -28442,6 +28492,23 @@ struct o_1011e270_0 {
     XI_PAD(24, 24)
     uint16_t f_3c;
 };
+struct o_1011e2a0_0 {
+    XI_PAD(0, 32)
+    struct o_1011e2a0_v6 **f_20;
+    XI_PAD(24, 24)
+    uint16_t f_3c;
+};
+struct o_1011e2a0_v6 {
+    struct o_n7113 *f_0;
+    XI_PAD(4, 4)
+    struct o_n7114 *f_8;
+    XI_PAD(c, 8)
+    uintptr_t f_14;
+    XI_PAD(18, 36)
+    struct o_n7098 *f_3c;
+    XI_PAD(40, 544)
+    struct o_n7094 *f_260;
+};
 struct o_1011e6d0_0 {
     XI_PAD(0, 8)
     uint16_t f_8;
@@ -28466,25 +28533,12 @@ struct o_1011e6d0_0 {
     float f_b8;
     float f_bc;
 };
-struct o_1011e6d0_v26 {
+struct o_1011e6d0_v27 {
     XI_PAD(0, 36)
     uint16_t f_24;
     uint16_t f_26;
 };
-struct o_1011e6d0_v37 {
-    struct o_n7100 *f_0;
-    XI_PAD(4, 4)
-    struct o_n7103 *f_8;
-    XI_PAD(c, 4)
-    struct o_n7102 *f_10;
-    struct o_n7101 *f_14;
-    XI_PAD(18, 36)
-    struct o_n7103 *f_3c;
-    XI_PAD(40, 544)
-    struct o_n7082 *f_260;
-    XI_PAD(264, 408)
-};
-struct o_n9389 {
+struct o_n9446 {
     float f_0;
 };
 struct o_1011e800_0 {
@@ -28495,11 +28549,11 @@ struct o_1011e800_0 {
     uint8_t f_30;
     XI_PAD(31, 1)
     unsigned char p_32[26];
-    struct o_1011e800_v86 *f_4c;
+    struct o_1011e800_v87 *f_4c;
     float f_50;
     float f_54;
     XI_PAD(58, 8)
-    struct o_n9389 a_60[24];
+    struct o_n9446 a_60[24];
     uint16_t f_c0;
     uint16_t f_c2;
     uint16_t f_c4;
@@ -28516,7 +28570,7 @@ struct o_1011e800_v25 {
     uintptr_t f_40;
     uintptr_t f_44;
 };
-struct o_1011e800_v86 {
+struct o_1011e800_v87 {
     XI_PAD(0, 56)
     uintptr_t f_38;
     XI_PAD(3c, 4)
@@ -28530,9 +28584,9 @@ struct o_1011f2d0_0 {
     uint8_t f_2f;
     uint8_t f_30;
     XI_PAD(31, 27)
-    struct o_1011e800_v86 *f_4c;
+    struct o_1011e800_v87 *f_4c;
     unsigned char p_50[16];
-    struct o_n9389 a_60[7];
+    struct o_n9446 a_60[7];
 };
 struct o_1011fa80_0 {
     XI_PAD(0, 4)
@@ -28546,6 +28600,10 @@ struct o_1011fa80_t3 {
     uint16_t f_c8;
     XI_PAD(ca, 2)
     uint16_t f_cc;
+};
+struct o_1011ff00_1 {
+    XI_PAD(0, 20)
+    uintptr_t f_14;
 };
 struct o_10120590_0 {
     uintptr_t f_0;
@@ -28561,7 +28619,7 @@ struct o_101207b0_0 {
     XI_PAD(0, 48)
     uintptr_t a_30[4];
 };
-struct o_n9442 {
+struct o_n9500 {
     union {
         uint32_t f_0_4;
         uint16_t f_0_2;
@@ -28576,18 +28634,18 @@ struct o_n9442 {
     uintptr_t f_12;
     XI_PAD(16, 10)
 };
-struct o_n9365 {
+struct o_n9425 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     XI_PAD(c, 20)
 };
-struct o_n9434 {
+struct o_n9492 {
     uint8_t f_0;
     XI_PAD(1, 21)
 };
 struct o_10123060_v1 {
-    struct o_n8344 a_0[30];
+    struct o_n8401 a_0[30];
     XI_PAD(78, 2)
     uint16_t f_7a;
     XI_PAD(7c, 24)
@@ -28603,30 +28661,28 @@ struct o_10123060_v1 {
     uint16_t f_112;
     XI_PAD(114, 96)
     uint8_t a_174[6];
-    struct o_n9442 a_17a[19];
+    struct o_n9500 a_17a[19];
     XI_PAD(3da, 26)
-    struct o_n9365 a_3f4[22];
+    struct o_n9425 a_3f4[22];
     XI_PAD(6b4, 16)
     uintptr_t f_6c4;
-    XI_PAD(6c8, 14)
-    struct o_n8344 a_6d6[4];
-    XI_PAD(6e6, 2)
-    struct o_n9434 a_6e8[39];
+    XI_PAD(6c8, 32)
+    struct o_n9492 a_6e8[39];
     XI_PAD(a42, 10)
     uint32_t f_a4c;
     uint8_t f_a50;
     uint8_t f_a51;
 };
-struct o_n9018 {
-    struct o_n8344 a_0[1];
+struct o_n9337 {
+    struct o_n8401 a_0[1];
 };
 struct o_10123060_v6 {
     struct o_101450c0_v28 *f_0;
     XI_PAD(4, 4)
-    struct o_n7469 *f_8;
+    struct o_n7504 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9018 a_18[9];
+    struct o_n9337 a_18[9];
 };
 struct o_10123650_v4 {
     uint8_t f_0;
@@ -28653,14 +28709,14 @@ struct o_10124590_v1 {
     XI_PAD(4, 60)
 };
 struct o_101245c0_0 {
-    struct o_n8344 a_0[41];
+    uintptr_t a_0[41];
     XI_PAD(a4, 2)
     uint16_t f_a6;
 };
 struct o_101249e0_0 {
-    struct o_n8344 a_0[26];
+    uintptr_t a_0[26];
 };
-struct o_n9359 {
+struct o_n9419 {
     uint32_t f_0;
     uint32_t f_4;
     XI_PAD(8, 4)
@@ -28670,14 +28726,14 @@ struct o_10125040_0 {
     uint32_t f_4;
     uint32_t f_8;
     XI_PAD(c, 16)
-    struct o_n9359 a_1c[3];
+    struct o_n9419 a_1c[3];
     uint8_t a_34[64];
     float f_74;
     XI_PAD(78, 16)
     uint8_t f_88;
 };
 struct o_101252c0_0 {
-    struct o_n8344 a_0[19];
+    uintptr_t a_0[19];
     XI_PAD(4c, 1)
     uint8_t f_4d;
 };
@@ -28765,7 +28821,7 @@ struct o_101263b0_v5 {
 struct o_10126410_0 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_10028850_v108 *f_8;
+    struct o_10028850_v109 *f_8;
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
@@ -28779,7 +28835,11 @@ struct o_10126410_1 {
     uint8_t f_14;
 };
 struct o_10126460_0 {
-    struct o_n8344 a_0[5];
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    uint32_t f_10;
 };
 struct o_10126480_0 {
     void *f_0;
@@ -28803,7 +28863,7 @@ struct o_10126480_v5 {
     uintptr_t f_10;
 };
 struct o_101264c0_0 {
-    struct o_1001b0f0_v29 *f_0;
+    struct o_1001b0f0_v30 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     struct o_101263b0_v2 *f_c;
@@ -28892,7 +28952,12 @@ struct o_10126820_v0 {
     uintptr_t f_828;
 };
 struct o_10126880_0 {
-    struct o_n8344 a_0[8];
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 12)
+    uintptr_t f_1c;
     uint8_t f_20;
 };
 struct o_101268a0_0 {
@@ -28902,7 +28967,7 @@ struct o_101268a0_0 {
     XI_PAD(21, 7)
     uintptr_t f_28;
     uintptr_t f_2c;
-    struct o_n8620 *f_30;
+    struct o_n8670 *f_30;
     XI_PAD(34, 1)
 };
 struct o_10126b60_0 {
@@ -28919,8 +28984,15 @@ struct o_10126b60_0 {
     uint32_t f_840;
 };
 struct o_10127190_0 {
-    XI_PAD(0, 409668)
-    uint32_t f_64044;
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    XI_PAD(c, 8)
+    uintptr_t f_14;
+    XI_PAD(18, 104)
+    uintptr_t f_80;
+    XI_PAD(84, 409536)
+    uintptr_t f_64044;
 };
 struct o_10127280_v4 {
     XI_PAD(0, 12)
@@ -28962,19 +29034,19 @@ struct o_10127ee0_0 {
 struct o_10127f00_0 {
     uint32_t a_0[31];
 };
-struct o_n7713 {
+struct o_n7773 {
     uint8_t f_0;
     XI_PAD(1, 119)
 };
 struct o_10127f60_0 {
-    struct o_n7713 a_0[1];
+    struct o_n7773 a_0[1];
 };
-struct o_n8410 {
+struct o_n8467 {
     uint32_t f_0;
     XI_PAD(4, 4)
 };
 struct o_10128c90_1 {
-    struct o_n8410 a_0[1];
+    struct o_n8467 a_0[1];
 };
 struct o_10129330_0 {
     struct x_menu_conf1 a_0[20];
@@ -29002,7 +29074,7 @@ struct o_10129390_0 {
 struct o_10129b40_v3 {
     struct o_100612b0_v22 *f_0;
     XI_PAD(4, 4)
-    struct o_n7509 *f_8;
+    struct o_n7547 *f_8;
     XI_PAD(c, 12)
     uintptr_t f_18;
     uintptr_t f_1c;
@@ -29083,6 +29155,49 @@ struct o_1012ad40_0 {
     uint16_t f_50;
     uint8_t f_52;
 };
+struct o_1012aed0_0 {
+    XI_PAD(0, 112)
+    struct o_1012aed0_v5 *f_70;
+};
+struct o_1012aed0_t3 {
+    XI_PAD(0, 112)
+    uint32_t f_70;
+};
+struct o_1012aed0_v5 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    uintptr_t f_10;
+    uintptr_t f_14;
+    uintptr_t f_18;
+    uintptr_t f_1c;
+    uintptr_t f_20;
+    uintptr_t f_24;
+    uintptr_t f_28;
+    uintptr_t f_2c;
+    uintptr_t f_30;
+    uintptr_t f_34;
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    uintptr_t f_48;
+    uintptr_t f_4c;
+    uintptr_t f_50;
+    uintptr_t f_54;
+    uintptr_t f_58;
+    uintptr_t f_5c;
+    uintptr_t f_60;
+    uintptr_t f_64;
+    uintptr_t f_68;
+    uintptr_t f_6c;
+    uintptr_t f_70;
+    uintptr_t f_74;
+    XI_PAD(78, 180)
+    uint32_t f_12c;
+    XI_PAD(130, 374)
+};
 struct o_1012b380_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
@@ -29100,7 +29215,8 @@ struct o_1012bef0_0 {
     XI_PAD(10, 4)
     uint32_t f_14;
     uint32_t f_18;
-    XI_PAD(1c, 8)
+    XI_PAD(1c, 4)
+    uintptr_t f_20;
 };
 struct o_1012c210_0 {
     uintptr_t f_0;
@@ -29129,7 +29245,7 @@ struct o_1012c280_v3 {
 struct o_1012c2d0_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n8248 *f_8;
+    struct o_n8309 *f_8;
     XI_PAD(c, 12)
     float f_18;
 };
@@ -29159,7 +29275,7 @@ struct o_1012c5c0_0 {
     uint32_t f_24;
 };
 struct o_1012c910_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_1012c280_v3 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
@@ -29184,8 +29300,8 @@ struct o_1012cad0_0 {
     uint8_t f_24;
 };
 struct o_1012d450_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7968 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n8025 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -29206,24 +29322,24 @@ struct o_1012dfa0_0 {
     uint8_t f_24;
 };
 struct o_1012e000_0 {
-    struct o_n8344 a_0[8];
+    struct o_n8401 a_0[8];
 };
 struct o_1012e0a0_v4 {
-    struct o_n8344 a_0[9];
+    struct o_n8401 a_0[9];
     uint8_t f_24;
     uint8_t f_25;
 };
 struct o_1012e5b0_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7594 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7641 *f_8;
     XI_PAD(c, 486)
 };
 struct o_1012eb40_0 {
-    struct o_n8344 a_0[109];
+    struct o_n8401 a_0[109];
     uint16_t f_1b4;
 };
 struct o_1012eba0_0 {
-    struct o_n8344 a_0[109];
+    struct o_n8401 a_0[109];
     uint16_t f_1b4;
     XI_PAD(1b6, 50)
     uintptr_t f_1e8;
@@ -29237,7 +29353,7 @@ struct o_1012ef60_0 {
     uint16_t f_1b4;
     uint16_t f_1b6;
 };
-struct o_n8622 {
+struct o_n8673 {
     uint8_t f_0;
     XI_PAD(1, 3)
     uint32_t f_4;
@@ -29251,7 +29367,7 @@ struct o_1012f380_0 {
     XI_PAD(0, 8)
     uintptr_t f_8;
     XI_PAD(c, 8)
-    struct o_n8622 a_14[8];
+    struct o_n8673 a_14[8];
     uint16_t f_1b4;
     XI_PAD(1b6, 16)
     unsigned char p_1c6[1];
@@ -29374,7 +29490,7 @@ struct o_10130be0_v0 {
     XI_PAD(34, 12)
     uintptr_t f_40;
     XI_PAD(44, 20)
-    struct o_n7571 *f_58;
+    struct o_n7616 *f_58;
     uintptr_t *f_5c;
     uintptr_t f_60;
     uintptr_t f_64;
@@ -29405,10 +29521,10 @@ struct o_10131640_0 {
     struct o_102684d0_v17 *f_0;
     XI_PAD(4, 28)
 };
-struct o_n9319 {
+struct o_n9375 {
     uintptr_t f_0;
 };
-struct o_n9452 {
+struct o_n9507 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -29419,12 +29535,12 @@ struct o_n9452 {
     uintptr_t f_1c;
 };
 struct o_10131ae0_0 {
-    struct o_n7484 *f_0;
+    struct o_n7521 *f_0;
     XI_PAD(4, 4)
-    struct o_1011a400_0 *f_8;
+    struct o_1011adb0_0 *f_8;
     XI_PAD(c, 40)
-    struct o_n9319 a_34[21];
-    struct o_n9452 a_88[11];
+    struct o_n9375 a_34[21];
+    struct o_n9507 a_88[11];
     XI_PAD(1e8, 4)
 };
 struct o_10131f10_0 {
@@ -29443,48 +29559,14 @@ struct o_10132180_0 {
     uint16_t *f_14d4;
 };
 struct o_101333c0_0 {
-    struct o_n7484 *f_0;
+    struct o_n7521 *f_0;
     XI_PAD(4, 4)
-    struct o_n7971 *f_8;
+    struct o_n8028 *f_8;
     XI_PAD(c, 40)
-    struct o_n9319 a_34[67];
+    struct o_n9375 a_34[67];
     uint8_t *f_140;
     uintptr_t f_144;
     XI_PAD(148, 12)
-};
-struct o_101339f0_v6 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    uintptr_t f_30;
-    uintptr_t f_34;
-    uintptr_t f_38;
-    uintptr_t f_3c;
-    uintptr_t f_40;
-    uintptr_t f_44;
-    uintptr_t f_48;
-    uintptr_t f_4c;
-    uintptr_t f_50;
-    uintptr_t f_54;
-    uintptr_t f_58;
-    uintptr_t f_5c;
-    uintptr_t f_60;
-    uintptr_t f_64;
-    uintptr_t f_68;
-    uintptr_t f_6c;
-    uintptr_t f_70;
-    uintptr_t f_74;
-    uintptr_t f_78;
-    XI_PAD(7c, 388)
 };
 struct o_10134d90_t3 {
     XI_PAD(0, 88)
@@ -29506,7 +29588,8 @@ struct o_10134ec0_0 {
     uint16_t f_2;
 };
 struct o_101352c0_0 {
-    struct o_n9452 a_0[1];
+    struct o_101db9e0_v12 *f_0;
+    XI_PAD(4, 28)
 };
 struct o_101356c0_1 {
     uintptr_t f_0;
@@ -29522,18 +29605,18 @@ struct o_101356c0_1 {
     uintptr_t f_60;
 };
 struct o_10135880_0 {
-    struct o_n7484 *f_0;
+    struct o_n7521 *f_0;
     XI_PAD(4, 4)
-    struct o_n7912 *f_8;
+    struct o_n7971 *f_8;
     XI_PAD(c, 40)
-    struct o_n9319 a_34[18];
+    struct o_n9375 a_34[18];
     XI_PAD(7c, 2)
 };
 struct o_10135e50_v2 {
     XI_PAD(0, 4)
 };
 struct o_10136500_0 {
-    struct o_n8344 a_0[24];
+    struct o_n8401 a_0[24];
     uint16_t f_60;
 };
 struct o_10136510_0 {
@@ -29552,7 +29635,7 @@ struct o_10136510_v2 {
 struct o_10136950_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7947 *f_8;
+    struct o_n8003 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     uintptr_t f_18;
@@ -29564,7 +29647,7 @@ struct o_10136950_0 {
     uintptr_t f_30;
     uintptr_t f_34;
     XI_PAD(38, 44)
-    struct o_n7948 *f_64;
+    struct o_n8004 *f_64;
     XI_PAD(68, 4)
 };
 struct o_10136bf0_1 {
@@ -29586,13 +29669,13 @@ struct o_10136bf0_1 {
     XI_PAD(54, 4)
     uintptr_t f_58;
     XI_PAD(5c, 8)
-    struct o_n8138 *f_64;
-    struct o_n8137 *f_68;
+    struct o_n8203 *f_64;
+    struct o_n8202 *f_68;
 };
 struct o_10136e20_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7938 *f_8;
+    struct o_n7995 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     uintptr_t f_18;
@@ -29609,13 +29692,13 @@ struct o_10136e20_0 {
     uintptr_t f_58;
     XI_PAD(5c, 8)
     uintptr_t f_64;
-    struct o_n7939 *f_68;
+    struct o_n7996 *f_68;
     XI_PAD(6c, 2)
 };
 struct o_10136fb0_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7509 *f_8;
+    struct o_n7547 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     uintptr_t f_18;
@@ -29674,8 +29757,8 @@ struct o_101375e0_0 {
     uint16_t f_14a;
 };
 struct o_10137630_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7965 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n8022 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -29704,15 +29787,15 @@ struct o_10138200_0 {
 };
 struct o_10138910_0 {
     XI_PAD(0, 104)
-    struct o_10067de0_1 a_68[1];
-    struct o_10067de0_1 a_6a[1];
+    struct o_10064440_0 a_68[1];
+    struct o_10064440_0 a_6a[1];
 };
 struct o_10138910_v1 {
     uint8_t f_0;
     XI_PAD(1, 1)
 };
 struct o_10138960_0 {
-    struct o_n8344 a_0[3];
+    struct o_n8401 a_0[3];
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -29752,8 +29835,8 @@ struct o_10139350_0 {
     uint16_t f_2c;
 };
 struct o_101398e0_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7950 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7988 *f_8;
     XI_PAD(c, 60)
 };
 struct o_10139a20_v3 {
@@ -29793,14 +29876,14 @@ struct o_10139cd0_v31 {
     uint8_t f_1;
     uint16_t f_2;
 };
-struct o_n8644 {
+struct o_n8695 {
     uint16_t f_0;
     uint8_t f_2;
     uint8_t f_3;
 };
 struct o_10139e30_0 {
     XI_PAD(0, 20)
-    struct o_n8644 a_14[10];
+    struct o_n8695 a_14[10];
     uint32_t f_3c;
     uint8_t f_40;
 };
@@ -29825,18 +29908,24 @@ struct o_10139ee0_0 {
 struct o_10139f40_0 {
     XI_PAD(0, 8)
     uint8_t f_8;
-    XI_PAD(9, 19)
-    uint32_t a_1c[1];
-    uint32_t a_20[1];
+    XI_PAD(9, 3)
+    uintptr_t f_c;
+    uintptr_t f_10;
+    XI_PAD(14, 8)
+    uintptr_t a_1c[1];
+    uintptr_t a_20[1];
 };
 struct o_10139f90_0 {
     XI_PAD(0, 12)
-    uint32_t f_c;
-    XI_PAD(10, 4)
+    uintptr_t f_c;
+    uintptr_t f_10;
     uint32_t f_14;
 };
 struct o_10139f90_3 {
-    XI_PAD(0, 28)
+    XI_PAD(0, 12)
+    uintptr_t f_c;
+    uintptr_t f_10;
+    XI_PAD(14, 8)
     uintptr_t a_1c[2];
 };
 struct o_10139fb0_0 {
@@ -29844,10 +29933,26 @@ struct o_10139fb0_0 {
     uint32_t a_1c[1];
     uint32_t a_20[1];
 };
+struct o_1013a030_0 {
+    XI_PAD(0, 12)
+    uintptr_t f_c;
+    uintptr_t f_10;
+    uint32_t f_14;
+};
+struct o_1013a070_0 {
+    XI_PAD(0, 12)
+    uintptr_t f_c;
+    uintptr_t f_10;
+    XI_PAD(14, 4)
+    uint8_t f_18;
+};
 struct o_1013a160_1 {
     XI_PAD(0, 8)
     uint8_t f_8;
-    XI_PAD(9, 19)
+    XI_PAD(9, 3)
+    uintptr_t f_c;
+    uintptr_t f_10;
+    XI_PAD(14, 8)
     uintptr_t a_1c[1];
     uint32_t a_20[1];
 };
@@ -29861,10 +29966,17 @@ struct o_1013a330_0 {
     uintptr_t f_54;
     XI_PAD(58, 16)
     struct o_100a29f0_2 *f_68;
-    XI_PAD(6c, 853)
+    XI_PAD(6c, 24)
+    uintptr_t f_84;
+    uintptr_t f_88;
+    uintptr_t f_8c;
+    XI_PAD(90, 817)
 };
 struct o_1013a330_v4 {
-    XI_PAD(0, 24)
+    XI_PAD(0, 12)
+    uintptr_t f_c;
+    uintptr_t f_10;
+    XI_PAD(14, 4)
     uint8_t f_18;
     XI_PAD(19, 3)
     uintptr_t a_1c[2];
@@ -29896,7 +30008,7 @@ struct o_1013a480_0 {
     uint16_t f_18;
     uint16_t f_1a;
     XI_PAD(1c, 8)
-    uint32_t f_24;
+    uintptr_t f_24;
     uintptr_t f_28;
     XI_PAD(2c, 4)
 };
@@ -29915,7 +30027,7 @@ struct o_1013a4f0_v0 {
     XI_PAD(42, 12)
 };
 struct o_1013a930_0 {
-    struct o_n8344 a_0[3];
+    struct o_n8401 a_0[3];
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -29929,7 +30041,7 @@ struct o_1013ac30_0 {
     unsigned char p_3a8[1];
 };
 struct o_1013bf40_0 {
-    struct o_n8344 a_0[9];
+    struct o_n8401 a_0[9];
     uint16_t f_24;
     uint8_t f_26;
     XI_PAD(27, 1)
@@ -29957,21 +30069,21 @@ struct o_1013bf40_0 {
     unsigned char p_383[1];
 };
 struct o_1013c130_0 {
-    struct o_n8344 a_0[7];
+    struct o_n8401 a_0[7];
 };
-struct o_n9361 {
+struct o_n9421 {
     uint8_t f_0;
     XI_PAD(1, 11)
 };
 struct o_1013c220_0 {
-    struct o_n8344 a_0[224];
+    struct o_n8401 a_0[224];
     uint8_t f_380;
     uint8_t f_381;
     uint8_t f_382;
-    struct o_n9361 a_383[1];
+    struct o_n9421 a_383[1];
 };
 struct o_1013cb30_0 {
-    struct o_n8344 a_0[224];
+    struct o_n8401 a_0[224];
     uint8_t f_380;
     XI_PAD(381, 2)
     struct o_10024410_9 a_383[1];
@@ -30009,7 +30121,7 @@ struct o_1013d5f0_0 {
     uint16_t f_350;
 };
 struct o_1013e560_0 {
-    struct o_n8344 a_0[211];
+    struct o_n8401 a_0[211];
     XI_PAD(34c, 2)
     uint32_t f_34e;
     uint32_t f_352;
@@ -30087,7 +30199,7 @@ struct o_1013f600_1 {
     unsigned char p_1a[1];
 };
 struct o_101408a0_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_1012aa30_3 *f_8;
     XI_PAD(c, 4)
     uint8_t f_10;
@@ -30180,38 +30292,6 @@ struct o_10141e90_v22 {
     XI_PAD(0, 5432)
     uint32_t f_1538;
 };
-struct o_10141ed0_v19 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    uintptr_t f_30;
-    uintptr_t f_34;
-    uintptr_t f_38;
-    uintptr_t f_3c;
-    uintptr_t f_40;
-    uintptr_t f_44;
-    uintptr_t f_48;
-    uintptr_t f_4c;
-    XI_PAD(50, 5224)
-    uintptr_t f_14b8;
-    XI_PAD(14bc, 52)
-    uintptr_t f_14f0;
-    uintptr_t f_14f4;
-    XI_PAD(14f8, 20)
-    uintptr_t f_150c;
-    XI_PAD(1510, 28)
-    uint16_t *f_152c;
-    XI_PAD(1530, 122)
-};
 struct o_10142280_v12 {
     struct o_100fca00_0 *f_0;
     XI_PAD(4, 28)
@@ -30288,7 +30368,7 @@ struct o_10142730_0 {
     XI_PAD(10, 4)
     uint32_t f_14;
 };
-struct o_n9352 {
+struct o_n9411 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -30299,8 +30379,8 @@ struct o_n9352 {
     uintptr_t f_1c;
 };
 struct o_10142740_v0 {
-    struct o_n8344 a_0[10];
-    struct o_n9352 a_28[10];
+    struct o_n8401 a_0[10];
+    struct o_n9411 a_28[10];
     XI_PAD(168, 1)
 };
 struct o_10142db0_0 {
@@ -30324,17 +30404,17 @@ struct o_101435f0_0 {
 };
 struct o_10143610_0 {
     XI_PAD(0, 8)
-    struct o_102450e0_v15 *f_8;
+    struct o_102450e0_v16 *f_8;
     XI_PAD(c, 8)
     uint8_t f_14;
 };
 struct o_10143a60_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_1012aa30_3 *f_8;
 };
 struct o_10143cb0_0 {
-    struct o_n8344 a_0[10];
-    struct o_n9352 a_28[1];
+    struct o_n8401 a_0[10];
+    struct o_n9411 a_28[1];
     XI_PAD(48, 27)
     uint8_t f_63;
 };
@@ -30377,20 +30457,20 @@ struct o_101443c0_0 {
 };
 struct o_10144480_0 {
     XI_PAD(0, 8)
-    struct o_n7520 *f_8;
+    struct o_n7558 *f_8;
     XI_PAD(c, 12)
     uint32_t f_18;
 };
 struct o_10144480_4 {
     XI_PAD(0, 8)
-    struct o_n7520 *f_8;
+    struct o_n7558 *f_8;
     XI_PAD(c, 12)
     uintptr_t f_18;
 };
 struct o_10144680_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7981 *f_8;
+    struct o_n8035 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -30423,7 +30503,7 @@ struct o_10144d40_0 {
     uint8_t f_23;
 };
 struct o_101450c0_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_102054a0_v13 *f_8;
     XI_PAD(c, 12)
 };
@@ -30446,18 +30526,18 @@ struct o_101450c0_v28 {
     XI_PAD(4, 24)
 };
 struct o_10145810_0 {
-    struct o_n8344 a_0[3];
+    struct o_n8401 a_0[3];
 };
 struct o_10145810_v2 {
     XI_PAD(0, 64)
     uint8_t f_40;
 };
 struct o_10145bc0_0 {
-    struct o_n8344 a_0[5];
+    struct o_n8401 a_0[5];
     uint32_t f_14;
 };
 struct o_10146150_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_1012aa30_3 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
@@ -30471,26 +30551,26 @@ struct o_10146150_0 {
     uint32_t f_144;
 };
 struct o_10146310_v4 {
-    struct o_n8344 a_0[7];
+    struct o_n8401 a_0[7];
     uint8_t f_1c;
     XI_PAD(1d, 2)
     uint8_t f_1f;
     XI_PAD(20, 2)
 };
 struct o_101469d0_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7898 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7957 *f_8;
     XI_PAD(c, 28)
 };
 struct o_10146c60_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7898 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7957 *f_8;
     XI_PAD(c, 28)
 };
 struct o_10146c60_v10 {
     uint32_t *f_0;
     XI_PAD(4, 4)
-    struct o_1012aa30_3 *f_8;
+    struct o_n7326 *f_8;
     XI_PAD(c, 16)
     uint8_t f_1c;
 };
@@ -30534,7 +30614,7 @@ struct o_10146c60_v169 {
 struct o_10146c60_v17 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7302 *f_8;
+    struct o_n7334 *f_8;
     XI_PAD(c, 9)
     uint8_t f_15;
     uint8_t f_16;
@@ -30563,7 +30643,7 @@ struct o_10146c60_v74 {
     XI_PAD(50, 2)
 };
 struct o_10146fb0_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_1012aa30_3 *f_8;
     XI_PAD(c, 4)
     uint8_t f_10;
@@ -30571,7 +30651,7 @@ struct o_10146fb0_0 {
     unsigned char p_14[1];
 };
 struct o_10147000_0 {
-    struct o_n8344 a_0[7];
+    struct o_n8401 a_0[7];
     XI_PAD(1c, 2)
     uint8_t f_1e;
     uint8_t f_1f;
@@ -30581,7 +30661,7 @@ struct o_10147000_0 {
 struct o_101475b0_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7959 *f_8;
+    struct o_n8016 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -30701,24 +30781,24 @@ struct o_1014a230_0 {
     uintptr_t f_50;
     XI_PAD(54, 6)
 };
-struct o_1014a460_v21 {
+struct o_1014a460_v22 {
     union {
         uint16_t f_0_2;
         uint8_t f_0_1;
     };
 };
-struct o_n9314 {
+struct o_n9369 {
     uint16_t f_0;
     XI_PAD(2, 4)
 };
-struct o_1014a460_v46 {
+struct o_1014a460_v47 {
     XI_PAD(0, 6)
-    struct o_n9314 a_6[1];
+    struct o_n9369 a_6[1];
 };
 struct o_1014a890_0 {
-    struct o_n7923 *f_0;
+    struct o_n7982 *f_0;
     XI_PAD(4, 4)
-    struct o_n7924 *f_8;
+    struct o_n7983 *f_8;
     XI_PAD(c, 36)
     uintptr_t f_30;
     XI_PAD(34, 4)
@@ -30768,8 +30848,8 @@ struct o_1014c340_0 {
     struct o_1012aa30_3 *f_8;
 };
 struct o_1014c800_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7956 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n8012 *f_8;
     XI_PAD(c, 28)
 };
 struct o_1014ca20_0 {
@@ -30778,7 +30858,7 @@ struct o_1014ca20_0 {
 };
 struct o_1014d4d0_0 {
     XI_PAD(0, 8)
-    struct o_n8668 *f_8;
+    struct o_n8719 *f_8;
     XI_PAD(c, 8)
     uint32_t f_14;
     uint32_t f_18;
@@ -30786,7 +30866,7 @@ struct o_1014d4d0_0 {
 };
 struct o_1014d590_0 {
     XI_PAD(0, 8)
-    struct o_n8668 *f_8;
+    struct o_n8719 *f_8;
     XI_PAD(c, 8)
     uint32_t f_14;
     uintptr_t f_18;
@@ -30799,10 +30879,10 @@ struct o_1014d8b0_0 {
     uint32_t f_14;
 };
 struct o_1014d8e0_0 {
-    struct o_n8344 a_0[7];
+    struct o_n8401 a_0[7];
 };
 struct o_1014d910_0 {
-    struct o_n8344 a_0[5];
+    struct o_n8401 a_0[5];
     uint32_t f_14;
     XI_PAD(18, 4)
     uintptr_t f_1c;
@@ -30924,7 +31004,7 @@ struct o_1014e020_v2 {
 struct o_1014ddc0_0 {
     struct o_10001cc0_1 *f_0;
     XI_PAD(4, 4)
-    struct o_n7930 *f_8;
+    struct o_n7988 *f_8;
     XI_PAD(c, 8)
     struct o_10126370_v4 *f_14;
     XI_PAD(18, 4)
@@ -30934,80 +31014,36 @@ struct o_1014ddc0_0 {
     XI_PAD(53c, 16)
 };
 struct o_1014de70_0 {
-    struct o_n8344 a_0[3];
+    struct o_n8401 a_0[3];
 };
 struct o_1014df50_0 {
-    struct o_n8344 a_0[13];
+    struct o_n8401 a_0[13];
     uint16_t f_34;
     uint16_t f_36;
     unsigned char p_38[2];
 };
 struct o_1014e020_0 {
-    struct o_n8344 a_0[79];
+    struct o_n8401 a_0[79];
     struct o_1014e020_v2 a_13c[32];
     uint32_t f_53c;
 };
 struct o_1014e1c0_0 {
-    struct o_n8344 a_0[79];
+    struct o_n8401 a_0[79];
     struct o_1014e020_v2 a_13c[32];
     XI_PAD(53c, 12)
     uint16_t f_548;
 };
 struct o_1014e210_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    uintptr_t f_30;
-    uintptr_t f_34;
-    uintptr_t f_38;
-    uintptr_t f_3c;
-    uintptr_t f_40;
-    uintptr_t f_44;
-    uintptr_t f_48;
-    uintptr_t f_4c;
-    uintptr_t f_50;
-    uintptr_t f_54;
-    uintptr_t f_58;
-    uintptr_t f_5c;
-    uintptr_t f_60;
-    uintptr_t f_64;
-    uintptr_t f_68;
-    uintptr_t f_6c;
-    uintptr_t f_70;
-    uintptr_t f_74;
-    uintptr_t f_78;
-    uintptr_t f_7c;
-    uintptr_t f_80;
-    uintptr_t f_84;
-    uintptr_t f_88;
-    uintptr_t f_8c;
-    uintptr_t f_90;
-    uintptr_t f_94;
-    uintptr_t f_98;
-    uintptr_t f_9c;
-    uintptr_t f_a0;
-    uintptr_t f_a4;
-    uintptr_t f_a8;
-    struct o_n9296 a_ac[295];
-    XI_PAD(548, 2)
+    XI_PAD(0, 1354)
     uint16_t f_54a;
 };
-struct o_n9367 {
+struct o_n9427 {
     uintptr_t f_0;
     uintptr_t f_4;
 };
 struct o_1014f500_0 {
-    struct o_n8344 a_0[18];
-    struct o_n9367 a_48[35];
+    struct o_n8401 a_0[18];
+    struct o_n9427 a_48[35];
     XI_PAD(160, 4)
     uint8_t f_164;
 };
@@ -31104,7 +31140,7 @@ struct o_101505a0_t3 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[88];
+    struct o_n9351 a_ac[88];
 };
 struct o_101505a0_v5 {
     XI_PAD(0, 524)
@@ -31115,7 +31151,7 @@ struct o_101509d0_0 {
     uintptr_t f_74;
 };
 struct o_10150c50_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_1012aa30_3 *f_8;
     XI_PAD(c, 8)
     uint16_t f_14;
@@ -31148,20 +31184,14 @@ struct o_10150e30_0 {
     uint32_t f_1c;
     uint32_t f_20;
 };
-struct o_10151100_0 {
-    struct o_10001cc0_1 *f_0;
-    XI_PAD(4, 4)
-    struct o_n7933 *f_8;
-    XI_PAD(c, 192)
-};
 struct o_10151140_0 {
-    struct o_n8344 a_0[49];
+    struct o_n8401 a_0[49];
 };
 struct o_10151310_0 {
-    struct o_n8344 a_0[49];
+    struct o_n8401 a_0[49];
 };
 struct o_10151340_0 {
-    struct o_n8344 a_0[31];
+    struct o_n8401 a_0[31];
     uint8_t f_7c;
     XI_PAD(7d, 67)
     uintptr_t f_c0;
@@ -31182,14 +31212,14 @@ struct o_10151c30_v1 {
     uint8_t f_6;
     XI_PAD(7, 1)
 };
-struct o_n9356 {
+struct o_n9416 {
     uint16_t f_0;
     XI_PAD(2, 2)
     uint32_t f_4;
 };
 struct o_10152450_0 {
-    struct o_n8344 a_0[50];
-    struct o_n9356 a_c8[1];
+    struct o_n8401 a_0[50];
+    struct o_n9416 a_c8[1];
 };
 struct o_10152490_2 {
     uintptr_t f_0;
@@ -31210,7 +31240,7 @@ struct o_10152490_v89 {
     uint16_t f_210;
 };
 struct o_10152710_0 {
-    struct o_n8344 a_0[3];
+    struct o_n8401 a_0[3];
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -31218,15 +31248,15 @@ struct o_10152710_0 {
     unsigned char p_14[256];
     uint8_t f_114;
 };
-struct o_10152f20_v32 {
+struct o_10152f20_v33 {
     XI_PAD(0, 52)
     uint32_t f_34;
     XI_PAD(38, 18)
 };
-struct o_10152ff0_v21 {
+struct o_10152ff0_v24 {
     XI_PAD(0, 74)
 };
-struct o_n9286 {
+struct o_n9341 {
     uint16_t f_0;
     unsigned char p_2[2];
     unsigned char p_4[4];
@@ -31236,9 +31266,9 @@ struct o_10153100_0 {
     XI_PAD(0, 36)
     uint32_t f_24;
     XI_PAD(28, 22)
-    struct o_n9286 a_3e[1];
+    struct o_n9341 a_3e[1];
 };
-struct o_10153a40_v56 {
+struct o_10153a40_v57 {
     uint32_t f_0;
 };
 struct o_10153fb0_0 {
@@ -31250,13 +31280,15 @@ struct o_10153fb0_0 {
 struct o_10154040_0 {
     uintptr_t f_0;
     uintptr_t f_4;
-    unsigned char p_8[8];
+    uintptr_t f_8;
+    XI_PAD(c, 4)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 76)
-    uintptr_t f_64;
+    uintptr_t f_18;
+    XI_PAD(1c, 72)
+    unsigned char p_64[4];
     uintptr_t f_68;
-    uintptr_t f_6c;
+    XI_PAD(6c, 4)
     uintptr_t f_70;
     XI_PAD(74, 4)
     uintptr_t f_78;
@@ -31264,26 +31296,28 @@ struct o_10154040_0 {
 };
 struct o_101544f0_0 {
     uintptr_t f_0;
-    struct o_10065250_v108 *f_4;
+    struct o_10065250_v113 *f_4;
 };
 struct o_10154520_0 {
     uintptr_t f_0;
-    struct o_10065250_v108 *f_4;
-    XI_PAD(8, 8)
+    struct o_10065250_v113 *f_4;
+    uintptr_t f_8;
+    XI_PAD(c, 4)
     uintptr_t f_10;
     uint32_t *f_14;
-    XI_PAD(18, 4)
+    uintptr_t f_18;
 };
 struct o_10154840_0 {
     uintptr_t f_0;
     uintptr_t f_4;
-    XI_PAD(8, 8)
+    uintptr_t f_8;
+    XI_PAD(c, 4)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 76)
-    uintptr_t f_64;
+    uintptr_t f_18;
+    XI_PAD(1c, 76)
     uintptr_t f_68;
-    uintptr_t f_6c;
+    XI_PAD(6c, 4)
     uintptr_t f_70;
     XI_PAD(74, 4)
     uintptr_t f_78;
@@ -31292,13 +31326,14 @@ struct o_10154840_0 {
 struct o_10154860_0 {
     uintptr_t f_0;
     uintptr_t f_4;
-    XI_PAD(8, 8)
+    uintptr_t f_8;
+    XI_PAD(c, 4)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 76)
-    uintptr_t f_64;
+    uintptr_t f_18;
+    XI_PAD(1c, 76)
     uintptr_t f_68;
-    uintptr_t f_6c;
+    XI_PAD(6c, 4)
     uintptr_t f_70;
     XI_PAD(74, 4)
     uintptr_t f_78;
@@ -31307,17 +31342,12 @@ struct o_10154860_0 {
     uint32_t f_84;
     uint32_t f_88;
 };
-struct o_n9407 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-};
 struct o_10154a00_v19 {
-    struct o_n9407 a_0[1];
+    struct o_n9466 a_0[1];
     XI_PAD(8, 4)
 };
 struct o_10154a90_0 {
-    struct o_n7328 *f_0;
+    struct o_n7355 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -31326,7 +31356,7 @@ struct o_10154a90_0 {
     uintptr_t f_18;
 };
 struct o_10154ab0_0 {
-    struct o_n7328 *f_0;
+    struct o_n7355 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -31342,11 +31372,6 @@ struct o_10154ad0_0 {
     uintptr_t f_10;
     uint32_t f_14;
     uint32_t f_18;
-};
-struct o_10154b10_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
 };
 struct o_10154b30_0 {
     uintptr_t f_0;
@@ -31391,7 +31416,7 @@ struct o_10154d00_1 {
     uintptr_t f_18;
 };
 struct o_10154d30_0 {
-    struct o_n7328 *f_0;
+    struct o_n7355 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -31402,7 +31427,7 @@ struct o_10154d30_0 {
 struct o_10154d70_0 {
     uintptr_t f_0;
     XI_PAD(4, 12)
-    struct o_n7328 *f_10;
+    struct o_n7355 *f_10;
     uintptr_t f_14;
     uintptr_t f_18;
     uintptr_t f_1c;
@@ -31413,7 +31438,7 @@ struct o_10154d70_0 {
 struct o_10154d90_0 {
     uintptr_t f_0;
     XI_PAD(4, 12)
-    struct o_n7328 *f_10;
+    struct o_n7355 *f_10;
     uintptr_t f_14;
     uintptr_t f_18;
     uintptr_t f_1c;
@@ -31424,7 +31449,7 @@ struct o_10154d90_0 {
 struct o_10154dc0_3 {
     uintptr_t f_0;
     XI_PAD(4, 12)
-    struct o_n7328 *f_10;
+    struct o_n7355 *f_10;
     uintptr_t f_14;
     uintptr_t f_18;
     uintptr_t f_1c;
@@ -31436,7 +31461,7 @@ struct o_10154de0_0 {
     uintptr_t f_0;
     uint32_t f_4;
     XI_PAD(8, 8)
-    struct o_n7328 *f_10;
+    struct o_n7355 *f_10;
     uintptr_t f_14;
     uintptr_t f_18;
     uintptr_t f_1c;
@@ -31445,7 +31470,7 @@ struct o_10154de0_0 {
     uintptr_t f_28;
 };
 struct o_10154e30_1 {
-    struct o_1000f790_v127 *f_0;
+    struct o_1000be50_v51 *f_0;
     uintptr_t f_4;
     uint32_t f_8;
     XI_PAD(c, 4)
@@ -31458,15 +31483,15 @@ struct o_10154e30_1 {
 struct o_10154f40_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7946 *f_8;
-    struct o_n7946 *f_c;
+    struct o_n8002 *f_8;
+    struct o_n8002 *f_c;
     struct o_1015d5f0_v18 *f_10;
 };
 struct o_10154f60_0 {
     uintptr_t f_0;
     uint32_t f_4;
-    struct o_n7946 *f_8;
-    struct o_n7946 *f_c;
+    struct o_n8002 *f_8;
+    struct o_n8002 *f_c;
     struct o_1015d5f0_v18 *f_10;
 };
 struct o_10154f80_5 {
@@ -31513,8 +31538,8 @@ struct o_10155100_0 {
     XI_PAD(8, 12)
     uintptr_t f_14;
     XI_PAD(18, 4)
-    struct o_n7946 *f_1c;
-    struct o_n7946 *f_20;
+    struct o_n8002 *f_1c;
+    struct o_n8002 *f_20;
     struct o_1015d5f0_v18 *f_24;
 };
 struct o_10155120_0 {
@@ -31523,8 +31548,8 @@ struct o_10155120_0 {
     XI_PAD(8, 12)
     uintptr_t f_14;
     XI_PAD(18, 4)
-    struct o_n7946 *f_1c;
-    struct o_n7946 *f_20;
+    struct o_n8002 *f_1c;
+    struct o_n8002 *f_20;
     struct o_1015d5f0_v18 *f_24;
 };
 struct o_10155180_0 {
@@ -31533,12 +31558,12 @@ struct o_10155180_0 {
     XI_PAD(8, 12)
     uintptr_t f_14;
     XI_PAD(18, 4)
-    struct o_n7946 *f_1c;
-    struct o_n7946 *f_20;
+    struct o_n8002 *f_1c;
+    struct o_n8002 *f_20;
     struct o_1015d5f0_v18 *f_24;
 };
 struct o_101551c0_1 {
-    struct o_1000f790_v127 *f_0;
+    struct o_1000be50_v51 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     XI_PAD(c, 8)
@@ -31553,7 +31578,7 @@ struct o_10155320_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t a_14[2];
-    struct o_n7329 *f_1c;
+    struct o_n7356 *f_1c;
     uint8_t *f_20;
     XI_PAD(24, 12)
 };
@@ -31563,7 +31588,7 @@ struct o_10155340_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t a_14[2];
-    struct o_n7329 *f_1c;
+    struct o_n7356 *f_1c;
     uint8_t *f_20;
     XI_PAD(24, 12)
 };
@@ -31574,7 +31599,7 @@ struct o_10155370_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t a_14[2];
-    struct o_n7329 *f_1c;
+    struct o_n7356 *f_1c;
     uint8_t *f_20;
     XI_PAD(24, 12)
 };
@@ -31582,7 +31607,7 @@ struct o_10155370_2 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t a_8[2];
-    struct o_n7329 *f_10;
+    struct o_n7356 *f_10;
     uint8_t *f_14;
     XI_PAD(18, 12)
 };
@@ -31605,7 +31630,7 @@ struct o_10155550_0 {
     uintptr_t f_c;
 };
 struct o_10155dc0_0 {
-    XI_PAD(0, 20)
+    struct o_n9441 a_0[5];
     uint32_t f_14;
     uintptr_t f_18;
 };
@@ -31627,14 +31652,14 @@ struct o_10155e30_1 {
     uintptr_t f_18;
 };
 struct o_10155e70_0 {
-    struct o_n7328 *f_0;
+    struct o_n7355 *f_0;
     uintptr_t f_4;
     uintptr_t a_8[2];
     struct o_10155e00_t3 *f_10;
     XI_PAD(14, 36)
 };
 struct o_10155ea0_0 {
-    struct o_n7328 *f_0;
+    struct o_n7355 *f_0;
     uintptr_t f_4;
     uintptr_t a_8[2];
     struct o_10155e00_t3 *f_10;
@@ -31645,7 +31670,7 @@ struct o_10155ea0_0 {
     XI_PAD(2c, 12)
 };
 struct o_10155ea0_1 {
-    struct o_n9407 a_0[1];
+    struct o_n9466 a_0[1];
 };
 struct o_10156390_0 {
     uintptr_t f_0;
@@ -31663,7 +31688,7 @@ struct o_10156460_0 {
     uintptr_t a_8[7];
 };
 struct o_101564f0_1 {
-    struct o_n7328 *f_0;
+    struct o_n7355 *f_0;
     uintptr_t f_4;
     uintptr_t a_8[11];
 };
@@ -31676,13 +31701,6 @@ struct o_10156620_0 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t a_8[5];
-};
-struct o_n9376 {
-    struct o_n9407 a_0[1];
-    XI_PAD(8, 4)
-};
-struct o_10156630_2 {
-    struct o_n9376 a_0[1];
 };
 struct o_101566e0_0 {
     uintptr_t f_0;
@@ -31716,7 +31734,7 @@ struct o_101569a0_0 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t a_8[2];
-    struct o_n7329 *f_10;
+    struct o_n7356 *f_10;
     uint8_t *f_14;
     XI_PAD(18, 12)
 };
@@ -31752,9 +31770,9 @@ struct o_10156be0_0 {
 struct o_10156d40_0 {
     uintptr_t f_0;
     XI_PAD(4, 2060)
-    uintptr_t f_810;
+    unsigned char p_810[4];
     uintptr_t f_814;
-    uintptr_t f_818;
+    XI_PAD(818, 4)
     uintptr_t f_81c;
     XI_PAD(820, 64)
     unsigned char p_860[16];
@@ -31762,19 +31780,18 @@ struct o_10156d40_0 {
 };
 struct o_10156d70_0 {
     uintptr_t f_0;
-    XI_PAD(4, 2060)
-    uintptr_t f_810;
+    XI_PAD(4, 2064)
     uintptr_t f_814;
-    uintptr_t f_818;
+    XI_PAD(818, 4)
     uintptr_t f_81c;
     XI_PAD(820, 84)
 };
 struct o_10156fd0_0 {
     XI_PAD(0, 2064)
-    uintptr_t f_810;
-    struct o_n7307 *f_814;
-    uintptr_t f_818;
-    struct o_n7308 *f_81c;
+    unsigned char p_810[4];
+    struct o_10257ca0_v5 *f_814;
+    XI_PAD(818, 4)
+    struct o_10257ca0_v9 *f_81c;
     XI_PAD(820, 64)
     uintptr_t f_860;
     uintptr_t f_864;
@@ -31790,17 +31807,17 @@ struct o_10156fd0_1 {
     XI_PAD(14, 4)
 };
 struct o_10156fd0_v11 {
-    struct o_n9407 a_0[3];
+    struct o_n9466 a_0[3];
     XI_PAD(18, 3)
 };
 struct o_10157050_1 {
     XI_PAD(0, 2064)
-    uintptr_t f_810;
-    struct o_n7307 *f_814;
-    uintptr_t f_818;
-    struct o_n7308 *f_81c;
+    unsigned char p_810[4];
+    struct o_10257ca0_v5 *f_814;
+    XI_PAD(818, 4)
+    struct o_10257ca0_v9 *f_81c;
     XI_PAD(820, 64)
-    struct o_n7201 *f_860;
+    struct o_n7224 *f_860;
     uintptr_t f_864;
     uintptr_t f_868;
     uintptr_t f_86c;
@@ -31809,7 +31826,7 @@ struct o_10157050_1 {
     uintptr_t f_878;
 };
 struct o_10157050_12 {
-    struct o_n8344 a_0[3];
+    struct o_n9465 a_0[3];
 };
 struct o_10157310_v14 {
     XI_PAD(0, 63)
@@ -31845,7 +31862,8 @@ struct o_10157780_0 {
     uintptr_t f_2c;
     uintptr_t f_30;
     uintptr_t f_34;
-    XI_PAD(38, 40)
+    XI_PAD(38, 36)
+    uintptr_t f_5c;
     uintptr_t f_60;
     XI_PAD(64, 8)
     uint32_t f_6c;
@@ -31861,7 +31879,8 @@ struct o_10157860_0 {
     uintptr_t f_2c;
     uintptr_t f_30;
     uintptr_t f_34;
-    XI_PAD(38, 40)
+    XI_PAD(38, 36)
+    uintptr_t f_5c;
     uintptr_t f_60;
     XI_PAD(64, 20)
     uintptr_t f_78;
@@ -31881,7 +31900,9 @@ struct o_10157880_0 {
     uintptr_t f_2c;
     uintptr_t f_30;
     uintptr_t f_34;
-    XI_PAD(38, 61)
+    XI_PAD(38, 36)
+    uintptr_t f_5c;
+    XI_PAD(60, 21)
     uint8_t f_75;
 };
 struct o_10157890_0 {
@@ -31911,7 +31932,9 @@ struct o_101578d0_0 {
     uintptr_t f_2c;
     uintptr_t f_30;
     uintptr_t f_34;
-    XI_PAD(38, 74)
+    XI_PAD(38, 36)
+    uintptr_t f_5c;
+    XI_PAD(60, 34)
     uint8_t f_82;
 };
 struct o_101578e0_0 {
@@ -31928,7 +31951,9 @@ struct o_101579b0_0 {
     uintptr_t f_2c;
     uintptr_t f_30;
     uintptr_t f_34;
-    XI_PAD(38, 76)
+    XI_PAD(38, 36)
+    uintptr_t f_5c;
+    XI_PAD(60, 36)
     uint32_t f_84;
     uint32_t f_88;
 };
@@ -31936,13 +31961,14 @@ struct o_10157b10_0 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    struct o_n7094 *f_c;
+    struct o_n7188 *f_c;
     XI_PAD(10, 24)
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
     uintptr_t f_34;
-    XI_PAD(38, 40)
+    XI_PAD(38, 36)
+    uintptr_t f_5c;
     uintptr_t f_60;
     XI_PAD(64, 20)
     uintptr_t f_78;
@@ -31951,38 +31977,6 @@ struct o_10157b10_0 {
     uintptr_t f_c8;
     uintptr_t f_cc;
     uintptr_t f_d0;
-};
-struct o_101581e0_1 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    XI_PAD(10, 24)
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    uintptr_t f_30;
-    uintptr_t f_34;
-    XI_PAD(38, 24)
-    uint8_t f_50;
-    XI_PAD(51, 11)
-    uint8_t f_5c;
-    XI_PAD(5d, 63)
-    uint8_t f_9c;
-    XI_PAD(9d, 27)
-    uintptr_t f_b8;
-    uint32_t f_bc;
-    uint32_t f_c0;
-};
-struct o_101581e0_v147 {
-    XI_PAD(0, 12)
-    uint32_t f_c;
-    XI_PAD(10, 16)
-    uint8_t f_20;
-};
-struct o_101581e0_v183 {
-    XI_PAD(0, 116)
-    uintptr_t f_74;
-    uintptr_t f_78;
 };
 struct o_101583f0_1 {
     uintptr_t f_0;
@@ -31996,7 +31990,9 @@ struct o_101583f0_1 {
     uintptr_t f_2c;
     uintptr_t f_30;
     uintptr_t f_34;
-    XI_PAD(38, 128)
+    XI_PAD(38, 36)
+    uintptr_t f_5c;
+    XI_PAD(60, 88)
     uintptr_t f_b8;
     XI_PAD(bc, 20)
     uintptr_t f_d0;
@@ -32038,7 +32034,7 @@ struct o_101590a0_0 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    struct o_n7094 *f_c;
+    struct o_n7188 *f_c;
     XI_PAD(10, 24)
     uintptr_t f_28;
     uintptr_t f_2c;
@@ -32046,7 +32042,8 @@ struct o_101590a0_0 {
     uintptr_t f_34;
     XI_PAD(38, 27)
     uint8_t f_53;
-    XI_PAD(54, 12)
+    XI_PAD(54, 8)
+    uintptr_t f_5c;
     uintptr_t f_60;
     XI_PAD(64, 20)
     uintptr_t f_78;
@@ -32066,7 +32063,8 @@ struct o_10159170_0 {
     uintptr_t f_2c;
     uintptr_t f_30;
     uintptr_t f_34;
-    XI_PAD(38, 40)
+    XI_PAD(38, 36)
+    uintptr_t f_5c;
     uintptr_t f_60;
     uint32_t f_64;
 };
@@ -32080,7 +32078,8 @@ struct o_10159340_0 {
     uintptr_t f_2c;
     uintptr_t f_30;
     uintptr_t f_34;
-    XI_PAD(38, 40)
+    XI_PAD(38, 36)
+    uintptr_t f_5c;
     uintptr_t f_60;
     XI_PAD(64, 20)
     uintptr_t f_78;
@@ -32098,7 +32097,8 @@ struct o_101594d0_0 {
     uintptr_t f_2c;
     uintptr_t f_30;
     uintptr_t f_34;
-    XI_PAD(38, 40)
+    XI_PAD(38, 36)
+    uintptr_t f_5c;
     uintptr_t f_60;
     XI_PAD(64, 20)
     uintptr_t f_78;
@@ -32117,7 +32117,8 @@ struct o_101594e0_0 {
     uintptr_t f_2c;
     uintptr_t f_30;
     uintptr_t f_34;
-    XI_PAD(38, 40)
+    XI_PAD(38, 36)
+    uintptr_t f_5c;
     uintptr_t f_60;
     XI_PAD(64, 20)
     uintptr_t f_78;
@@ -32129,13 +32130,14 @@ struct o_101594f0_0 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    struct o_n7094 *f_c;
+    struct o_n7188 *f_c;
     XI_PAD(10, 24)
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
     uintptr_t f_34;
-    XI_PAD(38, 40)
+    XI_PAD(38, 36)
+    uintptr_t f_5c;
     uintptr_t f_60;
     XI_PAD(64, 20)
     uintptr_t f_78;
@@ -32147,7 +32149,7 @@ struct o_101594f0_0 {
 };
 struct o_10159540_0 {
     XI_PAD(0, 8)
-    struct o_n8695 *f_8;
+    struct o_n8745 *f_8;
     struct o_1005e2f0_0 *f_c;
     XI_PAD(10, 16)
     uint8_t f_20;
@@ -32197,7 +32199,7 @@ struct o_10159540_v14 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[85];
+    struct o_n9351 a_ac[85];
 };
 struct o_10159600_0 {
     XI_PAD(0, 8)
@@ -32223,6 +32225,12 @@ struct o_101597f0_0 {
     uint8_t f_20;
     XI_PAD(21, 3)
     uint16_t f_24;
+};
+struct o_101598a0_0 {
+    XI_PAD(0, 12)
+    uint32_t f_c;
+    XI_PAD(10, 16)
+    uint8_t f_20;
 };
 struct o_10159910_v1 {
     uint32_t f_0;
@@ -32409,12 +32417,14 @@ struct o_1015afa0_0 {
 struct o_1015afa0_v10 {
     XI_PAD(0, 80)
 };
+struct o_n9497 {
+    struct o_n8401 a_0[1];
+};
 struct o_1015b190_0 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
+    XI_PAD(c, 8)
     uintptr_t f_14;
     uintptr_t f_18;
     uintptr_t f_1c;
@@ -32430,18 +32440,19 @@ struct o_1015b190_0 {
     uintptr_t f_44;
     uintptr_t f_48;
     uintptr_t f_4c;
-    XI_PAD(50, 5216)
+    uintptr_t f_50;
+    uintptr_t f_54;
+    uintptr_t f_58;
+    uintptr_t f_5c;
+    uintptr_t f_60;
+    uintptr_t f_64;
+    struct o_n9497 a_68[1298];
     uint32_t f_14b0;
     XI_PAD(14b4, 4)
     uintptr_t f_14b8;
     XI_PAD(14bc, 52)
     uintptr_t f_14f0;
-    uintptr_t f_14f4;
-    XI_PAD(14f8, 20)
-    uintptr_t f_150c;
-    XI_PAD(1510, 28)
-    uintptr_t f_152c;
-    XI_PAD(1530, 120)
+    XI_PAD(14f4, 180)
     uint8_t f_15a8;
     uint8_t f_15a9;
 };
@@ -32459,7 +32470,7 @@ struct o_1015b300_1 {
     uint16_t f_2;
     unsigned char p_4[2];
 };
-struct o_1015b300_v28 {
+struct o_1015b300_v29 {
     uint16_t f_0;
     XI_PAD(2, 2)
 };
@@ -32539,8 +32550,7 @@ struct o_1015bbd0_v34 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
+    XI_PAD(c, 8)
     uintptr_t f_14;
     uintptr_t f_18;
     uintptr_t f_1c;
@@ -32556,16 +32566,55 @@ struct o_1015bbd0_v34 {
     uintptr_t f_44;
     uintptr_t f_48;
     uintptr_t f_4c;
-    XI_PAD(50, 5224)
+    uintptr_t f_50;
+    uintptr_t f_54;
+    uintptr_t f_58;
+    uintptr_t f_5c;
+    uintptr_t f_60;
+    uintptr_t f_64;
+    struct o_n9497 a_68[1300];
     uintptr_t f_14b8;
     XI_PAD(14bc, 52)
     uintptr_t f_14f0;
-    uintptr_t f_14f4;
-    XI_PAD(14f8, 20)
-    uintptr_t f_150c;
-    XI_PAD(1510, 28)
-    uintptr_t f_152c;
-    XI_PAD(1530, 122)
+    XI_PAD(14f4, 182)
+};
+struct o_1015bd70_13 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    XI_PAD(c, 8)
+    uintptr_t f_14;
+    uintptr_t f_18;
+    uintptr_t f_1c;
+    uintptr_t f_20;
+    uintptr_t f_24;
+    uintptr_t f_28;
+    uintptr_t f_2c;
+    uintptr_t f_30;
+    uintptr_t f_34;
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    uintptr_t f_48;
+    uintptr_t f_4c;
+    uintptr_t f_50;
+    uintptr_t f_54;
+    uintptr_t f_58;
+    uintptr_t f_5c;
+    uintptr_t f_60;
+    uintptr_t f_64;
+    struct o_n9497 a_68[1300];
+    uintptr_t f_14b8;
+    XI_PAD(14bc, 52)
+    uintptr_t f_14f0;
+    XI_PAD(14f4, 24)
+    struct o_n8327 *f_150c;
+    XI_PAD(1510, 154)
+};
+struct o_1015bdb0_5 {
+    uint16_t f_0;
+    XI_PAD(2, 23)
 };
 struct o_1015bedd_1 {
     XI_PAD(0, 5324)
@@ -32575,7 +32624,7 @@ struct o_1015c050_0 {
     XI_PAD(0, 4)
     uint8_t a_4[4];
     uintptr_t a_8[71];
-    struct o_n9407 a_124[628];
+    struct o_n9466 a_124[628];
     XI_PAD(14c4, 4)
     uintptr_t f_14c8;
 };
@@ -32683,10 +32732,10 @@ struct o_1015d080_0 {
     uint32_t f_15a4;
 };
 struct o_1015d5f0_v18 {
-    struct o_n9376 a_0[1];
+    struct o_n9434 a_0[1];
 };
 struct o_1015d5f0_v19 {
-    struct o_n9376 a_0[1];
+    struct o_n9466 a_0[1];
 };
 struct o_1015d8e0_0 {
     struct o_10126370_v4 *f_0;
@@ -32800,9 +32849,9 @@ struct o_1015dfd0_0 {
     uintptr_t f_18;
     uintptr_t f_1c;
 };
-struct o_1015dfd0_v12 {
+struct o_1015dfd0_v13 {
     XI_PAD(0, 4)
-    struct o_n7193 *f_4;
+    struct o_n7215 *f_4;
     struct o_10003710_t3 *f_8;
     XI_PAD(c, 4)
 };
@@ -32867,7 +32916,7 @@ struct o_1015e910_0 {
     XI_PAD(60, 28)
     uintptr_t f_7c;
     XI_PAD(80, 12)
-    struct o_n7194 **a_8c[10];
+    struct o_n7216 **a_8c[10];
     XI_PAD(b4, 2)
 };
 struct o_1015eb80_t3 {
@@ -32956,7 +33005,7 @@ struct o_1015eea0_0 {
     XI_PAD(60, 28)
     uintptr_t f_7c;
     XI_PAD(80, 12)
-    struct o_n7194 **a_8c[7];
+    struct o_n7216 **a_8c[7];
     XI_PAD(a8, 2)
     uint8_t f_aa;
 };
@@ -32994,7 +33043,7 @@ struct o_1015f960_0 {
     XI_PAD(60, 28)
     uintptr_t f_7c;
     XI_PAD(80, 12)
-    struct o_n7194 **a_8c[1];
+    struct o_n7216 **a_8c[1];
 };
 struct o_101601d0_0 {
     uintptr_t f_0;
@@ -33140,6 +33189,10 @@ struct o_101602f0_8 {
     uintptr_t f_7c;
     XI_PAD(80, 12)
 };
+struct o_101602f0_v35 {
+    uintptr_t f_0;
+    uint32_t f_4;
+};
 struct o_101606a0_0 {
     uintptr_t f_0;
     uintptr_t f_4;
@@ -33162,7 +33215,7 @@ struct o_101606a0_0 {
     XI_PAD(60, 28)
     uintptr_t f_7c;
     XI_PAD(80, 12)
-    struct o_n7194 **a_8c[11];
+    struct o_n7216 **a_8c[11];
     uintptr_t *f_b8;
 };
 struct o_101606d0_0 {
@@ -33187,7 +33240,7 @@ struct o_101606d0_0 {
     XI_PAD(60, 28)
     uintptr_t f_7c;
     XI_PAD(80, 12)
-    struct o_n7194 **a_8c[10];
+    struct o_n7216 **a_8c[10];
     XI_PAD(b4, 1)
     uint8_t f_b5;
 };
@@ -33213,7 +33266,7 @@ struct o_101606e0_0 {
     XI_PAD(60, 28)
     uintptr_t f_7c;
     XI_PAD(80, 12)
-    struct o_n7194 **a_8c[10];
+    struct o_n7216 **a_8c[10];
     XI_PAD(b4, 2)
     uint8_t f_b6;
 };
@@ -33239,7 +33292,7 @@ struct o_101606f0_0 {
     XI_PAD(60, 28)
     uintptr_t f_7c;
     XI_PAD(80, 12)
-    struct o_n7194 **a_8c[10];
+    struct o_n7216 **a_8c[10];
     uint8_t f_b4;
 };
 struct o_10160c80_0 {
@@ -33264,7 +33317,7 @@ struct o_10160c80_0 {
     XI_PAD(60, 28)
     uintptr_t f_7c;
     XI_PAD(80, 12)
-    struct o_n7194 **a_8c[8];
+    struct o_n7216 **a_8c[8];
     XI_PAD(ac, 2)
     uint8_t f_ae;
 };
@@ -33307,7 +33360,7 @@ struct o_10160e40_0 {
     uintptr_t f_8;
     uintptr_t f_c;
     XI_PAD(10, 1548)
-    struct o_10160e40_v25 *f_61c;
+    struct o_10160e40_t3 *f_61c;
 };
 struct o_10160ea0_0 {
     uintptr_t f_0;
@@ -33327,7 +33380,7 @@ struct o_101610c0_0 {
     uintptr_t f_8;
     uintptr_t f_c;
     XI_PAD(10, 1548)
-    struct o_10160e40_v25 *f_61c;
+    struct o_10160e40_t3 *f_61c;
 };
 struct o_10161110_0 {
     uintptr_t f_0;
@@ -33365,24 +33418,18 @@ struct o_101611a0_0 {
     uintptr_t f_1c;
     uint32_t f_20;
 };
-struct o_n9408 {
-    uintptr_t f_0;
-    XI_PAD(4, 40)
-};
 struct o_101611a0_t3 {
-    uintptr_t f_0;
+    XI_PAD(0, 4)
     uintptr_t f_4;
-    struct o_n7305 *f_8;
-    struct o_n7306 *f_c;
+    struct o_n7486 *f_8;
+    struct o_n7224 *f_c;
     uintptr_t f_10;
-    uintptr_t f_14;
+    XI_PAD(14, 4)
     uintptr_t f_18;
-    XI_PAD(1c, 36)
-    uintptr_t f_40;
-    XI_PAD(44, 12)
-    struct o_n9408 a_50[3];
-    struct o_n7217 *f_5c;
-    XI_PAD(60, 8)
+    XI_PAD(1c, 64)
+    struct o_n7239 *f_5c;
+    XI_PAD(60, 4)
+    struct o_10257ca0_v9 *f_64;
 };
 struct o_10161200_4 {
     XI_PAD(0, 24)
@@ -33395,7 +33442,7 @@ struct o_10161250_0 {
     uintptr_t f_8;
     uintptr_t f_c;
     XI_PAD(10, 8)
-    struct o_10160e40_v25 *f_18;
+    struct o_10160e40_t3 *f_18;
 };
 struct o_10161270_0 {
     uintptr_t f_0;
@@ -33445,19 +33492,17 @@ struct o_101613d0_0 {
     float f_24;
 };
 struct o_101613d0_t3 {
-    uintptr_t f_0;
+    XI_PAD(0, 4)
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
     uintptr_t f_10;
-    uintptr_t f_14;
+    XI_PAD(14, 4)
     uintptr_t f_18;
-    XI_PAD(1c, 36)
-    uintptr_t f_40;
-    XI_PAD(44, 12)
-    struct o_n9408 a_50[3];
-    struct o_n7217 *f_5c;
-    XI_PAD(60, 8)
+    XI_PAD(1c, 64)
+    struct o_n7239 *f_5c;
+    XI_PAD(60, 4)
+    uintptr_t f_64;
 };
 struct o_10161470_0 {
     XI_PAD(0, 24)
@@ -33561,11 +33606,11 @@ struct o_10161870_0 {
 struct o_101618b0_v0 {
     struct o_100612b0_v22 *f_0;
     XI_PAD(4, 4)
-    struct o_n7667 *f_8;
+    struct o_n7723 *f_8;
     XI_PAD(c, 12)
     uintptr_t f_18;
-    struct o_n7668 *f_1c;
-    struct o_n7669 *f_20;
+    struct o_n7724 *f_1c;
+    struct o_n7725 *f_20;
     XI_PAD(24, 14)
     uint16_t f_32;
     uintptr_t f_34;
@@ -33582,7 +33627,7 @@ struct o_101618b0_v0 {
 struct o_101618e0_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7509 *f_8;
+    struct o_n7547 *f_8;
     XI_PAD(c, 12)
     uintptr_t f_18;
     uintptr_t f_1c;
@@ -33590,14 +33635,14 @@ struct o_101618e0_0 {
     XI_PAD(24, 16)
     uintptr_t f_34;
     XI_PAD(38, 8)
-    struct o_10162510_v4 *f_40;
+    struct o_10162510_v5 *f_40;
     uintptr_t f_44;
     XI_PAD(48, 19)
 };
 struct o_10161bf0_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7509 *f_8;
+    struct o_n7547 *f_8;
     XI_PAD(c, 12)
     struct o_10161c20_v0 *f_18;
     uintptr_t f_1c;
@@ -33605,7 +33650,7 @@ struct o_10161bf0_0 {
     XI_PAD(24, 16)
     uintptr_t f_34;
     XI_PAD(38, 8)
-    struct o_10162510_v4 *f_40;
+    struct o_10162510_v5 *f_40;
     uintptr_t f_44;
     XI_PAD(48, 20)
     uintptr_t f_5c;
@@ -33613,7 +33658,7 @@ struct o_10161bf0_0 {
 struct o_10161c20_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7509 *f_8;
+    struct o_n7547 *f_8;
     XI_PAD(c, 12)
     struct o_10161c20_v0 *f_18;
     uintptr_t f_1c;
@@ -33635,10 +33680,16 @@ struct o_10161c20_v0 {
     XI_PAD(18, 104)
     uintptr_t f_80;
     XI_PAD(84, 409536)
-    struct o_n7246 *f_64044;
+    struct o_n7267 *f_64044;
 };
-struct o_101622a0_v2 {
-    struct o_n8344 a_0[6];
+struct o_10162010_v64 {
+    struct o_n9461 a_0[1];
+};
+struct o_10162010_v69 {
+    struct o_n9461 a_0[1];
+};
+struct o_101622a0_v3 {
+    uintptr_t a_0[6];
 };
 struct o_101624b0_0 {
     uintptr_t f_0;
@@ -33664,7 +33715,7 @@ struct o_10162510_0 {
     XI_PAD(4, 4)
     uintptr_t f_8;
     XI_PAD(c, 12)
-    struct o_n8018 *f_18;
+    struct o_n8075 *f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     XI_PAD(24, 8)
@@ -33675,10 +33726,10 @@ struct o_10162510_0 {
     XI_PAD(32, 2)
     uintptr_t f_34;
     XI_PAD(38, 8)
-    struct o_10162510_v4 *f_40;
+    struct o_10162510_v5 *f_40;
     uintptr_t f_44;
 };
-struct o_10162510_v4 {
+struct o_10162510_v5 {
     XI_PAD(0, 19)
 };
 struct o_10162540_0 {
@@ -33686,7 +33737,7 @@ struct o_10162540_0 {
     XI_PAD(4, 4)
     uintptr_t f_8;
     XI_PAD(c, 12)
-    struct o_n8019 *f_18;
+    struct o_n8076 *f_18;
 };
 struct o_10162e00_0 {
     uintptr_t f_0;
@@ -33804,7 +33855,7 @@ struct o_101630c0_0 {
 };
 struct o_101630c0_v0 {
     XI_PAD(0, 60)
-    struct o_10065250_v108 *f_3c;
+    struct o_10065250_v113 *f_3c;
     XI_PAD(40, 21)
 };
 struct o_10163310_0 {
@@ -33816,7 +33867,7 @@ struct o_10163310_v0 {
 };
 struct o_10163e60_0 {
     XI_PAD(0, 8)
-    struct o_n7899 *f_8;
+    struct o_n7958 *f_8;
 };
 struct o_10163f30_0 {
     XI_PAD(0, 20)
@@ -33849,8 +33900,8 @@ struct o_10163fa0_0 {
     uint32_t f_aa8;
 };
 struct o_101641b0_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7509 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7547 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -33869,13 +33920,13 @@ struct o_10164560_0 {
 };
 struct o_10164580_0 {
     XI_PAD(0, 8)
-    struct o_10164580_v0 *f_8;
+    struct o_10164580_v1 *f_8;
     XI_PAD(c, 42452)
     uint8_t f_a5e0;
     uint8_t f_a5e1;
 };
-struct o_10164580_v0 {
-    struct o_n8344 a_0[23];
+struct o_10164580_v1 {
+    uintptr_t a_0[23];
     XI_PAD(5c, 1)
     uint8_t f_5d;
     XI_PAD(5e, 38)
@@ -33886,7 +33937,7 @@ struct o_10164580_v0 {
 struct o_10164660_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_10164580_v0 *f_8;
+    struct o_10164580_v1 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -34006,7 +34057,7 @@ struct o_10164b80_v137 {
 struct o_10164b80_v17 {
     uint32_t *f_0;
     XI_PAD(4, 4)
-    struct o_n7608 *f_8;
+    struct o_n7656 *f_8;
     XI_PAD(c, 12)
     uintptr_t f_18;
     uintptr_t f_1c;
@@ -34070,12 +34121,12 @@ struct o_10164b80_v224 {
     XI_PAD(53, 221)
 };
 struct o_10164b80_v26 {
-    struct o_n8344 a_0[8];
+    struct o_n8401 a_0[8];
 };
 struct o_10164b80_v288 {
     uint32_t *f_0;
     XI_PAD(4, 4)
-    struct o_n8725 *f_8;
+    struct o_n8776 *f_8;
     XI_PAD(c, 28)
     uint32_t f_28;
 };
@@ -34091,14 +34142,14 @@ struct o_10164b80_v335 {
     uint32_t f_34;
 };
 struct o_10164b80_v42 {
-    struct o_n8344 a_0[6];
+    struct o_n8401 a_0[6];
 };
 struct o_10164b80_v49 {
     struct o_101450c0_v28 *f_0;
     XI_PAD(4, 20)
 };
 struct o_10164b80_v58 {
-    struct o_n8344 a_0[6];
+    struct o_n8401 a_0[6];
 };
 struct o_10164b80_v65 {
     uint32_t *f_0;
@@ -34108,7 +34159,7 @@ struct o_10164b80_v65 {
 struct o_10164b80_v74 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_102054a0_v13 *f_8;
+    struct o_10238a10_t3 *f_8;
     XI_PAD(c, 36)
     uintptr_t f_30;
 };
@@ -34126,7 +34177,7 @@ struct o_10164b80_v89 {
     uint32_t f_18;
     uintptr_t f_1c;
     uint32_t f_20;
-    uint32_t f_24;
+    uintptr_t f_24;
     XI_PAD(28, 4)
     uint32_t f_2c;
     uint8_t f_30;
@@ -34164,22 +34215,22 @@ struct o_10164b80_v96 {
     uint32_t f_8;
 };
 struct o_10166300_0 {
-    struct o_n8344 a_0[2];
-    struct o_10164580_v0 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_10164580_v1 *f_8;
 };
-struct o_n8994 {
+struct o_n9053 {
     uintptr_t f_0;
-    struct o_n7262 *f_4;
+    struct o_n7287 *f_4;
 };
 struct o_10166330_0 {
-    struct o_n8344 a_0[2];
-    struct o_10164580_v0 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_10164580_v1 *f_8;
     XI_PAD(c, 576)
-    struct o_n8994 a_24c[2];
+    struct o_n9053 a_24c[2];
     XI_PAD(25c, 4)
 };
 struct o_10166330_5 {
-    struct o_n8994 a_0[1];
+    struct o_n9053 a_0[1];
     XI_PAD(8, 4)
 };
 struct o_10167330_0 {
@@ -34224,7 +34275,7 @@ struct o_10167940_0 {
     uintptr_t f_40;
     uintptr_t f_44;
     uintptr_t f_48;
-    struct o_n8344 a_4c[5];
+    struct o_n8401 a_4c[5];
     uintptr_t f_60;
     XI_PAD(64, 116)
 };
@@ -34248,7 +34299,7 @@ struct o_101679a0_1 {
     float f_40;
     float f_44;
     uintptr_t f_48;
-    struct o_n8344 a_4c[5];
+    struct o_n8401 a_4c[5];
     uint32_t *f_60;
     XI_PAD(64, 116)
 };
@@ -34263,7 +34314,7 @@ struct o_10186d00_v4 {
     uintptr_t f_1c;
     uintptr_t f_20;
     uintptr_t f_24;
-    struct o_n7099 **f_28;
+    struct o_n7112 **f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
     uintptr_t f_34;
@@ -34271,28 +34322,28 @@ struct o_10186d00_v4 {
     struct o_10001cc0_1 **f_3c;
     uintptr_t f_40;
     uintptr_t f_44;
-    struct o_n7097 *f_48;
+    struct o_n7110 *f_48;
     uintptr_t f_4c;
     uintptr_t f_50;
     uintptr_t f_54;
-    struct o_n7098 *f_58;
+    struct o_n7111 *f_58;
     uintptr_t f_5c;
     uintptr_t f_60;
     uintptr_t f_64;
     uintptr_t f_68;
-    struct o_10003710_v50 **f_6c;
+    struct o_10003710_v53 **f_6c;
     uintptr_t f_70;
     uintptr_t f_74;
 };
 struct o_101679a0_13 {
     struct o_10186d00_v4 a_0[1];
 };
-struct o_101679a0_v110 {
+struct o_101679a0_v111 {
     XI_PAD(0, 8)
     uint32_t f_8;
     uint32_t f_c;
 };
-struct o_101679a0_v162 {
+struct o_101679a0_v163 {
     uint32_t f_0;
     struct o_1006bba0_0 a_4[1];
 };
@@ -34302,7 +34353,7 @@ struct o_10167ad0_1 {
     float f_44;
     uint32_t f_48;
     XI_PAD(4c, 20)
-    struct o_n7314 **f_60;
+    struct o_n7342 **f_60;
 };
 struct o_10167ad0_2 {
     XI_PAD(0, 12)
@@ -34325,13 +34376,13 @@ struct o_10167ad0_v59 {
     float f_10;
     float f_14;
 };
-struct o_n8728 {
-    struct o_n7314 *f_0;
+struct o_n8779 {
+    struct o_n7342 *f_0;
     XI_PAD(4, 4)
 };
 struct o_10167ad0_v76 {
     uint32_t f_0;
-    struct o_n8728 a_4[1];
+    struct o_n8779 a_4[1];
 };
 struct o_10168f40_0 {
     XI_PAD(0, 213308)
@@ -34502,23 +34553,23 @@ struct o_1016dfd0_v336 {
     uintptr_t f_0;
     struct o_1016dfd0_v348 *f_4;
 };
-struct o_n9355 {
+struct o_n9415 {
     float f_0;
     float f_4;
     float f_8;
     XI_PAD(c, 8)
 };
 struct o_1016dfd0_v348 {
-    struct o_n9355 a_0[1];
+    struct o_n9415 a_0[1];
 };
-struct o_n8729 {
+struct o_n8780 {
     float f_0;
     float f_4;
     float f_8;
     XI_PAD(c, 4)
 };
 struct o_1016dfd0_v8 {
-    struct o_n8729 a_0[1];
+    struct o_n8780 a_0[1];
 };
 struct o_1016f0e0_1 {
     XI_PAD(0, 106784)
@@ -34615,10 +34666,10 @@ struct o_1016fc90_0 {
 };
 struct o_1016fca0_0 {
     XI_PAD(0, 4)
-    struct o_n7599 *f_4;
+    struct o_n7646 *f_4;
 };
 struct o_1016fca0_v2 {
-    struct o_n7599 *f_0;
+    struct o_n7646 *f_0;
     XI_PAD(4, 212)
     uint32_t f_d8;
     uint8_t f_dc;
@@ -34659,34 +34710,34 @@ struct o_10170c80_7 {
 };
 struct o_10170f10_0 {
     XI_PAD(0, 4)
-    struct o_n7451 *f_4;
+    struct o_n7483 *f_4;
 };
 struct o_10170f10_v0 {
-    struct o_n7451 *f_0;
+    struct o_n7483 *f_0;
     XI_PAD(4, 20)
     uint32_t f_18;
 };
 struct o_10170f30_0 {
     uintptr_t f_0;
-    struct o_n7097 *f_4;
+    struct o_n7110 *f_4;
 };
 struct o_10170f30_v19 {
-    struct o_n7097 *f_0;
+    struct o_n7110 *f_0;
     XI_PAD(4, 4)
     unsigned char p_8[213];
     uint8_t f_dd;
 };
 struct o_10170f30_v6 {
-    struct o_n7097 *f_0;
+    struct o_n7110 *f_0;
     XI_PAD(4, 4)
     unsigned char p_8[1];
 };
 struct o_10170fd0_0 {
     XI_PAD(0, 4)
-    struct o_n7394 *f_4;
+    struct o_n7421 *f_4;
 };
 struct o_10170fd0_v0 {
-    struct o_n7394 *f_0;
+    struct o_n7421 *f_0;
     XI_PAD(4, 60)
     uint32_t f_40;
 };
@@ -34745,7 +34796,7 @@ struct o_10325f1b_13 {
     uint32_t f_4;
     uint32_t f_8;
 };
-struct o_n9425 {
+struct o_n9483 {
     float f_0;
     float f_4;
     float f_8;
@@ -34754,25 +34805,24 @@ struct o_101714c0_v42 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    uintptr_t f_c;
+    XI_PAD(c, 4)
     uintptr_t f_10;
     uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
+    XI_PAD(18, 8)
     uintptr_t f_20;
     uintptr_t f_24;
     uintptr_t f_28;
     uintptr_t f_2c;
-    uintptr_t f_30;
+    XI_PAD(30, 4)
     uintptr_t f_34;
     uintptr_t f_38;
-    uintptr_t f_3c;
+    XI_PAD(3c, 4)
 };
 struct o_101714c0_0 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     struct o_10325f1b_13 a_8[4];
-    struct o_n9425 a_38[4];
+    struct o_n9483 a_38[4];
     struct o_10024410_12 a_68[4];
     struct o_101714c0_v42 a_98[1];
 };
@@ -34834,7 +34884,7 @@ struct o_10173b50_0 {
     uint32_t f_10;
 };
 struct o_10173b50_v20 {
-    struct o_n7731 *f_0;
+    struct o_n7789 *f_0;
     struct o_10178610_6 *f_4;
     uintptr_t f_8;
 };
@@ -34859,17 +34909,17 @@ struct o_10174770_0 {
     uint32_t f_10;
 };
 struct o_10174790_v4 {
-    struct o_n7263 *f_0;
+    struct o_n7288 *f_0;
     struct o_10178610_6 *f_4;
     uintptr_t f_8;
-    struct o_n7264 *f_c;
+    struct o_n7289 *f_c;
     void *f_10;
 };
 struct o_101747f0_v0 {
-    struct o_n7275 *f_0;
+    struct o_n7301 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    struct o_n7264 *f_c;
+    struct o_n7289 *f_c;
     uintptr_t f_10;
 };
 struct o_101747f0_v5 {
@@ -34932,34 +34982,33 @@ struct o_10175910_1 {
     uint32_t f_8;
 };
 struct o_10176e80_0 {
-    struct o_n7079 *f_0;
-    struct o_n7086 *f_4;
-    struct o_n7087 *f_8;
-    struct o_n7084 *f_c;
-    struct o_n7085 *f_10;
-    struct o_n7084 *f_14;
+    struct o_n7934 *f_0;
+    struct o_n7103 *f_4;
+    struct o_n7104 *f_8;
+    struct o_n7101 *f_c;
+    struct o_n7102 *f_10;
+    struct o_n7935 *f_14;
     XI_PAD(18, 24)
     uintptr_t f_30;
-    XI_PAD(34, 16)
 };
 struct o_10176ea0_0 {
-    struct o_n8344 a_0[17];
+    struct o_n8401 a_0[13];
 };
 struct o_10176f60_0 {
-    struct o_n7079 *f_0;
-    struct o_n7086 *f_4;
-    struct o_n7087 *f_8;
-    struct o_n7084 *f_c;
-    struct o_n7085 *f_10;
-    struct o_n7084 *f_14;
-    XI_PAD(18, 44)
+    struct o_n7934 *f_0;
+    struct o_n7103 *f_4;
+    struct o_n7104 *f_8;
+    struct o_n7101 *f_c;
+    struct o_n7102 *f_10;
+    struct o_n7935 *f_14;
+    XI_PAD(18, 24)
 };
 struct o_10177040_0 {
     uintptr_t f_0;
     uintptr_t f_4;
 };
 struct o_101772e0_1 {
-    struct o_100057d0_v233 *f_0;
+    struct o_100057d0_v235 *f_0;
     struct x_menu_conf1 *f_4;
 };
 struct o_10177350_0 {
@@ -35052,7 +35101,7 @@ struct o_10178780_0 {
     uintptr_t f_40;
     uintptr_t f_44;
 };
-struct o_n9318 {
+struct o_n9373 {
     struct o_10186d00_v4 a_0[1];
     XI_PAD(78, 12)
 };
@@ -35076,8 +35125,8 @@ struct o_10178790_0 {
     uintptr_t f_40;
     uintptr_t f_44;
     uintptr_t f_48;
-    struct o_n8344 a_4c[5];
-    struct o_n9318 a_60[2];
+    struct o_n8401 a_4c[5];
+    struct o_n9373 a_60[2];
     XI_PAD(150, 44)
     uintptr_t f_17c;
 };
@@ -35115,14 +35164,14 @@ struct o_10179340_0 {
     XI_PAD(3c, 24)
     uint32_t f_54;
     XI_PAD(58, 76)
-    struct o_n7713 a_a4[1];
+    struct o_n7773 a_a4[1];
 };
 struct o_1017a3d0_v1 {
-    struct o_n7106 *f_0;
+    struct o_n7117 *f_0;
     XI_PAD(4, 12)
-    struct o_1005e140_0 *f_10;
+    struct o_10187460_0 *f_10;
     XI_PAD(14, 8)
-    struct o_n7096 *f_1c;
+    struct o_n7108 *f_1c;
     XI_PAD(20, 260)
     float f_124;
     float f_128;
@@ -35139,7 +35188,7 @@ struct o_1017a3d0_v1 {
     uintptr_t f_1bc;
     XI_PAD(1c0, 4)
     struct o_10188190_6 *f_1c4;
-    struct o_n8344 a_1c8[1];
+    struct o_n8401 a_1c8[1];
     uint16_t f_1cc;
     uint8_t f_1ce;
     uint8_t f_1cf;
@@ -35175,7 +35224,7 @@ struct o_1017a5e0_0 {
 };
 struct o_1017a5e0_v1 {
     uint32_t f_0;
-    struct o_n7303 *f_4;
+    struct o_n7335 *f_4;
     XI_PAD(8, 112)
 };
 struct o_1017a5e0_v4 {
@@ -35203,8 +35252,8 @@ struct o_1017a630_0 {
     uintptr_t f_40;
     uintptr_t f_44;
     uintptr_t f_48;
-    struct o_n8344 a_4c[5];
-    struct o_n9318 a_60[2];
+    struct o_n8401 a_4c[5];
+    struct o_n9373 a_60[2];
     XI_PAD(150, 44)
     uintptr_t f_17c;
 };
@@ -35292,7 +35341,7 @@ struct o_1017af30_0 {
     XI_PAD(0, 40)
     uint32_t f_28;
     uint32_t f_2c;
-    struct o_10003710_v50 *f_30;
+    struct o_10003710_v53 *f_30;
 };
 struct o_1017af80_v23 {
     uint32_t f_0;
@@ -35352,7 +35401,7 @@ struct o_1017b310_9 {
     uintptr_t f_40;
     XI_PAD(44, 40)
 };
-struct o_1017b310_v120 {
+struct o_1017b310_v121 {
     XI_PAD(0, 20)
     uintptr_t f_14;
     XI_PAD(18, 24)
@@ -35360,7 +35409,7 @@ struct o_1017b310_v120 {
     XI_PAD(34, 12)
     uintptr_t f_40;
 };
-struct o_1017b310_v122 {
+struct o_1017b310_v123 {
     XI_PAD(0, 20)
     uintptr_t f_14;
     XI_PAD(18, 24)
@@ -35426,14 +35475,14 @@ struct o_1017c820_5 {
     uint32_t f_60;
     uint32_t f_64;
 };
-struct o_n9380 {
+struct o_n9438 {
     uintptr_t f_0;
     uint32_t f_4;
     uintptr_t f_8;
 };
 struct o_1017c8b0_0 {
     XI_PAD(0, 226624)
-    struct o_n9380 a_37540[512];
+    struct o_n9438 a_37540[512];
     uint32_t f_38d40;
     XI_PAD(38d44, 408)
     unsigned char p_38edc[256];
@@ -35458,7 +35507,7 @@ struct o_1017c8b0_v30 {
     XI_PAD(9, 6)
     uint8_t f_f;
 };
-struct o_n9453 {
+struct o_n9508 {
     struct o_10186d00_v4 a_0[1];
     XI_PAD(78, 12)
 };
@@ -35482,55 +35531,55 @@ struct o_10181290_0 {
     uintptr_t f_40;
     uintptr_t f_44;
     uintptr_t f_48;
-    struct o_n8344 a_4c[5];
-    struct o_n9453 a_60[2];
+    struct o_n8401 a_4c[5];
+    struct o_n9508 a_60[2];
     XI_PAD(150, 116)
-    struct o_n8344 a_1c4[5];
+    struct o_n8401 a_1c4[5];
     uintptr_t f_1d8;
     XI_PAD(1dc, 352)
-    struct o_n8344 a_33c[5];
-    struct o_n9453 a_350[2];
+    struct o_n8401 a_33c[5];
+    struct o_n9508 a_350[2];
     XI_PAD(440, 116)
-    struct o_n8344 a_4b4[5];
-    struct o_n9453 a_4c8[2];
+    struct o_n8401 a_4b4[5];
+    struct o_n9508 a_4c8[2];
     XI_PAD(5b8, 116)
-    struct o_n8344 a_62c[5];
-    struct o_n9453 a_640[2];
+    struct o_n8401 a_62c[5];
+    struct o_n9508 a_640[2];
     XI_PAD(730, 116)
-    struct o_n8344 a_7a4[5];
-    struct o_n9453 a_7b8[2];
+    struct o_n8401 a_7a4[5];
+    struct o_n9508 a_7b8[2];
     XI_PAD(8a8, 116)
-    struct o_n8344 a_91c[5];
-    struct o_n9453 a_930[2];
+    struct o_n8401 a_91c[5];
+    struct o_n9508 a_930[2];
     XI_PAD(a20, 116)
-    struct o_n8344 a_a94[5];
-    struct o_n9453 a_aa8[2];
+    struct o_n8401 a_a94[5];
+    struct o_n9508 a_aa8[2];
     XI_PAD(b98, 116)
-    struct o_n8344 a_c0c[5];
-    struct o_n9453 a_c20[2];
+    struct o_n8401 a_c0c[5];
+    struct o_n9508 a_c20[2];
     XI_PAD(d10, 116)
-    struct o_n8344 a_d84[5];
-    struct o_n9453 a_d98[2];
+    struct o_n8401 a_d84[5];
+    struct o_n9508 a_d98[2];
     XI_PAD(e88, 116)
-    struct o_n8344 a_efc[5];
-    struct o_n9453 a_f10[2];
+    struct o_n8401 a_efc[5];
+    struct o_n9508 a_f10[2];
     XI_PAD(1000, 116)
-    struct o_n8344 a_1074[5];
-    struct o_n9453 a_1088[2];
+    struct o_n8401 a_1074[5];
+    struct o_n9508 a_1088[2];
     XI_PAD(1178, 116)
-    struct o_n8344 a_11ec[5];
-    struct o_n9453 a_1200[2];
+    struct o_n8401 a_11ec[5];
+    struct o_n9508 a_1200[2];
     XI_PAD(12f0, 116)
-    struct o_n8344 a_1364[5];
-    struct o_n9453 a_1378[2];
+    struct o_n8401 a_1364[5];
+    struct o_n9508 a_1378[2];
     XI_PAD(1468, 116)
-    struct o_n8344 a_14dc[5];
-    struct o_n9453 a_14f0[2];
+    struct o_n8401 a_14dc[5];
+    struct o_n9508 a_14f0[2];
     XI_PAD(15e0, 116)
-    struct o_n8344 a_1654[94];
-    struct o_n8344 a_17cc[94];
-    struct o_n8344 a_1944[94];
-    struct o_n8344 a_1abc[51719];
+    struct o_n8401 a_1654[94];
+    struct o_n8401 a_17cc[94];
+    struct o_n8401 a_1944[94];
+    struct o_n8401 a_1abc[51719];
 };
 struct o_10181530_0 {
     XI_PAD(0, 213808)
@@ -35578,7 +35627,7 @@ struct o_10183460_v1 {
     uint32_t f_0;
     XI_PAD(4, 64)
     unsigned char p_44[4];
-    struct o_n7451 *f_48;
+    struct o_n7483 *f_48;
     XI_PAD(4c, 44)
 };
 struct o_10183460_0 {
@@ -35626,15 +35675,15 @@ struct o_10186dd0_1 {
     struct o_10186d00_v4 a_0[1];
 };
 struct o_10186f40_0 {
-    struct o_n8344 a_0[7];
+    struct o_n8401 a_0[7];
 };
 struct o_10186f60_0 {
     XI_PAD(0, 24)
-    struct o_1001e4d0_v2 *f_18;
+    struct o_1027e470_v8 *f_18;
 };
 struct o_10186fd0_0 {
     XI_PAD(0, 24)
-    struct o_100bb9c0_v59 *f_18;
+    struct o_n8803 *f_18;
 };
 struct o_10186fe0_0 {
     XI_PAD(0, 28)
@@ -35642,7 +35691,7 @@ struct o_10186fe0_0 {
 };
 struct o_10186ff0_0 {
     XI_PAD(0, 28)
-    struct o_10052b70_0 *f_1c;
+    struct o_1000be50_v31 *f_1c;
 };
 struct o_10187000_0 {
     XI_PAD(0, 28)
@@ -35657,16 +35706,16 @@ struct o_10187460_0 {
     uintptr_t f_10;
 };
 struct o_101874f0_1 {
-    struct o_n8344 a_0[4];
-    struct o_n8240 *f_10;
+    struct o_n8401 a_0[4];
+    struct o_n8302 *f_10;
     uint32_t f_14;
 };
-struct o_101874f0_v127 {
+struct o_101874f0_v131 {
     uintptr_t f_0;
-    struct o_n7675 *f_4;
+    struct o_n7731 *f_4;
     uintptr_t f_8;
     XI_PAD(c, 8)
-    struct o_n8344 a_14[7];
+    struct o_n8401 a_14[7];
 };
 struct o_101875c0_0 {
     XI_PAD(0, 4)
@@ -35681,8 +35730,8 @@ struct o_101875e0_0 {
     struct o_1010d350_v33 *f_10;
 };
 struct o_10187600_0 {
-    struct o_n8344 a_0[6];
-    struct o_n8753 *f_18;
+    struct o_n8401 a_0[6];
+    struct o_n8806 *f_18;
     XI_PAD(1c, 8)
     uint32_t f_24;
     uint32_t f_28;
@@ -35738,8 +35787,8 @@ struct o_10187600_0 {
     uint32_t f_1a8;
 };
 struct o_101880b0_0 {
-    struct o_n8344 a_0[4];
-    struct o_1005e140_0 *f_10;
+    struct o_n8401 a_0[4];
+    struct o_10187460_0 *f_10;
 };
 struct o_10188190_0 {
     XI_PAD(0, 36)
@@ -35806,7 +35855,7 @@ struct o_10188190_0 {
     uint32_t f_1a8;
 };
 struct o_10188190_6 {
-    struct o_n8344 a_0[7];
+    struct o_n8401 a_0[7];
 };
 struct o_10188190_v6 {
     uint8_t f_0;
@@ -35850,7 +35899,7 @@ struct o_10188190_v6 {
     uint32_t f_40;
 };
 struct o_101889c0_v2 {
-    struct o_n8344 a_0[1];
+    struct o_n8401 a_0[1];
     uint32_t f_4;
     uint32_t f_8;
 };
@@ -35874,10 +35923,10 @@ struct o_10188a10_0 {
 };
 struct o_10188a10_v16 {
     uintptr_t f_0;
-    struct o_n7675 *f_4;
+    struct o_n7731 *f_4;
     uintptr_t f_8;
     XI_PAD(c, 8)
-    struct o_n8344 a_14[7];
+    struct o_n8401 a_14[7];
 };
 struct o_10188a50_1 {
     XI_PAD(0, 308)
@@ -35892,7 +35941,7 @@ struct o_10188b10_1 {
     uintptr_t f_18;
 };
 struct o_10188b10_v35 {
-    struct o_n8344 a_0[114];
+    struct o_n8401 a_0[114];
 };
 struct o_10189400_0 {
     uint32_t f_0;
@@ -35924,31 +35973,35 @@ struct o_10189400_0 {
     uint8_t f_5d;
 };
 struct o_10189bd0_0 {
-    struct o_n8344 a_0[10];
-    struct o_n7268 *f_28;
+    struct o_n8401 a_0[10];
+    struct o_n7293 *f_28;
 };
 struct o_1018a2f0_0 {
     XI_PAD(0, 48)
     uint32_t f_30;
 };
+struct o_1018ad50_0 {
+    uintptr_t f_0;
+    struct o_n8809 *f_4;
+};
 struct o_1018ad60_0 {
     XI_PAD(0, 4)
-    struct o_n7888 *f_4;
+    struct o_n7947 *f_4;
 };
 struct o_1018ad70_0 {
     uintptr_t f_0;
-    struct o_n8756 *f_4;
+    struct o_n8810 *f_4;
 };
 struct o_1018ad80_0 {
     XI_PAD(0, 4)
-    struct o_n8757 *f_4;
+    struct o_n8811 *f_4;
 };
 struct o_1018ada0_0 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     XI_PAD(c, 8)
-    struct o_n8344 a_14[3];
+    struct o_n8401 a_14[3];
     struct o_1018ada0_v1 *f_20;
 };
 struct o_1018ada0_v1 {
@@ -35958,43 +36011,43 @@ struct o_1018ada0_v1 {
 struct o_1018ade0_1 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_1018ade0_v145 *f_8;
+    struct o_1018ade0_v148 *f_8;
     XI_PAD(c, 8)
-    struct o_n8344 a_14[2];
+    struct o_n8401 a_14[2];
     float f_1c;
-    struct o_1018ade0_v129 *f_20;
-    struct o_n7676 *f_24;
-    struct o_n7676 *f_28;
+    struct o_1018ade0_v131 *f_20;
+    struct o_n7732 *f_24;
+    struct o_n7732 *f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
     XI_PAD(34, 2)
 };
-struct o_1018ade0_v123 {
+struct o_1018ade0_v125 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     XI_PAD(c, 8)
-    struct o_n8344 a_14[4];
+    struct o_n8401 a_14[4];
 };
-struct o_1018ade0_v129 {
+struct o_1018ade0_v131 {
     XI_PAD(0, 94)
 };
-struct o_1018ade0_v145 {
+struct o_1018ade0_v148 {
     uintptr_t f_0;
-    struct o_n7675 *f_4;
-    struct o_1018ade0_v145 *f_8;
+    struct o_n7731 *f_4;
+    struct o_1018ade0_v148 *f_8;
     XI_PAD(c, 8)
-    struct o_n8344 a_14[2];
+    struct o_n8401 a_14[2];
     float f_1c;
-    struct o_1018ade0_v129 *f_20;
-    struct o_n7676 *f_24;
-    struct o_n7676 *f_28;
+    struct o_1018ade0_v131 *f_20;
+    struct o_n7732 *f_24;
+    struct o_n7732 *f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
     XI_PAD(34, 2)
 };
 struct o_1018b8c0_0 {
-    struct o_n8344 a_0[112];
+    struct o_n8401 a_0[112];
 };
 struct o_1018b8d0_0 {
     XI_PAD(0, 448)
@@ -36006,14 +36059,17 @@ struct o_1018bb10_0 {
 };
 struct o_1018bb20_0 {
     XI_PAD(0, 472)
-    struct o_10003710_v50 *f_1d8;
+    struct o_10003710_v53 *f_1d8;
 };
-struct o_n8764 {
+struct o_1018bd30_0 {
+    struct o_n8401 a_0[1];
+};
+struct o_n8818 {
     uint8_t f_0;
     XI_PAD(1, 215999)
 };
 struct o_1018c0c0_v2 {
-    struct o_n8764 a_0[1];
+    struct o_n8818 a_0[1];
 };
 struct o_1018c610_0 {
     XI_PAD(0, 4)
@@ -36078,7 +36134,7 @@ struct o_1018c810_v1 {
     XI_PAD(10, 12)
     uint16_t f_1c;
     XI_PAD(1e, 2)
-    struct o_n7088 *f_20;
+    struct o_n7105 *f_20;
     uint8_t a_24[1];
 };
 struct o_1018c870_0 {
@@ -36126,7 +36182,7 @@ struct o_1018c940_1 {
     struct o_1018c940_3 *f_c;
 };
 struct o_1018c940_2 {
-    struct o_n7650 *f_0;
+    struct o_n7700 *f_0;
     XI_PAD(4, 116)
     uintptr_t f_78;
     XI_PAD(7c, 36)
@@ -36135,11 +36191,11 @@ struct o_1018c940_2 {
 };
 struct o_1018c940_3 {
     XI_PAD(0, 4)
-    struct o_n7650 **f_4;
+    struct o_n7700 **f_4;
     XI_PAD(8, 4)
 };
 struct o_1018c940_r {
-    struct o_n7126 *f_0;
+    struct o_n7140 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -36152,13 +36208,13 @@ struct o_1018c940_r {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[15];
-    struct o_n7134 *f_70;
+    struct o_n8401 a_34[15];
+    struct o_n7150 *f_70;
     XI_PAD(74, 1896)
 };
 struct o_1018c940_v19 {
     XI_PAD(0, 4)
-    struct o_n7650 **f_4;
+    struct o_n7700 **f_4;
 };
 struct o_1018c940_v25 {
     uintptr_t f_0;
@@ -36207,7 +36263,7 @@ struct o_1018c980_v82 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[16];
+    struct o_n8401 a_34[16];
 };
 struct o_1018ca20_0 {
     XI_PAD(0, 3)
@@ -36224,14 +36280,14 @@ struct o_1018ca20_v0 {
     XI_PAD(10, 12)
     uint16_t f_1c;
     XI_PAD(1e, 2)
-    struct o_n7088 *f_20;
+    struct o_n7105 *f_20;
     XI_PAD(24, 1)
 };
 struct o_1018ce80_0 {
     XI_PAD(0, 3)
     uint8_t f_3;
     XI_PAD(4, 8)
-    struct o_n8765 *f_c;
+    struct o_n8819 *f_c;
 };
 struct o_1018d0d0_0 {
     uintptr_t f_0;
@@ -36273,7 +36329,7 @@ struct o_1018d3d0_0 {
     void *f_4;
 };
 struct o_1018d410_1 {
-    struct o_n8994 a_0[1];
+    struct o_n9053 a_0[1];
 };
 struct o_1018d4a0_1 {
     uintptr_t f_0;
@@ -36340,7 +36396,7 @@ struct o_1018e4d0_1 {
     uint16_t a_0[100];
     uint8_t f_c8;
     XI_PAD(c9, 3)
-    struct o_10003710_v50 *f_cc;
+    struct o_10003710_v53 *f_cc;
     XI_PAD(d0, 4)
     uint32_t f_d4;
     uint16_t f_d8;
@@ -36441,7 +36497,7 @@ struct o_1018eaa0_0 {
 };
 struct o_1018eaa0_v4 {
     XI_PAD(0, 204)
-    struct o_n7286 *f_cc;
+    struct o_n7317 *f_cc;
     XI_PAD(d0, 16)
 };
 struct o_1018eaa0_v6 {
@@ -36461,8 +36517,15 @@ struct o_1018ebc0_v4 {
     struct o_1018e780_v5 *a_4[23];
     uint8_t f_60;
 };
+struct o_n9364 {
+    XI_PAD(0, 4)
+    struct o_10065250_v113 *f_4;
+    XI_PAD(8, 8)
+};
 struct o_1018fa00_1 {
-    struct o_n8344 a_0[2182];
+    struct o_n8401 a_0[8];
+    struct o_n9364 a_20[543];
+    XI_PAD(2210, 8)
     struct o_100030c0_v5 **f_2218;
     uintptr_t *f_221c;
 };
@@ -36485,7 +36548,7 @@ struct o_10190950_0 {
     uint32_t f_8;
     uint32_t f_c;
     XI_PAD(10, 8)
-    struct o_n8769 *f_18;
+    struct o_n8823 *f_18;
 };
 struct o_10190950_1 {
     XI_PAD(0, 61716)
@@ -36507,7 +36570,7 @@ struct o_101918c0_0 {
     XI_PAD(8, 4)
     uint32_t f_c;
     XI_PAD(10, 8)
-    struct o_n8772 *f_18;
+    struct o_n8826 *f_18;
 };
 struct o_10191960_0 {
     XI_PAD(0, 4)
@@ -36520,13 +36583,13 @@ struct o_10191960_0 {
 struct o_10191ab0_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7940 *f_8;
+    struct o_n7997 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
     XI_PAD(10, 4)
-    struct o_1001e410_v3 **f_14;
-    struct o_n7941 *f_18;
+    struct o_100dfde0_6 **f_14;
+    struct o_n7998 *f_18;
     uint32_t f_1c;
     uint8_t f_20;
 };
@@ -36602,7 +36665,7 @@ struct o_101951f0_1 {
     uintptr_t f_c;
 };
 struct o_10195220_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     XI_PAD(8, 1)
     uint8_t f_9;
     uint8_t f_a;
@@ -36638,7 +36701,7 @@ struct o_10195330_v4 {
     float f_8;
 };
 struct o_10195350_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     XI_PAD(8, 1)
     uint8_t f_9;
 };
@@ -36748,6 +36811,7 @@ struct o_10196f30_v5 {
     uint32_t f_0;
     XI_PAD(4, 68)
     uint32_t f_48;
+    XI_PAD(4c, 4)
 };
 struct o_10196f60_0 {
     XI_PAD(0, 32)
@@ -36758,7 +36822,7 @@ struct o_10196f60_0 {
     uint32_t f_34;
 };
 struct o_10197300_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     void *f_8;
     XI_PAD(c, 76)
 };
@@ -36766,25 +36830,25 @@ struct o_10197a70_2 {
     XI_PAD(0, 88)
 };
 struct o_10197a90_0 {
-    struct o_n7943 *f_0;
+    struct o_n8000 *f_0;
     XI_PAD(4, 4)
-    struct o_n7944 *f_8;
+    struct o_n7702 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
     XI_PAD(10, 4)
     uintptr_t f_14;
     uintptr_t f_18;
-    struct o_n9018 a_1c[5];
+    struct o_n9337 a_1c[5];
 };
 struct o_10197f00_0 {
-    struct o_n7943 *f_0;
+    struct o_n8000 *f_0;
     XI_PAD(4, 4)
-    struct o_n7944 *f_8;
+    struct o_n7702 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     uintptr_t f_18;
-    struct o_n9018 a_1c[10];
+    struct o_n9337 a_1c[10];
 };
 struct o_10197f50_0 {
     uintptr_t f_0;
@@ -36793,7 +36857,7 @@ struct o_10197f50_0 {
     XI_PAD(c, 8)
     uintptr_t f_14;
     uintptr_t f_18;
-    struct o_n9018 a_1c[10];
+    struct o_n9337 a_1c[10];
 };
 struct o_10197f90_0 {
     uintptr_t f_0;
@@ -36802,16 +36866,16 @@ struct o_10197f90_0 {
     XI_PAD(c, 8)
     uintptr_t f_14;
     uintptr_t f_18;
-    struct o_n9018 a_1c[10];
+    struct o_n9337 a_1c[10];
 };
 struct o_10198320_0 {
-    struct o_n7943 *f_0;
+    struct o_n8000 *f_0;
     XI_PAD(4, 4)
-    struct o_n7944 *f_8;
+    struct o_n7702 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     uintptr_t f_18;
-    struct o_n9018 a_1c[6];
+    struct o_n9337 a_1c[6];
 };
 struct o_10198370_0 {
     uintptr_t f_0;
@@ -36820,10 +36884,7 @@ struct o_10198370_0 {
     XI_PAD(c, 8)
     uintptr_t f_14;
     uintptr_t f_18;
-    struct o_n9018 a_1c[6];
-};
-struct o_10198fa0_0 {
-    struct o_n8344 a_0[6];
+    struct o_n9337 a_1c[6];
 };
 struct o_10199090_0 {
     uint8_t f_0;
@@ -36831,7 +36892,7 @@ struct o_10199090_0 {
     uint8_t f_2;
 };
 struct o_101990c0_0 {
-    struct o_n8344 a_0[3];
+    struct o_n8401 a_0[3];
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -36839,15 +36900,13 @@ struct o_101990c0_0 {
     uintptr_t f_14;
 };
 struct o_10199140_0 {
-    struct o_n8344 a_0[6];
+    struct o_n8401 a_0[6];
 };
 struct o_101992c0_0 {
-    struct o_n8344 a_0[13];
-    struct o_1019df40_1 *f_34;
-    struct o_1019df40_1 *f_38;
+    struct o_n8401 a_0[15];
 };
 struct o_101992f0_0 {
-    struct o_n8344 a_0[11];
+    struct o_n8401 a_0[11];
 };
 struct o_10199500_0 {
     XI_PAD(0, 44)
@@ -36857,12 +36916,12 @@ struct o_10199500_0 {
     uint32_t f_38;
 };
 struct o_10199750_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     void *f_8;
     XI_PAD(c, 56)
 };
 struct o_10199780_0 {
-    struct o_n8344 a_0[14];
+    struct o_n8401 a_0[14];
 };
 struct o_10199cb0_0 {
     XI_PAD(0, 36)
@@ -36879,10 +36938,10 @@ struct o_1019a690_0 {
     uintptr_t f_38;
 };
 struct o_1019a6e0_0 {
-    struct o_n8344 a_0[13];
+    struct o_n8401 a_0[13];
 };
 struct o_1019a720_0 {
-    struct o_n8344 a_0[13];
+    struct o_n8401 a_0[13];
 };
 struct o_1019a810_0 {
     XI_PAD(0, 8)
@@ -36901,13 +36960,9 @@ struct o_1019a860_0 {
     uintptr_t a_14[9];
 };
 struct o_1019a8d0_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7885 *f_8;
-    XI_PAD(c, 40)
-    struct o_1019df40_1 *f_34;
-    XI_PAD(38, 8)
-    struct o_1019df40_1 *f_40;
-    XI_PAD(44, 20)
+    struct o_n8401 a_0[2];
+    struct o_n7708 *f_8;
+    XI_PAD(c, 76)
 };
 struct o_1019ad20_0 {
     XI_PAD(0, 52)
@@ -36922,9 +36977,8 @@ struct o_1019ad20_0 {
     uintptr_t f_54;
 };
 struct o_1019af50_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7918 *f_8;
-    XI_PAD(c, 70)
+    struct o_n8401 a_0[20];
+    XI_PAD(50, 2)
 };
 struct o_1019b5e0_0 {
     XI_PAD(0, 40)
@@ -36938,9 +36992,12 @@ struct o_1019b5e0_0 {
     uint32_t f_44;
 };
 struct o_1019b890_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     void *f_8;
     XI_PAD(c, 48)
+};
+struct o_1019b950_0 {
+    struct o_n8401 a_0[15];
 };
 struct o_1019bc10_0 {
     XI_PAD(0, 32)
@@ -36953,27 +37010,15 @@ struct o_1019bc10_0 {
     XI_PAD(38, 4)
 };
 struct o_1019bcb0_0 {
-    uintptr_t f_0;
-    XI_PAD(4, 4)
+    struct o_n8401 a_0[2];
     void *f_8;
-    XI_PAD(c, 20)
-    struct o_1019df40_1 *f_20;
-    struct o_1019df40_1 *f_24;
-    uintptr_t f_28;
+    XI_PAD(c, 32)
 };
 struct o_1019bfa0_0 {
-    uintptr_t f_0;
-    XI_PAD(4, 4)
-    uintptr_t f_8;
-    XI_PAD(c, 20)
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
+    struct o_n8401 a_0[11];
 };
 struct o_1019bfe0_0 {
-    uintptr_t f_0;
-    XI_PAD(4, 4)
-    uintptr_t f_8;
+    struct o_n8401 a_0[3];
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -36982,36 +37027,22 @@ struct o_1019bfe0_0 {
     XI_PAD(18, 1)
 };
 struct o_1019c0c0_0 {
-    uintptr_t f_0;
-    XI_PAD(4, 4)
-    uintptr_t f_8;
-    XI_PAD(c, 8)
-    uintptr_t f_14;
+    struct o_n8401 a_0[6];
     uint8_t a_18[1];
 };
+struct o_1019c100_0 {
+    struct o_n8401 a_0[6];
+    unsigned char p_18[1];
+};
 struct o_1019c190_0 {
-    uintptr_t f_0;
-    XI_PAD(4, 4)
-    uintptr_t f_8;
+    struct o_n8401 a_0[3];
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
     XI_PAD(10, 4)
     uintptr_t f_14;
     uintptr_t f_18;
-    uintptr_t f_1c;
-    XI_PAD(20, 4)
-};
-struct o_1019c210_0 {
-    uintptr_t f_0;
-    XI_PAD(4, 4)
-    uintptr_t f_8;
-    XI_PAD(c, 8)
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uint16_t f_20;
-    uint16_t f_22;
+    XI_PAD(1c, 8)
 };
 struct o_1019c800_0 {
     XI_PAD(0, 40)
@@ -37038,7 +37069,7 @@ struct o_1019cfa0_v2 {
     XI_PAD(0, 10)
 };
 struct o_1019d320_0 {
-    struct o_n8344 a_0[17];
+    struct o_n8401 a_0[17];
     XI_PAD(44, 1)
     uint8_t f_45;
     uint8_t f_46;
@@ -37051,7 +37082,7 @@ struct o_1019d4b0_3 {
     XI_PAD(28, 2)
 };
 struct o_1019d580_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_101190f0_0 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
@@ -37061,19 +37092,19 @@ struct o_1019d580_0 {
     XI_PAD(18, 4)
 };
 struct o_1019d6b0_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_101190f0_0 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     unsigned char p_18[2];
 };
 struct o_1019d790_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7936 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7710 *f_8;
     XI_PAD(c, 64)
 };
 struct o_1019d8b0_0 {
-    struct o_n8344 a_0[9];
+    struct o_n8401 a_0[9];
     uint8_t f_24;
     XI_PAD(25, 3)
     uintptr_t f_28;
@@ -37088,10 +37119,7 @@ struct o_1019d8b0_0 {
     uintptr_t f_48;
 };
 struct o_1019df40_0 {
-    struct o_n8344 a_0[19];
-};
-struct o_1019df40_1 {
-    uintptr_t a_0[2];
+    struct o_n8401 a_0[19];
 };
 struct o_1019dfa0_0 {
     uintptr_t f_0;
@@ -37177,12 +37205,12 @@ struct o_1019ebb0_0 {
 };
 struct o_1019ebb0_v2 {
     XI_PAD(0, 4)
-    struct o_101c9550_v149 ***f_4;
+    struct o_101c9550_v150 ***f_4;
     XI_PAD(8, 32)
 };
 struct o_1019ec00_0 {
     XI_PAD(0, 44)
-    struct o_10065250_v108 *f_2c;
+    struct o_10065250_v113 *f_2c;
     XI_PAD(30, 4)
     uintptr_t f_34;
     uintptr_t f_38;
@@ -37198,6 +37226,10 @@ struct o_1019ed10_0 {
     uintptr_t f_3c;
     uintptr_t f_40;
     XI_PAD(44, 8)
+    float f_4c;
+};
+struct o_1019ed40_0 {
+    XI_PAD(0, 76)
     float f_4c;
 };
 struct o_1019ed50_0 {
@@ -37222,7 +37254,7 @@ struct o_1019f670_0 {
 };
 struct o_1019f740_1 {
     uintptr_t f_0;
-    struct o_1000f790_v127 **f_4;
+    struct o_1000be50_v51 **f_4;
     uintptr_t f_8;
 };
 struct o_1019f8b0_0 {
@@ -37232,7 +37264,7 @@ struct o_1019f8b0_0 {
 };
 struct o_1019f8b0_v0 {
     uintptr_t f_0;
-    struct o_n7771 *f_4;
+    struct o_n7831 *f_4;
 };
 struct o_1019f940_6 {
     XI_PAD(0, 272)
@@ -37244,7 +37276,7 @@ struct o_1019fa40_0 {
 };
 struct o_1019fa40_v0 {
     uintptr_t f_0;
-    struct o_n7822 *f_4;
+    struct o_n7882 *f_4;
 };
 struct o_101a08a0_0 {
     uintptr_t f_0;
@@ -37264,7 +37296,7 @@ struct o_101a08c0_0 {
     struct o_101a08c0_v0 *f_14;
     struct o_101a08c0_v0 *f_18;
 };
-struct o_n9454 {
+struct o_n9509 {
     uint32_t *f_0;
     uint32_t *f_4;
     XI_PAD(8, 256)
@@ -37277,10 +37309,10 @@ struct o_n9454 {
     uintptr_t f_120;
 };
 struct o_101a08c0_v0 {
-    struct o_n9454 a_0[1];
+    struct o_n9509 a_0[1];
 };
 struct o_101a0950_1 {
-    struct o_n9454 a_0[1];
+    struct o_n9509 a_0[1];
 };
 struct o_101a09d0_0 {
     XI_PAD(0, 24)
@@ -37311,13 +37343,13 @@ struct o_101a0cc0_0 {
     XI_PAD(19, 3)
     struct o_101a0950_1 *f_1c;
 };
-struct o_n9366 {
+struct o_n9426 {
     uint32_t f_0;
     XI_PAD(4, 288)
 };
 struct o_101a0cc0_v13 {
     XI_PAD(0, 4)
-    struct o_n9366 a_4[1];
+    struct o_n9426 a_4[1];
 };
 struct o_101a0d30_1 {
     XI_PAD(0, 4)
@@ -37339,13 +37371,13 @@ struct o_101a0d30_2 {
 struct o_101a0d30_v225 {
     XI_PAD(0, 292)
 };
-struct o_n8794 {
+struct o_n8850 {
     XI_PAD(0, 4)
     uint32_t f_4;
     XI_PAD(8, 288)
 };
 struct o_101a0d30_v228 {
-    struct o_n8794 a_0[1];
+    struct o_n8850 a_0[1];
 };
 struct o_101a0d30_v259 {
     XI_PAD(0, 268)
@@ -37363,7 +37395,7 @@ struct o_101a0e30_1 {
 };
 struct o_101a0e30_v186 {
     XI_PAD(0, 4)
-    struct o_n9366 a_4[1];
+    struct o_n9426 a_4[1];
 };
 struct o_101a0f30_0 {
     XI_PAD(0, 4)
@@ -37384,7 +37416,7 @@ struct o_101a1180_0 {
     XI_PAD(19, 3)
     struct o_101a0950_1 *f_1c;
 };
-struct o_n9311 {
+struct o_n9366 {
     uint32_t f_0;
     XI_PAD(4, 256)
     uint32_t f_104;
@@ -37398,7 +37430,7 @@ struct o_n9311 {
 };
 struct o_101a1180_t3 {
     XI_PAD(0, 4)
-    struct o_n9311 a_4[1];
+    struct o_n9366 a_4[1];
 };
 struct o_101a1210_0 {
     XI_PAD(0, 12)
@@ -37417,10 +37449,10 @@ struct o_101a1250_1 {
     struct o_101a1250_t3 *f_90;
 };
 struct o_101a1250_9 {
-    struct o_n9454 a_0[1];
+    struct o_n9509 a_0[1];
 };
 struct o_101a1250_t3 {
-    struct o_n9454 a_0[1];
+    struct o_n9509 a_0[1];
 };
 struct o_101a12b0_0 {
     uintptr_t f_0;
@@ -37555,21 +37587,21 @@ struct o_101a1810_v2 {
     uint8_t f_0;
     XI_PAD(1, 60)
 };
-struct o_n8795 {
+struct o_n8851 {
     uint8_t f_0;
     XI_PAD(1, 60)
 };
 struct o_101a1910_0 {
     XI_PAD(0, 4)
-    struct o_n8795 a_4[1];
+    struct o_n8851 a_4[1];
 };
-struct o_n9446 {
+struct o_n9504 {
     uintptr_t f_0;
     XI_PAD(4, 376)
 };
 struct o_101a1b30_0 {
     uintptr_t f_0;
-    struct o_n9446 a_4[21];
+    struct o_n9504 a_4[21];
     XI_PAD(1f30, 280)
     uintptr_t f_2048;
     XI_PAD(204c, 388)
@@ -37584,11 +37616,11 @@ struct o_101a1b90_0 {
     XI_PAD(0, 4)
     struct x_YmDistMmdElem a_4[1];
 };
-struct o_n9285 {
+struct o_n9340 {
     uintptr_t f_0;
 };
 struct o_101a1b90_3 {
-    struct o_n9285 a_0[1];
+    struct o_n9340 a_0[1];
 };
 struct o_101a1c60_0 {
     uintptr_t f_0;
@@ -37659,7 +37691,7 @@ struct o_101a2890_0 {
     uint32_t f_1dbc;
     uint32_t f_1dc0;
 };
-struct o_n8804 {
+struct o_n8860 {
     XI_PAD(0, 15)
     uint8_t f_f;
 };
@@ -37669,7 +37701,7 @@ struct o_101a2980_1 {
     XI_PAD(1dbc, 4)
     uintptr_t f_1dc0;
     XI_PAD(1dc4, 2)
-    struct o_n8804 a_1dc6[1];
+    struct o_n8860 a_1dc6[1];
 };
 struct o_101a29f0_0 {
     struct x_menu_conf1 a_0[7608];
@@ -37735,20 +37767,6 @@ struct o_101a2c80_0 {
     unsigned char p_234c[18];
     uint8_t f_235e;
 };
-struct o_101a2e00_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uint8_t f_c;
-    uint8_t f_d;
-    uint8_t f_e;
-    uint8_t f_f;
-    uint32_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-};
 struct o_101a2e60_0 {
     uintptr_t f_0;
     XI_PAD(4, 24)
@@ -37764,21 +37782,21 @@ struct o_101a32b0_0 {
 };
 struct o_101a3300_0 {
     XI_PAD(0, 4)
-    struct o_n8805 *f_4;
+    struct o_n8861 *f_4;
     XI_PAD(8, 6)
     uint8_t f_e;
     uint8_t f_f;
 };
 struct o_101a3500_0 {
     XI_PAD(0, 4)
-    struct o_n8805 *f_4;
+    struct o_n8861 *f_4;
     XI_PAD(8, 4)
     uint8_t f_c;
     uint8_t f_d;
     XI_PAD(e, 2)
 };
 struct o_101a37a0_0 {
-    struct o_n8344 a_0[1];
+    struct o_n8401 a_0[1];
     uint32_t **f_4;
 };
 struct o_101a3930_0 {
@@ -37788,15 +37806,15 @@ struct o_101a3930_0 {
     struct o_100de9a0_0 *f_24;
 };
 struct o_101a3cf0_0 {
-    struct o_n8344 a_0[10];
+    struct o_n8401 a_0[10];
     XI_PAD(28, 1)
     uint8_t f_29;
 };
 struct o_101a3d90_0 {
     XI_PAD(0, 8)
-    struct o_n8806 *f_8;
+    uintptr_t f_8;
     XI_PAD(c, 24)
-    struct o_n8807 *f_24;
+    struct o_n8862 *f_24;
 };
 struct o_101a43b0_0 {
     XI_PAD(0, 8)
@@ -37813,18 +37831,6 @@ struct o_101a43b0_v4 {
     uint32_t f_1dbc;
     uintptr_t f_1dc0;
 };
-struct o_101a4410_0 {
-    XI_PAD(0, 8)
-    struct o_n8806 *f_8;
-};
-struct o_101a4440_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uint8_t f_c;
-    uint8_t f_d;
-    uint8_t f_e;
-};
 struct o_101a4480_0 {
     XI_PAD(0, 12)
     uint8_t f_c;
@@ -37839,7 +37845,7 @@ struct o_101a47d0_0 {
     uint8_t f_48;
 };
 struct o_101a47e0_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     void *f_8;
     XI_PAD(c, 20)
     struct o_101a47e0_v0 *f_20;
@@ -37861,25 +37867,26 @@ struct o_101a5610_0 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    XI_PAD(c, 8)
+    uintptr_t f_c;
+    uintptr_t f_10;
     uintptr_t f_14;
     uintptr_t f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     uintptr_t f_24;
-    XI_PAD(28, 4)
-    struct o_n8344 a_2c[6];
-    struct o_n7208 *f_44;
+    uintptr_t f_28;
+    struct o_n8401 a_2c[6];
+    struct o_n7231 *f_44;
 };
 struct o_101a5da0_1 {
     XI_PAD(0, 8)
     uintptr_t f_8;
     XI_PAD(c, 8)
     struct x_FsMacroContainer *f_14;
-    struct o_n7970 *f_18;
+    struct o_n8027 *f_18;
     uintptr_t f_1c;
     XI_PAD(20, 12)
-    struct o_n7207 *a_2c[6];
+    struct o_n7230 *a_2c[6];
     uintptr_t f_44;
 };
 struct o_101a5da0_v63 {
@@ -37893,84 +37900,21 @@ struct o_101a5ec0_0 {
 struct o_101a5f10_0 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_n7206 *f_8;
+    struct o_n7229 *f_8;
 };
 struct o_101a6430_0 {
-    struct o_n8344 a_0[3];
+    struct o_n8401 a_0[3];
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
 };
-struct o_101a6560_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    XI_PAD(c, 8)
-    struct o_101a6560_v4 *f_14;
-};
-struct o_101a6560_v4 {
-    XI_PAD(0, 7608)
-    uintptr_t f_1db8;
-    XI_PAD(1dbc, 4)
-    uintptr_t f_1dc0;
-    XI_PAD(1dc4, 1433)
-    uint8_t f_235d;
-    uint8_t f_235e;
-};
-struct o_101a65e0_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    struct o_n7209 *f_8;
-    XI_PAD(c, 8)
-    struct o_n7210 *f_14;
-    uint32_t **f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    XI_PAD(28, 4)
-    struct o_n8344 a_2c[16];
-    XI_PAD(6c, 1)
-};
-struct o_101a6610_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    XI_PAD(c, 8)
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-};
 struct o_101a69d0_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    XI_PAD(c, 8)
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    XI_PAD(28, 4)
-    struct o_n8344 a_2c[16];
-    uint8_t f_6c;
-};
-struct o_101a69f0_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    void *f_8;
-    XI_PAD(c, 8)
-    struct o_n7210 *f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    XI_PAD(28, 4)
-    struct o_n8344 a_2c[16];
+    struct o_n8401 a_0[27];
     uint8_t f_6c;
 };
 struct o_101a6c10_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7993 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n8047 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -37983,8 +37927,8 @@ struct o_101a6c10_0 {
     unsigned char p_25[1];
 };
 struct o_101a7170_1 {
-    struct o_n8344 a_0[2];
-    struct o_n7993 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n8047 *f_8;
     XI_PAD(c, 8)
     struct o_10018310_3 *f_14;
     XI_PAD(18, 4)
@@ -37993,33 +37937,33 @@ struct o_101a7170_1 {
     XI_PAD(21, 3)
     uint8_t f_24;
 };
-struct o_101a7170_v57 {
+struct o_101a7170_v58 {
     XI_PAD(0, 97)
     uint8_t f_61;
 };
 struct o_101a7280_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7211 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7234 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
     XI_PAD(10, 4)
     uintptr_t f_14;
 };
-struct o_n8816 {
+struct o_n8870 {
     uint8_t f_0;
     uint8_t f_1;
     uint16_t f_2;
 };
 struct o_101a74f0_0 {
-    struct o_n8816 a_0[1];
+    struct o_n8870 a_0[1];
 };
 struct o_101a75a0_2 {
-    struct o_n9285 a_0[20];
+    struct o_n9340 a_0[20];
 };
 struct o_101a75c0_1 {
     XI_PAD(0, 16)
-    struct o_n8816 a_10[1];
+    struct o_n8870 a_10[1];
 };
 struct o_101a77c0_v1 {
     union {
@@ -38029,7 +37973,7 @@ struct o_101a77c0_v1 {
 };
 struct o_101a8610_0 {
     XI_PAD(0, 1604)
-    struct o_n9347 a_644[20];
+    struct o_n9406 a_644[20];
     uint8_t f_66c;
 };
 struct o_101a8750_0 {
@@ -38047,6 +37991,9 @@ struct o_101a8a60_0 {
     uintptr_t f_0;
     struct o_101a8a40_v1 *f_4;
 };
+struct o_101a8c80_0 {
+    struct o_n7437 *f_0;
+};
 struct o_101a8c80_v10 {
     uint32_t *f_0;
     XI_PAD(4, 132)
@@ -38056,12 +38003,19 @@ struct o_101a8c80_v10 {
     XI_PAD(10e, 1)
 };
 struct o_101a8c80_v17 {
-    uint32_t **f_0;
+    struct o_101a8c80_0 *f_0;
     uintptr_t f_4;
     XI_PAD(8, 40)
 };
 struct o_101a8c80_v37 {
-    XI_PAD(0, 409668)
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    XI_PAD(c, 8)
+    uintptr_t f_14;
+    XI_PAD(18, 104)
+    uintptr_t f_80;
+    XI_PAD(84, 409536)
     struct o_100800a0_v5 *f_64044;
 };
 struct o_101a8c80_v44 {
@@ -38072,8 +38026,16 @@ struct o_101a8c80_v44 {
 struct o_101aa000_6 {
     struct o_10196f30_v5 *f_0;
 };
+struct o_101aa000_7 {
+    struct o_101aa000_v353 *f_0;
+};
+struct o_101aa000_v353 {
+    uint32_t f_0;
+    XI_PAD(4, 68)
+    uint32_t f_48;
+};
 struct o_101aa000_v358 {
-    struct o_10196f30_v5 *f_0;
+    struct o_101aa000_v353 *f_0;
     XI_PAD(4, 67)
 };
 struct o_101aaa50_2 {
@@ -38083,23 +38045,19 @@ struct o_101aaa50_2 {
     uintptr_t f_c;
 };
 struct o_101ab4b0_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    struct o_n7209 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7232 *f_8;
     XI_PAD(c, 8)
-    struct o_n7210 *f_14;
+    struct o_n7233 *f_14;
     uint32_t **f_18;
-    uintptr_t f_1c;
+    XI_PAD(1c, 4)
     uintptr_t f_20;
-    uintptr_t f_24;
-    XI_PAD(28, 4)
-    struct o_n8344 a_2c[16];
-    XI_PAD(6c, 1)
+    XI_PAD(24, 73)
 };
 struct o_101ab520_v100 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7294 *f_8;
+    struct o_n7326 *f_8;
     XI_PAD(c, 20)
     uint8_t f_20;
     XI_PAD(21, 3)
@@ -38116,7 +38074,7 @@ struct o_101ab520_v12 {
     XI_PAD(24, 44)
 };
 struct o_101ab520_v21 {
-    struct o_n8344 a_0[10];
+    struct o_n8401 a_0[10];
     XI_PAD(28, 2)
 };
 struct o_101ab520_v28 {
@@ -38162,15 +38120,13 @@ struct o_101ab520_v69 {
     uint32_t f_54;
 };
 struct o_101ab520_v84 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    struct o_n8235 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n8297 *f_8;
     XI_PAD(c, 8)
-    struct o_n7903 *f_14;
-    uintptr_t f_18;
+    struct o_n7962 *f_14;
+    XI_PAD(18, 4)
     uintptr_t f_1c;
-    uintptr_t f_20;
-    XI_PAD(24, 72)
+    XI_PAD(20, 76)
     uint8_t f_6c;
 };
 struct o_101abb40_0 {
@@ -38482,7 +38438,7 @@ struct o_101adf20_7 {
     uintptr_t f_6c;
     uintptr_t f_70;
 };
-struct o_n8826 {
+struct o_n8881 {
     uint8_t f_0;
     XI_PAD(1, 120)
 };
@@ -38490,7 +38446,7 @@ struct o_101adf20_1 {
     struct o_101adf20_7 a_0[4];
     uint32_t f_4;
     uint32_t f_8;
-    struct o_n8826 a_c[2];
+    struct o_n8881 a_c[2];
     XI_PAD(fe, 2)
     uint32_t f_100;
     uint8_t f_104;
@@ -38500,21 +38456,28 @@ struct o_101ae3e0_3 {
     XI_PAD(0, 61704)
     uint32_t f_f108;
 };
+struct o_101ae600_v127 {
+    struct o_n8401 a_0[15426];
+    uint32_t f_f108;
+};
+struct o_101ae600_v130 {
+    struct o_10064440_0 a_0[96];
+};
 struct o_101ae720_v125 {
-    struct o_10065250_v108 *f_0;
+    struct o_10065250_v113 *f_0;
 };
 struct o_101ae720_7 {
     struct o_101ae720_v125 a_0[2];
 };
 struct o_101aebe0_0 {
-    struct o_n8344 a_0[12];
+    struct o_n8401 a_0[12];
 };
 struct o_101aec00_0 {
     XI_PAD(0, 44)
     uint32_t f_2c;
 };
 struct o_101af0f0_0 {
-    struct o_n8344 a_0[13];
+    struct o_n8401 a_0[13];
 };
 struct o_101af630_v2 {
     uintptr_t f_0;
@@ -38524,7 +38487,7 @@ struct o_101af630_v2 {
     uintptr_t f_18;
 };
 struct o_101afb40_0 {
-    struct o_n8344 a_0[10];
+    struct o_n8401 a_0[10];
 };
 struct o_101afb80_v0 {
     uintptr_t f_0;
@@ -38601,6 +38564,10 @@ struct o_101b46a0_0 {
     uint8_t f_e;
     uint8_t f_f;
 };
+struct o_101b46d0_0 {
+    XI_PAD(0, 4)
+    struct o_10065250_v113 *f_4;
+};
 struct o_101b4710_0 {
     uintptr_t f_0;
     uint32_t f_4;
@@ -38653,14 +38620,14 @@ struct o_101b5020_0 {
     uint32_t f_1c4;
     uint32_t f_1c8;
 };
-struct o_n9278 {
+struct o_n9332 {
     uintptr_t f_0;
     XI_PAD(4, 28910)
     uint8_t f_70f2;
     XI_PAD(70f3, 3389)
 };
 struct o_101b56c0_0 {
-    struct o_n9278 a_0[1];
+    struct o_n9332 a_0[1];
     XI_PAD(7e30, 4)
     uintptr_t f_7e34;
     uintptr_t f_7e38;
@@ -38716,11 +38683,8 @@ struct o_101b56c0_0 {
     XI_PAD(89fc, 632)
     uint32_t f_8c74;
 };
-struct o_101b5800_0 {
-    struct o_102450e0_v17 *f_0;
-};
 struct o_101b5c70_0 {
-    struct o_n8344 a_0[15426];
+    struct o_n8401 a_0[15426];
     uint32_t f_f108;
 };
 struct o_101b5cc0_0 {
@@ -38805,17 +38769,17 @@ struct o_101bb070_v1 {
     uintptr_t f_1e8;
     uintptr_t f_1ec;
 };
-struct o_n8833 {
-    uintptr_t *a_0[5];
+struct o_n8890 {
+    struct o_n9441 a_0[5];
     struct o_101bb070_v1 a_14[1];
 };
-struct o_n9444 {
+struct o_n9502 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 16)
 };
-struct o_n9360 {
-    struct o_n9444 a_0[1];
+struct o_n9420 {
+    struct o_n9502 a_0[1];
 };
 struct o_101b6d50_0 {
     uintptr_t f_0;
@@ -38840,10 +38804,10 @@ struct o_101b6d50_0 {
     XI_PAD(20c, 28)
     uintptr_t f_228;
     uintptr_t f_22c;
-    struct o_n8833 a_230[70];
+    struct o_n8890 a_230[70];
     XI_PAD(89d0, 220)
-    uintptr_t *a_8aac[119];
-    struct o_n9360 a_8c88[1072];
+    struct o_n9441 a_8aac[119];
+    struct o_n9420 a_8c88[1072];
     XI_PAD(f108, 8)
     uint32_t f_f110;
 };
@@ -38860,12 +38824,12 @@ struct o_101b6e90_0 {
     XI_PAD(0, 35969)
     uint8_t f_8c81;
 };
-struct o_n9440 {
+struct o_n9498 {
     struct o_10009710_1 *f_0;
     XI_PAD(4, 20)
 };
 struct o_101b6ea0_0 {
-    struct o_n9278 a_0[1];
+    struct o_n9332 a_0[1];
     XI_PAD(7e30, 4)
     uintptr_t f_7e34;
     uintptr_t f_7e38;
@@ -38922,7 +38886,7 @@ struct o_101b6ea0_0 {
     uint8_t f_8c81;
     XI_PAD(8c82, 2)
     uint32_t f_8c84;
-    struct o_n9440 a_8c88[1020];
+    struct o_n9498 a_8c88[1020];
     XI_PAD(ec28, 8)
     uint32_t f_ec30;
 };
@@ -38934,7 +38898,7 @@ struct o_101b6ec0_0 {
     uint32_t f_ec28;
 };
 struct o_101b70a0_0 {
-    struct o_n9278 a_0[1];
+    struct o_n9332 a_0[1];
     XI_PAD(7e30, 4)
     uintptr_t f_7e34;
     uintptr_t f_7e38;
@@ -38989,7 +38953,7 @@ struct o_101b70a0_0 {
     uintptr_t f_89f8;
     XI_PAD(89fc, 648)
     uint32_t f_8c84;
-    struct o_n9440 a_8c88[1020];
+    struct o_n9498 a_8c88[1020];
     uintptr_t f_ec28;
     XI_PAD(ec2c, 4)
     uint32_t f_ec30;
@@ -39072,7 +39036,7 @@ struct o_101b8620_0 {
     uint32_t f_2c;
 };
 struct o_101b8640_0 {
-    struct o_n8344 a_0[12];
+    struct o_n8401 a_0[12];
 };
 struct o_101b8cb0_0 {
     XI_PAD(0, 28)
@@ -39087,7 +39051,7 @@ struct o_101b91b0_0 {
     uint32_t f_10;
 };
 struct o_101b91c0_0 {
-    struct o_n8344 a_0[7];
+    struct o_n8401 a_0[7];
     struct o_1005e140_0 **f_1c;
     XI_PAD(20, 12)
 };
@@ -39206,7 +39170,7 @@ struct o_101b9ec0_t3 {
     uintptr_t f_40;
     uintptr_t f_44;
     XI_PAD(48, 192)
-    struct o_10003710_v50 *f_108;
+    struct o_10003710_v53 *f_108;
     uintptr_t f_10c;
     XI_PAD(110, 4)
     uintptr_t f_114;
@@ -39221,7 +39185,7 @@ struct o_101b9ec0_v11 {
     uintptr_t f_40;
     uintptr_t f_44;
     XI_PAD(48, 192)
-    struct o_10003710_v50 *f_108;
+    struct o_10003710_v53 *f_108;
     uintptr_t f_10c;
     XI_PAD(110, 4)
     uintptr_t f_114;
@@ -39255,7 +39219,7 @@ struct o_101b9f90_t3 {
     uintptr_t f_40;
     uintptr_t f_44;
     XI_PAD(48, 192)
-    struct o_10003710_v50 *f_108;
+    struct o_10003710_v53 *f_108;
     uintptr_t f_10c;
     XI_PAD(110, 4)
     uintptr_t f_114;
@@ -39323,7 +39287,7 @@ struct o_101b9ff0_0 {
     uint8_t f_8;
     uint8_t f_9;
 };
-struct o_101b9ff0_v31 {
+struct o_101b9ff0_v32 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 56)
@@ -39336,16 +39300,16 @@ struct o_101b9ff0_v31 {
     uintptr_t f_114;
     uintptr_t f_118;
     XI_PAD(11c, 4)
-    struct o_n7344 *f_120;
+    struct o_n7370 *f_120;
 };
-struct o_101ba030_v32 {
+struct o_101ba030_v33 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 56)
     uintptr_t f_40;
     uintptr_t f_44;
     XI_PAD(48, 192)
-    struct o_10003710_v50 *f_108;
+    struct o_10003710_v53 *f_108;
     uintptr_t f_10c;
     XI_PAD(110, 4)
     uintptr_t f_114;
@@ -39393,7 +39357,7 @@ struct o_101ba100_v1 {
     uintptr_t f_40;
     uintptr_t f_44;
     XI_PAD(48, 192)
-    struct o_10003710_v50 *f_108;
+    struct o_10003710_v53 *f_108;
     uintptr_t f_10c;
     XI_PAD(110, 4)
     uintptr_t f_114;
@@ -39408,7 +39372,7 @@ struct o_101ba100_v6 {
     uintptr_t f_40;
     uintptr_t f_44;
     XI_PAD(48, 192)
-    struct o_10003710_v50 *f_108;
+    struct o_10003710_v53 *f_108;
     uintptr_t f_10c;
     XI_PAD(110, 4)
     uintptr_t f_114;
@@ -39536,7 +39500,7 @@ struct o_101ba6e0_0 {
     XI_PAD(4, 8)
     uintptr_t f_c;
     XI_PAD(10, 8)
-    struct o_n8103 *f_18;
+    struct o_n8162 *f_18;
 };
 struct o_101badd0_0 {
     uintptr_t f_0;
@@ -39549,13 +39513,22 @@ struct o_101badd0_0 {
     uint32_t f_24;
     uint32_t f_28;
 };
+struct o_101bae20_0 {
+    XI_PAD(0, 24)
+    uintptr_t **f_18;
+};
 struct o_101bae30_0 {
     XI_PAD(0, 28)
     uintptr_t f_1c;
 };
 struct o_101baec0_0 {
-    uintptr_t *a_0[5];
+    struct o_n9441 a_0[5];
     struct o_101bb070_v1 a_14[1];
+};
+struct o_101bb050_0 {
+    uint8_t f_0;
+    XI_PAD(1, 3)
+    uint32_t f_4;
 };
 struct o_101bb070_0 {
     XI_PAD(0, 8)
@@ -39579,7 +39552,7 @@ struct o_101bb070_0 {
     XI_PAD(208, 28)
     uintptr_t f_224;
     uintptr_t f_228;
-    struct o_n8833 a_22c[1];
+    struct o_n8890 a_22c[1];
     XI_PAD(41c, 20)
 };
 struct o_101bb100_0 {
@@ -39603,7 +39576,7 @@ struct o_101bb430_2 {
     uintptr_t f_44;
     uint32_t f_48;
 };
-struct o_n8834 {
+struct o_n8891 {
     struct o_10049520_v4 *f_0;
     XI_PAD(4, 492)
 };
@@ -39613,7 +39586,7 @@ struct o_101bb5a0_0 {
     XI_PAD(214, 16)
     uint32_t f_224;
     XI_PAD(228, 4)
-    struct o_n8834 a_22c[1];
+    struct o_n8891 a_22c[1];
 };
 struct o_101bb5a0_8 {
     XI_PAD(0, 68)
@@ -39645,7 +39618,7 @@ struct o_101bb740_0 {
     XI_PAD(21c, 8)
     uintptr_t f_224;
     uintptr_t f_228;
-    struct o_n8833 a_22c[1];
+    struct o_n8890 a_22c[1];
     XI_PAD(41c, 20)
 };
 struct o_101bb740_3 {
@@ -39655,14 +39628,17 @@ struct o_101bb740_3 {
     uintptr_t f_14;
     XI_PAD(18, 528)
 };
+struct o_101bb740_7 {
+    struct o_n9441 a_0[1];
+};
 struct o_101bb9e0_0 {
     uint8_t f_0;
     XI_PAD(1, 59)
     uintptr_t f_3c;
     XI_PAD(40, 456)
-    struct o_10003710_v50 *f_208;
-    struct o_10003710_v50 *f_20c;
-    struct o_10003710_v50 *f_210;
+    struct o_10003710_v53 *f_208;
+    struct o_10003710_v53 *f_20c;
+    struct o_10003710_v53 *f_210;
     uint32_t f_214;
     uint32_t f_218;
     uint32_t f_21c;
@@ -39712,14 +39688,14 @@ struct o_101bc6f0_0 {
     XI_PAD(208, 28)
     uintptr_t f_224;
     uintptr_t f_228;
-    struct o_n8833 a_22c[1];
+    struct o_n8890 a_22c[1];
     XI_PAD(41c, 20)
 };
 struct o_101bc740_0 {
     struct o_101bc8e0_v3 *f_0;
     uint32_t f_4;
     XI_PAD(8, 4)
-    struct o_10065250_v108 *f_c;
+    struct o_10065250_v113 *f_c;
     XI_PAD(10, 4)
     uint8_t f_14;
     uint8_t f_15;
@@ -39781,7 +39757,7 @@ struct o_101bc9d0_0 {
     uint32_t f_8;
 };
 struct o_101bc9e0_0 {
-    struct o_10003710_v50 *f_0;
+    struct o_10003710_v53 *f_0;
     uint32_t f_4;
     uint32_t f_8;
 };
@@ -39791,7 +39767,7 @@ struct o_101bcac0_0 {
     uint32_t f_8;
 };
 struct o_101bcb30_0 {
-    struct o_10003710_v50 *f_0;
+    struct o_10003710_v53 *f_0;
     uint32_t f_4;
     uint32_t f_8;
 };
@@ -39921,14 +39897,14 @@ struct o_101c4680_0 {
     uintptr_t f_0;
     struct o_101c4680_v0 *f_4;
 };
-struct o_n9342 {
+struct o_n9400 {
     struct o_10003710_t3 *f_0;
 };
 struct o_101c4680_v0 {
     uint32_t *f_0;
     uintptr_t f_4;
     XI_PAD(8, 4)
-    struct o_n9342 a_c[44];
+    struct o_n9400 a_c[44];
     uintptr_t f_bc;
     XI_PAD(c0, 4)
     uint16_t *f_c4;
@@ -39941,7 +39917,7 @@ struct o_101c4700_0 {
 };
 struct o_101c4710_0 {
     XI_PAD(0, 4)
-    struct o_n8838 *f_4;
+    struct o_n8895 *f_4;
 };
 struct o_101c4820_0 {
     uintptr_t f_0;
@@ -39959,7 +39935,7 @@ struct o_101c49c0_v0 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 4)
-    struct o_n9342 a_c[122];
+    struct o_n9400 a_c[122];
 };
 struct o_101c4a00_0 {
     uintptr_t f_0;
@@ -39969,7 +39945,7 @@ struct o_101c4a20_3 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 4)
-    struct o_n9342 a_c[44];
+    struct o_n9400 a_c[44];
     uintptr_t f_bc;
     XI_PAD(c0, 4)
     uint16_t *f_c4;
@@ -39992,8 +39968,15 @@ struct o_101c4ca0_0 {
     XI_PAD(0, 4)
     struct o_101c4700_v0 *f_4;
 };
+struct o_101c5b30_1 {
+    struct o_n7224 *f_0;
+    uintptr_t f_4;
+};
+struct o_101c5b30_v15 {
+    struct o_n9465 a_0[3];
+};
 struct o_101c5bb0_0 {
-    struct o_n8841 *f_0;
+    struct o_n8899 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
 };
@@ -40007,7 +39990,7 @@ struct o_101c6020_1 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 461)
-    struct o_n9285 a_1d5[1211];
+    struct o_n9340 a_1d5[1211];
     uintptr_t f_690;
     uint8_t f_694;
     XI_PAD(695, 11)
@@ -40057,7 +40040,7 @@ struct o_101c68a0_0 {
     uint32_t f_4;
     uint8_t f_8;
     XI_PAD(9, 3)
-    struct o_100722c0_v179 **f_c;
+    struct o_100722c0_v180 **f_c;
 };
 struct o_101c68e0_0 {
     XI_PAD(0, 4)
@@ -40086,32 +40069,32 @@ struct o_101c6950_0 {
 };
 struct o_101c69b0_0 {
     XI_PAD(0, 12)
-    struct o_n8843 *f_c;
+    struct o_n8901 *f_c;
 };
 struct o_101c6c00_1 {
     XI_PAD(0, 4)
     void *f_4;
     XI_PAD(8, 1)
 };
-struct o_n8845 {
+struct o_n8903 {
     XI_PAD(0, 4)
     unsigned char p_4[8];
 };
 struct o_101c6c50_0 {
     XI_PAD(0, 4)
     uint32_t f_4;
-    struct o_n8845 a_8[2];
+    struct o_n8903 a_8[2];
     XI_PAD(18, 776)
     unsigned char p_320[1];
 };
-struct o_n8846 {
+struct o_n8904 {
     XI_PAD(0, 4)
     uint16_t f_4;
     XI_PAD(6, 6)
 };
 struct o_101c6c90_0 {
     XI_PAD(0, 8)
-    struct o_n8846 a_8[1];
+    struct o_n8904 a_8[1];
 };
 struct o_101c74b0_0 {
     XI_PAD(0, 4)
@@ -40136,11 +40119,11 @@ struct o_101c7b40_0 {
     struct x_YmMusicLoadTask *a_0[4];
     unsigned char p_10[2];
 };
-struct o_n8848 {
-    struct o_n7873 *f_0;
+struct o_n8906 {
+    struct o_n7933 *f_0;
 };
 struct o_101c7c50_0 {
-    struct o_n8848 a_0[6];
+    struct o_n8906 a_0[6];
     uint32_t a_18[1];
 };
 struct o_101c7cb0_0 {
@@ -40150,7 +40133,7 @@ struct o_101c7d40_1 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    struct o_10003710_v50 *f_c;
+    struct o_10003710_v53 *f_c;
     uint32_t *f_10;
     uint32_t f_14;
 };
@@ -40223,9 +40206,9 @@ struct o_101c8070_0 {
     uint32_t f_58;
 };
 struct o_101c80a0_0 {
-    uintptr_t f_0;
+    XI_PAD(0, 4)
     uintptr_t f_4;
-    uintptr_t f_8;
+    XI_PAD(8, 4)
     uintptr_t f_c;
     uintptr_t f_10;
     XI_PAD(14, 60)
@@ -40234,15 +40217,15 @@ struct o_101c80a0_0 {
     uintptr_t f_58;
 };
 struct o_101c8150_1 {
-    uintptr_t f_0;
+    XI_PAD(0, 4)
     uintptr_t f_4;
-    uintptr_t f_8;
-    struct o_n7308 *f_c;
+    XI_PAD(8, 4)
+    struct o_10257ca0_v9 *f_c;
     XI_PAD(10, 64)
     uintptr_t f_50;
     uintptr_t f_54;
     uintptr_t f_58;
-    struct o_n7306 *f_5c;
+    struct o_n7224 *f_5c;
     uintptr_t f_60;
     uintptr_t f_64;
 };
@@ -40250,9 +40233,9 @@ struct o_101c8230_0 {
     XI_PAD(0, 8)
     uintptr_t f_8;
     unsigned char p_c[76];
-    uintptr_t f_58;
+    unsigned char p_58[4];
     uintptr_t f_5c;
-    uintptr_t f_60;
+    XI_PAD(60, 4)
     uintptr_t f_64;
 };
 struct o_101c86e0_0 {
@@ -40260,7 +40243,7 @@ struct o_101c86e0_0 {
     uintptr_t f_4;
     uintptr_t f_8;
 };
-struct o_101c8c90_v8 {
+struct o_101c8c90_1 {
     uint32_t f_0;
     uint8_t f_4;
     XI_PAD(5, 3)
@@ -40272,12 +40255,12 @@ struct o_101c8c90_v8 {
     XI_PAD(12, 2)
     uint16_t f_14;
 };
-struct o_101c9550_v149 {
+struct o_101c9550_v150 {
     XI_PAD(0, 32)
     uint16_t f_20;
     uint16_t f_22;
 };
-struct o_101c9550_v152 {
+struct o_101c9550_v153 {
     XI_PAD(0, 1)
     uint8_t f_1;
 };
@@ -40295,7 +40278,7 @@ struct o_101cb740_v0 {
     XI_PAD(10, 8)
 };
 struct o_101cbac0_1 {
-    struct o_n8344 a_0[1];
+    struct o_n8401 a_0[1];
     XI_PAD(4, 2)
     union {
         uint16_t f_6_2;
@@ -40304,7 +40287,7 @@ struct o_101cbac0_1 {
     uint8_t f_8;
 };
 struct o_101cbb50_v6 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     XI_PAD(8, 1)
 };
 struct o_101cbb80_0 {
@@ -40314,6 +40297,11 @@ struct o_101cbb80_0 {
         struct { char over_7_1[1]; uint8_t f_7_1; };
     };
     uint8_t f_8;
+};
+struct o_101cbbe0_3 {
+    uint16_t f_0;
+    XI_PAD(2, 14)
+    unsigned char p_10[9];
 };
 struct o_101cbcb0_v0 {
     XI_PAD(0, 48)
@@ -40363,6 +40351,10 @@ struct o_101cc400_v4 {
 struct o_101cc510_v0 {
     XI_PAD(0, 508)
 };
+struct o_101cc520_0 {
+    XI_PAD(0, 506)
+    uint16_t f_1fa;
+};
 struct o_101cc550_v0 {
     XI_PAD(0, 674)
 };
@@ -40395,24 +40387,24 @@ struct o_101cd290_0 {
     XI_PAD(7, 9)
     uintptr_t f_10;
     uintptr_t f_14;
-    uint32_t f_18;
+    uintptr_t f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     XI_PAD(24, 56)
     uintptr_t f_5c;
     XI_PAD(60, 4)
-    struct o_n7852 *f_64;
+    struct o_n7913 *f_64;
     uintptr_t f_68;
     uintptr_t f_6c;
-    struct o_n7395 *a_70[32];
-    struct o_n7412 *f_f0;
+    struct o_n7422 *a_70[32];
+    struct o_n7442 *f_f0;
 };
 struct o_101cd990_0 {
     uintptr_t f_0;
     XI_PAD(4, 12)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 4)
+    uintptr_t f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     XI_PAD(24, 52)
@@ -40438,7 +40430,7 @@ struct o_101cea70_0 {
     XI_PAD(4, 12)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 4)
+    uintptr_t f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     XI_PAD(24, 56)
@@ -40468,14 +40460,14 @@ struct o_101cead0_0 {
     XI_PAD(4, 12)
     uintptr_t f_10;
     uintptr_t f_14;
-    uint32_t f_18;
+    uintptr_t f_18;
 };
 struct o_101ceae0_0 {
     uintptr_t f_0;
     XI_PAD(4, 12)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 4)
+    uintptr_t f_18;
     uintptr_t f_1c;
 };
 struct o_101ceaf0_0 {
@@ -40483,7 +40475,7 @@ struct o_101ceaf0_0 {
     XI_PAD(4, 12)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 4)
+    uintptr_t f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     XI_PAD(24, 56)
@@ -40492,28 +40484,28 @@ struct o_101ceaf0_0 {
     uintptr_t f_64;
     uintptr_t f_68;
     uintptr_t f_6c;
-    struct o_n7395 *a_70[32];
-    struct o_n7412 *f_f0;
+    struct o_n7422 *a_70[32];
+    struct o_n7442 *f_f0;
 };
 struct o_101cebf0_0 {
     XI_PAD(0, 240)
     uint8_t *f_f0;
 };
-struct o_n9397 {
+struct o_n9454 {
     uint8_t f_0;
     XI_PAD(1, 4)
 };
 struct o_101cf0a0_0 {
     uintptr_t f_0;
     XI_PAD(4, 4158)
-    struct o_n9397 a_1042[1];
+    struct o_n9454 a_1042[1];
 };
 struct o_101cf0a0_6 {
     uintptr_t f_0;
     XI_PAD(4, 12)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 4)
+    uintptr_t f_18;
 };
 struct o_101cfa00_0 {
     XI_PAD(0, 28)
@@ -40554,7 +40546,7 @@ struct o_101d0780_0 {
     unsigned char p_41c[256];
     unsigned char p_51c[4];
 };
-struct o_101d0780_v26 {
+struct o_101d0780_v27 {
     XI_PAD(0, 256)
 };
 struct o_101d0860_0 {
@@ -40634,7 +40626,7 @@ struct o_101d1180_v3 {
     uintptr_t f_c;
 };
 struct o_101d1ac0_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_1012aa30_3 *f_8;
     XI_PAD(c, 12)
     uintptr_t f_18;
@@ -40652,7 +40644,7 @@ struct o_101d3b90_0 {
     XI_PAD(4, 12)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 4)
+    uintptr_t f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     XI_PAD(24, 56)
@@ -40661,13 +40653,13 @@ struct o_101d3b90_0 {
     uintptr_t f_64;
     uintptr_t f_68;
     uintptr_t f_6c;
-    struct o_n7395 *a_70[1];
+    struct o_n7422 *a_70[1];
 };
-struct o_n8871 {
+struct o_n8929 {
     struct o_101d3e10_t3 *f_0;
 };
-struct o_n8870 {
-    struct o_n8871 a_0[81];
+struct o_n8928 {
+    struct o_n8929 a_0[81];
 };
 struct o_101d3e10_0 {
     uintptr_t f_0;
@@ -40679,7 +40671,7 @@ struct o_101d3e10_0 {
     uintptr_t f_38;
     uintptr_t f_3c;
     XI_PAD(40, 12)
-    struct o_n8870 a_4c[1];
+    struct o_n8928 a_4c[1];
 };
 struct o_101d3e10_t3 {
     uintptr_t f_0;
@@ -40688,7 +40680,7 @@ struct o_101d3e10_t3 {
     XI_PAD(6, 10)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 4)
+    uintptr_t f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     XI_PAD(24, 56)
@@ -40697,13 +40689,13 @@ struct o_101d3e10_t3 {
     uintptr_t f_64;
     uintptr_t f_68;
     uintptr_t f_6c;
-    struct o_n7395 *a_70[33];
+    struct o_n7422 *a_70[33];
 };
-struct o_n9299 {
-    struct o_n7164 *f_0;
+struct o_n9355 {
+    struct o_n7185 *f_0;
 };
-struct o_n9298 {
-    struct o_n9299 a_0[81];
+struct o_n9354 {
+    struct o_n9355 a_0[81];
 };
 struct o_101d3f60_0 {
     uintptr_t f_0;
@@ -40715,31 +40707,12 @@ struct o_101d3f60_0 {
     uintptr_t f_38;
     uintptr_t f_3c;
     XI_PAD(40, 12)
-    struct o_n9298 a_4c[6];
+    struct o_n9354 a_4c[6];
     XI_PAD(7e4, 52)
     uint32_t a_818[16];
     XI_PAD(858, 1)
     uint8_t f_859;
     uint8_t f_85a;
-};
-struct o_101d4080_v21 {
-    float f_0;
-    unsigned char p_4[4];
-    unsigned char p_8[4];
-};
-struct o_101d4080_v33 {
-    float f_0;
-    XI_PAD(4, 4)
-    float f_8;
-};
-struct o_101d4080_v54 {
-    XI_PAD(0, 68)
-    float f_44;
-    float f_48;
-    float f_4c;
-    float f_50;
-    float f_54;
-    float f_58;
 };
 struct o_101d4ba0_0 {
     uintptr_t f_0;
@@ -40772,24 +40745,41 @@ struct o_101d5680_0 {
     uintptr_t f_38;
     uintptr_t f_3c;
     XI_PAD(40, 12)
-    struct o_n9298 a_4c[6];
+    struct o_n9354 a_4c[6];
     XI_PAD(7e4, 4)
 };
 struct o_101d5cd0_1 {
     XI_PAD(0, 76)
     unsigned char p_4c[1];
 };
-struct o_101d5cd0_v204 {
+struct o_101d5cd0_v207 {
     XI_PAD(0, 112)
     uintptr_t f_70;
 };
-struct o_101d5cd0_v211 {
+struct o_101d5cd0_v214 {
     XI_PAD(0, 116)
     uint16_t f_74;
 };
 struct o_101d5dd0_1 {
     XI_PAD(0, 20)
-    struct o_n8875 *f_14;
+    struct o_n8934 *f_14;
+};
+struct o_101d5dd0_2 {
+    uintptr_t f_0;
+    XI_PAD(4, 12)
+    uintptr_t f_10;
+    uintptr_t f_14;
+    uintptr_t f_18;
+    uintptr_t f_1c;
+    uintptr_t f_20;
+    XI_PAD(24, 56)
+    uintptr_t f_5c;
+    XI_PAD(60, 4)
+    uintptr_t f_64;
+    uintptr_t f_68;
+    uintptr_t f_6c;
+    struct o_n7422 *a_70[32];
+    struct o_n7441 *f_f0;
 };
 struct o_101d5e00_0 {
     XI_PAD(0, 76)
@@ -40812,7 +40802,7 @@ struct o_101d5e50_1 {
     XI_PAD(4, 12)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 4)
+    uintptr_t f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     XI_PAD(24, 11)
@@ -40823,15 +40813,15 @@ struct o_101d5e50_1 {
     uintptr_t f_64;
     uintptr_t f_68;
     uintptr_t f_6c;
-    struct o_n7395 *a_70[32];
-    struct o_n7412 *f_f0;
+    struct o_n7422 *a_70[32];
+    struct o_n7442 *f_f0;
 };
 struct o_101d5e50_v15 {
     uintptr_t f_0;
     XI_PAD(4, 12)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 4)
+    uintptr_t f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     XI_PAD(24, 56)
@@ -40840,7 +40830,7 @@ struct o_101d5e50_v15 {
     struct o_10001cc0_1 **f_64;
     struct o_10001cc0_1 **f_68;
     uintptr_t f_6c;
-    struct o_n7395 *a_70[33];
+    struct o_n7422 *a_70[33];
 };
 struct o_101d6220_0 {
     uintptr_t f_0;
@@ -40869,7 +40859,7 @@ struct o_101d6c10_0 {
     XI_PAD(c, 12)
 };
 struct o_101d6c80_0 {
-    struct o_n8344 a_0[5];
+    struct o_n8401 a_0[5];
     uint32_t f_14;
 };
 struct o_101d6c90_1 {
@@ -40883,7 +40873,7 @@ struct o_101d6c90_v10 {
     XI_PAD(48, 40)
 };
 struct o_101d6d10_1 {
-    struct o_n8134 *f_0;
+    struct o_n8198 *f_0;
     XI_PAD(4, 16)
     uint32_t f_14;
 };
@@ -40894,20 +40884,20 @@ struct o_101d6d70_v1 {
 struct o_101d6dc0_0 {
     XI_PAD(0, 4)
     uint32_t f_4;
-    struct o_n8845 a_8[100];
+    struct o_n8903 a_8[100];
 };
 struct o_101d6dc0_v6 {
     uint32_t f_0;
     XI_PAD(4, 4)
 };
-struct o_n8880 {
+struct o_n8938 {
     XI_PAD(0, 4)
     uint32_t f_4;
     XI_PAD(8, 4)
 };
 struct o_101d6e00_0 {
     XI_PAD(0, 8)
-    struct o_n8880 a_8[1];
+    struct o_n8938 a_8[1];
 };
 struct o_101d6e20_0 {
     XI_PAD(0, 4)
@@ -40920,18 +40910,18 @@ struct o_101d6e50_0 {
     XI_PAD(8, 4)
     unsigned char p_c[4];
 };
-struct o_n9422 {
+struct o_n9480 {
     uint32_t f_0;
     unsigned char p_4[8];
 };
 struct o_101d7080_0 {
     XI_PAD(0, 4)
-    struct o_n9422 a_4[1];
+    struct o_n9480 a_4[1];
     XI_PAD(c, 4)
     struct o_10003710_t3 a_10[1];
 };
 struct o_101d7110_0 {
-    struct o_n8344 a_0[3];
+    struct o_n8401 a_0[3];
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -40944,11 +40934,11 @@ struct o_101d7110_0 {
     uintptr_t f_20;
 };
 struct o_101d71a0_0 {
-    struct o_n8344 a_0[8];
+    struct o_n8401 a_0[8];
     uint32_t f_20;
 };
 struct o_101d71e0_0 {
-    struct o_n8344 a_0[5];
+    struct o_n8401 a_0[5];
     uint16_t f_14;
 };
 struct o_101d72f0_v2 {
@@ -41015,8 +41005,8 @@ struct o_101d87d0_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n9304 a_18[507];
-    struct o_n9304 a_804[39];
+    struct o_n9358 a_18[507];
+    struct o_n9358 a_804[39];
 };
 struct o_101d8800_1 {
     struct o_1005e4e0_0 *f_0;
@@ -41025,8 +41015,8 @@ struct o_101d8800_1 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n9304 a_18[507];
-    struct o_n9304 a_804[37];
+    struct o_n9358 a_18[507];
+    struct o_n9358 a_804[37];
     uint16_t f_898;
     uint16_t f_89a;
     uintptr_t f_89c;
@@ -41034,7 +41024,7 @@ struct o_101d8800_1 {
 struct o_101d89c0_0 {
     XI_PAD(0, 40)
     uintptr_t a_28[8];
-    struct o_n9415 a_48[1];
+    struct o_n9474 a_48[1];
 };
 struct o_101d89c0_1 {
     XI_PAD(0, 4)
@@ -41050,7 +41040,7 @@ struct o_101d8a40_0 {
     uint16_t f_8;
 };
 struct o_101da160_0 {
-    struct o_n8344 a_0[8];
+    struct o_n8401 a_0[8];
 };
 struct o_101da160_v2 {
     struct o_101da160_v5 *f_0;
@@ -41066,16 +41056,16 @@ struct o_101da160_v74 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n9304 a_18[501];
+    struct o_n9358 a_18[501];
     uintptr_t f_7ec;
     XI_PAD(7f0, 20)
-    struct o_n9304 a_804[37];
+    struct o_n9358 a_804[37];
     XI_PAD(898, 1)
     uint8_t f_899;
     XI_PAD(89a, 4)
     uint16_t f_89e;
     XI_PAD(8a0, 28)
-    struct o_n7293 *f_8bc;
+    struct o_n7325 *f_8bc;
     XI_PAD(8c0, 8)
     uint16_t f_8c8;
 };
@@ -41090,8 +41080,8 @@ struct o_101da160_v81 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n9304 a_18[507];
-    struct o_n9304 a_804[39];
+    struct o_n9358 a_18[507];
+    struct o_n9358 a_804[39];
 };
 struct o_101da2e0_8 {
     XI_PAD(0, 8)
@@ -41103,24 +41093,24 @@ struct o_101da2e0_9 {
     XI_PAD(0, 16)
     uintptr_t f_10;
 };
-struct o_101da2e0_v222 {
+struct o_101da2e0_v226 {
     uint32_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
 };
-struct o_101da2e0_v264 {
+struct o_101da2e0_v269 {
     uint32_t f_0;
     XI_PAD(4, 4)
     uint32_t f_8;
     XI_PAD(c, 4)
     uintptr_t f_10;
 };
-struct o_101da2e0_v265 {
+struct o_101da2e0_v270 {
     uint32_t f_0;
     uint32_t f_4;
     uintptr_t f_8;
 };
-struct o_101da2e0_v289 {
+struct o_101da2e0_v294 {
     XI_PAD(0, 4)
     uint32_t f_4;
     uintptr_t f_8;
@@ -41169,13 +41159,13 @@ struct o_101dc230_0 {
     uint16_t f_52;
     struct o_101dc230_v5 *f_54;
 };
-struct o_n9289 {
+struct o_n9345 {
     uint32_t f_0;
     XI_PAD(4, 80)
 };
 struct o_101dc230_v5 {
     XI_PAD(0, 72)
-    struct o_n9289 a_48[1];
+    struct o_n9345 a_48[1];
 };
 struct o_101dc5a0_0 {
     struct o_10159fb0_v1 a_0[1];
@@ -41185,26 +41175,29 @@ struct o_101dc610_0 {
     XI_PAD(4, 12)
     uint32_t f_10;
 };
+struct o_101dc630_0 {
+    uintptr_t f_0;
+    XI_PAD(4, 8)
+    uint32_t f_c;
+};
 struct o_101dcc50_2 {
     XI_PAD(0, 17)
     uint8_t f_11;
 };
 struct o_101dcf00_0 {
-    struct o_n8344 a_0[3];
+    struct o_n8401 a_0[3];
 };
 struct o_101dcf00_v2 {
     uint32_t *f_0;
-    XI_PAD(4, 4)
-    uint32_t f_8;
-    XI_PAD(c, 10)
+    XI_PAD(4, 18)
     uint8_t f_16;
     uint8_t f_17;
     XI_PAD(18, 1)
     uint8_t f_19;
 };
 struct o_101dd000_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7875 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7445 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -41232,20 +41225,20 @@ struct o_101ddb30_0 {
     struct o_101ddb30_v9 a_110[1];
 };
 struct o_101ddf90_0 {
-    struct o_n8344 a_0[3];
+    struct o_n8401 a_0[3];
     uint8_t f_c;
     uint8_t f_d;
     XI_PAD(e, 3)
 };
 struct o_101de000_0 {
-    struct o_n8344 a_0[4];
+    struct o_n8401 a_0[4];
     XI_PAD(10, 1)
 };
 struct o_101de080_0 {
-    struct o_n8344 a_0[1];
+    struct o_n8401 a_0[1];
     uint16_t f_4;
     XI_PAD(6, 2)
-    struct o_n7414 *f_8;
+    struct o_n7446 *f_8;
     XI_PAD(c, 4)
     uint8_t f_10;
     XI_PAD(11, 1)
@@ -41271,24 +41264,24 @@ struct o_101de120_2 {
     uint8_t *f_14e0;
 };
 struct o_101de6b0_0 {
-    struct o_n7416 *f_0;
+    struct o_n7448 *f_0;
     XI_PAD(4, 4)
-    struct o_n7415 *f_8;
+    struct o_n7447 *f_8;
     uint8_t f_c;
     uint8_t f_d;
     XI_PAD(e, 6)
 };
 struct o_101de710_0 {
-    struct o_n7416 *f_0;
+    struct o_n7448 *f_0;
     XI_PAD(4, 4)
-    struct o_n7415 *f_8;
+    struct o_n7447 *f_8;
     XI_PAD(c, 8)
 };
 struct o_101de750_0 {
-    struct o_n8344 a_0[1];
+    struct o_n8401 a_0[1];
     uint16_t f_4;
     XI_PAD(6, 2)
-    struct o_n7415 *f_8;
+    struct o_n7447 *f_8;
     XI_PAD(c, 4)
     uint8_t f_10;
     XI_PAD(11, 1)
@@ -41311,7 +41304,7 @@ struct o_101df180_0 {
     XI_PAD(34, 28)
     uintptr_t f_50;
     XI_PAD(54, 68)
-    struct o_10160e40_v25 *f_98;
+    struct o_10160e40_t3 *f_98;
 };
 struct o_101df1a0_0 {
     XI_PAD(0, 32)
@@ -41337,38 +41330,16 @@ struct o_101df620_0 {
     uintptr_t f_50;
     XI_PAD(54, 12)
     uint8_t a_60[56];
-    struct o_101df620_v36 *f_98;
+    struct o_101611a0_t3 *f_98;
 };
-struct o_101df620_v36 {
+struct o_101e0190_0 {
     uintptr_t f_0;
-    uintptr_t f_4;
-    struct o_n7305 *f_8;
-    struct o_n7306 *f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    uintptr_t f_40;
-    XI_PAD(44, 12)
-    struct o_n9408 a_50[3];
-    struct o_n7217 *f_5c;
-    XI_PAD(60, 4)
-    struct o_n7308 *f_64;
-};
-struct o_101dfc80_v27 {
-    struct o_10001cc0_1 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
 };
-struct o_101dfc80_v69 {
-    XI_PAD(0, 3)
-    uint8_t f_3;
-    XI_PAD(4, 1)
-    uint8_t f_5;
-};
 struct o_101e0700_0 {
-    struct o_n8344 a_0[18];
+    struct o_n8401 a_0[18];
     uint16_t f_48;
 };
 struct o_101e08e0_0 {
@@ -41383,18 +41354,18 @@ struct o_101e0c10_0 {
     uint8_t f_4;
 };
 struct o_101e0c20_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7893 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7952 *f_8;
     XI_PAD(c, 104)
 };
 struct o_101e0ca0_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7893 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7952 *f_8;
     XI_PAD(c, 104)
 };
 struct o_101e0d30_0 {
-    struct o_n8344 a_0[2];
-    struct o_n8148 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n8212 *f_8;
     XI_PAD(c, 9)
     uint8_t a_15[13];
     uint16_t a_22[10];
@@ -41471,7 +41442,7 @@ struct o_101e1bd0_v4 {
     struct o_101e1b10_v1 *f_20;
 };
 struct o_101e1c90_1 {
-    struct o_n7390 *f_0;
+    struct o_n7417 *f_0;
     XI_PAD(4, 28)
     struct o_101e1eb0_3 *f_20;
 };
@@ -41488,7 +41459,7 @@ struct o_101e1d20_v0 {
     XI_PAD(0, 8)
     uint16_t f_8;
     XI_PAD(a, 22)
-    struct o_n7433 *f_20;
+    struct o_n7463 *f_20;
 };
 struct o_101e1eb0_1 {
     struct o_101e1eb0_3 *f_0;
@@ -41505,14 +41476,14 @@ struct o_101e1eb0_3 {
     XI_PAD(4, 28)
     struct o_101e1eb0_3 *f_20;
 };
-struct o_101e1eb0_v40 {
+struct o_101e1eb0_v43 {
     uintptr_t f_0;
     XI_PAD(4, 28)
     uintptr_t f_20;
 };
 struct o_101e1f20_v2 {
     XI_PAD(0, 32)
-    struct o_n7433 *f_20;
+    struct o_n7463 *f_20;
 };
 struct o_101e1f40_0 {
     uint8_t f_0;
@@ -41533,22 +41504,16 @@ struct o_101e2320_0 {
     uint16_t f_1a;
     unsigned char p_1c[1];
 };
-struct o_n8899 {
+struct o_n8958 {
     uint16_t f_0;
     uint16_t f_2;
     uint8_t f_4;
     XI_PAD(5, 1)
 };
 struct o_101e2320_1 {
-    struct o_n8899 a_0[2];
+    struct o_n8958 a_0[2];
     unsigned char p_c[2];
     unsigned char p_e[3];
-};
-struct o_101e2320_v32 {
-    union {
-        uint16_t f_0_2;
-        uint8_t f_0_1;
-    };
 };
 struct o_101e2320_v68 {
     union {
@@ -41599,7 +41564,7 @@ struct o_101e2b10_0 {
     XI_PAD(3c, 4)
     uintptr_t f_40;
     XI_PAD(44, 20)
-    struct o_n7112 **f_58;
+    struct o_n7122 **f_58;
 };
 struct o_101e2b30_0 {
     uintptr_t f_0;
@@ -41638,7 +41603,7 @@ struct o_101e2f90_v50 {
 };
 struct o_101e30c0_0 {
     XI_PAD(0, 8)
-    struct o_n7627 *f_8;
+    struct o_n7677 *f_8;
 };
 struct o_101e3200_v12 {
     XI_PAD(0, 72)
@@ -41661,7 +41626,7 @@ struct o_101e3200_v7 {
     XI_PAD(3c, 4)
     uintptr_t f_40;
     XI_PAD(44, 20)
-    struct o_n7112 **f_58;
+    struct o_n7122 **f_58;
 };
 struct o_101e3320_0 {
     uintptr_t f_0;
@@ -41680,13 +41645,13 @@ struct o_101e3370_0 {
     uint8_t f_d;
 };
 struct o_101e35b0_0 {
-    struct o_n8344 a_0[23];
+    struct o_n8401 a_0[23];
 };
 struct o_101e35f0_0 {
-    struct o_n8344 a_0[26];
+    struct o_n8401 a_0[26];
     uint32_t f_68;
 };
-struct o_n8614 {
+struct o_n8663 {
     uint32_t f_0;
     XI_PAD(4, 20)
 };
@@ -41694,16 +41659,16 @@ struct o_101e3b10_0 {
     XI_PAD(0, 12)
     uintptr_t f_c;
     XI_PAD(10, 96)
-    struct o_n8614 a_70[1];
+    struct o_n8663 a_70[1];
 };
 struct o_101e5280_0 {
     XI_PAD(0, 20)
-    uint32_t f_14;
+    uintptr_t f_14;
     XI_PAD(18, 22)
     uint8_t a_2e[1];
 };
 struct o_101e5750_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_1012aa30_3 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
@@ -41713,7 +41678,7 @@ struct o_101e5750_0 {
     uintptr_t f_18;
 };
 struct o_101e5b40_0 {
-    struct o_n8344 a_0[7];
+    struct o_n8401 a_0[7];
 };
 struct o_101e5b80_0 {
     uintptr_t f_0;
@@ -41724,7 +41689,7 @@ struct o_101e5b80_0 {
 struct o_101e5ba0_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7929 *f_8;
+    struct o_n7794 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -41736,9 +41701,9 @@ struct o_101e5ba0_0 {
     uint8_t f_24;
     XI_PAD(25, 1)
 };
-struct o_101e5ea0_v25 {
-    struct o_n8344 a_0[21];
-    struct o_n7189 *f_54;
+struct o_101e5ea0_v26 {
+    struct o_n8401 a_0[21];
+    struct o_n7211 *f_54;
     XI_PAD(58, 12)
     uint8_t f_64;
     uint8_t f_65;
@@ -41748,7 +41713,7 @@ struct o_101e5ea0_v25 {
 struct o_101e6510_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7929 *f_8;
+    struct o_n7794 *f_8;
     XI_PAD(c, 16)
     uintptr_t a_1c[2];
     XI_PAD(24, 2)
@@ -41761,7 +41726,7 @@ struct o_101e6ac0_0 {
     uint8_t f_14;
 };
 struct o_101e6d80_0 {
-    struct o_n8344 a_0[87];
+    struct o_n8401 a_0[87];
     struct o_101e6d80_v13 *f_15c;
     uintptr_t f_160;
     XI_PAD(164, 2)
@@ -41772,14 +41737,14 @@ struct o_101e6d80_v4 {
     struct o_10024900_v209 *f_0;
     XI_PAD(4, 28)
 };
-struct o_n8908 {
+struct o_n8968 {
     struct o_101e6d80_v4 a_0[1];
 };
 struct o_101e6d80_v13 {
     XI_PAD(0, 28)
-    struct o_n8908 a_1c[9];
+    struct o_n8968 a_1c[9];
 };
-struct o_101e8200_v5 {
+struct o_101e8200_v6 {
     union {
         uint32_t f_0_4;
         uint8_t f_0_1;
@@ -41794,7 +41759,7 @@ struct o_101e8260_0 {
     uint32_t f_30;
 };
 struct o_101e8da0_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_1012aa30_3 *f_8;
     XI_PAD(c, 8)
     uint16_t f_14;
@@ -41837,21 +41802,21 @@ struct o_101ea030_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     XI_PAD(14, 4)
-    struct o_n9018 a_18[5];
+    struct o_n9337 a_18[5];
     uint32_t f_2c;
 };
 struct o_101ea910_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_1012aa30_3 *f_8;
 };
 struct o_101ea9b0_0 {
-    struct o_n8344 a_0[5];
+    struct o_n8401 a_0[5];
     uint16_t f_14;
     uint16_t f_16;
     uint16_t f_18;
 };
 struct o_101eab70_0 {
-    struct o_n8344 a_0[3];
+    struct o_n8401 a_0[3];
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -41865,13 +41830,13 @@ struct o_101eab70_v9 {
     XI_PAD(4, 924)
 };
 struct o_101eac00_0 {
-    struct o_n8344 a_0[7];
+    struct o_n8401 a_0[7];
 };
 struct o_101ead30_0 {
-    struct o_n8344 a_0[25];
+    struct o_n8401 a_0[25];
 };
 struct o_101eb7e0_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_1012aa30_3 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
@@ -41883,14 +41848,14 @@ struct o_101eb7e0_0 {
     XI_PAD(5a, 6)
 };
 struct o_101ebb60_0 {
-    struct o_n8344 a_0[7];
+    struct o_n8401 a_0[7];
 };
 struct o_101ebbd0_0 {
-    struct o_n8344 a_0[6];
+    struct o_n8401 a_0[6];
 };
 struct o_101ec060_0 {
     XI_PAD(0, 88)
-    struct o_1006d9c0_v114 **f_58;
+    struct o_1006d9c0_v116 **f_58;
 };
 struct o_101ec070_0 {
     uintptr_t f_0;
@@ -41903,7 +41868,7 @@ struct o_101ec070_0 {
     XI_PAD(3c, 4)
     uintptr_t f_40;
     XI_PAD(44, 20)
-    struct o_n7112 **f_58;
+    struct o_n7122 **f_58;
 };
 struct o_101ec0d0_0 {
     uintptr_t f_0;
@@ -41936,7 +41901,7 @@ struct o_101ec0d0_1 {
     XI_PAD(3c, 4)
 };
 struct o_101ec360_0 {
-    struct o_100722c0_v179 *f_0;
+    struct o_100722c0_v180 *f_0;
     XI_PAD(4, 4)
     uint32_t f_8;
     XI_PAD(c, 16)
@@ -41970,7 +41935,7 @@ struct o_101ec800_2 {
 struct o_101ecc70_v9 {
     struct o_101da160_v5 *f_0;
     XI_PAD(4, 4)
-    struct o_n7633 *f_8;
+    struct o_n7683 *f_8;
     XI_PAD(c, 4)
     uint8_t f_10;
     XI_PAD(11, 1)
@@ -41978,7 +41943,7 @@ struct o_101ecc70_v9 {
 struct o_101ed390_v9 {
     struct o_101da160_v5 *f_0;
     XI_PAD(4, 4)
-    struct o_n7415 *f_8;
+    struct o_n7447 *f_8;
     XI_PAD(c, 4)
     uint8_t f_10;
     XI_PAD(11, 1)
@@ -41991,11 +41956,11 @@ struct o_101ed5f0_0 {
 struct o_101ed610_v22 {
     struct o_101da160_v5 *f_0;
     XI_PAD(4, 4)
-    struct o_n7634 *f_8;
+    struct o_n7684 *f_8;
     XI_PAD(c, 6)
 };
 struct o_101edaf0_0 {
-    struct o_n8344 a_0[5];
+    struct o_n8401 a_0[5];
     uint16_t f_14;
     XI_PAD(16, 6)
     uint16_t f_1c;
@@ -42018,7 +41983,7 @@ struct o_101edaf0_0 {
     uintptr_t f_8c;
 };
 struct o_101ee620_0 {
-    struct o_n8344 a_0[29];
+    struct o_n8401 a_0[29];
     XI_PAD(74, 2)
     uint16_t f_76;
     XI_PAD(78, 16)
@@ -42081,7 +42046,7 @@ struct o_101efad0_0 {
     uint16_t f_a8;
 };
 struct o_101efc00_0 {
-    struct o_n8344 a_0[9];
+    struct o_n8401 a_0[9];
     float f_24;
     float f_28;
     XI_PAD(2c, 44)
@@ -42097,7 +42062,7 @@ struct o_101efc60_0 {
     uint8_t f_a3;
 };
 struct o_101efca0_0 {
-    struct o_n8344 a_0[5];
+    struct o_n8401 a_0[5];
     XI_PAD(14, 1)
     uint8_t f_15;
     XI_PAD(16, 166)
@@ -42167,7 +42132,7 @@ struct o_101f11a0_0 {
     XI_PAD(34, 12)
     uintptr_t f_40;
     XI_PAD(44, 20)
-    struct o_n7571 *f_58;
+    struct o_n7616 *f_58;
     uintptr_t f_5c;
     uintptr_t f_60;
     uintptr_t f_64;
@@ -42189,7 +42154,7 @@ struct o_101f11e0_0 {
     XI_PAD(44, 12)
     uint16_t f_50;
     XI_PAD(52, 6)
-    struct o_n7571 *f_58;
+    struct o_n7616 *f_58;
     uintptr_t f_5c;
     uintptr_t f_60;
     uintptr_t f_64;
@@ -42231,14 +42196,14 @@ struct o_101f2d70_0 {
     struct o_100612b0_v22 **f_5c;
 };
 struct o_101f36d0_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_1014db10_v3 *f_8;
 };
-struct o_101f3780_v1 {
-    struct o_n8344 a_0[6];
+struct o_101f3780_v2 {
+    struct o_n8401 a_0[6];
 };
 struct o_101f44b0_0 {
-    struct o_n8344 a_0[6];
+    struct o_n8401 a_0[6];
 };
 struct o_101f4af0_0 {
     uint8_t a_0[72];
@@ -42312,23 +42277,45 @@ struct o_101f67c0_0 {
     uint32_t f_4c;
 };
 struct o_101f6870_0 {
-    struct o_n8344 a_0[19];
+    struct o_n8401 a_0[19];
     uint32_t f_4c;
 };
-struct o_n9014 {
-    struct o_n7873 *f_0;
+struct o_n9074 {
+    struct o_n7933 *f_0;
 };
 struct o_101f6870_3 {
-    struct o_n9014 a_0[1];
+    struct o_n9074 a_0[1];
 };
 struct o_101f6940_1 {
-    struct o_100859d0_v4 *f_0;
+    struct o_100859d0_v5 *f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
     XI_PAD(c, 36)
     uintptr_t f_30;
     XI_PAD(34, 4)
-    struct o_n7540 *f_38;
+    struct o_n7578 *f_38;
+};
+struct o_101f7080_0 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    XI_PAD(c, 12)
+    uint16_t f_18;
+    XI_PAD(1a, 4)
+    uint16_t f_1e;
+    XI_PAD(20, 2)
+    uint16_t f_22;
+    uint16_t f_24;
+    XI_PAD(26, 10)
+    uintptr_t f_30;
+    XI_PAD(34, 4)
+    struct o_n7578 *f_38;
+};
+struct o_101f7080_v46 {
+    XI_PAD(0, 4)
+    uintptr_t f_4;
+    XI_PAD(8, 68)
+    uint16_t f_4c;
 };
 struct o_101f7430_v2 {
     uint16_t f_0;
@@ -42338,30 +42325,33 @@ struct o_101f7430_v2 {
     uint8_t f_5;
     XI_PAD(6, 8)
 };
-struct o_n9343 {
-    struct o_10071de0_t3 *f_0;
+struct o_n9401 {
+    struct o_n7143 *f_0;
 };
 struct o_101f7b40_t3 {
     uint32_t *f_0;
     uintptr_t f_4;
-    struct o_n7658 *f_8;
+    struct o_n7714 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[17];
+    struct o_n9401 a_18[17];
     XI_PAD(5c, 3)
+};
+struct o_101f7bf0_0 {
+    struct o_n8401 a_0[3];
 };
 struct o_101f8890_0 {
     struct o_10001cc0_1 *f_0;
     XI_PAD(4, 4)
-    struct o_n7942 *f_8;
+    struct o_n7999 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9018 a_18[12];
+    struct o_n9337 a_18[12];
     XI_PAD(48, 3)
 };
 struct o_101f8da0_0 {
     uint8_t a_0[1768];
-    struct o_n9434 a_6e8[39];
+    struct o_n9492 a_6e8[39];
     XI_PAD(a42, 2)
     uint8_t f_a44;
 };
@@ -42380,20 +42370,20 @@ struct o_101f8e30_0 {
     uint8_t f_a44;
 };
 struct o_101f9290_0 {
-    struct o_n8344 a_0[94];
+    struct o_n8401 a_0[94];
     XI_PAD(178, 2)
-    struct o_n9442 a_17a[19];
+    struct o_n9500 a_17a[19];
     XI_PAD(3da, 26)
-    struct o_n9365 a_3f4[22];
+    struct o_n9425 a_3f4[22];
     XI_PAD(6b4, 4)
     uintptr_t f_6b8;
 };
 struct o_101f92b0_0 {
-    struct o_n8344 a_0[94];
+    struct o_n8401 a_0[94];
     XI_PAD(178, 2)
-    struct o_n9442 a_17a[19];
+    struct o_n9500 a_17a[19];
     XI_PAD(3da, 26)
-    struct o_n9365 a_3f4[22];
+    struct o_n9425 a_3f4[22];
     uintptr_t f_6b4;
     XI_PAD(6b8, 4)
     uintptr_t f_6bc;
@@ -42401,11 +42391,11 @@ struct o_101f92b0_0 {
     uint16_t f_6c2;
 };
 struct o_101f9370_0 {
-    struct o_n8344 a_0[94];
+    struct o_n8401 a_0[94];
     XI_PAD(178, 2)
-    struct o_n9442 a_17a[19];
+    struct o_n9500 a_17a[19];
     XI_PAD(3da, 26)
-    struct o_n9365 a_3f4[22];
+    struct o_n9425 a_3f4[22];
     uintptr_t f_6b4;
     uintptr_t f_6b8;
     uintptr_t f_6bc;
@@ -42413,15 +42403,15 @@ struct o_101f9370_0 {
     uint16_t f_6c2;
 };
 struct o_101f93d0_0 {
-    struct o_n8344 a_0[65];
+    struct o_n8401 a_0[65];
     uint16_t f_104;
     XI_PAD(106, 116)
-    struct o_n9442 a_17a[19];
+    struct o_n9500 a_17a[19];
     XI_PAD(3da, 26)
-    struct o_n9365 a_3f4[22];
-    struct o_10003710_v50 *f_6b4;
+    struct o_n9425 a_3f4[22];
+    struct o_10003710_v53 *f_6b4;
     XI_PAD(6b8, 4)
-    struct o_10003710_v50 *f_6bc;
+    struct o_10003710_v53 *f_6bc;
 };
 struct o_101f99a0_0 {
     XI_PAD(0, 1716)
@@ -42446,7 +42436,7 @@ struct o_101f99a0_v4 {
     uint32_t f_18;
 };
 struct o_101fa410_0 {
-    struct o_n8344 a_0[67];
+    struct o_n8401 a_0[67];
     XI_PAD(10c, 1)
     uint8_t f_10d;
 };
@@ -42470,11 +42460,11 @@ struct o_101fa7c0_0 {
     unsigned char p_c[4];
 };
 struct o_101faab0_0 {
-    struct o_n8344 a_0[64];
+    struct o_n8401 a_0[64];
     uint16_t f_100;
 };
 struct o_101fab20_0 {
-    struct o_n8344 a_0[64];
+    struct o_n8401 a_0[64];
     XI_PAD(100, 2)
 };
 struct o_101fad00_0 {
@@ -42506,14 +42496,12 @@ struct o_101fad70_0 {
     uint8_t f_a48;
 };
 struct o_101fb180_0 {
-    struct o_n8344 a_0[94];
+    struct o_n8401 a_0[94];
     XI_PAD(178, 2)
-    struct o_n9442 a_17a[19];
+    struct o_n9500 a_17a[19];
     XI_PAD(3da, 26)
-    struct o_n9365 a_3f4[23];
-    XI_PAD(6d4, 2)
-    struct o_n8344 a_6d6[221];
-    XI_PAD(a4a, 2)
+    struct o_n9425 a_3f4[50];
+    XI_PAD(a34, 24)
     uint32_t f_a4c;
     uint8_t f_a50;
     uint8_t f_a51;
@@ -42550,7 +42538,7 @@ struct o_101fb750_0 {
     XI_PAD(c, 36)
     uintptr_t f_30;
     XI_PAD(34, 32)
-    struct o_n7919 *f_54;
+    struct o_n7978 *f_54;
     XI_PAD(58, 26)
 };
 struct o_101fb770_0 {
@@ -42560,7 +42548,7 @@ struct o_101fb770_0 {
     XI_PAD(c, 36)
     uintptr_t f_30;
     XI_PAD(34, 32)
-    struct o_n7919 *f_54;
+    struct o_n7978 *f_54;
     XI_PAD(58, 26)
 };
 struct o_101fbac0_0 {
@@ -42578,39 +42566,39 @@ struct o_101fbd00_0 {
     struct o_101ef990_v28 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9018 a_18[12];
+    struct o_n9337 a_18[12];
     XI_PAD(48, 3)
 };
 struct o_101fc2c0_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7991 *f_8;
+    struct o_n7505 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
     XI_PAD(10, 4)
     uintptr_t f_14;
-    struct o_n9018 a_18[2];
+    struct o_n9337 a_18[2];
 };
 struct o_101fc5c0_0 {
-    struct o_n8344 a_0[26];
+    struct o_n8401 a_0[26];
 };
 struct o_101fcc60_0 {
     struct o_1005e4e0_0 *f_0;
     XI_PAD(4, 100)
 };
 struct o_101fd0b0_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7294 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7326 *f_8;
     XI_PAD(c, 20)
-    struct o_n7825 **f_20;
+    struct o_n7885 **f_20;
     XI_PAD(24, 14)
 };
 struct o_101fd100_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7294 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7326 *f_8;
     XI_PAD(c, 20)
-    struct o_n7825 **f_20;
+    struct o_n7885 **f_20;
     XI_PAD(24, 14)
 };
 struct o_101fd100_v10 {
@@ -42641,7 +42629,7 @@ struct o_101fdaf0_v4 {
     };
 };
 struct o_101fdb40_0 {
-    struct o_n8344 a_0[13];
+    struct o_n8401 a_0[13];
     uint8_t f_34;
     uint8_t f_35;
     uint8_t f_36;
@@ -42654,7 +42642,7 @@ struct o_101fdb40_v9 {
     XI_PAD(2, 8)
 };
 struct o_101fe3c0_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     void *f_8;
 };
 struct o_101fe430_0 {
@@ -42669,7 +42657,7 @@ struct o_101fe430_0 {
     struct o_101613d0_t3 *f_14;
     XI_PAD(18, 28)
 };
-struct o_101fe4d0_v18 {
+struct o_101fe4d0_v19 {
     XI_PAD(0, 5424)
     uint8_t *f_1530;
 };
@@ -42696,7 +42684,7 @@ struct o_101fe760_1 {
     uintptr_t f_14;
     XI_PAD(18, 28)
 };
-struct o_101fe760_v210 {
+struct o_101fe760_v211 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -42705,7 +42693,7 @@ struct o_101fe760_v210 {
     uintptr_t f_14;
     XI_PAD(18, 28)
 };
-struct o_101fe760_v259 {
+struct o_101fe760_v263 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -42738,7 +42726,7 @@ struct o_101fea40_3 {
     uint32_t f_40;
 };
 struct o_101feec0_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_101ef990_v28 *f_8;
     XI_PAD(c, 16)
     struct o_10009710_1 **f_1c;
@@ -42753,21 +42741,21 @@ struct o_101fef20_0 {
     uintptr_t f_208;
 };
 struct o_101ff140_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7509 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7547 *f_8;
     XI_PAD(c, 16)
     uintptr_t f_1c;
     XI_PAD(20, 376)
-    struct o_10065250_v108 *f_198;
+    struct o_10065250_v113 *f_198;
     XI_PAD(19c, 104)
 };
 struct o_101ff1c0_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7509 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7547 *f_8;
     XI_PAD(c, 16)
     uintptr_t f_1c;
     XI_PAD(20, 376)
-    struct o_10065250_v108 *f_198;
+    struct o_10065250_v113 *f_198;
     XI_PAD(19c, 100)
     uint32_t f_200;
 };
@@ -42776,7 +42764,7 @@ struct o_101ff1c0_v13 {
     XI_PAD(4, 96)
     uint8_t f_64;
     XI_PAD(65, 3)
-    struct o_n7356 *f_68;
+    struct o_n7382 *f_68;
     XI_PAD(6c, 12)
 };
 struct o_101ff1c0_v21 {
@@ -42810,20 +42798,10 @@ struct o_10200280_v8 {
     XI_PAD(a8, 81)
 };
 struct o_10200650_0 {
-    struct o_n8344 a_0[28];
+    struct o_n8401 a_0[28];
 };
 struct o_10200780_0 {
-    struct o_n8344 a_0[28];
-};
-struct o_10200b60_0 {
-    uintptr_t f_0;
-    XI_PAD(4, 76)
-    uint32_t f_50;
-    XI_PAD(54, 16)
-    uint8_t f_64;
-    XI_PAD(65, 3)
-    uint32_t f_68;
-    uint32_t f_6c;
+    struct o_n8401 a_0[28];
 };
 struct o_10201020_0 {
     uint32_t f_0;
@@ -42870,26 +42848,26 @@ struct o_10201670_0 {
     uint32_t f_28;
 };
 struct o_10201c90_0 {
-    struct o_n8344 a_0[3];
+    struct o_n8401 a_0[3];
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
     XI_PAD(10, 21)
 };
 struct o_10201cc0_0 {
-    struct o_n8344 a_0[9];
+    struct o_n8401 a_0[9];
     uint8_t f_24;
 };
 struct o_102022b0_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_101622a0_v2 *f_8;
+    struct o_101622a0_v3 *f_8;
 };
-struct o_102022b0_v13 {
+struct o_102022b0_v14 {
     XI_PAD(0, 112)
     struct o_101505a0_v5 *f_70;
 };
-struct o_102022b0_v8 {
+struct o_102022b0_v9 {
     XI_PAD(0, 112)
     struct o_101505a0_v5 *f_70;
     XI_PAD(74, 20)
@@ -42906,13 +42884,25 @@ struct o_10204c60_10 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n9304 a_18[222];
+    struct o_n9358 a_18[222];
     XI_PAD(390, 1)
+};
+struct o_10204cd0_v30 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 960)
+    uintptr_t f_3d0;
+    XI_PAD(3d4, 516)
+    uintptr_t f_5d8;
+    uintptr_t f_5dc;
+    XI_PAD(5e0, 436)
 };
 struct o_10205470_0 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_10205e20_v36 *f_8;
+    struct o_10205e20_v39 *f_8;
 };
 struct o_102054a0_0 {
     uintptr_t f_0;
@@ -42920,8 +42910,24 @@ struct o_102054a0_0 {
     struct o_102054a0_v13 *f_8;
 };
 struct o_102054a0_v13 {
-    struct o_n8344 a_0[22];
+    struct o_n8401 a_0[22];
     XI_PAD(58, 2)
+};
+struct o_10205500_0 {
+    struct o_n8033 *f_0;
+    uintptr_t f_4;
+    struct o_n7808 *f_8;
+    uint8_t f_c;
+    XI_PAD(d, 1)
+    uint16_t f_e;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    uintptr_t f_18;
+    uint32_t f_1c;
+    struct o_n9337 a_20[2];
+    XI_PAD(28, 1)
+    uint8_t f_29;
+    uint8_t f_2a;
 };
 struct o_10205ba0_0 {
     uintptr_t f_0;
@@ -42931,7 +42937,7 @@ struct o_10205ba0_0 {
     uintptr_t f_14;
     uintptr_t f_18;
     XI_PAD(1c, 4)
-    struct o_n9018 a_20[3];
+    struct o_n9337 a_20[3];
     uint8_t f_2c;
 };
 struct o_10205d40_0 {
@@ -42941,18 +42947,18 @@ struct o_10205d40_0 {
     uint8_t f_2c;
 };
 struct o_10205e20_1 {
-    struct o_n7979 *f_0;
+    uintptr_t f_0;
     uintptr_t f_4;
-    struct o_10205e20_v36 *f_8;
+    struct o_10205e20_v39 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     uintptr_t f_18;
     XI_PAD(1c, 4)
-    struct o_n9018 a_20[2];
+    struct o_n9337 a_20[2];
     XI_PAD(28, 3)
 };
-struct o_10205e20_v36 {
-    struct o_n8344 a_0[33];
+struct o_10205e20_v39 {
+    struct o_n8401 a_0[33];
     XI_PAD(84, 3)
 };
 struct o_10205e70_0 {
@@ -42963,28 +42969,28 @@ struct o_10205e70_0 {
     uintptr_t f_14;
     uintptr_t f_18;
     XI_PAD(1c, 4)
-    struct o_n9018 a_20[3];
+    struct o_n9337 a_20[3];
     uint8_t f_2c;
 };
 struct o_10205ff0_0 {
     struct o_102684d0_v17 *f_0;
     uintptr_t f_4;
-    struct o_10205e20_v36 *f_8;
+    struct o_10205e20_v39 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     uintptr_t f_18;
     XI_PAD(1c, 4)
 };
 struct o_10206420_0 {
-    struct o_n8344 a_0[9];
+    struct o_n8401 a_0[9];
     uint8_t f_24;
 };
 struct o_10206610_1 {
-    struct o_n8344 a_0[9];
+    struct o_n8401 a_0[9];
     XI_PAD(24, 1)
 };
 struct o_10206610_6 {
-    struct o_n8344 a_0[14];
+    struct o_n8401 a_0[14];
     uintptr_t *f_38;
 };
 struct o_102073f0_0 {
@@ -42993,13 +42999,13 @@ struct o_102073f0_0 {
     uintptr_t f_c;
 };
 struct o_10207830_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7958 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n8015 *f_8;
     XI_PAD(c, 17)
 };
 struct o_102078b0_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7958 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n8015 *f_8;
     XI_PAD(c, 17)
 };
 struct o_102078b0_v17 {
@@ -43012,10 +43018,13 @@ struct o_102078b0_v17 {
     uint16_t f_1e;
     uint8_t f_20;
 };
+struct o_10207920_0 {
+    struct o_n8401 a_0[6];
+};
 struct o_10208500_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7542 *f_8;
-    struct o_n7913 *f_c;
+    struct o_n8401 a_0[2];
+    struct o_n7581 *f_8;
+    struct o_n7972 *f_c;
     uintptr_t f_10;
     uintptr_t f_14;
     uintptr_t f_18;
@@ -43025,13 +43034,13 @@ struct o_10208500_0 {
     uint8_t f_21;
     uint8_t f_22;
     XI_PAD(23, 1)
-    struct o_n7914 *f_24;
+    struct o_n7973 *f_24;
 };
 struct o_10208550_0 {
-    struct o_n8344 a_0[10];
+    struct o_n8401 a_0[10];
 };
 struct o_102085c0_0 {
-    struct o_n8344 a_0[8];
+    struct o_n8401 a_0[8];
     XI_PAD(20, 2)
     uint8_t f_22;
 };
@@ -43044,12 +43053,12 @@ struct o_10208d50_0 {
     uintptr_t f_24;
 };
 struct o_102093a0_0 {
-    struct o_n8344 a_0[33];
-    struct o_10160e40_v25 *f_84;
+    struct o_n8401 a_0[33];
+    struct o_10160e40_t3 *f_84;
 };
 struct o_102093f0_0 {
-    struct o_n8344 a_0[33];
-    struct o_10160e40_v25 *f_84;
+    struct o_n8401 a_0[33];
+    struct o_10160e40_t3 *f_84;
 };
 struct o_10209520_3 {
     XI_PAD(0, 101)
@@ -43098,7 +43107,7 @@ struct o_10209920_3 {
     uint32_t f_0;
     uintptr_t f_4;
 };
-struct o_10209920_v176 {
+struct o_10209920_v177 {
     XI_PAD(0, 1736)
     uintptr_t a_6c8[5];
     uintptr_t a_6dc[5];
@@ -43114,7 +43123,7 @@ struct o_10209b90_0 {
     uint8_t f_51;
     XI_PAD(52, 6)
     uintptr_t f_58;
-    struct o_n7931 *f_5c;
+    struct o_n7989 *f_5c;
     XI_PAD(60, 4)
 };
 struct o_10209bc0_0 {
@@ -43124,12 +43133,12 @@ struct o_10209bc0_0 {
     uintptr_t f_5c;
     uint32_t f_60;
 };
-struct o_1020b330_v11 {
+struct o_1020b330_v12 {
     uint32_t f_0;
     unsigned char p_4[68];
     uint32_t f_48;
 };
-struct o_1020b330_v13 {
+struct o_1020b330_v14 {
     uint32_t f_0;
     XI_PAD(4, 8)
     union {
@@ -43138,7 +43147,7 @@ struct o_1020b330_v13 {
     };
     uint8_t f_18;
     XI_PAD(19, 3)
-    struct o_n7138 *f_1c;
+    struct o_n7156 *f_1c;
     uint32_t f_20;
 };
 struct o_1020b4a0_0 {
@@ -43148,7 +43157,7 @@ struct o_1020b4a0_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n9304 a_18[14];
+    struct o_n9358 a_18[14];
     uintptr_t *f_50;
 };
 struct o_1020b980_0 {
@@ -43187,7 +43196,7 @@ struct o_1020c140_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n9304 a_18[569];
+    struct o_n9358 a_18[569];
     uintptr_t a_8fc[2];
 };
 struct o_1020c140_1 {
@@ -43209,14 +43218,14 @@ struct o_1020c440_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n9304 a_18[16];
+    struct o_n9358 a_18[16];
     uintptr_t f_58;
     uint8_t f_5c;
     XI_PAD(5d, 95)
     uint32_t f_bc;
 };
 struct o_1020cc30_0 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_102054a0_v13 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
@@ -43227,7 +43236,7 @@ struct o_1020cda0_0 {
     uintptr_t f_60;
 };
 struct o_1020d650_0 {
-    struct o_n8344 a_0[3];
+    struct o_n8401 a_0[3];
 };
 struct o_1020db80_0 {
     uintptr_t f_0;
@@ -43253,7 +43262,7 @@ struct o_1020e310_0 {
     XI_PAD(4, 4)
     uint32_t f_8;
     XI_PAD(c, 8)
-    struct o_n7737 *f_14;
+    struct o_n7795 *f_14;
     unsigned char p_18[1];
 };
 struct o_1020e530_0 {
@@ -43271,13 +43280,13 @@ struct o_1020e790_v2 {
     XI_PAD(2, 4)
 };
 struct o_1020eda0_0 {
-    struct o_n7572 *f_0;
+    struct o_n7618 *f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
     XI_PAD(c, 36)
     uintptr_t f_30;
     XI_PAD(34, 44)
-    struct o_n7293 *f_60;
+    struct o_n7325 *f_60;
     uintptr_t f_64;
     XI_PAD(68, 9)
 };
@@ -43291,7 +43300,7 @@ struct o_1020ede0_0 {
     uint8_t f_5c;
 };
 struct o_1020ee00_0 {
-    struct o_n7572 *f_0;
+    struct o_n7618 *f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
     XI_PAD(c, 36)
@@ -43303,7 +43312,7 @@ struct o_1020ee00_0 {
     uintptr_t f_64;
 };
 struct o_1020f1d0_1 {
-    struct o_n7572 *f_0;
+    struct o_n7618 *f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
     XI_PAD(c, 36)
@@ -43374,7 +43383,7 @@ struct o_1020f500_0 {
     XI_PAD(68, 5)
 };
 struct o_1020f500_6 {
-    struct o_n7572 *f_0;
+    struct o_n7618 *f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
     XI_PAD(c, 36)
@@ -43395,17 +43404,20 @@ struct o_1020fec0_3 {
     uint32_t a_a4[1];
 };
 struct o_1020fee0_0 {
-    struct o_n8344 a_0[5];
-    struct o_10065250_v108 *f_14;
+    struct o_n8401 a_0[5];
+    struct o_10065250_v113 *f_14;
+};
+struct o_1020fee0_v12 {
+    XI_PAD(0, 168)
 };
 struct o_10210260_v9 {
-    struct o_n7257 *f_0;
+    struct o_n7281 *f_0;
     XI_PAD(4, 4)
-    struct o_n7415 *f_8;
+    struct o_n7447 *f_8;
     XI_PAD(c, 4)
     uint8_t f_10;
     XI_PAD(11, 3)
-    struct o_10065250_v108 *f_14;
+    struct o_10065250_v113 *f_14;
 };
 struct o_10210d60_0 {
     XI_PAD(0, 20)
@@ -43440,7 +43452,7 @@ struct o_10212100_0 {
     XI_PAD(4, 4)
     uintptr_t f_8;
     XI_PAD(c, 4)
-    struct o_n7357 *a_10[4];
+    struct o_n7383 *a_10[4];
     uintptr_t f_20;
     uintptr_t f_24;
     uint8_t f_28;
@@ -43487,7 +43499,7 @@ struct o_10212580_0 {
 };
 struct o_10212760_0 {
     XI_PAD(0, 8)
-    struct o_n8956 *f_8;
+    struct o_n9014 *f_8;
     XI_PAD(c, 252)
     struct o_10212760_v243 *f_108;
     uintptr_t f_10c;
@@ -43549,7 +43561,7 @@ struct o_10213c90_v15 {
     XI_PAD(4, 4)
     uintptr_t f_8;
     XI_PAD(c, 4)
-    struct o_n7357 *a_10[6];
+    struct o_n7383 *a_10[6];
     XI_PAD(28, 2)
 };
 struct o_10213c90_v32 {
@@ -43557,7 +43569,7 @@ struct o_10213c90_v32 {
     XI_PAD(4, 4)
     uintptr_t f_8;
     XI_PAD(c, 4)
-    struct o_n7357 *a_10[8];
+    struct o_n7383 *a_10[8];
     XI_PAD(30, 2)
     uint8_t f_32;
 };
@@ -43610,7 +43622,7 @@ struct o_102146f0_0 {
     uintptr_t f_7c;
     uintptr_t f_80;
     uintptr_t f_84;
-    struct o_n8967 *a_88[60];
+    struct o_n9025 *a_88[60];
     XI_PAD(178, 2)
     uint16_t f_17a;
     XI_PAD(17c, 10)
@@ -43618,7 +43630,7 @@ struct o_102146f0_0 {
 };
 struct o_10214760_0 {
     XI_PAD(0, 12)
-    struct o_n8967 *a_c[91];
+    struct o_n9025 *a_c[91];
     XI_PAD(178, 2)
     uint16_t f_17a;
     XI_PAD(17c, 10)
@@ -43626,11 +43638,17 @@ struct o_10214760_0 {
 };
 struct o_102148e0_0 {
     XI_PAD(0, 8)
-    struct o_n8968 *f_8;
+    struct o_n9026 *f_8;
     XI_PAD(c, 366)
     uint16_t f_17a;
     XI_PAD(17c, 10)
     uint16_t f_186;
+};
+struct o_102148e0_v2 {
+    XI_PAD(0, 12)
+    uint32_t f_c;
+    XI_PAD(10, 4)
+    uint32_t f_14;
 };
 struct o_10215700_0 {
     XI_PAD(0, 12)
@@ -43680,19 +43698,19 @@ struct o_10215f90_0 {
     uint16_t f_186;
 };
 struct o_102165b0_0 {
-    struct o_n8344 a_0[5];
+    struct o_n8401 a_0[5];
     struct o_102165d0_v0 *f_14;
     XI_PAD(18, 27)
 };
 struct o_102165d0_0 {
-    struct o_n8344 a_0[5];
+    struct o_n8401 a_0[5];
     struct o_102165d0_v0 *f_14;
     XI_PAD(18, 27)
 };
 struct o_102165d0_v0 {
     uint32_t *f_0;
     XI_PAD(4, 4)
-    struct o_n7184 *f_8;
+    struct o_n7206 *f_8;
     XI_PAD(c, 394)
 };
 struct o_102169e0_0 {
@@ -43700,7 +43718,7 @@ struct o_102169e0_0 {
     XI_PAD(4, 4)
     uintptr_t f_8;
     XI_PAD(c, 4)
-    struct o_n7357 *a_10[8];
+    struct o_n7383 *a_10[8];
     uint16_t f_30;
 };
 struct o_10216a30_0 {
@@ -43737,27 +43755,27 @@ struct o_10217400_0 {
     uint8_t f_10;
 };
 struct o_10217560_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7596 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7643 *f_8;
     XI_PAD(c, 696)
     struct o_10009710_1 **a_2c4[46];
 };
 struct o_102175a0_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7596 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7643 *f_8;
     XI_PAD(c, 696)
     struct o_10009710_1 **a_2c4[46];
 };
 struct o_10218020_0 {
     XI_PAD(0, 8)
-    struct o_n8968 *f_8;
+    struct o_n9026 *f_8;
     XI_PAD(c, 68)
     uint16_t f_50;
     XI_PAD(52, 10)
     uint16_t f_5c;
 };
 struct o_102180b0_0 {
-    struct o_n8344 a_0[20];
+    struct o_n8401 a_0[20];
     uint16_t f_50;
     XI_PAD(52, 10)
     uint16_t f_5c;
@@ -43768,10 +43786,6 @@ struct o_10218110_0 {
     XI_PAD(52, 10)
     uint16_t f_5c;
 };
-struct o_102197d0_0 {
-    struct o_n8344 a_0[19];
-    uint16_t f_4c;
-};
 struct o_1021bbd0_v2 {
     uint32_t *f_0;
     XI_PAD(4, 700)
@@ -43780,14 +43794,14 @@ struct o_1021bbd0_v2 {
 struct o_1021c160_0 {
     struct o_10159fb0_v1 a_0[1];
 };
-struct o_n8972 {
+struct o_n9030 {
     uint32_t f_0;
     union {
         uint32_t f_4_4;
         struct { char over_6_1[2]; uint8_t f_6_1; };
     };
 };
-struct o_n9416 {
+struct o_n9475 {
     uint32_t f_0;
     uint32_t f_4;
     XI_PAD(8, 4)
@@ -43797,8 +43811,8 @@ struct o_1021c680_0 {
     uint32_t f_8;
     XI_PAD(c, 12)
     uint8_t a_18[2028];
-    struct o_n8972 a_804[1];
-    struct o_n9416 a_80c[363];
+    struct o_n9030 a_804[1];
+    struct o_n9475 a_80c[363];
     XI_PAD(1364, 4)
     uint8_t a_1368[1];
 };
@@ -43808,6 +43822,11 @@ struct o_1021cb80_0 {
     uint32_t f_c;
     XI_PAD(10, 2042)
     struct o_1010d250_v5 a_80a[1];
+};
+struct o_1021cb80_v7 {
+    XI_PAD(0, 4)
+    uintptr_t f_4;
+    XI_PAD(8, 10)
 };
 struct o_1021d270_0 {
     uint32_t f_0;
@@ -43894,12 +43913,12 @@ struct o_1021d980_0 {
     XI_PAD(0, 4)
     uint32_t f_4;
     XI_PAD(8, 16)
-    struct o_1006d9c0_v114 **f_18;
+    struct o_1006d9c0_v116 **f_18;
     uintptr_t f_1c;
 };
 struct o_1021ddf0_0 {
     XI_PAD(0, 32)
-    struct o_n8976 *f_20;
+    struct o_n9034 *f_20;
 };
 struct o_1021de90_0 {
     struct o_1025e480_t32 *f_0;
@@ -43908,7 +43927,7 @@ struct o_1021de90_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n7814 **f_18;
+    struct o_n7874 **f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     uintptr_t f_24;
@@ -43932,7 +43951,7 @@ struct o_1021de90_0 {
     struct o_100030c0_v5 **f_6c;
     uintptr_t f_70;
     uintptr_t f_74;
-    struct o_n7966 *f_78;
+    struct o_n8023 *f_78;
     uintptr_t f_7c;
     uintptr_t f_80;
     uintptr_t f_84;
@@ -43976,7 +43995,7 @@ struct o_1021df70_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n7814 **f_18;
+    struct o_n7874 **f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     uintptr_t f_24;
@@ -44000,7 +44019,7 @@ struct o_1021df70_0 {
     struct o_100030c0_v5 **f_6c;
     uintptr_t f_70;
     uintptr_t f_74;
-    struct o_n7966 *f_78;
+    struct o_n8023 *f_78;
     uintptr_t f_7c;
     uintptr_t f_80;
     uintptr_t f_84;
@@ -44040,7 +44059,7 @@ struct o_1021df90_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n7814 **f_18;
+    struct o_n7874 **f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     uintptr_t f_24;
@@ -44054,7 +44073,7 @@ struct o_1021df90_0 {
     struct o_10009710_1 **f_44;
     uintptr_t f_48;
     uintptr_t f_4c;
-    struct o_n7967 *f_50;
+    struct o_n8024 *f_50;
     uintptr_t f_54;
     uintptr_t f_58;
     uintptr_t f_5c;
@@ -44064,7 +44083,7 @@ struct o_1021df90_0 {
     struct o_100030c0_v5 **f_6c;
     uintptr_t f_70;
     uintptr_t f_74;
-    struct o_n7966 *f_78;
+    struct o_n8023 *f_78;
     uintptr_t f_7c;
     uintptr_t f_80;
     uintptr_t f_84;
@@ -44103,7 +44122,7 @@ struct o_1021e000_1 {
     unsigned char p_2c[4];
 };
 struct o_1021e690_0 {
-    struct o_n8344 a_0[7];
+    struct o_n8401 a_0[7];
 };
 struct o_1021e820_0 {
     uintptr_t f_0;
@@ -44112,13 +44131,13 @@ struct o_1021e820_0 {
 };
 struct o_1021ea60_0 {
     XI_PAD(0, 16)
-    struct o_10003710_v50 *f_10;
+    struct o_10003710_v53 *f_10;
     XI_PAD(14, 16)
     uint32_t f_24;
 };
 struct o_1021eae0_0 {
     XI_PAD(0, 12)
-    struct o_10003710_v50 *f_c;
+    struct o_10003710_v53 *f_c;
 };
 struct o_1021ee00_0 {
     XI_PAD(0, 40)
@@ -44131,7 +44150,9 @@ struct o_1021ee20_0 {
 struct o_1021ee70_v0 {
     XI_PAD(0, 13)
     uint8_t f_d;
-    XI_PAD(e, 32)
+    XI_PAD(e, 14)
+    uintptr_t f_1c;
+    XI_PAD(20, 14)
     uint8_t f_2e;
     uint8_t f_2f;
     float f_30;
@@ -44163,20 +44184,20 @@ struct o_1021ef10_0 {
     uint8_t f_10;
     uint8_t f_11;
     XI_PAD(12, 10)
-    uint32_t f_1c;
+    uintptr_t f_1c;
 };
 struct o_1021ef30_0 {
     XI_PAD(0, 13)
     uint8_t f_d;
     XI_PAD(e, 14)
-    uint32_t f_1c;
+    uintptr_t f_1c;
 };
 struct o_1021ef50_0 {
     XI_PAD(0, 46)
     uint8_t f_2e;
 };
 struct o_10220cf0_r {
-    struct o_n8344 a_0[2];
+    struct o_n9465 a_0[2];
 };
 struct o_10220d90_v15 {
     uintptr_t f_0;
@@ -44288,14 +44309,14 @@ struct o_10221740_0 {
 struct o_10221880_0 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_10126460_0 *f_8;
+    struct o_n8065 *f_8;
 };
-struct o_n9303 {
+struct o_n9357 {
     uintptr_t f_0;
     uintptr_t f_4;
 };
 struct o_10221900_3 {
-    struct o_n9303 a_0[1];
+    struct o_n9357 a_0[1];
     XI_PAD(8, 4)
 };
 struct o_10221a30_0 {
@@ -44312,7 +44333,7 @@ struct o_10221b80_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[12];
+    struct o_n9401 a_18[12];
     uintptr_t f_48;
 };
 struct o_10221cd0_0 {
@@ -44340,7 +44361,7 @@ struct o_10221db0_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[8];
+    struct o_n9401 a_18[8];
     uintptr_t f_38;
 };
 struct o_10221f30_t3 {
@@ -44361,8 +44382,8 @@ struct o_102225b0_v45 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[2];
-    struct o_n8139 *f_20;
+    struct o_n9401 a_18[2];
+    struct o_n8204 *f_20;
     XI_PAD(24, 4)
 };
 struct o_102227d0_0 {
@@ -44378,7 +44399,7 @@ struct o_10222ad0_v12 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[19];
+    struct o_n9401 a_18[19];
     struct o_10225680_v0 *f_64;
     XI_PAD(68, 4)
     uint32_t f_6c;
@@ -44412,9 +44433,9 @@ struct o_10222ad0_v33 {
     uintptr_t f_3c;
     uintptr_t f_40;
     uintptr_t f_44;
-    struct o_n7409 *f_48;
+    struct o_n7439 *f_48;
     uintptr_t f_4c;
-    struct o_10071de0_t3 *f_50;
+    struct o_n7143 *f_50;
     uintptr_t f_54;
     uintptr_t f_58;
     uintptr_t f_5c;
@@ -44422,7 +44443,7 @@ struct o_10222ad0_v33 {
     uintptr_t f_64;
     uint32_t f_68;
     XI_PAD(6c, 4)
-    struct o_n9343 a_70[24];
+    struct o_n9401 a_70[24];
     XI_PAD(d0, 3)
 };
 struct o_10222ad0_v35 {
@@ -44449,9 +44470,9 @@ struct o_10222c10_v3 {
 struct o_10223980_0 {
     uintptr_t f_0;
     XI_PAD(4, 12)
-    uintptr_t f_10;
+    unsigned char p_10[4];
     uintptr_t f_14;
-    uintptr_t f_18;
+    XI_PAD(18, 4)
     uintptr_t f_1c;
     uintptr_t f_20;
     XI_PAD(24, 64)
@@ -44468,7 +44489,7 @@ struct o_10223c00_1 {
     uint32_t f_1760;
 };
 struct o_10223e00_0 {
-    struct o_n8344 a_0[6];
+    struct o_n8401 a_0[6];
 };
 struct o_10224120_0 {
     uintptr_t f_0;
@@ -44476,7 +44497,7 @@ struct o_10224120_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[2];
+    struct o_n9401 a_18[2];
     uintptr_t f_20;
     XI_PAD(24, 32)
     uintptr_t f_44;
@@ -44485,7 +44506,7 @@ struct o_10225090_v2 {
     uint8_t f_0;
     XI_PAD(1, 7)
 };
-struct o_n9351 {
+struct o_n9410 {
     uint8_t f_0;
     XI_PAD(1, 1)
     uint16_t f_2;
@@ -44493,7 +44514,7 @@ struct o_n9351 {
 };
 struct o_10225120_0 {
     XI_PAD(0, 2)
-    struct o_n9351 a_2[30];
+    struct o_n9410 a_2[30];
     XI_PAD(f2, 6)
     uint32_t a_f8[1];
 };
@@ -44507,11 +44528,11 @@ struct o_102252f0_v5 {
 struct o_10225530_0 {
     struct o_101dbb20_v58 *f_0;
     uintptr_t f_4;
-    struct o_n7444 *f_8;
+    struct o_n7476 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[19];
-    struct o_n7884 *f_64;
+    struct o_n9401 a_18[19];
+    struct o_n7944 *f_64;
     XI_PAD(68, 8)
 };
 struct o_10225560_0 {
@@ -44520,7 +44541,7 @@ struct o_10225560_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[19];
+    struct o_n9401 a_18[19];
     struct o_10225680_v0 *f_64;
     uintptr_t f_68;
 };
@@ -44530,7 +44551,7 @@ struct o_10225680_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[19];
+    struct o_n9401 a_18[19];
     struct o_10225680_v0 *f_64;
     uintptr_t f_68;
 };
@@ -44549,7 +44570,7 @@ struct o_10225b30_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[2];
+    struct o_n9401 a_18[2];
     uintptr_t f_20;
     XI_PAD(24, 12)
     uintptr_t f_30;
@@ -44560,11 +44581,14 @@ struct o_10225b30_0 {
     uintptr_t f_68;
 };
 struct o_10226210_0 {
-    XI_PAD(0, 16)
-    uintptr_t f_10;
-    struct o_n7307 *f_14;
-    uintptr_t f_18;
-    struct o_n7308 *f_1c;
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    unsigned char p_10[4];
+    struct o_10257ca0_v5 *f_14;
+    XI_PAD(18, 4)
+    struct o_10257ca0_v9 *f_1c;
     uintptr_t f_20;
     XI_PAD(24, 64)
     uintptr_t f_64;
@@ -44576,13 +44600,13 @@ struct o_10226210_0 {
 struct o_10226570_0 {
     struct o_101dbb20_v58 *f_0;
     uintptr_t f_4;
-    struct o_n7444 *f_8;
+    struct o_n7476 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[12];
-    struct o_n7409 *f_48;
+    struct o_n9401 a_18[12];
+    struct o_n7439 *f_48;
     XI_PAD(4c, 4)
-    struct o_10071de0_t3 *f_50;
+    struct o_n7143 *f_50;
     XI_PAD(54, 24)
 };
 struct o_10227080_0 {
@@ -44592,7 +44616,7 @@ struct o_10227080_0 {
     uintptr_t f_c;
 };
 struct o_10227a20_v6 {
-    struct o_n7352 *f_0;
+    struct o_n7378 *f_0;
     XI_PAD(4, 4)
     struct o_10001cc0_1 **f_8;
     uintptr_t f_c;
@@ -44622,7 +44646,7 @@ struct o_102272b0_0 {
     uintptr_t f_0;
     XI_PAD(4, 12)
     uintptr_t f_10;
-    struct o_n7201 *f_14;
+    struct o_n7224 *f_14;
     uintptr_t f_18;
     uintptr_t f_1c;
 };
@@ -44637,16 +44661,28 @@ struct o_102277e0_v10 {
     uintptr_t f_22c;
     XI_PAD(230, 75)
 };
-struct o_102277e0_v22 {
+struct o_102277e0_v23 {
     uintptr_t f_0;
     XI_PAD(4, 12)
     uintptr_t f_10;
-    struct o_n7201 *f_14;
+    struct o_n7224 *f_14;
     uintptr_t f_18;
     uintptr_t f_1c;
 };
 struct o_10227900_0 {
-    struct o_n8344 a_0[25];
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 8)
+    uintptr_t f_18;
+    XI_PAD(1c, 4)
+    uintptr_t f_20;
+    XI_PAD(24, 28)
+    uintptr_t f_40;
+    uintptr_t f_44;
+    uintptr_t f_48;
+    XI_PAD(4c, 24)
     uint8_t f_64;
 };
 struct o_10227910_0 {
@@ -44655,7 +44691,7 @@ struct o_10227910_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[19];
+    struct o_n9401 a_18[19];
     uint8_t f_64;
 };
 struct o_10227920_0 {
@@ -44671,14 +44707,14 @@ struct o_10227a20_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[20];
+    struct o_n9401 a_18[20];
     struct o_10227a20_v6 a_68[1];
 };
 struct o_10227a20_4 {
     struct o_10227a20_v6 a_0[1];
 };
 struct o_10227a20_v1 {
-    struct o_n9303 a_0[1];
+    struct o_n9357 a_0[1];
     uintptr_t f_8;
     uint32_t f_c;
 };
@@ -44705,7 +44741,7 @@ struct o_10227ea0_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[10];
+    struct o_n9401 a_18[10];
     uintptr_t f_40;
 };
 struct o_10227eb0_0 {
@@ -44713,6 +44749,22 @@ struct o_10227eb0_0 {
     uint32_t f_30;
     XI_PAD(34, 604)
     uint16_t a_290[1];
+};
+struct o_10227f40_0 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 8)
+    uintptr_t f_18;
+    XI_PAD(1c, 4)
+    uintptr_t f_20;
+    XI_PAD(24, 28)
+    uintptr_t f_40;
+    uintptr_t f_44;
+    uintptr_t f_48;
+    XI_PAD(4c, 25)
+    uint8_t f_65;
 };
 struct o_10228300_0 {
     uintptr_t f_0;
@@ -44737,42 +44789,42 @@ struct o_10228c50_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[19];
+    struct o_n9401 a_18[19];
     uintptr_t f_64;
     uintptr_t f_68;
 };
 struct o_102294d0_v1 {
     struct o_10228a90_v5 *f_0;
     uintptr_t f_4;
-    struct o_n7129 *f_8;
+    struct o_n7144 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[1];
+    struct o_n9401 a_18[1];
     uintptr_t f_1c;
     XI_PAD(20, 16)
     uintptr_t f_30;
     XI_PAD(34, 20)
     uintptr_t f_48;
     XI_PAD(4c, 4)
-    struct o_10071de0_t3 *f_50;
+    struct o_n7143 *f_50;
     XI_PAD(54, 16)
-    struct o_n8994 a_64[4];
+    struct o_n9053 a_64[4];
     XI_PAD(84, 7)
 };
 struct o_102295e0_0 {
     struct o_101dbb20_v58 *f_0;
     uintptr_t f_4;
-    struct o_n7444 *f_8;
+    struct o_n7476 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[8];
+    struct o_n9401 a_18[8];
     uintptr_t f_38;
     XI_PAD(3c, 4)
     void *f_40;
     XI_PAD(44, 4)
     uintptr_t f_48;
     XI_PAD(4c, 24)
-    struct o_n8994 a_64[2];
+    struct o_n9053 a_64[2];
     XI_PAD(74, 4)
     void *f_78;
     XI_PAD(7c, 24)
@@ -44780,17 +44832,17 @@ struct o_102295e0_0 {
 struct o_10229620_0 {
     struct o_101dbb20_v58 *f_0;
     uintptr_t f_4;
-    struct o_n7444 *f_8;
+    struct o_n7476 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[8];
+    struct o_n9401 a_18[8];
     uintptr_t f_38;
     XI_PAD(3c, 4)
     void *f_40;
     XI_PAD(44, 4)
     uintptr_t f_48;
     XI_PAD(4c, 24)
-    struct o_n8994 a_64[2];
+    struct o_n9053 a_64[2];
     XI_PAD(74, 4)
     void *f_78;
     XI_PAD(7c, 24)
@@ -44830,8 +44882,8 @@ struct o_1022a2a0_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[19];
-    struct o_n8994 a_64[4];
+    struct o_n9401 a_18[19];
+    struct o_n9053 a_64[4];
     XI_PAD(84, 4)
     uint8_t f_88;
 };
@@ -44841,7 +44893,7 @@ struct o_1022a620_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[28];
+    struct o_n9401 a_18[28];
     XI_PAD(88, 1)
     uint8_t f_89;
     XI_PAD(8a, 10)
@@ -44852,7 +44904,7 @@ struct o_1022a7b0_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[30];
+    struct o_n9401 a_18[30];
     uint32_t f_90;
 };
 struct o_1022a7b0_1 {
@@ -44861,7 +44913,7 @@ struct o_1022a7b0_1 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[17];
+    struct o_n9401 a_18[17];
     XI_PAD(5c, 3)
 };
 struct o_1022aca0_0 {
@@ -44870,8 +44922,8 @@ struct o_1022aca0_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[19];
-    struct o_n8994 a_64[4];
+    struct o_n9401 a_18[19];
+    struct o_n9053 a_64[4];
     XI_PAD(84, 6)
     uint8_t f_8a;
     uint8_t f_8b;
@@ -44882,8 +44934,8 @@ struct o_1022ace0_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[19];
-    struct o_n8994 a_64[4];
+    struct o_n9401 a_18[19];
+    struct o_n9053 a_64[4];
     XI_PAD(84, 6)
     uint8_t f_8a;
     XI_PAD(8b, 1)
@@ -44899,12 +44951,12 @@ struct o_1022b1a0_v16 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[6];
+    struct o_n9401 a_18[6];
     uintptr_t f_30;
     XI_PAD(34, 20)
-    struct o_n7409 *f_48;
+    struct o_n7439 *f_48;
     XI_PAD(4c, 4)
-    struct o_10071de0_t3 *f_50;
+    struct o_n7143 *f_50;
     XI_PAD(54, 16)
     uintptr_t f_64;
     uint32_t f_68;
@@ -44921,7 +44973,7 @@ struct o_1022b260_v2 {
         uint16_t f_0_2;
     };
 };
-struct o_n9383 {
+struct o_n9440 {
     union {
         uint16_t f_0_2;
         uint8_t f_0_1;
@@ -44933,7 +44985,10 @@ struct o_n9383 {
 };
 struct o_1022b330_v11 {
     XI_PAD(0, 2)
-    struct o_n9383 a_2[1];
+    struct o_n9440 a_2[1];
+};
+struct o_1022b5a0_v11 {
+    struct o_n9434 a_0[1];
 };
 struct o_1022bfb0_0 {
     XI_PAD(0, 128)
@@ -44949,12 +45004,14 @@ struct o_1022c030_0 {
     unsigned char p_80[2048];
     uintptr_t f_880;
 };
-struct o_n9406 {
-    XI_PAD(0, 8)
+struct o_n9464 {
+    XI_PAD(0, 4)
+    uintptr_t f_4;
     uint16_t *f_8;
 };
 struct o_1022d620_v1 {
-    struct o_n9406 a_0[2];
+    struct o_n9464 a_0[1];
+    uintptr_t f_4;
     uint16_t *f_8;
     XI_PAD(c, 136)
 };
@@ -44975,12 +45032,12 @@ struct o_1022dad0_v1 {
     XI_PAD(84, 8)
     uintptr_t f_8c;
     uintptr_t f_90;
-    XI_PAD(94, 4)
+    uintptr_t f_94;
 };
 struct o_1022de70_1 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_n8050 *f_8;
+    struct o_n8108 *f_8;
     XI_PAD(c, 96)
     uint32_t f_6c;
 };
@@ -44990,7 +45047,12 @@ struct o_1022eab0_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[12];
+    struct o_n9401 a_18[12];
+};
+struct o_1022ed10_0 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    uintptr_t f_8;
 };
 struct o_1022ed30_0 {
     uintptr_t f_0;
@@ -45002,20 +45064,21 @@ struct o_1022ed30_0 {
     uintptr_t f_18;
 };
 struct o_1022edf0_0 {
-    uint32_t f_0;
+    uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
     uint32_t *f_c;
-    uint32_t f_10;
+    uintptr_t f_10;
 };
 struct o_1022ee80_0 {
-    struct o_n9406 a_0[1];
-    uint32_t f_4;
+    struct o_n9464 a_0[1];
+    uintptr_t f_4;
 };
 struct o_1022ee90_0 {
     XI_PAD(0, 8)
     uint32_t f_8;
-    unsigned char p_c[8];
+    uintptr_t f_c;
+    XI_PAD(10, 4)
     uintptr_t f_14;
     XI_PAD(18, 96)
     unsigned char p_78[12];
@@ -45024,21 +45087,22 @@ struct o_1022ee90_0 {
     uint32_t f_90;
 };
 struct o_1022f0f0_0 {
-    struct o_n9406 a_0[2];
+    struct o_n9464 a_0[1];
+    uintptr_t f_4;
     uint16_t *f_8;
 };
 struct o_1022f110_0 {
     XI_PAD(0, 4)
     uint32_t f_4;
-    struct o_10065250_v108 *f_8;
+    struct o_10065250_v113 *f_8;
 };
 struct o_1022f150_1 {
     XI_PAD(0, 104)
-    uintptr_t f_68;
+    unsigned char p_68[4];
     uintptr_t f_6c;
-    uintptr_t f_70;
-    struct o_n7308 *f_74;
-    struct o_n7306 *f_78;
+    XI_PAD(70, 4)
+    struct o_10257ca0_v9 *f_74;
+    struct o_n7224 *f_78;
     uintptr_t f_7c;
     uintptr_t f_80;
     uintptr_t f_84;
@@ -45050,18 +45114,15 @@ struct o_1022f290_v1 {
     uint32_t f_0;
     unsigned char p_4[16];
 };
-struct o_n9439 {
-    struct o_n8344 a_0[1];
-};
 struct o_1022f370_v1 {
-    struct o_n7407 *f_0;
+    struct o_n7437 *f_0;
     uintptr_t f_4;
-    struct o_n7129 *f_8;
+    struct o_n7144 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     uintptr_t f_18;
     uintptr_t f_1c;
-    struct o_n7408 *f_20;
+    struct o_n7438 *f_20;
     uintptr_t f_24;
     uintptr_t f_28;
     uintptr_t f_2c;
@@ -45071,20 +45132,20 @@ struct o_1022f370_v1 {
     uintptr_t f_3c;
     uintptr_t f_40;
     uintptr_t f_44;
-    struct o_n7409 *f_48;
+    struct o_n7439 *f_48;
     uintptr_t f_4c;
-    struct o_10071de0_t3 *f_50;
+    struct o_n7143 *f_50;
     uintptr_t f_54;
     uintptr_t f_58;
     uintptr_t f_5c;
     uintptr_t f_60;
     uintptr_t f_64;
-    struct o_n9439 a_68[9];
+    struct o_n9497 a_68[9];
     XI_PAD(8c, 2)
     uint8_t f_8e;
     uint8_t f_8f;
     XI_PAD(90, 5332)
-    struct o_10003710_v50 *f_1564;
+    struct o_10003710_v53 *f_1564;
 };
 struct o_1022f5c0_1 {
     uintptr_t f_0;
@@ -45093,10 +45154,10 @@ struct o_1022f5c0_1 {
 struct o_1022f630_0 {
     struct o_101dbb20_v58 *f_0;
     uintptr_t f_4;
-    struct o_n7444 *f_8;
+    struct o_n7476 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[8];
+    struct o_n9401 a_18[8];
     uintptr_t f_38;
     XI_PAD(3c, 12)
     uintptr_t f_48;
@@ -45112,7 +45173,7 @@ struct o_1022fb30_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[19];
+    struct o_n9401 a_18[19];
     uintptr_t f_64;
 };
 struct o_102302b0_0 {
@@ -45121,7 +45182,7 @@ struct o_102302b0_0 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[21];
+    struct o_n9401 a_18[21];
     XI_PAD(6c, 3)
     uint8_t f_6f;
 };
@@ -45131,7 +45192,7 @@ struct o_10230310_1 {
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[21];
+    struct o_n9401 a_18[21];
     XI_PAD(6c, 1)
     uint8_t f_6d;
     uint8_t f_6e;
@@ -45161,13 +45222,13 @@ struct o_102305e0_13 {
     XI_PAD(0, 5496)
     struct o_1008edc0_2 *f_1578;
 };
-struct o_102305e0_v131 {
+struct o_102305e0_v135 {
     XI_PAD(0, 5496)
     struct o_1008edc0_2 *f_1578;
 };
 struct o_102306d0_0 {
     XI_PAD(0, 4)
-    struct o_10233dc0_v31 *f_4;
+    struct o_10233dc0_v33 *f_4;
 };
 struct o_102306e0_0 {
     XI_PAD(0, 8)
@@ -45182,7 +45243,7 @@ struct o_10230700_v0 {
     XI_PAD(0, 5496)
     uintptr_t f_1578;
 };
-struct o_n9357 {
+struct o_n9417 {
     uint16_t f_0;
     unsigned char p_2[2];
     unsigned char p_4[16];
@@ -45190,7 +45251,7 @@ struct o_n9357 {
 struct o_10230700_v4 {
     uint16_t f_0;
     XI_PAD(2, 2)
-    struct o_n9357 a_4[1];
+    struct o_n9417 a_4[1];
 };
 struct o_102309d0_2 {
     XI_PAD(0, 5472)
@@ -45263,11 +45324,11 @@ struct o_102324f0_0 {
 struct o_102326a0_1 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_n7444 *f_8;
+    struct o_n7476 *f_8;
 };
 struct o_10233120_0 {
     XI_PAD(0, 28)
-    struct o_n8994 a_1c[1];
+    struct o_n9053 a_1c[1];
     XI_PAD(24, 4)
 };
 struct o_10233130_0 {
@@ -45287,7 +45348,7 @@ struct o_10233190_1 {
     uint32_t f_10;
     uint32_t f_14;
     uint32_t f_18;
-    struct o_n8994 a_1c[1];
+    struct o_n9053 a_1c[1];
 };
 struct o_10233b00_0 {
     uintptr_t f_0;
@@ -45333,12 +45394,12 @@ struct o_10233b20_0 {
 struct o_10233c20_0 {
     struct o_101dbb20_v58 *f_0;
     uintptr_t f_4;
-    struct o_n7444 *f_8;
+    struct o_n7476 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[30];
+    struct o_n9401 a_18[30];
 };
-struct o_10233dc0_v31 {
+struct o_10233dc0_v33 {
     XI_PAD(0, 5320)
     uint32_t f_14c8;
 };
@@ -45372,7 +45433,7 @@ struct o_10233f70_0 {
     uintptr_t f_5c;
     uintptr_t f_60;
     uintptr_t f_64;
-    struct o_n9439 a_68[1];
+    struct o_n9497 a_68[1];
 };
 struct o_10233f90_0 {
     uintptr_t f_0;
@@ -45400,39 +45461,39 @@ struct o_10233f90_0 {
     uintptr_t f_5c;
     uintptr_t f_60;
     uintptr_t f_64;
-    struct o_n9343 a_68[1];
+    struct o_n9401 a_68[1];
 };
 struct o_102340e0_0 {
     struct o_101dbb20_v58 *f_0;
     uintptr_t f_4;
-    struct o_n7444 *f_8;
+    struct o_n7476 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[8];
+    struct o_n9401 a_18[8];
     uintptr_t f_38;
     XI_PAD(3c, 12)
     uintptr_t f_48;
     XI_PAD(4c, 4)
-    struct o_10071de0_t3 *f_50;
+    struct o_n7143 *f_50;
     XI_PAD(54, 21)
 };
 struct o_102341b0_0 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_n8050 *f_8;
+    struct o_n8108 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[19];
+    struct o_n9401 a_18[19];
     uint8_t f_64;
 };
-struct o_102341b0_v28 {
+struct o_102341b0_v29 {
     XI_PAD(0, 5320)
     uintptr_t f_14c8;
 };
-struct o_102341b0_v5 {
+struct o_102341b0_v6 {
     uint32_t *f_0;
     uintptr_t f_4;
-    struct o_n7658 *f_8;
+    struct o_n7714 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     uintptr_t f_18;
@@ -45455,18 +45516,18 @@ struct o_102341b0_v5 {
     uintptr_t f_5c;
     uintptr_t f_60;
     uintptr_t f_64;
-    struct o_n9439 a_68[1];
+    struct o_n9497 a_68[1];
 };
 struct o_10234280_0 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_n7129 *f_8;
+    struct o_n7144 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[12];
+    struct o_n9401 a_18[12];
     uintptr_t f_48;
     XI_PAD(4c, 4)
-    struct o_10071de0_t3 *f_50;
+    struct o_n7143 *f_50;
     XI_PAD(54, 16)
     uint8_t f_64;
     XI_PAD(65, 3)
@@ -45474,10 +45535,10 @@ struct o_10234280_0 {
 struct o_102342a0_0 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_n7129 *f_8;
+    struct o_n7144 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
-    struct o_n9343 a_18[19];
+    struct o_n9401 a_18[19];
     uint8_t f_64;
     XI_PAD(65, 3)
 };
@@ -45508,7 +45569,7 @@ struct o_10234680_0 {
     uintptr_t f_4;
     uint32_t f_8;
     uint32_t f_c;
-    uint32_t f_10;
+    uintptr_t f_10;
     uint32_t f_14;
     uint32_t f_18;
     uint32_t f_1c;
@@ -45554,7 +45615,7 @@ struct o_102381a0_v8 {
     struct o_10009710_1 *f_0;
     uintptr_t f_4;
     XI_PAD(8, 461)
-    struct o_n9285 a_1d5[1227];
+    struct o_n9340 a_1d5[1227];
     struct o_101c69b0_0 *f_6a0;
 };
 struct o_10238a10_0 {
@@ -45565,8 +45626,12 @@ struct o_10238a10_0 {
     XI_PAD(1c, 32)
     uint32_t f_3c;
 };
+struct o_10238a10_t3 {
+    uintptr_t a_0[22];
+    XI_PAD(58, 2)
+};
 struct o_10238c30_1 {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_1012fa10_t3 *f_8;
     XI_PAD(c, 44)
     struct o_10009710_1 **f_38;
@@ -45574,7 +45639,7 @@ struct o_10238c30_1 {
 struct o_10239190_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7899 *f_8;
+    struct o_n7958 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -45585,7 +45650,7 @@ struct o_10239190_0 {
     XI_PAD(24, 4)
     uintptr_t f_28;
     uintptr_t f_2c;
-    struct o_10070fc0_v1 *f_30;
+    struct o_10062ed0_10 *f_30;
     struct o_1002d680_1 *f_34;
 };
 struct o_10239190_1 {
@@ -45669,14 +45734,14 @@ struct o_1023e8f0_0 {
     XI_PAD(4, 4)
     struct o_10164a60_v1 *f_8;
     XI_PAD(c, 68)
-    struct o_n9014 a_50[1];
+    struct o_n9074 a_50[1];
 };
 struct o_1023e910_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     struct o_10164a60_v1 *f_8;
     XI_PAD(c, 68)
-    struct o_n9014 a_50[1];
+    struct o_n9074 a_50[1];
 };
 struct o_1023e930_0 {
     uintptr_t f_0;
@@ -45720,16 +45785,30 @@ struct o_1023f940_1 {
     XI_PAD(4, 32)
     uint32_t f_24;
 };
+struct o_1023f990_1 {
+    struct o_n8401 a_0[2];
+    struct o_10164a60_v1 *f_8;
+    XI_PAD(c, 40)
+    struct o_1023f990_8 *f_34;
+};
 struct o_1023f990_8 {
     struct o_1023f990_v15 *f_0;
 };
 struct o_1023f990_v15 {
-    struct o_n7100 *f_0;
-    XI_PAD(4, 16)
-    struct o_n7491 *f_14;
-    XI_PAD(18, 584)
-    struct o_n7082 *f_260;
-    XI_PAD(264, 408)
+    struct o_n7113 *f_0;
+    XI_PAD(4, 4)
+    struct o_n7114 *f_8;
+    uintptr_t f_c;
+    struct o_n7154 *f_10;
+    struct o_n7139 *f_14;
+    XI_PAD(18, 16)
+    struct o_n7153 *f_28;
+    XI_PAD(2c, 16)
+    struct o_n7098 *f_3c;
+    XI_PAD(40, 116)
+    struct o_n7095 *f_b4;
+    XI_PAD(b8, 424)
+    struct o_n7094 *f_260;
 };
 struct o_10241c10_3 {
     XI_PAD(0, 16)
@@ -45773,7 +45852,7 @@ struct o_102447a0_v3 {
 };
 struct o_102447e0_1 {
     XI_PAD(0, 12)
-    struct o_n8222 *f_c;
+    struct o_n8284 *f_c;
     uint32_t f_10;
     uint32_t f_14;
     unsigned char p_18[256];
@@ -45783,16 +45862,16 @@ struct o_10244870_0 {
     XI_PAD(0, 4)
     uint32_t f_4;
     uint32_t f_8;
-    struct o_10244870_v46 *f_c;
+    struct o_10244870_v47 *f_c;
     uint32_t f_10;
 };
-struct o_10244870_v29 {
+struct o_10244870_v30 {
     uintptr_t f_0;
     uint8_t *f_4;
     uintptr_t f_8;
     XI_PAD(c, 10)
 };
-struct o_10244870_v46 {
+struct o_10244870_v47 {
     uintptr_t f_0;
     uint8_t *f_4;
     uintptr_t f_8;
@@ -45806,19 +45885,19 @@ struct o_10244990_2 {
     uint32_t f_10;
 };
 struct o_10244e10_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7627 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7677 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
 };
 struct o_10244e70_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7627 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7677 *f_8;
 };
 struct o_10244f50_0 {
-    struct o_n8344 a_0[2];
-    struct o_n7930 *f_8;
+    struct o_n8401 a_0[2];
+    struct o_n7988 *f_8;
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -45832,16 +45911,16 @@ struct o_10245050_0 {
 struct o_102450e0_1 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_102450e0_v4 *f_8;
+    struct o_102450e0_v5 *f_8;
 };
 struct o_102450e0_3 {
     XI_PAD(0, 77)
 };
-struct o_102450e0_v15 {
+struct o_102450e0_v16 {
     XI_PAD(0, 76)
     uint8_t f_4c;
 };
-struct o_102450e0_v17 {
+struct o_102450e0_v18 {
     uint32_t f_0;
     XI_PAD(4, 4)
     uint32_t f_8;
@@ -45858,25 +45937,25 @@ struct o_102450e0_v17 {
     XI_PAD(64, 12)
     uint32_t f_70;
 };
-struct o_102450e0_v4 {
+struct o_102450e0_v5 {
     XI_PAD(0, 105)
     uint8_t f_69;
     XI_PAD(6a, 102)
     uint8_t f_d0;
 };
-struct o_10245540_v6 {
-    struct x_XiDateTime *f_0;
-};
 struct o_10245620_5 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
-    struct o_n9420 a_c[1];
+    struct o_n9479 a_c[1];
 };
-struct o_10245db0_2 {
-    uintptr_t f_0;
-    XI_PAD(4, 4)
-    uint32_t f_8;
+struct o_10245d50_0 {
+    XI_PAD(0, 12)
+    struct o_10245d50_v1 *f_c;
+};
+struct o_10245d50_v1 {
+    struct o_n7443 *f_0;
+    XI_PAD(4, 8)
 };
 struct o_102464c0_14 {
     uint8_t f_0;
@@ -45900,7 +45979,7 @@ struct o_10246a40_v0 {
 };
 struct o_10246a90_0 {
     XI_PAD(0, 8)
-    struct o_10003710_v50 *f_8;
+    struct o_10003710_v53 *f_8;
 };
 struct o_10246ad0_5 {
     uint32_t f_0;
@@ -46065,12 +46144,12 @@ struct o_10249615_2 {
     uintptr_t f_18;
     uintptr_t f_1c;
 };
-struct o_10249615_v1025 {
+struct o_10249615_v1028 {
     uint8_t f_0;
     uint8_t f_1;
     unsigned char p_2[1];
 };
-struct o_10249615_v1368 {
+struct o_10249615_v1378 {
     uint8_t f_0;
     uint8_t f_1;
     XI_PAD(2, 4)
@@ -46106,7 +46185,7 @@ struct o_10249af0_3 {
     uint8_t f_b;
     XI_PAD(c, 32)
 };
-struct o_10249af0_v243 {
+struct o_10249af0_v250 {
     XI_PAD(0, 11)
     uint8_t f_b;
 };
@@ -46127,8 +46206,8 @@ struct o_1024a370_v14 {
     uint32_t f_c0;
 };
 struct o_1024a370_v47 {
-    struct o_1024a7c0_v515 **f_0;
-    struct o_1024a7c0_v373 **f_4;
+    struct o_1024a7c0_v517 **f_0;
+    struct o_1024a7c0_v375 **f_4;
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
@@ -46163,12 +46242,12 @@ struct o_1024a7c0_3 {
     uint8_t f_2b;
 };
 struct o_1024a7c0_t3 {
-    struct o_1024a7c0_v515 **f_0;
-    struct o_100859d0_v4 **f_4;
+    struct o_n7274 **f_0;
+    struct o_n7275 **f_4;
     XI_PAD(8, 1068)
     uint32_t f_434;
 };
-struct o_1024a7c0_v328 {
+struct o_1024a7c0_v330 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -46180,7 +46259,7 @@ struct o_1024a7c0_v328 {
     XI_PAD(28, 20)
     uintptr_t f_3c;
 };
-struct o_1024a7c0_v330 {
+struct o_1024a7c0_v332 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -46195,17 +46274,17 @@ struct o_1024a7c0_v330 {
     uintptr_t f_44;
     uint32_t f_48;
 };
-struct o_1024a7c0_v370 {
+struct o_1024a7c0_v372 {
     uintptr_t f_0;
-    struct o_1024a7c0_v373 **f_4;
+    struct o_1024a7c0_v375 **f_4;
 };
-struct o_1024a7c0_v373 {
+struct o_1024a7c0_v375 {
     XI_PAD(0, 8)
     uint32_t f_8;
     XI_PAD(c, 60)
     uint32_t f_48;
 };
-struct o_1024a7c0_v397 {
+struct o_1024a7c0_v399 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -46225,7 +46304,7 @@ struct o_1024a7c0_v397 {
     XI_PAD(d0, 4)
     uint32_t f_d4;
 };
-struct o_1024a7c0_v404 {
+struct o_1024a7c0_v406 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -46242,25 +46321,6 @@ struct o_1024a7c0_v404 {
     uintptr_t f_c0;
     XI_PAD(c4, 8)
     uintptr_t f_cc;
-};
-struct o_1024a7c0_v408 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    XI_PAD(c, 8)
-    uintptr_t f_14;
-    XI_PAD(18, 8)
-    uintptr_t f_20;
-    uintptr_t f_24;
-    XI_PAD(28, 20)
-    uintptr_t f_3c;
-    XI_PAD(40, 4)
-    uintptr_t f_44;
-    XI_PAD(48, 120)
-    uintptr_t f_c0;
-    XI_PAD(c4, 8)
-    uintptr_t f_cc;
-    uint32_t f_d0;
 };
 struct o_1024a7c0_v410 {
     uintptr_t f_0;
@@ -46281,7 +46341,26 @@ struct o_1024a7c0_v410 {
     uintptr_t f_cc;
     uint32_t f_d0;
 };
-struct o_1024a7c0_v418 {
+struct o_1024a7c0_v412 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    XI_PAD(c, 8)
+    uintptr_t f_14;
+    XI_PAD(18, 8)
+    uintptr_t f_20;
+    uintptr_t f_24;
+    XI_PAD(28, 20)
+    uintptr_t f_3c;
+    XI_PAD(40, 4)
+    uintptr_t f_44;
+    XI_PAD(48, 120)
+    uintptr_t f_c0;
+    XI_PAD(c4, 8)
+    uintptr_t f_cc;
+    uint32_t f_d0;
+};
+struct o_1024a7c0_v420 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -46298,7 +46377,7 @@ struct o_1024a7c0_v418 {
     uint32_t f_6c;
     uint32_t f_70;
 };
-struct o_1024a7c0_v425 {
+struct o_1024a7c0_v427 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -46316,7 +46395,7 @@ struct o_1024a7c0_v425 {
     uint32_t f_70;
     uint32_t f_74;
 };
-struct o_1024a7c0_v437 {
+struct o_1024a7c0_v439 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -46338,7 +46417,7 @@ struct o_1024a7c0_v437 {
     XI_PAD(c4, 4)
     uint32_t f_c8;
 };
-struct o_1024a7c0_v458 {
+struct o_1024a7c0_v460 {
     uint16_t f_0;
     uint16_t f_2;
     uint32_t f_4;
@@ -46347,7 +46426,7 @@ struct o_1024a7c0_v458 {
     uint16_t f_e;
     uint16_t f_10;
 };
-struct o_1024a7c0_v481 {
+struct o_1024a7c0_v483 {
     uint32_t f_0;
     uint32_t f_4;
     uint32_t f_8;
@@ -46358,15 +46437,15 @@ struct o_1024a7c0_v481 {
     uint32_t f_1c;
     uint32_t f_20;
 };
-struct o_1024a7c0_v511 {
-    struct o_1024a7c0_v515 **f_0;
+struct o_1024a7c0_v513 {
+    struct o_1024a7c0_v517 **f_0;
     unsigned char p_4[1];
 };
-struct o_1024a7c0_v515 {
+struct o_1024a7c0_v517 {
     uint32_t f_0;
     XI_PAD(4, 72)
 };
-struct o_1024a7c0_v552 {
+struct o_1024a7c0_v554 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -46392,7 +46471,7 @@ struct o_1024a7c0_v552 {
     XI_PAD(dc, 20)
     uint32_t f_f0;
 };
-struct o_1024a7c0_v593 {
+struct o_1024a7c0_v595 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -46416,11 +46495,11 @@ struct o_1024aba0_v5 {
     struct o_10249c80_v0 a_0[1];
     XI_PAD(c, 4)
 };
-struct o_1024aba0_v51 {
+struct o_1024aba0_v52 {
     struct o_10249c80_v0 a_0[1];
 };
 struct o_1024b7a0_0 {
-    struct o_1024a7c0_v373 **f_0;
+    struct o_1024a7c0_v375 **f_0;
     uint32_t f_4;
     uint32_t f_8;
     struct o_1024a7c0_13 *f_c;
@@ -46452,13 +46531,13 @@ struct o_1024c080_v100 {
     struct o_1024c080_v65 a_0[1];
 };
 struct o_1024c910_0 {
-    struct o_n8344 a_0[7];
+    struct o_n8401 a_0[7];
 };
 struct o_1024c940_0 {
-    struct o_n8344 a_0[7];
+    struct o_n8401 a_0[7];
 };
 struct o_1024c950_0 {
-    struct o_n8344 a_0[3];
+    struct o_n8401 a_0[3];
     uint8_t f_c;
     XI_PAD(d, 1)
     uint16_t f_e;
@@ -46570,7 +46649,7 @@ struct o_10250da0_0 {
     uint32_t f_14;
     uint32_t f_18;
 };
-struct o_n9353 {
+struct o_n9412 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -46618,10 +46697,10 @@ struct o_n9353 {
     uintptr_t f_b0;
     uintptr_t f_b4;
     uintptr_t f_b8;
-    struct o_n7391 *f_bc;
+    struct o_n7418 *f_bc;
 };
 struct o_10250dd0_1 {
-    struct o_n9353 a_0[1];
+    struct o_n9412 a_0[1];
 };
 struct o_10250ee0_2 {
     uint32_t f_0;
@@ -46629,131 +46708,12 @@ struct o_10250ee0_2 {
     uint32_t f_14;
     uintptr_t f_18;
 };
-struct o_10250f30_14 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    XI_PAD(8, 24)
-    uintptr_t f_20;
-    XI_PAD(24, 8)
-    struct o_n7281 *f_2c;
-    uintptr_t f_30;
-    uintptr_t f_34;
-    uintptr_t f_38;
-    XI_PAD(3c, 1)
-};
-struct o_10250f30_2 {
-    union {
-        uint32_t f_0_4;
-        uint8_t f_0_1;
-    };
-    XI_PAD(4, 12)
-    uintptr_t f_10;
-    void *f_14;
-    uintptr_t f_18;
-};
-struct o_10250f30_t32 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    XI_PAD(8, 24)
-    uintptr_t f_20;
-};
-struct o_10250f30_v145 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    XI_PAD(8, 24)
-    uintptr_t f_20;
-};
-struct o_10250f30_v219 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    XI_PAD(8, 24)
-    uintptr_t f_20;
-};
 struct o_102511a0_1 {
     union {
         uint32_t f_0_4;
         uint8_t f_0_1;
     };
     uint32_t f_4;
-};
-struct o_102512d0_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    struct o_n7393 *f_18;
-};
-struct o_n9423 {
-    uintptr_t f_0;
-    XI_PAD(4, 8)
-    uintptr_t f_c;
-    XI_PAD(10, 8)
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    uintptr_t f_30;
-    uintptr_t f_34;
-    uintptr_t f_38;
-    uintptr_t f_3c;
-    uintptr_t f_40;
-    uintptr_t f_44;
-    uintptr_t f_48;
-    uintptr_t f_4c;
-    uintptr_t f_50;
-    uintptr_t f_54;
-    struct o_n7132 *f_58;
-    uint32_t f_5c;
-};
-struct o_n9409 {
-    uintptr_t f_0;
-    uint32_t f_4;
-};
-struct o_102512d0_t3 {
-    struct o_n9423 a_0[1];
-    XI_PAD(60, 4)
-    uintptr_t f_64;
-    uintptr_t f_68;
-    XI_PAD(6c, 4)
-    uintptr_t f_70;
-    uintptr_t f_74;
-    XI_PAD(78, 196)
-    struct o_1015eea0_v10 **f_13c;
-    struct o_n7222 *f_140;
-    XI_PAD(144, 1888)
-    void *f_8a4;
-    uintptr_t f_8a8;
-    XI_PAD(8ac, 4)
-    uintptr_t a_8b0[19];
-    struct o_1000fe50_1 **f_8fc;
-    XI_PAD(900, 80)
-    uintptr_t *f_950;
-    XI_PAD(954, 4)
-    struct o_n7218 **f_958;
-    XI_PAD(95c, 4)
-    struct o_100030c0_v5 **f_960;
-    XI_PAD(964, 36)
-    struct o_100030c0_v5 **f_988;
-    XI_PAD(98c, 4)
-    struct o_n7218 **f_990;
-    XI_PAD(994, 8)
-    struct o_n7221 *f_99c;
-    XI_PAD(9a0, 100)
-    struct o_10018310_3 *f_a04;
-    XI_PAD(a08, 4)
-    uintptr_t f_a0c;
-    XI_PAD(a10, 4)
-    uintptr_t f_a14;
-    XI_PAD(a18, 8)
-    struct o_n9409 a_a20[5];
-    struct o_n7220 *f_a48;
-    XI_PAD(a4c, 164)
-    struct o_n7223 *f_af0;
-    XI_PAD(af4, 820)
 };
 struct o_102514e0_0 {
     uint32_t f_0;
@@ -46819,16 +46779,45 @@ struct o_10252500_1 {
     uintptr_t f_14;
     uintptr_t f_18;
     uintptr_t f_1c;
-    struct o_n7648 *f_20;
+    struct o_n7698 *f_20;
+};
+struct o_n9481 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    uintptr_t f_10;
+    uintptr_t f_14;
+    uintptr_t f_18;
+    uintptr_t f_1c;
+    uintptr_t f_20;
+    uintptr_t f_24;
+    uintptr_t f_28;
+    uintptr_t f_2c;
+    uintptr_t f_30;
+    uintptr_t f_34;
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    uintptr_t f_48;
+    uintptr_t f_4c;
+    uintptr_t f_50;
+    uintptr_t f_54;
+    struct o_n7147 *f_58;
+    uintptr_t f_5c;
+};
+struct o_n9468 {
+    uintptr_t f_0;
+    uint32_t f_4;
 };
 struct o_10252500_v105 {
-    struct o_n9423 a_0[1];
-    struct o_n7236 **f_60;
+    struct o_n9481 a_0[1];
+    uintptr_t *f_60;
     uint32_t *f_64;
-    uintptr_t f_68;
-    XI_PAD(6c, 4)
-    struct x_menu_conf1 **f_70;
-    struct o_10003710_v50 *f_74;
+    XI_PAD(68, 8)
+    struct o_10279ad0_v31 **f_70;
+    struct o_10003710_v53 *f_74;
     uint32_t *f_78;
     XI_PAD(7c, 8)
     uint32_t *f_84;
@@ -46838,25 +46827,24 @@ struct o_10252500_v105 {
     uintptr_t f_a8;
     XI_PAD(ac, 144)
     struct o_1015eea0_v10 **f_13c;
-    struct o_n7222 *f_140;
+    struct o_n7244 *f_140;
     XI_PAD(144, 1888)
     void *f_8a4;
-    uintptr_t f_8a8;
-    XI_PAD(8ac, 4)
+    XI_PAD(8a8, 8)
     uintptr_t a_8b0[19];
     struct o_1000fe50_1 **f_8fc;
     XI_PAD(900, 80)
     uintptr_t *f_950;
     XI_PAD(954, 4)
-    struct o_n7218 **f_958;
+    struct o_n7240 **f_958;
     XI_PAD(95c, 4)
     struct o_100030c0_v5 **f_960;
     XI_PAD(964, 36)
     struct o_100030c0_v5 **f_988;
     XI_PAD(98c, 4)
-    struct o_n7218 **f_990;
+    struct o_n7240 **f_990;
     XI_PAD(994, 8)
-    struct o_n7221 *f_99c;
+    struct o_n7243 *f_99c;
     XI_PAD(9a0, 100)
     struct o_10018310_3 *f_a04;
     XI_PAD(a08, 4)
@@ -46864,10 +46852,10 @@ struct o_10252500_v105 {
     XI_PAD(a10, 4)
     uintptr_t f_a14;
     XI_PAD(a18, 8)
-    struct o_n9409 a_a20[5];
-    struct o_n7220 *f_a48;
+    struct o_n9468 a_a20[5];
+    struct o_n7242 *f_a48;
     XI_PAD(a4c, 164)
-    struct o_n7223 *f_af0;
+    struct o_n7245 *f_af0;
     XI_PAD(af4, 820)
 };
 struct o_10252630_2 {
@@ -46902,17 +46890,6 @@ struct o_10252ab0_0 {
     uint8_t f_0;
     XI_PAD(1, 7)
     uint32_t f_8;
-};
-struct o_10252be0_1 {
-    uint8_t f_0;
-    XI_PAD(1, 31)
-    struct o_10252be0_v14 *f_20;
-};
-struct o_10252be0_v14 {
-    struct o_n9423 a_0[1];
-    struct o_n7236 **f_60;
-    uintptr_t f_64;
-    uintptr_t f_68;
 };
 struct o_10252f20_1 {
     XI_PAD(0, 12)
@@ -46954,7 +46931,7 @@ struct o_10253850_7 {
     uint32_t f_50;
     XI_PAD(54, 20)
     uintptr_t f_68;
-    XI_PAD(6c, 4)
+    uintptr_t f_6c;
 };
 struct o_10253850_8 {
     uintptr_t f_0;
@@ -46963,7 +46940,7 @@ struct o_10253850_8 {
     uintptr_t f_38;
     XI_PAD(3c, 44)
     uintptr_t f_68;
-    XI_PAD(6c, 4)
+    uintptr_t f_6c;
 };
 struct o_10253930_0 {
     void *f_0;
@@ -47031,8 +47008,8 @@ struct o_102546a0_1 {
     struct o_102546a0_16 *f_4;
     struct o_102546a0_v60 *f_8;
     XI_PAD(c, 8)
-    struct o_10003710_v50 *f_14;
-    struct o_10003710_v50 *f_18;
+    struct o_10003710_v53 *f_14;
+    struct o_10003710_v53 *f_18;
     XI_PAD(1c, 8)
     struct o_10003710_t3 *f_24;
     struct o_10003710_t3 *f_28;
@@ -47057,7 +47034,7 @@ struct o_102546a0_v97 {
 };
 struct o_10254730_0 {
     XI_PAD(0, 36)
-    struct o_n7116 *f_24;
+    struct o_n7127 *f_24;
 };
 struct o_10254740_0 {
     XI_PAD(0, 36)
@@ -47086,7 +47063,7 @@ struct o_10254da0_0 {
     uintptr_t f_14;
     XI_PAD(18, 8)
 };
-struct o_10254da0_v9 {
+struct o_10254da0_v10 {
     XI_PAD(0, 4)
     struct o_1000b3f0_v38 *f_4;
     uintptr_t f_8;
@@ -47106,7 +47083,7 @@ struct o_10255380_0 {
     struct o_102546a0_v62 a_0[1];
 };
 struct o_10255470_0 {
-    struct o_10254da0_v9 a_0[1];
+    struct o_10254da0_v10 a_0[1];
 };
 struct o_102554b0_frame {
     uint32_t f_0;
@@ -47148,7 +47125,7 @@ struct o_10256ad0_2 {
     uintptr_t f_24;
     uintptr_t f_28;
 };
-struct o_10256ad0_v208 {
+struct o_10256ad0_v209 {
     XI_PAD(0, 16)
     uint16_t f_10;
     uint16_t f_12;
@@ -47156,14 +47133,14 @@ struct o_10256ad0_v208 {
     uint16_t f_16;
     uint32_t f_18;
 };
-struct o_10256ad0_v260 {
+struct o_10256ad0_v261 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
     uint8_t f_10;
 };
-struct o_10256ad0_v279 {
+struct o_10256ad0_v280 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     uintptr_t f_8;
@@ -47171,7 +47148,7 @@ struct o_10256ad0_v279 {
     XI_PAD(10, 4)
     uintptr_t f_14;
 };
-struct o_10256ad0_v297 {
+struct o_10256ad0_v298 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     uintptr_t f_8;
@@ -47182,7 +47159,7 @@ struct o_10256ad0_v297 {
     uintptr_t f_1c;
     uint8_t f_20;
 };
-struct o_10256ad0_v311 {
+struct o_10256ad0_v312 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     uintptr_t f_8;
@@ -47194,7 +47171,7 @@ struct o_10256ad0_v311 {
     XI_PAD(20, 4)
     uintptr_t f_24;
 };
-struct o_10256ad0_v330 {
+struct o_10256ad0_v331 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     uintptr_t f_8;
@@ -47237,11 +47214,19 @@ struct o_10257880_0 {
 };
 struct o_10257b10_0 {
     uintptr_t f_0;
-    struct o_100722c0_v179 *f_4;
+    struct o_n7126 *f_4;
 };
 struct o_10257b20_0 {
     XI_PAD(0, 4)
     struct o_1000fe50_1 *f_4;
+};
+struct o_10257b40_0 {
+    uint8_t f_0;
+    XI_PAD(1, 3)
+    uintptr_t f_4;
+    uint8_t f_8;
+    XI_PAD(9, 3)
+    uintptr_t f_c;
 };
 struct o_10257b80_0 {
     uint8_t f_0;
@@ -47268,13 +47253,60 @@ struct o_10257bc0_2 {
     uintptr_t f_2c;
     XI_PAD(30, 4)
 };
+struct o_10257be0_0 {
+    XI_PAD(0, 4)
+    struct o_n7239 *f_4;
+};
+struct o_10257bf0_0 {
+    XI_PAD(0, 4)
+    struct o_10257c10_v1 *f_4;
+    uint8_t f_8;
+    XI_PAD(9, 3)
+    uintptr_t f_c;
+};
+struct o_10257c10_0 {
+    XI_PAD(0, 4)
+    struct o_10257c10_v1 *f_4;
+    XI_PAD(8, 4)
+    uintptr_t f_c;
+};
+struct o_10257c10_v1 {
+    XI_PAD(0, 8)
+    uint16_t f_8;
+    uint16_t f_a;
+    XI_PAD(c, 20)
+    uintptr_t f_20;
+    XI_PAD(24, 4)
+    uint32_t f_28;
+};
 struct o_10257c80_0 {
-    uintptr_t f_0;
-    struct o_n9038 *f_4;
+    XI_PAD(0, 4)
+    struct o_n9097 *f_4;
 };
 struct o_10257c90_0 {
-    uintptr_t f_0;
+    XI_PAD(0, 4)
     struct o_1000fe50_1 *f_4;
+};
+struct o_10257ca0_0 {
+    XI_PAD(0, 4)
+    struct o_10257ca0_v5 *f_4;
+    XI_PAD(8, 4)
+    struct o_10257ca0_v9 *f_c;
+};
+struct o_10257ca0_v5 {
+    XI_PAD(0, 24)
+    uint32_t f_18;
+    uint32_t f_1c;
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+};
+struct o_n9494 {
+    uint32_t f_0;
+    uintptr_t f_4;
+    XI_PAD(8, 4)
+};
+struct o_10257ca0_v9 {
+    struct o_n9494 a_0[1];
 };
 struct o_10257e50_0 {
     XI_PAD(0, 4)
@@ -47307,23 +47339,23 @@ struct o_10257ed0_0 {
     uint32_t f_18;
     uint32_t f_1c;
 };
-struct o_n9435 {
-    uintptr_t **f_0;
-    uintptr_t **f_4;
-    uintptr_t **f_8;
-    uintptr_t **f_c;
+struct o_n9493 {
+    struct o_101bb740_7 *f_0;
+    struct o_101bb740_7 *f_4;
+    struct o_101bb740_7 *f_8;
+    struct o_n7300 *f_c;
     XI_PAD(10, 12)
 };
 struct o_10258170_v7 {
-    struct o_n9435 a_0[1];
+    struct o_n9493 a_0[1];
 };
 struct o_10258730_0 {
     XI_PAD(0, 12)
-    struct o_n8994 a_c[1];
+    struct o_n9053 a_c[1];
 };
 struct o_10258820_0 {
     XI_PAD(0, 4)
-    struct o_n8994 a_4[1];
+    struct o_n9053 a_4[1];
 };
 struct o_102588c0_0 {
     XI_PAD(0, 4)
@@ -47335,17 +47367,17 @@ struct o_102588c0_0 {
 };
 struct o_10258930_0 {
     uintptr_t f_0;
-    struct o_n8994 a_4[1];
+    struct o_n9053 a_4[1];
     XI_PAD(c, 4)
 };
 struct o_10258950_0 {
     uintptr_t f_0;
-    struct o_n8994 a_4[1];
+    struct o_n9053 a_4[1];
     XI_PAD(c, 4)
 };
 struct o_10258970_0 {
     uintptr_t f_0;
-    struct o_n8994 a_4[1];
+    struct o_n9053 a_4[1];
     XI_PAD(c, 4)
 };
 struct o_10258a80_0 {
@@ -47358,23 +47390,23 @@ struct o_10258a80_0 {
 };
 struct o_10258b00_0 {
     uintptr_t f_0;
-    struct o_n8994 a_4[1];
+    struct o_n9053 a_4[1];
     XI_PAD(c, 4)
-    struct o_n8994 a_10[1];
+    struct o_n9053 a_10[1];
     XI_PAD(18, 4)
 };
 struct o_10258b30_0 {
     uintptr_t f_0;
-    struct o_n8994 a_4[1];
+    struct o_n9053 a_4[1];
     XI_PAD(c, 4)
-    struct o_n8994 a_10[1];
+    struct o_n9053 a_10[1];
     XI_PAD(18, 4)
 };
 struct o_10258b50_0 {
     uintptr_t f_0;
-    struct o_n8994 a_4[1];
+    struct o_n9053 a_4[1];
     XI_PAD(c, 4)
-    struct o_n8994 a_10[1];
+    struct o_n9053 a_10[1];
     XI_PAD(18, 4)
 };
 struct o_10258b80_0 {
@@ -47382,7 +47414,7 @@ struct o_10258b80_0 {
     unsigned char p_4[12];
     unsigned char p_10[1];
 };
-struct o_n9354 {
+struct o_n9414 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -47390,12 +47422,12 @@ struct o_n9354 {
     XI_PAD(10, 12)
 };
 struct o_10258d20_v5 {
-    struct o_n9354 a_0[1];
+    struct o_n9414 a_0[1];
 };
 struct o_10259120_0 {
     XI_PAD(0, 4)
     uintptr_t f_4;
-    struct o_1001b0f0_v29 *f_8;
+    struct o_1001b0f0_v30 *f_8;
 };
 struct o_10259170_0 {
     XI_PAD(0, 4)
@@ -47409,7 +47441,7 @@ struct o_10259170_v2 {
 struct o_102591a0_1 {
     uint32_t f_0;
     uintptr_t f_4;
-    struct o_1001b0f0_v29 *f_8;
+    struct o_1001b0f0_v30 *f_8;
 };
 struct o_102591a0_7 {
     uintptr_t f_0;
@@ -47440,7 +47472,7 @@ struct o_10259280_v17 {
 struct o_10259340_1 {
     XI_PAD(0, 4)
     uintptr_t f_4;
-    struct o_1001b0f0_v29 *f_8;
+    struct o_1001b0f0_v30 *f_8;
 };
 struct o_10259340_7 {
     uintptr_t f_0;
@@ -47477,36 +47509,36 @@ struct o_10259780_9 {
     uint32_t f_0;
     struct o_10259780_3 *f_4;
 };
-struct o_10259780_v61 {
+struct o_10259780_v62 {
     XI_PAD(0, 4)
     struct o_10259780_3 *f_4;
 };
-struct o_10259780_v67 {
+struct o_10259780_v68 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uint32_t f_c;
     uintptr_t f_10;
 };
-struct o_10259780_v73 {
+struct o_10259780_v74 {
     uintptr_t f_0;
     struct o_10259780_3 *f_4;
 };
-struct o_10259780_v83 {
+struct o_10259780_v85 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uint32_t f_c;
     uintptr_t f_10;
 };
-struct o_10259780_v89 {
+struct o_10259780_v91 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     XI_PAD(c, 4)
     uintptr_t f_10;
 };
-struct o_10259780_v91 {
+struct o_10259780_v93 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -47515,7 +47547,7 @@ struct o_10259780_v91 {
 struct o_10259820_0 {
     XI_PAD(0, 4)
     uintptr_t f_4;
-    struct o_1001b0f0_v29 *f_8;
+    struct o_1001b0f0_v30 *f_8;
 };
 struct o_10259e00_1 {
     uint32_t f_0;
@@ -47526,7 +47558,7 @@ struct o_10259e00_7 {
     uint32_t *f_0;
     struct o_10259e00_7 *f_4;
 };
-struct o_10259e00_v18 {
+struct o_10259e00_v19 {
     uintptr_t f_0;
     struct o_10259e00_7 *f_4;
 };
@@ -47534,7 +47566,7 @@ struct o_10259e50_0 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 4)
-    struct o_n8994 a_c[1];
+    struct o_n9053 a_c[1];
     XI_PAD(14, 4)
 };
 struct o_10259e90_0 {
@@ -47544,27 +47576,27 @@ struct o_10259e90_0 {
 };
 struct o_10259ea0_1 {
     uint32_t f_0;
-    struct o_10259ea0_v13 *f_4;
+    struct o_10259ea0_v14 *f_4;
     uintptr_t f_8;
 };
-struct o_10259ea0_v12 {
-    uintptr_t f_0;
-    struct o_10259ea0_v13 *f_4;
-};
 struct o_10259ea0_v13 {
+    uintptr_t f_0;
+    struct o_10259ea0_v14 *f_4;
+};
+struct o_10259ea0_v14 {
     uint32_t *f_0;
-    struct o_10259ea0_v13 *f_4;
+    struct o_10259ea0_v14 *f_4;
     XI_PAD(8, 4)
 };
 struct o_10259ee0_0 {
     XI_PAD(0, 4)
     uintptr_t f_4;
-    struct o_1001b0f0_v29 *f_8;
+    struct o_1001b0f0_v30 *f_8;
 };
 struct o_1025a200_1 {
     XI_PAD(0, 4)
     uintptr_t f_4;
-    struct o_1001b0f0_v29 *f_8;
+    struct o_1001b0f0_v30 *f_8;
 };
 struct o_1025a200_3 {
     XI_PAD(0, 4)
@@ -47576,23 +47608,23 @@ struct o_1025a200_9 {
     uint32_t f_0;
     struct o_1025a200_3 *f_4;
 };
-struct o_1025a200_v34 {
+struct o_1025a200_v35 {
     XI_PAD(0, 4)
     struct o_1025a200_3 *f_4;
 };
-struct o_1025a200_v37 {
+struct o_1025a200_v38 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     uint32_t f_8;
 };
-struct o_1025a200_v41 {
+struct o_1025a200_v42 {
     XI_PAD(0, 4)
     struct o_1025a200_3 *f_4;
 };
 struct o_1025a250_1 {
     XI_PAD(0, 4)
     uintptr_t f_4;
-    struct o_1001b0f0_v29 *f_8;
+    struct o_1001b0f0_v30 *f_8;
 };
 struct o_1025a250_9 {
     uintptr_t f_0;
@@ -47600,7 +47632,7 @@ struct o_1025a250_9 {
     XI_PAD(8, 24)
     uintptr_t f_20;
 };
-struct o_1025a250_v17 {
+struct o_1025a250_v18 {
     uintptr_t f_0;
     uintptr_t f_4;
     uint32_t f_8;
@@ -47612,34 +47644,43 @@ struct o_1025a250_v17 {
 struct o_1025a400_0 {
     uint32_t f_0;
     uintptr_t f_4;
-    struct o_1001b0f0_v29 *f_8;
+    struct o_1001b0f0_v30 *f_8;
+};
+struct o_1025a8b0_0 {
+    XI_PAD(0, 4)
+    struct o_1025a8b0_v2 *f_4;
+};
+struct o_1025a8b0_v2 {
+    XI_PAD(0, 4)
+    struct o_1025a8b0_v2 *f_4;
+    uint32_t f_8;
 };
 struct o_1025b060_0 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 16)
-    struct o_n8994 a_18[1];
+    struct o_n9053 a_18[1];
     XI_PAD(20, 4)
 };
 struct o_1025b120_4 {
     uint32_t f_0;
-    struct o_n7475 *f_4;
+    struct o_n7512 *f_4;
 };
 struct o_1025b120_v12 {
     XI_PAD(0, 4)
-    struct o_n7475 *f_4;
+    struct o_n7512 *f_4;
     uintptr_t f_8;
     uintptr_t f_c;
     uintptr_t f_10;
 };
-struct o_1025b180_v1 {
+struct o_1025b180_v2 {
     uintptr_t f_0;
     uintptr_t f_4;
     uint32_t f_8;
     uint32_t f_c;
     uint32_t f_10;
     uint32_t f_14;
-    struct o_n8994 a_18[1];
+    struct o_n9053 a_18[1];
     XI_PAD(20, 4)
     uintptr_t f_24;
 };
@@ -47658,7 +47699,7 @@ struct o_1025bba0_v6 {
 };
 struct o_1025c200_0 {
     struct o_1005e140_0 *f_0;
-    struct o_1005e0e0_0 **f_4;
+    uintptr_t f_4;
     uintptr_t f_8;
     XI_PAD(c, 32)
 };
@@ -47689,17 +47730,59 @@ struct o_1025c920_0 {
 };
 struct o_1025c920_v17 {
     uintptr_t f_0;
-    XI_PAD(4, 248)
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 8)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
+    XI_PAD(30, 8)
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    XI_PAD(48, 180)
     uint32_t f_fc;
 };
 struct o_1025c920_v70 {
     uintptr_t f_0;
-    XI_PAD(4, 300)
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 8)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
+    XI_PAD(30, 8)
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    XI_PAD(48, 232)
     uint32_t f_130;
 };
 struct o_1025c920_v79 {
     uintptr_t f_0;
-    XI_PAD(4, 328)
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 8)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
+    XI_PAD(30, 8)
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    XI_PAD(48, 260)
     uint32_t f_14c;
 };
 struct o_1025ca00_0 {
@@ -47733,11 +47816,11 @@ struct o_1025cd00_0 {
     XI_PAD(c, 4)
 };
 struct o_1025cd00_v3 {
-    struct o_101f7300_v2 *f_0;
+    struct o_100764c0_v11 *f_0;
     XI_PAD(4, 40)
     struct o_10161200_4 **f_2c;
     XI_PAD(30, 20)
-    struct o_n7551 *f_44;
+    struct o_n7590 *f_44;
     XI_PAD(48, 8)
 };
 struct o_1025cd50_0 {
@@ -47766,7 +47849,7 @@ struct o_1025cd90_0 {
 struct o_1025d210_0 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_n7552 **f_8;
+    struct o_n7591 **f_8;
 };
 struct o_1025d220_0 {
     uintptr_t f_0;
@@ -47789,7 +47872,7 @@ struct o_1025d270_0 {
 };
 struct o_1025d600_0 {
     struct o_1005e140_0 *f_0;
-    struct o_1005e0e0_0 **f_4;
+    uintptr_t f_4;
     struct o_101fea40_3 **f_8;
     XI_PAD(c, 36)
     uint32_t f_30;
@@ -47817,13 +47900,13 @@ struct o_1025df50_v1 {
     uint8_t f_0;
     XI_PAD(1, 3)
 };
-struct o_n9044 {
+struct o_n9103 {
     uint8_t f_0;
     XI_PAD(1, 1)
     uint16_t f_2;
 };
 struct o_1025df90_0 {
-    struct o_n9044 a_0[1];
+    struct o_n9103 a_0[1];
 };
 struct o_1025dfc0_0 {
     XI_PAD(0, 2)
@@ -47925,7 +48008,7 @@ struct o_1025e480_1 {
     uintptr_t f_44;
     uintptr_t f_48;
     uintptr_t f_4c;
-    struct o_n7967 *f_50;
+    struct o_n8024 *f_50;
 };
 struct o_1025e480_10 {
     struct o_1005e0e0_0 *f_0;
@@ -48023,7 +48106,7 @@ struct o_1025e770_0 {
     uintptr_t f_6c;
     uintptr_t f_70;
     uintptr_t f_74;
-    struct o_n7966 *f_78;
+    struct o_n8023 *f_78;
 };
 struct o_1025e7e0_8 {
     uintptr_t f_0;
@@ -48053,7 +48136,7 @@ struct o_1025e7e0_8 {
     uintptr_t f_60;
     uintptr_t f_64;
     uintptr_t f_68;
-    struct o_n8209 *f_6c;
+    struct o_n8271 *f_6c;
     unsigned char p_70[1];
 };
 struct o_1025e7e0_v64 {
@@ -48157,7 +48240,7 @@ struct o_1025eca0_t3 {
     uint32_t f_70;
 };
 struct o_1025ece0_0 {
-    struct o_100722c0_v179 *f_0;
+    struct o_100722c0_v180 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -48180,7 +48263,7 @@ struct o_1025ece0_0 {
     uintptr_t f_50;
 };
 struct o_1025ed00_0 {
-    struct o_100617b0_v36 *f_0;
+    struct o_100617b0_v37 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -48500,7 +48583,7 @@ struct o_1025efc0_0 {
     uintptr_t f_60;
     uintptr_t f_64;
     uintptr_t f_68;
-    struct o_1000f790_v127 **f_6c;
+    struct o_1000be50_v51 **f_6c;
     XI_PAD(70, 36)
     unsigned char p_94[1];
 };
@@ -48765,7 +48848,7 @@ struct o_1025f590_1 {
     uintptr_t f_c0;
 };
 struct o_1025f5b0_1 {
-    struct o_n8069 *f_0;
+    struct o_n8126 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -48906,7 +48989,7 @@ struct o_1025f750_1 {
     uintptr_t f_6c;
     uintptr_t f_70;
     uintptr_t f_74;
-    struct o_n8166 *f_78;
+    struct o_n8229 *f_78;
     uintptr_t f_7c;
     uintptr_t f_80;
     uintptr_t f_84;
@@ -48950,7 +49033,7 @@ struct o_1025f7f0_1 {
     XI_PAD(48, 24)
     uint32_t f_60;
     XI_PAD(64, 20)
-    struct o_n8180 *f_78;
+    struct o_n8243 *f_78;
 };
 struct o_1025f7f0_v44 {
     XI_PAD(0, 12)
@@ -48958,11 +49041,11 @@ struct o_1025f7f0_v44 {
 };
 struct o_1025f980_8 {
     XI_PAD(0, 204)
-    struct o_n8233 *f_cc;
+    struct o_n8295 *f_cc;
 };
 struct o_1025fa20_8 {
     XI_PAD(0, 204)
-    struct o_n9050 *f_cc;
+    struct o_n9109 *f_cc;
 };
 struct o_1025fa20_v35 {
     XI_PAD(0, 100)
@@ -48996,7 +49079,7 @@ struct o_1025fd30_0 {
     XI_PAD(0, 36)
     uint8_t f_24;
     XI_PAD(25, 179)
-    struct o_10085b50_v44 **f_d8;
+    struct o_10085b50_v45 **f_d8;
 };
 struct o_1025fd40_1 {
     XI_PAD(0, 216)
@@ -49009,7 +49092,7 @@ struct o_1025fd70_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n7814 **f_18;
+    struct o_n7874 **f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     uintptr_t f_24;
@@ -49033,7 +49116,7 @@ struct o_1025fd70_0 {
     struct o_100030c0_v5 **f_6c;
     uintptr_t f_70;
     uintptr_t f_74;
-    struct o_n7966 *f_78;
+    struct o_n8023 *f_78;
     uintptr_t f_7c;
     uintptr_t f_80;
     uintptr_t f_84;
@@ -49072,7 +49155,7 @@ struct o_1025fe10_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n7814 **f_18;
+    struct o_n7874 **f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     uintptr_t f_24;
@@ -49096,7 +49179,7 @@ struct o_1025fe10_0 {
     struct o_100030c0_v5 **f_6c;
     uintptr_t f_70;
     uintptr_t f_74;
-    struct o_n7966 *f_78;
+    struct o_n8023 *f_78;
     uintptr_t f_7c;
     uintptr_t f_80;
     uintptr_t f_84;
@@ -49130,7 +49213,7 @@ struct o_1025fe30_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n7814 **f_18;
+    struct o_n7874 **f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     uintptr_t f_24;
@@ -49144,7 +49227,7 @@ struct o_1025fe30_0 {
     struct o_10009710_1 **f_44;
     uintptr_t f_48;
     uintptr_t f_4c;
-    struct o_n7967 *f_50;
+    struct o_n8024 *f_50;
     uintptr_t f_54;
     uintptr_t f_58;
     uintptr_t f_5c;
@@ -49154,7 +49237,7 @@ struct o_1025fe30_0 {
     struct o_100030c0_v5 **f_6c;
     uintptr_t f_70;
     uintptr_t f_74;
-    struct o_n7966 *f_78;
+    struct o_n8023 *f_78;
     uintptr_t f_7c;
     uintptr_t f_80;
     uintptr_t f_84;
@@ -49767,13 +49850,13 @@ struct o_10260b20_0 {
     uintptr_t f_6c;
 };
 struct o_10260b50_1 {
-    struct o_1006d9c0_v114 *f_0;
+    struct o_1006d9c0_v116 *f_0;
     XI_PAD(4, 8)
-    struct o_1000f790_v127 *f_c;
-    struct o_1000f790_v127 *f_10;
+    struct o_1000be50_v51 *f_c;
+    struct o_1000be50_v51 *f_10;
     XI_PAD(14, 204)
-    struct o_1000f790_v127 *f_e0;
-    struct o_1000f790_v127 *f_e4;
+    struct o_1000be50_v51 *f_e0;
+    struct o_1000be50_v51 *f_e4;
 };
 struct o_10260d80_0 {
     uintptr_t f_0;
@@ -49870,7 +49953,7 @@ struct o_102613c0_v66 {
 };
 struct o_10261430_1 {
     XI_PAD(0, 12)
-    struct o_1000f790_v127 **f_c;
+    struct o_1000be50_v51 **f_c;
     XI_PAD(10, 28)
     uint32_t f_2c;
 };
@@ -49881,19 +49964,19 @@ struct o_10261730_0 {
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
-    struct o_n7814 **f_18;
+    struct o_n7874 **f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     uintptr_t f_24;
 };
 struct o_10261800_v116 {
     XI_PAD(0, 12)
-    struct o_1000f790_v127 *f_c;
+    struct o_1000be50_v51 *f_c;
 };
 struct o_102618c0_1 {
     XI_PAD(0, 48)
-    struct o_10065250_v108 *f_30;
-    struct o_1000f790_v127 **f_34;
+    struct o_10065250_v113 *f_30;
+    struct o_1000be50_v51 **f_34;
 };
 struct o_102618c0_2 {
     uint16_t f_0;
@@ -49967,7 +50050,7 @@ struct o_10261bd0_1 {
     struct o_10265e80_v20 *f_18;
     struct o_1010b6d0_v19 *f_1c;
     XI_PAD(20, 12)
-    struct o_10265e80_v20 *f_2c;
+    struct o_10269cb0_v20 *f_2c;
 };
 struct o_10261bd0_3 {
     XI_PAD(0, 4)
@@ -49976,14 +50059,14 @@ struct o_10261bd0_3 {
     uintptr_t f_c;
     uint32_t f_10;
     XI_PAD(14, 4)
-    struct o_10269c30_v5 *f_18;
-    struct o_10265e80_v20 *f_1c;
-    struct o_10269f10_3 *f_20;
+    struct o_10269eb0_9 *f_18;
+    struct o_10269b20_v4 *f_1c;
+    struct o_10269d20_1 *f_20;
 };
 struct o_10261bd0_t3 {
     struct o_10022270_0 *f_0;
     XI_PAD(4, 8)
-    struct o_1000f790_v127 *f_c;
+    struct o_1000be50_v51 *f_c;
 };
 struct o_10261c90_0 {
     uintptr_t f_0;
@@ -50019,21 +50102,21 @@ struct o_10261dd0_0 {
     uintptr_t f_c;
     uint32_t f_10;
     XI_PAD(14, 4)
-    struct o_10269c30_v5 *f_18;
-    struct o_10265e80_v20 *f_1c;
-    struct o_10269f10_3 *f_20;
+    struct o_10269eb0_9 *f_18;
+    struct o_10269b20_v4 *f_1c;
+    struct o_10269d20_1 *f_20;
 };
 struct o_10261dd0_t3 {
-    struct o_10261dd0_v16 *f_0;
+    struct o_10261dd0_v17 *f_0;
     XI_PAD(4, 8)
-    struct o_1000f790_v127 *f_c;
+    struct o_1000be50_v51 *f_c;
 };
-struct o_10261dd0_v16 {
+struct o_10261dd0_v17 {
     XI_PAD(0, 20)
     uint32_t f_14;
     XI_PAD(18, 4)
 };
-struct o_10261dd0_v24 {
+struct o_10261dd0_v25 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
@@ -50043,7 +50126,7 @@ struct o_10261dd0_v24 {
     struct o_10265e80_v20 *f_18;
     struct o_1010b6d0_v19 *f_1c;
     XI_PAD(20, 12)
-    struct o_10265e80_v20 *f_2c;
+    struct o_10269cb0_v20 *f_2c;
 };
 struct o_10261f80_1 {
     XI_PAD(0, 4)
@@ -50080,13 +50163,18 @@ struct o_10262020_1 {
 struct o_10262020_2 {
     struct o_1005e140_0 *f_0;
     XI_PAD(4, 8)
-    struct o_1000f790_v127 *f_c;
+    struct o_1000be50_v51 *f_c;
 };
 struct o_10262020_3 {
     XI_PAD(0, 4)
     uint32_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
+};
+struct o_102620a0_1 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    uint32_t f_8;
 };
 struct o_10262140_0 {
     struct o_10049520_v14 *f_0;
@@ -50101,7 +50189,7 @@ struct o_10262170_0 {
 struct o_10262170_t3 {
     struct o_1005e140_0 *f_0;
     XI_PAD(4, 8)
-    struct o_1000f790_v127 *f_c;
+    struct o_1000be50_v51 *f_c;
 };
 struct o_10262170_v24 {
     uintptr_t f_0;
@@ -50190,7 +50278,7 @@ struct o_10262c60_0 {
 };
 struct o_10262d80_1 {
     XI_PAD(0, 8)
-    struct o_10065250_v108 *f_8;
+    struct o_10065250_v113 *f_8;
     XI_PAD(c, 4)
     uint32_t f_10;
     XI_PAD(14, 8)
@@ -50203,7 +50291,7 @@ struct o_10262d80_2 {
 };
 struct o_10262e10_6 {
     XI_PAD(0, 8)
-    struct o_10003710_v50 *f_8;
+    struct o_10003710_v53 *f_8;
 };
 struct o_10262ef0_0 {
     uintptr_t f_0;
@@ -50288,7 +50376,7 @@ struct o_10263070_0 {
     uintptr_t f_78;
     XI_PAD(7c, 28)
     struct o_10263070_v4 **f_98;
-    struct o_n7815 **f_9c;
+    struct o_n7875 **f_9c;
 };
 struct o_10263070_v4 {
     XI_PAD(0, 8)
@@ -50389,7 +50477,7 @@ struct o_102638d0_0 {
     uint8_t f_a1;
 };
 struct o_102639a0_0 {
-    struct o_1000f790_v127 *f_0;
+    struct o_1000be50_v51 *f_0;
     uint32_t f_4;
     uint32_t f_8;
     uint32_t f_c;
@@ -50403,7 +50491,7 @@ struct o_102639a0_0 {
     uint32_t f_44;
 };
 struct o_102639e0_0 {
-    struct o_1000f790_v127 *f_0;
+    struct o_1000be50_v51 *f_0;
     XI_PAD(4, 20)
     uintptr_t f_18;
     uintptr_t f_1c;
@@ -50411,7 +50499,7 @@ struct o_102639e0_0 {
     struct o_10263de0_v13 *f_3c;
 };
 struct o_10263a00_0 {
-    struct o_1000f790_v127 *f_0;
+    struct o_1000be50_v51 *f_0;
     XI_PAD(4, 20)
     uintptr_t f_18;
     uintptr_t f_1c;
@@ -50512,7 +50600,7 @@ struct o_10263de0_v13 {
 };
 struct o_10263de0_v3 {
     XI_PAD(0, 68)
-    struct o_10003710_v50 *f_44;
+    struct o_10003710_v53 *f_44;
 };
 struct o_10263e20_0 {
     uintptr_t f_0;
@@ -50602,7 +50690,7 @@ struct o_102640f0_1 {
     uintptr_t f_78;
     XI_PAD(7c, 28)
     struct o_10263070_v4 **f_98;
-    struct o_n7815 **f_9c;
+    struct o_n7875 **f_9c;
     uintptr_t f_a0;
     unsigned char p_a4[24];
     uintptr_t f_bc;
@@ -50627,7 +50715,7 @@ struct o_10264200_0 {
     uintptr_t f_78;
     XI_PAD(7c, 28)
     struct o_10263070_v4 **f_98;
-    struct o_n7815 **f_9c;
+    struct o_n7875 **f_9c;
     uintptr_t f_a0;
     XI_PAD(a4, 24)
     uintptr_t f_bc;
@@ -50648,7 +50736,7 @@ struct o_10264220_0 {
     uintptr_t f_78;
     XI_PAD(7c, 28)
     struct o_10263070_v4 **f_98;
-    struct o_n7815 **f_9c;
+    struct o_n7875 **f_9c;
     uintptr_t f_a0;
     unsigned char p_a4[24];
     uintptr_t f_bc;
@@ -50684,12 +50772,12 @@ struct o_10264300_6 {
     uint32_t f_14;
 };
 struct o_10264420_1 {
-    struct o_100617b0_v27 *f_0;
+    struct o_100617b0_v28 *f_0;
     XI_PAD(4, 196)
     uintptr_t f_c8;
 };
 struct o_10264480_1 {
-    struct o_100617b0_v27 *f_0;
+    struct o_100617b0_v28 *f_0;
     XI_PAD(4, 192)
     uint32_t f_c4;
     uintptr_t f_c8;
@@ -50807,7 +50895,7 @@ struct o_10264c60_0 {
     struct o_100030c0_v5 **f_58;
 };
 struct o_10264cd0_4 {
-    struct o_1000f790_v127 *f_0;
+    struct o_1000be50_v51 *f_0;
     XI_PAD(4, 88)
     uint32_t f_5c;
 };
@@ -50885,7 +50973,7 @@ struct o_102650d0_0 {
     uint32_t f_34;
 };
 struct o_102650f0_v20 {
-    struct o_1000f790_v127 *f_0;
+    struct o_1000be50_v51 *f_0;
     XI_PAD(4, 64)
     uint32_t f_44;
     uint32_t f_48;
@@ -50918,12 +51006,12 @@ struct o_10265270_0 {
     uint32_t f_4c;
 };
 struct o_102652a0_0 {
-    struct o_n7600 *f_0;
+    struct o_n7647 *f_0;
     uint32_t f_4;
 };
 struct o_102652a0_v0 {
     XI_PAD(0, 28)
-    struct o_n7600 *f_1c;
+    struct o_n7647 *f_1c;
 };
 struct o_102653c0_0 {
     uintptr_t f_0;
@@ -50952,7 +51040,7 @@ struct o_10265660_7 {
     XI_PAD(4, 24)
     struct o_10265660_7 *f_1c;
 };
-struct o_10265660_v20 {
+struct o_10265660_v21 {
     struct o_101db9e0_v12 *f_0;
     XI_PAD(4, 24)
     struct o_10265660_7 *f_1c;
@@ -51022,9 +51110,9 @@ struct o_10265e80_0 {
     uint32_t f_3c;
 };
 struct o_10265e80_v20 {
-    struct o_10269c30_v5 *f_0;
-    struct o_10265e80_v20 *f_4;
-    struct o_10269f10_3 *f_8;
+    struct o_10269f10_v60 *f_0;
+    struct o_10269b20_v4 *f_4;
+    struct o_10269d20_1 *f_8;
 };
 struct o_10265f30_1 {
     XI_PAD(0, 4)
@@ -51041,7 +51129,7 @@ struct o_10267150_0 {
     uintptr_t f_18;
 };
 struct o_10267370_0 {
-    struct o_100057d0_v233 *f_0;
+    struct o_100057d0_v235 *f_0;
     XI_PAD(4, 20)
     struct o_10001cc0_1 **f_18;
 };
@@ -51057,9 +51145,15 @@ struct o_102673b0_t3 {
     uint32_t f_10;
 };
 struct o_102673f0_0 {
-    struct o_10110a70_2 *f_0;
+    struct o_102673f0_t3 *f_0;
     XI_PAD(4, 20)
     struct o_10001cc0_1 **f_18;
+};
+struct o_102673f0_t3 {
+    XI_PAD(0, 8)
+    uint32_t f_8;
+    XI_PAD(c, 8)
+    uint32_t f_14;
 };
 struct o_10267430_0 {
     struct o_10263550_v2 *f_0;
@@ -51099,7 +51193,7 @@ struct o_10267530_t3 {
     uint32_t f_34;
 };
 struct o_10267580_2 {
-    struct o_n9061 *f_0;
+    struct o_n9120 *f_0;
     XI_PAD(4, 20)
     struct o_10001cc0_1 **f_18;
 };
@@ -51118,17 +51212,17 @@ struct o_10267640_5 {
     uint32_t f_50;
 };
 struct o_102676e0_0 {
-    struct o_n9062 *f_0;
+    struct o_n9121 *f_0;
     XI_PAD(4, 20)
     struct o_10001cc0_1 **f_18;
 };
 struct o_10267720_0 {
-    struct o_1024a7c0_v373 *f_0;
+    struct o_1024a7c0_v375 *f_0;
     XI_PAD(4, 20)
     struct o_10001cc0_1 **f_18;
 };
 struct o_10267760_0 {
-    struct o_n9063 *f_0;
+    struct o_n9122 *f_0;
     XI_PAD(4, 20)
     struct o_10001cc0_1 **f_18;
 };
@@ -51229,7 +51323,7 @@ struct o_10268410_2 {
     double f_0;
 };
 struct o_10268450_1 {
-    struct o_100859d0_v4 *f_0;
+    struct o_100859d0_v5 *f_0;
     XI_PAD(4, 28)
     uint32_t f_20;
     uint32_t f_24;
@@ -51314,7 +51408,9 @@ struct o_10269150_1 {
     struct o_10263550_v2 **f_60;
 };
 struct o_10269150_t3 {
-    XI_PAD(0, 12)
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
     struct o_100030c0_v5 *f_c;
 };
 struct o_10269410_0 {
@@ -51326,12 +51422,14 @@ struct o_10269410_0 {
     struct o_10269410_v53 *f_20;
     uintptr_t f_24;
     XI_PAD(28, 12)
-    struct o_10265e80_v20 *f_34;
+    struct o_10269b20_v4 *f_34;
     struct o_10269410_v53 *f_38;
     uintptr_t f_3c;
     XI_PAD(40, 12)
-    struct o_10265e80_v20 *f_4c;
-    XI_PAD(50, 16)
+    struct o_10269b20_v4 *f_4c;
+    XI_PAD(50, 8)
+    uintptr_t f_58;
+    XI_PAD(5c, 4)
     struct o_10269570_v50 **f_60;
     XI_PAD(64, 12)
 };
@@ -51345,12 +51443,12 @@ struct o_10269410_v12 {
     struct o_10269410_v53 *f_0;
     uintptr_t f_4;
     XI_PAD(8, 12)
-    struct o_10265e80_v20 *f_14;
+    struct o_10269b20_v4 *f_14;
 };
 struct o_10269410_v53 {
-    struct o_10269c30_v5 *f_0;
-    struct o_10265e80_v20 *f_4;
-    struct o_10269f10_3 *f_8;
+    struct o_10269f10_v60 *f_0;
+    struct o_10269f10_2 *f_4;
+    struct o_10269d20_1 *f_8;
 };
 struct o_102694e0_0 {
     uintptr_t f_0;
@@ -51368,7 +51466,8 @@ struct o_102694e0_0 {
     uintptr_t f_4c;
     XI_PAD(50, 4)
     uint32_t f_54;
-    XI_PAD(58, 8)
+    uintptr_t f_58;
+    XI_PAD(5c, 4)
     struct o_10263550_v2 **f_60;
     XI_PAD(64, 12)
 };
@@ -51390,7 +51489,7 @@ struct o_10269570_0 {
     uintptr_t f_4c;
     uint32_t f_50;
     uint32_t f_54;
-    uint32_t f_58;
+    uintptr_t f_58;
     uint32_t f_5c;
     struct o_10269570_v50 **f_60;
     uint32_t f_64;
@@ -51403,7 +51502,7 @@ struct o_10269570_v14 {
     uintptr_t f_8;
     uintptr_t f_c;
     XI_PAD(10, 8)
-    uint32_t f_18;
+    uintptr_t f_18;
     uint32_t f_1c;
 };
 struct o_10269570_v50 {
@@ -51418,7 +51517,7 @@ struct o_10269570_v7 {
     uintptr_t f_8;
     uintptr_t f_c;
     XI_PAD(10, 8)
-    uint32_t f_18;
+    uintptr_t f_18;
     uint32_t f_1c;
 };
 struct o_10269640_0 {
@@ -51435,7 +51534,9 @@ struct o_10269640_0 {
     uintptr_t f_3c;
     XI_PAD(40, 12)
     uintptr_t f_4c;
-    XI_PAD(50, 16)
+    XI_PAD(50, 8)
+    uintptr_t f_58;
+    XI_PAD(5c, 4)
     struct o_10269570_v50 **f_60;
     uint32_t f_64;
     uint32_t f_68;
@@ -51455,7 +51556,9 @@ struct o_102696b0_0 {
     uintptr_t f_3c;
     XI_PAD(40, 12)
     uintptr_t f_4c;
-    XI_PAD(50, 16)
+    XI_PAD(50, 8)
+    uintptr_t f_58;
+    XI_PAD(5c, 4)
     struct o_10269570_v50 **f_60;
     uint32_t f_64;
     XI_PAD(68, 8)
@@ -51466,7 +51569,7 @@ struct o_10269a50_3 {
 };
 struct o_10269a60_3 {
     XI_PAD(0, 12)
-    struct o_1000f790_v127 **f_c;
+    struct o_1000be50_v51 **f_c;
 };
 struct o_10269aa0_0 {
     uintptr_t f_0;
@@ -51487,9 +51590,9 @@ struct o_10269ac0_v10 {
     struct o_10269ac0_v15 *f_4;
 };
 struct o_10269ac0_v15 {
-    struct o_10269c30_v5 *f_0;
+    struct o_10269f10_v60 *f_0;
     struct o_10269ac0_v15 *f_4;
-    struct o_10269f10_3 *f_8;
+    struct o_10269d20_1 *f_8;
 };
 struct o_10269b20_0 {
     struct o_10265e80_v20 *f_0;
@@ -51498,42 +51601,42 @@ struct o_10269b20_0 {
 };
 struct o_10269b20_v1 {
     uintptr_t f_0;
-    struct o_10265e80_v20 *f_4;
+    struct o_10269b20_v4 *f_4;
+};
+struct o_10269b20_v4 {
+    struct o_10269f10_v60 *f_0;
+    struct o_10269b20_v4 *f_4;
+    struct o_10269d20_1 *f_8;
+};
+struct o_10269b70_0 {
+    XI_PAD(0, 4)
+    struct o_10269de0_8 *f_4;
 };
 struct o_10269bb0_0 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_10269f10_3 *f_8;
+    struct o_10269d20_1 *f_8;
+};
+struct o_10269bd0_7 {
+    uintptr_t f_0;
+    struct o_n7394 *f_4;
+    struct o_10269d20_1 *f_8;
+};
+struct o_10269bd0_v44 {
+    uintptr_t f_0;
+    struct o_n7394 *f_4;
 };
 struct o_10269c10_0 {
-    struct o_10265e80_v20 *f_0;
+    struct o_n8233 *f_0;
     uintptr_t f_4;
     XI_PAD(8, 12)
-    struct o_10265e80_v20 *f_14;
+    struct o_10269b20_v4 *f_14;
 };
 struct o_10269c20_0 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 12)
-    struct o_10265e80_v20 *f_14;
-};
-struct o_10269c30_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uint32_t f_8;
-    uint32_t f_c;
-    uint32_t f_10;
-    struct o_10265e80_v20 *f_14;
-};
-struct o_10269c30_1 {
-    struct o_10269c30_v5 *f_0;
-    struct o_10265e80_v20 *f_4;
-    struct o_10269f10_3 *f_8;
-};
-struct o_10269c30_v5 {
-    uintptr_t f_0;
-    struct o_10265e80_v20 *f_4;
-    uintptr_t f_8;
+    struct o_10269b20_v4 *f_14;
 };
 struct o_10269cb0_1 {
     uintptr_t f_0;
@@ -51541,29 +51644,62 @@ struct o_10269cb0_1 {
     uint32_t f_8;
     XI_PAD(c, 4)
     uint32_t f_10;
-    struct o_10265e80_v20 *f_14;
+    struct o_10269cb0_v20 *f_14;
+};
+struct o_10269cb0_v19 {
+    uintptr_t f_0;
+    struct o_10269cb0_v20 *f_4;
+};
+struct o_10269cb0_v20 {
+    struct o_10269f10_v60 *f_0;
+    struct o_10269cb0_v20 *f_4;
+    struct o_10269d20_1 *f_8;
 };
 struct o_10269d20_0 {
-    uintptr_t *f_0;
+    struct o_10269ac0_v15 *f_0;
     uintptr_t f_4;
     uint32_t f_8;
     XI_PAD(c, 4)
     uint32_t f_10;
     struct o_10269ac0_v15 *f_14;
 };
+struct o_10269d20_1 {
+    struct o_10269f10_v60 *f_0;
+    struct o_10269ac0_v15 *f_4;
+    struct o_10269d20_1 *f_8;
+    struct o_100030c0_v5 *f_c;
+    XI_PAD(10, 8)
+    uintptr_t f_18;
+    XI_PAD(1c, 24)
+};
+struct o_10269d20_2 {
+    struct o_10269f10_v60 *f_0;
+    struct o_10269ac0_v15 *f_4;
+    struct o_10269d20_1 *f_8;
+};
+struct o_10269d20_t3 {
+    struct o_10269f10_v60 *f_0;
+    struct o_10269ac0_v15 *f_4;
+    struct o_10269d20_1 *f_8;
+};
+struct o_10269d20_v7 {
+    struct o_10269f10_v60 *f_0;
+    struct o_10269ac0_v15 *f_4;
+    struct o_10269d20_1 *f_8;
+};
 struct o_10269d90_0 {
     uintptr_t f_0;
     struct o_1010b6d0_v19 *f_4;
     XI_PAD(8, 12)
-    struct o_10265e80_v20 *f_14;
+    struct o_10269cb0_v20 *f_14;
 };
 struct o_10269d90_5 {
-    struct o_10269c30_v5 *f_0;
-    struct o_10265e80_v20 *f_4;
-    struct o_10269f10_3 *f_8;
+    struct o_10269eb0_9 *f_0;
+    struct o_10269b20_v4 *f_4;
+    struct o_10269d20_1 *f_8;
 };
 struct o_10269de0_1 {
-    uintptr_t *f_0;
+    struct o_10269ac0_v15 *f_0;
     uintptr_t f_4;
     XI_PAD(8, 12)
     struct o_10269ac0_v15 *f_14;
@@ -51575,10 +51711,10 @@ struct o_10269de0_2 {
 struct o_10269de0_8 {
     struct o_10269de0_8 *f_0;
     uintptr_t f_4;
-    struct o_10269f10_3 *f_8;
+    struct o_10269d20_1 *f_8;
 };
 struct o_10269e30_0 {
-    uintptr_t *f_0;
+    struct o_10269ac0_v15 *f_0;
     struct o_1010b6d0_v19 *f_4;
     uint32_t f_8;
     XI_PAD(c, 4)
@@ -51586,19 +51722,58 @@ struct o_10269e30_0 {
     struct o_10269ac0_v15 *f_14;
 };
 struct o_10269e30_1 {
-    XI_PAD(0, 4)
-    uintptr_t *f_4;
-};
-struct o_10269f10_3 {
-    struct o_10269c30_v5 *f_0;
-    struct o_10269ac0_v15 *f_4;
-    struct o_10269f10_3 *f_8;
-    uintptr_t f_c;
-    XI_PAD(10, 16)
-};
-struct o_10269f10_v44 {
     uintptr_t f_0;
     struct o_10269ac0_v15 *f_4;
+    struct o_10269d20_1 *f_8;
+};
+struct o_10269e30_v15 {
+    uintptr_t f_0;
+    struct o_10269ac0_v15 *f_4;
+    struct o_10269d20_1 *f_8;
+};
+struct o_10269eb0_1 {
+    struct o_10269ac0_v15 *f_0;
+    struct o_1010b6d0_v19 *f_4;
+    XI_PAD(8, 12)
+    struct o_10269ac0_v15 *f_14;
+};
+struct o_10269eb0_9 {
+    uintptr_t f_0;
+    struct o_10269b20_v4 *f_4;
+    struct o_10269d20_1 *f_8;
+};
+struct o_10269eb0_t3 {
+    struct o_10269f10_v60 *f_0;
+    struct o_10269cb0_v20 *f_4;
+    struct o_10269d20_1 *f_8;
+    struct o_100030c0_v5 *f_c;
+    XI_PAD(10, 8)
+    uintptr_t f_18;
+    XI_PAD(1c, 24)
+};
+struct o_10269f10_2 {
+    struct o_10269f10_v60 *f_0;
+    struct o_10269b20_v4 *f_4;
+    struct o_10269d20_1 *f_8;
+};
+struct o_10269f10_t3 {
+    struct o_10269f10_v60 *f_0;
+    struct o_10269b20_v4 *f_4;
+    struct o_10269d20_1 *f_8;
+};
+struct o_10269f10_v47 {
+    uintptr_t f_0;
+    struct o_10269ac0_v15 *f_4;
+};
+struct o_10269f10_v56 {
+    struct o_10269f10_v60 *f_0;
+    struct o_10269b20_v4 *f_4;
+    struct o_10269d20_1 *f_8;
+};
+struct o_10269f10_v60 {
+    uintptr_t f_0;
+    struct o_10269b20_v4 *f_4;
+    struct o_10269d20_1 *f_8;
 };
 struct o_10269ff0_0 {
     uintptr_t *f_0;
@@ -51611,17 +51786,17 @@ struct o_10269ff0_1 {
 };
 struct o_10269ff0_2 {
     uintptr_t f_0;
-    struct o_1001b0f0_v29 *f_4;
+    struct o_1001b0f0_v30 *f_4;
     uint32_t f_8;
 };
 struct o_1026a070_0 {
     uintptr_t f_0;
-    struct o_1002c800_v8 *f_4;
+    struct o_1002c800_v10 *f_4;
     uint32_t f_8;
 };
 struct o_1026a070_1 {
     struct o_1002c800_v1 *f_0;
-    struct o_n7442 *f_4;
+    struct o_n7474 *f_4;
 };
 struct o_1026a070_2 {
     uintptr_t *f_0;
@@ -51630,7 +51805,7 @@ struct o_1026a070_2 {
 };
 struct o_1026a070_v3 {
     uintptr_t f_0;
-    struct o_n7442 *f_4;
+    struct o_n7474 *f_4;
 };
 struct o_1026a0f0_0 {
     struct o_1026a0f0_t3 *f_0;
@@ -51648,10 +51823,6 @@ struct o_1026a120_0 {
     XI_PAD(0, 8)
     struct o_1026a120_v3 *f_8;
 };
-struct o_1026a120_v0 {
-    XI_PAD(0, 4)
-    struct o_1026a120_v3 *f_4;
-};
 struct o_1026a120_v3 {
     XI_PAD(0, 4)
     struct o_1026a120_v3 *f_4;
@@ -51668,7 +51839,7 @@ struct o_1026a160_0 {
 };
 struct o_1026a190_1 {
     XI_PAD(0, 68)
-    struct o_10003710_v50 *f_44;
+    struct o_10003710_v53 *f_44;
 };
 struct o_1026a230_1 {
     XI_PAD(0, 16)
@@ -51718,7 +51889,7 @@ struct o_1026a6a0_0 {
 struct o_1026a6a0_1 {
     XI_PAD(0, 64)
     uint32_t f_40;
-    struct o_10003710_v50 *f_44;
+    struct o_10003710_v53 *f_44;
 };
 struct o_1026a710_1 {
     XI_PAD(0, 60)
@@ -51744,11 +51915,15 @@ struct o_1026bdb3_v2 {
 struct o_1026bdf0_0 {
     XI_PAD(0, 20)
     struct o_1026bdf0_v2 *f_14;
-    struct o_10073ba0_v57 *f_18;
+    struct o_1026bdf0_v3 *f_18;
 };
 struct o_1026bdf0_v2 {
     XI_PAD(0, 24)
     uintptr_t f_18;
+};
+struct o_1026bdf0_v3 {
+    XI_PAD(0, 20)
+    uintptr_t f_14;
 };
 struct o_1026be32_0 {
     XI_PAD(0, 24)
@@ -51812,7 +51987,7 @@ struct o_1026d159_0 {
 };
 struct o_1026d199_0 {
     XI_PAD(0, 8)
-    struct o_101f7300_v2 a_8[1023];
+    struct o_100764c0_v11 a_8[1023];
     XI_PAD(3ff8, 8)
     uint32_t f_4000;
     uint32_t f_4004;
@@ -51836,7 +52011,7 @@ struct o_1026d27f_0 {
 struct o_1026d27f_1 {
     uint32_t f_0;
     uint32_t a_4[300];
-    struct o_n7871 *a_4b4[1];
+    struct o_n7931 *a_4b4[1];
 };
 struct o_1026d2bd_0 {
     XI_PAD(0, 65616)
@@ -51874,7 +52049,7 @@ struct o_1026d72c_0 {
     unsigned char p_20[16];
     uint32_t f_30;
 };
-struct o_n9065 {
+struct o_n9126 {
     XI_PAD(0, 16436)
     unsigned char p_4034[16384];
     uintptr_t f_8034;
@@ -51884,7 +52059,7 @@ struct o_n9065 {
     XI_PAD(c040, 16408)
 };
 struct o_1026d771_3 {
-    struct o_n9065 a_0[1];
+    struct o_n9126 a_0[1];
 };
 struct o_1026d771_t3 {
     XI_PAD(0, 16384)
@@ -51926,7 +52101,7 @@ struct o_1026dc2d_1 {
     uintptr_t f_4;
     XI_PAD(8, 8)
 };
-struct o_1026ddcd_v12 {
+struct o_1026ddcd_v13 {
     XI_PAD(0, 12)
     uint8_t *f_c;
     XI_PAD(10, 12)
@@ -51960,13 +52135,13 @@ struct o_1026df70_0 {
     unsigned char p_68[16];
     uint32_t f_78;
 };
-struct o_n9168 {
+struct o_n9224 {
     float f_0;
     float f_4;
     float f_8;
 };
 struct o_1026e110_1 {
-    struct o_n9168 a_0[1];
+    struct o_n9224 a_0[1];
 };
 struct o_1026e2b0_v13 {
     XI_PAD(0, 8)
@@ -52002,13 +52177,7 @@ struct o_1026e370_2 {
 };
 struct o_1026f180_0 {
     XI_PAD(0, 168)
-    struct o_1028ced0_1 *f_a8;
-};
-struct o_1026f180_v4 {
-    struct o_n9423 a_0[1];
-    struct o_n7236 **f_60;
-    uintptr_t f_64;
-    uintptr_t f_68;
+    struct o_n9128 *f_a8;
 };
 struct o_1026f550_v0 {
     uint8_t f_0;
@@ -52035,9 +52204,10 @@ struct o_1026fe80_v0 {
     XI_PAD(8c, 8)
     uintptr_t f_94;
     uintptr_t f_98;
-    XI_PAD(9c, 8)
-    struct o_n7131 *f_a4;
-    struct o_n7130 *f_a8;
+    uintptr_t f_9c;
+    uintptr_t f_a0;
+    struct o_n7146 *f_a4;
+    struct o_n7145 *f_a8;
 };
 struct o_10272810_1 {
     uint32_t f_0;
@@ -52070,26 +52240,14 @@ struct o_102737d0_v5 {
     XI_PAD(90, 24)
 };
 struct o_10273830_11 {
-    struct o_n9423 a_0[1];
-    XI_PAD(60, 4)
-    uintptr_t f_64;
-    uintptr_t f_68;
-    XI_PAD(6c, 4)
-    uintptr_t f_70;
-    uintptr_t f_74;
-    XI_PAD(78, 36)
+    struct o_n9481 a_0[1];
+    XI_PAD(60, 60)
     uint32_t *f_9c;
     XI_PAD(a0, 12)
 };
 struct o_10273830_2 {
-    struct o_n9423 a_0[1];
-    XI_PAD(60, 4)
-    uintptr_t f_64;
-    uintptr_t f_68;
-    XI_PAD(6c, 4)
-    uintptr_t f_70;
-    uintptr_t f_74;
-    XI_PAD(78, 36)
+    struct o_n9481 a_0[1];
+    XI_PAD(60, 60)
     uintptr_t f_9c;
     XI_PAD(a0, 12)
 };
@@ -52110,7 +52268,7 @@ struct o_10273a10_2 {
     uint32_t f_1c;
     uint32_t f_20;
 };
-struct o_10273a10_v454 {
+struct o_10273a10_v462 {
     XI_PAD(0, 12)
 };
 struct o_10273bc0_0 {
@@ -52182,7 +52340,7 @@ struct o_102742e0_4 {
     struct o_102742e0_v36 *f_10;
     XI_PAD(14, 4)
 };
-struct o_n9332 {
+struct o_n9390 {
     uint32_t f_0;
     XI_PAD(4, 4)
     uint32_t f_8;
@@ -52195,34 +52353,34 @@ struct o_102742e0_6 {
     XI_PAD(18, 8)
     struct o_102742e0_t3 *f_20;
     XI_PAD(24, 128)
-    struct o_n9332 a_a4[1];
+    struct o_n9390 a_a4[1];
 };
-struct o_n9073 {
+struct o_n9136 {
     XI_PAD(0, 4)
     uint32_t f_4;
     XI_PAD(8, 212)
 };
 struct o_102742e0_t3 {
-    struct o_n9073 a_0[1];
+    struct o_n9136 a_0[1];
 };
 struct o_102742e0_v31 {
     XI_PAD(0, 16)
     struct o_102742e0_v36 *f_10;
     uint32_t f_14;
 };
-struct o_n9331 {
+struct o_n9389 {
     uint32_t f_0;
     uint32_t f_4;
     XI_PAD(8, 4)
 };
 struct o_102742e0_v36 {
     XI_PAD(0, 4)
-    struct o_n9331 a_4[1];
+    struct o_n9389 a_4[1];
 };
 struct o_10274670_0 {
     uintptr_t f_0;
-    uint32_t f_4;
-    uint32_t f_8;
+    uintptr_t f_4;
+    uintptr_t f_8;
 };
 struct o_10274ad0_2 {
     XI_PAD(0, 4)
@@ -52233,6 +52391,12 @@ struct o_10274bc0_1 {
     uint16_t f_0;
     uint16_t f_2;
     uint16_t f_4;
+};
+struct o_10274d40_0 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
 };
 struct o_10274d60_0 {
     uintptr_t f_0;
@@ -52248,12 +52412,13 @@ struct o_102751b0_0 {
     uint32_t f_58;
     uint32_t f_5c;
 };
-struct o_10276280_v13 {
-    XI_PAD(0, 8)
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    XI_PAD(14, 704)
+struct o_n9137 {
+    uintptr_t f_0;
+    XI_PAD(4, 12)
+};
+struct o_10275340_0 {
+    struct o_n9137 a_0[4];
+    uint32_t f_4;
 };
 struct o_10276790_v2 {
     XI_PAD(0, 316)
@@ -52291,20 +52456,24 @@ struct o_102767c0_1 {
 struct o_102767c0_v2 {
     uint32_t f_0;
 };
-struct o_n9427 {
+struct o_n9485 {
     float f_0;
     float f_4;
     XI_PAD(8, 4)
     float f_c;
 };
 struct o_102778d0_0 {
-    struct o_n9427 a_0[6];
+    struct o_n9485 a_0[6];
     XI_PAD(60, 8)
     uint32_t f_68;
 };
 struct o_102778e0_0 {
     uintptr_t f_0;
-    XI_PAD(4, 72)
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    uintptr_t f_10;
+    XI_PAD(14, 56)
     uintptr_t f_4c;
     uintptr_t f_50;
     uintptr_t f_54;
@@ -52361,14 +52530,8 @@ struct o_102779b0_0 {
     uint32_t f_a8;
 };
 struct o_10277a70_0 {
-    struct o_n9423 a_0[1];
-    XI_PAD(60, 4)
-    uintptr_t f_64;
-    uintptr_t f_68;
-    XI_PAD(6c, 4)
-    uintptr_t f_70;
-    uintptr_t f_74;
-    XI_PAD(78, 48)
+    struct o_n9481 a_0[1];
+    XI_PAD(60, 72)
     uintptr_t f_a8;
 };
 struct o_102790e0_0 {
@@ -52388,7 +52551,7 @@ struct o_102791c0_0 {
 struct o_10279210_0 {
     XI_PAD(0, 60)
     uint32_t f_3c;
-    uint32_t f_40;
+    uintptr_t f_40;
     XI_PAD(44, 4)
     uintptr_t f_48;
 };
@@ -52396,7 +52559,9 @@ struct o_10279210_v2 {
     struct x_menu_conf1 a_0[1];
 };
 struct o_10279270_0 {
-    XI_PAD(0, 72)
+    XI_PAD(0, 64)
+    uintptr_t f_40;
+    XI_PAD(44, 4)
     uintptr_t f_48;
     uint32_t f_4c;
     uint32_t f_50;
@@ -52409,7 +52574,9 @@ struct o_10279270_0 {
     uint32_t f_a0;
 };
 struct o_10279330_0 {
-    XI_PAD(0, 72)
+    XI_PAD(0, 64)
+    uintptr_t f_40;
+    XI_PAD(44, 4)
     uintptr_t f_48;
     XI_PAD(4c, 20)
     uint32_t f_60;
@@ -52418,7 +52585,9 @@ struct o_10279330_0 {
     uint32_t f_6c;
 };
 struct o_10279380_0 {
-    XI_PAD(0, 72)
+    XI_PAD(0, 64)
+    uintptr_t f_40;
+    XI_PAD(44, 4)
     uintptr_t f_48;
     XI_PAD(4c, 36)
     uint32_t f_70;
@@ -52428,7 +52597,9 @@ struct o_10279380_0 {
     uint32_t f_80;
 };
 struct o_102793f0_0 {
-    XI_PAD(0, 72)
+    XI_PAD(0, 64)
+    uintptr_t f_40;
+    XI_PAD(44, 4)
     uintptr_t f_48;
     XI_PAD(4c, 56)
     uint32_t f_84;
@@ -52448,11 +52619,11 @@ struct o_102795c0_3 {
     uintptr_t *f_98;
 };
 struct o_102795c0_v21 {
-    struct o_n9423 a_0[1];
+    struct o_n9481 a_0[1];
 };
 struct o_102796c0_1 {
-    struct o_n9423 a_0[1];
-    struct o_n7236 **f_60;
+    struct o_n9481 a_0[1];
+    uintptr_t *f_60;
     uint32_t *f_64;
     uintptr_t f_68;
     uint32_t f_6c;
@@ -52466,10 +52637,10 @@ struct o_10279910_2 {
     uint32_t f_94;
 };
 struct o_10279910_3 {
-    struct o_n9423 a_0[1];
+    struct o_n9481 a_0[1];
 };
 struct o_102799e0_2 {
-    struct o_n9423 a_0[1];
+    struct o_n9481 a_0[1];
     XI_PAD(60, 16)
     uintptr_t f_70;
     uintptr_t *f_74;
@@ -52477,50 +52648,46 @@ struct o_102799e0_2 {
     uintptr_t f_7c;
     uint32_t f_80;
 };
-struct o_102799e0_v7 {
+struct o_102799e0_v8 {
     uintptr_t a_0[24];
 };
 struct o_10279a80_0 {
-    struct o_n9423 a_0[1];
-    XI_PAD(60, 4)
-    uintptr_t f_64;
-    uintptr_t f_68;
-    XI_PAD(6c, 4)
+    struct o_n9481 a_0[1];
+    XI_PAD(60, 16)
     uintptr_t *f_70;
     uint32_t *f_74;
     XI_PAD(78, 4)
     uint32_t f_7c;
 };
 struct o_10279ad0_1 {
-    struct o_n9423 a_0[1];
-    XI_PAD(60, 4)
-    uintptr_t f_64;
-    uintptr_t f_68;
-    XI_PAD(6c, 4)
-    struct x_menu_conf1 **f_70;
-    struct o_10003710_v50 *f_74;
+    struct o_n9481 a_0[1];
+    XI_PAD(60, 16)
+    struct o_10279ad0_v31 **f_70;
+    struct o_10003710_v53 *f_74;
     uint32_t *f_78;
     uintptr_t f_7c;
 };
+struct o_10279ad0_v31 {
+    uintptr_t f_0;
+    XI_PAD(4, 24)
+    struct o_n7148 *f_1c;
+};
 struct o_10279d30_0 {
-    struct o_n9423 a_0[1];
+    struct o_n9481 a_0[1];
 };
 struct o_10279d30_1 {
-    struct o_n9423 a_0[1];
-    struct o_n7236 **f_60;
-    uintptr_t f_64;
-    uintptr_t f_68;
-    XI_PAD(6c, 4)
+    struct o_n9481 a_0[1];
+    uintptr_t *f_60;
+    XI_PAD(64, 12)
     uint32_t *f_70;
     uint32_t *f_74;
     uintptr_t *f_78;
     XI_PAD(7c, 4)
 };
 struct o_10279e80_0 {
-    struct o_n9423 a_0[1];
-    struct o_n7236 **f_60;
-    uintptr_t f_64;
-    uintptr_t f_68;
+    struct o_n9481 a_0[1];
+    uintptr_t *f_60;
+    XI_PAD(64, 8)
 };
 struct o_1027a0b0_0 {
     XI_PAD(0, 32)
@@ -52599,7 +52766,7 @@ struct o_1027c920_0 {
     uint32_t f_28;
 };
 struct o_1027c9f0_0 {
-    struct o_n9168 a_0[2];
+    struct o_n9224 a_0[2];
     XI_PAD(18, 4)
     struct o_10001cc0_1 *f_1c;
 };
@@ -52799,16 +52966,21 @@ struct o_1027d4a0_1 {
     uint32_t f_20;
     uint32_t f_24;
     XI_PAD(28, 4)
-    struct o_10003710_v50 *f_2c;
+    struct o_10003710_v53 *f_2c;
     XI_PAD(30, 4)
     uint32_t *f_34;
 };
 struct o_1027d4a0_5 {
-    XI_PAD(0, 76)
+    XI_PAD(0, 28)
+    uintptr_t f_1c;
+    XI_PAD(20, 20)
+    uintptr_t f_34;
+    uintptr_t f_38;
+    XI_PAD(3c, 16)
     uint32_t *f_4c;
 };
 struct o_1027d9a0_4 {
-    struct o_n9423 a_0[1];
+    struct o_n9481 a_0[1];
 };
 struct o_1027db00_0 {
     uint32_t f_0;
@@ -52835,32 +53007,36 @@ struct o_1027db70_v13 {
 };
 struct o_1027dba0_2 {
     XI_PAD(0, 180)
-    struct o_n7393 *f_b4;
-    struct o_n7393 *f_b8;
-    struct o_n7393 *f_bc;
+    struct o_n7420 *f_b4;
+    struct o_n7420 *f_b8;
+    struct o_n7420 *f_bc;
 };
 struct o_1027dba0_v13 {
     uint32_t f_0;
     XI_PAD(4, 176)
-    struct o_n7393 *f_b4;
-    struct o_n7393 *f_b8;
+    struct o_n7420 *f_b4;
+    struct o_n7420 *f_b8;
 };
 struct o_1027dc00_1 {
     XI_PAD(0, 180)
-    struct o_n7393 *f_b4;
-    struct o_n7393 *f_b8;
-    struct o_n7393 *f_bc;
+    struct o_n7420 *f_b4;
+    struct o_n7420 *f_b8;
+    struct o_n7420 *f_bc;
 };
 struct o_1027df90_0 {
     struct o_1026f550_v0 a_0[1];
 };
-struct o_1027df90_v0 {
+struct o_n9146 {
     uintptr_t f_0;
     uintptr_t f_4;
-    XI_PAD(8, 24)
+    uintptr_t f_8;
+    uintptr_t f_c;
+};
+struct o_1027df90_v0 {
+    struct o_n9146 a_0[2];
     float f_20;
     uintptr_t f_24;
-    uintptr_t f_28;
+    XI_PAD(28, 4)
 };
 struct o_1027e080_2 {
     uint32_t f_0;
@@ -52910,9 +53086,13 @@ struct o_1027e470_0 {
     float f_8;
     float f_c;
     uint32_t f_10;
-    struct o_n9084 *f_14;
-    struct o_n9083 *f_18;
-    struct o_1001e4d0_v2 *f_1c;
+    struct o_n9143 *f_14;
+    struct o_n9142 *f_18;
+    struct o_1027e470_v8 *f_1c;
+};
+struct o_1027e470_v8 {
+    XI_PAD(0, 36)
+    float f_24;
 };
 struct o_1027ebf0_0 {
     uint32_t f_0;
@@ -52994,9 +53174,7 @@ struct o_10281c10_v16 {
     uint32_t f_3c;
 };
 struct o_10284f40_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    XI_PAD(8, 24)
+    struct o_n9146 a_0[2];
     float f_20;
 };
 struct o_10284f70_2 {
@@ -53004,23 +53182,21 @@ struct o_10284f70_2 {
     uintptr_t f_14;
 };
 struct o_10284ff0_0 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    XI_PAD(8, 24)
-    uintptr_t f_20;
+    struct o_n9146 a_0[2];
+    XI_PAD(20, 4)
     uintptr_t f_24;
     uintptr_t f_28;
 };
-struct o_102859c0_v25 {
-    XI_PAD(0, 4)
-    uintptr_t f_4;
+struct o_102857a0_1 {
+    struct o_n9485 a_0[1];
+    uint32_t f_10;
 };
 struct o_10285a10_1 {
     uint8_t f_0;
     uint8_t f_1;
     uint8_t f_2;
     uint8_t f_3;
-    uintptr_t f_4;
+    struct o_n9146 a_4[1];
 };
 struct o_10285bf0_0 {
     uint8_t f_0;
@@ -53041,7 +53217,7 @@ struct o_10286170_0 {
 };
 struct o_10286780_0 {
     XI_PAD(0, 84)
-    struct o_10003710_v50 *f_54;
+    struct o_10003710_v53 *f_54;
     uint32_t f_58;
 };
 struct o_10286900_0 {
@@ -53077,8 +53253,9 @@ struct o_10287740_1 {
 struct o_10287d00_2 {
     uintptr_t f_0;
     uintptr_t f_4;
-    XI_PAD(8, 8)
-    uintptr_t f_10;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    struct o_n9146 a_10[1];
 };
 struct o_10288b90_0 {
     XI_PAD(0, 28)
@@ -53104,7 +53281,7 @@ struct o_10288c40_1 {
     uint32_t f_90;
     uint32_t f_94;
 };
-struct o_10288c40_v31 {
+struct o_10288c40_v35 {
     struct x_menu_conf1 a_0[1];
 };
 struct o_10288de0_0 {
@@ -53122,6 +53299,9 @@ struct o_10288e20_0 {
     uint32_t *f_9c;
     uint32_t *f_a0;
     uint32_t f_a4;
+};
+struct o_10289580_2 {
+    struct o_n9146 a_0[1];
 };
 struct o_10289640_0 {
     uintptr_t f_0;
@@ -53192,17 +53372,13 @@ struct o_10289de0_0 {
     uint32_t f_8;
     struct o_10289de0_t3 *f_c;
 };
-struct o_n8331 {
+struct o_n8389 {
     uint32_t f_0;
     unsigned char p_4[4];
     unsigned char p_8[4];
 };
 struct o_10289de0_t3 {
-    struct o_n8331 a_0[1];
-};
-struct o_10289f10_0 {
-    uintptr_t f_0;
-    uint32_t f_4;
+    struct o_n8389 a_0[1];
 };
 struct o_10289f50_v3 {
     XI_PAD(0, 8)
@@ -53224,33 +53400,7 @@ struct o_10289f70_3 {
     unsigned char p_1c[1];
 };
 struct o_1028bfa0_1 {
-    struct o_n9423 a_0[1];
-};
-struct o_1028c510_1 {
-    struct o_n9423 a_0[1];
-    struct o_n7236 **f_60;
-    uintptr_t f_64;
-    uintptr_t f_68;
-};
-struct o_1028c510_v10 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    XI_PAD(18, 4)
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    uintptr_t f_30;
-    XI_PAD(34, 8)
-    uintptr_t f_3c;
-    float f_40;
-    XI_PAD(44, 20)
-    uint32_t f_58;
+    struct o_n9481 a_0[1];
 };
 struct o_1028cb50_2 {
     uintptr_t f_0;
@@ -53266,67 +53416,6 @@ struct o_1028cb50_2 {
     float f_30;
     uint8_t f_34;
 };
-struct o_1028ced0_1 {
-    struct o_n9423 a_0[1];
-    struct o_n7236 **f_60;
-    uintptr_t f_64;
-    uintptr_t f_68;
-};
-struct o_1028ced0_v6 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    XI_PAD(18, 4)
-    uintptr_t f_1c;
-};
-struct o_1028d050_1 {
-    struct o_n9423 a_0[1];
-    struct o_n7236 **f_60;
-    uintptr_t f_64;
-    uintptr_t f_68;
-    XI_PAD(6c, 4)
-    struct x_menu_conf1 **f_70;
-    struct o_10003710_v50 *f_74;
-    uint32_t *f_78;
-    XI_PAD(7c, 4)
-};
-struct o_1028d050_v12 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    XI_PAD(18, 4)
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    void *f_24;
-    void *f_28;
-    struct o_10003710_v50 *f_2c;
-    struct o_10003710_v50 *f_30;
-    XI_PAD(34, 4)
-    uint32_t f_38;
-    uintptr_t f_3c;
-    uint32_t f_40;
-    uint32_t f_44;
-};
-struct o_1028d6f0_v3 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-};
 struct o_1028d790_2 {
     XI_PAD(0, 20)
     uint8_t f_14;
@@ -53341,8 +53430,8 @@ struct o_1028d840_0 {
     XI_PAD(0, 20)
     uint8_t f_14;
     XI_PAD(15, 7)
-    struct o_10003710_v50 *f_1c;
-    struct o_10003710_v50 *f_20;
+    struct o_10003710_v53 *f_1c;
+    struct o_10003710_v53 *f_20;
     uint32_t f_24;
     uint32_t f_28;
     uint32_t f_2c;
@@ -53376,8 +53465,8 @@ struct o_1028d930_0 {
     uintptr_t f_20;
     XI_PAD(24, 4)
     struct o_10296040_v2 *f_28;
-    struct o_n7553 *f_2c;
-    struct o_10003710_v50 *f_30;
+    struct o_n7592 *f_2c;
+    struct o_10003710_v53 *f_30;
 };
 struct o_1028d9b0_0 {
     XI_PAD(0, 32)
@@ -53432,6 +53521,11 @@ struct o_1028dde0_v4 {
     uintptr_t f_38;
     uintptr_t f_3c;
 };
+struct o_1028de30_1 {
+    struct o_n9485 a_0[2];
+    XI_PAD(20, 12)
+    uintptr_t f_2c;
+};
 struct o_1028de30_v3 {
     XI_PAD(0, 28)
     uint32_t f_1c;
@@ -53483,7 +53577,7 @@ struct o_1028e370_2 {
 };
 struct o_1028ec10_0 {
     XI_PAD(0, 72)
-    struct o_n9091 *f_48;
+    struct o_n9150 *f_48;
 };
 struct o_1028ec30_0 {
     XI_PAD(0, 96)
@@ -53499,11 +53593,11 @@ struct o_1028ec50_0 {
     XI_PAD(1c, 36)
     uintptr_t f_40;
     XI_PAD(44, 4)
-    struct o_n9069 *f_48;
+    struct o_n9132 *f_48;
 };
 struct o_1028ec70_0 {
     XI_PAD(0, 72)
-    struct o_n9092 *f_48;
+    struct o_n9151 *f_48;
 };
 struct o_1028ec90_0 {
     XI_PAD(0, 8)
@@ -53515,7 +53609,7 @@ struct o_1028ec90_0 {
     XI_PAD(1c, 36)
     uintptr_t f_40;
     XI_PAD(44, 4)
-    struct o_n7860 *f_48;
+    struct o_n7920 *f_48;
     XI_PAD(4c, 8)
     uintptr_t f_54;
     XI_PAD(58, 8)
@@ -53523,15 +53617,15 @@ struct o_1028ec90_0 {
 };
 struct o_1028ed00_0 {
     XI_PAD(0, 72)
-    struct o_n9093 *f_48;
+    struct o_n9152 *f_48;
 };
 struct o_1028ed20_0 {
     XI_PAD(0, 20)
     uint32_t f_14;
-    struct o_n9094 *f_18;
+    struct o_n9153 *f_18;
 };
 struct o_1028ed20_v29 {
-    struct o_n8331 a_0[1];
+    struct o_n8389 a_0[1];
     XI_PAD(c, 4)
 };
 struct o_1028efd0_0 {
@@ -53551,7 +53645,7 @@ struct o_1028efd0_0 {
 };
 struct o_1028f0d0_1 {
     XI_PAD(0, 72)
-    struct o_n9096 *f_48;
+    struct o_n9155 *f_48;
 };
 struct o_1028f0d0_6 {
     uintptr_t f_0;
@@ -53561,10 +53655,10 @@ struct o_1028f0d0_6 {
 };
 struct o_1028f0d0_8 {
     XI_PAD(0, 52)
-    struct o_n7337 *f_34;
+    struct o_n7363 *f_34;
     XI_PAD(38, 28)
 };
-struct o_n9095 {
+struct o_n9154 {
     struct o_1028f0d0_8 *f_0;
     XI_PAD(4, 8)
     uintptr_t f_c;
@@ -53573,7 +53667,7 @@ struct o_n9095 {
     XI_PAD(1c, 116)
 };
 struct o_1028f0d0_t3 {
-    struct o_n9095 a_0[1];
+    struct o_n9154 a_0[1];
 };
 struct o_1028f0d0_v37 {
     uint32_t f_0;
@@ -53603,14 +53697,14 @@ struct o_1028f150_0 {
     XI_PAD(1c, 24)
     uint32_t f_34;
     XI_PAD(38, 8)
-    struct o_n7861 *f_40;
+    struct o_n7921 *f_40;
 };
-struct o_n9312 {
+struct o_n9367 {
     uint32_t f_0;
     XI_PAD(4, 44)
 };
 struct o_1028f150_v29 {
-    struct o_n9312 a_0[1];
+    struct o_n9367 a_0[1];
     XI_PAD(30, 40)
 };
 struct o_1028f200_0 {
@@ -53619,19 +53713,19 @@ struct o_1028f200_0 {
 };
 struct o_1028f200_v2 {
     XI_PAD(0, 44)
-    struct o_n9312 a_2c[1];
+    struct o_n9367 a_2c[1];
 };
 struct o_1028f220_0 {
     XI_PAD(0, 64)
     struct o_1028f220_v2 *f_40;
 };
-struct o_n9340 {
+struct o_n9398 {
     float f_0;
     XI_PAD(4, 44)
 };
 struct o_1028f220_v2 {
     XI_PAD(0, 24)
-    struct o_n9340 a_18[1];
+    struct o_n9398 a_18[1];
 };
 struct o_1028f240_0 {
     XI_PAD(0, 8)
@@ -53641,7 +53735,7 @@ struct o_1028f240_0 {
     XI_PAD(14, 4)
     uintptr_t f_18;
     XI_PAD(1c, 36)
-    struct o_n9068 *f_40;
+    struct o_n9131 *f_40;
 };
 struct o_1028f260_0 {
     XI_PAD(0, 64)
@@ -53649,7 +53743,7 @@ struct o_1028f260_0 {
 };
 struct o_1028f260_v2 {
     XI_PAD(0, 28)
-    struct o_n9340 a_1c[1];
+    struct o_n9398 a_1c[1];
 };
 struct o_1028f280_0 {
     XI_PAD(0, 64)
@@ -53657,15 +53751,15 @@ struct o_1028f280_0 {
 };
 struct o_1028f280_v2 {
     XI_PAD(0, 16)
-    struct o_n9340 a_10[1];
+    struct o_n9398 a_10[1];
 };
 struct o_1028f2e0_0 {
     XI_PAD(0, 64)
-    struct o_n9101 *f_40;
+    struct o_n9160 *f_40;
 };
 struct o_1028f300_0 {
     XI_PAD(0, 72)
-    struct o_n9102 *f_48;
+    struct o_n9161 *f_48;
 };
 struct o_1028f300_v26 {
     XI_PAD(0, 32)
@@ -53674,7 +53768,7 @@ struct o_1028f300_v26 {
 };
 struct o_1028f370_0 {
     XI_PAD(0, 72)
-    struct o_n9104 *f_48;
+    struct o_n9163 *f_48;
 };
 struct o_1028f370_v26 {
     XI_PAD(0, 68)
@@ -53687,19 +53781,19 @@ struct o_1028f430_0 {
 };
 struct o_1028f430_v2 {
     XI_PAD(0, 4)
-    struct o_n9312 a_4[1];
+    struct o_n9367 a_4[1];
 };
 struct o_1028f450_0 {
     XI_PAD(0, 72)
-    struct o_n9106 *f_48;
+    struct o_n9165 *f_48;
 };
 struct o_1028f480_0 {
     XI_PAD(0, 72)
-    struct o_n9107 *f_48;
+    struct o_n9166 *f_48;
 };
 struct o_1028f4a0_0 {
     XI_PAD(0, 72)
-    struct o_n9108 *f_48;
+    struct o_n9167 *f_48;
 };
 struct o_1028f4c0_0 {
     XI_PAD(0, 8)
@@ -53713,11 +53807,11 @@ struct o_1028f4c0_0 {
 struct o_1028f4e0_1 {
     struct o_102997c0_v49 *f_0;
     XI_PAD(4, 20)
-    struct o_10003710_v50 *f_18;
+    struct o_10003710_v53 *f_18;
 };
 struct o_102902e0_0 {
     XI_PAD(0, 72)
-    struct o_n9109 *f_48;
+    struct o_n9168 *f_48;
 };
 struct o_102902e0_v11 {
     float f_0;
@@ -53758,23 +53852,6 @@ struct o_10291190_1 {
     float f_14;
     float f_18;
     float f_1c;
-};
-struct o_n9370 {
-    uintptr_t f_0;
-    uint32_t f_4;
-    uint32_t f_8;
-    uint32_t f_c;
-};
-struct o_n9381 {
-    uintptr_t f_0;
-    XI_PAD(4, 8)
-    uintptr_t f_c;
-    XI_PAD(10, 8)
-};
-struct o_10291280_v9 {
-    struct o_n9370 a_0[1];
-    XI_PAD(10, 4)
-    struct o_n9381 a_14[2];
 };
 struct o_10291310_2 {
     XI_PAD(0, 52)
@@ -53925,14 +54002,8 @@ struct o_10292110_v2 {
     XI_PAD(74, 68)
     unsigned char p_b8[4];
 };
-struct o_10292320_1 {
-    uintptr_t f_0;
-    XI_PAD(4, 8)
-    uint8_t f_c;
-};
 struct o_10292420_2 {
-    uintptr_t f_0;
-    XI_PAD(4, 9)
+    struct o_n9146 a_0[1];
 };
 struct o_10292540_0 {
     uint32_t f_0;
@@ -53976,7 +54047,7 @@ struct o_10292bd0_0 {
     uint32_t f_20;
     uint32_t f_24;
     XI_PAD(28, 4)
-    struct o_10003710_v50 *f_2c;
+    struct o_10003710_v53 *f_2c;
 };
 struct o_10292c20_2 {
     XI_PAD(0, 28)
@@ -54002,9 +54073,9 @@ struct o_10292fa0_0 {
     XI_PAD(20, 4)
     uint32_t f_24;
     XI_PAD(28, 12)
-    struct o_n7635 *f_34;
+    struct o_n7685 *f_34;
     struct o_1027d1f0_3 *f_38;
-    struct o_10003710_v50 *f_3c;
+    struct x_KzFQuat *f_3c;
     XI_PAD(40, 8)
     uintptr_t f_48;
 };
@@ -54031,7 +54102,7 @@ struct o_10293560_0 {
 };
 struct o_102935e0_2 {
     XI_PAD(0, 4)
-    struct o_n7504 *f_4;
+    struct o_n7540 *f_4;
     XI_PAD(8, 12)
 };
 struct o_102935e0_v18 {
@@ -54075,7 +54146,7 @@ struct o_10293fc0_0 {
     uint8_t f_3c;
 };
 struct o_10294050_0 {
-    struct o_n9423 a_0[1];
+    struct o_n9481 a_0[1];
 };
 struct o_102943d0_0 {
     XI_PAD(0, 28)
@@ -54109,10 +54180,6 @@ struct o_10294520_0 {
     struct x_menu_conf1 *f_38;
     unsigned char p_3c[1];
 };
-struct o_10294540_v5 {
-    XI_PAD(0, 52)
-    uint32_t *f_34;
-};
 struct o_102945c0_0 {
     XI_PAD(0, 28)
     uintptr_t f_1c;
@@ -54133,7 +54200,9 @@ struct o_10294990_v3 {
     uintptr_t f_14;
     uintptr_t f_18;
     uintptr_t f_1c;
-    XI_PAD(20, 20)
+    XI_PAD(20, 12)
+    uintptr_t f_2c;
+    XI_PAD(30, 4)
 };
 struct o_102949b0_0 {
     uint32_t f_0;
@@ -54147,7 +54216,7 @@ struct o_102949b0_0 {
     uint32_t f_20;
     uint32_t f_24;
     uint32_t f_28;
-    uint32_t f_2c;
+    uintptr_t f_2c;
     uint32_t f_30;
 };
 struct o_10294a60_0 {
@@ -54160,8 +54229,12 @@ struct o_10294aa0_2 {
     XI_PAD(4, 28)
     float f_20;
     float f_24;
-    struct x_YkAlbum *f_28;
+    struct o_10294aa0_v254 *f_28;
     struct o_100631b0_v20 *f_2c;
+};
+struct o_10294aa0_v254 {
+    struct o_n9485 a_0[1];
+    XI_PAD(10, 4)
 };
 struct o_10294b80_19 {
     XI_PAD(0, 28)
@@ -54173,7 +54246,7 @@ struct o_10294b80_19 {
 };
 struct o_10294b80_v189 {
     XI_PAD(0, 48)
-    struct o_10003710_v50 *f_30;
+    struct o_10003710_v53 *f_30;
 };
 struct o_10295630_3 {
     XI_PAD(0, 44)
@@ -54199,14 +54272,14 @@ struct o_10295670_v13 {
 };
 struct o_102956b0_1 {
     XI_PAD(0, 44)
-    struct o_n9120 *f_2c;
+    struct o_n9180 *f_2c;
     uintptr_t f_30;
 };
-struct o_102956b0_v54 {
+struct o_102956b0_v56 {
     XI_PAD(0, 28)
     uintptr_t f_1c;
 };
-struct o_102956b0_v61 {
+struct o_102956b0_v63 {
     XI_PAD(0, 28)
     uintptr_t f_1c;
     struct o_1000b3f0_v38 **f_20;
@@ -54219,35 +54292,16 @@ struct o_10295740_1 {
     uintptr_t f_28;
     struct o_10295670_v13 *f_2c;
 };
-struct o_10295740_v85 {
+struct o_10295740_v84 {
     XI_PAD(0, 28)
     uintptr_t f_1c;
     struct o_1000b3f0_v38 **f_20;
 };
 struct o_102957d0_v3 {
-    XI_PAD(0, 8)
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 28)
+    struct o_n9481 a_0[1];
 };
 struct o_102957f0_0 {
-    uint32_t f_0;
-    XI_PAD(4, 4)
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uint32_t f_1c;
-    uint32_t f_20;
-    uint32_t f_24;
-    uint32_t f_28;
-    uint32_t f_2c;
-    uint32_t f_30;
-    uint32_t f_34;
+    struct o_n9481 a_0[1];
 };
 struct o_10295880_1 {
     XI_PAD(0, 44)
@@ -54256,20 +54310,10 @@ struct o_10295880_1 {
     uint32_t f_34;
 };
 struct o_10295b90_1 {
-    XI_PAD(0, 28)
-    uintptr_t f_1c;
-    XI_PAD(20, 8)
-    uint32_t f_28;
-    XI_PAD(2c, 4)
-    uint32_t f_30;
-    uint32_t f_34;
+    struct o_n9481 a_0[1];
 };
 struct o_10295c20_0 {
-    XI_PAD(0, 28)
-    uintptr_t f_1c;
-    XI_PAD(20, 8)
-    uint32_t f_28;
-    uint32_t f_2c;
+    struct o_n9481 a_0[1];
 };
 struct o_10295eb0_0 {
     uint32_t f_0;
@@ -54289,7 +54333,7 @@ struct o_10295f50_1 {
     XI_PAD(4, 28)
     float f_20;
     float f_24;
-    struct x_YkAlbum *f_28;
+    struct o_10294aa0_v254 *f_28;
 };
 struct o_10296010_2 {
     XI_PAD(0, 32)
@@ -54309,9 +54353,9 @@ struct o_10296040_v2 {
     XI_PAD(4, 24)
     uintptr_t f_1c;
     XI_PAD(20, 20)
-    struct o_n7635 *f_34;
+    struct o_n7685 *f_34;
     struct o_1027d1f0_3 *f_38;
-    struct o_10003710_v50 *f_3c;
+    struct x_KzFQuat *f_3c;
     XI_PAD(40, 8)
     uintptr_t f_48;
 };
@@ -54322,6 +54366,10 @@ struct o_102960a0_2 {
 struct o_102960b0_1 {
     XI_PAD(0, 40)
     struct o_100631b0_v20 *f_28;
+};
+struct o_102960c0_0 {
+    struct o_n9146 a_0[2];
+    uintptr_t f_20;
 };
 struct o_102960c0_v4 {
     XI_PAD(0, 32)
@@ -54379,21 +54427,16 @@ struct o_10297260_2 {
     float f_1c;
     float f_20;
 };
-struct o_n9413 {
-    struct o_n9168 a_0[1];
+struct o_n9472 {
+    struct o_n9224 a_0[1];
     XI_PAD(c, 8)
 };
 struct o_10297a00_11 {
-    struct o_n9413 a_0[1];
+    struct o_n9472 a_0[1];
 };
 struct o_10297a00_v193 {
     uint32_t f_0;
     uint32_t f_4;
-};
-struct o_10298350_0 {
-    uintptr_t f_0;
-    XI_PAD(4, 8)
-    uintptr_t f_c;
 };
 struct o_10298590_0 {
     uint32_t f_0;
@@ -54479,7 +54522,7 @@ struct o_10298d50_1 {
     uintptr_t f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
-    struct o_10003710_v50 *f_24;
+    struct o_10003710_v53 *f_24;
 };
 struct o_10298d50_v7 {
     XI_PAD(0, 12)
@@ -54496,7 +54539,7 @@ struct o_10298d50_v7 {
     XI_PAD(34, 4)
     uintptr_t f_38;
 };
-struct o_10298dc0_v15 {
+struct o_10298dc0_v17 {
     XI_PAD(0, 8)
     uintptr_t f_8;
     uintptr_t f_c;
@@ -54506,7 +54549,17 @@ struct o_10298dc0_v15 {
     uintptr_t f_1c;
     XI_PAD(20, 4)
 };
-struct o_10298dc0_v6 {
+struct o_10298dc0_v67 {
+    XI_PAD(0, 8)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    uintptr_t f_10;
+    uintptr_t f_14;
+    XI_PAD(18, 4)
+    uintptr_t f_1c;
+    uint32_t f_20;
+};
+struct o_10298dc0_v8 {
     XI_PAD(0, 12)
     uintptr_t f_c;
     XI_PAD(10, 4)
@@ -54517,15 +54570,21 @@ struct o_10298dc0_v6 {
     uintptr_t f_24;
     uintptr_t f_28;
 };
-struct o_10298dc0_v65 {
-    XI_PAD(0, 8)
+struct o_10298ec0_v13 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
     uintptr_t f_8;
     uintptr_t f_c;
     uintptr_t f_10;
-    uintptr_t f_14;
-    XI_PAD(18, 4)
-    uintptr_t f_1c;
-    uint32_t f_20;
+    XI_PAD(14, 56)
+    uintptr_t f_4c;
+    uintptr_t f_50;
+    uintptr_t f_54;
+    uintptr_t f_58;
+    uintptr_t f_5c;
+    uintptr_t f_60;
+    uintptr_t f_64;
+    XI_PAD(68, 252)
 };
 struct o_10298fe0_v5 {
     uint32_t f_0;
@@ -54550,14 +54609,14 @@ struct o_102997c0_1 {
     XI_PAD(3c, 4)
     uintptr_t f_40;
     XI_PAD(44, 8)
-    struct o_102997c0_v69 *f_4c;
-    struct o_102997c0_v69 *f_50;
+    struct o_102997c0_v70 *f_4c;
+    struct o_102997c0_v70 *f_50;
     uint32_t f_54;
 };
 struct o_102997c0_v49 {
     XI_PAD(0, 52)
 };
-struct o_102997c0_v69 {
+struct o_102997c0_v70 {
     XI_PAD(0, 24)
     uintptr_t f_18;
 };
@@ -54570,128 +54629,11 @@ struct o_10299930_1 {
     uint32_t f_5c;
     uint32_t f_60;
 };
-struct o_10299c50_7 {
-    uintptr_t f_0;
-    XI_PAD(4, 16)
-    uintptr_t f_14;
-    XI_PAD(18, 24)
-    uintptr_t f_30;
-    uintptr_t f_34;
-    XI_PAD(38, 12)
-    uintptr_t f_44;
-    uintptr_t f_48;
-    XI_PAD(4c, 4)
-    uintptr_t f_50;
-    struct o_10291280_v9 *f_54;
-};
-struct o_10299c50_9 {
-    uintptr_t f_0;
-    XI_PAD(4, 16)
-    uintptr_t f_14;
-    XI_PAD(18, 24)
-    uintptr_t f_30;
-    uintptr_t f_34;
-    XI_PAD(38, 12)
-    uintptr_t f_44;
-    uintptr_t f_48;
-    XI_PAD(4c, 4)
-    uintptr_t f_50;
-};
-struct o_10299c50_v259 {
-    uintptr_t f_0;
-    XI_PAD(4, 16)
-    uintptr_t f_14;
-    XI_PAD(18, 24)
-    uintptr_t f_30;
-    uintptr_t f_34;
-    XI_PAD(38, 12)
-    uintptr_t f_44;
-    uintptr_t f_48;
-};
-struct o_10299c50_v276 {
-    uintptr_t f_0;
-    XI_PAD(4, 16)
-    uintptr_t f_14;
-    XI_PAD(18, 24)
-    uintptr_t f_30;
-    uintptr_t f_34;
-    XI_PAD(38, 12)
-    uintptr_t f_44;
-    uintptr_t f_48;
-    XI_PAD(4c, 4)
-    uintptr_t f_50;
-    struct o_10291280_v9 *f_54;
-};
-struct o_10299c50_v292 {
-    uintptr_t f_0;
-    XI_PAD(4, 16)
-    uintptr_t f_14;
-    XI_PAD(18, 24)
-    uintptr_t f_30;
-    uintptr_t f_34;
-    XI_PAD(38, 12)
-    uintptr_t f_44;
-    uintptr_t f_48;
-    XI_PAD(4c, 4)
-    uintptr_t f_50;
-};
-struct o_10299c50_v335 {
-    uintptr_t f_0;
-    XI_PAD(4, 16)
-    uintptr_t f_14;
-    XI_PAD(18, 24)
-    uintptr_t f_30;
-    uintptr_t f_34;
-    XI_PAD(38, 12)
-    uintptr_t f_44;
-};
-struct o_10299e60_8 {
-    uintptr_t f_0;
-    XI_PAD(4, 16)
-    uintptr_t f_14;
-    XI_PAD(18, 24)
-    uintptr_t f_30;
-    uintptr_t f_34;
-};
-struct o_10299e60_v143 {
-    uintptr_t f_0;
-    XI_PAD(4, 16)
-    uintptr_t f_14;
-    XI_PAD(18, 24)
-    uintptr_t f_30;
-    uintptr_t f_34;
-};
-struct o_10299f00_9 {
-    uintptr_t f_0;
-    XI_PAD(4, 16)
-    uintptr_t f_14;
-    XI_PAD(18, 24)
-    uintptr_t f_30;
-    struct o_n7406 *f_34;
-    XI_PAD(38, 12)
-    uintptr_t f_44;
-    uintptr_t *f_48;
-    XI_PAD(4c, 4)
-    uintptr_t *f_50;
-};
-struct o_10299f00_v158 {
-    uintptr_t f_0;
-    XI_PAD(4, 16)
-    uintptr_t f_14;
-    XI_PAD(18, 24)
-    uintptr_t f_30;
-    struct o_n7406 *f_34;
-    XI_PAD(38, 12)
-    uintptr_t f_44;
-    uintptr_t *f_48;
-    XI_PAD(4c, 4)
-    uintptr_t *f_50;
-};
 struct o_1029a130_0 {
-    struct o_n9168 a_0[3];
-    struct o_n9131 *f_24;
-    struct o_10003710_v50 *f_28;
-    struct o_10003710_v50 *f_2c;
+    struct o_n9224 a_0[3];
+    struct o_n9188 *f_24;
+    struct o_10003710_v53 *f_28;
+    struct o_10003710_v53 *f_2c;
 };
 struct o_1029a250_0 {
     XI_PAD(0, 36)
@@ -54711,21 +54653,7 @@ struct o_1029a300_0 {
     uint32_t f_3c;
 };
 struct o_1029a350_0 {
-    uintptr_t f_0;
-    XI_PAD(4, 24)
-    uintptr_t f_1c;
-    XI_PAD(20, 24)
-    uintptr_t f_38;
-    XI_PAD(3c, 4)
-    uint32_t f_40;
-};
-struct o_1029a3a0_0 {
-    uintptr_t f_0;
-    XI_PAD(4, 24)
-    uintptr_t f_1c;
-    XI_PAD(20, 24)
-    uintptr_t *f_38;
-    uint32_t f_3c;
+    struct o_n9146 a_0[4];
     uint32_t f_40;
 };
 struct o_1029a400_0 {
@@ -54733,45 +54661,22 @@ struct o_1029a400_0 {
     struct o_1027c920_0 *f_1c;
 };
 struct o_1029a440_0 {
-    uintptr_t f_0;
-    XI_PAD(4, 24)
-    struct o_n7598 *f_1c;
+    struct o_n9146 a_0[1];
+    XI_PAD(10, 12)
+    struct o_n7645 *f_1c;
 };
 struct o_1029a440_v4 {
-    uintptr_t f_0;
-    XI_PAD(4, 24)
-    uintptr_t f_1c;
+    struct o_n9146 a_0[2];
     uint32_t f_20;
     XI_PAD(24, 4)
     uint32_t f_28;
 };
 struct o_1029a710_0 {
-    struct o_n9168 a_0[2];
+    struct o_n9224 a_0[2];
     XI_PAD(18, 4)
     struct o_10001cc0_1 *f_1c;
     XI_PAD(20, 28)
     uint32_t f_3c;
-};
-struct o_1029abf0_2 {
-    uintptr_t f_0;
-    XI_PAD(4, 24)
-    struct o_n7598 *f_1c;
-    XI_PAD(20, 24)
-    uintptr_t *f_38;
-    XI_PAD(3c, 8)
-};
-struct o_1029abf0_v291 {
-    XI_PAD(0, 48)
-    uintptr_t f_30;
-    XI_PAD(34, 4)
-    uintptr_t f_38;
-    uint32_t f_3c;
-    XI_PAD(40, 16)
-    uintptr_t f_50;
-    XI_PAD(54, 4)
-    uint32_t f_58;
-    XI_PAD(5c, 64)
-    uintptr_t f_9c;
 };
 struct o_1029b140_0 {
     uint32_t f_0;
@@ -54823,9 +54728,18 @@ struct o_1029b960_1 {
     struct o_100030c0_v5 **a_8[8];
 };
 struct o_1029d140_2 {
-    XI_PAD(0, 72)
+    XI_PAD(0, 64)
+    uintptr_t f_40;
+    XI_PAD(44, 4)
     uintptr_t f_48;
     XI_PAD(4c, 88)
+};
+struct o_n9376 {
+    uint32_t *f_0;
+    XI_PAD(4, 8)
+};
+struct o_102a1d80_0 {
+    struct o_n9376 a_0[1];
 };
 struct o_102a1fc0_2 {
     XI_PAD(0, 20)
@@ -54853,87 +54767,10 @@ struct o_102a21b0_1 {
     XI_PAD(0, 4)
     uint32_t f_4;
     XI_PAD(8, 32)
-    struct o_n9136 *f_28;
+    struct o_n9193 *f_28;
 };
 struct o_102a21b0_v6 {
     XI_PAD(0, 144)
-};
-struct o_102a2450_1 {
-    XI_PAD(0, 36)
-    struct o_n7450 *f_24;
-    XI_PAD(28, 24)
-    struct o_n9137 *f_40;
-    XI_PAD(44, 4)
-    struct o_n9138 *f_48;
-};
-struct o_102a2450_12 {
-    uintptr_t a_0[4];
-};
-struct o_102a2450_7 {
-    XI_PAD(0, 52)
-    struct o_100722c0_v239 *f_34;
-    XI_PAD(38, 16)
-    uintptr_t f_48;
-    XI_PAD(4c, 12)
-    uintptr_t f_58;
-};
-struct o_102a2450_8 {
-    uintptr_t f_0;
-    XI_PAD(4, 4)
-    uint32_t *f_8;
-};
-struct o_102a2450_9 {
-    struct o_102a2450_7 *f_0;
-    XI_PAD(4, 8)
-    struct o_102a2450_7 *f_c;
-    XI_PAD(10, 4)
-    uintptr_t f_14;
-    XI_PAD(18, 120)
-};
-struct o_102a2450_v152 {
-    uintptr_t f_0;
-    uint32_t f_4;
-};
-struct o_102a2450_v156 {
-    uintptr_t f_0;
-    uint32_t f_4;
-    uint32_t *f_8;
-};
-struct o_102a2450_v175 {
-    uintptr_t f_0;
-    XI_PAD(4, 8)
-    struct o_102a2450_7 *f_c;
-};
-struct o_102a2450_v178 {
-    XI_PAD(0, 52)
-    uintptr_t f_34;
-    XI_PAD(38, 12)
-    uint32_t f_44;
-};
-struct o_102a2450_v194 {
-    uintptr_t f_0;
-    XI_PAD(4, 8)
-    uintptr_t f_c;
-    XI_PAD(10, 4)
-    uintptr_t f_14;
-};
-struct o_102a2450_v232 {
-    uintptr_t f_0;
-    XI_PAD(4, 8)
-    uintptr_t f_c;
-    XI_PAD(10, 4)
-    uintptr_t f_14;
-    XI_PAD(18, 5)
-    uint8_t f_1d;
-};
-struct o_102a2450_v270 {
-    uintptr_t f_0;
-    XI_PAD(4, 8)
-    uintptr_t f_c;
-    XI_PAD(10, 4)
-    uintptr_t f_14;
-    XI_PAD(18, 116)
-    uint32_t f_8c;
 };
 struct o_102a2a70_2 {
     XI_PAD(0, 24)
@@ -54951,38 +54788,38 @@ struct o_102a2b30_1 {
     uint32_t f_18;
     uint32_t f_1c;
     XI_PAD(20, 4)
-    struct o_n7450 *f_24;
+    struct o_n7482 *f_24;
     XI_PAD(28, 24)
-    struct o_n7448 *f_40;
+    struct o_n7480 *f_40;
 };
 struct o_102a2b30_5 {
     XI_PAD(0, 24)
-    struct o_102a2b30_v147 *f_18;
+    struct o_102a2b30_v153 *f_18;
 };
 struct o_102a2b30_7 {
     XI_PAD(0, 4)
     uint32_t f_4;
     XI_PAD(8, 16)
-    struct o_102a2b30_v13 *f_18;
+    struct o_102a2b30_v16 *f_18;
 };
 struct o_102a2b30_t3 {
     XI_PAD(0, 32)
     void *f_20;
 };
-struct o_102a2b30_v107 {
+struct o_102a2b30_v112 {
     XI_PAD(0, 24)
-    struct o_102a2b30_v147 *f_18;
+    struct o_102a2b30_v153 *f_18;
 };
-struct o_102a2b30_v13 {
+struct o_102a2b30_v153 {
+    XI_PAD(0, 52)
+    void *f_34;
+};
+struct o_102a2b30_v16 {
     uint32_t f_0;
     XI_PAD(4, 48)
     void *f_34;
 };
-struct o_102a2b30_v147 {
-    XI_PAD(0, 52)
-    void *f_34;
-};
-struct o_102a2b30_v37 {
+struct o_102a2b30_v40 {
     XI_PAD(0, 32)
     uintptr_t f_20;
 };
@@ -55047,17 +54884,17 @@ struct o_102a3860_0 {
 };
 struct o_102a3930_10 {
     XI_PAD(0, 32)
-    struct x_YkAlbum **f_20;
+    struct o_10294aa0_v254 **f_20;
 };
 struct o_102a3930_13 {
     XI_PAD(0, 28)
     uint32_t f_1c;
-    struct x_YkAlbum **f_20;
+    struct o_10294aa0_v254 **f_20;
 };
-struct o_102a3930_v475 {
+struct o_102a3930_v484 {
     XI_PAD(0, 28)
     uint32_t f_1c;
-    struct x_YkAlbum **f_20;
+    struct o_10294aa0_v254 **f_20;
 };
 struct o_102a3af0_0 {
     XI_PAD(0, 32)
@@ -55066,7 +54903,7 @@ struct o_102a3af0_0 {
 struct o_102a3b00_0 {
     XI_PAD(0, 28)
     uint32_t f_1c;
-    struct o_10003710_v50 *f_20;
+    struct o_10003710_v53 *f_20;
 };
 struct o_102a3b30_1 {
     XI_PAD(0, 28)
@@ -55075,7 +54912,7 @@ struct o_102a3b30_1 {
 };
 struct o_102a3c50_2 {
     XI_PAD(0, 32)
-    struct o_10003710_v50 *f_20;
+    struct o_10003710_v53 *f_20;
 };
 struct o_102a3d10_1 {
     XI_PAD(0, 28)
@@ -55101,28 +54938,17 @@ struct o_102a3f10_2 {
     uint32_t f_24;
     uint8_t f_28;
     XI_PAD(29, 3)
-    struct o_102a3f10_v339 *f_2c;
+    struct o_102a3f10_v348 *f_2c;
 };
-struct o_102a3f10_v339 {
+struct o_102a3f10_v348 {
     XI_PAD(0, 60)
-    struct o_n9150 *f_3c;
-};
-struct o_102a4010_v3 {
-    uint8_t f_0;
-    XI_PAD(1, 47)
-};
-struct o_102a4040_0 {
-    uint32_t f_0;
-    XI_PAD(4, 32)
-    uint32_t f_24;
-    XI_PAD(28, 4)
-    uint32_t f_2c;
+    struct o_n9202 *f_3c;
 };
 struct o_102a4070_3 {
-    struct o_n9423 a_0[1];
+    struct o_n9481 a_0[1];
 };
 struct o_102a4070_v26 {
-    struct o_n9423 a_0[1];
+    struct o_n9481 a_0[1];
 };
 struct o_102a42d0_0 {
     XI_PAD(0, 28)
@@ -55131,13 +54957,13 @@ struct o_102a42d0_0 {
     uint32_t f_24;
     uint8_t f_28;
     XI_PAD(29, 3)
-    struct o_n9151 *f_2c;
+    struct o_n9204 *f_2c;
 };
 struct o_102a45b0_0 {
     XI_PAD(0, 36)
     uint32_t f_24;
     XI_PAD(28, 4)
-    struct o_n9152 *f_2c;
+    struct o_n9205 *f_2c;
 };
 struct o_102a4800_0 {
     XI_PAD(0, 28)
@@ -55164,7 +54990,7 @@ struct o_102a4bd0_0 {
     float f_38;
     float f_3c;
     XI_PAD(40, 36)
-    struct o_n8223 *f_64;
+    struct o_n8285 *f_64;
     XI_PAD(68, 8)
     unsigned char p_70[4];
 };
@@ -55174,13 +55000,17 @@ struct o_102a5080_0 {
     XI_PAD(58, 12)
     uintptr_t f_64;
 };
+struct o_102a5080_v4 {
+    uint8_t f_0;
+    XI_PAD(1, 47)
+};
 struct o_102a5080_v5 {
     float f_0;
     XI_PAD(4, 44)
 };
 struct o_102a50c0_v3 {
     XI_PAD(0, 100)
-    struct o_10003710_v50 *f_64;
+    struct o_10003710_v53 *f_64;
 };
 struct o_102a50f0_0 {
     XI_PAD(0, 56)
@@ -55190,7 +55020,7 @@ struct o_102a50f0_0 {
 struct o_102a5110_0 {
     XI_PAD(0, 64)
     unsigned char p_40[36];
-    struct o_10003710_v50 *f_64;
+    struct o_10003710_v53 *f_64;
 };
 struct o_102a5150_1 {
     XI_PAD(0, 64)
@@ -55209,7 +55039,7 @@ struct o_102a5e20_10 {
     XI_PAD(4, 256)
     struct o_102a5e20_10 *f_104;
 };
-struct o_102a5e20_v144 {
+struct o_102a5e20_v149 {
     uintptr_t f_0;
     XI_PAD(4, 256)
     struct o_102a5e20_10 *f_104;
@@ -55224,7 +55054,7 @@ struct o_102a5f30_0 {
     XI_PAD(4, 256)
     uintptr_t f_104;
 };
-struct o_102a5f90_v41 {
+struct o_102a5f90_v42 {
     uintptr_t f_0;
     XI_PAD(4, 256)
     uintptr_t f_104;
@@ -55259,11 +55089,6 @@ struct o_102a61a0_2 {
     uint8_t f_8;
     XI_PAD(9, 7)
     unsigned char p_10[4];
-};
-struct o_102a6330_0 {
-    uintptr_t f_0;
-    XI_PAD(4, 12)
-    uintptr_t f_10;
 };
 struct o_102a8010_5 {
     uintptr_t f_0;
@@ -55311,7 +55136,7 @@ struct o_102a8960_1 {
     uintptr_t f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
-    struct o_10003710_v50 *f_24;
+    struct o_10003710_v53 *f_24;
 };
 struct o_102a8b00_v3 {
     uint8_t f_0;
@@ -55344,17 +55169,32 @@ struct o_102a9600_1 {
     uintptr_t f_0;
     XI_PAD(4, 20)
 };
+struct o_n9374 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    uintptr_t f_10;
+    uintptr_t f_14;
+};
 struct o_102a9600_v15 {
-    struct o_n9370 a_0[1];
+    struct o_n9146 a_0[1];
     XI_PAD(10, 4)
-    struct o_n9381 a_14[1];
+    struct o_n9374 a_14[1];
 };
 struct o_102a9910_2 {
     XI_PAD(0, 20)
     uint32_t f_14;
     uint32_t a_18[12];
     uint8_t a_48[12];
-    struct o_10003710_v50 *a_54[1];
+    struct o_10003710_v53 *a_54[1];
+};
+struct o_102a99a0_0 {
+    struct o_n9146 a_0[1];
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    uint32_t a_18[15];
+    uint32_t a_54[1];
 };
 struct o_102a9a10_0 {
     XI_PAD(0, 24)
@@ -55365,30 +55205,25 @@ struct o_102a9a70_0 {
     XI_PAD(0, 84)
     uint32_t a_54[1];
 };
-struct o_102a9f90_0 {
-    XI_PAD(0, 20)
-    uint32_t f_14;
-    XI_PAD(18, 68)
-    struct o_100ff920_3 *f_5c;
-};
-struct o_102a9f90_2 {
-    struct o_n9370 a_0[1];
+struct o_102a9f10_7 {
+    struct o_n9146 a_0[1];
     XI_PAD(10, 4)
-    struct o_n9381 a_14[5];
-    XI_PAD(50, 8)
+    uintptr_t f_14;
+    XI_PAD(18, 64)
+    uint32_t f_58;
+};
+struct o_102a9f50_0 {
+    struct o_n9146 a_0[1];
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 76)
+    uint32_t f_64;
 };
 struct o_102a9fd0_0 {
-    uintptr_t f_0;
-    XI_PAD(4, 16)
+    struct o_n9146 a_0[1];
+    XI_PAD(10, 4)
     uintptr_t f_14;
-    uint32_t a_18[6];
-    uintptr_t f_30;
-    uintptr_t f_34;
-    XI_PAD(38, 12)
-    uintptr_t f_44;
-    uintptr_t f_48;
-    XI_PAD(4c, 4)
-    uintptr_t f_50;
+    uint32_t a_18[15];
     uintptr_t a_54[1];
 };
 struct o_102aa0c0_0 {
@@ -55461,6 +55296,9 @@ struct o_102aa440_2 {
     uint32_t f_54;
     uint32_t f_58;
 };
+struct o_102aa620_v15 {
+    struct o_10024410_9 a_0[1];
+};
 struct o_102acba0_0 {
     uint32_t f_0;
     XI_PAD(4, 4)
@@ -55478,15 +55316,6 @@ struct o_102acba0_0 {
 struct o_102acc50_1 {
     XI_PAD(0, 52)
     struct o_102aa440_13 *f_34;
-};
-struct o_102acf40_v3 {
-    XI_PAD(0, 8)
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    XI_PAD(14, 24)
-    uintptr_t f_2c;
-    uintptr_t f_30;
 };
 struct o_102ad010_0 {
     XI_PAD(0, 52)
@@ -55525,40 +55354,33 @@ struct o_102ad2e0_v216 {
     struct o_10003710_t3 *f_5c;
 };
 struct o_102ad2e0_v290 {
-    struct o_n9336 a_0[1];
+    struct o_n9394 a_0[1];
 };
-struct o_102ad970_3 {
-    uintptr_t f_0;
-    XI_PAD(4, 16)
-    uintptr_t f_14;
-    XI_PAD(18, 24)
-    uintptr_t f_30;
-    uintptr_t f_34;
-    XI_PAD(38, 12)
-    uintptr_t f_44;
-    uintptr_t *f_48;
-    XI_PAD(4c, 4)
-    uintptr_t *f_50;
+struct o_102ad9b0_1 {
+    struct o_n9374 a_0[1];
 };
 struct o_102ad9b0_2 {
-    uintptr_t f_0;
-    XI_PAD(4, 16)
-    uintptr_t f_14;
-    XI_PAD(18, 24)
+    struct o_n9146 a_0[1];
+    XI_PAD(10, 4)
+    struct o_n9374 a_14[2];
+    XI_PAD(2c, 4)
     uintptr_t f_30;
-    struct o_n7406 *f_34;
+    struct o_n7436 *f_34;
     XI_PAD(38, 12)
     uintptr_t f_44;
-    uintptr_t *f_48;
-    uint32_t f_4c;
+    struct o_102ad9b0_1 *f_48;
+    uintptr_t f_4c;
     uintptr_t *f_50;
+};
+struct o_102ad9b0_v49 {
+    struct o_n9374 a_0[1];
 };
 struct o_102adc30_2 {
     XI_PAD(0, 52)
     struct x_FsWordEntry *f_34;
     XI_PAD(38, 12)
     uint32_t f_44;
-    struct o_10003710_v50 *f_48;
+    struct o_10003710_v53 *f_48;
 };
 struct o_102adcc0_2 {
     XI_PAD(0, 52)
@@ -55571,7 +55393,7 @@ struct o_102aeb00_0 {
     XI_PAD(0, 52)
     struct o_10049520_v4 *f_34;
 };
-struct o_n9443 {
+struct o_n9501 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -55580,10 +55402,10 @@ struct o_102aeb60_5 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    struct o_n9443 a_c[1];
+    struct o_n9501 a_c[1];
 };
 struct o_102aeca0_0 {
-    struct o_n8227 *f_0;
+    struct o_n8289 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     union {
@@ -55622,19 +55444,21 @@ struct o_102aef20_0 {
     uint8_t f_34;
 };
 struct o_102af190_2 {
-    uint32_t f_0;
-    XI_PAD(4, 4)
+    uintptr_t f_0;
+    uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
     uintptr_t f_10;
-    uint32_t f_14;
-    uint32_t f_18;
-    uint32_t f_1c;
-    uint32_t f_20;
-    uint32_t f_24;
-    XI_PAD(28, 12)
-    uint32_t f_34;
-    uint32_t f_38;
+    uintptr_t f_14;
+    uintptr_t f_18;
+    uintptr_t f_1c;
+    uintptr_t f_20;
+    uintptr_t f_24;
+    uintptr_t f_28;
+    uintptr_t f_2c;
+    uintptr_t f_30;
+    uintptr_t f_34;
+    uintptr_t f_38;
 };
 struct o_102af1e0_0 {
     XI_PAD(0, 20)
@@ -55647,43 +55471,23 @@ struct o_102af1e0_0 {
     uint32_t f_34;
     uint32_t f_38;
 };
-struct o_102af590_0 {
-    uint32_t f_0;
-    XI_PAD(4, 4)
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uint8_t f_14;
-    XI_PAD(15, 3)
-    uintptr_t f_18;
-    unsigned char p_1c[8];
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    XI_PAD(30, 40)
-    uint32_t f_58;
-    unsigned char p_5c[64];
-    uint32_t f_9c;
-};
 struct o_102af780_0 {
     XI_PAD(0, 56)
     struct o_101e28b0_0 *f_38;
     XI_PAD(3c, 20)
-    uint32_t f_50;
+    uintptr_t f_50;
 };
 struct o_102b2340_1 {
     uintptr_t f_0;
     XI_PAD(4, 44)
-    struct o_10003710_v50 *f_30;
+    struct o_10003710_v53 *f_30;
     XI_PAD(34, 4)
-    struct o_10003710_v50 *f_38;
+    struct o_10003710_v53 *f_38;
     XI_PAD(3c, 24)
 };
 struct o_102b29a0_3 {
-    uintptr_t f_0;
-    XI_PAD(4, 24)
-    uintptr_t f_1c;
-    XI_PAD(20, 24)
+    struct o_n9146 a_0[3];
+    XI_PAD(30, 8)
     uintptr_t *f_38;
     XI_PAD(3c, 8)
 };
@@ -55710,8 +55514,13 @@ struct o_102b2b40_2 {
     uintptr_t f_40;
     XI_PAD(44, 8)
     uint32_t f_4c;
-    unsigned char p_50[160];
+    struct o_10003710_v53 *f_50;
+    XI_PAD(54, 156)
     struct o_1006d9c0_10 *a_f0[1];
+};
+struct o_102b2b40_9 {
+    struct o_10003710_v53 *f_0;
+    XI_PAD(4, 8)
 };
 struct o_102b2bf0_v13 {
     XI_PAD(0, 8)
@@ -55744,17 +55553,17 @@ struct o_102b32e0_0 {
     uint32_t f_64;
     uint32_t f_68;
 };
-struct o_n9167 {
+struct o_n9223 {
     float f_0;
     float f_4;
     float f_8;
     float f_c;
 };
 struct o_102b32e0_v2 {
-    struct o_n9167 a_0[1];
+    struct o_n9223 a_0[1];
 };
 struct o_102b32e0_v5 {
-    struct o_n9168 a_0[1];
+    struct o_n9224 a_0[1];
     XI_PAD(c, 4)
 };
 struct o_102b3340_1 {
@@ -55763,9 +55572,9 @@ struct o_102b3340_1 {
 };
 struct o_102b3690_9 {
     XI_PAD(0, 52)
-    struct o_102b3690_v78 *f_34;
+    struct o_102b3690_v81 *f_34;
 };
-struct o_102b3690_v111 {
+struct o_102b3690_v114 {
     XI_PAD(0, 20)
     uintptr_t f_14;
     XI_PAD(18, 60)
@@ -55773,7 +55582,7 @@ struct o_102b3690_v111 {
     uint32_t f_58;
     struct o_102b32e0_v5 *f_5c;
 };
-struct o_102b3690_v78 {
+struct o_102b3690_v81 {
     XI_PAD(0, 20)
     struct o_102b32e0_v5 *f_14;
     XI_PAD(18, 60)
@@ -55782,7 +55591,7 @@ struct o_102b3690_v78 {
     struct o_102b32e0_v5 *f_5c;
     XI_PAD(60, 4)
 };
-struct o_102b3690_v81 {
+struct o_102b3690_v84 {
     XI_PAD(0, 20)
     uintptr_t f_14;
     XI_PAD(18, 12)
@@ -55790,7 +55599,7 @@ struct o_102b3690_v81 {
     XI_PAD(28, 44)
     struct o_102b32e0_v2 *f_54;
 };
-struct o_102b3690_v95 {
+struct o_102b3690_v98 {
     XI_PAD(0, 20)
     uintptr_t f_14;
     XI_PAD(18, 60)
@@ -55809,34 +55618,26 @@ struct o_102b3790_8 {
     XI_PAD(18, 60)
     struct o_102b32e0_v2 *f_54;
 };
-struct o_102b3790_v57 {
+struct o_102b3790_v60 {
     XI_PAD(0, 20)
     uintptr_t f_14;
     XI_PAD(18, 60)
     struct o_102b32e0_v2 *f_54;
 };
-struct o_102b3840_1 {
-    uintptr_t f_0;
-    uint32_t f_4;
-    struct o_n9167 a_8[36];
-    XI_PAD(248, 12)
-    struct o_n9168 a_254[50];
-    XI_PAD(4ac, 4)
-};
 struct o_102b3a00_0 {
     XI_PAD(0, 36)
-    struct o_10003710_v50 *f_24;
+    struct o_10003710_v53 *f_24;
 };
 struct o_102b3a30_0 {
     XI_PAD(0, 36)
-    struct o_10003710_v50 *f_24;
+    struct o_10003710_v53 *f_24;
 };
 struct o_102b3a30_1 {
     XI_PAD(0, 20)
     uint32_t f_14;
     XI_PAD(18, 8)
     uint32_t f_20;
-    struct o_10003710_v50 *f_24;
+    struct o_10003710_v53 *f_24;
 };
 struct o_102b3a30_3 {
     XI_PAD(0, 36)
@@ -55962,18 +55763,10 @@ struct o_102b5880_1 {
 };
 struct o_102b5880_10 {
     uint8_t *f_0;
-    struct o_n7397 *f_4;
+    struct o_n7424 *f_4;
     XI_PAD(8, 4)
-    struct o_n7396 *f_c;
+    struct o_n7423 *f_c;
     XI_PAD(10, 36)
-};
-struct o_102b5930_1 {
-    XI_PAD(0, 20)
-    uintptr_t f_14;
-    XI_PAD(18, 28)
-    uintptr_t f_34;
-    XI_PAD(38, 20)
-    uintptr_t f_4c;
 };
 struct o_102b62c0_11 {
     XI_PAD(0, 20)
@@ -55996,31 +55789,20 @@ struct o_102b62c0_9 {
     XI_PAD(8, 4)
     uintptr_t f_c;
 };
-struct o_102b62c0_v95 {
+struct o_102b62c0_v97 {
     XI_PAD(0, 52)
     uintptr_t f_34;
     XI_PAD(38, 16)
     uintptr_t f_48;
     uint32_t f_4c;
 };
-struct o_102b62c0_v97 {
+struct o_102b62c0_v99 {
     XI_PAD(0, 52)
     uintptr_t f_34;
     XI_PAD(38, 12)
     uint32_t f_44;
 };
-struct o_102b63b0_2 {
-    XI_PAD(0, 20)
-    uintptr_t f_14;
-    XI_PAD(18, 28)
-    uintptr_t f_34;
-    XI_PAD(38, 12)
-    uintptr_t f_44;
-    uintptr_t f_48;
-    struct o_10003710_v50 *f_4c;
-    XI_PAD(50, 4)
-};
-struct o_102b6890_v62 {
+struct o_102b6890_v65 {
     XI_PAD(0, 1)
 };
 struct o_102b6cd0_v3 {
@@ -56085,10 +55867,10 @@ struct o_102b7270_1 {
     uintptr_t f_44;
 };
 struct o_102b7270_v4 {
-    struct o_n9370 a_0[1];
+    struct o_n9146 a_0[1];
     XI_PAD(10, 4)
-    struct o_n9381 a_14[5];
-    XI_PAD(50, 8)
+    uintptr_t f_14;
+    XI_PAD(18, 64)
 };
 struct o_102b72c0_0 {
     XI_PAD(0, 8)
@@ -56141,16 +55923,16 @@ struct o_102b78f0_0 {
 struct o_102b7920_3 {
     uintptr_t f_0;
     uint32_t f_4;
-    struct o_n9167 a_8[36];
+    struct o_n9223 a_8[36];
     XI_PAD(248, 12)
-    struct o_n9168 a_254[1];
+    struct o_n9224 a_254[1];
 };
-struct o_102b7920_v51 {
+struct o_102b7920_v52 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n9167 a_8[36];
+    struct o_n9223 a_8[36];
     XI_PAD(248, 12)
-    struct o_n9168 a_254[1];
+    struct o_n9224 a_254[1];
 };
 struct o_102b9310_0 {
     XI_PAD(0, 8)
@@ -56195,47 +55977,31 @@ struct o_102ba9b0_v0 {
     struct o_1010d350_v33 *f_8;
 };
 struct o_102bc450_0 {
-    struct o_n8247 *f_0;
+    struct o_n8308 *f_0;
     uint32_t f_4;
 };
 struct o_102bc560_2 {
-    struct o_n8247 *f_0;
+    struct o_n8308 *f_0;
     XI_PAD(4, 4)
 };
 struct o_102bc7c0_0 {
     uint32_t *f_0;
     uint32_t f_4;
 };
+struct o_n9396 {
+    uint32_t f_0;
+    void *f_4;
+    XI_PAD(8, 16)
+};
+struct o_102bca45_v45 {
+    struct o_n9396 a_0[1];
+    XI_PAD(10, 12)
+};
 struct o_102bcc09_0 {
     XI_PAD(0, 64)
     uint32_t f_40;
     uint32_t f_44;
     uint32_t f_48;
-};
-struct o_102bd4d1_1 {
-    uintptr_t f_0;
-    XI_PAD(4, 48)
-    uintptr_t f_34;
-    uintptr_t f_38;
-    XI_PAD(3c, 44)
-    uintptr_t f_68;
-    uint8_t f_6c;
-    XI_PAD(6d, 3)
-    uintptr_t f_70;
-    XI_PAD(74, 92)
-    uintptr_t f_d0;
-    XI_PAD(d4, 8)
-    uintptr_t f_dc;
-    XI_PAD(e0, 8)
-    uintptr_t f_e8;
-    XI_PAD(ec, 328)
-    uintptr_t f_234;
-    XI_PAD(238, 24)
-    uintptr_t f_250;
-};
-struct o_102bd4d1_2 {
-    XI_PAD(0, 252)
-    uintptr_t f_fc;
 };
 struct o_102bd998_4 {
     uintptr_t f_0;
@@ -56244,7 +56010,7 @@ struct o_102bd998_4 {
     uintptr_t f_38;
     XI_PAD(3c, 44)
     uintptr_t f_68;
-    XI_PAD(6c, 4)
+    uintptr_t f_6c;
     uintptr_t f_70;
     XI_PAD(74, 88)
     uint32_t f_cc;
@@ -56257,18 +56023,6 @@ struct o_102bd998_4 {
     uintptr_t f_234;
     XI_PAD(238, 24)
     uintptr_t f_250;
-};
-struct o_102be224_1 {
-    uintptr_t f_0;
-    XI_PAD(4, 48)
-    uintptr_t f_34;
-    uintptr_t f_38;
-    XI_PAD(3c, 44)
-    uintptr_t f_68;
-    union {
-        uint32_t f_6c_4;
-        struct { char over_6d_1[1]; uint8_t f_6d_1; };
-    };
 };
 struct o_102be319_0 {
     XI_PAD(0, 113)
@@ -56522,10 +56276,6 @@ struct o_102c302d_2 {
     uint32_t f_bc;
     uint32_t f_c0;
 };
-struct o_102c30ea_0 {
-    XI_PAD(0, 112)
-    uint32_t f_70;
-};
 struct o_102c30f3_0 {
     XI_PAD(0, 112)
     uint32_t f_70;
@@ -56552,7 +56302,7 @@ struct o_102c3149_0 {
     uintptr_t f_38;
     XI_PAD(3c, 44)
     uintptr_t f_68;
-    XI_PAD(6c, 4)
+    uintptr_t f_6c;
     uintptr_t f_70;
     XI_PAD(74, 92)
     uintptr_t f_d0;
@@ -56662,7 +56412,8 @@ struct o_102c3521_0 {
     uintptr_t f_38;
     XI_PAD(3c, 44)
     uintptr_t f_68;
-    XI_PAD(6c, 192)
+    uintptr_t f_6c;
+    XI_PAD(70, 188)
     uint8_t f_12c;
 };
 struct o_102c3647_0 {
@@ -56672,7 +56423,8 @@ struct o_102c3647_0 {
     uintptr_t f_38;
     XI_PAD(3c, 44)
     uintptr_t f_68;
-    XI_PAD(6c, 8)
+    uintptr_t f_6c;
+    XI_PAD(70, 4)
     uintptr_t f_74;
     uintptr_t f_78;
     XI_PAD(7c, 4)
@@ -56688,6 +56440,11 @@ struct o_102c3647_0 {
     XI_PAD(e8, 36)
     uintptr_t f_10c;
     uintptr_t f_110;
+};
+struct o_102c369e_7 {
+    XI_PAD(0, 580)
+    uint32_t f_244;
+    uint32_t f_248;
 };
 struct o_102c36dc_2 {
     XI_PAD(0, 144)
@@ -56713,21 +56470,12 @@ struct o_102c36dc_2 {
     XI_PAD(248, 4)
     uint32_t f_24c;
 };
-struct o_n9338 {
-    uint32_t f_0;
-    void *f_4;
-    XI_PAD(8, 16)
-};
-struct o_102c36dc_4 {
-    struct o_n9338 a_0[1];
-    XI_PAD(10, 12)
-};
 struct o_102c36dc_9 {
     uintptr_t f_0;
     XI_PAD(4, 12)
     uintptr_t f_10;
     XI_PAD(14, 36)
-    struct o_n7369 *f_38;
+    struct o_n7397 *f_38;
     XI_PAD(3c, 16)
     void *f_4c;
     XI_PAD(50, 44)
@@ -56735,10 +56483,10 @@ struct o_102c36dc_9 {
     XI_PAD(80, 48)
     uint32_t *f_b0;
     XI_PAD(b4, 8)
-    struct o_n7367 *f_bc;
+    struct o_n7395 *f_bc;
     uintptr_t f_c0;
     XI_PAD(c4, 16)
-    struct o_n7368 *f_d4;
+    struct o_n7396 *f_d4;
     uintptr_t f_d8;
     XI_PAD(dc, 28)
     uint32_t *f_f8;
@@ -56750,7 +56498,7 @@ struct o_102c3756_1 {
     uintptr_t f_38;
     XI_PAD(3c, 44)
     uintptr_t f_68;
-    XI_PAD(6c, 3)
+    uintptr_t f_6c;
 };
 struct o_102c3756_2 {
     XI_PAD(0, 184)
@@ -56763,7 +56511,8 @@ struct o_102c3bfa_0 {
     uintptr_t f_38;
     XI_PAD(3c, 44)
     uintptr_t f_68;
-    XI_PAD(6c, 436)
+    uintptr_t f_6c;
+    XI_PAD(70, 432)
     uint32_t f_220;
     uint32_t f_224;
 };
@@ -56772,7 +56521,8 @@ struct o_102c3bfa_v15 {
     uint8_t f_4;
 };
 struct o_102c3c60_0 {
-    XI_PAD(0, 569)
+    struct o_n9396 a_0[35];
+    XI_PAD(230, 9)
     uint8_t f_239;
     XI_PAD(23a, 2)
     uint32_t f_23c;
@@ -56787,7 +56537,7 @@ struct o_102c3ca5_2 {
     uint32_t f_54;
     XI_PAD(58, 16)
     uintptr_t f_68;
-    XI_PAD(6c, 4)
+    uintptr_t f_6c;
 };
 struct o_102c3cd4_0 {
     uintptr_t f_0;
@@ -56825,7 +56575,7 @@ struct o_102c3d20_v6 {
 };
 struct o_102c3e87_0 {
     XI_PAD(0, 28)
-    struct o_n7435 *f_1c;
+    struct o_n7465 *f_1c;
     uintptr_t f_20;
     uintptr_t f_24;
     XI_PAD(28, 4)
@@ -56846,29 +56596,6 @@ struct o_102c41ff_v6 {
     uint32_t f_10;
     struct o_10061380_7 *f_14;
 };
-struct o_102c43fc_2 {
-    uintptr_t f_0;
-    XI_PAD(4, 48)
-    uintptr_t f_34;
-    uintptr_t f_38;
-    XI_PAD(3c, 44)
-    uintptr_t f_68;
-    XI_PAD(6c, 2)
-    uint8_t f_6e;
-    XI_PAD(6f, 473)
-    uint32_t f_248;
-};
-struct o_102c4450_0 {
-    uintptr_t f_0;
-    XI_PAD(4, 48)
-    uintptr_t f_34;
-    uintptr_t f_38;
-    XI_PAD(3c, 44)
-    uintptr_t f_68;
-    XI_PAD(6c, 2)
-    uint8_t f_6e;
-    XI_PAD(6f, 1)
-};
 struct o_102c447c_1 {
     XI_PAD(0, 588)
     uint32_t f_24c;
@@ -56886,7 +56613,8 @@ struct o_102c4595_0 {
     uintptr_t f_38;
     XI_PAD(3c, 44)
     uintptr_t f_68;
-    XI_PAD(6c, 8)
+    uintptr_t f_6c;
+    XI_PAD(70, 4)
     uintptr_t f_74;
     uintptr_t f_78;
     XI_PAD(7c, 4)
@@ -56913,7 +56641,8 @@ struct o_102c4c1a_2 {
     uintptr_t f_38;
     XI_PAD(3c, 44)
     uintptr_t f_68;
-    XI_PAD(6c, 8)
+    uintptr_t f_6c;
+    XI_PAD(70, 4)
     uintptr_t f_74;
     uintptr_t f_78;
     XI_PAD(7c, 4)
@@ -57043,7 +56772,8 @@ struct o_102c80a9_8 {
     uintptr_t f_38;
     XI_PAD(3c, 44)
     uintptr_t f_68;
-    XI_PAD(6c, 452)
+    uintptr_t f_6c;
+    XI_PAD(70, 448)
     union {
         uint32_t f_230_4;
         uint8_t f_230_1;
@@ -57109,7 +56839,8 @@ struct o_102c845a_3 {
     uintptr_t f_38;
     XI_PAD(3c, 44)
     uintptr_t f_68;
-    XI_PAD(6c, 168)
+    uintptr_t f_6c;
+    XI_PAD(70, 164)
     uintptr_t f_114;
     uint16_t f_118;
 };
@@ -57121,7 +56852,7 @@ struct o_102c845a_4 {
     uintptr_t f_10;
     uint16_t f_14;
     XI_PAD(16, 34)
-    struct o_n7369 *f_38;
+    struct o_n7397 *f_38;
     XI_PAD(3c, 16)
     void *f_4c;
     XI_PAD(50, 44)
@@ -57131,10 +56862,10 @@ struct o_102c845a_4 {
     XI_PAD(b4, 5)
     uint8_t f_b9;
     XI_PAD(ba, 2)
-    struct o_n7367 *f_bc;
+    struct o_n7395 *f_bc;
     uintptr_t f_c0;
     XI_PAD(c4, 16)
-    struct o_n7368 *f_d4;
+    struct o_n7396 *f_d4;
     uintptr_t f_d8;
     XI_PAD(dc, 28)
     uint32_t *f_f8;
@@ -57157,7 +56888,7 @@ struct o_102c868d_4 {
     void *f_38;
     XI_PAD(3c, 44)
     uintptr_t f_68;
-    XI_PAD(6c, 4)
+    uintptr_t f_6c;
 };
 struct o_102c886d_1 {
     uintptr_t f_0;
@@ -57175,7 +56906,7 @@ struct o_102c886d_2 {
 };
 struct o_102c8b4d_3 {
     XI_PAD(0, 188)
-    struct o_n9190 *f_bc;
+    struct o_n9241 *f_bc;
     uint32_t f_c0;
 };
 struct o_102c8c9a_0 {
@@ -57243,7 +56974,7 @@ struct o_102c9e00_0 {
 };
 struct o_102c9e30_2 {
     XI_PAD(0, 28)
-    struct o_10003710_v50 *f_1c;
+    struct o_10003710_v53 *f_1c;
     uint32_t f_20;
     uint32_t *f_24;
     uint32_t f_28;
@@ -57311,13 +57042,13 @@ struct o_102cea40_7 {
     XI_PAD(0, 4096)
     unsigned char p_1000[1];
 };
-struct o_102cea40_v108 {
+struct o_102cea40_v109 {
     float f_0;
     float f_4;
     float f_8;
     uint32_t f_c;
 };
-struct o_102cea40_v38 {
+struct o_102cea40_v39 {
     XI_PAD(0, 184)
     float f_b8;
     float f_bc;
@@ -57330,11 +57061,11 @@ struct o_102cea40_v38 {
     float f_230;
     float f_234;
 };
-struct o_102cea40_v57 {
+struct o_102cea40_v58 {
     float f_0;
     float f_4;
 };
-struct o_102cea40_v76 {
+struct o_102cea40_v77 {
     float f_0;
     float f_4;
     float f_8;
@@ -57344,7 +57075,7 @@ struct o_102cea40_v76 {
     uint32_t f_c0;
     uint32_t f_c4;
 };
-struct o_102cea40_v88 {
+struct o_102cea40_v89 {
     float f_0;
     float f_4;
 };
@@ -57382,11 +57113,25 @@ struct o_102d1cd0_v8 {
 };
 struct o_102d303f_v43 {
     uintptr_t f_0;
-    XI_PAD(4, 84)
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 8)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
+    XI_PAD(30, 8)
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    XI_PAD(48, 16)
     uint32_t f_58;
     XI_PAD(5c, 272)
 };
-struct o_n9328 {
+struct o_n9386 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -57397,7 +57142,7 @@ struct o_n9328 {
     XI_PAD(1c, 8)
 };
 struct o_102d51b0_2 {
-    struct o_n9328 a_0[1];
+    struct o_n9386 a_0[1];
     XI_PAD(24, 28)
     uintptr_t f_40;
     XI_PAD(44, 12)
@@ -57570,7 +57315,7 @@ struct o_102da767_0 {
 struct o_102da783_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7785 **f_8;
+    struct o_n7846 **f_8;
     XI_PAD(c, 20)
     struct o_100030c0_v5 **f_20;
     struct o_100030c0_v5 **f_24;
@@ -57582,13 +57327,13 @@ struct o_102da783_0 {
 struct o_102da79f_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7785 **f_8;
+    struct o_n7846 **f_8;
     XI_PAD(c, 20)
     struct o_100030c0_v5 **f_20;
     struct o_100030c0_v5 **f_24;
     struct o_100030c0_v5 **f_28;
     struct o_100030c0_v5 **f_2c;
-    struct o_n7850 **f_30;
+    struct o_n7910 **f_30;
     struct o_100030c0_v5 **f_34;
     uintptr_t f_38;
     XI_PAD(3c, 4)
@@ -57622,7 +57367,7 @@ struct o_102daa2d_buf {
     XI_PAD(1d4, 532)
 };
 struct o_102daff3_0 {
-    struct o_n9328 a_0[1];
+    struct o_n9386 a_0[1];
     XI_PAD(24, 20)
     uintptr_t f_38;
     uintptr_t f_3c;
@@ -57650,7 +57395,7 @@ struct o_102dc53d_1 {
     XI_PAD(0, 64)
     uintptr_t f_40;
     XI_PAD(44, 16)
-    struct o_n9199 *f_54;
+    struct o_n9250 *f_54;
 };
 struct o_102dc53d_v14 {
     struct o_10065bd0_v146 *f_0;
@@ -57661,12 +57406,12 @@ struct o_102dd5e4_0 {
     uint32_t **f_4;
 };
 struct o_102de080_0 {
-    struct o_n9201 *f_0;
-    struct o_n9200 *f_4;
+    struct o_n9252 *f_0;
+    struct o_n9251 *f_4;
 };
 struct o_102defd5_1 {
-    struct o_n9203 *f_0;
-    struct o_n9202 *f_4;
+    struct o_n9254 *f_0;
+    struct o_n9253 *f_4;
 };
 struct o_102defd5_v236 {
     XI_PAD(0, 4184)
@@ -57692,9 +57437,9 @@ struct o_102defd5_v298 {
 };
 struct o_102e1021_0 {
     uintptr_t f_0;
-    struct o_n9208 **f_4;
-    struct o_n9208 **f_8;
-    struct o_n9208 **f_c;
+    struct o_n9259 **f_4;
+    struct o_n9259 **f_8;
+    struct o_n9259 **f_c;
 };
 struct o_102e1799_0 {
     struct o_10025260_v32 *f_0;
@@ -57762,7 +57507,7 @@ struct o_102e328e_9 {
     XI_PAD(1050, 8)
     uintptr_t f_1058;
 };
-struct o_102e328e_v12 {
+struct o_102e328e_v13 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 16)
@@ -57779,13 +57524,13 @@ struct o_102e328e_v12 {
     uint32_t f_1054;
     uintptr_t f_1058;
 };
-struct o_102e328e_v31 {
+struct o_102e328e_v32 {
     float f_0;
     float f_4;
     float f_8;
     float f_c;
 };
-struct o_102e328e_v32 {
+struct o_102e328e_v33 {
     float f_0;
     float f_4;
     float f_8;
@@ -57942,7 +57687,7 @@ struct o_102e5db0_0 {
     uint32_t f_10b4;
     uintptr_t f_10b8;
     uint32_t f_10bc;
-    struct o_n7549 *f_10c0;
+    struct o_n7588 *f_10c0;
 };
 struct o_102e5db0_1 {
     uintptr_t f_0;
@@ -57979,7 +57724,7 @@ struct o_102e6075_0 {
     XI_PAD(1090, 40)
     uintptr_t f_10b8;
     XI_PAD(10bc, 4)
-    struct o_n7960 *f_10c0;
+    struct o_n8017 *f_10c0;
 };
 struct o_102e60ef_0 {
     uintptr_t f_0;
@@ -58047,7 +57792,7 @@ struct o_102e6775_0 {
     XI_PAD(1090, 40)
     uintptr_t f_10b8;
     XI_PAD(10bc, 4)
-    struct o_n7549 *f_10c0;
+    struct o_n7588 *f_10c0;
 };
 struct o_102e68db_0 {
     struct o_10025260_v32 *f_0;
@@ -58101,7 +57846,7 @@ struct o_102e7797_1 {
 };
 struct o_102e780c_1 {
     XI_PAD(0, 76)
-    struct o_1000f790_v127 **f_4c;
+    struct o_1000be50_v51 **f_4c;
 };
 struct o_102e7925_0 {
     struct o_100030c0_v5 *f_0;
@@ -58135,11 +57880,11 @@ struct o_102e7958_v5 {
 };
 struct o_102e7a1a_1 {
     XI_PAD(0, 8)
-    struct o_1000f790_v127 **f_8;
+    struct o_1000be50_v51 **f_8;
 };
 struct o_102e7a4d_0 {
     XI_PAD(0, 8)
-    struct o_n9216 **f_8;
+    struct o_n9267 **f_8;
     uint32_t f_c;
     uint32_t f_10;
 };
@@ -58186,7 +57931,7 @@ struct o_102e87d1_1 {
 struct o_102e884f_0 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7785 **f_8;
+    struct o_n7846 **f_8;
     XI_PAD(c, 20)
     struct o_100030c0_v5 **f_20;
     struct o_100030c0_v5 **f_24;
@@ -58198,7 +57943,7 @@ struct o_102e884f_0 {
 struct o_102e88b8_0 {
     uintptr_t f_0;
     uint32_t f_4;
-    struct o_n7785 **f_8;
+    struct o_n7846 **f_8;
     XI_PAD(c, 20)
     struct o_100030c0_v5 **f_20;
     struct o_100030c0_v5 **f_24;
@@ -58211,7 +57956,7 @@ struct o_102e88b8_0 {
 struct o_102e88df_0 {
     uintptr_t f_0;
     uint32_t f_4;
-    struct o_n7785 **f_8;
+    struct o_n7846 **f_8;
     XI_PAD(c, 20)
     struct o_100030c0_v5 **f_20;
     struct o_100030c0_v5 **f_24;
@@ -58238,7 +57983,7 @@ struct o_102e88fe_0 {
 };
 struct o_102e8984_0 {
     XI_PAD(0, 8)
-    struct o_n8186 **f_8;
+    struct o_n8249 **f_8;
     XI_PAD(c, 8)
     uint32_t f_14;
     XI_PAD(18, 16)
@@ -58265,7 +58010,7 @@ struct o_102e8e95_0 {
     struct o_100030c0_v5 **f_24;
     struct o_100030c0_v5 **f_28;
     struct o_100030c0_v5 **f_2c;
-    struct o_n7850 **f_30;
+    struct o_n7910 **f_30;
     struct o_100030c0_v5 **f_34;
     uintptr_t f_38;
     XI_PAD(3c, 4)
@@ -58301,13 +58046,13 @@ struct o_102ea02e_0 {
 struct o_102ea096_0 {
     uintptr_t f_0;
     uint32_t f_4;
-    struct o_n7785 **f_8;
+    struct o_n7846 **f_8;
     XI_PAD(c, 20)
     struct o_100030c0_v5 **f_20;
     struct o_100030c0_v5 **f_24;
     struct o_100030c0_v5 **f_28;
     struct o_100030c0_v5 **f_2c;
-    struct o_n7850 **f_30;
+    struct o_n7910 **f_30;
     struct o_100030c0_v5 **f_34;
     uintptr_t f_38;
     XI_PAD(3c, 4)
@@ -58388,7 +58133,7 @@ struct o_102eb95f_1 {
     XI_PAD(1d4, 516)
     uint32_t f_3d8;
 };
-struct o_102eb95f_v1505 {
+struct o_102eb95f_v1507 {
     uint8_t f_0;
 };
 struct o_102ed12a_0 {
@@ -58403,7 +58148,7 @@ struct o_102ed12a_0 {
     unsigned char p_90[32];
     unsigned char p_b0[220];
     uintptr_t f_18c;
-    struct o_n7605 *f_190;
+    struct o_n7652 *f_190;
 };
 struct o_102ed12a_t3 {
     uint32_t f_0;
@@ -58440,7 +58185,7 @@ struct o_102ed251_1 {
     XI_PAD(5b, 25)
     uint32_t f_74;
     XI_PAD(78, 76)
-    struct o_n9222 *f_c4;
+    struct o_n9273 *f_c4;
     XI_PAD(c8, 56)
     uint8_t f_100;
     XI_PAD(101, 5)
@@ -58481,7 +58226,7 @@ struct o_102ed496_0 {
 };
 struct o_102ed4ce_1 {
     struct o_102ed575_v13 *f_0;
-    struct o_1006d9c0_v114 *f_4;
+    uintptr_t f_4;
     XI_PAD(8, 8)
     uintptr_t f_10;
     struct o_10001cc0_1 *f_14;
@@ -58492,18 +58237,18 @@ struct o_102ed4ce_1 {
     XI_PAD(64, 20)
     uint32_t f_78;
     XI_PAD(7c, 256)
-    struct o_1000f790_v127 *f_17c;
+    struct o_1000be50_v51 *f_17c;
     XI_PAD(180, 12)
-    struct o_102ed4ce_v55 *f_18c;
+    struct o_102ed4ce_v56 *f_18c;
 };
-struct o_102ed4ce_v55 {
+struct o_102ed4ce_v56 {
     uint32_t f_0;
     XI_PAD(4, 13)
     uint8_t f_11;
 };
 struct o_102ed575_1 {
     struct o_102ed575_v13 *f_0;
-    struct o_1006d9c0_v114 *f_4;
+    uintptr_t f_4;
     XI_PAD(8, 8)
     uintptr_t f_10;
     struct o_100030c0_v5 *f_14;
@@ -58518,23 +58263,23 @@ struct o_102ed575_v13 {
 };
 struct o_102ed5d8_7 {
     XI_PAD(0, 8)
-    struct o_n7265 *f_8;
+    struct o_n7290 *f_8;
     XI_PAD(c, 4)
     uint32_t f_10;
     XI_PAD(14, 100)
     uintptr_t f_78;
     XI_PAD(7c, 256)
     struct o_10234a90_0 *f_17c;
-    struct o_1000f790_v127 *f_180;
+    struct o_1000be50_v51 *f_180;
 };
 struct o_102ed5d8_8 {
     XI_PAD(0, 8)
-    struct o_n7265 *f_8;
+    struct o_n7290 *f_8;
     XI_PAD(c, 108)
     uintptr_t f_78;
     XI_PAD(7c, 256)
     struct o_10234a90_0 *f_17c;
-    struct o_1000f790_v127 *f_180;
+    struct o_1000be50_v51 *f_180;
 };
 struct o_102ed5d8_v102 {
     XI_PAD(0, 8)
@@ -58564,17 +58309,17 @@ struct o_102ed5d8_v57 {
 };
 struct o_102ed5d8_v58 {
     XI_PAD(0, 8)
-    struct o_n7265 *f_8;
+    struct o_n7290 *f_8;
     XI_PAD(c, 84)
     uint32_t f_60;
     XI_PAD(64, 20)
     uintptr_t f_78;
     XI_PAD(7c, 256)
     struct o_10234a90_0 *f_17c;
-    struct o_1000f790_v127 *f_180;
+    struct o_1000be50_v51 *f_180;
 };
 struct o_102ed705_1 {
-    struct o_n9223 *f_0;
+    struct o_n9274 *f_0;
     XI_PAD(4, 4)
     struct o_1000d950_0 *f_8;
     XI_PAD(c, 4)
@@ -58611,14 +58356,14 @@ struct o_102ed7fc_1 {
     XI_PAD(80, 4)
     uint32_t f_84;
     XI_PAD(88, 244)
-    struct o_1000f790_v127 *f_17c;
+    struct o_1000be50_v51 *f_17c;
     XI_PAD(180, 12)
     uintptr_t f_18c;
 };
 struct o_102ed879_2 {
-    struct o_102ed879_v154 *f_0;
+    struct o_102ed879_v155 *f_0;
     uint32_t *f_4;
-    struct o_n7673 *f_8;
+    struct o_n7729 *f_8;
     XI_PAD(c, 4)
     uintptr_t f_10;
     XI_PAD(14, 44)
@@ -58632,24 +58377,24 @@ struct o_102ed879_2 {
     XI_PAD(11c, 96)
     uintptr_t f_17c;
     XI_PAD(180, 12)
-    struct o_102ed879_v92 *f_18c;
+    struct o_102ed879_v93 *f_18c;
 };
-struct o_102ed879_v108 {
+struct o_102ed879_v109 {
     uintptr_t f_0;
     uintptr_t f_4;
 };
-struct o_102ed879_v117 {
+struct o_102ed879_v118 {
     uintptr_t f_0;
     uintptr_t f_4;
     uint32_t f_8;
 };
-struct o_102ed879_v154 {
+struct o_102ed879_v155 {
     uint32_t f_0;
     XI_PAD(4, 16)
     uint32_t f_14;
     uintptr_t f_18;
 };
-struct o_102ed879_v92 {
+struct o_102ed879_v93 {
     uint32_t f_0;
     XI_PAD(4, 12)
     uint8_t f_10;
@@ -58756,17 +58501,14 @@ struct o_102ee32b_v82 {
     uintptr_t f_18;
     uint32_t f_1c;
 };
-struct o_n9372 {
-    struct o_10065250_v108 *f_0;
-    XI_PAD(4, 80)
-};
 struct o_102ee93f_2 {
-    struct o_n9226 *f_0;
+    struct o_n9277 *f_0;
     XI_PAD(4, 16)
-    struct o_n9225 *f_14;
-    XI_PAD(18, 120)
-    struct o_n9372 a_90[27];
-    uint32_t f_fc;
+    struct o_n9276 *f_14;
+    XI_PAD(18, 172)
+    uintptr_t f_c4;
+    XI_PAD(c8, 52)
+    uintptr_t f_fc;
 };
 struct o_102ee93f_9 {
     struct x_menu_conf1 *f_0;
@@ -58800,26 +58542,30 @@ struct o_102ee93f_v99 {
     uintptr_t f_4;
 };
 struct o_102eea16_3 {
-    struct o_n7589 *f_0;
+    struct o_n7634 *f_0;
     XI_PAD(4, 16)
     struct o_102edf75_v13 *f_14;
-    XI_PAD(18, 120)
-    struct o_n9372 a_90[59];
+    XI_PAD(18, 172)
+    uintptr_t f_c4;
+    XI_PAD(c8, 176)
+    uintptr_t f_178;
 };
 struct o_102eea16_v47 {
-    struct o_n7589 *f_0;
+    struct o_n7634 *f_0;
     XI_PAD(4, 16)
     struct o_102edf75_v13 *f_14;
-    XI_PAD(18, 120)
-    struct o_n9372 a_90[58];
+    XI_PAD(18, 172)
+    uintptr_t f_c4;
+    XI_PAD(c8, 176)
     uintptr_t f_178;
 };
 struct o_102eeab2_2 {
-    struct o_n7589 *f_0;
+    struct o_n7634 *f_0;
     XI_PAD(4, 16)
-    struct o_n7300 *f_14;
-    XI_PAD(18, 120)
-    struct o_n9372 a_90[58];
+    struct o_n7333 *f_14;
+    XI_PAD(18, 172)
+    uintptr_t f_c4;
+    XI_PAD(c8, 176)
     uintptr_t f_178;
     XI_PAD(17c, 20)
     struct o_102eeab2_v129 *f_190;
@@ -58841,11 +58587,12 @@ struct o_102eeab2_v96 {
     uint32_t f_c;
 };
 struct o_102eeb89_1 {
-    struct o_n9227 *f_0;
+    struct o_n9278 *f_0;
     XI_PAD(4, 16)
     struct o_102eeb89_v6 *f_14;
-    XI_PAD(18, 120)
-    struct o_n9372 a_90[58];
+    XI_PAD(18, 172)
+    uintptr_t f_c4;
+    XI_PAD(c8, 176)
     uintptr_t f_178;
 };
 struct o_102eeb89_v19 {
@@ -58863,12 +58610,13 @@ struct o_102eeb89_v6 {
 struct o_102eee0d_1 {
     struct o_102eee0d_v29 *f_0;
     XI_PAD(4, 16)
-    struct o_n9229 *f_14;
-    XI_PAD(18, 120)
-    struct o_n9372 a_90[58];
+    struct o_n9280 *f_14;
+    XI_PAD(18, 172)
+    uintptr_t f_c4;
+    XI_PAD(c8, 176)
     uintptr_t f_178;
     XI_PAD(17c, 20)
-    struct o_n9228 *f_190;
+    struct o_n9279 *f_190;
 };
 struct o_102eee0d_v29 {
     XI_PAD(0, 4)
@@ -58947,15 +58695,15 @@ struct o_102ef5e7_2 {
     uintptr_t *f_144;
     XI_PAD(148, 48)
 };
-struct o_102efcb9_v9 {
+struct o_102efcb9_v10 {
     XI_PAD(0, 128)
-    struct o_n7573 *f_80;
+    struct x_FsWordEntry *f_80;
     XI_PAD(84, 24)
     void *f_9c;
     XI_PAD(a0, 100)
     void *f_104;
     XI_PAD(108, 60)
-    struct o_n7573 *f_144;
+    void **f_144;
     XI_PAD(148, 20)
     void *f_15c;
     XI_PAD(160, 28)
@@ -59150,13 +58898,13 @@ struct o_102f3660_10 {
     XI_PAD(0, 8)
     unsigned char p_8[8];
 };
-struct o_102f3660_v172 {
+struct o_102f3660_v173 {
     XI_PAD(0, 2)
     uint8_t f_2;
     uint8_t f_3;
     uint8_t f_4;
 };
-struct o_102f3660_v183 {
+struct o_102f3660_v184 {
     XI_PAD(0, 5)
     uint8_t f_5;
     uint8_t f_6;
@@ -59248,22 +58996,22 @@ struct o_102f3ee0_0 {
     uintptr_t f_d4;
     uintptr_t f_d8;
 };
-struct o_102f461b_v103 {
+struct o_102f461b_v104 {
     XI_PAD(0, 64)
     float a_40[1];
     float a_44[1];
     float a_48[1];
     float a_4c[1];
 };
-struct o_102f461b_v113 {
+struct o_102f461b_v114 {
     XI_PAD(0, 64)
     float a_40[1];
 };
-struct o_102f461b_v146 {
+struct o_102f461b_v148 {
     XI_PAD(0, 16)
     float a_10[1];
 };
-struct o_102f461b_v96 {
+struct o_102f461b_v97 {
     XI_PAD(0, 16)
     float a_10[4];
     float a_20[4];
@@ -59282,7 +59030,7 @@ struct o_102f478c_0 {
 };
 struct o_102f47c8_0 {
     uint32_t f_0;
-    uint32_t f_4;
+    uintptr_t f_4;
     uint32_t f_8;
     uint32_t f_c;
     XI_PAD(10, 32)
@@ -59296,16 +59044,16 @@ struct o_102f47c8_0 {
     uint32_t f_9c;
     XI_PAD(a0, 8)
     uint32_t f_a8;
-    uint32_t f_ac;
+    uintptr_t f_ac;
 };
 struct o_102f4813_1 {
     XI_PAD(0, 4)
-    struct o_102f4813_v172 **f_4;
+    struct o_102f4813_v173 **f_4;
     XI_PAD(8, 4)
-    struct o_102f4813_v172 **f_c;
-    struct o_102f4813_v172 **f_10;
+    struct o_102f4813_v173 **f_c;
+    struct o_102f4813_v173 **f_10;
     XI_PAD(14, 28)
-    struct o_102f4813_v172 **f_30;
+    struct o_102f4813_v173 **f_30;
     XI_PAD(34, 48)
     uint32_t f_64;
     uint32_t f_68;
@@ -59323,11 +59071,11 @@ struct o_102f4813_14 {
     struct o_102f4813_14 *f_ac;
 };
 struct o_102f4813_9 {
-    struct o_102f4813_v172 **f_0;
+    struct o_102f4813_v173 **f_0;
     XI_PAD(4, 28)
-    struct o_102f4813_v172 **f_20;
+    struct o_102f4813_v173 **f_20;
 };
-struct o_102f4813_v172 {
+struct o_102f4813_v173 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     uint32_t f_8;
@@ -59336,23 +59084,23 @@ struct o_102f4813_v172 {
     XI_PAD(b0, 48)
     uint32_t f_e0;
 };
-struct o_102f4813_v183 {
+struct o_102f4813_v184 {
     uintptr_t f_0;
     XI_PAD(4, 28)
-    struct o_102f4813_v172 **f_20;
+    struct o_102f4813_v173 **f_20;
 };
-struct o_102f4813_v190 {
+struct o_102f4813_v191 {
     uintptr_t f_0;
     XI_PAD(4, 28)
     uintptr_t f_20;
 };
-struct o_102f4813_v242 {
+struct o_102f4813_v243 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     XI_PAD(8, 164)
     struct o_102f4813_14 *f_ac;
 };
-struct o_102f4813_v247 {
+struct o_102f4813_v248 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     XI_PAD(8, 164)
@@ -59379,7 +59127,7 @@ struct o_102f492b_v6 {
 };
 struct o_102f49b8_0 {
     XI_PAD(0, 4)
-    struct o_n9216 **f_4;
+    struct o_n9267 **f_4;
     XI_PAD(8, 4)
     struct o_10049520_v14 **f_c;
     XI_PAD(10, 80)
@@ -59397,7 +59145,7 @@ struct o_102f4a63_1 {
     uintptr_t f_58;
     uint32_t f_5c;
 };
-struct o_102f4a63_v87 {
+struct o_102f4a63_v88 {
     uintptr_t *f_0;
     XI_PAD(4, 28)
     unsigned char p_20[1];
@@ -59412,16 +59160,13 @@ struct o_102f51a0_t3 {
     XI_PAD(0, 4)
     struct o_10049520_v14 **f_4;
     XI_PAD(8, 164)
-    struct o_n7399 *f_ac;
+    struct o_n7427 *f_ac;
 };
-struct o_102f51a0_v0 {
+struct o_102f51a0_v1 {
     uint32_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 164)
-    struct o_n7399 *f_ac;
-};
-struct o_102f51a0_v2 {
-    XI_PAD(0, 176)
+    struct o_n7427 *f_ac;
 };
 struct o_102f52a1_0 {
     uintptr_t *f_0;
@@ -59460,6 +59205,10 @@ struct o_102f550d_0 {
     uintptr_t f_8;
     uintptr_t f_c;
 };
+struct o_102f5533_0 {
+    uintptr_t f_0;
+    uint32_t f_4;
+};
 struct o_102f5540_0 {
     struct o_10049520_v4 *f_0;
     uint32_t f_4;
@@ -59473,7 +59222,7 @@ struct o_102f5560_0 {
 struct o_102f5574_1 {
     XI_PAD(0, 8)
     uintptr_t f_8;
-    struct o_10003710_v50 *f_c;
+    struct o_10003710_v53 *f_c;
 };
 struct o_102f55c9_0 {
     struct o_10049520_v4 *f_0;
@@ -59645,37 +59394,33 @@ struct o_102f5b66_v228 {
     uint32_t f_13c;
     uint32_t f_140;
 };
-struct o_102f5cdc_v29 {
-    XI_PAD(0, 76)
-    uintptr_t f_4c;
-};
 struct o_102f5da8_1 {
-    struct o_102f5da8_v52 *f_0;
+    struct o_102f5da8_v53 *f_0;
     XI_PAD(4, 120)
     uint32_t f_7c;
     XI_PAD(80, 4)
     uint32_t f_84;
     XI_PAD(88, 260)
-    struct o_102f5da8_v14 *f_18c;
-    struct o_102f5da8_v5 *f_190;
+    struct o_102f5da8_v15 *f_18c;
+    struct o_102f5da8_v6 *f_190;
 };
-struct o_102f5da8_v14 {
+struct o_102f5da8_v15 {
     XI_PAD(0, 16)
     uint8_t f_10;
     uint8_t f_11;
     XI_PAD(12, 2)
     uint8_t f_14;
 };
-struct o_102f5da8_v5 {
+struct o_102f5da8_v53 {
+    uint32_t f_0;
+    XI_PAD(4, 16)
+    uint32_t f_14;
+};
+struct o_102f5da8_v6 {
     XI_PAD(0, 4)
     uint32_t f_4;
     XI_PAD(8, 73)
     uint8_t f_51;
-};
-struct o_102f5da8_v52 {
-    uint32_t f_0;
-    XI_PAD(4, 16)
-    uint32_t f_14;
 };
 struct o_102f5e3b_1 {
     struct o_1005e140_0 *f_0;
@@ -59698,8 +59443,12 @@ struct o_102f5e72_0 {
     uintptr_t *f_18c;
 };
 struct o_102f6063_1 {
-    struct o_102f5da8_v52 *f_0;
-    struct o_102f5cdc_v29 *f_4;
+    struct o_102f5da8_v53 *f_0;
+    struct o_102f6063_9 *f_4;
+};
+struct o_102f6063_9 {
+    XI_PAD(0, 76)
+    uintptr_t f_4c;
 };
 struct o_102f63d4_2 {
     uint32_t *f_0;
@@ -59715,23 +59464,23 @@ struct o_102f63d4_2 {
     uint32_t f_2c;
 };
 struct o_102f6809_1 {
-    struct o_102ed879_v154 *f_0;
+    struct o_102ed879_v155 *f_0;
     struct o_102f6809_t3 *f_4;
 };
 struct o_102f6809_t3 {
     XI_PAD(0, 48)
     uintptr_t f_30;
     XI_PAD(34, 4)
-    struct o_n7699 *a_38[2];
+    struct o_n7755 *a_38[2];
     uintptr_t f_40;
     uintptr_t f_44;
     XI_PAD(48, 4)
 };
 struct o_102f6839_1 {
-    struct o_n9220 *f_0;
+    struct o_n9271 *f_0;
     uintptr_t f_4;
 };
-struct o_102f6839_v12 {
+struct o_102f6839_v13 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -59752,7 +59501,7 @@ struct o_102f6839_v12 {
 };
 struct o_102f68ed_2 {
     uintptr_t f_0;
-    struct o_1006d9c0_v114 *f_4;
+    uintptr_t f_4;
     XI_PAD(8, 4)
     uint8_t f_c;
     XI_PAD(d, 3)
@@ -59760,7 +59509,7 @@ struct o_102f68ed_2 {
 };
 struct o_102f690f_0 {
     XI_PAD(0, 4)
-    struct o_100722c0_v179 *f_4;
+    struct o_100722c0_v180 *f_4;
     XI_PAD(8, 8)
     uint32_t f_10;
 };
@@ -59798,9 +59547,9 @@ struct o_102f6962_v22 {
     uint32_t f_cc;
 };
 struct o_102f6dde_2 {
-    struct o_102f5da8_v52 *f_0;
+    struct o_102f5da8_v53 *f_0;
     XI_PAD(4, 4)
-    struct o_102f6dde_v164 *f_8;
+    struct o_102f6dde_v165 *f_8;
     XI_PAD(c, 52)
     uint8_t f_40;
     uint8_t f_41;
@@ -59815,7 +59564,7 @@ struct o_102f6dde_2 {
     XI_PAD(5b, 25)
     uint32_t f_74;
     XI_PAD(78, 260)
-    struct o_n9236 *f_17c;
+    struct o_n9287 *f_17c;
     uint32_t *f_180;
     struct o_100030c0_v5 *f_184;
     uint32_t *f_188;
@@ -59828,29 +59577,29 @@ struct o_102f6dde_2 {
 };
 struct o_102f6dde_8 {
     XI_PAD(0, 20)
-    struct o_10003710_v50 *f_14;
-    struct o_10003710_v50 *f_18;
+    struct o_10003710_v53 *f_14;
+    struct o_10003710_v53 *f_18;
 };
-struct o_102f6dde_v152 {
+struct o_102f6dde_v153 {
     XI_PAD(0, 8)
     uint8_t f_8;
     XI_PAD(9, 3)
     uint32_t f_c;
 };
-struct o_102f6dde_v164 {
+struct o_102f6dde_v165 {
     XI_PAD(0, 16)
     uint32_t f_10;
 };
-struct o_102f6dde_v179 {
+struct o_102f6dde_v181 {
     XI_PAD(0, 20)
-    struct o_10003710_v50 *f_14;
+    struct o_10003710_v53 *f_14;
 };
-struct o_102f6dde_v85 {
+struct o_102f6dde_v86 {
     XI_PAD(0, 8)
     uint8_t f_8;
     XI_PAD(9, 11)
     uintptr_t f_14;
-    struct o_10003710_v50 *f_18;
+    struct o_10003710_v53 *f_18;
 };
 struct o_102f6f0b_0 {
     XI_PAD(0, 74)
@@ -59871,7 +59620,7 @@ struct o_102f6f2c_1 {
     XI_PAD(5a, 26)
     uint32_t f_74;
     XI_PAD(78, 260)
-    struct o_n9237 *f_17c;
+    struct o_n9288 *f_17c;
     XI_PAD(180, 36)
     uintptr_t f_1a4;
 };
@@ -59909,7 +59658,7 @@ struct o_102f6fbf_v6 {
 };
 struct o_102f7121_0 {
     XI_PAD(0, 28)
-    struct o_n7435 *f_1c;
+    struct o_n7465 *f_1c;
     uintptr_t f_20;
     uintptr_t f_24;
     uintptr_t f_28;
@@ -59968,7 +59717,7 @@ struct o_10302c57_2 {
     XI_PAD(0, 384)
     struct o_10302c57_v10 *f_180;
     struct o_10009710_1 *f_184;
-    struct o_1000f790_v127 *f_188;
+    struct o_1000be50_v51 *f_188;
 };
 struct o_10302c57_v10 {
     XI_PAD(0, 8)
@@ -59982,7 +59731,7 @@ struct o_10302c57_v15 {
     XI_PAD(118, 104)
     uintptr_t f_180;
     uintptr_t f_184;
-    struct o_1000f790_v127 *f_188;
+    struct o_1000be50_v51 *f_188;
 };
 struct o_10302c57_v22 {
     XI_PAD(0, 48)
@@ -59995,18 +59744,18 @@ struct o_10302cbf_2 {
     uint32_t f_114;
     uint32_t f_118;
     XI_PAD(11c, 100)
-    struct o_10302cbf_v4 *f_180;
+    struct o_10302cbf_v5 *f_180;
     struct o_10009710_1 *f_184;
-    struct o_1000f790_v127 *f_188;
+    struct o_1000be50_v51 *f_188;
 };
-struct o_10302cbf_v18 {
+struct o_10302cbf_v19 {
     XI_PAD(0, 48)
     uint8_t f_30;
     XI_PAD(31, 3)
     uint32_t f_34;
     uint32_t a_38[6];
 };
-struct o_10302cbf_v4 {
+struct o_10302cbf_v5 {
     XI_PAD(0, 48)
     uint8_t f_30;
     XI_PAD(31, 7)
@@ -60014,16 +59763,16 @@ struct o_10302cbf_v4 {
 };
 struct o_10302dc7_2 {
     XI_PAD(0, 392)
-    struct o_1000f790_v127 *f_188;
+    struct o_1000be50_v51 *f_188;
 };
 struct o_10302dea_1 {
-    struct o_102f5da8_v52 *f_0;
+    struct o_102f5da8_v53 *f_0;
     XI_PAD(4, 380)
-    struct o_10302dea_v4 *f_180;
+    struct o_10302dea_v5 *f_180;
     XI_PAD(184, 24)
     struct o_101952c0_0 *f_19c;
 };
-struct o_10302dea_v4 {
+struct o_10302dea_v5 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     XI_PAD(8, 40)
@@ -60070,7 +59819,7 @@ struct o_10303a56_1 {
     XI_PAD(4a, 62)
     uint32_t f_88;
     XI_PAD(8c, 248)
-    struct o_n9245 *f_184;
+    struct o_n9296 *f_184;
 };
 struct o_10303d33_2 {
     struct x_FsWordEntry *f_0;
@@ -60080,7 +59829,7 @@ struct o_10303d33_2 {
     XI_PAD(10, 4)
     uintptr_t f_14;
     uintptr_t f_18;
-    struct o_n7232 *f_1c;
+    struct o_n7254 *f_1c;
     uint8_t *f_20;
 };
 struct o_10303f07_1 {
@@ -60194,9 +59943,9 @@ struct o_10305300_11 {
     XI_PAD(8, 384)
     uintptr_t f_188;
     XI_PAD(18c, 16)
-    struct o_1000f790_v127 *f_19c;
+    struct o_1000be50_v51 *f_19c;
     XI_PAD(1a0, 4)
-    struct o_1000f790_v127 *f_1a4;
+    struct o_1000be50_v51 *f_1a4;
 };
 struct o_10305300_13 {
     XI_PAD(0, 12)
@@ -60207,11 +59956,11 @@ struct o_10305300_15 {
     XI_PAD(0, 4)
     struct o_10049520_v14 *f_4;
     XI_PAD(8, 384)
-    struct o_n7373 *f_188;
+    struct o_n7401 *f_188;
     XI_PAD(18c, 16)
-    struct o_1000f790_v127 *f_19c;
+    struct o_1000be50_v51 *f_19c;
     XI_PAD(1a0, 4)
-    struct o_1000f790_v127 *f_1a4;
+    struct o_1000be50_v51 *f_1a4;
 };
 struct o_10305300_v100 {
     XI_PAD(0, 12)
@@ -60236,7 +59985,7 @@ struct o_10305300_v64 {
     XI_PAD(8, 384)
     uintptr_t f_188;
     XI_PAD(18c, 16)
-    struct o_1000f790_v127 *f_19c;
+    struct o_1000be50_v51 *f_19c;
 };
 struct o_10305300_v79 {
     XI_PAD(0, 4)
@@ -60246,7 +59995,7 @@ struct o_10305300_v79 {
     XI_PAD(18c, 16)
     uintptr_t f_19c;
     XI_PAD(1a0, 4)
-    struct o_1000f790_v127 *f_1a4;
+    struct o_1000be50_v51 *f_1a4;
 };
 struct o_10305300_v97 {
     XI_PAD(0, 12)
@@ -60261,7 +60010,7 @@ struct o_10305390_4 {
     XI_PAD(64, 292)
     struct o_10305390_v3 *f_188;
     XI_PAD(18c, 24)
-    struct o_1000f790_v127 *f_1a4;
+    struct o_1000be50_v51 *f_1a4;
 };
 struct o_10305390_v14 {
     XI_PAD(0, 12)
@@ -60279,14 +60028,14 @@ struct o_10305390_v3 {
     uint32_t f_18;
 };
 struct o_1030541c_0 {
-    struct o_102f5da8_v52 *f_0;
+    struct o_102f5da8_v53 *f_0;
     struct o_10049520_v14 *f_4;
     XI_PAD(8, 66)
     uint8_t f_4a;
     XI_PAD(4b, 317)
     struct o_1030541c_v4 *f_188;
     XI_PAD(18c, 16)
-    struct o_1000f790_v127 *f_19c;
+    struct o_1000be50_v51 *f_19c;
 };
 struct o_1030541c_v4 {
     XI_PAD(0, 4)
@@ -60321,13 +60070,13 @@ struct o_1030555f_13 {
     XI_PAD(0, 272)
     uint32_t f_110;
     XI_PAD(114, 136)
-    struct o_n7319 *f_19c;
-    struct o_1000f790_v127 *f_1a0;
+    struct o_n7346 *f_19c;
+    struct o_1000be50_v51 *f_1a0;
 };
 struct o_1030555f_9 {
     XI_PAD(0, 412)
     uintptr_t f_19c;
-    struct o_1000f790_v127 *f_1a0;
+    struct o_1000be50_v51 *f_1a0;
 };
 struct o_1030555f_v61 {
     XI_PAD(0, 32)
@@ -60358,15 +60107,15 @@ struct o_1030555f_v98 {
     uint32_t f_110;
     XI_PAD(114, 136)
     uintptr_t f_19c;
-    struct o_1000f790_v127 *f_1a0;
+    struct o_1000be50_v51 *f_1a0;
 };
 struct o_1030587a_1 {
     XI_PAD(0, 40)
     uint32_t f_28;
 };
 struct o_1030587a_2 {
-    struct o_10065250_v108 *f_0;
-    struct o_10065250_v108 *f_4;
+    struct o_10065250_v113 *f_0;
+    struct o_10065250_v113 *f_4;
 };
 struct o_1030587a_v12 {
     uint8_t f_0;
@@ -60379,8 +60128,8 @@ struct o_1030587a_v18 {
     unsigned char p_2[1];
 };
 struct o_1030587a_v8 {
-    struct o_10065250_v108 *f_0;
-    struct o_10065250_v108 *f_4;
+    struct o_10065250_v113 *f_0;
+    struct o_10065250_v113 *f_4;
 };
 struct o_10306548_0 {
     XI_PAD(0, 96)
@@ -60398,7 +60147,7 @@ struct o_103069e5_4 {
     XI_PAD(0, 92)
     uint32_t f_5c;
     XI_PAD(60, 324)
-    struct o_n9249 *f_1a4;
+    struct o_n9300 *f_1a4;
 };
 struct o_103069e5_v29 {
     union {
@@ -60459,12 +60208,12 @@ struct o_10307a45_1 {
 };
 struct o_1030833e_10 {
     XI_PAD(0, 4)
-    struct o_1000f790_v127 *f_4;
+    struct o_1000be50_v51 *f_4;
     XI_PAD(8, 96)
 };
 struct o_1030833e_6 {
     XI_PAD(0, 4)
-    struct o_1000f790_v127 *f_4;
+    struct o_1000be50_v51 *f_4;
     XI_PAD(8, 84)
     uint32_t f_5c;
     XI_PAD(60, 4)
@@ -60474,7 +60223,7 @@ struct o_1030833e_6 {
 };
 struct o_1030833e_v33 {
     XI_PAD(0, 4)
-    struct o_1000f790_v127 *f_4;
+    struct o_1000be50_v51 *f_4;
     XI_PAD(8, 92)
     uint32_t f_64;
 };
@@ -60489,7 +60238,7 @@ struct o_10308374_12 {
     XI_PAD(1c, 57)
 };
 struct o_10308374_2 {
-    struct o_102f5da8_v52 *f_0;
+    struct o_102f5da8_v53 *f_0;
     struct o_100030c0_v5 *f_4;
     XI_PAD(8, 68)
     uintptr_t f_4c;
@@ -60501,9 +60250,9 @@ struct o_10308374_2 {
     uintptr_t f_70;
     uint32_t f_74;
     XI_PAD(78, 300)
-    struct o_10308374_v109 *f_1a4;
+    struct o_10308374_v111 *f_1a4;
 };
-struct o_10308374_v109 {
+struct o_10308374_v111 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 4)
@@ -60513,7 +60262,7 @@ struct o_10308374_v109 {
     uint32_t *f_18;
     XI_PAD(1c, 57)
 };
-struct o_10308374_v126 {
+struct o_10308374_v128 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 4)
@@ -60525,7 +60274,7 @@ struct o_10308374_v126 {
     XI_PAD(1d, 19)
     uint32_t f_30;
 };
-struct o_10308374_v154 {
+struct o_10308374_v157 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 4)
@@ -60536,7 +60285,7 @@ struct o_10308374_v154 {
     XI_PAD(1c, 24)
     uint32_t f_34;
 };
-struct o_10308374_v174 {
+struct o_10308374_v178 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 4)
@@ -60692,7 +60441,7 @@ struct o_10312782_0 {
     XI_PAD(2, 1)
     uint8_t f_3;
 };
-struct o_103129b8_v14 {
+struct o_103129b8_v17 {
     XI_PAD(0, 24)
     struct x_menu_conf1 *f_18;
 };
@@ -60767,7 +60516,7 @@ struct o_10318258_3 {
     uint32_t f_0;
     uintptr_t f_4;
 };
-struct o_10318258_v18 {
+struct o_10318258_v19 {
     struct x_menu_conf1 a_0[1];
     unsigned char p_1[1];
 };
@@ -60822,27 +60571,27 @@ struct o_1031c89a_1 {
     XI_PAD(8, 8)
     uint32_t f_10;
 };
-struct o_n7324 {
+struct o_n7351 {
     uintptr_t f_0;
     uintptr_t f_4;
 };
 struct o_1031c89a_v14 {
-    struct o_n7240 *f_0;
+    struct o_n7258 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
     uintptr_t f_10;
     XI_PAD(14, 4)
-    struct o_n7324 a_18[1];
+    struct o_n7351 a_18[1];
 };
 struct o_1031c89a_v7 {
-    struct o_n7240 *f_0;
+    struct o_n7258 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
     uintptr_t f_10;
     XI_PAD(14, 4)
-    struct o_n7324 a_18[1];
+    struct o_n7351 a_18[1];
 };
 struct o_1031ca09_0 {
     XI_PAD(0, 16)
@@ -61047,7 +60796,7 @@ struct o_10325e62_1 {
     uint32_t f_4;
     uint32_t f_8;
 };
-struct o_10325f1b_v187 {
+struct o_10325f1b_v189 {
     uint32_t f_0;
     uint32_t f_4;
     uint32_t f_8;
@@ -61469,7 +61218,7 @@ struct o_103313d8 {
     unsigned char none;
 };
 struct o_10331d78 {
-    struct o_10105930_v1 a_0[2];
+    struct o_10105930_v3 a_0[2];
 };
 struct o_103333c0 {
     XI_PAD(0, 2)
@@ -61824,7 +61573,7 @@ struct o_1034f2a8 {
     unsigned char none;
 };
 struct o_1034f2b8 {
-    uintptr_t f_0;
+    struct o_n9434 a_0[1];
 };
 struct o_1034f2d0 {
     unsigned char none;
@@ -61832,12 +61581,12 @@ struct o_1034f2d0 {
 struct o_1034f488 {
     XI_PAD(0, 1)
 };
-struct o_n9321 {
+struct o_n9377 {
     float f_0;
     unsigned char p_4[4];
 };
 struct o_1034f4a0 {
-    struct o_n9321 a_0[1];
+    struct o_n9377 a_0[1];
     XI_PAD(8, 4)
 };
 struct o_1034f4a4 {
@@ -61850,7 +61599,10 @@ struct o_1034f6bc {
     unsigned char none;
 };
 struct o_1034f7b0 {
-    unsigned char none;
+    struct o_n9441 a_0[1];
+};
+struct o_1034f7b4 {
+    struct o_n9441 a_0[1];
 };
 struct o_1034f7e0 {
     unsigned char none;
@@ -61967,11 +61719,11 @@ struct o_10350988 {
     unsigned char p_c[16];
 };
 struct o_10350990 {
-    struct o_101f7300_v2 a_0[1];
+    struct o_100764c0_v11 a_0[1];
     XI_PAD(10, 4)
 };
 struct o_10350994 {
-    struct o_101f7300_v2 a_0[1];
+    struct o_100764c0_v11 a_0[1];
 };
 struct o_10350e38 {
     union {
@@ -62098,7 +61850,7 @@ struct o_10358128 {
     XI_PAD(0, 1)
 };
 struct o_1035af40 {
-    struct o_n8465 *f_0;
+    struct o_n8516 *f_0;
 };
 struct o_10360244 {
     unsigned char none;
@@ -62229,23 +61981,23 @@ struct o_103624f4 {
     struct o_1010d250_v5 a_0[1];
 };
 struct o_10362878 {
-    struct o_10067de0_1 a_0[1];
+    struct o_10064440_0 a_0[1];
 };
 struct o_10362879 {
-    struct o_10067de0_1 a_0[1];
+    struct o_10064440_0 a_0[1];
 };
 struct o_10362af8 {
-    struct o_n9357 a_0[1];
+    struct o_n9417 a_0[1];
     XI_PAD(14, 4)
 };
 struct o_10362afa {
-    struct o_n9357 a_0[1];
+    struct o_n9417 a_0[1];
 };
-struct o_n8559 {
+struct o_n8607 {
     uint8_t a_0[20];
 };
 struct o_10362afc {
-    struct o_n8559 a_0[1];
+    struct o_n8607 a_0[1];
 };
 struct o_10364568 {
     unsigned char none;
@@ -62262,15 +62014,15 @@ struct o_103647f0 {
 struct o_10364804 {
     unsigned char none;
 };
-struct o_n8563 {
+struct o_n8611 {
     uint32_t a_0[12];
 };
 struct o_10364814 {
-    struct o_n8563 a_0[1];
+    struct o_n8611 a_0[1];
     XI_PAD(30, 4)
 };
 struct o_10364818 {
-    struct o_102a4010_v3 a_0[1];
+    struct o_102a5080_v4 a_0[1];
 };
 struct o_10364950 {
     unsigned char none;
@@ -62348,7 +62100,7 @@ struct o_1036cf5c {
     };
 };
 struct o_1036d6b0 {
-    struct o_10067de0_1 a_0[3];
+    struct o_10064440_0 a_0[3];
 };
 struct o_1036e0f0 {
     struct o_10123650_v4 a_0[1];
@@ -62368,7 +62120,7 @@ struct o_1036f1b0 {
     struct o_100631b0_v20 a_0[1];
 };
 struct o_1036f240 {
-    struct o_n9286 a_0[1];
+    struct o_n9341 a_0[1];
     XI_PAD(c, 4)
 };
 struct o_1036f5d4 {
@@ -62399,29 +62151,29 @@ struct o_1036fe18 {
     unsigned char none;
 };
 struct o_1036ff98 {
-    struct o_10067de0_1 a_0[1];
+    struct o_10064440_0 a_0[1];
 };
 struct o_1036ff99 {
-    struct o_10067de0_1 a_0[1];
+    struct o_10064440_0 a_0[1];
 };
 struct o_1036ff9a {
-    struct o_10067de0_1 a_0[1];
+    struct o_10064440_0 a_0[1];
 };
 struct o_1036ff9b {
-    struct o_10067de0_1 a_0[1];
+    struct o_10064440_0 a_0[1];
 };
 struct o_10370084 {
     unsigned char none;
 };
 struct o_103701e8 {
-    struct o_n9286 a_0[1];
+    struct o_n9341 a_0[1];
     XI_PAD(c, 8)
 };
 struct o_103701ec {
-    struct o_n8331 a_0[1];
+    struct o_n8389 a_0[1];
 };
 struct o_103701f0 {
-    struct o_n8331 a_0[1];
+    struct o_n8389 a_0[1];
 };
 struct o_10370480 {
     struct x_KzFQuat a_0[1];
@@ -62451,21 +62203,21 @@ struct o_10371ba8 {
     XI_PAD(0, 20)
     unsigned char p_14[28];
 };
-struct o_n9418 {
+struct o_n9477 {
     uint32_t f_0;
     struct o_1006eb70_5 *f_4;
     XI_PAD(8, 4)
 };
 struct o_10371da8 {
-    struct o_n9418 a_0[1];
+    struct o_n9477 a_0[1];
     XI_PAD(8, 4)
 };
-struct o_n9419 {
+struct o_n9478 {
     struct o_1006eb70_5 *f_0;
     XI_PAD(4, 4)
 };
 struct o_10371dac {
-    struct o_n9419 a_0[1];
+    struct o_n9478 a_0[1];
 };
 struct o_10371ea4 {
     unsigned char none;
@@ -62476,7 +62228,7 @@ struct o_10371eb0 {
 struct o_103720c8 {
     unsigned char none;
 };
-struct o_n9441 {
+struct o_n9499 {
     uint8_t f_0;
     XI_PAD(1, 31)
     uintptr_t **f_20;
@@ -62485,7 +62237,7 @@ struct o_n9441 {
     XI_PAD(2c, 40)
 };
 struct o_103722d8 {
-    struct o_n9441 a_0[1];
+    struct o_n9499 a_0[1];
     XI_PAD(2c, 40)
 };
 struct o_103722f8 {
@@ -62577,59 +62329,61 @@ struct o_10378400 {
 struct o_103784f8 {
     struct x_KmItemBase a_0[1];
 };
+struct o_n8827 {
+    uintptr_t a_0[10];
+};
 struct o_103785ec {
-    unsigned char none;
-};
-struct o_10378618 {
-    unsigned char none;
-};
-struct o_10378644 {
-    unsigned char none;
-};
-struct o_10378670 {
-    unsigned char none;
-};
-struct o_1037869c {
-    unsigned char none;
-};
-struct o_103786c8 {
-    unsigned char none;
+    uintptr_t a_0[2];
+    struct o_n8827 a_8[1];
+    XI_PAD(30, 4)
+    struct o_n8827 a_34[1];
+    XI_PAD(5c, 4)
+    struct o_n8827 a_60[1];
+    XI_PAD(88, 4)
+    struct o_n8827 a_8c[1];
+    XI_PAD(b4, 4)
+    struct o_n8827 a_b8[1];
+    XI_PAD(e0, 4)
+    struct o_n8827 a_e4[1];
 };
 struct o_103786d0 {
-    struct o_1006d9c0_10 a_0[1];
+    struct o_n8827 a_0[1];
 };
 struct o_103788b0 {
-    struct o_1006d9c0_10 a_0[1];
+    struct o_n8827 a_0[1];
 };
 struct o_10378a90 {
-    struct o_1006d9c0_10 a_0[1];
+    struct o_n8827 a_0[1];
 };
 struct o_10378c70 {
-    struct o_1006d9c0_10 a_0[1];
+    struct o_n8827 a_0[1];
 };
 struct o_10378e50 {
-    struct o_1006d9c0_10 a_0[1];
+    struct o_n8827 a_0[1];
 };
 struct o_10379030 {
-    struct o_1006d9c0_10 a_0[1];
+    struct o_n8827 a_0[1];
 };
 struct o_10379238 {
-    unsigned char none;
+    uintptr_t a_0[2];
+    struct o_n8827 a_8[1];
 };
 struct o_10379240 {
-    struct o_1006d9c0_10 a_0[1];
+    struct o_n8827 a_0[1];
 };
 struct o_10379448 {
-    unsigned char none;
+    uintptr_t a_0[2];
+    struct o_n8827 a_8[1];
 };
 struct o_10379450 {
-    struct o_1006d9c0_10 a_0[1];
+    struct o_n8827 a_0[1];
 };
 struct o_10379658 {
-    unsigned char none;
+    uintptr_t a_0[2];
+    struct o_n8827 a_8[1];
 };
 struct o_10379660 {
-    struct o_1006d9c0_10 a_0[1];
+    struct o_n8827 a_0[1];
 };
 struct o_1037994c {
     unsigned char none;
@@ -62656,39 +62410,39 @@ struct o_10379df0 {
     unsigned char none;
 };
 struct o_10379ef8 {
-    unsigned char none;
+    XI_PAD(0, 1)
 };
 struct o_10379f68 {
-    unsigned char none;
+    XI_PAD(0, 1)
 };
 struct o_10379fd8 {
-    unsigned char none;
+    XI_PAD(0, 1)
 };
 struct o_1037a048 {
-    unsigned char none;
+    XI_PAD(0, 1)
 };
-struct o_n8783 {
+struct o_n8839 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 4)
 };
 struct o_1037a0b0 {
-    struct o_n8783 a_0[2];
+    struct o_n8839 a_0[2];
 };
-struct o_n9308 {
+struct o_n9362 {
     uintptr_t f_0;
     XI_PAD(4, 4)
 };
 struct o_1037a0b4 {
-    struct o_n9308 a_0[1];
+    struct o_n9362 a_0[1];
 };
-struct o_n9379 {
+struct o_n9437 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 4)
 };
 struct o_1037a0b8 {
-    struct o_n9379 a_0[1];
+    struct o_n9437 a_0[1];
 };
 struct o_1037a290 {
     uint16_t f_0;
@@ -62713,7 +62467,7 @@ struct o_1037ab28 {
     unsigned char none;
 };
 struct o_1037ab30 {
-    unsigned char none;
+    struct o_n9441 a_0[1];
 };
 struct o_1037ab74 {
     unsigned char none;
@@ -62788,10 +62542,10 @@ struct o_1037c258 {
     struct o_101af630_v2 a_0[1];
 };
 struct o_1037c3e8 {
-    struct o_10067de0_1 a_0[1];
+    struct o_10064440_0 a_0[1];
 };
 struct o_1037c3e9 {
-    struct o_10067de0_1 a_0[1];
+    struct o_10064440_0 a_0[1];
 };
 struct o_1037c4a0 {
     XI_PAD(0, 2)
@@ -62845,6 +62599,15 @@ struct o_1037cdf4 {
     unsigned char none;
 };
 struct o_1037ce40 {
+    unsigned char none;
+};
+struct o_1037ce4c {
+    unsigned char none;
+};
+struct o_1037ce54 {
+    unsigned char none;
+};
+struct o_1037ce68 {
     unsigned char none;
 };
 struct o_1037d4e0 {
@@ -62928,32 +62691,32 @@ struct o_103821f0 {
     unsigned char p_a[2];
     unsigned char p_c[14];
 };
-struct o_n9382 {
+struct o_n9439 {
     uint8_t f_0;
     XI_PAD(1, 13)
 };
 struct o_103821f4 {
-    struct o_n9382 a_0[1];
+    struct o_n9439 a_0[1];
     XI_PAD(e, 8)
 };
 struct o_103821f5 {
-    struct o_n9382 a_0[1];
+    struct o_n9439 a_0[1];
 };
 struct o_103821f6 {
-    struct o_n9382 a_0[1];
+    struct o_n9439 a_0[1];
 };
-struct o_n9307 {
+struct o_n9361 {
     uint16_t f_0;
     XI_PAD(2, 12)
 };
 struct o_103821f8 {
-    struct o_n9307 a_0[1];
+    struct o_n9361 a_0[1];
 };
 struct o_103821fa {
-    struct o_n9307 a_0[1];
+    struct o_n9361 a_0[1];
 };
 struct o_103821fc {
-    struct o_n9307 a_0[1];
+    struct o_n9361 a_0[1];
 };
 struct o_1038509c {
     unsigned char none;
@@ -62970,17 +62733,17 @@ struct o_10385274 {
 struct o_1038528e {
     unsigned char none;
 };
-struct o_n8933 {
+struct o_n8991 {
     uint8_t a_0[5];
 };
 struct o_10385387 {
-    struct o_n8933 a_0[1];
+    struct o_n8991 a_0[1];
 };
-struct o_n9438 {
+struct o_n9496 {
     uint8_t a_0[5];
 };
 struct o_10385388 {
-    struct o_n9438 a_0[1];
+    struct o_n9496 a_0[1];
 };
 struct o_10385420 {
     unsigned char none;
@@ -63009,24 +62772,24 @@ struct o_10385ea0 {
 struct o_10385eb0 {
     unsigned char none;
 };
-struct o_n9432 {
+struct o_n9490 {
     uint32_t f_0;
     struct o_10024410_9 *f_4;
     XI_PAD(8, 4)
 };
 struct o_103860c0 {
-    struct o_n9432 a_0[1];
+    struct o_n9490 a_0[1];
     XI_PAD(8, 4)
 };
-struct o_n9431 {
+struct o_n9489 {
     struct o_10024410_9 *f_0;
     XI_PAD(4, 4)
 };
 struct o_103860c4 {
-    struct o_n9431 a_0[1];
+    struct o_n9489 a_0[1];
 };
 struct o_103865e0 {
-    struct o_n8410 a_0[1];
+    struct o_n8467 a_0[1];
 };
 struct o_103869c4 {
     XI_PAD(0, 1)
@@ -63034,17 +62797,17 @@ struct o_103869c4 {
 struct o_103869c8 {
     unsigned char none;
 };
-struct o_n9010 {
+struct o_n9070 {
     struct x_menu_conf1 *a_0[6];
 };
 struct o_10386a60 {
-    struct o_n9010 a_0[1];
+    struct o_n9070 a_0[1];
 };
-struct o_n9011 {
+struct o_n9071 {
     struct x_menu_conf1 *a_0[7];
 };
 struct o_10386c88 {
-    struct o_n9011 a_0[1];
+    struct o_n9071 a_0[1];
 };
 struct o_10387c0c {
     unsigned char none;
@@ -63095,49 +62858,49 @@ struct o_10389a74 {
     unsigned char none;
 };
 struct o_10389db0 {
-    struct o_n9435 a_0[1];
+    struct o_n9493 a_0[1];
 };
 struct o_10389df0 {
-    struct o_n9435 a_0[1];
+    struct o_n9493 a_0[1];
 };
 struct o_10389e30 {
-    struct o_n9435 a_0[1];
+    struct o_n9493 a_0[1];
 };
 struct o_10389e70 {
-    struct o_n9435 a_0[1];
+    struct o_n9493 a_0[1];
 };
 struct o_10389eb0 {
-    unsigned char none;
+    struct o_n9441 a_0[1];
 };
 struct o_10389eb4 {
-    unsigned char none;
+    struct o_n9441 a_0[1];
 };
 struct o_10389eb8 {
-    unsigned char none;
+    struct o_n9441 a_0[1];
 };
 struct o_10389ebc {
-    unsigned char none;
+    struct o_n9441 a_0[1];
 };
 struct o_10389ed0 {
-    struct o_n9354 a_0[1];
+    struct o_n9414 a_0[1];
 };
 struct o_10389f10 {
-    struct o_n9354 a_0[1];
+    struct o_n9414 a_0[1];
 };
 struct o_10389fa0 {
-    struct o_n9354 a_0[1];
+    struct o_n9414 a_0[1];
 };
 struct o_10389fe0 {
-    struct o_n9354 a_0[1];
+    struct o_n9414 a_0[1];
 };
 struct o_1038a020 {
-    struct o_n9354 a_0[1];
+    struct o_n9414 a_0[1];
 };
 struct o_1038a0e0 {
-    struct o_n9354 a_0[1];
+    struct o_n9414 a_0[1];
 };
 struct o_1038a120 {
-    struct o_n9354 a_0[1];
+    struct o_n9414 a_0[1];
 };
 struct o_1038a1a8 {
     unsigned char none;
@@ -63221,7 +62984,7 @@ struct o_103b1164 {
 struct o_103b1178 {
     unsigned char none;
 };
-struct o_n9334 {
+struct o_n9392 {
     float f_0;
     unsigned char p_4[4];
     unsigned char p_8[4];
@@ -63233,32 +62996,32 @@ struct o_n9334 {
     unsigned char p_20[4];
 };
 struct o_103b1c10 {
-    struct o_n9334 a_0[1];
+    struct o_n9392 a_0[1];
     XI_PAD(24, 32)
 };
 struct o_103b1c14 {
-    struct o_n9334 a_0[1];
+    struct o_n9392 a_0[1];
 };
 struct o_103b1c18 {
-    struct o_n9334 a_0[1];
+    struct o_n9392 a_0[1];
 };
 struct o_103b1c1c {
-    struct o_n9334 a_0[1];
+    struct o_n9392 a_0[1];
 };
 struct o_103b1c20 {
-    struct o_n9334 a_0[1];
+    struct o_n9392 a_0[1];
 };
 struct o_103b1c24 {
-    struct o_n9334 a_0[1];
+    struct o_n9392 a_0[1];
 };
 struct o_103b1c28 {
-    struct o_n9334 a_0[1];
+    struct o_n9392 a_0[1];
 };
 struct o_103b1c2c {
-    struct o_n9334 a_0[1];
+    struct o_n9392 a_0[1];
 };
 struct o_103b1c30 {
-    struct o_n9334 a_0[1];
+    struct o_n9392 a_0[1];
 };
 struct o_103b24f4 {
     unsigned char none;
@@ -63345,8 +63108,7 @@ struct o_103b3758 {
     unsigned char none;
 };
 struct o_103b379c {
-    uintptr_t f_0;
-    XI_PAD(4, 9)
+    struct o_n9146 a_0[1];
 };
 struct o_103b37ec {
     unsigned char none;
@@ -63379,7 +63141,9 @@ struct o_103b3cfc {
     unsigned char none;
 };
 struct o_103b3d70 {
-    XI_PAD(0, 1)
+    uintptr_t f_0;
+    XI_PAD(4, 24)
+    struct o_n7148 *f_1c;
 };
 struct o_103b3df8 {
     unsigned char none;
@@ -63415,7 +63179,7 @@ struct o_103b41dc {
     unsigned char none;
 };
 struct o_103b4494 {
-    struct o_n9423 a_0[1];
+    struct o_n9481 a_0[1];
 };
 struct o_103b44fc {
     unsigned char none;
@@ -63528,9 +63292,6 @@ struct o_103b4584 {
 struct o_103b45b4 {
     unsigned char none;
 };
-struct o_103b464c {
-    unsigned char none;
-};
 struct o_103b4674 {
     XI_PAD(0, 1)
 };
@@ -63586,18 +63347,6 @@ struct o_103b7ed8 {
     unsigned char none;
 };
 struct o_103b7f58 {
-    unsigned char none;
-};
-struct o_103b7f88 {
-    unsigned char none;
-};
-struct o_103b7fb8 {
-    unsigned char none;
-};
-struct o_103b7ff0 {
-    unsigned char none;
-};
-struct o_103b8028 {
     unsigned char none;
 };
 struct o_103b8060 {
@@ -63756,51 +63505,6 @@ struct o_103ba110 {
 struct o_103ba128 {
     unsigned char none;
 };
-struct o_103ba280 {
-    unsigned char none;
-};
-struct o_103ba2e0 {
-    unsigned char none;
-};
-struct o_103ba2f8 {
-    unsigned char none;
-};
-struct o_103ba314 {
-    unsigned char none;
-};
-struct o_103ba32c {
-    unsigned char none;
-};
-struct o_103ba348 {
-    unsigned char none;
-};
-struct o_103ba368 {
-    unsigned char none;
-};
-struct o_103ba380 {
-    unsigned char none;
-};
-struct o_103ba39c {
-    unsigned char none;
-};
-struct o_103ba3b4 {
-    unsigned char none;
-};
-struct o_103ba3cc {
-    unsigned char none;
-};
-struct o_103ba3e8 {
-    unsigned char none;
-};
-struct o_103ba404 {
-    unsigned char none;
-};
-struct o_103ba424 {
-    unsigned char none;
-};
-struct o_103ba43c {
-    unsigned char none;
-};
 struct o_103ba458 {
     unsigned char none;
 };
@@ -63895,15 +63599,6 @@ struct o_103baf68 {
     unsigned char none;
 };
 struct o_103bb0a4 {
-    unsigned char none;
-};
-struct o_103bb1a8 {
-    unsigned char none;
-};
-struct o_103bb1d4 {
-    unsigned char none;
-};
-struct o_103bb1f8 {
     unsigned char none;
 };
 struct o_103bb218 {
@@ -64143,24 +63838,6 @@ struct o_103bc100 {
 struct o_103bc118 {
     unsigned char none;
 };
-struct o_103bc1a4 {
-    unsigned char none;
-};
-struct o_103bc1d8 {
-    unsigned char none;
-};
-struct o_103bc238 {
-    unsigned char none;
-};
-struct o_103bc26c {
-    unsigned char none;
-};
-struct o_103bc2a4 {
-    unsigned char none;
-};
-struct o_103bc2d8 {
-    unsigned char none;
-};
 struct o_103bc310 {
     unsigned char none;
 };
@@ -64171,27 +63848,6 @@ struct o_103bc368 {
     unsigned char none;
 };
 struct o_103bc390 {
-    unsigned char none;
-};
-struct o_103bc414 {
-    unsigned char none;
-};
-struct o_103bc440 {
-    unsigned char none;
-};
-struct o_103bc478 {
-    unsigned char none;
-};
-struct o_103bc4ac {
-    unsigned char none;
-};
-struct o_103bc4dc {
-    unsigned char none;
-};
-struct o_103bc514 {
-    unsigned char none;
-};
-struct o_103bc554 {
     unsigned char none;
 };
 struct o_103bc66c {
@@ -64282,9 +63938,6 @@ struct o_103bd510 {
     unsigned char none;
 };
 struct o_103bd530 {
-    unsigned char none;
-};
-struct o_103bd5d4 {
     unsigned char none;
 };
 struct o_103bd604 {
@@ -64546,6 +64199,9 @@ struct o_103be7a8 {
     unsigned char none;
 };
 struct o_103be8c0 {
+    unsigned char none;
+};
+struct o_103be8e8 {
     unsigned char none;
 };
 struct o_103be980 {
@@ -64851,10 +64507,10 @@ struct o_103d0798 {
     unsigned char p_4[4];
 };
 struct o_103d09b8 {
-    struct o_n7322 *f_0;
-    struct o_n7321 *f_4;
-    struct o_n7324 *f_8;
-    struct o_n7323 *f_c;
+    struct o_n7349 *f_0;
+    struct o_n7348 *f_4;
+    struct o_n7351 *f_8;
+    struct o_n7350 *f_c;
     struct o_100db8f0_0 *f_10;
     XI_PAD(14, 12)
 };
@@ -65046,7 +64702,7 @@ struct o_1045b778 {
 struct o_1045b820 {
     unsigned char none;
 };
-struct o_n9394 {
+struct o_n9451 {
     uint32_t f_0;
     uint32_t f_4;
     uint32_t f_8;
@@ -65054,7 +64710,7 @@ struct o_n9394 {
     XI_PAD(10, 36)
 };
 struct o_1045f030 {
-    struct o_n9394 a_0[1];
+    struct o_n9451 a_0[1];
     XI_PAD(34, 40)
 };
 struct o_10462698 {
@@ -65100,17 +64756,17 @@ struct o_1047bc0c {
     struct o_10055620_v2 *f_88;
     XI_PAD(8c, 32)
     unsigned char p_ac[4];
-    struct o_n8372 a_b0[25];
+    struct o_n8428 a_b0[25];
     XI_PAD(178, 4)
 };
 struct o_1047bcbc {
-    struct o_n8372 a_0[1];
+    struct o_n8428 a_0[1];
 };
 struct o_1047befc {
-    struct o_n8372 a_0[1];
+    struct o_n8428 a_0[1];
 };
 struct o_1047bf04 {
-    struct o_n8372 a_0[1];
+    struct o_n8428 a_0[1];
 };
 struct o_1047bf18 {
     union {
@@ -65119,7 +64775,7 @@ struct o_1047bf18 {
     };
 };
 struct o_1047bf38 {
-    struct o_n8372 a_0[1];
+    struct o_n8428 a_0[1];
 };
 struct o_1047bf44 {
     uintptr_t f_0;
@@ -65128,7 +64784,7 @@ struct o_1047bf4c {
     uintptr_t f_0;
 };
 struct o_1047c110 {
-    struct o_n8410 a_0[1];
+    struct o_n8467 a_0[1];
 };
 struct o_1047cad0 {
     uint32_t f_0;
@@ -65142,10 +64798,10 @@ struct o_1047d12c {
     };
 };
 struct o_1047d220 {
-    uintptr_t f_0;
-    struct o_n7307 *f_4;
-    uintptr_t f_8;
-    struct o_n7308 *f_c;
+    XI_PAD(0, 4)
+    struct o_10257ca0_v5 *f_4;
+    XI_PAD(8, 4)
+    struct o_10257ca0_v9 *f_c;
 };
 struct o_1047d3a8 {
     XI_PAD(0, 4)
@@ -65335,12 +64991,11 @@ struct o_10480aa8 {
     uint8_t f_0;
     unsigned char p_1[1];
     unsigned char p_2[1];
-    unsigned char p_3[1];
-    uintptr_t f_4;
+    unsigned char p_3[5];
     uintptr_t f_8;
     uintptr_t f_c;
     unsigned char p_10[4];
-    struct o_n7856 *f_14;
+    struct o_n7916 *f_14;
     unsigned char p_18[8];
 };
 struct o_10480aa9 {
@@ -65366,9 +65021,6 @@ struct o_10482f18 {
         uint32_t f_0_4;
         uint8_t f_0_1;
     };
-};
-struct o_10482f30 {
-    uint32_t f_0;
 };
 struct o_10482f40 {
     union {
@@ -65451,13 +65103,13 @@ struct o_10485a70 {
         uint8_t f_0_1;
     };
 };
-struct o_n9345 {
+struct o_n9403 {
     uint8_t f_0;
     XI_PAD(1, 315)
     unsigned char p_13c[4];
 };
 struct o_10485a78 {
-    struct o_n9345 a_0[1];
+    struct o_n9403 a_0[1];
     XI_PAD(140, 24)
 };
 struct o_10485f7a {
@@ -65516,12 +65168,8 @@ struct o_104886b8 {
         uint8_t f_0_1;
     };
 };
-struct o_n8496 {
-    uintptr_t f_0;
-    XI_PAD(4, 12)
-};
 struct o_104887f8 {
-    struct o_n8496 a_0[1];
+    struct o_100af7e0_2 a_0[1];
 };
 struct o_10488800 {
     uintptr_t a_0[1];
@@ -65539,10 +65187,10 @@ struct o_1048892c {
     };
 };
 struct o_10488980 {
-    struct o_n8496 a_0[1];
+    struct o_100af7e0_2 a_0[1];
 };
 struct o_10488a00 {
-    struct o_n8496 a_0[1];
+    struct o_100af7e0_2 a_0[1];
 };
 struct o_10488b00 {
     union {
@@ -65554,7 +65202,7 @@ struct o_10488b08 {
     struct o_100631b0_v20 a_0[1];
 };
 struct o_10489108 {
-    uintptr_t f_0;
+    XI_PAD(0, 3)
 };
 struct o_104898f8 {
     union {
@@ -65568,50 +65216,28 @@ struct o_10489940 {
         uint8_t f_0_1;
     };
 };
-struct o_104899b8 {
+struct o_n9467 {
     uintptr_t f_0;
-    struct o_n7452 *f_4;
-    struct o_n7305 *f_8;
-    struct o_n7306 *f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    uintptr_t f_40;
-    XI_PAD(44, 12)
-    struct o_n9408 a_50[428];
-    uintptr_t f_700;
-    uintptr_t f_704;
-    XI_PAD(708, 4)
-    struct o_10259ea0_v13 *f_70c;
-    struct o_1001b0f0_v29 *f_710;
+};
+struct o_104899b8 {
+    struct o_n9434 a_0[10];
+    struct o_n9467 a_50[431];
+    struct o_10259ea0_v14 *f_70c;
+    struct o_1001b0f0_v30 *f_710;
     XI_PAD(714, 124)
-    struct o_n7305 *f_790;
-    struct o_n7306 *f_794;
-    XI_PAD(798, 64)
-    struct o_n9408 a_7d8[3];
-    struct o_n7307 *f_7e4;
+    struct o_n7486 *f_790;
+    struct o_n7224 *f_794;
+    XI_PAD(798, 76)
+    struct o_10257ca0_v5 *f_7e4;
     XI_PAD(7e8, 4)
-    struct o_n7308 *f_7ec;
-    XI_PAD(7f0, 8)
-    struct o_n7305 *f_7f8;
-    struct o_n7306 *f_7fc;
-    XI_PAD(800, 76)
-    struct o_n7307 *f_84c;
-    XI_PAD(850, 4)
-    struct o_n7308 *f_854;
-    XI_PAD(858, 8)
-    struct o_n7305 *f_860;
-    struct o_n7306 *f_864;
+    struct o_10257ca0_v9 *f_7ec;
+    XI_PAD(7f0, 112)
+    struct o_n7486 *f_860;
+    struct o_n7224 *f_864;
     XI_PAD(868, 76)
-    struct o_n7307 *f_8b4;
+    struct o_10257ca0_v5 *f_8b4;
     XI_PAD(8b8, 4)
-    struct o_n7308 *f_8bc;
-    XI_PAD(8c0, 80)
-    struct o_n9408 a_910[3];
-    struct o_n7307 *f_91c;
-    XI_PAD(920, 4)
-    struct o_n7308 *f_924;
+    struct o_10257ca0_v9 *f_8bc;
 };
 struct o_1048a2e0 {
     uint32_t f_0;
@@ -65645,6 +65271,11 @@ struct o_1048fed0 {
 };
 struct o_10492e18 {
     XI_PAD(0, 110533)
+};
+struct o_104adde0 {
+    uintptr_t f_0;
+    unsigned char p_4[1360];
+    unsigned char p_554[8];
 };
 struct o_104adde4 {
     unsigned char none;
@@ -65767,15 +65398,16 @@ struct o_105786b8 {
 };
 struct o_105786d8 {
     uintptr_t f_0;
-    struct o_10065250_v108 *f_4;
-    XI_PAD(8, 8)
+    struct o_10065250_v113 *f_4;
+    uintptr_t f_8;
+    XI_PAD(c, 4)
     uintptr_t f_10;
     uint32_t *f_14;
-    XI_PAD(18, 76)
-    uintptr_t f_64;
+    uintptr_t f_18;
+    XI_PAD(1c, 76)
     uintptr_t f_68;
-    uintptr_t f_6c;
-    struct o_n7308 *f_70;
+    XI_PAD(6c, 4)
+    struct o_10257ca0_v9 *f_70;
     XI_PAD(74, 4)
     uintptr_t f_78;
     uintptr_t f_7c;
@@ -65840,11 +65472,11 @@ struct o_10578788 {
     uintptr_t f_15a4;
     XI_PAD(15a8, 2)
 };
-struct o_n8699 {
+struct o_n8749 {
     struct o_10159fb0_v1 a_0[1];
 };
 struct o_10601468 {
-    struct o_n8699 a_0[1];
+    struct o_n8749 a_0[1];
 };
 struct o_1060161b {
     XI_PAD(0, 660)
@@ -65865,11 +65497,11 @@ struct o_10621c8c {
     };
 };
 struct o_10621c90 {
-    struct o_101f7300_v2 a_0[1];
+    struct o_100764c0_v11 a_0[1];
     XI_PAD(10, 4)
 };
 struct o_10621c94 {
-    struct o_101f7300_v2 a_0[1];
+    struct o_100764c0_v11 a_0[1];
 };
 struct o_10631ed0 {
     uintptr_t f_0;
@@ -65892,27 +65524,27 @@ struct o_10632048 {
     struct o_10178530_v17 a_0[1];
     XI_PAD(70, 76)
 };
-struct o_n9324 {
+struct o_n9381 {
     uint32_t f_0;
     XI_PAD(4, 108)
 };
 struct o_10632058 {
-    struct o_n9324 a_0[1];
+    struct o_n9381 a_0[1];
 };
 struct o_1063207c {
-    struct o_n9324 a_0[1];
+    struct o_n9381 a_0[1];
 };
 struct o_10632080 {
-    struct o_n9324 a_0[1];
+    struct o_n9381 a_0[1];
 };
 struct o_10632084 {
-    struct o_n9324 a_0[1];
+    struct o_n9381 a_0[1];
 };
 struct o_1063208c {
     unsigned char none;
 };
 struct o_10632094 {
-    struct o_n9324 a_0[1];
+    struct o_n9381 a_0[1];
 };
 struct o_1063908c {
     unsigned char none;
@@ -65985,7 +65617,7 @@ struct o_1065ca58 {
     unsigned char p_5d[1];
 };
 struct o_1065cb1c {
-    struct o_n8344 a_0[1];
+    struct o_n8401 a_0[1];
 };
 struct o_1065cb28 {
     unsigned char none;
@@ -66078,42 +65710,42 @@ struct o_106637a9 {
         uint8_t f_0_1;
     };
 };
-struct o_n9346 {
+struct o_n9405 {
     uintptr_t f_0;
     unsigned char p_4[4];
     unsigned char p_8[4];
     unsigned char p_c[4];
 };
 struct o_106637ac {
-    struct o_n9346 a_0[1];
+    struct o_n9405 a_0[1];
     unsigned char p_10[4];
     unsigned char p_14[4];
     unsigned char p_18[4];
 };
-struct o_n9322 {
+struct o_n9379 {
     uint32_t f_0;
     XI_PAD(4, 12)
 };
 struct o_106637b0 {
-    struct o_n9322 a_0[1];
+    struct o_n9379 a_0[1];
 };
 struct o_106637b4 {
-    struct o_n9322 a_0[1];
+    struct o_n9379 a_0[1];
 };
 struct o_106637b8 {
-    struct o_101f7300_v2 a_0[1];
+    struct o_100764c0_v11 a_0[1];
 };
 struct o_106637e4 {
-    struct o_101f7300_v2 a_0[1];
+    struct o_100764c0_v11 a_0[1];
     unsigned char p_10[8];
 };
 struct o_106637e8 {
-    struct o_101f7300_v2 a_0[1];
+    struct o_100764c0_v11 a_0[1];
 };
 struct o_106637ec {
-    struct o_101f7300_v2 a_0[1];
+    struct o_100764c0_v11 a_0[1];
 };
-struct o_n9455 {
+struct o_n9510 {
     uintptr_t f_0;
     XI_PAD(4, 8)
     uintptr_t f_c;
@@ -66130,8 +65762,8 @@ struct o_n9455 {
 struct o_106646a8 {
     struct o_10159fb0_v1 a_0[3];
     XI_PAD(7bc, 72)
-    struct o_n9455 a_804[4];
-    struct o_n7133 *a_1224[82];
+    struct o_n9510 a_804[4];
+    struct o_n7149 *a_1224[82];
 };
 struct o_10666e74 {
     union {
@@ -66148,24 +65780,24 @@ struct o_10666e80 {
 struct o_10666e88 {
     uintptr_t **a_0[1];
 };
-struct o_n7562 {
+struct o_n7602 {
     union {
         uint16_t f_0_2;
         uint8_t f_0_1;
     };
 };
 struct o_10666eac {
-    struct o_n7562 a_0[2];
+    struct o_n7602 a_0[2];
 };
 struct o_10666ec0 {
-    struct o_n8410 a_0[31];
+    struct o_n8467 a_0[31];
     XI_PAD(f8, 4)
 };
 struct o_10667034 {
-    struct o_10067de0_1 a_0[2];
+    struct o_10064440_0 a_0[2];
 };
 struct o_10667035 {
-    struct o_10067de0_1 a_0[2];
+    struct o_10064440_0 a_0[2];
 };
 struct o_10667044 {
     uint32_t f_0;
@@ -66173,15 +65805,37 @@ struct o_10667044 {
 };
 struct o_10667050 {
     uintptr_t f_0;
-    struct o_1030587a_1 *f_4;
-    struct o_n7116 *f_8;
+    struct o_n7126 *f_4;
+    struct o_n7127 *f_8;
     uintptr_t f_c;
+    XI_PAD(10, 4)
+    struct o_10257ca0_v5 *f_14;
+    XI_PAD(18, 4)
+    struct o_10257ca0_v9 *f_1c;
+    uintptr_t f_20;
+    XI_PAD(24, 64)
+    uintptr_t f_64;
+    uintptr_t f_68;
+    uintptr_t f_6c;
+    uintptr_t f_70;
+    uintptr_t f_74;
 };
 struct o_106670c8 {
     uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
+    struct o_n7126 *f_4;
+    struct o_n7127 *f_8;
     uintptr_t f_c;
+    XI_PAD(10, 4)
+    struct o_10257ca0_v5 *f_14;
+    XI_PAD(18, 4)
+    struct o_10257ca0_v9 *f_1c;
+    uintptr_t f_20;
+    XI_PAD(24, 64)
+    uintptr_t f_64;
+    uintptr_t f_68;
+    uintptr_t f_6c;
+    uintptr_t f_70;
+    uintptr_t f_74;
 };
 struct o_10667140 {
     uint32_t f_0;
@@ -66200,15 +65854,26 @@ struct o_106679e2 {
 };
 struct o_106679e8 {
     uintptr_t f_0;
-    struct o_1030587a_1 *f_4;
-    struct o_n7116 *f_8;
+    struct o_n7126 *f_4;
+    struct o_n7127 *f_8;
     uintptr_t f_c;
+    XI_PAD(10, 4)
+    struct o_10257ca0_v5 *f_14;
+    XI_PAD(18, 4)
+    struct o_10257ca0_v9 *f_1c;
+    uintptr_t f_20;
+    XI_PAD(24, 64)
+    uintptr_t f_64;
+    uintptr_t f_68;
+    uintptr_t f_6c;
+    uintptr_t f_70;
+    uintptr_t f_74;
 };
 struct o_10667a90 {
     struct o_1022d620_v1 a_0[1];
 };
 struct o_106689e0 {
-    struct o_n9433 a_0[1];
+    struct o_n9491 a_0[1];
 };
 struct o_10668a48 {
     XI_PAD(0, 4)
@@ -66270,9 +65935,9 @@ struct o_1099b13c {
     XI_PAD(1c, 16)
     unsigned char p_2c[8];
     unsigned char p_34[12];
-    struct o_n7861 *f_40;
+    struct o_n7921 *f_40;
     unsigned char p_44[4];
-    struct o_n7860 *f_48;
+    struct o_n7920 *f_48;
     unsigned char p_4c[8];
     uintptr_t f_54;
     XI_PAD(58, 8)
@@ -66297,11 +65962,11 @@ struct o_1099b1d0 {
     struct o_10273180_v31 a_0[1];
     XI_PAD(34, 48)
 };
-struct o_n9070 {
+struct o_n9133 {
     XI_PAD(0, 92)
     uintptr_t f_5c;
-    uint32_t f_60;
-    uint32_t f_64;
+    uintptr_t f_60;
+    uintptr_t f_64;
     uint32_t f_68;
     uint32_t f_6c;
     uint32_t f_70;
@@ -66310,30 +65975,30 @@ struct o_n9070 {
     XI_PAD(7c, 92)
 };
 struct o_1099b33c {
-    struct o_n9070 a_0[1];
+    struct o_n9133 a_0[1];
     XI_PAD(7c, 120)
 };
 struct o_1099bb9c {
     struct o_10061380_7 a_0[1];
     XI_PAD(38, 48)
 };
-struct o_n9400 {
+struct o_n9457 {
     uint32_t f_0;
     XI_PAD(4, 52)
 };
 struct o_1099bbb0 {
-    struct o_n9400 a_0[1];
+    struct o_n9457 a_0[1];
 };
 struct o_1099bbb4 {
-    struct o_n9400 a_0[1];
+    struct o_n9457 a_0[1];
 };
 struct o_1099bbb8 {
-    struct o_n9400 a_0[1];
+    struct o_n9457 a_0[1];
 };
 struct o_1099bbbc {
-    struct o_n9400 a_0[1];
+    struct o_n9457 a_0[1];
 };
-struct o_n9358 {
+struct o_n9418 {
     union {
         uint32_t f_0_4;
         uint8_t f_0_1;
@@ -66341,63 +66006,63 @@ struct o_n9358 {
     XI_PAD(4, 16)
 };
 struct o_1099c514 {
-    struct o_n9358 a_0[1];
+    struct o_n9418 a_0[1];
 };
-struct o_n9344 {
+struct o_n9402 {
     uint32_t f_0;
     XI_PAD(4, 380)
 };
 struct o_1099c604 {
-    struct o_n9344 a_0[1];
+    struct o_n9402 a_0[1];
 };
-struct o_n9327 {
+struct o_n9384 {
     XI_PAD(0, 8)
-    struct o_10281c10_v16 **f_8;
+    uintptr_t f_8;
     struct o_100030c0_v5 **f_c;
     XI_PAD(10, 16)
     unsigned char p_20[4];
     unsigned char p_24[12];
-    struct o_10281c10_v16 **f_30;
+    uintptr_t f_30;
     struct o_100030c0_v5 **f_34;
     XI_PAD(38, 32)
     uintptr_t f_58;
 };
-struct o_n9085 {
-    struct o_10281c10_v16 **f_0;
+struct o_n9144 {
+    uintptr_t f_0;
     struct o_100030c0_v5 **f_4;
     XI_PAD(8, 32)
     uintptr_t f_28;
 };
 struct o_1099d608 {
-    struct o_n9327 a_0[1];
+    struct o_n9384 a_0[1];
     XI_PAD(28, 8)
-    struct o_n9085 a_30[1];
+    struct o_n9144 a_30[1];
     XI_PAD(58, 4)
 };
-struct o_n9404 {
+struct o_n9462 {
     uint32_t f_0;
     XI_PAD(4, 12)
-    struct o_10281c10_v16 **f_10;
+    uintptr_t f_10;
     struct o_100030c0_v5 **f_14;
     XI_PAD(18, 32)
     uintptr_t f_38;
 };
 struct o_1099d628 {
-    struct o_n9404 a_0[1];
+    struct o_n9462 a_0[1];
 };
-struct o_n9405 {
+struct o_n9463 {
     uint32_t f_0;
     XI_PAD(4, 8)
-    struct o_10281c10_v16 **f_c;
+    uintptr_t f_c;
     struct o_100030c0_v5 **f_10;
     XI_PAD(14, 32)
     uintptr_t f_34;
 };
 struct o_1099d62c {
-    struct o_n9405 a_0[1];
+    struct o_n9463 a_0[1];
 };
 struct o_1099d638 {
-    struct o_n9085 a_0[1];
+    struct o_n9144 a_0[1];
 };
 struct o_109a27a8 {
     XI_PAD(0, 4)
@@ -66419,7 +66084,7 @@ struct o_109aab48 {
     struct o_100fcf00_1 a_0[1];
 };
 struct o_109aeac8 {
-    unsigned char none;
+    struct o_n9376 a_0[1];
 };
 struct o_109aebd8 {
     union {
@@ -66478,13 +66143,13 @@ struct o_109f81c0 {
     unsigned char none;
 };
 struct o_109f82e0 {
-    struct o_n7476 *f_0;
+    struct o_n7513 *f_0;
 };
 struct o_109f9560 {
     XI_PAD(0, 1)
     unsigned char p_1[3];
 };
-struct o_n7076 {
+struct o_n7087 {
     uintptr_t f_0;
     XI_PAD(4, 8)
     uintptr_t f_c;
@@ -66493,45 +66158,40 @@ struct o_n7076 {
     uintptr_t f_18;
     XI_PAD(1c, 10)
 };
-struct o_n7077 {
-    struct o_n7851 *f_0;
+struct o_n7089 {
+    struct o_n7911 *f_0;
 };
-struct o_n7078 {
-    struct o_n7239 *f_0;
+struct o_n7090 {
+    struct o_n7257 *f_0;
 };
-struct o_n7080 {
-    struct o_n8344 a_0[1];
-    struct o_n7086 *f_4;
-    struct o_n7087 *f_8;
-    struct o_n7084 *f_c;
-    struct o_n7085 *f_10;
+struct o_n7092 {
+    struct o_n8401 a_0[1];
+    struct o_n7103 *f_4;
+    struct o_n7104 *f_8;
+    struct o_n7101 *f_c;
+    struct o_n7102 *f_10;
     uintptr_t f_14;
     XI_PAD(18, 20)
-    struct o_n7083 **f_2c;
-    XI_PAD(30, 20)
+    struct o_n7100 **f_2c;
+    XI_PAD(30, 8)
 };
-struct o_n7082 {
-    XI_PAD(0, 320)
-    uintptr_t f_140;
-    uintptr_t f_144;
-    uintptr_t f_148;
-    XI_PAD(14c, 4)
+struct o_n7094 {
+    XI_PAD(0, 336)
     float f_150;
     XI_PAD(154, 4)
     float f_158;
-    XI_PAD(15c, 44)
 };
-struct o_n7083 {
-    struct o_n8344 a_0[1];
-    struct o_n7086 *f_4;
-    struct o_n7087 *f_8;
-    struct o_n7084 *f_c;
-    struct o_n7085 *f_10;
+struct o_n7100 {
+    struct o_n8401 a_0[1];
+    struct o_n7103 *f_4;
+    struct o_n7104 *f_8;
+    struct o_n7101 *f_c;
+    struct o_n7102 *f_10;
     XI_PAD(14, 24)
-    struct o_n7083 **f_2c;
-    XI_PAD(30, 20)
+    struct o_n7100 **f_2c;
+    XI_PAD(30, 8)
 };
-struct o_n9281 {
+struct o_n9335 {
     uint32_t f_0;
     XI_PAD(4, 4)
     uint32_t f_8;
@@ -66541,26 +66201,19 @@ struct o_n9281 {
     uint16_t f_1a;
     XI_PAD(1c, 24)
 };
-struct o_n7088 {
+struct o_n7105 {
     XI_PAD(0, 20)
-    struct o_n9281 a_14[1];
+    struct o_n9335 a_14[1];
 };
-struct o_n7094 {
-    struct o_n7182 *f_0;
-    XI_PAD(4, 108)
-    struct o_n7181 *f_70;
-    XI_PAD(74, 20)
-    uintptr_t f_88;
-};
-struct o_n7097 {
-    struct o_n7097 *f_0;
+struct o_n7110 {
+    struct o_n7110 *f_0;
     XI_PAD(4, 218)
 };
-struct o_n7098 {
-    struct o_n8344 a_0[6];
+struct o_n7111 {
+    struct o_n8401 a_0[6];
 };
-struct o_n7099 {
-    struct o_n7113 *f_0;
+struct o_n7112 {
+    struct o_n7124 *f_0;
     uintptr_t f_4;
     uint32_t f_8;
     XI_PAD(c, 56)
@@ -66568,10 +66221,10 @@ struct o_n7099 {
     XI_PAD(48, 24)
     struct o_10003710_t3 *f_60;
 };
-struct o_n7105 {
+struct o_n7116 {
     uintptr_t f_0;
     uintptr_t f_4;
-    struct o_n7105 **f_8;
+    struct o_n7116 **f_8;
     uintptr_t f_c;
     XI_PAD(10, 4)
     uintptr_t f_14;
@@ -66579,7 +66232,7 @@ struct o_n7105 {
     uintptr_t f_1c;
     XI_PAD(20, 8)
 };
-struct o_n7106 {
+struct o_n7117 {
     XI_PAD(0, 24)
     uint32_t f_18;
     uint32_t f_1c;
@@ -66589,84 +66242,94 @@ struct o_n7106 {
     XI_PAD(80, 256)
     uint32_t f_180;
 };
-struct o_n7110 {
-    struct o_n7111 *f_0;
+struct o_n7121 {
+    uintptr_t f_0;
     struct o_10043f00_v2 a_4[3];
     XI_PAD(64, 16)
     uintptr_t f_74;
     XI_PAD(78, 8)
-    struct o_10003710_v50 *f_80;
+    struct o_10003710_v53 *f_80;
     XI_PAD(84, 4)
 };
-struct o_n7111 {
-    uint32_t f_0;
-    XI_PAD(4, 20)
-    uint32_t f_18;
-};
-struct o_n7112 {
+struct o_n7122 {
     XI_PAD(0, 36)
     uint32_t f_24;
     XI_PAD(28, 4)
 };
-struct o_n7113 {
-    struct o_n7113 *f_0;
+struct o_n7124 {
+    struct o_n7124 *f_0;
     uintptr_t f_4;
     XI_PAD(8, 60)
     uintptr_t f_44;
     XI_PAD(48, 24)
     struct o_10003710_t3 *f_60;
 };
-struct o_n7116 {
+struct o_n7126 {
+    XI_PAD(0, 40)
+    uintptr_t f_28;
+};
+struct o_n7127 {
     struct o_1006bba0_0 a_0[1];
 };
-struct o_n7119 {
+struct o_n7132 {
     XI_PAD(0, 4)
     uintptr_t f_4;
-    struct o_n7119 *f_8;
+    struct o_n7132 *f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     XI_PAD(18, 4)
     struct o_10062ed0_10 *f_1c;
 };
-struct o_n7126 {
+struct o_n7138 {
+    struct o_n7099 *f_0;
+    XI_PAD(4, 4)
+    struct o_n7096 *f_8;
+    XI_PAD(c, 8)
+    struct o_n7097 *f_14;
+    XI_PAD(18, 36)
+    struct o_n7098 *f_3c;
+    XI_PAD(40, 116)
+    struct o_n7095 *f_b4;
+    XI_PAD(b8, 424)
+    struct o_n7094 *f_260;
+};
+struct o_n7140 {
     XI_PAD(0, 484)
     uint32_t f_1e4;
     XI_PAD(1e8, 284)
     uint32_t f_304;
 };
-struct o_n7130 {
-    struct o_n9423 a_0[1];
-    struct o_n7236 **f_60;
-    uintptr_t f_64;
-    uintptr_t f_68;
-    XI_PAD(6c, 4)
-    uintptr_t f_70;
-    uintptr_t f_74;
-    XI_PAD(78, 36)
+struct o_n7145 {
+    struct o_n9481 a_0[1];
+    XI_PAD(60, 60)
     uint32_t *f_9c;
     XI_PAD(a0, 8)
     uint8_t f_a8;
     XI_PAD(a9, 3)
 };
-struct o_n9396 {
+struct o_n9453 {
     uint32_t f_0;
     float f_4;
     float f_8;
     float f_c;
     XI_PAD(10, 8)
 };
-struct o_n7131 {
-    struct o_n9396 a_0[1];
+struct o_n7146 {
+    struct o_n9453 a_0[1];
     XI_PAD(14, 4)
 };
-struct o_n7132 {
+struct o_n7147 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
     struct x_menu_conf1 a_10[4];
 };
-struct o_n7134 {
+struct o_n7148 {
+    XI_PAD(0, 104)
+    struct o_n9330 *f_68;
+};
+struct o_n7150 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     XI_PAD(8, 4)
@@ -66676,23 +66339,34 @@ struct o_n7134 {
     uintptr_t f_78;
     XI_PAD(7c, 168)
 };
-struct o_n7135 {
+struct o_n7151 {
     uintptr_t f_0;
-    XI_PAD(4, 20)
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
     uint32_t f_18;
-    XI_PAD(1c, 32)
-    uint32_t f_3c;
-    XI_PAD(40, 300)
+    XI_PAD(1c, 4)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
+    XI_PAD(30, 8)
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    XI_PAD(48, 292)
 };
-struct o_n9362 {
-    struct o_n9277 *f_0;
+struct o_n9422 {
+    struct o_n9329 *f_0;
     XI_PAD(4, 80)
 };
-struct o_n7138 {
+struct o_n7156 {
     XI_PAD(0, 72)
-    struct o_n9362 a_48[1];
+    struct o_n9422 a_48[1];
 };
-struct o_n7139 {
+struct o_n7157 {
     uintptr_t f_0;
     uintptr_t f_4;
     struct o_1010a640_6 *f_8;
@@ -66700,68 +66374,69 @@ struct o_n7139 {
     uintptr_t f_64;
     uintptr_t f_68;
 };
-struct o_n7140 {
-    struct o_n7139 *f_0;
+struct o_n7158 {
+    struct o_n7157 *f_0;
     uintptr_t f_4;
-    struct o_n7140 *f_8;
+    struct o_n7158 *f_8;
 };
-struct o_n7141 {
+struct o_n7159 {
     uint32_t **f_0;
     XI_PAD(4, 4)
-    struct o_n7141 *f_8;
+    struct o_n7159 *f_8;
 };
-struct o_n7144 {
+struct o_n7162 {
     XI_PAD(0, 36)
     uint32_t f_24;
     XI_PAD(28, 28)
 };
-struct o_n7146 {
+struct o_n7164 {
     XI_PAD(0, 52)
     uint32_t f_34;
     XI_PAD(38, 12)
 };
-struct o_n7151 {
+struct o_n7169 {
     XI_PAD(0, 112)
     uintptr_t f_70;
     XI_PAD(74, 2)
 };
-struct o_n7155 {
-    struct o_n7081 *f_0;
+struct o_n7176 {
+    struct o_n7093 *f_0;
     XI_PAD(4, 4)
-    struct o_n7091 *f_8;
-    XI_PAD(c, 4)
-    struct o_n7090 *f_10;
-    XI_PAD(14, 12)
+    struct o_n7096 *f_8;
+    XI_PAD(c, 8)
+    struct o_n7097 *f_14;
+    XI_PAD(18, 8)
     uint16_t f_20;
     uint16_t f_22;
-    XI_PAD(24, 144)
-    struct o_n7092 *f_b4;
+    XI_PAD(24, 24)
+    struct o_n7098 *f_3c;
+    XI_PAD(40, 116)
+    struct o_n7095 *f_b4;
     XI_PAD(b8, 424)
-    struct o_n7082 *f_260;
-    XI_PAD(264, 408)
+    struct o_n7094 *f_260;
 };
-struct o_n7161 {
+struct o_n7182 {
     uintptr_t f_0;
     XI_PAD(4, 8)
-    struct o_100255c0_v203 **f_c;
+    struct o_100255c0_v204 **f_c;
     struct o_100035b0_v27 **a_10[32];
     struct o_1000fe50_1 **f_90;
     XI_PAD(94, 4)
-    struct o_n9290 a_98[8];
+    struct o_n8338 a_98[8];
     XI_PAD(158, 1)
 };
-struct o_n7162 {
+struct o_n7183 {
     XI_PAD(0, 172)
     uint32_t f_ac;
     uint32_t f_b0;
     uint32_t f_b4;
 };
-struct o_n7164 {
+struct o_n7185 {
     uintptr_t f_0;
     XI_PAD(4, 12)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 4)
+    uintptr_t f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     XI_PAD(24, 56)
@@ -66770,23 +66445,30 @@ struct o_n7164 {
     uintptr_t f_64;
     uintptr_t f_68;
     uintptr_t f_6c;
-    struct o_n7395 *a_70[33];
+    struct o_n7422 *a_70[33];
 };
-struct o_n7166 {
+struct o_n7187 {
     XI_PAD(0, 6)
     uint16_t f_6;
     uint16_t f_8;
 };
-struct o_n7169 {
+struct o_n7188 {
+    struct o_n7204 *f_0;
+    XI_PAD(4, 108)
+    struct o_n7203 *f_70;
+    XI_PAD(74, 20)
+    uintptr_t f_88;
+};
+struct o_n7191 {
     XI_PAD(0, 32)
     uintptr_t f_20;
 };
-struct o_n7171 {
+struct o_n7193 {
     XI_PAD(0, 4)
-    struct o_n7171 *f_4;
+    struct o_n7193 *f_4;
     XI_PAD(8, 8)
 };
-struct o_n7172 {
+struct o_n7194 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -66800,12 +66482,14 @@ struct o_n7172 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[8];
-    struct o_n7172 *f_54;
-    struct o_n7173 *f_58;
-    XI_PAD(5c, 88)
+    struct o_n8401 a_34[8];
+    struct o_n7194 *f_54;
+    struct o_n7195 *f_58;
+    XI_PAD(5c, 20)
+    struct o_n7141 *f_70;
+    XI_PAD(74, 1340)
 };
-struct o_n7173 {
+struct o_n7195 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -66819,25 +66503,25 @@ struct o_n7173 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[9];
+    struct o_n8401 a_34[9];
 };
-struct o_n7175 {
+struct o_n7197 {
     struct o_10001cc0_1 *f_0;
     XI_PAD(4, 40)
-    struct o_n7175 *f_2c;
+    struct o_n7197 *f_2c;
 };
-struct o_n7176 {
+struct o_n7198 {
     uintptr_t f_0;
     XI_PAD(4, 40)
     uintptr_t f_2c;
-    struct o_n7176 *f_30;
+    struct o_n7198 *f_30;
 };
-struct o_n7179 {
+struct o_n7201 {
     uintptr_t f_0;
     XI_PAD(4, 40)
-    struct o_n7179 *f_2c;
+    struct o_n7201 *f_2c;
 };
-struct o_n7181 {
+struct o_n7203 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -66881,19 +66565,25 @@ struct o_n7181 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[28];
+    struct o_n9351 a_ac[28];
     uint16_t f_11c;
-    XI_PAD(11e, 392)
+    XI_PAD(11e, 18)
 };
-struct o_n7182 {
-    struct o_n8344 a_0[255];
+struct o_n7204 {
+    XI_PAD(0, 204)
+    uint32_t f_cc;
+    XI_PAD(d0, 812)
 };
-struct o_n7183 {
+struct o_n7205 {
     uintptr_t f_0;
-    XI_PAD(4, 20)
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
     uint32_t f_18;
 };
-struct o_n7184 {
+struct o_n7206 {
     XI_PAD(0, 62)
     uint32_t f_3e;
     XI_PAD(42, 31)
@@ -66903,148 +66593,138 @@ struct o_n7184 {
     uint8_t f_85;
     uint8_t f_86;
 };
-struct o_n9294 {
+struct o_n9349 {
     struct o_100e5e80_8 *f_0;
     XI_PAD(4, 80)
 };
-struct o_n7189 {
+struct o_n7211 {
     XI_PAD(0, 72)
-    struct o_n9294 a_48[1];
+    struct o_n9349 a_48[1];
 };
-struct o_n7193 {
+struct o_n7215 {
     struct x_YkAlbum a_0[1];
 };
-struct o_n7194 {
+struct o_n7216 {
     struct o_10220cf0_r *a_0[2];
     struct o_1012aa30_3 *f_8;
 };
-struct o_n7197 {
-    struct o_n7239 *f_0;
+struct o_n7217 {
+    uintptr_t a_0[2];
 };
-struct o_n7199 {
+struct o_n7220 {
+    struct o_n7257 *f_0;
+};
+struct o_n7222 {
     XI_PAD(0, 48)
     uint32_t f_30;
     uint32_t f_34;
     XI_PAD(38, 5)
     uint8_t f_3d;
 };
-struct o_n9436 {
-    uint32_t f_0;
-    uintptr_t f_4;
-    XI_PAD(8, 4)
+struct o_n8898 {
+    struct o_101c5bb0_v1 a_0[1];
+    XI_PAD(10, 8)
 };
-struct o_n9456 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
+struct o_n7224 {
+    struct o_n8898 a_0[1];
+    XI_PAD(10, 8)
 };
-struct o_n7201 {
-    struct o_n9436 a_0[1];
-    struct o_n9456 a_8[1];
-};
-struct o_n7203 {
+struct o_n7226 {
     uintptr_t f_0;
     uint32_t f_4;
-    XI_PAD(8, 356)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 8)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
+    XI_PAD(30, 8)
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    XI_PAD(48, 292)
 };
-struct o_n7206 {
-    struct o_n8344 a_0[24];
+struct o_n7229 {
+    struct o_n8401 a_0[24];
     XI_PAD(60, 3)
 };
-struct o_n7207 {
+struct o_n7230 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 461)
-    struct o_n9285 a_1d5[1215];
+    struct o_n9340 a_1d5[1215];
 };
-struct o_n7208 {
-    struct o_n7550 *f_0;
+struct o_n7231 {
+    struct o_n7589 *f_0;
 };
-struct o_n7210 {
+struct o_n7233 {
     XI_PAD(0, 7608)
     uintptr_t f_1db8;
     XI_PAD(1dbc, 4)
     uintptr_t f_1dc0;
     XI_PAD(1dc4, 1436)
 };
-struct o_n7213 {
+struct o_n7236 {
     XI_PAD(0, 4)
     uint32_t f_4;
     XI_PAD(8, 4)
-    struct o_n7254 *a_c[18];
-    struct o_100493f0_v7 *f_54;
+    struct o_n7278 *a_c[18];
+    struct o_100255c0_1 *f_54;
 };
-struct o_n7214 {
-    struct o_n7213 *f_0;
+struct o_n7237 {
+    struct o_n7236 *f_0;
     XI_PAD(4, 4)
-    struct o_n7214 *f_8;
+    struct o_n7237 *f_8;
 };
-struct o_n7218 {
+struct o_n7239 {
+    XI_PAD(0, 32)
+    uintptr_t f_20;
+    XI_PAD(24, 4)
+    uint32_t f_28;
+};
+struct o_n7240 {
     XI_PAD(0, 8)
     uint32_t f_8;
     XI_PAD(c, 32)
     uint32_t f_2c;
 };
-struct o_n7220 {
+struct o_n7242 {
     XI_PAD(0, 4156)
     uintptr_t f_103c;
     XI_PAD(1040, 4)
     uint32_t f_1044;
 };
-struct o_n7221 {
-    union {
-        uint8_t a_0_1[2];
-        uint16_t a_0_2[1];
-    };
+struct o_n7243 {
+    XI_PAD(0, 2)
     uint16_t a_2[1];
 };
-struct o_n9414 {
+struct o_n9473 {
     uintptr_t f_0;
-    uint32_t f_4;
-    uint32_t f_8;
+    uintptr_t f_4;
+    uintptr_t f_8;
 };
-struct o_n7222 {
-    struct o_n9414 a_0[1];
+struct o_n7244 {
+    struct o_n9473 a_0[1];
 };
-struct o_n7223 {
+struct o_n7245 {
     XI_PAD(0, 28)
     uint32_t f_1c;
     uint32_t f_20;
     uint32_t f_24;
 };
-struct o_n7232 {
-    struct o_n7419 *f_0;
+struct o_n7254 {
+    struct o_n7451 *f_0;
     XI_PAD(4, 16)
-    struct o_n9247 *f_14;
+    struct o_n9298 *f_14;
 };
-struct o_n7233 {
-    struct o_n7324 a_0[3];
+struct o_n7255 {
+    struct o_n7351 a_0[3];
     XI_PAD(18, 4)
 };
-struct o_n7234 {
-    XI_PAD(0, 20)
-    uintptr_t f_14;
-    uintptr_t f_18;
-};
-struct o_n7235 {
-    void *f_0;
-    XI_PAD(4, 72)
-    uintptr_t f_4c;
-    uintptr_t f_50;
-    uintptr_t f_54;
-    uintptr_t f_58;
-    uintptr_t f_5c;
-    uintptr_t f_60;
-    uintptr_t f_64;
-    XI_PAD(68, 32)
-};
-struct o_n7236 {
-    uint32_t f_0;
-    XI_PAD(4, 28)
-    uint8_t f_20;
-};
-struct o_n7242 {
+struct o_n7261 {
     struct o_10054360_0 *f_0;
     struct o_100d44f0_v3 *f_4;
     uintptr_t f_8;
@@ -67073,7 +66753,7 @@ struct o_n7242 {
     uintptr_t f_64;
     uintptr_t f_68;
     uintptr_t f_6c;
-    struct o_n7244 *f_70;
+    struct o_n7263 *f_70;
     uintptr_t f_74;
     uintptr_t f_78;
     uintptr_t f_7c;
@@ -67088,9 +66768,9 @@ struct o_n7242 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[30];
+    struct o_n9351 a_ac[30];
 };
-struct o_n7244 {
+struct o_n7263 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -67134,173 +66814,183 @@ struct o_n7244 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[76];
+    struct o_n9351 a_ac[76];
 };
-struct o_n7246 {
+struct o_n7267 {
     uintptr_t f_0;
     struct o_1018e780_v5 *f_4;
     XI_PAD(8, 4)
     uintptr_t f_c;
     XI_PAD(10, 4)
 };
-struct o_n7254 {
-    struct o_n7340 *f_0;
-    uintptr_t **f_4;
+struct o_n7274 {
+    struct o_n7443 *f_0;
+    XI_PAD(4, 72)
 };
-struct o_n7255 {
+struct o_n7275 {
+    struct o_n7443 *f_0;
+    XI_PAD(4, 68)
+    uint32_t f_48;
+};
+struct o_n7278 {
+    struct o_n7366 *f_0;
+    struct o_n7300 *f_4;
+};
+struct o_n7279 {
     XI_PAD(0, 36)
-    struct o_1000f790_v127 *f_24;
+    struct o_1000be50_v51 *f_24;
 };
-struct o_n7257 {
+struct o_n7280 {
+    struct o_n9441 a_0[1];
+};
+struct o_n7281 {
     XI_PAD(0, 28)
     uint32_t f_1c;
     XI_PAD(20, 40)
 };
-struct o_n7261 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    uintptr_t f_30;
-    struct o_n8344 a_34[516];
+struct o_n7286 {
+    struct o_n8401 a_0[529];
 };
-struct o_n7262 {
+struct o_n7287 {
     uintptr_t a_0[1];
 };
-struct o_n7263 {
-    struct o_n7263 *f_0;
+struct o_n7288 {
+    struct o_n7288 *f_0;
     struct o_10178610_6 *f_4;
     uintptr_t f_8;
-    struct o_n7264 *f_c;
+    struct o_n7289 *f_c;
     uintptr_t f_10;
 };
-struct o_n7264 {
+struct o_n7289 {
     struct o_101747f0_v5 a_0[1];
 };
-struct o_n7265 {
+struct o_n7290 {
     uintptr_t f_0;
     uintptr_t f_4;
     uint32_t f_8;
 };
-struct o_n7266 {
+struct o_n7291 {
     XI_PAD(0, 316)
     uintptr_t f_13c;
     uintptr_t f_140;
 };
-struct o_n7268 {
+struct o_n7293 {
     struct o_10064010_8 *f_0;
 };
-struct o_n7275 {
-    struct o_n7275 *f_0;
+struct o_n7300 {
+    struct o_n9441 a_0[1];
+};
+struct o_n7301 {
+    struct o_n7301 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    struct o_n7264 *f_c;
+    struct o_n7289 *f_c;
     uintptr_t f_10;
 };
-struct o_n7281 {
+struct o_n9344 {
+    struct o_n9324 *f_0;
+    XI_PAD(4, 80)
+};
+struct o_n7308 {
+    XI_PAD(0, 72)
+    struct o_n9344 a_48[1];
+};
+struct o_n7309 {
+    XI_PAD(0, 25)
+};
+struct o_n7311 {
     unsigned char none;
 };
-struct o_n7283 {
+struct o_n7314 {
     XI_PAD(0, 52)
     uint32_t a_34[1];
 };
-struct o_n7286 {
+struct o_n7317 {
     XI_PAD(0, 4)
 };
-struct o_n9283 {
+struct o_n9338 {
     uintptr_t f_0;
     XI_PAD(4, 80)
 };
-struct o_n7293 {
+struct o_n7325 {
     XI_PAD(0, 72)
-    struct o_n9283 a_48[1];
+    struct o_n9338 a_48[1];
 };
-struct o_n7300 {
+struct o_n7333 {
     struct x_menu_conf1 *f_0;
     uintptr_t f_4;
     XI_PAD(8, 12)
 };
-struct o_n7302 {
+struct o_n7334 {
     XI_PAD(0, 52)
     uint32_t f_34;
 };
-struct o_n7303 {
+struct o_n7335 {
     XI_PAD(0, 364)
 };
-struct o_n7306 {
-    struct o_n9436 a_0[3];
-};
-struct o_n7308 {
-    struct o_n9436 a_0[1];
-};
-struct o_n7314 {
+struct o_n7342 {
     XI_PAD(0, 4)
-    struct o_n8728 a_4[1];
+    struct o_n8779 a_4[1];
 };
-struct o_n7315 {
+struct o_n7343 {
     XI_PAD(0, 4)
-    struct o_n8583 *f_4;
+    struct o_n8630 *f_4;
 };
-struct o_n7316 {
-    struct o_n7315 *f_0;
+struct o_n7344 {
+    struct o_n7343 *f_0;
     XI_PAD(4, 4)
-    struct o_n7316 *f_8;
+    struct o_n7344 *f_8;
 };
-struct o_n7319 {
+struct o_n7346 {
     XI_PAD(0, 92)
     uint32_t f_5c;
     uintptr_t f_60;
 };
-struct o_n7321 {
-    struct o_n7324 a_0[3];
+struct o_n7348 {
+    struct o_n7351 a_0[3];
     XI_PAD(18, 4)
 };
-struct o_n7322 {
-    struct o_n7322 *f_0;
+struct o_n7349 {
+    struct o_n7349 *f_0;
     XI_PAD(4, 4)
-    struct o_n7324 *f_8;
-    struct o_n7323 *f_c;
+    struct o_n7351 *f_8;
+    struct o_n7350 *f_c;
     struct o_100db8f0_0 *f_10;
     XI_PAD(14, 12)
 };
-struct o_n7323 {
-    struct o_n7324 a_0[1];
+struct o_n7350 {
+    struct o_n7351 a_0[1];
     XI_PAD(8, 4)
 };
-struct o_n7328 {
+struct o_n7354 {
+    struct o_n7088 *f_0;
+};
+struct o_n7355 {
     XI_PAD(0, 16)
     uint32_t f_10;
     XI_PAD(14, 4)
 };
-struct o_n7329 {
+struct o_n7356 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
 };
-struct o_n7335 {
+struct o_n7361 {
     uintptr_t f_0;
-    uintptr_t **f_4;
+    struct o_n7300 *f_4;
 };
-struct o_n7337 {
+struct o_n7363 {
     XI_PAD(0, 88)
     uint32_t f_58;
     XI_PAD(5c, 8)
     uintptr_t f_64;
     XI_PAD(68, 4)
 };
-struct o_n7340 {
-    uintptr_t *a_0[2];
+struct o_n7366 {
+    struct o_n9441 a_0[2];
     uint32_t f_8;
 };
-struct o_n7344 {
+struct o_n7370 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 56)
@@ -67313,106 +67003,121 @@ struct o_n7344 {
     uintptr_t f_114;
     uintptr_t f_118;
     XI_PAD(11c, 4)
-    struct o_n7344 *f_120;
+    struct o_n7370 *f_120;
 };
-struct o_n7345 {
+struct o_n7371 {
     uint8_t f_0;
 };
 struct o_10055a60_1 {
     uintptr_t f_0;
     XI_PAD(4, 8)
 };
-struct o_n7347 {
+struct o_n7373 {
     struct o_10055a60_1 a_0[4];
-    struct o_n7347 *f_4;
+    struct o_n7373 *f_4;
     XI_PAD(8, 20)
 };
-struct o_n7348 {
+struct o_n7374 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7348 *f_8;
+    struct o_n7374 *f_8;
 };
-struct o_n7352 {
+struct o_n7378 {
     XI_PAD(0, 640)
     uint32_t f_280;
 };
-struct o_n7355 {
+struct o_n7381 {
     XI_PAD(0, 36)
-    struct o_n7355 *f_24;
-    struct o_n7355 *f_28;
+    struct o_n7381 *f_24;
+    struct o_n7381 *f_28;
 };
-struct o_n9403 {
+struct o_n9460 {
     XI_PAD(0, 72)
     uintptr_t f_48;
     XI_PAD(4c, 80)
 };
-struct o_n7356 {
-    struct o_n9403 a_0[1];
+struct o_n7382 {
+    struct o_n9460 a_0[1];
 };
-struct o_n7357 {
+struct o_n7383 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t *f_8;
     XI_PAD(c, 4)
-    struct o_n7357 *a_10[6];
+    struct o_n7383 *a_10[6];
     XI_PAD(28, 2)
 };
-struct o_n7361 {
-    XI_PAD(0, 8)
+struct o_n7388 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
     uintptr_t f_8;
-    struct o_n7361 *f_c;
+    struct o_n7388 *f_c;
     uintptr_t f_10;
 };
-struct o_n7362 {
-    XI_PAD(0, 8)
-    struct o_n7362 *f_8;
+struct o_n7389 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    struct o_n7389 *f_8;
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
 };
-struct o_n7363 {
-    XI_PAD(0, 8)
+struct o_n7390 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    uintptr_t f_10;
+};
+struct o_n7391 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
     struct o_10028aa0_v17 *f_8;
     uintptr_t f_c;
     uintptr_t f_10;
     uintptr_t f_14;
 };
-struct o_n7367 {
-    struct o_n9338 a_0[1];
+struct o_n7394 {
+    struct o_10269f10_v60 *f_0;
+    struct o_n7394 *f_4;
+    struct o_10269d20_1 *f_8;
+};
+struct o_n7395 {
+    struct o_n9396 a_0[1];
     XI_PAD(10, 12)
 };
-struct o_n9339 {
+struct o_n9397 {
     uint32_t f_0;
     void *f_4;
     uint32_t f_8;
     XI_PAD(c, 12)
 };
-struct o_n7368 {
-    struct o_n9339 a_0[1];
+struct o_n7396 {
+    struct o_n9397 a_0[1];
 };
-struct o_n7369 {
-    struct o_n9338 a_0[1];
+struct o_n7397 {
+    struct o_n9396 a_0[1];
     XI_PAD(10, 4)
 };
-struct o_n7372 {
+struct o_n7400 {
     uint8_t a_0[1];
     struct x_menu_conf1 a_1[1];
 };
-struct o_n7373 {
+struct o_n7401 {
     XI_PAD(0, 12)
     uintptr_t f_c;
     XI_PAD(10, 8)
     uintptr_t f_18;
 };
-struct o_n7388 {
+struct o_n7415 {
     uint8_t a_0[2];
 };
-struct o_n7390 {
+struct o_n7417 {
     uintptr_t f_0;
     XI_PAD(4, 28)
-    struct o_n7390 *f_20;
+    struct o_n7417 *f_20;
 };
-struct o_n7391 {
+struct o_n7418 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -67420,123 +67125,153 @@ struct o_n7391 {
     uintptr_t f_10;
     uintptr_t f_14;
 };
-struct o_n7394 {
-    struct o_n7394 *f_0;
+struct o_n7421 {
+    struct o_n7421 *f_0;
     XI_PAD(4, 64)
 };
-struct o_n7395 {
+struct o_n7422 {
     uintptr_t f_0;
     XI_PAD(4, 12)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 4)
+    uintptr_t f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     XI_PAD(24, 56)
     uintptr_t f_5c;
     XI_PAD(60, 4)
-    struct o_n7852 *f_64;
+    struct o_n7913 *f_64;
     uintptr_t f_68;
     uintptr_t f_6c;
-    struct o_n7395 *a_70[32];
-    struct o_n7412 *f_f0;
+    struct o_n7422 *a_70[32];
+    struct o_n7442 *f_f0;
 };
-struct o_n9374 {
+struct o_n9432 {
     float f_0;
     float f_4;
     float f_8;
     XI_PAD(c, 4)
 };
-struct o_n7396 {
-    struct o_n9374 a_0[1];
+struct o_n7423 {
+    struct o_n9432 a_0[1];
 };
-struct o_n9375 {
+struct o_n9433 {
     uint32_t f_0;
     uint32_t f_4;
     uintptr_t f_8;
     XI_PAD(c, 8)
 };
-struct o_n7397 {
-    struct o_n9375 a_0[1];
+struct o_n7424 {
+    struct o_n9433 a_0[1];
 };
-struct o_n7399 {
+struct o_n7425 {
+    uintptr_t f_0;
+    XI_PAD(4, 16)
+    uintptr_t f_14;
+    XI_PAD(18, 12)
+    void *f_24;
+    uintptr_t f_28;
+    XI_PAD(2c, 8)
+    uintptr_t f_34;
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    XI_PAD(40, 8)
+};
+struct o_n7427 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     XI_PAD(8, 164)
-    struct o_n7399 *f_ac;
+    struct o_n7427 *f_ac;
 };
-struct o_n7400 {
+struct o_n7429 {
     uintptr_t f_0;
-    struct o_n7400 *f_4;
-    struct o_n7400 *f_8;
+    struct o_n7429 *f_4;
+    struct o_n7429 *f_8;
 };
-struct o_n7407 {
+struct o_n7437 {
     uint32_t f_0;
     XI_PAD(4, 76)
 };
-struct o_n9457 {
+struct o_n9511 {
     union {
         uint32_t f_0_4;
         uint16_t f_0_2;
     };
     XI_PAD(4, 4)
 };
-struct o_n7408 {
-    struct o_n9457 a_0[1];
+struct o_n7438 {
+    struct o_n9511 a_0[1];
 };
-struct o_n7410 {
+struct o_n7440 {
     struct o_1010d250_v5 *f_0;
     XI_PAD(4, 4)
-    struct o_n7410 *f_8;
+    struct o_n7440 *f_8;
 };
-struct o_n7412 {
+struct o_n7441 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+};
+struct o_n7442 {
     uintptr_t f_0;
     uint8_t f_4;
     uint8_t f_5;
     uint16_t f_6;
 };
-struct o_n7413 {
+struct o_n7443 {
+    struct o_n7443 *f_0;
+    XI_PAD(4, 4)
+    uint32_t f_8;
+    XI_PAD(c, 60)
+    uint32_t f_48;
+};
+struct o_n7444 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     XI_PAD(8, 16)
     struct o_1010d350_v33 *f_18;
 };
-struct o_n9284 {
+struct o_n7445 {
+    XI_PAD(0, 62)
+    uint32_t f_3e;
+    XI_PAD(42, 6)
+    struct o_n9338 a_48[1];
+};
+struct o_n9339 {
     uintptr_t f_0;
     XI_PAD(4, 80)
 };
-struct o_n7414 {
+struct o_n7446 {
     XI_PAD(0, 72)
-    struct o_n9284 a_48[1];
+    struct o_n9339 a_48[1];
 };
-struct o_n9371 {
+struct o_n9430 {
     struct x_KzFQuat *f_0;
     XI_PAD(4, 80)
 };
-struct o_n7415 {
+struct o_n7447 {
     XI_PAD(0, 72)
-    struct o_n9371 a_48[1];
+    struct o_n9430 a_48[1];
 };
-struct o_n7416 {
+struct o_n7448 {
     uint32_t f_0;
     XI_PAD(4, 32)
 };
-struct o_n7419 {
+struct o_n7451 {
     XI_PAD(0, 4)
     uint32_t f_4;
     XI_PAD(8, 12)
     uint32_t f_14;
 };
-struct o_n7423 {
+struct o_n7453 {
     XI_PAD(0, 24)
     struct o_10024410_9 *f_18;
 };
-struct o_n7424 {
-    struct o_n7423 *f_0;
+struct o_n7454 {
+    struct o_n7453 *f_0;
     XI_PAD(4, 4)
-    struct o_n7424 *f_8;
+    struct o_n7454 *f_8;
 };
-struct o_n7431 {
+struct o_n7461 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     XI_PAD(8, 8)
@@ -67560,38 +67295,38 @@ struct o_n7431 {
     uintptr_t f_6c;
     XI_PAD(70, 9)
 };
-struct o_n7432 {
-    struct o_n7432 *f_0;
+struct o_n7462 {
+    struct o_n7462 *f_0;
 };
-struct o_n7433 {
+struct o_n7463 {
     XI_PAD(0, 32)
-    struct o_n7433 *f_20;
+    struct o_n7463 *f_20;
 };
-struct o_n7434 {
+struct o_n7464 {
     XI_PAD(0, 4)
     uint32_t f_4;
     XI_PAD(8, 24)
 };
-struct o_n7435 {
+struct o_n7465 {
     XI_PAD(0, 12)
     uint32_t f_c;
     uintptr_t f_10;
 };
-struct o_n7438 {
-    struct o_n8344 a_0[4];
+struct o_n7468 {
+    struct o_n8401 a_0[4];
 };
-struct o_n7442 {
+struct o_n7474 {
     uintptr_t f_0;
-    struct o_n7442 *f_4;
+    struct o_n7474 *f_4;
 };
-struct o_n7443 {
+struct o_n7475 {
     XI_PAD(0, 8)
-    struct o_n7443 **f_8;
+    struct o_n7475 **f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
     XI_PAD(18, 16)
 };
-struct o_n7446 {
+struct o_n7478 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -67635,65 +67370,83 @@ struct o_n7446 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[29];
+    struct o_n9351 a_ac[29];
     uintptr_t f_120;
     XI_PAD(124, 238)
 };
-struct o_n9315 {
+struct o_n9370 {
     uintptr_t f_0;
     XI_PAD(4, 44)
 };
-struct o_n7448 {
-    struct o_n9315 a_0[1];
+struct o_n7480 {
+    struct o_n9370 a_0[1];
 };
-struct o_n9384 {
-    struct o_n7776 *f_0;
+struct o_n9442 {
+    struct o_n7837 *f_0;
     XI_PAD(4, 8)
 };
-struct o_n7450 {
-    struct o_n9384 a_0[1];
+struct o_n7482 {
+    struct o_n9442 a_0[1];
 };
-struct o_n7451 {
-    struct o_n7451 *f_0;
+struct o_n7483 {
+    struct o_n7483 *f_0;
     XI_PAD(4, 24)
 };
-struct o_n9320 {
+struct o_n9352 {
     uintptr_t f_0;
 };
-struct o_n7452 {
+struct o_n7485 {
     uintptr_t f_0;
     XI_PAD(4, 3066)
     uint16_t f_bfe;
     uint16_t f_c00;
     XI_PAD(c02, 78)
-    struct o_n9320 a_c50[6];
+    struct o_n9352 a_c50[6];
 };
-struct o_n7460 {
+struct o_n9404 {
+    XI_PAD(0, 36)
+};
+struct o_n7486 {
+    struct o_n9404 a_0[1];
+};
+struct o_n7495 {
     struct o_10009710_1 **f_0;
     XI_PAD(4, 4)
-    struct o_n7460 *f_8;
+    struct o_n7495 *f_8;
 };
-struct o_n7466 {
+struct o_n7501 {
     uintptr_t f_0;
-    struct o_n7778 *f_4;
+    struct o_n7839 *f_4;
     XI_PAD(8, 4)
-    struct o_n7777 *f_c;
+    struct o_n7838 *f_c;
     XI_PAD(10, 4)
 };
-struct o_n7469 {
+struct o_n7504 {
     XI_PAD(0, 97)
     uint8_t f_61;
     uint8_t f_62;
     XI_PAD(63, 36)
 };
-struct o_n7475 {
+struct o_n7505 {
+    XI_PAD(0, 48)
+    uint8_t f_30;
+    XI_PAD(31, 13)
+    uintptr_t f_3e;
+    XI_PAD(42, 30)
+};
+struct o_n7511 {
+    struct o_n7576 *f_0;
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+};
+struct o_n7512 {
     XI_PAD(0, 4)
-    struct o_n7475 *f_4;
+    struct o_n7512 *f_4;
     uintptr_t f_8;
     uintptr_t f_c;
     uintptr_t f_10;
 };
-struct o_n9373 {
+struct o_n9431 {
     uintptr_t f_0;
     uint8_t f_4;
     uint8_t f_5;
@@ -67701,121 +67454,228 @@ struct o_n9373 {
     uintptr_t f_8;
     XI_PAD(c, 24)
 };
-struct o_n7476 {
-    struct o_n9373 a_0[1];
+struct o_n7513 {
+    struct o_n9431 a_0[1];
 };
-struct o_n7477 {
+struct o_n7514 {
     XI_PAD(0, 44)
     uint32_t f_2c;
     XI_PAD(30, 4)
 };
-struct o_n7484 {
+struct o_n7521 {
     XI_PAD(0, 68)
     uint32_t f_44;
     XI_PAD(48, 20)
 };
-struct o_n7493 {
+struct o_n7529 {
     XI_PAD(0, 56)
-    struct o_n7493 *f_38;
+    struct o_n7529 *f_38;
     XI_PAD(3c, 4)
 };
-struct o_n7496 {
+struct o_n7532 {
     XI_PAD(0, 20)
     uintptr_t f_14;
     uintptr_t f_18;
 };
-struct o_n7499 {
+struct o_n7535 {
     struct o_100035b0_v27 *f_0;
-    struct o_n7499 *f_4;
+    struct o_n7535 *f_4;
 };
-struct o_n7501 {
+struct o_n7538 {
     XI_PAD(0, 8)
     uintptr_t f_8;
     XI_PAD(c, 50)
     uintptr_t f_3e;
 };
-struct o_n7502 {
+struct o_n7539 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     XI_PAD(c, 8)
     uintptr_t f_14;
 };
-struct o_n9295 {
+struct o_n9350 {
     uint8_t f_0;
     uint8_t f_1;
 };
-struct o_n7504 {
-    struct o_n9295 a_0[1];
+struct o_n7540 {
+    struct o_n9350 a_0[1];
 };
-struct o_n7509 {
-    struct o_n8344 a_0[18];
+struct o_n7543 {
+    struct o_n7113 *f_0;
+    XI_PAD(4, 4)
+    struct o_n7114 *f_8;
+    XI_PAD(c, 8)
+    struct o_n7097 *f_14;
+    XI_PAD(18, 36)
+    struct o_n7098 *f_3c;
+    XI_PAD(40, 544)
+    struct o_n7094 *f_260;
+};
+struct o_n7545 {
+    uint32_t f_0;
+    XI_PAD(4, 20)
+    uint32_t f_18;
+};
+struct o_n7547 {
+    uintptr_t a_0[18];
     XI_PAD(48, 2)
 };
-struct o_n7515 {
+struct o_n7553 {
     XI_PAD(0, 56)
-    struct o_n7515 *f_38;
+    struct o_n7553 *f_38;
 };
-struct o_n7517 {
-    struct o_n7364 *f_0;
+struct o_n7555 {
+    struct o_n7392 *f_0;
     XI_PAD(4, 176)
-    struct o_n7092 *f_b4;
+    struct o_n7095 *f_b4;
 };
-struct o_n7524 {
-    struct o_n7525 *f_0;
+struct o_n7559 {
+    struct o_1009fd30_v59 *f_0;
+};
+struct o_n7563 {
+    struct o_n7564 *f_0;
     XI_PAD(4, 4)
-    struct o_n7524 *f_8;
+    struct o_n7563 *f_8;
 };
-struct o_n7525 {
+struct o_n7564 {
     uintptr_t f_0;
     XI_PAD(4, 24)
     uintptr_t f_1c;
 };
-struct o_n7532 {
-    struct o_n8344 a_0[12];
-    struct o_n9300 a_30[16];
-    struct o_n7533 *f_40;
+struct o_n7571 {
+    struct o_n8401 a_0[16];
+    struct o_n7572 *f_40;
     XI_PAD(44, 155)
 };
-struct o_n7533 {
+struct o_n7572 {
     uintptr_t f_0;
-    XI_PAD(4, 28)
-    uintptr_t f_20;
-    XI_PAD(24, 28)
-    uintptr_t f_40;
+    XI_PAD(4, 60)
+    uint32_t f_40;
     XI_PAD(44, 4)
 };
-struct o_n7534 {
-    struct o_n7532 *f_0;
+struct o_n7573 {
+    struct o_n7571 *f_0;
 };
-struct o_n7535 {
+struct o_n7574 {
     struct x_YmDistVumElem *f_0;
 };
-struct o_n9302 {
-    uint32_t f_0;
-    uint32_t f_4;
-    uint32_t f_8;
-    uint32_t f_c;
-    uint32_t f_10;
-    uint32_t f_14;
-    XI_PAD(18, 4)
-    float f_1c;
-    float f_20;
-};
-struct o_n7536 {
-    struct o_n9302 a_0[1];
-};
-struct o_n7537 {
+struct o_n7576 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
     XI_PAD(c, 12)
     uint8_t f_18;
 };
-struct o_n7540 {
+struct o_n7578 {
     XI_PAD(0, 160)
 };
-struct o_n7542 {
+struct o_n7581 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    XI_PAD(c, 8)
+    uintptr_t f_14;
+    uintptr_t f_18;
+    uintptr_t f_1c;
+    uintptr_t f_20;
+    uintptr_t f_24;
+    uintptr_t f_28;
+    uintptr_t f_2c;
+    uintptr_t f_30;
+    uintptr_t f_34;
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    uintptr_t f_48;
+    uintptr_t f_4c;
+};
+struct o_n7584 {
+    struct o_n8401 a_0[15];
+};
+struct o_n7587 {
+    uint32_t f_0;
+    XI_PAD(4, 8)
+    uint32_t f_c;
+};
+struct o_n9469 {
+    XI_PAD(0, 4)
+    struct o_10003710_v53 *f_4;
+    XI_PAD(8, 4)
+    uintptr_t f_c;
+};
+struct o_n7588 {
+    struct o_n9469 a_0[1];
+};
+struct o_n7589 {
+    struct o_n9465 a_0[4];
+};
+struct o_n9449 {
+    uint16_t f_0;
+    XI_PAD(2, 58)
+};
+struct o_n7590 {
+    struct o_n9449 a_0[1];
+};
+struct o_n7591 {
+    XI_PAD(0, 4)
+    uint32_t f_4;
+    XI_PAD(8, 8)
+};
+struct o_n7592 {
+    XI_PAD(0, 28)
+    uintptr_t f_1c;
+    struct o_n7593 **f_20;
+};
+struct o_n7593 {
+    XI_PAD(0, 40)
+    struct o_10263030_v10 *f_28;
+};
+struct o_n7594 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 8)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
+    XI_PAD(30, 8)
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    XI_PAD(48, 208)
+    uint32_t f_118;
+};
+struct o_n7611 {
+    struct o_n9434 a_0[8];
+    struct o_n7613 *f_40;
+    XI_PAD(44, 24)
+    struct o_n7611 *f_5c;
+    struct o_n7612 *f_60;
+};
+struct o_n7612 {
+    XI_PAD(0, 92)
+    uintptr_t f_5c;
+};
+struct o_n7613 {
+    uintptr_t f_0;
+    XI_PAD(4, 3148)
+    struct o_n9352 a_c50[6];
+};
+struct o_n9353 {
+    struct x_YkAlbum *f_0;
+    XI_PAD(4, 80)
+};
+struct o_n7616 {
+    XI_PAD(0, 72)
+    struct o_n9353 a_48[1];
+};
+struct o_n7617 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -67836,71 +67696,38 @@ struct o_n7542 {
     uintptr_t f_44;
     uintptr_t f_48;
     uintptr_t f_4c;
+    uintptr_t f_50;
+    uintptr_t f_54;
+    uintptr_t f_58;
+    uintptr_t f_5c;
+    uintptr_t f_60;
+    uintptr_t f_64;
+    uintptr_t f_68;
+    uintptr_t f_6c;
+    uintptr_t f_70;
+    uintptr_t f_74;
+    uintptr_t f_78;
+    uintptr_t f_7c;
+    uintptr_t f_80;
+    uintptr_t f_84;
+    uintptr_t f_88;
+    uintptr_t f_8c;
+    uintptr_t f_90;
+    uintptr_t f_94;
+    uintptr_t f_98;
+    uintptr_t f_9c;
+    uintptr_t f_a0;
+    uintptr_t f_a4;
+    uintptr_t f_a8;
+    struct o_n9351 a_ac[33];
 };
-struct o_n7545 {
-    struct o_n8344 a_0[15];
-};
-struct o_n9410 {
-    XI_PAD(0, 4)
-    struct o_10003710_v50 *f_4;
-    XI_PAD(8, 4)
-    uintptr_t f_c;
-};
-struct o_n7549 {
-    struct o_n9410 a_0[1];
-};
-struct o_n7550 {
-    struct o_n8344 a_0[4];
-};
-struct o_n9392 {
-    uint16_t f_0;
-    XI_PAD(2, 58)
-};
-struct o_n7551 {
-    struct o_n9392 a_0[1];
-};
-struct o_n7552 {
-    XI_PAD(0, 4)
-    uint32_t f_4;
-    XI_PAD(8, 8)
-};
-struct o_n7553 {
-    XI_PAD(0, 28)
-    uintptr_t f_1c;
-    struct o_n7554 **f_20;
-};
-struct o_n7554 {
-    XI_PAD(0, 40)
-    struct o_10263030_v10 *f_28;
-};
-struct o_n7555 {
-    uintptr_t f_0;
-    XI_PAD(4, 276)
-    uint32_t f_118;
-};
-struct o_n7568 {
-    uintptr_t f_0;
-    XI_PAD(4, 3148)
-    struct o_n9320 a_c50[6];
-};
-struct o_n9297 {
-    struct x_YkAlbum *f_0;
-    XI_PAD(4, 80)
-};
-struct o_n7571 {
-    XI_PAD(0, 72)
-    struct o_n9297 a_48[1];
-};
-struct o_n7572 {
+struct o_n7618 {
     uint32_t f_0;
     XI_PAD(4, 108)
     uint32_t f_70;
     uint32_t f_74;
 };
-struct o_n7573 {
-    void *a_0[6];
-};
-struct o_n7575 {
+struct o_n7619 {
     XI_PAD(0, 12)
     uintptr_t f_c;
     XI_PAD(10, 4)
@@ -67915,10 +67742,27 @@ struct o_n7575 {
     XI_PAD(34, 4)
     uintptr_t f_38;
 };
-struct o_n7577 {
-    struct o_1003de80_v34 *f_0;
+struct o_n7621 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+    uintptr_t f_10;
+    uintptr_t f_14;
+    uintptr_t f_18;
+    uintptr_t f_1c;
+    uintptr_t f_20;
+    uintptr_t f_24;
+    uintptr_t f_28;
+    uintptr_t f_2c;
+    uintptr_t f_30;
+    struct o_n8401 a_34[8];
+    struct o_n7621 *f_54;
 };
-struct o_n7589 {
+struct o_n7622 {
+    struct o_1003de80_v35 *f_0;
+};
+struct o_n7634 {
     XI_PAD(0, 4)
     uint32_t f_4;
     XI_PAD(8, 12)
@@ -67926,7 +67770,7 @@ struct o_n7589 {
     uintptr_t f_18;
     uintptr_t f_1c;
 };
-struct o_n7591 {
+struct o_n7636 {
     XI_PAD(0, 80)
     uint32_t f_50;
     XI_PAD(54, 8)
@@ -67965,25 +67809,27 @@ struct o_n7591 {
     XI_PAD(150, 4)
     uint32_t f_154;
 };
-struct o_n7596 {
-    XI_PAD(0, 136)
-    struct o_n7809 *f_88;
+struct o_n7638 {
+    struct o_n9434 a_0[12];
+    struct o_n7638 *f_60;
 };
-struct o_n7598 {
-    uintptr_t f_0;
-    XI_PAD(4, 24)
-    uintptr_t f_1c;
+struct o_n7643 {
+    XI_PAD(0, 136)
+    struct o_n7869 *f_88;
+};
+struct o_n7645 {
+    struct o_n9146 a_0[2];
     XI_PAD(20, 12)
 };
-struct o_n7599 {
-    struct o_n7599 *f_0;
+struct o_n7646 {
+    struct o_n7646 *f_0;
     XI_PAD(4, 217)
 };
-struct o_n7600 {
+struct o_n7647 {
     XI_PAD(0, 28)
-    struct o_n7600 *f_1c;
+    struct o_n7647 *f_1c;
 };
-struct o_n7605 {
+struct o_n7652 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -67993,69 +67839,116 @@ struct o_n7605 {
     uintptr_t f_48;
     XI_PAD(4c, 16)
 };
-struct o_n7608 {
-    struct o_n8344 a_0[23];
+struct o_n7655 {
+    float f_0;
+    unsigned char p_4[4];
+    unsigned char p_8[4];
+};
+struct o_n7656 {
+    struct o_n8401 a_0[23];
     XI_PAD(5c, 1)
     uint8_t f_5d;
     XI_PAD(5e, 115)
 };
-struct o_n7613 {
+struct o_n7661 {
     XI_PAD(0, 12)
-    struct o_n7254 *a_c[6];
-    struct o_n7255 *f_24;
-    struct o_n7255 *f_28;
+    struct o_n7278 *a_c[6];
+    struct o_n7279 *f_24;
+    struct o_n7279 *f_28;
     XI_PAD(2c, 20)
     struct o_1000f5a0_v229 *f_40;
     XI_PAD(44, 16)
-    struct o_100493f0_v7 *f_54;
+    struct o_100255c0_1 *f_54;
 };
-struct o_n7615 {
-    struct o_1011e6d0_v37 *f_0;
+struct o_n7663 {
+    struct o_n7543 *f_0;
 };
-struct o_n7619 {
+struct o_n7668 {
     XI_PAD(0, 65)
 };
-struct o_n7622 {
-    XI_PAD(0, 76)
+struct o_n7673 {
+    struct o_n8401 a_0[19];
     float f_4c;
     XI_PAD(50, 8)
     float f_58;
     XI_PAD(5c, 76)
 };
-struct o_n7624 {
+struct o_n7675 {
     uintptr_t f_0;
     XI_PAD(4, 44)
-    struct o_n7624 *f_30;
+    struct o_n7675 *f_30;
 };
-struct o_n7625 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    struct o_n7625 *f_8;
-};
-struct o_n7627 {
+struct o_n7677 {
     XI_PAD(0, 132)
     uint8_t f_84;
 };
-struct o_n9316 {
+struct o_n9371 {
     struct o_10003710_t3 *f_0;
     XI_PAD(4, 80)
 };
-struct o_n7633 {
+struct o_n7683 {
     XI_PAD(0, 72)
-    struct o_n9316 a_48[1];
+    struct o_n9371 a_48[1];
 };
-struct o_n7634 {
+struct o_n7684 {
     XI_PAD(0, 40)
     uintptr_t a_28[8];
-    struct o_n9415 a_48[1];
+    struct o_n9474 a_48[1];
 };
-struct o_n7635 {
+struct o_n7685 {
     struct o_10049520_v4 *f_0;
     struct o_10049520_v4 *f_4;
     struct o_10049520_v4 *f_8;
     struct o_10049520_v4 *f_c;
 };
-struct o_n7650 {
+struct o_n7698 {
+    struct o_n9481 a_0[1];
+    uintptr_t *f_60;
+    uint32_t *f_64;
+    XI_PAD(68, 8)
+    struct o_10279ad0_v31 **f_70;
+    struct o_10003710_v53 *f_74;
+    uint32_t *f_78;
+    XI_PAD(7c, 8)
+    uint32_t *f_84;
+    XI_PAD(88, 20)
+    uintptr_t f_9c;
+    XI_PAD(a0, 8)
+    uintptr_t f_a8;
+    XI_PAD(ac, 144)
+    struct o_1015eea0_v10 **f_13c;
+    struct o_n7244 *f_140;
+    XI_PAD(144, 1888)
+    void *f_8a4;
+    XI_PAD(8a8, 8)
+    uintptr_t a_8b0[19];
+    struct o_1000fe50_1 **f_8fc;
+    XI_PAD(900, 80)
+    uintptr_t *f_950;
+    XI_PAD(954, 4)
+    struct o_n7240 **f_958;
+    XI_PAD(95c, 4)
+    struct o_100030c0_v5 **f_960;
+    XI_PAD(964, 36)
+    struct o_100030c0_v5 **f_988;
+    XI_PAD(98c, 4)
+    struct o_n7240 **f_990;
+    XI_PAD(994, 8)
+    struct o_n7243 *f_99c;
+    XI_PAD(9a0, 100)
+    struct o_10018310_3 *f_a04;
+    XI_PAD(a08, 4)
+    uintptr_t f_a0c;
+    XI_PAD(a10, 4)
+    uintptr_t f_a14;
+    XI_PAD(a18, 8)
+    struct o_n9468 a_a20[5];
+    struct o_n7242 *f_a48;
+    XI_PAD(a4c, 164)
+    struct o_n7245 *f_af0;
+    XI_PAD(af4, 820)
+};
+struct o_n7700 {
     uintptr_t f_0;
     XI_PAD(4, 116)
     uintptr_t f_78;
@@ -68063,26 +67956,47 @@ struct o_n7650 {
     uintptr_t f_a0;
     XI_PAD(a4, 128)
 };
-struct o_n7662 {
+struct o_n7702 {
+    XI_PAD(0, 133)
+    uint8_t f_85;
+    XI_PAD(86, 2)
+    struct o_1026be32_v6 *f_88;
+};
+struct o_n7708 {
+    XI_PAD(0, 76)
+    uint16_t f_4c;
+    XI_PAD(4e, 20)
+    uint8_t f_62;
+    XI_PAD(63, 34)
+    uint8_t f_85;
+};
+struct o_n7710 {
+    XI_PAD(0, 76)
+    uint16_t f_4c;
+    XI_PAD(4e, 15)
+    uint8_t f_5d;
+    XI_PAD(5e, 40)
+};
+struct o_n7718 {
     XI_PAD(0, 4)
     struct o_100255c0_1 *f_4;
 };
-struct o_n7665 {
-    struct o_n8344 a_0[41];
-    struct o_n7545 *f_a4;
+struct o_n7721 {
+    struct o_n8401 a_0[41];
+    struct o_n7584 *f_a4;
     XI_PAD(a8, 55)
 };
-struct o_n7666 {
+struct o_n7722 {
     XI_PAD(0, 484)
     uint32_t f_1e4;
 };
-struct o_n7667 {
-    struct o_n8344 a_0[15];
+struct o_n7723 {
+    uintptr_t a_0[15];
     XI_PAD(3c, 2)
     uintptr_t f_3e;
     XI_PAD(42, 8)
 };
-struct o_n7668 {
+struct o_n7724 {
     XI_PAD(0, 78)
     uint16_t f_4e;
     XI_PAD(50, 12)
@@ -68091,88 +68005,58 @@ struct o_n7668 {
     uintptr_t f_68;
     XI_PAD(6c, 2)
 };
-struct o_n7669 {
+struct o_n7725 {
     XI_PAD(0, 8)
     struct o_10136510_v2 *f_8;
     XI_PAD(c, 88)
-    struct o_n9276 *f_64;
+    struct o_n9328 *f_64;
 };
-struct o_n7672 {
-    struct o_1003de80_v34 *f_0;
+struct o_n7728 {
+    struct o_1003de80_v35 *f_0;
 };
-struct o_n7673 {
+struct o_n7729 {
     uintptr_t f_0;
     uintptr_t f_4;
     uint32_t f_8;
 };
-struct o_n7675 {
+struct o_n7731 {
     XI_PAD(0, 20)
     uintptr_t f_14;
     uint32_t f_18;
     XI_PAD(1c, 4)
     uint32_t f_20;
 };
-struct o_n7676 {
-    struct o_n8344 a_0[9];
+struct o_n7732 {
+    struct o_n8401 a_0[9];
 };
-struct o_n7678 {
+struct o_n7734 {
     uintptr_t f_0;
     XI_PAD(4, 56)
 };
-struct o_n7679 {
+struct o_n7735 {
     uintptr_t f_0;
     XI_PAD(4, 52)
     uint32_t f_38;
 };
-struct o_n7691 {
+struct o_n7747 {
     uintptr_t f_0;
     XI_PAD(4, 4)
-    struct o_n7691 *f_8;
+    struct o_n7747 *f_8;
 };
-struct o_n7695 {
+struct o_n7751 {
     struct o_1001b230_v8 *f_0;
-    struct o_n7695 *f_4;
+    struct o_n7751 *f_4;
     XI_PAD(8, 24)
 };
-struct o_n7696 {
+struct o_n7752 {
     struct o_10001cc0_1 *f_0;
     struct o_1002b5b0_v1 *f_4;
 };
-struct o_n7699 {
-    struct o_n7699 *f_0;
+struct o_n7755 {
+    struct o_n7755 *f_0;
     XI_PAD(4, 8)
 };
-struct o_n7704 {
-    uintptr_t f_0;
-    struct o_n7704 *f_4;
-    uintptr_t f_8;
-    XI_PAD(c, 16)
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    XI_PAD(24, 24)
-    uintptr_t f_3c;
-    uintptr_t f_40;
-    XI_PAD(44, 28)
-    uintptr_t f_60;
-    XI_PAD(64, 52)
-    uintptr_t f_98;
-    uintptr_t f_9c;
-    struct o_n7199 *f_a0;
-    uintptr_t f_a4;
-    XI_PAD(a8, 16)
-    uintptr_t f_b8;
-    uintptr_t f_bc;
-    XI_PAD(c0, 16)
-    uintptr_t f_d0;
-    XI_PAD(d4, 3956)
-    uintptr_t f_1048;
-    struct o_100f1c40_11 *f_104c;
-    XI_PAD(1050, 4)
-    struct o_100f1c40_11 *f_1054;
-    XI_PAD(1058, 4)
-    uintptr_t *f_105c;
-};
-struct o_n7725 {
+struct o_n7784 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
@@ -68184,128 +68068,149 @@ struct o_n7725 {
     XI_PAD(24, 8)
     uintptr_t f_2c;
     XI_PAD(30, 8)
-    struct o_n7726 *f_38;
+    struct o_1003abb0_v122 *f_38;
     uintptr_t f_3c;
     uintptr_t *f_40;
     uintptr_t *f_44;
+    XI_PAD(48, 292)
 };
-struct o_n7726 {
-    uintptr_t f_0;
-    XI_PAD(4, 4)
-    uintptr_t f_8;
-    uintptr_t f_c;
-    XI_PAD(10, 4)
-    uintptr_t f_14;
-    XI_PAD(18, 8)
-    uintptr_t f_20;
-    XI_PAD(24, 8)
-    uintptr_t f_2c;
-    XI_PAD(30, 8)
-    struct o_n7726 *f_38;
-    uintptr_t f_3c;
-    uintptr_t *f_40;
-    uintptr_t *f_44;
-};
-struct o_n7731 {
-    struct o_n7731 *f_0;
+struct o_n7789 {
+    struct o_n7789 *f_0;
     struct o_10178610_6 *f_4;
     uintptr_t f_8;
 };
-struct o_n7737 {
+struct o_n7794 {
+    struct o_n8401 a_0[24];
+};
+struct o_n7795 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 461)
-    struct o_n9285 a_1d5[1227];
+    struct o_n9340 a_1d5[1227];
     struct o_101c69b0_0 *f_6a0;
 };
-struct o_n7746 {
+struct o_n7806 {
     XI_PAD(0, 8)
-    struct o_n7746 **f_8;
+    struct o_n7806 **f_8;
     XI_PAD(c, 28)
 };
-struct o_n7762 {
-    struct o_n8344 a_0[5];
-    struct o_n7491 *f_14;
-    XI_PAD(18, 584)
-    struct o_n7082 *f_260;
-    XI_PAD(264, 52)
-    uintptr_t f_298;
-    XI_PAD(29c, 208)
-    uintptr_t f_36c;
-    XI_PAD(370, 8)
-    uintptr_t f_378;
-    XI_PAD(37c, 40)
-    uintptr_t f_3a4;
-    XI_PAD(3a8, 84)
+struct o_n7808 {
+    struct o_n8401 a_0[24];
 };
-struct o_n7763 {
+struct o_n7822 {
+    struct o_n7113 *f_0;
+    XI_PAD(4, 12)
+    struct o_n7154 *f_10;
+    struct o_n7139 *f_14;
+    XI_PAD(18, 16)
+    struct o_n7153 *f_28;
+    XI_PAD(2c, 564)
+    struct o_n7094 *f_260;
+    XI_PAD(264, 52)
+    uint32_t f_298;
+    XI_PAD(29c, 208)
+    uint32_t f_36c;
+    XI_PAD(370, 8)
+    uint32_t f_378;
+    XI_PAD(37c, 40)
+    uint32_t f_3a4;
+};
+struct o_n7823 {
     struct o_10009710_1 *f_0;
     XI_PAD(4, 4)
     uint32_t f_8;
 };
-struct o_n7767 {
+struct o_n7827 {
     uintptr_t f_0;
-    XI_PAD(4, 120)
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 8)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
+    XI_PAD(30, 8)
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    XI_PAD(48, 52)
     uint32_t f_7c;
 };
-struct o_n7771 {
+struct o_n7831 {
     XI_PAD(0, 4)
-    struct o_n7835 *f_4;
+    struct o_n7894 *f_4;
     XI_PAD(8, 20)
     struct o_101a0950_1 *f_1c;
 };
-struct o_n7776 {
+struct o_n7837 {
     XI_PAD(0, 48)
     uint32_t f_30;
 };
-struct o_n7777 {
+struct o_n7838 {
     uintptr_t f_0;
     struct o_1018e780_v5 *a_4[23];
     uint8_t f_60;
 };
-struct o_n7778 {
+struct o_n7839 {
     XI_PAD(0, 204)
     uintptr_t f_cc;
     XI_PAD(d0, 10)
     uint8_t f_da;
 };
-struct o_n7781 {
+struct o_n7842 {
     uintptr_t f_0;
     XI_PAD(4, 24)
     uintptr_t f_1c;
 };
-struct o_n7783 {
-    struct o_n8344 a_0[15];
+struct o_n7844 {
+    struct o_n8401 a_0[15];
 };
-struct o_n7784 {
+struct o_n7845 {
     struct o_102737d0_v5 a_0[1];
 };
-struct o_n7785 {
+struct o_n7846 {
     XI_PAD(0, 8)
     uint32_t f_8;
     XI_PAD(c, 216)
 };
-struct o_n7796 {
-    struct o_n8344 a_0[19];
+struct o_n7856 {
+    struct o_n8401 a_0[19];
     XI_PAD(4c, 2)
 };
-struct o_n7801 {
+struct o_n7861 {
     XI_PAD(0, 24)
-    struct o_n7502 *f_18;
+    struct o_n7539 *f_18;
 };
-struct o_n7805 {
+struct o_n7865 {
     uintptr_t f_0;
-    XI_PAD(4, 208)
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 4)
+    uintptr_t f_14;
+    XI_PAD(18, 8)
+    uintptr_t f_20;
+    XI_PAD(24, 8)
+    uintptr_t f_2c;
+    XI_PAD(30, 8)
+    uintptr_t f_38;
+    uintptr_t f_3c;
+    uintptr_t f_40;
+    uintptr_t f_44;
+    XI_PAD(48, 140)
     uint32_t f_d4;
     uint32_t f_d8;
 };
-struct o_n7809 {
-    struct o_n7537 *f_0;
+struct o_n7869 {
+    struct o_n7576 *f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
     XI_PAD(c, 12)
 };
-struct o_n7811 {
+struct o_n7871 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -68313,50 +68218,37 @@ struct o_n7811 {
     uintptr_t f_14;
     uint16_t f_18;
 };
-struct o_n7814 {
+struct o_n7874 {
     XI_PAD(0, 12)
     uint32_t f_c;
     XI_PAD(10, 12)
 };
-struct o_n7815 {
+struct o_n7875 {
     XI_PAD(0, 8)
     uint32_t f_8;
     XI_PAD(c, 16)
 };
-struct o_n7822 {
+struct o_n7882 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     XI_PAD(8, 20)
     struct o_101a0950_1 *f_1c;
 };
-struct o_n7823 {
+struct o_n7883 {
     uintptr_t f_0;
     XI_PAD(4, 96)
-    struct o_n7801 *f_64;
+    struct o_n7861 *f_64;
 };
-struct o_n7824 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    uintptr_t f_30;
-    struct o_n8344 a_34[516];
+struct o_n7884 {
+    struct o_n8401 a_0[529];
 };
-struct o_n7825 {
+struct o_n7885 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     XI_PAD(8, 4)
     uint8_t a_c[1];
 };
-struct o_n9335 {
+struct o_n9393 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     XI_PAD(8, 256)
@@ -68369,20 +68261,20 @@ struct o_n9335 {
     uintptr_t f_120;
     XI_PAD(124, 4)
 };
-struct o_n7835 {
-    struct o_n9335 a_0[1];
+struct o_n7894 {
+    struct o_n9393 a_0[1];
 };
-struct o_n7837 {
+struct o_n7896 {
     XI_PAD(0, 152)
     uint32_t f_98;
     XI_PAD(9c, 300)
 };
-struct o_n7838 {
-    struct o_n8344 a_0[13];
+struct o_n7897 {
+    struct o_n8401 a_0[13];
     XI_PAD(34, 2)
     uint16_t f_36;
 };
-struct o_n9424 {
+struct o_n9482 {
     uintptr_t f_0;
     XI_PAD(4, 8)
     uint32_t f_c;
@@ -68392,53 +68284,62 @@ struct o_n9424 {
     uint32_t f_1c;
     uint32_t f_20;
 };
-struct o_n7839 {
-    struct o_n9424 a_0[6];
+struct o_n7898 {
+    struct o_n9482 a_0[6];
     XI_PAD(d8, 4)
 };
-struct o_n7841 {
+struct o_n7901 {
     XI_PAD(0, 8)
     uintptr_t f_8;
     uintptr_t f_c;
     XI_PAD(10, 8)
 };
-struct o_n7850 {
+struct o_n7906 {
+    XI_PAD(0, 320)
+    uintptr_t f_140;
+    uintptr_t f_144;
+    uintptr_t f_148;
+    XI_PAD(14c, 52)
+    uint32_t f_180;
+    uint32_t f_184;
+};
+struct o_n7910 {
     XI_PAD(0, 8)
     uint32_t f_8;
     XI_PAD(c, 52)
 };
-struct o_n7851 {
-    struct o_n8344 a_0[16];
+struct o_n7911 {
+    struct o_n8401 a_0[16];
 };
-struct o_n7852 {
+struct o_n7913 {
     XI_PAD(0, 1844)
     uintptr_t f_734;
     uintptr_t f_738;
     uintptr_t f_73c;
     uint32_t f_740;
 };
-struct o_n8475 {
+struct o_n8526 {
     XI_PAD(0, 32)
     uint8_t f_20;
     XI_PAD(21, 35)
 };
-struct o_n7856 {
-    struct o_n8475 a_0[1];
+struct o_n7916 {
+    struct o_n8526 a_0[1];
 };
-struct o_n9337 {
+struct o_n9395 {
     uint32_t f_0;
     uint32_t f_4;
     uint32_t f_8;
     XI_PAD(c, 24)
-    struct o_n7784 *f_24;
+    struct o_n7845 *f_24;
     XI_PAD(28, 12)
 };
-struct o_n7860 {
+struct o_n7920 {
     XI_PAD(0, 4)
-    struct o_n9337 a_4[3];
+    struct o_n9395 a_4[3];
     XI_PAD(88, 21)
 };
-struct o_n9313 {
+struct o_n9368 {
     uint32_t f_0;
     uint32_t f_4;
     uint32_t f_8;
@@ -68453,55 +68354,49 @@ struct o_n9313 {
     uint32_t f_28;
     XI_PAD(2c, 4)
 };
-struct o_n7861 {
+struct o_n7921 {
     XI_PAD(0, 4)
-    struct o_n9313 a_4[1];
+    struct o_n9368 a_4[1];
     XI_PAD(34, 36)
 };
-struct o_n7862 {
+struct o_n7922 {
     struct o_102738c0_v0 a_0[1];
     XI_PAD(30, 40)
 };
-struct o_n7863 {
+struct o_n7923 {
     XI_PAD(0, 4)
-    struct o_n9337 a_4[3];
+    struct o_n9395 a_4[3];
     XI_PAD(88, 20)
     uint8_t f_9c;
 };
-struct o_n7864 {
+struct o_n7924 {
     uintptr_t f_0;
-    uintptr_t **f_4;
+    struct o_n7280 *f_4;
 };
-struct o_n7870 {
-    struct o_n8344 a_0[6];
+struct o_n7930 {
+    struct o_n8401 a_0[6];
 };
-struct o_n7871 {
+struct o_n7931 {
     XI_PAD(0, 16)
     uint32_t f_10;
     XI_PAD(14, 65600)
     uint32_t f_10054;
 };
-struct o_n7874 {
+struct o_n7936 {
     XI_PAD(0, 98)
     uint8_t f_62;
     XI_PAD(63, 6)
     uint8_t f_69;
 };
-struct o_n7875 {
-    XI_PAD(0, 62)
-    uint32_t f_3e;
-    XI_PAD(42, 6)
-    struct o_n9283 a_48[1];
-};
-struct o_n9288 {
+struct o_n9343 {
     uintptr_t f_0;
     XI_PAD(4, 28)
 };
-struct o_n7876 {
+struct o_n7937 {
     XI_PAD(0, 28)
-    struct o_n9288 a_1c[1];
+    struct o_n9343 a_1c[1];
 };
-struct o_n7877 {
+struct o_n7938 {
     XI_PAD(0, 316)
     uint32_t f_13c;
     XI_PAD(140, 8)
@@ -68521,7 +68416,7 @@ struct o_n7877 {
     uint32_t f_340;
     XI_PAD(344, 44)
 };
-struct o_n7878 {
+struct o_n7939 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -68562,52 +68457,32 @@ struct o_n7878 {
     uintptr_t f_94;
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7261 *f_a0;
+    struct o_n7286 *f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[36];
+    struct o_n9351 a_ac[36];
     uintptr_t f_13c;
-    XI_PAD(140, 358)
+    XI_PAD(140, 352)
 };
-struct o_n7879 {
-    uintptr_t f_0;
-    XI_PAD(4, 16)
-    uintptr_t f_14;
-    XI_PAD(18, 12)
-    void *f_24;
-    uintptr_t f_28;
-    XI_PAD(2c, 8)
-    uintptr_t f_34;
-    uintptr_t f_38;
-    uintptr_t f_3c;
-};
-struct o_n7880 {
+struct o_n7940 {
     XI_PAD(0, 1)
 };
-struct o_n7882 {
-    struct o_n7838 *f_0;
+struct o_n7942 {
+    struct o_n7897 *f_0;
     XI_PAD(4, 212)
 };
-struct o_n7883 {
-    struct o_n7665 *f_0;
+struct o_n7943 {
+    struct o_n7721 *f_0;
 };
-struct o_n9458 {
+struct o_n9512 {
     uint16_t f_0;
     XI_PAD(2, 30)
 };
-struct o_n7884 {
+struct o_n7944 {
     uintptr_t f_0;
-    struct o_n9458 a_4[1];
+    struct o_n9512 a_4[1];
 };
-struct o_n7885 {
-    XI_PAD(0, 76)
-    uint16_t f_4c;
-    XI_PAD(4e, 20)
-    uint8_t f_62;
-    XI_PAD(63, 34)
-    uint8_t f_85;
-};
-struct o_n7887 {
+struct o_n7946 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -68648,28 +68523,27 @@ struct o_n7887 {
     uintptr_t f_94;
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7261 *f_a0;
+    struct o_n7286 *f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[126];
-    XI_PAD(2a4, 2)
+    struct o_n9351 a_ac[125];
 };
-struct o_n7888 {
+struct o_n7947 {
     XI_PAD(0, 16)
     uintptr_t f_10;
 };
-struct o_n7889 {
+struct o_n7948 {
     XI_PAD(0, 484)
     uint32_t f_1e4;
     XI_PAD(1e8, 176)
     uint32_t f_298;
     XI_PAD(29c, 212)
 };
-struct o_n7890 {
-    struct o_n7839 *f_0;
+struct o_n7949 {
+    struct o_n7898 *f_0;
     XI_PAD(4, 32)
 };
-struct o_n7891 {
+struct o_n7950 {
     struct o_100d44f0_t3 *f_0;
     struct o_100d44f0_v3 *f_4;
     uintptr_t f_8;
@@ -68698,7 +68572,7 @@ struct o_n7891 {
     uintptr_t f_64;
     uintptr_t f_68;
     uintptr_t f_6c;
-    struct o_n7244 *f_70;
+    struct o_n7263 *f_70;
     uintptr_t f_74;
     uintptr_t f_78;
     uintptr_t f_7c;
@@ -68713,9 +68587,9 @@ struct o_n7891 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[30];
+    struct o_n9351 a_ac[30];
 };
-struct o_n7893 {
+struct o_n7952 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     uintptr_t f_8;
@@ -68724,7 +68598,7 @@ struct o_n7893 {
     uintptr_t f_3e;
     XI_PAD(42, 24)
 };
-struct o_n7897 {
+struct o_n7956 {
     XI_PAD(0, 84)
     uint32_t f_54;
     XI_PAD(58, 80)
@@ -68745,34 +68619,34 @@ struct o_n7897 {
     uint32_t f_324;
     XI_PAD(328, 204)
 };
-struct o_n7898 {
+struct o_n7957 {
     XI_PAD(0, 56)
     uint8_t f_38;
     XI_PAD(39, 5)
     uint32_t f_3e;
 };
-struct o_n7899 {
+struct o_n7958 {
     XI_PAD(0, 132)
     uint8_t f_84;
     uint8_t f_85;
     uint8_t f_86;
 };
-struct o_n7903 {
+struct o_n7962 {
     XI_PAD(0, 7608)
     uintptr_t f_1db8;
     XI_PAD(1dbc, 4)
     uintptr_t f_1dc0;
 };
-struct o_n7907 {
+struct o_n7966 {
     XI_PAD(0, 36)
     struct o_100747f0_3 *f_24;
 };
-struct o_n7908 {
+struct o_n7967 {
     XI_PAD(0, 444)
     uint32_t f_1bc;
     XI_PAD(1c0, 552)
 };
-struct o_n7913 {
+struct o_n7972 {
     XI_PAD(0, 24)
     uintptr_t f_18;
     XI_PAD(1c, 5312)
@@ -68780,63 +68654,52 @@ struct o_n7913 {
     XI_PAD(14e0, 20)
     uint16_t *f_14f4;
 };
-struct o_n9386 {
+struct o_n9443 {
     uint8_t f_0;
     XI_PAD(1, 1)
     uint16_t f_2;
     uintptr_t f_4;
     XI_PAD(8, 4)
 };
-struct o_n7914 {
-    struct o_n9386 a_0[1];
+struct o_n7973 {
+    struct o_n9443 a_0[1];
 };
-struct o_n7918 {
-    uintptr_t f_0;
-    XI_PAD(4, 8)
-    uintptr_t f_c;
-    XI_PAD(10, 60)
-    uint16_t f_4c;
-    XI_PAD(4e, 56)
-};
-struct o_n9282 {
-    struct o_n7166 **f_0;
+struct o_n9336 {
+    struct o_n7187 **f_0;
     XI_PAD(4, 80)
 };
-struct o_n7919 {
+struct o_n7978 {
     XI_PAD(0, 72)
-    struct o_n9282 a_48[1];
+    struct o_n9336 a_48[1];
 };
-struct o_n7923 {
+struct o_n7982 {
     XI_PAD(0, 84)
     uint32_t f_54;
     XI_PAD(58, 24)
 };
-struct o_n7924 {
+struct o_n7983 {
     XI_PAD(0, 62)
     uintptr_t f_3e;
     XI_PAD(42, 70)
     struct o_10284f70_2 *f_88;
 };
-struct o_n7925 {
+struct o_n7984 {
     XI_PAD(0, 344)
     uintptr_t f_158;
 };
-struct o_n7926 {
+struct o_n7985 {
     XI_PAD(0, 340)
     uintptr_t f_154;
 };
-struct o_n7927 {
+struct o_n7986 {
     XI_PAD(0, 336)
     uintptr_t f_150;
 };
-struct o_n7928 {
+struct o_n7987 {
     XI_PAD(0, 332)
     uintptr_t f_14c;
 };
-struct o_n7929 {
-    struct o_n8344 a_0[24];
-};
-struct o_n9388 {
+struct o_n9445 {
     XI_PAD(0, 23)
     uint8_t f_17;
     uintptr_t f_18;
@@ -68844,47 +68707,38 @@ struct o_n9388 {
     uint8_t f_20;
     XI_PAD(21, 35)
 };
-struct o_n7931 {
-    struct o_n9388 a_0[1];
+struct o_n7989 {
+    struct o_n9445 a_0[1];
 };
-struct o_n7933 {
-    struct o_n8344 a_0[15];
-    XI_PAD(3c, 2)
-    uintptr_t f_3e;
-    XI_PAD(42, 32)
-};
-struct o_n7936 {
-    XI_PAD(0, 76)
-    uint16_t f_4c;
-    XI_PAD(4e, 15)
-    uint8_t f_5d;
-    XI_PAD(5e, 40)
-};
-struct o_n7937 {
+struct o_n7994 {
     XI_PAD(0, 480)
     uint32_t f_1e0;
     XI_PAD(1e4, 516)
 };
-struct o_n7938 {
-    struct o_n8344 a_0[15];
+struct o_n7995 {
+    uintptr_t a_0[15];
     XI_PAD(3c, 2)
     uint32_t f_3e;
     XI_PAD(42, 41)
 };
-struct o_n7939 {
-    struct o_n8344 a_0[7];
+struct o_n7996 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 12)
     struct o_1005e140_0 *f_1c;
     XI_PAD(20, 16)
-    struct o_n7823 *f_30;
+    struct o_n7883 *f_30;
 };
-struct o_n7940 {
-    struct o_n8344 a_0[19];
+struct o_n7997 {
+    uintptr_t a_0[19];
     uint16_t f_4c;
     XI_PAD(4e, 16)
     uint16_t f_5e;
     XI_PAD(60, 3)
 };
-struct o_n7941 {
+struct o_n7998 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     uintptr_t f_8;
@@ -68896,56 +68750,45 @@ struct o_n7941 {
     uintptr_t f_20;
     uintptr_t f_24;
 };
-struct o_n7942 {
+struct o_n7999 {
     XI_PAD(0, 48)
     uint8_t f_30;
     XI_PAD(31, 85)
     uint8_t f_86;
 };
-struct o_n7943 {
+struct o_n8000 {
     XI_PAD(0, 68)
     uint32_t f_44;
     XI_PAD(48, 8)
 };
-struct o_n7944 {
-    XI_PAD(0, 133)
-    uint8_t f_85;
-    XI_PAD(86, 2)
-    struct o_1026be32_v6 *f_88;
+struct o_n8002 {
+    struct o_n9441 a_0[1];
 };
-struct o_n7946 {
-    uintptr_t *a_0[1];
-};
-struct o_n7947 {
-    struct o_n8344 a_0[33];
+struct o_n8003 {
+    uintptr_t a_0[33];
     uint8_t f_84;
     XI_PAD(85, 1)
     uint8_t f_86;
 };
-struct o_n7948 {
+struct o_n8004 {
     XI_PAD(0, 8)
     struct o_1012aa30_3 *f_8;
     XI_PAD(c, 12)
-    struct o_n7811 *f_18;
+    struct o_n7871 *f_18;
 };
-struct o_n7949 {
-    struct o_n8344 a_0[394];
+struct o_n8005 {
+    struct o_n8401 a_0[394];
 };
-struct o_n7950 {
-    struct o_n8344 a_0[19];
-    uint16_t f_4c;
-};
-struct o_n7956 {
+struct o_n8012 {
     XI_PAD(0, 76)
     uint16_t f_4c;
     XI_PAD(4e, 16)
 };
-struct o_n7958 {
+struct o_n8015 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
+    XI_PAD(c, 8)
     uintptr_t f_14;
     uintptr_t f_18;
     uintptr_t f_1c;
@@ -68963,35 +68806,35 @@ struct o_n7958 {
     uintptr_t f_4c;
     XI_PAD(50, 18)
 };
-struct o_n7959 {
-    struct o_n8344 a_0[15];
+struct o_n8016 {
+    uintptr_t a_0[15];
     XI_PAD(3c, 2)
     uint32_t f_3e;
     XI_PAD(42, 8)
 };
-struct o_n7960 {
-    struct o_n9410 a_0[1];
+struct o_n8017 {
+    struct o_n9469 a_0[1];
 };
-struct o_n7964 {
+struct o_n8021 {
     XI_PAD(0, 476)
     uint32_t f_1dc;
     XI_PAD(1e0, 520)
 };
-struct o_n7965 {
-    struct o_n8344 a_0[15];
+struct o_n8022 {
+    uintptr_t a_0[15];
     XI_PAD(3c, 2)
     uint32_t f_3e;
     XI_PAD(42, 70)
-    struct o_n7841 *f_88;
+    struct o_n7901 *f_88;
 };
-struct o_n7966 {
-    struct o_1006d9c0_v114 *f_0;
+struct o_n8023 {
+    struct o_1006d9c0_v116 *f_0;
     XI_PAD(4, 20)
     uint32_t f_18;
     XI_PAD(1c, 124)
     struct o_1001b230_v8 *a_98[14];
 };
-struct o_n7967 {
+struct o_n8024 {
     struct o_1005e0e0_0 *f_0;
     uintptr_t f_4;
     struct o_1025e480_v81 *f_8;
@@ -69000,57 +68843,53 @@ struct o_n7967 {
     XI_PAD(1c, 128)
     struct o_10049520_v4 **f_9c;
 };
-struct o_n7968 {
+struct o_n8025 {
     XI_PAD(0, 76)
     uint16_t f_4c;
     XI_PAD(4e, 20)
     uint8_t f_62;
 };
-struct o_n7970 {
+struct o_n8027 {
     XI_PAD(0, 12)
     uint8_t f_c;
     XI_PAD(d, 2)
 };
-struct o_n7971 {
-    struct o_n8344 a_0[22];
+struct o_n8028 {
+    struct o_n8401 a_0[22];
     uint16_t f_58;
-    XI_PAD(5a, 103)
+    XI_PAD(5a, 8)
 };
-struct o_n7979 {
+struct o_n8033 {
     XI_PAD(0, 72)
     uint32_t f_48;
     XI_PAD(4c, 4)
 };
-struct o_n7980 {
+struct o_n8034 {
     XI_PAD(0, 425)
     uint8_t f_1a9;
 };
-struct o_n7981 {
+struct o_n8035 {
     XI_PAD(0, 56)
     uint8_t f_38;
 };
-struct o_n7990 {
-    struct o_n8344 a_0[28];
+struct o_n8045 {
+    struct o_n8401 a_0[28];
     uintptr_t f_70;
     uintptr_t f_74;
-    struct o_n7577 *f_78;
+    struct o_n7622 *f_78;
     XI_PAD(7c, 32)
 };
-struct o_n7991 {
-    XI_PAD(0, 48)
-    uint8_t f_30;
-    XI_PAD(31, 13)
-    uintptr_t f_3e;
-    XI_PAD(42, 30)
-};
-struct o_n7993 {
+struct o_n8047 {
     XI_PAD(0, 98)
     uint8_t f_62;
 };
-struct o_n7997 {
-    struct o_n8344 a_0[22];
+struct o_n8052 {
+    struct o_n8401 a_0[22];
 };
-struct o_n8018 {
+struct o_n8065 {
+    struct o_n8401 a_0[5];
+};
+struct o_n8075 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -69059,9 +68898,9 @@ struct o_n8018 {
     XI_PAD(18, 104)
     uintptr_t f_80;
     XI_PAD(84, 409536)
-    struct o_n7246 *f_64044;
+    struct o_n7267 *f_64044;
 };
-struct o_n8019 {
+struct o_n8076 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -69069,75 +68908,89 @@ struct o_n8019 {
     uintptr_t f_14;
     XI_PAD(18, 12)
 };
-struct o_n8025 {
+struct o_n8082 {
     XI_PAD(0, 476)
     uint32_t f_1dc;
 };
-struct o_n8069 {
+struct o_n8126 {
     XI_PAD(0, 64)
     uint32_t f_40;
     XI_PAD(44, 32)
 };
-struct o_n8100 {
+struct o_n8159 {
     struct x_menu_conf1 a_0[4];
     struct x_menu_conf1 a_4[24];
-    struct o_n9288 a_1c[1];
+    struct o_n9343 a_1c[1];
 };
-struct o_n8101 {
+struct o_n8160 {
     XI_PAD(0, 8)
     uint8_t a_8[20];
-    struct o_n9288 a_1c[1];
+    struct o_n9343 a_1c[1];
 };
-struct o_n8103 {
+struct o_n8162 {
     XI_PAD(0, 4)
-    struct o_n8832 *a_4[1];
+    struct o_n8889 *a_4[1];
 };
-struct o_n8112 {
-    struct o_n8344 a_0[9];
+struct o_n8166 {
+    XI_PAD(0, 360)
+    uintptr_t f_168;
+    XI_PAD(16c, 8)
+};
+struct o_n8173 {
+    struct o_n9465 a_0[9];
     uint16_t f_24;
     XI_PAD(26, 570)
-    struct o_n7082 *f_260;
-    XI_PAD(264, 408)
+    struct o_n7094 *f_260;
 };
-struct o_n8134 {
+struct o_n8198 {
     XI_PAD(0, 72)
     uint32_t f_48;
     XI_PAD(4c, 36)
 };
-struct o_n8137 {
-    struct o_n8344 a_0[7];
+struct o_n8202 {
+    uintptr_t f_0;
+    XI_PAD(4, 4)
+    uintptr_t f_8;
+    uintptr_t f_c;
+    XI_PAD(10, 12)
     struct o_1005e140_0 *f_1c;
     XI_PAD(20, 16)
-    struct o_n7823 *f_30;
+    struct o_n7883 *f_30;
 };
-struct o_n8138 {
+struct o_n8203 {
     XI_PAD(0, 8)
     uintptr_t f_8;
     XI_PAD(c, 12)
-    struct o_n7502 *f_18;
+    struct o_n7539 *f_18;
 };
-struct o_n8139 {
+struct o_n8204 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
     XI_PAD(c, 9)
 };
-struct o_n8148 {
-    struct o_n8344 a_0[19];
+struct o_n8212 {
+    struct o_n8401 a_0[19];
     uint16_t f_4c;
 };
-struct o_n8166 {
+struct o_n8229 {
     XI_PAD(0, 24)
     uintptr_t f_18;
     XI_PAD(1c, 134)
 };
-struct o_n8180 {
+struct o_n8233 {
+    struct o_10269f10_v60 *f_0;
+    struct o_10269f10_2 *f_4;
+    struct o_10269d20_1 *f_8;
+    uintptr_t f_c;
+};
+struct o_n8243 {
     XI_PAD(0, 12)
     struct o_10025260_v32 *f_c;
     XI_PAD(10, 8)
     uint32_t f_18;
 };
-struct o_n8186 {
+struct o_n8249 {
     XI_PAD(0, 128)
     uint32_t f_80;
     uint32_t f_84;
@@ -69151,7 +69004,15 @@ struct o_n8186 {
     XI_PAD(d8, 4)
     uint32_t f_dc;
 };
-struct o_n8199 {
+struct o_n8257 {
+    XI_PAD(0, 36)
+    uint16_t f_24;
+    uint16_t f_26;
+    XI_PAD(28, 24)
+    uint32_t f_40;
+    uint32_t f_44;
+};
+struct o_n8261 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -69195,40 +69056,40 @@ struct o_n8199 {
     uintptr_t f_a0;
     uintptr_t f_a4;
     uintptr_t f_a8;
-    struct o_n9296 a_ac[30];
+    struct o_n9351 a_ac[30];
     uintptr_t f_124;
-    XI_PAD(128, 382)
+    XI_PAD(128, 76)
 };
-struct o_n8209 {
+struct o_n8271 {
     XI_PAD(0, 24)
     void *f_18;
     XI_PAD(1c, 128)
     struct o_10001cc0_1 **f_9c;
 };
-struct o_n8213 {
+struct o_n8275 {
     XI_PAD(0, 16)
     uint16_t f_10;
 };
-struct o_n8214 {
+struct o_n8276 {
     XI_PAD(0, 292)
     uint32_t f_124;
     uint32_t f_128;
 };
-struct o_n8220 {
+struct o_n8282 {
     XI_PAD(0, 32)
     unsigned char p_20[256];
     uint32_t f_120;
 };
-struct o_n8222 {
+struct o_n8284 {
     uintptr_t f_0;
     uint8_t *f_4;
     uintptr_t f_8;
     XI_PAD(c, 9)
 };
-struct o_n8223 {
-    struct o_102a4010_v3 a_0[1];
+struct o_n8285 {
+    struct o_102a5080_v4 a_0[1];
 };
-struct o_n8227 {
+struct o_n8289 {
     XI_PAD(0, 20)
     uintptr_t f_14;
     uintptr_t f_18;
@@ -69237,89 +69098,103 @@ struct o_n8227 {
     uintptr_t f_24;
     XI_PAD(28, 13)
 };
-struct o_n8231 {
+struct o_n8293 {
     XI_PAD(0, 1896)
     uintptr_t a_768[1];
 };
-struct o_n8233 {
+struct o_n8295 {
     struct o_1005e310_0 *f_0;
     XI_PAD(4, 120)
     unsigned char p_7c[24];
     unsigned char p_94[1];
 };
-struct o_n8235 {
-    struct o_n8344 a_0[15];
+struct o_n8297 {
+    struct o_n8401 a_0[15];
     XI_PAD(3c, 2)
     uintptr_t f_3e;
     XI_PAD(42, 33)
 };
-struct o_n8240 {
+struct o_n8302 {
     XI_PAD(0, 8)
     uint32_t f_8;
-    XI_PAD(c, 8)
+    XI_PAD(c, 4)
+    uintptr_t f_10;
 };
-struct o_n8247 {
+struct o_n8308 {
     uint8_t a_0[16];
     uint32_t a_10[1];
 };
-struct o_n8248 {
+struct o_n8309 {
     XI_PAD(0, 58)
     uint16_t f_3a;
     XI_PAD(3c, 2)
     uint16_t f_3e;
 };
-struct o_n8249 {
+struct o_n8310 {
     XI_PAD(0, 1)
     uint8_t a_1[1];
 };
-struct o_n8266 {
-    struct o_n7234 *a_0[26];
-    uint32_t f_68;
+struct o_n8316 {
+    XI_PAD(0, 20)
+    uint32_t f_14;
+    uint32_t f_18;
 };
-struct o_n8267 {
+struct o_n8326 {
     XI_PAD(0, 152)
     uint32_t f_98;
     XI_PAD(9c, 232)
     uint32_t f_184;
 };
-struct o_n8273 {
+struct o_n8327 {
+    XI_PAD(0, 8)
+    struct o_n8257 *f_8;
+    XI_PAD(c, 16)
+    uintptr_t f_1c;
+    XI_PAD(20, 24)
+    uintptr_t f_38;
+    XI_PAD(3c, 24)
+    uintptr_t f_54;
+    XI_PAD(58, 24)
+    uintptr_t f_70;
+};
+struct o_n8332 {
     XI_PAD(0, 40)
     uint32_t f_28;
     XI_PAD(2c, 4)
     uint32_t f_30;
 };
-struct o_n8274 {
-    struct o_n9416 a_0[1];
+struct o_n8333 {
+    struct o_n9475 a_0[1];
 };
-struct o_n9417 {
+struct o_n9476 {
     float f_0;
     float f_4;
     float f_8;
     float f_c;
     XI_PAD(10, 12)
 };
-struct o_n8275 {
-    struct o_n9417 a_0[1];
+struct o_n8334 {
+    struct o_n9476 a_0[1];
 };
-struct o_n8277 {
+struct o_n8336 {
     uint32_t *f_0;
-    XI_PAD(4, 4)
+    uintptr_t f_4;
     uint8_t f_8;
 };
-struct o_n8278 {
-    struct o_10005490_v60 a_0[2];
+struct o_n8337 {
+    struct o_10005490_v61 a_0[2];
 };
-struct o_n8284 {
+struct o_n8342 {
     XI_PAD(0, 304)
     uint32_t f_130;
 };
-struct o_n8307 {
+struct o_n8364 {
     XI_PAD(0, 4)
     struct o_1001b0f0_v14 *f_4;
     XI_PAD(8, 12)
     struct x_KzMotionQueList a_14[1];
 };
-struct o_n8318 {
+struct o_n8375 {
     float f_0;
     uint32_t f_4;
     uint32_t f_8;
@@ -69337,45 +69212,49 @@ struct o_n8318 {
     uint32_t f_38;
     uint32_t f_3c;
 };
-struct o_n8325 {
+struct o_n8382 {
     XI_PAD(0, 4)
-    struct o_n7171 *f_4;
+    struct o_n7193 *f_4;
     XI_PAD(8, 4)
     uint32_t f_c;
 };
-struct o_n8342 {
+struct o_n8384 {
+    XI_PAD(0, 984)
+    uint32_t f_3d8;
+};
+struct o_n8399 {
     struct o_10001cc0_1 *f_0;
     XI_PAD(4, 4)
     struct o_1003b4d0_0 *f_8;
 };
-struct o_n9293 {
+struct o_n9348 {
     uintptr_t f_0;
 };
-struct o_n8348 {
-    struct o_n8344 a_0[4];
-    struct o_n9301 a_10[64];
+struct o_n8405 {
+    struct o_n8401 a_0[4];
+    struct o_n9356 a_10[64];
     float f_910;
     uintptr_t f_914;
     XI_PAD(918, 248)
-    struct o_n9293 a_a10[33];
+    struct o_n9348 a_a10[33];
 };
-struct o_n8361 {
+struct o_n8417 {
     XI_PAD(0, 332)
     uintptr_t f_14c;
 };
-struct o_n8362 {
+struct o_n8418 {
     XI_PAD(0, 340)
     uintptr_t f_154;
 };
-struct o_n8378 {
+struct o_n8435 {
     XI_PAD(0, 1052)
     uint32_t f_41c;
 };
-struct o_n8379 {
+struct o_n8436 {
     XI_PAD(0, 1044)
     uint32_t f_414;
 };
-struct o_n8382 {
+struct o_n8439 {
     XI_PAD(0, 416)
     uint32_t f_1a0;
     XI_PAD(1a4, 92)
@@ -69385,78 +69264,82 @@ struct o_n8382 {
     XI_PAD(334, 12)
     uint32_t f_340;
 };
-struct o_n8383 {
-    struct o_n8344 a_0[1];
+struct o_n8444 {
+    struct o_n8401 a_0[1];
 };
-struct o_n8384 {
+struct o_n8445 {
     uintptr_t f_0;
     struct o_10063010_v12 a_4[6];
     XI_PAD(34, 4)
     struct o_10001cc0_1 *a_38[1];
 };
-struct o_n8388 {
+struct o_n8449 {
     XI_PAD(0, 4)
-    struct o_n7388 *f_4;
+    struct o_n7415 *f_4;
     uintptr_t f_8;
 };
-struct o_n8389 {
+struct o_n8450 {
     XI_PAD(0, 1024)
-    struct o_100668f0_12 *a_400[1];
+    struct o_10065250_v113 *a_400[1];
 };
-struct o_n8402 {
+struct o_n8459 {
     uintptr_t f_0;
     XI_PAD(4, 8)
-    struct o_n7767 **f_c;
+    struct o_n7827 **f_c;
     struct o_100035b0_v27 **a_10[34];
-    struct o_n9290 a_98[8];
+    struct o_n8338 a_98[8];
     XI_PAD(158, 1)
 };
-struct o_n8417 {
-    struct o_n7100 *f_0;
+struct o_n8473 {
+    struct o_n7113 *f_0;
     XI_PAD(4, 4)
-    struct o_n7091 *f_8;
-    XI_PAD(c, 28)
-    struct x_XiDateTime *f_28;
+    struct o_n7138 *f_8;
+    XI_PAD(c, 8)
+    struct o_n7139 *f_14;
+    XI_PAD(18, 16)
+    struct o_10071ec0_v78 *f_28;
     XI_PAD(2c, 16)
-    struct o_n7103 *f_3c;
-    XI_PAD(40, 4)
+    struct o_n7098 *f_3c;
 };
-struct o_n8418 {
+struct o_n8474 {
     struct o_10001cc0_1 *f_0;
     struct o_10074110_v0 **f_4;
     uintptr_t a_8[65536];
-    struct o_n7615 *f_40008;
+    struct o_n7663 *f_40008;
     uint32_t f_4000c;
 };
-struct o_n8428 {
-    struct o_n8344 a_0[9];
+struct o_n8476 {
+    XI_PAD(0, 24)
+    uint16_t f_18;
+};
+struct o_n8482 {
+    struct o_n9465 a_0[9];
     XI_PAD(24, 2)
     uint16_t f_26;
-    XI_PAD(28, 28)
 };
-struct o_n8430 {
+struct o_n8483 {
     uint8_t a_0[2];
 };
-struct o_n8438 {
+struct o_n8490 {
     XI_PAD(0, 4)
     unsigned char p_4[20];
     void *f_18;
     XI_PAD(1c, 21)
 };
-struct o_n8439 {
+struct o_n8491 {
     XI_PAD(0, 4)
     unsigned char p_4[24];
 };
-struct o_n8440 {
+struct o_n8492 {
     uintptr_t f_0;
     XI_PAD(4, 6)
 };
-struct o_n8445 {
+struct o_n8496 {
     XI_PAD(0, 84)
     uintptr_t f_54;
     uintptr_t f_58;
 };
-struct o_n8446 {
+struct o_n8497 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -69470,102 +69353,103 @@ struct o_n8446 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[9];
+    struct o_n8401 a_34[9];
 };
-struct o_n8448 {
+struct o_n8499 {
     XI_PAD(0, 524)
     uint32_t f_20c;
 };
-struct o_n8449 {
+struct o_n8500 {
     XI_PAD(0, 304)
     uint32_t f_130;
 };
-struct o_n8450 {
+struct o_n8501 {
     XI_PAD(0, 368)
     uintptr_t f_170;
 };
-struct o_n8452 {
+struct o_n8503 {
     XI_PAD(0, 48)
     struct o_10001cc0_1 *f_30;
     XI_PAD(34, 196)
 };
-struct o_n8453 {
+struct o_n8504 {
     XI_PAD(0, 776)
     uint32_t f_308;
 };
-struct o_n8460 {
-    struct o_n7964 *f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    uintptr_t f_30;
-    struct o_n8344 a_34[464];
+struct o_n8511 {
+    struct o_n8021 *f_0;
+    XI_PAD(4, 1904)
     void *f_774;
 };
-struct o_n8474 {
+struct o_n8516 {
+    XI_PAD(0, 44)
+    uint32_t f_2c;
+    uint32_t f_30;
+    XI_PAD(34, 284)
+    uint32_t f_150;
+    XI_PAD(154, 108)
+    uint32_t f_1c0;
+    XI_PAD(1c4, 212)
+    uint32_t f_298;
+    uint32_t f_29c;
+    uint32_t f_2a0;
+    XI_PAD(2a4, 8)
+    uint32_t f_2ac;
+    XI_PAD(2b0, 20)
+    uint32_t f_2c4;
+    XI_PAD(2c8, 4)
+    uint32_t f_2cc;
+    uint32_t f_2d0;
+    uint32_t f_2d4;
+    uint32_t f_2d8;
+    uint32_t f_2dc;
+    uint32_t f_2e0;
+    uint32_t f_2e4;
+    uint32_t f_2e8;
+    uint32_t f_2ec;
+    XI_PAD(2f0, 40)
+    uint32_t f_318;
+    XI_PAD(31c, 224)
+};
+struct o_n8525 {
     XI_PAD(0, 1)
     uint8_t f_1;
     XI_PAD(2, 2)
-    uintptr_t f_4;
+    uint32_t f_4;
     uintptr_t f_8;
 };
-struct o_n8484 {
+struct o_n8535 {
     XI_PAD(0, 352)
     uint32_t f_160;
 };
-struct o_n8485 {
+struct o_n8536 {
     XI_PAD(0, 368)
     uint32_t f_170;
 };
-struct o_n8486 {
+struct o_n8537 {
     XI_PAD(0, 372)
     uint32_t f_174;
 };
-struct o_n8500 {
+struct o_n8550 {
     void *f_0;
 };
-struct o_n8507 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    struct o_n7568 *f_40;
-    XI_PAD(44, 12)
-    uintptr_t f_50;
-    uintptr_t f_54;
-    XI_PAD(58, 4)
-    struct o_100c3290_v29 *f_5c;
-    struct o_100c3290_t3 *f_60;
-};
-struct o_n8511 {
+struct o_n8561 {
     union {
         uint32_t f_0_4;
         uint8_t f_0_1;
     };
 };
-struct o_n8514 {
+struct o_n8564 {
     XI_PAD(0, 4)
     struct o_1018c890_v7 **f_4;
     XI_PAD(8, 4)
     uintptr_t f_c;
     uint32_t f_10;
     XI_PAD(14, 12)
-    struct o_n7088 *f_20;
+    struct o_n7105 *f_20;
     XI_PAD(24, 1)
 };
-struct o_n8515 {
+struct o_n8565 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -69577,7 +69461,7 @@ struct o_n8515 {
     XI_PAD(20, 4)
     uint32_t f_24;
 };
-struct o_n8516 {
+struct o_n8566 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
@@ -69586,8 +69470,8 @@ struct o_n8516 {
     struct o_10029d30_t3 *f_14;
     XI_PAD(18, 4)
 };
-struct o_n8521 {
-    struct o_n7126 *f_0;
+struct o_n8571 {
+    struct o_n7140 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
@@ -69600,14 +69484,11 @@ struct o_n8521 {
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
-    struct o_n8344 a_34[15];
-    struct o_n7127 *f_70;
+    struct o_n8401 a_34[15];
+    struct o_n7141 *f_70;
     XI_PAD(74, 2456)
 };
-struct o_n8528 {
-    XI_PAD(0, 25)
-};
-struct o_n9317 {
+struct o_n9372 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -69616,13 +69497,15 @@ struct o_n9317 {
     uintptr_t f_14;
     uintptr_t f_18;
     uintptr_t f_1c;
-    XI_PAD(20, 12)
+    uintptr_t f_20;
+    uintptr_t f_24;
+    XI_PAD(28, 4)
 };
-struct o_n8540 {
+struct o_n8588 {
     uint32_t f_0;
-    struct o_n9317 a_4[1];
+    struct o_n9372 a_4[1];
 };
-struct o_n8541 {
+struct o_n8589 {
     XI_PAD(0, 504)
     uint32_t f_1f8;
     uint32_t f_1fc;
@@ -69822,9 +69705,9 @@ struct o_n8541 {
     uint32_t f_17fc;
     uint32_t f_1800;
 };
-struct o_n8542 {
+struct o_n8590 {
     void *f_0;
-    struct o_n7704 *f_4;
+    struct o_100f2a40_v14 *f_4;
     uintptr_t f_8;
     XI_PAD(c, 16)
     uintptr_t f_1c;
@@ -69837,7 +69720,7 @@ struct o_n8542 {
     XI_PAD(64, 52)
     uintptr_t f_98;
     uintptr_t f_9c;
-    struct o_n7199 *f_a0;
+    struct o_n7222 *f_a0;
     uintptr_t f_a4;
     XI_PAD(a8, 16)
     uintptr_t f_b8;
@@ -69852,24 +69735,24 @@ struct o_n8542 {
     XI_PAD(1058, 4)
     uintptr_t *f_105c;
 };
-struct o_n8547 {
+struct o_n8595 {
     XI_PAD(0, 16)
     uint16_t f_10;
     XI_PAD(12, 2)
     uint16_t f_14;
 };
-struct o_n8548 {
+struct o_n8596 {
     XI_PAD(0, 62)
     uint16_t f_3e;
 };
-struct o_n8555 {
+struct o_n8603 {
     uintptr_t f_0;
     uintptr_t f_4;
     unsigned char p_8[4];
     uintptr_t a_c[17];
     unsigned char p_50[2];
 };
-struct o_n8556 {
+struct o_n8604 {
     uint32_t f_0;
     XI_PAD(4, 168)
     uint32_t f_ac;
@@ -69883,62 +69766,65 @@ struct o_n8556 {
     XI_PAD(7a0, 256)
     uint32_t f_8a0;
 };
-struct o_n8557 {
+struct o_n8605 {
     union {
         uint32_t f_0_4;
         uint8_t a_0_1[4];
     };
 };
-struct o_n8579 {
+struct o_n8626 {
     XI_PAD(0, 68)
     uint16_t f_44;
 };
-struct o_n8583 {
+struct o_n8630 {
     struct o_1005e140_0 *f_0;
-    XI_PAD(4, 16)
-    struct o_10220cf0_r *f_14;
+    uintptr_t f_4;
+    XI_PAD(8, 12)
+    struct o_n7217 *f_14;
     XI_PAD(18, 28)
-    struct o_n7214 *f_34;
-    XI_PAD(38, 44)
-    struct o_100493f0_v7 *f_64;
+    struct o_n7237 *f_34;
+    XI_PAD(38, 28)
+    struct o_n7511 *f_54;
+    XI_PAD(58, 12)
+    struct o_10063b80_v86 *f_64;
     uintptr_t f_68;
 };
-struct o_n8584 {
+struct o_n8631 {
     uintptr_t f_0;
     uintptr_t f_4;
     struct o_1010d2b0_v4 *f_8;
 };
-struct o_n8586 {
-    struct o_n7254 *a_0[1];
-    struct o_n7335 *f_4;
+struct o_n8634 {
+    struct o_n7278 *a_0[1];
+    struct o_n7361 *f_4;
 };
-struct o_n8599 {
+struct o_n8648 {
     XI_PAD(0, 308)
     uint32_t f_134;
 };
-struct o_n8600 {
+struct o_n8649 {
     XI_PAD(0, 6684)
     uint32_t f_1a1c;
 };
-struct o_n8601 {
+struct o_n8650 {
     XI_PAD(0, 6688)
     uint32_t f_1a20;
 };
-struct o_n8602 {
+struct o_n8651 {
     XI_PAD(0, 6692)
     uint32_t f_1a24;
 };
-struct o_n8603 {
+struct o_n8652 {
     XI_PAD(0, 6680)
     uint32_t f_1a18;
 };
-struct o_n8605 {
+struct o_n8654 {
     XI_PAD(0, 58)
     uint16_t f_3a;
     XI_PAD(3c, 32)
-    struct o_n7796 *f_5c;
+    struct o_n7856 *f_5c;
 };
-struct o_n8610 {
+struct o_n8659 {
     uint32_t f_0;
     uint32_t f_4;
     uint32_t f_8;
@@ -69946,15 +69832,15 @@ struct o_n8610 {
     XI_PAD(10, 16)
     uint16_t f_20;
 };
-struct o_n8612 {
+struct o_n8661 {
     XI_PAD(0, 14)
     uint16_t f_e;
 };
-struct o_n8613 {
+struct o_n8662 {
     XI_PAD(0, 8)
     struct o_1005e570_2 **f_8;
 };
-struct o_n8620 {
+struct o_n8670 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
@@ -69973,9 +69859,9 @@ struct o_n8620 {
     XI_PAD(54, 4)
     uintptr_t f_58;
     XI_PAD(5c, 8)
-    struct o_n9275 *f_64;
+    struct o_n9327 *f_64;
 };
-struct o_n8625 {
+struct o_n8676 {
     XI_PAD(0, 752)
     uint32_t f_2f0;
     uint32_t f_2f4;
@@ -69987,34 +69873,34 @@ struct o_n8625 {
     uint32_t f_338;
     uint32_t f_33c;
 };
-struct o_n8642 {
+struct o_n8693 {
     XI_PAD(0, 388)
     uint32_t f_184;
 };
-struct o_n8653 {
+struct o_n8705 {
     union {
         uint32_t f_0_4;
         uint8_t a_0_1[4];
     };
 };
-struct o_n8668 {
+struct o_n8719 {
     XI_PAD(0, 76)
     uint16_t f_4c;
     XI_PAD(4e, 15)
     uint8_t f_5d;
 };
-struct o_n8695 {
+struct o_n8745 {
     XI_PAD(0, 304)
     uint32_t f_130;
     XI_PAD(134, 60)
     uint32_t f_170;
 };
-struct o_n8725 {
+struct o_n8776 {
     XI_PAD(0, 4)
     struct o_1012a400_0 *f_4;
     XI_PAD(8, 112)
 };
-struct o_n8732 {
+struct o_n8783 {
     uint32_t f_0;
     unsigned char p_4[4];
     unsigned char p_8[4];
@@ -70032,85 +69918,88 @@ struct o_n8732 {
     unsigned char p_38[4];
     unsigned char p_3c[4];
 };
-struct o_n8735 {
+struct o_n8786 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    uintptr_t f_c;
+    unsigned char p_c[4];
     uintptr_t f_10;
     uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
+    unsigned char p_18[4];
+    unsigned char p_1c[4];
     uintptr_t f_20;
     uintptr_t f_24;
     uintptr_t f_28;
     uintptr_t f_2c;
-    uintptr_t f_30;
+    unsigned char p_30[4];
     uintptr_t f_34;
     uintptr_t f_38;
-    uintptr_t f_3c;
+    unsigned char p_3c[4];
 };
-struct o_n8737 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
+struct o_n8803 {
+    XI_PAD(0, 68)
+    float f_44;
 };
-struct o_n8753 {
+struct o_n8806 {
     uint8_t f_0;
     XI_PAD(1, 63)
 };
-struct o_n8756 {
-    struct o_n8344 a_0[6];
+struct o_n8809 {
+    XI_PAD(0, 20)
+    uintptr_t f_14;
+    XI_PAD(18, 12)
 };
-struct o_n8757 {
+struct o_n8810 {
+    struct o_n8401 a_0[6];
+};
+struct o_n8811 {
     XI_PAD(0, 16)
     struct o_1010d350_v33 *f_10;
 };
-struct o_n8765 {
+struct o_n8819 {
     XI_PAD(0, 32)
-    struct o_n8766 *f_20;
+    struct o_n8820 *f_20;
 };
-struct o_n9350 {
+struct o_n9409 {
     uint8_t f_0;
     XI_PAD(1, 51)
 };
-struct o_n8766 {
+struct o_n8820 {
     XI_PAD(0, 16)
-    struct o_n9350 a_10[1];
+    struct o_n9409 a_10[1];
 };
-struct o_n8769 {
+struct o_n8823 {
     XI_PAD(0, 61708)
     uint32_t f_f10c;
     uint32_t f_f110;
 };
-struct o_n8771 {
+struct o_n8825 {
     uint32_t *f_0;
     XI_PAD(4, 4)
     struct o_1012aa30_3 *f_8;
 };
-struct o_n8772 {
+struct o_n8826 {
     XI_PAD(0, 61712)
     uint32_t f_f110;
 };
-struct o_n8785 {
+struct o_n8841 {
     uint32_t a_0[22];
 };
-struct o_n8799 {
+struct o_n8855 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 56)
     uintptr_t f_40;
     uintptr_t f_44;
     XI_PAD(48, 192)
-    struct o_10003710_v50 *f_108;
+    struct o_10003710_v53 *f_108;
     uintptr_t f_10c;
     XI_PAD(110, 4)
     uintptr_t f_114;
     uintptr_t f_118;
     XI_PAD(11c, 1)
 };
-struct o_n8801 {
+struct o_n8857 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 192)
@@ -70129,7 +70018,7 @@ struct o_n8801 {
     uintptr_t f_118;
     XI_PAD(11c, 1)
 };
-struct o_n8802 {
+struct o_n8858 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 56)
@@ -70139,46 +70028,18 @@ struct o_n8802 {
     uintptr_t f_108;
     uintptr_t f_10c;
 };
-struct o_n8805 {
+struct o_n8861 {
     uintptr_t f_0;
     XI_PAD(4, 8640)
     uintptr_t f_21c4;
     uintptr_t f_21c8;
 };
-struct o_n8806 {
-    uintptr_t f_0;
-    uintptr_t f_4;
-    uintptr_t f_8;
-    uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    uintptr_t f_1c;
-    uintptr_t f_20;
-    uintptr_t f_24;
-    uintptr_t f_28;
-    uintptr_t f_2c;
-    uintptr_t f_30;
-    uintptr_t f_34;
-    uintptr_t f_38;
-    uintptr_t f_3c;
-    uintptr_t f_40;
-    uintptr_t f_44;
-    uintptr_t f_48;
-    uintptr_t f_4c;
-    XI_PAD(50, 14)
-};
-struct o_n8807 {
+struct o_n8862 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     XI_PAD(8, 16)
 };
-struct o_n8823 {
-    struct o_10196f30_v5 *f_0;
-    XI_PAD(4, 64)
-    uint32_t f_44;
-};
-struct o_n8832 {
+struct o_n8889 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     uintptr_t f_8;
@@ -70186,49 +70047,49 @@ struct o_n8832 {
     uintptr_t f_10;
     XI_PAD(14, 4)
 };
-struct o_n8838 {
+struct o_n8895 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 488)
     struct o_1019f8b0_0 *f_1f0;
 };
-struct o_n8841 {
-    struct o_101c5bb0_v1 a_0[1];
+struct o_n8899 {
+    struct o_n8898 a_0[1];
 };
-struct o_n8843 {
+struct o_n8901 {
     struct o_1005e140_0 *f_0;
     XI_PAD(4, 61704)
 };
-struct o_n8850 {
+struct o_n8908 {
     uint32_t f_0;
     unsigned char p_4[4];
     unsigned char p_8[4];
     uintptr_t f_c;
 };
-struct o_n8851 {
+struct o_n8909 {
     uint32_t a_0[97];
 };
-struct o_n8852 {
+struct o_n8910 {
     XI_PAD(0, 152)
     uintptr_t f_98;
     XI_PAD(9c, 232)
     uintptr_t f_184;
 };
-struct o_n8853 {
+struct o_n8911 {
     XI_PAD(0, 392)
     uint32_t f_188;
 };
-struct o_n8854 {
+struct o_n8912 {
     XI_PAD(0, 156)
     uintptr_t f_9c;
     XI_PAD(a0, 232)
     uintptr_t f_188;
 };
-struct o_n8860 {
+struct o_n8918 {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 8)
-    struct o_n7283 *f_10;
+    struct o_n7314 *f_10;
     uintptr_t f_14;
     XI_PAD(18, 4)
     uint16_t f_1c;
@@ -70245,19 +70106,19 @@ struct o_n8860 {
     uint8_t f_810;
     XI_PAD(811, 74)
 };
-struct o_n8864 {
+struct o_n8922 {
     XI_PAD(0, 608)
 };
-struct o_n8872 {
+struct o_n8930 {
     uint32_t f_0;
     uint32_t a_4[1];
 };
-struct o_n8875 {
+struct o_n8934 {
     uintptr_t f_0;
     XI_PAD(4, 12)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 4)
+    uintptr_t f_18;
     uintptr_t f_1c;
     uintptr_t f_20;
     XI_PAD(24, 56)
@@ -70266,34 +70127,30 @@ struct o_n8875 {
     uintptr_t f_64;
     uintptr_t f_68;
     uintptr_t f_6c;
-    struct o_n7395 *a_70[32];
-    struct o_n7412 *f_f0;
+    struct o_n7422 *a_70[32];
+    struct o_n7442 *f_f0;
 };
-struct o_n8890 {
+struct o_n8949 {
     XI_PAD(0, 1712)
     uint32_t f_6b0;
 };
-struct o_n8898 {
+struct o_n8957 {
     XI_PAD(0, 32)
-    struct o_n7433 *f_20;
+    struct o_n7463 *f_20;
 };
-struct o_n8909 {
+struct o_n8969 {
     XI_PAD(0, 368)
     uintptr_t f_170;
 };
-struct o_n8910 {
+struct o_n8970 {
     XI_PAD(0, 524)
     uintptr_t f_20c;
 };
-struct o_n8911 {
+struct o_n8971 {
     XI_PAD(0, 404)
     uintptr_t f_194;
 };
-struct o_n8928 {
-    XI_PAD(0, 472)
-    uint32_t f_1d8;
-};
-struct o_n8929 {
+struct o_n8987 {
     XI_PAD(0, 8)
     uint32_t f_8;
     XI_PAD(c, 132)
@@ -70301,56 +70158,60 @@ struct o_n8929 {
     XI_PAD(94, 1524)
     uint32_t f_688;
 };
-struct o_n8934 {
+struct o_n8988 {
+    XI_PAD(0, 472)
+    uint32_t f_1d8;
+};
+struct o_n8992 {
     XI_PAD(0, 3112)
     uint32_t f_c28;
     XI_PAD(c2c, 4)
     uint32_t f_c30;
 };
-struct o_n8935 {
+struct o_n8993 {
     XI_PAD(0, 1032)
     uint32_t f_408;
 };
-struct o_n8939 {
-    struct o_n8940 *f_0;
+struct o_n8997 {
+    struct o_n8998 *f_0;
     XI_PAD(4, 4)
     uint16_t f_8;
 };
-struct o_n8940 {
+struct o_n8998 {
     XI_PAD(0, 84)
     uint32_t f_54;
     uint32_t f_58;
 };
-struct o_n8944 {
-    struct o_1020b330_v11 *f_0;
+struct o_n9002 {
+    struct o_1020b330_v12 *f_0;
     XI_PAD(4, 80)
-    struct o_1020b330_v11 *f_54;
+    struct o_1020b330_v12 *f_54;
 };
-struct o_n8949 {
+struct o_n9007 {
     uint32_t f_0;
     XI_PAD(4, 112)
     uint32_t f_74;
 };
-struct o_n8956 {
+struct o_n9014 {
     XI_PAD(0, 136)
     struct o_10212760_v2 *f_88;
 };
-struct o_n8967 {
+struct o_n9025 {
     XI_PAD(0, 22)
     uint16_t f_16;
     XI_PAD(18, 2)
     uint16_t f_1a;
 };
-struct o_n8968 {
+struct o_n9026 {
     XI_PAD(0, 136)
-    struct o_10139f90_0 *f_88;
+    struct o_102148e0_v2 *f_88;
 };
-struct o_n8976 {
+struct o_n9034 {
     XI_PAD(0, 368)
     uint32_t f_170;
     uint32_t a_174[1];
 };
-struct o_n8977 {
+struct o_n9035 {
     uintptr_t f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
@@ -70359,20 +70220,20 @@ struct o_n8977 {
     uintptr_t f_14;
     XI_PAD(18, 4)
 };
-struct o_n8982 {
-    uint16_t a_0[2];
-};
-struct o_n8983 {
+struct o_n9040 {
     uint8_t a_0[352];
     uint16_t a_160[2816];
     uintptr_t f_1760;
 };
-struct o_n8998 {
+struct o_n9046 {
+    uint16_t a_0[2];
+};
+struct o_n9057 {
     uint8_t a_0[128];
     uint16_t a_80[1024];
     uintptr_t f_880;
 };
-struct o_n9007 {
+struct o_n9067 {
     union {
         uint32_t f_0_4;
         uint16_t f_0_2;
@@ -70380,12 +70241,7 @@ struct o_n9007 {
     unsigned char p_4[2];
     unsigned char p_6[2];
 };
-struct o_n9017 {
-    struct o_102450e0_v17 *f_0;
-    XI_PAD(4, 61700)
-    uint32_t f_f108;
-};
-struct o_n9459 {
+struct o_n9513 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -70424,25 +70280,27 @@ struct o_n9459 {
     uintptr_t f_8c;
     uintptr_t f_90;
 };
-struct o_n9019 {
-    struct o_n8344 a_0[19];
-    struct o_n9459 a_4c[1];
+struct o_n9077 {
+    struct o_n8401 a_0[19];
+    struct o_n9513 a_4c[1];
 };
-struct o_n9020 {
-    struct o_10067de0_1 a_0[1];
+struct o_n9078 {
+    struct o_10064440_0 a_0[1];
 };
-struct o_n9025 {
+struct o_n9084 {
     uint32_t a_0[4];
 };
-struct o_n9026 {
+struct o_n9085 {
     uintptr_t f_0;
     uint8_t f_4;
 };
-struct o_n9038 {
-    struct o_n9436 a_0[5];
-    uintptr_t f_28;
+struct o_n9097 {
+    XI_PAD(0, 32)
+    uintptr_t f_20;
+    XI_PAD(24, 4)
+    uint32_t f_28;
 };
-struct o_n9046 {
+struct o_n9105 {
     struct o_1025e7e0_v64 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
@@ -70473,7 +70331,7 @@ struct o_n9046 {
     uintptr_t f_6c;
     uintptr_t f_70;
     uintptr_t f_74;
-    struct o_n8209 *f_78;
+    struct o_n8271 *f_78;
     uintptr_t f_7c;
     uintptr_t f_80;
     uintptr_t f_84;
@@ -70490,48 +70348,48 @@ struct o_n9046 {
     uintptr_t f_b0;
     uintptr_t f_b4;
 };
-struct o_n9049 {
+struct o_n9108 {
     struct o_1001b230_v8 *f_0;
     XI_PAD(4, 212)
-    struct o_n8233 *f_d8;
+    struct o_n8295 *f_d8;
 };
-struct o_n9050 {
+struct o_n9109 {
     struct o_1025fa20_v35 *f_0;
     XI_PAD(4, 120)
     unsigned char p_7c[24];
     unsigned char p_94[1];
 };
-struct o_n9053 {
+struct o_n9112 {
     XI_PAD(0, 300)
     uintptr_t f_12c;
     uintptr_t f_130;
     uintptr_t f_134;
 };
-struct o_n9054 {
+struct o_n9113 {
     XI_PAD(0, 320)
     uintptr_t f_140;
     uintptr_t f_144;
     XI_PAD(148, 4)
     uintptr_t f_14c;
 };
-struct o_n9055 {
+struct o_n9114 {
     struct o_1005e0e0_0 *f_0;
     XI_PAD(4, 36)
     uintptr_t f_28;
 };
-struct o_n9056 {
+struct o_n9115 {
     struct o_1005e0e0_0 *f_0;
     XI_PAD(4, 20)
     struct o_100030c0_v5 **f_18;
     XI_PAD(1c, 8)
 };
-struct o_n9057 {
+struct o_n9116 {
     struct o_10049520_v4 *f_0;
     XI_PAD(4, 8)
-    struct o_1000f790_v127 *f_c;
+    struct o_1000be50_v51 *f_c;
     XI_PAD(10, 72)
 };
-struct o_n9058 {
+struct o_n9117 {
     struct o_1005e140_0 *f_0;
     XI_PAD(4, 8)
     struct o_100030c0_v5 *f_c;
@@ -70541,185 +70399,166 @@ struct o_n9058 {
     uintptr_t f_44;
     XI_PAD(48, 16)
 };
-struct o_n9061 {
+struct o_n9120 {
     XI_PAD(0, 8)
     uint32_t f_8;
     XI_PAD(c, 44)
     uint32_t f_38;
 };
-struct o_n9062 {
+struct o_n9121 {
     XI_PAD(0, 8)
     uint32_t f_8;
     XI_PAD(c, 52)
     uint32_t f_40;
 };
-struct o_n9063 {
+struct o_n9122 {
     XI_PAD(0, 8)
     uint32_t f_8;
     XI_PAD(c, 56)
     uint32_t f_44;
 };
-struct o_n9064 {
+struct o_n9123 {
     XI_PAD(0, 16)
     struct o_10009710_1 **f_10;
 };
-struct o_n9068 {
+struct o_n9128 {
+    XI_PAD(0, 68)
+    uint32_t f_44;
+};
+struct o_n9131 {
     XI_PAD(0, 40)
-    struct o_n9312 a_28[1];
+    struct o_n9367 a_28[1];
 };
-struct o_n9069 {
+struct o_n9132 {
     XI_PAD(0, 4)
-    struct o_n9337 a_4[1];
+    struct o_n9395 a_4[1];
 };
-struct o_n9083 {
+struct o_n9142 {
     XI_PAD(0, 164)
     float f_a4;
     float f_a8;
     float f_ac;
 };
-struct o_n9084 {
+struct o_n9143 {
     XI_PAD(0, 184)
-    struct o_1001e4d0_v2 *f_b8;
+    struct o_1027e470_v8 *f_b8;
 };
-struct o_n9306 {
+struct o_n9360 {
     uint32_t f_0;
     XI_PAD(4, 40)
 };
-struct o_n9091 {
+struct o_n9150 {
     XI_PAD(0, 20)
-    struct o_n9306 a_14[1];
+    struct o_n9360 a_14[1];
 };
-struct o_n9092 {
+struct o_n9151 {
     XI_PAD(0, 25)
-    struct o_n9363 a_19[1];
+    struct o_n9423 a_19[1];
 };
-struct o_n9093 {
+struct o_n9152 {
     XI_PAD(0, 24)
-    struct o_n9363 a_18[1];
+    struct o_n9423 a_18[1];
 };
-struct o_n9094 {
+struct o_n9153 {
     XI_PAD(0, 4)
-    struct o_n8331 a_4[1];
+    struct o_n8389 a_4[1];
 };
-struct o_n9329 {
+struct o_n9387 {
     struct o_1028f0d0_t3 *f_0;
     XI_PAD(4, 40)
 };
-struct o_n9096 {
+struct o_n9155 {
     XI_PAD(0, 40)
-    struct o_n9329 a_28[1];
+    struct o_n9387 a_28[1];
 };
-struct o_n9368 {
+struct o_n9428 {
     uint8_t f_0;
     XI_PAD(1, 47)
 };
-struct o_n9101 {
+struct o_n9160 {
     XI_PAD(0, 36)
-    struct o_n9368 a_24[1];
+    struct o_n9428 a_24[1];
 };
-struct o_n9428 {
-    struct o_n9103 *f_0;
+struct o_n9486 {
+    struct o_n9162 *f_0;
     XI_PAD(4, 40)
 };
-struct o_n9102 {
+struct o_n9161 {
     XI_PAD(0, 40)
-    struct o_n9428 a_28[1];
+    struct o_n9486 a_28[1];
 };
-struct o_n9103 {
+struct o_n9162 {
     struct o_1028f300_v26 a_0[1];
 };
-struct o_n9401 {
-    struct o_n9105 *f_0;
+struct o_n9458 {
+    struct o_n9164 *f_0;
     XI_PAD(4, 40)
 };
-struct o_n9104 {
+struct o_n9163 {
     XI_PAD(0, 40)
-    struct o_n9401 a_28[1];
+    struct o_n9458 a_28[1];
 };
-struct o_n9105 {
+struct o_n9164 {
     struct o_1028f370_v26 a_0[1];
 };
-struct o_n9106 {
+struct o_n9165 {
     XI_PAD(0, 40)
-    struct o_n9306 a_28[1];
+    struct o_n9360 a_28[1];
 };
-struct o_n9364 {
+struct o_n9424 {
     float f_0;
     XI_PAD(4, 40)
 };
-struct o_n9107 {
-    struct o_n9364 a_0[1];
+struct o_n9166 {
+    struct o_n9424 a_0[1];
 };
-struct o_n9108 {
+struct o_n9167 {
     XI_PAD(0, 16)
-    struct o_n9306 a_10[1];
+    struct o_n9360 a_10[1];
 };
-struct o_n9109 {
+struct o_n9168 {
     struct o_102902e0_v11 a_0[1];
 };
-struct o_n9110 {
+struct o_n9169 {
     union {
         uint32_t f_0_4;
         uint8_t a_0_1[4];
     };
 };
-struct o_n9117 {
+struct o_n9177 {
     union {
         double f_0_8;
         uint32_t f_0_4;
     };
 };
-struct o_n9120 {
+struct o_n9180 {
     XI_PAD(0, 28)
     uintptr_t f_1c;
     struct o_1000b3f0_v38 **f_20;
 };
-struct o_n9121 {
+struct o_n9181 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
 };
-struct o_n9131 {
+struct o_n9188 {
     XI_PAD(0, 24)
-    struct o_10003710_v50 *f_18;
+    struct o_10003710_v53 *f_18;
     XI_PAD(1c, 4)
-    struct o_10003710_v50 *f_20;
+    struct o_10003710_v53 *f_20;
     XI_PAD(24, 4)
     uint32_t f_28;
 };
-struct o_n9136 {
+struct o_n9193 {
     XI_PAD(0, 144)
 };
-struct o_n9137 {
-    XI_PAD(0, 20)
-    struct o_n9312 a_14[1];
-};
-struct o_n9385 {
-    uintptr_t f_0;
-    XI_PAD(4, 40)
-};
-struct o_n9138 {
-    XI_PAD(0, 40)
-    struct o_n9385 a_28[1];
-};
-struct o_n9141 {
-    struct o_102a2450_7 *f_0;
-    XI_PAD(4, 8)
-    struct o_102a2450_7 *f_c;
-    XI_PAD(10, 4)
-    uintptr_t f_14;
-    XI_PAD(18, 140)
-};
-struct o_n9140 {
-    struct o_n9141 a_0[1];
-};
-struct o_n9143 {
+struct o_n9194 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     uintptr_t f_c;
 };
-struct o_n9150 {
+struct o_n9202 {
     XI_PAD(0, 36)
     uintptr_t f_24;
     uintptr_t f_28;
@@ -70728,27 +70567,33 @@ struct o_n9150 {
     uint32_t *f_34;
     XI_PAD(38, 4)
 };
-struct o_n9151 {
+struct o_n9204 {
     XI_PAD(0, 60)
     struct o_10027cf0_0 *f_3c;
 };
-struct o_n9152 {
+struct o_n9205 {
     XI_PAD(0, 60)
     struct o_1004e3a0_0 *f_3c;
 };
-struct o_n9154 {
+struct o_n9207 {
     uint16_t f_0;
     XI_PAD(2, 10)
     uintptr_t f_c;
     XI_PAD(10, 4)
 };
-struct o_n9163 {
-    struct o_n8227 *f_0;
+struct o_n9212 {
+    uintptr_t f_0;
+    uintptr_t f_4;
+    uintptr_t f_8;
+    uintptr_t f_c;
+};
+struct o_n9215 {
+    struct o_n8289 *f_0;
     uintptr_t f_4;
     uintptr_t f_8;
     XI_PAD(c, 4)
 };
-struct o_n9164 {
+struct o_n9216 {
     XI_PAD(0, 20)
     uintptr_t f_14;
     uintptr_t f_18;
@@ -70757,38 +70602,38 @@ struct o_n9164 {
     uintptr_t f_24;
     XI_PAD(28, 20)
 };
-struct o_n9177 {
+struct o_n9228 {
     float a_0[2];
 };
-struct o_n9291 {
+struct o_n9346 {
     uint8_t f_0;
     XI_PAD(1, 19)
 };
-struct o_n9190 {
+struct o_n9241 {
     XI_PAD(0, 16)
-    struct o_n9291 a_10[1];
+    struct o_n9346 a_10[1];
 };
-struct o_n9194 {
+struct o_n9245 {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
 };
-struct o_n9195 {
+struct o_n9246 {
     uintptr_t f_0;
     struct o_1000fe50_1 **f_4;
     uintptr_t f_8;
 };
-struct o_n9199 {
+struct o_n9250 {
     struct o_10065bd0_v146 *f_0;
     uint32_t f_4;
 };
-struct o_n9200 {
+struct o_n9251 {
     XI_PAD(0, 24)
     uint32_t f_18;
     XI_PAD(1c, 4148)
     uint32_t f_1050;
 };
-struct o_n9201 {
+struct o_n9252 {
     XI_PAD(0, 24)
     uint32_t f_18;
     XI_PAD(1c, 4148)
@@ -70797,25 +70642,40 @@ struct o_n9201 {
     uint32_t f_1058;
     uint32_t f_105c;
 };
-struct o_n9202 {
-    struct o_101f7300_v2 *f_0;
-    uint32_t f_4;
-    XI_PAD(8, 4168)
+struct o_n9253 {
+    struct o_n7587 *f_0;
+    uintptr_t f_4;
+    XI_PAD(8, 16)
+    uintptr_t f_18;
+    XI_PAD(1c, 16)
+    uintptr_t f_2c;
+    XI_PAD(30, 4104)
+    uintptr_t f_1038;
+    uintptr_t f_103c;
+    XI_PAD(1040, 12)
+    uintptr_t f_104c;
     uint32_t f_1050;
-    XI_PAD(1054, 8)
-    uint32_t f_105c;
+    XI_PAD(1054, 4)
+    uintptr_t f_1058;
+    uintptr_t f_105c;
     uint32_t f_1060;
 };
-struct o_n9203 {
-    struct o_101f7300_v2 *f_0;
-    uint32_t f_4;
+struct o_n9254 {
+    uint32_t *f_0;
+    uintptr_t f_4;
     XI_PAD(8, 16)
-    uint32_t f_18;
-    XI_PAD(1c, 4148)
+    uintptr_t f_18;
+    XI_PAD(1c, 16)
+    uintptr_t f_2c;
+    XI_PAD(30, 4104)
+    uintptr_t f_1038;
+    uintptr_t f_103c;
+    XI_PAD(1040, 12)
+    uintptr_t f_104c;
     uint32_t f_1050;
     uint32_t f_1054;
 };
-struct o_n9208 {
+struct o_n9259 {
     XI_PAD(0, 8)
     uint32_t f_8;
     XI_PAD(c, 28)
@@ -70823,151 +70683,164 @@ struct o_n9208 {
     XI_PAD(2c, 68)
     uint32_t f_70;
 };
-struct o_n9216 {
+struct o_n9267 {
     XI_PAD(0, 216)
     uint32_t f_d8;
 };
-struct o_n9220 {
+struct o_n9271 {
     uint32_t f_0;
     XI_PAD(4, 16)
     uint32_t f_14;
     uint32_t f_18;
     XI_PAD(1c, 4)
 };
-struct o_n9222 {
+struct o_n9273 {
     uint32_t f_0;
     XI_PAD(4, 80)
     uint32_t f_54;
     XI_PAD(58, 80)
     uint32_t f_a8;
 };
-struct o_n9223 {
+struct o_n9274 {
     uint32_t f_0;
     uint32_t f_4;
     XI_PAD(8, 12)
     uint32_t f_14;
     uint32_t f_18;
 };
-struct o_n9225 {
+struct o_n9276 {
     struct x_menu_conf1 *f_0;
     uintptr_t f_4;
     XI_PAD(8, 8)
 };
-struct o_n9226 {
+struct o_n9277 {
     uint32_t f_0;
     uint32_t f_4;
     XI_PAD(8, 12)
     uint32_t f_14;
     uintptr_t f_18;
 };
-struct o_n9227 {
+struct o_n9278 {
     uint32_t f_0;
     XI_PAD(4, 16)
     uint32_t f_14;
     uintptr_t f_18;
     uintptr_t f_1c;
 };
-struct o_n9228 {
+struct o_n9279 {
     XI_PAD(0, 84)
     uintptr_t f_54;
     XI_PAD(58, 4)
 };
-struct o_n9229 {
+struct o_n9280 {
     struct x_menu_conf1 *f_0;
     uintptr_t f_4;
     XI_PAD(8, 12)
     uint32_t f_14;
 };
-struct o_n9236 {
+struct o_n9287 {
     XI_PAD(0, 8)
     uint8_t f_8;
     XI_PAD(9, 11)
-    struct o_10003710_v50 *f_14;
-    struct o_10003710_v50 *f_18;
+    struct o_10003710_v53 *f_14;
+    struct o_10003710_v53 *f_18;
 };
-struct o_n9237 {
+struct o_n9288 {
     XI_PAD(0, 24)
     struct o_10009710_1 *f_18;
 };
-struct o_n9245 {
+struct o_n9296 {
     XI_PAD(0, 12)
     uintptr_t f_c;
     uint32_t f_10;
 };
-struct o_n9247 {
+struct o_n9298 {
     struct x_menu_conf1 *f_0;
     uint32_t f_4;
     XI_PAD(8, 4)
     uint32_t f_c;
 };
-struct o_n9248 {
-    struct o_10065250_v108 *f_0;
-    struct o_10065250_v108 *f_4;
-    struct o_10065250_v108 *f_8;
+struct o_n9299 {
+    struct o_10065250_v113 *f_0;
+    struct o_10065250_v113 *f_4;
+    struct o_10065250_v113 *f_8;
 };
-struct o_n9249 {
+struct o_n9300 {
     XI_PAD(0, 24)
     struct o_103069e5_t3 **f_18;
 };
-struct o_n9253 {
+struct o_n9304 {
     float f_0;
     XI_PAD(4, 28)
 };
-struct o_n9254 {
+struct o_n9305 {
     float f_0;
     XI_PAD(4, 24)
 };
-struct o_n9310 {
+struct o_n9365 {
     union {
         uint16_t f_0_2;
         uint8_t f_0_1;
         struct { char over_1_1[1]; uint8_t f_1_1; };
     };
 };
-struct o_n9258 {
-    struct o_n9310 a_0[1];
+struct o_n9309 {
+    struct o_n9365 a_0[1];
 };
-struct o_n9267 {
+struct o_n9318 {
     uint32_t f_0;
     XI_PAD(4, 20)
 };
-struct o_n9273 {
-    uintptr_t f_0;
-    uintptr_t f_4;
+struct o_n9324 {
+    XI_PAD(0, 8)
     uintptr_t f_8;
     uintptr_t f_c;
-    uintptr_t f_10;
-    uintptr_t f_14;
-    uintptr_t f_18;
-    XI_PAD(1c, 36)
-    struct o_n7568 *f_40;
-    XI_PAD(44, 12)
-    uintptr_t f_50;
-    uintptr_t f_54;
-    XI_PAD(58, 4)
-    struct o_100c3290_v44 *f_5c;
-    struct o_100c3290_t3 *f_60;
+    XI_PAD(10, 113)
 };
-struct o_n9274 {
+struct o_n9325 {
+    struct o_n9434 a_0[8];
+    struct o_n7613 *f_40;
+    XI_PAD(44, 24)
+    struct o_n7611 *f_5c;
+    struct o_n7612 *f_60;
+};
+struct o_n9326 {
     XI_PAD(0, 4)
-    struct o_10065250_v108 *f_4;
+    struct o_10065250_v113 *f_4;
 };
-struct o_n9275 {
+struct o_n9327 {
     XI_PAD(0, 8)
     uintptr_t f_8;
     XI_PAD(c, 12)
     struct x_CTkMsgWinData *f_18;
 };
-struct o_n9276 {
+struct o_n9328 {
     XI_PAD(0, 8)
-    struct o_n7501 *f_8;
+    struct o_n7538 *f_8;
     XI_PAD(c, 12)
-    struct o_n7502 *f_18;
+    struct o_n7539 *f_18;
 };
-struct o_n9277 {
+struct o_n9329 {
     XI_PAD(0, 4)
     uintptr_t f_4;
     XI_PAD(8, 64)
+};
+struct o_n9330 {
+    XI_PAD(0, 100)
+    struct o_n9331 *f_64;
+};
+struct o_n9331 {
+    XI_PAD(0, 92)
+    float f_5c;
+    float f_60;
+    float f_64;
+    float f_68;
+    float f_6c;
+    float f_70;
+    float f_74;
+    float f_78;
+    float f_7c;
+    float f_80;
 };
 struct x_CAcc {
     void *f_0;
@@ -70985,13 +70858,13 @@ struct x_CEnv {
     XI_PAD(1c, 8)
 };
 struct x_CIwHnName {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_10164a60_v1 *f_8;
     XI_PAD(c, 40)
     struct o_1023f990_8 *f_34;
 };
 struct x_CIwServMenu {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_1012fa10_t3 *f_8;
     XI_PAD(c, 44)
     struct o_10009710_1 **f_38;
@@ -71004,13 +70877,14 @@ struct x_CTkInputCtrl {
     uintptr_t f_0;
     uintptr_t f_4;
     uintptr_t f_8;
-    struct o_n7094 *f_c;
+    struct o_n7188 *f_c;
     XI_PAD(10, 24)
     uintptr_t f_28;
     uintptr_t f_2c;
     uintptr_t f_30;
     uintptr_t f_34;
-    XI_PAD(38, 40)
+    XI_PAD(38, 36)
+    uintptr_t f_5c;
     uintptr_t f_60;
     XI_PAD(64, 20)
     uintptr_t f_78;
@@ -71039,7 +70913,7 @@ struct x_CTkMsgWinData {
     XI_PAD(64048, 9)
 };
 struct x_CTkMyRoom {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     struct o_102054a0_v13 *f_8;
     XI_PAD(c, 12)
 };
@@ -71064,7 +70938,7 @@ struct x_CYyBlendQue {
     uintptr_t *a_60[1];
 };
 struct x_CYyTexBase {
-    struct o_n7135 *f_0;
+    struct o_n7151 *f_0;
     XI_PAD(4, 4)
     uintptr_t f_8;
     uintptr_t f_c;
@@ -71111,28 +70985,28 @@ struct x_FFMsg {
     uintptr_t f_105c;
 };
 struct x_FsFepPalette {
-    struct o_n9454 a_0[1];
+    struct o_n9509 a_0[1];
 };
 struct x_FsMacroContainer {
     XI_PAD(0, 384)
 };
 struct x_FsMainConfigMenu {
-    struct o_n8344 a_0[3];
+    struct o_n8401 a_0[3];
 };
 struct x_JkJobChangeRoot {
     struct o_10035fb0_v0 *f_0;
     XI_PAD(4, 4)
-    struct o_n7874 *f_8;
+    struct o_n7936 *f_8;
     XI_PAD(c, 12)
     uintptr_t f_18;
     XI_PAD(1c, 16)
     uintptr_t m_targetShapeY;
     uintptr_t m_targetShape;
-    struct o_n9018 a_34[16];
+    struct o_n9337 a_34[16];
     uintptr_t *m_menuRes;
 };
 struct x_KaMenuMagicSel {
-    struct o_n8344 a_0[7];
+    struct o_n8401 a_0[7];
 };
 struct x_KzResfList {
     uintptr_t f_0;
@@ -71141,13 +71015,13 @@ struct x_KzResfList {
     XI_PAD(20, 1)
 };
 struct x_XiDateTime {
-    struct o_n8344 a_0[1];
+    struct o_n8401 a_0[1];
 };
 struct x_XiFileImpl {
     uintptr_t f_0;
     uintptr_t f_4;
     XI_PAD(8, 4)
-    struct o_n9342 a_c[44];
+    struct o_n9400 a_c[44];
     uintptr_t f_bc;
     XI_PAD(c0, 4)
     uint16_t *f_c4;
@@ -71170,7 +71044,7 @@ struct x_YkFurniture {
     XI_PAD(4, 12)
     uintptr_t f_10;
     uintptr_t f_14;
-    XI_PAD(18, 4)
+    uintptr_t f_18;
     uintptr_t f_1c;
     uintptr_t v;
     XI_PAD(24, 56)
@@ -71179,8 +71053,8 @@ struct x_YkFurniture {
     uintptr_t f_64;
     uintptr_t f_68;
     uintptr_t child_num;
-    struct o_n7395 *a_70[32];
-    struct o_n7412 *fp;
+    struct o_n7422 *a_70[32];
+    struct o_n7442 *fp;
 };
 struct x_YkJpeg {
     uintptr_t f_0;
@@ -71189,14 +71063,14 @@ struct x_YkJpeg {
     XI_PAD(c, 16)
 };
 struct x_YkWndAuctionMain {
-    struct o_n8344 a_0[8];
+    struct o_n8401 a_0[8];
 };
 struct x_YkWndMyroomBankCtrlMove {
     uintptr_t f_0;
     XI_PAD(4, 12)
 };
 struct x_YmCameraManager {
-    XI_PAD(0, 92)
+    struct o_n8401 a_0[23];
 };
 struct x_YmCameraTask {
     struct o_1003d5f0_v6 *f_0;
@@ -71208,9 +71082,8 @@ struct x_YmCombineWeather {
     XI_PAD(c, 8)
 };
 struct x_YmDistVumElem {
-    struct o_n8344 a_0[12];
-    struct o_n9300 a_30[16];
-    struct o_n7533 *f_40;
+    struct o_n8401 a_0[16];
+    struct o_n7572 *f_40;
     XI_PAD(44, 68)
 };
 struct x_YmMusicLoadTask {
@@ -71218,17 +71091,16 @@ struct x_YmMusicLoadTask {
 };
 struct x_YmVtxList {
     uintptr_t f_0;
-    struct o_n7076 *f_4;
+    struct o_n7087 *f_4;
     XI_PAD(8, 8)
     struct o_102f3d1a_1 a_10[1];
 };
 struct x_menu_conf12wi {
-    struct o_n8344 a_0[2];
+    struct o_n8401 a_0[2];
     void *f_8;
 };
 struct x_menu_conf13wi {
-    uintptr_t f_0;
-    XI_PAD(4, 4)
+    struct o_n8401 a_0[2];
     void *f_8;
 };
 struct x_menu_lnowin {
@@ -71236,7 +71108,7 @@ struct x_menu_lnowin {
     uintptr_t f_8;
 };
 struct x_menu_mes2frnd {
-    struct o_100859d0_v4 *f_0;
+    struct o_100859d0_v5 *f_0;
 };
 #pragma pack(pop)
 #ifdef XI_JUDGE32
@@ -71623,8 +71495,8 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10337dd8 (*(struct o_10337dd8 *)(uintptr_t)0x10337dd8u)
 #define g_10337de4 ((uint32_t *)(uintptr_t)0x10337de4u)
 #define g_10337dec ((struct x_menu_conf1 **)(uintptr_t)0x10337decu)
-#define g_10337df4 ((struct o_n8861 **)(uintptr_t)0x10337df4u)
-#define g_10337df8 ((struct o_n8861 **)(uintptr_t)0x10337df8u)
+#define g_10337df4 ((struct o_n8919 **)(uintptr_t)0x10337df4u)
+#define g_10337df8 ((struct o_n8919 **)(uintptr_t)0x10337df8u)
 #define g_10337e04 ((uint8_t *)(uintptr_t)0x10337e04u)
 #define g_10337e4c (*(struct o_10337e4c *)(uintptr_t)0x10337e4cu)
 #define g_10337e58 (*(struct o_10337e58 *)(uintptr_t)0x10337e58u)
@@ -71638,8 +71510,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_103383cc (*(struct o_103383cc *)(uintptr_t)0x103383ccu)
 #define g_103383d8 (*(struct o_103383d8 *)(uintptr_t)0x103383d8u)
 #define g_1033845b (*(struct o_1033845b *)(uintptr_t)0x1033845bu)
-#define g_103384bc (*(float *)(uintptr_t)0x103384bcu)
-#define g_103384c0 (*(float *)(uintptr_t)0x103384c0u)
 #define g_103385c4 (*(struct o_103385c4 *)(uintptr_t)0x103385c4u)
 #define g_1033976c (*(float *)(uintptr_t)0x1033976cu)
 #define g_1033a058 (*(float *)(uintptr_t)0x1033a058u)
@@ -71651,6 +71521,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_1033be54 (*(struct o_1033be54 *)(uintptr_t)0x1033be54u)
 #define g_1033bf74 (*(float *)(uintptr_t)0x1033bf74u)
 #define g_1033c060 (*(struct o_1033c060 *)(uintptr_t)0x1033c060u)
+#define g_1033c204 ((uint32_t *)(uintptr_t)0x1033c204u)
 #define g_1033cd90 (*(double *)(uintptr_t)0x1033cd90u)
 #define g_1033ce38 (*(struct o_1033ce38 *)(uintptr_t)0x1033ce38u)
 #define g_1033ce74 (*(struct o_1033ce74 *)(uintptr_t)0x1033ce74u)
@@ -71807,7 +71678,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_1034f4d0 (*(struct o_1034f4d0 *)(uintptr_t)0x1034f4d0u)
 #define g_1034f6bc (*(struct o_1034f6bc *)(uintptr_t)0x1034f6bcu)
 #define g_1034f7b0 (*(struct o_1034f7b0 *)(uintptr_t)0x1034f7b0u)
-#define g_1034f7b4 (*(uint16_t *)(uintptr_t)0x1034f7b4u)
+#define g_1034f7b4 (*(struct o_1034f7b4 *)(uintptr_t)0x1034f7b4u)
 #define g_1034f7e0 (*(struct o_1034f7e0 *)(uintptr_t)0x1034f7e0u)
 #define g_1034f7fc (*(struct o_1034f7fc *)(uintptr_t)0x1034f7fcu)
 #define g_1034f8d4 (*(struct o_1034f8d4 *)(uintptr_t)0x1034f8d4u)
@@ -72138,23 +72009,14 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10378400 (*(struct o_10378400 *)(uintptr_t)0x10378400u)
 #define g_103784f8 (*(struct o_103784f8 *)(uintptr_t)0x103784f8u)
 #define g_103785ec (*(struct o_103785ec *)(uintptr_t)0x103785ecu)
-#define g_10378618 (*(struct o_10378618 *)(uintptr_t)0x10378618u)
-#define g_10378644 (*(struct o_10378644 *)(uintptr_t)0x10378644u)
-#define g_10378670 (*(struct o_10378670 *)(uintptr_t)0x10378670u)
-#define g_1037869c (*(struct o_1037869c *)(uintptr_t)0x1037869cu)
-#define g_103786c8 (*(struct o_103786c8 *)(uintptr_t)0x103786c8u)
-#define g_103786d0 (*(struct o_103786d0 *)(uintptr_t)0x103786d0u)
 #define g_103788b0 (*(struct o_103788b0 *)(uintptr_t)0x103788b0u)
 #define g_10378a90 (*(struct o_10378a90 *)(uintptr_t)0x10378a90u)
 #define g_10378c70 (*(struct o_10378c70 *)(uintptr_t)0x10378c70u)
 #define g_10378e50 (*(struct o_10378e50 *)(uintptr_t)0x10378e50u)
 #define g_10379030 (*(struct o_10379030 *)(uintptr_t)0x10379030u)
 #define g_10379238 (*(struct o_10379238 *)(uintptr_t)0x10379238u)
-#define g_10379240 (*(struct o_10379240 *)(uintptr_t)0x10379240u)
 #define g_10379448 (*(struct o_10379448 *)(uintptr_t)0x10379448u)
-#define g_10379450 (*(struct o_10379450 *)(uintptr_t)0x10379450u)
 #define g_10379658 (*(struct o_10379658 *)(uintptr_t)0x10379658u)
-#define g_10379660 (*(struct o_10379660 *)(uintptr_t)0x10379660u)
 #define g_1037994c (*(struct o_1037994c *)(uintptr_t)0x1037994cu)
 #define g_10379970 (*(struct o_10379970 *)(uintptr_t)0x10379970u)
 #define g_1037997c (*(struct o_1037997c *)(uintptr_t)0x1037997cu)
@@ -72223,6 +72085,9 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_1037cdcc (*(struct o_1037cdcc *)(uintptr_t)0x1037cdccu)
 #define g_1037cdf4 (*(struct o_1037cdf4 *)(uintptr_t)0x1037cdf4u)
 #define g_1037ce40 (*(struct o_1037ce40 *)(uintptr_t)0x1037ce40u)
+#define g_1037ce4c (*(struct o_1037ce4c *)(uintptr_t)0x1037ce4cu)
+#define g_1037ce54 (*(struct o_1037ce54 *)(uintptr_t)0x1037ce54u)
+#define g_1037ce68 (*(struct o_1037ce68 *)(uintptr_t)0x1037ce68u)
 #define g_1037ce90 ((uint32_t *)(uintptr_t)0x1037ce90u)
 #define g_1037d378 (*(uint32_t *)(uintptr_t)0x1037d378u)
 #define g_1037d4e0 (*(struct o_1037d4e0 *)(uintptr_t)0x1037d4e0u)
@@ -72260,13 +72125,13 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10385272 (*(uint16_t *)(uintptr_t)0x10385272u)
 #define g_10385274 (*(struct o_10385274 *)(uintptr_t)0x10385274u)
 #define g_1038528e (*(struct o_1038528e *)(uintptr_t)0x1038528eu)
-#define g_103852ac (*(struct o_102022b0_v13 **)(uintptr_t)0x103852acu)
+#define g_103852ac (*(struct o_102022b0_v14 **)(uintptr_t)0x103852acu)
 #define g_10385387 (*(struct o_10385387 *)(uintptr_t)0x10385387u)
 #define g_10385414 (*(uintptr_t *)(uintptr_t)0x10385414u)
 #define g_10385420 (*(struct o_10385420 *)(uintptr_t)0x10385420u)
 #define g_10385528 (*(struct o_10385528 *)(uintptr_t)0x10385528u)
 #define g_10385530 ((uint8_t *)(uintptr_t)0x10385530u)
-#define g_103858a8 ((uintptr_t **)(uintptr_t)0x103858a8u)
+#define g_103858a8 ((struct o_n9001 **)(uintptr_t)0x103858a8u)
 #define g_10385970 ((uint8_t *)(uintptr_t)0x10385970u)
 #define g_10385a04 (*(struct o_10385a04 *)(uintptr_t)0x10385a04u)
 #define g_10385a20 (*(struct o_10385a20 *)(uintptr_t)0x10385a20u)
@@ -72275,14 +72140,14 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10385e90 (*(struct o_10385e90 *)(uintptr_t)0x10385e90u)
 #define g_10385ea0 (*(struct o_10385ea0 *)(uintptr_t)0x10385ea0u)
 #define g_10385eb0 (*(struct o_10385eb0 *)(uintptr_t)0x10385eb0u)
-#define g_10385ecc (*(uint32_t *)(uintptr_t)0x10385eccu)
+#define g_10385ecc (*(uintptr_t *)(uintptr_t)0x10385eccu)
 #define g_10385f14 (*(uintptr_t *)(uintptr_t)0x10385f14u)
 #define g_103860c0 (*(struct o_103860c0 *)(uintptr_t)0x103860c0u)
 #define g_103860d0 (*(uint32_t *)(uintptr_t)0x103860d0u)
 #define g_103860d4 (*(struct o_10024410_9 **)(uintptr_t)0x103860d4u)
 #define g_103860e0 (*(uint32_t *)(uintptr_t)0x103860e0u)
 #define g_103860e4 (*(struct o_10024410_9 **)(uintptr_t)0x103860e4u)
-#define g_103860fc ((uintptr_t *)(uintptr_t)0x103860fcu)
+#define g_103860fc ((struct o_10017c20_13 **)(uintptr_t)0x103860fcu)
 #define g_103865e0 (*(struct o_103865e0 *)(uintptr_t)0x103865e0u)
 #define g_103869c4 (*(struct o_103869c4 *)(uintptr_t)0x103869c4u)
 #define g_103869c8 (*(struct o_103869c8 *)(uintptr_t)0x103869c8u)
@@ -72439,7 +72304,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_103b44fc (*(struct o_103b44fc *)(uintptr_t)0x103b44fcu)
 #define g_103b4520 (*(struct o_103b4520 *)(uintptr_t)0x103b4520u)
 #define g_103b4548 (*(struct o_103b4548 *)(uintptr_t)0x103b4548u)
-#define g_103b464c (*(struct o_103b464c *)(uintptr_t)0x103b464cu)
 #define g_103b4674 (*(struct o_103b4674 *)(uintptr_t)0x103b4674u)
 #define g_103b467c (*(struct o_103b467c *)(uintptr_t)0x103b467cu)
 #define g_103b46a8 (*(struct o_103b46a8 *)(uintptr_t)0x103b46a8u)
@@ -72459,10 +72323,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_103b7d70 (*(struct o_103b7d70 *)(uintptr_t)0x103b7d70u)
 #define g_103b7ed8 (*(struct o_103b7ed8 *)(uintptr_t)0x103b7ed8u)
 #define g_103b7f58 (*(struct o_103b7f58 *)(uintptr_t)0x103b7f58u)
-#define g_103b7f88 (*(struct o_103b7f88 *)(uintptr_t)0x103b7f88u)
-#define g_103b7fb8 (*(struct o_103b7fb8 *)(uintptr_t)0x103b7fb8u)
-#define g_103b7ff0 (*(struct o_103b7ff0 *)(uintptr_t)0x103b7ff0u)
-#define g_103b8028 (*(struct o_103b8028 *)(uintptr_t)0x103b8028u)
 #define g_103b8060 (*(struct o_103b8060 *)(uintptr_t)0x103b8060u)
 #define g_103b8084 (*(struct o_103b8084 *)(uintptr_t)0x103b8084u)
 #define g_103b83cc (*(struct o_103b83cc *)(uintptr_t)0x103b83ccu)
@@ -72515,21 +72375,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_103ba0f8 (*(struct o_103ba0f8 *)(uintptr_t)0x103ba0f8u)
 #define g_103ba110 (*(struct o_103ba110 *)(uintptr_t)0x103ba110u)
 #define g_103ba128 (*(struct o_103ba128 *)(uintptr_t)0x103ba128u)
-#define g_103ba280 (*(struct o_103ba280 *)(uintptr_t)0x103ba280u)
-#define g_103ba2e0 (*(struct o_103ba2e0 *)(uintptr_t)0x103ba2e0u)
-#define g_103ba2f8 (*(struct o_103ba2f8 *)(uintptr_t)0x103ba2f8u)
-#define g_103ba314 (*(struct o_103ba314 *)(uintptr_t)0x103ba314u)
-#define g_103ba32c (*(struct o_103ba32c *)(uintptr_t)0x103ba32cu)
-#define g_103ba348 (*(struct o_103ba348 *)(uintptr_t)0x103ba348u)
-#define g_103ba368 (*(struct o_103ba368 *)(uintptr_t)0x103ba368u)
-#define g_103ba380 (*(struct o_103ba380 *)(uintptr_t)0x103ba380u)
-#define g_103ba39c (*(struct o_103ba39c *)(uintptr_t)0x103ba39cu)
-#define g_103ba3b4 (*(struct o_103ba3b4 *)(uintptr_t)0x103ba3b4u)
-#define g_103ba3cc (*(struct o_103ba3cc *)(uintptr_t)0x103ba3ccu)
-#define g_103ba3e8 (*(struct o_103ba3e8 *)(uintptr_t)0x103ba3e8u)
-#define g_103ba404 (*(struct o_103ba404 *)(uintptr_t)0x103ba404u)
-#define g_103ba424 (*(struct o_103ba424 *)(uintptr_t)0x103ba424u)
-#define g_103ba43c (*(struct o_103ba43c *)(uintptr_t)0x103ba43cu)
 #define g_103ba458 (*(struct o_103ba458 *)(uintptr_t)0x103ba458u)
 #define g_103ba45c (*(struct o_103ba45c *)(uintptr_t)0x103ba45cu)
 #define g_103ba524 (*(struct o_103ba524 *)(uintptr_t)0x103ba524u)
@@ -72563,9 +72408,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_103baf68 (*(struct o_103baf68 *)(uintptr_t)0x103baf68u)
 #define g_103bb0a4 (*(struct o_103bb0a4 *)(uintptr_t)0x103bb0a4u)
 #define g_103bb0c8 (*(uint8_t *)(uintptr_t)0x103bb0c8u)
-#define g_103bb1a8 (*(struct o_103bb1a8 *)(uintptr_t)0x103bb1a8u)
-#define g_103bb1d4 (*(struct o_103bb1d4 *)(uintptr_t)0x103bb1d4u)
-#define g_103bb1f8 (*(struct o_103bb1f8 *)(uintptr_t)0x103bb1f8u)
 #define g_103bb218 (*(struct o_103bb218 *)(uintptr_t)0x103bb218u)
 #define g_103bb254 (*(struct o_103bb254 *)(uintptr_t)0x103bb254u)
 #define g_103bb290 (*(struct o_103bb290 *)(uintptr_t)0x103bb290u)
@@ -72644,24 +72486,10 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_103bc0f0 (*(struct o_103bc0f0 *)(uintptr_t)0x103bc0f0u)
 #define g_103bc100 (*(struct o_103bc100 *)(uintptr_t)0x103bc100u)
 #define g_103bc118 (*(struct o_103bc118 *)(uintptr_t)0x103bc118u)
-#define g_103bc174 (*(uintptr_t *)(uintptr_t)0x103bc174u)
-#define g_103bc1a4 (*(struct o_103bc1a4 *)(uintptr_t)0x103bc1a4u)
-#define g_103bc1d8 (*(struct o_103bc1d8 *)(uintptr_t)0x103bc1d8u)
-#define g_103bc238 (*(struct o_103bc238 *)(uintptr_t)0x103bc238u)
-#define g_103bc26c (*(struct o_103bc26c *)(uintptr_t)0x103bc26cu)
-#define g_103bc2a4 (*(struct o_103bc2a4 *)(uintptr_t)0x103bc2a4u)
-#define g_103bc2d8 (*(struct o_103bc2d8 *)(uintptr_t)0x103bc2d8u)
 #define g_103bc310 (*(struct o_103bc310 *)(uintptr_t)0x103bc310u)
 #define g_103bc33c (*(struct o_103bc33c *)(uintptr_t)0x103bc33cu)
 #define g_103bc368 (*(struct o_103bc368 *)(uintptr_t)0x103bc368u)
 #define g_103bc390 (*(struct o_103bc390 *)(uintptr_t)0x103bc390u)
-#define g_103bc414 (*(struct o_103bc414 *)(uintptr_t)0x103bc414u)
-#define g_103bc440 (*(struct o_103bc440 *)(uintptr_t)0x103bc440u)
-#define g_103bc478 (*(struct o_103bc478 *)(uintptr_t)0x103bc478u)
-#define g_103bc4ac (*(struct o_103bc4ac *)(uintptr_t)0x103bc4acu)
-#define g_103bc4dc (*(struct o_103bc4dc *)(uintptr_t)0x103bc4dcu)
-#define g_103bc514 (*(struct o_103bc514 *)(uintptr_t)0x103bc514u)
-#define g_103bc554 (*(struct o_103bc554 *)(uintptr_t)0x103bc554u)
 #define g_103bc66c (*(struct o_103bc66c *)(uintptr_t)0x103bc66cu)
 #define g_103bc69c (*(struct o_103bc69c *)(uintptr_t)0x103bc69cu)
 #define g_103bc6c0 (*(struct o_103bc6c0 *)(uintptr_t)0x103bc6c0u)
@@ -72692,7 +72520,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_103bd4fc (*(struct o_103bd4fc *)(uintptr_t)0x103bd4fcu)
 #define g_103bd510 (*(struct o_103bd510 *)(uintptr_t)0x103bd510u)
 #define g_103bd530 (*(struct o_103bd530 *)(uintptr_t)0x103bd530u)
-#define g_103bd5d4 (*(struct o_103bd5d4 *)(uintptr_t)0x103bd5d4u)
 #define g_103bd604 (*(struct o_103bd604 *)(uintptr_t)0x103bd604u)
 #define g_103bd640 (*(struct o_103bd640 *)(uintptr_t)0x103bd640u)
 #define g_103bd670 (*(struct o_103bd670 *)(uintptr_t)0x103bd670u)
@@ -72780,6 +72607,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_103be77c (*(struct o_103be77c *)(uintptr_t)0x103be77cu)
 #define g_103be7a8 (*(struct o_103be7a8 *)(uintptr_t)0x103be7a8u)
 #define g_103be8c0 (*(struct o_103be8c0 *)(uintptr_t)0x103be8c0u)
+#define g_103be8e8 (*(struct o_103be8e8 *)(uintptr_t)0x103be8e8u)
 #define g_103be980 (*(struct o_103be980 *)(uintptr_t)0x103be980u)
 #define g_103be9b4 (*(struct o_103be9b4 *)(uintptr_t)0x103be9b4u)
 #define g_103be9e4 (*(struct o_103be9e4 *)(uintptr_t)0x103be9e4u)
@@ -72841,7 +72669,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_103bfcf0 (*(struct o_103bfcf0 *)(uintptr_t)0x103bfcf0u)
 #define g_103bfd28 (*(struct o_103bfd28 *)(uintptr_t)0x103bfd28u)
 #define g_103bfd54 (*(struct o_103bfd54 *)(uintptr_t)0x103bfd54u)
-#define g_103bfd7c (*(uint32_t *)(uintptr_t)0x103bfd7cu)
 #define g_103bfd80 (*(struct o_103bfd80 *)(uintptr_t)0x103bfd80u)
 #define g_103bfd88 (*(struct o_103bfd88 *)(uintptr_t)0x103bfd88u)
 #define g_103bfdd0 (*(struct o_103bfdd0 *)(uintptr_t)0x103bfdd0u)
@@ -72867,8 +72694,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_103c7b60 (*(struct o_103c7b60 *)(uintptr_t)0x103c7b60u)
 #define g_103c7b70 ((uint8_t *)(uintptr_t)0x103c7b70u)
 #define g_103c7b80 (*(struct o_103c7b80 *)(uintptr_t)0x103c7b80u)
-#define g_103c7e90 (*(uintptr_t *)(uintptr_t)0x103c7e90u)
-#define g_103c7f78 (*(uintptr_t *)(uintptr_t)0x103c7f78u)
 #define g_103c807c (*(uintptr_t *)(uintptr_t)0x103c807cu)
 #define g_103c80b0 (*(uintptr_t *)(uintptr_t)0x103c80b0u)
 #define g_103c80c8 (*(uintptr_t *)(uintptr_t)0x103c80c8u)
@@ -72879,8 +72704,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_103c8570 (*(uintptr_t *)(uintptr_t)0x103c8570u)
 #define g_103c857c (*(struct o_103c857c *)(uintptr_t)0x103c857cu)
 #define g_103c85b0 (*(struct o_103c85b0 *)(uintptr_t)0x103c85b0u)
-#define g_103c8664 (*(uintptr_t *)(uintptr_t)0x103c8664u)
-#define g_103c8674 (*(uintptr_t *)(uintptr_t)0x103c8674u)
 #define g_103c8904 (*(uintptr_t *)(uintptr_t)0x103c8904u)
 #define g_103c8920 (*(uintptr_t *)(uintptr_t)0x103c8920u)
 #define g_103c9010 (*(uintptr_t *)(uintptr_t)0x103c9010u)
@@ -72987,7 +72810,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_103cffac (*(uint32_t *)(uintptr_t)0x103cffacu)
 #define g_103cffc0 (*(double *)(uintptr_t)0x103cffc0u)
 #define g_103cffe0 (*(struct o_103cffe0 *)(uintptr_t)0x103cffe0u)
-#define g_103d0030 (*(struct o_n9258 **)(uintptr_t)0x103d0030u)
+#define g_103d0030 (*(struct o_n9309 **)(uintptr_t)0x103d0030u)
 #define g_103d003a ((uint16_t *)(uintptr_t)0x103d003au)
 #define g_103d023c (*(uintptr_t *)(uintptr_t)0x103d023cu)
 #define g_103d0240 (*(uint8_t *)(uintptr_t)0x103d0240u)
@@ -73006,7 +72829,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_103d0952 (*(double *)(uintptr_t)0x103d0952u)
 #define g_103d0980 (*(uint32_t *)(uintptr_t)0x103d0980u)
 #define g_103d09b8 (*(struct o_103d09b8 *)(uintptr_t)0x103d09b8u)
-#define g_103d29d8 (*(struct o_n7240 **)(uintptr_t)0x103d29d8u)
+#define g_103d29d8 (*(struct o_n7258 **)(uintptr_t)0x103d29d8u)
 #define g_103d29e0 ((uintptr_t *)(uintptr_t)0x103d29e0u)
 #define g_103d29e4 (*(uint32_t *)(uintptr_t)0x103d29e4u)
 #define g_103d2a04 (*(uint32_t *)(uintptr_t)0x103d2a04u)
@@ -73046,9 +72869,9 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_103d3c88 (*(uintptr_t *)(uintptr_t)0x103d3c88u)
 #define g_103d3c8c (*(uint32_t *)(uintptr_t)0x103d3c8cu)
 #define g_103d3cb8 (*(uintptr_t *)(uintptr_t)0x103d3cb8u)
-#define g_103d3cbc (*(struct o_10002f20_v38 **)(uintptr_t)0x103d3cbcu)
+#define g_103d3cbc (*(struct o_10002f20_v39 **)(uintptr_t)0x103d3cbcu)
 #define g_103d3cc0 (*(struct o_103d3cc0 *)(uintptr_t)0x103d3cc0u)
-#define g_10455af8 (*(struct o_n8277 **)(uintptr_t)0x10455af8u)
+#define g_10455af8 (*(struct o_n8336 **)(uintptr_t)0x10455af8u)
 #define g_10455afc (*(uintptr_t *)(uintptr_t)0x10455afcu)
 #define g_10455b04 (*(uint32_t *)(uintptr_t)0x10455b04u)
 #define g_10455b08 (*(uint32_t *)(uintptr_t)0x10455b08u)
@@ -73096,12 +72919,12 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10456768 (*(uint32_t **)(uintptr_t)0x10456768u)
 #define g_1045676c (*(uint32_t *)(uintptr_t)0x1045676cu)
 #define g_10456770 (*(struct o_1000f5a0_v229 **)(uintptr_t)0x10456770u)
-#define g_10456790 (*(uintptr_t **)(uintptr_t)0x10456790u)
+#define g_10456790 (*(struct o_10042660_0 **)(uintptr_t)0x10456790u)
 #define g_10456794 (*(uintptr_t **)(uintptr_t)0x10456794u)
 #define g_10456798 (*(struct o_10456798 *)(uintptr_t)0x10456798u)
 #define g_1045689c (*(float *)(uintptr_t)0x1045689cu)
 #define g_104568a0 (*(uintptr_t **)(uintptr_t)0x104568a0u)
-#define g_104568e8 (*(uintptr_t **)(uintptr_t)0x104568e8u)
+#define g_104568e8 (*(struct o_10042660_0 **)(uintptr_t)0x104568e8u)
 #define g_104568ec (*(uintptr_t **)(uintptr_t)0x104568ecu)
 #define g_104568f0 (*(uintptr_t **)(uintptr_t)0x104568f0u)
 #define g_104568fc (*(uintptr_t *)(uintptr_t)0x104568fcu)
@@ -73132,7 +72955,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_104569f8 (*(uint32_t *)(uintptr_t)0x104569f8u)
 #define g_104569fc ((uint32_t *)(uintptr_t)0x104569fcu)
 #define g_10456a28 (*(uintptr_t *)(uintptr_t)0x10456a28u)
-#define g_10456a2c (*(struct o_n8541 **)(uintptr_t)0x10456a2cu)
+#define g_10456a2c (*(struct o_n8589 **)(uintptr_t)0x10456a2cu)
 #define g_10456a34 (*(uint32_t *)(uintptr_t)0x10456a34u)
 #define g_10456a3c (*(uint32_t *)(uintptr_t)0x10456a3cu)
 #define g_10456a40 (*(uint32_t *)(uintptr_t)0x10456a40u)
@@ -73233,15 +73056,15 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10456fa8 (*(uint8_t *)(uintptr_t)0x10456fa8u)
 #define g_10456fac (*(uintptr_t *)(uintptr_t)0x10456facu)
 #define g_104570b4 (*(uintptr_t *)(uintptr_t)0x104570b4u)
-#define g_104570b8 (*(struct o_n8319 **)(uintptr_t)0x104570b8u)
+#define g_104570b8 (*(struct o_n8376 **)(uintptr_t)0x104570b8u)
 #define g_104570bc (*(uintptr_t *)(uintptr_t)0x104570bcu)
-#define g_104570c0 (*(struct o_n8319 **)(uintptr_t)0x104570c0u)
+#define g_104570c0 (*(struct o_n8376 **)(uintptr_t)0x104570c0u)
 #define g_104570c4 (*(uintptr_t *)(uintptr_t)0x104570c4u)
-#define g_104570c8 (*(struct o_n8319 **)(uintptr_t)0x104570c8u)
+#define g_104570c8 (*(struct o_n8376 **)(uintptr_t)0x104570c8u)
 #define g_104570cc (*(uintptr_t *)(uintptr_t)0x104570ccu)
-#define g_104570d0 (*(struct o_n8319 **)(uintptr_t)0x104570d0u)
+#define g_104570d0 (*(struct o_n8376 **)(uintptr_t)0x104570d0u)
 #define g_104570d4 (*(uintptr_t *)(uintptr_t)0x104570d4u)
-#define g_104570d8 (*(struct o_n8319 **)(uintptr_t)0x104570d8u)
+#define g_104570d8 (*(struct o_n8376 **)(uintptr_t)0x104570d8u)
 #define g_104570dc (*(uint32_t *)(uintptr_t)0x104570dcu)
 #define g_104570e0 (*(uint32_t *)(uintptr_t)0x104570e0u)
 #define g_10457148 ((struct o_100030c0_v5 ***)(uintptr_t)0x10457148u)
@@ -73250,7 +73073,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10457154 (*(struct o_1005e0e0_0 ***)(uintptr_t)0x10457154u)
 #define g_10457158 (*(struct o_10457158 *)(uintptr_t)0x10457158u)
 #define g_104574b8 (*(struct o_104574b8 *)(uintptr_t)0x104574b8u)
-#define g_10457540 (*(struct o_n8320 **)(uintptr_t)0x10457540u)
+#define g_10457540 (*(struct o_n8377 **)(uintptr_t)0x10457540u)
 #define g_10457548 (*(uint32_t *)(uintptr_t)0x10457548u)
 #define g_10457554 ((uint32_t *)(uintptr_t)0x10457554u)
 #define g_104575d0 (*(uintptr_t *)(uintptr_t)0x104575d0u)
@@ -73262,7 +73085,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_1045b818 (*(struct o_10025260_v32 ***)(uintptr_t)0x1045b818u)
 #define g_1045b81c (*(struct o_10025260_v32 ***)(uintptr_t)0x1045b81cu)
 #define g_1045b820 (*(struct o_1045b820 *)(uintptr_t)0x1045b820u)
-#define g_1045ec20 (*(struct o_n8332 **)(uintptr_t)0x1045ec20u)
+#define g_1045ec20 (*(struct o_n8390 **)(uintptr_t)0x1045ec20u)
 #define g_1045f030 (*(struct o_1045f030 *)(uintptr_t)0x1045f030u)
 #define g_10462430 (*(uint32_t *)(uintptr_t)0x10462430u)
 #define g_10462588 (*(struct o_10035fb0_v0 ***)(uintptr_t)0x10462588u)
@@ -73313,13 +73136,13 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_1047b968 (*(uint32_t *)(uintptr_t)0x1047b968u)
 #define g_1047b96c (*(uint32_t *)(uintptr_t)0x1047b96cu)
 #define g_1047b970 (*(uintptr_t *)(uintptr_t)0x1047b970u)
-#define g_1047b978 (*(struct o_n8342 **)(uintptr_t)0x1047b978u)
+#define g_1047b978 (*(struct o_n8399 **)(uintptr_t)0x1047b978u)
 #define g_1047bb88 (*(struct o_10044490_v41 **)(uintptr_t)0x1047bb88u)
 #define g_1047bb90 (*(uintptr_t *)(uintptr_t)0x1047bb90u)
 #define g_1047bba0 (*(struct o_10044490_v2 **)(uintptr_t)0x1047bba0u)
-#define g_1047bba4 (*(struct o_10044490_v2 **)(uintptr_t)0x1047bba4u)
+#define g_1047bba4 (*(struct o_10044490_v10 **)(uintptr_t)0x1047bba4u)
 #define g_1047bba8 (*(struct o_10044490_v2 **)(uintptr_t)0x1047bba8u)
-#define g_1047bbac (*(struct o_10044490_v2 **)(uintptr_t)0x1047bbacu)
+#define g_1047bbac (*(struct o_10044490_v10 **)(uintptr_t)0x1047bbacu)
 #define g_1047bbb0 (*(struct o_10044490_v33 **)(uintptr_t)0x1047bbb0u)
 #define g_1047bbb4 (*(uintptr_t *)(uintptr_t)0x1047bbb4u)
 #define g_1047bc0c (*(struct o_1047bc0c *)(uintptr_t)0x1047bc0cu)
@@ -73356,11 +73179,11 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_1047bfe8 (*(uint32_t *)(uintptr_t)0x1047bfe8u)
 #define g_1047bfec (*(uint32_t *)(uintptr_t)0x1047bfecu)
 #define g_1047bff0 (*(uint8_t *)(uintptr_t)0x1047bff0u)
-#define g_1047bff4 (*(struct o_1006b3b0_v39 **)(uintptr_t)0x1047bff4u)
-#define g_1047bff8 (*(struct o_1006b3b0_v59 **)(uintptr_t)0x1047bff8u)
+#define g_1047bff4 (*(struct o_1006b3b0_v41 **)(uintptr_t)0x1047bff4u)
+#define g_1047bff8 (*(struct o_1006b3b0_v62 **)(uintptr_t)0x1047bff8u)
 #define g_1047c000 (*(struct o_10001cc0_1 ***)(uintptr_t)0x1047c000u)
-#define g_1047c004 (*(struct o_1006b3b0_v30 **)(uintptr_t)0x1047c004u)
-#define g_1047c008 (*(struct o_1006b3b0_v3 **)(uintptr_t)0x1047c008u)
+#define g_1047c004 (*(struct o_1006b3b0_v32 **)(uintptr_t)0x1047c004u)
+#define g_1047c008 (*(struct o_1006b3b0_v4 **)(uintptr_t)0x1047c008u)
 #define g_1047c110 (*(struct o_1047c110 *)(uintptr_t)0x1047c110u)
 #define g_1047c114 ((uint32_t *)(uintptr_t)0x1047c114u)
 #define g_1047c740 (*(uint32_t *)(uintptr_t)0x1047c740u)
@@ -73635,6 +73458,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_1047cf74 (*(uint32_t *)(uintptr_t)0x1047cf74u)
 #define g_1047cf7c (*(uintptr_t *)(uintptr_t)0x1047cf7cu)
 #define g_1047cf80 ((struct o_1002d680_1 **)(uintptr_t)0x1047cf80u)
+#define g_1047cf84 (*(uintptr_t *)(uintptr_t)0x1047cf84u)
 #define g_1047d104 (*(uintptr_t *)(uintptr_t)0x1047d104u)
 #define g_1047d108 (*(uintptr_t *)(uintptr_t)0x1047d108u)
 #define g_1047d10c (*(uint8_t *)(uintptr_t)0x1047d10cu)
@@ -73643,10 +73467,10 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_1047d10f (*(uint8_t *)(uintptr_t)0x1047d10fu)
 #define g_1047d110 (*(uint8_t *)(uintptr_t)0x1047d110u)
 #define g_1047d114 (*(uintptr_t *)(uintptr_t)0x1047d114u)
-#define g_1047d118 (*(struct o_1002d680_1 **)(uintptr_t)0x1047d118u)
+#define g_1047d118 (*(uintptr_t **)(uintptr_t)0x1047d118u)
 #define g_1047d11c (*(uintptr_t *)(uintptr_t)0x1047d11cu)
-#define g_1047d120 (*(struct o_1002d680_1 **)(uintptr_t)0x1047d120u)
-#define g_1047d124 (*(struct o_n7080 ***)(uintptr_t)0x1047d124u)
+#define g_1047d120 (*(struct o_10042660_0 **)(uintptr_t)0x1047d120u)
+#define g_1047d124 (*(struct o_n7092 ***)(uintptr_t)0x1047d124u)
 #define g_1047d128 (*(uintptr_t *)(uintptr_t)0x1047d128u)
 #define g_1047d12c (*(struct o_1047d12c *)(uintptr_t)0x1047d12cu)
 #define g_1047d130 (*(uintptr_t *)(uintptr_t)0x1047d130u)
@@ -73703,13 +73527,13 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_1047fe48 ((uint32_t *)(uintptr_t)0x1047fe48u)
 #define g_1047fe88 (*(uintptr_t *)(uintptr_t)0x1047fe88u)
 #define g_1047fe8c (*(struct o_1047fe8c *)(uintptr_t)0x1047fe8cu)
-#define g_1047fe90 (*(uint32_t *)(uintptr_t)0x1047fe90u)
+#define g_1047fe90 (*(uintptr_t *)(uintptr_t)0x1047fe90u)
 #define g_1047fe94 (*(struct o_1047fe94 *)(uintptr_t)0x1047fe94u)
-#define g_1047fe98 (*(uint32_t *)(uintptr_t)0x1047fe98u)
-#define g_1047fe9c (*(uint32_t *)(uintptr_t)0x1047fe9cu)
-#define g_1047fea0 (*(uint32_t *)(uintptr_t)0x1047fea0u)
+#define g_1047fe98 (*(uintptr_t *)(uintptr_t)0x1047fe98u)
+#define g_1047fe9c (*(uintptr_t *)(uintptr_t)0x1047fe9cu)
+#define g_1047fea0 (*(uintptr_t *)(uintptr_t)0x1047fea0u)
 #define g_1047fea4 (*(uint32_t *)(uintptr_t)0x1047fea4u)
-#define g_1047fea8 (*(uint32_t *)(uintptr_t)0x1047fea8u)
+#define g_1047fea8 (*(uintptr_t *)(uintptr_t)0x1047fea8u)
 #define g_1047feac (*(uintptr_t *)(uintptr_t)0x1047feacu)
 #define g_1047feb0 (*(uintptr_t *)(uintptr_t)0x1047feb0u)
 #define g_1047feb8 ((uint32_t *)(uintptr_t)0x1047feb8u)
@@ -73766,14 +73590,13 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10480ae8 (*(uint32_t *)(uintptr_t)0x10480ae8u)
 #define g_10480af0 ((uintptr_t *)(uintptr_t)0x10480af0u)
 #define g_10480b30 (*(struct o_10480b30 *)(uintptr_t)0x10480b30u)
-#define g_10481af0 ((struct o_101339f0_v6 **)(uintptr_t)0x10481af0u)
+#define g_10481af0 ((struct o_10118f30_v6 **)(uintptr_t)0x10481af0u)
 #define g_10482ef0 (*(uintptr_t *)(uintptr_t)0x10482ef0u)
 #define g_10482ef8 ((uint32_t *)(uintptr_t)0x10482ef8u)
 #define g_10482f18 (*(struct o_10482f18 *)(uintptr_t)0x10482f18u)
 #define g_10482f1c (*(uint16_t *)(uintptr_t)0x10482f1cu)
 #define g_10482f1f (*(uint8_t *)(uintptr_t)0x10482f1fu)
 #define g_10482f20 (*(uint32_t *)(uintptr_t)0x10482f20u)
-#define g_10482f30 (*(struct o_10482f30 *)(uintptr_t)0x10482f30u)
 #define g_10482f34 (*(uint32_t *)(uintptr_t)0x10482f34u)
 #define g_10482f38 (*(uint32_t *)(uintptr_t)0x10482f38u)
 #define g_10482f40 (*(struct o_10482f40 *)(uintptr_t)0x10482f40u)
@@ -73798,7 +73621,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10485580 (*(uint32_t *)(uintptr_t)0x10485580u)
 #define g_10485584 (*(uint32_t *)(uintptr_t)0x10485584u)
 #define g_10485588 (*(uint32_t *)(uintptr_t)0x10485588u)
-#define g_104855aa (*(uint16_t *)(uintptr_t)0x104855aau)
 #define g_10485678 (*(struct o_10485678 *)(uintptr_t)0x10485678u)
 #define g_10485684 (*(struct o_10485684 *)(uintptr_t)0x10485684u)
 #define g_10485689 (*(uint8_t *)(uintptr_t)0x10485689u)
@@ -73860,7 +73682,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10487f08 (*(uintptr_t *)(uintptr_t)0x10487f08u)
 #define g_10487f0c (*(uint32_t *)(uintptr_t)0x10487f0cu)
 #define g_10487f10 (*(uint32_t *)(uintptr_t)0x10487f10u)
-#define g_10487f14 (*(struct o_n8476 **)(uintptr_t)0x10487f14u)
+#define g_10487f14 (*(struct o_n8527 **)(uintptr_t)0x10487f14u)
 #define g_10487f18 (*(uint8_t *)(uintptr_t)0x10487f18u)
 #define g_10487f58 (*(struct o_10487f58 *)(uintptr_t)0x10487f58u)
 #define g_10487f74 (*(struct o_10487f74 *)(uintptr_t)0x10487f74u)
@@ -73910,7 +73732,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_104897f4 (*(uint8_t *)(uintptr_t)0x104897f4u)
 #define g_104898f8 (*(struct o_104898f8 *)(uintptr_t)0x104898f8u)
 #define g_104898fc (*(uint32_t *)(uintptr_t)0x104898fcu)
-#define g_10489904 (*(struct o_n8492 **)(uintptr_t)0x10489904u)
+#define g_10489904 (*(struct o_n8542 **)(uintptr_t)0x10489904u)
 #define g_10489908 (*(struct o_10003710_t3 **)(uintptr_t)0x10489908u)
 #define g_10489930 (*(uint8_t *)(uintptr_t)0x10489930u)
 #define g_10489934 (*(uint32_t *)(uintptr_t)0x10489934u)
@@ -73942,9 +73764,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10492db4 (*(uintptr_t *)(uintptr_t)0x10492db4u)
 #define g_10492e10 (*(struct o_100dc0a0_v5 **)(uintptr_t)0x10492e10u)
 #define g_10492e18 (*(struct o_10492e18 *)(uintptr_t)0x10492e18u)
-#define g_104adde0 (*(uint32_t *)(uintptr_t)0x104adde0u)
-#define g_104adde4 (*(struct o_104adde4 *)(uintptr_t)0x104adde4u)
-#define g_104ae334 (*(struct o_104ae334 *)(uintptr_t)0x104ae334u)
+#define g_104adde0 (*(struct o_104adde0 *)(uintptr_t)0x104adde0u)
 #define g_104ae8ac (*(uintptr_t *)(uintptr_t)0x104ae8acu)
 #define g_104ae8b0 (*(uintptr_t *)(uintptr_t)0x104ae8b0u)
 #define g_104ae8b4 (*(uintptr_t *)(uintptr_t)0x104ae8b4u)
@@ -73967,7 +73787,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_104ca644 (*(struct o_104ca644 *)(uintptr_t)0x104ca644u)
 #define g_104ca648 (*(uint32_t *)(uintptr_t)0x104ca648u)
 #define g_104df770 (*(uintptr_t *)(uintptr_t)0x104df770u)
-#define g_104df774 (*(struct o_n8540 **)(uintptr_t)0x104df774u)
+#define g_104df774 (*(struct o_n8588 **)(uintptr_t)0x104df774u)
 #define g_104df8a8 (*(struct o_104df8a8 *)(uintptr_t)0x104df8a8u)
 #define g_104df908 (*(uintptr_t *)(uintptr_t)0x104df908u)
 #define g_104df90c (*(uintptr_t *)(uintptr_t)0x104df90cu)
@@ -73978,14 +73798,14 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_104dfd94 (*(uintptr_t *)(uintptr_t)0x104dfd94u)
 #define g_104dfd98 (*(uintptr_t *)(uintptr_t)0x104dfd98u)
 #define g_104dfda0 (*(struct o_104dfda0 *)(uintptr_t)0x104dfda0u)
-#define g_104e0af0 (*(struct o_n8556 **)(uintptr_t)0x104e0af0u)
+#define g_104e0af0 (*(struct o_n8604 **)(uintptr_t)0x104e0af0u)
 #define g_104e0af4 (*(uintptr_t *)(uintptr_t)0x104e0af4u)
 #define g_104e0af8 (*(uint32_t *)(uintptr_t)0x104e0af8u)
 #define g_104e0afc (*(struct o_104e0afc *)(uintptr_t)0x104e0afcu)
 #define g_104e0b00 (*(uintptr_t *)(uintptr_t)0x104e0b00u)
 #define g_104e0b08 (*(struct o_104e0b08 *)(uintptr_t)0x104e0b08u)
 #define g_104e1708 (*(uintptr_t *)(uintptr_t)0x104e1708u)
-#define g_104e170c (*(struct o_n8596 **)(uintptr_t)0x104e170cu)
+#define g_104e170c (*(struct o_n8644 **)(uintptr_t)0x104e170cu)
 #define g_104e1710 (*(uintptr_t *)(uintptr_t)0x104e1710u)
 #define g_104e1714 (*(struct o_104e1714 *)(uintptr_t)0x104e1714u)
 #define g_104e1718 (*(uintptr_t *)(uintptr_t)0x104e1718u)
@@ -73999,13 +73819,13 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_1057819c (*(uintptr_t *)(uintptr_t)0x1057819cu)
 #define g_105781a8 (*(uintptr_t *)(uintptr_t)0x105781a8u)
 #define g_105781ac (*(uintptr_t *)(uintptr_t)0x105781acu)
-#define g_105781b4 (*(struct o_n8626 **)(uintptr_t)0x105781b4u)
+#define g_105781b4 (*(struct o_n8677 **)(uintptr_t)0x105781b4u)
 #define g_105781b8 (*(uintptr_t *)(uintptr_t)0x105781b8u)
 #define g_105781bc (*(uintptr_t *)(uintptr_t)0x105781bcu)
 #define g_105781c0 (*(struct o_105781c0 *)(uintptr_t)0x105781c0u)
 #define g_105781c8 (*(uintptr_t *)(uintptr_t)0x105781c8u)
 #define g_105781cc (*(uintptr_t *)(uintptr_t)0x105781ccu)
-#define g_105781d0 (*(struct o_n8636 **)(uintptr_t)0x105781d0u)
+#define g_105781d0 (*(struct o_n8687 **)(uintptr_t)0x105781d0u)
 #define g_105781f0 (*(struct o_10139a20_v3 **)(uintptr_t)0x105781f0u)
 #define g_105781f4 (*(uintptr_t *)(uintptr_t)0x105781f4u)
 #define g_105781f8 (*(uintptr_t *)(uintptr_t)0x105781f8u)
@@ -74060,12 +73880,11 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10578448 (*(uintptr_t *)(uintptr_t)0x10578448u)
 #define g_1057844c (*(uint8_t *)(uintptr_t)0x1057844cu)
 #define g_10578454 (*(uintptr_t *)(uintptr_t)0x10578454u)
-#define g_1057845c (*(struct o_1014de70_0 **)(uintptr_t)0x1057845cu)
-#define g_10578478 (*(struct o_n8930 **)(uintptr_t)0x10578478u)
+#define g_1057845c (*(uintptr_t *)(uintptr_t)0x1057845cu)
+#define g_10578478 (*(uintptr_t *)(uintptr_t)0x10578478u)
 #define g_1057847c (*(uintptr_t *)(uintptr_t)0x1057847cu)
 #define g_10578484 (*(uintptr_t *)(uintptr_t)0x10578484u)
-#define g_10578488 (*(uintptr_t *)(uintptr_t)0x10578488u)
-#define g_10578490 (*(struct o_n8673 **)(uintptr_t)0x10578490u)
+#define g_10578490 (*(struct o_n8724 **)(uintptr_t)0x10578490u)
 #define g_10578498 (*(struct o_10578498 *)(uintptr_t)0x10578498u)
 #define g_105784a8 (*(uintptr_t *)(uintptr_t)0x105784a8u)
 #define g_105784b8 (*(uintptr_t *)(uintptr_t)0x105784b8u)
@@ -74110,7 +73929,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10621920 (*(uintptr_t *)(uintptr_t)0x10621920u)
 #define g_10621924 (*(uint32_t *)(uintptr_t)0x10621924u)
 #define g_10621928 (*(uint32_t *)(uintptr_t)0x10621928u)
-#define g_10621938 (*(struct o_101622a0_v2 **)(uintptr_t)0x10621938u)
+#define g_10621938 (*(struct o_101622a0_v3 **)(uintptr_t)0x10621938u)
 #define g_1062193c (*(uintptr_t *)(uintptr_t)0x1062193cu)
 #define g_10621940 (*(uintptr_t *)(uintptr_t)0x10621940u)
 #define g_10621944 (*(struct x_KzFQuat **)(uintptr_t)0x10621944u)
@@ -74166,7 +73985,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_1066268c (*(struct o_101a8c80_v10 **)(uintptr_t)0x1066268cu)
 #define g_10662690 (*(struct o_101a8c80_v17 **)(uintptr_t)0x10662690u)
 #define g_1066269c (*(struct o_10192ed0_v13 **)(uintptr_t)0x1066269cu)
-#define g_106626a0 (*(struct o_n8771 **)(uintptr_t)0x106626a0u)
+#define g_106626a0 (*(struct o_n8825 **)(uintptr_t)0x106626a0u)
 #define g_106626ac (*(struct o_106626ac *)(uintptr_t)0x106626acu)
 #define g_106626c4 (*(uint32_t *)(uintptr_t)0x106626c4u)
 #define g_106626cc (*(uintptr_t *)(uintptr_t)0x106626ccu)
@@ -74176,28 +73995,28 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10662724 (*(struct o_101aa000_6 **)(uintptr_t)0x10662724u)
 #define g_10662728 (*(struct o_101aa000_6 **)(uintptr_t)0x10662728u)
 #define g_1066272c (*(struct o_101aa000_6 **)(uintptr_t)0x1066272cu)
-#define g_10662730 (*(struct o_n8818 **)(uintptr_t)0x10662730u)
-#define g_10662734 (*(struct o_n8819 **)(uintptr_t)0x10662734u)
-#define g_10662738 (*(struct o_n8820 **)(uintptr_t)0x10662738u)
+#define g_10662730 (*(struct o_n8872 **)(uintptr_t)0x10662730u)
+#define g_10662734 (*(struct o_n8873 **)(uintptr_t)0x10662734u)
+#define g_10662738 (*(struct o_n8874 **)(uintptr_t)0x10662738u)
 #define g_1066273c (*(uintptr_t *)(uintptr_t)0x1066273cu)
 #define g_10662740 (*(struct o_101aa000_6 **)(uintptr_t)0x10662740u)
-#define g_10662744 (*(struct o_n8821 **)(uintptr_t)0x10662744u)
-#define g_10662748 (*(struct o_n8822 **)(uintptr_t)0x10662748u)
+#define g_10662744 (*(struct o_n8875 **)(uintptr_t)0x10662744u)
+#define g_10662748 (*(struct o_n8876 **)(uintptr_t)0x10662748u)
 #define g_1066274c (*(struct o_101aa000_6 **)(uintptr_t)0x1066274cu)
 #define g_10662750 (*(struct o_101aa000_6 **)(uintptr_t)0x10662750u)
 #define g_10662754 (*(struct o_101aa000_6 **)(uintptr_t)0x10662754u)
 #define g_10662758 (*(struct o_101aa000_6 **)(uintptr_t)0x10662758u)
-#define g_1066275c (*(uint32_t ***)(uintptr_t)0x1066275cu)
-#define g_10662760 (*(uint32_t ***)(uintptr_t)0x10662760u)
-#define g_10662764 (*(uint32_t ***)(uintptr_t)0x10662764u)
-#define g_10662768 (*(uint32_t ***)(uintptr_t)0x10662768u)
-#define g_1066276c (*(struct o_n8823 **)(uintptr_t)0x1066276cu)
+#define g_1066275c (*(struct o_101a8c80_0 **)(uintptr_t)0x1066275cu)
+#define g_10662760 (*(struct o_101a8c80_0 **)(uintptr_t)0x10662760u)
+#define g_10662764 (*(struct o_101a8c80_0 **)(uintptr_t)0x10662764u)
+#define g_10662768 (*(struct o_101a8c80_0 **)(uintptr_t)0x10662768u)
+#define g_1066276c (*(struct o_n8877 **)(uintptr_t)0x1066276cu)
 #define g_10662770 (*(struct o_101aa000_v358 **)(uintptr_t)0x10662770u)
 #define g_10662774 (*(struct o_10196f30_v3 **)(uintptr_t)0x10662774u)
-#define g_10662778 (*(struct o_n8824 **)(uintptr_t)0x10662778u)
+#define g_10662778 (*(struct o_n8878 **)(uintptr_t)0x10662778u)
 #define g_1066277c (*(struct o_101aa000_6 **)(uintptr_t)0x1066277cu)
 #define g_10662780 (*(struct o_101aa000_6 **)(uintptr_t)0x10662780u)
-#define g_10662784 (*(struct o_n8825 **)(uintptr_t)0x10662784u)
+#define g_10662784 (*(struct o_n8879 **)(uintptr_t)0x10662784u)
 #define g_1066278c (*(uintptr_t *)(uintptr_t)0x1066278cu)
 #define g_10662790 (*(uint8_t *)(uintptr_t)0x10662790u)
 #define g_10662794 (*(struct o_10077a00_v1 **)(uintptr_t)0x10662794u)
@@ -74286,7 +74105,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10662d40 (*(uintptr_t *)(uintptr_t)0x10662d40u)
 #define g_10662d98 (*(uint32_t ***)(uintptr_t)0x10662d98u)
 #define g_10662da0 (*(struct o_10118f30_0 **)(uintptr_t)0x10662da0u)
-#define g_10662da4 (*(struct o_n8670 **)(uintptr_t)0x10662da4u)
+#define g_10662da4 (*(struct o_n8721 **)(uintptr_t)0x10662da4u)
 #define g_10662db0 (*(struct o_1018d640_v6 **)(uintptr_t)0x10662db0u)
 #define g_10662db4 (*(uintptr_t *)(uintptr_t)0x10662db4u)
 #define g_10662db8 (*(uintptr_t *)(uintptr_t)0x10662db8u)
@@ -74299,7 +74118,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10662e44 (*(uint32_t *)(uintptr_t)0x10662e44u)
 #define g_10662e48 (*(uint32_t *)(uintptr_t)0x10662e48u)
 #define g_10662e4c (*(struct o_10662e4c *)(uintptr_t)0x10662e4cu)
-#define g_10662f18 (*(struct o_1002d680_1 **)(uintptr_t)0x10662f18u)
+#define g_10662f18 (*(uintptr_t **)(uintptr_t)0x10662f18u)
 #define g_10662f20 (*(struct o_10662f20 *)(uintptr_t)0x10662f20u)
 #define g_10662f64 (*(uint8_t *)(uintptr_t)0x10662f64u)
 #define g_10662f68 (*(struct o_101eab70_v9 **)(uintptr_t)0x10662f68u)
@@ -74313,7 +74132,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10663190 (*(struct o_10663190 *)(uintptr_t)0x10663190u)
 #define g_106631cf (*(uint8_t *)(uintptr_t)0x106631cfu)
 #define g_106631d4 (*(uintptr_t *)(uintptr_t)0x106631d4u)
-#define g_106631e8 (*(struct o_101dfc80_v27 **)(uintptr_t)0x106631e8u)
+#define g_106631e8 (*(struct o_n8948 **)(uintptr_t)0x106631e8u)
 #define g_106633f0 (*(uint16_t *)(uintptr_t)0x106633f0u)
 #define g_106633f4 (*(uint32_t *)(uintptr_t)0x106633f4u)
 #define g_106633f8 (*(uint16_t *)(uintptr_t)0x106633f8u)
@@ -74347,7 +74166,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10663488 (*(struct o_101dcf00_v10 **)(uintptr_t)0x10663488u)
 #define g_1066348c (*(struct o_101dcf00_v22 **)(uintptr_t)0x1066348cu)
 #define g_10663490 (*(uintptr_t *)(uintptr_t)0x10663490u)
-#define g_10663494 (*(struct o_n8435 **)(uintptr_t)0x10663494u)
+#define g_10663494 (*(struct o_n8487 **)(uintptr_t)0x10663494u)
 #define g_106634b0 (*(struct o_101450c0_v17 **)(uintptr_t)0x106634b0u)
 #define g_106634b4 (*(struct o_101450c0_v17 **)(uintptr_t)0x106634b4u)
 #define g_106634b8 (*(struct o_101e1bd0_0 **)(uintptr_t)0x106634b8u)
@@ -74355,7 +74174,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_106634d0 (*(uintptr_t *)(uintptr_t)0x106634d0u)
 #define g_10663510 (*(struct o_10663510 *)(uintptr_t)0x10663510u)
 #define g_10663520 (*(uintptr_t *)(uintptr_t)0x10663520u)
-#define g_10663524 (*(struct o_n8907 **)(uintptr_t)0x10663524u)
+#define g_10663524 (*(struct o_n8967 **)(uintptr_t)0x10663524u)
 #define g_10663560 (*(uint32_t *)(uintptr_t)0x10663560u)
 #define g_10663564 (*(struct o_10663564 *)(uintptr_t)0x10663564u)
 #define g_10663568 (*(uint16_t *)(uintptr_t)0x10663568u)
@@ -74371,7 +74190,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_106636b8 (*(struct o_101ed390_v9 **)(uintptr_t)0x106636b8u)
 #define g_10663740 (*(uintptr_t *)(uintptr_t)0x10663740u)
 #define g_10663748 (*(uintptr_t *)(uintptr_t)0x10663748u)
-#define g_1066374c (*(struct o_n8916 **)(uintptr_t)0x1066374cu)
+#define g_1066374c (*(struct o_n8975 **)(uintptr_t)0x1066374cu)
 #define g_10663760 (*(uintptr_t *)(uintptr_t)0x10663760u)
 #define g_10663764 (*(uintptr_t *)(uintptr_t)0x10663764u)
 #define g_10663768 (*(uintptr_t *)(uintptr_t)0x10663768u)
@@ -74396,7 +74215,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10663854 (*(uint32_t *)(uintptr_t)0x10663854u)
 #define g_10663864 (*(uint32_t *)(uintptr_t)0x10663864u)
 #define g_10663874 (*(uint32_t *)(uintptr_t)0x10663874u)
-#define g_10663884 (*(struct o_n8920 **)(uintptr_t)0x10663884u)
+#define g_10663884 (*(struct o_n8979 **)(uintptr_t)0x10663884u)
 #define g_10663888 (*(uintptr_t *)(uintptr_t)0x10663888u)
 #define g_1066388c (*(uintptr_t *)(uintptr_t)0x1066388cu)
 #define g_10663894 (*(uintptr_t *)(uintptr_t)0x10663894u)
@@ -74413,8 +74232,9 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_106643e0 (*(uintptr_t *)(uintptr_t)0x106643e0u)
 #define g_106643e8 (*(uintptr_t *)(uintptr_t)0x106643e8u)
 #define g_106643fc (*(uintptr_t *)(uintptr_t)0x106643fcu)
-#define g_10664424 (*(struct o_n8939 **)(uintptr_t)0x10664424u)
-#define g_10664428 (*(struct o_n8939 **)(uintptr_t)0x10664428u)
+#define g_10664424 (*(struct o_n8997 **)(uintptr_t)0x10664424u)
+#define g_10664428 (*(struct o_n8997 **)(uintptr_t)0x10664428u)
+#define g_1066442c (*(uintptr_t *)(uintptr_t)0x1066442cu)
 #define g_10664430 (*(struct o_101450c0_v17 **)(uintptr_t)0x10664430u)
 #define g_10664434 (*(struct o_101450c0_v17 **)(uintptr_t)0x10664434u)
 #define g_10664438 (*(struct o_102078b0_v17 **)(uintptr_t)0x10664438u)
@@ -74422,13 +74242,13 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10664494 (*(uintptr_t *)(uintptr_t)0x10664494u)
 #define g_106644d4 (*(uintptr_t *)(uintptr_t)0x106644d4u)
 #define g_106644d8 (*(uintptr_t *)(uintptr_t)0x106644d8u)
-#define g_106644e4 (*(struct o_1020b330_v13 **)(uintptr_t)0x106644e4u)
+#define g_106644e4 (*(struct o_1020b330_v14 **)(uintptr_t)0x106644e4u)
 #define g_10664504 (*(uint32_t *)(uintptr_t)0x10664504u)
 #define g_10664508 (*(uintptr_t *)(uintptr_t)0x10664508u)
-#define g_10664510 (*(struct o_n8887 **)(uintptr_t)0x10664510u)
-#define g_10664514 (*(struct o_n8887 **)(uintptr_t)0x10664514u)
+#define g_10664510 (*(struct o_n8945 **)(uintptr_t)0x10664510u)
+#define g_10664514 (*(struct o_n8945 **)(uintptr_t)0x10664514u)
 #define g_1066451c (*(struct o_10210260_v9 **)(uintptr_t)0x1066451cu)
-#define g_10664520 (*(struct o_n8953 **)(uintptr_t)0x10664520u)
+#define g_10664520 (*(struct o_n9011 **)(uintptr_t)0x10664520u)
 #define g_10664530 (*(struct o_10213c90_v32 **)(uintptr_t)0x10664530u)
 #define g_10664540 (*(uintptr_t *)(uintptr_t)0x10664540u)
 #define g_10664548 (*(void **)(uintptr_t)0x10664548u)
@@ -74470,16 +74290,16 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10667144 (*(uintptr_t *)(uintptr_t)0x10667144u)
 #define g_10667148 (*(struct o_10222ad0_v33 **)(uintptr_t)0x10667148u)
 #define g_1066714c (*(uintptr_t *)(uintptr_t)0x1066714cu)
-#define g_10667150 (*(struct o_n8983 **)(uintptr_t)0x10667150u)
+#define g_10667150 (*(struct o_n9040 **)(uintptr_t)0x10667150u)
 #define g_10667154 (*(struct o_10222ad0_v44 **)(uintptr_t)0x10667154u)
 #define g_1066715c (*(uintptr_t **)(uintptr_t)0x1066715cu)
-#define g_10667160 (*(struct o_n8982 **)(uintptr_t)0x10667160u)
+#define g_10667160 (*(uintptr_t *)(uintptr_t)0x10667160u)
 #define g_10667164 (*(uintptr_t *)(uintptr_t)0x10667164u)
 #define g_10667168 (*(uint32_t *)(uintptr_t)0x10667168u)
 #define g_1066716c (*(struct o_1066716c *)(uintptr_t)0x1066716cu)
 #define g_10667170 (*(struct o_10222ad0_v2 **)(uintptr_t)0x10667170u)
-#define g_106671b4 (*(struct o_102277e0_v22 **)(uintptr_t)0x106671b4u)
-#define g_106671b8 (*(struct o_100ae960_v33 **)(uintptr_t)0x106671b8u)
+#define g_106671b4 (*(struct o_102277e0_v23 **)(uintptr_t)0x106671b4u)
+#define g_106671b8 (*(struct o_100ae960_v34 **)(uintptr_t)0x106671b8u)
 #define g_106671bc (*(struct o_102277e0_v10 **)(uintptr_t)0x106671bcu)
 #define g_106671c0 (*(struct o_10228a90_v5 ***)(uintptr_t)0x106671c0u)
 #define g_106671c4 (*(struct o_101450c0_v17 **)(uintptr_t)0x106671c4u)
@@ -74497,7 +74317,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10667a6c (*(struct o_1022b1a0_v2 **)(uintptr_t)0x10667a6cu)
 #define g_10667a70 (*(uintptr_t *)(uintptr_t)0x10667a70u)
 #define g_10667a74 (*(uintptr_t *)(uintptr_t)0x10667a74u)
-#define g_10667a7c (*(struct o_n8998 **)(uintptr_t)0x10667a7cu)
+#define g_10667a7c (*(struct o_n9057 **)(uintptr_t)0x10667a7cu)
 #define g_10667a80 (*(struct o_10222ad0_v44 **)(uintptr_t)0x10667a80u)
 #define g_10667a88 (*(uint32_t *)(uintptr_t)0x10667a88u)
 #define g_10667a90 (*(struct o_10667a90 *)(uintptr_t)0x10667a90u)
@@ -74515,7 +74335,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10668ce0 (*(uint32_t *)(uintptr_t)0x10668ce0u)
 #define g_10668ce4 (*(uint32_t *)(uintptr_t)0x10668ce4u)
 #define g_10668ed0 (*(uintptr_t *)(uintptr_t)0x10668ed0u)
-#define g_10668ed4 (*(struct o_102341b0_v5 **)(uintptr_t)0x10668ed4u)
+#define g_10668ed4 (*(struct o_102341b0_v6 **)(uintptr_t)0x10668ed4u)
 #define g_10668ed8 (*(struct o_101f7b40_t3 **)(uintptr_t)0x10668ed8u)
 #define g_10668edc (*(uint32_t *)(uintptr_t)0x10668edcu)
 #define g_10668ee8 ((uint8_t *)(uintptr_t)0x10668ee8u)
@@ -74533,7 +74353,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_10668fd4 (*(uintptr_t **)(uintptr_t)0x10668fd4u)
 #define g_10668fdc (*(uintptr_t *)(uintptr_t)0x10668fdcu)
 #define g_10668fe0 (*(uint32_t *)(uintptr_t)0x10668fe0u)
-#define g_10668fe4 (*(uint32_t *)(uintptr_t)0x10668fe4u)
+#define g_10668fe4 (*(uintptr_t *)(uintptr_t)0x10668fe4u)
 #define g_10668ff0 (*(uint32_t ***)(uintptr_t)0x10668ff0u)
 #define g_10668ff4 (*(uintptr_t *)(uintptr_t)0x10668ff4u)
 #define g_10668ffc (*(uint32_t ***)(uintptr_t)0x10668ffcu)
@@ -74561,13 +74381,13 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_1066906c (*(uint32_t ***)(uintptr_t)0x1066906cu)
 #define g_10669070 (*(uintptr_t **)(uintptr_t)0x10669070u)
 #define g_10669074 (*(uint32_t ***)(uintptr_t)0x10669074u)
-#define g_10669078 (*(struct o_10164b80_v185 **)(uintptr_t)0x10669078u)
+#define g_10669078 (*(uintptr_t *)(uintptr_t)0x10669078u)
 #define g_1066907c (*(uintptr_t **)(uintptr_t)0x1066907cu)
 #define g_10669080 (*(uintptr_t *)(uintptr_t)0x10669080u)
 #define g_10669084 (*(struct o_10164b80_v96 **)(uintptr_t)0x10669084u)
 #define g_10669088 (*(struct o_10164b80_v105 **)(uintptr_t)0x10669088u)
 #define g_10669091 (*(uint8_t *)(uintptr_t)0x10669091u)
-#define g_10669094 (*(struct o_n9018 **)(uintptr_t)0x10669094u)
+#define g_10669094 (*(uintptr_t **)(uintptr_t)0x10669094u)
 #define g_10669098 (*(struct o_10245620_5 **)(uintptr_t)0x10669098u)
 #define g_1066909c (*(struct o_101450c0_v17 **)(uintptr_t)0x1066909cu)
 #define g_106690a0 (*(struct o_10164b80_v10 **)(uintptr_t)0x106690a0u)
@@ -74583,20 +74403,20 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_106690e8 (*(uintptr_t *)(uintptr_t)0x106690e8u)
 #define g_106690ec (*(float *)(uintptr_t)0x106690ecu)
 #define g_106690f0 (*(uintptr_t *)(uintptr_t)0x106690f0u)
-#define g_106690f4 (*(struct o_100057d0_v233 ***)(uintptr_t)0x106690f4u)
+#define g_106690f4 (*(struct o_100057d0_v235 ***)(uintptr_t)0x106690f4u)
 #define g_106690f8 (*(uint32_t *)(uintptr_t)0x106690f8u)
 #define g_106690fc (*(uintptr_t *)(uintptr_t)0x106690fcu)
-#define g_10669104 (*(struct o_n9025 **)(uintptr_t)0x10669104u)
+#define g_10669104 (*(struct o_n9084 **)(uintptr_t)0x10669104u)
 #define g_10669108 (*(uintptr_t *)(uintptr_t)0x10669108u)
-#define g_10669130 (*(uint32_t *)(uintptr_t)0x10669130u)
-#define g_10669144 (*(uint32_t ***)(uintptr_t)0x10669144u)
+#define g_10669130 (*(uintptr_t *)(uintptr_t)0x10669130u)
+#define g_10669144 (*(struct o_101450c0_v17 **)(uintptr_t)0x10669144u)
 #define g_10679e88 (*(struct o_10679e88 *)(uintptr_t)0x10679e88u)
 #define g_1067a294 (*(struct o_1067a294 *)(uintptr_t)0x1067a294u)
 #define g_1067a298 (*(uint32_t *)(uintptr_t)0x1067a298u)
 #define g_1067a29c (*(uintptr_t *)(uintptr_t)0x1067a29cu)
 #define g_1067a2a0 (*(struct o_1067a2a0 *)(uintptr_t)0x1067a2a0u)
-#define g_1099aeac (*(struct o_1026ddcd_v12 **)(uintptr_t)0x1099aeacu)
-#define g_1099aeb0 (*(struct o_1026ddcd_v12 **)(uintptr_t)0x1099aeb0u)
+#define g_1099aeac (*(struct o_1026ddcd_v13 **)(uintptr_t)0x1099aeacu)
+#define g_1099aeb0 (*(struct o_1026ddcd_v13 **)(uintptr_t)0x1099aeb0u)
 #define g_1099aeb8 (*(uint32_t *)(uintptr_t)0x1099aeb8u)
 #define g_1099aebc (*(uint32_t *)(uintptr_t)0x1099aebcu)
 #define g_1099aec0 (*(uint32_t *)(uintptr_t)0x1099aec0u)
@@ -74638,11 +74458,10 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_1099c510 (*(uint32_t *)(uintptr_t)0x1099c510u)
 #define g_1099c514 (*(struct o_1099c514 *)(uintptr_t)0x1099c514u)
 #define g_1099c604 (*(struct o_1099c604 *)(uintptr_t)0x1099c604u)
-#define g_1099ccf8 (*(struct o_n7393 **)(uintptr_t)0x1099ccf8u)
+#define g_1099ccf8 (*(struct o_n7420 **)(uintptr_t)0x1099ccf8u)
 #define g_1099cdb8 (*(float *)(uintptr_t)0x1099cdb8u)
 #define g_1099cef0 (*(uintptr_t *)(uintptr_t)0x1099cef0u)
 #define g_1099d1f8 (*(uint32_t *)(uintptr_t)0x1099d1f8u)
-#define g_1099d200 (*(uintptr_t *)(uintptr_t)0x1099d200u)
 #define g_1099d204 (*(struct o_10279210_v2 **)(uintptr_t)0x1099d204u)
 #define g_1099d20c (*(uintptr_t **)(uintptr_t)0x1099d20cu)
 #define g_1099d210 (*(uintptr_t **)(uintptr_t)0x1099d210u)
@@ -74673,7 +74492,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_109a2888 (*(struct o_109a2888 *)(uintptr_t)0x109a2888u)
 #define g_109aa890 (*(void **)(uintptr_t)0x109aa890u)
 #define g_109aaaa8 (*(struct o_109aaaa8 *)(uintptr_t)0x109aaaa8u)
-#define g_109aaabc (*(struct o_1001e380_0 **)(uintptr_t)0x109aaabcu)
+#define g_109aaabc (*(struct o_102aa620_v15 **)(uintptr_t)0x109aaabcu)
 #define g_109aaac0 (*(uint32_t *)(uintptr_t)0x109aaac0u)
 #define g_109aab48 (*(struct o_109aab48 *)(uintptr_t)0x109aab48u)
 #define g_109aeac8 (*(struct o_109aeac8 *)(uintptr_t)0x109aeac8u)
@@ -74682,7 +74501,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_109aebd4 (*(uint32_t *)(uintptr_t)0x109aebd4u)
 #define g_109aebd8 (*(struct o_109aebd8 *)(uintptr_t)0x109aebd8u)
 #define g_109aebdc (*(struct x_menu_conf1 **)(uintptr_t)0x109aebdcu)
-#define g_109aebe0 ((uint32_t *)(uintptr_t)0x109aebe0u)
 #define g_109aeca4 (*(uint32_t *)(uintptr_t)0x109aeca4u)
 #define g_109aeca8 (*(uintptr_t *)(uintptr_t)0x109aeca8u)
 #define g_109aecac (*(uint32_t *)(uintptr_t)0x109aecacu)
@@ -74698,10 +74516,10 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_109b1a48 (*(uint32_t *)(uintptr_t)0x109b1a48u)
 #define g_109b1a4c (*(uint32_t *)(uintptr_t)0x109b1a4cu)
 #define g_109b262c (*(uint32_t *)(uintptr_t)0x109b262cu)
-#define g_109b2640 (*(struct o_n7399 **)(uintptr_t)0x109b2640u)
+#define g_109b2640 (*(struct o_n7427 **)(uintptr_t)0x109b2640u)
 #define g_109b26a4 (*(uint32_t *)(uintptr_t)0x109b26a4u)
 #define g_109b26c0 (*(uint32_t *)(uintptr_t)0x109b26c0u)
-#define g_109b26e4 (*(struct o_n9268 **)(uintptr_t)0x109b26e4u)
+#define g_109b26e4 (*(struct o_n9319 **)(uintptr_t)0x109b26e4u)
 #define g_109b26ec (*(struct o_1006bba0_0 **)(uintptr_t)0x109b26ecu)
 #define g_109b2714 (*(uintptr_t *)(uintptr_t)0x109b2714u)
 #define g_109b2718 (*(uint32_t *)(uintptr_t)0x109b2718u)
@@ -74732,7 +74550,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_109b288c (*(uint16_t *)(uintptr_t)0x109b288cu)
 #define g_109b288e (*(uint16_t *)(uintptr_t)0x109b288eu)
 #define g_109b28c8 (*(uint32_t *)(uintptr_t)0x109b28c8u)
-#define g_109b29d8 (*(struct o_10316696_v154 **)(uintptr_t)0x109b29d8u)
+#define g_109b29d8 (*(struct o_10316696_v156 **)(uintptr_t)0x109b29d8u)
 #define g_109b2a0c (*(uint16_t *)(uintptr_t)0x109b2a0cu)
 #define g_109b2a16 (*(uint16_t *)(uintptr_t)0x109b2a16u)
 #define g_109b2a18 (*(uint16_t *)(uintptr_t)0x109b2a18u)
@@ -74753,7 +74571,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define g_109f81a4 (*(uint32_t *)(uintptr_t)0x109f81a4u)
 #define g_109f81c0 (*(struct o_109f81c0 *)(uintptr_t)0x109f81c0u)
 #define g_109f8269 (*(uint8_t *)(uintptr_t)0x109f8269u)
-#define g_109f826a (*(uint8_t *)(uintptr_t)0x109f826au)
 #define g_109f82e0 (*(struct o_109f82e0 *)(uintptr_t)0x109f82e0u)
 #define g_109f83e0 (*(uint32_t *)(uintptr_t)0x109f83e0u)
 #define g_109f83e4 (*(uint32_t *)(uintptr_t)0x109f83e4u)
@@ -74888,9 +74705,9 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define c_1010e730 ((xi_code *)(uintptr_t)0x1010e730u)
 #define c_1011c080 ((xi_code *)(uintptr_t)0x1011c080u)
 #define c_1011d010 ((xi_code *)(uintptr_t)0x1011d010u)
+#define c_1011ed70 ((xi_code *)(uintptr_t)0x1011ed70u)
 #define c_10123970 ((xi_code *)(uintptr_t)0x10123970u)
 #define c_10123a70 ((xi_code *)(uintptr_t)0x10123a70u)
-#define c_10129f00 ((xi_code *)(uintptr_t)0x10129f00u)
 #define c_1012e5b0 ((xi_code *)(uintptr_t)0x1012e5b0u)
 #define c_10134d70 ((xi_code *)(uintptr_t)0x10134d70u)
 #define c_10136430 ((xi_code *)(uintptr_t)0x10136430u)
@@ -74986,6 +74803,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define c_102530e0 ((xi_code *)(uintptr_t)0x102530e0u)
 #define c_10253f80 ((xi_code *)(uintptr_t)0x10253f80u)
 #define c_1025552b ((xi_code *)(uintptr_t)0x1025552bu)
+#define c_102573e0 ((xi_code *)(uintptr_t)0x102573e0u)
 #define c_10257860 ((xi_code *)(uintptr_t)0x10257860u)
 #define c_1025f960 ((xi_code *)(uintptr_t)0x1025f960u)
 #define c_10262f40 ((xi_code *)(uintptr_t)0x10262f40u)
@@ -75032,7 +74850,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define c_10289fd0 ((xi_code *)(uintptr_t)0x10289fd0u)
 #define c_1028a060 ((xi_code *)(uintptr_t)0x1028a060u)
 #define c_1028a0c0 ((xi_code *)(uintptr_t)0x1028a0c0u)
-#define c_1028a110 ((xi_code *)(uintptr_t)0x1028a110u)
 #define c_1028a820 ((xi_code *)(uintptr_t)0x1028a820u)
 #define c_1028dc90 ((xi_code *)(uintptr_t)0x1028dc90u)
 #define c_1028dcc0 ((xi_code *)(uintptr_t)0x1028dcc0u)
@@ -75088,7 +74905,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define c_10298b70 ((xi_code *)(uintptr_t)0x10298b70u)
 #define c_10298b80 ((xi_code *)(uintptr_t)0x10298b80u)
 #define c_10298c30 ((xi_code *)(uintptr_t)0x10298c30u)
-#define c_1029a350 ((xi_code *)(uintptr_t)0x1029a350u)
 #define c_1029b190 ((xi_code *)(uintptr_t)0x1029b190u)
 #define c_1029b1c0 ((xi_code *)(uintptr_t)0x1029b1c0u)
 #define c_1029b250 ((xi_code *)(uintptr_t)0x1029b250u)
@@ -75097,8 +74913,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define c_1029b550 ((xi_code *)(uintptr_t)0x1029b550u)
 #define c_1029cd60 ((xi_code *)(uintptr_t)0x1029cd60u)
 #define c_102a1f40 ((xi_code *)(uintptr_t)0x102a1f40u)
-#define c_102a2200 ((xi_code *)(uintptr_t)0x102a2200u)
-#define c_102a2210 ((xi_code *)(uintptr_t)0x102a2210u)
 #define c_102a3370 ((xi_code *)(uintptr_t)0x102a3370u)
 #define c_102a3380 ((xi_code *)(uintptr_t)0x102a3380u)
 #define c_102a3410 ((xi_code *)(uintptr_t)0x102a3410u)
@@ -75132,10 +74946,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define c_102af2b0 ((xi_code *)(uintptr_t)0x102af2b0u)
 #define c_102af2c0 ((xi_code *)(uintptr_t)0x102af2c0u)
 #define c_102af300 ((xi_code *)(uintptr_t)0x102af300u)
-#define c_102af5f0 ((xi_code *)(uintptr_t)0x102af5f0u)
-#define c_102af600 ((xi_code *)(uintptr_t)0x102af600u)
-#define c_102af650 ((xi_code *)(uintptr_t)0x102af650u)
-#define c_102af920 ((xi_code *)(uintptr_t)0x102af920u)
 #define c_102b0f30 ((xi_code *)(uintptr_t)0x102b0f30u)
 #define c_102b1250 ((xi_code *)(uintptr_t)0x102b1250u)
 #define c_102b2c10 ((xi_code *)(uintptr_t)0x102b2c10u)
@@ -75421,6 +75231,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define c_10329660 ((xi_code *)(uintptr_t)0x10329660u)
 #define c_10329664 ((xi_code *)(uintptr_t)0x10329664u)
 #define c_103299f0 ((xi_code *)(uintptr_t)0x103299f0u)
+#define c_10329a3c ((xi_code *)(uintptr_t)0x10329a3cu)
 #define c_10329a58 ((xi_code *)(uintptr_t)0x10329a58u)
 #define c_10329a9c ((xi_code *)(uintptr_t)0x10329a9cu)
 #define c_10329b78 ((xi_code *)(uintptr_t)0x10329b78u)
@@ -75436,6 +75247,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define c_10329f8c ((xi_code *)(uintptr_t)0x10329f8cu)
 #define c_10329f90 ((xi_code *)(uintptr_t)0x10329f90u)
 #define c_10329fbc ((xi_code *)(uintptr_t)0x10329fbcu)
+#define c_10329fdc ((xi_code *)(uintptr_t)0x10329fdcu)
 #define c_1032a064 ((xi_code *)(uintptr_t)0x1032a064u)
 #define c_1032a08c ((xi_code *)(uintptr_t)0x1032a08cu)
 #define c_1032a118 ((xi_code *)(uintptr_t)0x1032a118u)
@@ -75485,6 +75297,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define c_1032b238 ((xi_code *)(uintptr_t)0x1032b238u)
 #define c_1032b298 ((xi_code *)(uintptr_t)0x1032b298u)
 #define c_1032b2f8 ((xi_code *)(uintptr_t)0x1032b2f8u)
+#define c_1032b358 ((xi_code *)(uintptr_t)0x1032b358u)
 #define c_1032b3b8 ((xi_code *)(uintptr_t)0x1032b3b8u)
 #define c_1032b418 ((xi_code *)(uintptr_t)0x1032b418u)
 #define c_1032b478 ((xi_code *)(uintptr_t)0x1032b478u)
@@ -75537,6 +75350,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define c_1032c0d8 ((xi_code *)(uintptr_t)0x1032c0d8u)
 #define c_1032c10c ((xi_code *)(uintptr_t)0x1032c10cu)
 #define c_1032c128 ((xi_code *)(uintptr_t)0x1032c128u)
+#define c_1032c1a0 ((xi_code *)(uintptr_t)0x1032c1a0u)
 #define c_1032c8dc ((xi_code *)(uintptr_t)0x1032c8dcu)
 #define c_1032c908 ((xi_code *)(uintptr_t)0x1032c908u)
 #define c_1032c978 ((xi_code *)(uintptr_t)0x1032c978u)
@@ -75599,7 +75413,6 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define c_10334a00 ((xi_code *)(uintptr_t)0x10334a00u)
 #define c_10334d00 ((xi_code *)(uintptr_t)0x10334d00u)
 #define c_10334d60 ((xi_code *)(uintptr_t)0x10334d60u)
-#define c_10335060 ((xi_code *)(uintptr_t)0x10335060u)
 #define c_103350a8 ((xi_code *)(uintptr_t)0x103350a8u)
 #define c_103350ec ((xi_code *)(uintptr_t)0x103350ecu)
 #define c_103350f4 ((xi_code *)(uintptr_t)0x103350f4u)
@@ -75739,8 +75552,8 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define c_1033aab0 ((xi_code *)(uintptr_t)0x1033aab0u)
 #define c_1033aaf8 ((xi_code *)(uintptr_t)0x1033aaf8u)
 #define c_1033abe0 ((xi_code *)(uintptr_t)0x1033abe0u)
-#define c_1033ac28 ((xi_code *)(uintptr_t)0x1033ac28u)
 #define c_1033b0c8 ((xi_code *)(uintptr_t)0x1033b0c8u)
+#define c_1033b110 ((xi_code *)(uintptr_t)0x1033b110u)
 #define c_1033b248 ((xi_code *)(uintptr_t)0x1033b248u)
 #define c_1033b28c ((xi_code *)(uintptr_t)0x1033b28cu)
 #define c_1033b340 ((xi_code *)(uintptr_t)0x1033b340u)
@@ -75767,6 +75580,7 @@ static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
 #define c_1033c8f0 ((xi_code *)(uintptr_t)0x1033c8f0u)
 #define c_1033c9b0 ((xi_code *)(uintptr_t)0x1033c9b0u)
 #define c_1033ca40 ((xi_code *)(uintptr_t)0x1033ca40u)
+#define c_1033ca88 ((xi_code *)(uintptr_t)0x1033ca88u)
 #define c_1033cb7c ((xi_code *)(uintptr_t)0x1033cb7cu)
 #define c_1033cb80 ((xi_code *)(uintptr_t)0x1033cb80u)
 #define c_1033cb98 ((xi_code *)(uintptr_t)0x1033cb98u)
@@ -76596,9 +76410,9 @@ extern unsigned char s_10337de4[];
 extern unsigned char s_10337dec[];
 #define g_10337dec ((struct x_menu_conf1 **)s_10337dec)
 extern unsigned char s_10337df4[];
-#define g_10337df4 ((struct o_n8861 **)s_10337df4)
+#define g_10337df4 ((struct o_n8919 **)s_10337df4)
 extern unsigned char s_10337df8[];
-#define g_10337df8 ((struct o_n8861 **)s_10337df8)
+#define g_10337df8 ((struct o_n8919 **)s_10337df8)
 extern unsigned char s_10337e04[];
 #define g_10337e04 ((uint8_t *)s_10337e04)
 extern unsigned char s_10337e4c[];
@@ -76625,10 +76439,6 @@ extern unsigned char s_103383d8[];
 #define g_103383d8 (*(struct o_103383d8 *)s_103383d8)
 extern unsigned char s_1033845b[];
 #define g_1033845b (*(struct o_1033845b *)s_1033845b)
-extern unsigned char s_103384bc[];
-#define g_103384bc (*(float *)s_103384bc)
-extern unsigned char s_103384c0[];
-#define g_103384c0 (*(float *)s_103384c0)
 extern unsigned char s_103385c4[];
 #define g_103385c4 (*(struct o_103385c4 *)s_103385c4)
 extern unsigned char s_1033976c[];
@@ -76651,6 +76461,8 @@ extern unsigned char s_1033bf74[];
 #define g_1033bf74 (*(float *)s_1033bf74)
 extern unsigned char s_1033c060[];
 #define g_1033c060 (*(struct o_1033c060 *)s_1033c060)
+extern unsigned char s_1033c204[];
+#define g_1033c204 ((uint32_t *)s_1033c204)
 extern unsigned char s_1033cd90[];
 #define g_1033cd90 (*(double *)s_1033cd90)
 extern unsigned char s_1033ce38[];
@@ -76964,7 +76776,7 @@ extern unsigned char s_1034f6bc[];
 extern unsigned char s_1034f7b0[];
 #define g_1034f7b0 (*(struct o_1034f7b0 *)s_1034f7b0)
 extern unsigned char s_1034f7b4[];
-#define g_1034f7b4 (*(uint16_t *)s_1034f7b4)
+#define g_1034f7b4 (*(struct o_1034f7b4 *)s_1034f7b4)
 extern unsigned char s_1034f7e0[];
 #define g_1034f7e0 (*(struct o_1034f7e0 *)s_1034f7e0)
 extern unsigned char s_1034f7fc[];
@@ -77625,18 +77437,6 @@ extern unsigned char s_103784f8[];
 #define g_103784f8 (*(struct o_103784f8 *)s_103784f8)
 extern unsigned char s_103785ec[];
 #define g_103785ec (*(struct o_103785ec *)s_103785ec)
-extern unsigned char s_10378618[];
-#define g_10378618 (*(struct o_10378618 *)s_10378618)
-extern unsigned char s_10378644[];
-#define g_10378644 (*(struct o_10378644 *)s_10378644)
-extern unsigned char s_10378670[];
-#define g_10378670 (*(struct o_10378670 *)s_10378670)
-extern unsigned char s_1037869c[];
-#define g_1037869c (*(struct o_1037869c *)s_1037869c)
-extern unsigned char s_103786c8[];
-#define g_103786c8 (*(struct o_103786c8 *)s_103786c8)
-extern unsigned char s_103786d0[];
-#define g_103786d0 (*(struct o_103786d0 *)s_103786d0)
 extern unsigned char s_103788b0[];
 #define g_103788b0 (*(struct o_103788b0 *)s_103788b0)
 extern unsigned char s_10378a90[];
@@ -77649,16 +77449,10 @@ extern unsigned char s_10379030[];
 #define g_10379030 (*(struct o_10379030 *)s_10379030)
 extern unsigned char s_10379238[];
 #define g_10379238 (*(struct o_10379238 *)s_10379238)
-extern unsigned char s_10379240[];
-#define g_10379240 (*(struct o_10379240 *)s_10379240)
 extern unsigned char s_10379448[];
 #define g_10379448 (*(struct o_10379448 *)s_10379448)
-extern unsigned char s_10379450[];
-#define g_10379450 (*(struct o_10379450 *)s_10379450)
 extern unsigned char s_10379658[];
 #define g_10379658 (*(struct o_10379658 *)s_10379658)
-extern unsigned char s_10379660[];
-#define g_10379660 (*(struct o_10379660 *)s_10379660)
 extern unsigned char s_1037994c[];
 #define g_1037994c (*(struct o_1037994c *)s_1037994c)
 extern unsigned char s_10379970[];
@@ -77795,6 +77589,12 @@ extern unsigned char s_1037cdf4[];
 #define g_1037cdf4 (*(struct o_1037cdf4 *)s_1037cdf4)
 extern unsigned char s_1037ce40[];
 #define g_1037ce40 (*(struct o_1037ce40 *)s_1037ce40)
+extern unsigned char s_1037ce4c[];
+#define g_1037ce4c (*(struct o_1037ce4c *)s_1037ce4c)
+extern unsigned char s_1037ce54[];
+#define g_1037ce54 (*(struct o_1037ce54 *)s_1037ce54)
+extern unsigned char s_1037ce68[];
+#define g_1037ce68 (*(struct o_1037ce68 *)s_1037ce68)
 extern unsigned char s_1037ce90[];
 #define g_1037ce90 ((uint32_t *)s_1037ce90)
 extern unsigned char s_1037d378[];
@@ -77870,7 +77670,7 @@ extern unsigned char s_10385274[];
 extern unsigned char s_1038528e[];
 #define g_1038528e (*(struct o_1038528e *)s_1038528e)
 extern unsigned char s_103852ac[];
-#define g_103852ac (*(struct o_102022b0_v13 **)s_103852ac)
+#define g_103852ac (*(struct o_102022b0_v14 **)s_103852ac)
 extern unsigned char s_10385387[];
 #define g_10385387 (*(struct o_10385387 *)s_10385387)
 extern unsigned char s_10385414[];
@@ -77882,7 +77682,7 @@ extern unsigned char s_10385528[];
 extern unsigned char s_10385530[];
 #define g_10385530 ((uint8_t *)s_10385530)
 extern unsigned char s_103858a8[];
-#define g_103858a8 ((uintptr_t **)s_103858a8)
+#define g_103858a8 ((struct o_n9001 **)s_103858a8)
 extern unsigned char s_10385970[];
 #define g_10385970 ((uint8_t *)s_10385970)
 extern unsigned char s_10385a04[];
@@ -77900,7 +77700,7 @@ extern unsigned char s_10385ea0[];
 extern unsigned char s_10385eb0[];
 #define g_10385eb0 (*(struct o_10385eb0 *)s_10385eb0)
 extern unsigned char s_10385ecc[];
-#define g_10385ecc (*(uint32_t *)s_10385ecc)
+#define g_10385ecc (*(uintptr_t *)s_10385ecc)
 extern unsigned char s_10385f14[];
 #define g_10385f14 (*(uintptr_t *)s_10385f14)
 extern unsigned char s_103860c0[];
@@ -77914,7 +77714,7 @@ extern unsigned char s_103860e0[];
 extern unsigned char s_103860e4[];
 #define g_103860e4 (*(struct o_10024410_9 **)s_103860e4)
 extern unsigned char s_103860fc[];
-#define g_103860fc ((uintptr_t *)s_103860fc)
+#define g_103860fc ((struct o_10017c20_13 **)s_103860fc)
 extern unsigned char s_103865e0[];
 #define g_103865e0 (*(struct o_103865e0 *)s_103865e0)
 extern unsigned char s_103869c4[];
@@ -78227,8 +78027,6 @@ extern unsigned char s_103b4520[];
 #define g_103b4520 (*(struct o_103b4520 *)s_103b4520)
 extern unsigned char s_103b4548[];
 #define g_103b4548 (*(struct o_103b4548 *)s_103b4548)
-extern unsigned char s_103b464c[];
-#define g_103b464c (*(struct o_103b464c *)s_103b464c)
 extern unsigned char s_103b4674[];
 #define g_103b4674 (*(struct o_103b4674 *)s_103b4674)
 extern unsigned char s_103b467c[];
@@ -78267,14 +78065,6 @@ extern unsigned char s_103b7ed8[];
 #define g_103b7ed8 (*(struct o_103b7ed8 *)s_103b7ed8)
 extern unsigned char s_103b7f58[];
 #define g_103b7f58 (*(struct o_103b7f58 *)s_103b7f58)
-extern unsigned char s_103b7f88[];
-#define g_103b7f88 (*(struct o_103b7f88 *)s_103b7f88)
-extern unsigned char s_103b7fb8[];
-#define g_103b7fb8 (*(struct o_103b7fb8 *)s_103b7fb8)
-extern unsigned char s_103b7ff0[];
-#define g_103b7ff0 (*(struct o_103b7ff0 *)s_103b7ff0)
-extern unsigned char s_103b8028[];
-#define g_103b8028 (*(struct o_103b8028 *)s_103b8028)
 extern unsigned char s_103b8060[];
 #define g_103b8060 (*(struct o_103b8060 *)s_103b8060)
 extern unsigned char s_103b8084[];
@@ -78379,36 +78169,6 @@ extern unsigned char s_103ba110[];
 #define g_103ba110 (*(struct o_103ba110 *)s_103ba110)
 extern unsigned char s_103ba128[];
 #define g_103ba128 (*(struct o_103ba128 *)s_103ba128)
-extern unsigned char s_103ba280[];
-#define g_103ba280 (*(struct o_103ba280 *)s_103ba280)
-extern unsigned char s_103ba2e0[];
-#define g_103ba2e0 (*(struct o_103ba2e0 *)s_103ba2e0)
-extern unsigned char s_103ba2f8[];
-#define g_103ba2f8 (*(struct o_103ba2f8 *)s_103ba2f8)
-extern unsigned char s_103ba314[];
-#define g_103ba314 (*(struct o_103ba314 *)s_103ba314)
-extern unsigned char s_103ba32c[];
-#define g_103ba32c (*(struct o_103ba32c *)s_103ba32c)
-extern unsigned char s_103ba348[];
-#define g_103ba348 (*(struct o_103ba348 *)s_103ba348)
-extern unsigned char s_103ba368[];
-#define g_103ba368 (*(struct o_103ba368 *)s_103ba368)
-extern unsigned char s_103ba380[];
-#define g_103ba380 (*(struct o_103ba380 *)s_103ba380)
-extern unsigned char s_103ba39c[];
-#define g_103ba39c (*(struct o_103ba39c *)s_103ba39c)
-extern unsigned char s_103ba3b4[];
-#define g_103ba3b4 (*(struct o_103ba3b4 *)s_103ba3b4)
-extern unsigned char s_103ba3cc[];
-#define g_103ba3cc (*(struct o_103ba3cc *)s_103ba3cc)
-extern unsigned char s_103ba3e8[];
-#define g_103ba3e8 (*(struct o_103ba3e8 *)s_103ba3e8)
-extern unsigned char s_103ba404[];
-#define g_103ba404 (*(struct o_103ba404 *)s_103ba404)
-extern unsigned char s_103ba424[];
-#define g_103ba424 (*(struct o_103ba424 *)s_103ba424)
-extern unsigned char s_103ba43c[];
-#define g_103ba43c (*(struct o_103ba43c *)s_103ba43c)
 extern unsigned char s_103ba458[];
 #define g_103ba458 (*(struct o_103ba458 *)s_103ba458)
 extern unsigned char s_103ba45c[];
@@ -78475,12 +78235,6 @@ extern unsigned char s_103bb0a4[];
 #define g_103bb0a4 (*(struct o_103bb0a4 *)s_103bb0a4)
 extern unsigned char s_103bb0c8[];
 #define g_103bb0c8 (*(uint8_t *)s_103bb0c8)
-extern unsigned char s_103bb1a8[];
-#define g_103bb1a8 (*(struct o_103bb1a8 *)s_103bb1a8)
-extern unsigned char s_103bb1d4[];
-#define g_103bb1d4 (*(struct o_103bb1d4 *)s_103bb1d4)
-extern unsigned char s_103bb1f8[];
-#define g_103bb1f8 (*(struct o_103bb1f8 *)s_103bb1f8)
 extern unsigned char s_103bb218[];
 #define g_103bb218 (*(struct o_103bb218 *)s_103bb218)
 extern unsigned char s_103bb254[];
@@ -78637,20 +78391,6 @@ extern unsigned char s_103bc100[];
 #define g_103bc100 (*(struct o_103bc100 *)s_103bc100)
 extern unsigned char s_103bc118[];
 #define g_103bc118 (*(struct o_103bc118 *)s_103bc118)
-extern unsigned char s_103bc174[];
-#define g_103bc174 (*(uintptr_t *)s_103bc174)
-extern unsigned char s_103bc1a4[];
-#define g_103bc1a4 (*(struct o_103bc1a4 *)s_103bc1a4)
-extern unsigned char s_103bc1d8[];
-#define g_103bc1d8 (*(struct o_103bc1d8 *)s_103bc1d8)
-extern unsigned char s_103bc238[];
-#define g_103bc238 (*(struct o_103bc238 *)s_103bc238)
-extern unsigned char s_103bc26c[];
-#define g_103bc26c (*(struct o_103bc26c *)s_103bc26c)
-extern unsigned char s_103bc2a4[];
-#define g_103bc2a4 (*(struct o_103bc2a4 *)s_103bc2a4)
-extern unsigned char s_103bc2d8[];
-#define g_103bc2d8 (*(struct o_103bc2d8 *)s_103bc2d8)
 extern unsigned char s_103bc310[];
 #define g_103bc310 (*(struct o_103bc310 *)s_103bc310)
 extern unsigned char s_103bc33c[];
@@ -78659,20 +78399,6 @@ extern unsigned char s_103bc368[];
 #define g_103bc368 (*(struct o_103bc368 *)s_103bc368)
 extern unsigned char s_103bc390[];
 #define g_103bc390 (*(struct o_103bc390 *)s_103bc390)
-extern unsigned char s_103bc414[];
-#define g_103bc414 (*(struct o_103bc414 *)s_103bc414)
-extern unsigned char s_103bc440[];
-#define g_103bc440 (*(struct o_103bc440 *)s_103bc440)
-extern unsigned char s_103bc478[];
-#define g_103bc478 (*(struct o_103bc478 *)s_103bc478)
-extern unsigned char s_103bc4ac[];
-#define g_103bc4ac (*(struct o_103bc4ac *)s_103bc4ac)
-extern unsigned char s_103bc4dc[];
-#define g_103bc4dc (*(struct o_103bc4dc *)s_103bc4dc)
-extern unsigned char s_103bc514[];
-#define g_103bc514 (*(struct o_103bc514 *)s_103bc514)
-extern unsigned char s_103bc554[];
-#define g_103bc554 (*(struct o_103bc554 *)s_103bc554)
 extern unsigned char s_103bc66c[];
 #define g_103bc66c (*(struct o_103bc66c *)s_103bc66c)
 extern unsigned char s_103bc69c[];
@@ -78733,8 +78459,6 @@ extern unsigned char s_103bd510[];
 #define g_103bd510 (*(struct o_103bd510 *)s_103bd510)
 extern unsigned char s_103bd530[];
 #define g_103bd530 (*(struct o_103bd530 *)s_103bd530)
-extern unsigned char s_103bd5d4[];
-#define g_103bd5d4 (*(struct o_103bd5d4 *)s_103bd5d4)
 extern unsigned char s_103bd604[];
 #define g_103bd604 (*(struct o_103bd604 *)s_103bd604)
 extern unsigned char s_103bd640[];
@@ -78909,6 +78633,8 @@ extern unsigned char s_103be7a8[];
 #define g_103be7a8 (*(struct o_103be7a8 *)s_103be7a8)
 extern unsigned char s_103be8c0[];
 #define g_103be8c0 (*(struct o_103be8c0 *)s_103be8c0)
+extern unsigned char s_103be8e8[];
+#define g_103be8e8 (*(struct o_103be8e8 *)s_103be8e8)
 extern unsigned char s_103be980[];
 #define g_103be980 (*(struct o_103be980 *)s_103be980)
 extern unsigned char s_103be9b4[];
@@ -79031,8 +78757,6 @@ extern unsigned char s_103bfd28[];
 #define g_103bfd28 (*(struct o_103bfd28 *)s_103bfd28)
 extern unsigned char s_103bfd54[];
 #define g_103bfd54 (*(struct o_103bfd54 *)s_103bfd54)
-extern unsigned char s_103bfd7c[];
-#define g_103bfd7c (*(uint32_t *)s_103bfd7c)
 extern unsigned char s_103bfd80[];
 #define g_103bfd80 (*(struct o_103bfd80 *)s_103bfd80)
 extern unsigned char s_103bfd88[];
@@ -79083,10 +78807,6 @@ extern unsigned char s_103c7b70[];
 #define g_103c7b70 ((uint8_t *)s_103c7b70)
 extern unsigned char s_103c7b80[];
 #define g_103c7b80 (*(struct o_103c7b80 *)s_103c7b80)
-extern unsigned char s_103c7e90[];
-#define g_103c7e90 (*(uintptr_t *)s_103c7e90)
-extern unsigned char s_103c7f78[];
-#define g_103c7f78 (*(uintptr_t *)s_103c7f78)
 extern unsigned char s_103c807c[];
 #define g_103c807c (*(uintptr_t *)s_103c807c)
 extern unsigned char s_103c80b0[];
@@ -79107,10 +78827,6 @@ extern unsigned char s_103c857c[];
 #define g_103c857c (*(struct o_103c857c *)s_103c857c)
 extern unsigned char s_103c85b0[];
 #define g_103c85b0 (*(struct o_103c85b0 *)s_103c85b0)
-extern unsigned char s_103c8664[];
-#define g_103c8664 (*(uintptr_t *)s_103c8664)
-extern unsigned char s_103c8674[];
-#define g_103c8674 (*(uintptr_t *)s_103c8674)
 extern unsigned char s_103c8904[];
 #define g_103c8904 (*(uintptr_t *)s_103c8904)
 extern unsigned char s_103c8920[];
@@ -79324,7 +79040,7 @@ extern unsigned char s_103cffc0[];
 extern unsigned char s_103cffe0[];
 #define g_103cffe0 (*(struct o_103cffe0 *)s_103cffe0)
 extern unsigned char s_103d0030[];
-#define g_103d0030 (*(struct o_n9258 **)s_103d0030)
+#define g_103d0030 (*(struct o_n9309 **)s_103d0030)
 extern unsigned char s_103d003a[];
 #define g_103d003a ((uint16_t *)s_103d003a)
 extern unsigned char s_103d023c[];
@@ -79362,7 +79078,7 @@ extern unsigned char s_103d0980[];
 extern unsigned char s_103d09b8[];
 #define g_103d09b8 (*(struct o_103d09b8 *)s_103d09b8)
 extern unsigned char s_103d29d8[];
-#define g_103d29d8 (*(struct o_n7240 **)s_103d29d8)
+#define g_103d29d8 (*(struct o_n7258 **)s_103d29d8)
 extern unsigned char s_103d29e0[];
 #define g_103d29e0 ((uintptr_t *)s_103d29e0)
 extern unsigned char s_103d29e4[];
@@ -79442,11 +79158,11 @@ extern unsigned char s_103d3c8c[];
 extern unsigned char s_103d3cb8[];
 #define g_103d3cb8 (*(uintptr_t *)s_103d3cb8)
 extern unsigned char s_103d3cbc[];
-#define g_103d3cbc (*(struct o_10002f20_v38 **)s_103d3cbc)
+#define g_103d3cbc (*(struct o_10002f20_v39 **)s_103d3cbc)
 extern unsigned char s_103d3cc0[];
 #define g_103d3cc0 (*(struct o_103d3cc0 *)s_103d3cc0)
 extern unsigned char s_10455af8[];
-#define g_10455af8 (*(struct o_n8277 **)s_10455af8)
+#define g_10455af8 (*(struct o_n8336 **)s_10455af8)
 extern unsigned char s_10455afc[];
 #define g_10455afc (*(uintptr_t *)s_10455afc)
 extern unsigned char s_10455b04[];
@@ -79542,7 +79258,7 @@ extern unsigned char s_1045676c[];
 extern unsigned char s_10456770[];
 #define g_10456770 (*(struct o_1000f5a0_v229 **)s_10456770)
 extern unsigned char s_10456790[];
-#define g_10456790 (*(uintptr_t **)s_10456790)
+#define g_10456790 (*(struct o_10042660_0 **)s_10456790)
 extern unsigned char s_10456794[];
 #define g_10456794 (*(uintptr_t **)s_10456794)
 extern unsigned char s_10456798[];
@@ -79552,7 +79268,7 @@ extern unsigned char s_1045689c[];
 extern unsigned char s_104568a0[];
 #define g_104568a0 (*(uintptr_t **)s_104568a0)
 extern unsigned char s_104568e8[];
-#define g_104568e8 (*(uintptr_t **)s_104568e8)
+#define g_104568e8 (*(struct o_10042660_0 **)s_104568e8)
 extern unsigned char s_104568ec[];
 #define g_104568ec (*(uintptr_t **)s_104568ec)
 extern unsigned char s_104568f0[];
@@ -79614,7 +79330,7 @@ extern unsigned char s_104569fc[];
 extern unsigned char s_10456a28[];
 #define g_10456a28 (*(uintptr_t *)s_10456a28)
 extern unsigned char s_10456a2c[];
-#define g_10456a2c (*(struct o_n8541 **)s_10456a2c)
+#define g_10456a2c (*(struct o_n8589 **)s_10456a2c)
 extern unsigned char s_10456a34[];
 #define g_10456a34 (*(uint32_t *)s_10456a34)
 extern unsigned char s_10456a3c[];
@@ -79816,23 +79532,23 @@ extern unsigned char s_10456fac[];
 extern unsigned char s_104570b4[];
 #define g_104570b4 (*(uintptr_t *)s_104570b4)
 extern unsigned char s_104570b8[];
-#define g_104570b8 (*(struct o_n8319 **)s_104570b8)
+#define g_104570b8 (*(struct o_n8376 **)s_104570b8)
 extern unsigned char s_104570bc[];
 #define g_104570bc (*(uintptr_t *)s_104570bc)
 extern unsigned char s_104570c0[];
-#define g_104570c0 (*(struct o_n8319 **)s_104570c0)
+#define g_104570c0 (*(struct o_n8376 **)s_104570c0)
 extern unsigned char s_104570c4[];
 #define g_104570c4 (*(uintptr_t *)s_104570c4)
 extern unsigned char s_104570c8[];
-#define g_104570c8 (*(struct o_n8319 **)s_104570c8)
+#define g_104570c8 (*(struct o_n8376 **)s_104570c8)
 extern unsigned char s_104570cc[];
 #define g_104570cc (*(uintptr_t *)s_104570cc)
 extern unsigned char s_104570d0[];
-#define g_104570d0 (*(struct o_n8319 **)s_104570d0)
+#define g_104570d0 (*(struct o_n8376 **)s_104570d0)
 extern unsigned char s_104570d4[];
 #define g_104570d4 (*(uintptr_t *)s_104570d4)
 extern unsigned char s_104570d8[];
-#define g_104570d8 (*(struct o_n8319 **)s_104570d8)
+#define g_104570d8 (*(struct o_n8376 **)s_104570d8)
 extern unsigned char s_104570dc[];
 #define g_104570dc (*(uint32_t *)s_104570dc)
 extern unsigned char s_104570e0[];
@@ -79850,7 +79566,7 @@ extern unsigned char s_10457158[];
 extern unsigned char s_104574b8[];
 #define g_104574b8 (*(struct o_104574b8 *)s_104574b8)
 extern unsigned char s_10457540[];
-#define g_10457540 (*(struct o_n8320 **)s_10457540)
+#define g_10457540 (*(struct o_n8377 **)s_10457540)
 extern unsigned char s_10457548[];
 #define g_10457548 (*(uint32_t *)s_10457548)
 extern unsigned char s_10457554[];
@@ -79874,7 +79590,7 @@ extern unsigned char s_1045b81c[];
 extern unsigned char s_1045b820[];
 #define g_1045b820 (*(struct o_1045b820 *)s_1045b820)
 extern unsigned char s_1045ec20[];
-#define g_1045ec20 (*(struct o_n8332 **)s_1045ec20)
+#define g_1045ec20 (*(struct o_n8390 **)s_1045ec20)
 extern unsigned char s_1045f030[];
 #define g_1045f030 (*(struct o_1045f030 *)s_1045f030)
 extern unsigned char s_10462430[];
@@ -79976,7 +79692,7 @@ extern unsigned char s_1047b96c[];
 extern unsigned char s_1047b970[];
 #define g_1047b970 (*(uintptr_t *)s_1047b970)
 extern unsigned char s_1047b978[];
-#define g_1047b978 (*(struct o_n8342 **)s_1047b978)
+#define g_1047b978 (*(struct o_n8399 **)s_1047b978)
 extern unsigned char s_1047bb88[];
 #define g_1047bb88 (*(struct o_10044490_v41 **)s_1047bb88)
 extern unsigned char s_1047bb90[];
@@ -79984,11 +79700,11 @@ extern unsigned char s_1047bb90[];
 extern unsigned char s_1047bba0[];
 #define g_1047bba0 (*(struct o_10044490_v2 **)s_1047bba0)
 extern unsigned char s_1047bba4[];
-#define g_1047bba4 (*(struct o_10044490_v2 **)s_1047bba4)
+#define g_1047bba4 (*(struct o_10044490_v10 **)s_1047bba4)
 extern unsigned char s_1047bba8[];
 #define g_1047bba8 (*(struct o_10044490_v2 **)s_1047bba8)
 extern unsigned char s_1047bbac[];
-#define g_1047bbac (*(struct o_10044490_v2 **)s_1047bbac)
+#define g_1047bbac (*(struct o_10044490_v10 **)s_1047bbac)
 extern unsigned char s_1047bbb0[];
 #define g_1047bbb0 (*(struct o_10044490_v33 **)s_1047bbb0)
 extern unsigned char s_1047bbb4[];
@@ -80062,15 +79778,15 @@ extern unsigned char s_1047bfec[];
 extern unsigned char s_1047bff0[];
 #define g_1047bff0 (*(uint8_t *)s_1047bff0)
 extern unsigned char s_1047bff4[];
-#define g_1047bff4 (*(struct o_1006b3b0_v39 **)s_1047bff4)
+#define g_1047bff4 (*(struct o_1006b3b0_v41 **)s_1047bff4)
 extern unsigned char s_1047bff8[];
-#define g_1047bff8 (*(struct o_1006b3b0_v59 **)s_1047bff8)
+#define g_1047bff8 (*(struct o_1006b3b0_v62 **)s_1047bff8)
 extern unsigned char s_1047c000[];
 #define g_1047c000 (*(struct o_10001cc0_1 ***)s_1047c000)
 extern unsigned char s_1047c004[];
-#define g_1047c004 (*(struct o_1006b3b0_v30 **)s_1047c004)
+#define g_1047c004 (*(struct o_1006b3b0_v32 **)s_1047c004)
 extern unsigned char s_1047c008[];
-#define g_1047c008 (*(struct o_1006b3b0_v3 **)s_1047c008)
+#define g_1047c008 (*(struct o_1006b3b0_v4 **)s_1047c008)
 extern unsigned char s_1047c110[];
 #define g_1047c110 (*(struct o_1047c110 *)s_1047c110)
 extern unsigned char s_1047c114[];
@@ -80619,6 +80335,8 @@ extern unsigned char s_1047cf7c[];
 #define g_1047cf7c (*(uintptr_t *)s_1047cf7c)
 extern unsigned char s_1047cf80[];
 #define g_1047cf80 ((struct o_1002d680_1 **)s_1047cf80)
+extern unsigned char s_1047cf84[];
+#define g_1047cf84 (*(uintptr_t *)s_1047cf84)
 extern unsigned char s_1047d104[];
 #define g_1047d104 (*(uintptr_t *)s_1047d104)
 extern unsigned char s_1047d108[];
@@ -80636,13 +80354,13 @@ extern unsigned char s_1047d110[];
 extern unsigned char s_1047d114[];
 #define g_1047d114 (*(uintptr_t *)s_1047d114)
 extern unsigned char s_1047d118[];
-#define g_1047d118 (*(struct o_1002d680_1 **)s_1047d118)
+#define g_1047d118 (*(uintptr_t **)s_1047d118)
 extern unsigned char s_1047d11c[];
 #define g_1047d11c (*(uintptr_t *)s_1047d11c)
 extern unsigned char s_1047d120[];
-#define g_1047d120 (*(struct o_1002d680_1 **)s_1047d120)
+#define g_1047d120 (*(struct o_10042660_0 **)s_1047d120)
 extern unsigned char s_1047d124[];
-#define g_1047d124 (*(struct o_n7080 ***)s_1047d124)
+#define g_1047d124 (*(struct o_n7092 ***)s_1047d124)
 extern unsigned char s_1047d128[];
 #define g_1047d128 (*(uintptr_t *)s_1047d128)
 extern unsigned char s_1047d12c[];
@@ -80756,19 +80474,19 @@ extern unsigned char s_1047fe88[];
 extern unsigned char s_1047fe8c[];
 #define g_1047fe8c (*(struct o_1047fe8c *)s_1047fe8c)
 extern unsigned char s_1047fe90[];
-#define g_1047fe90 (*(uint32_t *)s_1047fe90)
+#define g_1047fe90 (*(uintptr_t *)s_1047fe90)
 extern unsigned char s_1047fe94[];
 #define g_1047fe94 (*(struct o_1047fe94 *)s_1047fe94)
 extern unsigned char s_1047fe98[];
-#define g_1047fe98 (*(uint32_t *)s_1047fe98)
+#define g_1047fe98 (*(uintptr_t *)s_1047fe98)
 extern unsigned char s_1047fe9c[];
-#define g_1047fe9c (*(uint32_t *)s_1047fe9c)
+#define g_1047fe9c (*(uintptr_t *)s_1047fe9c)
 extern unsigned char s_1047fea0[];
-#define g_1047fea0 (*(uint32_t *)s_1047fea0)
+#define g_1047fea0 (*(uintptr_t *)s_1047fea0)
 extern unsigned char s_1047fea4[];
 #define g_1047fea4 (*(uint32_t *)s_1047fea4)
 extern unsigned char s_1047fea8[];
-#define g_1047fea8 (*(uint32_t *)s_1047fea8)
+#define g_1047fea8 (*(uintptr_t *)s_1047fea8)
 extern unsigned char s_1047feac[];
 #define g_1047feac (*(uintptr_t *)s_1047feac)
 extern unsigned char s_1047feb0[];
@@ -80882,7 +80600,7 @@ extern unsigned char s_10480af0[];
 extern unsigned char s_10480b30[];
 #define g_10480b30 (*(struct o_10480b30 *)s_10480b30)
 extern unsigned char s_10481af0[];
-#define g_10481af0 ((struct o_101339f0_v6 **)s_10481af0)
+#define g_10481af0 ((struct o_10118f30_v6 **)s_10481af0)
 extern unsigned char s_10482ef0[];
 #define g_10482ef0 (*(uintptr_t *)s_10482ef0)
 extern unsigned char s_10482ef8[];
@@ -80895,8 +80613,6 @@ extern unsigned char s_10482f1f[];
 #define g_10482f1f (*(uint8_t *)s_10482f1f)
 extern unsigned char s_10482f20[];
 #define g_10482f20 (*(uint32_t *)s_10482f20)
-extern unsigned char s_10482f30[];
-#define g_10482f30 (*(struct o_10482f30 *)s_10482f30)
 extern unsigned char s_10482f34[];
 #define g_10482f34 (*(uint32_t *)s_10482f34)
 extern unsigned char s_10482f38[];
@@ -80945,8 +80661,6 @@ extern unsigned char s_10485584[];
 #define g_10485584 (*(uint32_t *)s_10485584)
 extern unsigned char s_10485588[];
 #define g_10485588 (*(uint32_t *)s_10485588)
-extern unsigned char s_104855aa[];
-#define g_104855aa (*(uint16_t *)s_104855aa)
 extern unsigned char s_10485678[];
 #define g_10485678 (*(struct o_10485678 *)s_10485678)
 extern unsigned char s_10485684[];
@@ -81070,7 +80784,7 @@ extern unsigned char s_10487f0c[];
 extern unsigned char s_10487f10[];
 #define g_10487f10 (*(uint32_t *)s_10487f10)
 extern unsigned char s_10487f14[];
-#define g_10487f14 (*(struct o_n8476 **)s_10487f14)
+#define g_10487f14 (*(struct o_n8527 **)s_10487f14)
 extern unsigned char s_10487f18[];
 #define g_10487f18 (*(uint8_t *)s_10487f18)
 extern unsigned char s_10487f58[];
@@ -81170,7 +80884,7 @@ extern unsigned char s_104898f8[];
 extern unsigned char s_104898fc[];
 #define g_104898fc (*(uint32_t *)s_104898fc)
 extern unsigned char s_10489904[];
-#define g_10489904 (*(struct o_n8492 **)s_10489904)
+#define g_10489904 (*(struct o_n8542 **)s_10489904)
 extern unsigned char s_10489908[];
 #define g_10489908 (*(struct o_10003710_t3 **)s_10489908)
 extern unsigned char s_10489930[];
@@ -81234,11 +80948,7 @@ extern unsigned char s_10492e10[];
 extern unsigned char s_10492e18[];
 #define g_10492e18 (*(struct o_10492e18 *)s_10492e18)
 extern unsigned char s_104adde0[];
-#define g_104adde0 (*(uint32_t *)s_104adde0)
-extern unsigned char s_104adde4[];
-#define g_104adde4 (*(struct o_104adde4 *)s_104adde4)
-extern unsigned char s_104ae334[];
-#define g_104ae334 (*(struct o_104ae334 *)s_104ae334)
+#define g_104adde0 (*(struct o_104adde0 *)s_104adde0)
 extern unsigned char s_104ae8ac[];
 #define g_104ae8ac (*(uintptr_t *)s_104ae8ac)
 extern unsigned char s_104ae8b0[];
@@ -81284,7 +80994,7 @@ extern unsigned char s_104ca648[];
 extern unsigned char s_104df770[];
 #define g_104df770 (*(uintptr_t *)s_104df770)
 extern unsigned char s_104df774[];
-#define g_104df774 (*(struct o_n8540 **)s_104df774)
+#define g_104df774 (*(struct o_n8588 **)s_104df774)
 extern unsigned char s_104df8a8[];
 #define g_104df8a8 (*(struct o_104df8a8 *)s_104df8a8)
 extern unsigned char s_104df908[];
@@ -81306,7 +81016,7 @@ extern unsigned char s_104dfd98[];
 extern unsigned char s_104dfda0[];
 #define g_104dfda0 (*(struct o_104dfda0 *)s_104dfda0)
 extern unsigned char s_104e0af0[];
-#define g_104e0af0 (*(struct o_n8556 **)s_104e0af0)
+#define g_104e0af0 (*(struct o_n8604 **)s_104e0af0)
 extern unsigned char s_104e0af4[];
 #define g_104e0af4 (*(uintptr_t *)s_104e0af4)
 extern unsigned char s_104e0af8[];
@@ -81320,7 +81030,7 @@ extern unsigned char s_104e0b08[];
 extern unsigned char s_104e1708[];
 #define g_104e1708 (*(uintptr_t *)s_104e1708)
 extern unsigned char s_104e170c[];
-#define g_104e170c (*(struct o_n8596 **)s_104e170c)
+#define g_104e170c (*(struct o_n8644 **)s_104e170c)
 extern unsigned char s_104e1710[];
 #define g_104e1710 (*(uintptr_t *)s_104e1710)
 extern unsigned char s_104e1714[];
@@ -81348,7 +81058,7 @@ extern unsigned char s_105781a8[];
 extern unsigned char s_105781ac[];
 #define g_105781ac (*(uintptr_t *)s_105781ac)
 extern unsigned char s_105781b4[];
-#define g_105781b4 (*(struct o_n8626 **)s_105781b4)
+#define g_105781b4 (*(struct o_n8677 **)s_105781b4)
 extern unsigned char s_105781b8[];
 #define g_105781b8 (*(uintptr_t *)s_105781b8)
 extern unsigned char s_105781bc[];
@@ -81360,7 +81070,7 @@ extern unsigned char s_105781c8[];
 extern unsigned char s_105781cc[];
 #define g_105781cc (*(uintptr_t *)s_105781cc)
 extern unsigned char s_105781d0[];
-#define g_105781d0 (*(struct o_n8636 **)s_105781d0)
+#define g_105781d0 (*(struct o_n8687 **)s_105781d0)
 extern unsigned char s_105781f0[];
 #define g_105781f0 (*(struct o_10139a20_v3 **)s_105781f0)
 extern unsigned char s_105781f4[];
@@ -81470,17 +81180,15 @@ extern unsigned char s_1057844c[];
 extern unsigned char s_10578454[];
 #define g_10578454 (*(uintptr_t *)s_10578454)
 extern unsigned char s_1057845c[];
-#define g_1057845c (*(struct o_1014de70_0 **)s_1057845c)
+#define g_1057845c (*(uintptr_t *)s_1057845c)
 extern unsigned char s_10578478[];
-#define g_10578478 (*(struct o_n8930 **)s_10578478)
+#define g_10578478 (*(uintptr_t *)s_10578478)
 extern unsigned char s_1057847c[];
 #define g_1057847c (*(uintptr_t *)s_1057847c)
 extern unsigned char s_10578484[];
 #define g_10578484 (*(uintptr_t *)s_10578484)
-extern unsigned char s_10578488[];
-#define g_10578488 (*(uintptr_t *)s_10578488)
 extern unsigned char s_10578490[];
-#define g_10578490 (*(struct o_n8673 **)s_10578490)
+#define g_10578490 (*(struct o_n8724 **)s_10578490)
 extern unsigned char s_10578498[];
 #define g_10578498 (*(struct o_10578498 *)s_10578498)
 extern unsigned char s_105784a8[];
@@ -81570,7 +81278,7 @@ extern unsigned char s_10621924[];
 extern unsigned char s_10621928[];
 #define g_10621928 (*(uint32_t *)s_10621928)
 extern unsigned char s_10621938[];
-#define g_10621938 (*(struct o_101622a0_v2 **)s_10621938)
+#define g_10621938 (*(struct o_101622a0_v3 **)s_10621938)
 extern unsigned char s_1062193c[];
 #define g_1062193c (*(uintptr_t *)s_1062193c)
 extern unsigned char s_10621940[];
@@ -81682,7 +81390,7 @@ extern unsigned char s_10662690[];
 extern unsigned char s_1066269c[];
 #define g_1066269c (*(struct o_10192ed0_v13 **)s_1066269c)
 extern unsigned char s_106626a0[];
-#define g_106626a0 (*(struct o_n8771 **)s_106626a0)
+#define g_106626a0 (*(struct o_n8825 **)s_106626a0)
 extern unsigned char s_106626ac[];
 #define g_106626ac (*(struct o_106626ac *)s_106626ac)
 extern unsigned char s_106626c4[];
@@ -81702,19 +81410,19 @@ extern unsigned char s_10662728[];
 extern unsigned char s_1066272c[];
 #define g_1066272c (*(struct o_101aa000_6 **)s_1066272c)
 extern unsigned char s_10662730[];
-#define g_10662730 (*(struct o_n8818 **)s_10662730)
+#define g_10662730 (*(struct o_n8872 **)s_10662730)
 extern unsigned char s_10662734[];
-#define g_10662734 (*(struct o_n8819 **)s_10662734)
+#define g_10662734 (*(struct o_n8873 **)s_10662734)
 extern unsigned char s_10662738[];
-#define g_10662738 (*(struct o_n8820 **)s_10662738)
+#define g_10662738 (*(struct o_n8874 **)s_10662738)
 extern unsigned char s_1066273c[];
 #define g_1066273c (*(uintptr_t *)s_1066273c)
 extern unsigned char s_10662740[];
 #define g_10662740 (*(struct o_101aa000_6 **)s_10662740)
 extern unsigned char s_10662744[];
-#define g_10662744 (*(struct o_n8821 **)s_10662744)
+#define g_10662744 (*(struct o_n8875 **)s_10662744)
 extern unsigned char s_10662748[];
-#define g_10662748 (*(struct o_n8822 **)s_10662748)
+#define g_10662748 (*(struct o_n8876 **)s_10662748)
 extern unsigned char s_1066274c[];
 #define g_1066274c (*(struct o_101aa000_6 **)s_1066274c)
 extern unsigned char s_10662750[];
@@ -81724,27 +81432,27 @@ extern unsigned char s_10662754[];
 extern unsigned char s_10662758[];
 #define g_10662758 (*(struct o_101aa000_6 **)s_10662758)
 extern unsigned char s_1066275c[];
-#define g_1066275c (*(uint32_t ***)s_1066275c)
+#define g_1066275c (*(struct o_101a8c80_0 **)s_1066275c)
 extern unsigned char s_10662760[];
-#define g_10662760 (*(uint32_t ***)s_10662760)
+#define g_10662760 (*(struct o_101a8c80_0 **)s_10662760)
 extern unsigned char s_10662764[];
-#define g_10662764 (*(uint32_t ***)s_10662764)
+#define g_10662764 (*(struct o_101a8c80_0 **)s_10662764)
 extern unsigned char s_10662768[];
-#define g_10662768 (*(uint32_t ***)s_10662768)
+#define g_10662768 (*(struct o_101a8c80_0 **)s_10662768)
 extern unsigned char s_1066276c[];
-#define g_1066276c (*(struct o_n8823 **)s_1066276c)
+#define g_1066276c (*(struct o_n8877 **)s_1066276c)
 extern unsigned char s_10662770[];
 #define g_10662770 (*(struct o_101aa000_v358 **)s_10662770)
 extern unsigned char s_10662774[];
 #define g_10662774 (*(struct o_10196f30_v3 **)s_10662774)
 extern unsigned char s_10662778[];
-#define g_10662778 (*(struct o_n8824 **)s_10662778)
+#define g_10662778 (*(struct o_n8878 **)s_10662778)
 extern unsigned char s_1066277c[];
 #define g_1066277c (*(struct o_101aa000_6 **)s_1066277c)
 extern unsigned char s_10662780[];
 #define g_10662780 (*(struct o_101aa000_6 **)s_10662780)
 extern unsigned char s_10662784[];
-#define g_10662784 (*(struct o_n8825 **)s_10662784)
+#define g_10662784 (*(struct o_n8879 **)s_10662784)
 extern unsigned char s_1066278c[];
 #define g_1066278c (*(uintptr_t *)s_1066278c)
 extern unsigned char s_10662790[];
@@ -81922,7 +81630,7 @@ extern unsigned char s_10662d98[];
 extern unsigned char s_10662da0[];
 #define g_10662da0 (*(struct o_10118f30_0 **)s_10662da0)
 extern unsigned char s_10662da4[];
-#define g_10662da4 (*(struct o_n8670 **)s_10662da4)
+#define g_10662da4 (*(struct o_n8721 **)s_10662da4)
 extern unsigned char s_10662db0[];
 #define g_10662db0 (*(struct o_1018d640_v6 **)s_10662db0)
 extern unsigned char s_10662db4[];
@@ -81948,7 +81656,7 @@ extern unsigned char s_10662e48[];
 extern unsigned char s_10662e4c[];
 #define g_10662e4c (*(struct o_10662e4c *)s_10662e4c)
 extern unsigned char s_10662f18[];
-#define g_10662f18 (*(struct o_1002d680_1 **)s_10662f18)
+#define g_10662f18 (*(uintptr_t **)s_10662f18)
 extern unsigned char s_10662f20[];
 #define g_10662f20 (*(struct o_10662f20 *)s_10662f20)
 extern unsigned char s_10662f64[];
@@ -81976,7 +81684,7 @@ extern unsigned char s_106631cf[];
 extern unsigned char s_106631d4[];
 #define g_106631d4 (*(uintptr_t *)s_106631d4)
 extern unsigned char s_106631e8[];
-#define g_106631e8 (*(struct o_101dfc80_v27 **)s_106631e8)
+#define g_106631e8 (*(struct o_n8948 **)s_106631e8)
 extern unsigned char s_106633f0[];
 #define g_106633f0 (*(uint16_t *)s_106633f0)
 extern unsigned char s_106633f4[];
@@ -82044,7 +81752,7 @@ extern unsigned char s_1066348c[];
 extern unsigned char s_10663490[];
 #define g_10663490 (*(uintptr_t *)s_10663490)
 extern unsigned char s_10663494[];
-#define g_10663494 (*(struct o_n8435 **)s_10663494)
+#define g_10663494 (*(struct o_n8487 **)s_10663494)
 extern unsigned char s_106634b0[];
 #define g_106634b0 (*(struct o_101450c0_v17 **)s_106634b0)
 extern unsigned char s_106634b4[];
@@ -82060,7 +81768,7 @@ extern unsigned char s_10663510[];
 extern unsigned char s_10663520[];
 #define g_10663520 (*(uintptr_t *)s_10663520)
 extern unsigned char s_10663524[];
-#define g_10663524 (*(struct o_n8907 **)s_10663524)
+#define g_10663524 (*(struct o_n8967 **)s_10663524)
 extern unsigned char s_10663560[];
 #define g_10663560 (*(uint32_t *)s_10663560)
 extern unsigned char s_10663564[];
@@ -82092,7 +81800,7 @@ extern unsigned char s_10663740[];
 extern unsigned char s_10663748[];
 #define g_10663748 (*(uintptr_t *)s_10663748)
 extern unsigned char s_1066374c[];
-#define g_1066374c (*(struct o_n8916 **)s_1066374c)
+#define g_1066374c (*(struct o_n8975 **)s_1066374c)
 extern unsigned char s_10663760[];
 #define g_10663760 (*(uintptr_t *)s_10663760)
 extern unsigned char s_10663764[];
@@ -82142,7 +81850,7 @@ extern unsigned char s_10663864[];
 extern unsigned char s_10663874[];
 #define g_10663874 (*(uint32_t *)s_10663874)
 extern unsigned char s_10663884[];
-#define g_10663884 (*(struct o_n8920 **)s_10663884)
+#define g_10663884 (*(struct o_n8979 **)s_10663884)
 extern unsigned char s_10663888[];
 #define g_10663888 (*(uintptr_t *)s_10663888)
 extern unsigned char s_1066388c[];
@@ -82176,9 +81884,11 @@ extern unsigned char s_106643e8[];
 extern unsigned char s_106643fc[];
 #define g_106643fc (*(uintptr_t *)s_106643fc)
 extern unsigned char s_10664424[];
-#define g_10664424 (*(struct o_n8939 **)s_10664424)
+#define g_10664424 (*(struct o_n8997 **)s_10664424)
 extern unsigned char s_10664428[];
-#define g_10664428 (*(struct o_n8939 **)s_10664428)
+#define g_10664428 (*(struct o_n8997 **)s_10664428)
+extern unsigned char s_1066442c[];
+#define g_1066442c (*(uintptr_t *)s_1066442c)
 extern unsigned char s_10664430[];
 #define g_10664430 (*(struct o_101450c0_v17 **)s_10664430)
 extern unsigned char s_10664434[];
@@ -82194,19 +81904,19 @@ extern unsigned char s_106644d4[];
 extern unsigned char s_106644d8[];
 #define g_106644d8 (*(uintptr_t *)s_106644d8)
 extern unsigned char s_106644e4[];
-#define g_106644e4 (*(struct o_1020b330_v13 **)s_106644e4)
+#define g_106644e4 (*(struct o_1020b330_v14 **)s_106644e4)
 extern unsigned char s_10664504[];
 #define g_10664504 (*(uint32_t *)s_10664504)
 extern unsigned char s_10664508[];
 #define g_10664508 (*(uintptr_t *)s_10664508)
 extern unsigned char s_10664510[];
-#define g_10664510 (*(struct o_n8887 **)s_10664510)
+#define g_10664510 (*(struct o_n8945 **)s_10664510)
 extern unsigned char s_10664514[];
-#define g_10664514 (*(struct o_n8887 **)s_10664514)
+#define g_10664514 (*(struct o_n8945 **)s_10664514)
 extern unsigned char s_1066451c[];
 #define g_1066451c (*(struct o_10210260_v9 **)s_1066451c)
 extern unsigned char s_10664520[];
-#define g_10664520 (*(struct o_n8953 **)s_10664520)
+#define g_10664520 (*(struct o_n9011 **)s_10664520)
 extern unsigned char s_10664530[];
 #define g_10664530 (*(struct o_10213c90_v32 **)s_10664530)
 extern unsigned char s_10664540[];
@@ -82290,13 +82000,13 @@ extern unsigned char s_10667148[];
 extern unsigned char s_1066714c[];
 #define g_1066714c (*(uintptr_t *)s_1066714c)
 extern unsigned char s_10667150[];
-#define g_10667150 (*(struct o_n8983 **)s_10667150)
+#define g_10667150 (*(struct o_n9040 **)s_10667150)
 extern unsigned char s_10667154[];
 #define g_10667154 (*(struct o_10222ad0_v44 **)s_10667154)
 extern unsigned char s_1066715c[];
 #define g_1066715c (*(uintptr_t **)s_1066715c)
 extern unsigned char s_10667160[];
-#define g_10667160 (*(struct o_n8982 **)s_10667160)
+#define g_10667160 (*(uintptr_t *)s_10667160)
 extern unsigned char s_10667164[];
 #define g_10667164 (*(uintptr_t *)s_10667164)
 extern unsigned char s_10667168[];
@@ -82306,9 +82016,9 @@ extern unsigned char s_1066716c[];
 extern unsigned char s_10667170[];
 #define g_10667170 (*(struct o_10222ad0_v2 **)s_10667170)
 extern unsigned char s_106671b4[];
-#define g_106671b4 (*(struct o_102277e0_v22 **)s_106671b4)
+#define g_106671b4 (*(struct o_102277e0_v23 **)s_106671b4)
 extern unsigned char s_106671b8[];
-#define g_106671b8 (*(struct o_100ae960_v33 **)s_106671b8)
+#define g_106671b8 (*(struct o_100ae960_v34 **)s_106671b8)
 extern unsigned char s_106671bc[];
 #define g_106671bc (*(struct o_102277e0_v10 **)s_106671bc)
 extern unsigned char s_106671c0[];
@@ -82344,7 +82054,7 @@ extern unsigned char s_10667a70[];
 extern unsigned char s_10667a74[];
 #define g_10667a74 (*(uintptr_t *)s_10667a74)
 extern unsigned char s_10667a7c[];
-#define g_10667a7c (*(struct o_n8998 **)s_10667a7c)
+#define g_10667a7c (*(struct o_n9057 **)s_10667a7c)
 extern unsigned char s_10667a80[];
 #define g_10667a80 (*(struct o_10222ad0_v44 **)s_10667a80)
 extern unsigned char s_10667a88[];
@@ -82380,7 +82090,7 @@ extern unsigned char s_10668ce4[];
 extern unsigned char s_10668ed0[];
 #define g_10668ed0 (*(uintptr_t *)s_10668ed0)
 extern unsigned char s_10668ed4[];
-#define g_10668ed4 (*(struct o_102341b0_v5 **)s_10668ed4)
+#define g_10668ed4 (*(struct o_102341b0_v6 **)s_10668ed4)
 extern unsigned char s_10668ed8[];
 #define g_10668ed8 (*(struct o_101f7b40_t3 **)s_10668ed8)
 extern unsigned char s_10668edc[];
@@ -82416,7 +82126,7 @@ extern unsigned char s_10668fdc[];
 extern unsigned char s_10668fe0[];
 #define g_10668fe0 (*(uint32_t *)s_10668fe0)
 extern unsigned char s_10668fe4[];
-#define g_10668fe4 (*(uint32_t *)s_10668fe4)
+#define g_10668fe4 (*(uintptr_t *)s_10668fe4)
 extern unsigned char s_10668ff0[];
 #define g_10668ff0 (*(uint32_t ***)s_10668ff0)
 extern unsigned char s_10668ff4[];
@@ -82472,7 +82182,7 @@ extern unsigned char s_10669070[];
 extern unsigned char s_10669074[];
 #define g_10669074 (*(uint32_t ***)s_10669074)
 extern unsigned char s_10669078[];
-#define g_10669078 (*(struct o_10164b80_v185 **)s_10669078)
+#define g_10669078 (*(uintptr_t *)s_10669078)
 extern unsigned char s_1066907c[];
 #define g_1066907c (*(uintptr_t **)s_1066907c)
 extern unsigned char s_10669080[];
@@ -82484,7 +82194,7 @@ extern unsigned char s_10669088[];
 extern unsigned char s_10669091[];
 #define g_10669091 (*(uint8_t *)s_10669091)
 extern unsigned char s_10669094[];
-#define g_10669094 (*(struct o_n9018 **)s_10669094)
+#define g_10669094 (*(uintptr_t **)s_10669094)
 extern unsigned char s_10669098[];
 #define g_10669098 (*(struct o_10245620_5 **)s_10669098)
 extern unsigned char s_1066909c[];
@@ -82516,19 +82226,19 @@ extern unsigned char s_106690ec[];
 extern unsigned char s_106690f0[];
 #define g_106690f0 (*(uintptr_t *)s_106690f0)
 extern unsigned char s_106690f4[];
-#define g_106690f4 (*(struct o_100057d0_v233 ***)s_106690f4)
+#define g_106690f4 (*(struct o_100057d0_v235 ***)s_106690f4)
 extern unsigned char s_106690f8[];
 #define g_106690f8 (*(uint32_t *)s_106690f8)
 extern unsigned char s_106690fc[];
 #define g_106690fc (*(uintptr_t *)s_106690fc)
 extern unsigned char s_10669104[];
-#define g_10669104 (*(struct o_n9025 **)s_10669104)
+#define g_10669104 (*(struct o_n9084 **)s_10669104)
 extern unsigned char s_10669108[];
 #define g_10669108 (*(uintptr_t *)s_10669108)
 extern unsigned char s_10669130[];
-#define g_10669130 (*(uint32_t *)s_10669130)
+#define g_10669130 (*(uintptr_t *)s_10669130)
 extern unsigned char s_10669144[];
-#define g_10669144 (*(uint32_t ***)s_10669144)
+#define g_10669144 (*(struct o_101450c0_v17 **)s_10669144)
 extern unsigned char s_10679e88[];
 #define g_10679e88 (*(struct o_10679e88 *)s_10679e88)
 extern unsigned char s_1067a294[];
@@ -82540,9 +82250,9 @@ extern unsigned char s_1067a29c[];
 extern unsigned char s_1067a2a0[];
 #define g_1067a2a0 (*(struct o_1067a2a0 *)s_1067a2a0)
 extern unsigned char s_1099aeac[];
-#define g_1099aeac (*(struct o_1026ddcd_v12 **)s_1099aeac)
+#define g_1099aeac (*(struct o_1026ddcd_v13 **)s_1099aeac)
 extern unsigned char s_1099aeb0[];
-#define g_1099aeb0 (*(struct o_1026ddcd_v12 **)s_1099aeb0)
+#define g_1099aeb0 (*(struct o_1026ddcd_v13 **)s_1099aeb0)
 extern unsigned char s_1099aeb8[];
 #define g_1099aeb8 (*(uint32_t *)s_1099aeb8)
 extern unsigned char s_1099aebc[];
@@ -82626,15 +82336,13 @@ extern unsigned char s_1099c514[];
 extern unsigned char s_1099c604[];
 #define g_1099c604 (*(struct o_1099c604 *)s_1099c604)
 extern unsigned char s_1099ccf8[];
-#define g_1099ccf8 (*(struct o_n7393 **)s_1099ccf8)
+#define g_1099ccf8 (*(struct o_n7420 **)s_1099ccf8)
 extern unsigned char s_1099cdb8[];
 #define g_1099cdb8 (*(float *)s_1099cdb8)
 extern unsigned char s_1099cef0[];
 #define g_1099cef0 (*(uintptr_t *)s_1099cef0)
 extern unsigned char s_1099d1f8[];
 #define g_1099d1f8 (*(uint32_t *)s_1099d1f8)
-extern unsigned char s_1099d200[];
-#define g_1099d200 (*(uintptr_t *)s_1099d200)
 extern unsigned char s_1099d204[];
 #define g_1099d204 (*(struct o_10279210_v2 **)s_1099d204)
 extern unsigned char s_1099d20c[];
@@ -82696,7 +82404,7 @@ extern unsigned char s_109aa890[];
 extern unsigned char s_109aaaa8[];
 #define g_109aaaa8 (*(struct o_109aaaa8 *)s_109aaaa8)
 extern unsigned char s_109aaabc[];
-#define g_109aaabc (*(struct o_1001e380_0 **)s_109aaabc)
+#define g_109aaabc (*(struct o_102aa620_v15 **)s_109aaabc)
 extern unsigned char s_109aaac0[];
 #define g_109aaac0 (*(uint32_t *)s_109aaac0)
 extern unsigned char s_109aab48[];
@@ -82713,8 +82421,6 @@ extern unsigned char s_109aebd8[];
 #define g_109aebd8 (*(struct o_109aebd8 *)s_109aebd8)
 extern unsigned char s_109aebdc[];
 #define g_109aebdc (*(struct x_menu_conf1 **)s_109aebdc)
-extern unsigned char s_109aebe0[];
-#define g_109aebe0 ((uint32_t *)s_109aebe0)
 extern unsigned char s_109aeca4[];
 #define g_109aeca4 (*(uint32_t *)s_109aeca4)
 extern unsigned char s_109aeca8[];
@@ -82746,13 +82452,13 @@ extern unsigned char s_109b1a4c[];
 extern unsigned char s_109b262c[];
 #define g_109b262c (*(uint32_t *)s_109b262c)
 extern unsigned char s_109b2640[];
-#define g_109b2640 (*(struct o_n7399 **)s_109b2640)
+#define g_109b2640 (*(struct o_n7427 **)s_109b2640)
 extern unsigned char s_109b26a4[];
 #define g_109b26a4 (*(uint32_t *)s_109b26a4)
 extern unsigned char s_109b26c0[];
 #define g_109b26c0 (*(uint32_t *)s_109b26c0)
 extern unsigned char s_109b26e4[];
-#define g_109b26e4 (*(struct o_n9268 **)s_109b26e4)
+#define g_109b26e4 (*(struct o_n9319 **)s_109b26e4)
 extern unsigned char s_109b26ec[];
 #define g_109b26ec (*(struct o_1006bba0_0 **)s_109b26ec)
 extern unsigned char s_109b2714[];
@@ -82814,7 +82520,7 @@ extern unsigned char s_109b288e[];
 extern unsigned char s_109b28c8[];
 #define g_109b28c8 (*(uint32_t *)s_109b28c8)
 extern unsigned char s_109b29d8[];
-#define g_109b29d8 (*(struct o_10316696_v154 **)s_109b29d8)
+#define g_109b29d8 (*(struct o_10316696_v156 **)s_109b29d8)
 extern unsigned char s_109b2a0c[];
 #define g_109b2a0c (*(uint16_t *)s_109b2a0c)
 extern unsigned char s_109b2a16[];
@@ -82855,8 +82561,6 @@ extern unsigned char s_109f81c0[];
 #define g_109f81c0 (*(struct o_109f81c0 *)s_109f81c0)
 extern unsigned char s_109f8269[];
 #define g_109f8269 (*(uint8_t *)s_109f8269)
-extern unsigned char s_109f826a[];
-#define g_109f826a (*(uint8_t *)s_109f826a)
 extern unsigned char s_109f82e0[];
 #define g_109f82e0 (*(struct o_109f82e0 *)s_109f82e0)
 extern unsigned char s_109f83e0[];
@@ -83013,9 +82717,9 @@ extern xi_code *const c_101086b0;
 extern xi_code *const c_1010e730;
 extern xi_code *const c_1011c080;
 extern xi_code *const c_1011d010;
+extern xi_code *const c_1011ed70;
 extern xi_code *const c_10123970;
 extern xi_code *const c_10123a70;
-extern xi_code *const c_10129f00;
 extern xi_code *const c_1012e5b0;
 extern xi_code *const c_10134d70;
 extern xi_code *const c_10136430;
@@ -83111,6 +82815,7 @@ extern xi_code *const c_10253040;
 extern xi_code *const c_102530e0;
 extern xi_code *const c_10253f80;
 extern xi_code *const c_1025552b;
+extern xi_code *const c_102573e0;
 extern xi_code *const c_10257860;
 extern xi_code *const c_1025f960;
 extern xi_code *const c_10262f40;
@@ -83157,7 +82862,6 @@ extern xi_code *const c_10289fc0;
 extern xi_code *const c_10289fd0;
 extern xi_code *const c_1028a060;
 extern xi_code *const c_1028a0c0;
-extern xi_code *const c_1028a110;
 extern xi_code *const c_1028a820;
 extern xi_code *const c_1028dc90;
 extern xi_code *const c_1028dcc0;
@@ -83213,7 +82917,6 @@ extern xi_code *const c_10298a60;
 extern xi_code *const c_10298b70;
 extern xi_code *const c_10298b80;
 extern xi_code *const c_10298c30;
-extern xi_code *const c_1029a350;
 extern xi_code *const c_1029b190;
 extern xi_code *const c_1029b1c0;
 extern xi_code *const c_1029b250;
@@ -83222,8 +82925,6 @@ extern xi_code *const c_1029b330;
 extern xi_code *const c_1029b550;
 extern xi_code *const c_1029cd60;
 extern xi_code *const c_102a1f40;
-extern xi_code *const c_102a2200;
-extern xi_code *const c_102a2210;
 extern xi_code *const c_102a3370;
 extern xi_code *const c_102a3380;
 extern xi_code *const c_102a3410;
@@ -83257,10 +82958,6 @@ extern xi_code *const c_102af040;
 extern xi_code *const c_102af2b0;
 extern xi_code *const c_102af2c0;
 extern xi_code *const c_102af300;
-extern xi_code *const c_102af5f0;
-extern xi_code *const c_102af600;
-extern xi_code *const c_102af650;
-extern xi_code *const c_102af920;
 extern xi_code *const c_102b0f30;
 extern xi_code *const c_102b1250;
 extern xi_code *const c_102b2c10;
@@ -83546,6 +83243,7 @@ extern xi_code *const c_1032965c;
 extern xi_code *const c_10329660;
 extern xi_code *const c_10329664;
 extern xi_code *const c_103299f0;
+extern xi_code *const c_10329a3c;
 extern xi_code *const c_10329a58;
 extern xi_code *const c_10329a9c;
 extern xi_code *const c_10329b78;
@@ -83561,6 +83259,7 @@ extern xi_code *const c_10329f88;
 extern xi_code *const c_10329f8c;
 extern xi_code *const c_10329f90;
 extern xi_code *const c_10329fbc;
+extern xi_code *const c_10329fdc;
 extern xi_code *const c_1032a064;
 extern xi_code *const c_1032a08c;
 extern xi_code *const c_1032a118;
@@ -83610,6 +83309,7 @@ extern xi_code *const c_1032b1d8;
 extern xi_code *const c_1032b238;
 extern xi_code *const c_1032b298;
 extern xi_code *const c_1032b2f8;
+extern xi_code *const c_1032b358;
 extern xi_code *const c_1032b3b8;
 extern xi_code *const c_1032b418;
 extern xi_code *const c_1032b478;
@@ -83662,6 +83362,7 @@ extern xi_code *const c_1032c088;
 extern xi_code *const c_1032c0d8;
 extern xi_code *const c_1032c10c;
 extern xi_code *const c_1032c128;
+extern xi_code *const c_1032c1a0;
 extern xi_code *const c_1032c8dc;
 extern xi_code *const c_1032c908;
 extern xi_code *const c_1032c978;
@@ -83724,7 +83425,6 @@ extern xi_code *const c_103349b8;
 extern xi_code *const c_10334a00;
 extern xi_code *const c_10334d00;
 extern xi_code *const c_10334d60;
-extern xi_code *const c_10335060;
 extern xi_code *const c_103350a8;
 extern xi_code *const c_103350ec;
 extern xi_code *const c_103350f4;
@@ -83864,8 +83564,8 @@ extern xi_code *const c_1033a9d0;
 extern xi_code *const c_1033aab0;
 extern xi_code *const c_1033aaf8;
 extern xi_code *const c_1033abe0;
-extern xi_code *const c_1033ac28;
 extern xi_code *const c_1033b0c8;
+extern xi_code *const c_1033b110;
 extern xi_code *const c_1033b248;
 extern xi_code *const c_1033b28c;
 extern xi_code *const c_1033b340;
@@ -83892,6 +83592,7 @@ extern xi_code *const c_1033c8a8;
 extern xi_code *const c_1033c8f0;
 extern xi_code *const c_1033c9b0;
 extern xi_code *const c_1033ca40;
+extern xi_code *const c_1033ca88;
 extern xi_code *const c_1033cb7c;
 extern xi_code *const c_1033cb80;
 extern xi_code *const c_1033cb98;

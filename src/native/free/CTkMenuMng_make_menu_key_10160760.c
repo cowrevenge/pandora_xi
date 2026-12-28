@@ -3,13 +3,13 @@
 #include "CTkMenuMng_make_menu_key_10160760.h"
 #include "fn_10312090_10312090.h"
 
-void CTkMenuMng_make_menu_key(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkMenuMng_make_menu_key(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -101,7 +101,7 @@ L_10160801: ;
         goto L_10160801;
     }
     eax = eax + 1u;
-    return;
+    return (uint32_t)(eax);
 L_101607a8: ;
     if ((int32_t)ecx > 8) goto L_101607ca;
 L_101607ad: ;
@@ -137,7 +137,7 @@ L_1016082a: ;
         goto L_1016082a;
     }
     eax = eax + 1u;
-    return;
+    return (uint32_t)(eax);
 L_1016083a: ;
     esi = arg1;
     edi = 0x10376314u;
@@ -161,7 +161,7 @@ L_10160853: ;
         goto L_10160853;
     }
     eax = eax + 1u;
-    return;
+    return (uint32_t)(eax);
 L_10160863: ;
     esi = arg1;
     edi = 0x103762ecu;
@@ -192,5 +192,5 @@ L_1016087c: ;
         eax = eax + 1u;
     }
 L_10160886: ;
-    return;
+    return (uint32_t)(eax);
 }

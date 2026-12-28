@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void ZoneMap_AppendToList(struct o_1000f790_v127 *param_1, uintptr_t *out_eax, uintptr_t *out_edx);
+void ZoneMap_AppendToList(struct o_1000be50_v51 *param_1, uintptr_t *out_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define ZoneMap_AppendToList(a0, a1, a2) ZoneMap_AppendToList((struct o_1000f790_v127 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define ZoneMap_AppendToList(a0, a1, a2) ZoneMap_AppendToList((struct o_1000be50_v51 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
 #endif

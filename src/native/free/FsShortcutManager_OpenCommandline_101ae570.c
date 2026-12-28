@@ -49,7 +49,7 @@ E_101ae570:
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x10662d40u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x400u);
-    t2 = (FsTextInput_FsTextInput_read_members_for_FsShortcutManager_DoReply(XI_CAST(uint32_t *, t1), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (FsTextInput_FsTextInput_read_members_for_FsShortcutManager_DoReply(XI_CAST(uint32_t *, t1), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((uint8_t)t2 == 0u)
@@ -67,10 +67,10 @@ E_101ae585:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x400u);
-        t5 = (FsShortcutManager_copy_decided_text(0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t5 = (FsShortcutManager_copy_decided_text(0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t6 = (*out_edx);
         t7 = (XI_GLOBAL(uint32_t, 0x10662d40u));
-        t8 = (FsTextInput_FsTextInput_closeCommandline(t7, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (FsTextInput_FsTextInput_closeCommandline(t7, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         eax = t8;
@@ -81,7 +81,7 @@ E_101ae595:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x400u);
-    t11 = (FsShortcutManager_busy_flag_ptr((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t11 = (FsShortcutManager_busy_flag_ptr((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t12 = (*out_edx);
     xi_st32(pnx_sp0 + (-1028), (uint32_t)(t11));
     xi_st32(pnx_sp0 + (-1032), (uint32_t)(arg1));

@@ -20,9 +20,9 @@ void game_in_file_sqshTriMesh(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, 
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = (*out_edx);
+    uint32_t esi = in_esi;
     int64_t q1;
     uint32_t t10;
     uint32_t t11;
@@ -68,7 +68,7 @@ E_102b5970:
 E_102b5995:
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t4 = (SqVtx_Create((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (SqVtx_Create((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         xi_st32(XI_PTR(unsigned char *, arg1) + (52), (uint32_t)(t4));
     }
 E_102b599d:
@@ -141,7 +141,7 @@ E_102b5a30:
     *out_ecx = arg3;
     *out_edx = arg1 + 0x14u;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t14 = (SqBounds_ComputeBounds(arg1 + 0x14u, eax, arg3, 0u, edi, esi, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t14 = SqBounds_ComputeBounds(arg1 + 0x14u, eax, arg3, 0u, edi, esi, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     if (arg6 == 0u)

@@ -15,7 +15,7 @@ void format_minutes_seconds(unsigned char *self, uint32_t in_ebp, uint32_t in_eb
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     int64_t q1;
     uint32_t t10;
     uint32_t t11;

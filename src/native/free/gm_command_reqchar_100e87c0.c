@@ -72,7 +72,7 @@ E_100e87c0:
     t2 = arg_0xc;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa8u);
 
-    t3 = (enQueAddSizeGet(6u, t1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (enQueAddSizeGet(6u, t1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t3;
     edi = t2;
 E_100e87e1:

@@ -22,7 +22,7 @@ uint32_t CBasePin_QueryId(uint32_t edx, uint32_t in_df, uint32_t in_ebx, uint32_
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     struct o_10262e10_6 *arg0 = ((struct o_10262e10_6 *)arg_0x4);
-    struct o_10003710_v50 *new_arg0 = arg0->f_8;
+    struct o_10003710_v53 *new_arg0 = arg0->f_8;
     uintptr_t *arg1 = arg_0x8;
     arg_0x4 = (uintptr_t)new_arg0;
     uint32_t eax = ((uint32_t)AMGetWideString(-12, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)new_arg0, (uintptr_t)arg1, in_df, eax, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));

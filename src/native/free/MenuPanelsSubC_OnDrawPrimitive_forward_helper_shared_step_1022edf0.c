@@ -5,7 +5,7 @@
 uint32_t MenuPanelsSubC_OnDrawPrimitive_forward_helper_shared_step(struct o_1022edf0_0 *self, uintptr_t index, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     *out_eax = index;
-    uint32_t count = self->f_0;
+    uintptr_t count = self->f_0;
     *out_edx = count;
     if (((int32_t)index) < ((int32_t)count))
     {
@@ -13,9 +13,9 @@ uint32_t MenuPanelsSubC_OnDrawPrimitive_forward_helper_shared_step(struct o_1022
         *out_edx = (uintptr_t)table;
         uint32_t value = table[(int32_t)((uint32_t)index)];
         *out_eax = value;
-        uint32_t base = self->f_10;
+        uintptr_t base = self->f_10;
         *out_edx = base;
-        uint32_t result = (uint32_t)(value + base);
+        uint32_t result = (uint32_t)(value + (uint32_t)base);
         *out_eax = result;
         return result;
     }

@@ -40,7 +40,7 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
     uintptr_t edx;
     uintptr_t esi;
     uint32_t loc_10;
-    uint32_t loc_14;
+    uintptr_t loc_14;
     uint32_t loc_8;
     uint32_t of;
     uint32_t pf;
@@ -49,7 +49,7 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t zf;
     switch (pnx_entry)
     {
@@ -614,14 +614,14 @@ E_102df06d:;
         loc_10 = l_10;
     L_102df083:;
     E_102df083:;
-        if (loc_14 == 0u)
+        if (loc_14 == 0)
         {
             edx = ((struct o_102defd5_v291 *)eax)->f_18 + (((struct o_102defd5_v291 *)eax)->f_1054 * loc_8);
             loc_10 = 0u;
             goto L_102df0eb;
         }
         edx = ((struct o_102defd5_v291 *)eax)->f_18 + (((struct o_102defd5_v291 *)eax)->f_1054 * loc_8);
-        ebx = self->f_0->f_18 + (self->f_0->f_1054 * loc_8);
+        ebx = (uint32_t)self->f_0->f_18 + (self->f_0->f_1054 * loc_8);
         loc_10 = 0u;
     L_102df0ae:;
     E_102df0ae:;
@@ -645,7 +645,7 @@ E_102df06d:;
             ecx--;
         }
         t5 = self->f_4->f_105c;
-        if ((loc_10 + 1u) < self->f_4->f_105c)
+        if ((loc_10 + 1u) < (uint32_t)self->f_4->f_105c)
         {
             eax = (uintptr_t)self->f_4;
             edx = (uint32_t)edx + self->f_4->f_1050;

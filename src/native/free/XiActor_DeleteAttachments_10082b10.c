@@ -26,9 +26,9 @@ void XiActor_DeleteAttachments(uint32_t pnx_entry, struct o_10082b10_1 *self, ui
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     switch (pnx_entry)
     {
@@ -79,7 +79,7 @@ E_10082b10:;
 L_10082b1a:;
 E_10082b1a:;
     *out_eax = eax;
-    t1 = ((XI_AT(-8) YmAttachments_fn_1003b5e0(((struct o_1003b5e0_0 *)ecx), edx, out_eax, out_edx)), 0u);
+    t1 = ((XI_AT(-8) YmAttachments_fn_1003b5e0(((struct o_1003b5e0_0 *)ecx), edx, out_eax, out_edx)), (*out_eax));
     t2 = (*out_edx);
     if (self->f_68 != 0)
     {
@@ -100,7 +100,7 @@ E_10082b26:;
 L_10082b2d:;
 E_10082b2d:;
     *out_eax = eax;
-    t3 = (YmAttachments_fn_1003b610(-8, (uintptr_t)((struct o_1003b5e0_0 *)ecx), edx, out_eax, out_edx), 0u);
+    t3 = (YmAttachments_fn_1003b610(-8, (uintptr_t)((struct o_1003b5e0_0 *)ecx), edx, out_eax, out_edx), (*out_eax));
     t4 = (*out_edx);
     if (self->f_6c != 0)
     {

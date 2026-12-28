@@ -14,7 +14,7 @@ void YkMyroom_YkMyroom_toggle_layout_mode(uint32_t arg1, uint32_t arg2, uint32_t
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

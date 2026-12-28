@@ -31,7 +31,7 @@ uint32_t CBaseList_node_cache_push(struct o_10269ff0_0 *self, struct o_10269ff0_
         if (arg2->f_4 != 0)
         {
             edx = (uintptr_t)arg2->f_4;
-            ((struct o_1001b0f0_v29 *)edx)->f_4 = (uintptr_t)self->f_0;
+            ((struct o_1001b0f0_v30 *)edx)->f_4 = (uintptr_t)self->f_0;
         }
         if (self->f_0 != 0)
         {
@@ -51,7 +51,7 @@ uint32_t CBaseList_node_cache_push(struct o_10269ff0_0 *self, struct o_10269ff0_
             edx = (uintptr_t)t2;
             self->f_4 = edx;
         }
-        arg2->f_4 = (struct o_1001b0f0_v29 *)arg1;
+        arg2->f_4 = (struct o_1001b0f0_v30 *)arg1;
         if (self->f_0 != 0)
         {
             edx = (uintptr_t)self->f_0;

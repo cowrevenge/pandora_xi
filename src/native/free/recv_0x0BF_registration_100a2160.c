@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "recv_0x0BF_registration_100a2160.h"
 #include "RecvServRes_100a21a0.h"
-
-/* not converted yet: XiEvent_XiEvent_actor_is_registered */
-#ifdef XI_JUDGE32
 #include "XiEvent_XiEvent_actor_is_registered_100bab20.h"
-#define XiEvent_XiEvent_actor_is_registered(a0, a1) (XiEvent_XiEvent_actor_is_registered)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1))
-#else
-extern void XiEvent_XiEvent_actor_is_registered(uintptr_t, uintptr_t);
-#endif
+
 uint32_t recv_0x0BF_registration(struct o_100a2160_0 *arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t eax;
@@ -46,7 +40,7 @@ L_100a2179:;
         t4 = arg3->f_6;
         *out_eax = eax;
         *out_edx = edx;
-        t5 = (XiEvent_XiEvent_actor_is_registered(eax, t4), 0u);
+        t5 = (XiEvent_XiEvent_actor_is_registered((struct o_100a2160_v16 *)eax, t4), 0u);
         t6 = (uint32_t)(*out_edx);
         eax = t5;
         edx = t6;
@@ -55,8 +49,6 @@ L_100a2179:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
-
-#undef XiEvent_XiEvent_actor_is_registered
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define recv_0x0BF_registration(a0, a1, a2, a3, a4) recv_0x0BF_registration((struct o_100a2160_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

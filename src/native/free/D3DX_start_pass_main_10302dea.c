@@ -6,12 +6,12 @@
 #ifdef XI_JUDGE32
 #include "D3DX_make_funny_pointers_103029bc.h"
 #ifdef XI_STACK
-#define D3DX_make_funny_pointers(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) (D3DX_make_funny_pointers)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
+#define D3DX_make_funny_pointers(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) ((uintptr_t)(uint32_t)(D3DX_make_funny_pointers)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
 #else
-#define D3DX_make_funny_pointers(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) (D3DX_make_funny_pointers)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
+#define D3DX_make_funny_pointers(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) ((uintptr_t)(uint32_t)(D3DX_make_funny_pointers)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
 #endif
 #else
-extern void D3DX_make_funny_pointers(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+extern uintptr_t D3DX_make_funny_pointers(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define D3DX_make_funny_pointers(sp, ...) (D3DX_make_funny_pointers)(__VA_ARGS__)
 #endif
 void D3DX_start_pass_main(void *self, struct o_10302dea_1 *arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx)
@@ -21,9 +21,9 @@ void D3DX_start_pass_main(void *self, struct o_10302dea_1 *arg1, uint32_t arg2, 
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uint32_t edx;
-    struct o_10302dea_v4 *esi;
-    struct o_102f5da8_v52 *t1;
+    uint32_t edx = in_edx;
+    struct o_10302dea_v5 *esi;
+    struct o_102f5da8_v53 *t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -44,7 +44,7 @@ void D3DX_start_pass_main(void *self, struct o_10302dea_1 *arg1, uint32_t arg2, 
             *out_edi = (uintptr_t)arg1;
             *out_eax = eax;
             *out_edx = in_edx;
-            t4 = (D3DX_make_funny_pointers(-4, 0x0u, eax, 0u, 0u, 0u, edx, (uintptr_t)esi, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_esi), 0u);
+            t4 = ((uint32_t)D3DX_make_funny_pointers(-4, 0x0u, eax, 0u, 0u, 0u, edx, (uintptr_t)esi, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_esi));
             t5 = (uint32_t)(*out_edx);
             esi->f_40 = 0u;
             esi->f_44 = 0u;

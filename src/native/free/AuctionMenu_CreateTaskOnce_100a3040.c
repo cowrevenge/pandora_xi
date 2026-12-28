@@ -16,7 +16,7 @@ uint32_t AuctionMenu_CreateTaskOnce(uint32_t pnx_entry, unsigned char *self, uin
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -57,7 +57,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = (AuctionMenu_InitRecord(0x104808b0u, 1u, 1u, t1, 0x10485178u, 0x400u, 0u), 0u);
+    t4 = AuctionMenu_InitRecord(0x104808b0u, 1u, 1u, t1, 0x10485178u, 0x400u, 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     *out_edx = t6;
@@ -79,7 +79,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     esi = t7;
 E_100a3093:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t11 = (AuctionMenu_do_Constructor(esi, 0x104808b0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t11 = (AuctionMenu_do_Constructor(esi, 0x104808b0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t12 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10487f08u) = (uint32_t)(t11);
 ;
@@ -96,7 +96,7 @@ E_100a30a8:
     xi_st32(XI_PTR(unsigned char *, t13) + (84), (uint32_t)(0x100a3130u));
     *out_eax = t13;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t14 = (YmTask_fn_100a28e0(XI_CAST(struct YmTask *, (XI_GLOBAL(uint32_t, 0x10487f08u))), 0u, 0u, edx, (pnx_esp - 0x4u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = YmTask_fn_100a28e0(XI_CAST(struct YmTask *, (XI_GLOBAL(uint32_t, 0x10487f08u))), 0u, 0u, edx, (pnx_esp - 0x4u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     return (t14 & 0xffffff00u) | 1u;

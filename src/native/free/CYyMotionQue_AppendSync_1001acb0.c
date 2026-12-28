@@ -15,7 +15,7 @@
 extern void KzMotionQueList_AppendSync(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define KzMotionQueList_AppendSync(sp, ...) (KzMotionQueList_AppendSync)(__VA_ARGS__)
 #endif
-void CYyMotionQue_AppendSync(struct o_1001acb0_0 *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg7, uintptr_t arg8, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_edx)
+uintptr_t CYyMotionQue_AppendSync(struct o_1001acb0_0 *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg7, uintptr_t arg8, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -26,7 +26,7 @@ void CYyMotionQue_AppendSync(struct o_1001acb0_0 *self, uintptr_t arg4, uintptr_
     uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;
-    struct o_1001acb0_v29 *eax;
+    uintptr_t eax = 0u;
     uint32_t t1;
     struct o_1001acb0_v29 *t2;
     *out_edx = arg3;
@@ -35,13 +35,13 @@ void CYyMotionQue_AppendSync(struct o_1001acb0_0 *self, uintptr_t arg4, uintptr_
     t2 = (KzMotionQueList_GetTail((struct o_1001b1a0_0 *)self, &pnx_callee_eax), ((struct o_1001acb0_v29 *)pnx_callee_eax));
     if (t2 != 0)
     {
-        eax = t2;
-        eax->f_24 = arg7;
+        eax = (uintptr_t)t2;
+        ((struct o_1001acb0_v29 *)eax)->f_24 = arg7;
     }
-    return;
+    return eax;
 }
 
 #undef KzMotionQueList_AppendSync
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CYyMotionQue_AppendSync(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a11) CYyMotionQue_AppendSync((struct o_1001acb0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a12)))
+#define CYyMotionQue_AppendSync(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a11) CYyMotionQue_AppendSync((struct o_1001acb0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a12))))

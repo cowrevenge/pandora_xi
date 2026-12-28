@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "blowfish_bit_math_routine_100dc8e0.h"
 
-void blowfish_bit_math_routine(struct o_100dc8e0_0 *arg1, uint32_t *arg2, uint32_t *arg3, uintptr_t *out_edx)
+uint32_t blowfish_bit_math_routine(struct o_100dc8e0_0 *arg1, uint32_t *arg2, uint32_t *arg3, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
@@ -31,7 +31,7 @@ L_100dc8f6:;
     *arg2 = t3;
     *arg3 = (uint32_t)(t4 ^ eax);
     *out_edx = t4 ^ eax;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

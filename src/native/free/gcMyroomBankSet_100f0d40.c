@@ -14,7 +14,7 @@ uint32_t gcMyroomBankSet(uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t 
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -35,9 +35,9 @@ uint32_t gcMyroomBankSet(uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t 
     eax = t1;
     return (uint32_t)eax & 0xffffff00u;
 L_100f0d71:;
-    ((struct o_100eb230_v10 *)eax)->f_7 = (uint8_t)((uint8_t)arg1);
-    ((struct o_100eb230_v10 *)eax)->f_6 = (uint8_t)((uint8_t)arg2);
-    ((struct o_100eb230_v10 *)eax)->f_4 = (uint16_t)((uint16_t)arg3);
+    ((struct o_100eb230_v11 *)eax)->f_7 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100eb230_v11 *)eax)->f_6 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100eb230_v11 *)eax)->f_4 = (uint16_t)((uint16_t)arg3);
     *out_eax = eax;
     t4 = XI_CALL_AT(-8, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)8u, (uintptr_t)0u);
     return ((uint32_t)t4 & 0xffffff00u) | 1u;

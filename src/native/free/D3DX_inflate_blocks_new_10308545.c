@@ -121,7 +121,7 @@ E_103085b1:
         xi_st32(XI_PTR(unsigned char *, edi) + (44), (uint32_t)(arg3 + eax));
         xi_st32(XI_PTR(unsigned char *, edi) + (56), (uint32_t)(arg2));
         pnx_esp = pnx_sp0_src - 0x4u;
-        *out_eax = (D3DX_inflate_blocks_reset(0u, XI_CAST(unsigned char *, ecx), edi, arg1, 0u, in_ebx, edi, edx, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        *out_eax = (D3DX_inflate_blocks_reset(0u, XI_CAST(unsigned char *, ecx), edi, arg1, 0u, in_ebx, edi, edx, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t22 = (*out_edx);
         eax = edi;
         edx = t22;

@@ -110,7 +110,7 @@ E_10083750:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x7cu);
-    t1 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)
@@ -133,7 +133,7 @@ E_10083760:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x80u;
-    t4 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t4 + 0x44u));
@@ -143,11 +143,11 @@ E_10083760:
     t7 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-108))), t4 + 0x44u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t9 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     *out_edx = t11;
-    t12 = (app_get_view_matrix((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t12 = (app_get_view_matrix((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t13 = (*out_edx);
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t12));
     *out_edx = t13;
@@ -155,11 +155,11 @@ E_10083760:
     t15 = (*out_ecx);
     t16 = (*out_edx);
     *out_edx = t16;
-    t17 = (app_get_projection_matrix((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t17 = (app_get_projection_matrix((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t18 = (*out_edx);
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t17));
     *out_edx = t18;
-    t19 = (KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), t17, ebx, edi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t19 = (KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), t17, ebx, edi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t20 = (*out_ecx);
     t21 = (*out_edx);
     xi_st32(pnx_sp0 + (-116), (uint32_t)(0u));
@@ -356,7 +356,7 @@ E_100838b4:
 E_100838c0:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x88u;
-        t50 = (XiActor_GetNext(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t50 = (XiActor_GetNext(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t51 = (*out_edx);
         if (t50 != 0u)
         {

@@ -14,7 +14,7 @@ void D3DX_process_data_simple_main(uint32_t in_edx, uintptr_t arg_0x4, uintptr_t
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    struct o_1000f790_v127 *t5;
+    struct o_1000be50_v51 *t5;
     uint32_t t6;
     if (((struct o_10302c57_2 *)arg_0x4)->f_180->f_30 != 0u)
     {

@@ -17,10 +17,10 @@ uint32_t ActorTechLoadPollingTask_OnMove(uint32_t pnx_entry, unsigned char *self
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t10;
@@ -211,7 +211,7 @@ E_100a95a2:
         *out_eax = t17;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t18 = (CXiSkeletonActor_ReverseFindRes(0u, XI_CAST(unsigned char *, ebp), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 7u, t17, 0xffffffffu, 0u, 0u, ebp, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t18 = (CXiSkeletonActor_ReverseFindRes(0u, XI_CAST(unsigned char *, ebp), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 7u, t17, 0xffffffffu, 0u, 0u, ebp, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t19 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, t18) + (0)) == 0u)
         {

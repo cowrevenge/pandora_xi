@@ -15,7 +15,7 @@ void ConfigSoftKeyboardMenu_deleting_dtor(struct o_1019bcb0_0 *param_1, uint32_t
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    param_1->f_0 = (uintptr_t)c_10336ee8;
+    param_1->a_0[0].f_0 = (uintptr_t)c_10336ee8;
     *out_eax = (FsLanguageConfigMenu_dtor((uintptr_t)param_1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx), 0u);
     if ((param_2 & 1) != 0)
     {

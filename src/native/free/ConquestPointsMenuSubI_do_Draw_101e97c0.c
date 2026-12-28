@@ -90,7 +90,7 @@ void ConquestPointsMenuSubI_do_Draw(struct o_101e97c0_0 *self, uintptr_t arg4, u
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t2;

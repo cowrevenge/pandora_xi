@@ -7,22 +7,22 @@
 #ifdef XI_JUDGE32
 #include "menu_abisortw_fn_10221ef0_10221ef0.h"
 #ifdef XI_STACK
-#define menu_abisortw_fn_10221ef0(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10) (menu_abisortw_fn_10221ef0)((a0), (struct menu_abisortw *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#define menu_abisortw_fn_10221ef0(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10) ((uintptr_t)(uint32_t)(menu_abisortw_fn_10221ef0)((a0), (struct menu_abisortw *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
 #else
-#define menu_abisortw_fn_10221ef0(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10) (menu_abisortw_fn_10221ef0)((a0), (struct menu_abisortw *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#define menu_abisortw_fn_10221ef0(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10) ((uintptr_t)(uint32_t)(menu_abisortw_fn_10221ef0)((a0), (struct menu_abisortw *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
 #endif
 #else
-extern void menu_abisortw_fn_10221ef0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+extern uintptr_t menu_abisortw_fn_10221ef0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define menu_abisortw_fn_10221ef0(sp, ...) (menu_abisortw_fn_10221ef0)(__VA_ARGS__)
 #endif
 void MenuPanelsSubD_OnInitialUpdatePrimitive(uint32_t pnx_entry, struct o_102326a0_1 *self, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t eax;
+    uintptr_t eax = (*out_eax);
     uint32_t ecx;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;
     uint32_t t4;
@@ -30,12 +30,12 @@ void MenuPanelsSubD_OnInitialUpdatePrimitive(uint32_t pnx_entry, struct o_102326
     switch (pnx_entry)
     {
         case 1:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             goto E_102326a5;
         case 2:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             goto E_102326ac;
@@ -43,7 +43,7 @@ void MenuPanelsSubD_OnInitialUpdatePrimitive(uint32_t pnx_entry, struct o_102326
             break;
     }
 E_102326a0:;
-    t1 = (uint32_t)((uint32_t)(menu_abisortw_fn_10221ef0(-4, 0x0u, (uintptr_t)self, eax, in_edx, in_esi, eax, in_esi, out_ecx, out_edx, &pnx_callee_esi), 0u));
+    t1 = menu_abisortw_fn_10221ef0(-4, 0x0u, (uintptr_t)self, eax, in_edx, in_esi, eax, in_esi, out_ecx, out_edx, &pnx_callee_esi);
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     eax = t1;

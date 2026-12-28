@@ -23,7 +23,7 @@ void YmMenuShape_Draw_wrapper(struct o_1011e230_0 *self, uint32_t arg1, uintptr_
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = (uint32_t)(*out_edx);
     uintptr_t t1;
     uintptr_t t2;
     if (((int32_t)arg1) >= ((int32_t)self->f_3c))

@@ -380,7 +380,7 @@ E_10219d3d:
     *out_eax = (eax & 0xffff0000u) | (uint16_t)(t58 + (uint16_t)(t55 + t56));
     *out_edx = (edx & 0xffff0000u) | (uint16_t)((uint16_t)(t61 - t62) - t63);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-    t64 = (FDtBrowser_CurDepth(t60, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t64 = (FDtBrowser_CurDepth(t60, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t65 = (*out_ecx);
     t66 = (*out_edx);
     if ((uint16_t)t64 == 0u)

@@ -17,7 +17,7 @@ void FontGlyphCacheSubA_deleting_dtor_inner_step(struct o_1025cd00_0 *self, uint
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    struct o_101f7300_v2 *t3;
+    struct o_100764c0_v11 *t3;
     uintptr_t t4;
     self->f_0 = (uintptr_t)c_1033cf58;
     t1 = (FontGlyphCacheSubA_deleting_dtor_inner_step_inner_step(), 0u);

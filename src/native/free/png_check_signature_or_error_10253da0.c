@@ -11,7 +11,7 @@ uint32_t png_check_signature_or_error(uint32_t pnx_entry, uint32_t in_ebp, uint3
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t2;
@@ -44,7 +44,7 @@ E_10253da0:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8cu);
 
-    t2 = (png_error_null_read_function(0u, t1, in_ebx, in_edi, in_edx, esi, (pnx_esp - 0x8u), t1, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = png_error_null_read_function(0u, t1, in_ebx, in_edi, in_edx, esi, (pnx_esp - 0x8u), t1, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;

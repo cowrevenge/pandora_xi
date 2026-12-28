@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void recv_0x067_pet_sync_inner_step_d(uint32_t arg1, uint32_t arg2);
+uint32_t recv_0x067_pet_sync_inner_step_d(uint32_t arg1, uint32_t arg2);

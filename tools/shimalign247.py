@@ -253,6 +253,32 @@ def _align_call(shim, fname, header_text):
         return None, 'exception %r' % (exc,)
 
 
+def _take_return(shim, fname, header_text):
+    """A unit that returns its eax while the shim, written when it was void, puts 0 there or drops it.
+
+    `uint32_t r = (F(args), 0u);` becomes `uint32_t r = F(args);` and a bare `F(args);` becomes `g->eax = F(args);`
+    when the unit has no out_eax (with one, the shim already carries eax back). Only for a header that declares a value.
+    """
+    try:
+        d = re.search(r'(?m)^(?!#)([A-Za-z_][\w \t\*]*?)\b%s\s*\(([^;{}]*)\)\s*;' % re.escape(fname), header_text or '')
+        if not d or d.group(1).strip() in ('', 'void', 'extern void', 'return') or re.search(r'\bout_eax\b', d.group(2)):
+            return None, 'returns nothing new'
+        m = re.search(r'(?<![\w.])%s\s*\(' % re.escape(fname), shim)
+        end = _call_end(shim, m.end() - 1) if m else None
+        if end is None:
+            return None, 'no call'
+        z = re.match(r'\s*,\s*0u?\s*\)', shim[end:])
+        rec = {'declared': 'a return value', 'handed': 'dropped', 'supplied': [], 'dropped': [], 'n_args': 0, 'callee': fname}
+        if z and shim[:m.start()].endswith('('):
+            return shim[:m.start() - 1] + '(uint32_t)' + shim[m.start():end] + shim[end + z.end():], rec
+        ls = shim.rfind('\n', 0, m.start()) + 1
+        if not shim[ls:m.start()].strip() and re.match(r'\s*;', shim[end:]) and re.search(r'rt_return\(g,\s*g->eax', shim):
+            return shim[:m.start()] + 'g->eax = (uint32_t)' + shim[m.start():], rec
+        return None, 'takes it already'
+    except Exception as exc:                          # noqa: BLE001 - a refresh never fails a row
+        return None, 'exception %r' % (exc,)
+
+
 def align_shim_247(entry, shim, header_text, fname):
     """Compatibility entry point (the population proof and the control): align the row's OWN call."""
     if not enabled():
@@ -360,6 +386,10 @@ def _refresh_one(entry, shim_path, judge):
         header_text = open(hdr, encoding='utf-8', errors='replace').read()
         records = []
         text = shim
+        new, rec = _take_return(text, fname, header_text)
+        if new is not None:
+            text = new
+            records.append(rec)
         # Each by-name call in the shim is its OWN decision. The first version made the row's own call a
         # precondition, and the known answer showed what that cost: 10007ae0's own header declares pnx_st
         # (the x87 view, refused below), so the rule gave up entirely and never fixed the stale

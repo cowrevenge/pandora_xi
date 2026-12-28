@@ -26,7 +26,7 @@ uint32_t t1;
     uint32_t t9;
 
     *out_edx = in_edx;
-    t1 = (CTkMenuWind_CTkMenuWind_send_trade_reply(0xffffffffu, (pnx_esp - 0x8u), 0xffffffffu, 0u, 0u, 0u), 0u);
+    t1 = CTkMenuWind_CTkMenuWind_send_trade_reply(0xffffffffu, (pnx_esp - 0x8u), 0xffffffffu, 0u, 0u, 0u);
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, in_eax, (*out_edx), in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);

@@ -18,12 +18,12 @@ extern uintptr_t system_message_show_formatted(uint32_t, uintptr_t, uintptr_t, u
 #ifdef XI_JUDGE32
 #include "BuyYnCallBack_101de640.h"
 #ifdef XI_STACK
-#define BuyYnCallBack(sp, a0, a1, a2, a3, a5, a6) (BuyYnCallBack)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define BuyYnCallBack(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(BuyYnCallBack)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #else
-#define BuyYnCallBack(sp, a0, a1, a2, a3, a5, a6) (BuyYnCallBack)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define BuyYnCallBack(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(BuyYnCallBack)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #endif
 #else
-extern void BuyYnCallBack(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+extern uintptr_t BuyYnCallBack(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define BuyYnCallBack(sp, ...) (BuyYnCallBack)(__VA_ARGS__)
 #endif
 /* not converted yet: menu_holdtime_fn_10210e30 */
@@ -51,7 +51,7 @@ void BuyCallBack(uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uint32_t in_ea
 #define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(uint32_t *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(uintptr_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10077ed0_v111 *)(uintptr_t)(xi_my + (-84)))
+#define l_54 (*(struct o_10077ed0_v112 *)(uintptr_t)(xi_my + (-84)))
 #else
     uintptr_t l_78;
     uintptr_t l_74;
@@ -62,7 +62,7 @@ void BuyCallBack(uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uint32_t in_ea
     uintptr_t l_60;
     uint32_t l_5c;
     uintptr_t l_58;
-    struct o_10077ed0_v111 l_54;
+    struct o_10077ed0_v112 l_54;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -77,7 +77,7 @@ void BuyCallBack(uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uint32_t in_ea
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     l_58 = in_esi;
     if (((int32_t)arg1) <= 0)
@@ -123,7 +123,7 @@ L_101de629:;
     l_5c = 0u;
     l_60 = 0u;
     *out_edx = in_edx;
-    t7 = (BuyYnCallBack(-104, 0u, 0u, in_eax, (*out_edx), out_ecx, out_edx), 0u);
+    t7 = BuyYnCallBack(-104, 0u, 0u, in_eax, (*out_edx), out_ecx, out_edx);
     t8 = (*out_edx);
     *out_edx = t8;
     return;

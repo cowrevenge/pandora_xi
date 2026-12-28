@@ -37,7 +37,7 @@ void YmMldRes_InitArea(uint32_t pnx_entry, void *self, uintptr_t arg1, struct o_
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    struct o_10003710_v50 *t4;
+    struct o_10003710_v53 *t4;
     uintptr_t t5;
     uintptr_t t6;
     switch (pnx_entry)

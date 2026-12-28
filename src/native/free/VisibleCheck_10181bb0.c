@@ -22,7 +22,7 @@ uint32_t VisibleCheck(struct o_10181bb0_0 *arg2, uintptr_t in_eax, uintptr_t in_
 #define l_54 (*(float *)(uintptr_t)(xi_my + (-84)))
 #define l_50 (*(float *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(float *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_101d4080_v21 *)(uintptr_t)(xi_my + (-72)))
+#define l_48 (*(struct o_n7655 *)(uintptr_t)(xi_my + (-72)))
 #define l_3c (*(struct o_10024410_9 *)(uintptr_t)(xi_my + (-60)))
 #define l_30 (*(struct o_10024410_9 *)(uintptr_t)(xi_my + (-48)))
 #define l_24 (*(struct o_10024410_9 *)(uintptr_t)(xi_my + (-36)))
@@ -43,7 +43,7 @@ uint32_t VisibleCheck(struct o_10181bb0_0 *arg2, uintptr_t in_eax, uintptr_t in_
     float l_54;
     float l_50;
     float l_4c;
-    struct o_101d4080_v21 l_48;
+    struct o_n7655 l_48;
     struct o_10024410_9 l_3c;
     struct o_10024410_9 l_30;
     struct o_10024410_9 l_24;

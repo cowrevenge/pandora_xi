@@ -154,7 +154,7 @@ E_102d0fe3:
     t9 = eax * 4u + ebx + 0xc80u;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t10 = (atrac3_enc_sum_doubled(XI_CAST(uint32_t *, t9), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t10 = (atrac3_enc_sum_doubled(XI_CAST(uint32_t *, t9), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     if (xi_ld32(XI_PTR(unsigned char *, ebx + (uint32_t)((int32_t)ebp >> 6u) * 0x20u + ((int32_t)t10 > 30) * 0x218u + 0x128u)) != 7u)
     {
         esi = (int32_t)t10 > 30;
@@ -268,7 +268,7 @@ L_102d117d: ;
 E_102d117d:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-        t23 = (atrac3_enc_sum_doubled(XI_CAST(uint32_t *, edi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t23 = (atrac3_enc_sum_doubled(XI_CAST(uint32_t *, edi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t24 = arg_0x10;
         xi_st32(XI_PTR(unsigned char *, arg3 + t24 * 4u), (uint32_t)(t23));
         if ((int32_t)esi >= (int32_t)t23)

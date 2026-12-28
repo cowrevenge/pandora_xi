@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "D3DX_png_do_dither_102f171f.h"
 
-void D3DX_png_do_dither(uintptr_t self, uint8_t *arg4, struct o_100e5e80_8 *arg2, uint8_t *arg3, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_edx)
+uint32_t D3DX_png_do_dither(uintptr_t self, uint8_t *arg4, struct o_100e5e80_8 *arg2, uint8_t *arg3, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
@@ -70,15 +70,15 @@ L_102f1788:;
     eax = loc_c;
     ecx = 0xf8u;
 L_102f178b:;
-    t10 = ((struct o_100eb710_v10 *)edi)->f_9;
-    ((struct o_100eb710_v10 *)edi)->f_b = (uint8_t)((uint8_t)t10);
-    ((struct o_100eb710_v10 *)edi)->f_8 = (uint8_t)3u;
-    ((struct o_100eb710_v10 *)edi)->f_a = (uint8_t)1u;
+    t10 = ((struct o_100eb710_v11 *)edi)->f_9;
+    ((struct o_100eb710_v11 *)edi)->f_b = (uint8_t)((uint8_t)t10);
+    ((struct o_100eb710_v11 *)edi)->f_8 = (uint8_t)3u;
+    ((struct o_100eb710_v11 *)edi)->f_a = (uint8_t)1u;
     t11 = ((((uint8_t)t10) * eax) + 7u) >> 3u;
-    ((struct o_100eb710_v10 *)edi)->f_4 = t11;
+    ((struct o_100eb710_v11 *)edi)->f_4 = t11;
 L_102f1828:;
     *out_edx = edx;
-    return;
+    return eax;
 L_102f17aa:;
     if (((uint8_t)((uint32_t)ecx)) != 6u)
     {
@@ -88,7 +88,7 @@ L_102f17aa:;
     {
         goto L_102f1803;
     }
-    if (((struct o_100eb710_v10 *)edi)->f_9 != 8u)
+    if (((struct o_100eb710_v11 *)edi)->f_9 != 8u)
     {
         goto L_102f1803;
     }
@@ -128,7 +128,7 @@ L_102f1803:;
         }
         else
         {
-            if (((struct o_100eb710_v10 *)edi)->f_9 != 8u)
+            if (((struct o_100eb710_v11 *)edi)->f_9 != 8u)
             {
                 edx = in_edx;
             }

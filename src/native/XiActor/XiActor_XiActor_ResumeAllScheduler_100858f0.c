@@ -90,7 +90,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 eax = t10;
                 edx = t11;
                 pnx_esp = pnx_sp0_src - 0x8u;
-                t12 = (YmParentTask_Resume(XI_CAST(unsigned char *, eax), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t12 = YmParentTask_Resume(XI_CAST(unsigned char *, eax), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
                 t13 = (*out_edx);
                 eax = t12;
                 edx = t13;
@@ -149,7 +149,7 @@ L_10085940: ;
                 eax = t22;
                 edx = t23;
                 pnx_esp = pnx_sp0_src - 0x8u;
-                t24 = (YmParentTask_Resume(XI_CAST(unsigned char *, eax), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t24 = YmParentTask_Resume(XI_CAST(unsigned char *, eax), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
                 eax = t24;
             }
         }

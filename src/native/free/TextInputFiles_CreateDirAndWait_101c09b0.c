@@ -14,7 +14,7 @@ uint32_t TextInputFiles_CreateDirAndWait(uint32_t pnx_entry, unsigned char *self
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t loc_20c;
     uint32_t t1;
@@ -77,7 +77,7 @@ E_101c09dd:
     *out_eax = eax;
     t5 = xi_ld32(self + (496));
     pnx_esp = pnx_sp0_src - 0x208u;
-    t6 = (TextInputFiles_WaitEvent18At8((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (TextInputFiles_WaitEvent18At8((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     eax = t6;
@@ -105,7 +105,7 @@ E_101c09f4:
 E_101c09fd:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x208u;
-    t12 = (TextInputFiles_SignalMember8((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (TextInputFiles_SignalMember8((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t12;
 E_101c0a08:
     *out_ebx = xi_ld32(pnx_sp0 + (-516));

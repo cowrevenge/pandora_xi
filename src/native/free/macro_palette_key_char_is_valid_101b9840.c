@@ -5,7 +5,7 @@
 void macro_palette_key_char_is_valid(uintptr_t param_1, uintptr_t *out_eax)
 {
     char cVar1;
-    cVar1 = ((struct o_10067de0_1 *)param_1)->f_0;
+    cVar1 = ((struct o_10064440_0 *)param_1)->f_0;
     while (1)
     {
         if (cVar1 == '\0')
@@ -17,8 +17,8 @@ void macro_palette_key_char_is_valid(uintptr_t param_1, uintptr_t *out_eax)
         {
             break;
         }
-        cVar1 = ((struct o_10067de0_v9 *)param_1)[1].f_0;
-        param_1 = (uintptr_t)((((struct o_10067de0_v9 *)param_1) + (1)));
+        cVar1 = ((struct o_10064440_v2 *)param_1)[1].f_0;
+        param_1 = (uintptr_t)((((struct o_10064440_v2 *)param_1) + (1)));
     }
     *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
     return;

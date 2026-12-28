@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "CTkLootMenuSubA_OnKeyDown_1013f5a0.h"
 
-void CTkLootMenuSubA_OnKeyDown(struct o_1013f5a0_0 *self, uint32_t arg1, uint32_t arg2)
+uint32_t CTkLootMenuSubA_OnKeyDown(struct o_1013f5a0_0 *self, uint32_t arg1, uint32_t arg2)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     if (((uint32_t)((int16_t)arg1)) == 5u)
     {
         goto L_1013f5b4;
@@ -15,8 +15,7 @@ void CTkLootMenuSubA_OnKeyDown(struct o_1013f5a0_0 *self, uint32_t arg1, uint32_
         goto L_1013f5ca;
     }
     self->f_18 = (uint8_t)3u;
-    ((uint32_t)((int16_t)arg1)) - 6u;
-    return;
+    return (uint32_t)(((uint32_t)((int16_t)arg1)) - 6u);
 L_1013f5b4:;
     if (((uint32_t)((int16_t)arg2)) == 1u)
     {
@@ -28,13 +27,12 @@ L_1013f5b4:;
         goto L_1013f5ca;
     }
     self->f_18 = (uint8_t)2u;
-    ((uint32_t)((int16_t)arg2)) - 2u;
-    return;
+    return (uint32_t)(((uint32_t)((int16_t)arg2)) - 2u);
 L_1013f5c6:;
     self->f_18 = (uint8_t)1u;
     eax = ((uint32_t)((int16_t)arg2)) - 1u;
 L_1013f5ca:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

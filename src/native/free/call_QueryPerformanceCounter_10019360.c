@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "call_QueryPerformanceCounter_10019360.h"
 
-void call_QueryPerformanceCounter(uint32_t pnx_entry, struct o_10019360_1 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t call_QueryPerformanceCounter(uint32_t pnx_entry, struct o_10019360_1 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uint32_t edx;
     uintptr_t t1;
     uint32_t t2;
@@ -25,8 +25,8 @@ E_10019360:;
     edx = t2;
 E_1001936a:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define call_QueryPerformanceCounter(a0, a1, a2, a3, a4) call_QueryPerformanceCounter(((a0) == 0x1001936au ? 1u : 0u), (struct o_10019360_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))
+#define call_QueryPerformanceCounter(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)call_QueryPerformanceCounter(((a0) == 0x1001936au ? 1u : 0u), (struct o_10019360_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4)))

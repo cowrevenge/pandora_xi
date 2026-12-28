@@ -27,9 +27,9 @@ uintptr_t YmAttachments_fn_1003b980(struct o_1003b980_0 *arg1, struct o_1001e7d0
     d6 = (double)((float)xi_fr(pnx_fcw, d5 * d5));
     d7 = (double)((float)(-xi_fr(pnx_fcw, atan2(d5, d1))));
     d8 = (double)((float)xi_fr(pnx_fcw, atan2(d3, xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, d6 + d2))))));
-    *out_eax = ((struct o_n8348 *)g_1047cf7c)->a_0[0].f_0;
+    *out_eax = ((struct o_n8405 *)g_1047cf7c)->a_0[0].f_0;
     *out_edx = cow_f2bits(d7);
-    t9 = ((struct o_n8348 *)g_1047cf7c)->a_0[0].f_0;
+    t9 = ((struct o_n8405 *)g_1047cf7c)->a_0[0].f_0;
     t10 = XI_CALL_AT(0, (uintptr_t)((struct o_1003b980_v6 *)t9)->f_58, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)g_1047cf7c, (uintptr_t)arg1, (uintptr_t)0u, (uintptr_t)((uint32_t)((uint32_t)cow_f2bits(d7))), (uintptr_t)((uint32_t)((uint32_t)cow_f2bits(d8))));
     t11 = (uint32_t)(*out_edx);
     d12 = xi_fr(pnx_fcw, ((double)arg1->f_30) + ((double)arg2->f_0));

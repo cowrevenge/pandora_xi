@@ -5,8 +5,8 @@
 void CDynamicOutputPin_inner_add_ref(uint32_t in_edx, uintptr_t arg_0x4)
 {
     XI_ENTER
-    struct o_1000f790_v127 **t1;
-    t1 = ((struct o_1000f790_v127 ***)arg_0x4)[-2];
+    struct o_1000be50_v51 **t1;
+    t1 = ((struct o_1000be50_v51 ***)arg_0x4)[-2];
     arg_0x4 = (uintptr_t)t1;
     (void)XI_CALL_AT(0, (uintptr_t)(*t1)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)(*t1), (uintptr_t)in_edx);
     return;

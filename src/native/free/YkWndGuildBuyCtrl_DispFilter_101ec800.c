@@ -42,7 +42,7 @@ extern void YkWndGuildBuyCtrl_DispFilter_shared_step_a(uintptr_t, uintptr_t, uin
 #else
 extern void YkWndGuildBuyCtrl_DispFilter_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, ...);
 #endif
-uint32_t YkWndGuildBuyCtrl_DispFilter(uintptr_t self, uint16_t *arg1, struct o_101ec800_2 *arg2, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t YkWndGuildBuyCtrl_DispFilter(uintptr_t self, uint16_t *arg1, struct o_101ec800_2 *arg2, uint32_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
@@ -50,8 +50,8 @@ uint32_t YkWndGuildBuyCtrl_DispFilter(uintptr_t self, uint16_t *arg1, struct o_1
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edi;
-    uintptr_t edx;
+    uint32_t edi = in_edi;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uintptr_t t10;
     uintptr_t t11;
@@ -135,7 +135,7 @@ L_101ec851:;
         goto L_101ec90d;
     }
     *out_edx = edx;
-    t6 = (MenuPanels_do_known_abilities_bits_get(ecx, out_eax, out_ecx, out_edx), 0u);
+    t6 = (MenuPanels_do_known_abilities_bits_get(ecx, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     t7 = (*out_edx);
     if (((uint8_t)t6) == 0u)
     {
@@ -148,7 +148,7 @@ L_101ec851:;
 L_101ec8a3:;
     t8 = arg2->f_14c8;
     *out_eax = (uint32_t)eax;
-    t9 = (YkWndGuildBuyCtrl_DispFilter_shared_step((uintptr_t)((void *)ecx), t8, edi, 1u, (uint32_t)(*out_eax), t8, out_eax, t8, edi, 1u), 0u);
+    t9 = (YkWndGuildBuyCtrl_DispFilter_shared_step((uintptr_t)((void *)ecx), t8, edi, 1u, (uint32_t)(*out_eax), t8, out_eax, t8, edi, 1u), (uint32_t)(*out_eax));
     t10 = (uintptr_t)((void *)(*out_ecx));
     t11 = (*out_edx);
     if (((uint8_t)t9) == 0u)
@@ -163,7 +163,7 @@ L_101ec8a3:;
 L_101ec8c3:;
     t12 = arg2->f_14c8;
     *out_eax = t12;
-    t13 = (YkWndGuildBuyCtrl_DispFilter_shared_step_a((uintptr_t)((void *)(*out_ecx)), t12, edi, 1u, (uint32_t)(*out_eax), edx, out_eax, t12, edi, 1u), 0u);
+    t13 = (YkWndGuildBuyCtrl_DispFilter_shared_step_a((uintptr_t)((void *)(*out_ecx)), t12, edi, 1u, (uint32_t)(*out_eax), edx, out_eax, t12, edi, 1u), (uint32_t)(*out_eax));
     t14 = (*out_edx);
     if (((uint8_t)t13) == 0u)
     {
@@ -207,4 +207,4 @@ L_101ec912:;
 #undef YkWndGuildBuyCtrl_DispFilter_shared_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndGuildBuyCtrl_DispFilter(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) YkWndGuildBuyCtrl_DispFilter((uintptr_t)(uintptr_t)(a0), (uint16_t *)(uintptr_t)(a1), (struct o_101ec800_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define YkWndGuildBuyCtrl_DispFilter(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) YkWndGuildBuyCtrl_DispFilter((uintptr_t)(uintptr_t)(a0), (uint16_t *)(uintptr_t)(a1), (struct o_101ec800_2 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

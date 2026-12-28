@@ -20,9 +20,9 @@ uint32_t CMoGeneratorClone_CreateInstance(uint32_t pnx_entry, unsigned char *sel
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t eax;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -93,7 +93,7 @@ E_100536e5:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t3 = (CMoGeneratorRes_Constructor(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t3 = (CMoGeneratorRes_Constructor(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t4 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032b69cu));
         xi_st32(XI_PTR(unsigned char *, esi) + (48), (uint32_t)(0x1032b680u));
@@ -130,7 +130,7 @@ E_10053709:
     t9 = (YmResourceFile_SetDvdPos(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
-    t11 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, esi + 0x30u), arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, esi + 0x30u), arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg2));
     *out_edx = arg2;
     (CMoAttachments_SetTarget(XI_CAST(unsigned char *, esi + 0x30u), arg2, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -146,7 +146,7 @@ E_10053709:
     xi_st32(XI_PTR(unsigned char *, esi) + (36), (uint32_t)(t15));
     *out_eax = t14;
     *out_edx = t12;
-    t16 = (YmResource_fn_10072030(XI_CAST(struct YmResource *, esi), edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = YmResource_fn_10072030(XI_CAST(struct YmResource *, esi), edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     t17 = (*out_edx);
     if (arg_0xc == 0u)
     {

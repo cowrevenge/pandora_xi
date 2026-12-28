@@ -36,7 +36,7 @@ uint32_t atrac3_dec_reinit(uint32_t pnx_entry, struct o_102c9d40_0 *arg1, uint32
 E_102ca130:;
     *out_eax = (uintptr_t)arg1;
     *out_edx = in_edx;
-    t1 = (atrac3_dec_select_format(-8, (uintptr_t)arg1, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx), 0u);
+    t1 = (atrac3_dec_select_format(-8, (uintptr_t)arg1, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
     t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;

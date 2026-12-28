@@ -28,7 +28,7 @@ double d14;
     double d7;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t loc_10;
     uint32_t loc_14;
     double loc_4_f;
@@ -146,7 +146,7 @@ E_1001a904:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t3));
     *out_eax = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t4 = (YmResourceFile_fn_10072fb0(t3, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (YmResourceFile_fn_10072fb0(t3, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t4;
 E_1001a912:
     t5 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (52));
@@ -185,7 +185,7 @@ E_1001a94d:
     *out_edx = edx;
     t10 = (XI_GLOBAL(uint32_t, 0x1047d128u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t11 = (YmResourceFile_fn_10072fb0(t9, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t11 = (YmResourceFile_fn_10072fb0(t9, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     eax = t11;
@@ -211,7 +211,7 @@ E_1001a97c:
     *out_edx = t16;
     t17 = (XI_GLOBAL(uint32_t, 0x1047d128u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t18 = (YmResourceFile_fn_10072fb0(t16, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t18 = (YmResourceFile_fn_10072fb0(t16, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t19 = (*out_ecx);
     t20 = (*out_edx);
     eax = t18;

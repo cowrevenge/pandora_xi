@@ -42,7 +42,7 @@ uint32_t eax;
     }
 E_101609f0:
     *out_edx = in_edx;
-    t1 = (Acter_NoneOfIdsInTable((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (Acter_NoneOfIdsInTable((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)

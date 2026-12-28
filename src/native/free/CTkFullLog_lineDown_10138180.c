@@ -31,9 +31,9 @@ uint32_t CTkFullLog_lineDown(struct o_10138180_0 *self, uintptr_t in_df, uintptr
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uint32_t ebx;
+    uintptr_t ebx = in_ebx;
     uint32_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
@@ -84,14 +84,14 @@ uint32_t CTkFullLog_lineDown(struct o_10138180_0 *self, uintptr_t in_df, uintptr
     }
     eax = self->f_20;
     self->f_20 = (uint32_t)(((uint32_t)eax) + 0x64u);
-    return ((((uint32_t)eax) + 0x64u) & 0xffffff00u) | ((uint8_t)ebx);
+    return ((((uint32_t)eax) + 0x64u) & 0xffffff00u) | ((uint8_t)((uint32_t)ebx));
 L_101381ed:;
     if (((int32_t)((uint32_t)eax)) >= 100)
     {
         self->f_20 = (uint32_t)(((uint32_t)eax) - 0x64u);
         eax = ((uint32_t)eax) - 0x64u;
     }
-    return (((uint32_t)eax) & 0xffffff00u) | ((uint8_t)ebx);
+    return (((uint32_t)eax) & 0xffffff00u) | ((uint8_t)((uint32_t)ebx));
     return (uint32_t)eax;
 }
 

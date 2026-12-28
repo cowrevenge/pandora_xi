@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmScheduler_CalcTotalFrame_10056ae0.h"
 
-void YmScheduler_CalcTotalFrame(unsigned char *self)
+uint32_t YmScheduler_CalcTotalFrame(unsigned char *self)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edi;
     uint32_t edx;
     uint32_t esi;
@@ -35,5 +35,5 @@ L_10056aed: ;
     eax = eax + (edx >> 8u & 0x1fu) * 4u;
 L_10056b12: ;
     xi_st32(self + (124), (uint32_t)(esi));
-    return;
+    return (uint32_t)(eax);
 }

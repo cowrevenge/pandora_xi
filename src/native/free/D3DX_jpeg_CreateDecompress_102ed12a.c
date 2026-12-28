@@ -33,7 +33,7 @@ void D3DX_jpeg_CreateDecompress(struct o_102ed12a_0 *arg1, uint32_t arg2, uint32
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = (uint32_t)(*out_edx);
     struct o_102ed12a_t3 *t1;
     uintptr_t t10;
     uintptr_t t11;
@@ -42,10 +42,10 @@ void D3DX_jpeg_CreateDecompress(struct o_102ed12a_0 *arg1, uint32_t arg2, uint32
     struct o_102ed12a_t3 *t3;
     struct o_102ed12a_t3 *t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     void *t7;
     uintptr_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     arg1->f_4 = 0;
     if (arg2 != 0x3du)
     {
@@ -77,7 +77,7 @@ void D3DX_jpeg_CreateDecompress(struct o_102ed12a_0 *arg1, uint32_t arg2, uint32
     arg1->f_0 = t4;
     arg1->f_c = (uint8_t)1u;
     *out_edx = (uintptr_t)t4;
-    *out_eax = ((XI_AT(-16) D3DX_jinit_memory_mgr(((void *)(*out_ecx)), (struct o_102f6839_1 *)arg1, (uint32_t)edx, out_ecx, out_edx)), 0u);
+    *out_eax = (XI_AT(-16) D3DX_jinit_memory_mgr(((void *)(*out_ecx)), (struct o_102f6839_1 *)arg1, (uint32_t)edx, out_ecx, out_edx));
     t5 = (uint32_t)(*out_edx);
     arg1->f_8 = 0u;
     arg1->f_14 = 0u;
@@ -106,10 +106,10 @@ L_102ed1b4:;
     eax = (uintptr_t)(((uint32_t *)eax) + (1));
     ecx = ((uint32_t)ecx) - 1u;
     *out_eax = eax;
-    t6 = (D3DX_jinit_marker_reader(-28, ecx, (uintptr_t)arg1, out_eax, out_edx), 0u);
+    t6 = (D3DX_jinit_marker_reader(-28, ecx, (uintptr_t)arg1, out_eax, out_edx), (*out_eax));
     t7 = ((void *)(*out_ecx));
     t8 = (*out_edx);
-    t9 = (D3DX_jinit_input_controller(-16, (uintptr_t)t7, (uintptr_t)arg1, t8, out_eax, out_edx), 0u);
+    t9 = (D3DX_jinit_input_controller(-16, (uintptr_t)t7, (uintptr_t)arg1, t8, out_eax, out_edx), (*out_eax));
     t10 = (*out_edx);
     if (g_103ce448 != 2u)
     {
@@ -119,7 +119,7 @@ L_102ed1b4:;
     {
         eax = t9;
         edx = t10;
-        *out_eax = (uint32_t)eax;
+        *out_eax = eax;
         *out_edx = edx;
         t11 = XI_CALL_AT(-4, (uintptr_t)c_102f5979, 0x2u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 0u);
         t12 = (*out_edx);

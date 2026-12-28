@@ -29,7 +29,7 @@ uintptr_t XiString_Assign_n(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, 
 #endif
     uintptr_t af;
     uint32_t cf;
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t ebp;
     uintptr_t ecx;
     uintptr_t edi;
@@ -587,7 +587,7 @@ E_1018d520:;
         *out_eax = t7;
         *out_ecx = ecx;
         *out_edx = edx;
-        t8 = (TextInputFiles_GrowCapacity(t7, (uint32_t)ebp + 1u, out_eax), 0u);
+        t8 = (TextInputFiles_GrowCapacity(t7, (uint32_t)ebp + 1u, out_eax), (uint32_t)(*out_eax));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         ((struct o_1018d4a0_1 *)self)->f_8 = t8;

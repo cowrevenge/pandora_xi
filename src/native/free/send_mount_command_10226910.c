@@ -19,7 +19,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-132), (uint32_t)(arg1));
     *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x98u);
-    t1 = (MenuPanels_singleton_wrapper_a(arg1, (pnx_esp - 0x8u)), 0u);
+    t1 = MenuPanels_singleton_wrapper_a(arg1, (pnx_esp - 0x8u));
     t2 = (*out_edx);
     if (t1 != 0u)
     {

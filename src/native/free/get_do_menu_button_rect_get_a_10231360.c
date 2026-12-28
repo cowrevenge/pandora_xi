@@ -173,7 +173,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x90u);
     t16 = (*out_edx);
     xi_st32(pnx_sp0 + (-100), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-72))));
     pnx_esp = pnx_sp0_src - 0x64u;
-    t17 = (menu_button_rect_get(XI_CAST(unsigned char *, arg3), (uint32_t)(pnx_sp0_src + (uint32_t)(-72)), (uint32_t)(pnx_sp0_src + (uint32_t)(-72)), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = menu_button_rect_get(XI_CAST(unsigned char *, arg3), (uint32_t)(pnx_sp0_src + (uint32_t)(-72)), (uint32_t)(pnx_sp0_src + (uint32_t)(-72)), (uint32_t *)(uintptr_t)(out_edx));
     t18 = (*out_ecx);
     xi_st32(pnx_sp0 + (-100), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-104), (uint32_t)(ebx));

@@ -58,7 +58,7 @@ uint32_t eax;
                             eax = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
                             *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                            t1 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), eax, 0u, in_edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                            t1 = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), eax, 0u, in_edx, (uint32_t *)(uintptr_t)(out_edx));
                             t2 = (*out_edx);
                             eax = t1;
                             edx = t2;

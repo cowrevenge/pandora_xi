@@ -27,7 +27,7 @@ extern void D3DX_create_colorindex(uint32_t, uintptr_t, uintptr_t, uintptr_t, ui
 extern void D3DX_create_odither_tables(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define D3DX_create_odither_tables(sp, ...) (D3DX_create_odither_tables)(__VA_ARGS__)
 #endif
-void D3DX_start_pass_1_quant(uint32_t pnx_entry, void *self, struct o_10308374_2 *arg1, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t machine_ebp, uintptr_t machine_ebx, struct o_10308374_12 *machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void D3DX_start_pass_1_quant(uint32_t pnx_entry, void *self, struct o_10308374_2 *arg1, uint32_t in_cf, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t machine_ebp, uintptr_t machine_ebx, struct o_10308374_12 *machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -46,8 +46,8 @@ void D3DX_start_pass_1_quant(uint32_t pnx_entry, void *self, struct o_10308374_2
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uint32_t ebp;
-    uintptr_t ebx;
+    uint32_t ebp = in_ebp;
+    uintptr_t ebx = in_ebx;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
@@ -57,17 +57,17 @@ void D3DX_start_pass_1_quant(uint32_t pnx_entry, void *self, struct o_10308374_2
     uintptr_t t12;
     uintptr_t t13;
     uint32_t t14;
-    uint32_t t15;
+    uintptr_t t15;
     uint32_t t16;
-    uint32_t t17;
+    uintptr_t t17;
     uint32_t t18;
-    struct o_10308374_v109 *t2;
+    struct o_10308374_v111 *t2;
     uintptr_t t3;
-    struct o_102f5da8_v52 *t4;
+    struct o_102f5da8_v53 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
@@ -383,13 +383,13 @@ E_10308374:;
         if (arg1->f_64 != 3u)
         {
         E_10308432:;
-            ((struct o_1001b0f0_v29 *)edi)->f_4 = (uintptr_t)c_10307ebb;
+            ((struct o_1001b0f0_v30 *)edi)->f_4 = (uintptr_t)c_10307ebb;
             edx = in_edx;
         }
         else
         {
         E_10308429:;
-            ((struct o_1001b0f0_v29 *)edi)->f_4 = (uintptr_t)c_10307f43;
+            ((struct o_1001b0f0_v30 *)edi)->f_4 = (uintptr_t)c_10307f43;
             edx = in_edx;
         }
     }
@@ -405,16 +405,16 @@ E_10308374:;
             if (arg1->f_64 != 3u)
             {
             E_103083fe:;
-                ((struct o_1001b0f0_v29 *)edi)->f_4 = (uintptr_t)c_10307fd0;
+                ((struct o_1001b0f0_v30 *)edi)->f_4 = (uintptr_t)c_10307fd0;
             }
             else
             {
             E_103083f5:;
-                ((struct o_1001b0f0_v29 *)edi)->f_4 = (uintptr_t)c_103080bb;
+                ((struct o_1001b0f0_v30 *)edi)->f_4 = (uintptr_t)c_103080bb;
             }
         E_10308405:;
-            t14 = ((struct o_10308374_v126 *)edi)->f_1c;
-            ((struct o_10308374_v126 *)edi)->f_30 = 0u;
+            t14 = ((struct o_10308374_v128 *)edi)->f_1c;
+            ((struct o_10308374_v128 *)edi)->f_30 = 0u;
             if (((uint8_t)t14) != 0u)
             {
                 ecx = (uintptr_t)self;
@@ -424,20 +424,20 @@ E_10308374:;
             {
             E_1030840e:;
                 *out_eax = eax;
-                t15 = (D3DX_create_colorindex(-24, 0x0u, (uintptr_t)arg1, in_edi, in_cf, ebp, ebx, edi, in_edx, in_esi, in_of, ebx, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+                t15 = (D3DX_create_colorindex(-24, 0x0u, (uintptr_t)arg1, in_edi, in_cf, ebp, ebx, edi, in_edx, in_esi, in_of, ebx, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
                 t16 = (uint32_t)(*out_edx);
                 eax = t15;
                 ecx = (uintptr_t)arg1;
                 edx = t16;
             }
         E_10308415:;
-            if (((struct o_10308374_v154 *)edi)->f_34 == 0u)
+            if (((struct o_10308374_v157 *)edi)->f_34 == 0u)
             {
             E_1030841a:;
                 *out_edi = (uintptr_t)arg1;
                 *out_eax = eax;
                 *out_edx = edx;
-                t17 = (D3DX_create_odither_tables(-20, 0x0u, ebx, edi, 0u, ebx, edi, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, out_edx, &pnx_callee_esi), 0u);
+                t17 = (D3DX_create_odither_tables(-20, 0x0u, ebx, edi, 0u, ebx, edi, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
                 t18 = (uint32_t)(*out_edx);
                 eax = t17;
                 edx = t18;
@@ -451,22 +451,22 @@ E_10308374:;
             {
                 eax = (uint32_t)eax - 1u;
             E_103083b5:;
-                ((struct o_10308374_v174 *)edi)->f_54 = (uint8_t)0u;
-                t7 = ((struct o_10308374_v174 *)edi)->f_44;
-                ((struct o_10308374_v174 *)edi)->f_4 = (uintptr_t)c_103081ba;
+                ((struct o_10308374_v178 *)edi)->f_54 = (uint8_t)0u;
+                t7 = ((struct o_10308374_v178 *)edi)->f_44;
+                ((struct o_10308374_v178 *)edi)->f_4 = (uintptr_t)c_103081ba;
                 if (t7 != 0u)
                 {
                     ecx = (uintptr_t)self;
                     edx = in_edx;
-                    ebx = (uintptr_t)(&((struct o_10308374_v174 *)edi)->f_44);
+                    ebx = (uintptr_t)(&((struct o_10308374_v178 *)edi)->f_44);
                 }
                 else
                 {
-                    ebx = (uintptr_t)(&((struct o_10308374_v174 *)edi)->f_44);
+                    ebx = (uintptr_t)(&((struct o_10308374_v178 *)edi)->f_44);
                 E_103083c7:;
                     *out_esi = (uintptr_t)arg1;
                     *out_eax = eax;
-                    t8 = (uint32_t)((uint32_t)((XI_AT(-20) D3DX_alloc_fs_workspace(0u, self, ebp, ebx, edi, in_edx, in_esi, ebp, (uintptr_t *)ebx, edi, (struct o_1030833e_10 *)in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx)), 0u));
+                    t8 = ((XI_AT(-20) D3DX_alloc_fs_workspace(0u, self, ebp, ebx, edi, in_edx, in_esi, ebp, (uintptr_t *)ebx, edi, (struct o_1030833e_10 *)in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx)), (*out_eax));
                     t9 = (*out_ecx);
                     t10 = (*out_edx);
                     eax = t8;
@@ -532,4 +532,4 @@ E_10308439:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_start_pass_1_quant(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a13) D3DX_start_pass_1_quant(((a0) == 0x1030839bu ? 1u : (a0) == 0x1030839eu ? 2u : (a0) == 0x103083a1u ? 3u : (a0) == 0x103083b5u ? 4u : (a0) == 0x103083c7u ? 5u : (a0) == 0x103083ccu ? 6u : (a0) == 0x103083dau ? 7u : (a0) == 0x103083edu ? 8u : (a0) == 0x103083efu ? 9u : (a0) == 0x103083f5u ? 10u : (a0) == 0x103083feu ? 11u : (a0) == 0x10308405u ? 12u : (a0) == 0x1030840eu ? 13u : (a0) == 0x10308415u ? 14u : (a0) == 0x1030841au ? 15u : (a0) == 0x10308423u ? 16u : (a0) == 0x10308429u ? 17u : (a0) == 0x10308432u ? 18u : (a0) == 0x10308439u ? 19u : 0u), (void *)(uintptr_t)(a1), (struct o_10308374_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (struct o_10308374_12 *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define D3DX_start_pass_1_quant(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a13) D3DX_start_pass_1_quant(((a0) == 0x1030839bu ? 1u : (a0) == 0x1030839eu ? 2u : (a0) == 0x103083a1u ? 3u : (a0) == 0x103083b5u ? 4u : (a0) == 0x103083c7u ? 5u : (a0) == 0x103083ccu ? 6u : (a0) == 0x103083dau ? 7u : (a0) == 0x103083edu ? 8u : (a0) == 0x103083efu ? 9u : (a0) == 0x103083f5u ? 10u : (a0) == 0x103083feu ? 11u : (a0) == 0x10308405u ? 12u : (a0) == 0x1030840eu ? 13u : (a0) == 0x10308415u ? 14u : (a0) == 0x1030841au ? 15u : (a0) == 0x10308423u ? 16u : (a0) == 0x10308429u ? 17u : (a0) == 0x10308432u ? 18u : (a0) == 0x10308439u ? 19u : 0u), (void *)(uintptr_t)(a1), (struct o_10308374_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (struct o_10308374_12 *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))

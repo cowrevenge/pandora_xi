@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "fclose_do_mdlview_printf_to_output_inner_step_102a8930.h"
 
-void fclose_do_mdlview_printf_to_output_inner_step(uintptr_t self, struct o_10065250_v108 *arg1, uint32_t arg2, uint32_t in_edi)
+void fclose_do_mdlview_printf_to_output_inner_step(uintptr_t self, struct o_10065250_v113 *arg1, uint32_t arg2, uint32_t in_edi)
 {
     uintptr_t eax;
     uint32_t ebp;
@@ -36,4 +36,4 @@ void fclose_do_mdlview_printf_to_output_inner_step(uintptr_t self, struct o_1006
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fclose_do_mdlview_printf_to_output_inner_step(a0, a1, a2, a3) fclose_do_mdlview_printf_to_output_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_10065250_v108 *)(uintptr_t)(a1), (a2), (a3))
+#define fclose_do_mdlview_printf_to_output_inner_step(a0, a1, a2, a3) fclose_do_mdlview_printf_to_output_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_10065250_v113 *)(uintptr_t)(a1), (a2), (a3))

@@ -27,7 +27,7 @@ uintptr_t sqmoMixerMotion_do_Create_wrapper_a(uint32_t pnx_entry, struct o_1027d
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    struct o_10003710_v50 *t1;
+    struct o_10003710_v53 *t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -74,7 +74,7 @@ E_1027d4a0:;
     t4 = arg1->f_24;
     *out_eax = t4;
     *out_ecx = t2;
-    t5 = (SqmoPlaybackChannel_Create_wrapper(-28, t4, t3, t2, (uintptr_t)t1, out_eax, out_ecx, out_edx), (struct o_1027d4a0_5 *)0);
+    t5 = (SqmoPlaybackChannel_Create_wrapper(-28, t4, t3, t2, (uintptr_t)t1, out_eax, out_ecx, out_edx), ((struct o_1027d4a0_5 *)(*out_eax)));
     t6 = (*out_ecx);
     if (arg1->f_34 == 0)
     {

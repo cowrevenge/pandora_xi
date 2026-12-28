@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void XiAtelMess_format_braced_shared_step(uintptr_t arg1, uint32_t arg2, uint32_t *arg3);
+uintptr_t XiAtelMess_format_braced_shared_step(uintptr_t arg1, uint32_t arg2, uint32_t *arg3);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiAtelMess_format_braced_shared_step(a0, a1, a2, a3) (XI_SP(a3) XiAtelMess_format_braced_shared_step((uintptr_t)(uintptr_t)(a0), (a1), (uint32_t *)(uintptr_t)(a2)))
+#define XiAtelMess_format_braced_shared_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a3) XiAtelMess_format_braced_shared_step((uintptr_t)(uintptr_t)(a0), (a1), (uint32_t *)(uintptr_t)(a2))))
 #endif

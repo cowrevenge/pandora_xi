@@ -14,7 +14,7 @@
 extern uintptr_t CD3DXCodec_Convert(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CD3DXCodec_Convert(sp, ...) (CD3DXCodec_Convert)(__VA_ARGS__)
 #endif
-void CD3DXCodec_P8_Encode(struct o_102e328e_0 *self, uint32_t in_fswx, uintptr_t arg_0x4, uint32_t arg_0x8, uintptr_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CD3DXCodec_P8_Encode(struct o_102e328e_0 *self, uint32_t in_fswx, uintptr_t arg_0x4, uint32_t arg_0x8, uintptr_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -26,11 +26,11 @@ void CD3DXCodec_P8_Encode(struct o_102e328e_0 *self, uint32_t in_fswx, uintptr_t
     double d13;
     double d14;
     double d15;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = (*out_edx);
     uintptr_t esi;
     uintptr_t t1;
     uint32_t t16;
@@ -56,12 +56,12 @@ void CD3DXCodec_P8_Encode(struct o_102e328e_0 *self, uint32_t in_fswx, uintptr_t
         eax = t2;
         ecx = (uintptr_t)t3;
     }
-    t4 = (uint32_t)((struct o_102e328e_v12 *)ecx)->f_18;
-    t5 = ((struct o_102e328e_v12 *)ecx)->f_1050;
+    t4 = (uint32_t)((struct o_102e328e_v13 *)ecx)->f_18;
+    t5 = ((struct o_102e328e_v13 *)ecx)->f_1050;
     t6 = (uint32_t)arg_0x4;
-    t7 = ((struct o_102e328e_v12 *)ecx)->f_1054;
+    t7 = ((struct o_102e328e_v13 *)ecx)->f_1054;
     t8 = arg_0x8;
-    t9 = ((struct o_102e328e_v12 *)ecx)->f_1058;
+    t9 = ((struct o_102e328e_v13 *)ecx)->f_1058;
     arg_0x4 = 0u;
     if (t9 == 0)
     {
@@ -75,12 +75,12 @@ void CD3DXCodec_P8_Encode(struct o_102e328e_0 *self, uint32_t in_fswx, uintptr_t
         arg_0x8 = 0x7f7fffffu;
         arg_0xc = 0u;
         ebx = 0u;
-        edi = (uintptr_t)(&((struct o_102e328e_v12 *)ecx)->p_38);
+        edi = (uintptr_t)(&((struct o_102e328e_v13 *)ecx)->p_38);
     L_102e32e1:;
-        d10 = xi_fr(pnx_fcw, ((double)((struct o_102e328e_v31 *)esi)->f_4) - ((double)((struct o_102e328e_v32 *)edi)->f_4));
-        d11 = xi_fr(pnx_fcw, ((double)((struct o_102e328e_v31 *)esi)->f_0) - ((double)((struct o_102e328e_v32 *)edi)->f_0));
-        d12 = xi_fr(pnx_fcw, ((double)((struct o_102e328e_v31 *)esi)[-1].f_c) - ((double)((struct o_102e328e_v32 *)edi)[-1].f_c));
-        d13 = xi_fr(pnx_fcw, ((double)((struct o_102e328e_v31 *)esi)[-1].f_8) - ((double)((struct o_102e328e_v32 *)edi)[-1].f_8));
+        d10 = xi_fr(pnx_fcw, ((double)((struct o_102e328e_v32 *)esi)->f_4) - ((double)((struct o_102e328e_v33 *)edi)->f_4));
+        d11 = xi_fr(pnx_fcw, ((double)((struct o_102e328e_v32 *)esi)->f_0) - ((double)((struct o_102e328e_v33 *)edi)->f_0));
+        d12 = xi_fr(pnx_fcw, ((double)((struct o_102e328e_v32 *)esi)[-1].f_c) - ((double)((struct o_102e328e_v33 *)edi)[-1].f_c));
+        d13 = xi_fr(pnx_fcw, ((double)((struct o_102e328e_v32 *)esi)[-1].f_8) - ((double)((struct o_102e328e_v33 *)edi)[-1].f_8));
         d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d10 * d10) + xi_fr(pnx_fcw, d11 * d11)) + xi_fr(pnx_fcw, d12 * d12)) + xi_fr(pnx_fcw, d13 * d13));
         d15 = (double)arg_0x8;
         if (!(d14 < d15))
@@ -99,26 +99,26 @@ void CD3DXCodec_P8_Encode(struct o_102e328e_0 *self, uint32_t in_fswx, uintptr_t
         arg_0xc = (uint32_t)(((uint32_t)arg_0xc) + 1u);
         if (((uint32_t)arg_0xc) < 0x100u)
         {
-            edi = (uintptr_t)((((struct o_102e328e_v32 *)edi) + (1)));
+            edi = (uintptr_t)((((struct o_102e328e_v33 *)edi) + (1)));
             goto L_102e32e1;
         }
         *((uint8_t *)edx) = (uint8_t)((uint8_t)ebx);
         arg_0x4 = (uint32_t)((uint32_t)arg_0x4 + 1u);
-        if ((uint32_t)arg_0x4 < (uint32_t)((struct o_102e328e_v12 *)ecx)->f_1058)
+        if ((uint32_t)arg_0x4 < (uint32_t)((struct o_102e328e_v13 *)ecx)->f_1058)
         {
             eax = arg_0x4;
             edx = (uintptr_t)(((uint8_t *)edx) + (1));
-            esi = (uintptr_t)((((struct o_102e328e_v31 *)esi) + (1)));
+            esi = (uintptr_t)((((struct o_102e328e_v32 *)esi) + (1)));
             goto L_102e32d2;
         }
         eax = arg_0x4;
         edx = (uintptr_t)(((uint8_t *)edx) + (1));
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef CD3DXCodec_Convert
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXCodec_P8_Encode(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a2) CD3DXCodec_P8_Encode((struct o_102e328e_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define CD3DXCodec_P8_Encode(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a2) CD3DXCodec_P8_Encode((struct o_102e328e_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

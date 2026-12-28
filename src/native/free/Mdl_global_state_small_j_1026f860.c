@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "Mdl_global_state_small_j_1026f860.h"
 
-void Mdl_global_state_small_j(uint32_t *arg1, uintptr_t *out_edx)
+uintptr_t Mdl_global_state_small_j(uint32_t *arg1, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     if (((int32_t)g_1099aed8) <= 0)
@@ -33,8 +33,8 @@ void Mdl_global_state_small_j(uint32_t *arg1, uintptr_t *out_edx)
         *arg1 = edx;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Mdl_global_state_small_j(a0, a1) Mdl_global_state_small_j((uint32_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define Mdl_global_state_small_j(a0, a1) ((uint32_t)(uintptr_t)Mdl_global_state_small_j((uint32_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

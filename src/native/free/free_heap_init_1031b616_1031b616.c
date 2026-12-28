@@ -164,8 +164,8 @@ E_1031b652:;
         goto L_1031b66f;
     }
 E_1031b657:;
-    *out_eax = (uintptr_t)((struct o_10316696_v76 *)eax);
-    t9 = ((uint32_t)free_old_sbh_new_region_1031c756(-4, 0x0u, ecx, (uintptr_t)((struct o_10316696_v76 *)eax), in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = (uintptr_t)((struct o_10316696_v77 *)eax);
+    t9 = ((uint32_t)free_old_sbh_new_region_1031c756(-4, 0x0u, ecx, (uintptr_t)((struct o_10316696_v77 *)eax), in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t10 = (*out_ecx);
     t11 = (uint32_t)(*out_edx);
     eax = t9;

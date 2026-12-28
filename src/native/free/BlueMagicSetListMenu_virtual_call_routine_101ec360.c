@@ -10,7 +10,7 @@ void BlueMagicSetListMenu_virtual_call_routine(struct o_101ec360_0 *self, uint32
     uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
-    struct o_100722c0_v179 *t4;
+    struct o_100722c0_v180 *t4;
     uintptr_t t5;
     uint32_t t6;
     if (((uint32_t)((int16_t)self->f_1c)) != arg1)

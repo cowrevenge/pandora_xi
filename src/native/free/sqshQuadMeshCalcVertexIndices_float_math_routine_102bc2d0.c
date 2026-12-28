@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshQuadMeshCalcVertexIndices_float_math_routine_102bc2d0.h"
 
-void sqshQuadMeshCalcVertexIndices_float_math_routine(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, float arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t sqshQuadMeshCalcVertexIndices_float_math_routine(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, float arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
@@ -11,7 +11,7 @@ double d1;
     double d5;
     double d7;
     double d8;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -85,5 +85,5 @@ L_102bc348: ;
         loc_1c = loc_1c + 4u;
         goto L_102bc319;
     }
-    return;
+    return (uint32_t)(eax);
 }

@@ -43,15 +43,15 @@ void YmTask_dtor_forward_helper_inner_step_inner_step_d(uintptr_t in_edx, uintpt
     }
     if (g_10667160 == 0)
     {
-        eax = (uintptr_t)g_10667160;
+        eax = g_10667160;
     }
     else
     {
-        eax = (uintptr_t)g_10667160;
+        eax = g_10667160;
         *out_eax = eax;
         t3 = (uint32_t)(XI_AT(-12) operator_delete(eax, out_eax, out_ecx));
         t4 = (*out_edx);
-        g_10667160 = 0;
+        g_10667160 = 0u;
         eax = t3;
         edx = t4;
     }

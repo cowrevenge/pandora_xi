@@ -27,7 +27,7 @@ void D3DX_post_process_prepass(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
     uintptr_t esi;
     uint32_t t1;
     uint32_t t10;
-    struct o_1000f790_v127 *t11;
+    struct o_1000be50_v51 *t11;
     uint32_t t12;
     uintptr_t t13;
     uint32_t t2;

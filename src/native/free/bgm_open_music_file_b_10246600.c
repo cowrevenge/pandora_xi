@@ -74,7 +74,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
     uint32_t t16;
     uintptr_t t17;
     uintptr_t t18;
-    uint32_t t19;
+    uintptr_t t19;
     uint32_t t2;
     uintptr_t t20;
     uintptr_t t21;
@@ -277,7 +277,7 @@ E_10246600:;
     l_44 = in_ebx;
     l_48 = in_ebp;
     l_4c = in_esi;
-    if (((struct o_n9026 *)g_10669108)->f_4 == 0u)
+    if (((struct o_n9085 *)g_10669108)->f_4 == 0u)
     {
         edi = (uint32_t)in_edi;
         loc_44 = in_ebx;
@@ -369,7 +369,7 @@ E_10246600:;
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
-            t13 = ((XI_AT(-92) fn_1031201e(esi, (uintptr_t)(&g_1034f2d0), out_eax, out_ecx, out_edx)), 0u);
+            t13 = ((XI_AT(-92) fn_1031201e(esi, (uintptr_t)(&g_1034f2d0), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
             t14 = (*out_ecx);
             t15 = (*out_edx);
             if (t13 != 0u)

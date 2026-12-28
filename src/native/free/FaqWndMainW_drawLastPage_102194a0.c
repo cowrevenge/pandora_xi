@@ -281,7 +281,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
     xi_st16(self + (566), (uint16_t)((uint16_t)((uint16_t)(t45 - t46) - t47)));
     *out_eax = (t36 & 0xffff0000u) | (uint16_t)(t42 + (uint16_t)(t39 + t40));
     *out_edx = (t38 & 0xffff0000u) | (uint16_t)((uint16_t)(t45 - t46) - t47);
-    t48 = (FDtBrowser_CurDepth(t44, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t48 = (FDtBrowser_CurDepth(t44, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t49 = (*out_edx);
     xi_st32(pnx_sp0 + (-52), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x52u));
     if ((uint16_t)t48 == 0u)

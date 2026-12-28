@@ -40,7 +40,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg1));
     *out_edx = t4;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = (macro_copy_name_checked(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = macro_copy_name_checked(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));

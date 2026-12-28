@@ -311,7 +311,7 @@ L_10173dc5: ;
     *out_eax = cow_f2bits(d9);
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-288));
     pnx_esp = pnx_sp0_src - 0x2d8u;
-    t12 = (dbg_draw(esi, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-288)), ebx, edi, esi, (pnx_esp - 0x10u), esi, pnx_st, pnx_top, 0u), 0u);
+    t12 = dbg_draw(esi, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-288)), ebx, edi, esi, (pnx_esp - 0x10u), esi, pnx_st, pnx_top, 0u);
     t13 = (*out_ecx);
     d14 = (double)(float)-(double)xi_ldf32(XI_PTR(unsigned char *, ebx) + (16));
     xi_stf32(pnx_sp0 + (-712), (float)((float)d14));

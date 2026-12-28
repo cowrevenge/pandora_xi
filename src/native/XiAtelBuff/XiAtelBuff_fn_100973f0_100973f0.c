@@ -124,7 +124,7 @@ E_10097438:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-            t4 = (XiSkeletonActor_XiSkeletonActor_refresh_part_visibility(XI_CAST(struct XiSkeletonActor *, ecx), loc_c, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t4 = XiSkeletonActor_XiSkeletonActor_refresh_part_visibility(XI_CAST(struct XiSkeletonActor *, ecx), loc_c, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
             t5 = (*out_edx);
             *out_edx = t5;
             XiSkeletonActor_XiSkeletonActor_any_part_shown(XI_CAST(struct XiSkeletonActor *, (self->field_0xa0)), 0u, edi, edx, 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);

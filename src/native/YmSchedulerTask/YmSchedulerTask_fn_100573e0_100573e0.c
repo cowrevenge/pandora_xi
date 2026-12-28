@@ -3,11 +3,11 @@
 #include "YmSchedulerTask_fn_100573e0_100573e0.h"
 #include "YmSchedulerTask_fn_10057cc0_10057cc0.h"
 
-void YmSchedulerTask_fn_100573e0(struct YmSchedulerTask *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t YmSchedulerTask_fn_100573e0(struct YmSchedulerTask *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -46,7 +46,7 @@ L_1005742f: ;
     self->tag = (void *)(uintptr_t)(t4);
 ;
     *out_edx = t4;
-    return;
+    return (uint32_t)(eax);
 L_10057461: ;
     if ((self->field_0x80) == 0u)
     {

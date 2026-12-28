@@ -10,7 +10,7 @@ void game_in_file_sqmoStreamChannel(struct o_102a4800_0 *arg1, uint32_t in_edi, 
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
     uintptr_t t1;
     uint32_t t2;

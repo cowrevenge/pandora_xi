@@ -4,8 +4,8 @@
 
 void NT_global_state_small_c(uintptr_t param_1)
 {
-    ((struct o_100f7790_v61 *)g_104df90c)->f_28 = (uint32_t)param_1;
-    ((struct o_100f7790_v61 *)g_104df90c)->f_10 = param_1;
+    ((struct o_100f7790_v62 *)g_104df90c)->f_28 = (uint32_t)param_1;
+    ((struct o_100f7790_v62 *)g_104df90c)->f_10 = param_1;
     return;
 }
 

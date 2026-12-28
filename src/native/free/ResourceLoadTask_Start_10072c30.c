@@ -10,12 +10,12 @@ void ResourceLoadTask_Start(struct o_10072c30_0 *self, uintptr_t *arg1, uintptr_
 #ifdef XI_STACK
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
-#define a_8 (*(uintptr_t **)(uintptr_t)(xi_my + (8)))
+#define a_8 (*(struct o_10062e80_v12 **)(uintptr_t)(xi_my + (8)))
 #else
     uintptr_t l_8;
     uintptr_t l_4;
-    uintptr_t *a_8;
-    a_8 = (uintptr_t *)arg2;
+    struct o_10062e80_v12 *a_8;
+    a_8 = (struct o_10062e80_v12 *)arg2;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t t1;

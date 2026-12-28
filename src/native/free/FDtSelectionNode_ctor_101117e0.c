@@ -23,7 +23,7 @@ void FDtSelectionNode_ctor(struct o_101117c0_0 *param_1, uint32_t param_2, uint3
     *out_eax = param_2;
     *out_esi = (uint32_t)(*out_ecx);
     (FDtSlot_ctor((uintptr_t)param_1, param_2, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-    (FDtCondition_ctor(in_esi + 108u, 0u, out_eax, out_edx), (uint32_t)(*out_eax));
+    (FDtCondition_ctor(in_esi + 108u, 0u, out_eax, out_edx), (*out_eax));
     param_1->f_0 = (void *)c_10332efc;
     *out_eax = (uintptr_t)param_1;
     return;

@@ -16,8 +16,8 @@ void FsTextInputDisplay_OnInitialUpdatePrimitive(unsigned char *self, uint32_t i
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 uint32_t eax;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = (*out_edx);
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -72,11 +72,11 @@ L_101b7f7e: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
     *out_ebx = 0u;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t9 = (CTkDrawMessageWindow_AddLine(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1062193cu))), 1u, in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x8u), 1u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t9 = CTkDrawMessageWindow_AddLine(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1062193cu))), 1u, in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x8u), 1u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t10 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
     *out_ebx = 0u;
-    t11 = (CTkDrawMessageWindow_AddLine(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621940u))), 1u, in_ebp, in_ebx, in_edi, t10, esi, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x8u), 1u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t11 = CTkDrawMessageWindow_AddLine(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621940u))), 1u, in_ebp, in_ebx, in_edi, t10, esi, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x8u), 1u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t12 = (*out_edx);
     if (esi != 1u)
     {

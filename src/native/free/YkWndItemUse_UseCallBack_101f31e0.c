@@ -33,30 +33,30 @@ extern uintptr_t YkWndItem_GetCurData(uintptr_t);
 extern void YkWndItemUse_UseCancelCallBack(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define YkWndItemUse_UseCancelCallBack(sp, ...) (YkWndItemUse_UseCancelCallBack)(__VA_ARGS__)
 #endif
-void YkWndItemUse_UseCallBack(uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YkWndItemUse_UseCallBack(uintptr_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;
     uint32_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     struct o_1005e2a0_0 *t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     uintptr_t t9;
     *out_edx = in_edx;
     t1 = g_10663740;
     t2 = ((struct o_1005e2a0_0 *)YkWndItem_GetCurData(-4, t1));
     t3 = (uint32_t)(*out_ecx);
-    t4 = (uint32_t)(*out_edx);
+    t4 = (*out_edx);
     if (arg_0x8 == 0u)
     {
         eax = (uintptr_t)t2;
@@ -77,7 +77,7 @@ void YkWndItemUse_UseCallBack(uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x
             *out_edx = edx;
             t5 = (CTkItemInfo_show_for_item_shared_step((uintptr_t)((struct o_1005e2a0_0 *)esi), out_eax), (uint32_t)(*out_eax));
             t6 = (uint32_t)(*out_ecx);
-            t7 = (uint32_t)(*out_edx);
+            t7 = (*out_edx);
             if (t5 == 0x12u)
             {
                 eax = t5;
@@ -95,7 +95,7 @@ void YkWndItemUse_UseCallBack(uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x
                 *out_edx = edx;
                 t9 = XI_CALL_AT(-8, (uintptr_t)c_101f0260, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((uint32_t)eax), (uintptr_t)t8, (uintptr_t)edi);
                 t10 = (uint32_t)(*out_ecx);
-                t11 = (uint32_t)(*out_edx);
+                t11 = (*out_edx);
                 eax = t9;
                 ecx = t10;
                 edx = t11;
@@ -114,4 +114,4 @@ void YkWndItemUse_UseCallBack(uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x
 #undef YkWndItemUse_UseCancelCallBack
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemUse_UseCallBack(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a1) YkWndItemUse_UseCallBack((a0), (a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define YkWndItemUse_UseCallBack(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a1) YkWndItemUse_UseCallBack((uintptr_t)(uintptr_t)(a0), (a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

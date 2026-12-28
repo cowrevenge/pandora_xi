@@ -24,8 +24,8 @@ uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_228;
     uint32_t t1;
     uint32_t t10;
@@ -312,7 +312,7 @@ E_10126d9f:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x23cu);
-    t59 = (NetCellFont_GetWord1A(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-548))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t59 = (NetCellFont_GetWord1A(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-548))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t60 = (*out_edx);
     eax = t59;
     edx = t60;
@@ -320,7 +320,7 @@ E_10126da8:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x23cu);
-    t61 = (CTkMsgWinData_get_line_count(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-548))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t61 = (CTkMsgWinData_get_line_count(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-548))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t62 = (*out_edx);
     edx = t62;
     edi = eax;
@@ -349,7 +349,7 @@ E_10126dde:
 E_10126de0:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x23cu);
-        t66 = (NetCellFont_GetByte9(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-548))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t66 = (NetCellFont_GetByte9(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-548))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t67 = (*out_edx);
         eax = t66;
         edx = t67;
@@ -365,7 +365,7 @@ L_10126df2: ;
 E_10126df2:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x23cu);
-    t84 = (NetCellFont_GetByte9(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-548))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t84 = (NetCellFont_GetByte9(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-548))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t85 = (*out_edx);
     eax = t84;
     edx = t85;

@@ -53,7 +53,7 @@ void Mdl_do_sqmdModelShow(uint32_t pnx_entry, void *self, struct o_10273830_2 *a
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     switch (pnx_entry)
@@ -98,7 +98,7 @@ E_10273838:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (sqmdModelShow(-16, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)arg1, (uintptr_t)(&g_1099b13c), (uintptr_t)arg1, (uintptr_t)(&g_1099b13c), out_eax, out_ecx, out_edx), 0u);
+    t1 = (sqmdModelShow(-16, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)arg1, (uintptr_t)(&g_1099b13c), (uintptr_t)arg1, (uintptr_t)(&g_1099b13c), out_eax, out_ecx, out_edx), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;

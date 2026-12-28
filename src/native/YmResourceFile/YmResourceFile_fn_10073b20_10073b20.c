@@ -29,12 +29,12 @@ void YmResourceFile_fn_10073b20(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     struct o_10073b20_v84 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uintptr_t t6;
     switch (pnx_entry)
     {
@@ -184,26 +184,26 @@ void YmResourceFile_fn_10073b20(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in
             break;
     }
 E_10073b20:;
-    if (((*((struct o_10073b20_v84 **)arg1))->f_18 & 0x7fffu) != 0u)
+    if (((*((struct o_n8476 **)arg1))->f_18 & 0x7fffu) != 0u)
     {
         eax = arg1;
         edx = 0x7fffu;
     }
     else
     {
-        ecx = (uintptr_t)(*((struct o_10073b20_v84 **)arg1));
+        ecx = (uintptr_t)(*((struct o_n8476 **)arg1));
     E_10073b32:;
-        if ((((struct o_10073b20_v75 *)ecx)->f_1a >> 2u) & 1u)
+        if ((((struct o_10073b20_v76 *)ecx)->f_1a >> 2u) & 1u)
         {
-            eax = ((uint32_t)arg1 & 0xffffff00u) | (((struct o_10073b20_v75 *)ecx)->f_1a >> 2u);
+            eax = ((uint32_t)arg1 & 0xffffff00u) | (((struct o_10073b20_v76 *)ecx)->f_1a >> 2u);
             edx = 0x7fffu;
             goto L_10073b76;
         }
-        eax = ((uint32_t)arg1 & 0xffffff00u) | (((struct o_10073b20_v75 *)ecx)->f_1a >> 2u);
+        eax = ((uint32_t)arg1 & 0xffffff00u) | (((struct o_10073b20_v76 *)ecx)->f_1a >> 2u);
     E_10073b3c:;
         *out_eax = eax;
         *out_edx = 0x7fffu;
-        t1 = (YmResource_YmResource_GetRootParent((struct o_10072240_0 *)ecx, out_eax), (struct o_10073b20_v84 *)0);
+        t1 = (YmResource_YmResource_GetRootParent((struct o_10072240_0 *)ecx, out_eax), ((struct o_10073b20_v84 *)(*out_eax)));
         t2 = (*out_edx);
         if ((t1->f_18 & ((uint16_t)t2)) != 0u)
         {
@@ -214,15 +214,15 @@ E_10073b20:;
         edx = t2;
         edi = (uintptr_t)t1;
     E_10073b49:;
-        if (((struct o_10073b20_v90 *)edi)->f_8 == 0)
+        if (((struct o_10073b20_v92 *)edi)->f_8 == 0)
         {
-            eax = ((struct o_10073b20_v90 *)edi)->f_8;
+            eax = ((struct o_10073b20_v92 *)edi)->f_8;
         E_10073b54:;
             ecx = 0u;
         }
         else
         {
-            eax = ((struct o_10073b20_v90 *)edi)->f_8;
+            eax = ((struct o_10073b20_v92 *)edi)->f_8;
         E_10073b50:;
             ecx = *((uint32_t *)eax);
         }
@@ -232,21 +232,21 @@ E_10073b20:;
         E_10073b5a:;
         L_10073b5b:;
         E_10073b5b:;
-            if (((struct o_10073b20_v90 *)ecx)->f_8 == 0)
+            if (((struct o_10073b20_v92 *)ecx)->f_8 == 0)
             {
-                eax = ((struct o_10073b20_v90 *)ecx)->f_8;
+                eax = ((struct o_10073b20_v92 *)ecx)->f_8;
             E_10073b66:;
                 esi = 0u;
             }
             else
             {
-                eax = ((struct o_10073b20_v90 *)ecx)->f_8;
+                eax = ((struct o_10073b20_v92 *)ecx)->f_8;
             E_10073b62:;
                 esi = *((uint32_t *)eax);
             }
         E_10073b68:;
             *out_edx = edx;
-            t3 = (CMoResource_Destroy(-12, ecx, eax, (*out_edx), esi, out_eax, out_edx), 0u);
+            t3 = (CMoResource_Destroy(-12, ecx, eax, (*out_edx), esi, out_eax, out_edx), (*out_eax));
             t4 = (*out_edx);
             if (esi != 0)
             {
@@ -263,7 +263,7 @@ E_10073b20:;
     L_10073b76:;
     E_10073b76:;
         *out_edx = edx;
-        t5 = (CMoResource_Destroy(-8, ecx, eax, (*out_edx), esi, out_eax, out_edx), 0u);
+        t5 = (CMoResource_Destroy(-8, ecx, eax, (*out_edx), esi, out_eax, out_edx), (*out_eax));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;

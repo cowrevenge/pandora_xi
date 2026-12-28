@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "rand_seed_1006bd90.h"
 
-void rand_seed(uint32_t arg1, uintptr_t *out_edx)
+uint32_t rand_seed(uint32_t arg1, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ecx;
     uintptr_t edx;
     uint32_t t1;
@@ -26,7 +26,7 @@ L_1006bd9a:;
     edx = (uintptr_t)(((uint32_t *)edx) + (1));
     g_10354040 = 0x270u;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

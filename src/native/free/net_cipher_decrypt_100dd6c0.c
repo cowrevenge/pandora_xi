@@ -114,7 +114,7 @@ E_100dd74a:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-1332));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1464));
     pnx_esp = pnx_sp0_src - 0x544u;
-    t4 = (MD5Update((uint32_t)(pnx_sp0_src + (uint32_t)(-1464)), (uint32_t)(pnx_sp0_src + (uint32_t)(-1332)), arg6 - 0x2cu, 0u, 0u, edi, esi, (pnx_esp - 0x98u), out_edx), 0u);
+    t4 = MD5Update((uint32_t)(pnx_sp0_src + (uint32_t)(-1464)), (uint32_t)(pnx_sp0_src + (uint32_t)(-1332)), arg6 - 0x2cu, 0u, 0u, edi, esi, (pnx_esp - 0x98u), out_edx);
     t5 = (*out_ecx);
     xi_st32(pnx_sp0 + (-1500), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1464))));
     pnx_esp = pnx_sp0_src - 0x548u;

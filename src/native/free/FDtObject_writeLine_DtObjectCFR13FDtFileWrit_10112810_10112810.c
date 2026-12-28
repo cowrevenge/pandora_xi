@@ -41,8 +41,8 @@ uint32_t FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810(uintptr_t arg4, u
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t eax;
-    uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t edx = in_edx;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;

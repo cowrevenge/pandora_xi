@@ -30,7 +30,7 @@ void file_request_list_dtor_wrapper(struct o_10227190_0 *self, uintptr_t in_edx,
     t2 = (uint32_t)(XI_AT(-8) operator_delete(t1, out_eax, &pnx_callee_ecx));
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = (uint32_t)((uint32_t)(file_request_list_cancel_and_free(-4, (uintptr_t)(&self->p_14), (*out_edx), out_eax, out_edx), 0u));
+    t4 = (file_request_list_cancel_and_free(-4, (uintptr_t)(&self->p_14), (*out_edx), out_eax, out_edx), (uint32_t)(*out_eax));
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
     (XI_AT(-4) fs_free_owned_pointer((uintptr_t *)self, t4, out_edx));

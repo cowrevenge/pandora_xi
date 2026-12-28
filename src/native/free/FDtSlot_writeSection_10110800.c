@@ -18,7 +18,7 @@ uint32_t FDtSlot_writeSection(unsigned char *self, uint32_t arg1, uint32_t in_ed
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;

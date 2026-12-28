@@ -53,7 +53,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t6 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (10));
             *out_eax = t6;
             pnx_esp = pnx_sp0_src - 0x4u;
-            t7 = (CheckUse_i_shared_step(t4, t6, t5, t4, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+            t7 = CheckUse_i_shared_step(t4, t6, t5, t4, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx));
             xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578474u))) + (32), (uint32_t)((uint16_t)t7));
             *out_eax = (uint16_t)t7;
             *out_edx = (XI_GLOBAL(uint32_t, 0x105781f8u));

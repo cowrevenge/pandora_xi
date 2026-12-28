@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void Mdl_global_state_small_j(uint32_t *arg1, uintptr_t *out_edx);
+uintptr_t Mdl_global_state_small_j(uint32_t *arg1, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define Mdl_global_state_small_j(a0, a1) Mdl_global_state_small_j((uint32_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define Mdl_global_state_small_j(a0, a1) ((uint32_t)(uintptr_t)Mdl_global_state_small_j((uint32_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))
 #endif

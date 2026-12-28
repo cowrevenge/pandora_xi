@@ -19,7 +19,7 @@ double d14;
     double d18;
     double d19;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edx;
     uint32_t loc_10;

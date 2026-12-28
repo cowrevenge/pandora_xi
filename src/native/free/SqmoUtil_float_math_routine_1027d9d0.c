@@ -22,11 +22,11 @@ double d12;
     double d15;
     double d16;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t10;
@@ -83,7 +83,7 @@ E_1027d9d0:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-    t1 = (SqmoKeyChannel_Create((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (SqmoKeyChannel_Create((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -98,7 +98,7 @@ E_1027d9da:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-    t5 = (sqmoKeyChannelNew(eax, t4 * 2u, 0u, 0u, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t5 = (sqmoKeyChannelNew(eax, t4 * 2u, 0u, 0u, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     ecx = t6;
@@ -111,7 +111,7 @@ E_1027d9f6:
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x1cu;
 
-    t8 = (SqmoKeyChannel_in_file_sqmoKeyChannel_b(XI_CAST(unsigned char *, (*out_ecx)), esi, edi, in_df, 0u, ebx, edi, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = SqmoKeyChannel_in_file_sqmoKeyChannel_b(XI_CAST(unsigned char *, (*out_ecx)), esi, edi, in_df, 0u, ebx, edi, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_ecx);
     eax = t8;
     ecx = t9;
@@ -210,7 +210,7 @@ E_1027daac:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-    t17 = (SqmoFrameChannel_in_file_sqmoMixerMotion((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (SqmoFrameChannel_in_file_sqmoMixerMotion((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t17;
 E_1027dab4:
     t18 = arg_0x8;
@@ -223,7 +223,7 @@ E_1027dab4:
     t19 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-    t20 = (chnBlendBuild_forward_helper(XI_CAST(unsigned char *, (*out_ecx)), t19, (pnx_esp - 0x8u), t19), 0u);
+    t20 = chnBlendBuild_forward_helper(XI_CAST(unsigned char *, (*out_ecx)), t19, (pnx_esp - 0x8u), t19);
     t21 = (*out_ecx);
     t22 = (*out_edx);
     ecx = t21;

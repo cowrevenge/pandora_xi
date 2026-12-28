@@ -3,18 +3,18 @@
 #include "YmResource_GetYmObject_10071c90.h"
 #include "YmScheduler_dtor_10071de0.h"
 
-uintptr_t YmResource_GetYmObject(struct o_10071a40_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YmResource_GetYmObject(struct o_10071a40_0 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     uint32_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)((XI_AT(-4) YmScheduler_dtor(self, eax, edx, out_edx)), 0u));
+    t1 = (XI_AT(-4) YmScheduler_dtor(self, eax, edx, out_edx));
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (!(arg1 & 1u))
@@ -37,4 +37,4 @@ uintptr_t YmResource_GetYmObject(struct o_10071a40_0 *self, uint32_t arg1, uint3
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResource_GetYmObject(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) YmResource_GetYmObject((struct o_10071a40_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define YmResource_GetYmObject(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) YmResource_GetYmObject((struct o_10071a40_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

@@ -28,7 +28,7 @@ void FFMsg_MsgOperation__PMsg_RemoveSendMessageFile(uint32_t pnx_entry, struct o
 #endif
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

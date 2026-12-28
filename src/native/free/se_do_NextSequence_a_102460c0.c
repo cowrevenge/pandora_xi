@@ -10,7 +10,7 @@ void se_do_NextSequence_a(uintptr_t param_1, uint32_t param_2, uint32_t param_3,
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t uVar1;
-    uVar1 = (LobbyThread_NextSequence((struct o_10073b20_v90 *)(*out_ecx), out_eax), (*out_eax));
+    uVar1 = (LobbyThread_NextSequence((struct o_10073b20_v92 *)(*out_ecx), out_eax), (*out_eax));
     SqsIopCommandEntry(0u, 0u, 2, param_1, uVar1, param_2 & 0x7f, param_3 & 0x7f, 0, 0, 0, (*out_eax), in_ebx, (*out_ecx), in_edi, in_esi, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     *out_eax = uVar1;
     return;

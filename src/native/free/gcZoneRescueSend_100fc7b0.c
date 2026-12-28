@@ -13,7 +13,7 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 uint32_t gcZoneRescueSend(uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
@@ -37,7 +37,7 @@ uint32_t gcZoneRescueSend(uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, ui
 L_100fc7ce:;
     return (uint32_t)eax & 0xffffff00u;
 L_100fc7d1:;
-    ((struct o_100fc7b0_v10 *)eax)->f_4 = arg1;
+    ((struct o_100fc7b0_v11 *)eax)->f_4 = arg1;
     *out_eax = eax;
     t3 = (enQueSet((struct o_100ddd20_0 *)eax, 8u, 0u, out_edx), 0u);
     return (t3 & 0xffffff00u) | 1u;

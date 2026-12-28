@@ -7,13 +7,13 @@
 #include "XiAtelMess_list_has_tail_100c3210.h"
 #include "XiEvent_Init_100c2e20.h"
 
-void XiEvent_query_append_message(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiEvent_query_append_message(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t machine_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -68,5 +68,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         pnx_esp = pnx_sp0_src - 0x18u;
         (XiAtelMess_fn_100c3300(XI_CAST(struct XiAtelMess *, t13), 0x103d3c84u, eax, arg2, 1u, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x1cu), eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     }
-    return;
+    return (uint32_t)(eax);
 }

@@ -3,12 +3,12 @@
 #include "YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index_101e4980.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 
-void YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index(uint32_t arg1, uint32_t pnx_sp0_src)
+uint32_t YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index(uint32_t arg1, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t t1;
     uint32_t t2;
     if ((XI_GLOBAL(uint32_t, 0x10663520u)) == 0u) goto L_101e49c6;
@@ -23,7 +23,7 @@ uint32_t eax;
     case 0x101e49afu: goto L_101e49af;
     default: XI_TRAP(0x101e4996u, "switch");
     }
-    return;
+    return (uint32_t)(eax);
 L_101e499d: ;
     xi_st8(XI_PTR(unsigned char *, eax) + (120), (uint8_t)(1u));
 L_101e49b2: ;
@@ -31,7 +31,7 @@ L_101e49b2: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t2, 0u, 0u, &pnx_callee_edx), 0u);
 L_101e49c6: ;
-    return;
+    return (uint32_t)(eax);
 L_101e49a3: ;
     xi_st8(XI_PTR(unsigned char *, eax) + (120), (uint8_t)(2u));
     goto L_101e49b2;

@@ -18,12 +18,12 @@ extern void png_error(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uint
 #ifdef XI_JUDGE32
 #include "png_format_buffer_102bca6b.h"
 #ifdef XI_STACK
-#define png_format_buffer(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16) (png_format_buffer)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16))
+#define png_format_buffer(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16) ((uintptr_t)(uint32_t)(png_format_buffer)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
 #else
-#define png_format_buffer(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16) (png_format_buffer)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16))
+#define png_format_buffer(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16) ((uintptr_t)(uint32_t)(png_format_buffer)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
 #endif
 #else
-extern void png_format_buffer(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+extern uintptr_t png_format_buffer(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define png_format_buffer(sp, ...) (png_format_buffer)(__VA_ARGS__)
 #endif
 void png_chunk_error(uint32_t pnx_entry, void *self, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10253850_8 *arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
@@ -50,7 +50,7 @@ void png_chunk_error(uint32_t pnx_entry, void *self, uintptr_t in_df, uintptr_t 
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t ecx;
+    uintptr_t ecx = (*out_ecx);
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
@@ -82,7 +82,7 @@ E_102bca45:;
     l_64 = t2;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    *out_eax = (png_format_buffer(-104, 0x0u, t2, (uintptr_t)(&l_58), t1, in_df, (*out_eax), in_ebx, (uint32_t)ecx, in_edi, in_esi, in_ebx, in_esi, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    *out_eax = ((uint32_t)png_format_buffer(-104, 0x0u, t2, (uintptr_t)(&l_58), t1, in_df, (*out_eax), in_ebx, ecx, in_edi, in_esi, in_ebx, in_esi, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     ecx = t3;
@@ -91,7 +91,7 @@ E_102bca5a:;
     l_68 = (uintptr_t)(&l_58);
     t5 = arg_0x4;
     l_6c = (uintptr_t)t5;
-    *out_eax = (png_error(-112, 0x0u, (uintptr_t)t5, (uintptr_t)(&l_58), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)t5, (uintptr_t)(&l_58), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), 0u);
+    *out_eax = (png_error(-112, 0x0u, (uintptr_t)t5, (uintptr_t)(&l_58), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (uintptr_t)t5, (uintptr_t)(&l_58), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (*out_eax));
     t6 = (*out_edx);
     edx = t6;
 E_102bca66:;

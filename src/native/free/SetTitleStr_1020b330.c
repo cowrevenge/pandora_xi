@@ -14,13 +14,13 @@
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-void SetTitleStr(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t in_ebp, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t SetTitleStr(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t in_ebp, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t ecx;
     uint32_t edi;
     uintptr_t edx;
@@ -46,16 +46,16 @@ void SetTitleStr(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t in_ebp
             esi = (arg1 + (arg2 * 0x54u)) - 0xcu;
             edi = arg2;
         L_1020b358:;
-            if ((*((struct o_1020b330_v11 **)esi)) == 0)
+            if ((*((struct o_1020b330_v12 **)esi)) == 0)
             {
-                eax = (uintptr_t)(*((struct o_1020b330_v11 **)esi));
+                eax = (uintptr_t)(*((struct o_1020b330_v12 **)esi));
             }
             else
             {
-                eax = (uintptr_t)(*((struct o_1020b330_v11 **)esi));
-                if (((struct o_1020b330_v11 *)eax)->f_0 != 1u)
+                eax = (uintptr_t)(*((struct o_1020b330_v12 **)esi));
+                if (((struct o_1020b330_v12 *)eax)->f_0 != 1u)
                 {
-                    ecx = ((struct o_1020b330_v11 *)eax)->f_0;
+                    ecx = ((struct o_1020b330_v12 *)eax)->f_0;
                     goto L_1020b375;
                 }
                 if (g_106644e4 == 0)
@@ -63,12 +63,12 @@ void SetTitleStr(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t in_ebp
                     goto L_1020b38f;
                 }
                 ecx = (uintptr_t)g_106644e4;
-                t1 = ((struct o_1020b330_v13 *)ecx)->f_c_4;
+                t1 = ((struct o_1020b330_v14 *)ecx)->f_c_4;
                 ecx = t1;
                 loc_c = t1;
             L_1020b37e:;
                 *out_edx = edx;
-                t3 = ((uint32_t)fn_10312031(-24, 0x0u, (*out_ecx), (uintptr_t)(&((struct o_1020b330_v11 *)eax)->p_4), (uintptr_t)(&g_10385a20), in_ebp, edx, (uintptr_t)((struct o_1020b330_v11 **)esi), (uintptr_t)((struct o_1020b330_v11 **)esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&((struct o_1020b330_v11 *)eax)->p_4), (uintptr_t)(&g_10385a20)));
+                t3 = ((uint32_t)fn_10312031(-24, 0x0u, (*out_ecx), (uintptr_t)(&((struct o_1020b330_v12 *)eax)->p_4), (uintptr_t)(&g_10385a20), in_ebp, edx, (uintptr_t)((struct o_1020b330_v12 **)esi), (uintptr_t)((struct o_1020b330_v12 **)esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&((struct o_1020b330_v12 *)eax)->p_4), (uintptr_t)(&g_10385a20)));
                 t4 = (uint32_t)(*out_edx);
                 eax = t3;
                 edx = t4;
@@ -76,19 +76,19 @@ void SetTitleStr(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t in_ebp
         L_1020b38f:;
             if (edi != 1u)
             {
-                esi = (uintptr_t)(((struct o_n8944 *)((unsigned char *)((struct o_1020b330_v11 **)esi) - XI_BY(84, 88))));
+                esi = (uintptr_t)(((struct o_n9002 *)((unsigned char *)((struct o_1020b330_v12 **)esi) - XI_BY(84, 88))));
                 edi = edi - 1u;
                 goto L_1020b358;
             }
         }
     }
-    return;
+    return eax;
 L_1020b375:;
     if (((uint32_t)ecx) != 2u)
     {
         goto L_1020b38f;
     }
-    t2 = ((struct o_1020b330_v11 *)eax)->f_48;
+    t2 = ((struct o_1020b330_v12 *)eax)->f_48;
     edx = t2;
     loc_c = t2;
     goto L_1020b37e;
@@ -97,4 +97,4 @@ L_1020b375:;
 #undef fn_10312031
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SetTitleStr(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) SetTitleStr((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define SetTitleStr(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) SetTitleStr((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

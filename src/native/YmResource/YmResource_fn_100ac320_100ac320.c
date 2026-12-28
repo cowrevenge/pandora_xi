@@ -13,7 +13,7 @@ uint32_t adjusted_self = (uint32_t)(uintptr_t)(self) - 0xc4u;
 
     /* Call FUN_10085cf0 with ecx=adjusted_self and stack arg=arg */
     /* The callee is thiscall, returns void (but clobbers registers), ret 4 means callee pops arg */
-    *out_eax = (CXiAtelActor_UnlinkTargetAttachments(0u, XI_CAST(unsigned char *, adjusted_self), arg, (*out_eax), in_esi, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = CXiAtelActor_UnlinkTargetAttachments(0u, XI_CAST(unsigned char *, adjusted_self), arg, (*out_eax), in_esi, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 
     /* Check [esi + 0x68] where esi is adjusted_self */
     eax_val = xi_ld32(XI_PTR(unsigned char *, adjusted_self) + (104));

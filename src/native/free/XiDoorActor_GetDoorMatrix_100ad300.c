@@ -9,7 +9,7 @@ uintptr_t XiDoorActor_GetDoorMatrix(struct o_100ad300_0 *param_1, struct x_YmKey
     {
         return 0;
     }
-    return (map_object_get_matrix_ptr((struct o_10171030_0 *)((struct o_100ad300_2 *)(*out_ecx)), (*out_edx), (struct o_100279b0_0 *)in_eax), 0u);
+    return map_object_get_matrix_ptr((struct o_10171030_0 *)((struct o_100ad300_2 *)(*out_ecx)), (*out_edx), (struct o_100279b0_0 *)in_eax);
     return 1;
     return 0;
     return 0u;

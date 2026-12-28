@@ -17,8 +17,8 @@ uint32_t ActorTechLoadPollingTask_dtor(uint32_t pnx_entry, unsigned char *self, 
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -96,7 +96,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 E_100a9632:
                 *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-                *out_eax = (XiAtelBuff_SubLockStatus(XI_CAST(unsigned char *, eax), eax), 0u);
+                *out_eax = XiAtelBuff_SubLockStatus(XI_CAST(unsigned char *, eax), eax);
                 t4 = (*out_edx);
                 edx = t4;
             }
@@ -135,7 +135,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 E_100a965d:
                 *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-                *out_eax = (XiAtelBuff_SubLockStatus(XI_CAST(unsigned char *, eax), eax), 0u);
+                *out_eax = XiAtelBuff_SubLockStatus(XI_CAST(unsigned char *, eax), eax);
                 t7 = (*out_edx);
                 edx = t7;
             }
@@ -162,9 +162,9 @@ E_100a9667:
 E_100a9681:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t15 = (CXiSchStatus_Release((uint32_t)(uintptr_t)(xi_ld32(self + (52))), esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t15 = (CXiSchStatus_Release((uint32_t)(uintptr_t)(xi_ld32(self + (52))), esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t16 = (*out_edx);
-    t17 = (uint32_t)(uintptr_t)((CMoTask_Destructor((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t17 = (uint32_t)(uintptr_t)(CMoTask_Destructor((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
     t18 = (*out_ecx);
     t19 = (*out_edx);
     if (!(arg1 & 1u))

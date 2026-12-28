@@ -8,7 +8,7 @@ void YmTask_fn_100a27f0(struct o_100a27f0_0 *param_1, uint32_t param_2, uint32_t
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = ((XI_AT(-4) YmTask_fn_100a2810(param_1, (uint32_t)(*out_edx), &pnx_callee_edx)), 0u);
+    *out_eax = ((XI_AT(-4) YmTask_fn_100a2810(param_1, (*out_edx), &pnx_callee_edx)), 0u);
     *out_edx = pnx_callee_edx;
     if ((param_2 & 1) != 0)
     {

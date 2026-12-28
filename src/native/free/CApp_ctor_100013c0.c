@@ -15,7 +15,7 @@ void CApp_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -73,7 +73,7 @@ E_100013c0:
     xi_st32(self + (0), (uint32_t)(0x103295a0u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = (Camera_ReleaseAll((XI_GLOBAL(uint32_t, 0x104568fcu)), 0u, 0u, edi, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = (Camera_ReleaseAll((XI_GLOBAL(uint32_t, 0x104568fcu)), 0u, 0u, edi, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t2 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x104568fcu)) == 0u)
     {
@@ -104,7 +104,7 @@ E_100013ed:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t7 = (CApp_get_instance((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t7 = (CApp_get_instance((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (t7 == 1u)

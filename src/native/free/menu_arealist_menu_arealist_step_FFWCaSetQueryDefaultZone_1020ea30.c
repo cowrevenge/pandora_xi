@@ -203,7 +203,7 @@ E_1020ea85:
 E_1020ea96:
                         *out_edx = edx;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t14 = (uint32_t)(uintptr_t)((YkWndSearchMenuZone_CloseWindow((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t14 = (uint32_t)(uintptr_t)((YkWndSearchMenuZone_CloseWindow((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
                         t15 = (*out_ecx);
                         t16 = (*out_edx);
                         if ((uint8_t)t14 == 0u)
@@ -236,7 +236,7 @@ L_1020eab6: ;
 E_1020eab6:
                         *out_edx = edx;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t21 = (uint32_t)(uintptr_t)((menu_arealist_fn_1020f250((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t21 = (uint32_t)(uintptr_t)((menu_arealist_fn_1020f250((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
                         t22 = (*out_ecx);
                         t23 = (*out_edx);
                         if ((uint8_t)t21 == 0u)
@@ -268,7 +268,7 @@ L_1020ead7: ;
 E_1020ead7:
                         *out_edx = edx;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t27 = (uint32_t)(uintptr_t)((menu_arealist_fn_1020f260((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t27 = (uint32_t)(uintptr_t)((menu_arealist_fn_1020f260((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
                         t28 = (*out_ecx);
                         t29 = (*out_edx);
                         if ((uint8_t)t27 == 0u) goto L_1020eaf3;
@@ -280,7 +280,7 @@ E_1020eae2:
                         *out_ecx = ecx;
                         *out_edx = edx;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-                        t30 = (menu_arealist_menu_arealist_shared_step_a(ebp, ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t30 = (menu_arealist_menu_arealist_shared_step_a(ebp, ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                         t31 = (*out_ecx);
                         t32 = (*out_edx);
                         if ((uint8_t)t30 == 0u)
@@ -303,7 +303,7 @@ E_1020eaf3:
                         t38 = (YkWndListItem_Set(XI_CAST(unsigned char *, t36), 0u, 1u, ebx, 0x80808080u, t34, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         t39 = (*out_edx);
                         *out_edx = t39;
-    t40 = (uint32_t)(uintptr_t)((YkWndSearchMenuZone_CloseWindow((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t40 = (uint32_t)(uintptr_t)((YkWndSearchMenuZone_CloseWindow((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
                         t41 = (*out_edx);
                         if ((uint8_t)t40 == 0u)
                         {
@@ -313,7 +313,7 @@ E_1020eaf3:
 E_1020eb5c:
                             *out_edx = edx;
                     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t45 = (uint32_t)(uintptr_t)((menu_arealist_fn_1020f250((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t45 = (uint32_t)(uintptr_t)((menu_arealist_fn_1020f250((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
                             t46 = (*out_ecx);
                             t47 = (*out_edx);
                             if ((uint8_t)t45 == 0u)
@@ -326,7 +326,7 @@ E_1020eb82:
                                 *out_eax = eax;
                                 *out_edx = edx;
                                 pnx_esp = pnx_sp0_src - 0x10u;
-                                t50 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), ebp, 0u, edx, (pnx_esp - 0x14u), ebp, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                                t50 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), ebp, 0u, edx, (pnx_esp - 0x14u), ebp, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                                 t51 = (*out_edx);
                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
                                 (YkWndListItem_Set(XI_CAST(unsigned char *, edi), 1u, 0x21u, t50, 0x80808080u, t51, (uint32_t *)(uintptr_t)(out_edx)), 0u);

@@ -4,27 +4,10 @@
 #include "fn_100644a0_100644a0.h"
 #include "fn_103128b2_103128b2.h"
 #include "script_define_get_int_100643f0.h"
+#include "script_do_script_define_list_pop_10064230.h"
+#include "script_eval_logical_expression_shared_step_b_10064440.h"
 #include "script_eval_logical_expression_shared_step_c_10064410.h"
 
-/* not converted yet: script_do_script_define_list_pop */
-#ifdef XI_JUDGE32
-#include "script_do_script_define_list_pop_10064230.h"
-#ifdef XI_STACK
-#define script_do_script_define_list_pop(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16) ((uintptr_t)(uint32_t)(script_do_script_define_list_pop)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#else
-#define script_do_script_define_list_pop(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16) ((uintptr_t)(uint32_t)(script_do_script_define_list_pop)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#endif
-#else
-extern uintptr_t script_do_script_define_list_pop(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define script_do_script_define_list_pop(sp, ...) (script_do_script_define_list_pop)(__VA_ARGS__)
-#endif
-/* not converted yet: script_eval_logical_expression_shared_step_b */
-#ifdef XI_JUDGE32
-#include "script_eval_logical_expression_shared_step_b_10064440.h"
-#define script_eval_logical_expression_shared_step_b(a0, a1) (script_eval_logical_expression_shared_step_b)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void script_eval_logical_expression_shared_step_b(uintptr_t, uintptr_t *);
-#endif
 /* not converted yet: script_eval_logical_expression_shared_step_a */
 #ifdef XI_JUDGE32
 #include "script_eval_logical_expression_shared_step_a_100660a0.h"
@@ -70,8 +53,8 @@ uint32_t script_do_script_define_get_int(void *self, uintptr_t arg1, struct o_10
     double d17;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
-    struct o_100668f0_12 *t1;
+    uintptr_t edx = in_edx;
+    struct o_10064230_v94 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uint32_t t12;
@@ -93,9 +76,9 @@ uint32_t script_do_script_define_get_int(void *self, uintptr_t arg1, struct o_10
         goto L_10066946;
     }
     l_28 = 1u;
-    l_2c = (uintptr_t)(&arg2->a_1[0]);
+    l_2c = (uintptr_t)(&arg2->p_1);
     *out_edx = in_edx;
-    t1 = ((struct o_100668f0_12 *)script_do_script_define_list_pop(36, 0x0u, (uintptr_t)arg3, (uintptr_t)(&arg2->a_1[0]), 1u, in_ebx, in_edi, edx, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = (XI_AT(36) script_do_script_define_list_pop(0u, (struct o_10064230_1 *)arg3, (uintptr_t)(&arg2->p_1), 1u, in_ebx, in_edi, edx, in_esi, (struct o_10064230_1 *)in_edi, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
@@ -107,16 +90,16 @@ uint32_t script_do_script_define_get_int(void *self, uintptr_t arg1, struct o_10
     }
     eax = (uintptr_t)t1;
     edx = t3;
-    t4 = (script_define_get_int((struct o_100643f0_0 *)((struct o_100668f0_12 *)eax), out_eax), (*out_eax));
+    t4 = (script_define_get_int((struct o_100643f0_0 *)((struct o_10064230_v94 *)eax), out_eax), (*out_eax));
     t5 = l_24;
     *(uint32_t *)&((struct o_100668f0_1 *)arg1)->f_8 = (uint32_t)t4;
     ((struct o_100668f0_1 *)arg1)->f_4 = (uint8_t)3u;
     *out_esi = t5;
     return ((uint32_t)t4 & 0xffffff00u) | 1u;
 L_10066929:;
-    l_28 = (uintptr_t)(&arg2->a_1[0]);
+    l_28 = (uintptr_t)(&arg2->p_1);
     *out_eax = eax;
-    t6 = ((XI_AT(-44) fn_103128b2((uintptr_t)(&arg2->a_1[0]), out_ecx)), 0u);
+    t6 = ((XI_AT(-44) fn_103128b2((uintptr_t)(&arg2->p_1), out_ecx)), 0u);
     *(uint32_t *)&((struct o_100668f0_1 *)arg1)->f_8 = (uint32_t)t6;
     ((struct o_100668f0_1 *)arg1)->f_4 = (uint8_t)3u;
     *out_esi = l_24;
@@ -126,18 +109,18 @@ L_10066946:;
     l_2c = (uintptr_t)(&l_10);
     *out_eax = (uintptr_t)(&l_10);
     t7 = (uint32_t)((uint32_t)(script_eval_logical_expression_shared_step_a((uintptr_t)self, (uintptr_t)(&l_10), (uintptr_t)arg2, 0u), 0u));
-    l_20 = ((struct o_100668f0_v42 *)t7)->f_0;
-    t8 = ((struct o_100668f0_v42 *)t7)->f_8;
+    l_20 = ((struct o_100668f0_v43 *)t7)->f_0;
+    t8 = ((struct o_100668f0_v43 *)t7)->f_8;
     l_18 = t8;
-    t9 = ((struct o_100668f0_v42 *)t7)->f_4;
+    t9 = ((struct o_100668f0_v43 *)t7)->f_4;
     l_1c = t9;
-    if (((struct o_100668f0_v42 *)t7)->f_c != 0x13u)
+    if (((struct o_100668f0_v43 *)t7)->f_c != 0x13u)
     {
         eax = t7;
         goto L_100669c0;
     }
     eax = t7;
-    ecx = ((struct o_100668f0_v42 *)t7)->f_c;
+    ecx = ((struct o_100668f0_v43 *)t7)->f_c;
     edx = t9;
     l_28 = (uintptr_t)arg2;
     *out_ecx = ecx;
@@ -157,7 +140,7 @@ L_10066946:;
     ecx = t11;
     edx = t12;
     *out_eax = eax;
-    t13 = ((XI_AT(-44) fn_100644a0((uintptr_t)arg2, eax, out_ecx, out_edx)), 0u);
+    t13 = (XI_AT(-44) fn_100644a0((uintptr_t)arg2, eax, out_ecx, out_edx));
     *(uint32_t *)&((struct o_100668f0_1 *)arg1)->f_8 = (uint32_t)t13;
     ((struct o_100668f0_1 *)arg1)->f_4 = (uint8_t)1u;
     *out_esi = l_24;
@@ -188,8 +171,6 @@ L_100669c0:;
     return (uint32_t)eax;
 }
 
-#undef script_do_script_define_list_pop
-#undef script_eval_logical_expression_shared_step_b
 #undef script_eval_logical_expression_shared_step_a
 #undef fn_10313922
 #undef l_10

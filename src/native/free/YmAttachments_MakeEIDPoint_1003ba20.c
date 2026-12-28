@@ -21,9 +21,9 @@ double d35;
     double d54;
     uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_10;
     uint32_t loc_18;
@@ -319,7 +319,7 @@ E_1003bb8e:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x58u;
 
-    t23 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t23 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t24 = (*out_edx);
     eax = t23;
     edx = t24;
@@ -330,7 +330,7 @@ E_1003bb93:
     *out_ecx = t25;
     pnx_esp = pnx_sp0_src - 0x58u;
 
-    t26 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t26 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t27 = (*out_ecx);
     eax = t26;
     ecx = t27;
@@ -342,7 +342,7 @@ E_1003bb9f:
     *out_edx = t28;
     pnx_esp = pnx_sp0_src - 0x58u;
 
-    t29 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t29 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t30 = (*out_ecx);
     t31 = (*out_edx);
     eax = t29;
@@ -354,7 +354,7 @@ E_1003bbab:
     *out_eax = t32;
     pnx_esp = pnx_sp0_src - 0x58u;
 
-    t33 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t33 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t33;
 E_1003bbb7:
     t34 = xi_ld32(XI_PTR(unsigned char *, eax) + (80));

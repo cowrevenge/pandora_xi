@@ -13,7 +13,7 @@ void ZoneMapLoad_SweepSetupAndTest_inner_step(struct o_1001e7d0_1 *arg4, struct 
 #define l_54 (*(float *)(uintptr_t)(xi_my + (-84)))
 #define l_50 (*(float *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(float *)(uintptr_t)(xi_my + (-76)))
-#define l_40 (*(struct o_n8732 *)(uintptr_t)(xi_my + (-64)))
+#define l_40 (*(struct o_n8783 *)(uintptr_t)(xi_my + (-64)))
 #else
     uintptr_t l_60;
     uintptr_t l_5c;
@@ -21,7 +21,7 @@ void ZoneMapLoad_SweepSetupAndTest_inner_step(struct o_1001e7d0_1 *arg4, struct 
     float l_54;
     float l_50;
     float l_4c;
-    struct o_n8732 l_40;
+    struct o_n8783 l_40;
 #endif
     double d1;
     double d10;

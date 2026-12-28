@@ -13,7 +13,7 @@ void XiActor_Link_P7XiActor(struct o_10081b30_0 *param_1, struct o_10081b30_1 *p
             param_1->f_54->f_58 = (uintptr_t)param_2;
         }
         param_2->f_54 = (uintptr_t)param_1->f_54;
-        param_1->f_54 = (struct o_n8445 *)param_2;
+        param_1->f_54 = (struct o_n8496 *)param_2;
         param_2->f_88_4 = (uint32_t)(param_2->f_88_4 | 2);
     }
     return;

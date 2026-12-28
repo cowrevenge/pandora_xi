@@ -6,25 +6,25 @@
 #ifdef XI_JUDGE32
 #include "CTkMenuCtrlData_CenteringWindow_1011acc0.h"
 #ifdef XI_STACK
-#define CTkMenuCtrlData_CenteringWindow(sp, a0, a1, a2) (CTkMenuCtrlData_CenteringWindow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)))
+#define CTkMenuCtrlData_CenteringWindow(sp, a0, a1, a2) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_CenteringWindow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp))))
 #else
-#define CTkMenuCtrlData_CenteringWindow(sp, a0, a1, a2) (CTkMenuCtrlData_CenteringWindow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
+#define CTkMenuCtrlData_CenteringWindow(sp, a0, a1, a2) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_CenteringWindow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
 #endif
 #else
-extern void CTkMenuCtrlData_CenteringWindow(uintptr_t, uintptr_t, uintptr_t);
+extern uintptr_t CTkMenuCtrlData_CenteringWindow(uintptr_t, uintptr_t, uintptr_t);
 #define CTkMenuCtrlData_CenteringWindow(sp, ...) (CTkMenuCtrlData_CenteringWindow)(__VA_ARGS__)
 #endif
 void CIwOkMenu_OnInitialUpdatePrimitive(struct o_10166300_0 *self, uint32_t in_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_10164580_v0 *t1;
+    struct o_10164580_v1 *t1;
     self->f_8->f_5d = (uint8_t)0u;
     self->f_8->f_85 = (uint8_t)0u;
     self->f_8->f_86 = (uint8_t)0u;
     t1 = self->f_8;
     t1->f_84 = (uint8_t)0u;
     *out_edx = (uintptr_t)t1;
-    CTkMenuCtrlData_CenteringWindow(0, (uintptr_t)self->f_8, 0u, 0u);
+    ((uint32_t)CTkMenuCtrlData_CenteringWindow(0, (uintptr_t)self->f_8, 0u, 0u));
     return;
 }
 

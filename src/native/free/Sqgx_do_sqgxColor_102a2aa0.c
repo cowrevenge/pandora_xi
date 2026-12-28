@@ -85,7 +85,7 @@ void Sqgx_do_sqgxColor(uint32_t pnx_entry, void *self, uint32_t in_edx, uint32_t
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n9143 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_n9194 *)(uintptr_t)(xi_my + (-16)))
 #else
     uint32_t l_40;
     uint32_t l_3c;
@@ -99,12 +99,12 @@ void Sqgx_do_sqgxColor(uint32_t pnx_entry, void *self, uint32_t in_edx, uint32_t
     uint32_t l_1c;
     uintptr_t l_18;
     uint32_t l_14;
-    struct o_n9143 l_10;
+    struct o_n9194 l_10;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uintptr_t t11;
@@ -113,7 +113,7 @@ void Sqgx_do_sqgxColor(uint32_t pnx_entry, void *self, uint32_t in_edx, uint32_t
     uint32_t t14;
     uint32_t t15;
     uintptr_t t16;
-    uint32_t t17;
+    uintptr_t t17;
     uintptr_t t18;
     struct o_102997c0_v49 *t19;
     uintptr_t t2;
@@ -273,7 +273,7 @@ E_102a2aee:;
     l_2c = 0u;
     *out_eax = (uint32_t)eax;
     *out_ecx = (uint32_t)ecx;
-    t17 = (sqgxContext_SelectShaderMode(-128, 0u, 0u, out_eax, out_ecx, out_edx), 0u);
+    t17 = (sqgxContext_SelectShaderMode(-128, 0u, 0u, out_eax, out_ecx, out_edx), (*out_eax));
     t18 = (*out_ecx);
     eax = t17;
     ecx = t18;
@@ -284,7 +284,7 @@ E_102a2af7:;
     *out_ecx = ecx;
     *out_edx = (uintptr_t)(*((struct o_102997c0_v49 **)esi));
     t19 = *((struct o_102997c0_v49 **)esi);
-    t20 = (sqDrawableDraw((struct o_1018a2f0_0 *)t19, eax, ecx, out_eax, out_ecx), 0u);
+    t20 = (sqDrawableDraw((struct o_1018a2f0_0 *)t19, eax, ecx, out_eax, out_ecx), (uint32_t)(*out_eax));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     eax = t20;
@@ -315,7 +315,7 @@ E_102a2b0d:;
     *out_eax = (uint32_t)eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t29 = (SqPlanarShadow_do_sqsdShaderNewByType_shared_step(0xffffffffu, out_eax, out_ecx), 0u);
+    t29 = (SqPlanarShadow_do_sqsdShaderNewByType_shared_step(0xffffffffu, out_eax, out_ecx), (uint32_t)(*out_eax));
     t30 = (*out_ecx);
     t31 = (*out_edx);
     eax = t29;

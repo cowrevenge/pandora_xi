@@ -16,7 +16,7 @@ void NT_NT_SYS_getWorldNameForKita(struct o_100db7b0_0 *param_1, uintptr_t param
     if (((int32_t)param_1->f_98) == 3)
     {
         Name_LookupByKey(param_2, &pnx_callee_eax);
-        *out_eax = pnx_callee_eax;
+        *out_eax = (uintptr_t)((struct o_10003710_v53 *)pnx_callee_eax);
         return;
     }
     *out_eax = 0;

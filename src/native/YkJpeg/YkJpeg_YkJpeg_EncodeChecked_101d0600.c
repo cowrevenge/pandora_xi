@@ -24,7 +24,7 @@ uint32_t YkJpeg_YkJpeg_EncodeChecked(struct x_YkJpeg *self, uint32_t arg4, uintp
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t eax;
-    uintptr_t edx;
+    uintptr_t edx = (uint32_t)(*out_edx);
     uintptr_t esi;
     uint32_t t1;
     uintptr_t t2;

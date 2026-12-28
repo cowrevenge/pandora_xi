@@ -7,13 +7,13 @@
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void CTkTarget_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkTarget_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 double d12;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -86,7 +86,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t7 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t6, 1u, t6, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t8 = (*out_edx);
     *out_edx = t8;
-    return;
+    return (uint32_t)(eax);
 L_101500eb: ;
     *out_ecx = ecx;
     *out_edx = edx;
@@ -154,7 +154,7 @@ L_101500eb: ;
     xi_st16(self + (188), (uint16_t)(0u));
     *out_ebx = in_ebx;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 L_10150181: ;
     *out_ebx = 0u;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xbcu);
@@ -167,5 +167,5 @@ L_10150181: ;
 L_1015019a: ;
     *out_ebx = in_ebx;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

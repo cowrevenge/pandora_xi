@@ -12,7 +12,7 @@ uint32_t game_do_FindByNormalizedName(unsigned char *self, uint32_t arg1, uint32
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;

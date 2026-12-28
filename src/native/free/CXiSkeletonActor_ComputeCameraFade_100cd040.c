@@ -252,7 +252,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
 E_100cd0cb:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
-    t14 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t14 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t14;
 E_100cd0d0:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(eax + 0x44u));
@@ -278,7 +278,7 @@ E_100cd0f7:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
-    t18 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t18 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t19 = (*out_edx);
     eax = t18;
     edx = t19;
@@ -608,7 +608,7 @@ E_100cd2fd:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x48u;
-    t53 = (CXiSkeletonActor_ComputeCameraFade_inner_step((*out_ecx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t53 = (CXiSkeletonActor_ComputeCameraFade_inner_step((*out_ecx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t54 = (*out_ecx);
     t55 = (*out_edx);
     eax = t53;
@@ -704,7 +704,7 @@ E_100cd38d:
 E_100cd391:
                 xi_st32(pnx_sp0 + (-76), (uint32_t)(0u));
                 pnx_esp = pnx_sp0_src - 0x48u;
-    t66 = (uint32_t)(uintptr_t)((XiActor_fn_10085b10((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t66 = (uint32_t)(uintptr_t)((XiActor_fn_10085b10((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
                 eax = t66;
             }
         }
@@ -744,7 +744,7 @@ E_100cd3c3:
     {
 E_100cd3c7:
         pnx_esp = pnx_sp0_src - 0x48u;
-    t63 = (uint32_t)(uintptr_t)((XiActor_fn_10085ad0((uint32_t)(uintptr_t)(self), 0u, ebx, 0u, esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t63 = (uint32_t)(uintptr_t)((XiActor_fn_10085ad0((uint32_t)(uintptr_t)(self), 0u, ebx, 0u, esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
         eax = t63;
 E_100cd3ce: ;
     }

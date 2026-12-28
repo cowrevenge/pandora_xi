@@ -38,7 +38,7 @@ void XiChocoboActor2_ctor(struct o_100a4430_0 *param_1, uintptr_t param_2, struc
     *out_ecx = in_esi;
     char cVar1;
     XiSkeletonActor_XiSkeletonActor_ctor_full(-16, (uintptr_t)param_1, param_2, (uintptr_t)param_3, param_4, 0u, 0u, in_ebx, in_edi, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx);
-    param_1->f_0 = (struct o_n7897 *)c_1032d710;
+    param_1->f_0 = (struct o_n7956 *)c_1032d710;
     if (param_5 == 0)
     {
         param_5 = (uintptr_t)(&param_3->p_250);

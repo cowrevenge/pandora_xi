@@ -15,11 +15,11 @@ void FDtBrowser_do_fwrite_step_free_do_realloc(uint32_t pnx_entry, unsigned char
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_8;
     uint32_t t1;
     uint32_t t10;
@@ -175,9 +175,9 @@ E_1010bf73:
             t14 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, arg_0xc) + (12), (uint32_t)(t13));
             *out_edx = t14;
-    t15 = (uint32_t)(uintptr_t)((FDtBrowser_do_text_ctor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, edi, arg4, in_df, ebp, 0u, edi, edx, esi, in_zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t15 = (uint32_t)(uintptr_t)((FDtBrowser_do_text_ctor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, edi, arg4, in_df, ebp, 0u, edi, edx, esi, in_zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
             t16 = (*out_edx);
-    t17 = (uint32_t)(uintptr_t)((FDtBrowser_do_IsDone((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, edi, arg4, ebp, 0u, edi, t16, esi, in_zf, (pnx_esp - 0x10u), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t17 = (uint32_t)(uintptr_t)((FDtBrowser_do_IsDone((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, edi, arg4, ebp, 0u, edi, t16, esi, in_zf, (pnx_esp - 0x10u), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
             t18 = (*out_edx);
             eax = t17;
             edx = t18;

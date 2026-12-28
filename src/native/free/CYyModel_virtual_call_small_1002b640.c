@@ -38,7 +38,7 @@ uint32_t CYyModel_virtual_call_small(uint32_t pnx_entry, struct o_1002b640_1 *se
     }
 E_1002b640:;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)(CYyModel_bit_math_small((struct o_1002b600_0 *)self, (uintptr_t)arg1, out_eax), 0u));
+    t1 = (CYyModel_bit_math_small((struct o_1002b600_0 *)self, (uintptr_t)arg1, out_eax), (*out_eax));
     t2 = (uint32_t)(*out_edx);
     if (t1 != 0)
     {

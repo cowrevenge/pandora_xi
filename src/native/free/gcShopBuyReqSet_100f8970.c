@@ -14,7 +14,7 @@ uint32_t gcShopBuyReqSet(void *self, uint32_t arg1, uint32_t arg2, uint32_t arg3
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -41,9 +41,9 @@ uint32_t gcShopBuyReqSet(void *self, uint32_t arg1, uint32_t arg2, uint32_t arg3
 L_100f8998:;
     return (uint32_t)eax & 0xffffff00u;
 L_100f899c:;
-    ((struct o_100f8970_v13 *)eax)->f_a = (uint16_t)((uint8_t)arg1);
-    ((struct o_100f8970_v13 *)eax)->f_c = (uint8_t)((uint8_t)arg3);
-    ((struct o_100f8970_v13 *)eax)->f_4 = arg2;
+    ((struct o_100f8970_v14 *)eax)->f_a = (uint16_t)((uint8_t)arg1);
+    ((struct o_100f8970_v14 *)eax)->f_c = (uint8_t)((uint8_t)arg3);
+    ((struct o_100f8970_v14 *)eax)->f_4 = arg2;
     *out_eax = eax;
     t4 = XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0x10u, (uintptr_t)0u);
     return ((uint32_t)t4 & 0xffffff00u) | 1u;

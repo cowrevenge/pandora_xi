@@ -17,12 +17,12 @@ void CIwTopMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ebx, uint32_t i
     uint32_t pnx_esp = pnx_sp0_src;
 double d3;
     double d4;
-    uint32_t eax;
+    uint32_t eax = (*out_eax);
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t esi;
     double loc_10_f;
     uint32_t t1;

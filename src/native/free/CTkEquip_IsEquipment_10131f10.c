@@ -27,7 +27,7 @@ uintptr_t CTkEquip_IsEquipment(uintptr_t self, uintptr_t arg1, uintptr_t arg2, u
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
@@ -79,19 +79,19 @@ L_10131f53:;
     edx = t3;
     esi = 0u;
 L_10131f62:;
-    if (((struct o_100e96f0_v10 *)eax) == 0)
+    if (((struct o_100e96f0_v11 *)eax) == 0)
     {
         goto L_10131f4a;
     }
-    if (((struct o_100e96f0_v10 *)eax)->f_4 != ((uint8_t)arg1))
+    if (((struct o_100e96f0_v11 *)eax)->f_4 != ((uint8_t)arg1))
     {
         goto L_10131f74;
     }
-    if (((struct o_100e96f0_v10 *)eax)->f_5 == arg2)
+    if (((struct o_100e96f0_v11 *)eax)->f_5 == arg2)
     {
         goto L_10131f88;
     }
-    edx = ((struct o_100e96f0_v10 *)eax)->f_5;
+    edx = ((struct o_100e96f0_v11 *)eax)->f_5;
 L_10131f74:;
     *out_ebx = ((uint32_t)in_ebx & 0xffffff00u) | ((uint8_t)arg1);
     *out_ecx = ecx;

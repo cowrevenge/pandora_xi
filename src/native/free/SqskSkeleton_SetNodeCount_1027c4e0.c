@@ -12,10 +12,10 @@ void SqskSkeleton_SetNodeCount(uint32_t pnx_entry, unsigned char *self, uint32_t
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -134,13 +134,13 @@ E_1027c571:
         *out_eax = arg2;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t14 = (SqMem_AllocZeroed(arg2, 0xf8u, 0x103b40ecu, 0x270u, ebp, ebx, edi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t14 = (SqMem_AllocZeroed(arg2, 0xf8u, 0x103b40ecu, 0x270u, ebp, ebx, edi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t15 = (*out_edx);
         t16 = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
         xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(t14));
         *out_ecx = t16;
         pnx_esp = pnx_sp0_src - 0x1cu;
-        t17 = (SqMem_AllocZeroed(t16, 0x9cu, 0x103b40ecu, 0x271u, ebp, ebx, edi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t17 = (SqMem_AllocZeroed(t16, 0x9cu, 0x103b40ecu, 0x271u, ebp, ebx, edi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t18 = (*out_ecx);
         xi_st32(XI_PTR(unsigned char *, arg1) + (36), (uint32_t)(t17));
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (40)) > 0)

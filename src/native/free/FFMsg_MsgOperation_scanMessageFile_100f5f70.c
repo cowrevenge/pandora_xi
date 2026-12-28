@@ -17,7 +17,7 @@ uint32_t FFMsg_MsgOperation_scanMessageFile(uint32_t pnx_entry, unsigned char *s
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t loc_1f8;
     uint32_t loc_1fc;
     uint32_t loc_200;

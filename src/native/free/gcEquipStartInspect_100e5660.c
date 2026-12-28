@@ -15,7 +15,7 @@ uint32_t gcEquipStartInspect(void *self, uint32_t arg1, uint32_t arg2, uint32_t 
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
@@ -41,13 +41,13 @@ uint32_t gcEquipStartInspect(void *self, uint32_t arg1, uint32_t arg2, uint32_t 
     edx = t3;
     esi = (uint32_t)eax + 0x19a54u;
     eax = t1;
-    ((struct o_100e5660_v12 *)eax)->f_4 = arg2;
-    ((struct o_100e5660_v12 *)eax)->f_8 = arg1;
-    ((struct o_100e5660_v12 *)eax)->f_c = (uint8_t)((uint8_t)arg3);
+    ((struct o_100e5660_v13 *)eax)->f_4 = arg2;
+    ((struct o_100e5660_v13 *)eax)->f_8 = arg1;
+    ((struct o_100e5660_v13 *)eax)->f_c = (uint8_t)((uint8_t)arg3);
     XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0x10u, (uintptr_t)0u);
-    ((struct o_100e5660_v24 *)esi)->f_2cc = arg2;
-    ((struct o_100e5660_v24 *)esi)->f_2c8 = arg1;
-    ((struct o_100e5660_v24 *)esi)->f_2d0 = 0u;
+    ((struct o_100e5660_v25 *)esi)->f_2cc = arg2;
+    ((struct o_100e5660_v25 *)esi)->f_2c8 = arg1;
+    ((struct o_100e5660_v25 *)esi)->f_2d0 = 0u;
     edi = esi + 0x2d4u;
     eax = 0u;
     ecx = 9u;

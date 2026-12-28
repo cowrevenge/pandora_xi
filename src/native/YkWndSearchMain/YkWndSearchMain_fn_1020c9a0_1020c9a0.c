@@ -24,11 +24,11 @@ void YkWndSearchMain_fn_1020c9a0(uint32_t pnx_entry, struct YkWndSearchMain *sel
 unsigned af;
     unsigned cf;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_104;
     uint32_t loc_108;
     uint32_t loc_10c;
@@ -339,7 +339,7 @@ E_1020cbd1:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x104u);
-    t58 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385a50u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t58 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385a50u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t59 = (*out_edx);
     eax = t58;
     edx = t59;
@@ -384,7 +384,7 @@ E_1020cab3:
             xi_st32(pnx_sp0 + (-268), (uint32_t)(eax + 4u));
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x104u);
-            t36 = (YkWndMessage_Send_P14FFWCaReplyInfoc(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663ab8u))), eax + 4u, 0u, in_df, eax + 4u, ebx, edi, esi, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi), 0u);
+            t36 = (YkWndMessage_Send_P14FFWCaReplyInfoc(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663ab8u))), eax + 4u, 0u, in_df, eax + 4u, ebx, edi, esi, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi), (*out_eax));
             t37 = (*out_edx);
             eax = t36;
             edx = t37;

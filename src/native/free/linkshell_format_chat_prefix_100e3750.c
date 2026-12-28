@@ -14,7 +14,7 @@
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-void linkshell_format_chat_prefix(uint8_t *arg1, uint32_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx)
+uint32_t linkshell_format_chat_prefix(uint8_t *arg1, uint32_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -30,22 +30,20 @@ void linkshell_format_chat_prefix(uint8_t *arg1, uint32_t arg2, uintptr_t arg3, 
     {
         goto L_100e3777;
     }
-    ((uint32_t)fn_10312031(-12, 0x0u, (*out_ecx), (uintptr_t)arg1, (uintptr_t)(&g_10361d9c), in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)arg1, (uintptr_t)(&g_10361d9c)));
-    return;
+    return ((uint32_t)fn_10312031(-12, 0x0u, (*out_ecx), (uintptr_t)arg1, (uintptr_t)(&g_10361d9c), in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)arg1, (uintptr_t)(&g_10361d9c)));
 L_100e3777:;
     if (((uint8_t)arg2) != 0x1bu)
     {
         goto L_100e378b;
     }
-    ((uint32_t)fn_10312031(-12, 0x0u, (*out_ecx), (uintptr_t)arg1, (uintptr_t)(&g_10361d98), in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)arg1, (uintptr_t)(&g_10361d98)));
-    return;
+    return ((uint32_t)fn_10312031(-12, 0x0u, (*out_ecx), (uintptr_t)arg1, (uintptr_t)(&g_10361d98), in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)arg1, (uintptr_t)(&g_10361d98)));
 L_100e378b:;
     if (((uint8_t)arg2) == 0x1eu)
     {
         ((uint32_t)fn_10312031(-12, 0x0u, (*out_ecx), (uintptr_t)arg1, (uintptr_t)(&g_10361d94), in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx, &pnx_callee_esi, (uintptr_t)arg1, (uintptr_t)(&g_10361d94)));
     }
 L_100e379e:;
-    return;
+    return 0u;
 }
 
 #undef fn_10312031

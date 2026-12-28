@@ -24,7 +24,7 @@ void MenuPanels_do_file_request_list_cancel_and_free(struct o_1022ee90_0 *self)
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     (file_request_list_cancel_and_free(-4, (uintptr_t)(&self->p_78), 0u, &pnx_callee_eax, &pnx_callee_edx), (uint32_t)pnx_callee_eax);
-    ((XI_AT(-4) MenuPanels_forward_indirect_f_shared_step((struct o_1006baf0_0 *)(&self->p_c), 0u, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi)), 0u);
+    ((XI_AT(-4) MenuPanels_forward_indirect_f_shared_step((struct o_1022ed10_0 *)(&self->f_c), 0u, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi)), 0u);
     uintptr_t p8 = self->f_8;
     (XI_AT(-8) operator_delete(p8, &pnx_callee_eax, &pnx_callee_ecx));
     uintptr_t p90 = self->f_90;

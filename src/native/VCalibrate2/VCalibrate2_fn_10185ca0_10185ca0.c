@@ -80,11 +80,11 @@ double d1;
     double d99;
     uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_118;
     double loc_118_f;
     uint32_t loc_12c;
@@ -516,7 +516,7 @@ E_10185e7b:
     xi_st32(pnx_sp0 + (-220), (uint32_t)(0x3f800000u));
     xi_stf32(pnx_sp0 + (-200), (float)((float)(double)(float)d31));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x128u);
-    *out_eax = (dbg_draw((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-280)), ebx, edi, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), pnx_st, pnx_top, 0u), 0u);
+    *out_eax = dbg_draw((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-280)), ebx, edi, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), pnx_st, pnx_top, 0u);
 E_10185fe2:
     d33 = xi_fr(pnx_fcw, cos((double)xi_ldf32(pnx_sp0 + (-200))));
     xi_stf32(pnx_sp0 + (-280), (float)((float)(double)(float)d33));
@@ -540,7 +540,7 @@ E_10185fe2:
     xi_stf32(pnx_sp0 + (-248), (float)((float)(double)(float)d34));
     xi_stf32(pnx_sp0 + (-240), (float)((float)(double)(float)d33));
     pnx_esp = pnx_sp0_src - 0x134u;
-    *out_eax = (dbg_draw((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-280)), ebx, edi, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), pnx_st, pnx_top, 0u), 0u);
+    *out_eax = dbg_draw((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-280)), ebx, edi, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), pnx_st, pnx_top, 0u);
 E_1018607c:
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-280), (uint32_t)((XI_GLOBAL(uint32_t, 0x103773d8u))));
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-260), (uint32_t)((XI_GLOBAL(uint32_t, 0x103773dcu))));
@@ -562,7 +562,7 @@ E_1018607c:
     xi_st32(pnx_sp0 + (-224), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-220), (uint32_t)(0x3f800000u));
     pnx_esp = pnx_sp0_src - 0x140u;
-    *out_eax = (dbg_draw((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-280)), ebx, edi, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), pnx_st, pnx_top, 0u), 0u);
+    *out_eax = dbg_draw((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-280)), ebx, edi, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), pnx_st, pnx_top, 0u);
 E_1018611b:
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-232), (uint32_t)((XI_GLOBAL(uint32_t, 0x103773ccu))));
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-228), (uint32_t)((XI_GLOBAL(uint32_t, 0x103773d0u))));
@@ -589,14 +589,14 @@ E_1018611b:
     t36 = (XI_GLOBAL(uint32_t, 0x103773d0u));
     t37 = (XI_GLOBAL(uint32_t, 0x103773d4u));
     pnx_esp = pnx_sp0_src - 0x14cu;
-    t38 = (dbg_draw((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-280)), ebx, edi, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), pnx_st, pnx_top, 0u), 0u);
+    t38 = dbg_draw((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-280)), ebx, edi, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), pnx_st, pnx_top, 0u);
     t39 = (*out_edx);
     eax = t38;
     edx = t39;
 E_101861ba:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x128u);
-    t40 = (CTsZoneMap_DrawProjectedShadow_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t40 = (CTsZoneMap_DrawProjectedShadow_read_members_helper((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t41 = (*out_ecx);
     eax = t40;
     ecx = t41;

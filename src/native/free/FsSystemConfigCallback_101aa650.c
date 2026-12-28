@@ -187,7 +187,7 @@ E_101aa698:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t51 = (YmSoundElem_SetBaseVolume(XI_CAST(unsigned char *, (*out_ecx)), loc_10, (pnx_esp - 0x8u), loc_10, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t51 = (YmSoundElem_SetBaseVolume(XI_CAST(unsigned char *, (*out_ecx)), loc_10, (pnx_esp - 0x8u), loc_10, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t52 = (*out_ecx);
     t53 = (*out_edx);
     eax = t51;

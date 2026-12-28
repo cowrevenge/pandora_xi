@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "XiAtelMess_fn_100c3200_100c3200.h"
 
-void XiAtelMess_fn_100c3200(struct o_100030c0_v5 *param_1)
+void XiAtelMess_fn_100c3200(struct o_100c3200_0 *param_1)
 {
     param_1->f_8 = 1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_fn_100c3200(a0) XiAtelMess_fn_100c3200((struct o_100030c0_v5 *)(uintptr_t)(a0))
+#define XiAtelMess_fn_100c3200(a0) XiAtelMess_fn_100c3200((struct o_100c3200_0 *)(uintptr_t)(a0))

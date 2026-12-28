@@ -22,9 +22,9 @@ uint32_t CTkItemData_GetItemDataMenber(uint32_t pnx_entry, unsigned char *self, 
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -135,10 +135,10 @@ E_1015ba2b:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t9 = (uint32_t)(uintptr_t)((CTkMenuMng_fn_10126510((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t9 = (uint32_t)(uintptr_t)((CTkMenuMng_fn_10126510((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t10 = (*out_edx);
     *out_edx = t10;
-    t11 = (CTkObList_GetAt(t9, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t11 = (CTkObList_GetAt(t9, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t12 = (*out_edx);
     *out_edx = t12;
     t13 = TargetMenu_IsCachedPtrMatch(XI_CAST(unsigned char *, t11));
@@ -160,10 +160,10 @@ E_1015ba55:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t15 = (uint32_t)(uintptr_t)((CTkMenuMng_fn_10126510((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t15 = (uint32_t)(uintptr_t)((CTkMenuMng_fn_10126510((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t16 = (*out_edx);
     *out_edx = t16;
-    t17 = (uint32_t)(uintptr_t)((CTkMenuMng_fn_10126580((struct CTkMenuMng *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t15, t15, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t17 = (uint32_t)(uintptr_t)(CTkMenuMng_fn_10126580((struct CTkMenuMng *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t15, t15, (uint32_t *)(uintptr_t)(out_edx)));
     t18 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (5388)) == 0u)
     {
@@ -187,7 +187,7 @@ E_1015ba6e:
 E_1015ba75:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t22 = (TargetMenu_ResetState(XI_CAST(unsigned char *, esi), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t22 = TargetMenu_ResetState(XI_CAST(unsigned char *, esi), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     t23 = (*out_edx);
     eax = t22;
     edx = t23;

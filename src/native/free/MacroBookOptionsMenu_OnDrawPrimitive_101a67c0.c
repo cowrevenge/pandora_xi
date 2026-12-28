@@ -19,10 +19,10 @@ void MacroBookOptionsMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, 
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t loc_c;
     uint32_t t1;
     uint32_t t10;
@@ -74,7 +74,7 @@ L_101a67ec: ;
     *out_edx = xi_ld8(self + (108)) * 5u;
     t3 = xi_ld8(self + (108));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
-    t4 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), edi + 1u, 1u, 1u, ebx, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), edi + 1u, 1u, 1u, ebx, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     if (edi + t3 * 0x14u != xi_ld32(pnx_sp0 + (-12)))
     {

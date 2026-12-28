@@ -12,12 +12,12 @@ uintptr_t free_dt__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cpp
     uint32_t l_4;
 #endif
     double d3;
-    uintptr_t eax;
+    uintptr_t eax = (uint32_t)(*out_eax);
     uint32_t ecx;
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t2;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -72,7 +72,7 @@ E_1006046c:;
     d3 = (double)self->f_4c;
     ((struct o_10014cf0_v5 *)t2)->f_330 = (float)((float)d3);
     *out_eax = t1;
-    t4 = (uint32_t)((uint32_t)((XI_AT(-8) CMoTask_Destructor((uintptr_t)self, eax, out_edx)), 0u));
+    t4 = (XI_AT(-8) CMoTask_Destructor((uintptr_t)self, eax, out_edx));
     t5 = (uint32_t)(*out_ecx);
     t6 = (*out_edx);
     if (!(arg1 & 1u))

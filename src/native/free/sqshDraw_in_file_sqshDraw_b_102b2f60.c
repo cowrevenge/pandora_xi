@@ -21,11 +21,11 @@ void sqshDraw_in_file_sqshDraw_b(uint32_t pnx_entry, unsigned char *self, uint32
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
 uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -106,7 +106,7 @@ E_102b2f7e:
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (68));
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (76));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t4 = (game_in_file_sqshDraw_shared_step_a(t1, ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (game_in_file_sqshDraw_shared_step_a(t1, ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t5 = (*out_ecx);
     t6 = xi_ld32(XI_PTR(unsigned char *, edi) + (96));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t6));

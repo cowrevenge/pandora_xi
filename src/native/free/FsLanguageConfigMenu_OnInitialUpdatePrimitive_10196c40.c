@@ -22,10 +22,10 @@ void FsLanguageConfigMenu_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in
     int iVar2;
     piVar1 = (uint32_t)ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 272039860u, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       xi_st32(XI_PTR(unsigned char *, param_1) + (56), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (1952))));
-      *out_eax = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))), (int)param_1 + 0x3c, 4, 1, 1, 0u, 0u, (in_edi + 60u), (pnx_esp - 0x14u), out_edx), 0u);
+      *out_eax = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))), (int)param_1 + 0x3c, 4, 1, 1, 0u, 0u, (in_edi + 60u), (pnx_esp - 0x14u), out_edx);
       iVar2 = 1;
       do {
-        *out_eax = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, (*out_ecx)), iVar2, 1, (*out_edx), (pnx_esp - 0xcu), out_edx), 0u);
+        *out_eax = CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, (*out_ecx)), iVar2, 1, (*out_edx), (pnx_esp - 0xcu), out_edx);
         iVar2 = iVar2 + 1;
       } while (iVar2 < 8);
       return;

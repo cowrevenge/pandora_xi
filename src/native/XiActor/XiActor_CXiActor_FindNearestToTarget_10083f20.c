@@ -173,7 +173,7 @@ E_10083f39:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x64u;
-    t3 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
@@ -221,7 +221,7 @@ E_10083f77:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x64u;
-    t16 = (Mat4_InvertOrthonormal(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), ebp, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t16 = (Mat4_InvertOrthonormal(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), ebp, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t17 = (*out_ecx);
     t18 = (*out_edx);
     eax = t16;
@@ -270,7 +270,7 @@ E_10083fb1:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, esi) + (112));
         t25 = xi_ld32(XI_PTR(unsigned char *, esi) + (112));
         pnx_esp = pnx_sp0_src - 0x6cu;
-        t26 = (XiActor_GetId(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t26 = (XiActor_GetId(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t27 = (*out_ecx);
         t28 = (*out_edx);
         eax = t26;
@@ -280,7 +280,7 @@ E_10083fbb:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x6cu;
-        t29 = (XiActor_GetId(ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t29 = (XiActor_GetId(ecx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t30 = (*out_edx);
         edx = t30;
         ebx = (ebx & 0xffffff00u) | (eax & 0xff000000u) == 0u;
@@ -425,7 +425,7 @@ L_100840d7: ;
 E_100840d7:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x6cu;
-        t48 = (XiActor_GetNext(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t48 = (XiActor_GetNext(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t49 = (*out_edx);
         eax = t48;
         edx = t49;

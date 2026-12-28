@@ -3,7 +3,7 @@
 #include "FsTextInput_fn_101b40c0_101b40c0.h"
 #include "menu_fep_close_101b7eb0.h"
 
-void FsTextInput_fn_101b40c0(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsTextInput_fn_101b40c0(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -13,8 +13,7 @@ void FsTextInput_fn_101b40c0(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp
 
     *(uint32_t *)((char *)(param_1) + 61736u) = (uint32_t)(0);
 ;
-      (menu_fep_close(XI_CAST(uint32_t *, (*out_ecx)), pnx_esp, &pnx_callee_eax, out_edx), pnx_callee_eax);
-    return;
-      return;
+      return (uint32_t)((menu_fep_close(XI_CAST(uint32_t *, (*out_ecx)), pnx_esp, &pnx_callee_eax, out_edx), pnx_callee_eax));
+      return 0u;
 /* COW_LIFTED END */
 }

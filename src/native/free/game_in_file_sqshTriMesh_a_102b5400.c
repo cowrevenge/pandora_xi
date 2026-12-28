@@ -18,12 +18,12 @@ extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t
 #ifdef XI_JUDGE32
 #include "SqObject_Release_10285760.h"
 #ifdef XI_STACK
-#define SqObject_Release(sp, a0, a2, a3, a4) (SqObject_Release)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#define SqObject_Release(sp, a0, a2, a3, a4) ((uintptr_t)(uint32_t)(SqObject_Release)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
 #else
-#define SqObject_Release(sp, a0, a2, a3, a4) (SqObject_Release)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#define SqObject_Release(sp, a0, a2, a3, a4) ((uintptr_t)(uint32_t)(SqObject_Release)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
 #endif
 #else
-extern void SqObject_Release(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+extern uintptr_t SqObject_Release(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define SqObject_Release(sp, ...) (SqObject_Release)(__VA_ARGS__)
 #endif
 void game_in_file_sqshTriMesh_a(struct o_102b5400_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
@@ -32,7 +32,7 @@ void game_in_file_sqshTriMesh_a(struct o_102b5400_0 *param_1, uintptr_t *out_eax
     uintptr_t pnx_callee_ecx = 0u;
     if (param_1->f_34 != 0)
     {
-        *out_eax = (SqObject_Release(-8, (uintptr_t)((struct o_n7393 **)(*out_eax)), (uintptr_t)((struct o_n7393 **)(*out_eax)), &pnx_callee_ecx, out_edx), 0u);
+        *out_eax = SqObject_Release(-8, (uintptr_t)((struct o_n7420 **)(*out_eax)), (uintptr_t)((struct o_n7420 **)(*out_eax)), &pnx_callee_ecx, out_edx);
     }
     if (param_1->f_4c != 0)
     {

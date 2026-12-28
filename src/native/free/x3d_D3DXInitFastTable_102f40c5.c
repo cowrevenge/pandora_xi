@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "x3d_D3DXInitFastTable_102f40c5.h"
 
-void x3d_D3DXInitFastTable(uint32_t arg1)
+uint32_t x3d_D3DXInitFastTable(uint32_t arg1)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t t1;
 
     t1 = pnx_gcall(0x102f3ff0u, 0x0u, 0u, 0u, 0u, 0u);
@@ -83,5 +83,5 @@ uint32_t eax;
             }
         }
     }
-    return;
+    return (uint32_t)(eax);
 }

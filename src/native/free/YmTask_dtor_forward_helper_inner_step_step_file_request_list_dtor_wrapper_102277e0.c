@@ -20,7 +20,7 @@ void YmTask_dtor_forward_helper_inner_step_step_file_request_list_dtor_wrapper(u
 {
     XI_ENTER
     uintptr_t eax;
-    struct o_100ae960_v33 *ecx;
+    struct o_100ae960_v34 *ecx;
     uintptr_t edx;
     uintptr_t esi;
     uint32_t *t1;
@@ -28,7 +28,7 @@ void YmTask_dtor_forward_helper_inner_step_step_file_request_list_dtor_wrapper(u
     uint32_t t11;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
     uint32_t t7;
@@ -55,7 +55,7 @@ void YmTask_dtor_forward_helper_inner_step_step_file_request_list_dtor_wrapper(u
     {
         esi = (uintptr_t)g_106671bc;
         *out_eax = eax;
-        t4 = (YmTask_wraps_shared_step(-4, (uintptr_t)((struct o_102277e0_v10 *)esi), eax, edx, out_eax, out_edx), 0u);
+        t4 = (YmTask_wraps_shared_step(-4, (uintptr_t)((struct o_102277e0_v10 *)esi), eax, edx, out_eax, out_edx), (*out_eax));
         t5 = (uint32_t)(*out_ecx);
         t6 = (*out_edx);
         t7 = (uint32_t)(XI_AT(-8) operator_delete((uintptr_t)((struct o_102277e0_v10 *)esi), out_eax, out_ecx));
@@ -68,10 +68,10 @@ void YmTask_dtor_forward_helper_inner_step_step_file_request_list_dtor_wrapper(u
     {
         esi = (uintptr_t)g_106671b4;
         *out_eax = eax;
-        t9 = ((XI_AT(-8) file_request_list_dtor_wrapper((struct o_10227190_0 *)((struct o_102277e0_v22 *)esi), edx, out_eax, out_edx)), 0u);
+        t9 = ((XI_AT(-8) file_request_list_dtor_wrapper((struct o_10227190_0 *)((struct o_102277e0_v23 *)esi), edx, out_eax, out_edx)), (uint32_t)(*out_eax));
         t10 = (uint32_t)(*out_ecx);
         t11 = (uint32_t)(*out_edx);
-        (XI_AT(-12) operator_delete((uintptr_t)((struct o_102277e0_v22 *)esi), out_eax, out_ecx));
+        (XI_AT(-12) operator_delete((uintptr_t)((struct o_102277e0_v23 *)esi), out_eax, out_ecx));
         g_106671b4 = 0;
     }
     return;

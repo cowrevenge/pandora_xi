@@ -60,9 +60,9 @@ E_10268edc:;
 L_10268ee5:;
 E_10268ee5:;
     *out_eax = (uintptr_t)(*((struct o_10009710_1 **)ecx));
-    *out_edx = (uintptr_t)(((struct o_n9064 *)((unsigned char *)arg1 - 12)));
+    *out_edx = (uintptr_t)(((struct o_n9123 *)((unsigned char *)arg1 - 12)));
     t1 = *((struct o_10009710_1 **)ecx);
-    t2 = XI_CALL_AT(-4, (uintptr_t)t1->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10009710_1 **)ecx), (uintptr_t)(((struct o_n9064 *)((unsigned char *)arg1 - 12))));
+    t2 = XI_CALL_AT(-4, (uintptr_t)t1->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10009710_1 **)ecx), (uintptr_t)(((struct o_n9123 *)((unsigned char *)arg1 - 12))));
     t3 = (*out_edx);
     if (((int32_t)t2) < 0)
     {

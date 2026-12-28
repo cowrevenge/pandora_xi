@@ -112,7 +112,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
             *out_eax = (uint8_t)t2;
             *out_edx = t4;
             pnx_esp = pnx_sp0_src - 0x3cu;
-            t5 = (YkWndSearchList_fn_100e3200((uint8_t)t2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t5 = (YkWndSearchList_fn_100e3200((uint8_t)t2, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t6 = (*out_edx);
             xi_st32(pnx_sp0 + (-68), (uint32_t)(1u));
             xi_st32(pnx_sp0 + (-72), (uint32_t)(0u));

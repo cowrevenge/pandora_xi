@@ -28,7 +28,7 @@ void YmCombineWeather_fn_1018a2c0(uintptr_t param_1, uintptr_t in_eax, struct x_
     iVar1 = WeatherRes_FindNeighbor(-8, (uintptr_t)in_ecx, 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     if (iVar1 != 0)
     {
-        (YmCombineWeather_YmCombineWeather_set_prev_weather((struct o_100747f0_v27 *)in_esi, iVar1), 0u);
+        (YmCombineWeather_YmCombineWeather_set_prev_weather((struct o_100747f0_v29 *)in_esi, iVar1), 0u);
     }
     return;
 }

@@ -10,7 +10,7 @@ uint32_t DirectInput_do_wcsstr(uint32_t pnx_entry, uint32_t in_df, uint32_t in_e
     uint32_t pnx_esp = pnx_sp0_src - 0xb8u;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -432,7 +432,7 @@ E_10008c54:
                                                 *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-112));
                                             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x94u);
 
-                                                t40 = (fn_10312c57(XI_CAST(unsigned char *, (*out_ecx)), eax, 0x1034fad0u, (*out_eax), ebp, ebx, edi, edx, esi, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                                                t40 = fn_10312c57(XI_CAST(unsigned char *, (*out_ecx)), eax, 0x1034fad0u, (*out_eax), ebp, ebx, edi, edx, esi, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                                                 t41 = (*out_ecx);
                                                 eax = t40;
                                                 ecx = t41;
@@ -469,7 +469,7 @@ E_10008c86:
                                             *out_eax = eax;
                                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x94u);
 
-                                            t45 = (fn_10312c57(XI_CAST(unsigned char *, (*out_ecx)), eax, 0x1034fab4u, (*out_eax), ebp, ebx, edi, edx, esi, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                                            t45 = fn_10312c57(XI_CAST(unsigned char *, (*out_ecx)), eax, 0x1034fab4u, (*out_eax), ebp, ebx, edi, edx, esi, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                                             eax = t45;
 E_10008c96:
                                             if (eax == 1u) goto L_10008ca2;

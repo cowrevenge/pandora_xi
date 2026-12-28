@@ -12,7 +12,7 @@ uint32_t battle_message_find_pc_name_index(unsigned char *self, uint32_t arg1, u
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t cf;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;

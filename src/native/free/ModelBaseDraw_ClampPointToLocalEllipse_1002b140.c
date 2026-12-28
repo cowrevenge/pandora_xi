@@ -190,7 +190,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x98u);
     t22 = (*out_edx);
     xi_st32(pnx_sp0 + (-136), (uint32_t)(arg1));
     *out_edx = t22;
-    t23 = (YmCameraManager_fn_100274b0(arg1, t20, 0u, pnx_st, pnx_top, 0u), 0u);
+    t23 = YmCameraManager_fn_100274b0(arg1, t20, 0u, pnx_st, pnx_top, 0u);
     t24 = (*out_edx);
     t25 = (MathVector_Nop(), 0u);
     return (t25 & 0xffffff00u) | 1u;

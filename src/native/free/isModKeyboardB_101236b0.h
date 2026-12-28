@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void isModKeyboardB(uint32_t arg1, uint32_t arg2);
+uint32_t isModKeyboardB(uint32_t arg1, uint32_t arg2);

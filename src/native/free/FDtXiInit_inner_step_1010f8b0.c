@@ -3,14 +3,14 @@
 #include "FDtXiInit_inner_step_1010f8b0.h"
 #include "Allocator_Generic_10311bfb.h"
 
-void FDtXiInit_inner_step(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
+uint32_t FDtXiInit_inner_step(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = Allocator_Generic(0x64u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
@@ -31,9 +31,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st16(XI_PTR(unsigned char *, eax) + (96), (uint16_t)(0u));
     XI_GLOBAL(uint32_t, 0x104e1708u) = (uint32_t)(eax);
 ;
-    return;
+    return (uint32_t)(eax);
 L_1010f8fa: ;
     XI_GLOBAL(uint32_t, 0x104e1708u) = (uint32_t)(0u);
 ;
-    return;
+    return (uint32_t)(eax);
 }

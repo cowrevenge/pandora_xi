@@ -17,7 +17,7 @@ void XiModelActor_XiModelActor_find_model_resource(struct XiModelActor *self, ui
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
 uint32_t eax;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;

@@ -23,7 +23,7 @@ uint32_t eax;
     uint32_t t4;
     xi_st32(self + (0), (uint32_t)(0x1034a1f8u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((free_lock_1031d016(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x1bu, in_ebp, in_ebx, in_edi, in_edx, esi, in_edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t1 = (uint32_t)(uintptr_t)((free_lock_1031d016(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x1bu, in_ebp, in_ebx, in_edi, in_edx, esi, in_edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t2 = (*out_edx);
     if (xi_ld32(self + (4)) == 0u)
     {
@@ -38,7 +38,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         esi = xi_ld32(self + (4));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t3 = (fn_10312eed(XI_CAST(unsigned char *, 0x1bu), esi, 0u, 0u, 0u, edx, esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (fn_10312eed(XI_CAST(unsigned char *, 0x1bu), esi, 0u, 0u, 0u, edx, esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t4 = (*out_edx);
         eax = t3;
         ecx = esi;

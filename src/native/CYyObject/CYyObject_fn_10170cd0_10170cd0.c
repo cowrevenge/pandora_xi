@@ -297,7 +297,7 @@ E_10170e17:
         *out_ecx = ecx;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-        t21 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax), 0u);
+        t21 = YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax);
         t22 = (*out_ecx);
         t23 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, edi) + (96), (uint32_t)(0u));

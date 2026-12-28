@@ -13,6 +13,6 @@ uint32_t TargetMenu_bit_math_small_a(uint32_t arg1, uint32_t arg2)
     eax = g_10578548[(int32_t)arg1];
     return (uint32_t)eax & 0xffffff00u;
 L_10153082:;
-    return (arg2 & 0xffffff00u) | (((struct o_10152f20_v32 *)eax)->f_34 == arg2);
+    return (arg2 & 0xffffff00u) | (((struct o_10152f20_v33 *)eax)->f_34 == arg2);
     return (uint32_t)eax;
 }

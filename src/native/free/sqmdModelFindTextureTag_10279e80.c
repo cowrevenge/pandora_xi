@@ -1,9 +1,20 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10279e80 */
 #define XI_TYPED
 #include "sqmdModelFindTextureTag_10279e80.h"
-#include "SqmdModel_GetItemKind0_10279850.h"
 #include "sqmdModel_GetItemName_10279ad0.h"
 
+/* not converted yet: SqmdModel_GetItemKind0 */
+#ifdef XI_JUDGE32
+#include "SqmdModel_GetItemKind0_10279850.h"
+#ifdef XI_STACK
+#define SqmdModel_GetItemKind0(sp, a0, a1, a3, a4, a5) (SqmdModel_GetItemKind0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#else
+#define SqmdModel_GetItemKind0(sp, a0, a1, a3, a4, a5) (SqmdModel_GetItemKind0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#endif
+#else
+extern void SqmdModel_GetItemKind0(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define SqmdModel_GetItemKind0(sp, ...) (SqmdModel_GetItemKind0)(__VA_ARGS__)
+#endif
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
@@ -33,10 +44,10 @@ void sqmdModelFindTextureTag(struct o_10279e80_0 *param_1, uintptr_t param_2, ui
     {
         do
         {
-            iVar1 = ((XI_AT(-12) SqmdModel_GetItemKind0((struct o_1026f180_v4 *)param_1, iVar3, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+            iVar1 = (SqmdModel_GetItemKind0(-12, (uintptr_t)param_1, iVar3, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
             if (iVar1 == param_2)
             {
-                uVar2 = (uintptr_t)sqmdModel_GetItemName(0u, 0, (uintptr_t)param_1, 0, iVar3, (*out_edx), (struct o_10003710_v50 *)in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+                uVar2 = (uintptr_t)sqmdModel_GetItemName(0u, 0, (uintptr_t)param_1, 0, iVar3, (*out_edx), (struct o_10003710_v53 *)in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                 *out_eax = uVar2;
                 return;
             }
@@ -50,6 +61,7 @@ void sqmdModelFindTextureTag(struct o_10279e80_0 *param_1, uintptr_t param_2, ui
     return;
 }
 
+#undef SqmdModel_GetItemKind0
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */

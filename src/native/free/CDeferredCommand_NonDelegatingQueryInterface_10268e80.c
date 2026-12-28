@@ -15,13 +15,13 @@
 extern void CUnknown_NonDelegatingQueryInterface(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define CUnknown_NonDelegatingQueryInterface(sp, ...) (CUnknown_NonDelegatingQueryInterface)(__VA_ARGS__)
 #endif
-void CDeferredCommand_NonDelegatingQueryInterface(uint32_t arg1, uintptr_t *arg3, uint32_t in_df, uint32_t in_eax, struct o_1000f790_v127 **arg_0x4, uintptr_t *arg_0x8, uintptr_t *arg_0xc, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CDeferredCommand_NonDelegatingQueryInterface(uint32_t arg1, uintptr_t *arg3, uint32_t in_df, uint32_t in_eax, struct o_1000be50_v51 **arg_0x4, uintptr_t *arg_0x8, uintptr_t *arg_0xc, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uint32_t af;
     uint32_t cf;
-    uintptr_t *eax;
+    uintptr_t eax = in_eax;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t esi;
@@ -67,7 +67,7 @@ void CDeferredCommand_NonDelegatingQueryInterface(uint32_t arg1, uintptr_t *arg3
     }
     if (!zf)
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         goto L_10268ec3;
     }
     if (arg1 == 0u)
@@ -77,20 +77,20 @@ void CDeferredCommand_NonDelegatingQueryInterface(uint32_t arg1, uintptr_t *arg3
     t2 = (XI_AT(-12) GetInterface(arg1 + 0xcu, arg3));
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    return;
+    return eax;
 L_10268eb3:;
     t4 = (XI_AT(-12) GetInterface(0u, arg3));
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
-    return;
+    return eax;
 L_10268ec3:;
-    arg_0x8 = eax;
+    arg_0x8 = ((uintptr_t *)eax);
     *out_edx = 0u;
     CUnknown_NonDelegatingQueryInterface(0, (uintptr_t)arg_0x4, (uintptr_t)arg_0x8, (uintptr_t)arg_0xc, &pnx_callee_eax);
-    return;
+    return (uintptr_t)((uintptr_t *)eax);
 }
 
 #undef CUnknown_NonDelegatingQueryInterface
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CDeferredCommand_NonDelegatingQueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a4) CDeferredCommand_NonDelegatingQueryInterface((a0), (uintptr_t *)(uintptr_t)(a1), (a2), (a3), (struct o_1000f790_v127 **)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define CDeferredCommand_NonDelegatingQueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a4) CDeferredCommand_NonDelegatingQueryInterface((a0), (uintptr_t *)(uintptr_t)(a1), (a2), (a3), (struct o_1000be50_v51 **)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

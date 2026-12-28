@@ -5,12 +5,12 @@
 #include "SqgxTexture_FreeSlot_10281a90.h"
 #include "sqMemFree_10276110.h"
 
-void SqsnScene_Free(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SqsnScene_Free(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
@@ -214,5 +214,5 @@ L_1028e328: ;
         pnx_esp = pnx_sp0_src - 0x10u;
         sqMemFree(t25, 0x103ba694u, 0x7du, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     }
-    return;
+    return (uint32_t)(eax);
 }

@@ -10,7 +10,7 @@ uintptr_t FsTextInput_fn_101ba2b0(struct o_101ba280_1 *self, uint32_t arg1, uint
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

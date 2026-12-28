@@ -248,7 +248,7 @@ E_101ab846:
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-        t2 = (FsTextInput_isInputOn(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t2 = (FsTextInput_isInputOn(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         eax = t2;
@@ -421,7 +421,7 @@ E_101ab981:
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-        t53 = (FitFont_ReturnFalse((uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t53 = (FitFont_ReturnFalse((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t54 = (*out_ecx);
         t55 = (*out_edx);
         eax = t53;

@@ -4,14 +4,14 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqmoFrameChannel_Apply_10294500.h"
 
-void SqmoFrameChannel_in_file_sqmoFrameChannel(uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SqmoFrameChannel_in_file_sqmoFrameChannel(uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -74,5 +74,5 @@ L_1029486f: ;
         goto L_1029486f;
     }
 L_10294881: ;
-    return;
+    return (uint32_t)(eax);
 }

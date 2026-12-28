@@ -8,11 +8,11 @@ uint32_t net_do_wraps_do_do_FFWCaInitQueryInfo_shared_step(uint32_t pnx_entry, u
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -104,7 +104,7 @@ E_100d8c98:
                 xi_st16(XI_PTR(unsigned char *, arg1) + (1162), (uint16_t)(0u));
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0x10u;
-                t6 = (FFWCaBuildQueryExInfo2_wraps_do_do_FFWCaInitQueryInfo_shared_step(t4, arg1 + 0x48cu, 0u, 0u, in_df, 0u, ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t6 = FFWCaBuildQueryExInfo2_wraps_do_do_FFWCaInitQueryInfo_shared_step(t4, arg1 + 0x48cu, 0u, 0u, in_df, 0u, ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 eax = t6;
                 ebx = t4;
 E_100d8cd2:

@@ -48,13 +48,13 @@ void SqimImage_in_file_sqimImage_b(void *self, struct o_10298930_1 *arg1, uintpt
     uintptr_t eax;
     uintptr_t ebx;
     uint32_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uint32_t edx;
     uintptr_t esi;
     uint32_t loc_4;
     uint32_t loc_8;
-    struct o_10003710_v50 *loc_c;
-    struct o_10003710_v50 *t1;
+    struct o_10003710_v53 *loc_c;
+    struct o_10003710_v53 *t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t2;
@@ -72,7 +72,7 @@ void SqimImage_in_file_sqimImage_b(void *self, struct o_10298930_1 *arg1, uintpt
     ebx = arg1->f_24 * arg1->f_1c;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((struct o_10003710_v50 *)sqMemPoolAlloc(-40, 0x0u, 1u, ebx, (uintptr_t)(&g_103bbc70), 0x12du, in_df, in_ebp, ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = ((struct o_10003710_v53 *)sqMemPoolAlloc(-40, 0x0u, 1u, ebx, (uintptr_t)(&g_103bbc70), 0x12du, in_df, in_ebp, ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0)

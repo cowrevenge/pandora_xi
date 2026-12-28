@@ -27,7 +27,7 @@ extern uintptr_t sqmoUtilCheckSqoHeader(uintptr_t, uintptr_t, uintptr_t, uintptr
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-uintptr_t sqmoUtilOpenFile(void *self, uintptr_t *arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t sqmoUtilOpenFile(void *self, uintptr_t *arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -52,7 +52,7 @@ uintptr_t sqmoUtilOpenFile(void *self, uintptr_t *arg1, uintptr_t arg2, uint32_t
     uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
@@ -60,9 +60,9 @@ uintptr_t sqmoUtilOpenFile(void *self, uintptr_t *arg1, uintptr_t arg2, uint32_t
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -89,7 +89,7 @@ uintptr_t sqmoUtilOpenFile(void *self, uintptr_t *arg1, uintptr_t arg2, uint32_t
             *out_edx = in_edx;
             ((XI_AT(32) free_close_wrapper_1027d9a0(((uintptr_t *)eax), (uintptr_t)((uintptr_t *)eax), 0u, 0u, 0, out_eax, out_ecx, &pnx_callee_esi)), (uint32_t)(*out_eax));
             t1 = (uint32_t)(*out_ecx);
-            t2 = (uint32_t)(*out_edx);
+            t2 = (*out_edx);
             ecx = t1;
             edx = t2;
         }
@@ -100,14 +100,14 @@ uintptr_t sqmoUtilOpenFile(void *self, uintptr_t *arg1, uintptr_t arg2, uint32_t
     l_14 = arg2;
     g_1099d210 = arg1;
     *out_eax = arg3;
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     t3 = XI_CALL_AT(-4, (uintptr_t)c_10315ebf, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg2, (uintptr_t)arg3);
-    t4 = (uint32_t)(*out_edx);
+    t4 = (*out_edx);
     *arg1 = t3;
     l_18 = (uintptr_t)(&l_4);
     l_1c = t3;
     *out_edx = t4;
-    t5 = ((uint32_t)sqmoUtilCheckSqoHeader(-36, (uintptr_t)(&l_4), t3, (uintptr_t)(&l_4), 0u, 0u, 0u, eax, 0u, 0u, 0u, (uint32_t)edx, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi, t3, (uintptr_t)(&l_4)));
+    t5 = ((uint32_t)sqmoUtilCheckSqoHeader(-36, (uintptr_t)(&l_4), t3, (uintptr_t)(&l_4), 0u, 0u, 0u, eax, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi, t3, (uintptr_t)(&l_4)));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (((uint8_t)t5) == 0u)
@@ -153,4 +153,4 @@ uintptr_t sqmoUtilOpenFile(void *self, uintptr_t *arg1, uintptr_t arg2, uint32_t
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmoUtilOpenFile(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a7) sqmoUtilOpenFile((void *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))
+#define sqmoUtilOpenFile(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a7) sqmoUtilOpenFile((void *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

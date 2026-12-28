@@ -194,7 +194,7 @@ E_101ad547:
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x200u);
-    t4 = (FsTextInput_convertFirstWord(XI_CAST(unsigned char *, (self->field_0x4)), arg1, t3, (uint32_t)(pnx_sp0_src + (uint32_t)(-248)), 0xf8u, in_df, 0u, 0u, edi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = FsTextInput_convertFirstWord(XI_CAST(unsigned char *, (self->field_0x4)), arg1, t3, (uint32_t)(pnx_sp0_src + (uint32_t)(-248)), 0xf8u, in_df, 0u, 0u, edi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     if ((int32_t)t4 >= 0)
     {
@@ -213,7 +213,7 @@ E_101ad576:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x200u);
-    t6 = (FsPreParser__isCommand(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-248))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t6 = (FsPreParser__isCommand(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-248))), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t7 = (*out_edx);
     if ((uint8_t)t6 != 0u)
     {
@@ -236,7 +236,7 @@ E_101ad589:
         xi_st32(pnx_sp0 + (-516), (uint32_t)(0x80u));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x204u;
-        t8 = (FsPreParser_get_ptr_defaultHeader((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t8 = (FsPreParser_get_ptr_defaultHeader((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t9 = (*out_ecx);
         xi_st32(pnx_sp0 + (-520), (uint32_t)(t8));
         xi_st32(pnx_sp0 + (-524), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-496))));

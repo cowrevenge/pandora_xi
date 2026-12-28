@@ -7,7 +7,7 @@
 #include "KaHelpMes_update_scroll_10220e90.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void KaHelpMes_Exec(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t KaHelpMes_Exec(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -19,12 +19,12 @@ unsigned af;
     double d21;
     double d25;
     double d26;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebp;
     uint32_t ebx;
-    uint32_t ecx;
+    uint32_t ecx = (*out_ecx);
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     unsigned of;
     unsigned pf;
     unsigned sf;
@@ -192,5 +192,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
         pnx_esp = pnx_sp0_src - 0xcu;
         (KaHelpMes_update_scroll((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x30u), edx, in_esi, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     }
-    return;
+    return (uint32_t)(eax);
 }

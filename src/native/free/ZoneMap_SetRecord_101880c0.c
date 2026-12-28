@@ -120,6 +120,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     d30 = xi_fpop(pnx_st, pnx_top);
     t31 = camera_manager_set_fog_far(cow_f2bits((double)(float)d30), cow_f2bits((double)(float)d30));
     t32 = xi_ld32(self + (24));
-    t33 = (uint32_t)(uintptr_t)((ZoneMap_ApplyColors((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t32, t32, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t33 = (uint32_t)(uintptr_t)(ZoneMap_ApplyColors((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t32, t32, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     return;
 }

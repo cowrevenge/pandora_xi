@@ -11,7 +11,7 @@ void FsSkb_OnDestroyPrimitive(struct o_101af0f0_0 *self, uint32_t in_edi, uintpt
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t10;
     uint32_t t11;
     uintptr_t t12;
@@ -23,7 +23,7 @@ void FsSkb_OnDestroyPrimitive(struct o_101af0f0_0 *self, uint32_t in_edi, uintpt
     uint32_t t18;
     uintptr_t t19;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
@@ -44,7 +44,7 @@ void FsSkb_OnDestroyPrimitive(struct o_101af0f0_0 *self, uint32_t in_edi, uintpt
         *out_edi = edi;
         *out_eax = eax;
         *out_edx = edx;
-        t1 = ((XI_AT(-8) CTkMenuCtrlData_EnableDrawButton(self->a_0[2].f_0, edi, out_eax, out_edx)), 0u);
+        t1 = ((XI_AT(-8) CTkMenuCtrlData_EnableDrawButton(self->a_0[2].f_0, edi, out_eax, out_edx)), (*out_eax));
         t2 = (*out_edx);
         if (((int32_t)((uint32_t)edi + 1u)) < 83)
         {
@@ -64,32 +64,32 @@ void FsSkb_OnDestroyPrimitive(struct o_101af0f0_0 *self, uint32_t in_edi, uintpt
             *out_edi = in_edi;
             *out_eax = eax;
             *out_edx = edx;
-            t3 = ((XI_AT(-16) CTkMenuCtrlData_EnableDrawButton(self->a_0[2].f_0, 4u, out_eax, out_edx)), 0u);
+            t3 = ((XI_AT(-16) CTkMenuCtrlData_EnableDrawButton(self->a_0[2].f_0, 4u, out_eax, out_edx)), (*out_eax));
             t4 = (*out_edx);
             *out_edi = in_edi;
             *out_edx = t4;
-            t5 = ((XI_AT(-16) CTkMenuCtrlData_EnableDrawButton(self->a_0[2].f_0, 0x55u, out_eax, out_edx)), 0u);
+            t5 = (uint32_t)((XI_AT(-16) CTkMenuCtrlData_EnableDrawButton(self->a_0[2].f_0, 0x55u, out_eax, out_edx)), (*out_eax));
             t6 = (*out_edx);
             *out_edi = in_edi;
             *out_edx = t6;
-            t7 = ((XI_AT(-16) CTkMenuCtrlData_EnableDrawButton(self->a_0[2].f_0, 0x56u, out_eax, out_edx)), 0u);
+            t7 = (uint32_t)((XI_AT(-16) CTkMenuCtrlData_EnableDrawButton(self->a_0[2].f_0, 0x56u, out_eax, out_edx)), (*out_eax));
             t8 = (*out_edx);
             *out_edi = in_edi;
             *out_edx = t8;
-            t9 = ((XI_AT(-16) CTkMenuCtrlData_EnableDrawButton(self->a_0[2].f_0, 0x57u, out_eax, out_edx)), 0u);
+            t9 = (uint32_t)((XI_AT(-16) CTkMenuCtrlData_EnableDrawButton(self->a_0[2].f_0, 0x57u, out_eax, out_edx)), (*out_eax));
             t10 = (*out_edx);
             *out_edi = in_edi;
             *out_edx = t10;
-            t11 = ((XI_AT(-16) CTkMenuCtrlData_EnableDrawButton(self->a_0[2].f_0, 1u, out_eax, out_edx)), 0u);
+            t11 = (uint32_t)((XI_AT(-16) CTkMenuCtrlData_EnableDrawButton(self->a_0[2].f_0, 1u, out_eax, out_edx)), (*out_eax));
             t12 = (*out_edx);
             *out_edi = in_edi;
             *out_edx = t12;
-            t13 = ((XI_AT(-16) CTkMenuCtrlData_EnableDrawButton(self->a_0[2].f_0, 2u, out_eax, out_edx)), 0u);
+            t13 = (uint32_t)((XI_AT(-16) CTkMenuCtrlData_EnableDrawButton(self->a_0[2].f_0, 2u, out_eax, out_edx)), (*out_eax));
             t14 = (*out_edx);
             *out_edi = in_edi;
             *out_edx = t14;
             t15 = self->a_0[2].f_0;
-            *out_eax = ((XI_AT(-16) CTkMenuCtrlData_EnableDrawButton(t15, 3u, out_eax, out_edx)), 0u);
+            *out_eax = ((XI_AT(-16) CTkMenuCtrlData_EnableDrawButton(t15, 3u, out_eax, out_edx)), (uint32_t)(*out_eax));
             t16 = (uint32_t)(*out_ecx);
             t17 = (*out_edx);
             ecx = t16;

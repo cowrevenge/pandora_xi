@@ -163,7 +163,7 @@ L_101e4816: ;
     ecx = (XI_GLOBAL(uint32_t, 0x10663540u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t25 = (LinkshellItemMenu_open(XI_CAST(uint32_t *, ecx), eax, eax, in_ebx, in_edi, esi, in_zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t25 = LinkshellItemMenu_open(XI_CAST(uint32_t *, ecx), eax, eax, in_ebx, in_edi, esi, in_zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t26 = (*out_edx);
     *out_edx = t26;
     return (t25 & 0xffffff00u) | 1u;

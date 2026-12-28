@@ -33,7 +33,7 @@ void CTkMenuCtrlData_SetButtonStatus(struct o_101181d0_0 *self, uintptr_t arg1, 
 #endif
     uintptr_t eax;
     uintptr_t edx;
-    uint32_t loc_4;
+    uintptr_t loc_4;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -43,17 +43,17 @@ void CTkMenuCtrlData_SetButtonStatus(struct o_101181d0_0 *self, uintptr_t arg1, 
     l_8 = in_esi;
     l_c = in_edi;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)(CTkObList_GetHeadPosition((uint32_t *)(&self->p_14), out_eax), 0u));
+    t1 = (CTkObList_GetHeadPosition((uint32_t *)(&self->p_14), out_eax), (*out_eax));
     t2 = (*out_edx);
     l_4 = t1;
     if (t1 == 0)
     {
         eax = t1;
-        loc_4 = (uint32_t)t1;
+        loc_4 = t1;
         goto L_10118bad;
     }
     edx = t2;
-    loc_4 = (uint32_t)t1;
+    loc_4 = t1;
 L_10118b79:;
     l_10 = (uintptr_t)(&l_4);
     t3 = CTkObList_GetNext((uintptr_t)(&l_4), edx, out_edx);

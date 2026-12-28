@@ -16,13 +16,13 @@ uint32_t FDtDataSet_do_AllocFromPool0_a(uint32_t in_edx, uintptr_t *out_eax, uin
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    t1 = ((XI_AT(-8) FDtDataSet_fn_101085e0(0x70u, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), 0u);
+    t1 = ((XI_AT(-8) FDtDataSet_fn_101085e0(0x70u, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
     t2 = (uint32_t)(*out_edx);
-    if (t1 == 0u)
+    if (t1 == 0)
     {
         edx = t2;
         goto L_1010b748;
@@ -31,7 +31,7 @@ uint32_t FDtDataSet_do_AllocFromPool0_a(uint32_t in_edx, uintptr_t *out_eax, uin
     edx = t2;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = (FDtDataSet_ctor(eax, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
+    t3 = (FDtDataSet_ctor(eax, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
     return t3;

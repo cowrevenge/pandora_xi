@@ -22,7 +22,7 @@ void png_bit_math_routine_b(struct o_10254da0_0 *self, uint32_t in_edx, uintptr_
     uint32_t t6;
     uintptr_t t7;
     uint32_t t8;
-    t1 = (uint32_t)((uint32_t)((XI_AT(-4) png_bit_math_small_c((struct o_10254bb0_0 *)(&self->p_10), out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u));
+    t1 = ((XI_AT(-4) png_bit_math_small_c((struct o_10254bb0_0 *)(&self->p_10), out_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if ((uintptr_t)self->f_4 == self->f_8)
@@ -37,14 +37,14 @@ void png_bit_math_routine_b(struct o_10254da0_0 *self, uint32_t in_edx, uintptr_
     esi = (uintptr_t)self->f_4;
 L_10254db7:;
     *out_eax = eax;
-    t4 = ((XI_AT(-16) png_bit_math_routine_a((struct o_102545b0_0 *)((struct o_10254da0_v9 *)esi), edx, out_eax, out_ecx, out_edx)), 0u);
+    t4 = ((XI_AT(-16) png_bit_math_routine_a((struct o_102545b0_0 *)((struct o_10254da0_v10 *)esi), edx, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t5 = (uint32_t)(*out_ecx);
     t6 = (uint32_t)(*out_edx);
-    if ((uintptr_t)((((struct o_10254da0_v9 *)esi) + (1))) != ebx)
+    if ((uintptr_t)((((struct o_10254da0_v10 *)esi) + (1))) != ebx)
     {
         eax = t4;
         edx = t6;
-        esi = (uintptr_t)((((struct o_10254da0_v9 *)esi) + (1)));
+        esi = (uintptr_t)((((struct o_10254da0_v10 *)esi) + (1)));
         goto L_10254db7;
     }
     ecx = t5;

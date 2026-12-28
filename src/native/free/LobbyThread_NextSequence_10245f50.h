@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void LobbyThread_NextSequence(struct o_10073b20_v90 *param_1, uintptr_t *out_eax);
+void LobbyThread_NextSequence(struct o_10073b20_v92 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define LobbyThread_NextSequence(a0, a1) LobbyThread_NextSequence((struct o_10073b20_v90 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define LobbyThread_NextSequence(a0, a1) LobbyThread_NextSequence((struct o_10073b20_v92 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

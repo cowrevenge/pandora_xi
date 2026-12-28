@@ -108,7 +108,7 @@ E_10082fcc:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x54u);
-    t6 = (app_get_view_matrix((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t6 = (app_get_view_matrix((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t7 = (*out_edx);
     eax = t6;
     edx = t7;
@@ -166,7 +166,7 @@ E_10083024:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x54u);
-    t18 = (app_get_projection_matrix((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t18 = (app_get_projection_matrix((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t19 = (*out_edx);
     eax = t18;
     edx = t19;
@@ -182,7 +182,7 @@ E_10083036:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-80));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x54u);
-    t21 = (Mat4_TransformCoordInPlace(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u), 0u);
+    t21 = Mat4_TransformCoordInPlace(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u);
     t22 = (*out_ecx);
     t23 = (*out_edx);
     eax = t21;

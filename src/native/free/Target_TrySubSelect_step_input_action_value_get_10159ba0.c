@@ -31,7 +31,7 @@ void Target_TrySubSelect_step_input_action_value_get(uint32_t pnx_entry, struct 
 #define l_1c (*(float *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(float *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(float *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n8331 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_n8389 *)(uintptr_t)(xi_my + (-16)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_44;
@@ -47,7 +47,7 @@ void Target_TrySubSelect_step_input_action_value_get(uint32_t pnx_entry, struct 
     float l_1c;
     float l_18;
     float l_14;
-    struct o_n8331 l_10;
+    struct o_n8389 l_10;
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;

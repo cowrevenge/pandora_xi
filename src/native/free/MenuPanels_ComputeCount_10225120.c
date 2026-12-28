@@ -10,23 +10,23 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-uint32_t MenuPanels_ComputeCount(struct o_10225120_0 *self, uintptr_t arg1, uint32_t arg2, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t MenuPanels_ComputeCount(struct o_10225120_0 *self, uintptr_t arg1, uint32_t arg2, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     double d10;
-    uint32_t eax;
-    uint32_t ebx;
+    uintptr_t eax;
+    uintptr_t ebx;
     uintptr_t ecx;
     uint32_t edx;
     uint32_t esi;
     int64_t q13;
     int64_t q6;
     uint32_t t1;
-    uint32_t t11;
+    uintptr_t t11;
     uint32_t t12;
     uint32_t t14;
     uint32_t t15;
-    uint32_t t16;
+    uintptr_t t16;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -62,8 +62,8 @@ uint32_t MenuPanels_ComputeCount(struct o_10225120_0 *self, uintptr_t arg1, uint
     esi = t2;
     if (self->a_2[(int32_t)esi].f_2 != 0u)
     {
-        eax = (eax & 0xffff0000u) | self->a_2[(int32_t)esi].f_2;
-        t5 = ((uint32_t)((int16_t)eax)) + arg_0xc;
+        eax = (((uint32_t)eax) & 0xffff0000u) | self->a_2[(int32_t)esi].f_2;
+        t5 = ((uint32_t)((int16_t)((uint32_t)eax))) + arg_0xc;
         arg_0xc = t5;
         ecx = t5;
     }
@@ -81,13 +81,13 @@ L_102251af:;
     *out_edx = t8;
     d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t9)) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)arg_0xc)) * ((double)g_1032b160)) * ((double)((int32_t)t9)))) / ((double)((int32_t)arg2)));
     xi_fpush(pnx_st, pnx_top, d10);
-    t11 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+    t11 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
     t12 = (uint32_t)(*out_edx);
     q13 = (int64_t)cow_muls(0x88888889u, self->a_f8[(int32_t)esi] + 0x3bu);
     t14 = (uint32_t)(((int32_t)((cow_qhi(q13) + self->a_f8[(int32_t)esi]) + 0x3bu)) >> 5u);
-    t15 = xi_divs(t14 + (t14 >> 0x1fu), t11);
-    t16 = xi_mods(t14 + (t14 >> 0x1fu), t11);
-    if (t16 != 0u)
+    t15 = xi_divs(t14 + (t14 >> 0x1fu), (uint32_t)t11);
+    t16 = xi_mods(t14 + (t14 >> 0x1fu), (uint32_t)t11);
+    if (t16 != 0)
     {
         eax = t16;
     }
@@ -110,4 +110,4 @@ L_1022520e:;
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_ComputeCount(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) MenuPanels_ComputeCount((struct o_10225120_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))
+#define MenuPanels_ComputeCount(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)MenuPanels_ComputeCount((struct o_10225120_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

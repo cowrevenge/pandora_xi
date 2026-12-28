@@ -219,7 +219,7 @@ E_1012e8ca:
     *out_eax = eax;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t3 = (get_font_by_index(loc_14, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (get_font_by_index(loc_14, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t4 = (*out_edx);
     *out_edx = t4;
     t5 = (self->field_0x8);
@@ -247,7 +247,7 @@ E_1012e92b:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x0u;
-        t18 = (checkPostBoxCli_dirty_outgo(XI_CAST(uint32_t *, eax), edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi), 0u);
+        t18 = (checkPostBoxCli_dirty_outgo(XI_CAST(uint32_t *, eax), edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi), (*out_eax));
         t19 = (*out_ecx);
         t20 = (*out_edx);
         if (t18 == 0xffffffffu)
@@ -269,7 +269,7 @@ E_1012e939:
         *out_edx = t22;
         t23 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
         pnx_esp = pnx_sp0_src - 0x0u;
-        t24 = (checkPostBoxCli_dirty_outgo(XI_CAST(uint32_t *, t23), edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi), 0u);
+        t24 = (checkPostBoxCli_dirty_outgo(XI_CAST(uint32_t *, t23), edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi), (*out_eax));
         t25 = (*out_ecx);
         t26 = (*out_edx);
         if (t24 != 0xffffffffu)
@@ -334,7 +334,7 @@ E_1012ea93:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t29 = (CTkDelivery_checkErrForMessage(0u, eax, (pnx_esp - 0x8u), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t29 = CTkDelivery_checkErrForMessage(0u, eax, (pnx_esp - 0x8u), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t30 = (*out_ecx);
         t31 = (*out_edx);
         (YmSePlayBeep(XI_CAST(unsigned char *, t30), edx, 0u, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);

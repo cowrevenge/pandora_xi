@@ -102,7 +102,7 @@ E_10044b3d:
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t5 = (uint32_t)(uintptr_t)((CMoGeneratorClone_ExecuteCmdList(0u, XI_CAST(unsigned char *, edi), (uint32_t)(uintptr_t)(self), in_ebx, edi, in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x8u), (uint32_t)(uintptr_t)(self), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t5 = (uint32_t)(uintptr_t)((CMoGeneratorClone_ExecuteCmdList(0u, XI_CAST(unsigned char *, edi), (uint32_t)(uintptr_t)(self), in_ebx, edi, in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x8u), (uint32_t)(uintptr_t)(self), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t6 = (*out_edx);
     d7 = (double)xi_ldf32(self + (272));
     if (!(d7 < (double)(XI_GLOBAL(float, 0x1032961cu))))
@@ -168,7 +168,7 @@ E_10044bdc:
     t16 = (uint32_t)(uintptr_t)(YmGenerater_MakeRefMatrix(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_edx)));
         t17 = (*out_edx);
         *out_edx = t17;
-        t18 = (YmGenerater_YmGenerater_UpdateAttachIfPresent(XI_CAST(struct YmGenerater *, edi), t16, eax, 0u, 0u, edi, edx, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t18 = (YmGenerater_YmGenerater_UpdateAttachIfPresent(XI_CAST(struct YmGenerater *, edi), t16, eax, 0u, 0u, edi, edx, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t19 = (*out_edx);
         eax = t18;
         edx = t19;

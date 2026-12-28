@@ -9,11 +9,11 @@
 #else
 extern void YkFurniture_YkFurniture_get_third_actor_model(uintptr_t, uintptr_t *);
 #endif
-void YkFurniture_SetColor(struct o_101cea80_0 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YkFurniture_SetColor(struct o_101cea80_0 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uintptr_t eax = in_eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
@@ -43,10 +43,10 @@ void YkFurniture_SetColor(struct o_101cea80_0 *self, uint32_t arg1, uintptr_t in
             XI_CALL_AT(-8, (uintptr_t)(*((struct o_1018a2f0_0 **)ecx))->f_30, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1018a2f0_0 **)ecx), (uintptr_t)arg1);
         }
     }
-    return;
+    return eax;
 }
 
 #undef YkFurniture_YkFurniture_get_third_actor_model
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkFurniture_SetColor(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) YkFurniture_SetColor((struct o_101cea80_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define YkFurniture_SetColor(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) YkFurniture_SetColor((struct o_101cea80_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

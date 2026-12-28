@@ -212,7 +212,7 @@ E_10015b42:
                 *out_eax = eax;
                 *out_ecx = ecx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t25 = (App_RunMainLoopThenSetPtr((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t25 = (App_RunMainLoopThenSetPtr((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t26 = (*out_ecx);
                 t27 = (*out_edx);
                 eax = t25;
@@ -224,7 +224,7 @@ E_10015b42:
 E_10015b47:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t28 = (App_DestroyGlobalObjects((*out_eax), 0u, 0u, 0u, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t28 = (App_DestroyGlobalObjects((*out_eax), 0u, 0u, 0u, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t29 = (*out_edx);
     eax = t28;
     edx = t29;

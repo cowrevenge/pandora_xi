@@ -7,7 +7,7 @@
 #include "fn_10312031_10312031.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void CIwSelectMenu_OnDrawPrimitive(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CIwSelectMenu_OnDrawPrimitive(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -18,11 +18,11 @@ void CIwSelectMenu_OnDrawPrimitive(uint32_t arg1, uint32_t arg2, uint32_t arg3, 
     uint32_t pnx_esp = pnx_sp0_src - 0x158u;
 double d1;
     double d5;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t esi;
     uint32_t loc_118;
     uint32_t loc_11c;
@@ -178,7 +178,7 @@ L_10241e8f: ;
     *out_esi = xi_ld32(pnx_sp0 + (-272));
     *out_edi = xi_ld32(pnx_sp0 + (-276));
     *out_ebp = xi_ld32(pnx_sp0 + (-268));
-    return;
+    return (uint32_t)(eax);
 L_10241fa4: ;
     xi_st32(pnx_sp0 + (-280), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-284), (uint32_t)(0x10388864u));
@@ -252,5 +252,5 @@ L_10241fa4: ;
     *out_esi = xi_ld32(pnx_sp0 + (-272));
     *out_edi = xi_ld32(pnx_sp0 + (-276));
     *out_ebp = xi_ld32(pnx_sp0 + (-268));
-    return;
+    return (uint32_t)(eax);
 }

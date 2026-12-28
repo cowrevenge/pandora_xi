@@ -69,11 +69,11 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uint32_t ebp;
-    uintptr_t ebx;
+    uintptr_t ebx = in_ebx;
     uintptr_t ecx;
-    uintptr_t edi;
-    uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t edi = in_edi;
+    uintptr_t edx = (uint32_t)(*out_edx);
+    uintptr_t esi = in_esi;
     uint32_t loc_50;
     uint32_t loc_54;
     uint32_t loc_58;
@@ -105,13 +105,13 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    struct o_100f1f00_v239 *t7;
+    struct o_100f1f00_v241 *t7;
     uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -128,7 +128,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             *out_esi = l_5c;
             goto E_100f5d1f;
         case 2:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -137,7 +137,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             edi = machine_edi;
             goto E_100f5d53;
         case 3:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -146,7 +146,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             edi = machine_edi;
             goto E_100f5d60;
         case 4:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -155,7 +155,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             edi = machine_edi;
             goto E_100f5d69;
         case 5:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -168,7 +168,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             loc_54 = l_54;
             goto E_100f5d6f;
         case 6:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -182,7 +182,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             loc_50 = l_50;
             goto E_100f5d77;
         case 7:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -191,7 +191,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             edi = machine_edi;
             goto E_100f5d97;
         case 8:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -200,7 +200,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             edi = machine_edi;
             goto E_100f5dad;
         case 9:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -209,7 +209,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             edi = machine_edi;
             goto E_100f5dbb;
         case 10:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -218,7 +218,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             edi = machine_edi;
             goto E_100f5dca;
         case 11:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -227,7 +227,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             edi = machine_edi;
             goto E_100f5dd4;
         case 12:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -236,7 +236,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             edi = machine_edi;
             goto E_100f5ddf;
         case 13:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -245,7 +245,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             edi = machine_edi;
             goto E_100f5df4;
         case 14:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -253,7 +253,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             esi = machine_esi;
             goto E_100f5e0a;
         case 15:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -262,7 +262,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             edi = machine_edi;
             goto E_100f5e0e;
         case 16:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -271,7 +271,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             edi = machine_edi;
             goto E_100f5e17;
         case 17:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -280,7 +280,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             edi = machine_edi;
             goto E_100f5e1d;
         case 18:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -290,7 +290,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             loc_50 = l_50;
             goto E_100f5e2e;
         case 19:
-            eax = (uintptr_t)((struct o_100f1f00_v239 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100f1f00_v241 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -338,7 +338,7 @@ E_100f5d10:;
         t3 = (*out_edx);
         *out_ecx = t2;
         *out_edx = t3;
-        t4 = (gcFrinedNumGet(out_eax), 0u);
+        t4 = (gcFrinedNumGet(out_eax), (*out_eax));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         if (((int16_t)t4) <= 0)
@@ -359,7 +359,7 @@ E_100f5d10:;
         l_64 = esi;
         *out_eax = eax;
         *out_edx = edx;
-        t7 = ((struct o_100f1f00_v239 *)gcFriendRefGet(esi));
+        t7 = ((struct o_100f1f00_v241 *)gcFriendRefGet(esi));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         if (t7 == 0)
@@ -439,7 +439,7 @@ E_100f5d97:;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        t19 = (gcFrinedNumGet(out_eax), 0u);
+        t19 = (gcFrinedNumGet(out_eax), (uint32_t)(*out_eax));
         t20 = (*out_ecx);
         t21 = (*out_edx);
         if (((int16_t)t19) <= 0)
@@ -479,23 +479,23 @@ E_100f5d97:;
             else
             {
             E_100f5dd4:;
-                if (((struct o_1000f790_v127 *)esi)->f_4 != l_44)
+                if (((struct o_1000be50_v51 *)esi)->f_4 != l_44)
                 {
                     eax = l_44;
-                    ecx = ((struct o_1000f790_v127 *)esi)->f_4;
+                    ecx = ((struct o_1000be50_v51 *)esi)->f_4;
                 }
                 else
                 {
                 E_100f5ddf:;
-                    if (!(((struct o_100f5d10_v259 *)esi)->f_98 & 1u))
+                    if (!(((struct o_100f5d10_v265 *)esi)->f_98 & 1u))
                     {
-                        eax = ((struct o_100f5d10_v259 *)esi)->f_98 & 1u;
-                        ecx = ((struct o_100f5d10_v259 *)esi)->f_9c;
+                        eax = ((struct o_100f5d10_v265 *)esi)->f_98 & 1u;
+                        ecx = ((struct o_100f5d10_v265 *)esi)->f_9c;
                         edx = 0u;
                     }
                     else
                     {
-                        ecx = ((struct o_100f5d10_v259 *)esi)->f_9c;
+                        ecx = ((struct o_100f5d10_v265 *)esi)->f_9c;
                     E_100f5df4:;
                         if ((((uint32_t)ecx >> 0xdu) & 0x3fu) != ((uint8_t)l_c))
                         {

@@ -72,7 +72,7 @@ uintptr_t bgm_open_music_file(uint32_t pnx_entry, uintptr_t self, uintptr_t arg3
     uint32_t t16;
     uintptr_t t17;
     uintptr_t t18;
-    uint32_t t19;
+    uintptr_t t19;
     uint32_t t2;
     uintptr_t t20;
     uintptr_t t21;
@@ -330,12 +330,12 @@ E_102464c0:;
     l_48 = in_ebp;
     l_4c = in_esi;
     l_50 = in_edi;
-    if (((struct o_n9026 *)g_10669108)->f_4 == 0u)
+    if (((struct o_n9085 *)g_10669108)->f_4 == 0u)
     {
         edx = in_edx;
         goto L_102465ed;
     }
-    eax = ((uint32_t)g_10669108 & 0xffffff00u) | ((struct o_n9026 *)g_10669108)->f_4;
+    eax = ((uint32_t)g_10669108 & 0xffffff00u) | ((struct o_n9085 *)g_10669108)->f_4;
     ebx = g_10669108 + 4u;
 E_102464dc:;
     if (((struct o_102464c0_14 *)arg_0x4)->f_0 != 0x42u)
@@ -429,7 +429,7 @@ E_1024655e:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t12 = ((XI_AT(-92) fn_1031201e(esi, (uintptr_t)(&g_1034f2d0), out_eax, out_ecx, out_edx)), 0u);
+    t12 = ((XI_AT(-92) fn_1031201e(esi, (uintptr_t)(&g_1034f2d0), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if (t12 != 0u)

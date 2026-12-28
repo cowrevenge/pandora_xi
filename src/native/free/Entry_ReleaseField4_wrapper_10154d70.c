@@ -20,7 +20,7 @@ void Entry_ReleaseField4_wrapper(struct o_10154d70_0 *self, uint32_t in_edx, uin
     uint32_t t3;
     uint32_t t4;
     self->f_0 = (uintptr_t)c_1033512c;
-    t1 = (uint32_t)((uint32_t)((XI_AT(-4) Entry_ReleaseField4((uintptr_t)self, 0u, out_edx)), 0u));
+    t1 = (XI_AT(-4) Entry_ReleaseField4((uintptr_t)self, 0u, out_edx));
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     t3 = (uint32_t)((uint32_t)(forward_to_DmsgText_reset_member_indirect_stub((uintptr_t)(&self->f_10), 0u, &pnx_callee_ecx, out_edx), 0u));

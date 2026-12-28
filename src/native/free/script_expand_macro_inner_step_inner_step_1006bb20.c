@@ -13,7 +13,7 @@ void script_expand_macro_inner_step_inner_step(struct o_1006bb20_0 *param_1, uin
         return;
     }
     param_1->f_4 = piVar1->f_8;
-    *out_eax = (uintptr_t)((struct o_10065250_v108 **)iVar2);
+    *out_eax = (uintptr_t)((struct o_10065250_v113 **)iVar2);
     return;
 }
 

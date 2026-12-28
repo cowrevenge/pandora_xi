@@ -209,7 +209,7 @@ E_10286fc8:
         *out_eax = eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t1 = (fn_10313de9(esi, ebx, edi, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t1 = (fn_10313de9(esi, ebx, edi, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_ebx = ebx;
@@ -228,7 +228,7 @@ E_10286fe2:
     *out_eax = eax;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t8 = (fn_10313de9(esi, ebx, edi, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (fn_10313de9(esi, ebx, edi, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     arg_0xc = (uint32_t)(t8);
@@ -246,7 +246,7 @@ E_10286fe2:
     *out_ecx = t16;
     *out_edx = t15;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t17 = (sqmdDMBAnisoSave_shared_step(arg1, t16, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t17 = (sqmdDMBAnisoSave_shared_step(arg1, t16, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t18 = (*out_ecx);
     t19 = (*out_edx);
     *out_ecx = t18;
@@ -257,7 +257,7 @@ E_10286fe2:
     *out_ecx = t21;
     *out_edx = t22;
     pnx_esp = pnx_sp0_src - 0x34u;
-    t23 = (sqmdDMBAnisoSave_shared_step(arg1, t22, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t23 = (sqmdDMBAnisoSave_shared_step(arg1, t22, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t24 = (*out_ecx);
     t25 = (*out_edx);
     *out_ecx = t24;
@@ -271,7 +271,7 @@ E_10286fe2:
     *out_ecx = t26;
     *out_edx = t27;
     pnx_esp = pnx_sp0_src - 0x44u;
-    t29 = (sqmdDMBAnisoSave_shared_step(arg1, t28, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t29 = (sqmdDMBAnisoSave_shared_step(arg1, t28, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t30 = (*out_ecx);
     t31 = (*out_edx);
     *out_edx = t31;
@@ -282,7 +282,7 @@ E_10286fe2:
     *out_ecx = t34;
     *out_edx = t33;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t35 = (sqmdDMBAnisoSave_shared_step(arg1, t34, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t35 = (sqmdDMBAnisoSave_shared_step(arg1, t34, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t36 = (*out_ecx);
     t37 = (*out_edx);
     *out_ecx = t36;
@@ -293,7 +293,7 @@ E_10286fe2:
     *out_ecx = t39;
     *out_edx = t40;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t41 = (sqmdDMBAnisoSave_shared_step(arg1, t40, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t41 = (sqmdDMBAnisoSave_shared_step(arg1, t40, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t42 = (*out_ecx);
     t43 = (*out_edx);
     *out_ecx = t42;
@@ -305,7 +305,7 @@ E_10286fe2:
     *out_ecx = t45;
     *out_edx = t46;
     pnx_esp = pnx_sp0_src - 0x30u;
-    t47 = (sqmdDMBAnisoSave_shared_step(arg1, 0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t47 = (sqmdDMBAnisoSave_shared_step(arg1, 0u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t48 = (*out_ecx);
     t49 = (*out_edx);
     *out_ecx = t48;
@@ -319,7 +319,7 @@ E_10286fe2:
     *out_ecx = t50;
     *out_edx = t51;
     pnx_esp = pnx_sp0_src - 0x40u;
-    t53 = (sqmdDMBAnisoSave_shared_step(arg1, t52, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t53 = (sqmdDMBAnisoSave_shared_step(arg1, t52, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t54 = (*out_ecx);
     t55 = (*out_edx);
     *out_ecx = t54;
@@ -428,7 +428,7 @@ E_10286fe2:
     *out_ecx = t108;
     *out_edx = t109;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t110 = (sqmdDMBAnisoSave_shared_step(arg1, t109, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t110 = (sqmdDMBAnisoSave_shared_step(arg1, t109, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t111 = (*out_ecx);
     t112 = (*out_edx);
     *out_ecx = t111;
@@ -442,7 +442,7 @@ E_10286fe2:
     *out_ecx = t113;
     *out_edx = t114;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t116 = (sqmdDMBAnisoSave_shared_step(arg1, t115, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t116 = (sqmdDMBAnisoSave_shared_step(arg1, t115, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t117 = (*out_ecx);
     t118 = (*out_edx);
     *out_edx = t118;
@@ -539,7 +539,7 @@ E_102871f4:
     *out_eax = eax;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t141 = (fn_10313de9(esi, ebx, edi, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t141 = (fn_10313de9(esi, ebx, edi, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t142 = (*out_ecx);
     t143 = (*out_edx);
     if (t141 - arg_0xc == 0x180u)
@@ -561,7 +561,7 @@ E_1028720a:
     t145 = (*out_ecx);
     t146 = (*out_edx);
     *out_ecx = t145;
-    t147 = (fn_10313de9(esi, ebx, edi, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t147 = (fn_10313de9(esi, ebx, edi, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t148 = (*out_ecx);
     t149 = (*out_edx);
     *out_ebx = ebx;

@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndBazarSellCtrl_YkWndBazarSellCtrl_set_price_or_count_101deac0.h"
 
-void YkWndBazarSellCtrl_YkWndBazarSellCtrl_set_price_or_count(struct YkWndBazarSellCtrl *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t YkWndBazarSellCtrl_YkWndBazarSellCtrl_set_price_or_count(struct YkWndBazarSellCtrl *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -35,5 +35,5 @@ L_101deacb: ;
     edx = t4;
 L_101deaea: ;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

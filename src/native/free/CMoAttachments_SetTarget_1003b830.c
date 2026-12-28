@@ -12,7 +12,7 @@ void CMoAttachments_SetTarget(unsigned char *self, uint32_t arg1, uint32_t in_ed
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -98,7 +98,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                     *out_eax = eax;
                     *out_edx = t13;
                     pnx_esp = pnx_sp0_src - 0xcu;
-    t14 = (uint32_t)(uintptr_t)((XiActorHandle_SetActor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), t13, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t14 = (uint32_t)(uintptr_t)(XiActorHandle_SetActor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), t13, edx, (uint32_t *)(uintptr_t)(out_edx)));
                     t15 = (*out_edx);
                     eax = t14;
                     edx = t15;

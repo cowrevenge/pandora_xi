@@ -135,7 +135,7 @@ E_1028667d:
                         *out_ecx = ecx;
                         *out_edx = t4;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-                        t5 = (sqmdDMBUpdaterEncode_inner_step_b(arg1, t4, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                        t5 = (sqmdDMBUpdaterEncode_inner_step_b(arg1, t4, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                         t6 = (*out_ecx);
                         t7 = (*out_edx);
                         if (t5 != 0xefbeddbau)

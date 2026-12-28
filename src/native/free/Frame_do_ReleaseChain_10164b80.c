@@ -4,7 +4,7 @@
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "YmResource_fn_10071050_10071050.h"
 
-void Frame_do_ReleaseChain(uint32_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+void Frame_do_ReleaseChain(uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -425,13 +425,13 @@ void Frame_do_ReleaseChain(uint32_t in_eax, uintptr_t in_edi, uintptr_t in_edx, 
     }
     if (g_10669078 != 0)
     {
-        ecx = (uintptr_t)g_10669078;
+        ecx = g_10669078;
         *out_eax = eax;
         *out_edx = ((struct o_10164b80_v185 *)ecx)->f_0;
         t70 = ((struct o_10164b80_v185 *)ecx)->f_0;
-        t71 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t70)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10164b80_v185 *)ecx), (uintptr_t)1u);
+        t71 = XI_CALL_AT(-4, (uintptr_t)(*((uint32_t *)t70)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         t72 = (*out_edx);
-        g_10669078 = 0;
+        g_10669078 = 0u;
         eax = t71;
         edx = t72;
     }
@@ -680,7 +680,7 @@ void Frame_do_ReleaseChain(uint32_t in_eax, uintptr_t in_edi, uintptr_t in_edx, 
     g_1066906c = 0;
     g_10669070 = 0;
     g_10669074 = 0;
-    g_10669078 = 0;
+    g_10669078 = 0u;
     g_10668ffc = 0;
     g_10669000 = 0;
     g_10669004 = 0u;
@@ -714,4 +714,4 @@ void Frame_do_ReleaseChain(uint32_t in_eax, uintptr_t in_edi, uintptr_t in_edx, 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Frame_do_ReleaseChain(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) Frame_do_ReleaseChain((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define Frame_do_ReleaseChain(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) Frame_do_ReleaseChain((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

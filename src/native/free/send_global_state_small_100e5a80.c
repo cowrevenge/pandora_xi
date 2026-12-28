@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "send_global_state_small_100e5a80.h"
 
-uint32_t send_global_state_small(struct o_100e5a80_0 *arg1, struct o_100e5340_v12 *arg3, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t send_global_state_small(struct o_100e5a80_0 *arg1, struct o_100e5340_v13 *arg3, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -37,4 +37,4 @@ uint32_t send_global_state_small(struct o_100e5a80_0 *arg1, struct o_100e5340_v1
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_global_state_small(a0, a1, a2, a3, a4) (XI_SP(a2) send_global_state_small((struct o_100e5a80_0 *)(uintptr_t)(a0), (struct o_100e5340_v12 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define send_global_state_small(a0, a1, a2, a3, a4) (XI_SP(a2) send_global_state_small((struct o_100e5a80_0 *)(uintptr_t)(a0), (struct o_100e5340_v13 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

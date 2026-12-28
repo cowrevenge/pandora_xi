@@ -11,7 +11,7 @@ uint32_t CTkTrade_SetTrade(uint32_t pnx_entry, unsigned char *self, uint32_t arg
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t loc_14;
     uint32_t loc_4;
     uint32_t t1;

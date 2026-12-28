@@ -3,7 +3,7 @@
 #include "menu_query_fn_1014e020_1014e020.h"
 #include "menu_query_fn_1014e050_1014e050.h"
 
-void menu_query_fn_1014e020(struct o_1014e020_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void menu_query_fn_1014e020(struct o_1014e020_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t iVar1;
     uintptr_t iVar2;
@@ -21,4 +21,4 @@ void menu_query_fn_1014e020(struct o_1014e020_0 *param_1, uint32_t in_eax, uintp
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_query_fn_1014e020(a0, a1, a2, a3) menu_query_fn_1014e020((struct o_1014e020_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define menu_query_fn_1014e020(a0, a1, a2, a3) menu_query_fn_1014e020((struct o_1014e020_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

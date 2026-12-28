@@ -7,12 +7,12 @@
 #ifdef XI_JUDGE32
 #include "YmAttachments_YmAttachments_are_both_valid_1003b690.h"
 #ifdef XI_STACK
-#define YmAttachments_YmAttachments_are_both_valid(sp, a0, a1, a3) (YmAttachments_YmAttachments_are_both_valid)((struct YmAttachments *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3))
+#define YmAttachments_YmAttachments_are_both_valid(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(YmAttachments_YmAttachments_are_both_valid)((struct YmAttachments *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3)))
 #else
-#define YmAttachments_YmAttachments_are_both_valid(sp, a0, a1, a3) (YmAttachments_YmAttachments_are_both_valid)((struct YmAttachments *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3))
+#define YmAttachments_YmAttachments_are_both_valid(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(YmAttachments_YmAttachments_are_both_valid)((struct YmAttachments *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
 #endif
 #else
-extern void YmAttachments_YmAttachments_are_both_valid(uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t YmAttachments_YmAttachments_are_both_valid(uintptr_t, uintptr_t, uintptr_t *);
 #define YmAttachments_YmAttachments_are_both_valid(sp, ...) (YmAttachments_YmAttachments_are_both_valid)(__VA_ARGS__)
 #endif
 void YmResource_dtor(struct o_1003b5c0_0 *self, uintptr_t in_edx, uintptr_t *out_edx)

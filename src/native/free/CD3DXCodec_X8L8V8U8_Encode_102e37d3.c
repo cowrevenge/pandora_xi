@@ -4,7 +4,7 @@
 #include "CD3DXCodec_Convert_102e17b2.h"
 #include "D3DX_codec_fpu_set_truncate_102e2005.h"
 
-void CD3DXCodec_X8L8V8U8_Encode(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t CD3DXCodec_X8L8V8U8_Encode(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -15,9 +15,9 @@ double d10;
     double d11;
     double d8;
     double d9;
-    uint32_t eax;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t eax = 0u;
+    uint32_t edx = (*out_edx);
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     uint32_t t1;
     uint32_t t12;
@@ -70,5 +70,5 @@ L_102e383d: ;
     }
     pnx_fcw = (uint16_t)(XI_GLOBAL(uint32_t, 0x109b1a4cu));
     *out_edx = edx;
-    (XI_GLOBAL(uint32_t, 0x109b1a4cu)); return;
+    (XI_GLOBAL(uint32_t, 0x109b1a4cu)); return (uint32_t)(eax);
 }

@@ -86,7 +86,7 @@ uintptr_t CBaseRenderer_GetMediaPositionInterface(uint32_t pnx_entry, uintptr_t 
     {
         case 1:
             eax = (uintptr_t)((struct o_1025e480_10 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
             in_edi = l_24;
@@ -99,7 +99,7 @@ uintptr_t CBaseRenderer_GetMediaPositionInterface(uint32_t pnx_entry, uintptr_t 
             goto E_1025e4bb;
         case 2:
             eax = (uintptr_t)((struct o_1025e480_10 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebp = machine_ebp;
             self = machine_esi;
@@ -112,77 +112,77 @@ uintptr_t CBaseRenderer_GetMediaPositionInterface(uint32_t pnx_entry, uintptr_t 
             goto E_1025e4d3;
         case 3:
             eax = (uintptr_t)((struct o_1025e480_10 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
             self = machine_esi;
             goto E_1025e4f1;
         case 4:
             eax = (uintptr_t)((struct o_1025e480_10 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
             self = machine_esi;
             goto E_1025e4fd;
         case 5:
             eax = (uintptr_t)((struct o_1025e480_10 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
             self = machine_esi;
             goto E_1025e502;
         case 6:
             eax = (uintptr_t)((struct o_1025e480_10 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
             self = machine_esi;
             goto E_1025e504;
         case 7:
             eax = (uintptr_t)((struct o_1025e480_10 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
             self = machine_esi;
             goto E_1025e518;
         case 8:
             eax = (uintptr_t)((struct o_1025e480_10 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
             self = machine_esi;
             goto E_1025e51a;
         case 9:
             eax = (uintptr_t)((struct o_1025e480_10 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
             self = machine_edi - 0xc4u;
             goto E_1025e526;
         case 10:
             eax = (uintptr_t)((struct o_1025e480_10 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
             self = machine_esi;
             goto E_1025e546;
         case 11:
             eax = (uintptr_t)((struct o_1025e480_10 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
             self = machine_esi;
             goto E_1025e54c;
         case 12:
             eax = (uintptr_t)((struct o_1025e480_10 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
             self = machine_esi;
             goto E_1025e57a;
         case 13:
             eax = (uintptr_t)((struct o_1025e480_10 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10003710_v50 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
             self = machine_edi - 0xc4u;
@@ -289,14 +289,14 @@ E_1025e4d3:;
             ecx = (uint32_t)eax + 0xcu;
         }
     E_1025e504:;
-        l_2c = (uintptr_t)((struct o_10003710_v50 *)ecx);
+        l_2c = (uintptr_t)((struct o_10003710_v53 *)ecx);
         l_30 = (uintptr_t)(&l_18);
         t14 = ((struct o_1025e480_1 *)self)->f_4;
         l_34 = t14;
         l_38 = 0u;
         *out_eax = t14;
         *out_edx = (uint32_t)edx;
-        t15 = ((struct o_1025e480_10 *)(XI_AT(-60) CRendererPosPassThru_ctor((struct o_10267ab0_0 *)((struct o_1025e480_10 *)ebp), 0u, t14, (uintptr_t)(&l_18), ((struct o_10003710_v50 *)ecx), out_edx)));
+        t15 = ((struct o_1025e480_10 *)(XI_AT(-60) CRendererPosPassThru_ctor((struct o_10267ab0_0 *)((struct o_1025e480_10 *)ebp), 0u, t14, (uintptr_t)(&l_18), ((struct o_10003710_v53 *)ecx), out_edx)));
         t16 = (*out_ecx);
         t17 = (*out_edx);
         eax = (uintptr_t)t15;
@@ -305,7 +305,7 @@ E_1025e4d3:;
     }
 E_1025e51a:;
     l_4.f_0_1 = (uint8_t)0u;
-    ((struct o_1025e480_1 *)self)->f_50 = (struct o_n7967 *)((struct o_1025e480_10 *)eax);
+    ((struct o_1025e480_1 *)self)->f_50 = (struct o_n8024 *)((struct o_1025e480_10 *)eax);
     if (((struct o_1025e480_10 *)eax) != 0)
     {
         ebp = l_28;

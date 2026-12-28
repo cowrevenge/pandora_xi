@@ -10,7 +10,7 @@ void LobbyThread_SendCmd6IfRunning(uintptr_t in_eax, uintptr_t *out_ecx, uintptr
     *out_ecx = (uintptr_t)g_1046393c;
     if (g_1046393c != 0)
     {
-        (LobbyThread_SendCmd6(0xffffffff, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        (LobbyThread_SendCmd6(0xffffffff, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
     }
     return;
 }

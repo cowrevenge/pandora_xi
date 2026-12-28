@@ -4,7 +4,7 @@
 #include "menu_query_fn_1014def0_1014def0.h"
 #include "menu_query_fn_1014e020_1014e020.h"
 
-void menu_query_fn_1014dec0(struct menu_query *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t menu_query_fn_1014dec0(struct menu_query *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -12,8 +12,8 @@ void menu_query_fn_1014dec0(struct menu_query *self, uint32_t in_edx, uint32_t p
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
+uint32_t eax = 0u;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     *out_edx = in_edx;
@@ -34,5 +34,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = edx;
-    menu_query_fn_1014e020((uint32_t)(uintptr_t)(self), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    menu_query_fn_1014e020((uint32_t)(uintptr_t)(self), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return (uint32_t)(eax);
 }

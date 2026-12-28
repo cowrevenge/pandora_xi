@@ -16,11 +16,11 @@ uint32_t XiFileManager_fileSystemInit(uint32_t pnx_entry, unsigned char *self, u
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x264u;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_248;
     uint32_t loc_24c;
     uint32_t loc_250;
@@ -80,7 +80,7 @@ E_101c45b2:
         xi_st32(pnx_sp0 + (-600), (uint32_t)(t3));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x250u;
-        t4 = (XiFileImpl_ctor(eax, t3, out_eax), 0u);
+        t4 = (XiFileImpl_ctor(eax, t3, out_eax), (*out_eax));
         eax = t4;
 E_101c45c1:
         loc_248 = xi_ld32(pnx_sp0 + (-584));
@@ -120,7 +120,7 @@ E_101c45ed:
     xi_st32(pnx_sp0 + (-608), (uint32_t)(0x1037cd3cu));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-580));
     pnx_esp = pnx_sp0_src - 0x250u;
-    t7 = (XiFileImpl_fn_101bf8b0(XI_CAST(struct XiFileImpl *, xi_ld32(self + (4))), 0x1037cd3cu, (uint32_t)(pnx_sp0_src + (uint32_t)(-580)), 0x120u, 0u, in_df, edi, esi, (pnx_esp - 0x14u)), 0u);
+    t7 = XiFileImpl_fn_101bf8b0(XI_CAST(struct XiFileImpl *, xi_ld32(self + (4))), 0x1037cd3cu, (uint32_t)(pnx_sp0_src + (uint32_t)(-580)), 0x120u, 0u, in_df, edi, esi, (pnx_esp - 0x14u));
     eax = t7;
 E_101c4606:
     if ((int32_t)eax < 0)

@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "png_bit_math_small_d_10255170.h"
 
-void png_bit_math_small_d(struct o_1000f790_v127 *param_1, uint32_t param_2, uintptr_t *out_eax)
+void png_bit_math_small_d(struct o_1000be50_v51 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     *out_eax = (uint32_t)((uint32_t)((uint32_t)((param_2 * 0x30) + param_1->f_4)));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_bit_math_small_d(a0, a1, a2) png_bit_math_small_d((struct o_1000f790_v127 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define png_bit_math_small_d(a0, a1, a2) png_bit_math_small_d((struct o_1000be50_v51 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

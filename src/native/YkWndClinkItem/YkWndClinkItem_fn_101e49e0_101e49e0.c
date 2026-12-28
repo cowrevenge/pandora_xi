@@ -41,7 +41,7 @@ L_101e4a10: ;
     *out_eax = eax;
     *out_edx = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = (YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index(t3, (pnx_esp - 0x8u)), 0u);
+    t4 = YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index(t3, (pnx_esp - 0x8u));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;

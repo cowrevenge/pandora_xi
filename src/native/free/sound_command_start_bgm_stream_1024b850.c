@@ -70,7 +70,7 @@ L_1024b880: ;
         *out_eax = arg1;
         t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         pnx_esp = pnx_sp0_src - 0x4u;
-        t5 = (bgm_stream_stop_and_free(0u, XI_CAST(unsigned char *, t3), ebp, t4, t3, in_af, in_cf, in_df, ebp, ebx, edi, t4, esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, esi, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t5 = (bgm_stream_stop_and_free(0u, XI_CAST(unsigned char *, t3), ebp, t4, t3, in_af, in_cf, in_df, ebp, ebx, edi, t4, esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, esi, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t6 = (*out_ecx);
         t7 = (*out_edx);
         pnx_esp = pnx_sp0_src - 0x10u;

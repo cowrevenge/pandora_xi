@@ -37,7 +37,7 @@ double d1;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t esi;
     double loc_4_f;
     uint32_t t10;

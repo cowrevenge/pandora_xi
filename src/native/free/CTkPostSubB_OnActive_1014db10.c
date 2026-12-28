@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "CTkPostSubB_OnActive_1014db10.h"
 
-void CTkPostSubB_OnActive(struct o_1014db10_0 *self, uint32_t arg1)
+uintptr_t CTkPostSubB_OnActive(struct o_1014db10_0 *self, uint32_t arg1)
 {
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     struct o_1014db10_v3 *ecx;
     if (((uint8_t)arg1) == 0u)
     {
@@ -23,7 +23,7 @@ void CTkPostSubB_OnActive(struct o_1014db10_0 *self, uint32_t arg1)
     eax = (uintptr_t)self->f_8;
     ((struct o_1014db10_v3 *)eax)->f_63 = (uint8_t)1u;
     self->f_5c = (uint16_t)5u;
-    return;
+    return (uintptr_t)((struct o_1014db10_v3 *)eax);
 L_1014db35:;
     if (self->f_8 == 0)
     {
@@ -36,8 +36,8 @@ L_1014db35:;
         eax = (uint8_t)arg1;
     }
 L_1014db40:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkPostSubB_OnActive(a0, a1) CTkPostSubB_OnActive((struct o_1014db10_0 *)(uintptr_t)(a0), (a1))
+#define CTkPostSubB_OnActive(a0, a1) ((uint32_t)(uintptr_t)CTkPostSubB_OnActive((struct o_1014db10_0 *)(uintptr_t)(a0), (a1)))

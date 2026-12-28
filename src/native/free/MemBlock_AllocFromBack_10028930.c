@@ -72,7 +72,7 @@ E_1002896d:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t2 = (MemBlock_GetSize(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (MemBlock_GetSize(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_edx);
     if ((int32_t)t2 < (int32_t)(edi + 0x20u))
     {

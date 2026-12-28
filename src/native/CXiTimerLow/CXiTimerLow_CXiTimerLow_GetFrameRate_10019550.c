@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CXiTimerLow_CXiTimerLow_GetFrameRate_10019550.h"
 
-void CXiTimerLow_CXiTimerLow_GetFrameRate(uint32_t pnx_entry, struct o_10019550_1 *self, uint32_t in_eax, uint32_t in_esi, struct o_10019550_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t CXiTimerLow_CXiTimerLow_GetFrameRate(uint32_t pnx_entry, struct o_10019550_1 *self, uint32_t in_eax, uint32_t in_esi, struct o_10019550_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -11,7 +11,7 @@ void CXiTimerLow_CXiTimerLow_GetFrameRate(uint32_t pnx_entry, struct o_10019550_
     uint32_t l_c;
 #endif
     double d2;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uint32_t edx;
     uintptr_t t1;
     switch (pnx_entry)
@@ -52,7 +52,7 @@ E_1001956d:;
     *out_esi = in_esi;
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, d2);
-    return;
+    return eax;
 }
 
 #undef l_c

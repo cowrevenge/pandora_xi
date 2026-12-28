@@ -11,7 +11,7 @@ void XiEvent_CodeHitTestRect(unsigned char *self, uint32_t in_edi, uint32_t in_e
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t edi;
     uint32_t edx;
     uint32_t t1;
@@ -32,7 +32,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
     t1 = (uint32_t)(uintptr_t)((XiEvent_XiEvent_get_operand_value((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, out_eax), (*out_eax)));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t1));
     t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(self + (2)) * 4u))) + (160));
-    t3 = (VCalibrate2_VCalibrate2_forward_to_zone_map_find_object_by_id(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = VCalibrate2_VCalibrate2_forward_to_zone_map_find_object_by_id(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(self + (2)) * 4u)) == 0u)
     {
         eax = t3;

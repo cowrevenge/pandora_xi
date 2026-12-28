@@ -19,7 +19,7 @@ uint32_t menu_do_reset_thunk_b_a(uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ebx;
-    uintptr_t ecx;
+    uintptr_t ecx = (*out_ecx);
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
@@ -63,12 +63,12 @@ uint32_t menu_do_reset_thunk_b_a(uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *
     ecx = t6;
     edx = t7;
     esi = t5;
-    if ((((struct o_1014a460_v21 *)esi)->f_0_1 & 0x3fu) >= ((struct o_1003e660_0 *)ebx)->f_3)
+    if ((((struct o_1014a460_v22 *)esi)->f_0_1 & 0x3fu) >= ((struct o_1003e660_0 *)ebx)->f_3)
     {
         eax = ((uint32_t)eax & 0xffff0000u) | ((struct o_1003e660_0 *)ebx)->f_3;
         goto L_1014a4ea;
     }
-    ecx = ((struct o_1014a460_v21 *)esi)->f_0_1 & 0x3fu;
+    ecx = ((struct o_1014a460_v22 *)esi)->f_0_1 & 0x3fu;
     arg_0x4 = (uint32_t)((uint8_t)((uint32_t)(((int32_t)((uint32_t)edi + (((uint32_t)(((int32_t)edi) >> 0x1fu)) & 0x1fu))) >> 5u)));
     if (((uint8_t)((uint32_t)(((int32_t)((uint32_t)edi + (((uint32_t)(((int32_t)edi) >> 0x1fu)) & 0x1fu))) >> 5u))) == 0u)
     {
@@ -106,7 +106,7 @@ uint32_t menu_do_reset_thunk_b_a(uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *
     }
     ecx = t11;
     *out_edx = (((uint8_t)((uint32_t)arg_0x4)) * 3u) + 3u;
-    return ((((((uint8_t)((uint32_t)arg_0x4)) + 1u) & 0xffff0000u) | (((struct o_1014a460_v21 *)esi)->f_0_2 >> 6u)) & 0xffffff00u) | (((struct o_1014a460_v46 *)ecx)->a_6[(uint8_t)((uint32_t)arg_0x4)].f_0 >= (((struct o_1014a460_v21 *)esi)->f_0_2 >> 6u));
+    return ((((((uint8_t)((uint32_t)arg_0x4)) + 1u) & 0xffff0000u) | (((struct o_1014a460_v22 *)esi)->f_0_2 >> 6u)) & 0xffffff00u) | (((struct o_1014a460_v47 *)ecx)->a_6[(uint8_t)((uint32_t)arg_0x4)].f_0 >= (((struct o_1014a460_v22 *)esi)->f_0_2 >> 6u));
 L_1014a4ea:;
     *out_edx = edx;
     return (uint32_t)eax & 0xffffff00u;

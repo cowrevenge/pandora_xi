@@ -22,9 +22,9 @@ void sqmoChannelMotionPrint(void *self, struct o_10295f50_1 *arg1, uintptr_t arg
     uintptr_t pnx_callee_esi = 0u;
     double d16;
     double d23;
-    uintptr_t eax;
+    uintptr_t eax = (*out_eax);
     void *ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t10;
     void *t11;
@@ -47,8 +47,8 @@ void sqmoChannelMotionPrint(void *self, struct o_10295f50_1 *arg1, uintptr_t arg
     uintptr_t t29;
     uintptr_t t3;
     uintptr_t t30;
-    struct x_YkAlbum *t31;
-    uint32_t t32;
+    struct o_10294aa0_v254 *t31;
+    uintptr_t t32;
     uintptr_t t33;
     uintptr_t t34;
     uintptr_t t35;
@@ -135,7 +135,7 @@ void sqmoChannelMotionPrint(void *self, struct o_10295f50_1 *arg1, uintptr_t arg
     t30 = (*out_edx);
     t31 = arg1->f_28;
     *out_edx = t30;
-    t32 = ((XI_AT(-32) sqObjectPrint(((void *)(*out_ecx)), (uintptr_t)t31, arg2, (uint32_t)arg3 + 2u, edx, out_ecx, out_edx)), 0u);
+    t32 = (XI_AT(-32) sqObjectPrint(((void *)(*out_ecx)), (uintptr_t)t31, arg2, (uint32_t)arg3 + 2u, edx, out_ecx, out_edx));
     t33 = (*out_edx);
     *out_edx = t33;
     return;

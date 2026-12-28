@@ -14,7 +14,7 @@
 extern void XiAtelBuff_CopyAllPos(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define XiAtelBuff_CopyAllPos(sp, ...) (XiAtelBuff_CopyAllPos)(__VA_ARGS__)
 #endif
-void XiAtelBuff_CopyAllSPos(struct o_100929a0_0 *param_1, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t XiAtelBuff_CopyAllSPos(struct o_100929a0_0 *param_1, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -31,12 +31,11 @@ void XiAtelBuff_CopyAllSPos(struct o_100929a0_0 *param_1, uintptr_t in_eax, uint
     param_1->f_14 = param_1->f_34;
     param_1->f_18 = param_1->f_38;
     param_1->f_1c = param_1->f_3c;
-    (XiAtelBuff_CopyAllPos(0, 0x0u, 0u, (*out_ecx), in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
-    return;
-    return;
+    return (XiAtelBuff_CopyAllPos(0, 0x0u, 0u, (*out_ecx), in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    return 0u;
 }
 
 #undef XiAtelBuff_CopyAllPos
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_CopyAllSPos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) XiAtelBuff_CopyAllSPos((struct o_100929a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define XiAtelBuff_CopyAllSPos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a7) XiAtelBuff_CopyAllSPos((struct o_100929a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

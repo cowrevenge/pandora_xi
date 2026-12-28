@@ -8,10 +8,10 @@ uint32_t D3DX_png_zalloc(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint3
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     ;
     switch (pnx_entry)

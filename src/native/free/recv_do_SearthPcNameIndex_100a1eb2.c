@@ -14,7 +14,7 @@ uint32_t recv_do_SearthPcNameIndex(uint32_t pnx_entry, uint32_t in_df, uint32_t 
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x1b8u;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -143,7 +143,7 @@ E_100a1f5d:
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x1a0u;
 
-        t8 = (ActerBuff_GetStringByIdLookup(ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (ActerBuff_GetStringByIdLookup(ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         eax = t8;
@@ -220,7 +220,7 @@ E_100a1fad:
     xi_st32(pnx_sp0 + (-440), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(48))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x19cu);
 
-    t14 = (XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), (uint32_t)(pnx_sp0_src + (uint32_t)(48)), t13, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(48)), t13, (uint32_t)(pnx_sp0_src + (uint32_t)(48)), (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), (uint32_t)(pnx_sp0_src + (uint32_t)(48)), t13, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(48)), t13, (uint32_t)(pnx_sp0_src + (uint32_t)(48)), (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;

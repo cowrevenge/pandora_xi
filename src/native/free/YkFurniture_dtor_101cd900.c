@@ -86,7 +86,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t12 = (*out_edx);
         *out_edi = 0u;
         *out_edx = t12;
-        t13 = (XiModelActor_fn_100c3e70(t10, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t13 = XiModelActor_fn_100c3e70(t10, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t14 = (*out_edx);
         xi_st16(self + (84), (uint16_t)(0u));
         eax = t13;

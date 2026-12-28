@@ -21,7 +21,7 @@ void YmDistMmdElem_fn_100431b0(uint32_t pnx_entry, struct YmDistMmdElem *self, u
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 double d5;
     double d6;
-    uint32_t eax;
+    uint32_t eax = (*out_eax);
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;

@@ -22,7 +22,7 @@ void CTkItemData_do_GetEntryPtr_a(uint32_t pnx_entry, uint32_t arg1, uint32_t ar
 uint32_t cf;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
@@ -191,7 +191,7 @@ E_1015be63:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t42 = (CTkItemData_do_GetEntryPtr_shared_step(arg2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t42 = (CTkItemData_do_GetEntryPtr_shared_step(arg2, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t43 = (*out_edx);
     if (t42 != arg3 + 1u) goto L_1015c038;
     edx = t43;
@@ -273,7 +273,7 @@ E_1015bee9:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t28 = (CTkItemData_do_GetEntryPtr_shared_step(arg2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t28 = (CTkItemData_do_GetEntryPtr_shared_step(arg2, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t29 = (*out_edx);
     if (t28 != arg3 + 4u) goto L_1015c038;
     eax = t28;
@@ -324,7 +324,7 @@ E_1015bf3c:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t35 = (XiString_compute_indirect(XI_CAST(uint32_t *, eax), eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t35 = (XiString_compute_indirect(XI_CAST(uint32_t *, eax), eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t36 = (*out_ecx);
     t37 = (*out_edx);
     if (t35 == 0u) goto L_1015c038;
@@ -362,7 +362,7 @@ E_1015bf59:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t15 = (CTkItemData_do_GetEntryPtr_shared_step(arg2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t15 = (CTkItemData_do_GetEntryPtr_shared_step(arg2, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t16 = (*out_edx);
     if (t15 != arg3 + 8u) goto L_1015c038;
     eax = t15;
@@ -413,7 +413,7 @@ E_1015bfac:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t22 = (TargetMenuSubF_compute_indirect(XI_CAST(uint32_t *, eax), eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t22 = (TargetMenuSubF_compute_indirect(XI_CAST(uint32_t *, eax), eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t23 = (*out_ecx);
     t24 = (*out_edx);
     if (t22 == 0u) goto L_1015c038;
@@ -438,7 +438,7 @@ E_1015bfc2:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t2 = (CTkItemData_do_GetEntryPtr_shared_step(arg2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (CTkItemData_do_GetEntryPtr_shared_step(arg2, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_edx);
     if (t2 != arg3 + 5u) goto L_1015c038;
     eax = t2;

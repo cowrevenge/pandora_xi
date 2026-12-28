@@ -18,9 +18,9 @@ uint32_t SqmdModel_in_file_sqmdModel_d(unsigned char *self, uint32_t arg1, uint3
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_30;
     uint32_t t1;
     uint32_t t10;

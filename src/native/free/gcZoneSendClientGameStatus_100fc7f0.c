@@ -15,7 +15,7 @@ uintptr_t gcZoneSendClientGameStatus(void *self, uintptr_t in_edx, uintptr_t *ou
 {
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;

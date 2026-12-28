@@ -2,10 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDbAccount_CTkDbAccount_InputFildInit_1012db00.h"
 
-void CTkDbAccount_CTkDbAccount_InputFildInit(struct CTkDbAccount *self, uint32_t arg1, uint32_t pnx_sp0_src)
+uint32_t CTkDbAccount_CTkDbAccount_InputFildInit(struct CTkDbAccount *self, uint32_t arg1, uint32_t pnx_sp0_src)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -31,5 +31,5 @@ L_1012db5e: ;
         ecx = (ecx & 0xffffff00u) | t1;
         goto L_1012db5e;
     }
-    return;
+    return (uint32_t)(eax);
 }

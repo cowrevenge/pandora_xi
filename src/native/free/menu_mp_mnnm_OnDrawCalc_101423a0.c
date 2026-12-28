@@ -12,7 +12,7 @@ void menu_mp_mnnm_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_e
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;

@@ -9,7 +9,7 @@
 #include "CTkMenuMng_OnKeyDown_1015dd00.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void CTkMenuMng_fn_1015dd90(struct CTkMenuMng *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkMenuMng_fn_1015dd90(struct CTkMenuMng *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -20,7 +20,7 @@ void CTkMenuMng_fn_1015dd90(struct CTkMenuMng *self, uint32_t in_df, uint32_t in
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 double d11;
     double d13;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -87,14 +87,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(9u));
     CTkMenuMng_OnKeyDown(XI_PTRP(unsigned char *, self), 9u, 0u, 0u, 0u, 0u, 0u, 0u, t8, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     *out_esi = xi_ld32(pnx_sp0 + (-12));
-    return;
+    return (uint32_t)(eax);
 L_1015de13: ;
     if ((int16_t)(uintptr_t)(self->field_0xb0) <= 30) goto L_1015de2b;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0x1du));
     pnx_esp = pnx_sp0_src - 0xcu;
     CTkMenuMng_OnKeyDown(XI_PTRP(unsigned char *, self), 0x1du, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     *out_esi = xi_ld32(pnx_sp0 + (-12));
-    return;
+    return (uint32_t)(eax);
 L_1015de2b: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
@@ -110,5 +110,5 @@ L_1015de2b: ;
 ;
 L_1015de4b: ;
     *out_esi = xi_ld32(pnx_sp0 + (-12));
-    return;
+    return (uint32_t)(eax);
 }

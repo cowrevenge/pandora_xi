@@ -7,7 +7,7 @@
 #include "CXiActor_FindNearestLowerInView_10083b40.h"
 #include "XiActorHandle_GetActor_10081550.h"
 
-void CTkInputCtrl_GetLRTarget(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkInputCtrl_GetLRTarget(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -18,7 +18,7 @@ void CTkInputCtrl_GetLRTarget(unsigned char *self, uint32_t arg1, uint32_t in_ea
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t loc_10;
@@ -98,5 +98,5 @@ L_10158c86: ;
         XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     }
 L_10158c98: ;
-    return;
+    return (uint32_t)(eax);
 }

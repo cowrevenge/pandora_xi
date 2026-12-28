@@ -102,7 +102,7 @@ E_10109f76:
         xi_st32(pnx_sp0 + (-20), (uint32_t)(eax));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-        t5 = (GNString_encode(eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), eax, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = (GNString_encode(eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), eax, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         eax = t5;
     }
     else

@@ -47,11 +47,11 @@ void sqmoMixerMotionSetEntrySize(uint32_t pnx_entry, struct o_102956b0_1 *arg1, 
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     struct o_1000b3f0_v38 *t1;
-    uint32_t t2;
+    uintptr_t t2;
     void *t3;
     uintptr_t t4;
     uintptr_t t5;
@@ -222,12 +222,12 @@ E_102956b0:;
     }
     eax = (uintptr_t)arg1->f_2c;
 E_102956c3:;
-    if (((int32_t)((struct o_102956b0_v54 *)eax)->f_1c) <= 0)
+    if (((int32_t)((struct o_102956b0_v56 *)eax)->f_1c) <= 0)
     {
         edx = in_edx;
         goto L_102956ee;
     }
-    ecx = ((struct o_102956b0_v54 *)eax)->f_1c;
+    ecx = ((struct o_102956b0_v56 *)eax)->f_1c;
 E_102956ca:;
     if (((int32_t)ecx) <= 0)
     {
@@ -238,11 +238,11 @@ E_102956ca:;
     esi = 0u;
 L_102956d0:;
 E_102956d0:;
-    t1 = ((struct o_102956b0_v61 *)eax)->f_20[(int32_t)((uint32_t)esi)];
+    t1 = ((struct o_102956b0_v63 *)eax)->f_20[(int32_t)((uint32_t)esi)];
     *out_eax = (uintptr_t)t1;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t2 = ((XI_AT(-24) chnBlendBuild_forward_helper(((void *)(*out_ecx)), (uintptr_t)t1, (uintptr_t)t1)), 0u);
+    t2 = (XI_AT(-24) chnBlendBuild_forward_helper(((void *)(*out_ecx)), (uintptr_t)t1, (uintptr_t)t1));
     t3 = ((void *)(*out_ecx));
     t4 = (*out_edx);
     eax = t2;

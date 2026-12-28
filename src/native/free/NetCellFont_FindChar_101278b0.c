@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "NetCellFont_FindChar_101278b0.h"
 
-uintptr_t NetCellFont_FindChar(struct o_10065250_v108 *p, uint32_t first_byte, uint32_t target_byte, uintptr_t ecx, uint32_t edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t NetCellFont_FindChar(struct o_10065250_v113 *p, uint32_t first_byte, uint32_t target_byte, uintptr_t ecx, uint32_t edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax = (uintptr_t)p;
     uint8_t cl = (uint8_t)first_byte;
@@ -21,11 +21,11 @@ uintptr_t NetCellFont_FindChar(struct o_10065250_v108 *p, uint32_t first_byte, u
         {
             *out_edx = edx;
             *out_ecx = ecx;
-            return (uintptr_t)((struct o_10067de0_v9 *)eax);
+            return (uintptr_t)((struct o_10064440_v2 *)eax);
         }
-        cl = (uint8_t)((struct o_10067de0_v9 *)eax)[1].f_0;
+        cl = (uint8_t)((struct o_10064440_v2 *)eax)[1].f_0;
         ecx = (uint32_t)((uint32_t)(((uint32_t)ecx & 0xFFFFFF00u) | ((uint32_t)cl)));
-        eax = (uintptr_t)((((struct o_10067de0_v9 *)eax) + (1)));
+        eax = (uintptr_t)((((struct o_10064440_v2 *)eax) + (1)));
         if (cl == 0u)
         {
             *out_edx = edx;
@@ -37,4 +37,4 @@ uintptr_t NetCellFont_FindChar(struct o_10065250_v108 *p, uint32_t first_byte, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_FindChar(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)NetCellFont_FindChar((struct o_10065250_v108 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define NetCellFont_FindChar(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)NetCellFont_FindChar((struct o_10065250_v113 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

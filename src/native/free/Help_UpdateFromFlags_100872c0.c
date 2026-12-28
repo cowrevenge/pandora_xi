@@ -10,12 +10,12 @@
 #include "KmItem_fn_100fc160_100fc160.h"
 #include "forward_to_help_set_member_indirect_a_stub_102213b0.h"
 
-void Help_UpdateFromFlags(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t Help_UpdateFromFlags(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
@@ -163,7 +163,7 @@ L_10087348: ;
     if (ecx == 0u) goto L_100873ac;
     pnx_esp = pnx_sp0_src - 0x4u;
     (Help_UpdateFromFlags_inner_step_c(XI_CAST(uint32_t *, ecx + 0x20u), 0x40000000u), 0u);
-    return;
+    return (uint32_t)(eax);
 L_100872d9: ;
     ebx = (in_ebx & 0xffffff00u) | 1u;
     goto L_100872db;
@@ -189,5 +189,5 @@ L_10087384: ;
         }
     }
 L_100873ac: ;
-    return;
+    return (uint32_t)(eax);
 }

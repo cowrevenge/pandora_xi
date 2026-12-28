@@ -23,7 +23,7 @@ uint32_t t1;
     t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066369cu))) + (8));
     *out_eax = t2;
     t3 = (XI_GLOBAL(uint32_t, 0x1066369cu));
-    t4 = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t2, 0u, t3, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t2, 0u, t3, (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;

@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "item_parse_augments_inner_step_b_10100ed0.h"
 
-void item_parse_augments_inner_step_b(struct o_10100ed0_0 *arg1, uint32_t arg2)
+uint32_t item_parse_augments_inner_step_b(struct o_10100ed0_0 *arg1, uint32_t arg2)
 {
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebx;
     uintptr_t edx;
     uint32_t esi;
@@ -37,7 +37,7 @@ L_10100eee:;
             arg1->a_0[(int32_t)eax].f_0 = t1;
             t2 = ((struct o_10362afa *)&g_10362af8.a_0[0].p_2)->a_0[(int32_t)(((uint32_t *)edx)[-2])].f_0;
             arg1->a_8[(int32_t)eax].f_0 = t2;
-            t3 = (uint32_t)((int8_t)((struct o_n8559 *)&((struct o_10362afc *)&g_10362af8.a_0[0].p_4)->a_0[(int32_t)(((uint32_t *)edx)[-2])])->a_0[(int32_t)(((uint32_t *)edx)[-1])]);
+            t3 = (uint32_t)((int8_t)((struct o_n8607 *)&((struct o_10362afc *)&g_10362af8.a_0[0].p_4)->a_0[(int32_t)(((uint32_t *)edx)[-2])])->a_0[(int32_t)(((uint32_t *)edx)[-1])]);
             arg1->a_8[(int32_t)eax].f_4 = t3;
             eax = eax + 1u;
         }
@@ -56,7 +56,7 @@ L_10100eee:;
         ebx = ebx - 1u;
         goto L_10100eee;
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

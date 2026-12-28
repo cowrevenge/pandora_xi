@@ -8,7 +8,7 @@ void FsFileThreadSync_fileAwake(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uint32_t iVar1;
-    iVar1 = FsSleeper_alarm((struct o_1000f790_v127 *)((struct o_10003710_t3 *)(*out_ecx)), (uint32_t)(*out_eax), &pnx_callee_eax, &pnx_callee_edx);
+    iVar1 = FsSleeper_alarm((struct o_1000be50_v51 *)((struct o_10003710_t3 *)(*out_ecx)), (uint32_t)(*out_eax), &pnx_callee_eax, &pnx_callee_edx);
     *out_eax = (uint32_t)((((uint32_t)((-1) < iVar1)) * 2) + (-1));
     return;
 }

@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KO_Rid_FindRect_101739d0.h"
 
-void KO_Rid_FindRect(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+uint32_t KO_Rid_FindRect(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
@@ -40,5 +40,5 @@ L_101739e4: ;
         edx = edx + 0x40u;
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

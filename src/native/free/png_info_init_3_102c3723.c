@@ -5,7 +5,7 @@
 #include "png_create_struct_102c4348.h"
 #include "png_destroy_struct_102c43b8.h"
 
-void png_info_init_3(void *self, uint32_t *arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void png_info_init_3(void *self, uintptr_t *arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -14,7 +14,7 @@ void png_info_init_3(void *self, uint32_t *arg1, uint32_t arg2, uintptr_t in_edx
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     if (arg2 >= 0x120u)
     {
@@ -29,7 +29,7 @@ void png_info_init_3(void *self, uint32_t *arg1, uint32_t arg2, uintptr_t in_edx
         t1 = ((XI_AT(-8) png_destroy_struct(eax, (*out_eax), out_ecx, out_edx)), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
-        t4 = ((XI_AT(-16) png_create_struct(2u, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), 0u);
+        t4 = ((XI_AT(-16) png_create_struct(2u, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
         t5 = (*out_edx);
         *arg1 = t4;
         ecx = eax;
@@ -41,4 +41,4 @@ void png_info_init_3(void *self, uint32_t *arg1, uint32_t arg2, uintptr_t in_edx
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_info_init_3(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) png_info_init_3((void *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define png_info_init_3(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) png_info_init_3((void *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

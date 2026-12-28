@@ -48,12 +48,12 @@ uint32_t cf;
     double d68;
     double d8;
     uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_138;
     uint32_t loc_13c;
     uint32_t loc_150;
@@ -1313,7 +1313,7 @@ E_10005ca2:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-        t36 = (FsKeyboard_isCtrlDown(0x104e1c40u, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t36 = (FsKeyboard_isCtrlDown(0x104e1c40u, esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t37 = (*out_edx);
         eax = t36;
         edx = t37;
@@ -1326,7 +1326,7 @@ E_10005cd2:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-            t42 = (Cell_ClearByte(0x104e1c40u, loc_1a4, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t42 = (Cell_ClearByte(0x104e1c40u, loc_1a4, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t43 = (*out_edx);
             eax = t42;
             edx = t43;
@@ -1340,7 +1340,7 @@ E_10005cb7:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-            t38 = (Cell_ClearByte(0x104e1c40u, loc_1a4, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t38 = (Cell_ClearByte(0x104e1c40u, loc_1a4, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t39 = (*out_edx);
             eax = t38;
             edx = t39;
@@ -1349,7 +1349,7 @@ E_10005cbc:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-            t40 = (Cell_SetFlagBit8(0x104e1c40u, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t40 = (Cell_SetFlagBit8(0x104e1c40u, esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t41 = (*out_edx);
             eax = t40;
             edx = t41;
@@ -1369,7 +1369,7 @@ E_10005db6:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-        t71 = (FsKeyboard_just(0x104e1c40u, 0x1cu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t71 = (FsKeyboard_just(0x104e1c40u, 0x1cu, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t72 = (*out_edx);
         eax = t71;
         edx = t72;
@@ -1380,7 +1380,7 @@ E_10005dc6:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-        t73 = (FsKeyboard_just(0x104e1c40u, 0x9cu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t73 = (FsKeyboard_just(0x104e1c40u, 0x9cu, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t74 = (*out_edx);
         eax = t73;
         edx = t74;
@@ -1391,7 +1391,7 @@ E_10005dd9:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-        t75 = (FsKeyboard_just(0x104e1c40u, 1u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t75 = (FsKeyboard_just(0x104e1c40u, 1u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t76 = (*out_edx);
         eax = t75;
         edx = t76;
@@ -1603,7 +1603,7 @@ E_10005f3a:
                 xi_st32(pnx_sp0 + (-424), (uint32_t)(t117));
                 xi_st32(pnx_sp0 + (-428), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-376))));
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-                *out_eax = (CTkMouse_OnTrgButtons(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), (uint32_t)(pnx_sp0_src + (uint32_t)(-376)), t117, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                *out_eax = CTkMouse_OnTrgButtons(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), (uint32_t)(pnx_sp0_src + (uint32_t)(-376)), t117, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
 E_10005f7d:
                 t118 = xi_ld32(pnx_sp0 + (-332));
                 t119 = xi_ld32(pnx_sp0 + (-328));
@@ -1619,7 +1619,7 @@ E_10005f7d:
 L_10005fa5: ;
 E_10005fa5:
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-            *out_eax = (DirectInput_PollMouse(XI_CAST(unsigned char *, ebx), in_df, ebx, edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            *out_eax = (DirectInput_PollMouse(XI_CAST(unsigned char *, ebx), in_df, ebx, edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             loc_160_f = (double)xi_ldf32(pnx_sp0 + (-352));
         }
     }
@@ -2062,7 +2062,7 @@ E_10005ce2:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-    t44 = (FsKeyboard_isCtrlDown(0x104e1c40u, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t44 = (FsKeyboard_isCtrlDown(0x104e1c40u, esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t45 = (*out_edx);
     eax = t44;
     edx = t45;
@@ -3175,7 +3175,7 @@ E_100065c0:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-    t164 = (Input_MapAxisHigh(t163, eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t164 = (Input_MapAxisHigh(t163, eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t165 = (*out_edx);
     eax = t164;
     edx = t165;
@@ -3198,7 +3198,7 @@ E_100065df:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-    t161 = (Input_MapAxisHigh(t160, eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t161 = (Input_MapAxisHigh(t160, eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t162 = (*out_edx);
     eax = t161;
     edx = t162;

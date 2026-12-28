@@ -144,7 +144,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                     *out_eax = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
                     t14 = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
                     pnx_esp = pnx_sp0_src - 0x10u;
-                    t15 = (MenuPanels_singleton_wrapper_a(t14, (pnx_esp - 0x8u)), 0u);
+                    t15 = MenuPanels_singleton_wrapper_a(t14, (pnx_esp - 0x8u));
                     t16 = (*out_edx);
                     if (t15 == 0u)
                     {

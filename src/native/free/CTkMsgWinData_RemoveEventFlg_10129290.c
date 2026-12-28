@@ -4,12 +4,12 @@
 #include "CTkMsgWinData_CTkMsgWinData_GetPrevString_101292e0.h"
 #include "CTkMsgWinData_CTkMsgWinData_GetTailBufferLineNo_10129c60.h"
 
-void CTkMsgWinData_RemoveEventFlg(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t CTkMsgWinData_RemoveEventFlg(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t edi;
     uint32_t edx;
     uint32_t loc_8;
@@ -57,5 +57,5 @@ L_101292aa: ;
     }
     *out_edi = edi;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

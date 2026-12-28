@@ -22,12 +22,12 @@ double d2;
     double d3;
     double d4;
     uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     uint32_t loc_4;
     uint32_t loc_c;
     int64_t q47;
@@ -196,7 +196,7 @@ E_100fbf36:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
 
-    t8 = (ntGameTimeGet((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (ntGameTimeGet((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;
@@ -281,7 +281,7 @@ E_100fc004:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4cu;
 
-    t35 = (ntGameDayWeekGet(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t35 = (ntGameDayWeekGet(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t36 = (*out_ecx);
     t37 = (*out_edx);
     eax = t35;
@@ -293,7 +293,7 @@ E_100fc00e:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x50u;
 
-    t38 = (ntGameDayGet(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t38 = (ntGameDayGet(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t39 = (*out_ecx);
     t40 = (*out_edx);
     eax = t38;
@@ -305,7 +305,7 @@ E_100fc018:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x54u;
 
-    t41 = (ntGameMonthGet(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t41 = (ntGameMonthGet(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t42 = (*out_ecx);
     t43 = (*out_edx);
     eax = t41;

@@ -21,11 +21,11 @@ void CTkTrade_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t 
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x40u;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     uint32_t loc_14;
     uint32_t loc_18;
@@ -292,7 +292,7 @@ E_10151514:
                 t30 = (*out_edx);
                 xi_st32(pnx_sp0 + (-60), (uint32_t)(t29));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-                t31 = (CTkItemData_CTkItemData_do_GetItemDataMenber(XI_CAST(struct CTkItemData *, (XI_GLOBAL(uint32_t, 0x10621808u))), t29, xi_ld32(pnx_sp0 + (-56)), xi_ld32(pnx_sp0 + (-52)), 0x3f800000u, xi_ld32(pnx_sp0 + (-44)), 0x80808080u, 0u, eax, ebp, 0u, edi, edx, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t31 = (CTkItemData_CTkItemData_do_GetItemDataMenber(XI_CAST(struct CTkItemData *, (XI_GLOBAL(uint32_t, 0x10621808u))), t29, xi_ld32(pnx_sp0 + (-56)), xi_ld32(pnx_sp0 + (-52)), 0x3f800000u, xi_ld32(pnx_sp0 + (-44)), 0x80808080u, 0u, eax, ebp, 0u, edi, edx, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                 eax = t31;
                 loc_10 = xi_ld32(pnx_sp0 + (-16));
             }

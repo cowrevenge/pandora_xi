@@ -23,7 +23,7 @@ uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = (*out_edx);
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -175,7 +175,7 @@ L_101cd222: ;
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x14u;
-                t18 = (YkMyroom_YkMyroom_GetGridHeight(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t18 = YkMyroom_YkMyroom_GetGridHeight(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
                 t19 = (*out_edx);
                 if ((int32_t)t18 <= 0)
                 {
@@ -191,7 +191,7 @@ L_101cd222: ;
                     *out_eax = eax;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x14u;
-                    t20 = (YkMyroom_YkMyroom_GetGridHeight(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t20 = YkMyroom_YkMyroom_GetGridHeight(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
                     t21 = (*out_edx);
                     xi_st32(self + (24), (uint32_t)(t20));
                     eax = t20;

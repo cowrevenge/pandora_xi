@@ -99,7 +99,7 @@ E_1018cf04:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t3 = (CXiSchStatus_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (CXiSchStatus_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 == 0u)
@@ -136,7 +136,7 @@ E_1018cf2b:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t8 = (CMoSchedularTask_Interpret_step_ctor_shared_step(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t8 = (CMoSchedularTask_Interpret_step_ctor_shared_step(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             t9 = (*out_edx);
             eax = t8;
             edx = t9;

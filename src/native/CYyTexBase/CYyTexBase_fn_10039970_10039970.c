@@ -5,11 +5,11 @@
 #include "TexMgr_GetField8_wrapper_b_1003ac40.h"
 #include "TexObj_wraps_GetField8_1003ab10.h"
 
-void CYyTexBase_fn_10039970(struct x_CYyTexBase *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CYyTexBase_fn_10039970(struct x_CYyTexBase *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
+    uintptr_t eax = 0u;
     uintptr_t ecx;
     uintptr_t edx;
     struct o_10039970_t3 **t1;
@@ -23,7 +23,7 @@ void CYyTexBase_fn_10039970(struct x_CYyTexBase *self, uint32_t in_edx, uintptr_
     uintptr_t t7;
     struct o_100030c0_v5 *t8;
     uintptr_t t9;
-    self->f_0 = (struct o_n7135 *)c_1032aa68;
+    self->f_0 = (struct o_n7151 *)c_1032aa68;
     *out_edx = in_edx;
     t1 = (TexObj_wraps_GetField8(g_1047b970, &pnx_callee_eax, out_ecx, out_edx), ((struct o_10039970_t3 **)pnx_callee_eax));
     t2 = (uint32_t)(*out_edx);
@@ -71,9 +71,9 @@ void CYyTexBase_fn_10039970(struct x_CYyTexBase *self, uint32_t in_edx, uintptr_
     t11 = (*out_edx);
     *out_edx = t11;
     CYyTexBase_ctor((uintptr_t *)self);
-    return;
-    return;
+    return eax;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CYyTexBase_fn_10039970(a0, a1, a2, a3, a4) (XI_SP(a2) CYyTexBase_fn_10039970((struct x_CYyTexBase *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define CYyTexBase_fn_10039970(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) CYyTexBase_fn_10039970((struct x_CYyTexBase *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

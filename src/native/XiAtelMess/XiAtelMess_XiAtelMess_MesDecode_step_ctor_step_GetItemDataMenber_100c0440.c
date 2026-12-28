@@ -26,7 +26,7 @@ uint32_t XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetItemDataMenber(uint32
     uintptr_t eax;
     uintptr_t ebx;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
@@ -51,7 +51,7 @@ uint32_t XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetItemDataMenber(uint32
     eax = t1;
     edx = t2;
     *out_edx = edx;
-    t3 = (TargetMenu_GetObjectPtr((struct o_100be6a0_v22 *)eax, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t3 = (TargetMenu_GetObjectPtr((struct o_100be6a0_v23 *)eax, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 != 0u)

@@ -3,13 +3,12 @@
 #include "XiFileImpl_fileThreadResume_101c33f0.h"
 #include "TextInputFiles_SignalMember8_1019fab0.h"
 
-void XiFileImpl_fileThreadResume(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t XiFileImpl_fileThreadResume(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    (TextInputFiles_SignalMember8(&pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
-    return;
-    return;
+    return (TextInputFiles_SignalMember8(&pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

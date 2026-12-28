@@ -3,9 +3,20 @@
 #include "CCmdQueue_Remove_10269410.h"
 #include "CBaseList_GetI_10269bb0.h"
 #include "CBaseList_GetNextI_10269b90.h"
-#include "CBaseList_RemoveI_10269c30.h"
 #include "CCmdQueue_SetTimeAdvise_10269570.h"
 
+/* not converted yet: CBaseList_RemoveI */
+#ifdef XI_JUDGE32
+#include "CBaseList_RemoveI_10269c30.h"
+#ifdef XI_STACK
+#define CBaseList_RemoveI(sp, a0, a1) ((uintptr_t)(uint32_t)(CBaseList_RemoveI)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp))))
+#else
+#define CBaseList_RemoveI(sp, a0, a1) ((uintptr_t)(uint32_t)(CBaseList_RemoveI)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
+#endif
+#else
+extern uintptr_t CBaseList_RemoveI(uintptr_t, uintptr_t);
+#define CBaseList_RemoveI(sp, ...) (CBaseList_RemoveI)(__VA_ARGS__)
+#endif
 uint32_t CCmdQueue_Remove(struct o_10269410_0 *self, struct o_10269410_1 *arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -114,7 +125,7 @@ L_10269461:;
     l_2c = (uintptr_t)(&l_18);
     *out_ecx = (uintptr_t)((struct o_10269410_v12 *)esi);
     *out_edx = (uint32_t)edx;
-    (CBaseList_GetNextI((struct o_10265e80_v20 **)(&l_18), out_eax), (*out_eax));
+    (CBaseList_GetNextI((struct o_10269b20_v4 **)(&l_18), out_eax), (*out_eax));
     t6 = (*out_ecx);
     t7 = (uint32_t)(*out_edx);
     if (l_18 != 0)
@@ -161,14 +172,14 @@ L_10269490:;
 L_10269497:;
     l_2c = (uintptr_t)((struct o_10269410_v53 *)eax);
     *out_edx = (uint32_t)edx;
-    (XI_AT(-48) CBaseList_RemoveI((struct o_10269c30_0 *)((struct o_10269410_v12 *)esi), (struct o_10269c30_1 *)((struct o_10269410_v53 *)eax)));
+    CBaseList_RemoveI(-48, (uintptr_t)((struct o_10269410_v12 *)esi), (uintptr_t)((struct o_10269410_v53 *)eax));
     t8 = (uint32_t)(*out_edx);
     l_2c = (uintptr_t)(&arg1->f_c);
     *out_eax = (uintptr_t)(&arg1->f_c);
     *out_edx = t8;
     t9 = XI_CALL_AT(-40, (uintptr_t)arg1->f_c->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1->f_c, (uintptr_t)(&arg1->f_c));
     t10 = (*out_edx);
-    t11 = (uint32_t)((uint32_t)((XI_AT(-44) CCmdQueue_SetTimeAdvise((struct o_10269570_0 *)self, t10, out_ecx, out_edx)), 0u));
+    t11 = (XI_AT(-44) CCmdQueue_SetTimeAdvise((struct o_10269570_0 *)self, t10, out_ecx, out_edx));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     eax = t11;
@@ -179,6 +190,7 @@ L_10269497:;
     return (uint32_t)eax;
 }
 
+#undef CBaseList_RemoveI
 #undef l_10
 #undef l_14
 #undef l_18

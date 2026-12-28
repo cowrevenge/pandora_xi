@@ -27,14 +27,14 @@ extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t
 extern void game_in_file_sqimImage(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define game_in_file_sqimImage(sp, ...) (game_in_file_sqimImage)(__VA_ARGS__)
 #endif
-void sqrdTextureFind_in_file_sqimImage(struct o_n7575 **param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqrdTextureFind_in_file_sqimImage(struct o_n7619 **param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = (sqrdTextureFind_in_file_sqimImage_inner_step(0u, 0u, (struct o_102a5e20_10 *)(*out_eax), (*out_ecx), (struct o_10003710_v50 *)(*out_edx), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+    *out_eax = sqrdTextureFind_in_file_sqimImage_inner_step(0u, 0u, (struct o_102a5e20_10 *)(*out_eax), (*out_ecx), (struct o_10003710_v53 *)(*out_edx), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     *out_eax = (game_in_file_sqimImage(-8, (uintptr_t)(*param_1), out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
     *out_eax = ((uint32_t)sqMemFree(-16, (uintptr_t)(*param_1), (uintptr_t)(&g_103bbc70), 0x49, 0u, out_eax, &pnx_callee_ecx, out_edx));
     *param_1 = 0;
@@ -45,4 +45,4 @@ void sqrdTextureFind_in_file_sqimImage(struct o_n7575 **param_1, uintptr_t *out_
 #undef game_in_file_sqimImage
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqrdTextureFind_in_file_sqimImage(a0, a1, a2, a3, a4) (XI_SP(a1) sqrdTextureFind_in_file_sqimImage((struct o_n7575 **)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define sqrdTextureFind_in_file_sqimImage(a0, a1, a2, a3, a4) (XI_SP(a1) sqrdTextureFind_in_file_sqimImage((struct o_n7619 **)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

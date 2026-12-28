@@ -24,7 +24,7 @@ extern void YkJpeg_Encode_shared_step(uintptr_t, uintptr_t, uintptr_t);
 extern void YkJpeg_YkJpeg_EncodeBlock(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define YkJpeg_YkJpeg_EncodeBlock(sp, ...) (YkJpeg_YkJpeg_EncodeBlock)(__VA_ARGS__)
 #endif
-uint32_t YkJpeg_do_CopyBlock(struct o_101d0780_0 *self, uintptr_t arg4, struct o_10003710_v50 *arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t YkJpeg_do_CopyBlock(struct o_101d0780_0 *self, uintptr_t arg4, struct o_10003710_v53 *arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -37,7 +37,7 @@ uint32_t YkJpeg_do_CopyBlock(struct o_101d0780_0 *self, uintptr_t arg4, struct o
 #define l_40c (*(uint32_t *)(uintptr_t)(xi_my + (-1036)))
 #define l_408 (*(uint32_t *)(uintptr_t)(xi_my + (-1032)))
 #define l_404 (*(uint32_t *)(uintptr_t)(xi_my + (-1028)))
-#define l_400 (*(struct o_n8864 *)(uintptr_t)(xi_my + (-1024)))
+#define l_400 (*(struct o_n8922 *)(uintptr_t)(xi_my + (-1024)))
 #else
     uint32_t l_424;
     uint32_t l_420;
@@ -48,14 +48,14 @@ uint32_t YkJpeg_do_CopyBlock(struct o_101d0780_0 *self, uintptr_t arg4, struct o
     uint32_t l_40c;
     uint32_t l_408;
     uint32_t l_404;
-    struct o_n8864 l_400;
+    struct o_n8922 l_400;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;
     uint32_t eax;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uintptr_t edi;
     uint32_t edx;
     uint32_t t1;
@@ -106,27 +106,27 @@ L_101d079f:;
     ebx = 4u;
     edi = (uintptr_t)(&self->p_1c);
 L_101d07e9:;
-    l_410 = (uintptr_t)((struct o_101d0780_v26 *)edi);
+    l_410 = (uintptr_t)((struct o_101d0780_v27 *)edi);
     *out_eax = eax;
     *out_edx = edx;
-    t4 = (YkJpeg_DCTBlock((uintptr_t)((struct o_101d0780_v26 *)edi)), 0u);
+    t4 = (YkJpeg_DCTBlock((uintptr_t)((struct o_101d0780_v27 *)edi)), 0u);
     t5 = (uint32_t)(*out_edx);
     l_410 = 0u;
-    l_414 = (uintptr_t)((struct o_101d0780_v26 *)edi);
+    l_414 = (uintptr_t)((struct o_101d0780_v27 *)edi);
     *out_edx = t5;
-    t6 = (uint32_t)((uint32_t)(YkJpeg_Encode_shared_step((uintptr_t)self, (uintptr_t)((struct o_101d0780_v26 *)edi), 0u), 0u));
+    t6 = (uint32_t)((uint32_t)(YkJpeg_Encode_shared_step((uintptr_t)self, (uintptr_t)((struct o_101d0780_v27 *)edi), 0u), 0u));
     t7 = (uint32_t)(*out_edx);
     l_410 = 0u;
-    l_414 = (uintptr_t)((struct o_101d0780_v26 *)edi);
+    l_414 = (uintptr_t)((struct o_101d0780_v27 *)edi);
     *out_edx = t7;
-    t8 = (YkJpeg_YkJpeg_EncodeBlock(-1124, (uintptr_t)self, (uintptr_t)((struct o_101d0780_v26 *)edi), 0u, out_eax, out_edx), (uint32_t)(*out_eax));
+    t8 = (YkJpeg_YkJpeg_EncodeBlock(-1124, (uintptr_t)self, (uintptr_t)((struct o_101d0780_v27 *)edi), 0u, out_eax, out_edx), (uint32_t)(*out_eax));
     t9 = (uint32_t)(*out_edx);
     if (ebx != 1u)
     {
         eax = t8;
         edx = t9;
         ebx = ebx - 1u;
-        edi = (uintptr_t)((((struct o_101d0780_v26 *)edi) + (1)));
+        edi = (uintptr_t)((((struct o_101d0780_v27 *)edi) + (1)));
         goto L_101d07e9;
     }
     eax = t8;
@@ -182,4 +182,4 @@ L_101d07e9:;
 #undef l_424
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkJpeg_do_CopyBlock(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a9) YkJpeg_do_CopyBlock((struct o_101d0780_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10003710_v50 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define YkJpeg_do_CopyBlock(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a9) YkJpeg_do_CopyBlock((struct o_101d0780_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10003710_v53 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

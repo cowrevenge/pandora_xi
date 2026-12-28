@@ -24,10 +24,10 @@ void SqMem_AllocZeroed(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, 
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_4;
     *out_ecx = param_3;
-    struct o_10003710_v50 *puVar1;
+    struct o_10003710_v53 *puVar1;
     uint32_t uVar2;
     uintptr_t puVar3;
-    puVar1 = ((struct o_10003710_v50 *)sqMemPoolAlloc(-20, 0x0u, 0u, in_edi, in_esi, (*out_ecx), (*out_eax), in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    puVar1 = ((struct o_10003710_v53 *)sqMemPoolAlloc(-20, 0x0u, 0u, in_edi, in_esi, (*out_ecx), (*out_eax), in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     if (puVar1 != 0)
     {
         puVar3 = (uintptr_t)puVar1;

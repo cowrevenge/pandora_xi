@@ -45,11 +45,11 @@ void MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a(uint32_t pnx_entry,
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t ebp;
-    uintptr_t ebx;
+    uintptr_t ebp = in_ebp;
+    uintptr_t ebx = in_ebx;
     uintptr_t ecx;
-    uintptr_t edi;
-    uintptr_t edx;
+    uintptr_t edi = in_edi;
+    uintptr_t edx = in_edx;
     uintptr_t t1;
     struct o_102305e0_13 *t2;
     uintptr_t t3;
@@ -368,11 +368,11 @@ E_1023060f:;
     ecx = t3;
     edx = t4;
 E_10230624:;
-    if (((struct o_102305e0_v131 *)eax)->f_1578 == 0)
+    if (((struct o_102305e0_v135 *)eax)->f_1578 == 0)
     {
         goto L_1023069b;
     }
-    ebp = (uintptr_t)((struct o_102305e0_v131 *)eax)->f_1578;
+    ebp = (uintptr_t)((struct o_102305e0_v135 *)eax)->f_1578;
 E_1023062e:;
     if ((*((uint16_t *)ebp)) > 1u)
     {
@@ -444,7 +444,7 @@ E_10230682:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t5 = (MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a_inner_step_a(-28, (uintptr_t)((struct o_1008edc0_2 *)ebp), edi, out_eax, out_ecx, out_edx), 0u);
+    t5 = (MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a_inner_step_a(-28, (uintptr_t)((struct o_1008edc0_2 *)ebp), edi, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     self->f_8 = (uint16_t)((uint16_t)t5);

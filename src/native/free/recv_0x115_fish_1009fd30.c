@@ -14,10 +14,10 @@ uint32_t recv_0x115_fish(void *self, struct o_1009fd30_1 *arg3, uint32_t in_edx,
     struct o_1009fd30_v4 *t1;
     uintptr_t t10;
     uintptr_t t11;
-    uintptr_t t12;
-    uintptr_t t13;
-    uintptr_t t14;
-    uintptr_t t15;
+    uint32_t t12;
+    uint32_t t13;
+    uint32_t t14;
+    uint32_t t15;
     uintptr_t t16;
     uintptr_t t17;
     uintptr_t t18;
@@ -89,7 +89,7 @@ uint32_t recv_0x115_fish(void *self, struct o_1009fd30_1 *arg3, uint32_t in_edx,
         ecx = ((uint32_t)t11 & 0xffff0000u) | arg3->f_6;
         ecx = (uint16_t)((uint32_t)ecx);
     }
-    ((struct o_1009fd30_v21 *)g_10487ee8)->f_c = ecx;
+    ((struct o_1009fd30_v21 *)g_10487ee8)->f_c = (uint32_t)ecx;
     t12 = arg3->f_8 - 0x80u;
     ((struct o_1009fd30_v21 *)g_10487ee8)->f_10 = t12;
     if (arg3->f_a == 0u)

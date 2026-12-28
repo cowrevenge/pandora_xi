@@ -2,9 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CYyOsmTask_GetResFile_10030f80.h"
 
-void CYyOsmTask_GetResFile(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
+uint32_t CYyOsmTask_GetResFile(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
 {
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
 
     if ((int32_t)xi_ld32(self + (16)) <= 0)
@@ -28,5 +28,5 @@ L_10030f91: ;
         edx = edx + 0x20u;
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax);
 }

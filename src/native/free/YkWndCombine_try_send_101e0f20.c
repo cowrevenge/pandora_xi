@@ -6,13 +6,13 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 
-void YkWndCombine_try_send(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t YkWndCombine_try_send(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
@@ -45,7 +45,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     if (xi_ld32(self + (8)) == 0u) goto L_101e0ff4;
     esi = xi_ld32(self + (8));
     xi_st8(XI_PTR(unsigned char *, esi) + (99), (uint8_t)(0u));
-    return;
+    return (uint32_t)(eax);
 L_101e0f65: ;
     t3 = xi_ld32(self + (8));
     *out_edx = in_edx;
@@ -72,8 +72,8 @@ L_101e0f65: ;
     arg_0x4 = (uint32_t)(0x10370018u);
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = t10;
-    CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, t10), 0x10621838u, esi, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
-    return;
+    return (uint32_t)(CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, t10), 0x10621838u, esi, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)));
+    return 0u;
 L_101e0fa9: ;
     if (eax != 1u) goto L_101e0fdf;
     t11 = xi_ld32(self + (8));
@@ -90,13 +90,13 @@ L_101e0fcc: ;
     arg_0x4 = (uint32_t)(0x10370018u);
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = edx;
-    CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, edx), 0x10621838u, esi, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
-    return;
+    return (uint32_t)(CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, edx), 0x10621838u, esi, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)));
+    return 0u;
 L_101e0fdf: ;
     t15 = xi_ld32(self + (8));
     xi_st8(self + (74), (uint8_t)(arg_0x4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t15, 1u, eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
 L_101e0ff4: ;
-    return;
+    return (uint32_t)(eax);
 }

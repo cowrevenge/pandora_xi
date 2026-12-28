@@ -104,7 +104,7 @@ E_101142ac:
                     *out_ebx = ebx;
                     *out_eax = eax;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-                    t8 = (fn_10312eed(XI_CAST(unsigned char *, ecx), eax, 0u, ebx, 0u, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t8 = (fn_10312eed(XI_CAST(unsigned char *, ecx), eax, 0u, ebx, 0u, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                     t9 = (*out_edx);
                     eax = t8;
                     edx = t9;

@@ -14,7 +14,7 @@
 extern uintptr_t FFwNormalFont_GetStringWidth(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define FFwNormalFont_GetStringWidth(sp, ...) (FFwNormalFont_GetStringWidth)(__VA_ARGS__)
 #endif
-void FFwNormalFont_FFwCutString(uintptr_t param_1, uintptr_t param_2, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void FFwNormalFont_FFwCutString(uintptr_t param_1, uintptr_t param_2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -30,4 +30,4 @@ void FFwNormalFont_FFwCutString(uintptr_t param_1, uintptr_t param_2, uint32_t i
 #undef FFwNormalFont_GetStringWidth
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFwNormalFont_FFwCutString(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) FFwNormalFont_FFwCutString((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define FFwNormalFont_FFwCutString(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) FFwNormalFont_FFwCutString((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

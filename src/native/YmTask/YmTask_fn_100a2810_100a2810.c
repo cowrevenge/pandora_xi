@@ -3,11 +3,11 @@
 #include "YmTask_fn_100a2810_100a2810.h"
 #include "CMoTask_Destructor_100747c0.h"
 
-void YmTask_fn_100a2810(struct o_100a27f0_0 *self, uint32_t in_edx, uintptr_t *out_edx)
+void YmTask_fn_100a2810(struct o_100a27f0_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
-    uint32_t edx;
+    uintptr_t edx;
     struct o_100a2810_v0 *t1;
     t1 = self->f_48;
     self->f_0 = (struct o_1000b3f0_v38 *)c_1032d6d4;
@@ -21,11 +21,11 @@ void YmTask_fn_100a2810(struct o_100a27f0_0 *self, uint32_t in_edx, uintptr_t *o
         eax = (uintptr_t)t1;
         if (((struct o_100a2810_v0 *)eax)->f_1 != 0u)
         {
-            edx = (in_edx & 0xffffff00u) | ((struct o_100a2810_v0 *)eax)->f_1;
+            edx = ((uint32_t)in_edx & 0xffffff00u) | ((struct o_100a2810_v0 *)eax)->f_1;
         }
         else
         {
-            edx = (in_edx & 0xffffff00u) | ((struct o_100a2810_v0 *)eax)->f_1;
+            edx = ((uint32_t)in_edx & 0xffffff00u) | ((struct o_100a2810_v0 *)eax)->f_1;
             ((struct o_100a2810_v0 *)eax)->f_1 = (uint8_t)0xffu;
         }
     }
@@ -40,4 +40,4 @@ void YmTask_fn_100a2810(struct o_100a27f0_0 *self, uint32_t in_edx, uintptr_t *o
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmTask_fn_100a2810(a0, a1, a2, a3) (XI_SP(a2) YmTask_fn_100a2810((struct o_100a27f0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))
+#define YmTask_fn_100a2810(a0, a1, a2, a3) (XI_SP(a2) YmTask_fn_100a2810((struct o_100a27f0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

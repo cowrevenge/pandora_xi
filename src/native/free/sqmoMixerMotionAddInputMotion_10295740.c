@@ -42,12 +42,12 @@ void sqmoMixerMotionAddInputMotion(uint32_t pnx_entry, struct o_10295740_1 *arg1
 #endif
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    struct o_10295740_v85 *t12;
+    struct o_10295740_v84 *t12;
     uint32_t t13;
     uintptr_t t14;
     uint32_t t2;
@@ -125,7 +125,7 @@ void sqmoMixerMotionAddInputMotion(uint32_t pnx_entry, struct o_10295740_1 *arg1
     }
 E_10295740:;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-20) chnBlendBuild_forward_helper(((void *)(*out_ecx)), (uintptr_t)arg2, (uintptr_t)arg2)), 0u);
+    t1 = (XI_AT(-20) chnBlendBuild_forward_helper(((void *)(*out_ecx)), (uintptr_t)arg2, (uintptr_t)arg2));
     t2 = (uint32_t)(*out_edx);
     if (((int32_t)arg1->f_2c->f_1c) <= 0)
     {
@@ -184,7 +184,7 @@ E_1029579a:;
     E_102957a1:;
         *out_eax = eax;
         *out_edx = edx;
-        t12 = (Sqgx_in_file_sqArray_e(-24, 4u, 4u, 0u, 0u, edi, 0u, out_eax, out_ecx, out_edx), (struct o_10295740_v85 *)0);
+        t12 = (Sqgx_in_file_sqArray_e(-24, 4u, 4u, 0u, 0u, edi, 0u, out_eax, out_ecx, out_edx), ((struct o_10295740_v84 *)(*out_eax)));
         t13 = (uint32_t)(*out_edx);
         arg1->f_2c = (struct o_10295670_v13 *)t12;
         eax = (uintptr_t)t12;

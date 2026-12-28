@@ -3,10 +3,10 @@
 #include "IsArriveItemNo_1015b300.h"
 #include "ByteSwap_Swap16_1000d100.h"
 
-void IsArriveItemNo(uintptr_t self, struct o_1015b300_1 *arg1, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t IsArriveItemNo(uintptr_t self, struct o_1015b300_1 *arg1, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t eax;
+    uint32_t eax = in_eax;
     uintptr_t ecx;
     uint32_t edi;
     uintptr_t edx;
@@ -51,18 +51,18 @@ void IsArriveItemNo(uintptr_t self, struct o_1015b300_1 *arg1, uint32_t in_eax, 
         esi = (uintptr_t)(&arg1->p_4);
         edi = 0x7fu;
     L_1015b32f:;
-        t10 = ((uint32_t)edx & 0xffff0000u) | ((struct o_1015b300_v28 *)esi)->f_0;
+        t10 = ((uint32_t)edx & 0xffff0000u) | ((struct o_1015b300_v29 *)esi)->f_0;
         *out_ecx = ecx;
         *out_edx = t10;
         t11 = (ByteSwap_Swap16(t10, &pnx_callee_eax), pnx_callee_eax);
         t12 = (*out_ecx);
         t13 = (*out_edx);
-        ((struct o_1015b300_v28 *)esi)->f_0 = (uint16_t)((uint16_t)t11);
+        ((struct o_1015b300_v29 *)esi)->f_0 = (uint16_t)((uint16_t)t11);
         if (edi != 1u)
         {
             ecx = t12;
             edx = t13;
-            esi = (uintptr_t)((((struct o_1015b300_v28 *)esi) + (1)));
+            esi = (uintptr_t)((((struct o_1015b300_v29 *)esi) + (1)));
             edi = edi - 1u;
             goto L_1015b32f;
         }
@@ -70,7 +70,7 @@ void IsArriveItemNo(uintptr_t self, struct o_1015b300_1 *arg1, uint32_t in_eax, 
         edx = t13;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

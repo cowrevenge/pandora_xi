@@ -257,7 +257,7 @@ E_1018ca6c:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t10 = (CMoSchedularTask_Interpret_step_ctor_shared_step(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t10 = (CMoSchedularTask_Interpret_step_ctor_shared_step(eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t11 = (*out_ecx);
         t12 = (*out_edx);
         eax = t10;
@@ -641,7 +641,7 @@ E_1018cc6e:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t111 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_esp - 0x8u), edi), 0u);
+    t111 = YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_esp - 0x8u), edi);
     t112 = (*out_edx);
     if (xi_ld32(self + (12)) == 0u) goto L_1018cd78;
     eax = t111;
@@ -722,7 +722,7 @@ E_1018ccf5:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t124 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_esp - 0x8u), edi), 0u);
+    t124 = YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_esp - 0x8u), edi);
     t125 = (*out_edx);
     if (xi_ld32(self + (12)) == 0u) goto L_1018cd78;
     eax = t124;
@@ -791,7 +791,7 @@ E_1018cd58:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t133 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_esp - 0x8u), edi), 0u);
+    t133 = YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_esp - 0x8u), edi);
     t134 = (*out_edx);
     if (xi_ld32(self + (12)) != 0u)
     {

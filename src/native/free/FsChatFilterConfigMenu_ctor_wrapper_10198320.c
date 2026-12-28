@@ -10,7 +10,7 @@ void FsChatFilterConfigMenu_ctor_wrapper(struct o_10198320_0 *param_1, uintptr_t
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uint32_t)(*out_ecx);
     ((XI_AT(-4) FsChatFilterConfigMenu_ctor((struct o_10197a90_0 *)param_1, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
-    param_1->f_0 = (struct o_n7943 *)c_10336bb0;
+    param_1->f_0 = (struct o_n8000 *)c_10336bb0;
     param_1->a_1c[5].a_0[0].f_0 = 0;
     *out_eax = (uintptr_t)param_1;
     return;

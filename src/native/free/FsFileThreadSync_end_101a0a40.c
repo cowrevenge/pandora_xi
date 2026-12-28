@@ -7,7 +7,7 @@ void FsFileThreadSync_end(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t iVar1;
-    iVar1 = (FsSleeper_reset(&pnx_callee_eax), 0u);
+    iVar1 = (FsSleeper_reset(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
     *out_eax = (uint32_t)((((uint32_t)((-1) < iVar1)) * 2) + (-1));
     return;
 }

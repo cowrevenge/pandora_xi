@@ -8,7 +8,7 @@ void FsTextInputDisplay__findMode(struct x_menu_conf1 *arg1, uint32_t in_edx, ui
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t t1;
     uint32_t t2;
     *out_edx = in_edx;

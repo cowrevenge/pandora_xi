@@ -7,11 +7,11 @@ void ptr_is_null_wrapper_shared_step(struct o_10259ee0_0 *param_1, struct o_1001
     if (param_1->f_8 == 0)
     {
         param_1->f_4 = (uintptr_t)param_2;
-        param_1->f_8 = (struct o_1001b0f0_v29 *)param_2;
+        param_1->f_8 = (struct o_1001b0f0_v30 *)param_2;
         return;
     }
     param_1->f_8->f_4 = (uintptr_t)param_2;
-    param_1->f_8 = (struct o_1001b0f0_v29 *)param_2;
+    param_1->f_8 = (struct o_1001b0f0_v30 *)param_2;
     return;
 }
 

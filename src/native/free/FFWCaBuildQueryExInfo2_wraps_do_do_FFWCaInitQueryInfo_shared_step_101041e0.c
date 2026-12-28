@@ -14,7 +14,7 @@
 extern uintptr_t YkWndAuctionMarket_do_do_FFWCaInitQueryInfo_shared_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YkWndAuctionMarket_do_do_FFWCaInitQueryInfo_shared_step(sp, ...) (YkWndAuctionMarket_do_do_FFWCaInitQueryInfo_shared_step)(__VA_ARGS__)
 #endif
-void FFWCaBuildQueryExInfo2_wraps_do_do_FFWCaInitQueryInfo_shared_step(uintptr_t arg1, struct o_101041e0_1 *arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t FFWCaBuildQueryExInfo2_wraps_do_do_FFWCaInitQueryInfo_shared_step(uintptr_t arg1, struct o_101041e0_1 *arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -22,8 +22,7 @@ void FFWCaBuildQueryExInfo2_wraps_do_do_FFWCaInitQueryInfo_shared_step(uintptr_t
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    ((uint32_t)YkWndAuctionMarket_do_do_FFWCaInitQueryInfo_shared_step(-20, 0x0u, (uintptr_t)((void *)(*out_ecx)), arg1, (uintptr_t)arg2, 5u, 0u, in_af, in_cf, in_df, (uintptr_t)arg2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    return;
+    return ((uint32_t)YkWndAuctionMarket_do_do_FFWCaInitQueryInfo_shared_step(-20, 0x0u, (uintptr_t)((void *)(*out_ecx)), arg1, (uintptr_t)arg2, 5u, 0u, in_af, in_cf, in_df, (uintptr_t)arg2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
 }
 
 #undef YkWndAuctionMarket_do_do_FFWCaInitQueryInfo_shared_step

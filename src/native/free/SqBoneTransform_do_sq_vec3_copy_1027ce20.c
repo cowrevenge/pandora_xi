@@ -155,7 +155,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x98u);
     xi_st32(pnx_sp0 + (-180), (uint32_t)(arg1));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-140));
     pnx_esp = pnx_sp0_src - 0xa4u;
-    t13 = (SqBoneTransform_do_sqskSkeletonFindBone(arg1, arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), arg5, 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    t13 = (SqBoneTransform_do_sqskSkeletonFindBone(arg1, arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), arg5, 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
     t14 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-144));
     *out_esi = xi_ld32(pnx_sp0 + (-148));

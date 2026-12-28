@@ -12,11 +12,11 @@ void FDtDataSet_FDtDataSet_do_GetNode(struct o_1010b6d0_0 *self, uint32_t in_edx
     uintptr_t edi;
     uint32_t edx;
     struct o_1010b6d0_v13 *esi;
-    uint32_t t1;
+    uintptr_t t1;
     struct o_1010b6d0_v13 *t2;
     struct o_1010b6d0_t3 *t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     struct o_1010b6d0_v19 *t6;
     uint32_t t7;
     uint32_t t8;

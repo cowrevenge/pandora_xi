@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "item_parse_augments_inner_step_c_inner_step_a_10100df0.h"
 
-void item_parse_augments_inner_step_c_inner_step_a(struct o_10100df0_0 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx)
+uint32_t item_parse_augments_inner_step_c_inner_step_a(struct o_10100df0_0 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx)
 {
     uint32_t cf;
-    uint32_t eax;
+    uint32_t eax = 0u;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t of;
@@ -45,7 +45,7 @@ L_10100e09:;
         ecx = ecx + 1u;
         goto L_10100e09;
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

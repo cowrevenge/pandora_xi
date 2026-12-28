@@ -36,13 +36,13 @@ uintptr_t FDtHist_do_Empty(struct o_1010f270_0 *self, struct o_101093b0_0 *arg1,
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_1010f270_v38 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_1010f270_v39 *)(uintptr_t)(xi_my + (-8)))
 #else
     uintptr_t l_18;
     uintptr_t l_14;
     uint32_t l_10;
     uint32_t l_c;
-    struct o_1010f270_v38 l_8;
+    struct o_1010f270_v39 l_8;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -50,11 +50,11 @@ uintptr_t FDtHist_do_Empty(struct o_1010f270_0 *self, struct o_101093b0_0 *arg1,
     uintptr_t eax;
     uint32_t ebx;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_1010f270_v38 *t4;
+    struct o_1010f270_v39 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -70,15 +70,15 @@ uintptr_t FDtHist_do_Empty(struct o_1010f270_0 *self, struct o_101093b0_0 *arg1,
     ebx = 0u;
     esi = (uintptr_t)self->f_34;
 L_1010f28a:;
-    if (((struct o_1010f270_v19 *)esi)->f_4 == 0u)
+    if (((struct o_1010f270_v20 *)esi)->f_4 == 0u)
     {
         goto L_1010f2e6;
     }
-    if (((struct o_1010f270_v19 *)esi)->f_8 == 0)
+    if (((struct o_1010f270_v20 *)esi)->f_8 == 0)
     {
         goto L_1010f2e6;
     }
-    eax = (uintptr_t)((struct o_1010f270_v19 *)esi)->f_8;
+    eax = (uintptr_t)((struct o_1010f270_v20 *)esi)->f_8;
     if (((uint16_t)ebx) != 0u)
     {
         l_18 = (uintptr_t)(&g_1036bf6c);
@@ -87,12 +87,12 @@ L_1010f28a:;
         t2 = (*out_edx);
         edx = t2;
     }
-    t3 = ((struct o_1010f270_v19 *)esi)->f_0->f_4->f_4;
+    t3 = ((struct o_1010f270_v20 *)esi)->f_0->f_4->f_4;
     l_18 = t3;
     *out_ebx = ebx;
     *out_eax = t3;
     *out_edx = edx;
-    t4 = (GNString_set__rec_const_wrapper(-28, (uintptr_t)(&l_8), t3, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_1010f270_v38 *)(*out_eax)));
+    t4 = (GNString_set__rec_const_wrapper(-28, (uintptr_t)(&l_8), t3, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_1010f270_v39 *)(*out_eax)));
     t5 = (*out_edx);
     if (t4->f_4 == 0)
     {
@@ -103,7 +103,7 @@ L_1010f28a:;
     {
         eax = (uintptr_t)t4->f_4;
         edx = t5;
-        eax = ((struct o_1000f790_v127 *)eax)->f_4;
+        eax = ((struct o_1000be50_v51 *)eax)->f_4;
     }
     l_18 = eax;
     *out_eax = eax;
@@ -113,15 +113,15 @@ L_1010f28a:;
     *out_edx = t7;
     ((XI_AT(-24) NetCellFont_Release((struct o_101090a0_0 *)(&l_8), edx, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     t8 = (*out_edx);
-    if (((struct o_1010f270_v19 *)esi)->f_8 == 0)
+    if (((struct o_1010f270_v20 *)esi)->f_8 == 0)
     {
         edx = t8;
     }
     else
     {
-        eax = (uintptr_t)((struct o_1010f270_v19 *)esi)->f_8;
+        eax = (uintptr_t)((struct o_1010f270_v20 *)esi)->f_8;
         edx = t8;
-        esi = (uintptr_t)((struct o_1010f270_v66 *)eax);
+        esi = (uintptr_t)((struct o_1010f270_v67 *)eax);
     }
     ebx = ebx + 1u;
     goto L_1010f28a;

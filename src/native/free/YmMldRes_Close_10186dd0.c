@@ -8,12 +8,12 @@
 #ifdef XI_JUDGE32
 #include "XiArea_dtor_10187470.h"
 #ifdef XI_STACK
-#define XiArea_dtor(sp, a0, a1, a2, a4, a5) (XiArea_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#define XiArea_dtor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiArea_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
 #else
-#define XiArea_dtor(sp, a0, a1, a2, a4, a5) (XiArea_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#define XiArea_dtor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiArea_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
 #endif
 #else
-extern void XiArea_dtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+extern uintptr_t XiArea_dtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiArea_dtor(sp, ...) (XiArea_dtor)(__VA_ARGS__)
 #endif
 void YmMldRes_Close(void *self, struct o_10186dd0_1 *arg1, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
@@ -56,7 +56,7 @@ void YmMldRes_Close(void *self, struct o_10186dd0_1 *arg1, uintptr_t in_eax, uin
             *out_ecx = t1;
             *out_edx = edx;
             t2 = (uintptr_t)arg1->a_0[0].f_6c;
-            t3 = (XiZone_FindSubArea(t1, out_eax, out_ecx, out_edx), (struct x_XiDateTime *)0);
+            t3 = (XiZone_FindSubArea(t1, out_eax, out_ecx, out_edx), ((struct x_XiDateTime *)(*out_eax)));
             t4 = (*out_ecx);
             t5 = (*out_edx);
             if ((uintptr_t)t3 == g_1065cb04)
@@ -74,7 +74,7 @@ void YmMldRes_Close(void *self, struct o_10186dd0_1 *arg1, uintptr_t in_eax, uin
                 {
                     *out_edi = (uintptr_t)edi;
                     *out_eax = eax;
-                    t6 = (XiArea_dtor(-16, (uintptr_t)edi, edx, 0u, out_edx, &pnx_callee_esi), 0u);
+                    t6 = ((uint32_t)XiArea_dtor(-16, (uintptr_t)edi, edx, 0u, out_edx, &pnx_callee_esi));
                     t7 = (*out_ecx);
                     t8 = (*out_edx);
                     *out_ecx = t7;

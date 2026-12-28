@@ -3,7 +3,7 @@
 #include "YkWndCombine_Recv_inner_step_101e1b40.h"
 #include "YkWndCombine_Recv_inner_step_shared_step_101e1c90.h"
 
-void YkWndCombine_Recv_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src)
+uint32_t YkWndCombine_Recv_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -11,7 +11,7 @@ void YkWndCombine_Recv_inner_step(unsigned char *self, uint32_t arg1, uint32_t i
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
-uint32_t eax;
+uint32_t eax = 0u;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -65,5 +65,5 @@ L_101e1bb9: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
     (YkWndCombine_Recv_inner_step_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0u, eax, edi, edx, in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 L_101e1bc7: ;
-    return;
+    return (uint32_t)(eax);
 }

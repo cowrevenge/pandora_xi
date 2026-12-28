@@ -4,12 +4,12 @@
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void menu_holdtime_fn_10210fc0(uint32_t pnx_entry, struct menu_holdtime *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_holdtime_fn_10210fc0(uint32_t pnx_entry, struct menu_holdtime *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
+uint32_t eax = in_eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -55,5 +55,5 @@ E_10210fdf:
     pnx_esp = pnx_sp0_src - 0x0u;
     *out_esi = in_esi;
     *out_edx = t6;
-    CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, t6), 0x10621838u, 0u, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
+    return (uint32_t)(CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, t6), 0x10621838u, 0u, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)));
 }

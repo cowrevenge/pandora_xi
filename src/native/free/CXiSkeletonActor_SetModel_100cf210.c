@@ -44,9 +44,9 @@ double d51;
     double d95;
     uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     uint32_t loc_20;
     uint32_t t1;
@@ -305,7 +305,7 @@ E_100cf210:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t1));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t2 = (YmResourceFile_fn_10072fb0(t1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (YmResourceFile_fn_10072fb0(t1, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
@@ -399,7 +399,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
 E_100cf2a3:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t14 = (YmResource_AddRef(xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-32))) + (0)), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-32))) + (0))), (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (YmResource_AddRef(xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-32))) + (0)), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-32))) + (0))), (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;
@@ -553,7 +553,7 @@ E_100cf518:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x30u;
-    t49 = (XiActor_GetGraphSize(edi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t49 = (XiActor_GetGraphSize(edi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t50 = (*out_edx);
     eax = t49;
     edx = t50;
@@ -657,7 +657,7 @@ E_100cf732:
             xi_st32(pnx_sp0 + (-48), (uint32_t)(t107));
             *out_eax = eax;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t108 = (uint32_t)(uintptr_t)((CXiActor_SpawnResourceGenerators(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t107, ebp, ebx, edi, edx, in_esi, in_fswx, ebp, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t108 = (uint32_t)(uintptr_t)((CXiActor_SpawnResourceGenerators(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t107, ebp, ebx, edi, edx, in_esi, in_fswx, ebp, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
             t109 = (*out_edx);
             eax = t108;
             edx = t109;
@@ -1090,7 +1090,7 @@ E_100cf5d9:
     *out_eax = t71;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x30u;
-    t72 = (XiActor_GetGraphSize(edi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t72 = (XiActor_GetGraphSize(edi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t73 = (*out_edx);
     eax = t72;
     edx = t73;
@@ -1144,7 +1144,7 @@ E_100cf63c:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x30u;
-    t82 = (XiActor_XiActor_GetRenderFlags4_BitsFrom30(ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t82 = (XiActor_XiActor_GetRenderFlags4_BitsFrom30(ecx, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t83 = (*out_edx);
     eax = t82;
     edx = t83;
@@ -1167,7 +1167,7 @@ E_100cf65c:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x30u;
-    t84 = (uint32_t)(uintptr_t)((XiActor_GetGraphSize((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t84 = (uint32_t)(uintptr_t)((XiActor_GetGraphSize((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t85 = (*out_edx);
     eax = t84;
     edx = t85;
@@ -1196,7 +1196,7 @@ E_100cf68b:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x30u;
-    t92 = (XiActor_GetGraphSize(edi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t92 = (XiActor_GetGraphSize(edi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t93 = (*out_edx);
     eax = t92;
     edx = t93;

@@ -68,7 +68,7 @@ L_1001a3ef:;
         eax = t5;
         edx = t6;
         esi = esi - 1u;
-        edi = (uintptr_t)(((struct o_n8307 *)((unsigned char *)((struct o_1001a3e0_v3 *)edi) - XI_BY(20, 24))));
+        edi = (uintptr_t)(((struct o_n8364 *)((unsigned char *)((struct o_1001a3e0_v3 *)edi) - XI_BY(20, 24))));
         goto L_1001a3ef;
     }
     return;

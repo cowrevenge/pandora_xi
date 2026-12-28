@@ -25,7 +25,7 @@ uint32_t MainFlow_fn_100149b0(struct o_100149b0_0 *self, uint32_t in_edx, uintpt
     {
         ecx = (uintptr_t)g_1046393c;
         *out_edx = in_edx;
-        (LobbyThread_SendCmd6(0xffffffffu, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        (LobbyThread_SendCmd6(0xffffffffu, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
         t1 = (*out_edx);
         edx = t1;
     }

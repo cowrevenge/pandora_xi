@@ -6,7 +6,7 @@ void CBaseList_Next(uint32_t pnx_entry, uint32_t in_edx, uintptr_t arg_0x4, uint
 {
     XI_ENTER
     uintptr_t t1;
-    struct o_1000f790_v127 **t2;
+    struct o_1000be50_v51 **t2;
     switch (pnx_entry)
     {
         case 1:

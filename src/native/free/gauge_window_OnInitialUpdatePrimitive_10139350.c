@@ -36,7 +36,7 @@ void gauge_window_OnInitialUpdatePrimitive(struct o_10139350_0 *self, uint32_t i
     uint32_t t3;
     uint32_t t4;
     uintptr_t t5;
-    struct o_n8642 **t6;
+    struct o_n8693 **t6;
     uint32_t t7;
     uint32_t t8;
     uintptr_t t9;
@@ -63,7 +63,7 @@ void gauge_window_OnInitialUpdatePrimitive(struct o_10139350_0 *self, uint32_t i
     }
     *out_eax = eax;
     *out_edx = (uint32_t)edx;
-    t6 = (get_font_by_index(1u, out_eax), ((struct o_n8642 **)(*out_eax)));
+    t6 = (get_font_by_index(1u, out_eax), ((struct o_n8693 **)(*out_eax)));
     t7 = (uint32_t)(*out_edx);
     if (t6 == 0)
     {
@@ -73,8 +73,8 @@ void gauge_window_OnInitialUpdatePrimitive(struct o_10139350_0 *self, uint32_t i
     else
     {
         eax = (uintptr_t)t6;
-        t8 = (*((struct o_n8642 **)eax))->f_184;
-        t9 = (uintptr_t)(*((struct o_n8642 **)eax));
+        t8 = (*((struct o_n8693 **)eax))->f_184;
+        t9 = (uintptr_t)(*((struct o_n8693 **)eax));
         self->f_18 = t8;
         eax = t8;
         edx = t9;

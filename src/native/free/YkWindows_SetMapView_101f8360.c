@@ -208,7 +208,7 @@ E_101f8477:
         t27 = (XI_GLOBAL(uint32_t, 0x106218b4u));
         t28 = (XI_GLOBAL(uint32_t, 0x106218b8u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t29 = (config_get_value(0x8au, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t29 = (config_get_value(0x8au, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         arg_0xc = (uint32_t)(t29);
         t30 = (uint32_t)(int16_t)(t28 - t27);
         t31 = arg_0xc;
@@ -220,7 +220,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     t33 = (uint32_t)(uintptr_t)((YkWindows_UpdateScreenTransform((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, pnx_st, pnx_top, 0u), 0u));
         t34 = (*out_ecx);
         t35 = (*out_edx);
-        t36 = (get_font_by_index(2u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t36 = (get_font_by_index(2u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         eax = t36;
         ecx = 0x1038214cu;
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x114u);
@@ -241,7 +241,7 @@ E_101f857a:
         xi_st16(self + (116), (uint16_t)(0x14u));
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t38 = (get_font_by_index(2u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t38 = (get_font_by_index(2u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t39 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t38) + (0)) + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10382174u)) * 4u));
         t40 = xi_ld32(XI_PTR(unsigned char *, t38) + (0));
         xi_st32(self + (356), (uint32_t)(t39));
@@ -253,7 +253,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
         *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x164u);
         *out_edx = t39;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t41 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), arg2, 1u, edx, (pnx_esp - 0x14u), arg2, 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t41 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), arg2, 1u, edx, (pnx_esp - 0x14u), arg2, 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t42 = (*out_ecx);
         t43 = (*out_edx);
         if (t41 != 0u)
@@ -265,7 +265,7 @@ E_101f85c6:
             *out_ebx = 0u;
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t44 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), arg2, 1u, edx, (pnx_esp - 0x14u), arg2, 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t44 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), arg2, 1u, edx, (pnx_esp - 0x14u), arg2, 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             xi_st32(self + (184), (uint32_t)(0u));
             xi_st32(self + (180), (uint32_t)(t44));
         }

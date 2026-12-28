@@ -16,7 +16,7 @@ void MogLayout4Menu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ed
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edi;
-    uint32_t edx;
+    uint32_t edx = in_edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t10;

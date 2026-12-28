@@ -97,7 +97,7 @@ E_101dd344:
         xi_st32(pnx_sp0 + (-148), (uint32_t)(1u));
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x90u);
-    t1 = (uint32_t)(uintptr_t)((YkWndBazarMessage_DisableEdit((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, in_eax, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)((YkWndBazarMessage_DisableEdit((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, in_eax, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
@@ -124,7 +124,7 @@ E_101dd3ed:
                 *out_eax = eax;
                 *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x90u);
-    t18 = (uint32_t)(uintptr_t)((menu_itemctrl_fn_101dd520((uint32_t)(uintptr_t)(self), 3u, 6u, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t18 = (uint32_t)(uintptr_t)((menu_itemctrl_fn_101dd520((uint32_t)(uintptr_t)(self), 3u, 6u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
                 t19 = (*out_edx);
                 if ((uint8_t)t18 == 0u)
                 {
@@ -208,7 +208,7 @@ E_101dd389:
             *out_eax = eax;
             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x90u);
-    t9 = (uint32_t)(uintptr_t)((menu_itemctrl_fn_101dd520((uint32_t)(uintptr_t)(self), 2u, 5u, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t9 = (uint32_t)(uintptr_t)((menu_itemctrl_fn_101dd520((uint32_t)(uintptr_t)(self), 2u, 5u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
             t10 = (*out_edx);
             if ((uint8_t)t9 != 0u)
             {
@@ -292,7 +292,7 @@ E_101dd352:
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x90u);
-    t3 = (uint32_t)(uintptr_t)((menu_itemctrl_fn_101dd520((uint32_t)(uintptr_t)(self), 0u, 4u, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t3 = (uint32_t)(uintptr_t)((menu_itemctrl_fn_101dd520((uint32_t)(uintptr_t)(self), 0u, 4u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
         t4 = (*out_edx);
         if ((uint8_t)t3 == 0u)
         {

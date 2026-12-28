@@ -12,7 +12,7 @@ uintptr_t *YmResourceFile_SubTexture(uintptr_t arg4, uintptr_t *arg1, uintptr_t 
     {
         goto L_10073e76;
     }
-    (YmResourceFile_YmResourceFile_AddTexture(0u, arg1, arg2, arg3, (uint32_t)eax, ecx), 0u);
+    (YmResourceFile_YmResourceFile_AddTexture(0u, arg1, arg2, arg3, eax, ecx), 0u);
     return arg1;
 L_10073e76:;
     if (arg2 != 0)

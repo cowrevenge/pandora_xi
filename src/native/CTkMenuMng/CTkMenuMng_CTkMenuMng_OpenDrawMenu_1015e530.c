@@ -25,7 +25,7 @@ void CTkMenuMng_CTkMenuMng_OpenDrawMenu(uint32_t pnx_entry, struct CTkMenuMng *s
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t eax;
-    uint32_t ebp;
+    uint32_t ebp = in_ebp;
     uint32_t ebx;
     uint32_t edx;
     uint32_t esi;
@@ -185,7 +185,7 @@ L_1015e581: ;
 E_1015e581:
                     *out_ebx = in_ebx & 0xffffff00u;
                     pnx_esp = pnx_sp0_src - 0x10u;
-                    *out_eax = (CTkMenuCtrlData_Reinit(XI_CAST(unsigned char *, esi), eax, edx), 0u);
+                    *out_eax = CTkMenuCtrlData_Reinit(XI_CAST(unsigned char *, esi), eax, edx);
                     t2 = (*out_edx);
                     xi_st32(XI_PTR(unsigned char *, esi) + (16), (uint32_t)(0u));
                     xi_st8(XI_PTR(unsigned char *, esi) + (110), (uint8_t)(0u));
@@ -219,14 +219,14 @@ E_1015e5af:
                         pnx_esp = pnx_sp0_src - 0x10u;
                         t6 = (CTkMenuCtrlData_AddPrimitive(esi), 0u);
                         t7 = (*out_edx);
-                        t8 = (CTkMenuCtrlData_InitialSetMessage(XI_CAST(unsigned char *, esi), 0u, ebp, 0u, edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                        t8 = (CTkMenuCtrlData_InitialSetMessage(XI_CAST(unsigned char *, esi), 0u, ebp, 0u, edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                         *out_edx = xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
                         t9 = xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
                         t10 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (20))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp));
                         t11 = (*out_edx);
                         *out_edi = (uint32_t)(uintptr_t)(self);
                         *out_edx = t11;
-                        *out_eax = (CTkMouse_RequestJumpWindow(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        *out_eax = CTkMouse_RequestJumpWindow(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
                         t12 = (*out_edx);
                         if ((xi_ld32(XI_PTR(unsigned char *, esi) + (52)) >> 8u & 0x10u) == 0u)
                         {
@@ -407,7 +407,7 @@ E_1015e69d:
                         *out_eax = eax;
                         *out_edx = edx;
                         pnx_esp = pnx_sp0_src - 0x10u;
-                        t39 = (CTkMenuMng_fn_10126510(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                        t39 = (CTkMenuMng_fn_10126510(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                         t40 = (*out_edx);
                         arg_0x4 = (uint32_t)(t39);
                         if (t39 == 0u)
@@ -442,7 +442,7 @@ E_1015e6c2:
                                 xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
                                 *out_edx = edx;
                                 pnx_esp = pnx_sp0_src - 0x10u;
-                                *out_eax = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_PTRP(unsigned char *, self), eax, 1u, eax, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                                *out_eax = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_PTRP(unsigned char *, self), eax, 1u, eax, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                                 t43 = (*out_edx);
                                 edx = t43;
                             }

@@ -29,7 +29,7 @@ uint32_t menu_scmlev_OnKeyDown_shared_step_wrapper(uint32_t arg4, struct o_10107
     eax = t1;
     ecx = t2;
     *out_eax = eax;
-    t4 = (FFWCaClrQueryRank_wrapper_inner_step_shared_step_wrapper_a(arg1, arg4, out_eax, out_ecx, out_edx), 0u);
+    t4 = (FFWCaClrQueryRank_wrapper_inner_step_shared_step_wrapper_a(arg1, arg4, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     t5 = (uint32_t)(*out_edx);
     if (t4 == 0u)
     {

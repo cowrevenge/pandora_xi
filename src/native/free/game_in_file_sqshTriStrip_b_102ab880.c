@@ -18,11 +18,11 @@ void game_in_file_sqshTriStrip_b(uint32_t pnx_entry, uint32_t arg1, uint32_t in_
     uint32_t pnx_esp = pnx_sp0_src - 0x60u;
 uint32_t eax;
     uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uint32_t esi = in_esi;
     uint32_t loc_10;
     uint32_t loc_14;
     uint32_t loc_18;
@@ -162,7 +162,7 @@ E_102ab8b0:
         *out_ecx = ecx;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
-        t3 = (SqMem_AllocZeroed(eax, 0xcu, 0x103be980u, 0x386u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (SqMem_AllocZeroed(eax, 0xcu, 0x103be980u, 0x386u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         eax = t3;
@@ -187,7 +187,7 @@ E_102ab8cc:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t6 = (SqMem_AllocZeroed(eax, 4u, 0x103be980u, 0x387u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (SqMem_AllocZeroed(eax, 4u, 0x103be980u, 0x387u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t7 = (*out_edx);
     eax = t6;
     edx = t7;
@@ -382,7 +382,7 @@ E_102aba8c:
     *out_ecx = t24;
     *out_edx = t25;
     pnx_esp = pnx_sp0_src - 0x40u;
-    t28 = (game_in_file_sqshTriStrip_b_inner_step_a(t27, t26, t25, t24, ebx, edi, esi, (pnx_esp - 0x14u), t25, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t28 = game_in_file_sqshTriStrip_b_inner_step_a(t27, t26, t25, t24, ebx, edi, esi, (pnx_esp - 0x14u), t25, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t29 = (*out_ecx);
     t30 = (*out_edx);
     eax = t28;

@@ -14,17 +14,17 @@
 extern void KmItem_dtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define KmItem_dtor(sp, ...) (KmItem_dtor)(__VA_ARGS__)
 #endif
-uint32_t KmItem_dtor_thunk_1021d200(uint32_t ecx, uintptr_t *out_eax)
+uintptr_t KmItem_dtor_thunk_1021d200(uint32_t ecx, uintptr_t *out_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
     struct o_106646a8 *self = &g_106646a8;
-    *out_eax = (KmItem_dtor(-4, (uintptr_t)self, (*out_eax), 0u, out_eax, &pnx_callee_edx), 0u);
-    return (uint32_t)(*out_eax);
+    *out_eax = (KmItem_dtor(-4, (uintptr_t)self, (*out_eax), 0u, out_eax, &pnx_callee_edx), (*out_eax));
+    return (*out_eax);
     return 0u;
 }
 
 #undef KmItem_dtor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KmItem_dtor_thunk_1021d200(a0, a1, a2) (XI_SP(a1) KmItem_dtor_thunk_1021d200((a0), (uintptr_t *)(uintptr_t)(a2)))
+#define KmItem_dtor_thunk_1021d200(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a1) KmItem_dtor_thunk_1021d200((a0), (uintptr_t *)(uintptr_t)(a2))))

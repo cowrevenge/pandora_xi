@@ -19,7 +19,7 @@ extern uintptr_t TargetMenu_Is1FFDifferentFromActer(uintptr_t, uintptr_t);
 #endif
 void CTkInspect_CTkInspect_is_inspected_actor_valid(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    struct o_101339f0_v6 *this;
+    struct o_10118f30_v6 *this;
     uintptr_t uVar1;
     uintptr_t uVar2;
     uintptr_t puVar3;
@@ -30,18 +30,18 @@ void CTkInspect_CTkInspect_is_inspected_actor_valid(uintptr_t *out_eax, uintptr_
         puVar3 = (uintptr_t)(g_10481af0);
         do
         {
-            this = *((struct o_101339f0_v6 **)puVar3);
+            this = *((struct o_10118f30_v6 **)puVar3);
             if (this != 0)
             {
                 uVar2 = (XiAtelBuff_CheckId((struct o_1008b380_0 *)this, uVar1, out_eax), (*out_eax));
                 if (uVar2 != 0)
                 {
-                    uVar2 = ((uint32_t)TargetMenu_Is1FFDifferentFromActer((uintptr_t)((void *)(*out_ecx)), (uintptr_t)this));
-                    *out_eax = (uint32_t)uVar2;
+                    uVar2 = TargetMenu_Is1FFDifferentFromActer((uintptr_t)((void *)(*out_ecx)), (uintptr_t)this);
+                    *out_eax = uVar2;
                     return;
                 }
             }
-            puVar3 = (uintptr_t)(((struct o_101339f0_v6 **)puVar3) + (1));
+            puVar3 = (uintptr_t)(((struct o_10118f30_v6 **)puVar3) + (1));
         }
         while (puVar3 < (uintptr_t)(&g_10482ef0));
     }

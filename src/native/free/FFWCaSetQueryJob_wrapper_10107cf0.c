@@ -24,7 +24,7 @@ uint32_t FFWCaSetQueryJob_wrapper(struct o_10107cf0_0 *arg1, uint32_t arg2, uint
     eax = t1;
     edx = t2;
     *out_eax = eax;
-    t3 = (FFWCaSetQueryJob_wrapper_inner_step((struct o_10107720_0 *)arg1, arg3, (uint32_t)(*out_eax), edx), 0u);
+    t3 = FFWCaSetQueryJob_wrapper_inner_step((struct o_10107720_0 *)arg1, arg3, (uint32_t)(*out_eax), edx);
     t4 = (uint32_t)(*out_edx);
     if (t3 == 0u)
     {

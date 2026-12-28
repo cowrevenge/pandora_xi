@@ -22,7 +22,7 @@ uint32_t menu_actionm1_fn_1012af30(uint32_t pnx_entry, uint32_t arg1, uint32_t a
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
@@ -174,7 +174,7 @@ E_1012af45:
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, arg2) + (0)) - 3u > 0x18u)
     {
@@ -241,7 +241,7 @@ E_1012af94:
         t49 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246608));
         *out_edx = t49;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t50 = (YkCommon_IsNotD3(t49, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t50 = (YkCommon_IsNotD3(t49, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
         t51 = (*out_edx);
         if ((uint8_t)t50 == 0u)
         {
@@ -260,7 +260,7 @@ L_1012afc1: ;
 E_1012afc1:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t52 = (XiActor_CXiActor_IsFlag1d0Clear(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t52 = (XiActor_CXiActor_IsFlag1d0Clear(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     if ((uint8_t)t52 == 0u)
     {
         eax = t52;
@@ -410,7 +410,7 @@ L_1012b0cd: ;
 E_1012b0cd:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t42 = (CTkLoot_HaveData((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t42 = (CTkLoot_HaveData((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     if ((uint8_t)t42 != 0u)
     {
         eax = t42;
@@ -460,7 +460,7 @@ E_1012b109:
     *out_edx = edx;
     t29 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t30 = (NetCellFont_IsId50To99Or88Or89(t28, eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t30 = (NetCellFont_IsId50To99Or88Or89(t28, eax, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t31 = (*out_ecx);
     t32 = (*out_edx);
     if ((uint8_t)t30 == 0u)
@@ -478,7 +478,7 @@ E_1012b125:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t33 = (XiAtelBuff_XiAtelBuff_can_dig(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t33 = (XiAtelBuff_XiAtelBuff_can_dig(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t34 = (*out_ecx);
     t35 = (*out_edx);
     if ((uint8_t)t33 != 0u)
@@ -568,7 +568,7 @@ E_1012b187:
 E_1012b190:
     t21 = xi_ld32(XI_PTR(unsigned char *, eax) + (246608));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t22 = (YkCommon_IsNotD3(t21, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t22 = (YkCommon_IsNotD3(t21, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     if ((uint8_t)t22 == 0u) goto L_1012b1ad;
 E_1012b1a3:
     *out_esi = in_esi;

@@ -70,7 +70,7 @@ uintptr_t c_D3DXQuaternionInverse(struct o_1027b2e0_9 *arg1, uint32_t in_fswx, u
     ((struct o_1027b2e0_9 *)ecx)->f_8 = (float)((float)d18);
     x0 = xi_fr(pnx_fcw, d15 * ((double)((struct o_1027b2e0_9 *)ecx)->f_c));
 L_102d8f85:;
-    ((struct o_10060940_0 *)ecx)->f_c = (float)((float)x0);
+    ((struct o_1000be50_v36 *)ecx)->f_c = (float)((float)x0);
 L_102d8f88:;
     *out_edx = edx;
     return ecx;

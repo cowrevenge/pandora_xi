@@ -9,7 +9,7 @@ uint32_t CBasePin_QueryPinInfo(void *self, struct o_10262d80_1 *arg1, struct o_1
     uintptr_t eax;
     void *ecx;
     uint32_t edx;
-    struct o_1000f790_v127 *t1;
+    struct o_1000be50_v51 *t1;
     void *t2;
     uint32_t t3;
     uintptr_t t4;
@@ -53,7 +53,7 @@ L_10262d92:;
     }
     eax = (uintptr_t)arg1->f_8;
     *out_edx = (uintptr_t)(&arg2->f_8);
-    wide_string_copy_bounded((uintptr_t)ecx, (struct o_10065250_v108 *)(&arg2->f_8), ((struct o_10065250_v108 *)eax), 0x80u);
+    wide_string_copy_bounded((uintptr_t)ecx, (struct o_10065250_v113 *)(&arg2->f_8), ((struct o_10065250_v113 *)eax), 0x80u);
     t4 = (*out_edx);
     t5 = arg1->f_10;
     arg2->f_4 = t5;

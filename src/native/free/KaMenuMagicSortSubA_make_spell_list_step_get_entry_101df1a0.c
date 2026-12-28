@@ -38,7 +38,7 @@ uint32_t KaMenuMagicSortSubA_make_spell_list_step_get_entry(struct o_101df1a0_0 
             goto L_101df1de;
         }
         eax = (edx * 0x54u) + (uint32_t)esi;
-        eax = ((struct o_100859d0_v4 *)eax)->f_48;
+        eax = ((struct o_100859d0_v5 *)eax)->f_48;
     L_101df1e0:;
         if (((int32_t)(((uint32_t)eax) - 1u)) > 0)
         {

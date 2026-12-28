@@ -54,7 +54,7 @@ extern uintptr_t cmd_bstpet_step_make_ability_index(uint32_t, uintptr_t, uintptr
 extern void MenuPanels_SetTargetValuesFor(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define MenuPanels_SetTargetValuesFor(sp, ...) (MenuPanels_SetTargetValuesFor)(__VA_ARGS__)
 #endif
-uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -74,9 +74,9 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
     uintptr_t cf;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
@@ -536,7 +536,7 @@ E_1007ba84:;
     eax = ((uint32_t)eax & 0xffffff00u) | g_1047d498;
 E_1007ba8d:;
     *out_edx = edx;
-    *out_eax = (MenuPanels_SetTargetValuesFor(-16, esi, eax, in_ebx, edi, (*out_edx), esi, out_eax, out_edx), 0u);
+    *out_eax = (MenuPanels_SetTargetValuesFor(-16, esi, eax, in_ebx, edi, (*out_edx), esi, out_eax, out_edx), (uint32_t)(*out_eax));
     t20 = (uint32_t)(*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -554,11 +554,11 @@ E_1007ba3f:;
 L_1007ba9d:;
 E_1007ba9d:;
     *out_ecx = ecx;
-    *out_eax = (MenuPanels_SetTargetValuesFor(-16, 0xffffffffu, eax, in_ebx, (uintptr_t)((struct o_1007a730_t3 *)edi), (*out_edx), esi, out_eax, out_edx), 0u);
+    *out_eax = (MenuPanels_SetTargetValuesFor(-16, 0xffffffffu, eax, in_ebx, (uintptr_t)((struct o_1007a730_t3 *)edi), (*out_edx), esi, out_eax, out_edx), (uint32_t)(*out_eax));
     t21 = (*out_ecx);
     t22 = ((struct o_1007a730_t3 *)edi)->f_4;
     *out_edx = t22;
-    *out_eax = ((XI_AT(-36) send_0x01A_action_wrapper(((struct o_1007a730_t3 *)edi)->f_0, t22, 9u, (uint32_t)esi - 0x200u, 0u, out_eax, out_ecx, out_edx)), 0u);
+    *out_eax = ((XI_AT(-36) send_0x01A_action_wrapper(((struct o_1007a730_t3 *)edi)->f_0, t22, 9u, (uint32_t)esi - 0x200u, 0u, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t23 = (uint32_t)(*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -583,4 +583,4 @@ E_1007bac9:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmd_bstpet(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) (XI_SP(a19) cmd_bstpet(((a0) == 0x1007b9e2u ? 1u : (a0) == 0x1007b9e9u ? 2u : (a0) == 0x1007b9f5u ? 3u : (a0) == 0x1007ba0bu ? 4u : (a0) == 0x1007ba0eu ? 5u : (a0) == 0x1007ba1fu ? 6u : (a0) == 0x1007ba2cu ? 7u : (a0) == 0x1007ba30u ? 8u : (a0) == 0x1007ba3fu ? 9u : (a0) == 0x1007ba59u ? 10u : (a0) == 0x1007ba5fu ? 11u : (a0) == 0x1007ba7cu ? 12u : (a0) == 0x1007ba84u ? 13u : (a0) == 0x1007ba8du ? 14u : (a0) == 0x1007ba9du ? 15u : (a0) == 0x1007bac5u ? 16u : (a0) == 0x1007bac9u ? 17u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (a14), (a15), (a16), (a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24)))
+#define cmd_bstpet(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) (XI_SP(a19) cmd_bstpet(((a0) == 0x1007b9e2u ? 1u : (a0) == 0x1007b9e9u ? 2u : (a0) == 0x1007b9f5u ? 3u : (a0) == 0x1007ba0bu ? 4u : (a0) == 0x1007ba0eu ? 5u : (a0) == 0x1007ba1fu ? 6u : (a0) == 0x1007ba2cu ? 7u : (a0) == 0x1007ba30u ? 8u : (a0) == 0x1007ba3fu ? 9u : (a0) == 0x1007ba59u ? 10u : (a0) == 0x1007ba5fu ? 11u : (a0) == 0x1007ba7cu ? 12u : (a0) == 0x1007ba84u ? 13u : (a0) == 0x1007ba8du ? 14u : (a0) == 0x1007ba9du ? 15u : (a0) == 0x1007bac5u ? 16u : (a0) == 0x1007bac9u ? 17u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (a12), (a13), (a14), (a15), (a16), (a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24)))

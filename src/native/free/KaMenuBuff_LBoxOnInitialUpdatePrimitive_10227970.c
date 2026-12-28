@@ -16,7 +16,7 @@ void KaMenuBuff_LBoxOnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eb
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+uint32_t eax = (*out_eax);
     uint32_t ecx;
     uint32_t t1;
     uint32_t t10;
@@ -50,7 +50,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t9 = (CTkMenuCtrlData_SetCursolScale(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0x3f3d70a4u, eax, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t10 = (*out_edx);
     *out_edx = t10;
-    t11 = (CTkMenuCtrlData_SetCursolOffsetADD(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0xfffffffbu, 0xfffffffbu, eax, (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t11 = CTkMenuCtrlData_SetCursolOffsetADD(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0xfffffffbu, 0xfffffffbu, eax, (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t12 = (*out_edx);
     (KaComDataBuf_Open((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);
     eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x268u);

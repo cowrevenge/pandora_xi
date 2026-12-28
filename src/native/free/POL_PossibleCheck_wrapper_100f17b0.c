@@ -19,7 +19,7 @@ uintptr_t POL_PossibleCheck_wrapper(void *self, uint32_t in_edx, uintptr_t *out_
     XI_ENTER
     uint32_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;

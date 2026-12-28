@@ -38,7 +38,7 @@ uint32_t KzOSM_Capture(uint32_t pnx_entry, struct o_10029f10_1 *self, struct o_1
     }
 E_10029f10:;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)(KzOSM_KzOSM_CaptureDisplayList((struct o_10029ed0_0 *)self, (uintptr_t)arg1, out_eax), 0u));
+    t1 = (KzOSM_KzOSM_CaptureDisplayList((struct o_10029ed0_0 *)self, (uintptr_t)arg1, out_eax), (*out_eax));
     t2 = (uint32_t)(*out_edx);
     if (t1 != 0)
     {

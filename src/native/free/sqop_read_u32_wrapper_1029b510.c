@@ -8,12 +8,12 @@ void sqop_read_u32_wrapper(uintptr_t param_1, uintptr_t param_2, uintptr_t in_eb
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t iVar1;
-    *out_eax = ((XI_AT(-12) sqop_read_u32(in_esi, in_ebx, (uintptr_t *)in_esi, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+    *out_eax = ((XI_AT(-12) sqop_read_u32(in_esi, in_ebx, (struct o_10289580_2 *)in_esi, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
     iVar1 = 2;
     do
     {
         param_1 = (uint32_t)param_1 + 4;
-        *out_eax = ((XI_AT(-12) sqop_read_u32(param_1, param_2, (uintptr_t *)in_esi, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+        *out_eax = ((XI_AT(-12) sqop_read_u32(param_1, param_2, (struct o_10289580_2 *)in_esi, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
         iVar1 = iVar1 + (-1);
     }
     while (iVar1 != 0);

@@ -59,7 +59,7 @@ E_10017c60:
     *out_ecx = arg2;
     *out_edx = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t1 = (app_get_bg_width((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (app_get_bg_width((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -70,7 +70,7 @@ E_10017c92:
     xi_st32(pnx_sp0 + (-8), (uint32_t)((uint16_t)eax));
     *out_eax = (uint16_t)eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t4 = (app_get_bg_height((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (app_get_bg_height((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t4;
 E_10017ca4:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));

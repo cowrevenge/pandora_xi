@@ -11,7 +11,7 @@ void texture_object_ctor(struct o_10039920_0 *param_1, uintptr_t *out_eax, uintp
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (*out_ecx);
     ((XI_AT(-4) parse_uniq_argument((struct o_10039830_0 *)param_1, 0u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
-    param_1->f_0 = (struct o_n7135 *)c_1032aa68;
+    param_1->f_0 = (struct o_n7151 *)c_1032aa68;
     param_1->f_38 = 0;
     param_1->f_3c = 0;
     param_1->f_40 = 0;

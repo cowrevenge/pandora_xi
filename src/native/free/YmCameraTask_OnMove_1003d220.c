@@ -28,10 +28,10 @@ double d12;
     double d8;
     double d9;
     uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uint32_t edi = in_edi;
     uint32_t edx;
     double loc_30_f;
     uint32_t loc_34;
@@ -293,7 +293,7 @@ E_1003d389:
     *out_eax = eax;
     *out_ecx = t22;
     pnx_esp = pnx_sp0_src - 0x40u;
-    t23 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t23 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t24 = (*out_ecx);
     eax = t23;
     ecx = t24;
@@ -327,7 +327,7 @@ E_1003d3db:
     *out_eax = eax;
     *out_ecx = t32;
     pnx_esp = pnx_sp0_src - 0x40u;
-    t33 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t33 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t34 = (*out_ecx);
     eax = t33;
     ecx = t34;
@@ -356,7 +356,7 @@ E_1003d42d:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t40));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x40u;
-    t41 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t41 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t41;
 E_1003d442:
     t42 = xi_ld32(pnx_sp0 + (-48));
@@ -368,7 +368,7 @@ E_1003d442:
     *out_edx = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
     t44 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
     pnx_esp = pnx_sp0_src - 0x40u;
-    t45 = (YmDB_SetProjection(t43, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t45 = (YmDB_SetProjection(t43, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t46 = (*out_edx);
     eax = t45;
     edx = t46;
@@ -465,7 +465,7 @@ E_1003d4e9:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t55));
     *out_eax = t55;
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t56 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t56 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t56;
 E_1003d506:
     t57 = xi_ld32(pnx_sp0 + (-48));
@@ -483,7 +483,7 @@ E_1003d506:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t62));
     *out_eax = t61;
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t63 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t63 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t63;
 E_1003d547:
     t64 = xi_ld32(pnx_sp0 + (-40));
@@ -497,7 +497,7 @@ E_1003d547:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t67));
     *out_eax = t67;
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t68 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t68 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     eax = t68;
 E_1003d578:
     t69 = xi_ld32(pnx_sp0 + (-40));
@@ -508,7 +508,7 @@ E_1003d578:
     *out_eax = eax;
     *out_edx = t70;
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t71 = (YmDB_SetProjection(t70, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t71 = (YmDB_SetProjection(t70, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t72 = (*out_edx);
     eax = t71;
     edx = t72;

@@ -16,7 +16,7 @@
 extern uintptr_t SqgxContext_TestClipBounds(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
 #define SqgxContext_TestClipBounds(sp, ...) (SqgxContext_TestClipBounds)(__VA_ARGS__)
 #endif
-void SqsdPassTest_TestSeparationHalf(uintptr_t in_esi, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t SqsdPassTest_TestSeparationHalf(uintptr_t in_esi, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -76,8 +76,7 @@ void SqsdPassTest_TestSeparationHalf(uintptr_t in_esi, uintptr_t arg_0x4, double
     t10 = (uint32_t)arg_0x4;
     l_2c = t10;
     l_30 = (uintptr_t)(&l_c);
-    ((uint32_t)SqgxContext_TestClipBounds(-44, (uintptr_t)(&l_c), t10, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, out_edx));
-    return;
+    return SqgxContext_TestClipBounds(-44, (uintptr_t)(&l_c), t10, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, out_edx);
 }
 
 #undef SqgxContext_TestClipBounds
@@ -93,4 +92,4 @@ void SqsdPassTest_TestSeparationHalf(uintptr_t in_esi, uintptr_t arg_0x4, double
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqsdPassTest_TestSeparationHalf(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a1) SqsdPassTest_TestSeparationHalf((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define SqsdPassTest_TestSeparationHalf(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a1) SqsdPassTest_TestSeparationHalf((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

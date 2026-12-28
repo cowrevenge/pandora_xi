@@ -9,7 +9,7 @@ void CEnv_CEnv_wraps_cpu_detect_vendor(struct x_CEnv *self, uint32_t saved_esi, 
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
     *out_esi = (uintptr_t)self;
-    cpu_detect_vendor((struct o_1000be50_v51 *)self, &pnx_callee_edx);
+    cpu_detect_vendor((struct o_1000d400_0 *)self, &pnx_callee_edx);
     *out_esi = saved_esi;
     *out_ecx = (uintptr_t)self;
     (CEnv_CEnv_UpdateStereoMode_wrapper((struct o_1000d600_0 *)self, &pnx_callee_eax, &pnx_callee_edx), (uint32_t)pnx_callee_eax);

@@ -22,11 +22,11 @@ uint32_t script_open_source_file(struct o_10065e00_0 *self, uintptr_t arg1, uint
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t ebp;
-    uintptr_t ebx;
+    uintptr_t ebx = in_ebx;
     uintptr_t ecx;
-    uintptr_t edi;
+    uintptr_t edi = in_edi;
     uintptr_t edx;
-    uintptr_t esi;
+    uintptr_t esi = in_esi;
     uint32_t t1;
     uint32_t t2;
     uintptr_t t3;
@@ -38,7 +38,7 @@ uint32_t script_open_source_file(struct o_10065e00_0 *self, uintptr_t arg1, uint
     uint32_t t9;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-24) fn_1031201e(arg1, (uintptr_t)(&g_1034f7fc), out_eax, out_ecx, out_edx)), 0u);
+    t1 = (uint32_t)((XI_AT(-24) fn_1031201e(arg1, (uintptr_t)(&g_1034f7fc), out_eax, out_ecx, out_edx)), (*out_eax));
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)
@@ -67,7 +67,7 @@ L_10065e3a:;
         esi = 0x8000u;
     }
     *out_ecx = ecx;
-    *out_eax = ((XI_AT(-40) fn_103122d6((uintptr_t)(&((struct o_10065e00_v22 *)edi)->p_c), esi, 1u, ebp, ebx, (uintptr_t)((struct o_10065e00_v22 *)edi), esi, out_eax, out_ecx, out_edx)), 0u);
+    *out_eax = ((XI_AT(-40) fn_103122d6((uintptr_t)(&((struct o_10065e00_v26 *)edi)->p_c), esi, 1u, ebp, ebx, (uintptr_t)((struct o_10065e00_v26 *)edi), esi, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t6 = (*out_ecx);
     t7 = (uint32_t)(*out_edx);
     if (ebx != esi)
@@ -75,12 +75,12 @@ L_10065e3a:;
         ecx = t6;
         edx = t7;
         ebx = (uint32_t)ebx - (uint32_t)esi;
-        edi = (uintptr_t)((struct o_10065e00_v22 *)edi)->f_8;
+        edi = (uintptr_t)((struct o_10065e00_v26 *)edi)->f_8;
         goto L_10065e3a;
     }
     ecx = t6;
     edx = t7;
-    edi = (uintptr_t)((struct o_10065e00_v22 *)edi)->f_8;
+    edi = (uintptr_t)((struct o_10065e00_v26 *)edi)->f_8;
     *out_edi = edi;
     t8 = (uint32_t)(XI_AT(-24) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)ebp, edi, edx, out_eax, out_ecx, &pnx_callee_edi, out_edx));
     t9 = (uint32_t)(*out_edx);

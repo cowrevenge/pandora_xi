@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void MenuPanels_RotateBytesByBitCount(uint32_t arg1, uint32_t arg2);
+uint32_t MenuPanels_RotateBytesByBitCount(uint32_t arg1, uint32_t arg2);

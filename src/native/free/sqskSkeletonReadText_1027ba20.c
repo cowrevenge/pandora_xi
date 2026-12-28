@@ -35,12 +35,12 @@ unsigned af;
     double d75;
     double d82;
     uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uint32_t ebp = in_ebp;
+    uint32_t ebx = in_ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uint32_t edi = in_edi;
+    uint32_t edx = in_edx;
+    uint32_t esi = in_esi;
     double loc_188_f;
     double loc_18c_f;
     uint32_t loc_190;
@@ -582,7 +582,7 @@ E_1027bba4:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x1b0u;
 
-    t23 = (sqskSkeletonNew(ebp, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t23 = (sqskSkeletonNew(ebp, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t24 = (*out_ecx);
     t25 = (*out_edx);
     eax = t23;
@@ -596,7 +596,7 @@ E_1027bba9:
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x19cu;
 
-    t26 = (SqskSkeleton_SetNodeCount(0u, XI_CAST(unsigned char *, (*out_ecx)), eax, esi, ebp, ebx, edi, edx, esi, ebp, ebx, edi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t26 = (SqskSkeleton_SetNodeCount(0u, XI_CAST(unsigned char *, (*out_ecx)), eax, esi, ebp, ebx, edi, edx, esi, ebp, ebx, edi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t27 = (*out_ecx);
     eax = t26;
     ecx = t27;
@@ -1070,7 +1070,7 @@ E_1027bdcb:
         t116 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-416))) + (32));
         pnx_esp = pnx_sp0_src - 0x1b0u;
 
-        t117 = (SqhiNode_AppendChild(t114, edi), 0u);
+        t117 = SqhiNode_AppendChild(t114, edi);
         t118 = (*out_ecx);
         t119 = (*out_edx);
         eax = t117;

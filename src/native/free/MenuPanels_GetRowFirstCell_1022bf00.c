@@ -20,7 +20,7 @@ void MenuPanels_GetRowFirstCell(uintptr_t param_1, uintptr_t in_esi, uintptr_t *
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_1;
-    *out_eax = (uintptr_t)((struct o_1015d5f0_v19 *)DmsgText_GetCell(-12, 0x0u, 0u, (*out_ecx), (*out_eax), 0u, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
+    *out_eax = (uintptr_t)((struct o_1022b5a0_v11 *)DmsgText_GetCell(-12, 0x0u, 0u, (*out_ecx), (*out_eax), 0u, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
     return;
 }
 
