@@ -350,8 +350,11 @@ def totals(units_why, st):
     # a verdict from before a unit was rewritten in 64-bit is about the old text: it does not count until the judge
     # has seen the new one
     since = load(os.path.join(ROOT, 'notes', 'typed64.json'))
-    at = since.get('installed') or ''
-    old = set(e for e in (since.get('units') or {}) if str((st.get(e) or {}).get('ts') or '')[:19] < at)
+    # `at` is when the unit's own text last changed: a drop that leaves a unit byte for byte as it was takes nothing
+    # away from its verdict (and the farm, rightly, does not ask such a unit again)
+    last = since.get('installed') or ''
+    old = set(e for e, u in (since.get('units') or {}).items()
+              if str((st.get(e) or {}).get('ts') or '')[:19] < (u.get('at') or last))
     gold = [e for e, v in st.items() if (v or {}).get('tier') == 'gold' and e not in old]
     true = set(e for e, w in units_why.items() if not w)
     tg = [e for e in gold if e in true]
@@ -480,6 +483,15 @@ def selftest():
     print('  %-28s %s' % ('who holds a pointer', 'ok' if good_f else 'FAIL'))
     ok = ok and good_f and adds_box(good, good.replace('n;', 'XI_GLOBAL(uint32_t, 0x10480000u);')) == 'fixed_global' \
         and adds_box(good, good.replace('+ n', '- n')) is None
+    global load
+    keep, load = load, lambda p: {'installed': '2026-02-02T00:00:00', 'units': {'a': {'at': '2026-01-01T00:00:00'}, 'b': {}}}
+    try:
+        t = totals({'a': {}, 'b': {}}, {k: {'tier': 'gold', 'ts': '2026-01-15T00:00:00+0900'} for k in 'ab'})
+    finally:
+        load = keep
+    good_t = (t['gold_true64'], t['waiting_for_judge']) == (1, 1)
+    print('  %-28s %s' % ('an unchanged unit counts', 'ok' if good_t else 'FAIL'))
+    ok = ok and good_t
     print('true64 selftest: %s' % ('ALL OK' if ok else 'FAILED'))
     return 0 if ok else 1
 
