@@ -28,7 +28,7 @@ uint32_t CTkMenuCtrlData_ReqWindowClose(struct o_101187f0_0 *self, uint32_t arg1
     t2 = g_1036c190.f_0_2;
     self->f_64 = (uint16_t)((uint16_t)t2);
     *out_edx = 0u;
-    return eax;
+    return (eax & 0xffff0000u) | t2;
 L_1011881f:;
     self->f_64 = (uint16_t)0u;
     *out_edx = 0u;

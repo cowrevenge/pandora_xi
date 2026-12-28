@@ -7,9 +7,9 @@
 #ifdef XI_JUDGE32
 #include "SetActiveFlg_1002a900.h"
 #ifdef XI_STACK
-#define SetActiveFlg(sp, a0, a1, a2, a3, a4, a5, a7, a8) ((uintptr_t)(uint32_t)(SetActiveFlg)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#define SetActiveFlg(sp, a0, a1, a2, a3, a4, a5, a7, a8) ((uintptr_t)(SetActiveFlg)((unsigned char *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(xi_my + (sp)), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
 #else
-#define SetActiveFlg(sp, a0, a1, a2, a3, a4, a5, a7, a8) ((uintptr_t)(uint32_t)(SetActiveFlg)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#define SetActiveFlg(sp, a0, a1, a2, a3, a4, a5, a7, a8) ((uintptr_t)(SetActiveFlg)((unsigned char *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
 #endif
 #else
 extern uintptr_t SetActiveFlg(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
@@ -20,27 +20,26 @@ uint32_t KzObject_do_get_member_ptr_for_SetAttack(struct o_1002c520_0 *self, uin
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
-    uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t t1;
-    uintptr_t t2;
     uintptr_t t3;
+    struct o_1002c400_t3 **pp;
+    struct o_1002c400_v15 *node;
+
     if ((self->f_30 & 0x10u) == 0u)
     {
         eax = (in_eax & ~(uintptr_t)0xffu) | (uintptr_t)self->f_30;
         goto L_1002c534;
     }
     *out_edx = 0u;
-    t1 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uintptr_t)self, &pnx_callee_eax), pnx_callee_eax);
-    t2 = *out_edx;
-    if ((*((struct o_1002c400_t3 **)t1)) != 0)
+    (void)XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uintptr_t)self, &pnx_callee_eax);
+    pp = (struct o_1002c400_t3 **)pnx_callee_eax;
+    edx = *out_edx;
+    if (*pp != 0)
     {
-        eax = t1;
-        ecx = (uintptr_t)(*((struct o_1002c400_t3 **)t1));
-        edx = t2;
+        node = (struct o_1002c400_v15 *)*pp;
         goto L_1002c539;
     }
-    eax = t1;
+    eax = (uintptr_t)pp;
 L_1002c534:;
     return (uint32_t)(eax & ~(uintptr_t)0xffu);
 L_1002c539:;
@@ -50,17 +49,16 @@ L_1002c53f:;
         goto L_1002c550;
     }
     edx = edx + 1u;
-    if (((struct o_1002c400_v15 *)ecx)->f_4 != 0)
+    if (node->f_4 != 0)
     {
-        eax = (uintptr_t)(&((struct o_1002c400_v15 *)ecx)->f_4);
-        ecx = (uintptr_t)((struct o_1002c400_v15 *)ecx)->f_4;
+        pp = (struct o_1002c400_t3 **)&node->f_4;
+        node = (struct o_1002c400_v15 *)node->f_4;
         goto L_1002c53f;
     }
-    eax = (uintptr_t)(&((struct o_1002c400_v15 *)ecx)->f_4);
+    pp = (struct o_1002c400_t3 **)&node->f_4;
 L_1002c550:;
-    t3 = SetActiveFlg(-12, (uintptr_t)(*((struct o_1002c400_t3 **)eax)), arg2, arg3, 0u, edx, 0u, &pnx_callee_eax, out_edx);
+    t3 = SetActiveFlg(-12, (uintptr_t)*pp, arg2, arg3, 0u, edx, 0u, &pnx_callee_eax, out_edx);
     return (uint32_t)t3;
-    return (uint32_t)eax;
 }
 
 #undef SetActiveFlg

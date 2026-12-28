@@ -30,7 +30,8 @@ void CTkMenuCtrlData_SetButtonTitleString(struct o_1011adb0_0 *param_1, uintptr_
         iVar1 = ((struct o_1011ade0_v14 *)(XI_AT(-8) CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton((struct o_101181d0_0 *)param_1, (*out_eax), param_2, in_edi, (*out_edx), in_esi, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
         if (iVar1 != 0)
         {
-            iVar1->f_50 = param_3;
+            /* f_50 is a real pointer slot (the title string), never a 32-bit word */
+            *(uintptr_t *)&iVar1->f_50 = param_3;
             (CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(-4, 0x0u, 0u, (uintptr_t)param_1, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
         }
     }

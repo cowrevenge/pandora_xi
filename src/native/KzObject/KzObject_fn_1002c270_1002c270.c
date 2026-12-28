@@ -24,17 +24,17 @@ void KzObject_fn_1002c270(uintptr_t param_1, uint32_t in_eax, uint32_t in_ebp, u
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_edi = (uint32_t)(*out_ecx);
+    uintptr_t *piVar1;
     uintptr_t this;
-    uint32_t *piVar1;
+    *out_edi = *out_ecx;
     (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(param_1, &pnx_callee_eax), 0u);
-    piVar1 = (uint32_t *)pnx_callee_eax;
-    this = (uintptr_t)*piVar1;
+    piVar1 = (uintptr_t *)pnx_callee_eax;
+    this = *piVar1;
     while (this != 0u)
     {
         (KzObject_KzObject_sum_part_vertex_counts(-12, 0x0u, 0u, this, param_1, 0, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
-        piVar1 = (uint32_t *)(uintptr_t)this + 1;
-        this = (uintptr_t)*piVar1;
+        piVar1 = (uintptr_t *)(uintptr_t)this + 1;
+        this = *piVar1;
     }
     return;
 }

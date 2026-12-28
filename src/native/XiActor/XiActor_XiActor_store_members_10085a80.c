@@ -14,7 +14,7 @@ uint32_t eax = 0u;
     eax = (arg1 & 0xffffff00u) | (self->field_0xb2);
     self->field_0xb2 = (uint8_t)(eax & 0xfdu);
 ;
-    return (uint32_t)(eax);
+    return (uint32_t)((eax & 0xffffff00u) | (eax & 0xfdu));
 L_10085a99: ;
     self->field_0xb2 = (uint8_t)((uint8_t)(eax | 2u));
 ;

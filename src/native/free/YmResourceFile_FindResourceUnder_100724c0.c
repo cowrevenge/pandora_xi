@@ -6,13 +6,14 @@ void YmResourceFile_FindResourceUnder(uintptr_t param_1, struct o_10042660_0 *pa
 {
     struct o_100724c0_0 *node;
     struct o_100724c0_v4 *ent;
+    struct o_100724c0_v4 *const *child;
     int32_t iVar1;
     uint32_t uVar2;
 
     *out_edx = param_4;
     *out_eax = (uintptr_t)param_2;
 
-    node = (struct o_100724c0_0 *)param_1;
+    node = (struct o_100724c0_0 *)(uintptr_t)param_1;
     iVar1 = ((node->f_24 & 0x7f) != 1) - 1;
     do
     {
@@ -30,7 +31,6 @@ void YmResourceFile_FindResourceUnder(uintptr_t param_1, struct o_10042660_0 *pa
         {
             if ((int32_t)ent->f_20 == (int32_t)param_4)
             {
-            L_100724f6:;
                 param_2->a_0[0].f_0 = ent->f_14;
                 return;
             }
@@ -41,7 +41,8 @@ void YmResourceFile_FindResourceUnder(uintptr_t param_1, struct o_10042660_0 *pa
             {
                 if (param_4 == 0)
                 {
-                    goto L_100724f6;
+                    param_2->a_0[0].f_0 = ent->f_14;
+                    return;
                 }
                 if ((int32_t)ent->f_20 == (int32_t)param_4)
                 {
@@ -56,11 +57,11 @@ void YmResourceFile_FindResourceUnder(uintptr_t param_1, struct o_10042660_0 *pa
         }
         else
         {
-            node = (struct o_100724c0_0 *)(uintptr_t)*(struct o_100724c0_v4 *const *)ent->f_8;
+            child = (struct o_100724c0_v4 *const *)(uintptr_t)ent->f_8;
+            node = (struct o_100724c0_0 *)(uintptr_t)*child;
         }
-        param_1 = (uintptr_t)node;
     }
-    while (param_1 != 0);
+    while (node != (struct o_100724c0_0 *)0);
     param_2->a_0[0].f_0 = 0;
     return;
 }

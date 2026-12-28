@@ -16,7 +16,7 @@ uintptr_t XiActor_SetCastMagicID(struct o_10085450_0 *self, uintptr_t arg1)
     t1 = ((uint32_t)eax & 0xffff7473u) | 0x7473u;
     XI_CALL_AT(0, (uintptr_t)self->f_0->f_298, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)self, (uintptr_t)0u);
     self->f_a0 = arg1;
-    return eax;
+    return arg1;
 L_10085481:;
     self->f_a0 = arg1;
     return eax;

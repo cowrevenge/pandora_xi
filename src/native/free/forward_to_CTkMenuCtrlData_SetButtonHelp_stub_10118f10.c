@@ -23,7 +23,7 @@ uintptr_t forward_to_CTkMenuCtrlData_SetButtonHelp_stub(struct o_10118f10_0 *par
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    param_1->f_4c = (uint16_t)0;
+    param_1->f_4c = (uintptr_t)0;
     return (CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(0, 0x0u, 0u, (*out_ecx), in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
     return 0u;
 }

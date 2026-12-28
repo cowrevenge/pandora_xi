@@ -2,22 +2,15 @@
 #define XI_TYPED
 #include "XiEvent_CodeOpenMogHouseMenu_100b9120.h"
 
-/* not converted yet: YkMyroom_fn_101d6110 */
-#ifdef XI_JUDGE32
-#include "YkMyroom_fn_101d6110_101d6110.h"
-#ifdef XI_STACK
-#define YkMyroom_fn_101d6110(sp, a0, a1, a2, a3, a4, a5, a7) (YkMyroom_fn_101d6110)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7))
-#else
-#define YkMyroom_fn_101d6110(sp, a0, a1, a2, a3, a4, a5, a7) (YkMyroom_fn_101d6110)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7))
-#endif
-#else
+/* YkMyroom_fn_101d6110 lives in another unit; its arguments are plain 64-bit
+   words / real pointers here - no 32-bit address words, no fake stack games. */
 extern void YkMyroom_fn_101d6110(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define YkMyroom_fn_101d6110(sp, ...) (YkMyroom_fn_101d6110)(__VA_ARGS__)
-#endif
+
 void XiEvent_CodeOpenMogHouseMenu(struct o_100afec0_0 *param_1, uint32_t in_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    (YkMyroom_fn_101d6110(-8, 0, 0u, 0u, (*out_edx), 0u, 0u, out_edx), 0u);
+    (YkMyroom_fn_101d6110(-8, 0, 0, 0, (*out_edx), 0, 0, out_edx), 0);
     param_1->f_256 = (uint16_t)(((int16_t)param_1->f_256) + 1);
     return;
 }

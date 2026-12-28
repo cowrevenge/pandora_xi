@@ -26,12 +26,14 @@ uintptr_t CTkMenuCtrlData_SetCursol_wrapper_a(struct o_10141430_0 *self, uint32_
     uintptr_t eax = in_eax;
     uintptr_t t1;
     uintptr_t t2;
+    unsigned char *f_8;
     t1 = (in_eax & 0xffffff00u) | self->f_14;
     if (((int16_t)arg1) > ((int16_t)((uint8_t)t1)))
     {
         eax = t1;
         t2 = (in_edx & 0xffff0000u) | ((uint8_t)eax);
-        (CTkMenuCtrlData_SetCursol(-12, 0x0u, self->f_8, t2, 0u, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, t2, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        f_8 = (unsigned char *)(uintptr_t)self->f_8;
+        (CTkMenuCtrlData_SetCursol(-12, 0x0u, (uintptr_t)f_8, t2, 0u, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, t2, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
     }
     self->f_3c = (uint8_t)1u;
     return eax;

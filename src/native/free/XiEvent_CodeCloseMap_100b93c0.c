@@ -6,9 +6,9 @@
 #ifdef XI_JUDGE32
 #include "XiEvent_XiEvent_close_map_window_100b2a60.h"
 #ifdef XI_STACK
-#define XiEvent_XiEvent_close_map_window(sp, a0, a2) (XiEvent_XiEvent_close_map_window)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2))
+#define XiEvent_XiEvent_close_map_window(sp, a0, a2) (XiEvent_XiEvent_close_map_window)((uintptr_t)(a0), (uintptr_t)(xi_my + (sp)), (uintptr_t *)(uintptr_t)(a2))
 #else
-#define XiEvent_XiEvent_close_map_window(sp, a0, a2) (XiEvent_XiEvent_close_map_window)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2))
+#define XiEvent_XiEvent_close_map_window(sp, a0, a2) (XiEvent_XiEvent_close_map_window)((uintptr_t)(a0), (uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uintptr_t *)(uintptr_t)(a2))
 #endif
 #else
 extern void XiEvent_XiEvent_close_map_window(uintptr_t, uintptr_t *);
@@ -18,7 +18,7 @@ void XiEvent_CodeCloseMap(struct o_100afec0_0 *param_1, uint32_t in_eax, uintptr
 {
     XI_ENTER
     *out_esi = (*out_ecx);
-    (XiEvent_XiEvent_close_map_window(-4, in_eax, out_edx), 0u);
+    (XiEvent_XiEvent_close_map_window(-4, (uintptr_t)in_eax, out_edx), 0u);
     param_1->f_256 = (uint16_t)(param_1->f_256 + 1);
     return;
 }

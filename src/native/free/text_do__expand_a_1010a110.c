@@ -35,13 +35,13 @@ uint32_t text_do__expand_a(struct o_1010a030_0 *self, uint32_t arg2, uint32_t in
     if (!(d1 < ((double)g_103295d8)))
     {
         eax = (in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
-        edx = arg2 + 2u;
+        edx = (uintptr_t)arg2 + 2u;
         x0 = (double)arg_0x4;
     }
     else
     {
         eax = arg2;
-        edx = arg2 + 3u;
+        edx = (uintptr_t)arg2 + 3u;
         x0 = -((double)arg_0x4);
     }
     if ((xi_fsw(x0, (double)g_10329cec, (*pnx_top), 2u, in_fswx) & 0x100u) != 0u)
@@ -56,11 +56,11 @@ L_1010a152:;
     if ((xi_fsw(x0, d2, (*pnx_top), 2u, in_fswx) & 0x100u) == 0u)
     {
         eax = xi_fsw(x0, d2, (*pnx_top), 2u, in_fswx) & 0x100u;
-        edx = ((uint32_t)edx) + 1u;
+        edx = edx + 1u;
         x1 = xi_fr(pnx_fcw, x1 * ((double)g_10329cec));
         goto L_1010a152;
     }
-    edx = ((uint32_t)edx) + 1u;
+    edx = edx + 1u;
     x1 = xi_fr(pnx_fcw, x1 * ((double)g_10329cec));
 L_1010a166:;
     *out_edx = edx;

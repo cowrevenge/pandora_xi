@@ -20,7 +20,7 @@ uint32_t macro_set_default_name_wrapper(uint32_t in_edx, uintptr_t arg_0x4, uint
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    uint32_t eax = 0u;
+    uintptr_t eax = 0u;
     struct o_101a75a0_2 *ecx;
     if (((struct o_101a75a0_2 *)arg_0x4) == 0)
     {
@@ -31,14 +31,12 @@ uint32_t macro_set_default_name_wrapper(uint32_t in_edx, uintptr_t arg_0x4, uint
     {
         goto L_101a75bd;
     }
-    eax = arg_0x8;
-    arg_0x8 = eax;
-    arg_0x4 = (uintptr_t)ecx;
-    macro_set_default_name(0, (uintptr_t)ecx, in_edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    return eax;
+    eax = (uintptr_t)arg_0x8;
+    macro_set_default_name(0, (uintptr_t)ecx, (uintptr_t)in_edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    return (uint32_t)eax;
     return 0u;
 L_101a75bd:;
-    return eax;
+    return (uint32_t)eax;
 }
 
 #undef macro_set_default_name

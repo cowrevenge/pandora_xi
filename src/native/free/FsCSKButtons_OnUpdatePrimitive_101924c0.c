@@ -22,9 +22,9 @@ uintptr_t FsCSKButtons_OnUpdatePrimitive(struct o_101924c0_0 *self, uintptr_t in
     uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;
-    uintptr_t eax = self->f_18;
-    uintptr_t ecx = self->f_8;
-    uintptr_t edx = (((uint32_t)(*out_edx)) & 0xFFFF0000u) | ((uint16_t)((struct o_10080d20_1 *)eax)->f_14);
+    uintptr_t eax = (uintptr_t)self->f_18;
+    uintptr_t ecx = (uintptr_t)self->f_8;
+    uintptr_t edx = ((*out_edx) & 0xFFFF0000u) | ((uintptr_t)((uint16_t)((struct o_10080d20_1 *)eax)->f_14));
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;

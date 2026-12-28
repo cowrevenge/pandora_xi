@@ -24,10 +24,13 @@ uintptr_t CTkMenuCtrlData_SetCursol_wrapper_b(struct o_10141400_0 *self, uint32_
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax = 0u;
+    /* o_10141400_0.f_8 carries an object pointer: keep it in a real pointer type,
+       never in a 32-bit word, and hand it on through the pointer-shaped slot */
+    unsigned char *const p_f8 = (unsigned char *)(uintptr_t)self->f_8;
     if (((int16_t)arg1) > ((int16_t)self->f_14))
     {
         eax = self->f_14;
-        (CTkMenuCtrlData_SetCursol(-12, 0x0u, self->f_8, 1u, 0u, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, 1u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        (CTkMenuCtrlData_SetCursol(-12, 0x0u, (uintptr_t)(uintptr_t)p_f8, 1u, 0u, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, 1u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
     }
     self->f_3c = (uint8_t)1u;
     return eax;

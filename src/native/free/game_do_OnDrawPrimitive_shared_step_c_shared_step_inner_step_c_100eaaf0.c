@@ -18,7 +18,7 @@ uint32_t game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c(uint32_t
 {
     XI_ENTER
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     switch (pnx_entry)
     {
         case 1:
@@ -41,7 +41,7 @@ E_100eaaf8:;
 L_100eab0e:;
 E_100eab0e:;
     *out_eax = arg1;
-    t2 = ((uint32_t)game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c_inner_step(-24, arg1, (uintptr_t)arg2, arg3, arg4, arg5, out_eax));
+    t2 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c_inner_step(-24, arg1, (uintptr_t)arg2, arg3, arg4, arg5, out_eax);
     return (t2 & 0xffffff00u) | 1u;
     return 0u;
 }

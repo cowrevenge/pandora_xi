@@ -25,10 +25,10 @@ void TargetMenu_do_SetItemWithStrings(struct o_10155370_0 *param_1, uint32_t par
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uintptr_t)((struct o_10155370_2 *)(*out_ecx));
     param_1->f_0 = (uintptr_t)c_103350ec;
-    param_1->f_4 = 0;
+    param_1->f_4 = (uintptr_t)0;
     *out_eax = (TargetMenuSubG_compute_indirect((struct o_101569a0_0 *)((struct o_10155370_2 *)(*out_ecx))), 0u);
     param_1->f_0 = (uintptr_t)c_10335168;
-    *out_eax = (TargetMenu_SetItemWithStrings(-40, 0x0u, 0u, (uintptr_t)in_esi, param_2, param_3, param_4, (uintptr_t)param_5, param_6, param_7, param_8, param_9, param_10, in_ebp, in_ebx, in_edi, (uintptr_t)in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, (uintptr_t)in_esi, param_2, (uintptr_t)param_5, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    *out_eax = (TargetMenu_SetItemWithStrings(-40, 0x0u, 0u, (uintptr_t)in_esi, (uintptr_t)param_2, (uintptr_t)param_3, (uintptr_t)param_4, (uintptr_t)param_5, param_6, (uintptr_t)param_7, (uintptr_t)param_8, (uintptr_t)param_9, param_10, in_ebp, in_ebx, (uintptr_t)in_edi, (uintptr_t)in_esi, (uintptr_t)in_of, (uintptr_t)in_pf, (uintptr_t)in_sf, (uintptr_t)in_zf, in_ebp, in_ebx, (uintptr_t)in_edi, (uintptr_t)in_esi, (uintptr_t)param_2, (uintptr_t)param_5, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     *out_eax = (uintptr_t)param_1;
     return;
 }

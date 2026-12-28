@@ -23,19 +23,21 @@ void YmMenuShape_Draw_wrapper(struct o_1011e230_0 *self, uint32_t arg1, uintptr_
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t edx = (uint32_t)(*out_edx);
+    uintptr_t edx = *out_edx;
     uintptr_t t1;
     uintptr_t t2;
-    if (((int32_t)arg1) >= ((int32_t)self->f_3c))
+    uintptr_t f_3c = (uintptr_t)self->f_3c;
+    uintptr_t f_20 = (uintptr_t)((uintptr_t *)self->f_20)[(int32_t)arg1];
+    if (((int32_t)arg1) >= ((int32_t)f_3c))
     {
         eax = arg1;
-        edx = self->f_3c;
+        edx = f_3c;
     }
     else
     {
         *out_eax = arg1;
-        *out_edx = (uint32_t)((int16_t)arg2);
-        t1 = (YmMenuShape_Draw(-24, 0x0u, self->f_20[(int32_t)arg1], (uint32_t)((int16_t)arg2), (uint32_t)((int16_t)arg3), 0x80808080u, 0u, 0u, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+        *out_edx = (uintptr_t)((int16_t)arg2);
+        t1 = (YmMenuShape_Draw(-24, 0x0u, f_20, (uint32_t)((int16_t)arg2), (uint32_t)((int16_t)arg3), 0x80808080u, 0u, 0u, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;

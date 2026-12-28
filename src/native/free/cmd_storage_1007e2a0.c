@@ -14,18 +14,20 @@
 extern uintptr_t item_bag_window_open(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define item_bag_window_open(sp, ...) (item_bag_window_open)(__VA_ARGS__)
 #endif
+
 void cmd_storage(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t pnx_callee_ebx = 0;
+    uintptr_t pnx_callee_ecx = 0;
+    uintptr_t pnx_callee_esi = 0;
+    uintptr_t window;
+
     *out_eax = g_10663768;
-    char cVar1;
-    cVar1 = item_bag_window_open(-20, 0x0u, 0u, (*out_eax), 2u, 0u, 0u, in_cf, in_df, g_10663768, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
-    if (cVar1 == '\0')
+    window = item_bag_window_open(-20, 0, 0, *out_eax, 2, 0, 0, in_cf, in_df, g_10663768, in_ebp, in_ebx, in_edi, *out_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+    if (window == 0)
     {
-        param_3 = -param_3;
+        param_3 = (uint32_t)(0u - param_3);
     }
     *out_eax = param_3;
     return;

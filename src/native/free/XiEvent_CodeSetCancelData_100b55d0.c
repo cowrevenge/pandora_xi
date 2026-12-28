@@ -19,6 +19,3 @@ L_100b55e8:;
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 1u));
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeSetCancelData(a0, a1) XiEvent_CodeSetCancelData((struct o_100afec0_0 *)(uintptr_t)(a0), (a1))

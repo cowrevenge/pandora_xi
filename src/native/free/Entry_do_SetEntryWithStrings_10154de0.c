@@ -13,10 +13,10 @@ void Entry_do_SetEntryWithStrings(struct o_10154de0_0 *param_1, uint32_t param_2
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uintptr_t)((struct o_10154dc0_2 *)(*out_ecx));
-    param_1->f_4 = 0;
+    ((uintptr_t *)param_1)[1] = (uintptr_t)0;
     *out_eax = (Entry_do_SetEntryWithStrings_shared_step((struct o_10154ab0_0 *)((struct o_10154dc0_2 *)(*out_ecx))), 0u);
-    param_1->f_0 = (uintptr_t)c_1033512c;
-    *out_eax = ((XI_AT(-32) TargetMenu_SetEntryWithStrings(0u, 0, in_esi, param_2, param_3, (uint32_t)param_4, (uintptr_t)param_5, param_6, param_7, param_8, in_ebp, in_ebx, in_edi, (uintptr_t)in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, (struct o_10154e30_1 *)in_ebx, in_edi, in_esi, param_2, (uintptr_t)param_5, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+    ((uintptr_t *)param_1)[0] = (uintptr_t)c_1033512c;
+    *out_eax = ((XI_AT(-32) TargetMenu_SetEntryWithStrings(0u, 0, in_esi, param_2, param_3, (uintptr_t)param_4, (uintptr_t)param_5, param_6, param_7, param_8, in_ebp, in_ebx, in_edi, (uintptr_t)in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, (struct o_10154e30_1 *)in_ebx, in_edi, in_esi, param_2, (uintptr_t)param_5, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
     *out_eax = (uintptr_t)param_1;
     return;
 }

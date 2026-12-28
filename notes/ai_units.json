@@ -195,6 +195,16 @@
   "ts": "2026-12-26T15:10:33",
   "was": "fault"
  },
+ "1002c800": {
+  "attempt": 2,
+  "file": "src/native/free/ListUtil_PopHead_1002c800.c",
+  "hsha": "1acac5f01db90599dd258ba2fcc21941b0ad8701",
+  "inc": {},
+  "model": "flash",
+  "sha": "e3c67b64cce936f34dee5c20a8bd15cf45f0ecca",
+  "ts": "2026-12-28T19:38:40",
+  "was": "eax"
+ },
  "10030b50": {
   "attempt": 1,
   "file": "src/native/free/KzOSM_GetNbDispListHd_10030b50.c",
@@ -502,6 +512,26 @@
   "ts": "2026-12-26T16:11:28",
   "was": "fault"
  },
+ "10085450": {
+  "attempt": 2,
+  "file": "src/native/free/XiActor_SetCastMagicID_10085450.c",
+  "hsha": "3163f8645a290a2187302bd504882ce16fdcbae6",
+  "inc": {},
+  "model": "flash",
+  "sha": "db2093525530f289680664cdbcfc376c486219c8",
+  "ts": "2026-12-28T19:35:43",
+  "was": "eax"
+ },
+ "10085a80": {
+  "attempt": 2,
+  "file": "src/native/XiActor/XiActor_XiActor_store_members_10085a80.c",
+  "hsha": "8337005b34b7f93fce576a5b5ac87b888ec22184",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "63b93971278a1c96c12aedfecc992a88e5e508b4",
+  "ts": "2026-12-28T19:44:02",
+  "was": "eax"
+ },
  "10087690": {
   "attempt": 2,
   "file": "src/native/free/AtelIdle_wraps_GetMaskedFlagByte_b_10087690.c",
@@ -722,6 +752,16 @@
   "ts": "2026-12-26T16:58:06",
   "was": "edx"
  },
+ "100a3500": {
+  "attempt": 2,
+  "file": "src/native/free/YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step_100a3500.c",
+  "hsha": "5390a230e92ad637330a6479d260d9ad036b3f85",
+  "inc": {},
+  "model": "flash",
+  "sha": "9120e9be0c740b41e62788870de929659384788e",
+  "ts": "2026-12-28T19:38:40",
+  "was": "eax"
+ },
  "100a3600": {
   "attempt": 2,
   "file": "src/native/free/CTkChat_OnInitialUpdatePrimitive_test_member_helper_100a3600.c",
@@ -796,6 +836,16 @@
   "sha": "4616fd461aab6233deb5121d9e99c8e06c78b97b",
   "ts": "2026-12-26T17:13:22",
   "was": "edx"
+ },
+ "100aa8b0": {
+  "attempt": 2,
+  "file": "src/native/free/CXiControlActor_IsControlLock_Set_100aa8b0.c",
+  "hsha": "232f3477b8f5ad2880a7e8a26ee483af304ec931",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "72644bb3b048e0dfe9277074e0bdf1793c2d7bba",
+  "ts": "2026-12-28T19:45:57",
+  "was": "eax"
  },
  "100ae9e0": {
   "attempt": 1,
@@ -885,6 +935,16 @@
   "model": "flash",
   "sha": "a35f45a3818be954e0cc7668db0a96c57d03790e",
   "ts": "2026-12-26T13:00:05",
+  "was": "eax"
+ },
+ "100d5460": {
+  "attempt": 2,
+  "file": "src/native/free/CXiSkeletonActor_IsDirectionLock_Set_100d5460.c",
+  "hsha": "41325e78233e642a0137837b09f78ad5cc8b2c9c",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "f8a18e1abcb8e61a1998d8f647c7999955c622a4",
+  "ts": "2026-12-28T19:45:48",
   "was": "eax"
  },
  "100db140": {
@@ -1200,6 +1260,16 @@
   "ts": "2026-12-26T13:46:48",
   "was": "edx"
  },
+ "101187f0": {
+  "attempt": 2,
+  "file": "src/native/free/CTkMenuCtrlData_ReqWindowClose_101187f0.c",
+  "hsha": "44234820783c3e3975dd2aaa9017fce3b32b5b4c",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "3623e2d03e9be19401d95f879f684c02b0e45617",
+  "ts": "2026-12-28T19:38:37",
+  "was": "eax"
+ },
  "10118bc0": {
   "attempt": 1,
   "file": "src/native/free/CTkMenuCtrlData_GetButtonStatus_10118bc0.c",
@@ -1481,6 +1551,26 @@
   "ts": "2026-12-26T16:00:23",
   "was": "eax"
  },
+ "10140370": {
+  "attempt": 2,
+  "file": "src/native/OnKeyDown/OnKeyDown_fn_10140370_10140370.c",
+  "hsha": "0f75d8894e60dc2d04f08455ca7c97d331b353eb",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "44c05c7b34c2c81f5394196e599dbc2afb4624ee",
+  "ts": "2026-12-28T19:45:06",
+  "was": "eax"
+ },
+ "101419d0": {
+  "attempt": 2,
+  "file": "src/native/free/AbilitySortMenuSubH_OnKeyDown_101419d0.c",
+  "hsha": "d81c26077674385be00cb96ec9c15f27b2a3944b",
+  "inc": {},
+  "model": "flash",
+  "sha": "ec5e1a24b5c263540bc90ada24a5496dc5744514",
+  "ts": "2026-12-28T19:50:14",
+  "was": "eax"
+ },
  "10141c20": {
   "attempt": 1,
   "file": "src/native/menu_mp/menu_mp_fn_10141c20_10141c20.c",
@@ -1488,6 +1578,16 @@
   "model": "qwen4",
   "sha": "7f83341a9773694361f1bd1a4627f8d1a6223c96",
   "ts": "2026-12-26T12:54:14",
+  "was": "eax"
+ },
+ "10145210": {
+  "attempt": 2,
+  "file": "src/native/CTkMyRoom/CTkMyRoom_CTkMyRoom_OnActive_10145210.c",
+  "hsha": "81312bd45b2b01e976bc21271aa69155b33a5a92",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "b2495268f626fd1f4dfc58b4acd609f09d72d348",
+  "ts": "2026-12-28T19:45:17",
   "was": "eax"
  },
  "10146150": {
@@ -1509,6 +1609,46 @@
   "model": "qwen4",
   "sha": "fd039241753f124143275d91ce496217fd07632a",
   "ts": "2026-12-26T16:41:35",
+  "was": "eax"
+ },
+ "1014cd70": {
+  "attempt": 2,
+  "file": "src/native/free/CTkPost_OnActive_1014cd70.c",
+  "hsha": "2aa0b21a7ec319cb987428409c228edbca35027a",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "d51af5b1b08b0d0e8ffdeae786064f5f60e7cb55",
+  "ts": "2026-12-28T19:44:56",
+  "was": "eax"
+ },
+ "1014de90": {
+  "attempt": 2,
+  "file": "src/native/menu_query/menu_query_fn_1014de90_1014de90.c",
+  "hsha": "02c6badc27de4b23572b105faa992d996919355e",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "c7664c844e8a634314f9dbb964fe68a5b6bbe080",
+  "ts": "2026-12-28T19:45:08",
+  "was": "eax"
+ },
+ "1014e650": {
+  "attempt": 2,
+  "file": "src/native/free/CTkMenuMng_global_state_small_1014e650.c",
+  "hsha": "096447b1306b77691ad938f556d9f1002defc08e",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "2418f6d3091e7be937421e951b8ff004ed4ddf1f",
+  "ts": "2026-12-28T19:45:24",
+  "was": "eax"
+ },
+ "1014e770": {
+  "attempt": 2,
+  "file": "src/native/CTkSocial/CTkSocial_CTkSocial_OnActive_1014e770.c",
+  "hsha": "6fec3387cbfb8e2ac86027a68af5bece013ac154",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "a6aa2849d9f21c5d005bf074c386102716650bc3",
+  "ts": "2026-12-28T19:45:19",
   "was": "eax"
  },
  "10152b40": {
@@ -2145,6 +2285,16 @@
   "ts": "2026-12-26T23:38:41",
   "was": "memory"
  },
+ "101fa6f0": {
+  "attempt": 2,
+  "file": "src/native/free/map_global_state_routine_101fa6f0.c",
+  "hsha": "b12ffe8c439401e251f5f2ab4380b9418a7ee73a",
+  "inc": {},
+  "model": "flash",
+  "sha": "bc475eb47851c9c6f3630a226902fcf45f9e9a1d",
+  "ts": "2026-12-28T19:49:07",
+  "was": "eax"
+ },
  "101fad00": {
   "attempt": 1,
   "file": "src/native/YkWndMapMain/YkWndMapMain_fn_101fad00_101fad00.c",
@@ -2379,6 +2529,16 @@
   "sha": "9ec393b8660d6040e6a981665a20035cd16916f0",
   "ts": "2026-12-26T14:30:39",
   "was": "eax"
+ },
+ "1022df70": {
+  "attempt": 2,
+  "file": "src/native/free/MenuPanelsSubC_OnDrawPrimitive_shared_step_1022df70.c",
+  "hsha": "616840739c0030c9f6b3ac25257f0e4259154eae",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "30c1418a8c50b473333f5f40936d4964a6e00557",
+  "ts": "2026-12-28T19:42:27",
+  "was": "fault"
  },
  "10230db0": {
   "attempt": 1,
@@ -2631,6 +2791,16 @@
   "ts": "2026-12-27T19:00:53",
   "was": "call args"
  },
+ "1026f860": {
+  "attempt": 2,
+  "file": "src/native/free/Mdl_global_state_small_j_1026f860.c",
+  "hsha": "566167a3d98a32661edc80ef7cd4d061eb7638cc",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "d30ef86254663e359bab00869c8871a5c76362ca",
+  "ts": "2026-12-28T19:47:24",
+  "was": "eax"
+ },
  "102746e0": {
   "attempt": 1,
   "file": "src/native/free/SqVec_Length_102746e0.c",
@@ -2860,6 +3030,16 @@
   "ts": "2026-12-27T19:45:46",
   "was": "eax"
  },
+ "102e60ef": {
+  "attempt": 2,
+  "file": "src/native/free/CD3DXCodecDXT_QuantizeColorKey_102e60ef.c",
+  "hsha": "6de75b0d84eec3d1b1415f0147134bc1494fadef",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "9befba1f1ab2fa8fe4c7838a67c813662a7a0f97",
+  "ts": "2026-12-28T19:48:29",
+  "was": "eax"
+ },
  "102e8dc0": {
   "attempt": 1,
   "file": "src/native/free/CD3DXRenderToEnvMap_BeginParabolic_102e8dc0.c",
@@ -2917,23 +3097,23 @@
   "was": "memory"
  },
  "10320a2a": {
-  "attempt": 1,
+  "attempt": 2,
   "file": "src/native/free/free_CxxSetUnhandledExceptionFilter_10320a2a_10320a2a.c",
   "hsha": "5c074277fb2eeb174950d7cda8d35b424b52656c",
   "inc": {},
   "model": "flash",
   "sha": "f014231c58430bec1607c65778a0498c2c315b91",
-  "ts": "2026-12-27T19:37:56",
+  "ts": "2026-12-28T19:47:59",
   "was": "eax"
  },
  "10324cbe": {
-  "attempt": 1,
+  "attempt": 2,
   "file": "src/native/free/free_ValidateExecute_10324cbe_10324cbe.c",
   "hsha": "3bd967653a946d5fed538a9cf7af99532f6cba07",
   "inc": {},
   "model": "flash",
-  "sha": "2ece4e284308cbdecba770099ab60f8ae0190aae",
-  "ts": "2026-12-27T19:20:11",
+  "sha": "e9d6da4839d1bdff0f6fa51e6b51f981a6f96592",
+  "ts": "2026-12-28T19:38:41",
   "was": "eax"
  },
  "10327cf8": {

@@ -37,7 +37,7 @@ uint32_t occlusion_query_entry(struct o_10003710_t3 *self, uintptr_t arg4, uintp
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
-    uint32_t pnx_callee_top = 0u;
+    uintptr_t pnx_callee_top = 0u;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -54,7 +54,7 @@ uint32_t occlusion_query_entry(struct o_10003710_t3 *self, uintptr_t arg4, uintp
     t4 = (uintptr_t)(*out_edx);
     (KO_MapLocation_fn_1000bb20(), 0u);
     *out_edx = (uintptr_t)arg1;
-    t5 = Occlusion_QueryScreenRectImpl(-40, (uintptr_t)self, (uintptr_t)arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, (*out_edx), 0u, (uintptr_t)arg1, arg2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t5 = Occlusion_QueryScreenRectImpl(-40, (uintptr_t)self, (uintptr_t)arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, (*out_edx), 0u, (uintptr_t)arg1, arg2, &pnx_callee_st, (unsigned *)&pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t6 = (uintptr_t)(*out_edx);
     *out_edx = t6;
     (KO_MapLocation_fn_1000bb10(), 0u);

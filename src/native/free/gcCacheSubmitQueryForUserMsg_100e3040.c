@@ -6,12 +6,12 @@
 #ifdef XI_JUDGE32
 #include "gcCacheSubmitQueryForUserMsg_inner_step_100e2fd0.h"
 #ifdef XI_STACK
-#define gcCacheSubmitQueryForUserMsg_inner_step(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11) ((uintptr_t)(uint32_t)(gcCacheSubmitQueryForUserMsg_inner_step)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11)))
+#define gcCacheSubmitQueryForUserMsg_inner_step(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11) ((uintptr_t)(gcCacheSubmitQueryForUserMsg_inner_step)((a0), (uintptr_t)(a1), (uintptr_t)(a2), (uintptr_t)(a3), (uintptr_t)(a4), (uintptr_t)(a5), (uintptr_t)(a6), (uintptr_t)(a7), (uintptr_t)(a8), (uintptr_t)(a9), (uintptr_t)(xi_my + (sp)), (uintptr_t *)(a11)))
 #else
-#define gcCacheSubmitQueryForUserMsg_inner_step(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11) ((uintptr_t)(uint32_t)(gcCacheSubmitQueryForUserMsg_inner_step)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11)))
+#define gcCacheSubmitQueryForUserMsg_inner_step(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11) ((uintptr_t)(gcCacheSubmitQueryForUserMsg_inner_step)((a0), (uintptr_t)(a1), (uintptr_t)(a2), (uintptr_t)(a3), (uintptr_t)(a4), (uintptr_t)(a5), (uintptr_t)(a6), (uintptr_t)(a7), (uintptr_t)(a8), (uintptr_t)(a9), (uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uintptr_t *)(a11)))
 #endif
 #else
-extern uintptr_t gcCacheSubmitQueryForUserMsg_inner_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t gcCacheSubmitQueryForUserMsg_inner_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define gcCacheSubmitQueryForUserMsg_inner_step(sp, ...) (gcCacheSubmitQueryForUserMsg_inner_step)(__VA_ARGS__)
 #endif
 void gcCacheSubmitQueryForUserMsg(struct o_100e2990_0 *param_1, struct o_1006d9c0_10 *param_2, uint32_t param_3, uintptr_t param_4, uintptr_t param_5, uintptr_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)

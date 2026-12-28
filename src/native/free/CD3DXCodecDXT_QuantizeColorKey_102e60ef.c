@@ -41,7 +41,7 @@ L_102e6117:;
     d8 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)self->f_106c) * ((double)self->f_28)) + ((double)g_10329a08)));
     d9 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)xi_fist32(pnx_fcw, d8)))) * ((double)self->f_1070));
     self->f_28 = (float)((float)d9);
-    return eax;
+    return (uintptr_t)self;
 L_102e6111:;
     x0 = (double)g_1033678c;
     goto L_102e6117;

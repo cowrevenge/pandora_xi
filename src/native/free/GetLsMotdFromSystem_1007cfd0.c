@@ -22,8 +22,8 @@ void GetLsMotdFromSystem(uintptr_t param_1, uintptr_t param_2, uint32_t param_3,
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_2;
     *out_ecx = param_1;
-    uint32_t iVar1;
-    iVar1 = ((uint32_t)send_0x0E7_reqlogout(-20, 0x0u, param_1, param_2, param_2, in_edi, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    uintptr_t iVar1;
+    iVar1 = send_0x0E7_reqlogout(-20, 0x0u, param_1, param_2, param_2, in_edi, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     if ((iVar1 < 1) && (iVar1 != 0))
     {
         param_3 = -param_3;

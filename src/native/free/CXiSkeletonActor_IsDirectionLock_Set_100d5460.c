@@ -12,7 +12,7 @@ uint32_t CXiSkeletonActor_IsDirectionLock_Set(struct o_100d5460_0 *self, uint32_
     }
     t1 = self->f_838 + 1u;
     self->f_838 = t1;
-    return eax;
+    return t1;
 L_100d5478:;
     if (((uint8_t)arg1) != 0u)
     {

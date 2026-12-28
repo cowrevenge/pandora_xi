@@ -42,7 +42,7 @@ void XiZone_XiZone_GetAmbient(void *self, uintptr_t *arg1, uint32_t arg2, uintpt
             eax = self;
         }
     }
-    (XiZone_fn_10188e00(-16, 0x0u, (uintptr_t)eax, (uintptr_t)arg1, arg2, in_fswx, in_esi, (uintptr_t)arg1, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    XiZone_fn_10188e00(-16, 0x0u, (uintptr_t)eax, (uintptr_t)arg1, arg2, in_fswx, in_esi, (uintptr_t)arg1, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     return;
 }
 

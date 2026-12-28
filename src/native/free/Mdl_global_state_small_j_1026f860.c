@@ -33,7 +33,7 @@ uintptr_t Mdl_global_state_small_j(uint32_t *arg1, uintptr_t *out_edx)
         *arg1 = edx;
     }
     *out_edx = edx;
-    return eax;
+    return (uintptr_t)arg1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

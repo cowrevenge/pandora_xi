@@ -24,7 +24,7 @@ void gcCacheSubmitQueryByAuctionItem(uintptr_t param_1, uintptr_t param_2, uint3
     *out_eax = param_5;
     *out_ecx = param_4;
     *out_edx = param_3;
-    *out_eax = ((uint32_t)gcCacheSubmitQueryByAuctionItem2(-28, param_1, param_2, param_3, param_4, param_5, 0x14, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi));
+    *out_eax = gcCacheSubmitQueryByAuctionItem2(-28, param_1, param_2, param_3, param_4, param_5, 0x14, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     return;
 }
 

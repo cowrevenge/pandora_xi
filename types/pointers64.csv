@@ -136,8 +136,6 @@ field,o_10137580_0,f_14c,?,1,passed on or copied as one
 field,o_10139350_0,f_8,?,1,passed on or copied as one
 field,o_1013f5e0_1,f_8,?,1,passed on or copied as one
 field,o_101409c0_0,f_8,?,1,passed on or copied as one
-field,o_10141400_0,f_8,?,1,passed on or copied as one
-field,o_10141430_0,f_8,?,1,passed on or copied as one
 field,o_10144070_0,f_8,?,1,passed on or copied as one
 field,o_10148b50_0,f_8,?,1,passed on or copied as one
 field,o_101498f0_0,f_8,?,1,passed on or copied as one
@@ -185,7 +183,6 @@ field,o_101a1360_0,f_90,?,1,passed on or copied as one
 field,o_101a1390_0,f_90,?,1,passed on or copied as one
 field,o_101a3300_0,f_4,?,1,passed on or copied as one
 field,o_101a3930_0,f_8,?,1,passed on or copied as one
-field,o_101a3d90_0,f_8,?,1,passed on or copied as one
 field,o_101a43b0_0,f_8,?,1,passed on or copied as one
 field,o_101a47e0_0,f_8,?,1,passed on or copied as one
 field,o_101a5f10_0,f_8,?,1,passed on or copied as one
@@ -6593,7 +6590,6 @@ parameter,10062fb0 ActorColorDriveTaskSubB_vector_deleting_dtor,in_ebp,uint32_t,
 parameter,10062fb0 ActorColorDriveTaskSubB_vector_deleting_dtor,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10062fc0 ActorColorDriveTaskSubE_vector_deleting_dtor,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10063000 ActorColorDriveTaskSubC_vector_deleting_dtor,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10063010 OnDeleteCasterSubD_vector_deleting_dtor,in_fswx,uint32_t,1,passed on or copied as one
 parameter,10063030 ActorColorDriveTaskSubD_vector_deleting_dtor,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10063080 OnDeleteCasterSubB_vector_deleting_dtor,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10063110 OnMoveSubA_vector_deleting_dtor,pnx_sp0_src,uint32_t,1,used as an address
@@ -9559,9 +9555,6 @@ parameter,100e2c30 gcCacheSubmitQueryForAuctionHist2,arg6,uint32_t,1,passed on o
 parameter,100e2c30 gcCacheSubmitQueryForAuctionHist2,in_df,uint32_t,1,passed on or copied as one
 parameter,100e2c30 gcCacheSubmitQueryForAuctionHist2,in_ebx,uint32_t,1,passed on or copied as one
 parameter,100e2c30 gcCacheSubmitQueryForAuctionHist2,pnx_sp0_src,uint32_t,1,used as an address
-parameter,100e2cd0 gcCacheSubmitQueryForAuctionHist2_wrapper,param_1,uintptr_t,1,passed on or copied as one
-parameter,100e2cd0 gcCacheSubmitQueryForAuctionHist2_wrapper,param_2,uintptr_t,1,passed on or copied as one
-parameter,100e2cd0 gcCacheSubmitQueryForAuctionHist2_wrapper,param_5,uint32_t,1,passed on or copied as one
 parameter,100e2d00 gcCacheSubmitQueryByString2,arg1,uint32_t,1,passed on or copied as one
 parameter,100e2d00 gcCacheSubmitQueryByString2,arg2,uint32_t,1,passed on or copied as one
 parameter,100e2d00 gcCacheSubmitQueryByString2,arg3,uint32_t,1,passed on or copied as one

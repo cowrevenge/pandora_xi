@@ -60,7 +60,7 @@ L_101fa6fd:;
         edx = t10;
     }
     *out_edx = edx;
-    return (uintptr_t)((uint32_t *)eax);
+    return (uintptr_t)arg1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

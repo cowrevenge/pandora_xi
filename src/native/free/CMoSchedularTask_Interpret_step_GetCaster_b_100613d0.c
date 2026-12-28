@@ -30,9 +30,9 @@ uintptr_t CMoSchedularTask_Interpret_step_GetCaster_b(uint32_t pnx_entry, struct
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #else
-    uint32_t l_c;
+    uintptr_t l_c;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax = (*out_eax);
@@ -46,21 +46,21 @@ uintptr_t CMoSchedularTask_Interpret_step_GetCaster_b(uint32_t pnx_entry, struct
             eax = (*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_c;
+            in_esi = (uint32_t)l_c;
             *out_esi = l_c;
             goto E_100613ec;
         case 2:
             eax = (*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_c;
+            in_esi = (uint32_t)l_c;
             *out_esi = l_c;
             goto E_10061421;
         case 3:
             eax = (*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_c;
+            in_esi = (uint32_t)l_c;
             *out_esi = l_c;
             goto E_10061428;
         default:

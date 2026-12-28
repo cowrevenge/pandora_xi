@@ -22,9 +22,8 @@ void env_cubemap_spec_get(uint32_t param_1, uintptr_t param_2, uintptr_t in_ebx,
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_2;
-    *out_ecx = param_1;
     *out_ecx = (uintptr_t)(&g_1047bb90);
-    (TextureHolder_BindTinted(-12, 0x0u, 0u, (*out_ecx), param_1, param_2, in_ebx, in_edi, in_esi, in_edi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    (TextureHolder_BindTinted(-12, 0x0u, 0u, (*out_ecx), (uintptr_t)param_1, param_2, in_ebx, in_edi, in_esi, in_edi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     return;
 }
 

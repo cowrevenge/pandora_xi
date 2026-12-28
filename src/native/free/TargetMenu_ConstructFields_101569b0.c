@@ -13,7 +13,7 @@ void TargetMenu_ConstructFields(struct o_101569a0_0 *param_1, struct o_101569b0_
 {
     *out_eax = param_9;
     *out_edx = param_7;
-    *out_esi = (uint32_t)(*out_ecx);
+    *out_esi = *out_ecx;
     param_1->f_0 = (uintptr_t)c_103351d8;
     (IsPlayerDead((uintptr_t)param_2, param_3, param_4, param_5, (uintptr_t)param_6, param_7, param_8, param_4, out_edx), 0u);
     *out_eax = (uintptr_t)param_1;

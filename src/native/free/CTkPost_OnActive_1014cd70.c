@@ -18,6 +18,7 @@ uintptr_t CTkPost_OnActive(uint32_t arg1)
     }
     t1 = g_1057876c;
     ((struct o_1007a600_v18 *)t1)->f_74 = (uint8_t)(((struct o_1007a600_v18 *)t1)->f_74 | 1u);
+    eax = t1;
     return (uint32_t)eax;
 L_1014cd8d:;
     t2 = g_1057876c;

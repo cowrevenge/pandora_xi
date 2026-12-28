@@ -11,7 +11,7 @@ void YmCombineWeather_FindKind5A(uint32_t in_eax, uint32_t in_ebx, uint32_t in_e
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    ((XI_AT(-20) Resource_FindInChainByKind(0u, 0, (uint32_t)(*out_ecx), 5u, 0u, 270052064u, 0u, in_ebx, in_edi, in_esi, (struct o_10072540_10 *)in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
+    ((XI_AT(-20) Resource_FindInChainByKind(0u, 0, (uintptr_t)(*out_ecx), 5u, 0u, 270052064u, 0u, in_ebx, in_edi, in_esi, (struct o_10072540_10 *)in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
     return;
 }
 

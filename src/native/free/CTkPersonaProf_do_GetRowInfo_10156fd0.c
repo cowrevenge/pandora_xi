@@ -37,17 +37,17 @@ uint32_t CTkPersonaProf_do_GetRowInfo(struct o_10156fd0_0 *self, struct o_10156f
 #define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_1c;
     uintptr_t l_18;
     uintptr_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
+    uintptr_t l_10;
+    uintptr_t l_c;
+    uintptr_t l_8;
     uintptr_t l_4;
 #endif
     uintptr_t t1;
@@ -61,9 +61,9 @@ uint32_t CTkPersonaProf_do_GetRowInfo(struct o_10156fd0_0 *self, struct o_10156f
     uintptr_t t8;
     uintptr_t t9;
     l_4 = (uintptr_t)self;
-    l_8 = in_ebx;
-    l_c = in_esi;
-    l_10 = in_edi;
+    l_8 = (uintptr_t)in_ebx;
+    l_c = (uintptr_t)in_esi;
+    l_10 = (uintptr_t)in_edi;
     t1 = self->f_86c;
     l_14 = t1;
     *out_eax = t1;
@@ -97,9 +97,9 @@ uint32_t CTkPersonaProf_do_GetRowInfo(struct o_10156fd0_0 *self, struct o_10156f
     t10 = (*out_edx);
     l_14 = (uintptr_t)t2;
     *out_eax = (XI_AT(-16) operator_delete((uintptr_t)t2, out_eax, out_ecx));
-    *out_ebx = in_ebx;
-    *out_esi = in_esi;
-    *out_edi = in_edi;
+    *out_ebx = (uintptr_t)in_ebx;
+    *out_esi = (uintptr_t)in_esi;
+    *out_edi = (uintptr_t)in_edi;
     return 1u;
     return 0u;
 }

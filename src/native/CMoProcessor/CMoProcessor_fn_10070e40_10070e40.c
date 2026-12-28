@@ -22,7 +22,7 @@ void CMoProcessor_fn_10070e40(uint32_t param_1, uint32_t param_2, uint32_t param
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
-    uint32_t pnx_callee_top = 0u;
+    unsigned pnx_callee_top = 0u;
     /* the live object pointer stays a pointer, never a 32-bit word */
     struct o_10070020_17 *pnx_obj = (struct o_10070020_17 *)(*out_ecx);
     *out_eax = param_7;

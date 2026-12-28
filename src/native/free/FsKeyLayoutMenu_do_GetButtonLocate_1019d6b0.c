@@ -36,11 +36,11 @@ void FsKeyLayoutMenu_do_GetButtonLocate(struct o_1019d6b0_0 *self, uintptr_t in_
 #else
     uintptr_t l_30;
     uintptr_t l_2c;
-    uint32_t l_28;
-    uint32_t l_24;
-    uint32_t l_20;
-    uint32_t l_1c;
-    uint32_t l_18;
+    uintptr_t l_28;
+    uintptr_t l_24;
+    uintptr_t l_20;
+    uintptr_t l_1c;
+    uintptr_t l_18;
     uintptr_t l_14;
     uintptr_t l_10;
     uintptr_t l_c;

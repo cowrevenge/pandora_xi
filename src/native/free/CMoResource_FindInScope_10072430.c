@@ -4,12 +4,18 @@
 
 void CMoResource_FindInScope(struct o_10042660_0 *param_1, uintptr_t param_2, uint32_t param_3, uintptr_t param_4)
 {
-    int32_t iVar1;
-    uint32_t uVar2;
+    int iVar1;
+    uintptr_t uVar2;
+    struct o_10072430_v2 *node;
+    uintptr_t next;
+    uintptr_t f20;
+    uintptr_t f14;
+
     iVar1 = ((((struct o_10072430_1 *)param_2)->f_24 & 0x7f) != 1) - 1;
     do
     {
-        uVar2 = ((struct o_10072430_v2 *)param_2)->f_24 & 0x7f;
+        node = (struct o_10072430_v2 *)param_2;
+        uVar2 = (uintptr_t)node->f_24 & 0x7f;
         if (uVar2 == 1)
         {
             iVar1 = iVar1 + 1;
@@ -18,12 +24,14 @@ void CMoResource_FindInScope(struct o_10042660_0 *param_1, uintptr_t param_2, ui
         {
             break;
         }
+        f20 = (uintptr_t)node->f_20;
         if (param_3 == 0)
         {
-            if ((uintptr_t)((struct o_10072430_v2 *)param_2)->f_20 == param_4)
+            if (f20 == param_4)
             {
             L_1007246a:;
-                param_1->a_0[0].f_0 = ((struct o_10072430_v2 *)param_2)->f_14;
+                f14 = (uintptr_t)node->f_14;
+                param_1->a_0[0].f_0 = (__typeof__(param_1->a_0[0].f_0))f14;
                 return;
             }
         }
@@ -35,20 +43,22 @@ void CMoResource_FindInScope(struct o_10042660_0 *param_1, uintptr_t param_2, ui
                 {
                     goto L_1007246a;
                 }
-                if ((uintptr_t)((struct o_10072430_v2 *)param_2)->f_20 == param_4)
+                if (f20 == param_4)
                 {
-                    param_1->a_0[0].f_0 = ((struct o_10072430_v2 *)param_2)->f_14;
+                    f14 = (uintptr_t)node->f_14;
+                    param_1->a_0[0].f_0 = (__typeof__(param_1->a_0[0].f_0))f14;
                     return;
                 }
             }
         }
-        if (((struct o_10072430_v2 *)param_2)->f_8 == 0)
+        next = (uintptr_t)node->f_8;
+        if (next == 0)
         {
             param_2 = 0;
         }
         else
         {
-            param_2 = (uintptr_t)((struct o_10072430_v2 *)param_2)->f_8;
+            param_2 = next;
         }
     }
     while (param_2 != 0);

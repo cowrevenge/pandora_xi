@@ -22,35 +22,34 @@ uintptr_t GeneratorClone_EvaluateWithMode4(struct o_1004e4e0_0 *self, uintptr_t 
     uintptr_t pnx_callee_esi = 0u;
     double d2;
     double d4;
-    uintptr_t eax = 0u;
+    struct o_1003de80_v35 *curve;
     uintptr_t t1;
     uintptr_t t3;
     if (self->f_0 == 0)
     {
         goto L_1004e525;
     }
-    eax = (uintptr_t)self->f_0;
+    curve = (struct o_1003de80_v35 *)(uintptr_t)self->f_0;
     if ((self->f_4 & 0xfu) == 0u)
     {
-        eax = (uintptr_t)(*((struct o_1003de80_v35 **)eax));
+        curve = *(struct o_1003de80_v35 **)curve;
         goto L_1004e50b;
     }
-    eax = (uintptr_t)(*((struct o_1003de80_v35 **)eax));
+    curve = *(struct o_1003de80_v35 **)curve;
     t1 = (uintptr_t)self->f_8;
-    ElemCurve_EvaluateEaseIn(0u, (struct o_100546f0_1 *)((struct o_1003de80_v35 *)eax), arg1, t1, (struct o_100546f0_1 *)((struct o_1003de80_v35 *)eax), (struct o_10054500_10 *)in_esi, in_fswx, arg1, pnx_st, pnx_top, 0u, &pnx_callee_edx, &pnx_callee_esi);
+    ElemCurve_EvaluateEaseIn(0u, (struct o_100546f0_1 *)curve, arg1, t1, (struct o_100546f0_1 *)curve, (struct o_10054500_10 *)in_esi, in_fswx, arg1, pnx_st, pnx_top, 0u, &pnx_callee_edx, &pnx_callee_esi);
     d2 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d2);
-    return (uintptr_t)((struct o_1003de80_v35 *)eax);
+    return (uintptr_t)curve;
 L_1004e50b:;
     t3 = (uintptr_t)self->f_8;
-    (ElemCurve_EvaluateWithFlag34(-16, (uintptr_t)((struct o_1003de80_v35 *)eax), arg1, t3, 0u, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
+    (ElemCurve_EvaluateWithFlag34(-16, (uintptr_t)curve, arg1, t3, 0u, pnx_st, pnx_top, 0u, &pnx_callee_edx), 0u);
     d4 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, d4);
-    return (uintptr_t)((struct o_1003de80_v35 *)eax);
+    return (uintptr_t)curve;
 L_1004e525:;
     xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
-    return eax;
-    return eax;
+    return 0u;
 }
 
 #undef ElemCurve_EvaluateWithFlag34

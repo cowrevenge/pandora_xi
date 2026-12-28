@@ -53,7 +53,7 @@ uintptr_t ZoneMap_SaveState(struct o_10187600_0 *param_1, uintptr_t in_eax, uint
         param_1->f_1a8 = param_1->f_70;
         return in_eax;
     }
-    return (ZoneMap_UpdateOrbit(-8, 0x0u, 0u, (uint32_t)(*out_ecx), *(uint32_t *)&g_1065cb18, in_ebx, in_edi, in_esi, in_fswx, in_ebx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    return (ZoneMap_UpdateOrbit(-8, 0x0u, 0u, *out_ecx, (uintptr_t)g_1065cb18, in_ebx, in_edi, in_esi, in_fswx, in_ebx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
 }
 
 #undef ZoneMap_UpdateOrbit

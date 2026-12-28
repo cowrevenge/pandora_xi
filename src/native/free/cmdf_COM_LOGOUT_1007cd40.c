@@ -14,16 +14,23 @@
 extern uintptr_t send_0x0E7_reqlogout(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define send_0x0E7_reqlogout(sp, ...) (send_0x0E7_reqlogout)(__VA_ARGS__)
 #endif
+
 void cmdf_COM_LOGOUT(uint32_t param_1, uint32_t param_2, uintptr_t param_3, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+
     *out_eax = param_3;
     *out_ecx = param_2;
     *out_edx = param_1;
-    *out_eax = ((uintptr_t)send_0x0E7_reqlogout(-20, 0x0u, (*out_edx), (*out_ecx), param_3, in_edi, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+
+    *out_eax = send_0x0E7_reqlogout(-20, 0x0u, *out_edx, *out_ecx, param_3,
+                                    (uintptr_t)in_edi, *out_edx,
+                                    (uintptr_t)in_esi, (uintptr_t)in_esi,
+                                    out_eax, &pnx_callee_ecx, &pnx_callee_edi,
+                                    out_edx, &pnx_callee_esi);
     return;
 }
 

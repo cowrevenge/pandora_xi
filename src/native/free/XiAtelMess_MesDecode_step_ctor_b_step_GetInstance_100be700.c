@@ -4,17 +4,22 @@
 #include "CTkSocial_fn_10153ff0_10153ff0.h"
 #include "TargetMenu_IndexOf_wrapper_10154a40.h"
 
+struct xi_f8_64 {
+    uintptr_t f_0;
+    uintptr_t f_8;
+};
+
 uint32_t XiAtelMess_MesDecode_step_ctor_b_step_GetInstance(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg1, uintptr_t arg2, uintptr_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    uintptr_t l_c;
+    uintptr_t l_8;
+    uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
@@ -25,7 +30,7 @@ uint32_t XiAtelMess_MesDecode_step_ctor_b_step_GetInstance(uint32_t pnx_entry, u
     switch (pnx_entry)
     {
         case 1:
-            in_edi = l_c;
+            in_edi = (uint32_t)l_c;
             in_esi = l_8;
             in_ebx = l_4;
             *out_ebx = l_4;
@@ -35,7 +40,7 @@ uint32_t XiAtelMess_MesDecode_step_ctor_b_step_GetInstance(uint32_t pnx_entry, u
         case 2:
             self = (*out_ecx);
             in_edx = (uint32_t)(*out_edx);
-            in_edi = l_c;
+            in_edi = (uint32_t)l_c;
             in_esi = l_8;
             in_ebx = l_4;
             *out_ebx = l_4;
@@ -44,7 +49,7 @@ uint32_t XiAtelMess_MesDecode_step_ctor_b_step_GetInstance(uint32_t pnx_entry, u
             goto E_100be71d;
         case 3:
             eax = (*out_eax);
-            in_edi = l_c;
+            in_edi = (uint32_t)l_c;
             in_esi = l_8;
             in_ebx = l_4;
             self = machine_esi - 0x72cu;
@@ -54,7 +59,7 @@ uint32_t XiAtelMess_MesDecode_step_ctor_b_step_GetInstance(uint32_t pnx_entry, u
             goto E_100be735;
         case 4:
             eax = (*out_eax);
-            in_edi = l_c;
+            in_edi = (uint32_t)l_c;
             in_esi = l_8;
             in_ebx = l_4;
             *out_ebx = l_4;
@@ -87,8 +92,8 @@ E_100be71d:;
     }
     eax = t3;
 E_100be735:;
-    *out_eax = (uint32_t)eax;
-    t4 = XI_CALL_AT(-12, (uintptr_t)((struct o_100be700_1 *)self)->f_72c->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(self + 0x72cu));
+    *out_eax = eax;
+    t4 = XI_CALL_AT(-12, (uintptr_t)((struct xi_f8_64 *)((struct o_100be700_1 *)self)->f_72c)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(self + 0x72cu));
     *arg1 = t4;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -101,7 +106,6 @@ E_100be74a:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
 }
 
 #undef l_4

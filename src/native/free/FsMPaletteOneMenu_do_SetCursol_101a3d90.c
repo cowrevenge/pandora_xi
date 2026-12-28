@@ -48,34 +48,23 @@ void FsMPaletteOneMenu_do_SetCursol(struct o_101a3d90_0 *self, uintptr_t arg1, u
     uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;
-    uint32_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
-    uintptr_t t2;
-    uintptr_t t3;
-    uintptr_t t4;
-    uint32_t t5;
-    uintptr_t t6;
-    if (self->f_8 == 0)
+    uintptr_t f8 = (uintptr_t)self->f_8;
+    uintptr_t f24 = (uintptr_t)self->f_24;
+    if (f8 == 0)
     {
-        eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        ecx = self->f_8;
+        ecx = f8;
         *out_edx = in_edx;
         t1 = (CTkMenuCtrlData_SetCursol(-12, 0x0u, ecx, arg1, 0u, in_df, arg1, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, arg1, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
-        t2 = (*out_edx);
-        *out_edx = t2;
-        t3 = CTkMenuCtrlData_OnKeyDown(-8, 0x0u, self->f_8, 5u, in_af, in_cf, in_df, t1, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-        t4 = (*out_edx);
-        *out_edx = t4;
-        t5 = (FsMPaletteOneMenu_menu_mcr_pall(-4, (uintptr_t)self->f_24, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
-        t6 = (*out_edx);
-        eax = t5;
-        edx = t6;
+        CTkMenuCtrlData_OnKeyDown(-8, 0x0u, ecx, 5u, in_af, in_cf, in_df, t1, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        FsMPaletteOneMenu_menu_mcr_pall(-4, f24, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+        edx = (*out_edx);
     }
     *out_edx = edx;
     return;

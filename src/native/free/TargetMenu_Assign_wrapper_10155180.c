@@ -13,7 +13,7 @@ void TargetMenu_Assign_wrapper(struct o_10155180_0 *param_1, uint32_t param_2, u
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uintptr_t)((struct o_10155180_16 *)(*out_ecx));
-    param_1->f_4 = 0;
+    param_1->f_4 = (uintptr_t)0;
     *out_eax = (uintptr_t)(TargetMenu_Assign_wrapper_shared_step((struct o_10154f60_0 *)((struct o_10155180_16 *)(*out_ecx)), out_eax, &pnx_callee_ecx, out_edx), ((struct o_10003710_v53 *)(*out_eax)));
     param_1->f_0 = (uintptr_t)c_1033515c;
     *out_eax = ((XI_AT(-24) TargetMenu_Assign(0u, 0, in_esi, param_2, param_3, (uintptr_t)param_4, param_5, param_6, in_ebp, in_ebx, in_edi, (uintptr_t)in_esi, in_of, in_pf, in_sf, in_zf, (struct o_101551c0_1 *)in_ebp, in_ebx, in_edi, in_esi, param_3, (uintptr_t)param_4, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));

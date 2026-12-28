@@ -11,8 +11,9 @@ void XiString_Assign_cstr(uintptr_t param_1, uint32_t in_cf, uintptr_t in_df, ui
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    struct x_menu_conf1 *pnx_conf = (struct x_menu_conf1 *)(uintptr_t)(*out_ecx);
     *out_eax = param_1;
-    *out_eax = (XI_AT(-12) XiString_Assign_n(0u, 0u, (uintptr_t)((struct x_menu_conf1 *)(*out_ecx)), param_1, 0xffffffff, in_cf, in_df, param_1, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = (XI_AT(-12) XiString_Assign_n(0u, 0u, (uintptr_t)pnx_conf, param_1, 0xffffffff, in_cf, in_df, param_1, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
 }
 

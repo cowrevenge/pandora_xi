@@ -37,7 +37,7 @@ void CTkItemData_CTkItemData_do_GetItemDataMenber(void *self, uintptr_t arg4, ui
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax = in_eax;
-    uintptr_t esi;
+    uintptr_t esi = 0u;
     uintptr_t t1;
     struct o_1015bd70_13 *t2;
     uintptr_t t3;
@@ -48,8 +48,9 @@ void CTkItemData_CTkItemData_do_GetItemDataMenber(void *self, uintptr_t arg4, ui
     }
     else
     {
-        t1 = arg1->f_0;
-        t2 = ((struct o_1015bd70_13 *)CTkItemData_GetItemDataMenber(-8, 0x0u, (uintptr_t)self, t1, eax, in_ebp, in_ebx, in_edi, in_edx, esi, in_ebp, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+        /* f_0 is a pointer slot, never a bare 32-bit word: carry it pointer-sized */
+        t1 = (uintptr_t)arg1->f_0;
+        t2 = (struct o_1015bd70_13 *)CTkItemData_GetItemDataMenber(-8, (uintptr_t)0, (uintptr_t)self, t1, eax, in_ebp, in_ebx, in_edi, in_edx, esi, in_ebp, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         if (t2 == 0)
         {
             eax = (uintptr_t)t2;
@@ -59,7 +60,7 @@ void CTkItemData_CTkItemData_do_GetItemDataMenber(void *self, uintptr_t arg4, ui
             esi = (uintptr_t)t2;
             t3 = (XI_AT(-20) CTkItemData_do_GetItemDataMenber_inner_step((uintptr_t)arg1, arg6, (uintptr_t)arg1));
             *out_eax = arg2;
-            t4 = (CTkItemData_create_icon(-44, (uintptr_t)((struct o_1015bd70_13 *)esi), arg2, arg3, arg4, t3, arg5, arg7, 0u, 0u, 0u, 0u, (uintptr_t)((struct o_1015bd70_13 *)esi), 0u, 0u, 0u, 0u, 0u, arg4, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), (*out_eax));
+            t4 = (CTkItemData_create_icon(-44, (uintptr_t)t2, arg2, arg3, arg4, t3, arg5, (uintptr_t)arg7, (uintptr_t)0, (uintptr_t)0, (uintptr_t)0, (uintptr_t)0, (uintptr_t)t2, (uintptr_t)0, (uintptr_t)0, (uintptr_t)0, (uintptr_t)0, (uintptr_t)0, arg4, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), (*out_eax));
             eax = t4;
         }
     }

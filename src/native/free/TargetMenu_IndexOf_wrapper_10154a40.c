@@ -32,9 +32,9 @@ uintptr_t TargetMenu_IndexOf_wrapper(uint32_t pnx_entry, struct o_100be700_v14 *
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -46,10 +46,10 @@ uintptr_t TargetMenu_IndexOf_wrapper(uint32_t pnx_entry, struct o_100be700_v14 *
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t5;
+    uintptr_t t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     switch (pnx_entry)
     {
         case 1:
@@ -111,21 +111,21 @@ E_10154a51:;
 E_10154a5d:;
     *out_esi = in_esi;
     *out_edx = edx;
-    return (uint32_t)eax & 0xffffff00u;
+    return (eax & 0xffffff00u);
 L_10154a63:;
 E_10154a63:;
     *out_eax = eax;
-    t5 = (TargetMenu_do_GetEntryPtr(-16, 0x0u, arg2, eax, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
-    t6 = (uint32_t)(*out_edx);
-    t7 = (uint32_t)((uint32_t)((XI_AT(-8) TargetMenu_IndexOf_wrapper_shared_step((struct o_10154840_0 *)self, eax, out_ecx, out_edx, &pnx_callee_esi)), 0u));
-    t8 = (uint32_t)(*out_edx);
+    t5 = (TargetMenu_do_GetEntryPtr(-16, 0x0u, arg2, eax, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    t6 = (*out_edx);
+    t7 = (uintptr_t)((XI_AT(-8) TargetMenu_IndexOf_wrapper_shared_step((struct o_10154840_0 *)self, eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+    t8 = (*out_edx);
     eax = t7;
     edx = t8;
 L_10154a78:;
 E_10154a78:;
     *out_esi = in_esi;
     *out_edx = edx;
-    return ((uint32_t)eax & 0xffffff00u) | 1u;
+    return (eax & 0xffffff00u) | 1u;
     return eax;
 }
 

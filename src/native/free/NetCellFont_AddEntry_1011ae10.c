@@ -46,7 +46,7 @@ uintptr_t NetCellFont_AddEntry(void *self, uintptr_t arg1, uintptr_t in_af, uint
     {
         eax = (uintptr_t)t1;
         edx = t2;
-        ((struct o_1011ae10_v11 *)eax)->f_3c = arg1;
+        *(void **)&((struct o_1011ae10_v11 *)eax)->f_3c = (void *)arg1;
         (CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(-8, 0x0u, (uintptr_t)self, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
     }
     return eax;

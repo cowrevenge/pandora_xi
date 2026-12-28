@@ -33,11 +33,11 @@ void CTkEventCtrl_CTkEventCtrl_on_cancel_key(struct o_10126880_0 *param_1, uintp
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
-    uint32_t pnx_callee_top = 0u;
+    uintptr_t pnx_callee_top = 0u;
     if (((param_1->f_20 & 1) != 0) && (param_2 == 5))
     {
         *out_eax = (CTkEventCtrl_EndOneEventMenber(-4, 0x0u, 0u, (uintptr_t)param_1, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-        *out_eax = (uintptr_t)(YmSePlayMessageFeed(-4, (uintptr_t)((struct o_10126880_12 *)(*out_ecx)), (*out_edx), 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx), ((struct o_10126880_11 *)(*out_eax)));
+        *out_eax = (uintptr_t)(YmSePlayMessageFeed(-4, (uintptr_t)((struct o_10126880_12 *)(*out_ecx)), (*out_edx), 0u, &pnx_callee_st, (unsigned *)&pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx), ((struct o_10126880_11 *)(*out_eax)));
     }
     return;
 }

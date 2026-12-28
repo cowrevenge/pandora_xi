@@ -18,7 +18,7 @@ uintptr_t OnKeyDown_fn_10140370(uint32_t arg1)
     }
     t1 = g_1057876c;
     ((struct o_1007a600_v18 *)t1)->f_74 = (uint8_t)(((struct o_1007a600_v18 *)t1)->f_74 | 1u);
-    return (uint32_t)eax;
+    return (uint32_t)t1;
 L_1014038d:;
     t2 = g_1057876c;
     ((struct o_1007a600_v18 *)t2)->f_74 = (uint8_t)(((struct o_1007a600_v18 *)t2)->f_74 & 0xfeu);
