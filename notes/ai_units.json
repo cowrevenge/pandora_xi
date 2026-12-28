@@ -2307,6 +2307,18 @@
   "ts": "2026-12-28T09:52:59",
   "was": "memory"
  },
+ "101fbd00": {
+  "attempt": 2,
+  "file": "src/native/free/YkWndMapList_OnDestroyPrimitive_101fbd00.c",
+  "hsha": "c75b8b7fea010c4ef2597d9da4b616ed100c8878",
+  "inc": {
+   "YkWndMapList_DisableEdit_101fbe40.h": "e7a8cb9822f5747e6df89a4e314eb9b144087ed7"
+  },
+  "model": "flash",
+  "sha": "2f87465c4eff1a8b21559845be54523ef6fc7f0f",
+  "ts": "2026-12-28T23:20:29",
+  "was": "eax"
+ },
  "10200a80": {
   "attempt": 1,
   "file": "src/native/free/YkListCallBack_inner_step_10200a80.c",
@@ -2643,6 +2655,18 @@
   "sha": "4084d9f01ca6ee483035947fe8cbac5e4e9677fa",
   "ts": "2026-12-26T17:36:34",
   "was": "memory"
+ },
+ "10257d60": {
+  "attempt": 2,
+  "file": "src/native/free/DmsgText_GetEntryPtr_method_10257d60.c",
+  "hsha": "7f738648ef046e711aa3e8f50511a70e6149ede4",
+  "inc": {
+   "DmsgText_GetEntryPtr_10257510.h": "1cdef60df3436e99bc2df8c20f39cbeb8db70b28"
+  },
+  "model": "flash",
+  "sha": "b5582cde15d0b877094ec7f02535c53238fec2ed",
+  "ts": "2026-12-28T23:09:32",
+  "was": "edx"
  },
  "10257e30": {
   "attempt": 1,
