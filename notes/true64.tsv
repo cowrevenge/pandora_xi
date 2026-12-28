@@ -825,7 +825,7 @@ entry	state	tier	needs	file
 1002d680	true64	fail	-	free/CYyOs2VtxBuffer_ctor_alt_1002d680.c
 1002d8e0	true64	fail	-	YmScheduler/YmScheduler_fn_1002d8e0_1002d8e0.c
 1002d980	true64	timeout	-	free/KzOSM_GetDispListHd_1002d980.c
-1002d9a0	true64	error	-	free/KzOSM_GetDispListHd_inner_step_1002d9a0.c
+1002d9a0	true64	hang	-	free/KzOSM_GetDispListHd_inner_step_1002d9a0.c
 1002f130	true64	gold	-	KzOSM/KzOSM_fn_1002f130_1002f130.c
 1002f160	true64	timeout	-	free/KzOSM_GetAsignElemTab_1002f160.c
 1002f1a0	true64	fail	-	KzOSM/KzOSM_fn_1002f1a0_1002f1a0.c
