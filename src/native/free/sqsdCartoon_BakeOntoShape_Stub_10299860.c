@@ -18,7 +18,7 @@ void sqsdCartoon_BakeOntoShape_Stub(uintptr_t *out_eax, uintptr_t *out_ecx, uint
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    sq_debug_printf(-8, (uintptr_t)(&g_103bc04c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bc04c));
+    sq_debug_printf(-8, (uintptr_t)(&g_103bc04c), out_eax, &pnx_callee_ecx, out_edx);
     *out_eax = 0;
     return;
 }

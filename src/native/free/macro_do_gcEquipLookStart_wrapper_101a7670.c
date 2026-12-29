@@ -17,6 +17,7 @@ uintptr_t macro_do_gcEquipLookStart_wrapper(struct x_YkAlbum *param1, uint32_t p
         return 0u;
     }
     *out_eax = ((XI_AT(-8) macro_do_gcEquipLookStart(((void *)(*out_ecx)), (struct o_101a75c0_1 *)param1, (*out_edx), out_eax, out_ecx, out_edx)), (*out_eax));
+    return (*out_eax);
     *out_ecx = (uintptr_t)param1;
     return (*out_eax);
     return 0u;

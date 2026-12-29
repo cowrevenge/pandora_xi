@@ -10,11 +10,11 @@ void file_buffer_release_data(struct o_10257b40_0 *param_1, uintptr_t *out_eax, 
     *out_esi = (uint32_t)(*out_ecx);
     if ((param_1->f_0 != '\0') && (param_1->f_4 != 0))
     {
-        *out_eax = (XI_AT(-8) operator_delete(param_1->f_4, out_eax, &pnx_callee_ecx));
+        *out_eax = (XI_AT(0) operator_delete(param_1->f_4, out_eax, &pnx_callee_ecx));
     }
     if ((param_1->f_8 != '\0') && (param_1->f_c != 0))
     {
-        *out_eax = (XI_AT(-8) operator_delete(param_1->f_c, out_eax, &pnx_callee_ecx));
+        *out_eax = (XI_AT(0) operator_delete(param_1->f_c, out_eax, &pnx_callee_ecx));
     }
     return;
 }

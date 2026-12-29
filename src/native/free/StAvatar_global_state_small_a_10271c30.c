@@ -4,8 +4,8 @@
 
 void StAvatar_global_state_small_a(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = param_1;
-    *out_ecx = g_1099b0d8.f_0;
+    *out_eax = (uint32_t)(param_1 & 0xf0);
+    *out_ecx = (uint32_t)((uint32_t)g_1099b0d8.f_0 | (param_1 & 0xf0));
     g_1099b0d8.f_0 = (uint32_t)((uint32_t)g_1099b0d8.f_0 | (param_1 & 0xf0));
     return;
 }

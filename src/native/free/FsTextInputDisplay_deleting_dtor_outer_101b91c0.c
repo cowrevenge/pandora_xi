@@ -12,7 +12,7 @@ void FsTextInputDisplay_deleting_dtor_outer(struct o_101b91c0_0 *param_1, uint32
     param_1->a_0[5].f_0 = (uintptr_t)c_10337a30;
     param_1->a_0[6].f_0 = (uintptr_t)c_10337a2c;
     param_1->a_0[0].f_0 = (uintptr_t)c_10333360;
-    *out_eax = (CTkObject_dtor(), 0u);
+    CTkObject_dtor();
     if ((param_2 & 1) != 0)
     {
         *out_eax = (XI_AT(-8) operator_delete(in_esi, out_eax, &pnx_callee_ecx));

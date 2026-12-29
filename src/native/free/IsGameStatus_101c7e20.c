@@ -14,7 +14,7 @@ void IsGameStatus(struct o_101c7e20_0 *param_1, uintptr_t *out_eax)
     uint32_t uVar7;
     iVar1 = (uint32_t)((uint32_t)((int32_t)param_1->f_8));
     iVar3 = 0;
-    if (0 < iVar1)
+    if ((int32_t)iVar1 > 0)
     {
         piVar5 = param_1->f_10;
         do
@@ -33,7 +33,7 @@ void IsGameStatus(struct o_101c7e20_0 *param_1, uintptr_t *out_eax)
     iVar4 = 1;
     iVar3 = 0;
     uVar7 = *((uint32_t *)puVar6);
-    if (1 < iVar1)
+    if ((int32_t)iVar1 > 1)
     {
         do
         {

@@ -16,7 +16,7 @@ void CTkObList_dtor(struct o_10126370_0 *param_1, uintptr_t *out_eax, uintptr_t 
     while (((struct o_10126370_v4 **)puVar3) != 0)
     {
         puVar1 = *((struct o_10126370_v4 **)puVar3);
-        *out_eax = (XI_AT(-8) operator_delete((uintptr_t)((struct o_10126370_v4 **)puVar3), out_eax, &pnx_callee_ecx));
+        (void)(XI_AT(-8) operator_delete((uintptr_t)((struct o_10126370_v4 **)puVar3), out_eax, &pnx_callee_ecx));
         puVar3 = (uintptr_t)puVar1;
     }
     iVar4 = (uintptr_t)param_1->f_8;

@@ -9,7 +9,7 @@ void CMoOtTask_SetEmapTexture(struct o_10042660_0 *param_1, uint32_t param_2, ui
     XI_ENTER
     *out_esi = (uintptr_t)((struct o_10042660_5 *)(*out_ecx));
     param_1->a_0[0].f_0 = (uintptr_t)c_1032aeb0;
-    *out_eax = (CMoTask_unlink_from_list((uintptr_t)((struct o_10042660_5 *)(*out_ecx))), 0u);
+    CMoTask_unlink_from_list((uintptr_t)((struct o_10042660_5 *)(*out_ecx)));
     *out_eax = (XI_AT(-4) CMoTask_Destructor(in_esi, (*out_eax), out_edx));
     if ((param_2 & 1) != 0)
     {

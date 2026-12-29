@@ -7,7 +7,8 @@ uintptr_t call_config_get_value_stub(uint32_t param_1, uint32_t in_eax, uintptr_
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    return (config_get_value(200u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    config_get_value(200u, &pnx_callee_eax, &pnx_callee_ecx, out_edx);
+    return pnx_callee_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

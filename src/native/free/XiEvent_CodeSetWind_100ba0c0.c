@@ -10,7 +10,7 @@ void XiEvent_CodeSetWind(struct o_100afec0_0 *param_1, uintptr_t in_esi, uintptr
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (*out_ecx);
     uintptr_t uVar1;
-    *out_eax = (XiEvent_XiEvent_save_wind_default(), 0u);
+    XiEvent_XiEvent_save_wind_default();
     uVar1 = ((XI_AT(-8) XiEvent_getwork(1u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     ((struct o_1017a3d0_v1 *)g_1065cb04)->f_138 = uVar1;
     uVar1 = ((XI_AT(-8) XiEvent_getwork(3u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));

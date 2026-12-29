@@ -14,10 +14,10 @@ uint32_t FsTextInputDisplay_OnDestroyPrimitive(struct o_101b7fb0_0 *self, uintpt
     t2 = self->f_2c;
     *out_eax = (uintptr_t)t1;
     *out_edx = t2;
-    t3 = (uint32_t)((uint32_t)(FsTextInputDisplay__closeModeTag((struct o_101b8cb0_0 *)self), 0u));
+    FsTextInputDisplay__closeModeTag((struct o_101b8cb0_0 *)self);
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
-    return t3;
+    return (uint32_t)(*out_eax);
     return 0u;
 }
 

@@ -6,8 +6,8 @@
 void item_bit_math_small_be(struct o_101008d0_0 *param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = param_3;
     *out_ecx = (uintptr_t)param_1;
+    *out_eax = (uintptr_t)(0u - (uint32_t)(param_3 & 0xFFFFu));
     (item_bit_math_routine_b((struct o_10100850_0 *)((struct o_101008d0_0 *)(*out_ecx)), 1u, 37u, (uint32_t)(*out_eax), out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
     return;
 }

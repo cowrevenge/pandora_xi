@@ -14,7 +14,6 @@ void cmd_random(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t 
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_ecx = g_103551e0;
     *out_eax = 0u;
     char cVar1;
     uintptr_t uVar2;

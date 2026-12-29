@@ -240,7 +240,7 @@ E_101570f3:;
     *out_edx = (uintptr_t)t12;
     (TargetMenu_do_GetEntryPtr_method(-28, (uintptr_t)arg1, (uintptr_t)t12, arg3, out_eax, out_edx), 0u);
     t13 = (*out_edx);
-    *out_ebx = l_4;
+    *out_ebx = (uintptr_t)l_4;
     *out_esi = l_8;
     *out_edi = l_c;
     *out_edx = t13;

@@ -40,6 +40,8 @@ E_102ca130:;
     t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;
+    *out_eax = (uintptr_t)eax;
+    *out_edx = (uintptr_t)edx;
 E_102ca13a:;
     t3 = ((((int32_t)eax) >= 0) - 1u) & 0x80000005u;
     *out_edx = edx;

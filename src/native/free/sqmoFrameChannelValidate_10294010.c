@@ -18,7 +18,7 @@ void sqmoFrameChannelValidate(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t 
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = sq_debug_printf(-8, (uintptr_t)(&g_103bb590), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bb590));
+    *out_eax = sq_debug_printf(-8, (uintptr_t)(&g_103bb590), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bb590), (uintptr_t)(&g_103bb590));
     *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0xff & 0xffu));
     return;
 }

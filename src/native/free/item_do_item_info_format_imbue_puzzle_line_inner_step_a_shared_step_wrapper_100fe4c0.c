@@ -75,7 +75,7 @@ uint32_t item_do_item_info_format_imbue_puzzle_line_inner_step_a_shared_step_wra
         goto L_100fe53c;
     }
     *out_eax = arg7;
-    t1 = ((XI_AT(-20) item_info_format_imbue_puzzle_line_inner_step_a_shared_step_wrapper((uintptr_t)arg4, 0x12u, arg6, arg7, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)(*out_eax));
+    t1 = ((XI_AT(-20) item_info_format_imbue_puzzle_line_inner_step_a_shared_step_wrapper((uintptr_t)arg4, 0x12u, arg6, arg7, 0u, 0u, 0u, arg7, out_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)(*out_eax));
     return t1;
 L_100fe52d:;
     return arg4->f_c != 0u;

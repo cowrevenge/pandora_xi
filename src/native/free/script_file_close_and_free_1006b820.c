@@ -12,6 +12,7 @@ void script_file_close_and_free(struct o_1006b820_0 *param_1, uintptr_t *out_eax
     *out_esi = (*out_ecx);
     if (((int32_t)param_1->f_0) != 0)
     {
+        *out_eax = (uintptr_t)param_1->f_0;
         *out_eax = (XI_AT(-8) fn_10311f70((void *)param_1, (struct o_10311f70_1 *)(*out_eax), 0u, (*out_edx), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
         *out_eax = (XI_AT(-8) operator_delete(param_1->f_4, out_eax, &pnx_callee_ecx));
         param_1->f_0 = 0;

@@ -10,7 +10,7 @@ void MenuPanels_SingletonCtor(struct o_10167330_0 *param_1, uint32_t in_esi, uin
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (rect_clear((struct o_10257880_0 *)param_1), 0u);
+    rect_clear((struct o_10257880_0 *)param_1);
     *out_eax = ((XI_AT(-4) YkCommon_Clear(in_esi + 16u, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
     *out_eax = (uintptr_t)param_1;
     return;

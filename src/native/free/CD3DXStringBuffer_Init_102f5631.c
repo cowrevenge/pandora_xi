@@ -6,9 +6,9 @@
 void CD3DXStringBuffer_Init(struct o_102f5631_0 *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t iVar1;
-    iVar1 = (XI_AT(-8) CD3DXBuffer_Init((struct o_102f550d_0 *)param_1, param_2));
-    if ((-1) < iVar1)
+    int32_t iVar1;
+    iVar1 = (int32_t)(XI_AT(-8) CD3DXBuffer_Init((struct o_102f550d_0 *)param_1, param_2));
+    if (-1 < iVar1)
     {
         param_1->f_10 = param_1->f_c;
         param_1->f_14 = (uint32_t)((uint32_t)param_1->f_8 + (uint32_t)param_1->f_c);

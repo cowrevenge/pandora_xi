@@ -42,7 +42,7 @@ void CGenericList_dtor(struct o_10269ac0_0 *self, uintptr_t in_edx, uint32_t in_
     l_14 = in_esi;
     l_10 = (uintptr_t)self;
     l_4 = 0u;
-    *out_eax = (uint32_t)((uint32_t)((XI_AT(24) CBaseList_RemoveAll((struct o_10269b20_0 *)self, 0u, out_ecx, &pnx_callee_edi, out_edx)), 0u));
+    *out_eax = (uint32_t)((uint32_t)((XI_AT(24) CBaseList_RemoveAll((struct o_10269b20_0 *)self, in_edx, out_ecx, &pnx_callee_edi, out_edx)), 0u));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     l_4 = 0xffffffffu;

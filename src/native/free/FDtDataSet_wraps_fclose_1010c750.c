@@ -12,7 +12,7 @@ void FDtDataSet_wraps_fclose(uint32_t *param_1, uintptr_t in_eax, uintptr_t *out
     *out_esi = (uint32_t)(*out_ecx);
     if ((*param_1) != 0)
     {
-        (XI_AT(-8) fn_10311f70((void *)param_1, (struct o_10311f70_1 *)in_eax, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
+        (XI_AT(-8) fn_10311f70((void *)param_1, (struct o_10311f70_1 *)(uintptr_t)(*param_1), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
         *param_1 = 0;
     }
     return;

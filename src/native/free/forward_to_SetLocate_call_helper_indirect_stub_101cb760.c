@@ -6,7 +6,7 @@
 uint32_t forward_to_SetLocate_call_helper_indirect_stub(uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t self = (uintptr_t)g_10456c0c;
-    *out_eax = SetLocate_call_helper_indirect(self, (uint32_t)(*out_eax), out_edx);
+    *out_eax = SetLocate_call_helper_indirect(self, 0u, out_edx);
     *out_edx = (uint32_t)(*out_edx);
     return (uint32_t)(*out_eax);
     return 0u;

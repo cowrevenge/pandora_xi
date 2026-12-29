@@ -102,7 +102,7 @@ uintptr_t YmGetMem_or_error(uint32_t pnx_entry, void *self, uintptr_t arg1, uint
 E_100286b0:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((uint32_t)Mem_AllocFromArea(-24, (*out_ecx), arg1, arg2, 0u, 0u, esi, out_eax, out_ecx, out_edx));
+    t1 = ((uint32_t)Mem_AllocFromArea(-12, (*out_ecx), arg1, arg2, 0u, 0u, esi, out_eax, out_ecx, out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)

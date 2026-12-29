@@ -107,7 +107,6 @@ field,o_100f3bb0_0,f_20,?,1,passed on or copied as one
 field,o_100f3c20_0,f_20,?,1,passed on or copied as one
 field,o_100f3d00_0,f_104c,?,1,passed on or copied as one
 field,o_100f3d00_0,f_d0,?,1,passed on or copied as one
-field,o_100f3d70_0,f_1048,?,1,passed on or copied as one
 field,o_100f3d70_0,f_104c,?,1,passed on or copied as one
 field,o_100f98a0_0,f_40c42,?,1,passed on or copied as one
 field,o_100f98e0_0,f_40c43,?,1,passed on or copied as one
@@ -10019,7 +10018,6 @@ parameter,100f3d00 NetCellFont_InitRequestD,arg4,uintptr_t,1,passed on or copied
 parameter,100f3d00 NetCellFont_InitRequestD,in_edi,uintptr_t,1,passed on or copied as one
 parameter,100f3d00 NetCellFont_InitRequestD,in_esi,uintptr_t,1,passed on or copied as one
 parameter,100f3d70 NetCellFont_do_StartCallbacks,arg4,uintptr_t,1,passed on or copied as one
-parameter,100f3d70 NetCellFont_do_StartCallbacks,arg5,uintptr_t,1,passed on or copied as one
 parameter,100f3d70 NetCellFont_do_StartCallbacks,in_edi,uintptr_t,1,passed on or copied as one
 parameter,100f3d70 NetCellFont_do_StartCallbacks,in_esi,uintptr_t,1,passed on or copied as one
 parameter,100f3e20 FFMsg_do_pol_viewer_api_slot_e64,pnx_sp0_src,uint32_t,1,used as an address
@@ -10569,7 +10567,6 @@ parameter,1010c590 FDtDataSet_do_Empty,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1010c6e0 FDtDataSet_wraps_fclose_a,in_eax,uintptr_t,1,passed on or copied as one
 parameter,1010c700 FDtDataSet_wraps_fopen,param_2,uintptr_t,1,passed on or copied as one
 parameter,1010c720 FDtFileWriter_PutData,first,uintptr_t,1,passed on or copied as one
-parameter,1010c750 FDtDataSet_wraps_fclose,in_eax,uintptr_t,1,passed on or copied as one
 parameter,1010c770 fopen_wrapper,param_2,uintptr_t,1,passed on or copied as one
 parameter,1010c790 fn_1010c790,in_eax,uintptr_t,1,passed on or copied as one
 parameter,1010c7c0 fn_1010c7c0,in_df,uint32_t,1,passed on or copied as one

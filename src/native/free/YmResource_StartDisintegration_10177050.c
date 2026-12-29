@@ -9,7 +9,7 @@ void YmResource_StartDisintegration(struct o_10018310_3 *param_1, uint32_t param
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (YmResource_fn_10177070((struct o_10177040_0 *)param_1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx), 0u);
+    YmResource_fn_10177070((struct o_10177040_0 *)param_1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx);
     if ((param_2 & 1) != 0)
     {
         *out_eax = (XI_AT(-8) operator_delete(in_esi, out_eax, &pnx_callee_ecx));

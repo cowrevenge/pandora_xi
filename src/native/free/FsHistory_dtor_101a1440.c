@@ -9,7 +9,7 @@ void FsHistory_dtor(uintptr_t *param_1, uint32_t param_2, uintptr_t in_esi, uint
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (FsHistory_dtor_reset_member_helper(param_1), 0u);
+    FsHistory_dtor_reset_member_helper(param_1);
     if ((param_2 & 1) != 0)
     {
         *out_eax = (XI_AT(-8) operator_delete(in_esi, out_eax, &pnx_callee_ecx));

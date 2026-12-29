@@ -36,7 +36,7 @@ L_102553ae:;
     ((struct o_10255380_0 *)self)->a_0[0].f_c = 0u;
     return eax;
 L_102553a5:;
-    (XI_AT(-8) operator_delete(eax, &pnx_callee_eax, &pnx_callee_ecx));
+    (XI_AT(-8) operator_delete((uintptr_t)((uint32_t)eax), &pnx_callee_eax, &pnx_callee_ecx));
     goto L_102553ae;
 }
 

@@ -23,7 +23,7 @@ void FFwNormalFont_FFwCutString(uintptr_t param_1, uintptr_t param_2, uintptr_t 
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_2;
-    *out_eax = FFwNormalFont_GetStringWidth(-16, 0x0u, 0u, param_1, param_1, param_2, in_ebp, in_ebx, in_edi, in_esi, param_1, param_1, param_2, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, param_1, param_1, param_2);
+    *out_eax = FFwNormalFont_GetStringWidth(-16, 0x0u, 0u, param_1, param_1, param_2, in_ebp, in_ebx, in_edi, in_esi, param_1, param_1, param_2, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0x002e2e2e, param_1, param_1, param_2);
     return;
 }
 

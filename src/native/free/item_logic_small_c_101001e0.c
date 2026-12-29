@@ -4,7 +4,7 @@
 
 void item_logic_small_c(struct o_100f6340_v81 *param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = param_3;
+    *out_eax = param_3 * 3;
     *out_ecx = (uintptr_t)param_1;
     param_1->f_16 = (uint16_t)(param_1->f_16 + (param_3 * 3));
     return;

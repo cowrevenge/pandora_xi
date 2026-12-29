@@ -10,7 +10,7 @@ uintptr_t CRendererInputPin_BreakConnect(uint32_t esi, struct o_10009740_1 *in_e
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t iVar1;
     iVar1 = XI_CALL_AT(0, (uintptr_t)in_eax->f_8c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
-    if ((uint32_t)iVar1 < 0)
+    if ((int32_t)iVar1 < 0)
     {
         return 0;
     }

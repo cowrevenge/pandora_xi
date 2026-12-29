@@ -6,7 +6,8 @@
 uint32_t CXiMainToCalc_dtor_wrapper(uint32_t param, uintptr_t eax, uint32_t edx, uint32_t esi, uint32_t saved_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_esi)
 {
     uintptr_t pnx_callee_edx = 0u;
-    *out_eax = CXiMainToCalc_dtor(param, eax, 0u, out_eax, &pnx_callee_edx);
+    eax = (uint32_t)CXiMainToCalc_dtor(param, eax, 0u, out_eax, &pnx_callee_edx);
+    *out_eax = eax;
     uint32_t ecx = 0x20u - param;
     uint32_t c = (uint32_t)(ecx & 31u);
     if (c != 0u)
