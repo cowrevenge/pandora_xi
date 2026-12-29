@@ -13,7 +13,7 @@ void FsSleeperSubA_deleting_dtor_inner_step(struct o_101b95b0_0 *self, uint32_t 
     self->f_0 = (uintptr_t)c_10337b18;
     *out_eax = t1;
     *out_edx = in_edx;
-    t2 = XI_CALL_AT(0, (uintptr_t)g_103291c4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)t1);
+    t2 = XI_CALL_AT(0, (uintptr_t)g_103291c4, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
     t3 = (uint32_t)(*out_edx);
     t4 = self->f_4;
     XI_CALL_AT(0, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)t4);

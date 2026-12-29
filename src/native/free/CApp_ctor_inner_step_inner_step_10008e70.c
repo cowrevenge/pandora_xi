@@ -11,7 +11,7 @@ void CApp_ctor_inner_step_inner_step(void *self)
         if (g_1045654c != 0)
         {
             eax = g_1045654c;
-            XI_CALL_AT(0, (uintptr_t)g_10329130, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)eax);
+            XI_CALL_AT(0, (uintptr_t)g_10329130, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
             g_1045654c = 0u;
         }
     }

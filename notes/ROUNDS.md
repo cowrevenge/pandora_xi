@@ -1,32 +1,32 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-29T16:58:39. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-29T17:47:36. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 5301 |
-| waits for a function it calls | 2266 |
-| fail for their own reason | 2141 |
+| gold, true 64-bit | 5312 |
+| waits for a function it calls | 2268 |
+| fail for their own reason | 2130 |
 | changed since it was judged | 372 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 282 | 3 | 0 |
-| out-of-region-write.no-calls | 269 | 2 | 0 |
-| eax.ours-is-0.calls | 136 | 1 | 0 |
-| memory.calls | 120 | 1 | 0 |
+| fault.ours-only.calls | 282 | 4 | 0 |
+| out-of-region-write.no-calls | 269 | 4 | 0 |
+| eax.ours-is-0.calls | 136 | 2 | 0 |
+| memory.calls | 120 | 2 | 0 |
 | eax.other-value.calls | 105 | 1 | 0 |
 | out-of-region-write.calls | 97 | 1 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out | 91 | 0 | 0 |
-| memory.no-calls | 89 | 0 | 0 |
+| memory.no-calls | 89 | 1 | 0 |
 | callee-saved-register.edi.ours-is-0.calls.signature-has-no-way-out | 81 | 0 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out.float | 63 | 0 | 0 |
 | no-clean-state.calls | 61 | 0 | 0 |
-| call-args.calls | 59 | 0 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out | 55 | 0 | 0 |
 | callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out | 55 | 0 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out | 53 | 0 | 0 |
 | edx.other-value.calls | 52 | 0 | 0 |
+| call-args.calls | 48 | 0 | 10 |
 | memory.no-calls.float | 36 | 0 | 0 |
 | eax.original-is-0.calls | 34 | 0 | 0 |
 | fpu-control-word.calls.float | 29 | 0 | 0 |
@@ -52,7 +52,7 @@ Written by tools/pnx_rules.py at 2026-12-29T16:58:39. Do not edit.
 | callee-saved-register.ebx.other-value.calls.signature-has-no-way-out | 6 | 0 | 0 |
 | edx.ours-is-0.calls | 5 | 0 | 0 |
 
-Rules that made gold: 0, in notes/rules. Every try: notes/rules.tsv.
+Rules that made gold: 1, in notes/rules. Every try: notes/rules.tsv.
 
 ## Groups no change inside a function can fix
 

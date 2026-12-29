@@ -15,7 +15,7 @@ uint32_t CBaseRenderer_SourceThreadCanWait(struct o_1025e600_0 *self, uint32_t a
     }
     t1 = self->f_58;
     *out_edx = in_edx;
-    XI_CALL_AT(0, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)t1);
+    XI_CALL_AT(0, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return 0u;

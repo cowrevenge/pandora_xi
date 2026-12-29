@@ -11,7 +11,7 @@ uint32_t CBaseAllocator_NotifySample(struct o_102650d0_0 *self)
     {
         eax = self->f_34;
         t1 = self->f_30;
-        XI_CALL_AT(0, (uintptr_t)g_103291d8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)eax, (uintptr_t)0u);
+        XI_CALL_AT(0, (uintptr_t)g_103291d8, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)eax, (uintptr_t)0u);
         self->f_34 = 0u;
     }
     return eax;

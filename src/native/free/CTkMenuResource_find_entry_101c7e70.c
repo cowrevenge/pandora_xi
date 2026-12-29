@@ -24,7 +24,7 @@ L_101c7e86:;
     }
     eax = (uintptr_t)self->f_10;
     *out_eax = (uintptr_t)((struct o_101c7e70_v1 *)eax);
-    t1 = XI_CALL_AT(0, (uintptr_t)self->f_0->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)edi);
+    t1 = XI_CALL_AT(0, (uintptr_t)self->f_0->f_10, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)edi);
     if (t1 != 0)
     {
         eax = t1;
