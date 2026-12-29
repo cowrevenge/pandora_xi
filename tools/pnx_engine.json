@@ -6,7 +6,7 @@
     "budget_secs": 1200,
     "prover_timeout_secs": 600,
     "cl_mp": 2,
-    "pools": "calls,stale,judge/pool_boot_unjudged256.json"
+    "pools": "calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json"
   },
   "ai": {
     "judges": 6,

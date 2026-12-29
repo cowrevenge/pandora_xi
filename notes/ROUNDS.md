@@ -1,12 +1,12 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-29T20:04:31. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-29T20:23:27. Do not edit.
 
 | | units |
 | :-- | --: |
 | gold, true 64-bit | 5325 |
 | waits for a function it calls | 2267 |
-| fail for their own reason | 2117 |
+| fail for their own reason | 2095 |
 | changed since it was judged | 372 |
 
 | group | units | asked | gold made |
@@ -21,12 +21,12 @@ Written by tools/pnx_rules.py at 2026-12-29T20:04:31. Do not edit.
 | memory.no-calls | 89 | 6 | 0 |
 | callee-saved-register.edi.ours-is-0.calls.signature-has-no-way-out | 81 | 0 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out.float | 63 | 0 | 0 |
-| no-clean-state.calls | 61 | 0 | 0 |
-| eax.ours-is-0.calls.signature-has-no-way-out | 55 | 0 | 0 |
 | callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out | 55 | 0 | 0 |
+| eax.ours-is-0.calls.signature-has-no-way-out | 53 | 0 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out | 53 | 0 | 0 |
 | edx.other-value.calls | 52 | 3 | 0 |
 | call-args.calls | 48 | 3 | 10 |
+| no-clean-state.calls | 41 | 0 | 0 |
 | memory.no-calls.float | 36 | 3 | 0 |
 | eax.original-is-0.calls | 34 | 3 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 27 | 0 | 0 |
@@ -36,15 +36,15 @@ Written by tools/pnx_rules.py at 2026-12-29T20:04:31. Do not edit.
 | eax.other-value.calls.float | 22 | 2 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out.float | 22 | 0 | 0 |
 | callee-saved-register.ebp.ours-is-0.calls.signature-has-no-way-out | 19 | 0 | 0 |
-| fpu-control-word.calls.float | 19 | 1 | 10 |
-| out-of-region-write.no-calls.float | 19 | 1 | 0 |
+| fpu-control-word.calls.float | 19 | 2 | 10 |
+| out-of-region-write.no-calls.float | 19 | 2 | 0 |
 | memory.calls.float | 16 | 1 | 0 |
 | eax.ours-is-0.no-calls | 15 | 1 | 0 |
 | eax.ours-is-0.calls.float | 11 | 1 | 0 |
 | fault.ours-only.calls.float | 11 | 1 | 0 |
 | callee-saved-register.edi.other-value.calls.signature-has-no-way-out | 11 | 0 | 0 |
 | fault.ours-only.no-calls | 10 | 1 | 0 |
-| esp.calls | 9 | 0 | 0 |
+| esp.calls | 9 | 1 | 0 |
 | out-of-region-write.calls.float | 8 | 0 | 0 |
 | edx.original-is-0.calls | 7 | 0 | 0 |
 | edx.ours-is-0.calls.signature-has-no-way-out | 6 | 0 | 0 |
@@ -61,10 +61,10 @@ The function has no parameter to hand the register back, or the test found no cl
 - callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out: 91 units, for example 101ad280, 101fe3e0, 1031201e, 10015100
 - callee-saved-register.edi.ours-is-0.calls.signature-has-no-way-out: 81 units, for example 103128b2, 100643b0, 100643d0, 10067930
 - eax.ours-is-0.no-calls.signature-has-no-way-out.float: 63 units, for example 1024b980, 1028f480, 1028f220, 1028f260
-- no-clean-state.calls: 61 units, for example 1019c5b0, 10216460, 10216470, 1019c580
-- eax.ours-is-0.calls.signature-has-no-way-out: 55 units, for example 10227e90, 103100bd, 10310ee0, 10310f38
 - callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out: 55 units, for example 10257bf0, 101b8c80, 1021d380, 100f2500
+- eax.ours-is-0.calls.signature-has-no-way-out: 53 units, for example 10227e90, 103100bd, 10310ee0, 10310f38
 - eax.ours-is-0.no-calls.signature-has-no-way-out: 53 units, for example 1022b280, 10087aa0, 1031e120, 1031e12c
+- no-clean-state.calls: 41 units, for example 100f1870, 100f1900, 100e82f0, 100f15c0
 - callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float: 27 units, for example 102e5b83, 102e601c, 102e60b2, 1018b960
 - edx.other-value.calls.signature-has-no-way-out: 23 units, for example 10205640, 10136f90, 101398c0, 1012bca0
 - eax.ours-is-0.calls.signature-has-no-way-out.float: 22 units, for example 102d6230, 1006ac40, 10274dc0, 102d993d
