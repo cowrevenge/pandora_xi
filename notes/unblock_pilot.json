@@ -1,0 +1,494 @@
+{
+ "at": "2026-12-29T15:48:41",
+ "go": false,
+ "crashed_before": 48,
+ "gold_now": [
+  "10112280",
+  "102553d0",
+  "103171dc",
+  "101e7660",
+  "10258b30",
+  "10222aa0",
+  "10002760",
+  "10328413",
+  "1022b1a0",
+  "10164280",
+  "102a9a10",
+  "101bca30",
+  "101e76f0",
+  "1032834b",
+  "10161070",
+  "10210e00",
+  "10259e30",
+  "10164830",
+  "101d1d10",
+  "10164500",
+  "10328207",
+  "102440f0",
+  "101a1710"
+ ],
+ "still_crash": [
+  "10067910",
+  "1022bf80",
+  "10155e70",
+  "100b0390",
+  "102c36dc",
+  "10195140",
+  "100b61a0",
+  "1002d8e0",
+  "1000fee0",
+  "10161f90",
+  "10226180",
+  "101614c0"
+ ],
+ "gold_before": 24,
+ "gold_kept": 13,
+ "gold_lost": [
+  "1019bf70",
+  "10201f80",
+  "100e2b30",
+  "10233b00",
+  "10266da0",
+  "102a3da0",
+  "10266fd0",
+  "1015f9c0",
+  "10266d20",
+  "101a2ac0",
+  "102688a0"
+ ],
+ "no_verdict": [],
+ "rows": {
+  "10112280": {
+   "e": "10112280",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10112280 states=100 blocks=12/12 clean=100 afault=0 asym=0 grade=contract judge=2"
+  },
+  "10258b30": {
+   "e": "10258b30",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10258b30 states=151 blocks=12/12 clean=100 afault=51 asym=0 grade=contract judge=2 samecrash=48 inconclusive=0"
+  },
+  "101bca30": {
+   "e": "101bca30",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 101bca30 states=130 blocks=8/8 clean=100 afault=30 asym=0 grade=contract judge=2 samecrash=24 inconclusive=0"
+  },
+  "10279380": {
+   "e": "10279380",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "raw": "10 mismatch(es), first at state 0 (callee-saved register) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=ebx 04f304f3/00000000 esp=0fbc37d4/0fbc37d4 clean=0 afault=5 asym=0 judge=2 states=2000 blocks=18/36 samecrash=5 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:8287377b,ecx:000004f4,edx:10c14ff8,ebx:04f304f3,esi:0f8971c0,edi:10110425,"
+  },
+  "10315a44": {
+   "e": "10315a44",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10315a44 states=368 blocks=13/13 clean=100 afault=268 asym=0 grade=contract judge=2"
+  },
+  "100ef610": {
+   "e": "100ef610",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 100ef610 states=159 blocks=8/8 clean=100 afault=59 asym=0 grade=contract judge=2 samecrash=17 inconclusive=0"
+  },
+  "10298b80": {
+   "e": "10298b80",
+   "tier": "fail",
+   "why": "call args",
+   "raw": "8 mismatch(es), first at state 256 (call args) fault 0/0 @00000000 0fbc36a0/0fbc36a4 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=0 afault=1427 asym=0 judge=2 states=2000 blocks=11/15 samecrash=1374 inconclusive=0 brokeframe=0 noret=0 call=0:fff00890/fff00890 in=eax:0fbc3fd4,ecx:0fbc3a6c,edx:10101010,ebx:10101010,esi:106124a7,edi:0fbc3fdc,ebp:0f8"
+  },
+  "10029be0": {
+   "e": "10029be0",
+   "tier": "fail",
+   "why": "edx",
+   "raw": "10 mismatch(es), first at state 25 (edx) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=edx 104ef6c3/10c14ff8 esp=0fbc37d8/0fbc37d8 clean=57 afault=167 asym=0 judge=2 states=2000 blocks=12/12 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:10b29ea0,ecx:104ef69f,edx:10c14ff8,ebx:107b720c,esi:10a582eb,edi:0f89fffc,ebp:00000003,e"
+  },
+  "1002d8e0": {
+   "e": "1002d8e0",
+   "tier": "fail",
+   "why": "fault",
+   "raw": "10 mismatch(es), first at state 14 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37cc clean=0 afault=169 asym=0 judge=2 states=2000 blocks=2/3 samecrash=10 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:10c14ff8,ecx:0f89238c,edx:cba2ca22,ebx:10212272,esi:106d22dc,edi:ffffffff,ebp:0f"
+  },
+  "10161f90": {
+   "e": "10161f90",
+   "tier": "fail",
+   "why": "fault",
+   "raw": "10 mismatch(es), first at state 1 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37cc clean=0 afault=4 asym=0 judge=2 states=2000 blocks=0/12 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:10c14ff8,ecx:0fa7ea00,edx:0f89461c,ebx:00000004,esi:d3561608,edi:04040404,ebp:10c12"
+  },
+  "10074770": {
+   "e": "10074770",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10074770 states=304 blocks=12/12 clean=100 afault=204 asym=0 grade=contract judge=2 samecrash=194 inconclusive=0"
+  },
+  "10266fd0": {
+   "e": "10266fd0",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "raw": "10 mismatch(es), first at state 1 (callee-saved register) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=edi 0f896e44/00000000 esp=0fbc37dc/0fbc37dc clean=0 afault=13 asym=0 judge=2 states=2000 blocks=9/13 samecrash=13 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f89162c,ecx:0f9787f0,edx:0f89b38c,ebx:105552ac,esi:ffffffff,edi:0f896e44"
+  },
+  "10067910": {
+   "e": "10067910",
+   "tier": "fail",
+   "why": "fault",
+   "raw": "10 mismatch(es), first at state 0 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc3764 clean=0 afault=15 asym=0 judge=2 states=2000 blocks=0/7 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:10adeca5,ecx:1086554f,edx:0f899b6c,ebx:00000000,esi:0fbc3af0,edi:10725e77,ebp:00000"
+  },
+  "101efff0": {
+   "e": "101efff0",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "raw": "10 mismatch(es), first at state 0 (callee-saved register) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=esi 00000004/00000008 esp=0fbc37d4/0fbc37d4 clean=0 afault=2 asym=0 judge=2 states=2000 blocks=23/50 samecrash=2 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:10043a08,ecx:5c6f0ef8,edx:00000090,ebx:00000010,esi:00000004,edi:00000004,"
+  },
+  "10027aa0": {
+   "e": "10027aa0",
+   "tier": "fail",
+   "why": "eax",
+   "raw": "10 mismatch(es), first at state 1 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 816e8170/80000000 esp=0fbc37d8/0fbc37d8 clean=0 afault=48 asym=0 judge=2 states=2000 blocks=0/18 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:10c14ff8,ecx:10377fe5,edx:0f89ac8f,ebx:ffffffff,esi:104b1166,edi:40404040,ebp:10353196,esp:0"
+  },
+  "10226180": {
+   "e": "10226180",
+   "tier": "fail",
+   "why": "fault",
+   "raw": "10 mismatch(es), first at state 0 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d0 clean=4 afault=0 asym=0 judge=2 states=2000 blocks=7/15 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc3cdc,ecx:00000000,edx:0f89fffc,ebx:00000001,esi:6f0bdc6d,edi:00000000,ebp:fffff"
+  },
+  "1019bf70": {
+   "e": "1019bf70",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "raw": "10 mismatch(es), first at state 1 (callee-saved register) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=esi 108cb27e/00000000 esp=0fbc37d8/0fbc37d8 clean=55 afault=80 asym=0 judge=2 states=2000 blocks=10/19 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:10c14ff8,ecx:0fbc3c3c,edx:00000004,ebx:0fbc3930,esi:108cb27e,edi:0f89f46"
+  },
+  "1015f9c0": {
+   "e": "1015f9c0",
+   "tier": "fail",
+   "why": "fault",
+   "raw": "10 mismatch(es), first at state 0 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37cc clean=0 afault=57 asym=2 judge=2 states=2000 blocks=6/13 samecrash=4 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:80000000,ecx:0f896274,edx:04040404,ebx:10833e59,esi:0fbc3df0,edi:00000003,ebp:10bf"
+  },
+  "1016fc60": {
+   "e": "1016fc60",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "raw": "10 mismatch(es), first at state 6 (callee-saved register) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=ebx 00000004/00000000 esp=0fbc37d8/0fbc37d8 clean=0 afault=31 asym=0 judge=2 states=2000 blocks=4/12 samecrash=29 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000001,ecx:0f892ee0,edx:1011c784,ebx:00000004,esi:00000004,edi:10c14ff8"
+  },
+  "10222aa0": {
+   "e": "10222aa0",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10222aa0 states=119 blocks=14/14 clean=100 afault=19 asym=0 grade=contract judge=2"
+  },
+  "10028eb0": {
+   "e": "10028eb0",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "raw": "10 mismatch(es), first at state 79 (callee-saved register) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=ebx 00000078/00000000 esp=0fbc37d4/0fbc37d4 clean=0 afault=270 asym=97 judge=2 states=2000 blocks=6/8 samecrash=170 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:10110b67,ecx:00000008,edx:0fbc3a18,ebx:00000078,esi:80000000,edi:00000"
+  },
+  "10259e30": {
+   "e": "10259e30",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10259e30 states=133 blocks=13/13 clean=100 afault=33 asym=0 grade=contract judge=2"
+  },
+  "10291800": {
+   "e": "10291800",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10291800 states=252 blocks=103/103 clean=100 afault=152 asym=0 grade=contract judge=2 samecrash=13 inconclusive=0"
+  },
+  "102c3e87": {
+   "e": "102c3e87",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 102c3e87 states=168 blocks=8/8 clean=100 afault=68 asym=0 grade=contract judge=2 samecrash=58 inconclusive=0"
+  },
+  "100ef870": {
+   "e": "100ef870",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "raw": "9 mismatch(es), first at state 75 (callee-saved register) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=esi 0fbc3910/00000000 esp=0fbc37d4/0fbc37d4 clean=1665 afault=301 asym=0 judge=2 states=2000 blocks=15/18 samecrash=301 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc3bf0,ecx:80000000,edx:1025b72f,ebx:0f892958,esi:0fbc3910,edi:00"
+  },
+  "102c36dc": {
+   "e": "102c36dc",
+   "tier": "fail",
+   "why": "fault",
+   "raw": "7 mismatch(es), first at state 1052 (fault) fault 0/-536870899 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc3794 clean=681 afault=1312 asym=0 judge=2 states=2000 blocks=12/24 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000020,ecx:00000014,edx:0fbc3fdc,ebx:0fbc3c64,esi:10c14ff8,edi:0fbc3fdc,eb"
+  },
+  "103159d3": {
+   "e": "103159d3",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "raw": "10 mismatch(es), first at state 0 (callee-saved register) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=ebp 0fbc3c48/0000000d esp=0fbc37d4/0fbc37d4 clean=0 afault=0 asym=0 judge=2 states=2000 blocks=0/5 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:a7f144c7,ecx:80000000,edx:0fbc3a1c,ebx:10b4cb05,esi:0fbc3fdc,edi:10236ab1,eb"
+  },
+  "10290900": {
+   "e": "10290900",
+   "tier": "fail",
+   "why": "edx",
+   "raw": "10 mismatch(es), first at state 0 (edx) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=edx 0fbc3707/0fbc370b esp=0fbc37d4/0fbc37d4 clean=0 afault=9 asym=0 judge=2 states=2000 blocks=11/15 samecrash=9 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f892cd8,ecx:0000000f,edx:00000000,ebx:0f89e7d0,esi:0000006e,edi:0f895678,ebp:10c14ff8,esp:0"
+  },
+  "10201f80": {
+   "e": "10201f80",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "raw": "10 mismatch(es), first at state 2 (callee-saved register) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=esi 0000000f/00000000 esp=0fbc37d8/0fbc37d8 clean=0 afault=43 asym=0 judge=2 states=2000 blocks=0/17 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f89b62c,ecx:0f890468,edx:104ebffe,ebx:1081ccc3,esi:0000000f,edi:10101010,"
+  },
+  "10266d20": {
+   "e": "10266d20",
+   "tier": "fail",
+   "why": "edx",
+   "raw": "10 mismatch(es), first at state 0 (edx) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=edx 00000001/00000000 esp=0fbc37dc/0fbc37dc clean=0 afault=18 asym=0 judge=2 states=2000 blocks=9/13 samecrash=18 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f89e460,ecx:10929c59,edx:00000001,ebx:0f89726c,esi:0f8952b4,edi:00000000,ebp:10697a51,esp:"
+  },
+  "10259980": {
+   "e": "10259980",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "raw": "10 mismatch(es), first at state 0 (callee-saved register) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=esi 0fbc3fdc/1033ced1 esp=0fbc37d8/0fbc37d8 clean=0 afault=5 asym=0 judge=2 states=2000 blocks=6/16 samecrash=1 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc3b1c,ecx:1033cec5,edx:00000001,ebx:0fbc3a64,esi:0fbc3fdc,edi:b20977b1,e"
+  },
+  "10002760": {
+   "e": "10002760",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10002760 states=151 blocks=12/12 clean=100 afault=51 asym=0 grade=contract judge=2 samecrash=47 inconclusive=0"
+  },
+  "10287740": {
+   "e": "10287740",
+   "tier": "fail",
+   "why": "memory",
+   "raw": "3 mismatch(es), first at state 4 (memory) fault 0/0 @0f89e1c0 0f8fbfed/0f8fbff0 x22 arena store=extra A:77/0f8fbfed B:80/0f8fbff0 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=24 afault=145 asym=0 judge=2 states=2013 blocks=34/212 samecrash=100 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:80000000,ecx:103b88b0,edx:80000003,ebx:00000001,esi:103ae7c7,edi:80000000,ebp:0f8"
+  },
+  "10164830": {
+   "e": "10164830",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10164830 states=132 blocks=14/14 clean=100 afault=32 asym=0 grade=contract judge=2"
+  },
+  "10251d60": {
+   "e": "10251d60",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10251d60 states=202 blocks=29/29 clean=100 afault=102 asym=0 grade=contract judge=2 samecrash=39 inconclusive=0"
+  },
+  "101c68a0": {
+   "e": "101c68a0",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 101c68a0 states=327 blocks=25/25 clean=100 afault=227 asym=1 grade=contract judge=2 samecrash=119 inconclusive=0"
+  },
+  "1022bf80": {
+   "e": "1022bf80",
+   "tier": "fail",
+   "why": "fault",
+   "raw": "10 mismatch(es), first at state 13 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc3778 clean=0 afault=87 asym=0 judge=2 states=2000 blocks=0/13 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:ffffffff,ecx:105fb3f8,edx:0000009a,ebx:10101010,esi:102fc7b5,edi:0000000f,ebp:800"
+  },
+  "10328413": {
+   "e": "10328413",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10328413 states=158 blocks=5/5 clean=100 afault=58 asym=0 grade=contract judge=2"
+  },
+  "1000fee0": {
+   "e": "1000fee0",
+   "tier": "fail",
+   "why": "fault",
+   "raw": "10 mismatch(es), first at state 13 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37e0/0fbc37d0 clean=134 afault=14 asym=0 judge=2 states=2000 blocks=6/46 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:10bd98da,ecx:00000008,edx:10c14ff8,ebx:80040110,esi:106e95d4,edi:0000008b,ebp:8"
+  },
+  "101d1d10": {
+   "e": "101d1d10",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 101d1d10 states=135 blocks=14/14 clean=100 afault=35 asym=0 grade=contract judge=2"
+  },
+  "100e2b30": {
+   "e": "100e2b30",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "raw": "10 mismatch(es), first at state 0 (callee-saved register) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=ebx 00000014/00000000 esp=0fbc37d4/0fbc37d4 clean=0 afault=2 asym=0 judge=2 states=2000 blocks=13/15 samecrash=2 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:1075e473,ecx:8a0aff05,edx:000000a0,ebx:00000014,esi:10a8c9fb,edi:00000019,"
+  },
+  "101a2ac0": {
+   "e": "101a2ac0",
+   "tier": "fail",
+   "why": "memory",
+   "raw": "10 mismatch(es), first at state 90 (memory) fault 0/0 @0f89e264 0f890005/0f89c020 x4 arena store=extra A:2/00000000 B:4/0000000f reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d8 clean=491 afault=162 asym=6 judge=2 states=2000 blocks=17/17 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f899dac,ecx:0f89daf0,edx:ffffffff,ebx:0fbc3a38,esi:10c14ff8,edi:05050505,ebp:800000"
+  },
+  "102553d0": {
+   "e": "102553d0",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 102553d0 states=706 blocks=34/34 clean=100 afault=606 asym=0 grade=contract judge=2"
+  },
+  "1022b1a0": {
+   "e": "1022b1a0",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 1022b1a0 states=240 blocks=40/40 clean=100 afault=140 asym=0 grade=contract judge=2"
+  },
+  "101e76f0": {
+   "e": "101e76f0",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 101e76f0 states=126 blocks=14/14 clean=100 afault=26 asym=0 grade=contract judge=2"
+  },
+  "10164500": {
+   "e": "10164500",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10164500 states=134 blocks=14/14 clean=100 afault=34 asym=0 grade=contract judge=2"
+  },
+  "10103a30": {
+   "e": "10103a30",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10103a30 states=158 blocks=10/10 clean=100 afault=58 asym=0 grade=contract judge=2 samecrash=57 inconclusive=0"
+  },
+  "102688a0": {
+   "e": "102688a0",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "raw": "10 mismatch(es), first at state 0 (callee-saved register) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=edi 0fbc3f64/00000000 esp=0fbc37dc/0fbc37dc clean=0 afault=2 asym=0 judge=2 states=2000 blocks=9/13 samecrash=2 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:10c11ccd,ecx:0fbc3fd0,edx:103894c2,ebx:0fbc3fdc,esi:1092a6cd,edi:0fbc3f64,e"
+  },
+  "103171dc": {
+   "e": "103171dc",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 103171dc states=317 blocks=14/14 clean=100 afault=217 asym=0 grade=contract judge=2 samecrash=217 inconclusive=0"
+  },
+  "10195140": {
+   "e": "10195140",
+   "tier": "fail",
+   "why": "fault",
+   "raw": "10 mismatch(es), first at state 0 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc3778 clean=0 afault=50 asym=0 judge=2 states=2000 blocks=4/12 samecrash=4 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000004,ecx:0f89425c,edx:04040404,ebx:00000004,esi:00000000,edi:00000001,ebp:1030"
+  },
+  "1032834b": {
+   "e": "1032834b",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 1032834b states=180 blocks=5/5 clean=100 afault=80 asym=0 grade=contract judge=2"
+  },
+  "10328207": {
+   "e": "10328207",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10328207 states=131 blocks=5/5 clean=100 afault=31 asym=0 grade=contract judge=2"
+  },
+  "10233b00": {
+   "e": "10233b00",
+   "tier": "fail",
+   "why": "edx",
+   "raw": "10 mismatch(es), first at state 1 (edx) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=edx 10a50dcc/10c14ff8 esp=0fbc37d4/0fbc37d4 clean=0 afault=19 asym=0 judge=2 states=2000 blocks=9/10 samecrash=19 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc3fdc,ecx:0f893250,edx:10c14ff8,ebx:00000085,esi:0f89225c,edi:0fbc3fdc,ebp:10c14ff8,esp:"
+  },
+  "10257e00": {
+   "e": "10257e00",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10257e00 states=274 blocks=8/8 clean=100 afault=174 asym=0 grade=contract judge=2 samecrash=174 inconclusive=0"
+  },
+  "101e7660": {
+   "e": "101e7660",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 101e7660 states=120 blocks=14/14 clean=100 afault=20 asym=0 grade=contract judge=2"
+  },
+  "10164280": {
+   "e": "10164280",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10164280 states=122 blocks=14/14 clean=100 afault=22 asym=0 grade=contract judge=2"
+  },
+  "10161070": {
+   "e": "10161070",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10161070 states=296 blocks=25/25 clean=100 afault=196 asym=4 grade=contract judge=2 samecrash=56 inconclusive=0"
+  },
+  "101614c0": {
+   "e": "101614c0",
+   "tier": "fail",
+   "why": "fault",
+   "raw": "10 mismatch(es), first at state 1 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d0 clean=15 afault=53 asym=5 judge=2 states=2000 blocks=7/16 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc3fdc,ecx:0f895928,edx:0f89e7e8,ebx:0fbc3fdc,esi:00000008,edi:0fbc3840,ebp:000"
+  },
+  "10266da0": {
+   "e": "10266da0",
+   "tier": "fail",
+   "why": "callee-saved register",
+   "raw": "10 mismatch(es), first at state 6 (callee-saved register) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=ebx 00000010/00000000 esp=0fbc37e4/0fbc37e4 clean=0 afault=10 asym=0 judge=2 states=2000 blocks=12/13 samecrash=8 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:80000000,ecx:00000000,edx:10101010,ebx:00000010,esi:7d5cc709,edi:1033eee8"
+  },
+  "10103a50": {
+   "e": "10103a50",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10103a50 states=150 blocks=17/17 clean=100 afault=50 asym=0 grade=contract judge=2 samecrash=50 inconclusive=0"
+  },
+  "10155e70": {
+   "e": "10155e70",
+   "tier": "fail",
+   "why": "fault",
+   "raw": "10 mismatch(es), first at state 2 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37cc clean=0 afault=8 asym=0 judge=2 states=2000 blocks=0/12 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f89b00c,ecx:0f8979d0,edx:00000001,ebx:00000004,esi:0f8989a4,edi:00000003,ebp:1046e"
+  },
+  "102a9a10": {
+   "e": "102a9a10",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 102a9a10 states=230 blocks=21/21 clean=100 afault=130 asym=0 grade=contract judge=2 samecrash=127 inconclusive=0"
+  },
+  "10210e00": {
+   "e": "10210e00",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10210e00 states=128 blocks=14/14 clean=100 afault=28 asym=0 grade=contract judge=2"
+  },
+  "102440f0": {
+   "e": "102440f0",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 102440f0 states=253 blocks=26/26 clean=100 afault=153 asym=0 grade=contract judge=2 samecrash=151 inconclusive=0"
+  },
+  "102a3da0": {
+   "e": "102a3da0",
+   "tier": "fail",
+   "why": "eax",
+   "raw": "10 mismatch(es), first at state 7 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0fa21170/1024d3fa esp=0fbc37d4/0fbc37d4 clean=0 afault=47 asym=2 judge=2 states=2000 blocks=10/12 samecrash=4 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:1024d3fa,ecx:00000001,edx:ffffffff,ebx:0f894764,esi:00000004,edi:10c14ff8,ebp:0f897080,esp:"
+  },
+  "10157b10": {
+   "e": "10157b10",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10157b10 states=1240 blocks=18/18 clean=797 afault=443 asym=0 grade=contract judge=2 samecrash=443 inconclusive=0"
+  },
+  "100b0390": {
+   "e": "100b0390",
+   "tier": "fail",
+   "why": "fault",
+   "raw": "10 mismatch(es), first at state 3 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc3754 clean=9 afault=117 asym=0 judge=2 states=2000 blocks=13/13 samecrash=117 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000002,ecx:0f89e358,edx:106878e2,ebx:00000004,esi:e5a689ea,edi:00000003,ebp:"
+  },
+  "100b61a0": {
+   "e": "100b61a0",
+   "tier": "fail",
+   "why": "fault",
+   "raw": "10 mismatch(es), first at state 3 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc3750 clean=0 afault=147 asym=2 judge=2 states=2000 blocks=6/28 samecrash=71 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:0f899c28,edx:80000000,ebx:0f89fffc,esi:00000002,edi:d354aa8b,ebp:10"
+  },
+  "1002a9b0": {
+   "e": "1002a9b0",
+   "tier": "fail",
+   "why": "call args",
+   "raw": "10 mismatch(es), first at state 0 (call args) fault 0/0 @00000000 00000000/10c15000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d8 clean=56 afault=55 asym=15 judge=2 states=2003 blocks=10/18 samecrash=1 inconclusive=0 brokeframe=0 noret=0 call=0:100351f0/100351f0 in=eax:0fbc3dac,ecx:10c14ff8,edx:0fbc3c8c,ebx:00000080,esi:0fbc38f0,edi:0f893728,ebp:0000008"
+  },
+  "101a1710": {
+   "e": "101a1710",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 101a1710 states=128 blocks=12/12 clean=100 afault=28 asym=0 grade=contract judge=2 samecrash=28 inconclusive=0"
+  },
+  "10156630": {
+   "e": "10156630",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10156630 states=256 blocks=15/15 clean=100 afault=156 asym=0 grade=contract judge=2 samecrash=110 inconclusive=0"
+  },
+  "10152e60": {
+   "e": "10152e60",
+   "tier": "gold",
+   "why": "",
+   "raw": "COWDIFF PASS 10152e60 states=100 blocks=3/3 clean=100 afault=0 asym=0 grade=contract judge=2"
+  }
+ }
+}
