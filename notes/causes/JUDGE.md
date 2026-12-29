@@ -22,3 +22,9 @@ Consequence: 393 units can never be gold and never be fixed by rules or repair l
 `tools/type64/run.py` (the tool the panel's type64 drops are built with) dies on a clean checkout of its own commit (aa83119c9 / ff4f4f871):
 `AttributeError: 'Unit' object has no attribute 'home'` — `conv.py:1564` calls `generic(live)`, which reaches `An.run` (`conv.py:343`) reading `s.u.home`, but `home`, `fro` and `fown` are only created in `reset()` (the next statement), and `load()` never initialises them.
 Fixed here in `load()` (`u.dt={}; u.ut={}; u.ph={}; u.fro={}; u.fown={}; u.home={}`), which `reset()` re-clears, so the analysis is unchanged. Without this the tool cannot run at all from scratch.
+
+## 2026-12-29 20:10 — side B's call door faults on the host where side A's model cannot
+
+For the `fault.ours-only.*` evidence lines, the judge's own raw line reads: `access fault: original 0, yours -1073741819, address 0x00000000` — our side died with a Windows access violation (0xC0000005) at address zero; the model side reports no fault. `runtime/pnx_gcall_judge.c` runs a guest call inside our host process, so a junk register/pointer from a test row can crash the host, while the model (`rt_call_indirect` on the `Guest`) has no host memory to violate. The unit texts are not the discriminator: **78 units pass with the identical door-call text shape and 124 crash with it** (measured over all true 64-bit fail/fault units by mask: none 1887, 0x0 81, 0x10 43).
+
+Asked for (section 9.2 forbids us to change the harness ourselves): turn a host access violation inside the door into a recorded guest-side fault on side B as well (so both sides fault and the row is equal), or restrict the fault compare to addresses both address spaces could actually raise. Scale: 2,011 true 64-bit units sit at fail/fault today (~9.4 board points). Six-case writeup: notes/causes/fault.ours-only.calls.md.

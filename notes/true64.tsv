@@ -7029,7 +7029,7 @@ entry	state	tier	needs	file
 101d6da0	true64	gold	-	free/YkSoldier_GetBaseClass_101d6da0.c
 101d6db0	true64	gold	-	free/YkSoldier_GetRuntimeClass_101d6db0.c
 101d6dc0	true64	error	-	free/YkSoldier_compare_small_101d6dc0.c
-101d6e00	true64	fail	-	free/YkSoldier_bit_math_small_101d6e00.c
+101d6e00	true64	gold	-	free/YkSoldier_bit_math_small_101d6e00.c
 101d6e20	true64	gold	-	free/YkSoldier_bit_math_small_a_101d6e20.c
 101d6e50	true64	fail	-	YkSoldier/YkSoldier_YkSoldier_ctor_step_FileMngSubmitPathKind1_inner_step_101d6e50.c
 101d6fe0	true64	fail	-	free/YkSoldier_ctor_101d6fe0.c
@@ -8893,7 +8893,7 @@ entry	state	tier	needs	file
 10265090	true64	-	-	free/CBaseAllocator_GetFreeCount_10265090.c
 102650d0	true64	gold	-	free/CBaseAllocator_NotifySample_102650d0.c
 102650f0	true64	fail	-	free/CBaseAllocator_Commit_102650f0.c
-102651b0	true64	error	-	free/CBaseAllocator_Decommit_102651b0.c
+102651b0	true64	nocompile	-	free/CBaseAllocator_Decommit_102651b0.c
 10265270	true64	gold	-	free/CBaseAllocator_Alloc_10265270.c
 102652a0	true64	-	-	free/CBaseAllocator_CSampleList_Remove_102652a0.c
 10265390	true64	timeout	-	free/CDynamicOutputPin_inner_query_interface_10265390.c
@@ -8959,7 +8959,7 @@ entry	state	tier	needs	file
 10267580	true64	fail	-	free/CPosPassThru_SetPositions_10267580.c
 102675d0	true64	fail	-	free/CPosPassThru_GetPositions_102675d0.c
 10267610	true64	fail	-	free/CPosPassThru_GetSeekingLongLong_10267610.c
-10267640	true64	fail	-	free/CPosPassThru_get_seeking_and_call_10267640.c
+10267640	true64	gold	-	free/CPosPassThru_get_seeking_and_call_10267640.c
 10267680	true64	fail	-	free/CPosPassThru_GetCurrentPosition_10267680.c
 102676a0	true64	fail	-	free/CPosPassThru_GetDuration_102676a0.c
 102676c0	true64	-	-	free/CPosPassThru_GetStopPosition_102676c0.c

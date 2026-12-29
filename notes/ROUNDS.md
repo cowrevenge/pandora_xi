@@ -1,13 +1,13 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-29T19:53:37. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-29T20:04:31. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 5323 |
+| gold, true 64-bit | 5325 |
 | waits for a function it calls | 2267 |
 | fail for their own reason | 2117 |
-| changed since it was judged | 374 |
+| changed since it was judged | 372 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
@@ -28,22 +28,22 @@ Written by tools/pnx_rules.py at 2026-12-29T19:53:37. Do not edit.
 | edx.other-value.calls | 52 | 3 | 0 |
 | call-args.calls | 48 | 3 | 10 |
 | memory.no-calls.float | 36 | 3 | 0 |
-| eax.original-is-0.calls | 34 | 2 | 0 |
+| eax.original-is-0.calls | 34 | 3 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 27 | 0 | 0 |
 | eax.other-value.no-calls | 26 | 2 | 2 |
 | edx.other-value.calls.signature-has-no-way-out | 23 | 0 | 0 |
-| call-count.calls | 23 | 1 | 1 |
-| eax.other-value.calls.float | 22 | 1 | 0 |
+| call-count.calls | 23 | 2 | 1 |
+| eax.other-value.calls.float | 22 | 2 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out.float | 22 | 0 | 0 |
 | callee-saved-register.ebp.ours-is-0.calls.signature-has-no-way-out | 19 | 0 | 0 |
 | fpu-control-word.calls.float | 19 | 1 | 10 |
 | out-of-region-write.no-calls.float | 19 | 1 | 0 |
 | memory.calls.float | 16 | 1 | 0 |
 | eax.ours-is-0.no-calls | 15 | 1 | 0 |
-| eax.ours-is-0.calls.float | 11 | 0 | 0 |
-| fault.ours-only.calls.float | 11 | 0 | 0 |
+| eax.ours-is-0.calls.float | 11 | 1 | 0 |
+| fault.ours-only.calls.float | 11 | 1 | 0 |
 | callee-saved-register.edi.other-value.calls.signature-has-no-way-out | 11 | 0 | 0 |
-| fault.ours-only.no-calls | 10 | 0 | 0 |
+| fault.ours-only.no-calls | 10 | 1 | 0 |
 | esp.calls | 9 | 0 | 0 |
 | out-of-region-write.calls.float | 8 | 0 | 0 |
 | edx.original-is-0.calls | 7 | 0 | 0 |
@@ -650,5 +650,54 @@ def fix(unit, ref, shim, ev):
     bad = []
     int_re = re.compile(
         r'\b(?:uint32_t|uint64_t|uintptr_t|int32_t|int64_t|int|unsigned)\
+```
+
+### eax.original-is-0.calls, 34 units
+
+for example 10203460, 10152920, 1026e160, 1013eff0, 1017ad70, 101cc330
+
+```
+RULE by basalt2:
+import re
+
+def fix(unit, ref, shim, ev):
+    if ev.get('reg') not in (None, 'eax'):
+        return None
+    
+    lines = unit.split('\n')
+    out = []
+    changed = False
+    
+    for i, line in enumerate(lines):
+        stripped = line.strip()
+        
+        # Pattern: var = (call(...), 0u);  or  var = (call(...), cast);
+        # Should be: var = call(...);
+        m = re.match(r'^(\s+)(\w+)\s*=\s*\(\s*(\w+\s*\([^)]+\))\s*,\s*[^)]+\)\s*;\s*$', line)
+        if m:
+            indent, var, call_expr = m.groups()
+            # Check if reference uses the call result
+            ref_body = ref
+            if var in ref_body or re.search(r'=\s*\w+\s*\(', ref_body):
+                out.append(indent + var + ' = ' + call_expr + ';')
+                changed = True
+                continue
+        
+        # Pattern: *out_eax = (call(...), 0u);
+        m = re.match(r'^(\s+)\*out_eax\s*=\s*\(\s*(\w+\s*\([^)]+\))\s*,\s*0u?\s*\)\s*;\s*$', line)
+        if m:
+            indent, call_expr = m.groups()
+            out.append(indent + '*out_eax = ' + call_expr + ';')
+            changed = True
+            continue
+        
+        out.append(line)
+    
+    if not changed:
+        return None
+    
+    return '\n'.join(out)
+
+RESULT: The rule changed 0 of 34 units. 
 ```
 

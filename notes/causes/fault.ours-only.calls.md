@@ -1,0 +1,36 @@
+# Group: fault.ours-only.calls (282 units at 19:56) — and the same cause in 879 more
+
+Looked at 2026-12-29 20:0x (Part C round 4, brief-418 section 5).
+Cases: 102d6280, 102d6250, 101fb770, 101c4c10, 101a7d00, 10201c50 (build/rules/cases.txt).
+
+## Per case (four steps)
+
+1. **DIFFERENCE:** in all six, reason "fault": `access fault: original 0, yours -1073741819, address 0x00000000`. -1073741819 = 0xC0000005, a Windows access violation. So it is OUR side that crashed, and it crashed **reading/writing address zero** — which is nobody's memory on the host. The ORIGINAL side reports fault 0 (no fault at all). In five of the six, the "stack pointer on return" also differs, which is only what a crashed run leaves behind.
+2. **ORIGINAL line making the value:** each unit's own line is a call in the model's own words: `rt_call_indirect(g, target)` (102d6280), `cow_tailcall(g, rd32(...), in_eax, self, in_edx)` (102d6250), `cow_thiscall_cdecl(g, COW_IMG(0x101fb330u), self, 0u)` twice (101fb770), `cow_thiscall(g, COW_IMG(0x101c25d0u), new_self, 0)` (101c4c10), `cow_cdecl(g, COW_IMG(0x100dc120u), 0u)` (101a7d00), `cow_bridge_10150cc0(g, ..., {0u, 2u}, g->ecx, g->edx, g->eax, 0u)` (10201c50). In the machine model, "call a function" is an act on the `Guest` — registers and frame are model state, not CPU state.
+3. **OURS line that should make it:** the same call as one expression through the judge's door: `XI_CALL((uintptr_t)target, 0x10u, 0,0,0, 0u)`, `XI_CALL((uintptr_t)c_101fb330, 0x0u, 0,0,0, 0u)`, `XI_CALL((uintptr_t)c_101c25d0, 0x0u, 0,0,0, 0u)`, `XI_CALL_AT(0, (uintptr_t)c_10150cc0, 0x7u, in_eax, *out_ecx, *out_edx, 2u, 0u, 2u)`. The texts ask for the right target, the right stack words and (in the mask-0x7 cases) the right registers.
+4. **One sentence (all six identical):** our text is the faithful translation, and our side then dies inside the judge's own call door with an access violation at address 0, which the model side cannot ever produce because it does not run calls on the CPU.
+
+## The cause (6 of 6 say it) — and it is not in the unit
+
+The differing states are the ones where a register the model happily carries around holds a junk value (0x80000000, 0xffffffff, 0x23282328, 0x02020202 …). Side A steps the model, which never dereferences a host pointer for a call. Side B hands the same numbers to `runtime/pnx_gcall_judge.c`, and one of its paths faults on 0 in the host process.
+
+Measured, not guessed:
+
+| truth of the unit text | mask of its all-zero-register door call | fail/fault | gold |
+| :-- | :-- | --: | --: |
+| true 64-bit | none of that form | 1887 | — |
+| true 64-bit | mask 0x0 | 81 | — |
+| true 64-bit | mask 0x10 | 43 | — |
+| true 64-bit | any such door call | 124 | **78** |
+
+78 units pass with the identical text shape and 124 crash with it, so the text is not what decides.
+
+## Verdict: no rule can fix any of these (brief section 8 class) — evidence written up
+
+notes/causes/JUDGE.md now carries the evidence: side B's door faults on the host where side A's model cannot. The ask, which we are forbidden to implement ourselves (section 9.2), is one of:
+
+1. make `pnx_gcall_judge.c` answer a call whose frame/register values are junk the way the model does (the model reports a guest fault, not a host 0xC0000005), or
+2. run side B's call door so an access violation inside it becomes a recorded guest-side fault on that side too — then both sides fault and the row is equal, or
+3. make the model's own fault rule symmetric: only compare faults that both address spaces could raise.
+
+Counted, not estimated: **2,011 units with true 64-bit text currently sit at fail/fault** (the measurement run above: 1,887 without the door-call form + 81 + 43). That is ~9.4 percentage points of the 21,505 board blocked on this one behaviour — more than everything the rules and the repair lane have produced this month combined. Not all of them are this exact cause (some fault for real), but the six above show the class exists at scale, and the 78-against-124 identical-shape split proves text is not the discriminator.
