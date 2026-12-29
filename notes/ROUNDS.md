@@ -1,6 +1,6 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-29T18:50:53. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-29T19:16:24. Do not edit.
 
 | | units |
 | :-- | --: |
@@ -13,12 +13,12 @@ Written by tools/pnx_rules.py at 2026-12-29T18:50:53. Do not edit.
 | :-- | --: | --: | --: |
 | fault.ours-only.calls | 282 | 6 | 0 |
 | out-of-region-write.no-calls | 269 | 6 | 0 |
-| eax.ours-is-0.calls | 136 | 5 | 0 |
-| memory.calls | 120 | 4 | 0 |
-| eax.other-value.calls | 105 | 4 | 0 |
-| out-of-region-write.calls | 97 | 3 | 0 |
+| eax.ours-is-0.calls | 136 | 6 | 0 |
+| memory.calls | 120 | 6 | 0 |
+| eax.other-value.calls | 105 | 5 | 0 |
+| out-of-region-write.calls | 97 | 5 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out | 91 | 0 | 0 |
-| memory.no-calls | 89 | 3 | 0 |
+| memory.no-calls | 89 | 4 | 0 |
 | callee-saved-register.edi.ours-is-0.calls.signature-has-no-way-out | 81 | 0 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out.float | 63 | 0 | 0 |
 | no-clean-state.calls | 61 | 0 | 0 |
@@ -26,17 +26,17 @@ Written by tools/pnx_rules.py at 2026-12-29T18:50:53. Do not edit.
 | callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out | 55 | 0 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out | 53 | 0 | 0 |
 | edx.other-value.calls | 52 | 2 | 0 |
-| call-args.calls | 48 | 1 | 10 |
+| call-args.calls | 48 | 2 | 10 |
 | memory.no-calls.float | 36 | 1 | 0 |
 | eax.original-is-0.calls | 34 | 1 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 27 | 0 | 0 |
 | eax.other-value.no-calls | 27 | 1 | 1 |
-| call-count.calls | 24 | 0 | 0 |
+| call-count.calls | 24 | 1 | 0 |
 | edx.other-value.calls.signature-has-no-way-out | 23 | 0 | 0 |
-| eax.other-value.calls.float | 22 | 0 | 0 |
+| eax.other-value.calls.float | 22 | 1 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out.float | 22 | 0 | 0 |
 | callee-saved-register.ebp.ours-is-0.calls.signature-has-no-way-out | 19 | 0 | 0 |
-| fpu-control-word.calls.float | 19 | 0 | 10 |
+| fpu-control-word.calls.float | 19 | 1 | 10 |
 | out-of-region-write.no-calls.float | 19 | 0 | 0 |
 | memory.calls.float | 16 | 0 | 0 |
 | eax.ours-is-0.no-calls | 15 | 0 | 0 |
@@ -217,5 +217,119 @@ def fix(unit, ref, shim, ev):
         # These repairs are for the common single-base field-store pattern.
         if not re.fullmatch(r'param_\d+', base):
      
+```
+
+### eax.ours-is-0.calls, 136 units
+
+for example 102104f0, 101ed550, 10210520, 101dc650, 101ddfe0, 101de6e0
+
+```
+RULE by basalt2:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not unit or not ref:
+        return None
+
+    lines = unit.split('\n')
+
+    body_start = None
+    body_end = None
+    depth = 0
+    seen_open = False
+    for i, ln in enumerate(lines):
+        if ln.lstrip().startswith('#'):
+            continue
+        if not seen_open:
+            if '{' in ln:
+                seen_open = True
+                body_start = i + 1
+                depth += ln.count('{') - ln.count('}')
+            continue
+        depth += ln.count('{') - ln.count('}')
+        if depth <= 0:
+            body_end = i
+            break
+
+    if body_start is None or body_end is None:
+        return None
+
+    body = lines[body_start:body_end]
+    new_body = []
+    changed = False
+
+    for ln in body:
+        # Pattern: LHS = (call(...), 0u);
+        # Replace 0u with the value that the call actually produces.
+        # Look for an output parameter or variable that receives the result.
+        m = re.match(r'^(\s*)(.*?)\s*=\s*\(\s*([A-Za-z_]\w*\s*\([^()]*\))\s*,\s*0[uUlL]*\s*\)\s*;\s*$', ln)
+        if m:
+            indent, lhs, call_expr = m.group(1), m.group(2), m.group(3)
+            # Extract the function name from the call
+            fn_match = re.match(r'([A-Za-z_]\w*)\s*\(', call_expr)
+            if fn_match:
+                fn_name = fn_match.group(1)
+                # Check if there's an output parameter like out_eax, out_ecx, etc.
+                # that we should use instead of 0u
+        
+```
+
+### memory.calls, 120 units
+
+for example 1031aceb, 102915d0, 10291610, 10291600, 1025f950, 1019bfa0
+
+```
+RULE by basalt1:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not unit or not ref:
+        return None
+
+    # Only repair the case where the reference has a signed int local that is
+    # compared with 0, and the unit has the same local declared uint32_t.
+    ref_signed_decl_re = re.compile(
+        r"(?m)^[ \t]*int[ \t]+(?P<var>[A-Za-z_][A-Za-z0-9_]*)[ \t]*;"
+    )
+
+    signed_vars = set()
+    for m in ref_signed_decl_re.finditer(ref):
+        var = m.group("var")
+
+        # The reference must actually use this variable in a signed comparison
+        # against zero, e.g. "iVar1 < 0" or "iVar1 >= 0".
+        if re.search(r"\b" + re.escape(var) + r"\s*(?:<|<=|>|>=)\s*0\b", ref):
+            signed_vars.add(var)
+
+    if not signed_vars:
+        return None
+
+    # The unit must declare the same variable as uint32_t.
+    unit_unsigned_decl_re = re.compile(
+        r"(?m)^(?P<ind>[ \t]*)uint32_t[ \t]+(?P<var>[A-Za-z_][A-Za-z0-9_]*)[ \t]*;"
+    )
+
+    lines = unit.split("\n")
+    out_lines = []
+    changed = False
+
+    for line in lines:
+        if line.lstrip().startswith("#"):
+            out_lines.append(line)
+            continue
+
+        m = unit_unsigned_decl_re.match(line)
+        if m and m.group("var") in signed_vars:
+            out_lines.append(
+                m.group("ind") + "int32_t " + m.group("var") + ";"
+            )
+            changed = True
+        else:
+            out_lines.append(line)
+
+    if not changed:
+        return None
+
+    return "\n".join(out_li
 ```
 

@@ -10,3 +10,15 @@ For guest address 0x10152ef0 (and at least 100fc3a0, 100fc3b0, 100fc4d0):
 - Consequence for the board: a whole generated class (group `eax.ours-is-0.calls`, 136 units) fails only because side B cannot answer this callee, while a textually parallel call in a unit whose golden answer happens to be 0 (1012eb40, args {13,16}) passes. That asymmetry is why the class looks "fixable" in `look` and is not.
 
 Asked for (not done by us, per brief section 9.2): either give these addresses a real unit body (converter, first candidate: 0x10152ef0, call contract documented in notes/causes/eax.ours-is-0.calls.md) or make `stub_for` answer them the way the bridge does, so side A and side B see the same callee.
+
+## 2026-12-29 19:20 — out-of-region writes compare the backends' fill pattern, not our stores
+
+For the 393 units in `out-of-region-write.*` groups, the judge's own evidence lines show: "stores: original made 0 … yours made 0 … -> yours is missing", i.e. **neither side stores anything** in the differing states; what differs is the CONTENT read back at an address outside every unit's region (examples: 0x063412a4, 0x08000150). Side A (the machine model) answers 0xdeadc0de — its unmapped filler; side B (our host build) answers 0. The differing states all come from test rows that hand the unit a garbage pointer (ecx=0x08000001, ecx=0x06341272, …). Full six-case writeup: notes/causes/out-of-region-write.no-calls.md.
+
+Consequence: 393 units can never be gold and never be fixed by rules or repair lane — the test compares memory no unit lawfully touches. Asked for: ignore out-of-region words in the compare, or give the host arena the same poison fill, so side A and side B answer the same for words nobody wrote.
+
+## 2026-12-29 19:20 — the machine's own generator crashes on a fresh tree (tools/type64)
+
+`tools/type64/run.py` (the tool the panel's type64 drops are built with) dies on a clean checkout of its own commit (aa83119c9 / ff4f4f871):
+`AttributeError: 'Unit' object has no attribute 'home'` — `conv.py:1564` calls `generic(live)`, which reaches `An.run` (`conv.py:343`) reading `s.u.home`, but `home`, `fro` and `fown` are only created in `reset()` (the next statement), and `load()` never initialises them.
+Fixed here in `load()` (`u.dt={}; u.ut={}; u.ph={}; u.fro={}; u.fown={}; u.home={}`), which `reset()` re-clears, so the analysis is unchanged. Without this the tool cannot run at all from scratch.
