@@ -637,6 +637,12 @@ def main():
         return judge_main(sys.argv[2])
     if cmd == 'loop':
         return loop()
+    if cmd == 'after':                                           # a drop started this: 40 minutes for the farm first
+        log = open(LOG, 'a', encoding='utf-8')
+        log.write(time.strftime('%m/%d %H:%M:%S ') + 'the loop starts in 40 minutes, the farm judges first\n')
+        log.flush()
+        time.sleep(int(os.environ.get('PNX_RULES_WAIT', '2400')))
+        cmd = 'start'
     if cmd == 'start':
         if os.path.isfile(FINISH):
             os.remove(FINISH)

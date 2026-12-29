@@ -579,6 +579,7 @@ def _ref_stub_block(entry, caller_text, under_test=()):
     exactly that before this exclusion). It keeps its real body, which is also the honest reading - it is under test.
     """
     skip = set(under_test) | {entry}
+    STUBS.MODERN = STUBS.modern(entry)                           # the new test, or the one this gold unit passed
     texts, covered, refused = [], set(), {}
     want = list(STUBS.caller_callees(caller_text, exclude=entry))
     if STUB_SEAM222:
@@ -597,7 +598,7 @@ def _ref_stub_block(entry, caller_text, under_test=()):
             continue
         t, reason = STUBS.stub_for(ce)
         if (not t) and getattr(STUBS, 'STUB_FORCE', False) \
-                and (reason or '').startswith('original reads g->') and not _callee_gold_force(ce):
+                and (reason or '').startswith('original reads g->') and STUBS.MODERN:
             # STUBFORCE (PNX_STUB_FORCE=1, default off): the refusal is a flow-blind text scan, and the alternative
             # is linking a callee body the judge has NOT proven. A gold callee keeps its real body.
             t, reason = STUBS.stub_for(ce, force=True)
@@ -614,6 +615,8 @@ def _ref_stub_block(entry, caller_text, under_test=()):
             ' through the\n   vendor\'s own call helpers. Judge build only - never in src/native, never in the'
             ' x64 DLL. */\n'
             'Guest *pnx_ref_guest;\n')
+    if STUBS.MODERN:
+        head += 'uint32_t pnx_ref_ecx;\n'
     if getattr(STUBS, 'STUB_ESP', False):
         # STUBESP (tools/judge_stubs.py): how far below its entry esp the unit under test keeps its own frame on
         # the guest stack. _paste_stubs binds pnx_ref_floor from it next to pnx_ref_guest; a stub whose callee
@@ -655,6 +658,7 @@ def _paste_stubs(shim_txt, entry, stub_src):
             + '\n    pnx_ref_guest = g;   /* reference stubs run the vendor version in THIS guest */'
             + ('\n    pnx_ref_floor = PNX_REF_DEPTH ? (g->esp - PNX_REF_DEPTH) : 0u;'
                if 'PNX_REF_DEPTH' in stub_src else '')
+            + ('\n    pnx_ref_ecx = g->ecx;' if 'uint32_t pnx_ref_ecx;' in stub_src else '')
             + out[m2.end():])
 
 

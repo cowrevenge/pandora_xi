@@ -616,6 +616,21 @@ class Lane:
             out[e] = hit[1]
         return out
 
+    def stubbed(self, c):
+        """True when the judge answers calls to c with the original function, so c cannot be the cause."""
+        memo = self.__dict__.setdefault('_stub_memo', {})
+        if c not in memo:
+            try:
+                sys.path.insert(0, HERE)
+                import judge_stubs as S                          # noqa: E402
+                t, why = S.stub_for(c)
+                if not t and S.STUB_FORCE and (why or '').startswith('original reads g->'):
+                    t, why = S.stub_for(c, force=True)
+                memo[c] = bool(t)
+            except Exception:                                    # noqa: BLE001 - not sure = treat as not proven
+                memo[c] = False
+        return memo[c]
+
     def refill(self):
         """Failed units with a FAIL line newer than the unit's text, best first."""
         store = load_json(STORE, {})
@@ -649,10 +664,19 @@ class Lane:
             if st.st_size > maxb or st.st_mtime > t_raw:        # the line must describe the text on disk
                 continue
             row = self.rows.get(e) or {}
+            line = hashlib.sha1(raw.encode('utf-8', 'replace')).hexdigest()[:12]
+            if row.get('res') and row.get('res') != 'gold' and row.get('raw') != line:
+                try:
+                    t_row = time.mktime(time.strptime(str(row.get('ts'))[:19], '%Y-%m-%dT%H:%M:%S'))
+                except (ValueError, TypeError):
+                    t_row = 0.0
+                if t_raw > t_row:
+                    with self.lock:
+                        row = self.rows[e] = {'n': 0, 'hist': [], 'raw': line}
             if row.get('mtime') == int(st.st_mtime) and (row.get('res') in ('gold', 'nochange')
                                                            or row.get('n', 0) >= maxn):
                 continue                                         # this text has its answer, or was asked enough
-            unproven = sorted(c for c in graph.get(e, ()) if c not in gold)
+            unproven = sorted(c for c in graph.get(e, ()) if c not in gold and not self.stubbed(c))
             if unproven:
                 n_blocked += 1
             else:
@@ -760,8 +784,9 @@ class Lane:
                          'a difference that happens inside one of them cannot be fixed in UNIT: answer NOCHANGE '
                          'and name it.' % ', '.join(names))
         elif '#include "' in unit.split('{')[0].split('\n', 3)[-1]:
-            evidence += ('\nevery function UNIT calls is already proven correct, so the difference comes from '
-                         "UNIT's own body, its parameters, or SHIM.")
+            evidence += ('\nin this test every function UNIT calls behaves exactly like the original one. Do not '
+                         'blame a called function. The difference comes from what UNIT passes to it, what UNIT does '
+                         "with its result, or the rest of UNIT's own body.")
         messages = [{'role': 'system', 'content': SYSTEM},
                     {'role': 'user', 'content': user_message(e, name, unit, lift, shim_for_prompt(e),
                                                              evidence, hist)}]

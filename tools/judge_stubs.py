@@ -90,14 +90,41 @@ STUB_ESP = (os.environ.get('PNX_STUB_ESP') or '1').strip().lower() in ('1', 'on'
 # stub; forcing the stub for a refused callee that is NOT gold (a gold callee keeps its real, proven body)
 # makes it 9,485. A forced stub can turn a row red that a perfect stub would turn gold; it cannot make a wrong
 # unit gold, because side A still runs the original chain. judge_native decides per callee; this only allows it.
-STUB_FORCE = (os.environ.get('PNX_STUB_FORCE') or '0').strip().lower() in ('1', 'on', 'yes', 'true')
+STUB_FORCE = (os.environ.get('PNX_STUB_FORCE') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+
+
+# WHICH TEST A UNIT GETS. A unit that was gold when notes/stub_old.json was written keeps the very test it passed,
+# byte for byte. Every other unit is judged on its own code: each call it makes is answered by the original, also
+# where the text scan above refuses. judge_native sets this per caller, before it asks for the stubs.
+MODERN = False
+_OLD_TEST = {'at': None, 'set': None}
+
+
+def modern(entry):
+    """True when this caller gets the new test. No list on disk = nobody does."""
+    p = os.path.join(ROOT, 'notes', 'stub_old.json')
+    try:
+        at = os.path.getmtime(p)
+        if _OLD_TEST['at'] != at:
+            with open(p, encoding='utf-8') as fh:
+                _OLD_TEST['set'] = set(json.load(fh))
+            _OLD_TEST['at'] = at
+    except (OSError, ValueError):
+        return False
+    return entry not in _OLD_TEST['set']
 
 
 def frame_depth(caller_text):
     """Bytes below its entry esp that the unit under test keeps on the guest stack (0 if none), with slack."""
-    if not caller_text or 'pnx_sp0_src' not in caller_text:
+    if not caller_text:
         return 0
     deep = 0
+    if MODERN and '#define XI_TYPED' in caller_text:
+        for m in re.finditer(r'XI_(?:AT|CALL_AT)\((-\d+)|xi_my \+ \((-\d+)\)|\b[A-Za-z_]\w*\((-\d+),', caller_text):
+            deep = max(deep, -int(m.group(1) or m.group(2) or m.group(3)))
+        return ((deep + 15) & ~15) + 0x40
+    if 'pnx_sp0_src' not in caller_text:
+        return 0
     for m in re.finditer(r'pnx_sp0 \+ \((-\d+)\)', caller_text):
         deep = max(deep, -int(m.group(1)))
     for m in re.finditer(r'pnx_sp0_src \+ \(uint32_t\)\((-\d+)\)', caller_text):
@@ -226,6 +253,18 @@ def return_type(header_path):
     m = re.search(r'(?m)^([A-Za-z_][\w\s\*]*?)\b(\w+)\s*\([^;]*\)\s*;', re.sub(r'/\*.*?\*/', '', txt, flags=re.S))
     t = re.sub(r'\s+', ' ', m.group(1)).strip() if m else ''
     return t if t.endswith('*') or t == 'uintptr_t' else None
+
+
+def declared_return(header_path):
+    """The return type the callee's own header declares ('void' included), or None when it cannot be read."""
+    try:
+        txt = open(header_path, encoding='utf-8', errors='replace').read()
+    except (OSError, TypeError):
+        return None
+    txt = re.sub(r'/\*.*?\*/', '', txt, flags=re.S)
+    txt = re.sub(r'(?m)^[ \t]*#[^\n]*(?:\\\n[^\n]*)*', '', txt)
+    m = PROTOTYPE.search(txt)
+    return re.sub(r'\s+', ' ', m.group(1)).strip() if m else None
 
 
 def _split_args(arglist):
@@ -572,6 +611,9 @@ def stub_for(entry, want_name=None, force=False):
     prot = ', '.join('%s %s' % (c, n) for (c, n) in params) or 'void'
     retctype = 'uint32_t' if ret != 'void' else 'void'
     typed_ret = return_type(idx.get('h')) if ret != 'void' else None
+    _decl = declared_return(idx.get('h')) if MODERN else None
+    if _decl and _decl != (typed_ret or retctype):
+        typed_ret = _decl
     # the name in brackets: a true 64-bit header may define a macro of this name for its old callers
     lines.append('%s (%s)(%s) {' % (typed_ret or retctype, name, prot))
     lines.append('    Guest *g = pnx_ref_guest;   /* the guest the unit under test is running */')
@@ -585,6 +627,25 @@ def stub_for(entry, want_name=None, force=False):
         else:
             lines.append('    if (pnx_ref_floor && g->esp > pnx_ref_floor) g->esp = pnx_ref_floor;   '
                          '/* below the caller\'s own frame */')
+    _kept = []
+    if MODERN:
+        # A caller that does not care hands 0 for a register it never read. Written into the one shared guest that 0
+        # stays there after the call, and the row fails with `ours is 0` for a unit that is right. A callee gives
+        # ebx, esi, edi and ebp back as it got them, so the caller's own value is put back when it did.
+        for (_r, _p) in (list(reg_in) + list(extra_reg_in)):
+            if _r in ('ebx', 'esi', 'edi', 'ebp') and _r not in [k[0] for k in _kept]:
+                _kept.append((_r, _p))
+                lines.append('    const uint32_t pnx_keep_%s = g->%s;' % (_r, _r))
+        # what the original reads and our signature does not name: the value the unit itself put in the register,
+        # and for ecx, when it put none there, the `this` it was entered with
+        _outs = dict((_r, _p) for (_r, _p) in reg_out)
+        for _r in missing:
+            _p = _outs.get(_r)
+            _live = '(%s && (uint32_t)*%s && (uint32_t)*%s != g->%s)' % (_p, _p, _p, _r) if _p else '0'
+            if _r == 'ecx':
+                lines.append('    g->ecx = %s ? (uint32_t)%s : pnx_ref_ecx;' % (_live, '*' + _p if _p else '0u'))
+            elif _p and _r in ('eax', 'edx'):
+                lines.append('    if %s g->%s = (uint32_t)*%s;' % (_live, _r, _p))
     for (regname, pname) in (list(reg_in) + list(extra_reg_in) + list(state_in or [])):
         lines.append('    g->%s = (uint32_t)%s;' % (regname, pname))
     if _xst and _xtop:
@@ -616,8 +677,12 @@ def stub_for(entry, want_name=None, force=False):
         lines.append('    g->esp = pnx_ref_esp0;')
     for (regname, pname) in reg_out:
         lines.append('    if (%s) *%s = g->%s;' % (pname, pname, regname))
-    if ret == 'void':
+    for (_r, _p) in _kept:
+        lines.append('    if (g->%s == (uint32_t)%s) g->%s = pnx_keep_%s;' % (_r, _p, _r, _r))
+    if typed_ret == 'void' or (ret == 'void' and not typed_ret):
         lines.append('    return;')
+    elif ret == 'void':
+        lines.append('    return (%s)g->eax;' % typed_ret)
     elif typed_ret:
         lines.append('    return (%s)pnx_ref_r;' % typed_ret)
     elif ret == 'u32':

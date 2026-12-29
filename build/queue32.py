@@ -370,7 +370,7 @@ def unanswered(have, e):
     if not reasons or not is_noanswer_rec(v):
         return False
     tries = int(v.get('na') or 0)
-    return tries < int(os.environ.get('PNX_DRAIN_NOANSWER_MAX', '2'))
+    return tries < int(os.environ.get('PNX_DRAIN_NOANSWER_MAX', '6'))
 
 
 def asked_at(v):
@@ -481,7 +481,7 @@ def _pool(have):
         # keeps any of them from owning a core.
         rows = [e for e, v in sorted((have or {}).items())
                 if is_noanswer_rec(v)
-                and int(v.get('na') or 0) < int(os.environ.get('PNX_DRAIN_NOANSWER_MAX', '2'))]
+                and int(v.get('na') or 0) < int(os.environ.get('PNX_DRAIN_NOANSWER_MAX', '6'))]
         sizes = unit_sizes()
         rows.sort(key=lambda e: (sizes.get(e, 0), e))
         print('  noanswer: %d rows hold a reason the prover itself does not call an answer (%s)'
