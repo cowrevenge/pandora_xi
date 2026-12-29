@@ -1,17 +1,17 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-29T16:54:26. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-29T16:58:39. Do not edit.
 
 | | units |
 | :-- | --: |
 | gold, true 64-bit | 5301 |
-| waits for a function it calls | 2264 |
+| waits for a function it calls | 2266 |
 | fail for their own reason | 2141 |
 | changed since it was judged | 372 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 282 | 2 | 0 |
+| fault.ours-only.calls | 282 | 3 | 0 |
 | out-of-region-write.no-calls | 269 | 2 | 0 |
 | eax.ours-is-0.calls | 136 | 1 | 0 |
 | memory.calls | 120 | 1 | 0 |

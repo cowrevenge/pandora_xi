@@ -27,3 +27,6 @@ at	rule	group	units	changed	tested	gold
 2026-12-29T16:54:17	out_of_region_write_calls_68ccbb	out-of-region-write.calls	97	0	0	0
 2026-12-29T16:54:19	out_of_region_write_calls_a923c2	out-of-region-write.calls	97	33	0	0
 2026-12-29T16:54:19	out_of_region_write_calls_54b490	out-of-region-write.calls	97	0	0	0
+2026-12-29T16:57:31	fault_ours_only_calls_f69a79	fault.ours-only.calls	150	56	12	0
+2026-12-29T16:57:32	fault_ours_only_calls_0d39ff	fault.ours-only.calls	150	0	0	0
+2026-12-29T16:58:35	fault_ours_only_calls_85da7f	fault.ours-only.calls	150	14	11	0
