@@ -12,7 +12,7 @@ void NetCellFont_SetState10ForIndex58(struct o_101190f0_0 *param_1, uintptr_t in
     uintptr_t pnx_callee_esi = 0u;
     if (((int16_t)0) < ((int16_t)param_1->f_58))
     {
-        ((XI_AT(-12) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)param_1, 16u, in_eax, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        ((XI_AT(-12) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)param_1, 16u, (uintptr_t)(int32_t)(int16_t)param_1->f_58, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     return;
 }

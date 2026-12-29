@@ -40,7 +40,7 @@ L_1011cea4:;
     t6 = (uintptr_t)(((*arg1) + (2)));
     *arg1 = (struct o_1011ce80_v2 *)t6;
     *out_edx = edx;
-    t7 = Sjis_ToJisIndex(0u, (struct o_1011c940_1 *)edi, in_eax, ecx, out_edx);
+    t7 = Sjis_ToJisIndex(0u, (struct o_1011c940_1 *)edi, t2, ecx, out_edx);
     t8 = (*out_edx);
     *out_edx = t8;
     return t7;

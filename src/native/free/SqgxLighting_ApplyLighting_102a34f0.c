@@ -73,7 +73,7 @@ void SqgxLighting_ApplyLighting(struct o_102a34f0_0 *arg1, uintptr_t in_esi, dou
     l_18 = (uintptr_t)(&l_10);
     t3 = arg1->f_1c;
     *(&l_10.f_8) = t3;
-    d4 = (double)((float)xi_fr(pnx_fcw, ((double)g_1032961c) - ((double)arg1->f_30)));
+    d4 = (double)((float)xi_fr(pnx_fcw, (double)((float)g_1032961c - (float)arg1->f_30)));
     *((float *)&l_10.f_c) = (float)((float)d4);
     *out_eax = (uintptr_t)(&l_10);
     *out_edx = t3;

@@ -1,13 +1,13 @@
 {
- "at": "2026-12-29T20:47:28",
+ "at": "2026-12-29T22:59:45",
  "boxed": 10087,
  "gold_boxed": 1437,
- "gold_true64": 5295,
- "judged": 21011,
+ "gold_true64": 5411,
+ "judged": 21143,
  "must_become_pointers": {
-  "field": 343,
+  "field": 344,
   "global": 395,
-  "parameter": 27361
+  "parameter": 27354
  },
  "only_this_reason": {
   "address_as_number": 19,
@@ -26,13 +26,13 @@
   "guest_stack": 7811,
   "image_address": 5922,
   "number_as_address": 8983,
-  "pointer_in_u32": 7217,
+  "pointer_in_u32": 7216,
   "raw_offset": 8422,
   "unreadable": 1
  },
  "total": 21505,
  "true64": 11199,
- "trusted_true64": 5288,
+ "trusted_true64": 5404,
  "units": 21286,
- "waiting_for_judge": 343
+ "waiting_for_judge": 211
 }

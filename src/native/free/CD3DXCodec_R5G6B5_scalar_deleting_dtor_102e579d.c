@@ -8,7 +8,6 @@ uintptr_t CD3DXCodec_R5G6B5_scalar_deleting_dtor(uintptr_t self, uint32_t eax, u
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    arg_0x4 = self;
     XI_CALL_AT(-4, (uintptr_t)c_102e57b9, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     if (((uint32_t)arg_0x4 & 1u) != 0u)
     {

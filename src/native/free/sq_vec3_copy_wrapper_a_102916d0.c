@@ -7,6 +7,7 @@ void sq_vec3_copy_wrapper_a(struct o_1026e110_1 *param_1, struct o_1026e110_1 *p
 {
     *out_eax = (uintptr_t)param_1;
     *out_ecx = (uintptr_t)param_2;
+    *out_eax = (uintptr_t)((uint32_t)(*out_eax) + 0x78u);
     (sq_vec3_copy((struct o_10274670_0 *)((struct o_1026e110_1 *)(*out_ecx)), (struct o_10274670_0 *)((struct o_1026e110_1 *)(*out_eax))), 0u);
     return;
 }

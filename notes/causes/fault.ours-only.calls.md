@@ -34,3 +34,19 @@ notes/causes/JUDGE.md now carries the evidence: side B's door faults on the host
 3. make the model's own fault rule symmetric: only compare faults that both address spaces could raise.
 
 Counted, not estimated: **2,011 units with true 64-bit text currently sit at fail/fault** (the measurement run above: 1,887 without the door-call form + 81 + 43). That is ~9.4 percentage points of the 21,505 board blocked on this one behaviour — more than everything the rules and the repair lane have produced this month combined. Not all of them are this exact cause (some fault for real), but the six above show the class exists at scale, and the 78-against-124 identical-shape split proves text is not the discriminator.
+
+
+## 2026-12-29 21:00 — post-FairTest re-pull: lines not refreshed yet, verdicts on this group wait for the pool pass
+
+`show fault.ours-only.calls 6` re-run at 20:56 (post-install): **all six raw lines are still the pre-install
+ones** (`yours -1073741819, address 0x00000000`) — the farm restarted at 20:46 and is working the 5,541-row
+plan; these entries have not been re-judged under the fair test yet. No new conclusion is drawn from them.
+
+Two facts recorded meanwhile:
+- The group count jumped 282 -> 1,606 because the gate changed, not the failures: with `STUB_FORCE` on,
+  `stubbed()` now answers True for the forced-stub callees, so units that `look` used to park under
+  "waits for a function it calls" (which dropped 2,267 -> 298) are now counted as failing for their own
+  reason — most of them with OLD-test lines until the pool pass rewrites their evidence.
+- The 2,280 fault/out-of-region true64 units are in the plan (`pool_blocked`); their fair-test lines land
+  over the next 2-3 h at the current 1,600 rows/h. A real re-look for this group belongs to the round
+  after that pass, when the six cases shown will actually carry the new test's verdicts.

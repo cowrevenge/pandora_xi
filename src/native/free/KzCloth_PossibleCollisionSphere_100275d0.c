@@ -35,7 +35,7 @@ uintptr_t KzCloth_PossibleCollisionSphere(struct o_1001e7d0_1 *arg1, struct o_10
     t1 = (uint32_t)(*out_edx);
     l_20 = (uintptr_t)(&l_10);
     l_24 = (uintptr_t)(&l_10);
-    t2 = sceVu0InnerProduct(&l_10, &l_10, pnx_st, pnx_top, 0u);
+    t2 = sceVu0InnerProduct(&l_10, &l_10, pnx_st, pnx_top, pnx_fcw);
     d3 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, sqrt(d3)));
     return t2;

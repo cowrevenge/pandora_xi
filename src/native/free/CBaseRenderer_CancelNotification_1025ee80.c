@@ -37,7 +37,7 @@ uint32_t CBaseRenderer_CancelNotification(struct o_1025ee80_0 *self, uint32_t in
     }
     t6 = self->f_54;
     *out_edx = t6;
-    XI_CALL_AT(-8, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)t6);
+    XI_CALL_AT(-8, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)t6);
     t7 = (*out_edx);
     *out_edx = t7;
     return edi == 0;

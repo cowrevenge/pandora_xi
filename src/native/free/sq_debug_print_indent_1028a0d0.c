@@ -72,7 +72,7 @@ E_1028a0d9:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t1 = sq_debug_printf(-12, (uintptr_t)(&g_1034f2b8), out_eax, out_ecx, out_edx, (uintptr_t)(&g_1034f2b8));
+    t1 = sq_debug_printf(-12, (uintptr_t)(&g_1034f2b8), out_eax, out_ecx, out_edx, in_esi);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;

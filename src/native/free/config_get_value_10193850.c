@@ -13,7 +13,9 @@ void config_get_value(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx,
         *out_eax = 0xffffffff;
         return;
     }
+    pnx_callee_ecx = g_106626cc;
     uVar1 = (FsConfig_get_value(param_1, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    *out_ecx = pnx_callee_ecx;
     *out_eax = uVar1;
     return;
 }

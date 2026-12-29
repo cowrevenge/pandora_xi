@@ -11,6 +11,7 @@ void free_set_errno_1031fea9(uint32_t param_1, uintptr_t *out_eax, uintptr_t *ou
     uint32_t *puVar1;
     if (param_1 == 1)
     {
+        pnx_callee_ecx = *out_ecx;
         puVar1 = ((XI_AT(-4) free_errno_10319c89(out_eax, &pnx_callee_ecx, out_edx)), ((uint32_t *)(*out_eax)));
         *puVar1 = 0x21;
     }

@@ -39,7 +39,7 @@ uint32_t YmScheduler_dtor(struct o_10071a40_0 *self, uintptr_t in_eax, uintptr_t
     t1 = (CMoResource_Destroy(-4, (uintptr_t)self, in_eax, (*out_edx), 0u, &pnx_callee_eax, out_edx), pnx_callee_eax);
     t2 = (*out_edx);
     t3 = self->f_14;
-    return ((uint32_t)YmResourceFile_fn_10074180(-8, 0x0u, g_1047d128, (uintptr_t)t3, in_eax, g_1047d128, out_edx, &pnx_callee_esi));
+    return ((uint32_t)YmResourceFile_fn_10074180(-8, 0x0u, g_1047d128, (uintptr_t)t3, 1u, g_1047d128, out_edx, &pnx_callee_esi));
 }
 
 #undef CMoResource_Destroy

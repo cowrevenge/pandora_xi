@@ -21,7 +21,7 @@ void free_dosmaperr_10319c16(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out
         if (param_1 == ((struct o_10319c16_v6 *)puVar1)->f_0)
         {
             puVar2 = ((XI_AT(-4) free_errno_10319c89(&pnx_callee_eax, &pnx_callee_ecx, out_edx)), ((uint32_t *)pnx_callee_eax));
-            *puVar2 = *(uint32_t *)&((uint8_t *)&g_103d0798.p_4)[(int32_t)(iVar3 * 8)];
+            *puVar2 = *(uint32_t *)((uintptr_t)&g_103d0798 + 4u + (uintptr_t)(iVar3 * 8));
             return;
         }
         puVar1 = (uintptr_t)((((struct o_10319c16_v6 *)puVar1) + (1)));

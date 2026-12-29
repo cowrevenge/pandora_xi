@@ -23,8 +23,8 @@ uintptr_t KaHelpMes_char_width(uintptr_t param, uintptr_t eax, uintptr_t ecx)
     uintptr_t *buf = &l_8;
     l_4 = 0u;
     l_8 = 0u;
-    font_char_advance(param, (uintptr_t)buf, 0u, &pnx_callee_edx);
-    return l_8;
+    font_char_advance(param, (uintptr_t)buf, ecx, &pnx_callee_edx);
+    return (uint32_t)l_8;
     return eax;
 }
 

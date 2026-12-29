@@ -44,6 +44,7 @@ L_1023e4eb:;
     }
     *out_eax = eax;
     *out_ecx = ecx;
+    *out_edx = edx;
     t4 = ((XI_AT(-64) LobbyThread_IsSystemState1(out_eax, out_ecx, out_edx)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);

@@ -37,7 +37,7 @@ uint32_t XiControlActor_XiControlActor_project_onto_plane(struct o_1001e7d0_1 *a
     t1 = (uint32_t)(*out_edx);
     l_1c = (uintptr_t)(&l_c);
     l_20 = (uintptr_t)(&l_c);
-    t2 = sceVu0InnerProduct(&l_c, &l_c, pnx_st, pnx_top, 0u);
+    t2 = sceVu0InnerProduct(&l_c, &l_c, pnx_st, pnx_top, pnx_fcw);
     d3 = xi_fpop(pnx_st, pnx_top);
     d4 = (double)arg_0xc;
     if (!(d3 < d4))

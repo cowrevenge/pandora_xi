@@ -18,7 +18,7 @@ uint32_t nt_game_shutdown_if_running(uint8_t *self, uintptr_t in_eax, uintptr_t 
 L_100d9a48:;
     *self = (uint8_t)0u;
     *out_eax = in_eax;
-    t1 = (XI_AT(-4) ntGameEnd(((void *)(*out_ecx)), 0u, out_eax, out_ecx, &pnx_callee_edx));
+    t1 = (uint32_t)(XI_AT(-4) ntGameEnd(((void *)(*out_ecx)), 0u, out_eax, out_ecx, &pnx_callee_edx));
     if (((uint8_t)t1) == 1u)
     {
         goto L_100d9a57;

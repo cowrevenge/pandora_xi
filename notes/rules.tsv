@@ -261,3 +261,8 @@ at	rule	group	units	changed	tested	gold
 2026-12-29T20:23:17	esp_calls_74dd19	esp.calls	9	5	5	0
 2026-12-29T20:26:09	eax_other_value_no_calls_2891b1	eax.other-value.no-calls	26	6	5	0
 2026-12-29T20:26:35	eax_other_value_no_calls_338af3	eax.other-value.no-calls	26	4	2	0
+2026-12-29T21:27:24	call_args_calls_ccc5be	call-args.calls	66	12	12	0
+2026-12-29T21:27:25	call_count_calls_668cf2	call-count.calls	27	0	0	0
+2026-12-29T21:27:26	eax_other_value_no_calls_b505cb	eax.other-value.no-calls	31	0	0	0
+2026-12-29T21:27:26	eax_other_value_no_calls_e107c6	eax.other-value.no-calls	31	0	0	0
+2026-12-29T21:29:12	fpu_control_word_calls_float_174535	fpu-control-word.calls.float	24	9	9	1

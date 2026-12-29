@@ -125,6 +125,7 @@ field,o_10112bd0_0,f_900,?,1,passed on or copied as one
 field,o_101170d0_0,f_4,?,1,passed on or copied as one
 field,o_10118530_0,f_88,?,1,passed on or copied as one
 field,o_10118830_0,f_4,?,1,passed on or copied as one
+field,o_101190f0_0,f_58,?,1,passed on or copied as one
 field,o_101193d0_0,f_30,?,1,passed on or copied as one
 field,o_10119e20_0,f_14,?,1,passed on or copied as one
 field,o_1011c810_0,f_7c,?,1,passed on or copied as one
@@ -6857,11 +6858,8 @@ parameter,100710f0 YmResource_fn_100710f0,pnx_sp0_src,uint32_t,1,used as an addr
 parameter,10071270 MeshResourceMng_CreateResourceByKind,arg1,uint32_t,1,used as an address
 parameter,10071270 MeshResourceMng_CreateResourceByKind,in_fswx,uint32_t,1,passed on or copied as one
 parameter,10071270 MeshResourceMng_CreateResourceByKind,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10071ac0 YmScheduler_fn_10071ac0,in_eax,uintptr_t,1,passed on or copied as one
-parameter,10071ae0 YmScheduler_fn_10071ae0,in_eax,uintptr_t,1,passed on or copied as one
 parameter,10071c10 YmSchedulerRes_dtor,in_edx,uintptr_t,1,passed on or copied as one
 parameter,10071d80 CMoResource_ConstructBase,in_esi,uint32_t,1,used as an address
-parameter,10071de0 YmScheduler_dtor,in_eax,uintptr_t,1,passed on or copied as one
 parameter,10071e30 YmResource_SetEmapAlphaMode,param,uint32_t,1,used as an address
 parameter,10071e30 YmResource_SetEmapAlphaMode,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10071e50 YmResourceFile_PreSet,in_ebp,uint32_t,1,passed on or copied as one
@@ -6879,7 +6877,6 @@ parameter,100720b0 YmResource_YmResource_Unlink,pnx_sp0_src,uint32_t,1,used as a
 parameter,10072180 YmResource_YmResource_GetActivateTime,arg1,uint32_t,1,used as an address
 parameter,10072180 YmResource_YmResource_GetActivateTime,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100721f0 CMoResource_Destroy,in_eax,uint32_t,1,passed on or copied as one
-parameter,100721f0 CMoResource_Destroy,in_edx,uint32_t,1,passed on or copied as one
 parameter,100721f0 CMoResource_Destroy,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10072270 YmResourceFile_FindFile,param_1,uintptr_t,1,passed on or copied as one
 parameter,10072290 SqsSePlay,arg1,uint32_t,1,passed on or copied as one
@@ -11007,7 +11004,6 @@ parameter,10118f70 CTkMenuCtrlData_GetWindowLocate,in_edi,uint32_t,1,passed on o
 parameter,10118f70 CTkMenuCtrlData_GetWindowLocate,in_esi,uint32_t,1,passed on or copied as one
 parameter,10118f70 CTkMenuCtrlData_GetWindowLocate,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10119020 CTkMenuCtrlData_BlurFrame_P8KaWindowssss,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101190f0 NetCellFont_SetState10ForIndex58,in_eax,uintptr_t,1,passed on or copied as one
 parameter,10119110 CTkMenuCtrlData_RePosition,arg1,uint32_t,1,passed on or copied as one
 parameter,10119110 CTkMenuCtrlData_RePosition,in_eax,uint32_t,1,passed on or copied as one
 parameter,10119110 CTkMenuCtrlData_RePosition,in_ebp,uint32_t,1,passed on or copied as one
@@ -14795,9 +14791,7 @@ parameter,10174b10 ZoneMap_do_DrawPrimitiveUP,pnx_sp0_src,uint32_t,1,used as an 
 parameter,101768a0 KO_Rid_HitCheckAndReturnPtr,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10176ec0 YmResource_dtor_thunk_10176ec0,in_eax,uint32_t,1,passed on or copied as one
 parameter,10176ed0 KO_Rid_Draw,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10176f80 YmResource_fn_10176f80,in_eax,uint32_t,1,passed on or copied as one
 parameter,10176f80 YmResource_fn_10176f80,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10176fa0 YmResource_dtor_thunk_10176fa0,in_eax,uintptr_t,1,passed on or copied as one
 parameter,10176fb0 YmResource_EnableEffect,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10177050 YmResource_StartDisintegration,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10177150 TextureRectHitCk2,machine_esi,uint32_t,1,used as an address

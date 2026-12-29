@@ -30,7 +30,7 @@ uintptr_t font_decode_char(void *self, struct o_1011d050_v19 *arg1, uintptr_t in
     return ((uint32_t)((int8_t)arg1->f_0)) - 0x20u;
 L_1011d95b:;
     *out_edx = edx;
-    t4 = Sjis_ToJisIndex(0u, (struct o_1011c940_1 *)arg1, in_eax, ecx, out_edx);
+    t4 = Sjis_ToJisIndex(0u, (struct o_1011c940_1 *)arg1, 0u, ecx, out_edx);
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;
