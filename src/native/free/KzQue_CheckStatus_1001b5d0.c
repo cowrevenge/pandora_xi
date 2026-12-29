@@ -19,7 +19,7 @@ uint32_t KzQue_CheckStatus(struct o_1001b5d0_0 *self, uintptr_t in_eax, uint32_t
     double loc_4_f;
     double x0;
     double x1;
-    CTkInputCtrl_fn_10014cf0(in_eax, 0u, pnx_st, pnx_top, 0u);
+    CTkInputCtrl_fn_10014cf0(in_eax, pnx_fcw, pnx_st, pnx_top, pnx_fcw);
     d1 = xi_fpop(pnx_st, pnx_top);
     if (self->f_8 == 1u)
     {

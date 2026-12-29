@@ -484,7 +484,7 @@ entry	state	tier	needs	file
 1001b4f0	true64	gold	-	KzQue/KzQue_KzQue_deleting_dtor_1001b4f0.c
 1001b510	true64	gold	-	free/KzQue_dtor_1001b510.c
 1001b590	true64	gold	-	free/KzQue_Kill_1001b590.c
-1001b5d0	true64	fail	-	free/KzQue_CheckStatus_1001b5d0.c
+1001b5d0	true64	gold	-	free/KzQue_CheckStatus_1001b5d0.c
 1001b6f0	true64	gold	-	free/KzResfList_GetBaseClass_1001b6f0.c
 1001b700	true64	gold	-	free/CYyResfList_GetRuntimeClass_1001b700.c
 1001b710	true64	gold	-	free/KzResfList_ctor_1001b710.c
@@ -642,7 +642,7 @@ entry	state	tier	needs	file
 10027530	true64	gold	-	free/sceVu0InnerProduct_10027530.c
 100275a0	true64	gold	-	free/vec3_float_math_small_n_100275a0.c
 100275d0	true64	fail	-	free/KzCloth_PossibleCollisionSphere_100275d0.c
-10027600	true64	fail	-	free/MathVector_Length3_10027600.c
+10027600	true64	gold	-	free/MathVector_Length3_10027600.c
 10027620	true64	error	-	YmCameraManager/YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere_10027620.c
 10027640	true64	gold	-	free/YmCameraManager_float_math_small_10027640.c
 10027660	true64	fail	-	free/YmCameraManager_logic_small_10027660.c
@@ -1667,11 +1667,11 @@ entry	state	tier	needs	file
 10068530	true64	fail	-	free/script_eval_logical_expression_inner_step_10068530.c
 10068590	true64	fail	-	free/ScriptMacro_AssignTyped_10068590.c
 100685c0	true64	gold	-	free/script_value_copy_100685c0.c
-10068f80	true64	fail	-	free/script_value_greater_10068f80.c
-10069010	true64	fail	-	free/script_value_less_equal_10069010.c
-100690a0	true64	fail	-	free/script_value_greater_equal_100690a0.c
-10069130	true64	fail	-	free/script_value_equal_10069130.c
-100691c0	true64	fail	-	free/script_value_not_equal_100691c0.c
+10068f80	true64	gold	-	free/script_value_greater_10068f80.c
+10069010	true64	gold	-	free/script_value_less_equal_10069010.c
+100690a0	true64	gold	-	free/script_value_greater_equal_100690a0.c
+10069130	true64	gold	-	free/script_value_equal_10069130.c
+100691c0	true64	gold	-	free/script_value_not_equal_100691c0.c
 10069b60	true64	fail	-	free/YmSchedulerTask_forward_for_forward_to_YmSchedulerTask_call_atexit_shared_step_10069b60.c
 10069bb0	true64	noisy	-	free/script_eval_logical_expression_step_script_value_init_int_10069bb0.c
 10069be0	true64	noisy	-	free/script_eval_logical_expression_step_script_stack_push_value_b_10069be0.c
@@ -4518,7 +4518,7 @@ entry	state	tier	needs	file
 10123060	true64	fail	-	free/getKeyboard_wrapper_10123060.c
 101230a0	true64	error	-	free/call_getKeyboard_stub_d_101230a0.c
 101230b0	true64	fail	-	free/getKeyboardZoomInverted_101230b0.c
-10123100	true64	fail	-	free/game_call_helper_indirect_g_10123100.c
+10123100	true64	gold	-	free/game_call_helper_indirect_g_10123100.c
 10123110	true64	gold	-	free/game_do_game_do_isInputOn_wrapper_10123110.c
 10123120	true64	gold	-	free/game_do_game_do_isInputOn_10123120.c
 10123350	true64	silver	-	free/FsKeyboard_isShiftDown_10123350.c
@@ -6994,7 +6994,7 @@ entry	state	tier	needs	file
 101d2ae0	true64	gold	-	free/YkMyroom_GetCameraDistance_101d2ae0.c
 101d2ed0	true64	fail	-	free/YkMyroom_GetRuntimeClass_101d2ed0.c
 101d30b0	true64	fail	-	YkMyroom/YkMyroom_YkMyroom_ReleaseObject38_101d30b0.c
-101d31e0	true64	fail	-	free/YkMyroom_GetFurnitureProperty_101d31e0.c
+101d31e0	true64	gold	-	free/YkMyroom_GetFurnitureProperty_101d31e0.c
 101d39a0	true64	gold	-	free/YkMyroom_SetFurnitureColor_101d39a0.c
 101d3b90	true64	nocompile	-	YkMyroom/YkMyroom_YkMyroom_compute_101d3b90.c
 101d3bb0	true64	fail	-	free/YkMyroom_PlantCancelYesnoCB_101d3bb0.c
@@ -9218,7 +9218,7 @@ entry	state	tier	needs	file
 10274420	true64	fail	-	free/SqVec_logic_small_a_10274420.c
 10274440	true64	gold	-	free/sqmoMayaChannelLoad_inner_step_inner_step_10274440.c
 10274460	true64	-	-	free/D3DXVec2LengthSq_10274460.c
-10274480	true64	fail	-	free/D3DXVec2LengthSq_wrapper_10274480.c
+10274480	true64	gold	-	free/D3DXVec2LengthSq_wrapper_10274480.c
 10274490	true64	gold	-	free/SqVec_float_math_small_10274490.c
 102744c0	true64	gold	-	free/SqVec_float_math_small_a_102744c0.c
 102744e0	true64	-	-	free/SqVec_float_math_small_b_102744e0.c
@@ -9259,7 +9259,7 @@ entry	state	tier	needs	file
 10274d40	true64	fail	-	free/StAvatarGetMonolith_shared_step_10274d40.c
 10274d60	true64	gold	-	free/PackVec4_10274d60.c
 10274d80	true64	gold	-	free/SqVec_float_math_small_l_10274d80.c
-10274db0	true64	fail	-	free/SqVec_logic_small_c_10274db0.c
+10274db0	true64	gold	-	free/SqVec_logic_small_c_10274db0.c
 10274dc0	true64	fail	-	free/SqVec_float_math_routine_c_10274dc0.c
 10274e30	true64	noisy	-	free/SqVec_float_math_small_m_10274e30.c
 10274e60	true64	fail	-	free/SqVec_float_math_routine_d_10274e60.c

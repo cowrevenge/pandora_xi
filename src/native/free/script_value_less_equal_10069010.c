@@ -66,10 +66,10 @@ uint32_t script_value_less_equal(struct o_10068f80_0 *self, struct o_10068380_v2
     return ((uint32_t)eax) & 0xffffff00u;
 L_1006902b:;
     *out_edx = in_edx;
-    script_value_to_float((uintptr_t)self, pnx_st, pnx_top, 0u);
+    script_value_to_float((uintptr_t)self, pnx_st, pnx_top, pnx_fcw);
     t1 = (uint32_t)(*out_edx);
     d2 = xi_fpop(pnx_st, pnx_top);
-    t3 = script_value_to_float((uintptr_t)arg1, pnx_st, pnx_top, 0u);
+    t3 = script_value_to_float((uintptr_t)arg1, pnx_st, pnx_top, pnx_fcw);
     d4 = xi_fpop(pnx_st, pnx_top);
     if (!(d4 <= ((double)((float)d2))))
     {
@@ -82,15 +82,15 @@ L_10069055:;
     return 0u;
 L_1006905d:;
     *out_edx = in_edx;
-    t5 = CMoSchedularTask_Interpret_forward_helper_shared_step(-16, (uintptr_t)arg1, (*out_edx), pnx_st, pnx_top, 0u);
+    t5 = CMoSchedularTask_Interpret_forward_helper_shared_step(-16, (uintptr_t)arg1, (*out_edx), pnx_st, pnx_top, pnx_fcw);
     t6 = (uint32_t)(*out_edx);
-    t7 = CMoSchedularTask_Interpret_forward_helper_shared_step(-16, (uintptr_t)self, (*out_edx), pnx_st, pnx_top, 0u);
+    t7 = CMoSchedularTask_Interpret_forward_helper_shared_step(-16, (uintptr_t)self, (*out_edx), pnx_st, pnx_top, pnx_fcw);
     return (-((uint32_t)t7 < (uint32_t)t5)) + 1u;
 L_1006907a:;
     *out_edx = in_edx;
-    t8 = script_value_to_int(-16, (uintptr_t)arg1, (*out_edx), pnx_st, pnx_top, 0u);
+    t8 = script_value_to_int(-16, (uintptr_t)arg1, (*out_edx), pnx_st, pnx_top, pnx_fcw);
     t9 = (uint32_t)(*out_edx);
-    t10 = script_value_to_int(-16, (uintptr_t)self, (*out_edx), pnx_st, pnx_top, 0u);
+    t10 = script_value_to_int(-16, (uintptr_t)self, (*out_edx), pnx_st, pnx_top, pnx_fcw);
     return ((uint32_t)t10 & 0xffffff00u) | (((int32_t)t10) >= ((int32_t)t8));
     return (uint32_t)eax;
 }

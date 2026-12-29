@@ -1,10 +1,4 @@
 == conductor (last 150 lines) ==
-12-28 22:56:29 conductor ends
-12-28 22:57:21 conductor up (pid 13072). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json"}, lane 6, push every 60 min
-12-28 22:57:22 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json, shared cache on
-12-28 22:57:27 started the repair lane (pid 704)
-12-28 23:57:36 checkpoint: 13602 rows carry a FAIL line; committing and pushing
-12-28 23:57:36   git: recounting the README board (tools/status.py --no-build)
 12-29 00:03:36   git: adding changes
 12-29 00:03:44   git: committed "checkpoint 00:03: true 64-bit gold 5268, boxed 1435 (not counted), judged 21011"
 12-29 00:03:44   git: pushing 1 commit(s) to origin main
@@ -149,12 +143,14 @@
 12-29 16:56:42   git: committed "checkpoint 16:56: true 64-bit gold 5272, boxed 1437 (not counted), judged 21011"
 12-29 16:56:42   git: pushing 1 commit(s) to origin main
 12-29 16:56:46   git: committed, pushed
+12-29 17:50:22 checkpoint: 13604 rows carry a FAIL line; committing and pushing
+12-29 17:50:22   git: recounting the README board (tools/status.py --no-build)
+12-29 17:52:28   git: adding changes
+12-29 17:52:31   git: committed "checkpoint 17:52: true 64-bit gold 5283, boxed 1437 (not counted), judged 21011"
+12-29 17:52:31   git: pushing 1 commit(s) to origin main
+12-29 17:52:35   git: committed, pushed
 
 == farm supervisor (last 120 lines) ==
-  relaunched worker 3 on 6 rows (pid 10908)
-  relaunched worker 5 on 9 rows (pid 35664)
-  calls: 11681 calling units hold a verdict older than their code; 1303 can pass now and go first, 10378 wait on a callee that is not gold yet
-  true 64-bit only: 4316 of 11681 rows may be judged, 7365 still hold 32-bit addresses (notes/true64.tsv)
   pool calls worker 0: 617 rows
   pool calls worker 1: 617 rows
   pool calls worker 2: 617 rows
@@ -271,6 +267,10 @@ drain230: pool 5229 rows across 20 workers
   relaunched worker 19 on 3 rows of the shared plan (pid 34768)
   merge +0 new / 443 updated / 1163 machinery answers kept out | gold 6807 (trusted 6793) judged 21011 | last hour: 1462 rows booked, 14 of them gold | 25 rows left in the plan | 19 of 20 workers alive
   relaunched worker 6 on 19 rows (pid 25796)
+  relaunched worker 2 on 6 rows of the shared plan (pid 38100)
+  merge +0 new / 42 updated / 1139 machinery answers kept out | gold 6807 (trusted 6793) judged 21011 | last hour: 594 rows booked, 11 of them gold | 2 rows left in the plan | 4 of 20 workers alive
+  relaunched worker 1 on 2 rows (pid 27812)
+  merge +0 new / 17 updated / 1135 machinery answers kept out | gold 6818 (trusted 6804) judged 21011 | last hour: 40 rows booked, 11 of them gold | 0 rows left in the plan | 2 of 20 workers alive
 
 == repair lane (last 80 lines) ==
 19:38:44 GOLD 10324cbe (eax -> gold, flash, attempt 2) installed

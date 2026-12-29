@@ -207,6 +207,7 @@ def load(entries,paths,root):
     for e in entries:
         raw=open(paths[e],encoding='utf-8',errors='replace').read()
         u=Unit(); u.e=e; u.path=paths[e]; u.raw=None
+        u.dt={}; u.ut={}; u.ph={}; u.fro={}; u.fown={}; u.home={}   # reset() re-clears them; frame()/An.run() read them before that
         u.incs=re.findall(r'(?m)^[ \t]*#[ \t]*include[ \t]*"([^"]+)"',raw)
         try: ast=parsed(P,raw)
         except Exception as x: bad[e]='parse: '+str(x)[-50:]; continue

@@ -7,7 +7,7 @@ uintptr_t MathVector_Length3(uintptr_t arg1, double *pnx_st, unsigned *pnx_top, 
 {
     double d2;
     uintptr_t t1;
-    t1 = sceVu0InnerProduct((struct o_1001e7d0_1 *)arg1, (struct o_1001e7d0_1 *)arg1, pnx_st, pnx_top, 0u);
+    t1 = sceVu0InnerProduct((struct o_1001e7d0_1 *)arg1, (struct o_1001e7d0_1 *)arg1, pnx_st, pnx_top, pnx_fcw);
     d2 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, sqrt(d2)));
     return t1;

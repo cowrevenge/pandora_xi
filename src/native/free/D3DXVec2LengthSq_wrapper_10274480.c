@@ -6,7 +6,7 @@
 uint32_t D3DXVec2LengthSq_wrapper(struct o_10003710_t3 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
-    D3DXVec2LengthSq((struct o_10026f50_0 *)arg1, pnx_st, pnx_top, 0u);
+    D3DXVec2LengthSq((struct o_10026f50_0 *)arg1, pnx_st, pnx_top, pnx_fcw);
     d1 = xi_fpop(pnx_st, pnx_top);
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, sqrt(d1)));
     return 0u;

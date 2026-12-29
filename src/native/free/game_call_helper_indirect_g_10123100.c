@@ -11,7 +11,7 @@ uintptr_t game_call_helper_indirect_g(void *self, uintptr_t in_eax, uint32_t in_
     uintptr_t t1;
     uintptr_t t2;
     *out_edx = in_edx;
-    t1 = (XI_AT(-4) getKeyboardZoomInverted(self, (uint32_t)in_eax, (uint32_t)(*out_edx), pnx_st, pnx_top, 0u, &pnx_callee_ecx, out_edx));
+    t1 = (XI_AT(-4) getKeyboardZoomInverted(self, (uint32_t)in_eax, (uint32_t)(*out_edx), pnx_st, pnx_top, pnx_fcw, &pnx_callee_ecx, out_edx));
     t2 = (*out_edx);
     d3 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t2;

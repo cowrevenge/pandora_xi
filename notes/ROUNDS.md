@@ -1,42 +1,42 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-29T18:22:14. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-29T18:50:53. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 5312 |
+| gold, true 64-bit | 5323 |
 | waits for a function it calls | 2267 |
-| fail for their own reason | 2130 |
+| fail for their own reason | 2119 |
 | changed since it was judged | 372 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
 | fault.ours-only.calls | 282 | 6 | 0 |
 | out-of-region-write.no-calls | 269 | 6 | 0 |
-| eax.ours-is-0.calls | 136 | 3 | 0 |
-| memory.calls | 120 | 3 | 0 |
-| eax.other-value.calls | 105 | 2 | 0 |
-| out-of-region-write.calls | 97 | 2 | 0 |
+| eax.ours-is-0.calls | 136 | 5 | 0 |
+| memory.calls | 120 | 4 | 0 |
+| eax.other-value.calls | 105 | 4 | 0 |
+| out-of-region-write.calls | 97 | 3 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out | 91 | 0 | 0 |
-| memory.no-calls | 89 | 2 | 0 |
+| memory.no-calls | 89 | 3 | 0 |
 | callee-saved-register.edi.ours-is-0.calls.signature-has-no-way-out | 81 | 0 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out.float | 63 | 0 | 0 |
 | no-clean-state.calls | 61 | 0 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out | 55 | 0 | 0 |
 | callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out | 55 | 0 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out | 53 | 0 | 0 |
-| edx.other-value.calls | 52 | 1 | 0 |
+| edx.other-value.calls | 52 | 2 | 0 |
 | call-args.calls | 48 | 1 | 10 |
-| memory.no-calls.float | 36 | 0 | 0 |
-| eax.original-is-0.calls | 34 | 0 | 0 |
-| fpu-control-word.calls.float | 29 | 0 | 0 |
-| eax.other-value.no-calls | 28 | 0 | 0 |
+| memory.no-calls.float | 36 | 1 | 0 |
+| eax.original-is-0.calls | 34 | 1 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 27 | 0 | 0 |
+| eax.other-value.no-calls | 27 | 1 | 1 |
 | call-count.calls | 24 | 0 | 0 |
 | edx.other-value.calls.signature-has-no-way-out | 23 | 0 | 0 |
 | eax.other-value.calls.float | 22 | 0 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out.float | 22 | 0 | 0 |
 | callee-saved-register.ebp.ours-is-0.calls.signature-has-no-way-out | 19 | 0 | 0 |
+| fpu-control-word.calls.float | 19 | 0 | 10 |
 | out-of-region-write.no-calls.float | 19 | 0 | 0 |
 | memory.calls.float | 16 | 0 | 0 |
 | eax.ours-is-0.no-calls | 15 | 0 | 0 |
@@ -52,7 +52,7 @@ Written by tools/pnx_rules.py at 2026-12-29T18:22:14. Do not edit.
 | callee-saved-register.ebx.other-value.calls.signature-has-no-way-out | 6 | 0 | 0 |
 | edx.ours-is-0.calls | 5 | 0 | 0 |
 
-Rules that made gold: 1, in notes/rules. Every try: notes/rules.tsv.
+Rules that made gold: 3, in notes/rules. Every try: notes/rules.tsv.
 
 ## Groups no change inside a function can fix
 
