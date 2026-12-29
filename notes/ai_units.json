@@ -804,6 +804,18 @@
   "ts": "2026-12-26T17:01:34",
   "was": "edx"
  },
+ "100745c0": {
+  "attempt": 1,
+  "file": "src/native/free/ResourceIter_FindNext_100745c0.c",
+  "hsha": "73262100ac32527840208ac83550ffe427f480ce",
+  "inc": {
+   "XiSkeletonActor_fn_100743d0_100743d0.h": "dd5942fe97ebf842c3c7268ece3cf8535cf8d31d"
+  },
+  "model": "flash",
+  "sha": "986e2055f72cb161e5301176b55677f6b279a729",
+  "ts": "2026-12-30T01:14:48",
+  "was": "fault"
+ },
  "10074ca0": {
   "attempt": 1,
   "file": "src/native/free/CMoTaskMng_virtual_call_small_10074ca0.c",

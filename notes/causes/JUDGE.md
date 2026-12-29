@@ -28,3 +28,20 @@ Fixed here in `load()` (`u.dt={}; u.ut={}; u.ph={}; u.fro={}; u.fown={}; u.home=
 For the `fault.ours-only.*` evidence lines, the judge's own raw line reads: `access fault: original 0, yours -1073741819, address 0x00000000` — our side died with a Windows access violation (0xC0000005) at address zero; the model side reports no fault. `runtime/pnx_gcall_judge.c` runs a guest call inside our host process, so a junk register/pointer from a test row can crash the host, while the model (`rt_call_indirect` on the `Guest`) has no host memory to violate. The unit texts are not the discriminator: **78 units pass with the identical door-call text shape and 124 crash with it** (measured over all true 64-bit fail/fault units by mask: none 1887, 0x0 81, 0x10 43).
 
 Asked for (section 9.2 forbids us to change the harness ourselves): turn a host access violation inside the door into a recorded guest-side fault on side B as well (so both sides fault and the row is equal), or restrict the fault compare to addresses both address spaces could actually raise. Scale: 2,011 true 64-bit units sit at fail/fault today (~9.4 board points). Six-case writeup: notes/causes/fault.ours-only.calls.md.
+
+## 2026-12-30 01:05 — `no clean state` units fail before any body is consulted (138 units)
+
+For the group `no-clean-state.calls` (138 units now), the store records show the verdict lands on
+`clean: 0` — the ORIGINAL itself completes on none of the 2000 generated states, so there is no
+baseline any draft can be compared against. Your own pipeline treats this as prompt-independent and
+parks it: `vendor/cow_ffxi_disassembly/tools/cow/conveyor.py` line 531 ("the original completes on
+no generated input, so there is nothing to compare any draft against") and line 876 (park, "beyond
+this judge"). Example four units in notes/causes/no-clean-state.calls.md.
+
+The visible mechanism: these entries (all `0x100f1xxx` pol_viewer wrappers tail-calling
+`0x1030ff68`/`0x103100a7`/`0x1031012b`/`0x10310136`) take their parameter from the stack
+(`param = rd32(sp0+4)`) and their adapters immediately deref offsets of it (`rd32(eax+0x10)` …);
+the state generator hands the entry raw/zero esp, so the original's first load faults on every
+state. Asked for: draw such parameters from a pointer pool when the entry's adapter derefs them
+(the generator evidently can — other groups do get clean states). Scale: 138 units (~0.64 points)
+that no rule, drop or repair-lane edit can ever pass while clean stays 0.

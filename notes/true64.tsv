@@ -370,7 +370,7 @@ entry	state	tier	needs	file
 10017d60	true64	gold	-	free/Kz_noop_indirect_10017d60.c
 10017d70	true64	gold	-	free/Kz_noop_indirect_a_10017d70.c
 10017d80	true64	gold	-	free/Kz_noop_indirect_b_10017d80.c
-10017d90	true64	error	-	free/XiErrMsgGetErrCode_10017d90.c
+10017d90	true64	timeout	-	free/XiErrMsgGetErrCode_10017d90.c
 100182a0	true64	gold	-	free/EnableXiErr_100182a0.c
 100182b0	true64	gold	-	free/DisableXiErr_100182b0.c
 100182c0	true64	fail	-	free/XiErrReport_100182c0.c
@@ -399,7 +399,7 @@ entry	state	tier	needs	file
 10018690	true64	gold	-	CXiOpening/CXiOpening_CXiOpening_ctor_10018690.c
 100186a0	true64	error	-	free/CXiOpening_dtor_100186a0.c
 10018840	true64	gold	-	free/OpeningSubtitle_IsStateFour_10018840.c
-10018ae0	true64	fail	-	free/OpeningSubtitleSubA_deleting_dtor_10018ae0.c
+10018ae0	true64	gold	-	free/OpeningSubtitleSubA_deleting_dtor_10018ae0.c
 10018b00	true64	fail	-	free/OpeningSubtitleSubA_wraps_ReleaseChain_10018b00.c
 10018b30	true64	gold	-	free/OpeningSubtitle_Reset_10018b30.c
 10018c80	true64	error	-	free/CXiOpeningSubA_deleting_dtor_10018c80.c
@@ -467,7 +467,7 @@ entry	state	tier	needs	file
 1001ac10	true64	nocompile	-	KzMotionQueList/KzMotionQueList_KzMotionQueList_deleting_dtor_1001ac10.c
 1001ac50	true64	error	-	KzMotionQueList/KzMotionQueList_KzMotionQueList_append_synced_1001ac50.c
 1001acb0	true64	error	-	free/CYyMotionQue_AppendSync_1001acb0.c
-1001b0f0	true64	fail	-	KzMotionQueList/KzMotionQueList_KzMotionQueList_GetPrev_1001b0f0.c
+1001b0f0	true64	timeout	-	KzMotionQueList/KzMotionQueList_KzMotionQueList_GetPrev_1001b0f0.c
 1001b140	true64	fail	-	free/KzMotionQueList_DeleteAll_1001b140.c
 1001b1a0	true64	gold	-	free/KzMotionQueList_GetTail_1001b1a0.c
 1001b1c0	true64	gold	-	KzMotionQueList/KzMotionQueList_read_members_for_GetPrev_1001b1c0.c
@@ -574,7 +574,7 @@ entry	state	tier	needs	file
 10025220	true64	gold	-	free/ProjTexTarget_Release_10025220.c
 100252d0	true64	error	-	free/ProjTexTargetSubA_deleting_dtor_100252d0.c
 100252f0	true64	gold	-	free/CYyModel_Destructor_shared_step_a_100252f0.c
-100255c0	true64	error	-	free/ProjTex_EndPass_100255c0.c
+100255c0	true64	fail	-	free/ProjTex_EndPass_100255c0.c
 10025860	true64	gold	-	free/EnvMap_EndPass_read_members_helper_10025860.c
 10025ba0	true64	gold	-	free/ProjTex_noop_indirect_10025ba0.c
 10025bc0	true64	gold	-	free/ProjTex_noop_indirect_a_10025bc0.c
@@ -705,13 +705,13 @@ entry	state	tier	needs	file
 100287f0	true64	gold	-	free/YmDataMcb_SysInit_wrapper_b_100287f0.c
 10028810	true64	gold	-	free/YmDataMcb_SysInit_wrapper_a_10028810.c
 10028830	true64	gold	-	free/YmDataMcb_SysInit_wrapper_10028830.c
-10028850	true64	error	-	free/MemBlock_AllocFromFront_10028850.c
+10028850	true64	fail	-	free/MemBlock_AllocFromFront_10028850.c
 100289f0	true64	gold	-	free/MemBlock_FindLargestFreeSize_100289f0.c
 10028a30	true64	gold	-	YmMcb/YmMcb_YmMcb_return_constant_10028a30.c
 10028a40	true64	gold	-	CYyExMemory/CYyExMemory_return_constant_10028a40.c
 10028a50	true64	fail	-	YmMcb/YmMcb_YmMcb_call_helper_10028a50.c
 10028a80	true64	fail	-	YmMcb/YmMcb_YmMcb_forward_to_YmMcb_call_helper_10028a80.c
-10028aa0	true64	error	-	free/Mem_FreeBlockMergeNeighbours_10028aa0.c
+10028aa0	true64	fail	-	free/Mem_FreeBlockMergeNeighbours_10028aa0.c
 10028b70	true64	gold	-	free/YmGetMemSize_10028b70.c
 10028bf0	true64	gold	-	free/MemBlock_CallEnabledEntries_10028bf0.c
 10028c30	true64	gold	-	YmMcb/YmMcb_fn_10028c30_10028c30.c
@@ -739,7 +739,7 @@ entry	state	tier	needs	file
 10028fb0	true64	gold	-	free/CYyLoadMemory_return_constant_indirect_10028fb0.c
 10028fc0	true64	gold	-	free/CYyMenuMemory_GetRuntimeClass_10028fc0.c
 10029220	true64	gold	-	free/YmMcb_SysInit_10029220.c
-10029240	true64	fail	-	CYyExMemory/CYyExMemory_deleting_dtor_10029240.c
+10029240	true64	gold	-	CYyExMemory/CYyExMemory_deleting_dtor_10029240.c
 10029260	true64	fail	-	free/CYyExMemory_dtor_10029260.c
 10029390	true64	gold	-	free/YmMcb_DeleteLowPriority_10029390.c
 100293d0	true64	gold	-	free/YmMcb_noop_indirect_100293d0.c
@@ -800,7 +800,7 @@ entry	state	tier	needs	file
 1002c2a0	true64	error	-	free/KzObject_SetVec_1002c2a0.c
 1002c330	true64	fail	-	free/Model_do_get_member_ptr_for_SetAttack_1002c330.c
 1002c3e0	true64	gold	-	free/KzObject_GetElemLocal_1002c3e0.c
-1002c400	true64	error	-	free/KzObject_GetElem_1002c400.c
+1002c400	true64	fail	-	free/KzObject_GetElem_1002c400.c
 1002c570	true64	gold	-	free/CXiSkeletonActor_GetEidMatrix_step_get_member_ptr_for_SetAttack_1002c570.c
 1002c710	true64	fail	-	KzObject/KzObject_fn_1002c710_1002c710.c
 1002c750	true64	fail	-	KzObject/KzObject_fn_1002c750_1002c750.c
@@ -1005,7 +1005,7 @@ entry	state	tier	needs	file
 1003ab50	true64	fail	-	free/TexMgr_logic_small_1003ab50.c
 1003ab70	true64	error	-	free/TexMgr_UploadPumpEntry_1003ab70.c
 1003aba0	true64	gold	-	free/TexMgr_call_helper_indirect_1003aba0.c
-1003abb0	true64	error	-	free/TexMgr_UploadPump_1003abb0.c
+1003abb0	true64	hang	-	free/TexMgr_UploadPump_1003abb0.c
 1003ac40	true64	gold	-	free/TexMgr_GetField8_wrapper_b_1003ac40.c
 1003ae50	true64	gold	-	free/TexMgr_GetField8_wrapper_1003ae50.c
 1003ae80	true64	error	-	free/CMoBpRes_wraps_FindByName_1003ae80.c
@@ -1063,7 +1063,7 @@ entry	state	tier	needs	file
 1003de40	true64	hang	-	free/CMoSchedularTask_Interpret_inner_step_p_1003de40.c
 1003df90	true64	fail	-	free/WorkKeyTimeRot_logic_routine_1003df90.c
 1003dfe0	true64	fail	-	free/SkyDome_ScaleColorBytes_1003dfe0.c
-1003e0d0	true64	error	-	free/SkyDome_ScaleBytesByVec4_1003e0d0.c
+1003e0d0	true64	fail	-	free/SkyDome_ScaleBytesByVec4_1003e0d0.c
 1003e210	true64	gold	-	free/SkyDome_logic_small_1003e210.c
 1003e240	true64	gold	-	free/SkyDome_bit_math_small_1003e240.c
 1003e280	true64	fail	-	free/Color_SetFromU32SwapRB_1003e280.c
@@ -1162,7 +1162,7 @@ entry	state	tier	needs	file
 10047560	true64	gold	-	free/CMoNullProgElem_GetRuntimeClass_10047560.c
 10047570	true64	gold	-	YmElem/YmElem_fn_10047570_10047570.c
 10047580	true64	gold	-	free/CMoSkeletonElem_GetRuntimeClass_10047580.c
-10047940	true64	error	-	YmSkeletonElem/YmSkeletonElem_YmSkeletonElem_deleting_dtor_10047940.c
+10047940	true64	gold	-	YmSkeletonElem/YmSkeletonElem_YmSkeletonElem_deleting_dtor_10047940.c
 10047b80	true64	silver	-	free/ElemOffset_GetOffsetVec_10047b80.c
 10047fd0	true64	gold	-	free/YmResource_EndDisintegration_10047fd0.c
 10048100	true64	fail	-	free/YmGenerater_AddRef_v_10048100.c
@@ -1608,7 +1608,7 @@ entry	state	tier	needs	file
 10064190	true64	gold	-	free/script_error_undefined_label_10064190.c
 100641b0	true64	fail	-	free/gcPMsgDebug_inner_step_a_shared_step_100641b0.c
 100641f0	true64	fail	-	free/script_string_scan_small_100641f0.c
-10064230	true64	error	-	free/script_do_script_define_list_pop_10064230.c
+10064230	true64	silver	-	free/script_do_script_define_list_pop_10064230.c
 100643b0	true64	gold	-	free/script_define_set_int_100643b0.c
 100643d0	true64	gold	-	free/script_define_set_name_wrapper_100643d0.c
 100643f0	true64	gold	-	free/script_define_get_int_100643f0.c
@@ -1680,7 +1680,7 @@ entry	state	tier	needs	file
 10069c70	true64	error	-	free/script_eval_logical_expression_step_script_stack_push_value_a_10069c70.c
 10069ca0	true64	noisy	-	free/script_do_script_stack_push_value_10069ca0.c
 10069cd0	true64	noisy	-	free/script_eval_logical_expression_step_script_stack_push_value_10069cd0.c
-10069d00	true64	fail	-	free/script_stack_push_value_10069d00.c
+10069d00	true64	noisy	-	free/script_stack_push_value_10069d00.c
 10069d30	true64	gold	-	free/script_stack_pop_value_10069d30.c
 10069d50	true64	gold	-	free/CMoDX_GetBaseClass_10069d50.c
 10069d60	true64	gold	-	free/CMoDX_GetRuntimeClass_10069d60.c
@@ -1906,7 +1906,7 @@ entry	state	tier	needs	file
 10071fc0	true64	gold	-	YmResource/YmResource_YmResource_read_members_10071fc0.c
 10072240	true64	gold	-	YmResource/YmResource_YmResource_GetRootParent_10072240.c
 10072270	true64	gold	-	free/YmResourceFile_FindFile_10072270.c
-100722c0	true64	error	-	YmGenerater/YmGenerater_fn_100722c0_100722c0.c
+100722c0	true64	fail	-	YmGenerater/YmGenerater_fn_100722c0_100722c0.c
 100728d0	true64	fail	-	free/YmResourceFile_bit_math_routine_100728d0.c
 100729c0	true64	gold	-	free/Resource_ResetGlobals_100729c0.c
 100729d0	true64	gold	-	free/Resource_ResetGlobals_clear_global_helper_100729d0.c
@@ -1929,7 +1929,7 @@ entry	state	tier	needs	file
 10073b20	true64	fail	-	YmResourceFile/YmResourceFile_fn_10073b20_10073b20.c
 10073ba0	true64	fail	-	YmResourceFile/YmResourceFile_YmResourceFile_AddTexture_10073ba0.c
 10073c30	true64	silver	-	YmResourceFile/YmResourceFile_YmResourceFile_unlink_child_10073c30.c
-10073e50	true64	error	-	free/YmResourceFile_SubTexture_10073e50.c
+10073e50	true64	gold	-	free/YmResourceFile_SubTexture_10073e50.c
 10074110	true64	gold	-	YmResourceFile/YmResourceFile_fn_10074110_10074110.c
 10074140	true64	fail	-	free/YmResourceFile_SetDvdPos_10074140.c
 100741e0	true64	gold	-	free/YmResourceFile_SubRef_100741e0.c
@@ -1940,7 +1940,7 @@ entry	state	tier	needs	file
 100742b0	true64	fail	-	XiSkeletonActor/XiSkeletonActor_fn_100742b0_100742b0.c
 10074380	true64	fail	-	XiSkeletonActor/XiSkeletonActor_fn_10074380_10074380.c
 100745b0	true64	fail	-	free/ResourceIter_call_helper_indirect_100745b0.c
-100745c0	true64	error	-	free/ResourceIter_FindNext_100745c0.c
+100745c0	true64	fail	-	free/ResourceIter_FindNext_100745c0.c
 10074610	true64	gold	-	free/YmResource_GetRenderFlags7_Bit20_10074610.c
 10074630	true64	gold	-	free/YmResource_noop_indirect_10074630.c
 10074640	true64	gold	-	free/YmResource_noop_indirect_a_10074640.c
@@ -2016,7 +2016,7 @@ entry	state	tier	needs	file
 1007c6c0	true64	fail	-	free/cmd_blacklist_1007c6c0.c
 1007d160	true64	error	-	free/cmdf_COM_COMLINK_STRIKE2_1007d160.c
 1007d1a0	true64	gold	-	free/cmdf_COM_COMLINK_NAME_1007d1a0.c
-1007d3c0	true64	error	-	free/cmdf_COM_REPORT_1007d3c0.c
+1007d3c0	true64	fail	-	free/cmdf_COM_REPORT_1007d3c0.c
 1007d5b0	true64	fail	-	free/cmdf_do_gcGroupSolicitReqSet_1007d5b0.c
 1007d6a0	true64	fail	-	free/cmd_invite_1007d6a0.c
 1007d740	true64	fail	-	free/cmd_autogroup_1007d740.c
@@ -2571,7 +2571,7 @@ entry	state	tier	needs	file
 10099640	true64	fail	-	free/recv_0x113_currencies_1_10099640.c
 10099660	true64	fail	-	free/RecvConquest_10099660.c
 10099680	true64	error	-	free/send_0x114_map_markers_wrapper_10099680.c
-100996a0	true64	fail	-	menu_ut/menu_ut_fn_100996a0_100996a0.c
+100996a0	true64	gold	-	menu_ut/menu_ut_fn_100996a0_100996a0.c
 100996e0	true64	gold	-	free/send_0x11A_wrapper_100996e0.c
 10099700	true64	error	-	menu_flistmai/send_0x119_emote_list_wrapper_10099700.c
 10099710	true64	fail	-	free/RecvMusic_10099710.c
@@ -2622,7 +2622,7 @@ entry	state	tier	needs	file
 100a2540	true64	gold	-	free/recv_0x0F9_res_100a2540.c
 100a2720	true64	fail	-	free/send_0x11D_jump_100a2720.c
 100a27f0	true64	gold	-	YmTask/YmTask_fn_100a27f0_100a27f0.c
-100a2810	true64	fail	-	YmTask/YmTask_fn_100a2810_100a2810.c
+100a2810	true64	gold	-	YmTask/YmTask_fn_100a2810_100a2810.c
 100a29b0	true64	gold	-	free/recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_c_100a29b0.c
 100a29f0	true64	gold	-	free/getMOTDSigForLang_100a29f0.c
 100a2c30	true64	gold	-	free/fragment_packet_begin_shared_step_100a2c30.c
@@ -2763,18 +2763,18 @@ entry	state	tier	needs	file
 100a9870	true64	nocompile	-	XiControlActor/XiControlActor_XiControlActor_empty_vslot185_100a9870.c
 100a9890	true64	error	-	XiControlActor/XiControlActor_XiControlActor_empty_vslot186_100a9890.c
 100a98b0	true64	error	-	XiControlActor/XiControlActor_XiControlActor_empty_vslot187_100a98b0.c
-100a9af0	true64	fail	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_a_100a9af0.c
-100a9b20	true64	fail	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_b_100a9b20.c
-100a9b50	true64	fail	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_c_100a9b50.c
-100a9b80	true64	fail	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_d_100a9b80.c
-100a9bb0	true64	error	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_e_100a9bb0.c
-100a9be0	true64	fail	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_f_100a9be0.c
-100a9c10	true64	fail	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_g_100a9c10.c
-100a9c40	true64	fail	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_h_100a9c40.c
-100a9c70	true64	error	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_i_100a9c70.c
+100a9af0	true64	gold	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_a_100a9af0.c
+100a9b20	true64	gold	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_b_100a9b20.c
+100a9b50	true64	gold	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_c_100a9b50.c
+100a9b80	true64	gold	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_d_100a9b80.c
+100a9bb0	true64	gold	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_e_100a9bb0.c
+100a9be0	true64	gold	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_f_100a9be0.c
+100a9c10	true64	gold	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_g_100a9c10.c
+100a9c40	true64	gold	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_h_100a9c40.c
+100a9c70	true64	gold	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_i_100a9c70.c
 100a9ca0	true64	gold	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_j_100a9ca0.c
-100a9cd0	true64	fail	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_k_100a9cd0.c
-100a9d00	true64	fail	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_l_100a9d00.c
+100a9cd0	true64	gold	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_k_100a9cd0.c
+100a9d00	true64	gold	-	XiControlActor/XiControlActor_XiControlActor_player_handle_query_l_100a9d00.c
 100a9d30	true64	gold	-	XiControlActor/XiControlActor_fn_100a9d30_100a9d30.c
 100a9db0	true64	gold	-	free/ActorTechLoadPollingTask_SetEmapColor_100a9db0.c
 100a9dd0	true64	silver	-	free/ActorTechLoadPollingTask_EnableEffect_100a9dd0.c
@@ -2857,7 +2857,7 @@ entry	state	tier	needs	file
 100af2c0	true64	fail	-	free/event_flag_bitmap_set_100af2c0.c
 100af2f0	true64	gold	-	free/event_flag_bitmap_test_100af2f0.c
 100af310	true64	fail	-	free/XiEvent_setwork_100af310.c
-100af4b0	true64	error	-	free/XiEvent_getwork_100af4b0.c
+100af4b0	true64	fail	-	free/XiEvent_getwork_100af4b0.c
 100af7e0	true64	gold	-	free/XiEvent_set_work_wrapper_100af7e0.c
 100af800	true64	fail	-	free/XiEvent_set_work_100af800.c
 100af960	true64	gold	-	XiEvent/XiEvent_XiEvent_get_work_wrapper_100af960.c
@@ -2869,7 +2869,7 @@ entry	state	tier	needs	file
 100b0170	true64	gold	-	free/XiEvent_CodeAdd_100b0170.c
 100b01a0	true64	gold	-	free/XiEvent_CodeSub_100b01a0.c
 100b01d0	true64	gold	-	free/XiEvent_CodeSetBit_100b01d0.c
-100b0210	true64	error	-	free/XiEvent_CodeClearBit_100b0210.c
+100b0210	true64	gold	-	free/XiEvent_CodeClearBit_100b0210.c
 100b02a0	true64	fail	-	free/XiEvent_CodeCompareSetBit_100b02a0.c
 100b02f0	true64	fail	-	free/XiEvent_CodeCompareClearBit_100b02f0.c
 100b0350	true64	fail	-	free/XiEvent_CodeMakeFrameDelay_100b0350.c
@@ -2879,7 +2879,7 @@ entry	state	tier	needs	file
 100b03d0	true64	gold	-	free/XiEvent_CodeAnd_100b03d0.c
 100b0400	true64	gold	-	free/XiEvent_CodeOr_100b0400.c
 100b0430	true64	gold	-	free/XiEvent_CodeXor_100b0430.c
-100b0460	true64	fail	-	free/XiEvent_CodeShiftLeft_100b0460.c
+100b0460	true64	gold	-	free/XiEvent_CodeShiftLeft_100b0460.c
 100b0490	true64	fail	-	free/XiEvent_CodeShiftRight_100b0490.c
 100b04c0	true64	error	-	free/XiEvent_CodeRand_100b04c0.c
 100b04e0	true64	fail	-	free/XiEvent_CodeRandMod_100b04e0.c
@@ -3100,7 +3100,7 @@ entry	state	tier	needs	file
 100d6180	true64	error	-	XiSkeletonActor/XiSkeletonActor_XiSkeletonActor_part_is_shown_100d6180.c
 100d61f0	true64	silver	-	XiSkeletonActor/XiSkeletonActor_XiSkeletonActor_part_flag_is_set_100d61f0.c
 100d6760	true64	gold	-	free/XiSkeletonActor_IsBlendNormal_100d6760.c
-100d6780	true64	error	-	XiSkeletonActor/XiSkeletonActor_XiSkeletonActor_player_handle_query_100d6780.c
+100d6780	true64	gold	-	XiSkeletonActor/XiSkeletonActor_XiSkeletonActor_player_handle_query_100d6780.c
 100d6f80	true64	gold	-	XiSkeletonActor/XiSkeletonActor_XiSkeletonActor_empty_e_100d6f80.c
 100d6f90	true64	gold	-	free/XiSkeletonActor_StartDisintegration_100d6f90.c
 100d6fa0	true64	gold	-	free/XiSkeletonActor_EndDisintegration_100d6fa0.c
@@ -3329,7 +3329,7 @@ entry	state	tier	needs	file
 100e2a90	true64	gold	-	free/YkWndSearchList_do_gcCacheCollectFriendID_wrapper_100e2a90.c
 100e2b30	true64	gold	-	free/YkWndSearchList_do_ClearMatching_wrapper_100e2b30.c
 100e2ee0	true64	gold	-	free/gcCacheSubmitQueryByIdList_inner_step_100e2ee0.c
-100e3070	true64	fail	-	free/gcCacheCollectFriendID_100e3070.c
+100e3070	true64	gold	-	free/gcCacheCollectFriendID_100e3070.c
 100e3130	true64	gold	-	free/gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a_100e3130.c
 100e3200	true64	gold	-	YkWndSearchList/YkWndSearchList_fn_100e3200_100e3200.c
 100e3220	true64	weak	-	free/gcCacheGetInstallTime_100e3220.c
@@ -3378,7 +3378,7 @@ entry	state	tier	needs	file
 100e5420	true64	error	-	free/send_0x051_equipset_set_100e5420.c
 100e5520	true64	fail	-	free/send_0x053_lockstyle_b_100e5520.c
 100e5660	true64	fail	-	free/gcEquipStartInspect_100e5660.c
-100e5900	true64	fail	-	free/gcUserMessageReady_wrapper_100e5900.c
+100e5900	true64	gold	-	free/gcUserMessageReady_wrapper_100e5900.c
 100e5970	true64	fail	-	free/gcUserMessageSet_100e5970.c
 100e5a80	true64	fail	-	free/send_global_state_small_100e5a80.c
 100e5ac0	true64	fail	-	free/send_global_state_small_a_100e5ac0.c
@@ -3457,12 +3457,12 @@ entry	state	tier	needs	file
 100e9050	true64	fail	-	free/gcGroupLeaveSet_100e9050.c
 100e9220	true64	fail	-	free/gcGroupStrike2Set_100e9220.c
 100e92a0	true64	fail	-	free/send_0x072_100e92a0.c
-100e9420	true64	error	-	free/send_0x077_group_change2_100e9420.c
+100e9420	true64	fail	-	free/send_0x077_group_change2_100e9420.c
 100e9490	true64	fail	-	free/gcGroupSolicitResSet_100e9490.c
 100e9550	true64	fail	-	free/gcGroupListReqSet_100e9550.c
 100e9590	true64	fail	-	free/gcGroupGetComlinkPubMessage_100e9590.c
 100e96e0	true64	gold	-	free/gcGroupComlinkNameSet_100e96e0.c
-100e96f0	true64	error	-	free/gcGroupComlinkMakeSet_100e96f0.c
+100e96f0	true64	fail	-	free/gcGroupComlinkMakeSet_100e96f0.c
 100e9a60	true64	gold	-	free/gc_call_helper_indirect_100e9a60.c
 100ea780	true64	fail	-	free/game_do_gcGroupSetComlinkMessageCallBack_100ea780.c
 100ea7f0	true64	gold	-	free/game_virtual_call_small_100ea7f0.c
@@ -3486,7 +3486,7 @@ entry	state	tier	needs	file
 100eb1b0	true64	silver	-	free/gcGuildMaxList_100eb1b0.c
 100eb1e0	true64	gold	-	free/guild_send_buy_or_sell_100eb1e0.c
 100eb230	true64	fail	-	free/send_0x0AA_guild_buy_100eb230.c
-100eb270	true64	noisy	-	free/send_0x0AC_guild_sell_100eb270.c
+100eb270	true64	fail	-	free/send_0x0AC_guild_sell_100eb270.c
 100eb5e0	true64	fail	-	free/send_0x037_item_use_100eb5e0.c
 100eb640	true64	fail	-	free/send_0x037_item_use_wrapper_100eb640.c
 100eb660	true64	fail	-	free/gcItemUseSet_100eb660.c
@@ -3508,8 +3508,8 @@ entry	state	tier	needs	file
 100ecae0	true64	fail	-	free/send_0x035_100ecae0.c
 100ed430	true64	fail	-	free/send_clear_block_small_100ed430.c
 100ed450	true64	error	-	free/send_0x03B_subcontainer_100ed450.c
-100ed4c0	true64	fail	-	free/send_0x03B_subcontainer_b_100ed4c0.c
-100ed530	true64	error	-	free/send_0x03B_subcontainer_c_100ed530.c
+100ed4c0	true64	gold	-	free/send_0x03B_subcontainer_b_100ed4c0.c
+100ed530	true64	fail	-	free/send_0x03B_subcontainer_c_100ed530.c
 100ed710	true64	gold	-	free/ntGameEnd_return_false_helper_100ed710.c
 100ed720	true64	gold	-	free/ntGameInit_return_false_helper_100ed720.c
 100ed730	true64	gold	-	free/fn_100ed730_100ed730.c
@@ -3546,7 +3546,7 @@ entry	state	tier	needs	file
 100f09c0	true64	gold	-	free/ntUdpClose_return_true_helper_h_100f09c0.c
 100f09d0	true64	fail	-	free/gcMyroomEnter_100f09d0.c
 100f0a10	true64	fail	-	free/gcMyroomExit_100f0a10.c
-100f0a40	true64	error	-	free/send_0x0CB_myroom_is_100f0a40.c
+100f0a40	true64	gold	-	free/send_0x0CB_myroom_is_100f0a40.c
 100f0a80	true64	fail	-	free/send_0x0CD_100f0a80.c
 100f0ad0	true64	noisy	-	free/send_0x0CE_100f0ad0.c
 100f0b20	true64	fail	-	free/send_0x0CF_100f0b20.c
@@ -3585,7 +3585,7 @@ entry	state	tier	needs	file
 100f1790	true64	silver	-	free/POL_PossibleCheck_wrapper_a_100f1790.c
 100f17b0	true64	silver	-	free/POL_PossibleCheck_wrapper_100f17b0.c
 100f17e0	true64	fail	-	free/pol_viewer_api_slot_298_wrapper_100f17e0.c
-100f17f0	true64	error	-	free/pol_do_STATUS_ActiveCharIndexGet_100f17f0.c
+100f17f0	true64	timeout	-	free/pol_do_STATUS_ActiveCharIndexGet_100f17f0.c
 100f1870	true64	fail	-	free/POL_ComRepeatFriendStoreStart_100f1870.c
 100f1890	true64	timeout	-	free/POL_ComRepeatFriendStoreEnd_100f1890.c
 100f18b0	true64	timeout	-	free/POL_STATUS_ActiveCharacterStoreComRepeatStart_100f18b0.c
@@ -3598,8 +3598,8 @@ entry	state	tier	needs	file
 100f19b0	true64	timeout	-	free/POL_FILE_ComRepeatFileOpenEnd_100f19b0.c
 100f19d0	true64	fail	-	free/POL_FILE_ComRepeatFileReadStart_100f19d0.c
 100f1a00	true64	fail	-	free/POL_BES_GetLeftMessage_100f1a00.c
-100f1b20	true64	error	-	free/FFPMsg_Ctrl_allocRecvOperation_100f1b20.c
-100f1c40	true64	error	-	free/FFPMsg_Ctrl_DoTerm_100f1c40.c
+100f1b20	true64	fail	-	free/FFPMsg_Ctrl_allocRecvOperation_100f1b20.c
+100f1c40	true64	fail	-	free/FFPMsg_Ctrl_DoTerm_100f1c40.c
 100f1d00	true64	gold	-	free/pol_viewer_api_slot_480_wrapper_100f1d00.c
 100f1d20	true64	error	-	free/FFPMsg_Ctrl_DoProc_100f1d20.c
 100f1e70	true64	fail	-	free/FFPMsg_Ctrl_DoPause_100f1e70.c
@@ -3635,7 +3635,7 @@ entry	state	tier	needs	file
 100f34b0	true64	gold	-	free/FFMsg_do_StartCallbacks_a_100f34b0.c
 100f3530	true64	fail	-	free/FFMsg_do_MsgOperation_allocateMessageArea_100f3530.c
 100f35f0	true64	fail	-	free/FFMsg_do_CopyBounded_100f35f0.c
-100f36c0	true64	error	-	free/FFMsg_MsgOperation_InitNormalSendOperation_P11FFPMsg_CtrlUsRCUliiPCUcPC_100f36c0.c
+100f36c0	true64	fail	-	free/FFMsg_MsgOperation_InitNormalSendOperation_P11FFPMsg_CtrlUsRCUliiPCUcPC_100f36c0.c
 100f3790	true64	fail	-	free/FFMsg_MsgOperation_InitNormalReplyOperation_100f3790.c
 100f39e0	true64	gold	-	free/FFMsg_MsgOperation_InitFriendCheckOperation_step_StartCallbacks_100f39e0.c
 100f3a60	true64	weak	-	free/FFMsg_MsgOperation_InitFriendRequestOperation_step_CopyBounded_100f3a60.c
@@ -3772,7 +3772,7 @@ entry	state	tier	needs	file
 100fc6d0	true64	gold	-	free/FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_step__isctype_inner_step_d_inner_step_100fc6d0.c
 100fc730	true64	fail	-	free/send_0x0E9_100fc730.c
 100fc7b0	true64	noisy	-	free/gcZoneRescueSend_100fc7b0.c
-100fc7f0	true64	error	-	free/gcZoneSendClientGameStatus_100fc7f0.c
+100fc7f0	true64	fail	-	free/gcZoneSendClientGameStatus_100fc7f0.c
 100fc830	true64	fail	-	free/DebugReqCharSend_100fc830.c
 100fc880	true64	gold	-	free/send_global_state_small_f_100fc880.c
 100fc8e0	true64	fail	-	free/RecvMessage_inner_step_100fc8e0.c
@@ -4082,7 +4082,7 @@ entry	state	tier	needs	file
 10104170	true64	fail	-	free/YkWndAuctionMarket_OnKeyDown_shared_step_b_10104170.c
 101041e0	true64	fail	-	free/FFWCaBuildQueryExInfo2_wraps_do_do_FFWCaInitQueryInfo_shared_step_101041e0.c
 10104e50	true64	gold	-	free/FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step_10104e50.c
-10104e90	true64	error	-	free/YkWndAuctionMarket_do_do_FFWCaInitQueryInfo_shared_step_wrapper_10104e90.c
+10104e90	true64	fail	-	free/YkWndAuctionMarket_do_do_FFWCaInitQueryInfo_shared_step_wrapper_10104e90.c
 10105930	true64	fail	-	free/FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_step__isctype_inner_step_d_10105930.c
 10105fa0	true64	gold	-	free/FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_inner_step_a_10105fa0.c
 101061b0	true64	fail	-	free/FFWCaDecodeReplyBlock_V100_101061b0.c
@@ -4179,12 +4179,12 @@ entry	state	tier	needs	file
 10109830	true64	silver	-	free/GNString_Find_10109830.c
 10109880	true64	silver	-	free/GNString_Compare_PCUc_10109880.c
 10109e50	true64	gold	-	free/GNString_decode_copy_10109e50.c
-10109ee0	true64	error	-	free/GNString_do__copyData_10109ee0.c
+10109ee0	true64	gold	-	free/GNString_do__copyData_10109ee0.c
 1010a030	true64	gold	-	free/GNString_set__rec_const_wrapper_inner_step_1010a030.c
 1010a090	true64	hang	-	free/text_format_int_1010a090.c
-1010a200	true64	error	-	free/build_version_string_1010a200.c
+1010a200	true64	fail	-	free/build_version_string_1010a200.c
 1010a270	true64	fail	-	free/FDtBrowser_deleting_dtor_1010a270.c
-1010a290	true64	error	-	free/FDtBrowser_ctor_1010a290.c
+1010a290	true64	noisy	-	free/FDtBrowser_ctor_1010a290.c
 1010a470	true64	error	-	free/FDtBrowser_GotoNext_1010a470.c
 1010a4a0	true64	gold	-	free/FDtBrowser_Back_1010a4a0.c
 1010a4d0	true64	gold	-	free/FDtBrowser_CurNode_1010a4d0.c
@@ -4371,7 +4371,7 @@ entry	state	tier	needs	file
 10118900	true64	fail	-	free/CTkMenuCtrlData_GetButtonLocate_10118900.c
 101189e0	true64	error	-	free/KaListBox_free_buffers_wrapper_a_step_GetDrawCtrlButton_101189e0.c
 10118a20	true64	gold	-	free/CTkMenuCtrlData_GetCursolLocate_10118a20.c
-10118b60	true64	error	-	free/CTkMenuCtrlData_SetButtonStatus_10118b60.c
+10118b60	true64	gold	-	free/CTkMenuCtrlData_SetButtonStatus_10118b60.c
 10118c10	true64	gold	-	free/CTkMenuCtrlData_IsOnWindow_10118c10.c
 10118c50	true64	gold	-	free/CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_10118c50.c
 10118f20	true64	gold	-	free/CTkMenuCtrlData_AddPrimitive_10118f20.c
@@ -4405,7 +4405,7 @@ entry	state	tier	needs	file
 1011a400	true64	gold	-	free/CTkMenuCtrlData_EnableDrawButtonALL_1011a400.c
 1011a430	true64	gold	-	free/CTkMenuCtrlData_SetButtonStatus_wrapper_a_1011a430.c
 1011a460	true64	gold	-	free/CTkMenuCtrlData_SetButtonStatus_wrapper_1011a460.c
-1011a560	true64	error	-	free/CTkMenuCtrlData_DestroySetMessage_1011a560.c
+1011a560	true64	nocompile	-	free/CTkMenuCtrlData_DestroySetMessage_1011a560.c
 1011a710	true64	gold	-	free/CTkMenuCtrlData_GetOrignalRect_1011a710.c
 1011a770	true64	gold	-	free/CTkMenuCtrlData_GetDrawCtrlFrame_wrapper_a_1011a770.c
 1011a790	true64	gold	-	free/CTkMenuCtrlData_GetDrawCtrlFrame_wrapper_1011a790.c
@@ -4436,7 +4436,7 @@ entry	state	tier	needs	file
 1011ba90	true64	gold	-	free/NetCellFont_InitColors_1011ba90.c
 1011bae0	true64	nocompile	-	free/font_moji_shape_get_1011bae0.c
 1011bdc0	true64	timeout	-	free/Gfx_SetAdditiveBlend_1011bdc0.c
-1011c1f0	true64	error	-	free/YmDrawString_report_bad_cell_1011c1f0.c
+1011c1f0	true64	fail	-	free/YmDrawString_report_bad_cell_1011c1f0.c
 1011c5d0	true64	fail	-	free/font_high_shape_create_1011c5d0.c
 1011c810	true64	fail	-	free/Font_ReleaseHighResTexture_1011c810.c
 1011c850	true64	gold	-	free/SetLocate_ii_1011c850.c
@@ -4463,7 +4463,7 @@ entry	state	tier	needs	file
 1011da80	true64	gold	-	free/char_is_double_byte_lead_1011da80.c
 1011dae0	true64	gold	-	free/DmsgText_do_sjis_read_char_shared_step_1011dae0.c
 1011db40	true64	fail	-	free/Sjis_IsCodeInSet_1011db40.c
-1011dba0	true64	error	-	free/Sjis_do_sjis_read_char_1011dba0.c
+1011dba0	true64	fail	-	free/Sjis_do_sjis_read_char_1011dba0.c
 1011dc00	true64	fail	-	free/DmsgText_do_sjis_read_char_a_1011dc00.c
 1011dcc0	true64	fail	-	free/DmsgText_do_sjis_read_char_1011dcc0.c
 1011de60	true64	fail	-	free/Sjis_do_char_is_double_byte_lead_wrapper_1011de60.c
@@ -4476,7 +4476,7 @@ entry	state	tier	needs	file
 1011e800	true64	fail	-	free/Cell_DrawAt_1011e800.c
 1011f2d0	true64	fail	-	free/Cell_DrawWithDefaultBlend_1011f2d0.c
 1011fa80	true64	fail	-	free/Cell_GetFrameBounds_1011fa80.c
-1011ff00	true64	error	-	free/BlueMagicSetListMenu_do_GetHeadPosition_1011ff00.c
+1011ff00	true64	fail	-	free/BlueMagicSetListMenu_do_GetHeadPosition_1011ff00.c
 101200b0	true64	gold	-	free/color_modulate_argb_101200b0.c
 10120180	true64	fail	-	free/call_atexit_stub_h_10120180.c
 10120590	true64	error	-	free/menu_shape_page_get_10120590.c
@@ -4605,7 +4605,7 @@ entry	state	tier	needs	file
 10129390	true64	gold	-	free/CTkMsgWinData_GetLogModeCnt_10129390.c
 10129b40	true64	fail	-	CTkMsgWinData/CTkMsgWinData_CTkMsgWinData_line_passes_filter_10129b40.c
 10129b80	true64	fail	-	CTkMsgWinData/CTkMsgWinData_CTkMsgWinData_line_is_target_kind_10129b80.c
-10129bb0	true64	fail	-	CTkMsgWinData/CTkMsgWinData_fn_10129bb0_10129bb0.c
+10129bb0	true64	gold	-	CTkMsgWinData/CTkMsgWinData_fn_10129bb0_10129bb0.c
 10129c20	true64	gold	-	free/CTkMsgWinData_GetNextLineNo_10129c20.c
 10129c50	true64	gold	-	CTkMsgWinData/CTkMsgWinData_CTkMsgWinData_get_member_10129c50.c
 10129f00	true64	fail	-	free/mojishadow_10129f00.c
@@ -4718,7 +4718,7 @@ entry	state	tier	needs	file
 10130390	true64	gold	-	free/TargetMenu_ClearThenSetGlobal_10130390.c
 101303c0	true64	gold	-	free/TkEnd_inner_step_a_101303c0.c
 10130be0	true64	fail	-	YkWndItemCtrlEquip/YkWndItemCtrlEquip_YkWndItemCtrlEquip_EditHead_shared_step_10130be0.c
-10130d30	true64	error	-	CTkEquip/CTkEquip_CTkEquip_MakeListWorld_10130d30.c
+10130d30	true64	fail	-	CTkEquip/CTkEquip_CTkEquip_MakeListWorld_10130d30.c
 10130f90	true64	gold	-	free/FFwTextLabel_ctor_compute_helper_10130f90.c
 10130fa0	true64	gold	-	free/YkWndItemCtrlEquipSubA_deleting_dtor_10130fa0.c
 10130fc0	true64	gold	-	free/FFwTextLabel_set_base_vtable_10130fc0.c
@@ -4770,7 +4770,7 @@ entry	state	tier	needs	file
 101356c0	true64	gold	-	free/AbilitySortMenuSubB_OnKeyDown_shared_step_101356c0.c
 10135880	true64	fail	-	free/FFwFontSubA_deleting_dtor_10135880.c
 101358b0	true64	gold	-	free/FFwFontSubA_OnCreate_101358b0.c
-10135d70	true64	error	-	free/FFwFontSubA_OnKeyDown_10135d70.c
+10135d70	true64	fail	-	free/FFwFontSubA_OnKeyDown_10135d70.c
 10135e50	true64	gold	-	free/FFwFontSubA_logic_small_10135e50.c
 10136070	true64	fail	-	free/CTkItemData_LoadItemDataNow_NOICON_wrapper_10136070.c
 10136240	true64	gold	-	free/AbilitySortMenuSubB_OnDrawPrimitive_10136240.c
@@ -4959,7 +4959,7 @@ entry	state	tier	needs	file
 10142720	true64	gold	-	free/SynthFavoriteToggleMenuSubA_get_control_kind_10142720.c
 10142730	true64	gold	-	free/SynthFavoriteToggleMenuSubA_reset_selection_10142730.c
 10142740	true64	gold	-	free/SynthFavoriteToggleMenuSubA_is_owner_window_open_10142740.c
-10142b50	true64	fail	-	free/SynthFavoriteToggleMenuSubA_on_key_inner_step_10142b50.c
+10142b50	true64	gold	-	free/SynthFavoriteToggleMenuSubA_on_key_inner_step_10142b50.c
 10142d40	true64	gold	-	free/SynthFavoriteToggleMenuSubC_return_true_10142d40.c
 10142d50	true64	gold	-	free/SynthFavoriteToggleMenuSubC_deleting_dtor_10142d50.c
 10142d90	true64	gold	-	free/SynthFavoriteToggleMenuSubC_return_constant_10142d90.c
@@ -4980,7 +4980,7 @@ entry	state	tier	needs	file
 101437b0	true64	gold	-	free/menu_mp_deleting_dtor_101437b0.c
 10143920	true64	gold	-	menu_mp/menu_mp_fn_10143920_10143920.c
 10143cb0	true64	gold	-	menu_mp/menu_mp_fn_10143cb0_10143cb0.c
-10143f00	true64	error	-	free/AbilitySortMenuSubG_OnInitialUpdatePrimitive_10143f00.c
+10143f00	true64	gold	-	free/AbilitySortMenuSubG_OnInitialUpdatePrimitive_10143f00.c
 10143f90	true64	gold	-	free/AbilitySortMenuSubG_OnDestroyPrimitive_10143f90.c
 10143fa0	true64	gold	-	free/AbilitySortMenuSubG_OnDrawCalc_10143fa0.c
 10143fb0	true64	gold	-	free/AbilitySortMenuSubG_OnDrawPrimitive_10143fb0.c
@@ -5076,9 +5076,9 @@ entry	state	tier	needs	file
 1014a230	true64	fail	-	free/menu_levmeri2_deleting_dtor_1014a230.c
 1014a260	true64	gold	-	free/MeritConfirmMenuSubA_do_reset_thunk_b_shared_step_1014a260.c
 1014a460	true64	error	-	free/menu_do_reset_thunk_b_a_1014a460.c
-1014a500	true64	fail	-	free/menu_do_reset_thunk_b_1014a500.c
+1014a500	true64	timeout	-	free/menu_do_reset_thunk_b_1014a500.c
 1014a550	true64	fail	-	free/get_job_level_wrapper_c_1014a550.c
-1014a610	true64	error	-	free/mojishadow_wrapper_b_1014a610.c
+1014a610	true64	gold	-	free/mojishadow_wrapper_b_1014a610.c
 1014a830	true64	gold	-	free/MeritConfirmMenuSubA_DrawStr_1014a830.c
 1014a860	true64	error	-	free/MeritConfirmMenuSubA_DrawStrLimited_1014a860.c
 1014a890	true64	fail	-	free/MeritConfirmMenuSubA_deleting_dtor_1014a890.c
@@ -5094,12 +5094,12 @@ entry	state	tier	needs	file
 1014b6c0	true64	fail	-	free/menu_fp_info_DrawStr_1014b6c0.c
 1014b6f0	true64	gold	-	free/menu_fp_info_DrawStrLimited_1014b6f0.c
 1014b720	true64	fail	-	free/menu_fp_info_deleting_dtor_1014b720.c
-1014b8c0	true64	nocompile	-	free/mojishadow_wrapper_a_1014b8c0.c
+1014b8c0	true64	gold	-	free/mojishadow_wrapper_a_1014b8c0.c
 1014bac0	true64	gold	-	free/JobPointCategoryMenuSubA_DrawStr_1014bac0.c
 1014baf0	true64	gold	-	free/JobPointCategoryMenuSubA_DrawStrLimited_1014baf0.c
 1014bb20	true64	fail	-	free/JobPointCategoryMenuSubA_deleting_dtor_1014bb20.c
 1014bbd0	true64	noisy	-	free/JobPointCategoryMenuSubA_global_state_small_1014bbd0.c
-1014bd20	true64	nocompile	-	free/mojishadow_wrapper_1014bd20.c
+1014bd20	true64	gold	-	free/mojishadow_wrapper_1014bd20.c
 1014c180	true64	fail	-	free/send_0x0C1_trust_ascension_points_wrapper_1014c180.c
 1014c1a0	true64	error	-	free/MeritConfirmMenu_OnInitialUpdatePrimitive_1014c1a0.c
 1014c250	true64	gold	-	free/MeritConfirmMenu_OnDestroyPrimitive_1014c250.c
@@ -5214,7 +5214,7 @@ entry	state	tier	needs	file
 10152a50	true64	fail	-	free/atexit_with_fs_free_owned_pointer_thunk_on_static_object_j_10152a50.c
 10152a60	true64	fail	-	free/fs_free_owned_pointer_thunk_on_static_object_j_10152a60.c
 10152a90	true64	fail	-	free/atexit_with_fs_free_owned_pointer_thunk_on_static_object_k_10152a90.c
-10152aa0	true64	error	-	free/fs_free_owned_pointer_thunk_on_static_object_k_10152aa0.c
+10152aa0	true64	fail	-	free/fs_free_owned_pointer_thunk_on_static_object_k_10152aa0.c
 10152ad0	true64	fail	-	free/atexit_with_fs_free_owned_pointer_thunk_on_static_object_l_10152ad0.c
 10152ae0	true64	fail	-	free/fs_free_owned_pointer_thunk_on_static_object_l_10152ae0.c
 10152b10	true64	fail	-	free/atexit_with_fs_free_owned_pointer_thunk_on_static_object_m_10152b10.c
@@ -5240,7 +5240,7 @@ entry	state	tier	needs	file
 10152d90	true64	fail	-	free/atexit_with_fs_free_owned_pointer_thunk_on_static_object_w_10152d90.c
 10152da0	true64	fail	-	free/fs_free_owned_pointer_thunk_on_static_object_w_10152da0.c
 10152dd0	true64	fail	-	free/atexit_with_fs_free_owned_pointer_thunk_on_static_object_x_10152dd0.c
-10152de0	true64	error	-	free/fs_free_owned_pointer_thunk_on_static_object_x_10152de0.c
+10152de0	true64	fail	-	free/fs_free_owned_pointer_thunk_on_static_object_x_10152de0.c
 10152e10	true64	fail	-	free/atexit_with_fs_free_owned_pointer_thunk_on_static_object_y_10152e10.c
 10152e20	true64	fail	-	free/fs_free_owned_pointer_thunk_on_static_object_y_10152e20.c
 10152e50	true64	fail	-	free/atexit_with_fs_free_owned_pointer_thunk_on_static_object_z_10152e50.c
@@ -5592,7 +5592,7 @@ entry	state	tier	needs	file
 10161fd0	true64	fail	-	free/chat_color_by_kind_10161fd0.c
 10161ff0	true64	gold	-	free/TargetMenu_SetTopByte_10161ff0.c
 10162010	true64	fail	-	free/Viewport_SetClipped_10162010.c
-101620b0	true64	fail	-	free/menu_restore_full_viewport_101620b0.c
+101620b0	true64	timeout	-	free/menu_restore_full_viewport_101620b0.c
 101620f0	true64	gold	-	free/CTkDrawMessageWindow_draw_row_101620f0.c
 101624b0	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_fn_101624b0_101624b0.c
 10162500	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_CTkDrawMessageWindow_empty_10162500.c
@@ -5650,7 +5650,7 @@ entry	state	tier	needs	file
 10164580	true64	nocompile	-	free/CIwYesNoMenu_OnInitialUpdatePrimitive_10164580.c
 10164630	true64	gold	-	free/CIwYesNoMenu_dtor_10164630.c
 10164660	true64	gold	-	free/GameSystems_wraps_ClearWords_b_10164660.c
-101646a0	true64	nocompile	-	free/CIwConfirm_OnInitialUpdatePrimitive_101646a0.c
+101646a0	true64	fail	-	free/CIwConfirm_OnInitialUpdatePrimitive_101646a0.c
 10164700	true64	gold	-	free/CIwConfirm_dtor_10164700.c
 10164730	true64	fail	-	free/CIwVerUpMenu_OnInitialUpdatePrimitive_10164730.c
 10164780	true64	gold	-	free/CIwVerUpMenu_dtor_10164780.c
@@ -5722,7 +5722,7 @@ entry	state	tier	needs	file
 101678b0	true64	error	-	free/DmsgTextSubA_logic_small_101678b0.c
 101678d0	true64	fail	-	free/forward_to_ZoneMap_ReleaseBuffers_stub_101678d0.c
 10167940	true64	gold	-	free/CTsZoneMap_DrawProjectedShadow_read_members_helper_10167940.c
-101679a0	true64	error	-	free/ZoneMap_UnlinkSlotCells_101679a0.c
+101679a0	true64	silver	-	free/ZoneMap_UnlinkSlotCells_101679a0.c
 10167ad0	true64	error	-	free/VCalibrate2_es_anmo_inner_step_g_10167ad0.c
 10168460	true64	gold	-	free/game_noop_indirect_i_10168460.c
 10168f40	true64	fail	-	free/zone_collision_get_bounds_10168f40.c
@@ -5738,7 +5738,7 @@ entry	state	tier	needs	file
 1016f0e0	true64	error	-	free/ZoneMapLoad_SweepStep_1016f0e0.c
 1016f6c0	true64	gold	-	free/CheckPolygonInnner_1016f6c0.c
 1016f910	true64	fail	-	free/DoesShpereIntersect_1016f910.c
-1016fa20	true64	error	-	free/ZoneMapLoad_SweepSetupAndTest_inner_step_1016fa20.c
+1016fa20	true64	fail	-	free/ZoneMapLoad_SweepSetupAndTest_inner_step_1016fa20.c
 1016fb80	true64	gold	-	free/ZoneMapLoad_SweepSetupAndTest_inner_step_inner_step_1016fb80.c
 1016fc60	true64	fail	-	CYyObject/CYyObject_CYyObject_deleting_dtor_1016fc60.c
 1016fc80	true64	fail	-	CYyObject/CYyObject_fn_1016fc80_1016fc80.c
@@ -5772,14 +5772,14 @@ entry	state	tier	needs	file
 10174770	true64	gold	-	free/ZoneMap_ResetDbgBoxList_10174770.c
 10174790	true64	gold	-	free/VCalibrate2_forward_for_CMoRidRes_register_collision_resource_step_AllocObject_step_AllocObject_10174790.c
 101747f0	true64	gold	-	free/zone_map_find_object_by_id_101747f0.c
-10174830	true64	error	-	free/VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndReturnPtr_10174830.c
+10174830	true64	fail	-	free/VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndReturnPtr_10174830.c
 10174a60	true64	gold	-	free/ZoneMap_FreeDbgBoxList_10174a60.c
 10175740	true64	gold	-	free/matrix44_set_identity_b_10175740.c
-10175910	true64	error	-	free/ZoneRectHitCk_10175910.c
+10175910	true64	fail	-	free/ZoneRectHitCk_10175910.c
 10175bb0	true64	error	-	free/ZoneRectHitCk2_10175bb0.c
 10175e50	true64	error	-	free/ZoneRectHitCk2_forward_indirect_step_Rid_HitCheckAndReturnPtr_10175e50.c
-101760f0	true64	error	-	free/MapRectHitCk2_101760f0.c
-10176390	true64	error	-	free/SoundRectHitCk2_10176390.c
+101760f0	true64	fail	-	free/MapRectHitCk2_101760f0.c
+10176390	true64	fail	-	free/SoundRectHitCk2_10176390.c
 10176620	true64	error	-	free/ZoneMap_FindDbgBoxHitBySegment_10176620.c
 10176e80	true64	gold	-	free/MeshResource_ctor_10176e80.c
 10176ea0	true64	fail	-	YmResource/YmResource_fn_10176ea0_10176ea0.c
@@ -5806,7 +5806,7 @@ entry	state	tier	needs	file
 10177650	true64	fail	-	free/ZoneSetUp_step_ntGameTimeGet_a_10177650.c
 101776c0	true64	fail	-	free/ZoneSetUp_step_ntGameTimeGet_101776c0.c
 101777a0	true64	gold	-	free/PosList_shared_step_101777a0.c
-101779c0	true64	fail	-	YkMyroom/YkMyroom_fn_101779c0_101779c0.c
+101779c0	true64	timeout	-	YkMyroom/YkMyroom_fn_101779c0_101779c0.c
 10177cd0	true64	timeout	-	VCalibrate2/VCalibrate2_fn_10177cd0_10177cd0.c
 10178020	true64	fail	-	VCalibrate2/VCalibrate2_fn_10178020_10178020.c
 101784e0	true64	gold	-	KO/KO_fn_101784e0_101784e0.c
@@ -5860,14 +5860,14 @@ entry	state	tier	needs	file
 10181bb0	true64	fail	-	free/VisibleCheck_10181bb0.c
 10181f60	true64	gold	-	free/ZoneMap_MulPointXyz_10181f60.c
 10181fe0	true64	fail	-	free/VisibleCheck_inner_step_10181fe0.c
-10182070	true64	error	-	free/XiZone_DrawEffectElementModel_step_ScisCheck_10182070.c
+10182070	true64	fail	-	free/XiZone_DrawEffectElementModel_step_ScisCheck_10182070.c
 10182480	true64	gold	-	free/game_return_constant_indirect_a_10182480.c
 10183460	true64	fail	-	free/TsFindRangeRect_wrapper_10183460.c
 10184c80	true64	fail	-	free/forward_to_zone_get_member_indirect_stub_10184c80.c
 10186b80	true64	error	-	free/VCalibrate2_es_anmo_step_AllocObject_10186b80.c
 10186c60	true64	fail	-	free/YmMldRes_InitArea_10186c60.c
 10186d00	true64	fail	-	free/pc_XiArea_RegionLoop_10186d00.c
-10186d30	true64	nocompile	-	free/XiZone_wraps_InitArea_10186d30.c
+10186d30	true64	fail	-	free/XiZone_wraps_InitArea_10186d30.c
 10186d60	true64	fail	-	VCalibrate2/VCalibrate2_fn_10186d60_10186d60.c
 10186db0	true64	fail	-	VCalibrate2/VCalibrate2_fn_10186db0_10186db0.c
 10186dd0	true64	error	-	free/YmMldRes_Close_10186dd0.c
@@ -5912,7 +5912,7 @@ entry	state	tier	needs	file
 10188970	true64	gold	-	free/ZoneMap_FindPrevious_10188970.c
 101889c0	true64	gold	-	free/XiZone_FindSubArea_101889c0.c
 101889e0	true64	fail	-	free/XiZone_UpdateTree_101889e0.c
-10188a10	true64	nocompile	-	free/XiZone_DestroyChildList_10188a10.c
+10188a10	true64	fail	-	free/XiZone_DestroyChildList_10188a10.c
 10188b10	true64	silver	-	free/XiZone_TestHeadFlag_10188b10.c
 101893a0	true64	gold	-	free/XiWeather_ctor_thunk_101893a0.c
 101893b0	true64	nocompile	-	free/WeatherRes_Construct_101893b0.c
@@ -5984,7 +5984,7 @@ entry	state	tier	needs	file
 1018c270	true64	gold	-	free/XiDateTime_AdvanceByElapsed_1018c270.c
 1018c4d0	true64	error	-	free/EnableGameTimer_10XiDateTimeFv_native_1018c4d0.c
 1018c4f0	true64	gold	-	free/XiDateTime_DisableGameTimer_1018c4f0.c
-1018c500	true64	error	-	free/XiDateTime_do_SetResult_1018c500.c
+1018c500	true64	fail	-	free/XiDateTime_do_SetResult_1018c500.c
 1018c550	true64	gold	-	free/CXiMainToCalc_SetResult_1018c550.c
 1018c570	true64	gold	-	free/CXiMainToCalc_dtor_1018c570.c
 1018c5c0	true64	gold	-	free/CXiMainToCalc_dtor_wrapper_1018c5c0.c
@@ -5994,7 +5994,7 @@ entry	state	tier	needs	file
 1018c690	true64	gold	-	free/CXiSchStatus_Init_1018c690.c
 1018c760	true64	gold	-	free/CXiMainToCalc_ctor_1018c760.c
 1018c810	true64	error	-	free/CXiSchStatus_PutMessage_1018c810.c
-1018c870	true64	error	-	free/CXiSchStatus_PutMessageSP_1018c870.c
+1018c870	true64	fail	-	free/CXiSchStatus_PutMessageSP_1018c870.c
 1018c890	true64	gold	-	free/CXiSchStatus_GetCasterAtelBuf_1018c890.c
 1018c8c0	true64	silver	-	free/CXiSchStatus_GetTargetAtelBuf_1018c8c0.c
 1018c940	true64	gold	-	free/CXiSchStatus_GetCaster_1018c940.c
@@ -6071,7 +6071,7 @@ entry	state	tier	needs	file
 10191aa0	true64	gold	-	free/FsCSKLogic_isKatakana_10191aa0.c
 10191ab0	true64	gold	-	free/FsCSKSelect_ctor_10191ab0.c
 10191af0	true64	gold	-	free/FsCSKSelect_dtor_10191af0.c
-10191b60	true64	nocompile	-	free/FsCSKSelect_OnInitialUpdatePrimitive_10191b60.c
+10191b60	true64	fail	-	free/FsCSKSelect_OnInitialUpdatePrimitive_10191b60.c
 10191c10	true64	gold	-	free/FsCSKSelect_OnDestroyPrimitive_10191c10.c
 101921d0	true64	gold	-	free/FsCSKSelect_bit_math_small_101921d0.c
 10192ea0	true64	gold	-	free/FsCSKTools_dtor_10192ea0.c
@@ -6116,8 +6116,8 @@ entry	state	tier	needs	file
 10196330	true64	error	-	free/FsConfig_do_pol_viewer_api_slot_30c_10196330.c
 10196390	true64	weak	-	free/FsConfig_do_pol_viewer_api_slot_310_a_10196390.c
 10196410	true64	weak	-	free/FsConfig_do_pol_viewer_api_slot_310_10196410.c
-10196470	true64	error	-	free/FsConfig_do_pol_viewer_api_slot_e2c_10196470.c
-10196540	true64	error	-	free/FsConfig_readDefaultConfigFile_10196540.c
+10196470	true64	fail	-	free/FsConfig_do_pol_viewer_api_slot_e2c_10196470.c
+10196540	true64	fail	-	free/FsConfig_readDefaultConfigFile_10196540.c
 101968e0	true64	error	-	FsMainConfigMenu/FsMainConfigMenu_FsMainConfigMenu_OnInitialUpdatePrimitive_101968e0.c
 10196920	true64	fail	-	FsMainConfigMenu/FsMainConfigMenu_FsMainConfigMenu_OnDrawCalc_10196920.c
 10196980	true64	gold	-	free/FsGameConfigMenu_ctor_10196980.c
@@ -6182,7 +6182,7 @@ entry	state	tier	needs	file
 1019a6e0	true64	gold	-	menu_windowps/menu_windowps_fn_1019a6e0_1019a6e0.c
 1019a720	true64	nocompile	-	menu_windowps/menu_windowps_fn_1019a720_1019a720.c
 1019a7d0	true64	gold	-	free/FsGlobalConfigMenu_GlobalConfigCallback_1019a7d0.c
-1019a810	true64	fail	-	menu_windowps/menu_windowps_fn_1019a810_1019a810.c
+1019a810	true64	gold	-	menu_windowps/menu_windowps_fn_1019a810_1019a810.c
 1019a860	true64	gold	-	free/FsColorConfirmMenu_OnKeyDown_1019a860.c
 1019a8d0	true64	fail	-	FsMiscConfigMenu/FsMiscConfigMenu_FsMiscConfigMenu_dtor_1019a8d0.c
 1019ac90	true64	fail	-	free/FsMiscConfigMenu_do_GetButtonStatus_a_1019ac90.c
@@ -6353,7 +6353,7 @@ entry	state	tier	needs	file
 101a2a70	true64	fail	-	free/FsMacroEditTwo_SetAnime_101a2a70.c
 101a2ac0	true64	gold	-	free/YkWndMacroButtonEdit_wraps_CopyMcrEntry_a_101a2ac0.c
 101a2af0	true64	gold	-	free/YkWndMacroButtonEdit_wraps_CopyMcrEntry_101a2af0.c
-101a2b60	true64	error	-	free/TextInputFiles_do_reload_user_data_101a2b60.c
+101a2b60	true64	weak	-	free/TextInputFiles_do_reload_user_data_101a2b60.c
 101a2bc0	true64	gold	-	free/YkWndMacroButtonEdit_wraps_incrementPage_101a2bc0.c
 101a2be0	true64	error	-	free/YkWndMacroButtonEdit_do_incrementPage_a_101a2be0.c
 101a2c80	true64	gold	-	free/YkWndMacroButtonEdit_do_incrementPage_101a2c80.c
@@ -6430,7 +6430,7 @@ entry	state	tier	needs	file
 101a8790	true64	noisy	-	free/TextInputFilesSubD_deleting_dtor_reset_member_helper_101a8790.c
 101a87f0	true64	error	-	free/EquipSetMenu_make_file_name_101a87f0.c
 101a8960	true64	gold	-	free/EquipSetMenu_get_set_entry_101a8960.c
-101a8a40	true64	fail	-	free/EquipSetMenuSubA_OnKeyDown_inner_step_101a8a40.c
+101a8a40	true64	gold	-	free/EquipSetMenuSubA_OnKeyDown_inner_step_101a8a40.c
 101a8a60	true64	gold	-	free/EquipSetMenuSubA_OnKeyDown_shared_step_101a8a60.c
 101a8a90	true64	gold	-	free/EquipSetMenu_return_true_101a8a90.c
 101a8aa0	true64	fail	-	free/FsMacroEditTwo_deleting_dtor_adjustor_14_101a8aa0.c
@@ -6512,7 +6512,7 @@ entry	state	tier	needs	file
 101ae7b0	true64	fail	-	free/chat_parse_command_line_wrapper_101ae7b0.c
 101ae7d0	true64	nocompile	-	free/chat_do_A_101ae7d0.c
 101ae7f0	true64	gold	-	free/FsShortcutManager_return_constant_indirect_101ae7f0.c
-101ae800	true64	error	-	free/FsShortcutManager_DoEquipOpen_101ae800.c
+101ae800	true64	gold	-	free/FsShortcutManager_DoEquipOpen_101ae800.c
 101ae880	true64	gold	-	free/FsShortcutManager_do_FindNearestToTarget_Mode1_101ae880.c
 101ae8b0	true64	gold	-	free/FsShortcutManager_do_FindNearestToTarget_Mode0_101ae8b0.c
 101ae9b0	true64	fail	-	free/KaMenuAbilitySel_open_wrapper_101ae9b0.c
@@ -6757,7 +6757,7 @@ entry	state	tier	needs	file
 101c4840	true64	error	-	XiFileManager/XiFileManager_XiFileManager_forward_for_fs_selftest_a_101c4840.c
 101c4860	true64	error	-	XiFileManager/XiFileManager_forward_for_fs_selftest_b_101c4860.c
 101c4910	true64	fail	-	XiFileManager/XiFileManager_XiFileManager_forward_e_101c4910.c
-101c49c0	true64	fail	-	XiFileManager/XiFileManager_XiFileManager_forward_f_101c49c0.c
+101c49c0	true64	gold	-	XiFileManager/XiFileManager_XiFileManager_forward_f_101c49c0.c
 101c4a00	true64	error	-	XiFileManager/XiFileManager_XiFileManager_forward_g_101c4a00.c
 101c4a60	true64	fail	-	free/XiFileManager_isReadingSysFile_101c4a60.c
 101c4a70	true64	fail	-	XiFileManager/XiFileManager_XiFileManager_forward_h_101c4a70.c
@@ -6839,7 +6839,7 @@ entry	state	tier	needs	file
 101c8d70	true64	error	-	free/YkGetYear_101c8d70.c
 101c93c0	true64	fail	-	free/format_hours_minutes_seconds_101c93c0.c
 101c9440	true64	fail	-	free/format_number_with_separators_101c9440.c
-101c9550	true64	error	-	free/YkCommon_MeasureText_101c9550.c
+101c9550	true64	fail	-	free/YkCommon_MeasureText_101c9550.c
 101ca390	true64	gold	-	free/font_char_advance_width_101ca390.c
 101ca3c0	true64	fail	-	free/CTkItemInfo_do_next_char_to_sq_101ca3c0.c
 101ca4e0	true64	fail	-	menu_cnqframe/menu_cnqframe_fn_101ca4e0_101ca4e0.c
@@ -6876,7 +6876,7 @@ entry	state	tier	needs	file
 101cbe70	true64	gold	-	free/call_player_actor_status_is_stub_101cbe70.c
 101cbe80	true64	gold	-	CTkEquip/CTkEquip_CTkEquip_call_YkGetItemNo_101cbe80.c
 101cbe90	true64	silver	-	YkMyroom/YkMyroom_fn_101cbe90_101cbe90.c
-101cbec0	true64	error	-	free/player_status_blocks_action_101cbec0.c
+101cbec0	true64	silver	-	free/player_status_blocks_action_101cbec0.c
 101cc0a0	true64	gold	-	free/gcConfInvisGet_101cc0a0.c
 101cc0d0	true64	error	-	YkMyroom/YkMyroom_fn_101cc0d0_101cc0d0.c
 101cc1c0	true64	gold	-	free/myroom_has_no_located_furniture_101cc1c0.c
@@ -7024,7 +7024,7 @@ entry	state	tier	needs	file
 101d6c80	true64	gold	-	menu_roomlist/menu_roomlist_fn_101d6c80_101d6c80.c
 101d6c90	true64	weak	-	free/MyRoom_StartWithCallbackOnce_101d6c90.c
 101d6cc0	true64	gold	-	menu_roomlist/menu_roomlist_fn_101d6cc0_101d6cc0.c
-101d6d10	true64	error	-	free/YkWndAuctionHistory_CloseWindow_101d6d10.c
+101d6d10	true64	fail	-	free/YkWndAuctionHistory_CloseWindow_101d6d10.c
 101d6d70	true64	gold	-	free/KaMenuMagicSortSubC_compare_rows_101d6d70.c
 101d6da0	true64	gold	-	free/YkSoldier_GetBaseClass_101d6da0.c
 101d6db0	true64	gold	-	free/YkSoldier_GetRuntimeClass_101d6db0.c
@@ -7073,7 +7073,7 @@ entry	state	tier	needs	file
 101d9f00	true64	fail	-	YkWndAuctionMain/YkWndAuctionMain_YkWndAuctionMain_deleting_dtor_a_101d9f00.c
 101d9f20	true64	gold	-	YkWndAuctionMain/YkWndAuctionMain_fn_101d9f20_101d9f20.c
 101d9f50	true64	gold	-	YkWndAuctionMain/YkWndAuctionMain_fn_101d9f50_101d9f50.c
-101d9f80	true64	error	-	YkWndAuctionMain/YkWndAuctionMain_fn_101d9f80_101d9f80.c
+101d9f80	true64	fail	-	YkWndAuctionMain/YkWndAuctionMain_fn_101d9f80_101d9f80.c
 101d9fb0	true64	gold	-	YkWndAuctionMain/YkWndAuctionMain_fn_101d9fb0_101d9fb0.c
 101d9fe0	true64	gold	-	YkWndAuctionMain/YkWndAuctionMain_fn_101d9fe0_101d9fe0.c
 101da010	true64	gold	-	YkWndAuctionMain/YkWndAuctionMain_fn_101da010_101da010.c
@@ -7121,7 +7121,7 @@ entry	state	tier	needs	file
 101dcee0	true64	gold	-	free/YkWndBazarMenu_deleting_dtor_101dcee0.c
 101dcf00	true64	fail	-	free/YkWndBazarMenu_dtor_101dcf00.c
 101dcf80	true64	gold	-	free/YkWndBazarMenu_OnInitialUpdatePrimitive_101dcf80.c
-101dd000	true64	error	-	free/YkWndBazarMessage_ctor_101dd000.c
+101dd000	true64	nocompile	-	free/YkWndBazarMessage_ctor_101dd000.c
 101dd080	true64	fail	-	free/YkWndBazarMessage_MessEditCallBack_101dd080.c
 101dd520	true64	gold	-	menu_itemctrl/menu_itemctrl_fn_101dd520_101dd520.c
 101dda90	true64	fail	-	free/YkWndBazarMessage_ClearAll_101dda90.c
@@ -7312,7 +7312,7 @@ entry	state	tier	needs	file
 101ec660	true64	nocompile	-	free/recv_0x082_guild_buy_101ec660.c
 101ec750	true64	error	-	free/recv_0x084_guild_sell_101ec750.c
 101ec800	true64	fail	-	free/YkWndGuildBuyCtrl_DispFilter_101ec800.c
-101ecc70	true64	nocompile	-	free/GBuyCallBack_101ecc70.c
+101ecc70	true64	fail	-	free/GBuyCallBack_101ecc70.c
 101ed070	true64	gold	-	free/YkWndGuildSellCtrl_SearchSell_101ed070.c
 101ed390	true64	fail	-	free/GSellCallBack_101ed390.c
 101ed520	true64	fail	-	free/YkWndGuildSellListCtrl_forward_to_first_slot_101ed520.c
@@ -7325,7 +7325,7 @@ entry	state	tier	needs	file
 101ed5d0	true64	fail	-	free/YkWndGuildSellCtrl_GetHelp_101ed5d0.c
 101ed5f0	true64	gold	-	free/YkWndGuildMain_deleting_dtor_101ed5f0.c
 101ed610	true64	fail	-	free/YkWndGuildMain_dtor_101ed610.c
-101edaf0	true64	error	-	free/YkWndImage_MovePos_101edaf0.c
+101edaf0	true64	fail	-	free/YkWndImage_MovePos_101edaf0.c
 101ee3d0	true64	gold	-	OnDrawCalc/OnDrawCalc_fn_101ee3d0_101ee3d0.c
 101ee3f0	true64	gold	-	OnDrawCalc/OnDrawCalc_fn_101ee3f0_101ee3f0.c
 101ee400	true64	gold	-	OnDrawCalc/OnDrawCalc_OnDrawCalc_return_const_c_101ee400.c
@@ -7482,7 +7482,7 @@ entry	state	tier	needs	file
 101fcc60	true64	gold	-	menu_maplist/menu_maplist_fn_101fcc60_101fcc60.c
 101fcc80	true64	fail	-	free/menu_maplist_dtor_101fcc80.c
 101fcca0	true64	-	-	menu_maplist/menu_maplist_fn_101fcca0_101fcca0.c
-101fd0b0	true64	error	-	free/BlueMagicSetListMenu_deleting_dtor_101fd0b0.c
+101fd0b0	true64	gold	-	free/BlueMagicSetListMenu_deleting_dtor_101fd0b0.c
 101fd0d0	true64	gold	-	menu_bluinven/menu_bluinven_fn_101fd0d0_101fd0d0.c
 101fd100	true64	fail	-	menu_bluinven/menu_bluinven_fn_101fd100_101fd100.c
 101fd1d0	true64	error	-	free/BlueMagicSetListMenu_OnDestroyPrimitive_101fd1d0.c
@@ -7512,7 +7512,7 @@ entry	state	tier	needs	file
 101ff1c0	true64	fail	-	free/YkWndMessage_dtor_101ff1c0.c
 101ffa20	true64	error	-	free/YkWndMessage_Send_P14FFWCaReplyInfoc_101ffa20.c
 10200150	true64	fail	-	menu_mes2frnd/menu_mes2frnd_fn_10200150_10200150.c
-10200280	true64	error	-	free/IgnoreYNCallBack1_10200280.c
+10200280	true64	nocompile	-	free/IgnoreYNCallBack1_10200280.c
 10200650	true64	gold	-	free/YkWndMessageList_GetData_10200650.c
 10200780	true64	error	-	YkWndMessageList/YkWndMessageList_YkWndMessageList_free_lists_10200780.c
 10200a80	true64	gold	-	free/YkListCallBack_inner_step_10200a80.c
@@ -7596,7 +7596,7 @@ entry	state	tier	needs	file
 10205e70	true64	gold	-	YkWndPartyLeader1/YkWndPartyLeader1_YkWndPartyLeader1_OnDestroy_10205e70.c
 10205ff0	true64	fail	-	YkWndPartyLeader1/YkWndPartyLeader1_YkWndPartyLeader1_OnDrawCalc_10205ff0.c
 102060b0	true64	error	-	YkWndPartyLeader1/YkWndPartyLeader1_fn_102060b0_102060b0.c
-102061e0	true64	error	-	YkWndPartyLeader1/YkWndPartyLeader1_fn_102061e0_102061e0.c
+102061e0	true64	timeout	-	YkWndPartyLeader1/YkWndPartyLeader1_fn_102061e0_102061e0.c
 102062c0	true64	fail	-	YkWndPartyLeader1/YkWndPartyLeader1_fn_102062c0_102062c0.c
 10206420	true64	gold	-	free/YkWndPasswd_Clear_10206420.c
 10206440	true64	timeout	-	free/YkWndPasswd_call_helper_indirect_10206440.c
@@ -7626,7 +7626,7 @@ entry	state	tier	needs	file
 102073f0	true64	error	-	YkWndItemCtrlPlnt/YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_OnCreate_102073f0.c
 102074e0	true64	gold	-	free/YkWndItemCtrlPlnt_DispFilter_102074e0.c
 10207820	true64	error	-	free/YkWndItemCtrlPlntSubB_OnInitialUpdatePrimitive_10207820.c
-10207830	true64	fail	-	free/menu_statpup_deleting_dtor_10207830.c
+10207830	true64	gold	-	free/menu_statpup_deleting_dtor_10207830.c
 10207850	true64	gold	-	free/YkWndItemCtrlPlntSubB_deleting_dtor_10207850.c
 10207880	true64	gold	-	free/YkWndItemCtrlPlntSubA_deleting_dtor_10207880.c
 102078b0	true64	fail	-	free/menu_statpup_deleting_dtor_inner_step_102078b0.c
@@ -7773,13 +7773,13 @@ entry	state	tier	needs	file
 10216400	true64	fail	-	menu_windowps/menu_windowps_fn_10216400_10216400.c
 10216460	true64	timeout	-	free/pol_viewer_api_slot_a08_wrapper_10216460.c
 10216470	true64	timeout	-	free/pol_viewer_api_slot_a14_wrapper_10216470.c
-102164c0	true64	error	-	free/game_forward_indirect_t_step_sys_get_frame_delta_clamped_102164c0.c
+102164c0	true64	fail	-	free/game_forward_indirect_t_step_sys_get_frame_delta_clamped_102164c0.c
 102165b0	true64	fail	-	menu_windowps/menu_windowps_fn_102165b0_102165b0.c
 102165d0	true64	gold	-	free/menu_windowps_dtor_102165d0.c
 10216630	true64	gold	-	free/FaqWndMainW_wraps_SetText_wrapper_10216630.c
 10216780	true64	gold	-	free/menu_windowps_OnDrawCalc_10216780.c
 10216790	true64	nocompile	-	menu_windowps/menu_windowps_fn_10216790_10216790.c
-102167a0	true64	error	-	menu_windowps/menu_windowps_fn_102167a0_102167a0.c
+102167a0	true64	fail	-	menu_windowps/menu_windowps_fn_102167a0_102167a0.c
 102167c0	true64	gold	-	menu_windowps/menu_windowps_fn_102167c0_102167c0.c
 102169e0	true64	gold	-	free/TargetMenu_SetText_wrapper_102169e0.c
 10216a30	true64	nocompile	-	free/CTkTitle_ClearTitleString_wrapper_10216a30.c
@@ -7795,7 +7795,7 @@ entry	state	tier	needs	file
 10217520	true64	gold	-	free/faq_main_window_destroy_10217520.c
 10217540	true64	gold	-	free/FaqWndMainW_enableActiveMouseCursor_10217540.c
 10217560	true64	silver	-	free/FaqWndMainW_dtor_10217560.c
-102175a0	true64	error	-	FaqWndMainW/FaqWndMainW_FaqWndMainW_deleting_dtor_102175a0.c
+102175a0	true64	gold	-	FaqWndMainW/FaqWndMainW_FaqWndMainW_deleting_dtor_102175a0.c
 10217d10	true64	gold	-	FaqWndMainW/FaqWndMainW_FaqWndMainW_OnMenuDelete_10217d10.c
 10217eb0	true64	gold	-	FaqWndMainW/FaqWndMainW_FaqWndMainW_OnDrawCalc_10217eb0.c
 10218020	true64	gold	-	FaqWndMainW/FaqWndMainW_FaqWndMainW_drawFinalPage_shared_step_10218020.c
@@ -7887,7 +7887,7 @@ entry	state	tier	needs	file
 1021ef30	true64	gold	-	free/MenuPanels_store_members_indirect_1021ef30.c
 1021ef50	true64	fail	-	KaCompass/KaCompass_KaCompass_SetTime_1021ef50.c
 1021fa90	true64	fail	-	free/MenuPanels_DrawLabelledRow_1021fa90.c
-1021fb80	true64	fail	-	free/GetCameraDirection_1021fb80.c
+1021fb80	true64	gold	-	free/GetCameraDirection_1021fb80.c
 10220cf0	true64	gold	-	free/Menu_GetTableEntry_10220cf0.c
 10220d30	true64	gold	-	free/help_message_table_get_10220d30.c
 10220d40	true64	fail	-	free/DrawAbilityList_do_config_flag_get_10220d40.c
@@ -8109,7 +8109,7 @@ entry	state	tier	needs	file
 1022f850	true64	fail	-	free/quest_do_GetTableEntry_a_1022f850.c
 1022f9f0	true64	timeout	-	free/quest_do_GetTableEntry_b_wrapper_1022f9f0.c
 1022faf0	true64	timeout	-	free/quest_do_GetTableEntry_a_wrapper_1022faf0.c
-1022fb30	true64	fail	-	free/menu_quest00_OnDrawPrimitive_inner_step_1022fb30.c
+1022fb30	true64	timeout	-	free/menu_quest00_OnDrawPrimitive_inner_step_1022fb30.c
 102302b0	true64	gold	-	free/menu_quest00_OnDrawCalc_inner_step_102302b0.c
 102302d0	true64	gold	-	free/menu_noop_indirect_b_102302d0.c
 10230310	true64	silver	-	free/send_0x118_unity_toggle_wrapper_10230310.c
@@ -8225,7 +8225,7 @@ entry	state	tier	needs	file
 1023eb80	true64	fail	-	free/CIwHnListNew_OnDrawCalc_1023eb80.c
 1023ebb0	true64	fail	-	free/CIwHnListNew_OnDrawPrimitive_1023ebb0.c
 1023f790	true64	gold	-	free/CIwHnCancel_OnDrawPrimitive_1023f790.c
-1023f860	true64	error	-	free/CIwHnCancel_OnKeyDown_1023f860.c
+1023f860	true64	fail	-	free/CIwHnCancel_OnKeyDown_1023f860.c
 1023f940	true64	fail	-	free/clbk_1023f940.c
 1023f970	true64	error	-	CIwHnName/CIwHnName_CIwHnName_deleting_dtor_1023f970.c
 1023f990	true64	silver	-	free/CIwHnName_dtor_1023f990.c
@@ -8277,7 +8277,7 @@ entry	state	tier	needs	file
 10245b70	true64	gold	-	free/Frame_Render_touch_globals_helper_10245b70.c
 10245b80	true64	gold	-	free/IwReleaseDemo_10245b80.c
 10245bd0	true64	error	-	free/LobbyThread_ResetZone_10245bd0.c
-10245c00	true64	error	-	free/LobbyThread_IsSystemState1_10245c00.c
+10245c00	true64	fail	-	free/LobbyThread_IsSystemState1_10245c00.c
 10245c10	true64	fail	-	free/LobbyThread_fade_out_and_exit_10245c10.c
 10245c40	true64	silver	-	free/sound_thread_proc_10245c40.c
 10245d50	true64	gold	-	free/YmSoundElem_shutdown_stream_step_sound_stream_thread_stop_10245d50.c
@@ -8324,7 +8324,7 @@ entry	state	tier	needs	file
 1024ab70	true64	fail	-	free/se_wave_check_magic_1024ab70.c
 1024aba0	true64	error	-	free/sound_command_set_listener_a_step_se_open_wave_file_1024aba0.c
 1024b770	true64	gold	-	free/LobbyThreadSubA_noop_1024b770.c
-1024b780	true64	fail	-	free/sound_command_play_effect_1024b780.c
+1024b780	true64	gold	-	free/sound_command_play_effect_1024b780.c
 1024b7a0	true64	fail	-	free/se_wave_check_magic_wrapper_1024b7a0.c
 1024b7c0	true64	fail	-	free/sound_command_set_listener_a_1024b7c0.c
 1024b7e0	true64	error	-	free/sound_command_set_listener_b_1024b7e0.c
@@ -8420,7 +8420,7 @@ entry	state	tier	needs	file
 10255220	true64	gold	-	free/game_do_game_do_std_Xran_shared_step_f_10255220.c
 10255240	true64	gold	-	free/game_do_std_noop_indirect_a_a_inner_step_10255240.c
 10255380	true64	gold	-	free/std_string_Tidy_10255380.c
-102553d0	true64	error	-	free/game_do_std_do_std_Xran_b_shared_step_a_102553d0.c
+102553d0	true64	gold	-	free/game_do_std_do_std_Xran_b_shared_step_a_102553d0.c
 10255420	true64	error	-	free/std_noop_indirect_10255420.c
 10255430	true64	gold	-	free/std_noop_indirect_a_10255430.c
 10255440	true64	gold	-	free/game_do_std_noop_indirect_a_shared_step_a_10255440.c
@@ -8616,7 +8616,7 @@ entry	state	tier	needs	file
 1025bba0	true64	fail	-	free/DmsgText_FindPrefixEntry_1025bba0.c
 1025be00	true64	gold	-	free/DmsgText_FindMarker_1025be00.c
 1025be40	true64	fail	-	free/YkWndMogOut_OnInitialUpdatePrimitive_1025be40.c
-1025c190	true64	error	-	free/DmsgText_do_char_is_double_byte_lead_1025c190.c
+1025c190	true64	fail	-	free/DmsgText_do_char_is_double_byte_lead_1025c190.c
 1025c200	true64	error	-	free/XiPng_deleting_dtor_1025c200.c
 1025c220	true64	fail	-	free/FontGlyphCache_dtor_forward_helper_1025c220.c
 1025c780	true64	fail	-	free/FontGlyphCache_global_state_small_1025c780.c
@@ -8627,7 +8627,7 @@ entry	state	tier	needs	file
 1025ca00	true64	noisy	-	free/FontGlyphCache_get_tile_uv_size_1025ca00.c
 1025ca40	true64	gold	-	free/FontGlyphCache_allocate_next_tile_1025ca40.c
 1025ca80	true64	fail	-	free/FontGlyphCache_global_state_small_a_1025ca80.c
-1025cce0	true64	fail	-	free/FontGlyphCacheSubA_deleting_dtor_1025cce0.c
+1025cce0	true64	gold	-	free/FontGlyphCacheSubA_deleting_dtor_1025cce0.c
 1025cd00	true64	gold	-	free/FontGlyphCacheSubA_deleting_dtor_inner_step_1025cd00.c
 1025cd30	true64	gold	-	free/FontGlyphRenderer_deleting_dtor_plain_1025cd30.c
 1025cd50	true64	gold	-	free/FontGlyphRenderer_begin_scene_forward_1025cd50.c
@@ -8709,7 +8709,7 @@ entry	state	tier	needs	file
 1025f970	true64	gold	-	free/CRendererInputPin_dtor_1025f970.c
 1025f980	true64	fail	-	free/CRendererInputPin_EndOfStream_1025f980.c
 1025fa20	true64	fail	-	free/CRendererInputPin_BeginFlush_1025fa20.c
-1025fac0	true64	error	-	free/CRendererInputPin_EndFlush_1025fac0.c
+1025fac0	true64	timeout	-	free/CRendererInputPin_EndFlush_1025fac0.c
 1025fb60	true64	gold	-	free/CBasePin_return_const_80004001_1025fb60.c
 1025fc50	true64	gold	-	free/CRendererInputPin_BreakConnect_1025fc50.c
 1025fc70	true64	fail	-	free/CRendererInputPin_inner_query_interface_1025fc70.c
@@ -8788,7 +8788,7 @@ entry	state	tier	needs	file
 10262020	true64	fail	-	free/CEnumMediaTypes_ctor_10262020.c
 10262080	true64	fail	-	free/CMediaSample_deleting_dtor_10262080.c
 102620a0	true64	fail	-	free/CMediaSample_release_allocator_102620a0.c
-102620c0	true64	error	-	free/CEnumMediaTypes_QueryInterface_102620c0.c
+102620c0	true64	silver	-	free/CEnumMediaTypes_QueryInterface_102620c0.c
 10262120	true64	fail	-	free/CEnumMediaTypes_AddRef_10262120.c
 10262140	true64	noisy	-	free/CEnumMediaTypes_Release_10262140.c
 10262170	true64	fail	-	free/CEnumMediaTypes_Clone_10262170.c
@@ -9088,7 +9088,7 @@ entry	state	tier	needs	file
 1026ccc5	true64	error	-	free/ntTcpServerInit_do_perror_fragment_1026ccc5.c
 1026d020	true64	gold	-	free/ntTcpDLLRequestShutDown_bit_math_small_1026d020.c
 1026d0df	true64	gold	-	free/nt_compute_indirect_1026d0df.c
-1026d0ea	true64	error	-	free/ntTcpClient_do_perror_fragment_1026d0ea.c
+1026d0ea	true64	fail	-	free/ntTcpClient_do_perror_fragment_1026d0ea.c
 1026d159	true64	gold	-	free/ntTcpClient_shared_step_c_1026d159.c
 1026d199	true64	gold	-	free/ntTcpClient_shared_step_d_1026d199.c
 1026d1d4	true64	error	-	free/nt_queue_push_1026d1d4.c
@@ -9149,7 +9149,7 @@ entry	state	tier	needs	file
 1026e740	true64	gold	-	free/StAvatar_noop_indirect_a_1026e740.c
 1026ecd0	true64	gold	-	free/game_get_global_indirect_h_1026ecd0.c
 1026ee70	true64	gold	-	free/Mdl_return_false_indirect_1026ee70.c
-1026f180	true64	gold	-	free/Mdl_do_GetItemKind2_a_1026f180.c
+1026f180	true64	weak	-	free/Mdl_do_GetItemKind2_a_1026f180.c
 1026f500	true64	gold	-	free/Mdl_get_global_indirect_1026f500.c
 1026f510	true64	gold	-	free/Mdl_GetEntryTable_1026f510.c
 1026f550	true64	gold	-	free/Mdl_global_state_small_b_1026f550.c
@@ -9297,7 +9297,7 @@ entry	state	tier	needs	file
 10279130	true64	fail	-	free/sqmdModelPreallocate_10279130.c
 102791c0	true64	fail	-	free/sqmdParseItemCount_in_file_sqmdModel_e_102791c0.c
 10279210	true64	fail	-	free/sqmdParseItemCount_in_file_sqmdModel_d_10279210.c
-10279270	true64	error	-	free/sqmdParseItemCount_in_file_sqmdModel_c_10279270.c
+10279270	true64	fail	-	free/sqmdParseItemCount_in_file_sqmdModel_c_10279270.c
 10279330	true64	fail	-	free/sqmdParseItemCount_in_file_sqmdModel_b_10279330.c
 10279380	true64	error	-	free/sqmdParseItemCount_in_file_sqmdModel_a_10279380.c
 102793f0	true64	fail	-	free/sqmdParseItemCount_in_file_sqmdModel_102793f0.c
@@ -9336,7 +9336,7 @@ entry	state	tier	needs	file
 1027af10	true64	gold	-	free/SqQuat_Negate_1027af10.c
 1027af40	true64	nocompile	-	free/SqQuat_NormalizeVec4_1027af40.c
 1027b080	true64	gold	-	free/SqQuatMul_NegateInPlace_1027b080.c
-1027b0a0	true64	error	-	free/SqQuatMul_RotateVec_1027b0a0.c
+1027b0a0	true64	fail	-	free/SqQuatMul_RotateVec_1027b0a0.c
 1027b190	true64	fail	-	free/SqQuatMul_Mul_1027b190.c
 1027b220	true64	gold	-	free/SqQuatMul_float_math_small_1027b220.c
 1027b250	true64	gold	-	free/SqQuatMul_float_math_small_a_1027b250.c
@@ -9618,7 +9618,7 @@ entry	state	tier	needs	file
 10291f30	true64	noisy	-	free/SqhiNode_AppendChild_10291f30.c
 10291f60	true64	error	-	free/sqhiNodeRemoveChild_10291f60.c
 10291fd0	true64	noisy	-	free/SqhiNode_logic_small_10291fd0.c
-10292000	true64	error	-	free/SqhiNode_do_sq_matrix44_copy_10292000.c
+10292000	true64	fail	-	free/SqhiNode_do_sq_matrix44_copy_10292000.c
 102920b0	true64	fail	-	free/SqhiNode_logic_routine_102920b0.c
 10292110	true64	fail	-	free/sq_matrix44_copy_wrapper_10292110.c
 10292420	true64	fail	-	free/sqIOReadItems_10292420.c
@@ -9773,7 +9773,7 @@ entry	state	tier	needs	file
 1029b4a0	true64	-	-	free/sqopOpcodeDestroy_noop_helper_1029b4a0.c
 1029b4b0	true64	error	-	free/sqopOpcodePrint_1029b4b0.c
 1029b510	true64	error	-	free/sqop_read_u32_wrapper_1029b510.c
-1029b550	true64	error	-	free/sqop_do_ReturnZero_wrapper_1029b550.c
+1029b550	true64	fail	-	free/sqop_do_ReturnZero_wrapper_1029b550.c
 1029b590	true64	gold	-	free/SqScriptRead_ReadBlock_wrapper_1029b590.c
 1029b5d0	true64	gold	-	free/SqmdSort_return_false_indirect_1029b5d0.c
 1029b960	true64	fail	-	free/sqopOpcodeDestroy_in_file_sqgxDlist_1029b960.c
@@ -9814,9 +9814,9 @@ entry	state	tier	needs	file
 102a3af0	true64	gold	-	free/Sqgx_read_members_indirect_102a3af0.c
 102a3b00	true64	gold	-	free/sqArrayAddAfter_shared_step_102a3b00.c
 102a3b30	true64	fail	-	free/sqArraySet_102a3b30.c
-102a3c50	true64	error	-	free/sqArrayAddAfter_102a3c50.c
+102a3c50	true64	silver	-	free/sqArrayAddAfter_102a3c50.c
 102a3cb0	true64	error	-	free/sqArrayAddBefore_102a3cb0.c
-102a3d10	true64	fail	-	free/sqArrayRemoveAt_wrapper_102a3d10.c
+102a3d10	true64	noisy	-	free/sqArrayRemoveAt_wrapper_102a3d10.c
 102a3da0	true64	gold	-	free/fn_102a3da0_102a3da0.c
 102a3e70	true64	fail	-	free/fn_102a3e70_102a3e70.c
 102a3ed0	true64	gold	-	free/sqmoStreamCmpntChannelValidate_102a3ed0.c
@@ -9904,7 +9904,7 @@ entry	state	tier	needs	file
 102adcc0	true64	fail	-	free/sqshCurvesGetNumSmoothPoints_102adcc0.c
 102ae2b0	true64	gold	-	free/game_in_file_sqshCurves_a_step_sq_vec3_copy_a_inner_step_102ae2b0.c
 102aeb00	true64	fail	-	free/sqshCurvesAssignUVs_102aeb00.c
-102aeb60	true64	error	-	free/sqinShape_Blend4Bone_102aeb60.c
+102aeb60	true64	fail	-	free/sqinShape_Blend4Bone_102aeb60.c
 102aec70	true64	fail	-	free/SqinShape_Reset_102aec70.c
 102aeca0	true64	error	-	free/sqinShape_Clear_102aeca0.c
 102aed10	true64	fail	-	free/sqinShapeValidate_102aed10.c
@@ -9982,7 +9982,7 @@ entry	state	tier	needs	file
 102b44d0	true64	fail	-	free/SqshTriStrip_in_file_sqshTriStrip_inner_step_102b44d0.c
 102b44f0	true64	gold	-	free/game_set_global_indirect_f_102b44f0.c
 102b4f30	true64	gold	-	free/SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step_102b4f30.c
-102b4f50	true64	error	-	free/sqshQuadMeshCalcFaceNormals_float_math_routine_102b4f50.c
+102b4f50	true64	fail	-	free/sqshQuadMeshCalcFaceNormals_float_math_routine_102b4f50.c
 102b5360	true64	gold	-	free/sqshTriMeshLoad_in_file_sqshTriMesh_a_step_Reset_102b5360.c
 102b53c0	true64	error	-	free/sqshTriMeshValidate_102b53c0.c
 102b53d0	true64	fail	-	free/sqshTriMeshLoad_in_file_sqshTriMesh_102b53d0.c
@@ -10004,7 +10004,7 @@ entry	state	tier	needs	file
 102b7270	true64	fail	-	free/game_do_Create_102b7270.c
 102b72c0	true64	fail	-	free/game_in_file_sqshSuQuadMesh_c_102b72c0.c
 102b72f0	true64	fail	-	free/game_do_game_in_file_sqshSuQuadMesh_d_a_102b72f0.c
-102b7320	true64	error	-	free/game_in_file_sqshSuQuadMesh_a_inner_step_a_102b7320.c
+102b7320	true64	fail	-	free/game_in_file_sqshSuQuadMesh_a_inner_step_a_102b7320.c
 102b7440	true64	gold	-	free/game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_c_102b7440.c
 102b7470	true64	gold	-	free/game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_b_102b7470.c
 102b74a0	true64	gold	-	free/game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_a_102b74a0.c
@@ -10116,7 +10116,7 @@ entry	state	tier	needs	file
 102c638c	true64	silver	-	free/png_check_chunk_name_102c638c.c
 102c63ee	true64	fail	-	free/png_combine_row_102c63ee.c
 102c69ef	true64	fail	-	free/png_read_filter_row_102c69ef.c
-102c7952	true64	fail	-	free/inflate_blocks_free_102c7952.c
+102c7952	true64	gold	-	free/inflate_blocks_free_102c7952.c
 102c7986	true64	fail	-	free/inflate_set_dictionary_102c7986.c
 102c79bb	true64	fail	-	free/adler32_102c79bb.c
 102c7aeb	true64	gold	-	free/zcalloc_102c7aeb.c
@@ -10194,7 +10194,7 @@ entry	state	tier	needs	file
 102d602f	true64	nocompile	-	free/D3DXCreateTextureFromFile_Dispatch_native_102d602f.c
 102d6203	true64	gold	-	free/WithinEpsilon_102d6203.c
 102d6230	true64	fail	-	free/fn_102d6230_102d6230.c
-102d6243	true64	error	-	free/init_D3DXVec2Normalize_102d6243.c
+102d6243	true64	fail	-	free/init_D3DXVec2Normalize_102d6243.c
 102d6250	true64	fail	-	free/D3DXVec2Normalize_102d6250.c
 102d6256	true64	fail	-	free/init_D3DXVec2Hermite_102d6256.c
 102d6280	true64	fail	-	free/D3DXVec2Hermite_102d6280.c
@@ -10234,7 +10234,7 @@ entry	state	tier	needs	file
 102d6e4c	true64	gold	-	free/c_D3DXMatrixfDeterminant_102d6e4c.c
 102d6f16	true64	nocompile	-	free/init_D3DXMatrixMultiply_102d6f16.c
 102d6f29	true64	fail	-	free/c_D3DXMatrixMultiply_102d6f29.c
-102d715f	true64	error	-	free/init_D3DXMatrixTranspose_102d715f.c
+102d715f	true64	fail	-	free/init_D3DXMatrixTranspose_102d715f.c
 102d7172	true64	noisy	-	free/c_D3DXMatrixTranspose_102d7172.c
 102d71df	true64	fail	-	free/init_D3DXMatrixMultiplyTranspose_102d71df.c
 102d71f2	true64	fail	-	free/c_D3DXMatrixMultiplyTranspose_102d71f2.c
@@ -10251,7 +10251,7 @@ entry	state	tier	needs	file
 102d7ba5	true64	fail	-	free/c_D3DXMatrixRotationZ_102d7ba5.c
 102d7c21	true64	noisy	-	free/init_D3DXMatrixRotationAxis_102d7c21.c
 102d7c47	true64	gold	-	machine/c_D3DXMatrixRotationAxis_102d7c47.c
-102d7d49	true64	nocompile	-	free/init_D3DXMatrixRotationQuaternion_102d7d49.c
+102d7d49	true64	fail	-	free/init_D3DXMatrixRotationQuaternion_102d7d49.c
 102d7d5c	true64	fail	-	free/c_D3DXMatrixRotationQuaternion_102d7d5c.c
 102d7e3e	true64	fail	-	free/init_D3DXMatrixRotationYawPitchRoll_102d7e3e.c
 102d7e72	true64	error	-	free/init_D3DXMatrixTransformation_102d7e72.c
@@ -10351,7 +10351,7 @@ entry	state	tier	needs	file
 102e5b25	true64	fail	-	free/CD3DXCodec_A4R4G4B4_scalar_deleting_dtor_102e5b25.c
 102e5b46	true64	error	-	free/CD3DXCodec_R3G3B2_ctor_102e5b46.c
 102e5b62	true64	gold	-	free/CD3DXCodec_R3G3B2_scalar_deleting_dtor_102e5b62.c
-102e5b83	true64	fail	-	free/CD3DXCodec_A8_ctor_102e5b83.c
+102e5b83	true64	error	-	free/CD3DXCodec_A8_ctor_102e5b83.c
 102e5b9f	true64	gold	-	free/CD3DXCodec_A8_scalar_deleting_dtor_102e5b9f.c
 102e5bc0	true64	error	-	free/CD3DXCodec_A8R3G3B2_ctor_102e5bc0.c
 102e5bdc	true64	error	-	free/CD3DXCodec_A8R3G3B2_scalar_deleting_dtor_102e5bdc.c
@@ -10364,14 +10364,14 @@ entry	state	tier	needs	file
 102e5d8f	true64	error	-	free/CD3DXCodec_G16R16_scalar_deleting_dtor_102e5d8f.c
 102e5db0	true64	fail	-	free/CD3DXCodecDXT_ctor_102e5db0.c
 102e5fa2	true64	error	-	free/CD3DXCodec_A8P8_ctor_102e5fa2.c
-102e5fbe	true64	fail	-	free/CD3DXCodec_A8P8_scalar_deleting_dtor_102e5fbe.c
+102e5fbe	true64	gold	-	free/CD3DXCodec_A8P8_scalar_deleting_dtor_102e5fbe.c
 102e5fdf	true64	fail	-	free/CD3DXCodec_P8_ctor_102e5fdf.c
 102e5ffb	true64	gold	-	free/CD3DXCodec_P8_scalar_deleting_dtor_102e5ffb.c
 102e601c	true64	fail	-	free/CD3DXCodec_L8_ctor_102e601c.c
-102e6038	true64	fail	-	free/CD3DXCodec_L8_scalar_deleting_dtor_102e6038.c
+102e6038	true64	gold	-	free/CD3DXCodec_L8_scalar_deleting_dtor_102e6038.c
 102e6059	true64	error	-	free/CD3DXCodec_A8L8_ctor_102e6059.c
 102e6075	true64	fail	-	free/CD3DXCodecDXT_scalar_deleting_dtor_102e6075.c
-102e6091	true64	fail	-	free/CD3DXCodec_A8L8_scalar_deleting_dtor_102e6091.c
+102e6091	true64	gold	-	free/CD3DXCodec_A8L8_scalar_deleting_dtor_102e6091.c
 102e60b2	true64	error	-	free/CD3DXCodec_A4L4_ctor_102e60b2.c
 102e60ce	true64	fail	-	free/CD3DXCodec_A4L4_scalar_deleting_dtor_102e60ce.c
 102e60ef	true64	gold	-	free/CD3DXCodecDXT_QuantizeColorKey_102e60ef.c
@@ -10420,7 +10420,7 @@ entry	state	tier	needs	file
 102e72fd	true64	gold	-	free/CD3DXResource_ctor_102e72fd.c
 102e730a	true64	gold	-	free/CD3DXResource_dtor_102e730a.c
 102e7318	true64	gold	-	free/CD3DXResource_Close_102e7318.c
-102e7337	true64	error	-	free/CD3DXResource_Open_102e7337.c
+102e7337	true64	fail	-	free/CD3DXResource_Open_102e7337.c
 102e7750	true64	fail	-	free/CD3DXFont_dtor_102e7750.c
 102e778a	true64	gold	-	free/CD3DXFont_AddRef_102e778a.c
 102e7797	true64	error	-	free/CD3DXFont_Initialize_102e7797.c
@@ -10872,7 +10872,7 @@ entry	state	tier	needs	file
 103154e6	true64	gold	-	free/CPtoLCID_103154e6.c
 10315519	true64	gold	-	free/setSBCS_10315519.c
 103156d7	true64	fail	-	free/free_initmbctable_103156d7_103156d7.c
-10315847	true64	error	-	free/shortsort_10315847.c
+10315847	true64	fail	-	free/shortsort_10315847.c
 10315895	true64	gold	-	free/swap_10315895.c
 103158c1	true64	gold	-	free/free_cinit_103158c1_103158c1.c
 103158ee	true64	fail	-	free/fn_103158ee_103158ee.c
@@ -10893,7 +10893,7 @@ entry	state	tier	needs	file
 103162e1	true64	fail	-	free/free_CallMemberFunction2_103162e1_103162e1.c
 10316337	true64	error	-	free/free_CxxFrameHandler_10316337_10316337.c
 10316387	true64	error	-	free/free_CallCatchBlock2_10316387_10316387.c
-103163db	true64	error	-	free/CatchGuardHandler_103163db.c
+103163db	true64	timeout	-	free/CatchGuardHandler_103163db.c
 103165a8	true64	gold	-	machine/_global_unwind2_103165a8.c
 103165c8	true64	gold	-	free/free_unwind_handler_103165c8_103165c8.c
 10316652	true64	gold	-	free/free_abnormal_termination_10316652_10316652.c
@@ -10950,7 +10950,7 @@ entry	state	tier	needs	file
 1031a01c	true64	fail	-	free/free_mtterm_1031a01c_1031a01c.c
 1031a03a	true64	fail	-	free/free_initptd_1031a03a_1031a03a.c
 1031aceb	true64	fail	-	free/free_hextodec_fragment_1031aceb_1031aceb.c
-1031acf6	true64	fail	-	free/free_un_inc_1031acf6_1031acf6.c
+1031acf6	true64	gold	-	free/free_un_inc_1031acf6_1031acf6.c
 1031ad0f	true64	fail	-	free/free_whiteout_1031ad0f_1031ad0f.c
 1031adb8	true64	fail	-	free/fn_1031adb8_1031adb8.c
 1031ae91	true64	fail	-	free/rtforexpinf_1031ae91.c
@@ -11025,7 +11025,7 @@ entry	state	tier	needs	file
 103228dc	true64	gold	-	free/fix_grouping_103228dc.c
 10322913	true64	fail	-	free/free_free_lc_lconv_10322913_10322913.c
 10322ba6	true64	gold	-	free/free_init_ctype_fragment_10322ba6_10322ba6.c
-10322dff	true64	error	-	free/GetLcidFromLangCountry_10322dff.c
+10322dff	true64	timeout	-	free/GetLcidFromLangCountry_10322dff.c
 103232da	true64	gold	-	free/TestDefaultCountry_103232da.c
 10323477	true64	gold	-	free/LcidFromHexString_10323477.c
 103234b0	true64	gold	-	free/GetPrimaryLen_103234b0.c
@@ -11034,7 +11034,7 @@ entry	state	tier	needs	file
 10323623	true64	gold	-	free/free_IsZeroMan_10323623_10323623.c
 10323837	true64	error	-	free/free_ld12tod_10323837_10323837.c
 1032384d	true64	fail	-	free/free_ld12tof_1032384d_1032384d.c
-10323965	true64	error	-	free/free_fptostr_10323965_10323965.c
+10323965	true64	fail	-	free/free_fptostr_10323965_10323965.c
 10323a38	true64	fail	-	free/free_dtold_10323a38_10323a38.c
 10323b8a	true64	fail	-	free/free_getbuf_10323b8a_10323b8a.c
 10323bf7	true64	fail	-	free/fn_10323bf7_10323bf7.c

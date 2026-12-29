@@ -7014,7 +7014,6 @@ parameter,100743d0 XiSkeletonActor_fn_100743d0,machine_esi,uint32_t,1,passed on 
 parameter,100743d0 XiSkeletonActor_fn_100743d0,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100745b0 ResourceIter_call_helper_indirect,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,100745b0 ResourceIter_call_helper_indirect,in_esi,uintptr_t,1,passed on or copied as one
-parameter,100745c0 ResourceIter_FindNext,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,100745c0 ResourceIter_FindNext,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10074600 YmSchedulerRes_dtor_thunk,in_edx,uint32_t,1,used as an address
 parameter,100746e0 YmResource_global_state_virtual_call_small_a,pnx_sp0_src,uint32_t,1,used as an address

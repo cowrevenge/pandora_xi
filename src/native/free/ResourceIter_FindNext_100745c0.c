@@ -23,7 +23,7 @@ void ResourceIter_FindNext(struct o_100745c0_0 *param_1, uintptr_t in_ebx, uintp
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t uVar1;
     uVar1 = param_1->f_14;
-    (XiSkeletonActor_fn_100743d0(-4, 0x0u, 0u, (uintptr_t)param_1, in_ebx, in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+    (XiSkeletonActor_fn_100743d0(-4, 0x0u, (uintptr_t)param_1, 0u, (uintptr_t)param_1, (uintptr_t)param_1, (uintptr_t)param_1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
     *out_eax = uVar1;
     return;
 }
