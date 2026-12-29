@@ -1,6 +1,6 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-29T17:47:36. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-29T17:55:40. Do not edit.
 
 | | units |
 | :-- | --: |
@@ -11,7 +11,7 @@ Written by tools/pnx_rules.py at 2026-12-29T17:47:36. Do not edit.
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 282 | 4 | 0 |
+| fault.ours-only.calls | 282 | 5 | 0 |
 | out-of-region-write.no-calls | 269 | 4 | 0 |
 | eax.ours-is-0.calls | 136 | 2 | 0 |
 | memory.calls | 120 | 2 | 0 |

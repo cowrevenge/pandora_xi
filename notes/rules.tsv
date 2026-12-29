@@ -56,3 +56,10 @@ at	rule	group	units	changed	tested	gold
 2026-12-29T17:41:33	fault_ours_only_calls_4dc09e	fault.ours-only.calls	150	10	0	0
 2026-12-29T17:48:43	fault_ours_only_calls_616cba	fault.ours-only.calls	150	8	0	0
 2026-12-29T17:48:51	fault_ours_only_calls_579cc9	fault.ours-only.calls	150	10	2	0
+2026-12-29T17:55:36	fault_ours_only_calls_ed563f	fault.ours-only.calls	150	17	0	0
+2026-12-29T17:55:36	fault_ours_only_calls_ee920b	fault.ours-only.calls	150	0	0	0
+2026-12-29T17:55:37	fault_ours_only_calls_ebcdc9	fault.ours-only.calls	150	0	0	0
+2026-12-29T17:55:37	fault_ours_only_calls_964725	fault.ours-only.calls	150	0	0	0
+2026-12-29T17:58:40	out_of_region_write_no_calls_357098	out-of-region-write.no-calls	150	111	3	0
+2026-12-29T17:58:50	hand_stack_arg_rewrite_b25ec7	memory.calls	120	14	0	0
+2026-12-29T17:59:03	hand_stack_arg_rewrite_b81385	memory.calls	120	14	0	0
