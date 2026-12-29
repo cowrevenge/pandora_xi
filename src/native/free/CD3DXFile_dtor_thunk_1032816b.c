@@ -6,6 +6,8 @@
 uint32_t CD3DXFile_dtor_thunk(uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-return (CD3DXFile_dtor(XI_CAST(unsigned char *, in_ebp - 0x3cu), in_eax, in_edx, pnx_esp), *out_eax);
+*out_eax = 0u;
+    CD3DXFile_dtor(XI_CAST(unsigned char *, in_ebp - 0x3cu), in_eax, in_edx, pnx_esp);
+    return *out_eax;
     return 0u;
 }

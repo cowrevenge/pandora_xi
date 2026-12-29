@@ -563,6 +563,20 @@ def run():
             note = 'farm paused (build/drain.pause exists): not started'
         else:
             note = ''
+            # plan exhausted: the supervisor stays up and waits for workers that will never book again
+            # (observed twice: 05:36-08:05 idle with '1 of 20 workers alive' and 0 rows). After ten quiet
+            # minutes ask it to finish (its finish path checks the OS, so a phantom worker cannot hold it)
+            # and the normal 'no supervisor' branch above starts a fresh plan by itself.
+            if fresh and new_sup and int(dst.get('plan_left') or 0) == 0 \
+                    and int(dst.get('rows_hour') or 0) == 0 and not workers:
+                state['idle_since'] = state.get('idle_since') or time.time()
+                if time.time() - state['idle_since'] > 600:
+                    say('farm plan exhausted and nothing booked for 10 min: finishing the supervisor '
+                        'so a fresh plan starts')
+                    call([PY, os.path.join(BUILD, 'drain230.py'), '--finish'])
+                    state['idle_since'] = time.time()
+            else:
+                state['idle_since'] = 0
 
         # ---- the repair lane
         if not fin and not lanes and (state['lane'] is None or state['lane'].poll() is not None) \
