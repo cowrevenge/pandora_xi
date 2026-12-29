@@ -12,7 +12,7 @@ void CPosPassThru_get_seeking_and_call(uint32_t param_1, uint32_t param_2, uint3
     uintptr_t iVar1;
     uintptr_t uVar2;
     iVar1 = XI_CALL_AT(0, (uintptr_t)((struct o_10267640_5 *)(*out_eax))->f_50, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)in_edi, (uintptr_t)0u);
-    if ((uint32_t)iVar1 < 0)
+    if ((int32_t)iVar1 < 0)
     {
         uVar2 = (XI_AT(-12) CPosPassThru_GetSeekingLongLong(((struct o_10267610_0 *)(*out_ecx)), (uintptr_t)c_10269a40, param_2, in_edi, (uint32_t)(*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
         *out_eax = uVar2;

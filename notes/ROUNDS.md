@@ -1,13 +1,13 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-29T19:16:24. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-29T19:53:37. Do not edit.
 
 | | units |
 | :-- | --: |
 | gold, true 64-bit | 5323 |
 | waits for a function it calls | 2267 |
-| fail for their own reason | 2119 |
-| changed since it was judged | 372 |
+| fail for their own reason | 2117 |
+| changed since it was judged | 374 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
@@ -15,31 +15,31 @@ Written by tools/pnx_rules.py at 2026-12-29T19:16:24. Do not edit.
 | out-of-region-write.no-calls | 269 | 6 | 0 |
 | eax.ours-is-0.calls | 136 | 6 | 0 |
 | memory.calls | 120 | 6 | 0 |
-| eax.other-value.calls | 105 | 5 | 0 |
-| out-of-region-write.calls | 97 | 5 | 0 |
+| eax.other-value.calls | 105 | 6 | 0 |
+| out-of-region-write.calls | 97 | 6 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out | 91 | 0 | 0 |
-| memory.no-calls | 89 | 4 | 0 |
+| memory.no-calls | 89 | 6 | 0 |
 | callee-saved-register.edi.ours-is-0.calls.signature-has-no-way-out | 81 | 0 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out.float | 63 | 0 | 0 |
 | no-clean-state.calls | 61 | 0 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out | 55 | 0 | 0 |
 | callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out | 55 | 0 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out | 53 | 0 | 0 |
-| edx.other-value.calls | 52 | 2 | 0 |
-| call-args.calls | 48 | 2 | 10 |
-| memory.no-calls.float | 36 | 1 | 0 |
-| eax.original-is-0.calls | 34 | 1 | 0 |
+| edx.other-value.calls | 52 | 3 | 0 |
+| call-args.calls | 48 | 3 | 10 |
+| memory.no-calls.float | 36 | 3 | 0 |
+| eax.original-is-0.calls | 34 | 2 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 27 | 0 | 0 |
-| eax.other-value.no-calls | 27 | 1 | 1 |
-| call-count.calls | 24 | 1 | 0 |
+| eax.other-value.no-calls | 26 | 2 | 2 |
 | edx.other-value.calls.signature-has-no-way-out | 23 | 0 | 0 |
+| call-count.calls | 23 | 1 | 1 |
 | eax.other-value.calls.float | 22 | 1 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out.float | 22 | 0 | 0 |
 | callee-saved-register.ebp.ours-is-0.calls.signature-has-no-way-out | 19 | 0 | 0 |
 | fpu-control-word.calls.float | 19 | 1 | 10 |
-| out-of-region-write.no-calls.float | 19 | 0 | 0 |
-| memory.calls.float | 16 | 0 | 0 |
-| eax.ours-is-0.no-calls | 15 | 0 | 0 |
+| out-of-region-write.no-calls.float | 19 | 1 | 0 |
+| memory.calls.float | 16 | 1 | 0 |
+| eax.ours-is-0.no-calls | 15 | 1 | 0 |
 | eax.ours-is-0.calls.float | 11 | 0 | 0 |
 | fault.ours-only.calls.float | 11 | 0 | 0 |
 | callee-saved-register.edi.other-value.calls.signature-has-no-way-out | 11 | 0 | 0 |
@@ -52,7 +52,7 @@ Written by tools/pnx_rules.py at 2026-12-29T19:16:24. Do not edit.
 | callee-saved-register.ebx.other-value.calls.signature-has-no-way-out | 6 | 0 | 0 |
 | edx.ours-is-0.calls | 5 | 0 | 0 |
 
-Rules that made gold: 3, in notes/rules. Every try: notes/rules.tsv.
+Rules that made gold: 5, in notes/rules. Every try: notes/rules.tsv.
 
 ## Groups no change inside a function can fix
 
@@ -331,5 +331,324 @@ def fix(unit, ref, shim, ev):
         return None
 
     return "\n".join(out_li
+```
+
+### eax.other-value.calls, 105 units
+
+for example 100555a0, 10056270, 10017c10, 10116d10, 10269a20, 101893a0
+
+```
+RULE by basalt2:
+import re
+
+
+def fix(unit, ref, shim, ev):
+    if not unit or not ref:
+        return None
+    lines = unit.split('\n')
+    start = None
+    for i, ln in enumerate(lines):
+        if ln.strip() == '{':
+            start = i
+            break
+    if start is None:
+        return None
+    depth = 0
+    end = None
+    for i in range(start, len(lines)):
+        depth += lines[i].count('{') - lines[i].count('}')
+        if depth == 0 and i > start:
+            end = i
+            break
+    if end is None:
+        return None
+
+    def split_top(s):
+        parts, depth, cur = [], 0, ''
+        for ch in s:
+            if ch in '([':
+                depth += 1
+            elif ch in ')]':
+                depth -= 1
+            if ch == ',' and depth == 0:
+                parts.append(cur)
+                cur = ''
+            else:
+                cur += ch
+        parts.append(cur)
+        return parts
+
+    def is_call(s):
+        return re.search(r'(^|[^A-Za-z0-9_])([A-Za-z_]\w*)\s*\(', s) is not None
+
+    def call_expr(s):
+        m = re.search(r'(^|[^A-Za-z0-9_])([A-Za-z_]\w*)\s*\(', s)
+        if not m:
+            return None
+        i = m.end() - 1
+        depth = 0
+        while i < len(s):
+            if s[i] in '([':
+                depth += 1
+            elif s[i] in ')]':
+                depth -= 1
+                if depth == 0:
+                    return s[m.start(2):i + 1]
+            i += 1
+        return None
+
+    def out_var(s):
+        for p in rever
+```
+
+### out-of-region-write.calls, 97 units
+
+for example 1020a730, 1030ffd6, 10026970, 1001e3b0, 1001e760, 10115870
+
+```
+RULE by basalt1:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not unit or not ref:
+        return None
+
+    body = _body_span(unit)
+    if body is None:
+        return None
+    start, end, body = body
+
+    # Only repair when the reference call explicitly passes live guest registers.
+    ref_reg_slots = _reference_register_slots(ref)
+    if not ref_reg_slots:
+        return None
+
+    # Live expressions available in the 64-bit unit for the guest registers.
+    live = {}
+    for reg in ("ecx", "edx", "eax"):
+        for pat in (
+            "*out_" + reg,
+            "in_" + reg,
+            "pnx_callee_" + reg,
+            "*out_" + reg + "_v",
+            "out_" + reg + "_v",
+        ):
+            if re.search(r"(?<![A-Za-z0-9_])" + re.escape(pat) + r"(?![A-Za-z0-9_])", body):
+                live[reg] = pat
+                break
+
+    if not live:
+        return None
+
+    new_body = body
+    changed = False
+
+    # Repair XI_CALL and XI_CALL_AT calls.
+    for cm in list(re.finditer(r"\bXI_CALL(?:_AT)?\s*\(", new_body)):
+        open_pos = cm.end() - 1
+        close_pos = _matching_paren(new_body, open_pos)
+        if close_pos is None:
+            return None
+
+        args = _split_args(new_body, open_pos + 1, close_pos)
+        if args is None:
+            return None
+
+        # XI_CALL_AT(esp, target, cleanup, ecx, edx, eax, stack_count, ...)
+        # XI_CALL(target, cleanup, ecx, edx, eax, stack_count, ...)
+        is_at = cm.group(0).startswith("XI_CALL_AT")
+        ba
+```
+
+### memory.no-calls, 89 units
+
+for example 100c3200, 10273890, 100b0380, 100f9740, 1028ec50, 1028f240
+
+```
+RULE by basalt1:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not unit or not ref:
+        return None
+
+    # Find the first function body in the unit.
+    m = re.search(
+        r'(?m)^(?:[A-Za-z_][A-Za-z0-9_ \t]*\s+)?'
+        r'[A-Za-z_][A-Za-z0-9_]*\s*\([^)]*\)\s*\{',
+        unit
+    )
+    if not m:
+        return None
+
+    body_start = m.end()
+    depth = 1
+    i = body_start
+    while i < len(unit) and depth:
+        c = unit[i]
+        if c == '{':
+            depth += 1
+        elif c == '}':
+            depth -= 1
+        i += 1
+    if depth:
+        return None
+    body_end = i - 1
+    body = unit[body_start:body_end]
+
+    # Only repair units whose reference contains 32-bit stores of guest
+    # address constants.  This is the shared cause for this group.
+    ref_addr_stores = []
+    for sm in re.finditer(r'\bwr32\s*\(', ref):
+        args = _split_args(ref, sm.end())
+        if len(args) != 2:
+            continue
+        val = args[1].strip()
+        if re.search(r'\bCOW_IMG\s*\(', val) or re.search(r'\bc_[0-9A-Fa-f]+\b', val):
+            ref_addr_stores.append(val)
+
+    if not ref_addr_stores:
+        return None
+
+    # Replace native pointer stores of c_... constants by 32-bit stores.
+    #
+    # Forms seen:
+    #   *param_1 = (uintptr_t)c_10337580;
+    #   param_1->f_0 = (uintptr_t)c_10332f40;
+    #
+    # The right-hand side is a guest address, therefore it must be stored
+    # as uint32_t.
+    out = []
+    pos = 0
+    changed = False
+
+    store_re = re.co
+```
+
+### edx.other-value.calls, 52 units
+
+for example 1012e420, 10253930, 10199610, 10197030, 10325d23, 10199de0
+
+```
+RULE by basalt2:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not unit or not ref:
+        return None
+
+    # The reference must show a call whose result is used for edx.
+    if not re.search(r'\bg->edx\b', ref):
+        return None
+
+    # Find the function body.
+    m = re.search(r'^\s*(?:void|uintptr_t|uint32_t|int|long|unsigned)\s+[A-Za-z_][A-Za-z0-9_]*\s*\([^)]*\)\s*\{',
+                  unit, re.MULTILINE)
+    if not m:
+        return None
+
+    body_start = m.end()
+    depth = 1
+    i = body_start
+    while i < len(unit) and depth:
+        if unit[i] == '{':
+            depth += 1
+        elif unit[i] == '}':
+            depth -= 1
+        i += 1
+    if depth:
+        return None
+
+    body_end = i - 1
+    body = unit[body_start:body_end]
+
+    # Only repair bodies that expose edx through out_edx.
+    if 'out_edx' not in body:
+        return None
+
+    lines = body.split('\n')
+    out = []
+    changed = False
+
+    for line in lines:
+        out.append(line)
+
+        # Look for a call that receives the callee edx output pointer.
+        if '&pnx_callee_edx' not in line:
+            continue
+
+        # Do not duplicate an existing store on the same line.
+        if re.search(r'\*\s*out_edx\s*=', line):
+            continue
+
+        # Avoid comments and declarations.
+        stripped = line.strip()
+        if not stripped or stripped.startswith('//') or stripped.startswith('/*'):
+            continue
+
+        # Only insert after executable call lines.
+        if '(' not in
+```
+
+### memory.no-calls.float, 36 units
+
+for example 10189810, 10027050, 100271d0, 10027370, 10027020, 100271a0
+
+```
+RULE by basalt1:
+import re
+
+def fix(unit, ref, shim, ev):
+    # Parameters declared float in the reference.
+    ref_float_params = set(re.findall(r'\bfloat\s+([A-Za-z_][A-Za-z0-9_]*)\b', ref))
+    if not ref_float_params:
+        return None
+
+    # Locate the first function definition in the unit.
+    sig = re.search(
+        r'^[ \t]*(?:[A-Za-z_][A-Za-z0-9_]*[ \t*]+)+'
+        r'([A-Za-z_][A-Za-z0-9_]*)[ \t]*\(([^)]*)\)[ \t]*\{',
+        unit,
+        re.MULTILINE
+    )
+    if not sig:
+        return None
+
+    params_src = sig.group(2)
+    body_start = sig.end() - 1
+
+    # Match the function body.
+    depth = 0
+    body_end = None
+    for i in range(body_start, len(unit)):
+        if unit[i] == '{':
+            depth += 1
+        elif unit[i] == '}':
+            depth -= 1
+            if depth == 0:
+                body_end = i
+                break
+    if body_end is None:
+        return None
+
+    body = unit[body_start + 1:body_end]
+
+    # Unit parameters and their types.
+    unit_params = {}
+    for p in params_src.split(','):
+        p = p.strip()
+        if not p:
+            continue
+        pm = re.search(r'([A-Za-z_][A-Za-z0-9_]*)\s*$', p)
+        if not pm:
+            continue
+        pname = pm.group(1)
+        ptype = p[:pm.start(1)].strip()
+        unit_params[pname] = ptype
+
+    # Parameters that are float in the reference but integer-ish in the unit.
+    bad = []
+    int_re = re.compile(
+        r'\b(?:uint32_t|uint64_t|uintptr_t|int32_t|int64_t|int|unsigned)\
 ```
 

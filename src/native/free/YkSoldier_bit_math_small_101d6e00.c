@@ -9,7 +9,7 @@ void YkSoldier_bit_math_small(struct o_101d6e00_0 *param_1, uint32_t param_2, ui
         *out_eax = 0;
         return;
     }
-    *out_eax = (uintptr_t)(&param_1->a_8[(int32_t)param_2]);
+    *out_eax = (uintptr_t)(((uintptr_t)param_1 + 0x8u + (uintptr_t)((int32_t)param_2) * 0x8u));
     return;
 }
 

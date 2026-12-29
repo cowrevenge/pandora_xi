@@ -1,10 +1,4 @@
 == conductor (last 150 lines) ==
-12-29 00:03:36   git: adding changes
-12-29 00:03:44   git: committed "checkpoint 00:03: true 64-bit gold 5268, boxed 1435 (not counted), judged 21011"
-12-29 00:03:44   git: pushing 1 commit(s) to origin main
-12-29 00:03:50   git: committed, pushed
-12-29 00:57:37 checkpoint: 13604 rows carry a FAIL line; committing and pushing
-12-29 00:57:37   git: recounting the README board (tools/status.py --no-build)
 12-29 01:01:02   git: adding changes
 12-29 01:01:06   git: committed "checkpoint 01:01: true 64-bit gold 5269, boxed 1435 (not counted), judged 21011"
 12-29 01:01:06   git: pushing 1 commit(s) to origin main
@@ -149,31 +143,14 @@
 12-29 17:52:31   git: committed "checkpoint 17:52: true 64-bit gold 5283, boxed 1437 (not counted), judged 21011"
 12-29 17:52:31   git: pushing 1 commit(s) to origin main
 12-29 17:52:35   git: committed, pushed
+12-29 18:50:28 checkpoint: 13604 rows carry a FAIL line; committing and pushing
+12-29 18:50:28   git: recounting the README board (tools/status.py --no-build)
+12-29 18:53:05   git: adding changes
+12-29 18:53:13   git: committed "checkpoint 18:53: true 64-bit gold 5294, boxed 1437 (not counted), judged 21011"
+12-29 18:53:13   git: pushing 1 commit(s) to origin main
+12-29 18:53:18   git: committed, pushed
 
 == farm supervisor (last 120 lines) ==
-  pool calls worker 0: 617 rows
-  pool calls worker 1: 617 rows
-  pool calls worker 2: 617 rows
-  pool calls worker 3: 617 rows
-  pool calls worker 4: 616 rows
-  pool calls worker 5: 616 rows
-  pool calls worker 6: 616 rows
-  stale: 385 rows had a callee proven to move, 1715 gold, 11807 other to re-ask (callee stamp on)
-  true 64-bit only: 5216 of 13907 rows may be judged, 8691 still hold 32-bit addresses (notes/true64.tsv)
-  pool stale worker 7: 129 rows
-  pool stale worker 8: 129 rows
-  pool stale worker 9: 129 rows
-  pool stale worker 10: 129 rows
-  pool stale worker 11: 128 rows
-  pool stale worker 12: 128 rows
-  pool stale worker 13: 128 rows
-  true 64-bit only: 420 of 649 rows may be judged, 229 still hold 32-bit addresses (notes/true64.tsv)
-  pool pool_boot_unjudged256 worker 14: 3 rows
-  pool pool_boot_unjudged256 worker 15: 2 rows
-  pool pool_boot_unjudged256 worker 16: 2 rows
-  pool pool_boot_unjudged256 worker 17: 2 rows
-  pool pool_boot_unjudged256 worker 18: 2 rows
-  pool pool_boot_unjudged256 worker 19: 2 rows
   reservoir holds 5229 rows
 drain230: pool 5229 rows across 20 workers
    worker 0: 617 rows -> pool_w0.json
@@ -271,6 +248,29 @@ drain230: pool 5229 rows across 20 workers
   merge +0 new / 42 updated / 1139 machinery answers kept out | gold 6807 (trusted 6793) judged 21011 | last hour: 594 rows booked, 11 of them gold | 2 rows left in the plan | 4 of 20 workers alive
   relaunched worker 1 on 2 rows (pid 27812)
   merge +0 new / 17 updated / 1135 machinery answers kept out | gold 6818 (trusted 6804) judged 21011 | last hour: 40 rows booked, 11 of them gold | 0 rows left in the plan | 2 of 20 workers alive
+  calls: 11701 calling units hold a verdict older than their code; 1288 can pass now and go first, 10413 wait on a callee that is not gold yet
+  true 64-bit only: 4336 of 11701 rows may be judged, 7365 still hold 32-bit addresses (notes/true64.tsv)
+  pool calls worker 0: 1 rows
+  pool calls worker 1: 1 rows
+  pool calls worker 2: 1 rows
+  pool calls worker 3: 1 rows
+  pool calls worker 4: 1 rows
+  pool calls worker 5: 1 rows
+  pool calls worker 6: 0 rows
+  stale: 385 rows had a callee proven to move, 1695 gold, 11827 other to re-ask (callee stamp on)
+  true 64-bit only: 5216 of 13907 rows may be judged, 8691 still hold 32-bit addresses (notes/true64.tsv)
+  pool stale worker 7: 1 rows
+  pool stale worker 8: 1 rows
+  pool stale worker 9: 1 rows
+  pool stale worker 10: 1 rows
+  pool stale worker 11: 0 rows
+  pool stale worker 12: 0 rows
+  pool stale worker 13: 0 rows
+  true 64-bit only: 420 of 649 rows may be judged, 229 still hold 32-bit addresses (notes/true64.tsv)
+  pool judge/pool_boot_unjudged256.json: empty
+  9662 rows still carry an old stamp but nothing changed since they were asked: not asked again
+  plan finished, new plan: 10 rows
+  merge +0 new / 0 updated / 1135 machinery answers kept out | gold 6818 (trusted 6804) judged 21011 | last hour: 21 rows booked, 14 of them gold | 0 rows left in the plan | 0 of 20 workers alive
 
 == repair lane (last 80 lines) ==
 19:38:44 GOLD 10324cbe (eax -> gold, flash, attempt 2) installed

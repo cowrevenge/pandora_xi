@@ -2376,6 +2376,16 @@
   "ts": "2026-12-26T14:20:12",
   "was": "eax"
  },
+ "101d6e00": {
+  "attempt": 1,
+  "file": "src/native/free/YkSoldier_bit_math_small_101d6e00.c",
+  "hsha": "b46e588d8cabf728983df45d91cfa1fb06f5b47b",
+  "inc": {},
+  "model": "rule:eax_other_value_no_calls_e107c6",
+  "sha": "0963adae3318c0bad311872b3c1db8721ad1b98b",
+  "ts": "2026-12-29T19:44:59",
+  "was": "eax"
+ },
  "101d6e20": {
   "attempt": 1,
   "file": "src/native/free/YkSoldier_bit_math_small_a_101d6e20.c",
@@ -3000,6 +3010,18 @@
   "sha": "b1c225777aad23769a6853a2e8bbbbc1909aba2b",
   "ts": "2026-12-26T13:13:16",
   "was": "edx"
+ },
+ "10267640": {
+  "attempt": 1,
+  "file": "src/native/free/CPosPassThru_get_seeking_and_call_10267640.c",
+  "hsha": "da8f2ce78556f0cc61746f76d6d39548544d0d3a",
+  "inc": {
+   "CPosPassThru_GetSeekingLongLong_10267610.h": "727ccec4a45b6efdecf37b4327ab7a84f317e78d"
+  },
+  "model": "rule:call_count_calls_668cf2",
+  "sha": "41bb7226651cbfbd8da79bb14f64326ecdc90c77",
+  "ts": "2026-12-29T19:50:14",
+  "was": "call count"
  },
  "1026a160": {
   "attempt": 1,

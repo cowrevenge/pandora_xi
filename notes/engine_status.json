@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T18:50:28",
+ "at": "2026-12-29T19:50:37",
  "cache": "on",
  "canary": {
   "at": "2026-12-26T12:02:57",
@@ -16,21 +16,21 @@
   "eta_hours": 0.0,
   "provers": 0,
   "status": {
-   "alive": 2,
-   "at": "2026-12-29T18:50:16",
+   "alive": 0,
+   "at": "2026-12-29T19:30:05",
    "gold": 6818,
-   "gold_hour": 11,
+   "gold_hour": 14,
    "judged": 21011,
    "note": "",
    "paused": false,
    "pid": 32096,
    "plan_left": 0,
-   "plan_started": 1798527044.0,
-   "plan_total": 5229,
-   "rows_hour": 40,
+   "plan_started": 1798539861.0,
+   "plan_total": 10,
+   "rows_hour": 21,
    "set_aside": 0,
    "trusted": 6804,
-   "ts": 1798537816.7041943,
+   "ts": 1798540205.2143812,
    "workers": 20
   },
   "supervisor": "running"
@@ -39,13 +39,13 @@
  "git": {
   "ahead": 0,
   "branch": "main",
-  "changed": 17,
-  "head": "a8460f04d 2026-12-29T18:22:22+09:00 checkpoint 18:22: true 64-bit gold 5283, boxed 1437 (not counted), judged 21011",
+  "changed": 6,
+  "head": "44df1694e 2026-12-29T19:17:00+09:00 checkpoint 19:16: true 64-bit gold 5294, boxed 1437 (not counted), judged 21011",
   "last": {
-   "at": "2026-12-29T18:20:28",
+   "at": "2026-12-29T19:14:39",
    "committed": true,
-   "head": "a8460f04d",
-   "message": "checkpoint 18:22: true 64-bit gold 5283, boxed 1437 (not counted), judged 21011",
+   "head": "44df1694e",
+   "message": "checkpoint 19:16: true 64-bit gold 5294, boxed 1437 (not counted), judged 21011",
    "note": "",
    "pushed": true
   }
@@ -54,7 +54,7 @@
  "lane": {
   "running": true,
   "status": {
-   "at": "2026-12-29T18:50:27",
+   "at": "2026-12-29T19:50:36",
    "blocked": 0,
    "by_why": {
     "call args": {
@@ -119,7 +119,7 @@
    "judges_alive": 6,
    "pid": 14804,
    "ready": 0,
-   "repaired": 346,
+   "repaired": 348,
    "servers": [
     {
      "active": 0,
@@ -145,7 +145,7 @@
      "url": "http://127.0.0.1:8091"
     }
    ],
-   "ts": 1798537827.408216,
+   "ts": 1798541436.803705,
    "waiting": 0
   },
   "trial_judges": 6
@@ -156,20 +156,20 @@
  "row_scale": 2.0,
  "threads": 32,
  "time": {
-  "calls": 203,
-  "cl": 139.9,
+  "calls": 161,
+  "cl": 99.2,
   "compiled": 0,
-  "control": 26.3,
-  "link": 612.5,
-  "lock": 7.6,
-  "rows": 54,
-  "run": 4938.5,
-  "self": 850.0,
-  "shared": 2953,
-  "split": 203,
-  "syntax": 95.5,
-  "total": 6799.7,
-  "trial": 3183.0
+  "control": 16.7,
+  "link": 469.7,
+  "lock": 7.8,
+  "rows": 10,
+  "run": 2007.9,
+  "self": 498.0,
+  "shared": 984,
+  "split": 161,
+  "syntax": 77.1,
+  "total": 3271.7,
+  "trial": 3177.6
  },
- "ts": 1798537828.18021
+ "ts": 1798541437.9494684
 }
