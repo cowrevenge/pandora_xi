@@ -9,7 +9,7 @@ void CPosPassThru_ctor_inner(struct o_10267150_0 *param_1, uintptr_t param_2, ui
     *out_eax = param_3;
     *out_esi = (uint32_t)(*out_ecx);
     *out_ecx = in_edi;
-    (CMediaPosition_ctor_inner((uintptr_t)(&param_1->f_4), param_2, param_3, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    (CMediaPosition_ctor_inner((uintptr_t)(&param_1->f_4), param_3, param_2, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     param_1->f_0 = (uintptr_t)(&g_103409c0);
     param_1->f_18 = param_5;
     param_1->f_4 = (uintptr_t)c_10340978;

@@ -27,7 +27,7 @@ uintptr_t SynthFavoriteToggleMenuSubA_is_owner_window_open(uintptr_t in_edx, uin
     arg_0x8 = 0xdu;
     arg_0x4 = 0x10u;
     (XI_AT(0) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)ecx, arg_0x4, arg_0x8, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
-    return eax;
+    return pnx_callee_eax;
 L_10142765:;
     return eax;
 }

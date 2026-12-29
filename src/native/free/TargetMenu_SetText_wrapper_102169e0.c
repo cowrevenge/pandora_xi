@@ -38,7 +38,7 @@ void TargetMenu_SetText_wrapper(struct o_102169e0_0 *self, uint32_t arg1, uintpt
             *out_edx = in_edx;
             t1 = CTkHelp_SetHelpString_wrapper_shared_step(-8, (uintptr_t)((void *)(*out_ecx)), (uint32_t)((int16_t)arg1), (*out_edx), out_ecx, out_edx);
             t2 = (*out_edx);
-            (TargetMenu_SetText(-24, g_1057847c, t1, 2u, 0u, (*out_edx), 0u, out_edx), 0u);
+            (TargetMenu_SetText(-24, g_1057847c, t1, 2u, 0u, 0u, 0u, out_edx), 0u);
         }
         self->f_30 = (uint16_t)((uint16_t)arg1);
     }

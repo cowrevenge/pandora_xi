@@ -11,7 +11,7 @@ uint32_t CBaseFilter_EnumPins_eh_unwind(struct o_100030c0_v5 *ebp, uint32_t edx,
     uintptr_t param = 0u;
     param = ebp->f_8;
     uint32_t result = (uint32_t)(XI_AT(-8) operator_delete(param, &pnx_callee_eax, &pnx_callee_ecx));
-    *out_edx = (uint32_t)(*out_edx);
+    *out_edx = (uint32_t)edx;
     return result;
     return 0u;
 }

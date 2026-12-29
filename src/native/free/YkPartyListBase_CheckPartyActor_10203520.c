@@ -16,7 +16,7 @@ void YkPartyListBase_CheckPartyActor(struct o_10203520_0 *param_1, uintptr_t *ou
     if (param_1 != 0)
     {
         iVar1 = (YkPartyListBase_fn_10203540(param_1->f_78, out_eax), (*out_eax));
-        if ((-1) < (uint32_t)iVar1)
+        if ((int)iVar1 >= 0)
         {
             g_106643dc = iVar1;
         }

@@ -23812,7 +23812,7 @@ parameter,10267000 CMediaPosition_ctor,param_3,uintptr_t,1,passed on or copied a
 parameter,10267070 CBaseDispatch_GetTypeInfoCount_one,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102670b0 CBaseDispatch_GetIDsOfNames,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102670d0 CMediaPosition_Invoke,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10267150 CPosPassThru_ctor_inner,param_3,uintptr_t,1,passed on or copied as one
+parameter,10267150 CPosPassThru_ctor_inner,param_2,uintptr_t,1,passed on or copied as one
 parameter,102671a0 CUnknown_deleting_dtor,in_fs_base,uintptr_t,1,passed on or copied as one
 parameter,10267290 CPosPassThru_GetPeer,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10267300 CPosPassThru_GetPeerSeeking,in_edi,uint32_t,1,passed on or copied as one
@@ -23828,7 +23828,7 @@ parameter,10267970 CPosPassThru_get_Rate,pnx_sp0_src,uint32_t,1,used as an addre
 parameter,102679b0 CPosPassThru_put_Rate,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10267a10 CPosPassThru_CanSeekForward,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10267a50 CPosPassThru_CanSeekBackward,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10267ab0 CRendererPosPassThru_ctor,arg2,uintptr_t,1,passed on or copied as one
+parameter,10267ab0 CRendererPosPassThru_ctor,arg1,uintptr_t,1,passed on or copied as one
 parameter,10267b30 CRendererPosPassThru_deleting_dtor,param_1,uint32_t,1,used as an address
 parameter,10267be0 CRendererPosPassThru_RegisterMediaTime,arg1,uint32_t,1,used as an address
 parameter,10267be0 CRendererPosPassThru_RegisterMediaTime,machine_esi,uint32_t,1,used as an address

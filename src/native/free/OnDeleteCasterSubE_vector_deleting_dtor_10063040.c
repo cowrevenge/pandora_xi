@@ -17,7 +17,7 @@ uintptr_t OnDeleteCasterSubE_vector_deleting_dtor(void *self, uintptr_t eax, uin
         uintptr_t ebp = (uintptr_t)(((struct o_n8445 *)((unsigned char *)((struct o_10063040_v2 *)esi) - XI_BY(4, 8))));
         uint32_t ecx = (uint32_t)eax + ((uint32_t)eax * 2u);
         ecx = ecx + (ecx * 4u);
-        uintptr_t cur_esi = (uintptr_t)(&((struct o_10063040_v2 *)esi)->a_0[(int32_t)ecx]);
+        uintptr_t cur_esi = (uintptr_t)esi + ((uintptr_t)ecx * 8u);
         eax--;
         if (((int32_t)eax) >= 0)
         {

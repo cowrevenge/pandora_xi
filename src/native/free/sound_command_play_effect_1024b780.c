@@ -13,7 +13,7 @@ void sound_command_play_effect(uint32_t param_1, uintptr_t *out_eax, uintptr_t *
 {
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_1;
-    (sound_command_play_effect_shared_step((*out_edx), (uint32_t)(*out_ecx), out_eax, out_edx, &pnx_callee_esi), (*out_eax));
+    sound_command_play_effect_shared_step((*out_edx), (uint32_t)(*out_ecx), out_eax, out_edx, &pnx_callee_esi);
     return;
 }
 

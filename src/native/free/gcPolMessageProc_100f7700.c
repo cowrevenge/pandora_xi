@@ -12,7 +12,7 @@ void gcPolMessageProc(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx
         *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
         return;
     }
-    *out_eax = (XI_AT(-4) FFPMsg_Ctrl_DoProc((struct o_100f1d20_0 *)(*out_ecx), 0u, 0u, 0u, (*out_edx), 0u, out_eax, out_edx));
+    FFPMsg_Ctrl_DoProc((struct o_100f1d20_0 *)(*out_ecx), 0u, 0u, 0u, (*out_edx), 0u, out_eax, out_edx);
     *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
     return;
 }

@@ -14,7 +14,7 @@ uint32_t CD3DXBlt_BltPoint_eh_unwind_0(uint32_t *in_ebp, uint32_t in_edx, uintpt
     t1 = in_ebp[-12];
     *out_edx = in_edx;
     t2 = (uint32_t)(XI_AT(-8) operator_delete(t1, &pnx_callee_eax, &pnx_callee_ecx));
-    t3 = (uint32_t)(*out_edx);
+    t3 = (uint32_t)in_edx;
     *out_edx = t3;
     return t2;
     return 0u;

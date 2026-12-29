@@ -49,13 +49,13 @@ uintptr_t FDtCheckInFieldCB(uintptr_t arg4, uintptr_t in_edx, uintptr_t *out_edx
     t3 = GNString__copyData(-8, arg4, (uintptr_t)(&g_1034f488), 0u, eax, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
     t4 = (*out_edx);
     *out_edx = t4;
-    return eax;
+    return t3;
 L_10114dd9:;
     *out_edx = edx;
     t5 = GNString__copyData(-8, arg4, (uintptr_t)(&g_10357d7c), 0u, eax, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
     t6 = (*out_edx);
     *out_edx = t6;
-    return eax;
+    return t5;
 }
 
 #undef KmItem_fn_100fc160
