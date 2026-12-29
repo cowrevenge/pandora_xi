@@ -1262,6 +1262,18 @@
   "ts": "2026-12-26T14:23:58",
   "was": "eax"
  },
+ "10117000": {
+  "attempt": 1,
+  "file": "src/native/YmScheduler/CTkMenuMng_empty_e_wrapper_10117000.c",
+  "hsha": "27fa753cae8162641b2ac31f7b0bd1d65e75dfd9",
+  "inc": {
+   "CTkMenuMng_CTkMenuMng_empty_e_1015e020.h": "d9e9a6c89adac370b362aab72d6b74e1b0deb3b7"
+  },
+  "model": "rule:eax_ours_is_0_calls_daa5d2",
+  "sha": "6363826af79610e13910666ca46a2fd705d8a9a0",
+  "ts": "2026-12-29T16:39:50",
+  "was": "eax"
+ },
  "101170f0": {
   "attempt": 1,
   "file": "src/native/free/menu_button_draw_shape_101170f0.c",

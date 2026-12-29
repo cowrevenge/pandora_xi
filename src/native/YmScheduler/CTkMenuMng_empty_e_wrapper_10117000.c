@@ -14,7 +14,7 @@ uint32_t CTkMenuMng_empty_e_wrapper(struct o_10056270_0 *self, uint32_t eax, uin
     uintptr_t *slot = &l_4;
     l_4 = (uintptr_t)(&self->p_30);
     *out_eax = (uintptr_t)slot;
-    *out_eax = (CTkMenuMng_CTkMenuMng_empty_e(), 0u);
+    CTkMenuMng_CTkMenuMng_empty_e();
     *out_ecx = l_4;
     return (uint32_t)(*out_eax);
     return 0u;
