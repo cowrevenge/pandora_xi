@@ -1,11 +1,4 @@
 == conductor (last 150 lines) ==
-12-28 16:57:46 checkpoint: 13572 rows carry a FAIL line; committing and pushing
-12-28 16:57:47   git: recounting the README board (tools/status.py --no-build)
-12-28 17:01:26   git: adding changes
-12-28 17:01:28   git: committed "checkpoint 17:01: true 64-bit gold 5241, boxed 1422 (not counted), judged 21011"
-12-28 17:01:28   git: pushing 1 commit(s) to origin main
-12-28 17:01:31   git: committed, pushed
-12-28 17:01:31 conductor ends
 12-28 17:05:35 conductor up (pid 25792). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json"}, lane 6, push every 60 min
 12-28 17:05:36 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json, shared cache on
 12-28 17:05:41 started the repair lane (pid 13944)
@@ -149,6 +142,13 @@ fatal: index file corrupt
 12-29 11:26:01   git: committed "checkpoint 11:26: true 64-bit gold 5272, boxed 1437 (not counted), judged 21011"
 12-29 11:26:01   git: pushing 1 commit(s) to origin main
 12-29 11:26:04   git: committed, pushed
+12-29 12:23:44 checkpoint: 13604 rows carry a FAIL line; committing and pushing
+12-29 12:23:45   git: recounting the README board (tools/status.py --no-build)
+12-29 12:25:08   git: adding changes
+12-29 12:25:10   git: committed "checkpoint 12:25: true 64-bit gold 5272, boxed 1437 (not counted), judged 21011"
+12-29 12:25:10   git: pushing 1 commit(s) to origin main
+12-29 12:25:13   git: committed, pushed
+12-29 12:48:46 everything finished its job: last commit and push
 
 == farm supervisor (last 120 lines) ==
   relaunched worker 0 on 21 rows of the shared plan (pid 5572)
@@ -273,8 +273,6 @@ drain230: pool 5229 rows across 20 workers
   merge +0 new / 94 updated / 1338 machinery answers kept out | gold 6796 (trusted 6782) judged 21011 | last hour: 899 rows booked, 54 of them gold | 0 rows left in the plan | 7 of 20 workers alive
 
 == repair lane (last 80 lines) ==
-17:50:23 GOLD 1021eae0 (fault -> gold, flash, attempt 2) installed
-17:50:32 GOLD 101c68a0 (out-of-region write -> gold, qwen4, attempt 1) installed
 17:52:16 GOLD 101c7250 (eax -> gold, flash, attempt 4) installed
 17:52:19 GOLD 101b7160 (eax -> gold, flash, attempt 3) installed
 17:52:46 GOLD 102659b0 (memory -> gold, qwen4, attempt 2) installed
@@ -353,3 +351,5 @@ drain230: pool 5229 rows across 20 workers
 10:23:26 basalt2 starts with 16 request(s) at once, moves between 2 and 16 to what is fastest
 10:23:26 basalt1 is up at http://127.0.0.1:8092, model flash
 10:23:26 basalt2 is up at http://127.0.0.1:8091, model qwen4
+12:48:33 finish asked: requests and trials in flight complete, nothing new starts
+12:48:36 repair lane: finished

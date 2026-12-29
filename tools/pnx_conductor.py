@@ -516,6 +516,10 @@ def run():
             fresh = time.time() - os.path.getmtime(DRAIN_STATUS) < 300      # the supervisor touches it every 20 s
         except OSError:
             fresh = False
+        try:
+            sup_stale = time.time() - os.path.getmtime(DRAIN_STATUS)
+        except OSError:
+            sup_stale = 0
         # a supervisor of this version writes its pid into the status file the moment it starts
         new_sup = bool(sups) and int(dst.get('pid') or 0) in sup_all
         paused = os.path.isfile(DRAIN_PAUSE)
@@ -563,17 +567,26 @@ def run():
             note = 'farm paused (build/drain.pause exists): not started'
         else:
             note = ''
-            # plan exhausted: the supervisor stays up and waits for workers that will never book again
-            # (observed twice: 05:36-08:05 idle with '1 of 20 workers alive' and 0 rows). After ten quiet
-            # minutes ask it to finish (its finish path checks the OS, so a phantom worker cannot hold it)
-            # and the normal 'no supervisor' branch above starts a fresh plan by itself.
-            if fresh and new_sup and int(dst.get('plan_left') or 0) == 0 \
-                    and int(dst.get('rows_hour') or 0) == 0 and not workers:
+            # The supervisor is up but nothing runs and nothing books. Two forms, seen on 29/12: the plan
+            # exhausted (fresh status, plan_left 0) and the supervisor frozen mid-merge (status file older
+            # than 12 min while its process lives). The old code waited forever for a finish path that
+            # never comes. Ten quiet minutes: ask a graceful finish when status is fresh; end the zombie
+            # when the status file itself froze. The 'no supervisor' branch above starts a fresh plan.
+            zombie = new_sup and not workers and sup_stale > 900
+            idle = fresh and new_sup and not workers and int(dst.get('plan_left') or 0) == 0 \
+                and int(dst.get('rows_hour') or 0) == 0
+            if zombie or idle:
                 state['idle_since'] = state.get('idle_since') or time.time()
                 if time.time() - state['idle_since'] > 600:
-                    say('farm plan exhausted and nothing booked for 10 min: finishing the supervisor '
-                        'so a fresh plan starts')
-                    call([PY, os.path.join(BUILD, 'drain230.py'), '--finish'])
+                    if zombie:
+                        say('farm supervisor wrote no status for %d min with no workers: ending the zombie, '
+                            'a fresh plan starts next round' % int(sup_stale / 60))
+                        for pid in sup_all:
+                            end_process(pid)
+                    else:
+                        say('farm plan exhausted and nothing booked for 10 min: finishing the supervisor '
+                            'so a fresh plan starts')
+                        call([PY, os.path.join(BUILD, 'drain230.py'), '--finish'])
                     state['idle_since'] = time.time()
             else:
                 state['idle_since'] = 0

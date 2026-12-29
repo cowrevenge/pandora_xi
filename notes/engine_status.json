@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T12:23:44",
+ "at": "2026-12-29T12:48:46",
  "cache": "on",
  "canary": {
   "at": "2026-12-26T12:02:57",
@@ -33,28 +33,28 @@
    "ts": 1798514491.518365,
    "workers": 20
   },
-  "supervisor": "running"
+  "supervisor": "down"
  },
- "finishing": false,
+ "finishing": true,
  "git": {
   "ahead": 0,
   "branch": "main",
-  "changed": 3,
-  "head": "457286d07 2026-12-29T11:26:01+09:00 checkpoint 11:26: true 64-bit gold 5272, boxed 1437 (not counted), judged 21011",
+  "changed": 1,
+  "head": "6855d60f2 2026-12-29T12:25:10+09:00 checkpoint 12:25: true 64-bit gold 5272, boxed 1437 (not counted), judged 21011",
   "last": {
-   "at": "2026-12-29T11:23:32",
+   "at": "2026-12-29T12:23:44",
    "committed": true,
-   "head": "457286d07",
-   "message": "checkpoint 11:26: true 64-bit gold 5272, boxed 1437 (not counted), judged 21011",
+   "head": "6855d60f2",
+   "message": "checkpoint 12:25: true 64-bit gold 5272, boxed 1437 (not counted), judged 21011",
    "note": "",
    "pushed": true
   }
  },
  "git_pushing": false,
  "lane": {
-  "running": true,
+  "running": false,
   "status": {
-   "at": "2026-12-29T12:23:44",
+   "at": "2026-12-29T12:48:36",
    "blocked": 0,
    "by_why": {
     "call args": {
@@ -112,11 +112,11 @@
     "rejected": 194,
     "sent": 2877
    },
-   "finishing": false,
+   "finishing": true,
    "in_flight": 0,
    "inbox": 0,
    "judges": 6,
-   "judges_alive": 6,
+   "judges_alive": 0,
    "pid": 34416,
    "ready": 0,
    "repaired": 328,
@@ -142,31 +142,31 @@
      "url": "http://127.0.0.1:8091"
     }
    ],
-   "ts": 1798514624.00752,
+   "ts": 1798516116.2705638,
    "waiting": 0
   },
-  "trial_judges": 6
+  "trial_judges": 0
  },
- "next_push_in_min": 0,
+ "next_push_in_min": 34,
  "note": "",
  "pid": 21956,
  "row_scale": 2.0,
  "threads": 32,
  "time": {
-  "calls": 680,
-  "cl": 346.3,
-  "compiled": 1,
-  "control": 207.9,
-  "link": 370.0,
-  "lock": 0.2,
-  "rows": 1270,
-  "run": 19090.0,
-  "self": 1944.6,
-  "shared": 41969,
-  "split": 680,
-  "syntax": 298.1,
-  "total": 22273.9,
+  "calls": 151,
+  "cl": 62.3,
+  "compiled": 0,
+  "control": 0.0,
+  "link": 45.1,
+  "lock": 0.0,
+  "rows": 262,
+  "run": 8254.9,
+  "self": 460.0,
+  "shared": 8283,
+  "split": 151,
+  "syntax": 56.5,
+  "total": 8914.1,
   "trial": 0.0
  },
- "ts": 1798514624.7380657
+ "ts": 1798516126.308081
 }
