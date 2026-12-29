@@ -2010,7 +2010,7 @@ entry	state	tier	needs	file
 1007aa80	true64	fail	-	free/cmdf_COM_DISMOUNT_1007aa80.c
 1007aab0	true64	fail	-	free/cmdf_do_gcZoneCharID_1007aab0.c
 1007ad40	true64	fail	-	free/cmdf_COM_HELP_1007ad40.c
-1007b0f0	true64	error	-	free/cmdf_COM_CAMP_1007b0f0.c
+1007b0f0	true64	nocompile	-	free/cmdf_COM_CAMP_1007b0f0.c
 1007b9d0	true64	fail	-	free/cmd_bstpet_1007b9d0.c
 1007bb90	true64	fail	-	free/TextCommand_PacketForIdPairKind1A_1007bb90.c
 1007c6c0	true64	fail	-	free/cmd_blacklist_1007c6c0.c
@@ -2415,7 +2415,7 @@ entry	state	tier	needs	file
 1008a0d0	true64	fail	-	free/call_frame_rate_set_divisor_stub_1008a0d0.c
 1008a160	true64	gold	-	XiAtelBuff/XiAtelBuff_XiAtelBuff_set_default_motion_names_1008a160.c
 1008a790	true64	silver	-	free/XiEvent_CodeUpdateEntityData_inner_step_1008a790.c
-1008a7d0	true64	fail	-	free/ZoneSetUp_read_zone_file_1008a7d0.c
+1008a7d0	true64	timeout	-	free/ZoneSetUp_read_zone_file_1008a7d0.c
 1008a890	true64	fail	-	free/XiAtelBuff_empty_a_wrapper_1008a890.c
 1008a8d0	true64	gold	-	free/XiAtelBuff_empty_a_1008a8d0.c
 1008a8e0	true64	gold	-	free/GetMonsterName_1008a8e0.c
@@ -5158,7 +5158,7 @@ entry	state	tier	needs	file
 1014f950	true64	gold	-	free/menu_subwindo_OnDrawCalc_1014f950.c
 1014ff70	true64	gold	-	free/CTkSubWindow_GetChatMode_1014ff70.c
 10150060	true64	fail	-	free/CTkTarget_dtor_10150060.c
-101505a0	true64	error	-	free/CTkTarget_get_name_color_101505a0.c
+101505a0	true64	nocompile	-	free/CTkTarget_get_name_color_101505a0.c
 101509d0	true64	nocompile	-	free/CTkTarget_do_SetHelpString_a_101509d0.c
 10150b00	true64	fail	-	free/CTkTitle_dtor_10150b00.c
 10150b30	true64	nocompile	-	free/CTkTitle_OnDrawCalc_10150b30.c
@@ -5706,7 +5706,7 @@ entry	state	tier	needs	file
 101667b0	true64	fail	-	free/AbilitySortMenuSubB_deleting_dtor_101667b0.c
 101667e0	true64	fail	-	free/AbilitySortMenuSubA_deleting_dtor_101667e0.c
 10167330	true64	gold	-	free/TkInit_call_helper_helper_10167330.c
-10167340	true64	error	-	free/ZoneMapLoad_LoadSceneFileAndBind_10167340.c
+10167340	true64	nocompile	-	free/ZoneMapLoad_LoadSceneFileAndBind_10167340.c
 101673e0	true64	fail	-	free/DmsgText_call_helper_indirect_101673e0.c
 101673f0	true64	fail	-	free/DmsgText_call_helper_indirect_a_101673f0.c
 10167400	true64	fail	-	free/DmsgText_call_helper_indirect_b_10167400.c
@@ -6400,7 +6400,7 @@ entry	state	tier	needs	file
 101a6fb0	true64	error	-	free/EquipSetMenu_do_gcItemIndex_101a6fb0.c
 101a7010	true64	fail	-	free/CTkMenuPrimitive_OnZoneChange_101a7010.c
 101a7090	true64	fail	-	free/CTkMenuPrimitive_call_helper_indirect_101a7090.c
-101a7170	true64	error	-	menu_mcresmn/menu_mcresmn_fn_101a7170_101a7170.c
+101a7170	true64	nocompile	-	menu_mcresmn/menu_mcresmn_fn_101a7170_101a7170.c
 101a7280	true64	gold	-	free/MacroBookOptionsMenu_wraps_ClearWords_101a7280.c
 101a72b0	true64	fail	-	free/EquipSetMenuSubA_deleting_dtor_101a72b0.c
 101a73b0	true64	fail	-	free/EquipSetMenuSubA_OnDrawCalc_101a73b0.c
@@ -6661,7 +6661,7 @@ entry	state	tier	needs	file
 101ba2d0	true64	fail	-	free/TextInputFiles_ClearBufferA_101ba2d0.c
 101ba300	true64	fail	-	free/TextInputFiles_ClearBufferB_101ba300.c
 101ba330	true64	fail	-	free/FsTextInputSubA_wraps_ClearBufferA_101ba330.c
-101ba390	true64	error	-	free/sqPlayOnlineGetFileName_101ba390.c
+101ba390	true64	nocompile	-	free/sqPlayOnlineGetFileName_101ba390.c
 101ba460	true64	gold	-	free/sqPlayOnlineGetFileName_wrapper_101ba460.c
 101ba480	true64	nocompile	-	free/vulgar_word_dictionary_load_101ba480.c
 101ba520	true64	fail	-	free/sqPlayOnlineVulgarCharaEntryTest_wrapper_101ba520.c
@@ -7424,7 +7424,7 @@ entry	state	tier	needs	file
 101f6840	true64	gold	-	free/YkWndList_empty_101f6840.c
 101f6850	true64	fail	-	free/YkWndListItemSubA_deleting_dtor_101f6850.c
 101f6870	true64	fail	-	free/YkWndPartySolo1_dtor_101f6870.c
-101f6940	true64	error	-	free/YkWndList_OnActive_101f6940.c
+101f6940	true64	nocompile	-	free/YkWndList_OnActive_101f6940.c
 101f7170	true64	gold	-	free/YkWndList_get_global_indirect_101f7170.c
 101f7180	true64	gold	-	free/YkWndListItem_global_state_small_101f7180.c
 101f71a0	true64	gold	-	free/YkWindows_GetValueIfLoaded_101f71a0.c
@@ -9553,7 +9553,7 @@ entry	state	tier	needs	file
 1028ed00	true64	noisy	-	free/SqsnScene_SetItemByte18_1028ed00.c
 1028ed20	true64	fail	-	free/SqsnScene_AddCamera_1028ed20.c
 1028efd0	true64	fail	-	free/SqsnScene_LayerInit_1028efd0.c
-1028f0d0	true64	error	-	free/SqsnScene_do_sqshSpherigonConvert_1028f0d0.c
+1028f0d0	true64	nocompile	-	free/SqsnScene_do_sqshSpherigonConvert_1028f0d0.c
 1028f150	true64	fail	-	free/SqsnScene_AddShadow_1028f150.c
 1028f200	true64	fail	-	free/SqsnScene_bit_math_small_1028f200.c
 1028f220	true64	fail	-	free/SqsnScene_bit_math_small_a_1028f220.c

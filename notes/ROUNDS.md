@@ -1,32 +1,32 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-29T17:55:40. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-29T18:22:14. Do not edit.
 
 | | units |
 | :-- | --: |
 | gold, true 64-bit | 5312 |
-| waits for a function it calls | 2268 |
+| waits for a function it calls | 2267 |
 | fail for their own reason | 2130 |
 | changed since it was judged | 372 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 282 | 5 | 0 |
-| out-of-region-write.no-calls | 269 | 4 | 0 |
-| eax.ours-is-0.calls | 136 | 2 | 0 |
-| memory.calls | 120 | 2 | 0 |
-| eax.other-value.calls | 105 | 1 | 0 |
-| out-of-region-write.calls | 97 | 1 | 0 |
+| fault.ours-only.calls | 282 | 6 | 0 |
+| out-of-region-write.no-calls | 269 | 6 | 0 |
+| eax.ours-is-0.calls | 136 | 3 | 0 |
+| memory.calls | 120 | 3 | 0 |
+| eax.other-value.calls | 105 | 2 | 0 |
+| out-of-region-write.calls | 97 | 2 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out | 91 | 0 | 0 |
-| memory.no-calls | 89 | 1 | 0 |
+| memory.no-calls | 89 | 2 | 0 |
 | callee-saved-register.edi.ours-is-0.calls.signature-has-no-way-out | 81 | 0 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out.float | 63 | 0 | 0 |
 | no-clean-state.calls | 61 | 0 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out | 55 | 0 | 0 |
 | callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out | 55 | 0 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out | 53 | 0 | 0 |
-| edx.other-value.calls | 52 | 0 | 0 |
-| call-args.calls | 48 | 0 | 10 |
+| edx.other-value.calls | 52 | 1 | 0 |
+| call-args.calls | 48 | 1 | 10 |
 | memory.no-calls.float | 36 | 0 | 0 |
 | eax.original-is-0.calls | 34 | 0 | 0 |
 | fpu-control-word.calls.float | 29 | 0 | 0 |
@@ -89,4 +89,133 @@ The function has no parameter to hand the register back, or the test found no cl
 ## Groups the rules did not move
 
 These need a look by hand (`show`), or a change of the converter. Report them.
+
+### fault.ours-only.calls, 282 units
+
+for example 102d6280, 102d6250, 101fb770, 101c4c10, 101a7d00, 10201c50
+
+```
+RULE by basalt1:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not unit:
+        return None
+
+    lines = unit.splitlines()
+
+    body_start = None
+    for i, line in enumerate(lines):
+        if line.strip() == '{':
+            body_start = i + 1
+            break
+    if body_start is None:
+        return None
+
+    body_end = None
+    for i in range(len(lines) - 1, body_start - 1, -1):
+        if lines[i].strip() == '}':
+            body_end = i
+            break
+    if body_end is None:
+        return None
+
+    body = lines[body_start:body_end]
+    changed = False
+    new_body = []
+
+    for line in body:
+        stripped = line.strip()
+
+        if (
+            not stripped
+            or stripped.startswith('#')
+            or stripped.startswith('//')
+            or stripped.startswith('/*')
+            or stripped.startswith('*')
+        ):
+            new_body.append(line)
+            continue
+
+        old_line = line
+
+        # XI_CALL_AT(0, target, ...) -> XI_CALL(target, ...)
+        line = re.sub(
+            r'\bXI_CALL_AT\s*\(\s*0[uU]?\s*,\s*',
+            'XI_CALL(',
+            line
+        )
+
+        # Remove a leading XI_AT(...) stack adjustment before a call.
+        #
+        # Forms seen:
+        #   XI_AT(-8) func(...)
+        #   XI_AT(0) func(...)
+        #
+        # The reference shows the call itself, not a stack-pointer adjustment
+        # expression, so the adjustment is the generator artifact.
+        line = re.sub(
+            r'\bXI_AT\s*\(\s*[-
+```
+
+### out-of-region-write.no-calls, 269 units
+
+for example 10016560, 10063c50, 100552f0, 100afc70, 10178d70, 10258a10
+
+```
+RULE by basalt1:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not unit or not ref:
+        return None
+
+    # Work only inside the function body.
+    body_start = unit.find('{')
+    if body_start < 0:
+        return None
+
+    depth = 0
+    body_end = -1
+    for i in range(body_start, len(unit)):
+        if unit[i] == '{':
+            depth += 1
+        elif unit[i] == '}':
+            depth -= 1
+            if depth == 0:
+                body_end = i
+                break
+
+    if body_end < 0:
+        return None
+
+    head = unit[:body_start + 1]
+    body = unit[body_start + 1:body_end]
+    tail = unit[body_end:]
+
+    # Extract reference stores:
+    #   wr8((uint32_t)(base + 0x24), value);
+    #   wr32((uint32_t)(base + 0x20), value);
+    #   wr16(...);
+    # The base expression is the guest base address expression.
+    ref_store_re = re.compile(
+        r'\bwr(?P<size>8|16|32|64)\s*\(\s*'
+        r'(?:\(uint32_t\)\s*)?'
+        r'(?P<base>\([^;]*?\)|[A-Za-z_]\w*)'
+        r'(?:\s*\+\s*(?P<off>0[xX][0-9a-fA-F]+|\d+))?'
+        r'\s*,\s*(?P<val>[^;]+?)\s*\)\s*;'
+    )
+
+    ref_stores = []
+    for m in ref_store_re.finditer(ref):
+        size = int(m.group('size'))
+        base = m.group('base').strip()
+        off = m.group('off')
+        val = m.group('val').strip()
+
+        # Ignore reference stores whose base is not a simple lifted parameter.
+        # These repairs are for the common single-base field-store pattern.
+        if not re.fullmatch(r'param_\d+', base):
+     
+```
 
