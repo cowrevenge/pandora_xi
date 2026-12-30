@@ -27910,7 +27910,6 @@ parameter,10321437 CallCatchBlock,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,10321437 CallCatchBlock,in_edi,uintptr_t,1,passed on or copied as one
 parameter,10321437 CallCatchBlock,in_edx,uintptr_t,1,passed on or copied as one
 parameter,103214fe CallCatchBlock_fragment_b,in_ebp,uintptr_t,1,passed on or copied as one
-parameter,103214fe CallCatchBlock_fragment_b,in_edi,uintptr_t,1,passed on or copied as one
 parameter,103214fe CallCatchBlock_fragment_b,in_edx,uintptr_t,1,passed on or copied as one
 parameter,10321504 CallCatchBlock_restore_state,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,10321504 CallCatchBlock_restore_state,in_edi,uintptr_t,1,passed on or copied as one

@@ -1,45 +1,45 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-30T15:06:40. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-30T16:31:57. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 6844 |
-| fail for their own reason | 3343 |
-| waits for a function it calls | 279 |
+| gold, true 64-bit | 6848 |
+| fail for their own reason | 3349 |
+| waits for a function it calls | 278 |
 | changed since it was judged | 88 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 741 | 12 | 0 |
+| fault.ours-only.calls | 738 | 12 | 0 |
 | memory.calls | 296 | 6 | 2 |
 | out-of-region-write.no-calls | 291 | 6 | 0 |
 | eax.ours-is-0.calls | 250 | 6 | 0 |
-| call-args.calls | 232 | 6 | 14 |
-| out-of-region-write.calls | 158 | 5 | 0 |
-| eax.other-value.calls | 136 | 4 | 1 |
-| no-clean-state.calls | 98 | 0 | 0 |
-| memory.no-calls | 92 | 3 | 0 |
+| call-args.calls | 230 | 6 | 14 |
+| out-of-region-write.calls | 159 | 6 | 0 |
+| eax.other-value.calls | 136 | 6 | 1 |
+| no-clean-state.calls | 109 | 0 | 0 |
+| memory.no-calls | 92 | 5 | 0 |
 | edx.other-value.calls.signature-has-no-way-out | 86 | 0 | 0 |
-| edx.other-value.calls | 78 | 2 | 0 |
-| fault.ours-only.calls.float | 72 | 2 | 0 |
+| edx.other-value.calls | 79 | 4 | 0 |
+| fault.ours-only.calls.float | 72 | 4 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out.float | 71 | 0 | 0 |
-| eax.ours-is-0.calls.signature-has-no-way-out | 61 | 0 | 0 |
-| fpu-control-word.calls.float | 60 | 2 | 0 |
+| eax.ours-is-0.calls.signature-has-no-way-out | 64 | 0 | 0 |
+| fpu-control-word.calls.float | 60 | 3 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out | 59 | 0 | 0 |
-| eax.original-is-0.calls | 42 | 1 | 0 |
-| memory.no-calls.float | 39 | 1 | 0 |
-| call-count.calls | 36 | 1 | 0 |
+| eax.original-is-0.calls | 41 | 2 | 0 |
+| memory.no-calls.float | 39 | 2 | 0 |
 | edx.original-is-0.calls | 35 | 1 | 0 |
+| call-count.calls | 35 | 1 | 0 |
 | direction-flag.calls | 30 | 1 | 0 |
 | eax.other-value.no-calls | 29 | 1 | 0 |
 | eax.other-value.calls.float | 28 | 1 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out.float | 27 | 0 | 0 |
-| memory.calls.float | 27 | 0 | 0 |
-| eax.ours-is-0.calls.float | 23 | 0 | 0 |
+| memory.calls.float | 27 | 1 | 0 |
+| eax.ours-is-0.calls.float | 23 | 1 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 23 | 0 | 0 |
-| esp.calls | 22 | 0 | 0 |
-| out-of-region-write.no-calls.float | 20 | 0 | 0 |
+| esp.calls | 21 | 1 | 0 |
+| out-of-region-write.no-calls.float | 20 | 1 | 0 |
 | eax.ours-is-0.no-calls | 18 | 0 | 0 |
 | callee-saved-register.esi.other-value.calls.signature-has-no-way-out | 17 | 0 | 0 |
 | call-args.calls.float | 15 | 0 | 0 |
@@ -58,10 +58,10 @@ Rules that made gold: 11, in notes/rules. Every try: notes/rules.tsv.
 
 The function has no parameter to hand the register back, or the test found no clean input. The converter has to change. Report the numbers, do not work on them.
 
-- no-clean-state.calls: 98 units, for example 1019c580, 100f1890, 100f1870, 100f18d0
+- no-clean-state.calls: 109 units, for example 1019c5b0, 10216460, 10216470, 1019c580
 - edx.other-value.calls.signature-has-no-way-out: 86 units, for example 10028700, 10205640, 10136f90, 101398c0
 - eax.ours-is-0.no-calls.signature-has-no-way-out.float: 71 units, for example 102744e0, 1024b980, 1028f480, 1028f220
-- eax.ours-is-0.calls.signature-has-no-way-out: 61 units, for example 10227e90, 103100bd, 10310ee0, 10310f38
+- eax.ours-is-0.calls.signature-has-no-way-out: 64 units, for example 10227e90, 103100bd, 10310ee0, 10310f38
 - eax.ours-is-0.no-calls.signature-has-no-way-out: 59 units, for example 1022b280, 10087aa0, 1031e120, 1031e12c
 - eax.ours-is-0.calls.signature-has-no-way-out.float: 27 units, for example 102d6230, 1025ca00, 1006ac40, 10274dc0
 - callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float: 23 units, for example 102e5b83, 102e601c, 102e60b2, 1018b960
@@ -70,22 +70,22 @@ The function has no parameter to hand the register back, or the test found no cl
 - edx.original-is-0.calls.signature-has-no-way-out: 12 units, for example 10166300, 101646a0, 101d1ac0, 10197f90
 - edx.other-value.calls.signature-has-no-way-out.float: 6 units, for example 101ae7d0, 10275040, 10274630, 10292fa0
 - callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out: 4 units, for example 10136950, 10136ec0, 101f6870, 102efcb9
-- eax.other-value.calls.signature-has-no-way-out: 4 units, for example 10257bc0, 1018ada0, 10186d00, 10186db0
 - no-clean-state.calls.float: 4 units, for example 100612b0, 10044590, 100631b0, 10244990
+- eax.other-value.calls.signature-has-no-way-out: 3 units, for example 1018ada0, 10186d00, 10186db0
 - eax.original-is-0.calls.signature-has-no-way-out: 2 units, for example 100d1c30, 100a0080
-- callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out: 2 units, for example 101117c0, 1010b130
 - edx.original-is-0.calls.signature-has-no-way-out.float: 2 units, for example 101d0780, 1007b9d0
 - callee-saved-register.edi.ours-is-0.calls.signature-has-no-way-out.float: 1 units, for example 102e5fdf
 - edx.ours-is-0.calls.signature-has-no-way-out.float: 1 units, for example 10226520
 - callee-saved-register.esi.original-is-0.calls.signature-has-no-way-out: 1 units, for example 10258790
 - callee-saved-register.ebx.other-value.calls.signature-has-no-way-out.float: 1 units, for example 101cd290
+- callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out: 1 units, for example 101117c0
 - callee-saved-register.edi.other-value.calls.signature-has-no-way-out: 1 units, for example 10285f40
 
 ## Groups the rules did not move
 
 These need a look by hand (`show`), or a change of the converter. Report them.
 
-### fault.ours-only.calls, 741 units
+### fault.ours-only.calls, 738 units
 
 for example 102d6280, 102d6250, 101fb770, 101c4c10, 101a7d00, 10201c50
 
@@ -278,5 +278,121 @@ def fix(unit, ref, shim, ev):
                 d += 1
             elif s[i] == '(':
  
+```
+
+### out-of-region-write.calls, 159 units
+
+for example 1020a730, 1030ffd6, 10026970, 1001e3b0, 1001e760, 1001ec90
+
+```
+RULE by basalt2:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not unit or not ref:
+        return None
+
+    # Find the function body
+    m = re.search(r'^\s*(?:void|uint32_t|int|long|uintptr_t)\s+\w+\s*\([^;{]*\)\s*\{', unit, re.M)
+    if not m:
+        return None
+
+    start = m.end()
+    depth = 1
+    i = start
+    while i < len(unit) and depth:
+        c = unit[i]
+        if c == '{':
+            depth += 1
+        elif c == '}':
+            depth -= 1
+        i += 1
+
+    if depth != 0:
+        return None
+
+    end = i - 1
+    body = unit[start:end]
+    new_body = body
+
+    # Find bridge calls in the reference
+    bridge_calls = re.findall(r'cow_bridge_\w+\(g,\s*COW_IMG\([^)]+\),\s*\d+u,\s*\(const CowU32\[\]\)\{\s*[^}]*\},\s*([^)]+)\);', ref)
+    
+    if not bridge_calls:
+        return None
+
+    # Extract arguments from the first bridge call
+    args_str = bridge_calls[0]
+    args = [arg.strip() for arg in args_str.split(',')]
+    
+    # Filter out 'g' and 'COW_IMG' and '0u' and array initializers
+    # The actual arguments start after the array initializer
+    # We need to find the arguments that are passed to the function
+    # In the reference, these are typically param_1, g->edx, g->eax, etc.
+    
+    # Find the function call in the unit
+    call_match = re.search(r'\(\s*(\w+)\s*\(([^)]+)\)\s*,\s*0u\s*\)', new_body)
+    if not call_match:
+        return None
+    
+    func_name = call_match.group(1)
+    current_args = call_match.group(2)
+    
+    # Parse current arg
+```
+
+### fpu-control-word.calls.float, 60 units
+
+for example 10181a80, 10291a40, 10069f90, 10317f69, 10055a60, 1018b8b0
+
+```
+RULE by basalt1:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not isinstance(unit, str) or not unit.strip():
+        return None
+
+    why = ""
+    if isinstance(ev, dict):
+        why = str(ev.get("why", "") or ev.get("reason", "") or "").lower()
+
+    # This rule is for the FPU-control-word family.  If the failure reason is
+    # not present, still allow the purely textual shape, but require the
+    # generated FPU-state argument pattern.
+    if "fpu" not in why and "control" not in why and "fcw" not in why:
+        if not re.search(r"\b(?:pnx_callee_)?st\b\s*,\s*(?:&\s*)?\b(?:pnx_callee_)?top\b\s*,\s*0[uUlL]*\b", unit):
+            return None
+
+    # The generated bad shape is the FPU state pair followed by the control
+    # word argument.  The control word is the literal zero immediately after
+    # the top-of-stack argument:
+    #
+    #   pnx_st, pnx_top, 0u
+    #   &pnx_st, &pnx_top, 0u
+    #   pnx_callee_st, pnx_callee_top, 0u
+    #   &pnx_callee_st, &pnx_callee_top, 0u
+    #
+    # Replace it with pnx_fcw.  If pnx_fcw is not already declared, declare it
+    # inside the function body from the global xi_fcw.
+    pat = re.compile(
+        r"""
+        (
+            (?:&\s*)?\b(?:pnx_callee_)?st\b
+            \s*,\s*
+            (?:&\s*)?\b(?:pnx_callee_)?top\b
+            \s*,\s*
+        )
+        0[uUlL]*\b
+        """,
+        re.VERBOSE
+    )
+
+    if not pat.search(unit):
+        return None
+
+    lines = unit.split("\n")
+
+    # Locate function bodies by brace balance
 ```
 

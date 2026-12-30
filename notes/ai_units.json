@@ -7035,6 +7035,20 @@
   "ts": "2026-12-26T14:13:40",
   "was": "eax"
  },
+ "1021c160": {
+  "attempt": 1,
+  "file": "src/native/KmItem/KmItem_KmItem_check_zone_flag_1021c160.c",
+  "hsha": "c23756a63ec31b50f16d3335f4c608a8bfda268a",
+  "inc": {
+   "KmItem_fn_100fc160_100fc160.h": "bde4f615892ee3810bb77df0c4ea0f4f6a47457f",
+   "KmItem_fn_1021c1b0_1021c1b0.h": "e785384178b71308ddaeecb78f32f199d59dedf2",
+   "gcZoneFlgOrSet_100fc180.h": "bcd973fd98fab5c966f3f36f5ee5dd7d1ec7778c"
+  },
+  "model": "rule:eax_original_is_0_calls_a0a772",
+  "sha": "637ceb187cf7dffe6ebe98fbb5a6563722ee96b5",
+  "ts": "2026-12-30T15:57:09",
+  "was": "eax"
+ },
  "1021c680": {
   "attempt": 2,
   "file": "src/native/free/FaqHelp_RemoveByKey_1021c680.c",
@@ -8605,6 +8619,18 @@
   "sha": "f014231c58430bec1607c65778a0498c2c315b91",
   "ts": "2026-12-28T19:47:59",
   "was": "eax"
+ },
+ "103214fe": {
+  "attempt": 1,
+  "file": "src/native/free/CallCatchBlock_fragment_b_103214fe.c",
+  "hsha": "319520d727e94653f90016f85a03bb11742ab231",
+  "inc": {
+   "CallCatchBlock_restore_state_10321504.h": "42354ec68b4b8dcd372fee323135cc5ee4ab746f"
+  },
+  "model": "flash",
+  "sha": "fa65572c0c7405da85c137d623cab3b103ff60f1",
+  "ts": "2026-12-30T16:07:19",
+  "was": "fault"
  },
  "10324cbe": {
   "attempt": 2,
