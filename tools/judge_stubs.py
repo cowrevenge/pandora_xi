@@ -97,6 +97,7 @@ STUB_FORCE = (os.environ.get('PNX_STUB_FORCE') or '1').strip().lower() in ('1', 
 # byte for byte. Every other unit is judged on its own code: each call it makes is answered by the original, also
 # where the text scan above refuses. judge_native sets this per caller, before it asks for the stubs.
 MODERN = False
+WHO = False                 # by_source and the answers it unlocked: for callers that were not gold when it came
 _OLD_TEST = {'at': None, 'set': None}
 
 
@@ -112,6 +113,23 @@ def modern(entry):
     except (OSError, ValueError):
         return False
     return entry not in _OLD_TEST['set']
+
+
+_FAIR_TEST = {'at': None, 'set': None}
+
+
+def who(entry):
+    """True when this caller gets the by_source answers. No list on disk = nobody does."""
+    p = os.path.join(ROOT, 'notes', 'stub_fair.json')
+    try:
+        at = os.path.getmtime(p)
+        if _FAIR_TEST['at'] != at:
+            with open(p, encoding='utf-8') as fh:
+                _FAIR_TEST['set'] = set(json.load(fh))
+            _FAIR_TEST['at'] = at
+    except (OSError, ValueError):
+        return False
+    return modern(entry) and entry not in _FAIR_TEST['set']
 
 
 def frame_depth(caller_text):
@@ -301,6 +319,121 @@ def cleanup_bytes(entry):
         return None
 
 
+# WHO: a parameter means what the callee's own shim says it means, not what it is called. The vocabulary below
+# knows arg4, in_ecx, out_edx. A callee whose parameter is called `size` was refused, and every caller of it ran our
+# own unproven body of that callee instead. operator new, atexit and the zone queue alone cost 280 callers that way.
+_POPS = {'at': None}
+
+
+def callee_pops(entry):
+    """`ret N` of the original, read from the game file once (notes/callee_pops.json), or None."""
+    if _POPS['at'] is None:
+        try:
+            with open(os.path.join(ROOT, 'notes', 'callee_pops.json'), encoding='utf-8') as fh:
+                _POPS['at'] = json.load(fh)
+        except (OSError, ValueError):
+            _POPS['at'] = {}
+    return _POPS['at'].get(entry)
+
+
+def _known_name(pname):
+    return bool(re.fullmatch(r'self|this|(?:arg|param)_?\d+|arg_0x[0-9a-fA-F]+|(?:in|machine)_(?:%s)|out_(?:%s)|pnx_\w+'
+                             % ('|'.join(GPR), '|'.join(GPR)), pname)) \
+        or bool(STUB_STATE_IN226 and _STATE_RE.match(pname) and _STATE_RE.match(pname).group(1) in guest_scalar_fields())
+
+
+def _source_of(expr, text, deep=0):
+    """('word', offset) | ('reg', name) | None: where the callee's shim takes this value from."""
+    e = re.sub(r'\(\s*(?:const\s+)?(?:CowU32|uintptr_t|unsigned(?:\s+(?:char|short|int|long))?|int|void\s*\*+|u?int(?:8|16|32)_t'
+               r'(?:\s*\*+)?)\s*\)', '', expr).strip()
+    while e.startswith('(') and e.endswith(')') and e.count('(') == e.count(')') and _split_args(e[1:-1]) == [e[1:-1]] \
+            and e[1:-1].count('(') == e[1:-1].count(')') and not re.match(r'\([^()]*\)[^)]', e):
+        e = e[1:-1].strip()
+    m = re.fullmatch(r'g->(%s)' % '|'.join(GPR), e)
+    if m:
+        return ('reg', m.group(1))
+    m = re.fullmatch(r'\w*?rds?(?:8|16|32)\(\s*\(?\s*(?:sp0|g->esp|pnx_sp0)((?:\s*\+\s*(?:0x[0-9a-fA-F]+|\d+)u?)+)\s*\)?\s*\)', e)
+    if m:
+        return ('word', sum(int(x, 0) for x in re.findall(r'0x[0-9a-fA-F]+|\d+', m.group(1))))
+    if re.fullmatch(r'[A-Za-z_]\w*', e) and deep < 4:
+        d = re.findall(r'(?<![\w.>])%s\s*=(?!=)\s*([^;]+);' % re.escape(e), text)
+        if len(d) == 1:
+            return _source_of(d[0], text, deep + 1)
+    return None
+
+
+def by_source(entry, name, params):
+    """The same parameters under names the vocabulary knows, or None. Only a source the text states outright counts."""
+    txt = ''
+    try:
+        with open(os.path.join(JUDGE_SRC, 'cow_%s.c' % entry), encoding='utf-8', errors='replace') as fh:
+            txt = re.sub(r'/\*.*?\*/', '', fh.read(), flags=re.S)
+    except OSError:
+        pass
+    lift = re.sub(r'/\*.*?\*/', '', lifted_text(entry) or '', flags=re.S)
+    out, used = [], set()
+    # the shim's own call to the unit: argument k is parameter k
+    own = None
+    m = re.search(r'(?<![\w.])%s\s*\(' % re.escape(name), txt)
+    if m:
+        d, i = 0, m.end() - 1
+        for j in range(i, len(txt)):
+            d += (txt[j] == '(') - (txt[j] == ')')
+            if d == 0:
+                own = [a.strip() for a in _split_args(txt[i + 1:j])]
+                break
+        if own is not None and len(own) != len(params):
+            own = None
+    for k, (ctype, pname) in enumerate(params):
+        if _known_name(pname):
+            new = pname
+        else:
+            new = None
+            for body in (txt, lift):
+                if not body or new:
+                    continue
+                ad = body[body.find('void cow_adapter_'):] if 'void cow_adapter_' in body else ''
+                exprs = [pname] + ([own[k]] if own and body is txt else [])
+                # a parameter of the vendor's own function: what the adapter hands it
+                sig = re.search(r'\b(cow_\w*%s)\s*\(\s*Guest\s*\*\s*g\s*,([^)]*)\)\s*\{' % entry, body)
+                if sig:
+                    names = [(re.findall(r'\w+', q) or [''])[-1] for q in sig.group(2).split(',')]
+                    call = re.search(r'\b%s\s*\(\s*g\s*,' % sig.group(1), ad)
+                    if call:
+                        d, i = 0, ad.index('(', call.start())
+                        for j in range(i, len(ad)):
+                            d += (ad[j] == '(') - (ad[j] == ')')
+                            if d == 0:
+                                hand = [a.strip() for a in _split_args(ad[i + 1:j])][1:]
+                                break
+                        if len(hand) == len(names):
+                            for q in list(exprs):
+                                if q in names:
+                                    exprs.insert(0, hand[names.index(q)])
+                for q in exprs:
+                    if ctype.endswith('*') and re.fullmatch(r'&\s*out_(%s)_v' % '|'.join(GPR), q):
+                        new = 'out_' + re.fullmatch(r'&\s*out_(\w+)_v', q).group(1)
+                        break
+                    where = _source_of(q, ad if q != pname else body)
+                    if where:
+                        new = 'arg_0x%x' % where[1] if where[0] == 'word' else 'in_' + where[1]
+                        break
+            if new is None:
+                return None
+        _w = re.fullmatch(r'(?:arg|param)_?(\d+)|arg_0x([0-9a-fA-F]+)', new)
+        if _w:
+            _off = 4 * int(_w.group(1)) if _w.group(1) else int(_w.group(2), 16)
+            if _off == 0:
+                new = 'pnx_same_ra'                # the return address: the helper plants its own
+            elif _off % 4 == 0:
+                new = 'arg_0x%x' % _off
+        while new in used:                         # the same register or word handed twice: the first one counts
+            new = 'pnx_same_' + new
+        used.add(new)
+        out.append((ctype, new))
+    return out
+
+
 def _is_int_type(ctype):
     c = ctype.replace('const', '').strip()
     if 'float' in c or 'double' in c or '__int64' in c or re.search(r'\b\d{2}\b', c):
@@ -330,7 +463,7 @@ def classify(params):
             n = int(m.group(1))
             if n < 1:
                 return None, '%s below arg1' % pname
-            if not _is_int_type(ctype):
+            if not _is_int_type(ctype) and not (WHO and ctype.replace('const', '').strip() == 'float'):
                 return None, 'stack word %s is %s' % (pname, ctype)
             words.append((4 * n, pname))
             continue
@@ -339,7 +472,7 @@ def classify(params):
             off = int(m.group(1), 16)
             if off < 4 or off % 4:
                 return None, 'arg_0x%x is not a word above the return address' % off
-            if not _is_int_type(ctype):
+            if not _is_int_type(ctype) and not (WHO and ctype.replace('const', '').strip() == 'float'):
                 return None, 'stack word %s is %s' % (pname, ctype)
             words.append((off, pname))
             continue
@@ -361,6 +494,10 @@ def classify(params):
                 return None, 'out_%s is not a pointer (%s)' % (m.group(1), ctype)
             reg_out.append((m.group(1), pname))
             continue
+        mo = re.fullmatch(r'out_(\w+)', pname)
+        if WHO and mo and pointer and mo.group(1) in guest_scalar_fields():
+            reg_out.append((mo.group(1), pname))
+            continue
         ms = _STATE_RE.match(pname)
         if STUB_STATE_IN226 and ms and ms.group(1) in guest_scalar_fields():
             # PASS 226: the caller's own shim says `const uint32_t in_df = g->df;`, so this parameter IS a value the
@@ -371,6 +508,8 @@ def classify(params):
                 continue                          # one assignment per field; first claimant wins (pass 221's rule)
             state_in.append((ms.group(1), pname))
             continue
+        if pname.startswith('pnx_same_'):
+            continue                              # by_source: a second name for a value already taken
         if pname == 'pnx_entry':
             # NOT guest state: our own harness parameter, which the station adds so a block-entry unit knows the
             # entry it models. The ORIGINAL at that address never takes it, so the stub drops it - that is the
@@ -531,7 +670,7 @@ def stub_for(entry, want_name=None, force=False):
     if want_name is not None and want_name != name:
         return None, 'name disagreement (%s vs %s)' % (name, want_name)
     ret = info.get('ret')
-    if ret not in RET_OK and not (STUB_RET233 and (ret in RET_STRICT_OK233 or ret in RET_FLOAT_OK233)):
+    if ret not in RET_OK and not (WHO and ret == 'u64') and not (STUB_RET233 and (ret in RET_STRICT_OK233 or ret in RET_FLOAT_OK233)):
         return None, 'return kind %s' % ret
     idx = native_index().get(entry) or {}
     params = prototype(idx.get('h'))
@@ -540,6 +679,13 @@ def stub_for(entry, want_name=None, force=False):
     if (not STUB_RET233) and ret not in RET_OK:
         return None, 'return kind %s' % ret
     cls, why = classify(params)
+    if (cls is None or 'x' in ''.join(n for (_c, n) in params if n == 'arg_0x0')) and WHO:
+        _p2 = by_source(entry, name, params)
+        if _p2:
+            cls, _w2 = classify(_p2)
+            if cls is None:
+                return None, _w2
+            params = _p2
     if cls is None:
         return None, why
     _v233 = x87_view(params) if STUB_X87VIEW232 else (None, None, None)
@@ -591,6 +737,8 @@ def stub_for(entry, want_name=None, force=False):
     for (_fld, _pn) in (state_in or []):
         supplied.add(_fld)
     cleanup = cleanup_bytes(entry)
+    if cleanup is None and WHO:
+        cleanup = callee_pops(entry)
     if cleanup is None:
         return None, 'no rt_return cleanup in the shim'
     if cleanup % 4:
@@ -609,7 +757,7 @@ def stub_for(entry, want_name=None, force=False):
     # the callee reads ecx: from `self` for a thiscall, from g->ecx otherwise (which we set above)
     lines = []
     prot = ', '.join('%s %s' % (c, n) for (c, n) in params) or 'void'
-    retctype = 'uint32_t' if ret != 'void' else 'void'
+    retctype = 'unsigned __int64' if ret == 'u64' else 'uint32_t' if ret != 'void' else 'void'
     typed_ret = return_type(idx.get('h')) if ret != 'void' else None
     _decl = declared_return(idx.get('h')) if MODERN else None
     if _decl and _decl != (typed_ret or retctype):
@@ -646,7 +794,10 @@ def stub_for(entry, want_name=None, force=False):
                 lines.append('    g->ecx = %s ? (uint32_t)%s : pnx_ref_ecx;' % (_live, '*' + _p if _p else '0u'))
             elif _p and _r in ('eax', 'edx'):
                 lines.append('    if %s g->%s = (uint32_t)*%s;' % (_live, _r, _p))
-    for (regname, pname) in (list(reg_in) + list(extra_reg_in) + list(state_in or [])):
+    # df and fs_base are never passed for real: a 64-bit caller hands 0, and the shared guest already holds the right
+    # ones. fs_base = 0 made every callee with a try block (free, each destructor) read fs:[0] at address 0 and die
+    _st_in = [x for x in (state_in or []) if not (WHO and x[0] in ('df', 'fs_base'))]
+    for (regname, pname) in (list(reg_in) + list(extra_reg_in) + _st_in):
         lines.append('    g->%s = (uint32_t)%s;' % (regname, pname))
     if _xst and _xtop:
         # seed the one shared FPU stack from the caller's own view before the original runs
@@ -656,7 +807,8 @@ def stub_for(entry, want_name=None, force=False):
             lines.append('    g->fcw = (uint16_t)%s;' % _xfcw)
     elif _xfcw:
         lines.append('    g->fcw = (uint16_t)%s;' % _xfcw)
-    args = ', '.join('(uint32_t)%s' % n for (_o, n) in words)
+    _flt = set(n for (c, n) in params if c.replace('const', '').strip() == 'float')
+    args = ', '.join(('*(uint32_t *)&%s' if n in _flt else '(uint32_t)%s') % n for (_o, n) in words)
     if helper in ('cow_thiscall', 'cow_thiscall_cdecl'):
         head = 'g, COW_IMG(0%su), (uint32_t)(uintptr_t)%s, %u%s' % (
             'x' + entry, self_name, len(words), (', ' + args) if args else '')
@@ -685,7 +837,10 @@ def stub_for(entry, want_name=None, force=False):
         lines.append('    return (%s)g->eax;' % typed_ret)
     elif typed_ret:
         lines.append('    return (%s)pnx_ref_r;' % typed_ret)
-    elif ret == 'u32':
+    elif ret == 'u64':
+        lines.append('    return ((unsigned __int64)g->edx << 32) | pnx_ref_r;')
+    elif ret == 'u32' or (WHO and ret not in ('u8', 'u16')):
+        # `strict`, `f32`, `f64` fell through to the last line, which cut every such answer to its low 16 bits
         lines.append('    return pnx_ref_r;')
     else:
         lines.append('    return (%s)pnx_ref_r;' % ('uint8_t' if ret == 'u8' else 'uint16_t'))

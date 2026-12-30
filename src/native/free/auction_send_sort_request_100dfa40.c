@@ -57,7 +57,8 @@ uint32_t auction_send_sort_request(void *self, uintptr_t arg1, uintptr_t in_eax,
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     ((struct o_100dfa40_v9 *)esi)->f_5 = (uint8_t)((uint8_t)arg1);
-    t7 = ((XI_AT(-20) RecvClose(esi, 0u, out_ecx, out_edx)), 0u);
+    t7 = (uintptr_t)(*out_eax);
+    XI_AT(-20) RecvClose(esi, 0u, out_ecx, out_edx);
     return (t7 & 0xffffff00u) | 1u;
 L_100dfa79:;
     return (uint32_t)eax & 0xffffff00u;

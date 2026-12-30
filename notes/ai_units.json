@@ -576,6 +576,18 @@
   "ts": "2026-12-26T13:59:40",
   "was": "edx"
  },
+ "1003fb70": {
+  "attempt": 1,
+  "file": "src/native/YmAnmElem/YmAnmElem_fn_1003fb70_1003fb70.c",
+  "hsha": "c620b1f3b907c685c3e282e20532011e71d0efa8",
+  "inc": {
+   "CMoElem_Constructor_10044890.h": "5d84fda71cfe2212e34dacf0c591a36c4971ebc6"
+  },
+  "model": "flash",
+  "sha": "483f6f743bcb6bb4dd14f972d1431c4f590b79bd",
+  "ts": "2026-12-30T18:18:02",
+  "was": "out-of-region write"
+ },
  "100425f0": {
   "attempt": 1,
   "file": "src/native/free/CMoOtTask_dtor_100425f0.c",
@@ -1720,6 +1732,20 @@
   "sha": "fd6a5fa8b589ebf3993d12e4381a2852b4f41e5e",
   "ts": "2026-12-26T15:19:34",
   "was": "memory"
+ },
+ "100dfa40": {
+  "attempt": 2,
+  "file": "src/native/free/auction_send_sort_request_100dfa40.c",
+  "hsha": "cdee1d6ee17b353f4370952382cc4b2e3fb36250",
+  "inc": {
+   "RecvClose_100df930.h": "6934d8b559947240b59c02db735a4c2ed638a84d",
+   "auction_send_and_close_shared_step_100dfa80.h": "347fed722ea663addf7dc59a9ac44fc722e3657f",
+   "send_0x04E_auc_100df8e0.h": "4d7b729411efa96f34e77bea07de22be754a1500"
+  },
+  "model": "flash",
+  "sha": "e3188e09613c0be738c83e76adc816dc333ae539",
+  "ts": "2026-12-30T18:18:03",
+  "was": "eax"
  },
  "100e4fa0": {
   "attempt": 1,

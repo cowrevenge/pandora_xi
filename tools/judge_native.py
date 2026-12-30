@@ -265,6 +265,131 @@ def _unit_paths_235():
     return out
 
 
+# UNREAD: which functions leave eax or edx behind for nobody. The vendor's contract table is built from direct
+# callers only; a function reached through a vtable or a pointer has none, so it was compared in full, `strict`, and
+# a unit failed over a register that no instruction of the game reads after the call. notes/reg_unread.json answers
+# it from the game file itself: every call site, direct and indirect, followed to the next read or write of the
+# register (made once, offline, from the unpacked image). Edx: not one indirect call site in the game reads it.
+_UNREAD = {'at': None, 'map': {}}
+
+
+def new_test(entry):
+    """True for a true 64-bit unit that was not gold when WHO, UNREAD and WILD came. Gold and boxed keep their test."""
+    if not STUBS.who(entry):
+        return False
+    try:
+        for p in native_files_for(entry):
+            if p.endswith('.c'):
+                with open(p, encoding='utf-8', errors='replace') as fh:
+                    if '#define XI_TYPED' in fh.read():
+                        return True
+    except Exception:                                          # noqa: BLE001 - no file, no new test
+        pass
+    return False
+
+
+def unread(entry):
+    """(eax bits nobody reads, 1 if nobody reads edx) for this entry, or None."""
+    q = os.path.join(ROOT, 'notes', 'reg_unread.json')
+    try:
+        at = os.path.getmtime(q)
+        if _UNREAD['at'] != at:
+            with open(q, encoding='utf-8') as fh:
+                _UNREAD['map'] = json.load(fh)
+            _UNREAD['at'] = at
+    except (OSError, ValueError):
+        return None
+    v = _UNREAD['map'].get(entry)
+    return (0xFFFFFFFF if v[0] else 0, 1 if v[1] else 0) if v else None
+
+
+# WILD: the fuzzed states hand a unit pointers to nowhere. In the 32-bit harness a guest address IS a host address,
+# so a stray 0x08080824 can land in the test program's own memory: the original's store goes through and is written
+# down, our unit's plain C store goes through and is not, and 487 units were booked `out-of-region write` with every
+# block reached and no difference anywhere (deadc0de/00000000, A:0 B:0). There is no such page in the game: the
+# original would crash there. The harness copy built here says so for the original's side; the state then proves
+# nothing, like every other crash of the original. The vendor's file is read, never written.
+def harness_source():
+    """The vendor's cowdiff.c with that one rule, as a path; '' when the text is not the one we know."""
+    src = os.path.join(VENDOR_WORKING, 'tools', 'cow', 'cowdiff.c')
+    try:
+        with open(src, encoding='utf-8') as fh:
+            t = fh.read()
+    except OSError:
+        return ''
+    rd = 'void cow_mem_read(uint32_t a)\n{\n'
+    wr = 'void cow_mem_write(uint32_t a, unsigned n, uint32_t v)\n{\n'
+    if t.count(rd) != 1 or t.count(wr) != 1:
+        return ''
+    fn = ('/* judge copy (tools/judge_native.py, WILD): no page of the game there, so the original crashes there */\n'
+          'static int g_in_side;\n'
+          'static void pnx_wild(uint32_t a)\n{\n    if (g_in_side && !g_logging_b && !gwin_is_committed(a))\n    {\n'
+          '        g_last_acc[0] = a;\n        if (g_rec_reads && !g_bad_set)\n        {\n            g_bad = a;\n'
+          '            g_bad_set = 1;\n        }\n        RaiseException(COW_EX_ACCESS_VIOLATION, 0, 0, NULL);\n    }\n}\n\n')
+    t = t.replace(wr, fn + wr + '    pnx_wild(a);\n').replace(rd, rd + '    pnx_wild(a);\n')
+    # the one stretch of game memory the harness does not track is its own guest stack. The original's stores there
+    # are written down, ours are not: what our side left at those same words is read back and compared instead.
+    ov = 'static void oorv_read(int side)\n{\n'
+    if t.count(ov) != 1:
+        return ''
+    t = t.replace(ov, ov +
+                  '    if (side)\n    {\n        const int keep = g_logging_b;\n        g_logging_b = 1;\n'
+                  '        for (unsigned i = 0; i < g_noorv[0]; ++i)\n        {\n            const unsigned n0 = g_noorv[1];\n'
+                  '            oorv_note(g_oorv[0][i].a);\n            if (g_noorv[1] > n0)\n            {\n'
+                  '                g_oorv[1][n0].old = g_oorv[0][i].old;\n                g_oorv[1][n0].had = g_oorv[0][i].had;\n'
+                  '            }\n        }\n        g_logging_b = keep;\n    }\n')
+    d = os.path.join(ROOT, 'build', 'pnx_harness')
+    os.makedirs(d, exist_ok=True)
+    q = os.path.join(d, 'cowdiff.c')
+    try:
+        with open(q, encoding='utf-8') as fh:
+            if fh.read() == t:
+                return q
+    except OSError:
+        pass
+    tmp = '%s.tmp%d' % (q, os.getpid())
+    with open(tmp, 'w', encoding='utf-8', newline='') as fh:
+        fh.write(t)
+    try:
+        os.replace(tmp, q)
+        return q
+    except OSError:                                    # another prover is compiling the same text right now
+        return tmp if not os.path.isfile(q) else q
+
+
+class _UnreadRow(list):
+    pnx_unread = (0, 0)
+
+
+def install_unread(LP, entries):
+    """Hand the prover the answer above for the rows of this run. In this process only: the vendor is read only."""
+    j2 = LP.judge2
+    load0 = getattr(j2, '_pnx_load_retuse0', None) or j2.load_retuse
+    eff0 = getattr(j2, '_pnx_effective0', None) or j2.effective_contract
+    j2._pnx_load_retuse0, j2._pnx_effective0 = load0, eff0
+    rows = {e: unread(e) if new_test(e) else None for e in entries}
+
+    def load(root):
+        t = dict(load0(root) or {})
+        for e, v in rows.items():
+            if v and t.get(e):
+                r = _UnreadRow(t[e])
+                r.pnx_unread = v
+                t[e] = r
+        return t
+
+    def effective(text, use, derive):
+        eax, edx, args, label, why = eff0(text, use, derive)
+        v = getattr(use, 'pnx_unread', None)
+        if v and (v[0] & ~eax or v[1] and not edx):
+            eax, edx = eax | v[0], 1 if (edx or v[1]) else 0
+            label = 'void' if eax == 0xFFFFFFFF else 'u32'
+            why = (why + '; ' if why else '') + 'no call site in the game reads the rest'
+        return eax, edx, args, label, why
+
+    j2.load_retuse, j2.effective_contract = load, effective
+
+
 def verdict_fingerprint_220(entry):
     """sha1 over the files a 32-bit verdict for ENTRY was produced from. STUB mode included.
 
@@ -327,6 +452,10 @@ def verdict_fingerprint_220(entry):
             # row that actually compiles stub text may move.
         except Exception:                                   # noqa: BLE001 - fail OPEN: a hash is not a gate
             h.update(b'NONE')
+    # WILD and UNREAD change what a verdict means for the units they are for, so those units are asked again
+    if new_test(entry):
+        _uv = unread(entry) or (0, 0)
+        h.update(b'wild\0unread\0%d %d' % (1 if _uv[0] else 0, _uv[1]))
     # DOORTAG: the tag is part of what the prover compiles. A unit that calls nothing gets none and keeps its hash.
     try:
         _callerd = ''
@@ -580,6 +709,7 @@ def _ref_stub_block(entry, caller_text, under_test=()):
     """
     skip = set(under_test) | {entry}
     STUBS.MODERN = STUBS.modern(entry)                           # the new test, or the one this gold unit passed
+    STUBS.WHO = STUBS.who(entry) and '#define XI_TYPED' in (caller_text or '')
     texts, covered, refused = [], set(), {}
     want = list(STUBS.caller_callees(caller_text, exclude=entry))
     if STUB_SEAM222:
@@ -1707,6 +1837,10 @@ def judge_x86(entries):
         if extra not in LP.EXTRA_SRCS:
             LP.EXTRA_SRCS.append(extra)
 
+    install_unread(LP, entries)
+    _hs = harness_source()
+    if _hs:
+        os.environ['COW_COWDIFF_SRC'] = _hs
     out = PROOF_X86
     sys.argv = ['lift_proof.py', '--entries', ','.join(entries), '--out', out, '--rerun']
     if os.environ.get('PNX_POISON_INFLIGHT'):
