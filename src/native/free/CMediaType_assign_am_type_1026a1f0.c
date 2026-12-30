@@ -15,7 +15,7 @@ void CMediaType_assign_am_type(struct o_10263de0_v13 *param_1, struct o_1026a190
     uintptr_t pnx_callee_zf = 0u;
     *out_eax = (uintptr_t)param_2;
     *out_esi = (uint32_t)(*out_ecx);
-    (XI_AT(-8) CMediaType_Set(param_1, param_2, 0u, 0u, (uintptr_t)param_2, (uint32_t)(*out_edx), 0u, 0u, 0u, 0u, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf));
+    (XI_AT(-8) CMediaType_Set(param_1, param_2, (uintptr_t)*out_ecx, (uintptr_t)*out_edx, (uintptr_t)param_2, (uint32_t)(*out_edx), 0u, 0u, 0u, 0u, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf));
     *out_eax = (uintptr_t)param_1;
     return;
 }

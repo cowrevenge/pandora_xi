@@ -45,3 +45,16 @@ the state generator hands the entry raw/zero esp, so the original's first load f
 state. Asked for: draw such parameters from a pointer pool when the entry's adapter derefs them
 (the generator evidently can — other groups do get clean states). Scale: 138 units (~0.64 points)
 that no rule, drop or repair-lane edit can ever pass while clean stays 0.
+
+## 2026-12-30 11:20 — the host arena does not map the guest STACK window, so stores through stack-valued params are invisible (92 units)
+
+For the group `memory.no-calls` the unit bodies are textually faithful (`param_1->f_8 = 1;` vs
+`wr32(param_1 + 8, 1);`) yet the store lines read "original made 1 … yours made 0 -> yours is
+missing" with the entry's ecx/stack-param holding a guest-STACK address (0x0fbc3fdc, 0x0fbc3eb0,
+0x0fbc3860; five cases in notes/causes/memory.no-calls.md). Side A executes those stores against
+the emulated snapshot-backed stack; side B's XI_PTR maps the guest ARENA (0x0f8-0x0fa) but not the
+stack window, so the same store lands on a raw host address no snapshot reads. This is the same
+`guest_stack` requirement the true64 board already tallies for the 7,811 boxed units. Asked for:
+map the tested entry's stack window into snapshot-backed host memory (or route stores through the
+same backend side A uses) so faithful bodies can be seen. Scale: 92 counted-eligible units here
+(~0.43 points) plus the boxed-class ceiling behind it.

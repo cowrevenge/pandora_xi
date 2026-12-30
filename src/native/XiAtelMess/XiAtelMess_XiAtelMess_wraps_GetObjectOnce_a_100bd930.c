@@ -32,7 +32,7 @@ uintptr_t XiAtelMess_XiAtelMess_wraps_GetObjectOnce_a(void *self, uint32_t arg1,
     }
     t1 = ((XI_AT(-4) XiAtelMess_fn_10223930(&pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
-    return FsWordCategory_do_GetCell(-12, (uintptr_t)((struct o_1007bb90_v29 *)(*out_ecx)), (uint32_t)((int16_t)eax), 0u);
+    return FsWordCategory_do_GetCell(-12, (uintptr_t)(self), (uint32_t)((int16_t)eax), 0u);
 }
 
 #undef FsWordCategory_do_GetCell

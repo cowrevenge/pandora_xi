@@ -9,7 +9,7 @@ void write_string(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uint3
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = in_ebx;
     char cVar1;
-    if (0 < (uint32_t)param_2)
+    if (0 < (int32_t)param_2)
     {
         do
         {

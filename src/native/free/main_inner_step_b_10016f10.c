@@ -21,13 +21,13 @@ uint32_t main_inner_step_b(void *self, uint32_t in_edx, uintptr_t *out_ecx, uint
         {
             eax = g_10456a3c;
             *out_edx = in_edx;
-            XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+            XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 0u);
             t1 = (uint32_t)(*out_ecx);
             t2 = (uint32_t)(*out_edx);
             ecx = t1;
             edx = t2;
         }
-        XI_CALL_AT(0, (uintptr_t)g_10329130, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)g_10456a34);
+        XI_CALL_AT(0, (uintptr_t)g_10329130, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)g_10456a34);
     }
     return eax;
 }

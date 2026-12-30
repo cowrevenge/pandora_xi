@@ -39,10 +39,10 @@ L_100dbcbc:;
     L_100dbce3:;
         t1 = ((uint32_t *)eax)[(int32_t)esi];
         *out_eax = t1;
-        t2 = XI_CALL_AT(0, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)t1, (uintptr_t)0x1388u);
+        t2 = XI_CALL_AT(0, (uintptr_t)edi, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)0x1388u);
         t3 = ((struct o_100dbc70_v6 *)g_10492db4)->a_0[(int32_t)esi];
         *out_edx = t3;
-        XI_CALL_AT(0, (uintptr_t)ebx, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)g_10492db4, (uintptr_t)t3);
+        XI_CALL_AT(0, (uintptr_t)ebx, 0x10u, (uintptr_t)g_10492db4, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t3);
         t4 = (uint32_t)(*out_edx);
         if (((int32_t)(esi + 1u)) < ((int32_t)((struct o_100dbc70_v6 *)g_10492db4)->f_2ee0))
         {

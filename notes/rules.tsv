@@ -380,3 +380,12 @@ at	rule	group	units	changed	tested	gold
 2026-12-30T11:00:29	eax_ours_is_0_calls_002d45	eax.ours-is-0.calls	150	0	0	0
 2026-12-30T11:00:29	eax_ours_is_0_calls_c89af3	eax.ours-is-0.calls	150	0	0	0
 2026-12-30T11:05:04	call_args_calls_a252d6	call-args.calls	147	0	0	0
+2026-12-30T11:12:35	call_args_calls_ccc5be	call-args.calls	6	0	0	0
+2026-12-30T11:12:35	hand_negative_offset_read_8518bf	call-args.calls	6	0	0	0
+2026-12-30T11:18:24	edx_other_value_calls_c73135	edx.other-value.calls	74	4	4	0
+2026-12-30T11:18:24	edx_other_value_calls_7161ea	edx.other-value.calls	74	0	0	0
+2026-12-30T11:18:25	edx_other_value_calls_cb3481	edx.other-value.calls	74	0	0	0
+2026-12-30T11:26:22	call_args_calls_c7191a	call-args.calls	150	22	12	1
+2026-12-30T11:34:38	call_args_calls_ccc5be	call-args.calls	13	1	1	0
+2026-12-30T11:34:38	hand_negative_offset_read_8518bf	call-args.calls	13	0	0	0
+2026-12-30T11:38:41	call_args_calls_c7191a	call-args.calls	157	22	22	0
