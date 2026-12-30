@@ -1,6 +1,6 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-30T14:11:58. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-30T14:50:45. Do not edit.
 
 | | units |
 | :-- | --: |
@@ -12,25 +12,25 @@ Written by tools/pnx_rules.py at 2026-12-30T14:11:58. Do not edit.
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
 | fault.ours-only.calls | 741 | 12 | 0 |
-| memory.calls | 296 | 5 | 2 |
-| out-of-region-write.no-calls | 291 | 4 | 0 |
-| eax.ours-is-0.calls | 250 | 4 | 0 |
-| call-args.calls | 232 | 3 | 14 |
-| out-of-region-write.calls | 158 | 2 | 0 |
-| eax.other-value.calls | 136 | 2 | 1 |
+| memory.calls | 296 | 6 | 2 |
+| out-of-region-write.no-calls | 291 | 6 | 0 |
+| eax.ours-is-0.calls | 250 | 6 | 0 |
+| call-args.calls | 232 | 6 | 14 |
+| out-of-region-write.calls | 158 | 4 | 0 |
+| eax.other-value.calls | 136 | 3 | 1 |
 | no-clean-state.calls | 98 | 0 | 0 |
-| memory.no-calls | 92 | 1 | 0 |
+| memory.no-calls | 92 | 2 | 0 |
 | edx.other-value.calls.signature-has-no-way-out | 86 | 0 | 0 |
-| edx.other-value.calls | 78 | 1 | 0 |
-| fault.ours-only.calls.float | 72 | 1 | 0 |
+| edx.other-value.calls | 78 | 2 | 0 |
+| fault.ours-only.calls.float | 72 | 2 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out.float | 71 | 0 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out | 61 | 0 | 0 |
 | fpu-control-word.calls.float | 60 | 1 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out | 59 | 0 | 0 |
-| eax.original-is-0.calls | 42 | 0 | 0 |
-| memory.no-calls.float | 39 | 0 | 0 |
-| call-count.calls | 36 | 0 | 0 |
-| edx.original-is-0.calls | 35 | 0 | 0 |
+| eax.original-is-0.calls | 42 | 1 | 0 |
+| memory.no-calls.float | 39 | 1 | 0 |
+| call-count.calls | 36 | 1 | 0 |
+| edx.original-is-0.calls | 35 | 1 | 0 |
 | direction-flag.calls | 30 | 0 | 0 |
 | eax.other-value.no-calls | 29 | 0 | 0 |
 | eax.other-value.calls.float | 28 | 0 | 0 |
@@ -154,5 +154,129 @@ def fix(unit, ref, shim, ev):
         if not call_re.search(expr):
             new_body.append(ln)
             co
+```
+
+### out-of-region-write.no-calls, 291 units
+
+for example 10016560, 10063c50, 100552f0, 100afc70, 10178d70, 10258a10
+
+```
+RULE by basalt1:
+import re
+
+def fix(unit, ref, shim, ev):
+    """
+    Repair the common out-of-region-write cause:
+
+      base/index expressions that were valid 32-bit guest addresses are
+      written in the 64-bit unit as signed 32-bit values, e.g.
+
+          iVar = ((int)param_1) + 0x78;
+          p->a_4[(int32_t)(p->f_0)] = x;
+
+      On x86-64 the signed cast sign-extends the guest address/index and
+      can produce an out-of-region write.  The reference proves the original
+      arithmetic was unsigned 32-bit guest arithmetic, so the cast is removed.
+    """
+
+    # Work only inside the function body; never touch signature/preprocessor.
+    m = re.search(r'\b(?:void|uint32_t|int|uintptr_t|CowU32)\s+\w+\s*\([^)]*\)\s*\{',
+                  unit)
+    if not m:
+        return None
+
+    body_start = m.end()
+    body_end = unit.find('\n}', body_start)
+    if body_end < 0:
+        return None
+
+    body = unit[body_start:body_end]
+
+    changed = False
+    new_body = body
+
+    # Pattern 1:
+    #   <expr> = ((int)<base>) + <offset>;
+    # becomes
+    #   <expr> = <base> + <offset>;
+    #
+    # This is the accepted repair form:
+    #   iVar2 = ((int)param_1) + 0x78;
+    #   iVar2 = param_1 + 0x78;
+    #
+    # Only remove the cast when the cast is directly applied to a simple
+    # pointer/base variable and immediately used in addition/subtraction.
+    def repl_signed_base_addition(match):
+        nonlocal changed
+        lhs = match.group('lhs')
+        base = match.group('base')
+
+```
+
+### eax.ours-is-0.calls, 250 units
+
+for example 10152be0, 102104f0, 10152d60, 101ed550, 10210520, 101dc650
+
+```
+RULE by basalt2:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not unit or not ref:
+        return None
+
+    lines = unit.split('\n')
+
+    # locate the first function body (the line with the opening brace)
+    start = None
+    for i, ln in enumerate(lines):
+        s = ln.strip()
+        if not s or s.startswith('#') or s.startswith('//') or s.startswith('/*') or s.startswith('*'):
+            continue
+        if '{' in ln:
+            start = i
+            break
+    if start is None:
+        return None
+
+    depth = 0
+    end = None
+    for i in range(start, len(lines)):
+        depth += lines[i].count('{') - lines[i].count('}')
+        if depth <= 0:
+            end = i
+            break
+    if end is None or end <= start:
+        return None
+
+    body = '\n'.join(lines[start + 1:end])
+
+    def split_top(s):
+        parts, buf, d = [], [], 0
+        for ch in s:
+            if ch in '([{':
+                d += 1
+            elif ch in ')]}':
+                d -= 1
+            elif ch == ',' and d == 0:
+                parts.append(''.join(buf).strip())
+                buf = []
+            else:
+                buf.append(ch)
+        t = ''.join(buf).strip()
+        if t:
+            parts.append(t)
+        return parts
+
+    def find_call(s):
+        s = s.strip()
+        if '(' not in s or not s.endswith(')'):
+            return None
+        d = 0
+        for i in range(len(s) - 1, -1, -1):
+            if s[i] == ')':
+                d += 1
+            elif s[i] == '(':
+ 
 ```
 
