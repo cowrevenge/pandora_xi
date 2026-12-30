@@ -396,3 +396,13 @@ at	rule	group	units	changed	tested	gold
 2026-12-30T11:44:03	hand_negative_offset_read_8518bf	call-args.calls	7	0	0	0
 2026-12-30T11:44:04	call_args_calls_c7191a	call-args.calls	7	0	0	0
 2026-12-30T11:48:14	call_args_calls_f55ee9	call-args.calls	150	0	0	0
+2026-12-30T11:59:25	call_args_calls_770a52	call-args.calls	150	27	31	7
+2026-12-30T11:59:26	call_args_calls_797e4e	call-args.calls	150	0	0	0
+2026-12-30T11:59:29	call_args_calls_c77998	call-args.calls	150	24	0	0
+2026-12-30T12:06:08	call_args_calls_ccc5be	call-args.calls	26	0	0	0
+2026-12-30T12:06:08	hand_negative_offset_read_8518bf	call-args.calls	26	0	0	0
+2026-12-30T12:06:54	call_args_calls_c7191a	call-args.calls	26	3	3	0
+2026-12-30T12:14:02	call_args_calls_ccc5be	call-args.calls	7	2	2	0
+2026-12-30T12:14:02	hand_negative_offset_read_8518bf	call-args.calls	7	0	0	0
+2026-12-30T12:14:02	call_args_calls_c7191a	call-args.calls	7	0	0	0
+2026-12-30T12:16:27	call_args_calls_770a52	call-args.calls	189	30	30	0

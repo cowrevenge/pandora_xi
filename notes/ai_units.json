@@ -2763,6 +2763,19 @@
   "ts": "2026-12-30T10:58:56",
   "was": "fault"
  },
+ "10138180": {
+  "attempt": 1,
+  "file": "src/native/free/CTkFullLog_lineDown_10138180.c",
+  "hsha": "d87e3baa9226406c3d82b0f6321be7630106dfdc",
+  "inc": {
+   "CTkMsgWinData_CTkMsgWinData_GetTailBufferLineNo_10129c60.h": "533e3694b0a0a739f70b5e377e2674f8d6ee32a7",
+   "CTkMsgWinData_StoreStrageNextData_1012a730.h": "b608e98d885cd15030ba73b8c60c4f4e8b2385b4"
+  },
+  "model": "qwen4",
+  "sha": "53f5c2deb584f3c3cdd9ab9f2891edf3c3016c05",
+  "ts": "2026-12-30T12:10:01",
+  "was": "callee-saved register"
+ },
  "1013a220": {
   "attempt": 1,
   "file": "src/native/free/CTkHelp_dtor_1013a220.c",
@@ -7768,6 +7781,19 @@
   "ts": "2026-12-29T17:25:33",
   "was": "call args"
  },
+ "1026dfb0": {
+  "attempt": 1,
+  "file": "src/native/free/sqxfXformTDDestroy_1026dfb0.c",
+  "hsha": "9850a4fc41608e0ec7ff90085db374a2a30f3b3d",
+  "inc": {
+   "sqMemFree_10276110.h": "8ec74239abaa847d8d70670bd3b9b0094ffd3857",
+   "sqxfXformTDDestroy_noop_helper_1026dfe0.h": "9ee717ab1b326cb70f11b1cd4545d99a5a96d999"
+  },
+  "model": "flash",
+  "sha": "612501639cabfd99397671fe0eb212f405aad102",
+  "ts": "2026-12-30T12:06:37",
+  "was": "edx"
+ },
  "1026f860": {
   "attempt": 2,
   "file": "src/native/free/Mdl_global_state_small_j_1026f860.c",
@@ -8390,6 +8416,18 @@
   "sha": "6b81eb2ed045d7f243ef49b426e54c5fc85c5274",
   "ts": "2026-12-29T20:52:54",
   "was": "memory"
+ },
+ "10319c92": {
+  "attempt": 1,
+  "file": "src/native/free/free_doserrno_10319c92_10319c92.c",
+  "hsha": "af1a3cd4a03de22770eeabfc1e24c00a802c2bae",
+  "inc": {
+   "free_getptd_1031a04d_1031a04d.h": "020af99a5ae9d098cb8af04bb74d9dfcf7ad0aa1"
+  },
+  "model": "flash",
+  "sha": "e239718b7f28b4232ae91038573c6abfc63de393",
+  "ts": "2026-12-30T12:07:55",
+  "was": "fault"
  },
  "1031d2ab": {
   "attempt": 1,

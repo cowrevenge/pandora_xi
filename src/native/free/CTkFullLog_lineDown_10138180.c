@@ -32,7 +32,7 @@ uint32_t CTkFullLog_lineDown(struct o_10138180_0 *self, uintptr_t in_df, uintptr
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ebx = in_ebx;
-    uint32_t edi;
+    uint32_t edi = (uint32_t)in_edx;
     uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;

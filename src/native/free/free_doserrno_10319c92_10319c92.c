@@ -19,7 +19,7 @@ void free_doserrno_10319c92(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *o
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t iVar1;
-    iVar1 = ((uint32_t)free_getptd_1031a04d(-4, (*out_ecx), 0u, 0u, 0u, (*out_edx), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx));
+    iVar1 = ((uint32_t)free_getptd_1031a04d(-4, (*out_ecx), 0u, 0u, 0u, (*out_edx), 0u, (*out_eax), out_eax, &pnx_callee_ecx, out_edx));
     *out_eax = (uint32_t)(iVar1 + 0xc);
     return;
 }

@@ -30,7 +30,7 @@ uint32_t sqxfXformTDDestroy(uintptr_t *arg1, uint32_t in_edx, uintptr_t *out_eax
     t2 = (sqxfXformTDDestroy_noop_helper(), 0u);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    t4 = ((uint32_t)sqMemFree(-16, *arg1, (uintptr_t)(&g_103b1040), 0x63u, 0u, out_eax, &pnx_callee_ecx, out_edx));
+    t4 = ((uint32_t)sqMemFree(-24, *arg1, (uintptr_t)(&g_103b1040), 0x63u, 0u, out_eax, &pnx_callee_ecx, out_edx));
     t5 = (uint32_t)(*out_edx);
     *arg1 = 0u;
     *out_edx = t5;
