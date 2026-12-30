@@ -17,7 +17,7 @@ uint32_t CBaseRenderer_SendEndOfStream(struct o_1025f550_0 *self, uintptr_t in_e
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)(&self->f_94));
+    XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)t2, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->f_94));
     t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
     self->f_70 = 0u;
@@ -25,7 +25,7 @@ uint32_t CBaseRenderer_SendEndOfStream(struct o_1025f550_0 *self, uintptr_t in_e
     self->f_b8 = 0u;
     self->f_bc = 0u;
     *out_edx = t5;
-    XI_CALL_AT(0, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)(&self->f_94));
+    XI_CALL_AT(0, (uintptr_t)g_10329188, 0x10u, (uintptr_t)t4, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->f_94));
     t6 = (uint32_t)(*out_edx);
     *out_edx = t6;
     return 0u;

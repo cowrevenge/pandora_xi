@@ -200,6 +200,16 @@
   "ts": "2026-12-29T23:12:39",
   "was": "fault"
  },
+ "10019030": {
+  "attempt": 1,
+  "file": "src/native/free/Shader_do__snprintf_shared_step_10019030.c",
+  "hsha": "5855fbbab8903ba54166f8ccf262c0cd64f3dbdc",
+  "inc": {},
+  "model": "rule:call_args_calls_770a52",
+  "sha": "2d88229e7e2cc258e93001380e795404a092942f",
+  "ts": "2026-12-30T11:53:02",
+  "was": "call args"
+ },
  "10019520": {
   "attempt": 2,
   "file": "src/native/free/frame_call_helper_indirect_10019520.c",
@@ -1526,6 +1536,18 @@
   "sha": "f8a18e1abcb8e61a1998d8f647c7999955c622a4",
   "ts": "2026-12-28T19:45:48",
   "was": "eax"
+ },
+ "100d8410": {
+  "attempt": 1,
+  "file": "src/native/free/XiSkeletonActor_IsDirectionLock_c_100d8410.c",
+  "hsha": "7ceaa7aa8be4b45bd379bd3278e6b022b4e50fae",
+  "inc": {
+   "XiSkeletonActor_IsDirectionLock_c_inner_step_100d8450.h": "5f73d515c0819d5b0ac7872748380f13ef89c3c0"
+  },
+  "model": "rule:call_args_calls_770a52",
+  "sha": "4ffdb96b120e446019fa03698093288588132b02",
+  "ts": "2026-12-30T11:54:03",
+  "was": "call args"
  },
  "100d8450": {
   "attempt": 1,
@@ -7459,6 +7481,28 @@
   "ts": "2026-12-29T21:22:04",
   "was": "call args"
  },
+ "1025f550": {
+  "attempt": 1,
+  "file": "src/native/free/CBaseRenderer_SendEndOfStream_1025f550.c",
+  "hsha": "d6a9acd6ff1d1840cb00a95905fe8d4f8e0472e9",
+  "inc": {
+   "CBaseRenderer_ResetEndOfStreamTimer_1025f590.h": "226f74775835c1fae166e6caa048a0c22ed03e91"
+  },
+  "model": "rule:call_args_calls_770a52",
+  "sha": "029321de64d1f7d8555517f3ab379fbcc90f469d",
+  "ts": "2026-12-30T11:56:54",
+  "was": "call args"
+ },
+ "1025f6d0": {
+  "attempt": 1,
+  "file": "src/native/free/CBaseRenderer_SetRepaintStatus_1025f6d0.c",
+  "hsha": "c3bc04d7ad51594902e3ba9e114ff9c489d98020",
+  "inc": {},
+  "model": "rule:call_args_calls_770a52",
+  "sha": "531719559e024d627bd2e5da4cdae6dcb23e8ce3",
+  "ts": "2026-12-30T11:57:02",
+  "was": "call args"
+ },
  "1025f970": {
   "attempt": 1,
   "file": "src/native/free/CRendererInputPin_dtor_1025f970.c",
@@ -7541,6 +7585,16 @@
   "sha": "51eef10954623a5f37504a934a6e9d5be36c61bd",
   "ts": "2026-12-28T09:29:09",
   "was": "edx"
+ },
+ "10262e20": {
+  "attempt": 1,
+  "file": "src/native/free/CBasePin_QueryAccept_10262e20.c",
+  "hsha": "92581495a8d19ed0c58e87d751cb6803f1e22fa0",
+  "inc": {},
+  "model": "rule:call_args_calls_770a52",
+  "sha": "c9c75ef71029eb786fc2d23a3a270b529fd5ac0e",
+  "ts": "2026-12-30T11:57:30",
+  "was": "call args"
  },
  "102645a0": {
   "attempt": 1,
@@ -7632,6 +7686,16 @@
   "sha": "41bb7226651cbfbd8da79bb14f64326ecdc90c77",
   "ts": "2026-12-29T19:50:14",
   "was": "call count"
+ },
+ "10268ed0": {
+  "attempt": 1,
+  "file": "src/native/free/CDeferredCommand_Cancel_10268ed0.c",
+  "hsha": "805e0797fec7db1018bea2bee1910e0dd9b16d9a",
+  "inc": {},
+  "model": "rule:call_args_calls_770a52",
+  "sha": "904d87a78516371a9422882f320498f2bd441489",
+  "ts": "2026-12-30T11:57:58",
+  "was": "call args"
  },
  "10269570": {
   "attempt": 1,
@@ -8177,6 +8241,18 @@
   "sha": "85b3335563c94b548974cdb608ec04fbd9b744c1",
   "ts": "2026-12-26T16:42:47",
   "was": "edx"
+ },
+ "102d303f": {
+  "attempt": 1,
+  "file": "src/native/free/D3DXCreateCubeTexture_102d303f.c",
+  "hsha": "be710c55e05108d3602a604d2820cf1b7494f3f3",
+  "inc": {
+   "D3DXCheckCubeTextureRequirements_102d2f88.h": "c2650a936ee0a6467cb213bf9c62c58b00c431c7"
+  },
+  "model": "rule:call_args_calls_770a52",
+  "sha": "e5ae8dbe85fee8b3a453240f35a2eaea0be844f0",
+  "ts": "2026-12-30T11:58:17",
+  "was": "call args"
  },
  "102d6e4c": {
   "attempt": 3,

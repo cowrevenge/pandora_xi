@@ -18,11 +18,11 @@ uintptr_t XiSkeletonActor_IsDirectionLock_c(void *self, struct o_100d8410_1 *arg
         t1 = arg1->f_468;
         *out_eax = t1;
         *out_edx = in_edx;
-        t2 = XI_CALL_AT(0, (uintptr_t)g_103291cc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)t1);
+        t2 = XI_CALL_AT(0, (uintptr_t)g_103291cc, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
         t3 = (uint32_t)(*out_edx);
         t4 = arg1->f_46c;
         *out_edx = t3;
-        t5 = XI_CALL_AT(0, (uintptr_t)g_103291c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t4, (uintptr_t)t4, (uintptr_t)0x32u);
+        t5 = XI_CALL_AT(0, (uintptr_t)g_103291c8, 0x10u, (uintptr_t)t4, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)0x32u);
         t6 = ((void *)(*out_ecx));
         t7 = (uint32_t)(*out_edx);
         ((XI_AT(-8) XiSkeletonActor_IsDirectionLock_c_inner_step(t6, (struct o_100d8450_1 *)arg1, t7, out_eax, out_ecx, out_edx)), 0u);

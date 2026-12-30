@@ -1,56 +1,56 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-30T11:34:22. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-30T11:48:19. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 6645 |
-| fail for their own reason | 3383 |
-| waits for a function it calls | 279 |
-| changed since it was judged | 162 |
+| gold, true 64-bit | 6650 |
+| fail for their own reason | 3339 |
+| waits for a function it calls | 280 |
+| changed since it was judged | 149 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 867 | 12 | 0 |
+| fault.ours-only.calls | 823 | 12 | 0 |
 | out-of-region-write.no-calls | 291 | 4 | 0 |
-| memory.calls | 259 | 3 | 0 |
-| eax.ours-is-0.calls | 235 | 3 | 0 |
-| call-args.calls | 157 | 1 | 6 |
-| out-of-region-write.calls | 144 | 1 | 0 |
-| eax.other-value.calls | 134 | 2 | 1 |
-| no-clean-state.calls | 111 | 0 | 0 |
+| memory.calls | 264 | 3 | 0 |
+| eax.ours-is-0.calls | 237 | 3 | 0 |
+| call-args.calls | 165 | 1 | 6 |
+| out-of-region-write.calls | 148 | 1 | 0 |
+| eax.other-value.calls | 137 | 2 | 1 |
+| no-clean-state.calls | 106 | 0 | 0 |
 | memory.no-calls | 92 | 1 | 0 |
-| edx.other-value.calls.signature-has-no-way-out | 80 | 0 | 0 |
-| edx.other-value.calls | 76 | 1 | 0 |
+| edx.other-value.calls | 77 | 1 | 0 |
+| edx.other-value.calls.signature-has-no-way-out | 74 | 0 | 0 |
+| fault.ours-only.calls.float | 71 | 0 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out.float | 71 | 0 | 0 |
-| fault.ours-only.calls.float | 70 | 0 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out | 60 | 0 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out | 59 | 0 | 0 |
 | fpu-control-word.calls.float | 53 | 0 | 0 |
-| eax.original-is-0.calls | 50 | 0 | 0 |
+| eax.original-is-0.calls | 47 | 0 | 0 |
 | memory.no-calls.float | 39 | 0 | 0 |
 | call-count.calls | 36 | 0 | 0 |
-| callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out | 33 | 0 | 0 |
 | edx.original-is-0.calls | 31 | 0 | 0 |
 | memory.calls.float | 30 | 0 | 0 |
 | eax.other-value.calls.float | 29 | 0 | 0 |
 | eax.other-value.no-calls | 29 | 0 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out.float | 27 | 0 | 0 |
+| direction-flag.calls | 26 | 0 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 25 | 0 | 0 |
-| direction-flag.calls | 23 | 0 | 0 |
+| callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out | 24 | 0 | 0 |
 | esp.calls | 22 | 0 | 0 |
-| callee-saved-register.edi.ours-is-0.calls.signature-has-no-way-out | 22 | 0 | 0 |
+| callee-saved-register.edi.ours-is-0.calls.signature-has-no-way-out | 21 | 0 | 0 |
 | eax.ours-is-0.calls.float | 20 | 0 | 0 |
 | out-of-region-write.no-calls.float | 20 | 0 | 0 |
 | eax.ours-is-0.no-calls | 18 | 0 | 0 |
-| callee-saved-register.esi.other-value.calls.signature-has-no-way-out | 16 | 0 | 0 |
+| callee-saved-register.esi.other-value.calls.signature-has-no-way-out | 17 | 0 | 0 |
 | edx.ours-is-0.calls.signature-has-no-way-out | 14 | 0 | 0 |
-| edx.ours-is-0.calls | 13 | 0 | 0 |
+| edx.ours-is-0.calls | 14 | 0 | 0 |
 | fault.ours-only.no-calls | 13 | 0 | 0 |
-| callee-saved-register.ebp.ours-is-0.calls.signature-has-no-way-out | 12 | 0 | 0 |
-| callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out | 11 | 0 | 0 |
 | out-of-region-write.calls.float | 9 | 0 | 0 |
-| edx.original-is-0.calls.signature-has-no-way-out | 7 | 0 | 0 |
+| callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out | 9 | 0 | 0 |
+| edx.original-is-0.calls.signature-has-no-way-out | 8 | 0 | 0 |
+| call-args.calls.float | 8 | 0 | 0 |
 
 Rules that made gold: 8, in notes/rules. Every try: notes/rules.tsv.
 
@@ -58,20 +58,20 @@ Rules that made gold: 8, in notes/rules. Every try: notes/rules.tsv.
 
 The function has no parameter to hand the register back, or the test found no clean input. The converter has to change. Report the numbers, do not work on them.
 
-- no-clean-state.calls: 111 units, for example 1019c580, 100f1890, 100f1870, 100f18d0
-- edx.other-value.calls.signature-has-no-way-out: 80 units, for example 10028700, 10205640, 10136f90, 101398c0
+- no-clean-state.calls: 106 units, for example 1019c580, 100f1890, 100f1870, 100f18d0
+- edx.other-value.calls.signature-has-no-way-out: 74 units, for example 10028700, 10205640, 10136f90, 101398c0
 - eax.ours-is-0.no-calls.signature-has-no-way-out.float: 71 units, for example 102744e0, 1024b980, 1028f480, 1028f220
 - eax.ours-is-0.calls.signature-has-no-way-out: 60 units, for example 10227e90, 103100bd, 10310ee0, 10310f38
 - eax.ours-is-0.no-calls.signature-has-no-way-out: 59 units, for example 1022b280, 10087aa0, 1031e120, 1031e12c
-- callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out: 33 units, for example 1014b020, 1018ea80, 10203bc0, 102a5110
 - eax.ours-is-0.calls.signature-has-no-way-out.float: 27 units, for example 102d6230, 1025ca00, 1006ac40, 10274dc0
 - callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float: 25 units, for example 102e5b83, 102e601c, 102e60b2, 1018b960
-- callee-saved-register.edi.ours-is-0.calls.signature-has-no-way-out: 22 units, for example 100fd580, 100fd5b0, 100fd520, 100fd550
-- callee-saved-register.esi.other-value.calls.signature-has-no-way-out: 16 units, for example 101889e0, 10258650, 10258a20, 10258be0
+- callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out: 24 units, for example 102a5110, 10279380, 101ae9b0, 10114cf0
+- callee-saved-register.edi.ours-is-0.calls.signature-has-no-way-out: 21 units, for example 100fd580, 100fd5b0, 100fd520, 100fd550
+- callee-saved-register.esi.other-value.calls.signature-has-no-way-out: 17 units, for example 101889e0, 10258650, 10258a20, 10258be0
 - edx.ours-is-0.calls.signature-has-no-way-out: 14 units, for example 10312fd6, 1002c750, 1014c180, 10191b60
-- callee-saved-register.ebp.ours-is-0.calls.signature-has-no-way-out: 12 units, for example 10107760, 101078a0, 10312bee, 10312c1b
-- callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out: 11 units, for example 1008a0d0, 101630b0, 100a8c40, 10136950
-- edx.original-is-0.calls.signature-has-no-way-out: 7 units, for example 10166300, 101646a0, 101d1ac0, 1026dff0
+- callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out: 9 units, for example 100a8c40, 10136950, 10136ec0, 101f6870
+- edx.original-is-0.calls.signature-has-no-way-out: 8 units, for example 10166300, 101646a0, 101d1ac0, 10164580
+- callee-saved-register.ebp.ours-is-0.calls.signature-has-no-way-out: 7 units, for example 10312c1b, 10107e50, 10107a60, 101a4e90
 - edx.other-value.calls.signature-has-no-way-out.float: 7 units, for example 10275040, 10274630, 1027fbb0, 10292fa0
 - eax.other-value.calls.signature-has-no-way-out: 4 units, for example 10257bc0, 1018ada0, 10186d00, 10186db0
 - no-clean-state.calls.float: 3 units, for example 10044590, 100acdb0, 10244990
@@ -91,7 +91,7 @@ The function has no parameter to hand the register back, or the test found no cl
 
 These need a look by hand (`show`), or a change of the converter. Report them.
 
-### fault.ours-only.calls, 867 units
+### fault.ours-only.calls, 823 units
 
 for example 102d6280, 102d6250, 101fb770, 101c4c10, 101a7d00, 10201c50
 

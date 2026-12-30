@@ -113,7 +113,7 @@ L_102d3057:;
         *out_eax = *arg1;
         *out_edx = edx;
         t4 = *arg1;
-        t5 = XI_CALL_AT(-12, (uintptr_t)((struct o_102d303f_v43 *)t4)->f_58, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 8u, (uintptr_t)ecx, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)edi, (uintptr_t)arg5, (uintptr_t)arg6, (uintptr_t)arg7);
+        t5 = XI_CALL_AT(-12, (uintptr_t)((struct o_102d303f_v43 *)t4)->f_58, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)edi, (uintptr_t)arg5, (uintptr_t)arg6, (uintptr_t)arg7);
         t6 = (*out_edx);
         if (((int32_t)t5) < 0)
         {
