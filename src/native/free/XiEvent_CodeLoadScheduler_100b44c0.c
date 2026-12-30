@@ -20,7 +20,7 @@ void XiEvent_CodeLoadScheduler(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    (XiEvent_CodeLOADSCHEDULER(-8, (uintptr_t)((struct o_100b44c0_2 *)(*out_ecx)), 30704u, 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    (XiEvent_CodeLOADSCHEDULER(-8, (uintptr_t)((struct o_100b44c0_2 *)(*out_ecx)), 30704u, 0u, 0u, in_eax, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx), pnx_callee_eax);
     return;
 }
 

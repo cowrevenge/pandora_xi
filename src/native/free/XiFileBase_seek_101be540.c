@@ -6,7 +6,7 @@
 void XiFileBase_seek(uintptr_t param_1, uintptr_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_ecx = *out_ecx;
     *out_eax = param_3;
     uintptr_t uVar1;
     uint32_t iVar2;

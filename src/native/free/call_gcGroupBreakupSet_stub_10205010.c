@@ -18,7 +18,7 @@ void call_gcGroupBreakupSet_stub(uintptr_t param_1, uintptr_t *out_eax, uintptr_
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = ((uint32_t)gcGroupBreakupSet(-8, 0u, (*out_eax), (*out_edx), out_eax, &pnx_callee_ecx, out_edx));
+    *out_eax = ((uint32_t)gcGroupBreakupSet(-8, param_1, (*out_edx), (*out_eax), out_eax, &pnx_callee_ecx, out_edx));
     return;
 }
 

@@ -8,7 +8,7 @@ void YkCommon_FreeBuffer(struct o_101c80a0_0 *param_1, uintptr_t *out_eax, uintp
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = 0u;
+    *out_eax = (uintptr_t)param_1->f_54;
     param_1->f_50 = 0xffffffff;
     (XI_AT(-8) operator_delete(param_1->f_54, out_eax, &pnx_callee_ecx));
     param_1->f_54 = 0;

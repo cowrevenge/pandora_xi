@@ -10,7 +10,7 @@ void YkWndMessageList_YkWndMessageList_free_lists(struct o_10200780_0 *param_1, 
     *out_esi = (*out_ecx);
     if (param_1->a_0[27].f_0 != 0)
     {
-        *out_eax = (XI_AT(-8) operator_delete((*out_eax), out_eax, &pnx_callee_ecx));
+        *out_eax = (XI_AT(-8) operator_delete(param_1->a_0[27].f_0, out_eax, &pnx_callee_ecx));
         param_1->a_0[27].f_0 = 0;
     }
     if (param_1->a_0[26].f_0 != 0)

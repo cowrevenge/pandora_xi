@@ -21,7 +21,7 @@ void DmsgTextSubF_wraps_dtor(struct o_10258930_0 *self, uint32_t in_edx)
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     self->f_0 = (uintptr_t)c_1033ce94;
-    (XiString_dtor(-4, (uintptr_t)(&self->a_4[0]), 0u, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (XiString_dtor(-4, (uintptr_t)(&self->a_4[0]), in_edx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     self->f_0 = (uintptr_t)c_1033ce88;
     return;
 }

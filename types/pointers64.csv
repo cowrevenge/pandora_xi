@@ -73,6 +73,7 @@ field,o_1006a070_0,f_dc8,?,1,passed on or copied as one
 field,o_1006b820_0,f_4,?,1,passed on or copied as one
 field,o_1006baf0_0,f_8,?,1,passed on or copied as one
 field,o_1006baf0_1,f_8,?,1,passed on or copied as one
+field,o_1006d9c0_v116,f_24,?,1,passed on or copied as one
 field,o_10072c30_0,f_18,?,1,passed on or copied as one
 field,o_10072c30_0,f_34,?,1,passed on or copied as one
 field,o_100742b0_0,f_0,?,1,passed on or copied as one
@@ -7809,7 +7810,6 @@ parameter,10092710 XiAtelBuff_fn_10092710,in_esi,uint32_t,1,passed on or copied 
 parameter,10092710 XiAtelBuff_fn_10092710,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10092760 XiAtelBuff_fn_10092760,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10092760 XiAtelBuff_fn_10092760,saved_esi,uintptr_t,1,passed on or copied as one
-parameter,10092780 XiAtelBuff_fn_10092780,arg1,uint32_t,1,passed on or copied as one
 parameter,10092780 XiAtelBuff_fn_10092780,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10092800 XiAtelBuff_fn_10092800,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10092870 XiAtelBuff_fn_10092870,pnx_sp0_src,uint32_t,1,used as an address
@@ -23887,6 +23887,7 @@ parameter,10269e30 CBaseList_AddTail,in_esi,uintptr_t,1,passed on or copied as o
 parameter,10269f90 CBaseList_AddBefore_list,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1026a2a0 CMediaType_operator_ne,param_1,uintptr_t,1,passed on or copied as one
 parameter,1026a2d0 CMediaType_Set,in_eax,uintptr_t,1,passed on or copied as one
+parameter,1026a3a0 CMediaType_SetTemporalCompression,param_2,uint32_t,1,passed on or copied as one
 parameter,1026a490 CMediaType_ReallocFormatBuffer,pnx_sp0_src,uint32_t,1,used as an address
 parameter,1026a640 DeleteMediaType,saved_esi,uintptr_t,1,passed on or copied as one
 parameter,1026a660 CreateMediaType,in_esi,uintptr_t,1,passed on or copied as one

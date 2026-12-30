@@ -9,7 +9,7 @@ void MenuPanels_forward_indirect_f_shared_step(struct o_1022ed10_0 *param_1, uin
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    (XI_AT(-8) operator_delete(param_1->f_8, &pnx_callee_eax, &pnx_callee_ecx));
+    (XI_AT(-4) operator_delete(param_1->f_8, &pnx_callee_eax, &pnx_callee_ecx));
     param_1->f_8 = 0;
     return;
 }
