@@ -62,7 +62,7 @@ E_1020661c:;
     t4 = g_1062193c;
     ((struct o_101618b0_v0 *)t4)->f_4c = (uint8_t)0u;
     *out_edx = t3;
-    return eax;
+    return t4;
 L_1020662d:;
 E_1020662d:;
     ((struct o_101618b0_v0 *)g_1062193c)->f_4c = (uint8_t)0u;

@@ -1,22 +1,22 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-30T08:50:32. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-30T09:06:43. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 6351 |
-| fail for their own reason | 3537 |
+| gold, true 64-bit | 6358 |
+| fail for their own reason | 3535 |
 | waits for a function it calls | 288 |
-| changed since it was judged | 263 |
+| changed since it was judged | 262 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
 | fault.ours-only.calls | 1029 | 7 | 0 |
-| out-of-region-write.no-calls | 291 | 1 | 0 |
-| memory.calls | 236 | 1 | 0 |
+| out-of-region-write.no-calls | 291 | 2 | 0 |
+| memory.calls | 235 | 1 | 0 |
 | eax.ours-is-0.calls | 206 | 1 | 0 |
-| eax.other-value.calls | 147 | 0 | 1 |
-| out-of-region-write.calls | 135 | 0 | 0 |
+| eax.other-value.calls | 146 | 1 | 1 |
+| out-of-region-write.calls | 135 | 1 | 0 |
 | no-clean-state.calls | 126 | 0 | 0 |
 | call-args.calls | 120 | 0 | 0 |
 | memory.no-calls | 92 | 0 | 0 |

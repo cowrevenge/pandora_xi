@@ -13,7 +13,7 @@ void XiEvent_CodeShiftRight(struct o_100afec0_0 *param_1, uintptr_t in_eax, uint
     uintptr_t iVar2;
     bVar1 = ((XI_AT(-8) XiEvent_getwork(3u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
     iVar2 = ((XI_AT(-8) XiEvent_getwork(1u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
-    ((XI_AT(-12) XiEvent_setwork(1, (uint32_t)iVar2 >> (bVar1 & 0x1f), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+    ((XI_AT(-12) XiEvent_setwork(1, (uint32_t)((int32_t)iVar2 >> (bVar1 & 0x1f)), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
     param_1->f_256 = (uint16_t)(((int16_t)param_1->f_256) + 5);
     return;
 }

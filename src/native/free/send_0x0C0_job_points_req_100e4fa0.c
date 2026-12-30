@@ -15,6 +15,7 @@ void send_0x0C0_job_points_req(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t iVar1;
     iVar1 = ((uint32_t)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 192u, 1u, 1u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 192u, out_eax, &pnx_callee_ecx, out_edx, 192u, 192u, 1u));
+    *out_ecx = pnx_callee_ecx;
     if (iVar1 == 0)
     {
         *out_eax = 0;

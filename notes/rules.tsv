@@ -326,3 +326,11 @@ at	rule	group	units	changed	tested	gold
 2026-12-30T01:04:53	call_args_calls_ccc5be	call-args.calls	9	0	0	0
 2026-12-30T08:50:33	call_args_calls_ccc5be	call-args.calls	6	0	0	0
 2026-12-30T08:50:55	eax_other_value_calls_1a9078	eax.other-value.calls	147	10	10	0
+2026-12-30T08:55:40	eax_other_value_calls_3000e8	eax.other-value.calls	147	0	0	0
+2026-12-30T08:55:40	eax_other_value_calls_487b27	eax.other-value.calls	147	0	0	0
+2026-12-30T09:00:33	out_of_region_write_no_calls_cebad1	out-of-region-write.no-calls	150	50	0	0
+2026-12-30T09:00:53	out_of_region_write_no_calls_b2a202	out-of-region-write.no-calls	150	52	1	0
+2026-12-30T09:01:40	out_of_region_write_no_calls_2cebdd	out-of-region-write.no-calls	150	87	12	0
+2026-12-30T09:06:39	out_of_region_write_calls_647f45	out-of-region-write.calls	135	0	0	0
+2026-12-30T09:06:39	out_of_region_write_calls_d7187d	out-of-region-write.calls	135	2	0	0
+2026-12-30T09:14:39	hand_tailcall_return_eax_9a884e	eax.other-value.calls	146	1	1	0

@@ -46,7 +46,7 @@ uintptr_t FsMacroContainer_setPage(struct o_101a2890_0 *self, uintptr_t arg1)
         edi = 0u;
     L_101a28ca:;
         t1 = (uint32_t)(((int32_t)(self->f_1dbc - ((uint32_t)(((int32_t)self->f_1dbc) >> 0x1fu)))) >> 1u);
-        (FsMacroContainer_incrementPage(-12, (uintptr_t)self, t1, (uintptr_t)(&g_103d3c84), 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
+        (FsMacroContainer_incrementPage(-12, (uintptr_t)self, t1, (uintptr_t)(&g_103d3c84), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
         t2 = self->f_1dc0;
         self->f_1db8 = edi;
         t3 = (uint32_t)edi + (t2 * 0x14u);
