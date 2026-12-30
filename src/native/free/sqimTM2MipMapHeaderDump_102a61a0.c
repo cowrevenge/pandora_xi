@@ -174,7 +174,7 @@ E_102a61d0:;
         *out_ecx = ecx;
         *out_edx = *((uint32_t *)edi);
         t10 = *((uint32_t *)edi);
-        t11 = sq_debug_printf(-28, (uintptr_t)(&g_103be0d0), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be0d0));
+        t11 = sq_debug_printf(-28, (uintptr_t)(&g_103be0d0), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be0d0), (uintptr_t)esi, (uintptr_t)t10);
         t12 = (*out_ecx);
         t13 = (*out_edx);
         eax = t11;

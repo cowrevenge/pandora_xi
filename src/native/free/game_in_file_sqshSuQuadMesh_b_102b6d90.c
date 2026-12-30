@@ -32,7 +32,7 @@ void game_in_file_sqshSuQuadMesh_b(struct o_102b6d90_0 *param_1, uintptr_t *out_
     uintptr_t pnx_callee_ecx = 0u;
     if (param_1->f_34 != 0)
     {
-        *out_eax = SqObject_Release(-8, (uintptr_t)((struct o_n7420 **)(*out_eax)), (uintptr_t)((struct o_n7420 **)(*out_eax)), &pnx_callee_ecx, out_edx);
+        *out_eax = SqObject_Release(-8, (uintptr_t)((struct o_n7420 **)(param_1 + 0x34)), (uintptr_t)((struct o_n7420 **)(*out_eax)), &pnx_callee_ecx, out_edx);
     }
     if (param_1->f_48 != 0)
     {

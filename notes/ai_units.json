@@ -141,6 +141,18 @@
   "ts": "2026-12-28T17:18:13",
   "was": "fault"
  },
+ "1000df30": {
+  "attempt": 1,
+  "file": "src/native/free/cpu_do_malloc_wrapper_inner_step_1000df30.c",
+  "hsha": "620c54398a6f08418dca3b2aa2f560d6423fe9d4",
+  "inc": {
+   "operator_delete_10311bf0.h": "49625bae3f226f5d934736f9669b51c924eac5f5"
+  },
+  "model": "rule:call_args_calls_770a52",
+  "sha": "84f4010ab8aeaa24a1de5f511a72087a45751d26",
+  "ts": "2026-12-30T12:36:56",
+  "was": "call args"
+ },
  "1000eec0": {
   "attempt": 1,
   "file": "src/native/free/call_CharNextA_1000eec0.c",
@@ -150,6 +162,16 @@
   "sha": "a012f8d676bb34ac59659355b2174d8216eb5bb8",
   "ts": "2026-12-27T19:08:08",
   "was": "eax"
+ },
+ "1000f790": {
+  "attempt": 1,
+  "file": "src/native/free/com_global_state_virtual_call_routine_1000f790.c",
+  "hsha": "4f44bed84207ef676a48d9fb6de8c130cd7140aa",
+  "inc": {},
+  "model": "rule:call_args_calls_78da21",
+  "sha": "baf96857bd8763fc5def49b5efcd7932e09d92c3",
+  "ts": "2026-12-30T12:23:03",
+  "was": "call args"
  },
  "10016f10": {
   "attempt": 1,
@@ -1711,6 +1733,18 @@
   "sha": "a947ae9eb8e3cf8f373fa2d39c0d2b009dee6f87",
   "ts": "2026-12-26T14:02:10",
   "was": "eax"
+ },
+ "100f0c80": {
+  "attempt": 1,
+  "file": "src/native/free/send_0x0FA_myroom_layout_100f0c80.c",
+  "hsha": "f83c8728b9accdf829a0569be964b90ec026cd1c",
+  "inc": {
+   "gcZoneSendQueSearch_100fc3c0.h": "dc312f16f955e36fb6b03cb8169a2de82fbc3dda"
+  },
+  "model": "qwen4",
+  "sha": "5ac89d5014cffa91ed43abc211d4635d67a9ff4c",
+  "ts": "2026-12-30T12:26:50",
+  "was": "fault"
  },
  "100f12c0": {
   "attempt": 1,
@@ -8125,6 +8159,18 @@
   "ts": "2026-12-29T23:38:25",
   "was": "edx"
  },
+ "102a61a0": {
+  "attempt": 1,
+  "file": "src/native/free/sqimTM2MipMapHeaderDump_102a61a0.c",
+  "hsha": "7c759542c9018c5638d4e36a6f21c24a96cdb983",
+  "inc": {
+   "sq_debug_printf_102858b0.h": "06def1bc211997b67d90eb2b6af551fe0965078d"
+  },
+  "model": "qwen4",
+  "sha": "4c2e0fb1894f9fba28e72cfb81ccaaa76ded1aac",
+  "ts": "2026-12-30T12:26:01",
+  "was": "edx"
+ },
  "102aa380": {
   "attempt": 1,
   "file": "src/native/free/sqshTriStripValidate_102aa380.c",
@@ -8172,6 +8218,19 @@
   "sha": "953838d9ba0eb1a76d54bd2171c7b0b92b35256b",
   "ts": "2026-12-29T23:34:00",
   "was": "edx"
+ },
+ "102b6d90": {
+  "attempt": 1,
+  "file": "src/native/free/game_in_file_sqshSuQuadMesh_b_102b6d90.c",
+  "hsha": "ae21ba5b600fda95774c3a87f49178ee1ae07b66",
+  "inc": {
+   "SqObject_Release_10285760.h": "5144b79f40820b06b791abc4998b45202746d258",
+   "sqMemFree_10276110.h": "8ec74239abaa847d8d70670bd3b9b0094ffd3857"
+  },
+  "model": "flash",
+  "sha": "a462650c55fd251187f003f488afae47584bdefe",
+  "ts": "2026-12-30T12:29:18",
+  "was": "fault"
  },
  "102bc450": {
   "attempt": 1,

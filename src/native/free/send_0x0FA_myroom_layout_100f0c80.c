@@ -15,7 +15,7 @@ void send_0x0FA_myroom_layout(uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t 
     uintptr_t pnx_callee_ecx = 0u;
     *out_ebx = 0u;
     struct o_100f0c80_v7 *iVar1;
-    iVar1 = ((struct o_100f0c80_v7 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0xfa, 0, 0, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 0xfa, out_eax, &pnx_callee_ecx, out_edx, 0xfa, 0xfa, 0));
+    iVar1 = ((struct o_100f0c80_v7 *)gcZoneSendQueSearch(0xfa, 0, 0, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 0xfa, out_eax, &pnx_callee_ecx, out_edx, 0xfa, 0xfa, 0));
     if (iVar1 == 0)
     {
         *out_eax = 0;
