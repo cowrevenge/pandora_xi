@@ -1,6 +1,6 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-30T14:50:45. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-30T15:06:40. Do not edit.
 
 | | units |
 | :-- | --: |
@@ -16,24 +16,24 @@ Written by tools/pnx_rules.py at 2026-12-30T14:50:45. Do not edit.
 | out-of-region-write.no-calls | 291 | 6 | 0 |
 | eax.ours-is-0.calls | 250 | 6 | 0 |
 | call-args.calls | 232 | 6 | 14 |
-| out-of-region-write.calls | 158 | 4 | 0 |
-| eax.other-value.calls | 136 | 3 | 1 |
+| out-of-region-write.calls | 158 | 5 | 0 |
+| eax.other-value.calls | 136 | 4 | 1 |
 | no-clean-state.calls | 98 | 0 | 0 |
-| memory.no-calls | 92 | 2 | 0 |
+| memory.no-calls | 92 | 3 | 0 |
 | edx.other-value.calls.signature-has-no-way-out | 86 | 0 | 0 |
 | edx.other-value.calls | 78 | 2 | 0 |
 | fault.ours-only.calls.float | 72 | 2 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out.float | 71 | 0 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out | 61 | 0 | 0 |
-| fpu-control-word.calls.float | 60 | 1 | 0 |
+| fpu-control-word.calls.float | 60 | 2 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out | 59 | 0 | 0 |
 | eax.original-is-0.calls | 42 | 1 | 0 |
 | memory.no-calls.float | 39 | 1 | 0 |
 | call-count.calls | 36 | 1 | 0 |
 | edx.original-is-0.calls | 35 | 1 | 0 |
-| direction-flag.calls | 30 | 0 | 0 |
-| eax.other-value.no-calls | 29 | 0 | 0 |
-| eax.other-value.calls.float | 28 | 0 | 0 |
+| direction-flag.calls | 30 | 1 | 0 |
+| eax.other-value.no-calls | 29 | 1 | 0 |
+| eax.other-value.calls.float | 28 | 1 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out.float | 27 | 0 | 0 |
 | memory.calls.float | 27 | 0 | 0 |
 | eax.ours-is-0.calls.float | 23 | 0 | 0 |
