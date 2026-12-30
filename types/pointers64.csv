@@ -17095,6 +17095,7 @@ parameter,101bf8b0 XiFileImpl_fn_101bf8b0,in_esi,uint32_t,1,passed on or copied 
 parameter,101bf8b0 XiFileImpl_fn_101bf8b0,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101bf970 TextInputFiles_QueueFileNumKind2,arg1,uint32_t,1,passed on or copied as one
 parameter,101bf970 TextInputFiles_QueueFileNumKind2,arg3,uint32_t,1,passed on or copied as one
+parameter,101bf970 TextInputFiles_QueueFileNumKind2,arg5,uint32_t,1,passed on or copied as one
 parameter,101bf970 TextInputFiles_QueueFileNumKind2,in_af,uint32_t,1,passed on or copied as one
 parameter,101bf970 TextInputFiles_QueueFileNumKind2,in_df,uint32_t,1,passed on or copied as one
 parameter,101bf970 TextInputFiles_QueueFileNumKind2,in_ebp,uint32_t,1,passed on or copied as one
@@ -17463,6 +17464,7 @@ parameter,101c4740 TextInputFiles_ForwardOrExit,pnx_sp0_src,uint32_t,1,used as a
 parameter,101c4790 TextInputFiles_FileMngSubmitPathKind1,in_eax,uint32_t,1,passed on or copied as one
 parameter,101c47b0 TextInputFiles_FileMngSubmitPath3F4Kind1,in_eax,uint32_t,1,passed on or copied as one
 parameter,101c47d0 XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load,arg3,uint32_t,1,passed on or copied as one
+parameter,101c4820 TextInputFiles_FileMngQueueFileNumKind2,arg_0x10,uintptr_t,1,passed on or copied as one
 parameter,101c4820 TextInputFiles_FileMngQueueFileNumKind2,arg_0x8,uintptr_t,1,passed on or copied as one
 parameter,101c4820 TextInputFiles_FileMngQueueFileNumKind2,arg_0xc,uintptr_t,1,passed on or copied as one
 parameter,101c4820 TextInputFiles_FileMngQueueFileNumKind2,in_edx,uintptr_t,1,passed on or copied as one
@@ -23252,7 +23254,6 @@ parameter,10250b00 StDancer_restart_timer_inner_step,param_1,uint32_t,1,used as 
 parameter,10250b30 StAvatar_SetLock,arg2,uint32_t,1,passed on or copied as one
 parameter,10250b30 StAvatar_SetLock,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10250c40 StAvatarGetMonolith,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10250dd0 StChannelItem_Load,arg2,uintptr_t,1,passed on or copied as one
 parameter,10250e30 StChannel_AllocFromPool,in_df,uint32_t,1,passed on or copied as one
 parameter,10250e30 StChannel_AllocFromPool,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10250e30 StChannel_AllocFromPool,in_ebx,uint32_t,1,passed on or copied as one

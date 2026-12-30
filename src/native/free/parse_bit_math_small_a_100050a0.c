@@ -5,7 +5,7 @@
 void parse_bit_math_small_a(struct o_10005080_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     *out_eax = param_2;
-    if (param_2 < 0x200)
+    if ((int32_t)param_2 < 0x200)
     {
         *out_eax = (uint32_t)((((int32_t)param_1->a_4[(int32_t)param_2]) << 0x1e) >> 0x1f);
         return;

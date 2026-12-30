@@ -4,8 +4,8 @@
 
 void XiEvent_CodeYield2(struct o_100b0380_0 *param_1)
 {
-    param_1->f_256 = (uint16_t)((uint32_t)(param_1->f_256 + 1));
-    param_1->f_25a = (uint8_t)1;
+    *(uint16_t *)&param_1->f_256 = (uint16_t)((uint16_t)((uint32_t)(param_1->f_256 + 1)));
+    *(uint8_t *)&param_1->f_25a = (uint8_t)((uint8_t)1);
     return;
 }
 

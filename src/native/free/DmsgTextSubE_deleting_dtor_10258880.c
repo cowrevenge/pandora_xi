@@ -17,7 +17,7 @@ uintptr_t DmsgTextSubE_deleting_dtor(uintptr_t *self, uint32_t arg1, uint32_t in
     uint32_t t3;
     uint32_t t4;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)((XI_AT(-4) DmsgTextSubE_wraps_dtor(self, eax, out_ecx, out_edx, &pnx_callee_esi)), 0u));
+    t1 = (uint32_t)((uint32_t)((XI_AT(-4) DmsgTextSubE_wraps_dtor(self, 0u, out_ecx, out_edx, &pnx_callee_esi)), 0u));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (!(arg1 & 1u))

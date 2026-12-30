@@ -1,48 +1,48 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-30T16:31:57. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-30T17:22:24. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 6848 |
-| fail for their own reason | 3349 |
-| waits for a function it calls | 278 |
+| gold, true 64-bit | 6854 |
+| fail for their own reason | 3357 |
+| waits for a function it calls | 279 |
 | changed since it was judged | 88 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 738 | 12 | 0 |
-| memory.calls | 296 | 6 | 2 |
+| fault.ours-only.calls | 735 | 12 | 0 |
+| memory.calls | 299 | 6 | 2 |
 | out-of-region-write.no-calls | 291 | 6 | 0 |
-| eax.ours-is-0.calls | 250 | 6 | 0 |
-| call-args.calls | 230 | 6 | 14 |
-| out-of-region-write.calls | 159 | 6 | 0 |
+| eax.ours-is-0.calls | 252 | 6 | 0 |
+| call-args.calls | 233 | 6 | 14 |
+| out-of-region-write.calls | 160 | 6 | 0 |
 | eax.other-value.calls | 136 | 6 | 1 |
-| no-clean-state.calls | 109 | 0 | 0 |
-| memory.no-calls | 92 | 5 | 0 |
-| edx.other-value.calls.signature-has-no-way-out | 86 | 0 | 0 |
-| edx.other-value.calls | 79 | 4 | 0 |
+| no-clean-state.calls | 111 | 0 | 0 |
+| memory.no-calls | 91 | 6 | 0 |
+| edx.other-value.calls.signature-has-no-way-out | 85 | 0 | 0 |
+| edx.other-value.calls | 78 | 5 | 0 |
 | fault.ours-only.calls.float | 72 | 4 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out.float | 71 | 0 | 0 |
-| eax.ours-is-0.calls.signature-has-no-way-out | 64 | 0 | 0 |
+| eax.ours-is-0.calls.signature-has-no-way-out | 66 | 0 | 0 |
 | fpu-control-word.calls.float | 60 | 3 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out | 59 | 0 | 0 |
 | eax.original-is-0.calls | 41 | 2 | 0 |
 | memory.no-calls.float | 39 | 2 | 0 |
-| edx.original-is-0.calls | 35 | 1 | 0 |
-| call-count.calls | 35 | 1 | 0 |
-| direction-flag.calls | 30 | 1 | 0 |
+| edx.original-is-0.calls | 35 | 2 | 0 |
+| call-count.calls | 35 | 2 | 0 |
+| eax.other-value.calls.float | 29 | 2 | 0 |
+| direction-flag.calls | 29 | 1 | 0 |
 | eax.other-value.no-calls | 29 | 1 | 0 |
-| eax.other-value.calls.float | 28 | 1 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out.float | 27 | 0 | 0 |
 | memory.calls.float | 27 | 1 | 0 |
 | eax.ours-is-0.calls.float | 23 | 1 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 23 | 0 | 0 |
 | esp.calls | 21 | 1 | 0 |
 | out-of-region-write.no-calls.float | 20 | 1 | 0 |
-| eax.ours-is-0.no-calls | 18 | 0 | 0 |
 | callee-saved-register.esi.other-value.calls.signature-has-no-way-out | 17 | 0 | 0 |
-| call-args.calls.float | 15 | 0 | 0 |
+| eax.ours-is-0.no-calls | 17 | 1 | 1 |
+| call-args.calls.float | 15 | 1 | 0 |
 | edx.ours-is-0.calls.signature-has-no-way-out | 14 | 0 | 0 |
 | edx.ours-is-0.calls | 14 | 0 | 0 |
 | fault.ours-only.no-calls | 13 | 0 | 0 |
@@ -50,18 +50,18 @@ Written by tools/pnx_rules.py at 2026-12-30T16:31:57. Do not edit.
 | out-of-region-write.calls.float | 10 | 0 | 0 |
 | edx.other-value.calls.signature-has-no-way-out.float | 6 | 0 | 0 |
 | edx.other-value.calls.float | 5 | 0 | 0 |
-| eax.original-is-0.calls.float | 4 | 0 | 0 |
+| no-clean-state.calls.float | 5 | 0 | 0 |
 
-Rules that made gold: 11, in notes/rules. Every try: notes/rules.tsv.
+Rules that made gold: 12, in notes/rules. Every try: notes/rules.tsv.
 
 ## Groups no change inside a function can fix
 
 The function has no parameter to hand the register back, or the test found no clean input. The converter has to change. Report the numbers, do not work on them.
 
-- no-clean-state.calls: 109 units, for example 1019c5b0, 10216460, 10216470, 1019c580
-- edx.other-value.calls.signature-has-no-way-out: 86 units, for example 10028700, 10205640, 10136f90, 101398c0
+- no-clean-state.calls: 111 units, for example 1019c5b0, 10216460, 10216470, 1019c580
+- edx.other-value.calls.signature-has-no-way-out: 85 units, for example 10028700, 10205640, 10136f90, 101398c0
 - eax.ours-is-0.no-calls.signature-has-no-way-out.float: 71 units, for example 102744e0, 1024b980, 1028f480, 1028f220
-- eax.ours-is-0.calls.signature-has-no-way-out: 64 units, for example 10227e90, 103100bd, 10310ee0, 10310f38
+- eax.ours-is-0.calls.signature-has-no-way-out: 66 units, for example 10227e90, 103100bd, 10310ee0, 10310f38
 - eax.ours-is-0.no-calls.signature-has-no-way-out: 59 units, for example 1022b280, 10087aa0, 1031e120, 1031e12c
 - eax.ours-is-0.calls.signature-has-no-way-out.float: 27 units, for example 102d6230, 1025ca00, 1006ac40, 10274dc0
 - callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float: 23 units, for example 102e5b83, 102e601c, 102e60b2, 1018b960
@@ -69,12 +69,13 @@ The function has no parameter to hand the register back, or the test found no cl
 - edx.ours-is-0.calls.signature-has-no-way-out: 14 units, for example 10312fd6, 1002c750, 1014c180, 10191b60
 - edx.original-is-0.calls.signature-has-no-way-out: 12 units, for example 10166300, 101646a0, 101d1ac0, 10197f90
 - edx.other-value.calls.signature-has-no-way-out.float: 6 units, for example 101ae7d0, 10275040, 10274630, 10292fa0
+- no-clean-state.calls.float: 5 units, for example 10177cd0, 100612b0, 10044590, 100631b0
 - callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out: 4 units, for example 10136950, 10136ec0, 101f6870, 102efcb9
-- no-clean-state.calls.float: 4 units, for example 100612b0, 10044590, 100631b0, 10244990
 - eax.other-value.calls.signature-has-no-way-out: 3 units, for example 1018ada0, 10186d00, 10186db0
 - eax.original-is-0.calls.signature-has-no-way-out: 2 units, for example 100d1c30, 100a0080
 - edx.original-is-0.calls.signature-has-no-way-out.float: 2 units, for example 101d0780, 1007b9d0
 - callee-saved-register.edi.ours-is-0.calls.signature-has-no-way-out.float: 1 units, for example 102e5fdf
+- callee-saved-register.edi.original-is-0.calls.signature-has-no-way-out: 1 units, for example 103133e3
 - edx.ours-is-0.calls.signature-has-no-way-out.float: 1 units, for example 10226520
 - callee-saved-register.esi.original-is-0.calls.signature-has-no-way-out: 1 units, for example 10258790
 - callee-saved-register.ebx.other-value.calls.signature-has-no-way-out.float: 1 units, for example 101cd290
@@ -85,7 +86,7 @@ The function has no parameter to hand the register back, or the test found no cl
 
 These need a look by hand (`show`), or a change of the converter. Report them.
 
-### fault.ours-only.calls, 738 units
+### fault.ours-only.calls, 735 units
 
 for example 102d6280, 102d6250, 101fb770, 101c4c10, 101a7d00, 10201c50
 
@@ -213,7 +214,7 @@ def fix(unit, ref, shim, ev):
 
 ```
 
-### eax.ours-is-0.calls, 250 units
+### eax.ours-is-0.calls, 252 units
 
 for example 10152be0, 102104f0, 10152d60, 101ed550, 10210520, 101dc650
 
@@ -280,7 +281,7 @@ def fix(unit, ref, shim, ev):
  
 ```
 
-### out-of-region-write.calls, 159 units
+### out-of-region-write.calls, 160 units
 
 for example 1020a730, 1030ffd6, 10026970, 1001e3b0, 1001e760, 1001ec90
 
@@ -339,6 +340,63 @@ def fix(unit, ref, shim, ev):
     current_args = call_match.group(2)
     
     # Parse current arg
+```
+
+### memory.no-calls, 91 units
+
+for example 100c3200, 10273890, 100f9740, 1028ec50, 1028f240, 10206b20
+
+```
+RULE by basalt1:
+import re
+
+def fix(unit, ref, shim, ev):
+    if not unit or not ref:
+        return None
+
+    # Only repair functions whose reference proves direct guest stores.
+    if not re.search(r'\bwr(?:8|16|32)\s*\(', ref):
+        return None
+
+    # Collect reference stores.  We only need the width and the byte offset.
+    # The unit already contains the intended value expression.
+    stores = {}
+
+    store_re = re.compile(
+        r'\bwr(8|16|32)\s*\(\s*'
+        r'(?:\(uint32_t\)\s*)?\('
+        r'([^,]+?)'
+        r'\s*\)\s*,\s*'
+        r'(.+?)'
+        r'\s*\)\s*;'
+    )
+
+    for m in store_re.finditer(ref):
+        width = int(m.group(1))
+        addr = m.group(2).strip()
+
+        # Recognize common lifted address forms:
+        #   base + 0x30u
+        #   (uint32_t)(base + 0x30u)
+        #   base + 0x30u + ...
+        #   idx * 0x30u + base + 0x28u
+        #
+        # We key only by the final constant offset, because the unit has
+        # already typed the base expression into struct/array form.
+        offsets = [int(x, 16) for x in re.findall(r'0x([0-9a-fA-F]+)u?', addr)]
+        if not offsets:
+            continue
+
+        # Use the last constant offset as the field offset.  In these lifted
+        # stores the final offset is the field being written.
+        off = offsets[-1]
+        stores[off] = width
+
+    if not stores:
+        return None
+
+    # Work only inside the function body.  Never touch #include/#define lines,
+    # the signature, or anything 
 ```
 
 ### fpu-control-word.calls.float, 60 units
