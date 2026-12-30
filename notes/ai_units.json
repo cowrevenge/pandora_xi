@@ -1716,6 +1716,20 @@
   "ts": "2026-12-26T14:03:50",
   "was": "eax"
  },
+ "100e8650": {
+  "attempt": 2,
+  "file": "src/native/free/ReqChar_100e8650.c",
+  "hsha": "3b3a839abbb3c8f77046a8a3b1bf06b6f4a20555",
+  "inc": {
+   "DebugReqCharSend_100fc830.h": "098a888dffc3d90a064a7f0ad9bdfcc1017cf9bc",
+   "fn_103128b2_103128b2.h": "905d75f8cd513e21c426de26985a5b21c19bf51e",
+   "gcGmPrintSend_100e84c0.h": "86caa04ee38c9f2c736df7a663746bbf834cab59"
+  },
+  "model": "qwen4",
+  "sha": "6387c8d48b9afd9fe8208a541a3b4ba604f3795e",
+  "ts": "2026-12-30T13:31:47",
+  "was": "fault"
+ },
  "100e9e30": {
   "attempt": 1,
   "file": "src/native/free/RecvGroupAttr_global_state_routine_100e9e30.c",
@@ -2795,6 +2809,22 @@
   "model": "rule:fault_ours_only_calls_ef6464",
   "sha": "a856f2e7172bf47c45ec63565664d62b87f81d0a",
   "ts": "2026-12-29T23:13:07",
+  "was": "fault"
+ },
+ "10135d70": {
+  "attempt": 1,
+  "file": "src/native/free/FFwFontSubA_OnKeyDown_10135d70.c",
+  "hsha": "c223c63861e53ec8ad5bea6e6d22821c4fd8602f",
+  "inc": {
+   "FFwFontSubA_OnKeyDown_inner_step_10135c00.h": "94a496c364c197b9e568ab793d989db57ef73c9a",
+   "FFwFontSubA_OnKeyDown_step_ClipCursor_10135ab0.h": "94993450fd3e4bc732851226d06f3057a146b6db",
+   "FFwFontSubA_OnKeyDown_step_moveCursor_10135c40.h": "6333a3ee73b2a9f144c577aa999367783f1291de",
+   "FFwFontSubA_wraps_assign_next_row_index_10135bd0.h": "18ac8db9cd404943bf451e6f0771d0ade2a8e637",
+   "FFwFontSubA_wraps_assign_next_row_index_a_10135ba0.h": "4085f773f318d7ee635ff5a8f56b49e4ea88ddb1"
+  },
+  "model": "flash",
+  "sha": "e377c8ecffc78c5b2232146ec13dce6ea446dea1",
+  "ts": "2026-12-30T13:42:58",
   "was": "fault"
  },
  "10135e50": {
@@ -7358,6 +7388,18 @@
   "sha": "e06570736f5074cc3e8025f0aa1bdccb1deeee75",
   "ts": "2026-12-26T13:54:11",
   "was": "edx"
+ },
+ "1023da40": {
+  "attempt": 1,
+  "file": "src/native/free/LobbyUiSubA_OnKey_1023da40.c",
+  "hsha": "947dfd720bff6f8c45f627d8b42905a4cfeab4ea",
+  "inc": {
+   "LobbyUiSubA_OnKey_step_EnableDrawButtonALL_10238a10.h": "eac1139716cdb7263702edb06ec10fd1681e4b43"
+  },
+  "model": "flash",
+  "sha": "ff582ce705556bafd3a02f1e96d4fedde94bf9f1",
+  "ts": "2026-12-30T13:48:23",
+  "was": "eax"
  },
  "1023e4d0": {
   "attempt": 1,

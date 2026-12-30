@@ -73,7 +73,7 @@ void FFwFontSubA_OnKeyDown(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_
         case 1:
             ;
         case 2:
-            *out_eax = FFwFontSubA_OnKeyDown_inner_step(-8, param_1, (*out_eax), &pnx_callee_ecx, out_edx);
+            *out_eax = FFwFontSubA_OnKeyDown_inner_step(-8, (uintptr_t)((struct o_10135d70_4 *)(*out_ecx)), param_1, out_eax, &pnx_callee_ecx);
             return;
         case 3:
             ;

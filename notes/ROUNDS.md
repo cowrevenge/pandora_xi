@@ -1,28 +1,28 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-30T13:06:35. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-30T13:49:00. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 6830 |
-| fail for their own reason | 3336 |
-| waits for a function it calls | 280 |
-| changed since it was judged | 92 |
+| gold, true 64-bit | 6840 |
+| fail for their own reason | 3343 |
+| waits for a function it calls | 279 |
+| changed since it was judged | 91 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 744 | 12 | 0 |
-| memory.calls | 294 | 0 | 2 |
+| fault.ours-only.calls | 741 | 12 | 0 |
+| memory.calls | 296 | 4 | 2 |
 | out-of-region-write.no-calls | 291 | 4 | 0 |
-| eax.ours-is-0.calls | 250 | 3 | 0 |
-| call-args.calls | 224 | 2 | 14 |
+| eax.ours-is-0.calls | 250 | 4 | 0 |
+| call-args.calls | 232 | 3 | 14 |
 | out-of-region-write.calls | 158 | 2 | 0 |
 | eax.other-value.calls | 136 | 2 | 1 |
-| no-clean-state.calls | 97 | 0 | 0 |
+| no-clean-state.calls | 98 | 0 | 0 |
 | memory.no-calls | 92 | 1 | 0 |
-| edx.other-value.calls.signature-has-no-way-out | 90 | 0 | 0 |
+| edx.other-value.calls.signature-has-no-way-out | 86 | 0 | 0 |
 | edx.other-value.calls | 78 | 1 | 0 |
-| fault.ours-only.calls.float | 71 | 0 | 0 |
+| fault.ours-only.calls.float | 72 | 1 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out.float | 71 | 0 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out | 61 | 0 | 0 |
 | fpu-control-word.calls.float | 60 | 0 | 0 |
@@ -35,7 +35,7 @@ Written by tools/pnx_rules.py at 2026-12-30T13:06:35. Do not edit.
 | eax.other-value.no-calls | 29 | 0 | 0 |
 | eax.other-value.calls.float | 28 | 0 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out.float | 27 | 0 | 0 |
-| memory.calls.float | 26 | 0 | 0 |
+| memory.calls.float | 27 | 0 | 0 |
 | eax.ours-is-0.calls.float | 23 | 0 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 23 | 0 | 0 |
 | esp.calls | 22 | 0 | 0 |
@@ -46,9 +46,9 @@ Written by tools/pnx_rules.py at 2026-12-30T13:06:35. Do not edit.
 | edx.ours-is-0.calls.signature-has-no-way-out | 14 | 0 | 0 |
 | edx.ours-is-0.calls | 14 | 0 | 0 |
 | fault.ours-only.no-calls | 13 | 0 | 0 |
-| edx.original-is-0.calls.signature-has-no-way-out | 10 | 0 | 0 |
+| edx.original-is-0.calls.signature-has-no-way-out | 12 | 0 | 0 |
 | out-of-region-write.calls.float | 10 | 0 | 0 |
-| edx.other-value.calls.signature-has-no-way-out.float | 7 | 0 | 0 |
+| edx.other-value.calls.signature-has-no-way-out.float | 6 | 0 | 0 |
 | edx.other-value.calls.float | 5 | 0 | 0 |
 | eax.original-is-0.calls.float | 4 | 0 | 0 |
 
@@ -58,8 +58,8 @@ Rules that made gold: 11, in notes/rules. Every try: notes/rules.tsv.
 
 The function has no parameter to hand the register back, or the test found no clean input. The converter has to change. Report the numbers, do not work on them.
 
-- no-clean-state.calls: 97 units, for example 1019c580, 100f1890, 100f1870, 100f18d0
-- edx.other-value.calls.signature-has-no-way-out: 90 units, for example 10028700, 10205640, 10136f90, 101398c0
+- no-clean-state.calls: 98 units, for example 1019c580, 100f1890, 100f1870, 100f18d0
+- edx.other-value.calls.signature-has-no-way-out: 86 units, for example 10028700, 10205640, 10136f90, 101398c0
 - eax.ours-is-0.no-calls.signature-has-no-way-out.float: 71 units, for example 102744e0, 1024b980, 1028f480, 1028f220
 - eax.ours-is-0.calls.signature-has-no-way-out: 61 units, for example 10227e90, 103100bd, 10310ee0, 10310f38
 - eax.ours-is-0.no-calls.signature-has-no-way-out: 59 units, for example 1022b280, 10087aa0, 1031e120, 1031e12c
@@ -67,8 +67,8 @@ The function has no parameter to hand the register back, or the test found no cl
 - callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float: 23 units, for example 102e5b83, 102e601c, 102e60b2, 1018b960
 - callee-saved-register.esi.other-value.calls.signature-has-no-way-out: 17 units, for example 10258650, 10258a20, 10258be0, 10258c60
 - edx.ours-is-0.calls.signature-has-no-way-out: 14 units, for example 10312fd6, 1002c750, 1014c180, 10191b60
-- edx.original-is-0.calls.signature-has-no-way-out: 10 units, for example 10166300, 101646a0, 101d1ac0, 10197f90
-- edx.other-value.calls.signature-has-no-way-out.float: 7 units, for example 101ae7d0, 10275040, 10274630, 10292fa0
+- edx.original-is-0.calls.signature-has-no-way-out: 12 units, for example 10166300, 101646a0, 101d1ac0, 10197f90
+- edx.other-value.calls.signature-has-no-way-out.float: 6 units, for example 101ae7d0, 10275040, 10274630, 10292fa0
 - callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out: 4 units, for example 10136950, 10136ec0, 101f6870, 102efcb9
 - eax.other-value.calls.signature-has-no-way-out: 4 units, for example 10257bc0, 1018ada0, 10186d00, 10186db0
 - no-clean-state.calls.float: 4 units, for example 100612b0, 10044590, 100631b0, 10244990
@@ -85,7 +85,7 @@ The function has no parameter to hand the register back, or the test found no cl
 
 These need a look by hand (`show`), or a change of the converter. Report them.
 
-### fault.ours-only.calls, 744 units
+### fault.ours-only.calls, 741 units
 
 for example 102d6280, 102d6250, 101fb770, 101c4c10, 101a7d00, 10201c50
 

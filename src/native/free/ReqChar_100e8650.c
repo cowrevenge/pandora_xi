@@ -31,7 +31,7 @@ uint32_t ReqChar(void *self, uintptr_t arg1, uint32_t in_edx, uintptr_t *out_ecx
     uintptr_t t8;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((uint32_t)gcGmPrintSend(-12, (uintptr_t)(&g_10361fd8), 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_10361fd8)));
+    t1 = ((uint32_t)gcGmPrintSend(-4, (uintptr_t)(&g_10361fd8), 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_10361fd8)));
     t2 = (uintptr_t)((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
@@ -39,7 +39,7 @@ uint32_t ReqChar(void *self, uintptr_t arg1, uint32_t in_edx, uintptr_t *out_ecx
     t5 = (uintptr_t)((void *)(*out_ecx));
     t6 = (uint32_t)(*out_edx);
     *out_edx = t6;
-    t7 = (XI_AT(-40) DebugReqCharSend(((void *)(*out_ecx)), 0x200u, (uint16_t)t4, 0x3e8u, 0u, 0u, (uint32_t)(*out_edx), &pnx_callee_eax, out_ecx, out_edx));
+    t7 = (XI_AT(-4) DebugReqCharSend(((void *)(*out_ecx)), 0x200u, (uint16_t)t4, 0x3e8u, 0u, 0u, (uint32_t)(*out_edx), &pnx_callee_eax, out_ecx, out_edx));
     t8 = (*out_edx);
     *out_edx = t8;
     return t7;
