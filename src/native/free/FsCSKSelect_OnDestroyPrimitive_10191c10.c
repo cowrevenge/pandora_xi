@@ -38,6 +38,7 @@ void FsCSKSelect_OnDestroyPrimitive(struct o_1000f790_v123 *self, uint32_t in_ed
         edx = t2;
     }
     *out_edi = in_edi;
+    *out_eax = eax;
     *out_edx = edx;
     return;
 }
