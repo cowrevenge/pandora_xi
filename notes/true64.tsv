@@ -563,7 +563,7 @@ entry	state	tier	needs	file
 10024220	true64	fail	-	free/SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b_10024220.c
 10024330	true64	fail	-	free/SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_a_10024330.c
 100243c0	true64	fail	-	free/SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_100243c0.c
-10024900	true64	error	-	free/cloth_skin_apply_step_sceVu0Normalize_10024900.c
+10024900	true64	hang	-	free/cloth_skin_apply_step_sceVu0Normalize_10024900.c
 10025010	true64	gold	-	KzOSM/KzOSM_fn_10025010_10025010.c
 10025090	true64	gold	-	free/CYyModelDt_return_false_10025090.c
 100250a0	true64	gold	-	free/CYyModelDtStreamed_ScalarDeletingDtor_100250a0.c
@@ -3445,7 +3445,7 @@ entry	state	tier	needs	file
 100e8580	true64	fail	-	free/gcGmCommandSend_100e8580.c
 100e85d0	true64	fail	-	free/gcGmCommandSet_100e85d0.c
 100e8620	true64	gold	-	free/POL_global_state_small_100e8620.c
-100e8650	true64	fail	-	free/ReqChar_100e8650.c
+100e8650	true64	gold	-	free/ReqChar_100e8650.c
 100e88c0	true64	fail	-	free/RecvGmCommand_100e88c0.c
 100e8900	true64	gold	-	free/RecvNaraku_100e8900.c
 100e8910	true64	gold	-	free/PosList_100e8910.c
@@ -4770,7 +4770,7 @@ entry	state	tier	needs	file
 101356c0	true64	gold	-	free/AbilitySortMenuSubB_OnKeyDown_shared_step_101356c0.c
 10135880	true64	fail	-	free/FFwFontSubA_deleting_dtor_10135880.c
 101358b0	true64	gold	-	free/FFwFontSubA_OnCreate_101358b0.c
-10135d70	true64	fail	-	free/FFwFontSubA_OnKeyDown_10135d70.c
+10135d70	true64	gold	-	free/FFwFontSubA_OnKeyDown_10135d70.c
 10135e50	true64	gold	-	free/FFwFontSubA_logic_small_10135e50.c
 10136070	true64	fail	-	free/CTkItemData_LoadItemDataNow_NOICON_wrapper_10136070.c
 10136240	true64	gold	-	free/AbilitySortMenuSubB_OnDrawPrimitive_10136240.c
@@ -5265,7 +5265,7 @@ entry	state	tier	needs	file
 101532f0	true64	gold	-	free/sjis_pair_is_legal_101532f0.c
 10153af0	true64	fail	-	free/TargetMenu_LoadMessageBlocksSetA_10153af0.c
 10153b30	true64	fail	-	free/TargetMenu_LoadMessageBlocksSetB_10153b30.c
-10153c10	true64	hang	-	free/TargetMenu_LoadAllMessageTables_10153c10.c
+10153c10	true64	gold	-	free/TargetMenu_LoadAllMessageTables_10153c10.c
 10153ed0	true64	gold	-	free/TargetMenu_LoadStringTable_wrapper_10153ed0.c
 10153ef0	true64	fail	-	free/TargetMenu_LoadStringTable_10153ef0.c
 10153f80	true64	gold	-	free/CTkMenuPrimitive_set_base_vtable_10153f80.c
@@ -8207,7 +8207,7 @@ entry	state	tier	needs	file
 1023c460	true64	gold	-	free/CIwWarnMenu_OnKeyDown_1023c460.c
 1023d630	true64	gold	-	free/LobbyUi_ConstructBase_1023d630.c
 1023da20	true64	gold	-	free/IwSetErrorString2_1023da20.c
-1023da40	true64	fail	-	free/LobbyUiSubA_OnKey_1023da40.c
+1023da40	true64	gold	-	free/LobbyUiSubA_OnKey_1023da40.c
 1023da60	true64	gold	-	free/CIwPassMenu_OnDrawPrimitive_get_member_helper_1023da60.c
 1023df00	true64	gold	-	free/IwClearCharInfo_1023df00.c
 1023e350	true64	gold	-	free/Iw_menu_ptc_yesn_wrapper_1023e350.c
@@ -8433,7 +8433,7 @@ entry	state	tier	needs	file
 10255d80	true64	gold	-	free/game_do_game_do_std_do_std_Xran_b_shared_step_inner_step_10255d80.c
 10255db0	true64	gold	-	free/game_do_std_noop_indirect_a_inner_step_10255db0.c
 10256530	true64	fail	-	free/game_do_std_noop_indirect_a_shared_step_10256530.c
-10256ad0	true64	error	-	free/game_do_std_do_std_do_std_Xran_c_step_game_do_std_Xran_b_10256ad0.c
+10256ad0	true64	fail	-	free/game_do_std_do_std_do_std_Xran_c_step_game_do_std_Xran_b_10256ad0.c
 10256ec0	true64	gold	-	free/game_do_game_do_std_Xran_shared_step_d_10256ec0.c
 102570f0	true64	gold	-	free/game_do_game_do_std_Xran_shared_step_a_102570f0.c
 10257290	true64	gold	-	free/game_do_game_do_std_Xran_shared_step_10257290.c
@@ -9808,7 +9808,7 @@ entry	state	tier	needs	file
 102a3830	true64	fail	-	free/Sqgx_in_file_sqArray_c_102a3830.c
 102a3860	true64	gold	-	free/Sqgx_in_file_sqArray_a_102a3860.c
 102a38d0	true64	fail	-	free/Sqgx_in_file_sqArray_102a38d0.c
-102a3930	true64	error	-	free/sqArrayPrint_102a3930.c
+102a3930	true64	fail	-	free/sqArrayPrint_102a3930.c
 102a3a90	true64	fail	-	free/Sqgx_compute_indirect_102a3a90.c
 102a3af0	true64	gold	-	free/Sqgx_read_members_indirect_102a3af0.c
 102a3b00	true64	gold	-	free/sqArrayAddAfter_shared_step_102a3b00.c

@@ -1,18 +1,18 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-30T13:49:00. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-30T14:11:58. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 6840 |
+| gold, true 64-bit | 6844 |
 | fail for their own reason | 3343 |
 | waits for a function it calls | 279 |
-| changed since it was judged | 91 |
+| changed since it was judged | 88 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
 | fault.ours-only.calls | 741 | 12 | 0 |
-| memory.calls | 296 | 4 | 2 |
+| memory.calls | 296 | 5 | 2 |
 | out-of-region-write.no-calls | 291 | 4 | 0 |
 | eax.ours-is-0.calls | 250 | 4 | 0 |
 | call-args.calls | 232 | 3 | 14 |
@@ -25,7 +25,7 @@ Written by tools/pnx_rules.py at 2026-12-30T13:49:00. Do not edit.
 | fault.ours-only.calls.float | 72 | 1 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out.float | 71 | 0 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out | 61 | 0 | 0 |
-| fpu-control-word.calls.float | 60 | 0 | 0 |
+| fpu-control-word.calls.float | 60 | 1 | 0 |
 | eax.ours-is-0.no-calls.signature-has-no-way-out | 59 | 0 | 0 |
 | eax.original-is-0.calls | 42 | 0 | 0 |
 | memory.no-calls.float | 39 | 0 | 0 |
