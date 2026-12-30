@@ -23685,7 +23685,7 @@ parameter,10260be0 CBaseVideoRenderer_JoinFilterGraph,in_ebx,uint32_t,1,passed o
 parameter,10260be0 CBaseVideoRenderer_JoinFilterGraph,in_fs_base,uint32_t,1,passed on or copied as one
 parameter,10260be0 CBaseVideoRenderer_JoinFilterGraph,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10260ce0 CreatePosPassThru,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10260d80 CBaseMediaFilter_ctor,arg2,uintptr_t,1,passed on or copied as one
+parameter,10260d80 CBaseMediaFilter_ctor,arg1,uintptr_t,1,passed on or copied as one
 parameter,10260e30 CBaseMediaFilter_NonDelegatingQueryInterface,arg3,uint32_t,1,passed on or copied as one
 parameter,10260e30 CBaseMediaFilter_NonDelegatingQueryInterface,arg_0x4,uint32_t,1,passed on or copied as one
 parameter,10260e30 CBaseMediaFilter_NonDelegatingQueryInterface,arg_0xc,uint32_t,1,passed on or copied as one

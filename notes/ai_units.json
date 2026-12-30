@@ -231,6 +231,18 @@
   "ts": "2026-12-28T08:47:41",
   "was": "memory"
  },
+ "1001b870": {
+  "attempt": 1,
+  "file": "src/native/free/KzAfb_dtor_1001b870.c",
+  "hsha": "d0afc820caa081c941bbdda2b26b2ba75a619397",
+  "inc": {
+   "KzAfterImage_dtor_1001b820.h": "fc3481dbeea5e2e7ce44b1e09aa1f56462ee8e3b"
+  },
+  "model": "flash",
+  "sha": "82f506f2d4e0548d9338ca83949d75a1472f87d7",
+  "ts": "2026-12-30T10:27:53",
+  "was": "callee-saved register"
+ },
  "10021d50": {
   "attempt": 1,
   "file": "src/native/free/YmCameraManager_GetDirection_10021d50.c",
@@ -859,6 +871,18 @@
   "sha": "214933ab146916060e02e27dab8aee9a56e50c2c",
   "ts": "2026-12-29T23:12:56",
   "was": "fault"
+ },
+ "10082180": {
+  "attempt": 1,
+  "file": "src/native/free/XiActor_GetEidMatrix_10082180.c",
+  "hsha": "1a552e92df3f45d69301c22c97d86dfe2f8d24fd",
+  "inc": {
+   "XiActor_build_rotation_matrix_10027c70.h": "5d7590ee2a432c9c36978e0b602f0a3732beda3d"
+  },
+  "model": "flash",
+  "sha": "988be2455c06a77551d07c98bd3125c8f8cd8978",
+  "ts": "2026-12-30T10:28:47",
+  "was": "callee-saved register"
  },
  "10083f00": {
   "attempt": 1,
@@ -2400,6 +2424,19 @@
   "sha": "786ad3f5fd27b1eae14fbcc478039324c787c943",
   "ts": "2026-12-29T23:11:48",
   "was": "fault"
+ },
+ "1012aed0": {
+  "attempt": 1,
+  "file": "src/native/menu_actionm1/menu_actionm1_fn_1012aed0_1012aed0.c",
+  "hsha": "ebccf1095e449c55c754565d60e0dea9fdaff406",
+  "inc": {
+   "XiActorHandle_GetActor_10081550.h": "d3767707bcabdf61030b859c6f59a12a8b070f74",
+   "XiActor_get_target_actor_1008e220.h": "e5253a62f441dda511679074c7a858051db2d93f"
+  },
+  "model": "qwen4",
+  "sha": "903f5f215e4b11ddf0784b6051032648da70ed1b",
+  "ts": "2026-12-30T10:01:30",
+  "was": "callee-saved register"
  },
  "1012bf20": {
   "attempt": 1,
@@ -4950,6 +4987,19 @@
   "ts": "2026-12-27T19:29:01",
   "was": "fault"
  },
+ "101ca4e0": {
+  "attempt": 1,
+  "file": "src/native/menu_cnqframe/menu_cnqframe_fn_101ca4e0_101ca4e0.c",
+  "hsha": "0b0de333b2e0a5b4c875245a3d48e7da2082d7cb",
+  "inc": {
+   "font_char_advance_width_101ca390.h": "19b40590c9666b573c12a4deaaaaab5ca8494693",
+   "menu_cnqframe_fn_1011ce80_1011ce80.h": "a73f65cfac8136fc24deb2799b31b49fb4f41b8d"
+  },
+  "model": "flash",
+  "sha": "8ea4cd8d2ec37140833ffa2d1a36cb3bb2844782",
+  "ts": "2026-12-30T10:28:13",
+  "was": "fault"
+ },
  "101cb760": {
   "attempt": 1,
   "file": "src/native/free/forward_to_SetLocate_call_helper_indirect_stub_101cb760.c",
@@ -6240,6 +6290,19 @@
   "ts": "2026-12-26T18:49:27",
   "was": "fault"
  },
+ "10203430": {
+  "attempt": 1,
+  "file": "src/native/free/YkWindows_GetSelectedActer_10203430.c",
+  "hsha": "b258b6c05e9391dbc681dee79f51eed231f0dfb4",
+  "inc": {
+   "YkWndPartyList_fn_102033c0_102033c0.h": "bbf3b150f7becac3981fccb07feaec3f18591dcb",
+   "menu_raid2_fn_101cc550_101cc550.h": "c24edee3272ef71e447a3d0922a1a9bc668dd3e8"
+  },
+  "model": "flash",
+  "sha": "1f60f42e5c7ee5233591fac8861803196562f022",
+  "ts": "2026-12-30T10:20:58",
+  "was": "call count"
+ },
  "10203520": {
   "attempt": 1,
   "file": "src/native/free/YkPartyListBase_CheckPartyActor_10203520.c",
@@ -6921,6 +6984,20 @@
   "ts": "2026-12-26T14:56:06",
   "was": "memory"
  },
+ "10231300": {
+  "attempt": 1,
+  "file": "src/native/free/get_do_menu_button_draw_shape_10231300.c",
+  "hsha": "bc159237c6cbed30821bdb539a26dec47f40819d",
+  "inc": {
+   "get_font_by_index_101c8c30.h": "493cab33c070b4f975548f313562081891269d0b",
+   "menu_button_draw_shape_101170f0.h": "a4bb77da26c9669cdacab3e5dab64fec58f4ad5c",
+   "menu_do_menu_button_rect_get_a_10117150.h": "82eaa7928a31b6b1ddce1c572ae7ac9ceacff08a"
+  },
+  "model": "flash",
+  "sha": "ff7570ed5095b1856c2d1f8437ca18970e6a5c1f",
+  "ts": "2026-12-30T10:17:41",
+  "was": "callee-saved register"
+ },
  "10231e90": {
   "attempt": 3,
   "file": "src/native/free/MenuPanelsSubD_OnDrawPrimitive_inner_step_shared_step_a_10231e90.c",
@@ -7177,6 +7254,18 @@
   "sha": "f62ba1105269a1f4ad99eca8c50db90381ed43ba",
   "ts": "2026-12-28T11:56:28",
   "was": "eax"
+ },
+ "10260d80": {
+  "attempt": 1,
+  "file": "src/native/free/CBaseMediaFilter_ctor_10260d80.c",
+  "hsha": "99631c729fd8458697fb3ed53d9ec15088ed88ce",
+  "inc": {
+   "CUnknown_ctor_102659d0.h": "b0c757dcbbd1acc7f7aa0eddc34fcad6a36dadb9"
+  },
+  "model": "flash",
+  "sha": "a50f7c5ff8a38214ea517897e537c624b2c85c09",
+  "ts": "2026-12-30T10:06:19",
+  "was": "memory"
  },
  "10261110": {
   "attempt": 1,
@@ -8021,6 +8110,18 @@
   "ts": "2026-12-28T09:02:36",
   "was": "eax"
  },
+ "10327db0": {
+  "attempt": 1,
+  "file": "src/native/free/CMemAllocator_ctor_eh_unwind_10327db0.c",
+  "hsha": "d72fd28d0b52b9b0c8d24bf0de00b84b8ad421e4",
+  "inc": {
+   "operator_delete_10311bf0.h": "49625bae3f226f5d934736f9669b51c924eac5f5"
+  },
+  "model": "rule:hand_negative_offset_read_8518bf",
+  "sha": "aae2c3b7bbf80cb6866f3d0e00eaa2eab123e13d",
+  "ts": "2026-12-30T10:17:18",
+  "was": "call args"
+ },
  "10328070": {
   "attempt": 1,
   "file": "src/native/free/CCmdQueue_EndRun_eh_unwind_10328070.c",
@@ -8051,6 +8152,18 @@
   "ts": "2026-12-26T13:31:06",
   "was": "memory"
  },
+ "10328185": {
+  "attempt": 1,
+  "file": "src/native/free/CD3DXBlt_BltTriangle3D_eh_unwind_0_10328185.c",
+  "hsha": "0de8672e0ad8fdca0643e9d986c9d34086074e18",
+  "inc": {
+   "operator_delete_10311bf0.h": "49625bae3f226f5d934736f9669b51c924eac5f5"
+  },
+  "model": "rule:hand_negative_offset_read_8518bf",
+  "sha": "6df5d6bcf9a1ea67cbe63315b7e0cc4bdc727142",
+  "ts": "2026-12-30T10:17:18",
+  "was": "call args"
+ },
  "103281df": {
   "attempt": 1,
   "file": "src/native/free/CD3DXBlt_BltPoint_eh_unwind_0_103281df.c",
@@ -8062,5 +8175,41 @@
   "sha": "6f9587caadd149897c812e7c298a5ef6438f3b2f",
   "ts": "2026-12-30T00:10:19",
   "was": "fault"
+ },
+ "10328289": {
+  "attempt": 1,
+  "file": "src/native/free/CD3DXBlt_BltTriangle2D_eh_unwind_0_10328289.c",
+  "hsha": "11196db5ba13e6f49a03e4e5248e84366739bedc",
+  "inc": {
+   "operator_delete_10311bf0.h": "49625bae3f226f5d934736f9669b51c924eac5f5"
+  },
+  "model": "rule:hand_negative_offset_read_8518bf",
+  "sha": "3a72db8dfdb03564e6cd6c8d48c9026f4b022a9f",
+  "ts": "2026-12-30T10:17:18",
+  "was": "call args"
+ },
+ "10328293": {
+  "attempt": 1,
+  "file": "src/native/free/CD3DXBlt_BltTriangle2D_eh_unwind_1_10328293.c",
+  "hsha": "4128777250cee355c7671504c78ab096c1e3ab7b",
+  "inc": {
+   "operator_delete_10311bf0.h": "49625bae3f226f5d934736f9669b51c924eac5f5"
+  },
+  "model": "rule:hand_negative_offset_read_8518bf",
+  "sha": "9c9289b3ab5280917ed7fb45c1f201e349ab72ab",
+  "ts": "2026-12-30T10:17:19",
+  "was": "call args"
+ },
+ "103282f3": {
+  "attempt": 1,
+  "file": "src/native/free/CD3DXCodecYUV_ctor_eh_unwind_1_103282f3.c",
+  "hsha": "b69b8945c633e13794e737eed9172c56540f3b71",
+  "inc": {
+   "operator_delete_10311bf0.h": "49625bae3f226f5d934736f9669b51c924eac5f5"
+  },
+  "model": "rule:hand_negative_offset_read_8518bf",
+  "sha": "0ca60bd3bd54663c13bcf109be6d4896f6327468",
+  "ts": "2026-12-30T10:17:19",
+  "was": "call args"
  }
 }

@@ -48,7 +48,7 @@ L_1012aef9:;
     *out_edx = in_edx;
     t1 = (XiActor_get_target_actor((struct o_1008e220_0 *)ecx, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
-    t3 = XiActorHandle_GetActor(-4, (uintptr_t)(&g_1047d600), (*out_edx), esi, &pnx_callee_eax, out_edx);
+    t3 = XiActorHandle_GetActor(-4, (uintptr_t)(&g_1047d600), (*out_edx), 0, &pnx_callee_eax, out_edx);
     if (t3 != 0)
     {
         eax = t3;

@@ -57,9 +57,9 @@ L_101ca4f6:;
     *out_edx = t3;
     t4 = (XI_AT(-12) font_char_advance_width(t1));
     t5 = (*out_edx);
-    if ((*arg_0x4) != 0u)
+    if ((*((uint8_t *)a_4)) != 0u)
     {
-        ecx = (uintptr_t)arg_0x4;
+        ecx = (uintptr_t)a_4;
         edx = t5;
         esi = esi + (uint32_t)t4;
         goto L_101ca4f6;

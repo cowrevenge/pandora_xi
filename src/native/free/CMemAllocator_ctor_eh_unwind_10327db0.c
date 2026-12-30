@@ -9,7 +9,7 @@ uint32_t CMemAllocator_ctor_eh_unwind(struct o_1005e140_0 *ebp, uint32_t edx, ui
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t param = 0u;
-    param = ebp->f_10;
+    param = *(const uint32_t *)((const unsigned char *)(ebp) - 0x10u);
     uint32_t result = (uint32_t)(XI_AT(-8) operator_delete(param, &pnx_callee_eax, &pnx_callee_ecx));
     *out_edx = (uint32_t)(*out_edx);
     return result;

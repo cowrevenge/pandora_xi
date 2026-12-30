@@ -8,7 +8,7 @@ uint32_t CD3DXCodecYUV_ctor_eh_unwind_1(struct o_1005e140_0 *ebp, uint32_t eax, 
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t param = 0u;
-    param = ebp->f_10;
+    param = *(const uint32_t *)((const unsigned char *)(ebp) - 0x10u);
     *out_eax = (XI_AT(-8) operator_delete(param, out_eax, &pnx_callee_ecx));
     return (uint32_t)(*out_eax);
     return 0u;

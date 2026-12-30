@@ -41,7 +41,8 @@ void get_do_menu_button_draw_shape(struct o_1022f5c0_1 *arg4, uint32_t arg1, uin
     uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
-    t1 = (get_font_by_index(1u, out_eax), ((struct o_n8326 **)(*out_eax)));
+    get_font_by_index(1u, out_eax);
+    t1 = (struct o_n8326 **)*out_eax;
     if (t1 != 0)
     {
         esi = t1;

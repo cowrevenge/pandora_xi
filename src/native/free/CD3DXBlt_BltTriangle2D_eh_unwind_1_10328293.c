@@ -8,7 +8,7 @@ uint32_t CD3DXBlt_BltTriangle2D_eh_unwind_1(struct o_100035b0_v27 *ebp, uint32_t
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t param = 0u;
-    param = ebp->f_3c;
+    param = *(const uint32_t *)((const unsigned char *)(ebp) - 0x3cu);
     *out_eax = (XI_AT(-8) operator_delete(param, out_eax, &pnx_callee_ecx));
     return (uint32_t)(*out_eax);
     return 0u;

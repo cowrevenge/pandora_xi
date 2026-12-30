@@ -17,7 +17,7 @@ uintptr_t YkWindows_GetSelectedActer(uintptr_t arg_0x4, uint32_t arg_0x8, uintpt
     uint32_t t1;
     uint32_t t2;
     uintptr_t t3;
-    if (arg_0x8 != 0u)
+    if ((arg_0x8 & 0xffu) != 0u)
     {
         eax = g_106643e0;
         goto L_1020344a;
