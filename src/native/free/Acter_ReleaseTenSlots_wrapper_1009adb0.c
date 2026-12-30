@@ -10,7 +10,7 @@ void Acter_ReleaseTenSlots_wrapper(struct o_1009adb0_0 *param_1, uintptr_t in_ea
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    (XI_AT(-4) XiAtelBuff_fn_10092760((void *)param_1, 0, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi));
+    (XI_AT(-4) XiAtelBuff_fn_10092760((void *)param_1, 0, 0u, 0u, (uintptr_t)(*out_edx), &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi));
     param_1->f_134 = (uint32_t)(param_1->f_134 | 0x1fe);
     return;
 }

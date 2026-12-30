@@ -54,7 +54,7 @@ uintptr_t getKeyboard_wrapper(uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx,
     edx = (uintptr_t)((struct o_10123060_v6 *)eax)->f_8;
 L_1012308a:;
     *out_edx = edx;
-    t1 = ((uint32_t)getKeyboard(-8, 0x0u, (uintptr_t)((void *)(*out_ecx)), 3u, in_edi, edx, in_esi, in_fswx, in_ebx, in_edi, in_esi, 3u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = ((uint32_t)getKeyboard(-8, 0x0u, (uintptr_t)((void *)(*out_ecx)), 3u, in_edi, edx, in_esi, in_fswx, in_ebx, in_edi, in_esi, 3u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (*out_edx);
     d3 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t2;

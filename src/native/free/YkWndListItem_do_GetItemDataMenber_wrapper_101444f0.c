@@ -44,7 +44,7 @@ L_101444fb:;
     t1 = ((uint16_t)eax) + 0x7400u;
     *out_ecx = ecx;
     *out_edx = edx;
-    t2 = YkWndListItem_do_GetItemDataMenber(-8, t1, eax, 0u, 0u, edi, edx, out_edx);
+    t2 = YkWndListItem_do_GetItemDataMenber(-8, t1, 0u, 0u, 0u, 0u, 0u, out_edx);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     eax = t2;

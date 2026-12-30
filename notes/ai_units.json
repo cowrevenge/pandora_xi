@@ -1124,6 +1124,19 @@
   "ts": "2026-12-26T13:03:32",
   "was": "eax"
  },
+ "10097d80": {
+  "attempt": 1,
+  "file": "src/native/free/send_0x0EC_10097d80.c",
+  "hsha": "513766e44207614a7bcc89a8bacd6527829d04a3",
+  "inc": {
+   "gcZoneSendQueSearch_100fc3c0.h": "dc312f16f955e36fb6b03cb8169a2de82fbc3dda",
+   "menu_fulllog_fn_101cc4f0_101cc4f0.h": "18c0a6b59afc6912dd20d7a1ef2b84fe97821066"
+  },
+  "model": "qwen4",
+  "sha": "ca6e1bfe8922fe93e5c186963a3cf75115b022f8",
+  "ts": "2026-12-30T10:42:33",
+  "was": "callee-saved register"
+ },
  "10097e80": {
   "attempt": 2,
   "file": "src/native/free/Acter_TestFlagBit_10097e80.c",
@@ -1153,6 +1166,18 @@
   "sha": "4ae4962735e375a125f6a9f994c53a25a22dc423",
   "ts": "2026-12-26T13:39:16",
   "was": "memory"
+ },
+ "1009adb0": {
+  "attempt": 1,
+  "file": "src/native/free/Acter_ReleaseTenSlots_wrapper_1009adb0.c",
+  "hsha": "2e98247a438519e9abec5813dd61339f00a7d545",
+  "inc": {
+   "XiAtelBuff_fn_10092760_10092760.h": "b81c6b24692cf76ada58da6fc85c912c15dce47c"
+  },
+  "model": "qwen4",
+  "sha": "28233db150b2171735085857352e41022a33929f",
+  "ts": "2026-12-30T10:46:06",
+  "was": "fault"
  },
  "1009b3f0": {
   "attempt": 1,
@@ -2333,6 +2358,18 @@
   "ts": "2026-12-28T10:55:34",
   "was": "eax"
  },
+ "10123060": {
+  "attempt": 1,
+  "file": "src/native/free/getKeyboard_wrapper_10123060.c",
+  "hsha": "93fe1a63cc46e4ee6963d67a942668d98fc41596",
+  "inc": {
+   "getKeyboard_10122e30.h": "5a366a2bf74966b3b14a4f60b8bdcec134f0d218"
+  },
+  "model": "flash",
+  "sha": "ee23b934bc1316904dd9559967e47d5d227151a0",
+  "ts": "2026-12-30T10:49:13",
+  "was": "fpu control word"
+ },
  "10123100": {
   "attempt": 1,
   "file": "src/native/free/game_call_helper_indirect_g_10123100.c",
@@ -2565,6 +2602,18 @@
   "ts": "2026-12-26T23:47:45",
   "was": "out-of-region write"
  },
+ "10137630": {
+  "attempt": 1,
+  "file": "src/native/free/CTkFullLog_ctor_10137630.c",
+  "hsha": "dede89b996118dce9c2d5b13b04669328eaf8120",
+  "inc": {
+   "NetCellFont_ClearWords_10126320.h": "28c13c35175326b71bde3bf94e174bc57107f7af"
+  },
+  "model": "qwen4",
+  "sha": "3c2b6a28bf0240c919074d3d9808406023b26c8c",
+  "ts": "2026-12-30T10:58:56",
+  "was": "fault"
+ },
  "1013a220": {
   "attempt": 1,
   "file": "src/native/free/CTkHelp_dtor_1013a220.c",
@@ -2706,6 +2755,18 @@
   "sha": "c5522df3900dbd50b3f1f79d7fdb63fa34cad429",
   "ts": "2026-12-29T23:13:19",
   "was": "fault"
+ },
+ "101444f0": {
+  "attempt": 1,
+  "file": "src/native/free/YkWndListItem_do_GetItemDataMenber_wrapper_101444f0.c",
+  "hsha": "b4e5c891ca38b54ae0bb42936362108176ac4a26",
+  "inc": {
+   "YkWndListItem_do_GetItemDataMenber_10141ed0.h": "82e887aa3b2c7ee9078f9497a58f6e57e1d87bce"
+  },
+  "model": "qwen4",
+  "sha": "4e80a2f3bcf6397d1e123e4ae26157526a5c6217",
+  "ts": "2026-12-30T10:42:41",
+  "was": "callee-saved register"
  },
  "10144f80": {
   "attempt": 1,
@@ -3221,6 +3282,18 @@
   "sha": "e4b6a24b90d611f5fe7bd71ec38622f53e3760bc",
   "ts": "2026-12-29T23:03:08",
   "was": "callee-saved register"
+ },
+ "1015a650": {
+  "attempt": 1,
+  "file": "src/native/free/TargetMenu_Init_on_static_object_1015a650.c",
+  "hsha": "7534c00edbbd1b37a8573cd4f65117ce5d60afae",
+  "inc": {
+   "TargetMenu_Init_1015af80.h": "d7de6baca4517a5f38e35f545949e77720cf6fef"
+  },
+  "model": "qwen4",
+  "sha": "8a32a6e4b3907c3be7033492b1dba30758a6bd6c",
+  "ts": "2026-12-30T10:43:55",
+  "was": "fault"
  },
  "1015aab0": {
   "attempt": 1,
@@ -7855,6 +7928,18 @@
   "sha": "27e3d78e206287315784af62e55349cc6ab14cc7",
   "ts": "2026-12-26T18:37:14",
   "was": "memory"
+ },
+ "102c9d40": {
+  "attempt": 1,
+  "file": "src/native/free/atrac3_enc_reinit_102c9d40.c",
+  "hsha": "4921966da5462200f6c21088afb39fea3cad0769",
+  "inc": {
+   "atrac3_enc_select_format_102c9c50.h": "4170f3987824fc8f3a72df225dda8774d6d4c1fd"
+  },
+  "model": "qwen4",
+  "sha": "e99c490810e965aab43d5191cf66f48877706cfb",
+  "ts": "2026-12-30T10:37:23",
+  "was": "callee-saved register"
  },
  "102ca130": {
   "attempt": 1,

@@ -31,6 +31,7 @@ uint32_t send_0x0EC(void *self, uintptr_t arg1, uint32_t in_eax, uint32_t in_edx
         goto L_10097dc5;
     }
     g_10487ef0 = arg1;
+    *out_eax = (uintptr_t)arg1;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = menu_fulllog_fn_101cc4f0();

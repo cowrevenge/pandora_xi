@@ -10,7 +10,7 @@ uintptr_t TargetMenu_Init_on_static_object(uint32_t in_eax, uintptr_t *out_ecx, 
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_ecx = (uintptr_t)(&g_10578788);
-    return ((XI_AT(0) TargetMenu_Init((struct o_1015af80_0 *)(&g_10578788), 0, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    return ((XI_AT(0) TargetMenu_Init((struct o_1015af80_0 *)(&g_10578788), (struct o_1015af80_1 *)(uintptr_t)(*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     return 0u;
 }
 

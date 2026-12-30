@@ -23,7 +23,7 @@ void atrac3_enc_reinit(struct o_102c9d40_0 *param_1, uintptr_t *out_eax, uintptr
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = (uintptr_t)param_1;
     uint32_t iVar1;
-    iVar1 = ((uint32_t)atrac3_enc_select_format(-8, (uintptr_t)((struct o_102c9d40_0 *)(*out_eax)), 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
+    iVar1 = ((uint32_t)atrac3_enc_select_format(-8, (uintptr_t)((struct o_102c9d40_0 *)(*out_eax)), (uintptr_t)(*out_ecx), (uintptr_t)(*out_edx), 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
     *out_eax = (uint32_t)((((-1) < iVar1) - 1) & 0x80000005);
     return;
 }
