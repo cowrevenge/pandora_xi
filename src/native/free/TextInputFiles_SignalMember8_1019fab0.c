@@ -5,9 +5,8 @@
 
 void TextInputFiles_SignalMember8(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_ecx = 0u;
-    uint32_t iVar1;
-    iVar1 = (TextInputFiles_SignalMember18(out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+    int32_t iVar1;
+    iVar1 = (TextInputFiles_SignalMember18(out_eax, out_ecx, out_edx), (int32_t)(*out_eax));
     *out_eax = (uint32_t)((((uint32_t)((-1) < iVar1)) * 2) + (-1));
     return;
 }

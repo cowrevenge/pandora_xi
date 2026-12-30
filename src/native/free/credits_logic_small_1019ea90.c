@@ -8,7 +8,7 @@ void credits_logic_small(struct o_1019ea90_0 *param_1, uintptr_t *out_eax, uintp
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_esi = (uintptr_t)((struct o_10003710_t3 *)(*out_ecx));
+    *out_esi = (uintptr_t)param_1;
     *out_eax = (credits_store_members_indirect((struct o_1000be50_v51 *)((struct o_10003710_t3 *)(*out_ecx)), out_eax), (uint32_t)(*out_eax));
     if (param_1->f_2c != 0)
     {

@@ -29,7 +29,7 @@ uint32_t CBaseRenderer_CompleteStateChange(struct o_1025e770_0 *self, uint32_t a
     eax = (uintptr_t)self->f_78;
     t1 = self->f_5c;
     *out_edx = in_edx;
-    XI_CALL_AT(0, (uintptr_t)g_103291c4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)t1);
+    XI_CALL_AT(0, (uintptr_t)g_103291c4, 0x10u, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return 0u;
@@ -40,7 +40,7 @@ L_1025e78d:;
     }
     t3 = self->f_5c;
     *out_edx = t3;
-    XI_CALL_AT(-4, (uintptr_t)g_103291c4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)t3);
+    XI_CALL_AT(-4, (uintptr_t)g_103291c4, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t3);
     t4 = (*out_edx);
     *out_edx = t4;
     return 0u;
@@ -66,14 +66,14 @@ L_1025e7a3:;
     }
     t9 = self->f_5c;
     *out_edx = edx;
-    XI_CALL_AT(-4, (uintptr_t)g_103291c4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t9, (uintptr_t)t9);
+    XI_CALL_AT(-4, (uintptr_t)g_103291c4, 0x10u, (uintptr_t)t9, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t9);
     t10 = (uint32_t)(*out_edx);
     *out_edx = t10;
     return 0u;
 L_1025e7ca:;
     t11 = self->f_5c;
     *out_edx = t11;
-    XI_CALL_AT(-4, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)t11);
+    XI_CALL_AT(-4, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t11);
     t12 = (*out_edx);
     *out_edx = t12;
     return 1u;

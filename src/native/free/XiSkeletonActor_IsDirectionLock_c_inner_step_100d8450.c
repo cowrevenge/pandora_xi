@@ -21,14 +21,14 @@ void XiSkeletonActor_IsDirectionLock_c_inner_step(void *self, struct o_100d8450_
     *out_eax = t1;
     *out_edx = in_edx;
     t2 = g_10329104;
-    t3 = XI_CALL_AT(0, (uintptr_t)t2, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)t1);
+    t3 = XI_CALL_AT(0, (uintptr_t)t2, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
     t4 = (uint32_t)(*out_edx);
     t5 = arg1->f_468;
-    t6 = XI_CALL_AT(0, (uintptr_t)t2, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t5, (uintptr_t)t5);
+    t6 = XI_CALL_AT(0, (uintptr_t)t2, 0x10u, (uintptr_t)t5, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t5);
     t7 = (*out_ecx);
     t8 = arg1->f_470;
     *out_edx = t8;
-    t9 = XI_CALL_AT(0, (uintptr_t)t2, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t7, (uintptr_t)t8);
+    t9 = XI_CALL_AT(0, (uintptr_t)t2, 0x10u, (uintptr_t)t7, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t8);
     t10 = (*out_ecx);
     t11 = (uint32_t)(*out_edx);
     (XI_AT(-8) operator_delete((uintptr_t)arg1, out_eax, out_ecx));

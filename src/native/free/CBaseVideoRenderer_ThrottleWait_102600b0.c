@@ -18,9 +18,9 @@ uintptr_t CBaseVideoRenderer_ThrottleWait(struct o_102600b0_0 *self)
     q1 = (int64_t)cow_muls(0x68db8badu, ecx);
     t2 = (uint32_t)(((int32_t)cow_qhi(q1)) >> 0xcu);
     t3 = t2 + (t2 >> 0x1fu);
-    return XI_CALL_AT(0, (uintptr_t)g_103290f8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)t3);
+    return XI_CALL_AT(0, (uintptr_t)g_103290f8, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t3);
 L_102600d3:;
-    return XI_CALL_AT(0, (uintptr_t)g_103290f8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)0u);
+    return XI_CALL_AT(0, (uintptr_t)g_103290f8, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

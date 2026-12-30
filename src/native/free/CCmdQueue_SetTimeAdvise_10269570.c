@@ -33,7 +33,7 @@ uint32_t CCmdQueue_SetTimeAdvise(struct o_10269570_0 *self, uintptr_t in_edx, ui
     {
         t1 = self->f_50;
         *out_edx = in_edx;
-        XI_CALL_AT(0, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)t1);
+        XI_CALL_AT(0, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
         t2 = (*out_edx);
         if (((int32_t)self->f_28) <= 0)
         {
@@ -118,7 +118,7 @@ uint32_t CCmdQueue_SetTimeAdvise(struct o_10269570_0 *self, uintptr_t in_edx, ui
                 t10 = (*out_ecx);
                 t11 = (*out_edx);
                 t12 = self->f_50;
-                XI_CALL_AT(-12, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t10, (uintptr_t)t12);
+                XI_CALL_AT(-12, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)t10, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t12);
             }
             t13 = self->f_50;
             t14 = (uintptr_t)self->f_60;

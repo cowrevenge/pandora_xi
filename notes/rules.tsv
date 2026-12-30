@@ -379,3 +379,4 @@ at	rule	group	units	changed	tested	gold
 2026-12-30T10:54:42	out_of_region_write_no_calls_9d911a	out-of-region-write.no-calls	150	81	0	0
 2026-12-30T11:00:29	eax_ours_is_0_calls_002d45	eax.ours-is-0.calls	150	0	0	0
 2026-12-30T11:00:29	eax_ours_is_0_calls_c89af3	eax.ours-is-0.calls	150	0	0	0
+2026-12-30T11:05:04	call_args_calls_a252d6	call-args.calls	147	0	0	0
