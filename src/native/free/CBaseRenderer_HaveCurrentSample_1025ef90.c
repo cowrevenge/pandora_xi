@@ -9,11 +9,11 @@ uint32_t CBaseRenderer_HaveCurrentSample(struct o_1025ef90_0 *self, uint32_t in_
     uint32_t t2;
     uint32_t t3;
     *out_edx = in_edx;
-    XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)(&self->p_94));
+    XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_94));
     t1 = (uint32_t)(*out_edx);
     t2 = self->f_6c != 0;
     *out_edx = t1;
-    XI_CALL_AT(0, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self->f_6c, (uintptr_t)(&self->p_94));
+    XI_CALL_AT(0, (uintptr_t)g_10329188, 0x12u, (uintptr_t)0u, (uintptr_t)self->f_6c, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_94));
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     return t2;

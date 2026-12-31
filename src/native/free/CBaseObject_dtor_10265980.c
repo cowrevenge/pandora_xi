@@ -12,7 +12,7 @@ uint32_t CBaseObject_dtor(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uint
     uintptr_t t2;
     uintptr_t t3;
     *out_edx = in_edx;
-    t1 = XI_CALL_AT(0, (uintptr_t)g_10329194, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)(&g_1067a2a0));
+    t1 = XI_CALL_AT(0, (uintptr_t)g_10329194, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)(&g_1067a2a0));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
@@ -22,7 +22,7 @@ uint32_t CBaseObject_dtor(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uint
         if (g_1067a29c != 0u)
         {
             eax = g_1067a29c;
-            XI_CALL_AT(0, (uintptr_t)g_10329130, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+            XI_CALL_AT(0, (uintptr_t)g_10329130, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)eax);
             g_1067a29c = 0u;
         }
     }

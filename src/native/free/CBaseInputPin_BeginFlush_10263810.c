@@ -11,11 +11,11 @@ uint32_t CBaseInputPin_BeginFlush(void *self, struct o_10263810_1 *arg1, uint32_
     uint32_t t4;
     t1 = arg1->f_14;
     *out_edx = in_edx;
-    t2 = XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)t1);
+    t2 = XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)t1);
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     arg1->f_95 = (uint8_t)1u;
-    XI_CALL_AT(0, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t3, (uintptr_t)t1);
+    XI_CALL_AT(0, (uintptr_t)g_10329188, 0x12u, (uintptr_t)0u, (uintptr_t)t3, (uintptr_t)0u, 1u, (uintptr_t)t1);
     return 0u;
     return 0u;
 }

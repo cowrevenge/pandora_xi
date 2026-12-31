@@ -38,7 +38,7 @@ uintptr_t AfterimageTask_Destructor(struct o_10060010_0 *self, uint32_t arg1, ui
         eax = (uintptr_t)g_10456910.f_0;
         *out_edx = in_edx;
         t1 = *((struct o_100030c0_v14 **)eax);
-        XI_CALL_AT(0, (uintptr_t)t1->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)((struct o_100030c0_v14 **)eax));
+        XI_CALL_AT(0, (uintptr_t)t1->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t1, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100030c0_v14 **)eax));
         t2 = (uint32_t)(*out_ecx);
         t3 = (*out_edx);
         g_10456910.f_0 = 0;
@@ -50,7 +50,7 @@ uintptr_t AfterimageTask_Destructor(struct o_10060010_0 *self, uint32_t arg1, ui
         eax = (uintptr_t)g_10456914;
         *out_edx = *((uintptr_t *)eax);
         t4 = *((uintptr_t *)eax);
-        XI_CALL_AT(-8, (uintptr_t)((struct o_100030c0_v14 *)t4)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((uintptr_t *)eax));
+        XI_CALL_AT(-8, (uintptr_t)((struct o_100030c0_v14 *)t4)->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)((uintptr_t *)eax));
         t5 = (uint32_t)(*out_ecx);
         t6 = (*out_edx);
         g_10456914 = 0;
@@ -62,7 +62,7 @@ uintptr_t AfterimageTask_Destructor(struct o_10060010_0 *self, uint32_t arg1, ui
         eax = (uintptr_t)g_10456918.f_0;
         *out_edx = edx;
         t7 = *((struct o_100030c0_v14 **)eax);
-        XI_CALL_AT(-8, (uintptr_t)t7->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t7, (uintptr_t)((struct o_100030c0_v14 **)eax));
+        XI_CALL_AT(-8, (uintptr_t)t7->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t7, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100030c0_v14 **)eax));
         t8 = (uint32_t)(*out_ecx);
         t9 = (*out_edx);
         g_10456918.f_0 = 0;
@@ -74,7 +74,7 @@ uintptr_t AfterimageTask_Destructor(struct o_10060010_0 *self, uint32_t arg1, ui
         eax = (uintptr_t)g_1045691c;
         *out_edx = *((uintptr_t *)eax);
         t10 = *((uintptr_t *)eax);
-        XI_CALL_AT(-8, (uintptr_t)((struct o_100030c0_v14 *)t10)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((uintptr_t *)eax));
+        XI_CALL_AT(-8, (uintptr_t)((struct o_100030c0_v14 *)t10)->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)((uintptr_t *)eax));
         t11 = (*out_edx);
         g_1045691c = 0;
         edx = t11;

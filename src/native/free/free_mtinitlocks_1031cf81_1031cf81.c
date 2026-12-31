@@ -17,18 +17,18 @@ uintptr_t free_mtinitlocks_1031cf81(void *self, uintptr_t in_edx, uintptr_t *out
     uintptr_t t9;
     *out_edx = in_edx;
     t1 = g_10329184;
-    t2 = XI_CALL_AT(0, (uintptr_t)t1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)g_103d2a24);
+    t2 = XI_CALL_AT(0, (uintptr_t)t1, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)g_103d2a24);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     *out_edx = t4;
-    t5 = XI_CALL_AT(0, (uintptr_t)t1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t3, (uintptr_t)g_103d2a14);
+    t5 = XI_CALL_AT(0, (uintptr_t)t1, 0x12u, (uintptr_t)0u, (uintptr_t)t3, (uintptr_t)0u, 1u, (uintptr_t)g_103d2a14);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     *out_edx = t7;
-    t8 = XI_CALL_AT(0, (uintptr_t)t1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t6, (uintptr_t)g_103d2a04);
+    t8 = XI_CALL_AT(0, (uintptr_t)t1, 0x12u, (uintptr_t)0u, (uintptr_t)t6, (uintptr_t)0u, 1u, (uintptr_t)g_103d2a04);
     t9 = (*out_ecx);
     t10 = (*out_edx);
-    return XI_CALL_AT(0, (uintptr_t)t1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t9, (uintptr_t)g_103d29e4);
+    return XI_CALL_AT(0, (uintptr_t)t1, 0x12u, (uintptr_t)0u, (uintptr_t)t9, (uintptr_t)0u, 1u, (uintptr_t)g_103d29e4);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

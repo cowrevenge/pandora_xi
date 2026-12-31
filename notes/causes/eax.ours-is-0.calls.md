@@ -36,3 +36,32 @@ No change inside these bodies can produce the callee's value, because the body a
 ## For the next converter (section 8: "the next converter is made from it")
 
 Make 0x10152ef0 a unit (or register a stub). Its call-site contract, read off every site (the pattern `cow_bridge_10152ef0(g, ret, 2u, {A, B}, g->ecx, g->edx, g->eax, 8u)` in 18+ friendly units): thiscall-style, ecx and edx are arguments, eax passes through unchanged, two stack words {A, B}, callee pops nothing (caller cleanup 8), returns eax = a per-{A,B} lookup (small ints for small A/B, heap pointers for {14,47}). Sites that already exist: 102104f0, 10210520, 102104e0, 10210510, 101ed540-101ed5d0 (8 sites), 101dc650, 101ddfe0, 101de6d0/e, 1012eb40 (2 sites), 1012e420, 100a3800, 10210510. See notes/causes/JUDGE.md for the side-B answer-0 evidence.
+
+## Fresh post-install review (2027-01-01)
+
+Source: `build/rules/cases_eax_ours_is_0_current.txt`; no rule was judged. The earlier null-callee
+diagnosis is not sufficient for this new sample.
+
+- **1019c4e0** — EAX original `0x0fa43670`, ours `0`; ESP also differs by four bytes. ORIGINAL has
+  `cow_bridge_10014ce0` followed by `cow_bridge_tail_100182a0`; OURS assigns
+  `*out_eax = (Camera_ClearByte0A(), 0u);` and calls `EnableXiErr()` directly, with the tail seam only
+  in SHIM. The native calls leave EAX at zero and bypass the tail stack effect.
+- **10206b40** — EAX original `0x0f898d30`, ours `0`. ORIGINAL returns the bridge call's EAX; OURS has
+  `*out_eax = param_2;` followed by `(plant_menu_set_active_flag(...), 0u);`, so the native void call
+  does not update the returned register.
+- **10066790** — EAX original `0xff`, ours `0`. ORIGINAL returns `cow_thiscall_cdecl`; OURS returns
+  `((XI_AT(-4) script_value_free_owned_string(...)), 0u);`. The native callee is void and has no EAX
+  output cell.
+- **10152be0** — EAX original `1`, ours `0`. ORIGINAL returns `cow_fastcall`'s result; OURS assigns a
+  comma-zero expression around the void `fs_free_owned_pointer` call to `result`.
+- **10152d60** — EAX original `1`, ours `0`. Same comma-zero direct-native-call shape around the void
+  `fs_free_owned_pointer` call.
+- **10152da0** — EAX original `1`, ours `0`. Same comma-zero direct-native-call shape around the void
+  `fs_free_owned_pointer` call.
+
+The most frequent shape is the four entries **10066790, 10152be0, 10152d60, and 10152da0**. However,
+all six shown native callees are `void`, and the four common-shape wrappers have neither `out_eax` nor
+`pnx_callee_eax` as a result channel. A rule that merely removes or replaces the comma zero therefore
+must return **None for all six**; recovering the value requires the callee signature/shim/converter to
+hand back EAX. `1019c4e0` additionally has a SHIM-only tail-seam problem. No body rule was justified
+for this round.

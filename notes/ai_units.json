@@ -1255,6 +1255,19 @@
   "ts": "2026-12-31T17:26:48",
   "was": "memory"
  },
+ "10060010": {
+  "attempt": 1,
+  "file": "src/native/free/AfterimageTask_Destructor_10060010.c",
+  "hsha": "aac3af65cb73e2c76fa0835b57a2f6d30932752a",
+  "inc": {
+   "CMoTask_Destructor_100747c0.h": "cafc286b09851b9a4d495795b450d3d56644d8d5",
+   "Mem_FreeBlockMergeNeighbours_10028aa0.h": "d832a350b2d77f8544ccd9b7a4d9c7aa95d6d12c"
+  },
+  "model": "rule:memory_calls_35316a",
+  "sha": "aa57328eaa216833e603e2d1d2f6ed5c0812de08",
+  "ts": "2027-01-01T05:34:48",
+  "was": "memory"
+ },
  "10060b80": {
   "attempt": 1,
   "file": "src/native/free/OnMove__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecript_cppFv_10060b80.c",
@@ -11167,6 +11180,16 @@
   "ts": "2026-12-29T21:22:04",
   "was": "call args"
  },
+ "1025ef90": {
+  "attempt": 1,
+  "file": "src/native/free/CBaseRenderer_HaveCurrentSample_1025ef90.c",
+  "hsha": "6e44ee7dbaae852c8aa743c732fa6c84e673efb1",
+  "inc": {},
+  "model": "rule:memory_calls_35316a",
+  "sha": "b5c46ac165231be69a169b5a50f0d3fdb3141f8c",
+  "ts": "2027-01-01T05:34:51",
+  "was": "memory"
+ },
  "1025f550": {
   "attempt": 1,
   "file": "src/native/free/CBaseRenderer_SendEndOfStream_1025f550.c",
@@ -11397,6 +11420,16 @@
   "ts": "2026-12-31T15:42:12",
   "was": "eax"
  },
+ "10263810": {
+  "attempt": 1,
+  "file": "src/native/free/CBaseInputPin_BeginFlush_10263810.c",
+  "hsha": "5558390082a346f2b604c7a6df8b047c7a95646f",
+  "inc": {},
+  "model": "rule:memory_calls_35316a",
+  "sha": "3a9682ac15d13745664ee46d9c932350febd0819",
+  "ts": "2027-01-01T05:36:48",
+  "was": "memory"
+ },
  "10264220": {
   "attempt": 1,
   "file": "src/native/free/CDynamicOutputPin_dtor_10264220.c",
@@ -11485,6 +11518,16 @@
   "ts": "2026-12-29T17:25:12",
   "was": "call args"
  },
+ "10265980": {
+  "attempt": 1,
+  "file": "src/native/free/CBaseObject_dtor_10265980.c",
+  "hsha": "78290097378c97917a0d4f5256b822c52e4195de",
+  "inc": {},
+  "model": "rule:memory_calls_35316a",
+  "sha": "8711feadbd6d56e412b5b17f2c28c240159d0809",
+  "ts": "2027-01-01T05:36:32",
+  "was": "memory"
+ },
  "102659b0": {
   "attempt": 2,
   "file": "src/native/free/LoadOLEAut32_102659b0.c",
@@ -11493,6 +11536,18 @@
   "model": "qwen4",
   "sha": "2f6b36e80c0f0f6c9c30b025227c26a2a2d2c131",
   "ts": "2026-12-28T17:52:45",
+  "was": "memory"
+ },
+ "10265c80": {
+  "attempt": 1,
+  "file": "src/native/free/CAMThread_dtor_10265c80.c",
+  "hsha": "94620b17940eb09c3e0176613fd22a3e0a9c27ca",
+  "inc": {
+   "CAMEvent_dtor_10265bb0.h": "7824ba4423a50cd7af011c54174aa0b716c7bfbf"
+  },
+  "model": "rule:memory_calls_35316a",
+  "sha": "8cc23b753ac152dbee5fd4b9f23680fef9118373",
+  "ts": "2027-01-01T05:36:12",
   "was": "memory"
  },
  "10265cd0": {
@@ -11549,6 +11604,16 @@
   "sha": "7c292a8a8b4d74d8985e91db33f96d7e2acf8eab",
   "ts": "2026-12-31T14:31:38",
   "was": "call count"
+ },
+ "10267c90": {
+  "attempt": 1,
+  "file": "src/native/free/CRendererPosPassThru_RegisterMediaTime_QAEJ_J0Z_10267c90.c",
+  "hsha": "35a798c7b5448010f2a1eb63a30c01b24f4c0763",
+  "inc": {},
+  "model": "rule:memory_calls_35316a",
+  "sha": "653e0a3363b58237b8de0c44fe389f2d9ca031c8",
+  "ts": "2027-01-01T05:36:17",
+  "was": "memory"
  },
  "10267d90": {
   "attempt": 1,
@@ -13038,6 +13103,16 @@
   "ts": "2026-12-31T23:05:04",
   "was": "call args"
  },
+ "1031cf81": {
+  "attempt": 1,
+  "file": "src/native/free/free_mtinitlocks_1031cf81_1031cf81.c",
+  "hsha": "15db95825f285a024c4777c77ef5a10683685baf",
+  "inc": {},
+  "model": "rule:memory_calls_35316a",
+  "sha": "254af41074843bfeb32377d49a7bb86f7a3024ee",
+  "ts": "2027-01-01T05:37:02",
+  "was": "memory"
+ },
  "1031d2ab": {
   "attempt": 1,
   "file": "src/native/free/free_msize_fragment_b_1031d2ab_1031d2ab.c",
@@ -13101,6 +13176,20 @@
   "sha": "fa65572c0c7405da85c137d623cab3b103ff60f1",
   "ts": "2026-12-30T16:07:19",
   "was": "fault"
+ },
+ "10323fda": {
+  "attempt": 1,
+  "file": "src/native/free/fn_10323fda_10323fda.c",
+  "hsha": "b17f37cbfedf4b105948a84828b72ba40486d63a",
+  "inc": {
+   "free_lock_1031d016_1031d016.h": "5c5839fe3da56349b8e6ac63431d7a1ce7370829",
+   "free_unlock_1031d077_1031d077.h": "63c866fb8f0a03be95b3f84b6840e583fadcbb9d",
+   "free_wcstombs_lk_10324037_10324037.h": "c79bc48374a39b15fa20bcdbe2ff64650e2a7c7b"
+  },
+  "model": "rule:memory_calls_35316a",
+  "sha": "36c31bab8bfa8456682f50b9a658375bc76d2225",
+  "ts": "2027-01-01T05:37:03",
+  "was": "memory"
  },
  "10324cbe": {
   "attempt": 2,
