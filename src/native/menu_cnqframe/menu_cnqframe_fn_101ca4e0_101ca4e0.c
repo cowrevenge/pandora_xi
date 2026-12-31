@@ -68,9 +68,9 @@ L_101ca4f6:;
     *out_edx = t3;
     t4 = (XI_AT(-16) font_char_advance_width(t1));
     t5 = (*out_edx);
-    if (arg_0x4->a_0[0].f_0 != 0u)
+    if (((struct o_1011d1b0_v88 *)a_4)->a_0[0].f_0 != 0u)
     {
-        ecx = (uintptr_t)arg_0x4;
+        ecx = (uintptr_t)a_4;
         edx = t5;
         esi = esi + (uint32_t)t4;
         goto L_101ca4f6;

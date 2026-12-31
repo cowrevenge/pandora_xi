@@ -5,9 +5,7 @@
 uint32_t D3DXVec2Hermite(uint32_t in_eax, uintptr_t *out_edx)
 {
     uintptr_t target = *(&g_103cc410.f_44);
-    XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
-    return in_eax;
-    return 0u;
+    return XI_CALL((uintptr_t)target, 0x18u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

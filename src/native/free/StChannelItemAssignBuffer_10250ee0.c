@@ -37,7 +37,7 @@ uint32_t StChannelItemAssignBuffer(uintptr_t arg1, uint32_t arg2, struct o_10250
     arg3->f_18 = arg1;
     t1 = (eax & 0xffffff00u) | ((uint8_t)(eax | 4u));
     arg3->f_0 = t1;
-    return eax;
+    return t1;
 L_10250f03:;
     if (arg1 == 0)
     {
@@ -53,7 +53,7 @@ L_10250f03:;
     t3 = (arg3->f_0 & 0xffffff00u) | (arg3->f_0 & 0xdfu);
     arg3->f_0 = t3;
     *out_edx = edx;
-    return eax;
+    return t3;
 }
 
 #undef sqMemFree

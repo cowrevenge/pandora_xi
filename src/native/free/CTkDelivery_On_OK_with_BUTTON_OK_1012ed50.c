@@ -46,8 +46,8 @@ uintptr_t CTkDelivery_On_OK_with_BUTTON_OK(struct o_1012ed50_0 *param_1, uint32_
                 uint32_t v = arg_0x0;
                 *out_esi = v;
             }
-            return YmSePlayBeep(0, (*out_ecx), (*out_edx), 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
-            return 1;
+            *out_eax = YmSePlayBeep(0, (*out_ecx), (*out_edx), 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
+            return 0;
         }
     }
     return 0;

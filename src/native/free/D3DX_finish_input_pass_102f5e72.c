@@ -4,7 +4,7 @@
 
 void D3DX_finish_input_pass(struct o_102f5e72_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uintptr_t)param_1;
+    *out_eax = (uintptr_t)param_1->f_18c;
     *param_1->f_18c = (uintptr_t)c_102f5da8;
     return;
 }

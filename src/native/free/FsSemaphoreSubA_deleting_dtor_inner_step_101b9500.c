@@ -13,7 +13,7 @@ void FsSemaphoreSubA_deleting_dtor_inner_step(struct o_1001b4e0_0 *self, uint32_
     self->f_0 = (uintptr_t)c_10337b14;
     *out_eax = t1;
     *out_edx = in_edx;
-    t2 = XI_CALL_AT(0, (uintptr_t)g_103291d8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)1u, (uintptr_t)0u);
+    t2 = XI_CALL_AT(0, (uintptr_t)g_103291d8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)1u, (uintptr_t)0u);
     t3 = (uint32_t)(*out_edx);
     t4 = (uint32_t)self->f_4;
     XI_CALL_AT(0, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)t4);

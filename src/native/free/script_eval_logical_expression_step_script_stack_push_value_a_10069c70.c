@@ -22,7 +22,8 @@ void script_eval_logical_expression_step_script_stack_push_value_a(struct o_1006
     l_c = arg1;
     *out_eax = arg1;
     *out_edx = (uintptr_t)self;
-    t1 = (YmSchedulerTask_interpret_actor_opcode_shared_step((struct o_10062900_1 *)(&l_8), arg1), (struct o_100556e0_1 *)0);
+    YmSchedulerTask_interpret_actor_opcode_shared_step((struct o_10062900_1 *)(&l_8), arg1);
+    t1 = (struct o_100556e0_1 *)(&l_8);
     t2 = ((struct o_10069bb0_0 *)(*out_edx));
     l_c = (uintptr_t)t1;
     t3 = ((XI_AT(-16) script_stack_push_value((struct o_10069d00_0 *)t2, t1, (uintptr_t)t2)), 0u);

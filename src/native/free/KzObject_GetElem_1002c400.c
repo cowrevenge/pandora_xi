@@ -124,7 +124,7 @@ L_1002c43b:;
     t8 = (Vec3_MulInPlace((struct o_1001e6d0_1 *)(&l_20), (struct o_1001e6d0_1 *)(&l_10)), 0u);
     l_38 = (uintptr_t)(&l_20);
     l_3c = arg3;
-    t9 = (vec3_add_inplace((struct o_1001e6d0_1 *)arg3, (struct o_1001e6d0_1 *)(&l_20)), 0u);
+    t9 = (vec3_add_inplace((struct o_1001e6d0_1 *)arg3, (struct o_1001e6d0_1 *)(&l_20)), (uint32_t)arg3);
     *out_ebx = l_24;
     *out_esi = l_28;
     *out_edi = l_2c;

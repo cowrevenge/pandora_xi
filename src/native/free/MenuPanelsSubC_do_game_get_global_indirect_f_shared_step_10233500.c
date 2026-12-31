@@ -9,7 +9,7 @@ void MenuPanelsSubC_do_game_get_global_indirect_f_shared_step(uintptr_t param_1,
     *out_eax = (*out_ecx);
     *out_edx = (uintptr_t)param_3;
     param_1 = (uint32_t)param_1 + param_2;
-    *param_3 = (uint32_t)(((int)(((uint32_t)param_1) + ((((uint32_t)param_1) >> 0x1f) & 0x1fU))) >> 5);
+    *param_3 = (uint32_t)(((int)(((int32_t)param_1) + ((((int32_t)param_1) >> 0x1f) & 0x1fU))) >> 5);
     *param_4 = (uint32_t)(1 << (((uint8_t)((uint32_t)param_1)) & 0x1f));
     return;
 }

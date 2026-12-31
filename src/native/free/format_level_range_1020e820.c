@@ -45,11 +45,11 @@ uintptr_t format_level_range(uintptr_t arg1, uint32_t arg2, uint32_t in_edx, uin
         goto L_1020e871;
     }
     t3 = eax->f_4;
-    ((uint32_t)fn_10312031(-16, 0x0u, (uintptr_t)(&g_106644f4), (uintptr_t)(&g_106644f4), (uintptr_t)(&g_10385b5c), 0u, edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_106644f4), (uintptr_t)(&g_10385b5c)));
+    ((uint32_t)fn_10312031(-16, 0x0u, (uintptr_t)(&g_106644f4), (uintptr_t)(&g_106644f4), (uintptr_t)(&g_10385b5c), 0u, edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_106644f4), (uintptr_t)(&g_10385b5c), (uintptr_t)t3));
     return (uintptr_t)(&g_106644f4);
 L_1020e871:;
     t4 = eax->f_3;
-    ((uint32_t)fn_10312031(-16, 0x0u, (uintptr_t)(&g_106644f4), (uintptr_t)(&g_106644f4), (uintptr_t)(&g_10385b54), 0u, edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_106644f4), (uintptr_t)(&g_10385b54)));
+    ((uint32_t)fn_10312031(-16, 0x0u, (uintptr_t)(&g_106644f4), (uintptr_t)(&g_106644f4), (uintptr_t)(&g_10385b54), 0u, edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_106644f4), (uintptr_t)(&g_10385b54), (uintptr_t)t4));
 L_1020e889:;
     return (uintptr_t)(&g_106644f4);
     return (uintptr_t)(eax);

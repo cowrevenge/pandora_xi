@@ -44,6 +44,7 @@ void XiAtelMess_MesDecode_step_ctor_a_step_Append(uint32_t pnx_entry, struct o_1
     }
 E_10259340:;
     t1 = ((struct o_10259340_7 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x10u), out_eax, out_ecx, out_edx)));
+    *out_ecx = (uintptr_t)self;
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {

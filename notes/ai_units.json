@@ -197,6 +197,20 @@
   "ts": "2026-12-30T12:23:03",
   "was": "call args"
  },
+ "10016150": {
+  "attempt": 1,
+  "file": "src/native/free/YmSoundElem_init_globals_wrapper_10016150.c",
+  "hsha": "1ea340e4c7948c02f03514a7316c15ef98199861",
+  "inc": {
+   "Allocator_Generic_10311bfb.h": "0da7f3b74899ef780a1d1b9dc087f7bde9db8712",
+   "YmSoundElem_YmSoundElem_init_globals_100355f0.h": "c9138aa9c88b7da960b559754889812a233724e9",
+   "operator_delete_10311bf0.h": "49625bae3f226f5d934736f9669b51c924eac5f5"
+  },
+  "model": "glimmer",
+  "sha": "7099a8ee37313542e8138c5acdeea1270722f993",
+  "ts": "2026-12-31T18:09:07",
+  "was": "call args"
+ },
  "10016f10": {
   "attempt": 1,
   "file": "src/native/free/main_inner_step_b_10016f10.c",
@@ -493,6 +507,22 @@
   "sha": "7876cd23c8f1d7a3c671246a12ddc6cf1f5eeb2b",
   "ts": "2026-12-26T15:10:33",
   "was": "fault"
+ },
+ "1002c400": {
+  "attempt": 2,
+  "file": "src/native/free/KzObject_GetElem_1002c400.c",
+  "hsha": "2558deb8537653a0e386a4d7386f543ad2f9ed0c",
+  "inc": {
+   "KzModelHd_SendTexture_1002a8b0.h": "7b503e8a0aa43f5ac2ab66d22d635e9c0a3f0fb6",
+   "KzObject_fn_1002a750_1002a750.h": "2d508991eb78b4e6c5c746ea7aacf141e44bcbad",
+   "Vec3_MulInPlace_10027310.h": "0cccd45a7b1047ac02b2aca1e3c46de825df5ac3",
+   "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h": "7437f98a4f75266c4b5df5ea180dca8b047b78aa",
+   "vec3_add_inplace_10026f20.h": "d87f67382e82b909b101be1924c3cb082de944d0"
+  },
+  "model": "nano",
+  "sha": "4d88468160b98e64b6e1ddcfee8ee6a5c26c8b28",
+  "ts": "2026-12-31T18:01:48",
+  "was": "eax"
  },
  "1002c800": {
   "attempt": 2,
@@ -938,6 +968,20 @@
   "sha": "30f68ea36cd42d84e2e5bb21e10fa76174eb3ad9",
   "ts": "2026-12-29T18:41:17",
   "was": "fpu control word"
+ },
+ "10069c70": {
+  "attempt": 3,
+  "file": "src/native/free/script_eval_logical_expression_step_script_stack_push_value_a_10069c70.c",
+  "hsha": "f53d59eeb0e9dc0fb2a7ce2e55c887476db027ce",
+  "inc": {
+   "YmSchedulerTask_interpret_actor_opcode_shared_step_10068340.h": "6cae4a0655c34676f799ec445e48adf2f7849562",
+   "script_stack_push_value_10069d00.h": "1ffbda6809cda067a0b66d54cf6c799551111212",
+   "script_value_free_owned_string_100683d0.h": "d14b80b33adadcae2fd49e412122f701fd5594e1"
+  },
+  "model": "glimmer",
+  "sha": "bc48aa844d161df31d907d29e0bd3dd9d2660435",
+  "ts": "2026-12-31T18:05:16",
+  "was": "fault"
  },
  "1006b650": {
   "attempt": 1,
@@ -2692,6 +2736,20 @@
   "ts": "2026-12-31T15:55:49",
   "was": "fault"
  },
+ "10109d70": {
+  "attempt": 3,
+  "file": "src/native/free/GNString_encode_10109d70.c",
+  "hsha": "c38433e33e33e207f97a57fa1bed83d59e51a0e9",
+  "inc": {
+   "GNString_Empty_101094d0.h": "1bd2a90eb7d6673a7523c5ae9606e7ce876fc3e2",
+   "GNString_assign_substring_10109340.h": "a87f51d3d585bc56e5f50a1c04b4f4c67452befa",
+   "std_string_assign_cstr_101093b0.h": "229ab2590674403a00f26813a17ca781c7c3df8b"
+  },
+  "model": "nano",
+  "sha": "bd2b26fdb965453d122fae7656223c64a6715800",
+  "ts": "2026-12-31T18:04:42",
+  "was": "memory"
+ },
  "1010a4a0": {
   "attempt": 1,
   "file": "src/native/free/FDtBrowser_Back_1010a4a0.c",
@@ -3282,6 +3340,19 @@
   "sha": "45cd99c22536d2e36cf28d21be31398c23dca364",
   "ts": "2026-12-31T15:43:07",
   "was": "fault"
+ },
+ "1012ed50": {
+  "attempt": 2,
+  "file": "src/native/free/CTkDelivery_On_OK_with_BUTTON_OK_1012ed50.c",
+  "hsha": "84cd30a7670f93d690e6d395e86b65ba699fe2ef",
+  "inc": {
+   "CTkMoneyCtrl_fn_10037b90_10037b90.h": "c1642f86c0d9f369b6d99247d85db691f679757c",
+   "YmSePlayBeep_10037c50.h": "10dc06c214d95ae34f7bcccdcb32f991787cfc27"
+  },
+  "model": "nano",
+  "sha": "48c2495d1c5e637961a87fc12d2a44d6ca70a352",
+  "ts": "2026-12-31T18:05:00",
+  "was": "esp"
  },
  "101304a0": {
   "attempt": 1,
@@ -5087,6 +5158,18 @@
   "ts": "2026-12-27T19:08:00",
   "was": "eax"
  },
+ "1018e170": {
+  "attempt": 3,
+  "file": "src/native/free/chat_log_make_filename_1018e170.c",
+  "hsha": "cf5534b16c5b9ce9e82fc2bbd2435326d54ec011",
+  "inc": {
+   "fn_10312031_10312031.h": "2fd1a34372af2f51e8171c345f07926caa74cd55"
+  },
+  "model": "nano",
+  "sha": "110d13f4a5dd81a7f529f141e6508edf6dd37506",
+  "ts": "2026-12-31T17:52:56",
+  "was": "memory"
+ },
  "1018ea00": {
   "attempt": 1,
   "file": "src/native/free/TextInputFiles_ConstructKind2_1018ea00.c",
@@ -5888,11 +5971,11 @@
  "101b9500": {
   "attempt": 1,
   "file": "src/native/free/FsSemaphoreSubA_deleting_dtor_inner_step_101b9500.c",
-  "hsha": "f45ec1579d5f57f05c46b7e71344cc9d41f91836",
+  "hsha": "a3d0efa428005a9b1f6b14e9952a00d27f131978",
   "inc": {},
-  "model": "rule:call_args_calls_ccc5be",
-  "sha": "c1761cc25a70b7223642150eb04bd30e0c6697a4",
-  "ts": "2026-12-29T17:23:54",
+  "model": "nano",
+  "sha": "1601b99c5138bda0ea7d1eff90852192a033f91b",
+  "ts": "2026-12-31T18:21:56",
   "was": "call args"
  },
  "101b95b0": {
@@ -6119,16 +6202,16 @@
   "was": "fault"
  },
  "101ca4e0": {
-  "attempt": 1,
+  "attempt": 3,
   "file": "src/native/menu_cnqframe/menu_cnqframe_fn_101ca4e0_101ca4e0.c",
-  "hsha": "0b0de333b2e0a5b4c875245a3d48e7da2082d7cb",
+  "hsha": "430ab03ce0b25826369307804e417c727b20ca5c",
   "inc": {
    "font_char_advance_width_101ca390.h": "19b40590c9666b573c12a4deaaaaab5ca8494693",
-   "menu_cnqframe_fn_1011ce80_1011ce80.h": "a73f65cfac8136fc24deb2799b31b49fb4f41b8d"
+   "menu_cnqframe_fn_1011ce80_1011ce80.h": "cc5117a4626b06b8355a2bb94b599b9f7a73766d"
   },
-  "model": "flash",
-  "sha": "8ea4cd8d2ec37140833ffa2d1a36cb3bb2844782",
-  "ts": "2026-12-30T10:28:13",
+  "model": "nano",
+  "sha": "fd0b07ffb399f69d0e103a65b03edd0a33be29e4",
+  "ts": "2026-12-31T18:27:57",
   "was": "fault"
  },
  "101cb760": {
@@ -6406,6 +6489,22 @@
   "sha": "b245aba8535aae78697464b15235a4a5f28e7ca4",
   "ts": "2026-12-26T16:36:20",
   "was": "edx"
+ },
+ "101d3cc0": {
+  "attempt": 1,
+  "file": "src/native/free/YkMyroom_ClearFurniture_101d3cc0.c",
+  "hsha": "29ed02c599159fc50143acefc16940a737cc5be8",
+  "inc": {
+   "CTkInspect_fn_100eb490_100eb490.h": "71fe4e3e963d7b3138f6cd2749633ffa415955c1",
+   "FurnitureLocatedInfo_Init_101cecf0.h": "9d91e8c163edebf1373e50ffcf71a12d490653bd",
+   "YkMyroom_CloseFurniture_101d3c40.h": "2f27583808f8e2fa2051d01f4d8c5e4421216883",
+   "menu_holdtime_fn_10210e30_10210e30.h": "0266ca8064ab67dfac6b76535224081b66baf14f",
+   "menu_holdtime_fn_10210f10_10210f10.h": "7f5006ee7b7d8a04c29329d4b924094c030975a2"
+  },
+  "model": "nano",
+  "sha": "4fdb8d750675a55aabcd389dc314b475d6ca55e7",
+  "ts": "2026-12-31T18:02:05",
+  "was": "fault"
  },
  "101d6790": {
   "attempt": 1,
@@ -7189,13 +7288,13 @@
   "was": "fault"
  },
  "101f99a0": {
-  "attempt": 1,
+  "attempt": 2,
   "file": "src/native/free/YkWndMapMain_do_world_to_map_pos_inner_step_101f99a0.c",
   "hsha": "8c2cfedfc3551fa5cf955471ef1eb2cfcfd41be7",
   "inc": {},
   "model": "nano",
-  "sha": "1e17daa7adb1e0c988b5531dd1b005d4405aaf0b",
-  "ts": "2026-12-31T17:48:30",
+  "sha": "a9b5dade505d6263eb5a989b4e125e93ba6ef016",
+  "ts": "2026-12-31T17:58:10",
   "was": "memory"
  },
  "101fa6f0": {
@@ -7838,6 +7937,19 @@
   "ts": "2026-12-26T13:10:48",
   "was": "eax"
  },
+ "1020e820": {
+  "attempt": 1,
+  "file": "src/native/free/format_level_range_1020e820.c",
+  "hsha": "4b28f4218c9d4cb6310d11221aeb99a12fe919bf",
+  "inc": {
+   "fn_10312031_10312031.h": "2fd1a34372af2f51e8171c345f07926caa74cd55",
+   "format_level_range_shared_step_1020e790.h": "0e06427fb43604931f98955f2c9c06f6ab41ef98"
+  },
+  "model": "glimmer",
+  "sha": "66e6e216a6b4fab01f88e7dbcaa2b4e2da545884",
+  "ts": "2026-12-31T17:55:05",
+  "was": "memory"
+ },
  "1020fec0": {
   "attempt": 2,
   "file": "src/native/free/YkWndShop_get_sell_slot_value_1020fec0.c",
@@ -8089,13 +8201,16 @@
   "was": "eax"
  },
  "10225650": {
-  "attempt": 1,
+  "attempt": 3,
   "file": "src/native/free/KaMenuAbilitySelSubA_OnKeyDown_shared_step_10225650.c",
-  "hsha": "a2059961e04c83ad4b393ae87e90dd4cd70e1c46",
-  "model": "qwen4",
-  "sha": "dda411031b75e94f8e158939837e9a326b039030",
-  "ts": "2026-12-26T13:35:48",
-  "was": "eax"
+  "hsha": "eed0eb2265f2bd3811e738df015edc3d5b84f1a9",
+  "inc": {
+   "menu_abisortw_fn_10225680_10225680.h": "1b4962b5e46d832a02faefa515c67092939dfc4d"
+  },
+  "model": "nano",
+  "sha": "00358dedf6d7bb554b5452e29ddce0781add4905",
+  "ts": "2026-12-31T17:52:04",
+  "was": "fault"
  },
  "10226620": {
   "attempt": 1,
@@ -8301,6 +8416,16 @@
   "ts": "2026-12-31T17:40:37",
   "was": "fault"
  },
+ "10233500": {
+  "attempt": 1,
+  "file": "src/native/free/MenuPanelsSubC_do_game_get_global_indirect_f_shared_step_10233500.c",
+  "hsha": "f4b1b216888b48a846b1c4b811b3049c01bacf89",
+  "inc": {},
+  "model": "glimmer",
+  "sha": "390731dd3809a0fd41eb23d5d1f233a4355fd943",
+  "ts": "2026-12-31T17:50:02",
+  "was": "memory"
+ },
  "10233b00": {
   "attempt": 2,
   "file": "src/native/free/quest_do_ctor_wrapper_10233b00.c",
@@ -8456,6 +8581,18 @@
   "ts": "2026-12-30T16:45:03",
   "was": "call args"
  },
+ "10250ee0": {
+  "attempt": 2,
+  "file": "src/native/free/StChannelItemAssignBuffer_10250ee0.c",
+  "hsha": "5e74aa2ca331994e3089d32fcc326f4f5aec3850",
+  "inc": {
+   "sqMemFree_10276110.h": "8ec74239abaa847d8d70670bd3b9b0094ffd3857"
+  },
+  "model": "nano",
+  "sha": "75c04b96bd81f52f63cb4cf3e37a8308b73bb0a7",
+  "ts": "2026-12-31T17:58:56",
+  "was": "eax"
+ },
  "102520f0": {
   "attempt": 1,
   "file": "src/native/free/StMemWindowProcess_inner_step_a_102520f0.c",
@@ -8589,6 +8726,20 @@
   "model": "nano",
   "sha": "31a8d3a20ee40012da0e7474c2ab2354535358ca",
   "ts": "2026-12-31T14:26:19",
+  "was": "fault"
+ },
+ "10259340": {
+  "attempt": 2,
+  "file": "src/native/free/XiAtelMess_MesDecode_step_ctor_a_step_Append_10259340.c",
+  "hsha": "fcdf50a3f65d4c78f18ede36372a367d71057831",
+  "inc": {
+   "Allocator_Generic_10311bfb.h": "0da7f3b74899ef780a1d1b9dc087f7bde9db8712",
+   "DmsgText_Append_10259120.h": "a76bf55a7331dd2279d212acc64a5d44d95bc370",
+   "DmsgText_IsEmpty_10259150.h": "e41415a103741e69a5392b8d2985602fa5fa608a"
+  },
+  "model": "glimmer",
+  "sha": "0f8c379d790a3f7b6129bf27e5790c8c82e03a68",
+  "ts": "2026-12-31T18:17:21",
   "was": "fault"
  },
  "1025be40": {
@@ -8871,6 +9022,19 @@
   "sha": "7c292a8a8b4d74d8985e91db33f96d7e2acf8eab",
   "ts": "2026-12-31T14:31:38",
   "was": "call count"
+ },
+ "10268e80": {
+  "attempt": 3,
+  "file": "src/native/free/CDeferredCommand_NonDelegatingQueryInterface_10268e80.c",
+  "hsha": "8898b4eb2f1399d8b368115d4786c10072ac8eb5",
+  "inc": {
+   "CUnknown_NonDelegatingQueryInterface_10265a50.h": "e515d22f0abecb618f98371fabe353d581570e9e",
+   "GetInterface_10265b00.h": "94553979507c230f253d9a0701655807f9d66172"
+  },
+  "model": "nano",
+  "sha": "73b498dae5d9c9d6073dfcd17d78ed36b357febe",
+  "ts": "2026-12-31T18:13:16",
+  "was": "eax"
  },
  "10268ed0": {
   "attempt": 1,
@@ -9443,6 +9607,18 @@
   "ts": "2026-12-30T12:26:01",
   "was": "edx"
  },
+ "102a81f0": {
+  "attempt": 2,
+  "file": "src/native/free/game_in_file_sqimImageTIFF_102a81f0.c",
+  "hsha": "6357c7664a9a8aa757631baf8995acb72726d3e3",
+  "inc": {
+   "sq_debug_printf_102858b0.h": "06def1bc211997b67d90eb2b6af551fe0965078d"
+  },
+  "model": "nano",
+  "sha": "c1a54e68dd84ab4d553d509a745228af69c81d61",
+  "ts": "2026-12-31T18:13:57",
+  "was": "call args"
+ },
  "102aa380": {
   "attempt": 1,
   "file": "src/native/free/sqshTriStripValidate_102aa380.c",
@@ -9632,6 +9808,16 @@
   "sha": "86e0aadd12a89b8edfb62ee40a7b2a1c589b10bf",
   "ts": "2026-12-31T17:14:00",
   "was": "memory"
+ },
+ "102d6280": {
+  "attempt": 1,
+  "file": "src/native/free/D3DXVec2Hermite_102d6280.c",
+  "hsha": "17e715e4e93ec50048c50e763119d9dbfbeac238",
+  "inc": {},
+  "model": "nano",
+  "sha": "642843dbbd5287333c34ca95783536a9cb8d4f01",
+  "ts": "2026-12-31T18:32:28",
+  "was": "fault"
  },
  "102d6759": {
   "attempt": 2,
@@ -9852,6 +10038,16 @@
   "sha": "28798d461590018048af1359190737f5dcd0910f",
   "ts": "2026-12-29T23:48:08",
   "was": "memory"
+ },
+ "102f5e72": {
+  "attempt": 1,
+  "file": "src/native/free/D3DX_finish_input_pass_102f5e72.c",
+  "hsha": "728baf048b546cfb20f33164156b7a50b5cb334f",
+  "inc": {},
+  "model": "glimmer",
+  "sha": "50db44419658906133451a0e1e61bf75de76e0be",
+  "ts": "2026-12-31T18:26:32",
+  "was": "eax"
  },
  "102f5e83": {
   "attempt": 1,

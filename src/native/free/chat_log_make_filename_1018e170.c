@@ -29,11 +29,12 @@ uintptr_t chat_log_make_filename(void *self, uintptr_t arg1, uintptr_t arg3, uin
     }
     eax = arg_0x8;
     arg_0x8 = (uintptr_t)(&g_10377c98);
-    return fn_10312031(-20, 0x0u, (uintptr_t)self, arg_0x4, arg_0x8, in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg_0x4, arg_0x8);
+    return fn_10312031(-20, 0x0u, (uintptr_t)self, arg_0x4, arg_0x8, in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg_0x4, arg_0x8, arg3);
     return 0u;
 L_1018e185:;
     *out_edx = arg3;
-    ((uint32_t)fn_10312031(-20, 0x0u, (*out_ecx), arg1, (uintptr_t)(&g_10377c8c), in_ebp, (*out_edx), in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg1, (uintptr_t)(&g_10377c8c)));
+    eax = arg_0x8;
+    ((uint32_t)fn_10312031(-20, 0x0u, (*out_ecx), arg1, (uintptr_t)(&g_10377c8c), in_ebp, (*out_edx), in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg1, (uintptr_t)(&g_10377c8c), eax, arg3));
     t1 = (uint32_t)(*out_edx);
     *out_edx = t1;
     return eax;

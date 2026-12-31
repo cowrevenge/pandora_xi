@@ -11,7 +11,7 @@ void KaMenuAbilitySelSubA_OnKeyDown_shared_step(struct o_10225650_0 *param_1, ui
     uintptr_t iVar2;
     struct o_10004f10_18 *uVar3;
     iVar2 = param_1->f_30;
-    if ((((uint32_t)iVar2 < 0) || (((int32_t)param_1->f_44) <= ((int32_t)iVar2))) || (puVar1 = (uint32_t)(param_1->f_20 + ((uint32_t)iVar2 * 8)), puVar1 == 0))
+    if ((((int32_t)iVar2 < 0) || (((int32_t)param_1->f_44) <= ((int32_t)iVar2))) || (puVar1 = (uint32_t)(param_1->f_20 + ((uint32_t)iVar2 * 8)), puVar1 == 0))
     {
         *out_eax = 0;
         return;
