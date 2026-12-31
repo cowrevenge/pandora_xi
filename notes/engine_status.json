@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T05:19:37",
+ "at": "2027-01-01T06:19:38",
  "cache": "on",
  "canary": {
   "at": "2026-12-26T12:02:57",
@@ -13,24 +13,24 @@
  },
  "cores": 16,
  "farm": {
-  "eta_hours": 0.0,
-  "provers": 0,
+  "eta_hours": 62.8,
+  "provers": 8,
   "status": {
-   "alive": 1,
-   "at": "2027-01-01T04:43:22",
-   "gold": 11251,
-   "gold_hour": 253,
+   "alive": 0,
+   "at": "2027-01-01T06:14:10",
+   "gold": 11341,
+   "gold_hour": 77,
    "judged": 21373,
    "note": "",
    "paused": false,
    "pid": 20816,
-   "plan_left": 0,
-   "plan_started": 1798724828.0,
-   "plan_total": 7139,
-   "rows_hour": 286,
+   "plan_left": 6593,
+   "plan_started": 1798751088.0,
+   "plan_total": 6612,
+   "rows_hour": 105,
    "set_aside": 0,
-   "trusted": 11240,
-   "ts": 1798746202.534859,
+   "trusted": 11330,
+   "ts": 1798751650.8354392,
    "workers": 20
   },
   "supervisor": "running"
@@ -39,13 +39,13 @@
  "git": {
   "ahead": 0,
   "branch": "main",
-  "changed": 14,
-  "head": "d1f615848 2027-01-01T05:12:55+09:00 checkpoint 05:12: true 64-bit gold 9880, boxed 1279 (not counted), judged 21373",
+  "changed": 10,
+  "head": "f7afb156e 2027-01-01T06:15:53+09:00 checkpoint 06:15: true 64-bit gold 9970, boxed 1279 (not counted), judged 21373",
   "last": {
-   "at": "2027-01-01T05:08:35",
+   "at": "2027-01-01T06:10:06",
    "committed": true,
-   "head": "d1f615848",
-   "message": "checkpoint 05:12: true 64-bit gold 9880, boxed 1279 (not counted), judged 21373",
+   "head": "f7afb156e",
+   "message": "checkpoint 06:15: true 64-bit gold 9970, boxed 1279 (not counted), judged 21373",
    "note": "",
    "pushed": true
   }
@@ -54,7 +54,7 @@
  "lane": {
   "running": true,
   "status": {
-   "at": "2027-01-01T05:19:33",
+   "at": "2027-01-01T06:19:37",
    "blocked": 0,
    "by_why": {
     "call args": {
@@ -83,11 +83,11 @@
     },
     "esp": {
      "gold": 11,
-     "tried": 391
+     "tried": 393
     },
     "fault": {
      "gold": 155,
-     "tried": 8811
+     "tried": 8813
     },
     "fpu control word": {
      "gold": 6,
@@ -111,14 +111,14 @@
     }
    },
    "count": {
-    "failed": 6728,
+    "failed": 6729,
     "gold": 769,
     "machinery": 103,
     "moved": 1,
-    "nochange": 18622,
+    "nochange": 18625,
     "nosource": 385,
     "rejected": 756,
-    "sent": 7595,
+    "sent": 7596,
     "server_error": 20
    },
    "finishing": false,
@@ -128,39 +128,39 @@
    "judges_alive": 6,
    "pid": 4040,
    "ready": 0,
-   "repaired": 1181,
+   "repaired": 1230,
    "servers": [
     {
      "active": 0,
-     "calls": 1514,
+     "calls": 1517,
      "model": "nano",
      "name": "basalt1",
-     "secs": 320564.5,
+     "secs": 320636.9,
      "slots": 16,
      "tok_s": 161,
-     "tokens": 4839632,
-     "tune": "holding 16 (tok/s 2: 70, 4: 125, 8: 138, 16: 213)",
+     "tokens": 4849059,
+     "tune": "not enough work to measure",
      "up": true,
      "url": "http://127.0.0.1:8092"
     },
     {
      "active": 0,
-     "calls": 1097,
+     "calls": 1098,
      "model": "glimmer",
      "name": "basalt2",
-     "secs": 166379.2,
+     "secs": 166392.8,
      "slots": 2,
      "tok_s": 155,
-     "tokens": 3473957,
+     "tokens": 3477114,
      "tune": "measuring 2 (so far 4: 155)",
      "up": true,
      "url": "http://127.0.0.1:8091"
     }
    ],
-   "ts": 1798748373.9114144,
+   "ts": 1798751977.9309206,
    "waiting": 0
   },
-  "trial_judges": 4
+  "trial_judges": 6
  },
  "next_push_in_min": 0,
  "note": "",
@@ -168,20 +168,20 @@
  "row_scale": 2.0,
  "threads": 32,
  "time": {
-  "calls": 199,
-  "cl": 948.1,
-  "compiled": 0,
-  "control": 1284.0,
-  "link": 744.8,
-  "lock": 2.9,
-  "rows": 0,
-  "run": 2560.3,
-  "self": 395.0,
-  "shared": 1216,
-  "split": 199,
-  "syntax": 934.0,
-  "total": 5758.7,
-  "trial": 4474.7
+  "calls": 526,
+  "cl": 2598.2,
+  "compiled": 3,
+  "control": 1677.5,
+  "link": 899.2,
+  "lock": 26.0,
+  "rows": 253,
+  "run": 5937.5,
+  "self": 1613.7,
+  "shared": 4058,
+  "split": 526,
+  "syntax": 2898.7,
+  "total": 14303.9,
+  "trial": 9696.9
  },
- "ts": 1798748377.7833035
+ "ts": 1798751978.0855658
 }

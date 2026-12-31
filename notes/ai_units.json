@@ -7005,6 +7005,18 @@
   "ts": "2026-12-29T20:48:36",
   "was": "eax"
  },
+ "10193890": {
+  "attempt": 1,
+  "file": "src/native/KaMenuBuff/KaMenuBuff_fn_10193890_10193890.c",
+  "hsha": "fbd143c2d2d6450615e132ca5ab424bcc8f4030a",
+  "inc": {
+   "TextInputFiles_GetSettingMapped_101938b0.h": "b5638dfc72fd1023ee2457d30d6047524a1876e6"
+  },
+  "model": "rule:eax_other_value_calls_731a7e",
+  "sha": "8ea5a2d9f884d9b12692c29607aded4e898a310a",
+  "ts": "2027-01-01T06:16:30",
+  "was": "eax"
+ },
  "101962e0": {
   "attempt": 1,
   "file": "src/native/FsConfig/FsConfig_fn_101962e0_101962e0.c",

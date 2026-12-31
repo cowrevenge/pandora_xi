@@ -46,3 +46,22 @@ IS the callee's eax (that is how 10056270's body uses it: `return XI_CALL_AT(...
 
 Of 6 sampled: 2 door (A), 3 callee-divergence (B), 1 body-fixable (C). C is what a rule can win
 today; A is the standing JUDGE.md door ask; B is the lane's standing work. No new judge ask.
+
+## Fresh post-install review (2027-01-01)
+
+Source: `build/rules/cases_eax_other_value_current.txt`; no manual rule was judged. The earlier
+three-shape diagnosis is not sufficient for this new sample.
+
+- **100555a0** — EAX original `0x0f8b4040`, ours `0x0f89fffc`; ESP also differs. ORIGINAL returns a
+  `cow_tailcall` with EAX/ECX/EDX inputs on the entry frame; OURS uses `XI_CALL` with mask `0x10u`,
+  zero register inputs, and three pushed words. This is a separate tail-call/frame shape.
+- **10206b10, 10206b50, 10206b60, 10206b70, and 10206b80** — each has the same OURS pattern:
+  `*out_eax = param_2;` followed by `(plant_menu_set_active_flag(...), 0u);`. ORIGINAL returns the
+  guest bridge call's EAX, but the shown native callee is `void plant_menu_set_active_flag(uint32_t)`
+  and provides no EAX result channel. The shim therefore returns the caller's `param_2` or an unchanged
+  `0xffffffff` instead of the callee result.
+
+The five menu entries share a callee/shim EAX-channel mismatch, not a body-only repair of the existing
+call. A narrow body-only rule must return **None for all six**; `100555a0` is additionally excluded by
+the tail-call shape guard. Recovering EAX requires the callee signature/shim/converter to hand back the
+result. No new rule was justified for this review.

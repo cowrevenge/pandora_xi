@@ -917,3 +917,10 @@ at	rule	group	units	changed	tested	gold
 2027-01-01T06:12:00	memory_calls_2e2ed5	memory.calls	117	0	0	0
 2027-01-01T06:12:01	memory_calls_00f692	memory.calls	117	6	0	0
 2027-01-01T06:12:30	memory_calls_85007f	memory.calls	117	4	3	0
+2027-01-01T06:15:55	eax_other_value_calls_b015b3	eax.other-value.calls	59	18	12	1
+2027-01-01T06:16:39	eax_other_value_calls_731a7e	eax.other-value.calls	58	24	5	1
+2027-01-01T06:17:14	eax_other_value_calls_3334e5	eax.other-value.calls	57	3	3	0
+2027-01-01T06:18:27	eax_other_value_calls_b015b3	eax.other-value.calls	57	17	11	0
+2027-01-01T06:19:06	eax_other_value_calls_731a7e	eax.other-value.calls	57	23	4	0
+2027-01-01T06:21:14	eax_other_value_calls_26e348	eax.other-value.calls	57	25	5	0
+2027-01-01T06:21:14	eax_other_value_calls_15ba48	eax.other-value.calls	57	0	0	0
