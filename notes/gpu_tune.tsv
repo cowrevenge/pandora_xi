@@ -477,3 +477,11 @@ at	server	model	gpu_watts	judge_line	slots	running	tok_s	answers	secs_each	windo
 2027-01-01T02:05:09	basalt1	nano	0:250 1:210	0	16	15.9	226	50	227.1	912	16	slower than it was (213, was 285 tok/s), measuring once more
 2027-01-01T02:15:01	basalt2	glimmer	0:246 1:218	0	16	16.0	210	34	240.0	963	16	holding 16 (tok/s 2: 198, 4: 164, 8: 165, 16: 210)
 2027-01-01T02:20:34	basalt1	nano	0:250 1:211	0	16	15.9	230	49	224.8	925	16	slower than it was (213, was 285 tok/s), measuring once more
+2027-01-01T02:32:21	basalt2	glimmer	0:250 1:207	0	16	16.0	222	35	227.9	1010	16	holding 16 (tok/s 2: 198, 4: 164, 8: 165, 16: 210)
+2027-01-01T02:35:34	basalt1	nano	0:250 1:208	0	16	15.9	211	42	243.9	900	16	slower than it was (211, was 285 tok/s), measuring once more
+2027-01-01T02:47:31	basalt2	glimmer	0:242 1:228	0	16	15.9	199	46	257.0	910	16	holding 16 (tok/s 2: 198, 4: 164, 8: 165, 16: 210)
+2027-01-01T02:51:00	basalt1	nano	0:245 1:211	0	16	15.9	213	44	246.3	926	8	measuring 8 (so far 16: 213)
+2027-01-01T03:03:46	basalt2	glimmer	0:252 1:226	0	16	15.9	161	33	317.0	976	16	slower than it was (161, was 222 tok/s), measuring once more
+2027-01-01T03:06:43	basalt1	nano	0:251 1:205	0	8	9.7	138	23	233.2	913	4	measuring 4 (so far 8: 138, 16: 213)
+2027-01-01T03:15:55	basalt1	nano	0:248 1:214	0	4	4.8	125	12	126.1	522	2	measuring 2 (so far 4: 125, 8: 138, 16: 213)
+2027-01-01T03:19:07	basalt2	glimmer	0:250 1:217	0	16	16.0	174	35	290.1	921	16	slower than it was (161, was 222 tok/s), measuring once more

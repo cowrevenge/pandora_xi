@@ -114,7 +114,7 @@ void CTkMenuMng_fn_10161670(struct o_10161670_0 *self, uintptr_t in_ebp, uintptr
         edx = t11;
     }
     ((XI_AT(-8) TextInputFiles_ForwardOrExit_wrapper((struct o_10161630_0 *)self, edx, 0u, out_eax, out_ecx, out_edx)), 0u);
-    self->f_20 = 0x61u;
+    *(uint32_t *)&self->f_20 = 0x61u;
     return;
 }
 

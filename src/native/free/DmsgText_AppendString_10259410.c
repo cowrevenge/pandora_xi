@@ -92,7 +92,7 @@ uintptr_t DmsgText_AppendString(struct o_10259340_1 *self, struct o_101334c0_v15
         ((struct o_102593b0_v32 *)eax)->f_8 = 7u;
     }
     *out_edx = 0u;
-    (DmsgText_Append((struct o_10259120_0 *)self, (struct o_10259120_1 *)((struct o_102593b0_v32 *)eax), out_edx), 0u);
+    (DmsgText_Append((struct o_10259120_0 *)self, (struct o_10259120_1 *)((struct o_102593b0_v32 *)eax), out_ecx), 0u);
     t3 = ((uintptr_t *)(*out_ecx));
     t4 = (*out_edx);
     *out_edx = t4;

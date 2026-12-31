@@ -161,7 +161,7 @@ L_100f11e2:;
     }
     ecx = arg1->f_28;
     arg1->f_28 = (uint32_t)(((uint32_t)ecx) + 1u);
-    ((XI_AT(-20) XiErrReport(((uint32_t)ecx) + 1u, eax, out_ecx, out_edx)), 0u);
+    ((XI_AT(-20) XiErrReport(eax, ((uint32_t)ecx) + 1u, out_ecx, out_edx)), 0u);
     return 0u;
 L_100f1204:;
     edi = eax;

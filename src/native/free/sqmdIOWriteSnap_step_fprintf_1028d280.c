@@ -53,16 +53,16 @@ void sqmdIOWriteSnap_step_fprintf(void *self, uintptr_t arg1, uintptr_t arg2, ui
             *out_ebx = arg2;
             *out_eax = (uint32_t)eax;
             *out_ecx = 0xau;
-            t3 = ((uint32_t)fn_10314d95(-24, (*out_ecx), arg1, (uintptr_t)(&g_103ba45c), 0u, in_edi, edx, esi, out_eax, out_ecx, out_edx, arg1, (uintptr_t)(&g_103ba45c)));
+            t3 = ((uint32_t)fn_10314d95(-24, (*out_ecx), arg1, (uintptr_t)(&g_103ba45c), 0u, in_edi, edx, esi, out_eax, out_ecx, out_edx, arg1, (uintptr_t)(&g_103ba45c), in_ebp, in_edi, in_esi));
             t4 = (uint32_t)(*out_ecx);
             eax = t3;
             ecx = t4;
         }
-        t5 = arg3[(int32_t)((uint32_t)esi)];
+        t5 = arg3[(uint32_t)esi];
         *out_ebx = arg2;
         *out_eax = (uint32_t)eax;
         *out_ecx = (uint32_t)ecx;
-        t6 = ((uint32_t)fn_10314d95(-28, (*out_ecx), arg1, (uintptr_t)(&g_103ba458), 0u, in_edi, t5, esi, out_eax, out_ecx, out_edx, arg1, (uintptr_t)(&g_103ba458)));
+        t6 = ((uint32_t)fn_10314d95(-28, (*out_ecx), arg1, (uintptr_t)(&g_103ba458), 0u, in_edi, t5, esi, out_eax, out_ecx, out_edx, arg1, (uintptr_t)(&g_103ba458), t5, in_ebp, in_edi));
         t7 = (*out_ecx);
         t8 = (uint32_t)(*out_edx);
         if (((int32_t)((uint32_t)esi + 1u)) < ((int32_t)arg2))
@@ -75,7 +75,7 @@ void sqmdIOWriteSnap_step_fprintf(void *self, uintptr_t arg1, uintptr_t arg2, ui
         edx = t8;
     }
     *out_ebx = arg2;
-    ((uint32_t)fn_10314d95(-32, (*out_ecx), arg1, (uintptr_t)(&g_10350e4c), 0u, in_edi, edx, esi, out_eax, out_ecx, out_edx, arg1, (uintptr_t)(&g_10350e4c)));
+    ((uint32_t)fn_10314d95(-32, (*out_ecx), arg1, (uintptr_t)(&g_10350e4c), 0u, in_edi, edx, esi, out_eax, out_ecx, out_edx, arg1, (uintptr_t)(&g_10350e4c), in_edi, in_esi, in_ebx));
     *out_ebx = in_ebx;
     return;
 }
