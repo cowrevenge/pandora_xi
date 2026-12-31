@@ -38,7 +38,7 @@ uint32_t KzElemRef_OnRecvRequest(struct o_1001b400_0 *self, uint32_t arg1, uint3
     *(uint32_t *)&self->f_78 = 0u;
     *(uint32_t *)&self->f_74 = arg1;
     self->f_70 = (float)((float)d2);
-    return eax;
+    return arg1;
 L_1001b443:;
     d3 = xi_fr(pnx_fcw, ((double)g_10329990) - ((double)arg_0x4));
     *(uint32_t *)&self->f_70 = 0u;

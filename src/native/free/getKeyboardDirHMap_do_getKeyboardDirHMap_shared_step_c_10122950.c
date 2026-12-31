@@ -18,8 +18,9 @@ void getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c(uint32_t param_1, ui
             return;
         }
     }
-    cVar1 = getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_shared_step(param_1);
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)(cVar1 != '\0')) & 0xffu));
+    *out_eax = getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_shared_step(param_1);
+    cVar1 = (char)(*out_eax);
+    *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | (((uint32_t)(cVar1 != '\0')) & 0xffu));
     return;
 }
 

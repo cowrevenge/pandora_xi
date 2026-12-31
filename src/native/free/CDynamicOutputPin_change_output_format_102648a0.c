@@ -111,7 +111,7 @@ L_1026490c:;
     *out_eax = arg3;
     *out_edx = (uintptr_t)self->f_0;
     t8 = self->f_0;
-    t9 = XI_CALL_AT(-92, (uintptr_t)t8->f_58, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)self, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)arg5, (uintptr_t)arg6, (uintptr_t)arg7);
+    t9 = XI_CALL_AT(-92, (uintptr_t)t8->f_58, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)arg5, (uintptr_t)arg6, (uintptr_t)arg7);
     t10 = (*out_edx);
     l_4 = 0xffffffffu;
     ((XI_AT(-96) CMediaType_dtor((struct o_10262a10_4 *)(&l_54), eax, out_edx)), 0u);

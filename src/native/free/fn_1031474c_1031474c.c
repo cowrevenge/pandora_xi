@@ -53,7 +53,7 @@ E_1031474c:;
 E_10314755:;
     *out_eax = in_eax;
     *out_edx = in_edx;
-    t2 = ((uint32_t)free_isctype_10315180(-12, 0x0u, (uintptr_t)self, 1u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg1));
+    t2 = ((uint32_t)free_isctype_10315180(-12, 0x0u, (uintptr_t)self, 1u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg1, 1u));
     t3 = (uint32_t)(*out_edx);
     eax = t2;
     edx = t3;

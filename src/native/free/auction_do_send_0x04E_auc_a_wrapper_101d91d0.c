@@ -18,6 +18,7 @@ uint32_t auction_do_send_0x04E_auc_a_wrapper(uintptr_t arg1, uint32_t arg2, uint
     {
         *out_eax = arg1;
         *out_edx = in_edx;
+        eax = arg1;
         t1 = auction_do_send_0x04E_auc_a(((void *)(*out_ecx)), arg1, eax, edx, out_eax, out_ecx, out_edx);
         t2 = (uint32_t)(*out_edx);
         ((struct o_101d9200_v1 *)((struct o_10663428 *)&g_10662e98.f_590)->f_0)->f_899 = (uint8_t)1u;

@@ -5,8 +5,10 @@
 
 void CXiTimerLow_ctor_alt(struct o_100194e0_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    void pnx_tail_10019270_100194e0(uintptr_t);
+
     param_1->f_0 = (uintptr_t)c_1032a118;
-    CXiTimer_ctor_alt((struct o_10019270_0 *)((struct o_10019250_0 *)(*out_ecx)));
+        pnx_tail_10019270_100194e0((uintptr_t)((struct o_10019270_0 *)((struct o_10019250_0 *)(*out_ecx))));
     return;
     return;
 }

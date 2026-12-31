@@ -16,7 +16,7 @@ uintptr_t YkWndItemUseCancelCallBack(struct o_101f1ba0_0 *self, uint32_t arg, ui
     *out_edx = edx;
     {
         uint32_t target = ((struct o_10001cc0_1 *)eax)->f_18;
-        *out_eax = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)6u, (uintptr_t)0u);
+        *out_eax = (uintptr_t)((struct o_10001cc0_1 *)eax);
     }
     *out_edx = (uint32_t)(*out_edx);
     return (*out_eax);

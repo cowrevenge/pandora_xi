@@ -5,7 +5,9 @@
 
 void XiControlActor_fn_100a5660(uint32_t in_eax, uintptr_t *out_edx)
 {
-    ActorHandle_Constructor((struct o_100814a0_0 *)(&g_10487f58));
+    void pnx_tail_100814a0_100a5660(uintptr_t);
+
+        pnx_tail_100814a0_100a5660((uintptr_t)((struct o_100814a0_0 *)(&g_10487f58)));
     return;
     return;
 }

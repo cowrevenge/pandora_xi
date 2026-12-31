@@ -5,7 +5,9 @@
 
 void XiControlActor_XiControlActor_set_timer_const_on_static_object(uint32_t in_eax, uintptr_t *out_edx)
 {
-    XiControlActor_set_timer_const((struct o_100a5730_0 *)(&g_10487f1c));
+    void pnx_tail_100a5760_100a5720(uintptr_t);
+
+        pnx_tail_100a5760_100a5720((uintptr_t)((struct o_100a5730_0 *)(&g_10487f1c)));
     return;
     return;
 }

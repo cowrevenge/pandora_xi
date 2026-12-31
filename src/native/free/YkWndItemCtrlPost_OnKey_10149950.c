@@ -30,7 +30,7 @@ uint32_t YkWndItemCtrlPost_OnKey(uint32_t arg1, uint32_t arg2, uint32_t in_eax, 
     t1 = (YkWndItemCtrlPost_wraps_send_0x0BE_merits(1u, ((uint32_t)((int16_t)arg2)) - 2u, out_ecx), 0u);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
-    return eax;
+    return t1;
 L_10149970:;
     t3 = (YkWndItemCtrlPost_wraps_send_0x0BE_merits(0u, ((uint32_t)((int16_t)arg2)) - 1u, out_ecx), 0u);
     t4 = (uint32_t)(*out_edx);

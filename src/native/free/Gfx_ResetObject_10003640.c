@@ -5,7 +5,9 @@
 
 void Gfx_ResetObject(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    Gfx_ResetObject_fields((struct o_10003700_0 *)((struct o_10003640_1 *)(*out_ecx)));
+    void pnx_tail_10003700_10003640(uintptr_t);
+
+        pnx_tail_10003700_10003640((uintptr_t)((struct o_10003700_0 *)((struct o_10003640_1 *)(*out_ecx))));
     return;
     return;
 }

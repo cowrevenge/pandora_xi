@@ -5,8 +5,9 @@
 
 void YmCameraManager_YmCameraManager_dtor(uintptr_t *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *param_1 = (uintptr_t)c_1032a37c;
-    MathVector_Nop();
+    void pnx_tail_100279a0_1001e6c0(void);
+*param_1 = (uintptr_t)c_1032a37c;
+pnx_tail_100279a0_1001e6c0();
     return;
     return;
 }

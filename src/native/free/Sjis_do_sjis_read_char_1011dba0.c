@@ -86,12 +86,12 @@ E_1011dba0:;
     eax = t2;
     edx = t3;
 E_1011dbaf:;
-    if ((uint32_t)arg_0x4 < 0x61u)
+    if ((uint16_t)a_4 < 0x61u)
     {
-        eax = (eax & 0xffff0000u) | (uint32_t)arg_0x4;
+        eax = (eax & 0xffff0000u) | (uint32_t)(uint16_t)a_4;
         goto L_1011dbc3;
     }
-    eax = (eax & 0xffff0000u) | (uint32_t)arg_0x4;
+    eax = (eax & 0xffff0000u) | (uint32_t)(uint16_t)a_4;
 E_1011dbbd:;
     if (((uint16_t)eax) <= 0x7au)
     {

@@ -5,8 +5,9 @@
 
 void forward_to_CTkObject_dtor_stub(uintptr_t *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *param_1 = (uintptr_t)c_10333d10;
-    CTkObject_dtor();
+    void pnx_tail_10126330_10139f30(void);
+*param_1 = (uintptr_t)c_10333d10;
+pnx_tail_10126330_10139f30();
     return;
     return;
 }

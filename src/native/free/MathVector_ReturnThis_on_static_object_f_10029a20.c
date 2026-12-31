@@ -5,8 +5,10 @@
 
 void MathVector_ReturnThis_on_static_object_f(uint32_t in_eax, uintptr_t *out_edx)
 {
+    void pnx_tail_10027990_10029a20(uintptr_t, uintptr_t);
+
     uintptr_t pnx_callee_eax = 0u;
-    MathVector_ReturnThis((uintptr_t)(&g_104574f8), &pnx_callee_eax);
+        pnx_tail_10027990_10029a20((uintptr_t)((uintptr_t)(&g_104574f8)), (uintptr_t)(&pnx_callee_eax));
     return;
     return;
 }

@@ -61,7 +61,7 @@ uintptr_t CTkLootMenu_OnInitialUpdatePrimitive(struct o_1013f3c0_0 *self, uintpt
     t2 = self->f_14;
     l_8 = t2;
     *out_edx = (uintptr_t)(&l_8);
-    (CTkMenuMng_fn_101602f0((struct o_101602f0_0 *)(&g_10621838), (uintptr_t)(&l_1c), 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u);
+    (CTkMenuMng_fn_101602f0((struct o_101602f0_0 *)(&g_10621838), (uintptr_t)(&l_8), 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u);
     t3 = (*out_edx);
     t4 = l_4;
     l_10 = t4;

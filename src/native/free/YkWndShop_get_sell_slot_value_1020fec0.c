@@ -6,7 +6,7 @@
 void YkWndShop_get_sell_slot_value(struct o_10004f10_18 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_eax = param_2;
-    uint32_t iVar1;
+    int32_t iVar1;
     iVar1 = YkWndShop_get_sell_slot_value_inner_step((uint16_t *)param_1, (uint32_t)((uint16_t)((uint32_t)(*out_eax))), (uintptr_t)((struct o_1020fec0_3 *)(*out_ecx)), (*out_edx), out_edx);
     if (iVar1 < 0)
     {

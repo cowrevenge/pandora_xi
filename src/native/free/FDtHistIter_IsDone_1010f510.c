@@ -5,7 +5,9 @@
 
 void FDtHistIter_IsDone(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    FDtNodeSlotIter_IsDone((struct o_10112420_0 *)((struct o_1010f510_1 *)(*out_ecx)), in_eax);
+    void pnx_tail_10112420_1010f510(uintptr_t, uintptr_t);
+
+        pnx_tail_10112420_1010f510((uintptr_t)((struct o_10112420_0 *)((struct o_1010f510_1 *)(*out_ecx))), (uintptr_t)(in_eax));
     return;
     return;
 }

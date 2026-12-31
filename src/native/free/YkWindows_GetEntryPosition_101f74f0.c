@@ -44,7 +44,7 @@ L_101f750f:;
 L_101f7523:;
     *out_ecx = ecx;
     *out_edx = arg6;
-    XI_CALL_AT(-4, (uintptr_t)c_101f7570, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)esi, (uintptr_t)arg3, (uintptr_t)arg4);
+    XI_CALL_AT(-20, (uintptr_t)c_101f7570, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)esi, (uintptr_t)arg3, (uintptr_t)arg4);
     t6 = (*out_ecx);
     t7 = (uint32_t)(*out_edx);
     *arg3 = (uint16_t)((uint16_t)((*arg3) - ((struct o_103821fa *)&g_103821f0.p_a)->a_0[(int32_t)((uint32_t)esi)].f_0));

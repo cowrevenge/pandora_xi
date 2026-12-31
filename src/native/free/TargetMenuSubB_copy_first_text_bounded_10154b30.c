@@ -42,7 +42,7 @@ uint32_t TargetMenuSubB_copy_first_text_bounded(struct o_10154b30_0 *self, uintp
     t4 = ((uint32_t)TargetMenuSubB_do_IsTypeOne(-40, arg4, t3, (uintptr_t)(&arg1[(int32_t)eax]), (uint32_t)arg2 - eax, arg3, 0u, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_ecx, out_edx));
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
-    return eax;
+    return t4;
 }
 
 #undef TargetMenuSubB_do_IsTypeOne

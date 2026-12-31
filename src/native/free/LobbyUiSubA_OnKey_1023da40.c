@@ -24,7 +24,8 @@ uint32_t LobbyUiSubA_OnKey(uint32_t eax, uint32_t edx, uint32_t arg_0x4, uint32_
     uintptr_t self = g_10668fcc;
     arg_0x8 = arg1;
     *out_eax = arg1;
-    uint32_t result = ((uint32_t)LobbyUiSubA_OnKey_step_EnableDrawButtonALL(-12, self, arg0, 0u, (*out_edx), out_eax, &pnx_callee_ecx, out_edx));
+    uint32_t result = ((uint32_t)LobbyUiSubA_OnKey_step_EnableDrawButtonALL(-12, self, arg0, arg1, (*out_edx), out_eax, &pnx_callee_ecx, out_edx));
+    *out_eax = (arg1 & 0xFFFFFF00u) | ((*out_eax) & 0xFFu);
     *out_edx = (*out_edx);
     return result;
     return 0u;

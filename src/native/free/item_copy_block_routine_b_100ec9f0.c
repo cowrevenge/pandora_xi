@@ -45,7 +45,7 @@ uint32_t item_copy_block_routine_b(struct o_100ec9f0_0 *arg1, struct o_100ec9f0_
     ((struct o_10014220_v6 *)t5)->f_19510 = 3u;
     ((struct o_10014220_v6 *)g_104dfd98)->f_1951b = (uint8_t)1u;
     *out_edx = t5;
-    return eax;
+    return (((eax & 0xffffff00u) | t4) * 0xbu & 0xffffff00u) | 1u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

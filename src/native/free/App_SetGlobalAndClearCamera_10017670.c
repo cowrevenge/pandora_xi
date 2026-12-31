@@ -18,11 +18,12 @@ extern void item_data_files_close(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t
 #endif
 void App_SetGlobalAndClearCamera(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
+    void pnx_tail_10014ce0_10017670(void);
+XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = (item_data_files_close(-4, (*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     *out_eax = (App_SetGlobalAndClearCamera_set_global_helper(1u), 0u);
-    Camera_ClearByte0A();
+pnx_tail_10014ce0_10017670();
     return;
     return;
 }

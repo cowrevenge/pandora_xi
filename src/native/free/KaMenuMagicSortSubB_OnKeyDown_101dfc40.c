@@ -41,7 +41,7 @@ uint32_t KaMenuMagicSortSubB_OnKeyDown(struct o_101a64b0_0 *self, uint32_t in_ea
     arg_0x4 = t2;
     *out_edx = t1;
     CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(0, (uintptr_t)(&g_10621838), arg_0x4, arg_0x8, t2, t1, &pnx_callee_eax, out_edx);
-    return eax;
+    return pnx_callee_eax;
 L_101dfc79:;
     return eax;
 }

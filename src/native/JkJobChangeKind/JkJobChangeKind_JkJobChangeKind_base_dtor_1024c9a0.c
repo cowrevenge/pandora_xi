@@ -5,8 +5,9 @@
 
 void JkJobChangeKind_JkJobChangeKind_base_dtor(struct o_1000d3d0_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    param_1->a_0[0].f_0 = (uintptr_t)c_10333360;
-    CTkObject_dtor();
+    void pnx_tail_10126330_1024c9a0(void);
+param_1->a_0[0].f_0 = (uintptr_t)c_10333360;
+pnx_tail_10126330_1024c9a0();
     return;
     return;
 }

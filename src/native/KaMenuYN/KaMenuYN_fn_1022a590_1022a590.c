@@ -57,7 +57,7 @@ L_1022a5b6:;
         }
         *out_edx = edx;
         t3 = (OnKeyDown_OnCreate_return_constant_helper((uintptr_t)((struct o_1008cd90_v762 *)ecx), &pnx_callee_eax), ((struct o_1008cd90_v762 *)pnx_callee_eax));
-        t4 = (uint32_t)(*out_ecx);
+        t4 = (uint32_t)ecx;
         t5 = (uint32_t)(*out_edx);
         if (((int32_t)(t5 + ((uint32_t)((int16_t)t3->f_2)))) >= ((int16_t)(self->f_82_2 - self->f_7e_2)))
         {

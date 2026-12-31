@@ -58,7 +58,7 @@ uint32_t AbilitySortMenuSubI_OnDestroyPrimitive(uint32_t in_edx, uintptr_t *out_
     t6 = (uint32_t)(*out_ecx);
     t7 = (*out_edx);
     *out_edx = t7;
-    t8 = (cmdf_COM_STATUSOFF(t5 & 0xffdfu), 0u);
+    t8 = (cmdf_COM_STATUSOFF(t5 & 0xffdfu), t5 & 0xffdfu);
     t9 = (*out_edx);
     *out_edx = t9;
     return t8;

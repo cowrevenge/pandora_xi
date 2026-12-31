@@ -5,7 +5,9 @@
 
 void DmsgText_Clear_on_static_object(uint32_t in_eax, uintptr_t *out_edx)
 {
-    DmsgText_Clear((struct o_10257b40_0 *)(&g_1047d220));
+    void pnx_tail_10257b80_10076790(uintptr_t);
+
+        pnx_tail_10257b80_10076790((uintptr_t)((struct o_10257b40_0 *)(&g_1047d220)));
     return;
     return;
 }
