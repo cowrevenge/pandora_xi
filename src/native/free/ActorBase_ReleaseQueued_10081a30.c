@@ -14,13 +14,14 @@ uint32_t ActorBase_ReleaseQueued(uintptr_t edx, struct x_YmMusicLoadTask *obj, u
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    *out_eax = (XiActor_GetHead(out_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    XiActor_GetHead(out_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    obj = ((struct x_YmMusicLoadTask *)(*out_eax));
     while (obj != 0)
     {
         uintptr_t edx = (uintptr_t)obj->f_0;
         uint32_t target = ((struct o_10001cc0_1 *)edx)->f_18;
-        *out_eax = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)obj, (uintptr_t)1u);
-        *out_eax = (XiActor_GetHead(out_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        *out_eax = XI_CALL((uintptr_t)target, 0x4u, (uintptr_t)0u, (uintptr_t)obj, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        XiActor_GetHead(out_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
         obj = ((struct x_YmMusicLoadTask *)(*out_eax));
     }
     return 0u;

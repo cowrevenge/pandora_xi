@@ -45,7 +45,7 @@ void XiEvent_CodeCompareClearBit(struct o_100b0250_0 *param_1, uintptr_t in_eax,
     if ((uint32_t)iVar4 < (uint32_t)iVar2)
     {
         uVar3 = getworkofs_7XiEventFii_native(-24, 0x0u, (uintptr_t)param_1, iVar4, (*out_edx), in_esi, in_esi, 1, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
-        (setworkofs_7XiEventFiii_native(-28, 0x0u, (uintptr_t)param_1, 1, 1, iVar4, (*out_edx), in_esi, in_esi, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        (setworkofs_7XiEventFiii_native(-28, 0x0u, (uintptr_t)param_1, 1, (uint32_t)uVar3 & ~(1u << ((uint32_t)iVar1 & 0x1f)), iVar4, (*out_edx), in_esi, in_esi, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     }
     param_1->f_256 = (uint16_t)(((int16_t)param_1->f_256) + 7);
     return;

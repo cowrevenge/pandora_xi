@@ -24,17 +24,13 @@ uintptr_t D3DXVec3Cross(uintptr_t arg1, struct o_1001e6d0_1 *arg2, struct o_1001
     l_c = (float)((float)d2);
     d3 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_0) * ((double)arg3->f_4)) - xi_fr(pnx_fcw, ((double)arg3->f_0) * ((double)arg2->f_4))));
     l_8 = (float)((float)d3);
-    esi = (uintptr_t)(&l_10);
     edi = arg1;
-    *((uint32_t *)edi) = *(uint32_t *)&(*((float *)esi));
-    esi = (uint32_t)esi + (in_df ? (-4) : 4u);
-    edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-    *((uint32_t *)edi) = *(uint32_t *)&(*((float *)esi));
-    esi = (uint32_t)esi + (in_df ? (-4) : 4u);
-    edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-    *((uint32_t *)edi) = *(uint32_t *)&(*((float *)esi));
-    esi = (uint32_t)esi + (in_df ? (-4) : 4u);
-    edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+    *((uint32_t *)edi) = *(uint32_t *)&l_10;
+    edi += (in_df ? (uintptr_t)-4 : (uintptr_t)4u);
+    *((uint32_t *)edi) = *(uint32_t *)&l_c;
+    edi += (in_df ? (uintptr_t)-4 : (uintptr_t)4u);
+    *((uint32_t *)edi) = *(uint32_t *)&l_8;
+    edi += (in_df ? (uintptr_t)-4 : (uintptr_t)4u);
     return arg1;
 }
 

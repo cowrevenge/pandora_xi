@@ -24,7 +24,7 @@ uintptr_t chat_color_by_kind(void *self, uintptr_t arg_0x4, uintptr_t *out_edx)
 L_10161fe7:;
     arg_0x4 = eax;
     *out_edx = edx;
-    return CTkMsgWinData_fn_10129d00((uintptr_t)self, eax, edx, out_edx);
+    return CTkMsgWinData_fn_10129d00(eax, (uintptr_t)self, edx, out_edx);
     return eax;
 }
 

@@ -20,7 +20,7 @@ void menu_query_fn_1014de70(struct o_10145810_0 *param_1, uintptr_t *out_eax, ui
     uintptr_t pnx_callee_ecx = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    *out_eax = (uintptr_t)((struct o_1012aa30_3 *)(*out_ecx));
+    *out_eax = (uintptr_t)param_1;
     if (param_1->a_0[0].f_8 != 0)
     {
         CTkMenuCtrlData_GetWindowLocate(-8, (uintptr_t)((struct o_1012aa30_3 *)(*out_ecx)), (uint32_t)(*out_eax) + 1344u, 0u, (uint32_t)(*out_eax) + 1344u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx);

@@ -48,6 +48,7 @@ uint32_t free_vsnprintf_10314d45(struct x_menu_conf1 *arg0, uint32_t arg1, uintp
     *local_1c = arg1;
     *local_14 = 0x42u;
     *out_eax = ((uint32_t)free_output_10318c9e(-56, 0x0u, (uintptr_t)local_20, arg2, arg3, in_edi, in_edx, in_esi, in_sf, in_zf, in_ebx, in_edi, in_esi, arg2, arg3, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)local_20, arg2, arg3));
+    uint32_t first_result = *out_eax;
     uint32_t old_count = *local_1c;
     uint32_t new_count = old_count - 1u;
     *local_1c = new_count;
@@ -63,7 +64,8 @@ uint32_t free_vsnprintf_10314d45(struct x_menu_conf1 *arg0, uint32_t arg1, uintp
     }
     *out_esi = saved_esi;
     *out_ebp = saved_ebp;
-    return result;
+    *out_eax = first_result;
+    return first_result;
     return 0u;
 }
 

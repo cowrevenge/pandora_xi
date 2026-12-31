@@ -36,6 +36,7 @@ void KmItem_KmItem_check_zone_flag(struct o_1021c160_0 *param_1, uintptr_t in_es
         return;
     }
     uVar2 = KmItem_fn_100fc160();
+    *out_eax = (uint32_t)uVar2;
     if (((uint32_t)uVar2 & 0x800) == 0)
     {
         param_1->f_14 = 0;
@@ -43,6 +44,7 @@ void KmItem_KmItem_check_zone_flag(struct o_1021c160_0 *param_1, uintptr_t in_es
         return;
     }
     uVar2 = KmItem_fn_100fc160();
+    *out_eax = (uint32_t)uVar2;
     if (((uint32_t)uVar2 & 0x1000) == 0)
     {
         *out_eax = ((uint32_t)gcZoneFlgOrSet(-12, 4096u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx));

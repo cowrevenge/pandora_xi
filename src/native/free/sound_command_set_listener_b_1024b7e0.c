@@ -17,7 +17,7 @@ extern void sound_command_set_listener_b_inner_step(uintptr_t, uintptr_t, uintpt
 void sound_command_set_listener_b(struct o_1000bb90_1 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    *out_eax = (uintptr_t)param_1;
+    *out_eax = 0u;
     (sound_command_set_listener_b_inner_step(-20, (uintptr_t)((void *)(*out_ecx)), param_1->f_c, param_1->f_0, param_1->f_4, param_1->f_8, (uint32_t)(*out_edx), out_edx), 0u);
     return;
 }

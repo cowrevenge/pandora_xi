@@ -62,7 +62,7 @@ uintptr_t YkWndClinkItem_fn_101e3510(struct o_101e3510_0 *self, uint8_t *arg1, u
     l_18 = (uintptr_t)(&l_6);
     l_1c = (uintptr_t)(&l_4);
     *out_eax = (uintptr_t)(&l_5);
-    t2 = gcGroupComlinkActiveGet((uintptr_t)(&l_6), 1u, (uintptr_t)(&l_4), (uintptr_t)(&l_6), (uintptr_t)(&l_5), eax, &pnx_callee_edx);
+    t2 = gcGroupComlinkActiveGet((uintptr_t)(&l_6), 1u, (uintptr_t)(&l_4), (uintptr_t)(&l_6), (uintptr_t)(&l_5), (uintptr_t)(&l_5), &pnx_callee_edx);
     t3 = (*out_ecx);
     if (((uint8_t)t2) == 0u)
     {
@@ -91,7 +91,7 @@ L_101e3565:;
     l_18 = (uintptr_t)(&l_6);
     l_1c = (uintptr_t)(&l_4);
     *out_eax = (uintptr_t)(&l_5);
-    t5 = gcGroupComlinkActiveGet((uintptr_t)(&l_6), 2u, (uintptr_t)(&l_4), (uintptr_t)(&l_6), (uintptr_t)(&l_5), eax, &pnx_callee_edx);
+    t5 = gcGroupComlinkActiveGet((uintptr_t)(&l_6), 2u, (uintptr_t)(&l_4), (uintptr_t)(&l_6), (uintptr_t)(&l_5), (uintptr_t)(&l_5), &pnx_callee_edx);
     t6 = (*out_ecx);
     if (((uint8_t)t5) == 0u)
     {

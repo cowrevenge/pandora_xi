@@ -80,7 +80,7 @@ uintptr_t CMoDamValueProgElem_Construct(struct o_10041f40_0 *self, struct o_1004
     return (uintptr_t)self;
 L_10041fb1:;
     t5 = ebx->f_a8;
-    ((uint32_t)fn_10312031(-28, 0x0u, (*out_ecx), (uintptr_t)(&self->f_198), (uintptr_t)(&g_10352ff0), in_ebp, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&self->f_198), (uintptr_t)(&g_10352ff0)));
+    ((uint32_t)fn_10312031(-28, 0x0u, (*out_ecx), (uintptr_t)(&self->f_198), (uintptr_t)(&g_10352ff0), t5, in_edi, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&self->f_198), (uintptr_t)(&g_10352ff0), t5, in_edi, in_esi));
     t6 = ebx->f_a4;
     self->f_194 = t6;
     edx = t6;

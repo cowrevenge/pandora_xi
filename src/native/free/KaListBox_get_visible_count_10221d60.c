@@ -28,7 +28,7 @@ L_10221d79:;
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = edx;
     t1 = self->f_0;
-    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_44, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)edi);
+    t2 = XI_CALL_AT((uintptr_t)-8, (uintptr_t)t1->f_44, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)edi);
     t3 = (uint32_t)(*out_edx);
     if (((int32_t)(edi + (uint32_t)t2)) >= ((int32_t)self->f_38))
     {

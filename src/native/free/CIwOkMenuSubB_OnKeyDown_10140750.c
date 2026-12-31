@@ -51,13 +51,14 @@ uintptr_t CIwOkMenuSubB_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_eax,
         edx = in_edx;
         goto L_1014077c;
     }
-    t1 = CIwOkMenuSubB_menu_statpup(-4, g_1066442c, 0u, 0u, in_edx, 0u, 0u, out_edx);
+    t1 = CIwOkMenuSubB_menu_statpup(-4, 0u, g_1066442c, in_edx, 1u, 0u, 0u, out_edx);
     t2 = (*out_edx);
     *out_edx = t2;
+    eax = t1;
     return (uint32_t)eax;
 L_10140771:;
     *out_edx = in_edx;
-    t3 = CTkEquip_OpenEquip(-4, (uintptr_t)((void *)(*out_ecx)), 0u, ((uint32_t)((int16_t)arg2)) - 1u, 0u, 0u, 0u, (*out_edx), 0u, 0u, out_ecx, out_edx);
+    t3 = CTkEquip_OpenEquip(-4, ((uint32_t)((int16_t)arg2)) - 1u, (uintptr_t)((void *)(*out_ecx)), (*out_edx), 1u, 0u, 0u, 0u, 0u, 0u, out_ecx, out_edx);
     t4 = (*out_edx);
     eax = t3;
     edx = t4;

@@ -4,7 +4,7 @@
 
 void gcFriendSearch_inner_step(struct o_100e7120_0 *param_1, struct o_100e7120_0 *param_2, struct o_100e7120_0 *param_3, uintptr_t *out_eax)
 {
-    uint32_t iVar1;
+    int iVar1;
     iVar1 = (uint32_t)((uint32_t)(((uint32_t)param_1->f_d2) - ((uint32_t)param_2->f_d2)));
     if (((-1) < iVar1) && (iVar1 = ((uint32_t)param_1->f_d2) - ((uint32_t)param_3->f_d2), iVar1 < 1))
     {

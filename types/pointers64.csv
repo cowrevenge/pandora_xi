@@ -5868,7 +5868,7 @@ parameter,10041c20 YmDamValueProgElem_YmDamValueProgElem_draw_digits,arg1,uint32
 parameter,10041c20 YmDamValueProgElem_YmDamValueProgElem_draw_digits,arg4,uint32_t,1,used as an address
 parameter,10041c20 YmDamValueProgElem_YmDamValueProgElem_draw_digits,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10041f30 YmDamValueProgElem_YmDamValueProgElem_forward,in_esi,uint32_t,1,passed on or copied as one
-parameter,10041f40 CMoDamValueProgElem_Construct,in_ebp,uintptr_t,1,passed on or copied as one
+parameter,10041f40 CMoDamValueProgElem_Construct,in_edi,uint32_t,1,passed on or copied as one
 parameter,10041f40 CMoDamValueProgElem_Construct,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10041fe0 CMoDamValueProgElem_ScalarDeletingDtor,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,10041fe0 CMoDamValueProgElem_ScalarDeletingDtor,in_edi,uintptr_t,1,passed on or copied as one
@@ -7748,7 +7748,6 @@ parameter,10093b70 Acter_ShutdownGlobals,machine_edi,uint32_t,1,passed on or cop
 parameter,10093b70 Acter_ShutdownGlobals,machine_esi,uint32_t,1,passed on or copied as one
 parameter,10093b70 Acter_ShutdownGlobals,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10093db0 send_0x00C_gameok,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10093e30 Acter_reset_message_list,edx,uintptr_t,1,passed on or copied as one
 parameter,10093e50 NormalMusicPlay,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10094040 XiEvent_set_area_weather_and_time,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10094040 XiEvent_set_area_weather_and_time,in_edi,uint32_t,1,passed on or copied as one
@@ -11340,7 +11339,7 @@ parameter,10129c70 CTkMsgWinData_fn_10129c70,in_eax,uintptr_t,1,passed on or cop
 parameter,10129c70 CTkMsgWinData_fn_10129c70,in_edx,uintptr_t,1,passed on or copied as one
 parameter,10129ca0 CTkMsgWinData_fn_10129ca0,in_edx,uintptr_t,1,passed on or copied as one
 parameter,10129cd0 CTkMsgWinData_fn_10129cd0,in_edx,uint32_t,1,passed on or copied as one
-parameter,10129d00 CTkMsgWinData_fn_10129d00,arg1,uint32_t,1,passed on or copied as one
+parameter,10129d00 CTkMsgWinData_fn_10129d00,in_eax,uint32_t,1,passed on or copied as one
 parameter,10129d40 CTkMsgWinData_SetColorFujito,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10129d90 CTkMsgWinData_CTkMsgWinData_AddErrMsg,in_af,uint32_t,1,passed on or copied as one
 parameter,10129d90 CTkMsgWinData_CTkMsgWinData_AddErrMsg,in_cf,uint32_t,1,passed on or copied as one
@@ -12513,7 +12512,6 @@ parameter,10140400 OnKeyDown_11CTkMenuWindFss_native,in_pf,uint32_t,1,passed on 
 parameter,10140400 OnKeyDown_11CTkMenuWindFss_native,in_sf,uint32_t,1,passed on or copied as one
 parameter,10140400 OnKeyDown_11CTkMenuWindFss_native,in_zf,uint32_t,1,passed on or copied as one
 parameter,10140400 OnKeyDown_11CTkMenuWindFss_native,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10140750 CIwOkMenuSubB_OnKeyDown,in_edx,uintptr_t,1,passed on or copied as one
 parameter,10140830 CIwOkMenuSubA_OnDestroyPrimitive,in_ebp,uint32_t,1,passed on or copied as one
 parameter,10140830 CIwOkMenuSubA_OnDestroyPrimitive,in_ebx,uint32_t,1,passed on or copied as one
 parameter,10140830 CIwOkMenuSubA_OnDestroyPrimitive,in_edi,uint32_t,1,passed on or copied as one
@@ -14336,7 +14334,6 @@ parameter,101611a0 menu_levmeri2_OnCreate_step_Init,in_ebp,uintptr_t,1,passed on
 parameter,101611a0 menu_levmeri2_OnCreate_step_Init,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,101611a0 menu_levmeri2_OnCreate_step_Init,in_edi,uintptr_t,1,passed on or copied as one
 parameter,101611a0 menu_levmeri2_OnCreate_step_Init,in_esi,uintptr_t,1,passed on or copied as one
-parameter,10161200 menu_levmeri2_OnDestroy_step_free_buffers,in_edi,uintptr_t,1,passed on or copied as one
 parameter,10161250 MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step,arg_0x4,uintptr_t,1,passed on or copied as one
 parameter,10161250 MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,10161250 MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step,in_ebx,uintptr_t,1,passed on or copied as one

@@ -4,7 +4,7 @@
 
 void TF_Row_ctor(struct o_1000d950_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = (uint32_t)(*out_ecx);
+    *out_eax = (uintptr_t)param_1;
     *out_ecx = 0u;
     param_1->f_0 = 0;
     param_1->f_4 = 0;

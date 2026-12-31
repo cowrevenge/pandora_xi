@@ -121,7 +121,8 @@ uintptr_t MenuPanels_do_player_can_use_item_gate(uint8_t *arg4, uint16_t *arg5, 
         l_38 = arg1;
         *out_eax = eax;
         *out_edx = arg1;
-        t3 = (menu_abisortw_fn_10224160((struct o_10224160_0 *)g_10667148, arg1, out_eax, out_ecx, out_edx, &pnx_callee_esi), (struct o_102237e0_t3 *)0);
+        menu_abisortw_fn_10224160((struct o_10224160_0 *)g_10667148, arg1, out_eax, out_ecx, out_edx, &pnx_callee_esi);
+        t3 = (struct o_102237e0_t3 *)(*out_eax);
         t4 = (*out_edx);
         if (t3 == 0)
         {
@@ -138,7 +139,7 @@ uintptr_t MenuPanels_do_player_can_use_item_gate(uint8_t *arg4, uint16_t *arg5, 
             l_38 = (uintptr_t)(&l_28);
             *(&l_28.f_8) = 1u;
             *(&l_28.f_c) = 0x20u;
-            t7 = (void *)((void *)(((struct o_102237e0_t3 *)eax)->f_13));
+            t7 = (void *)(uintptr_t)(((struct o_102237e0_t3 *)eax)->f_13);
             *(&l_28.f_10) = (uintptr_t)t7;
             *((uint32_t *)&l_28.p_14) = 0u;
             *(&l_28.f_18) = 0u;

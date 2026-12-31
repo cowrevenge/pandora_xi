@@ -11,7 +11,7 @@ void D3DX_jinit_input_controller(void *self, struct o_102f5e83_1 *arg1, uintptr_
     *out_eax = (uintptr_t)arg1->f_4;
     *out_edx = in_edx;
     t1 = arg1->f_4;
-    t2 = (struct o_102f5e83_v7 *)((struct o_102f5e83_v7 *)(XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)0u, (uintptr_t)0x18u)));
+    t2 = (struct o_102f5e83_v7 *)((struct o_102f5e83_v7 *)(XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)0u, (uintptr_t)0x18u)));
     t3 = (*out_edx);
     arg1->f_18c = (uintptr_t)t2;
     t2->f_10 = (uint8_t)0u;

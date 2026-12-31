@@ -48,7 +48,7 @@ L_1031282f:;
     {
         *out_edx = edx;
         t1 = *((uint8_t *)edi);
-        t2 = ((uint32_t)free_isctype_10315180(-28, 0x0u, ecx, t1, ebx, (uintptr_t)((uint8_t *)edi), edx, esi, ebp, ebx, (uintptr_t)((uint8_t *)edi), esi, t1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t1));
+        t2 = ((uint32_t)free_isctype_10315180(-28, 0x0u, ecx, t1, 8u, (uintptr_t)((uint8_t *)edi), edx, esi, ebp, ebx, (uintptr_t)((uint8_t *)edi), esi, t1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 8u, in_edi));
         t3 = (uint32_t)(*out_edx);
         eax = t2;
         ecx = 8u;

@@ -76,9 +76,9 @@ uintptr_t XiControlActor_NormalizeInput(struct o_100a78d0_0 *self, float *arg2, 
         }
     }
     t9 = (uint32_t)arg_0x4;
-    d10 = xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x4)) * ((double)(*esi)));
+    d10 = xi_fr(pnx_fcw, ((double)xi_as_f32((uint32_t)arg_0x4)) * ((double)(*esi)));
     *esi = (float)((float)d10);
-    d11 = xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x4)) * ((double)(*arg2)));
+    d11 = xi_fr(pnx_fcw, ((double)xi_as_f32((uint32_t)arg_0x4)) * ((double)(*arg2)));
     *arg2 = (float)((float)d11);
     self->f_594 = t9;
     return eax;

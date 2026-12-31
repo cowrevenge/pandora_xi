@@ -7,7 +7,7 @@ void XiAtelMess_XiAtelMess_set_color_if_nonzero(struct XiAtelMess *self, uint32_
 const uint32_t v = value & 0xFFu;
     if (v != 0u)
     {
-        self->field_0x44 = (uint8_t)((uint8_t)v);
+        *(uint8_t *)&self->field_0x44 = (uint8_t)((uint8_t)v);
 ;
     }
 }

@@ -22,7 +22,7 @@ void YkWindows_LoadDatSync_shared_step(uintptr_t param_1, uintptr_t param_2, uin
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_2;
     *out_ecx = param_1;
-    *out_eax = fn_10312031(-24, 0x0u, (*out_ecx), (*out_ecx), (uintptr_t)(&g_1037ab28), in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (*out_ecx), (uintptr_t)(&g_1037ab28));
+    *out_eax = fn_10312031(-24, 0x0u, (*out_ecx), (*out_ecx), (uintptr_t)(&g_1037ab28), in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (*out_ecx), (uintptr_t)(&g_1037ab28), (uintptr_t)272092132u, (*out_eax), (uintptr_t)272083572u);
     return;
 }
 

@@ -4,7 +4,7 @@
 
 void item_bit_math_small_i(struct o_10100120_0 *param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_eax = param_2;
+    *out_eax = (uintptr_t)(((param_2 + 0xFFFFFFEFu) << 5) + param_3);
     *out_edx = param_3;
     *out_ecx = (uintptr_t)param_1;
     short sVar1;

@@ -363,3 +363,23 @@ at	server	model	gpu_watts	judge_line	slots	running	tok_s	answers	secs_each	windo
 2026-12-31T16:38:58	basalt2	glimmer	0:250 1:213	0	4	4.0	199	12	63.8	347	2	measuring 2 (so far 4: 199, 8: 137, 16: 147)
 2026-12-31T16:42:46	basalt2	glimmer	0:250 1:172	0	2	2.0	260	14	24.2	198	2	holding 2 (tok/s 2: 260, 4: 199, 8: 137, 16: 147)
 2026-12-31T16:46:20	basalt2	glimmer	0:250 1:202	0	2	1.9	261	13	23.7	185	2	holding 2 (tok/s 2: 260, 4: 199, 8: 137, 16: 147)
+2026-12-31T16:48:43	basalt1	nano	0:250 1:210	0	16	15.9	304	52	167.6	691	16	not enough work to measure
+2026-12-31T16:49:56	basalt2	glimmer	0:250 1:198	0	2	2.0	241	12	24.1	185	2	holding 2 (tok/s 2: 260, 4: 199, 8: 137, 16: 147)
+2026-12-31T16:53:38	basalt2	glimmer	0:250 1:206	0	2	1.9	250	13	24.7	191	2	holding 2 (tok/s 2: 260, 4: 199, 8: 137, 16: 147)
+2026-12-31T16:57:14	basalt2	glimmer	0:249 1:183	0	2	2.0	283	13	22.2	186	2	holding 2 (tok/s 2: 260, 4: 199, 8: 137, 16: 147)
+2026-12-31T17:00:26	basalt2	glimmer	0:250 1:201	0	2	2.0	236	14	25.9	192	2	holding 2 (tok/s 2: 260, 4: 199, 8: 137, 16: 147)
+2026-12-31T17:00:43	basalt1	nano	0:243 1:207	0	16	15.9	292	49	176.6	720	16	not enough work to measure
+2026-12-31T17:04:24	basalt2	glimmer	0:250 1:176	0	2	2.0	209	12	30.1	206	2	holding 2 (tok/s 2: 260, 4: 199, 8: 137, 16: 147)
+2026-12-31T17:07:32	basalt2	glimmer	0:250 1:202	0	2	1.9	235	12	26.1	188	2	holding 2 (tok/s 2: 260, 4: 199, 8: 137, 16: 147)
+2026-12-31T17:11:37	basalt2	glimmer	0:250 1:172	0	2	2.0	198	12	31.6	214	2	holding 2 (tok/s 2: 260, 4: 199, 8: 137, 16: 147)
+2026-12-31T17:12:13	basalt1	nano	0:247 1:204	3	16	15.9	293	51	169.0	689	16	not enough work to measure
+2026-12-31T17:15:04	basalt2	glimmer	0:250 1:158	2	2	2.0	221	12	29.0	207	2	holding 2 (tok/s 2: 260, 4: 199, 8: 137, 16: 147)
+2026-12-31T17:19:24	basalt2	glimmer	0:250 1:160	0	2	1.9	233	13	26.3	195	2	holding 2 (tok/s 2: 260, 4: 199, 8: 137, 16: 147)
+2026-12-31T17:22:50	basalt2	glimmer	0:250 1:200	0	2	2.0	218	13	29.3	207	2	holding 2 (tok/s 2: 260, 4: 199, 8: 137, 16: 147)
+2026-12-31T17:23:36	basalt1	nano	0:250 1:207	0	16	15.9	292	42	168.9	683	16	not enough work to measure
+2026-12-31T17:26:50	basalt2	glimmer	0:250 1:208	0	2	2.0	219	13	28.7	208	2	holding 2 (tok/s 2: 260, 4: 199, 8: 137, 16: 147)
+2026-12-31T17:29:53	basalt2	glimmer	0:250 1:207	0	2	1.9	243	13	25.1	183	4	measuring 4 (so far 2: 243)
+2026-12-31T17:34:25	basalt2	glimmer	0:248 1:220	0	4	3.9	230	13	54.6	242	8	measuring 8 (so far 2: 243, 4: 230)
+2026-12-31T17:35:14	basalt1	nano	0:251 1:201	0	16	15.9	300	48	173.2	698	16	not enough work to measure
+2026-12-31T17:43:07	basalt2	glimmer	0:250 1:200	0	8	8.0	213	24	116.5	492	16	measuring 16 (so far 2: 243, 4: 230, 8: 213)
+2026-12-31T17:46:23	basalt1	nano	0:250 1:217	0	16	15.9	301	51	164.8	669	16	not enough work to measure

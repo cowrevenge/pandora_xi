@@ -53,6 +53,7 @@ L_100fbbe0:;
         t1 = ((uint32_t)edx & 0xffff0000u) | ((uint8_t)edx);
         t2 = (t1 & 0xffff0000u) | ((struct o_100fbb80_v28 *)esi)->f_4;
         *out_edx = t2;
+        *out_ecx = ecx;
         t3 = (XI_AT(-36) DebugReqCharSend(((void *)(*out_ecx)), t2, t1, edi, (uintptr_t)((void *)(*out_ecx)), eax, (uint32_t)edx, &pnx_callee_eax, out_ecx, out_edx));
         t4 = (*out_edx);
         eax = t3;
