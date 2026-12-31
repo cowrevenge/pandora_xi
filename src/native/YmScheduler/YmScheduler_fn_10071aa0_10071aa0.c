@@ -26,13 +26,13 @@ uint32_t YmScheduler_fn_10071aa0(uint32_t eax, uint32_t ecx, uint32_t edx, uint3
     uintptr_t pnx_callee_edx = 0u;
     l_4 = in_esi;
     *out_esi = (uintptr_t)((struct o_10071a40_0 *)(*out_ecx));
-    (((uint32_t)YmScheduler_dtor(-8, (uintptr_t)((struct o_10071a40_0 *)(*out_ecx)), 0u, 0u, &pnx_callee_edx)), 0u);
+    (((uint32_t)YmScheduler_dtor(-4, (uintptr_t)((struct o_10071a40_0 *)(*out_ecx)), 0u, 0u, &pnx_callee_edx)), 0u);
     if ((arg_0x4 & 1u) != 0u)
     {
-        Mem_FreeBlockMergeNeighbours(0u, in_esi, &pnx_callee_edx);
+        Mem_FreeBlockMergeNeighbours(0u, (uintptr_t)((struct o_10071a40_0 *)(*out_ecx)), &pnx_callee_edx);
     }
     *out_esi = l_4;
-    return result;
+    return (uint32_t)(*out_ecx);
     return 0u;
 }
 

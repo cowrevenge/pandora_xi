@@ -6433,7 +6433,6 @@ parameter,100710f0 YmResource_fn_100710f0,pnx_sp0_src,uint32_t,1,used as an addr
 parameter,10071270 MeshResourceMng_CreateResourceByKind,arg1,uint32_t,1,used as an address
 parameter,10071270 MeshResourceMng_CreateResourceByKind,in_fswx,uint32_t,1,passed on or copied as one
 parameter,10071270 MeshResourceMng_CreateResourceByKind,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10071aa0 YmScheduler_fn_10071aa0,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10071b90 YmScheduler_fn_10071b90,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10071bb0 YmScheduler_fn_10071bb0,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10071c10 YmSchedulerRes_dtor,in_edx,uintptr_t,1,passed on or copied as one

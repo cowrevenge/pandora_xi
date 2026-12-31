@@ -35,7 +35,7 @@ E_10008ea9:;
 E_10008eb2:;
     *out_eax = eax;
     t1 = XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg2, (uintptr_t)arg1, (uintptr_t)arg2);
-    return t1;
+    return (*out_eax);
 L_10008ec4:;
 E_10008ec4:;
     return 1u;

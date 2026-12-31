@@ -335,9 +335,18 @@ class Judges:
         """entry -> result. Gold ones are installed when this returns."""
         got, t0, last = {}, time.time(), 0
         self.died.clear()
+
+        def remove(path):
+            # A judge can still hold a just-written result or temporary file open on Windows.
+            # Leaving it for the next pass is safer than aborting the whole round.
+            try:
+                os.remove(path)
+            except (FileNotFoundError, PermissionError):
+                pass
+
         for d in ('inbox', 'results'):                           # left by a round that gave up
             for f in os.listdir(os.path.join(WORK, d)):
-                os.remove(os.path.join(WORK, d, f))
+                remove(os.path.join(WORK, d, f))
         want = set(j['entry'] for j in jobs)
         for i, j in enumerate(jobs):
             A.write_text(os.path.join(WORK, 'inbox', '%s.%d.json' % (j['entry'], i)), json.dumps(j))
@@ -345,10 +354,12 @@ class Judges:
         while len(got) < len(jobs) and not engine_ended():
             self.keep()
             for f in os.listdir(res):
+                if '.tmp' in f:
+                    continue  # the writer still owns this temporary file
                 r = A.load_json(os.path.join(res, f), None)
                 if r and r.get('entry') in want:
                     got[r['entry']] = r
-                    os.remove(os.path.join(res, f))
+                    remove(os.path.join(res, f))
             if time.time() - last > 60:
                 last = time.time()
                 say('%s: %d of %d judged, %d gold, %d min' % (label, len(got), len(jobs), sum(

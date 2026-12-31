@@ -30,7 +30,7 @@ uintptr_t Generator_ClearSubobjectOrSetFlag(struct o_10053890_0 *self, uint32_t 
     t4 = (*out_edx);
     self->f_a8 = 0;
     *out_edx = t4;
-    return t3;
+    return (*out_eax);
 L_100538c9:;
     self->f_dc = (uint16_t)(self->f_dc | 1u);
     ecx->f_14 = 1u;
