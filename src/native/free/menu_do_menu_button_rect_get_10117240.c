@@ -55,7 +55,7 @@ void menu_do_menu_button_rect_get(struct o_10117020_0 *self, uint32_t arg4, uint
     l_1c = t1;
     t2 = arg1 + ((uint32_t)((int16_t)l_8));
     l_20 = t2;
-    XI_CALL_AT(36, (uintptr_t)c_10156c30, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t2, (uintptr_t)t1, (uintptr_t)arg4, (uintptr_t)arg3, (uintptr_t)arg5, (uintptr_t)arg6);
+    XI_CALL_AT(-8u, (uintptr_t)c_10156c30, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t2, (uintptr_t)t1, (uintptr_t)arg4, (uintptr_t)arg3, (uintptr_t)arg5, (uintptr_t)arg6);
     return;
 }
 

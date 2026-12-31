@@ -46,7 +46,7 @@ uintptr_t CCmdQueue_ctor(struct o_102690c0_0 *self, uint32_t in_edi, uint32_t in
     l_1c = (uintptr_t)(&self->p_8);
     *out_eax = (uintptr_t)(&self->p_8);
     *out_edx = in_edx;
-    t2 = XI_CALL_AT(32, (uintptr_t)g_10329184, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_8));
+    t2 = XI_CALL_AT(-24u, (uintptr_t)g_10329184, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_8));
     t3 = (uint32_t)(*out_edx);
     l_1c = 0u;
     l_4.f_0_4 = 0u;
@@ -60,7 +60,7 @@ uintptr_t CCmdQueue_ctor(struct o_102690c0_0 *self, uint32_t in_edi, uint32_t in
     t7 = (uint32_t)(*out_edx);
     l_1c = 1u;
     l_4.f_0_1 = (uint8_t)2u;
-    (XI_AT(24) FitFont_CreateEvent(&self->f_50, 1u, 0u, out_eax, &pnx_callee_esi));
+    (XI_AT(-24u) FitFont_CreateEvent(&self->f_50, 1u, 0u, out_eax, &pnx_callee_esi));
     t8 = (uint32_t)(*out_edx);
     t9 = l_c;
     self->f_54 = 0u;

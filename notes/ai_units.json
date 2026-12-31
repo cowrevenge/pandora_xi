@@ -3716,6 +3716,18 @@
   "ts": "2026-12-26T13:14:23",
   "was": "out-of-region write"
  },
+ "10117240": {
+  "attempt": 1,
+  "file": "src/native/free/menu_do_menu_button_rect_get_10117240.c",
+  "hsha": "b472138ab6d6adc0547caf134b41534a460c82d2",
+  "inc": {
+   "menu_button_rect_get_10117020.h": "ae337ca5d98bae577303894fdc2d0a0aeb8277c4"
+  },
+  "model": "rule:memory_calls_3ae799",
+  "sha": "6dc62522d243f8ca58eb158551902226230849f4",
+  "ts": "2027-01-01T06:03:00",
+  "was": "memory"
+ },
  "101181d0": {
   "attempt": 3,
   "file": "src/native/CTkMenuCtrlData/CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton_101181d0.c",
@@ -11647,6 +11659,19 @@
   "sha": "904d87a78516371a9422882f320498f2bd441489",
   "ts": "2026-12-30T11:57:58",
   "was": "call args"
+ },
+ "102690c0": {
+  "attempt": 1,
+  "file": "src/native/free/CCmdQueue_ctor_102690c0.c",
+  "hsha": "c42a9ac274733e60f48e7168465f0e14e30bea34",
+  "inc": {
+   "CBaseList_ctor_QAEPBDZ_10269aa0.h": "1adc06a2c71bb4fc5c8eb9e2a33b284738b7c791",
+   "FitFont_CreateEvent_10265b90.h": "f096eeb775d2839d5bbf5951f304df27c8d2246b"
+  },
+  "model": "rule:memory_calls_3ae799",
+  "sha": "630a2d494188e6a0ed79b54cfe35fd10d36905b2",
+  "ts": "2027-01-01T06:04:12",
+  "was": "memory"
  },
  "10269570": {
   "attempt": 1,

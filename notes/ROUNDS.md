@@ -1,21 +1,21 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2027-01-01T05:53:29. Do not edit.
+Written by tools/pnx_rules.py at 2027-01-01T06:07:01. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 9958 |
-| fail for their own reason | 1577 |
-| changed since it was judged | 268 |
-| waits for a function it calls | 212 |
+| gold, true 64-bit | 10001 |
+| fail for their own reason | 1576 |
+| changed since it was judged | 228 |
+| waits for a function it calls | 211 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 386 | 12 | 0 |
-| call-args.calls | 329 | 10 | 0 |
+| fault.ours-only.calls | 387 | 12 | 0 |
+| call-args.calls | 329 | 11 | 0 |
 | no-clean-state.calls | 156 | 0 | 0 |
-| memory.calls | 119 | 3 | 13 |
-| esp.calls | 88 | 0 | 61 |
+| memory.calls | 117 | 1 | 14 |
+| esp.calls | 88 | 2 | 61 |
 | eax.ours-is-0.calls | 66 | 2 | 0 |
 | eax.other-value.calls | 59 | 1 | 51 |
 | fault.ours-only.calls.float | 53 | 1 | 0 |
@@ -52,7 +52,7 @@ Written by tools/pnx_rules.py at 2027-01-01T05:53:29. Do not edit.
 | callee-saved-register.esi.other-value.calls | 1 | 0 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 1 | 0 | 0 |
 
-Rules that made gold: 20, in notes/rules. Every try: notes/rules.tsv.
+Rules that made gold: 21, in notes/rules. Every try: notes/rules.tsv.
 
 ## Groups no change inside a function can fix
 
@@ -75,7 +75,7 @@ The function has no parameter to hand the register back, or the test found no cl
 
 These need a look by hand (`show`), or a change of the converter. Report them.
 
-### fault.ours-only.calls, 386 units
+### fault.ours-only.calls, 387 units
 
 for example 102d6250, 101c4c10, 101a7d00, 10142270, 10201c50, 10199130
 
