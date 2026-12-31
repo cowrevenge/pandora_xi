@@ -34,3 +34,11 @@ Thus v2 is not being credited with fixing this particular call-count group.
 
 Rule decision: no body rule is justified for this group. The fix belongs to callee conversion/table generation;
 the group is recorded here and the next group/converter work takes precedence.
+
+## Post-Vendor-v2 verification (2027-01-01)
+
+The installed v2 tree still does not contain any of the four callees. Its `tree/notes/typed64.json`
+has 12,782 `units` entries and none of `10152ef0`, `10018300`, `100fc3b0`, or `100fc3a0`; the current
+`notes/native_registry.json` has 21,505 entries and none of those addresses either. The current generated
+`types/globals64.c` still has null `c_10152ef0`, `c_10018300`, and `c_100fc3a0` entries. Thus the
+converter/table boundary remains open; no new body-rule attempt was made for this group.

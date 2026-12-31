@@ -864,3 +864,10 @@ at	rule	group	units	changed	tested	gold
 2027-01-01T04:58:02	call_count_calls_b800fb	call-count.calls	35	3	1	0
 2027-01-01T05:00:11	hand_tail_seam_direct_8358d9	esp.calls	121	0	0	0
 2027-01-01T05:14:45	hand_xicall_register_7c16dd	memory.calls	132	3	3	1
+2027-01-01T05:19:42	hand_xicall_register_7c16dd	memory.calls	131	2	2	0
+2027-01-01T05:21:35	eax_ours_is_0_calls_4f565e	eax.ours-is-0.calls	66	26	0	0
+2027-01-01T05:21:38	eax_ours_is_0_calls_cdb6ff	eax.ours-is-0.calls	66	16	0	0
+2027-01-01T05:21:40	eax_ours_is_0_calls_48d62e	eax.ours-is-0.calls	66	15	0	0
+2027-01-01T05:23:34	call_args_calls_4a3209	call-args.calls	150	0	0	0
+2027-01-01T05:23:34	call_args_calls_8651b4	call-args.calls	150	0	0	0
+2027-01-01T05:23:34	call_args_calls_dae9ce	call-args.calls	150	0	0	0

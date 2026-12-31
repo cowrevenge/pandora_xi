@@ -1,10 +1,4 @@
 == conductor (last 150 lines) ==
-12-31 21:20:19 [drop]     48 min: 1728 of 3629 judged, 926 gold | were gold: 395 of 405 back in | count 9170, was 9040
-12-31 21:20:49 [drop]     49 min: 1752 of 3629 judged, 930 gold | were gold: 395 of 405 back in | count 9174, was 9040
-12-31 21:21:19 [drop]     49 min: 1760 of 3629 judged, 935 gold | were gold: 395 of 405 back in | count 9179, was 9040
-12-31 21:21:50 [drop]     50 min: 1772 of 3629 judged, 940 gold | were gold: 395 of 405 back in | count 9184, was 9040
-12-31 21:22:20 [drop]     50 min: 1800 of 3629 judged, 954 gold | were gold: 395 of 405 back in | count 9198, was 9040
-12-31 21:22:50 [drop]     51 min: 1812 of 3629 judged, 961 gold | were gold: 395 of 405 back in | count 9205, was 9040
 12-31 21:23:21 [drop]     51 min: 1828 of 3629 judged, 972 gold | were gold: 395 of 405 back in | count 9216, was 9040
 12-31 21:23:51 [drop]     52 min: 1852 of 3629 judged, 981 gold | were gold: 395 of 405 back in | count 9225, was 9040
 12-31 21:24:21 [drop]     52 min: 1864 of 3629 judged, 986 gold | were gold: 395 of 405 back in | count 9230, was 9040
@@ -149,9 +143,14 @@
 01-01 03:25:04   git: committed "checkpoint 03:25: true 64-bit gold 9868, boxed 1279 (not counted), judged 21373"
 01-01 03:25:04   git: pushing 1 commit(s) to origin main
 01-01 03:25:09   git: committed, pushed
+01-01 04:19:23 checkpoint: 15155 rows carry a FAIL line; committing and pushing
+01-01 04:19:23   git: recounting the README board (tools/status.py --no-build)
+01-01 04:22:44   git: adding changes
+01-01 04:22:46   git: committed "checkpoint 04:22: true 64-bit gold 9870, boxed 1279 (not counted), judged 21373"
+01-01 04:22:46   git: pushing 1 commit(s) to origin main
+01-01 04:22:51   git: committed, pushed
 
 == farm supervisor (last 120 lines) ==
-  relaunched worker 14 on 101 rows of the shared plan (pid 9252)
   relaunched worker 17 on 400 rows of the shared plan (pid 33100)
   relaunched worker 18 on 400 rows of the shared plan (pid 39996)
   merge +0 new / 349 updated / 61 machinery answers kept out | gold 11215 (trusted 11204) judged 21373 | last hour: 1497 rows booked, 1057 of them gold | 3985 rows left in the plan | 20 of 20 workers alive
@@ -271,6 +270,7 @@
   relaunched worker 1 on 47 rows of the shared plan (pid 20408)
   relaunched worker 16 on 19 rows of the shared plan (pid 40360)
   merge +0 new / 283 updated / 63 machinery answers kept out | gold 11241 (trusted 11230) judged 21373 | last hour: 939 rows booked, 763 of them gold | 37 rows left in the plan | 11 of 20 workers alive
+  merge +0 new / 55 updated / 63 machinery answers kept out | gold 11251 (trusted 11240) judged 21373 | last hour: 286 rows booked, 253 of them gold | 0 rows left in the plan | 1 of 20 workers alive
 
 == repair lane (last 80 lines) ==
 23:03:43 GOLD 100fca60 (memory -> gold, nano, attempt 2) installed
