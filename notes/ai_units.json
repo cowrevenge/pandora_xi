@@ -4101,6 +4101,19 @@
   "ts": "2026-12-26T23:47:45",
   "was": "out-of-region write"
  },
+ "10136fb0": {
+  "attempt": 2,
+  "file": "src/native/CTkEventMsg/CTkEventMsg_fn_10136fb0_10136fb0.c",
+  "hsha": "63078ef4348b0f9752c3385d6f72855e6055930e",
+  "inc": {
+   "CTkEventMsg_OnInitialUpdatePrimitive_10136450.h": "dbaee4820dd08e6b50b182f5c3af77131de485a8",
+   "CTkMenuCtrlData_GetDrawCtrlFrame_10118220.h": "0c35757f58be9a558c7b3e808d7e1ba6cdf1d899"
+  },
+  "model": "nano",
+  "sha": "62ecc90c95b9a82d53ab5662414c70d6fe7e2c61",
+  "ts": "2027-01-01T03:56:40",
+  "was": "eax"
+ },
  "10137630": {
   "attempt": 2,
   "file": "src/native/free/CTkFullLog_ctor_10137630.c",
@@ -4149,6 +4162,21 @@
   "sha": "5c838abcb1432b7dd6a51301e99282bf64785f82",
   "ts": "2027-01-01T00:09:02",
   "was": "esp"
+ },
+ "101389c0": {
+  "attempt": 1,
+  "file": "src/native/free/menu_fulllog_OnInitialUpdatePrimitive_101389c0.c",
+  "hsha": "06686e291c073d3bc20e6855609f0b261e6bf3a5",
+  "inc": {
+   "CTkMenuCtrlData_SetButtonStatus_10118b60.h": "c3769f025a20516f418b89e6245da48c032d4b32",
+   "fn_10312031_10312031.h": "2fd1a34372af2f51e8171c345f07926caa74cd55",
+   "gcConfFlagGet_100e47c0.h": "150ba7214256f5881d36abacce0aa71813604565",
+   "menu_fulllog_fn_101cc4f0_101cc4f0.h": "18c0a6b59afc6912dd20d7a1ef2b84fe97821066"
+  },
+  "model": "nano",
+  "sha": "7403d55474f9307f61bf417705b1687948e72623",
+  "ts": "2027-01-01T03:45:20",
+  "was": "call args"
  },
  "10139a20": {
   "attempt": 1,

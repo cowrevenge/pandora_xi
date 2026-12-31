@@ -415,7 +415,7 @@ entry	state	tier	needs	file
 10018690	true64	gold	-	CXiOpening/CXiOpening_CXiOpening_ctor_10018690.c
 100186a0	true64	gold	-	free/CXiOpening_dtor_100186a0.c
 10018840	true64	gold	-	free/OpeningSubtitle_IsStateFour_10018840.c
-10018a50	true64	nocompile	-	free/load_screens_subtitles_menu_10018a50.c
+10018a50	true64	gold	-	free/load_screens_subtitles_menu_10018a50.c
 10018ae0	true64	gold	-	free/OpeningSubtitleSubA_deleting_dtor_10018ae0.c
 10018b00	true64	gold	-	free/OpeningSubtitleSubA_wraps_ReleaseChain_10018b00.c
 10018b30	true64	gold	-	free/OpeningSubtitle_Reset_10018b30.c
@@ -2161,7 +2161,7 @@ entry	state	tier	needs	file
 1007e420	true64	fail	-	free/cmd_recycle_1007e420.c
 1007f3e0	true64	silver	-	free/cmd_blockaid_1007f3e0.c
 1007f820	true64	gold	-	free/cmd_lockstyle_1007f820.c
-1007f8b0	true64	silver	-	free/cmd_lockstyleset_1007f8b0.c
+1007f8b0	true64	gold	-	free/cmd_lockstyleset_1007f8b0.c
 1007fc70	true64	gold	-	free/send_0x111_1007fc70.c
 1007fcb0	true64	gold	-	free/cmd_primer_1007fcb0.c
 1007ff30	true64	gold	-	free/cmdf_COM_EMOTE_ACTION_common_1007ff30.c
@@ -3472,7 +3472,7 @@ entry	state	tier	needs	file
 100dba90	true64	fail	-	free/NT_SYS_setGMWorldNo_100dba90.c
 100dbac0	true64	gold	-	free/NT_SYS_getTotalModePhase_100dbac0.c
 100dbb40	true64	gold	-	free/NT_SYS_resetDataFileParam_100dbb40.c
-100dbb50	true64	fail	-	free/GameMode_OpenTacticsUrl_100dbb50.c
+100dbb50	true64	gold	-	free/GameMode_OpenTacticsUrl_100dbb50.c
 100dbc10	true64	gold	-	free/NT_SYS_setDataFileParam2_100dbc10.c
 100dbda0	true64	fail	-	free/nt_call_helper_indirect_100dbda0.c
 100dbde0	true64	gold	-	free/net_clock_stand_up_return_true_helper_100dbde0.c
@@ -5515,7 +5515,7 @@ entry	state	tier	needs	file
 10145060	true64	gold	-	CTkMyRoom/CTkMyRoom_fn_10145060_10145060.c
 10145090	true64	gold	-	CTkMyRoom/CTkMyRoom_fn_10145090_10145090.c
 101450c0	true64	fail	-	CTkMyRoom/CTkMyRoom_CTkMyRoom_dtor_101450c0.c
-10145200	true64	gold	-	free/CTkMyRoom_OnDestroyPrimitive_10145200.c
+10145200	true64	fail	-	free/CTkMyRoom_OnDestroyPrimitive_10145200.c
 10145210	true64	gold	-	CTkMyRoom/CTkMyRoom_CTkMyRoom_OnActive_10145210.c
 10145670	true64	fail	-	free/CTkMyRoom2_OnDestroyPrimitive_10145670.c
 10145810	true64	gold	-	free/TkMyroomJobMain_OnInitialUpdatePrimitive_10145810.c
@@ -9244,7 +9244,7 @@ entry	state	tier	needs	file
 10233060	true64	gold	-	free/MenuPanelsSubD_OnKeyDown_inner_step_10233060.c
 10233120	true64	gold	-	free/forward_to_XiString_dtor_stub_10233120.c
 10233130	true64	gold	-	free/MenuPanelsSubC_do_ctor_10233130.c
-10233190	true64	timeout	-	free/MenuPanelsSubC_do_GetTableEntry_10233190.c
+10233190	true64	nocompile	-	free/MenuPanelsSubC_do_GetTableEntry_10233190.c
 10233240	true64	nocompile	-	free/KaBuffEntry_dtor_10233240.c
 10233250	true64	gold	-	free/KaBuffEntry_ctor_10233250.c
 10233380	true64	timeout	-	free/OnKeyDown_12KaMenuEvitemFss_step_GetInstance_step_ctor_10233380.c
@@ -10194,7 +10194,7 @@ entry	state	tier	needs	file
 10268f10	true64	gold	-	free/CDeferredCommand_GetHResult_10268f10.c
 102690c0	true64	fail	-	free/CCmdQueue_ctor_102690c0.c
 10269150	true64	fail	-	free/CCmdQueue_dtor_10269150.c
-10269250	true64	timeout	-	free/CCmdQueue_New_10269250.c
+10269250	true64	fail	-	free/CCmdQueue_New_10269250.c
 10269320	true64	fail	-	free/CCmdQueue_Insert_10269320.c
 10269410	true64	fail	-	free/CCmdQueue_Remove_10269410.c
 102694e0	true64	fail	-	free/CCmdQueue_SetSyncSource_102694e0.c
@@ -12205,7 +12205,7 @@ entry	state	tier	needs	file
 103165c8	true64	gold	-	free/free_unwind_handler_103165c8_103165c8.c
 10316652	true64	gold	-	free/free_abnormal_termination_10316652_10316652.c
 1031667e	true64	gold	-	free/free_NLG_Notify_1031667e_1031667e.c
-1031676f	true64	noisy	-	free/free_DllMainCRTStartup_1031676f_1031676f.c
+1031676f	true64	fail	-	free/free_DllMainCRTStartup_1031676f_1031676f.c
 1031680c	true64	fail	-	free/free_amsg_exit_1031680c_1031680c.c
 10316840	true64	gold	-	free/free_alldiv_10316840_10316840.c
 103168f0	true64	gold	-	free/free_aullrem_103168f0_103168f0.c
