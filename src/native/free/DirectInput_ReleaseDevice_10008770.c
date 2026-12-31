@@ -82,7 +82,7 @@ E_10008770:;
         t6 = XI_CALL_AT(-4, (uintptr_t)(*t5)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*t5), (uintptr_t)t5);
         self->f_90 = 0;
         g_10455c28 = 0;
-        eax = t6;
+        eax = (uintptr_t)(*out_eax);
     }
 E_100087bf:;
     *out_esi = in_esi;

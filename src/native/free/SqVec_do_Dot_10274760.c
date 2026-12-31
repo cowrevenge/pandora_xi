@@ -61,7 +61,7 @@ uint32_t SqVec_do_Dot(void *self, struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     d5 = xi_fpop(pnx_st, pnx_top);
-    arg_0xc = (float)((float)d5);
+    *(float *)&arg_0xc = (float)d5;
     if (!(d5 < g_10340b18))
     {
         ecx = t3;
@@ -89,7 +89,7 @@ L_1027478e:;
     t7 = SqVec_Dot((struct o_1001e6d0_1 *)(&l_c), esi, pnx_st, pnx_top, 0u);
     t8 = (uint32_t)(*out_edx);
     d9 = xi_fpop(pnx_st, pnx_top);
-    d10 = xi_fr(pnx_fcw, d9 / ((double)((uint32_t)arg_0xc)));
+    d10 = xi_fr(pnx_fcw, d9 / (double)(*(float *)&arg_0xc));
     d11 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d10 * ((double)esi->f_4)) + ((double)arg2->f_4)));
     l_8 = (float)((float)d11);
     d12 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d10 * ((double)esi->f_8)) + ((double)arg2->f_8)));

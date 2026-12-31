@@ -106,7 +106,7 @@ uint32_t KaWindow_Draw(struct o_10234ab0_0 *self, uintptr_t arg4, uintptr_t arg5
     t14 = ((uint32_t)Cell_DrawFirstStretched(-72, (uintptr_t)t11, 0u, t13, t12, arg3, arg4, arg5, arg6, 0u, t3, t7, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
     t15 = (*out_ecx);
     t16 = (*out_edx);
-    if (arg_0x1c != 0)
+    if ((arg_0x1c & 0xffu) != 0)
     {
         eax = (t14 & 0xffffff00u) | (uint32_t)arg_0x1c;
     }

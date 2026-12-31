@@ -1,72 +1,75 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-31T20:00:57. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-31T23:15:32. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 9074 |
-| fail for their own reason | 1366 |
-| waits for a function it calls | 122 |
-| changed since it was judged | 13 |
+| gold, true 64-bit | 9686 |
+| fail for their own reason | 1739 |
+| changed since it was judged | 272 |
+| waits for a function it calls | 205 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 358 | 3 | 0 |
-| call-args.calls | 258 | 2 | 0 |
-| memory.calls | 158 | 1 | 0 |
-| eax.other-value.calls | 100 | 0 | 0 |
-| eax.ours-is-0.calls | 80 | 0 | 0 |
-| call-count.calls | 53 | 0 | 0 |
-| fault.ours-only.calls.float | 41 | 0 | 0 |
-| no-clean-state.calls | 39 | 0 | 0 |
-| memory.no-calls.float | 35 | 0 | 0 |
-| esp.calls | 28 | 0 | 0 |
-| eax.ours-is-0.calls.signature-has-no-way-out | 28 | 0 | 0 |
-| eax.original-is-0.calls | 26 | 0 | 0 |
-| memory.no-calls | 24 | 0 | 0 |
-| memory.calls.float | 21 | 0 | 0 |
-| call-args.calls.float | 20 | 0 | 0 |
-| eax.other-value.calls.float | 14 | 0 | 0 |
-| st0.calls.float | 13 | 0 | 0 |
-| eax.other-value.no-calls | 10 | 0 | 0 |
-| eax.ours-is-0.calls.float | 8 | 0 | 0 |
-| fault.ours-only.no-calls | 8 | 0 | 0 |
-| out-of-region-write.calls | 4 | 0 | 0 |
+| fault.ours-only.calls | 385 | 0 | 0 |
+| call-args.calls | 311 | 0 | 0 |
+| esp.calls | 242 | 0 | 1 |
+| memory.calls | 133 | 0 | 0 |
+| eax.other-value.calls | 119 | 0 | 0 |
+| no-clean-state.calls | 102 | 0 | 0 |
+| eax.ours-is-0.calls | 74 | 0 | 0 |
+| fault.ours-only.calls.float | 53 | 0 | 0 |
+| memory.no-calls.float | 39 | 0 | 0 |
+| call-count.calls | 34 | 0 | 0 |
+| eax.ours-is-0.calls.signature-has-no-way-out | 33 | 0 | 0 |
+| memory.calls.float | 30 | 0 | 0 |
+| eax.original-is-0.calls | 28 | 0 | 0 |
+| call-args.calls.float | 24 | 0 | 0 |
+| eax.other-value.calls.float | 23 | 0 | 0 |
+| no-clean-state.no-calls | 18 | 0 | 0 |
+| st0.calls.float | 12 | 0 | 0 |
+| memory.no-calls | 10 | 0 | 0 |
+| eax.ours-is-0.calls.float | 9 | 0 | 0 |
+| fault.ours-only.no-calls | 6 | 0 | 0 |
+| esp.calls.float | 5 | 0 | 0 |
+| eax.other-value.no-calls | 5 | 0 | 0 |
 | eax.original-is-0.calls.float | 4 | 0 | 0 |
 | st0.no-calls.float | 4 | 0 | 0 |
 | call-count.no-calls | 3 | 0 | 0 |
-| call-count.calls.float | 3 | 0 | 0 |
-| esp.calls.float | 2 | 0 | 0 |
-| no-clean-state.calls.float | 2 | 0 | 0 |
-| eax.original-is-0.calls.signature-has-no-way-out | 2 | 0 | 0 |
-| eax.original-is-0.no-calls | 2 | 0 | 0 |
+| out-of-region-write.calls | 3 | 0 | 0 |
+| callee-saved-register.esi.other-value.calls.signature-has-no-way-out | 3 | 0 | 0 |
+| edx.ours-is-0.calls.float | 2 | 0 | 0 |
+| call-count.calls.float | 2 | 0 | 0 |
+| callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out | 2 | 0 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out.float | 1 | 0 | 0 |
+| no-clean-state.calls.float | 1 | 0 | 0 |
 | edx.other-value.calls | 1 | 0 | 0 |
+| eax.original-is-0.calls.signature-has-no-way-out | 1 | 0 | 0 |
 | out-of-region-write.calls.float | 1 | 0 | 0 |
 | callee-saved-register.esi.ours-is-0.calls | 1 | 0 | 0 |
-| callee-saved-register.esi.other-value.calls.signature-has-no-way-out | 1 | 0 | 0 |
-| callee-saved-register.ebp.ours-is-0.calls | 1 | 0 | 0 |
 | callee-saved-register.edi.other-value.calls.signature-has-no-way-out | 1 | 0 | 0 |
 | callee-saved-register.esi.other-value.calls | 1 | 0 | 0 |
+| edx.other-value.calls.signature-has-no-way-out | 1 | 0 | 0 |
 | fpu-control-word.no-calls | 1 | 0 | 0 |
-| eax.ours-is-0.no-calls | 1 | 0 | 0 |
-| callee-saved-register.ebx.other-value.no-calls | 1 | 0 | 0 |
 
-Rules that made gold: 12, in notes/rules. Every try: notes/rules.tsv.
+Rules that made gold: 14, in notes/rules. Every try: notes/rules.tsv.
 
 ## Groups no change inside a function can fix
 
 The function has no parameter to hand the register back, or the test found no clean input. The converter has to change. Report the numbers, do not work on them.
 
-- no-clean-state.calls: 39 units, for example 100f1980, 1006c0f0, 10054f80, 102676c0
-- eax.ours-is-0.calls.signature-has-no-way-out: 28 units, for example 1006cc60, 1006cc70, 1006cc80, 10200150
-- no-clean-state.calls.float: 2 units, for example 100172d0, 100631b0
-- eax.original-is-0.calls.signature-has-no-way-out: 2 units, for example 101fa660, 100a0080
+- no-clean-state.calls: 102 units, for example 101a07d0, 102dc580, 1019c5b0, 10216460
+- eax.ours-is-0.calls.signature-has-no-way-out: 33 units, for example 1006cc60, 1006cc70, 1006cc80, 10200150
+- no-clean-state.no-calls: 18 units, for example 10316dae, 1031e14e, 1031e531, 1031e512
+- callee-saved-register.esi.other-value.calls.signature-has-no-way-out: 3 units, for example 101f8fb0, 102a42d0, 10320e29
+- callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out: 2 units, for example 10120170, 1005e300
 - eax.ours-is-0.calls.signature-has-no-way-out.float: 1 units, for example 10291a40
-- callee-saved-register.esi.other-value.calls.signature-has-no-way-out: 1 units, for example 1027d920
+- no-clean-state.calls.float: 1 units, for example 100172d0
+- eax.original-is-0.calls.signature-has-no-way-out: 1 units, for example 100a0080
 - callee-saved-register.edi.other-value.calls.signature-has-no-way-out: 1 units, for example 10285f40
-- callee-saved-register.ebx.other-value.calls.signature-has-no-way-out: 1 units, for example 1007b0f0
-- edx.other-value.calls.signature-has-no-way-out: 1 units, for example 102b78f0
+- edx.other-value.calls.signature-has-no-way-out: 1 units, for example 1011dfa0
+- callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float: 1 units, for example 101fae20
+- callee-saved-register.ebp.other-value.calls.signature-has-no-way-out: 1 units, for example 1007b0f0
 
 ## Groups the rules did not move
 

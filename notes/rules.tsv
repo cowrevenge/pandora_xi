@@ -683,3 +683,5 @@ at	rule	group	units	changed	tested	gold
 2026-12-31T20:02:52	eax_other_value_calls_d250f8	eax.other-value.calls	100	0	0	0
 2026-12-31T20:02:53	eax_other_value_calls_9873fc	eax.other-value.calls	100	1	0	0
 2026-12-31T20:04:19	eax_other_value_calls_185d65	eax.other-value.calls	100	6	5	2
+2026-12-31T22:34:23	hand_tailcall_mask_123cf7	esp.calls	150	6	6	1
+2026-12-31T23:05:05	call_args_calls_770a52	call-args.calls	320	42	42	7

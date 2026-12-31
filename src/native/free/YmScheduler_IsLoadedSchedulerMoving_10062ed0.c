@@ -85,6 +85,7 @@ uintptr_t YmScheduler_IsLoadedSchedulerMoving(struct o_10062ed0_0 *self, uintptr
     t2 = ((uintptr_t *)ResourceIter_FindOrStartTask(-20, (uintptr_t)(l_4), t1, 1u, 0u, edx, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(l_4), t1, 1u));
     t3 = (*out_edx);
     t4 = t2[0];
+    a_4[0] = t4;
     arg_0x4 = t4;
     if (t4 == 0)
     {

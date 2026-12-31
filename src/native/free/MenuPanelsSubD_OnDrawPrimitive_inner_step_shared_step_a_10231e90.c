@@ -6,7 +6,7 @@ void MenuPanelsSubD_OnDrawPrimitive_inner_step_shared_step_a(struct o_1022a7d0_0
 {
     *out_eax = param_2;
     uintptr_t puVar1;
-    if ((((uint32_t)param_2 < 0) || (((int32_t)((int32_t)param_1->a_10[0].f_34)) <= ((int32_t)param_2))) || (puVar1 = (uint32_t)(((int32_t)param_1->a_10[0].f_10) + ((uint32_t)param_2 * 8)), puVar1 == 0))
+    if ((((int32_t)param_2 < 0) || (((int32_t)((int32_t)param_1->a_10[0].f_34)) <= ((int32_t)param_2))) || (puVar1 = (uint32_t)(((int32_t)param_1->a_10[0].f_10) + ((uint32_t)param_2 * 8)), puVar1 == 0))
     {
         *out_eax = 0xffffffff;
         return;

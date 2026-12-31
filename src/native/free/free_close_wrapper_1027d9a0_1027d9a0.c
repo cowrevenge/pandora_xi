@@ -22,6 +22,7 @@ void free_close_wrapper_1027d9a0(uintptr_t *param, uintptr_t eax, uintptr_t entr
     *out_eax = val;
     *out_esi = (uintptr_t)param;
     ((uint32_t)free_close_10315ddf(-12, (*out_ecx), val, 0u, 0u, 0u, out_eax, out_ecx, &pnx_callee_edx));
+    esi_after_call = (struct o_10278010_v572 *)(uintptr_t)*out_esi;
     esi_after_call->f_0 = 0xFFFFFFFFu;
     uintptr_t ecx = (uintptr_t)g_1099d210;
     if (ecx == (uintptr_t)esi_after_call)

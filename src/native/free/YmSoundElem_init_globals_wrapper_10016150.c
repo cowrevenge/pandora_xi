@@ -81,7 +81,7 @@ E_10016150:;
     t6 = (uint32_t)(*out_ecx);
     t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
-    *out_eax = XI_CALL_AT(-12, (uintptr_t)t1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t6, (uintptr_t)t2, (uintptr_t)t5);
+    *out_eax = XI_CALL_AT(-12, (uintptr_t)t1, 0x10u, (uintptr_t)t6, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)t5);
     t8 = (uint32_t)(*out_ecx);
     t9 = (uint32_t)(*out_edx);
     *out_eax = g_104569a8;

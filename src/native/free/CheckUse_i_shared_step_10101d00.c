@@ -94,7 +94,7 @@ L_10101db7:;
         goto L_10101d33;
     }
     t2 = CheckUse_i_shared_step_inner_step(loc_1c, loc_4, loc_20, loc_24, loc_8, loc_c, loc_10, loc_14, loc_18, arg1, arg2, arg3, arg3, arg1, out_ecx, &pnx_callee_edx);
-    return eax;
+    return t2;
 L_10101d64:;
     loc_1c = (loc_1c & 0xffffff00u) | 1u;
     goto L_10101db7;

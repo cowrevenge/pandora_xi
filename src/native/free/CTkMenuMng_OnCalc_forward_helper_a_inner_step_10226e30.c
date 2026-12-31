@@ -11,7 +11,7 @@ void CTkMenuMng_OnCalc_forward_helper_a_inner_step(struct o_10038e10_v579 *param
     iVar1 = (int32_t)pnx_callee_eax;
     iVar1 = ((int32_t)param_1->f_8) - (uint32_t)iVar1;
     param_1->f_8 = (uint32_t)iVar1;
-    if (((uint32_t)iVar1) < 0)
+    if (((int32_t)iVar1) < 0)
     {
         param_1->f_8 = 0;
     }

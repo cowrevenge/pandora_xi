@@ -12,7 +12,7 @@ uintptr_t aspect_ratio_label_4_3(uintptr_t index)
         index = 5u;
     }
     index = (uint32_t)index << (6);
-    return (uintptr_t)(&g_1034f4d0.a_0[(int32_t)((uint32_t)index)]);
+    return (uintptr_t)(&g_1034f4d0.a_0[(int32_t)(((uint32_t)index) >> 2)]);
     return 0u;
 }
 

@@ -31,17 +31,17 @@ void XiSkeletonActor_fn_100c51c0(uintptr_t param_1, uintptr_t param_2, uintptr_t
             return;
     }
     iVar1 = 0x514;
-    if (0xdab < (uint32_t)param_2)
+    if (0xdab < (int32_t)(uint32_t)param_2)
     {
         *out_eax = (uint32_t)((uint32_t)param_2 + 0x17fbf);
         return;
     }
-    if (2999 < (uint32_t)param_2)
+    if (2999 < (int32_t)(uint32_t)param_2)
     {
         *out_eax = (uint32_t)((uint32_t)param_2 + 0x17a8b);
         return;
     }
-    if (0x5db < (uint32_t)param_2)
+    if (0x5db < (int32_t)(uint32_t)param_2)
     {
         iVar1 = 0xca53;
         param_2 = (uint32_t)param_2 + (-0x5dc);

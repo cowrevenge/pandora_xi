@@ -17,7 +17,7 @@ uintptr_t free_old_sbh_release_region_1031c89a(void *self, struct o_1031c89a_1 *
     uintptr_t t8;
     t1 = arg1->f_10;
     *out_edx = in_edx;
-    t2 = XI_CALL_AT(0, (uintptr_t)g_1032922c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0x8000u);
+    t2 = XI_CALL_AT(0, (uintptr_t)g_1032922c, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0x8000u);
     t3 = (*out_edx);
     if ((uintptr_t)g_103d29d8 != (uintptr_t)arg1)
     {
@@ -41,7 +41,7 @@ uintptr_t free_old_sbh_release_region_1031c89a(void *self, struct o_1031c89a_1 *
     t6->f_4 = t5;
     *out_eax = (uintptr_t)t6;
     *out_edx = edx;
-    t7 = XI_CALL_AT(-4, (uintptr_t)g_10329260, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t5, (uintptr_t)g_109f8404, (uintptr_t)0u, (uintptr_t)arg1);
+    t7 = XI_CALL_AT(-4, (uintptr_t)g_10329260, 0x10u, (uintptr_t)t5, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)g_109f8404, (uintptr_t)0u, (uintptr_t)arg1);
     t8 = (*out_edx);
     *out_edx = t8;
     return t7;

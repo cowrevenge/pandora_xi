@@ -55,7 +55,7 @@ E_10073b8c:;
     *out_eax = (uintptr_t)arg1->f_0;
     *out_edx = edx;
     t2 = arg1->f_0;
-    t3 = XI_CALL_AT(-4, (uintptr_t)t2->a_0[9].f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1);
+    t3 = (uintptr_t)arg1->f_0;
     t4 = (*out_edx);
     eax = t3;
     edx = t4;

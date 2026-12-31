@@ -1,316 +1,278 @@
 == conductor (last 150 lines) ==
-12-29 17:50:22   git: recounting the README board (tools/status.py --no-build)
-12-29 17:52:28   git: adding changes
-12-29 17:52:31   git: committed "checkpoint 17:52: true 64-bit gold 5283, boxed 1437 (not counted), judged 21011"
-12-29 17:52:31   git: pushing 1 commit(s) to origin main
-12-29 17:52:35   git: committed, pushed
-12-29 18:50:28 checkpoint: 13604 rows carry a FAIL line; committing and pushing
-12-29 18:50:28   git: recounting the README board (tools/status.py --no-build)
-12-29 18:53:05   git: adding changes
-12-29 18:53:13   git: committed "checkpoint 18:53: true 64-bit gold 5294, boxed 1437 (not counted), judged 21011"
-12-29 18:53:13   git: pushing 1 commit(s) to origin main
-12-29 18:53:18   git: committed, pushed
-12-29 19:50:38 checkpoint: 13604 rows carry a FAIL line; committing and pushing
-12-29 19:50:38   git: recounting the README board (tools/status.py --no-build)
-12-29 19:53:40   git: adding changes
-12-29 19:53:42   git: committed "checkpoint 19:53: true 64-bit gold 5294, boxed 1437 (not counted), judged 21011"
-12-29 19:53:42   git: pushing 1 commit(s) to origin main
-12-29 19:53:46   git: committed, pushed
-12-29 20:26:53 finish asked of the farm and of the repair lane
-12-29 20:43:18 everything finished its job: last commit and push
-12-29 20:43:18 checkpoint: 13604 rows carry a FAIL line; committing and pushing
-12-29 20:43:18   git: recounting the README board (tools/status.py --no-build)
-12-29 20:44:57   git: adding changes
-12-29 20:44:59   git: committed "checkpoint 20:44: true 64-bit gold 5295, boxed 1437 (not counted), judged 21011"
-12-29 20:44:59   git: pushing 1 commit(s) to origin main
-12-29 20:45:02   git: committed, pushed
-12-29 20:45:02 conductor ends
-12-29 20:45:18 conductor up (pid 8388). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json"}, lane 6, push every 60 min
-12-29 20:45:19 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json, shared cache on
-12-29 20:45:24 started the repair lane (pid 27192)
-12-29 22:55:08 conductor up (pid 21708). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json"}, lane 6, push every 60 min
-12-29 22:55:09 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json, shared cache on
-12-29 22:55:15 started the repair lane (pid 25000)
-12-29 23:05:34 farm plan exhausted and nothing booked for 10 min: finishing the supervisor so a fresh plan starts
-12-29 23:10:44 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json, shared cache on
-12-29 23:21:06 farm plan exhausted and nothing booked for 10 min: finishing the supervisor so a fresh plan starts
-12-29 23:23:25 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json, shared cache on
-12-29 23:55:21 checkpoint: 13908 rows carry a FAIL line; committing and pushing
-12-29 23:55:21   git: recounting the README board (tools/status.py --no-build)
-12-29 23:59:46   git: adding changes
-12-29 23:59:54   git: committed "checkpoint 23:59: true 64-bit gold 5891, boxed 1437 (not counted), judged 21321"
-12-29 23:59:54   git: pushing 1 commit(s) to origin main
-12-30 00:00:00   git: committed, pushed
-12-30 00:55:31 checkpoint: 13979 rows carry a FAIL line; committing and pushing
-12-30 00:55:31   git: recounting the README board (tools/status.py --no-build)
-12-30 01:05:38   git: adding changes
-12-30 01:05:50   git: committed "checkpoint 01:05: true 64-bit gold 6275, boxed 1437 (not counted), judged 21321"
-12-30 01:05:50   git: pushing 1 commit(s) to origin main
-12-30 01:05:56   git: committed, pushed
-12-30 08:49:21 conductor up (pid 6368). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json"}, lane 6, push every 60 min
-12-30 08:49:23 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json, shared cache on
-12-30 08:49:28 started the repair lane (pid 28588)
-12-30 08:59:46 farm plan exhausted and nothing booked for 10 min: finishing the supervisor so a fresh plan starts
-12-30 09:02:52 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json, shared cache on
-12-30 09:49:30 checkpoint: 14000 rows carry a FAIL line; committing and pushing
-12-30 09:49:30   git: recounting the README board (tools/status.py --no-build)
-12-30 09:59:43   git: adding changes
-12-30 09:59:51   git: committed "checkpoint 09:59: true 64-bit gold 6403, boxed 1438 (not counted), judged 21321"
-12-30 09:59:51   git: pushing 1 commit(s) to origin main
-12-30 09:59:56   git: committed, pushed
-12-30 10:49:41 checkpoint: 14021 rows carry a FAIL line; committing and pushing
-12-30 10:49:41   git: recounting the README board (tools/status.py --no-build)
-12-30 11:01:07   git: adding changes
-12-30 11:01:14   git: committed "checkpoint 11:01: true 64-bit gold 6464, boxed 1438 (not counted), judged 21321"
-12-30 11:01:14   git: pushing 1 commit(s) to origin main
-12-30 11:01:20   git: committed, pushed
-12-30 11:49:49 checkpoint: 14058 rows carry a FAIL line; committing and pushing
-12-30 11:49:49   git: recounting the README board (tools/status.py --no-build)
-12-30 11:59:24   git: adding changes
-12-30 11:59:31   git: committed "checkpoint 11:59: true 64-bit gold 6621, boxed 1438 (not counted), judged 21321"
-12-30 11:59:31   git: pushing 1 commit(s) to origin main
-12-30 11:59:35   git: committed, pushed
-12-30 12:49:59 checkpoint: 14088 rows carry a FAIL line; committing and pushing
-12-30 12:49:59   git: recounting the README board (tools/status.py --no-build)
-12-30 12:54:06   git: adding changes
-12-30 12:54:09   git: committed "checkpoint 12:54: true 64-bit gold 6756, boxed 1438 (not counted), judged 21321"
-12-30 12:54:09   git: pushing 1 commit(s) to origin main
-12-30 12:54:13   git: committed, pushed
-12-30 13:50:07 checkpoint: 14103 rows carry a FAIL line; committing and pushing
-12-30 13:50:07   git: recounting the README board (tools/status.py --no-build)
-12-30 13:52:14   git: adding changes
-12-30 13:52:16   git: committed "checkpoint 13:52: true 64-bit gold 6811, boxed 1438 (not counted), judged 21321"
-12-30 13:52:16   git: pushing 1 commit(s) to origin main
-12-30 13:52:20   git: committed, pushed
-12-30 14:50:14 checkpoint: 14103 rows carry a FAIL line; committing and pushing
-12-30 14:50:14   git: recounting the README board (tools/status.py --no-build)
-12-30 14:51:56   git: adding changes
-12-30 14:51:58   git: committed "checkpoint 14:51: true 64-bit gold 6815, boxed 1438 (not counted), judged 21321"
-12-30 14:51:58   git: pushing 1 commit(s) to origin main
-12-30 14:52:00   git: committed, pushed
-12-30 15:23:13 conductor up (pid 6208). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json"}, lane 6, push every 60 min
-12-30 15:23:15 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json, shared cache on
-12-30 15:23:20 started the repair lane (pid 26820)
-12-30 16:23:29 checkpoint: 14103 rows carry a FAIL line; committing and pushing
-12-30 16:23:29   git: recounting the README board (tools/status.py --no-build)
-12-30 16:33:24   git: adding changes
-12-30 16:33:30   git: committed "checkpoint 16:33: true 64-bit gold 6819, boxed 1438 (not counted), judged 21321"
-12-30 16:33:30   git: pushing 1 commit(s) to origin main
-12-30 16:33:36   git: committed, pushed
-12-30 17:23:39 checkpoint: 14103 rows carry a FAIL line; committing and pushing
-12-30 17:23:39   git: recounting the README board (tools/status.py --no-build)
-12-30 17:28:27   git: adding changes
-12-30 17:28:32   git: committed "checkpoint 17:28: true 64-bit gold 6825, boxed 1438 (not counted), judged 21321"
-12-30 17:28:33   git: pushing 1 commit(s) to origin main
-12-30 17:28:37   git: committed, pushed
-12-30 18:01:30 finish asked of the farm and of the repair lane
-12-30 18:15:22 everything finished its job: last commit and push
-12-30 18:15:22 checkpoint: 14103 rows carry a FAIL line; committing and pushing
-12-30 18:15:22   git: recounting the README board (tools/status.py --no-build)
-12-30 18:17:03   git: adding changes
-12-30 18:17:05   git: committed "checkpoint 18:17: true 64-bit gold 6826, boxed 1438 (not counted), judged 21321"
-12-30 18:17:05   git: pushing 1 commit(s) to origin main
-12-30 18:17:08   git: committed, pushed
-12-30 18:17:08 conductor ends
-12-30 18:17:40 conductor up (pid 21536). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json"}, lane 6, push every 60 min
-12-30 18:17:41 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json, shared cache on
-12-30 18:17:46 started the repair lane (pid 27144)
-12-30 18:25:20 finish asked of the farm and of the repair lane
-12-31 13:36:49 conductor up (pid 14844). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json"}, lane 6, push every 60 min
-12-31 13:36:51 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json, shared cache on
-12-31 13:36:56 started the repair lane (pid 36852)
-12-31 14:37:00 checkpoint: 14130 rows carry a FAIL line; committing and pushing
-12-31 14:37:01   git: recounting the README board (tools/status.py --no-build)
-12-31 14:50:11   git: adding changes
-12-31 14:50:21   git: committed "checkpoint 14:50: true 64-bit gold 6550, boxed 1513 (not counted), judged 21321"
-12-31 14:50:21   git: pushing 1 commit(s) to origin main
-12-31 14:50:27   git: committed, pushed
-12-31 15:37:09 checkpoint: 14182 rows carry a FAIL line; committing and pushing
-12-31 15:37:09   git: recounting the README board (tools/status.py --no-build)
-12-31 15:49:41   git: adding changes
-12-31 15:49:49   git: committed "checkpoint 15:49: true 64-bit gold 7266, boxed 1513 (not counted), judged 21321"
-12-31 15:49:49   git: pushing 1 commit(s) to origin main
-12-31 15:49:55   git: committed, pushed
-12-31 16:37:09 checkpoint: 14259 rows carry a FAIL line; committing and pushing
-12-31 16:37:10   git: recounting the README board (tools/status.py --no-build)
-12-31 16:47:42   git: adding changes
-12-31 16:47:51   git: committed "checkpoint 16:47: true 64-bit gold 7951, boxed 1513 (not counted), judged 21321"
-12-31 16:47:51   git: pushing 1 commit(s) to origin main
-12-31 16:47:56   git: committed, pushed
-12-31 17:37:18 checkpoint: 14387 rows carry a FAIL line; committing and pushing
-12-31 17:37:18   git: recounting the README board (tools/status.py --no-build)
-12-31 17:48:51   git: adding changes
-12-31 17:48:57   git: committed "checkpoint 17:48: true 64-bit gold 8794, boxed 1514 (not counted), judged 21321"
-12-31 17:48:57   git: pushing 1 commit(s) to origin main
-12-31 17:49:03   git: committed, pushed
-12-31 18:37:18 checkpoint: 14455 rows carry a FAIL line; committing and pushing
-12-31 18:37:18   git: recounting the README board (tools/status.py --no-build)
-12-31 18:40:04   git: adding changes
-12-31 18:40:07   git: committed "checkpoint 18:40: true 64-bit gold 8981, boxed 1514 (not counted), judged 21321"
-12-31 18:40:07   git: pushing 1 commit(s) to origin main
-12-31 18:40:12   git: committed, pushed
+12-31 21:05:08 [drop]     33 min: 1232 of 3629 judged, 714 gold | were gold: 395 of 405 back in | count 8958, was 9040
+12-31 21:05:38 [drop]     33 min: 1248 of 3629 judged, 724 gold | were gold: 395 of 405 back in | count 8968, was 9040
+12-31 21:06:08 [drop]     34 min: 1260 of 3629 judged, 729 gold | were gold: 395 of 405 back in | count 8973, was 9040
+12-31 21:06:39 [drop]     34 min: 1288 of 3629 judged, 746 gold | were gold: 395 of 405 back in | count 8990, was 9040
+12-31 21:07:09 [drop]     35 min: 1304 of 3629 judged, 758 gold | were gold: 395 of 405 back in | count 9002, was 9040
+12-31 21:07:39 [drop]     35 min: 1304 of 3629 judged, 758 gold | were gold: 395 of 405 back in | count 9002, was 9040
+12-31 21:08:10 [drop]     36 min: 1332 of 3629 judged, 771 gold | were gold: 395 of 405 back in | count 9015, was 9040
+12-31 21:08:40 [drop]     36 min: 1348 of 3629 judged, 779 gold | were gold: 395 of 405 back in | count 9023, was 9040
+12-31 21:09:10 [drop]     37 min: 1364 of 3629 judged, 787 gold | were gold: 395 of 405 back in | count 9031, was 9040
+12-31 21:09:41 [drop]     37 min: 1376 of 3629 judged, 790 gold | were gold: 395 of 405 back in | count 9034, was 9040
+12-31 21:10:11 [drop]     38 min: 1400 of 3629 judged, 799 gold | were gold: 395 of 405 back in | count 9043, was 9040
+12-31 21:10:41 [drop]     38 min: 1420 of 3629 judged, 812 gold | were gold: 395 of 405 back in | count 9056, was 9040
+12-31 21:11:12 [drop]     39 min: 1440 of 3629 judged, 825 gold | were gold: 395 of 405 back in | count 9069, was 9040
+12-31 21:11:42 [drop]     39 min: 1440 of 3629 judged, 825 gold | were gold: 395 of 405 back in | count 9069, was 9040
+12-31 21:12:13 [drop]     40 min: 1456 of 3629 judged, 831 gold | were gold: 395 of 405 back in | count 9075, was 9040
+12-31 21:12:43 [drop]     40 min: 1484 of 3629 judged, 842 gold | were gold: 395 of 405 back in | count 9086, was 9040
+12-31 21:13:13 [drop]     41 min: 1496 of 3629 judged, 844 gold | were gold: 395 of 405 back in | count 9088, was 9040
+12-31 21:13:44 [drop]     41 min: 1508 of 3629 judged, 850 gold | were gold: 395 of 405 back in | count 9094, was 9040
+12-31 21:14:14 [drop]     42 min: 1520 of 3629 judged, 853 gold | were gold: 395 of 405 back in | count 9097, was 9040
+12-31 21:14:45 [drop]     42 min: 1544 of 3629 judged, 856 gold | were gold: 395 of 405 back in | count 9100, was 9040
+12-31 21:15:15 [drop]     43 min: 1564 of 3629 judged, 860 gold | were gold: 395 of 405 back in | count 9104, was 9040
+12-31 21:15:45 [drop]     43 min: 1576 of 3629 judged, 864 gold | were gold: 395 of 405 back in | count 9108, was 9040
+12-31 21:16:16 [drop]     44 min: 1596 of 3629 judged, 874 gold | were gold: 395 of 405 back in | count 9118, was 9040
+12-31 21:16:46 [drop]     44 min: 1600 of 3629 judged, 876 gold | were gold: 395 of 405 back in | count 9120, was 9040
+12-31 21:17:17 [drop]     45 min: 1620 of 3629 judged, 879 gold | were gold: 395 of 405 back in | count 9123, was 9040
+12-31 21:17:47 [drop]     46 min: 1648 of 3629 judged, 888 gold | were gold: 395 of 405 back in | count 9132, was 9040
+12-31 21:18:17 [drop]     46 min: 1648 of 3629 judged, 888 gold | were gold: 395 of 405 back in | count 9132, was 9040
+12-31 21:18:48 [drop]     47 min: 1664 of 3629 judged, 896 gold | were gold: 395 of 405 back in | count 9140, was 9040
+12-31 21:19:18 [drop]     47 min: 1692 of 3629 judged, 906 gold | were gold: 395 of 405 back in | count 9150, was 9040
+12-31 21:19:48 [drop]     48 min: 1712 of 3629 judged, 919 gold | were gold: 395 of 405 back in | count 9163, was 9040
+12-31 21:20:19 [drop]     48 min: 1728 of 3629 judged, 926 gold | were gold: 395 of 405 back in | count 9170, was 9040
+12-31 21:20:49 [drop]     49 min: 1752 of 3629 judged, 930 gold | were gold: 395 of 405 back in | count 9174, was 9040
+12-31 21:21:19 [drop]     49 min: 1760 of 3629 judged, 935 gold | were gold: 395 of 405 back in | count 9179, was 9040
+12-31 21:21:50 [drop]     50 min: 1772 of 3629 judged, 940 gold | were gold: 395 of 405 back in | count 9184, was 9040
+12-31 21:22:20 [drop]     50 min: 1800 of 3629 judged, 954 gold | were gold: 395 of 405 back in | count 9198, was 9040
+12-31 21:22:50 [drop]     51 min: 1812 of 3629 judged, 961 gold | were gold: 395 of 405 back in | count 9205, was 9040
+12-31 21:23:21 [drop]     51 min: 1828 of 3629 judged, 972 gold | were gold: 395 of 405 back in | count 9216, was 9040
+12-31 21:23:51 [drop]     52 min: 1852 of 3629 judged, 981 gold | were gold: 395 of 405 back in | count 9225, was 9040
+12-31 21:24:21 [drop]     52 min: 1864 of 3629 judged, 986 gold | were gold: 395 of 405 back in | count 9230, was 9040
+12-31 21:24:52 [drop]     53 min: 1880 of 3629 judged, 994 gold | were gold: 395 of 405 back in | count 9238, was 9040
+12-31 21:25:22 [drop]     53 min: 1896 of 3629 judged, 1000 gold | were gold: 395 of 405 back in | count 9244, was 9040
+12-31 21:25:52 [drop]     54 min: 1916 of 3629 judged, 1003 gold | were gold: 395 of 405 back in | count 9247, was 9040
+12-31 21:26:23 [drop]     54 min: 1924 of 3629 judged, 1008 gold | were gold: 395 of 405 back in | count 9252, was 9040
+12-31 21:26:53 [drop]     55 min: 1940 of 3629 judged, 1014 gold | were gold: 395 of 405 back in | count 9258, was 9040
+12-31 21:27:23 [drop]     55 min: 1960 of 3629 judged, 1017 gold | were gold: 395 of 405 back in | count 9261, was 9040
+12-31 21:27:54 [drop]     56 min: 1992 of 3629 judged, 1029 gold | were gold: 395 of 405 back in | count 9273, was 9040
+12-31 21:28:24 [drop]     56 min: 2000 of 3629 judged, 1033 gold | were gold: 395 of 405 back in | count 9277, was 9040
+12-31 21:28:54 [drop]     57 min: 2004 of 3629 judged, 1035 gold | were gold: 395 of 405 back in | count 9279, was 9040
+12-31 21:29:25 [drop]     57 min: 2036 of 3629 judged, 1047 gold | were gold: 395 of 405 back in | count 9291, was 9040
+12-31 21:29:55 [drop]     58 min: 2044 of 3629 judged, 1051 gold | were gold: 395 of 405 back in | count 9295, was 9040
+12-31 21:30:25 [drop]     58 min: 2052 of 3629 judged, 1052 gold | were gold: 395 of 405 back in | count 9296, was 9040
+12-31 21:30:55 [drop]     59 min: 2072 of 3629 judged, 1059 gold | were gold: 395 of 405 back in | count 9303, was 9040
+12-31 21:31:26 [drop]     59 min: 2084 of 3629 judged, 1062 gold | were gold: 395 of 405 back in | count 9306, was 9040
+12-31 21:31:56 [drop]     60 min: 2108 of 3629 judged, 1071 gold | were gold: 395 of 405 back in | count 9315, was 9040
+12-31 21:32:26 [drop]     60 min: 2120 of 3629 judged, 1076 gold | were gold: 395 of 405 back in | count 9320, was 9040
+12-31 21:32:57 [drop]     61 min: 2136 of 3629 judged, 1080 gold | were gold: 395 of 405 back in | count 9324, was 9040
+12-31 21:33:27 [drop]     61 min: 2160 of 3629 judged, 1085 gold | were gold: 395 of 405 back in | count 9329, was 9040
+12-31 21:33:57 [drop]     62 min: 2176 of 3629 judged, 1090 gold | were gold: 395 of 405 back in | count 9334, was 9040
+12-31 21:34:28 [drop]     62 min: 2200 of 3629 judged, 1099 gold | were gold: 395 of 405 back in | count 9343, was 9040
+12-31 21:34:58 [drop]     63 min: 2208 of 3629 judged, 1100 gold | were gold: 395 of 405 back in | count 9344, was 9040
+12-31 21:35:28 [drop]     63 min: 2244 of 3629 judged, 1110 gold | were gold: 395 of 405 back in | count 9354, was 9040
+12-31 21:35:59 [drop]     64 min: 2268 of 3629 judged, 1116 gold | were gold: 395 of 405 back in | count 9360, was 9040
+12-31 21:36:29 [drop]     64 min: 2268 of 3629 judged, 1116 gold | were gold: 395 of 405 back in | count 9360, was 9040
+12-31 21:36:59 [drop]     65 min: 2272 of 3629 judged, 1116 gold | were gold: 395 of 405 back in | count 9360, was 9040
+12-31 21:37:30 [drop]     65 min: 2280 of 3629 judged, 1118 gold | were gold: 395 of 405 back in | count 9362, was 9040
+12-31 21:38:00 [drop]     66 min: 2316 of 3629 judged, 1128 gold | were gold: 395 of 405 back in | count 9372, was 9040
+12-31 21:38:31 [drop]     66 min: 2324 of 3629 judged, 1129 gold | were gold: 395 of 405 back in | count 9373, was 9040
+12-31 21:39:01 [drop]     67 min: 2328 of 3629 judged, 1129 gold | were gold: 395 of 405 back in | count 9373, was 9040
+12-31 21:39:31 [drop]     67 min: 2344 of 3629 judged, 1135 gold | were gold: 395 of 405 back in | count 9379, was 9040
+12-31 21:40:02 [drop]     68 min: 2352 of 3629 judged, 1138 gold | were gold: 395 of 405 back in | count 9382, was 9040
+12-31 21:40:32 [drop]     68 min: 2368 of 3629 judged, 1143 gold | were gold: 395 of 405 back in | count 9387, was 9040
+12-31 21:41:02 [drop]     69 min: 2380 of 3629 judged, 1147 gold | were gold: 395 of 405 back in | count 9391, was 9040
+12-31 21:41:33 [drop]     69 min: 2392 of 3629 judged, 1151 gold | were gold: 395 of 405 back in | count 9395, was 9040
+12-31 21:42:03 [drop]     70 min: 2424 of 3629 judged, 1161 gold | were gold: 395 of 405 back in | count 9405, was 9040
+12-31 21:42:33 [drop]     70 min: 2428 of 3629 judged, 1161 gold | were gold: 395 of 405 back in | count 9405, was 9040
+12-31 21:43:04 [drop]     71 min: 2444 of 3629 judged, 1162 gold | were gold: 395 of 405 back in | count 9406, was 9040
+12-31 21:43:34 [drop]     71 min: 2456 of 3629 judged, 1165 gold | were gold: 395 of 405 back in | count 9409, was 9040
+12-31 21:44:05 [drop]     72 min: 2476 of 3629 judged, 1169 gold | were gold: 395 of 405 back in | count 9413, was 9040
+12-31 21:44:35 [drop]     72 min: 2492 of 3629 judged, 1174 gold | were gold: 395 of 405 back in | count 9418, was 9040
+12-31 21:45:05 [drop]     73 min: 2508 of 3629 judged, 1179 gold | were gold: 395 of 405 back in | count 9423, was 9040
+12-31 21:45:35 [drop]     73 min: 2512 of 3629 judged, 1181 gold | were gold: 395 of 405 back in | count 9425, was 9040
+12-31 21:46:06 [drop]     74 min: 2536 of 3629 judged, 1184 gold | were gold: 395 of 405 back in | count 9428, was 9040
+12-31 21:46:36 [drop]     74 min: 2547 of 3629 judged, 1186 gold | were gold: 395 of 405 back in | count 9430, was 9040
+12-31 21:47:06 [drop]     75 min: 2559 of 3629 judged, 1188 gold | were gold: 395 of 405 back in | count 9432, was 9040
+12-31 21:47:36 [drop]     75 min: 2594 of 3629 judged, 1194 gold | were gold: 395 of 405 back in | count 9438, was 9040
+12-31 21:48:07 [drop]     76 min: 2602 of 3629 judged, 1197 gold | were gold: 395 of 405 back in | count 9441, was 9040
+12-31 21:48:37 [drop]     76 min: 2622 of 3629 judged, 1202 gold | were gold: 395 of 405 back in | count 9446, was 9040
+12-31 21:49:07 [drop]     77 min: 2646 of 3629 judged, 1212 gold | were gold: 395 of 405 back in | count 9456, was 9040
+12-31 21:49:38 [drop]     77 min: 2654 of 3629 judged, 1214 gold | were gold: 395 of 405 back in | count 9458, was 9040
+12-31 21:50:08 [drop]     78 min: 2674 of 3629 judged, 1223 gold | were gold: 395 of 405 back in | count 9467, was 9040
+12-31 21:50:38 [drop]     78 min: 2678 of 3629 judged, 1225 gold | were gold: 395 of 405 back in | count 9469, was 9040
+12-31 21:51:09 [drop]     79 min: 2698 of 3629 judged, 1233 gold | were gold: 395 of 405 back in | count 9477, was 9040
+12-31 21:51:39 [drop]     79 min: 2702 of 3629 judged, 1236 gold | were gold: 395 of 405 back in | count 9480, was 9040
+12-31 21:52:09 [drop]     80 min: 2718 of 3629 judged, 1242 gold | were gold: 395 of 405 back in | count 9486, was 9040
+12-31 21:52:40 [drop]     80 min: 2742 of 3629 judged, 1254 gold | were gold: 395 of 405 back in | count 9498, was 9040
+12-31 21:53:10 [drop]     81 min: 2758 of 3629 judged, 1258 gold | were gold: 395 of 405 back in | count 9502, was 9040
+12-31 21:53:40 [drop]     81 min: 2766 of 3629 judged, 1260 gold | were gold: 395 of 405 back in | count 9504, was 9040
+12-31 21:54:10 [drop]     82 min: 2786 of 3629 judged, 1266 gold | were gold: 395 of 405 back in | count 9510, was 9040
+12-31 21:54:40 [drop]     82 min: 2794 of 3629 judged, 1269 gold | were gold: 395 of 405 back in | count 9513, was 9040
+12-31 21:55:11 [drop]     83 min: 2806 of 3629 judged, 1273 gold | were gold: 395 of 405 back in | count 9517, was 9040
+12-31 21:55:41 [drop]     83 min: 2818 of 3629 judged, 1276 gold | were gold: 395 of 405 back in | count 9520, was 9040
+12-31 21:56:11 [drop]     84 min: 2830 of 3629 judged, 1276 gold | were gold: 395 of 405 back in | count 9520, was 9040
+12-31 21:56:41 [drop]     84 min: 2838 of 3629 judged, 1279 gold | were gold: 395 of 405 back in | count 9523, was 9040
+12-31 21:57:11 [drop]     85 min: 2846 of 3629 judged, 1282 gold | were gold: 395 of 405 back in | count 9526, was 9040
+12-31 21:57:42 [drop]     85 min: 2854 of 3629 judged, 1285 gold | were gold: 395 of 405 back in | count 9529, was 9040
+12-31 21:58:12 [drop]     86 min: 2869 of 3629 judged, 1290 gold | were gold: 395 of 405 back in | count 9534, was 9040
+12-31 21:58:42 [drop]     86 min: 2877 of 3629 judged, 1294 gold | were gold: 395 of 405 back in | count 9538, was 9040
+12-31 21:59:12 [drop]     87 min: 2881 of 3629 judged, 1294 gold | were gold: 395 of 405 back in | count 9538, was 9040
+12-31 21:59:43 [drop]     87 min: 2897 of 3629 judged, 1302 gold | were gold: 395 of 405 back in | count 9546, was 9040
+12-31 22:00:13 [drop]     88 min: 2901 of 3629 judged, 1304 gold | were gold: 395 of 405 back in | count 9548, was 9040
+12-31 22:00:43 [drop]     88 min: 2913 of 3629 judged, 1307 gold | were gold: 395 of 405 back in | count 9551, was 9040
+12-31 22:01:13 [drop]     89 min: 2920 of 3629 judged, 1310 gold | were gold: 395 of 405 back in | count 9554, was 9040
+12-31 22:01:44 [drop]     89 min: 2931 of 3629 judged, 1313 gold | were gold: 395 of 405 back in | count 9557, was 9040
+12-31 22:02:14 [drop]     90 min: 2947 of 3629 judged, 1318 gold | were gold: 395 of 405 back in | count 9562, was 9040
+12-31 22:02:44 [drop]     90 min: 2964 of 3629 judged, 1322 gold | were gold: 395 of 405 back in | count 9566, was 9040
+12-31 22:03:14 [drop]     91 min: 2971 of 3629 judged, 1322 gold | were gold: 395 of 405 back in | count 9566, was 9040
+12-31 22:03:45 [drop]     91 min: 2977 of 3629 judged, 1322 gold | were gold: 395 of 405 back in | count 9566, was 9040
+12-31 22:04:15 [drop]     92 min: 2977 of 3629 judged, 1322 gold | were gold: 395 of 405 back in | count 9566, was 9040
+12-31 22:04:45 [drop]     92 min: 2986 of 3629 judged, 1323 gold | were gold: 395 of 405 back in | count 9567, was 9040
+12-31 22:05:15 [drop]     93 min: 3002 of 3629 judged, 1326 gold | were gold: 395 of 405 back in | count 9570, was 9040
+12-31 22:05:46 [drop]     93 min: 3006 of 3629 judged, 1327 gold | were gold: 395 of 405 back in | count 9571, was 9040
+12-31 22:06:16 [drop]     94 min: 3010 of 3629 judged, 1329 gold | were gold: 395 of 405 back in | count 9573, was 9040
+12-31 22:06:46 [drop]     94 min: 3022 of 3629 judged, 1333 gold | were gold: 395 of 405 back in | count 9577, was 9040
+12-31 22:07:17 [drop]     95 min: 3026 of 3629 judged, 1335 gold | were gold: 395 of 405 back in | count 9579, was 9040
+12-31 22:07:47 [drop]     95 min: 3030 of 3629 judged, 1335 gold | were gold: 395 of 405 back in | count 9579, was 9040
+12-31 22:08:17 [drop]     96 min: 3037 of 3629 judged, 1335 gold | were gold: 395 of 405 back in | count 9579, was 9040
+12-31 22:08:47 [drop]     97 min: 3041 of 3629 judged, 1335 gold | were gold: 395 of 405 back in | count 9579, was 9040
+12-31 22:09:17 [drop]     97 min: 3053 of 3629 judged, 1339 gold | were gold: 395 of 405 back in | count 9583, was 9040
+12-31 22:09:48 [drop]     98 min: 3056 of 3629 judged, 1339 gold | were gold: 395 of 405 back in | count 9583, was 9040
+12-31 22:10:18 [drop]     98 min: 3067 of 3629 judged, 1339 gold | were gold: 395 of 405 back in | count 9583, was 9040
+12-31 22:10:48 [drop]     99 min: 3071 of 3629 judged, 1339 gold | were gold: 395 of 405 back in | count 9583, was 9040
+12-31 22:11:18 [drop]     99 min: 3074 of 3629 judged, 1339 gold | were gold: 395 of 405 back in | count 9583, was 9040
+12-31 22:11:48 [drop]    100 min: 3081 of 3629 judged, 1340 gold | were gold: 395 of 405 back in | count 9584, was 9040
+12-31 22:12:18 [drop]    100 min: 3084 of 3629 judged, 1340 gold | were gold: 395 of 405 back in | count 9584, was 9040
+12-31 22:12:49 [drop]    101 min: 3088 of 3629 judged, 1342 gold | were gold: 395 of 405 back in | count 9586, was 9040
+12-31 22:13:19 [drop]    101 min: 3088 of 3629 judged, 1342 gold | were gold: 395 of 405 back in | count 9586, was 9040
+12-31 22:13:49 [drop]    102 min: 3092 of 3629 judged, 1343 gold | were gold: 395 of 405 back in | count 9587, was 9040
+12-31 22:14:19 [drop]    102 min: 3092 of 3629 judged, 1343 gold | were gold: 395 of 405 back in | count 9587, was 9040
+12-31 22:14:49 [drop]    103 min: 3092 of 3629 judged, 1343 gold | were gold: 395 of 405 back in | count 9587, was 9040
+12-31 22:15:19 [drop]    103 min: 3092 of 3629 judged, 1343 gold | were gold: 395 of 405 back in | count 9587, was 9040
+12-31 22:15:50 [drop]    104 min: 3092 of 3629 judged, 1343 gold | were gold: 395 of 405 back in | count 9587, was 9040
+12-31 22:16:20 [drop]    104 min: 3092 of 3629 judged, 1343 gold | were gold: 395 of 405 back in | count 9587, was 9040
+12-31 22:16:50 [drop]    105 min: 3092 of 3629 judged, 1343 gold | were gold: 395 of 405 back in | count 9587, was 9040
+12-31 22:17:20 [drop]    105 min: 3092 of 3629 judged, 1343 gold | were gold: 395 of 405 back in | count 9587, was 9040
+12-31 22:17:50 [drop]    106 min: 3092 of 3629 judged, 1343 gold | were gold: 395 of 405 back in | count 9587, was 9040
+12-31 22:18:26 [drop]    true 64-bit gold: 9040 before, 9598 now
+12-31 22:18:27 conductor up (pid 36580). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json"}, lane 6, push every 60 min
+12-31 22:18:29 started the repair lane (pid 4040)
+12-31 22:43:13 farm plan exhausted and nothing booked for 10 min: finishing the supervisor so a fresh plan starts
+12-31 22:46:20 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json,judge/pool_wait64.json,judge/pool_blocked.json, shared cache on
 
 == farm supervisor (last 120 lines) ==
-  relaunched worker 15 on 276 rows of the shared plan (pid 13236)
-  relaunched worker 16 on 289 rows of the shared plan (pid 21356)
-  relaunched worker 17 on 59 rows of the shared plan (pid 27588)
-  relaunched worker 18 on 123 rows of the shared plan (pid 27720)
-  relaunched worker 19 on 224 rows of the shared plan (pid 21656)
-  merge +0 new / 475 updated / 91 machinery answers kept out | gold 9207 (trusted 9193) judged 21321 | last hour: 1781 rows booked, 1305 of them gold | 4033 rows left in the plan | 30 of 20 workers alive
-  relaunched worker 0 on 447 rows (pid 36184)
-  relaunched worker 1 on 426 rows (pid 39304)
-  relaunched worker 2 on 460 rows (pid 20428)
-  relaunched worker 3 on 501 rows (pid 10676)
-  relaunched worker 4 on 541 rows (pid 37148)
-  relaunched worker 5 on 491 rows (pid 30024)
-  relaunched worker 6 on 508 rows (pid 36160)
-  relaunched worker 7 on 533 rows (pid 33696)
-  merge +0 new / 261 updated / 91 machinery answers kept out | gold 9273 (trusted 9259) judged 21321 | last hour: 1759 rows booked, 1284 of them gold | 3783 rows left in the plan | 20 of 20 workers alive
-  relaunched worker 9 on 237 rows of the shared plan (pid 31904)
-  relaunched worker 10 on 177 rows of the shared plan (pid 23624)
-  relaunched worker 11 on 125 rows of the shared plan (pid 22144)
-  relaunched worker 13 on 99 rows of the shared plan (pid 27968)
-  merge +0 new / 280 updated / 91 machinery answers kept out | gold 9340 (trusted 9326) judged 21321 | last hour: 1798 rows booked, 1324 of them gold | 3507 rows left in the plan | 23 of 20 workers alive
-  relaunched worker 0 on 400 rows of the shared plan (pid 38352)
-  relaunched worker 1 on 400 rows of the shared plan (pid 39272)
-  relaunched worker 2 on 400 rows of the shared plan (pid 35420)
-  relaunched worker 3 on 400 rows of the shared plan (pid 39012)
-  relaunched worker 4 on 400 rows of the shared plan (pid 3572)
-  relaunched worker 5 on 400 rows of the shared plan (pid 34472)
-  relaunched worker 6 on 185 rows of the shared plan (pid 8068)
-  relaunched worker 7 on 198 rows of the shared plan (pid 36704)
-  relaunched worker 8 on 196 rows of the shared plan (pid 30084)
-  relaunched worker 12 on 192 rows of the shared plan (pid 24152)
-  relaunched worker 14 on 190 rows of the shared plan (pid 38084)
-  relaunched worker 15 on 188 rows of the shared plan (pid 25144)
-  relaunched worker 16 on 189 rows of the shared plan (pid 19996)
-  relaunched worker 17 on 182 rows of the shared plan (pid 9796)
-  relaunched worker 18 on 105 rows of the shared plan (pid 38120)
-  relaunched worker 19 on 93 rows of the shared plan (pid 8616)
-  merge +0 new / 803 updated / 91 machinery answers kept out | gold 9571 (trusted 9557) judged 21321 | last hour: 1937 rows booked, 1402 of them gold | 2727 rows left in the plan | 28 of 20 workers alive
-  relaunched worker 9 on 53 rows of the shared plan (pid 14824)
-  relaunched worker 10 on 77 rows of the shared plan (pid 31856)
-  relaunched worker 11 on 79 rows of the shared plan (pid 35764)
-  relaunched worker 13 on 47 rows of the shared plan (pid 28744)
-  merge +0 new / 245 updated / 90 machinery answers kept out | gold 9663 (trusted 9649) judged 21321 | last hour: 1994 rows booked, 1427 of them gold | 2503 rows left in the plan | 21 of 20 workers alive
-  relaunched worker 0 on 314 rows (pid 4204)
-  relaunched worker 1 on 300 rows (pid 32468)
-  relaunched worker 2 on 284 rows (pid 29760)
-  merge +0 new / 130 updated / 90 machinery answers kept out | gold 9713 (trusted 9699) judged 21321 | last hour: 2016 rows booked, 1448 of them gold | 2355 rows left in the plan | 20 of 20 workers alive
-  relaunched worker 4 on 293 rows (pid 37320)
-  relaunched worker 5 on 253 rows (pid 22524)
-  relaunched worker 7 on 325 rows (pid 11212)
-  relaunched worker 3 on 371 rows of the shared plan (pid 19952)
-  relaunched worker 8 on 184 rows of the shared plan (pid 5800)
-  relaunched worker 12 on 109 rows of the shared plan (pid 10192)
-  relaunched worker 14 on 61 rows of the shared plan (pid 13960)
-  relaunched worker 16 on 136 rows of the shared plan (pid 28496)
-  relaunched worker 17 on 21 rows of the shared plan (pid 37256)
-  worker 18 died (exit 1) - relaunching one row at a time
-  relaunched worker 18 on 20 rows of the shared plan (pid 10964)
-  relaunched worker 19 on 123 rows of the shared plan (pid 39900)
-  merge +0 new / 382 updated / 89 machinery answers kept out | gold 9858 (trusted 9844) judged 21321 | last hour: 1942 rows booked, 1348 of them gold | 1988 rows left in the plan | 26 of 20 workers alive
-  relaunched worker 6 on 284 rows (pid 22424)
-  relaunched worker 9 on 28 rows of the shared plan (pid 27868)
-  relaunched worker 10 on 105 rows of the shared plan (pid 4244)
-  relaunched worker 11 on 103 rows of the shared plan (pid 20444)
-  relaunched worker 15 on 203 rows of the shared plan (pid 2856)
-  merge +0 new / 279 updated / 87 machinery answers kept out | gold 9954 (trusted 9940) judged 21321 | last hour: 1986 rows booked, 1351 of them gold | 1707 rows left in the plan | 22 of 20 workers alive
-  relaunched worker 0 on 216 rows (pid 8292)
-  relaunched worker 1 on 209 rows (pid 25196)
-  relaunched worker 2 on 202 rows (pid 38864)
-  relaunched worker 4 on 189 rows (pid 38168)
-  relaunched worker 5 on 168 rows (pid 22256)
-  relaunched worker 7 on 197 rows (pid 37364)
-  relaunched worker 3 on 120 rows of the shared plan (pid 36532)
-  relaunched worker 8 on 24 rows of the shared plan (pid 9852)
-  relaunched worker 12 on 33 rows of the shared plan (pid 34276)
-  relaunched worker 14 on 96 rows of the shared plan (pid 23684)
-  relaunched worker 16 on 73 rows of the shared plan (pid 34408)
-  relaunched worker 17 on 87 rows of the shared plan (pid 34248)
-  relaunched worker 18 on 87 rows of the shared plan (pid 36560)
-  relaunched worker 19 on 74 rows of the shared plan (pid 12916)
-  merge +0 new / 447 updated / 87 machinery answers kept out | gold 10110 (trusted 10096) judged 21321 | last hour: 1830 rows booked, 1192 of them gold | 1287 rows left in the plan | 26 of 20 workers alive
-  relaunched worker 6 on 173 rows (pid 36056)
-  relaunched worker 9 on 67 rows of the shared plan (pid 36160)
-  relaunched worker 10 on 79 rows of the shared plan (pid 8712)
-  relaunched worker 11 on 50 rows of the shared plan (pid 20948)
-  merge +0 new / 271 updated / 87 machinery answers kept out | gold 10207 (trusted 10193) judged 21321 | last hour: 1783 rows booked, 1164 of them gold | 1035 rows left in the plan | 21 of 20 workers alive
-  relaunched worker 0 on 140 rows (pid 35432)
-  relaunched worker 1 on 125 rows (pid 21368)
-  relaunched worker 2 on 134 rows (pid 35476)
-  relaunched worker 4 on 105 rows (pid 28556)
-  relaunched worker 5 on 116 rows (pid 37628)
-  relaunched worker 7 on 89 rows (pid 35316)
-  relaunched worker 3 on 39 rows of the shared plan (pid 23796)
-  relaunched worker 8 on 56 rows of the shared plan (pid 18828)
-  relaunched worker 12 on 39 rows of the shared plan (pid 39080)
-  relaunched worker 13 on 35 rows of the shared plan (pid 36120)
-  relaunched worker 14 on 20 rows of the shared plan (pid 39332)
-  relaunched worker 15 on 49 rows of the shared plan (pid 15008)
-  relaunched worker 16 on 34 rows of the shared plan (pid 23876)
-  relaunched worker 18 on 18 rows of the shared plan (pid 21468)
-  merge +0 new / 546 updated / 85 machinery answers kept out | gold 10400 (trusted 10386) judged 21321 | last hour: 1822 rows booked, 1181 of them gold | 499 rows left in the plan | 26 of 20 workers alive
-  relaunched worker 6 on 33 rows (pid 20680)
-  relaunched worker 0 on 34 rows of the shared plan (pid 37336)
-  relaunched worker 9 on 39 rows of the shared plan (pid 36200)
-  relaunched worker 10 on 12 rows of the shared plan (pid 33788)
-  relaunched worker 11 on 35 rows of the shared plan (pid 35448)
-  relaunched worker 17 on 2 rows of the shared plan (pid 21668)
-  merge +0 new / 267 updated / 87 machinery answers kept out | gold 10502 (trusted 10488) judged 21321 | last hour: 1656 rows booked, 1048 of them gold | 278 rows left in the plan | 20 of 20 workers alive
-  relaunched worker 1 on 33 rows (pid 20280)
-  relaunched worker 2 on 54 rows (pid 30464)
-  relaunched worker 0 on 49 rows of the shared plan (pid 22144)
-  relaunched worker 1 on 25 rows of the shared plan (pid 38972)
-  relaunched worker 3 on 25 rows of the shared plan (pid 34276)
-  relaunched worker 12 on 9 rows of the shared plan (pid 21788)
-  merge +0 new / 242 updated / 84 machinery answers kept out | gold 10585 (trusted 10571) judged 21321 | last hour: 1096 rows booked, 612 of them gold | 56 rows left in the plan | 13 of 20 workers alive
-  relaunched worker 2 on 18 rows (pid 30288)
-  relaunched worker 4 on 21 rows (pid 26836)
-  relaunched worker 6 on 5 rows (pid 10812)
-  merge +0 new / 69 updated / 84 machinery answers kept out | gold 10600 (trusted 10586) judged 21321 | last hour: 316 rows booked, 110 of them gold | 10 rows left in the plan | 6 of 20 workers alive
-  relaunched worker 2 on 6 rows (pid 10960)
-  merge +0 new / 23 updated / 84 machinery answers kept out | gold 10614 (trusted 10600) judged 21321 | last hour: 72 rows booked, 33 of them gold | 0 rows left in the plan | 1 of 20 workers alive
+  true 64-bit only: 328 of 343 rows may be judged, 15 still hold 32-bit addresses (notes/true64.tsv)
+  pool judge/pool_wait64.json: empty
+  true 64-bit only: 2168 of 2280 rows may be judged, 112 still hold 32-bit addresses (notes/true64.tsv)
+  pool judge/pool_blocked.json: empty
+  9020 rows still carry an old stamp but nothing changed since they were asked: not asked again
+  plan finished, new plan: 31 rows
+  merge +0 new / 2 updated / 84 machinery answers kept out | gold 10644 (trusted 10630) judged 21321 | last hour: 57 rows booked, 52 of them gold | 15 rows left in the plan | 0 of 20 workers alive
+  calls: 8638 calling units hold a verdict older than their code; 2028 can pass now and go first, 6610 wait on a callee that is not gold yet
+  true 64-bit only: 2472 of 8638 rows may be judged, 6166 still hold 32-bit addresses (notes/true64.tsv)
+  pool calls worker 0: 618 rows
+  pool calls worker 1: 618 rows
+  pool calls worker 2: 618 rows
+  pool calls worker 3: 618 rows
+  stale: 385 rows had a callee proven to move, 5477 gold, 8882 other to re-ask (callee stamp on)
+  true 64-bit only: 7127 of 14744 rows may be judged, 7617 still hold 32-bit addresses (notes/true64.tsv)
+  pool stale worker 4: 1164 rows
+  pool stale worker 5: 1164 rows
+  pool stale worker 6: 1164 rows
+  pool stale worker 7: 1163 rows
+  true 64-bit only: 438 of 649 rows may be judged, 211 still hold 32-bit addresses (notes/true64.tsv)
+  pool pool_boot_unjudged256 worker 8: 4 rows
+  pool pool_boot_unjudged256 worker 9: 3 rows
+  pool pool_boot_unjudged256 worker 10: 3 rows
+  pool pool_boot_unjudged256 worker 11: 3 rows
+  true 64-bit only: 328 of 343 rows may be judged, 15 still hold 32-bit addresses (notes/true64.tsv)
+  pool pool_wait64 worker 12: 1 rows
+  pool pool_wait64 worker 13: 0 rows
+  pool pool_wait64 worker 14: 0 rows
+  pool pool_wait64 worker 15: 0 rows
+  true 64-bit only: 2106 of 2280 rows may be judged, 174 still hold 32-bit addresses (notes/true64.tsv)
+  pool pool_blocked worker 16: 1 rows
+  pool pool_blocked worker 17: 0 rows
+  pool pool_blocked worker 18: 0 rows
+  pool pool_blocked worker 19: 0 rows
+  reservoir holds 7142 rows
+drain230: pool 7142 rows across 20 workers
+   worker 0: 618 rows -> pool_w0.json
+   worker 1: 618 rows -> pool_w1.json
+   worker 2: 618 rows -> pool_w2.json
+   worker 3: 618 rows -> pool_w3.json
+   worker 4: 1164 rows -> pool_w4.json
+   worker 5: 1164 rows -> pool_w5.json
+   worker 6: 1164 rows -> pool_w6.json
+   worker 7: 1163 rows -> pool_w7.json
+   worker 8: 4 rows -> pool_w8.json
+   worker 9: 3 rows -> pool_w9.json
+   worker 10: 3 rows -> pool_w10.json
+   worker 11: 3 rows -> pool_w11.json
+   worker 12: 1 rows -> pool_w12.json
+   worker 13: 0 rows -> pool_w13.json
+   worker 14: 0 rows -> pool_w14.json
+   worker 15: 0 rows -> pool_w15.json
+   worker 16: 1 rows -> pool_w16.json
+   worker 17: 0 rows -> pool_w17.json
+   worker 18: 0 rows -> pool_w18.json
+   worker 19: 0 rows -> pool_w19.json
+drain230: finish asked - every worker booked its chunk and left; supervisor ends
+  calls: 8625 calling units hold a verdict older than their code; 2031 can pass now and go first, 6594 wait on a callee that is not gold yet
+  true 64-bit only: 2459 of 8625 rows may be judged, 6166 still hold 32-bit addresses (notes/true64.tsv)
+  pool calls worker 0: 615 rows
+  pool calls worker 1: 615 rows
+  pool calls worker 2: 615 rows
+  pool calls worker 3: 614 rows
+  stale: 385 rows had a callee proven to move, 5490 gold, 8866 other to re-ask (callee stamp on)
+  true 64-bit only: 7124 of 14741 rows may be judged, 7617 still hold 32-bit addresses (notes/true64.tsv)
+  pool stale worker 4: 1167 rows
+  pool stale worker 5: 1166 rows
+  pool stale worker 6: 1166 rows
+  pool stale worker 7: 1166 rows
+  true 64-bit only: 438 of 649 rows may be judged, 211 still hold 32-bit addresses (notes/true64.tsv)
+  pool pool_boot_unjudged256 worker 8: 4 rows
+  pool pool_boot_unjudged256 worker 9: 3 rows
+  pool pool_boot_unjudged256 worker 10: 3 rows
+  pool pool_boot_unjudged256 worker 11: 3 rows
+  true 64-bit only: 328 of 343 rows may be judged, 15 still hold 32-bit addresses (notes/true64.tsv)
+  pool pool_wait64 worker 12: 1 rows
+  pool pool_wait64 worker 13: 0 rows
+  pool pool_wait64 worker 14: 0 rows
+  pool pool_wait64 worker 15: 0 rows
+  true 64-bit only: 2106 of 2280 rows may be judged, 174 still hold 32-bit addresses (notes/true64.tsv)
+  pool pool_blocked worker 16: 1 rows
+  pool pool_blocked worker 17: 0 rows
+  pool pool_blocked worker 18: 0 rows
+  pool pool_blocked worker 19: 0 rows
+  reservoir holds 7139 rows
+drain230: pool 7139 rows across 20 workers
+   worker 0: 615 rows -> pool_w0.json
+   worker 1: 615 rows -> pool_w1.json
+   worker 2: 615 rows -> pool_w2.json
+   worker 3: 614 rows -> pool_w3.json
+   worker 4: 1167 rows -> pool_w4.json
+   worker 5: 1166 rows -> pool_w5.json
+   worker 6: 1166 rows -> pool_w6.json
+   worker 7: 1166 rows -> pool_w7.json
+   worker 8: 4 rows -> pool_w8.json
+   worker 9: 3 rows -> pool_w9.json
+   worker 10: 3 rows -> pool_w10.json
+   worker 11: 3 rows -> pool_w11.json
+   worker 12: 1 rows -> pool_w12.json
+   worker 13: 0 rows -> pool_w13.json
+   worker 14: 0 rows -> pool_w14.json
+   worker 15: 0 rows -> pool_w15.json
+   worker 16: 1 rows -> pool_w16.json
+   worker 17: 0 rows -> pool_w17.json
+   worker 18: 0 rows -> pool_w18.json
+   worker 19: 0 rows -> pool_w19.json
+  relaunched worker 8 on 400 rows of the shared plan (pid 31636)
+  relaunched worker 9 on 400 rows of the shared plan (pid 37600)
+  relaunched worker 10 on 177 rows of the shared plan (pid 40212)
+  relaunched worker 11 on 400 rows of the shared plan (pid 35664)
+  relaunched worker 12 on 178 rows of the shared plan (pid 24652)
+  relaunched worker 13 on 175 rows of the shared plan (pid 27584)
+  relaunched worker 14 on 400 rows of the shared plan (pid 10192)
+  relaunched worker 15 on 171 rows of the shared plan (pid 4304)
+  relaunched worker 16 on 292 rows of the shared plan (pid 39416)
+  relaunched worker 17 on 287 rows of the shared plan (pid 18960)
+  relaunched worker 18 on 286 rows of the shared plan (pid 11224)
+  relaunched worker 19 on 284 rows of the shared plan (pid 40792)
+  merge +0 new / 392 updated / 72 machinery answers kept out | gold 11025 (trusted 11014) judged 21373 | last hour: 443 rows booked, 217 of them gold | 6724 rows left in the plan | 25 of 20 workers alive
+  merge +0 new / 131 updated / 72 machinery answers kept out | gold 11027 (trusted 11016) judged 21373 | last hour: 554 rows booked, 274 of them gold | 6613 rows left in the plan | 20 of 20 workers alive
 
 == repair lane (last 80 lines) ==
-16:56:34 GOLD 101e2880 (fault -> gold, glimmer, attempt 2) installed
-16:57:51 GOLD 10312827 (fault -> gold, glimmer, attempt 2) installed
-16:59:49 GOLD 100b02f0 (memory -> gold, glimmer, attempt 1) installed
-17:01:11 GOLD 100e75b0 (eax -> gold, nano, attempt 1) installed
-17:03:44 GOLD 1014e070 (memory -> gold, nano, attempt 1) installed
-17:05:57 GOLD 10161fd0 (eax -> gold, nano, attempt 1) installed
-17:07:07 GOLD 101fbd00 (eax -> gold, nano, attempt 3) installed
-17:07:17 GOLD 10081a30 (fault -> gold, glimmer, attempt 1) installed
-17:09:58 GOLD 100e71d0 (eax -> gold, glimmer, attempt 2) installed
-17:10:49 GOLD 10226e30 (memory -> gold, nano, attempt 2) installed
-17:11:32 GOLD 101e3510 (eax -> gold, nano, attempt 3) installed
-17:12:39 GOLD 10100120 (eax -> gold, nano, attempt 1) installed
-17:14:01 GOLD 102d310b (memory -> gold, glimmer, attempt 2) installed
-17:15:07 GOLD 10140750 (eax -> gold, nano, attempt 1) installed
-17:17:26 GOLD 102f5e83 (fault -> gold, nano, attempt 1) installed
-17:18:01 GOLD 1024b7e0 (eax -> gold, nano, attempt 3) installed
-17:19:51 GOLD 1011e4b0 (memory -> gold, nano, attempt 1) installed
-17:21:15 GOLD 102d6759 (memory -> gold, nano, attempt 2) installed
-17:21:42 GOLD 102237e0 (eax -> gold, nano, attempt 1) installed
-17:22:49 GOLD 10161200 (fault -> gold, glimmer, attempt 1) installed
-17:23:20 GOLD 102a3800 (fault -> gold, glimmer, attempt 1) installed
-17:25:45 GOLD 10278450 (fault -> gold, nano, attempt 4) installed
-17:25:51 GOLD 101c8c50 (fault -> gold, glimmer, attempt 1) installed
-17:26:49 GOLD 1005ed30 (memory -> gold, nano, attempt 1) installed
-17:27:01 GOLD 100a78d0 (memory -> gold, glimmer, attempt 1) installed
-17:29:53 basalt2: trying 4 at once. tok/s so far: 2: 243
-17:31:05 GOLD 10041f40 (call args -> gold, nano, attempt 2) installed
-17:34:25 basalt2: trying 8 at once. tok/s so far: 2: 243, 4: 230
-17:34:57 GOLD 10093e30 (fault -> gold, glimmer, attempt 2) installed
-17:35:39 GOLD 1014de70 (eax -> gold, nano, attempt 1) installed
-17:37:25 GOLD 1027d9a0 (memory -> gold, nano, attempt 1) installed
-17:40:40 GOLD 10231e90 (fault -> gold, glimmer, attempt 4) installed
-17:43:07 basalt2: trying 16 at once. tok/s so far: 2: 243, 4: 230, 8: 213
-17:46:18 GOLD 10221d60 (call args -> gold, nano, attempt 2) installed
-17:48:31 GOLD 101f99a0 (memory -> gold, nano, attempt 1) installed
-17:50:03 GOLD 10233500 (memory -> gold, glimmer, attempt 1) installed
-17:52:06 GOLD 10225650 (fault -> gold, nano, attempt 3) installed
-17:52:58 GOLD 1018e170 (memory -> gold, nano, attempt 3) installed
 17:55:08 GOLD 1020e820 (memory -> gold, glimmer, attempt 1) installed
 17:58:10 GOLD 101f99a0 (memory -> gold, nano, attempt 2) installed
 17:58:44 basalt2: runs 2 at once. tok/s measured: 2: 243, 4: 230, 8: 213, 16: 216
@@ -353,3 +315,41 @@
 19:32:56 GOLD 102d64c1 (fault -> gold, nano, attempt 2) installed
 19:33:02 GOLD 102d6b8b (fault -> gold, nano, attempt 2) installed
 19:33:05 GOLD 102d9278 (fault -> gold, nano, attempt 2) installed
+19:51:13 GOLD 1018feb0 (fault -> gold, nano, attempt 1) installed
+20:05:34 finish asked: requests and trials in flight complete, nothing new starts
+20:05:55 repair lane: finished
+22:18:29 repair lane: 2 server(s), 6 CPU trial judge(s), key set
+22:18:29 basalt1 starts with 16 request(s) at once, moves between 2 and 16 to what is fastest
+22:18:29 basalt2 starts with 2 request(s) at once, moves between 2 and 16 to what is fastest
+22:18:29 basalt1 is up at http://127.0.0.1:8092, model nano
+22:18:29 basalt2 is up at http://127.0.0.1:8091, model glimmer
+22:25:03 basalt2: trying 4 at once. tok/s so far: 2: 160
+22:32:12 basalt1: runs 16 at once. tok/s measured: 16: 240
+22:33:24 GOLD 10002f00 (eax -> gold, glimmer, attempt 1) installed
+22:33:39 GOLD 100c51c0 (eax -> gold, nano, attempt 2) installed
+22:33:49 GOLD 10062ed0 (eax -> gold, nano, attempt 1) installed
+22:34:07 GOLD 10101d00 (eax -> gold, nano, attempt 1) installed
+22:34:57 basalt2: runs 2 at once, the CPU judges fell behind at 4. tok/s measured: 2: 160
+22:35:04 GOLD 1024a740 (memory -> gold, nano, attempt 1) installed
+22:35:25 GOLD 10274760 (st0 -> gold, nano, attempt 1) installed
+22:35:34 GOLD 1027d9a0 (memory -> gold, nano, attempt 2) installed
+22:35:49 GOLD 10291620 (memory -> gold, nano, attempt 2) installed
+22:35:49 GOLD 102916d0 (memory -> gold, glimmer, attempt 2) installed
+22:35:59 GOLD 1031471e (eax -> gold, nano, attempt 1) installed
+22:37:05 GOLD 10226e30 (memory -> gold, nano, attempt 3) installed
+22:40:11 GOLD 1011db40 (eax -> gold, nano, attempt 3) installed
+22:40:47 GOLD 1024a1b0 (memory -> gold, nano, attempt 1) installed
+22:43:00 GOLD 102f349f (memory -> gold, nano, attempt 2) installed
+22:43:12 GOLD 100c3110 (memory -> gold, nano, attempt 2) installed
+22:45:24 GOLD 10234ab0 (call count -> gold, nano, attempt 2) installed
+22:46:37 GOLD 103147f1 (eax -> gold, glimmer, attempt 3) installed
+22:47:04 GOLD 10277a70 (fault -> gold, nano, attempt 2) installed
+22:54:15 GOLD 10162ea0 (memory -> gold, nano, attempt 3) installed
+22:58:05 GOLD 100dfb60 (eax -> gold, glimmer, attempt 3) installed
+23:00:44 GOLD 1026e160 (memory -> gold, glimmer, attempt 2) installed
+23:01:00 GOLD 10008770 (eax -> gold, nano, attempt 3) installed
+23:01:33 GOLD 10073b80 (eax -> gold, nano, attempt 3) installed
+23:01:48 GOLD 10231e90 (fault -> gold, nano, attempt 5) installed
+23:03:43 GOLD 100fca60 (memory -> gold, nano, attempt 2) installed
+23:11:35 GOLD 10161fb0 (esp -> gold, nano, attempt 1) installed
+23:14:03 GOLD 100fbb80 (memory -> gold, glimmer, attempt 3) installed

@@ -51,7 +51,7 @@ void free_heap_term_1031b673(void *self, uintptr_t in_edx, uintptr_t *out_eax, u
                 eax = ((struct o_1031b673_v3 *)esi)->f_10;
                 *out_eax = eax;
                 *out_edx = edx;
-                t14 = XI_CALL_AT(0, (uintptr_t)g_1032922c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)ecx, (uintptr_t)eax, (uintptr_t)0u, (uintptr_t)0x8000u);
+                t14 = XI_CALL_AT(0, (uintptr_t)g_1032922c, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0u, (uintptr_t)0x8000u);
                 t15 = (*out_ecx);
                 t16 = (*out_edx);
                 eax = t14;
@@ -86,16 +86,16 @@ void free_heap_term_1031b673(void *self, uintptr_t in_edx, uintptr_t *out_eax, u
         L_1031b69f:;
             *out_eax = eax;
             *out_edx = edx;
-            t1 = XI_CALL_AT(-8, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)ecx, (uintptr_t)((struct o_10100fa0_v33 *)esi)->f_0, (uintptr_t)0x100000u, (uintptr_t)0x4000u);
+            t1 = XI_CALL_AT(-8, (uintptr_t)edi, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((struct o_10100fa0_v33 *)esi)->f_0, (uintptr_t)0x100000u, (uintptr_t)0x4000u);
             t2 = (*out_ecx);
             t3 = (*out_edx);
             *out_edx = t3;
-            t4 = XI_CALL_AT(-8, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t2, (uintptr_t)((struct o_10100fa0_v33 *)esi)->f_0, (uintptr_t)0u, (uintptr_t)0x8000u);
+            t4 = XI_CALL_AT(-8, (uintptr_t)edi, 0x10u, (uintptr_t)t2, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((struct o_10100fa0_v33 *)esi)->f_0, (uintptr_t)0u, (uintptr_t)0x8000u);
             t5 = (*out_ecx);
             t6 = (*out_edx);
             t7 = ((struct o_10100fa0_v33 *)esi)->f_4;
             *out_edx = t6;
-            t8 = XI_CALL_AT(-8, (uintptr_t)ebp, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t5, (uintptr_t)g_109f8404, (uintptr_t)0u, (uintptr_t)t7);
+            t8 = XI_CALL_AT(-8, (uintptr_t)ebp, 0x10u, (uintptr_t)t5, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)g_109f8404, (uintptr_t)0u, (uintptr_t)t7);
             t9 = (*out_ecx);
             t10 = (*out_edx);
             if (((int32_t)(ebx + 1u)) < ((int32_t)g_109f83f8))
@@ -113,14 +113,14 @@ void free_heap_term_1031b673(void *self, uintptr_t in_edx, uintptr_t *out_eax, u
         }
         *out_eax = eax;
         *out_edx = edx;
-        t11 = XI_CALL_AT(-16, (uintptr_t)ebp, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)ecx, (uintptr_t)g_109f8404, (uintptr_t)0u, (uintptr_t)g_109f83fc);
+        t11 = XI_CALL_AT(-16, (uintptr_t)ebp, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)g_109f8404, (uintptr_t)0u, (uintptr_t)g_109f83fc);
         t12 = (*out_ecx);
         t13 = (*out_edx);
         eax = t11;
         ecx = t12;
         edx = t13;
     }
-    XI_CALL_AT(-16, (uintptr_t)g_10329178, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)g_109f8404);
+    XI_CALL_AT(-16, (uintptr_t)g_10329178, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)g_109f8404);
     return;
 }
 
