@@ -46,3 +46,11 @@ that form is rejected by `pnx_true64.adds_box` as `address_as_number`, while cha
 header or shim is outside the body-rule limits. The zero-argument rule is the only currently viable
 body-rule subset; the parameterized arity/marshalling shapes need a converter repair, not repeated
 judge attempts.
+
+## Current judged trial (2027-01-01)
+
+`mine/tail_seam_direct.py` was tried on the current 121-unit `esp.calls` group at 05:00:11. It
+changed **0** units, tested **0**, and made **0 gold**; no unit was installed. The rule remains
+narrow: it only handles a single direct call corresponding to a zero-argument generated tail seam.
+The current six-case refresh is `build/rules/cases_esp_current.txt`; its review is recorded below
+after the read-only case analysis.

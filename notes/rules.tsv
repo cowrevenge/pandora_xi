@@ -857,3 +857,9 @@ at	rule	group	units	changed	tested	gold
 2027-01-01T04:55:29	fault_ours_only_calls_55bbaa	fault.ours-only.calls	150	0	0	0
 2027-01-01T04:55:29	fault_ours_only_calls_774c05	fault.ours-only.calls	150	0	0	0
 2027-01-01T04:55:29	fault_ours_only_calls_f1932d	fault.ours-only.calls	150	0	0	0
+2027-01-01T04:57:22	call_count_calls_d02977	call-count.calls	35	3	1	0
+2027-01-01T04:57:22	call_count_calls_302d8a	call-count.calls	35	0	0	0
+2027-01-01T04:57:23	call_count_calls_ec8d8a	call-count.calls	35	1	0	0
+2027-01-01T04:57:24	call_count_calls_2be4c6	call-count.calls	35	22	0	0
+2027-01-01T04:58:02	call_count_calls_b800fb	call-count.calls	35	3	1	0
+2027-01-01T05:00:11	hand_tail_seam_direct_8358d9	esp.calls	121	0	0	0
