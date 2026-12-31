@@ -24,11 +24,13 @@ uintptr_t CMoTask_Release(struct o_10074ab0_0 *self, uintptr_t *out_eax)
         struct o_10001cc0_1 *vtable = self->f_0;
         uint32_t target = vtable->f_18;
         *out_eax = (uintptr_t)vtable;
-        *out_eax = XI_CALL_AT(0, (uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+        XI_CALL_AT(0, (uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+        *out_eax = (uint32_t)(*out_eax);
         return (*out_eax);
     }
     *out_eax = ((uint32_t)(*out_eax) & 0xFFFFFF00u) | (flag & 0xFFu);
-    *out_eax = CMoTask_DetachAndRecycle(-8, (uintptr_t)self, 1u, (*out_eax), 0u, 0u, out_eax, &pnx_callee_edx);
+    CMoTask_DetachAndRecycle(-8, (uintptr_t)self, 1u, (*out_eax), 0u, 0u, out_eax, &pnx_callee_edx);
+    *out_eax = (uint32_t)(*out_eax);
     return (*out_eax);
     return 0u;
 }

@@ -10192,7 +10192,7 @@ entry	state	tier	needs	file
 10268ed0	true64	gold	-	free/CDeferredCommand_Cancel_10268ed0.c
 10268f00	true64	gold	-	free/CDeferredCommand_Confidence_10268f00.c
 10268f10	true64	gold	-	free/CDeferredCommand_GetHResult_10268f10.c
-102690c0	true64	fail	-	free/CCmdQueue_ctor_102690c0.c
+102690c0	true64	gold	-	free/CCmdQueue_ctor_102690c0.c
 10269150	true64	fail	-	free/CCmdQueue_dtor_10269150.c
 10269250	true64	fail	-	free/CCmdQueue_New_10269250.c
 10269320	true64	fail	-	free/CCmdQueue_Insert_10269320.c

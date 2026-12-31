@@ -1,6 +1,6 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2027-01-01T06:07:01. Do not edit.
+Written by tools/pnx_rules.py at 2027-01-01T06:12:34. Do not edit.
 
 | | units |
 | :-- | --: |
@@ -14,7 +14,7 @@ Written by tools/pnx_rules.py at 2027-01-01T06:07:01. Do not edit.
 | fault.ours-only.calls | 387 | 12 | 0 |
 | call-args.calls | 329 | 11 | 0 |
 | no-clean-state.calls | 156 | 0 | 0 |
-| memory.calls | 117 | 1 | 14 |
+| memory.calls | 117 | 3 | 14 |
 | esp.calls | 88 | 2 | 61 |
 | eax.ours-is-0.calls | 66 | 2 | 0 |
 | eax.other-value.calls | 59 | 1 | 51 |

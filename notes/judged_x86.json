@@ -121758,14 +121758,16 @@
   "why": ""
  },
  "102690c0": {
-  "tier": "fail",
-  "why": "memory",
-  "blocks": "0/41",
-  "clean": 0,
+  "blocks": "41/41",
+  "by": "pnx_ai",
+  "cfp": "201851402d4c81bb",
+  "clean": 100,
+  "fp": "797467bf4973b624",
   "src": "native-x86",
-  "fp": "c0bb14e433e901d8",
-  "cfp": "e142ecf1cd7788e6",
-  "ts": "2027-01-01T00:55:46+0900"
+  "tier": "gold",
+  "ts": "2027-01-01T06:04:12+0900",
+  "verified": true,
+  "why": ""
  },
  "10269320": {
   "tier": "fail",

@@ -1619,6 +1619,18 @@
   "ts": "2026-12-31T14:04:50",
   "was": "memory"
  },
+ "10074ab0": {
+  "attempt": 1,
+  "file": "src/native/free/CMoTask_Release_10074ab0.c",
+  "hsha": "4d7cdaddb5d568a21ba18970e06770dd0f1e05e8",
+  "inc": {
+   "CMoTask_DetachAndRecycle_10074ad0.h": "db55f0a43a70045901e966581e52a18ec4b4eb22"
+  },
+  "model": "rule:eax_other_value_calls_b015b3",
+  "sha": "bd398c0337bd4085f82dbeb299f465a5204dc47a",
+  "ts": "2027-01-01T06:15:30",
+  "was": "eax"
+ },
  "10074ca0": {
   "attempt": 1,
   "file": "src/native/free/CMoTaskMng_virtual_call_small_10074ca0.c",
