@@ -33,7 +33,7 @@ uint32_t CCmdQueue_SetTimeAdvise(struct o_10269570_0 *self, uintptr_t in_edx, ui
     {
         t1 = self->f_50;
         *out_edx = in_edx;
-        XI_CALL_AT(0, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)t1);
+        XI_CALL_AT(0, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
         t2 = (*out_edx);
         if (((int32_t)self->f_28) <= 0)
         {
@@ -114,15 +114,15 @@ uint32_t CCmdQueue_SetTimeAdvise(struct o_10269570_0 *self, uintptr_t in_edx, ui
                 t8 = self->f_60;
                 *out_edx = (uintptr_t)(*t8);
                 t9 = *t8;
-                XI_CALL_AT(-12, (uintptr_t)t9->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)t8, (uintptr_t)ecx);
+                XI_CALL_AT(-12, (uintptr_t)t9->f_18, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t8, (uintptr_t)ecx);
                 t10 = (*out_ecx);
                 t11 = (*out_edx);
                 t12 = self->f_50;
-                XI_CALL_AT(-12, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t10, (uintptr_t)t12);
+                XI_CALL_AT(-12, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)t10, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t12);
             }
             t13 = self->f_50;
             t14 = (uintptr_t)self->f_60;
-            XI_CALL_AT(-12, (uintptr_t)(*self->f_60)->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 8u, (uintptr_t)t13, (uintptr_t)t14, (uintptr_t)edi, (uintptr_t)ebx, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)t13, (uintptr_t)(&self->f_54));
+            XI_CALL_AT(-12, (uintptr_t)(*self->f_60)->f_10, 0x10u, (uintptr_t)t13, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)t14, (uintptr_t)edi, (uintptr_t)ebx, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)t13, (uintptr_t)(&self->f_54));
             self->f_58 = edi;
             self->f_5c = ebx;
         }

@@ -20,7 +20,7 @@ uintptr_t CMediaType_ResetFormatBuffer(struct o_10025860_0 *self, uint32_t in_ea
         t1 = self->f_44;
         *out_eax = t1;
         *out_edx = in_edx;
-        t2 = XI_CALL_AT(0, (uintptr_t)g_103294a8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)t1);
+        t2 = XI_CALL_AT(0, (uintptr_t)g_103294a8, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
         t3 = (uint32_t)(*out_edx);
         eax = t2;
         edx = t3;

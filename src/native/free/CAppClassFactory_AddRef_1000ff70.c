@@ -48,7 +48,7 @@ uintptr_t CAppClassFactory_AddRef(void *self, struct o_1000ff70_1 *arg1, uint32_
         ebp = t4;
         *out_eax = (uint32_t)eax;
         *out_edx = edx;
-        t8 = XI_CALL_AT(-16, (uintptr_t)ebp, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&g_10456704));
+        t8 = XI_CALL_AT(-16, (uintptr_t)ebp, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&g_10456704));
         t9 = (*out_ecx);
         t10 = (uint32_t)(*out_edx);
         eax = t8;

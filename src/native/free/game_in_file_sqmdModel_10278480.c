@@ -18,8 +18,8 @@ void game_in_file_sqmdModel(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *o
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b27fc), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b27fc));
-    *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103b3acc), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b3acc));
+    *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b27fc), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27fc), (uintptr_t)(&g_103b27fc), 463u);
+    *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103b3acc), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b3acc));
     return;
 }
 

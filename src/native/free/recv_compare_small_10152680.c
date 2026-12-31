@@ -31,7 +31,7 @@ uintptr_t recv_compare_small(uintptr_t self, uint32_t arg1, uint32_t in_edx, uin
             ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffff0000u) | ((struct o_1012aa50_1 *)self)->f_1c));
             *out_eax = (uint32_t)eax;
             *out_edx = in_edx;
-            t1 = XI_CALL_AT(0, (uintptr_t)((uint32_t)eax), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)ecx);
+            t1 = XI_CALL_AT(0, (uintptr_t)((uint32_t)eax), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx, (uintptr_t)ecx);
             t2 = (uint32_t)(*out_edx);
             eax = t1;
             edx = t2;

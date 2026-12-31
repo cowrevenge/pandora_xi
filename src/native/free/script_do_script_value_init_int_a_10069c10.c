@@ -24,7 +24,7 @@ uint32_t script_do_script_value_init_int_a(struct o_10069bb0_0 *self, uint32_t a
     l_c = (uint32_t)((uint8_t)arg1);
     *out_eax = (uint8_t)arg1;
     *out_edx = (uintptr_t)self;
-    t1 = (script_value_init_int((struct o_10062900_1 *)(&l_8), (uint8_t)arg1), (struct o_100556e0_1 *)0);
+    t1 = (script_value_init_int((struct o_10062900_1 *)(&l_8), (uint8_t)arg1), (struct o_100556e0_1 *)(uintptr_t)(&l_8));
     t2 = ((struct o_10069bb0_0 *)(*out_edx));
     l_c = (uintptr_t)t1;
     *out_edx = (uintptr_t)t2;

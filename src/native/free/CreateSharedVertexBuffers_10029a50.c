@@ -57,7 +57,7 @@ void CreateSharedVertexBuffers(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *
     }
     t3 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
     *out_eax = t3;
-    t4 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)g_10457540, (uintptr_t)t3, (uintptr_t)0x7000u, (uintptr_t)0x208u, (uintptr_t)0x52u, (uintptr_t)g_10457540, (uintptr_t)(g_10457148));
+    t4 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_5c, 0x10u, (uintptr_t)g_10457540, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t3, (uintptr_t)0x7000u, (uintptr_t)0x208u, (uintptr_t)0x52u, (uintptr_t)g_10457540, (uintptr_t)(g_10457148));
     if (((int32_t)t4) < 0)
     {
         eax = t4;
@@ -65,7 +65,7 @@ void CreateSharedVertexBuffers(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *
     }
     t5 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
     *out_eax = t5;
-    t6 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)), (uintptr_t)t5, (uintptr_t)0x9000u, (uintptr_t)0x208u, (uintptr_t)0x152u, (uintptr_t)g_10457540, (uintptr_t)(&g_1045714c));
+    t6 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_5c, 0x10u, (uintptr_t)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)), (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t5, (uintptr_t)0x9000u, (uintptr_t)0x208u, (uintptr_t)0x152u, (uintptr_t)g_10457540, (uintptr_t)(&g_1045714c));
     if (((int32_t)t6) < 0)
     {
         eax = t6;
@@ -73,7 +73,7 @@ void CreateSharedVertexBuffers(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *
     }
     t7 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
     *out_eax = t7;
-    t8 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)), (uintptr_t)t7, (uintptr_t)0x8000u, (uintptr_t)0x208u, (uintptr_t)0x112u, (uintptr_t)g_10457540, (uintptr_t)(&g_10457150));
+    t8 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_5c, 0x10u, (uintptr_t)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)), (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t7, (uintptr_t)0x8000u, (uintptr_t)0x208u, (uintptr_t)0x112u, (uintptr_t)g_10457540, (uintptr_t)(&g_10457150));
     if (((int32_t)t8) < 0)
     {
         eax = t8;
@@ -84,7 +84,7 @@ void CreateSharedVertexBuffers(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *
     *out_edx = (uintptr_t)g_10457540;
     t10 = *((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c);
     t11 = (uintptr_t)g_10457540;
-    t12 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)t10)->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)t10, (uintptr_t)t9, (uintptr_t)0x4000u, (uintptr_t)0x208u, (uintptr_t)0x112u, (uintptr_t)t11, (uintptr_t)(&g_10457154));
+    t12 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)t10)->f_5c, 0x10u, (uintptr_t)t10, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t9, (uintptr_t)0x4000u, (uintptr_t)0x208u, (uintptr_t)0x112u, (uintptr_t)t11, (uintptr_t)(&g_10457154));
     t13 = ((void *)(*out_ecx));
     t14 = (*out_edx);
     if (((int32_t)t12) < 0)

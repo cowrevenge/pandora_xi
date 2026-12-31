@@ -79,7 +79,7 @@ uint32_t YkWndSearchMenuZone_MakeListWorld(struct o_101d11c0_v876 *self, struct 
     t12 = (*out_edx);
     *out_ebx = (uintptr_t)(&arg2->p_4);
     *out_edx = t12;
-    t13 = ((uint32_t)fn_10312031(-36, 0x0u, (*out_ecx), (uintptr_t)(&arg2->p_4), (uintptr_t)(&g_1034f7e0), in_ebp, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&arg2->p_4), (uintptr_t)(&g_1034f7e0)));
+    t13 = ((uint32_t)fn_10312031(-36, 0x0u, (*out_ecx), (uintptr_t)(&arg2->p_4), (uintptr_t)(&g_1034f7e0), in_ebp, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&arg2->p_4), (uintptr_t)(&g_1034f7e0), t10));
     t14 = (uint32_t)(*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t14;

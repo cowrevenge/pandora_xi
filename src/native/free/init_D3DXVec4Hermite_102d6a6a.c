@@ -33,7 +33,7 @@ uintptr_t init_D3DXVec4Hermite(void *self, uint32_t arg4, uint32_t arg5, uint32_
     t3 = (uint32_t)(*out_edx);
     d4 = (double)((float)((double)arg_0x18));
     *out_edx = t3;
-    t5 = XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.f_d0)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)t2, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)arg5, (uintptr_t)((uint32_t)((uint32_t)cow_f2bits(d4))));
+    t5 = XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.f_d0)), 0x18u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)t2, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)arg5, (uintptr_t)((uint32_t)((uint32_t)cow_f2bits(d4))));
     t6 = (uint32_t)(*out_edx);
     *out_edx = t6;
     return t5;

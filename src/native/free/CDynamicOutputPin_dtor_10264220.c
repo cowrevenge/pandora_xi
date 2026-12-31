@@ -35,7 +35,7 @@ void CDynamicOutputPin_dtor(struct o_10264220_0 *self, uint32_t in_edx, uintptr_
         eax = t1;
         edi = t2;
         *out_edx = in_edx;
-        XI_CALL_AT(0, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)eax);
+        XI_CALL_AT(0, (uintptr_t)edi, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
         t3 = (uint32_t)(*out_ecx);
         t4 = (uint32_t)(*out_edx);
         ecx = t3;
@@ -45,7 +45,7 @@ void CDynamicOutputPin_dtor(struct o_10264220_0 *self, uint32_t in_edx, uintptr_
     {
         eax = self->f_c0;
         *out_edx = edx;
-        XI_CALL_AT(-8, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+        XI_CALL_AT(-8, (uintptr_t)edi, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
         t5 = (uint32_t)(*out_ecx);
         t6 = (uint32_t)(*out_edx);
         ecx = t5;
@@ -53,7 +53,7 @@ void CDynamicOutputPin_dtor(struct o_10264220_0 *self, uint32_t in_edx, uintptr_
     }
     *out_eax = (uintptr_t)(&self->p_a4);
     *out_edx = edx;
-    t7 = XI_CALL_AT(-8, (uintptr_t)g_103292f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&self->p_a4));
+    t7 = XI_CALL_AT(-8, (uintptr_t)g_103292f4, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_a4));
     t8 = (uint32_t)(*out_edx);
     *out_edx = t8;
     (XI_AT(-8) CBasePin_dtor((struct o_10262560_0 *)self, t8, 0u, 0, out_eax, out_edx));

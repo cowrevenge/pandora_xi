@@ -7,7 +7,7 @@
 void XiEvent_CodeSETBITWORK(struct o_100afcf0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_ecx = (uintptr_t)self;
     uintptr_t eax;
     uintptr_t ebp;
     uint32_t ebx;

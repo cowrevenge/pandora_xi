@@ -40,7 +40,7 @@ uint32_t CD3DXFile_Close(struct o_1000f790_1 *self, uint32_t in_edx, uintptr_t *
         eax = self->f_4;
         edi = g_10329104;
         *out_edx = edx;
-        XI_CALL_AT(-8, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+        XI_CALL_AT(-8, (uintptr_t)edi, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
         t3 = (*out_ecx);
         t4 = (uint32_t)(*out_edx);
         self->f_4 = 0xffffffffu;
@@ -50,7 +50,7 @@ uint32_t CD3DXFile_Close(struct o_1000f790_1 *self, uint32_t in_edx, uintptr_t *
     if (self->f_0 != 0xffffffffu)
     {
         eax = self->f_0;
-        XI_CALL_AT(-8, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+        XI_CALL_AT(-8, (uintptr_t)edi, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
         self->f_0 = 0xffffffffu;
     }
     return 0u;

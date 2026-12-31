@@ -35,7 +35,7 @@ uintptr_t init_D3DXVec4BaryCentric(void *self, uint32_t arg4, uint32_t arg1, uin
     d4 = (double)((float)((double)arg_0x18));
     d5 = (double)((float)((double)arg_0x14));
     *out_edx = t3;
-    t6 = XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.f_d8)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)t2, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)((uint32_t)((uint32_t)cow_f2bits(d5))), (uintptr_t)((uint32_t)((uint32_t)cow_f2bits(d4))));
+    t6 = XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.f_d8)), 0x18u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t2, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)((uint32_t)((uint32_t)cow_f2bits(d5))), (uintptr_t)((uint32_t)((uint32_t)cow_f2bits(d4))));
     t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
     return t6;

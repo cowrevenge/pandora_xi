@@ -19,7 +19,7 @@ uintptr_t CDynamicOutputPin_StopUsingOutputPin(struct o_10264780_0 *self, uint32
     uintptr_t t8;
     uint32_t t9;
     *out_edx = in_edx;
-    XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)(&self->p_a4));
+    XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_a4));
     t1 = (uint32_t)(*out_ecx);
     t2 = (uint32_t)(*out_edx);
     t3 = self->f_cc - 1u;
@@ -53,7 +53,7 @@ uintptr_t CDynamicOutputPin_StopUsingOutputPin(struct o_10264780_0 *self, uint32
     }
     *out_eax = eax;
     *out_edx = (uint32_t)edx;
-    t8 = XI_CALL_AT(-8, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&self->p_a4));
+    t8 = XI_CALL_AT(-8, (uintptr_t)g_10329188, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_a4));
     t9 = (uint32_t)(*out_edx);
     *out_edx = t9;
     return t8;

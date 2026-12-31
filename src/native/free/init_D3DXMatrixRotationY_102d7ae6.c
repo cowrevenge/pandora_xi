@@ -30,7 +30,7 @@ void init_D3DXMatrixRotationY(void *self, uint32_t arg1, uint32_t in_edx, float 
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     d4 = (double)((float)((double)arg_0x8));
-    XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.f_7c)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)arg1, (uintptr_t)((uint32_t)((uint32_t)cow_f2bits(d4))));
+    XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.f_7c)), 0x8u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)arg1, (uintptr_t)((uint32_t)((uint32_t)cow_f2bits(d4))));
     return;
 }
 

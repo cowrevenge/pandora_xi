@@ -80,13 +80,13 @@ E_1001ac50:;
     t2 = (uint32_t)(*out_edx);
     edx = t2;
 E_1001ac6a:;
-    if (arg_0x4 == 0)
+    if (a_4 == 0)
     {
-        eax = (uintptr_t)arg_0x4;
+        eax = a_4;
     }
     else
     {
-        eax = (uintptr_t)arg_0x4;
+        eax = a_4;
     E_1001ac72:;
         t3 = arg_0x20;
         l_8 = t3;

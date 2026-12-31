@@ -42,7 +42,7 @@ uintptr_t Shader_forward_indirect_shared_step(struct o_10018e90_0 *self, uintptr
             {
                 eax = self->f_4;
                 *out_edx = in_edx;
-                XI_CALL_AT(0, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)eax);
+                XI_CALL_AT(0, (uintptr_t)edi, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
                 t3 = (uint32_t)(*out_ecx);
                 t4 = (*out_edx);
                 self->f_4 = 0u;
@@ -54,7 +54,7 @@ uintptr_t Shader_forward_indirect_shared_step(struct o_10018e90_0 *self, uintptr
     if (self->f_4 != 0)
     {
         eax = self->f_4;
-        XI_CALL_AT(-8, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+        XI_CALL_AT(-8, (uintptr_t)edi, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
         self->f_4 = 0u;
     }
     return eax;

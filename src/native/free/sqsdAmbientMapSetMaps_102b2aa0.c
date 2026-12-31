@@ -32,11 +32,11 @@ uintptr_t sqsdAmbientMapSetMaps(uint32_t arg5, struct o_102b2aa0_1 *arg1, uint32
     *out_eax = in_eax;
     *out_ecx = arg2;
     *out_edx = in_edx;
-    t1 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    t1 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c), (uintptr_t)(&g_103bfc80));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = sq_debug_printf(-20, (uintptr_t)(&g_103bac20), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bac20));
+    t4 = sq_debug_printf(-20, (uintptr_t)(&g_103bac20), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bac20), (uintptr_t)(&g_103b379c));
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;

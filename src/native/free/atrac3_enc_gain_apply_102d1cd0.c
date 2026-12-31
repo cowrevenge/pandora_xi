@@ -30,7 +30,7 @@ void atrac3_enc_gain_apply(uint32_t param_1, uint32_t param_2, uint32_t param_3,
         param_2 = param_2 + 1;
         piVar3 = (uint32_t)piVar3 + (4u * 1);
     }
-    while (param_2 < param_3);
+    while ((int32_t)param_2 < (int32_t)param_3);
     *out_eax = iVar2;
     return;
 }
