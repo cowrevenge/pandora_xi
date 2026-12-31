@@ -24237,3 +24237,58 @@
 {"e": "101a25d0", "model": "nano", "says": "fix", "ts": "2026-12-31T23:20:02", "why": "memory"}
 {"e": "1003b4a0", "model": "nano", "says": "fix", "ts": "2026-12-31T23:20:04", "why": "memory"}
 {"e": "10152b60", "model": "glimmer", "reason": "The callee fs_free_owned_pointer returns void in the 64-bit header, so its eax result is not handed out through any return value or out_ pointer that the thunk's shim copies back, and the fix cannot be expressed inside the function body.", "says": "nochange", "ts": "2026-12-31T23:20:07", "why": "eax"}
+{"e": "10152ce0", "model": "nano", "reason": "The called fs_free_owned_pointer function returns void and provides no out_eax parameter, so the body cannot reproduce the callee's eax result.", "says": "nochange", "ts": "2026-12-31T23:20:13", "why": "eax"}
+{"e": "1011dc00", "model": "nano", "says": "fix", "ts": "2026-12-31T23:20:17", "why": "memory"}
+{"e": "1018ba60", "model": "glimmer", "reason": "The reference is a tail call whose `ret` pops the caller's return address, increasing guest `esp` by 4, but the shim gives UNIT no `out_esp` parameter and never adjusts `g->esp` after calling it, so the `esp` difference cannot be fixed inside the body.", "says": "nochange", "ts": "2026-12-31T23:20:47", "why": "esp"}
+{"e": "101c4d30", "model": "nano", "reason": "The esp difference comes from UNIT bypassing the shim’s tail-call seam, and no permitted change inside the function body can adjust the guest stack pointer.", "says": "nochange", "ts": "2026-12-31T23:20:47", "why": "esp"}
+{"e": "10152ba0", "model": "glimmer", "reason": "The called fs_free_owned_pointer returns void and provides no out_eax channel, so UNIT cannot obtain the callee's returned eax value that REFERENCE returns.", "says": "nochange", "ts": "2026-12-31T23:20:47", "why": "eax"}
+{"e": "10077ba0", "model": "nano", "reason": "The fault comes from the shim’s 32-bit out-register storage being accessed through the function’s 64-bit out_ pointers, which cannot be corrected inside the function body without violating the required register-output contract.", "says": "nochange", "ts": "2026-12-31T23:21:20", "why": "fault"}
+{"e": "10069250", "model": "glimmer", "says": "fix", "ts": "2026-12-31T23:21:22", "why": "memory"}
+{"e": "10258910", "model": "nano", "reason": "The esp difference comes from the fixed shim’s tail-call seam, which UNIT cannot adjust from inside the function body.", "says": "nochange", "ts": "2026-12-31T23:21:51", "why": "esp"}
+{"e": "10069300", "model": "glimmer", "says": "fix", "ts": "2026-12-31T23:21:51", "why": "memory"}
+{"e": "102694e0", "model": "glimmer", "reason": "The first call's XI_CALL_AT offset cannot be corrected inside the body because the earlier -28 edit was rejected for call-args mismatch, and the remaining stack-memory difference at sp0+0x1c is produced by the shim/callee stack setup rather than by a body statement UNIT controls.", "says": "nochange", "ts": "2026-12-31T23:22:25", "why": "memory"}
+{"e": "1011dc00", "model": "glimmer", "says": "fix", "ts": "2026-12-31T23:22:27", "why": "memory"}
+{"e": "101a2a50", "model": "nano", "says": "fix", "ts": "2026-12-31T23:22:50", "why": "fault"}
+{"e": "10117070", "model": "nano", "says": "fix", "ts": "2026-12-31T23:22:52", "why": "fault"}
+{"e": "102bada0", "model": "nano", "says": "fix", "ts": "2026-12-31T23:22:53", "why": "memory"}
+{"e": "10152aa0", "model": "nano", "reason": "The called function returns void and the shim has no out_eax parameter, so the body cannot reproduce REFERENCE's returned eax value.", "says": "nochange", "ts": "2026-12-31T23:23:22", "why": "eax"}
+{"e": "10122250", "model": "nano", "reason": "SHIM does not pass the incoming eax value, so the body cannot supply the eax-dependent argument that Cell_switch_routine requires.", "says": "nochange", "ts": "2026-12-31T23:23:36", "why": "eax"}
+{"e": "10258c50", "model": "nano", "reason": "The fixed shim bypasses the tail-call seam that increments esp and never copies out_ecx or out_edx back to the guest registers, so the body cannot reproduce the reference return state.", "says": "nochange", "ts": "2026-12-31T23:23:37", "why": "esp"}
+{"e": "10152920", "model": "glimmer", "says": "fix", "ts": "2026-12-31T23:23:40", "why": "eax"}
+{"e": "102e7750", "model": "glimmer", "reason": "The difference is a missing store inside a called function that UNIT invokes with a register value the SHIM does not preserve, and no change to CD3DXFont_dtor's body can supply the correct value.", "says": "nochange", "ts": "2026-12-31T23:23:41", "why": "memory"}
+{"e": "103285b8", "model": "nano", "reason": "UNIT already passes the callee’s outputs correctly, and the differing eax value cannot be corrected inside this function body.", "says": "nochange", "ts": "2026-12-31T23:24:22", "why": "eax"}
+{"e": "100693b0", "model": "nano", "says": "fix", "ts": "2026-12-31T23:24:26", "why": "memory"}
+{"e": "10152b20", "model": "nano", "says": "fix", "ts": "2026-12-31T23:24:26", "why": "eax"}
+{"e": "101115e0", "model": "nano", "says": "fix", "ts": "2026-12-31T23:24:59", "why": "memory"}
+{"e": "10152860", "model": "glimmer", "reason": "The called fs_free_owned_pointer returns void and does not hand the callee's eax result out through either out_eax or out_edx, so the 0/1 eax value produced by the reference tail call cannot be recovered inside the function body.", "says": "nochange", "ts": "2026-12-31T23:25:03", "why": "eax"}
+{"e": "10152ca0", "model": "glimmer", "reason": "The called fs_free_owned_pointer returns void in the 64-bit UNIT, so its eax result is not handed out through any out_ parameter or register that the SHIM copies back, and the body cannot recover it.", "says": "nochange", "ts": "2026-12-31T23:25:04", "why": "eax"}
+{"e": "10288c40", "model": "glimmer", "reason": "The shim does not copy back the register value that REFERENCE returns in esi, so the differing memory store cannot be fixed inside the function body.", "says": "nochange", "ts": "2026-12-31T23:25:06", "why": "memory"}
+{"e": "102bba00", "model": "nano", "says": "fix", "ts": "2026-12-31T23:25:30", "why": "memory"}
+{"e": "101bc8b0", "model": "glimmer", "reason": "The shim copies out_eax and out_edx back to g->eax and g->edx, but the XI_CALL_AT invocation in UNIT passes 0u instead of the out_eax/out_edx pointers, so the callee's eax result is never captured and cannot be restored inside the function body.", "says": "nochange", "ts": "2026-12-31T23:26:15", "why": "eax"}
+{"e": "100f0880", "model": "glimmer", "reason": "The shim copies the return value directly instead of using rt_return to set eax, so the masked return value is never placed in eax.", "says": "nochange", "ts": "2026-12-31T23:26:16", "why": "eax"}
+{"e": "1021e3a0", "model": "glimmer", "reason": "SHIM hardcodes the returned value to 0 and UNIT has no out_eax parameter, so the body cannot propagate the tail call's return value into eax.", "says": "nochange", "ts": "2026-12-31T23:26:17", "why": "eax"}
+{"e": "10122270", "model": "glimmer", "reason": "The SHIM passes only edx to UNIT, but REFERENCE's callee reads the entry eax register, which UNIT cannot obtain, so the correct second argument cannot be supplied inside the function body.", "says": "nochange", "ts": "2026-12-31T23:26:18", "why": "eax"}
+{"e": "10061720", "model": "nano", "reason": "The tail call must pop the caller’s return-address slot, but UNIT’s body cannot adjust the guest stack pointer because SHIM never copies an esp value back.", "says": "nochange", "ts": "2026-12-31T23:26:28", "why": "esp"}
+{"e": "10060450", "model": "nano", "says": "fix", "ts": "2026-12-31T23:26:31", "why": "call count"}
+{"e": "10269a70", "model": "nano", "reason": "The shim hardcodes the function's return value to 0 and UNIT has no out_eax parameter, so the reference tail-call result in eax cannot be propagated from the function body.", "says": "nochange", "ts": "2026-12-31T23:26:34", "why": "eax"}
+{"e": "10152d20", "model": "nano", "says": "fix", "ts": "2026-12-31T23:26:59", "why": "eax"}
+{"e": "10069460", "model": "nano", "says": "fix", "ts": "2026-12-31T23:27:12", "why": "memory"}
+{"e": "101ba390", "model": "nano", "says": "fix", "ts": "2026-12-31T23:27:14", "why": "memory"}
+{"e": "10216a30", "model": "glimmer", "says": "fix", "ts": "2026-12-31T23:27:37", "why": "fault"}
+{"e": "10161720", "model": "glimmer", "says": "fix", "ts": "2026-12-31T23:27:37", "why": "esp"}
+{"e": "10129f40", "model": "glimmer", "says": "fix", "ts": "2026-12-31T23:27:39", "why": "fault"}
+{"e": "10265950", "model": "nano", "says": "fix", "ts": "2026-12-31T23:28:10", "why": "eax"}
+{"e": "101a6140", "model": "nano", "says": "fix", "ts": "2026-12-31T23:28:41", "why": "eax"}
+{"e": "10211340", "model": "glimmer", "reason": "The tail call's guest-esp pop is only available through the shim's pnx_tail_1012cad0_10211340 seam, which takes the this pointer as a uint32_t 32-bit address, so a true 64-bit UNIT body cannot invoke it without truncating an address to 32 bits.", "says": "nochange", "ts": "2026-12-31T23:29:02", "why": "esp"}
+{"e": "10152920", "model": "glimmer", "reason": "The SHIM does not copy the callee result back to a register that UNIT can return, and the XI_CALL argument encoding that differs in later states cannot be corrected from the function body alone.", "says": "nochange", "ts": "2026-12-31T23:29:04", "why": "eax"}
+{"e": "1003b950", "model": "glimmer", "says": "fix", "ts": "2026-12-31T23:29:08", "why": "eax"}
+{"e": "10002e60", "model": "nano", "says": "fix", "ts": "2026-12-31T23:29:11", "why": "esp"}
+{"e": "101399a0", "model": "nano", "says": "fix", "ts": "2026-12-31T23:30:11", "why": "call count"}
+{"e": "1015bbd0", "model": "nano", "says": "fix", "ts": "2026-12-31T23:30:13", "why": "call args"}
+{"e": "1025e7e0", "model": "nano", "says": "fix", "ts": "2026-12-31T23:30:15", "why": "memory"}
+{"e": "10155000", "model": "nano", "says": "fix", "ts": "2026-12-31T23:30:16", "why": "memory"}
+{"e": "10159f20", "model": "nano", "says": "fix", "ts": "2026-12-31T23:30:39", "why": "call args"}
+{"e": "1003b4a0", "model": "nano", "says": "fix", "ts": "2026-12-31T23:30:40", "why": "memory"}
+{"e": "1013f3c0", "model": "nano", "says": "fix", "ts": "2026-12-31T23:30:52", "why": "memory"}
+{"e": "102bba00", "model": "nano", "says": "fix", "ts": "2026-12-31T23:30:54", "why": "memory"}
+{"e": "102bada0", "model": "nano", "says": "fix", "ts": "2026-12-31T23:30:55", "why": "memory"}

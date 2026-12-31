@@ -5297,15 +5297,15 @@
   "was": "eax"
  },
  "1016fa20": {
-  "attempt": 3,
+  "attempt": 4,
   "file": "src/native/free/ZoneMapLoad_SweepSetupAndTest_inner_step_1016fa20.c",
   "hsha": "2416d9f886b885e2d3f9cabb650340789d38db38",
   "inc": {
    "ZoneMapLoad_SweepSetupAndTest_inner_step_inner_step_1016fb80.h": "f1eff8a3f878e3855e3904b6ede8cb6d6ccf2ba2"
   },
-  "model": "glimmer",
-  "sha": "f51173a2902d1c8e8136646d198dada9414b2c27",
-  "ts": "2026-12-31T14:39:01",
+  "model": "nano",
+  "sha": "b9d60c9d929335ab9d6c41456e2fe3193bffefbc",
+  "ts": "2026-12-31T23:21:10",
   "was": "memory"
  },
  "10177050": {
@@ -5807,15 +5807,15 @@
   "was": "fault"
  },
  "101a6140": {
-  "attempt": 2,
+  "attempt": 3,
   "file": "src/native/free/FsMacroEditor_global_state_small_101a6140.c",
   "hsha": "e76316c9556dbd6e21f9e3e836021c1872a64942",
   "inc": {
-   "TextInputFiles_do_reload_user_data_101a2b60.h": "f7950bcce2c56e29dced4b3bb740761eff8c4296"
+   "TextInputFiles_do_reload_user_data_101a2b60.h": "f264acafb11fc38d46f1eb0455f8cd9612fa768b"
   },
   "model": "nano",
-  "sha": "191e7f9a35d425c3c22b18ec69bc41c9392c1fb0",
-  "ts": "2026-12-31T14:32:25",
+  "sha": "fda0f8d2538bc7727652f9d8ca87d52fd9f87a1e",
+  "ts": "2026-12-31T23:29:43",
   "was": "eax"
  },
  "101a6c10": {
