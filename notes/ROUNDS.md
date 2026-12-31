@@ -1,19 +1,19 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2026-12-31T19:39:44. Do not edit.
+Written by tools/pnx_rules.py at 2026-12-31T20:00:57. Do not edit.
 
 | | units |
 | :-- | --: |
-| gold, true 64-bit | 9046 |
+| gold, true 64-bit | 9074 |
 | fail for their own reason | 1366 |
-| waits for a function it calls | 123 |
-| changed since it was judged | 40 |
+| waits for a function it calls | 122 |
+| changed since it was judged | 13 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 358 | 1 | 0 |
-| call-args.calls | 258 | 0 | 0 |
-| memory.calls | 158 | 0 | 0 |
+| fault.ours-only.calls | 358 | 3 | 0 |
+| call-args.calls | 258 | 2 | 0 |
+| memory.calls | 158 | 1 | 0 |
 | eax.other-value.calls | 100 | 0 | 0 |
 | eax.ours-is-0.calls | 80 | 0 | 0 |
 | call-count.calls | 53 | 0 | 0 |

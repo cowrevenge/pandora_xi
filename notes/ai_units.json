@@ -1588,6 +1588,18 @@
   "ts": "2026-12-31T13:51:32",
   "was": "eax"
  },
+ "10098f30": {
+  "attempt": 1,
+  "file": "src/native/free/recv_0x077_entity_vis_10098f30.c",
+  "hsha": "84bce1cead7013729f0ef61feee39c3750b31d8e",
+  "inc": {
+   "recv_0x077_entity_vis_inner_step_10087ae0.h": "58e69493def6add7a733557c5f5801082cec2215"
+  },
+  "model": "rule:eax_other_value_calls_185d65",
+  "sha": "d9dfaa55916fd9eb5d1c1c4007657904c8f7280a",
+  "ts": "2026-12-31T20:03:02",
+  "was": "eax"
+ },
  "100996e0": {
   "attempt": 1,
   "file": "src/native/free/send_0x11A_wrapper_100996e0.c",
@@ -2155,6 +2167,20 @@
   "model": "flash",
   "sha": "e3188e09613c0be738c83e76adc816dc333ae539",
   "ts": "2026-12-30T18:18:03",
+  "was": "eax"
+ },
+ "100dfb60": {
+  "attempt": 1,
+  "file": "src/native/free/auction_do_send_0x04E_auc_a_100dfb60.c",
+  "hsha": "bc2ed29feefe655726abf154171783897a9c9ca9",
+  "inc": {
+   "RecvClose_100df930.h": "6934d8b559947240b59c02db735a4c2ed638a84d",
+   "auction_send_and_close_shared_step_100dfa80.h": "347fed722ea663addf7dc59a9ac44fc722e3657f",
+   "send_0x04E_auc_100df8e0.h": "9047faeee2132dc03eaea444b21e4bd83ec05972"
+  },
+  "model": "rule:eax_other_value_calls_185d65",
+  "sha": "e78b5c8459bc34000a8478c4f0415b7148c09d30",
+  "ts": "2026-12-31T20:03:08",
   "was": "eax"
  },
  "100e4fa0": {
@@ -5310,6 +5336,18 @@
   "sha": "5378b5f4483462de5b86bb19148ff2152975082f",
   "ts": "2026-12-26T15:23:40",
   "was": "memory"
+ },
+ "1018feb0": {
+  "attempt": 1,
+  "file": "src/native/free/fn_1018feb0_1018feb0.c",
+  "hsha": "6779b12ef65466bed5b3a37f5a1db915fc011ef1",
+  "inc": {
+   "fn_10314a10_10314a10.h": "bb8bcef21ecedc648744bff605d7005cc78224c2"
+  },
+  "model": "nano",
+  "sha": "852e25300db194f582a4bee4a4a288fbfb8122ca",
+  "ts": "2026-12-31T19:51:11",
+  "was": "fault"
  },
  "1018ff10": {
   "attempt": 2,
