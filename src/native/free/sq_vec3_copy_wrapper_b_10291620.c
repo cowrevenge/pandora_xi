@@ -5,7 +5,7 @@
 
 void sq_vec3_copy_wrapper_b(struct o_1026e110_1 *param_1, struct o_1026e110_v1 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_eax = (uintptr_t)param_1;
+    *out_eax = (uintptr_t)param_1 + 0x5cu;
     *out_ecx = (uintptr_t)param_2;
     (sq_vec3_copy((struct o_10274670_0 *)((struct o_1026e110_v1 *)(*out_ecx)), (struct o_10274670_1 *)((struct o_1026e110_1 *)(*out_eax))), 0u);
     return;

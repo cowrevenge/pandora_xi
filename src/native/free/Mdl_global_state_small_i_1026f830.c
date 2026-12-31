@@ -7,6 +7,8 @@ void Mdl_global_state_small_i(struct o_1026f830_0 *param_1, uint32_t *param_2, u
 {
     *out_eax = (uintptr_t)param_1;
     *out_ecx = g_1099aedc;
+    *out_eax = (*out_eax + *out_eax * 2) << 6;
+    *out_eax += *out_ecx;
     uint32_t uVar1;
     uVar1 = (Chn_bit_math_small(((struct o_1026f830_0 *)(*out_eax)), out_eax), (uint32_t)(*out_eax));
     *param_2 = uVar1;

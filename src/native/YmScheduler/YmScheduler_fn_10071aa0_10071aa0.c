@@ -17,10 +17,10 @@ uint32_t YmScheduler_fn_10071aa0(uint32_t eax, uint32_t ecx, uint32_t edx, uint3
     ((XI_AT(-8) YmScheduler_dtor(((struct o_10071a40_0 *)(*out_ecx)), 0u, 0u, &pnx_callee_edx)), 0u);
     if ((arg_0x4 & 1u) != 0u)
     {
-        XI_CALL_AT(-4, (uintptr_t)c_10028710, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)in_esi);
+        XI_CALL_AT(-4, (uintptr_t)c_10028710, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)*out_esi);
     }
     *out_esi = l_4;
-    return result;
+    return ecx;
     return 0u;
 }
 

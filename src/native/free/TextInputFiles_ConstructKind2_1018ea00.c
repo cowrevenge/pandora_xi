@@ -5,7 +5,7 @@
 
 void TextInputFiles_ConstructKind2(struct o_1018e9b0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    (TextInputFiles_InitFields((struct o_1018ea50_0 *)param_1, 2), 0u);
+    (TextInputFiles_InitFields((struct o_1018ea50_0 *)param_1, (uint32_t)2), 0u);
     param_1->f_0 = (uintptr_t)c_103368cc;
     *out_eax = (uintptr_t)param_1;
     return;

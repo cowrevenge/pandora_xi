@@ -9,7 +9,7 @@ void DeleteMediaType(struct o_10262cd0_8 *param, uint32_t saved_ebp, uint32_t sa
     uintptr_t pnx_callee_edx = 0u;
     if (param != 0)
     {
-        ((XI_AT(-12) FreeMediaType(((void *)(*out_ecx)), (struct o_1026a710_1 *)param, 0u, &pnx_callee_edx)), 0u);
+        ((XI_AT(-12) FreeMediaType(((void *)(uintptr_t)param), (struct o_1026a710_1 *)param, 0u, &pnx_callee_edx)), 0u);
         uint32_t target = g_103294a8;
         XI_CALL_AT(0, (uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)param);
         *out_ebx = saved_ebx;

@@ -39,7 +39,7 @@ uintptr_t YkWndMapList_ListEditCallBack_wrapper(uintptr_t arg1, uint32_t arg2, u
     *out_edx = t1;
     return CTkMoneyCtrl_fn_10037b90(0, (uintptr_t)t3, t1, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
 L_101febe6:;
-    return in_eax;
+    return (in_eax & 0xffffff00u) | (uint8_t)arg2;
 }
 
 #undef CTkMoneyCtrl_fn_10037b90

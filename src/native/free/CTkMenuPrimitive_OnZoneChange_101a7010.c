@@ -9,9 +9,10 @@ void CTkMenuPrimitive_OnZoneChange(uint32_t param_1, uint32_t param_2, uintptr_t
 {
     if (((char)param_2) != '\0')
     {
-        *out_eax = (menu_mcresmn_fn_100e5e70(270167984u), 0u);
-        *out_eax = (CTkMenuPrimitive_OnZoneChange_set_global_helper(270172416u), 0u);
-        *out_eax = (CTkMenuPrimitive_OnZoneChange_set_global_helper_a(270172496u), 0u);
+        menu_mcresmn_fn_100e5e70(270167984u);
+        CTkMenuPrimitive_OnZoneChange_set_global_helper(270172416u);
+        CTkMenuPrimitive_OnZoneChange_set_global_helper_a(270172496u);
+        *out_eax = 270172496u;
     }
     return;
 }

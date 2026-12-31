@@ -13,10 +13,10 @@ void menu_abisortw_fn_10224160(struct o_10224160_0 *param_1, uintptr_t param_2, 
         *out_eax = 0;
         return;
     }
-    if ((uint32_t)param_2 < 0)
+    if ((int32_t)(uint32_t)param_2 < 0)
     {
         param_2 = (menu_abisortw_fn_10224120((struct o_10224120_0 *)((struct o_10224160_3 *)(*out_ecx)), param_1->f_30, out_eax), (*out_eax));
-        if ((uint32_t)param_2 < 0)
+        if ((int32_t)(uint32_t)param_2 < 0)
         {
             *out_eax = 0;
             return;

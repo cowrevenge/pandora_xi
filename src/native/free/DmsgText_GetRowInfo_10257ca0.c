@@ -28,10 +28,10 @@ L_10257cc1:;
     *out_edx = edx;
     return 0xffffffffu;
 L_10257cce:;
-    t2 = (((struct o_10257ca0_v5 *)edx)->f_18 + ((struct o_10257ca0_v5 *)edx)->f_1c) + ((struct o_10257ca0_v9 *)eax)->a_0[(int32_t)((uint32_t)arg2)].f_0;
+    t2 = (((struct o_10257ca0_v5 *)edx)->f_18 + ((struct o_10257ca0_v5 *)edx)->f_1c) + ((struct o_10257ca0_v9 *)((uintptr_t)((uint32_t)eax + (uint32_t)arg2 * 8u)))->a_0[0].f_0;
     *arg1 = t2;
     *out_edx = (uintptr_t)arg1;
-    return self->f_c->a_0[(int32_t)((uint32_t)arg2)].f_4;
+    return ((struct o_10257ca0_v9 *)((uintptr_t)((uint32_t)eax + (uint32_t)arg2 * 8u + 4u)))->a_0[0].f_0;
     return eax;
 }
 

@@ -6,6 +6,8 @@
 void CTkMenuResource_free_buffers(void *self, uint32_t entry_edi, uintptr_t entry_esi, uint32_t in_edi, struct o_101c7fe0_4 *in_esi, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     XI_ENTER
+    in_esi = (struct o_101c7fe0_4 *)(uintptr_t)self;
+    in_edi = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uintptr_t)self;
     *out_edi = 0u;

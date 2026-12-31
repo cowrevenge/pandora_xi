@@ -36,7 +36,7 @@ void XiAtelMess_MesDecode_step_ctor_a_step_Append_b(struct o_102591a0_1 *self, u
     *out_eax = (uintptr_t)((struct o_1001b0f0_6 *)eax);
     *out_edx = edx;
     t3 = DmsgText_Append((struct o_10259120_0 *)self, ((struct o_1001b0f0_6 *)eax), out_edx);
-    t4 = ((uintptr_t *)(*out_ecx));
+    t4 = ((uintptr_t *)(*out_eax));
     t5 = (*out_edx);
     self->f_0 = 1u;
     (DmsgText_IsEmpty(t4, out_eax), 0u);

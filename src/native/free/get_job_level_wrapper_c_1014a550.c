@@ -21,8 +21,9 @@ uintptr_t get_job_level_wrapper_c(uintptr_t arg1, uintptr_t *out_eax)
         goto L_1014a56d;
     }
     *out_eax = arg1;
-    t1 = get_job_level(arg1, 0u);
-    return ((uint32_t)t1 & 0xffffff00u) | (((uint8_t)t1) >= 0x63u);
+    t1 = get_job_level(0u, arg1);
+    *out_eax = ((uint32_t)t1 & 0xffffff00u) | (((uint8_t)t1) >= 0x63u);
+    return *out_eax;
 L_1014a56d:;
     return (uint32_t)arg1 & 0xffffff00u;
     return 0u;

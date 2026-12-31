@@ -29,7 +29,7 @@ uint32_t KzSk2_check_version(struct o_100231c0_0 *self, uint32_t in_eax, uint32_
         t3 = self->f_30;
         *out_eax = t3;
         *out_edx = t2;
-        t4 = (ErrorReport_NoOpVarargsA(), 0u);
+        t4 = (ErrorReport_NoOpVarargsA(), *out_eax);
         t5 = (uint32_t)(*out_edx);
         eax = t4;
         edx = t5;

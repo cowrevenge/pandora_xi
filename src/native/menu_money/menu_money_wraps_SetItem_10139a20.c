@@ -11,7 +11,8 @@ uint32_t menu_money_wraps_SetItem(uint32_t arg, uint32_t eax, uint32_t ecx, uint
         return arg;
     }
     struct o_10139a20_v3 *self = g_105781f0;
-    *out_eax = (CTkHandOver_SetItem((struct o_10139e30_0 *)self, 0u, 0xffffu, arg, 0u), 0u);
+    CTkHandOver_SetItem((struct o_10139e30_0 *)self, 0u, 0xffffu, arg, 0u);
+    *out_eax = arg;
     return (uint32_t)(*out_eax);
     return 0u;
 }

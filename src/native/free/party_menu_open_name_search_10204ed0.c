@@ -26,7 +26,8 @@ uint32_t party_menu_open_name_search(uintptr_t in_eax, uintptr_t in_ebp, uintptr
     {
         return 0;
     }
-    return ((uint32_t)YkWndSearchList_YkWndSearchList_open_name_search(0, 0x0u, 0u, g_10664494, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    YkWndSearchList_YkWndSearchList_open_name_search(0, 0x0u, 0u, g_10664494, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    return 0;
     return 1;
     return 0;
     return 0u;

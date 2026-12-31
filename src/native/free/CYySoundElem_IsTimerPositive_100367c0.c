@@ -19,6 +19,7 @@ uint32_t CYySoundElem_IsTimerPositive(struct o_100367c0_0 *self, uint32_t in_fsw
 L_100367d8:;
     t2 = self->a_0[120];
     *out_eax = t2;
+    eax = t2;
     t3 = CYySoundElem_IsHandleInFrameList(t2, eax);
     return t3;
     return (uint32_t)eax;

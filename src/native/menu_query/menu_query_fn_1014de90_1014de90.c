@@ -18,7 +18,7 @@ uintptr_t menu_query_fn_1014de90(uint32_t arg1)
     }
     t1 = g_1057876c;
     ((struct o_10079810_v26 *)t1)->f_74 = (uint8_t)(((struct o_10079810_v26 *)t1)->f_74 | 1u);
-    return (uint32_t)eax;
+    return t1;
 L_1014dead:;
     t2 = g_1057876c;
     ((struct o_10079810_v26 *)t2)->f_74 = (uint8_t)(((struct o_10079810_v26 *)t2)->f_74 & 0xfeu);

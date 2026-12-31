@@ -26236,7 +26236,6 @@ parameter,102e5306 CD3DXCodec_D3DX_A16R16G16B16_Decode,pnx_sp0_src,uint32_t,1,us
 parameter,102e5402 CD3DXCodecYUV_ctor,arg1,uint32_t,1,used as an address
 parameter,102e5402 CD3DXCodecYUV_ctor,in_ebp,uint32_t,1,passed on or copied as one
 parameter,102e5537 CD3DXCodec_A8R8G8B8_scalar_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
-parameter,102e5574 CD3DXCodec_X8R8G8B8_scalar_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,102e579d CD3DXCodec_R5G6B5_scalar_deleting_dtor,self,uintptr_t,1,passed on or copied as one
 parameter,102e5838 CD3DXCodecYUV_Fetch,in_eax,uint32_t,1,passed on or copied as one
 parameter,102e5838 CD3DXCodecYUV_Fetch,pnx_sp0_src,uint32_t,1,used as an address
@@ -26314,7 +26313,6 @@ parameter,102ed12a D3DX_jpeg_CreateDecompress,in_df,uintptr_t,1,passed on or cop
 parameter,102ed1f4 D3DX_jpeg_set_marker_processor,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102ed5d8 D3DX_output_pass_setup,in_esi,uintptr_t,1,passed on or copied as one
 parameter,102ed681 D3DX_jpeg_read_scanlines,pnx_sp0_src,uint32_t,1,used as an address
-parameter,102ed7a2 D3DX_jpeg_start_output,in_esi,uintptr_t,1,passed on or copied as one
 parameter,102ed9c8 D3DX_get_sof,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102edcc3 D3DX_get_sos,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102ee716 D3DX_get_dqt,pnx_sp0_src,uint32_t,1,used as an address

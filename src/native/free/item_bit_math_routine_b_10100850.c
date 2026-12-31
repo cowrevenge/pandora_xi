@@ -22,7 +22,7 @@ void item_bit_math_routine_b(struct o_10100850_0 *param_1, uint32_t param_2, uin
         {
             iVar1 = ((struct o_10100850_v11 *)piVar2)->f_0;
             param_4 = iVar3;
-            if (param_3 < iVar1)
+            if ((int32_t)param_3 < (int32_t)iVar1)
             {
                 param_4 = ((struct o_10100850_v11 *)piVar2)->f_4;
                 ((struct o_10100850_v11 *)piVar2)->f_0 = param_3;

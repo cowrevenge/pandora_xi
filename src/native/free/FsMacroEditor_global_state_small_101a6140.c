@@ -27,7 +27,7 @@ uint32_t FsMacroEditor_global_state_small(uint32_t arg0, uint32_t arg1, uint32_t
     }
     struct o_10077a00_v1 *ecx = g_10662794;
     *out_eax = (((uint32_t)(*out_eax)) & 0xFFFFFF00u) | low;
-    *out_eax = (TextInputFiles_do_reload_user_data(-12, (uintptr_t)ecx, out_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    TextInputFiles_do_reload_user_data(-12, (uintptr_t)ecx, out_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
     return (uint32_t)(*out_eax);
     return 0u;
 }

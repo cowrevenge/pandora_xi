@@ -19,7 +19,7 @@ void SqdfShape_InitCallbacks(uintptr_t in_edx, uintptr_t arg_0x4)
     ((struct o_102af190_2 *)t1)->f_34 = 0u;
     ((struct o_102af190_2 *)t1)->f_38 = 0u;
     arg_0x4 = t1 + 0x28u;
-    SqVec_ZeroDwords(0);
+    SqVec_ZeroDwords((struct o_1000d950_0 *)(t1 + 0x28u));
     return;
     return;
 }

@@ -66,7 +66,7 @@ uintptr_t D3DX_jpeg_start_output(struct o_102ed7a2_0 *arg1, uintptr_t arg2, uint
     arg1->f_84 = (uintptr_t)((struct o_1001b0f0_6 *)ecx);
     *out_esi = (uintptr_t)arg1;
     *out_eax = eax;
-    t3 = (XI_AT(-8) D3DX_output_pass_setup(0u, ((struct o_1001b0f0_6 *)ecx), eax, in_ebp, in_ebx, in_edi, edx, in_esi, (struct o_102ed5d8_8 *)in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
+    t3 = (XI_AT(-8) D3DX_output_pass_setup(0u, ((struct o_1001b0f0_6 *)ecx), eax, in_ebp, in_ebx, in_edi, edx, (uintptr_t)arg1, (struct o_102ed5d8_8 *)arg1, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
     t4 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t4;
