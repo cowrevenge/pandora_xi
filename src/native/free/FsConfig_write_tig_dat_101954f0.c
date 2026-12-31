@@ -14,7 +14,7 @@
 extern void TextInputFiles_FileMngSubmitPathKind3(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define TextInputFiles_FileMngSubmitPathKind3(sp, ...) (TextInputFiles_FileMngSubmitPathKind3)(__VA_ARGS__)
 #endif
-uint32_t FsConfig_write_tig_dat(uint32_t pnx_entry, struct o_1000be50_v51 *self, uintptr_t in_edi, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
+uint32_t FsConfig_write_tig_dat(uint32_t pnx_entry, struct o_1000be50_v51 *self, uint32_t in_edi, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -22,14 +22,14 @@ uint32_t FsConfig_write_tig_dat(uint32_t pnx_entry, struct o_1000be50_v51 *self,
 #define l_d00 (*(uintptr_t *)(uintptr_t)(xi_my + (-3328)))
 #define l_cfc (*(uint32_t *)(uintptr_t)(xi_my + (-3324)))
 #define l_cf8 (*(uint32_t *)(uintptr_t)(xi_my + (-3320)))
-#define l_cf4 (*(uintptr_t *)(uintptr_t)(xi_my + (-3316)))
+#define l_cf4 (*(uint32_t *)(uintptr_t)(xi_my + (-3316)))
 #define l_cf0 ((uint32_t *)(uintptr_t)(xi_my + (-3312)))
 #else
     uintptr_t l_d04;
     uintptr_t l_d00;
     uint32_t l_cfc;
     uint32_t l_cf8;
-    uintptr_t l_cf4;
+    uint32_t l_cf4;
     uint32_t l_cf0[828];
 #endif
     uintptr_t eax;
@@ -120,7 +120,7 @@ E_10195527:;
     l_d00 = (uintptr_t)(l_cf0);
     l_d04 = (uintptr_t)(&g_10379a00);
     *out_eax = edx * 4u;
-    t1 = (TextInputFiles_FileMngSubmitPathKind3(-3396, g_10662dcc, (uintptr_t)(l_cf0), (uintptr_t)(l_cf0), edx * 4u, out_ecx, out_edx), 0u);
+    t1 = (TextInputFiles_FileMngSubmitPathKind3(-3396, g_10662dcc, (uintptr_t)(&g_10379a00), (uintptr_t)(l_cf0), edx * 4u, out_ecx, out_edx), 0u);
     if (((int32_t)t1) >= 0)
     {
         goto L_10195556;
@@ -145,4 +145,4 @@ E_10195556:;
 #undef l_d04
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsConfig_write_tig_dat(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a4) FsConfig_write_tig_dat(((a0) == 0x1019550fu ? 1u : (a0) == 0x10195515u ? 2u : (a0) == 0x1019551cu ? 3u : (a0) == 0x10195522u ? 4u : (a0) == 0x10195527u ? 5u : (a0) == 0x1019554cu ? 6u : (a0) == 0x10195556u ? 7u : 0u), (struct o_1000be50_v51 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define FsConfig_write_tig_dat(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a4) FsConfig_write_tig_dat(((a0) == 0x1019550fu ? 1u : (a0) == 0x10195515u ? 2u : (a0) == 0x1019551cu ? 3u : (a0) == 0x10195522u ? 4u : (a0) == 0x10195527u ? 5u : (a0) == 0x1019554cu ? 6u : (a0) == 0x10195556u ? 7u : 0u), (struct o_1000be50_v51 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

@@ -371,7 +371,7 @@ E_102d59cf:
     *out_ebx = ebx;
     *out_ebp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4dcu);
-    *out_eax = (CD3DXImage_dtor(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-144))), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    *out_eax = (CD3DXImage_dtor(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-144))), edx, (pnx_sp0_src - 0x4d0u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t127 = xi_ld32(pnx_sp0 + (-16));
     t128 = xi_ld32(pnx_sp0 + (-1236));
     t129 = xi_ld32(pnx_sp0 + (-1240));
@@ -414,7 +414,7 @@ E_102d540c:
     xi_st32(pnx_sp0 + (-1260), (uint32_t)(arg2));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4dcu);
-    t4 = CD3DXImage_Load(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-144))), arg2, arg3, esi, 1u, in_df, in_ebp, ebx, edi, edx, esi, in_fswx, in_zf, ebx, edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = CD3DXImage_Load(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-144))), 1u, arg2, arg3, esi, in_df, in_ebp, ebx, edi, edx, esi, in_fswx, in_zf, ebx, edi, esi, (pnx_sp0_src - 0x4e0u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     if ((int32_t)t4 >= 0)
     {
@@ -629,7 +629,7 @@ E_102d5519:
                 *out_ebx = 0u;
                 *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-180));
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4dcu);
-                t13 = D3DXFindClosestDeviceFormat(0u, XI_CAST(unsigned char *, ecx), 0u, arg8, t12, (uint32_t)(pnx_sp0_src + (uint32_t)(-180)), esi, in_zf, ebx, edi, esi, (pnx_esp - 0x14u), 0u, arg8, t12, (uint32_t)(pnx_sp0_src + (uint32_t)(-180)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                t13 = D3DXFindClosestDeviceFormat(0u, XI_CAST(unsigned char *, ecx), 0u, arg8, t12, (uint32_t)(pnx_sp0_src + (uint32_t)(-180)), esi, in_zf, ebx, edi, esi, (pnx_sp0_src - 0x4e0u), 0u, arg8, t12, (uint32_t)(pnx_sp0_src + (uint32_t)(-180)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t14 = (*out_ecx);
                 t15 = (*out_edx);
                 if (t13 != 0u)
@@ -777,7 +777,7 @@ E_102d5639:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(16));
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x4d8u;
-    t21 = CheckTextureRequirements(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(16)), (uint32_t)(pnx_sp0_src + (uint32_t)(20)), (uint32_t)(pnx_sp0_src + (uint32_t)(24)), (uint32_t)(pnx_sp0_src + (uint32_t)(28)), (uint32_t)(pnx_sp0_src + (uint32_t)(36)), arg10, t20, xi_ld32(pnx_sp0 + (-1244)), ebx, edi, arg8, esi, in_zf, ebx, edi, esi, (pnx_esp - 0x28u), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t21 = CheckTextureRequirements(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(24)), (uint32_t)(pnx_sp0_src + (uint32_t)(28)), (uint32_t)(pnx_sp0_src + (uint32_t)(36)), arg10, t20, (uint32_t)(pnx_sp0_src + (uint32_t)(16)), (uint32_t)(pnx_sp0_src + (uint32_t)(20)), xi_ld32(pnx_sp0 + (-1244)), ebx, edi, arg8, esi, in_zf, ebx, edi, esi, (pnx_sp0_src - 0x4f0u), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t22 = (*out_ecx);
     t23 = (*out_edx);
     if ((int32_t)t21 < 0)
@@ -976,7 +976,7 @@ E_102d57ce:
             *out_ecx = ecx;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4dcu);
-            t74 = D3DXLoadSurfaceFromMemory(0u, loc_18, arg15, 0u, t73, xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t72, (uint32_t)(pnx_sp0_src + (uint32_t)(-1232)), esi + 0x18u, t71, t70, eax, in_ebp, ebx, ecx, edi, edx, esi, ebx, edi, edx, esi, t71, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t74 = D3DXLoadSurfaceFromMemory(0u, t73, (uint32_t)(xi_ld32(esi)), t72, (uint32_t)(pnx_sp0_src + (uint32_t)(-1232)), esi + 0x18u, t70, loc_18, arg15, 0u, t70, eax, in_ebp, ebx, ecx, edi, edx, esi, ebx, edi, edx, esi, t71, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t75 = (*out_ecx);
             t76 = (*out_edx);
             eax = t74;
@@ -1271,7 +1271,7 @@ E_102d5833:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4dcu);
-    t67 = D3DXLoadVolumeFromMemory(loc_1c, arg15, 0u, t66, xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t65, t64, (uint32_t)(pnx_sp0_src + (uint32_t)(-1232)), esi + 0x18u, t63, t62, 0u, ebx, edi, edx, esi, (pnx_esp - 0x30u), t63, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t67 = D3DXLoadVolumeFromMemory(t66, (uint32_t)(xi_ld32(esi)), t65, t64, (uint32_t)(pnx_sp0_src + (uint32_t)(-1232)), esi + 0x18u, t62, loc_1c, arg15, 0u, t62, 0u, ebx, edi, edx, esi, (pnx_sp0_src - 0x4fcu), t63, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t68 = (*out_ecx);
     t69 = (*out_edx);
     eax = t67;
@@ -1351,7 +1351,7 @@ E_102d58c2:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4dcu);
-    t103 = D3DXLoadSurfaceFromMemory(0u, loc_18, arg15, 0u, t102, xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t101, (uint32_t)(pnx_sp0_src + (uint32_t)(-1232)), esi + 0x18u, t100, t99, eax, in_ebp, ebx, ecx, edi, edx, esi, ebx, edi, edx, esi, t100, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t103 = D3DXLoadSurfaceFromMemory(0u, t102, (uint32_t)(xi_ld32(esi)), t101, (uint32_t)(pnx_sp0_src + (uint32_t)(-1232)), esi + 0x18u, t99, loc_18, arg15, 0u, t99, eax, in_ebp, ebx, ecx, edi, edx, esi, ebx, edi, edx, esi, t100, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t104 = (*out_ecx);
     t105 = (*out_edx);
     eax = t103;
@@ -1448,7 +1448,7 @@ E_102d5949:
     xi_st32(pnx_sp0 + (-1260), (uint32_t)(ebx));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-1232));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4dcu);
-    t115 = D3DXFilterTexture(0u, XI_CAST(unsigned char *, edx), ecx, ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-1232)), t114, t113, esi, in_of, in_pf, in_sf, in_zf, edi, esi, (pnx_esp - 0x14u), ebx, t114, t113, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t115 = D3DXFilterTexture(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-1232)), ebx, ebx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, edi, esi, (pnx_sp0_src - 0x4e0u), ebx, t114, t113, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t116 = (*out_edx);
     if ((int32_t)t115 < 0)
     {
@@ -1542,7 +1542,7 @@ E_102d59ef:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4dcu);
-    t96 = D3DXLoadVolumeFromMemory(loc_1c, arg15, 0u, t95, xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t94, t93, (uint32_t)(pnx_sp0_src + (uint32_t)(-1232)), esi + 0x18u, t92, t91, 0u, ebx, edi, edx, esi, (pnx_esp - 0x30u), t92, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t96 = D3DXLoadVolumeFromMemory(t95, (uint32_t)(xi_ld32(esi)), t94, t93, (uint32_t)(pnx_sp0_src + (uint32_t)(-1232)), esi + 0x18u, t91, loc_1c, arg15, 0u, t91, 0u, ebx, edi, edx, esi, (pnx_sp0_src - 0x4fcu), t92, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t97 = (*out_ecx);
     t98 = (*out_edx);
     eax = t96;

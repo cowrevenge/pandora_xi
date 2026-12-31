@@ -37,7 +37,7 @@ L_101c5960: ;
             t3 = xi_ld32(self + (4));
             *out_edx = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            *out_eax = XiFileManager_isReadingFileCB((XI_GLOBAL(uint32_t, 0x10662dccu)), (pnx_esp - 0x10u), t3, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+            *out_eax = XiFileManager_isReadingFileCB((XI_GLOBAL(uint32_t, 0x10662dccu)), (pnx_sp0_src - 0x1cu), t3, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
             t4 = (*out_edx);
             edx = t4;
         }
@@ -52,7 +52,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = xi_ld32(self + (0));
     xi_st32(self + (8), (uint32_t)(0u));
     pnx_esp = pnx_sp0_src - 0xcu;
-    *out_eax = operator_delete(t5, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
+    *out_eax = operator_delete(t5, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
     xi_st32(self + (0), (uint32_t)(0u));
     return;
 }

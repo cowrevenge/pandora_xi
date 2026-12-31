@@ -27,7 +27,7 @@ uintptr_t D3DXCreateVolumeTextureFromResourceExA(uint32_t arg4, uint32_t arg5, u
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n9245 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_100ab9a0_2 *)(uintptr_t)(xi_my + (-16)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_54;
@@ -47,7 +47,7 @@ uintptr_t D3DXCreateVolumeTextureFromResourceExA(uint32_t arg4, uint32_t arg5, u
     uint32_t l_1c;
     uint32_t l_18;
     uintptr_t l_14;
-    struct o_n9245 l_10;
+    struct o_100ab9a0_2 l_10;
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
@@ -69,13 +69,13 @@ uintptr_t D3DXCreateVolumeTextureFromResourceExA(uint32_t arg4, uint32_t arg5, u
     l_4 = in_ebp;
     l_14 = in_esi;
     *out_edx = in_edx;
-    (CD3DXResource_ctor((struct o_102e72fd_0 *)(&l_10)), 0u);
+    (CD3DXResource_ctor((struct o_100ab830_1 *)(&l_10)), 0u);
     t1 = (*out_edx);
     l_18 = 0u;
     l_1c = 1u;
     l_20 = arg3;
     l_24 = arg2;
-    t2 = (XI_AT(68) CD3DXResource_Open(0u, (struct o_102e72fd_0 *)(&l_10), arg2, arg3, 1u, 0u, eax, in_ebp, in_ebx, in_edi, t1, in_esi, (struct o_102e72fd_0 *)in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (XI_AT(-40) CD3DXResource_Open(0u, (struct o_100ab830_1 *)(&l_10), 0u, arg2, arg3, 1u, eax, in_ebp, in_ebx, in_edi, t1, in_esi, (struct o_100ab830_1 *)in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (((int32_t)t2) < 0)

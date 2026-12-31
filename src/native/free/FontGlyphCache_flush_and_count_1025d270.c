@@ -3,7 +3,7 @@
 #include "FontGlyphCache_flush_and_count_1025d270.h"
 #include "FontGlyphCache_reset_dirty_count_1025c8b0.h"
 
-void FontGlyphCache_flush_and_count(struct o_1025d270_0 *self, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t FontGlyphCache_flush_and_count(struct o_1025d270_0 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -14,7 +14,7 @@ void FontGlyphCache_flush_and_count(struct o_1025d270_0 *self, uint32_t in_edx, 
     self->f_40 = (uint8_t)0u;
     self->f_4c = (uint32_t)(t2 + 1u);
     *out_edx = t1;
-    return;
+    return (uint32_t)(t2 + 1u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

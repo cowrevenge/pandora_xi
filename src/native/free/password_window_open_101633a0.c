@@ -1,17 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101633a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101633a0 */
+#define XI_TYPED
 #include "password_window_open_101633a0.h"
 #include "CodeOPENPASSWIN_7XiEventFv_inner_step_shared_step_101633e0.h"
 #include "password_window_open_set_member_helper_101633f0.h"
 
-void password_window_open(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax)
+void password_window_open(struct o_10019250_0 *self, uintptr_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uint32_t t1;
     *out_eax = arg2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((CodeOPENPASSWIN_7XiEventFv_inner_step_shared_step((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2), 0u));
-    (password_window_open_set_member_helper((uint32_t *)(uintptr_t)(uintptr_t)(self), arg3), 0u);
+    t1 = (uint32_t)((uint32_t)(CodeOPENPASSWIN_7XiEventFv_inner_step_shared_step((struct o_10005130_v361 *)self, arg1, arg2, &pnx_callee_eax, &pnx_callee_edx), 0u));
+    (password_window_open_set_member_helper((struct o_10019240_0 *)self, arg3), 0u);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define password_window_open(a0, a1, a2, a3, a4, a5) password_window_open((struct o_10019250_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))

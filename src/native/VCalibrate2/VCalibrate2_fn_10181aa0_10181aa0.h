@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void VCalibrate2_fn_10181aa0(struct VCalibrate2 *self, uint32_t arg1);
+uint32_t VCalibrate2_fn_10181aa0(struct VCalibrate2 *self, uint32_t arg1);

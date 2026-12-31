@@ -14,7 +14,7 @@
 extern uintptr_t CTkTrade_SetTrade(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkTrade_SetTrade(sp, ...) (CTkTrade_SetTrade)(__VA_ARGS__)
 #endif
-void CTkTrade_TradeMoneyCallBack(uintptr_t arg1, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t CTkTrade_TradeMoneyCallBack(uintptr_t arg1, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
@@ -34,16 +34,16 @@ void CTkTrade_TradeMoneyCallBack(uintptr_t arg1, uintptr_t in_edi, uint32_t in_e
     {
         *out_eax = arg1;
         *out_edx = in_edx;
-        t1 = ((uint32_t)CTkTrade_SetTrade(-16, 0x0u, g_10578484, 0u, 0xffffu, arg1, in_edi, in_esi, in_esi, 0xffffu, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t1 = ((uint32_t)CTkTrade_SetTrade(-16, 0x0u, g_10578484, 0u, arg1, arg1, in_edi, in_esi, in_esi, 0xffffu, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef CTkTrade_SetTrade
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkTrade_TradeMoneyCallBack(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CTkTrade_TradeMoneyCallBack((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define CTkTrade_TradeMoneyCallBack(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) CTkTrade_TradeMoneyCallBack((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

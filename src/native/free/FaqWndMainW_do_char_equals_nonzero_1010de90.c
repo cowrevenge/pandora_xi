@@ -415,7 +415,7 @@ E_1010e015:
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
     pnx_esp = pnx_sp0_src - 0x2cu;
-    FaqWndMainW_do_char_equals_nonzero_shared_step(XI_CAST(unsigned char *, loc_1c), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)));
+    FaqWndMainW_do_char_equals_nonzero_shared_step(XI_CAST(unsigned char *, loc_1c), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (pnx_sp0_src - 0x38u));
     *out_ebx = xi_ld32(pnx_sp0 + (-36));
     *out_esi = xi_ld32(pnx_sp0 + (-40));
     *out_edi = xi_ld32(pnx_sp0 + (-44));

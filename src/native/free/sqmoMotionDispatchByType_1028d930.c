@@ -35,23 +35,23 @@ void sqmoMotionDispatchByType(struct o_1028d930_0 *param_1, uintptr_t param_2, u
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t uVar1;
     if (param_1->f_0 == 0x50004)
     {
-        uVar1 = ((XI_AT(-12) sqmoChannelMotion_Dispatch((struct o_10296040_0 *)param_1, param_2, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+        uVar1 = ((XI_AT(-16) sqmoChannelMotion_Dispatch((uintptr_t)param_1, param_2, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
         *out_eax = uVar1;
         return;
     }
     if (param_1->f_0 == 0x50007)
     {
-        uVar1 = sqmoMixerMotion_Sample(-12, 0x0u, 0u, (uintptr_t)param_1, param_2, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (uintptr_t)param_1, param_2, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        uVar1 = sqmoMixerMotion_Sample(-16, 0x0u, 0u, (uintptr_t)param_1, param_2, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (uintptr_t)param_1, param_2, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         *out_eax = uVar1;
         return;
     }
-    *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
-    *out_eax = sq_debug_printf(-12, (uintptr_t)(&g_103ba60c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103ba60c));
+    *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    *out_eax = sq_debug_printf(-28, (uintptr_t)(&g_103ba60c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103ba60c));
     *out_eax = 0;
     return;
 }

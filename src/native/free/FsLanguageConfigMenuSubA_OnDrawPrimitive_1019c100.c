@@ -14,7 +14,7 @@
 extern void FsLanguageConfigMenuSubA_OnDrawPrimitive_step_GetButtonLocate(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define FsLanguageConfigMenuSubA_OnDrawPrimitive_step_GetButtonLocate(sp, ...) (FsLanguageConfigMenuSubA_OnDrawPrimitive_step_GetButtonLocate)(__VA_ARGS__)
 #endif
-void FsLanguageConfigMenuSubA_OnDrawPrimitive(struct o_1019c100_0 *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
+uint32_t FsLanguageConfigMenuSubA_OnDrawPrimitive(struct o_1019c100_0 *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
@@ -43,7 +43,7 @@ L_1019c10d:;
     *out_ebx = (uintptr_t)self;
     *out_eax = eax;
     *out_edx = edx;
-    t1 = (uint32_t)((uint32_t)(FsLanguageConfigMenuSubA_OnDrawPrimitive_step_GetButtonLocate(-8, (uintptr_t)self, loc_10, 0u, 0u, (uintptr_t)((uint8_t *)edi), edx, esi, 0u, &pnx_callee_edi), 0u));
+    t1 = (uint32_t)((uint32_t)(FsLanguageConfigMenuSubA_OnDrawPrimitive_step_GetButtonLocate(-20, (uintptr_t)self, loc_10, 0u, 0u, (uintptr_t)((uint8_t *)edi), edx, esi, 0u, &pnx_callee_edi), 0u));
     t2 = (*out_edx);
     if (((int32_t)((uint32_t)esi + 2u)) < 15)
     {
@@ -57,7 +57,7 @@ L_1019c10d:;
     edx = t2;
     *out_ebx = in_ebx;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef FsLanguageConfigMenuSubA_OnDrawPrimitive_step_GetButtonLocate

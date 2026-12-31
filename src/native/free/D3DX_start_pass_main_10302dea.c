@@ -14,7 +14,7 @@
 extern uintptr_t D3DX_make_funny_pointers(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define D3DX_make_funny_pointers(sp, ...) (D3DX_make_funny_pointers)(__VA_ARGS__)
 #endif
-void D3DX_start_pass_main(void *self, struct o_10302dea_1 *arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx)
+uintptr_t D3DX_start_pass_main(void *self, struct o_10302dea_1 *arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -23,7 +23,7 @@ void D3DX_start_pass_main(void *self, struct o_10302dea_1 *arg1, uint32_t arg2, 
     uintptr_t eax;
     uint32_t edx = in_edx;
     struct o_10302dea_v5 *esi;
-    struct o_102f5da8_v53 *t1;
+    struct o_101f2bb0_v457 *t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -44,7 +44,7 @@ void D3DX_start_pass_main(void *self, struct o_10302dea_1 *arg1, uint32_t arg2, 
             *out_edi = (uintptr_t)arg1;
             *out_eax = eax;
             *out_edx = in_edx;
-            t4 = ((uint32_t)D3DX_make_funny_pointers(-4, 0x0u, eax, 0u, 0u, 0u, edx, (uintptr_t)esi, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_esi));
+            t4 = ((uint32_t)D3DX_make_funny_pointers(-16, 0x0u, eax, 0u, 0u, 0u, edx, (uintptr_t)esi, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_esi));
             t5 = (uint32_t)(*out_edx);
             esi->f_40 = 0u;
             esi->f_44 = 0u;
@@ -78,10 +78,10 @@ void D3DX_start_pass_main(void *self, struct o_10302dea_1 *arg1, uint32_t arg2, 
     }
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef D3DX_make_funny_pointers
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_start_pass_main(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) D3DX_start_pass_main((void *)(uintptr_t)(a0), (struct o_10302dea_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define D3DX_start_pass_main(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) D3DX_start_pass_main((void *)(uintptr_t)(a0), (struct o_10302dea_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

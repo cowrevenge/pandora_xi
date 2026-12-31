@@ -4,7 +4,7 @@
 #include "CYyMotionQue_SetSlotMotion_1001a660.h"
 #include "SqsSePlay_10072290.h"
 
-void KzObject_KzObject_play_blend_motion(uint32_t pnx_entry, struct KzObject *self, uint32_t arg1, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t KzObject_KzObject_play_blend_motion(uint32_t pnx_entry, struct KzObject *self, uint32_t arg1, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
@@ -76,7 +76,7 @@ E_1002ab21:
     *out_eax = eax;
     *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t5 = (CYyMotionQue_SetSlotMotion(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u), arg1, eax, 0x3f800000u, 0x3f800000u, 0u, arg3, 0x3f800000u, 0u, 0u, 0u, edx, (pnx_esp - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t5 = (CYyMotionQue_SetSlotMotion(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u), 0x3f800000u, 0u, arg3, 0x3f800000u, 0u, 0u, 0u, arg1, eax, 0x3f800000u, edx, (pnx_esp - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
@@ -85,5 +85,5 @@ E_1002ab4b:
     *out_esi = xi_ld32(pnx_sp0 + (-8));
     *out_edi = xi_ld32(pnx_sp0 + (-12));
     *out_edx = edx;
-    return;
+    return eax;
 }

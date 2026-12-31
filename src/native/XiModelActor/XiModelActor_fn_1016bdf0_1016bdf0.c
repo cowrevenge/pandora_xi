@@ -114,7 +114,7 @@ E_1016bdf0:
     xi_st32(pnx_sp0 + (-100), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(cow_f2bits(d1)));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa8u);
-    (dbg_draw(arg1, arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), ebx, edi, 0u, (pnx_esp - 0x10u), arg1, pnx_st, pnx_top, 0u), 0u);
+    (dbg_draw(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), ebx, edi, 0u, (pnx_esp - 0x10u), arg1, pnx_st, pnx_top, 0u), 0u);
 E_1016becc:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(0u));

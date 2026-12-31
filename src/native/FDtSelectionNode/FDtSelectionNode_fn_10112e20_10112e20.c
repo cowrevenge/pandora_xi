@@ -122,7 +122,7 @@ E_10112e97:
     *out_eax = t3;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t5 = (XiFileManager_readUserFile((XI_GLOBAL(uint32_t, 0x10662dccu)), t4, 0x104e0f08u, 0x104e0f08u, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (XiFileManager_readUserFile((XI_GLOBAL(uint32_t, 0x10662dccu)), t4, t4, 0x104e0f08u, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_edx);
     if ((int32_t)t5 >= 0)
     {

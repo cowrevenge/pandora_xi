@@ -22,7 +22,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = CXiSchStatus_GetCaster(0u, XI_CAST(unsigned char *, arg1), eax, arg1, edx, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = CXiSchStatus_fn_1018ca20(XI_CAST(struct CXiSchStatus *, arg1), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = CXiSchStatus_fn_1018ca20(XI_CAST(struct CXiSchStatus *, arg1), 0u, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     if (t3 != 0u)
     {

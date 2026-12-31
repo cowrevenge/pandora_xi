@@ -15,7 +15,7 @@ void CTkHelp_OnZoneChange(uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_e
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (CTkHelp_OnZoneChange_call_helper_helper((*out_eax), (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx), 0u);
+    *out_eax = (CTkHelp_OnZoneChange_call_helper_helper((*out_eax), (pnx_sp0_src - 0x8u), &pnx_callee_ecx, out_edx), 0u);
       *out_eax = (KaHelpMes_ResetLoadMes(XI_CAST(uint32_t *, (in_esi + 32u)), 0xffffffff), 0u);
       return;
 /* COW_LIFTED END */

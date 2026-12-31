@@ -14,7 +14,7 @@ void ConfigEffectsMenu_ctor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *ou
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    FsGameConfigMenu_ctor(XI_CAST(unsigned char *, param_1), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx);
+    FsGameConfigMenu_ctor(XI_CAST(unsigned char *, param_1), (*out_edx), (pnx_sp0_src - 0x8u), &pnx_callee_ecx, out_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(0));

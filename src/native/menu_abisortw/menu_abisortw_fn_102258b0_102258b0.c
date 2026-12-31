@@ -12,7 +12,7 @@ void menu_abisortw_fn_102258b0(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (*out_eax), 1u, (*out_eax), (*out_edx), (pnx_esp - 0xcu), out_eax, out_edx), (*out_eax));
+    *out_eax = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (*out_eax), 1u, (*out_eax), (*out_edx), (pnx_esp - 0xcu), out_eax, out_edx);
       *out_eax = (KaMenuAbilityOpenMenu(0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       return;
 /* COW_LIFTED END */

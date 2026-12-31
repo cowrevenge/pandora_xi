@@ -61,7 +61,7 @@ uintptr_t sqSQOWrite(void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_df
 L_1029ce7c:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = sqIOWrite(-20, 0x0u, (uintptr_t)((void *)(*out_ecx)), esi, 1u, 1u, arg1, in_df, in_ebp, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t1 = sqIOWrite(-28, 0x0u, (uintptr_t)((void *)(*out_ecx)), arg1, esi, 1u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t2 = ((void *)(*out_ecx));
     t3 = (*out_edx);
     if (t1 == 1u)
@@ -77,10 +77,10 @@ L_1029ce95:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t13 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    t13 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t14 = (*out_ecx);
     t15 = (*out_edx);
-    t16 = sq_debug_printf(-24, (uintptr_t)(&g_103bc828), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc828));
+    t16 = sq_debug_printf(-28, (uintptr_t)(&g_103bc828), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc828));
     eax = t16;
 L_1029ceb1:;
     return (uint32_t)eax & 0xffffff00u;
@@ -95,7 +95,7 @@ L_1029ce72:;
 L_1029ceb6:;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t4 = sqIOWrite(-36, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uint32_t)esi + 1u, 1u, 1u, arg1, in_df, in_ebp, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t4 = sqIOWrite(-28, 0x0u, (uintptr_t)((void *)(*out_ecx)), arg1, (uint32_t)esi + 1u, 1u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == 1u)
@@ -110,7 +110,7 @@ L_1029ceb6:;
 L_1029ced0:;
     *out_ecx = (uint32_t)esi + 2u;
     *out_edx = edx;
-    t7 = sqIOWrite(-28, 0x0u, (*out_ecx), (uint32_t)esi + 2u, 1u, 1u, arg1, in_df, in_ebp, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t7 = sqIOWrite(-28, 0x0u, (*out_ecx), arg1, (uint32_t)esi + 2u, 1u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t8 = ((void *)(*out_ecx));
     t9 = (*out_edx);
     if (t7 == 1u)
@@ -126,7 +126,7 @@ L_1029ced0:;
 L_1029ceea:;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t10 = sqIOWrite(-28, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uint32_t)esi + 3u, 1u, 1u, arg1, in_df, in_ebp, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t10 = sqIOWrite(-28, 0x0u, (uintptr_t)((void *)(*out_ecx)), arg1, (uint32_t)esi + 3u, 1u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if (t10 == 1u)

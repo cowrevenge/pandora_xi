@@ -6,12 +6,12 @@
 #ifdef XI_JUDGE32
 #include "FsConfigMenu_DrawButtonShape_10196a20.h"
 #ifdef XI_STACK
-#define FsConfigMenu_DrawButtonShape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) (FsConfigMenu_DrawButtonShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
+#define FsConfigMenu_DrawButtonShape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) ((uintptr_t)(uint32_t)(FsConfigMenu_DrawButtonShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
 #else
-#define FsConfigMenu_DrawButtonShape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) (FsConfigMenu_DrawButtonShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
+#define FsConfigMenu_DrawButtonShape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) ((uintptr_t)(uint32_t)(FsConfigMenu_DrawButtonShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
 #endif
 #else
-extern void FsConfigMenu_DrawButtonShape(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+extern uintptr_t FsConfigMenu_DrawButtonShape(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FsConfigMenu_DrawButtonShape(sp, ...) (FsConfigMenu_DrawButtonShape)(__VA_ARGS__)
 #endif
 uintptr_t ConfigEffectsMenu_OnDrawPrimitive(struct o_1019b950_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
@@ -35,32 +35,32 @@ uintptr_t ConfigEffectsMenu_OnDrawPrimitive(struct o_1019b950_0 *self, uint32_t 
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    t1 = self->a_0[8].f_0;
+    t1 = self->f_20;
     *out_eax = t1;
     *out_edx = in_edx;
-    t2 = (FsConfigMenu_DrawButtonShape(-16, (uintptr_t)self, t1, 1u, 2u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx), (*out_eax));
+    t2 = FsConfigMenu_DrawButtonShape(-20, (uintptr_t)self, t1, 1u, 2u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx);
     t3 = (*out_edx);
-    t4 = self->a_0[9].f_0;
-    t5 = (FsConfigMenu_DrawButtonShape(-16, (uintptr_t)self, t4, 3u, 4u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx), (*out_eax));
-    t6 = self->a_0[10].f_0;
+    t4 = self->f_24;
+    t5 = FsConfigMenu_DrawButtonShape(-20, (uintptr_t)self, t4, 3u, 4u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx);
+    t6 = self->f_28;
     *out_edx = t6;
-    (FsConfigMenu_DrawButtonShape(-16, (uintptr_t)self, t6, 6u, 5u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx), (*out_eax));
+    FsConfigMenu_DrawButtonShape(-20, (uintptr_t)self, t6, 6u, 5u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx);
     t7 = (*out_edx);
-    t8 = self->a_0[11].f_0;
+    t8 = self->f_2c;
     *out_eax = t8;
     *out_edx = t7;
-    t9 = (FsConfigMenu_DrawButtonShape(-16, (uintptr_t)self, t8, 7u, 8u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx), (*out_eax));
+    t9 = FsConfigMenu_DrawButtonShape(-20, (uintptr_t)self, t8, 7u, 8u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx);
     t10 = (*out_edx);
-    t11 = self->a_0[12].f_0;
-    t12 = (FsConfigMenu_DrawButtonShape(-16, (uintptr_t)self, t11, 0xau, 9u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx), (*out_eax));
-    t13 = self->a_0[13].f_0;
+    t11 = self->f_30;
+    t12 = FsConfigMenu_DrawButtonShape(-20, (uintptr_t)self, t11, 0xau, 9u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx);
+    t13 = self->f_34;
     *out_edx = t13;
-    (FsConfigMenu_DrawButtonShape(-16, (uintptr_t)self, t13, 0xcu, 0xbu, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx), (*out_eax));
+    FsConfigMenu_DrawButtonShape(-20, (uintptr_t)self, t13, 0xcu, 0xbu, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx);
     t14 = (*out_edx);
-    t15 = self->a_0[14].f_0;
+    t15 = self->f_38;
     *out_eax = t15;
     *out_edx = t14;
-    t16 = (FsConfigMenu_DrawButtonShape(-16, (uintptr_t)self, t15, 0xdu, 0xeu, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx), (*out_eax));
+    t16 = FsConfigMenu_DrawButtonShape(-20, (uintptr_t)self, t15, 0xdu, 0xeu, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_edi, out_edx);
     t17 = (*out_edx);
     *out_edx = t17;
     return t16;

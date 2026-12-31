@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoProcessor_fn_1006d780_1006d780.h"
 
-void CMoProcessor_fn_1006d780(struct o_1001e7d0_1 *arg1, struct o_100235c0_2 *arg2, struct o_1001e7d0_1 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t CMoProcessor_fn_1006d780(struct o_1001e6d0_1 *arg1, struct o_100235c0_2 *arg2, struct o_1001e6d0_1 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -19,8 +19,8 @@ void CMoProcessor_fn_1006d780(struct o_1001e7d0_1 *arg1, struct o_100235c0_2 *ar
     arg1->f_4 = (float)((float)d5);
     d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * ((double)arg2->f_28)) + xi_fr(pnx_fcw, d2 * ((double)arg2->f_18))) + xi_fr(pnx_fcw, d4 * ((double)arg2->f_8))) + ((double)arg2->f_38));
     arg1->f_8 = (float)((float)d6);
-    return;
+    return (uintptr_t)arg2;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoProcessor_fn_1006d780(a0, a1, a2, a3, a4, a5) CMoProcessor_fn_1006d780((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_100235c0_2 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5))
+#define CMoProcessor_fn_1006d780(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)CMoProcessor_fn_1006d780((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_100235c0_2 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5)))

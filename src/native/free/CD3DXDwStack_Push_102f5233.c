@@ -49,7 +49,7 @@ L_102f525d: ;
         while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
         t5 = xi_ld32(self + (0));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        operator_delete(t5, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
+        operator_delete(t5, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
     }
     xi_st32(self + (8), (uint32_t)(xi_ld32(self + (8)) + 0x10u));
     xi_st32(self + (0), (uint32_t)(ebp));

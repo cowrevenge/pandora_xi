@@ -33,12 +33,12 @@ uint32_t recv_0x082_guild_buy(uintptr_t arg3, uintptr_t in_df, uint32_t in_eax, 
 #define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(uint32_t *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(uint32_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10077ed0_v112 *)(uintptr_t)(xi_my + (-84)))
+#define l_54 (*(struct o_10077ed0_v111 *)(uintptr_t)(xi_my + (-84)))
 #else
     uintptr_t l_60;
     uint32_t l_5c;
     uint32_t l_58;
-    struct o_10077ed0_v112 l_54;
+    struct o_10077ed0_v111 l_54;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ecx = 0u;
@@ -71,11 +71,11 @@ uint32_t recv_0x082_guild_buy(uintptr_t arg3, uintptr_t in_df, uint32_t in_eax, 
     }
     if (((struct o_101ec660_0 *)arg3)->f_7 == 0xfbu)
     {
-        ecx = g_10578158;
+        ecx = (uintptr_t)g_10578158;
         ebx = ((uint32_t)arg3 & 0xffffff00u) | ((struct o_101ec660_0 *)arg3)->f_7;
         goto L_101ec6a9;
     }
-    ecx = g_10578158;
+    ecx = (uintptr_t)g_10578158;
     ebx = ((uint32_t)arg3 & 0xffffff00u) | ((struct o_101ec660_0 *)arg3)->f_7;
     if (((uint8_t)ebx) == 0xfdu)
     {
@@ -85,7 +85,7 @@ uint32_t recv_0x082_guild_buy(uintptr_t arg3, uintptr_t in_df, uint32_t in_eax, 
     *out_ebx = ebx;
     *out_eax = in_eax;
     *out_edx = in_edx;
-    t1 = ChatLog_AddMessage7Code37B(92, ecx, 0x9bu, 0u, in_df, in_ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0x9bu, 0u, 0u, out_eax, out_edx, 0u);
+    t1 = ChatLog_AddMessage7Code37B(-100, (uintptr_t)((struct o_100024f0_v63 *)ecx), 0x9bu, 0u, in_df, in_ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0x9bu, 0u, 0u, out_eax, out_edx, 0u);
     t2 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t2;
@@ -95,7 +95,7 @@ L_101ec697:;
     *out_ebx = ebx;
     *out_eax = in_eax;
     *out_edx = in_edx;
-    t3 = ChatLog_AddMessage7Code37B(-100, ecx, 0x9au, 0u, in_df, in_ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0x9au, 0u, 0u, out_eax, out_edx, 0u);
+    t3 = ChatLog_AddMessage7Code37B(-100, (uintptr_t)((struct o_100024f0_v63 *)ecx), 0x9au, 0u, in_df, in_ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0x9au, 0u, 0u, out_eax, out_edx, 0u);
     t4 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t4;
@@ -105,7 +105,7 @@ L_101ec6a9:;
     *out_ebx = ebx;
     *out_eax = in_eax;
     *out_edx = in_edx;
-    t5 = ChatLog_AddMessage7Code37B(-100, ecx, 0xa3u, 0u, in_df, in_ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0xa3u, 0u, 0u, out_eax, out_edx, 0u);
+    t5 = ChatLog_AddMessage7Code37B(-100, (uintptr_t)((struct o_100024f0_v63 *)ecx), 0xa3u, 0u, in_df, in_ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0xa3u, 0u, 0u, out_eax, out_edx, 0u);
     t6 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t6;
@@ -121,7 +121,7 @@ L_101ec6bb:;
     *out_ebx = arg3;
     *out_eax = (uint32_t)eax;
     *out_edx = in_edx;
-    t7 = ChatLog_AddMessage7Code37B(-100, g_10578158, 0x81u, 0u, in_df, in_ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0x81u, 0u, 0u, out_eax, out_edx, 0u);
+    t7 = ChatLog_AddMessage7Code37B(-100, (uintptr_t)g_10578158, 0x81u, 0u, in_df, in_ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0x81u, 0u, 0u, out_eax, out_edx, 0u);
     t8 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t8;
@@ -175,7 +175,7 @@ L_101ec6da:;
         *out_ebx = arg3;
         *out_eax = (uint32_t)eax;
         *out_edx = edx;
-        t11 = ChatLog_AddMessage7Code37B(-100, g_10578158, 0x83u, 0u, in_df, in_ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0x83u, 0u, 0u, out_eax, out_edx, 0u);
+        t11 = ChatLog_AddMessage7Code37B(-100, (uintptr_t)g_10578158, 0x83u, 0u, in_df, in_ebp, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0x83u, 0u, 0u, out_eax, out_edx, 0u);
         t12 = (*out_edx);
         eax = t11;
         edx = t12;

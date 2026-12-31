@@ -15,13 +15,13 @@
 extern void Iw_show_menu_and_wait(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define Iw_show_menu_and_wait(sp, ...) (Iw_show_menu_and_wait)(__VA_ARGS__)
 #endif
-void IwErrorConst(uintptr_t *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void IwErrorConst(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = (uintptr_t)param_1;
-    ((XI_AT(-8) IwSetErrorStringMain_wrapper(((uintptr_t *)(*out_eax)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
-    (Iw_show_menu_and_wait(-8, g_10668ff4, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+    *out_eax = param_1;
+    ((XI_AT(-8) IwSetErrorStringMain_wrapper((*out_eax), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    (Iw_show_menu_and_wait(-12, g_10668ff4, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
     *out_eax = 0;
     return;
 }
@@ -29,4 +29,4 @@ void IwErrorConst(uintptr_t *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, ui
 #undef Iw_show_menu_and_wait
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define IwErrorConst(a0, a1, a2, a3, a4) (XI_SP(a1) IwErrorConst((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define IwErrorConst(a0, a1, a2, a3, a4) (XI_SP(a1) IwErrorConst((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

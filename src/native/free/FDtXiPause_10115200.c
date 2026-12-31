@@ -6,8 +6,11 @@
 
 uint32_t FDtXiPause()
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+
     uint32_t pnx_callee_eax = 0u;
-(FDtXi_clear_work_area(), 0u);
+(FDtXi_clear_work_area(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi), 0u);
 
     const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x104E1B6Cu));
     if (ecx == 0u)

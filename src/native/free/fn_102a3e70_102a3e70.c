@@ -34,34 +34,34 @@ void fn_102a3e70(void *self, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out
     *out_eax = eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = sq_debug_printf(-12, (uintptr_t)(&g_103b27fc), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27fc));
+    t1 = sq_debug_printf(-16, (uintptr_t)(&g_103b27fc), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27fc));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     arg_0x4 = (uintptr_t)(&g_103bd954);
     *out_edx = t3;
-    sq_debug_printf(-4, t2, out_eax, out_ecx, out_edx, t2);
+    sq_debug_printf(-16, t2, out_eax, out_ecx, out_edx, t2);
     return;
     return;
 L_102a3e9f:;
-    if (((struct o_102a3e70_v14 *)eax)->f_34 != 0u)
+    if (((struct o_1009d0f0_v270 *)eax)->f_34 != 0u)
     {
-        ecx = ((struct o_102a3e70_v14 *)eax)->f_34;
+        ecx = ((struct o_1009d0f0_v270 *)eax)->f_34;
         goto L_102a3eca;
     }
-    ecx = ((struct o_102a3e70_v14 *)eax)->f_34;
-    *out_eax = (uintptr_t)((struct o_102a3e70_v14 *)eax);
+    ecx = ((struct o_1009d0f0_v270 *)eax)->f_34;
+    *out_eax = (uintptr_t)((struct o_1009d0f0_v270 *)eax);
     *out_ecx = ecx;
     *out_edx = in_edx;
-    t4 = sq_debug_printf(-12, (uintptr_t)(&g_103b27fc), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27fc));
+    t4 = sq_debug_printf(-16, (uintptr_t)(&g_103b27fc), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27fc));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     arg_0x4 = (uintptr_t)(&g_103bd910);
     *out_edx = t6;
-    sq_debug_printf(-4, t5, out_eax, out_ecx, out_edx, t5);
+    sq_debug_printf(-16, t5, out_eax, out_ecx, out_edx, t5);
     return;
     return;
 L_102a3eca:;
-    ((struct o_102a3e70_v14 *)eax)->f_34 = (uint32_t)(ecx - 1u);
+    ((struct o_1009d0f0_v270 *)eax)->f_34 = (uint32_t)(ecx - 1u);
     return;
 }
 

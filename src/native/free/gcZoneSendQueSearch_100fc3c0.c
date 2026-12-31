@@ -92,7 +92,7 @@ L_100fc495: ;
     *out_ecx = ecx;
     *out_edx = arg3;
     xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = enQueSearch2(0u, eax + 0x10u, esi, arg2, arg3, eax, in_ebp, ecx, in_edi, edx, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t6 = enQueSearch2(0u, arg3, eax + 0x10u, esi, arg2, eax, in_ebp, ecx, in_edi, edx, edx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t7 = in_ecx;
     t8 = machine_edx;
     if (t6 != 0u)

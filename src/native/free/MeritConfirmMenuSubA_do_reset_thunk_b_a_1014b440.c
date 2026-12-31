@@ -25,7 +25,7 @@ uint32_t MeritConfirmMenuSubA_do_reset_thunk_b_a(uintptr_t arg1, uintptr_t in_ed
     uintptr_t t4;
     uintptr_t t5;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-8) CTkMenuResource_get_entry((struct o_101c8020_0 *)g_10578428, arg1, 0u, 0u, 0u, esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    t1 = ((XI_AT(-8) CTkMenuResource_get_entry((struct o_101491a0_v539 *)g_10578428, arg1, 0u, 0u, 0, esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t2 = (*out_edx);
     if (t1 != 0)
     {

@@ -40,7 +40,7 @@ double d10;
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t1 = CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_sp0_src - 0x1cu), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg_0x4) + (0));
     t4 = arg_0x4;

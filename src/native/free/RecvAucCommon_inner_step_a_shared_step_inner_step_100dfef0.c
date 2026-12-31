@@ -17,7 +17,7 @@ void RecvAucCommon_inner_step_a_shared_step_inner_step(uintptr_t param_1)
                 iVar2 = iVar2 + 1;
             }
         }
-        ((struct o_1005e140_0 *)param_1)->f_10 = iVar2;
+        ((struct o_1000c050_v3 *)param_1)->f_10 = iVar2;
     }
     return;
 }

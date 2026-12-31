@@ -119,7 +119,7 @@ E_101f836e:
 E_101f8376:
             *out_edx = in_edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-            (GotoCallBack(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (GotoCallBack(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, (*out_ebp), (*out_esi), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t1 = (*out_ecx);
             t2 = (*out_edx);
             ecx = t1;
@@ -253,7 +253,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
         *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x164u);
         *out_edx = t39;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t41 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), arg2, 1u, edx, (pnx_esp - 0x14u), arg2, 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t41 = chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), arg2, 1u, edx, (pnx_esp - 0x14u), arg2, 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t42 = (*out_ecx);
         t43 = (*out_edx);
         if (t41 != 0u)
@@ -265,7 +265,7 @@ E_101f85c6:
             *out_ebx = 0u;
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t44 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), arg2, 1u, edx, (pnx_esp - 0x14u), arg2, 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            t44 = chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), arg2, 1u, edx, (pnx_esp - 0x14u), arg2, 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             xi_st32(self + (184), (uint32_t)(0u));
             xi_st32(self + (180), (uint32_t)(t44));
         }

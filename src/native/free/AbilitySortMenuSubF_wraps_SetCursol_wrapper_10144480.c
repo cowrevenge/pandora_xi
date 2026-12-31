@@ -21,7 +21,7 @@ extern void AbilitySortMenuSubF_wraps_SetCursol(uintptr_t, uintptr_t, uintptr_t,
 #else
 extern void AbilitySortMenuSubF_OnKeyDown_shared_step(uintptr_t);
 #endif
-void AbilitySortMenuSubF_wraps_SetCursol_wrapper(struct o_10144480_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t AbilitySortMenuSubF_wraps_SetCursol_wrapper(struct o_10144480_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
@@ -29,20 +29,20 @@ void AbilitySortMenuSubF_wraps_SetCursol_wrapper(struct o_10144480_0 *self, uint
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t10;
-    struct o_10144480_4 *t2;
+    struct o_10144190_1 *t2;
     uint32_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
-    struct o_10144480_4 *t7;
+    struct o_10144190_1 *t7;
     uint32_t t8;
     uintptr_t t9;
     if (self->f_18 == 1u)
     {
-        eax = self->f_18 - 1u;
+        eax = (uint32_t)self->f_18 - 1u;
         goto L_10144496;
     }
-    eax = self->f_18 - 1u;
+    eax = (uint32_t)self->f_18 - 1u;
     if (((uint32_t)eax) != 1u)
     {
         eax = ((uint32_t)eax) - 1u;
@@ -52,17 +52,17 @@ void AbilitySortMenuSubF_wraps_SetCursol_wrapper(struct o_10144480_0 *self, uint
     eax = ((uint32_t)eax) - 1u;
     *out_eax = (uint32_t)eax;
     t1 = (uint32_t)((uint32_t)(AbilitySortMenuSubF_OnKeyDown_shared_step((uintptr_t)self), 0u));
-    t2 = ((struct o_10144480_4 *)(*out_ecx));
+    t2 = ((struct o_10144190_1 *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     t4 = (AbilitySortMenuSubF_wraps_SetCursol(-8, (uintptr_t)t2, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
     t5 = (*out_edx);
     *out_edx = t5;
-    return;
+    return t4;
 L_10144496:;
     *out_eax = (uint32_t)eax;
     t6 = (uint32_t)((uint32_t)(AbilitySortMenuSubF_OnKeyDown_shared_step((uintptr_t)self), 0u));
-    t7 = ((struct o_10144480_4 *)(*out_ecx));
+    t7 = ((struct o_10144190_1 *)(*out_ecx));
     t8 = (uint32_t)(*out_edx);
     *out_edx = t8;
     t9 = (AbilitySortMenuSubF_wraps_SetCursol(-8, (uintptr_t)t7, 2u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
@@ -71,11 +71,11 @@ L_10144496:;
     edx = t10;
 L_101444a2:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef AbilitySortMenuSubF_wraps_SetCursol
 #undef AbilitySortMenuSubF_OnKeyDown_shared_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define AbilitySortMenuSubF_wraps_SetCursol_wrapper(a0, a1, a2, a3, a4, a5) (XI_SP(a2) AbilitySortMenuSubF_wraps_SetCursol_wrapper((struct o_10144480_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define AbilitySortMenuSubF_wraps_SetCursol_wrapper(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) AbilitySortMenuSubF_wraps_SetCursol_wrapper((struct o_10144480_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

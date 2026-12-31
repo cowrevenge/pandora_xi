@@ -24,7 +24,7 @@ void YmAttachments_YmAttachments_GetTargetYmObject(uintptr_t *out_eax, uintptr_t
         *out_eax = 0;
         return;
     }
-    *out_eax = iVar1->a_34[15].f_0;
+    *out_eax = iVar1->a_34[15];
     return;
 }
 

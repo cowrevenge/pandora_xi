@@ -87,7 +87,7 @@ E_102a51e4:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x38u;
-    sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 4u, 1u, edi, edi, edx, esi, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), edi, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 4u, 1u, edi, edx, esi, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     ecx = t4;
@@ -140,7 +140,7 @@ E_102a522d:
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-80));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t11 = sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 1u, 0x50u, edi, edi, edx, esi, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t11 = sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 1u, 0x50u, edi, edx, esi, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     ecx = t12;

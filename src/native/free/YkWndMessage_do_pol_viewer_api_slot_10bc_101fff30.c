@@ -6,7 +6,7 @@
 #include "YkWndMessage_do_MsgOperation_InitNormalReplyOperation_wrapper_d_100f7230.h"
 #include "pol_viewer_api_slot_10bc_1031120e.h"
 
-void YkWndMessage_do_pol_viewer_api_slot_10bc(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndMessage_do_pol_viewer_api_slot_10bc(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xa8u;
@@ -64,7 +64,7 @@ E_101fff60:
     *out_esi = xi_ld32(pnx_sp0 + (-132));
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101fff6a: ;
 E_101fff6a:
     xi_st32(pnx_sp0 + (-136), (uint32_t)(in_edi));
@@ -84,7 +84,7 @@ E_101fff6a:
     *out_eax = arg1;
     *out_edx = arg3;
     pnx_esp = pnx_sp0_src - 0x88u;
-    t5 = (uint32_t)(uintptr_t)(YkWndMessage_do_MsgOperation_InitNormalReplyOperation_wrapper_d(arg1, arg2, arg3, arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x53u), (pnx_esp - 0x24u)));
+    t5 = (uint32_t)(uintptr_t)(YkWndMessage_do_MsgOperation_InitNormalReplyOperation_wrapper_d(arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x53u), 0x101ff920u, 0x15u, arg3, (pnx_esp - 0x24u)));
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
@@ -109,7 +109,7 @@ E_101fffcf:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x84u);
-            t7 = (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x10u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            t7 = KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x10u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
             t8 = (*out_edx);
             eax = t7;
             edx = t8;
@@ -122,5 +122,5 @@ E_101fffe0:
     *out_esi = xi_ld32(pnx_sp0 + (-132));
     *out_edi = edi;
     *out_edx = edx;
-    return;
+    return eax;
 }

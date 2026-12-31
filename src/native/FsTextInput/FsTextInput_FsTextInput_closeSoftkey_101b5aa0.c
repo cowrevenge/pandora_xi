@@ -7,7 +7,7 @@
 #include "FsSkb_Close_101aeb80.h"
 #include "config_get_value_10193850.h"
 
-void FsTextInput_FsTextInput_closeSoftkey(struct FsTextInput *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsTextInput_FsTextInput_closeSoftkey(struct FsTextInput *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -78,7 +78,7 @@ L_101b5ae1: ;
     self->field_0xf100 = (uint8_t)(0u);
 ;
     *out_edx = edx;
-    return;
+    return eax;
 L_101b5ad6: ;
     *out_eax = eax;
     *out_edx = edx;

@@ -36,7 +36,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = YkWndSearchMain_YkWndSearchMain_do_search_menu_get_string_id(XI_CAST(struct YkWndSearchMain *, (*out_ecx)), t2, t2, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = YkWndSearchMain_YkWndSearchMain_do_search_menu_get_string_id(XI_CAST(struct YkWndSearchMain *, (*out_ecx)), t2, t2, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if ((int32_t)t3 < 0) goto L_1020c242;

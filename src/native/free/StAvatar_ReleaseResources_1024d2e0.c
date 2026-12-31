@@ -38,7 +38,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (StModelItem_ClearModelItem(arg1 + 0xccu, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t1 = (StModelItem_ClearModelItem(arg1 + 0xccu, (pnx_sp0_src - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (arg2 == 0u)
@@ -68,7 +68,7 @@ L_1024d319: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t7 = StChannelItemClear(ecx, (pnx_esp - 0x10u));
+    t7 = StChannelItemClear(ecx, (pnx_sp0_src - 0x18u));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (edi != 1u)
@@ -140,7 +140,7 @@ L_1024d38c: ;
     {
         eax = xi_ld32(XI_PTR(unsigned char *, esi + (XI_GLOBAL(uint32_t, 0x1099d200u))));
         pnx_esp = pnx_sp0_src - 0x8u;
-        sqMemFree(eax, 0x1038969cu, 0x160u, 0u, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        sqMemFree(eax, 0x1038969cu, 0x160u, 0u, (pnx_sp0_src - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t18 = (XI_GLOBAL(uint32_t, 0x1099d200u));
         xi_st32(XI_PTR(unsigned char *, esi + t18), (uint32_t)(0u));
         t19 = (XI_GLOBAL(uint32_t, 0x1099d200u));
@@ -157,7 +157,7 @@ L_1024d38c: ;
     {
         eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2364));
         pnx_esp = pnx_sp0_src - 0x10u;
-        sqMemFree(eax, 0x1038969cu, 0x167u, 0u, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        sqMemFree(eax, 0x1038969cu, 0x167u, 0u, (pnx_sp0_src - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2364), (uint32_t)(0u));
         xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2380), (uint32_t)(0u));
     }

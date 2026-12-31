@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_post_process_prepass_10305300.h"
 
-void D3DX_post_process_prepass(uint32_t pnx_entry, uintptr_t self, uint32_t arg4, uint32_t *arg6, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10305300_11 *machine_ebx, uintptr_t *machine_edi, struct o_10305300_13 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t D3DX_post_process_prepass(uint32_t pnx_entry, uintptr_t self, uint32_t arg4, uint32_t *arg6, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10305300_11 *machine_ebx, uintptr_t *machine_edi, struct o_10305300_13 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -32,7 +32,7 @@ void D3DX_post_process_prepass(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
     uintptr_t t13;
     uint32_t t2;
     uint32_t t3;
-    struct o_10049520_v14 *t4;
+    struct o_100446a0_v307 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;
@@ -185,7 +185,7 @@ E_1030532f:;
     E_1030535a:;
         t11 = ((struct o_10305300_v79 *)ebx)->f_1a4;
         arg_0x4 = (uint32_t)((uint32_t)eax - (uint32_t)ecx);
-        t12 = ((uint32_t)ecx * 4u) + (uint32_t)((struct o_102613c0_v66 *)esi)->f_c;
+        t12 = ((uint32_t)ecx * 4u) + (uint32_t)((struct o_101630e0_0 *)esi)->f_c;
         *out_edx = (uintptr_t)t11;
         XI_CALL_AT(-16, (uintptr_t)t11->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)ecx, (uintptr_t)((struct o_10305300_v79 *)ebx), (uintptr_t)t12, (uintptr_t)0u, (uintptr_t)((uint32_t)((uint32_t)((uint32_t)eax - (uint32_t)ecx))));
         t13 = (*out_edx);
@@ -210,7 +210,7 @@ E_1030538b:;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return (uint32_t)eax;
 }
 
 #undef a_4

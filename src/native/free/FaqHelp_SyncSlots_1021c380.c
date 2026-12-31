@@ -139,7 +139,7 @@ E_1021c469:
 E_1021c473:
                 *out_eax = eax;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t21 = (uint32_t)(uintptr_t)(KmItem_fn_1021c350((struct KmItem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
+    t21 = (uint32_t)(uintptr_t)(KmItem_fn_1021c350((struct KmItem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebp, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
                 t22 = (*out_ecx);
                 eax = t21;
                 ecx = t22;

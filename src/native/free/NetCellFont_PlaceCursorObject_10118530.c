@@ -4,20 +4,20 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "MenuPanels_InitDrawRect_10234630.h"
 
-void NetCellFont_PlaceCursorObject(struct o_10118530_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t NetCellFont_PlaceCursorObject(struct o_10118530_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_10118530_v3 *t1;
+    uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     if (self->f_88 != 0)
     {
         eax = (uintptr_t)self->f_88;
@@ -25,16 +25,16 @@ void NetCellFont_PlaceCursorObject(struct o_10118530_0 *self, uintptr_t arg1, ui
         edx = in_edx;
         goto L_10118551;
     }
-    t1 = ((struct o_10118530_v3 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(0x2cu), out_eax, out_ecx, out_edx)));
+    t1 = (XI_AT(-12) Allocator_Generic(XI_ROOM(0x2cu), out_eax, out_ecx, out_edx));
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
-    self->f_88 = t1;
+    self->f_88 = (struct o_10118530_v3 *)t1;
     if (t1 == 0)
     {
-        eax = (uintptr_t)t1;
+        eax = t1;
         goto L_101185b1;
     }
-    eax = (uintptr_t)t1;
+    eax = t1;
     ecx = t2;
     edx = t3;
 L_10118551:;
@@ -51,15 +51,15 @@ L_10118551:;
     t5 = ((uint32_t)((int16_t)self->f_40)) - ((uint32_t)ecx);
     *out_eax = (uint32_t)eax;
     t6 = (MenuPanels_InitDrawRect((struct o_10234630_0 *)self->f_88, (uint32_t)eax, (uint32_t)ecx, t5, t4, (uint32_t)((int16_t)arg1)), 0u);
-    return;
+    return t6;
 L_10118591:;
     t7 = ((uint32_t)((int16_t)self->f_40)) - ((uint32_t)ecx);
     *out_eax = (uint32_t)eax;
     t8 = (MenuPanels_InitDrawRect((struct o_10234630_0 *)self->f_88, (uint32_t)eax, (uint32_t)ecx, t7, (uint32_t)((int16_t)((uint32_t)edx)), (uint32_t)((int16_t)arg1)), 0u);
     eax = t8;
 L_101185b1:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_PlaceCursorObject(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) NetCellFont_PlaceCursorObject((struct o_10118530_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define NetCellFont_PlaceCursorObject(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) NetCellFont_PlaceCursorObject((struct o_10118530_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

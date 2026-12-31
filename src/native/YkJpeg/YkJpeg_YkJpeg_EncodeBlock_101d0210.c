@@ -76,7 +76,7 @@ L_101d0279: ;
     t2 = (edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, edi * 2u + edx));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = YkJpeg_HuffBlock(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_out)), t2, t1, t2, (pnx_esp - 0xcu), t1, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = YkJpeg_HuffBlock(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_out)), t2, t1, t2, (pnx_sp0_src - 0x24u), t1, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     if (edi != 0u)
     {
@@ -158,7 +158,7 @@ L_101d0302: ;
         t11 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg_0x8) + (0));
         t12 = (arg_0x8 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, loc_8) + (0));
         pnx_esp = pnx_sp0_src - 0x18u;
-        (YkJpeg_HuffBlock(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_out)), t12, t11, t11, (pnx_esp - 0xcu), t11, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (YkJpeg_HuffBlock(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_out)), t12, t11, t11, (pnx_sp0_src - 0x18u), t11, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
     return;
 }

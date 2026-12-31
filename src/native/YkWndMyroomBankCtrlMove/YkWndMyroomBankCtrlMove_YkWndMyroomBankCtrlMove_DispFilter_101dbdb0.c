@@ -54,7 +54,7 @@ L_101dbdd3: ;
 L_101dbdea: ;
     t2 = (in_edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = CTkEquip_IsEquipment(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781a8u))), t2, eax, in_ebx, t2, (pnx_esp - 0xcu), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = CTkEquip_IsEquipment(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781a8u))), t2, eax, in_ebx, t2, (pnx_sp0_src - 0x14u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     if ((uint8_t)t3 == 0u)
     {

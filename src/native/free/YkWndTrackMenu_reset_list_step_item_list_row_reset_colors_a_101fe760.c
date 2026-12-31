@@ -70,7 +70,7 @@ void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a(uint32_t pnx_en
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
-    uintptr_t t14;
+    uint32_t t14;
     uintptr_t t15;
     uint32_t t16;
     uintptr_t t17;
@@ -84,7 +84,7 @@ void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a(uint32_t pnx_en
     uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uint32_t t9;
     switch (pnx_entry)
     {
@@ -607,7 +607,7 @@ E_101fe784:;
             E_101fe7b8:;
                 *out_eax = eax;
                 *out_edx = edx;
-                t8 = (item_list_row_reset_colors((struct o_101f4af0_0 *)ebx, out_edx), 0u);
+                t8 = item_list_row_reset_colors((struct o_101f4af0_0 *)ebx, out_edx);
                 t9 = (uint32_t)(*out_edx);
                 if (esi != 1u)
                 {

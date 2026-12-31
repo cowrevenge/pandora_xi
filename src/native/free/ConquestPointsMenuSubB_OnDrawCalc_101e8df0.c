@@ -4,11 +4,11 @@
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "ConquestPointsMenuSubB_do_menu_get_scaled_screen_position_101e8d20.h"
 
-void ConquestPointsMenuSubB_OnDrawCalc(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t ConquestPointsMenuSubB_OnDrawCalc(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
@@ -32,7 +32,7 @@ uint32_t eax;
     }
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, (pnx_sp0_src - 0x1cu), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     if ((int16_t)xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663648u))) + (28)) <= (int32_t)(uint32_t)((int32_t)((uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u))) - (uint32_t)((int32_t)(uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u))) >> 0x1fu)) >> 1u))
     {
         eax = (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u)));
@@ -59,7 +59,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));
     *out_edx = t2;
-    return;
+    return t1;
 L_101e8e74: ;
     if ((int16_t)xi_ld16(pnx_sp0 + (-8)) > (int32_t)(uint32_t)((int32_t)(eax - edx) >> 1u))
     {
@@ -85,5 +85,5 @@ L_101e8e74: ;
 L_101e8e96: ;
     *out_ebx = in_ebx;
     *out_edx = edx;
-    return;
+    return eax;
 }

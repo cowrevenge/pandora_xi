@@ -1,48 +1,58 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fdfb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fdfb0 */
+#define XI_TYPED
 #include "menu_do_menu_button_draw_text_shadow_step_module_do_qsort_100fdfb0.h"
 #include "get_do_OnDrawPrimitive_inner_step_shared_step_a_shared_step_100fdf80.h"
 #include "get_do_module_do_qsort_shared_step_100fdf20.h"
 #include "module_do_qsort_100fde80.h"
 
-uint32_t menu_do_menu_button_draw_text_shadow_step_module_do_qsort(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uintptr_t menu_do_menu_button_draw_text_shadow_step_module_do_qsort(void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t *arg3, uintptr_t in_eax, uintptr_t in_ebx, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x70u;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-;
-    xi_st32(pnx_sp0 + (-100), (uint32_t)(in_ebx));
-    if ((uint8_t)arg1 == 0u)
+    XI_ENTER
+#ifdef XI_STACK
+#define l_70 (*(uintptr_t *)(uintptr_t)(xi_my + (-112)))
+#define l_6c (*(uintptr_t *)(uintptr_t)(xi_my + (-108)))
+#define l_68 (*(uint32_t *)(uintptr_t)(xi_my + (-104)))
+#define l_64 (*(uintptr_t *)(uintptr_t)(xi_my + (-100)))
+#define l_60 (*(struct o_n16841 *)(uintptr_t)(xi_my + (-96)))
+#else
+    uintptr_t l_70;
+    uintptr_t l_6c;
+    uint32_t l_68;
+    uintptr_t l_64;
+    struct o_n16841 l_60;
+#endif
+    double pnx_callee_st[8] = {0.0};
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    l_64 = in_ebx;
+    if (((uint8_t)arg1) == 0u)
     {
         eax = in_eax;
         goto L_100fdfff;
     }
-    if (arg2 == 0u)
+    if (arg2 == 0)
     {
         eax = arg2;
         goto L_100fdfff;
     }
-    xi_st32(pnx_sp0 + (-104), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-108), (uint32_t)(arg2));
-    xi_st32(pnx_sp0 + (-112), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-96))));
-    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-96));
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    l_68 = in_esi;
+    l_6c = arg2;
+    l_70 = (uintptr_t)(&l_60);
+    *out_eax = (uintptr_t)(&l_60);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x74u);
-    t1 = module_do_qsort(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-96)), arg2, in_esi, in_ebx, xi_ld32(pnx_sp0 + (-96)), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = (XI_AT(-116) module_do_qsort(((void *)(*out_ecx)), (struct o_100fde80_1 *)(&l_60), (uintptr_t *)arg2, in_esi, in_ebx, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if (arg3 == 0u)
+    if (arg3 == 0)
     {
         eax = t1;
         ecx = t2;
@@ -50,25 +60,32 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x74u);
     else
     {
         edx = t3;
-        xi_st32(pnx_sp0 + (-108), (uint32_t)(arg1));
-        xi_st32(pnx_sp0 + (-112), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-96))));
-        pnx_esp = pnx_sp0_src - 0x3cu;
-        t4 = get_do_OnDrawPrimitive_inner_step_shared_step_a_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-96)), arg1);
+        l_6c = arg1;
+        l_70 = (uintptr_t)(&l_60);
+        t4 = get_do_OnDrawPrimitive_inner_step_shared_step_a_shared_step((struct o_100fdf80_0 *)(&l_60), arg1);
         t5 = (*out_ecx);
-        xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t4));
+        *arg3 = t4;
         eax = t4;
         ecx = t5;
     }
-    xi_st32(pnx_sp0 + (-108), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-112), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-96))));
+    l_6c = arg1;
+    l_70 = (uintptr_t)(&l_60);
     *out_ebx = arg1;
-    pnx_esp = pnx_sp0_src - 0x68u;
-    t6 = get_do_module_do_qsort_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-96)), arg1, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    *out_ebx = xi_ld32(pnx_sp0 + (-100));
-    *out_esi = xi_ld32(pnx_sp0 + (-104));
+    t6 = get_do_module_do_qsort_shared_step((struct o_100fdf20_0 *)(&l_60), arg1, eax, out_ecx, out_edx);
+    *out_ebx = l_64;
+    *out_esi = l_68;
     return t6;
-L_100fdfff: ;
+L_100fdfff:;
     *out_ebx = in_ebx;
-    return eax & 0xffffff00u;
+    return (uint32_t)eax & 0xffffff00u;
     return eax;
 }
+
+#undef l_60
+#undef l_64
+#undef l_68
+#undef l_6c
+#undef l_70
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_do_menu_button_draw_text_shadow_step_module_do_qsort(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) menu_do_menu_button_draw_text_shadow_step_module_do_qsort((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

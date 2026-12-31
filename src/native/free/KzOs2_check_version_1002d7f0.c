@@ -6,7 +6,7 @@
 #include "Kz_check_version_noop_10017d50.h"
 #include "YmScheduler_fn_1002d8f0_1002d8f0.h"
 
-void KzOs2_check_version(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t KzOs2_check_version(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -48,7 +48,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t4 = (ErrorReport_NoOpVarargsA(), 0u);
     t5 = (*out_edx);
     *out_edx = t5;
-    return;
+    return t4;
 L_1002d81b: ;
     if (xi_ld8(self + (49)) != 0u)
     {
@@ -77,7 +77,7 @@ L_1002d81b: ;
     t7 = (*out_edx);
     xi_st8(self + (49), (uint8_t)(1u));
     *out_edx = t7;
-    return;
+    return t6;
 L_1002d83d: ;
     xi_st32(self + (94), (uint32_t)(0u));
     *out_eax = eax;
@@ -91,5 +91,5 @@ L_1002d84b: ;
     xi_st8(self + (49), (uint8_t)(1u));
 L_1002d84f: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

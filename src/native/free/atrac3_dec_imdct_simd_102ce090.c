@@ -3,7 +3,7 @@
 #include "atrac3_dec_imdct_simd_102ce090.h"
 #include "pnx_simd.h"
 
-void atrac3_dec_imdct_simd(uint32_t arg1, uint32_t ecx, uint32_t esi, uint32_t in_ebp, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t atrac3_dec_imdct_simd(uint32_t arg1, uint32_t ecx, uint32_t esi, uint32_t in_ebp, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -433,5 +433,5 @@ L_102ce0a6: ;
     }
     eax = eax + 0x10u;
     *out_edx = arg1 + 0x1000u;
-    return;
+    return eax;
 }

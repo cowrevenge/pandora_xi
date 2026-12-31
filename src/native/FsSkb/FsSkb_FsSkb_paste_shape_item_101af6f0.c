@@ -24,7 +24,7 @@ void FsSkb_FsSkb_paste_shape_item(uint32_t arg4, uintptr_t arg5, uintptr_t arg1,
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uintptr_t pnx_callee_top = 0u;
     if (arg3 == 0)
     {
@@ -34,10 +34,10 @@ void FsSkb_FsSkb_paste_shape_item(uint32_t arg4, uintptr_t arg5, uintptr_t arg1,
     {
         goto L_101af729;
     }
-    (YmMenuShape_ExtraDraw(-36, 0x0u, arg3, (uintptr_t)((int16_t)arg1), (uintptr_t)((int16_t)arg2), 0x3f800000u, 0x3f800000u, (uintptr_t)0x80805020u, 0u, 0u, 0u, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, 0x3f800000u, 0x3f800000u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
+    (YmMenuShape_ExtraDraw(-36, 0x0u, arg3, (uintptr_t)((int16_t)arg1), (uintptr_t)((int16_t)arg2), 0x3f800000u, 0x3f800000u, (uintptr_t)0x80805020u, 0u, 0u, 0u, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, 0x3f800000u, 0x3f800000u, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     return;
 L_101af729:;
-    (YmMenuShape_ExtraDraw(-36, 0x0u, arg3, (uintptr_t)((int16_t)arg1), (uintptr_t)((int16_t)arg2), 0x3f800000u, 0x3f800000u, arg5, 0u, 0u, 0u, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, 0x3f800000u, 0x3f800000u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
+    (YmMenuShape_ExtraDraw(-36, 0x0u, arg3, (uintptr_t)((int16_t)arg1), (uintptr_t)((int16_t)arg2), 0x3f800000u, 0x3f800000u, arg5, 0u, 0u, 0u, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, 0x3f800000u, 0x3f800000u, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
 L_101af749:;
     return;
 }

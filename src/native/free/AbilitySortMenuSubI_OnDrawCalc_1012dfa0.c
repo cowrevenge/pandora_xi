@@ -16,7 +16,7 @@
 extern void CTkMenuPrimitive_CTkMenuPrimitive_DestroyMenu(uintptr_t, uintptr_t *);
 #define CTkMenuPrimitive_CTkMenuPrimitive_DestroyMenu(sp, ...) (CTkMenuPrimitive_CTkMenuPrimitive_DestroyMenu)(__VA_ARGS__)
 #endif
-void AbilitySortMenuSubI_OnDrawCalc(struct o_1012dfa0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t AbilitySortMenuSubI_OnDrawCalc(struct o_1012dfa0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -24,13 +24,13 @@ void AbilitySortMenuSubI_OnDrawCalc(struct o_1012dfa0_0 *self, uint32_t in_edx, 
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-4) ntGameTimeGet(out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+    t1 = ((XI_AT(-8) ntGameTimeGet(out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t2 = (uint32_t)(*out_edx);
     if (self->f_1c <= t1)
     {
@@ -43,9 +43,9 @@ void AbilitySortMenuSubI_OnDrawCalc(struct o_1012dfa0_0 *self, uint32_t in_edx, 
     ecx = self->f_1c;
     edx = t2;
     t3 = (ecx * 0x3cu) - (((uint32_t)eax) * 0x3cu);
-    self->f_20 = t3;
+    self->f_20 = (uint32_t)t3;
     *out_edx = edx;
-    return;
+    return t3;
 L_1012dfc1:;
     *out_edx = edx;
     t4 = gcConfGmLevelGet(1u, 0u, eax, out_ecx, out_edx);
@@ -60,7 +60,7 @@ L_1012dfc1:;
     edx = t5;
     self->f_20 = 0x1eu;
     *out_edx = edx;
-    return;
+    return eax;
 L_1012dfdc:;
     self->f_24 = (uint8_t)1u;
     self->f_20 = 0u;
@@ -69,10 +69,10 @@ L_1012dfdc:;
     t6 = (CTkMenuPrimitive_CTkMenuPrimitive_DestroyMenu(-8, eax, out_edx), 0u);
     t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
-    return;
+    return t6;
 }
 
 #undef CTkMenuPrimitive_CTkMenuPrimitive_DestroyMenu
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define AbilitySortMenuSubI_OnDrawCalc(a0, a1, a2, a3, a4, a5) (XI_SP(a2) AbilitySortMenuSubI_OnDrawCalc((struct o_1012dfa0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define AbilitySortMenuSubI_OnDrawCalc(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) AbilitySortMenuSubI_OnDrawCalc((struct o_1012dfa0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

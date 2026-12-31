@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "MeshResourceMng_ResolveTree_shared_step_a_100711d0.h"
 
-uint32_t MeshResourceMng_ResolveTree_shared_step_a(uint32_t *self, struct o_10049520_v4 *arg)
+uint32_t MeshResourceMng_ResolveTree_shared_step_a(uint32_t *self, struct o_1002b390_1 *arg)
 {
     if (arg == 0)
     {
@@ -15,4 +15,4 @@ uint32_t MeshResourceMng_ResolveTree_shared_step_a(uint32_t *self, struct o_1004
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MeshResourceMng_ResolveTree_shared_step_a(a0, a1) MeshResourceMng_ResolveTree_shared_step_a((uint32_t *)(uintptr_t)(a0), (struct o_10049520_v4 *)(uintptr_t)(a1))
+#define MeshResourceMng_ResolveTree_shared_step_a(a0, a1) MeshResourceMng_ResolveTree_shared_step_a((uint32_t *)(uintptr_t)(a0), (struct o_1002b390_1 *)(uintptr_t)(a1))

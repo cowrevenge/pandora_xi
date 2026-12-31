@@ -13,7 +13,7 @@ uint32_t cmd_checkparam(unsigned char *self, uint32_t arg3, uint32_t in_af, uint
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -60,7 +60,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = SeekIdByString(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, 1u, 0u, 0u, in_af, in_cf, in_df, in_ebp, in_ebx, edi, (*out_edx), esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, esi, (pnx_esp - 0x14u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t6 = SeekIdByString(0u, XI_CAST(unsigned char *, (*out_ecx)), 0u, esi, 1u, 0u, in_af, in_cf, in_df, in_ebp, in_ebx, edi, (*out_edx), esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, esi, (pnx_esp - 0x14u), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (t6 != 0u)
@@ -92,7 +92,7 @@ L_1007d0e8: ;
 L_1007d0ef: ;
     t12 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CTkInspect_BeginInspect(0u, t12, 1u, 2u, t12, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, edi, esi, (pnx_esp - 0x10u), 1u, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
+    (CTkInspect_BeginInspect(0u, t12, 2u, 2u, t12, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, edi, esi, (pnx_esp - 0x10u), 1u, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t13 = (*out_edx);
     *out_edx = t13;
     return arg3;

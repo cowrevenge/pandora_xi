@@ -1,36 +1,44 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10111650.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10111650 */
+#define XI_TYPED
 #include "FDtHist_wraps_LinkedText_10111650.h"
 #include "FDtHist_wraps_LinkedText_shared_step_101115b0.h"
 #include "FDtSubSlot_fn_10110b00_10110b00.h"
 
-uint32_t FDtHist_wraps_LinkedText(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t FDtHist_wraps_LinkedText(struct o_1010d560_v2 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t pnx_callee_eax = 0u;
+    struct o_10110b00_0 *eax;
+    struct o_10063b80_v86 *ecx;
     uint32_t edx;
-    uint32_t t1;
+    struct o_10110b00_0 *t1;
     uint32_t t2;
-    uint32_t t3;
-    if (arg1 == 0u) goto L_1011166c;
+    uintptr_t t3;
+    if (arg1 == 0u)
+    {
+        goto L_1011166c;
+    }
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((FDtHist_wraps_LinkedText_shared_step((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, &pnx_callee_eax), pnx_callee_eax));
-    t2 = (*out_edx);
-    if (t1 == 0u) goto L_10111679;
+    t1 = (FDtHist_wraps_LinkedText_shared_step((struct o_101115b0_0 *)self, arg1, &pnx_callee_eax), ((struct o_10110b00_0 *)pnx_callee_eax));
+    t2 = (uint32_t)(*out_edx);
+    if (t1 == 0)
+    {
+        goto L_10111679;
+    }
     eax = t1;
     edx = t2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = (FDtSubSlot_fn_10110b00(eax, &pnx_callee_eax), pnx_callee_eax);
     return t3;
-L_1011166c: ;
-    if (xi_ld32(self + (100)) == 0u) goto L_10111679;
-    ecx = xi_ld32(self + (100));
-    return xi_ld32(XI_PTR(unsigned char *, ecx) + (4));
-L_10111679: ;
+L_1011166c:;
+    if (self->f_64 == 0)
+    {
+        goto L_10111679;
+    }
+    ecx = self->f_64;
+    return ecx->f_4;
+L_10111679:;
     return 0u;
-    return eax;
+    return (uintptr_t)(eax);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtHist_wraps_LinkedText(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)FDtHist_wraps_LinkedText((struct o_1010d560_v2 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

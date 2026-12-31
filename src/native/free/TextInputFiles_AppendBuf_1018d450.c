@@ -25,7 +25,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = (*out_edx);
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x8u;
-    TextInputFiles_AppendN(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t2, t1, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    TextInputFiles_AppendN(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t2, t1, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t4 = (*out_edx);
     *out_edx = t4;
     return;

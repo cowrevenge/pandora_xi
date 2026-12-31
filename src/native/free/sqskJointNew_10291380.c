@@ -34,9 +34,9 @@ void sqskJointNew(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_10289f50_v3 *uVar1;
-    uVar1 = ((struct o_10289f50_v3 *)sqMemPoolAlloc(-20, 0x0u, 0u, 1u, 156u, (uintptr_t)(&g_103bae5c), 30u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    (SqskJoint_Init(-8, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)uVar1, (*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    struct o_10291380_v14 *uVar1;
+    uVar1 = ((struct o_10291380_v14 *)sqMemPoolAlloc(-24, 0x0u, 30u, 1u, 156u, (uintptr_t)(&g_103bae5c), 30u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (SqskJoint_Init(-28, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)uVar1, (*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     *out_eax = (uintptr_t)uVar1;
     return;
 }

@@ -53,7 +53,7 @@ E_102578ec:
     *out_eax = arg2;
     *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = DmsgText_GetDataOrDefault(t3, arg1, arg2, t2, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = DmsgText_GetDataOrDefault(t2, t3, arg1, arg2, (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;

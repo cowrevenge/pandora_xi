@@ -6,7 +6,7 @@ void ConfigSoftKeyboardMenu_OnKeyDown_call_helper_helper(struct o_1019bfa0_0 *pa
 {
     uintptr_t uVar1;
     uVar1 = XI_CALL((uintptr_t)c_100dc080, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
-    param_1->a_0[10].f_0 = uVar1;
+    param_1->f_28 = uVar1;
     return;
 }
 

@@ -35,7 +35,7 @@ L_101ce10e: ;
                 ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x8u;
-                (YkFurniture_Close(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (YkFurniture_Close(XI_CAST(unsigned char *, ecx), edx, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t3 = (*out_edx);
                 xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0u));
                 edx = t3;

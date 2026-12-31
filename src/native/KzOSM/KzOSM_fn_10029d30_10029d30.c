@@ -22,7 +22,7 @@ struct o_10029d30_v14 *KzOSM_fn_10029d30(struct o_10029d30_0 *self, uintptr_t in
     eax = t1;
     edx = t2;
     ebx = 7u;
-    edi = (uintptr_t)(&self->f_24);
+    edi = (uintptr_t)(&self->a_24[0]);
 L_10029d4b:;
     *out_eax = (uintptr_t)eax;
     *out_edx = edx;

@@ -26,7 +26,7 @@ extern uintptr_t CMoSchedularTask_do_ctor_P12YmParentTask(uintptr_t, uintptr_t, 
 extern void YmSchedulerTask_GetCaster_c(uintptr_t, uintptr_t *, uintptr_t *);
 #define YmSchedulerTask_GetCaster_c(sp, ...) (YmSchedulerTask_GetCaster_c)(__VA_ARGS__)
 #endif
-uintptr_t CMoSchedularTask_Interpret_step_GetCaster_c(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uint32_t arg5, struct o_10060990_3 *arg1, struct o_1003b7b0_1 *arg2, uint32_t arg3, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CMoSchedularTask_Interpret_step_GetCaster_c(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uint32_t arg5, struct o_100439c0_3 *arg1, struct o_1003b7b0_1 *arg2, uint32_t arg3, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -40,8 +40,8 @@ uintptr_t CMoSchedularTask_Interpret_step_GetCaster_c(uint32_t pnx_entry, uintpt
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_n8435 **t3;
-    struct o_n8436 **t5;
+    struct o_n16746 **t3;
+    struct o_n16747 **t5;
     switch (pnx_entry)
     {
         case 1:
@@ -80,7 +80,7 @@ E_100615b0:;
     edx = t2;
 E_100615f7:;
     *out_eax = eax;
-    t3 = (YmSchedulerTask_GetCaster_c(-8, eax, out_ecx, out_edx), (struct o_n8435 **)0);
+    t3 = (YmSchedulerTask_GetCaster_c(-8, eax, out_ecx, out_edx), (struct o_n16746 **)0);
     XI_CALL_AT(-4, (uintptr_t)(*t3)->f_41c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t3);
     d4 = xi_fpop(pnx_st, pnx_top);
     ((struct o_100615b0_1 *)self)->f_78 = (float)((float)d4);
@@ -89,7 +89,7 @@ E_100615f7:;
 L_1006160f:;
 E_1006160f:;
     *out_eax = eax;
-    t5 = (YmSchedulerTask_GetCaster_c(-8, eax, out_ecx, out_edx), (struct o_n8436 **)0);
+    t5 = (YmSchedulerTask_GetCaster_c(-8, eax, out_ecx, out_edx), (struct o_n16747 **)0);
     XI_CALL_AT(-4, (uintptr_t)(*t5)->f_414, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t5);
     d6 = xi_fpop(pnx_st, pnx_top);
     ((struct o_100615b0_1 *)self)->f_78 = (float)((float)d6);
@@ -103,4 +103,4 @@ E_1006160f:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoSchedularTask_Interpret_step_GetCaster_c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a8) CMoSchedularTask_Interpret_step_GetCaster_c(((a0) == 0x100615f7u ? 1u : (a0) == 0x1006160fu ? 2u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_10060990_3 *)(uintptr_t)(a4), (struct o_1003b7b0_1 *)(uintptr_t)(a5), (a6), (a7), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))
+#define CMoSchedularTask_Interpret_step_GetCaster_c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a8) CMoSchedularTask_Interpret_step_GetCaster_c(((a0) == 0x100615f7u ? 1u : (a0) == 0x1006160fu ? 2u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_100439c0_3 *)(uintptr_t)(a4), (struct o_1003b7b0_1 *)(uintptr_t)(a5), (a6), (a7), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

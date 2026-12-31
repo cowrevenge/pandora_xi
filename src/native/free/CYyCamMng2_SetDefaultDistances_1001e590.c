@@ -19,10 +19,10 @@ void CYyCamMng2_SetDefaultDistances(struct o_1001e590_0 *param_1, uintptr_t in_e
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    ((uint32_t)CYyCamMng2_Reset(-4, (uintptr_t)param_1, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+    ((uint32_t)CYyCamMng2_Reset(-8, (uintptr_t)param_1, (*out_edx), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
     param_1->f_b4 = 0x40400000;
     param_1->f_b8 = 0x40c00000;
     return;

@@ -12,13 +12,13 @@
 #include "YmElem_RestoreDevice_100472f0.h"
 #include "YmElem_YmElem_SetupDevice_100467e0.h"
 
-void CMoD3mLightmapElem_DrawLightmapPass(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CMoD3mLightmapElem_DrawLightmapPass(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x40u;
@@ -131,7 +131,7 @@ E_10040ee4:
             xi_st32(pnx_sp0 + (-64), (uint32_t)(0x1047bc0cu));
             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-            (CMoDistModelElem_DrawBatches(0u, XI_CAST(unsigned char *, eax), 0x1047bc0cu, (uint32_t)(uintptr_t)(self), ebp, in_ebx, edi, (*out_edx), esi, ebp, in_ebx, edi, esi, (pnx_esp - 0xcu), 0x1047bc0cu, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            (CMoDistModelElem_DrawBatches(0u, XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)(self), eax, ebp, in_ebx, edi, (*out_edx), esi, ebp, in_ebx, edi, esi, (pnx_esp - 0xcu), 0x1047bc0cu, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t9 = (*out_edx);
             edx = t9;
         }
@@ -150,7 +150,7 @@ E_10040ef1:
         xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-    t10 = (uint32_t)(uintptr_t)((ElemFog_ComputeWorldPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), edi, esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t10 = (uint32_t)(uintptr_t)(ElemFog_ComputeWorldPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), edi, esi, (pnx_esp - 0x8u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
         xi_st32(pnx_sp0 + (-60), (uint32_t)(0xffffu));
         xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-24), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (0))));
         t11 = xi_ld32(XI_PTR(unsigned char *, t10) + (4));
@@ -180,7 +180,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
         t22 = (*out_edx);
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t21));
         *out_edx = t22;
-        YmElem_YmElem_SetupDevice(0u, (struct YmElem *)(uintptr_t)(uintptr_t)(self), t21, ebp, in_ebx, edi, esi, in_fswx, ebp, in_ebx, edi, esi, (pnx_esp - 0x8u), t21, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        YmElem_YmElem_SetupDevice(0u, (struct YmElem *)(uintptr_t)(uintptr_t)(self), t21, ebp, in_ebx, edi, esi, in_fswx, ebp, in_ebx, edi, esi, (pnx_esp - 0x8u), t21, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t23 = (*out_edx);
         xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
         xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
@@ -214,5 +214,5 @@ E_10040fa7:
     *out_edi = edi;
     *out_ebp = ebp;
     *out_edx = edx;
-    return;
+    return eax;
 }

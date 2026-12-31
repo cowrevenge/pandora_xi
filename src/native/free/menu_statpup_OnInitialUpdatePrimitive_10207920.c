@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "menu_statpup_OnInitialUpdatePrimitive_10207920.h"
 
-void menu_statpup_OnInitialUpdatePrimitive(struct o_10207920_0 *param_1)
+void menu_statpup_OnInitialUpdatePrimitive(struct o_10145ba0_0 *param_1)
 {
-    param_1->a_0[5].f_0 = 0xffffffff;
+    param_1->a_0[0].f_14 = 0xffffffff;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_statpup_OnInitialUpdatePrimitive(a0) menu_statpup_OnInitialUpdatePrimitive((struct o_10207920_0 *)(uintptr_t)(a0))
+#define menu_statpup_OnInitialUpdatePrimitive(a0) menu_statpup_OnInitialUpdatePrimitive((struct o_10145ba0_0 *)(uintptr_t)(a0))

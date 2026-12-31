@@ -14,7 +14,7 @@
 extern void InterpolatePosition_FPfPfPfPf_native(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define InterpolatePosition_FPfPfPfPf_native(sp, ...) (InterpolatePosition_FPfPfPfPf_native)(__VA_ARGS__)
 #endif
-uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, uintptr_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, struct o_1016f0e0_8 *machine_ebp, struct o_10024410_9 *machine_edi, struct o_1016f0e0_1 *machine_esi, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, uintptr_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, struct o_1016f0e0_8 *machine_ebp, struct o_10023290_v29 *machine_edi, struct o_1016f0e0_1 *machine_esi, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -24,10 +24,10 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
 #define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10024410_9 **)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_10023290_v29 **)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(float *)(uintptr_t)(xi_my + (-28)))
 #define l_10 (*(float *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_n7655 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10036c70_13 *)(uintptr_t)(xi_my + (-12)))
 #else
     uintptr_t l_38;
     uintptr_t l_34;
@@ -35,10 +35,10 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
     uint32_t l_2c;
     uint32_t l_28;
     uint32_t l_24;
-    struct o_10024410_9 *l_20;
+    struct o_10023290_v29 *l_20;
     float l_1c;
     float l_10;
-    struct o_n7655 l_c;
+    struct o_10036c70_13 l_c;
 #endif
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -71,7 +71,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
     uintptr_t t16;
     uint32_t t17;
     uint32_t t18;
-    struct o_10024410_9 *t19;
+    struct o_10023290_v29 *t19;
     uint32_t t20;
     uint32_t t21;
     uint32_t t3;
@@ -83,7 +83,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 1:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -101,7 +101,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 2:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -119,7 +119,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 3:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -135,7 +135,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 4:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -152,7 +152,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 5:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -169,7 +169,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 6:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -186,7 +186,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 7:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -194,7 +194,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 8:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -211,7 +211,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 9:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -228,7 +228,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 10:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -245,7 +245,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 11:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -261,7 +261,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 12:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -278,7 +278,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 13:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -295,7 +295,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 14:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -310,7 +310,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 15:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -318,7 +318,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 16:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -326,7 +326,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 17:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -334,7 +334,7 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 18:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -342,21 +342,21 @@ uint32_t ZoneMapLoad_SweepStep(uint32_t pnx_entry, struct o_1016f0e0_1 *self, ui
         case 19:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
             goto E_1016f2ef;
         case 20:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
             goto E_1016f2fb;
         case 21:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10024410_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10023290_v29 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
             loc_30 = l_30;
@@ -399,7 +399,7 @@ E_1016f11a:;
     self->f_34125 = (uint8_t)0u;
     self->f_34126 = (uint8_t)0u;
     self->f_3412c = 0x3e800000u;
-    l_20 = (struct o_10024410_9 *)(&self->p_341ac);
+    l_20 = (struct o_10023290_v29 *)(&self->p_341ac);
     ecx = t4;
     edx = (uintptr_t)(&self->p_341ac);
     loc_24 = in_ebx;
@@ -512,10 +512,10 @@ L_1016f271:;
 E_1016f271:;
     self->f_34125 = (uint8_t)0u;
     self->f_34126 = (uint8_t)0u;
-    *(uint32_t *)&l_c.f_0 = *(uint32_t *)&((struct o_1001e7d0_1 *)edx)->f_0;
-    t17 = *(uint32_t *)&((struct o_1001e7d0_1 *)edx)->f_4;
+    *(uint32_t *)&l_c.f_0 = *(uint32_t *)&((struct o_1001e6d0_1 *)edx)->f_0;
+    t17 = *(uint32_t *)&((struct o_1001e6d0_1 *)edx)->f_4;
     *(uint32_t *)&(*((float *)&l_c.p_4)) = t17;
-    t18 = *(uint32_t *)&((struct o_1001e7d0_1 *)edx)->f_8;
+    t18 = *(uint32_t *)&((struct o_1001e6d0_1 *)edx)->f_8;
     *(uint32_t *)&(*((float *)&l_c.p_8)) = t18;
     self->f_34130 = 0x4b18967fu;
     self->f_34134 = 0x4b18967fu;
@@ -612,4 +612,4 @@ E_1016f2ff:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ZoneMapLoad_SweepStep(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) (XI_SP(a11) ZoneMapLoad_SweepStep(((a0) == 0x1016f113u ? 1u : (a0) == 0x1016f11au ? 2u : (a0) == 0x1016f149u ? 3u : (a0) == 0x1016f1dcu ? 4u : (a0) == 0x1016f1e6u ? 5u : (a0) == 0x1016f1fcu ? 6u : (a0) == 0x1016f217u ? 7u : (a0) == 0x1016f21bu ? 8u : (a0) == 0x1016f22fu ? 9u : (a0) == 0x1016f237u ? 10u : (a0) == 0x1016f253u ? 11u : (a0) == 0x1016f261u ? 12u : (a0) == 0x1016f271u ? 13u : (a0) == 0x1016f2b0u ? 14u : (a0) == 0x1016f2cbu ? 15u : (a0) == 0x1016f2d3u ? 16u : (a0) == 0x1016f2dbu ? 17u : (a0) == 0x1016f2e4u ? 18u : (a0) == 0x1016f2efu ? 19u : (a0) == 0x1016f2fbu ? 20u : (a0) == 0x1016f2ffu ? 21u : 0u), (struct o_1016f0e0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (struct o_1016f0e0_8 *)(uintptr_t)(a8), (struct o_10024410_9 *)(uintptr_t)(a9), (struct o_1016f0e0_1 *)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22)))
+#define ZoneMapLoad_SweepStep(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) (XI_SP(a11) ZoneMapLoad_SweepStep(((a0) == 0x1016f113u ? 1u : (a0) == 0x1016f11au ? 2u : (a0) == 0x1016f149u ? 3u : (a0) == 0x1016f1dcu ? 4u : (a0) == 0x1016f1e6u ? 5u : (a0) == 0x1016f1fcu ? 6u : (a0) == 0x1016f217u ? 7u : (a0) == 0x1016f21bu ? 8u : (a0) == 0x1016f22fu ? 9u : (a0) == 0x1016f237u ? 10u : (a0) == 0x1016f253u ? 11u : (a0) == 0x1016f261u ? 12u : (a0) == 0x1016f271u ? 13u : (a0) == 0x1016f2b0u ? 14u : (a0) == 0x1016f2cbu ? 15u : (a0) == 0x1016f2d3u ? 16u : (a0) == 0x1016f2dbu ? 17u : (a0) == 0x1016f2e4u ? 18u : (a0) == 0x1016f2efu ? 19u : (a0) == 0x1016f2fbu ? 20u : (a0) == 0x1016f2ffu ? 21u : 0u), (struct o_1016f0e0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (struct o_1016f0e0_8 *)(uintptr_t)(a8), (struct o_10023290_v29 *)(uintptr_t)(a9), (struct o_1016f0e0_1 *)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22)))

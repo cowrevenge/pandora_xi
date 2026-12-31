@@ -22,7 +22,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet(uint32_t
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
@@ -304,7 +304,7 @@ E_10215ae2:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t15 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t15 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), edx, esi, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t16 = (*out_edx);
         eax = t15;
         edx = t16;
@@ -477,7 +477,7 @@ E_10215eb4:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t77));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t78 = (uint32_t)(uintptr_t)(menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet_step_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t77, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, esi, ebx, edi, esi, (pnx_esp - 0x18u), t77, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
+    t78 = (uint32_t)(uintptr_t)(menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet_step_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, ebx, esi, esi, ebx, edi, esi, (pnx_esp - 0x18u), t77, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
     eax = t78;
 E_10215ec8:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
@@ -664,7 +664,7 @@ E_10215b8d:
     *out_edx = edx;
     t28 = xi_ld32(self + (340));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t29 = (uint32_t)(uintptr_t)(menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x10215c00u, (uint32_t)(uintptr_t)(self), t27, 0u, 0u, 1u, 0u, 0u, 0u, in_df, ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)));
+    t29 = (uint32_t)(uintptr_t)(menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0u, 0u, 1u, 0u, 0x10215c00u, (uint32_t)(uintptr_t)(self), t27, 0u, 0u, in_df, ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)));
     t30 = (*out_edx);
     eax = t29;
     edx = t30;

@@ -15,6 +15,9 @@
 
 void AtelIdle_open_content_time_menu(uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -115,7 +118,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_edx = edx;
             t10 = (XI_GLOBAL(uint32_t, 0x10578184u));
             pnx_esp = pnx_sp0_src - 0x4u;
-            t11 = (CountTimerMenu_open(XI_CAST(uint32_t *, t10), 1u, ebx, 0u, esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t11 = (CountTimerMenu_open(XI_CAST(uint32_t *, t10), 1u, ebx, 0u, esi, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t12 = (*out_ecx);
             t13 = (*out_edx);
             eax = t11;
@@ -169,7 +172,7 @@ L_100873f7: ;
     *out_edx = t31;
     t32 = (XI_GLOBAL(uint32_t, 0x105781fcu));
     pnx_esp = pnx_sp0_src - 0x8u;
-    t33 = AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk(XI_CAST(unsigned char *, t32), 0u, t30, t27, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t33 = AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk(XI_CAST(unsigned char *, t32), 0u, t30, t27, edx, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
     t34 = (*out_ecx);
     t35 = (*out_edx);
     (content_flag_clear((uint32_t)(uint8_t)(4u)), 0u);
@@ -181,7 +184,7 @@ L_100873e7: ;
         *out_edx = edx;
         t14 = (XI_GLOBAL(uint32_t, 0x10578184u));
         pnx_esp = pnx_sp0_src - 0x4u;
-        t15 = (CTkMenu_destroy_own_window(XI_CAST(uint32_t *, t14), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t15 = (CTkMenu_destroy_own_window(XI_CAST(uint32_t *, t14), eax, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t16 = (*out_ecx);
         t17 = (*out_edx);
         eax = t15;

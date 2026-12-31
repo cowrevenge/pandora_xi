@@ -159,7 +159,7 @@ E_10083760:
     t18 = (*out_edx);
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t17));
     *out_edx = t18;
-    t19 = (KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), t17, ebx, edi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t19 = KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), t17, ebx, edi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t20 = (*out_ecx);
     t21 = (*out_edx);
     xi_st32(pnx_sp0 + (-116), (uint32_t)(0u));
@@ -170,7 +170,7 @@ E_10083760:
     t23 = (*out_ecx);
     t24 = (*out_edx);
     xi_st32(pnx_sp0 + (-112), (uint32_t)(t22));
-    t25 = (XiActor_GetHead((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t25 = (XiActor_GetHead((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t26 = (*out_edx);
     if (t25 == 0u)
     {
@@ -202,7 +202,7 @@ E_100837de:
         *out_eax = t27;
         *out_edx = arg2;
         pnx_esp = pnx_sp0_src - 0x88u;
-        t28 = CXiActor_ComputeDrawState(0u, esi, t27, arg2, arg3, ebx, ebx, edi, edx, esi, in_fswx, in_ebp, edi, esi, (pnx_esp - 0x18u), esi, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t28 = CXiActor_ComputeDrawState(0u, arg3, ebx, t27, arg2, in_ebp, ebx, edi, edx, esi, in_fswx, in_ebp, edi, esi, (pnx_esp - 0x18u), esi, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t29 = (*out_edx);
         if ((uint8_t)t28 == 0u)
         {

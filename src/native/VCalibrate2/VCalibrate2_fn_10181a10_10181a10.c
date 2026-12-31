@@ -6,15 +6,15 @@
 #ifdef XI_JUDGE32
 #include "KO_CharaCollision_1016e7e0.h"
 #ifdef XI_STACK
-#define KO_CharaCollision(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(KO_CharaCollision)((a0), (unsigned char *)(uintptr_t)(a1), (uintptr_t)(a2), (uintptr_t)(a3), (uintptr_t)(a4), (uintptr_t)(a5), (uintptr_t)(a6), (uintptr_t)(a7), (uintptr_t)(a8), (uintptr_t)(a9), (uintptr_t)(a10), (uintptr_t)(a11), (uintptr_t)(xi_my + (sp)), (uintptr_t)(a13), (uintptr_t)(a14), (a15), (a16), (a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23)))
+#define KO_CharaCollision(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(KO_CharaCollision)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (a15), (a16), (a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
 #else
-#define KO_CharaCollision(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(KO_CharaCollision)((a0), (unsigned char *)(uintptr_t)(a1), (uintptr_t)(a2), (uintptr_t)(a3), (uintptr_t)(a4), (uintptr_t)(a5), (uintptr_t)(a6), (uintptr_t)(a7), (uintptr_t)(a8), (uintptr_t)(a9), (uintptr_t)(a10), (uintptr_t)(a11), (uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uintptr_t)(a13), (uintptr_t)(a14), (a15), (a16), (a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23)))
+#define KO_CharaCollision(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(KO_CharaCollision)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (a15), (a16), (a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
 #endif
 #else
 extern uintptr_t KO_CharaCollision(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define KO_CharaCollision(sp, ...) (KO_CharaCollision)(__VA_ARGS__)
 #endif
-uint32_t VCalibrate2_fn_10181a10(struct o_10177cd0_1 *self, struct o_10024410_9 *arg1, struct o_10024410_9 *arg2, uint32_t arg3, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_edx)
+uint32_t VCalibrate2_fn_10181a10(struct o_10177cd0_1 *self, struct o_10023290_v29 *arg1, struct o_10023290_v29 *arg2, uintptr_t arg3, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -22,10 +22,10 @@ uint32_t VCalibrate2_fn_10181a10(struct o_10177cd0_1 *self, struct o_10024410_9 
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t t1;
-    t1 = KO_CharaCollision(-16, 0x0u, (uintptr_t)(&self->p_178), (uintptr_t)arg1, (uintptr_t)arg2, arg3, in_edi, (*out_edx), in_esi, in_fswx, in_ebx, in_edi, in_esi, (uintptr_t)arg1, (uintptr_t)arg2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t1 = KO_CharaCollision(-16, 0x0u, (uintptr_t)(&self->p_178), arg3, (uintptr_t)arg1, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebx, in_edi, in_esi, (uintptr_t)arg1, (uintptr_t)arg2, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     return (uint8_t)t1;
     return 0u;
 }
@@ -33,4 +33,4 @@ uint32_t VCalibrate2_fn_10181a10(struct o_10177cd0_1 *self, struct o_10024410_9 
 #undef KO_CharaCollision
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define VCalibrate2_fn_10181a10(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a8) VCalibrate2_fn_10181a10((struct o_10177cd0_1 *)(uintptr_t)(a0), (struct o_10024410_9 *)(uintptr_t)(a1), (struct o_10024410_9 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9)))
+#define VCalibrate2_fn_10181a10(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a8) VCalibrate2_fn_10181a10((struct o_10177cd0_1 *)(uintptr_t)(a0), (struct o_10023290_v29 *)(uintptr_t)(a1), (struct o_10023290_v29 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9)))

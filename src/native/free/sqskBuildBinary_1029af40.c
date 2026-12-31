@@ -246,7 +246,7 @@ E_1029afe4:
         xi_st32(pnx_sp0 + (-68), (uint32_t)(4u));
         xi_st32(pnx_sp0 + (-72), (uint32_t)(esi));
         pnx_esp = pnx_sp0_src - 0x28u;
-        (sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), esi, 4u, ebx, (pnx_esp - 0x24u), esi, ebx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), 4u, 4u, ebx, (pnx_esp - 0x24u), esi, ebx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
 E_1029afed: ;
     }
 E_1029aff0:

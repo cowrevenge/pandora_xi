@@ -1,27 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f8080.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f8080 */
+#define XI_TYPED
 #include "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_i_100f8080.h"
 #include "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_100f8270.h"
-#include "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a_100f81e0.h"
 #include "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b_100f80f0.h"
 #include "delivery_request_set_item_and_flag_100f8240.h"
 
-void RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_i(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a */
+#ifdef XI_JUDGE32
+#include "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a_100f81e0.h"
+#define RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a(a0, a1, a2, a3) (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_i(struct o_100f8080_0 *param_1, struct o_100f8080_1 *param_2, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uint8_t uVar1;
-    int iVar2;
+    struct o_100f8080_v5 *iVar2;
     uVar1 = 0;
-      if ((int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (12)) == '\x01') {
-        iVar2 = (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step(param_1, (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (5)), (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (6)), out_eax), (*out_eax));
-        if (iVar2 != 0) {
-          uVar1 = RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b(param_1, (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (5)), (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (6)), iVar2, param_2 + 0x10, 0u);
-          *out_eax = (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a(XI_CAST(uint32_t *, param_1), (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (5)), (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (13))), 0u);
+    if (((int8_t)param_2->f_c) == '\x01')
+    {
+        iVar2 = (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step((uintptr_t)param_1, (int)((int8_t)param_2->f_5), (int)((int8_t)param_2->f_6), out_eax), ((struct o_100f8080_v5 *)(*out_eax)));
+        if (iVar2 != 0)
+        {
+            uVar1 = RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b((uintptr_t)iVar2, (struct o_100f80f0_1 *)(&param_2->p_10), (uintptr_t)param_1, (int)((int8_t)param_2->f_5), (int)((int8_t)param_2->f_6), 0u);
+            *out_eax = (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a((uintptr_t)param_1, (int)((int8_t)param_2->f_5), (int)((int8_t)param_2->f_d), &pnx_callee_eax), 0u);
         }
-      }
-      *out_eax = (delivery_request_set_item_and_flag(XI_CAST(uint32_t *, param_1), (uint32_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (4)), (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (12))), 0u);
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(uVar1) & 0xffu)); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = (delivery_request_set_item_and_flag((struct o_100f8240_0 *)param_1, (uint32_t)param_2->f_4, (int)((int8_t)param_2->f_c), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)uVar1) & 0xffu));
+    return;
 }
+
+#undef RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_i(a0, a1, a2, a3, a4, a5) RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_i((struct o_100f8080_0 *)(uintptr_t)(a0), (struct o_100f8080_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

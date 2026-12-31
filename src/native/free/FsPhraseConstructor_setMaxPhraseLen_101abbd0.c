@@ -1,17 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101abbd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101abbd0 */
+#define XI_TYPED
 #include "FsPhraseConstructor_setMaxPhraseLen_101abbd0.h"
+
+/* not converted yet: FsPhraseConstructor_clear */
+#ifdef XI_JUDGE32
 #include "FsPhraseConstructor_clear_101abbf0.h"
-
-void FsPhraseConstructor_setMaxPhraseLen(uint32_t param_1, uint32_t param_2, uint32_t *out_edx)
+#define FsPhraseConstructor_clear(a0, a1, a2, a3, a4) (FsPhraseConstructor_clear)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+extern void FsPhraseConstructor_clear(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void FsPhraseConstructor_setMaxPhraseLen(struct o_101abbd0_0 *param_1, uint32_t param_2, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (2644), (uint32_t)(param_2));
-      (FsPhraseConstructor_clear(param_1, param_2, &pnx_callee_edx), 0u);
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    param_1->f_a54 = param_2;
+    (FsPhraseConstructor_clear((uintptr_t)param_1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    return;
 }
+
+#undef FsPhraseConstructor_clear
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsPhraseConstructor_setMaxPhraseLen(a0, a1, a2) FsPhraseConstructor_setMaxPhraseLen((struct o_101abbd0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

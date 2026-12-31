@@ -241,7 +241,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x80u);
     t36 = (*out_edx);
     xi_st32(pnx_sp0 + (-132), (uint32_t)(0x1035b54cu));
     xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-80))));
-    (KzObject_SetPos(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 0x1035b54cu, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    KzObject_SetPos(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 0x1035b54cu, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     t37 = xi_ld32(pnx_sp0 + (-80));
     t38 = xi_ld32(self + (160));
     xi_st32(XI_PTR(unsigned char *, t38) + (2120), (uint32_t)(t37));

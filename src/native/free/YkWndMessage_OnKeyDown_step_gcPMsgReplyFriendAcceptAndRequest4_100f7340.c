@@ -28,7 +28,7 @@ L_100f7350: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
-    t1 = gcPMsgReplyFriendAcceptAndRequest4(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), arg3, arg4, arg5, arg6, 0x103d3c84u, arg7, 0x103d3c84u, arg8, arg9, (pnx_esp - 0x2cu));
+    t1 = gcPMsgReplyFriendAcceptAndRequest4(XI_CAST(unsigned char *, ecx), arg5, arg6, 0x103d3c84u, arg7, 0x103d3c84u, arg8, arg9, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), arg3, arg4, (pnx_sp0_src - 0x2cu));
     return t1;
     return 0u;
 }

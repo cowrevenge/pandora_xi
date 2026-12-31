@@ -17,7 +17,7 @@ void StAvatar_LoadInfo2(uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint3
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x10669424u)) != 0) {
-        (StAvatar_LoadInfoFile(0u, 0u, 2u, in_edi, (*out_edx), in_esi, in_edi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        (StAvatar_LoadInfoFile(0u, 2u, 2u, in_edi, (*out_edx), in_esi, in_edi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
       }
       return;
 /* COW_LIFTED END */

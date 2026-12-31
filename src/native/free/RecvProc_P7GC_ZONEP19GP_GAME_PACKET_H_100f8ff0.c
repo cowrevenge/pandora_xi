@@ -216,7 +216,7 @@ E_100f916f:
     *out_eax = eax;
     *out_edx = t15;
     pnx_esp = pnx_sp0_src - 0x12cu;
-    t16 = ntSysChatPrint(t15, 0u, 0u, 0u, 0u, 0x1034f7e0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-200)), 0u, 0u, in_df, ebp, ebx, edi, 0u, 0u, 0u, 0u, 0u, ebx, edi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t16 = ntSysChatPrint(0u, 0u, 0u, 0x1034f7e0u, t15, 0u, 0u, 0u, 0u, in_df, ebp, ebx, edi, 0u, 0u, 0u, 0u, 0u, ebx, edi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t17 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-300));
     *out_esi = xi_ld32(pnx_sp0 + (-292));

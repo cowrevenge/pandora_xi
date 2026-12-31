@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "TextInputFiles_CopyRecord6x3D_101a1790.h"
 
-uintptr_t TextInputFiles_CopyRecord6x3D(struct o_101a1790_0 *self, struct o_10003710_v53 *arg1, uintptr_t in_df)
+uintptr_t TextInputFiles_CopyRecord6x3D(struct o_101a1790_0 *self, struct o_10001e70_v183 *arg1, uintptr_t in_df)
 {
     uintptr_t eax = 0u;
     uint32_t ebx;
@@ -20,12 +20,12 @@ L_101a17a2:;
     ecx = 0xfu;
     while (ecx)
     {
-        ((struct o_101a1790_v4 *)edi)->f_0_4 = ((struct o_101a1790_v4 *)esi)->f_0_4;
+        ((struct o_1008a350_v69 *)edi)->f_0_4 = ((struct o_1008a350_v69 *)esi)->f_0_4;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    ((struct o_101a1790_v4 *)edi)->f_0_1 = (uint8_t)((struct o_101a1790_v4 *)esi)->f_0_1;
+    ((struct o_1008a350_v69 *)edi)->f_0_1 = (uint8_t)((struct o_1008a350_v69 *)esi)->f_0_1;
     esi = (uint32_t)esi + (in_df ? (-1) : 1u);
     edi = (uint32_t)edi + (in_df ? (-1) : 1u);
     if (ebx != 1u)
@@ -44,4 +44,4 @@ L_101a17a2:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_CopyRecord6x3D(a0, a1, a2) ((uint32_t)(uintptr_t)TextInputFiles_CopyRecord6x3D((struct o_101a1790_0 *)(uintptr_t)(a0), (struct o_10003710_v53 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))
+#define TextInputFiles_CopyRecord6x3D(a0, a1, a2) ((uint32_t)(uintptr_t)TextInputFiles_CopyRecord6x3D((struct o_101a1790_0 *)(uintptr_t)(a0), (struct o_10001e70_v183 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

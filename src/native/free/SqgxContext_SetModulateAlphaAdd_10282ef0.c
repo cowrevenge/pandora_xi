@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqgxContext_SetModulateAlphaAdd_10282ef0.h"
 
-void SqgxContext_SetModulateAlphaAdd(uint32_t pnx_entry, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SqgxContext_SetModulateAlphaAdd(uint32_t pnx_entry, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -60,7 +60,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t9 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (200))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t7), 0x14u, 5u);
     t10 = (*out_edx);
     *out_edx = t10;
-    return;
+    return t9;
 L_10282f4b: ;
 E_10282f4b:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
@@ -83,5 +83,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t18 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t17) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t17) + (0))), (uint32_t)(uintptr_t)(t17), 0x3cu, 0u);
     t19 = (*out_edx);
     *out_edx = t19;
-    return;
+    return t18;
 }

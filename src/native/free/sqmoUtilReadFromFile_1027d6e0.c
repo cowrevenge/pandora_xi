@@ -191,7 +191,7 @@ E_1027d7bb:
 E_1027d7c4:
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-            *out_eax = (sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), arg2, arg3, (uint32_t)(uintptr_t)(arg4), (pnx_esp - 0x10u), arg2, (uint32_t)(uintptr_t)(arg4), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            *out_eax = sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), arg3, arg3, (uint32_t)(uintptr_t)(arg4), (pnx_esp - 0x10u), arg2, (uint32_t)(uintptr_t)(arg4), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
 E_1027d7d0: ;
         }
     }

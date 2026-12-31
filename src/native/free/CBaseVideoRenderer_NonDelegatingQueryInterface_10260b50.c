@@ -15,7 +15,7 @@
 extern void CUnknown_NonDelegatingQueryInterface(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define CUnknown_NonDelegatingQueryInterface(sp, ...) (CUnknown_NonDelegatingQueryInterface)(__VA_ARGS__)
 #endif
-void CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, struct o_10260b50_1 *arg1, uintptr_t *arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, struct o_1000be50_v51 **arg_0x4, uintptr_t *arg_0x8, uintptr_t *arg_0xc, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, struct o_10260b50_1 *arg1, uintptr_t *arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, struct o_1000be50_v51 **arg_0x4, uintptr_t *arg_0x8, uintptr_t *arg_0xc, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -497,7 +497,7 @@ E_10260b70:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t3;
-    return;
+    return t2;
 L_1025e5b0:;
 E_1025e5b0:;
     t8 = arg_0x8;
@@ -623,7 +623,7 @@ E_10261170:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t11;
-    return;
+    return t10;
 L_1025e5e5:;
 E_1025e5e5:;
     *out_eax = eax;
@@ -634,7 +634,7 @@ E_1025e5e5:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t22;
-    return;
+    return t21;
 L_10260b85:;
 E_10260b85:;
     esi = (uintptr_t)((uintptr_t *)eax);
@@ -683,7 +683,7 @@ E_10260b9f:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t5;
-    return;
+    return t4;
 L_10260bb4:;
 E_10260bb4:;
     *out_eax = 0u;
@@ -692,7 +692,7 @@ E_10260bb4:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t7;
-    return;
+    return t6;
 L_10260bc6:;
 E_10260bc6:;
     arg_0x8 = ((uintptr_t *)eax);
@@ -705,7 +705,7 @@ E_10261183:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t19;
-    return;
+    return t18;
 L_10261195:;
 E_10261195:;
     esi = (uintptr_t)((uintptr_t *)eax);
@@ -754,7 +754,7 @@ E_102611af:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t13;
-    return;
+    return t12;
 L_102611c2:;
 E_102611c2:;
     esi = (uintptr_t)((uintptr_t *)eax);
@@ -803,7 +803,7 @@ E_102611dc:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t15;
-    return;
+    return t14;
 L_102611ef:;
 E_102611ef:;
     esi = (uintptr_t)((uintptr_t *)eax);
@@ -852,7 +852,7 @@ E_1026120d:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t17;
-    return;
+    return t16;
 L_10261220:;
 E_10261220:;
     arg_0x8 = ((uintptr_t *)eax);
@@ -860,7 +860,7 @@ E_10261220:;
     *out_edi = in_edi;
     *out_edx = 0u;
     CUnknown_NonDelegatingQueryInterface(0, (uintptr_t)arg_0x4, (uintptr_t)arg_0x8, (uintptr_t)arg_0xc, out_eax);
-    return;
+    return (uint32_t)(*out_eax);
 }
 
 #undef CUnknown_NonDelegatingQueryInterface
@@ -868,4 +868,4 @@ E_10261220:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseVideoRenderer_NonDelegatingQueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) (XI_SP(a14) CBaseVideoRenderer_NonDelegatingQueryInterface(((a0) == 0x1025e5b0u ? 1u : (a0) == 0x1025e5c8u ? 2u : (a0) == 0x1025e5dau ? 3u : (a0) == 0x1025e5e5u ? 4u : (a0) == 0x10260b68u ? 5u : (a0) == 0x10260b70u ? 6u : (a0) == 0x10260b85u ? 7u : (a0) == 0x10260b97u ? 8u : (a0) == 0x10260b9fu ? 9u : (a0) == 0x10260bb4u ? 10u : (a0) == 0x10260bc6u ? 11u : (a0) == 0x10261150u ? 12u : (a0) == 0x10261168u ? 13u : (a0) == 0x10261170u ? 14u : (a0) == 0x10261183u ? 15u : (a0) == 0x10261195u ? 16u : (a0) == 0x102611a7u ? 17u : (a0) == 0x102611afu ? 18u : (a0) == 0x102611c2u ? 19u : (a0) == 0x102611d4u ? 20u : (a0) == 0x102611dcu ? 21u : (a0) == 0x102611efu ? 22u : (a0) == 0x10261201u ? 23u : (a0) == 0x1026120du ? 24u : (a0) == 0x10261220u ? 25u : 0u), (struct o_10260b50_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (struct o_1000be50_v51 **)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22)))
+#define CBaseVideoRenderer_NonDelegatingQueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a14) CBaseVideoRenderer_NonDelegatingQueryInterface(((a0) == 0x1025e5b0u ? 1u : (a0) == 0x1025e5c8u ? 2u : (a0) == 0x1025e5dau ? 3u : (a0) == 0x1025e5e5u ? 4u : (a0) == 0x10260b68u ? 5u : (a0) == 0x10260b70u ? 6u : (a0) == 0x10260b85u ? 7u : (a0) == 0x10260b97u ? 8u : (a0) == 0x10260b9fu ? 9u : (a0) == 0x10260bb4u ? 10u : (a0) == 0x10260bc6u ? 11u : (a0) == 0x10261150u ? 12u : (a0) == 0x10261168u ? 13u : (a0) == 0x10261170u ? 14u : (a0) == 0x10261183u ? 15u : (a0) == 0x10261195u ? 16u : (a0) == 0x102611a7u ? 17u : (a0) == 0x102611afu ? 18u : (a0) == 0x102611c2u ? 19u : (a0) == 0x102611d4u ? 20u : (a0) == 0x102611dcu ? 21u : (a0) == 0x102611efu ? 22u : (a0) == 0x10261201u ? 23u : (a0) == 0x1026120du ? 24u : (a0) == 0x10261220u ? 25u : 0u), (struct o_10260b50_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (struct o_1000be50_v51 **)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))

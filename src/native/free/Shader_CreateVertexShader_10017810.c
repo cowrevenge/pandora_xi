@@ -21,7 +21,7 @@ uint32_t Shader_CreateVertexShader(struct o_10017810_0 *self, uint32_t arg3, uin
     t5 = XI_CALL_AT(0, (uintptr_t)t2->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t2, (uintptr_t)t1, (uintptr_t)(&self->p_10), (uintptr_t)0u);
     t6 = (uint32_t)(*out_ecx);
     *out_edx = arg3;
-    t7 = XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)t4)->f_12c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t6, (uintptr_t)t3, (uintptr_t)arg3, (uintptr_t)t5);
+    t7 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)t4)->f_12c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t6, (uintptr_t)t3, (uintptr_t)arg3, (uintptr_t)t5);
     t8 = (uint32_t)(*out_edx);
     *out_edx = t8;
     return ((uint32_t)t7 & 0xffffff00u) | (((int32_t)t7) >= 0);

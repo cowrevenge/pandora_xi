@@ -30,7 +30,7 @@ L_10206565: ;
     xi_st32(self + (28), (uint32_t)(arg1));
     xi_st32(self + (24), (uint32_t)(arg4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x103854dcu, 1u, 0u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 0x103854dcu, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x103854dcu, 1u, 0u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x14u), 0x103854dcu, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     return (xi_ld32(self + (8)) & 0xffffff00u) | xi_ld32(self + (8)) != 0u;
     return eax;
 }

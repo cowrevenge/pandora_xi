@@ -63,7 +63,7 @@ uintptr_t Acter_update_player_target_state(void *self, uint32_t in_df, uintptr_t
     uintptr_t t8;
     uintptr_t t9;
     *out_edx = in_edx;
-    t1 = (Acter_ResolveEntryNames(-4, (uintptr_t)self, in_ebp, edx, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    t1 = (Acter_ResolveEntryNames(-12, (uintptr_t)self, in_ebp, edx, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_ecx = t2;
@@ -99,7 +99,7 @@ uintptr_t Acter_update_player_target_state(void *self, uint32_t in_df, uintptr_t
             *out_ebx = 0u;
             *out_ecx = ecx;
             *out_edx = edx;
-            (Acter_update_player_target_state_inner_step(-32, 0x0u, g_104dfd98, (uintptr_t)(&g_10483118), 0x10u, in_df, eax, in_ebx, ecx, in_edi, in_of, in_pf, in_sf, in_zf, in_ebx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+            (Acter_update_player_target_state_inner_step(-24, 0x0u, g_104dfd98, (uintptr_t)(&g_10483118), 0x10u, in_df, eax, in_ebx, ecx, in_edi, in_of, in_pf, in_sf, in_zf, in_ebx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
             t7 = (*out_ecx);
             t8 = (*out_edx);
             if (((uint32_t)g_10482f98 & 0x1ffu) == 0u)
@@ -112,7 +112,7 @@ uintptr_t Acter_update_player_target_state(void *self, uint32_t in_df, uintptr_t
             eax = g_10482f98;
             edx = t8;
             t9 = (uint16_t)(((uint32_t)eax & 0x1ffu) - 0x1000u);
-            t10 = ((struct o_100997b0_v61 *)CTkItemData_GetItemDataMenber(-8, 0x0u, g_10621808, t9, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t10 = ((struct o_100997b0_v61 *)CTkItemData_GetItemDataMenber(-16, 0x0u, (uintptr_t)g_10621808, t9, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             if (t10 == 0)
             {
                 loc_4 = (uintptr_t)self;
@@ -145,7 +145,7 @@ uintptr_t Acter_update_player_target_state(void *self, uint32_t in_df, uintptr_t
             edx = (((uint32_t)edx) & 0xffff0000u) | (((uint32_t)loc_4) >> 0x10u);
         L_1009986d:;
             *out_ebx = 0u;
-            (Acter_update_player_target_state_inner_step(-32, 0x0u, g_104dfd98, (uintptr_t)(&g_10483118), 0x10u, in_df, eax, in_ebx, ecx, in_edi, in_of, in_pf, in_sf, in_zf, in_ebx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+            (Acter_update_player_target_state_inner_step(-24, 0x0u, g_104dfd98, (uintptr_t)(&g_10483118), 0x10u, in_df, eax, in_ebx, ecx, in_edi, in_of, in_pf, in_sf, in_zf, in_ebx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
             g_104804ce = (uint8_t)0u;
             g_10483158 = (uint8_t)1u;
         }

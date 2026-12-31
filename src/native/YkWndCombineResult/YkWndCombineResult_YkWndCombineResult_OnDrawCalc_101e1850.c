@@ -7,7 +7,7 @@
 #include "free_ftol_10311c6c_10311c6c.h"
 #include "system_message_show_formatted_100a1ab0.h"
 
-void YkWndCombineResult_YkWndCombineResult_OnDrawCalc(struct YkWndCombineResult *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndCombineResult_YkWndCombineResult_OnDrawCalc(struct YkWndCombineResult *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -62,7 +62,7 @@ double d11;
         *out_edx = in_edx;
         t2 = (XI_GLOBAL(uint32_t, 0x10578204u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x68u);
-        t3 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t1, 1u, t1, (*out_edx), (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t3 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t1, 1u, t1, (*out_edx), (pnx_sp0_src - 0x68u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
         t4 = (*out_edx);
         *out_edx = t4;
         t5 = (CTkItemInfo_fn_1013bf40(t2, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
@@ -134,7 +134,7 @@ L_101e1973: ;
             xi_st32(pnx_sp0 + (-100), (uint32_t)(t25));
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x60u;
-            t26 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t25, 1u, t25, (*out_edx), (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            t26 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t25, 1u, t25, (*out_edx), (pnx_sp0_src - 0x68u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
             t27 = (*out_edx);
             eax = t26;
             edx = t27;
@@ -143,7 +143,7 @@ L_101e1973: ;
     *out_esi = xi_ld32(pnx_sp0 + (-88));
     *out_edi = xi_ld32(pnx_sp0 + (-92));
     *out_edx = edx;
-    return;
+    return eax;
 L_101e18e1: ;
     if (xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int16_t)eax * 2u + 0x22u)) != 0u)
     {

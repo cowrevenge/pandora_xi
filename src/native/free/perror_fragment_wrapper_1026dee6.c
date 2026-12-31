@@ -17,7 +17,7 @@ void perror_fragment_wrapper(uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out
     uintptr_t pnx_callee_sf = 0u;
     uintptr_t pnx_callee_zf = 0u;
     *out_eax = (uintptr_t)g_1099aeb0;
-    ((XI_AT(-8) perror_do_perror_fragment(0u, 0, (struct o_1026d6e2_2 *)((struct o_1026decc_3 *)(*out_ecx)), (uintptr_t)g_1099aeb0, (uint32_t)(*out_edx), in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), (*out_eax));
+    ((XI_AT(-12) perror_do_perror_fragment(0u, (void *)((struct o_1026decc_3 *)(*out_ecx)), (struct o_1026d6e2_2 *)((struct o_1026decc_3 *)(*out_ecx)), (uintptr_t)g_1099aeb0, (uint32_t)(*out_edx), in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), (*out_eax));
     (perror_fragment(0u), 0u);
     return;
 }

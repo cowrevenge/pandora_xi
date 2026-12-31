@@ -8,7 +8,7 @@
 #include "KmItem_KmItem_container_is_sorted_1021ca50.h"
 #include "fn_103134c6_103134c6.h"
 
-void KmItem_KmItem_static_init_sort_tables(uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t KmItem_KmItem_static_init_sort_tables(uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -72,7 +72,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = (*out_ecx);
         t2 = (*out_edx);
         *out_edx = t2;
-        t3 = fn_103134c6(0x1021d210u, eax, edx, eax, (*out_ecx), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t3 = fn_103134c6(0x1021d210u, eax, edx, eax, (*out_ecx), (pnx_sp0_src - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
@@ -116,10 +116,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 ;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        FaqHelp_Construct(XI_CAST(unsigned char *, 0x10665a68u), 0u, 0u, 0u, 0u, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        FaqHelp_Construct(XI_CAST(unsigned char *, 0x10665a68u), 0u, 0u, 0u, 0u, edx, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_edx);
         *out_edx = t8;
-        FaqHelp_Construct(XI_CAST(unsigned char *, 0x106646a8u), 1u, 0u, 0u, 0u, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        FaqHelp_Construct(XI_CAST(unsigned char *, 0x106646a8u), 1u, 0u, 0u, 0u, edx, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_edx);
         edx = t9;
     }
@@ -326,5 +326,5 @@ L_1021d1d2: ;
 L_1021d1fc: ;
     *out_ebx = in_ebx;
     *out_edx = edx;
-    return;
+    return eax;
 }

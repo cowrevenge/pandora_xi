@@ -5,7 +5,7 @@
 
 void YkWndParty_ctor(struct o_10205500_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (NetCellFont_ClearWords(((struct o_10024900_v209 *)(*out_ecx))), 0u);
+    (NetCellFont_ClearWords(((struct o_10023290_v51 *)(*out_ecx))), 0u);
     param_1->f_8 = 0;
     param_1->f_1c = 0;
     param_1->f_18 = 0;
@@ -13,7 +13,7 @@ void YkWndParty_ctor(struct o_10205500_0 *param_1, uintptr_t *out_eax, uintptr_t
     param_1->f_2a = (uint8_t)0;
     param_1->f_e = (uint16_t)0xffff;
     param_1->f_c = (uint8_t)1;
-    param_1->f_0 = (struct o_n8033 *)c_1033b110;
+    param_1->f_0 = (struct o_10205570_v41 *)c_1033b110;
     param_1->f_14 = 0xffffffff;
     *out_eax = (uintptr_t)param_1;
     return;

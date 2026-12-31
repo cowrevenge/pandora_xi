@@ -8,7 +8,7 @@ uintptr_t CSourcePosition_put_Rate(struct o_10268580_0 *arg1, uint32_t arg2, uin
     uint32_t t1;
     uint32_t t2;
     uintptr_t t3;
-    struct o_10267640_5 *t4;
+    struct o_100611e0_v39 *t4;
     uintptr_t t5;
     uintptr_t t6;
     t1 = arg1->f_38;

@@ -17,7 +17,7 @@ void send_0x03A_item_stack(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out
     struct o_10029f50_0 *iVar1;
     if (g_104dfd98 != 0)
     {
-        iVar1 = ((struct o_10029f50_0 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 58u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 58u, out_eax, &pnx_callee_ecx, out_edx, 58u, 58u, 0u));
+        iVar1 = ((struct o_10029f50_0 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 58u, out_eax, &pnx_callee_ecx, out_edx, 58u, 0u, 0u));
         if (iVar1 != 0)
         {
             iVar1->f_4 = param_1;

@@ -28,7 +28,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x50u);
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-72), (uint32_t)(arg1));
     *out_edx = t1;
-    t2 = (Skel_GetRecordAt((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t2 = (Skel_GetRecordAt((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), (pnx_sp0_src - 0x4cu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t3 = (*out_edx);
     if (t2 != 0u)
     {

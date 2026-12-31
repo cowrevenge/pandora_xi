@@ -63,7 +63,7 @@ E_100cd401:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t6 = (KzObject_SetPos(XI_CAST(unsigned char *, eax), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = KzObject_SetPos(XI_CAST(unsigned char *, eax), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

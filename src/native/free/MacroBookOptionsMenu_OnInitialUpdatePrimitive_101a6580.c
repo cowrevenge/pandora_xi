@@ -7,8 +7,10 @@
 #include "get_font_by_index_101c8c30.h"
 #include "menu_mcrselop_fn_101a6510_101a6510.h"
 
-void MacroBookOptionsMenu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t MacroBookOptionsMenu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_esi = 0u;
+
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -70,7 +72,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         xi_st32(self + (24), (uint32_t)(eax));
     }
     pnx_esp = pnx_sp0_src - 0x4u;
-    (FsTinyString_init(XI_CAST(uint32_t *, xi_ld32(self + (24))), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (FsTinyString_init(XI_CAST(uint32_t *, xi_ld32(self + (24))), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t9 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (76)) - 1u;
     *out_eax = t9;
     *out_edx = xi_ld32(self + (8));
@@ -78,5 +80,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t11 = (uint32_t)(uintptr_t)((menu_mcrselop_fn_101a6510((struct menu_mcrselop *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t9, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t12 = (*out_edx);
     *out_edx = t12;
-    return;
+    return t11;
 }

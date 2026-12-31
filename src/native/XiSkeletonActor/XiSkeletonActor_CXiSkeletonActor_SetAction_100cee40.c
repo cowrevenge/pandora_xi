@@ -51,7 +51,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-    *out_eax = (CXiSkeletonActor_ReverseFindRes(0u, XI_PTRP(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 7u, t1, 0xffffffffu, 0u, 0u, in_ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    *out_eax = CXiSkeletonActor_ReverseFindRes(0u, XI_CAST(unsigned char *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), 0xffffffffu, 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 7u, t1, in_ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, (pnx_sp0_src - 0x28u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_edx);
     if (arg_0x4 == 0u)
     {
@@ -72,7 +72,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
     t4 = (*out_edx);
     *out_edx = t4;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t5 = Scheduler_Execute(XI_CAST(unsigned char *, t3), (uint32_t)(uintptr_t)(self), arg2, 0u, arg3, t3, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = Scheduler_Execute(XI_CAST(unsigned char *, t3), arg3, (uint32_t)(uintptr_t)(self), arg2, 0u, t3, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     *out_edx = t6;
     return (t5 & 0xffffff00u) | 1u;
@@ -106,7 +106,7 @@ L_100cee8c: ;
     t12 = (*out_edx);
     *out_edx = t12;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t13 = Scheduler_Execute(XI_CAST(unsigned char *, t11), (uint32_t)(uintptr_t)(self), arg2, 0u, arg3, t11, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t13 = Scheduler_Execute(XI_CAST(unsigned char *, t11), arg3, (uint32_t)(uintptr_t)(self), arg2, 0u, t11, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-8));
     *out_edi = xi_ld32(pnx_sp0 + (-12));
@@ -117,7 +117,7 @@ L_100ceeda: ;
     {
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t15 = (CXiSchStatus_Destructor(XI_CAST(unsigned char *, arg3), eax, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t15 = CXiSchStatus_Destructor(XI_CAST(unsigned char *, arg3), eax, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t16 = (*out_ecx);
         t17 = (*out_edx);
         xi_st32(pnx_sp0 + (-16), (uint32_t)(arg3));

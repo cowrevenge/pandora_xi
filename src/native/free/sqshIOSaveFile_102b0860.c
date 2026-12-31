@@ -177,7 +177,7 @@ E_102b08f5:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t30 = (sqshTriStripSave(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, esi, in_ebp, ebx, in_edi, edx, esi, ebx, in_edi, (pnx_esp - 0xcu), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t30 = (sqshTriStripSave(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, esi, in_ebp, ebx, in_edi, edx, esi, ebx, in_edi, (pnx_esp - 0xcu), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t31 = (*out_ecx);
     t32 = (*out_edx);
     *out_edi = arg1;
@@ -193,7 +193,7 @@ E_102b090c:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t27 = (sqshQuadMeshSave(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, esi, in_ebp, ebx, in_edi, edx, esi, ebx, in_edi, (pnx_esp - 0xcu), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t27 = (sqshQuadMeshSave(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, esi, in_ebp, ebx, in_edi, edx, esi, ebx, in_edi, (pnx_esp - 0xcu), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t28 = (*out_ecx);
     t29 = (*out_edx);
     *out_edi = arg1;
@@ -209,7 +209,7 @@ E_102b0923:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t24 = (sqshTriMeshSave(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, esi, in_ebp, ebx, in_edi, edx, esi, ebx, in_edi, (pnx_esp - 0xcu), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t24 = (sqshTriMeshSave(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, esi, in_ebp, ebx, in_edi, edx, esi, ebx, in_edi, (pnx_esp - 0xcu), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t25 = (*out_ecx);
     t26 = (*out_edx);
     *out_edi = arg1;
@@ -226,7 +226,7 @@ E_102b093a:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t21 = (sqshPointsSave(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, esi, in_ebp, ebx, in_edi, edx, esi, in_edi, (pnx_esp - 0xcu), arg1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t21 = (sqshPointsSave(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, esi, in_ebp, ebx, in_edi, edx, esi, in_edi, (pnx_esp - 0xcu), arg1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t22 = (*out_ecx);
     t23 = (*out_edx);
     *out_edi = arg1;
@@ -242,7 +242,7 @@ E_102b0951:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t18 = (sqshCurvesSave(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, esi, in_ebp, ebx, in_edi, edx, esi, ebx, in_edi, (pnx_esp - 0xcu), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t18 = (sqshCurvesSave(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, esi, in_ebp, ebx, in_edi, edx, esi, ebx, in_edi, (pnx_esp - 0xcu), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t19 = (*out_ecx);
     t20 = (*out_edx);
     *out_edi = arg1;

@@ -51,7 +51,7 @@ uintptr_t CD3DXCodec_P8_Encode(struct o_102e328e_0 *self, uint32_t in_fswx, uint
     else
     {
         t1 = arg_0xc;
-        t2 = CD3DXCodec_Convert(-8, 0x0u, (uintptr_t)self, t1, eax, (uintptr_t)self, edx, esi, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t2 = CD3DXCodec_Convert(-20, 0x0u, (uintptr_t)self, t1, eax, (uintptr_t)self, edx, esi, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         t3 = ((struct o_102e328e_9 *)(*out_ecx));
         eax = t2;
         ecx = (uintptr_t)t3;

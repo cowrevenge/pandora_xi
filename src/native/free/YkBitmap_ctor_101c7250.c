@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "YkBitmap_ctor_101c7250.h"
 
-void YkBitmap_ctor(struct o_100af970_v15 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
+void YkBitmap_ctor(struct o_1000a5a0_1 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = (uintptr_t)param_1;
+    *out_eax = (uint32_t)(*out_ecx);
     *out_ecx = 0u;
     param_1->f_0 = (uintptr_t)c_10337d0c;
     param_1->f_c = 0;
@@ -14,4 +14,4 @@ void YkBitmap_ctor(struct o_100af970_v15 *param_1, uintptr_t *out_eax, uintptr_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkBitmap_ctor(a0, a1, a2) YkBitmap_ctor((struct o_100af970_v15 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define YkBitmap_ctor(a0, a1, a2) YkBitmap_ctor((struct o_1000a5a0_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

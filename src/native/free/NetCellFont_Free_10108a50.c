@@ -8,7 +8,7 @@
 #include "NetCellFont_InsertBlock_10108700.h"
 #include "NetCellFont_UnlinkBlock_10108d80.h"
 
-void NetCellFont_Free(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t NetCellFont_Free(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -108,7 +108,7 @@ L_10108aaa: ;
         {
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-    t13 = (uint32_t)(uintptr_t)((NetCellFont_UnlinkBlock((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, eax, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t13 = (uint32_t)(uintptr_t)(NetCellFont_UnlinkBlock((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, eax, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
             t14 = (*out_ecx);
             t15 = (*out_edx);
             xi_st16(XI_PTR(unsigned char *, ebx) + (6), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, ebx) + (6)) + xi_ld16(XI_PTR(unsigned char *, esi) + (6)))));
@@ -146,14 +146,14 @@ L_10108aaa: ;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t22;
-    return;
+    return t21;
 L_10108aa0: ;
     xi_st32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)(0u));
     *out_edi = (uint32_t)(uintptr_t)(self);
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t9 = (uint32_t)(uintptr_t)((NetCellFont_InsertBlock(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, in_edi, esi, in_edi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t9 = (uint32_t)(uintptr_t)(NetCellFont_InsertBlock(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, in_edi, esi, in_edi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t10 = (*out_edx);
     eax = t9;
     edx = t10;

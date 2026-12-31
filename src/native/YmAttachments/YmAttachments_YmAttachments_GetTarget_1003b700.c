@@ -17,7 +17,7 @@ uint32_t eax;
     *out_edx = in_edx;
     t1 = (self->field_0x10);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = XiActorHandle_GetActor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = XiActorHandle_GetActor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u), edx, 0u, (pnx_sp0_src - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     if (t2 != t1)
     {
@@ -28,7 +28,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t3;
     pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = edx;
-    return XiActorHandle_GetActor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u), edx, 0u, pnx_esp, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    return XiActorHandle_GetActor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u), edx, 0u, (pnx_sp0_src - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
 L_1003b726: ;
     *out_edx = edx;
     return 0u;

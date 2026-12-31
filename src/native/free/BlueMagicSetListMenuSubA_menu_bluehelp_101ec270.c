@@ -27,7 +27,7 @@ void BlueMagicSetListMenuSubA_menu_bluehelp(uint32_t param_1, uint32_t param_2, 
       xi_st32(XI_PTR(unsigned char *, param_1) + (72), (uint32_t)(param_4));
       xi_st32(XI_PTR(unsigned char *, param_1) + (76), (uint32_t)(param_5));
       (YkWindows_InitFields1CTo3C(XI_CAST(uint32_t *, in_esi)), 0u);
-      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272113748u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272113748u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 274864184u), 274864184u, 272113748u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x14u), 272113748u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) != 0) {
         xi_st16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (56), (uint16_t)(0));
       }

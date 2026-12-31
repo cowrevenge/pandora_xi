@@ -19,7 +19,7 @@ void sqsdBRDFPrint(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b27fc), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b27fc));
-    *out_eax = sq_debug_printf(-8, (uintptr_t)(&g_103bfd54), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bfd54));
+    *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103bfd54), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bfd54));
     return;
 }
 

@@ -8,7 +8,7 @@
 #include "menu_mp_pmode_OnKeyDown_reset_member_helper_101413f0.h"
 #include "menu_mp_pmode_OnKeyDown_step_GetActor_10141730.h"
 
-void menu_mp_pmode_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t menu_mp_pmode_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -69,7 +69,7 @@ E_101417cb:
     case 0x1014182au: eax = (uint32_t)(int16_t)arg1 - 1u; edx = in_edx; goto L_1014182a;
     default: XI_TRAP(0x101417cbu, "switch");
     }
-    return;
+    return 0;
 L_101417d2: ;
 E_101417d2:
     *out_eax = arg2;
@@ -81,7 +81,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t15;
 E_101417dc:
     *out_edx = edx;
-    return;
+    return eax;
 L_101417df: ;
 E_101417df:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
@@ -93,7 +93,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t13;
 E_101417e9:
     *out_edx = edx;
-    return;
+    return eax;
 L_101417ec: ;
 E_101417ec:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
@@ -103,7 +103,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t11;
 E_101417f6:
     *out_edx = edx;
-    return;
+    return eax;
 L_101417f9: ;
 E_101417f9:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
@@ -114,7 +114,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t9;
 E_10141803:
     *out_edx = edx;
-    return;
+    return eax;
 L_10141806: ;
 E_10141806:
     *out_eax = arg2;
@@ -125,7 +125,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t7;
 E_10141810:
     *out_edx = edx;
-    return;
+    return eax;
 L_10141813: ;
 E_10141813:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
@@ -137,7 +137,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t5;
 E_1014181d:
     *out_edx = edx;
-    return;
+    return eax;
 L_10141820: ;
 E_10141820:
     *out_eax = arg2;
@@ -150,5 +150,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_1014182a: ;
 E_1014182a:
     *out_edx = edx;
-    return;
+    return eax;
 }

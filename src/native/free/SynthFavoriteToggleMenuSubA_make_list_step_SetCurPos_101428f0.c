@@ -54,8 +54,8 @@ L_10142918: ;
     edx = edx + 1u;
 L_10142924: ;
     pnx_esp = pnx_sp0_src - 0x8u;
-    return (uint32_t)((YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, eax, 0u, 0u, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax));
+    return (uint32_t)(YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, eax, 0u, 0u, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)));
 L_10142930: ;
     pnx_esp = pnx_sp0_src - 0x8u;
-    return (uint32_t)((YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), edx, 0u, 0u, eax, 0u, 0u, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax));
+    return (uint32_t)(YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), edx, 0u, 0u, eax, 0u, 0u, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)));
 }

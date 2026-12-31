@@ -665,7 +665,7 @@ L_102c2d85:;
 E_102c2d85:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
-    *out_edi = in_edi;
+    *out_edi = (uint32_t)in_edi;
     *out_ebp = in_ebp;
     return (uint32_t)eax;
 L_102c2d83:;

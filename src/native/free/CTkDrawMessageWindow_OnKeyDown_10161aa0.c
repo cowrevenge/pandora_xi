@@ -5,7 +5,7 @@
 #include "CTkMenuMng_CTkMenuMng_ResetCurMCD_1015e830.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 
-void CTkDrawMessageWindow_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CTkDrawMessageWindow_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -38,10 +38,10 @@ uint32_t eax;
     *out_eax = (uint32_t)(int16_t)arg1 - 6u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = CTkMenuMng_CTkMenuMng_ResetCurMCD(XI_CAST(struct CTkMenuMng *, 0x10621838u), 0u, 0x10621838u, (pnx_esp - 0x8u), out_eax);
+    t1 = CTkMenuMng_CTkMenuMng_ResetCurMCD(XI_CAST(struct CTkMenuMng *, 0x10621838u), 0u, 0x10621838u, (pnx_sp0_src - 0xcu), out_eax);
     t2 = (*out_edx);
     *out_edx = t2;
-    return;
+    return t1;
 L_10161ac0: ;
     if ((XI_GLOBAL(uint32_t, 0x105781d4u)) == 0u)
     {
@@ -93,5 +93,5 @@ L_10161ac0: ;
     }
 L_10161b07: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

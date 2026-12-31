@@ -1,20 +1,19 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ac560 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ac560.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsPhraseConstructor_FsPhraseConstructor_getCursorPos_101ac560.h"
 
-uintptr_t FsPhraseConstructor_FsPhraseConstructor_getCursorPos(struct o_101ac560_0 *self)
+uint32_t FsPhraseConstructor_FsPhraseConstructor_getCursorPos(struct FsPhraseConstructor *self)
 {
-    uintptr_t a = 0u;
-    uintptr_t b = 0u;
-    a = self->f_a58;
-    b = self->f_888;
-    if (((int32_t)a) <= ((int32_t)b))
+    uint32_t a = 0u;
+    uint32_t b = 0u;
+a = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((self->m_cursorPos)));
+    b = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((self->m_currentLen)));
+    /* jle is signed: keep a when a <= b, otherwise return b. */
+    if ((int32_t)a <= (int32_t)b)
     {
         return a;
     }
+
     return b;
     return 0u;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define FsPhraseConstructor_FsPhraseConstructor_getCursorPos(a0) ((uint32_t)(uintptr_t)FsPhraseConstructor_FsPhraseConstructor_getCursorPos((struct o_101ac560_0 *)(uintptr_t)(a0)))

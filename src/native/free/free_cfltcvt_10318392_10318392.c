@@ -67,14 +67,14 @@ uint32_t free_cfltcvt_10318392(void *self, uintptr_t arg4, uintptr_t arg5, uintp
         goto L_103183ba;
     }
     *out_edx = in_edx;
-    t1 = ((uint32_t)free_cftof_10318203(-16, (uintptr_t)self, arg1, arg2, arg4, in_ebp, edx, in_esi, &pnx_callee_ecx, out_edx));
+    t1 = ((uint32_t)free_cftof_10318203(-20, (uintptr_t)self, arg1, arg2, arg4, in_ebp, edx, in_esi, &pnx_callee_ecx, out_edx));
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return t1;
 L_103183ba:;
     *out_eax = in_eax;
     *out_edx = in_edx;
-    t3 = (free_cftog_103182ff(-24, 0x0u, (uintptr_t)self, arg1, arg2, arg4, arg5, in_ebp, in_ebx, in_edi, edx, in_esi, in_edi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    t3 = (free_cftog_103182ff(-24, 0x0u, (uintptr_t)self, arg5, arg1, arg2, arg4, in_ebp, in_ebx, in_edi, edx, in_esi, in_edi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
     t4 = (uint32_t)(*out_edx);
     eax = t3;
     edx = t4;
@@ -83,7 +83,7 @@ L_103183de:;
     return eax;
 L_103183cd:;
     *out_edx = in_edx;
-    t5 = ((uint32_t)free_cftoe_103180e0(-24, (uintptr_t)self, arg1, arg2, arg4, arg5, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx));
+    t5 = ((uint32_t)free_cftoe_103180e0(-24, (uintptr_t)self, arg5, arg1, arg2, arg4, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx));
     t6 = (uint32_t)(*out_edx);
     eax = t5;
     edx = t6;

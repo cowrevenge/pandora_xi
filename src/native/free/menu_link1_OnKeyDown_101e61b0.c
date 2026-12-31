@@ -6,7 +6,7 @@
 #include "YkWndClinkItem_fn_101e34d0_101e34d0.h"
 #include "menu_holdtime_fn_10210e30_10210e30.h"
 
-void menu_link1_OnKeyDown(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_link1_OnKeyDown(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -97,14 +97,14 @@ E_101e61dd:
     *out_edx = t5;
     t6 = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t7 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x101e6150u, t6, t4, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, in_ebx, in_edi, esi, 0u, 0u, 0u, in_zf, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0u, 0u, 1u, 0u, 0x101e6150u, t6, t4, 0u, 0u, 0u, 0u, in_ebx, in_edi, esi, 0u, 0u, 0u, in_zf, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     *out_edx = t8;
     t9 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f3a8u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t10;
-    return;
+    return t9;
 L_101e621a: ;
 E_101e621a:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
@@ -130,5 +130,5 @@ L_101e624c: ;
 E_101e624c:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

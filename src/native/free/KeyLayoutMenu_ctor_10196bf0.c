@@ -13,7 +13,7 @@ void KeyLayoutMenu_ctor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_ea
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    FsGameConfigMenu_ctor(XI_CAST(unsigned char *, param_1), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx);
+    FsGameConfigMenu_ctor(XI_CAST(unsigned char *, param_1), (*out_edx), (pnx_sp0_src - 0x8u), &pnx_callee_ecx, out_edx);
       xi_st16(XI_PTR(unsigned char *, param_1) + (60), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (62), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (64), (uint16_t)(0));

@@ -132,7 +132,7 @@ E_102922b2:
 E_102922bb:
         *out_eax = arg2;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t11 = (sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), ebx, arg2, (uint32_t)(uintptr_t)(arg3), (pnx_esp - 0x10u), ebx, (uint32_t)(uintptr_t)(arg3), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t11 = sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), arg2, arg2, (uint32_t)(uintptr_t)(arg3), (pnx_esp - 0x10u), ebx, (uint32_t)(uintptr_t)(arg3), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         eax = t11;
     }
 E_102922ca:

@@ -9,7 +9,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void FontGlyphRenderer_end_scene_forward(struct o_1025cd70_0 *self, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t FontGlyphRenderer_end_scene_forward(struct o_1025cd70_0 *self, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     struct o_100030c0_v5 *t1;
@@ -26,8 +26,7 @@ void FontGlyphRenderer_end_scene_forward(struct o_1025cd70_0 *self, uint32_t in_
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, ((double)((int32_t)t3)) * ((double)self->f_c)));
-    ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
-    return;
+    return ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
 }
 
 #undef free_ftol_10311c6c

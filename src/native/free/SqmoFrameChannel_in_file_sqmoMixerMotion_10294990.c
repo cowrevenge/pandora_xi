@@ -9,8 +9,8 @@ void SqmoFrameChannel_in_file_sqmoMixerMotion(uintptr_t *out_eax, uintptr_t *out
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     struct o_10294990_v3 *uVar1;
-    uVar1 = ((XI_AT(-20) SqMem_AllocZeroed(1u, 52u, (uintptr_t)(&g_103bb674), 38u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_10294990_v3 *)(*out_eax)));
-    ((XI_AT(-8) SqmoFrameChannel_in_file_sqmoMixerMotion_step_in_file_sqArray_e((struct o_102949b0_0 *)uVar1, (uintptr_t)((struct o_10294990_v3 *)(*out_eax)), &pnx_callee_ecx, out_edx)), 0u);
+    uVar1 = ((XI_AT(-24) SqMem_AllocZeroed(1u, 52u, (uintptr_t)(&g_103bb674), 38u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_10294990_v3 *)(*out_eax)));
+    ((XI_AT(-28) SqmoFrameChannel_in_file_sqmoMixerMotion_step_in_file_sqArray_e((struct o_102949b0_0 *)uVar1, (uintptr_t)((struct o_10294990_v3 *)(*out_eax)), &pnx_callee_ecx, out_edx)), 0u);
     *out_eax = (uintptr_t)uVar1;
     return;
 }

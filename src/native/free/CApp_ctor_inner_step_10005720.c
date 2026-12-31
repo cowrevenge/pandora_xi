@@ -3,13 +3,13 @@
 #include "CApp_ctor_inner_step_10005720.h"
 #include "CApp_ctor_inner_step_inner_step_10008e70.h"
 
-void CApp_ctor_inner_step(struct o_10005720_0 *self, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CApp_ctor_inner_step(struct o_100013c0_6 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t10;
     struct o_10005720_v26 *t11;
     uintptr_t t12;
@@ -29,8 +29,8 @@ void CApp_ctor_inner_step(struct o_10005720_0 *self, uintptr_t in_eax, uint32_t 
     uintptr_t t7;
     struct o_10005720_v4 **t8;
     struct o_10005720_v4 *t9;
-    ((XI_AT(-4) CApp_ctor_inner_step_inner_step((void *)self)), 0u);
-    t1 = (uint32_t)(*out_edx);
+    ((XI_AT(-12) CApp_ctor_inner_step_inner_step((void *)self)), 0u);
+    t1 = (*out_edx);
     if (self->f_90 == 0)
     {
         edx = t1;
@@ -107,4 +107,4 @@ void CApp_ctor_inner_step(struct o_10005720_0 *self, uintptr_t in_eax, uint32_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CApp_ctor_inner_step(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CApp_ctor_inner_step((struct o_10005720_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define CApp_ctor_inner_step(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CApp_ctor_inner_step((struct o_100013c0_6 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

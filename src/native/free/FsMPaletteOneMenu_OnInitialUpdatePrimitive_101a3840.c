@@ -10,7 +10,7 @@
 #include "FsMacroContainer_getName_101a1c30.h"
 #include "menu_fep_fn_1011ba40_1011ba40.h"
 
-void FsMPaletteOneMenu_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsMPaletteOneMenu_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -126,7 +126,7 @@ E_101a38cc:
         xi_st32(pnx_sp0 + (-36), (uint32_t)(edx));
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-        (CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, ebp), edx, ebx, eax, ebp, ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, ebp), edx, ebx, eax, ebp, ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t10 = (*out_edx);
         t11 = xi_ld32(self + (8));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t11));
@@ -180,7 +180,7 @@ E_101a3921:
     *out_edi = loc_14;
     *out_ebp = ebp;
     *out_edx = edx;
-    return;
+    return eax;
 L_101a38ba: ;
 E_101a38ba:
     if (xi_ld8(pnx_sp0 + (-9)) != 0u) goto L_101a38c6;

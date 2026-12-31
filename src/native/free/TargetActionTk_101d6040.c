@@ -171,7 +171,7 @@ E_101d60db:
     *out_ebx = ebx;
     *out_edx = t23;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t24 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x101d5f90u, 0u, t22, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, ebx, in_edi, in_esi, 0u, 0u, 0u, in_zf, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t24 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0u, 0u, 1u, 0u, 0x101d5f90u, 0u, t22, 0u, 0u, 0u, 0u, ebx, in_edi, in_esi, 0u, 0u, 0u, in_zf, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t25 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t25;

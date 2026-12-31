@@ -31,7 +31,7 @@ void auction_sort_write(struct o_101d7820_0 *self, uint32_t in_edx, uintptr_t *o
     t3 = (YkWndMapMain_fn_101c8c50((uintptr_t)(&self->f_530), 0x42u, &pnx_callee_eax, out_ecx), (uint32_t)pnx_callee_eax);
     t4 = (uint32_t)(*out_edx);
     self->f_4 = t3;
-    (TextInputFiles_FileMngSubmitPathKind3(-64, g_10662dcc, (uintptr_t)self, (uintptr_t)self, 0x574u, out_ecx, out_edx), 0u);
+    (TextInputFiles_FileMngSubmitPathKind3(-64, g_10662dcc, (uintptr_t)(&g_1037ee1c), (uintptr_t)self, 0x574u, out_ecx, out_edx), 0u);
     return;
 }
 

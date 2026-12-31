@@ -8,7 +8,7 @@ void YkWndConquestMain_YkWndConquestMain_DrawCursor(uint32_t param_1, uintptr_t 
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = param_1;
-    *out_eax = (XI_AT(-8) menu_cnqframe_fn_101ca4e0((uintptr_t)((void *)(*out_ecx)), (*out_eax), 0u, (uint8_t *)(*out_eax), &pnx_callee_ecx, out_edx));
+    *out_eax = (XI_AT(-8) menu_cnqframe_fn_101ca4e0((uintptr_t)((void *)(*out_ecx)), (*out_eax), 0u, (struct o_1011d1b0_v88 *)(*out_eax), &pnx_callee_ecx, out_edx));
     return;
 }
 

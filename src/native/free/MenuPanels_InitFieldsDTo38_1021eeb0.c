@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "MenuPanels_InitFieldsDTo38_1021eeb0.h"
 
-void MenuPanels_InitFieldsDTo38(uintptr_t param_1, uint32_t in_ecx, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+void MenuPanels_InitFieldsDTo38(uintptr_t param_1, uintptr_t in_ecx, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     *out_eax = in_ecx;
     *out_edx = 0u;
@@ -35,4 +35,4 @@ void MenuPanels_InitFieldsDTo38(uintptr_t param_1, uint32_t in_ecx, uintptr_t *o
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_InitFieldsDTo38(a0, a1, a2, a3, a4) MenuPanels_InitFieldsDTo38((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define MenuPanels_InitFieldsDTo38(a0, a1, a2, a3, a4) MenuPanels_InitFieldsDTo38((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

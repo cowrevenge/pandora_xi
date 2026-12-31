@@ -4,7 +4,7 @@
 #include "XiDoorActor_apply_door_state_read_members_helper_10178780.h"
 #include "zone_map_find_object_by_id_101747f0.h"
 
-uint32_t VCalibrate2_fn_1017ac40(struct o_1017ac40_0 *self, uintptr_t arg1, uint32_t arg2, uintptr_t *out_edx)
+uintptr_t VCalibrate2_fn_1017ac40(struct o_1017ac40_0 *self, uintptr_t arg1, uint32_t arg2, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -53,20 +53,20 @@ L_1017ac72:;
             eax = edx;
             esi = 0u;
         L_1017aca0:;
-            t4 = ((((struct o_1017ac40_v22 *)eax)->f_0 ^ ((arg2 == 0u) << 0xdu)) & 0x2000u) ^ ((struct o_1017ac40_v22 *)eax)->f_0;
-            ((struct o_1017ac40_v22 *)eax)->f_0 = t4;
+            t4 = ((((struct o_10176dd0_v11 *)eax)->f_0 ^ ((arg2 == 0u) << 0xdu)) & 0x2000u) ^ ((struct o_10176dd0_v11 *)eax)->f_0;
+            ((struct o_10176dd0_v11 *)eax)->f_0 = t4;
             if (((int32_t)(esi + 1u)) < ((int32_t)((struct o_1017ac40_v3 *)edi)->f_d4))
             {
-                eax = (uintptr_t)((((struct o_1017ac40_v22 *)eax) + (1)));
+                eax = (uintptr_t)((((struct o_10176dd0_v11 *)eax) + (1)));
                 esi = esi + 1u;
                 goto L_1017aca0;
             }
-            eax = (uintptr_t)((((struct o_1017ac40_v22 *)eax) + (1)));
+            eax = (uintptr_t)((((struct o_10176dd0_v11 *)eax) + (1)));
         }
     }
     return ((uint32_t)eax & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define VCalibrate2_fn_1017ac40(a0, a1, a2, a3, a4) VCalibrate2_fn_1017ac40((struct o_1017ac40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4))
+#define VCalibrate2_fn_1017ac40(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)VCalibrate2_fn_1017ac40((struct o_1017ac40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

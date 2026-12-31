@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmKeyFrame_Init_100544a0.h"
 
-void YmKeyFrame_Init(struct o_100544a0_0 *self, uintptr_t *out_edx)
+uint32_t YmKeyFrame_Init(struct o_100544a0_0 *self, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -15,7 +15,7 @@ void YmKeyFrame_Init(struct o_100544a0_0 *self, uintptr_t *out_edx)
     self->f_38 = 0x3f800000u;
     self->f_3c = 0x3f800000u;
     *out_edx = t2;
-    return;
+    return 0x3f800000u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

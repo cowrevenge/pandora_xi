@@ -16,8 +16,8 @@ void CXiSchStatus_Release(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_sr
 
     xi_st16(XI_PTR(unsigned char *, param_1) + (0), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (0)) + -1));
       if (xi_ld16(XI_PTR(unsigned char *, param_1) + (0)) == 0) {
-        *out_eax = (CXiSchStatus_Destructor(XI_CAST(unsigned char *, param_1), (*out_eax), (*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        *out_eax = operator_delete(in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
+        *out_eax = CXiSchStatus_Destructor(XI_CAST(unsigned char *, param_1), (*out_eax), (*out_edx), (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ecx, out_edx);
+        *out_eax = operator_delete(in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx);
       }
       return;
 /* COW_LIFTED END */

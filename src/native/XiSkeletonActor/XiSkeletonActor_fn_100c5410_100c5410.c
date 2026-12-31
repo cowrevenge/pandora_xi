@@ -14,7 +14,7 @@
 extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
 #endif
-void XiSkeletonActor_fn_100c5410(uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t XiSkeletonActor_fn_100c5410(uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -45,10 +45,10 @@ void XiSkeletonActor_fn_100c5410(uint32_t in_edx, uintptr_t *out_eax, uintptr_t 
     }
     g_10456dac = 0u;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef XiActorHandle_GetActor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_fn_100c5410(a0, a1, a2, a3) (XI_SP(a1) XiSkeletonActor_fn_100c5410((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define XiSkeletonActor_fn_100c5410(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) XiSkeletonActor_fn_100c5410((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))

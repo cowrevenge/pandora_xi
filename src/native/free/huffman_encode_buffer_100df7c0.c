@@ -33,7 +33,7 @@ L_100df7e5: ;
     ebx = eax + xi_ld32(XI_PTR(unsigned char *, arg5 + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1 + edi)) * 4u + 0x600u));
     t2 = arg5 + ecx * 4u + 0x200u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    huffman_encode_buffer_inner_step(arg3 + 1u, arg4 - 1u, eax, t2, 4u, 0u, edx, edx);
+    huffman_encode_buffer_inner_step(t2, 4u, 0u, arg3 + 1u, 4u, arg4 - 1u, eax, edx);
     if (edi + 1u < arg2)
     {
         eax = ebx;

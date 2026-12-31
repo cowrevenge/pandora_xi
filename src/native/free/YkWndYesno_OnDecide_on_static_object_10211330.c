@@ -20,8 +20,8 @@ void YkWndYesno_OnDecide_on_static_object(uintptr_t in_cf, uintptr_t in_df, uint
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_ecx = (uintptr_t)g_10664520;
-    (YkWndYesno_OnDecide(0, 0x0u, 0u, (uintptr_t)g_10664520, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    *out_ecx = g_10664520;
+    (YkWndYesno_OnDecide(0, 0x0u, 0u, g_10664520, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     return;
     return;
 }

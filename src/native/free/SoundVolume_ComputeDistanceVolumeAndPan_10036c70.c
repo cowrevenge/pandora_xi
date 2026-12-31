@@ -326,7 +326,7 @@ E_10036df5:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
 
-    t41 = (KzObject_SetPos(XI_CAST(unsigned char *, eax), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), xi_ld32(pnx_sp0 + (-32)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t41 = KzObject_SetPos(XI_CAST(unsigned char *, eax), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), xi_ld32(pnx_sp0 + (-32)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     t42 = (*out_ecx);
     t43 = (*out_edx);
     eax = t41;

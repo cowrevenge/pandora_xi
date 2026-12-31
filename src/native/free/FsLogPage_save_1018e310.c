@@ -167,7 +167,7 @@ E_1018e358:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
     *out_edx = t11;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x110u);
-    t12 = chat_log_make_filename(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), t11, t10, edx, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), t11, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t12 = chat_log_make_filename(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), t10, t10, edx, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), t11, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_edx);
     xi_st32(pnx_sp0 + (-276), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
     *out_edx = t13;

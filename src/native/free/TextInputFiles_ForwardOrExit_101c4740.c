@@ -29,7 +29,7 @@ E_101c4740:
     *out_eax = arg2;
     *out_edx = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = TextInputFiles_SubmitFileNumKind1(XI_CAST(unsigned char *, xi_ld32(self + (4))), arg1, arg2, arg3, arg4, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = TextInputFiles_SubmitFileNumKind1(XI_CAST(unsigned char *, xi_ld32(self + (4))), arg4, arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if ((int32_t)t1 >= 0)
     {
@@ -43,7 +43,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_101c4761:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t3 = (StAvatarInfo_SendBytePairKind2((uint32_t)((int32_t)arg1 >> 8u), arg1, (uint32_t)((int32_t)arg1 >> 8u), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (StAvatarInfo_SendBytePairKind2((uint32_t)((int32_t)arg1 >> 8u), arg1, arg1, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t4 = (*out_ecx);
         t5 = (*out_edx);
         *out_edx = t5;

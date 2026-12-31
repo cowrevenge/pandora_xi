@@ -7,7 +7,7 @@
 
 void sqshQuadMeshCalcVertexNormals(unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -80,17 +80,17 @@ L_102b6043: ;
         arg_0x4 = (uint32_t)(t6);
         *out_ecx = t6;
         pnx_esp = pnx_sp0_src - 0xcu;
-        *out_eax = (sqshQuadMeshCalcVertexNormals_inner_step(t5, t4, t7, edi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        *out_eax = (sqshQuadMeshCalcVertexNormals_inner_step(t5, t4, t7, edi, pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t8 = (*out_ecx);
         t9 = arg_0x4;
         *out_eax = t7;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t10 = (sqshQuadMeshCalcVertexNormals_inner_step(t4, t7, t9, edi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        t10 = (sqshQuadMeshCalcVertexNormals_inner_step(t4, t7, t9, edi, pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t11 = arg_0x4;
         *out_ecx = t11;
         *out_edx = t7;
         pnx_esp = pnx_sp0_src - 0x28u;
-        *out_eax = (sqshQuadMeshCalcVertexNormals_inner_step(t7, t11, t5, edi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        *out_eax = (sqshQuadMeshCalcVertexNormals_inner_step(t7, t11, t5, edi, pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t12 = (*out_ecx);
         t13 = (*out_edx);
         t14 = arg_0x4;
@@ -112,18 +112,18 @@ L_102b6043: ;
         edx = t16;
     }
     pnx_esp = pnx_sp0_src - 0xcu;
-    *out_eax = (game_in_file_sqshTriStrip_shared_step(edi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    *out_eax = (game_in_file_sqshTriStrip_shared_step(edi, pnx_callee_st, &pnx_callee_top, 0u), 0u);
     return;
 L_102b60b0: ;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t17 = sq_debug_printf(0x103b379cu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t17 = sq_debug_printf(0x103b379cu, (pnx_sp0_src - 0x24u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t18 = (*out_ecx);
     t19 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x18u;
-    *out_eax = sq_debug_printf(0x103beaa4u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = sq_debug_printf(0x103beaa4u, (pnx_sp0_src - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
 L_102b60d6: ;
     return;
 }

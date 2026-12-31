@@ -23,7 +23,7 @@ void XiSkeletonActor_CXiSkeletonActor_OnSkeletonLoaded(uint32_t param_1, uintptr
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_2;
-    *out_eax = ((uint32_t)CXiSkeletonActor_LoadSkeletonSync(-8, 0x0u, 0u, (*out_ecx), ((struct o_100d2f40_1 *)param_2)->f_44, in_edi, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, ((struct o_100d2f40_1 *)param_2)->f_44, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, ((struct o_100d2f40_1 *)param_2)->f_44));
+    *out_eax = ((uint32_t)CXiSkeletonActor_LoadSkeletonSync(-8, 0x0u, (uintptr_t)((struct o_100d2f40_9 *)(*out_ecx)), in_ebp, in_ebx, in_edi, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, ((struct o_100d2f40_1 *)param_2)->f_44, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, ((struct o_100d2f40_1 *)param_2)->f_44));
     return;
 }
 

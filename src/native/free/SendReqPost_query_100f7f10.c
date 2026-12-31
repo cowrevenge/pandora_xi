@@ -49,7 +49,7 @@ E_100f7f10:
 E_100f7f19:
     *out_eax = in_eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = wng_print(XI_CAST(unsigned char *, (*out_ecx)), 0xcu, 0xffffffffu, 0xffffffffu, 0xffffffffu, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = wng_print(XI_CAST(unsigned char *, (*out_ecx)), 0xffffffffu, 0xcu, 0xffffffffu, 0xffffffffu, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t1 == 0u)
     {
         eax = t1;

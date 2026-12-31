@@ -8,7 +8,7 @@
 #include "SqshCurves_in_file_sqshCurves_a_inner_step_102748f0.h"
 #include "sq_debug_printf_102858b0.h"
 
-void SqshCurves_in_file_sqshCurves_a(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t SqshCurves_in_file_sqshCurves_a(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x80u;
@@ -205,7 +205,7 @@ E_102ad4d9:
     *out_edi = xi_ld32(pnx_sp0 + (-100));
     *out_ebp = xi_ld32(pnx_sp0 + (-96));
     *out_edx = edx;
-    return;
+    return eax;
 L_102ad4e3: ;
 E_102ad4e3:
     t7 = xi_ld32(XI_PTR(unsigned char *, eax) + (88));
@@ -248,7 +248,7 @@ E_102ad50c:
     *out_edi = xi_ld32(pnx_sp0 + (-100));
     *out_ebp = xi_ld32(pnx_sp0 + (-96));
     *out_edx = edx;
-    return;
+    return eax;
 L_102ad516: ;
 E_102ad516:
     d13 = (double)xi_as_f32(arg_0x8);
@@ -553,7 +553,7 @@ E_102ad756:
     *out_edi = xi_ld32(pnx_sp0 + (-100));
     *out_ebp = xi_ld32(pnx_sp0 + (-96));
     *out_edx = edx;
-    return;
+    return eax;
 L_102ad568: ;
 E_102ad568:
     ecx = arg_0x4;
@@ -609,5 +609,5 @@ E_102ad784:
     *out_edi = loc_64;
     *out_ebp = loc_60;
     *out_edx = edx;
-    return;
+    return eax;
 }

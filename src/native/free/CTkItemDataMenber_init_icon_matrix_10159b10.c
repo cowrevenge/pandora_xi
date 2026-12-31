@@ -89,7 +89,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x5cu);
     xi_st32(pnx_sp0 + (-88), (uint32_t)(arg1));
     *out_eax = arg1;
     *out_edx = t24;
-    t25 = KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), arg1, 0u, (*out_edx), in_esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t25 = KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), arg1, 0u, (*out_edx), in_esi, (pnx_sp0_src - 0x5cu), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t26 = (*out_edx);
     (MathVector_Nop(), 0u);
     return;

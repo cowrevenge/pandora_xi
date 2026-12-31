@@ -9,7 +9,7 @@ void MenuPanels_GetWindowRect(uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, u
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
@@ -43,7 +43,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-    (CTkMenuMng_fn_101602f0(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkMenuMng_fn_101602f0(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (pnx_sp0_src - 0x24u), 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_edx);
     xi_st16(XI_PTR(unsigned char *, arg1) + (0), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1) + (0))));
     xi_st16(XI_PTR(unsigned char *, arg1) + (4), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1) + (4))));
@@ -82,7 +82,7 @@ L_1021f3d3: ;
 L_1021f3f7: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x14u;
-    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (8))), arg1, 0u, (pnx_esp - 0x8u), arg1, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (8))), arg1, 0u, (pnx_esp - 0x8u), arg1, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
 L_1021f400: ;
     return;
 }

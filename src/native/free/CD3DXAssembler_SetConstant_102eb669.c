@@ -101,7 +101,7 @@ void CD3DXAssembler_SetConstant(uint32_t pnx_entry, struct o_102eb669_1 *self, u
             goto E_102eb6c4;
         case 6:
             eax = (*out_eax);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_8;
             in_esi = l_4;
@@ -111,7 +111,7 @@ void CD3DXAssembler_SetConstant(uint32_t pnx_entry, struct o_102eb669_1 *self, u
             goto E_102eb6da;
         case 7:
             eax = (*out_eax);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_8;
             in_esi = l_4;

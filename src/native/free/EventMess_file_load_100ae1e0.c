@@ -28,7 +28,7 @@ extern uintptr_t FileMng_ResolveOrExit(uint32_t, uintptr_t, uintptr_t, uintptr_t
 extern uintptr_t Scene_GetTableValue(uintptr_t, uintptr_t, uintptr_t *);
 #define Scene_GetTableValue(sp, ...) (Scene_GetTableValue)(__VA_ARGS__)
 #endif
-void EventMess_file_load(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t EventMess_file_load(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -50,7 +50,7 @@ void EventMess_file_load(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in_eax, u
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
-    uint32_t t16;
+    uintptr_t t16;
     uint32_t t2;
     uintptr_t t3;
     uint32_t t4;
@@ -230,7 +230,7 @@ E_100ae270:;
     g_104896e4 = (uint8_t)2u;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return;
+    return (uintptr_t)t9;
 L_100ae284:;
 E_100ae284:;
     *out_eax = eax;
@@ -240,7 +240,7 @@ E_100ae284:;
     t12 = g_10662dcc;
     g_104897f0 = t10;
     *out_edx = t11;
-    t13 = (XI_AT(-72) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)t12, edi, 0u, (uintptr_t)(&g_104896e4), (uintptr_t)c_100ae2d0, 0u, (uintptr_t)c_100ae2d0, 0u));
+    t13 = (XI_AT(-72) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)t12, edi, edi, 0u, 0u, (uintptr_t)(&g_104896e4), (uintptr_t)c_100ae2d0, 0u));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if (((int32_t)t13) >= 0)
@@ -261,7 +261,7 @@ E_100ae284:;
 E_100ae2ca:;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return;
+    return eax;
 }
 
 #undef FileMng_ResolveOrExit
@@ -270,4 +270,4 @@ E_100ae2ca:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define EventMess_file_load(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a7) EventMess_file_load(((a0) == 0x100ae1fbu ? 1u : (a0) == 0x100ae214u ? 2u : (a0) == 0x100ae21bu ? 3u : (a0) == 0x100ae234u ? 4u : (a0) == 0x100ae23bu ? 5u : (a0) == 0x100ae254u ? 6u : (a0) == 0x100ae268u ? 7u : (a0) == 0x100ae270u ? 8u : (a0) == 0x100ae284u ? 9u : (a0) == 0x100ae2b5u ? 10u : (a0) == 0x100ae2cau ? 11u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define EventMess_file_load(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a7) EventMess_file_load(((a0) == 0x100ae1fbu ? 1u : (a0) == 0x100ae214u ? 2u : (a0) == 0x100ae21bu ? 3u : (a0) == 0x100ae234u ? 4u : (a0) == 0x100ae23bu ? 5u : (a0) == 0x100ae254u ? 6u : (a0) == 0x100ae268u ? 7u : (a0) == 0x100ae270u ? 8u : (a0) == 0x100ae284u ? 9u : (a0) == 0x100ae2b5u ? 10u : (a0) == 0x100ae2cau ? 11u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

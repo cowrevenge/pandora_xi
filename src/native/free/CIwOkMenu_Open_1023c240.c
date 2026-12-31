@@ -19,12 +19,12 @@ void CIwOkMenu_Open(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint3
 
     *(uint32_t *)((char *)(param_1) + 604u) = (uint32_t)(0);
 ;
-      *out_eax = (XiString_Assign_cstr((XI_GLOBAL(uint32_t, 0x10668ff4u)), 0u, 0u, 0u, in_ebx, in_edi, 0u, 0u, 0u, 0u, in_zf, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+      *out_eax = (XiString_Assign_cstr((XI_GLOBAL(uint32_t, 0x10668ff4u)), 0u, 0u, 0u, in_ebx, in_edi, 0u, 0u, 0u, 0u, in_zf, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(param_2);
 ;
       *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(param_3);
 ;
-      *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 271909684u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 271909684u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 274864184u), 274864184u, 271909684u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x14u), 271909684u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

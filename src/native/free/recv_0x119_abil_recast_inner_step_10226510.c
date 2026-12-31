@@ -5,7 +5,7 @@
 
 void recv_0x119_abil_recast_inner_step(uintptr_t param_1, struct o_10003710_t3 *in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (recv_0x119_abil_recast_inner_step_inner_step((struct o_1000d950_0 *)((struct o_10024410_9 *)(*out_ecx)), (struct o_100f91e0_0 *)in_eax), 0u);
+    (recv_0x119_abil_recast_inner_step_inner_step((struct o_1000d950_0 *)((struct o_10023290_v29 *)(*out_ecx)), (struct o_100037d0_3 *)in_eax), 0u);
     return;
 }
 

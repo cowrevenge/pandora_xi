@@ -55,7 +55,7 @@ E_100ba9e5:
     {
 E_100ba9e8:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        (XiEvent_setwork((uint32_t)(uintptr_t)(self), 2u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (XiEvent_setwork(2u, (uint32_t)(xi_ld32(0x10485a28u)), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 4u)));
     }
 L_100ba9ff: ;
@@ -79,7 +79,7 @@ E_100baa26:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xebu, 0u, 0u, (*out_ecx), 0u, edx, edx, 0xebu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_ecx), 0u, edx, edx, 0xebu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 == 0u) goto L_100ba9ff;

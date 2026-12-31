@@ -11,7 +11,7 @@
 #include "TexRef_SetTexture_10075960.h"
 #include "fn_103134c6_103134c6.h"
 
-void construct_do_SetInvalid(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x0, float arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t construct_do_SetInvalid(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x0, float arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -342,7 +342,7 @@ E_10075d7f:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(5u));
     *out_ebx = ebx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, esi), 5u, 2u, 0x10354970u, eax, ebp, ebx, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, esi), eax, 5u, 2u, 0x10354970u, ebp, ebx, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
 E_10075d93:
     esi = 0u;
 L_10075d95: ;
@@ -358,7 +358,7 @@ E_10075d9e:
     case 0x10075e3eu: goto L_10075e3e;
     default: XI_TRAP(0x10075d9eu, "switch");
     }
-    return;
+    return 0;
 L_10075c78: ;
 E_10075c78:
     if ((int32_t)esi < (int32_t)edx)
@@ -447,7 +447,7 @@ E_10075ebd:
     *out_eax = t50;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t51 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, edi), 5u, 2u, t50, eax, ebp, ebx, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t51 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, edi), eax, 5u, 2u, t50, ebp, ebx, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t52 = (*out_edx);
     eax = t51;
     edx = t52;
@@ -551,7 +551,7 @@ E_10075f73:
     *out_edi = loc_c;
     *out_ebp = ebp;
     *out_edx = edx;
-    return;
+    return eax;
 L_10075dd1: ;
 E_10075dd1:
     d34 = xi_fr(pnx_fcw, (double)arg_0x8 * (double)(XI_GLOBAL(float, 0x1032c9a4u)));

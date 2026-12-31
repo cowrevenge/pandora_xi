@@ -15,7 +15,7 @@
 extern void std_out_of_range_dtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define std_out_of_range_dtor(sp, ...) (std_out_of_range_dtor)(__VA_ARGS__)
 #endif
-uintptr_t std_out_of_range_deleting_dtor(void *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t std_out_of_range_deleting_dtor(void *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -28,10 +28,10 @@ uintptr_t std_out_of_range_deleting_dtor(void *self, uint32_t arg1, uint32_t in_
     uintptr_t t4;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (std_out_of_range_dtor(-4, (*out_ecx), 0u, edx, 0u, 0u, out_edx), 0u);
+    t1 = (std_out_of_range_dtor(-8, (*out_ecx), 0u, edx, 0u, 0u, out_edx), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if (!(arg1 & 1u))
+    if (!((uint32_t)arg1 & 1u))
     {
         edx = t3;
     }
@@ -53,4 +53,4 @@ uintptr_t std_out_of_range_deleting_dtor(void *self, uint32_t arg1, uint32_t in_
 #undef std_out_of_range_dtor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define std_out_of_range_deleting_dtor(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) std_out_of_range_deleting_dtor((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define std_out_of_range_deleting_dtor(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) std_out_of_range_deleting_dtor((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

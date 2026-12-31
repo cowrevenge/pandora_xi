@@ -14,7 +14,7 @@
 extern uintptr_t GNString_do_tolower_b(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define GNString_do_tolower_b(sp, ...) (GNString_do_tolower_b)(__VA_ARGS__)
 #endif
-uint32_t GNString_bit_math_small(struct o_10065250_v113 *self, uint32_t in_cf, uint32_t in_ebx, uintptr_t in_edi, struct o_10109700_4 *in_edx, uintptr_t in_esi, uintptr_t arg_0x4)
+uint32_t GNString_bit_math_small(struct o_10004f10_18 *self, uint32_t in_cf, uint32_t in_ebx, uintptr_t in_edi, struct o_10109700_4 *in_edx, uintptr_t in_esi, uintptr_t arg_0x4)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -49,4 +49,4 @@ L_10109726:;
 #undef GNString_do_tolower_b
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GNString_bit_math_small(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) GNString_bit_math_small((struct o_10065250_v113 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (struct o_10109700_4 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7)))
+#define GNString_bit_math_small(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) GNString_bit_math_small((struct o_10004f10_18 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (struct o_10109700_4 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7)))

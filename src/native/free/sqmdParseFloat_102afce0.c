@@ -12,7 +12,7 @@ uintptr_t sqmdParseFloat(uintptr_t param, uintptr_t eax, uintptr_t ecx, uintptr_
 #else
     uintptr_t l_4;
 #endif
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t *local = &l_4;
     l_4 = (*out_ecx);
@@ -26,7 +26,7 @@ uintptr_t sqmdParseFloat(uintptr_t param, uintptr_t eax, uintptr_t ecx, uintptr_
     *out_eax = r1;
     *out_ecx = param;
     *out_edx = local_value;
-    uint32_t r2 = (XI_AT(-16) sqParserReadNumber((void *)(*out_ecx), local_value, (float *)param, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, out_edx));
+    uint32_t r2 = (XI_AT(-16) sqParserReadNumber((void *)(*out_ecx), local_value, (float *)param, 0u, 0u, 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, out_edx));
     if (((uint8_t)r2) == 0u)
     {
         return r2 & 0xFFFFFF00u;

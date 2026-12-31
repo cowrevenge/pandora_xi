@@ -1,33 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021dd20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1021dd20 */
+#define XI_TYPED
 #include "KaComDataBuf_Search_1021dd20.h"
 
-uint32_t KaComDataBuf_Search(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t KaComDataBuf_Search(void *self, struct o_n16289 ***arg1, struct o_n16288 **arg2, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    if (arg2 == 0u)
+    XI_ENTER
+    struct o_n16289 **eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    if (arg2 == 0)
     {
         edx = in_edx;
     }
     else
     {
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (0))) + (4))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(arg2));
+        XI_CALL_AT(0, (uintptr_t)(*arg2)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg2);
         t1 = (*out_edx);
         edx = t1;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) != 0u)
+    if ((*arg1) != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), (uint32_t)(uintptr_t)(eax));
+        eax = *arg1;
+        XI_CALL_AT(-8, (uintptr_t)(*eax)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*eax), (uintptr_t)eax);
     }
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(arg2));
-    return arg2;
-    return eax;
+    *arg1 = (struct o_n16289 **)arg2;
+    return (uintptr_t)arg2;
+    return (uintptr_t)(eax);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaComDataBuf_Search(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) KaComDataBuf_Search((void *)(uintptr_t)(a0), (struct o_n16289 ***)(uintptr_t)(a1), (struct o_n16288 **)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5))))

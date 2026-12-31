@@ -44,7 +44,7 @@ uintptr_t exception_ctor_QAEABQBDZ(struct o_10265a10_0 *self, uint32_t *arg1, ui
     t3 = (*out_ecx);
     t4 = (*out_edx);
     *out_eax = t2 + 1u;
-    t5 = (XI_AT(-24) Allocator_Generic(XI_ROOM(t2 + 1u), out_eax, out_ecx, out_edx));
+    t5 = (XI_AT(-20) Allocator_Generic(XI_ROOM(t2 + 1u), out_eax, out_ecx, out_edx));
     t6 = (uint32_t)(*out_edx);
     self->f_4 = t5;
     if (t5 != 0)

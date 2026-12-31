@@ -43,7 +43,7 @@ L_10204957: ;
     *out_ebx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = YkPartyListBase_IsParty(t1, 1u, 1u, t1, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = YkPartyListBase_IsParty(t1, 1u, 1u, t1, (pnx_sp0_src - 0x1cu), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     if ((uint8_t)t2 != 0u)
     {
@@ -105,7 +105,7 @@ L_102049b3: ;
             t7 = (self->field_0x898);
             *out_eax = t7;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t8 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0u, 0xeu, t7, 0x80808080u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t8 = YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0x80808080u, 0u, 0xeu, t7, edx, (uint32_t *)(uintptr_t)(out_edx));
             t9 = (*out_edx);
             eax = t8;
             edx = t9;
@@ -121,10 +121,10 @@ L_102049b3: ;
     loc_14 = 0x80808080u;
 L_102049f0: ;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 2u, 0x25u, arg2 + 8u, loc_14, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    YkWndListItem_Set(XI_CAST(unsigned char *, arg1), loc_14, 2u, 0x25u, arg2 + 8u, edx, (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     *out_eax = arg2 + 4u;
-    t11 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 1u, 0x10u, arg2 + 4u, 0x80808080u, t10, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0x80808080u, 1u, 0x10u, arg2 + 4u, t10, (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u)
     {
@@ -147,10 +147,10 @@ L_102049f0: ;
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t13 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, edx, (pnx_esp - 0x14u), eax, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            t13 = chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, edx, (pnx_sp0_src - 0x20u), eax, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t14 = (*out_edx);
             pnx_esp = pnx_sp0_src - 0xcu;
-            t15 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 3u, 0x23u, t13, 0x80808080u, t14, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t15 = YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0x80808080u, 3u, 0x23u, t13, t14, (uint32_t *)(uintptr_t)(out_edx));
             t16 = (*out_edx);
             eax = t15;
             edx = t16;

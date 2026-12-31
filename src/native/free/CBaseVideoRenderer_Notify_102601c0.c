@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CBaseVideoRenderer_Notify_102601c0.h"
 
-uint32_t CBaseVideoRenderer_Notify(uint32_t arg4, struct o_100c4b00_v29 *arg1, uintptr_t *out_edx)
+uint32_t CBaseVideoRenderer_Notify(uint32_t arg4, struct o_10038e10_v592 *arg1, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -22,4 +22,4 @@ L_102601db:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseVideoRenderer_Notify(a0, a1, a2) CBaseVideoRenderer_Notify((a0), (struct o_100c4b00_v29 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define CBaseVideoRenderer_Notify(a0, a1, a2) CBaseVideoRenderer_Notify((a0), (struct o_10038e10_v592 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

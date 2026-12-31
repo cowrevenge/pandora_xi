@@ -33,7 +33,7 @@ double d1;
     d1 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1045b810u)) * (double)(XI_GLOBAL(float, 0x1032a84cu)));
     *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)((VCalibrate2_fn_10184c90(0u, XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), arg1, cow_f2bits(d1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), in_esi, (pnx_esp - 0x10u), cow_f2bits(d1), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t2 = (uint32_t)(uintptr_t)((VCalibrate2_fn_10184c90(0u, XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), arg1, cow_f2bits(d1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), in_esi, (pnx_sp0_src - 0x14u), cow_f2bits(d1), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     return (t2 & 0xffffff00u) | 1u;
 L_10033df1: ;
     if ((uint16_t)eax != 1u) goto L_10033e3e;

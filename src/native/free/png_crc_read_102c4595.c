@@ -19,8 +19,8 @@ void png_crc_read(struct o_102c4595_0 *param_1, uintptr_t *param_2, uintptr_t pa
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = ((XI_AT(-16) png_read_data(0u, 0, (uintptr_t)param_1, (uintptr_t)param_2, param_3, in_edi, (*out_edx), in_esi, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
-    *out_eax = (png_calculate_crc(-16, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)param_1, (uintptr_t)param_2, param_3, (*out_edx), 0u, out_edx), 0u);
+    *out_eax = ((XI_AT(-20) png_read_data(0u, (struct o_10253850_7 *)param_1, (uintptr_t)param_2, param_3, param_3, in_edi, (*out_edx), in_esi, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    *out_eax = (png_calculate_crc(-32, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)param_1, (uintptr_t)param_2, param_3, (*out_edx), 0u, out_edx), 0u);
     return;
 }
 

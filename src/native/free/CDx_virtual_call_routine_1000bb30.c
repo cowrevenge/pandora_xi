@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CDx_virtual_call_routine_1000bb30.h"
 
-void CDx_virtual_call_routine(uint32_t pnx_entry, struct o_1000bb30_1 *self, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, struct o_1000bb30_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CDx_virtual_call_routine(uint32_t pnx_entry, struct o_1000bb30_1 *self, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, struct o_1000bb30_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -107,11 +107,11 @@ E_1000bb7c:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CDx_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a6) CDx_virtual_call_routine(((a0) == 0x1000bb49u ? 1u : (a0) == 0x1000bb5au ? 2u : (a0) == 0x1000bb6bu ? 3u : (a0) == 0x1000bb7cu ? 4u : 0u), (struct o_1000bb30_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_1000bb30_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define CDx_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a6) CDx_virtual_call_routine(((a0) == 0x1000bb49u ? 1u : (a0) == 0x1000bb5au ? 2u : (a0) == 0x1000bb6bu ? 3u : (a0) == 0x1000bb7cu ? 4u : 0u), (struct o_1000bb30_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_1000bb30_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

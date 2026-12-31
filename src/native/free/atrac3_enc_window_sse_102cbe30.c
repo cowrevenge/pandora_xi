@@ -3,7 +3,7 @@
 #include "atrac3_enc_window_sse_102cbe30.h"
 #include "pnx_simd.h"
 
-void atrac3_enc_window_sse(uint32_t arg1, uint32_t arg2, uint32_t esi, uint32_t in_ebp, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t atrac3_enc_window_sse(uint32_t arg1, uint32_t arg2, uint32_t esi, uint32_t in_ebp, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -73,5 +73,5 @@ L_102cbe50: ;
     eax = eax + 0x80u;
     edx = edx - 1u;
     *out_edx = edx;
-    return;
+    return eax;
 }

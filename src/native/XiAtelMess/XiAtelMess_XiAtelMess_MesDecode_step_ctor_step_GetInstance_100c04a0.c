@@ -22,10 +22,10 @@ uint32_t eax;
     return arg2 & 0xffffff00u;
 L_100c04bd: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CTkSocial_fn_10153ff0((pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t1 = (CTkSocial_fn_10153ff0((pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
-    t3 = TargetMenu_IndexOf_wrapper(0u, XI_CAST(unsigned char *, t1), arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x754u), in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = TargetMenu_IndexOf_wrapper(0u, XI_CAST(unsigned char *, t1), arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x754u), in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_esi, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((uint8_t)t3 == 0u)
     {
         eax = t3;

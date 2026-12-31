@@ -5,7 +5,7 @@
 #include "free_aulldiv_10316970_10316970.h"
 #include "free_aullrem_103168f0_103168f0.h"
 
-uintptr_t llMulDiv(uint32_t pnx_entry, uintptr_t arg6, uintptr_t arg2, uintptr_t in_cf, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, uintptr_t arg_0xc, uintptr_t arg_0x10, uintptr_t arg_0x14, uintptr_t arg_0x1c, uintptr_t arg_0x20, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t llMulDiv(uint32_t pnx_entry, uintptr_t arg6, uintptr_t arg2, uintptr_t in_cf, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, uintptr_t arg_0xc, uintptr_t arg_0x10, uintptr_t arg_0x14, uintptr_t arg_0x1c, uintptr_t arg_0x20, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -1926,19 +1926,19 @@ E_10266390:;
     *out_eax = (uint32_t)eax ^ (uint32_t)ecx;
     *out_ecx = ecx;
     *out_edx = loc_30;
-    t3 = free_allmul_10315c20(ebx, 0u, loc_30, 0u, out_edx);
+    t3 = free_allmul_10315c20(0u, ebx, 0u, loc_30, out_edx);
     t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
     *out_eax = loc_2c;
     *out_edx = t5;
-    t6 = (uint32_t)free_allmul_10315c20(loc_2c, 0u, ebx, 0u, out_edx);
+    t6 = (uint32_t)free_allmul_10315c20(0u, loc_2c, 0u, ebx, out_edx);
     t7 = (uint32_t)(*out_edx);
     *out_edx = loc_24;
-    t8 = (uint32_t)free_allmul_10315c20(loc_24, 0u, loc_30, 0u, out_edx);
+    t8 = (uint32_t)free_allmul_10315c20(0u, loc_24, 0u, loc_30, out_edx);
     t9 = (uint32_t)(*out_edx);
     *out_eax = loc_2c;
     *out_edx = 0u;
-    t10 = (uint32_t)free_allmul_10315c20(loc_2c, 0u, loc_24, 0u, out_edx);
+    t10 = (uint32_t)free_allmul_10315c20(0u, loc_2c, 0u, loc_24, out_edx);
     t11 = (uint32_t)(*out_edx);
     t12 = arg_0x1c;
     if (((uint32_t)t12 | (uint32_t)arg_0x20) == 0u)
@@ -2157,7 +2157,7 @@ E_10266523:;
 E_10266529:;
     *out_eax = eax;
     *out_edx = edx;
-    t18 = free_aulldiv_10316970(ebp, edi, ecx, eax, out_edx);
+    t18 = free_aulldiv_10316970(eax, ebp, edi, ecx, out_edx);
     t19 = (uint32_t)(*out_edx);
     if (arg_0x4 == 0)
     {
@@ -2183,14 +2183,14 @@ E_1026654f:;
 E_10266553:;
     *out_eax = eax;
     *out_edx = edx;
-    t20 = (uint32_t)free_aulldiv_10316970(edi, esi, ecx, eax, out_edx);
+    t20 = (uint32_t)free_aulldiv_10316970(eax, edi, esi, ecx, out_edx);
     t21 = (uint32_t)(*out_edx);
     t22 = arg_0xc;
     *out_eax = 0u;
-    t23 = free_aullrem_103168f0(edi, esi, t22, 0u, out_edx);
+    t23 = free_aullrem_103168f0(0u, edi, esi, t22, out_edx);
     t24 = arg_0xc;
     *out_edx = t24;
-    t25 = free_aulldiv_10316970(ebp, t23, t24, 0u, out_edx);
+    t25 = free_aulldiv_10316970(0u, ebp, t23, t24, out_edx);
     t26 = (uint32_t)(*out_edx);
     if (arg_0x4 == 0)
     {
@@ -2372,4 +2372,4 @@ E_10266600:;
 #undef l_40
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define llMulDiv(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29) ((uint32_t)(uintptr_t)(XI_SP(a16) llMulDiv(((a0) == 0x102662f3u ? 1u : (a0) == 0x102662f5u ? 2u : (a0) == 0x102662f9u ? 3u : (a0) == 0x10266301u ? 4u : (a0) == 0x10266310u ? 5u : (a0) == 0x1026631cu ? 6u : (a0) == 0x1026631eu ? 7u : (a0) == 0x10266322u ? 8u : (a0) == 0x1026632cu ? 9u : (a0) == 0x1026633fu ? 10u : (a0) == 0x10266347u ? 11u : (a0) == 0x10266349u ? 12u : (a0) == 0x10266351u ? 13u : (a0) == 0x10266357u ? 14u : (a0) == 0x10266362u ? 15u : (a0) == 0x1026636eu ? 16u : (a0) == 0x10266370u ? 17u : (a0) == 0x10266374u ? 18u : (a0) == 0x1026637bu ? 19u : (a0) == 0x1026637du ? 20u : (a0) == 0x10266381u ? 21u : (a0) == 0x10266383u ? 22u : (a0) == 0x10266387u ? 23u : (a0) == 0x1026638eu ? 24u : (a0) == 0x10266390u ? 25u : (a0) == 0x10266412u ? 26u : (a0) == 0x1026641au ? 27u : (a0) == 0x1026642du ? 28u : (a0) == 0x1026642fu ? 29u : (a0) == 0x10266433u ? 30u : (a0) == 0x10266438u ? 31u : (a0) == 0x10266442u ? 32u : (a0) == 0x10266444u ? 33u : (a0) == 0x10266448u ? 34u : (a0) == 0x1026644du ? 35u : (a0) == 0x1026644fu ? 36u : (a0) == 0x1026648fu ? 37u : (a0) == 0x102664b2u ? 38u : (a0) == 0x102664b9u ? 39u : (a0) == 0x102664bbu ? 40u : (a0) == 0x102664c1u ? 41u : (a0) == 0x102664c9u ? 42u : (a0) == 0x102664cbu ? 43u : (a0) == 0x102664d3u ? 44u : (a0) == 0x102664e2u ? 45u : (a0) == 0x102664eau ? 46u : (a0) == 0x102664ecu ? 47u : (a0) == 0x102664f4u ? 48u : (a0) == 0x102664fcu ? 49u : (a0) == 0x1026650du ? 50u : (a0) == 0x1026651fu ? 51u : (a0) == 0x10266523u ? 52u : (a0) == 0x10266529u ? 53u : (a0) == 0x1026653eu ? 54u : (a0) == 0x1026654fu ? 55u : (a0) == 0x10266553u ? 56u : (a0) == 0x1026658au ? 57u : (a0) == 0x10266591u ? 58u : (a0) == 0x1026659fu ? 59u : (a0) == 0x102665abu ? 60u : (a0) == 0x102665bbu ? 61u : (a0) == 0x102665bcu ? 62u : (a0) == 0x102665cau ? 63u : (a0) == 0x102665ccu ? 64u : (a0) == 0x102665d2u ? 65u : (a0) == 0x102665e4u ? 66u : (a0) == 0x102665efu ? 67u : (a0) == 0x102665f7u ? 68u : (a0) == 0x102665feu ? 69u : (a0) == 0x10266600u ? 70u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t)(uintptr_t)(a19), (uintptr_t)(uintptr_t)(a20), (uintptr_t)(uintptr_t)(a21), (uintptr_t)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27), (uintptr_t *)(uintptr_t)(a28), (uintptr_t *)(uintptr_t)(a29))))
+#define llMulDiv(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29) ((uint32_t)(uintptr_t)(XI_SP(a16) llMulDiv(((a0) == 0x102662f3u ? 1u : (a0) == 0x102662f5u ? 2u : (a0) == 0x102662f9u ? 3u : (a0) == 0x10266301u ? 4u : (a0) == 0x10266310u ? 5u : (a0) == 0x1026631cu ? 6u : (a0) == 0x1026631eu ? 7u : (a0) == 0x10266322u ? 8u : (a0) == 0x1026632cu ? 9u : (a0) == 0x1026633fu ? 10u : (a0) == 0x10266347u ? 11u : (a0) == 0x10266349u ? 12u : (a0) == 0x10266351u ? 13u : (a0) == 0x10266357u ? 14u : (a0) == 0x10266362u ? 15u : (a0) == 0x1026636eu ? 16u : (a0) == 0x10266370u ? 17u : (a0) == 0x10266374u ? 18u : (a0) == 0x1026637bu ? 19u : (a0) == 0x1026637du ? 20u : (a0) == 0x10266381u ? 21u : (a0) == 0x10266383u ? 22u : (a0) == 0x10266387u ? 23u : (a0) == 0x1026638eu ? 24u : (a0) == 0x10266390u ? 25u : (a0) == 0x10266412u ? 26u : (a0) == 0x1026641au ? 27u : (a0) == 0x1026642du ? 28u : (a0) == 0x1026642fu ? 29u : (a0) == 0x10266433u ? 30u : (a0) == 0x10266438u ? 31u : (a0) == 0x10266442u ? 32u : (a0) == 0x10266444u ? 33u : (a0) == 0x10266448u ? 34u : (a0) == 0x1026644du ? 35u : (a0) == 0x1026644fu ? 36u : (a0) == 0x1026648fu ? 37u : (a0) == 0x102664b2u ? 38u : (a0) == 0x102664b9u ? 39u : (a0) == 0x102664bbu ? 40u : (a0) == 0x102664c1u ? 41u : (a0) == 0x102664c9u ? 42u : (a0) == 0x102664cbu ? 43u : (a0) == 0x102664d3u ? 44u : (a0) == 0x102664e2u ? 45u : (a0) == 0x102664eau ? 46u : (a0) == 0x102664ecu ? 47u : (a0) == 0x102664f4u ? 48u : (a0) == 0x102664fcu ? 49u : (a0) == 0x1026650du ? 50u : (a0) == 0x1026651fu ? 51u : (a0) == 0x10266523u ? 52u : (a0) == 0x10266529u ? 53u : (a0) == 0x1026653eu ? 54u : (a0) == 0x1026654fu ? 55u : (a0) == 0x10266553u ? 56u : (a0) == 0x1026658au ? 57u : (a0) == 0x10266591u ? 58u : (a0) == 0x1026659fu ? 59u : (a0) == 0x102665abu ? 60u : (a0) == 0x102665bbu ? 61u : (a0) == 0x102665bcu ? 62u : (a0) == 0x102665cau ? 63u : (a0) == 0x102665ccu ? 64u : (a0) == 0x102665d2u ? 65u : (a0) == 0x102665e4u ? 66u : (a0) == 0x102665efu ? 67u : (a0) == 0x102665f7u ? 68u : (a0) == 0x102665feu ? 69u : (a0) == 0x10266600u ? 70u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t)(uintptr_t)(a19), (uintptr_t)(uintptr_t)(a20), (uintptr_t)(uintptr_t)(a21), (uintptr_t)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27), (uintptr_t *)(uintptr_t)(a28), (uintptr_t *)(uintptr_t)(a29))))

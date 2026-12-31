@@ -13,8 +13,8 @@ void XiDancerActor_XiDancerActor_ctor_alt(uint32_t param_1, uint32_t pnx_sp0_src
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (CXiSkeletonActor_Constructor_1Arg(param_1, 0, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-      *out_eax = (XiActor_CXiActor_Construct((param_1 + 2572u), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+    *out_eax = (CXiSkeletonActor_Constructor_1Arg(param_1, 0, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+      *out_eax = (XiActor_CXiActor_Construct((param_1 + 2572u), (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032f4f0u));
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

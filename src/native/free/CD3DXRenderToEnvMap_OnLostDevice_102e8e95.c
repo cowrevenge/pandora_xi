@@ -11,7 +11,7 @@ uint32_t CD3DXRenderToEnvMap_OnLostDevice(struct o_102e8e95_0 *arg1, uint32_t in
     uintptr_t edi;
     uintptr_t edx;
     struct o_100030c0_v5 ***esi;
-    struct o_102e7a78_v8 *t1;
+    struct o_102e8e95_v8 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -22,11 +22,11 @@ uint32_t CD3DXRenderToEnvMap_OnLostDevice(struct o_102e8e95_0 *arg1, uint32_t in
     uintptr_t t17;
     uintptr_t t18;
     uintptr_t t2;
-    struct o_102e7a78_v8 **t3;
-    struct o_102e7a78_v8 *t4;
+    struct o_102e8e95_v8 **t3;
+    struct o_102e8e95_v8 *t4;
     uintptr_t t5;
     uintptr_t t6;
-    struct o_102e7a78_v8 *t7;
+    struct o_102e8e95_v8 *t7;
     uintptr_t t8;
     uintptr_t t9;
     if (arg1->f_8 == 0)
@@ -43,9 +43,9 @@ uint32_t CD3DXRenderToEnvMap_OnLostDevice(struct o_102e8e95_0 *arg1, uint32_t in
         else
         {
             ecx = arg1->f_470;
-            *out_edx = (uintptr_t)(*((struct o_102e7a78_v8 **)eax));
-            t1 = *((struct o_102e7a78_v8 **)eax);
-            XI_CALL_AT(0, (uintptr_t)t1->f_e0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)((struct o_102e7a78_v8 **)eax), (uintptr_t)ecx);
+            *out_edx = (uintptr_t)(*((struct o_102e8e95_v8 **)eax));
+            t1 = *((struct o_102e8e95_v8 **)eax);
+            XI_CALL_AT(0, (uintptr_t)t1->f_e0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)((struct o_102e8e95_v8 **)eax), (uintptr_t)ecx);
             t2 = (*out_edx);
             arg1->f_470 = 0u;
             edx = t2;
@@ -113,7 +113,7 @@ uint32_t CD3DXRenderToEnvMap_OnLostDevice(struct o_102e8e95_0 *arg1, uint32_t in
     {
         eax = (uintptr_t)arg1->f_34;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)((struct o_100030c0_v5 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_n16470 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_n16470 **)eax)), (uintptr_t)((struct o_n16470 **)eax));
         t13 = (*out_edx);
         arg1->f_34 = 0;
         edx = t13;
@@ -122,7 +122,7 @@ uint32_t CD3DXRenderToEnvMap_OnLostDevice(struct o_102e8e95_0 *arg1, uint32_t in
     {
         eax = (uintptr_t)arg1->f_30;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_n7910 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_n7910 **)eax)), (uintptr_t)((struct o_n7910 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_n16255 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_n16255 **)eax)), (uintptr_t)((struct o_n16255 **)eax));
         t14 = (*out_edx);
         arg1->f_30 = 0;
         edx = t14;

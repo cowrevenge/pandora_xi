@@ -18,7 +18,7 @@ void TargetMenuSubF_get_first_form_expanded(uint32_t pnx_entry, struct o_101564f
 {
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -47,7 +47,7 @@ E_101564f7:;
     return;
 L_101564fc:;
 E_101564fc:;
-    t1 = (uint32_t)self->a_8[6];
+    t1 = self->a_8[6];
     t2 = self->a_8[7];
     t3 = self->a_8[10];
     t4 = self->a_8[9];

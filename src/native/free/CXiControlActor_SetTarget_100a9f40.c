@@ -6,7 +6,7 @@
 #include "XiControlActor_XiControlActor_return_true_10096610.h"
 #include "fn_10312031_10312031.h"
 
-void CXiControlActor_SetTarget(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CXiControlActor_SetTarget(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -66,7 +66,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x120u);
         xi_st32(pnx_sp0 + (-276), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
         pnx_esp = pnx_sp0_src - 0x108u;
-        fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0x1035bd1cu, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0x1035bd1cu, in_ebp, edx, in_esi, in_esi, (pnx_sp0_src - 0x118u), out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t5 = (*out_ecx);
         xi_st32(pnx_sp0 + (-280), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-284), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
@@ -98,5 +98,5 @@ L_100a9fab: ;
     *out_esi = xi_ld32(pnx_sp0 + (-260));
     *out_edi = xi_ld32(pnx_sp0 + (-264));
     *out_edx = edx;
-    return;
+    return eax;
 }

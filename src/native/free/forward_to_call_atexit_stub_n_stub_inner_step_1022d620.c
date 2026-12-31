@@ -27,7 +27,7 @@ void forward_to_call_atexit_stub_n_stub_inner_step(uint32_t in_eax, uintptr_t *o
     iVar1 = 0xf;
     do
     {
-        (forward_do_Clear(-4, (uintptr_t)((struct o_1022d620_v1 *)this), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        (forward_do_Clear(-12, (uintptr_t)((struct o_1022d620_v1 *)this), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
         this = (uintptr_t)((((struct o_1022d620_v1 *)this) + (1)));
         iVar1 = iVar1 + (-1);
     }

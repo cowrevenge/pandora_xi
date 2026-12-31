@@ -253,7 +253,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
     *out_ecx = t30;
     *out_edx = t31;
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t32 = Actor_FindByName(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), 0x18u, 0x400u, t31, arg3, in_ebp, in_ebx, edi, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x18u), t31, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t32 = Actor_FindByName(0u, arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), 0x18u, 0x400u, arg3, in_ebp, in_ebx, edi, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x18u), t31, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t33 = (*out_ecx);
     t34 = (*out_edx);
     if (t32 != 0u)
@@ -384,7 +384,7 @@ E_1007a407:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t41 = scanActorByUid(ecx, 0u, 0x900u, eax, edx, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t41 = scanActorByUid(0u, 0x900u, edi, eax, edx, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t42 = (*out_ecx);
     t43 = (*out_edx);
     if (t41 == 0u)

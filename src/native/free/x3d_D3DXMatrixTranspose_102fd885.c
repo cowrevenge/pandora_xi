@@ -3,7 +3,7 @@
 #include "x3d_D3DXMatrixTranspose_102fd885.h"
 #include "pnx_simd.h"
 
-void x3d_D3DXMatrixTranspose(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t *out_edx)
+uint32_t x3d_D3DXMatrixTranspose(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -39,5 +39,5 @@ void x3d_D3DXMatrixTranspose(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_
     { /* movq qword ptr [eax + 8], mm2 */ uint32_t A = arg1 + 8u; xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[2])); }
     { /* femms  */  }
     *out_edx = arg2;
-    return;
+    return arg1;
 }

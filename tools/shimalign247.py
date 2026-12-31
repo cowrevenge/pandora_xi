@@ -261,8 +261,10 @@ def _take_return(shim, fname, header_text):
     """
     try:
         d = re.search(r'(?m)^(?!#)([A-Za-z_][\w \t\*]*?)\b%s\s*\(([^;{}]*)\)\s*;' % re.escape(fname), header_text or '')
-        if not d or d.group(1).strip() in ('', 'void', 'extern void', 'return') or re.search(r'\bout_eax\b', d.group(2)):
+        if not d or d.group(1).strip() in ('', 'void', 'extern void', 'return'):
             return None, 'returns nothing new'
+        # with an out_eax the shim carries eax back, but `(F(args), 0u)` still ends in rt_return(g, 0): the 0 wins
+        _oe = bool(re.search(r'\bout_eax\b', d.group(2)))
         m = re.search(r'(?<![\w.])%s\s*\(' % re.escape(fname), shim)
         end = _call_end(shim, m.end() - 1) if m else None
         if end is None:
@@ -271,6 +273,8 @@ def _take_return(shim, fname, header_text):
         rec = {'declared': 'a return value', 'handed': 'dropped', 'supplied': [], 'dropped': [], 'n_args': 0, 'callee': fname}
         if z and shim[:m.start()].endswith('('):
             return shim[:m.start() - 1] + '(uint32_t)' + shim[m.start():end] + shim[end + z.end():], rec
+        if _oe:
+            return None, 'returns nothing new'
         ls = shim.rfind('\n', 0, m.start()) + 1
         if not shim[ls:m.start()].strip() and re.match(r'\s*;', shim[end:]) and re.search(r'rt_return\(g,\s*g->eax', shim):
             return shim[:m.start()] + 'g->eax = (uint32_t)' + shim[m.start():], rec

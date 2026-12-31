@@ -115,7 +115,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xa0u);
         xi_st32(pnx_sp0 + (-148), (uint32_t)(1u));
         xi_st32(pnx_sp0 + (-152), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-156), (uint32_t)(0u));
-        (KO_MapLocation_fn_100096b0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0u, 0u, 1u, 0u, 0u, 0u, t8, (pnx_esp - 0x1cu), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        KO_MapLocation_fn_100096b0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0u, 0u, 0u, 0u, 0u, 1u, t8, (pnx_esp - 0x1cu), out_eax, (uint32_t *)(uintptr_t)(out_edx));
         xi_st8(self + (4), (uint8_t)(1u));
     }
     xi_st32(pnx_sp0 + (-136), (uint32_t)(0x80ffffffu));
@@ -194,7 +194,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xa0u);
     xi_st32(pnx_sp0 + (-148), (uint32_t)(0x3e490fdbu));
     xi_st32(pnx_sp0 + (-152), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
-    (D3DXMatrixPerspectiveFovRH((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0x3e490fdbu, 0x3f800000u, 0x3dcccccdu, 0x477fff00u, 0x477fff00u, pnx_st, pnx_top, 0u), 0u);
+    D3DXMatrixPerspectiveFovRH((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0x3e490fdbu, 0x3e490fdbu, 0x3f800000u, 0x3dcccccdu, 0x477fff00u, pnx_st, pnx_top, 0u);
     t26 = (*out_edx);
     xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))));
     xi_st32(pnx_sp0 + (-140), (uint32_t)(3u));

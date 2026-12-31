@@ -14,7 +14,7 @@ void Chn_in_file_chn(uint32_t *param_1, uint32_t in_esi, uint32_t pnx_sp0_src, u
     uint32_t uVar1;
     uVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u)));
       *out_eax = Chn_ReleaseIfSet((*out_ecx), in_esi, in_esi, out_eax, &pnx_callee_ecx, out_edx);
-      *out_eax = sqMemFree(in_esi, 272320192u, 575u, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx);
+      *out_eax = sqMemFree(in_esi, 272320192u, 575u, 0u, (pnx_sp0_src - 0x1cu), out_eax, &pnx_callee_ecx, out_edx);
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0);
 ;
       return;

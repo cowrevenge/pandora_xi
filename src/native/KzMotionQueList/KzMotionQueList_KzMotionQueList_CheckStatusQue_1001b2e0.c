@@ -8,7 +8,7 @@ void KzMotionQueList_KzMotionQueList_CheckStatusQue(struct KzMotionQueList *self
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
@@ -47,7 +47,7 @@ L_1001b2f1: ;
         *out_edx = edx;
         t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-        t2 = KzQue_CheckStatus(XI_CAST(unsigned char *, esi), eax, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        t2 = KzQue_CheckStatus(XI_CAST(unsigned char *, esi), eax, 0u, (pnx_sp0_src - 0x14u), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
         t3 = (*out_edx);
         if (t2 != 0u)
         {

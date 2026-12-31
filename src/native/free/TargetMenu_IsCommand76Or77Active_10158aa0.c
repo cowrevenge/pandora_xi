@@ -19,10 +19,10 @@ void TargetMenu_IsCommand76Or77Active(uintptr_t *out_eax, uintptr_t *out_ecx, ui
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     char cVar1;
-    cVar1 = CTkInputCtrl_fn_10123a70(-20, 0x3f, 0x76, 4, (*out_edx), 0x76, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
+    cVar1 = CTkInputCtrl_fn_10123a70(-20, 4, (*out_eax), 4, (*out_edx), 0x76, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
     if (cVar1 == '\0')
     {
-        cVar1 = CTkInputCtrl_fn_10123a70(-20, 0x3f, 0x77, 4, (*out_edx), 0x77, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
+        cVar1 = CTkInputCtrl_fn_10123a70(-20, 4, (*out_eax), 4, (*out_edx), 0x77, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
         if (cVar1 == '\0')
         {
             *out_eax = 0;

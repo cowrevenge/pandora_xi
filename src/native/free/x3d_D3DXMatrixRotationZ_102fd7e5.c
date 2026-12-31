@@ -4,7 +4,7 @@
 #include "a_cos_1030a5e0.h"
 #include "pnx_simd.h"
 
-void x3d_D3DXMatrixRotationZ(uint32_t arg1, uint32_t eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t x3d_D3DXMatrixRotationZ(uint32_t arg1, uint32_t eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -43,5 +43,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t1;
-    return;
+    return arg1;
 }

@@ -15,7 +15,7 @@ void TargetMenu_ReleaseAll32(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *
     iVar3 = 0;
     do
     {
-        cVar1 = ((XI_AT(-8) TargetMenu_ReleaseOne(iVar3, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+        cVar1 = ((XI_AT(-16) TargetMenu_ReleaseOne(iVar3, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
         if (cVar1 == '\0')
         {
             uVar2 = 0;

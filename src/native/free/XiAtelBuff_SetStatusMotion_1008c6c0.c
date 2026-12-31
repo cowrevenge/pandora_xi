@@ -19,7 +19,7 @@ uint32_t XiAtelBuff_SetStatusMotion(uint32_t pnx_entry, unsigned char *self, uin
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
@@ -417,7 +417,7 @@ E_1008c86d:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t44 = (XiSkeletonActor_XiSkeletonActor_ShowWeapon_wrapper(XI_CAST(struct XiSkeletonActor *, xi_ld32(self + (160))), 0u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t44 = XiSkeletonActor_XiSkeletonActor_ShowWeapon_wrapper(XI_CAST(struct XiSkeletonActor *, xi_ld32(self + (160))), 0u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
         t45 = (*out_edx);
         *out_edx = t45;
         (XiSkeletonActor_HideWeapon(XI_CAST(unsigned char *, xi_ld32(self + (160))), 2u, 0u, eax, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -444,7 +444,7 @@ E_1008c8dc:
 E_1008c8e5:
     *out_eax = 0u;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t69 = (uint32_t)(uintptr_t)((XiAtelBuff_XiAtelBuff_set_status_timer((struct XiAtelBuff *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
+    t69 = (uint32_t)(uintptr_t)(XiAtelBuff_XiAtelBuff_set_status_timer((struct XiAtelBuff *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax)));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -454,7 +454,7 @@ E_1008c8f7:
     t70 = xi_ld32(self + (388)) * 0x3cu;
     *out_eax = t70;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t71 = (uint32_t)(uintptr_t)((XiAtelBuff_XiAtelBuff_set_status_timer((struct XiAtelBuff *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t70, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
+    t71 = (uint32_t)(uintptr_t)(XiAtelBuff_XiAtelBuff_set_status_timer((struct XiAtelBuff *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t70, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax)));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -468,7 +468,7 @@ E_1008c924:
 E_1008c930:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t68 = (XiDoorActor_OpenDoor(0u, XI_CAST(unsigned char *, ecx), 1u, edi, edx, in_esi, edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t68 = XiDoorActor_OpenDoor(0u, XI_CAST(unsigned char *, ecx), 1u, edi, edx, in_esi, edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -482,7 +482,7 @@ E_1008c94d:
 E_1008c959:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t67 = (XiDoorActor_OpenDoor(0u, XI_CAST(unsigned char *, ecx), 0u, edi, edx, in_esi, edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t67 = XiDoorActor_OpenDoor(0u, XI_CAST(unsigned char *, ecx), 0u, edi, edx, in_esi, edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -582,7 +582,7 @@ E_1008ca4e:
 E_1008ca5a:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t51 = XiSkeletonActor_IsIdleMotion(XI_CAST(unsigned char *, ecx), 1u, 0u, 0u, edi, edx, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t51 = XiSkeletonActor_IsIdleMotion(XI_CAST(unsigned char *, ecx), 1u, 0u, 0u, edi, edx, 0u, 0u, (pnx_esp - 0x8u), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((uint8_t)t51 != 0u) goto L_1008ca73;
     eax = t51;
 E_1008ca65:

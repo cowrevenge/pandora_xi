@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Acter_CheckIdAgainstBlockBits_100a19b0.h"
 
-uint32_t Acter_CheckIdAgainstBlockBits(uintptr_t arg, uintptr_t edx_after_call, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t Acter_CheckIdAgainstBlockBits(uintptr_t arg, uintptr_t edx_after_call, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -11,7 +11,7 @@ uint32_t Acter_CheckIdAgainstBlockBits(uintptr_t arg, uintptr_t edx_after_call, 
     struct o_1003e640_0 *l_4;
 #endif
     struct o_1003e640_0 **local = &l_4;
-    l_4 = (struct o_1003e640_0 *)((struct o_10065250_v113 *)(*out_ecx));
+    l_4 = (struct o_1003e640_0 *)((struct o_10004f10_18 *)(*out_ecx));
     uintptr_t callee_eax = XI_CALL_AT(-4, (uintptr_t)c_100e47a0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)local);
     if (((uint8_t)callee_eax) == 0u)
     {
@@ -37,10 +37,10 @@ uint32_t Acter_CheckIdAgainstBlockBits(uintptr_t arg, uintptr_t edx_after_call, 
     }
     *out_edx = edx;
     return ((uint32_t)eax & 0xFF00u) | 1u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Acter_CheckIdAgainstBlockBits(a0, a1, a2, a3, a4) (XI_SP(a2) Acter_CheckIdAgainstBlockBits((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define Acter_CheckIdAgainstBlockBits(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) Acter_CheckIdAgainstBlockBits((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

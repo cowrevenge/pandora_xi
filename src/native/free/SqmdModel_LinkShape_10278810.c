@@ -123,7 +123,7 @@ E_10278869:
         *out_eax = t6;
         *out_edx = in_edx;
         pnx_esp = pnx_sp0_src - 0x104u;
-        t7 = sqMemRealloc(0u, XI_CAST(unsigned char *, ecx), t6, t5, 0x103b37ecu, 0x2c8u, in_edi, in_ebp, in_ebx, in_edi, edx, in_esi, ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x28u), t6, t5, 0x103b37ecu, 0x2c8u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t7 = sqMemRealloc(0u, XI_CAST(unsigned char *, ecx), 0x2c8u, t5, 0x103b37ecu, 0x2c8u, in_edi, in_ebp, in_ebx, in_edi, edx, in_esi, ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x28u), t6, t5, 0x103b37ecu, 0x2c8u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t8 = (*out_edx);
         xi_st32(pnx_sp0 + (-300), (uint32_t)(0x2cau));
         xi_st32(pnx_sp0 + (-304), (uint32_t)(0x103b37ecu));
@@ -132,7 +132,7 @@ E_10278869:
         xi_st32(pnx_sp0 + (-312), (uint32_t)(t9));
         xi_st32(XI_PTR(unsigned char *, arg1) + (156), (uint32_t)(t7));
         pnx_esp = pnx_sp0_src - 0x114u;
-        t10 = sqMemRealloc(0u, XI_CAST(unsigned char *, t9), t9, t5, 0x103b37ecu, 0x2cau, xi_ld32(pnx_sp0 + (-296)), xi_ld32(pnx_sp0 + (-292)), 0x103b37ecu, in_edi, edx, in_esi, ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x28u), t9, t5, 0x103b37ecu, 0x2cau, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t10 = sqMemRealloc(0u, XI_CAST(unsigned char *, t9), 0x2cau, t5, 0x103b37ecu, 0x2cau, xi_ld32(pnx_sp0 + (-296)), ebp, 0x103b37ecu, in_edi, edx, in_esi, ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x28u), t9, t5, 0x103b37ecu, 0x2cau, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         xi_st32(XI_PTR(unsigned char *, arg1) + (160), (uint32_t)(t10));
         loc_104 = xi_ld32(pnx_sp0 + (-260));
     }

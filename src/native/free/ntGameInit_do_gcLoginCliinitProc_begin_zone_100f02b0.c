@@ -115,7 +115,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t21 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104df770u)) + (0));
     *out_eax = t21;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t22 = gcLoginCliinitProc_begin_zone(0u, XI_CAST(unsigned char *, t20), t19, t21, t20, t19, t18, t17, t16, t15, t14, in_df, in_ebp, in_ebx, in_edi, t20, in_esi, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t22 = gcLoginCliinitProc_begin_zone(0u, XI_CAST(unsigned char *, t19), t18, t17, t16, t14, t18, t17, t21, t20, t19, in_df, in_ebp, in_ebx, in_edi, t20, in_esi, (pnx_sp0_src - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t23 = (*out_edx);
     if ((uint8_t)t22 == 1u)
     {

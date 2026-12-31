@@ -12,9 +12,9 @@ void game_do_sqshQuadMeshLoad_in_file_sqshQuadMesh_a(uint32_t param_1, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (sqshQuadMeshLoad_in_file_sqshQuadMesh_a((pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    iVar1 = (sqshQuadMeshLoad_in_file_sqshQuadMesh_a((pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       if (iVar1 != 0) {
-        (game_in_file_sqshQuadMesh(iVar1, param_1, param_2, param_3, param_4, param_5, 0u, 0u, 0u, (pnx_esp - 0x1cu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+        (game_in_file_sqshQuadMesh(param_3, param_4, param_5, iVar1, param_1, param_2, 0u, 0u, 0u, (pnx_sp0_src - 0x20u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       }
       *out_eax = (uint32_t)(iVar1); return;
 /* COW_LIFTED END */

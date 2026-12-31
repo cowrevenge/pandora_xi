@@ -14,7 +14,7 @@ uintptr_t YmResource_GetYmObject(struct o_10071a40_0 *self, uint32_t arg1, uintp
     uintptr_t t3;
     uintptr_t t4;
     *out_edx = in_edx;
-    t1 = (XI_AT(-4) YmScheduler_dtor(self, eax, edx, out_edx));
+    t1 = (XI_AT(-8) YmScheduler_dtor(self, eax, edx, out_edx));
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (!(arg1 & 1u))

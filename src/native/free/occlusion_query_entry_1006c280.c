@@ -28,7 +28,7 @@ extern uintptr_t Occlusion_QueryScreenRectImpl(uintptr_t, uintptr_t, uintptr_t, 
 extern uintptr_t OcclusionMng_Prepare(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define OcclusionMng_Prepare(sp, ...) (OcclusionMng_Prepare)(__VA_ARGS__)
 #endif
-uint32_t occlusion_query_entry(struct o_10003710_t3 *self, uintptr_t arg4, uintptr_t arg5, uint32_t arg6, uint32_t arg7, uintptr_t arg8, uintptr_t arg9, struct x_KzFQuat *arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t occlusion_query_entry(struct o_10003710_t3 *self, uint32_t arg4, struct o_100035b0_v27 **arg5, uintptr_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, struct x_KzFQuat *arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -36,32 +36,32 @@ uint32_t occlusion_query_entry(struct o_10003710_t3 *self, uintptr_t arg4, uintp
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
-    uintptr_t pnx_callee_top = 0u;
+    double pnx_callee_st[8] = {0.0};
+    uint32_t pnx_callee_top = 0u;
     uintptr_t t1;
-    uintptr_t t2;
-    uintptr_t t3;
-    uintptr_t t4;
-    uintptr_t t5;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
     uintptr_t t6;
     uintptr_t t7;
     t1 = g_1045666c;
     t2 = ((struct o_10002be0_v0 *)g_1045666c)->f_828;
     ((struct o_10002be0_v0 *)t1)->f_828 = (uint8_t)0u;
     *out_eax = t1;
-    *out_edx = (uintptr_t)in_edx;
-    t3 = OcclusionMng_Prepare(-4, (uintptr_t)self, (uintptr_t)(*out_edx), 0u, out_edx);
-    t4 = (uintptr_t)(*out_edx);
+    *out_edx = in_edx;
+    t3 = ((uint32_t)OcclusionMng_Prepare(-12, (uintptr_t)self, (uint32_t)(*out_edx), 0u, out_edx));
+    t4 = (uint32_t)(*out_edx);
     (KO_MapLocation_fn_1000bb20(), 0u);
     *out_edx = (uintptr_t)arg1;
-    t5 = Occlusion_QueryScreenRectImpl(-40, (uintptr_t)self, (uintptr_t)arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, (*out_edx), 0u, (uintptr_t)arg1, arg2, &pnx_callee_st, (unsigned *)&pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-    t6 = (uintptr_t)(*out_edx);
+    t5 = ((uint32_t)Occlusion_QueryScreenRectImpl(-48, (uintptr_t)self, arg4, (uintptr_t)arg5, arg6, arg8, arg3, arg3, arg7, arg8, arg9, (*out_edx), 0u, (uintptr_t)arg1, arg2, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t6 = (*out_edx);
     *out_edx = t6;
     (KO_MapLocation_fn_1000bb10(), 0u);
-    t7 = (uintptr_t)(*out_edx);
+    t7 = (*out_edx);
     ((struct o_10002be0_v0 *)g_1045666c)->f_828 = (uint8_t)((uint8_t)t2);
     *out_edx = t7;
-    return (uint32_t)t5;
+    return t5;
     return 0u;
 }
 
@@ -69,4 +69,4 @@ uint32_t occlusion_query_entry(struct o_10003710_t3 *self, uintptr_t arg4, uintp
 #undef OcclusionMng_Prepare
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define occlusion_query_entry(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a11) occlusion_query_entry((struct o_10003710_t3 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct x_KzFQuat *)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define occlusion_query_entry(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a11) occlusion_query_entry((struct o_10003710_t3 *)(uintptr_t)(a0), (a1), (struct o_100035b0_v27 **)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (struct x_KzFQuat *)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

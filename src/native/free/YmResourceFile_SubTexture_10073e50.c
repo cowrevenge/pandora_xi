@@ -3,7 +3,7 @@
 #include "YmResourceFile_SubTexture_10073e50.h"
 #include "YmResourceFile_YmResourceFile_AddTexture_10073ba0.h"
 
-uintptr_t *YmResourceFile_SubTexture(uintptr_t arg4, uintptr_t *arg1, uintptr_t arg2, uintptr_t arg3)
+uintptr_t *YmResourceFile_SubTexture(uint32_t arg4, uintptr_t *arg1, uintptr_t arg2, uintptr_t arg3)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -25,7 +25,7 @@ L_10073e76:;
     }
     ecx = (*g_1047d124)->f_14;
 L_10073e92:;
-    if (((*((struct o_10073e50_v13 **)ecx))->f_20 & (uint32_t)arg4) == ((uint32_t)arg3 & (uint32_t)arg4))
+    if (((*((struct o_10073e50_v13 **)ecx))->f_20 & arg4) == ((uint32_t)arg3 & arg4))
     {
         goto L_10073f06;
     }
@@ -53,11 +53,11 @@ L_10073eb3:;
         goto L_10073ea4;
     }
 L_10073ec8:;
-    if (((uint32_t)arg3 & (uint32_t)arg4) == 0u)
+    if (((uint32_t)arg3 & arg4) == 0u)
     {
         goto L_10073f03;
     }
-    if ((((struct o_10073e50_v23 *)eax)->f_20 & (uint32_t)arg4) == ((uint32_t)arg3 & (uint32_t)arg4))
+    if ((((struct o_10073e50_v23 *)eax)->f_20 & arg4) == ((uint32_t)arg3 & arg4))
     {
         goto L_10073ef5;
     }
@@ -89,4 +89,4 @@ L_10073f06:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResourceFile_SubTexture(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)YmResourceFile_SubTexture((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))
+#define YmResourceFile_SubTexture(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)YmResourceFile_SubTexture((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))

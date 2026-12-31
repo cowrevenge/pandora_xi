@@ -214,7 +214,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x334u);
     xi_st32(pnx_sp0 + (-836), (uint32_t)(arg1));
     *out_ebx = (uint32_t)(uintptr_t)(self);
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-796));
-    t21 = fn_101c3e40(0u, arg1, 0x21u, (uint32_t)(pnx_sp0_src + (uint32_t)(-796)), 1u, in_ebp, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx));
+    t21 = fn_101c3e40(0u, 1u, arg1, 0x21u, (uint32_t)(pnx_sp0_src + (uint32_t)(-796)), in_ebp, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx));
     if ((int32_t)t21 < 0)
     {
         eax = t21;
@@ -238,7 +238,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x334u);
     xi_st32(pnx_sp0 + (-824), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-796))));
     xi_st32(pnx_sp0 + (-828), (uint32_t)(0x1034f7e0u));
     *out_ebx = (uint32_t)(uintptr_t)(self);
-    t24 = (XiFileImpl_XiFileImpl_debug_printf((uint32_t)(pnx_sp0_src + (uint32_t)(-796)), 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t24 = (XiFileImpl_XiFileImpl_debug_printf(0x1034f7e0u, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     xi_st32(pnx_sp0 + (-824), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-804))));
     t25 = pnx_gcall_at(pnx_esp, 0x1019f960u, 0x6u, 0u, (uint32_t)(uintptr_t)((self->m_threadManager)), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-804))), 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-804))));
     *out_ebx = xi_ld32(pnx_sp0 + (-808));

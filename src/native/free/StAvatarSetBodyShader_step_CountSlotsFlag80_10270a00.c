@@ -9,6 +9,9 @@
 
 uint32_t StAvatarSetBodyShader_step_CountSlotsFlag80(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -275,7 +278,7 @@ E_10270b1f:
                                     *out_edx = xi_ld32(XI_PTR(unsigned char *, ebp) + (156));
                                     t16 = xi_ld32(XI_PTR(unsigned char *, ebp) + (156));
                                     pnx_esp = pnx_sp0_src - 0xa0u;
-                                    (StAvatarSetBodyShader_step_CountSlotsFlag80_shared_step(ebp, t15, t14), 0u);
+                                    (StAvatarSetBodyShader_step_CountSlotsFlag80_shared_step(ebp, t15, t14, &pnx_callee_eax, &pnx_callee_ecx), 0u);
                                     t17 = (*out_edx);
                                     t18 = xi_ld32(XI_PTR(unsigned char *, ebp) + (152));
                                     xi_st32(XI_PTR(unsigned char *, ebx * 4u + t18), (uint32_t)(edi));

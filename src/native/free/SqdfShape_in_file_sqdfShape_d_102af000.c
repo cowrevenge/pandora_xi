@@ -27,18 +27,18 @@ uintptr_t SqdfShape_in_file_sqdfShape_d(void *self, uintptr_t arg1, uint32_t in_
     uint32_t t2;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    ((XI_AT(-8) SqdfShape_in_file_sqdfShape_b((struct o_102aef20_0 *)(*((struct o_n8289 **)arg1)), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx)), pnx_callee_eax);
+    ((XI_AT(-12) SqdfShape_in_file_sqdfShape_b((struct o_102aef20_0 *)(*((struct o_n16653 **)arg1)), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx)), pnx_callee_eax);
     t1 = (*out_ecx);
     t2 = (uint32_t)(*out_edx);
-    if ((*((struct o_n8289 **)arg1)) != 0)
+    if ((*((struct o_n16653 **)arg1)) != 0)
     {
-        eax = (uintptr_t)(*((struct o_n8289 **)arg1));
+        eax = (uintptr_t)(*((struct o_n16653 **)arg1));
         ecx = t1;
         edx = t2;
         ((uint32_t)sqMemFree(-20, eax, (uintptr_t)(&g_103bf324), 0x86u, 0u, &pnx_callee_eax, out_ecx, out_edx));
-        *((struct o_n8289 **)arg1) = 0;
+        *((struct o_n16653 **)arg1) = 0;
     }
-    *((struct o_n8289 **)arg1) = 0;
+    *((struct o_n16653 **)arg1) = 0;
     return eax;
 }
 

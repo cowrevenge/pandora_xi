@@ -252,7 +252,7 @@ E_101c78d6:
             *out_eax = t34;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x5cu;
-    t35 = (uint32_t)(uintptr_t)(YmIcon_Draw_iifUi((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t35 = (uint32_t)(uintptr_t)(YmIcon_Draw_iifUi((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (pnx_sp0_src - 0x64u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
             t36 = (*out_edx);
             eax = t35;
             edx = t36;

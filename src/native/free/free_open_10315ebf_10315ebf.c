@@ -22,7 +22,7 @@ void free_open_10315ebf(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3,
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = ((uint32_t)free_sopen_10315ed6(-20, 0x0u, 0u, (*out_ecx), (*out_edx), param_1, param_2, 0x40, param_3, in_sf, in_ebx, in_edi, in_esi, param_1, 0u, 0x40, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, (*out_ecx), 0u, 0u));
+    *out_eax = ((uint32_t)free_sopen_10315ed6(-20, 0x0u, param_3, param_2, (*out_edx), in_ebx, in_edi, (*out_edx), in_esi, in_sf, in_ebx, in_edi, in_esi, param_1, 0u, 0x40, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, param_2, 0u, param_3));
     return;
 }
 

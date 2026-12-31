@@ -24,17 +24,17 @@ void DmsgText_do_sjis_read_char(uint32_t in_edx, uintptr_t arg_0x8, uintptr_t *o
     a_8 = arg_0x8;
 #endif
     uintptr_t eax;
-    struct o_10065250_v113 *ecx;
+    struct o_10004f10_18 *ecx;
     uintptr_t edx;
     uintptr_t t1;
-    struct o_10065250_v113 *t2;
+    struct o_10004f10_18 *t2;
     uintptr_t t3;
     l_4 = (uintptr_t)(&a_8);
     t1 = arg_0x8;
     l_8 = t1;
     *out_edx = in_edx;
     ((uint32_t)sjis_read_char(t1, t1, (uintptr_t)(&a_8), out_ecx, out_edx));
-    t2 = ((struct o_10065250_v113 *)(*out_ecx));
+    t2 = ((struct o_10004f10_18 *)(*out_ecx));
     t3 = (*out_edx);
     if (((uint16_t)arg_0x8) < 0x41u)
     {

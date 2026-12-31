@@ -26,7 +26,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (4248), (uint32_t)(0x10u));
     pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = blowfish_init_key(t1, arg1, 0x1048u, 0x10u);
+    t3 = blowfish_init_key(t1, arg1, (uint32_t)(arg1 + 0x1048u), 0x10u);
     return (t3 & 0xffffff00u) | 1u;
     return eax;
 }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiZone_XiZone_SetPtr1D8FromTable(struct XiZone *self, uint32_t arg1);
+uint32_t XiZone_XiZone_SetPtr1D8FromTable(struct XiZone *self, uint32_t arg1);

@@ -23,7 +23,7 @@ void sound_command_set_position(uint32_t param_1, uint32_t in_ebp, uint32_t in_e
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_1;
-    (sound_command_set_position_inner_step(-16, 0x0u, 0u, (uint32_t)(*out_eax), (uint32_t)(*out_edx), (uint32_t)(*out_ecx), in_ebp, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    (sound_command_set_position_inner_step(-16, 0x0u, (uint32_t)(*out_eax), (uint32_t)(*out_edx), (uint32_t)(*out_ecx), (uint32_t)(*out_eax), in_ebp, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
     return;
 }
 

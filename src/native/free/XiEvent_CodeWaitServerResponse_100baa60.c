@@ -26,7 +26,7 @@ void XiEvent_CodeWaitServerResponse(uint32_t param_1, uint32_t in_esi, uint32_t 
           xi_st8(XI_PTR(unsigned char *, param_1) + (602), (uint8_t)(1));
           return;
         }
-        cVar2 = SendPendingTag((*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx);
+        cVar2 = SendPendingTag((*out_edx), (pnx_sp0_src - 0xcu), &pnx_callee_ecx, out_edx);
         if (cVar2 != '\0') {
           xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 2));
           xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (608))) + (388), (uint32_t)(0));
@@ -40,7 +40,7 @@ void XiEvent_CodeWaitServerResponse(uint32_t param_1, uint32_t in_esi, uint32_t 
           return;
         }
         if ((xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (608))) + (384)) & 1) == 0) {
-          (XiEvent_setwork(2, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (608))) + (388)), 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+          (XiEvent_setwork(2, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (608))) + (388)), 0u, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
           xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 4));
         }
       }

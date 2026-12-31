@@ -303,6 +303,18 @@ def unread(entry):
     return (0xFFFFFFFF if v[0] else 0, 1 if v[1] else 0) if v else None
 
 
+def own_words(entry):
+    """How many incoming argument words the vendor's text of this function touches: `g->esp + 0x1cu` is word 7."""
+    top = 0
+    try:
+        t = STUBS.lifted_text(entry) or ''
+        for a in re.findall(r'(?:rd|rdf|wr|wrf)\d*\(\s*(?:\(uint32_t\))?\s*\(?\s*(?:g->esp|sp0)((?:\s*\+\s*(?:0x[0-9a-fA-F]+|\d+)u?)+)\s*[,)]', t):
+            top = max(top, sum(int(x, 0) for x in re.findall(r'0x[0-9a-fA-F]+|\d+', a)))
+    except Exception:                                          # noqa: BLE001
+        return 0
+    return min(top // 4, 24)
+
+
 # WILD: the fuzzed states hand a unit pointers to nowhere. In the 32-bit harness a guest address IS a host address,
 # so a stray 0x08080824 can land in the test program's own memory: the original's store goes through and is written
 # down, our unit's plain C store goes through and is not, and 487 units were booked `out-of-region write` with every
@@ -358,7 +370,7 @@ def harness_source():
 
 
 class _UnreadRow(list):
-    pnx_unread = (0, 0)
+    pnx_unread = (0, 0, 0)
 
 
 def install_unread(LP, entries):
@@ -367,7 +379,9 @@ def install_unread(LP, entries):
     load0 = getattr(j2, '_pnx_load_retuse0', None) or j2.load_retuse
     eff0 = getattr(j2, '_pnx_effective0', None) or j2.effective_contract
     j2._pnx_load_retuse0, j2._pnx_effective0 = load0, eff0
-    rows = {e: unread(e) if new_test(e) else None for e in entries}
+    # a callee owns its incoming argument words: the original keeps scratch values there, a 64-bit unit has no such
+    # memory. The vendor's judge knows this (`stack_args`) but asks for a claim line none of our units carries.
+    rows = {e: (unread(e) or (0, 0)) + (max((STUBS.callee_pops(e) or 0) // 4, own_words(e)),) if new_test(e) else None for e in entries}
 
     def load(root):
         t = dict(load0(root) or {})
@@ -381,6 +395,8 @@ def install_unread(LP, entries):
     def effective(text, use, derive):
         eax, edx, args, label, why = eff0(text, use, derive)
         v = getattr(use, 'pnx_unread', None)
+        if v:
+            args = max(args, v[2], int(use[1]))
         if v and (v[0] & ~eax or v[1] and not edx):
             eax, edx = eax | v[0], 1 if (edx or v[1]) else 0
             label = 'void' if eax == 0xFFFFFFFF else 'u32'
@@ -455,7 +471,7 @@ def verdict_fingerprint_220(entry):
     # WILD and UNREAD change what a verdict means for the units they are for, so those units are asked again
     if new_test(entry):
         _uv = unread(entry) or (0, 0)
-        h.update(b'wild\0unread\0%d %d' % (1 if _uv[0] else 0, _uv[1]))
+        h.update(b'args\0wild\0unread\0%d %d' % (1 if _uv[0] else 0, _uv[1]))
     # DOORTAG: the tag is part of what the prover compiles. A unit that calls nothing gets none and keeps its hash.
     try:
         _callerd = ''
@@ -710,6 +726,8 @@ def _ref_stub_block(entry, caller_text, under_test=()):
     skip = set(under_test) | {entry}
     STUBS.MODERN = STUBS.modern(entry)                           # the new test, or the one this gold unit passed
     STUBS.WHO = STUBS.who(entry) and '#define XI_TYPED' in (caller_text or '')
+    STUBS.OWN_ST = 'pnx_callee_st' not in (caller_text or '')
+    STUBS.ONE_ST = 'double pnx_callee_st = 0.0;' in (caller_text or '')
     texts, covered, refused = [], set(), {}
     want = list(STUBS.caller_callees(caller_text, exclude=entry))
     if STUB_SEAM222:

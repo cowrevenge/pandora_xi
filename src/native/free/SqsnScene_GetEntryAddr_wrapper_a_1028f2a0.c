@@ -1,20 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028f2a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1028f2a0 */
+#define XI_TYPED
 #include "SqsnScene_GetEntryAddr_wrapper_a_1028f2a0.h"
 #include "SqsnScene_GetEntryAddr_1028f450.h"
 
-void SqsnScene_GetEntryAddr_wrapper_a(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqsnScene_GetEntryAddr_wrapper_a(struct o_1028f2a0_0 *param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-*out_eax = param_2;
-*out_ecx = param_1;
-*out_edx = (uint32_t)(param_3);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = (SqsnScene_GetEntryAddr((*out_ecx), (*out_eax), out_eax), (*out_eax));
-      xi_st32(XI_PTR(unsigned char *, iVar1) + (136), (uint32_t)(param_3));
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = param_2;
+    *out_ecx = (uintptr_t)param_1;
+    *out_edx = param_3;
+    struct o_10009730_1 *iVar1;
+    iVar1 = (SqsnScene_GetEntryAddr(((struct o_1028f2a0_0 *)(*out_ecx)), (uint32_t)(*out_eax), out_eax, &pnx_callee_ecx), ((struct o_10009730_1 *)(*out_eax)));
+    iVar1->f_88 = param_3;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqsnScene_GetEntryAddr_wrapper_a(a0, a1, a2, a3, a4, a5) SqsnScene_GetEntryAddr_wrapper_a((struct o_1028f2a0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

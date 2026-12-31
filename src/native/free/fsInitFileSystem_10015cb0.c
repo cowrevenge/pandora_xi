@@ -176,7 +176,7 @@ E_10015cd6:
     xi_st32(pnx_sp0 + (-4640), (uint32_t)(0x90u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1214u);
-    t27 = Allocator_Generic(0x90u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t27 = Allocator_Generic(0x90u, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t28 = (*out_ecx);
     t29 = (*out_edx);
     eax = t27;
@@ -283,7 +283,7 @@ E_10015d52:
     xi_st32(pnx_sp0 + (-4640), (uint32_t)(0x90u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1214u);
-    t8 = Allocator_Generic(0x90u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = Allocator_Generic(0x90u, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;
@@ -390,7 +390,7 @@ E_10015dbe:
     xi_st32(pnx_sp0 + (-4640), (uint32_t)(0x10456ae0u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x121cu;
-    t63 = (XiFileManager_fn_101c4c50(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t63 = (XiFileManager_fn_101c4c50(eax, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t63;
 E_10015dce:
     *out_ebx = xi_ld32(pnx_sp0 + (-4628));
@@ -403,7 +403,7 @@ E_10015dda:
     xi_st32(pnx_sp0 + (-4640), (uint32_t)(0x90u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1214u);
-    t2 = Allocator_Generic(0x90u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = Allocator_Generic(0x90u, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
@@ -435,7 +435,7 @@ E_10015dfa:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x121cu;
-    t6 = XiFileManager_fileSystemInit(0u, XI_CAST(unsigned char *, eax), 0x103d3c84u, 0x100u, af, cf, in_df, ebp, ebx, edi, edx, esi, of, pf, sf, zf, ebp, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t6 = XiFileManager_fileSystemInit(0u, XI_CAST(unsigned char *, eax), 0x103d3c84u, 0x100u, af, cf, in_df, ebp, ebx, edi, edx, esi, of, pf, sf, zf, ebp, ebx, edi, esi, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t7 = (*out_edx);
     eax = t6;
     edx = t7;
@@ -480,7 +480,7 @@ E_10015e6b:
         *out_ebx = ebx;
         *out_ecx = ecx;
         pnx_esp = pnx_sp0_src - 0x121cu;
-        *out_eax = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4624)), 0x10350670u, ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        *out_eax = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4624)), 0x10350670u, ebp, edx, esi, esi, (pnx_sp0_src - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t51 = (*out_ecx);
         ecx = t51;
 E_10015e83: ;
@@ -494,7 +494,7 @@ E_10015e57:
         *out_ebx = ebx;
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4624));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1214u);
-        *out_eax = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4624)), 0x10350678u, ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        *out_eax = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4624)), 0x10350678u, ebp, edx, esi, esi, (pnx_sp0_src - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t50 = (*out_ecx);
         ecx = t50;
 E_10015e66: ;
@@ -557,7 +557,7 @@ E_10015ee3:
     xi_st32(pnx_sp0 + (-4644), (uint32_t)(0x90u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x1218u;
-    t57 = Allocator_Generic(0x90u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t57 = Allocator_Generic(0x90u, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t58 = (*out_edx);
     eax = t57;
     edx = t58;
@@ -591,7 +591,7 @@ E_10015f04:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x121cu;
-    t61 = XiFileManager_fileSystemInit(0u, XI_CAST(unsigned char *, eax), (uint32_t)(pnx_sp0_src + (uint32_t)(-4096)), 0x100u, af, cf, in_df, ebp, ebx, edi, edx, esi, of, pf, sf, zf, ebp, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t61 = XiFileManager_fileSystemInit(0u, XI_CAST(unsigned char *, eax), (uint32_t)(pnx_sp0_src + (uint32_t)(-4096)), 0x100u, af, cf, in_df, ebp, ebx, edi, edx, esi, of, pf, sf, zf, ebp, ebx, edi, esi, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t62 = (*out_edx);
     eax = t61;
     edx = t62;

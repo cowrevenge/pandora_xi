@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t MapRectHitCk2(void *self, struct o_10175910_1 *arg1, struct o_10175910_1 *arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+uintptr_t MapRectHitCk2(void *self, struct o_1016cc50_5 *arg1, struct o_1016cc50_5 *arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define MapRectHitCk2(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a8) MapRectHitCk2((void *)(uintptr_t)(a0), (struct o_10175910_1 *)(uintptr_t)(a1), (struct o_10175910_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a9), (a10), (a11))))
+#define MapRectHitCk2(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a8) MapRectHitCk2((void *)(uintptr_t)(a0), (struct o_1016cc50_5 *)(uintptr_t)(a1), (struct o_1016cc50_5 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a9), (a10), (a11))))
 #endif

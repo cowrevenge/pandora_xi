@@ -126,7 +126,7 @@ L_101a66c4: ;
                         xi_st32(pnx_sp0 + (-52), (uint32_t)(4u));
                         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
                         pnx_esp = pnx_sp0_src - 0xcu;
-                        t13 = XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 4u, 0xfu, (uint32_t)(uintptr_t)(self), 0x101a6660u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0x14au, 0xfu, 0x114u, 0u, (pnx_esp - 0x24u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
+                        t13 = XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 0x101a6660u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0x14au, 0xfu, 0x114u, 4u, 0xfu, (uint32_t)(uintptr_t)(self), 0u, (pnx_sp0_src - 0x38u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
                         t14 = (*out_edx);
                         eax = t13;
                         edx = t14;

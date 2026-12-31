@@ -9,7 +9,7 @@
 #include "YmSePlayWindowSelect_10037e90.h"
 #include "menu_holdtime_fn_10210e30_10210e30.h"
 
-void YkWndMacroButtonEdit_YkWndMacroButtonEdit_OnKeyDown(uint32_t pnx_entry, struct YkWndMacroButtonEdit *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndMacroButtonEdit_YkWndMacroButtonEdit_OnKeyDown(uint32_t pnx_entry, struct YkWndMacroButtonEdit *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     double pnx_callee_st = 0.0;
@@ -130,7 +130,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_101a61aa:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101a61ae: ;
 E_101a61ae:
     if ((self->field_0x1d) == 0u) goto L_101a6257;
@@ -157,7 +157,7 @@ E_101a61df:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t7 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x101a6160u, 0u, eax, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0u, 0u, 1u, 0u, 0x101a6160u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     eax = t7;
     edx = t8;
@@ -172,7 +172,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_101a6201:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101a6205: ;
 E_101a6205:
     *out_eax = (uint32_t)(int16_t)arg2 - 2u;
@@ -186,7 +186,7 @@ E_101a6219:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t14 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x101a6140u, 0u, eax, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t14 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0u, 0u, 1u, 0u, 0x101a6140u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;
@@ -201,7 +201,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_101a623b:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101a623f: ;
 E_101a623f:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
@@ -222,7 +222,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_101a6253:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101a6257: ;
 E_101a6257:
     if ((uint32_t)(int16_t)arg2 == 1u) goto L_101a6298;
@@ -255,7 +255,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_101a6278:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101a627c: ;
 E_101a627c:
     t30 = (self->field_0x18);
@@ -277,7 +277,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_101a6294:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101a6298: ;
 E_101a6298:
     t36 = (self->field_0x18);
@@ -301,5 +301,5 @@ L_101a62b0: ;
 E_101a62b0:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

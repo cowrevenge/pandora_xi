@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void ptr_is_null_wrapper_shared_step(struct o_10259ee0_0 *param_1, struct o_10018310_3 *param_2);
+void ptr_is_null_wrapper_shared_step(struct o_10259120_0 *param_1, struct o_1001b0f0_6 *param_2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define ptr_is_null_wrapper_shared_step(a0, a1) ptr_is_null_wrapper_shared_step((struct o_10259ee0_0 *)(uintptr_t)(a0), (struct o_10018310_3 *)(uintptr_t)(a1))
+#define ptr_is_null_wrapper_shared_step(a0, a1) ptr_is_null_wrapper_shared_step((struct o_10259120_0 *)(uintptr_t)(a0), (struct o_1001b0f0_6 *)(uintptr_t)(a1))
 #endif

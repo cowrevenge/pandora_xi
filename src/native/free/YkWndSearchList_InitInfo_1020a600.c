@@ -7,7 +7,7 @@
 #include "YkWndSearchList_do_search_menu_get_string_id_1020a6e0.h"
 #include "YkWndSearchMain_YkWndSearchMain_do_search_menu_get_string_id_1020a680.h"
 
-void YkWndSearchList_InitInfo(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t YkWndSearchList_InitInfo(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -44,7 +44,7 @@ uint32_t eax = (*out_eax);
     t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (246608));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = YkWndSearchMain_YkWndSearchMain_do_search_menu_get_string_id(XI_CAST(struct YkWndSearchMain *, (*out_ecx)), t3, t3, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = YkWndSearchMain_YkWndSearchMain_do_search_menu_get_string_id(XI_CAST(struct YkWndSearchMain *, (*out_ecx)), t3, t3, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     t6 = (t5 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246608));
     *out_ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
@@ -70,9 +70,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edi = edi;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t11 = (uint32_t)(uintptr_t)(YkWndSearchList_do_search_menu_get_string_id(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5cu), edi, edi, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t11 = (uint32_t)(uintptr_t)(YkWndSearchList_do_search_menu_get_string_id(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5cu), edi, edi, edx, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     *out_edi = in_edi;
-    return;
+    return t11;
 L_1020a65a: ;
     t12 = (ecx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246608));
     t13 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
@@ -81,5 +81,5 @@ L_1020a65a: ;
     eax = t14;
 L_1020a670: ;
     *out_edi = in_edi;
-    return;
+    return eax;
 }

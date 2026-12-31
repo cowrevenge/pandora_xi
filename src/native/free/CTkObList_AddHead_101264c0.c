@@ -10,7 +10,7 @@ void CTkObList_AddHead(struct o_101264c0_0 *param_1, uint32_t param_2, uint32_t 
     *out_esi = (uint32_t)(*out_ecx);
     *out_edx = param_2;
     struct o_101264c0_v7 *piVar1;
-    piVar1 = ((struct o_101264c0_v7 *)(XI_AT(-4) CTkMenuMng_fn_101263b0((struct o_101263b0_0 *)param_1, 0u, (*out_edx), 0u, &pnx_callee_eax, out_edx)));
+    piVar1 = ((struct o_101264c0_v7 *)(XI_AT(-8) CTkMenuMng_fn_101263b0((struct o_101263b0_0 *)param_1, 0u, (*out_edx), 0u, &pnx_callee_eax, out_edx)));
     if (param_1->f_0 == 0)
     {
         piVar1->f_0 = 0;

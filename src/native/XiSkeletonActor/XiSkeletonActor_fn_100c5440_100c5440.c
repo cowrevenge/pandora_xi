@@ -6,7 +6,7 @@
 #include "XiActorHandle_GetActor_10081550.h"
 #include "XiActor_GetRace_10084420.h"
 
-void XiSkeletonActor_fn_100c5440(uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t XiSkeletonActor_fn_100c5440(uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -32,7 +32,7 @@ double d14;
     uint32_t t9;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, (pnx_sp0_src - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -102,5 +102,5 @@ L_100c54ae: ;
     XI_GLOBAL(uint32_t, 0x10456dacu) = (uint32_t)(0u);
 ;
     *out_edx = edx;
-    return;
+    return eax;
 }

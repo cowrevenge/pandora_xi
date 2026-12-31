@@ -9,10 +9,10 @@
 #include "sq_debug_printf_102858b0.h"
 #include "sqxfXformTD_Update_1026e210.h"
 
-void mdlviewWriteLightFile(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t mdlviewWriteLightFile(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xe4u;
@@ -195,7 +195,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xecu);
     t4 = sq_debug_printf(0x103b21d8u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     *out_edx = t5;
-    return;
+    return t4;
 L_1027210b: ;
     xi_st32(pnx_sp0 + (-164), (uint32_t)(0x103b21b0u));
     xi_st32(pnx_sp0 + (-168), (uint32_t)(esi));
@@ -266,7 +266,7 @@ L_10272173: ;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t20));
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-136));
         pnx_esp = pnx_sp0_src - 0xbcu;
-        *out_eax = (sqxfXformTD_Update((uint32_t)(pnx_sp0_src + (uint32_t)(-136)), esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        *out_eax = (sqxfXformTD_Update((uint32_t)(pnx_sp0_src + (uint32_t)(-136)), esi, (pnx_esp - 0x8u), pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t21 = (*out_ecx);
         ecx = t21;
         edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-136));
@@ -764,7 +764,7 @@ L_102724be: ;
     *out_edi = xi_ld32(pnx_sp0 + (-160));
     *out_ebp = xi_ld32(pnx_sp0 + (-4));
     *out_edx = t138;
-    return;
+    return t137;
 L_1027216b: ;
     eax = al_m88;
     ecx = al_m84;

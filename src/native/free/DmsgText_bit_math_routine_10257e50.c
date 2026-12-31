@@ -3,7 +3,7 @@
 #include "DmsgText_bit_math_routine_10257e50.h"
 #include "operator_delete_10311bf0.h"
 
-void DmsgText_bit_math_routine(uintptr_t self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t DmsgText_bit_math_routine(uintptr_t self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -60,7 +60,7 @@ L_10257e85:;
 L_10257e95:;
     t3 = ((struct o_10257e50_0 *)self)->f_14;
     *out_eax = (uintptr_t)t3;
-    t4 = (uint32_t)(XI_AT(-8) operator_delete((uintptr_t)t3, out_eax, out_ecx));
+    t4 = (uint32_t)(XI_AT(-24) operator_delete((uintptr_t)t3, out_eax, out_ecx));
     t5 = (uint32_t)(*out_edx);
     ((struct o_10257e50_0 *)self)->f_14 = 0;
     ((struct o_10257e50_0 *)self)->f_18 = 0u;
@@ -72,7 +72,7 @@ L_10257e95:;
     ((struct o_10257e50_0 *)self)->f_8 = 0u;
     ((struct o_10257e50_0 *)self)->f_c = 0u;
     *out_edx = t8;
-    return;
+    return t7;
 L_10257e7c:;
     (XI_AT(-28) operator_delete(eax, out_eax, out_ecx));
     t1 = (*out_ecx);

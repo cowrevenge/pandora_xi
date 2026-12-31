@@ -21,7 +21,7 @@ void XiFileBase_exists(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx,
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = param_1;
     uintptr_t iVar1;
-    iVar1 = ((XI_AT(-12) free_open_10315ebf((*out_ecx), (*out_eax), 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    iVar1 = ((XI_AT(-12) free_open_10315ebf((*out_eax), 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     if ((uint32_t)iVar1 < 0)
     {
         *out_eax = 0xffffffff;

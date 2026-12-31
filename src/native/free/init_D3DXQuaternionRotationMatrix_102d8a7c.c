@@ -22,7 +22,7 @@ uint32_t init_D3DXQuaternionRotationMatrix(uint32_t eax, uint32_t edx, uintptr_t
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = ((uint32_t)D3DXCpuOptimizations(-8, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi, 1u));
-    uint32_t target = g_103cc470;
+    uintptr_t target = *(&g_103cc410.f_60);
     XI_CALL_AT(0, (uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     return (uint32_t)(*out_eax);
     return 0u;

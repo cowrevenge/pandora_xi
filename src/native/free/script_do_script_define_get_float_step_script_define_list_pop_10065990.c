@@ -4,7 +4,7 @@
 #include "script_define_list_pop_1006bb40.h"
 #include "script_dump_defines_reset_member_helper_1006bb10.h"
 
-uintptr_t script_do_script_define_get_float_step_script_define_list_pop(struct o_10065990_0 *self, struct o_10065250_v113 *arg1, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t script_do_script_define_get_float_step_script_define_list_pop(struct o_10065990_0 *self, struct o_10004f10_18 *arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t cf;
@@ -39,30 +39,30 @@ L_100659b9:;
     ecx = (uintptr_t)((struct o_10065990_v11 *)edi)->f_c;
     esi = (uintptr_t)arg1;
 L_100659be:;
-    if (((struct o_10065910_v9 *)ecx)->f_0 != ((struct o_10065910_v9 *)esi)->f_0)
+    if (((struct o_100024f0_v25 *)ecx)->f_0 != ((struct o_100024f0_v25 *)esi)->f_0)
     {
-        edx = (edx & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_0;
-        cf = ((struct o_10065910_v9 *)ecx)->f_0 < ((struct o_10065910_v9 *)esi)->f_0;
+        edx = (edx & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_0;
+        cf = ((struct o_100024f0_v25 *)ecx)->f_0 < ((struct o_100024f0_v25 *)esi)->f_0;
         goto L_100659e2;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_0;
-    edx = (edx & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_0;
+    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_0;
+    edx = (edx & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_0;
     if (((uint8_t)edx) == 0u)
     {
         goto L_100659de;
     }
-    if (((struct o_10065910_v9 *)ecx)->f_1 != ((struct o_10065910_v9 *)esi)->f_1)
+    if (((struct o_100024f0_v25 *)ecx)->f_1 != ((struct o_100024f0_v25 *)esi)->f_1)
     {
-        edx = (edx & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_1;
-        cf = ((struct o_10065910_v9 *)ecx)->f_1 < ((struct o_10065910_v9 *)esi)->f_1;
+        edx = (edx & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_1;
+        cf = ((struct o_100024f0_v25 *)ecx)->f_1 < ((struct o_100024f0_v25 *)esi)->f_1;
         goto L_100659e2;
     }
-    eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_1;
-    edx = (edx & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_1;
+    eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_1;
+    edx = (edx & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_1;
     if (((uint8_t)edx) != 0u)
     {
-        ecx = (uintptr_t)((((struct o_10065910_v9 *)ecx) + (1)));
-        esi = (uintptr_t)((((struct o_10065910_v9 *)esi) + (1)));
+        ecx = (uintptr_t)((((struct o_100024f0_v25 *)ecx) + (1)));
+        esi = (uintptr_t)((((struct o_100024f0_v25 *)esi) + (1)));
         goto L_100659be;
     }
 L_100659de:;
@@ -93,4 +93,4 @@ L_10065a01:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_do_script_define_get_float_step_script_define_list_pop(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)script_do_script_define_get_float_step_script_define_list_pop((struct o_10065990_0 *)(uintptr_t)(a0), (struct o_10065250_v113 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))
+#define script_do_script_define_get_float_step_script_define_list_pop(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)script_do_script_define_get_float_step_script_define_list_pop((struct o_10065990_0 *)(uintptr_t)(a0), (struct o_10004f10_18 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

@@ -14,12 +14,12 @@ uintptr_t D3DX_jpeg_read_header(void *self, struct o_102ed575_1 *arg1, uint32_t 
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
-    struct o_102ed575_v13 *t2;
+    struct o_102ed1f4_t3 *t2;
     uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
     uint32_t t6;
-    struct o_102ed575_v13 *t7;
+    struct o_102ed1f4_t3 *t7;
     uintptr_t t8;
     uint32_t t9;
     if (arg1->f_10 == 0xc8u)

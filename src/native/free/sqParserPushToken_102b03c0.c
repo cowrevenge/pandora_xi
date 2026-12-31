@@ -16,9 +16,9 @@ void sqParserPushToken(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax
     int iVar2;
     uint32_t uVar3;
     if ((XI_GLOBAL(uint32_t, 0x109aebd0u)) == 0x7f) {
-        *out_eax = sq_debug_printf(272316316u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx)
+        *out_eax = sq_debug_printf(272316316u, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, out_edx)
         ;
-        uVar3 = sq_debug_printf(272365380u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx);
+        uVar3 = sq_debug_printf(272365380u, (pnx_sp0_src - 0x1cu), out_eax, &pnx_callee_ecx, out_edx);
         XI_GLOBAL(uint32_t, 0x109aebd4u) = (uint32_t)(0);
 ;
         XI_GLOBAL(uint32_t, 0x109aebd0u) = (uint32_t)(0);

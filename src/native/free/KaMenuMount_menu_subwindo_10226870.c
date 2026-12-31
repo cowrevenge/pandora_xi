@@ -18,7 +18,7 @@ void KaMenuMount_menu_subwindo(uint32_t param_1, uint32_t in_ebx, uint32_t in_ed
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     xi_st32(XI_PTR(unsigned char *, param_1) + (100), (uint32_t)(0));
-      *out_eax = (KaMenuMount_do_free_buffers(param_1, xi_ld32(XI_PTR(unsigned char *, param_1) + (104)), in_edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+      *out_eax = (KaMenuMount_do_free_buffers(param_1, xi_ld32(XI_PTR(unsigned char *, param_1) + (104)), in_edi, in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
       iVar1 = (XI_GLOBAL(uint32_t, 0x10578474u));
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578474u))) + (40), (uint32_t)(10));
       xi_st32(XI_PTR(unsigned char *, iVar1) + (32), (uint32_t)(0));
@@ -26,7 +26,7 @@ void KaMenuMount_menu_subwindo(uint32_t param_1, uint32_t in_ebx, uint32_t in_ed
       xi_st8(XI_PTR(unsigned char *, iVar1) + (48), (uint8_t)(0));
       xi_st32(XI_PTR(unsigned char *, iVar1) + (52), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, iVar1) + (44), (uint32_t)(1000));
-      *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272037424u, 1u, in_ebx, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272037424u, 1u, in_ebx, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 274864184u), 274864184u, 272037424u, 1u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x14u), 272037424u, 1u, in_ebx, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

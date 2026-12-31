@@ -5,7 +5,7 @@
 
 uint32_t D3DXEncodeDXT4(uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10cu;
@@ -21,7 +21,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
-    t1 = EncodePremult(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-260))), arg2, &pnx_callee_st, &pnx_callee_top, 0u);
+    t1 = EncodePremult(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-260))), arg2, pnx_callee_st, &pnx_callee_top, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((int32_t)t1 < 0)

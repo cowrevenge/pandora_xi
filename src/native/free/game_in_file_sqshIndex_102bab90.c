@@ -4,13 +4,13 @@
 #include "game_in_file_sqshIndex_shared_step_102ba6b0.h"
 #include "sq_debug_printf_102858b0.h"
 
-void game_in_file_sqshIndex(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t game_in_file_sqshIndex(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
@@ -53,7 +53,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t2));
         arg_0x4 = (uint32_t)(t2);
         pnx_esp = pnx_sp0_src - 0xcu;
-        (game_in_file_sqshIndex_shared_step(XI_CAST(unsigned char *, (*out_ecx)), t2, arg3, 0xffu, (uint32_t)(pnx_sp0_src + (uint32_t)(20)), (*out_edx), esi, 0u, (pnx_esp - 0x14u), t2, arg3, 0xffu, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (game_in_file_sqshIndex_shared_step(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(20)), arg3, 0xffu, (uint32_t)(pnx_sp0_src + (uint32_t)(20)), (*out_edx), esi, 0u, (pnx_esp - 0x14u), t2, arg3, 0xffu, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t3 = xi_ld32(XI_PTR(unsigned char *, t2) + (8)) - arg5;
         xi_st32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)(t3));
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, t2) + (8)) <= 0)
@@ -114,5 +114,5 @@ L_102babe1: ;
     *out_esi = esi;
     *out_edi = edi;
     *out_edx = edx;
-    return;
+    return eax;
 }

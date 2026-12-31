@@ -18,8 +18,9 @@ uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest_e(struct o_101c4a50
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
-    struct o_101c4a50_v0 *new_self = (struct o_101c4a50_v0 *)(uintptr_t)self->f_4;
-    return ((uint32_t)XiFileImpl_XiFileImpl_request_user_file_size(-8, (uintptr_t)((struct o_101c4a50_v0 *)new_self), arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
+    uintptr_t new_self = 0u;
+    new_self = (uintptr_t)self->f_4;
+    return ((uint32_t)XiFileImpl_XiFileImpl_request_user_file_size(-8, (uintptr_t)((struct o_101c1460_0 *)new_self), arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
     return 0u;
 }
 

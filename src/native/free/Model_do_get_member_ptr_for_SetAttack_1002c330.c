@@ -15,7 +15,7 @@
 extern void KzOSM_HideModelProc(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define KzOSM_HideModelProc(sp, ...) (KzOSM_HideModelProc)(__VA_ARGS__)
 #endif
-void Model_do_get_member_ptr_for_SetAttack(void *self, struct o_n8384 **arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t Model_do_get_member_ptr_for_SetAttack(void *self, struct o_1002a380_v3 **arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -42,7 +42,7 @@ void Model_do_get_member_ptr_for_SetAttack(void *self, struct o_n8384 **arg1, ui
         esi = t1;
     L_1002c343:;
         *out_eax = eax;
-        t3 = (KzOSM_HideModelProc(-12, (uintptr_t)arg1, (uintptr_t)arg1, out_eax, out_edx), (*out_eax));
+        t3 = (KzOSM_HideModelProc(-16, (uintptr_t)arg1, (uintptr_t)arg1, out_eax, out_edx), (*out_eax));
         t4 = (*out_edx);
         if ((*esi)->f_4 != 0)
         {
@@ -56,10 +56,10 @@ void Model_do_get_member_ptr_for_SetAttack(void *self, struct o_n8384 **arg1, ui
         edx = t4;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef KzOSM_HideModelProc
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Model_do_get_member_ptr_for_SetAttack(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) Model_do_get_member_ptr_for_SetAttack((void *)(uintptr_t)(a0), (struct o_n8384 **)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define Model_do_get_member_ptr_for_SetAttack(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) Model_do_get_member_ptr_for_SetAttack((void *)(uintptr_t)(a0), (struct o_1002a380_v3 **)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

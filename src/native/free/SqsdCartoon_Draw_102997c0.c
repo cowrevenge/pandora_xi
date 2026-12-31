@@ -39,7 +39,7 @@ extern void sqgxPassAdd(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 extern void sqgxContext_SelectShaderMode(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqgxContext_SelectShaderMode(sp, ...) (sqgxContext_SelectShaderMode)(__VA_ARGS__)
 #endif
-void SqsdCartoon_Draw(uint32_t pnx_entry, struct o_102997c0_1 *arg1, struct o_102997c0_v49 **arg2, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void SqsdCartoon_Draw(uint32_t pnx_entry, struct o_102997c0_1 *arg1, struct o_1001ab60_v14 **arg2, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -49,14 +49,14 @@ void SqsdCartoon_Draw(uint32_t pnx_entry, struct o_102997c0_1 *arg1, struct o_10
     uint32_t l_8;
     uint32_t l_4;
 #endif
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_102997c0_v49 *t1;
+    struct o_1001ab60_v14 *t1;
     uintptr_t t10;
-    struct o_102997c0_v49 *t11;
+    struct o_1001ab60_v14 *t11;
     uint32_t t12;
     uintptr_t t13;
     uintptr_t t14;
@@ -66,22 +66,22 @@ void SqsdCartoon_Draw(uint32_t pnx_entry, struct o_102997c0_1 *arg1, struct o_10
     uint32_t t18;
     uintptr_t t19;
     uintptr_t t2;
-    struct o_102997c0_v70 *t20;
+    struct o_101dae10_19 *t20;
     uintptr_t t21;
     uintptr_t t22;
     uintptr_t t23;
     uintptr_t t24;
     uintptr_t t25;
-    struct o_102997c0_v49 *t26;
+    struct o_1001ab60_v14 *t26;
     uint32_t t27;
     uintptr_t t28;
     uintptr_t t29;
-    uintptr_t t3;
+    uint32_t t3;
     uint32_t t30;
     uintptr_t t31;
     uintptr_t t32;
     void *t4;
-    struct o_102997c0_v70 *t5;
+    struct o_101dae10_19 *t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -235,7 +235,7 @@ E_102997c0:;
 E_102997d1:;
     *out_eax = (uintptr_t)(*arg2);
     t1 = *arg2;
-    t2 = (XI_AT(-16) SqsdPassTest_TestSeparationHalf((uintptr_t)t1, (uintptr_t)t1, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx));
+    t2 = (XI_AT(-16) SqsdPassTest_TestSeparationHalf((uintptr_t)t1, (uintptr_t)t1, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx));
     eax = t2;
 E_102997d9:;
     if (eax != 2u)
@@ -253,13 +253,13 @@ L_102997e6:;
 E_102997e6:;
     *out_eax = (uint32_t)eax;
     *out_ecx = (uintptr_t)(&arg1->p_14);
-    t3 = ((XI_AT(-16) SqgxLighting_ApplyLighting((struct o_102a34f0_0 *)(&arg1->p_14), 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
+    t3 = ((XI_AT(-16) SqgxLighting_ApplyLighting((struct o_102a34f0_0 *)(&arg1->p_14), 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t4 = ((void *)(*out_ecx));
     eax = t3;
     ecx = (uintptr_t)t4;
 E_102997ef:;
     t5 = arg1->f_50;
-    *out_eax = eax;
+    *out_eax = (uint32_t)eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = (uintptr_t)t5;
     t6 = (Texture_BindFromObject((uintptr_t)((void *)(*out_ecx)), (uintptr_t)t5, edx, (uintptr_t)t5, out_eax, out_ecx, out_edx), (*out_eax));
@@ -281,7 +281,7 @@ E_10299804:;
     *out_ecx = ecx;
     *out_edx = edx;
     t11 = *arg2;
-    t12 = (sqDrawableDraw((struct o_1018a2f0_0 *)t11, eax, ecx, out_eax, out_ecx), (uint32_t)(*out_eax));
+    t12 = (sqDrawableDraw((struct o_100441a0_v4 *)t11, eax, ecx, out_eax, out_ecx), (uint32_t)(*out_eax));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     eax = t12;
@@ -308,7 +308,7 @@ E_1029981f:;
     *out_eax = (uint32_t)eax;
     *out_ecx = (uintptr_t)t20;
     *out_edx = edx;
-    t21 = (Texture_BindFromObject((uintptr_t)((struct o_102997c0_v70 *)(*out_ecx)), (uintptr_t)t20, edx, (uintptr_t)t20, out_eax, out_ecx, out_edx), (*out_eax));
+    t21 = (Texture_BindFromObject((uintptr_t)((struct o_101dae10_19 *)(*out_ecx)), (uintptr_t)t20, edx, (uintptr_t)t20, out_eax, out_ecx, out_edx), (*out_eax));
     t22 = (*out_ecx);
     t23 = (*out_edx);
     eax = t21;
@@ -326,7 +326,7 @@ E_10299834:;
     *out_ecx = ecx;
     *out_edx = (uintptr_t)(*arg2);
     t26 = *arg2;
-    t27 = (sqDrawableDraw((struct o_1018a2f0_0 *)t26, eax, ecx, out_eax, out_ecx), (uint32_t)(*out_eax));
+    t27 = (sqDrawableDraw((struct o_100441a0_v4 *)t26, eax, ecx, out_eax, out_ecx), (uint32_t)(*out_eax));
     t28 = (*out_ecx);
     t29 = (*out_edx);
     eax = t27;
@@ -364,4 +364,4 @@ E_1029984f:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqsdCartoon_Draw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a6) SqsdCartoon_Draw(((a0) == 0x102997d1u ? 1u : (a0) == 0x102997d9u ? 2u : (a0) == 0x102997e2u ? 3u : (a0) == 0x102997e6u ? 4u : (a0) == 0x102997efu ? 5u : (a0) == 0x102997f8u ? 6u : (a0) == 0x10299804u ? 7u : (a0) == 0x1029980eu ? 8u : (a0) == 0x10299815u ? 9u : (a0) == 0x1029981fu ? 10u : (a0) == 0x10299828u ? 11u : (a0) == 0x10299834u ? 12u : (a0) == 0x1029983eu ? 13u : (a0) == 0x10299845u ? 14u : (a0) == 0x1029984fu ? 15u : 0u), (struct o_102997c0_1 *)(uintptr_t)(a1), (struct o_102997c0_v49 **)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define SqsdCartoon_Draw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a6) SqsdCartoon_Draw(((a0) == 0x102997d1u ? 1u : (a0) == 0x102997d9u ? 2u : (a0) == 0x102997e2u ? 3u : (a0) == 0x102997e6u ? 4u : (a0) == 0x102997efu ? 5u : (a0) == 0x102997f8u ? 6u : (a0) == 0x10299804u ? 7u : (a0) == 0x1029980eu ? 8u : (a0) == 0x10299815u ? 9u : (a0) == 0x1029981fu ? 10u : (a0) == 0x10299828u ? 11u : (a0) == 0x10299834u ? 12u : (a0) == 0x1029983eu ? 13u : (a0) == 0x10299845u ? 14u : (a0) == 0x1029984fu ? 15u : 0u), (struct o_102997c0_1 *)(uintptr_t)(a1), (struct o_1001ab60_v14 **)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

@@ -1,9 +1,20 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e68a0 */
 #define XI_TYPED
 #include "menu_do_GetCurData_101e68a0.h"
-#include "YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet_101e4ca0.h"
 #include "linkshell_slot_list_contains_101e4ce0.h"
 
+/* not converted yet: YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet */
+#ifdef XI_JUDGE32
+#include "YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet_101e4ca0.h"
+#ifdef XI_STACK
+#define YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet(sp, a0, a1, a2, a4, ...) ((uintptr_t)(uint32_t)(YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet)((struct YkWndClinkList *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet(sp, a0, a1, a2, a4, ...) ((uintptr_t)(uint32_t)(YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet)((struct YkWndClinkList *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a4)))
+#endif
+#else
+extern uintptr_t YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, ...);
+#define YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet(sp, ...) (YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet)(__VA_ARGS__)
+#endif
 /* not converted yet: YkWndSearchList_GetCurData */
 #ifdef XI_JUDGE32
 #include "YkWndSearchList_GetCurData_1020a420.h"
@@ -16,7 +27,7 @@
 extern uintptr_t YkWndSearchList_GetCurData(uintptr_t);
 #define YkWndSearchList_GetCurData(sp, ...) (YkWndSearchList_GetCurData)(__VA_ARGS__)
 #endif
-uint32_t menu_do_GetCurData(uint32_t pnx_entry, struct x_XiDateTime *arg1, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t menu_do_GetCurData(uint32_t pnx_entry, struct x_menu_album *arg1, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -95,7 +106,7 @@ E_101e68b7:;
     l_10 = (uintptr_t)(&l_4);
     l_14 = (uintptr_t)arg1;
     *out_eax = (uintptr_t)(&l_4);
-    t3 = (XI_AT(-24) YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet(arg1, (uintptr_t)arg1, &l_4, out_eax));
+    t3 = YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet(-24, (uintptr_t)arg1, (uintptr_t)arg1, (uintptr_t)(&l_4), out_eax, (uintptr_t)arg1, (uintptr_t)(&l_4));
     t4 = (*out_ecx);
     if (((uint8_t)t3) == 0u)
     {
@@ -128,6 +139,7 @@ E_101e68f8:;
     return (uint32_t)eax;
 }
 
+#undef YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet
 #undef YkWndSearchList_GetCurData
 #undef l_10
 #undef l_14
@@ -137,4 +149,4 @@ E_101e68f8:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_do_GetCurData(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) menu_do_GetCurData(((a0) == 0x101e68b7u ? 1u : (a0) == 0x101e68d5u ? 2u : (a0) == 0x101e68efu ? 3u : (a0) == 0x101e68f8u ? 4u : 0u), (struct x_XiDateTime *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define menu_do_GetCurData(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) menu_do_GetCurData(((a0) == 0x101e68b7u ? 1u : (a0) == 0x101e68d5u ? 2u : (a0) == 0x101e68efu ? 3u : (a0) == 0x101e68f8u ? 4u : 0u), (struct x_menu_album *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

@@ -11,7 +11,7 @@ uintptr_t CTkMenuMng_fn_10126480(struct o_10126480_0 *self, uintptr_t arg1, uint
     uintptr_t ecx;
     struct o_10126480_v2 *t1;
     uintptr_t t2;
-    t1 = ((struct o_10126480_v2 *)(XI_AT(-4) CTkMenuMng_fn_101263b0((struct o_101263b0_0 *)self, 0u, 0u, 0u, &pnx_callee_eax, out_edx)));
+    t1 = ((struct o_10126480_v2 *)(XI_AT(-8) CTkMenuMng_fn_101263b0((struct o_101263b0_0 *)self, 0u, 0u, 0u, &pnx_callee_eax, out_edx)));
     if (self->f_0 != 0)
     {
         eax = (uintptr_t)t1;

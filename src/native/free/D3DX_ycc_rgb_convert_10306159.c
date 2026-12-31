@@ -3,7 +3,7 @@
 #include "D3DX_ycc_rgb_convert_10306159.h"
 #include "D3DX_MYCbCr2RGB_10305db3.h"
 
-void D3DX_ycc_rgb_convert(uint32_t pnx_entry, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DX_ycc_rgb_convert(uint32_t pnx_entry, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x44u;
@@ -202,7 +202,7 @@ E_103061c3:
             t13 = xi_ld32(XI_PTR(unsigned char *, t8) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
 
-            t14 = D3DX_MYCbCr2RGB(ebx, t10, t12, t9, t13);
+            t14 = D3DX_MYCbCr2RGB(t9, t13, ebx, t10, t12);
             t15 = (*out_edx);
             edx = t15;
             edi = t13;
@@ -259,7 +259,7 @@ E_10306372:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_103061c0: ;
 E_103061c0:
     eax = loc_30;

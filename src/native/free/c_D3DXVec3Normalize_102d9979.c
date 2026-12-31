@@ -39,7 +39,7 @@ double d1;
     xi_stf32(pnx_sp0 + (-32), (float)((float)d5));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-    t6 = WithinEpsilon(cow_f2bits(d5), cow_f2bits((double)(float)1.0), (pnx_esp - 0xcu), cow_f2bits(d5), cow_f2bits((double)(float)1.0), pnx_st, pnx_top, 0u);
+    t6 = WithinEpsilon(cow_f2bits(d5), cow_f2bits((double)(float)1.0), (pnx_sp0_src - 0x24u), cow_f2bits(d5), cow_f2bits((double)(float)1.0), pnx_st, pnx_top, 0u);
     t7 = (*out_edx);
     if (t6 == 0u)
     {

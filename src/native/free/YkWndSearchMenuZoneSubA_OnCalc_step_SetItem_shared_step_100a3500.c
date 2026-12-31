@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step_100a3500.h"
 
-struct o_10003710_v53 *YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(uint32_t arg1)
+struct o_10001e70_v183 *YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(uint32_t arg1)
 {
     uintptr_t eax;
     if (((int32_t)(arg1 * 0x24u)) < 0)
@@ -11,7 +11,7 @@ struct o_10003710_v53 *YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(u
     }
     else
     {
-        if (((int32_t)(arg1 * 0x24u)) >= ((int32_t)(*(&g_10480aa8.f_c))))
+        if (((int32_t)(arg1 * 0x24u)) >= ((int32_t)(*((uint32_t *)&g_10480aa8.p_c))))
         {
             eax = 0u;
         }
@@ -29,9 +29,9 @@ struct o_10003710_v53 *YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(u
                 }
                 else
                 {
-                    if (((*(uint8_t *)((uintptr_t)(*(&g_10480aa8.f_14)) + (uintptr_t)arg1 * 0x24u + 0x20u))) != 0u)
+                    if ((*(&g_10480aa8.f_14))->a_0[(int32_t)arg1].f_20 != 0u)
                     {
-                        eax = (uintptr_t)(*(&g_10480aa8.f_14)) + (uintptr_t)arg1 * 0x24u;
+                        eax = (uintptr_t)(&(*(&g_10480aa8.f_14))->a_0[(int32_t)arg1]);
                     }
                     else
                     {
@@ -41,8 +41,8 @@ struct o_10003710_v53 *YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(u
             }
         }
     }
-    return ((struct o_10003710_v53 *)eax);
-    return ((struct o_10003710_v53 *)eax);
+    return ((struct o_10001e70_v183 *)eax);
+    return ((struct o_10001e70_v183 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

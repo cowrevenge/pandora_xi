@@ -23,7 +23,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     *out_eax = arg1;
     *out_edx = arg2;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t1 = (FFwTextLabelSubA_draw_string_with_shadow(arg1, arg2, arg3, arg4, (pnx_esp - 0x14u)), 0u);
+    t1 = (FFwTextLabelSubA_draw_string_with_shadow(arg1, arg2, arg3, arg4, (pnx_sp0_src - 0x18u)), 0u);
     t2 = (*out_edx);
     (FFwTextLabel_set_base_vtable(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)))), 0u);
     return;

@@ -68,7 +68,7 @@ L_101e4d29: ;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-    t1 = (uint32_t)(uintptr_t)(gcGroupComlinkActiveGet((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0u, 0u, eax, eax, (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(gcGroupComlinkActiveGet((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0u, 0u, eax, (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
@@ -152,7 +152,7 @@ L_101e4da2: ;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t9 = YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet(XI_CAST(struct YkWndClinkList *, t8), t8, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (pnx_esp - 0x10u), out_eax);
+    t9 = YkWndClinkList_YkWndClinkList_wraps_gcGroupComlinkActiveGet(XI_CAST(struct YkWndClinkList *, t8), t8, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (pnx_sp0_src - 0x20u), out_eax);
     t10 = (*out_edx);
     if ((uint8_t)t9 == 0u)
     {

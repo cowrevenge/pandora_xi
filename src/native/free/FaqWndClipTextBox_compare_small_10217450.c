@@ -17,7 +17,7 @@ uintptr_t FaqWndClipTextBox_compare_small(struct o_10217400_0 *self, struct o_10
     else
     {
         *out_eax = in_eax;
-        t1 = (uint32_t)((uint32_t)(menu_compare_small((struct o_10216ca0_0 *)self, (struct o_10216ca0_0 *)arg1), 0u));
+        t1 = (uint32_t)((uint32_t)(menu_compare_small((struct o_10215440_v198 *)self, (struct o_10215440_v198 *)arg1), 0u));
         t2 = (uint32_t)(*out_ecx);
         t3 = (uint32_t)(*out_edx);
         self->f_e = (uint8_t)arg1->f_e;

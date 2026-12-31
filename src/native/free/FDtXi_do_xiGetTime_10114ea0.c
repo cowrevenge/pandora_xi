@@ -5,7 +5,7 @@
 #include "FDtXi_fn_10114250_10114250.h"
 #include "xiGetTime_100dbe10.h"
 
-void FDtXi_do_xiGetTime(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FDtXi_do_xiGetTime(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -42,7 +42,7 @@ uint32_t eax = in_eax;
         {
             *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    t1 = (uint32_t)(uintptr_t)(xiGetTime(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(xiGetTime(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
             t2 = (*out_ecx);
             t3 = (*out_edx);
             xi_st32(pnx_sp0 + (-24), (uint32_t)(t1));
@@ -78,5 +78,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

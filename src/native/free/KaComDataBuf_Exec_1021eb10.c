@@ -8,7 +8,7 @@
 #include "MenuPanels_RotateBytesByBitCount_1021e870.h"
 #include "XiFileManager_readFile_101c46d0.h"
 
-void KaComDataBuf_Exec(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t KaComDataBuf_Exec(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -266,7 +266,7 @@ E_1021ec8b:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 L_1021ebe5: ;
 E_1021ebe5:
     xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(edi) * 4u + xi_ld32(self + (4))), (uint32_t)(0u));
@@ -318,7 +318,7 @@ E_1021ed06:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return t19;
 L_1021ed1b: ;
 E_1021ed1b:
     xi_st8(XI_PTR(unsigned char *, ebp + xi_ld32(self + (44)) - 1u), (uint8_t)(0u));
@@ -328,5 +328,5 @@ E_1021ed23:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 }

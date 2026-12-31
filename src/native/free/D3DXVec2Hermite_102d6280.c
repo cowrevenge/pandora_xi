@@ -4,7 +4,7 @@
 
 uint32_t D3DXVec2Hermite(uint32_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t target = g_103cc454;
+    uintptr_t target = *(&g_103cc410.f_44);
     XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     return in_eax;
     return 0u;

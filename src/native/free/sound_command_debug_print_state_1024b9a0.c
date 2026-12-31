@@ -4,7 +4,7 @@
 #include "fn_10312031_10312031.h"
 #include "fn_10312800_10312800.h"
 
-void sound_command_debug_print_state(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sound_command_debug_print_state(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_df = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -157,7 +157,7 @@ L_1024b669: ;
         xi_st32(XI_PTR(unsigned char *, esi) + (24), (uint32_t)(t15));
         *out_eax = t14;
         pnx_esp = pnx_sp0_src - 0x24u;
-        t16 = fn_10312800(t15, edi + 0xbcu, 0u, &pnx_callee_df);
+        t16 = fn_10312800(edi + 0xbcu, 0x5cu, 0u, &pnx_callee_df);
         t17 = (*out_ecx);
         if (t16 != 0u)
         {
@@ -184,10 +184,10 @@ L_1024b72f: ;
     xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(0xffffd8f0u));
     *out_ebx = in_ebx;
     *out_edx = t20;
-    return;
+    return 0xffffd8f0u;
 L_1024b75c: ;
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0u));
     *out_ebx = in_ebx;
     *out_edx = edx;
-    return;
+    return 0xffffd8f0u;
 }

@@ -6,7 +6,7 @@
 #include "CTkMsgWinData_fn_10129d00_10129d00.h"
 #include "xiGetTime_100dbe10.h"
 
-void NetCellFont_BuildRecord(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t NetCellFont_BuildRecord(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x144u;
@@ -214,7 +214,7 @@ E_10127454:
     case 0x10127706u: goto L_10127706;
     default: XI_TRAP(0x1012745cu, "switch");
     }
-    return;
+    return 0;
 L_10127411: ;
 E_10127411:
     ebx = (in_ebx & 0xffffff00u) | 1u;
@@ -266,7 +266,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x130u);
     *out_edi = t42;
     *out_ebp = xi_ld32(pnx_sp0 + (-296));
     *out_edx = t41;
-    return;
+    return t40;
 L_10127497: ;
 E_10127497:
     if ((xi_ld8(XI_PTR(unsigned char *, arg2) + (1)) & 0x1fu) == 0u)

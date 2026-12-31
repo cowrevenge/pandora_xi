@@ -58,7 +58,7 @@ L_101b85a2: ;
     *out_eax = eax;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1052));
     pnx_esp = pnx_sp0_src - 0x588u;
-    t5 = FsCSKButtons_do_font_find_gaiji_shape_for_char((uint32_t)(pnx_sp0_src + (uint32_t)(-1412)), (uint32_t)(pnx_sp0_src + (uint32_t)(-1052)), eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-1412)), 0x168u, t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = FsCSKButtons_do_font_find_gaiji_shape_for_char(0u, 0x168u, t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t)(pnx_sp0_src + (uint32_t)(-1052)), eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-1412)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t6 = (*out_edx);
     if ((int32_t)t5 <= 0)
     {

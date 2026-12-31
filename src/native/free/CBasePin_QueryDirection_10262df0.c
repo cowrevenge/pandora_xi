@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CBasePin_QueryDirection_10262df0.h"
 
-uint32_t CBasePin_QueryDirection(struct o_1005e140_0 *arg1, uint32_t *arg2, uintptr_t *out_edx)
+uint32_t CBasePin_QueryDirection(struct o_1000c050_v3 *arg1, uint32_t *arg2, uintptr_t *out_edx)
 {
     uint32_t t1;
     if (arg2 != 0)
@@ -19,4 +19,4 @@ L_10262e00:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBasePin_QueryDirection(a0, a1, a2) CBasePin_QueryDirection((struct o_1005e140_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define CBasePin_QueryDirection(a0, a1, a2) CBasePin_QueryDirection((struct o_1000c050_v3 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

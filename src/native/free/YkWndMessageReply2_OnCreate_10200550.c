@@ -19,9 +19,9 @@ void YkWndMessageReply2_OnCreate(uint32_t *param_1, uint32_t in_ebp, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (uint32_t)(uintptr_t)(gcFriendRegistPossibleCheck(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 1, (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 32u))), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 36u))), (uint32_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 92u))), in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    iVar1 = (uint32_t)(uintptr_t)(gcFriendRegistPossibleCheck(0u, (*out_ecx), (uint32_t)(xi_ld8((uint32_t)(param_1 + 0x5c))), 1, (uint32_t)(xi_ld32((uint32_t)(param_1 + 0x20))), (uint32_t)(xi_ld32((uint32_t)(param_1 + 0x24))), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
       if (iVar1 < 0) {
-        (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (*out_ecx)), 5u, 3u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+        CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (*out_ecx)), 5u, 3u, 0u, (*out_edx), 0u, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       }
       return;
 /* COW_LIFTED END */

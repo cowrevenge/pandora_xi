@@ -69,13 +69,13 @@ uint32_t sqmdDMBPtrArraySave(void *self, uintptr_t arg1, uintptr_t arg2, uintptr
         eax = g_109a2788;
         *out_eax = eax;
         *out_ecx = (uintptr_t)self;
-        t1 = ((XI_AT(-16) fn_10313de9(arg3, 0u, in_edi, esi, 0u, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+        t1 = ((XI_AT(-20) fn_10313de9(arg3, 0u, in_edi, esi, 0u, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_eax = g_109a2788;
         *out_ecx = t2;
         t4 = g_109a2788;
-        t5 = fn_10314d95(-24, (*out_ecx), t4, (uintptr_t)(&g_103b83fc), 0u, in_edi, t3, esi, out_eax, out_ecx, out_edx, t4, (uintptr_t)(&g_103b83fc));
+        t5 = fn_10314d95(-28, (*out_ecx), t4, (uintptr_t)(&g_103b83fc), 0u, in_edi, t3, esi, out_eax, out_ecx, out_edx, t4, (uintptr_t)(&g_103b83fc));
         t6 = ((void *)(*out_ecx));
         t7 = (uint32_t)(*out_edx);
         eax = t5;
@@ -91,7 +91,7 @@ L_102869b1:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-    t8 = sqmdDMBWordSave(-16, (uintptr_t)((void *)(*out_ecx)), 0xefbeddbau, arg3, in_edi, edx, esi, 0xefbeddbau, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0xefbeddbau, 0xefbeddbau);
+    t8 = sqmdDMBWordSave(-20, (uintptr_t)((void *)(*out_ecx)), arg3, arg3, in_edi, edx, esi, 0xefbeddbau, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0xefbeddbau, arg3);
     t9 = ((void *)(*out_ecx));
     t10 = (uint32_t)(*out_edx);
     if (esi != 1u)
@@ -115,9 +115,9 @@ L_102869c7:;
         eax = g_109a2788;
         *out_eax = eax;
         *out_ecx = arg3;
-        t11 = (uint32_t)((XI_AT(-24) fn_10313de9(arg3, 0u, in_edi, esi, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
+        t11 = (uint32_t)((XI_AT(-16) fn_10313de9(arg3, 0u, in_edi, esi, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
         t12 = (*out_ecx);
-        t13 = fn_10314d95(-32, (*out_ecx), g_109a2788, (uintptr_t)(&g_103b83cc), 0u, in_edi, g_109a2788, esi, out_eax, out_ecx, out_edx, g_109a2788, (uintptr_t)(&g_103b83cc));
+        t13 = fn_10314d95(-24, (*out_ecx), g_109a2788, (uintptr_t)(&g_103b83cc), 0u, in_edi, g_109a2788, esi, out_eax, out_ecx, out_edx, g_109a2788, (uintptr_t)(&g_103b83cc));
         eax = t13;
     }
     return ((uint32_t)eax & 0xffffff00u) | ((uint8_t)((uint32_t)eax | 0xffu));

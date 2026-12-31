@@ -17,7 +17,7 @@
 void debug_draw_error_overlay(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x9104u;
@@ -126,7 +126,7 @@ E_10003d87:
     xi_st32(pnx_sp0 + (-37056), (uint32_t)(0x3f800000u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x90ecu);
-    t3 = menu_shape_page_get(XI_CAST(unsigned char *, 0x104e1bf8u), 0xffffffffu, 0u, 0u, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax));
+    t3 = menu_shape_page_get(XI_CAST(unsigned char *, 0x104e1bf8u), 0xffffffffu, 0u, 0u, edx, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_eax));
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
@@ -162,7 +162,7 @@ E_10003dee:
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-37068));
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-37068));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x90ecu);
-        t10 = (project_world_to_screen((uint32_t)(pnx_sp0_src + (uint32_t)(-37068)), (uint32_t)(pnx_sp0_src + (uint32_t)(-37068)), edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t10 = (project_world_to_screen((uint32_t)(pnx_sp0_src + (uint32_t)(-37068)), (uint32_t)(pnx_sp0_src + (uint32_t)(-37068)), edx, esi, (pnx_sp0_src - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t11 = (*out_edx);
         eax = t10;
         edx = t11;
@@ -171,7 +171,7 @@ E_10003dfd:
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-37068));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x90f4u;
-        (Gfx_NdcToScreen((uint32_t)(pnx_sp0_src + (uint32_t)(-37068)), (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        (Gfx_NdcToScreen((uint32_t)(pnx_sp0_src + (uint32_t)(-37068)), (pnx_sp0_src - 0x20u), pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t12 = (*out_ecx);
         t13 = (*out_edx);
         ecx = t12;
@@ -237,7 +237,7 @@ E_10003e66:
                 *out_eax = eax;
                 *out_edx = arg2;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x90ecu);
-                t15 = font_fontshp_shape_get(XI_CAST(unsigned char *, 0x104e1bf8u), eax, ebp, edi, 0u, 0u, (pnx_esp - 0x18u));
+                t15 = font_fontshp_shape_get(XI_CAST(unsigned char *, 0x104e1bf8u), 0u, 0u, eax, ebp, edi, (pnx_sp0_src - 0x28u));
                 t16 = (*out_edx);
                 eax = t15;
                 edx = t16;
@@ -366,7 +366,7 @@ E_10003fa5:
                 *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-36976));
                 *out_edx = edx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x90ecu);
-                t27 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-36976)), 0x1cu, ebp, ebx, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+                t27 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0x1cu, 5u, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-36976)), ebp, ebx, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
                 t28 = (*out_edx);
                 eax = t27;
                 edx = t28;

@@ -10,10 +10,10 @@ uintptr_t CBaseOutputPin_Active(uint32_t pnx_entry, struct o_10263240_1 *self, u
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10049520_v4 **)(*out_eax));
+            eax = (uintptr_t)((struct o_1002b390_1 **)(*out_eax));
             goto E_1026324a;
         case 2:
-            eax = (uintptr_t)((struct o_10049520_v4 **)(*out_eax));
+            eax = (uintptr_t)((struct o_1002b390_1 **)(*out_eax));
             goto E_10263250;
         default:
             break;
@@ -28,8 +28,8 @@ E_1026324a:;
     return 0x8004020au;
 L_10263250:;
 E_10263250:;
-    *out_eax = (uintptr_t)((struct o_10049520_v4 **)eax);
-    t1 = XI_CALL_AT(0, (uintptr_t)(*((struct o_10049520_v4 **)eax))->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_10049520_v4 **)eax)), (uintptr_t)((struct o_10049520_v4 **)eax));
+    *out_eax = (uintptr_t)((struct o_1002b390_1 **)eax);
+    t1 = XI_CALL_AT(0, (uintptr_t)(*((struct o_1002b390_1 **)eax))->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_1002b390_1 **)eax)), (uintptr_t)((struct o_1002b390_1 **)eax));
     return t1;
     return eax;
 }

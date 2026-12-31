@@ -43,7 +43,7 @@ uintptr_t png_error_null_read_function(uint32_t pnx_entry, uintptr_t in_eax, uin
             break;
     }
 E_10253850:;
-    if (((struct o_10253850_7 *)arg_0x4)->f_50 == 0u)
+    if (((struct o_10253850_7 *)arg_0x4)->f_50 == 0)
     {
         eax = ((struct o_10253850_7 *)arg_0x4)->f_50;
         ecx = (uintptr_t)((struct o_10253850_7 *)arg_0x4);

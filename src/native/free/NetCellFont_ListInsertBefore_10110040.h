@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void NetCellFont_ListInsertBefore(struct o_1010ba90_0 *param_1, struct o_1010ba90_1 *param_2);
+void NetCellFont_ListInsertBefore(struct o_1010e790_0 *param_1, struct o_1010b4a0_v122 *param_2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define NetCellFont_ListInsertBefore(a0, a1) NetCellFont_ListInsertBefore((struct o_1010ba90_0 *)(uintptr_t)(a0), (struct o_1010ba90_1 *)(uintptr_t)(a1))
+#define NetCellFont_ListInsertBefore(a0, a1) NetCellFont_ListInsertBefore((struct o_1010e790_0 *)(uintptr_t)(a0), (struct o_1010b4a0_v122 *)(uintptr_t)(a1))
 #endif

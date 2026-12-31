@@ -45,13 +45,13 @@ void sqmdDMBResolveMatrices(void *self, struct o_10288bd0_1 *arg1, uintptr_t arg
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_ecx = t2;
-        ((uint32_t)fn_10314d95(-32, (*out_ecx), t3, (uintptr_t)(&g_103b9134), 0u, edi, t3, in_esi, &pnx_callee_eax, out_ecx, out_edx, t3, (uintptr_t)(&g_103b9134)));
+        ((uint32_t)fn_10314d95(-28, (*out_ecx), t3, (uintptr_t)(&g_103b9134), 0u, edi, t3, in_esi, &pnx_callee_eax, out_ecx, out_edx, t3, (uintptr_t)(&g_103b9134)));
         t4 = (*out_ecx);
         t5 = (uint32_t)(*out_edx);
         ecx = t4;
         edx = t5;
     }
-    t6 = (XI_AT(-20) sqmdDMBAlignMem(((void *)(*out_ecx)), arg2, eax, in_esi, out_ecx, out_edx));
+    t6 = (XI_AT(-16) sqmdDMBAlignMem(((void *)(*out_ecx)), arg2, eax, in_esi, out_ecx, out_edx));
     t7 = arg1->f_5c;
     if (((int32_t)arg1->f_5c) > ((int32_t)arg1->f_58))
     {

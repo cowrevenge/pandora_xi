@@ -1,19 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cb550.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cb550 */
+#define XI_TYPED
 #include "YkCommon_DrawEasedPercentItem1A_101cb550.h"
 #include "YkCommon_DrawEasedPercentUnitScale_101cb500.h"
-#include "get_font_by_index_101c8c30.h"
 
-uint32_t YkCommon_DrawEasedPercentItem1A(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: get_font_by_index */
+#ifdef XI_JUDGE32
+#include "get_font_by_index_101c8c30.h"
+#define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void get_font_by_index(uintptr_t, uintptr_t *);
+#endif
+uintptr_t YkCommon_DrawEasedPercentItem1A(uintptr_t param_1, uint32_t param_2, uintptr_t param_3, struct x_menu_conf1 *param_4, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t piVar1;
-    piVar1 = (uint32_t)(get_font_by_index(1u, &pnx_callee_eax), pnx_callee_eax);
-      return (uint32_t)((YkCommon_DrawEasedPercentUnitScale(param_1, param_2, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (388)), xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (152)), 0x80001080, 0x80801000, param_3, param_4, (pnx_esp - 0x24u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax));
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    struct o_n17037 **piVar1;
+    piVar1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n17037 **)pnx_callee_eax));
+    return ((XI_AT(-40) YkCommon_DrawEasedPercentUnitScale((void *)param_1, param_2, (*piVar1)->f_184, (*piVar1)->f_98, 0x80001080, 0x80801000, param_3, (uintptr_t)param_4, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
 }
+
+#undef get_font_by_index
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkCommon_DrawEasedPercentItem1A(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) YkCommon_DrawEasedPercentItem1A((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (struct x_menu_conf1 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

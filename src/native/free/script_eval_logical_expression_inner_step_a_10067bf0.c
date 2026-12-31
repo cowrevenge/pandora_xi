@@ -145,7 +145,7 @@ uint32_t script_eval_logical_expression_inner_step_a(unsigned char *self, uint32
          thiscall FUN_10067990(this = arg0, char *param = buf_base)
        and it pops its one stack argument itself.
     */
-    script_eval_logical_expression_inner_step_a_shared_step(XI_CAST(unsigned char *, arg0), buf_base, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u));
+    script_eval_logical_expression_inner_step_a_shared_step(XI_CAST(unsigned char *, arg0), buf_base, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x414u));
 
     /*
        10067c52: mov eax, esi

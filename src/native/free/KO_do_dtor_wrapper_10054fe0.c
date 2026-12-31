@@ -21,10 +21,10 @@ void KO_do_dtor_wrapper(struct o_10054fe0_0 *param_1, uint32_t param_2, uintptr_
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (KO_do_dtor(-4, (uintptr_t)param_1, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (uint32_t)(*out_eax));
+    *out_eax = (KO_do_dtor(-8, (uintptr_t)param_1, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (uint32_t)(*out_eax));
     if ((param_2 & 1) != 0)
     {
-        *out_eax = (XI_AT(-8) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
+        *out_eax = (XI_AT(-12) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
     }
     *out_eax = (uintptr_t)param_1;
     return;

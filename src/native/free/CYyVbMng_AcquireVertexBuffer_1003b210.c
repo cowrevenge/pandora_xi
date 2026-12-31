@@ -6,6 +6,9 @@
 
 uint32_t CYyVbMng_AcquireVertexBuffer(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t cf;
@@ -217,7 +220,7 @@ E_1003b33c:
 E_1003b34a:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t9 = (CYyVb_Constructor(eax, esi, arg2, arg3, arg4, xi_ld32(XI_PTR(unsigned char *, arg5) + (0)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (CYyVb_Constructor(eax, esi, arg2, arg3, arg4, (uint32_t)(xi_ld32(arg5)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t10 = (*out_ecx);
     if (t9 == 0u) goto L_1003b39e;
     eax = t9;

@@ -6,7 +6,7 @@
 
 void XiWorldEnv_Combine(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -122,7 +122,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_ebx = arg1;
     pnx_esp = pnx_sp0_src - 0x38u;
-    (env_color_lerp((uint32_t)(uintptr_t)(self), arg1, arg2, arg3, arg2, arg3, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (env_color_lerp((uint32_t)(uintptr_t)(self), arg1, arg2, arg3, arg2, arg3, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t20 = xi_ld32(XI_PTR(unsigned char *, arg2) + (4));
     t21 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
     *out_edx = t21;
@@ -167,7 +167,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (Env_LerpFloat((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x1cu), t41, t40, arg3), 0u);
     *out_ebx = arg1;
     pnx_esp = pnx_sp0_src - 0x40u;
-    (env_color_lerp((uint32_t)(uintptr_t)(self + 0x20u), arg1 + 0x20u, arg2 + 0x20u, arg3, arg2 + 0x20u, arg3, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (env_color_lerp((uint32_t)(uintptr_t)(self + 0x20u), arg1 + 0x20u, arg2 + 0x20u, arg3, arg2 + 0x20u, arg3, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = arg1;
     pnx_esp = pnx_sp0_src - 0x10u;
     pnx_gcall_at(pnx_esp, 0x10189750u, 0x0u, 0u, 0u, 0u, 12u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x24u)), (uint32_t)(uintptr_t)(arg1 + 0x24u), (uint32_t)(uintptr_t)(arg2 + 0x24u), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x20u)), (uint32_t)(uintptr_t)(arg1 + 0x20u), (uint32_t)(uintptr_t)(arg2 + 0x20u), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx));
@@ -179,7 +179,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     pnx_gcall_at(pnx_esp, 0x10189750u, 0x0u, 0u, 0u, 0u, 12u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x2cu)), (uint32_t)(uintptr_t)(arg1 + 0x2cu), (uint32_t)(uintptr_t)(arg2 + 0x2cu), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x28u)), (uint32_t)(uintptr_t)(arg1 + 0x28u), (uint32_t)(uintptr_t)(arg2 + 0x28u), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x24u)), (uint32_t)(uintptr_t)(arg1 + 0x24u), (uint32_t)(uintptr_t)(arg2 + 0x24u), (uint32_t)(uintptr_t)(arg3));
     *out_ebx = arg1;
     pnx_esp = pnx_sp0_src - 0x20u;
-    (env_color_lerp((uint32_t)(uintptr_t)(self + 0x30u), arg1 + 0x30u, arg2 + 0x30u, arg3, arg2 + 0x30u, arg3, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (env_color_lerp((uint32_t)(uintptr_t)(self + 0x30u), arg1 + 0x30u, arg2 + 0x30u, arg3, arg2 + 0x30u, arg3, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = arg1;
     pnx_esp = pnx_sp0_src - 0x10u;
     pnx_gcall_at(pnx_esp, 0x10189750u, 0x0u, 0u, 0u, 0u, 12u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x34u)), (uint32_t)(uintptr_t)(arg1 + 0x34u), (uint32_t)(uintptr_t)(arg2 + 0x34u), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x30u)), (uint32_t)(uintptr_t)(arg1 + 0x30u), (uint32_t)(uintptr_t)(arg2 + 0x30u), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx));

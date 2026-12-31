@@ -20,7 +20,7 @@ void YmDistVumElem_fn_1003f440(uint32_t pnx_entry, struct YmDistVumElem *self, u
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
@@ -207,7 +207,7 @@ E_1003f4a1:
         *out_ebx = (uint32_t)(uintptr_t)(self);
         *out_edx = t14;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        (TextureHolder_BindWarped(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x40u), 0u, t14, t13, t12, edi, esi, in_fswx, esi, (pnx_esp - 0x14u), t14, t13, t12, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (TextureHolder_BindWarped(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x40u), 0u, t14, t13, t12, edi, esi, in_fswx, esi, (pnx_esp - 0x14u), t14, t13, t12, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t15 = (*out_ecx);
         t16 = (*out_edx);
         ecx = t15;
@@ -224,7 +224,7 @@ E_1003f4cc:
         t17 = arg_0x10;
         t18 = arg_0xc;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t19 = YmDistVumElem_fn_1003f8a0(XI_PTRP(struct YmDistVumElem *, self), t18, t17, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0xcu), t18, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi);
+        t19 = YmDistVumElem_fn_1003f8a0(XI_CAST(struct YmDistVumElem *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), t17, t17, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0xcu), t18, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi);
         t20 = (*out_ecx);
         ecx = t20;
         edi = t19;
@@ -490,7 +490,7 @@ E_1003f7a7:
 E_1003f81f:
     t94 = (self->field_0x3a);
     pnx_esp = pnx_sp0_src - 0x10u;
-    (CMoVuElem_Draw(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bbb0u))), 0u, t94, 4u, 0u, ebx, (pnx_esp - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CMoVuElem_Draw(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bbb0u))), 0u, 0u, t94, 4u, ebx, (pnx_esp - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if (arg1 != 0u)
     {
 E_1003f83d:

@@ -10,7 +10,7 @@
 #include "menu_holdtime_fn_10210f10_10210f10.h"
 #include "recv_do_gcZoneSendQueSearch_10098fe0.h"
 
-void MenuPanelsSubD_do_confirm_clear_furniture_close(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t MenuPanelsSubD_do_confirm_clear_furniture_close(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -120,13 +120,13 @@ E_102329b8:
     t11 = (*out_edx);
     *out_edx = t11;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t12 = menu_holdtime_fn_10210f10(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x10232a40u, arg1, t10, 0u, 0u, 1u, loc_10, eax, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t12 = menu_holdtime_fn_10210f10(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0u, 0u, 1u, loc_10, 0x10232a40u, arg1, t10, eax, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t13;
-    return;
+    return t12;
 L_102329d8: ;
 E_102329d8:
     if ((int32_t)ebp <= 0) goto L_102329e8;
@@ -195,5 +195,5 @@ E_10232a36:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return eax;
 }

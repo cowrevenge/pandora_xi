@@ -68,7 +68,7 @@ E_1015570d:
         XiString_Assign_n(0u, XI_CAST(unsigned char *, arg4), arg1, arg2, in_af, in_cf, in_df, eax, in_ebp, in_ebx, edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, edi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         *out_eax = arg5;
         *out_edx = arg6;
-        t4 = DmsgText_PickFormString(arg5, arg6, 0u, arg8, arg7 == 4u, (uint32_t *)(uintptr_t)(out_edx));
+        t4 = DmsgText_PickFormString(arg8, arg7 == 4u, arg5, arg6, 0u, (uint32_t *)(uintptr_t)(out_edx));
         t5 = (*out_edx);
         *out_edx = t5;
         (TextInputFiles_Append(arg4, in_cf, in_df, 0u, 0u, edi, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);

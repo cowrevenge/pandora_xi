@@ -182,7 +182,7 @@ E_1005753c:
     *out_edx = edx;
     t16 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (128))) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, t16), edi, edx, in_esi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, t16), edi, edx, in_esi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t17 = (*out_ecx);
     t18 = (*out_edx);
     if (xi_ld32(self + (172)) == 0u)

@@ -38,7 +38,7 @@ L_101a7d2d:;
     *out_eax = (uint8_t)loc_4;
     *out_ecx = ecx;
     *out_edx = edx;
-    t1 = ((uint32_t)macro_do_gcItemMaxSpaceGet(-12, (uint8_t)loc_4, arg1, out_eax, out_ecx, out_edx));
+    t1 = ((uint32_t)macro_do_gcItemMaxSpaceGet(-24, (uint8_t)loc_4, arg1, out_eax, out_ecx, out_edx));
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) != 0xffu)

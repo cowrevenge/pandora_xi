@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiAtelBuff_SetEventNpcStat_1008f1d0.h"
 
-void XiAtelBuff_SetEventNpcStat(struct o_1008f1d0_0 *param_1)
+void XiAtelBuff_SetEventNpcStat(struct o_1007a4c0_v199 *param_1)
 {
     uintptr_t uVar1;
     uint32_t uVar2;
@@ -13,4 +13,4 @@ void XiAtelBuff_SetEventNpcStat(struct o_1008f1d0_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_SetEventNpcStat(a0) XiAtelBuff_SetEventNpcStat((struct o_1008f1d0_0 *)(uintptr_t)(a0))
+#define XiAtelBuff_SetEventNpcStat(a0) XiAtelBuff_SetEventNpcStat((struct o_1007a4c0_v199 *)(uintptr_t)(a0))

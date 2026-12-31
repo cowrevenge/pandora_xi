@@ -20,7 +20,7 @@ uintptr_t YmResource_fn_100ac300(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t 
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    return (CXiDollActor_wraps_DeleteMcb(0, (uintptr_t)((struct o_100ac300_2 *)(*out_ecx)), (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    return (CXiDollActor_wraps_DeleteMcb(0, (uintptr_t)((struct o_100abe80_0 *)(*out_ecx)), (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     return 0u;
 }
 

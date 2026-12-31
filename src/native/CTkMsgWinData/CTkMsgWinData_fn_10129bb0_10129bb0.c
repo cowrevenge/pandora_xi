@@ -24,7 +24,7 @@ uint32_t CTkMsgWinData_fn_10129bb0(uintptr_t arg4, uintptr_t arg1, uint32_t arg2
 #ifdef XI_STACK
 #define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
@@ -32,7 +32,7 @@ uint32_t CTkMsgWinData_fn_10129bb0(uintptr_t arg4, uintptr_t arg1, uint32_t arg2
 #else
     uintptr_t l_1c;
     uintptr_t l_18;
-    uintptr_t l_14;
+    uint32_t l_14;
     uintptr_t l_10;
     uint32_t l_c;
     uintptr_t l_8;
@@ -45,7 +45,7 @@ uint32_t CTkMsgWinData_fn_10129bb0(uintptr_t arg4, uintptr_t arg1, uint32_t arg2
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t10;
-    uintptr_t t11;
+    uint32_t t11;
     uint32_t t12;
     uint32_t t13;
     uintptr_t t2;
@@ -55,7 +55,7 @@ uint32_t CTkMsgWinData_fn_10129bb0(uintptr_t arg4, uintptr_t arg1, uint32_t arg2
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    uintptr_t t9;
+    uint32_t t9;
     l_c = in_esi;
     l_10 = arg1;
     t1 = CTkMsgWinData_fn_10129cd0(arg1, in_edx, out_edx);
@@ -93,12 +93,12 @@ L_10129be9:;
     *out_edx = arg3;
     t7 = (config_get_value(arg3, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     t8 = (*out_ecx);
-    t9 = (*out_edx);
+    t9 = (uint32_t)(*out_edx);
     l_8 = t7;
-    l_14 = arg4;
+    l_14 = (uint32_t)arg4;
     *out_edx = t9;
     t10 = (config_get_value(arg4, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
-    t11 = (*out_edx);
+    t11 = (uint32_t)(*out_edx);
     l_4 = t10;
     l_18 = (uintptr_t)(&l_8);
     l_1c = esi;

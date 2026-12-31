@@ -28,7 +28,7 @@ void SqmdSort_AllocLists(uint32_t *arg1, uint32_t **arg2, struct o_1029b330_2 *a
     uintptr_t esi;
     uint32_t t1;
     uintptr_t t2;
-    struct o_10003710_v53 *t3;
+    struct o_10001e70_v183 *t3;
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
@@ -41,7 +41,7 @@ void SqmdSort_AllocLists(uint32_t *arg1, uint32_t **arg2, struct o_1029b330_2 *a
     *out_eax = (uintptr_t)arg3;
     *out_ecx = (uintptr_t)arg1;
     *out_edx = t1 * 4u;
-    t3 = ((struct o_10003710_v53 *)sqMemPoolAlloc(-20, 0x0u, 1u, t1 * 4u, (uintptr_t)(&g_103bc66c), 0xb3u, in_df, in_ebp, in_ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t3 = ((struct o_10001e70_v183 *)sqMemPoolAlloc(-32, 0x0u, 0xb3u, 1u, t1 * 4u, (uintptr_t)(&g_103bc66c), in_df, in_ebp, in_ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
     *arg2 = (uint32_t *)t3;
@@ -69,7 +69,7 @@ void SqmdSort_AllocLists(uint32_t *arg1, uint32_t **arg2, struct o_1029b330_2 *a
             edi = (uint32_t)edi - 1u;
             *out_eax = eax;
             *out_edx = edx;
-            t6 = ((uint32_t)sqMemPoolAlloc(-32, 0x0u, 1u, eax * 4u, (uintptr_t)(&g_103bc66c), 0xb7u, in_df, in_ebp, in_ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t6 = ((uint32_t)sqMemPoolAlloc(-36, 0x0u, 0xb7u, 1u, eax * 4u, (uintptr_t)(&g_103bc66c), in_df, in_ebp, in_ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t7 = (uint32_t)(*out_edx);
             t8 = *arg2;
             t8[(int32_t)((uint32_t)edi)] = t6;

@@ -15,7 +15,7 @@ void FsFileEvent_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint3
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10337200u));
       if ((param_2 & 1) != 0) {
-        operator_delete(in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
+        operator_delete(in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

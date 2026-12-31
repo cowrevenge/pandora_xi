@@ -34,7 +34,7 @@ uint32_t game_in_file_sqmoMixerMotion_c(struct o_10294a60_0 *arg1, uint32_t in_e
         ecx = arg1->f_2c;
         *out_ecx = ecx;
         *out_edx = in_edx;
-        ((XI_AT(-8) Sqgx_in_file_sqArray_c(&arg1->f_2c, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        ((XI_AT(-12) Sqgx_in_file_sqArray_c(&arg1->f_2c, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
         t1 = (*out_ecx);
         t2 = (uint32_t)(*out_edx);
         ecx = t1;
@@ -43,7 +43,7 @@ uint32_t game_in_file_sqmoMixerMotion_c(struct o_10294a60_0 *arg1, uint32_t in_e
     if (arg1->f_30 != 0u)
     {
         eax = arg1->f_30;
-        ((uint32_t)sqMemFree(-20, eax, (uintptr_t)(&g_103bb674), 0x6fu, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        ((uint32_t)sqMemFree(-16, eax, (uintptr_t)(&g_103bb674), 0x6fu, 0u, &pnx_callee_eax, out_ecx, out_edx));
     }
     return (uint32_t)eax;
 }

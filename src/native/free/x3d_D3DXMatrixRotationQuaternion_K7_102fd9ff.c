@@ -3,7 +3,7 @@
 #include "x3d_D3DXMatrixRotationQuaternion_K7_102fd9ff.h"
 #include "pnx_simd.h"
 
-void x3d_D3DXMatrixRotationQuaternion_K7(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t ecx)
+uint32_t x3d_D3DXMatrixRotationQuaternion_K7(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t ecx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -54,5 +54,5 @@ void x3d_D3DXMatrixRotationQuaternion_K7(uint32_t arg1, uint32_t arg2, uint32_t 
     { /* movq qword ptr [eax + 0x18], mm3 */ uint32_t A = arg1 + 0x18u; xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[3])); }
     { /* movq qword ptr [eax + 0x38], mm7 */ uint32_t A = arg1 + 0x38u; xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[7])); }
     { /* femms  */  }
-    return;
+    return arg1;
 }

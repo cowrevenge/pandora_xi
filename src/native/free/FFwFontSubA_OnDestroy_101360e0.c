@@ -5,7 +5,7 @@
 #include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
 #include "equip_slot_index_from_id_10131680.h"
 
-void FFwFontSubA_OnDestroy(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FFwFontSubA_OnDestroy(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -49,16 +49,16 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t4 = CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), 0u, 0u, eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     *out_edx = t5;
-    return;
+    return t4;
 L_10136114: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t6 = (CTkItemInfo_CTkItemInfo_do_reset_state(XI_CAST(struct CTkItemInfo *, ecx), esi, 0u, 3u, 0u, eax, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx), (*out_eax));
+    t6 = CTkItemInfo_CTkItemInfo_do_reset_state(XI_CAST(struct CTkItemInfo *, ecx), 0u, esi, 0u, 3u, eax, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx);
     t7 = (*out_edx);
     eax = t6;
     edx = t7;
 L_1013611e: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

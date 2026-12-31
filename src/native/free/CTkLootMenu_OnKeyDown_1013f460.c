@@ -9,7 +9,7 @@
 #include "gcItemTrophyAbsenceSet_100ebd10.h"
 #include "gcItemTrophyEntrySet_100ebc90.h"
 
-void CTkLootMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkLootMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -68,13 +68,13 @@ uint32_t eax = in_eax;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t1));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
-    t2 = gcItemTrophyAbsenceSet(XI_CAST(unsigned char *, (*out_ecx)), t1, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = gcItemTrophyAbsenceSet(XI_CAST(unsigned char *, (*out_ecx)), t1, edx, (pnx_sp0_src - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = CTkLootMenu_CTkLootMenu_DestroyMenu(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = CTkLootMenu_CTkLootMenu_DestroyMenu(eax, (pnx_sp0_src - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     *out_edx = t5;
-    return;
+    return t4;
 L_1013f495: ;
     t6 = xi_ld16(self + (28));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t6));
@@ -120,7 +120,7 @@ L_1013f495: ;
     t17 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = t17;
-    return;
+    return t16;
 L_1013f4e0: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
@@ -146,7 +146,7 @@ L_1013f4e0: ;
     t24 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = t24;
-    return;
+    return t23;
 L_1013f509: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(arg1));
     t25 = (eax & 0xffffff00u) | xi_ld8(self + (34));
@@ -167,5 +167,5 @@ L_1013f51a: ;
     edx = t29;
 L_1013f521: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

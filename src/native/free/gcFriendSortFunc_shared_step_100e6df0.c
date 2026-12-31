@@ -3,7 +3,7 @@
 #include "gcFriendSortFunc_shared_step_100e6df0.h"
 #include "gcFriendSortFunc_shared_step_100e6df0.h"
 
-void gcFriendSortFunc_shared_step(uint32_t pnx_entry, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t gcFriendSortFunc_shared_step(uint32_t pnx_entry, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -247,7 +247,7 @@ E_100e6f99:
 E_100e6fa1:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t38 = (gcFriendSortFunc_shared_step(0u, eax, edi, ebx, edi, esi, ebp, ebx, edi, esi, (pnx_esp - 0xcu), eax, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t38 = gcFriendSortFunc_shared_step(0u, edi, ebp, ebx, edi, esi, ebp, ebx, edi, esi, (pnx_esp - 0xcu), eax, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         eax = t38;
     }
 E_100e6fab:
@@ -265,5 +265,5 @@ E_100e6fba:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 }

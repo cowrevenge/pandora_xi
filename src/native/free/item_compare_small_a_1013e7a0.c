@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "item_compare_small_a_1013e7a0.h"
 
-void item_compare_small_a(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t item_compare_small_a(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -91,8 +91,8 @@ E_1013e7be:;
     }
 E_1013e7d3:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_compare_small_a(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) item_compare_small_a(((a0) == 0x1013e7aau ? 1u : (a0) == 0x1013e7adu ? 2u : (a0) == 0x1013e7b5u ? 3u : (a0) == 0x1013e7beu ? 4u : (a0) == 0x1013e7c5u ? 5u : (a0) == 0x1013e7cfu ? 6u : (a0) == 0x1013e7d3u ? 7u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define item_compare_small_a(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) item_compare_small_a(((a0) == 0x1013e7aau ? 1u : (a0) == 0x1013e7adu ? 2u : (a0) == 0x1013e7b5u ? 3u : (a0) == 0x1013e7beu ? 4u : (a0) == 0x1013e7c5u ? 5u : (a0) == 0x1013e7cfu ? 6u : (a0) == 0x1013e7d3u ? 7u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

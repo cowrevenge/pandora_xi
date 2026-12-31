@@ -9,7 +9,7 @@ uintptr_t sqParserIsDelimiter(uintptr_t *arg1, uintptr_t in_eax, uintptr_t *out_
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
     uintptr_t t1;
-    struct o_100fcf00_1 *t2;
+    struct o_10015510_v146 *t2;
     if (g_103bf638 != 1u)
     {
         goto L_102afbe5;

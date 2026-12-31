@@ -150,7 +150,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 E_10109f90:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-    (NetCellFont_Release(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    NetCellFont_Release(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     loc_c = xi_ld32(pnx_sp0 + (-12));
 L_10109f99: ;
 E_10109f99:

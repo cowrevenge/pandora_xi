@@ -6,7 +6,7 @@
 void CMediaSample_QueryInterface(struct o_1000be50_v51 **param_1, uintptr_t param_2, uintptr_t *param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
-    *out_eax = (uintptr_t)((struct o_10003710_v53 *)param_2);
+    *out_eax = (uintptr_t)((struct o_10001e70_v183 *)param_2);
     *out_ecx = 4u;
     *out_edi = (uintptr_t)(&g_1033e8e8);
     *out_esi = (*out_eax);
@@ -18,7 +18,7 @@ void CMediaSample_QueryInterface(struct o_1000be50_v51 **param_1, uintptr_t para
     _Bool bVar5;
     iVar2 = 4;
     bVar5 = 1;
-    piVar3 = (uintptr_t)((struct o_10003710_v53 *)param_2);
+    piVar3 = (uintptr_t)((struct o_10001e70_v183 *)param_2);
     piVar4 = (uintptr_t)(&g_1033e8e8);
     do
     {
@@ -36,7 +36,7 @@ void CMediaSample_QueryInterface(struct o_1000be50_v51 **param_1, uintptr_t para
     {
         iVar2 = 4;
         bVar5 = 1;
-        piVar3 = (uintptr_t)((struct o_10003710_v53 *)param_2);
+        piVar3 = (uintptr_t)((struct o_10001e70_v183 *)param_2);
         piVar4 = (uintptr_t)(&g_1033e8d8);
         do
         {
@@ -74,7 +74,7 @@ void CMediaSample_QueryInterface(struct o_1000be50_v51 **param_1, uintptr_t para
             }
         }
     }
-    uVar1 = (XI_AT(-12) GetInterface((uintptr_t)param_1, param_3));
+    uVar1 = (XI_AT(-20) GetInterface((uintptr_t)param_1, param_3));
     *out_eax = uVar1;
     return;
 }

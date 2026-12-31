@@ -7,6 +7,8 @@
 
 void YkWndSearchMenuName_dtor(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
+
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
 *out_esi = (*out_ecx);
@@ -17,12 +19,12 @@ void YkWndSearchMenuName_dtor(uint32_t param_1, uint32_t param_2, uint32_t pnx_s
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033b708u));
       if (xi_ld32(XI_PTR(unsigned char *, param_1) + (20)) != 0) {
-        *out_eax = (YkWndSearchMenuName_DisableEdit(param_1, 0u, (*out_eax), (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx), 0u);
+        *out_eax = (YkWndSearchMenuName_DisableEdit(param_1, 0u, (*out_eax), (pnx_sp0_src - 0xcu), &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
       }
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10333360u));
       *out_eax = (CTkObject_dtor(), 0u);
       if ((param_2 & 1) != 0) {
-        *out_eax = operator_delete(param_1, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
+        *out_eax = operator_delete(param_1, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

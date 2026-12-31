@@ -54,7 +54,7 @@ L_1018fcf0: ;
     t3 = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + esi));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = FsPhraseConstructor_fn_1018fa80(t3, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = FsPhraseConstructor_fn_1018fa80(t3, 0u, edx, (pnx_sp0_src - 0x1cu), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     if ((int32_t)(esi + t4) > (int32_t)arg_0x4)
     {

@@ -12,7 +12,7 @@ void CD3DXFont_OnResetDevice(uint32_t param_1, uint32_t in_ebx, uint32_t in_edi,
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_1;
-    *out_eax = (XI_AT(-4) CD3DXText_OnResetDevice(0u, 0, (uint32_t)(*out_ecx), in_edi, (*out_edx), in_esi, in_ebx, in_edi, (struct o_102f4a63_1 *)in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = (XI_AT(-4) CD3DXText_OnResetDevice(0u, (struct o_102f4a63_1 *)((struct o_102e78cf_6 *)(*out_ecx)), in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, (struct o_102f4a63_1 *)in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
 }
 

@@ -1,48 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e1e60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e1e60 */
+#define XI_TYPED
 #include "YkWndCombine_do_do_game_get_member_indirect_b_shared_step_b_101e1e60.h"
 #include "YkWndCombine_do_game_get_member_indirect_b_shared_step_b_101e28b0.h"
 
-void YkWndCombine_do_do_game_get_member_indirect_b_shared_step_b(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t YkWndCombine_do_do_game_get_member_indirect_b_shared_step_b(struct o_101e1e60_v9 **self, struct o_101e1e60_1 *arg1, struct o_10005130_9 *arg2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t t1;
-    *out_eax = arg2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (YkWndCombine_do_game_get_member_indirect_b_shared_step_b(XI_CAST(unsigned char *, arg1), arg2), 0u);
-    if (xi_ld32(self + (0)) != 0u)
+    *out_eax = (uintptr_t)arg2;
+    t1 = (YkWndCombine_do_game_get_member_indirect_b_shared_step_b((struct o_10004e90_0 *)arg1, (struct o_10004e90_0 *)arg2, &pnx_callee_eax), 0u);
+    if ((*self) != 0)
     {
-        ecx = xi_ld32(self + (0));
+        ecx = (uintptr_t)(*self);
         goto L_101e1e8c;
     }
     eax = t1;
-    xi_st32(self + (0), (uint32_t)(arg1));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(3u));
+    *self = (struct o_101e1e60_v9 *)arg1;
+    arg1->f_20 = 0;
+    arg1->f_0 = 3u;
     *out_edx = 0u;
-    return;
-L_101e1e8c: ;
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (32)) == 0u)
+    return (uint32_t)eax;
+L_101e1e8c:;
+    if (((struct o_101e1e60_v9 *)ecx)->f_20 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (32));
+        eax = (uintptr_t)((struct o_101e1e60_v9 *)ecx)->f_20;
         goto L_101e1e9c;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (32));
-L_101e1e93: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (32)) != 0u)
+    eax = (uintptr_t)((struct o_101e1e60_v9 *)ecx)->f_20;
+L_101e1e93:;
+    if (((struct o_101e1b10_v1 *)eax)->f_20 != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (32));
+        eax = (uintptr_t)((struct o_101e1b10_v1 *)eax)->f_20;
         goto L_101e1e93;
     }
-    ecx = eax;
-    eax = xi_ld32(XI_PTR(unsigned char *, eax) + (32));
-L_101e1e9c: ;
-    xi_st32(XI_PTR(unsigned char *, ecx) + (32), (uint32_t)(arg1));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(3u));
+    ecx = (uintptr_t)((struct o_101e1b10_v1 *)eax);
+    eax = (uintptr_t)((struct o_101e1b10_v1 *)eax)->f_20;
+L_101e1e9c:;
+    ((struct o_101e1e60_v16 *)ecx)->f_20 = (uintptr_t)arg1;
+    arg1->f_20 = 0;
+    arg1->f_0 = 3u;
     *out_edx = 0u;
-    return;
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndCombine_do_do_game_get_member_indirect_b_shared_step_b(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)YkWndCombine_do_do_game_get_member_indirect_b_shared_step_b((struct o_101e1e60_v9 **)(uintptr_t)(a0), (struct o_101e1e60_1 *)(uintptr_t)(a1), (struct o_10005130_9 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

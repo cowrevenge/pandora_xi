@@ -24,7 +24,7 @@ void YkWndShopMain_RecvShopOpen(uint32_t param_1, uint32_t param_2, uint32_t *pa
     cVar3 = CTkMenuMng_CTkMenuMng_IsPropertyWindow(XI_CAST(struct CTkMenuMng *, 274864184u), 131072u, (*out_edx), in_esi, (pnx_esp - 0x8u), out_eax, out_edx, &pnx_callee_esi);
       if (((cVar3 != '\0') || ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))) + (89)) != '\0')) ||
          ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))) + (196)) != 0)) {
-        *out_eax = CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, XI_CAST(struct CTkMsgWinData *, 0u), (*out_ecx), 3u, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_edi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        *out_eax = CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, (*out_ecx), 3u, 3u, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_edi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
       uVar4 = (gcZoneActIndex(out_eax), (*out_eax));
@@ -39,7 +39,7 @@ void YkWndShopMain_RecvShopOpen(uint32_t param_1, uint32_t param_2, uint32_t *pa
         if ((XI_GLOBAL(uint32_t, 0x10664518u)) != 0) {
           xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664518u))) + (18), (uint8_t)((*(uint8_t *)((char *)(param_3) + 4u))));
         }
-        *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272128968u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272128968u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 274864184u), 274864184u, 272128968u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272128968u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         *out_eax = KmItem_SortSet(XI_CAST(unsigned char *, (*out_ecx)), 0u, 1u);
       }
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;

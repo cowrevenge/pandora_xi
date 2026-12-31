@@ -186,7 +186,7 @@ E_1012e274:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t7 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 1u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), 1u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), eax, (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     if ((uint8_t)t7 == 0u)
     {

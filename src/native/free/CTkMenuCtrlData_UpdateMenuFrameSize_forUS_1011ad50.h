@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CTkMenuCtrlData_UpdateMenuFrameSize_forUS(struct o_10118c50_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx);
+void CTkMenuCtrlData_UpdateMenuFrameSize_forUS(struct o_1011ad50_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CTkMenuCtrlData_UpdateMenuFrameSize_forUS(a0, a1, a2, a3, a4, a5) (XI_SP(a2) CTkMenuCtrlData_UpdateMenuFrameSize_forUS((struct o_10118c50_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define CTkMenuCtrlData_UpdateMenuFrameSize_forUS(a0, a1, a2, a3, a4, a5) (XI_SP(a2) CTkMenuCtrlData_UpdateMenuFrameSize_forUS((struct o_1011ad50_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
 #endif

@@ -7,7 +7,7 @@ uint32_t FsTextInput_changeLanguage(struct o_101b7220_0 *self, uint32_t eax, uin
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
-    uint32_t val = self->f_8 + 1u;
+    uintptr_t val = (uint32_t)self->f_8 + 1u;
     if (((int32_t)val) >= 5)
     {
         val = 1u;

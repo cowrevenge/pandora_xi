@@ -7,12 +7,12 @@
 #ifdef XI_JUDGE32
 #include "KzObject_fn_10027d10_10027d10.h"
 #ifdef XI_STACK
-#define KzObject_fn_10027d10(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, ...) (KzObject_fn_10027d10)((struct KzObject *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#define KzObject_fn_10027d10(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, ...) ((uintptr_t)(uint32_t)(KzObject_fn_10027d10)((struct KzObject *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
 #else
-#define KzObject_fn_10027d10(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, ...) (KzObject_fn_10027d10)((struct KzObject *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#define KzObject_fn_10027d10(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, ...) ((uintptr_t)(uint32_t)(KzObject_fn_10027d10)((struct KzObject *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
 #endif
 #else
-extern void KzObject_fn_10027d10(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, ...);
+extern uintptr_t KzObject_fn_10027d10(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, ...);
 #define KzObject_fn_10027d10(sp, ...) (KzObject_fn_10027d10)(__VA_ARGS__)
 #endif
 uint32_t Mat4_PostMultiply_wrapper(void *self, struct o_1000d950_0 *arg1, uintptr_t *out_eax, uintptr_t *out_edx)
@@ -25,7 +25,7 @@ uint32_t Mat4_PostMultiply_wrapper(void *self, struct o_1000d950_0 *arg1, uintpt
     uintptr_t l_44;
     struct o_100279b0_0 l_40;
 #endif
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t t1;
     uint32_t t2;
@@ -43,7 +43,7 @@ uint32_t Mat4_PostMultiply_wrapper(void *self, struct o_1000d950_0 *arg1, uintpt
     l_44 = (uintptr_t)(&l_40);
     *out_eax = t3;
     *out_edx = t1;
-    t4 = (KzObject_fn_10027d10(64, t1, (uintptr_t)(&l_40), 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_edx, (uintptr_t)(&l_40)), (uint32_t)(*out_eax));
+    t4 = ((uint32_t)KzObject_fn_10027d10(-72, t1, (uintptr_t)(&l_40), 0u, 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_edx, (uintptr_t)(&l_40)));
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
     return t4;

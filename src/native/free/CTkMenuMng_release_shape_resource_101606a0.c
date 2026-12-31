@@ -20,9 +20,9 @@ void CTkMenuMng_release_shape_resource(struct o_101606a0_0 *self, uintptr_t in_e
         {
             *out_eax = (uintptr_t)eax;
             *out_edx = in_edx;
-            t1 = ((XI_AT(-4) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)(*eax), in_edi, (*out_edx), in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+            t1 = (XI_AT(-8) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)(*eax), in_edi, (*out_edx), in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t2 = (*out_edx);
-            ((XI_AT(-4) YmResource_fn_10071050((uintptr_t)eax, 0u, 0u, &pnx_callee_ecx, out_edx)), 0u);
+            ((XI_AT(-8) YmResource_fn_10071050((uintptr_t)eax, 0u, 0u, &pnx_callee_ecx, out_edx)), 0u);
             self->f_b8 = 0;
         }
     }

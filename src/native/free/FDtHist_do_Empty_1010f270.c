@@ -20,15 +20,15 @@ extern void GNString_set__rec_const_wrapper(uintptr_t, uintptr_t, uintptr_t *, u
 #ifdef XI_JUDGE32
 #include "GNString_Empty_101094d0.h"
 #ifdef XI_STACK
-#define GNString_Empty(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) (GNString_Empty)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14))
+#define GNString_Empty(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(GNString_Empty)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
 #else
-#define GNString_Empty(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) (GNString_Empty)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14))
+#define GNString_Empty(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(GNString_Empty)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
 #endif
 #else
-extern void GNString_Empty(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+extern uintptr_t GNString_Empty(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define GNString_Empty(sp, ...) (GNString_Empty)(__VA_ARGS__)
 #endif
-uintptr_t FDtHist_do_Empty(struct o_1010f270_0 *self, struct o_101093b0_0 *arg1, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
+uintptr_t FDtHist_do_Empty(struct o_1010f270_0 *self, struct o_10109340_0 *arg1, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -36,13 +36,13 @@ uintptr_t FDtHist_do_Empty(struct o_1010f270_0 *self, struct o_101093b0_0 *arg1,
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_1010f270_v39 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_1010f270_v37 *)(uintptr_t)(xi_my + (-8)))
 #else
     uintptr_t l_18;
     uintptr_t l_14;
     uint32_t l_10;
     uint32_t l_c;
-    struct o_1010f270_v39 l_8;
+    struct o_1010f270_v37 l_8;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -54,7 +54,7 @@ uintptr_t FDtHist_do_Empty(struct o_1010f270_0 *self, struct o_101093b0_0 *arg1,
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_1010f270_v39 *t4;
+    struct o_1010f270_v37 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -64,35 +64,35 @@ uintptr_t FDtHist_do_Empty(struct o_1010f270_0 *self, struct o_101093b0_0 *arg1,
     l_14 = in_edi;
     l_18 = 0u;
     *out_edx = in_edx;
-    (GNString_Empty(20, 0x0u, (uintptr_t)arg1, 0u, in_eax, in_edi, (*out_edx), esi, in_edi, esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    GNString_Empty(-28, 0x0u, (uintptr_t)arg1, 0u, in_eax, in_edi, (*out_edx), esi, in_edi, esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t1 = (uint32_t)(*out_edx);
     edx = t1;
     ebx = 0u;
     esi = (uintptr_t)self->f_34;
 L_1010f28a:;
-    if (((struct o_1010f270_v20 *)esi)->f_4 == 0u)
+    if (((struct o_1010f270_v19 *)esi)->f_4 == 0u)
     {
         goto L_1010f2e6;
     }
-    if (((struct o_1010f270_v20 *)esi)->f_8 == 0)
+    if (((struct o_1010f270_v19 *)esi)->f_8 == 0)
     {
         goto L_1010f2e6;
     }
-    eax = (uintptr_t)((struct o_1010f270_v20 *)esi)->f_8;
+    eax = (uintptr_t)((struct o_1010f270_v19 *)esi)->f_8;
     if (((uint16_t)ebx) != 0u)
     {
         l_18 = (uintptr_t)(&g_1036bf6c);
         *out_edx = edx;
-        ((XI_AT(-28) std_string_assign_cstr(arg1, (uintptr_t)(&g_1036bf6c), 0u, eax, out_eax, out_edx)), (*out_eax));
+        (XI_AT(-28) std_string_assign_cstr(arg1, (uintptr_t)(&g_1036bf6c), 0u, eax, out_eax, out_edx));
         t2 = (*out_edx);
         edx = t2;
     }
-    t3 = ((struct o_1010f270_v20 *)esi)->f_0->f_4->f_4;
+    t3 = ((struct o_1010f270_v19 *)esi)->f_0->f_4->f_4;
     l_18 = t3;
     *out_ebx = ebx;
     *out_eax = t3;
     *out_edx = edx;
-    t4 = (GNString_set__rec_const_wrapper(-28, (uintptr_t)(&l_8), t3, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_1010f270_v39 *)(*out_eax)));
+    t4 = (GNString_set__rec_const_wrapper(-28, (uintptr_t)(&l_8), t3, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_1010f270_v37 *)(*out_eax)));
     t5 = (*out_edx);
     if (t4->f_4 == 0)
     {
@@ -108,20 +108,20 @@ L_1010f28a:;
     l_18 = eax;
     *out_eax = eax;
     *out_edx = edx;
-    t6 = ((XI_AT(-28) std_string_assign_cstr(arg1, eax, 0u, eax, out_eax, out_edx)), (*out_eax));
+    t6 = (XI_AT(-28) std_string_assign_cstr(arg1, eax, 0u, eax, out_eax, out_edx));
     t7 = (*out_edx);
     *out_edx = t7;
-    ((XI_AT(-24) NetCellFont_Release((struct o_101090a0_0 *)(&l_8), edx, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    (XI_AT(-24) NetCellFont_Release((struct o_101090a0_0 *)(&l_8), edx, out_eax, &pnx_callee_ecx, out_edx));
     t8 = (*out_edx);
-    if (((struct o_1010f270_v20 *)esi)->f_8 == 0)
+    if (((struct o_1010f270_v19 *)esi)->f_8 == 0)
     {
         edx = t8;
     }
     else
     {
-        eax = (uintptr_t)((struct o_1010f270_v20 *)esi)->f_8;
+        eax = (uintptr_t)((struct o_1010f270_v19 *)esi)->f_8;
         edx = t8;
-        esi = (uintptr_t)((struct o_1010f270_v67 *)eax);
+        esi = (uintptr_t)((struct o_1010f270_v63 *)eax);
     }
     ebx = ebx + 1u;
     goto L_1010f28a;
@@ -140,4 +140,4 @@ L_1010f2e6:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtHist_do_Empty(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) FDtHist_do_Empty((struct o_1010f270_0 *)(uintptr_t)(a0), (struct o_101093b0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define FDtHist_do_Empty(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) FDtHist_do_Empty((struct o_1010f270_0 *)(uintptr_t)(a0), (struct o_10109340_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

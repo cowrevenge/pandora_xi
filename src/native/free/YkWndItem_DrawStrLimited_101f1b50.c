@@ -3,7 +3,7 @@
 #include "YkWndItem_DrawStrLimited_101f1b50.h"
 #include "mojishadow_10129f00.h"
 
-void YkWndItem_DrawStrLimited(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg5, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t YkWndItem_DrawStrLimited(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg5, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -31,7 +31,7 @@ E_101f1b50:;
     edx = t3;
 E_101f1b70:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -6,7 +6,7 @@
 #include "free_ftol_10311c6c_10311c6c.h"
 #include "menu_draw_quad_1011e980.h"
 
-void YmMenuShape_do_GetHeadPosition(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, float arg_0xc, float arg_0x10, uint32_t arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmMenuShape_do_GetHeadPosition(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, float arg_0xc, float arg_0x10, uint32_t arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -191,7 +191,7 @@ E_1011fec9:
             xi_st32(pnx_sp0 + (-48), (uint32_t)(edi));
             *out_ebx = arg7;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-            *out_eax = (menu_draw_quad(0u, XI_CAST(unsigned char *, eax), edi, esi, arg3, arg4, arg5, arg7, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0x1cu), edi, esi, arg3, arg4, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+            *out_eax = menu_draw_quad(0u, XI_CAST(unsigned char *, eax), arg5, arg7, ebp, ebx, edi, arg4, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0x1cu), edi, esi, arg3, arg4, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t19 = (*out_edx);
             edx = t19;
         }
@@ -221,5 +221,5 @@ E_1011fee9:
     *out_edi = loc_18;
     *out_ebp = loc_10;
     *out_edx = edx;
-    return;
+    return eax;
 }

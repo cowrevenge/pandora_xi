@@ -8,11 +8,11 @@ void FsLogPage__clear(struct o_1018e660_0 *param_1, uintptr_t in_eax, uintptr_t 
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    *out_esi = (uint32_t)(*out_ecx);
+    *out_esi = (*out_ecx);
     *out_ebx = 0u;
     if (param_1->f_cc != 0)
     {
-        (XI_AT(-8) operator_delete(in_eax, &pnx_callee_eax, &pnx_callee_ecx));
+        (XI_AT(-16) operator_delete(in_eax, &pnx_callee_eax, &pnx_callee_ecx));
         param_1->f_cc = 0;
         param_1->f_d4 = 0;
         param_1->f_d8 = (uint16_t)0;

@@ -7,8 +7,8 @@ uintptr_t D3DX_jpeg_idct_4x4(uint32_t *arg4, uint32_t arg5, uint32_t in_ebp, uin
     uint32_t l_a8;
     uint32_t l_a4;
     uint32_t l_a0;
-    struct o_100631b0_v20 l_9c;
-    struct o_10064010_8 l_7c;
+    struct o_10023290_v5 l_9c;
+    struct o_1003f440_13 l_7c;
     uint32_t l_1c;
     uint32_t l_18;
     uintptr_t l_14;
@@ -80,8 +80,8 @@ uintptr_t D3DX_jpeg_idct_4x4(uint32_t *arg4, uint32_t arg5, uint32_t in_ebp, uin
     l_a8 = in_edi;
     t1 = ((struct o_1030aaf8_7 *)arg_0x4)->f_11c + 0x80u;
     l_10 = t1;
-    t2 = (uintptr_t)((struct o_10267640_5 *)arg_0x8);
-    t3 = ((struct o_10267640_5 *)arg_0x8)->f_50;
+    t2 = (uintptr_t)((struct o_100611e0_v39 *)arg_0x8);
+    t3 = ((struct o_100611e0_v39 *)arg_0x8)->f_50;
     t4 = arg_0xc;
     arg_0x4 = 8u;
     l_14 = (uintptr_t)(&l_7c);

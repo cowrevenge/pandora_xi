@@ -23,9 +23,9 @@ void VCalibrate2_VCalibrate2_forward_for_CMoRidRes_register_collision_resource(u
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    (VCalibrate2_forward_for_CMoRidRes_register_collision_resource_step_AllocObject(0, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((struct o_10181ba0_3 *)(*out_edx)), 0u, in_eax, 0u, 0u, 0u, (uintptr_t)((struct o_10181ba0_3 *)(*out_edx)), 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    (VCalibrate2_forward_for_CMoRidRes_register_collision_resource_step_AllocObject(0, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((struct o_10181ba0_3 *)(*out_edx)), 0u, in_eax, 0u, 0u, 0u, (uintptr_t)((struct o_10181ba0_3 *)(*out_edx)), 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
     return;
     return;
 }

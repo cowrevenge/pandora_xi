@@ -115,7 +115,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
     xi_st32(pnx_sp0 + (-64), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t2));
     pnx_esp = pnx_sp0_src - 0x24u;
-    (sqshQuadMeshCalcVertexIndices_in_file_sqshIndex(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), esi, 0x102b62c0u, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t2, ebx, edi, esi, (pnx_esp - 0x20u), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (sqshQuadMeshCalcVertexIndices_in_file_sqshIndex(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t2, 0x102b62c0u, arg2, t2, ebx, edi, esi, (pnx_esp - 0x20u), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t3 = xi_ld32(XI_PTR(unsigned char *, esi) + (52));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t3));
     t4 = xi_ld32(pnx_sp0 + (-8));
@@ -129,7 +129,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
     *out_edx = t5;
     pnx_esp = pnx_sp0_src - 0x40u;
-    (sqshQuadMeshCalcVertexIndices_do_Create(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t6, t2, t5, t4, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x18u), t4, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (sqshQuadMeshCalcVertexIndices_do_Create(0u, t5, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t6, t2, ebp, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x18u), t4, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (76)) == 0u)

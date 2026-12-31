@@ -15,7 +15,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-uintptr_t sqsdGlowPrint(void *self, struct o_10299930_1 *arg1, uintptr_t arg3, uintptr_t in_eax, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t sqsdGlowPrint(void *self, struct o_1028c560_v956 *arg1, uintptr_t arg3, uintptr_t in_eax, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
@@ -59,12 +59,12 @@ uintptr_t sqsdGlowPrint(void *self, struct o_10299930_1 *arg1, uintptr_t arg3, u
     t3 = (*out_edx);
     *out_ecx = t2;
     *out_edx = t3;
-    t4 = sq_debug_printf(-12, (uintptr_t)(&g_103bc118), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc118));
+    t4 = sq_debug_printf(-24, (uintptr_t)(&g_103bc118), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc118));
     t5 = ((void *)(*out_ecx));
     t6 = (*out_edx);
     *out_ecx = (uintptr_t)t5;
     *out_edx = t6;
-    t7 = ((XI_AT(-16) sq_debug_print_indent(0u, ((void *)(*out_ecx)), (uint32_t)arg3 + 1u, in_eax, (*out_edx), in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+    t7 = ((XI_AT(-28) sq_debug_print_indent(0u, ((void *)(*out_ecx)), (uint32_t)arg3 + 1u, in_eax, (*out_edx), in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     d10 = (double)arg1->f_54;
@@ -72,38 +72,38 @@ uintptr_t sqsdGlowPrint(void *self, struct o_10299930_1 *arg1, uintptr_t arg3, u
     d12 = (double)arg1->f_4c;
     *out_ecx = t8;
     *out_edx = t9;
-    t13 = sq_debug_printf(-24, (uintptr_t)(&g_103bc100), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc100));
+    t13 = sq_debug_printf(-40, (uintptr_t)(&g_103bc100), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc100));
     t14 = ((void *)(*out_ecx));
     t15 = (*out_edx);
     *out_ecx = (uintptr_t)t14;
     *out_edx = t15;
-    t16 = ((XI_AT(-28) sq_debug_print_indent(0u, ((void *)(*out_ecx)), (uint32_t)arg3 + 1u, in_eax, (*out_edx), in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+    t16 = ((XI_AT(-44) sq_debug_print_indent(0u, ((void *)(*out_ecx)), (uint32_t)arg3 + 1u, in_eax, (*out_edx), in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     t17 = (*out_ecx);
     t18 = (*out_edx);
     d19 = (double)arg1->f_58;
     *out_ecx = t17;
     *out_edx = t18;
-    t20 = sq_debug_printf(-40, (uintptr_t)(&g_103bc0f0), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc0f0));
+    t20 = sq_debug_printf(-24, (uintptr_t)(&g_103bc0f0), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc0f0));
     t21 = ((void *)(*out_ecx));
     t22 = (*out_edx);
     *out_ecx = (uintptr_t)t21;
     *out_edx = t22;
-    ((XI_AT(-44) sq_debug_print_indent(0u, ((void *)(*out_ecx)), (uint32_t)arg3 + 1u, in_eax, (*out_edx), in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+    ((XI_AT(-28) sq_debug_print_indent(0u, ((void *)(*out_ecx)), (uint32_t)arg3 + 1u, in_eax, (*out_edx), in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     t23 = (*out_ecx);
     t24 = (*out_edx);
     t25 = arg1->f_5c;
     *out_eax = t25;
     *out_ecx = t23;
     *out_edx = t24;
-    t26 = sq_debug_printf(-24, (uintptr_t)(&g_103bc0e0), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc0e0));
+    t26 = sq_debug_printf(-36, (uintptr_t)(&g_103bc0e0), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc0e0));
     t27 = (uintptr_t)((void *)(*out_ecx));
     t28 = (*out_edx);
     *out_edx = t28;
-    t29 = ((XI_AT(-28) sq_debug_print_indent(0u, ((void *)(*out_ecx)), (uint32_t)arg3 + 1u, in_eax, (*out_edx), in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+    t29 = ((XI_AT(-40) sq_debug_print_indent(0u, ((void *)(*out_ecx)), (uint32_t)arg3 + 1u, in_eax, (*out_edx), in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     t30 = (*out_edx);
     t31 = arg1->f_60;
     *out_edx = t30;
-    t32 = sq_debug_printf(-36, (uintptr_t)(&g_103bc0d0), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc0d0));
+    t32 = sq_debug_printf(-48, (uintptr_t)(&g_103bc0d0), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc0d0));
     t33 = (*out_edx);
     *out_edx = t33;
     return t32;
@@ -113,4 +113,4 @@ uintptr_t sqsdGlowPrint(void *self, struct o_10299930_1 *arg1, uintptr_t arg3, u
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqsdGlowPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) sqsdGlowPrint((void *)(uintptr_t)(a0), (struct o_10299930_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define sqsdGlowPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) sqsdGlowPrint((void *)(uintptr_t)(a0), (struct o_1028c560_v956 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

@@ -42,12 +42,12 @@ double d15;
     *out_eax = t2;
     t4 = (XI_GLOBAL(uint32_t, 0x103601bcu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = NT_NT_SYS_modeSet(XI_CAST(struct NT *, t4), t3, t2, t1, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = NT_NT_SYS_modeSet(XI_CAST(struct NT *, t4), t3, t2, t1, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     *out_edx = t7;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t8 = LobbyUi_WaitForState1(XI_CAST(unsigned char *, (*out_ecx)), 0u, edx, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = LobbyUi_WaitForState1(XI_CAST(unsigned char *, (*out_ecx)), 0u, edx, (pnx_sp0_src - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     if ((int32_t)t8 < 0)
     {
@@ -96,7 +96,7 @@ L_1023bbaf: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t20 = LobbyUi_WaitForState1(XI_CAST(unsigned char *, (*out_ecx)), 0u, edx, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t20 = LobbyUi_WaitForState1(XI_CAST(unsigned char *, (*out_ecx)), 0u, edx, (pnx_sp0_src - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t21 = (*out_edx);
     if ((int32_t)t20 >= 0)
     {

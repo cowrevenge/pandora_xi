@@ -1,76 +1,56 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1012aed0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012aed0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_actionm1_fn_1012aed0_1012aed0.h"
+#include "XiActorHandle_GetActor_10081550.h"
 #include "XiActor_get_target_actor_1008e220.h"
 
-/* not converted yet: XiActorHandle_GetActor */
-#ifdef XI_JUDGE32
-#include "XiActorHandle_GetActor_10081550.h"
-#ifdef XI_STACK
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
-#endif
-uintptr_t menu_actionm1_fn_1012aed0(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
+uint32_t menu_actionm1_fn_1012aed0(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t eax;
-    struct o_1012aed0_v5 *ecx;
-    uintptr_t esi;
-    uintptr_t t1;
-    uintptr_t t2;
-    uintptr_t t3;
-    if (arg1 != 0)
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    if (arg1 != 0u) goto L_1012aedd;
+    return arg1 & 0xffffff00u;
+L_1012aedd: ;
+    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (112)) != 0u)
     {
-        goto L_1012aedd;
-    }
-    return (uint32_t)arg1 & 0xffffff00u;
-L_1012aedd:;
-    if (((struct o_1012aed0_0 *)arg1)->f_70 != 0)
-    {
-        ecx = ((struct o_1012aed0_0 *)arg1)->f_70;
+        ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (112));
         goto L_1012aee8;
     }
-    return (uint32_t)arg1 & 0xffffff00u;
-L_1012aee8:;
-    if ((ecx->f_12c >> 0x16u) & 1u)
-    {
-        goto L_1012aef9;
-    }
-    eax = ecx->f_12c >> 0x16u;
-    return ((uint32_t)eax) & 0xffffff00u;
-L_1012aef9:;
+    return arg1 & 0xffffff00u;
+L_1012aee8: ;
+    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (300)) >> 0x16u & 1u) goto L_1012aef9;
+    eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (300)) >> 0x16u;
+    return eax & 0xffffff00u;
+L_1012aef9: ;
     *out_edx = in_edx;
-    t1 = (XiActor_get_target_actor((struct o_1008e220_0 *)ecx, &pnx_callee_eax), pnx_callee_eax);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (XiActor_get_target_actor(ecx, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
-    t3 = XiActorHandle_GetActor(-4, (uintptr_t)(&g_1047d600), (*out_edx), 0, &pnx_callee_eax, out_edx);
-    if (t3 != 0)
+    t3 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), (*out_edx), esi, (pnx_sp0_src - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    if (t3 != 0u)
     {
         eax = t3;
         esi = t1;
         goto L_1012af12;
     }
     eax = t3;
-    return (uint32_t)eax & 0xffffff00u;
-L_1012af12:;
-    if (((struct o_1012aed0_t3 *)eax)->f_70 != 0u)
+    return eax & 0xffffff00u;
+L_1012af12: ;
+    if (xi_ld32(XI_PTR(unsigned char *, eax) + (112)) != 0u)
     {
-        eax = ((struct o_1012aed0_t3 *)eax)->f_70;
+        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (112));
         goto L_1012af1d;
     }
-    eax = ((struct o_1012aed0_t3 *)eax)->f_70;
-    return ((uint32_t)eax) & 0xffffff00u;
-L_1012af1d:;
-    return (((uint32_t)eax) & 0xffffff00u) | (esi == (uint32_t)eax);
+    eax = xi_ld32(XI_PTR(unsigned char *, eax) + (112));
+    return eax & 0xffffff00u;
+L_1012af1d: ;
+    return (eax & 0xffffff00u) | esi == eax;
     return eax;
 }
-
-#undef XiActorHandle_GetActor
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_actionm1_fn_1012aed0(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) menu_actionm1_fn_1012aed0((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

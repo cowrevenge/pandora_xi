@@ -117,7 +117,7 @@ L_10259f95: ;
 E_10259f95:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (TextInputFiles_Append(arg1, 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (TextInputFiles_Append(0x1034f2b8u, 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t23 = (*out_edx);
     edx = t23;
 L_1025a099: ;
@@ -171,7 +171,7 @@ L_10259fe9: ;
 E_10259fe9:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (TextInputFiles_Append(arg1, 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (TextInputFiles_Append(0x10387c98u, 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t20 = (*out_edx);
     edx = t20;
     goto L_1025a099;
@@ -196,7 +196,7 @@ E_1025a00a:
 E_1025a01f:
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        (TextInputFiles_Append(arg1, 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (TextInputFiles_Append(0x10361d04u, 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t19 = (*out_edx);
         edx = t19;
     }
@@ -205,7 +205,7 @@ E_1025a01f:
 E_1025a013:
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        (TextInputFiles_Append(arg1, 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (TextInputFiles_Append(0x10387eb4u, 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t18 = (*out_edx);
         edx = t18;
     }
@@ -214,7 +214,7 @@ L_1025a02b: ;
 E_1025a02b:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (TextInputFiles_Append(arg1, 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (TextInputFiles_Append(0x1038a298u, 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t17 = (*out_edx);
     edx = t17;
     goto L_1025a099;

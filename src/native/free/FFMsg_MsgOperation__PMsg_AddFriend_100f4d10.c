@@ -45,7 +45,7 @@ L_100f4d2c: ;
     t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (56));
     *out_edx = t6;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t8 = gcFriendRegist(0u, 0u, t7, t6, t5, arg1 + 0x44u, 0u, (pnx_esp - 0x1cu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = gcFriendRegist(t6, t5, arg1 + 0x44u, 0u, 0u, t7, 0u, (pnx_sp0_src - 0x20u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     if ((uint8_t)t8 != 0u)
     {

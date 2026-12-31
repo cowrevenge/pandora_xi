@@ -296,7 +296,7 @@ L_101daf26: ;
 E_101daf26:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (system_message_decode_and_put(0u, 0x2eu, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    system_message_decode_and_put(0u, 0x2eu, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t36 = (*out_edx);
     edx = t36;
 E_101daf2d:

@@ -10,7 +10,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void sound_set_world_position(uintptr_t arg1, float *arg2, uintptr_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sound_set_world_position(struct o_10035fb0_v13 *arg1, float *arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     double d1;
@@ -30,4 +30,4 @@ void sound_set_world_position(uintptr_t arg1, float *arg2, uintptr_t arg3, doubl
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sound_set_world_position(a0, a1, a2, a3, a4, a5, a6, a7, a8) sound_set_world_position((uintptr_t)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define sound_set_world_position(a0, a1, a2, a3, a4, a5, a6, a7, a8) sound_set_world_position((struct o_10035fb0_v13 *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

@@ -1,30 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d31b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d31b0 */
+#define XI_TYPED
 #include "YkMyroom_YkMyroom_FreeMyroomFile_101d31b0.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "YmResource_fn_10071050_10071050.h"
 
-void YkMyroom_YkMyroom_FreeMyroomFile(struct YkMyroom *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void YkMyroom_YkMyroom_FreeMyroomFile(struct o_101d1c00_0 *self, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t t1;
-    uint32_t t2;
-    if ((self->resfile_myroom) != 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t *eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (self->f_8 != 0u)
     {
-        eax = (self->resfile_myroom);
-        *out_eax = eax;
+        eax = (uintptr_t *)((uintptr_t *)(self->f_8));
+        *out_eax = (uintptr_t)eax;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), in_edi, (*out_edx), in_esi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t1 = (XI_AT(-8) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)(*eax), in_edi, (*out_edx), in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t2 = (*out_edx);
-        (YmResource_fn_10071050(eax, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
-        self->resfile_myroom = (uint32_t)(0u);
-;
+        ((XI_AT(-8) YmResource_fn_10071050((uintptr_t)eax, 0u, 0u, &pnx_callee_ecx, out_edx)), 0u);
+        self->f_8 = 0u;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkMyroom_YkMyroom_FreeMyroomFile(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) YkMyroom_YkMyroom_FreeMyroomFile((struct o_101d1c00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

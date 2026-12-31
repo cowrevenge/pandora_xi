@@ -100,7 +100,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_ebx = in_ebx & 0xffffff00u;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t7 = CTkInputCtrl_fn_10123a70(0x3eu, 0x24u, 1u, (*out_edx), (pnx_esp - 0x20u), 0x24u, 0xffffffffu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t7 = CTkInputCtrl_fn_10123a70(1u, eax, 1u, (*out_edx), (pnx_sp0_src - 0x20u), 0x24u, 0xffffffffu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         if ((uint8_t)t7 != 1u)
@@ -248,7 +248,7 @@ L_10157aaf: ;
         *out_ebx = ebx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t37 = (uint32_t)(uintptr_t)((CTkInputCtrl_InputModeCtrl(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (*out_edx), in_esi, in_esi, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t37 = (uint32_t)(uintptr_t)((CTkInputCtrl_InputModeCtrl(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (*out_edx), in_esi, in_esi, (pnx_sp0_src - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
         t38 = (*out_edx);
         eax = t37;
         edx = t38;

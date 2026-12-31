@@ -83,7 +83,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x3cu);
     t3 = (self->field_0x40);
     t4 = (self->field_0x38);
     pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = (TexRef_ResolveByName(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x38u), (uint32_t)(uintptr_t)(self), ebx, edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t5 = TexRef_ResolveByName(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x38u), (uint32_t)(uintptr_t)(self), ebx, edx, 0u, (pnx_sp0_src - 0x34u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(4u));
@@ -196,7 +196,7 @@ L_1003e767: ;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(0x48u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x2cu;
-    t22 = Allocator_Generic(0x48u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t22 = Allocator_Generic(0x48u, (pnx_sp0_src - 0x34u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t23 = (*out_edx);
     if (t22 == 0u)
     {
@@ -209,7 +209,7 @@ L_1003e767: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t24 = (DynVB_Constructor(XI_CAST(unsigned char *, eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = DynVB_Constructor(XI_CAST(unsigned char *, eax), (uint32_t *)(uintptr_t)(out_edx));
     t25 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t24));
     if (t24 == 0u)

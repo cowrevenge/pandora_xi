@@ -21,7 +21,7 @@ extern void XiAtelBuff_XiAtelBuff_can_dig(uintptr_t, uintptr_t *, uintptr_t *, u
 extern uintptr_t XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(sp, ...) (XiAtelBuff_call_helper_for_SetStatusMotion_shared_step)(__VA_ARGS__)
 #endif
-void XiAtelBuff_can_dig_wrapper_a(void *self, struct x_StDancer *arg0, uintptr_t *out_eax, uintptr_t *out_ecx)
+void XiAtelBuff_can_dig_wrapper_a(void *self, struct o_1009ab40_1 *arg0, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
@@ -38,4 +38,4 @@ void XiAtelBuff_can_dig_wrapper_a(void *self, struct x_StDancer *arg0, uintptr_t
 #undef XiAtelBuff_call_helper_for_SetStatusMotion_shared_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_can_dig_wrapper_a(a0, a1, a2, a3, a4) (XI_SP(a2) XiAtelBuff_can_dig_wrapper_a((void *)(uintptr_t)(a0), (struct x_StDancer *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define XiAtelBuff_can_dig_wrapper_a(a0, a1, a2, a3, a4) (XI_SP(a2) XiAtelBuff_can_dig_wrapper_a((void *)(uintptr_t)(a0), (struct o_1009ab40_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

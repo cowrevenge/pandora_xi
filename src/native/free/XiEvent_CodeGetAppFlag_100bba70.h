@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void XiEvent_CodeGetAppFlag(struct o_100b34c0_0 *self);
+void XiEvent_CodeGetAppFlag(struct o_100afee0_0 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiEvent_CodeGetAppFlag(a0, a1) (XI_SP(a1) XiEvent_CodeGetAppFlag((struct o_100b34c0_0 *)(uintptr_t)(a0)))
+#define XiEvent_CodeGetAppFlag(a0, a1) (XI_SP(a1) XiEvent_CodeGetAppFlag((struct o_100afee0_0 *)(uintptr_t)(a0)))
 #endif

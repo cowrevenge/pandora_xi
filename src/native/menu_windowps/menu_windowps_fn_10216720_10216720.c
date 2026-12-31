@@ -5,7 +5,7 @@
 #include "KaHelpMes_ClearHelpMes_wrapper_102169c0.h"
 #include "KaHelpMes_ResetLoadMes_10221300.h"
 
-void menu_windowps_fn_10216720(struct menu_windowps *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t menu_windowps_fn_10216720(struct menu_windowps *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -82,5 +82,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t9;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

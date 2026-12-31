@@ -141,9 +141,9 @@ L_10269eca:;
 E_10269eca:;
     *out_eax = eax;
     *out_edx = (uintptr_t)((struct o_10269e30_1 *)edx);
-    t3 = (CBaseList_GetI((struct o_10269bb0_0 *)((struct o_10269410_v17 *)esi), out_eax), ((struct o_10269eb0_t3 *)(*out_eax)));
+    t3 = (CBaseList_GetI((struct o_10269bb0_0 *)((struct o_10269320_v161 *)esi), out_eax), ((struct o_10269eb0_t3 *)(*out_eax)));
     t4 = ((struct o_10269e30_1 *)(*out_edx));
-    t5 = ((XI_AT(-24) CBaseList_AddTail((struct o_10269e30_0 *)self, t4, (struct o_10269d20_1 *)t3, 0u, (uintptr_t)((struct o_10269e30_1 *)edx), (uintptr_t)((struct o_10269410_v17 *)esi), out_eax)), ((struct o_10269e30_v15 *)(*out_eax)));
+    t5 = ((XI_AT(-24) CBaseList_AddTail((struct o_10269e30_0 *)self, t4, (struct o_10269320_9 *)t3, 0u, (uintptr_t)((struct o_10269e30_1 *)edx), (uintptr_t)((struct o_10269320_v161 *)esi), out_eax)), ((struct o_10269e30_v15 *)(*out_eax)));
     if (t5 == 0)
     {
         edx = (uintptr_t)t5;

@@ -8,7 +8,7 @@
 #include "YkMyroom_SetJobChange_1025b5c0.h"
 #include "menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_102121b0.h"
 
-void menu_windowps_fn_10216650(struct menu_windowps *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t menu_windowps_fn_10216650(struct menu_windowps *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -39,7 +39,7 @@ uint32_t eax;
     self->field_0x32 = (uint8_t)(1u);
 ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = Allocator_Generic(0x1d0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Allocator_Generic(0x1d0u, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -122,7 +122,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     self->field_0x28 = (uint32_t)(0u);
 ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, t14), 0x64u, 0xffffffffu, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, t14), 0x64u, 0xffffffffu, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     self->field_0x2e = (uint16_t)(0xffffu);
 ;
@@ -140,11 +140,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_eax = 0xffffu;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t16 = (TargetMenu_SetText_wrapper(XI_CAST(unsigned char *, ecx), 0x19u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t16 = (TargetMenu_SetText_wrapper(XI_CAST(unsigned char *, ecx), 0x19u, edx, (pnx_sp0_src - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t17 = (*out_edx);
         eax = t16;
         edx = t17;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

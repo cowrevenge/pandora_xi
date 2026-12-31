@@ -20,12 +20,12 @@ void FDtDataSetSubB_do_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    FDtFileParser_ctor(XI_CAST(unsigned char *, param_1), (*out_eax), 0u, (*out_edx), in_esi, (pnx_esp - 0xcu), out_edx);
+    FDtFileParser_ctor(XI_CAST(unsigned char *, param_1), (*out_eax), 0u, (*out_edx), in_esi, (pnx_sp0_src - 0x14u), out_edx);
       (XiFileManager_ctor(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x8e8)), 1u, 0u), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10332f70u));
-      XiFileManager_fileSystemInit(0u, XI_CAST(unsigned char *, 0u), (uint32_t)((int)param_1 + 0x8e8), 0u, 256u, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      XiFileManager_fileSystemInit(0u, XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x8e8)), 0u, 256u, 256u, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       xi_st32(XI_PTR(unsigned char *, param_1) + (2424), (uint32_t)(0x16b5));
-      uVar1 = FileMng_ResolveOrExit(0u, XI_CAST(unsigned char *, 0u), (param_1 + 2280u), 5813u, (*out_edx), in_esi, (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+      uVar1 = FileMng_ResolveOrExit(0u, XI_CAST(unsigned char *, (param_1 + 2280u)), 5813u, param_3, (*out_edx), in_esi, (pnx_sp0_src - 0x10u), &pnx_callee_ecx, out_edx, &pnx_callee_esi);
       xi_st32(XI_PTR(unsigned char *, param_1) + (2428), (uint32_t)(uVar1));
       xi_st32(XI_PTR(unsigned char *, param_1) + (2432), (uint32_t)(0));
       *out_eax = (uint32_t)(param_1); return;

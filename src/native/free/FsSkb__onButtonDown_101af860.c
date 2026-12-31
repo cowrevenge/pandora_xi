@@ -12,7 +12,7 @@ void FsSkb__onButtonDown(uint32_t pnx_entry, unsigned char *self, uint32_t in_es
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -319,7 +319,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 L_101af9a9: ;
 E_101af9a9:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     return;
 L_101af9b2: ;
@@ -424,7 +424,7 @@ E_101afa51:
     *out_esi = (uint32_t)(uintptr_t)(self);
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t32 = (uint32_t)(uintptr_t)(FsSkb__GetCode(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(int16_t)ecx, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), t31, in_esi, (pnx_esp - 0x10u), (uint32_t)(int16_t)ecx, t31, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t32 = (uint32_t)(uintptr_t)(FsSkb__GetCode(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), in_esi, in_esi, (pnx_esp - 0x10u), (uint32_t)(int16_t)ecx, t31, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     if (t32 == 1u) goto L_101afa93;
     eax = t32 - 1u;
 E_101afa69:

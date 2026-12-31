@@ -34,7 +34,7 @@ void KaHelpMes_ClearHelpMes(uint32_t param_1, uint32_t param_2, uint32_t in_cf, 
       } while (cVar2 != '\0');
       if (0 < (int)(~uVar3 - 1)) {
         xi_st8(XI_PTR(unsigned char *, pcVar1) + (0), (uint8_t)('\0'));
-        (KaHelpMes_SetDispBuffer(0u, XI_CAST(unsigned char *, 0u), (*out_edx), in_cf, in_df, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+        (KaHelpMes_SetDispBuffer(0u, (*out_edx), (*out_edx), in_cf, in_df, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
       }
       return;
 /* COW_LIFTED END */

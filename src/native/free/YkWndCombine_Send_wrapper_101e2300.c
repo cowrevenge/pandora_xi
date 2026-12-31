@@ -14,7 +14,7 @@
 extern uintptr_t YkWndCombine_Send(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define YkWndCombine_Send(sp, ...) (YkWndCombine_Send)(__VA_ARGS__)
 #endif
-void YkWndCombine_Send_wrapper(struct o_10017c20_13 **param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YkWndCombine_Send_wrapper(struct o_10017c20_3 **param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -27,7 +27,7 @@ void YkWndCombine_Send_wrapper(struct o_10017c20_13 **param_1, uintptr_t *out_ea
         *out_eax = 1;
         return;
     }
-    ((uint32_t)YkWndCombine_Send(-12, (uintptr_t)(*param_1), (uintptr_t)c_101e0940, 0u, 0u, 0u, (*out_edx), 0u, (uintptr_t)(*param_1), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(*param_1), (uintptr_t)(*param_1)));
+    ((uint32_t)YkWndCombine_Send(-12, (uintptr_t)(*param_1), (uint32_t)(*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (uintptr_t)(*param_1), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(*param_1), (uintptr_t)(*param_1)));
     *out_eax = 0;
     return;
 }
@@ -35,4 +35,4 @@ void YkWndCombine_Send_wrapper(struct o_10017c20_13 **param_1, uintptr_t *out_ea
 #undef YkWndCombine_Send
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndCombine_Send_wrapper(a0, a1, a2, a3, a4) (XI_SP(a1) YkWndCombine_Send_wrapper((struct o_10017c20_13 **)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define YkWndCombine_Send_wrapper(a0, a1, a2, a3, a4) (XI_SP(a1) YkWndCombine_Send_wrapper((struct o_10017c20_3 **)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

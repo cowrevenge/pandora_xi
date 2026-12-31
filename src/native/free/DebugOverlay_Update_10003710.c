@@ -53,8 +53,7 @@ void DebugOverlay_Update(struct o_10003710_0 *self, uint32_t in_df, uint32_t in_
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_1006bba0_0 *)(uintptr_t)(xi_my + (-8)))
 #else
     uintptr_t l_30;
     uint32_t l_2c;
@@ -66,8 +65,7 @@ void DebugOverlay_Update(struct o_10003710_0 *self, uint32_t in_df, uint32_t in_
     uint32_t l_14;
     uint32_t l_10;
     uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    struct o_1006bba0_0 l_8;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -82,9 +80,9 @@ void DebugOverlay_Update(struct o_10003710_0 *self, uint32_t in_df, uint32_t in_
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
-    struct o_10003710_v53 *t12;
+    struct o_10001e70_v183 *t12;
     uint32_t t13;
-    struct o_10003710_v53 *t14;
+    struct o_10001e70_v183 *t14;
     uint32_t t15;
     uint32_t t16;
     uint32_t t17;
@@ -96,7 +94,7 @@ void DebugOverlay_Update(struct o_10003710_0 *self, uint32_t in_df, uint32_t in_
     struct x_KzFQuat *t6;
     uint32_t t7;
     uint32_t t8;
-    struct o_10003710_v53 *t9;
+    struct o_10001e70_v183 *t9;
     l_c = in_ebx;
     if (self->f_4 == 0u)
     {
@@ -121,9 +119,9 @@ void DebugOverlay_Update(struct o_10003710_0 *self, uint32_t in_df, uint32_t in_
     eax = eax - 1u;
     *out_ebx = (uintptr_t)self;
     *out_eax = eax;
-    t1 = (InputDevices_DrawActorAxes(48, 0x0u, (uintptr_t)self, in_ebp, in_ebx, edi, esi, in_ebp, in_ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    t1 = (InputDevices_DrawActorAxes(-16, 0x0u, (uintptr_t)self, in_ebp, in_ebx, edi, esi, in_ebp, in_ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
     t2 = (uint32_t)(*out_edx);
-    *out_eax = (uint32_t)((uint32_t)(Debug_DrawTextTable(48, 0x0u, (uintptr_t)self, in_ebp, in_ebx, edi, esi, in_ebp, in_ebx, edi, esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u));
+    *out_eax = (uint32_t)((uint32_t)(Debug_DrawTextTable(-16, 0x0u, (uintptr_t)self, in_ebp, in_ebx, edi, esi, in_ebp, in_ebx, edi, esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u));
     *out_ebx = in_ebx;
     return;
 L_10003741:;
@@ -135,18 +133,18 @@ L_10003741:;
     t4 = (uint32_t)(*out_ecx);
     t5 = (uint32_t)(*out_edx);
     l_1c = 0x9000u;
-    self->f_c = (struct o_n8333 *)t3;
-    t6 = ((struct x_KzFQuat *)(XI_AT(-28) Allocator_Generic(XI_ROOM(0x9000u), out_eax, out_ecx, out_edx)));
+    self->f_c = (struct o_100037d0_v4 *)t3;
+    t6 = ((struct x_KzFQuat *)(XI_AT(-32) Allocator_Generic(XI_ROOM(0x9000u), out_eax, out_ecx, out_edx)));
     t7 = (uint32_t)(*out_ecx);
     t8 = (uint32_t)(*out_edx);
     l_20 = 0x240000u;
-    self->f_10 = (struct o_n8334 *)t6;
-    t9 = ((struct o_10003710_v53 *)(XI_AT(-32) Allocator_Generic(XI_ROOM(0x240000u), out_eax, out_ecx, out_edx)));
+    self->f_10 = (struct o_100037d0_v14 *)t6;
+    t9 = ((struct o_10001e70_v183 *)(XI_AT(-36) Allocator_Generic(XI_ROOM(0x240000u), out_eax, out_ecx, out_edx)));
     t10 = (uint32_t)(*out_ecx);
     t11 = (uint32_t)(*out_edx);
     l_24 = 0x2400u;
     self->f_14 = t9;
-    t12 = ((struct o_10003710_v53 *)(XI_AT(-36) Allocator_Generic(XI_ROOM(0x2400u), out_eax, out_ecx, out_edx)));
+    t12 = ((struct o_10001e70_v183 *)(XI_AT(-40) Allocator_Generic(XI_ROOM(0x2400u), out_eax, out_ecx, out_edx)));
     t13 = (uint32_t)(*out_edx);
     t14 = self->f_14;
     self->f_18 = (uint32_t *)t12;
@@ -169,10 +167,10 @@ L_1000378b:;
     l_28 = 0u;
     l_2c = 0u;
     l_30 = (uintptr_t)(&l_8);
-    l_8 = (uint32_t)esi;
-    l_4 = 0xffffffffu;
+    l_8.f_0 = (uint32_t)esi;
+    *((uint32_t *)&l_8.p_4) = 0xffffffffu;
     *out_edx = edx;
-    *out_eax = (uint32_t)((uint32_t)(debug_report_error(-112, (uintptr_t)self, (uintptr_t)(&l_8), 0u, 0u, 0u, 0x1034f6bcu, 0x80808080u, 0u, out_ecx, out_edx), 0u));
+    *out_eax = (uint32_t)((uint32_t)(debug_report_error(-112, (uintptr_t)self, (uintptr_t)(&g_1034f6bc), 0x80808080u, (uintptr_t)(&l_8), 0u, 0u, 0u, 0u, out_ecx, out_edx), 0u));
     t15 = (uint32_t)(*out_edx);
     if (((int32_t)(((uint32_t)esi) + 1u)) < 2304)
     {
@@ -206,7 +204,6 @@ L_100037c3:;
 #undef l_28
 #undef l_2c
 #undef l_30
-#undef l_4
 #undef l_8
 #undef l_c
 

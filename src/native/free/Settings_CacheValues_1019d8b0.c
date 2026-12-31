@@ -21,7 +21,7 @@ void Settings_CacheValues(struct o_1019d8b0_0 *param_1, uintptr_t in_eax, uintpt
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t uVar1;
-    uVar1 = menu_conf3win_fn_101addc0(-12, 0x646e6977, 0x19b, (uintptr_t)param_1, (*out_edx), &pnx_callee_eax, out_edx, 0x646e6977, 0x19b);
+    uVar1 = menu_conf3win_fn_101addc0(-16, 0x646e6977, 0x19b, (uintptr_t)param_1, (*out_edx), &pnx_callee_eax, out_edx, 0x646e6977, 0x19b);
     param_1->f_48 = uVar1;
     param_1->f_24 = (uint8_t)0;
     uVar1 = (config_get_value(168u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
@@ -35,7 +35,7 @@ void Settings_CacheValues(struct o_1019d8b0_0 *param_1, uintptr_t in_eax, uintpt
     param_1->f_38 = uVar1;
     uVar1 = (config_get_value(175u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
     param_1->f_3c = uVar1;
-    param_1->a_0[8].f_0 = 0;
+    param_1->f_20 = 0;
     param_1->f_40 = param_1->f_28;
     return;
 }

@@ -70,7 +70,7 @@ uint32_t eax;
     xi_st16(pnx_sp0 + (-138), (uint16_t)((uint16_t)t4));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-156));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xb0u);
-    t5 = send_0x102_extended_job(XI_CAST(unsigned char *, (*out_ecx)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), in_df, 0u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    t5 = send_0x102_extended_job(XI_CAST(unsigned char *, (*out_ecx)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), in_df, 0u, (pnx_sp0_src - 0xb0u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     return t5;
 L_100fd1c0: ;
     if ((uint8_t)ecx != 0u) goto L_100fd1fc;

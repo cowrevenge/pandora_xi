@@ -45,7 +45,7 @@ L_101a8488: ;
     *out_ebx = arg1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x64u);
-    t1 = (uint32_t)(uintptr_t)(TextInputFiles_do_DatEntryCtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 0u, 0u, in_edi, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(TextInputFiles_do_DatEntryCtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 0u, 0u, in_edi, 0u, (pnx_sp0_src - 0x64u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {

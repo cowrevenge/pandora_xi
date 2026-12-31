@@ -69,7 +69,7 @@ extern void SqPlanarShadow_do_sqsdShaderNewByType_shared_step(uintptr_t, uintptr
 extern void sqgxShadowStencilEnable(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define sqgxShadowStencilEnable(sp, ...) (sqgxShadowStencilEnable)(__VA_ARGS__)
 #endif
-void Sqgx_do_sqgxColor(uint32_t pnx_entry, void *self, uint32_t in_edx, uint32_t in_esi, struct o_102997c0_v49 **machine_esi, struct o_102a2aa0_6 *arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t Sqgx_do_sqgxColor(uint32_t pnx_entry, void *self, uint32_t in_edx, uint32_t in_esi, struct o_1001ab60_v14 **machine_esi, struct o_102a2aa0_6 *arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -85,7 +85,7 @@ void Sqgx_do_sqgxColor(uint32_t pnx_entry, void *self, uint32_t in_edx, uint32_t
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n9194 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_n17271 *)(uintptr_t)(xi_my + (-16)))
 #else
     uint32_t l_40;
     uint32_t l_3c;
@@ -99,7 +99,7 @@ void Sqgx_do_sqgxColor(uint32_t pnx_entry, void *self, uint32_t in_edx, uint32_t
     uint32_t l_1c;
     uintptr_t l_18;
     uint32_t l_14;
-    struct o_n9194 l_10;
+    struct o_n17271 l_10;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -115,7 +115,7 @@ void Sqgx_do_sqgxColor(uint32_t pnx_entry, void *self, uint32_t in_edx, uint32_t
     uintptr_t t16;
     uintptr_t t17;
     uintptr_t t18;
-    struct o_102997c0_v49 *t19;
+    struct o_1001ab60_v14 *t19;
     uintptr_t t2;
     uint32_t t20;
     uintptr_t t21;
@@ -279,12 +279,12 @@ E_102a2aee:;
     ecx = t18;
 E_102a2af7:;
     l_30 = 4u;
-    l_34 = (uintptr_t)(*((struct o_102997c0_v49 **)esi));
+    l_34 = (uintptr_t)(*((struct o_1001ab60_v14 **)esi));
     *out_eax = eax;
     *out_ecx = ecx;
-    *out_edx = (uintptr_t)(*((struct o_102997c0_v49 **)esi));
-    t19 = *((struct o_102997c0_v49 **)esi);
-    t20 = (sqDrawableDraw((struct o_1018a2f0_0 *)t19, eax, ecx, out_eax, out_ecx), (uint32_t)(*out_eax));
+    *out_edx = (uintptr_t)(*((struct o_1001ab60_v14 **)esi));
+    t19 = *((struct o_1001ab60_v14 **)esi);
+    t20 = (sqDrawableDraw((struct o_100441a0_v4 *)t19, eax, ecx, out_eax, out_ecx), (uint32_t)(*out_eax));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     eax = t20;
@@ -331,7 +331,7 @@ E_102a2b14:;
 E_102a2b1b:;
     *out_esi = l_14;
     *out_edx = edx;
-    return;
+    return (uint32_t)eax;
 }
 
 #undef sqgxBlendMultAlpha
@@ -357,4 +357,4 @@ E_102a2b1b:;
 #undef l_40
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Sqgx_do_sqgxColor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) Sqgx_do_sqgxColor(((a0) == 0x102a2aceu ? 1u : (a0) == 0x102a2ad5u ? 2u : (a0) == 0x102a2adcu ? 3u : (a0) == 0x102a2ae1u ? 4u : (a0) == 0x102a2aeeu ? 5u : (a0) == 0x102a2af7u ? 6u : (a0) == 0x102a2b01u ? 7u : (a0) == 0x102a2b06u ? 8u : (a0) == 0x102a2b0du ? 9u : (a0) == 0x102a2b14u ? 10u : (a0) == 0x102a2b1bu ? 11u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (struct o_102997c0_v49 **)(uintptr_t)(a4), (struct o_102a2aa0_6 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define Sqgx_do_sqgxColor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) Sqgx_do_sqgxColor(((a0) == 0x102a2aceu ? 1u : (a0) == 0x102a2ad5u ? 2u : (a0) == 0x102a2adcu ? 3u : (a0) == 0x102a2ae1u ? 4u : (a0) == 0x102a2aeeu ? 5u : (a0) == 0x102a2af7u ? 6u : (a0) == 0x102a2b01u ? 7u : (a0) == 0x102a2b06u ? 8u : (a0) == 0x102a2b0du ? 9u : (a0) == 0x102a2b14u ? 10u : (a0) == 0x102a2b1bu ? 11u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (struct o_1001ab60_v14 **)(uintptr_t)(a4), (struct o_102a2aa0_6 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

@@ -9,7 +9,7 @@ void FFWCaInitQueryExInfo(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (FFWCaInitQueryInfo(param_1), 0u);
+    FFWCaInitQueryInfo(param_1);
       xi_st16(XI_PTR(unsigned char *, param_1) + (104), (uint16_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (108), (uint32_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (908), (uint16_t)(0));

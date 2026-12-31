@@ -123,7 +123,7 @@ E_100e2d57:
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t2 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-17))), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-17)), 0u, 1u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-17))), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-17)), 0u, eax, (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_ecx);
     if ((uint8_t)t2 == 0u)
     {
@@ -144,7 +144,7 @@ E_100e2d7b:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-17));
     pnx_esp = pnx_sp0_src - 0x20u;
-    t5 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-17)), 0u, 2u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, ecx), 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-17)), 0u, eax, (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     if ((uint8_t)t5 == 0u)
     {
@@ -165,7 +165,7 @@ E_100e2d9f:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-17));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t8 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-17)), 0u, 3u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), 3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-17)), 0u, eax, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     if ((uint8_t)t8 == 0u)
     {
@@ -198,7 +198,7 @@ E_100e2dd0:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(esi));
     pnx_esp = pnx_sp0_src - 0x20u;
-    (FFWCaBuildQueryExInfo2(esi, eax, ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, 0u, 0x100e3070u, 0x100e3130u, edi, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (FFWCaBuildQueryExInfo2((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, 0u, 0x100e3070u, 0x100e3130u, esi, eax, ebx, edi, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(pnx_sp0 + (-68), (uint32_t)(arg6));
     xi_st32(pnx_sp0 + (-72), (uint32_t)(arg5));
     xi_st32(pnx_sp0 + (-76), (uint32_t)(arg4));
@@ -215,7 +215,7 @@ E_100e2dd0:
     *out_ecx = arg4;
     *out_edx = arg3;
     pnx_esp = pnx_sp0_src - 0x40u;
-    t11 = gcCacheSubmitQueryByAuctionItem2_do_xiGetTime(0u, edi, esi, 0u, 0u, 0u, 0u, 0u, arg2, arg3, arg4, arg5, arg6, in_df, in_ebp, ebx, edi, esi, in_ebp, edi, esi, (pnx_esp - 0x34u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t11 = gcCacheSubmitQueryByAuctionItem2_do_xiGetTime(0u, 0u, 0u, 0u, 0u, arg2, arg3, arg4, arg5, arg6, edi, esi, 0u, in_df, in_ebp, ebx, edi, esi, in_ebp, edi, esi, (pnx_esp - 0x34u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     t14 = xi_ld32(pnx_sp0 + (-32));

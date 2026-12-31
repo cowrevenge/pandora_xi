@@ -5,7 +5,7 @@
 #include "XiActor_Hide_100859d0.h"
 #include "YkMyroom_YkMyroom_IsRent_101d5fe0.h"
 
-void CXiGeomActor_fn_100ab450(uint32_t pnx_entry, struct CXiGeomActor *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CXiGeomActor_fn_100ab450(uint32_t pnx_entry, struct CXiGeomActor *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -79,7 +79,7 @@ E_100ab481:
     pnx_esp = pnx_sp0_src - 0x0u;
     *out_esi = in_esi;
     *out_edx = edx;
-    OnMove_13XiDancerActorFv_native(0u, XI_PTRP(unsigned char *, self), in_df, in_ebp, in_ebx, in_edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
+    OnMove_13XiDancerActorFv_native(0u, XI_PTRP(unsigned char *, self), in_df, in_ebp, in_ebx, in_edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return (*out_eax);
 L_100ab490: ;
 E_100ab490:
     *out_eax = eax;
@@ -99,5 +99,5 @@ E_100ab4a7:
     pnx_esp = pnx_sp0_src - 0x0u;
     *out_esi = in_esi;
     *out_edx = edx;
-    OnMove_13XiDancerActorFv_native(0u, XI_PTRP(unsigned char *, self), in_df, in_ebp, in_ebx, in_edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
+    OnMove_13XiDancerActorFv_native(0u, XI_PTRP(unsigned char *, self), in_df, in_ebp, in_ebx, in_edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return (*out_eax);
 }

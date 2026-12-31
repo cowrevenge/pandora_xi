@@ -13,7 +13,7 @@ void XiActor_CXiActor_Construct(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032d69cu));
-      (XiAtelBuff_Reset(XI_CAST(unsigned char *, param_1), 0, 0u, 0u, (pnx_esp - 0x8u), out_eax, out_edx), (*out_eax));
+      XiAtelBuff_Reset(XI_CAST(unsigned char *, param_1), 0, 0u, 0u, (pnx_sp0_src - 0xcu), out_eax, out_edx);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

@@ -11,7 +11,7 @@ void CIwPatchSub4_menu_lobbywin_step_GetHeadPosition(uint32_t pnx_entry, unsigne
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
@@ -129,7 +129,7 @@ E_1011fc4b:
             xi_st32(pnx_sp0 + (-48), (uint32_t)(arg1));
             *out_ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u);
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-            (menu_draw_quad(0u, XI_CAST(unsigned char *, eax), arg1, arg2, 0x3f800000u, 0x3f800000u, arg3, arg4, esi, in_fswx, ebp, in_ebx, edi, esi, (pnx_esp - 0x1cu), arg1, arg2, 0x3f800000u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            menu_draw_quad(0u, XI_CAST(unsigned char *, eax), arg3, arg4, 0x3f800000u, 0x3f800000u, edi, arg2, esi, in_fswx, ebp, in_ebx, edi, esi, (pnx_esp - 0x1cu), arg1, arg2, 0x3f800000u, 0x3f800000u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t8 = (*out_edx);
             edx = t8;
         }

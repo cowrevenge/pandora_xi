@@ -10,10 +10,10 @@ void MenuPanels_DrawLabelledRow(uintptr_t param_1, uintptr_t param_2, uintptr_t 
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = param_3;
-    ((XI_AT(-20) draw_string(in_edi, in_esi, (*out_eax), 2155905152u, 0u, 0u, in_edi, in_esi, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
-    ((XI_AT(-20) CTkTarget_fn_101cb090((uint32_t)param_1 + 0x1a, (uint32_t)param_2 + 7, param_5, param_6, param_3, &pnx_callee_ecx, out_edx)), 0u);
-    ((XI_AT(-20) draw_string((uint32_t)param_1 + 0x14, param_2, (uintptr_t)(&g_10385f14), param_4, 0u, 0u, in_edi, in_esi, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
-    ((XI_AT(-36) YkCommon_DrawSmoothedExItem1B((uint32_t)param_1 + 0x24, (uint32_t)param_2 + 0x11, param_7, param_8, 0x3f333333, 0x3f800000, 0x3f800000, 0x3f800000)), 0u);
+    ((XI_AT(-28) draw_string(in_edi, in_esi, (*out_eax), 2155905152u, 0u, 0u, in_edi, in_esi, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    ((XI_AT(-44) CTkTarget_fn_101cb090((uint32_t)param_1 + 0x1a, (uint32_t)param_2 + 7, param_5, param_6, param_3, &pnx_callee_ecx, out_edx)), 0u);
+    ((XI_AT(-60) draw_string((uint32_t)param_1 + 0x14, param_2, (uintptr_t)(&g_10385f14), param_4, 0u, 0u, in_edi, in_esi, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    ((XI_AT(-92) YkCommon_DrawSmoothedExItem1B((uint32_t)param_1 + 0x24, (uint32_t)param_2 + 0x11, param_7, param_8, 0x3f333333, 0x3f800000, 0x3f800000, 0x3f800000)), 0u);
     return;
 }
 

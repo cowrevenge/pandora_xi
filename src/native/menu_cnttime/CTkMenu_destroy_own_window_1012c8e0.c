@@ -13,7 +13,7 @@ void CTkMenu_destroy_own_window(uint32_t *param_1, uint32_t in_eax, uint32_t pnx
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, in_eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, in_eax, (*out_edx), (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_edx);
       *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0);
 ;
       return;

@@ -16,7 +16,7 @@
 extern void CDispParams_dtor(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CDispParams_dtor(sp, ...) (CDispParams_dtor)(__VA_ARGS__)
 #endif
-void CDeferredCommand_dtor(uint32_t pnx_entry, struct o_10268e10_1 *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *in_fs_base, struct o_10268e10_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void CDeferredCommand_dtor(uint32_t pnx_entry, struct o_10268e10_1 *self, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *in_fs_base, struct o_10268e10_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -24,47 +24,47 @@ void CDeferredCommand_dtor(uint32_t pnx_entry, struct o_10268e10_1 *self, uint32
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_101a1790_v4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_1008a350_v69 *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_14;
     uintptr_t l_10;
     uintptr_t l_c;
     uintptr_t l_8;
-    struct o_101a1790_v4 l_4;
+    struct o_1008a350_v69 l_4;
 #endif
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax = *out_eax;
+    uint32_t eax = (uint32_t)(*out_eax);
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
-    uintptr_t t2;
-    uintptr_t t3;
-    uintptr_t t4;
-    uintptr_t t5;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
     uintptr_t t6;
     switch (pnx_entry)
     {
         case 1:
-            eax = *out_eax;
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uintptr_t)(*out_edx);
+            edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_esi = l_14;
             *out_esi = l_14;
             goto E_10268e56;
         case 2:
-            eax = *out_eax;
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uintptr_t)(*out_edx);
+            edx = (uint32_t)(*out_edx);
             in_esi = l_14;
             *out_esi = l_14;
             goto E_10268e5b;
         case 3:
-            eax = *out_eax;
+            eax = (uint32_t)(*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uintptr_t)(*out_edx);
+            edx = (uint32_t)(*out_edx);
             in_esi = l_14;
             *out_esi = l_14;
             goto E_10268e5d;
@@ -82,11 +82,11 @@ E_10268e10:;
     l_10 = (uintptr_t)self;
     l_4.f_0_4 = 1u;
     *out_eax = t1;
-    t2 = (CUnknown_release_inner((uintptr_t)(&self->f_48), eax, out_ecx, out_edx), 0u);
-    t3 = (uintptr_t)(*out_edx);
+    t2 = (uint32_t)((uint32_t)(CUnknown_release_inner((uintptr_t)(&self->f_48), eax, out_ecx, out_edx), 0u));
+    t3 = (uint32_t)(*out_edx);
     l_4.f_0_1 = (uint8_t)0u;
-    t4 = (CDispParams_dtor(-24, 0x0u, (uintptr_t)(&self->p_34), in_ebx, in_edi, t3, in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uintptr_t)(*out_eax));
-    t5 = (uintptr_t)(*out_edx);
+    t4 = (CDispParams_dtor(-24, 0x0u, (uintptr_t)(&self->p_34), in_ebx, in_edi, t3, in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    t5 = (uint32_t)(*out_edx);
     l_4.f_0_4 = 0xffffffffu;
     if (self == 0)
     {
@@ -100,7 +100,7 @@ E_10268e10:;
         eax = t4;
         edx = t5;
     E_10268e56:;
-        ecx = (uintptr_t)(&self->p_4);
+        ecx = (uintptr_t)(&self->f_4);
     }
 E_10268e5d:;
     ((XI_AT(-24) CBaseObject_dtor(((void *)ecx), edx, out_ecx, out_edx)), 0u);
@@ -118,4 +118,4 @@ E_10268e5d:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CDeferredCommand_dtor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) CDeferredCommand_dtor(((a0) == 0x10268e56u ? 1u : (a0) == 0x10268e5bu ? 2u : (a0) == 0x10268e5du ? 3u : 0u), (struct o_10268e10_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (struct o_10268e10_1 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define CDeferredCommand_dtor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) CDeferredCommand_dtor(((a0) == 0x10268e56u ? 1u : (a0) == 0x10268e5bu ? 2u : (a0) == 0x10268e5du ? 3u : 0u), (struct o_10268e10_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (struct o_10268e10_1 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

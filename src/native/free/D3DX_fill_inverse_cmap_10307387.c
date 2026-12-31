@@ -85,7 +85,7 @@ E_103073d9:
     xi_st32(pnx_sp0 + (-448), (uint32_t)(t11));
     pnx_esp = pnx_sp0_src - 0x1a4u;
 
-    (D3DX_find_best_colors(t11, ebx, t10, t9, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-396)), (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), 0u, 0u, ebx, edi, esi, (pnx_esp - 0x20u)), 0u);
+    (D3DX_find_best_colors(t9, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-396)), (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), t11, ebx, t10, 0u, 0u, ebx, edi, esi, (pnx_esp - 0x20u)), 0u);
 E_103073f5:
     t12 = arg_0xc;
     arg_0xc = (uint32_t)(t12 << 2u);

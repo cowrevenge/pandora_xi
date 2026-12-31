@@ -15,7 +15,7 @@ void YmSoundElem_GetPrev(struct o_100369a0_0 *self)
     struct o_100369a0_v1 *eax;
     struct o_100369a0_v1 *t1;
     uintptr_t t2;
-    struct o_100369a0_t3 *t3;
+    struct o_10036230_v17 *t3;
     YmSoundElem_find_previous_in_list((uintptr_t)self, &pnx_callee_eax);
     t1 = ((struct o_100369a0_v1 *)pnx_callee_eax);
     if (t1 == 0)
@@ -24,7 +24,7 @@ void YmSoundElem_GetPrev(struct o_100369a0_0 *self)
     }
     eax = t1;
     t2 = (uintptr_t)self->f_194;
-    eax->a_0[101].f_0 = t2;
+    eax->a_0[101] = t2;
     return;
 L_100369ba:;
     t3 = self->f_194;

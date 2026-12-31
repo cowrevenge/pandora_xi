@@ -4,7 +4,7 @@
 #include "fn_103175f0_103175f0.h"
 #include "free_amsg_exit_1031680c_1031680c.h"
 
-void free_initstdio_103170f1(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t free_initstdio_103170f1(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -31,7 +31,7 @@ L_1031710b: ;
 ;
 L_10317110: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(fn_103175f0(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 4u, in_ebx, in_edi, in_edx, in_esi, in_fs_base, in_edi, in_esi, (pnx_esp - 0xcu), 4u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t1 = (uint32_t)(uintptr_t)(fn_103175f0(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 4u, in_ebx, in_edi, in_edx, in_esi, in_fs_base, in_edi, in_esi, (pnx_sp0_src - 0x10u), 4u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t2 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x109f8414u) = (uint32_t)(t1);
 ;
@@ -83,7 +83,7 @@ L_1031718b: ;
     }
     edx = edx + 0x20u;
     *out_edx = edx;
-    return;
+    return eax;
 L_10317105: ;
     if ((int32_t)eax >= 20) goto L_10317110;
     eax = 0x14u;

@@ -27,7 +27,7 @@ extern void script_eval_logical_expression_shared_step_a(uintptr_t, uintptr_t, u
 extern uintptr_t fn_10313922(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define fn_10313922(sp, ...) (fn_10313922)(__VA_ARGS__)
 #endif
-uint32_t script_do_script_define_get_int(void *self, uintptr_t arg1, struct o_100668f0_2 *arg2, struct o_100668f0_3 *arg3, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t script_do_script_define_get_int(void *self, uintptr_t arg1, struct o_100668f0_2 *arg2, struct o_100667a0_2 *arg3, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -37,7 +37,7 @@ uint32_t script_do_script_define_get_int(void *self, uintptr_t arg1, struct o_10
 #define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_10 (*(struct x_YkWndMyroomBankCtrlMove *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct x_YkBitmap *)(uintptr_t)(xi_my + (-16)))
 #else
     uintptr_t l_2c;
     uintptr_t l_28;
@@ -45,7 +45,7 @@ uint32_t script_do_script_define_get_int(void *self, uintptr_t arg1, struct o_10
     uint32_t l_20;
     uint32_t l_1c;
     uint32_t l_18;
-    struct x_YkWndMyroomBankCtrlMove l_10;
+    struct x_YkBitmap l_10;
 #endif
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -78,7 +78,7 @@ uint32_t script_do_script_define_get_int(void *self, uintptr_t arg1, struct o_10
     l_28 = 1u;
     l_2c = (uintptr_t)(&arg2->p_1);
     *out_edx = in_edx;
-    t1 = (XI_AT(36) script_do_script_define_list_pop(0u, (struct o_10064230_1 *)arg3, (uintptr_t)(&arg2->p_1), 1u, in_ebx, in_edi, edx, in_esi, (struct o_10064230_1 *)in_edi, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = (XI_AT(-48) script_do_script_define_list_pop(0u, (struct o_10064230_1 *)arg3, (uintptr_t)(&arg2->p_1), 1u, in_ebx, in_edi, edx, in_esi, (struct o_10064230_1 *)in_edi, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
@@ -109,18 +109,18 @@ L_10066946:;
     l_2c = (uintptr_t)(&l_10);
     *out_eax = (uintptr_t)(&l_10);
     t7 = (uint32_t)((uint32_t)(script_eval_logical_expression_shared_step_a((uintptr_t)self, (uintptr_t)(&l_10), (uintptr_t)arg2, 0u), 0u));
-    l_20 = ((struct o_100668f0_v43 *)t7)->f_0;
-    t8 = ((struct o_100668f0_v43 *)t7)->f_8;
+    l_20 = ((struct o_100667a0_v101 *)t7)->f_0;
+    t8 = ((struct o_100667a0_v101 *)t7)->f_8;
     l_18 = t8;
-    t9 = ((struct o_100668f0_v43 *)t7)->f_4;
+    t9 = ((struct o_100667a0_v101 *)t7)->f_4;
     l_1c = t9;
-    if (((struct o_100668f0_v43 *)t7)->f_c != 0x13u)
+    if (((struct o_100667a0_v101 *)t7)->f_c != 0x13u)
     {
         eax = t7;
         goto L_100669c0;
     }
     eax = t7;
-    ecx = ((struct o_100668f0_v43 *)t7)->f_c;
+    ecx = ((struct o_100667a0_v101 *)t7)->f_c;
     edx = t9;
     l_28 = (uintptr_t)arg2;
     *out_ecx = ecx;
@@ -182,4 +182,4 @@ L_100669c0:;
 #undef l_2c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_do_script_define_get_int(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a8) script_do_script_define_get_int((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_100668f0_2 *)(uintptr_t)(a2), (struct o_100668f0_3 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define script_do_script_define_get_int(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a8) script_do_script_define_get_int((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_100668f0_2 *)(uintptr_t)(a2), (struct o_100667a0_2 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

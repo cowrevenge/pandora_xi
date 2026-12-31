@@ -3,13 +3,13 @@
 #include "menu_global_state_virtual_call_routine_10228a90.h"
 #include "operator_delete_10311bf0.h"
 
-void menu_global_state_virtual_call_routine(uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t menu_global_state_virtual_call_routine(uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_10228a90_v5 *t1;
+    uint32_t *t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t *t4;
@@ -26,10 +26,10 @@ void menu_global_state_virtual_call_routine(uint32_t in_eax, uint32_t in_edx, ui
     else
     {
         ecx = (uintptr_t)g_106671c0;
-        *out_eax = (uintptr_t)(*((struct o_10228a90_v5 **)ecx));
+        *out_eax = (uintptr_t)(*((uint32_t **)ecx));
         *out_edx = in_edx;
-        t1 = *((struct o_10228a90_v5 **)ecx);
-        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10228a90_v5 **)ecx), (uintptr_t)1u);
+        t1 = *((uint32_t **)ecx);
+        t2 = XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
         t3 = (uint32_t)(*out_edx);
         g_106671c0 = 0;
         eax = t2;
@@ -75,8 +75,8 @@ void menu_global_state_virtual_call_routine(uint32_t in_eax, uint32_t in_edx, ui
         edx = t9;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_global_state_virtual_call_routine(a0, a1, a2, a3, a4, a5) (XI_SP(a2) menu_global_state_virtual_call_routine((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define menu_global_state_virtual_call_routine(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) menu_global_state_virtual_call_routine((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

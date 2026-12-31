@@ -42,7 +42,7 @@ void MoTask_KillAllGlobalSlots(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ed
     uint32_t t14;
     uintptr_t t15;
     uintptr_t t16;
-    uint32_t t17;
+    uintptr_t t17;
     uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
@@ -64,10 +64,10 @@ void MoTask_KillAllGlobalSlots(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ed
     else
     {
         ecx = (uintptr_t)g_1046392c;
-        *out_eax = (uintptr_t)((struct o_10035f00_v2 *)ecx)->f_0;
+        *out_eax = (uintptr_t)((struct o_10035a00_v10 *)ecx)->f_0;
         *out_edx = in_edx;
-        t1 = ((struct o_10035f00_v2 *)ecx)->f_0;
-        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10035f00_v2 *)ecx), (uintptr_t)1u);
+        t1 = ((struct o_10035a00_v10 *)ecx)->f_0;
+        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10035a00_v10 *)ecx), (uintptr_t)1u);
         t3 = (*out_edx);
         g_1046392c = 0;
         eax = t2;
@@ -77,9 +77,9 @@ void MoTask_KillAllGlobalSlots(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ed
     {
         ecx = (uintptr_t)g_10463928;
         *out_eax = eax;
-        *out_edx = ((struct o_10035f00_v10 *)ecx)->a_0[0].f_0;
-        t4 = ((struct o_10035f00_v10 *)ecx)->a_0[0].f_0;
-        t5 = XI_CALL_AT(-4, (uintptr_t)((struct o_10001cc0_1 *)t4)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10035f00_v10 *)ecx), (uintptr_t)1u);
+        *out_edx = ((uintptr_t *)ecx)[0];
+        t4 = ((uintptr_t *)ecx)[0];
+        t5 = XI_CALL_AT(-4, (uintptr_t)((struct o_10001cc0_1 *)t4)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)1u);
         t6 = (*out_edx);
         g_10463928 = 0;
         eax = t5;
@@ -88,10 +88,10 @@ void MoTask_KillAllGlobalSlots(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ed
     if (g_10463930 != 0)
     {
         ecx = (uintptr_t)g_10463930;
-        *out_eax = (uintptr_t)((struct o_10035f00_v2 *)ecx)->f_0;
+        *out_eax = (uintptr_t)((struct o_10035a00_v10 *)ecx)->f_0;
         *out_edx = edx;
-        t7 = ((struct o_10035f00_v2 *)ecx)->f_0;
-        t8 = XI_CALL_AT(-4, (uintptr_t)t7->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10035f00_v2 *)ecx), (uintptr_t)1u);
+        t7 = ((struct o_10035a00_v10 *)ecx)->f_0;
+        t8 = XI_CALL_AT(-4, (uintptr_t)t7->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10035a00_v10 *)ecx), (uintptr_t)1u);
         t9 = (*out_edx);
         g_10463930 = 0;
         eax = t8;
@@ -105,9 +105,9 @@ void MoTask_KillAllGlobalSlots(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ed
     {
         ecx = (uintptr_t)g_10463934;
         *out_eax = eax;
-        *out_edx = ((struct o_10035f00_v10 *)ecx)->a_0[0].f_0;
-        t10 = ((struct o_10035f00_v10 *)ecx)->a_0[0].f_0;
-        t11 = XI_CALL_AT(-4, (uintptr_t)((struct o_10001cc0_1 *)t10)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10035f00_v10 *)ecx), (uintptr_t)1u);
+        *out_edx = ((uintptr_t *)ecx)[0];
+        t10 = ((uintptr_t *)ecx)[0];
+        t11 = XI_CALL_AT(-4, (uintptr_t)((struct o_10001cc0_1 *)t10)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)1u);
         t12 = (*out_ecx);
         t13 = (*out_edx);
         g_10463934 = 0;
@@ -121,14 +121,14 @@ void MoTask_KillAllGlobalSlots(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ed
     t15 = (*out_ecx);
     t16 = (*out_edx);
     *out_ecx = t15;
-    t17 = ((XI_AT(-12) YmSoundElem_SetZoneVolume(arg1, (void *)t16, arg1, out_eax, out_edx)), 0u);
+    t17 = (XI_AT(-16) YmSoundElem_SetZoneVolume(arg1, (void *)t16, arg1, out_eax, out_edx));
     t18 = (*out_ecx);
     t19 = (*out_edx);
     *out_ecx = t18;
-    t20 = (YmSoundElem_SetSystemVolume(-16, arg1, t19, arg1, out_eax, out_edx), 0u);
+    t20 = (YmSoundElem_SetSystemVolume(-20, arg1, t19, arg1, out_eax, out_edx), 0u);
     t21 = (*out_ecx);
     t22 = (*out_edx);
-    ((XI_AT(-20) YmSoundElem_fn_100360c0(arg1, (void *)t22, arg1, out_eax, out_edx)), 0u);
+    ((XI_AT(-24) YmSoundElem_fn_100360c0(arg1, (void *)t22, arg1, out_eax, out_edx)), 0u);
     return;
 }
 

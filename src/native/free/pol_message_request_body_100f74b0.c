@@ -23,7 +23,7 @@ L_100f74c0: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     *out_eax = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
-    t1 = FFPMsg_Ctrl_ScanMessage(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), arg3, arg4, arg5, (pnx_esp - 0x14u), out_eax);
+    t1 = FFPMsg_Ctrl_ScanMessage(XI_CAST(unsigned char *, ecx), arg5, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), arg3, arg4, (pnx_sp0_src - 0x14u), out_eax);
     return t1;
     return 0u;
 }

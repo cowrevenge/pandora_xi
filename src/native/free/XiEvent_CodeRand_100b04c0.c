@@ -12,9 +12,9 @@ void XiEvent_CodeRand(struct o_100b04c0_0 *self, uintptr_t saved_ebp, uintptr_t 
     uintptr_t addr = 0u;
     *out_esi = (uintptr_t)self;
     *out_ecx = (uintptr_t)self;
-    uint32_t r = (uint32_t)(XI_AT(-4) fn_103149e0((void *)(*out_ecx), 0u, &pnx_callee_edx));
+    uintptr_t r = (XI_AT(-8) fn_103149e0((void *)(*out_ecx), 0u, &pnx_callee_edx));
     *out_esi = (uintptr_t)self;
-    ((XI_AT(-12) XiEvent_setwork((uintptr_t)self, 1u, 0u, &pnx_callee_eax, out_ecx, &pnx_callee_edx)), pnx_callee_eax);
+    ((XI_AT(-16) XiEvent_setwork(1u, r, 0u, &pnx_callee_eax, out_ecx, &pnx_callee_edx)), pnx_callee_eax);
     addr = (uintptr_t)(&self->p_256);
     uint16_t old = *((uint16_t *)addr);
     *((uint16_t *)addr) = (uint16_t)((uint16_t)(old + 3u));

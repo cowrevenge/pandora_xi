@@ -385,7 +385,7 @@ E_102e6954:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t51 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t51 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t52 = (*out_edx);
     arg_0x4 = (uint32_t)(t51);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
@@ -402,7 +402,7 @@ E_102e6970:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t53 = (CD3DXCodec_R8G8B8_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t53 = (CD3DXCodec_R8G8B8_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t54 = (*out_edx);
     eax = t53;
     edx = t54;
@@ -456,7 +456,7 @@ E_102e697b:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t47 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t47 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t48 = (*out_edx);
     arg_0x4 = (uint32_t)(t47);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(1u));
@@ -473,7 +473,7 @@ E_102e699a:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t49 = (CD3DXCodec_A8R8G8B8_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t49 = (CD3DXCodec_A8R8G8B8_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t50 = (*out_edx);
     eax = t49;
     edx = t50;
@@ -484,7 +484,7 @@ E_102e69a5:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t43 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t43 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t44 = (*out_edx);
     arg_0x4 = (uint32_t)(t43);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(2u));
@@ -501,7 +501,7 @@ E_102e69c4:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t45 = (CD3DXCodec_X8R8G8B8_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t45 = (CD3DXCodec_X8R8G8B8_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t46 = (*out_edx);
     eax = t45;
     edx = t46;
@@ -512,7 +512,7 @@ E_102e69cf:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t39 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t39 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t40 = (*out_edx);
     arg_0x4 = (uint32_t)(t39);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(3u));
@@ -529,7 +529,7 @@ E_102e69ee:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t41 = (CD3DXCodec_R5G6B5_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t41 = (CD3DXCodec_R5G6B5_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t42 = (*out_edx);
     eax = t41;
     edx = t42;
@@ -540,7 +540,7 @@ E_102e69f9:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t35 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t35 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t36 = (*out_edx);
     arg_0x4 = (uint32_t)(t35);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(4u));
@@ -557,7 +557,7 @@ E_102e6a18:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t37 = (CD3DXCodec_X1R5G5B5_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t37 = (CD3DXCodec_X1R5G5B5_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t38 = (*out_edx);
     eax = t37;
     edx = t38;
@@ -568,7 +568,7 @@ E_102e6a23:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t31 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t31 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t32 = (*out_edx);
     arg_0x4 = (uint32_t)(t31);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(5u));
@@ -585,7 +585,7 @@ E_102e6a42:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t33 = (CD3DXCodec_A1R5G5B5_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t33 = (CD3DXCodec_A1R5G5B5_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t34 = (*out_edx);
     eax = t33;
     edx = t34;
@@ -596,7 +596,7 @@ E_102e6a4d:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t27 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t27 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t28 = (*out_edx);
     arg_0x4 = (uint32_t)(t27);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(6u));
@@ -613,7 +613,7 @@ E_102e6a6c:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t29 = (CD3DXCodec_A4R4G4B4_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t29 = (CD3DXCodec_A4R4G4B4_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t30 = (*out_edx);
     eax = t29;
     edx = t30;
@@ -624,7 +624,7 @@ E_102e6a77:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t23 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t23 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t24 = (*out_edx);
     arg_0x4 = (uint32_t)(t23);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(7u));
@@ -641,7 +641,7 @@ E_102e6a96:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t25 = (CD3DXCodec_R3G3B2_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t25 = (CD3DXCodec_R3G3B2_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t26 = (*out_edx);
     eax = t25;
     edx = t26;
@@ -652,7 +652,7 @@ E_102e6aa1:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t19 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t19 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t20 = (*out_edx);
     arg_0x4 = (uint32_t)(t19);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(8u));
@@ -669,7 +669,7 @@ E_102e6ac0:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t21 = (CD3DXCodec_A8_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t21 = (CD3DXCodec_A8_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t22 = (*out_edx);
     eax = t21;
     edx = t22;
@@ -680,7 +680,7 @@ E_102e6acb:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t15 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t15 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t16 = (*out_edx);
     arg_0x4 = (uint32_t)(t15);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(9u));
@@ -697,7 +697,7 @@ E_102e6aea:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t17 = (CD3DXCodec_A8R3G3B2_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t17 = (CD3DXCodec_A8R3G3B2_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t18 = (*out_edx);
     eax = t17;
     edx = t18;
@@ -708,7 +708,7 @@ E_102e6af5:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t11 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t11 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_edx);
     arg_0x4 = (uint32_t)(t11);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xau));
@@ -725,7 +725,7 @@ E_102e6b14:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t13 = (CD3DXCodec_X4R4G4B4_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t13 = (CD3DXCodec_X4R4G4B4_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t14 = (*out_edx);
     eax = t13;
     edx = t14;
@@ -736,7 +736,7 @@ E_102e6b1f:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t7 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     arg_0x4 = (uint32_t)(t7);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xbu));
@@ -753,7 +753,7 @@ E_102e6b3e:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t9 = (CD3DXCodec_A2B10G10R10_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t9 = (CD3DXCodec_A2B10G10R10_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t10 = (*out_edx);
     eax = t9;
     edx = t10;
@@ -764,7 +764,7 @@ E_102e6b49:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t3 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     arg_0x4 = (uint32_t)(t3);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xcu));
@@ -781,7 +781,7 @@ E_102e6b68:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t5 = (CD3DXCodec_G16R16_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t5 = (CD3DXCodec_G16R16_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
@@ -792,7 +792,7 @@ E_102e6b73:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t55 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t55 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t56 = (*out_edx);
     arg_0x4 = (uint32_t)(t55);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xdu));
@@ -809,7 +809,7 @@ E_102e6b92:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t57 = (CD3DXCodec_A8P8_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t57 = (CD3DXCodec_A8P8_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t58 = (*out_edx);
     eax = t57;
     edx = t58;
@@ -871,7 +871,7 @@ E_102e6bd4:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t59 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t59 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t60 = (*out_edx);
     arg_0x4 = (uint32_t)(t59);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x13u));
@@ -888,7 +888,7 @@ E_102e6bf3:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t61 = (CD3DXCodec_L6V5U5_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t61 = (CD3DXCodec_L6V5U5_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t62 = (*out_edx);
     eax = t61;
     edx = t62;
@@ -899,7 +899,7 @@ E_102e6bfe:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t63 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t63 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t64 = (*out_edx);
     arg_0x4 = (uint32_t)(t63);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x12u));
@@ -916,7 +916,7 @@ E_102e6c1d:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t65 = (CD3DXCodec_V8U8_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t65 = (CD3DXCodec_V8U8_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t66 = (*out_edx);
     eax = t65;
     edx = t66;
@@ -927,7 +927,7 @@ E_102e6c28:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t67 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t67 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t68 = (*out_edx);
     arg_0x4 = (uint32_t)(t67);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x11u));
@@ -944,7 +944,7 @@ E_102e6c47:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t69 = (CD3DXCodec_A4L4_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t69 = (CD3DXCodec_A4L4_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t70 = (*out_edx);
     eax = t69;
     edx = t70;
@@ -955,7 +955,7 @@ E_102e6c52:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t71 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t71 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t72 = (*out_edx);
     arg_0x4 = (uint32_t)(t71);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x10u));
@@ -972,7 +972,7 @@ E_102e6c71:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t73 = (CD3DXCodec_A8L8_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t73 = (CD3DXCodec_A8L8_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t74 = (*out_edx);
     eax = t73;
     edx = t74;
@@ -983,7 +983,7 @@ E_102e6c7c:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t75 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t75 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t76 = (*out_edx);
     arg_0x4 = (uint32_t)(t75);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xfu));
@@ -1000,7 +1000,7 @@ E_102e6c9b:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t77 = (CD3DXCodec_L8_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t77 = (CD3DXCodec_L8_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t78 = (*out_edx);
     eax = t77;
     edx = t78;
@@ -1011,7 +1011,7 @@ E_102e6ca6:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t79 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t79 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t80 = (*out_edx);
     arg_0x4 = (uint32_t)(t79);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xeu));
@@ -1028,7 +1028,7 @@ E_102e6cc5:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t81 = (CD3DXCodec_P8_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t81 = (CD3DXCodec_P8_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t82 = (*out_edx);
     eax = t81;
     edx = t82;
@@ -1039,7 +1039,7 @@ E_102e6cd0:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t83 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t83 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t84 = (*out_edx);
     arg_0x4 = (uint32_t)(t83);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x14u));
@@ -1056,7 +1056,7 @@ E_102e6cef:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t85 = (CD3DXCodec_X8L8V8U8_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t85 = (CD3DXCodec_X8L8V8U8_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t86 = (*out_edx);
     eax = t85;
     edx = t86;
@@ -1106,7 +1106,7 @@ E_102e6d1a:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t87 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t87 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t88 = (*out_edx);
     arg_0x4 = (uint32_t)(t87);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x19u));
@@ -1123,7 +1123,7 @@ E_102e6d39:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t89 = (CD3DXCodec_D16_LOCKABLE_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t89 = (CD3DXCodec_D16_LOCKABLE_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t90 = (*out_edx);
     eax = t89;
     edx = t90;
@@ -1134,7 +1134,7 @@ E_102e6d44:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t91 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t91 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t92 = (*out_edx);
     arg_0x4 = (uint32_t)(t91);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x18u));
@@ -1151,7 +1151,7 @@ E_102e6d63:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t93 = (CD3DXCodec_A2W10V10U10_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t93 = (CD3DXCodec_A2W10V10U10_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t94 = (*out_edx);
     eax = t93;
     edx = t94;
@@ -1162,7 +1162,7 @@ E_102e6d6e:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t95 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t95 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t96 = (*out_edx);
     arg_0x4 = (uint32_t)(t95);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x17u));
@@ -1179,7 +1179,7 @@ E_102e6d8d:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t97 = (CD3DXCodec_W11V11U10_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t97 = (CD3DXCodec_W11V11U10_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t98 = (*out_edx);
     eax = t97;
     edx = t98;
@@ -1190,7 +1190,7 @@ E_102e6d98:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t99 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t99 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t100 = (*out_edx);
     arg_0x4 = (uint32_t)(t99);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x16u));
@@ -1207,7 +1207,7 @@ E_102e6db7:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t101 = (CD3DXCodec_V16U16_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t101 = (CD3DXCodec_V16U16_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t102 = (*out_edx);
     eax = t101;
     edx = t102;
@@ -1218,7 +1218,7 @@ E_102e6dc2:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t103 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t103 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t104 = (*out_edx);
     arg_0x4 = (uint32_t)(t103);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x15u));
@@ -1235,7 +1235,7 @@ E_102e6de1:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t105 = (CD3DXCodec_Q8W8V8U8_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t105 = (CD3DXCodec_Q8W8V8U8_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t106 = (*out_edx);
     eax = t105;
     edx = t106;
@@ -1246,7 +1246,7 @@ E_102e6dec:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x10c4u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t107 = Allocator_Generic(0x10c4u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t107 = Allocator_Generic(0x10c4u, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t108 = (*out_edx);
     arg_0x4 = (uint32_t)(t107);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x20u));
@@ -1263,7 +1263,7 @@ E_102e6e0b:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t109 = (CD3DXCodec_DXT1_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t109 = (CD3DXCodec_DXT1_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t110 = (*out_edx);
     eax = t109;
     edx = t110;
@@ -1297,7 +1297,7 @@ E_102e6e58:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x10c4u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t111 = Allocator_Generic(0x10c4u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t111 = Allocator_Generic(0x10c4u, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t112 = (*out_edx);
     arg_0x4 = (uint32_t)(t111);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x24u));
@@ -1314,7 +1314,7 @@ E_102e6e77:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t113 = (CD3DXCodec_DXT5_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t113 = (CD3DXCodec_DXT5_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t114 = (*out_edx);
     eax = t113;
     edx = t114;
@@ -1325,7 +1325,7 @@ E_102e6e82:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x10c4u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t115 = Allocator_Generic(0x10c4u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t115 = Allocator_Generic(0x10c4u, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t116 = (*out_edx);
     arg_0x4 = (uint32_t)(t115);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x23u));
@@ -1342,7 +1342,7 @@ E_102e6ea1:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t117 = (CD3DXCodec_DXT4_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t117 = (CD3DXCodec_DXT4_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t118 = (*out_edx);
     eax = t117;
     edx = t118;
@@ -1353,7 +1353,7 @@ E_102e6eac:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x10c4u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t119 = Allocator_Generic(0x10c4u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t119 = Allocator_Generic(0x10c4u, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t120 = (*out_edx);
     arg_0x4 = (uint32_t)(t119);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x22u));
@@ -1370,7 +1370,7 @@ E_102e6ecb:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t121 = (CD3DXCodec_DXT3_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t121 = (CD3DXCodec_DXT3_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t122 = (*out_edx);
     eax = t121;
     edx = t122;
@@ -1381,7 +1381,7 @@ E_102e6ed6:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x109cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t123 = Allocator_Generic(0x109cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t123 = Allocator_Generic(0x109cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t124 = (*out_edx);
     arg_0x4 = (uint32_t)(t123);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x1fu));
@@ -1400,7 +1400,7 @@ E_102e6ef5:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t125 = (CD3DXCodec_YUY2_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t125 = (CD3DXCodec_YUY2_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t126 = (*out_edx);
     eax = t125;
     edx = t126;
@@ -1411,7 +1411,7 @@ E_102e6f00:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x10c4u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t127 = Allocator_Generic(0x10c4u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t127 = Allocator_Generic(0x10c4u, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t128 = (*out_edx);
     arg_0x4 = (uint32_t)(t127);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x21u));
@@ -1428,7 +1428,7 @@ E_102e6f1f:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t129 = (CD3DXCodec_DXT2_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t129 = (CD3DXCodec_DXT2_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t130 = (*out_edx);
     eax = t129;
     edx = t130;
@@ -1439,7 +1439,7 @@ E_102e6f2a:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t131 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t131 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t132 = (*out_edx);
     arg_0x4 = (uint32_t)(t131);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x1au));
@@ -1456,7 +1456,7 @@ E_102e6f49:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t133 = (CD3DXCodec_D3DX_L16_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t133 = (CD3DXCodec_D3DX_L16_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t134 = (*out_edx);
     eax = t133;
     edx = t134;
@@ -1499,7 +1499,7 @@ E_102e6f76:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x109cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t135 = Allocator_Generic(0x109cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t135 = Allocator_Generic(0x109cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t136 = (*out_edx);
     arg_0x4 = (uint32_t)(t135);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x1eu));
@@ -1518,7 +1518,7 @@ E_102e6f91:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t137 = (CD3DXCodec_UYVY_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t137 = (CD3DXCodec_UYVY_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t138 = (*out_edx);
     eax = t137;
     edx = t138;
@@ -1529,7 +1529,7 @@ E_102e6f99:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t139 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t139 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t140 = (*out_edx);
     arg_0x4 = (uint32_t)(t139);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x1du));
@@ -1546,7 +1546,7 @@ E_102e6fb4:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t141 = (CD3DXCodec_D3DX_A16R16G16B16_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t141 = (CD3DXCodec_D3DX_A16R16G16B16_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t142 = (*out_edx);
     eax = t141;
     edx = t142;
@@ -1557,7 +1557,7 @@ E_102e6fbc:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t143 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t143 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t144 = (*out_edx);
     arg_0x4 = (uint32_t)(t143);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x1cu));
@@ -1574,7 +1574,7 @@ E_102e6fd7:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t145 = (CD3DXCodec_D3DX_R16G16B16_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t145 = (CD3DXCodec_D3DX_R16G16B16_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t146 = (*out_edx);
     eax = t145;
     edx = t146;
@@ -1585,7 +1585,7 @@ E_102e6fdf:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x106cu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t147 = Allocator_Generic(0x106cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t147 = Allocator_Generic(0x106cu, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t148 = (*out_edx);
     arg_0x4 = (uint32_t)(t147);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x1bu));
@@ -1602,7 +1602,7 @@ E_102e6ffa:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t149 = (CD3DXCodec_D3DX_A16L16_ctor(ecx, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t149 = (CD3DXCodec_D3DX_A16L16_ctor(ecx, edi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t150 = (*out_edx);
     eax = t149;
     edx = t150;

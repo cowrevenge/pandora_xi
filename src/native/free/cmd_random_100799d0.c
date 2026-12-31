@@ -14,11 +14,12 @@ void cmd_random(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t 
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
+    *out_ecx = g_103551e0;
     *out_eax = 0u;
     char cVar1;
     uintptr_t uVar2;
     uVar2 = 0;
-    if (((struct o_100799d0_v0 *)g_103551e0)->f_4 != 0)
+    if (((struct o_10078260_v91 *)g_103551e0)->f_4 != 0)
     {
         uVar2 = TextCommand_ParseNumber((*out_ecx), (*out_ecx), 0u, (*out_edx), out_edx);
     }

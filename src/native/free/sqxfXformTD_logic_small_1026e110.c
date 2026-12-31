@@ -6,7 +6,7 @@
 uint32_t sqxfXformTD_logic_small(uint32_t param_1, struct o_1026e110_1 *param_2, uint32_t edx, uintptr_t *out_edx)
 {
     uintptr_t adjusted_param_1 = param_1 + 0x5cu;
-    uint32_t eax = (sq_vec3_copy((struct o_10274670_0 *)adjusted_param_1, (struct o_10274670_0 *)param_2), 0u);
+    uint32_t eax = (sq_vec3_copy((struct o_10274670_0 *)adjusted_param_1, (struct o_10274670_1 *)param_2), 0u);
     *out_edx = (uint32_t)(*out_edx);
     return eax;
     return eax;

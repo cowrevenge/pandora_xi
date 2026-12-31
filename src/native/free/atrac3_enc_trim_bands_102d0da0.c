@@ -56,7 +56,7 @@ E_100102d0dc4:;
     l_4 = in_edi;
     *out_edi = (uintptr_t)arg2;
     *out_edx = (uintptr_t)arg1;
-    return atrac3_enc_trim_bands_loop(0u, (uintptr_t)self, (struct o_10003710_v53 *)in_ebp, (struct o_10003710_v53 *)in_ebx, (uintptr_t)self, in_edi, (uintptr_t)arg1, in_esi, (struct o_1019f940_6 *)in_edi, arg_0x4, &pnx_callee_ebp, &pnx_callee_ebx, out_edi, out_edx, &pnx_callee_esi);
+    return atrac3_enc_trim_bands_loop(0u, (uintptr_t)self, (struct o_10001e70_v183 *)in_ebp, (struct o_10001e70_v183 *)in_ebx, (uintptr_t)self, in_edi, (uintptr_t)arg1, in_esi, (struct o_101a0d30_10 *)in_edi, arg_0x4, &pnx_callee_ebp, &pnx_callee_ebx, out_edi, out_edx, &pnx_callee_esi);
     return eax;
 }
 

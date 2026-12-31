@@ -16,7 +16,7 @@ const unsigned char *saved_ecx = pnx_sp0 + (-4);
 
     const uint32_t eax = XiDateTime_GetTotalDays(XI_CAST(unsigned char *, 0x1065cb1cu));
 
-    (XiDateTime_XiDateTime_split_game_time(XI_PTRP(struct XiDateTime *, saved_ecx), eax, (pnx_esp - 0x8u)), 0u);
+    (XiDateTime_XiDateTime_split_game_time(XI_PTRP(struct XiDateTime *, saved_ecx), eax, (pnx_sp0_src - 0xcu)), 0u);
 
     *(uint32_t *)((char *)(out_ptr) + 0u) = (uint32_t)(xi_ld32(pnx_sp0 + (-4)));
 ;

@@ -22,7 +22,7 @@ uint32_t gcMyroomPlantCropSet(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint3
     *out_eax = (uint16_t)arg3;
     *out_ecx = (uint8_t)arg2;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0xfeu, (uint8_t)arg2, (uint16_t)arg3, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xfeu, out_eax, out_ecx, out_edx, 0xfeu, 0xfeu);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), (uint8_t)arg2, (uint16_t)arg3, (uint16_t)arg3, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xfeu, out_eax, out_ecx, out_edx, 0xfeu);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0)
@@ -35,10 +35,10 @@ uint32_t gcMyroomPlantCropSet(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint3
     eax = t1;
     return (uint32_t)eax & 0xffffff00u;
 L_100f0ea1:;
-    ((struct o_100f0e70_v15 *)eax)->f_7 = (uint8_t)((uint8_t)arg1);
-    ((struct o_100f0e70_v15 *)eax)->f_6 = (uint8_t)((uint8_t)arg2);
-    ((struct o_100f0e70_v15 *)eax)->f_4 = (uint16_t)((uint16_t)arg3);
-    ((struct o_100f0e70_v15 *)eax)->f_8 = (uint8_t)((uint8_t)arg4);
+    ((struct o_100f0e70_v16 *)eax)->f_7 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100f0e70_v16 *)eax)->f_6 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100f0e70_v16 *)eax)->f_4 = (uint16_t)((uint16_t)arg3);
+    ((struct o_100f0e70_v16 *)eax)->f_8 = (uint8_t)((uint8_t)arg4);
     *out_eax = eax;
     t4 = XI_CALL_AT(-8, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0xcu, (uintptr_t)0u);
     return ((uint32_t)t4 & 0xffffff00u) | 1u;

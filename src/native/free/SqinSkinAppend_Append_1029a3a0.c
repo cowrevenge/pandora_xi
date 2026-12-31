@@ -19,7 +19,7 @@ void SqinSkinAppend_Append(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_
           if (iVar2 < iVar1) {
             iVar2 = iVar1;
           }
-          SqinSkin_ResizeItemArray(param_1, iVar2, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu));
+          SqinSkin_ResizeItemArray(param_1, iVar2, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (pnx_sp0_src - 0x18u));
         }
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (56)) != 0) {
           xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (60)) + 1));

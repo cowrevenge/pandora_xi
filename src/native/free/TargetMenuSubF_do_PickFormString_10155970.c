@@ -73,7 +73,7 @@ E_10155990:
         *out_eax = arg8;
         *out_edx = arg10;
         pnx_esp = pnx_sp0_src - 0x1cu;
-        t1 = DmsgText_PickFormString(arg7, arg8, 0u, arg10, arg9 == 4u, (uint32_t *)(uintptr_t)(out_edx));
+        t1 = DmsgText_PickFormString(arg10, arg9 == 4u, arg7, arg8, 0u, (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;

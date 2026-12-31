@@ -42,7 +42,7 @@ uint32_t CBaseAllocator_Decommit(void *self, uintptr_t in_ebx, uint32_t in_edi, 
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    struct o_1005e140_0 *t6;
+    struct o_1000c050_v3 *t6;
     uintptr_t t7;
     uintptr_t t8;
     uint32_t t9;
@@ -105,11 +105,11 @@ L_10265206:;
     if (((int32_t)t4) >= ((int32_t)t5))
     {
         eax = t4;
-        t6 = ((struct o_n9117 *)((unsigned char *)((struct o_102651b0_v20 *)esi) - XI_BY(12, 16)))->f_0;
+        t6 = ((struct o_n17205 *)((unsigned char *)((struct o_102651b0_v20 *)esi) - XI_BY(12, 16)))->f_0;
         ((struct o_102651b0_v20 *)esi)->f_48 = 0u;
         *out_eax = (uint32_t)eax;
         *out_edx = (uintptr_t)t6;
-        t7 = XI_CALL_AT(-24, (uintptr_t)t6->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_n9117 *)((unsigned char *)((struct o_102651b0_v20 *)esi) - XI_BY(12, 16)))));
+        t7 = XI_CALL_AT(-24, (uintptr_t)t6->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_n17205 *)((unsigned char *)((struct o_102651b0_v20 *)esi) - XI_BY(12, 16)))));
         t8 = (*out_edx);
         eax = t7;
         edx = t8;
@@ -122,7 +122,7 @@ L_10265206:;
         ebx = 0u;
     }
     *out_eax = eax;
-    t9 = (XI_AT(-28) CBaseAllocator_NotifySample((struct o_102650d0_0 *)(((struct o_n9117 *)((unsigned char *)((struct o_102651b0_v20 *)esi) - XI_BY(12, 16))))));
+    t9 = (XI_AT(-28) CBaseAllocator_NotifySample((struct o_102650d0_0 *)(((struct o_n17205 *)((unsigned char *)((struct o_102651b0_v20 *)esi) - XI_BY(12, 16))))));
     t10 = (uint32_t)(*out_ecx);
     t11 = (*out_edx);
     l_1c = edi;

@@ -8,7 +8,7 @@ void forward_to_ZoneMap_FreeDbgBoxList_stub(uintptr_t *param_1, uintptr_t in_eax
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     *param_1 = (uintptr_t)c_1033668c;
-    (ZoneMap_FreeDbgBoxList((struct o_10174770_0 *)((struct o_10171920_3 *)(*out_ecx)), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    ZoneMap_FreeDbgBoxList((struct o_10174770_0 *)((struct o_10171920_3 *)(*out_ecx)), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
     return;
     return;
 }

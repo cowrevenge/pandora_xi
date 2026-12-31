@@ -18,11 +18,11 @@ void sqimTM2HeaderDump(void *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, ui
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = sq_debug_printf(-8, (uintptr_t)(&g_103bdf64), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bdf64));
-    *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103bdf4c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bdf4c));
-    *out_eax = sq_debug_printf(-12, (uintptr_t)(&g_103bdf34), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bdf34));
-    *out_eax = sq_debug_printf(-12, (uintptr_t)(&g_103bdf1c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bdf1c));
-    *out_eax = sq_debug_printf(-12, (uintptr_t)(&g_103bdf08), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bdf08));
+    *out_eax = sq_debug_printf(-12, (uintptr_t)(&g_103bdf64), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bdf64));
+    *out_eax = sq_debug_printf(-32, (uintptr_t)(&g_103bdf4c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bdf4c));
+    *out_eax = sq_debug_printf(-40, (uintptr_t)(&g_103bdf34), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bdf34));
+    *out_eax = sq_debug_printf(-48, (uintptr_t)(&g_103bdf1c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bdf1c));
+    *out_eax = sq_debug_printf(-56, (uintptr_t)(&g_103bdf08), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bdf08));
     return;
 }
 

@@ -55,7 +55,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x50u);
         t4 = xi_ld32(self + (8)) + 0xc4u;
         xi_st32(pnx_sp0 + (-76), (uint32_t)(t4));
         pnx_esp = pnx_sp0_src - 0x30u;
-        (MenuPanelsSubC_do_ctor((uint32_t)(pnx_sp0_src + (uint32_t)(-40)), t4, 0x20u, 0x14u, 0x28u, 0x32u, 0x10u, 0u, edi, in_esi, (pnx_esp - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        (MenuPanelsSubC_do_ctor((uint32_t)(pnx_sp0_src + (uint32_t)(-40)), t4, 0x20u, 0x14u, 0x28u, 0x32u, 0x10u, 0u, edi, in_esi, (pnx_esp - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         xi_st32(pnx_sp0 + (-52), (uint32_t)(edi));
         *out_eax = xi_ld32(self + (108));
         *out_edx = xi_ld32(self + (108)) * 0x25u;
@@ -88,9 +88,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x50u);
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t10));
         *out_edx = t11;
         pnx_esp = pnx_sp0_src - 0x34u;
-        t12 = (MenuPanelsSubC_do_GetTableEntry(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-40))), t10, xi_ld32(pnx_sp0 + (-56)), 0u, in_ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, (pnx_esp - 0x10u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t12 = (MenuPanelsSubC_do_GetTableEntry(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-40))), t10, xi_ld32(pnx_sp0 + (-56)), 0u, in_ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, (pnx_sp0_src - 0x40u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t13 = (*out_edx);
-        (forward_to_XiString_dtor_stub(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-40))), eax, t13, (pnx_esp - 0x4u)), 0u);
+        (forward_to_XiString_dtor_stub(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-40))), eax, t13, (pnx_sp0_src - 0x34u)), 0u);
     }
     return;
 }

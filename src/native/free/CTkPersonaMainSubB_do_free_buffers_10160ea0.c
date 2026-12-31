@@ -18,7 +18,7 @@ void CTkPersonaMainSubB_do_free_buffers(struct o_10160ea0_0 *self, uint32_t in_e
     uint32_t t3;
     uint32_t t4;
     uintptr_t t5;
-    t1 = ((XI_AT(-4) CTkMenuResource_free_buffers((void *)self, 0u, esi, 0u, (struct o_101c7fe0_4 *)esi, out_eax, &pnx_callee_edi, &pnx_callee_esi)), (uint32_t)(*out_eax));
+    t1 = ((XI_AT(-12) CTkMenuResource_free_buffers((void *)self, 0u, esi, 0u, (struct o_101c7fe0_4 *)esi, out_eax, &pnx_callee_edi, &pnx_callee_esi)), (uint32_t)(*out_eax));
     t2 = (uint32_t)(*out_edx);
     if (self->f_61c != 0)
     {

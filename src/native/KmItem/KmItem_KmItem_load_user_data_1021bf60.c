@@ -46,11 +46,11 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-2912), (uint32_t)(0xa200101u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xb64u);
-    (TextInputFiles_DatEntryCtor(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-2880))), 0xa200101u, arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-2592)), 0xa20u, 0u, 0u, 1u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    TextInputFiles_DatEntryCtor(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-2880))), 0xa20u, 0u, 0u, 1u, 0xa200101u, arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-2592)), (uint32_t *)(uintptr_t)(out_edx));
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-2888), (uint32_t)(0u));
     *out_edx = t1;
-    t2 = FsUserData_load(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-2880))), 0u, in_af, in_cf, in_df, in_ebp, in_ebx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebp, edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = FsUserData_load(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-2880))), 0u, in_af, in_cf, in_df, in_ebp, in_ebx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebp, edi, esi, (pnx_sp0_src - 0xb4cu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_edx);
     if ((uint8_t)t2 == 0u)
     {

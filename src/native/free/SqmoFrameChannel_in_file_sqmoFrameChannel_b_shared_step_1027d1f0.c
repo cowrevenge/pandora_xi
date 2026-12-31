@@ -115,7 +115,7 @@ L_1027d23f:;
     l_64 = (uintptr_t)(&l_20);
     l_68 = (uintptr_t)(&l_10);
     *out_edx = (uintptr_t)(&l_20);
-    t3 = (XI_AT(-96) SceneCamera_do__CIacos(0u, (struct o_10026ef0_0 *)(&l_10), (uintptr_t)(&l_20), (uintptr_t)(&l_30), arg4, (uintptr_t)(&l_30), (struct x_KzFQuat *)arg3, (struct x_KzFQuat *)l_50, (uintptr_t)(&l_20), (uintptr_t)(&l_30), arg4, pnx_st, pnx_top, 0u, &pnx_callee_edi, &pnx_callee_esi));
+    t3 = (XI_AT(-108) SceneCamera_do__CIacos(0u, (struct o_10026ef0_0 *)(&l_10), (uintptr_t)(&l_20), (uintptr_t)(&l_30), arg4, (uintptr_t)(&l_30), (struct x_KzFQuat *)arg3, (struct x_KzFQuat *)l_50, (uintptr_t)(&l_20), (uintptr_t)(&l_30), arg4, pnx_st, pnx_top, 0u, &pnx_callee_edi, &pnx_callee_esi));
     t4 = (*out_edx);
     l_6c = esi;
     l_70 = (uintptr_t)arg1;

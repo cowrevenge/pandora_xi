@@ -160,7 +160,7 @@ E_10261400:;
     }
 E_1026140d:;
     l_1c = esi;
-    ((struct o_102613c0_v66 *)edi)->f_c = (uintptr_t)arg2;
+    ((struct o_101630e0_0 *)edi)->f_c = (uintptr_t)arg2;
     *out_edx = edx;
     XI_CALL_AT(-24, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)esi);
     t12 = (uint32_t)(*out_edx);

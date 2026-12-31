@@ -4,12 +4,12 @@
 
 uint32_t CXiMovie_UpdateIfPresent_inner_step(struct o_1021d960_0 *self, uint32_t eax, uintptr_t ecx, uint32_t r, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    struct o_10049520_v14 **obj = self->f_14;
+    struct o_100446a0_v307 **obj = self->f_14;
     if (obj == 0)
     {
         return 1u;
     }
-    struct o_10049520_v14 *vtable = *obj;
+    struct o_100446a0_v307 *vtable = *obj;
     uint32_t target = vtable->f_1c;
     *out_eax = (uintptr_t)obj;
     *out_ecx = (uintptr_t)vtable;

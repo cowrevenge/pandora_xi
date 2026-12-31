@@ -2,15 +2,6 @@
 #define XI_TYPED
 #include "XiFileManager_XiFileManager_forward_101c4720.h"
 
-/* f_4 of struct o_101c4700_0 is a live object pointer that the 32-bit image
-   squeezed into a 32-bit slot.  The true 64-bit build keeps that slot at real
-   pointer width, so the object is read through this widened mirror rather than
-   being narrowed back through uint32_t on the way out. */
-struct o_101c4700_0_w64 {
-    uint32_t  f_0;
-    uintptr_t f_4;
-};
-
 /* not converted yet: XiFileImpl_XiFileImpl_request_file_delete */
 #ifdef XI_JUDGE32
 #include "XiFileImpl_XiFileImpl_request_file_delete_101bf0d0.h"
@@ -27,7 +18,7 @@ uint32_t XiFileManager_XiFileManager_forward(struct o_101c4700_0 *self, uint32_t
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
-    return ((uint32_t)XiFileImpl_XiFileImpl_request_file_delete(0, ((struct o_101c4700_0_w64 *)(uintptr_t)self)->f_4, arg_0x10, arg_0x4, arg_0x8, arg_0xc, 0u, 0u, 0u, &pnx_callee_edx));
+    return ((uint32_t)XiFileImpl_XiFileImpl_request_file_delete(0, (uintptr_t)self->f_4, arg_0x10, arg_0x4, arg_0x8, arg_0xc, 0u, 0u, 0u, &pnx_callee_edx));
     return 0u;
 }
 

@@ -18,7 +18,7 @@ void LobbyThread_IsSystemState1(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_
 {
     XI_ENTER
     *out_ecx = (uintptr_t)g_10669098;
-    *out_eax = task_wait(-64, (uintptr_t)((struct o_10245620_5 *)(*out_ecx)), 1u);
+    *out_eax = task_wait(-64, (uintptr_t)((struct o_100108b0_v22 *)(*out_ecx)), 1u);
     return;
 }
 

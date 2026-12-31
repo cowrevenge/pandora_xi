@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "item_bit_math_routine_c_10101070.h"
 
-void item_bit_math_routine_c(void *self, struct o_10101070_1 *arg1, struct o_10101070_2 *arg2, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t item_bit_math_routine_c(void *self, struct o_10101070_1 *arg1, struct o_10101070_2 *arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t ebp;
     uint32_t ebx;
@@ -73,8 +73,8 @@ L_1010108d:;
     t16 = arg1->f_34_4;
     arg2->f_6 = (uint16_t)((uint16_t)((t15 & 0x7fffu) ^ ((t16 >> 2u) << 0xfu)));
     *out_edx = (t15 & 0x7fffu) ^ ((t16 >> 2u) << 0xfu);
-    return;
+    return (uintptr_t)arg2;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_bit_math_routine_c(a0, a1, a2, a3, a4) item_bit_math_routine_c((void *)(uintptr_t)(a0), (struct o_10101070_1 *)(uintptr_t)(a1), (struct o_10101070_2 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4))
+#define item_bit_math_routine_c(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)item_bit_math_routine_c((void *)(uintptr_t)(a0), (struct o_10101070_1 *)(uintptr_t)(a1), (struct o_10101070_2 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4)))

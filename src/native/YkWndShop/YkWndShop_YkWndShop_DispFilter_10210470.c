@@ -21,8 +21,8 @@ void YkWndShop_YkWndShop_DispFilter(uint32_t param_1, uint32_t param_2, uintptr_
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t iVar1;
-    iVar1 = (Font_DrawStringDefault(-8, (uintptr_t)in_esi, 0u, 0u, (uintptr_t)in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
-    ((XI_AT(-24) mojishadow(((short)param_1) - iVar1, ((short)param_2) + 2, param_3, 0, param_4, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    iVar1 = (Font_DrawStringDefault(-12, (uintptr_t)in_esi, 0u, 0u, (uintptr_t)in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    ((XI_AT(-32) mojishadow(((short)param_1) - iVar1, ((short)param_2) + 2, param_3, 0, param_4, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     return;
 }
 

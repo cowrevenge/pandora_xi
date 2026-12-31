@@ -8,7 +8,7 @@
 #include "get_font_by_index_101c8c30.h"
 #include "player_in_mog_house_or_nomad_101cc070.h"
 
-void CTkPersonaMain_OnKeyDown(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkPersonaMain_OnKeyDown(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -88,11 +88,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     pnx_esp = pnx_sp0_src - 0x4u;
     t13 = (CTkPersonaMain_read_file(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106218fcu))), 0u, in_ebx, in_edi, edx, in_esi, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t14 = (*out_edx);
-    t15 = CTkPersonaMain_menu_bluehelp(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), 0xfffffc19u, 0xfffffc19u, 0u, 0u, in_ebx, in_edi, t14, in_zf, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+    t15 = CTkPersonaMain_menu_bluehelp(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), 0u, 0xfffffc19u, 0xfffffc19u, 0u, in_ebx, in_edi, t14, in_zf, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
     t16 = (*out_edx);
     *out_edx = t16;
     t17 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10371984u, 1u, 0u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 0x10371984u, 1u, 0u, out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t18 = (*out_edx);
     *out_edx = t18;
-    return;
+    return t17;
 }

@@ -3,7 +3,7 @@
 #include "NetCellFont_LinkAfter_10108e80.h"
 #include "GNString_Compare_RC8GNString_101088c0.h"
 
-void NetCellFont_LinkAfter(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t NetCellFont_LinkAfter(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -126,7 +126,7 @@ L_10108f34: ;
     xi_st32(XI_PTR(unsigned char *, ecx) + (16), (uint32_t)(arg1));
 L_10108f37: ;
     *out_edx = edx;
-    return;
+    return eax;
 L_10108eb3: ;
     eax = 0u;
     goto L_10108eb5;

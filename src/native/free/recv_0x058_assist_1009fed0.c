@@ -86,7 +86,7 @@ L_1009ff5d: ;
     t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (116));
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = CKaTarget_CheckValidChar(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))), t4, t3, 1u, esi, (pnx_esp - 0x14u));
+    t5 = CKaTarget_CheckValidChar(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))), 1u, t4, 1u, esi, (pnx_esp - 0x14u));
     t6 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + esi * 4u))) + (288)) >> 0xdu & 1u)
     {

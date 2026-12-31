@@ -1111,7 +1111,7 @@ E_10185b68:
                                     xi_st32(pnx_sp0 + (-328), (uint32_t)(4u));
                                     *out_ebx = ebx;
                                     pnx_esp = pnx_sp0_src - 0x138u;
-                                    *out_eax = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 4u, eax, 0x10639088u, 0x18u, ebp, ebx, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+                                    *out_eax = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0x18u, 4u, eax, 0x10639088u, ebp, ebx, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
                                     loc_b8 = xi_ld32(pnx_sp0 + (-184));
                                     loc_c8 = xi_ld32(pnx_sp0 + (-200));
                                     loc_c0 = xi_ld32(pnx_sp0 + (-192));

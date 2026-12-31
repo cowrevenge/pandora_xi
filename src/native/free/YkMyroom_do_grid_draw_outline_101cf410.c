@@ -53,7 +53,7 @@ double d1;
     xi_stf32(pnx_sp0 + (-24), (float)((float)d9));
     *out_edx = arg3 >> 8u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x6cu);
-    (grid_draw_outline((uint32_t)(pnx_sp0_src + (uint32_t)(-80)), arg3, arg3 >> 8u, arg3 >> 0x10u, arg3 >> 0x18u, 0u, 0u, (pnx_esp - 0x5cu), &pnx_callee_eax, &pnx_callee_ebx, out_edx), pnx_callee_eax);
+    (grid_draw_outline((uint32_t)(pnx_sp0_src + (uint32_t)(-80)), arg3, arg3 >> 8u, arg3 >> 0x10u, arg3 >> 0x18u, 0u, 0u, (pnx_sp0_src - 0x6cu), &pnx_callee_eax, &pnx_callee_ebx, out_edx), pnx_callee_eax);
     t10 = (*out_edx);
     *out_edx = t10;
     return;

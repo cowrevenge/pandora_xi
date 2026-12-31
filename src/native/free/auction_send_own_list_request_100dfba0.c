@@ -23,7 +23,7 @@ void auction_send_own_list_request(uintptr_t param_1, uintptr_t in_ebx, uintptr_
         {
             *out_eax = (auction_send_and_close_shared_step(in_ebx), 0u);
             iVar1->f_5 = (uint8_t)((char)param_1);
-            *out_eax = ((XI_AT(-12) RecvClose((uintptr_t)iVar1, 0, &pnx_callee_ecx, out_edx)), 0u);
+            *out_eax = ((XI_AT(-24) RecvClose((uintptr_t)iVar1, 0, &pnx_callee_ecx, out_edx)), 0u);
             *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
             return;
         }

@@ -22,7 +22,7 @@ uint32_t free_cexit_10315910(uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_ed
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    return (doexit(-16, 0x0u, 0u, (*out_ecx), 0u, 0u, 1u, in_edi, (*out_edx), in_esi, in_ebx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    return (doexit(-16, 0x0u, (*out_ecx), 0u, 0u, 1u, 1u, in_edi, (*out_edx), in_esi, in_ebx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
 }
 
 #undef doexit

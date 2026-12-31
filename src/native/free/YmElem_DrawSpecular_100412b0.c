@@ -849,7 +849,7 @@ E_1004181f:
                 edx = t115;
 E_10041836:
                 pnx_esp = pnx_sp0_src - 0x20u;
-                (CMoVuElem_Draw(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (4))), xi_ld32(pnx_sp0 + (-52)), xi_ld32(pnx_sp0 + (-48)), 4u, 0u, ebx, (pnx_esp - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (CMoVuElem_Draw(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (4))), 0u, xi_ld32(pnx_sp0 + (-52)), xi_ld32(pnx_sp0 + (-48)), 4u, ebx, (pnx_esp - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_1004183e:
                 t116 = xi_ld32(pnx_sp0 + (-4)) + 0x10u;
                 xi_st32(pnx_sp0 + (-4), (uint32_t)(t116));
@@ -921,7 +921,7 @@ E_100418a8:
 E_100418d5:
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x20u;
-                (CMoVuElem_Draw(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (4))), xi_ld32(pnx_sp0 + (-52)), xi_ld32(pnx_sp0 + (-48)), 4u, 0u, ebx, (pnx_esp - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (CMoVuElem_Draw(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (4))), 0u, xi_ld32(pnx_sp0 + (-52)), xi_ld32(pnx_sp0 + (-48)), 4u, ebx, (pnx_esp - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t127 = (*out_edx);
                 edx = t127;
             }
@@ -1113,14 +1113,14 @@ E_100414f5:
             xi_st32(pnx_sp0 + (-52), (uint32_t)(0u));
             *out_edx = t42;
             pnx_esp = pnx_sp0_src - 0x20u;
-            t43 = (YmElem_GetRgbInt(0u, t42, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            t43 = (YmElem_GetRgbInt(ebx, (uint32_t)((*out_edx)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t44 = (*out_edx);
             eax = t43;
             edx = t44;
 E_1004150b:
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x20u;
-            (CMoVuElem_Draw(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (4))), 0u, xi_ld32(pnx_sp0 + (-48)), 4u, 0u, ebx, (pnx_esp - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (CMoVuElem_Draw(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (4))), 0u, 0u, xi_ld32(pnx_sp0 + (-48)), 4u, ebx, (pnx_esp - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t45 = (*out_edx);
             edx = t45;
 E_10041513: ;

@@ -14,7 +14,7 @@
 extern void XiDoorActor_MakeDoorMatrix(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define XiDoorActor_MakeDoorMatrix(sp, ...) (XiDoorActor_MakeDoorMatrix)(__VA_ARGS__)
 #endif
-uintptr_t XiDoorActor_SetDoorAngle(struct o_100acdb0_0 *self, uintptr_t arg1, struct o_1001e7d0_1 *arg2, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t XiDoorActor_SetDoorAngle(struct o_100acdb0_0 *self, uintptr_t arg1, struct o_1001e6d0_1 *arg2, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -101,10 +101,10 @@ uintptr_t XiDoorActor_SetDoorAngle(struct o_100acdb0_0 *self, uintptr_t arg1, st
     t12 = *(uint32_t *)&arg2->f_8;
     self->a_5e4[(int32_t)((uint32_t)arg1)].f_8 = t12;
     self->a_5e4[(int32_t)((uint32_t)arg1)].f_c = 0x3f800000u;
-    return (XiDoorActor_MakeDoorMatrix(-12, (uintptr_t)self, arg1, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
+    return (XiDoorActor_MakeDoorMatrix(-20, (uintptr_t)self, arg1, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
 }
 
 #undef XiDoorActor_MakeDoorMatrix
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiDoorActor_SetDoorAngle(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) XiDoorActor_SetDoorAngle((struct o_100acdb0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2), (a3), (a5), (a6), (a7))))
+#define XiDoorActor_SetDoorAngle(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) XiDoorActor_SetDoorAngle((struct o_100acdb0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a3), (a5), (a6), (a7))))

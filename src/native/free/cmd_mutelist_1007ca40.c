@@ -19,11 +19,11 @@ void cmd_mutelist(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    *out_eax = (YkWndSearchList_InitInfo(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664494u))), 0u, in_edi, (*out_edx), in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (*out_eax));
+    *out_eax = YkWndSearchList_InitInfo(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664494u))), 0u, in_edi, (*out_edx), in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx);
       iVar1 = (int)(XI_GLOBAL(uint32_t, 0x10664494u)) + 0x5c;
       *out_eax = (FFWCaClrQueryZone(XI_CAST(uint32_t *, iVar1), out_eax), (*out_eax));
       *out_eax = (FFWCaSetQueryStatus(XI_CAST(uint32_t *, iVar1), 0x20000000, out_eax), (*out_eax));
-      *out_eax = (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 1, iVar1, 1, 0, 0, 0, (*out_eax), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_esi, (pnx_esp - 0x1cu), out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+      *out_eax = YkWndSearchList_OpenSearch(0u, (*out_ecx), 0u, 0u, 0, 1, iVar1, 1, 0, (*out_eax), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_esi, (pnx_sp0_src - 0x20u), out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(param_3); return;
 /* COW_LIFTED END */
 }

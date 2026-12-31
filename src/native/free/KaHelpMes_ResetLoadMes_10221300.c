@@ -4,7 +4,7 @@
 
 void KaHelpMes_ResetLoadMes(struct o_10221270_0 *param_1, uint32_t param_2)
 {
-    param_1->f_64 = (uint32_t)((uint32_t)(param_1->f_64 & (~param_2)));
+    param_1->f_64 = (uint32_t)((uint32_t)((uint32_t)param_1->f_64 & (~param_2)));
     return;
 }
 

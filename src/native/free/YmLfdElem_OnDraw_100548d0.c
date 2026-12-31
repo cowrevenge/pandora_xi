@@ -14,7 +14,7 @@
 #include "free_ftol_10311c6c_10311c6c.h"
 #include "occlusion_query_entry_1006c280.h"
 
-void YmLfdElem_OnDraw(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmLfdElem_OnDraw(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -400,7 +400,7 @@ E_10054ac1:
         *out_eax = t62;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
-    t63 = (uint32_t)(uintptr_t)(occlusion_query_entry((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17fu), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t62, cow_f2bits(d61), xi_ld32(pnx_sp0 + (-92)), xi_ld32(pnx_sp0 + (-88)), xi_ld32(pnx_sp0 + (-84)), xi_ld32(pnx_sp0 + (-80)), xi_ld32(pnx_sp0 + (-76)), xi_ld32(pnx_sp0 + (-72)), edx, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
+    t63 = (uint32_t)(uintptr_t)(occlusion_query_entry((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17fu), xi_ld32(pnx_sp0 + (-92)), xi_ld32(pnx_sp0 + (-88)), xi_ld32(pnx_sp0 + (-84)), xi_ld32(pnx_sp0 + (-80)), xi_ld32(pnx_sp0 + (-76)), xi_ld32(pnx_sp0 + (-72)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t62, cow_f2bits(d61), edx, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
         t64 = (*out_edx);
         eax = t63;
         edx = t64;
@@ -685,7 +685,7 @@ E_10054d5e:
     *out_esi = xi_ld32(pnx_sp0 + (-64));
     *out_edi = xi_ld32(pnx_sp0 + (-68));
     *out_edx = edx;
-    return;
+    return eax;
 L_100549bd: ;
 E_100549bd:
     t30 = xi_ld32(self + (84));

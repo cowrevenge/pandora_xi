@@ -34,12 +34,12 @@ uintptr_t CTkInputCtrl_fn_101576f0(void)
         goto L_10157718;
     }
     eax = ((struct o_101576f0_v2 *)eax)->f_70;
-    if (((struct o_101576f0_v8 *)eax)->f_170 == 2u)
+    if (((struct o_10096640_v1238 *)eax)->f_170 == 2u)
     {
-        eax = ((struct o_101576f0_v8 *)eax)->f_170;
+        eax = ((struct o_10096640_v1238 *)eax)->f_170;
         goto L_10157718;
     }
-    eax = ((struct o_101576f0_v8 *)eax)->f_170;
+    eax = ((struct o_10096640_v1238 *)eax)->f_170;
     if (eax == 3u)
     {
         goto L_10157718;

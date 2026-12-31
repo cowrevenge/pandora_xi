@@ -9,7 +9,7 @@
 #include "YmScheduler_fn_1001e070_1001e070.h"
 #include "texture_object_ctor_10039920.h"
 
-void YmScheduler_fn_1001df60(uint32_t pnx_entry, struct YmScheduler *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmScheduler_fn_1001df60(uint32_t pnx_entry, struct YmScheduler *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -139,5 +139,5 @@ E_1001dfeb:
     *out_esi = loc_14;
     *out_edi = loc_18;
     *out_edx = edx;
-    return;
+    return eax;
 }

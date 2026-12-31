@@ -26,14 +26,14 @@ uint32_t SqsnScene_AddShadow(struct o_1028f150_0 *arg1, uint32_t arg2, uintptr_t
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
-    struct o_1028f150_v29 *t4;
+    struct o_1028f150_v28 *t4;
     t1 = arg1->f_34 + 1u;
     t2 = (uintptr_t)arg1->f_40;
     t3 = arg1->f_34;
     arg1->f_34 = t1;
     *out_eax = t1 * 0x30u;
-    t4 = ((struct o_1028f150_v29 *)sqMemRealloc(-20, 0x0u, t2, t2, t1 * 0x30u, (uintptr_t)(&g_103ba694), 0x242u, in_eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, t2, t1 * 0x30u, (uintptr_t)(&g_103ba694), 0x242u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
-    arg1->f_40 = (struct o_n7921 *)t4;
+    t4 = ((struct o_1028f150_v28 *)sqMemRealloc(-28, 0x0u, t2, 0x242u, t1 * 0x30u, (uintptr_t)(&g_103ba694), 0x242u, in_eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, t2, t1 * 0x30u, (uintptr_t)(&g_103ba694), 0x242u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    arg1->f_40 = (struct o_n16475 *)t4;
     t4->a_0[(int32_t)t3].f_0 = arg2;
     arg1->f_40->a_4[(int32_t)t3].f_0 = 0u;
     arg1->f_40->a_4[(int32_t)t3].f_4 = 0u;

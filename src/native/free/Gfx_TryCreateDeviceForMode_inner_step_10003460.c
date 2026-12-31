@@ -8,7 +8,7 @@ uint32_t Gfx_TryCreateDeviceForMode_inner_step(struct o_10003460_0 *self, uint32
     uintptr_t eax;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_n8332 **t3;
+    struct o_n16678 **t3;
     uintptr_t t4;
     t1 = (uintptr_t)self->f_4;
     *out_eax = t1;

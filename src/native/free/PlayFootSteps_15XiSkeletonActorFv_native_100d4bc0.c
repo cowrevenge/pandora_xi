@@ -1249,7 +1249,7 @@ E_100d5188:
             xi_st32(pnx_sp0 + (-160), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (-164), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu));
             pnx_esp = pnx_sp0_src - 0x8cu;
-            (YmSepRes_PlayHere(XI_CAST(unsigned char *, ebx), (uint32_t)(uintptr_t)(self + 0x5fcu), 0u, 0u, 0u, 0u, eax, (pnx_esp - 0x1cu), 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (YmSepRes_PlayHere(XI_CAST(unsigned char *, ebx), 0u, eax, (uint32_t)(uintptr_t)(self + 0x5fcu), 0u, 0u, eax, (pnx_esp - 0x1cu), 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             loc_64 = xi_ld32(pnx_sp0 + (-100));
         }
 L_100d519f: ;
@@ -1444,7 +1444,7 @@ E_100d52ef:
                         *out_eax = eax;
                         *out_edx = edx;
                         pnx_esp = pnx_sp0_src - 0x8cu;
-    t139 = (uint32_t)(uintptr_t)((CMoAttachments_SetCaster(XI_CAST(unsigned char *, eax + 0x30u), (uint32_t)(uintptr_t)(self), edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t139 = (uint32_t)(uintptr_t)(CMoAttachments_SetCaster(XI_CAST(unsigned char *, eax + 0x30u), (uint32_t)(uintptr_t)(self), edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
                         t140 = (*out_edx);
                         edx = t140;
                         edi = eax + 0x30u;
@@ -1453,7 +1453,7 @@ E_100d52fa:
                         xi_st32(pnx_sp0 + (-144), (uint32_t)(0u));
                         *out_edx = edx;
                         pnx_esp = pnx_sp0_src - 0x8cu;
-                        (CMoAttachments_SetTarget(XI_CAST(unsigned char *, edi), 0u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        CMoAttachments_SetTarget(XI_CAST(unsigned char *, edi), 0u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
                         t141 = (*out_edx);
                         edx = t141;
 E_100d5303:

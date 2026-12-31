@@ -38,7 +38,7 @@ extern uintptr_t sqmdIO_path_has_extension(uintptr_t, uintptr_t, uintptr_t, uint
 extern uintptr_t sqskIOLoadFile(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sqskIOLoadFile(sp, ...) (sqskIOLoadFile)(__VA_ARGS__)
 #endif
-void sqskIOLoadByFormat(uintptr_t param_1, struct o_10279910_3 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqskIOLoadByFormat(uintptr_t param_1, struct x_menu_conf1 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
@@ -47,19 +47,19 @@ void sqskIOLoadByFormat(uintptr_t param_1, struct o_10279910_3 *in_esi, uintptr_
     uintptr_t pnx_callee_esi = 0u;
     char cVar1;
     uintptr_t uVar2;
-    cVar1 = ((uint32_t)sqmdIO_path_has_extension(-12, (uintptr_t)in_esi, (uintptr_t)(&g_103b9930), 0u, 0u, &pnx_callee_ebx));
+    cVar1 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)in_esi, (uintptr_t)(&g_103b9930), 0u, 0u, &pnx_callee_ebx));
     if (cVar1 == '\0')
     {
-        cVar1 = ((uint32_t)sqmdIO_path_has_extension(-12, (uintptr_t)in_esi, (uintptr_t)(&g_103b992c), 0u, 0u, &pnx_callee_ebx));
+        cVar1 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)in_esi, (uintptr_t)(&g_103b992c), 0u, 0u, &pnx_callee_ebx));
         if (cVar1 == '\0')
         {
-            *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
-            *out_eax = sq_debug_printf(-8, (uintptr_t)(&g_103b98e0), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b98e0));
+            *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
+            *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103b98e0), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b98e0));
             *out_eax = 0;
             return;
         }
     }
-    uVar2 = sqskIOLoadFile(-8, (uintptr_t)((void *)(*out_ecx)), param_1, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), (uintptr_t)in_esi, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, param_1);
+    uVar2 = sqskIOLoadFile(-12, (uintptr_t)((void *)(*out_ecx)), param_1, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), (uintptr_t)in_esi, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, param_1);
     *out_eax = uVar2;
     return;
 }
@@ -69,4 +69,4 @@ void sqskIOLoadByFormat(uintptr_t param_1, struct o_10279910_3 *in_esi, uintptr_
 #undef sqskIOLoadFile
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqskIOLoadByFormat(a0, a1, a2, a3, a4, a5) (XI_SP(a2) sqskIOLoadByFormat((uintptr_t)(uintptr_t)(a0), (struct o_10279910_3 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define sqskIOLoadByFormat(a0, a1, a2, a3, a4, a5) (XI_SP(a2) sqskIOLoadByFormat((uintptr_t)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

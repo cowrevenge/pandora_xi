@@ -4,6 +4,6 @@
 
 void XiAtelMess_MesDecode_reset_global_helper(void)
 {
-    g_10485ff8 = 2;
+    g_10485ff8.f_0 = 2;
     return;
 }

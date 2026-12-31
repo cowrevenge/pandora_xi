@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndBazarMessage_MessEditCallBack_101dd080.h"
 
-void YkWndBazarMessage_MessEditCallBack(uint32_t pnx_entry, uint32_t arg1, struct o_10001cc0_1 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t YkWndBazarMessage_MessEditCallBack(uint32_t pnx_entry, uint32_t arg1, struct o_10001cc0_1 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -61,7 +61,7 @@ E_101dd08f:;
     t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)6u, (uintptr_t)0u);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    return;
+    return t2;
 L_101dd09d:;
 E_101dd09d:;
     *out_eax = arg1;
@@ -74,8 +74,8 @@ E_101dd09d:;
 L_101dd0aa:;
 E_101dd0aa:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndBazarMessage_MessEditCallBack(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) YkWndBazarMessage_MessEditCallBack(((a0) == 0x101dd088u ? 1u : (a0) == 0x101dd08au ? 2u : (a0) == 0x101dd08fu ? 3u : (a0) == 0x101dd09du ? 4u : (a0) == 0x101dd0aau ? 5u : 0u), (a1), (struct o_10001cc0_1 **)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define YkWndBazarMessage_MessEditCallBack(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) YkWndBazarMessage_MessEditCallBack(((a0) == 0x101dd088u ? 1u : (a0) == 0x101dd08au ? 2u : (a0) == 0x101dd08fu ? 3u : (a0) == 0x101dd09du ? 4u : (a0) == 0x101dd0aau ? 5u : 0u), (a1), (struct o_10001cc0_1 **)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

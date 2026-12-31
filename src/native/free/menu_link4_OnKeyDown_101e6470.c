@@ -6,7 +6,7 @@
 #include "YkWndClinkItem_fn_101e3510_101e3510.h"
 #include "menu_link_open_group_search_101e5c50.h"
 
-void menu_link4_OnKeyDown(unsigned char *self, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_link4_OnKeyDown(unsigned char *self, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -61,7 +61,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
-    t2 = YkWndClinkItem_fn_101e3510(XI_CAST(struct YkWndClinkItem *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_esi);
+    t2 = YkWndClinkItem_fn_101e3510(XI_CAST(struct YkWndClinkItem *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_esi);
     t3 = (*out_edx);
     if ((uint8_t)t2 == 0u)
     {
@@ -85,7 +85,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
     t9 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = t9;
-    return;
+    return t8;
 L_101e64cb: ;
     t10 = (XI_GLOBAL(uint32_t, 0x10663520u));
     arg_0x4 = (uint32_t)(0u);
@@ -133,5 +133,5 @@ L_101e64f4: ;
     edx = t17;
 L_101e6503: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

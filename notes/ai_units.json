@@ -950,6 +950,21 @@
   "ts": "2026-12-29T23:05:54",
   "was": "edx"
  },
+ "1007bb90": {
+  "attempt": 1,
+  "file": "src/native/free/TextCommand_PacketForIdPairKind1A_1007bb90.c",
+  "hsha": "7cb5173a29a30415d51268662abb62417bdb3360",
+  "inc": {
+   "MenuPanels_FindEntryByCallback64_10227000.h": "13f6981e5300592b2bfde62a92b95bdf11cd082e",
+   "YkMyroom_fn_101cc0d0_101cc0d0.h": "5c081bed1f8cb90c9e058286de8d579a69238195",
+   "gcZoneCharID_100fc510.h": "75844f9adcc65dd6f45abdd8d026f99ac4af2cd9",
+   "send_0x01A_action_wrapper_100780a0.h": "99b5727fff17ddfee5edfad6f5827f165f5dea70"
+  },
+  "model": "flash",
+  "sha": "65ccbabbab560e24bfb77f28f270dc150579ec4c",
+  "ts": "2026-12-30T18:21:38",
+  "was": "edx"
+ },
  "1007ff30": {
   "attempt": 1,
   "file": "src/native/free/cmdf_COM_EMOTE_ACTION_common_1007ff30.c",
@@ -2727,6 +2742,19 @@
   "sha": "570b8b4fc388bdfc3607a696021dfe734a23912c",
   "ts": "2026-12-29T23:16:10",
   "was": "fault"
+ },
+ "10126700": {
+  "attempt": 2,
+  "file": "src/native/CTkMenuMng/CTkMenuMng_fn_10126700_10126700.c",
+  "hsha": "9e1597b7685934557444521f4abf0952d399583c",
+  "inc": {
+   "CTkMenuMng_fn_101263b0_101263b0.h": "4e9b3edb2e951c34012d0155a171404240ce08da",
+   "CTkMenuMng_fn_10126480_10126480.h": "b13044dfb4b12ff829b8a2acce8d8f6e6d8ef200"
+  },
+  "model": "flash",
+  "sha": "8f784e75d4e7604623b67b12694a8806466c5177",
+  "ts": "2026-12-30T18:24:46",
+  "was": "out-of-region write"
  },
  "1012ac00": {
   "attempt": 1,

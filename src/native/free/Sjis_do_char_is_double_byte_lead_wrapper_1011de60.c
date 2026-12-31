@@ -14,7 +14,7 @@
 extern uintptr_t Sjis_do_char_is_double_byte_lead(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define Sjis_do_char_is_double_byte_lead(sp, ...) (Sjis_do_char_is_double_byte_lead)(__VA_ARGS__)
 #endif
-void Sjis_do_char_is_double_byte_lead_wrapper(uint32_t param_1, void *param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void Sjis_do_char_is_double_byte_lead_wrapper(uint32_t param_1, void *param_2, struct x_menu_conf1 *param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -22,14 +22,14 @@ void Sjis_do_char_is_double_byte_lead_wrapper(uint32_t param_1, void *param_2, u
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = param_3;
+    *out_eax = (uintptr_t)param_3;
     *out_ecx = (uintptr_t)param_2;
     *out_edx = param_1;
-    *out_eax = ((uint32_t)Sjis_do_char_is_double_byte_lead(-20, (uintptr_t)((void *)(*out_ecx)), 0u, (uint32_t)(*out_edx), (uintptr_t)((void *)(*out_ecx)), (uint32_t)(*out_eax), 0u, 0u, 0u, (uint32_t)(*out_edx), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uint32_t)(*out_edx), (uintptr_t)((void *)(*out_ecx)), (uint32_t)(*out_eax), 0u));
+    *out_eax = ((uint32_t)Sjis_do_char_is_double_byte_lead(-20, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((struct x_menu_conf1 *)(*out_eax)), 0u, (*out_edx), (uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, (*out_edx), (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((struct x_menu_conf1 *)(*out_eax))));
     return;
 }
 
 #undef Sjis_do_char_is_double_byte_lead
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Sjis_do_char_is_double_byte_lead_wrapper(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) Sjis_do_char_is_double_byte_lead_wrapper((a0), (void *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define Sjis_do_char_is_double_byte_lead_wrapper(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) Sjis_do_char_is_double_byte_lead_wrapper((a0), (void *)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

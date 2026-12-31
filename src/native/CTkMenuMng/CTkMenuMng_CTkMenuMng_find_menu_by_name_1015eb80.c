@@ -38,19 +38,19 @@ extern uintptr_t CTkMenuMng_GetMenuCtrlData(uintptr_t, uintptr_t, uintptr_t, uin
 extern uintptr_t CTkMenuMng_make_menu_key(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define CTkMenuMng_make_menu_key(sp, ...) (CTkMenuMng_make_menu_key)(__VA_ARGS__)
 #endif
-void CTkMenuMng_CTkMenuMng_find_menu_by_name(struct o_1015e910_0 *self, uintptr_t *arg1, uintptr_t in_esi, uintptr_t *out_edx)
+uintptr_t CTkMenuMng_CTkMenuMng_find_menu_by_name(struct o_1015e910_0 *self, struct o_10004f10_18 *arg1, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_100631b0_v20 *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_10023290_v5 *)(uintptr_t)(xi_my + (-32)))
 #else
     uintptr_t l_2c;
     uintptr_t l_28;
     uintptr_t l_24;
-    struct o_100631b0_v20 l_20;
+    struct o_10023290_v5 l_20;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -66,10 +66,10 @@ void CTkMenuMng_CTkMenuMng_find_menu_by_name(struct o_1015e910_0 *self, uintptr_
     l_24 = in_esi;
     l_28 = (uintptr_t)arg1;
     l_2c = (uintptr_t)(&l_20);
-    (((uint32_t)CTkMenuMng_make_menu_key(36, (uintptr_t)self, (uintptr_t)(&l_20), (uintptr_t)arg1, 0u, (uintptr_t)arg1, &pnx_callee_ecx, out_edx)), 0u);
+    (((uint32_t)CTkMenuMng_make_menu_key(-48, (uintptr_t)self, (uintptr_t)(&l_20), (uintptr_t)arg1, 0u, (uintptr_t)arg1, &pnx_callee_ecx, out_edx)), 0u);
     l_28 = (uintptr_t)(&l_20);
     *out_edx = (uintptr_t)(&l_20);
-    t1 = CTkMenuMng_GetMenuCtrlData(40, (uintptr_t)self, (uintptr_t)(&l_20), eax, 0u, 0u, edx, in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t1 = CTkMenuMng_GetMenuCtrlData(-44, (uintptr_t)self, (uintptr_t)(&l_20), eax, 0u, 0u, edx, in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t2 = (*out_edx);
     if (t1 == 0)
     {
@@ -81,7 +81,7 @@ void CTkMenuMng_CTkMenuMng_find_menu_by_name(struct o_1015e910_0 *self, uintptr_
         eax = t1;
         edx = t2;
         *out_edx = edx;
-        t3 = ((struct o_1015eb80_t3 *)CTkMenuCtrlData_GetDrawCtrlFrame(-40, eax, eax, eax, 0u, 0u, 0u, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
+        t3 = ((struct o_1015eb80_t3 *)CTkMenuCtrlData_GetDrawCtrlFrame(-36, eax, eax, eax, 0u, 0u, 0u, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
         t4 = (*out_edx);
         if (t3 == 0)
         {
@@ -97,7 +97,7 @@ void CTkMenuMng_CTkMenuMng_find_menu_by_name(struct o_1015e910_0 *self, uintptr_
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef CTkMenuCtrlData_GetDrawCtrlFrame
@@ -109,4 +109,4 @@ void CTkMenuMng_CTkMenuMng_find_menu_by_name(struct o_1015e910_0 *self, uintptr_
 #undef l_2c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuMng_CTkMenuMng_find_menu_by_name(a0, a1, a2, a3, a4) (XI_SP(a3) CTkMenuMng_CTkMenuMng_find_menu_by_name((struct o_1015e910_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))
+#define CTkMenuMng_CTkMenuMng_find_menu_by_name(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) CTkMenuMng_CTkMenuMng_find_menu_by_name((struct o_1015e910_0 *)(uintptr_t)(a0), (struct o_10004f10_18 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

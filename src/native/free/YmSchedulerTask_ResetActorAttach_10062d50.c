@@ -106,7 +106,7 @@ E_10062dad:
 E_10062dc0:
         *out_eax = (uint32_t)(uintptr_t)(self);
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t7 = (CMoAttachments_SetTarget(XI_CAST(unsigned char *, esi + 0x30u), arg2, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t7 = CMoAttachments_SetTarget(XI_CAST(unsigned char *, esi + 0x30u), arg2, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
         eax = t7;
     }
     else
@@ -114,7 +114,7 @@ E_10062dc0:
 E_10062db1:
         *out_eax = (uint32_t)(uintptr_t)(self);
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t6 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, esi + 0x30u), arg2, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t6 = CMoAttachments_SetCaster(XI_CAST(unsigned char *, esi + 0x30u), arg2, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
         eax = t6;
     }
     goto L_10062d5c;

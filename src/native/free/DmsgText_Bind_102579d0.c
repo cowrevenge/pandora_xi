@@ -5,7 +5,7 @@
 #include "DmsgText_swap_header_10257330.h"
 #include "DmsgText_swap_header_endian_10257400.h"
 
-void DmsgText_Bind(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t DmsgText_Bind(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -116,7 +116,7 @@ E_10257a25:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 L_10257a09: ;
 E_10257a09:
     eax = -cf + 1u - cf;
@@ -203,7 +203,7 @@ E_10257ac8:
         esi = t6;
 E_10257aeb:
         pnx_esp = pnx_sp0_src - 0x10u;
-        *out_eax = (DmsgText_swap_header_endian(esi, eax, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        *out_eax = DmsgText_swap_header_endian(esi, eax, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     }
 E_10257af4:
     if (ebx + 1u < xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (40)))
@@ -218,7 +218,7 @@ E_10257afd:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 L_10257b04: ;
 E_10257b04:
     xi_st32(self + (4), (uint32_t)(0u));
@@ -228,5 +228,5 @@ E_10257b07:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 }

@@ -7,7 +7,7 @@ void free_ms_p5_mp_test_fdiv_10317fb9(uint32_t pnx_entry, void *self, uintptr_t 
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -77,7 +77,7 @@ E_10317fd8:;
 L_10317fdd:;
 E_10317fdd:;
     *out_edx = edx;
-    free_ms_p5_test_fdiv_10317f7b(0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp);
+    free_ms_p5_test_fdiv_10317f7b(0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp);
     return;
     return;
 }

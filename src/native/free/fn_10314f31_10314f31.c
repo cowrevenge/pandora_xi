@@ -112,7 +112,7 @@ E_10314fdb:
     t14 = xi_ld16(pnx_sp0 + (-20));
     xi_st32(pnx_sp0 + (-236), (uint32_t)(t14));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd0u);
-    t15 = free_loctotime_t_10319c9b(0u, XI_CAST(unsigned char *, ecx), t14, t13, t12, t11, t10, t9, eax, in_ebx, edi, edx, esi, in_ebx, edi, esi, (pnx_esp - 0x20u), t14, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t15 = free_loctotime_t_10319c9b(0u, XI_CAST(unsigned char *, ecx), t11, t10, t9, eax, t13, t12, eax, in_ebx, edi, edx, esi, in_ebx, edi, esi, (pnx_esp - 0x20u), t14, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     eax = t15;
 E_10314fff:
     if (arg1 != 0u)

@@ -14,7 +14,7 @@ void FsSkb__GetCurrentKeyTableData_wrapper_shared_step(struct o_101afb40_0 *para
             ;
         case 4:
             param_2 = 0;
-            if (param_1->a_0[9].f_0 != 1)
+            if (param_1->f_24 != 1)
             {
                 *out_eax = 1;
                 return;

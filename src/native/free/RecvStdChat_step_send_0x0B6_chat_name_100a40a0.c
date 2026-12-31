@@ -53,7 +53,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t3;
 E_100a40b5:
     pnx_esp = pnx_sp0_src - 0x4u;
-    send_0x0B6_chat_name(arg1, 3u, 0u, eax, 9u, 0u, 0u, in_df, arg1, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    send_0x0B6_chat_name(0u, eax, arg1, 3u, 0u, 0u, 0u, in_df, arg1, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_100a40c4:
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -85,7 +85,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t6;
 E_100a40ed:
     pnx_esp = pnx_sp0_src - 0x4u;
-    send_0x0B6_chat_name(arg1, 3u, 0u, eax, 9u, 0u, 0u, in_df, eax, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    send_0x0B6_chat_name(0u, eax, arg1, 3u, 0u, 0u, 0u, in_df, eax, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_100a40fc:
     *out_esi = in_esi;
     *out_edi = in_edi;

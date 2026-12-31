@@ -9,7 +9,7 @@ void WeatherRes_IsTimeKeyName(struct o_10189bd0_0 *param_1, uintptr_t *out_eax, 
     uintptr_t uVar2;
     uintptr_t iVar3;
     _Bool bVar4;
-    uVar1 = param_1->a_0[8].f_0;
+    uVar1 = param_1->a_0[8];
     if (param_1->f_28 == 0)
     {
         iVar3 = 0;

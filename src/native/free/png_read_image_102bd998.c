@@ -58,7 +58,7 @@ void png_read_image(uintptr_t *arg2, uint32_t in_ebx, uint32_t in_edx, uintptr_t
         L_102bd9c6:;
             *out_ebx = (uintptr_t)ebx;
             *out_eax = eax;
-            t5 = (png_read_row(-32, 0x0u, (uintptr_t)((void *)ecx), (uintptr_t)esi, *ebx, 0u, edi, edx, (uintptr_t)esi, (uintptr_t)ebx, edi, (uintptr_t)esi, (uintptr_t)esi, *ebx, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)esi, *ebx, 0u), (*out_eax));
+            t5 = (png_read_row(-36, 0x0u, (uintptr_t)((void *)ecx), (uintptr_t)esi, *ebx, 0u, edi, edx, (uintptr_t)esi, (uintptr_t)ebx, edi, (uintptr_t)esi, (uintptr_t)esi, *ebx, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)esi, *ebx, 0u), (*out_eax));
             t6 = ((void *)(*out_ecx));
             t7 = (uint32_t)(*out_edx);
             arg_0x4 = (uint32_t)(((uint32_t)arg_0x4) - 1u);

@@ -3,7 +3,7 @@
 #include "sqgxDrawShadowVolume_step_sqsnShadowVolumeSetPass_102982c0.h"
 #include "sqsnShadowVolumeSetPass_10297ce0.h"
 
-void sqgxDrawShadowVolume_step_sqsnShadowVolumeSetPass(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t sqgxDrawShadowVolume_step_sqsnShadowVolumeSetPass(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
@@ -94,5 +94,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_10298349:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

@@ -9,7 +9,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-uint32_t net_global_state_small(uint32_t pnx_entry, uintptr_t self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, struct o_10017c20_13 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t net_global_state_small(uint32_t pnx_entry, uintptr_t self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, struct o_10017c20_3 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -65,4 +65,4 @@ E_100dc108:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define net_global_state_small(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a6) net_global_state_small(((a0) == 0x100dc108u ? 1u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_10017c20_13 *)(uintptr_t)(a5), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define net_global_state_small(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a6) net_global_state_small(((a0) == 0x100dc108u ? 1u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_10017c20_3 *)(uintptr_t)(a5), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

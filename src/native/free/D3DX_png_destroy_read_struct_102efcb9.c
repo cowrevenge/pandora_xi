@@ -15,7 +15,7 @@
 extern void D3DX_png_read_destroy(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define D3DX_png_read_destroy(sp, ...) (D3DX_png_read_destroy)(__VA_ARGS__)
 #endif
-void D3DX_png_destroy_read_struct(struct o_102efcb9_v10 **arg1, void **arg2, uint32_t *arg3, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void D3DX_png_destroy_read_struct(struct o_102efcb9_v10 **arg1, void **arg2, void **arg3, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -27,7 +27,7 @@ void D3DX_png_destroy_read_struct(struct o_102efcb9_v10 **arg1, void **arg2, uin
     uint32_t edx = in_edx;
     void *esi;
     struct o_102efcb9_v10 *loc_8;
-    uintptr_t loc_c;
+    void *loc_c;
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
@@ -56,11 +56,11 @@ void D3DX_png_destroy_read_struct(struct o_102efcb9_v10 **arg1, void **arg2, uin
     }
     if (arg3 == 0)
     {
-        loc_c = 0u;
+        loc_c = 0;
     }
     else
     {
-        eax = *arg3;
+        eax = (uintptr_t)(*arg3);
         loc_c = *arg3;
     }
     if (loc_8 == 0)
@@ -73,7 +73,7 @@ void D3DX_png_destroy_read_struct(struct o_102efcb9_v10 **arg1, void **arg2, uin
         *out_eax = eax;
         *out_ecx = 0u;
         *out_edx = in_edx;
-        t1 = (D3DX_png_read_destroy(-20, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)loc_8, (uintptr_t)esi, loc_c, eax, 0u, 0u, in_edi, edx, (uintptr_t)esi, (uintptr_t)esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+        t1 = (D3DX_png_read_destroy(-40, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)loc_8, (uintptr_t)loc_c, (uintptr_t)loc_c, eax, 0u, 0u, in_edi, edx, (uintptr_t)esi, (uintptr_t)esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
         t2 = (*out_ecx);
         t3 = (uint32_t)(*out_edx);
         eax = t1;
@@ -84,7 +84,7 @@ void D3DX_png_destroy_read_struct(struct o_102efcb9_v10 **arg1, void **arg2, uin
     {
         *out_eax = eax;
         *out_edx = edx;
-        t4 = (XI_AT(-28) D3DX_png_destroy_struct((uintptr_t)esi, eax, out_ecx, out_edx));
+        t4 = (XI_AT(-32) D3DX_png_destroy_struct((uintptr_t)esi, eax, out_ecx, out_edx));
         t5 = (uint32_t)(*out_edx);
         *arg2 = 0;
         eax = t4;
@@ -95,17 +95,17 @@ void D3DX_png_destroy_read_struct(struct o_102efcb9_v10 **arg1, void **arg2, uin
     {
         *out_eax = eax;
         *out_edx = edx;
-        t6 = (XI_AT(-32) D3DX_png_destroy_struct(loc_c, eax, out_ecx, out_edx));
+        t6 = (XI_AT(-32) D3DX_png_destroy_struct((uintptr_t)loc_c, eax, out_ecx, out_edx));
         t7 = (uint32_t)(*out_edx);
-        *arg3 = 0u;
+        *arg3 = 0;
         eax = t6;
-        ecx = loc_c;
+        ecx = (uintptr_t)loc_c;
         edx = t7;
     }
     if (loc_8 != 0)
     {
         *out_edx = edx;
-        (XI_AT(-32) D3DX_png_destroy_struct((uintptr_t)loc_8, eax, out_ecx, out_edx));
+        (XI_AT(-20) D3DX_png_destroy_struct((uintptr_t)loc_8, eax, out_ecx, out_edx));
         t8 = (uint32_t)(*out_edx);
         *arg1 = 0;
         edx = t8;
@@ -117,4 +117,4 @@ void D3DX_png_destroy_read_struct(struct o_102efcb9_v10 **arg1, void **arg2, uin
 #undef D3DX_png_read_destroy
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_destroy_read_struct(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) D3DX_png_destroy_read_struct((struct o_102efcb9_v10 **)(uintptr_t)(a0), (void **)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define D3DX_png_destroy_read_struct(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) D3DX_png_destroy_read_struct((struct o_102efcb9_v10 **)(uintptr_t)(a0), (void **)(uintptr_t)(a1), (void **)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

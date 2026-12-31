@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "gcPMsgDebug_inner_step_b_shared_step_10067160.h"
 
-struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, struct o_10067160_1 *arg2, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, struct o_10024a70_8 *arg2, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -42,7 +42,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    struct o_10067160_1 *t5;
+    struct o_10024a70_8 *t5;
     uintptr_t t6;
     uintptr_t t7;
     uint32_t t8;
@@ -52,7 +52,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 1:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -71,7 +71,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 2:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -90,7 +90,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 3:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -109,7 +109,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 4:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -128,7 +128,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 5:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -147,7 +147,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 6:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -166,7 +166,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 7:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -185,7 +185,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 8:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -204,7 +204,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 9:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -223,7 +223,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 10:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -242,7 +242,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 11:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -261,7 +261,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 12:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -280,7 +280,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 13:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -299,7 +299,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 14:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -318,7 +318,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 15:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -337,7 +337,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 16:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -356,7 +356,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 17:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -375,7 +375,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 18:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -394,7 +394,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 19:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -413,7 +413,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 20:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -432,7 +432,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 21:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -451,7 +451,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 22:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -470,7 +470,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 23:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -489,7 +489,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 24:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -508,7 +508,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 25:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -527,7 +527,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 26:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -546,7 +546,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 27:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -565,7 +565,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 28:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -584,7 +584,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 29:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -603,7 +603,7 @@ struct o_10003710_t3 *gcPMsgDebug_inner_step_b_shared_step(uint32_t pnx_entry, s
         case 30:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_10067160_1 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10024a70_8 *)(*out_edx));
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
@@ -707,14 +707,14 @@ E_100671fb:;
     ebx = (uintptr_t)arg2;
 L_100671ff:;
 E_100671ff:;
-    if ((uint8_t)(*((uint32_t *)ebx)) != g_1047bf4c.f_0)
+    if ((uint8_t)((struct o_10067160_v241 *)ebx)->f_0 != g_1047bf4c.f_0)
     {
-        ecx = *((uint32_t *)ebx);
-        edx = (uint8_t)(*((uint32_t *)ebx));
+        ecx = ((struct o_10067160_v241 *)ebx)->f_0;
+        edx = (uint8_t)((struct o_10067160_v241 *)ebx)->f_0;
         goto L_1006723c;
     }
-    ecx = *((uint32_t *)ebx);
-    edx = (uint8_t)(*((uint32_t *)ebx));
+    ecx = ((struct o_10067160_v241 *)ebx)->f_0;
+    edx = (uint8_t)((struct o_10067160_v241 *)ebx)->f_0;
 E_10067213:;
     t3 = (uint32_t)arg_0x4 + 1u;
     t4 = arg_0x4;
@@ -732,7 +732,7 @@ E_10067221:;
 E_10067229:;
     *out_ebp = ebp;
     *out_eax = eax;
-    t5 = ((struct o_10067160_1 *)(XI_AT(-36) gcPMsgDebug_inner_step_b_shared_step(0u, (struct o_10067160_1 *)eax, (uintptr_t)((uint32_t *)ebx), ebp, (uintptr_t)((uint32_t *)ebx), edi, esi, ebp, (uintptr_t)((uint32_t *)ebx), edi, esi, eax, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
+    t5 = ((struct o_10024a70_8 *)(XI_AT(-36) gcPMsgDebug_inner_step_b_shared_step(0u, (struct o_10024a70_8 *)((struct o_10067160_v241 *)ebx), (uintptr_t)((struct o_10067160_v241 *)ebx), ebp, (uintptr_t)((struct o_10067160_v241 *)ebx), edi, esi, ebp, (uintptr_t)((struct o_10067160_v241 *)ebx), edi, esi, eax, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
     arg_0x4 = (uint32_t)((uint32_t)esi - 1u);
     eax = (uintptr_t)t5;
     goto L_100671ff;
@@ -844,4 +844,4 @@ E_100672c9:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcPMsgDebug_inner_step_b_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a11) gcPMsgDebug_inner_step_b_shared_step(((a0) == 0x1006716eu ? 1u : (a0) == 0x1006718au ? 2u : (a0) == 0x1006719eu ? 3u : (a0) == 0x100671a2u ? 4u : (a0) == 0x100671aau ? 5u : (a0) == 0x100671b5u ? 6u : (a0) == 0x100671c2u ? 7u : (a0) == 0x100671ccu ? 8u : (a0) == 0x100671d0u ? 9u : (a0) == 0x100671d4u ? 10u : (a0) == 0x100671deu ? 11u : (a0) == 0x100671e4u ? 12u : (a0) == 0x100671e8u ? 13u : (a0) == 0x100671ecu ? 14u : (a0) == 0x100671f7u ? 15u : (a0) == 0x100671fbu ? 16u : (a0) == 0x100671ffu ? 17u : (a0) == 0x10067213u ? 18u : (a0) == 0x10067221u ? 19u : (a0) == 0x10067229u ? 20u : (a0) == 0x1006723cu ? 21u : (a0) == 0x10067244u ? 22u : (a0) == 0x1006724fu ? 23u : (a0) == 0x10067257u ? 24u : (a0) == 0x10067261u ? 25u : (a0) == 0x100672a0u ? 26u : (a0) == 0x100672a6u ? 27u : (a0) == 0x100672b4u ? 28u : (a0) == 0x100672bbu ? 29u : (a0) == 0x100672c9u ? 30u : 0u), (struct o_10067160_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))
+#define gcPMsgDebug_inner_step_b_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a11) gcPMsgDebug_inner_step_b_shared_step(((a0) == 0x1006716eu ? 1u : (a0) == 0x1006718au ? 2u : (a0) == 0x1006719eu ? 3u : (a0) == 0x100671a2u ? 4u : (a0) == 0x100671aau ? 5u : (a0) == 0x100671b5u ? 6u : (a0) == 0x100671c2u ? 7u : (a0) == 0x100671ccu ? 8u : (a0) == 0x100671d0u ? 9u : (a0) == 0x100671d4u ? 10u : (a0) == 0x100671deu ? 11u : (a0) == 0x100671e4u ? 12u : (a0) == 0x100671e8u ? 13u : (a0) == 0x100671ecu ? 14u : (a0) == 0x100671f7u ? 15u : (a0) == 0x100671fbu ? 16u : (a0) == 0x100671ffu ? 17u : (a0) == 0x10067213u ? 18u : (a0) == 0x10067221u ? 19u : (a0) == 0x10067229u ? 20u : (a0) == 0x1006723cu ? 21u : (a0) == 0x10067244u ? 22u : (a0) == 0x1006724fu ? 23u : (a0) == 0x10067257u ? 24u : (a0) == 0x10067261u ? 25u : (a0) == 0x100672a0u ? 26u : (a0) == 0x100672a6u ? 27u : (a0) == 0x100672b4u ? 28u : (a0) == 0x100672bbu ? 29u : (a0) == 0x100672c9u ? 30u : 0u), (struct o_10024a70_8 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

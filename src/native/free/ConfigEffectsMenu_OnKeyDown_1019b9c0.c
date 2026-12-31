@@ -7,7 +7,7 @@
 #include "config_get_value_10193850.h"
 #include "lockstyle_set_101a8030.h"
 
-void ConfigEffectsMenu_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ConfigEffectsMenu_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -68,15 +68,15 @@ uint32_t eax;
     case 0x1019bad2u: edx = xi_ld8(XI_PTR(unsigned char *, 0x1019bb20u + (uint32_t)(int16_t)arg2 - 1u)); goto L_1019bad2;
     default: XI_TRAP(0x1019b9eau, "switch");
     }
-    return;
+    return 0;
 L_1019b9f1: ;
     t29 = (uint16_t)arg2 != 1u;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t30 = (FsConfig_setConfigValue(0xbeu, t29, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t30 = (FsConfig_setConfigValue(0xbeu, t29, (pnx_sp0_src - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t31 = (*out_edx);
     *out_edx = t31;
-    return;
+    return t30;
 L_1019ba0c: ;
     t17 = (uint16_t)arg2 == 4u;
     *out_ecx = (uint32_t)(int16_t)arg2 - 1u;
@@ -88,7 +88,7 @@ L_1019ba0c: ;
     *out_ecx = t19;
     *out_edx = t20;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (FsConfig_setConfigValue(0xbfu, t17, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    (FsConfig_setConfigValue(0xbfu, t17, (pnx_sp0_src - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     if (t17 != 1u)
@@ -103,24 +103,24 @@ L_1019ba0c: ;
     if (edi == 1u) goto L_1019ba4f;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t23 = lockstyle_set(XI_CAST(unsigned char *, (*out_ecx)), 4u, 0u, 0u, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), 0u, out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t23 = lockstyle_set(XI_CAST(unsigned char *, (*out_ecx)), 4u, 0u, 0u, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x14u), 0u, out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t24 = (*out_edx);
     *out_edx = t24;
-    return;
+    return t23;
 L_1019ba4f: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
     t25 = lockstyle_set(XI_CAST(unsigned char *, (*out_ecx)), 1u, 0u, 0u, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), 0u, out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t26 = (*out_edx);
     *out_edx = t26;
-    return;
+    return t25;
 L_1019ba5d: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
     t27 = lockstyle_set(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), 0u, out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t28 = (*out_edx);
     *out_edx = t28;
-    return;
+    return t27;
 L_1019ba6b: ;
     t14 = (uint16_t)arg2 == 5u;
     *out_edx = edx;
@@ -128,7 +128,7 @@ L_1019ba6b: ;
     t15 = (FsConfig_setConfigValue(0xc0u, t14, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t16 = (*out_edx);
     *out_edx = t16;
-    return;
+    return t15;
 L_1019ba86: ;
     t11 = (edx & 0xffffff00u) | (uint16_t)arg2 != 7u;
     *out_eax = (in_eax & 0xffff0000u) | (uint16_t)arg2;
@@ -137,7 +137,7 @@ L_1019ba86: ;
     t12 = (config_flag_set(7u, t11, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t13 = (*out_edx);
     *out_edx = t13;
-    return;
+    return t12;
 L_1019ba9c: ;
     t8 = (uint16_t)arg2 == 9u;
     *out_edx = edx;
@@ -145,7 +145,7 @@ L_1019ba9c: ;
     t9 = (FsConfig_setConfigValue(0xc2u, t8, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t10 = (*out_edx);
     *out_edx = t10;
-    return;
+    return t9;
 L_1019bab7: ;
     t5 = (uint16_t)arg2 == 0xbu;
     *out_edx = t5;
@@ -153,7 +153,7 @@ L_1019bab7: ;
     t6 = (FsConfig_setConfigValue(0xc3u, t5, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t7 = (*out_edx);
     *out_edx = t7;
-    return;
+    return t6;
 L_1019bad2: ;
     t2 = (((in_eax & 0xffff0000u) | (uint16_t)arg2) & 0xffffff00u) | (uint16_t)arg2 != 0xdu;
     *out_eax = t2;
@@ -162,7 +162,7 @@ L_1019bad2: ;
     t3 = (config_flag_set(6u, t2, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t4 = (*out_edx);
     *out_edx = t4;
-    return;
+    return t3;
 L_1019bae8: ;
     if ((uint16_t)arg1 != 6u)
     {
@@ -181,5 +181,5 @@ L_1019bae8: ;
     }
 L_1019bafd: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

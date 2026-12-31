@@ -46,11 +46,11 @@ L_1031dd4a:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t1 = ((uint32_t)free_inc_1031dd13(-8, arg2, edi, 0u, out_ecx, out_edx));
+    t1 = ((uint32_t)free_inc_1031dd13(-16, arg2, edi, 0u, out_ecx, out_edx));
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    t4 = ((uint32_t)fn_103147f1(-16, t2, t1, edx, out_edx));
+    t4 = ((uint32_t)fn_103147f1(-20, t2, t1, edx, out_edx));
     t5 = (uint32_t)(*out_edx);
     if (t4 != 0u)
     {

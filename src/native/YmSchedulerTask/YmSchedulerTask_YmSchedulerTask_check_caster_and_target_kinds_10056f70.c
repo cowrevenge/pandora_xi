@@ -41,7 +41,7 @@ L_10056f8b: ;
     }
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = YmSchedulerTask_IsCasterKindOf(XI_CAST(unsigned char *, esi), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = YmSchedulerTask_IsCasterKindOf(XI_CAST(unsigned char *, esi), edx, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 != arg1)
     {

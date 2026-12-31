@@ -3,7 +3,7 @@
 #include "YmResource_EnableEffect_10176fb0.h"
 #include "YmResource_YmResource_GetRootParent_10072240.h"
 
-void YmResource_EnableEffect(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t YmResource_EnableEffect(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -41,5 +41,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t6;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

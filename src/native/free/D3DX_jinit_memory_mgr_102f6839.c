@@ -41,7 +41,7 @@ uintptr_t D3DX_jinit_memory_mgr(void *self, struct o_102f6839_1 *arg1, uint32_t 
     t3 = (uint32_t)(*out_edx);
     *out_ecx = t2;
     *out_edx = t3;
-    t4 = ((struct o_102f6839_v13 *)D3DX_jpeg_get_small(-12, (uintptr_t)arg1, 0x50u, ecx, out_ecx));
+    t4 = ((struct o_102f6839_v13 *)D3DX_jpeg_get_small(-28, (uintptr_t)arg1, 0x50u, ecx, out_ecx));
     t5 = (uint32_t)(*out_ecx);
     t6 = (uint32_t)(*out_edx);
     if (t4 != 0)

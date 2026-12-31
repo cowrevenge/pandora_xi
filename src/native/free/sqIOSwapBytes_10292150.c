@@ -3,7 +3,7 @@
 #include "sqIOSwapBytes_10292150.h"
 #include "sq_debug_printf_102858b0.h"
 
-void sqIOSwapBytes(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqIOSwapBytes(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -34,11 +34,11 @@ uint32_t eax;
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t1 = sq_debug_printf(0x103b27fcu, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t1 = sq_debug_printf(0x103b27fcu, (pnx_sp0_src - 0x1cu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t2 = (*out_ecx);
             t3 = (*out_edx);
             pnx_esp = pnx_sp0_src - 0x10u;
-            sq_debug_printf(0x103bb0ccu, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            sq_debug_printf(0x103bb0ccu, (pnx_sp0_src - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         }
         if (arg_0xc == 0u)
         {
@@ -88,5 +88,5 @@ L_102921b5: ;
             eax = arg2 >> 1u;
         }
     }
-    return;
+    return eax;
 }

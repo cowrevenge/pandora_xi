@@ -5,7 +5,7 @@
 #include "YkWindows_ResetState_10210d60.h"
 #include "menu_fep_fn_1011ba40_1011ba40.h"
 
-void YkWndYesno_OnDestroyPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndYesno_OnDestroyPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -55,5 +55,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t6;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

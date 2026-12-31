@@ -138,7 +138,7 @@ E_100ea865:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(7u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t21 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_b(7u, 0u, 0u, 0u, 0u, (*out_eax), (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
+    t21 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_b(0u, 0u, 7u, 0u, 0u, (*out_eax), (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
     t22 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -166,7 +166,7 @@ E_100ea888:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(edi));
     *out_eax = t25;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t26 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_b(edi, t25, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), arg3 + 0x8cu, arg3 + 8u, (*out_eax), (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
+    t26 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_b(arg3 + 0x8cu, arg3 + 8u, edi, t25, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (*out_eax), (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
     t27 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -192,7 +192,7 @@ E_100ea8d0:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(7u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t13 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c(0u, XI_CAST(unsigned char *, ecx), 7u, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
+    t13 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c(0u, XI_CAST(unsigned char *, ecx), 0u, 0u, 7u, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t14 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -213,7 +213,7 @@ E_100ea8ea:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(edi));
     *out_eax = arg3 + 0x8cu;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t16 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-20))), edi, t15, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), arg3 + 0x8cu, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
+    t16 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-20))), arg3 + 0x8cu, 0u, edi, t15, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t17 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -240,7 +240,7 @@ E_100ea92c:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(edi));
     *out_eax = arg3 + 0x8cu;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t19 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-20))), edi, t18, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), arg3 + 0x8cu, arg3 + 8u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
+    t19 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-20))), arg3 + 0x8cu, arg3 + 8u, edi, t18, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t20 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -258,7 +258,7 @@ E_100ea974:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(7u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t8 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step(7u, 0xffffffffu, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax));
+    t8 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step(7u, 7u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax));
     t9 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -298,7 +298,7 @@ E_100ea9bc:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(7u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t3 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_a(7u, 0xffffffffu, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax));
+    t3 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_a(7u, 7u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax));
     t4 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

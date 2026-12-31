@@ -4,7 +4,7 @@
 #include "Mat4x4_float_math_routine_1027fee0.h"
 #include "SqMat44_float_math_routine_102805c0.h"
 
-void SqhiNode_logic_routine(struct o_102920b0_0 *arg1, uintptr_t arg2, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t SqhiNode_logic_routine(struct o_102920b0_0 *arg1, uintptr_t arg2, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -28,7 +28,7 @@ void SqhiNode_logic_routine(struct o_102920b0_0 *arg1, uintptr_t arg2, uint32_t 
     uintptr_t l_44;
     struct x_YmKeyFrame l_40;
 #endif
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -52,7 +52,7 @@ void SqhiNode_logic_routine(struct o_102920b0_0 *arg1, uintptr_t arg2, uint32_t 
     l_60 = (uintptr_t)(&arg1->p_24);
     *out_ecx = (uintptr_t)(&arg1->p_24);
     *out_edx = (uintptr_t)(&l_40);
-    (Mat4x4_float_math_routine((uintptr_t)(&arg1->p_24), (uintptr_t)(&arg1->p_b8), (struct o_10028170_0 *)(&l_40), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (Mat4x4_float_math_routine((uintptr_t)(&arg1->p_24), (uintptr_t)(&arg1->p_b8), (struct o_10028170_0 *)(&l_40), pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     if (arg1->f_6c == 0)
@@ -71,7 +71,7 @@ void SqhiNode_logic_routine(struct o_102920b0_0 *arg1, uintptr_t arg2, uint32_t 
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        t3 = ((XI_AT(-96) SqhiNode_logic_routine((struct o_102920b0_0 *)eax, arg2, in_edi, esi, out_eax, out_ecx, out_edx)), (*out_eax));
+        t3 = (XI_AT(-84) SqhiNode_logic_routine((struct o_102920b0_0 *)eax, arg2, in_edi, esi, out_eax, out_ecx, out_edx));
         t4 = (uint32_t)(*out_ecx);
         t5 = (*out_edx);
         eax = t3;
@@ -85,13 +85,13 @@ void SqhiNode_logic_routine(struct o_102920b0_0 *arg1, uintptr_t arg2, uint32_t 
         l_50 = esi;
         *out_eax = eax;
         *out_edx = edx;
-        t6 = ((XI_AT(-84) SqhiNode_logic_routine((struct o_102920b0_0 *)esi, arg2, in_edi, esi, out_eax, out_ecx, out_edx)), (*out_eax));
+        t6 = (XI_AT(-84) SqhiNode_logic_routine((struct o_102920b0_0 *)esi, arg2, in_edi, esi, out_eax, out_ecx, out_edx));
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef l_40
@@ -105,4 +105,4 @@ void SqhiNode_logic_routine(struct o_102920b0_0 *arg1, uintptr_t arg2, uint32_t 
 #undef l_60
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqhiNode_logic_routine(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) SqhiNode_logic_routine((struct o_102920b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define SqhiNode_logic_routine(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) SqhiNode_logic_routine((struct o_102920b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

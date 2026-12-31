@@ -18,7 +18,7 @@ void XiModelActor_XiModelActor_deleting_dtor(struct o_100c3fd0_0 *param_1, uint3
 {
     XI_ENTER
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (XiModelActor_dtor(-4, (uintptr_t)param_1, 0u, (*out_edx), 0u, 0u, 0u, 0u, out_edx), 0u);
+    *out_eax = (XiModelActor_dtor(-8, (uintptr_t)param_1, 0u, (*out_edx), 0u, 0u, 0u, 0u, out_edx), 0u);
     if ((param_2 & 1) != 0)
     {
         *out_eax = XI_CALL_AT(0, (uintptr_t)c_10028710, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)(*out_edx), 1u, (uintptr_t)in_esi);

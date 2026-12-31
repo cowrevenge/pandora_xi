@@ -13,7 +13,7 @@ void menu_roomlist_fn_100f97a0(uintptr_t param_1, uintptr_t *out_eax, uintptr_t 
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t uVar1;
-    uVar1 = (menu_roomlist_fn_100f9760((uintptr_t)((struct o_100f97a0_1 *)(*out_eax)), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    uVar1 = (menu_roomlist_fn_100f9760((uintptr_t)((struct o_100f9760_0 *)(*out_eax)), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     *out_eax = (uint32_t)(uVar1 & 1);
     return;
 }

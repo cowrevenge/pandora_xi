@@ -7,12 +7,12 @@
 #ifdef XI_JUDGE32
 #include "free_lock_1031d016_1031d016.h"
 #ifdef XI_STACK
-#define free_lock_1031d016(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) (free_lock_1031d016)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
+#define free_lock_1031d016(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(free_lock_1031d016)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
 #else
-#define free_lock_1031d016(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) (free_lock_1031d016)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
+#define free_lock_1031d016(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(free_lock_1031d016)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
 #endif
 #else
-extern void free_lock_1031d016(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+extern uintptr_t free_lock_1031d016(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define free_lock_1031d016(sp, ...) (free_lock_1031d016)(__VA_ARGS__)
 #endif
 uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
@@ -47,7 +47,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -60,7 +60,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
             *out_esi = l_8;
             goto E_1031859e;
         case 2:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -73,7 +73,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
             *out_esi = l_8;
             goto E_103185ad;
         case 3:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -86,7 +86,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
             *out_esi = l_8;
             goto E_103185ba;
         case 4:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -99,7 +99,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
             *out_esi = l_8;
             goto E_103185bf;
         case 5:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -112,7 +112,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
             *out_esi = l_8;
             goto E_103185ca;
         case 6:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -125,7 +125,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
             *out_esi = l_8;
             goto E_103185ce;
         case 7:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -138,7 +138,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
             *out_esi = l_8;
             goto E_103185dd;
         case 8:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -150,7 +150,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
             *out_esi = l_8;
             goto E_103185e3;
         case 9:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             edi = machine_edi;
@@ -167,7 +167,7 @@ uintptr_t ctrlevent_capture(uint32_t pnx_entry, void *self, uint32_t arg1, uintp
     }
 E_1031858a:;
     *out_ebx = 1u;
-    *out_eax = (free_lock_1031d016(-20, 0x0u, (uintptr_t)self, 1u, in_ebp, in_ebx, edi, in_edx, esi, edi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    *out_eax = ((uint32_t)free_lock_1031d016(-20, 0x0u, (uintptr_t)self, 1u, in_ebp, in_ebx, edi, in_edx, esi, edi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t1 = (uint32_t)(*out_edx);
     if (arg1 != 0u)
     {

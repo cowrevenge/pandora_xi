@@ -5,10 +5,10 @@
 void CYyModel_Destructor_shared_step_a(struct o_100252f0_0 *self, uintptr_t *out_ecx)
 {
     XI_ENTER
-    struct o_10025260_v32 **eax;
+    struct o_1000c0b0_3 **eax;
     uintptr_t ecx;
-    struct o_10025260_v32 **t1;
-    struct o_10025260_v32 *t2;
+    struct o_1000c0b0_3 **t1;
+    struct o_1000c0b0_3 *t2;
     uint32_t t3;
     t1 = self->f_4;
     self->f_0 = (uintptr_t)c_1032a460;

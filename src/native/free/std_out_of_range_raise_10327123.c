@@ -5,8 +5,10 @@
 #include "std_out_of_range_copy_ctor_1032715c.h"
 #include "std_out_of_range_deleting_dtor_10327140.h"
 
-void std_out_of_range_raise(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t std_out_of_range_raise(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -33,7 +35,7 @@ E_10327123:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
 
-    *out_eax = (uint32_t)(uintptr_t)((std_out_of_range_copy_ctor((uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    *out_eax = (uint32_t)(uintptr_t)((std_out_of_range_copy_ctor((uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t1 = (*out_ecx);
     t2 = (*out_edx);
     ecx = t1;
@@ -50,5 +52,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     t5 = (*out_edx);
     *out_ebp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
     *out_edx = t5;
-    std_out_of_range_deleting_dtor(XI_CAST(unsigned char *, t5), t4, t5, pnx_esp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    return std_out_of_range_deleting_dtor(XI_CAST(unsigned char *, t5), t4, t5, pnx_esp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));        
 }

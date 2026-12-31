@@ -2,13 +2,13 @@
 #define XI_TYPED
 #include "XiActor_forward_inner_step_1009af20.h"
 
-uint32_t XiActor_forward_inner_step(struct o_1009af20_0 *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t XiActor_forward_inner_step(struct o_1005e700_0 *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint32_t eax;
     uint32_t loc_4;
     uint32_t t1;
-    t1 = g_10364488[(int32_t)(((uint32_t)self->f_138 >> 0x1bu) & 0xfu)];
-    if (((int32_t)g_10364488[(int32_t)(((uint32_t)self->f_138 >> 0x1bu) & 0xfu)]) <= 0)
+    t1 = g_10364488[(int32_t)((self->f_138 >> 0x1bu) & 0xfu)];
+    if (((int32_t)g_10364488[(int32_t)((self->f_138 >> 0x1bu) & 0xfu)]) <= 0)
     {
         goto L_1009af52;
     }
@@ -29,4 +29,4 @@ L_1009af5a:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_forward_inner_step(a0, a1, a2, a3) XiActor_forward_inner_step((struct o_1009af20_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define XiActor_forward_inner_step(a0, a1, a2, a3) XiActor_forward_inner_step((struct o_1005e700_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

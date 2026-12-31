@@ -3,7 +3,7 @@
 #include "D3DX_start_pass_2_quant_10307821.h"
 #include "D3DX_init_error_limit_1030776e.h"
 
-void D3DX_start_pass_2_quant(unsigned char *self, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t D3DX_start_pass_2_quant(unsigned char *self, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -144,7 +144,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 edx = t17;
                 *out_ecx = ecx;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                t18 = (D3DX_init_error_limit(esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t18 = (D3DX_init_error_limit(esi, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t19 = (*out_ecx);
                 t20 = (*out_edx);
                 eax = t18;
@@ -185,5 +185,5 @@ L_10307903: ;
         xi_st8(XI_PTR(unsigned char *, edi) + (28), (uint8_t)(0u));
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

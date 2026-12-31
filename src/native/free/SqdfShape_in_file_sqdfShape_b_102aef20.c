@@ -23,27 +23,27 @@ void SqdfShape_in_file_sqdfShape_b(struct o_102aef20_0 *param_1, uintptr_t *out_
     {
         if (((param_1->f_34 & 1) != 0) && (param_1->f_18 != 0))
         {
-            *out_eax = ((uint32_t)sqMemFree(-16, param_1->f_18, (uintptr_t)(&g_103bf324), 0x54, 0u, out_eax, &pnx_callee_ecx, out_edx));
+            *out_eax = ((uint32_t)sqMemFree(-24, param_1->f_18, (uintptr_t)(&g_103bf324), 0x54, 0u, out_eax, &pnx_callee_ecx, out_edx));
             param_1->f_18 = 0;
         }
         if (((param_1->f_34 & 2) != 0) && (param_1->f_1c != 0))
         {
-            *out_eax = ((uint32_t)sqMemFree(-16, param_1->f_1c, (uintptr_t)(&g_103bf324), 0x56, 0u, out_eax, &pnx_callee_ecx, out_edx));
+            *out_eax = ((uint32_t)sqMemFree(-24, param_1->f_1c, (uintptr_t)(&g_103bf324), 0x56, 0u, out_eax, &pnx_callee_ecx, out_edx));
             param_1->f_1c = 0;
         }
         if (((param_1->f_34 & 4) != 0) && (param_1->f_14 != 0))
         {
-            *out_eax = ((uint32_t)sqMemFree(-16, param_1->f_14, (uintptr_t)(&g_103bf324), 0x58, 0u, out_eax, &pnx_callee_ecx, out_edx));
+            *out_eax = ((uint32_t)sqMemFree(-24, param_1->f_14, (uintptr_t)(&g_103bf324), 0x58, 0u, out_eax, &pnx_callee_ecx, out_edx));
             param_1->f_14 = 0;
         }
         if (((param_1->f_34 & 8) != 0) && (param_1->f_24 != 0))
         {
-            *out_eax = ((uint32_t)sqMemFree(-16, param_1->f_24, (uintptr_t)(&g_103bf324), 0x5a, 0u, out_eax, &pnx_callee_ecx, out_edx));
+            *out_eax = ((uint32_t)sqMemFree(-24, param_1->f_24, (uintptr_t)(&g_103bf324), 0x5a, 0u, out_eax, &pnx_callee_ecx, out_edx));
             param_1->f_24 = 0;
         }
         if (((param_1->f_34 & 0x10) != 0) && (param_1->f_20 != 0))
         {
-            *out_eax = ((uint32_t)sqMemFree(-16, param_1->f_20, (uintptr_t)(&g_103bf324), 0x5c, 0u, out_eax, &pnx_callee_ecx, out_edx));
+            *out_eax = ((uint32_t)sqMemFree(-24, param_1->f_20, (uintptr_t)(&g_103bf324), 0x5c, 0u, out_eax, &pnx_callee_ecx, out_edx));
             param_1->f_20 = 0;
         }
         param_1->f_1c = 0;

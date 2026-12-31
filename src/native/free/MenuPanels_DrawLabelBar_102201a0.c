@@ -19,9 +19,9 @@ void MenuPanels_DrawLabelBar(uint32_t param_1, uint32_t param_2, uint32_t param_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, 0u), param_3, in_edi, in_esi, 2155905152u, 0u, 0u, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x18u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
-      *out_eax = (YkCommon_DrawFractionItem1A(XI_CAST(unsigned char *, param_1 + 0x18), param_2 + 8, param_4, param_2 + 8, (pnx_esp - 0x14u), &pnx_callee_ecx), 0u);
-      *out_eax = (draw_string(param_1 + 0x10, param_2, param_5, 0x80808080, 0u, 0u, in_edi, in_esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    *out_eax = YmMenuShape_Draw(0u, XI_CAST(unsigned char *, param_3), 0u, in_edi, in_esi, 2155905152u, 0u, 0u, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x20u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      *out_eax = (YkCommon_DrawFractionItem1A(XI_CAST(unsigned char *, (uint32_t)((in_esi + 8u))), 0, param_1 + 0x18, param_2 + 8, (pnx_sp0_src - 0x1cu), &pnx_callee_ecx), 0u);
+      *out_eax = (draw_string(param_1 + 0x10, param_2, param_5, 0x80808080, 0u, 0u, in_edi, in_esi, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x2cu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       return;
 /* COW_LIFTED END */
 }

@@ -5,12 +5,14 @@
 
 void FaqHelp_ResetEntryCtor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
+
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (FaqHelp_Reset(XI_CAST(uint32_t *, param_1), &pnx_callee_eax), 0u);
+    (FaqHelp_Reset(XI_CAST(uint32_t *, param_1), param_1, &pnx_callee_eax, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

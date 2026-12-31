@@ -4,7 +4,7 @@
 #include "pnx_simd.h"
 #include "x3d_D3DXPlaneNormalize_10302728.h"
 
-void x3d_D3DXMatrixReflect(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t x3d_D3DXMatrixReflect(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -67,5 +67,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
     { /* movq qword ptr [eax + 0x38], mm7 */ uint32_t A = arg1 + 0x38u; xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[7])); }
     { /* femms  */  }
     *out_edx = t1;
-    return;
+    return arg1;
 }

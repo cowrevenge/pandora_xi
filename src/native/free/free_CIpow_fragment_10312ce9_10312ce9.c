@@ -5,7 +5,7 @@
 
 uint32_t free_CIpow_fragment_10312ce9(uint32_t a, uint32_t b, uint32_t c, uint32_t d, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -17,7 +17,7 @@ uint32_t free_CIpow_fragment_10312ce9(uint32_t a, uint32_t b, uint32_t c, uint32
      * and edx as set above.  The call pushes the continuation address 0x10312cf2, so
      * when it returns we are logically at 0x10312cf2 with esp == (uint32_t)(pnx_sp0_src + (uint32_t)(-4)).
      */
-    *out_eax = free_fload_withFB_1031b1c5(0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u);
+    *out_eax = free_fload_withFB_1031b1c5(0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u);
 
     /* Fall through / tail call to 0x10312cf2.
      * The continuation expects the original four stack arguments above its own return

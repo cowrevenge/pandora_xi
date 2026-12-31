@@ -5,8 +5,8 @@
 void YkWndBazarBuyCtrl_ctor(struct o_101ddf90_0 *param_1)
 {
     param_1->f_c = (uint8_t)0;
-    param_1->a_0[0].f_0 = (uintptr_t)c_10338ea4;
-    param_1->a_0[2].f_0 = 0;
+    param_1->a_0[0] = (uintptr_t)c_10338ea4;
+    param_1->a_0[2] = 0;
     param_1->f_d = (uint8_t)0;
     return;
 }

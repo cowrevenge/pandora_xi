@@ -1,31 +1,59 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a6610.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a6610 */
+#define XI_TYPED
 #include "menu_mcrselop_fn_101a6610_101a6610.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 
-void menu_mcrselop_fn_101a6610(struct menu_mcrselop *self, uint32_t arg1, uint32_t pnx_sp0_src)
+void menu_mcrselop_fn_101a6610(struct o_101a6610_0 *self, struct o_1006b7a0_0 *arg1)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
-uint32_t t1;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uint16_t *)(uintptr_t)(xi_my + (-8)))
+#define l_6 (*(uint16_t *)(uintptr_t)(xi_my + (-6)))
+#define l_4 (*(uint16_t *)(uintptr_t)(xi_my + (-4)))
+#define l_2 (*(uint16_t *)(uintptr_t)(xi_my + (-2)))
+#else
+    uintptr_t l_18;
+    uintptr_t l_14;
+    uint32_t l_10;
+    uint32_t l_c;
+    uint16_t l_8;
+    uint16_t l_6;
+    uint16_t l_4;
+    uint16_t l_2;
+#endif
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
-;
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(1u));
-    xi_st16(pnx_sp0 + (-8), (uint16_t)(0u));
-    xi_st16(pnx_sp0 + (-6), (uint16_t)(0u));
-    xi_st16(pnx_sp0 + (-4), (uint16_t)(0u));
-    xi_st16(pnx_sp0 + (-2), (uint16_t)(0u));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(1u));
-    t1 = (self->field_0x1c) + 1u;
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(t1));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t1, 1u, 1u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_edx), 0u);
-    t2 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8));
-    t3 = xi_ld16(pnx_sp0 + (-6));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t2));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)((uint32_t)(int16_t)t3));
+    l_c = 1u;
+    l_8 = (uint16_t)0u;
+    l_6 = (uint16_t)0u;
+    l_4 = (uint16_t)0u;
+    l_2 = (uint16_t)0u;
+    l_10 = 1u;
+    t1 = (uint32_t)self->a_0[0].f_1c + 1u;
+    l_14 = t1;
+    l_18 = (uintptr_t)(&l_8);
+    ((XI_AT(-28) CTkMenuCtrlData_GetButtonLocate((struct o_10118900_0 *)self->a_0[0].f_8, 1u, (struct o_1003e450_2 *)(&l_8), t1, 1u, 0u, 0u, 0u, &pnx_callee_edx)), 0u);
+    t2 = (uint32_t)((int16_t)l_8);
+    t3 = l_6;
+    arg1->f_0 = t2;
+    arg1->f_4 = (uint32_t)((uint32_t)((int16_t)t3));
     return;
 }
+
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_2
+#undef l_4
+#undef l_6
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_mcrselop_fn_101a6610(a0, a1, a2) (XI_SP(a2) menu_mcrselop_fn_101a6610((struct o_101a6610_0 *)(uintptr_t)(a0), (struct o_1006b7a0_0 *)(uintptr_t)(a1)))

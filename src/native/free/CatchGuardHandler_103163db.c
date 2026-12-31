@@ -22,7 +22,7 @@ void CatchGuardHandler(uintptr_t param_1, struct o_1010ba90_v2 *param_2, uint32_
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = ((uint32_t)free_InternalCxxFrameHandler_10320fb3(-36, 0x0u, param_1, param_2->f_8, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fs_base, in_ebp, in_ebx, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = ((uint32_t)free_InternalCxxFrameHandler_10320fb3(-40, 0x0u, param_1, param_2->f_8, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fs_base, in_ebp, in_ebx, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
 }
 

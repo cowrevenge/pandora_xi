@@ -33,7 +33,7 @@ L_1006b0a1: ;
         *out_edx = edx;
         t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (8));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t3 = (CMoDistModelElem_forward_indirect_forward_helper_shared_step(0u, XI_CAST(unsigned char *, ecx), in_esi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t3 = (CMoDistModelElem_forward_indirect_forward_helper_shared_step(0u, XI_CAST(unsigned char *, ecx), in_esi, in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t4 = (*out_edx);
         if (t2 != 0u)
         {
@@ -47,6 +47,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = edx;
-    CMoDistModelElem_forward_indirect_forward_helper_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self + 4u), in_esi, in_esi, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
+    CMoDistModelElem_forward_indirect_forward_helper_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self + 4u), in_esi, in_esi, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 }

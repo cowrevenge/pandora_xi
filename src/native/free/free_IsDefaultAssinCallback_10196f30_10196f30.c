@@ -7,7 +7,7 @@ void free_IsDefaultAssinCallback_10196f30(uint32_t arg2, uint32_t in_eax, uintpt
     XI_ENTER
     uintptr_t eax;
     struct o_10196f30_v3 *ecx;
-    struct o_10196f30_v5 *t1;
+    struct o_100859d0_v5 *t1;
     uintptr_t t2;
     if (((uint8_t)arg2) == 0u)
     {

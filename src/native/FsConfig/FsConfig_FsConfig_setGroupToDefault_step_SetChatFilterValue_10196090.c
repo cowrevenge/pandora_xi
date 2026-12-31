@@ -4,14 +4,14 @@
 #include "SetChatFilterValue_10193bc0.h"
 #include "config_get_value_10193850.h"
 
-void FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue(struct o_10196090_0 *param_1, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
+void FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue(struct o_10195410_3 *param_1, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_ebx = (*out_ecx);
+    *out_ebx = (uintptr_t)((struct o_1007ec90_6 *)(*out_ecx));
     *out_edi = 1188u;
     uintptr_t uVar1;
     struct o_10196090_v3 *iVar2;
@@ -31,83 +31,83 @@ void FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue(struct o_101960
         iVar2->f_8 = uVar1;
         if (((int32_t)iVar2->f_24) != 0)
         {
-            *out_eax = ((XI_AT(-12) SetChatFilterValue(0u, 0, (*out_ecx), iVar2->f_4, uVar1, in_edi, (*out_edx), in_esi, (struct o_10193bc0_1 *)in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+            *out_eax = ((XI_AT(-28) SetChatFilterValue(0u, ((struct o_1007ec90_6 *)(*out_ecx)), iVar2->f_4, uVar1, uVar1, in_edi, (*out_edx), in_esi, (struct o_1007ec90_6 *)in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
         }
         iVar3 = ((uint32_t)iVar3) + 0x2c;
     }
     while (((uint32_t)iVar3) < 0x86d);
     iVar3 = (uintptr_t)param_1->f_4;
-    if (((int32_t)((struct o_10196090_v25 *)iVar3)->f_1aa8) == 0x43)
+    if (((int32_t)((struct o_10196090_v26 *)iVar3)->f_1aa8) == 0x43)
     {
         uVar1 = (config_get_value(171u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        ((struct o_10196090_v25 *)iVar3)->f_1aac = uVar1;
+        ((struct o_10196090_v26 *)iVar3)->f_1aac = uVar1;
     }
     else
     {
-        ((struct o_10196090_v25 *)iVar3)->f_1aac = ((struct o_10196090_v25 *)iVar3)->f_1ac4;
+        ((struct o_10196090_v26 *)iVar3)->f_1aac = ((struct o_10196090_v26 *)iVar3)->f_1ac4;
     }
-    if (((int32_t)((struct o_10196090_v25 *)iVar3)->f_1ac8) != 0)
+    if (((int32_t)((struct o_10196090_v26 *)iVar3)->f_1ac8) != 0)
     {
-        *out_eax = ((XI_AT(-12) SetChatFilterValue(0u, 0, (*out_ecx), ((struct o_10196090_v25 *)iVar3)->f_1aa8, ((struct o_10196090_v25 *)iVar3)->f_1aac, in_edi, (*out_edx), in_esi, (struct o_10193bc0_1 *)in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+        *out_eax = ((XI_AT(-28) SetChatFilterValue(0u, ((struct o_1007ec90_6 *)(*out_ecx)), ((struct o_10196090_v26 *)iVar3)->f_1aa8, ((struct o_10196090_v26 *)iVar3)->f_1aac, ((struct o_10196090_v26 *)iVar3)->f_1aac, in_edi, (*out_edx), in_esi, (struct o_1007ec90_6 *)in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     }
     iVar3 = (uintptr_t)param_1->f_4;
-    if (((int32_t)((struct o_10196090_v25 *)iVar3)->f_1e44) == 0x43)
+    if (((int32_t)((struct o_10196090_v26 *)iVar3)->f_1e44) == 0x43)
     {
         uVar1 = (config_get_value(171u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        ((struct o_10196090_v25 *)iVar3)->f_1e48 = uVar1;
+        ((struct o_10196090_v26 *)iVar3)->f_1e48 = uVar1;
     }
     else
     {
-        ((struct o_10196090_v25 *)iVar3)->f_1e48 = ((struct o_10196090_v25 *)iVar3)->f_1e60;
+        ((struct o_10196090_v26 *)iVar3)->f_1e48 = ((struct o_10196090_v26 *)iVar3)->f_1e60;
     }
-    if (((int32_t)((struct o_10196090_v25 *)iVar3)->f_1e64) != 0)
+    if (((int32_t)((struct o_10196090_v26 *)iVar3)->f_1e64) != 0)
     {
-        *out_eax = ((XI_AT(-12) SetChatFilterValue(0u, 0, (*out_ecx), ((struct o_10196090_v25 *)iVar3)->f_1e44, ((struct o_10196090_v25 *)iVar3)->f_1e48, in_edi, (*out_edx), in_esi, (struct o_10193bc0_1 *)in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+        *out_eax = ((XI_AT(-28) SetChatFilterValue(0u, ((struct o_1007ec90_6 *)(*out_ecx)), ((struct o_10196090_v26 *)iVar3)->f_1e44, ((struct o_10196090_v26 *)iVar3)->f_1e48, ((struct o_10196090_v26 *)iVar3)->f_1e48, in_edi, (*out_edx), in_esi, (struct o_1007ec90_6 *)in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     }
     iVar3 = (uintptr_t)param_1->f_4;
-    if (((int32_t)((struct o_10196090_v25 *)iVar3)->f_1ec8) == 0x43)
+    if (((int32_t)((struct o_10196090_v26 *)iVar3)->f_1ec8) == 0x43)
     {
         uVar1 = (config_get_value(171u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        ((struct o_10196090_v25 *)iVar3)->f_1ecc = uVar1;
+        ((struct o_10196090_v26 *)iVar3)->f_1ecc = uVar1;
     }
     else
     {
-        ((struct o_10196090_v25 *)iVar3)->f_1ecc = ((struct o_10196090_v25 *)iVar3)->f_1ee4;
+        ((struct o_10196090_v26 *)iVar3)->f_1ecc = ((struct o_10196090_v26 *)iVar3)->f_1ee4;
     }
-    if (((int32_t)((struct o_10196090_v25 *)iVar3)->f_1ee8) != 0)
+    if (((int32_t)((struct o_10196090_v26 *)iVar3)->f_1ee8) != 0)
     {
-        *out_eax = ((XI_AT(-12) SetChatFilterValue(0u, 0, (*out_ecx), ((struct o_10196090_v25 *)iVar3)->f_1ec8, ((struct o_10196090_v25 *)iVar3)->f_1ecc, in_edi, (*out_edx), in_esi, (struct o_10193bc0_1 *)in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+        *out_eax = ((XI_AT(-28) SetChatFilterValue(0u, ((struct o_1007ec90_6 *)(*out_ecx)), ((struct o_10196090_v26 *)iVar3)->f_1ec8, ((struct o_10196090_v26 *)iVar3)->f_1ecc, ((struct o_10196090_v26 *)iVar3)->f_1ecc, in_edi, (*out_edx), in_esi, (struct o_1007ec90_6 *)in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     }
     iVar3 = (uintptr_t)param_1->f_4;
-    if (((int32_t)((struct o_10196090_v25 *)iVar3)->f_22e8) == 0x43)
+    if (((int32_t)((struct o_10196090_v26 *)iVar3)->f_22e8) == 0x43)
     {
         uVar1 = (config_get_value(171u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        ((struct o_10196090_v25 *)iVar3)->f_22ec = uVar1;
+        ((struct o_10196090_v26 *)iVar3)->f_22ec = uVar1;
     }
     else
     {
-        ((struct o_10196090_v25 *)iVar3)->f_22ec = ((struct o_10196090_v25 *)iVar3)->f_2304;
+        ((struct o_10196090_v26 *)iVar3)->f_22ec = ((struct o_10196090_v26 *)iVar3)->f_2304;
     }
-    if (((int32_t)((struct o_10196090_v25 *)iVar3)->f_2308) != 0)
+    if (((int32_t)((struct o_10196090_v26 *)iVar3)->f_2308) != 0)
     {
-        *out_eax = ((XI_AT(-12) SetChatFilterValue(0u, 0, (*out_ecx), ((struct o_10196090_v25 *)iVar3)->f_22e8, ((struct o_10196090_v25 *)iVar3)->f_22ec, in_edi, (*out_edx), in_esi, (struct o_10193bc0_1 *)in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+        *out_eax = ((XI_AT(-28) SetChatFilterValue(0u, ((struct o_1007ec90_6 *)(*out_ecx)), ((struct o_10196090_v26 *)iVar3)->f_22e8, ((struct o_10196090_v26 *)iVar3)->f_22ec, ((struct o_10196090_v26 *)iVar3)->f_22ec, in_edi, (*out_edx), in_esi, (struct o_1007ec90_6 *)in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     }
     iVar3 = (uintptr_t)param_1->f_4;
-    if (((int32_t)((struct o_10196090_v25 *)iVar3)->f_2314) == 0x43)
+    if (((int32_t)((struct o_10196090_v26 *)iVar3)->f_2314) == 0x43)
     {
         uVar1 = (config_get_value(171u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        ((struct o_10196090_v25 *)iVar3)->f_2318 = uVar1;
+        ((struct o_10196090_v26 *)iVar3)->f_2318 = uVar1;
     }
     else
     {
-        ((struct o_10196090_v25 *)iVar3)->f_2318 = ((struct o_10196090_v25 *)iVar3)->f_2330;
+        ((struct o_10196090_v26 *)iVar3)->f_2318 = ((struct o_10196090_v26 *)iVar3)->f_2330;
     }
-    if (((int32_t)((struct o_10196090_v25 *)iVar3)->f_2334) != 0)
+    if (((int32_t)((struct o_10196090_v26 *)iVar3)->f_2334) != 0)
     {
-        *out_eax = ((XI_AT(-12) SetChatFilterValue(0u, 0, (*out_ecx), ((struct o_10196090_v25 *)iVar3)->f_2314, ((struct o_10196090_v25 *)iVar3)->f_2318, in_edi, (*out_edx), in_esi, (struct o_10193bc0_1 *)in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+        *out_eax = ((XI_AT(-28) SetChatFilterValue(0u, ((struct o_1007ec90_6 *)(*out_ecx)), ((struct o_10196090_v26 *)iVar3)->f_2314, ((struct o_10196090_v26 *)iVar3)->f_2318, ((struct o_10196090_v26 *)iVar3)->f_2318, in_edi, (*out_edx), in_esi, (struct o_1007ec90_6 *)in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a3) FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue((struct o_10196090_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a3) FsConfig_FsConfig_setGroupToDefault_step_SetChatFilterValue((struct o_10195410_3 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

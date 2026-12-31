@@ -23,7 +23,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_101a74c2: ;
             t1 = esi + (XI_GLOBAL(uint32_t, 0x106627e8u));
             pnx_esp = pnx_sp0_src - 0x8u;
-            (EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(arg1 + esi, t1, (XI_GLOBAL(uint32_t, 0x106627e8u)), arg1 + esi, &pnx_callee_edx), 0u);
+            EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(arg1 + esi, t1, (XI_GLOBAL(uint32_t, 0x106627e8u)), arg1 + esi, &pnx_callee_edx);
             if ((int32_t)(esi + 4u) < 80)
             {
                 esi = esi + 4u;

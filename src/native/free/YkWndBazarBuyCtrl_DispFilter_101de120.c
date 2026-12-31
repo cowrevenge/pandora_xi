@@ -66,7 +66,7 @@ L_101de143:;
     }
     t1 = ((uint32_t)ecx & 0xffff0000u) | ((struct o_100eafc0_v8 *)arg1)->f_0;
     *out_edx = arg1;
-    t2 = (XI_AT(-8) CTkEquip_IsEquipmentNo(g_105781a8, t1, (uintptr_t)((uint16_t *)eax), 0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (XI_AT(-12) CTkEquip_IsEquipmentNo(g_105781a8, t1, (uintptr_t)((uint16_t *)eax), 0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (*out_edx);
     if (((uint8_t)t2) == 0u)
     {

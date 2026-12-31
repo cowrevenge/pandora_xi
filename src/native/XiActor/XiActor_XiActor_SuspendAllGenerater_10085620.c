@@ -5,7 +5,7 @@
 #include "Generator_ClearSubobjectOrSetFlag_10053890.h"
 #include "YmGenerater_IsNever_100539e0.h"
 
-void XiActor_XiActor_SuspendAllGenerater(struct XiActor *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiActor_XiActor_SuspendAllGenerater(struct XiActor *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -102,7 +102,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 {
                     eax = xi_ld32(XI_PTR(unsigned char *, edi) + (176));
                     pnx_esp = pnx_sp0_src - 0xcu;
-                    t14 = (Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, edi), 0u, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+                    t14 = Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, edi), 0u, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
                     t15 = (*out_edx);
                     eax = t14;
                     edx = t15;
@@ -173,7 +173,7 @@ L_1008568c: ;
                 {
                     eax = xi_ld32(XI_PTR(unsigned char *, edi) + (176));
                     pnx_esp = pnx_sp0_src - 0xcu;
-                    t28 = (Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, edi), 0u, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+                    t28 = Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, edi), 0u, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
                     eax = t28;
                 }
                 else
@@ -190,5 +190,5 @@ L_1008568c: ;
         goto L_1008568c;
     }
 L_100856e5: ;
-    return;
+    return eax;
 }

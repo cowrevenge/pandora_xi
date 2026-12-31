@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void gcCacheSubmitQueryByAuctionItem2_inner_step(struct o_10103fc0_0 *dst, uint32_t val);
+void gcCacheSubmitQueryByAuctionItem2_inner_step(struct o_10103fc0_0 *dst, uintptr_t val);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define gcCacheSubmitQueryByAuctionItem2_inner_step(a0, a1) gcCacheSubmitQueryByAuctionItem2_inner_step((struct o_10103fc0_0 *)(uintptr_t)(a0), (a1))
+#define gcCacheSubmitQueryByAuctionItem2_inner_step(a0, a1) gcCacheSubmitQueryByAuctionItem2_inner_step((struct o_10103fc0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
 #endif

@@ -3,9 +3,9 @@
 #include "KzMotionQueList_KzMotionQueList_DeleteAll_f_1001b170.h"
 #include "KzQue_Kill_f_1001b520.h"
 
-void KzMotionQueList_KzMotionQueList_DeleteAll_f(struct KzMotionQueList *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KzMotionQueList_KzMotionQueList_DeleteAll_f(struct KzMotionQueList *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -27,7 +27,7 @@ L_1001b17d: ;
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = KzQue_Kill_f(XI_CAST(unsigned char *, esi), arg1, 0u, (pnx_esp - 0x8u), arg1, &pnx_callee_st, &pnx_callee_top, 0u);
+        t1 = KzQue_Kill_f(XI_CAST(unsigned char *, esi), arg1, 0u, (pnx_sp0_src - 0x10u), arg1, pnx_callee_st, &pnx_callee_top, 0u);
         t2 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u)
         {
@@ -38,5 +38,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
         eax = t1;
     }
-    return;
+    return eax;
 }

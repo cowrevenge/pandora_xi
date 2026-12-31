@@ -12,7 +12,7 @@ void sqshTriMeshLoad_in_file_sqshTriMesh_a(uint32_t pnx_sp0_src, uint32_t *out_e
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = (SqMem_AllocZeroed(1u, 84u, 272375728u, 30u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    uVar1 = (SqMem_AllocZeroed(1u, 84u, 272375728u, 30u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       (sqshTriMeshLoad_in_file_sqshTriMesh_a_step_Reset(uVar1, (*out_eax), &pnx_callee_ecx, out_edx), 0u);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */

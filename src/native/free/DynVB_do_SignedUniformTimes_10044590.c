@@ -4,7 +4,7 @@
 #include "Rand_SignedUniformTimes_1006bfd0.h"
 #include "Rand_UniformTimes_1006bf80.h"
 
-uintptr_t DynVB_do_SignedUniformTimes(uint32_t pnx_entry, void *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, struct o_10024410_9 *machine_esi, uintptr_t arg_0x4, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t DynVB_do_SignedUniformTimes(uint32_t pnx_entry, void *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, struct o_10023290_v29 *machine_esi, uintptr_t arg_0x4, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -80,9 +80,9 @@ E_10044590:;
     t10 = (uint32_t)(*out_edx);
     d11 = xi_fpop(pnx_st, pnx_top);
     t5->f_8 = (float)((float)d11);
-    *out_eax = ((struct o_n8405 *)g_1047cf7c)->a_0[0].f_0;
+    *out_eax = ((struct o_10027de0_v40 *)g_1047cf7c)->f_0;
     *out_edx = t10;
-    t12 = ((struct o_n8405 *)g_1047cf7c)->a_0[0].f_0;
+    t12 = ((struct o_10027de0_v40 *)g_1047cf7c)->f_0;
     t13 = XI_CALL_AT(-4, (uintptr_t)((struct o_1003b980_v6 *)t12)->f_94, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)g_1047cf7c, (uintptr_t)t5);
     t14 = (uint32_t)(*out_edx);
     d15 = xi_fpop(pnx_st, pnx_top);
@@ -99,18 +99,18 @@ E_10044590:;
         t16 = Rand_UniformTimes(arg2, 0u, arg2, pnx_st, pnx_top, 0u, out_edx);
         d17 = xi_fpop(pnx_st, pnx_top);
         t18 = g_1047cf7c;
-        t19 = ((struct o_n8405 *)g_1047cf7c)->a_0[0].f_0;
+        t19 = ((struct o_10027de0_v40 *)g_1047cf7c)->f_0;
         d20 = xi_fr(pnx_fcw, d17 + ((double)arg_0xc));
         arg_0x4 = (float)((float)d20);
-        XI_CALL_AT(-4, (uintptr_t)((struct o_1003b980_v6 *)t19)->f_94, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t18, (uintptr_t)((struct o_1001e7d0_1 *)esi));
+        XI_CALL_AT(-4, (uintptr_t)((struct o_1003b980_v6 *)t19)->f_94, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t18, (uintptr_t)((struct o_1001e6d0_1 *)esi));
         d21 = xi_fpop(pnx_st, pnx_top);
         d22 = xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x4)) / d21);
-        d23 = xi_fr(pnx_fcw, d22 * ((double)((struct o_1001e7d0_1 *)esi)->f_0));
-        ((struct o_1001e7d0_1 *)esi)->f_0 = (float)((float)d23);
-        d24 = xi_fr(pnx_fcw, d22 * ((double)((struct o_1001e7d0_1 *)esi)->f_4));
-        ((struct o_1001e7d0_1 *)esi)->f_4 = (float)((float)d24);
-        d25 = xi_fr(pnx_fcw, d22 * ((double)((struct o_1001e7d0_1 *)esi)->f_8));
-        ((struct o_1001e7d0_1 *)esi)->f_8 = (float)((float)d25);
+        d23 = xi_fr(pnx_fcw, d22 * ((double)((struct o_1001e6d0_1 *)esi)->f_0));
+        ((struct o_1001e6d0_1 *)esi)->f_0 = (float)((float)d23);
+        d24 = xi_fr(pnx_fcw, d22 * ((double)((struct o_1001e6d0_1 *)esi)->f_4));
+        ((struct o_1001e6d0_1 *)esi)->f_4 = (float)((float)d24);
+        d25 = xi_fr(pnx_fcw, d22 * ((double)((struct o_1001e6d0_1 *)esi)->f_8));
+        ((struct o_1001e6d0_1 *)esi)->f_8 = (float)((float)d25);
     }
 E_10044618:;
     *out_esi = in_esi;
@@ -121,4 +121,4 @@ E_10044618:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DynVB_do_SignedUniformTimes(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a8) DynVB_do_SignedUniformTimes(((a0) == 0x100445dcu ? 1u : (a0) == 0x10044618u ? 2u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (struct o_10024410_9 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))
+#define DynVB_do_SignedUniformTimes(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a8) DynVB_do_SignedUniformTimes(((a0) == 0x100445dcu ? 1u : (a0) == 0x10044618u ? 2u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (struct o_10023290_v29 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))

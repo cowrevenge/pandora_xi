@@ -3,7 +3,7 @@
 #include "item_info_format_stat_line_1013ae30.h"
 #include "fn_10312031_10312031.h"
 
-void item_info_format_stat_line(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t item_info_format_stat_line(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -166,7 +166,7 @@ E_1013ae7a:
     *out_esi = xi_ld32(pnx_sp0 + (-40));
     *out_edi = xi_ld32(pnx_sp0 + (-44));
     *out_ebp = in_ebp;
-    return;
+    return eax;
 L_1013aead: ;
 E_1013aead:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(in_ebp));
@@ -325,7 +325,7 @@ E_1013af82:
     *out_esi = loc_28;
     *out_edi = loc_2c;
     *out_ebp = ebp;
-    return;
+    return eax;
 L_1013aeff: ;
 E_1013aeff:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(ebp));

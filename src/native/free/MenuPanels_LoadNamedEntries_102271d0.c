@@ -10,7 +10,7 @@
 #include "TextInputFiles_EntriesSetCount_101c5a30.h"
 #include "TextInputFiles_ForwardOrExit_101c4740.h"
 
-void MenuPanels_LoadNamedEntries(uint32_t pnx_entry, unsigned char *self, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t MenuPanels_LoadNamedEntries(uint32_t pnx_entry, unsigned char *self, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -68,7 +68,7 @@ uint32_t cf;
 E_102271d0:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t1 = (uint32_t)(uintptr_t)((TextInputFiles_AllocEntries(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0x4au, in_edi, edx, esi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t1 = (uint32_t)(uintptr_t)(TextInputFiles_AllocEntries(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0x4au, in_edi, edx, esi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     t4 = Scene_GetTableValue(0x3au, t3, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
@@ -104,7 +104,7 @@ E_10227212:
         *out_edx = t16;
         t17 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t18 = TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, t17), esi, t15, ebp, 0u, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t18 = TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, t17), 0u, esi, t15, ebp, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t19 = (*out_ecx);
         t20 = (*out_edx);
         if ((int32_t)t18 < 0)
@@ -169,7 +169,7 @@ E_1022726b:
                 *out_ebx = ebx;
                 *out_eax = eax;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t24 = (uint32_t)(uintptr_t)((DmsgText_Bind((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, ebx), ebp, cf, ebp, ebx, 0u, edx, esi, ebx, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t24 = (uint32_t)(uintptr_t)(DmsgText_Bind((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, ebx), ebp, cf, ebp, ebx, 0u, edx, esi, ebx, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
                 eax = t24;
             }
         }
@@ -179,7 +179,7 @@ E_10227274:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 L_10227262: ;
 E_10227262:
     eax = -cf + 1u - cf;

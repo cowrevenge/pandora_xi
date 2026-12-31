@@ -6,6 +6,9 @@
 
 uint32_t Mdl_ComputeSlotBounds(uint32_t pnx_entry, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4cu;
 double d11;
@@ -56,7 +59,7 @@ E_1026ffa0:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(arg2));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    (SqBounds_Reset(XI_CAST(uint32_t *, arg2)), 0u);
+    (SqBounds_Reset(arg2, &pnx_callee_eax, &pnx_callee_ecx), 0u);
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099aed0u)) + arg_0x4 * 0xacu + 0xa8u)) != 0u)
     {
         ebx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099aed0u)) + arg_0x4 * 0xacu + 0xa8u));

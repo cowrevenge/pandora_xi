@@ -76,7 +76,7 @@ L_10260261: ;
         xi_st32(pnx_sp0 + (-52), (uint32_t)(arg1));
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x48u);
-        t3 = free_alldiv_10316840(arg1, arg2, 0x2710u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx));
+        t3 = free_alldiv_10316840(arg1, arg1, arg2, 0x2710u, 0u, (uint32_t *)(uintptr_t)(out_edx));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0x3e8u - t3));
         if ((int32_t)(0x3e8u - t3) >= 500)
         {

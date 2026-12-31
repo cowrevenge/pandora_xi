@@ -7,7 +7,7 @@
 #include "gcMyroomDancerGet_100f0fa0.h"
 #include "get_job_master_level_100f0ff0.h"
 
-void CTkPersonaSubA_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkPersonaSubA_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -189,8 +189,8 @@ L_1014c4e7: ;
     *out_eax = t19;
     *out_edx = t18;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t21 = (CTkMenuCtrlData_ResizeWindow((uint32_t)(uintptr_t)(xi_ld32(self + (8))), XI_CAST(unsigned char *, t20), t19, t18, t17, 0u, 0u, 0u, 0u, ebx, edi, edx, 0u, 0u, ebx, edi, 0u, (pnx_esp - 0x20u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t21 = CTkMenuCtrlData_ResizeWindow(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(xi_ld32(self + (8)))), t17, 0u, 0u, t20, t19, t18, 0u, ebx, edi, edx, 0u, 0u, ebx, edi, 0u, (pnx_esp - 0x20u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t22 = (*out_edx);
     *out_edx = t22;
-    return;
+    return t21;
 }

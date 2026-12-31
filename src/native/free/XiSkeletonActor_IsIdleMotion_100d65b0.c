@@ -41,7 +41,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t2));
     *out_edx = t3;
-    t4 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t2, eax, (uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), t2));
+    t4 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t2, eax, (uint32_t)(uintptr_t)(self), (pnx_sp0_src - 0x24u), t2));
     t5 = (*out_edx);
     if ((uint8_t)t4 == 0u)
     {

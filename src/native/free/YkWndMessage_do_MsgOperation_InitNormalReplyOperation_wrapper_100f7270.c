@@ -30,7 +30,7 @@ L_100f7280: ;
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     *out_edx = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
-    t1 = YkWndMessage_do_MsgOperation_InitNormalReplyOperation(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, 0xau, arg3, arg4, 0u, 0u, arg5, arg6, (pnx_esp - 0x2cu));
+    t1 = YkWndMessage_do_MsgOperation_InitNormalReplyOperation(XI_CAST(unsigned char *, ecx), 0xau, arg3, arg4, 0u, 0u, arg5, arg6, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, (pnx_sp0_src - 0x2cu));
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;

@@ -74,9 +74,9 @@ void CTkMenuWind_OpenMpStatusMenu_inner_step(uint32_t in_df, uintptr_t in_edx, u
         t6 = ((uint32_t)CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b(eax));
         t7 = (uint32_t)(*out_ecx);
         t8 = (*out_edx);
-        g_1057827a[0] = (uint8_t)((uint8_t)t6);
+        g_1057827a.a_0[0] = (uint8_t)((uint8_t)t6);
         t9 = ((uint32_t)CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b(1u));
-        g_1057827b = (uint8_t)((uint8_t)t9);
+        *(&g_1057827a.a_0[1]) = (uint8_t)((uint8_t)t9);
     }
     return;
 }

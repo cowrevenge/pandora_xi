@@ -30,7 +30,7 @@ void YkDiary_ctor(struct o_101cc9c0_0 *param_1, uintptr_t param_2, uintptr_t in_
     *out_eax = param_2;
     *out_esi = (*out_ecx);
     param_1->f_0 = (uintptr_t)c_10337da4;
-    ((uint32_t)YkDiary_YkDiary_ctor_step_FileMngSubmitPathKind1(-8, 0x0u, 0u, (uintptr_t)param_1, param_2, (uint32_t)(*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    ((uint32_t)YkDiary_YkDiary_ctor_step_FileMngSubmitPathKind1(-12, 0x0u, (uintptr_t)param_1, param_2, param_2, (uint32_t)(*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     param_1->f_398 = 0xffffffff;
     (diary_set_slot_value(270322176u, 7u, param_2, out_eax), (uint32_t)(*out_eax));
     *out_eax = (uintptr_t)param_1;

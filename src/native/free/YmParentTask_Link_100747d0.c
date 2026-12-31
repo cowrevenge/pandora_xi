@@ -5,12 +5,12 @@
 
 void YmParentTask_Link(struct o_100747d0_0 *self, struct o_100747d0_1 *in_edx, uintptr_t arg_0x4)
 {
-    struct o_10060990_3 *ecx;
-    if (((struct o_10060990_3 *)arg_0x4) == 0)
+    struct o_100439c0_3 *ecx;
+    if (((struct o_100439c0_3 *)arg_0x4) == 0)
     {
         goto L_100747e6;
     }
-    ecx = ((struct o_10060990_3 *)arg_0x4);
+    ecx = ((struct o_100439c0_3 *)arg_0x4);
     self->f_10 = (uintptr_t)ecx;
     arg_0x4 = (uintptr_t)self;
     CMoTask_Clone_shared_step((struct o_10074850_0 *)ecx, (struct o_100747f0_v29 *)in_edx);

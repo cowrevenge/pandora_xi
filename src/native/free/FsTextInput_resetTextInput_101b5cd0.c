@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsTextInput_resetTextInput_101b5cd0.h"
 
-void FsTextInput_resetTextInput(struct o_101b5cd0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t FsTextInput_resetTextInput(struct o_101b5cd0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -12,7 +12,7 @@ void FsTextInput_resetTextInput(struct o_101b5cd0_0 *self, uint32_t in_edx, uint
     uint32_t t3;
     struct o_101b5cd0_v4 *t4;
     uintptr_t t5;
-    struct o_101a8c80_v10 *t6;
+    struct o_100d9ae0_v0 *t6;
     if (self->f_f108 == 4u)
     {
         eax = self->f_f108 - 4u;
@@ -36,7 +36,7 @@ void FsTextInput_resetTextInput(struct o_101b5cd0_0 *self, uint32_t in_edx, uint
     }
     g_1066268c->f_10d = (uint8_t)0u;
     *out_edx = edx;
-    return;
+    return eax;
 L_101b5cf1:;
     t4 = self->f_0;
     self->f_f108 = 3u;
@@ -46,8 +46,8 @@ L_101b5cf1:;
     t6 = g_1066268c;
     t6->f_10d = (uint8_t)0u;
     *out_edx = t5;
-    return;
+    return (uintptr_t)t6;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsTextInput_resetTextInput(a0, a1, a2, a3, a4) (XI_SP(a2) FsTextInput_resetTextInput((struct o_101b5cd0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define FsTextInput_resetTextInput(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) FsTextInput_resetTextInput((struct o_101b5cd0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

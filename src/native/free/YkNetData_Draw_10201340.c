@@ -247,7 +247,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
         *out_edx = xi_ld32(pnx_sp0 + (-16));
         t31 = xi_ld32(XI_PTR(unsigned char *, t30 * 4u + xi_ld32(pnx_sp0 + (-16))));
         t32 = xi_ld32(pnx_sp0 + (-16));
-        (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, t31), (uint32_t)(int16_t)arg1, (uint32_t)(int16_t)arg2, 0x80808080u, 0u, 0u, ebx, in_edi, edx, esi, in_fswx, ebp, ebx, in_edi, esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        YmMenuShape_Draw(0u, XI_CAST(unsigned char *, t31), 0u, (uint32_t)(int16_t)arg1, (uint32_t)(int16_t)arg2, 0x80808080u, 0u, ebx, in_edi, edx, esi, in_fswx, ebp, ebx, in_edi, esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t33 = (*out_ecx);
         t34 = (*out_edx);
         xi_st32(pnx_sp0 + (-36), (uint32_t)(esi));
@@ -292,7 +292,7 @@ E_1020149b:
             xi_st32(pnx_sp0 + (-40), (uint32_t)(t41));
             xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(int16_t)esi));
             pnx_esp = pnx_sp0_src - 0x18u;
-            (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (20))), (uint32_t)(int16_t)esi, t41, 0x60808080u, 0u, 0u, ebx, in_edi, edx, esi, in_fswx, ebp, ebx, in_edi, esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            YmMenuShape_Draw(0u, XI_CAST(unsigned char *, (uint32_t)(xi_ld32(xi_ld32(eax) + 0x14u))), 0u, (uint32_t)(int16_t)esi, t41, 0x60808080u, 0u, ebx, in_edi, edx, esi, in_fswx, ebp, ebx, in_edi, esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             loc_14 = xi_ld32(pnx_sp0 + (-20));
             loc_18 = xi_ld32(pnx_sp0 + (-24));
         }

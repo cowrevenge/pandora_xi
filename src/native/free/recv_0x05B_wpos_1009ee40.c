@@ -14,7 +14,7 @@
 extern uintptr_t RecvWpos(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define RecvWpos(sp, ...) (RecvWpos)(__VA_ARGS__)
 #endif
-void recv_0x05B_wpos(uint32_t param_1, uint32_t param_2, struct o_1009ee40_2 *param_3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void recv_0x05B_wpos(uint32_t param_1, uint32_t param_2, struct o_10056ce0_12 *param_3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -25,11 +25,11 @@ void recv_0x05B_wpos(uint32_t param_1, uint32_t param_2, struct o_1009ee40_2 *pa
     *out_eax = (uintptr_t)param_3;
     *out_ecx = param_2;
     *out_edx = param_1;
-    RecvWpos(-20, 0x0u, (uint32_t)(*out_edx), in_ebp, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (uintptr_t)((struct o_1009ee40_2 *)(*out_eax)), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, 0u, (uintptr_t)((struct o_1009ee40_2 *)(*out_eax)));
+    RecvWpos(-20, 0x0u, (uint32_t)(*out_edx), in_ebp, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (uintptr_t)((struct o_10056ce0_12 *)(*out_eax)), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, 0u, (uintptr_t)((struct o_10056ce0_12 *)(*out_eax)));
     return;
 }
 
 #undef RecvWpos
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x05B_wpos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) recv_0x05B_wpos((a0), (a1), (struct o_1009ee40_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define recv_0x05B_wpos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) recv_0x05B_wpos((a0), (a1), (struct o_10056ce0_12 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

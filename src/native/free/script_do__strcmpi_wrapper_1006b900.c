@@ -25,7 +25,7 @@ unsigned af;
     uint32_t t3;
     unsigned zf;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(script_do__strcmpi((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0u, in_df, 0u, edi, edx, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = (uint32_t)(uintptr_t)(script_do__strcmpi((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0u, in_df, 0u, edi, edx, 0u, (pnx_sp0_src - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (*out_ecx);
     if (t1 == 0u)
     {

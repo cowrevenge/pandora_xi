@@ -23,19 +23,19 @@ void YkWndPartyLeader1_fn_102060b0(struct o_10205d40_0 *param_1, uintptr_t *out_
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t uVar1;
     char cVar2;
-    struct o_n8992 **piVar3;
-    piVar3 = (get_font_by_index(1u, out_eax), ((struct o_n8992 **)(*out_eax)));
+    struct o_n17120 **piVar3;
+    piVar3 = (get_font_by_index(1u, out_eax), ((struct o_n17120 **)(*out_eax)));
     cVar2 = gcConfFlagGet(11u);
     if (cVar2 == '\0')
     {
         uVar1 = (*piVar3)->f_c28;
         param_1->f_2c = (uint8_t)0;
-        *out_eax = ((XI_AT(-12) CTkMenuCtrlData_set_button_state((struct o_1011adb0_0 *)param_1->f_8, 0xb, uVar1, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+        *out_eax = ((XI_AT(-20) CTkMenuCtrlData_set_button_state((struct o_101190f0_0 *)param_1->f_8, 0xb, uVar1, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
         return;
     }
     uVar1 = (*piVar3)->f_c30;
     param_1->f_2c = (uint8_t)1;
-    *out_eax = ((XI_AT(-12) CTkMenuCtrlData_set_button_state((struct o_1011adb0_0 *)param_1->f_8, 0xb, uVar1, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+    *out_eax = ((XI_AT(-20) CTkMenuCtrlData_set_button_state((struct o_101190f0_0 *)param_1->f_8, 0xb, uVar1, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
     return;
 }
 

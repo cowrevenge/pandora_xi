@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YkWndItemCtrlPost_OnInitialUpdatePrimitive(struct o_10049520_v4 *param_1);
+void YkWndItemCtrlPost_OnInitialUpdatePrimitive(struct o_10145ba0_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkWndItemCtrlPost_OnInitialUpdatePrimitive(a0) YkWndItemCtrlPost_OnInitialUpdatePrimitive((struct o_10049520_v4 *)(uintptr_t)(a0))
+#define YkWndItemCtrlPost_OnInitialUpdatePrimitive(a0) YkWndItemCtrlPost_OnInitialUpdatePrimitive((struct o_10145ba0_0 *)(uintptr_t)(a0))
 #endif

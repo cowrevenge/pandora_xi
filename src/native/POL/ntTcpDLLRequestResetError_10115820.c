@@ -34,7 +34,7 @@ void ntTcpDLLRequestResetError(struct o_10115820_0 *param_1, uintptr_t *out_eax,
     }
     if (((int32_t)param_1->f_2f0f8) == 6)
     {
-        (ntTcpDLLRequestResetError_step_nt_queue_push(-8, (uintptr_t)(&param_1->p_2f0d4), 0u, (uint32_t)(*out_edx), &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (uint32_t)(*out_eax));
+        (ntTcpDLLRequestResetError_step_nt_queue_push(-16, (uintptr_t)(&param_1->p_2f0d4), 0u, (uint32_t)(*out_edx), &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (uint32_t)(*out_eax));
     }
     iVar1->f_13c = 0;
     param_1->f_4f1a8 = 9;

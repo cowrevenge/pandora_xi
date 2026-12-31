@@ -7,7 +7,7 @@ uint32_t XiControlActor_SetBlowBack(unsigned char *self, uint32_t arg1, uint32_t
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -43,7 +43,7 @@ double d3;
         t4 = xi_ld32(XI_PTR(unsigned char *, 0x1035bc68u + eax));
         t5 = arg_0x10;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (SetBlowBack_14XiControlActorFP7XiActorUifff_native((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, t5, loc_4, t4, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), t4, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
+        (SetBlowBack_14XiControlActorFP7XiActorUifff_native((unsigned char *)(uintptr_t)(uintptr_t)(self), loc_4, arg1, arg2, t5, t4, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x1cu), t4, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
     }
     return (uint32_t)(eax);
 }

@@ -21,7 +21,7 @@ void FsHistory_getString(uint32_t param_1, uint32_t param_2, uint32_t param_3, u
         *out_eax = (uint32_t)(0); return;
       }
       if (param_3 < (int)uVar4) {
-        iVar2 = FsHistory_do_GetCharLength(XI_CAST(unsigned char *, (*out_ecx)), param_1 + iVar2 * 0x97 + 4, param_2, param_3 + -1, 0u, (*out_edx), (pnx_esp - 0x10u), out_eax);
+        iVar2 = FsHistory_do_GetCharLength(XI_CAST(unsigned char *, (*out_ecx)), param_1 + iVar2 * 0x97 + 4, param_2, param_3 + -1, 0u, (*out_edx), (pnx_sp0_src - 0x14u), out_eax);
         xi_st8(XI_PTR(unsigned char *, iVar2 + (int)param_2), (uint8_t)(0));
         *out_eax = (uint32_t)(iVar2); return;
       }

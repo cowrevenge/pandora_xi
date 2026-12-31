@@ -16,7 +16,7 @@ void MenuPanels_ConstructFillMinus1(uint32_t param_1, uint32_t pnx_sp0_src, uint
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     uint32_t puVar2;
-    (KaListBox_ctor(param_1, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+    (KaListBox_ctor(param_1, 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033c0b0u));
       puVar2 = (uint32_t)((int)param_1 + 0x70);
       for (iVar1 = 0x18; iVar1 != 0; iVar1 = iVar1 + -1) {

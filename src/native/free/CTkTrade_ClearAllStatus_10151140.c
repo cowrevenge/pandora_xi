@@ -4,11 +4,11 @@
 
 void CTkTrade_ClearAllStatus(struct o_10151140_0 *param_1)
 {
-    param_1->a_0[8].f_0 = 0;
-    param_1->a_0[9].f_0 = 0;
-    param_1->a_0[27].f_0 = 0;
-    param_1->a_0[28].f_0 = 0;
-    param_1->a_0[48].f_0 = 0;
+    param_1->a_0[0].f_20 = 0;
+    param_1->a_0[0].f_24 = 0;
+    param_1->a_0[0].f_6c = 0;
+    param_1->a_0[0].f_70 = 0;
+    param_1->f_c0 = 0;
     return;
 }
 

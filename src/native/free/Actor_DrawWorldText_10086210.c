@@ -568,7 +568,7 @@ E_10086495:
                             xi_st32(pnx_sp0 + (-1768), (uint32_t)(ebx));
                             *out_edx = t43;
                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x6d4u);
-                            font_fontshp_shape_get(XI_CAST(unsigned char *, 0x104e1bf8u), ebx, loc_6b8, esi, t44, t43, (pnx_esp - 0x18u));
+                            font_fontshp_shape_get(XI_CAST(unsigned char *, 0x104e1bf8u), t44, t43, ebx, loc_6b8, esi, (pnx_esp - 0x18u));
                             t45 = (*out_ecx);
                             t46 = (*out_edx);
                             ecx = t45;
@@ -827,7 +827,7 @@ E_10086889:
                         *out_ebx = ebx;
                         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1264));
                     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x6d4u);
-                        KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1264)), 0x1cu, ebp, ebx, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+                        KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0x1cu, 5u, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1264)), ebp, ebx, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
                         t93 = (*out_edx);
                         edx = t93;
                         loc_6bc = xi_ld32(pnx_sp0 + (-1724));

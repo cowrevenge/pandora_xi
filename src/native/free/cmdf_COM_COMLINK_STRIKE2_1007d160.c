@@ -23,7 +23,7 @@ uint32_t cmdf_COM_COMLINK_STRIKE2(uint32_t pnx_entry, void *self, uint32_t arg3,
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     switch (pnx_entry)
     {
@@ -48,12 +48,12 @@ uint32_t cmdf_COM_COMLINK_STRIKE2(uint32_t pnx_entry, void *self, uint32_t arg3,
             break;
     }
 E_1007d160:;
-    if (((struct o_100799d0_v0 *)g_103551e0)->f_4 == 0)
+    if (((struct o_10078260_v91 *)g_103551e0)->f_4 == 0)
     {
         edx = in_edx;
         goto L_1007d198;
     }
-    eax = ((struct o_100799d0_v0 *)g_103551e0)->f_4;
+    eax = ((struct o_10078260_v91 *)g_103551e0)->f_4;
 E_1007d16c:;
     *out_edx = in_edx;
     t1 = normalize_player_name_case(-8, (uintptr_t)self, eax, (*out_edx), eax, eax, out_ecx, out_edx);
@@ -65,7 +65,7 @@ E_1007d16c:;
     }
     eax = t1;
 E_1007d179:;
-    t3 = ((struct o_100799d0_v0 *)g_103551e0)->f_4;
+    t3 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
     *out_eax = eax;
     *out_edx = t3;
     t4 = (XI_AT(-12) gcGroupStrike2Set(((void *)(*out_ecx)), 1u, t3, 0u, edx, out_ecx, out_edx));

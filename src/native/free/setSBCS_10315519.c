@@ -10,10 +10,10 @@ void setSBCS(uintptr_t *out_eax)
     puVar2 = (uintptr_t)(&g_109f9560);
     for (iVar1 = 0x40; iVar1 != 0; iVar1 = iVar1 + (-1))
     {
-        ((struct o_10315519_v2 *)puVar2)->f_0_4 = 0;
-        puVar2 = (uintptr_t)((((struct o_10315519_v2 *)puVar2) + (1)));
+        ((struct o_1014ffe0_v17 *)puVar2)->f_0_4 = 0;
+        puVar2 = (uintptr_t)((((struct o_1014ffe0_v17 *)puVar2) + (1)));
     }
-    ((struct o_10315519_v2 *)puVar2)->f_0_1 = (uint8_t)0;
+    ((struct o_1014ffe0_v17 *)puVar2)->f_0_1 = (uint8_t)0;
     g_109f9440 = 0;
     g_109f945c = 0;
     g_109f9664 = 0;

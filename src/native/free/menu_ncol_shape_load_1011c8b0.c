@@ -27,7 +27,7 @@ uint32_t eax;
     uint32_t t5;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = Cell_FindEntryByName(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1036c408u, eax, 0u, ebx, edi, edx, esi, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = Cell_FindEntryByName(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1036c408u, eax, 0u, ebx, edi, edx, esi, (pnx_sp0_src - 0x10u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_edx);
     edi = 0x104e1b98u;
     eax = 0x80808080u;
@@ -42,7 +42,7 @@ L_1011c8db: ;
         *out_edx = edx;
         t3 = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
         pnx_esp = pnx_sp0_src - 0x8u;
-        t4 = NetCellFont_GetNthEntryBytePair(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi + t3))), 0u, 0u, edi, edx, esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        t4 = NetCellFont_GetNthEntryBytePair(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi + t3))), 0u, 0u, edi, edx, esi, (pnx_sp0_src - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
         t5 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, 0x104e1b98u + esi), (uint32_t)(t4));
         if ((int32_t)(esi + 4u) < 92)

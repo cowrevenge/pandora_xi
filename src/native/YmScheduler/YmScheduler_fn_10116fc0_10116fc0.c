@@ -21,7 +21,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_eax = (uint32_t)(uintptr_t)(ptr);
     *out_ecx = 0x10621838u;
 
-    *out_eax = (CTkMenuMng_CTkMenuMng_layout_remove(XI_CAST(struct CTkMenuMng *, (*out_ecx)), (uint32_t)(uintptr_t)(ptr), 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), (*out_eax));
+    *out_eax = (CTkMenuMng_CTkMenuMng_layout_remove(XI_CAST(struct CTkMenuMng *, (*out_ecx)), (uint32_t)(uintptr_t)(ptr), 0u, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), (*out_eax));
 
     /* pop ecx: after the stdcall ret 4, esp is (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), so this reads the local slot. */
     *out_ecx = xi_ld32(pnx_sp0 + (-4));

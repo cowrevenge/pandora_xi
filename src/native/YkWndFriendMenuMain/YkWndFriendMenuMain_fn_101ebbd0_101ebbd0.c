@@ -14,7 +14,7 @@ uintptr_t YkWndFriendMenuMain_fn_101ebbd0(uintptr_t self, uintptr_t *out_ecx, ui
     *out_ecx = self;
     t1 = (POLSTAT_OnlineStatGet(&pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_ecx);
-    ((struct o_101ebbd0_0 *)self)->a_0[5].f_0 = t1;
+    ((struct o_10145ba0_0 *)self)->a_0[0].f_14 = t1;
     if (g_10381fc8[0] == 5u)
     {
         eax = t1;
@@ -40,7 +40,7 @@ L_101ebbe8:;
     *out_edx = (uint32_t)edx;
     return eax;
 L_101ebbff:;
-    ((struct o_101ebbd0_0 *)self)->a_0[5].f_0 = edx;
+    ((struct o_10145ba0_0 *)self)->a_0[0].f_14 = edx;
 L_101ebc02:;
     *out_edx = (uint32_t)edx;
     return eax;

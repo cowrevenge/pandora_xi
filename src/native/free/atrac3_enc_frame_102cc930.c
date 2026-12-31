@@ -12,7 +12,7 @@ uint32_t atrac3_enc_frame(uint32_t pnx_entry, unsigned char *self, uint32_t arg1
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x240u;
@@ -173,7 +173,7 @@ E_102cc9af:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x1f0u;
-        t3 = atrac3_enc_joint_stereo_decide(0u, arg3, al_m220, in_ebx, (*out_ecx), edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x48u), arg3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+        t3 = atrac3_enc_joint_stereo_decide(0u, arg3, al_m220, in_ebx, (*out_ecx), edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x48u), arg3, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
         t4 = (*out_ecx);
         t5 = (*out_edx);
         eax = t3;
@@ -189,7 +189,7 @@ E_102cc9ba:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x230u;
-        t6 = atrac3_enc_gain_control(0u, arg3, edi, ecx, edi, edx, in_esi, in_fswx, (pnx_esp - 0xcu), arg3, edi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+        t6 = atrac3_enc_gain_control(0u, arg3, edi, ecx, edi, edx, in_esi, in_fswx, (pnx_esp - 0xcu), arg3, edi, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
         t7 = (*out_ecx);
         t8 = (*out_edx);
         eax = t6;
@@ -252,7 +252,7 @@ E_102cca3d:
         xi_st32(pnx_sp0 + (-576), (uint32_t)(edi));
         *out_eax = al_m208;
         pnx_esp = pnx_sp0_src - 0x230u;
-        t11 = atrac3_enc_transient_detect(0u, edi, al_m214, arg3, al_m208, in_ebp, in_ebx, edi, in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t11 = atrac3_enc_transient_detect(0u, al_m208, edi, al_m214, arg3, in_ebp, in_ebx, edi, in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x14u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         eax = t11;
 E_102cca4e:
         t12 = xi_ld32(pnx_sp0 + (-532));

@@ -1,59 +1,86 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10212050.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10212050 */
+#define XI_TYPED
 #include "game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step_10212050.h"
 #include "YkBuffer_wraps_mojishadow_do_next_char_to_sq_102173e0.h"
-#include "menu_do_Draw_102167d0.h"
 #include "menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step_10216c20.h"
 
-uint32_t game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: menu_do_Draw */
+#ifdef XI_JUDGE32
+#include "menu_do_Draw_102167d0.h"
+#ifdef XI_STACK
+#define menu_do_Draw(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uintptr_t)(uint32_t)(menu_do_Draw)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
+#else
+#define menu_do_Draw(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uintptr_t)(uint32_t)(menu_do_Draw)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
+#endif
+#else
+extern uintptr_t menu_do_Draw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define menu_do_Draw(sp, ...) (menu_do_Draw)(__VA_ARGS__)
+#endif
+uint32_t game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(struct o_10212050_0 *self, struct o_10023290_v29 *arg1, uintptr_t *arg2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_n17130 *)(uintptr_t)(xi_my + (-16)))
+#else
+    uintptr_t l_2c;
+    uintptr_t l_28;
+    uintptr_t l_24;
+    uintptr_t l_20;
+    uintptr_t l_1c;
+    uintptr_t l_18;
+    uintptr_t l_14;
+    struct o_n17130 l_10;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    struct o_100030c0_v5 *t1;
     uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t2;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    uintptr_t t4;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-;
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi));
-    *out_eax = xi_ld32(self + (0));
+    l_14 = in_esi;
+    l_18 = in_edi;
+    *out_eax = (uintptr_t)self->f_0;
     *out_edx = in_edx;
-    t1 = xi_ld32(self + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
-    t2 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (8))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
-    t3 = (*out_edx);
-    if (t2 == 0u)
+    t1 = self->f_0;
+    t2 = XI_CALL_AT(48, (uintptr_t)t1->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    t3 = (uint32_t)(*out_edx);
+    if (t2 == 0)
     {
         eax = t2;
         goto L_102120ec;
     }
     eax = t2;
     edx = t3;
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(in_ebx));
-    xi_st32(pnx_sp0 + (-32), (uint32_t)(arg2));
-    xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-40), (uint32_t)(eax));
+    l_1c = in_ebx;
+    l_20 = (uintptr_t)arg2;
+    l_24 = (uintptr_t)arg1;
+    l_28 = eax;
     *out_eax = eax;
-    *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t4 = (uint32_t)(uintptr_t)((YkBuffer_wraps_mojishadow_do_next_char_to_sq((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10u), eax, arg1, in_ebp, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    *out_edx = (uint32_t)edx;
+    t4 = (uint32_t)((uint32_t)((XI_AT(-40) YkBuffer_wraps_mojishadow_do_next_char_to_sq((struct o_10004f10_18 *)eax, arg1, (struct o_10211ec0_2 *)arg2, in_ebp, (*out_ebx), (*out_edi), (*out_esi), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), 0u));
     t5 = (*out_edx);
-    if ((uint8_t)t4 == 0u)
+    if (((uint8_t)t4) == 0u)
     {
         eax = t4;
     }
@@ -63,16 +90,15 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
         edx = t5;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x1cu;
-        t6 = (menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)))), 0u);
+        t6 = (menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step((struct o_10216c20_0 *)(&l_10), (uintptr_t)(&l_10), &pnx_callee_eax, &pnx_callee_ebx), 0u);
         t7 = (*out_edx);
-        t8 = xi_ld16(self + (18));
-        t9 = xi_ld16(self + (16));
-        xi_st16(pnx_sp0 + (-14), (uint16_t)((uint16_t)t8));
-        t10 = xi_ld8(self + (40));
-        xi_st16(pnx_sp0 + (-12), (uint16_t)(0xfff0u));
-        xi_st16(pnx_sp0 + (-10), (uint16_t)(0u));
-        xi_st16(pnx_sp0 + (-16), (uint16_t)((uint16_t)((uint16_t)t9 - 0x10u)));
+        t8 = self->f_12;
+        t9 = self->f_10;
+        *((uint16_t *)&l_10.p_2) = (uint16_t)((uint16_t)t8);
+        t10 = self->f_28;
+        *((uint16_t *)&l_10.p_4) = (uint16_t)0xfff0u;
+        *((uint16_t *)&l_10.p_6) = (uint16_t)0u;
+        l_10.f_0 = (uint16_t)((uint16_t)(((uint16_t)t9) - 0x10u));
         if (!(t10 & 1u))
         {
             eax = (((t6 & 0xffff0000u) | t8) & 0xffffff00u) | t10;
@@ -80,33 +106,44 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
         else
         {
             eax = (((t6 & 0xffff0000u) | t8) & 0xffffff00u) | t10;
-            edx = ((t7 | t9) & 0xffff0000u) | (uint16_t)((uint16_t)t9 - 0x10u);
-            xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
-            xi_st32(pnx_sp0 + (-36), (uint32_t)(1u));
-            xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));
-            xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
+            edx = (((uint32_t)t7 | t9) & 0xffff0000u) | ((uint16_t)(((uint16_t)t9) - 0x10u));
+            l_20 = (uintptr_t)arg1;
+            l_24 = 1u;
+            l_28 = 0u;
+            l_2c = (uintptr_t)(&l_10);
             *out_eax = eax;
-            pnx_esp = pnx_sp0_src - 0x1cu;
-            t11 = menu_do_Draw(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664530u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, 1u, arg1, in_edi, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t11 = menu_do_Draw(-48, 0x0u, (uintptr_t)g_10664530, 0u, 1u, 1u, in_ebx, in_edi, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (uintptr_t)(&l_10), (uintptr_t)arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
             eax = t11;
         }
-        if ((xi_ld8(self + (40)) & 2u) != 0u)
+        if ((self->f_28 & 2u) != 0u)
         {
-            xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
-            xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
-            xi_st32(pnx_sp0 + (-40), (uint32_t)(1u));
-            xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
+            l_20 = (uintptr_t)arg1;
+            l_24 = 0u;
+            l_28 = 1u;
+            l_2c = (uintptr_t)(&l_10);
             *out_eax = eax;
-            pnx_esp = pnx_sp0_src - 0x1cu;
-            t12 = menu_do_Draw(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664530u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 1u, 0u, arg1, in_edi, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t12 = menu_do_Draw(-48, 0x0u, (uintptr_t)g_10664530, 1u, 0u, 0u, in_ebx, in_edi, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (uintptr_t)(&l_10), (uintptr_t)arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
             eax = t12;
         }
     }
-    *out_ebx = xi_ld32(pnx_sp0 + (-28));
-    *out_esi = xi_ld32(pnx_sp0 + (-20));
-    *out_edi = xi_ld32(pnx_sp0 + (-24));
-    return (eax & 0xffffff00u) | 1u;
-L_102120ec: ;
-    return eax & 0xffffff00u;
-    return eax;
+    *out_ebx = l_1c;
+    *out_esi = l_14;
+    *out_edi = l_18;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_102120ec:;
+    return (uint32_t)eax & 0xffffff00u;
+    return (uint32_t)eax;
 }
+
+#undef menu_do_Draw
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_1c
+#undef l_20
+#undef l_24
+#undef l_28
+#undef l_2c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a9) game_do_menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step((struct o_10212050_0 *)(uintptr_t)(a0), (struct o_10023290_v29 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

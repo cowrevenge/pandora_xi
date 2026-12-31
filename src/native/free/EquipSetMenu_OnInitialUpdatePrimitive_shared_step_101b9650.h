@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void EquipSetMenu_OnInitialUpdatePrimitive_shared_step(struct o_10010130_0 *param_1);
+void EquipSetMenu_OnInitialUpdatePrimitive_shared_step(struct o_10005130_v361 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define EquipSetMenu_OnInitialUpdatePrimitive_shared_step(a0) EquipSetMenu_OnInitialUpdatePrimitive_shared_step((struct o_10010130_0 *)(uintptr_t)(a0))
+#define EquipSetMenu_OnInitialUpdatePrimitive_shared_step(a0) EquipSetMenu_OnInitialUpdatePrimitive_shared_step((struct o_10005130_v361 *)(uintptr_t)(a0))
 #endif

@@ -87,7 +87,7 @@ uint32_t StModelItemClear(void *self, struct o_10252500_1 *arg1, uintptr_t in_ed
         *out_eax = t5;
         *out_ecx = t3;
         *out_edx = t4;
-        t6 = ((uint32_t)sqMemFree(-16, t5, (uintptr_t)(&g_10389a74), 0xa9u, 0u, out_eax, out_ecx, out_edx));
+        t6 = ((uint32_t)sqMemFree(-32, t5, (uintptr_t)(&g_10389a74), 0xa9u, 0u, out_eax, out_ecx, out_edx));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         arg1->f_18 = t6;
@@ -113,7 +113,7 @@ uint32_t StModelItemClear(void *self, struct o_10252500_1 *arg1, uintptr_t in_ed
         goto L_1025261c;
     }
     ecx = (uintptr_t)arg1->f_20;
-    (sqmdModelFindDMBHdr(-24, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg1->f_20), 0u, 0u, 0u, edx, out_eax, out_ecx, out_edx), (*out_eax));
+    (sqmdModelFindDMBHdr(-16, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg1->f_20), 0u, 0u, 0u, edx, out_eax, out_ecx, out_edx), (*out_eax));
     return 0u;
 L_102525a0:;
     if (arg1->f_18 != 0)
@@ -173,7 +173,7 @@ L_102525b1:;
         eax = (uintptr_t)arg1->f_20;
         *out_eax = eax;
         t21 = ((struct o_10252500_v105 *)sqMemFree(-24, eax, (uintptr_t)(&g_10389a74), 0xc9u, 0u, out_eax, out_ecx, out_edx));
-        arg1->f_20 = (struct o_n7698 *)t21;
+        arg1->f_20 = (struct o_1026ece0_v105 *)t21;
     }
 L_1025261c:;
     return 0u;

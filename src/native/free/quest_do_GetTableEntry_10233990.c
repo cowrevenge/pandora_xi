@@ -222,7 +222,7 @@ E_10233ab8:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa4u);
-    t37 = menu_button_draw_text_shadow(XI_CAST(unsigned char *, arg1), 0x10u, 0u, t36, eax, esi, (pnx_esp - 0x14u));
+    t37 = menu_button_draw_text_shadow(XI_CAST(unsigned char *, arg1), eax, 0x10u, 0u, t36, esi, (pnx_esp - 0x14u));
     t38 = (*out_edx);
     if (arg2 == 3u)
     {
@@ -237,7 +237,7 @@ E_10233ace:
         t40 = (*out_edx);
         xi_st32(pnx_sp0 + (-168), (uint32_t)(2u));
         xi_st32(pnx_sp0 + (-172), (uint32_t)(0u));
-        (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
     }
 E_10233ae4:
     *out_ebx = xi_ld32(pnx_sp0 + (-152));
@@ -317,7 +317,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa4u);
     xi_st32(pnx_sp0 + (-180), (uint32_t)(0x10u));
     *out_ebx = arg1;
     *out_edi = edi;
-    menu_button_draw_text_shadow(XI_CAST(unsigned char *, arg1), 0x10u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), arg3, esi, (pnx_esp - 0x14u));
+    menu_button_draw_text_shadow(XI_CAST(unsigned char *, arg1), arg3, 0x10u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), esi, (pnx_esp - 0x14u));
     *out_ebx = xi_ld32(pnx_sp0 + (-152));
     *out_esi = xi_ld32(pnx_sp0 + (-160));
     *out_edi = xi_ld32(pnx_sp0 + (-164));

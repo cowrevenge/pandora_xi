@@ -7,8 +7,8 @@ void CD3DXImage_ctor(struct o_102daff3_0 *param_1)
     param_1->a_0[0].f_0 = 0;
     param_1->a_0[0].f_4 = 0;
     param_1->a_0[0].f_8 = 0;
-    param_1->f_38 = 0;
-    param_1->f_3c = 0;
+    param_1->a_0[1].f_14 = 0;
+    param_1->a_0[1].f_18 = 0;
     param_1->f_4c = 0;
     param_1->f_50 = 0;
     return;

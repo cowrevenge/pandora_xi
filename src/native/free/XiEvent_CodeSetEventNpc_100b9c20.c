@@ -20,10 +20,10 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t1 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
         t2 = (*out_edx);
         t3 = (XiActor_set_event_npc_mode(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(self + (2)) * 4u))), t1), 0u);
-        (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(self + (2)) * 4u))), (uint32_t)(uintptr_t)(xi_ld16(self + (2))), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(self + (2)) * 4u))), (uint32_t)(uintptr_t)(xi_ld16(self + (2))), 0u, (pnx_sp0_src - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 3u)));
     return;

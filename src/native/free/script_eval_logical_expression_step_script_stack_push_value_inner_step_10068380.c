@@ -3,7 +3,7 @@
 #include "script_eval_logical_expression_step_script_stack_push_value_inner_step_10068380.h"
 #include "Allocator_Generic_10311bfb.h"
 
-struct o_10068380_v23 *script_eval_logical_expression_step_script_stack_push_value_inner_step(struct o_10068300_0 *self, uintptr_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+struct o_100556e0_1 *script_eval_logical_expression_step_script_stack_push_value_inner_step(struct o_10062900_1 *self, uintptr_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -50,7 +50,7 @@ struct o_10068380_v23 *script_eval_logical_expression_step_script_stack_push_val
             break;
         }
     }
-    t1 = (XI_AT(-16) Allocator_Generic(XI_ROOM(~((uint32_t)ecx)), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
+    t1 = (XI_AT(-20) Allocator_Generic(XI_ROOM(~((uint32_t)ecx)), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     self->a_0[0].f_0 = t1;
     if (t1 != 0)
     {
@@ -68,9 +68,9 @@ struct o_10068380_v23 *script_eval_logical_expression_step_script_stack_push_val
         }
     }
     self->a_0[0].f_4 = 4u;
-    return (struct o_10068380_v23 *)self;
-    return ((struct o_10068380_v23 *)eax);
+    return (struct o_100556e0_1 *)self;
+    return ((struct o_100556e0_1 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_eval_logical_expression_step_script_stack_push_value_inner_step(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a7) script_eval_logical_expression_step_script_stack_push_value_inner_step((struct o_10068300_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6))))
+#define script_eval_logical_expression_step_script_stack_push_value_inner_step(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a7) script_eval_logical_expression_step_script_stack_push_value_inner_step((struct o_10062900_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6))))

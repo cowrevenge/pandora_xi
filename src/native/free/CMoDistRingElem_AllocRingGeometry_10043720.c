@@ -11,7 +11,7 @@
 #include "fn_103134c6_103134c6.h"
 #include "operator_delete_10311bf0.h"
 
-void CMoDistRingElem_AllocRingGeometry(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CMoDistRingElem_AllocRingGeometry(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -269,7 +269,7 @@ E_100438ca:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b6u);
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u);
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t20 = (uint32_t)(uintptr_t)(CMoDistMorphElem_ValidateMorphData(0u, t19, t18, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), 0u, edi, esi, in_fswx, ebx, esi, (pnx_esp - 0x14u), t18, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t20 = (uint32_t)(uintptr_t)(CMoDistMorphElem_ValidateMorphData(0u, 0u, t19, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), 0u, edi, esi, in_fswx, ebx, esi, (pnx_esp - 0x14u), t18, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     if ((uint8_t)t20 == 0u)
@@ -357,7 +357,7 @@ E_1004394b:
             *out_ebx = ebx;
             *out_eax = t42;
             *out_edx = t41;
-            t43 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, t39), 5u, t42, edi, t40, ebp, ebx, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+            t43 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, t39), t40, 5u, t42, edi, ebp, ebx, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
             t44 = (*out_ecx);
             t45 = (*out_edx);
             if (ebx != 1u)
@@ -389,5 +389,5 @@ E_1004399a:
     *out_edi = xi_ld32(pnx_sp0 + (-60));
     *out_ebp = xi_ld32(pnx_sp0 + (-52));
     *out_edx = edx;
-    return;
+    return eax;
 }

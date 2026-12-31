@@ -74,7 +74,7 @@ E_1029c710:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t2 = sqMemPoolAlloc(0u, 1u, (uint32_t)(uintptr_t)(t1) * (uint32_t)(uintptr_t)(t1), 0x103bc7b0u, 0x2au, in_df, ebp, ebx, edi, esi, edi, esi, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = sqMemPoolAlloc(0u, 0x2au, 1u, (uint32_t)(uintptr_t)(t1) * (uint32_t)(uintptr_t)(t1), 0x103bc7b0u, in_df, ebp, ebx, edi, esi, edi, esi, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     *out_ecx = t3;

@@ -17,12 +17,12 @@ void KzAfterImage_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = CMoTask_Constructor(XI_CAST(unsigned char *, param_1), (*out_eax), (*out_edx), (pnx_esp - 0x4u), out_eax, out_edx);
+    *out_eax = CMoTask_Constructor(XI_CAST(unsigned char *, param_1), (*out_eax), (*out_edx), (pnx_sp0_src - 0xcu), out_eax, out_edx);
       *out_eax = (ActorHandle_Constructor(XI_CAST(uint32_t *, (in_esi + 52u))), 0u);
       *out_eax = (LinkNode_Init(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x1530)), out_eax, &pnx_callee_ecx), (*out_eax));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032a308u));
       *out_eax = XiActorHandle_SetActor(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x34)), param_2, (*out_edx), out_edx);
-      *out_eax = (KzAfterImage_KzAfterImage_init_trail(XI_CAST(struct KzAfterImage *, param_1), param_3, param_4, param_5, param_6, param_7, param_8, param_9, param_10, param_11, param_12, param_13, (pnx_esp - 0x30u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+      *out_eax = (KzAfterImage_KzAfterImage_init_trail(XI_CAST(struct KzAfterImage *, param_1), param_6, param_7, param_8, param_9, param_10, param_11, param_12, param_13, param_3, param_4, param_5, (pnx_sp0_src - 0x38u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

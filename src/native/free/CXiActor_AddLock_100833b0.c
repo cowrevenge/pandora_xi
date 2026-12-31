@@ -5,9 +5,9 @@
 void CXiActor_AddLock(struct o_1003b740_v3 *param_1)
 {
     uintptr_t psVar1;
-    if (((int32_t)param_1->a_34[15].f_0) != 0)
+    if (((int32_t)param_1->a_34[15]) != 0)
     {
-        psVar1 = (uint32_t)((uint32_t)((uint32_t)(((int32_t)param_1->a_34[15].f_0) + 0xf2)));
+        psVar1 = (uint32_t)((uint32_t)((uint32_t)(((int32_t)param_1->a_34[15]) + 0xf2)));
         *((uint16_t *)psVar1) = (uint16_t)((*((uint16_t *)psVar1)) + 1);
     }
     return;

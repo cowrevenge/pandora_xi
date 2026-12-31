@@ -70,7 +70,7 @@ L_100ddf0f: ;
             xi_st32(pnx_sp0 + (-88), (uint32_t)(arg1 + 8u));
             *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x5cu);
-            (MD5Final_shared_step(arg1 + 8u, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), 0u);
+            MD5Final_shared_step(arg1 + 8u, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)));
             t5 = (*out_edx);
             eax = 0u;
             edx = t5;

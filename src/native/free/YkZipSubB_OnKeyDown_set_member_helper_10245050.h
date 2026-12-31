@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YkZipSubB_OnKeyDown_set_member_helper(struct o_10245050_0 *param_1, uintptr_t param_2);
+void YkZipSubB_OnKeyDown_set_member_helper(struct o_10145ba0_0 *param_1, uintptr_t param_2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkZipSubB_OnKeyDown_set_member_helper(a0, a1) YkZipSubB_OnKeyDown_set_member_helper((struct o_10245050_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define YkZipSubB_OnKeyDown_set_member_helper(a0, a1) YkZipSubB_OnKeyDown_set_member_helper((struct o_10145ba0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
 #endif

@@ -52,7 +52,7 @@ uint32_t eax;
     return 0;
 L_1010a2e9: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = (uint32_t)(uintptr_t)(FDtFileParser_DoFileParse(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_af, in_cf, in_df, in_ebx, edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t5 = (uint32_t)(uintptr_t)(FDtFileParser_DoFileParse(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_af, in_cf, in_df, in_ebx, edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t6 = (*out_edx);
     if ((uint8_t)t5 == 0u)
     {
@@ -78,12 +78,12 @@ L_1010a306: ;
         edi = xi_ld32(self + (2288));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t10 = (FDtHist_dtor(0u, XI_CAST(unsigned char *, edi), in_ebp, in_ebx, edi, edx, in_esi, in_ebp, edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t10 = (FDtHist_dtor(0u, XI_CAST(unsigned char *, edi), in_ebp, in_ebx, edi, edx, in_esi, in_ebp, edi, in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t11 = (*out_ecx);
         t12 = (*out_edx);
         *out_ecx = t11;
         *out_edx = t12;
-        operator_delete(edi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx));
+        operator_delete(edi, (pnx_sp0_src - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx));
         t13 = (*out_ecx);
         t14 = (*out_edx);
         ecx = t13;
@@ -101,7 +101,7 @@ L_1010a306: ;
         t16 = xi_ld32(self + (2284));
         t17 = xi_ld32(self + (2060));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t18 = FDtHist_ctor(XI_CAST(unsigned char *, eax), t17, t16, (pnx_esp - 0xcu));
+        t18 = FDtHist_ctor(XI_CAST(unsigned char *, eax), t17, t16, (pnx_sp0_src - 0x10u));
         eax = t18;
     }
     xi_st32(self + (2288), (uint32_t)(eax));

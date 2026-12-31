@@ -25,11 +25,11 @@ void Target_ActOrTrySubSelect(uintptr_t param_1, uint32_t in_ebp, uintptr_t in_e
     *out_eax = param_1;
     if (param_1 == 0)
     {
-        *out_eax = ((XI_AT(-64) Target_TrySubSelect((struct o_10158ae0_0 *)((struct o_10158b40_8 *)(*out_ecx)), 0u, param_1, (uintptr_t)((struct o_10158b40_8 *)(*out_ecx)), (uint32_t)(*out_edx))), 0u);
+        *out_eax = ((XI_AT(-64) Target_TrySubSelect((struct o_10158b00_0 *)((struct o_10158b40_8 *)(*out_ecx)), 0u, param_1, (uintptr_t)((struct o_10158b40_8 *)(*out_ecx)), (uint32_t)(*out_edx))), 0u);
         *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
         return;
     }
-    *out_eax = ((uint32_t)CTkInputCtrl_LockTarget(-8, 0x0u, 0u, (uintptr_t)((struct o_10158b40_8 *)(*out_ecx)), (*out_eax), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = ((uint32_t)CTkInputCtrl_LockTarget(-8, 0x0u, (uintptr_t)((struct o_10158b40_8 *)(*out_ecx)), (*out_eax), param_1, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
     return;
 }

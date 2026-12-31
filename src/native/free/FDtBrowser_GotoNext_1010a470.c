@@ -21,7 +21,7 @@ void FDtBrowser_GotoNext(struct o_1010a470_0 *param_1, uintptr_t *out_eax, uintp
     uintptr_t iVar1;
     if (((int32_t)param_1->f_8f0) != 0)
     {
-        iVar1 = FDtHist_GotoNext(-8, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), out_edx);
+        iVar1 = FDtHist_GotoNext(-12, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), out_edx);
         if (iVar1 != 0)
         {
             param_1->f_8e8 = 3;

@@ -14,7 +14,7 @@ uint32_t AfterimageTask_OnMove(struct o_1005ffd0_0 *self, uint32_t in_fswx, doub
     uintptr_t t5;
     uintptr_t t6;
     double x0;
-    d1 = xi_fr(pnx_fcw, ((double)self->f_34) - ((double)((struct o_10056850_v42 *)g_1047bfa8)->f_eb0));
+    d1 = xi_fr(pnx_fcw, ((double)self->f_34) - ((double)((struct o_10040220_v651 *)g_1047bfa8)->f_eb0));
     t2 = g_1047bfa8;
     d3 = (double)g_103295d8;
     self->f_34 = (float)((float)d1);

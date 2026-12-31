@@ -35,8 +35,8 @@ void sqxfXformTD_Copy(uintptr_t param_1, uintptr_t in_ebp, uintptr_t in_ebx, uin
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t uVar1;
-    uVar1 = ((uint32_t)sqMemPoolAlloc(-20, 0x0u, 0u, 1u, 124u, (uintptr_t)(&g_103b1040), 126u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    (sqxfXformTD_Copy_step_sq_vec3_copy(-12, uVar1, param_1, (uint32_t)(*out_edx), &pnx_callee_ecx, out_edx), 0u);
+    uVar1 = ((uint32_t)sqMemPoolAlloc(-24, 0x0u, 126u, 1u, 124u, (uintptr_t)(&g_103b1040), 126u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (sqxfXformTD_Copy_step_sq_vec3_copy(-32, uVar1, param_1, (uint32_t)(*out_edx), &pnx_callee_ecx, out_edx), 0u);
     *out_eax = uVar1;
     return;
 }

@@ -3,10 +3,10 @@
 #include "XiDateTime_AddMinutes_1018c0a0.h"
 #include "Time_Normalize_1018bc40.h"
 
-uintptr_t XiDateTime_AddMinutes(struct o_10042660_0 *self, uint32_t param, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t XiDateTime_AddMinutes(uintptr_t *self, uint32_t param, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t eax = param;
-    uintptr_t edx = self->a_0[0].f_0;
+    uintptr_t edx = self[0];
     eax = (uint32_t)(((uint32_t)eax) + (((uint32_t)eax) * 4u));
     eax = (uint32_t)(((uint32_t)eax) + (((uint32_t)eax) * 4u));
     eax = (uint32_t)(((uint32_t)eax) + (((uint32_t)eax) * 8u));
@@ -19,4 +19,4 @@ uintptr_t XiDateTime_AddMinutes(struct o_10042660_0 *self, uint32_t param, uintp
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiDateTime_AddMinutes(a0, a1, a2, a3) ((uint32_t)(uintptr_t)XiDateTime_AddMinutes((struct o_10042660_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define XiDateTime_AddMinutes(a0, a1, a2, a3) ((uint32_t)(uintptr_t)XiDateTime_AddMinutes((uintptr_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

@@ -41,7 +41,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st32(self + (492), (uint32_t)(0u));
     if ((XI_GLOBAL(uint32_t, 0x1057819cu)) != 0u) goto L_1012e40b;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t2 = Allocator_Generic(4u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = Allocator_Generic(4u, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     if (t2 == 0u) goto L_1012e405;
     eax = t2;
     xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(0x10333580u));

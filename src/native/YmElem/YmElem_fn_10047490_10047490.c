@@ -15,12 +15,12 @@ void YmElem_fn_10047490(struct o_10047450_0 *param_1, uintptr_t *out_eax)
     {
         piVar1 = (uintptr_t)param_1->f_fc;
     }
-    if (((struct o_10042660_0 *)piVar1) == 0)
+    if (((uintptr_t *)piVar1) == 0)
     {
         *out_eax = 0x84;
         return;
     }
-    *out_eax = ((struct o_10042660_0 *)piVar1)->a_0[0].f_0 + 0x84;
+    *out_eax = (uint32_t)((uint32_t)((uintptr_t *)piVar1)[0] + 0x84);
     return;
 }
 

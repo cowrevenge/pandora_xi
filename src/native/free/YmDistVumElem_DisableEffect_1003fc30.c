@@ -5,13 +5,13 @@
 #include "YmDistVumElem_fn_1003f8a0_1003f8a0.h"
 #include "YmFreeMem_prefixed_10028700.h"
 
-void YmDistVumElem_DisableEffect(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmDistVumElem_DisableEffect(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
@@ -55,10 +55,10 @@ E_1003fc3e:
             edi = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
 E_1003fc44:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = (uint32_t)(uintptr_t)(YmDistVumElem_fn_1003f8a0(XI_CAST(struct YmDistVumElem *, edi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1a8u), in_ebp, in_ebx, edi, in_edx, 0u, 0u, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi));
+    t1 = (uint32_t)(uintptr_t)(YmDistVumElem_fn_1003f8a0(XI_CAST(struct YmDistVumElem *, edi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1a8u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1a8u), in_ebp, in_ebx, edi, in_edx, 0u, 0u, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi));
             t2 = (*out_edx);
             xi_st32(self + (444), (uint32_t)(t1));
-            (RegisterWithProcessor(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_df, in_ebp, in_ebx, edi, edx, in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            (RegisterWithProcessor(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_df, in_ebp, in_ebx, edi, edx, in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t3 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, edi) + (52));
             t4 = xi_ld32(self + (444));
             *out_eax = t4;
@@ -79,5 +79,5 @@ E_1003fca7:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 }

@@ -234,7 +234,7 @@ E_102a7880:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t1));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t2 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), t1, 2u, 3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, edi, in_edx, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t2 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), t1, 2u, 3u, 0u, edi, in_edx, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
@@ -248,7 +248,7 @@ E_102a789a:
     *out_eax = eax;
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     pnx_esp = pnx_sp0_src - 0x20u;
-    t4 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 2u, 3u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, edi, edx, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t4 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), esi, 2u, 3u, 0u, edi, edx, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t5 = (*out_ecx);
     eax = t4;
     ecx = t5;
@@ -258,7 +258,7 @@ E_102a78a9:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-76), (uint32_t)(esi));
     pnx_esp = pnx_sp0_src - 0x30u;
-    *out_eax = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 4u, 4u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    *out_eax = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, 4u, 4u, 0u, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
 E_102a78b8:
     if (xi_ld32(XI_PTR(unsigned char *, 0x103be2dcu + (uint32_t)(int16_t)arg_0x4 * 0xcu)) * xi_ld32(pnx_sp0 + (-8)) > 4u)
     {
@@ -348,7 +348,7 @@ E_102a7919:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(esi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    *out_eax = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 2u, t8, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, edi, edx, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    *out_eax = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, 2u, t8, 0u, edi, edx, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
 E_102a792d:
     eax = (uint16_t)xi_ld32(pnx_sp0 + (-8));
     ebp = ebp - 2u;
@@ -361,7 +361,7 @@ E_102a793e:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(esi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    *out_eax = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 4u, t7, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0u, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    *out_eax = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), esi, 4u, t7, 0u, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
 E_102a7952:
     eax = xi_ld32(pnx_sp0 + (-4));
     ebp = ebp - 4u;
@@ -494,7 +494,7 @@ E_102a7a56:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(esi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    *out_eax = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 4u, 4u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0u, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    *out_eax = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), esi, 4u, 4u, 0u, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t46 = (*out_edx);
     edx = t46;
 E_102a7a65:
@@ -536,7 +536,7 @@ E_102a7aa8:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(esi));
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    *out_eax = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 2u, 3u, ebx, 0u, edi, edx, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    *out_eax = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), ebx, esi, 2u, 3u, 0u, edi, edx, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t50 = (*out_ecx);
     t51 = (*out_edx);
     ecx = t50;
@@ -585,7 +585,7 @@ E_102a7ae3:
     *out_eax = (XI_GLOBAL(uint32_t, 0x109a2884u));
     t58 = (XI_GLOBAL(uint32_t, 0x109a2884u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t59 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 2u, 3u, t57, 0u, edi, edx, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t59 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), t57, esi, 2u, 3u, 0u, edi, edx, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     eax = t59;
 E_102a7af6:
     t60 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ebx * 2u + (XI_GLOBAL(uint32_t, 0x109a2884u))));
@@ -778,7 +778,7 @@ E_102a7b26:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(esi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    *out_eax = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 4u, 4u, t63, 0u, edi, (XI_GLOBAL(uint32_t, 0x109aa8a4u)), esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    *out_eax = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), t63, esi, 4u, 4u, 0u, edi, (XI_GLOBAL(uint32_t, 0x109aa8a4u)), esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
 E_102a7b3a:
     t64 = (XI_GLOBAL(uint32_t, 0x109aa8a4u));
     t65 = xi_ld16(XI_PTR(unsigned char *, ebx * 4u + (XI_GLOBAL(uint32_t, 0x109aa8a4u))));
@@ -870,7 +870,7 @@ E_102a7d05:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(esi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    *out_eax = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 2u, 3u, t104, 0u, edi, edx, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    *out_eax = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), t104, esi, 2u, 3u, 0u, edi, edx, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t105 = (*out_edx);
     edx = t105;
     edi = edi + 1u;
@@ -942,7 +942,7 @@ E_102a7d88:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(esi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    *out_eax = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 4u, 4u, t118, 0u, edi, edx, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    *out_eax = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), t118, esi, 4u, 4u, 0u, edi, edx, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     edi = edi + 1u;
 E_102a7d9d:
     if (edi < xi_ld16(XI_PTR(unsigned char *, ebx) + (1540)))

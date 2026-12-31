@@ -9,7 +9,7 @@
 
 uint32_t FsConfig_Constructor(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
@@ -2689,7 +2689,7 @@ L_10194c25: ;
     t404 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint16_t)t402));
     pnx_esp = pnx_sp0_src - 0x20u;
-    t405 = Camera_PickNearestAspect((uint16_t)t402, xi_ld32(pnx_sp0 + (-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, edi, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_st, &pnx_callee_top, 0u);
+    t405 = Camera_PickNearestAspect((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint16_t)t402, xi_ld32(pnx_sp0 + (-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0u, edi, 0u, 0u, (pnx_sp0_src - 0x28u), pnx_callee_st, &pnx_callee_top, 0u);
     t406 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t405));

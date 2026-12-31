@@ -114,7 +114,7 @@ E_10202b22:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(0x66u));
     *out_eax = t9;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t10 = YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, (*out_ecx)), 0x66u, arg1 - 0x3au, arg2, 0x1035baecu, t9, eax, in_ebp, in_ebx, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, (pnx_esp - 0x18u), 0x66u, arg1 - 0x3au, arg2, 0x1035baecu, t9, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t10 = YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, (*out_ecx)), 0x1035baecu, arg1 - 0x3au, arg2, 0x1035baecu, t9, eax, in_ebp, in_ebx, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, (pnx_esp - 0x18u), 0x66u, arg1 - 0x3au, arg2, 0x1035baecu, t9, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = xi_ld32(pnx_sp0 + (-8));

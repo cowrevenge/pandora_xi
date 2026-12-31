@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void List_GetTail(uintptr_t param_1, uintptr_t *out_eax);
+void List_GetTail(struct o_1002c7c0_0 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define List_GetTail(a0, a1) List_GetTail((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define List_GetTail(a0, a1) List_GetTail((struct o_1002c7c0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

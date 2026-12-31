@@ -19,10 +19,10 @@ void CYyModel_Constructor(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_sr
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103299f0u));
-      *out_eax = BoneShadow_Construct(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx);
-      *out_eax = ModelTranslucent_Construct(XI_CAST(unsigned char *, (in_esi + 116u)), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx);
+      *out_eax = BoneShadow_Construct(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ecx, out_edx);
+      *out_eax = ModelTranslucent_Construct(XI_CAST(unsigned char *, (in_esi + 116u)), (*out_edx), (pnx_sp0_src - 0x8u), &pnx_callee_ecx, out_edx);
       *out_eax = (EnvMapProjTex_ClearCounter(XI_CAST(uint32_t *, (in_esi + 140u))), 0u);
-      *out_eax = ProjTexTarget_Init(XI_CAST(unsigned char *, (in_esi + 144u)), (*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx);
+      *out_eax = ProjTexTarget_Init(XI_CAST(unsigned char *, (in_esi + 144u)), (*out_edx), (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ecx, out_edx);
       *out_eax = (PostCapture_Init(XI_CAST(uint32_t *, (in_esi + 156u))), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032a75cu));
       xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(0));

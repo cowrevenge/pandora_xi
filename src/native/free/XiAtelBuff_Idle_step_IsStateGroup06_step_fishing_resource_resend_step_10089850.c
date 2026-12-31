@@ -15,6 +15,8 @@
 
 uint32_t XiAtelBuff_Idle_step_IsStateGroup06_step_fishing_resource_resend_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
@@ -526,7 +528,7 @@ E_10089912:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t80 = (XiAtelBuff_ctor_v(0x3fu, 4u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t80 = (XiAtelBuff_ctor_v(0x3fu, 4u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t81 = (*out_ecx);
         t82 = (*out_edx);
         d83 = xi_fpop(pnx_st, pnx_top);
@@ -685,7 +687,7 @@ E_10089a2f:
     *out_eax = eax;
     *out_edx = t121;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t122 = (uint32_t)(uintptr_t)((XiAtelBuff_wraps_fishing_resource_resend_step_shared_step_b((uint32_t)(uintptr_t)(self), t121, eax, eax, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t122 = (uint32_t)(uintptr_t)((XiAtelBuff_wraps_fishing_resource_resend_step_shared_step_b((uint32_t)(uintptr_t)(self), t121, eax, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t123 = (*out_edx);
     eax = t122;
     edx = t123;
@@ -953,7 +955,7 @@ E_10089cf4:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x3fu));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t35 = (XiAtelBuff_ctor_v(0x3fu, 4u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t35 = (XiAtelBuff_ctor_v(0x3fu, 4u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     d36 = xi_fpop(pnx_st, pnx_top);
     eax = t35;
     x0 = d36;

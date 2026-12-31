@@ -71,7 +71,7 @@ E_10079000:
     *out_eax = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40cu);
-    t3 = cmd_chat_assist_e_shared_step(0u, 0x10354de0u, t1, t2, in_df);
+    t3 = cmd_chat_assist_e_shared_step(t2, 0u, 0x10354de0u, t1, in_df);
     t4 = (*out_edx);
     if (t3 != 0u)
     {
@@ -168,7 +168,7 @@ E_1007908d:
     xi_st32(pnx_sp0 + (-1056), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1024))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1024));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40cu);
-    t11 = ChatLog_AddMessage(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-1024)), (uint32_t)(pnx_sp0_src + (uint32_t)(-1028)), 0u, 1u, 0u, af, cf, in_df, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t11 = ChatLog_AddMessage(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 1u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1024)), (uint32_t)(pnx_sp0_src + (uint32_t)(-1028)), 0u, af, cf, in_df, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t12 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x10662da4u)) == 0u)
     {

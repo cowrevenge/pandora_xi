@@ -24,6 +24,6 @@ uint32_t gcPolChrIndexGetByIx(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx
     uint8_t uVar2;
     uVar2 = xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u)) + 0x1382f + param_1 * 0x8c));
       iVar1 = (XI_GLOBAL(uint32_t, 0x104df770u)) + param_1 * 0x8c;
-      return (uint32_t)(gcPolChrIndexGet(0u, 0u, xi_ld32(XI_PTR(unsigned char *, iVar1) + (79908)), (uint32_t)(((uint32_t)(uVar2) & 0xffu) << 16 | ((uint32_t)(xi_ld16(XI_PTR(unsigned char *, iVar1) + (79914))) & 0xffffu)), (uint32_t)(((uint32_t)(uVar2) & 0xffu) << 16 | ((uint32_t)(xi_ld16(XI_PTR(unsigned char *, iVar1) + (79912))) & 0xffffu)), in_ebx, in_edi, (*out_edx), in_esi, in_edi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+      return (uint32_t)(gcPolChrIndexGet(0u, xi_ld32(XI_PTR(unsigned char *, iVar1) + (79908)), (uint32_t)((uint32_t)(((uint32_t)(uVar2) & 0xffu) << 16 | ((uint32_t)(xi_ld16((uint32_t)(iVar1 + 0x1382a))) & 0xffffu))), (uint32_t)((uint32_t)(((uint32_t)(uVar2) & 0xffu) << 16 | ((uint32_t)(xi_ld16((uint32_t)(iVar1 + 0x13828))) & 0xffffu))), (uint32_t)(((uint32_t)(uVar2) & 0xffu) << 16 | ((uint32_t)(xi_ld16(XI_PTR(unsigned char *, iVar1) + (79912))) & 0xffffu)), in_ebx, in_edi, (*out_edx), in_esi, in_edi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
 /* COW_LIFTED END */
 }

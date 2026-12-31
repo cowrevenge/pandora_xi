@@ -20,6 +20,8 @@
 
 uint32_t chnBlendBuild(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -242,7 +244,7 @@ E_1027e25b:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
 
-    t23 = (SqmoFrameChannel_in_file_sqmoFrameChannel_e(eax, 2u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t23 = (SqmoFrameChannel_in_file_sqmoFrameChannel_e(eax, 2u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t24 = (*out_ecx);
     t25 = (*out_edx);
     ecx = t24;
@@ -382,7 +384,7 @@ E_1027e39b:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x2cu;
 
-    t62 = (SqDebug_SetByte14(XI_CAST(uint32_t *, ebx), 0u), 0u);
+    t62 = (SqDebug_SetByte14(ebx, 0u, &pnx_callee_ecx), 0u);
     t63 = (*out_ecx);
     t64 = (*out_edx);
     eax = t62;

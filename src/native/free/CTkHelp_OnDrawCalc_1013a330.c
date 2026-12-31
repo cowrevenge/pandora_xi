@@ -19,12 +19,12 @@ uintptr_t CTkHelp_OnDrawCalc(struct o_1013a330_0 *ecx0, uint32_t eax, uint32_t e
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t ecx1 = 0u;
-    ecx1 = (uintptr_t)(&ecx0->p_20);
-    *out_eax = KaHelpMes_Exec(-4, (uintptr_t)((struct o_1013a330_v0 *)ecx1), 0u, 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
-    struct o_1013a330_v4 *ecx2 = g_105781fc;
+    ecx1 = (uintptr_t)(&ecx0->f_20);
+    *out_eax = KaHelpMes_Exec(-4, (uintptr_t)((struct o_1013a330_v0 *)ecx1), 0u, 0u, 0u, 0u, (*out_edx), 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
+    struct o_100873b0_t32 *ecx2 = g_105781fc;
     *out_eax = ((XI_AT(-4) TargetMenu_TickHelp((struct o_10139f90_3 *)ecx2, (*out_eax), 0u, (*out_edx), out_eax)), (*out_eax));
     *out_edx = (*out_edx);
     return (*out_eax);

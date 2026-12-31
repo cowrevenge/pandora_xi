@@ -3,7 +3,7 @@
 #include "OnDeleteCasterSubC_vector_deleting_dtor_10062fa0.h"
 #include "OnDeleteCasterSubC_vector_deleting_dtor_step_GetCaster_10061f50.h"
 
-void OnDeleteCasterSubC_vector_deleting_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t OnDeleteCasterSubC_vector_deleting_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -90,7 +90,7 @@ E_100620d0:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return (uint32_t)(((uint32_t)(uintptr_t)(self)) - 0x38u);
 L_100620d8: ;
 E_100620d8:
     *out_eax = in_eax;
@@ -121,5 +121,5 @@ E_100620ed:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return (uint32_t)(((uint32_t)(uintptr_t)(self)) - 0x34u);
 }

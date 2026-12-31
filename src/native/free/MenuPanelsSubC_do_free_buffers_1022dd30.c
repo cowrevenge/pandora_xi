@@ -88,7 +88,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
             *out_eax = edi * 9u;
             t2 = (MenuPanels_get_member_indirect_a(XI_CAST(uint32_t *, 0x10667a90u + edi * 0x94u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
             *out_edx = t2 + 3u;
-            (KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0u, t2 + 3u, 0u, ebx, edi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (KaMenuMagicSel_fn_10221900(0u, t2 + 3u, 0u, 8u, ebx, edi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t3 = (*out_edx);
             t4 = xi_ld32(self + (68));
             xi_st32(self + (28), (uint32_t)(0x1022eab0u));
@@ -213,9 +213,9 @@ E_1022de41:
             t10 = arg_0x4 + 3u;
             *out_eax = t10;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t11 = (uint32_t)(uintptr_t)((KaListBox_SetListCnt((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t10, 0u, edi, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t11 = (uint32_t)(uintptr_t)(KaListBox_SetListCnt((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t10, 0u, edi, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
             t12 = (*out_edx);
-            (KaListBox_SetCursor((unsigned char *)(uintptr_t)(uintptr_t)(self), 1u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            KaListBox_SetCursor((unsigned char *)(uintptr_t)(uintptr_t)(self), 1u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
         }
     }
 E_1022de5c:

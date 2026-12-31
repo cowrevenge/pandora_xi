@@ -58,7 +58,7 @@ E_10303e1d:
 E_10303e33:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t2 = D3DX_jpeg_fill_bit_buffer(0u, arg1, arg2, eax, ebx, in_edi, in_edx, esi, ebx, in_edi, (pnx_esp - 0x14u), arg2, eax, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = D3DX_jpeg_fill_bit_buffer(0u, ebx, arg1, eax, ebx, in_edi, in_edx, esi, ebx, in_edi, (pnx_esp - 0x14u), arg2, eax, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((uint8_t)t2 != 0u) goto L_10303e4d;
     eax = t2;
 E_10303e45:
@@ -99,7 +99,7 @@ E_10303e82:
 E_10303e89:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t3 = D3DX_jpeg_fill_bit_buffer(0u, arg1, edx, eax, 1u, in_edi, edx, esi, ebx, in_edi, (pnx_esp - 0x14u), edx, eax, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = D3DX_jpeg_fill_bit_buffer(0u, 1u, arg1, eax, 1u, in_edi, edx, esi, ebx, in_edi, (pnx_esp - 0x14u), edx, eax, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((uint8_t)t3 == 0u)
     {
         eax = t3;

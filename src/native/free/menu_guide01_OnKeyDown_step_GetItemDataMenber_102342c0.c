@@ -92,7 +92,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                                         edx = t11;
                                         *out_eax = eax;
                                         pnx_esp = pnx_sp0_src - 0x8u;
-                                        t12 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                                        t12 = TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
                                         eax = t12;
                                     }
                                     t13 = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (5516))) + (0));

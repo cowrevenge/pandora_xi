@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqrdTextureFind_in_file_sqimImage_inner_step_102a5f90.h"
 
-uintptr_t sqrdTextureFind_in_file_sqimImage_inner_step(uint32_t pnx_entry, uint32_t arg1, struct o_102a5e20_10 *in_eax, uintptr_t in_ecx, struct o_10003710_v53 *in_edx, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
+uintptr_t sqrdTextureFind_in_file_sqimImage_inner_step(uint32_t pnx_entry, uintptr_t arg1, struct o_102a5e20_10 *in_eax, uintptr_t in_ecx, struct o_10001e70_v183 *in_edx, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     uint32_t l_c;
     uint32_t l_8;
@@ -105,7 +105,7 @@ uintptr_t sqrdTextureFind_in_file_sqimImage_inner_step(uint32_t pnx_entry, uint3
             break;
     }
 E_102a5f90:;
-    if (arg1 != 0u)
+    if (arg1 != 0)
     {
     E_102a5f99:;
         if (g_109a2864 != 0)
@@ -121,7 +121,7 @@ E_102a5f90:;
                 edx = (uint32_t)eax + 4u;
             L_102a5faf:;
             E_102a5faf:;
-                if ((*((uint32_t *)edx)) == arg1)
+                if (*((uint32_t *)edx) == arg1)
                 {
                 E_102a5fb3:;
                     *((uint32_t *)edx) = 0u;
@@ -157,4 +157,4 @@ E_102a5fe4:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqrdTextureFind_in_file_sqimImage_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)sqrdTextureFind_in_file_sqimImage_inner_step(((a0) == 0x102a5f99u ? 1u : (a0) == 0x102a5fa2u ? 2u : (a0) == 0x102a5fa4u ? 3u : (a0) == 0x102a5facu ? 4u : (a0) == 0x102a5fafu ? 5u : (a0) == 0x102a5fb3u ? 6u : (a0) == 0x102a5fc3u ? 7u : (a0) == 0x102a5fccu ? 8u : (a0) == 0x102a5fceu ? 9u : (a0) == 0x102a5fd8u ? 10u : (a0) == 0x102a5fe2u ? 11u : (a0) == 0x102a5fe4u ? 12u : 0u), (a1), (struct o_102a5e20_10 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10003710_v53 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define sqrdTextureFind_in_file_sqimImage_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)sqrdTextureFind_in_file_sqimImage_inner_step(((a0) == 0x102a5f99u ? 1u : (a0) == 0x102a5fa2u ? 2u : (a0) == 0x102a5fa4u ? 3u : (a0) == 0x102a5facu ? 4u : (a0) == 0x102a5fafu ? 5u : (a0) == 0x102a5fb3u ? 6u : (a0) == 0x102a5fc3u ? 7u : (a0) == 0x102a5fccu ? 8u : (a0) == 0x102a5fceu ? 9u : (a0) == 0x102a5fd8u ? 10u : (a0) == 0x102a5fe2u ? 11u : (a0) == 0x102a5fe4u ? 12u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_102a5e20_10 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10001e70_v183 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

@@ -4,7 +4,7 @@
 #include "CYyTexMng_FindByNameInResource_1003af10.h"
 #include "TexMgr_GetField8_1003aab0.h"
 
-void TexRef_ResolveByName(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t TexRef_ResolveByName(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -26,7 +26,7 @@ uint32_t eax;
     *out_eax = arg1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(CYyTexMng_FindByNameInResource(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b970u))), (uint32_t)(uintptr_t)(self), arg1, ebp, ebx, edi, in_esi, ebp, ebx, edi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t1 = (uint32_t)(uintptr_t)(CYyTexMng_FindByNameInResource(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b970u))), (uint32_t)(uintptr_t)(self), arg1, ebp, ebx, edi, in_esi, ebp, ebx, edi, in_esi, (pnx_sp0_src - 0x1cu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t2 = (*out_edx);
     if (t1 != 0u)
     {
@@ -78,9 +78,9 @@ L_1007557d: ;
     eax = 1u;
 L_10075587: ;
     xi_st32(self + (0), (uint32_t)(ebp));
-    return;
+    return eax;
 L_10075590: ;
     t4 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
     xi_st32(self + (0), (uint32_t)(t4));
-    return;
+    return t4;
 }

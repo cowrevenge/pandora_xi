@@ -13,7 +13,7 @@ void SqmdSnap_do_do_ComputeTransform(uint32_t param_1, uint32_t in_edi, uint32_t
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
 *out_eax = param_1;
 
@@ -23,15 +23,15 @@ void SqmdSnap_do_do_ComputeTransform(uint32_t param_1, uint32_t in_edi, uint32_t
     int iVar1;
     iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (28));
       if (iVar1 == 0) {
-        (SqSnapRef_do_sq_vec3_copy(xi_ld32(XI_PTR(unsigned char *, param_1) + (32)), xi_ld32(XI_PTR(unsigned char *, param_1) + (36)), xi_ld32(XI_PTR(unsigned char *, param_1) + (40)), xi_ld32(XI_PTR(unsigned char *, param_1) + (44)), xi_ld32(XI_PTR(unsigned char *, param_1) + (48)), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (40)))), 0u);
+        (SqSnapRef_do_sq_vec3_copy(xi_ld32(XI_PTR(unsigned char *, param_1) + (44)), xi_ld32(XI_PTR(unsigned char *, param_1) + (48)), xi_ld32(XI_PTR(unsigned char *, param_1) + (32)), xi_ld32(XI_PTR(unsigned char *, param_1) + (36)), xi_ld32(XI_PTR(unsigned char *, param_1) + (48)), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (40)))), 0u);
       }
       else {
         if (iVar1 == 1) {
-          (SqSnapRef_do_M4fInverse(0u, 0u, xi_ld32(XI_PTR(unsigned char *, param_1) + (32)), xi_ld32(XI_PTR(unsigned char *, param_1) + (36)), xi_ld32(XI_PTR(unsigned char *, param_1) + (40)), xi_ld32(XI_PTR(unsigned char *, param_1) + (44)), xi_ld32(XI_PTR(unsigned char *, param_1) + (48)), xi_ld32(XI_PTR(unsigned char *, param_1) + (52)), in_edi, in_esi, (pnx_esp - 0x1cu), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (32))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (36))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (40))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (44))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (48))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (52))), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+          (SqSnapRef_do_M4fInverse(0u, 0u, xi_ld32(XI_PTR(unsigned char *, param_1) + (32)), xi_ld32(XI_PTR(unsigned char *, param_1) + (36)), xi_ld32(XI_PTR(unsigned char *, param_1) + (40)), xi_ld32(XI_PTR(unsigned char *, param_1) + (44)), xi_ld32(XI_PTR(unsigned char *, param_1) + (48)), xi_ld32(XI_PTR(unsigned char *, param_1) + (52)), in_edi, in_esi, (pnx_esp - 0x1cu), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (32))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (36))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (40))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (44))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (48))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (52))), pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
           return;
         }
         if (iVar1 == 2) {
-          (SqSnapRef_do_ComputeTransform(0u, 0u, xi_ld32(XI_PTR(unsigned char *, param_1) + (36)), xi_ld32(XI_PTR(unsigned char *, param_1) + (40)), xi_ld32(XI_PTR(unsigned char *, param_1) + (64)), xi_ld32(XI_PTR(unsigned char *, param_1) + (68)), in_edi, in_esi, in_esi, (pnx_esp - 0x14u), &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+          (SqSnapRef_do_ComputeTransform(0u, xi_ld32(XI_PTR(unsigned char *, param_1) + (68)), xi_ld32(XI_PTR(unsigned char *, param_1) + (36)), xi_ld32(XI_PTR(unsigned char *, param_1) + (40)), xi_ld32(XI_PTR(unsigned char *, param_1) + (64)), param_1, in_edi, in_esi, in_esi, (pnx_esp - 0x14u), &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
           return;
         }
       }

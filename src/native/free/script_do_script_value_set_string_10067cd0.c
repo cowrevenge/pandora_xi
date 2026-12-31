@@ -136,7 +136,7 @@ const unsigned char *buf = pnx_sp0 - (1024);
 
        ecx = (uint32_t)(uintptr_t)(self), one stack argument = (uint32_t)(uintptr_t)(buf), callee pops the argument.
     */
-    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(buf), 0u, edi, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(buf), 0u, edi, 0u, 0u, (pnx_sp0_src - 0x418u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     /*
        10067d2d: mov eax, ebx

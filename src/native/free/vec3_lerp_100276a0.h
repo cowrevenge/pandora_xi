@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void vec3_lerp(struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *arg2, struct o_1001e7d0_1 *arg3, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+uintptr_t vec3_lerp(struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, struct o_1001e6d0_1 *arg3, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define vec3_lerp(a0, a1, a2, a3, a4, a5, a6, a7) vec3_lerp((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2), (a4), (a5), (a6), (a7))
+#define vec3_lerp(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)vec3_lerp((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a4), (a5), (a6), (a7)))
 #endif

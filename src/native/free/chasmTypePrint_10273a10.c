@@ -15,7 +15,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_ebp, struct o_10024410_9 *machine_edi, uintptr_t machine_esi, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t chasmTypePrint(uint32_t pnx_entry, void *self, struct o_10273a10_2 *arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_ebp, struct o_10023290_v29 *machine_edi, uintptr_t machine_esi, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -1284,7 +1284,7 @@ E_10273bae:;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return (uint32_t)eax;
 }
 
 #undef sq_debug_printf
@@ -1300,4 +1300,4 @@ E_10273bae:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define chasmTypePrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a12) chasmTypePrint(((a0) == 0x10273a1eu ? 1u : (a0) == 0x10273a2du ? 2u : (a0) == 0x10273a3du ? 3u : (a0) == 0x10273a44u ? 4u : (a0) == 0x10273a51u ? 5u : (a0) == 0x10273a57u ? 6u : (a0) == 0x10273a65u ? 7u : (a0) == 0x10273a6bu ? 8u : (a0) == 0x10273a79u ? 9u : (a0) == 0x10273a7fu ? 10u : (a0) == 0x10273a8du ? 11u : (a0) == 0x10273a93u ? 12u : (a0) == 0x10273aa1u ? 13u : (a0) == 0x10273aa7u ? 14u : (a0) == 0x10273ab8u ? 15u : (a0) == 0x10273abeu ? 16u : (a0) == 0x10273accu ? 17u : (a0) == 0x10273ad8u ? 18u : (a0) == 0x10273adcu ? 19u : (a0) == 0x10273aebu ? 20u : (a0) == 0x10273af6u ? 21u : (a0) == 0x10273afcu ? 22u : (a0) == 0x10273b09u ? 23u : (a0) == 0x10273b0fu ? 24u : (a0) == 0x10273b1du ? 25u : (a0) == 0x10273b23u ? 26u : (a0) == 0x10273b31u ? 27u : (a0) == 0x10273b47u ? 28u : (a0) == 0x10273b50u ? 29u : (a0) == 0x10273b54u ? 30u : (a0) == 0x10273b63u ? 31u : (a0) == 0x10273b6eu ? 32u : (a0) == 0x10273b74u ? 33u : (a0) == 0x10273b81u ? 34u : (a0) == 0x10273b87u ? 35u : (a0) == 0x10273b95u ? 36u : (a0) == 0x10273baeu ? 37u : 0u), (void *)(uintptr_t)(a1), (struct o_10273a10_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (struct o_10024410_9 *)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define chasmTypePrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a12) chasmTypePrint(((a0) == 0x10273a1eu ? 1u : (a0) == 0x10273a2du ? 2u : (a0) == 0x10273a3du ? 3u : (a0) == 0x10273a44u ? 4u : (a0) == 0x10273a51u ? 5u : (a0) == 0x10273a57u ? 6u : (a0) == 0x10273a65u ? 7u : (a0) == 0x10273a6bu ? 8u : (a0) == 0x10273a79u ? 9u : (a0) == 0x10273a7fu ? 10u : (a0) == 0x10273a8du ? 11u : (a0) == 0x10273a93u ? 12u : (a0) == 0x10273aa1u ? 13u : (a0) == 0x10273aa7u ? 14u : (a0) == 0x10273ab8u ? 15u : (a0) == 0x10273abeu ? 16u : (a0) == 0x10273accu ? 17u : (a0) == 0x10273ad8u ? 18u : (a0) == 0x10273adcu ? 19u : (a0) == 0x10273aebu ? 20u : (a0) == 0x10273af6u ? 21u : (a0) == 0x10273afcu ? 22u : (a0) == 0x10273b09u ? 23u : (a0) == 0x10273b0fu ? 24u : (a0) == 0x10273b1du ? 25u : (a0) == 0x10273b23u ? 26u : (a0) == 0x10273b31u ? 27u : (a0) == 0x10273b47u ? 28u : (a0) == 0x10273b50u ? 29u : (a0) == 0x10273b54u ? 30u : (a0) == 0x10273b63u ? 31u : (a0) == 0x10273b6eu ? 32u : (a0) == 0x10273b74u ? 33u : (a0) == 0x10273b81u ? 34u : (a0) == 0x10273b87u ? 35u : (a0) == 0x10273b95u ? 36u : (a0) == 0x10273baeu ? 37u : 0u), (void *)(uintptr_t)(a1), (struct o_10273a10_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (struct o_10023290_v29 *)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))

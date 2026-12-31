@@ -4,7 +4,7 @@
 #include "KO_LineCollision_PfPfiii_10181590_10181590.h"
 #include "camera_manager_get_current_camera_10015250.h"
 
-void YmAttachments_MakeEIDPoint(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmAttachments_MakeEIDPoint(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x68u;
@@ -236,7 +236,7 @@ E_1003bac9:
     case 0x1003bcf4u: goto L_1003bcf4;
     default: XI_TRAP(0x1003bac9u, "switch");
     }
-    return;
+    return 0;
 L_1003bad0: ;
 E_1003bad0:
     if (arg3 == 0u) goto L_1003bcfd;
@@ -256,7 +256,7 @@ E_1003bd39:
     *out_edi = loc_58;
     *out_ebp = ebp;
     *out_edx = edx;
-    return;
+    return arg1;
 L_1003baef: ;
 E_1003baef:
     if (arg3 == 0u) goto L_1003bcfd;

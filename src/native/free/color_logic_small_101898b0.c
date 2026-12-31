@@ -9,7 +9,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void color_logic_small(uint16_t *arg1, uint32_t arg3, uint32_t arg_0x8, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t color_logic_small(uint16_t *arg1, uint32_t arg3, uint32_t arg_0x8, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d2;
     uint32_t t1;
@@ -21,7 +21,7 @@ void color_logic_small(uint16_t *arg1, uint32_t arg3, uint32_t arg_0x8, float ar
     t3 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
     *arg1 = (uint16_t)((uint16_t)(arg3 + t3));
     *out_edx = (uintptr_t)arg1;
-    return;
+    return (uint32_t)(arg3 + t3);
 }
 
 #undef free_ftol_10311c6c

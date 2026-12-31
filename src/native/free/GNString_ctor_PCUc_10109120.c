@@ -16,7 +16,7 @@ void GNString_ctor_PCUc(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10332e30u));
       *out_eax = (GNString_set__rec_const(XI_CAST(uint32_t *, param_1)), 0u);
-      *out_eax = GNString__copyData(XI_CAST(unsigned char *, (*out_ecx)), param_2, 0u, (*out_eax), 0u, (*out_edx), (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx);
+      *out_eax = GNString__copyData(XI_CAST(unsigned char *, (*out_ecx)), param_2, 0u, (*out_eax), 0u, (*out_edx), (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

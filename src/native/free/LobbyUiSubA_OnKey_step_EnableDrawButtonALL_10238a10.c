@@ -44,7 +44,7 @@ uint32_t LobbyUiSubA_OnKey_step_EnableDrawButtonALL(struct o_10238a10_0 *self, u
 {
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -58,7 +58,7 @@ uint32_t LobbyUiSubA_OnKey_step_EnableDrawButtonALL(struct o_10238a10_0 *self, u
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     struct o_10164b80_v224 *t8;
     uintptr_t t9;
     if (self->f_14 == 1u)
@@ -87,12 +87,12 @@ uint32_t LobbyUiSubA_OnKey_step_EnableDrawButtonALL(struct o_10238a10_0 *self, u
         ecx = (uintptr_t)((struct o_10164b80_v74 *)g_10668fc4)->f_8;
         *out_eax = eax;
         *out_edx = in_edx;
-        t1 = ((XI_AT(-4) CTkMenuCtrlData_EnableDrawButtonALL((struct o_1011a400_0 *)((struct o_10238a10_t3 *)ecx), eax, 0u, edx, &pnx_callee_edi, out_edx)), 0u);
+        t1 = ((XI_AT(-12) CTkMenuCtrlData_EnableDrawButtonALL((struct o_1011a400_0 *)((struct o_10238a10_t3 *)ecx), eax, 0u, edx, &pnx_callee_edi, out_edx)), 0u);
         t2 = (*out_edx);
         *out_ecx = (uintptr_t)((struct o_10164b80_v74 *)g_10668fc4)->f_8;
         *out_edx = t2;
         t3 = ((struct o_10164b80_v74 *)g_10668fc4)->f_8;
-        t4 = (XI_AT(-12) CTkMenuCtrlData_DisableDrawButton((void *)((struct o_10238a10_t3 *)(*out_ecx)), 2u, 0u, edx, out_edx));
+        t4 = (XI_AT(-20) CTkMenuCtrlData_DisableDrawButton((void *)((struct o_10238a10_t3 *)(*out_ecx)), 2u, 0u, edx, out_edx));
         t5 = (uintptr_t)((struct o_10238a10_t3 *)(*out_ecx));
         t6 = (*out_edx);
         eax = t4;
@@ -102,8 +102,8 @@ uint32_t LobbyUiSubA_OnKey_step_EnableDrawButtonALL(struct o_10238a10_0 *self, u
     self->f_3c = 0xffffffffu;
     self->f_14 = 1u;
     *out_eax = eax;
-    t7 = ((uint32_t)SetMusicTrackVolume_B(-12, ecx, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx));
-    return (t7 & 0xffffff00u) | 1u;
+    t7 = SetMusicTrackVolume_B(-12, ecx, edx, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
+    return ((uint32_t)t7 & 0xffffff00u) | 1u;
 L_10238a64:;
     *out_eax = ((uint32_t)((int16_t)arg1)) - 5u;
     *out_edx = in_edx;
@@ -131,7 +131,7 @@ L_10238a82:;
     self->f_3c = 1u;
     self->f_14 = 1u;
     *out_eax = eax;
-    t12 = CTkMoneyCtrl_fn_10037b90(-12, ecx, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
+    t12 = CTkMoneyCtrl_fn_10037b90(-12, ecx, edx, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
     eax = t12;
 L_10238a8d:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;

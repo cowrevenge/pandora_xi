@@ -24,7 +24,7 @@ void Chn_in_file_chn_a(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uin
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     struct o_1027e0c0_v13 *uVar1;
-    uVar1 = ((struct o_1027e0c0_v13 *)sqMemPoolAlloc(-20, 0x0u, 0u, 1u, 104u, (uintptr_t)(&g_103b46c0), 547u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    uVar1 = ((struct o_1027e0c0_v13 *)sqMemPoolAlloc(-24, 0x0u, 547u, 1u, 104u, (uintptr_t)(&g_103b46c0), 547u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     (Chn_InitDefaults((uintptr_t)uVar1, (uintptr_t)uVar1), 0u);
     *out_eax = (uintptr_t)uVar1;
     return;

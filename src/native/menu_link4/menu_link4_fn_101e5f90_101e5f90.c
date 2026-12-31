@@ -92,7 +92,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     *out_ebx = 0u;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     *out_edx = (uint32_t)(int16_t)t4;
-    t6 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t5), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(int16_t)t4, 1u, 1u, 0u, 0u, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t5), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(int16_t)t4, 1u, 0u, 0u, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     t9 = (self->field_0x14);
@@ -197,7 +197,7 @@ E_101e6055:
                 *out_eax = t27;
                 *out_edx = edx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-                t28 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (self->field_0x8)), 5u, t27, 0u, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+                t28 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (self->field_0x8)), 5u, t27, 0u, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t29 = (*out_edx);
                 self->field_0x25 = (uint8_t)(0u);
 ;
@@ -225,7 +225,7 @@ E_101e607d:
             xi_st32(pnx_sp0 + (-24), (uint32_t)(3u));
             xi_st32(pnx_sp0 + (-28), (uint32_t)(5u));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-            (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (self->field_0x8)), 5u, 3u, 0u, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (self->field_0x8)), 5u, 3u, 0u, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         }
     }
 E_101e6089:

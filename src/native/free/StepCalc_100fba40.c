@@ -39,7 +39,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xau, 1u, 1u, (*out_ecx), 0u, edx, edx, 0xau, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 1u, 1u, 1u, (*out_ecx), 0u, edx, edx, 0xau, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t1 != 0u)
     {
         esi = t1;
@@ -53,7 +53,7 @@ L_100fba5b: ;
     *out_ecx = t2;
     *out_edx = esi + 0x40u;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = net_md5_of_two_buffers(esi + 0x40u, 0x10u, arg2, 0xfu, arg3 + 0x1048u, t2, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = net_md5_of_two_buffers(0xfu, arg3 + 0x1048u, t2, esi + 0x40u, 0x10u, arg2, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 == 0x10u)
@@ -159,7 +159,7 @@ L_100fbb17: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t18 = (enQueSet(esi, 0x5cu, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t18 = enQueSet(esi, 0x5cu, 0u, (uint32_t *)(uintptr_t)(out_edx));
     t19 = (*out_ecx);
     t20 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x8u;

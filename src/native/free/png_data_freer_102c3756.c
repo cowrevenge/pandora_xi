@@ -14,7 +14,7 @@
 extern uintptr_t png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define png_warning(sp, ...) (png_warning)(__VA_ARGS__)
 #endif
-void png_data_freer(uint32_t arg4, struct o_102c3756_1 *arg1, struct o_102c3756_2 *arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t png_data_freer(uint32_t arg4, struct o_102c3756_1 *arg1, struct o_102c3756_2 *arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -40,27 +40,27 @@ void png_data_freer(uint32_t arg4, struct o_102c3756_1 *arg1, struct o_102c3756_
         goto L_102c3777;
     }
     arg2->f_b8 = (uint32_t)(arg2->f_b8 | arg4);
-    return;
+    return (uintptr_t)arg2;
 L_102c3777:;
     if (arg3 != 2u)
     {
         goto L_102c378a;
     }
     arg2->f_b8 = (uint32_t)(arg2->f_b8 & (~arg4));
-    return;
+    return (uintptr_t)arg2;
 L_102c378a:;
     *out_eax = (uintptr_t)arg2;
     *out_edx = in_edx;
-    t1 = png_warning(-12, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c842c), eax, in_esi, in_esi, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+    t1 = png_warning(-16, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c842c), eax, in_esi, in_esi, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
 L_102c3799:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef png_warning
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_data_freer(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) png_data_freer((a0), (struct o_102c3756_1 *)(uintptr_t)(a1), (struct o_102c3756_2 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define png_data_freer(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a7) png_data_freer((a0), (struct o_102c3756_1 *)(uintptr_t)(a1), (struct o_102c3756_2 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

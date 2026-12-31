@@ -16,9 +16,9 @@ void YmSepRes_Play_PA4_ffffii(uint32_t param_1, uint32_t param_2, uint32_t param
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t this_00;
     int iVar1;
-    this_00 = (uint32_t)YmGetMem_or_error(0u, XI_CAST(unsigned char *, 0u), param_1, 749u, 3u, (*out_edx), in_esi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    this_00 = (uint32_t)YmGetMem_or_error(0u, XI_CAST(unsigned char *, param_1), 749u, 3u, 3u, (*out_edx), in_esi, in_esi, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       if (this_00 != (uint32_t)0x0) {
-        iVar1 = (CYySoundElem_Constructor(this_00, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+        iVar1 = (CYySoundElem_Constructor(this_00, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
         if (iVar1 != 0) {
           (YmResource_AddRef(param_1, (*out_eax), param_1, (*out_edx), out_eax, out_edx), (*out_eax));
           xi_st32(XI_PTR(unsigned char *, iVar1) + (260), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (20))));

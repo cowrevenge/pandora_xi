@@ -30,7 +30,7 @@ uintptr_t XiErrMsgGetErrCode(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, 
     {
         case 1:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct x_YkAlbum *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10017d90_16 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             in_esi = machine_esi;
             in_edi = machine_edi;
@@ -43,7 +43,7 @@ uintptr_t XiErrMsgGetErrCode(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, 
             goto E_10017da3;
         case 2:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct x_YkAlbum *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10017d90_16 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = machine_esi;
             in_edi = machine_edi;
@@ -56,7 +56,7 @@ uintptr_t XiErrMsgGetErrCode(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, 
             goto E_10017db9;
         case 3:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct x_YkAlbum *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10017d90_16 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = machine_esi;
             in_edi = machine_edi;
@@ -69,7 +69,7 @@ uintptr_t XiErrMsgGetErrCode(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, 
             goto E_10017dbc;
         case 4:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct x_YkAlbum *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10017d90_16 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
             cf = in_cf;
@@ -83,7 +83,7 @@ uintptr_t XiErrMsgGetErrCode(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, 
             goto E_10017dc9;
         case 5:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct x_YkAlbum *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10017d90_16 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
             cf = in_cf;
@@ -97,7 +97,7 @@ uintptr_t XiErrMsgGetErrCode(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, 
             goto E_10017dd1;
         case 6:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct x_YkAlbum *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10017d90_16 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
             cf = in_cf;
@@ -111,7 +111,7 @@ uintptr_t XiErrMsgGetErrCode(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, 
             goto E_10017dd9;
         case 7:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct x_YkAlbum *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10017d90_16 *)(*out_ecx));
             in_edi = machine_edi;
             cf = in_cf;
             pf = in_pf;
@@ -124,7 +124,7 @@ uintptr_t XiErrMsgGetErrCode(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, 
             goto E_10017de7;
         case 8:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct x_YkAlbum *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10017d90_16 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
             cf = in_cf;
@@ -138,7 +138,7 @@ uintptr_t XiErrMsgGetErrCode(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, 
             goto E_10017dec;
         case 9:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct x_YkAlbum *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10017d90_16 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
             cf = in_cf;
@@ -152,7 +152,7 @@ uintptr_t XiErrMsgGetErrCode(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, 
             goto E_10017df0;
         case 10:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct x_YkAlbum *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10017d90_16 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
             cf = in_cf;
@@ -166,7 +166,7 @@ uintptr_t XiErrMsgGetErrCode(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, 
             goto E_10017dfe;
         case 11:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct x_YkAlbum *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10017d90_16 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
             cf = in_cf;
@@ -180,7 +180,7 @@ uintptr_t XiErrMsgGetErrCode(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, 
             goto E_10017e02;
         case 12:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct x_YkAlbum *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10017d90_16 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
             cf = in_cf;
@@ -194,7 +194,7 @@ uintptr_t XiErrMsgGetErrCode(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, 
             goto E_10017e18;
         case 13:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct x_YkAlbum *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10017d90_16 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
             cf = in_cf;
@@ -248,7 +248,7 @@ E_10017d90:;
         ecx = (~((uint32_t)ecx)) - 1u;
     E_10017da3:;
         *out_edx = in_edx;
-        (sqPlayOnlineGetFixedFormResourceString((void *)((struct x_YkAlbum *)(*out_ecx)), edx), 0u);
+        (sqPlayOnlineGetFixedFormResourceString((void *)((struct o_10017d90_16 *)(*out_ecx)), edx), 0u);
         t1 = (uint32_t)(*out_edx);
         edx = t1;
     E_10017db9:;

@@ -8,16 +8,16 @@ void CTkFullLog_CTkFullLog_get_tab_entry(uintptr_t param_1, uintptr_t param_2, u
     pbVar1 = (uint32_t)((uint32_t)param_1 + 0x68);
     while (1)
     {
-        if (((struct o_10065910_v9 *)pbVar1)->f_0 == param_2)
+        if (((struct o_100024f0_v25 *)pbVar1)->f_0 == param_2)
         {
-            *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)((struct o_10065910_v9 *)pbVar1)->f_1) & 0xffu));
+            *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)((struct o_100024f0_v25 *)pbVar1)->f_1) & 0xffu));
             return;
         }
-        if (((struct o_10065910_v9 *)pbVar1)->f_0 == 0xb)
+        if (((struct o_100024f0_v25 *)pbVar1)->f_0 == 0xb)
         {
             break;
         }
-        pbVar1 = (uintptr_t)((((struct o_10065910_v9 *)pbVar1) + (1)));
+        pbVar1 = (uintptr_t)((((struct o_100024f0_v25 *)pbVar1) + (1)));
     }
     *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0xb & 0xffu));
     return;

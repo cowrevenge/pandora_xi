@@ -498,7 +498,7 @@ E_101db46a:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t44 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(8))), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 1u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t44 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(8))), 1u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), eax, (uint32_t *)(uintptr_t)(out_edx));
     t45 = (*out_ecx);
     t46 = (*out_edx);
     if ((uint8_t)t44 == 0u)
@@ -530,7 +530,7 @@ E_101db4a3:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(8));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t47 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, ecx), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 2u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t47 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, ecx), 2u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), eax, (uint32_t *)(uintptr_t)(out_edx));
     t48 = (*out_ecx);
     t49 = (*out_edx);
     if ((uint8_t)t47 == 0u)

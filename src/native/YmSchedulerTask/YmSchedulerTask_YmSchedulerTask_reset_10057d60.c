@@ -9,7 +9,7 @@
 #include "YmResource_AddRef_10071e90.h"
 #include "YmSchedulerTask_fn_100573b0_100573b0.h"
 
-void YmSchedulerTask_YmSchedulerTask_reset(struct YmSchedulerTask *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YmSchedulerTask_YmSchedulerTask_reset(struct YmSchedulerTask *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -57,25 +57,25 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t4 = (YmAttachments_fn_1003b640(t1 + 0x34u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = YmAttachments_YmAttachments_GetCaster(XI_CAST(struct YmAttachments *, (uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = YmAttachments_YmAttachments_GetCaster(XI_CAST(struct YmAttachments *, (uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     arg_0x4 = (uint32_t)(t6);
     *out_edx = t7;
-    t8 = YmAttachments_YmAttachments_GetTarget(XI_CAST(struct YmAttachments *, (uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = YmAttachments_YmAttachments_GetTarget(XI_CAST(struct YmAttachments *, (uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     t10 = arg_0x4;
     *out_eax = t10;
     *out_edx = t9;
-    t11 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, t1 + 0x34u), t10, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t11 = CMoAttachments_SetCaster(XI_CAST(unsigned char *, t1 + 0x34u), t10, edx, (pnx_sp0_src - 0x1cu), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_edx);
-    t13 = (CMoAttachments_SetTarget(XI_CAST(unsigned char *, t1 + 0x34u), t8, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t13 = CMoAttachments_SetTarget(XI_CAST(unsigned char *, t1 + 0x34u), t8, edx, (pnx_sp0_src - 0x1cu), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t1) + (128));
     t14 = xi_ld32(XI_PTR(unsigned char *, t1) + (128));
     t15 = (YmResource_AddRef(xi_ld32(XI_PTR(unsigned char *, t14) + (0)), t13, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (0))), (*out_edx), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t16 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t1) + (24), (uint32_t)(0u));
     *out_edx = t16;
-    t17 = YmAttachments_YmAttachments_GetCaster(XI_CAST(struct YmAttachments *, (uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t17 = YmAttachments_YmAttachments_GetCaster(XI_CAST(struct YmAttachments *, (uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_edx));
     t18 = (*out_edx);
     if (t17 == 0u)
     {
@@ -128,5 +128,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         xi_st16(XI_PTR(unsigned char *, ebp) + (0), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, ebp) + (0)) + 1u)));
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

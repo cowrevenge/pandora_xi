@@ -9,7 +9,7 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-struct x_YkAlbum *send_0x04E_auc(uint32_t arg1, uint32_t in_df, uintptr_t *out_ecx)
+struct o_100df8e0_v27 *send_0x04E_auc(uint32_t arg1, uint32_t in_df, uintptr_t *out_ecx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
@@ -18,7 +18,7 @@ struct x_YkAlbum *send_0x04E_auc(uint32_t arg1, uint32_t in_df, uintptr_t *out_e
     uintptr_t edi;
     uintptr_t edx;
     struct o_100df8e0_v8 *t1;
-    t1 = ((struct o_100df8e0_v8 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x4eu, 1u, 0u, (uintptr_t)((void *)(*out_ecx)), edi, edx, edx, 0x4eu, &pnx_callee_eax, out_ecx, &pnx_callee_edx, 0x4eu, 0x4eu, 1u));
+    t1 = ((struct o_100df8e0_v8 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 1u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), edi, edx, edx, 0x4eu, &pnx_callee_eax, out_ecx, &pnx_callee_edx, 0x4eu, 1u, 0u));
     if (t1 == 0)
     {
         edx = (uintptr_t)t1;
@@ -44,8 +44,8 @@ struct x_YkAlbum *send_0x04E_auc(uint32_t arg1, uint32_t in_df, uintptr_t *out_e
             ecx--;
         }
     }
-    return ((struct x_YkAlbum *)edx);
-    return ((struct x_YkAlbum *)eax);
+    return ((struct o_100df8e0_v27 *)edx);
+    return ((struct o_100df8e0_v27 *)eax);
 }
 
 #undef gcZoneSendQueSearch

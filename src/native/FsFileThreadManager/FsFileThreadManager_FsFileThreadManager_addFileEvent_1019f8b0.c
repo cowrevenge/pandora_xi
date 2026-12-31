@@ -37,7 +37,7 @@ uint32_t FsFileThreadManager_FsFileThreadManager_addFileEvent(struct o_1019f8b0_
     uint32_t t8;
     uintptr_t t9;
     t1 = self->f_8;
-    t2 = ((uint32_t)FsFileQueue_addFileEvent(-8, (uintptr_t)t1->f_4, (uintptr_t)arg1, in_edx, out_edx));
+    t2 = ((uint32_t)FsFileQueue_addFileEvent(-24, (uintptr_t)t1->f_4, (uintptr_t)arg1, in_edx, out_edx));
     t3 = (*out_edx);
     if (((int32_t)t2) >= 0)
     {

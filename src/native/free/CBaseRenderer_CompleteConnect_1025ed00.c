@@ -24,7 +24,7 @@ void CBaseRenderer_CompleteConnect(struct o_1025ed00_0 *param_1, struct o_1025ed
     }
     else
     {
-        *out_eax = (XI_AT(-8) CBaseRenderer_SetRepaintStatus((struct o_1025f6d0_0 *)((struct o_1025ed00_1 *)(*out_ecx)), 1u, (*out_edx), &pnx_callee_ecx, out_edx));
+        *out_eax = (XI_AT(-12) CBaseRenderer_SetRepaintStatus((struct o_1025f6d0_0 *)((struct o_1025ed00_1 *)(*out_ecx)), 1u, (*out_edx), &pnx_callee_ecx, out_edx));
         iVar1 = 0;
     }
     *out_eax = iVar1;

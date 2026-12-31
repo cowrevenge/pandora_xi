@@ -5,6 +5,8 @@
 
 void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet_inner_step_a(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
+
 *out_edx = 0u;
 *out_esi = 0u;
 *out_esi = 0u;
@@ -15,7 +17,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_gcConfFlagGet_inner_st
     int iVar1;
     iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0xc + (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (336)) * 4));
       (game_call_helper_indirect_h_shared_step_inner_step_shared_step(param_1, (uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (364)) + (uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (362)) +
-                   (uint32_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (26)) + (int)(int16_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (22))), 0u);
+                   (uint32_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (26)) + (int)(int16_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (22)), &pnx_callee_esi), 0u);
       return;
 /* COW_LIFTED END */
 }

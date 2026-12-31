@@ -52,7 +52,7 @@ uint32_t eax;
         goto L_100e5a77;
     }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = gcUserMessageReady(in_df, (*out_edx), (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = gcUserMessageReady(in_df, (*out_edx), (pnx_sp0_src - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -71,11 +71,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = t6;
     *out_edx = t4;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (gcCacheSaveUserMessage(arg1, t6, in_df, edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (gcCacheSaveUserMessage(arg1, t6, in_df, edi, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
-    t9 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xe0u, 0u, 0u, (*out_ecx), edi, (*out_edx), (*out_edx), 0xe0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t9 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_ecx), edi, (*out_edx), (*out_edx), 0xe0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t9 == 0u)
     {
         eax = t9;
@@ -93,7 +93,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = ecx;
     *out_edx = t10;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t11 = (gcCacheGetInstallTime(0u, (*out_edx), esi, esi, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t11 = (gcCacheGetInstallTime(0u, (*out_edx), esi, esi, (pnx_sp0_src - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, ebx) + (132), (uint32_t)(t11));

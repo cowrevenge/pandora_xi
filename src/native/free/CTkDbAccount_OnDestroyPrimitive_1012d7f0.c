@@ -3,7 +3,7 @@
 #include "CTkDbAccount_OnDestroyPrimitive_1012d7f0.h"
 #include "XiTextInputContext_getString_101c5e50.h"
 
-void CTkDbAccount_OnDestroyPrimitive(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkDbAccount_OnDestroyPrimitive(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -44,7 +44,7 @@ uint32_t eax;
     t1 = xi_ld32(self + (312));
     xi_st8(self + (20), (uint8_t)(1u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = XiTextInputContext_getString(XI_CAST(unsigned char *, t1), 0u, 0u, in_eax, (*out_edx), (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = XiTextInputContext_getString(XI_CAST(unsigned char *, t1), 0u, 0u, in_eax, (*out_edx), (pnx_sp0_src - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_ecx);
     eax = t2;
     ecx = t3;
@@ -174,5 +174,5 @@ L_1012d854: ;
     }
     xi_st32(self + (324), (uint32_t)(0u));
     *out_edx = edx;
-    return;
+    return eax;
 }

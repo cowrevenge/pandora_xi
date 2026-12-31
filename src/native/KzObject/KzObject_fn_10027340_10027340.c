@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KzObject_fn_10027340_10027340.h"
 
-void KzObject_fn_10027340(struct o_1001e7d0_1 *param_1, struct o_1001e7d0_1 *param_2, struct o_1001e7d0_1 *param_3)
+void KzObject_fn_10027340(struct o_1001e6d0_1 *param_1, struct o_1001e6d0_1 *param_2, struct o_1001e6d0_1 *param_3)
 {
     param_1->f_0 = param_2->f_0 * param_3->f_0;
     param_1->f_4 = param_2->f_4 * param_3->f_4;
@@ -11,4 +11,4 @@ void KzObject_fn_10027340(struct o_1001e7d0_1 *param_1, struct o_1001e7d0_1 *par
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzObject_fn_10027340(a0, a1, a2) KzObject_fn_10027340((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2))
+#define KzObject_fn_10027340(a0, a1, a2) KzObject_fn_10027340((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2))

@@ -8,7 +8,7 @@
 #include "CTkMsgWinData_CTkMsgWinData_GetTailBufferLineNo_10129c60.h"
 #include "menu_fep_fn_1011ba40_1011ba40.h"
 
-void CTkFullLog_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkFullLog_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -187,7 +187,7 @@ E_101380aa:
         *out_ebx = ebx;
         *out_eax = t16;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-        t19 = (CTkDrawMessageWindow_LogDraw(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1062193cu))), t18, t17, t16, ebx, loc_8, t15, ebx, edi, t18, in_esi, in_fswx, ebp, ebx, edi, in_esi, (pnx_esp - 0x1cu), ebx, t15, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t19 = (CTkDrawMessageWindow_LogDraw(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1062193cu))), loc_8, t18, t17, t16, loc_8, ebp, ebx, edi, t18, in_esi, in_fswx, ebp, ebx, edi, in_esi, (pnx_esp - 0x1cu), ebx, t15, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t20 = (*out_edx);
         eax = t19;
         edx = t20;
@@ -198,5 +198,5 @@ E_101380cf:
     *out_edi = xi_ld32(pnx_sp0 + (-28));
     *out_ebp = xi_ld32(pnx_sp0 + (-20));
     *out_edx = edx;
-    return;
+    return eax;
 }

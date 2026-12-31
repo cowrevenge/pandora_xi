@@ -18,7 +18,7 @@
 extern uintptr_t YkZip_ctor(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YkZip_ctor(sp, ...) (YkZip_ctor)(__VA_ARGS__)
 #endif
-uint32_t save_data_slot_write_step_pol_viewer_api_slot_740(uint32_t pnx_entry, void *self, struct o_10244990_2 *arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t save_data_slot_write_step_pol_viewer_api_slot_740(uint32_t pnx_entry, void *self, struct o_102441e0_1 *arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -44,7 +44,7 @@ uint32_t save_data_slot_write_step_pol_viewer_api_slot_740(uint32_t pnx_entry, v
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -345,4 +345,4 @@ E_10244a83:;
 #undef l_128
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define save_data_slot_write_step_pol_viewer_api_slot_740(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) save_data_slot_write_step_pol_viewer_api_slot_740(((a0) == 0x102449afu ? 1u : (a0) == 0x102449cdu ? 2u : (a0) == 0x102449d5u ? 3u : (a0) == 0x102449e1u ? 4u : (a0) == 0x102449f2u ? 5u : (a0) == 0x102449feu ? 6u : (a0) == 0x10244a19u ? 7u : (a0) == 0x10244a33u ? 8u : (a0) == 0x10244a51u ? 9u : (a0) == 0x10244a61u ? 10u : (a0) == 0x10244a6cu ? 11u : (a0) == 0x10244a73u ? 12u : (a0) == 0x10244a83u ? 13u : 0u), (void *)(uintptr_t)(a1), (struct o_10244990_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define save_data_slot_write_step_pol_viewer_api_slot_740(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) save_data_slot_write_step_pol_viewer_api_slot_740(((a0) == 0x102449afu ? 1u : (a0) == 0x102449cdu ? 2u : (a0) == 0x102449d5u ? 3u : (a0) == 0x102449e1u ? 4u : (a0) == 0x102449f2u ? 5u : (a0) == 0x102449feu ? 6u : (a0) == 0x10244a19u ? 7u : (a0) == 0x10244a33u ? 8u : (a0) == 0x10244a51u ? 9u : (a0) == 0x10244a61u ? 10u : (a0) == 0x10244a6cu ? 11u : (a0) == 0x10244a73u ? 12u : (a0) == 0x10244a83u ? 13u : 0u), (void *)(uintptr_t)(a1), (struct o_102441e0_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

@@ -14,7 +14,7 @@
 extern void XiFileManager_getUserFileSize(uintptr_t, uintptr_t *, uintptr_t *);
 #define XiFileManager_getUserFileSize(sp, ...) (XiFileManager_getUserFileSize)(__VA_ARGS__)
 #endif
-uint32_t XiFileManager_getUserFileSize_wrapper(uint32_t arg1, struct o_10025260_v32 *arg2, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t XiFileManager_getUserFileSize_wrapper(uint32_t arg1, struct o_1000c0b0_3 *arg2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -23,7 +23,7 @@ uint32_t XiFileManager_getUserFileSize_wrapper(uint32_t arg1, struct o_10025260_
     uint32_t t3;
     t1 = arg2->f_8;
     *out_eax = t1;
-    t2 = (XiFileManager_getUserFileSize(-12, 0u, &pnx_callee_ecx, out_edx), 0u);
+    t2 = (XiFileManager_getUserFileSize(-16, 0u, &pnx_callee_ecx, out_edx), 0u);
     t3 = ((t2 * 2u) + arg2->f_4) + 0x80u;
     arg2->f_4 = t3;
     *out_edx = (t2 * 2u) + 0x80u;
@@ -34,4 +34,4 @@ uint32_t XiFileManager_getUserFileSize_wrapper(uint32_t arg1, struct o_10025260_
 #undef XiFileManager_getUserFileSize
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager_getUserFileSize_wrapper(a0, a1, a2, a3, a4) (XI_SP(a2) XiFileManager_getUserFileSize_wrapper((a0), (struct o_10025260_v32 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define XiFileManager_getUserFileSize_wrapper(a0, a1, a2, a3, a4) (XI_SP(a2) XiFileManager_getUserFileSize_wrapper((a0), (struct o_1000c0b0_3 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

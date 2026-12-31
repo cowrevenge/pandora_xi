@@ -261,7 +261,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
 E_101b8ea5:
         *out_eax = esi + 0x8c88u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t9 = (VectorCtorIterator_CallForEachElement(0u, esi + 0x8c88u, 0x18u, 0x3fcu, 0x101bc740u, in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t9 = VectorCtorIterator_CallForEachElement(0u, 0x101bc740u, esi + 0x8c88u, 0x18u, 0x3fcu, in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t10 = (*out_edx);
         eax = t9;
         edx = t10;

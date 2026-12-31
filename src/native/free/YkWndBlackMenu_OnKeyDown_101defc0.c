@@ -26,7 +26,7 @@ void YkWndBlackMenu_OnKeyDown(uint32_t param_1, uint32_t param_2, uint32_t in_eb
           if (iVar1 != 0) {
             iVar1 = (YkWndBlackMenu_send_black_edit(iVar1, 1, 0, 0, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
             if (iVar1 != 0) {
-              *out_eax = (YkWndBlackMain_YkWndBlackMain_MakeList(0u, XI_CAST(struct YkWndBlackMain *, 0u), (*out_ecx), in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+              *out_eax = (YkWndBlackMain_YkWndBlackMain_MakeList(0u, (*out_ecx), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
             }
           }
         }

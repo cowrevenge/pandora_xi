@@ -101,7 +101,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1e0u);
     {
         xi_st32(pnx_sp0 + (-452), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
         pnx_esp = pnx_sp0_src - 0x1b4u;
-        *out_eax = (sqgxShadowPlaneMatrix((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+        *out_eax = (sqgxShadowPlaneMatrix((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (pnx_sp0_src - 0x1c8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         xi_st32(pnx_sp0 + (-456), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
         t1 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x1c8u;
         xi_st32(pnx_sp0 + (-460), (uint32_t)(t1));

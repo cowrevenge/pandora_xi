@@ -5,7 +5,7 @@
 #include "POL_ActiveHandleNameStrGet_100f1a60.h"
 #include "YkWndFriendMenuMess_fn_101c9d50_101c9d50.h"
 
-void CIwHnCancelSubA_OnDrawPrimitive(unsigned char *self, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CIwHnCancelSubA_OnDrawPrimitive(unsigned char *self, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -43,7 +43,7 @@ uint32_t eax;
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-44));
         t1 = xi_ld16(self + (20));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4cu);
-        t2 = POL_ActiveHandleNameStrGet(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), in_edi, edx, esi, in_edi, esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t2 = POL_ActiveHandleNameStrGet(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), in_edi, edx, esi, in_edi, esi, (pnx_sp0_src - 0x3cu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t3 = (*out_ecx);
         if ((int32_t)t2 < 0)
         {
@@ -63,7 +63,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4cu);
             xi_st32(pnx_sp0 + (-72), (uint32_t)(t5));
             *out_ecx = t5;
             pnx_esp = pnx_sp0_src - 0x34u;
-            YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, (*out_ecx)), t5, esi, t4, (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), 0x80808080u, eax, in_ebp, in_ebx, in_edi, esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, (pnx_esp - 0x18u), t5, esi, t4, (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), 0x80808080u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), esi, t4, (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), 0x80808080u, eax, in_ebp, in_ebx, in_edi, esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, (pnx_esp - 0x18u), t5, esi, t4, (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), 0x80808080u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t6 = (*out_ecx);
             ecx = t6;
         }
@@ -102,5 +102,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4cu);
     }
     *out_esi = esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

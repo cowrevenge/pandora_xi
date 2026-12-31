@@ -37,7 +37,7 @@ uint32_t gcBazaarExitSet(uint32_t in_df, uint32_t in_eax, uintptr_t *out_eax, ui
     }
     *out_ecx = ecx;
     *out_edx = edx;
-    t1 = ((uint32_t)gcZoneSendQueSearch((*out_ecx), 0x104u, 0u, 0u, (*out_ecx), edi, edx, edx, 0x104u, out_eax, out_ecx, out_edx, 0x104u, 0x104u, 0u));
+    t1 = ((uint32_t)gcZoneSendQueSearch((*out_ecx), 0u, 0u, 0u, (*out_ecx), edi, edx, edx, 0x104u, out_eax, out_ecx, out_edx, 0x104u, 0u, 0u));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)

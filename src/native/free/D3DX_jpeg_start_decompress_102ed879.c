@@ -15,7 +15,7 @@
 extern void D3DX_jinit_master_decompress(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define D3DX_jinit_master_decompress(sp, ...) (D3DX_jinit_master_decompress)(__VA_ARGS__)
 #endif
-uintptr_t D3DX_jpeg_start_decompress(uint32_t pnx_entry, struct o_10018310_3 *self, struct o_102ed879_2 *arg1, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t D3DX_jpeg_start_decompress(uint32_t pnx_entry, struct o_1001b0f0_6 *self, struct o_102ed879_2 *arg1, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -48,14 +48,14 @@ uintptr_t D3DX_jpeg_start_decompress(uint32_t pnx_entry, struct o_10018310_3 *se
     {
         case 1:
             in_eax = (*out_eax);
-            self = ((struct o_10018310_3 *)(*out_ecx));
+            self = ((struct o_1001b0f0_6 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_102ed887;
         case 2:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10018310_3 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1001b0f0_6 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
@@ -68,35 +68,35 @@ uintptr_t D3DX_jpeg_start_decompress(uint32_t pnx_entry, struct o_10018310_3 *se
             goto E_102ed89f;
         case 4:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10018310_3 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1001b0f0_6 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_102ed8a6;
         case 5:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10018310_3 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1001b0f0_6 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_102ed8b0;
         case 6:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10018310_3 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1001b0f0_6 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_102ed8bc;
         case 7:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10018310_3 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1001b0f0_6 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_102ed8c3;
         case 8:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10018310_3 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1001b0f0_6 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
@@ -109,70 +109,70 @@ uintptr_t D3DX_jpeg_start_decompress(uint32_t pnx_entry, struct o_10018310_3 *se
             goto E_102ed8d5;
         case 10:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10018310_3 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1001b0f0_6 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_102ed8da;
         case 11:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10018310_3 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1001b0f0_6 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_102ed8e1;
         case 12:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10018310_3 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1001b0f0_6 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_102ed8e6;
         case 13:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10018310_3 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1001b0f0_6 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_102ed8eb;
         case 14:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10018310_3 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1001b0f0_6 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_102ed8f9;
         case 15:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10018310_3 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1001b0f0_6 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_102ed906;
         case 16:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10018310_3 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1001b0f0_6 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_102ed90a;
         case 17:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10018310_3 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1001b0f0_6 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_102ed915;
         case 18:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10018310_3 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1001b0f0_6 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_102ed91c;
         case 19:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10018310_3 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_1001b0f0_6 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
@@ -271,7 +271,7 @@ E_102ed8da:;
         }
     L_102ed8eb:;
     E_102ed8eb:;
-        ((struct o_102ed879_v109 *)ecx)->f_4 = (uint32_t)((uint32_t)((struct o_102ed879_v109 *)ecx)->f_4 + 1u);
+        ((struct o_10088bd0_v743 *)ecx)->f_4 = (uint32_t)((uint32_t)((struct o_10088bd0_v743 *)ecx)->f_4 + 1u);
         if (((int32_t)arg1->f_8->f_4) < ((int32_t)arg1->f_8->f_8))
         {
             ecx = arg1->f_8->f_8;
@@ -282,7 +282,7 @@ E_102ed8da:;
             ecx = arg1->f_8->f_8;
         E_102ed8f9:;
             t7 = (uint32_t)ecx + arg1->f_118;
-            ((struct o_102ed879_v118 *)eax)->f_8 = t7;
+            ((struct o_102593b0_v32 *)eax)->f_8 = t7;
             edx = t7;
         }
     }
@@ -301,7 +301,7 @@ L_102ed933:;
 E_102ed933:;
     *out_esi = (uintptr_t)arg1;
     *out_eax = eax;
-    t13 = (XI_AT(-8) D3DX_output_pass_setup(0u, ((struct o_10018310_3 *)ecx), eax, in_ebp, in_ebx, in_edi, edx, in_esi, (struct o_102ed5d8_8 *)in_esi, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx));
+    t13 = (XI_AT(-8) D3DX_output_pass_setup(0u, ((struct o_1001b0f0_6 *)ecx), eax, in_ebp, in_ebx, in_edi, edx, in_esi, (struct o_102ed5d8_8 *)in_esi, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx));
     t14 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t14;
@@ -331,4 +331,4 @@ E_102ed915:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_jpeg_start_decompress(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a9) D3DX_jpeg_start_decompress(((a0) == 0x102ed887u ? 1u : (a0) == 0x102ed894u ? 2u : (a0) == 0x102ed89fu ? 3u : (a0) == 0x102ed8a6u ? 4u : (a0) == 0x102ed8b0u ? 5u : (a0) == 0x102ed8bcu ? 6u : (a0) == 0x102ed8c3u ? 7u : (a0) == 0x102ed8c7u ? 8u : (a0) == 0x102ed8d5u ? 9u : (a0) == 0x102ed8dau ? 10u : (a0) == 0x102ed8e1u ? 11u : (a0) == 0x102ed8e6u ? 12u : (a0) == 0x102ed8ebu ? 13u : (a0) == 0x102ed8f9u ? 14u : (a0) == 0x102ed906u ? 15u : (a0) == 0x102ed90au ? 16u : (a0) == 0x102ed915u ? 17u : (a0) == 0x102ed91cu ? 18u : (a0) == 0x102ed933u ? 19u : 0u), (struct o_10018310_3 *)(uintptr_t)(a1), (struct o_102ed879_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))
+#define D3DX_jpeg_start_decompress(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a9) D3DX_jpeg_start_decompress(((a0) == 0x102ed887u ? 1u : (a0) == 0x102ed894u ? 2u : (a0) == 0x102ed89fu ? 3u : (a0) == 0x102ed8a6u ? 4u : (a0) == 0x102ed8b0u ? 5u : (a0) == 0x102ed8bcu ? 6u : (a0) == 0x102ed8c3u ? 7u : (a0) == 0x102ed8c7u ? 8u : (a0) == 0x102ed8d5u ? 9u : (a0) == 0x102ed8dau ? 10u : (a0) == 0x102ed8e1u ? 11u : (a0) == 0x102ed8e6u ? 12u : (a0) == 0x102ed8ebu ? 13u : (a0) == 0x102ed8f9u ? 14u : (a0) == 0x102ed906u ? 15u : (a0) == 0x102ed90au ? 16u : (a0) == 0x102ed915u ? 17u : (a0) == 0x102ed91cu ? 18u : (a0) == 0x102ed933u ? 19u : 0u), (struct o_1001b0f0_6 *)(uintptr_t)(a1), (struct o_102ed879_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

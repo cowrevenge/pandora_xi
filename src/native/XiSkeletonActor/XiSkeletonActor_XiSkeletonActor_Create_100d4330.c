@@ -104,7 +104,7 @@ E_100d4369:
     t6 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0x48u, 4u, ebx, edi, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0xcu;
-    t8 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t6), t7, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = YmTask_fn_100748f0(XI_CAST(struct YmTask *, t6), t7, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;

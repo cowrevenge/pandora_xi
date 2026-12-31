@@ -40,7 +40,7 @@ void shadow_texture_load_step_AllocObject(struct o_10173b50_0 *param_1, uint32_t
     param_1->f_10 = iVar8;
     if (iVar8 != 0)
     {
-        puVar4 = (uintptr_t)((struct x_YmKeyFrame *)(XI_AT(-12) Mem_AllocObject((*out_ecx), iVar8 << 6, 4, (*out_edx), &pnx_callee_ecx, out_edx)));
+        puVar4 = (uintptr_t)((struct x_YmKeyFrame *)(XI_AT(-28) Mem_AllocObject((*out_ecx), iVar8 << 6, 4, (*out_edx), &pnx_callee_ecx, out_edx)));
         param_1->f_c = puVar4;
         for (puVar1 = g_10621a08; ((struct o_10173b50_v20 *)puVar1) != 0; puVar1 = (uintptr_t)((struct o_10173b50_v20 *)puVar1)->f_0)
         {

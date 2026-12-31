@@ -8,10 +8,10 @@
 #include "menu_abisortw_fn_102265e0_102265e0.h"
 #include "menu_abisortw_fn_10226620_10226620.h"
 
-void KaMenuAbilitySel_fn_10226b70(struct KaMenuAbilitySel *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t KaMenuAbilitySel_fn_10226b70(struct KaMenuAbilitySel *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
@@ -56,7 +56,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t4 = menu_abisortw_DrawStr_shared_step(XI_CAST(unsigned char *, 0x10667044u), t2, 0u, 0u, (pnx_esp - 0x10u), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = menu_abisortw_DrawStr_shared_step(XI_CAST(unsigned char *, 0x10667044u), t2, 0u, 0u, (pnx_sp0_src - 0x1cu), 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     t6 = (XI_GLOBAL(uint32_t, 0x10578474u));
     xi_st32(XI_PTR(unsigned char *, t6) + (36), (uint32_t)(t4));
@@ -166,7 +166,7 @@ L_10226c10: ;
     }
     *out_esi = loc_c;
     *out_edx = edx;
-    return;
+    return eax;
 L_10226bc4: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x3e6u));
@@ -208,7 +208,7 @@ L_10226bd7: ;
     *out_eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     t11 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     pnx_esp = pnx_sp0_src - 0x10u;
-    t12 = menu_abisortw_fn_102265e0(XI_PTRP(struct menu_abisortw *, self), t11, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t12 = menu_abisortw_fn_102265e0(XI_PTRP(struct menu_abisortw *, self), t11, edx, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_edx);
     if (t12 == 0u)
     {

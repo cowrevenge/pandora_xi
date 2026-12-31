@@ -22,7 +22,7 @@ void KaMenuMagicSel_OnKeyDown_inner_step_inner_step(struct o_10222490_0 *self, u
             goto L_1022c6e0;
         }
         eax = *(uint16_t *)&g_10667a7c->a_0[(int32_t)loc_8];
-        if ((arg2 >> (((struct o_1022b330_v11 *)edx)->a_2[(int32_t)((uint32_t)eax)].f_0_1 & 0x1fu)) & 1u)
+        if ((arg2 >> (((struct o_1022b330_v11 *)edx)->a_0[(int32_t)((uint32_t)eax)].f_2_1 & 0x1fu)) & 1u)
         {
             goto L_1022c711;
         }
@@ -31,7 +31,7 @@ void KaMenuMagicSel_OnKeyDown_inner_step_inner_step(struct o_10222490_0 *self, u
         {
             goto L_1022c6f7;
         }
-        if (((uint32_t)((int16_t)((struct o_1022b330_v11 *)edx)->a_2[(int32_t)((uint32_t)eax)].f_0_2)) != arg1)
+        if (((uint32_t)((int16_t)((struct o_1022b330_v11 *)edx)->a_0[(int32_t)((uint32_t)eax)].f_2_2)) != arg1)
         {
             goto L_1022c711;
         }

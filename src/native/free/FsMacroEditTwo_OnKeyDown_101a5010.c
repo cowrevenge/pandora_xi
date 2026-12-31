@@ -15,11 +15,11 @@
 #include "TargetMenu_SetText_10150ce0.h"
 #include "YmSePlayWindowSelect_10037e90.h"
 
-void FsMacroEditTwo_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsMacroEditTwo_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
@@ -93,7 +93,7 @@ E_101a5030:
     case 0x101a510eu: goto L_101a510e;
     default: XI_TRAP(0x101a5030u, "switch");
     }
-    return;
+    return 0;
 L_101a5037: ;
 E_101a5037:
     *out_ebx = ebx;
@@ -111,7 +111,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t31;
-    return;
+    return t30;
 L_101a5067: ;
 E_101a5067:
     *out_eax = eax;
@@ -126,7 +126,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t24;
-    TargetMenu_SetText(XI_CAST(unsigned char *, t25), arg_0x4, arg_0x8, t23, t24, 0u, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
+    return TargetMenu_SetText(XI_CAST(unsigned char *, t25), arg_0x4, arg_0x8, t23, t24, 0u, pnx_esp, (uint32_t *)(uintptr_t)(out_edx));        
 L_101a508f: ;
 E_101a508f:
     *out_ebx = ebx;
@@ -137,7 +137,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t22;
-    return;
+    return t21;
 L_101a50a2: ;
 E_101a50a2:
     *out_eax = eax;
@@ -161,7 +161,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t20;
-    return;
+    return t19;
 L_101a50dc: ;
 E_101a50dc:
     t2 = (XI_GLOBAL(uint32_t, 0x106627b8u));
@@ -176,12 +176,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = YmSePlayWindowSelect(XI_CAST(unsigned char *, t7), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t9 = YmSePlayWindowSelect(XI_CAST(unsigned char *, t7), (*out_edx), 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t10;
-    return;
+    return t9;
 L_101a510e: ;
 E_101a510e:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
@@ -190,5 +190,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t33;
-    return;
+    return t32;
 }

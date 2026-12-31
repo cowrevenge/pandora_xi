@@ -48,7 +48,7 @@ unsigned af;
     t1 = ~ecx - 1u;
     *out_ecx = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = fn_10311ef0(0u, edx, arg1, eax, edi, edx, esi, eax, (pnx_esp - 0xcu), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = fn_10311ef0(0u, edx, arg1, eax, edi, edx, esi, eax, (pnx_sp0_src - 0x14u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 == 0u) goto L_10001fd0;

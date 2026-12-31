@@ -16,7 +16,7 @@ uint32_t edx;
     uint32_t t5;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = Acter_CanClearPendingState(XI_CAST(unsigned char *, arg1), in_eax, (pnx_esp - 0x4u));
+    t1 = Acter_CanClearPendingState(XI_CAST(unsigned char *, arg1), in_eax, (pnx_sp0_src - 0x8u));
     t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {

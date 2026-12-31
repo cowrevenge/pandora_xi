@@ -92,7 +92,7 @@ E_101bf823:
     t6 = (*out_edx);
     *out_edx = t6;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t7 = (uint32_t)(uintptr_t)(XiFileImpl_fn_101bf710((struct XiFileImpl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0x24u, t5, esi + 0x400u, 0u, 1u, 0u, ebp, edi, edx, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax)));
+    t7 = (uint32_t)(uintptr_t)(XiFileImpl_fn_101bf710((struct XiFileImpl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi + 0x400u, 0u, 1u, arg1, 0x24u, t5, 0u, ebp, edi, edx, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax)));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if ((int32_t)t7 < 0)

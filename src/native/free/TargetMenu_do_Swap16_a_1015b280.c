@@ -4,7 +4,7 @@
 #include "ByteSwap_ByteSwap32_1000d150.h"
 #include "ByteSwap_Swap16_1000d100.h"
 
-void TargetMenu_do_Swap16_a(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t TargetMenu_do_Swap16_a(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -109,5 +109,5 @@ L_1015b2d6: ;
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

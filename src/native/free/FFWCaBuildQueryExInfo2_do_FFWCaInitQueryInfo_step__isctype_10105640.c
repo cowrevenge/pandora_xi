@@ -102,7 +102,7 @@ L_10105681: ;
         *out_edx = edx;
         t15 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-        t16 = free_isctype_10315180(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(int8_t)t15, ebx, in_edi, edx, esi, ebp, ebx, in_edi, esi, (pnx_esp - 0x10u), (uint32_t)(int8_t)t15, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t16 = free_isctype_10315180(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(int8_t)t15, ebx, in_edi, edx, esi, ebp, ebx, in_edi, esi, (pnx_sp0_src - 0x20u), (uint32_t)(int8_t)t15, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t17 = (*out_edx);
         eax = xi_ld32(pnx_sp0 + (-4));
         ecx = t16;

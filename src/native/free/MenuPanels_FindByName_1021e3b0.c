@@ -1,21 +1,32 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1021e3b0 */
 #define XI_TYPED
 #include "MenuPanels_FindByName_1021e3b0.h"
-#include "ResourceIter_FindNext_100745c0.h"
 
 /* not converted yet: ResourceIter_Start */
 #ifdef XI_JUDGE32
 #include "ResourceIter_Start_10074310.h"
 #ifdef XI_STACK
-#define ResourceIter_Start(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10) (ResourceIter_Start)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#define ResourceIter_Start(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10) ((uintptr_t)(uint32_t)(ResourceIter_Start)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
 #else
-#define ResourceIter_Start(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10) (ResourceIter_Start)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#define ResourceIter_Start(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10) ((uintptr_t)(uint32_t)(ResourceIter_Start)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
 #endif
 #else
-extern void ResourceIter_Start(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+extern uintptr_t ResourceIter_Start(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define ResourceIter_Start(sp, ...) (ResourceIter_Start)(__VA_ARGS__)
 #endif
-uint32_t MenuPanels_FindByName(uint32_t pnx_entry, struct o_10065250_v113 *arg1, uint32_t arg2, uint32_t in_cf, struct o_10065250_v113 *in_eax, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, struct o_10065250_v113 *machine_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+/* not converted yet: ResourceIter_FindNext */
+#ifdef XI_JUDGE32
+#include "ResourceIter_FindNext_100745c0.h"
+#ifdef XI_STACK
+#define ResourceIter_FindNext(sp, a0, a1, a2, a4, a5) (ResourceIter_FindNext)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#else
+#define ResourceIter_FindNext(sp, a0, a1, a2, a4, a5) (ResourceIter_FindNext)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#endif
+#else
+extern void ResourceIter_FindNext(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define ResourceIter_FindNext(sp, ...) (ResourceIter_FindNext)(__VA_ARGS__)
+#endif
+uint32_t MenuPanels_FindByName(uint32_t pnx_entry, struct o_10004f10_18 *arg1, uint32_t arg2, uint32_t in_cf, struct o_10004f10_18 *in_eax, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -27,7 +38,7 @@ uint32_t MenuPanels_FindByName(uint32_t pnx_entry, struct o_10065250_v113 *arg1,
 #define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_n9035 *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_n16760 *)(uintptr_t)(xi_my + (-28)))
 #else
     uintptr_t l_3c;
     uint32_t l_38;
@@ -37,7 +48,7 @@ uint32_t MenuPanels_FindByName(uint32_t pnx_entry, struct o_10065250_v113 *arg1,
     uintptr_t l_28;
     uint32_t l_24;
     uint32_t l_20;
-    struct o_n9035 l_1c;
+    struct o_n16760 l_1c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uint32_t cf;
@@ -257,7 +268,7 @@ E_1021e3b0:;
     l_38 = arg2;
     l_3c = g_1047d128;
     *out_edx = in_edx;
-    (ResourceIter_Start(-64, (uintptr_t)(&l_1c), g_1047d128, arg2, 0u, 0xffffffffu, 0u, 0u, esi, &pnx_callee_eax, out_edx), pnx_callee_eax);
+    ResourceIter_Start(-64, (uintptr_t)(&l_1c), 0xffffffffu, g_1047d128, arg2, 0u, 0u, 0u, esi, &pnx_callee_eax, out_edx);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     if ((*(&l_1c.f_14)) == 0)
@@ -315,7 +326,7 @@ E_1021e40b:;
 E_1021e40f:;
     l_30 = 0u;
     *out_edx = edx;
-    ((XI_AT(-52) ResourceIter_FindNext((struct o_100745c0_0 *)(&l_1c), 0u, esi, &pnx_callee_eax, out_edx)), pnx_callee_eax);
+    (ResourceIter_FindNext(-52, (uintptr_t)(&l_1c), 0u, esi, &pnx_callee_eax, out_edx), pnx_callee_eax);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((*(&l_1c.f_14)) != 0)
@@ -347,6 +358,7 @@ E_1021e42c:;
 }
 
 #undef ResourceIter_Start
+#undef ResourceIter_FindNext
 #undef l_1c
 #undef l_20
 #undef l_24
@@ -358,4 +370,4 @@ E_1021e42c:;
 #undef l_3c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_FindByName(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a12) MenuPanels_FindByName(((a0) == 0x1021e3d9u ? 1u : (a0) == 0x1021e3ddu ? 2u : (a0) == 0x1021e3e2u ? 3u : (a0) == 0x1021e3eau ? 4u : (a0) == 0x1021e3eeu ? 5u : (a0) == 0x1021e3f8u ? 6u : (a0) == 0x1021e402u ? 7u : (a0) == 0x1021e406u ? 8u : (a0) == 0x1021e40bu ? 9u : (a0) == 0x1021e40fu ? 10u : (a0) == 0x1021e422u ? 11u : (a0) == 0x1021e42cu ? 12u : 0u), (struct o_10065250_v113 *)(uintptr_t)(a1), (a2), (a3), (struct o_10065250_v113 *)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (struct o_10065250_v113 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define MenuPanels_FindByName(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a12) MenuPanels_FindByName(((a0) == 0x1021e3d9u ? 1u : (a0) == 0x1021e3ddu ? 2u : (a0) == 0x1021e3e2u ? 3u : (a0) == 0x1021e3eau ? 4u : (a0) == 0x1021e3eeu ? 5u : (a0) == 0x1021e3f8u ? 6u : (a0) == 0x1021e402u ? 7u : (a0) == 0x1021e406u ? 8u : (a0) == 0x1021e40bu ? 9u : (a0) == 0x1021e40fu ? 10u : (a0) == 0x1021e422u ? 11u : (a0) == 0x1021e42cu ? 12u : 0u), (struct o_10004f10_18 *)(uintptr_t)(a1), (a2), (a3), (struct o_10004f10_18 *)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (struct o_10004f10_18 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

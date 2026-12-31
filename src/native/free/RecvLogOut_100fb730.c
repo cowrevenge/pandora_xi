@@ -101,7 +101,7 @@ E_100fb7d6:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t23 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xdu, 1u, 1u, (*out_ecx), 0u, edx, edx, 0xdu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t23 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 1u, 1u, 1u, (*out_ecx), 0u, edx, edx, 0xdu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t24 = (*out_ecx);
     t25 = (*out_edx);
     if (t23 == 0u)
@@ -119,7 +119,7 @@ E_100fb7e8:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        (enQueSet(eax, 8u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        enQueSet(eax, 8u, 0u, (uint32_t *)(uintptr_t)(out_edx));
         t26 = (*out_ecx);
         t27 = (*out_edx);
         ecx = t26;

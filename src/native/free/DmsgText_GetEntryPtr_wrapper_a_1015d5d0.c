@@ -10,7 +10,7 @@
 #else
 extern uintptr_t DmsgText_GetEntryPtr(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-uint32_t DmsgText_GetEntryPtr_wrapper_a(struct o_1010b6d0_v19 *arg1, struct o_10154a00_v19 *arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
+uint32_t DmsgText_GetEntryPtr_wrapper_a(struct o_1003b210_v339 *arg1, struct o_10154460_0 *arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t t1;
@@ -26,4 +26,4 @@ uint32_t DmsgText_GetEntryPtr_wrapper_a(struct o_1010b6d0_v19 *arg1, struct o_10
 #undef DmsgText_GetEntryPtr
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_GetEntryPtr_wrapper_a(a0, a1, a2, a3, a4) DmsgText_GetEntryPtr_wrapper_a((struct o_1010b6d0_v19 *)(uintptr_t)(a0), (struct o_10154a00_v19 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define DmsgText_GetEntryPtr_wrapper_a(a0, a1, a2, a3, a4) DmsgText_GetEntryPtr_wrapper_a((struct o_1003b210_v339 *)(uintptr_t)(a0), (struct o_10154460_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

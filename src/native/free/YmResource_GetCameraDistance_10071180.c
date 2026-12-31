@@ -36,10 +36,10 @@ uintptr_t YmResource_GetCameraDistance(struct o_10071180_0 *self, uint32_t arg1,
     }
     *out_eax = in_eax;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-4) YmResource_dtor((struct o_1003b5c0_0 *)ecx, edx, out_edx)), 0u);
+    t1 = ((XI_AT(-8) YmResource_dtor((struct o_1003b5c0_0 *)ecx, edx, out_edx)), 0u);
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (uint32_t)((uint32_t)(YmTask_dtor_thunk(-4, (uintptr_t)self, eax, out_ecx, out_edx), 0u));
+    t3 = (uint32_t)((uint32_t)(YmTask_dtor_thunk(-8, (uintptr_t)self, eax, out_ecx, out_edx), 0u));
     t4 = (uint32_t)(*out_ecx);
     t5 = (*out_edx);
     if (arg1 & 1u)

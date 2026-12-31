@@ -14,7 +14,7 @@
 extern uintptr_t menu_holdtime_fn_10210e30(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define menu_holdtime_fn_10210e30(sp, ...) (menu_holdtime_fn_10210e30)(__VA_ARGS__)
 #endif
-void GSellCallBack(uint32_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_edx)
+uintptr_t GSellCallBack(uint32_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -22,7 +22,7 @@ void GSellCallBack(uint32_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *o
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_101ed390_v9 *t4;
+    struct o_101ecf60_v10 *t4;
     if (((int32_t)arg1) <= 0)
     {
         goto L_101ed3bd;
@@ -30,18 +30,18 @@ void GSellCallBack(uint32_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *o
     t1 = (uintptr_t)g_10664514;
     g_106636a8 = arg1;
     *out_edx = in_edx;
-    t2 = menu_holdtime_fn_10210e30(-32, t1, (uintptr_t)c_101ed3e0, arg2, 0u, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_edx);
+    t2 = menu_holdtime_fn_10210e30(-32, t1, 0u, 0u, 1u, 0u, (uintptr_t)c_101ed3e0, arg2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_edx);
     t3 = (*out_edx);
     *out_edx = t3;
-    return;
+    return t2;
 L_101ed3bd:;
     t4 = g_106636b8;
     g_106636a8 = 0xffffffffu;
     t4->f_10 = (uint8_t)0u;
-    return;
+    return arg1;
 }
 
 #undef menu_holdtime_fn_10210e30
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GSellCallBack(a0, a1, a2, a3, a4) (XI_SP(a3) GSellCallBack((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))
+#define GSellCallBack(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) GSellCallBack((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

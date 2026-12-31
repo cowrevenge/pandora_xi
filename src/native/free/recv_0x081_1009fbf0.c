@@ -10,7 +10,7 @@ uint32_t recv_0x081(void *self, struct o_1009fbf0_1 *arg3, uint32_t in_edx, uint
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edx;
-    struct o_10003710_v53 *t1;
+    struct o_10001e70_v183 *t1;
     uintptr_t t10;
     uint32_t t11;
     uint32_t t12;
@@ -39,11 +39,11 @@ uint32_t recv_0x081(void *self, struct o_1009fbf0_1 *arg3, uint32_t in_edx, uint
         edx = in_edx;
         goto L_1009fd1f;
     }
-    t1 = ((struct o_10003710_v53 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(4u), out_eax, out_ecx, out_edx)));
+    t1 = ((struct o_10001e70_v183 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(4u), out_eax, out_ecx, out_edx)));
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     g_10487edc = (uintptr_t)t1;
-    t4 = ((struct o_1009fbf0_v5 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(0x30u), out_eax, out_ecx, out_edx)));
+    t4 = ((struct o_1009fbf0_v5 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x30u), out_eax, out_ecx, out_edx)));
     t5 = (uint32_t)(*out_ecx);
     t6 = g_10487edc;
     g_10487ee0 = (uintptr_t)t4;
@@ -65,33 +65,33 @@ uint32_t recv_0x081(void *self, struct o_1009fbf0_1 *arg3, uint32_t in_edx, uint
     *((uint32_t *)edx) = t7;
     t8 = xi_divs(arg3->f_4, ((*((uint32_t *)g_10487edc)) & 3u) + 1u);
     t9 = xi_mods(arg3->f_4, ((*((uint32_t *)g_10487edc)) & 3u) + 1u);
-    ((struct o_1009fbf0_v36 *)g_10487ee0)->f_4 = t8;
-    t10 = ((struct o_1009fbf0_v36 *)g_10487ee0)->f_4;
-    ((struct o_1009fbf0_v36 *)g_10487ee0)->f_0 = t10;
+    ((struct o_10088bd0_v789 *)g_10487ee0)->f_4 = t8;
+    t10 = ((struct o_10088bd0_v789 *)g_10487ee0)->f_4;
+    ((struct o_10088bd0_v789 *)g_10487ee0)->f_0 = t10;
     t11 = arg3->f_6;
-    ((struct o_1009fbf0_v36 *)g_10487ee0)->f_8 = t11;
+    ((struct o_10088bd0_v789 *)g_10487ee0)->f_8 = t11;
     t12 = arg3->f_7 - 0x80u;
-    ((struct o_1009fbf0_v36 *)g_10487ee0)->f_c = t12;
+    ((struct o_10088bd0_v789 *)g_10487ee0)->f_c = t12;
     if (arg3->f_8 == 0u)
     {
         arg3->f_8 = (uint8_t)1u;
     }
     t13 = arg3->f_8 * 0x14u;
-    ((struct o_1009fbf0_v36 *)g_10487ee0)->f_10 = t13;
+    ((struct o_10088bd0_v789 *)g_10487ee0)->f_10 = t13;
     t14 = arg3->f_9;
-    ((struct o_1009fbf0_v36 *)g_10487ee0)->f_14 = t14;
+    ((struct o_10088bd0_v789 *)g_10487ee0)->f_14 = t14;
     t15 = arg3->f_a;
-    ((struct o_1009fbf0_v36 *)g_10487ee0)->f_18 = t15;
+    ((struct o_10088bd0_v789 *)g_10487ee0)->f_18 = t15;
     t16 = arg3->f_b * 0x3cu;
-    ((struct o_1009fbf0_v36 *)g_10487ee0)->f_1c = t16;
-    ((struct o_1009fbf0_v36 *)g_10487ee0)->f_20 = 0u;
+    ((struct o_10088bd0_v789 *)g_10487ee0)->f_1c = t16;
+    ((struct o_10088bd0_v789 *)g_10487ee0)->f_20 = 0u;
     t17 = arg3->f_c;
     t18 = g_10487ee0;
-    ((struct o_1009fbf0_v36 *)t18)->f_24 = t17;
+    ((struct o_10088bd0_v789 *)t18)->f_24 = t17;
     *out_edx = t17;
     return ((uint32_t)t18 & 0xffffff00u) | 1u;
 L_1009fcf0:;
-    *out_eax = (XI_AT(-12) operator_delete(edx, out_eax, out_ecx));
+    *out_eax = (XI_AT(-8) operator_delete(edx, out_eax, out_ecx));
     t19 = (uint32_t)(*out_ecx);
     t20 = (uint32_t)(*out_edx);
     t21 = g_10487ee0;

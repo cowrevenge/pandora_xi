@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "menu_mp_mnnm_OnDestroyPrimitive_10142310.h"
 
-void menu_mp_mnnm_OnDestroyPrimitive(uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t menu_mp_mnnm_OnDestroyPrimitive(uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -59,8 +59,8 @@ void menu_mp_mnnm_OnDestroyPrimitive(uint32_t in_eax, uint32_t in_edx, uintptr_t
         edx = t9;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_mp_mnnm_OnDestroyPrimitive(a0, a1, a2, a3, a4) (XI_SP(a2) menu_mp_mnnm_OnDestroyPrimitive((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define menu_mp_mnnm_OnDestroyPrimitive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) menu_mp_mnnm_OnDestroyPrimitive((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

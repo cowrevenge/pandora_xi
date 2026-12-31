@@ -14,16 +14,16 @@
 extern uintptr_t script_value_assign(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define script_value_assign(sp, ...) (script_value_assign)(__VA_ARGS__)
 #endif
-void script_stack_push_value(struct o_10069d00_0 *self, struct o_10068380_v23 *arg1, uintptr_t in_edx)
+void script_stack_push_value(struct o_10069d00_0 *self, struct o_100556e0_1 *arg1, uintptr_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uint32_t t1;
-    script_value_assign(-8, (uintptr_t)(&self->a_0[(int32_t)(self->f_200)]), (uintptr_t)arg1, 0u, 0u, in_edx, 0u, (uintptr_t)arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, (uintptr_t)arg1);
+    script_value_assign(-12, (uintptr_t)(&self->a_0[(int32_t)(self->f_200)]), (uintptr_t)arg1, 0u, 0u, in_edx, 0u, (uintptr_t)arg1, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, (uintptr_t)arg1);
     t1 = self->f_200 + 1u;
     self->f_200 = t1;
     return;
@@ -32,4 +32,4 @@ void script_stack_push_value(struct o_10069d00_0 *self, struct o_10068380_v23 *a
 #undef script_value_assign
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_stack_push_value(a0, a1, a2, a3) (XI_SP(a3) script_stack_push_value((struct o_10069d00_0 *)(uintptr_t)(a0), (struct o_10068380_v23 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))
+#define script_stack_push_value(a0, a1, a2, a3) (XI_SP(a3) script_stack_push_value((struct o_10069d00_0 *)(uintptr_t)(a0), (struct o_100556e0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

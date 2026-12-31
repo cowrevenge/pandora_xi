@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sq_in_file_sqmdDMB_inner_step_10285bf0.h"
 
-void sq_in_file_sqmdDMB_inner_step(uintptr_t param_1, uint32_t eax, uintptr_t *out_eax, uintptr_t *out_ecx)
+void sq_in_file_sqmdDMB_inner_step(uintptr_t param_1, uintptr_t eax, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     *out_eax = param_1;
     *out_ecx = 0u;
@@ -19,4 +19,4 @@ void sq_in_file_sqmdDMB_inner_step(uintptr_t param_1, uint32_t eax, uintptr_t *o
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sq_in_file_sqmdDMB_inner_step(a0, a1, a2, a3) sq_in_file_sqmdDMB_inner_step((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define sq_in_file_sqmdDMB_inner_step(a0, a1, a2, a3) sq_in_file_sqmdDMB_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

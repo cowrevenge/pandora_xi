@@ -4,7 +4,7 @@
 
 void FsWordCompletion_get_entry_list(struct o_101baec0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->a_14[0].f_14;
+    *out_eax = param_1->f_28;
     return;
 }
 

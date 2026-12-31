@@ -143,7 +143,7 @@ L_101e47de: ;
     }
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t21 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, 1u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t21 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, ecx), 1u, 0u, 0u, 0u, eax, (uint32_t *)(uintptr_t)(out_edx));
     t22 = (*out_edx);
     if ((uint8_t)t21 != 0u)
     {

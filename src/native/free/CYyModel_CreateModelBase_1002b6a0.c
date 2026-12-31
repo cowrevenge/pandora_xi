@@ -16,7 +16,7 @@ struct o_10029d30_v14 *CYyModel_CreateModelBase(void *self, uintptr_t in_edx, ui
     struct o_10029d30_v14 *t3;
     struct o_10029d30_v14 *t4;
     *out_edx = in_edx;
-    t1 = ((struct o_1002b6a0_v4 *)(XI_AT(-8) Mem_AllocDefault(0xc8u, edx, &pnx_callee_ecx, out_edx)));
+    t1 = ((struct o_1002b6a0_v4 *)(XI_AT(-12) Mem_AllocDefault(0xc8u, edx, &pnx_callee_ecx, out_edx)));
     t2 = (*out_edx);
     if (t1 == 0)
     {

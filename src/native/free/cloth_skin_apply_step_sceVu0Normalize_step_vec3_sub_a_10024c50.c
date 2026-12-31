@@ -7,7 +7,7 @@
 
 void cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_a(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x7cu;
@@ -79,7 +79,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x80u);
     xi_st32(pnx_sp0 + (-100), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
     pnx_esp = pnx_sp0_src - 0x4cu;
-    t9 = sceVu0OuterProduct((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), edx, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = sceVu0OuterProduct((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), edx, (pnx_sp0_src - 0x68u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     t10 = arg_0x8 + 0x30u;
     xi_st32(pnx_sp0 + (-108), (uint32_t)(t10));
@@ -150,7 +150,7 @@ L_10024db9: ;
         xi_st32(pnx_sp0 + (-72), (uint32_t)(edx));
         xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
         pnx_esp = pnx_sp0_src - 0x4cu;
-        sceVu0OuterProduct((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), edx, ecx, edx, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
+        sceVu0OuterProduct((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), edx, ecx, edx, (pnx_sp0_src - 0x50u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
 L_10024dc8: ;
         xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
         t21 = arg_0x8 + 0x30u;

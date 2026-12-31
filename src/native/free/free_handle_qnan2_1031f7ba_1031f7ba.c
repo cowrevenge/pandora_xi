@@ -39,7 +39,7 @@ L_1031f7fb: ;
     t7 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t5) + (0), (uint32_t)(0x21u));
     pnx_esp = pnx_sp0_src - 0xcu;
-    free_ctrlfp_1031ff40(XI_CAST(unsigned char *, t6), arg6, 0xffffu, (pnx_esp - 0x14u), 0xffffu, &pnx_fcw);
+    free_ctrlfp_1031ff40(XI_CAST(unsigned char *, t6), arg6, 0xffffu, (pnx_sp0_src - 0x18u), 0xffffu, &pnx_fcw);
     xi_fpush(pnx_st, pnx_top, loc_c_d);
     return 0u;
     return 0u;

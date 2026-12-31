@@ -37,9 +37,9 @@ void MenuPanels_DrawPanelForActor(uint32_t param_1, uint32_t in_ebp, uint32_t in
             if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246608)) != 0x11e) {
               return;
             }
-            (MenuPanels_DrawEntryRows(0u, XI_CAST(unsigned char *, in_ecx), in_ebp, in_ebx, 0u, (*out_edx), in_esi, in_ebp, 0u, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+            (MenuPanels_DrawEntryRows(0u, XI_CAST(unsigned char *, in_ecx), in_ebp, in_ebx, 0u, (*out_edx), in_esi, in_ebp, 0u, in_esi, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
           }
-          (MenuPanels_DrawActorPanelFigures(0u, 0u, iVar3, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+          (MenuPanels_DrawActorPanelFigures(0u, iVar3, iVar3, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
         }
       }
       return;

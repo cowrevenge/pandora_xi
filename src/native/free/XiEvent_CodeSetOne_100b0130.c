@@ -3,15 +3,15 @@
 #include "XiEvent_CodeSetOne_100b0130.h"
 #include "XiEvent_setwork_100af310.h"
 
-void XiEvent_CodeSetOne(struct o_100afec0_0 *param_1, uintptr_t in_eax, uintptr_t *out_edx)
+void XiEvent_CodeSetOne(struct o_100afcf0_0 *param_1, uintptr_t in_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    ((XI_AT(-12) XiEvent_setwork(1, 1, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+    ((XI_AT(-16) XiEvent_setwork(1, 1, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
     param_1->f_256 = (uint16_t)(param_1->f_256 + 3);
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeSetOne(a0, a1, a2, a3) (XI_SP(a2) XiEvent_CodeSetOne((struct o_100afec0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))
+#define XiEvent_CodeSetOne(a0, a1, a2, a3) (XI_SP(a2) XiEvent_CodeSetOne((struct o_100afcf0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

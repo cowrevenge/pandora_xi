@@ -41,11 +41,11 @@ void SqmdModel_AppendPair68(void *self, struct o_102796c0_1 *arg1, uintptr_t arg
         t1 = ((uint32_t)ebx * 4u) + 4u;
         t2 = (uintptr_t)arg1->f_64;
         *out_edx = in_edx;
-        t3 = sqMemRealloc(-20, 0x0u, (uintptr_t)self, t2, t1, (uintptr_t)(&g_103b37ec), 0x58fu, in_eax, in_ebp, ebx, in_edi, (*out_edx), in_esi, in_ebp, ebx, in_edi, in_esi, t2, t1, (uintptr_t)(&g_103b37ec), 0x58fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t3 = sqMemRealloc(-32, 0x0u, (uintptr_t)self, 0x58fu, t1, (uintptr_t)(&g_103b37ec), 0x58fu, in_eax, in_ebp, ebx, in_edi, (*out_edx), in_esi, in_ebp, ebx, in_edi, in_esi, t2, t1, (uintptr_t)(&g_103b37ec), 0x58fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         t4 = (*out_edx);
         t5 = (uintptr_t)arg1->f_60;
         arg1->f_64 = (uint32_t *)t3;
-        t6 = ((uint32_t)sqMemRealloc(-52, 0x0u, t5, t5, t1, (uintptr_t)(&g_103b37ec), 0x591u, t2, t1, (uintptr_t)(&g_103b37ec), in_edi, (*out_edx), in_esi, in_ebp, ebx, in_edi, in_esi, t5, t1, (uintptr_t)(&g_103b37ec), 0x591u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t6 = ((uint32_t)sqMemRealloc(-48, 0x0u, t5, 0x591u, t1, (uintptr_t)(&g_103b37ec), 0x591u, t2, in_ebp, (uintptr_t)(&g_103b37ec), in_edi, (*out_edx), in_esi, in_ebp, ebx, in_edi, in_esi, t5, t1, (uintptr_t)(&g_103b37ec), 0x591u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         arg1->f_60 = (uintptr_t *)t6;
     }
     arg1->f_64[(int32_t)((uint32_t)ebx)] = 0u;

@@ -59,7 +59,7 @@ L_101c4413: ;
     xi_st32(pnx_sp0 + (-312), (uint32_t)(arg1));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x144u);
-    t1 = (uint32_t)(uintptr_t)(XiFileImpl__getFileSize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, in_af, in_cf, in_df, 0u, 0u, edi, edx, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x8u)));
+    t1 = (uint32_t)(uintptr_t)(XiFileImpl__getFileSize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, in_af, in_cf, in_df, 0u, 0u, edi, edx, 0u, in_of, 0u, in_sf, in_zf, (pnx_sp0_src - 0x13cu)));
     if ((int32_t)t1 >= 0)
     {
         edi = t1;
@@ -78,7 +78,7 @@ L_101c4438: ;
     t3 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + xi_ld32(self + (128)) * 4u + 0xcu);
     xi_st32(pnx_sp0 + (-320), (uint32_t)(t3));
     pnx_esp = pnx_sp0_src - 0x134u;
-    (TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, xi_ld32(self + (128))), t3, t2, in_df, (*out_eax), edi, t3, in_esi, edi, (pnx_esp - 0x14u), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, xi_ld32(self + (128))), t3, t2, in_df, (*out_eax), edi, t3, in_esi, edi, (pnx_sp0_src - 0x144u), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t4 = (*out_edx);
     if (xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (128)) * 4u + 0xcu)) != 0u)
     {
@@ -99,7 +99,7 @@ L_101c4472: ;
     xi_st32(pnx_sp0 + (-320), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-284))));
     xi_st32(pnx_sp0 + (-288), (uint32_t)(1u));
     pnx_esp = pnx_sp0_src - 0x130u;
-    TextInputFiles_FormatPathByKind(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(pnx_sp0_src + (uint32_t)(-284)), 0x100u, arg1, in_af, in_cf, in_df, eax, in_ebp, in_ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, edi, (pnx_esp - 0x10u), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    TextInputFiles_FormatPathByKind(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(pnx_sp0_src + (uint32_t)(-284)), 0x100u, arg1, in_af, in_cf, in_df, eax, in_ebp, in_ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, edi, (pnx_sp0_src - 0x144u), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (128)) * 4u + 0xcu));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t5));
     xi_st32(pnx_sp0 + (-312), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-292))));

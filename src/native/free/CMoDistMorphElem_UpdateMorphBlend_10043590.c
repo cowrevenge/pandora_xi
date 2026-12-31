@@ -9,13 +9,13 @@
 #include "YmDistVumElem_fn_1003f8a0_1003f8a0.h"
 #include "d3d_state_cache_get_transform_wrapper_1006a4a0.h"
 
-void CMoDistMorphElem_UpdateMorphBlend(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CMoDistMorphElem_UpdateMorphBlend(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -95,7 +95,7 @@ E_100435bd:
         {
 E_100435c7:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t1 = (uint32_t)(uintptr_t)(YmDistVumElem_fn_1003f8a0(XI_CAST(struct YmDistVumElem *, esi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1a8u), 0u, 0u, edi, in_edx, esi, 0u, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi));
+    t1 = (uint32_t)(uintptr_t)(YmDistVumElem_fn_1003f8a0(XI_CAST(struct YmDistVumElem *, esi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1a8u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1a8u), 0u, 0u, edi, in_edx, esi, 0u, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi));
             t2 = (*out_edx);
             xi_st32(self + (444), (uint32_t)(t1));
             eax = t1;
@@ -104,12 +104,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 E_100435e2:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x10u;
-    t3 = (uint32_t)(uintptr_t)((RegisterWithProcessor(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_df, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t3 = (uint32_t)(uintptr_t)((RegisterWithProcessor(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_df, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
         t4 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (52));
         t5 = xi_ld32(self + (444));
         *out_eax = t4;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u);
-    t6 = (uint32_t)(uintptr_t)(CMoDistMorphElem_ValidateMorphData(0u, t5, t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), 0u, edi, esi, in_fswx, in_ebx, esi, (pnx_esp - 0x14u), t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t6 = (uint32_t)(uintptr_t)(CMoDistMorphElem_ValidateMorphData(0u, 0u, t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), 0u, edi, esi, in_fswx, in_ebx, esi, (pnx_esp - 0x14u), t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
         t7 = (*out_edx);
         if ((uint8_t)t6 == 0u)
         {
@@ -169,5 +169,5 @@ E_100436f4:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return eax;
 }

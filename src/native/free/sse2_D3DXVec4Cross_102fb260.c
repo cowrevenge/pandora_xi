@@ -3,7 +3,7 @@
 #include "sse2_D3DXVec4Cross_102fb260.h"
 #include "pnx_simd.h"
 
-void sse2_D3DXVec4Cross(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
+uint32_t sse2_D3DXVec4Cross(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -45,5 +45,5 @@ void sse2_D3DXVec4Cross(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t ar
     { /* xorps xmm3, xmmword ptr [0x103ce660] */ uint32_t A = 0x103ce660u; pnx_xmm[3] = sse_xorps(pnx_xmm[3], pnx_ld128(A)); }
     { /* movups xmmword ptr [eax], xmm3 */ uint32_t A = arg1; pnx_st128(A, pnx_xmm[3]); }
     *out_edx = arg4;
-    return;
+    return arg1;
 }

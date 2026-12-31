@@ -160,7 +160,7 @@ E_1029c2c9:
     *out_eax = t10;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x420u);
 
-    t11 = sqMemPoolAlloc(0u, 1u, t9, 0x103bc778u, 0x49u, in_df, ebp, ebx, edi, esi, edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t11 = sqMemPoolAlloc(0u, 0x49u, 1u, t9, 0x103bc778u, in_df, ebp, ebx, edi, esi, edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     eax = t11;
     ebp = t8;
 E_1029c2f5:

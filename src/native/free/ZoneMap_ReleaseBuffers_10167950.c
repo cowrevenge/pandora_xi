@@ -14,13 +14,13 @@ void ZoneMap_ReleaseBuffers(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *ou
     int iVar1;
     uint32_t puVar2;
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (20)) != 0) {
-        *out_eax = (YmFreeMem_prefixed(XI_CAST(unsigned char *, param_1), (*out_eax), (pnx_esp - 0x8u), (*out_eax)), 0u);
+        *out_eax = (YmFreeMem_prefixed(XI_CAST(unsigned char *, param_1), (*out_eax), (pnx_sp0_src - 0x10u), (*out_eax)), 0u);
       }
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28)) != 0) {
-        *out_eax = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28)), (pnx_esp - 0x8u), (uint32_t)(uintptr_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28)))), 0u);
+        *out_eax = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28)), (pnx_sp0_src - 0x10u), (uint32_t)(uintptr_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28)))), 0u);
       }
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36)) != 0) {
-        *out_eax = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36)), (pnx_esp - 0x8u), (uint32_t)(uintptr_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36)))), 0u);
+        *out_eax = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36)), (pnx_sp0_src - 0x10u), (uint32_t)(uintptr_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36)))), 0u);
       }
       puVar2 = (uint32_t)(param_1 + 8);
       for (iVar1 = 0x1b; iVar1 != 0; iVar1 = iVar1 + -1) {

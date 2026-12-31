@@ -3,7 +3,7 @@
 #include "CD3DXFont_Initialize_102e7797.h"
 #include "CD3DXText_Create_102f51a0.h"
 
-uintptr_t CD3DXFont_Initialize(uint32_t pnx_entry, struct o_102e7797_1 *self, struct o_n7464 **arg1, struct o_10003710_v53 *arg2, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_edi, struct o_102e7797_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CD3DXFont_Initialize(uint32_t pnx_entry, struct o_102e7797_1 *self, struct o_n16405 **arg1, struct o_10001e70_v183 *arg2, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_edi, struct o_102e7797_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -170,4 +170,4 @@ E_102e77eb:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXFont_Initialize(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a10) CD3DXFont_Initialize(((a0) == 0x102e77a3u ? 1u : (a0) == 0x102e77aau ? 2u : (a0) == 0x102e77bau ? 3u : (a0) == 0x102e77cbu ? 4u : (a0) == 0x102e77d2u ? 5u : (a0) == 0x102e77ebu ? 6u : (a0) == 0x102e77f0u ? 7u : 0u), (struct o_102e7797_1 *)(uintptr_t)(a1), (struct o_n7464 **)(uintptr_t)(a2), (struct o_10003710_v53 *)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (struct o_102e7797_1 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))
+#define CD3DXFont_Initialize(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a10) CD3DXFont_Initialize(((a0) == 0x102e77a3u ? 1u : (a0) == 0x102e77aau ? 2u : (a0) == 0x102e77bau ? 3u : (a0) == 0x102e77cbu ? 4u : (a0) == 0x102e77d2u ? 5u : (a0) == 0x102e77ebu ? 6u : (a0) == 0x102e77f0u ? 7u : 0u), (struct o_102e7797_1 *)(uintptr_t)(a1), (struct o_n16405 **)(uintptr_t)(a2), (struct o_10001e70_v183 *)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (struct o_102e7797_1 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

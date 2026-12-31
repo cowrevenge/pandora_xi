@@ -59,7 +59,7 @@ uint32_t CMoProcessor_InitRotationMatrices(uintptr_t self, uint32_t in_df, uintp
         g_1047ccb8 = 0u;
         g_1047ccbc = 0x3f800000u;
         *out_edx = ((uint32_t)in_edx & 0xffffff00u) | ((uint8_t)((uint32_t)ecx | 1u));
-        t1 = ((uint32_t)fn_103134c6(-8, (uintptr_t)c_1006cf90, eax, edx, eax, ecx, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+        t1 = ((uint32_t)fn_103134c6(-20, (uintptr_t)c_1006cf90, eax, edx, eax, ecx, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
         t2 = (uint32_t)(*out_edx);
         eax = t1;
         edx = t2;

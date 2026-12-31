@@ -142,7 +142,7 @@ L_10158c20: ;
     pnx_esp = pnx_sp0_src - 0x14u;
     *out_ebx = in_ebx;
     *out_edx = edx;
-    return XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    return XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
 L_10158c35: ;
     *out_ebx = in_ebx;
     return esi;

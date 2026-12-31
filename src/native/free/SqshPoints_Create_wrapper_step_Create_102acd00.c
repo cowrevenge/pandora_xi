@@ -7,7 +7,7 @@
 
 void SqshPoints_Create_wrapper_step_Create(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
@@ -46,7 +46,7 @@ E_102acd15:
     *out_ecx = arg3;
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), t3, 0u, arg3, 3u, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), 3u, t3, 0u, arg3, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (52)) != 0u)
@@ -61,7 +61,7 @@ E_102acd15:
     edx = t5;
 E_102acd3b:
     pnx_esp = pnx_sp0_src - 0x8u;
-    (SqBounds_ComputeBounds(arg1 + 0x14u, eax, arg2, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (SqBounds_ComputeBounds(arg1 + 0x14u, eax, arg2, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), pnx_callee_st, &pnx_callee_top, 0u), 0u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;
@@ -69,7 +69,7 @@ L_102acd4c: ;
 E_102acd4c:
     t6 = xi_ld32(XI_PTR(unsigned char *, eax) + (84));
     pnx_esp = pnx_sp0_src - 0x8u;
-    (SqBounds_ComputeBounds(arg1 + 0x14u, t6, arg2, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (SqBounds_ComputeBounds(arg1 + 0x14u, t6, arg2, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), pnx_callee_st, &pnx_callee_top, 0u), 0u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;

@@ -11,10 +11,10 @@ void png_do_swap(struct o_102c3239_0 *param_1, uintptr_t param_2, uintptr_t *out
     {
         do
         {
-            uVar1 = ((struct o_10065910_v9 *)param_2)->f_0;
-            ((struct o_10065910_v9 *)param_2)->f_0 = (uint8_t)((struct o_10065910_v9 *)param_2)->f_1;
-            ((struct o_10065910_v9 *)param_2)->f_1 = (uint8_t)uVar1;
-            param_2 = (uintptr_t)((((struct o_10065910_v9 *)param_2) + (1)));
+            uVar1 = ((struct o_100024f0_v25 *)param_2)->f_0;
+            ((struct o_100024f0_v25 *)param_2)->f_0 = (uint8_t)((struct o_100024f0_v25 *)param_2)->f_1;
+            ((struct o_100024f0_v25 *)param_2)->f_1 = (uint8_t)uVar1;
+            param_2 = (uintptr_t)((((struct o_100024f0_v25 *)param_2) + (1)));
             iVar2 = iVar2 + (-1);
         }
         while (iVar2 != 0);

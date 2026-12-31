@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "MenuPanels_InitDrawRect_10234630.h"
 
-void MenuPanels_InitDrawRect(struct o_10234630_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6)
+void MenuPanels_InitDrawRect(struct o_10234630_0 *param_1, uint32_t param_2, uintptr_t param_3, uint32_t param_4, uint32_t param_5, uintptr_t param_6)
 {
     param_1->f_4 = param_3;
     param_1->f_0 = param_2;
@@ -19,4 +19,4 @@ void MenuPanels_InitDrawRect(struct o_10234630_0 *param_1, uint32_t param_2, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_InitDrawRect(a0, a1, a2, a3, a4, a5) MenuPanels_InitDrawRect((struct o_10234630_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5))
+#define MenuPanels_InitDrawRect(a0, a1, a2, a3, a4, a5) MenuPanels_InitDrawRect((struct o_10234630_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5))

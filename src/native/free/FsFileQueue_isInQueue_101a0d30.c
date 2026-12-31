@@ -16,7 +16,7 @@ extern uintptr_t TextInputFiles_ReleaseSemaphoreAt4(uintptr_t, uintptr_t);
 #else
 extern uintptr_t Event_Wait(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #endif
-uint32_t FsFileQueue_isInQueue(uint32_t pnx_entry, struct o_101a0d30_1 *self, struct o_101a0d30_2 *arg1, uint32_t in_cf, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, struct o_1019f940_6 *machine_ebp, uintptr_t machine_ebx, uint32_t machine_edi, struct o_101a0d30_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t FsFileQueue_isInQueue(uint32_t pnx_entry, struct o_101a0d30_1 *self, struct o_101a0d30_2 *arg1, uint32_t in_cf, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, struct o_101a0d30_10 *machine_ebp, uintptr_t machine_ebx, uint32_t machine_edi, struct o_101a0d30_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -26,7 +26,7 @@ uint32_t FsFileQueue_isInQueue(uint32_t pnx_entry, struct o_101a0d30_1 *self, st
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_101a0d30_1 **)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_101a0d30_v225 **)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_1007aaf0_v115 **)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_1c;
     uint32_t l_18;
@@ -34,7 +34,7 @@ uint32_t FsFileQueue_isInQueue(uint32_t pnx_entry, struct o_101a0d30_1 *self, st
     uint32_t l_10;
     uintptr_t l_c;
     struct o_101a0d30_1 *l_8;
-    struct o_101a0d30_v225 *l_4;
+    struct o_1007aaf0_v115 *l_4;
 #endif
     uint32_t cf;
     uintptr_t eax;
@@ -49,7 +49,7 @@ uint32_t FsFileQueue_isInQueue(uint32_t pnx_entry, struct o_101a0d30_1 *self, st
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_101a0d30_v225 *t4;
+    struct o_1007aaf0_v115 *t4;
     uint32_t t5;
     uintptr_t t6;
     uint32_t t7;
@@ -754,4 +754,4 @@ E_101a0e1c:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsFileQueue_isInQueue(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) (XI_SP(a14) FsFileQueue_isInQueue(((a0) == 0x101a0d41u ? 1u : (a0) == 0x101a0d4au ? 2u : (a0) == 0x101a0d69u ? 3u : (a0) == 0x101a0d74u ? 4u : (a0) == 0x101a0d89u ? 5u : (a0) == 0x101a0d8fu ? 6u : (a0) == 0x101a0d97u ? 7u : (a0) == 0x101a0d9bu ? 8u : (a0) == 0x101a0da5u ? 9u : (a0) == 0x101a0dafu ? 10u : (a0) == 0x101a0db3u ? 11u : (a0) == 0x101a0db8u ? 12u : (a0) == 0x101a0dbcu ? 13u : (a0) == 0x101a0dc6u ? 14u : (a0) == 0x101a0dceu ? 15u : (a0) == 0x101a0dd8u ? 16u : (a0) == 0x101a0de0u ? 17u : (a0) == 0x101a0de8u ? 18u : (a0) == 0x101a0df0u ? 19u : (a0) == 0x101a0df2u ? 20u : (a0) == 0x101a0dfau ? 21u : (a0) == 0x101a0dfcu ? 22u : (a0) == 0x101a0e04u ? 23u : (a0) == 0x101a0e06u ? 24u : (a0) == 0x101a0e0eu ? 25u : (a0) == 0x101a0e1cu ? 26u : 0u), (struct o_101a0d30_1 *)(uintptr_t)(a1), (struct o_101a0d30_2 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (struct o_1019f940_6 *)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (a12), (struct o_101a0d30_1 *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21)))
+#define FsFileQueue_isInQueue(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) (XI_SP(a14) FsFileQueue_isInQueue(((a0) == 0x101a0d41u ? 1u : (a0) == 0x101a0d4au ? 2u : (a0) == 0x101a0d69u ? 3u : (a0) == 0x101a0d74u ? 4u : (a0) == 0x101a0d89u ? 5u : (a0) == 0x101a0d8fu ? 6u : (a0) == 0x101a0d97u ? 7u : (a0) == 0x101a0d9bu ? 8u : (a0) == 0x101a0da5u ? 9u : (a0) == 0x101a0dafu ? 10u : (a0) == 0x101a0db3u ? 11u : (a0) == 0x101a0db8u ? 12u : (a0) == 0x101a0dbcu ? 13u : (a0) == 0x101a0dc6u ? 14u : (a0) == 0x101a0dceu ? 15u : (a0) == 0x101a0dd8u ? 16u : (a0) == 0x101a0de0u ? 17u : (a0) == 0x101a0de8u ? 18u : (a0) == 0x101a0df0u ? 19u : (a0) == 0x101a0df2u ? 20u : (a0) == 0x101a0dfau ? 21u : (a0) == 0x101a0dfcu ? 22u : (a0) == 0x101a0e04u ? 23u : (a0) == 0x101a0e06u ? 24u : (a0) == 0x101a0e0eu ? 25u : (a0) == 0x101a0e1cu ? 26u : 0u), (struct o_101a0d30_1 *)(uintptr_t)(a1), (struct o_101a0d30_2 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (struct o_101a0d30_10 *)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (a12), (struct o_101a0d30_1 *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21)))

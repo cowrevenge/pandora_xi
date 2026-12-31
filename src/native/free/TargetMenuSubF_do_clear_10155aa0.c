@@ -84,7 +84,7 @@ E_10155abd:
         XiString_Assign_n(0u, XI_CAST(unsigned char *, arg5), arg1, arg2, in_af, in_cf, in_df, eax, in_ebp, in_ebx, edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, edi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         *out_eax = arg6;
         *out_edx = arg7;
-        t4 = DmsgText_PickFormString(arg6, arg7, 0u, arg9, arg8 == 4u, (uint32_t *)(uintptr_t)(out_edx));
+        t4 = DmsgText_PickFormString(arg9, arg8 == 4u, arg6, arg7, 0u, (uint32_t *)(uintptr_t)(out_edx));
         t5 = (*out_edx);
         *out_edx = t5;
         (TextInputFiles_Append(arg5, in_cf, in_df, 0u, 0u, edi, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -121,7 +121,7 @@ E_10155b25:
 E_10155b30:
     *out_eax = arg4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t10 = (TextInputFiles_Append(arg5, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t10 = (TextInputFiles_Append(0x1034f7b4u, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t11 = (*out_ecx);
     eax = t10;
     ecx = t11;
@@ -178,7 +178,7 @@ E_10155b95:
     *out_eax = arg3;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t18 = (TextInputFiles_Append(arg5, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t18 = (TextInputFiles_Append(0x1034f7b4u, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t19 = (*out_edx);
     eax = t18;
     ecx = arg7;

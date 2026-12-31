@@ -79,7 +79,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t7 = (*out_edx);
     *out_ecx = t6;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (SqgxContext_StoreVec14(ebx, (pnx_esp - 0x8u)), 0u);
+    (SqgxContext_StoreVec14(ebx, (pnx_sp0_src - 0x20u)), 0u);
     t8 = (*out_ecx);
     t9 = xi_ld32(XI_PTR(unsigned char *, arg_0x8) + (4));
     *out_eax = t9;

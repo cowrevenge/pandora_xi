@@ -25,7 +25,7 @@ void chat_log_write_line_wrapper(void *self, uintptr_t arg1, uint32_t in_edx, ui
     t1 = XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)9u, (uintptr_t)0x66u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    (chat_log_write_line(-12, (*out_ecx), (*out_edx), arg1, t1, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, arg1, 0u, 0u, 0u, (*out_ecx)), 0u);
+    (chat_log_write_line(-20, t1, (*out_edx), arg1, t1, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, arg1, 0u, 0u, 0u, t1), 0u);
     return;
 }
 

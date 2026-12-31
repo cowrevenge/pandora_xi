@@ -278,7 +278,7 @@ E_1013c5a1:
                 *out_edx = t7;
                 t9 = xi_ld32(XI_PTR(unsigned char *, ecx) + (5300));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-                t10 = CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a(t8, t7, t6, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+                t10 = CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a(0u, t8, t7, t6, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
                 t11 = (*out_ecx);
                 t12 = (*out_edx);
                 eax = t10;
@@ -307,7 +307,7 @@ E_1013c5de:
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12cu);
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x1cu;
-    t14 = (uint32_t)(uintptr_t)(YkWndBazarMessage_decode_text_line_wrapper(t13, t13, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12cu), in_df, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax)));
+    t14 = (uint32_t)(uintptr_t)(YkWndBazarMessage_decode_text_line_wrapper(t13, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12cu), 0x1036fe74u, in_df, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax)));
         t15 = (*out_ecx);
         t16 = (*out_edx);
         eax = t14;
@@ -381,7 +381,7 @@ E_1013c65c:
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u);
         *out_edx = t17;
         pnx_esp = pnx_sp0_src - 0x1cu;
-    t18 = (uint32_t)(uintptr_t)(YkWndBazarMessage_decode_text_line_wrapper(ecx, t17, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), in_df, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax)));
+    t18 = (uint32_t)(uintptr_t)(YkWndBazarMessage_decode_text_line_wrapper(t17, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), 0x1036fe74u, in_df, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax)));
         t19 = (*out_edx);
         eax = t18;
         edx = t19;
@@ -686,7 +686,7 @@ E_1013c87c:
                 *out_edx = t24;
                 t26 = xi_ld32(XI_PTR(unsigned char *, ecx) + (5300));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-                t27 = CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a(t25, t24, t23, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+                t27 = CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a(0u, t25, t24, t23, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
                 t28 = (*out_ecx);
                 t29 = (*out_edx);
                 eax = t27;
@@ -848,7 +848,7 @@ E_1013c9e3:
                 *out_ecx = t33;
                 t35 = xi_ld32(XI_PTR(unsigned char *, ecx) + (5300));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-                t36 = CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a(t34, t33, t32, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+                t36 = CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a(0u, t34, t33, t32, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
                 t37 = (*out_ecx);
                 eax = t36;
                 ecx = t37;

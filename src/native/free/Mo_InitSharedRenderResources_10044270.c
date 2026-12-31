@@ -11,7 +11,7 @@
 #include "TexRef_ResolveByName_10075520.h"
 #include "rand_seed_1006bd90.h"
 
-void Mo_InitSharedRenderResources(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t Mo_InitSharedRenderResources(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -165,7 +165,7 @@ E_100442c3:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t5 = (TexRef_ResolveByName(XI_CAST(unsigned char *, 0x1047bb90u), eax, 0u, edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t5 = TexRef_ResolveByName(XI_CAST(unsigned char *, 0x1047bb90u), eax, 0u, edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     eax = t5;
@@ -205,7 +205,7 @@ E_100442f0:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t11 = (CMoDX_CreateTexture(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))), 0x100u, 0x100u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
+    t11 = CMoDX_CreateTexture(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))), 0x100u, 0x100u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax));
     eax = t11;
 E_1004430e:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0x100u));
@@ -246,7 +246,7 @@ E_10044350:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t20 = (DynVB_Constructor(XI_CAST(unsigned char *, eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t20 = DynVB_Constructor(XI_CAST(unsigned char *, eax), (uint32_t *)(uintptr_t)(out_edx));
         t21 = (*out_ecx);
         t22 = (*out_edx);
         eax = t20;
@@ -279,7 +279,7 @@ E_10044372:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t26 = (DynVB_Constructor(XI_CAST(unsigned char *, eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t26 = DynVB_Constructor(XI_CAST(unsigned char *, eax), (uint32_t *)(uintptr_t)(out_edx));
         t27 = (*out_ecx);
         t28 = (*out_edx);
         eax = t26;
@@ -312,7 +312,7 @@ E_10044394:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t32 = (DynVB_Constructor(XI_CAST(unsigned char *, eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t32 = DynVB_Constructor(XI_CAST(unsigned char *, eax), (uint32_t *)(uintptr_t)(out_edx));
         t33 = (*out_ecx);
         t34 = (*out_edx);
         eax = t32;
@@ -345,7 +345,7 @@ E_100443b6:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t38 = (DynVB_Constructor(XI_CAST(unsigned char *, eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t38 = DynVB_Constructor(XI_CAST(unsigned char *, eax), (uint32_t *)(uintptr_t)(out_edx));
         t39 = (*out_ecx);
         t40 = (*out_edx);
         eax = t38;
@@ -376,7 +376,7 @@ E_100443d8:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t43 = (DynVB_Constructor(XI_CAST(unsigned char *, eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t43 = DynVB_Constructor(XI_CAST(unsigned char *, eax), (uint32_t *)(uintptr_t)(out_edx));
         t44 = (*out_edx);
         eax = t43;
         edx = t44;
@@ -455,11 +455,11 @@ E_1004446a:
     XI_GLOBAL(uint32_t, 0x1047bbb4u) = (uint32_t)(eax);
 ;
     *out_esi = xi_ld32(pnx_sp0 + (-8));
-    return;
+    return eax;
 L_10044478: ;
 E_10044478:
     XI_GLOBAL(uint32_t, 0x1047bbb4u) = (uint32_t)(0u);
 ;
     *out_esi = xi_ld32(pnx_sp0 + (-8));
-    return;
+    return eax;
 }

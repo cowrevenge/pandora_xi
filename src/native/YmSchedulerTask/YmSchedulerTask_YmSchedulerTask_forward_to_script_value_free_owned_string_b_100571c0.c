@@ -8,12 +8,12 @@ void YmSchedulerTask_YmSchedulerTask_forward_to_script_value_free_owned_string_b
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
     uint32_t ecx;
-    if (((*((uint8_t *)&g_1047bc0c.p_ac)) & 8u) != 0u)
+    if ((g_1047bcb8 & 8u) != 0u)
     {
         goto L_100571de;
     }
-    ecx = ((uint32_t)self & 0xffffff00u) | (*((uint8_t *)&g_1047bc0c.p_ac));
-    *((uint8_t *)&g_1047bc0c.p_ac) = (uint8_t)((uint8_t)(ecx | 8u));
+    ecx = ((uint32_t)self & 0xffffff00u) | g_1047bcb8;
+    g_1047bcb8 = (uint8_t)((uint8_t)(ecx | 8u));
     (XI_AT(0) script_value_free_owned_string((uintptr_t)(&g_1047bf04), (in_eax & 0xffffff00u) | 8u, &pnx_callee_edx));
     return;
 L_100571de:;

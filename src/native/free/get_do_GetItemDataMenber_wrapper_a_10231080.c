@@ -112,11 +112,11 @@ E_102310be:
                 xi_st32(pnx_sp0 + (-84), (uint32_t)(t6));
                 xi_st32(pnx_sp0 + (-88), (uint32_t)(0u));
                 *out_edx = t5;
-    t7 = (uint32_t)(uintptr_t)((KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0u, t6, 0u, 0u, edi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t7 = (uint32_t)(uintptr_t)((KaMenuMagicSel_fn_10221900(0u, t6, 0u, 8u, 0u, edi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
                 t8 = (*out_edx);
                 xi_st32(pnx_sp0 + (-76), (uint32_t)(0u));
                 xi_st32(pnx_sp0 + (-80), (uint32_t)(t6));
-                (KaListBox_SetListCnt((unsigned char *)(uintptr_t)(uintptr_t)(self), t6, 0u, edi, t8, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                KaListBox_SetListCnt((unsigned char *)(uintptr_t)(uintptr_t)(self), t6, 0u, edi, t8, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 if ((int32_t)t6 <= 0)
                 {
                     loc_44 = xi_ld32(pnx_sp0 + (-68));

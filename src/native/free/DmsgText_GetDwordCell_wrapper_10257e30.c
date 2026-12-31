@@ -3,7 +3,7 @@
 #include "DmsgText_GetDwordCell_wrapper_10257e30.h"
 #include "DmsgText_GetDwordCell_10257940.h"
 
-uintptr_t DmsgText_GetDwordCell_wrapper(struct o_1007bb90_v29 *arg0, uintptr_t arg1, uint32_t arg2, uint32_t edx, uintptr_t *out_edx)
+uintptr_t DmsgText_GetDwordCell_wrapper(struct o_10226390_0 *arg0, uintptr_t arg1, uint32_t arg2, uint32_t edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
@@ -14,4 +14,4 @@ uintptr_t DmsgText_GetDwordCell_wrapper(struct o_1007bb90_v29 *arg0, uintptr_t a
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_GetDwordCell_wrapper(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)DmsgText_GetDwordCell_wrapper((struct o_1007bb90_v29 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))
+#define DmsgText_GetDwordCell_wrapper(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)DmsgText_GetDwordCell_wrapper((struct o_10226390_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))

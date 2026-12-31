@@ -1,71 +1,81 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a6d00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a6d00 */
+#define XI_TYPED
 #include "EquipSetMenu_OnDestroyPrimitive_101a6d00.h"
-#include "TargetMenu_SetText_10150ce0.h"
 #include "menu_mcresmn_fn_101a7170_101a7170.h"
 #include "operator_delete_10311bf0.h"
 
-void EquipSetMenu_OnDestroyPrimitive(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: TargetMenu_SetText */
+#ifdef XI_JUDGE32
+#include "TargetMenu_SetText_10150ce0.h"
+#ifdef XI_STACK
+#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7)))
+#else
+#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7)))
+#endif
+#else
+extern uintptr_t TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#define TargetMenu_SetText(sp, ...) (TargetMenu_SetText)(__VA_ARGS__)
+#endif
+uintptr_t EquipSetMenu_OnDestroyPrimitive(struct o_101a6d00_0 *self, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    if (xi_ld32(self + (24)) == 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    if (self->f_18 == 0)
     {
-        ecx = xi_ld32(self + (24));
+        ecx = (uintptr_t)self->f_18;
         edx = in_edx;
     }
     else
     {
-        ecx = xi_ld32(self + (24));
+        ecx = (uintptr_t)self->f_18;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+        *out_eax = (uintptr_t)XI_CALL_AT(0, (uintptr_t)(*((struct o_101a36f0_v11 *)ecx)->f_0), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101a36f0_v11 *)ecx), (uintptr_t)1u);
         t1 = (*out_ecx);
         t2 = (*out_edx);
-        xi_st32(self + (24), (uint32_t)(0u));
+        self->f_18 = 0;
         ecx = t1;
         edx = t2;
     }
-    if ((XI_GLOBAL(uint32_t, 0x106627e8u)) != 0u)
+    if (g_106627e8 != 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x106627e8u));
-        pnx_esp = pnx_sp0_src - 0x4u;
-        *out_eax = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
+        eax = g_106627e8;
+        *out_eax = (uintptr_t)((struct o_101a6d00_4 *)(XI_AT(-12) operator_delete(eax, out_eax, out_ecx)));
         t3 = (*out_edx);
-        XI_GLOBAL(uint32_t, 0x106627e8u) = (uint32_t)(0u);
-;
+        g_106627e8 = 0u;
         edx = t3;
     }
-    if (xi_ld32(self + (28)) == 0u)
+    if (self->f_1c == 0)
     {
-        eax = xi_ld32(self + (28));
+        eax = self->f_1c;
     }
     else
     {
-        eax = xi_ld32(self + (28));
+        eax = self->f_1c;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (uint32_t)(uintptr_t)((menu_mcresmn_fn_101a7170(0u, (struct menu_mcresmn *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, (*out_edx), in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+        t4 = ((XI_AT(-12) menu_mcresmn_fn_101a7170(0u, (struct o_101a7170_1 *)self, 0u, eax, (*out_edx), in_esi, (struct o_101a7170_1 *)in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
         t5 = (*out_edx);
         eax = t4;
         edx = t5;
     }
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t6 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = TargetMenu_SetText(-16, g_1057847c, 0u, 2u, eax, edx, 0u, out_edx);
     t7 = (*out_edx);
     *out_edx = t7;
-    return;
+    return t6;
 }
+
+#undef TargetMenu_SetText
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define EquipSetMenu_OnDestroyPrimitive(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) EquipSetMenu_OnDestroyPrimitive((struct o_101a6d00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

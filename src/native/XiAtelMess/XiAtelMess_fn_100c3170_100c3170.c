@@ -9,7 +9,7 @@
 #else
 extern uintptr_t XiAtelMess_XiAtelMess_copy_text_escaped(uintptr_t, uintptr_t, uintptr_t);
 #endif
-void XiAtelMess_fn_100c3170(uint32_t param_1, struct o_100c3170_1 *in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void XiAtelMess_fn_100c3170(uint32_t param_1, struct o_100bd960_r *in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     g_104898f8.f_0_4 = 1;
     XiAtelMess_XiAtelMess_copy_text_escaped((uintptr_t)(&g_10489108), (uintptr_t)in_eax, (*out_edx));
@@ -19,4 +19,4 @@ void XiAtelMess_fn_100c3170(uint32_t param_1, struct o_100c3170_1 *in_eax, uintp
 #undef XiAtelMess_XiAtelMess_copy_text_escaped
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_fn_100c3170(a0, a1, a2, a3) XiAtelMess_fn_100c3170((a0), (struct o_100c3170_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define XiAtelMess_fn_100c3170(a0, a1, a2, a3) XiAtelMess_fn_100c3170((a0), (struct o_100bd960_r *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

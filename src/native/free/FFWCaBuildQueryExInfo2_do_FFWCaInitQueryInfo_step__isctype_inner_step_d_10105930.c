@@ -43,7 +43,7 @@ L_1010594c:;
     t1 = ((struct o_10105930_v3 *)esi)->f_4;
     *out_ebx = arg2;
     *out_edx = edx;
-    t2 = ((uint32_t)FFWCaBuildQueryExInfo2_do__isctype(-28, (uintptr_t)((void *)ecx), (uintptr_t)arg1, arg2, t1, ebp, 0u, edi, (*out_edx), t1, out_ecx, out_edx));
+    t2 = ((uint32_t)FFWCaBuildQueryExInfo2_do__isctype(-32, (uintptr_t)((void *)ecx), (uintptr_t)arg1, arg2, t1, ebp, 0u, edi, (*out_edx), t1, out_ecx, out_edx));
     t3 = ((void *)(*out_ecx));
     t4 = (*out_edx);
     if (t2 != 0u)

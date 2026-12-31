@@ -18,7 +18,7 @@
 extern void XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #define XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(sp, ...) (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load)(__VA_ARGS__)
 #endif
-uint32_t sqPlayOnlineGetFileName(uint32_t pnx_entry, struct o_101ba390_1 *self, uintptr_t arg1, uintptr_t in_df, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, struct o_101ba390_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t sqPlayOnlineGetFileName(uint32_t pnx_entry, struct o_101ba390_1 *self, uintptr_t arg1, uintptr_t in_df, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_101ba390_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -61,7 +61,7 @@ uint32_t sqPlayOnlineGetFileName(uint32_t pnx_entry, struct o_101ba390_1 *self, 
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -71,7 +71,7 @@ uint32_t sqPlayOnlineGetFileName(uint32_t pnx_entry, struct o_101ba390_1 *self, 
         case 1:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            in_edx = (uint32_t)(*out_edx);
+            in_edx = (*out_edx);
             self = machine_esi;
             in_edi = l_10;
             in_esi = l_c;
@@ -81,7 +81,7 @@ uint32_t sqPlayOnlineGetFileName(uint32_t pnx_entry, struct o_101ba390_1 *self, 
         case 2:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            in_edx = (uint32_t)(*out_edx);
+            in_edx = (*out_edx);
             self = machine_esi;
             in_edi = l_10;
             in_esi = l_c;
@@ -91,25 +91,25 @@ uint32_t sqPlayOnlineGetFileName(uint32_t pnx_entry, struct o_101ba390_1 *self, 
         case 3:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             goto E_101ba3d8;
         case 4:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             goto E_101ba406;
         case 5:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             goto E_101ba43a;
         case 6:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             loc_10 = l_10;
             loc_c = l_c;
@@ -117,7 +117,7 @@ uint32_t sqPlayOnlineGetFileName(uint32_t pnx_entry, struct o_101ba390_1 *self, 
         case 7:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             loc_10 = l_10;
             loc_c = l_c;
             goto E_101ba448;
@@ -132,7 +132,7 @@ E_101ba390:;
     if (((uint32_t)arg1 & ((((int32_t)arg1) < 0) - 1u)) == 1u)
     {
         eax = t1;
-        edx = in_edx;
+        edx = (uint32_t)in_edx;
         loc_c = in_esi;
         loc_10 = in_edi;
         goto L_101ba441;
@@ -153,7 +153,7 @@ E_101ba3bf:;
     t2 = g_10662dcc;
     t3 = ((XI_AT(-28) XiFileManager_getSaveDataFileSize(t2, (uintptr_t)(&g_1037c938), 0x13u, out_eax, out_ecx, out_edx)), (*out_eax));
     t4 = (*out_ecx);
-    t5 = (uint32_t)(*out_edx);
+    t5 = (*out_edx);
     self->f_10 = t3;
     if (((int32_t)t3) < 0)
     {
@@ -168,7 +168,7 @@ E_101ba3d8:;
     l_14 = (uintptr_t)(&g_1037c930);
     l_18 = eax;
     l_1c = (uintptr_t)(&self->f_c);
-    ((XI_AT(-32) TextInputFiles_AllocZeroed(0u, ((void *)(*out_ecx)), (uintptr_t)(&self->f_c), eax, in_df, eax, in_edi, edx, in_esi, (struct o_10003710_v53 *)in_edi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+    ((XI_AT(-32) TextInputFiles_AllocZeroed(0u, ((void *)(*out_ecx)), (uintptr_t)(&self->f_c), eax, in_df, eax, in_edi, edx, in_esi, (struct o_10001e70_v183 *)in_edi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     l_14 = 0u;
     t6 = self->f_10;
     l_18 = t6;
@@ -179,7 +179,7 @@ E_101ba3d8:;
     *out_eax = t7;
     *out_edx = t6;
     t8 = g_10662dcc;
-    t9 = (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(-40, 0x0u, t8, (uintptr_t)(&g_1037c938), 0x13u, t7, t6, 0u), 0u);
+    t9 = (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(-40, 0x0u, t8, t6, 0u, (uintptr_t)(&g_1037c938), 0x13u, t7), 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (((int32_t)t9) < 0)
@@ -200,7 +200,7 @@ E_101ba406:;
     l_4 = (uint8_t)0x3fu;
     *out_eax = (uintptr_t)(&l_8);
     *out_edx = t12;
-    t14 = (pol_viewer_api_slot_5a8(((void *)(*out_ecx)), (uint32_t)edx), 0u);
+    t14 = (pol_viewer_api_slot_5a8(((void *)(*out_ecx)), edx), 0u);
     t15 = (*out_edx);
     self->f_8 = t14;
     if (t14 != 0u)
@@ -242,4 +242,4 @@ E_101ba448:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqPlayOnlineGetFileName(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) sqPlayOnlineGetFileName(((a0) == 0x101ba3b1u ? 1u : (a0) == 0x101ba3bfu ? 2u : (a0) == 0x101ba3d8u ? 3u : (a0) == 0x101ba406u ? 4u : (a0) == 0x101ba43au ? 5u : (a0) == 0x101ba441u ? 6u : (a0) == 0x101ba448u ? 7u : 0u), (struct o_101ba390_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (struct o_101ba390_1 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define sqPlayOnlineGetFileName(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) sqPlayOnlineGetFileName(((a0) == 0x101ba3b1u ? 1u : (a0) == 0x101ba3bfu ? 2u : (a0) == 0x101ba3d8u ? 3u : (a0) == 0x101ba406u ? 4u : (a0) == 0x101ba43au ? 5u : (a0) == 0x101ba441u ? 6u : (a0) == 0x101ba448u ? 7u : 0u), (struct o_101ba390_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct o_101ba390_1 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

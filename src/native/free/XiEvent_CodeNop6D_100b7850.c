@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "XiEvent_CodeNop6D_100b7850.h"
 
-void XiEvent_CodeNop6D(struct o_100afec0_0 *param_1)
+void XiEvent_CodeNop6D(struct o_100afcf0_0 *param_1)
 {
     param_1->f_256 = (uint16_t)((uint32_t)(param_1->f_256 + 7));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeNop6D(a0) XiEvent_CodeNop6D((struct o_100afec0_0 *)(uintptr_t)(a0))
+#define XiEvent_CodeNop6D(a0) XiEvent_CodeNop6D((struct o_100afcf0_0 *)(uintptr_t)(a0))

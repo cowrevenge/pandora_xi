@@ -9,7 +9,7 @@ uint32_t CBaseList_node_cache_pop(struct o_1026a070_0 *self, struct o_1026a070_1
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_1002c800_v1 *t3;
+    struct o_10018310_3 *t3;
     uint32_t t4;
     uint32_t t5;
     if (arg1 == 0)

@@ -15,7 +15,7 @@
 extern uintptr_t XiArea_ctor_P14YmResourceFileUi(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define XiArea_ctor_P14YmResourceFileUi(sp, ...) (XiArea_ctor_P14YmResourceFileUi)(__VA_ARGS__)
 #endif
-void YmMldRes_InitArea(uint32_t pnx_entry, void *self, uintptr_t arg1, struct o_10186c60_3 *arg2, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YmMldRes_InitArea(uint32_t pnx_entry, void *self, uintptr_t arg1, struct o_10186c60_3 *arg2, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -37,7 +37,7 @@ void YmMldRes_InitArea(uint32_t pnx_entry, void *self, uintptr_t arg1, struct o_
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    struct o_10003710_v53 *t4;
+    struct o_10001e70_v183 *t4;
     uintptr_t t5;
     uintptr_t t6;
     switch (pnx_entry)
@@ -184,7 +184,7 @@ E_10186ca4:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return;
+    return eax;
 }
 
 #undef XiArea_ctor_P14YmResourceFileUi
@@ -193,4 +193,4 @@ E_10186ca4:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmMldRes_InitArea(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a10) YmMldRes_InitArea(((a0) == 0x10186c6du ? 1u : (a0) == 0x10186c76u ? 2u : (a0) == 0x10186c7bu ? 3u : (a0) == 0x10186c8cu ? 4u : (a0) == 0x10186c9bu ? 5u : (a0) == 0x10186ca3u ? 6u : (a0) == 0x10186ca4u ? 7u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10186c60_3 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))
+#define YmMldRes_InitArea(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a10) YmMldRes_InitArea(((a0) == 0x10186c6du ? 1u : (a0) == 0x10186c76u ? 2u : (a0) == 0x10186c7bu ? 3u : (a0) == 0x10186c8cu ? 4u : (a0) == 0x10186c9bu ? 5u : (a0) == 0x10186ca3u ? 6u : (a0) == 0x10186ca4u ? 7u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10186c60_3 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))

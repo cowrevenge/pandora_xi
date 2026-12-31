@@ -4,7 +4,7 @@
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "KaHelpMes_IsEmpty_10221740.h"
 
-void SortConfirmMenu_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t SortConfirmMenu_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -46,5 +46,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

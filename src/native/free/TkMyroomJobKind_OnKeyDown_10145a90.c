@@ -8,9 +8,9 @@
 #include "YmSePlayBeep_10037c50.h"
 #include "ntGameTimeGet_101039e0.h"
 
-void TkMyroomJobKind_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t TkMyroomJobKind_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -84,7 +84,7 @@ uint32_t eax;
             }
             *out_edx = (uint32_t)(int16_t)arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            (YkMyroom_fn_101d52d0(XI_CAST(struct YkMyroom *, ecx), loc_c, loc_8, arg2, (*out_edx), (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            (YkMyroom_fn_101d52d0(XI_CAST(struct YkMyroom *, ecx), loc_c, loc_8, arg2, (*out_edx), (pnx_sp0_src - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t5 = (*out_ecx);
             t6 = (*out_edx);
             ecx = t5;
@@ -129,16 +129,16 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t13 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t11) + (24), (uint32_t)(t12 + 3u));
     *out_edx = t13;
-    return;
+    return (uint32_t)(t12 + 3u);
 L_10145b37: ;
     *out_eax = arg2;
     *out_edx = (uint32_t)(int16_t)arg2;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t14 = YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t14 = YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;
 L_10145b3c: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

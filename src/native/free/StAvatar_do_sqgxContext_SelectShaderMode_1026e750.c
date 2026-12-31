@@ -15,6 +15,9 @@
 
 void StAvatar_do_sqgxContext_SelectShaderMode(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x90u;
@@ -141,7 +144,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x68u);
             xi_st32(pnx_sp0 + (-124), (uint32_t)(0u));
             *out_ecx = t13;
             pnx_esp = pnx_sp0_src - 0x78u;
-            t15 = (sqgxZTest(0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t15 = (sqgxZTest(0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t16 = (*out_ecx);
             t17 = (*out_edx);
             if (t2 == 0u)
@@ -227,7 +230,7 @@ E_1026e819:
             *out_eax = eax;
             *out_edx = t30;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x68u);
-            t31 = (SqskSkeleton_in_file_sqskSkeleton_shared_step_a(XI_CAST(uint32_t *, t30), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t31 = (SqskSkeleton_in_file_sqskSkeleton_shared_step_a(t30, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx), 0u);
             t32 = (*out_edx);
             xi_st32(pnx_sp0 + (-112), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-88))));
             t33 = xi_ld32(XI_PTR(unsigned char *, esi) + (104));
@@ -273,7 +276,7 @@ E_1026e865:
             *out_eax = eax;
             *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x68u);
-            t39 = (sqgxZTest(1u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t39 = (sqgxZTest(1u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t40 = (*out_ecx);
             t41 = (*out_edx);
             xi_st32(pnx_sp0 + (-112), (uint32_t)(1u));

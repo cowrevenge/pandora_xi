@@ -43,12 +43,12 @@ void CBasePin_dtor(struct o_10262560_0 *self, uint32_t in_edx, uint32_t in_esi, 
     t2 = self->f_14;
     l_18 = t2;
     *out_eax = t2;
-    t3 = (uint32_t)(XI_AT(20) operator_delete(t2, out_eax, &pnx_callee_ecx));
+    t3 = (uint32_t)(XI_AT(-28) operator_delete(t2, out_eax, &pnx_callee_ecx));
     t4 = (uint32_t)(*out_edx);
-    t5 = (uint32_t)((uint32_t)((XI_AT(24) CMediaType_dtor((struct o_10263de0_v13 *)(&self->p_34), (uint32_t)(*out_eax), out_edx)), 0u));
+    t5 = (uint32_t)((uint32_t)((XI_AT(-24) CMediaType_dtor((struct o_10262cd0_8 *)(&self->f_34), (uint32_t)(*out_eax), out_edx)), 0u));
     t6 = (*out_edx);
     l_4 = 0xffffffffu;
-    ((XI_AT(24) CBaseObject_dtor((void *)(&self->p_4), t6, &pnx_callee_ecx, out_edx)), 0u);
+    ((XI_AT(-24) CBaseObject_dtor((void *)(&self->f_4), t6, &pnx_callee_ecx, out_edx)), 0u);
     t7 = l_c;
     *in_fs_base = t7;
     return;

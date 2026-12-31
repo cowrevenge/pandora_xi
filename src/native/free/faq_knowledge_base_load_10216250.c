@@ -137,7 +137,7 @@ E_1021629d:
     xi_st32(pnx_sp0 + (-544), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-512))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-512));
     pnx_esp = pnx_sp0_src - 0x20cu;
-    *out_eax = (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(0u, XI_CAST(struct XiFileManager *, t8), (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, t7, esi, 0u, (pnx_esp - 0x18u)), 0u);
+    *out_eax = (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(0u, XI_CAST(struct XiFileManager *, t8), esi, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, t7, (pnx_esp - 0x18u)), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     xi_st32(pnx_sp0 + (-528), (uint32_t)(0x10385c9cu));
@@ -188,7 +188,7 @@ E_10216301:
     xi_st32(pnx_sp0 + (-544), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-512))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-512));
     pnx_esp = pnx_sp0_src - 0x20cu;
-    *out_eax = (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(0u, XI_CAST(struct XiFileManager *, t18), (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, t17, esi, 0u, (pnx_esp - 0x18u)), 0u);
+    *out_eax = (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(0u, XI_CAST(struct XiFileManager *, t18), esi, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, t17, (pnx_esp - 0x18u)), 0u);
     t19 = (*out_ecx);
     t20 = (*out_edx);
     xi_st32(pnx_sp0 + (-528), (uint32_t)(0x10385c90u));
@@ -238,7 +238,7 @@ E_10216365:
     xi_st32(pnx_sp0 + (-540), (uint32_t)(0x14u));
     xi_st32(pnx_sp0 + (-544), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-512))));
     pnx_esp = pnx_sp0_src - 0x20cu;
-    *out_eax = (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(0u, XI_CAST(struct XiFileManager *, t28), (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, t27, esi, 0u, (pnx_esp - 0x18u)), 0u);
+    *out_eax = (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(0u, XI_CAST(struct XiFileManager *, t28), esi, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, t27, (pnx_esp - 0x18u)), 0u);
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-528), (uint32_t)((XI_GLOBAL(uint32_t, 0x10664544u))));
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-532), (uint32_t)((XI_GLOBAL(uint32_t, 0x10664548u))));
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-536), (uint32_t)((XI_GLOBAL(uint32_t, 0x10664540u))));

@@ -342,7 +342,7 @@ E_10039ba7:
     *out_eax = t25;
     *out_edx = t24;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
-    t26 = (uint32_t)(uintptr_t)(D3DXCreateCubeTexture(XI_CAST(unsigned char *, (*out_ecx)), t25, edi, t24, 0u, 0x15u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), ebp, edi, edx, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t26 = (uint32_t)(uintptr_t)(D3DXCreateCubeTexture(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0x15u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), t25, edi, t24, ebp, edi, edx, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t27 = (*out_edx);
     eax = t26;
     edx = t27;
@@ -445,7 +445,7 @@ E_10039c26:
     *out_eax = t7;
     *out_edx = t6;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
-    t8 = (uint32_t)(uintptr_t)(D3DXCreateCubeTexture(XI_CAST(unsigned char *, (*out_ecx)), t7, edi, t6, 0u, 0x15u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), ebp, edi, edx, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t8 = (uint32_t)(uintptr_t)(D3DXCreateCubeTexture(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0x15u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), t7, edi, t6, ebp, edi, edx, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t9 = (*out_edx);
     eax = t8;
     edx = t9;
@@ -503,7 +503,7 @@ E_10039dd2:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
-    t33 = (uint32_t)(uintptr_t)(D3DXCreateTexture(XI_CAST(unsigned char *, (*out_ecx)), eax, loc_60, loc_5c, loc_58, 0u, loc_50, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x40u), ebp, edi, edx, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t33 = (uint32_t)(uintptr_t)(D3DXCreateTexture(XI_CAST(unsigned char *, (*out_ecx)), loc_58, 0u, loc_50, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x40u), eax, loc_60, loc_5c, ebp, edi, edx, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t34 = (*out_edx);
     eax = t33;
     edx = t34;
@@ -526,7 +526,7 @@ E_10039d9f:
     *out_eax = eax;
     *out_edx = t30;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
-    t31 = (uint32_t)(uintptr_t)(D3DXCreateCubeTexture(XI_CAST(unsigned char *, (*out_ecx)), eax, edi, t30, 0u, 0x19u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), ebp, edi, edx, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t31 = (uint32_t)(uintptr_t)(D3DXCreateCubeTexture(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0x19u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), eax, edi, t30, ebp, edi, edx, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t32 = (*out_edx);
     eax = t31;
     edx = t32;
@@ -625,7 +625,7 @@ E_10039d73:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
-    t28 = (uint32_t)(uintptr_t)(D3DXCreateCubeTexture(XI_CAST(unsigned char *, (*out_ecx)), eax, edi, edx, 0u, 0x15u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), ebp, edi, edx, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t28 = (uint32_t)(uintptr_t)(D3DXCreateCubeTexture(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0x15u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), eax, edi, edx, ebp, edi, edx, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t29 = (*out_edx);
     eax = t28;
     edx = t29;

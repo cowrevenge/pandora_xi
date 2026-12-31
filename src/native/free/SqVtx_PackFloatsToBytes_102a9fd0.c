@@ -49,12 +49,12 @@ uint32_t SqVtx_PackFloatsToBytes(struct o_102a9fd0_0 *arg1, uint32_t arg2, uintp
     uintptr_t edx;
     uintptr_t esi;
     uint32_t loc_10;
-    struct o_10003710_v53 *loc_4;
+    struct o_10001e70_v183 *loc_4;
     uintptr_t loc_8;
     uint32_t loc_c;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_10003710_v53 *t3;
+    struct o_10001e70_v183 *t3;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
@@ -66,7 +66,7 @@ uint32_t SqVtx_PackFloatsToBytes(struct o_102a9fd0_0 *arg1, uint32_t arg2, uintp
             esi = t1;
             loc_8 = t1;
             t2 = (uint32_t)arg1->f_14 << 2u;
-            t3 = ((struct o_10003710_v53 *)sqMemPoolAlloc(-40, 0x0u, 1u, t2, (uintptr_t)(&g_103be750), 0x29au, in_df, in_ebp, ebx, edi, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t3 = ((struct o_10001e70_v183 *)sqMemPoolAlloc(-48, 0x0u, 0x29au, 1u, t2, (uintptr_t)(&g_103be750), in_df, in_ebp, ebx, edi, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             if (((int32_t)arg1->f_14) <= 0)
             {
                 ecx = 0u;

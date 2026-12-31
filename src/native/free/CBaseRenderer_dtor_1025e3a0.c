@@ -62,13 +62,13 @@ void CBaseRenderer_dtor(struct o_1025e3a0_0 *self, uint32_t in_edi, uint32_t in_
     l_14 = in_esi;
     l_18 = in_edi;
     l_10 = (uintptr_t)self;
-    self->f_0 = (struct o_100cd3d0_v24 *)(&g_10340478);
+    self->f_0 = (struct o_10026990_v90 *)(&g_10340478);
     self->f_c = (uintptr_t)c_1034043c;
     self->f_10 = (uintptr_t)c_10340428;
     l_4 = 6u;
-    (XI_AT(28) CBaseRenderer_StopStreaming((struct o_1025f660_0 *)self, in_edi, in_edx, in_esi, 0, out_eax, out_ecx, out_edx));
+    (XI_AT(-28) CBaseRenderer_StopStreaming((struct o_1025f660_0 *)self, in_edi, in_edx, in_esi, 0, out_eax, out_ecx, out_edx));
     t2 = (uint32_t)(*out_edx);
-    (XI_AT(28) CBaseRenderer_ClearPendingSample((struct o_1025f310_0 *)self, in_edi, t2, in_esi, 0, out_eax, out_ecx, out_edx));
+    (XI_AT(-28) CBaseRenderer_ClearPendingSample((struct o_1025f310_0 *)self, in_edi, t2, in_esi, 0, out_eax, out_ecx, out_edx));
     t3 = (uint32_t)(*out_edx);
     if (self->f_50 == 0)
     {

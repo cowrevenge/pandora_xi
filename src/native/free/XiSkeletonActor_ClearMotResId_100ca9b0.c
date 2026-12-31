@@ -9,7 +9,7 @@ uint32_t XiSkeletonActor_ClearMotResId(uint32_t pnx_entry, unsigned char *self, 
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x44u;
@@ -46,7 +46,7 @@ E_100ca9b0:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x317872u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-    (SelectMotionResId_15XiSkeletonActorFfRUiRf_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), cow_f2bits(d1), (uint32_t)(pnx_sp0_src + (uint32_t)(-52)), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), in_ebx, in_edi, in_esi, in_fswx, in_esi, (pnx_esp - 0x10u), cow_f2bits(d1), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
+    (SelectMotionResId_15XiSkeletonActorFfRUiRf_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), cow_f2bits(d1), (uint32_t)(pnx_sp0_src + (uint32_t)(-52)), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), in_ebx, in_edi, in_esi, in_fswx, in_esi, (pnx_esp - 0x10u), cow_f2bits(d1), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     eax = 0x6c6469u;
     ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-44));
     edx = xi_ld32(pnx_sp0 + (-52)) & 0xffffffu;

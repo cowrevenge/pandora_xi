@@ -113,7 +113,7 @@ L_101295fe: ;
     }
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x98u);
-    t1 = TextInputFiles_GetCurrentLogLine(XI_CAST(unsigned char *, xi_ld32(self + (409668))), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = TextInputFiles_GetCurrentLogLine(XI_CAST(unsigned char *, xi_ld32(self + (409668))), (pnx_sp0_src - 0x58u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0u));
     if (t1 == 0u)
@@ -160,7 +160,7 @@ L_1012962f: ;
     xi_st32(pnx_sp0 + (-104), (uint32_t)(1u));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-60));
     pnx_esp = pnx_sp0_src - 0x54u;
-    t6 = (uint32_t)(uintptr_t)(CTkMsgWinData_CTkMsgWinData_storeBuffSqdata((struct CTkMsgWinData *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-60)), arg3, in_df, in_ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t6 = (uint32_t)(uintptr_t)(CTkMsgWinData_CTkMsgWinData_storeBuffSqdata((struct CTkMsgWinData *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg3, 1u, ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-60)), in_df, in_ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t7 = (*out_ecx);
     xi_st16(self + (409642), (uint16_t)((uint16_t)((uint16_t)t6 + xi_ld16(self + (409642)))));
     t8 = t6 + xi_ld32(self + (28));
@@ -395,7 +395,7 @@ L_10129896: ;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-60));
     *out_edx = arg3;
     pnx_esp = pnx_sp0_src - 0x54u;
-    t51 = (uint32_t)(uintptr_t)(CTkMsgWinData_CTkMsgWinData_storeBuffSqdata((struct CTkMsgWinData *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-60)), arg3, in_df, in_ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t51 = (uint32_t)(uintptr_t)(CTkMsgWinData_CTkMsgWinData_storeBuffSqdata((struct CTkMsgWinData *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg3, 1u, ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-60)), in_df, in_ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t52 = (*out_edx);
     xi_st16(self + (409642), (uint16_t)((uint16_t)((uint16_t)t51 + xi_ld16(self + (409642)))));
     t53 = t51 + xi_ld32(self + (28));

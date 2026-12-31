@@ -40,13 +40,13 @@ L_102380f4: ;
     }
     ecx = (ecx & 0xffffff00u) | t2;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = Allocator_Generic(0x6b4u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = Allocator_Generic(0x6b4u, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     if (t3 == 0u) goto L_10238139;
     eax = t3;
     edx = t4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = (uint32_t)(uintptr_t)(XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 2u, 0xfu, (uint32_t)(uintptr_t)(self), 0x10238150u, 0x103d3c84u, 0x14au, 0xfu, 0x114u, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)));
+    t5 = (uint32_t)(uintptr_t)(XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 0x10238150u, 0x103d3c84u, 0x14au, 0xfu, 0x114u, 2u, 0xfu, (uint32_t)(uintptr_t)(self), 0u, (pnx_sp0_src - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)));
     xi_st32(self + (48), (uint32_t)(t5));
     return (uint32_t)(uintptr_t)(self);
 L_10238139: ;

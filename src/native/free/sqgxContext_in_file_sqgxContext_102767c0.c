@@ -70,7 +70,7 @@ L_102767d5:;
         eax = ((struct o_102767c0_v2 *)esi)->f_0;
         *out_ecx = ecx;
         *out_edx = (uint32_t)edx;
-        ((uint32_t)sqMemFree(-16, eax, (uintptr_t)(&g_103b2e54), 0x11bu, 0u, out_eax, out_ecx, out_edx));
+        ((uint32_t)sqMemFree(-32, eax, (uintptr_t)(&g_103b2e54), 0x11bu, 0u, out_eax, out_ecx, out_edx));
         t1 = (uint32_t)(*out_ecx);
         t2 = (uint32_t)(*out_edx);
         ((struct o_102767c0_v2 *)esi)->f_0 = 0u;

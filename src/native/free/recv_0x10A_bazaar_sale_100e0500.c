@@ -46,7 +46,7 @@ L_100e0537: ;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-84));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-52)) - (arg3 + 0xau);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x5cu);
-    t4 = system_message_show_formatted(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-84)), in_df, in_ebp, edi, (*out_edx), in_esi, edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = system_message_show_formatted(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-84)), in_df, in_ebp, edi, (*out_edx), in_esi, edi, in_esi, (pnx_sp0_src - 0x5cu), out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     *out_edx = t5;
     return (t4 & 0xffffff00u) | 1u;

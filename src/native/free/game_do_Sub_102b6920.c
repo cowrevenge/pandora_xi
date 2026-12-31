@@ -222,7 +222,7 @@ E_102b6a0c:
         *out_ecx = arg5;
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x9cu);
-        *out_eax = (game_do_Sub_inner_step_a((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), arg1, ebx, arg5, arg1, pnx_st, pnx_top, 0u), 0u);
+        *out_eax = (game_do_Sub_inner_step_a(arg5, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), ebx, arg5, arg1, pnx_st, pnx_top, 0u), 0u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         xi_st32(pnx_sp0 + (-176), (uint32_t)(arg4));

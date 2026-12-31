@@ -75,7 +75,7 @@ void password_window_layout_text(struct o_1019ec00_0 *self, uint32_t in_cf, uint
                         goto L_1019ec8c;
                     }
                     *out_edx = in_edx;
-                    ((uint32_t)password_window_layout_text_step_isShortcutAssined(-12, 0x0u, (uintptr_t)self, 4u, 1u, in_cf, in_df, eax, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, 1u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                    ((uint32_t)password_window_layout_text_step_isShortcutAssined(-20, 0x0u, (uintptr_t)self, 4u, 1u, in_cf, in_df, eax, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, 1u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                     t5 = (*out_edx);
                     edx = t5;
                     loc_c = 1u;

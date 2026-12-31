@@ -20,7 +20,7 @@ uint32_t ebx = arg0;
         {
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-            *out_eax = YkCommon_MapChar(0x1037d2d8u, esi, (uint32_t)(uintptr_t)(arg0_addr), (pnx_esp - 0x10u), esi);
+            *out_eax = YkCommon_MapChar(0x1037d2d8u, (uint32_t)(uintptr_t)(arg0_addr), (uint32_t)(uintptr_t)(arg0_addr), (pnx_sp0_src - 0x20u), esi);
 
             eax = (*out_eax);
 

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsWordCategory_fn_101bc8e0_101bc8e0.h"
 
-void FsWordCategory_fn_101bc8e0(uint32_t pnx_entry, struct o_101bc8e0_1 *self, uint32_t arg1, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t FsWordCategory_fn_101bc8e0(uint32_t pnx_entry, struct o_101bc8e0_1 *self, uint32_t arg1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uint32_t edx;
@@ -30,8 +30,8 @@ E_101bc8e0:;
     edx = t4;
 E_101bc8ee:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsWordCategory_fn_101bc8e0(a0, a1, a2, a3, a4) FsWordCategory_fn_101bc8e0(((a0) == 0x101bc8eeu ? 1u : 0u), (struct o_101bc8e0_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define FsWordCategory_fn_101bc8e0(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)FsWordCategory_fn_101bc8e0(((a0) == 0x101bc8eeu ? 1u : 0u), (struct o_101bc8e0_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

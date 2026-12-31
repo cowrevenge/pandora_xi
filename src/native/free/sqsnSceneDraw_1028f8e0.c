@@ -981,7 +981,7 @@ E_1028fd1a:
     xi_st32(pnx_sp0 + (-80), (uint32_t)(0u));
     *out_ebp = ebp;
     pnx_esp = pnx_sp0_src - 0x30u;
-    *out_eax = (SqsnScene_do_sqgxZMask(XI_CAST(unsigned char *, t135), t137, 0u, 0u, t137, t136, 0u, 0u, t137, t136, esi, (pnx_esp - 0x24u), 0u, t137, t136, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    *out_eax = (SqsnScene_do_sqgxZMask(XI_CAST(unsigned char *, t137), 0u, t137, t136, t137, 0u, 0u, 0u, t137, t135, esi, (pnx_esp - 0x24u), 0u, t137, t136, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t138 = (*out_ecx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(0x34u));
@@ -1013,7 +1013,7 @@ E_1028fa84:
     xi_st32(pnx_sp0 + (-56), (uint32_t)(esi));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    *out_eax = (sqsnSceneLayerDraw(0u, ecx, ebp, ebx, edi, esi, ebx, edi, esi, (pnx_esp - 0x30u), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    *out_eax = (sqsnSceneLayerDraw(0u, ebx, ebp, ebx, edi, esi, ebx, edi, esi, (pnx_esp - 0x30u), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t34 = (*out_ecx);
     t35 = (*out_edx);
     ecx = t34;
@@ -1069,7 +1069,7 @@ E_1028fcdf:
     xi_st32(pnx_sp0 + (-56), (uint32_t)(esi));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    *out_eax = (sqsnSceneLayerDraw(0u, ecx, ebp, ebx, edi, esi, ebx, edi, esi, (pnx_esp - 0x30u), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    *out_eax = (sqsnSceneLayerDraw(0u, ebx, ebp, ebx, edi, esi, ebx, edi, esi, (pnx_esp - 0x30u), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t110 = (*out_ecx);
     t111 = (*out_edx);
     ecx = t110;

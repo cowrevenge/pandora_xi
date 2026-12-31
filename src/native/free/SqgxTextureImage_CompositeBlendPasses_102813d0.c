@@ -12,6 +12,9 @@
 
 void SqgxTextureImage_CompositeBlendPasses(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
@@ -82,7 +85,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
     *out_edx = (XI_GLOBAL(uint32_t, 0x1099d200u));
     t8 = (XI_GLOBAL(uint32_t, 0x1099d200u));
-    t9 = (sqgxTextureGetSize(t7, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)))), 0u);
+    t9 = (sqgxTextureGetSize(t7, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), &pnx_callee_eax, &pnx_callee_edx), 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if ((int32_t)arg_0x4 <= 0)

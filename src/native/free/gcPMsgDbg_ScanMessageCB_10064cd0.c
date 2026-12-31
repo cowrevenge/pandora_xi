@@ -54,16 +54,16 @@ uint32_t gcPMsgDbg_ScanMessageCB(uint32_t pnx_entry, struct o_10064c30_1 *self, 
 #define l_61c (*(uintptr_t *)(uintptr_t)(xi_my + (-1564)))
 #define l_618 (*(uintptr_t *)(uintptr_t)(xi_my + (-1560)))
 #define l_614 (*(uintptr_t *)(uintptr_t)(xi_my + (-1556)))
-#define l_610 (*(struct o_n8449 *)(uintptr_t)(xi_my + (-1552)))
-#define l_604 (*(struct o_n8450 *)(uintptr_t)(xi_my + (-1540)))
+#define l_610 (*(struct o_n16752 *)(uintptr_t)(xi_my + (-1552)))
+#define l_604 (*(struct o_n16753 *)(uintptr_t)(xi_my + (-1540)))
 #else
     uintptr_t l_624;
     uintptr_t l_620;
     uintptr_t l_61c;
     uintptr_t l_618;
     uintptr_t l_614;
-    struct o_n8449 l_610;
-    struct o_n8450 l_604;
+    struct o_n16752 l_610;
+    struct o_n16753 l_604;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -363,7 +363,7 @@ E_10064d23:;
                 l_620 = t17;
                 *out_eax = t17;
                 *out_edx = 0u;
-                t18 = ((XI_AT(-1572) gcPMsgDbg_ScanMessageCB_inner_step(0u, (struct o_10065250_1 *)self, (struct x_menu_conf1 *)t17, af, cf, in_df, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, (struct o_10065250_1 *)in_ebp, in_ebx, (struct o_10003710_v53 *)edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
+                t18 = ((XI_AT(-1572) gcPMsgDbg_ScanMessageCB_inner_step(0u, (struct o_10065250_1 *)self, (struct x_menu_conf1 *)t17, af, cf, in_df, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, (struct o_10065250_1 *)in_ebp, in_ebx, (struct o_10001e70_v183 *)edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
                 t19 = (*out_edx);
                 eax = t18;
                 edx = t19;

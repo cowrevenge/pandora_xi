@@ -12,9 +12,9 @@ void SqshCurves_Create_wrapper(uint32_t param_1, uint32_t param_2, uint32_t para
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (SqshCurves_Create((pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    iVar1 = (SqshCurves_Create((pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       if (iVar1 != 0) {
-        (SqshCurves_in_file_sqshCurves_b(iVar1, param_1, param_2, param_3, param_4, param_5, param_6, 0u, 0u, 0u, (pnx_esp - 0x20u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+        (SqshCurves_in_file_sqshCurves_b(param_3, param_4, param_5, param_6, iVar1, param_1, param_2, 0u, 0u, 0u, (pnx_sp0_src - 0x24u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       }
       *out_eax = (uint32_t)(iVar1); return;
 /* COW_LIFTED END */

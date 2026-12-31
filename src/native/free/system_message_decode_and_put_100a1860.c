@@ -7,7 +7,7 @@
 #include "battle_message_dispatch_by_kind_100964a0.h"
 #include "fn_10312031_10312031.h"
 
-void system_message_decode_and_put(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t system_message_decode_and_put(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -172,7 +172,7 @@ E_100a195f:
                 xi_st32(pnx_sp0 + (-152), (uint32_t)(esi));
                 xi_st32(pnx_sp0 + (-156), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x80u);
-                (XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-116))), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), esi, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-116)), 0u, 0u, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), eax, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-116))), (uint32_t)(pnx_sp0_src + (uint32_t)(-116)), 0u, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), esi, 1u, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), eax, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 eax = 0x10488d08u;
                 edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-112));
 L_100a1980: ;
@@ -195,5 +195,5 @@ E_100a199a:
     *out_ebx = xi_ld32(pnx_sp0 + (-120));
     *out_esi = xi_ld32(pnx_sp0 + (-124));
     *out_edi = xi_ld32(pnx_sp0 + (-128));
-    return;
+    return eax;
 }

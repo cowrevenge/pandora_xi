@@ -30,11 +30,11 @@ void YkPartyListBase_do_GetActor(struct o_102022b0_0 *self, uintptr_t arg1, uint
     uintptr_t eax = (*out_eax);
     uintptr_t ebx;
     uintptr_t edi;
-    struct o_102022b0_v14 *t1;
+    uint32_t t1;
     uintptr_t t10;
     uintptr_t t11;
     uint32_t t12;
-    uintptr_t t2;
+    struct o_102022b0_v12 *t2;
     uintptr_t t3;
     struct o_102022b0_v9 *t4;
     uintptr_t t5;
@@ -44,17 +44,17 @@ void YkPartyListBase_do_GetActor(struct o_102022b0_0 *self, uintptr_t arg1, uint
     uintptr_t t9;
     *out_edx = in_edx;
     t1 = g_103852ac;
-    t2 = XiActorHandle_GetActor(-4, (uintptr_t)(&g_1047d600), (*out_edx), 0u, out_eax, out_edx);
+    t2 = ((struct o_102022b0_v12 *)XiActorHandle_GetActor(-20, (uintptr_t)(&g_1047d600), (*out_edx), 0u, out_eax, out_edx));
     t3 = (*out_edx);
     *out_edx = t3;
     t4 = (TargetMenu_wraps_GetSelectedActer(0u, 0u, out_eax, out_ecx, out_edx), ((struct o_102022b0_v9 *)(*out_eax)));
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = (XI_AT(-24) CTkTarget_get_name_color(g_10578478, t2, (struct o_101505a0_2 *)t4, (struct o_101505a0_2 *)t1, 0xe0d04040u, eax, (*out_edx), out_ecx, out_edx));
+    t6 = (XI_AT(-40) CTkTarget_get_name_color(0xe0d04040u, 0xe0d0d040u, (struct o_101505a0_2 *)t2, (struct o_101505a0_2 *)t4, t1, eax, (*out_edx), out_ecx, out_edx));
     t7 = (*out_edx);
     *out_eax = arg2;
     *out_edx = t7;
-    t8 = (XI_AT(-16) YkPartyListBase_do_GetCursolShape(self, arg1, arg2, t6, 0u, ebx, edi, (*out_edx), 0u, 0u));
+    t8 = (XI_AT(-32) YkPartyListBase_do_GetCursolShape(self, arg1, arg2, t6, 0u, ebx, edi, (*out_edx), 0u, 0u));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     t11 = (KaMenuBuff_fn_10193890(7u, out_eax, out_ecx, out_edx), (*out_eax));
@@ -63,7 +63,7 @@ void YkPartyListBase_do_GetActor(struct o_102022b0_0 *self, uintptr_t arg1, uint
         eax = t11;
         ebx = t6;
         edi = (uintptr_t)t4;
-        if (((struct o_1007a600_v18 *)g_1057876c)->f_59 != 0u)
+        if (((struct o_10079810_v26 *)g_1057876c)->f_59 != 0u)
         {
             if (ebx != 0xe0d04040u)
             {

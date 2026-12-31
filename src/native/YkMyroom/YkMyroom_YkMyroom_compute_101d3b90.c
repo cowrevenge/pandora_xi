@@ -14,7 +14,7 @@
 extern uintptr_t YkFurniture_Close(uintptr_t, uintptr_t, uintptr_t *);
 #define YkFurniture_Close(sp, ...) (YkFurniture_Close)(__VA_ARGS__)
 #endif
-uintptr_t YkMyroom_YkMyroom_compute(struct o_101d3b90_0 *arg1, uint32_t flag, uint32_t eax, uint32_t eax_before, uint32_t ecx, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t YkMyroom_YkMyroom_compute(struct o_101cec50_v15 *arg1, uint32_t flag, uint32_t eax, uint32_t eax_before, uint32_t ecx, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t eax_with_al = (eax_before & 0xFFFFFF00u) | (flag & 0xFFu);
@@ -32,4 +32,4 @@ uintptr_t YkMyroom_YkMyroom_compute(struct o_101d3b90_0 *arg1, uint32_t flag, ui
 #undef YkFurniture_Close
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkMyroom_YkMyroom_compute(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) YkMyroom_YkMyroom_compute((struct o_101d3b90_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))
+#define YkMyroom_YkMyroom_compute(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) YkMyroom_YkMyroom_compute((struct o_101cec50_v15 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

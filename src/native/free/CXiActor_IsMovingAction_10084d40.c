@@ -175,7 +175,7 @@ E_10084dca:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t14 = (uint32_t)(uintptr_t)((CXiSkeletonActor_ReverseFindRes(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 7u, arg1, 0xffffffffu, 0u, 0u, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t14 = (uint32_t)(uintptr_t)(CXiSkeletonActor_ReverseFindRes(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xffffffffu, 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 7u, arg1, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t15 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t14) + (0)) == 0u) goto L_10084dfe;
     eax = xi_ld32(XI_PTR(unsigned char *, t14) + (0));

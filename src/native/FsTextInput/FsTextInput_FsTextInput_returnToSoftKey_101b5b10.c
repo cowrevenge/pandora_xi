@@ -4,7 +4,7 @@
 #include "FsCSKLogic_openCSK_10190980.h"
 #include "FsSkb_openSoftKeyboard_101aeb30.h"
 
-void FsTextInput_FsTextInput_returnToSoftKey(uint32_t pnx_entry, struct FsTextInput *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsTextInput_FsTextInput_returnToSoftKey(uint32_t pnx_entry, struct FsTextInput *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -60,7 +60,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 ;
     *out_esi = in_esi;
     *out_edx = t6;
-    return;
+    return t5;
 L_101b5b40: ;
 E_101b5b40:
     *out_eax = eax;
@@ -72,5 +72,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 ;
     *out_esi = in_esi;
     *out_edx = t8;
-    return;
+    return t7;
 }

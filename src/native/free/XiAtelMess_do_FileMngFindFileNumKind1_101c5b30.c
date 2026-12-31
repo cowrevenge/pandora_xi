@@ -27,8 +27,8 @@ uintptr_t XiAtelMess_do_FileMngFindFileNumKind1(uint32_t pnx_entry, struct o_101
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
     uintptr_t edx;
-    uintptr_t t1;
-    uintptr_t t2;
+    uint32_t t1;
+    uint32_t t2;
     uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
@@ -42,14 +42,14 @@ uintptr_t XiAtelMess_do_FileMngFindFileNumKind1(uint32_t pnx_entry, struct o_101
             *out_esi = l_4;
             goto E_101c5b3c;
         case 2:
-            eax = (uintptr_t)((struct o_10157050_12 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10157050_v63 *)(*out_eax));
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
             *out_esi = l_4;
             goto E_101c5b4a;
         case 3:
-            eax = (uintptr_t)((struct o_10157050_12 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10157050_v63 *)(*out_eax));
             edx = (*out_edx);
             self = machine_esi;
             in_edi = l_8;
@@ -58,7 +58,7 @@ uintptr_t XiAtelMess_do_FileMngFindFileNumKind1(uint32_t pnx_entry, struct o_101
             *out_esi = l_4;
             goto E_101c5b51;
         case 4:
-            eax = (uintptr_t)((struct o_10157050_12 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10157050_v63 *)(*out_eax));
             edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
@@ -66,7 +66,7 @@ uintptr_t XiAtelMess_do_FileMngFindFileNumKind1(uint32_t pnx_entry, struct o_101
             *out_esi = l_4;
             goto E_101c5b6c;
         case 5:
-            eax = (uintptr_t)((struct o_10157050_12 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10157050_v63 *)(*out_eax));
             edx = (*out_edx);
             self = machine_esi;
             in_edi = l_8;
@@ -83,7 +83,7 @@ E_101c5b30:;
         goto L_101c5b4a;
     }
 E_101c5b3c:;
-    if (self->f_0->a_0[(int32_t)((uint32_t)arg1)].a_0[0].f_0 != 0)
+    if (self->f_0->a_0[(int32_t)((uint32_t)arg1)].a_0[0].f_0 != 0u)
     {
         eax = (uintptr_t)(&self->f_0->a_0[(int32_t)((uint32_t)arg1)]);
         goto L_101c5b51;
@@ -95,8 +95,8 @@ E_101c5b4a:;
     return 0u;
 L_101c5b51:;
 E_101c5b51:;
-    t1 = ((struct o_101c5b30_v15 *)eax)->a_0[2].f_0;
-    t2 = ((struct o_101c5b30_v15 *)eax)->a_0[1].f_0;
+    t1 = (uint32_t)((struct o_101c5b30_v15 *)eax)->a_0[0].f_8;
+    t2 = ((struct o_101c5b30_v15 *)eax)->a_0[0].f_4;
     t3 = self->f_4;
     *out_eax = t3;
     *out_edx = t2;

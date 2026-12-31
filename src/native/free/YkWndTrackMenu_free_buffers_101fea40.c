@@ -8,15 +8,15 @@
 #ifdef XI_JUDGE32
 #include "TargetMenu_SetText_10150ce0.h"
 #ifdef XI_STACK
-#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) (TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7))
+#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7)))
 #else
-#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) (TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7))
+#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7)))
 #endif
 #else
-extern void TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define TargetMenu_SetText(sp, ...) (TargetMenu_SetText)(__VA_ARGS__)
 #endif
-void YkWndTrackMenu_free_buffers(struct o_101fea40_0 *self, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YkWndTrackMenu_free_buffers(struct o_101fea40_0 *self, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -28,7 +28,7 @@ void YkWndTrackMenu_free_buffers(struct o_101fea40_0 *self, uintptr_t in_edx, ui
     uint32_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    struct o_101fea40_3 *t7;
+    struct o_1001b2b0_v6 *t7;
     uintptr_t t8;
     if (self->f_c == 0)
     {
@@ -40,7 +40,7 @@ void YkWndTrackMenu_free_buffers(struct o_101fea40_0 *self, uintptr_t in_edx, ui
         eax = self->f_c;
         *out_eax = eax;
         *out_edx = in_edx;
-        t1 = (uint32_t)(XI_AT(-8) operator_delete(eax, out_eax, out_ecx));
+        t1 = (uint32_t)(XI_AT(-16) operator_delete(eax, out_eax, out_ecx));
         t2 = (*out_edx);
         self->f_c = 0u;
         eax = t1;
@@ -60,17 +60,16 @@ void YkWndTrackMenu_free_buffers(struct o_101fea40_0 *self, uintptr_t in_edx, ui
         self->f_14 = 0u;
         edx = t6;
     }
-    t7 = ((struct o_101fea40_3 *)arg_0x4);
+    t7 = ((struct o_1001b2b0_v6 *)arg_0x4);
     arg_0x8 = 2u;
     t7->f_40 = 0u;
     t8 = g_1057847c;
     arg_0x4 = 0u;
     *out_edx = edx;
-    TargetMenu_SetText(-8, t8, arg_0x4, arg_0x8, (uintptr_t)t7, edx, 0u, out_edx);
-    return;
+    return TargetMenu_SetText(-8, t8, arg_0x4, arg_0x8, (uintptr_t)t7, edx, 0u, out_edx);
 }
 
 #undef TargetMenu_SetText
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndTrackMenu_free_buffers(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a2) YkWndTrackMenu_free_buffers((struct o_101fea40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define YkWndTrackMenu_free_buffers(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a2) YkWndTrackMenu_free_buffers((struct o_101fea40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

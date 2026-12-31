@@ -169,7 +169,7 @@ E_1026666c:
     *out_ecx = t2;
     *out_edx = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-    t3 = free_allmul_10315c20(eax, 0u, t1, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = free_allmul_10315c20(0u, eax, 0u, t1, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     eax = t3;
@@ -199,7 +199,7 @@ E_10266692:
         *out_eax = t6;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-        t7 = free_allmul_10315c20(ebx, 0u, t6, 0u, (uint32_t *)(uintptr_t)(out_edx));
+        t7 = free_allmul_10315c20(0u, ebx, 0u, t6, (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_edx);
         eax = t7;
         edx = t8;

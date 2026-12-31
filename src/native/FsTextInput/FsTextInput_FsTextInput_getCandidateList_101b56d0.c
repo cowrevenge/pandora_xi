@@ -25,12 +25,12 @@ void FsTextInput_FsTextInput_getCandidateList(uint32_t param_1, uint32_t param_2
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)(0xffffffff); return;
       }
-      *out_eax = (FsTextInput_alloc_candidate_list(0u, XI_CAST(unsigned char *, 0u), param_2, (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (60456)), (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (60456)) * 0x1c3, (*out_eax), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+      *out_eax = (FsTextInput_alloc_candidate_list(0u, XI_CAST(unsigned char *, param_2), (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (60456)), (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (60456)) * 0x1c3, (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (60456)) * 0x1c3, (*out_eax), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_esi, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
       iVar3 = 0;
       if (((int32_t)(0) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (60456))))) {
         iVar2 = param_1 + 0x8c88;
         do {
-          *out_eax = FsTextInput_getCandidateList_step_convertPhrase(XI_CAST(unsigned char *, param_2), iVar2, param_1 + 0x7e30, 0u, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+          *out_eax = FsTextInput_getCandidateList_step_convertPhrase(XI_CAST(unsigned char *, param_2), iVar2, param_1 + 0x7e30, 0u, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (pnx_sp0_src - 0x1cu), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
           iVar3 = iVar3 + 1;
           iVar2 = iVar2 + 0x18;
         } while (((int32_t)(iVar3) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (60456)))));

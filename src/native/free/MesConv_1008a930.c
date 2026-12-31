@@ -9,12 +9,12 @@ void MesConv(uintptr_t param_1, uintptr_t *out_eax)
     iVar1 = 0;
     if (0 < g_10480ae8)
     {
-        piVar2 = (uint32_t)((uint32_t)g_10487e60 + 0x1c);
+        piVar2 = (uint32_t)(g_10487e60 + 0x1c);
         do
         {
             if (((struct o_1008a930_v1 *)piVar2)->f_0 == param_1)
             {
-                *out_eax = (uint32_t)((iVar1 * 0x20) + (uint32_t)g_10487e60);
+                *out_eax = (uint32_t)((iVar1 * 0x20) + g_10487e60);
                 return;
             }
             iVar1 = iVar1 + 1;

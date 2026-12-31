@@ -16,32 +16,32 @@ uint32_t friend_bit_math_routine(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, 
     ebx = in_ebx;
     esi = arg2 + 0xa0u;
 L_100e70e6:;
-    if (((struct o_10065910_v9 *)eax)->f_0 != ((struct o_10065910_v9 *)esi)->f_0)
+    if (((struct o_100024f0_v25 *)eax)->f_0 != ((struct o_100024f0_v25 *)esi)->f_0)
     {
-        edx = (edx & 0xffffff00u) | ((struct o_10065910_v9 *)eax)->f_0;
-        cf = ((struct o_10065910_v9 *)eax)->f_0 < ((struct o_10065910_v9 *)esi)->f_0;
+        edx = (edx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_0;
+        cf = ((struct o_100024f0_v25 *)eax)->f_0 < ((struct o_100024f0_v25 *)esi)->f_0;
         goto L_100e710f;
     }
-    ecx = (ecx & 0xffffff00u) | ((struct o_10065910_v9 *)eax)->f_0;
-    edx = (edx & 0xffffff00u) | ((struct o_10065910_v9 *)eax)->f_0;
-    ebx = (ebx & 0xffffff00u) | ((struct o_10065910_v9 *)esi)->f_0;
+    ecx = (ecx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_0;
+    edx = (edx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_0;
+    ebx = (ebx & 0xffffff00u) | ((struct o_100024f0_v25 *)esi)->f_0;
     if (((uint8_t)ecx) == 0u)
     {
         goto L_100e710a;
     }
-    if (((struct o_10065910_v9 *)eax)->f_1 != ((struct o_10065910_v9 *)esi)->f_1)
+    if (((struct o_100024f0_v25 *)eax)->f_1 != ((struct o_100024f0_v25 *)esi)->f_1)
     {
-        edx = (edx & 0xffffff00u) | ((struct o_10065910_v9 *)eax)->f_1;
-        cf = ((struct o_10065910_v9 *)eax)->f_1 < ((struct o_10065910_v9 *)esi)->f_1;
+        edx = (edx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_1;
+        cf = ((struct o_100024f0_v25 *)eax)->f_1 < ((struct o_100024f0_v25 *)esi)->f_1;
         goto L_100e710f;
     }
-    ecx = (ecx & 0xffffff00u) | ((struct o_10065910_v9 *)eax)->f_1;
-    edx = (edx & 0xffffff00u) | ((struct o_10065910_v9 *)eax)->f_1;
-    ebx = (ebx & 0xffffff00u) | ((struct o_10065910_v9 *)esi)->f_1;
+    ecx = (ecx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_1;
+    edx = (edx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_1;
+    ebx = (ebx & 0xffffff00u) | ((struct o_100024f0_v25 *)esi)->f_1;
     if (((uint8_t)ecx) != 0u)
     {
-        eax = (uintptr_t)((((struct o_10065910_v9 *)eax) + (1)));
-        esi = (uintptr_t)((((struct o_10065910_v9 *)esi) + (1)));
+        eax = (uintptr_t)((((struct o_100024f0_v25 *)eax) + (1)));
+        esi = (uintptr_t)((((struct o_100024f0_v25 *)esi) + (1)));
         goto L_100e70e6;
     }
 L_100e710a:;

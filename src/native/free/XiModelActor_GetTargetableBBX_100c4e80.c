@@ -156,7 +156,7 @@ E_100c4eae:
     KzObject_GetPos(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), XI_CAST(uint32_t *, t15));
     t17 = (*out_edx);
     xi_st32(pnx_sp0 + (-236), (uint32_t)(arg3));
-    (KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), arg3, 0u, edi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), arg3, 0u, edi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     d18 = -(double)xi_ldf32(pnx_sp0 + (-220));
     xi_stf32(pnx_sp0 + (-72), (float)((float)(double)(float)d18));
     xi_stf32(pnx_sp0 + (-216), (float)((float)(double)(float)d18));

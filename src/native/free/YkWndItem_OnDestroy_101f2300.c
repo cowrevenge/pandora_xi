@@ -6,7 +6,7 @@
 #include "YkWndItem_YkWndItem_free_list_101f1100.h"
 #include "YkWndList_SetItem_101f7020.h"
 
-void YkWndItem_OnDestroy(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndItem_OnDestroy(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -43,7 +43,7 @@ E_101f2300:
         ecx = (XI_GLOBAL(uint32_t, 0x1057847cu));
 E_101f230d:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
     }
 E_101f2316:
     t1 = xi_ld32(self + (8));
@@ -56,7 +56,7 @@ E_101f2316:
     xi_st32(self + (52), (uint32_t)(0u));
     xi_st8(self + (73), (uint8_t)(1u));
     *out_esi = (uint32_t)(uintptr_t)(self);
-    t5 = (uint32_t)(uintptr_t)((YkWndList_SetItem((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 1u, t4, 0u, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t5 = (uint32_t)(uintptr_t)(YkWndList_SetItem((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 1u, t4, 0u, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t6 = (*out_edx);
     xi_st32(self + (64), (uint32_t)(0u));
     t7 = (uint32_t)(uintptr_t)((YkWndItem_YkWndItem_free_list((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
@@ -79,5 +79,5 @@ E_101f2316:
     xi_st8(self + (144), (uint8_t)(0u));
     *out_esi = in_esi;
     *out_edx = t18;
-    return;
+    return t17;
 }

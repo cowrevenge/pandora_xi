@@ -6,12 +6,12 @@
 #include "YkZipSubB_OnKeyDown_set_member_helper_10245050.h"
 #include "YmSePlayWindowSelect_10037e90.h"
 
-void YkZip_fn_10244ec0(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkZip_fn_10244ec0(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -45,11 +45,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t1, 0u, in_edx, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
-    t6 = YmSePlayWindowSelect(XI_CAST(unsigned char *, t4), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = YmSePlayWindowSelect(XI_CAST(unsigned char *, t4), edx, esi, (pnx_sp0_src - 0x8u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (XI_GLOBAL(uint32_t, 0x10669078u));
     xi_st32(XI_PTR(unsigned char *, t7) + (44), (uint32_t)(0x11u));
     *out_edx = t7;
-    return;
+    return t6;
 L_10244efe: ;
     if ((uint32_t)(int16_t)arg2 == 1u) goto L_10244f31;
     if ((uint32_t)(int16_t)arg2 != 2u)
@@ -73,7 +73,7 @@ L_10244f0e: ;
     edx = t11;
 L_10244f2d: ;
     *out_edx = edx;
-    return;
+    return eax;
 L_10244f31: ;
     eax = (uint32_t)(int16_t)arg2 - 1u;
     esi = 0u;

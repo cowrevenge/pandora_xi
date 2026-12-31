@@ -11,7 +11,7 @@ uint32_t KzOSM_fn_10025030(struct KzOSM *self, uint32_t arg4, uint32_t arg1, uin
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -28,7 +28,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = (*out_edx);
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t4 = (CYyModelDt_PrepareRenderState(t2, XI_CAST(unsigned char *, arg1), arg2, arg3, arg4, (uint32_t)(uintptr_t)(self), 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), arg1, arg3, (uint32_t)(uintptr_t)(self), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t4 = (CYyModelDt_PrepareRenderState(0u, XI_CAST(unsigned char *, t2), arg2, arg3, arg4, (uint32_t)(uintptr_t)(self), 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x18u), arg1, arg3, (uint32_t)(uintptr_t)(self), pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;

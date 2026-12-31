@@ -15,7 +15,7 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 uint32_t SendPendingXzyTag(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t edx = in_edx;
@@ -34,7 +34,7 @@ uint32_t SendPendingXzyTag(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t
     uint32_t t8;
     uint32_t t9;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x5cu, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x5cu, out_eax, out_ecx, out_edx, 0x5cu, 0x5cu, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x5cu, out_eax, out_ecx, out_edx, 0x5cu, 0u, 0u);
     t2 = (*out_edx);
     if (t1 == 0)
     {
@@ -64,7 +64,7 @@ uint32_t SendPendingXzyTag(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t
     t11 = (uint32_t)(*out_edx);
     ((struct o_100a05e0_v10 *)esi)->f_14 = t9;
     *out_eax = arg4;
-    t12 = enDirCliToNet((void *)(*out_ecx), arg4, edx, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
+    t12 = enDirCliToNet((void *)(*out_ecx), arg4, edx, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
     ((struct o_100a05e0_v10 *)esi)->f_1f = (uint8_t)((uint8_t)t12);
     ((struct o_100a05e0_v10 *)esi)->f_4 = arg1;
     ((struct o_100a05e0_v10 *)esi)->f_8 = arg3;

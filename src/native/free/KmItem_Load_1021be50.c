@@ -9,6 +9,8 @@
 
 uint32_t KmItem_Load(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -85,11 +87,11 @@ E_1021be75:
     *out_eax = arg1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x119cu);
-    t1 = (TextInputFiles_DatEntryCtor(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4504))), 0x10780208u, arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-4216)), 0x1078u, 0u, 0u, 1u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = TextInputFiles_DatEntryCtor(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4504))), 0x1078u, 0u, 0u, 1u, 0x10780208u, arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-4216)), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-4512), (uint32_t)(0u));
     *out_edx = t2;
-    t3 = FsUserData_load(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4504))), 0u, in_af, in_cf, in_df, ebp, ebx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, ebp, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = FsUserData_load(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4504))), 0u, in_af, in_cf, in_df, ebp, ebx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, ebp, edi, esi, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if ((uint8_t)t3 == 0u)
@@ -147,7 +149,7 @@ E_1021bf15:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x11a8u;
-        t10 = (FaqHelp_Reset(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t10 = (FaqHelp_Reset(XI_CAST(uint32_t *, ecx), ecx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edx), 0u);
         t11 = (*out_edx);
         eax = t10;
         edx = t11;
@@ -164,7 +166,7 @@ E_1021bf08:
         *out_eax = t7;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x11a8u;
-        t8 = FaqHelp_LoadFromId(XI_CAST(unsigned char *, ecx), t7, eax, edi, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+        t8 = FaqHelp_LoadFromId(XI_CAST(unsigned char *, ecx), t7, eax, edi, edx, esi, (pnx_sp0_src - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_edx);
         eax = t8;
         edx = t9;

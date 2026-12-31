@@ -20,7 +20,7 @@ L_10233f98:;
         arg_0x4 = 0u;
         eax = eax & 0xffffff00u;
     }
-    if (self->a_68[(uint8_t)arg_0x4].f_0 != 0)
+    if (self->a_68[(uint8_t)arg_0x4] != 0)
     {
         goto L_10233fc0;
     }

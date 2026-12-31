@@ -21,15 +21,15 @@ void SqgxTexture_FreeSlot_wrapper(struct o_10298bf0_0 *param_1, uintptr_t *out_e
     uintptr_t pnx_callee_ecx = 0u;
     if (param_1->f_1c != 0)
     {
-        *out_eax = ((XI_AT(-8) sqrdTextureFind_in_file_sqimImage(((struct o_n7619 **)(*out_eax)), out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+        *out_eax = ((XI_AT(-12) sqrdTextureFind_in_file_sqimImage(((struct o_102984d0_v13 **)(*out_eax)), out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
     }
     if (((int32_t)(-1)) < ((int32_t)param_1->f_14))
     {
-        *out_eax = (SqgxTexture_FreeSlot(-8, (uintptr_t)((void *)(*out_ecx)), param_1->f_14, out_eax, &pnx_callee_ecx), (*out_eax));
+        *out_eax = (SqgxTexture_FreeSlot(-12, (uintptr_t)((void *)(*out_ecx)), param_1->f_14, out_eax, &pnx_callee_ecx), (*out_eax));
     }
     if (((int32_t)(-1)) < ((int32_t)param_1->f_18))
     {
-        *out_eax = (SqgxTexture_FreeSlot(-8, (uintptr_t)((void *)(*out_ecx)), param_1->f_18, out_eax, &pnx_callee_ecx), (*out_eax));
+        *out_eax = (SqgxTexture_FreeSlot(-12, (uintptr_t)((void *)(*out_ecx)), param_1->f_18, out_eax, &pnx_callee_ecx), (*out_eax));
     }
     return;
 }

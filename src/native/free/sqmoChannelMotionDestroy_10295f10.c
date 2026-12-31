@@ -20,7 +20,7 @@ void sqmoChannelMotionDestroy(uintptr_t *param_1, uintptr_t *out_eax, uintptr_t 
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = (sqmoChannelMotionDestroy_noop_helper(), 0u);
-    *out_eax = ((uint32_t)sqMemFree(-16, *param_1, (uintptr_t)(&g_103bbab4), 0x4e, 0u, out_eax, &pnx_callee_ecx, out_edx));
+    *out_eax = ((uint32_t)sqMemFree(-24, *param_1, (uintptr_t)(&g_103bbab4), 0x4e, 0u, out_eax, &pnx_callee_ecx, out_edx));
     *param_1 = 0;
     return;
 }

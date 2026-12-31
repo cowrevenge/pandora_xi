@@ -26,16 +26,16 @@ uint32_t R3MA_MIME_ParseHeaders(void *self, uint32_t in_edx, uintptr_t *out_eax,
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_102795c0_v21 **)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_102795c0_v21 **)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct x_menu_conf1 **)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct x_menu_conf1 **)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_1c;
     uintptr_t l_18;
     uintptr_t l_14;
     uintptr_t l_10;
     uintptr_t l_c;
-    struct o_102795c0_v21 *l_8;
-    struct o_102795c0_v21 *l_4;
+    struct x_menu_conf1 *l_8;
+    struct x_menu_conf1 *l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -48,7 +48,7 @@ uint32_t R3MA_MIME_ParseHeaders(void *self, uint32_t in_edx, uintptr_t *out_eax,
     uintptr_t t14;
     uintptr_t t15;
     uintptr_t t16;
-    struct o_102795c0_v21 *t17;
+    struct x_menu_conf1 *t17;
     uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
@@ -58,8 +58,8 @@ uint32_t R3MA_MIME_ParseHeaders(void *self, uint32_t in_edx, uintptr_t *out_eax,
     uintptr_t t23;
     uintptr_t t24;
     uintptr_t t25;
-    struct o_102795c0_v21 *t26;
-    struct o_102795c0_v21 *t27;
+    struct x_menu_conf1 *t26;
+    struct x_menu_conf1 *t27;
     uint32_t t28;
     uintptr_t t29;
     uintptr_t t3;
@@ -71,7 +71,7 @@ uint32_t R3MA_MIME_ParseHeaders(void *self, uint32_t in_edx, uintptr_t *out_eax,
     uintptr_t t9;
     l_c = (uintptr_t)(&l_8);
     *out_eax = (uintptr_t)(&l_8);
-    t1 = (XI_AT(24) sqParserIsDelimiter((uintptr_t *)(&l_8), (*out_eax), out_eax, out_ecx));
+    t1 = (XI_AT(-16) sqParserIsDelimiter((uintptr_t *)(&l_8), (*out_eax), out_eax, out_ecx));
     t2 = (uintptr_t)((void *)(*out_ecx));
     t3 = (*out_edx);
     if (((uint8_t)t1) != 0u)
@@ -89,20 +89,20 @@ uint32_t R3MA_MIME_ParseHeaders(void *self, uint32_t in_edx, uintptr_t *out_eax,
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = (uint32_t)edx;
-    t4 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    t4 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     l_18 = (uintptr_t)(&g_103bc96c);
     l_1c = (uintptr_t)(&g_103bc94c);
     *out_edx = t6;
-    t7 = sq_debug_printf(-24, (uintptr_t)(&g_103bc94c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc94c));
+    t7 = sq_debug_printf(-32, (uintptr_t)(&g_103bc94c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc94c));
     t8 = (*out_edx);
     *out_edx = t8;
     return (uint32_t)t7 & 0xffffff00u;
 L_1029cf50:;
     l_c = (uintptr_t)(&l_4);
     *out_eax = eax;
-    t9 = (XI_AT(-28) sqParserIsDelimiter((uintptr_t *)(&l_4), (*out_eax), out_eax, out_ecx));
+    t9 = (XI_AT(-16) sqParserIsDelimiter((uintptr_t *)(&l_4), (*out_eax), out_eax, out_ecx));
     t10 = ((void *)(*out_ecx));
     t11 = (uint32_t)(*out_edx);
     if (((uint8_t)t9) != 0u)
@@ -120,13 +120,13 @@ L_1029cf50:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = (uint32_t)edx;
-    t12 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    t12 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     l_18 = (uintptr_t)(&g_1038f618);
     l_1c = (uintptr_t)(&g_103bc94c);
     *out_edx = t14;
-    t15 = sq_debug_printf(-24, (uintptr_t)(&g_103bc94c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc94c));
+    t15 = sq_debug_printf(-32, (uintptr_t)(&g_103bc94c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc94c));
     t16 = (*out_edx);
     *out_edx = t16;
     return (uint32_t)t15 & 0xffffff00u;
@@ -135,7 +135,7 @@ L_1029cf8d:;
     l_c = (uintptr_t)t17;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
-    t18 = (XI_AT(-28) R3MA_in_file_sqmdScript_a(((void *)(*out_ecx)), (struct o_10279910_3 *)t17, (*out_eax), (uintptr_t)t17, out_eax, out_ecx, out_edx));
+    t18 = (XI_AT(-16) R3MA_in_file_sqmdScript_a(((void *)(*out_ecx)), t17, (*out_eax), (uintptr_t)t17, out_eax, out_ecx, out_edx));
     t19 = (*out_ecx);
     t20 = (*out_edx);
     if (t18 == 0)
@@ -151,7 +151,7 @@ L_1029cf8d:;
     l_14 = (uintptr_t)(&g_103b379c);
     *out_ecx = ecx;
     *out_edx = edx;
-    sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     t23 = (uintptr_t)l_8;
@@ -159,7 +159,7 @@ L_1029cf8d:;
     l_1c = (uintptr_t)(&g_103bc930);
     *out_eax = t23;
     *out_edx = t22;
-    t24 = sq_debug_printf(-24, (uintptr_t)(&g_103bc930), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc930));
+    t24 = sq_debug_printf(-32, (uintptr_t)(&g_103bc930), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc930));
     t25 = (*out_edx);
     *out_edx = t25;
     return (uint32_t)t24 & 0xffffff00u;
@@ -170,7 +170,7 @@ L_1029cfca:;
     l_10 = (uintptr_t)t27;
     *out_eax = eax;
     *out_edx = (uintptr_t)t27;
-    t28 = (XI_AT(-32) R3MA_in_file_sqmdScript((void *)t26, (struct o_10279910_3 *)t27, (uintptr_t)t26, eax, 0u, 0u, 0u, (uint32_t)edx, 0u, out_eax, out_ecx, out_edx));
+    t28 = (XI_AT(-20) R3MA_in_file_sqmdScript((void *)t26, t27, (uintptr_t)t26, eax, 0u, 0u, 0u, (uint32_t)edx, 0u, out_eax, out_ecx, out_edx));
     t29 = (*out_edx);
     *out_edx = t29;
     return t28;

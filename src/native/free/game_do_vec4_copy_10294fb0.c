@@ -150,7 +150,7 @@ L_1029504a: ;
     }
     t20 = arg_0x10;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (SceneCamera_do__CIacos(0u, arg1, esi, edi, t20, in_edi, in_esi, cow_f2bits(loc_4_f), (pnx_esp - 0x20u), esi, edi, t20, pnx_st, pnx_top, 0u, &pnx_callee_edi, &pnx_callee_esi), 0u);
+    (SceneCamera_do__CIacos(0u, arg1, esi, edi, t20, in_edi, in_esi, cow_f2bits(loc_4_f), (pnx_sp0_src - 0x20u), esi, edi, t20, pnx_st, pnx_top, 0u, &pnx_callee_edi, &pnx_callee_esi), 0u);
     return;
 L_102950c5: ;
     t21 = arg_0x8;
@@ -203,6 +203,6 @@ L_102950c5: ;
     }
     t32 = arg_0x10;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (SceneCamera_do__CIacos(0u, arg1, edi, esi, t32, in_edi, in_esi, cow_f2bits(loc_4_f), (pnx_esp - 0x20u), edi, esi, t32, pnx_st, pnx_top, 0u, &pnx_callee_edi, &pnx_callee_esi), 0u);
+    (SceneCamera_do__CIacos(0u, arg1, edi, esi, t32, in_edi, in_esi, cow_f2bits(loc_4_f), (pnx_sp0_src - 0x20u), edi, esi, t32, pnx_st, pnx_top, 0u, &pnx_callee_edi, &pnx_callee_esi), 0u);
     return;
 }

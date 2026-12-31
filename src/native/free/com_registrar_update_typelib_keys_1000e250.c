@@ -676,7 +676,7 @@ E_1000e25d:
     t2 = arg_0x4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t3 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
+    t3 = (uint32_t)(uintptr_t)((DebugHandler1((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
@@ -2494,7 +2494,7 @@ E_1000ea60:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t256 = (com_registrar_update_typelib_keys_inner_step_d(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), edi, ebx, 0u, 0u, 0xf003fu, 0u, 0u, (pnx_esp - 0x20u), 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t256 = (com_registrar_update_typelib_keys_inner_step_d(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0u, 0xf003fu, edi, ebx, 0u, 0u, 0u, (pnx_esp - 0x20u), 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t257 = (*out_edx);
     eax = t256;
     edx = t257;
@@ -2863,7 +2863,7 @@ L_1000ec37: ;
 E_1000ec37:
     pnx_esp = pnx_sp0_src - 0x2340u;
 
-    call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
+    call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0u, 0u, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
 E_1000ec3f:
     *out_ebx = xi_ld32(pnx_sp0 + (-8756));
     *out_esi = xi_ld32(pnx_sp0 + (-8760));
@@ -2895,7 +2895,7 @@ L_1000ec67: ;
 E_1000ec67:
     pnx_esp = pnx_sp0_src - 0x2340u;
 
-    call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
+    call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0u, 0u, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
 E_1000ec6f:
     *out_ebx = xi_ld32(pnx_sp0 + (-8756));
     *out_esi = xi_ld32(pnx_sp0 + (-8760));

@@ -3,7 +3,7 @@
 #include "YkWndClinkList_fn_101e5240_101e5240.h"
 #include "get_font_by_index_101c8c30.h"
 
-void YkWndClinkList_fn_101e5240(struct YkWndClinkList *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndClinkList_fn_101e5240(struct YkWndClinkList *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -38,5 +38,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     self->field_0x34 = (uint8_t)(0u);
 ;
     *out_edx = t7;
-    return;
+    return 0u;
 }

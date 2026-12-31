@@ -42,7 +42,7 @@ L_101c6c5f:;
         goto L_101c6c5f;
     }
 L_101c6c6e:;
-    ((uint32_t)album_photo_delete_files(-8, (uintptr_t)self, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    ((uint32_t)album_photo_delete_files(-12, (uintptr_t)self, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     return (uintptr_t)(&self->p_320);
 L_101c6c7f:;
     return (uintptr_t)(&self->a_8[(int32_t)eax]);

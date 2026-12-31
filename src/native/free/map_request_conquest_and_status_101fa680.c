@@ -5,7 +5,7 @@
 #include "ReqConquest_10098100.h"
 #include "send_0x112_battlefield_req_10098080.h"
 
-void map_request_conquest_and_status(uintptr_t arg3)
+void map_request_conquest_and_status(uint32_t arg3)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -14,7 +14,7 @@ void map_request_conquest_and_status(uintptr_t arg3)
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    if (arg3 == 0)
+    if (arg3 == 0u)
     {
         goto L_101fa6c3;
     }
@@ -26,7 +26,7 @@ void map_request_conquest_and_status(uintptr_t arg3)
     {
         goto L_101fa6e5;
     }
-    t1 = ((XI_AT(-8) ReqConquest((uintptr_t)c_101fa7c0, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)pnx_callee_eax);
+    t1 = ((XI_AT(-12) ReqConquest((uintptr_t)c_101fa7c0, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)pnx_callee_eax);
     if (((uint8_t)t1) == 0u)
     {
         goto L_101fa6e5;
@@ -53,4 +53,4 @@ L_101fa6e5:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define map_request_conquest_and_status(a0, a1) (XI_SP(a1) map_request_conquest_and_status((uintptr_t)(uintptr_t)(a0)))
+#define map_request_conquest_and_status(a0, a1) (XI_SP(a1) map_request_conquest_and_status((a0)))

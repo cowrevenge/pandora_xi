@@ -10,7 +10,7 @@
 #include "YkWndList_GetCurPos_101f7100.h"
 #include "YkWndList_SetCurPos_101f7080.h"
 
-void KaMenuMagicSortSubA_update_cursor_help(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KaMenuMagicSortSubA_update_cursor_help(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -213,7 +213,7 @@ L_101e02d3: ;
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 L_101e01eb: ;
     ecx = 0u;
     goto L_101e01ed;
@@ -221,7 +221,7 @@ L_101e01fc: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(eax));
     pnx_esp = pnx_sp0_src - 0x18u;
-    t2 = (YkWndList_SetCurPos(XI_CAST(unsigned char *, arg1), eax, 0u, 0u, eax, ebp, in_ebx, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t2 = YkWndList_SetCurPos(XI_CAST(unsigned char *, arg1), eax, 0u, 0u, eax, ebp, in_ebx, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(self + (24), (uint32_t)(0u));
     eax = t2;
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));

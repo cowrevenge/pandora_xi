@@ -9,7 +9,7 @@
 #else
 extern void CTkMsgWinData_CTkMsgWinData_Init(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #endif
-void CTkDrawMessageWindow_OnRecvRequest(struct o_10162540_0 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t CTkDrawMessageWindow_OnRecvRequest(struct o_10162540_0 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t eax;
@@ -31,7 +31,7 @@ void CTkDrawMessageWindow_OnRecvRequest(struct o_10162540_0 *self, uint32_t arg1
         edx = t2;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef CTkMsgWinData_CTkMsgWinData_Init

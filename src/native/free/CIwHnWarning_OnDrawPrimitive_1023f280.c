@@ -5,11 +5,11 @@
 #include "fn_1023f450_1023f450.h"
 #include "fn_10312031_10312031.h"
 
-void CIwHnWarning_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CIwHnWarning_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x858u;
@@ -238,7 +238,7 @@ E_1023f3f4:
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-2056));
     t40 = xi_ld32(self + (8));
     pnx_esp = pnx_sp0_src - 0x814u;
-    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t40), (uint32_t)(pnx_sp0_src + (uint32_t)(-2056)), esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-2056)), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t40), (uint32_t)(pnx_sp0_src + (uint32_t)(-2056)), esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-2056)), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t41 = (*out_ecx);
     t42 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x10388480u)) == 0u)
@@ -290,5 +290,5 @@ E_1023f43f:
     *out_edi = edi;
     *out_ebp = xi_ld32(pnx_sp0 + (-2064));
     *out_edx = edx;
-    return;
+    return eax;
 }

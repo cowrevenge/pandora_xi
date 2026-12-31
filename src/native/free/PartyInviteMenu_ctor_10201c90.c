@@ -5,11 +5,11 @@
 
 void PartyInviteMenu_ctor(struct o_10201c90_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (NetCellFont_ClearWords(((struct o_10024900_v209 *)(*out_ecx))), 0u);
+    (NetCellFont_ClearWords(((struct o_10023290_v51 *)(*out_ecx))), 0u);
     param_1->f_e = (uint16_t)0xffff;
-    param_1->a_0[2].f_0 = 0;
+    param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1;
-    param_1->a_0[0].f_0 = (uintptr_t)c_1033b0c8;
+    param_1->f_0 = (uintptr_t)c_1033b0c8;
     *out_eax = (uintptr_t)param_1;
     return;
 }

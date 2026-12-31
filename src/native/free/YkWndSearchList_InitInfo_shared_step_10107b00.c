@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndSearchList_InitInfo_shared_step_10107b00.h"
 
-uint32_t YkWndSearchList_InitInfo_shared_step(struct o_10107b00_0 *arg1, uintptr_t arg2)
+uintptr_t YkWndSearchList_InitInfo_shared_step(struct o_10107b00_0 *arg1, uintptr_t arg2)
 {
     uintptr_t eax;
     uint32_t edx;
@@ -22,8 +22,8 @@ uint32_t YkWndSearchList_InitInfo_shared_step(struct o_10107b00_0 *arg1, uintptr
     return 1u;
 L_10107b30:;
     return 0u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndSearchList_InitInfo_shared_step(a0, a1) YkWndSearchList_InitInfo_shared_step((struct o_10107b00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define YkWndSearchList_InitInfo_shared_step(a0, a1) ((uint32_t)(uintptr_t)YkWndSearchList_InitInfo_shared_step((struct o_10107b00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

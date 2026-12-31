@@ -15,11 +15,11 @@ void sqimTM2LoadFile_do_ReturnZero(uint32_t param_1, uint32_t param_2, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = game_do_fread(in_esi, 1u, 16u, (*out_eax), param_2, 0u, in_esi, (pnx_esp - 0x14u), &pnx_callee_ecx, out_edx);
+    iVar1 = game_do_fread((*out_eax), in_esi, 1u, 16u, param_2, 0u, in_esi, (pnx_sp0_src - 0x18u), &pnx_callee_ecx, out_edx);
       if (iVar1 == 0x10) {
         iVar1 = (SqScriptRead_ReturnZero(out_eax), (*out_eax));
         if (iVar1 != 0) {
-          *out_eax = (sqIOSwapBytes(XI_CAST(unsigned char *, (in_esi + 6u)), param_1 + 6, 2, 1, (pnx_esp - 0x10u), param_1 + 6, 1, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+          *out_eax = sqIOSwapBytes(XI_CAST(unsigned char *, (in_esi + 6u)), 2, param_2, (uint32_t)((*out_edx)), (pnx_sp0_src - 0x14u), param_1 + 6, 1, out_eax, &pnx_callee_ecx, out_edx);
         }
         if ((((xi_ld8(XI_PTR(unsigned char *, param_1) + (0)) == 'T') && (xi_ld8(XI_PTR(unsigned char *, param_1) + (1)) == 'I')) && (xi_ld8(XI_PTR(unsigned char *, param_1) + (2)) == 'M')) && (xi_ld8(XI_PTR(unsigned char *, param_1) + (3)) == '2'))
         {

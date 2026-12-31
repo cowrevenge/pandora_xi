@@ -7,7 +7,7 @@
 #include "ResourceIter_FindNext_100745c0.h"
 #include "XiSkeletonActor_fn_100742b0_100742b0.h"
 
-void CXiActor_SpawnResourceGenerators(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CXiActor_SpawnResourceGenerators(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
@@ -17,7 +17,7 @@ void CXiActor_SpawnResourceGenerators(uint32_t pnx_entry, unsigned char *self, u
     uint32_t pnx_callee_esi = 0u;
     uint32_t pnx_callee_of = 0u;
     uint32_t pnx_callee_pf = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     uint32_t pnx_callee_sf = 0u;
     uint32_t pnx_callee_zf = 0u;
@@ -171,7 +171,7 @@ E_100850dc:
     case 0x1008510eu: goto L_1008510e;
     default: XI_TRAP(0x100850e4u, "switch");
     }
-    return;
+    return 0;
 L_100850eb: ;
 E_100850eb:
     if (xi_ld32(XI_PTR(unsigned char *, eax) + (216)) >> 0xcu & 1u)
@@ -185,7 +185,7 @@ E_100850f9:
         xi_st32(pnx_sp0 + (-584), (uint32_t)(0u));
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x244u);
-    t10 = (uint32_t)(uintptr_t)(Generator_StopGenerators(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, 0u, in_ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf));
+    t10 = (uint32_t)(uintptr_t)(Generator_StopGenerators(XI_CAST(unsigned char *, eax), 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, in_ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf));
         t11 = (*out_edx);
         eax = t10;
         edx = t11;
@@ -270,7 +270,7 @@ E_1008516f:
     case 0x10085199u: goto L_10085199;
     default: XI_TRAP(0x10085177u, "switch");
     }
-    return;
+    return 0;
 L_1008517e: ;
 E_1008517e:
     if (!(xi_ld32(XI_PTR(unsigned char *, eax) + (216)) >> 0xcu & 1u)) goto L_10085199;
@@ -339,7 +339,7 @@ E_100851ce:
     *out_edi = loc_244;
     *out_ebp = loc_23c;
     *out_edx = edx;
-    return;
+    return eax;
 L_100851aa: ;
 E_100851aa:
     xi_st32(pnx_sp0 + (-584), (uint32_t)(0x10358288u));

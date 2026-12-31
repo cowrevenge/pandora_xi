@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "D3DX_png_do_bgr_102f0035.h"
 
-void D3DX_png_do_bgr(uintptr_t arg1, struct o_102c3440_1 *arg2, uint32_t in_edx, uintptr_t *out_edx)
+void D3DX_png_do_bgr(uintptr_t arg1, struct o_102c3440_1 *arg2, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -20,24 +20,24 @@ void D3DX_png_do_bgr(uintptr_t arg1, struct o_102c3440_1 *arg2, uint32_t in_edx,
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if ((((struct o_102c26c3_2 *)arg1)->f_8 & 2u) == 0u)
+    if ((((struct o_102f0035_0 *)arg1)->f_8 & 2u) == 0u)
     {
-        edx = (in_edx & 0xffffff00u) | ((struct o_102c26c3_2 *)arg1)->f_8;
+        edx = ((uint32_t)in_edx & 0xffffff00u) | ((struct o_102f0035_0 *)arg1)->f_8;
     }
     else
     {
-        edx = (in_edx & 0xffffff00u) | ((struct o_102c26c3_2 *)arg1)->f_8;
-        if (((struct o_102c26c3_2 *)arg1)->f_9 != 8u)
+        edx = ((uint32_t)in_edx & 0xffffff00u) | ((struct o_102f0035_0 *)arg1)->f_8;
+        if (((struct o_102f0035_0 *)arg1)->f_9 != 8u)
         {
-            eax = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_102c26c3_2 *)arg1)->f_9;
-            ecx = ((struct o_102c26c3_2 *)arg1)->f_0;
+            eax = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_102f0035_0 *)arg1)->f_9;
+            ecx = ((struct o_102f0035_0 *)arg1)->f_0;
             if (((uint8_t)((uint32_t)eax)) == 0x10u)
             {
                 if (((uint8_t)edx) != 2u)
                 {
                     if (((uint8_t)edx) == 6u)
                     {
-                        if (ecx != 0u)
+                        if (ecx != 0)
                         {
                             eax = (uintptr_t)(&arg2->p_1);
                             esi = ecx;
@@ -53,9 +53,9 @@ void D3DX_png_do_bgr(uintptr_t arg1, struct o_102c3440_1 *arg2, uint32_t in_edx,
                             if (esi != 1u)
                             {
                                 eax = (uintptr_t)(((uint8_t *)eax) + (8));
-                                ecx = ((ecx | t9) & 0xffffff00u) | t12;
+                                ecx = (((uint32_t)ecx | t9) & 0xffffff00u) | t12;
                                 edx = ((edx | t10) & 0xffffff00u) | t11;
-                                esi = esi - 1u;
+                                esi = (uint32_t)esi - 1u;
                                 goto L_102f00d5;
                             }
                             edx = ((edx | t10) & 0xffffff00u) | t11;
@@ -64,7 +64,7 @@ void D3DX_png_do_bgr(uintptr_t arg1, struct o_102c3440_1 *arg2, uint32_t in_edx,
                 }
                 else
                 {
-                    if (ecx != 0u)
+                    if (ecx != 0)
                     {
                         eax = (uintptr_t)(&arg2->p_1);
                         esi = ecx;
@@ -80,9 +80,9 @@ void D3DX_png_do_bgr(uintptr_t arg1, struct o_102c3440_1 *arg2, uint32_t in_edx,
                         if (esi != 1u)
                         {
                             eax = (uintptr_t)(((uint8_t *)eax) + (6));
-                            ecx = ((ecx | t5) & 0xffffff00u) | t8;
+                            ecx = (((uint32_t)ecx | t5) & 0xffffff00u) | t8;
                             edx = ((edx | t6) & 0xffffff00u) | t7;
-                            esi = esi - 1u;
+                            esi = (uint32_t)esi - 1u;
                             goto L_102f00a8;
                         }
                         edx = ((edx | t6) & 0xffffff00u) | t7;
@@ -92,12 +92,12 @@ void D3DX_png_do_bgr(uintptr_t arg1, struct o_102c3440_1 *arg2, uint32_t in_edx,
         }
         else
         {
-            ecx = ((struct o_102c26c3_2 *)arg1)->f_0;
+            ecx = ((struct o_102f0035_0 *)arg1)->f_0;
             if (((uint8_t)edx) != 2u)
             {
                 if (((uint8_t)edx) == 6u)
                 {
-                    if (ecx != 0u)
+                    if (ecx != 0)
                     {
                         eax = (uintptr_t)arg2;
                         esi = ecx;
@@ -109,9 +109,9 @@ void D3DX_png_do_bgr(uintptr_t arg1, struct o_102c3440_1 *arg2, uint32_t in_edx,
                         if (esi != 1u)
                         {
                             eax = (uintptr_t)((((struct o_102c3440_v64 *)eax) + (1)));
-                            ecx = (ecx & 0xffffff00u) | t3;
+                            ecx = ((uint32_t)ecx & 0xffffff00u) | t3;
                             edx = (edx & 0xffffff00u) | t4;
-                            esi = esi - 1u;
+                            esi = (uint32_t)esi - 1u;
                             goto L_102f0083;
                         }
                         edx = (edx & 0xffffff00u) | t4;
@@ -120,7 +120,7 @@ void D3DX_png_do_bgr(uintptr_t arg1, struct o_102c3440_1 *arg2, uint32_t in_edx,
             }
             else
             {
-                if (ecx != 0u)
+                if (ecx != 0)
                 {
                     eax = (uintptr_t)arg2;
                     esi = ecx;
@@ -132,9 +132,9 @@ void D3DX_png_do_bgr(uintptr_t arg1, struct o_102c3440_1 *arg2, uint32_t in_edx,
                     if (esi != 1u)
                     {
                         eax = (uintptr_t)((((struct o_102c3440_v78 *)eax) + (1)));
-                        ecx = (ecx & 0xffffff00u) | t1;
+                        ecx = ((uint32_t)ecx & 0xffffff00u) | t1;
                         edx = (edx & 0xffffff00u) | t2;
-                        esi = esi - 1u;
+                        esi = (uint32_t)esi - 1u;
                         goto L_102f0063;
                     }
                     edx = (edx & 0xffffff00u) | t2;
@@ -147,4 +147,4 @@ void D3DX_png_do_bgr(uintptr_t arg1, struct o_102c3440_1 *arg2, uint32_t in_edx,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_do_bgr(a0, a1, a2, a3) D3DX_png_do_bgr((uintptr_t)(uintptr_t)(a0), (struct o_102c3440_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define D3DX_png_do_bgr(a0, a1, a2, a3) D3DX_png_do_bgr((uintptr_t)(uintptr_t)(a0), (struct o_102c3440_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

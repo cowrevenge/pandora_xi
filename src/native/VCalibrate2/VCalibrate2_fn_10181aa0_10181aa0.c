@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "VCalibrate2_fn_10181aa0_10181aa0.h"
 
-void VCalibrate2_fn_10181aa0(struct VCalibrate2 *self, uint32_t arg1)
+uint32_t VCalibrate2_fn_10181aa0(struct VCalibrate2 *self, uint32_t arg1)
 {
 uint32_t ecx;
     uint32_t t1;
@@ -75,5 +75,5 @@ uint32_t ecx;
             xi_st32(XI_PTR(unsigned char *, arg1) + (48), (uint32_t)(ecx + 8u));
         }
     }
-    return;
+    return arg1;
 }

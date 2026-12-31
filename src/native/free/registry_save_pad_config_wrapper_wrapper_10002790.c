@@ -13,10 +13,10 @@ void registry_save_pad_config_wrapper_wrapper(struct o_10002790_0 *param_1, stru
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uintptr_t)((struct o_10002790_4 *)(*out_ecx));
     *out_eax = (registry_save_pad_config_wrapper_wrapper_inner_step((struct o_100026e0_0 *)((struct o_10002790_4 *)(*out_ecx))), 0u);
-    *out_eax = ((XI_AT(-4) registry_save_pad_config_wrapper_wrapper_step_registry_create_ffxi_key_wrapper((uintptr_t)(&in_esi->f_80), 0, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
-    *out_eax = ((XI_AT(-4) registry_create_ffxi_key_wrapper_wrapper((uintptr_t)(&in_esi->f_9c), 0, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+    *out_eax = ((XI_AT(-8) registry_save_pad_config_wrapper_wrapper_step_registry_create_ffxi_key_wrapper((uintptr_t)(&in_esi->f_80), 0, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+    *out_eax = ((XI_AT(-8) registry_create_ffxi_key_wrapper_wrapper((uintptr_t)(&in_esi->f_9c), 0, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     param_1->f_0 = (uintptr_t)c_103295fc;
-    *out_eax = ((XI_AT(-4) registry_save_pad_config_wrapper((struct o_10002820_0 *)in_esi, (*out_eax), out_edx)), 0u);
+    *out_eax = ((XI_AT(-8) registry_save_pad_config_wrapper((struct o_10002820_0 *)in_esi, (*out_eax), out_edx)), 0u);
     *out_eax = (uintptr_t)param_1;
     return;
 }

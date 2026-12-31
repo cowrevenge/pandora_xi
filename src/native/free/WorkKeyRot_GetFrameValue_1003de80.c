@@ -2,20 +2,9 @@
 #define XI_TYPED
 #include "WorkKeyRot_GetFrameValue_1003de80.h"
 #include "ElemCurve_EvaluateEaseIn_100546f0.h"
+#include "ElemCurve_EvaluateWithFlag34_100544d0.h"
 #include "free_CIfmod_103138fa_103138fa.h"
 
-/* not converted yet: ElemCurve_EvaluateWithFlag34 */
-#ifdef XI_JUDGE32
-#include "ElemCurve_EvaluateWithFlag34_100544d0.h"
-#ifdef XI_STACK
-#define ElemCurve_EvaluateWithFlag34(sp, a0, a1, a2, a3, a5, a6, a7, a8) (ElemCurve_EvaluateWithFlag34)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (a5), (a6), (a7), (uint32_t *)(uintptr_t)(a8))
-#else
-#define ElemCurve_EvaluateWithFlag34(sp, a0, a1, a2, a3, a5, a6, a7, a8) (ElemCurve_EvaluateWithFlag34)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a5), (a6), (a7), (uint32_t *)(uintptr_t)(a8))
-#endif
-#else
-extern void ElemCurve_EvaluateWithFlag34(uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *);
-#define ElemCurve_EvaluateWithFlag34(sp, ...) (ElemCurve_EvaluateWithFlag34)(__VA_ARGS__)
-#endif
 uintptr_t WorkKeyRot_GetFrameValue(uint32_t pnx_entry, struct o_1003de80_1 *self, uintptr_t in_esi, uint32_t in_fswx, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -40,7 +29,7 @@ uintptr_t WorkKeyRot_GetFrameValue(uint32_t pnx_entry, struct o_1003de80_1 *self
     uintptr_t t11;
     uint32_t t15;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t7;
@@ -142,11 +131,11 @@ E_1003de87:;
     {
         eax = (uintptr_t)(*((struct o_1003de80_v35 **)eax));
     E_1003dea9:;
-        t7 = self->f_8;
+        t7 = *(uint32_t *)&self->f_8;
         t8 = arg_0x4;
         *out_eax = (uintptr_t)((struct o_1003de80_v35 *)eax);
         *out_edx = t8;
-        t9 = (ElemCurve_EvaluateWithFlag34(-16, (uintptr_t)((struct o_1003de80_v35 *)eax), t8, t7, 0u, pnx_st, pnx_top, 0u, out_edx), 0u);
+        t9 = (ElemCurve_EvaluateWithFlag34((struct o_100544d0_0 *)((struct o_1003de80_v35 *)eax), t8, t7, 0u, pnx_st, pnx_top, 0u, out_edx), 0u);
         t10 = (uintptr_t)((struct o_1003de80_1 *)(*out_ecx));
         t11 = (*out_edx);
         d12 = xi_fpop(pnx_st, pnx_top);
@@ -160,11 +149,11 @@ E_1003de87:;
     {
         eax = (uintptr_t)(*((struct o_1003de80_v35 **)eax));
     E_1003de91:;
-        t1 = self->f_8;
+        t1 = *(uint32_t *)&self->f_8;
         t2 = arg_0x4;
         *out_eax = (uintptr_t)((struct o_1003de80_v35 *)eax);
         *out_edx = t1;
-        t3 = ElemCurve_EvaluateEaseIn(0u, (struct o_100546f0_1 *)((struct o_1003de80_v35 *)eax), t2, t1, (struct o_100546f0_1 *)((struct o_1003de80_v35 *)eax), (struct o_10054500_10 *)in_esi, in_fswx, t2, pnx_st, pnx_top, 0u, out_edx, &pnx_callee_esi);
+        t3 = ElemCurve_EvaluateEaseIn(0u, (struct o_100546f0_1 *)((struct o_1003de80_v35 *)eax), t1, (uintptr_t)((struct o_1003de80_v35 *)eax), (struct o_100546f0_1 *)((struct o_1003de80_v35 *)eax), (struct o_10003710_t3 *)in_esi, in_fswx, t2, pnx_st, pnx_top, 0u, out_edx, &pnx_callee_esi);
         t4 = (uintptr_t)((struct o_1003de80_1 *)(*out_ecx));
         t5 = (*out_edx);
         d6 = xi_fpop(pnx_st, pnx_top);
@@ -218,7 +207,6 @@ E_1003df0a:;
     return eax;
 }
 
-#undef ElemCurve_EvaluateWithFlag34
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

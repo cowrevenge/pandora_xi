@@ -12,7 +12,7 @@
 #else
 extern void menu_roomlist_fn_100f9760(uintptr_t, uintptr_t *);
 #endif
-void YkWndMogOut_fn_101d6220(uintptr_t self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t YkWndMogOut_fn_101d6220(uintptr_t self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -116,14 +116,14 @@ L_101d625b:;
     }
     ((struct o_101d6220_0 *)self)->f_1a = (uint8_t)1u;
     *out_edx = edx;
-    return;
+    return 1u;
 L_101d6259:;
     eax = 0u;
     goto L_101d625b;
 L_101d62a4:;
     ((struct o_101d6220_0 *)self)->f_1a = (uint8_t)0u;
     *out_edx = edx;
-    return;
+    return 0u;
 }
 
 #undef menu_roomlist_fn_100f9760

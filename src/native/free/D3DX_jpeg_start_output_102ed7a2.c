@@ -3,7 +3,7 @@
 #include "D3DX_jpeg_start_output_102ed7a2.h"
 #include "D3DX_output_pass_setup_102ed5d8.h"
 
-void D3DX_jpeg_start_output(struct o_102ed7a2_0 *arg1, uintptr_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t D3DX_jpeg_start_output(struct o_102ed7a2_0 *arg1, uintptr_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -47,7 +47,7 @@ void D3DX_jpeg_start_output(struct o_102ed7a2_0 *arg1, uintptr_t arg2, uint32_t 
     {
         ecx = 1u;
     }
-    if (((struct o_101dcc50_2 *)arg1->f_18c)->f_11 == 0u)
+    if (((struct o_101ce7a0_v321 *)arg1->f_18c)->f_11 == 0u)
     {
         eax = arg1->f_18c;
     }
@@ -63,15 +63,15 @@ void D3DX_jpeg_start_output(struct o_102ed7a2_0 *arg1, uintptr_t arg2, uint32_t 
             ecx = eax;
         }
     }
-    arg1->f_84 = (uintptr_t)((struct o_10018310_3 *)ecx);
+    arg1->f_84 = (uintptr_t)((struct o_1001b0f0_6 *)ecx);
     *out_esi = (uintptr_t)arg1;
     *out_eax = eax;
-    t3 = (XI_AT(-8) D3DX_output_pass_setup(0u, ((struct o_10018310_3 *)ecx), eax, in_ebp, in_ebx, in_edi, edx, in_esi, (struct o_102ed5d8_8 *)in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
+    t3 = (XI_AT(-8) D3DX_output_pass_setup(0u, ((struct o_1001b0f0_6 *)ecx), eax, in_ebp, in_ebx, in_edi, edx, in_esi, (struct o_102ed5d8_8 *)in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
     t4 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t4;
-    return;
+    return t3;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_jpeg_start_output(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) D3DX_jpeg_start_output((struct o_102ed7a2_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define D3DX_jpeg_start_output(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) D3DX_jpeg_start_output((struct o_102ed7a2_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

@@ -22,7 +22,7 @@ void main_step_os_version_service_pack_string(uint32_t in_edi, uint32_t in_zf, u
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     char cVar1;
-    cVar1 = ((uint32_t)os_version_service_pack_string(-24, 0x0u, 0u, 4u, 10u, 5u, 0u, 0u, in_edi, in_zf, in_edi, out_eax, &pnx_callee_ecx, &pnx_callee_edi));
+    cVar1 = ((uint32_t)os_version_service_pack_string(-24, 0x0u, 0u, 0u, 4u, 10u, 5u, 0u, in_edi, in_zf, in_edi, out_eax, &pnx_callee_ecx, &pnx_callee_edi));
     if (cVar1 == '\0')
     {
         *out_eax = (App_SetErrorCode(6u), 0u);

@@ -52,21 +52,21 @@ void png_do_strip_filler(struct o_102c0140_0 *arg1, uintptr_t arg2, uint32_t arg
                 esi = ebx;
             L_102c336d:;
                 t13 = ((struct o_102c32b3_v13 *)eax)->f_2;
-                ((struct o_102c32b3_v14 *)ecx)->f_0 = (uint8_t)((uint8_t)t13);
+                ((struct o_102c0272_v740 *)ecx)->f_0 = (uint8_t)((uint8_t)t13);
                 t14 = ((struct o_102c32b3_v13 *)eax)->f_3;
-                ((struct o_102c32b3_v14 *)ecx)->f_1 = (uint8_t)((uint8_t)t14);
+                ((struct o_102c0272_v740 *)ecx)->f_1 = (uint8_t)((uint8_t)t14);
                 t15 = ((struct o_102c32b3_v13 *)eax)->f_4;
-                ((struct o_102c32b3_v14 *)ecx)->f_2 = (uint8_t)((uint8_t)t15);
+                ((struct o_102c0272_v740 *)ecx)->f_2 = (uint8_t)((uint8_t)t15);
                 t16 = ((struct o_102c32b3_v13 *)eax)->f_5;
-                ((struct o_102c32b3_v14 *)ecx)->f_3 = (uint8_t)((uint8_t)t16);
+                ((struct o_102c0272_v740 *)ecx)->f_3 = (uint8_t)((uint8_t)t16);
                 t17 = ((struct o_102c32b3_v13 *)eax)->f_6;
-                ((struct o_102c32b3_v14 *)ecx)->f_4 = (uint8_t)((uint8_t)t17);
+                ((struct o_102c0272_v740 *)ecx)->f_4 = (uint8_t)((uint8_t)t17);
                 t18 = ((struct o_102c32b3_v13 *)eax)->f_7;
-                ((struct o_102c32b3_v14 *)ecx)->f_5 = (uint8_t)((uint8_t)t18);
+                ((struct o_102c0272_v740 *)ecx)->f_5 = (uint8_t)((uint8_t)t18);
                 if (((uint32_t)esi) != 1u)
                 {
                     eax = (uintptr_t)((((struct o_102c32b3_v13 *)eax) + (1)));
-                    ecx = (uintptr_t)((((struct o_102c32b3_v14 *)ecx) + (1)));
+                    ecx = (uintptr_t)((((struct o_102c0272_v740 *)ecx) + (1)));
                     edx = ((((((((uint32_t)edx) | t13) | t14) | t15) | t16) | t17) & 0xffffff00u) | t18;
                     esi = ((uint32_t)esi) - 1u;
                     goto L_102c336d;
@@ -83,20 +83,20 @@ void png_do_strip_filler(struct o_102c0140_0 *arg1, uintptr_t arg2, uint32_t arg
                 esi = ebx - 1u;
             L_102c333c:;
                 t7 = ((struct o_102c32b3_v47 *)edx)->f_0;
-                ((struct o_102c32b3_v14 *)eax)->f_0 = (uint8_t)((uint8_t)t7);
+                ((struct o_102c0272_v740 *)eax)->f_0 = (uint8_t)((uint8_t)t7);
                 t8 = ((struct o_102c32b3_v47 *)edx)->f_1;
-                ((struct o_102c32b3_v14 *)eax)->f_1 = (uint8_t)((uint8_t)t8);
+                ((struct o_102c0272_v740 *)eax)->f_1 = (uint8_t)((uint8_t)t8);
                 t9 = ((struct o_102c32b3_v47 *)edx)->f_2;
-                ((struct o_102c32b3_v14 *)eax)->f_2 = (uint8_t)((uint8_t)t9);
+                ((struct o_102c0272_v740 *)eax)->f_2 = (uint8_t)((uint8_t)t9);
                 t10 = ((struct o_102c32b3_v47 *)edx)->f_3;
-                ((struct o_102c32b3_v14 *)eax)->f_3 = (uint8_t)((uint8_t)t10);
+                ((struct o_102c0272_v740 *)eax)->f_3 = (uint8_t)((uint8_t)t10);
                 t11 = ((struct o_102c32b3_v47 *)edx)->f_4;
-                ((struct o_102c32b3_v14 *)eax)->f_4 = (uint8_t)((uint8_t)t11);
+                ((struct o_102c0272_v740 *)eax)->f_4 = (uint8_t)((uint8_t)t11);
                 t12 = ((struct o_102c32b3_v47 *)edx)->f_5;
-                ((struct o_102c32b3_v14 *)eax)->f_5 = (uint8_t)((uint8_t)t12);
+                ((struct o_102c0272_v740 *)eax)->f_5 = (uint8_t)((uint8_t)t12);
                 if (((uint32_t)esi) != 1u)
                 {
-                    eax = (uintptr_t)((((struct o_102c32b3_v14 *)eax) + (1)));
+                    eax = (uintptr_t)((((struct o_102c0272_v740 *)eax) + (1)));
                     ecx = (((((((uint32_t)ecx | t7) | t8) | t9) | t10) | t11) & 0xffffff00u) | t12;
                     edx = (uintptr_t)((((struct o_102c32b3_v47 *)edx) + (1)));
                     esi = ((uint32_t)esi) - 1u;
@@ -118,15 +118,15 @@ void png_do_strip_filler(struct o_102c0140_0 *arg1, uintptr_t arg2, uint32_t arg
                 esi = ebx;
             L_102c3309:;
                 t4 = ((struct o_102c32b3_v83 *)eax)->f_1;
-                ((struct o_102c1fcc_v93 *)ecx)->f_0 = (uint8_t)((uint8_t)t4);
+                ((struct o_102c0272_v562 *)ecx)->f_0 = (uint8_t)((uint8_t)t4);
                 t5 = ((struct o_102c32b3_v83 *)eax)->f_2;
-                ((struct o_102c1fcc_v93 *)ecx)->f_1 = (uint8_t)((uint8_t)t5);
+                ((struct o_102c0272_v562 *)ecx)->f_1 = (uint8_t)((uint8_t)t5);
                 t6 = ((struct o_102c32b3_v83 *)eax)->f_3;
-                ((struct o_102c1fcc_v93 *)ecx)->f_2 = (uint8_t)((uint8_t)t6);
+                ((struct o_102c0272_v562 *)ecx)->f_2 = (uint8_t)((uint8_t)t6);
                 if (((uint32_t)esi) != 1u)
                 {
                     eax = (uintptr_t)((((struct o_102c32b3_v83 *)eax) + (1)));
-                    ecx = (uintptr_t)((((struct o_102c1fcc_v93 *)ecx) + (1)));
+                    ecx = (uintptr_t)((((struct o_102c0272_v562 *)ecx) + (1)));
                     edx = (((((uint32_t)edx) | t4) | t5) & 0xffffff00u) | t6;
                     esi = ((uint32_t)esi) - 1u;
                     goto L_102c3309;
@@ -141,18 +141,18 @@ void png_do_strip_filler(struct o_102c0140_0 *arg1, uintptr_t arg2, uint32_t arg
                 ecx = ebx - 1u;
                 esi = arg2 + 4u;
             L_102c32eb:;
-                t1 = ((struct o_102c1fcc_v127 *)esi)->f_0;
-                ((struct o_102c1fcc_v93 *)eax)->f_0 = (uint8_t)((uint8_t)t1);
-                t2 = ((struct o_102c1fcc_v127 *)esi)->f_1;
-                ((struct o_102c1fcc_v93 *)eax)->f_1 = (uint8_t)((uint8_t)t2);
-                t3 = ((struct o_102c1fcc_v127 *)esi)->f_2;
-                ((struct o_102c1fcc_v93 *)eax)->f_2 = (uint8_t)((uint8_t)t3);
+                t1 = ((struct o_102c1700_v816 *)esi)->f_0;
+                ((struct o_102c0272_v562 *)eax)->f_0 = (uint8_t)((uint8_t)t1);
+                t2 = ((struct o_102c1700_v816 *)esi)->f_1;
+                ((struct o_102c0272_v562 *)eax)->f_1 = (uint8_t)((uint8_t)t2);
+                t3 = ((struct o_102c1700_v816 *)esi)->f_2;
+                ((struct o_102c0272_v562 *)eax)->f_2 = (uint8_t)((uint8_t)t3);
                 if (((uint32_t)ecx) != 1u)
                 {
-                    eax = (uintptr_t)((((struct o_102c1fcc_v93 *)eax) + (1)));
+                    eax = (uintptr_t)((((struct o_102c0272_v562 *)eax) + (1)));
                     ecx = ((uint32_t)ecx) - 1u;
                     edx = (((((uint32_t)edx) | t1) | t2) & 0xffffff00u) | t3;
-                    esi = (uintptr_t)((((struct o_102c1fcc_v127 *)esi) + (1)));
+                    esi = (uintptr_t)((((struct o_102c1700_v816 *)esi) + (1)));
                     goto L_102c32eb;
                 }
             }
@@ -182,13 +182,13 @@ L_102c33ab:;
                 esi = ebx;
             L_102c3418:;
                 t23 = ((struct o_102c32b3_v133 *)eax)->f_2;
-                ((struct o_10065910_v9 *)ecx)->f_0 = (uint8_t)((uint8_t)t23);
+                ((struct o_100024f0_v25 *)ecx)->f_0 = (uint8_t)((uint8_t)t23);
                 t24 = ((struct o_102c32b3_v133 *)eax)->f_3;
-                ((struct o_10065910_v9 *)ecx)->f_1 = (uint8_t)((uint8_t)t24);
+                ((struct o_100024f0_v25 *)ecx)->f_1 = (uint8_t)((uint8_t)t24);
                 if (((uint32_t)esi) != 1u)
                 {
                     eax = (uintptr_t)((((struct o_102c32b3_v133 *)eax) + (1)));
-                    ecx = (uintptr_t)((((struct o_10065910_v9 *)ecx) + (1)));
+                    ecx = (uintptr_t)((((struct o_100024f0_v25 *)ecx) + (1)));
                     edx = ((((uint32_t)edx) | t23) & 0xffffff00u) | t24;
                     esi = ((uint32_t)esi) - 1u;
                     goto L_102c3418;
@@ -204,15 +204,15 @@ L_102c33ab:;
                 esi = arg2 + 2u;
             L_102c33ff:;
                 t21 = ((struct o_102c32b3_v150 *)eax)->f_0;
-                ((struct o_10065910_v9 *)esi)->f_0 = (uint8_t)((uint8_t)t21);
+                ((struct o_100024f0_v25 *)esi)->f_0 = (uint8_t)((uint8_t)t21);
                 t22 = ((struct o_102c32b3_v150 *)eax)->f_1;
-                ((struct o_10065910_v9 *)esi)->f_1 = (uint8_t)((uint8_t)t22);
+                ((struct o_100024f0_v25 *)esi)->f_1 = (uint8_t)((uint8_t)t22);
                 if (((uint32_t)ecx) != 1u)
                 {
                     eax = (uintptr_t)((((struct o_102c32b3_v150 *)eax) + (1)));
                     ecx = ((uint32_t)ecx) - 1u;
                     edx = ((((uint32_t)edx) | t21) & 0xffffff00u) | t22;
-                    esi = (uintptr_t)((((struct o_10065910_v9 *)esi) + (1)));
+                    esi = (uintptr_t)((((struct o_100024f0_v25 *)esi) + (1)));
                     goto L_102c33ff;
                 }
             }
@@ -230,11 +230,11 @@ L_102c33ab:;
                 ecx = arg2;
                 esi = ebx;
             L_102c33d8:;
-                t20 = ((struct o_1011d1b0_v123 *)eax)->f_1;
+                t20 = ((struct o_10128507_v269 *)eax)->f_1;
                 *((uint8_t *)ecx) = (uint8_t)((uint8_t)t20);
                 if (((uint32_t)esi) != 1u)
                 {
-                    eax = (uintptr_t)((((struct o_1011d1b0_v123 *)eax) + (1)));
+                    eax = (uintptr_t)((((struct o_10128507_v269 *)eax) + (1)));
                     ecx = (uintptr_t)(((uint8_t *)ecx) + (1));
                     edx = (((uint32_t)edx) & 0xffffff00u) | t20;
                     esi = ((uint32_t)esi) - 1u;

@@ -7,7 +7,7 @@ uint32_t KaMenuAbilitySort_OnKeyDown(struct o_10225b30_0 *self, uintptr_t in_df,
     uint32_t af;
     uint32_t cf;
     uintptr_t eax;
-    uintptr_t ecx;
+    uint32_t ecx;
     uintptr_t edi;
     uintptr_t edx;
     uint32_t of;
@@ -36,12 +36,12 @@ uint32_t KaMenuAbilitySort_OnKeyDown(struct o_10225b30_0 *self, uintptr_t in_df,
     {
         goto L_10225b79;
     }
-    if ((((uint32_t)eax * 8u) + (uint32_t)self->f_20) == 0u)
+    if ((((uint32_t)eax * 8u) + self->f_20) == 0u)
     {
-        eax = ((uint32_t)eax * 8u) + (uint32_t)self->f_20;
+        eax = ((uint32_t)eax * 8u) + self->f_20;
         goto L_10225b79;
     }
-    eax = ((uint32_t)eax * 8u) + (uint32_t)self->f_20;
+    eax = ((uint32_t)eax * 8u) + self->f_20;
     ecx = self->f_20;
     t1 = *((uint32_t *)eax);
     edi = ((uint32_t)edx + ((*((uint32_t *)eax)) * 0x20u)) + 0xcu;
@@ -53,7 +53,7 @@ uint32_t KaMenuAbilitySort_OnKeyDown(struct o_10225b30_0 *self, uintptr_t in_df,
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while ((uint32_t)ecx)
+    while (ecx)
     {
         {
             uint8_t a = (uint8_t)eax;
@@ -73,7 +73,7 @@ uint32_t KaMenuAbilitySort_OnKeyDown(struct o_10225b30_0 *self, uintptr_t in_df,
             break;
         }
     }
-    if ((~((uint32_t)ecx)) != 1u)
+    if ((~ecx) != 1u)
     {
         goto L_10225b79;
     }

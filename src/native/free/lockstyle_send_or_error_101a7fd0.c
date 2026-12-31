@@ -65,7 +65,7 @@ L_101a7ff5: ;
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t8 = send_0x053_lockstyle_b(XI_CAST(unsigned char *, (*out_ecx)), 4u, arg1, edx, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = send_0x053_lockstyle_b(XI_CAST(unsigned char *, (*out_ecx)), 4u, arg1, edx, (pnx_sp0_src - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if ((uint8_t)t8 == 0u)

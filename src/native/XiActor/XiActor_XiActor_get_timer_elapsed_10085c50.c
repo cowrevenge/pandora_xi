@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiActor_XiActor_get_timer_elapsed_10085c50.h"
 
-void XiActor_XiActor_get_timer_elapsed(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t XiActor_XiActor_get_timer_elapsed(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -25,5 +25,5 @@ double d3;
     d6 = xi_fr(pnx_fcw, d3 * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8)));
     xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)((float)d6));
     *out_edx = t2;
-    return;
+    return arg1;
 }

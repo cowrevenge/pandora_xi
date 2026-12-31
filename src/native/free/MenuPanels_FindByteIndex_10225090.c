@@ -10,13 +10,13 @@ void MenuPanels_FindByteIndex(uintptr_t param_1, uint32_t param_2, uintptr_t *ou
     pbVar2 = (uint32_t)((uint32_t)param_1 + 3);
     do
     {
-        if (((struct o_10225090_v2 *)pbVar2)->f_0 == param_2)
+        if (((struct o_101cc6a0_v5 *)pbVar2)->f_0 == param_2)
         {
             *out_eax = iVar1;
             return;
         }
         iVar1 = iVar1 + 1;
-        pbVar2 = (uintptr_t)((((struct o_10225090_v2 *)pbVar2) + (1)));
+        pbVar2 = (uintptr_t)((((struct o_101cc6a0_v5 *)pbVar2) + (1)));
     }
     while (iVar1 < 0x1f);
     *out_eax = 0xff;

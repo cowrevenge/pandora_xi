@@ -1,11 +1,22 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f0810 */
 #define XI_TYPED
 #include "YkWndItemCtrlUse_item_is_usable_101f0810.h"
-#include "CTkEquip_IsEquipment_10131f10.h"
 #include "CTkEquip_IsEquipment_wrapper_shared_step_100febe0.h"
 #include "KmItem_fn_101cc3e0_101cc3e0.h"
 #include "YkWndItemUse_get_use_target_1015b6c0.h"
 
+/* not converted yet: CTkEquip_IsEquipment */
+#ifdef XI_JUDGE32
+#include "CTkEquip_IsEquipment_10131f10.h"
+#ifdef XI_STACK
+#define CTkEquip_IsEquipment(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkEquip_IsEquipment)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#else
+#define CTkEquip_IsEquipment(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkEquip_IsEquipment)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#endif
+#else
+extern uintptr_t CTkEquip_IsEquipment(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CTkEquip_IsEquipment(sp, ...) (CTkEquip_IsEquipment)(__VA_ARGS__)
+#endif
 uint32_t YkWndItemCtrlUse_item_is_usable(struct o_101cc3a0_1 *arg1, struct o_101f0810_1 *arg2, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -50,7 +61,7 @@ L_101f0822:;
         goto L_101f08a2;
     }
     t3 = ((uint32_t)edx & 0xffffff00u) | arg1->f_2;
-    t4 = (XI_AT(-20) CTkEquip_IsEquipment(g_105781a8, t3, g_10663780, 0u, t3, &pnx_callee_ebx, out_ecx, out_edx));
+    t4 = CTkEquip_IsEquipment(-20, g_105781a8, t3, g_10663780, 0u, t3, &pnx_callee_ebx, out_ecx, out_edx);
     t5 = (*out_edx);
     if (((uint8_t)t4) == 0u)
     {
@@ -79,6 +90,8 @@ L_101f08a2:;
     return 0x80909040u;
     return eax;
 }
+
+#undef CTkEquip_IsEquipment
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndItemCtrlUse_item_is_usable(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) YkWndItemCtrlUse_item_is_usable((struct o_101cc3a0_1 *)(uintptr_t)(a0), (struct o_101f0810_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

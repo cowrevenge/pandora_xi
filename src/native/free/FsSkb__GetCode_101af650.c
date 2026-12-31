@@ -90,7 +90,7 @@ E_101af683:
     *out_eax = eax;
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(12));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t4 = FsSjisToAscii((uint16_t)esi, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), (uint16_t)esi, (uint32_t)(pnx_sp0_src + (uint32_t)(12)));
+    t4 = FsSjisToAscii((uint16_t)esi, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), (uint16_t)esi, (pnx_sp0_src - 0x14u));
     t5 = (*out_ecx);
     eax = t4;
     ecx = t5;

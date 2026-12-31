@@ -42,7 +42,7 @@ uintptr_t CPosPassThru_GetSeekingLongLong(struct o_10267610_0 *self, uintptr_t a
     l_8 = (uintptr_t)(&l_4);
     *out_eax = (uintptr_t)(&l_4);
     *out_edx = in_edx;
-    t1 = ((uint32_t)CPosPassThru_GetPeerSeeking(16, 0x0u, (uintptr_t)self, (uintptr_t)(&l_4), in_esi, in_edi, in_esi, (uintptr_t)(&l_4), out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&l_4)));
+    t1 = ((uint32_t)CPosPassThru_GetPeerSeeking(-12, 0x0u, (uintptr_t)self, (uintptr_t)(&l_4), in_esi, in_edi, in_esi, (uintptr_t)(&l_4), out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&l_4)));
     t2 = (uint32_t)(*out_edx);
     if (((int32_t)t1) < 0)
     {

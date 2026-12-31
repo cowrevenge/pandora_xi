@@ -39,7 +39,7 @@ void KzObject_SetVec(void *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_
     L_1002c2b3:;
         *out_eax = eax;
         *out_edx = edx;
-        t3 = (forward_to_MotionQueList_ProcessAll_stub(-12, eax, &pnx_callee_ecx, out_edx), 0u);
+        t3 = (forward_to_MotionQueList_ProcessAll_stub(-16, eax, &pnx_callee_ecx, out_edx), 0u);
         t4 = (*out_edx);
         if ((*esi)->f_4 != 0)
         {

@@ -15,7 +15,7 @@ uint32_t VCalibrate2_fn_10178df0(struct VCalibrate2 *self, uint32_t arg1, uint32
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
@@ -106,7 +106,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t2));
         xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
         *out_edx = t3;
-        t4 = (YmResourceFile_Load_ileFiP14YmResourceFile(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), t2, ebp, in_ebx, in_edi, edx, in_esi, in_fswx, ebp, in_edi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t4 = YmResourceFile_Load_ileFiP14YmResourceFile(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), t2, ebp, in_ebx, in_edi, edx, in_esi, in_fswx, ebp, in_edi, in_esi, (pnx_sp0_src - 0x1cu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t5 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, t4) + (0)) == 0u)
         {
@@ -156,7 +156,7 @@ L_10178eca: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t7));
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
-    t8 = (YmResourceFile_Load_ileFiP14YmResourceFile(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), t7, ebp, in_ebx, in_edi, edx, in_esi, in_fswx, ebp, in_edi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t8 = YmResourceFile_Load_ileFiP14YmResourceFile(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), t7, ebp, in_ebx, in_edi, edx, in_esi, in_fswx, ebp, in_edi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t9 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t8) + (0)) == 0u)
     {
@@ -183,7 +183,7 @@ L_10178eca: ;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t11 = (YmResourceFile_Load_ileFiP14YmResourceFile(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0x1b8cu, ebp, in_ebx, in_edi, edx, in_esi, in_fswx, ebp, in_edi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t11 = YmResourceFile_Load_ileFiP14YmResourceFile(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0x1b8cu, ebp, in_ebx, in_edi, edx, in_esi, in_fswx, ebp, in_edi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t12 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t11) + (0)) == 0u)
     {
@@ -212,7 +212,7 @@ L_10178eca: ;
 ;
     *out_ebx = 0u;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (shadow_texture_load(XI_PTRP(unsigned char *, self), 0u, ebp, 0u, 0u, edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    (shadow_texture_load(XI_PTRP(unsigned char *, self), 0u, ebp, 0u, 0u, edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t15 = (*out_edx);
     self->field_0x54 = (uint32_t)(0u);
 ;

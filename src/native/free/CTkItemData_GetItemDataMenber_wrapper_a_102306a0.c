@@ -19,7 +19,7 @@ void CTkItemData_GetItemDataMenber_wrapper_a(uint32_t param_1, uint32_t in_ebp, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), xi_ld16(XI_PTR(unsigned char *, param_1 + 0xc + (uint32_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (27)) * 2)), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    uVar1 = CTkItemData_GetItemDataMenber(0u, (*out_ecx), xi_ld16(XI_PTR(unsigned char *, param_1 + 0xc + (uint32_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (27)) * 2)), (uint32_t)((*out_eax)), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(uVar1));
       return;
 /* COW_LIFTED END */

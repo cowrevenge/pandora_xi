@@ -235,7 +235,7 @@ E_101ba930:
     *out_eax = eax;
     *out_edx = t11;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t14 = FsWordEntry_FsWordEntry_set_PciPci5FS_ID(XI_CAST(struct FsWordEntry *, ecx), eax, t11, t13, ebx - 1u, t12);
+    t14 = FsWordEntry_FsWordEntry_set_PciPci5FS_ID(XI_CAST(struct FsWordEntry *, ecx), ebx - 1u, t12, eax, t11, t13);
     t15 = (*out_edx);
     if ((uint8_t)t14 == 0u)
     {

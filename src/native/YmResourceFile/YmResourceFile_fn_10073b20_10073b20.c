@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10073b20 */
 #define XI_TYPED
 #include "YmResourceFile_fn_10073b20_10073b20.h"
+#include "CMoResource_Destroy_100721f0.h"
 #include "YmResource_YmResource_GetRootParent_10072240.h"
 
-/* not converted yet: CMoResource_Destroy */
-#ifdef XI_JUDGE32
-#include "CMoResource_Destroy_100721f0.h"
-#ifdef XI_STACK
-#define CMoResource_Destroy(sp, a0, a1, a2, a3, a5, a6) (CMoResource_Destroy)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define CMoResource_Destroy(sp, a0, a1, a2, a3, a5, a6) (CMoResource_Destroy)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void CMoResource_Destroy(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define CMoResource_Destroy(sp, ...) (CMoResource_Destroy)(__VA_ARGS__)
-#endif
-void YmResourceFile_fn_10073b20(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YmResourceFile_fn_10073b20(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -30,7 +19,7 @@ void YmResourceFile_fn_10073b20(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi = in_esi;
-    struct o_10073b20_v84 *t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -184,45 +173,45 @@ void YmResourceFile_fn_10073b20(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in
             break;
     }
 E_10073b20:;
-    if (((*((struct o_n8476 **)arg1))->f_18 & 0x7fffu) != 0u)
+    if (((*((struct o_10044970_v300 **)arg1))->f_18 & 0x7fffu) != 0u)
     {
         eax = arg1;
         edx = 0x7fffu;
     }
     else
     {
-        ecx = (uintptr_t)(*((struct o_n8476 **)arg1));
+        ecx = (uintptr_t)(*((struct o_10044970_v300 **)arg1));
     E_10073b32:;
-        if ((((struct o_10073b20_v76 *)ecx)->f_1a >> 2u) & 1u)
+        if ((((struct o_100446a0_v226 *)ecx)->f_1a >> 2u) & 1u)
         {
-            eax = ((uint32_t)arg1 & 0xffffff00u) | (((struct o_10073b20_v76 *)ecx)->f_1a >> 2u);
+            eax = ((uint32_t)arg1 & 0xffffff00u) | (((struct o_100446a0_v226 *)ecx)->f_1a >> 2u);
             edx = 0x7fffu;
             goto L_10073b76;
         }
-        eax = ((uint32_t)arg1 & 0xffffff00u) | (((struct o_10073b20_v76 *)ecx)->f_1a >> 2u);
+        eax = ((uint32_t)arg1 & 0xffffff00u) | (((struct o_100446a0_v226 *)ecx)->f_1a >> 2u);
     E_10073b3c:;
         *out_eax = eax;
         *out_edx = 0x7fffu;
-        t1 = (YmResource_YmResource_GetRootParent((struct o_10072240_0 *)ecx, out_eax), ((struct o_10073b20_v84 *)(*out_eax)));
+        t1 = (YmResource_YmResource_GetRootParent((struct o_10072240_0 *)ecx, out_eax), (*out_eax));
         t2 = (*out_edx);
-        if ((t1->f_18 & ((uint16_t)t2)) != 0u)
+        if ((((struct o_10073b20_v84 *)t1)->f_18 & ((uint16_t)t2)) != 0u)
         {
-            eax = (uintptr_t)t1;
+            eax = t1;
             edx = t2;
             goto L_10073b7b;
         }
         edx = t2;
-        edi = (uintptr_t)t1;
+        edi = t1;
     E_10073b49:;
-        if (((struct o_10073b20_v92 *)edi)->f_8 == 0)
+        if (((struct o_10038e10_v600 *)edi)->f_8 == 0)
         {
-            eax = ((struct o_10073b20_v92 *)edi)->f_8;
+            eax = ((struct o_10038e10_v600 *)edi)->f_8;
         E_10073b54:;
             ecx = 0u;
         }
         else
         {
-            eax = ((struct o_10073b20_v92 *)edi)->f_8;
+            eax = ((struct o_10038e10_v600 *)edi)->f_8;
         E_10073b50:;
             ecx = *((uint32_t *)eax);
         }
@@ -232,21 +221,21 @@ E_10073b20:;
         E_10073b5a:;
         L_10073b5b:;
         E_10073b5b:;
-            if (((struct o_10073b20_v92 *)ecx)->f_8 == 0)
+            if (((struct o_10038e10_v600 *)ecx)->f_8 == 0)
             {
-                eax = ((struct o_10073b20_v92 *)ecx)->f_8;
+                eax = ((struct o_10038e10_v600 *)ecx)->f_8;
             E_10073b66:;
                 esi = 0u;
             }
             else
             {
-                eax = ((struct o_10073b20_v92 *)ecx)->f_8;
+                eax = ((struct o_10038e10_v600 *)ecx)->f_8;
             E_10073b62:;
                 esi = *((uint32_t *)eax);
             }
         E_10073b68:;
             *out_edx = edx;
-            t3 = (CMoResource_Destroy(-12, ecx, eax, (*out_edx), esi, out_eax, out_edx), (*out_eax));
+            t3 = (XI_AT(-12) CMoResource_Destroy((struct o_100721f0_0 *)ecx, eax, (*out_edx), esi, out_eax, out_edx));
             t4 = (*out_edx);
             if (esi != 0)
             {
@@ -263,7 +252,7 @@ E_10073b20:;
     L_10073b76:;
     E_10073b76:;
         *out_edx = edx;
-        t5 = (CMoResource_Destroy(-8, ecx, eax, (*out_edx), esi, out_eax, out_edx), (*out_eax));
+        t5 = (XI_AT(-8) CMoResource_Destroy((struct o_100721f0_0 *)ecx, eax, (*out_edx), esi, out_eax, out_edx));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;
@@ -273,12 +262,11 @@ E_10073b7b:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
-#undef CMoResource_Destroy
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResourceFile_fn_10073b20(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a6) YmResourceFile_fn_10073b20(((a0) == 0x10073b32u ? 1u : (a0) == 0x10073b3cu ? 2u : (a0) == 0x10073b49u ? 3u : (a0) == 0x10073b50u ? 4u : (a0) == 0x10073b54u ? 5u : (a0) == 0x10073b56u ? 6u : (a0) == 0x10073b5au ? 7u : (a0) == 0x10073b5bu ? 8u : (a0) == 0x10073b62u ? 9u : (a0) == 0x10073b66u ? 10u : (a0) == 0x10073b68u ? 11u : (a0) == 0x10073b73u ? 12u : (a0) == 0x10073b74u ? 13u : (a0) == 0x10073b76u ? 14u : (a0) == 0x10073b7bu ? 15u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define YmResourceFile_fn_10073b20(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a6) YmResourceFile_fn_10073b20(((a0) == 0x10073b32u ? 1u : (a0) == 0x10073b3cu ? 2u : (a0) == 0x10073b49u ? 3u : (a0) == 0x10073b50u ? 4u : (a0) == 0x10073b54u ? 5u : (a0) == 0x10073b56u ? 6u : (a0) == 0x10073b5au ? 7u : (a0) == 0x10073b5bu ? 8u : (a0) == 0x10073b62u ? 9u : (a0) == 0x10073b66u ? 10u : (a0) == 0x10073b68u ? 11u : (a0) == 0x10073b73u ? 12u : (a0) == 0x10073b74u ? 13u : (a0) == 0x10073b76u ? 14u : (a0) == 0x10073b7bu ? 15u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

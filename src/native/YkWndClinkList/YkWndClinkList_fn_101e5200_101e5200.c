@@ -17,12 +17,12 @@ void YkWndClinkList_fn_101e5200(uint32_t param_1, uint32_t param_2, uint32_t pnx
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10339728u));
       if (xi_ld32(XI_PTR(unsigned char *, param_1) + (44)) != 0) {
-        *out_eax = (YkWndClinkName_DisableEdit(XI_CAST(unsigned char *, param_1), 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+        *out_eax = (YkWndClinkName_DisableEdit(XI_CAST(unsigned char *, param_1), 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       }
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10333360u));
       *out_eax = (CTkObject_dtor(), 0u);
       if ((param_2 & 1) != 0) {
-        *out_eax = operator_delete(param_1, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
+        *out_eax = operator_delete(param_1, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

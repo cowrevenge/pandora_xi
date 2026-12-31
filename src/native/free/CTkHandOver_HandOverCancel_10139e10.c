@@ -13,6 +13,6 @@ uint32_t CTkHandOver_HandOverCancel(uint32_t *param_1, uint32_t in_eax, uint32_t
 
     *(uint32_t *)((char *)(param_1) + 68u) = (uint32_t)(0);
 ;
-      return (uint32_t)((CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), in_eax, 1u, in_eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, out_edx), pnx_callee_eax));
+      return (uint32_t)(CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), in_eax, 1u, in_eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, out_edx));
 /* COW_LIFTED END */
 }

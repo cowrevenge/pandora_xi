@@ -5,9 +5,9 @@
 /* not converted yet: YkWndListItem_Set */
 #ifdef XI_JUDGE32
 #include "YkWndListItem_Set_101f4b20.h"
-#define YkWndListItem_Set(a0, a1, a2, a3, a4, a5, a6) (YkWndListItem_Set)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define YkWndListItem_Set(a0, a1, a2, a3, a4, a5, a6) ((uintptr_t)(uint32_t)(YkWndListItem_Set)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #else
-extern void YkWndListItem_Set(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t YkWndListItem_Set(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
 uint32_t YkWndAuctionHistory_EditLine(struct o_101d89c0_0 *arg1, struct o_101d89c0_1 *arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
@@ -27,20 +27,20 @@ uint32_t YkWndAuctionHistory_EditLine(struct o_101d89c0_0 *arg1, struct o_101d89
     uint32_t t9;
     t1 = arg2->f_8;
     *out_eax = t1;
-    t2 = (YkWndListItem_Set((uintptr_t)arg1, 0u, 4u, t1, 0x80808080u, in_edx, out_edx), 0u);
+    t2 = ((uint32_t)YkWndListItem_Set((uintptr_t)arg1, 0x80808080u, 0u, 4u, t1, in_edx, out_edx));
     t3 = (*out_edx);
-    t4 = (YkWndListItem_Set((uintptr_t)arg1, 1u, 0x22u, (uintptr_t)(&arg2->p_c), 0x80808080u, t3, out_edx), 0u);
+    t4 = ((uint32_t)YkWndListItem_Set((uintptr_t)arg1, 0x80808080u, 1u, 0x22u, (uintptr_t)(&arg2->p_c), t3, out_edx));
     t5 = (uint32_t)(*out_ecx);
     t6 = (*out_edx);
     *out_edx = t6;
     t7 = XI_CALL_AT(-8, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)9u, (uintptr_t)0x3bu);
     t8 = (*out_edx);
-    t9 = (YkWndListItem_Set((uintptr_t)arg1, 2u, 3u, t7, 0x80808080u, t8, out_edx), 0u);
-    (YkWndListItem_Set((uintptr_t)arg1, 3u, 0x22u, (uintptr_t)(&arg2->p_1c), 0x80808080u, (uintptr_t)(&arg2->p_1c), out_edx), 0u);
+    t9 = ((uint32_t)YkWndListItem_Set((uintptr_t)arg1, 0x80808080u, 2u, 3u, t7, t8, out_edx));
+    ((uint32_t)YkWndListItem_Set((uintptr_t)arg1, 0x80808080u, 3u, 0x22u, (uintptr_t)(&arg2->p_1c), (uintptr_t)(&arg2->p_1c), out_edx));
     t10 = (*out_edx);
     t11 = arg2->f_4 + 1u;
     *out_eax = t11;
-    t12 = (YkWndListItem_Set((uintptr_t)arg1, 4u, 0xau, t11, 0x80808080u, t10, out_edx), 0u);
+    t12 = ((uint32_t)YkWndListItem_Set((uintptr_t)arg1, 0x80808080u, 4u, 0xau, t11, t10, out_edx));
     t13 = (*out_edx);
     *out_edx = t13;
     return (t12 & 0xffffff00u) | 1u;

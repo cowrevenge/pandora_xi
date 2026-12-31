@@ -34,14 +34,14 @@ void FsPs2TextInput__onChar(uint32_t param_1, uintptr_t in_df, uint32_t in_ebp, 
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     *out_eax = param_1;
     uint32_t iVar1;
-    iVar1 = ((uint32_t)FsTextInput_onChar(-8, 0x0u, 0u, (*out_ecx), (*out_eax), in_df, param_1, in_ebp, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (*out_eax), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (*out_eax)));
+    iVar1 = ((uint32_t)FsTextInput_onChar(-8, 0x0u, (uintptr_t)((struct o_101b1550_12 *)(*out_ecx)), (uintptr_t)((struct o_101b1550_12 *)(*out_ecx)), (*out_eax), in_df, param_1, in_ebp, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (*out_eax), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (*out_eax)));
     if (iVar1 < 1)
     {
-        (YmSePlayBeep(-4, (*out_ecx), (*out_edx), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u);
+        (YmSePlayBeep(-4, (uintptr_t)((struct o_101b1550_12 *)(*out_ecx)), (*out_edx), 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u);
     }
     return;
 }

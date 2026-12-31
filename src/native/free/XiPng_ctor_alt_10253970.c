@@ -28,11 +28,11 @@ void XiPng_ctor_alt(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32
         xi_st8(XI_PTR(unsigned char *, param_2 + 1u * (uint32_t)((int)param_1 + iVar2)), (uint8_t)(cVar1));
         param_2 = param_2 + 1;
       } while (cVar1 != '\0');
-      cVar1 = XiPng_XiPng_load_from_file(XI_CAST(struct XiPng *, (*out_ecx)), param_3, 0u, 0u, 0u, in_ebx, in_edi, (*out_edx), 0u, 0u, 0u, 0u, in_zf, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      cVar1 = XiPng_XiPng_load_from_file(XI_CAST(struct XiPng *, (*out_ecx)), param_3, 0u, 0u, 0u, in_ebx, in_edi, (*out_edx), 0u, 0u, 0u, 0u, in_zf, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       if (cVar1 != '\0') {
-        iVar2 = Mem_AllocDefault(124u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx);
+        iVar2 = Mem_AllocDefault(124u, (*out_edx), (pnx_sp0_src - 0xcu), &pnx_callee_ecx, out_edx);
         if (iVar2 != 0) {
-          uVar3 = CYyIcon_CYyIcon_ctor(0u, XI_CAST(struct CYyIcon *, 0), xi_ld32(XI_PTR(unsigned char *, param_1) + (516)), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (516))), in_ebx, in_edi, (*out_edx), in_esi, in_zf, in_esi, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+          uVar3 = CYyIcon_CYyIcon_ctor(0u, (uint32_t)((*out_ecx)), 0u, (uint32_t)(xi_ld32((uint32_t)(param_1 + 4u * (uint32_t)(0x81)))), in_ebx, in_edi, (*out_edx), in_esi, in_zf, in_esi, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
           xi_st32(XI_PTR(unsigned char *, param_1) + (520), (uint32_t)(uVar3));
           *out_eax = (uint32_t)(param_1); return;
         }

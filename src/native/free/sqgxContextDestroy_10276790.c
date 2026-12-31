@@ -26,10 +26,10 @@ uint32_t sqgxContextDestroy(void *self, struct o_10276790_v2 **arg1, uint32_t in
     uint32_t t5;
     *out_eax = (uintptr_t)(*arg1);
     t1 = *arg1;
-    t2 = ((XI_AT(-8) sqgxContext_in_file_sqgxContext(self, (struct o_102767c0_1 *)t1, in_edx, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    t2 = ((XI_AT(-12) sqgxContext_in_file_sqgxContext(self, (struct o_102767c0_1 *)t1, in_edx, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = ((uint32_t)sqMemFree(-20, (uintptr_t)(*arg1), (uintptr_t)(&g_103b2e54), 0x112u, 0u, out_eax, &pnx_callee_ecx, out_edx));
+    t4 = ((uint32_t)sqMemFree(-24, (uintptr_t)(*arg1), (uintptr_t)(&g_103b2e54), 0x112u, 0u, out_eax, &pnx_callee_ecx, out_edx));
     t5 = (uint32_t)(*out_edx);
     *arg1 = 0;
     *out_edx = t5;

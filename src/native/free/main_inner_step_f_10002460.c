@@ -12,7 +12,7 @@ void main_inner_step_f(uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     char cVar1;
-    cVar1 = (XI_AT(-4) AppMainLoop_do_fopen(0u, 0, (uint32_t)(*out_ecx), in_cf, in_df, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    cVar1 = (XI_AT(-4) AppMainLoop_do_fopen(0u, ((void *)(*out_ecx)), (uintptr_t)((void *)(*out_ecx)), in_cf, in_df, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     if (cVar1 != '\0')
     {
         g_103d3c8c = 0xb;

@@ -17,19 +17,19 @@ void screenshot_write_jpeg_alt(uintptr_t param_1, uintptr_t *out_eax, uintptr_t 
     struct o_101d1000_v1 *this;
     uintptr_t iVar3;
     uVar2 = 0;
-    this = ((struct o_101d1000_v1 *)(XI_AT(-8) Mem_AllocDefault(3324u, (*out_edx), &pnx_callee_ecx, out_edx)));
+    this = ((struct o_101d1000_v1 *)(XI_AT(-16) Mem_AllocDefault(3324u, (*out_edx), &pnx_callee_ecx, out_edx)));
     if (this != 0)
     {
         iVar3 = (YkJpeg_YkJpeg_ctor((struct o_101d08c0_0 *)this, out_eax, out_edx), (*out_eax));
         if (iVar3 != 0)
         {
-            cVar1 = (XI_AT(-16) YkJpeg_YkJpeg_CaptureAndEncode((void *)((uintptr_t *)(*out_ecx)), (struct x_YkJpeg *)iVar3, 0x200, 0x17e, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx));
+            cVar1 = (XI_AT(-24) YkJpeg_YkJpeg_CaptureAndEncode((void *)((uintptr_t *)(*out_ecx)), (struct x_YkJpeg *)iVar3, 0x200, 0x17e, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx));
             uVar2 = 0;
             if (cVar1 != '\0')
             {
-                uVar2 = (XI_AT(-12) JpegScreenshot_WriteWithFileMngA(0u, 0, iVar3, param_1, out_eax, &pnx_callee_ebx, out_edx));
+                uVar2 = (XI_AT(-20) JpegScreenshot_WriteWithFileMngA(0u, (struct o_101d10c0_1 *)iVar3, param_1, param_1, out_eax, &pnx_callee_ebx, out_edx));
             }
-            *out_eax = (XI_AT(-4) YkJpeg_YkJpeg_ctor_alt(((uintptr_t *)(*out_ecx)), (*out_eax), &pnx_callee_ecx, out_edx));
+            *out_eax = (XI_AT(-12) YkJpeg_YkJpeg_ctor_alt(((uintptr_t *)(*out_ecx)), (*out_eax), &pnx_callee_ecx, out_edx));
             *out_eax = XI_CALL_AT(0, (uintptr_t)c_1002c8b0, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((uintptr_t *)(*out_ecx)), (uintptr_t)(*out_edx), 1u, (uintptr_t)iVar3);
         }
     }

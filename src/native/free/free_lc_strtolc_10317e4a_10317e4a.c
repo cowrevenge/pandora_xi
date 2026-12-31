@@ -101,7 +101,7 @@ E_10317e93:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = fn_10322bb0(ecx, esi, 0u, esi, (pnx_esp - 0x14u));
+    t4 = fn_10322bb0(esi, 0x1034a2bcu, 0u, esi, (pnx_esp - 0x14u));
     t5 = (*out_edx);
     if (t4 == 0u)
     {

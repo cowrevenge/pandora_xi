@@ -17,9 +17,9 @@ void CTkItemInfo_draw_text_block_a(struct o_1013d440_0 *self, uint32_t arg1, uin
     uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;
-    if (self->f_2c != 0u)
+    if (self->a_2c[0].f_0 != 0u)
     {
-        eax = (in_eax & 0xffffff00u) | self->f_2c;
+        eax = (in_eax & 0xffffff00u) | self->a_2c[0].f_0;
         if (((uint8_t)arg2) == 0u)
         {
             eax = (eax & 0xffff0000u) | ((uint16_t)(self->f_34e + 0x168u));
@@ -30,10 +30,10 @@ void CTkItemInfo_draw_text_block_a(struct o_1013d440_0 *self, uint32_t arg1, uin
             eax = eax - 0x14u;
         }
         t1 = self->f_338;
-        t2 = (uint32_t)((uint32_t)((((uint32_t)((uintptr_t)(&self->f_2c) & 0xffff0000u)) | ((uint16_t)((((uint8_t)arg1) * 0x10u) + self->f_350))) + 4u));
+        t2 = (uint32_t)((uint32_t)((((uint32_t)((uintptr_t)(&self->a_2c[0]) & 0xffff0000u)) | ((uint16_t)((((uint8_t)arg1) * 0x10u) + self->f_350))) + 4u));
         *out_ecx = t2;
         *out_edx = t1;
-        t3 = (XI_AT(-24) CTkItemInfo_do_next_char_to_sq((void *)(*out_ecx), eax, t2, (uintptr_t)(&self->f_2c), t1, in_edi, (*out_edx), 0u, (uintptr_t)(&self->f_2c), &pnx_callee_eax, out_ecx, out_edx));
+        t3 = (XI_AT(-32) CTkItemInfo_do_next_char_to_sq((void *)(*out_ecx), t1, eax, t2, t1, in_edi, (*out_edx), 0u, (uintptr_t)(&self->a_2c[0]), &pnx_callee_eax, out_ecx, out_edx));
         t4 = (uintptr_t)((void *)(*out_ecx));
         t5 = (*out_edx);
         if (((uint8_t)arg2) != 0u)
@@ -43,7 +43,7 @@ void CTkItemInfo_draw_text_block_a(struct o_1013d440_0 *self, uint32_t arg1, uin
             edx = t5;
             t6 = (((uint32_t)edx & 0xffff0000u) | ((uint16_t)((((uint8_t)arg1) * 0x10u) + self->f_350))) + 4u;
             t7 = (eax & 0xffff0000u) | ((uint16_t)(self->f_34e + 0x168u));
-            (XI_AT(-32) CTkItemInfo_do_next_char_to_sq(((void *)(*out_ecx)), t7, t6, (uintptr_t)(&g_1036fd94), 0x80808080u, in_edi, (*out_edx), 0u, (uintptr_t)(&g_1036fd94), &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) CTkItemInfo_do_next_char_to_sq(((void *)(*out_ecx)), 0x80808080u, t7, t6, 0x80808080u, in_edi, (*out_edx), 0u, (uintptr_t)(&g_1036fd94), &pnx_callee_eax, out_ecx, out_edx));
         }
     }
     return;

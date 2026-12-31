@@ -14,7 +14,7 @@
 #include "FaqWndMainW_onFileViewDraw_1021ad50.h"
 #include "KaHelpMes_ResetLoadMes_10221300.h"
 
-void FaqWndMainW_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FaqWndMainW_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -333,7 +333,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
     *out_edi = xi_ld32(pnx_sp0 + (-52));
     *out_ebp = xi_ld32(pnx_sp0 + (-44));
     *out_edx = t28;
-    return;
+    return t27;
 L_1021a096: ;
 E_1021a096:
     if (edi == 1u)
@@ -400,7 +400,7 @@ E_1021a0ca:
     *out_edi = xi_ld32(pnx_sp0 + (-52));
     *out_ebp = xi_ld32(pnx_sp0 + (-44));
     *out_edx = t34;
-    return;
+    return t33;
 L_1021a103: ;
 E_1021a103:
     if ((uint16_t)eax >= 0x258u) goto L_1021a116;
@@ -413,7 +413,7 @@ E_1021a109:
     *out_edi = t37;
     *out_ebp = xi_ld32(pnx_sp0 + (-44));
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax + 1u);
 L_1021a116: ;
 E_1021a116:
     xi_st16(self + (34), (uint16_t)((uint16_t)(xi_ld16(self + (34)) + 1u)));
@@ -428,7 +428,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
     *out_edi = xi_ld32(pnx_sp0 + (-52));
     *out_ebp = xi_ld32(pnx_sp0 + (-44));
     *out_edx = t36;
-    return;
+    return t35;
 L_1021a12e: ;
 E_1021a12e:
     *out_eax = eax;
@@ -500,7 +500,7 @@ E_1021a181:
                 *out_eax = t46;
                 *out_edx = edx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-                t47 = FaqWndMainW_GetCurrentNode(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), t46, 2u, eax, 0u, 0u, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                t47 = FaqWndMainW_GetCurrentNode(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), 0u, t46, 2u, eax, 0u, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t48 = (*out_edx);
                 *out_edx = t48;
                 t49 = (FDtHistIter_IsDone(t47, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -573,7 +573,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
     *out_edi = xi_ld32(pnx_sp0 + (-52));
     *out_ebp = xi_ld32(pnx_sp0 + (-44));
     *out_edx = t57;
-    return;
+    return t56;
 L_1021a151: ;
 E_1021a151:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x103d3c84u));
@@ -602,7 +602,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
     *out_edi = xi_ld32(pnx_sp0 + (-52));
     *out_ebp = xi_ld32(pnx_sp0 + (-44));
     *out_edx = t59;
-    return;
+    return t58;
 L_1021a209: ;
 E_1021a209:
     xi_st32(pnx_sp0 + (-56), (uint32_t)(ebp));
@@ -617,7 +617,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
     *out_edi = xi_ld32(pnx_sp0 + (-52));
     *out_ebp = xi_ld32(pnx_sp0 + (-44));
     *out_edx = t61;
-    return;
+    return t60;
 L_1021a219: ;
 E_1021a219:
     if (xi_ld16(self + (842)) == 0u)
@@ -649,5 +649,5 @@ E_1021a229:
     *out_edi = loc_34;
     *out_ebp = loc_2c;
     *out_edx = edx;
-    return;
+    return eax;
 }

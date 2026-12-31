@@ -26,8 +26,10 @@
 #include "CTkPost_show_delivery_item_message_1014ca70.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void CTkPost_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkPost_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -158,7 +160,7 @@ E_1014cb92:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t8;
-    return;
+    return t7;
 L_1014cba5: ;
 E_1014cba5:
     if (xi_ld32(self + (8)) != 0u)
@@ -222,7 +224,7 @@ E_1014cbbd:
                 *out_ebx = ebx;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), eax, 0u, in_df, eax, in_ebp, ebx, edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_esp - 0xcu), eax, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), eax, 0u, in_df, eax, in_ebp, ebx, edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_esp - 0xcu), eax, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t9 = (*out_edx);
                 edx = t9;
             }
@@ -256,7 +258,7 @@ E_1014cc11:
     case 0x1014ccc6u: goto L_1014ccc6;
     default: XI_TRAP(0x1014cc11u, "switch");
     }
-    return;
+    return 0;
 L_1014cc18: ;
 E_1014cc18:
     *out_edx = edx;
@@ -295,7 +297,7 @@ E_1014cd12:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_1014cc24: ;
 E_1014cc24:
     *out_edx = edx;
@@ -347,7 +349,7 @@ L_1014cc63: ;
 E_1014cc63:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (CTkPost_PhaseAccept((uint32_t)(uintptr_t)(self), eax, edi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkPost_PhaseAccept((uint32_t)(uintptr_t)(self), eax, edi, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t24 = (*out_edx);
     edx = t24;
     goto L_1014cccd;
@@ -379,7 +381,7 @@ L_1014cc87: ;
 E_1014cc87:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (CTkPost_PhaseReject((uint32_t)(uintptr_t)(self), eax, edi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkPost_PhaseReject((uint32_t)(uintptr_t)(self), eax, edi, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t20 = (*out_edx);
     edx = t20;
     goto L_1014cccd;
@@ -395,7 +397,7 @@ L_1014cc99: ;
 E_1014cc99:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (CTkPost_PhaseDisposeAccept((uint32_t)(uintptr_t)(self), eax, edi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkPost_PhaseDisposeAccept((uint32_t)(uintptr_t)(self), eax, edi, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t18 = (*out_edx);
     edx = t18;
     goto L_1014cccd;
@@ -411,7 +413,7 @@ L_1014ccab: ;
 E_1014ccab:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (CTkPost_PhaseDisposeClear((uint32_t)(uintptr_t)(self), eax, edi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkPost_PhaseDisposeClear((uint32_t)(uintptr_t)(self), eax, edi, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t16 = (*out_edx);
     edx = t16;
     goto L_1014cccd;
@@ -436,7 +438,7 @@ E_1014ccc6:
     *out_ebx = ebx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (CTkPost_PhaseGiveup((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkPost_PhaseGiveup((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t13 = (*out_edx);
     edx = t13;
     goto L_1014cccd;

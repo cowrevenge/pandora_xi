@@ -4,7 +4,7 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "operator_delete_10311bf0.h"
 
-void YmSchedulerTask_string_scan_routine(struct o_100030c0_v5 *self, uintptr_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t YmSchedulerTask_string_scan_routine(struct o_100030c0_v5 *self, uintptr_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t af;
@@ -32,7 +32,7 @@ void YmSchedulerTask_string_scan_routine(struct o_100030c0_v5 *self, uintptr_t a
         eax = self->f_8;
         *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-        *out_eax = (XI_AT(-8) operator_delete(eax, out_eax, out_ecx));
+        *out_eax = (XI_AT(-20) operator_delete(eax, out_eax, out_ecx));
         t1 = (uint32_t)(*out_ecx);
         t2 = (uint32_t)(*out_edx);
         ecx = t1;
@@ -67,7 +67,7 @@ void YmSchedulerTask_string_scan_routine(struct o_100030c0_v5 *self, uintptr_t a
             break;
         }
     }
-    t3 = (uint32_t)(XI_AT(-28) Allocator_Generic(XI_ROOM(~((uint32_t)ecx)), out_eax, out_ecx, out_edx));
+    t3 = (uint32_t)(XI_AT(-20) Allocator_Generic(XI_ROOM(~((uint32_t)ecx)), out_eax, out_ecx, out_edx));
     t4 = (uint32_t)(*out_edx);
     self->f_8 = t3;
     if (t3 == 0u)
@@ -92,7 +92,7 @@ void YmSchedulerTask_string_scan_routine(struct o_100030c0_v5 *self, uintptr_t a
         eax = (((uint32_t)eax) & 0xffffff00u) | t5;
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

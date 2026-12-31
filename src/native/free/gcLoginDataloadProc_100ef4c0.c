@@ -27,8 +27,8 @@ void gcLoginDataloadProc(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_
       if (iVar3 == 0) {
         xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79532), (uint32_t)(0));
         uVar2 = (NetCellFont_GetRecordWordFwd(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103601bcu))) + (128)), (*out_eax), &pnx_callee_ecx, out_edx), 0u);
-        *out_eax = (gcFriendWorldNoSet(0u, 0u, uVar2), 0u);
-        *out_eax = (gcFriendChrUpdateAll(0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+        *out_eax = (gcFriendWorldNoSet(0u, uVar2, uVar2), 0u);
+        *out_eax = (gcFriendChrUpdateAll(0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       }
       else {
         if (iVar3 != 1) {
@@ -43,7 +43,7 @@ void gcLoginDataloadProc(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_
           }
           goto L_100ef535;
         }
-        iVar3 = (gcFriendChrUpdateAllCheck(0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+        iVar3 = (gcFriendChrUpdateAllCheck(0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
         if (iVar3 != 1) goto L_100ef535;
       }
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u)) + 1);

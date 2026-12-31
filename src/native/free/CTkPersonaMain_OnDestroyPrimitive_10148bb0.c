@@ -14,8 +14,8 @@ void CTkPersonaMain_OnDestroyPrimitive(uint32_t esi, uint32_t pnx_sp0_src, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272037912u, 0u, (pnx_esp - 0x8u), out_edx);
-      *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272045520u, 0u, (pnx_esp - 0x8u), out_edx);
+    *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272037912u, 0u, (pnx_sp0_src - 0xcu), out_edx);
+      *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272045520u, 0u, (pnx_sp0_src - 0xcu), out_edx);
       { uint32_t v = arg_0x0; pnx_esp = pnx_sp0_src - 0x0u; *out_esi = v; } /* pop esi */
       (CTkPersonaMain_menu_btlskill(pnx_esp, out_eax, out_edx), (*out_eax));
     return;

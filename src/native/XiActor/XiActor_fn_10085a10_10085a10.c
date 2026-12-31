@@ -19,8 +19,8 @@ void XiActor_fn_10085a10(uint32_t param_1, uint32_t in_ebp, uint32_t in_ebx, uin
 
     if ((xi_ld8(XI_PTR(unsigned char *, param_1) + (178)) & 2) != 0) {
         xi_st8(XI_PTR(unsigned char *, param_1) + (178), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, param_1) + (178)) & 0xfd));
-        *out_eax = (XiActor_XiActor_ResumeAllGenerater(0u, XI_CAST(struct XiActor *, 0u), param_1, ((*out_eax) & 253u), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
-        *out_eax = (XiActor_XiActor_ResumeAllScheduler(XI_CAST(struct XiActor *, in_esi), (*out_eax), (*out_edx), (pnx_esp - 0x4u), out_eax, out_edx), (*out_eax));
+        *out_eax = XiActor_XiActor_ResumeAllGenerater(0u, XI_CAST(struct XiActor *, param_1), param_1, ((*out_eax) & 253u), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_edi, in_esi, (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        *out_eax = XiActor_XiActor_ResumeAllScheduler(XI_CAST(struct XiActor *, in_esi), (*out_eax), (*out_edx), (pnx_sp0_src - 0x8u), out_eax, out_edx);
         pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (776))), 0x10u, 0u, 0u, 0u, 0u);
       }
       xi_st8(XI_PTR(unsigned char *, param_1) + (178), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, param_1) + (178)) & 0xfd));

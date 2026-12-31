@@ -13,7 +13,7 @@ uint32_t FsSkb__GetCurrentKeyTableData_wrapper_a(struct o_101aebe0_0 *self, uint
     r1 = (uintptr_t)((struct o_101afb80_v0 *)FsSkb__GetCurrentKeyTableData(self));
     uintptr_t edi = ((struct o_101afb80_v0 *)r1)->f_14;
     *out_edi = edi;
-    uintptr_t old = self->a_0[11].f_0;
+    uintptr_t old = self->f_2c;
     if (old == edi)
     {
         *out_esi = entry_esi;
@@ -31,7 +31,7 @@ uint32_t FsSkb__GetCurrentKeyTableData_wrapper_a(struct o_101aebe0_0 *self, uint
         *out_edi = entry_edi;
         return r2 & 0xFFFFFF00u;
     }
-    self->a_0[11].f_0 = edi;
+    self->f_2c = edi;
     *out_esi = entry_esi;
     *out_edi = entry_edi;
     return (r2 & 0xFFFFFF00u) | 1u;

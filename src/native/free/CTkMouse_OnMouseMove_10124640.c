@@ -76,7 +76,7 @@ L_1012466b: ;
         xi_st32(self + (72), (uint32_t)(0u));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = (uint32_t)(uintptr_t)((CTkMouse_SetDrawStatus(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, in_ebx, edx, in_esi, in_ebx, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t6 = (uint32_t)(uintptr_t)(CTkMouse_SetDrawStatus(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, in_ebx, edx, in_esi, in_ebx, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         eax = t6;

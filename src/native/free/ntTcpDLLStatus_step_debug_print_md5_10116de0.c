@@ -54,7 +54,7 @@ L_10116e0b: ;
     xi_st32(XI_PTR(unsigned char *, arg1) + (312), (uint32_t)(t18));
     *out_ebx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t19 = debug_print_md5(arg1, t18, ebp, edx, esi, (pnx_esp - 0xcu), &pnx_callee_ecx);
+    t19 = debug_print_md5(arg1, t18, ebp, edx, esi, (pnx_sp0_src - 0x1cu), &pnx_callee_ecx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (312), (uint32_t)(t19));
     t20 = xi_ld32(XI_PTR(unsigned char *, arg2) + (32));
     xi_st32(XI_PTR(unsigned char *, arg1) + (6688), (uint32_t)(t20));

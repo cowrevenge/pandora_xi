@@ -14,7 +14,7 @@ uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_pol_viewer_api_slo
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10d4u;
@@ -160,7 +160,7 @@ E_10214024:
     xi_st32(pnx_sp0 + (-4304), (uint32_t)(0x80404040u));
     xi_st32(pnx_sp0 + (-4308), (uint32_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10ccu);
-    (game_call_helper_indirect_h_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0x80404040u, in_af, in_cf, in_df, in_ebp, in_ebx, edi, edx, in_esi, in_of, in_pf, sf, zf, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (game_call_helper_indirect_h_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0x80404040u, in_af, in_cf, in_df, in_ebp, in_ebx, edi, edx, in_esi, in_of, in_pf, sf, zf, in_ebp, in_ebx, edi, in_esi, (pnx_sp0_src - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-4288));
     *out_esi = xi_ld32(pnx_sp0 + (-4296));
     *out_edi = xi_ld32(pnx_sp0 + (-4300));
@@ -230,7 +230,7 @@ E_10213d6e:
     xi_st8(pnx_sp0 + (-4), (uint8_t)(0u));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10ccu);
-    t5 = (uint32_t)(uintptr_t)(pol_do_sys_get_frame_delta_clamped(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4284)), t4, in_df, (uint32_t)(pnx_sp0_src + (uint32_t)(-4284)), in_ebp, in_ebx, edi, (*out_edx), in_esi, sf, zf, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t5 = (uint32_t)(uintptr_t)(pol_do_sys_get_frame_delta_clamped(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4284)), t4, in_df, (uint32_t)(pnx_sp0_src + (uint32_t)(-4284)), in_ebp, in_ebx, edi, (*out_edx), in_esi, sf, zf, in_ebp, in_ebx, edi, in_esi, (pnx_sp0_src - 0x1cu), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t6 = (*out_edx);
     if ((int32_t)t5 < 0)
     {
@@ -302,7 +302,7 @@ E_10213e1a:
     *out_eax = eax;
     *out_ecx = t16;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10ccu);
-    t17 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 4u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t17 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 4u, edx, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t18 = (*out_ecx);
     eax = t17;
     ecx = t18;
@@ -357,7 +357,7 @@ E_10213e68:
     *out_eax = eax;
     *out_ecx = t12;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10ccu);
-    t13 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 4u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t13 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 4u, edx, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_ecx);
     eax = t13;
     ecx = t14;
@@ -389,7 +389,7 @@ E_10213eed:
     xi_st32(self + (308), (uint32_t)(0u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10ccu);
-    t23 = (uint32_t)(uintptr_t)(game_forward_indirect_t_step_sys_get_frame_delta_clamped(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, edi, (*out_edx), in_esi, edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t23 = (uint32_t)(uintptr_t)(game_forward_indirect_t_step_sys_get_frame_delta_clamped(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, edi, (*out_edx), in_esi, edi, in_esi, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t24 = (*out_edx);
     xi_st32(self + (304), (uint32_t)(t23));
     if ((int32_t)t23 < 0)
@@ -458,7 +458,7 @@ E_10213fc9:
             *out_eax = eax;
             *out_ecx = ecx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10ccu);
-            t34 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 5u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t34 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 5u, edx, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t35 = (*out_ecx);
             eax = t34;
             ecx = t35;
@@ -483,7 +483,7 @@ E_10213fb2:
             *out_eax = eax;
             *out_ecx = ecx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10ccu);
-            t31 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 6u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t31 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 6u, edx, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t32 = (*out_ecx);
             eax = t31;
             ecx = t32;
@@ -511,7 +511,7 @@ E_10213f94:
         *out_eax = eax;
         *out_ecx = ecx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10ccu);
-        t28 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 5u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t28 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 5u, edx, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t29 = (*out_ecx);
         eax = t28;
         ecx = t29;

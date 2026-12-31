@@ -72,13 +72,13 @@ L_1011d333:;
     {
         goto L_1011d345;
     }
-    if (((struct o_10064440_v2 *)ecx)[1].f_0 != 0u)
+    if (((struct o_10004f10_v366 *)ecx)[1].f_0 != 0u)
     {
-        eax = (eax & 0xffffff00u) | ((struct o_10064440_v2 *)ecx)[1].f_0;
-        ecx = (uintptr_t)((((struct o_10064440_v2 *)ecx) + (1)));
+        eax = (eax & 0xffffff00u) | ((struct o_10004f10_v366 *)ecx)[1].f_0;
+        ecx = (uintptr_t)((((struct o_10004f10_v366 *)ecx) + (1)));
         goto L_1011d333;
     }
-    eax = (eax & 0xffffff00u) | ((struct o_10064440_v2 *)ecx)[1].f_0;
+    eax = (eax & 0xffffff00u) | ((struct o_10004f10_v366 *)ecx)[1].f_0;
     return (eax & 0xffffff00u) | 1u;
 L_1011d345:;
     return eax & 0xffffff00u;

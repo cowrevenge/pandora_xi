@@ -95,7 +95,7 @@ L_10324e6b: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t10 = fn_10317500(XI_CAST(unsigned char *, (*out_ecx)), esi + 1u, eax, edi, edx, (pnx_esp - 0x10u), &pnx_callee_edi);
+        t10 = fn_10317500(XI_CAST(unsigned char *, (*out_ecx)), esi + 1u, eax, edi, edx, (pnx_sp0_src - 0x24u), &pnx_callee_edi);
         t11 = (*out_ecx);
         t12 = (*out_edx);
         *out_ecx = t11;

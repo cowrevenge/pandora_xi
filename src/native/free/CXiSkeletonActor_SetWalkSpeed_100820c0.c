@@ -4,7 +4,7 @@
 
 void CXiSkeletonActor_SetWalkSpeed(struct o_100820c0_0 *param_1, uintptr_t param_2)
 {
-    param_1->a_34[26].f_0 = param_2;
+    param_1->a_34[26] = param_2;
     return;
 }
 

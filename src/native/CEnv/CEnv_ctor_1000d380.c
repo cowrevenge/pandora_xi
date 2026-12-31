@@ -7,7 +7,7 @@ void CEnv_ctor(struct o_1000d380_0 *param_1, uintptr_t *out_eax, uintptr_t *out_
 {
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_esi = (*out_ecx);
+    *out_esi = (uint32_t)(*out_ecx);
     *out_eax = 0u;
     param_1->f_0 = (uintptr_t)c_10329a9c;
     param_1->f_8 = (uint8_t)0;

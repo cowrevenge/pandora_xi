@@ -26,10 +26,10 @@ void png_info_init_3(void *self, uintptr_t *arg1, uint32_t arg2, uintptr_t in_ed
     {
         eax = *arg1;
         *out_eax = eax;
-        t1 = ((XI_AT(-8) png_destroy_struct(eax, (*out_eax), out_ecx, out_edx)), 0u);
+        t1 = ((XI_AT(-16) png_destroy_struct(eax, (*out_eax), out_ecx, out_edx)), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
-        t4 = ((XI_AT(-16) png_create_struct(2u, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
+        t4 = ((XI_AT(-20) png_create_struct(2u, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
         t5 = (*out_edx);
         *arg1 = t4;
         ecx = eax;

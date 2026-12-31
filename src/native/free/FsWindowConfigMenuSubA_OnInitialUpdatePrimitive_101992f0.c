@@ -19,8 +19,8 @@ void FsWindowConfigMenuSubA_OnInitialUpdatePrimitive(struct o_101992f0_0 *param_
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t uVar1;
-    uVar1 = menu_conf3win_fn_101addc0(-12, 0x646e6977, 0x19b, (uintptr_t)param_1, (*out_edx), &pnx_callee_eax, out_edx, 0x646e6977, 0x19b);
-    param_1->a_0[10].f_0 = uVar1;
+    uVar1 = menu_conf3win_fn_101addc0(-16, 0x646e6977, 0x19b, (uintptr_t)param_1, (*out_edx), &pnx_callee_eax, out_edx, 0x646e6977, 0x19b);
+    param_1->f_28 = uVar1;
     return;
 }
 

@@ -84,7 +84,7 @@ L_100fe3c0: ;
         goto L_100fe42c;
     }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(arg4 + 0xcu, arg6, arg7, (pnx_esp - 0x10u), arg4 + 0xcu, arg6);
+    t3 = item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(arg7, arg6, arg7, (pnx_esp - 0x10u), arg4 + 0xcu, arg6);
     return t3;
 L_100fe3e7: ;
     return xi_ld8(XI_PTR(unsigned char *, arg4) + (12)) != 0u;
@@ -96,7 +96,7 @@ L_100fe3f6: ;
         goto L_100fe42c;
     }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(arg4 + 0xau, arg6, arg7, (pnx_esp - 0x10u), arg4 + 0xau, arg6);
+    t2 = item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(arg7, arg6, arg4 + 0xau, (pnx_esp - 0x10u), arg4 + 0xau, arg6);
     return t2;
 L_100fe41d: ;
     return xi_ld8(XI_PTR(unsigned char *, arg4) + (10)) != 0u;

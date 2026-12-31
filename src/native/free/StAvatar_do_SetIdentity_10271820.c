@@ -10,8 +10,12 @@
 #include "sqgxMatrixUpdate_10284430.h"
 #include "sqgxShapeBegin_1028b000.h"
 
-void StAvatar_do_SetIdentity(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t StAvatar_do_SetIdentity(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -466,7 +470,7 @@ E_10271b2e:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x5cu;
-    t77 = (game_in_file_sqshDraw_shared_step_a(0x1099afb8u, 0x18u), 0u);
+    t77 = (game_in_file_sqshDraw_shared_step_a(0x1099afb8u, 0x18u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t78 = (*out_ecx);
     t79 = (*out_edx);
     eax = t77;
@@ -502,5 +506,5 @@ E_10271b4a:
     *out_esi = xi_ld32(pnx_sp0 + (-68));
     *out_edi = xi_ld32(pnx_sp0 + (-72));
     *out_edx = edx;
-    game_in_file_sqshDraw_shared_step(eax, 0u, 0u, esi, pnx_esp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    return game_in_file_sqshDraw_shared_step(eax, 0u, 0u, esi, pnx_esp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));        
 }

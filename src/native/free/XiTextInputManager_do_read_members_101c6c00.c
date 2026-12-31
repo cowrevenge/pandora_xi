@@ -22,8 +22,8 @@ void XiTextInputManager_do_read_members(uint32_t param_1, struct o_101c6c00_1 *i
     uintptr_t uVar1;
     uVar1 = 0;
     *out_eax = XiTextInputManager_XiTextInputManager_read_members((struct o_101c68e0_0 *)in_ecx);
-    *out_eax = XiTextInputContext_getString(-4, uVar1, (*out_edx), 0u, (*out_eax), (*out_edx), out_eax, out_edx);
-    *out_eax = ((XI_AT(-8) XiTextInputManager_XiTextInputManager_is_context_active((struct o_101c68f0_0 *)in_esi, param_1)), 0u);
+    *out_eax = XiTextInputContext_getString(-12, uVar1, 0u, 0u, (*out_eax), (*out_edx), out_eax, out_edx);
+    *out_eax = ((XI_AT(-12) XiTextInputManager_XiTextInputManager_is_context_active((struct o_101c68f0_0 *)in_esi, param_1)), 0u);
     return;
 }
 

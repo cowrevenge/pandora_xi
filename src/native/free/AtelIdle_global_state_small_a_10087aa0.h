@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void AtelIdle_global_state_small_a(uint32_t arg1, uint32_t in_eax);
+uint32_t AtelIdle_global_state_small_a(uint32_t arg1, uint32_t in_eax);

@@ -21,9 +21,9 @@ void menu_itemctrl_fn_101dd520(uintptr_t param_1, uint32_t param_2, uint32_t par
         pbVar6 = (uintptr_t)((struct o_101dd520_v4 *)pbVar7);
         do
         {
-            bVar1 = ((struct o_10065910_v9 *)pbVar2)->f_0;
-            bVar8 = bVar1 < ((struct o_10065910_v9 *)pbVar6)->f_0;
-            if (bVar1 != ((struct o_10065910_v9 *)pbVar6)->f_0)
+            bVar1 = ((struct o_100024f0_v25 *)pbVar2)->f_0;
+            bVar8 = bVar1 < ((struct o_100024f0_v25 *)pbVar6)->f_0;
+            if (bVar1 != ((struct o_100024f0_v25 *)pbVar6)->f_0)
             {
             L_101dd570:;
                 iVar3 = (1 - ((uint32_t)bVar8)) - ((uint32_t)(bVar8 != 0));
@@ -33,14 +33,14 @@ void menu_itemctrl_fn_101dd520(uintptr_t param_1, uint32_t param_2, uint32_t par
             {
                 break;
             }
-            bVar1 = ((struct o_10065910_v9 *)pbVar2)->f_1;
-            bVar8 = bVar1 < ((struct o_10065910_v9 *)pbVar6)->f_1;
-            if (bVar1 != ((struct o_10065910_v9 *)pbVar6)->f_1)
+            bVar1 = ((struct o_100024f0_v25 *)pbVar2)->f_1;
+            bVar8 = bVar1 < ((struct o_100024f0_v25 *)pbVar6)->f_1;
+            if (bVar1 != ((struct o_100024f0_v25 *)pbVar6)->f_1)
             {
                 goto L_101dd570;
             }
-            pbVar2 = (uintptr_t)((((struct o_10065910_v9 *)pbVar2) + (1)));
-            pbVar6 = (uintptr_t)((((struct o_10065910_v9 *)pbVar6) + (1)));
+            pbVar2 = (uintptr_t)((((struct o_100024f0_v25 *)pbVar2) + (1)));
+            pbVar6 = (uintptr_t)((((struct o_100024f0_v25 *)pbVar6) + (1)));
         }
         while (bVar1 != 0);
         iVar3 = 0;

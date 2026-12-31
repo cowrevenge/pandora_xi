@@ -5,19 +5,19 @@
 uintptr_t DmsgText_GetRowInfo(struct o_10257ca0_0 *self, uintptr_t *arg1, uintptr_t arg2, uintptr_t *out_edx)
 {
     uintptr_t eax;
-    struct o_10257ca0_v5 *edx;
+    uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    if (self->f_4->f_20 == 0)
+    if (((struct o_10257ca0_v5 *)self->f_4)->f_20 == 0)
     {
         edx = self->f_4;
         goto L_10257cc1;
     }
-    eax = self->f_4->f_20;
+    eax = ((struct o_10257ca0_v5 *)self->f_4)->f_20;
     t1 = ((uint32_t)eax * (uint32_t)arg2) + 0x40u;
     *arg1 = t1;
     *out_edx = (uintptr_t)arg1;
-    return self->f_4->f_20;
+    return ((struct o_10257ca0_v5 *)self->f_4)->f_20;
 L_10257cc1:;
     if (self->f_c != 0)
     {
@@ -25,10 +25,10 @@ L_10257cc1:;
         goto L_10257cce;
     }
     eax = (uintptr_t)self->f_c;
-    *out_edx = (uintptr_t)edx;
+    *out_edx = edx;
     return 0xffffffffu;
 L_10257cce:;
-    t2 = (edx->f_18 + edx->f_1c) + ((struct o_10257ca0_v9 *)eax)->a_0[(int32_t)((uint32_t)arg2)].f_0;
+    t2 = (((struct o_10257ca0_v5 *)edx)->f_18 + ((struct o_10257ca0_v5 *)edx)->f_1c) + ((struct o_10257ca0_v9 *)eax)->a_0[(int32_t)((uint32_t)arg2)].f_0;
     *arg1 = t2;
     *out_edx = (uintptr_t)arg1;
     return self->f_c->a_0[(int32_t)((uint32_t)arg2)].f_4;

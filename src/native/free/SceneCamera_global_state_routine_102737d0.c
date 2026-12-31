@@ -7,10 +7,10 @@ uintptr_t SceneCamera_global_state_routine(uint32_t arg1, uint32_t arg2, uintptr
     uintptr_t eax = 0u;
     if (arg2 != 0xffffffffu)
     {
-        eax = (uintptr_t)(&(*((struct o_n7923 **)&g_1099b13c.f_48))->a_4[(int32_t)(((int32_t)arg1) >> 0x10u)].f_24->a_0[(uint16_t)arg1]);
+        eax = (uintptr_t)(&(*((struct o_n16477 **)&g_1099b13c.f_48))->a_4[(int32_t)(((int32_t)arg1) >> 0x10u)].f_24->a_0[(uint16_t)arg1]);
         goto L_1027380a;
     }
-    eax = (uintptr_t)(&(*((struct o_n7923 **)&g_1099b13c.f_48))->a_4[(int32_t)(((int32_t)arg1) >> 0x10u)].f_24->a_0[(uint16_t)arg1]);
+    eax = (uintptr_t)(&(*((struct o_n16477 **)&g_1099b13c.f_48))->a_4[(int32_t)(((int32_t)arg1) >> 0x10u)].f_24->a_0[(uint16_t)arg1]);
     ((struct o_102737d0_v5 *)eax)->f_8c = (uint32_t)(((struct o_102737d0_v5 *)eax)->f_8c ^ 1u);
     *out_edx = ((uint32_t)(((int32_t)arg1) >> 0x10u)) * 0xbu;
     return (uintptr_t)((struct o_102737d0_v5 *)eax);

@@ -140,7 +140,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t29));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t27));
     *out_eax = t31;
-    t32 = ZoneMap_QueryBoxHeightGlobal(t27, t29, t31, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), eax, (pnx_esp - 0x14u));
+    t32 = ZoneMap_QueryBoxHeightGlobal((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t27, t29, t31, eax, (pnx_esp - 0x14u));
     if ((uint8_t)t32 == 1u)
     {
         t33 = xi_ld32(pnx_sp0 + (-4));

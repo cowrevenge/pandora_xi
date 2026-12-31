@@ -5,7 +5,7 @@
 #include "CBaseList_GetHeadPositionI_10269b60.h"
 #include "CBaseList_GetNextI_10269b90.h"
 
-uint32_t CBaseList_AddTail_list(struct o_10269d90_0 *self, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t CBaseList_AddTail_list(struct o_10269320_v190 *self, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -48,7 +48,7 @@ uint32_t CBaseList_AddTail_list(struct o_10269d90_0 *self, uintptr_t in_edi, uin
 L_10269da7:;
     l_c = (uintptr_t)(&a_4);
     *out_edx = edx;
-    t4 = (uintptr_t)(CBaseList_GetNextI(&a_4, &pnx_callee_eax), ((struct o_10269cb0_7 *)pnx_callee_eax));
+    t4 = (uintptr_t)(CBaseList_GetNextI(&a_4, &pnx_callee_eax), ((struct o_10261e70_v68 *)pnx_callee_eax));
     t5 = (*out_edx);
     l_c = t4;
     t6 = ((XI_AT(-16) CBaseList_AddTailI(0u, (struct o_10269cb0_1 *)self, t4, t5, in_esi, (struct o_10269cb0_1 *)in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
@@ -77,4 +77,4 @@ L_10269dd1:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseList_AddTail_list(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a4) CBaseList_AddTail_list((struct o_10269d90_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define CBaseList_AddTail_list(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a4) CBaseList_AddTail_list((struct o_10269320_v190 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

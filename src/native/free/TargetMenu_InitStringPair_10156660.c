@@ -65,7 +65,7 @@ L_101566ad: ;
     return;
 L_101566ba: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = text_is_vowel(XI_CAST(unsigned char *, (*out_ecx)), arg2, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = text_is_vowel(XI_CAST(unsigned char *, (*out_ecx)), arg2, (*out_edx), (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(self + (24), (uint32_t)(t4));
 L_101566c6: ;
     return;

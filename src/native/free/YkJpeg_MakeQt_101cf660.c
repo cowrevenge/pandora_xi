@@ -7,6 +7,8 @@
 
 void YkJpeg_MakeQt(unsigned char *self, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -99,7 +101,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t8 = (*out_edx);
     *out_ebx = (uint32_t)(uintptr_t)(0xfffff9a4u - (uint32_t)(uintptr_t)(self));
     *out_edx = t8;
-    t9 = (JpegScreenshot_PutWordBE((uint32_t)(uintptr_t)(xi_ld32(self + (8))), esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (JpegScreenshot_PutWordBE(0x43u, esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_edx);
     *out_ebx = (uint32_t)(uintptr_t)(0xfffff9a4u - (uint32_t)(uintptr_t)(self));
     t11 = (YkJpgBit_WriteByte((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0u), 0u);
@@ -129,7 +131,7 @@ L_101cf74b: ;
     t16 = (*out_edx);
     *out_ebx = (uint32_t)(uintptr_t)(0xfffff9a4u - (uint32_t)(uintptr_t)(self));
     *out_edx = t16;
-    t17 = (JpegScreenshot_PutWordBE((uint32_t)(uintptr_t)(xi_ld32(self + (8))), esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (JpegScreenshot_PutWordBE(0x43u, esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t18 = (*out_edx);
     *out_ebx = (uint32_t)(uintptr_t)(0xfffff9a4u - (uint32_t)(uintptr_t)(self));
     *out_edx = t18;

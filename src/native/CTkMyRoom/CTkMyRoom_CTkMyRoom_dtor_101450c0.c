@@ -10,7 +10,7 @@ void CTkMyRoom_CTkMyRoom_dtor(struct o_101450c0_0 *self, uint32_t in_eax, uint32
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t *t1;
-    struct o_101450c0_v28 *t10;
+    struct o_10114e30_v25 *t10;
     uintptr_t t11;
     uintptr_t t12;
     uint32_t *t13;
@@ -76,9 +76,9 @@ void CTkMyRoom_CTkMyRoom_dtor(struct o_101450c0_0 *self, uint32_t in_eax, uint32
     {
         ecx = (uintptr_t)g_105782b8;
         *out_eax = eax;
-        *out_edx = (uintptr_t)(*((struct o_101450c0_v28 **)ecx));
-        t10 = *((struct o_101450c0_v28 **)ecx);
-        t11 = XI_CALL_AT(-8, (uintptr_t)t10->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101450c0_v28 **)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)(*((struct o_10114e30_v25 **)ecx));
+        t10 = *((struct o_10114e30_v25 **)ecx);
+        t11 = XI_CALL_AT(-8, (uintptr_t)t10->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10114e30_v25 **)ecx), (uintptr_t)1u);
         t12 = (*out_edx);
         g_105782b8 = 0;
         eax = t11;
@@ -87,10 +87,10 @@ void CTkMyRoom_CTkMyRoom_dtor(struct o_101450c0_0 *self, uint32_t in_eax, uint32
     if (g_105782c8 != 0)
     {
         ecx = (uintptr_t)g_105782c8;
-        *out_eax = (uintptr_t)((struct o_101450c0_v17 *)ecx)->f_0;
+        *out_eax = (uintptr_t)((struct o_101450c0_v33 *)ecx)->f_0;
         *out_edx = edx;
-        t13 = ((struct o_101450c0_v17 *)ecx)->f_0;
-        t14 = XI_CALL_AT(-8, (uintptr_t)(*t13), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101450c0_v17 *)ecx), (uintptr_t)1u);
+        t13 = ((struct o_101450c0_v33 *)ecx)->f_0;
+        t14 = XI_CALL_AT(-8, (uintptr_t)(*t13), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101450c0_v33 *)ecx), (uintptr_t)1u);
         t15 = (*out_edx);
         g_105782c8 = 0;
         eax = t14;
@@ -111,10 +111,10 @@ void CTkMyRoom_CTkMyRoom_dtor(struct o_101450c0_0 *self, uint32_t in_eax, uint32
     if (g_105782d0 != 0)
     {
         ecx = (uintptr_t)g_105782d0;
-        *out_eax = (uintptr_t)((struct o_101450c0_v17 *)ecx)->f_0;
+        *out_eax = (uintptr_t)((struct o_101450c0_v33 *)ecx)->f_0;
         *out_edx = edx;
-        t19 = ((struct o_101450c0_v17 *)ecx)->f_0;
-        t20 = XI_CALL_AT(-8, (uintptr_t)(*t19), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101450c0_v17 *)ecx), (uintptr_t)1u);
+        t19 = ((struct o_101450c0_v33 *)ecx)->f_0;
+        t20 = XI_CALL_AT(-8, (uintptr_t)(*t19), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101450c0_v33 *)ecx), (uintptr_t)1u);
         t21 = (*out_edx);
         g_105782d0 = 0;
         eax = t20;

@@ -34,9 +34,9 @@ uint32_t font_glyph_bridge(uint32_t param_1, uint32_t param_2, uint32_t param_3,
       }
       if ((((XI_GLOBAL(uint32_t, 0x10621934u)) != (uint32_t)0x0) && (sVar2 < 0x2144)) &&
          ((int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10621934u)) + (0)) + -0x8454 + sVar2 * 4)) != 0)) {
-        *out_eax = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (XI_GLOBAL(uint32_t, 0x104e1b88u)), (XI_GLOBAL(uint32_t, 0x104e1b8cu)), 0x80808080, 0, 0, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x18u), 0, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+        *out_eax = YmMenuShape_Draw(0u, (*out_ecx), 0u, (*out_ecx), (XI_GLOBAL(uint32_t, 0x104e1b88u)), 0x80808080, 0, 0, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x18u), 0, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       }
-      *out_eax = (Gfx_SetAdditiveBlend(0u, 0u, out_eax, out_edx), (*out_eax));
+      *out_eax = Gfx_SetAdditiveBlend(0u, 0u, out_eax, out_edx);
       return font_moji_shape_get(XI_CAST(unsigned char *, param_2), 0u, 0u, 0u, (*out_edx), 0u, pnx_esp, out_eax, out_edx, &pnx_callee_esi);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */

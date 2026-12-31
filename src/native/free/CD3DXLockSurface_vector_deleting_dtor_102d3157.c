@@ -28,7 +28,7 @@ uint32_t eax = in_eax;
     if ((arg1 & 2u) == 0u)
     {
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t6 = (uint32_t)(uintptr_t)(CD3DXLockSurface_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0u, in_edi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
+    t6 = (uint32_t)(uintptr_t)(CD3DXLockSurface_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0u, in_edi, in_esi, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         if (!(arg1 & 1u))
@@ -52,7 +52,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = xi_ld32(self + (-4));
         *out_eax = in_eax;
         pnx_esp = pnx_sp0_src - 0x8u;
-    t2 = (uint32_t)(uintptr_t)((eh_vector_constructor_iterator(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), 0x10u, t1, 0x102e1021u, in_edi, in_edx, in_esi, in_fs_base, (pnx_esp - 0x14u), (uint32_t)(uintptr_t)(self), t1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t2 = (uint32_t)(uintptr_t)((eh_vector_constructor_iterator(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x102e1021u, 0x10u, t1, 0x102e1021u, in_edi, in_edx, in_esi, in_fs_base, (pnx_sp0_src - 0x20u), (uint32_t)(uintptr_t)(self), t1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         if (!(arg1 & 1u))

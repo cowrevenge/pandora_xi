@@ -20,8 +20,8 @@ void YkWindows_AddMessage32(uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, 
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_ecx = g_10578158;
-    *out_eax = CTkMsgWinData_CTkMsgWinData_AddErrMsg(-8, 0x0u, 0u, (*out_ecx), 32u, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_edi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    *out_ecx = (uintptr_t)g_10578158;
+    *out_eax = CTkMsgWinData_CTkMsgWinData_AddErrMsg(-8, 0x0u, (uintptr_t)((struct o_100024f0_v63 *)(*out_ecx)), 32u, 32u, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_edi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     return;
 }
 

@@ -43,7 +43,7 @@ uint32_t MenuPanels_ReadChunk(uintptr_t arg1, uintptr_t in_edx, uintptr_t in_esi
     *out_eax = eax;
     t1 = Scene_GetTableValue(-8, 0x5au, in_edx, out_edx);
     t2 = (uint32_t)(*out_edx);
-    t3 = TextInputFiles_ForwardOrExit(-20, 0x0u, g_10662dcc, t1, (uintptr_t)(&g_10668cc8), 0x200u, arg1, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi);
+    t3 = TextInputFiles_ForwardOrExit(-20, 0x0u, g_10662dcc, arg1, t1, (uintptr_t)(&g_10668cc8), 0x200u, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi);
     if (((int32_t)t3) >= 0)
     {
         eax = t3;

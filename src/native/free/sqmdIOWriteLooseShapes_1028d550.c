@@ -156,7 +156,7 @@ E_1028d5a7:
             *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t3 = sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper(XI_CAST(unsigned char *, (*out_ecx)), edi, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), edi, edx, esi, (pnx_esp - 0x1cu), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t3 = sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper(XI_CAST(unsigned char *, (*out_ecx)), edi, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), edi, edx, esi, (pnx_esp - 0x1cu), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t4 = (*out_ecx);
             t5 = (*out_edx);
             if (t3 != 0u)

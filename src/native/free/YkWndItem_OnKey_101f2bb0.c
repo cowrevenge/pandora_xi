@@ -374,7 +374,7 @@ E_101f2d0f:
             *out_edi = edi;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-            t39 = (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578204u))), eax, loc_28, loc_24, 0u, 0u, 0u, 0u, ebx, edi, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            t39 = (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578204u))), 0u, 0u, 0u, 0u, eax, loc_28, loc_24, ebx, edi, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t40 = (*out_edx);
             eax = t39;
             edx = t40;

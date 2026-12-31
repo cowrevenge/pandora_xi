@@ -22,7 +22,7 @@ void format_copyright_line(uintptr_t in_ebp, uintptr_t in_esi, uintptr_t *out_ea
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = ((XI_AT(-4) YkGetYear(out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
-    *out_eax = ((uint32_t)fn_10312031(-16, 0x0u, (uintptr_t)(&g_10663078), (uintptr_t)(&g_1037e88c), (uintptr_t)(&g_1037e88c), in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_1037e88c), (uintptr_t)(&g_1037e88c)));
+    *out_eax = ((uint32_t)fn_10312031(-16, 0x0u, (*out_ecx), (uintptr_t)(&g_10663078), (uintptr_t)(&g_1037e88c), in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_10663078), (uintptr_t)(&g_1037e88c)));
     *out_eax = (uintptr_t)(&g_10663078);
     return;
 }

@@ -1,80 +1,111 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101420d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101420d0 */
+#define XI_TYPED
 #include "menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_101420d0.h"
-#include "XiActorHandle_GetActor_10081550.h"
 #include "YmScheduler_LoadAndExecute_10062e20.h"
-#include "menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job_100fd3d0.h"
-#include "zone_is_monstrosity_lobby_10141b80.h"
 
-uint32_t menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(unsigned char *self, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: XiActorHandle_GetActor */
+#ifdef XI_JUDGE32
+#include "XiActorHandle_GetActor_10081550.h"
+#ifdef XI_STACK
+#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#else
+#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#endif
+#else
+extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
+#endif
+/* not converted yet: menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job */
+#ifdef XI_JUDGE32
+#include "menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job_100fd3d0.h"
+#ifdef XI_STACK
+#define menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7)))
+#else
+#define menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7)))
+#endif
+#else
+extern uintptr_t menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#define menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job(sp, ...) (menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job)(__VA_ARGS__)
+#endif
+/* not converted yet: zone_is_monstrosity_lobby */
+#ifdef XI_JUDGE32
+#include "zone_is_monstrosity_lobby_10141b80.h"
+#define zone_is_monstrosity_lobby() ((uintptr_t)(uint32_t)(zone_is_monstrosity_lobby)())
+#else
+extern uintptr_t zone_is_monstrosity_lobby(void);
+#endif
+uint32_t menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(uintptr_t self, uint32_t in_df, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = 0u;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax = 0u;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t10;
-    uint32_t t2;
+    uintptr_t t10;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if ((XI_GLOBAL(uint16_t, 0x1057825cu)) != 0u)
+    uintptr_t t8;
+    uintptr_t t9;
+    if (g_1057825c.f_0_2 != 0u)
     {
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x1057825cu)));
-        *out_ecx = ecx;
+        ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffff0000u) | g_1057825c.f_0_2));
+        *out_ecx = (uint32_t)ecx;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = zone_is_monstrosity_lobby();
+        t1 = ((uint32_t)zone_is_monstrosity_lobby());
         t2 = (*out_ecx);
-        t3 = (*out_edx);
-        if ((uint8_t)t1 != 0u)
+        t3 = (uint32_t)(*out_edx);
+        if (((uint8_t)t1) != 0u)
         {
             eax = t1;
             ecx = t2;
             edx = t3;
-            t4 = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10578260u));
-            t5 = (edx & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x1057825eu));
+            t4 = (((uint32_t)eax) & 0xffffff00u) | g_10578260;
+            t5 = (((uint32_t)edx) & 0xffff0000u) | (*((uint16_t *)&g_1057825c.p_2));
             *out_edx = t5;
-    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t6 = menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job(ecx, t5, in_df, eax, edi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx));
-            t7 = (*out_edx);
-            if ((XI_GLOBAL(uint8_t, 0x1057825cu)) & 1u)
+            t6 = ((uint32_t)menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job(-24, (uintptr_t)(&g_10578262), (uintptr_t)(&g_1057827a), in_df, (uint32_t)eax, edi, 0u, out_ecx));
+            t7 = (uint32_t)(*out_edx);
+            if (g_1057825c.f_0_1 & 1u)
             {
                 edx = t7;
                 *out_edx = edx;
-        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t8 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                t8 = XiActorHandle_GetActor(-4, (uintptr_t)(&g_1047d600), edx, 0u, &pnx_callee_eax, out_edx);
                 t9 = (*out_ecx);
                 t10 = (*out_edx);
-                if (t8 != 0u)
+                if (t8 != 0)
                 {
                     eax = t8;
                     ecx = t9;
                     edx = t10;
-            pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                    (YmScheduler_LoadAndExecute(0x113bdu, 0x72617473u, eax, eax, 0u, 0u, 0u, edi, edx, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
-                    XI_GLOBAL(uint8_t, 0x105782abu) = (uint8_t)(1u);
-;
+                    (XI_AT(-24) YmScheduler_LoadAndExecute(eax, 0u, 0x113bdu, 0x72617473u, eax, 0u, 0u, edi, edx, 0u, 0u, &pnx_callee_eax, out_edx));
+                    g_105782ab = (uint8_t)1u;
                 }
             }
         }
-        XI_GLOBAL(uint16_t, 0x1057825cu) = (uint16_t)(0u);
-;
-        edi = 0x10578262u;
+        g_1057825c.f_0_2 = (uint16_t)0u;
+        edi = (uintptr_t)(&g_10578262);
         eax = 0u;
         ecx = 6u;
-        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+        while ((uint32_t)ecx)
+        {
+            *((uint32_t *)edi) = (uint32_t)eax;
+            edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+            ecx--;
+        }
     }
-    XI_GLOBAL(uint16_t, 0x105782a8u) = (uint16_t)(0x1eu);
-;
-    XI_GLOBAL(uint8_t, 0x105782aau) = (uint8_t)(0u);
-;
-    return (uint32_t)(eax);
+    g_105782a8 = (uint16_t)0x1eu;
+    g_105782aa = (uint8_t)0u;
+    return (uint32_t)eax;
 }
+
+#undef XiActorHandle_GetActor
+#undef menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job
+#undef zone_is_monstrosity_lobby
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(a0, a1, a2, a3, a4, a5) (XI_SP(a3) menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

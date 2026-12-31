@@ -12,7 +12,7 @@
 #else
 extern void menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_a(uintptr_t);
 #endif
-void menu_mp_mnnm_OnInitialUpdatePrimitive(void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t menu_mp_mnnm_OnInitialUpdatePrimitive(void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -31,7 +31,7 @@ void menu_mp_mnnm_OnInitialUpdatePrimitive(void *self, uint32_t in_edx, uintptr_
     struct o_10142280_v12 *t4;
     uint32_t t5;
     uint32_t t6;
-    struct o_10142280_v19 *t7;
+    struct o_100371c0_v20 *t7;
     uint32_t t8;
     uint32_t t9;
     if (g_10578284 != 0)
@@ -70,7 +70,7 @@ void menu_mp_mnnm_OnInitialUpdatePrimitive(void *self, uint32_t in_edx, uintptr_
     {
         *out_ecx = ecx;
         *out_edx = edx;
-        t7 = ((struct o_10142280_v19 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(0x14u), out_eax, out_ecx, out_edx)));
+        t7 = ((struct o_100371c0_v20 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(0x14u), out_eax, out_ecx, out_edx)));
         t8 = (uint32_t)(*out_ecx);
         t9 = (uint32_t)(*out_edx);
         if (t7 == 0)
@@ -83,9 +83,9 @@ void menu_mp_mnnm_OnInitialUpdatePrimitive(void *self, uint32_t in_edx, uintptr_
         {
             eax = (uintptr_t)t7;
             edx = t9;
-            *out_eax = (uintptr_t)((struct o_10142280_v19 *)eax);
+            *out_eax = (uintptr_t)((struct o_100371c0_v20 *)eax);
             *out_edx = edx;
-            t10 = (menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step((struct o_101433c0_0 *)((struct o_10142280_v19 *)eax)), (struct o_10142310_v12 **)0);
+            t10 = (menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step((struct o_10037020_1 *)((struct o_100371c0_v20 *)eax)), (struct o_10142310_v12 **)0);
             t11 = (uint32_t)(*out_ecx);
             t12 = (uint32_t)(*out_edx);
             g_1057828c = t10;
@@ -114,15 +114,15 @@ void menu_mp_mnnm_OnInitialUpdatePrimitive(void *self, uint32_t in_edx, uintptr_
     t16 = (uint32_t)(*out_edx);
     g_10578288 = (struct o_10142310_v17 *)t15;
     *out_edx = t16;
-    return;
+    return (uintptr_t)t15;
 L_10142302:;
     g_10578288 = 0;
 L_1014230c:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_a
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_mp_mnnm_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5) (XI_SP(a2) menu_mp_mnnm_OnInitialUpdatePrimitive((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define menu_mp_mnnm_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) menu_mp_mnnm_OnInitialUpdatePrimitive((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

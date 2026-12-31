@@ -18,7 +18,7 @@ void FsLanguageConfigEngMenu_FsLanguageConfigEngMenu_deleting_dtor(uintptr_t par
     *out_eax = (FsLanguageConfigMenu_dtor(param_1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx), 0u);
     if ((param_2 & 1) != 0)
     {
-        *out_eax = (XI_AT(-8) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
+        *out_eax = (XI_AT(-12) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
     }
     *out_eax = param_1;
     return;

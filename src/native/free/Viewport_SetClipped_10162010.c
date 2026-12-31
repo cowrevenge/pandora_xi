@@ -7,12 +7,12 @@
 #ifdef XI_JUDGE32
 #include "KO_MapLocation_fn_10009dc0_10009dc0.h"
 #ifdef XI_STACK
-#define KO_MapLocation_fn_10009dc0(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12) (KO_MapLocation_fn_10009dc0)((a0), (struct KO_MapLocation *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12))
+#define KO_MapLocation_fn_10009dc0(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(KO_MapLocation_fn_10009dc0)((a0), (struct KO_MapLocation *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
 #else
-#define KO_MapLocation_fn_10009dc0(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12) (KO_MapLocation_fn_10009dc0)((a0), (struct KO_MapLocation *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12))
+#define KO_MapLocation_fn_10009dc0(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(KO_MapLocation_fn_10009dc0)((a0), (struct KO_MapLocation *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
 #endif
 #else
-extern void KO_MapLocation_fn_10009dc0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+extern uintptr_t KO_MapLocation_fn_10009dc0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define KO_MapLocation_fn_10009dc0(sp, ...) (KO_MapLocation_fn_10009dc0)(__VA_ARGS__)
 #endif
 uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
@@ -33,7 +33,7 @@ uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2
     uintptr_t edi = in_edi;
     uintptr_t edx;
     uintptr_t esi = in_esi;
-    struct o_10162010_v64 *t1;
+    struct o_1000aea0_v291 *t1;
     uintptr_t t2;
     switch (pnx_entry)
     {
@@ -161,15 +161,15 @@ uintptr_t Viewport_SetClipped(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2
             break;
     }
 E_10162010:;
-    t1 = (CAcc_fn_10009e00((struct o_10009e00_0 *)g_1045666c, &pnx_callee_eax), ((struct o_10162010_v64 *)pnx_callee_eax));
+    t1 = (CAcc_fn_10009e00((struct o_10009e00_0 *)g_1045666c, &pnx_callee_eax), ((struct o_1000aea0_v291 *)pnx_callee_eax));
     eax = (uintptr_t)t1;
 E_1016201d:;
-    esi = (uintptr_t)((struct o_10162010_v64 *)eax);
+    esi = (uintptr_t)((struct o_1000aea0_v291 *)eax);
     edi = (uintptr_t)(&g_10621904);
     ecx = 6u;
     while ((uint32_t)ecx)
     {
-        *((uintptr_t *)edi) = ((struct o_10162010_v69 *)esi)->a_0[0].f_0;
+        *((uintptr_t *)edi) = ((struct o_10009dc0_v6 *)esi)->a_0[0].f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -237,7 +237,7 @@ E_1016208f:;
     t2 = g_1045666c;
     g_1062191c = edx;
     g_10621924 = (uint32_t)((uint32_t)eax - (uint32_t)edx);
-    (KO_MapLocation_fn_10009dc0(-8, 0x0u, t2, (uintptr_t)(&g_1062191c), in_df, edi, esi, edi, esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, &pnx_callee_esi), pnx_callee_eax);
+    KO_MapLocation_fn_10009dc0(-8, 0x0u, t2, (uintptr_t)(&g_1062191c), in_df, edi, esi, edi, esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, &pnx_callee_esi);
 E_101620ac:;
     *out_esi = in_esi;
     *out_edi = in_edi;

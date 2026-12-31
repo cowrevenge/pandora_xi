@@ -299,7 +299,7 @@ E_100e4e39:
 E_100e4e43:
                 *out_ebx = ebx;
                 pnx_esp = pnx_sp0_src - 0x18u;
-                (fn_10312eed(XI_CAST(unsigned char *, ecx), ecx, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                fn_10312eed(XI_CAST(unsigned char *, ecx), ecx, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t14 = (*out_ecx);
                 t15 = (*out_edx);
                 ecx = t14;

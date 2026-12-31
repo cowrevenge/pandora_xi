@@ -8,7 +8,7 @@
 #include "gcConfFlagGet_100e47c0.h"
 #include "get_font_by_index_101c8c30.h"
 
-void YkWndPartySolo1_OnCalc(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t YkWndPartySolo1_OnCalc(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -85,7 +85,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     t8 = xi_ld32(self + (8));
     pnx_esp = pnx_sp0_src - 0x10u;
-    t9 = (CTkMenuCtrlData_set_button_state(t8, 1u, eax, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t9 = (CTkMenuCtrlData_set_button_state(t8, 1u, eax, (pnx_sp0_src - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (xi_ld8(self + (46)) == 0u)
@@ -194,7 +194,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t35 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 5u, 3u, edi, edx, 0u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t35 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 5u, 3u, edi, edx, 0u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t36 = (*out_edx);
         eax = t35;
         edx = t36;
@@ -202,10 +202,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st8(self + (46), (uint8_t)(1u));
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_1020598b: ;
     xi_st8(self + (46), (uint8_t)(0u));
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 }

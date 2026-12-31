@@ -3,7 +3,7 @@
 #include "YmResourceFile_do_FindFile_10074220.h"
 #include "YmResourceFile_FindFile_10072270.h"
 
-void YmResourceFile_do_FindFile(uint32_t pnx_entry, uint32_t *arg1, uint32_t arg2, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YmResourceFile_do_FindFile(uint32_t pnx_entry, uint32_t *arg1, uint32_t arg2, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -130,14 +130,14 @@ E_10074243:;
     }
 L_10074248:;
 E_10074248:;
-    if (((struct o_1005e140_0 *)edx)->f_10 == 0u)
+    if (((struct o_1000c050_v3 *)edx)->f_10 == 0u)
     {
     E_10074253:;
         edx = 0u;
     }
     else
     {
-        edx = ((struct o_1005e140_0 *)edx)->f_10;
+        edx = ((struct o_1000c050_v3 *)edx)->f_10;
     E_1007424f:;
         edx = *((uint32_t *)edx);
     }
@@ -151,17 +151,17 @@ E_10074259:;
     *arg1 = 0u;
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return (uintptr_t)arg1;
 L_10074267:;
 E_10074267:;
-    t3 = ((struct o_10049520_v4 *)edx)->f_14;
+    t3 = ((struct o_1002b390_1 *)edx)->f_14;
     *arg1 = t3;
     *out_esi = in_esi;
-    *out_edx = (uintptr_t)((struct o_10049520_v4 *)edx);
-    return;
+    *out_edx = (uintptr_t)((struct o_1002b390_1 *)edx);
+    return (uintptr_t)arg1;
 }
 
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResourceFile_do_FindFile(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) YmResourceFile_do_FindFile(((a0) == 0x10074229u ? 1u : (a0) == 0x1007422du ? 2u : (a0) == 0x1007422fu ? 3u : (a0) == 0x10074234u ? 4u : (a0) == 0x10074238u ? 5u : (a0) == 0x10074243u ? 6u : (a0) == 0x10074248u ? 7u : (a0) == 0x1007424fu ? 8u : (a0) == 0x10074253u ? 9u : (a0) == 0x10074255u ? 10u : (a0) == 0x10074259u ? 11u : (a0) == 0x10074267u ? 12u : 0u), (uint32_t *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define YmResourceFile_do_FindFile(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) YmResourceFile_do_FindFile(((a0) == 0x10074229u ? 1u : (a0) == 0x1007422du ? 2u : (a0) == 0x1007422fu ? 3u : (a0) == 0x10074234u ? 4u : (a0) == 0x10074238u ? 5u : (a0) == 0x10074243u ? 6u : (a0) == 0x10074248u ? 7u : (a0) == 0x1007424fu ? 8u : (a0) == 0x10074253u ? 9u : (a0) == 0x10074255u ? 10u : (a0) == 0x10074259u ? 11u : (a0) == 0x10074267u ? 12u : 0u), (uint32_t *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

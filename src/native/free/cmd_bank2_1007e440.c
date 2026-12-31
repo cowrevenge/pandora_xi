@@ -30,32 +30,28 @@ extern uintptr_t item_bag_window_open(uint32_t, uintptr_t, uintptr_t, uintptr_t,
 void cmd_bank2(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    /* every address/pointer slot stays a real pointer or a full-width uintptr_t word:
-       no 32-bit word ever carries a pointer in this unit */
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t *pxEax = out_eax;
-    uintptr_t *pxEdx = out_edx;
-    *pxEax = g_104dfd98;
+    *out_eax = g_104dfd98;
+    char cVar1;
     uintptr_t iVar2;
-    uintptr_t uVar3;
-    iVar2 = (menu_roomlist_fn_100f97a0((*pxEax), pxEax, &pnx_callee_ecx, pxEdx), (*pxEax));
+    iVar2 = (menu_roomlist_fn_100f97a0((*out_eax), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     if (iVar2 == 0)
     {
-        CTkMsgWinData_CTkMsgWinData_AddErrMsg(-8, 0x0u, 0u, (*out_ecx), 35u, in_cf, in_df, in_ebp, in_ebx, in_edi, (*pxEdx), in_esi, in_of, in_pf, in_sf, in_zf, in_edi, pxEax, &pnx_callee_ecx, &pnx_callee_edi, pxEdx, &pnx_callee_esi);
+        CTkMsgWinData_CTkMsgWinData_AddErrMsg(-8, 0x0u, (uintptr_t)((struct o_1007e440_15 *)(*out_ecx)), 35u, 35u, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_edi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     }
     else
     {
-        uVar3 = item_bag_window_open(-20, 0x0u, 0u, g_10663778, 9, 0, 0, in_cf, in_df, g_104dfd98, in_ebp, in_ebx, in_edi, (*pxEdx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_esi, pxEax, &pnx_callee_ebx, &pnx_callee_ecx, pxEdx, &pnx_callee_esi);
-        if (uVar3 == 0)
+        cVar1 = item_bag_window_open(-20, 0x0u, 0u, 0u, 9, 0, 0, in_cf, in_df, g_104dfd98, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+        if (cVar1 == '\0')
         {
-            *pxEax = (uintptr_t)(0u - param_3);
+            *out_eax = (uint32_t)(-param_3);
             return;
         }
     }
-    *pxEax = (uintptr_t)param_3;
+    *out_eax = param_3;
     return;
 }
 

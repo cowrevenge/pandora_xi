@@ -29,10 +29,10 @@ void ntTcpDLLRequestMakeMD5_shared_step(struct o_10116d80_0 *param_1, uint32_t p
     }
     if (param_1->f_a20 == 0)
     {
-        ((XI_AT(-16) NetCellFont_do_md5_init_second_copy_wrapper(param_2, (uintptr_t)param_3, (struct o_10003710_v53 *)param_4, 0u)), 0u);
+        ((XI_AT(-16) NetCellFont_do_md5_init_second_copy_wrapper(param_2, (struct o_10001e70_v183 *)param_3, (uintptr_t)param_4, 0u)), 0u);
         return;
     }
-    (NetCellFont_do_md5_init_second_copy(-20, param_2, (uintptr_t)param_3, (uintptr_t)param_4, 0x10, 0u, 0u, 0u, 0u, out_eax, out_edx), (*out_eax));
+    (NetCellFont_do_md5_init_second_copy(-20, 0x10, param_2, (uintptr_t)param_3, (uintptr_t)param_4, 0u, 0u, 0u, 0u, out_eax, out_edx), (*out_eax));
     return;
 }
 

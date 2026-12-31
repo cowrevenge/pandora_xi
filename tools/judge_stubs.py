@@ -97,6 +97,8 @@ STUB_FORCE = (os.environ.get('PNX_STUB_FORCE') or '1').strip().lower() in ('1', 
 # byte for byte. Every other unit is judged on its own code: each call it makes is answered by the original, also
 # where the text scan above refuses. judge_native sets this per caller, before it asks for the stubs.
 MODERN = False
+OWN_ST = True               # the caller keeps the x87 stack itself. False: it only has room for what comes back
+ONE_ST = False              # that room is a single double (pass 220 text): eight written there ran over its frame
 WHO = False                 # by_source and the answers it unlocked: for callers that were not gold when it came
 _OLD_TEST = {'at': None, 'set': None}
 
@@ -385,7 +387,8 @@ def by_source(entry, name, params):
         if own is not None and len(own) != len(params):
             own = None
     for k, (ctype, pname) in enumerate(params):
-        if _known_name(pname):
+        numbered = re.fullmatch(r'(?:arg|param)_?\d+', pname)
+        if _known_name(pname) and not numbered:
             new = pname
         else:
             new = None
@@ -418,6 +421,8 @@ def by_source(entry, name, params):
                     if where:
                         new = 'arg_0x%x' % where[1] if where[0] == 'word' else 'in_' + where[1]
                         break
+            if new is None and numbered:
+                new = pname                        # nothing states otherwise: the number is the stack word
             if new is None:
                 return None
         _w = re.fullmatch(r'(?:arg|param)_?(\d+)|arg_0x([0-9a-fA-F]+)', new)
@@ -679,13 +684,16 @@ def stub_for(entry, want_name=None, force=False):
     if (not STUB_RET233) and ret not in RET_OK:
         return None, 'return kind %s' % ret
     cls, why = classify(params)
-    if (cls is None or 'x' in ''.join(n for (_c, n) in params if n == 'arg_0x0')) and WHO:
+    # the decompiler numbers a method's parameters from ecx on: `param_1` is the object there and `param_2` the first
+    # stack word. 3,525 callees were handed the object as their first stack word. Their adapter says what is what.
+    if WHO and (cls is None or any(re.fullmatch(r'(?:arg|param)_?\d+|arg_0x0', n) for (_c, n) in params)):
         _p2 = by_source(entry, name, params)
         if _p2:
-            cls, _w2 = classify(_p2)
-            if cls is None:
+            _c2, _w2 = classify(_p2)
+            if _c2 is not None:
+                cls, params = _c2, _p2
+            elif cls is None:
                 return None, _w2
-            params = _p2
     if cls is None:
         return None, why
     _v233 = x87_view(params) if STUB_X87VIEW232 else (None, None, None)
@@ -794,18 +802,23 @@ def stub_for(entry, want_name=None, force=False):
                 lines.append('    g->ecx = %s ? (uint32_t)%s : pnx_ref_ecx;' % (_live, '*' + _p if _p else '0u'))
             elif _p and _r in ('eax', 'edx'):
                 lines.append('    if %s g->%s = (uint32_t)*%s;' % (_live, _r, _p))
-    # df and fs_base are never passed for real: a 64-bit caller hands 0, and the shared guest already holds the right
-    # ones. fs_base = 0 made every callee with a try block (free, each destructor) read fs:[0] at address 0 and die
-    _st_in = [x for x in (state_in or []) if not (WHO and x[0] in ('df', 'fs_base'))]
+    # machine state (df, fcw, fs_base, the flags) is never passed for real: a 64-bit caller hands 0, and the shared
+    # guest already holds the right one. fs_base = 0 made every callee with a try block read fs:[0] at address 0 and
+    # die; fcw = 0 changed the rounding of everything after it and failed the row as `fpu control word`.
+    _st_in = [] if WHO else (state_in or [])
     for (regname, pname) in (list(reg_in) + list(extra_reg_in) + _st_in):
         lines.append('    g->%s = (uint32_t)%s;' % (regname, pname))
-    if _xst and _xtop:
+    if WHO and _xst and _xtop and not OWN_ST:
+        # the caller has no stack of its own to hand over, only zeros: the shared one stays as it is
+        lines.append('    double pnx_keep_st[8]; const uint32_t pnx_keep_top = g->top;')
+        lines.append('    for (unsigned i232 = 0u; i232 < 8u; ++i232) { pnx_keep_st[i232] = g->st[i232]; }')
+    elif _xst and _xtop:
         # seed the one shared FPU stack from the caller's own view before the original runs
         lines.append('    for (unsigned i232 = 0u; i232 < 8u; ++i232) { g->st[i232] = %s[i232]; }' % _xst)
         lines.append('    g->top = (uint32_t)*%s;' % _xtop)
-        if _xfcw:
+        if _xfcw and not WHO:
             lines.append('    g->fcw = (uint16_t)%s;' % _xfcw)
-    elif _xfcw:
+    elif _xfcw and not WHO:
         lines.append('    g->fcw = (uint16_t)%s;' % _xfcw)
     _flt = set(n for (c, n) in params if c.replace('const', '').strip() == 'float')
     args = ', '.join(('*(uint32_t *)&%s' if n in _flt else '(uint32_t)%s') % n for (_o, n) in words)
@@ -818,7 +831,13 @@ def stub_for(entry, want_name=None, force=False):
         lines.append('    %s(%s);' % (helper, head))
     else:
         lines.append('    uint32_t pnx_ref_r = %s(%s);' % (helper, head))
-    if _xst and _xtop:
+    if WHO and _xst and _xtop and not OWN_ST:
+        if not ONE_ST:
+            lines.append('    for (unsigned i232 = 0u; i232 < 8u; ++i232) { %s[i232] = g->st[i232]; }' % _xst)
+            lines.append('    *%s = g->top;' % _xtop)
+        lines.append('    for (unsigned i232 = 0u; i232 < 8u; ++i232) { g->st[i232] = pnx_keep_st[i232]; }')
+        lines.append('    g->top = pnx_keep_top;')
+    elif _xst and _xtop:
         # copy the stack back: side A shares one stack, so a callee that pushed leaves the CALLER's view moved, and
         # the caller's own xi_fpop / cow_take_float reads that view afterwards
         lines.append('    for (unsigned i232 = 0u; i232 < 8u; ++i232) { %s[i232] = g->st[i232]; }' % _xst)

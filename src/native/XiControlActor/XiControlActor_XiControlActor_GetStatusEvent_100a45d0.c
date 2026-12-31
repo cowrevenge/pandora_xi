@@ -4,7 +4,7 @@
 
 void XiControlActor_XiControlActor_GetStatusEvent(struct o_100a45c0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->a_34[80].f_0;
+    *out_eax = param_1->a_34[80];
     return;
 }
 

@@ -15,16 +15,16 @@ void cmdf_do_gcZoneCharID(uint32_t param_1, uint32_t param_2, uint32_t param_3, 
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = g_10456a28;
-    struct o_1007a9a0_v1 *puVar1;
-    if (((struct o_1022dad0_v1 *)g_10456a28)->f_0 == 0x60)
+    struct o_1007a150_v29 *puVar1;
+    if (((struct o_10001240_v326 *)g_10456a28)->f_0 == 0x60)
     {
-        puVar1 = ((struct o_1007a9a0_v1 *)gcZoneCharID(out_edx));
+        puVar1 = ((struct o_1007a150_v29 *)gcZoneCharID(out_edx));
         if (puVar1 == 0)
         {
             *out_eax = (uint32_t)(-param_3);
             return;
         }
-        ((XI_AT(-24) send_0x01A_action_wrapper(puVar1->f_0, puVar1->f_4, 0x15, 0, 0, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+        ((XI_AT(-24) send_0x01A_action_wrapper(puVar1->f_0, puVar1->f_4, 0x15, 0, 0, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     }
     *out_eax = param_3;
     return;

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DXColorAdjustContrast_102d96ae.h"
 
-void D3DXColorAdjustContrast(struct o_1001d000_1 *arg1, struct o_1001d000_1 *arg2, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t D3DXColorAdjustContrast(struct o_1001d000_1 *arg1, struct o_1001d000_1 *arg2, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -18,8 +18,8 @@ void D3DXColorAdjustContrast(struct o_1001d000_1 *arg1, struct o_1001d000_1 *arg
     arg1->f_8 = (float)((float)d4);
     t5 = arg2->f_c;
     arg1->f_c = t5;
-    return;
+    return (uintptr_t)arg1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXColorAdjustContrast(a0, a1, a2, a3, a4, a5, a6) D3DXColorAdjustContrast((struct o_1001d000_1 *)(uintptr_t)(a0), (struct o_1001d000_1 *)(uintptr_t)(a1), (a3), (a4), (a5), (a6))
+#define D3DXColorAdjustContrast(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)D3DXColorAdjustContrast((struct o_1001d000_1 *)(uintptr_t)(a0), (struct o_1001d000_1 *)(uintptr_t)(a1), (a3), (a4), (a5), (a6)))

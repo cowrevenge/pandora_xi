@@ -7,6 +7,9 @@
 
 uint32_t XiSkeletonActor_XiSkeletonActor_is_in_cutscene_state(struct XiSkeletonActor *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
+
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -41,7 +44,7 @@ L_100cf19e: ;
     if ((uint8_t)eax == 0u) goto L_100cf1b1;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (XiSkeletonActor_XiSkeletonActor_part_flag_allows_draw(XI_PTRP(uint32_t *, self), 0u, eax, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (XiSkeletonActor_XiSkeletonActor_part_flag_allows_draw(XI_CAST(uint32_t *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     return (t3 & 0xffffff00u) | 1u;
 L_100cf19c: ;
     eax = eax & 0xffffff00u;
@@ -49,7 +52,7 @@ L_100cf19c: ;
 L_100cf1b1: ;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (XiSkeletonActor_XiSkeletonActor_part_flag_is_set(XI_PTRP(uint32_t *, self), 0u, eax, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (XiSkeletonActor_XiSkeletonActor_part_flag_is_set(XI_CAST(uint32_t *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     return (t4 & 0xffffff00u) | 1u;
     return eax;
 }

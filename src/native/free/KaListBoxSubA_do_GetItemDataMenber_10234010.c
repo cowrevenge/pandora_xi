@@ -22,7 +22,7 @@ void KaListBoxSubA_do_GetItemDataMenber(uint32_t param_1, uint32_t in_ebp, uint3
       uVar3 = 0;
       puVar4 = (uint32_t)((int)param_1 + 0x68);
       do {
-        iVar1 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, 0u), (XI_GLOBAL(uint32_t, 0x10621808u)), uVar3 + 0xf620, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        iVar1 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, 0u), uVar3 + 0xf620, (uint32_t)((*out_eax)), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         if ((((iVar1 == 0) || (xi_ld16(XI_PTR(unsigned char *, iVar1) + (5524)) == (uint32_t)0x0)) ||
             (xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, iVar1) + (5524))) + (0)) == 0)) || (bVar2 != uVar3)) {
           xi_st32(XI_PTR(unsigned char *, puVar4) + (0), (uint32_t)(0));

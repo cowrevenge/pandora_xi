@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t XiFileManager_isReadingSysFile(struct o_1000be50_v51 *self, uint32_t in_eax, struct o_101c4a50_v0 *in_edx);
+uint32_t XiFileManager_isReadingSysFile(struct o_1000be50_v51 *self, uint32_t in_eax, struct o_101c1460_0 *in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiFileManager_isReadingSysFile(a0, a1, a2, a3) (XI_SP(a3) XiFileManager_isReadingSysFile((struct o_1000be50_v51 *)(uintptr_t)(a0), (a1), (struct o_101c4a50_v0 *)(uintptr_t)(a2)))
+#define XiFileManager_isReadingSysFile(a0, a1, a2, a3) (XI_SP(a3) XiFileManager_isReadingSysFile((struct o_1000be50_v51 *)(uintptr_t)(a0), (a1), (struct o_101c1460_0 *)(uintptr_t)(a2)))
 #endif

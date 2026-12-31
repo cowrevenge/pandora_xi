@@ -18,9 +18,9 @@ void free_setdefaultprecision_10317f69(uintptr_t param_1, uint32_t in_eax, uintp
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    (free_controlfp_10311cef(-12, 65536u, 196608u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx), 0u);
+    (free_controlfp_10311cef(-12, 65536u, 196608u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx), 0u);
     return;
 }
 

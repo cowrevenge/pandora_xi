@@ -57,7 +57,7 @@ uint32_t eax;
     eax = xi_ld32(self + (24));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-    t1 = (uint32_t)(uintptr_t)(CBaseRenderer_NotifyEndOfStream((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_ebx, in_edi, in_edx, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(CBaseRenderer_NotifyEndOfStream((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_ebx, in_edi, in_edx, 0u, 0u, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;
@@ -85,7 +85,7 @@ L_1025f42b: ;
     *out_edx = t7;
     t10 = xi_ld32(pnx_sp0 + (-4));
     t11 = xi_ld32(pnx_sp0 + (-8));
-    t12 = free_alldiv_10316840(t9, t8, 0x2710u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t12 = free_alldiv_10316840(t9, t9, t8, 0x2710u, 0u, (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if ((int32_t)t12 >= 50)
@@ -113,7 +113,7 @@ L_1025f47b: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t17 = (uint32_t)(uintptr_t)((call_timeSetEvent(0u, eax, 0xau, 0x1025f380u, (uint32_t)(uintptr_t)(self), 0u), 0u));
+    t17 = (uint32_t)(uintptr_t)((call_timeSetEvent(0u, (uint32_t)(uintptr_t)(self), 0u, eax, 0xau, 0x1025f380u), 0u));
     t18 = (*out_edx);
     xi_st32(self + (192), (uint32_t)(t17));
     if (t17 != 0u)

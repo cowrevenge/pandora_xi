@@ -26,7 +26,7 @@ extern uintptr_t FsConfig_FsConfig_writeConfigFile(uint32_t, uintptr_t, uintptr_
 extern uintptr_t FsConfig__saveCharacterConfig(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FsConfig__saveCharacterConfig(sp, ...) (FsConfig__saveCharacterConfig)(__VA_ARGS__)
 #endif
-void FsConfig_saveConfig(struct o_10195350_0 *param_1, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void FsConfig_saveConfig(struct o_10195350_0 *param_1, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, struct o_10003710_t3 *in_esi, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -37,8 +37,8 @@ void FsConfig_saveConfig(struct o_10195350_0 *param_1, uint32_t in_ebp, uint32_t
     *out_esi = (uint32_t)(*out_ecx);
     if (param_1->f_9 == '\x01')
     {
-        *out_eax = ((uint32_t)FsConfig_FsConfig_writeConfigFile(-4, 0x0u, 0u, (uintptr_t)param_1, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-        *out_eax = ((uint32_t)FsConfig__saveCharacterConfig(-4, 0x0u, 0u, in_esi, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
+        *out_eax = ((uint32_t)FsConfig_FsConfig_writeConfigFile(-8, 0x0u, (uintptr_t)param_1, (*out_eax), in_ebp, in_ebx, in_edi, (*out_edx), (uintptr_t)in_esi, in_sf, in_zf, in_ebp, in_ebx, in_edi, (uintptr_t)in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        *out_eax = ((uint32_t)FsConfig__saveCharacterConfig(-8, 0x0u, (uintptr_t)in_esi, (uint32_t)(*out_eax), (*out_edx), (uintptr_t)in_esi, (uintptr_t)in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
     }
     *out_eax = 1;
     return;
@@ -48,4 +48,4 @@ void FsConfig_saveConfig(struct o_10195350_0 *param_1, uint32_t in_ebp, uint32_t
 #undef FsConfig__saveCharacterConfig
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsConfig_saveConfig(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) FsConfig_saveConfig((struct o_10195350_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define FsConfig_saveConfig(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) FsConfig_saveConfig((struct o_10195350_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (struct o_10003710_t3 *)(uintptr_t)(a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

@@ -31,7 +31,7 @@ uint32_t DmsgText_HasKnownPrefix(uint32_t pnx_entry, struct x_menu_conf1 *arg1, 
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             in_edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -50,7 +50,7 @@ uint32_t DmsgText_HasKnownPrefix(uint32_t pnx_entry, struct x_menu_conf1 *arg1, 
             *out_esi = l_8;
             goto E_1025bb38;
         case 2:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             in_edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -69,7 +69,7 @@ uint32_t DmsgText_HasKnownPrefix(uint32_t pnx_entry, struct x_menu_conf1 *arg1, 
             *out_esi = l_8;
             goto E_1025bb41;
         case 3:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -88,7 +88,7 @@ uint32_t DmsgText_HasKnownPrefix(uint32_t pnx_entry, struct x_menu_conf1 *arg1, 
             *out_esi = l_8;
             goto E_1025bb48;
         case 4:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -107,7 +107,7 @@ uint32_t DmsgText_HasKnownPrefix(uint32_t pnx_entry, struct x_menu_conf1 *arg1, 
             *out_esi = l_8;
             goto E_1025bb5a;
         case 5:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -126,7 +126,7 @@ uint32_t DmsgText_HasKnownPrefix(uint32_t pnx_entry, struct x_menu_conf1 *arg1, 
             *out_esi = l_8;
             goto E_1025bb66;
         case 6:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -207,11 +207,11 @@ E_1025bb48:;
     }
     edx = t3;
 E_1025bb5a:;
-    if (((struct o_10153a40_v57 *)esi)[1].f_0 != 0u)
+    if (((struct o_100ca9b0_v31 *)esi)[1].f_0 != 0u)
     {
-        eax = (uintptr_t)((((struct o_10153a40_v57 *)esi) + (1)));
-        ecx = ((struct o_10153a40_v57 *)esi)[1].f_0;
-        esi = (uintptr_t)((((struct o_10153a40_v57 *)esi) + (1)));
+        eax = (uintptr_t)((((struct o_100ca9b0_v31 *)esi) + (1)));
+        ecx = ((struct o_100ca9b0_v31 *)esi)[1].f_0;
+        esi = (uintptr_t)((((struct o_100ca9b0_v31 *)esi) + (1)));
         goto L_1025bb48;
     }
 L_1025bb66:;

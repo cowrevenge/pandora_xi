@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "XiActor_clear_event_npc_mode_10087db0.h"
 
-void XiActor_clear_event_npc_mode(struct o_10087db0_0 *param_1)
+void XiActor_clear_event_npc_mode(struct o_10062900_v137 *param_1)
 {
     param_1->f_12c = (uint32_t)((uint32_t)(param_1->f_12c & 0xfff7ffff));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_clear_event_npc_mode(a0) XiActor_clear_event_npc_mode((struct o_10087db0_0 *)(uintptr_t)(a0))
+#define XiActor_clear_event_npc_mode(a0) XiActor_clear_event_npc_mode((struct o_10062900_v137 *)(uintptr_t)(a0))

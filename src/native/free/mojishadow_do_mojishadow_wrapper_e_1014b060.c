@@ -1,43 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014b060.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014b060 */
+#define XI_TYPED
 #include "mojishadow_do_mojishadow_wrapper_e_1014b060.h"
 #include "mojishadow_wrapper_f_1014afd0.h"
 
-uint32_t mojishadow_do_mojishadow_wrapper_e(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t mojishadow_do_mojishadow_wrapper_e(uint32_t arg4, uintptr_t arg5, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
-    if ((XI_GLOBAL(uint32_t, 0x1057842cu)) != 0u)
+    if (g_1057842c != 0)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x1057842cu));
+        ecx = g_1057842c;
         goto L_1014b070;
     }
     return 1u;
-L_1014b070: ;
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (88)) == 0u) goto L_1014b0a0;
-    eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (88));
-    if (eax == 1u) goto L_1014b081;
+L_1014b070:;
+    if (((struct o_10146c60_v144 *)ecx)->f_58 == 0u)
+    {
+        goto L_1014b0a0;
+    }
+    eax = ((struct o_10146c60_v144 *)ecx)->f_58;
+    if (eax == 1u)
+    {
+        goto L_1014b081;
+    }
     return 1u;
-L_1014b081: ;
+L_1014b081:;
     *out_edx = arg2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, 0x1014b020u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(arg5));
+    t1 = XI_CALL_AT(0, (uintptr_t)c_1014b020, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)arg5);
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;
-L_1014b0a0: ;
+L_1014b0a0:;
     *out_edx = arg1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = mojishadow_wrapper_f(arg1, arg2, arg3, arg4, arg5, (*out_edx), (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
-    t4 = (*out_edx);
+    t3 = (XI_AT(-24) mojishadow_wrapper_f(0u, arg5, arg1, arg2, arg3, (uint32_t)(*out_edx), &pnx_callee_eax, out_edx));
+    t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
     return t3;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define mojishadow_do_mojishadow_wrapper_e(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a5) mojishadow_do_mojishadow_wrapper_e((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6))))

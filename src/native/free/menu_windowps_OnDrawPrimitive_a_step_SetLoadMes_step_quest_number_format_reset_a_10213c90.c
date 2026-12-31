@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10213c90 */
 #define XI_TYPED
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a_10213c90.h"
+#include "KaHelpMes_ClearHelpMes_wrapper_102169c0.h"
 #include "pol_viewer_api_slot_698_wrapper_wrapper_10216050.h"
 #include "quest_number_format_reset_10212100.h"
 
@@ -10,18 +11,6 @@
 #define menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a(a0, a1, a2, a3) (menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
 #else
 extern void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: KaHelpMes_ClearHelpMes_wrapper */
-#ifdef XI_JUDGE32
-#include "KaHelpMes_ClearHelpMes_wrapper_102169c0.h"
-#ifdef XI_STACK
-#define KaHelpMes_ClearHelpMes_wrapper(sp, a0, a2) (KaHelpMes_ClearHelpMes_wrapper)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2))
-#else
-#define KaHelpMes_ClearHelpMes_wrapper(sp, a0, a2) (KaHelpMes_ClearHelpMes_wrapper)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2))
-#endif
-#else
-extern void KaHelpMes_ClearHelpMes_wrapper(uintptr_t, uintptr_t *);
-#define KaHelpMes_ClearHelpMes_wrapper(sp, ...) (KaHelpMes_ClearHelpMes_wrapper)(__VA_ARGS__)
 #endif
 uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a(struct o_10213c90_0 *self, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
@@ -41,7 +30,7 @@ uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_forma
     uint32_t t7;
     t1 = self->f_140;
     *out_edx = in_edx;
-    t2 = ((XI_AT(-12) pol_viewer_api_slot_698_wrapper_wrapper(t1, 1u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    t2 = ((XI_AT(-20) pol_viewer_api_slot_698_wrapper_wrapper(t1, 1u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     t3 = (*out_edx);
     if (((int32_t)t2) <= 0)
     {
@@ -53,13 +42,13 @@ uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_forma
     {
         eax = t2;
         ebx = (uint32_t)t2;
-        edx = (uintptr_t)(&self->f_10);
+        edx = (uintptr_t)(&self->a_10[0]);
         edi = 0x1fu;
     L_10213cb1:;
-        if ((*((struct o_10213c90_v15 **)edx)) != 0)
+        if (((struct o_10213c90_v12 *)edx)->f_0 != 0)
         {
-            ecx = (uintptr_t)(*((struct o_10213c90_v15 **)edx));
-            *out_edx = (uintptr_t)((struct o_10213c90_v15 **)edx);
+            ecx = (uintptr_t)((struct o_10213c90_v12 *)edx)->f_0;
+            *out_edx = (uintptr_t)((struct o_10213c90_v12 *)edx);
             t4 = (quest_number_format_reset((struct o_10212100_0 *)((struct o_10213c90_v15 *)ecx)), 0u);
             t5 = (*out_edx);
             eax = t4;
@@ -83,7 +72,7 @@ uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_forma
     if (g_10664530 != 0)
     {
         ecx = (uintptr_t)g_10664530;
-        (KaHelpMes_ClearHelpMes_wrapper(-16, (uintptr_t)((struct o_10213c90_v32 *)ecx), out_eax), (*out_eax));
+        ((XI_AT(-12) KaHelpMes_ClearHelpMes_wrapper((struct o_102169c0_0 *)((struct o_10213c90_v32 *)ecx), out_eax)), (*out_eax));
     }
     *out_ebx = in_ebx;
     return ebx;
@@ -91,7 +80,6 @@ uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_forma
 }
 
 #undef menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step_a
-#undef KaHelpMes_ClearHelpMes_wrapper
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a((struct o_10213c90_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

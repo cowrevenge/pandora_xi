@@ -30,7 +30,7 @@ void CTkMenuMng_AddResourceHelp(struct o_101616d0_0 *self, uintptr_t in_edx, uin
         eax = self->f_1c;
         *out_eax = eax;
         *out_edx = in_edx;
-        t1 = (uint32_t)(XI_AT(-8) operator_delete(eax, out_eax, out_ecx));
+        t1 = (uint32_t)(XI_AT(-16) operator_delete(eax, out_eax, out_ecx));
         t2 = (*out_edx);
         self->f_1c = 0u;
         eax = t1;

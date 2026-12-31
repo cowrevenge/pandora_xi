@@ -6,7 +6,7 @@
 void Time_SetNormalized(struct x_XiDateTime *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_edx = 0u;
-    (Time_Normalize((struct o_10042660_0 *)param_1, param_2, param_2, (*out_edx), &pnx_callee_edx), 0u);
+    (Time_Normalize((uintptr_t *)param_1, param_2, param_2, (*out_edx), &pnx_callee_edx), 0u);
     *out_eax = (uintptr_t)param_1;
     return;
 }

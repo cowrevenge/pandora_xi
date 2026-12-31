@@ -583,7 +583,7 @@ E_103211dc:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(esi));
     pnx_esp = pnx_sp0_src - 0x28u;
 
-    *out_eax = (FindHandlerForForeignException(0u, XI_CAST(unsigned char *, ecx), esi, t86, t85, t84, t83, t82, t81, t80, ebp, ebx, edi, edx, esi, in_fs_base, esi, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    *out_eax = (FindHandlerForForeignException(0u, XI_CAST(unsigned char *, ecx), t84, t83, t82, t81, t80, esi, t86, t85, ebp, ebx, edi, edx, esi, in_fs_base, esi, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
 E_103211f7:
     goto L_103211d1;
 L_103211fc: ;

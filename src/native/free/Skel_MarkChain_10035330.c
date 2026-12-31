@@ -23,7 +23,7 @@ uint32_t eax;
         eax = t2;
         esi = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (Skel_MarkChain((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, esi, (pnx_esp - 0x10u)), 0u);
+        (Skel_MarkChain((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, esi, (pnx_sp0_src - 0x1cu)), 0u);
     }
     xi_st8(XI_PTR(unsigned char *, 0x10462438u + esi), (uint8_t)(0x80u));
     return;

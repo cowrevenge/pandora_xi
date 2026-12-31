@@ -480,7 +480,7 @@ E_10246f90:
             xi_st32(pnx_sp0 + (-56), (uint32_t)(t33));
             *out_eax = t32;
             pnx_esp = pnx_sp0_src - 0x24u;
-            t34 = atrac3_dec_decode_frame(t33, ebx, t32, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
+            t34 = atrac3_dec_decode_frame((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t33, ebx, t32, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
             eax = t34;
 E_10246fa8:
             if (eax != 0u) goto L_10246fb6;
@@ -555,7 +555,7 @@ E_1024703e:
             xi_st32(pnx_sp0 + (-56), (uint32_t)(t46));
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
             pnx_esp = pnx_sp0_src - 0x24u;
-            t47 = atrac3_dec_decode_frame(t46, esi, t45, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
+            t47 = atrac3_dec_decode_frame((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t46, esi, t45, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
             eax = t47;
 E_10247056:
             arg_0x8 = (uint32_t)(eax);
@@ -635,7 +635,7 @@ E_1024710f:
             xi_st32(pnx_sp0 + (-56), (uint32_t)(t57));
             *out_eax = t57;
             pnx_esp = pnx_sp0_src - 0x24u;
-            t58 = atrac3_dec_decode_frame(t57, esi, t56, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
+            t58 = atrac3_dec_decode_frame((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t57, esi, t56, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
             eax = t58;
 E_10247127:
             if (eax != 0u) goto L_10247135;

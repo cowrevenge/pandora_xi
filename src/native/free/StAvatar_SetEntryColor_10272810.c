@@ -25,7 +25,7 @@ void StAvatar_SetEntryColor(uint32_t arg1, struct o_10272810_1 *arg2, double *pn
     {
         t4 = g_1099bb88[(int32_t)arg1];
         t5 = ((struct o_1099bbb0 *)&g_1099bb9c.a_0[0].p_14)->a_0[(int32_t)arg1].f_0;
-        t6 = (*((struct o_n7923 **)&g_1099b13c.f_48))->a_4[(int32_t)(((int32_t)t4) >> 0x10u)].f_24->a_0[(int32_t)t4].f_18;
+        t6 = (*((struct o_n16477 **)&g_1099b13c.f_48))->a_4[(int32_t)(((int32_t)t4) >> 0x10u)].f_24->a_0[(int32_t)t4].f_18;
         d7 = (double)g_1032961c;
         t6->f_28 = t5;
         t8 = ((struct o_1099bbb4 *)&g_1099bb9c.a_0[0].p_18)->a_0[(int32_t)arg1].f_0;

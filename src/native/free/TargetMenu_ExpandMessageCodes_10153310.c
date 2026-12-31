@@ -29,6 +29,9 @@
 
 uint32_t TargetMenu_ExpandMessageCodes(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -1272,7 +1275,7 @@ E_10153816:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x134u;
 
-    t62 = (DmsgText_ClearListHeader(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-228)))), 0u);
+    t62 = (DmsgText_ClearListHeader(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-228))), &pnx_callee_eax, &pnx_callee_ecx), 0u);
     t63 = (*out_edx);
     eax = t62;
     edx = t63;
@@ -1365,7 +1368,7 @@ E_1015389d:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x134u;
 
-    t30 = (DmsgText_ClearHead(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-260)))), 0u);
+    t30 = (DmsgText_ClearHead(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-260))), &pnx_callee_eax, &pnx_callee_ecx), 0u);
     t31 = (*out_edx);
     eax = t30;
     edx = t31;
@@ -1476,7 +1479,7 @@ E_10153914:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x134u;
 
-    (DmsgText_AppendIdString(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-260))), loc_144, loc_140, xi_ld32(pnx_sp0 + (-316)), xi_ld32(pnx_sp0 + (-312)), eax, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (DmsgText_AppendIdString(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-260))), xi_ld32(pnx_sp0 + (-312)), loc_144, loc_140, xi_ld32(pnx_sp0 + (-316)), eax, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t52 = (*out_edx);
     edx = t52;
 E_1015391d:

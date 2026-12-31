@@ -4,7 +4,7 @@
 #include "sqshQuadMeshCalcVertexIndices_float_math_routine_102bc2d0.h"
 #include "sqshSuQuadMeshPrepareControlPoints_do__CIpow_shared_step_102b4470.h"
 
-void sqshSuQuadMeshPrepareControlPoints_do__CIpow_b(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t sqshSuQuadMeshPrepareControlPoints_do__CIpow_b(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xa0u;
@@ -168,7 +168,7 @@ E_102baf42:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t5;
-    return;
+    return t6;
 L_102baf68: ;
 E_102baf68:
     arg_0x8 = (uint32_t)(0x34000000u);
@@ -443,7 +443,7 @@ E_102bb193:
     *out_ebp = xi_ld32(pnx_sp0 + (-136));
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
-    return;
+    return (uint32_t)(eax * 3u + 0x12u);
 L_102baf75: ;
 E_102baf75:
     if (!PARITY(eax >> 8u & 0x44u))

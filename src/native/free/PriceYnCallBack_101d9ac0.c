@@ -15,15 +15,15 @@
 extern void CTkHelp_SetHelpString(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
 #define CTkHelp_SetHelpString(sp, ...) (CTkHelp_SetHelpString)(__VA_ARGS__)
 #endif
-void PriceYnCallBack(uintptr_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t PriceYnCallBack(uintptr_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t eax;
     uintptr_t ecx;
     uintptr_t edx = in_edx;
-    uintptr_t t1;
-    uint32_t t2;
+    uint32_t t1;
+    uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
     uint32_t t5;
@@ -38,7 +38,7 @@ void PriceYnCallBack(uintptr_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in
         t1 = (in_edx & 0xffff0000u) | ((struct o_100eafc0_v8 *)arg1)->f_0;
         t2 = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_100eafc0_v8 *)arg1)->f_2;
         *out_edx = t1;
-        t3 = (XI_AT(-20) PriceYnCallBack_step_gcItemIndex((void *)g_10663444, t2, t1, g_1037edd4.f_0, g_10663464, 0u, (uint32_t)edx, out_eax, &pnx_callee_ecx, out_edx));
+        t3 = (XI_AT(-20) PriceYnCallBack_step_gcItemIndex((void *)g_10663444, g_10663464, t2, t1, g_1037edd4.f_0, 0u, (uint32_t)edx, out_eax, &pnx_callee_ecx, out_edx));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
@@ -55,7 +55,7 @@ void PriceYnCallBack(uintptr_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in
         edx = t6;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef CTkHelp_SetHelpString

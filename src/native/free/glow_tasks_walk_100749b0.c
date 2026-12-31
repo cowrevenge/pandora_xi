@@ -22,7 +22,7 @@ void glow_tasks_walk(uintptr_t param_1, uintptr_t param_2, uintptr_t in_edi, uin
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_2;
     *out_ecx = g_1047d140;
-    *out_eax = YmTask_fn_10074f80(-12, 0x0u, 0u, (*out_ecx), param_1, (*out_eax), in_edi, in_esi, in_esi, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    *out_eax = YmTask_fn_10074f80(-12, 0x0u, (*out_ecx), param_1, (*out_eax), param_2, in_edi, in_esi, in_esi, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     return;
 }
 

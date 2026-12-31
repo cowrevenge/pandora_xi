@@ -52,7 +52,7 @@ uint32_t POLSTAT_Init(uint32_t pnx_entry, uint32_t in_df, uint32_t in_edi, uint3
     uintptr_t t27;
     uintptr_t t28;
     uintptr_t t29;
-    struct o_100f7790_t3 *t3;
+    struct o_100e7bd0_v49 *t3;
     uintptr_t t30;
     uintptr_t t4;
     struct o_100f7790_v60 *t5;
@@ -177,12 +177,12 @@ L_100f77d8:;
 E_100f77d8:;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = (NetCellFont_AllocRecord(1u, 0u, (uintptr_t)c_100f16b0, (uintptr_t)c_100f16c0, out_eax), ((struct o_100f7790_t3 *)(*out_eax)));
+    t3 = (NetCellFont_AllocRecord(1u, 0u, (uintptr_t)c_100f16b0, (uintptr_t)c_100f16c0, out_eax), ((struct o_100e7bd0_v49 *)(*out_eax)));
     t4 = (*out_edx);
     eax = (uintptr_t)t3;
     edx = t4;
 E_100f77eb:;
-    ((struct o_100f7790_v62 *)g_104df90c)->f_40 = (uintptr_t)((struct o_100f7790_t3 *)eax);
+    ((struct o_100f7790_v62 *)g_104df90c)->f_40 = (uintptr_t)((struct o_100e7bd0_v49 *)eax);
     if (((struct o_100f7790_v62 *)g_104df90c)->f_40 != 0)
     {
         eax = g_104df90c;

@@ -35,7 +35,7 @@ void query_window_list_init(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *ou
       xi_st16(XI_PTR(unsigned char *, param_1) + (1348), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (1350), (uint16_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10334dc0u));
-      *out_eax = (CTkObList_RemoveAll(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x14)), (pnx_esp - 0x4u), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (*out_eax));
+      *out_eax = (CTkObList_RemoveAll(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x14)), (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (*out_eax));
       xi_st16(XI_PTR(unsigned char *, param_1) + (48), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (50), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (1352), (uint16_t)(0));

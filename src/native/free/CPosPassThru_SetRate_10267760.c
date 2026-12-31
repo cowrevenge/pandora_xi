@@ -53,7 +53,7 @@ L_10267779:;
     l_4 = (uintptr_t)(&a_4);
     *out_eax = (uintptr_t)(&a_4);
     *out_edx = in_edx;
-    t2 = ((uint32_t)CPosPassThru_GetPeerSeeking(16, 0x0u, (uintptr_t)arg1, (uintptr_t)(&a_4), in_esi, in_edi, in_esi, (uintptr_t)(&a_4), out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&a_4)));
+    t2 = ((uint32_t)CPosPassThru_GetPeerSeeking(-8, 0x0u, (uintptr_t)arg1, (uintptr_t)(&a_4), in_esi, in_edi, in_esi, (uintptr_t)(&a_4), out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&a_4)));
     t3 = (uint32_t)(*out_edx);
     if (((int32_t)t2) < 0)
     {

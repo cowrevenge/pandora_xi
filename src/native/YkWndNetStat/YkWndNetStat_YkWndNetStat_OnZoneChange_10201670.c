@@ -8,8 +8,8 @@ uint32_t YkWndNetStat_YkWndNetStat_OnZoneChange(struct o_10201670_0 *self, uint3
     *out_edx = (((uint32_t)(*out_edx)) & 0xFFFFFF00u) | byte_arg;
     if (byte_arg != 0u)
     {
-        self->f_24 = 0u;
-        self->f_28 = 0u;
+        self->a_0[0].f_24 = 0u;
+        self->a_0[0].f_28 = 0u;
     }
     return 0u;
     return 0u;

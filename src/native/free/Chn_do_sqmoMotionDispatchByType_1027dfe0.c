@@ -5,7 +5,7 @@
 #include "game_in_file_sqmoMixerMotion_b_shared_step_1028d910.h"
 #include "sqmoMotionDispatchByType_1028d930.h"
 
-void Chn_do_sqmoMotionDispatchByType(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t Chn_do_sqmoMotionDispatchByType(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -41,7 +41,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_eax = t1;
         *out_edx = in_edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t2 = (sqmoMotionDispatchByType(arg2, arg2, 0u, 0u, in_edi, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t2 = (sqmoMotionDispatchByType(arg2, arg2, 0u, 0u, in_edi, esi, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t3 = (*out_edx);
         eax = t2;
         edx = t3;
@@ -62,7 +62,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (Chn_do_sqmoMotionDispatchByType_shared_step(XI_CAST(uint32_t *, arg1), esi, eax, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (Chn_do_sqmoMotionDispatchByType_shared_step(XI_CAST(uint32_t *, arg1), esi, eax, esi, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg3) + (156)) == 0x3f800000u)
     {
@@ -80,5 +80,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         xi_stf32(XI_PTR(unsigned char *, esi) + (8), (float)((float)d12));
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

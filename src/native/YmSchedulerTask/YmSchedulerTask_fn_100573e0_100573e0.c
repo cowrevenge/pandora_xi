@@ -19,7 +19,7 @@ uint32_t eax = 0u;
     self->field_0xac = (uint32_t)(0u);
 ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (YmSchedulerTask_fn_10057cc0(XI_PTRP(struct YmSchedulerTask *, self), arg3, (pnx_esp - 0x8u), arg3), 0u);
+    (YmSchedulerTask_fn_10057cc0(XI_PTRP(struct YmSchedulerTask *, self), arg3, (pnx_sp0_src - 0x18u), arg3), 0u);
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (20));
     self->field_0x80 = (uint32_t)(t1);
 ;

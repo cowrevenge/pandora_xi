@@ -14,7 +14,7 @@ uintptr_t CYyTexBase_CYyTexBase_deleting_dtor(struct x_CYyTexBase *self, uint32_
     uintptr_t t3;
     uintptr_t t4;
     *out_edx = in_edx;
-    t1 = (XI_AT(-4) CYyTexBase_fn_10039970(self, (uint32_t)edx, out_ecx, out_edx));
+    t1 = (XI_AT(-8) CYyTexBase_fn_10039970(self, (uint32_t)edx, out_ecx, out_edx));
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (!(arg1 & 1u))

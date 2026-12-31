@@ -8,7 +8,7 @@ void CBaseRenderer_ctor_eh_unwind_0(uint32_t in_eax, uintptr_t in_esi, uintptr_t
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    ((XI_AT(0) CBaseFilter_dtor(0u, 0, (*out_ecx), in_esi, (uintptr_t *)in_fs_base, (struct o_102612f0_1 *)in_esi, &pnx_callee_eax, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    ((XI_AT(0) CBaseFilter_dtor(0u, (struct o_102612f0_1 *)((struct o_10327550_4 *)(*out_ecx)), (*out_edx), in_esi, (uintptr_t *)in_fs_base, (struct o_102612f0_1 *)in_esi, &pnx_callee_eax, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     return;
     return;
 }

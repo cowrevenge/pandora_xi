@@ -24,10 +24,10 @@ void YkWndSearchMain_fn_1020c980(void *param_1, uintptr_t in_eax, uintptr_t *out
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (*out_ecx);
     char cVar1;
-    cVar1 = YkWndSearchMain_fn_10201f00(-4, (uintptr_t)param_1, in_eax, &pnx_callee_ecx, out_edx);
+    cVar1 = YkWndSearchMain_fn_10201f00(-8, (uintptr_t)param_1, in_eax, &pnx_callee_ecx, out_edx);
     if (cVar1 != '\0')
     {
-        ((XI_AT(-12) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)(*out_ecx), 5u, 3u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)(*out_ecx), 5u, 3u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     return;
 }

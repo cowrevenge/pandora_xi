@@ -19,12 +19,12 @@ uint32_t Gfx_do_project_world_to_screen(uintptr_t param1, uintptr_t param2, uint
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     *out_eax = param2;
     *out_esi = param1;
-    *out_eax = (project_world_to_screen(-12, param1, param2, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
-    *out_eax = (Gfx_NdcToScreen(in_esi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    *out_eax = (project_world_to_screen(-16, param1, param2, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+    *out_eax = (Gfx_NdcToScreen(in_esi, pnx_callee_st, &pnx_callee_top, 0u), 0u);
     *out_esi = saved_esi;
     *out_edx = edx_out;
     return eax_out;

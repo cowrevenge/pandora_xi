@@ -79,7 +79,7 @@ uint32_t FFPMsg_Ctrl_DoProc(struct o_100f1d20_0 *self, uintptr_t in_ebp, uintptr
                 }
                 else
                 {
-                    t1 = FFMsg_MsgOperation_DoStep(-8, 0x0u, ecx, 0u, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+                    t1 = FFMsg_MsgOperation_DoStep(-12, 0x0u, ecx, 0u, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
                     t2 = (*out_edx);
                     eax = t1;
                     edx = t2;
@@ -138,7 +138,7 @@ L_100f1d6d:;
         goto L_100f1d9e;
     }
     eax = ((uint32_t)eax & 0xffffff00u) | self->f_6;
-    *out_eax = (uintptr_t)((struct o_100f1c40_11 *)eax);
+    *out_eax = (uintptr_t)((struct o_100f1ba0_6 *)eax);
     t5 = (FFMsg_MsgOperation_AbortStep(-8, 0x0u, self->f_28, in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     self->f_28 = 0u;
     return ((uint32_t)t5 & 0xffffff00u) | 1u;
@@ -179,7 +179,7 @@ L_100f1de6:;
     {
         goto L_100f1df4;
     }
-    if (((struct o_100f1d20_v3 *)ecx)->f_1058 != 0u)
+    if (((struct o_100f1d20_v27 *)ecx)->f_1058 != 0u)
     {
         goto L_100f1e5a;
     }
@@ -219,13 +219,13 @@ L_100f1e32:;
         goto L_100f1e61;
     }
 L_100f1e3c:;
-    if (((struct o_100f1d20_v3 *)self->f_28)->f_1058 != 0u)
+    if (((struct o_100f1d20_v27 *)self->f_28)->f_1058 != 0u)
     {
         goto L_100f1e57;
     }
     eax = self->f_28;
-    t12 = ((struct o_100f1d20_v3 *)eax)->f_4;
-    t13 = ((struct o_100f1d20_v3 *)eax)->f_4;
+    t12 = ((struct o_100f1d20_v27 *)eax)->f_4;
+    t13 = ((struct o_100f1d20_v27 *)eax)->f_4;
     self->f_28 = t12;
     if (t13 != 0)
     {

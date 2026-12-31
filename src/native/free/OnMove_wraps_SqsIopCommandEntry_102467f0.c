@@ -9,7 +9,7 @@ void OnMove_wraps_SqsIopCommandEntry(uintptr_t in_ebx, uintptr_t in_edi, uintptr
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_ecx = g_106690b0;
-    *out_eax = SqsIopCommandEntry(0u, 0u, 10u, 0u, 0u, 0u, 0u, 0, 0u, 0u, (*out_eax), in_ebx, (*out_ecx), in_edi, in_esi, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    *out_eax = SqsIopCommandEntry(0u, 0u, 0u, 0u, 0u, 0u, 10u, 0, 0u, 0u, (*out_eax), in_ebx, (*out_ecx), in_edi, in_esi, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     return;
 }
 

@@ -14,7 +14,7 @@ void FsShortcutManager_DoStartInspect(uint32_t in_ebp, uint32_t in_ebx, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CTkInspect_BeginInspect(0u, 0u, 0u, 1u, 0u, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_edi, in_esi, (pnx_esp - 0x10u), 1u, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    (CTkInspect_BeginInspect(0u, 0u, 0u, 1u, (uint32_t)((*out_eax)), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_edi, in_esi, (pnx_esp - 0x10u), 1u, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

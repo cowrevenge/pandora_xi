@@ -6,7 +6,7 @@
 uint32_t forward_to_game_get_member_indirect_stub(struct o_10181570_0 *self)
 {
     uintptr_t pnx_callee_eax = 0u;
-    game_get_member_indirect((struct o_1005e140_0 *)(&self->p_34330), &pnx_callee_eax);
+    game_get_member_indirect((struct o_1000c050_v3 *)(&self->p_34330), &pnx_callee_eax);
     return (uint32_t)pnx_callee_eax;
     return 0u;
 }

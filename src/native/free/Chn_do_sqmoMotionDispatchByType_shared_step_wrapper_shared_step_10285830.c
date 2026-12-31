@@ -22,12 +22,12 @@ uintptr_t Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_shared_step(uint32
             break;
     }
 E_10285830:;
-    if (((struct o_10049520_v4 *)arg_0x4)->f_14 == 0u)
+    if (((struct o_1002b390_1 *)arg_0x4)->f_14 == 0u)
     {
         goto L_10285849;
     }
-    eax = ((struct o_10049520_v4 *)arg_0x4)->f_14;
-    ecx = (uintptr_t)((struct o_10049520_v4 *)arg_0x4);
+    eax = ((struct o_1002b390_1 *)arg_0x4)->f_14;
+    ecx = (uintptr_t)((struct o_1002b390_1 *)arg_0x4);
 E_1028583b:;
     t1 = arg_0x8;
     arg_0x4 = ecx;

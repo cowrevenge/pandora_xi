@@ -144,7 +144,7 @@ E_1025cb78:
     *out_edx = edx;
     t12 = xi_ld32(self + (4));
     pnx_esp = pnx_sp0_src - 0x24u;
-    t13 = FontGlyphCache_CreateTexture(XI_CAST(unsigned char *, ecx), 0x400u, 0x400u, 1u, 0u, 0x1au, 1u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax));
+    t13 = FontGlyphCache_CreateTexture(XI_CAST(unsigned char *, ecx), 0u, 0x1au, 1u, 0x400u, 0x400u, 1u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax));
     t14 = (*out_edx);
     eax = t13;
     edx = t14;

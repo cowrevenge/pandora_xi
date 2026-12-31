@@ -122,7 +122,7 @@ E_1030be59:
         t10 = arg_0x10;
         pnx_esp = pnx_sp0_src - 0x14u;
 
-        t11 = D3DX_huft_build(0u, t9, t8, 0x101u, 0x103496e0u, 0x10349760u, t7, t6, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), eax, in_ebp, ebx, (*out_ecx), edi, esi, in_of, in_pf, in_sf, in_zf, t10, ebx, esi, (pnx_esp - 0x28u), t9, t8, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t11 = D3DX_huft_build(0u, 0x103496e0u, 0x10349760u, t7, t6, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), eax, 0x101u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t10, in_ebp, ebx, (*out_ecx), edi, esi, in_of, in_pf, in_sf, in_zf, t10, ebx, esi, (pnx_esp - 0x28u), t9, t8, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t12 = (*out_ecx);
         t13 = (*out_edx);
         eax = t11;
@@ -154,7 +154,7 @@ E_1030be94:
         t20 = arg_0x14;
         pnx_esp = pnx_sp0_src - 0x14u;
 
-        t21 = D3DX_huft_build(0u, t19, t18, 0u, 0x103497e0u, 0x10349858u, t17, t16, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t15, in_ebp, ebx, (*out_ecx), edi, esi, in_of, in_pf, in_sf, in_zf, t20, ebx, esi, (pnx_esp - 0x28u), t19, t18, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t21 = D3DX_huft_build(0u, 0x103497e0u, 0x10349858u, t17, t16, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t15, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t20, in_ebp, ebx, (*out_ecx), edi, esi, in_of, in_pf, in_sf, in_zf, t20, ebx, esi, (pnx_esp - 0x28u), t19, t18, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t22 = (*out_ecx);
         t23 = (*out_edx);
         eax = t21;

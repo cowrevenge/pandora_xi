@@ -4,7 +4,7 @@
 #include "CTkChat_OnDrawPrimitive_call_helper_helper_100a3610.h"
 #include "XiAtelMess_format_braced_shared_step_100a36f0.h"
 
-uintptr_t XiAtelMess_format_braced_shared_step_wrapper(uint32_t param1, struct o_10003710_v53 *param2, uint32_t ecx, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t XiAtelMess_format_braced_shared_step_wrapper(uint32_t param1, struct o_10001e70_v183 *param2, uint32_t ecx, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -20,4 +20,4 @@ uintptr_t XiAtelMess_format_braced_shared_step_wrapper(uint32_t param1, struct o
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_format_braced_shared_step_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) XiAtelMess_format_braced_shared_step_wrapper((a0), (struct o_10003710_v53 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))
+#define XiAtelMess_format_braced_shared_step_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) XiAtelMess_format_braced_shared_step_wrapper((a0), (struct o_10001e70_v183 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

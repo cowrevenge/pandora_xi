@@ -120,7 +120,7 @@ L_101a70f1: ;
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0xcu;
-    t15 = (uint32_t)(uintptr_t)(XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 4u, 0xfu, (uint32_t)(uintptr_t)(self), 0x101a7090u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0x14au, 0xfu, 0x114u, 0u, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_ecx)));
+    t15 = (uint32_t)(uintptr_t)(XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 0x101a7090u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0x14au, 0xfu, 0x114u, 4u, 0xfu, (uint32_t)(uintptr_t)(self), 0u, (pnx_sp0_src - 0x38u), out_eax, (uint32_t *)(uintptr_t)(out_ecx)));
                 t16 = (*out_edx);
                 eax = t15;
                 edx = t16;

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SceneRecord_InitRecord_102738f0.h"
 
-void SceneRecord_InitRecord(struct o_102514e0_0 *arg1)
+void SceneRecord_InitRecord(struct o_102738f0_0 *arg1)
 {
     arg1->f_0 = 1u;
     arg1->f_4 = 0xffffffffu;
@@ -17,4 +17,4 @@ void SceneRecord_InitRecord(struct o_102514e0_0 *arg1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SceneRecord_InitRecord(a0) SceneRecord_InitRecord((struct o_102514e0_0 *)(uintptr_t)(a0))
+#define SceneRecord_InitRecord(a0) SceneRecord_InitRecord((struct o_102738f0_0 *)(uintptr_t)(a0))

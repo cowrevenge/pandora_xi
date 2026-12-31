@@ -38,7 +38,7 @@ void quest_do_ctor(struct o_10233b20_0 *self, uintptr_t arg1, uintptr_t arg2, ui
 #define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10018310_3 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_1001b0f0_6 *)(uintptr_t)(xi_my + (-20)))
 #else
     uint32_t l_2c;
     uint32_t l_28;
@@ -46,7 +46,7 @@ void quest_do_ctor(struct o_10233b20_0 *self, uintptr_t arg1, uintptr_t arg2, ui
     uintptr_t l_20;
     uint32_t l_1c;
     uint32_t l_18;
-    struct o_10018310_3 l_14;
+    struct o_1001b0f0_6 l_14;
 #endif
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -65,7 +65,7 @@ void quest_do_ctor(struct o_10233b20_0 *self, uintptr_t arg1, uintptr_t arg2, ui
     l_1c = in_edi;
     l_20 = arg2;
     *out_eax = arg2;
-    t1 = (MenuPanelsSubD_OnDrawPrimitive_inner_step_shared_step_a((struct o_10231e90_0 *)self, arg2, out_eax), (*out_eax));
+    t1 = (MenuPanelsSubD_OnDrawPrimitive_inner_step_shared_step_a((struct o_1022a7d0_0 *)self, arg2, out_eax), (*out_eax));
     if (((int32_t)t1) >= 0)
     {
         eax = t1;
@@ -73,7 +73,7 @@ void quest_do_ctor(struct o_10233b20_0 *self, uintptr_t arg1, uintptr_t arg2, ui
         l_20 = arg3;
         l_24 = arg1;
         *out_edx = arg1;
-        ((XI_AT(-40) KaBuffEntry_ctor((struct o_10177040_0 *)(&l_14), arg1, arg3, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+        ((XI_AT(-40) KaBuffEntry_ctor((struct o_1001b4e0_0 *)(&l_14), arg1, arg3, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
         t2 = (uint32_t)(*out_ecx);
         t3 = (*out_edx);
         l_20 = edi;
@@ -88,9 +88,9 @@ void quest_do_ctor(struct o_10233b20_0 *self, uintptr_t arg1, uintptr_t arg2, ui
         l_28 = 0u;
         l_2c = 0u;
         *out_edx = t6;
-        t7 = (KaBuffEntry_do_GetTableEntry(-44, (uintptr_t)(&l_14), 0u, 0u, 0u, t5, 0u, edi, (*out_edx), out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (uint32_t)(*out_eax));
+        t7 = (KaBuffEntry_do_GetTableEntry(-48, (uintptr_t)(&l_14), t5, 0u, 0u, 0u, 0u, edi, (*out_edx), out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), (uint32_t)(*out_eax));
         t8 = (uint32_t)(*out_edx);
-        (KaBuffEntry_dtor(-28, eax, out_ecx, out_edx), 0u);
+        (KaBuffEntry_dtor(-32, eax, out_ecx, out_edx), 0u);
     }
     return;
 }

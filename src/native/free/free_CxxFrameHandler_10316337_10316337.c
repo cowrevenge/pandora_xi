@@ -28,7 +28,7 @@ uint32_t free_CxxFrameHandler_10316337(void *self, uintptr_t arg1, uintptr_t arg
     *out_df = 0;
     t1 = arg_0x10;
     *out_eax = 0u;
-    t2 = ((uint32_t)free_InternalCxxFrameHandler_10320fb3(-36, 0x0u, (uintptr_t)self, arg1, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_fs_base, in_ebp, in_ebx, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t2 = ((uint32_t)free_InternalCxxFrameHandler_10320fb3(-56, 0x0u, (uintptr_t)self, arg1, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_fs_base, in_ebp, in_ebx, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     arg_0x10 = t2;
     return (uint32_t)arg_0x10;
     return 0u;

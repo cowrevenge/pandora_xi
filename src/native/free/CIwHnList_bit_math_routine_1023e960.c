@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CIwHnList_bit_math_routine_1023e960.h"
 
-void CIwHnList_bit_math_routine(uint32_t arg1, struct o_1000fe50_3 *arg2, uint32_t arg3)
+uintptr_t CIwHnList_bit_math_routine(uint32_t arg1, struct o_1000fe50_3 *arg2, uint32_t arg3)
 {
     uint32_t t1;
     if (((uint8_t)arg3) == 0u)
@@ -18,8 +18,8 @@ void CIwHnList_bit_math_routine(uint32_t arg1, struct o_1000fe50_3 *arg2, uint32
     arg2->f_4 = 0u;
     t1 = (arg1 & 3u) * arg2->f_8;
     arg2->f_0 = t1;
-    return;
+    return (uintptr_t)arg2;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CIwHnList_bit_math_routine(a0, a1, a2) CIwHnList_bit_math_routine((a0), (struct o_1000fe50_3 *)(uintptr_t)(a1), (a2))
+#define CIwHnList_bit_math_routine(a0, a1, a2) ((uint32_t)(uintptr_t)CIwHnList_bit_math_routine((a0), (struct o_1000fe50_3 *)(uintptr_t)(a1), (a2)))

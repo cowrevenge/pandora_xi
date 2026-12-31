@@ -84,7 +84,7 @@ E_101c9a46:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t1 = CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(12)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (pnx_sp0_src - 0x28u), (uint32_t)(pnx_sp0_src + (uint32_t)(12)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
@@ -160,7 +160,7 @@ E_101c9ae9:
                 xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(int16_t)eax));
                 *out_edx = (uint32_t)(int16_t)arg2;
                 pnx_esp = pnx_sp0_src - 0x20u;
-                (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, esi), (uint32_t)(int16_t)eax, (uint32_t)(int16_t)arg2, arg3, t9, arg4, 0u, 0u, 0u, in_ebx, edi, edx, esi, in_fswx, ebp, in_ebx, edi, esi, (pnx_esp - 0x24u), arg3, t9, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, esi), t9, arg4, 0u, 0u, (uint32_t)(int16_t)eax, (uint32_t)(int16_t)arg2, arg3, 0u, in_ebx, edi, edx, esi, in_fswx, ebp, in_ebx, edi, esi, (pnx_esp - 0x24u), arg3, t9, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t10 = (*out_edx);
                 t11 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (34)) - (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (32)) - 1u;
                 xi_st32(pnx_sp0 + (-12), (uint32_t)(t11));

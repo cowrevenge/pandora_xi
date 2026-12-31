@@ -23,7 +23,7 @@ void MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a_inner_step(uint32_t
               param_2 = iVar2;
             }
             if ((xi_ld16(XI_PTR(unsigned char *, param_1 + 2u * (uint32_t)(param_2 * 10 + 2))) != 0) &&
-               (cVar1 = get_do_get_job_level_wrapper_b(XI_CAST(unsigned char *, (*out_ecx)), param_1 + 2u * (uint32_t)(param_2 * 10) + 2u * (uint32_t)(4), (*out_eax), 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx), cVar1 != '\0')) {
+               (cVar1 = get_do_get_job_level_wrapper_b(XI_CAST(unsigned char *, (*out_ecx)), param_1 + 2u * (uint32_t)(param_2 * 10) + 2u * (uint32_t)(4), (*out_eax), 0u, (*out_edx), 0u, (pnx_sp0_src - 0x14u), &pnx_callee_ecx, out_edx), cVar1 != '\0')) {
               *out_eax = (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1 + 2u * (uint32_t)(param_2 * 10 + 2)))); return;
             }
             iVar3 = iVar3 + 1;

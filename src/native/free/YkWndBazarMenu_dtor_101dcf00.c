@@ -36,9 +36,9 @@ void YkWndBazarMenu_dtor(struct o_101dcf00_0 *self, uint32_t in_eax, uint32_t in
     else
     {
         ecx = g_10663484;
-        *out_eax = (uintptr_t)((struct o_101dcf00_v2 *)ecx)->f_0;
+        *out_eax = (uintptr_t)((struct o_101336d0_v29 *)ecx)->f_0;
         *out_edx = in_edx;
-        t1 = ((struct o_101dcf00_v2 *)ecx)->f_0;
+        t1 = ((struct o_101336d0_v29 *)ecx)->f_0;
         t2 = XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         t3 = (uint32_t)(*out_edx);
         g_10663484 = 0u;
@@ -49,10 +49,10 @@ void YkWndBazarMenu_dtor(struct o_101dcf00_0 *self, uint32_t in_eax, uint32_t in
     {
         esi = (uintptr_t)g_10663488;
         *out_eax = eax;
-        t4 = ((XI_AT(-12) YkWndBazarList_dtor((struct o_101de000_0 *)((struct o_101dcf00_v10 *)esi), eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+        t4 = ((XI_AT(-12) YkWndBazarList_dtor((struct o_101de000_0 *)((struct o_10134620_v65 *)esi), eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
         t5 = (uint32_t)(*out_ecx);
         t6 = (uint32_t)(*out_edx);
-        t7 = (uint32_t)(XI_AT(-16) operator_delete((uintptr_t)((struct o_101dcf00_v10 *)esi), out_eax, out_ecx));
+        t7 = (uint32_t)(XI_AT(-16) operator_delete((uintptr_t)((struct o_10134620_v65 *)esi), out_eax, out_ecx));
         t8 = (uint32_t)(*out_edx);
         g_10663488 = 0;
         eax = t7;
@@ -62,7 +62,7 @@ void YkWndBazarMenu_dtor(struct o_101dcf00_0 *self, uint32_t in_eax, uint32_t in
     {
         esi = (uintptr_t)g_1066348c;
         *out_eax = eax;
-        t9 = ((XI_AT(-12) YkWndBazarMessage_fn_101de710((struct o_101de710_0 *)((struct o_101dcf00_v22 *)esi), eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+        t9 = ((XI_AT(-12) YkWndBazarMessage_fn_101de710((struct o_101dce20_v41 *)((struct o_101dcf00_v22 *)esi), eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
         t10 = (uint32_t)(*out_ecx);
         t11 = (uint32_t)(*out_edx);
         t12 = (uint32_t)(XI_AT(-16) operator_delete((uintptr_t)((struct o_101dcf00_v22 *)esi), out_eax, out_ecx));

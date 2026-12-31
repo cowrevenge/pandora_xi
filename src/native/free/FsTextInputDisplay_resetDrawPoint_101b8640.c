@@ -4,7 +4,7 @@
 
 uint32_t FsTextInputDisplay_resetDrawPoint(struct o_101b8640_0 *self)
 {
-    uintptr_t v = self->a_0[11].f_0;
+    uintptr_t v = self->a_0[0].f_2c;
     uintptr_t sv = (int32_t)v;
     if (((uint32_t)sv < 14) || ((uint32_t)sv > 15))
     {

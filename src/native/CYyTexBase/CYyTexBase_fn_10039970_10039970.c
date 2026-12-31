@@ -18,12 +18,12 @@ uintptr_t CYyTexBase_fn_10039970(struct x_CYyTexBase *self, uint32_t in_edx, uin
     uint32_t t2;
     struct o_10039970_t3 *t3;
     uintptr_t t4;
-    struct o_100030c0_v5 *t5;
+    struct o_10039970_v15 *t5;
     uintptr_t t6;
     uintptr_t t7;
-    struct o_100030c0_v5 *t8;
+    struct o_10039970_v15 *t8;
     uintptr_t t9;
-    self->f_0 = (struct o_n7151 *)c_1032aa68;
+    self->f_0 = (struct o_100108b0_v461 *)c_1032aa68;
     *out_edx = in_edx;
     t1 = (TexObj_wraps_GetField8(g_1047b970, &pnx_callee_eax, out_ecx, out_edx), ((struct o_10039970_t3 **)pnx_callee_eax));
     t2 = (uint32_t)(*out_edx);
@@ -47,8 +47,8 @@ uintptr_t CYyTexBase_fn_10039970(struct x_CYyTexBase *self, uint32_t in_edx, uin
             eax = (uintptr_t)self->f_40;
             edx = (uintptr_t)t3;
             *out_edx = edx;
-            t5 = *((struct o_100030c0_v5 **)eax);
-            XI_CALL_AT(-4, (uintptr_t)t5->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t5, (uintptr_t)((struct o_100030c0_v5 **)eax));
+            t5 = *((struct o_10039970_v15 **)eax);
+            XI_CALL_AT(-4, (uintptr_t)t5->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t5, (uintptr_t)((struct o_10039970_v15 **)eax));
             t6 = (*out_ecx);
             t7 = (*out_edx);
             self->f_40 = 0;
@@ -58,9 +58,9 @@ uintptr_t CYyTexBase_fn_10039970(struct x_CYyTexBase *self, uint32_t in_edx, uin
         if (self->f_44 != 0)
         {
             eax = (uintptr_t)self->f_44;
-            *out_edx = (uintptr_t)(*((struct o_100030c0_v5 **)eax));
-            t8 = *((struct o_100030c0_v5 **)eax);
-            XI_CALL_AT(-4, (uintptr_t)t8->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v5 **)eax));
+            *out_edx = (uintptr_t)(*((struct o_10039970_v15 **)eax));
+            t8 = *((struct o_10039970_v15 **)eax);
+            XI_CALL_AT(-4, (uintptr_t)t8->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_10039970_v15 **)eax));
             t9 = (*out_edx);
             self->f_44 = 0;
             edx = t9;

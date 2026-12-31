@@ -16,7 +16,7 @@ uint32_t CXiSkeletonActor_SetMotionFromSources(uint32_t pnx_entry, unsigned char
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x58u;
@@ -353,7 +353,7 @@ E_100cda6e:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t19 = (uint32_t)(uintptr_t)(SetMotion_15XiSkeletonActorFP14YmResourceFileUiffiffiiff_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, loc_30, edx, esi, of, pf, sf, zf, ebp, ebx, edi, esi, (pnx_esp - 0x30u), eax, arg1, arg3, arg7, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t19 = (uint32_t)(uintptr_t)(SetMotion_15XiSkeletonActorFP14YmResourceFileUiffiffiiff_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg4, arg5, arg6, arg8, arg9, loc_30, arg2, arg7, ebp, ebx, edi, edx, esi, of, pf, sf, zf, ebp, ebx, edi, esi, (pnx_esp - 0x30u), eax, arg1, arg3, arg7, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t20 = (*out_edx);
     if ((uint8_t)t19 != 0u)
     {
@@ -410,7 +410,7 @@ E_100cdaa3:
     *out_eax = arg1;
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t27 = (uint32_t)(uintptr_t)(SetMotion_15XiSkeletonActorFP14YmResourceFileUiffiffiiff_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t26, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, ebp, edx, esi, of, pf, sf, zf, ebp, ebx, edi, esi, (pnx_esp - 0x30u), t26, arg1, arg3, arg7, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t27 = (uint32_t)(uintptr_t)(SetMotion_15XiSkeletonActorFP14YmResourceFileUiffiffiiff_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg4, arg5, arg6, arg8, arg9, ebp, arg2, arg7, ebp, ebx, edi, edx, esi, of, pf, sf, zf, ebp, ebx, edi, esi, (pnx_esp - 0x30u), t26, arg1, arg3, arg7, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t28 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, edi) + (8)) != 0u)
     {
@@ -726,7 +726,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
     *out_eax = xi_ld32(XI_PTR(unsigned char *, t64) + (0));
     *out_edx = arg1;
     t65 = xi_ld32(XI_PTR(unsigned char *, t64) + (0));
-    t66 = (uint32_t)(uintptr_t)(SetMotion_15XiSkeletonActorFP14YmResourceFileUiffiffiiff_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t65, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, ebp, edx, esi, of, pf, sf, zf, ebp, ebx, edi, esi, (pnx_esp - 0x30u), t65, arg1, arg3, arg7, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t66 = (uint32_t)(uintptr_t)(SetMotion_15XiSkeletonActorFP14YmResourceFileUiffiffiiff_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg4, arg5, arg6, arg8, arg9, ebp, arg2, arg7, ebp, ebx, edi, edx, esi, of, pf, sf, zf, ebp, ebx, edi, esi, (pnx_esp - 0x30u), t65, arg1, arg3, arg7, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t67 = (*out_edx);
     if ((uint8_t)t66 != 0u)
     {
@@ -791,7 +791,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
     *out_eax = xi_ld32(XI_PTR(unsigned char *, t84) + (0));
     *out_edx = arg1;
     t85 = xi_ld32(XI_PTR(unsigned char *, t84) + (0));
-    t86 = (uint32_t)(uintptr_t)(SetMotion_15XiSkeletonActorFP14YmResourceFileUiffiffiiff_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t85, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, ebp, edx, esi, of, pf, sf, zf, ebp, ebx, edi, esi, (pnx_esp - 0x30u), t85, arg1, arg3, arg7, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t86 = (uint32_t)(uintptr_t)(SetMotion_15XiSkeletonActorFP14YmResourceFileUiffiffiiff_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg4, arg5, arg6, arg8, arg9, ebp, arg2, arg7, ebp, ebx, edi, edx, esi, of, pf, sf, zf, ebp, ebx, edi, esi, (pnx_esp - 0x30u), t85, arg1, arg3, arg7, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t87 = (*out_edx);
     eax = t86;
     edx = t87;

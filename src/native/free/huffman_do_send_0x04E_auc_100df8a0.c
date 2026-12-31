@@ -1,23 +1,24 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100df8a0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100df8a0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "huffman_do_send_0x04E_auc_100df8a0.h"
 #include "RecvClose_100df930.h"
 #include "send_0x04E_auc_100df8e0.h"
 
-uint32_t huffman_do_send_0x04E_auc(uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t huffman_do_send_0x04E_auc(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t eax;
+    uint32_t pnx_callee_ecx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
     uint32_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     *out_edx = in_edx;
-    t1 = (uintptr_t)send_0x04E_auc(1u, 0u, &pnx_callee_ecx);
-    t2 = (uint32_t)(*out_edx);
-    if (t1 == 0)
+    t1 = send_0x04E_auc(1u, 0u, &pnx_callee_ecx);
+    t2 = (*out_edx);
+    if (t1 == 0u)
     {
         eax = t1;
         edx = t2;
@@ -25,23 +26,21 @@ uint32_t huffman_do_send_0x04E_auc(uint32_t in_edx, uintptr_t *out_eax, uintptr_
     }
     eax = t1;
     edx = t2;
-    ((struct o_100df8a0_v3 *)eax)->f_8 = (uint16_t)0x4254u;
-    ((struct o_100df8a0_v3 *)eax)->f_a = (uint16_t)0u;
-    ((struct o_100df8a0_v3 *)eax)->f_c = (uint16_t)0u;
-    ((struct o_100df8a0_v3 *)eax)->f_e = (uint16_t)0u;
-    ((struct o_100df8a0_v3 *)eax)->f_10 = (uint16_t)1u;
-    ((struct o_100df8a0_v3 *)eax)->f_12 = (uint16_t)1u;
+    xi_st16(XI_PTR(unsigned char *, eax) + (8), (uint16_t)(0x4254u));
+    xi_st16(XI_PTR(unsigned char *, eax) + (10), (uint16_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, eax) + (12), (uint16_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, eax) + (14), (uint16_t)(0u));
+    xi_st16(XI_PTR(unsigned char *, eax) + (16), (uint16_t)(1u));
+    xi_st16(XI_PTR(unsigned char *, eax) + (18), (uint16_t)(1u));
     *out_eax = eax;
     *out_edx = edx;
-    t3 = ((XI_AT(-12) RecvClose(eax, 0u, &pnx_callee_ecx, out_edx)), 0u);
-    t4 = (uint32_t)(*out_edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = (RecvClose(eax, 0u, (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     *out_edx = t4;
     return (t3 & 0xffffff00u) | 1u;
-L_100df8db:;
+L_100df8db: ;
     *out_edx = edx;
-    return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
+    return eax & 0xffffff00u;
+    return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define huffman_do_send_0x04E_auc(a0, a1, a2, a3) (XI_SP(a1) huffman_do_send_0x04E_auc((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

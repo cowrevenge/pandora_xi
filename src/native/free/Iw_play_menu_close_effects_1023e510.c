@@ -12,8 +12,8 @@ void Iw_play_menu_close_effects(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (YmScheduler_LoadAndExecute(33193u, 1852401267u, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x18u), out_eax, out_edx), (*out_eax));
-      *out_eax = (YmScheduler_LoadAndExecute(33193u, 1852401254u, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x18u), out_eax, out_edx), (*out_eax));
+    *out_eax = YmScheduler_LoadAndExecute(0u, 0u, 33193u, 1852401267u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x18u), out_eax, out_edx);
+      *out_eax = YmScheduler_LoadAndExecute(0u, 0u, 33193u, 1852401254u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_sp0_src - 0x2cu), out_eax, out_edx);
     pnx_tail_1023e550_1023e510((uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(out_edx));
     return;
       return;

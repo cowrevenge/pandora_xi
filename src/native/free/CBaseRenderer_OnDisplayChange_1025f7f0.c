@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025f7f0 */
 #define XI_TYPED
 #include "CBaseRenderer_OnDisplayChange_1025f7f0.h"
-
-/* not converted yet: CBaseFilter_NotifyEvent */
-#ifdef XI_JUDGE32
 #include "CBaseFilter_NotifyEvent_10261a00.h"
-#ifdef XI_STACK
-#define CBaseFilter_NotifyEvent(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(CBaseFilter_NotifyEvent)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define CBaseFilter_NotifyEvent(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(CBaseFilter_NotifyEvent)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t CBaseFilter_NotifyEvent(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define CBaseFilter_NotifyEvent(sp, ...) (CBaseFilter_NotifyEvent)(__VA_ARGS__)
-#endif
+
 uint32_t CBaseRenderer_OnDisplayChange(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uint32_t machine_ebx, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -46,7 +35,7 @@ uint32_t CBaseRenderer_OnDisplayChange(uint32_t pnx_entry, uintptr_t self, uint3
     uint32_t edx;
     uintptr_t t1;
     uintptr_t t10;
-    struct o_10025260_v32 *t11;
+    struct o_1000c0b0_3 *t11;
     uintptr_t t12;
     uint32_t t13;
     uintptr_t t14;
@@ -184,7 +173,7 @@ E_1025f853:;
     l_20 = 0u;
     l_24 = ebx;
     l_28 = 0x16u;
-    t7 = CBaseFilter_NotifyEvent(-44, self, 0x16u, ebx, 0u, out_eax);
+    t7 = (XI_AT(-44) CBaseFilter_NotifyEvent((struct o_10261a00_0 *)self, 0x16u, ebx, 0u, out_eax));
     t8 = ((struct o_1025f7f0_1 *)self)->f_0;
     ((struct o_1025f7f0_1 *)self)->f_60 = 1u;
     *out_edx = (uintptr_t)t8;
@@ -212,7 +201,6 @@ E_1025f853:;
     return (uint32_t)eax;
 }
 
-#undef CBaseFilter_NotifyEvent
 #undef l_10
 #undef l_14
 #undef l_18

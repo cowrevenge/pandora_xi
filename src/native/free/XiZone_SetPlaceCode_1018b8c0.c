@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "XiZone_SetPlaceCode_1018b8c0.h"
 
-void XiZone_SetPlaceCode(struct o_1018b8c0_0 *param_1, uintptr_t param_2)
+void XiZone_SetPlaceCode(struct o_10189ca0_v237 *param_1, uintptr_t param_2)
 {
-    param_1->a_0[111].f_0 = param_2;
+    param_1->a_0[111] = param_2;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiZone_SetPlaceCode(a0, a1) XiZone_SetPlaceCode((struct o_1018b8c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define XiZone_SetPlaceCode(a0, a1) XiZone_SetPlaceCode((struct o_10189ca0_v237 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

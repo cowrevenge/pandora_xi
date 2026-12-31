@@ -382,46 +382,46 @@ E_1010f921:;
     else
     {
     E_1010f935:;
-        if (((struct o_1005e140_0 *)ebp)->f_10 == 0u)
+        if (((struct o_1000c050_v3 *)ebp)->f_10 == 0u)
         {
-            eax = ((struct o_1005e140_0 *)ebp)->f_10;
+            eax = ((struct o_1000c050_v3 *)ebp)->f_10;
             goto L_1010f945;
         }
-        eax = ((struct o_1005e140_0 *)ebp)->f_10;
+        eax = ((struct o_1000c050_v3 *)ebp)->f_10;
     L_1010f93c:;
     E_1010f93c:;
-        ((struct o_1010f910_v150 *)eax)->f_0 = 0u;
-        if (((struct o_1010f910_v150 *)eax)->f_8 != 0u)
+        ((struct o_1006ae30_v97 *)eax)->f_0 = 0u;
+        if (((struct o_1006ae30_v97 *)eax)->f_8 != 0u)
         {
-            eax = ((struct o_1010f910_v150 *)eax)->f_8;
+            eax = ((struct o_1006ae30_v97 *)eax)->f_8;
             goto L_1010f93c;
         }
-        eax = ((struct o_1010f910_v150 *)eax)->f_8;
+        eax = ((struct o_1006ae30_v97 *)eax)->f_8;
     }
 L_1010f945:;
 E_1010f945:;
-    if (((struct o_1005e140_0 *)ebp)->f_10 == 0u)
+    if (((struct o_1000c050_v3 *)ebp)->f_10 == 0u)
     {
         edx = in_edx;
     }
     else
     {
-        esi = ((struct o_1005e140_0 *)ebp)->f_10;
+        esi = ((struct o_1000c050_v3 *)ebp)->f_10;
     E_1010f94e:;
         edx = in_edx;
     L_1010f94f:;
     E_1010f94f:;
-        t2 = ((struct o_1010f910_v150 *)esi)->f_8;
-        ((struct o_1010f910_v150 *)esi)->f_8 = 0u;
-        if (((struct o_1010f910_v150 *)esi)->f_0 == 0u)
+        t2 = ((struct o_1006ae30_v97 *)esi)->f_8;
+        ((struct o_1006ae30_v97 *)esi)->f_8 = 0u;
+        if (((struct o_1006ae30_v97 *)esi)->f_0 == 0u)
         {
             ebx = t2;
-            edi = ((struct o_1010f910_v150 *)esi)->f_0;
+            edi = ((struct o_1006ae30_v97 *)esi)->f_0;
         }
         else
         {
             ebx = t2;
-            edi = ((struct o_1010f910_v150 *)esi)->f_0;
+            edi = ((struct o_1006ae30_v97 *)esi)->f_0;
         E_1010f95f:;
             *out_eax = eax;
             *out_edx = edx;
@@ -438,8 +438,8 @@ E_1010f945:;
             edx = t9;
         }
     E_1010f977:;
-        t10 = ((struct o_1010f910_v150 *)esi)->f_8;
-        ((struct o_1010f910_v150 *)esi)->f_0 = 0xefefefefu;
+        t10 = ((struct o_1006ae30_v97 *)esi)->f_8;
+        ((struct o_1006ae30_v97 *)esi)->f_0 = 0xefefefefu;
         if (t10 == 0u)
         {
             ecx = t10;
@@ -452,7 +452,7 @@ E_1010f945:;
             *out_edi = edi;
             *out_ebp = ebp;
             *out_eax = eax;
-            t11 = (uint32_t)(XI_AT(-24) FDtHistPathIter_wraps_free((struct o_1010f910_v150 *)ecx, 1u, edx, out_eax, out_ecx, out_edx));
+            t11 = (uint32_t)(XI_AT(-24) FDtHistPathIter_wraps_free((struct o_1006ae30_v97 *)ecx, 1u, edx, out_eax, out_ecx, out_edx));
             t12 = (uint32_t)(*out_ecx);
             t13 = (uint32_t)(*out_edx);
             eax = t11;
@@ -501,21 +501,21 @@ E_1010f99b:;
         edx = t18;
     }
 E_1010f9bf:;
-    ((struct o_1010f910_v150 *)esi)->f_0 = 0xefefefefu;
-    if (((struct o_1010f910_v150 *)esi)->f_8 != 0u)
+    ((struct o_1006ae30_v97 *)esi)->f_0 = 0xefefefefu;
+    if (((struct o_1006ae30_v97 *)esi)->f_8 != 0u)
     {
-        esi = ((struct o_1010f910_v150 *)esi)->f_8;
+        esi = ((struct o_1006ae30_v97 *)esi)->f_8;
     E_1010f9cc:;
         *out_ebx = in_ebx;
         *out_edi = edi;
         *out_ebp = ebp;
         *out_eax = eax;
-        t19 = ((XI_AT(-16) FDtHistPathIter_wraps_free_a((struct o_10110000_0 *)((struct o_1010d350_v33 *)esi), edx, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+        t19 = ((XI_AT(-16) FDtHistPathIter_wraps_free_a((struct o_10110000_0 *)((struct o_100295a0_0 *)esi), edx, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
         t20 = (uint32_t)(*out_ecx);
         t21 = (uint32_t)(*out_edx);
         *out_ecx = t20;
         *out_edx = t21;
-        *out_eax = XI_CALL_AT(-12, (uintptr_t)c_101086b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1010d350_v33 *)esi));
+        *out_eax = XI_CALL_AT(-12, (uintptr_t)c_101086b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100295a0_0 *)esi));
         t22 = (uint32_t)(*out_ecx);
         t23 = (uint32_t)(*out_edx);
         ecx = t22;
@@ -539,21 +539,21 @@ E_1010f9dc:;
         edx = t26;
     }
 E_1010f9eb:;
-    ((struct o_1010f910_v150 *)edi)->f_0 = 0xefefefefu;
-    if (((struct o_1010f910_v150 *)edi)->f_8 != 0u)
+    ((struct o_1006ae30_v97 *)edi)->f_0 = 0xefefefefu;
+    if (((struct o_1006ae30_v97 *)edi)->f_8 != 0u)
     {
-        edi = ((struct o_1010f910_v150 *)edi)->f_8;
+        edi = ((struct o_1006ae30_v97 *)edi)->f_8;
     E_1010f9f8:;
         *out_ebx = in_ebx;
-        *out_edi = (uintptr_t)((struct o_1010d350_v33 *)edi);
+        *out_edi = (uintptr_t)((struct o_100295a0_0 *)edi);
         *out_ebp = ebp;
         *out_eax = eax;
-        t27 = ((XI_AT(-16) FDtHistPathIter_wraps_free_a((struct o_10110000_0 *)((struct o_1010d350_v33 *)edi), edx, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+        t27 = ((XI_AT(-16) FDtHistPathIter_wraps_free_a((struct o_10110000_0 *)((struct o_100295a0_0 *)edi), edx, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
         t28 = (uint32_t)(*out_ecx);
         t29 = (uint32_t)(*out_edx);
         *out_ecx = t28;
         *out_edx = t29;
-        t30 = XI_CALL_AT(-12, (uintptr_t)c_101086b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1010d350_v33 *)edi));
+        t30 = XI_CALL_AT(-12, (uintptr_t)c_101086b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100295a0_0 *)edi));
         t31 = (uint32_t)(*out_ecx);
         t32 = (uint32_t)(*out_edx);
         eax = t30;

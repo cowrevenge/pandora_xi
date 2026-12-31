@@ -203,7 +203,7 @@ E_1015ba95:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
     t27 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t28 = (XiFileManager_fn_101c46e0(ecx, t27, esi + 0xb0u, 0x1400u, 0x1400u, t26, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t28 = (XiFileManager_fn_101c46e0(ecx, t27, t27, esi + 0xb0u, 0x1400u, t26, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t29 = (*out_edx);
     if (t28 == 1u)
     {

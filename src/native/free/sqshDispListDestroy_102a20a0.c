@@ -15,7 +15,7 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-void sqshDispListDestroy(uint32_t pnx_entry, void *self, struct o_100255c0_10 **arg1, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t sqshDispListDestroy(uint32_t pnx_entry, void *self, struct o_100255c0_10 **arg1, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -51,7 +51,7 @@ void sqshDispListDestroy(uint32_t pnx_entry, void *self, struct o_100255c0_10 **
 E_102a20a0:;
     *out_eax = (uintptr_t)(*arg1);
     t1 = *arg1;
-    t2 = (sqshDispListDestroy_inner_step((struct o_100cd3d0_v24 *)t1, (*out_eax), &pnx_callee_ecx), 0u);
+    t2 = (sqshDispListDestroy_inner_step((struct o_10026990_v90 *)t1, (*out_eax), &pnx_callee_ecx), 0u);
     t3 = (uint32_t)(*out_edx);
     eax = t2;
     edx = t3;
@@ -66,7 +66,7 @@ E_102a20bc:;
     *arg1 = 0;
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef sqMemFree

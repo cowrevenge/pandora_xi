@@ -334,7 +334,7 @@ E_1001bd6e:
     xi_st32(pnx_sp0 + (-188), (uint32_t)(t15));
     *out_edx = t15;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb4u);
-    (KzAfb_GetVertex1(XI_CAST(unsigned char *, edi), t15, (uint32_t)(pnx_sp0_src + (uint32_t)(-96)), t15, pnx_st, pnx_top, 0u), 0u);
+    (KzAfb_GetVertex1(XI_CAST(unsigned char *, edi), (uint32_t)(pnx_sp0_src + (uint32_t)(-96)), (pnx_sp0_src - 0xc0u), t15, pnx_st, pnx_top, 0u), 0u);
     t16 = (*out_edx);
     edx = t16;
 E_1001bd81:
@@ -344,7 +344,7 @@ E_1001bd81:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-80));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb4u);
-    t18 = (KzAfb_GetVertex2(XI_CAST(unsigned char *, edi), t17, (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), t17, pnx_st, pnx_top, 0u), 0u);
+    t18 = (KzAfb_GetVertex2(XI_CAST(unsigned char *, edi), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), (pnx_sp0_src - 0xc0u), t17, pnx_st, pnx_top, 0u), 0u);
     t19 = (*out_edx);
     eax = t18;
     edx = t19;

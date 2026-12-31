@@ -166,7 +166,7 @@ E_102b7cb2:
         xi_st32(pnx_sp0 + (-1668), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (-1672), (uint32_t)(arg1));
         pnx_esp = pnx_sp0_src - 0x674u;
-        (sqshSuQuadMeshSubdivide_do_Normalize(XI_CAST(unsigned char *, (*out_ecx)), arg1, edi, t6, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1576)), (pnx_esp - 0x18u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (sqshSuQuadMeshSubdivide_do_Normalize(XI_CAST(unsigned char *, (*out_ecx)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1576)), arg1, edi, t6, (pnx_esp - 0x18u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_102b7cc5:
         t7 = xi_ld32(pnx_sp0 + (-1612)) + 1u;
         xi_st32(pnx_sp0 + (-1588), (uint32_t)(t7));
@@ -193,7 +193,7 @@ E_102b7cfa:
         xi_st32(pnx_sp0 + (-1708), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (-1712), (uint32_t)(arg1));
         pnx_esp = pnx_sp0_src - 0x69cu;
-        (sqshSuQuadMeshSubdivide_do_Normalize(XI_CAST(unsigned char *, (*out_ecx)), arg1, edi, t12, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1576)), (pnx_esp - 0x18u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (sqshSuQuadMeshSubdivide_do_Normalize(XI_CAST(unsigned char *, (*out_ecx)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1576)), arg1, edi, t12, (pnx_esp - 0x18u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_102b7d0d:
         t13 = xi_ld32(pnx_sp0 + (-1576)) + 1u;
         xi_st32(pnx_sp0 + (-1576), (uint32_t)(t13));
@@ -217,7 +217,7 @@ E_102b7d3a:
         xi_st32(pnx_sp0 + (-1668), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (-1672), (uint32_t)(arg1));
         pnx_esp = pnx_sp0_src - 0x674u;
-        (sqshSuQuadMeshSubdivide_do_Normalize(XI_CAST(unsigned char *, (*out_ecx)), arg1, edi, t18, t17, (uint32_t)(pnx_sp0_src + (uint32_t)(-1576)), (pnx_esp - 0x18u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (sqshSuQuadMeshSubdivide_do_Normalize(XI_CAST(unsigned char *, (*out_ecx)), t17, (uint32_t)(pnx_sp0_src + (uint32_t)(-1576)), arg1, edi, t18, (pnx_esp - 0x18u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_102b7d50:
         t19 = xi_ld32(pnx_sp0 + (-1580));
         xi_st32(pnx_sp0 + (-1616), (uint32_t)(t19));
@@ -241,7 +241,7 @@ E_102b7d77:
         xi_st32(pnx_sp0 + (-1708), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (-1712), (uint32_t)(arg1));
         pnx_esp = pnx_sp0_src - 0x69cu;
-        (sqshSuQuadMeshSubdivide_do_Normalize(XI_CAST(unsigned char *, (*out_ecx)), arg1, edi, t24, t23, (uint32_t)(pnx_sp0_src + (uint32_t)(-1576)), (pnx_esp - 0x18u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (sqshSuQuadMeshSubdivide_do_Normalize(XI_CAST(unsigned char *, (*out_ecx)), t23, (uint32_t)(pnx_sp0_src + (uint32_t)(-1576)), arg1, edi, t24, (pnx_esp - 0x18u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_102b7d8d:
         t25 = xi_ld32(pnx_sp0 + (-1576)) + 1u;
         xi_st32(pnx_sp0 + (-1576), (uint32_t)(t25));
@@ -292,7 +292,7 @@ E_102b7e04:
         xi_st32(pnx_sp0 + (-1684), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (-1688), (uint32_t)(arg1));
         pnx_esp = pnx_sp0_src - 0x684u;
-        (sqshSuQuadMeshSubdivide_do_Normalize(XI_CAST(unsigned char *, (*out_ecx)), arg1, edi, t32, t31, (uint32_t)(pnx_sp0_src + (uint32_t)(-1576)), (pnx_esp - 0x18u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (sqshSuQuadMeshSubdivide_do_Normalize(XI_CAST(unsigned char *, (*out_ecx)), t31, (uint32_t)(pnx_sp0_src + (uint32_t)(-1576)), arg1, edi, t32, (pnx_esp - 0x18u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_102b7e1a:
         t33 = xi_ld32(pnx_sp0 + (-1580));
         xi_st32(pnx_sp0 + (-1616), (uint32_t)(t33));
@@ -316,7 +316,7 @@ E_102b7e41:
         xi_st32(pnx_sp0 + (-1648), (uint32_t)(edi));
         xi_st32(pnx_sp0 + (-1652), (uint32_t)(arg1));
         pnx_esp = pnx_sp0_src - 0x660u;
-        (sqshSuQuadMeshSubdivide_do_Normalize(XI_CAST(unsigned char *, (*out_ecx)), arg1, edi, t38, t37, (uint32_t)(pnx_sp0_src + (uint32_t)(-1576)), (pnx_esp - 0x18u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (sqshSuQuadMeshSubdivide_do_Normalize(XI_CAST(unsigned char *, (*out_ecx)), t37, (uint32_t)(pnx_sp0_src + (uint32_t)(-1576)), arg1, edi, t38, (pnx_esp - 0x18u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_102b7e5a:
         t39 = xi_ld32(pnx_sp0 + (-1576)) + 1u;
         xi_st32(pnx_sp0 + (-1576), (uint32_t)(t39));

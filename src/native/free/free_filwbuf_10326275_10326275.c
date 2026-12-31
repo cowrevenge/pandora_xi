@@ -47,7 +47,7 @@ L_1032629b: ;
         eax = t2;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (free_getbuf_10323b8a(arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (free_getbuf_10323b8a(arg1, edx, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t3 = (*out_edx);
         ecx = arg1;
         edx = t3;

@@ -23,7 +23,7 @@ void XiEvent_CodeCastMagicScheduler(uintptr_t in_eax, uintptr_t in_ebp, uintptr_
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    (CodeMAGICSCHEDULOR_7XiEventFv_native(-12, 0x0u, 0u, (*out_ecx), 0u, 1u, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (*out_ecx), 0u), pnx_callee_eax);
+    (CodeMAGICSCHEDULOR_7XiEventFv_native(-12, 0x0u, (uintptr_t)((struct o_100b44c0_2 *)(*out_ecx)), 0u, 1u, 1u, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, 1u), pnx_callee_eax);
     return;
 }
 

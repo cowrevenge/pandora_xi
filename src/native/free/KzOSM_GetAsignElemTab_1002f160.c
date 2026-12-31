@@ -17,7 +17,7 @@ uintptr_t KzOSM_GetAsignElemTab(uint32_t arg1, uintptr_t *out_eax)
     t1 = g_10457554[(int32_t)arg1];
     t2 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
     *out_eax = t2;
-    t3 = XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_14c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)arg1, (uintptr_t)t2, (uintptr_t)arg1, (uintptr_t)edx, (uintptr_t)t1);
+    t3 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_14c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)arg1, (uintptr_t)t2, (uintptr_t)arg1, (uintptr_t)edx, (uintptr_t)t1);
     return t3;
 L_1002f18f:;
     return 0u;

@@ -7,7 +7,7 @@
 #include "CTkMenuCtrlData_GetDrawCtrlFrame_10118220.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void menu_lobbywinSubA_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_lobbywinSubA_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -85,7 +85,7 @@ L_1023fe72: ;
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x50u);
-    t3 = CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), esi + 1u, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), esi + 1u, 0u, edx, (pnx_sp0_src - 0x38u), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     if ((int32_t)(esi + 1u) < 5)
     {
@@ -133,7 +133,7 @@ L_1023fef9: ;
     *out_edi = (uint32_t)(uintptr_t)(self);
     t14 = xi_ld32(self + (8));
     pnx_esp = pnx_sp0_src - 0x2cu;
-    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t14), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, 1u, 1u, ebx, 0u, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t14), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, 1u, ebx, 0u, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t15 = (*out_ecx);
     t16 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t16));
@@ -212,5 +212,5 @@ L_1023fef9: ;
     *out_edi = t42;
     *out_ebp = t40;
     *out_edx = t38;
-    return;
+    return t39;
 }

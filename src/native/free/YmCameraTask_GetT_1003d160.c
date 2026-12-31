@@ -58,7 +58,7 @@ E_1003d173:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    Smooth(arg1, eax, (pnx_esp - 0xcu), arg1, pnx_st, pnx_top, 0u);
+    Smooth(eax, eax, (pnx_esp - 0xcu), arg1, pnx_st, pnx_top, 0u);
     d1 = xi_fpop(pnx_st, pnx_top);
     *out_esi = in_esi;
     xi_fpush(pnx_st, pnx_top, d1);

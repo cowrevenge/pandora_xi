@@ -27,7 +27,7 @@ double d14;
     t1 = xi_ld32(self + (2636)) + xi_ld8(self + (2641));
     *out_eax = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(YkCommon_LoadMenuShapeFile((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6c4u), t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6c4u), 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx)));
+    t2 = (uint32_t)(uintptr_t)(YkCommon_LoadMenuShapeFile((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6c4u), t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6c4u), 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_edx)));
     if (t2 == 0u) goto L_101fb2b0;
     eax = t2;
     xi_st16(self + (108), (uint16_t)(0u));

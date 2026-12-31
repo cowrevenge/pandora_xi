@@ -27,7 +27,7 @@ void CBaseRenderer_TimerCallback(struct o_1025f390_0 *self, uint32_t in_edi, uin
     uint32_t edx;
     uintptr_t t1;
     uint32_t t2;
-    struct o_1025ec60_v6 *t3;
+    struct o_1005f820_v111 *t3;
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;

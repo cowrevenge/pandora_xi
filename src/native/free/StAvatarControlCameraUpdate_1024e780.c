@@ -19,6 +19,8 @@
 
 void StAvatarControlCameraUpdate(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -354,7 +356,7 @@ E_1024e7aa:
 E_1024e7c6:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xecu);
-    (scnCameraGetInfo(loc_f8, (uint32_t)(pnx_sp0_src + (uint32_t)(-132)), (uint32_t)(pnx_sp0_src + (uint32_t)(-232))), 0u);
+    (scnCameraGetInfo(loc_f8, (uint32_t)(pnx_sp0_src + (uint32_t)(-132)), (uint32_t)(pnx_sp0_src + (uint32_t)(-232)), &pnx_callee_eax), 0u);
     t2 = (*out_edx);
     edx = t2;
 E_1024e7cb:
@@ -375,7 +377,7 @@ E_1024e7cb:
     *out_edx = edx;
     t8 = xi_ld32(pnx_sp0 + (-232));
     pnx_esp = pnx_sp0_src - 0xe0u;
-    t9 = CTkInputCtrl_fn_10123a70(0x3fu, 0x4fu, 4u, (*out_edx), (pnx_esp - 0x20u), 0x4fu, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t9 = CTkInputCtrl_fn_10123a70(4u, t8, 4u, (*out_edx), (pnx_esp - 0x20u), 0x4fu, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     eax = t9;
@@ -901,7 +903,7 @@ E_1024e82c:
     xi_st32(pnx_sp0 + (-248), (uint32_t)(0x50u));
     xi_st32(pnx_sp0 + (-252), (uint32_t)(0x3fu));
     pnx_esp = pnx_sp0_src - 0xe0u;
-    t13 = CTkInputCtrl_fn_10123a70(0x3fu, 0x50u, 4u, (*out_edx), (pnx_esp - 0x20u), 0x50u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t13 = CTkInputCtrl_fn_10123a70(4u, eax, 4u, (*out_edx), (pnx_esp - 0x20u), 0x50u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t13;
 E_1024e839:
     if ((uint8_t)eax == 0u) goto L_1024e860;

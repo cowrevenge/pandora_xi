@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMediaType_ResetFormatBuffer_1026a410.h"
 
-void CMediaType_ResetFormatBuffer(struct o_10025860_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t CMediaType_ResetFormatBuffer(struct o_10025860_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -28,8 +28,8 @@ void CMediaType_ResetFormatBuffer(struct o_10025860_0 *self, uint32_t in_eax, ui
     self->f_40 = 0u;
     self->f_44 = 0u;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMediaType_ResetFormatBuffer(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CMediaType_ResetFormatBuffer((struct o_10025860_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define CMediaType_ResetFormatBuffer(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) CMediaType_ResetFormatBuffer((struct o_10025860_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

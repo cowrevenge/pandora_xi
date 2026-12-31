@@ -12,7 +12,7 @@ uint32_t send_0x0BE_merits_wrapper(uintptr_t self, uint32_t arg1, uint32_t arg2,
     t1 = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | (((uint8_t)arg2) != 0u)));
     *out_eax = arg1;
     *out_edx = in_edx;
-    t2 = (XI_AT(-20) send_0x0BE_merits(((void *)(*out_ecx)), 3u, t1, arg1, 0u, (uint32_t)(*out_edx), out_eax, out_ecx, out_edx));
+    t2 = (XI_AT(-20) send_0x0BE_merits(((void *)(*out_ecx)), 0u, 3u, t1, arg1, (uint32_t)(*out_edx), out_eax, out_ecx, out_edx));
     t3 = (*out_edx);
     *out_edx = t3;
     return t2;

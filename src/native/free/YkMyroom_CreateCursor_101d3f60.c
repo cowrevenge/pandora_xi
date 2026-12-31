@@ -12,12 +12,12 @@ extern void get_font_by_index(uintptr_t, uintptr_t *);
 void YkMyroom_CreateCursor(struct o_101d3f60_0 *self)
 {
     uintptr_t pnx_callee_eax = 0u;
-    struct o_n8930 **eax;
+    struct o_n16916 **eax;
     uint32_t ecx;
     uint32_t edx;
     uintptr_t esi;
-    struct o_n8930 **t1;
-    t1 = (get_font_by_index(6u, &pnx_callee_eax), ((struct o_n8930 **)pnx_callee_eax));
+    struct o_n16916 **t1;
+    t1 = (get_font_by_index(6u, &pnx_callee_eax), ((struct o_n16916 **)pnx_callee_eax));
     if ((*t1)->f_0 == 0u)
     {
         edx = 0u;

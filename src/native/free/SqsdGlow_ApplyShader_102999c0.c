@@ -35,7 +35,7 @@ double d3;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg2));
     *out_eax = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x44u);
-    t1 = SqsdPassTest_TestSeparationHalf(arg2, (pnx_esp - 0x8u), arg2, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = SqsdPassTest_TestSeparationHalf(arg2, (pnx_sp0_src - 0x3cu), arg2, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t1 != 2u) goto L_10299a1d;
     eax = t1;
     edx = (uint32_t)((int32_t)t1 >> 0x1fu);

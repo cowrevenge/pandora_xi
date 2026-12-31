@@ -20,7 +20,7 @@ uintptr_t YmResource_OnMove(struct o_10070fc0_0 *self, uint32_t in_edx, uintptr_
     XI_ENTER
     uintptr_t eax;
     uintptr_t edx;
-    struct o_10062ed0_10 *t1;
+    struct o_10070fc0_v1 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t2;
@@ -33,7 +33,7 @@ uintptr_t YmResource_OnMove(struct o_10070fc0_0 *self, uint32_t in_edx, uintptr_
     struct o_10001cc0_1 *t9;
     t1 = self->f_34;
     *out_edx = in_edx;
-    t2 = YmResourceFile_SubRef((struct o_1002a9b0_0 *)g_1047d128, (uintptr_t)t1, out_edx);
+    t2 = YmResourceFile_SubRef((struct o_1002a830_0 *)g_1047d128, (uintptr_t)t1, out_edx);
     t3 = (*out_edx);
     if (((uint8_t)t2) == 0u)
     {

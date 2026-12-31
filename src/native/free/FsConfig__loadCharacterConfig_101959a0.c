@@ -334,7 +334,7 @@ E_101959a0:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-3312));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd08u);
-    t1 = (TextInputFiles_FileMngSubmitPathKind1((XI_GLOBAL(uint32_t, 0x10662dccu)), 0x10379a08u, (uint32_t)(pnx_sp0_src + (uint32_t)(-3312)), (uint32_t)(pnx_sp0_src + (uint32_t)(-3312)), 0x33cu, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (TextInputFiles_FileMngSubmitPathKind1((XI_GLOBAL(uint32_t, 0x10662dccu)), 0x10379a08u, 0x10379a08u, (uint32_t)(pnx_sp0_src + (uint32_t)(-3312)), 0x33cu, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     if ((int32_t)t1 <= 0)
     {

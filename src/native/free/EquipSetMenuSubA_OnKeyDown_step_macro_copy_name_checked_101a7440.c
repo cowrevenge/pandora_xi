@@ -28,7 +28,7 @@ uint32_t eax = in_eax;
             goto L_101a7465;
         }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = Allocator_Generic(0x50u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t1 = Allocator_Generic(0x50u, (pnx_sp0_src - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x106627e8u) = (uint32_t)(t1);
@@ -44,7 +44,7 @@ L_101a7465: ;
 L_101a7475: ;
         t4 = esi + (XI_GLOBAL(uint32_t, 0x106627e8u));
         pnx_esp = pnx_sp0_src - 0x8u;
-        (EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(t4, arg1 + esi, arg1 + esi, t4, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(t4, arg1 + esi, arg1 + esi, t4, (uint32_t *)(uintptr_t)(out_edx));
         if ((int32_t)(esi + 4u) < 80)
         {
             esi = esi + 4u;

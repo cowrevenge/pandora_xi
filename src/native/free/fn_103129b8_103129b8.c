@@ -49,7 +49,7 @@ uintptr_t fn_103129b8(void *self, struct x_menu_conf1 *arg1, uintptr_t in_df, ui
     l_2c = in_esi;
     l_30 = in_edi;
     t1 = ((struct x_menu_conf1 *)arg_0x8);
-    t2 = free_getptd_1031a04d(52, (uintptr_t)self, in_ebp, ebx, edi, in_edx, esi, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx);
+    t2 = free_getptd_1031a04d(-52, (uintptr_t)self, in_ebp, ebx, edi, in_edx, esi, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx);
     t3 = (uint32_t)(*out_edx);
     l_34 = 8u;
     arg_0x8 = t2;

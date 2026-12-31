@@ -7,7 +7,7 @@
 #include "gcZoneActIndex_100fc2e0.h"
 #include "pgcBazaarYouList_100e0300.h"
 
-void menu_itemctrl_fn_101de1a0(struct menu_itemctrl *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t menu_itemctrl_fn_101de1a0(struct menu_itemctrl *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -71,7 +71,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                         t6 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (0));
                         *out_edx = eax + 0x10u;
                         pnx_esp = pnx_sp0_src - 0x24u;
-                        (CTkItemInfo_CTkItemInfo_do_reset_state(XI_CAST(struct CTkItemInfo *, ecx), t6, eax + 0x10u, 0u, 0u, eax, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
+                        CTkItemInfo_CTkItemInfo_do_reset_state(XI_CAST(struct CTkItemInfo *, ecx), 0u, t6, eax + 0x10u, 0u, eax, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx));
                         t7 = (*out_ecx);
                         t8 = (*out_edx);
                         ecx = t7;
@@ -136,5 +136,5 @@ L_101de273: ;
     edx = t16;
 L_101de27e: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

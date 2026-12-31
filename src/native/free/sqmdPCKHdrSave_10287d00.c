@@ -9,12 +9,12 @@
 #ifdef XI_JUDGE32
 #include "sqIOSwapBytes_10292150.h"
 #ifdef XI_STACK
-#define sqIOSwapBytes(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) (sqIOSwapBytes)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#define sqIOSwapBytes(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(sqIOSwapBytes)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
 #else
-#define sqIOSwapBytes(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) (sqIOSwapBytes)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#define sqIOSwapBytes(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(sqIOSwapBytes)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
 #endif
 #else
-extern void sqIOSwapBytes(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+extern uintptr_t sqIOSwapBytes(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqIOSwapBytes(sp, ...) (sqIOSwapBytes)(__VA_ARGS__)
 #endif
 /* not converted yet: fn_10314d95 */
@@ -183,7 +183,7 @@ E_10287d07:;
     E_10287d0f:;
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        *out_eax = (sqIOSwapBytes(-24, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)arg1, 4u, 2u, (uintptr_t)arg1, 2u, out_eax, out_ecx, out_edx), (*out_eax));
+        *out_eax = sqIOSwapBytes(-24, (uintptr_t)((void *)(*out_ecx)), 4u, 4u, 2u, (uintptr_t)arg1, 2u, out_eax, out_ecx, out_edx);
         t4 = ((void *)(*out_ecx));
         t5 = (*out_edx);
         ecx = (uintptr_t)t4;
@@ -192,7 +192,7 @@ E_10287d07:;
         *out_eax = (uintptr_t)(&arg1->a_10[0]);
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        t6 = (sqIOSwapBytes(-36, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg1->a_10[0]), 0x10u, 3u, (uintptr_t)(&arg1->a_10[0]), 3u, out_eax, out_ecx, out_edx), (*out_eax));
+        t6 = sqIOSwapBytes(-36, (uintptr_t)((void *)(*out_ecx)), 0x10u, 0x10u, 3u, (uintptr_t)(&arg1->a_10[0]), 3u, out_eax, out_ecx, out_edx);
         t7 = (*out_ecx);
         t8 = (*out_edx);
         eax = t6;

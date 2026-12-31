@@ -12,6 +12,9 @@
 
 uint32_t FDtDataSet_ParseLine(unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t cf;
@@ -118,7 +121,7 @@ L_1010b4e8: ;
     edx = t10;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t11 = (FDtSelectionNode_ctor(eax, edi, esi, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t11 = (FDtSelectionNode_ctor(eax, edi, esi, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t12 = (*out_edx);
     eax = t11;
     edx = t12;
@@ -176,7 +179,7 @@ L_1010b525: ;
     edx = t17;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t18 = (FDtQuestionNode_ctor(eax, edi, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t18 = (FDtQuestionNode_ctor(eax, edi, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t19 = (*out_edx);
     eax = t18;
     edx = t19;
@@ -271,7 +274,7 @@ L_1010b5ea: ;
     edx = t29;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t30 = (FDtLink_ctor(eax, edi, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t30 = (FDtLink_ctor(eax, edi, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t31 = (*out_ecx);
     t32 = (*out_edx);
     if (t30 == 0u)

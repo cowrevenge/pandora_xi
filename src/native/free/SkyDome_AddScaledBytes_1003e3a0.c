@@ -41,7 +41,7 @@ uint32_t SkyDome_AddScaledBytes(struct o_1003df90_0 *self, uintptr_t arg_0x4, do
     t2 = g_1047bfa8;
     t3 = self->f_2;
     t4 = ((struct o_1003df90_0 *)arg_0x4);
-    d5 = (double)((struct o_10056850_v42 *)g_1047bfa8)->f_eac;
+    d5 = (double)((struct o_10040220_v651 *)g_1047bfa8)->f_eac;
     arg_0x4 = t1;
     t6 = (uint32_t)arg_0x4;
     arg_0x4 = t3;

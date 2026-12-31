@@ -14,7 +14,7 @@
 extern void XiControlActor_XiControlActor_start_magic_resource_read(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
 #define XiControlActor_XiControlActor_start_magic_resource_read(sp, ...) (XiControlActor_XiControlActor_start_magic_resource_read)(__VA_ARGS__)
 #endif
-void XiControlActor_XiControlActor_empty_vslot180(uint32_t pnx_entry, void *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uint32_t arg_0xc, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t XiControlActor_XiControlActor_empty_vslot180(uint32_t pnx_entry, void *self, uint32_t in_eax, uintptr_t in_edx, uint32_t arg_0x4, uintptr_t arg_0x8, uint32_t arg_0xc, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -35,23 +35,23 @@ void XiControlActor_XiControlActor_empty_vslot180(uint32_t pnx_entry, void *self
             break;
     }
 E_100a97d0:;
-    if (((uint32_t)arg_0x4) < 0x64u)
+    if (arg_0x4 < 0x64u)
     {
-        eax = (uint32_t)arg_0x4;
+        eax = arg_0x4;
     }
     else
     {
-        eax = (uint32_t)arg_0x4;
+        eax = arg_0x4;
     E_100a97d9:;
         eax = eax + 0xc975u;
     }
 E_100a97de:;
     arg_0x4 = (uint32_t)(eax + 0x1330u);
     XiControlActor_XiControlActor_start_magic_resource_read(0, (uintptr_t)self, arg_0x4, arg_0x8, arg_0xc, 0u, 0u, 0u, in_edx, 0u, &pnx_callee_eax, out_edx, arg_0x4, arg_0x8, arg_0xc);
-    return;
+    return (uint32_t)pnx_callee_eax;
 }
 
 #undef XiControlActor_XiControlActor_start_magic_resource_read
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiControlActor_XiControlActor_empty_vslot180(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a4) XiControlActor_XiControlActor_empty_vslot180(((a0) == 0x100a97d9u ? 1u : (a0) == 0x100a97deu ? 2u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define XiControlActor_XiControlActor_empty_vslot180(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a4) XiControlActor_XiControlActor_empty_vslot180(((a0) == 0x100a97d9u ? 1u : (a0) == 0x100a97deu ? 2u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

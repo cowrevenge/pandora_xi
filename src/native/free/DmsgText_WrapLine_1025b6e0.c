@@ -303,7 +303,7 @@ E_1025b78b:
                     *out_eax = arg2 - 1u;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x14u;
-                    t14 = DmsgText_CopyWithoutMarker(ecx, arg1, arg2 - 1u, arg3, in_df, edx, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+                    t14 = DmsgText_CopyWithoutMarker(edi, arg1, arg2 - 1u, arg3, in_df, edx, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
                     t15 = (*out_ecx);
                     t16 = (*out_edx);
                     eax = t14;
@@ -390,7 +390,7 @@ E_1025b89d:
     *out_eax = arg1;
     *out_edx = arg2;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t29 = DmsgText_CopyWithoutMarker(ecx, arg1, arg2, arg3, in_df, edx, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t29 = DmsgText_CopyWithoutMarker(edi, arg1, arg2, arg3, in_df, edx, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t30 = (*out_edx);
     eax = t29;
     edx = t30;
@@ -550,7 +550,7 @@ E_1025b906: ;
 E_1025b90a:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    DmsgText_CopyWithoutMarker(ecx, arg1, 0u, arg3, in_df, edx, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    DmsgText_CopyWithoutMarker(ebp, arg1, 0u, arg3, in_df, edx, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t37 = (*out_edx);
     edx = t37;
 E_1025b918:
@@ -603,7 +603,7 @@ E_1025b967:
 E_1025b980:
     *out_edx = esi + 1u;
     pnx_esp = pnx_sp0_src - 0x14u;
-    DmsgText_CopyWithoutMarker(arg2, arg1 + edi, esi + 1u, ebp, in_df, edx, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    DmsgText_CopyWithoutMarker(ebx, arg1 + edi, esi + 1u, ebp, in_df, edx, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t44 = (*out_ecx);
     t45 = (*out_edx);
     ecx = t44;
@@ -674,7 +674,7 @@ E_1025ba17:
     *out_eax = arg2;
     *out_edx = loc_18;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t59 = DmsgText_CopyWithoutMarker(ecx, arg1, arg2, arg3, in_df, edx, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t59 = DmsgText_CopyWithoutMarker(loc_18, arg1, arg2, arg3, in_df, edx, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t60 = (*out_ecx);
     t61 = (*out_edx);
     eax = t59;

@@ -54,7 +54,7 @@ uintptr_t D3DXAssembleShader(uintptr_t a0, uintptr_t a1, uintptr_t a2, uintptr_t
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     struct o_102daa2d_buf *buf = &l_3ec;
-    ((uint32_t)CD3DXAssembler_ctor(-1008, (uintptr_t)buf, 0u, in_edi, 0u, in_esi, 0u, &pnx_callee_eax, &pnx_callee_edx));
+    CD3DXAssembler_ctor(-1012, (uintptr_t)buf, 0u, in_edi, 0u, in_esi, 0u, &pnx_callee_eax, &pnx_callee_edx);
     if (a3 != 0)
     {
         *a3 = 0u;
@@ -67,8 +67,8 @@ uintptr_t D3DXAssembleShader(uintptr_t a0, uintptr_t a1, uintptr_t a2, uintptr_t
     {
         *a5 = 0u;
     }
-    uintptr_t r = CD3DXAssembler_Assemble(-1040, 0x0u, (uintptr_t)buf, a0, a1, 0u, 1u, a2, (uintptr_t)a3, (uintptr_t)a4, (uintptr_t)a5, in_fs_base, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, a0, a1, 0u, 1u, a2, (uintptr_t)a3, (uintptr_t)a4, (uintptr_t)a5, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, a0, a1, 0u, 1u, a2, (uintptr_t)a3, (uintptr_t)a4, (uintptr_t)a5);
-    (CD3DXAssembler_dtor(-1008, (uintptr_t)buf, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), (uint32_t)pnx_callee_eax);
+    uintptr_t r = CD3DXAssembler_Assemble(-1044, 0x0u, (uintptr_t)buf, a0, a1, 0u, 1u, a2, (uintptr_t)a3, (uintptr_t)a4, (uintptr_t)a5, in_fs_base, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, a0, a1, 0u, 1u, a2, (uintptr_t)a3, (uintptr_t)a4, (uintptr_t)a5, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, a0, a1, 0u, 1u, a2, (uintptr_t)a3, (uintptr_t)a4, (uintptr_t)a5);
+    (CD3DXAssembler_dtor(-1012, (uintptr_t)buf, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), (uint32_t)pnx_callee_eax);
     if (((int32_t)r) < 0)
     {
         return r;

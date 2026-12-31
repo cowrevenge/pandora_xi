@@ -6,14 +6,14 @@ uint32_t XiEvent_GetReqStatus(struct o_100b36d0_0 *self, uint32_t arg1)
 {
     uint32_t eax;
     uintptr_t ecx;
-    if (((uint32_t)((int8_t)self->a_3a[self->f_258].f_0)) != arg1)
+    if (((uint32_t)((int8_t)self->a_24[self->f_258].f_16)) != arg1)
     {
         goto L_100b36f0;
     }
     return 0u;
 L_100b36f0:;
     eax = 0u;
-    ecx = (uintptr_t)(&self->a_3a[0]);
+    ecx = (uintptr_t)(&self->a_24[0].f_16);
 L_100b36f5:;
     if (((uint32_t)((int8_t)((struct o_100b36d0_v1 *)ecx)->f_0)) == arg1)
     {

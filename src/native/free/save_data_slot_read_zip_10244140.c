@@ -50,7 +50,7 @@ uint32_t save_data_slot_read_zip(uint32_t pnx_entry, struct o_10244140_1 *arg1, 
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
     uint32_t t5;
@@ -156,7 +156,7 @@ uint32_t save_data_slot_read_zip(uint32_t pnx_entry, struct o_10244140_1 *arg1, 
 E_10244140:;
     *out_edx = in_edx;
     t1 = (XI_AT(-16) XiFileManager_XiFileManager_forward_to_TextInputFiles_GetFileSize24((uint32_t)eax, out_ecx, out_edx));
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     arg1->f_4 = t1;
     if (((int32_t)t1) >= 0)
     {

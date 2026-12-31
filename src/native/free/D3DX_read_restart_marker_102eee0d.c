@@ -27,7 +27,7 @@ uint32_t D3DX_read_restart_marker(void *self, struct o_102eee0d_1 *arg1, uintptr
         goto L_102eee26;
     }
     *out_eax = in_eax;
-    t1 = (XI_AT(-8) D3DX_next_marker(0u, self, (uintptr_t)arg1, in_ebx, in_edi, in_edx, in_esi, in_ebx, (struct x_menu_conf1 *)in_edi, (struct o_102eeab2_9 *)in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = (XI_AT(-12) D3DX_next_marker(0u, self, (uintptr_t)arg1, in_ebx, in_edi, in_edx, in_esi, in_ebx, (struct x_menu_conf1 *)in_edi, (struct o_102eeab2_9 *)in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) == 0u)
     {

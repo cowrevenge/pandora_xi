@@ -296,7 +296,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x50u);
     *out_ebx = ebx;
     *out_edx = arg3;
     pnx_esp = pnx_sp0_src - 0x28u;
-    (Occlusion_DrawQuery((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t50, cow_f2bits((double)(float)(double)(int32_t)loc_18), cow_f2bits(d49), arg3, arg4, arg5, arg6, 0u, esi, edi, esi, (pnx_esp - 0x28u), t50, arg3, arg4, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
+    (Occlusion_DrawQuery(0u, cow_f2bits(d49), arg5, arg6, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), cow_f2bits((double)(float)(double)(int32_t)loc_18), arg5, arg6, 0u, esi, edi, esi, (pnx_esp - 0x28u), t50, arg3, arg4, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t52 = (*out_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));
     t53 = Occlusion_QueryScreenRectImpl_inner_step(0u, XI_CAST(unsigned char *, t51), 0u, ebp, ebx, edi, esi, ebp, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);

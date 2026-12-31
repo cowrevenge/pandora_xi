@@ -144,7 +144,7 @@ E_101a71af:;
     {
         eax = (uintptr_t)self->f_8;
     E_101a71c3:;
-        ((struct o_101a7170_v58 *)eax)->f_61 = (uint8_t)1u;
+        ((struct o_10131b70_v192 *)eax)->f_61 = (uint8_t)1u;
         self->f_8->f_62 = (uint8_t)1u;
     }
 E_101a71ce:;

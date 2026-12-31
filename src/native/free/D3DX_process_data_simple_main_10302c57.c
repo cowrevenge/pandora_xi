@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_process_data_simple_main_10302c57.h"
 
-void D3DX_process_data_simple_main(uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t D3DX_process_data_simple_main(uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -60,8 +60,8 @@ L_10302c83:;
     }
 L_10302cbb:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_process_data_simple_main(a0, a1, a2, a3, a4) (XI_SP(a1) D3DX_process_data_simple_main((a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define D3DX_process_data_simple_main(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a1) D3DX_process_data_simple_main((a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

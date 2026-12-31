@@ -46,7 +46,7 @@ L_10039571: ;
         ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (Thread_ResumeAndWait(0u, XI_CAST(unsigned char *, ecx), in_ebp, in_ebx, edi, edx, esi, in_ebp, edi, esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t1 = (Thread_ResumeAndWait(0u, XI_CAST(unsigned char *, ecx), in_ebp, in_ebx, edi, edx, esi, in_ebp, edi, esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;

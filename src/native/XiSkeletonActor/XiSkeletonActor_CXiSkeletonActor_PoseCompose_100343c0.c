@@ -8,9 +8,9 @@
 #include "Matrix_Copy_100279f0.h"
 #include "Vec3_MulInPlace_10027310.h"
 
-void XiSkeletonActor_CXiSkeletonActor_PoseCompose(struct XiSkeletonActor *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiSkeletonActor_CXiSkeletonActor_PoseCompose(struct XiSkeletonActor *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -136,7 +136,7 @@ L_1003447f: ;
         t9 = (*out_edx);
         t10 = t5 * 0x40u + (XI_GLOBAL(uint32_t, 0x1045ec20u));
         *out_edx = t9;
-        (KzObject_fn_10027d10(XI_CAST(struct KzObject *, edi + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t10, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        KzObject_fn_10027d10(XI_CAST(struct KzObject *, edi + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t10, ebx, edi, esi, (pnx_esp - 0x8u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
         t11 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, 0x1045ec28u + ebp * 4u), (uint32_t)(1u));
         edx = t11;
@@ -152,7 +152,7 @@ L_1003447f: ;
     }
     eax = loc_4;
     *out_edx = edx;
-    return;
+    return eax;
 L_10034507: ;
     if (arg_0x14 == 0u)
     {
@@ -202,7 +202,7 @@ L_10034519: ;
     t22 = (*out_edx);
     *out_eax = arg1;
     *out_edx = t22;
-    t23 = (KzObject_fn_10027d10(XI_CAST(struct KzObject *, (XI_GLOBAL(uint32_t, 0x1045ec20u))), arg1, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t23 = KzObject_fn_10027d10(XI_CAST(struct KzObject *, (XI_GLOBAL(uint32_t, 0x1045ec20u))), arg1, ebx, edi, esi, (pnx_esp - 0x8u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t24 = (*out_edx);
     if ((int32_t)edi <= 1)
     {
@@ -228,7 +228,7 @@ L_100345b1: ;
         t29 = (*out_edx);
         t30 = t25 * 0x40u + (XI_GLOBAL(uint32_t, 0x1045ec20u));
         *out_edx = t29;
-        (KzObject_fn_10027d10(XI_CAST(struct KzObject *, esi + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t30, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        KzObject_fn_10027d10(XI_CAST(struct KzObject *, esi + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t30, ebx, edi, esi, (pnx_esp - 0x8u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
         t31 = (*out_edx);
         t32 = arg_0x14 - 1u;
         t33 = arg_0x14;
@@ -245,5 +245,5 @@ L_100345b1: ;
     }
 L_10034613: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

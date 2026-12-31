@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "recv_0x077_entity_vis_inner_step_10087ae0.h"
 
-void recv_0x077_entity_vis_inner_step(struct o_10003710_v53 *arg1, uint32_t in_df)
+void recv_0x077_entity_vis_inner_step(struct o_10001e70_v183 *arg1, uint32_t in_df)
 {
     uint32_t ecx;
     uintptr_t edi;
@@ -23,4 +23,4 @@ void recv_0x077_entity_vis_inner_step(struct o_10003710_v53 *arg1, uint32_t in_d
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x077_entity_vis_inner_step(a0, a1) recv_0x077_entity_vis_inner_step((struct o_10003710_v53 *)(uintptr_t)(a0), (a1))
+#define recv_0x077_entity_vis_inner_step(a0, a1) recv_0x077_entity_vis_inner_step((struct o_10001e70_v183 *)(uintptr_t)(a0), (a1))

@@ -3,7 +3,7 @@
 #include "KO_MapLocation_fn_100097f0_100097f0.h"
 #include "CTkMouse_fn_101245c0_101245c0.h"
 
-void KO_MapLocation_fn_100097f0(uint32_t pnx_entry, struct KO_MapLocation *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t KO_MapLocation_fn_100097f0(uint32_t pnx_entry, struct KO_MapLocation *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
@@ -59,7 +59,7 @@ E_10009808:
     case 0x1000981au: goto L_1000981a;
     default: XI_TRAP(0x10009808u, "switch");
     }
-    return;
+    return 0;
 L_1000980f: ;
 E_1000980f:
     ecx = (uint32_t)(uintptr_t)(self);
@@ -100,7 +100,7 @@ E_1000984d:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_10009813: ;
 E_10009813:
     ecx = (uint32_t)(uintptr_t)(self);

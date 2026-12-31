@@ -223,7 +223,7 @@ L_1002977e: ;
         *out_ebx = 0x40800000u;
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-80));
         t30 = (XI_GLOBAL(uint32_t, 0x1045666cu));
-        KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, t30), 5u, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 0x14u, 0u, ebx, edi, edx, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+        KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, t30), 0x14u, 5u, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 0u, ebx, edi, edx, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
         t31 = (*out_ecx);
         t32 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) != 0u)

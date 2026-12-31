@@ -8,6 +8,8 @@
 
 uint32_t free_beginthread_1031500d(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -65,7 +67,7 @@ E_1031500d:
 E_10315022:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    *out_eax = (free_initptd_1031a03a(XI_CAST(uint32_t *, esi)), 0u);
+    *out_eax = (free_initptd_1031a03a(esi, &pnx_callee_eax), 0u);
     t3 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (72), (uint32_t)(arg1));
     xi_st32(XI_PTR(unsigned char *, esi) + (76), (uint32_t)(arg3));
@@ -116,7 +118,7 @@ L_10315068: ;
 E_10315068:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t13 = (fn_10312eed(XI_CAST(unsigned char *, ecx), esi, 0u, 0u, edi, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t13 = fn_10312eed(XI_CAST(unsigned char *, ecx), esi, 0u, 0u, edi, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_edx);
     if (edi == 0u)
     {

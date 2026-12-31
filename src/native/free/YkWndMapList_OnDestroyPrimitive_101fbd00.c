@@ -24,22 +24,22 @@ uintptr_t YkWndMapList_OnDestroyPrimitive(struct o_101fbd00_0 *self, uintptr_t i
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    if (self->a_18[8].a_0[0].f_0 == 0)
+    if (self->a_0[0].f_38 == 0)
     {
         edx = in_edx;
     }
     else
     {
-        eax = self->a_18[8].a_0[0].f_0;
+        eax = self->a_0[0].f_38;
         (YkWndMapList_DisableEdit(-8, 0x0u, (uintptr_t)self, 0u, eax, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
         t1 = (*out_edx);
         edx = t1;
     }
     t2 = g_10663888;
-    ((struct o_10123060_v1 *)t2)->f_94 = 0u;
-    ((struct o_10123060_v1 *)t2)->f_7a = (uint16_t)0u;
+    ((struct o_100b2550_v1 *)t2)->f_94 = 0u;
+    ((struct o_100b2550_v1 *)t2)->f_7a = (uint16_t)0u;
     *out_edx = edx;
-    return t2;
+    return eax;
 }
 
 #undef YkWndMapList_DisableEdit

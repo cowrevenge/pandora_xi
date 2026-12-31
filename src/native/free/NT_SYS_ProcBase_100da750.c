@@ -873,7 +873,7 @@ E_100dab0f:
     *out_ebx = 0x65u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t45 = StAvatarInfo_SendBytePairKind0(t44, 2u, t44, 2u, 0u, (uint32_t *)(uintptr_t)(out_eax));
+    t45 = StAvatarInfo_SendBytePairKind0(t44, eax, t44, 2u, 0u, (uint32_t *)(uintptr_t)(out_eax));
     t46 = (*out_ecx);
     t47 = (*out_edx);
     *out_ebx = 0x65u;
@@ -897,12 +897,12 @@ E_100dab3b:
     *out_ebx = 0x65u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t39 = StAvatarInfo_SendBytePairKind0(ecx, 7u, t38, 7u, 0u, (uint32_t *)(uintptr_t)(out_eax));
+    t39 = StAvatarInfo_SendBytePairKind0(t38, t38, t38, 7u, 0u, (uint32_t *)(uintptr_t)(out_eax));
     t40 = (*out_ecx);
     t41 = (*out_edx);
     *out_ebx = 0x65u;
     *out_edx = t41;
-    t42 = (gcLoginDataloadProc(XI_CAST(uint32_t *, t40), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t42 = (gcLoginDataloadProc(XI_CAST(uint32_t *, (uint32_t)(((uint32_t)(uintptr_t)(self)) + 0xcu)), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t43 = (*out_edx);
     if (t42 != 0xffffffffu)
     {

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqBounds_GetCenter_1028dbd0.h"
 
-void SqBounds_GetCenter(uintptr_t arg1, struct o_1001e7d0_1 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void SqBounds_GetCenter(uintptr_t arg1, struct o_1001e6d0_1 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -26,4 +26,4 @@ L_1028dbe7:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqBounds_GetCenter(a0, a1, a2, a3, a4) SqBounds_GetCenter((uintptr_t)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (a2), (a3), (a4))
+#define SqBounds_GetCenter(a0, a1, a2, a3, a4) SqBounds_GetCenter((uintptr_t)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (a2), (a3), (a4))

@@ -9,12 +9,12 @@ void CMoOtTask_dtor(struct o_100425f0_0 *param_1, uintptr_t param_2, uintptr_t i
 {
     XI_ENTER
     *out_esi = (*out_ecx);
-    param_1->a_0[0].f_0 = (uintptr_t)c_1032ae64;
-    param_1->a_0[21].f_0 = (uintptr_t)c_1032ae94;
-    *out_eax = ((XI_AT(-4) YmResource_dtor((struct o_1003b5c0_0 *)(*out_ecx), (*out_edx), out_edx)), 0u);
-    param_1->a_0[0].f_0 = (uintptr_t)c_1032aeb0;
-    CMoTask_unlink_from_list((uint32_t)in_esi + 52u);
-    *out_eax = (XI_AT(-4) CMoTask_Destructor(in_esi, (*out_eax), out_edx));
+    param_1->a_0[0] = (uintptr_t)c_1032ae64;
+    param_1->a_0[21] = (uintptr_t)c_1032ae94;
+    *out_eax = ((XI_AT(-8) YmResource_dtor((struct o_1003b5c0_0 *)(*out_ecx), (*out_edx), out_edx)), 0u);
+    param_1->a_0[0] = (uintptr_t)c_1032aeb0;
+    *out_eax = (CMoTask_unlink_from_list((uint32_t)in_esi + 52u), 0u);
+    *out_eax = (XI_AT(-8) CMoTask_Destructor(in_esi, (*out_eax), out_edx));
     if (((uint32_t)param_2 & 1) != 0)
     {
         *out_eax = XI_CALL_AT(0, (uintptr_t)c_10028710, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)(*out_ecx), (uintptr_t)(*out_edx), 1u, (uintptr_t)in_esi);

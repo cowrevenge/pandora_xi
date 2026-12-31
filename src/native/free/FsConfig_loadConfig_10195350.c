@@ -59,14 +59,14 @@ void FsConfig_loadConfig(struct o_10195350_0 *param_1, uint32_t in_cf, uint32_t 
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t iVar1;
-    *out_eax = StAvatarInfo_SendBytePairKind0(-64, (uintptr_t)param_1, 8, 8, 0u, out_eax, 0u, (uintptr_t)param_1);
-    iVar1 = ((uint32_t)FsConfig__loadCharacterConfig(-4, 0x0u, 0u, (uintptr_t)param_1, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = ((uint32_t)StAvatarInfo_SendBytePairKind0(-64, 0, (*out_eax), 8, 0u, out_eax, 0u, 0));
+    iVar1 = ((uint32_t)FsConfig__loadCharacterConfig(-8, 0x0u, (uintptr_t)param_1, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     if (iVar1 < 0)
     {
-        *out_eax = (FsConfig_FsConfig_apply_chat_filter_values(-8, (uintptr_t)param_1, 1u, (*out_eax), in_ebx, (*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+        *out_eax = (FsConfig_FsConfig_apply_chat_filter_values(-12, (uintptr_t)param_1, 1u, (*out_eax), in_ebx, (*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     }
-    *out_eax = FsConfig_FsConfig_readConfigFile(-4, 0x0u, 0u, (*out_ecx), in_cf, in_df, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-    *out_eax = StAvatarInfo_SendBytePairKind0(-64, (*out_ecx), 8u, 8u, 0u, out_eax, 0u, (*out_ecx));
+    *out_eax = FsConfig_FsConfig_readConfigFile(-8, 0x0u, (uintptr_t)((struct x_FsConfig *)(*out_ecx)), (uintptr_t)((struct x_FsConfig *)(*out_ecx)), in_cf, in_df, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    *out_eax = ((uint32_t)StAvatarInfo_SendBytePairKind0(-64, 1u, (*out_eax), 8u, 0u, out_eax, 0u, 1u));
     param_1->f_9 = (uint8_t)1;
     *out_eax = 1;
     return;

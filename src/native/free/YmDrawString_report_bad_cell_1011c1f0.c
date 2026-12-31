@@ -3,7 +3,7 @@
 #include "YmDrawString_report_bad_cell_1011c1f0.h"
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 
-void YmDrawString_report_bad_cell(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YmDrawString_report_bad_cell(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t ecx;
@@ -38,14 +38,14 @@ void YmDrawString_report_bad_cell(uint32_t arg4, uint32_t arg1, uint32_t arg2, u
         goto L_1011c5a0;
     }
     t1 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t1)))->f_fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)(*((uintptr_t *)t1)), (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)4u, (uintptr_t)5u);
+    XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t1)))->f_fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)(*((uintptr_t *)t1)), (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)4u, (uintptr_t)5u);
     t2 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t2)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t2)), (uintptr_t)t2, (uintptr_t)0x1bu, (uintptr_t)1u);
+    XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t2)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t2)), (uintptr_t)t2, (uintptr_t)0x1bu, (uintptr_t)1u);
     t3 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
     *out_edx = g_1045666c;
     t4 = *((uintptr_t *)t3);
     t5 = g_1045666c;
-    XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)t4)->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t4, (uintptr_t)t3, (uintptr_t)0xabu, (uintptr_t)1u);
+    XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)t4)->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t4, (uintptr_t)t3, (uintptr_t)0xabu, (uintptr_t)1u);
     t6 = (uint32_t)(*out_ecx);
     t7 = (*out_edx);
     if (arg2 == 0u)
@@ -98,10 +98,10 @@ L_1011c5b6:;
     *out_eax = t20;
     *out_edx = g_1045666c;
     t21 = g_1045666c;
-    t22 = XI_CALL_AT(-4, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t20)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t20)), (uintptr_t)t20, (uintptr_t)0xabu, (uintptr_t)1u);
+    t22 = XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t20)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t20)), (uintptr_t)t20, (uintptr_t)0xabu, (uintptr_t)1u);
     t23 = (*out_edx);
     *out_edx = t23;
-    return;
+    return t22;
 L_1011c2bd:;
     if (arg4 == 0u)
     {
@@ -120,12 +120,12 @@ L_1011c2e6:;
     loc_4 = 1u;
 L_1011c515:;
     t16 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(-4, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t16)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t16)), (uintptr_t)t16, (uintptr_t)0x13u, (uintptr_t)loc_4);
+    XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t16)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t16)), (uintptr_t)t16, (uintptr_t)0x13u, (uintptr_t)loc_4);
     loc_4 = 6u;
     loc_8 = 0x14u;
 L_1011c5a4:;
     t19 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t19)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t19)), (uintptr_t)t19, (uintptr_t)loc_8, (uintptr_t)loc_4);
+    XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t19)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t19)), (uintptr_t)t19, (uintptr_t)loc_8, (uintptr_t)loc_4);
     goto L_1011c5b6;
 L_1011c2ed:;
     if (arg4 == 0u)
@@ -170,19 +170,19 @@ L_1011c328:;
         goto L_1011c5b6;
     }
     t8 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(-4, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t8)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t8)), (uintptr_t)t8, (uintptr_t)0x13u, (uintptr_t)1u);
+    XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t8)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t8)), (uintptr_t)t8, (uintptr_t)0x13u, (uintptr_t)1u);
     loc_4 = 5u;
     loc_8 = 0x14u;
     goto L_1011c5a4;
 L_1011c371:;
     t9 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t9)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t9)), (uintptr_t)t9, (uintptr_t)0x13u, (uintptr_t)9u);
+    XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t9)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t9)), (uintptr_t)t9, (uintptr_t)0x13u, (uintptr_t)9u);
     loc_4 = 5u;
     loc_8 = 0x14u;
     goto L_1011c5a4;
 L_1011c390:;
     t10 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t10)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t10)), (uintptr_t)t10, (uintptr_t)0x13u, (uintptr_t)2u);
+    XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t10)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t10)), (uintptr_t)t10, (uintptr_t)0x13u, (uintptr_t)2u);
     loc_4 = 5u;
     loc_8 = 0x14u;
     goto L_1011c5a4;
@@ -222,15 +222,15 @@ L_1011c3f8:;
     goto L_1011c5b6;
 L_1011c41d:;
     t11 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(-4, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t11)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t11)), (uintptr_t)t11, (uintptr_t)0x13u, (uintptr_t)5u);
+    XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t11)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t11)), (uintptr_t)t11, (uintptr_t)0x13u, (uintptr_t)5u);
     t12 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(-4, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t12)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t12)), (uintptr_t)t12, (uintptr_t)0x14u, (uintptr_t)2u);
+    XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t12)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t12)), (uintptr_t)t12, (uintptr_t)0x14u, (uintptr_t)2u);
     loc_4 = 3u;
     loc_8 = 0xabu;
     goto L_1011c5a4;
 L_1011c455:;
     t13 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t13)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t13)), (uintptr_t)t13, (uintptr_t)0x13u, (uintptr_t)6u);
+    XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t13)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t13)), (uintptr_t)t13, (uintptr_t)0x13u, (uintptr_t)6u);
     loc_4 = 5u;
     loc_8 = 0x14u;
     goto L_1011c5a4;
@@ -260,13 +260,13 @@ L_1011c474:;
         goto L_1011c5b6;
     }
     t14 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t14)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t14)), (uintptr_t)t14, (uintptr_t)0x13u, (uintptr_t)5u);
+    XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t14)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t14)), (uintptr_t)t14, (uintptr_t)0x13u, (uintptr_t)5u);
     loc_4 = 1u;
     loc_8 = 0x14u;
     goto L_1011c5a4;
 L_1011c4bd:;
     t15 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t15)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t15)), (uintptr_t)t15, (uintptr_t)0x13u, (uintptr_t)5u);
+    XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t15)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t15)), (uintptr_t)t15, (uintptr_t)0x13u, (uintptr_t)5u);
     loc_4 = 2u;
     loc_8 = 0x14u;
     goto L_1011c5a4;
@@ -292,9 +292,9 @@ L_1011c513:;
     goto L_1011c515;
 L_1011c52f:;
     t17 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(-4, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t17)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t17)), (uintptr_t)t17, (uintptr_t)0x13u, (uintptr_t)2u);
+    XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t17)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t17)), (uintptr_t)t17, (uintptr_t)0x13u, (uintptr_t)2u);
     t18 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(-4, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t18)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t18)), (uintptr_t)t18, (uintptr_t)0x14u, (uintptr_t)5u);
+    XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t18)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t18)), (uintptr_t)t18, (uintptr_t)0x14u, (uintptr_t)5u);
     loc_4 = 2u;
     loc_8 = 0xabu;
     goto L_1011c5a4;
@@ -325,4 +325,4 @@ L_1011c5a0:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmDrawString_report_bad_cell(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) YmDrawString_report_bad_cell((a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define YmDrawString_report_bad_cell(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) YmDrawString_report_bad_cell((a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

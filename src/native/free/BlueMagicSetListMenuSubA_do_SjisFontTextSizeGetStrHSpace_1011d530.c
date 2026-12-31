@@ -51,7 +51,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-    t3 = SjisFontTextSizeGetStrHSpace(t2, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), t1, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), ebp, ebx, edi, (*out_edx), esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(12)), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = SjisFontTextSizeGetStrHSpace(t2, t1, t1, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), ebp, ebx, edi, (*out_edx), esi, (pnx_sp0_src - 0x1cu), (uint32_t)(pnx_sp0_src + (uint32_t)(12)), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if ((int16_t)arg2 < (int16_t)arg_0xc)
@@ -71,7 +71,7 @@ L_1011d567: ;
     arg_0xc = (uint32_t)(edi);
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t6 = fn_1011d350(XI_CAST(unsigned char *, ecx), edi, 0u, edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx));
+    t6 = fn_1011d350(XI_CAST(unsigned char *, ecx), edi, 0u, edi, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_ecx));
     t7 = (*out_ecx);
     if (t6 == 0u)
     {
@@ -91,7 +91,7 @@ L_1011d587: ;
         xi_st32(pnx_sp0 + (-28), (uint32_t)(ebx));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(edi));
         pnx_esp = pnx_sp0_src - 0x8u;
-        t8 = NetCellFont_MeasureTextWidth(XI_CAST(unsigned char *, ecx), edi, ebx, arg2, edi, ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t8 = NetCellFont_MeasureTextWidth(XI_CAST(unsigned char *, ecx), arg2, arg2, arg2, edi, ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_ecx);
         if (t8 >= ebx)
         {
@@ -134,7 +134,7 @@ L_1011d5d5: ;
         xi_st32(pnx_sp0 + (-4), (uint32_t)(t12));
         t13 = arg_0xc;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t14 = NetCellFont_MeasureTextWidth(XI_CAST(unsigned char *, arg2), t11, t10, arg2, t11, t10, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t14 = NetCellFont_MeasureTextWidth(XI_CAST(unsigned char *, arg2), arg2, t12, arg2, t11, t10, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t15 = (*out_ecx);
         if (t14 < t10)
         {

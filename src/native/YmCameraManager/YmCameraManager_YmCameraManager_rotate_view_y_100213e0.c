@@ -8,7 +8,7 @@
 #include "matrix44_rotate_y_10027bd0.h"
 #include "matrix44_set_identity_100279b0.h"
 
-void YmCameraManager_YmCameraManager_rotate_view_y(uint32_t pnx_entry, struct YmCameraManager *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmCameraManager_YmCameraManager_rotate_view_y(uint32_t pnx_entry, struct YmCameraManager *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x5cu;
@@ -106,5 +106,5 @@ E_10021465:
     *out_esi = xi_ld32(pnx_sp0 + (-80));
     *out_edi = xi_ld32(pnx_sp0 + (-84));
     *out_edx = edx;
-    return;
+    return eax;
 }

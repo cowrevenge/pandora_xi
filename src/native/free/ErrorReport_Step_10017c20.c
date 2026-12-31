@@ -14,18 +14,18 @@
 extern uintptr_t Gfx_CopySurfaceRectToTexture(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define Gfx_CopySurfaceRectToTexture(sp, ...) (Gfx_CopySurfaceRectToTexture)(__VA_ARGS__)
 #endif
-void ErrorReport_Step(struct o_10017c20_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void ErrorReport_Step(struct o_10017c20_0 *param_1, uint32_t param_2, uint32_t param_3, struct o_10017c20_3 *param_4, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_esi = (uintptr_t)((struct o_10017c20_13 *)(*out_ecx));
+    *out_esi = (uintptr_t)((void *)(*out_ecx));
     char cVar1;
     if (param_1->f_4 == 1)
     {
-        cVar1 = ((uint32_t)Gfx_CopySurfaceRectToTexture(-20, 0x0u, 0u, (uintptr_t)((struct o_10017c20_13 *)(*out_ecx)), param_2, param_3, param_1->f_c, param_4, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        cVar1 = ((uint32_t)Gfx_CopySurfaceRectToTexture(-24, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)param_4, param_2, param_3, param_1->f_30, in_eax, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         param_1->f_4 = (uint32_t)((cVar1 != '\x01') + 2);
     }
     return;
@@ -34,4 +34,4 @@ void ErrorReport_Step(struct o_10017c20_0 *param_1, uint32_t param_2, uint32_t p
 #undef Gfx_CopySurfaceRectToTexture
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ErrorReport_Step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a12) ErrorReport_Step((struct o_10017c20_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define ErrorReport_Step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a12) ErrorReport_Step((struct o_10017c20_0 *)(uintptr_t)(a0), (a1), (a2), (struct o_10017c20_3 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

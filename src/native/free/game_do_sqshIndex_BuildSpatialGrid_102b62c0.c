@@ -14,7 +14,7 @@
 extern uintptr_t sqshIndex_BuildSpatialGrid(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
 #define sqshIndex_BuildSpatialGrid(sp, ...) (sqshIndex_BuildSpatialGrid)(__VA_ARGS__)
 #endif
-uintptr_t game_do_sqshIndex_BuildSpatialGrid(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_102b62c0_6 *machine_ebp, uint32_t machine_ebx, void *machine_edi, struct o_102b62c0_9 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t game_do_sqshIndex_BuildSpatialGrid(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_102b62c0_6 *machine_ebp, uint32_t machine_ebx, void *machine_edi, struct o_100a8fb0_v420 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -28,7 +28,7 @@ uintptr_t game_do_sqshIndex_BuildSpatialGrid(uint32_t pnx_entry, uint32_t in_ebp
     uint32_t l_8;
     uint32_t l_4;
 #endif
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ebp;
@@ -59,7 +59,7 @@ uintptr_t game_do_sqshIndex_BuildSpatialGrid(uint32_t pnx_entry, uint32_t in_ebp
     uintptr_t t27;
     uint32_t t28;
     struct o_102b62c0_11 *t3;
-    struct o_102b62c0_9 *t4;
+    struct o_100a8fb0_v420 *t4;
     uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
@@ -258,7 +258,7 @@ E_102b62c0:;
     *out_ecx = (uintptr_t)t2;
     *out_edx = in_edx;
     t3 = ((struct o_102b62c0_11 *)arg_0x4);
-    t4 = ((struct o_102b62c0_9 *)sqshIndex_BuildSpatialGrid(-28, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)t2, t1, edx, (uint32_t)esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx));
+    t4 = ((struct o_100a8fb0_v420 *)sqshIndex_BuildSpatialGrid(-28, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)t2, t1, edx, (uint32_t)esi, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx));
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     if (t3->f_34 != 0)
@@ -269,7 +269,7 @@ E_102b62c0:;
         ebp = (uintptr_t)t3;
         esi = (uintptr_t)t4;
     E_102b62e7:;
-        eax = ((struct o_101db9e0_v12 *)eax)->f_54;
+        eax = ((struct o_1012e1a0_v135 *)eax)->f_54;
     }
     else
     {
@@ -281,7 +281,7 @@ E_102b62c0:;
         eax = 0u;
     }
 E_102b62ea:;
-    ((struct o_10259280_v17 *)esi)->f_c = eax;
+    ((struct o_1018c8c0_1 *)esi)->f_c = eax;
     if (((struct o_102b62c0_v97 *)ebp)->f_4c == 0u)
     {
         goto L_102b635f;
@@ -393,4 +393,4 @@ E_102b63a0:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_do_sqshIndex_BuildSpatialGrid(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) ((uint32_t)(uintptr_t)(XI_SP(a10) game_do_sqshIndex_BuildSpatialGrid(((a0) == 0x102b62e3u ? 1u : (a0) == 0x102b62e7u ? 2u : (a0) == 0x102b62eau ? 3u : (a0) == 0x102b62f4u ? 4u : (a0) == 0x102b6303u ? 5u : (a0) == 0x102b630bu ? 6u : (a0) == 0x102b6358u ? 7u : (a0) == 0x102b635fu ? 8u : (a0) == 0x102b6364u ? 9u : (a0) == 0x102b6369u ? 10u : (a0) == 0x102b63a0u ? 11u : 0u), (a1), (a2), (a3), (a4), (a5), (struct o_102b62c0_6 *)(uintptr_t)(a6), (a7), (void *)(uintptr_t)(a8), (struct o_102b62c0_9 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18))))
+#define game_do_sqshIndex_BuildSpatialGrid(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) ((uint32_t)(uintptr_t)(XI_SP(a10) game_do_sqshIndex_BuildSpatialGrid(((a0) == 0x102b62e3u ? 1u : (a0) == 0x102b62e7u ? 2u : (a0) == 0x102b62eau ? 3u : (a0) == 0x102b62f4u ? 4u : (a0) == 0x102b6303u ? 5u : (a0) == 0x102b630bu ? 6u : (a0) == 0x102b6358u ? 7u : (a0) == 0x102b635fu ? 8u : (a0) == 0x102b6364u ? 9u : (a0) == 0x102b6369u ? 10u : (a0) == 0x102b63a0u ? 11u : 0u), (a1), (a2), (a3), (a4), (a5), (struct o_102b62c0_6 *)(uintptr_t)(a6), (a7), (void *)(uintptr_t)(a8), (struct o_100a8fb0_v420 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18))))

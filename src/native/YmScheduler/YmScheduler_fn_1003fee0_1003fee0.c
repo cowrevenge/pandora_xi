@@ -14,7 +14,7 @@
 #include "YmScheduler_fn_1003fda0_1003fda0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void YmScheduler_fn_1003fee0(uint32_t pnx_entry, struct YmScheduler *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmScheduler_fn_1003fee0(uint32_t pnx_entry, struct YmScheduler *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -470,7 +470,7 @@ E_10040067:
                 *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
 
-                t41 = (TexRef_ResolveByName(XI_CAST(unsigned char *, edi), (uint32_t)(uintptr_t)(self), 0u, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+                t41 = TexRef_ResolveByName(XI_CAST(unsigned char *, edi), (uint32_t)(uintptr_t)(self), 0u, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
                 eax = t41;
 E_1004006f:
                 if ((int32_t)(esi + 1u) < (int32_t)(uintptr_t)(self->field_0x34))
@@ -593,7 +593,7 @@ E_10040146:
             *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
 
-            t49 = (DynVB_Constructor(XI_CAST(unsigned char *, eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t49 = DynVB_Constructor(XI_CAST(unsigned char *, eax), (uint32_t *)(uintptr_t)(out_edx));
             t50 = (*out_edx);
             eax = t49;
             edx = t50;
@@ -689,7 +689,7 @@ E_100401b5:
     *out_edi = edi;
     *out_ebp = ebp;
     *out_edx = edx;
-    return;
+    return eax;
 L_10040004: ;
 E_10040004:
 L_10040006: ;

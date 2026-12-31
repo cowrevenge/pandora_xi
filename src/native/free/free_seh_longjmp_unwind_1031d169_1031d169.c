@@ -27,7 +27,7 @@ uintptr_t free_seh_longjmp_unwind_1031d169(struct o_1031d169_0 *arg1, uint32_t i
     *out_ebp = arg1->f_0;
     *out_eax = t2;
     *out_edx = in_edx;
-    t3 = free_local_unwind2_103165ea(-12, t2, t1, 0u, 0u, (*out_edx), 0u, 0u, &pnx_callee_ecx, out_edx);
+    t3 = free_local_unwind2_103165ea(-16, t2, t1, 0u, 0u, (*out_edx), 0u, 0u, &pnx_callee_ecx, out_edx);
     t4 = (*out_edx);
     *out_ebp = in_ebp;
     *out_edx = t4;

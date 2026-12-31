@@ -64,7 +64,7 @@ L_1031ca87: ;
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = free_old_sbh_alloc_block_from_page_1031cc56(0u, ecx, eax, ecx, ecx, edi, esi, (pnx_esp - 0x18u), eax, ecx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = free_old_sbh_alloc_block_from_page_1031cc56(0u, arg1, eax, ecx, ecx, edi, esi, (pnx_sp0_src - 0x28u), eax, ecx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t4 = (*out_edx);
     if (t3 != 0u)
     {
@@ -103,7 +103,7 @@ L_1031cad7: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t7 = free_old_sbh_alloc_block_from_page_1031cc56(0u, ecx, loc_8, eax, ecx, edi, esi, (pnx_esp - 0x18u), loc_8, eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t7 = free_old_sbh_alloc_block_from_page_1031cc56(0u, arg1, eax, eax, ecx, edi, esi, (pnx_esp - 0x18u), loc_8, eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (t7 != 0u)

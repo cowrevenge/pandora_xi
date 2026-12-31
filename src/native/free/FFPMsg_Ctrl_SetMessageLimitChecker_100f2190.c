@@ -51,7 +51,7 @@ L_100f21b5:;
         goto L_100f2237;
     }
     *out_eax = eax;
-    t4 = (XI_AT(-16) Allocator_Generic(XI_ROOM(0x1060u), out_eax, out_ecx, out_edx));
+    t4 = (XI_AT(-24) Allocator_Generic(XI_ROOM(0x1060u), out_eax, out_ecx, out_edx));
     t5 = (uint32_t)(*out_edx);
     if (t4 == 0)
     {

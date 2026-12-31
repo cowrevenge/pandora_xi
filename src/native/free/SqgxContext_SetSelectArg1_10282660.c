@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqgxContext_SetSelectArg1_10282660.h"
 
-void SqgxContext_SetSelectArg1(uint32_t pnx_entry, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SqgxContext_SetSelectArg1(uint32_t pnx_entry, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -48,5 +48,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
 E_102826df:
     *out_edx = edx;
-    return;
+    return eax;
 }

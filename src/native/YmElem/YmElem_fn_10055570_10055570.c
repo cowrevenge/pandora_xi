@@ -14,7 +14,7 @@ void YmElem_fn_10055570(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = CMoTask_Constructor(XI_CAST(unsigned char *, param_1), (*out_eax), (*out_edx), (pnx_esp - 0x4u), out_eax, out_edx);
+    *out_eax = CMoTask_Constructor(XI_CAST(unsigned char *, param_1), (*out_eax), (*out_edx), (pnx_sp0_src - 0x8u), out_eax, out_edx);
       *out_eax = (LinkNode_Init(XI_CAST(uint32_t *, (in_esi + 52u)), out_eax, &pnx_callee_ecx), (*out_eax));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032aeb0u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)(0x100555a0u));

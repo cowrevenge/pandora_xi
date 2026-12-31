@@ -7,7 +7,7 @@
 #include "YkMyroom_ClearFurniture_101d3cc0.h"
 #include "menu_phase_mode_set_101236e0.h"
 
-void MogLayout1Menu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t MogLayout1Menu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -75,7 +75,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t6;
 L_101f47a8: ;
     *out_edx = edx;
-    return;
+    return eax;
 L_101f47ad: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
@@ -85,7 +85,7 @@ L_101f47ad: ;
     t9 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037ec94u, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     *out_edx = t10;
-    return;
+    return t9;
 L_101f47cc: ;
     if ((XI_GLOBAL(uint32_t, 0x106631e4u)) == 0u)
     {
@@ -98,5 +98,5 @@ L_101f47cc: ;
     t11 = MyRoom_StartWithCallbackOnce(0u, XI_CAST(unsigned char *, ecx), 0x101f4a00u, in_esi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_esi);
     t12 = (*out_edx);
     *out_edx = t12;
-    return;
+    return t11;
 }

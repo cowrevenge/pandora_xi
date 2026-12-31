@@ -4,12 +4,12 @@
 
 void XiActor_GetTail(uintptr_t *out_eax)
 {
-    struct o_10085220_v0 *iVar1;
+    struct o_10081ac0_v1 *iVar1;
     uintptr_t iVar2;
     iVar2 = (uintptr_t)g_1047d578;
     do
     {
-        iVar1 = ((struct o_10085220_v0 *)iVar2);
+        iVar1 = ((struct o_10081ac0_v1 *)iVar2);
         if (iVar1 == 0)
         {
             *out_eax = 0;

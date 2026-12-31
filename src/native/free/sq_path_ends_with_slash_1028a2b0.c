@@ -45,7 +45,7 @@ unsigned af;
 L_1028a2cc: ;
     *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pathSuffix(ecx, arg1, af, cf, in_df, 0u, 0u, edi, edx, esi, of, pf, sf, zf, 0u, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = pathSuffix(ecx, arg1, af, cf, in_df, 0u, 0u, edi, edx, esi, of, pf, sf, zf, 0u, edi, esi, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)

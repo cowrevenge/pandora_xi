@@ -22,7 +22,7 @@ void TargetMenuEntry_dtor(struct o_10155100_0 *self, uintptr_t in_edx, uintptr_t
     uintptr_t t4;
     self->f_0 = (uintptr_t)c_1033515c;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)((XI_AT(-4) Entry_ReleaseField4Zero((struct o_10019030_0 *)self, 0u, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u));
+    t1 = (uint32_t)((uint32_t)((XI_AT(-8) Entry_ReleaseField4Zero((struct o_10019030_0 *)self, 0u, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u));
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = (uint32_t)((uint32_t)(forward_to_DmsgTextSubD_reset_member_indirect_stub((uintptr_t)(&self->f_14), 0u, &pnx_callee_ecx, out_edx), 0u));

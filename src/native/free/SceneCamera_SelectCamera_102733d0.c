@@ -33,8 +33,8 @@ void SceneCamera_SelectCamera(uintptr_t arg1, uintptr_t *out_eax, uintptr_t *out
     uint32_t esi;
     uintptr_t t1;
     uintptr_t t10;
-    struct o_10273180_v31 *t11;
-    uint32_t t12;
+    struct o_10273180_v32 *t11;
+    uintptr_t t12;
     uintptr_t t13;
     uint32_t t14;
     uint32_t t15;
@@ -59,15 +59,15 @@ void SceneCamera_SelectCamera(uintptr_t arg1, uintptr_t *out_eax, uintptr_t *out
         goto L_1027343b;
     }
     ecx = t1;
-    t4 = ((uint32_t *)&g_1099b13c.p_78)[(int32_t)((uint32_t)arg1)];
+    t4 = g_1099b1b4[(int32_t)((uint32_t)arg1)];
     *out_eax = t4;
     t5 = (SqsnScene_SetCursorIfInRange((struct o_1028f4c0_0 *)(&g_1099b13c), t4), 0u);
     eax = t5;
     esi = 0u;
 L_10273417:;
-    t6 = ((uint32_t *)&g_1099b13c.p_78)[(int32_t)((uint32_t)g_1099b0f4)];
+    t6 = g_1099b1b4[(int32_t)((uint32_t)g_1099b0f4)];
     *out_eax = eax;
-    t7 = (SqsnScene_SetEntryField8((struct o_1028ec50_0 *)(&g_1099b13c), esi, t6), 0u);
+    t7 = (SqsnScene_SetEntryField8((struct o_1028ec10_0 *)(&g_1099b13c), esi, t6), 0u);
     if (((int32_t)(esi + 1u)) < 4)
     {
         eax = t7;
@@ -81,15 +81,15 @@ L_1027343b:;
     t9 = ((uint32_t)t8 & 0xffff00ffu) | (((uint8_t)(((uint32_t)t8 >> 8u) | 1u)) << 8u);
     g_1099b0d8.f_0 = t9;
     t10 = (uintptr_t)(&g_1099b33c.a_0[(int32_t)((uint32_t)ecx)]);
-    t11 = &((struct o_1099b1d0 *)&g_1099b13c.p_94)->a_0[(int32_t)((uint32_t)ecx)];
+    t11 = &g_1099b1d0.a_0[(int32_t)((uint32_t)ecx)];
     *out_ecx = (uint32_t)ecx * 0xdu;
     *out_edx = (uintptr_t)t11;
     (SceneCamera_SetCameraEntry(-20, 6u, (uintptr_t)t11, t10, &pnx_callee_af, &pnx_callee_cf, out_eax, out_ecx, out_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
-    t12 = (uint32_t)(*out_ecx);
+    t12 = (*out_ecx);
     t13 = (*out_edx);
-    *out_eax = *((uint32_t *)&g_1099b13c.p_90);
+    *out_eax = g_1099b1cc;
     *out_edx = t13;
-    t14 = *((uint32_t *)&g_1099b13c.p_90);
+    t14 = g_1099b1cc;
     t15 = (SqsnScene_SetCursorIfInRange((struct o_1028f4c0_0 *)(&g_1099b13c), t14), 0u);
     t16 = (*out_edx);
     eax = t15;
@@ -98,7 +98,7 @@ L_1027343b:;
 L_1027348b:;
     *out_eax = eax;
     *out_edx = edx;
-    t17 = (SqsnScene_SetEntryField8((struct o_1028ec50_0 *)(&g_1099b13c), esi, *((uint32_t *)&g_1099b13c.p_90)), 0u);
+    t17 = (SqsnScene_SetEntryField8((struct o_1028ec10_0 *)(&g_1099b13c), esi, g_1099b1cc), 0u);
     t18 = (*out_edx);
     if (((int32_t)(esi + 1u)) < 4)
     {

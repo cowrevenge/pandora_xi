@@ -5,7 +5,7 @@
 #include "menu_cnqframe_fn_101ee5f0_101ee5f0.h"
 #include "menu_cnqframe_fn_101ee650_101ee650.h"
 
-void menu_cnqframe_fn_101ee7b0(uint32_t pnx_entry, struct menu_cnqframe *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_cnqframe_fn_101ee7b0(uint32_t pnx_entry, struct menu_cnqframe *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
@@ -224,7 +224,7 @@ E_101ee896:
         t22 = arg_0x4;
         *out_eax = t20;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-        t23 = (menu_cnqframe_fn_101ee650(XI_PTRP(struct menu_cnqframe *, self), t22, ebx, t21, t20, ebp, 0u, ebx, 0u, edx, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t23 = menu_cnqframe_fn_101ee650(XI_CAST(struct menu_cnqframe *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), t20, ebp, 0u, t22, ebx, t21, ebx, 0u, edx, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
         eax = t23;
     }
 E_101ee8b0:
@@ -262,7 +262,7 @@ E_101ee8e9:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t30 = (menu_cnqframe_fn_101ee650(XI_PTRP(struct menu_cnqframe *, self), loc_34, loc_30, loc_2c, loc_28, loc_24, loc_20, ebx, 0u, edx, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t30 = menu_cnqframe_fn_101ee650(XI_CAST(struct menu_cnqframe *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), loc_28, loc_24, loc_20, loc_34, loc_30, loc_2c, ebx, 0u, edx, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t31 = (*out_ecx);
     t32 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, ebp) + (5)) == 0u)
@@ -345,7 +345,7 @@ E_101ee994:
     case 0x101eeadau: goto L_101eeada;
     default: XI_TRAP(0x101ee994u, "switch");
     }
-    return;
+    return 0;
 L_101ee981: ;
 E_101ee981:
     t37 = (uint8_t)(loc_8 >> 8u);
@@ -387,7 +387,7 @@ E_101eeba2:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return eax;
 L_101ee9d2: ;
 E_101ee9d2:
     t55 = (uint32_t)((int32_t)((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (34)) - (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (32)) - (uint32_t)((int32_t)((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (34)) - (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (32))) >> 0x1fu)) >> 1u);

@@ -3,7 +3,7 @@
 #include "CXiAtelActor_CopyAndWrapAngles_10086e90.h"
 #include "fn_10026e90_10026e90.h"
 
-void CXiAtelActor_CopyAndWrapAngles(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CXiAtelActor_CopyAndWrapAngles(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -99,5 +99,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         d16 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (76)) + (double)(XI_GLOBAL(float, 0x10329d2cu)));
         xi_stf32(self + (76), (float)((float)d16));
     }
-    return;
+    return eax;
 }

@@ -69,7 +69,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     if (eax == 0u) goto L_101d53d9;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t9 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, ecx), 0x13aeu, 0x6e69616du, edi, eax, 0u, edi, edx, 0u, (pnx_esp - 0x14u), 0x13aeu, out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, ecx), eax, 0x6e69616du, edi, eax, 0u, edi, edx, 0u, (pnx_esp - 0x14u), 0x13aeu, out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if ((uint8_t)t9 != 0u) goto L_101d5402;

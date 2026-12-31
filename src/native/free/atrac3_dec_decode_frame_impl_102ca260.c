@@ -107,7 +107,7 @@ E_102ca2a8:
     xi_st32(pnx_sp0 + (-8236), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8192))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8200));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2008u);
-    t4 = atrac3_dec_frame(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8192)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8200)), ecx, in_ebx, in_edi, edx, esi, ebp, in_ebx, in_edi, esi, (pnx_esp - 0x28u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8192)), ecx, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = atrac3_dec_frame(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8200)), (uint32_t)((*out_eax)), ebp, in_ebx, in_edi, edx, esi, ebp, in_ebx, in_edi, esi, (pnx_sp0_src - 0x1cu), (uint32_t)(pnx_sp0_src + (uint32_t)(-8192)), ecx, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     eax = t4;
 E_102ca2ca:
     if ((int32_t)eax >= 0) goto L_102ca2e0;

@@ -1,42 +1,62 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10221ef0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10221ef0 */
+#define XI_TYPED
 #include "menu_abisortw_fn_10221ef0_10221ef0.h"
 #include "NetCellFont_PlaceCursorObject_10118530.h"
 
-uint32_t menu_abisortw_fn_10221ef0(uint32_t pnx_entry, struct menu_abisortw *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uintptr_t menu_abisortw_fn_10221ef0(uint32_t pnx_entry, struct o_10221ef0_1 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_eax, struct o_10221ef0_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax = in_eax;
-    uint32_t ecx;
-    uint32_t t1;
-    ;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax = in_eax;
+    uintptr_t ecx;
+    struct o_10221ef0_v14 *t1;
     switch (pnx_entry)
     {
-    case 0x10221efau: in_eax = machine_eax; ecx = (*out_ecx); in_edx = (*out_edx); self = XI_CAST(struct menu_abisortw *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10221efa;
-    case 0x10221f0du: eax = machine_eax; ecx = (*out_ecx); self = XI_CAST(struct menu_abisortw *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10221f0d;
-    default: break;
+        case 1:
+            in_eax = machine_eax;
+            ecx = (*out_ecx);
+            in_edx = (*out_edx);
+            self = machine_esi;
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_10221efa;
+        case 2:
+            eax = machine_eax;
+            ecx = (*out_ecx);
+            self = machine_esi;
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_10221f0d;
+        default:
+            break;
     }
-E_10221ef0:
-    if ((self->field_0x8) == 0u)
+E_10221ef0:;
+    if (self->f_8 == 0)
     {
         eax = in_eax;
     }
     else
     {
-        ecx = (self->field_0x8);
-E_10221efa:
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        (NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, ecx), 0u, 0u, in_edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
-        t1 = (self->field_0x8);
-        xi_st8(XI_PTR(unsigned char *, t1) + (133), (uint8_t)(0u));
-        eax = t1;
+        ecx = (uintptr_t)self->f_8;
+    E_10221efa:;
+        (XI_AT(-16) NetCellFont_PlaceCursorObject((struct o_10118530_0 *)ecx, 0u, 0u, in_edx, &pnx_callee_eax, out_ecx, out_edx));
+        t1 = self->f_8;
+        t1->f_85 = (uint8_t)0u;
+        eax = (uintptr_t)t1;
     }
-E_10221f0d:
-    pnx_esp = pnx_sp0_src - 0x0u;
+E_10221f0d:;
     *out_esi = in_esi;
-    *out_edx = ((uint32_t)(uintptr_t)self->field_0x0);
-    return (uint32_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x0)) + (84))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x0))));
+    *out_edx = self->f_0;
+    return XI_CALL_AT(0, (uintptr_t)((struct o_n16239 *)self->f_0)->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)self, (uintptr_t)self->f_0);
     return 0u;
 }
+
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_abisortw_fn_10221ef0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) menu_abisortw_fn_10221ef0(((a0) == 0x10221efau ? 1u : (a0) == 0x10221f0du ? 2u : 0u), (struct o_10221ef0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_10221ef0_1 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

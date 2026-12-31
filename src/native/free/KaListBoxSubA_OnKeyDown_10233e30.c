@@ -7,7 +7,7 @@
 #include "KaListBox_DisableDraw_10221c30.h"
 #include "KaListBox_OnKeyDown_10222150.h"
 
-void KaListBoxSubA_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KaListBoxSubA_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -29,10 +29,10 @@ uint32_t eax = (*out_eax);
     *out_eax = arg2;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((KaListBox_OnKeyDown((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, edx, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t1 = (uint32_t)(uintptr_t)((KaListBox_OnKeyDown((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, edx, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t2 = (*out_edx);
     *out_edx = t2;
-    return;
+    return t1;
 L_10233e53: ;
     *out_eax = (uint32_t)(int16_t)arg1 - 6u;
     *out_edx = in_edx;
@@ -40,7 +40,7 @@ L_10233e53: ;
     t3 = (uint32_t)(uintptr_t)((KaListBoxSubA_do_ClearHelpMes_wrapper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, edx, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t4 = (*out_edx);
     *out_edx = t4;
-    return;
+    return t3;
 L_10233e5e: ;
     if (xi_ld8(self + (136)) != 0u)
     {
@@ -65,5 +65,5 @@ L_10233e5e: ;
         edx = t10;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

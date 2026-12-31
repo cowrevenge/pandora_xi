@@ -49,14 +49,14 @@ uint32_t RecvMessage(struct o_100fbd40_0 *arg3, uintptr_t in_df, uintptr_t in_eb
 #define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(uint32_t *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(uintptr_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_n8603 *)(uintptr_t)(xi_my + (-84)))
+#define l_54 (*(struct o_100ecb30_v175 *)(uintptr_t)(xi_my + (-84)))
 #else
     uintptr_t l_68;
     uintptr_t l_64;
     uintptr_t l_60;
     uint32_t l_5c;
     uintptr_t l_58;
-    struct o_n8603 l_54;
+    struct o_100ecb30_v175 l_54;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -151,7 +151,7 @@ uint32_t RecvMessage(struct o_100fbd40_0 *arg3, uintptr_t in_df, uintptr_t in_eb
     *out_eax = (uint32_t)eax;
     *out_ecx = t2;
     *out_edx = in_edx;
-    t3 = (gcCheckBlack_wrapper(100, t2, out_eax, out_ecx, out_edx), (*out_eax));
+    t3 = (gcCheckBlack_wrapper(-100, t2, out_eax, out_ecx, out_edx), (*out_eax));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 == 1u)
@@ -168,7 +168,7 @@ L_100fbd7b:;
     l_64 = (uintptr_t)(&arg3->p_d);
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
-    t6 = fn_100fc8a0(-112, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_1036239c), in_df, edx, 0u, out_ecx);
+    t6 = fn_100fc8a0(-104, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_1036239c), in_df, edx, 0u, out_ecx);
     t7 = ((void *)(*out_ecx));
     t8 = (*out_edx);
     if (t6 == 0)
@@ -186,7 +186,7 @@ L_100fbd7b:;
         *out_eax = eax;
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        t9 = ((XI_AT(-92) fn_103128b2(eax, out_ecx)), 0u);
+        t9 = ((XI_AT(-100) fn_103128b2(eax, out_ecx)), 0u);
         t10 = ((void *)(*out_ecx));
         t11 = (*out_edx);
         l_54.f_0 = t9;
@@ -199,7 +199,7 @@ L_100fbd7b:;
     l_64 = (uintptr_t)(&arg3->p_d);
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
-    t12 = fn_100fc8a0(-112, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_10362390), in_df, edx, 0u, out_ecx);
+    t12 = fn_100fc8a0(-104, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_10362390), in_df, edx, 0u, out_ecx);
     t13 = ((void *)(*out_ecx));
     t14 = (*out_edx);
     if (t12 == 0)
@@ -217,7 +217,7 @@ L_100fbd7b:;
         *out_eax = eax;
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        t15 = ((XI_AT(-92) fn_103128b2(eax, out_ecx)), 0u);
+        t15 = ((XI_AT(-100) fn_103128b2(eax, out_ecx)), 0u);
         t16 = ((void *)(*out_ecx));
         t17 = (*out_edx);
         l_54.f_0 = t15;
@@ -230,7 +230,7 @@ L_100fbd7b:;
     l_64 = (uintptr_t)(&arg3->p_d);
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
-    t18 = fn_100fc8a0(-112, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_10362388), in_df, edx, 0u, out_ecx);
+    t18 = fn_100fc8a0(-104, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_10362388), in_df, edx, 0u, out_ecx);
     t19 = ((void *)(*out_ecx));
     t20 = (*out_edx);
     if (t18 == 0)
@@ -248,7 +248,7 @@ L_100fbd7b:;
         *out_eax = eax;
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        t21 = ((XI_AT(-92) fn_103128b2(eax, out_ecx)), 0u);
+        t21 = ((XI_AT(-100) fn_103128b2(eax, out_ecx)), 0u);
         t22 = ((void *)(*out_ecx));
         t23 = (*out_edx);
         (&l_54.a_c[0])[0] = t21;
@@ -260,7 +260,7 @@ L_100fbd7b:;
     l_64 = (uintptr_t)(&arg3->p_d);
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
-    t24 = fn_100fc8a0(-112, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_10362380), in_df, edx, 0u, out_ecx);
+    t24 = fn_100fc8a0(-104, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_10362380), in_df, edx, 0u, out_ecx);
     t25 = ((void *)(*out_ecx));
     t26 = (*out_edx);
     if (t24 == 0)
@@ -278,7 +278,7 @@ L_100fbd7b:;
         *out_eax = eax;
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        t27 = ((XI_AT(-92) fn_103128b2(eax, out_ecx)), 0u);
+        t27 = ((XI_AT(-100) fn_103128b2(eax, out_ecx)), 0u);
         t28 = ((void *)(*out_ecx));
         t29 = (*out_edx);
         *(&l_54.a_c[1]) = t27;
@@ -290,7 +290,7 @@ L_100fbd7b:;
     l_64 = (uintptr_t)(&arg3->p_d);
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
-    t30 = fn_100fc8a0(-112, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_10362378), in_df, edx, 0u, out_ecx);
+    t30 = fn_100fc8a0(-104, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_10362378), in_df, edx, 0u, out_ecx);
     t31 = ((void *)(*out_ecx));
     t32 = (*out_edx);
     if (t30 == 0)
@@ -308,7 +308,7 @@ L_100fbd7b:;
         *out_eax = eax;
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        t33 = ((XI_AT(-92) fn_103128b2(eax, out_ecx)), 0u);
+        t33 = ((XI_AT(-100) fn_103128b2(eax, out_ecx)), 0u);
         t34 = ((void *)(*out_ecx));
         t35 = (*out_edx);
         *(&l_54.a_c[2]) = t33;
@@ -320,7 +320,7 @@ L_100fbd7b:;
     l_64 = (uintptr_t)(&arg3->p_d);
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
-    t36 = fn_100fc8a0(-112, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_10362370), in_df, edx, 0u, out_ecx);
+    t36 = fn_100fc8a0(-104, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_10362370), in_df, edx, 0u, out_ecx);
     t37 = ((void *)(*out_ecx));
     t38 = (*out_edx);
     if (t36 == 0)
@@ -338,7 +338,7 @@ L_100fbd7b:;
         *out_eax = eax;
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        t39 = ((XI_AT(-92) fn_103128b2(eax, out_ecx)), 0u);
+        t39 = ((XI_AT(-100) fn_103128b2(eax, out_ecx)), 0u);
         t40 = ((void *)(*out_ecx));
         t41 = (*out_edx);
         *(&l_54.a_c[3]) = t39;
@@ -350,7 +350,7 @@ L_100fbd7b:;
     l_64 = (uintptr_t)(&arg3->p_d);
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
-    t42 = fn_100fc8a0(-112, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_10362368), in_df, edx, 0u, out_ecx);
+    t42 = fn_100fc8a0(-104, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_10362368), in_df, edx, 0u, out_ecx);
     t43 = ((void *)(*out_ecx));
     t44 = (*out_edx);
     if (t42 == 0)
@@ -368,7 +368,7 @@ L_100fbd7b:;
         *out_eax = eax;
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        t45 = ((XI_AT(-92) fn_103128b2(eax, out_ecx)), 0u);
+        t45 = ((XI_AT(-100) fn_103128b2(eax, out_ecx)), 0u);
         t46 = ((void *)(*out_ecx));
         t47 = (*out_edx);
         *((uint8_t *)&l_54.p_50) = (uint8_t)((uint8_t)t45);
@@ -380,7 +380,7 @@ L_100fbd7b:;
     l_64 = (uintptr_t)(&arg3->p_d);
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
-    t48 = ((struct x_menu_conf1 *)fn_100fc8a0(-112, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_10362360), in_df, edx, 0u, out_ecx));
+    t48 = ((struct x_menu_conf1 *)fn_100fc8a0(-104, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_10362360), in_df, edx, 0u, out_ecx));
     t49 = ((void *)(*out_ecx));
     t50 = (*out_edx);
     if (t48 == 0)
@@ -409,7 +409,7 @@ L_100fbd7b:;
     l_64 = (uintptr_t)(&arg3->p_d);
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
-    t54 = fn_100fc8a0(-96, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_10362358), in_df, edx, 0u, out_ecx);
+    t54 = fn_100fc8a0(-104, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg3->p_d), (uintptr_t)(&g_10362358), in_df, edx, 0u, out_ecx);
     t55 = ((void *)(*out_ecx));
     t56 = (*out_edx);
     if (t54 == 0)
@@ -435,7 +435,7 @@ L_100fbd7b:;
     l_60 = (uintptr_t)(&l_54);
     *out_eax = eax;
     *out_edx = edx;
-    t59 = system_message_show_formatted(-84, 0x0u, (uintptr_t)(&l_54), in_df, in_ebp, edi, edx, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t59 = system_message_show_formatted(-100, 0x0u, (uintptr_t)(&l_54), in_df, in_ebp, edi, edx, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t60 = (*out_edx);
     eax = t59;
     edx = t60;

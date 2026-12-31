@@ -23,7 +23,7 @@ void game_in_file_sqmdScript_a(uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *
     uint32_t esi;
     uintptr_t t1;
     uint32_t t2;
-    struct o_102795c0_v21 *t3;
+    uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
@@ -41,12 +41,12 @@ void game_in_file_sqmdScript_a(uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *
     L_102a1dc0:;
         t1 = (uintptr_t)g_109a284c[(int32_t)esi];
         *out_ecx = t1;
-        ((uint32_t)sqMemFree(-16, t1, (uintptr_t)(&g_103bc974), 0x157u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        ((uint32_t)sqMemFree(-20, t1, (uintptr_t)(&g_103bc974), 0x157u, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t2 = (uint32_t)(*out_ecx);
         t3 = g_109a2850[(int32_t)esi];
         *out_edx = (uintptr_t)g_109a2850;
         t4 = (uintptr_t)g_109a2850;
-        ((uint32_t)sqMemFree(-20, (uintptr_t)t3, (uintptr_t)(&g_103bc974), 0x158u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        ((uint32_t)sqMemFree(-32, t3, (uintptr_t)(&g_103bc974), 0x158u, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t5 = (uint32_t)(*out_edx);
         if (((int32_t)(esi + 1u)) < ((int32_t)g_109a2854))
         {
@@ -58,9 +58,9 @@ void game_in_file_sqmdScript_a(uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *
     L_102a1dfe:;
         *out_ecx = (uintptr_t)g_109a284c;
         t6 = (uintptr_t)g_109a284c;
-        ((uint32_t)sqMemFree(-32, t6, (uintptr_t)(&g_103bc974), 0x15au, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        ((uint32_t)sqMemFree(-20, t6, (uintptr_t)(&g_103bc974), 0x15au, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t7 = (uint32_t)(*out_ecx);
-        ((uint32_t)sqMemFree(-20, (uintptr_t)g_109a2850, (uintptr_t)(&g_103bc974), 0x15bu, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        ((uint32_t)sqMemFree(-32, (uintptr_t)g_109a2850, (uintptr_t)(&g_103bc974), 0x15bu, 0u, &pnx_callee_eax, out_ecx, out_edx));
     }
     g_109a2854 = 0u;
     return;

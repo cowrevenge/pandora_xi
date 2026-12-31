@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_jpeg_new_colormap_102f6f2c.h"
 
-void D3DX_jpeg_new_colormap(void *self, struct o_102f6f2c_1 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t D3DX_jpeg_new_colormap(void *self, struct o_102f6f2c_1 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -14,7 +14,7 @@ void D3DX_jpeg_new_colormap(void *self, struct o_102f6f2c_1 *arg1, uint32_t in_e
     struct o_10009710_1 *t3;
     uintptr_t t4;
     uint32_t t5;
-    struct o_102ed575_v13 *t6;
+    struct o_102ed1f4_t3 *t6;
     uintptr_t t7;
     uint32_t t8;
     if (arg1->f_10 == 0xcfu)
@@ -58,7 +58,7 @@ void D3DX_jpeg_new_colormap(void *self, struct o_102f6f2c_1 *arg1, uint32_t in_e
     edx = t5;
 L_102f6f8b:;
     *out_edx = edx;
-    return;
+    return eax;
 L_102f6f7d:;
     arg1->f_0->f_14 = 0x2du;
     *out_eax = (uintptr_t)arg1->f_0;
@@ -72,4 +72,4 @@ L_102f6f7d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_jpeg_new_colormap(a0, a1, a2, a3, a4, a5) (XI_SP(a3) D3DX_jpeg_new_colormap((void *)(uintptr_t)(a0), (struct o_102f6f2c_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define D3DX_jpeg_new_colormap(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) D3DX_jpeg_new_colormap((void *)(uintptr_t)(a0), (struct o_102f6f2c_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

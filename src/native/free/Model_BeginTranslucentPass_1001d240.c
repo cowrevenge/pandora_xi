@@ -20,40 +20,40 @@ extern uintptr_t KO_MapLocation_fn_10009e20(uintptr_t, uintptr_t, uintptr_t, uin
 #ifdef XI_JUDGE32
 #include "KO_MapLocation_fn_1000a1d0_1000a1d0.h"
 #ifdef XI_STACK
-#define KO_MapLocation_fn_1000a1d0(sp, a0, a1, a2, a3, a4, a6) (KO_MapLocation_fn_1000a1d0)((struct KO_MapLocation *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6))
+#define KO_MapLocation_fn_1000a1d0(sp, a0, a1, a2, a3, a4, a6) ((uintptr_t)(uint32_t)(KO_MapLocation_fn_1000a1d0)((struct KO_MapLocation *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6)))
 #else
-#define KO_MapLocation_fn_1000a1d0(sp, a0, a1, a2, a3, a4, a6) (KO_MapLocation_fn_1000a1d0)((struct KO_MapLocation *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6))
+#define KO_MapLocation_fn_1000a1d0(sp, a0, a1, a2, a3, a4, a6) ((uintptr_t)(uint32_t)(KO_MapLocation_fn_1000a1d0)((struct KO_MapLocation *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6)))
 #endif
 #else
-extern void KO_MapLocation_fn_1000a1d0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t KO_MapLocation_fn_1000a1d0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define KO_MapLocation_fn_1000a1d0(sp, ...) (KO_MapLocation_fn_1000a1d0)(__VA_ARGS__)
 #endif
-uint32_t Model_BeginTranslucentPass(struct o_1001d240_0 *self, uintptr_t in_eax, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t Model_BeginTranslucentPass(struct o_1001d240_0 *self, uintptr_t in_eax, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    struct o_100035b0_v27 **edx;
     uintptr_t t1;
-    uintptr_t t10;
+    struct o_100035b0_v27 **t10;
     uintptr_t t11;
     uint32_t t12;
-    uintptr_t t13;
-    struct o_100035b0_v27 **t14;
+    uint32_t t13;
+    uintptr_t t14;
     uintptr_t t15;
     uintptr_t t16;
-    struct o_100035b0_v27 **t17;
+    uintptr_t t17;
     uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
-    uintptr_t t3;
+    struct o_100035b0_v27 **t3;
     uintptr_t t4;
     uint32_t t5;
-    uintptr_t t6;
+    uint32_t t6;
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    if (self->f_8 == 0u)
+    if (self->f_8 == 0)
     {
         eax = in_eax;
         goto L_1001d264;
@@ -89,12 +89,12 @@ L_1001d268:;
         t2 = self->f_14;
         t3 = self->f_c;
         *out_eax = eax;
-        *out_edx = t3;
-        t4 = KO_MapLocation_fn_10009e20(-20, g_1045666c, t3, t2, 0u, out_eax, out_edx);
+        *out_edx = (uintptr_t)t3;
+        t4 = KO_MapLocation_fn_10009e20(-20, g_1045666c, (uintptr_t)t3, t2, 0u, out_eax, out_edx);
         t5 = (uint32_t)(*out_edx);
-        t6 = ((XI_AT(-32) KO_MapLocation_fn_100096b0((struct o_100096b0_0 *)g_1045666c, 0u, 0u, 1u, 0u, 0x3f800000u, 0u, t5, out_eax, out_edx)), (*out_eax));
+        t6 = (XI_AT(-32) KO_MapLocation_fn_100096b0((struct o_100096b0_0 *)g_1045666c, 0u, 0x3f800000u, 0u, 0u, 0u, 1u, t5, out_eax, out_edx));
         t7 = (*out_edx);
-        t8 = (KO_MapLocation_fn_1000a1d0(-16, g_1045666c, 0u, 0u, 0u, 0u, out_edx), 0u);
+        t8 = KO_MapLocation_fn_1000a1d0(-16, g_1045666c, 0u, 0u, 0u, 0u, out_edx);
         eax = t8;
     }
     if (((struct o_10002be0_v0 *)g_1045666c)->f_158 != 0u)
@@ -106,17 +106,17 @@ L_1001d268:;
     else
     {
         ecx = g_1045666c;
-        eax = (uintptr_t)((struct o_10002be0_v0 *)ecx)->a_70[9];
+        eax = ((struct o_10002be0_v0 *)ecx)->f_94;
     }
     t9 = self->f_10;
     t10 = self->f_8;
     *out_eax = t9;
-    *out_edx = t10;
-    t11 = KO_MapLocation_fn_10009e20(-20, (uintptr_t)((struct o_1001d240_v25 *)ecx), t10, t9, (uintptr_t)((struct o_100035b0_v27 **)eax), out_eax, out_edx);
+    *out_edx = (uintptr_t)t10;
+    t11 = KO_MapLocation_fn_10009e20(-20, (uintptr_t)((struct o_10009e20_0 *)ecx), (uintptr_t)t10, t9, eax, out_eax, out_edx);
     t12 = (uint32_t)(*out_edx);
-    t13 = ((XI_AT(-32) KO_MapLocation_fn_100096b0((struct o_100096b0_0 *)g_1045666c, 0u, 0u, 1u, 0u, 0x3f800000u, 0u, t12, out_eax, out_edx)), (*out_eax));
+    t13 = (XI_AT(-32) KO_MapLocation_fn_100096b0((struct o_100096b0_0 *)g_1045666c, 0u, 0x3f800000u, 0u, 0u, 0u, 1u, t12, out_eax, out_edx));
     self->f_4 = (uint8_t)1u;
-    return ((uint32_t)t13 & 0xffffff00u) | 1u;
+    return (t13 & 0xffffff00u) | 1u;
 L_1001d311:;
     if (((struct o_10002be0_v0 *)g_1045666c)->f_158 != 0u)
     {
@@ -125,22 +125,22 @@ L_1001d311:;
         goto L_1001d336;
     }
     ecx = g_1045666c;
-    t14 = ((struct o_10002be0_v0 *)ecx)->a_70[9];
+    t14 = ((struct o_10002be0_v0 *)ecx)->f_94;
     t15 = self->f_10;
     *out_eax = t15;
-    t16 = KO_MapLocation_fn_10009e20(-20, ecx, edx, t15, (uintptr_t)t14, out_eax, out_edx);
+    t16 = KO_MapLocation_fn_10009e20(-20, ecx, (uintptr_t)edx, t15, t14, out_eax, out_edx);
     return ((uint32_t)t16 & 0xffffff00u) | 1u;
 L_1001d336:;
-    t17 = ((struct o_10002be0_v0 *)ecx)->a_70[(uint8_t)((uint32_t)eax)];
+    t17 = (uintptr_t)((struct o_10002be0_v0 *)ecx)->a_70[(uint8_t)((uint32_t)eax)];
     t18 = self->f_10;
     *out_eax = t18;
-    t19 = KO_MapLocation_fn_10009e20(-20, ecx, edx, t18, (uintptr_t)t17, out_eax, out_edx);
+    t19 = KO_MapLocation_fn_10009e20(-20, ecx, (uintptr_t)edx, t18, t17, out_eax, out_edx);
     return ((uint32_t)t19 & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 #undef KO_MapLocation_fn_10009e20
 #undef KO_MapLocation_fn_1000a1d0
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Model_BeginTranslucentPass(a0, a1, a2, a3, a4) (XI_SP(a2) Model_BeginTranslucentPass((struct o_1001d240_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define Model_BeginTranslucentPass(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) Model_BeginTranslucentPass((struct o_1001d240_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

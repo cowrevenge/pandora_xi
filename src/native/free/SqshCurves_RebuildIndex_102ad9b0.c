@@ -39,7 +39,7 @@ extern void SqshCurves_ComputeNormals(uintptr_t, uintptr_t, uintptr_t, uintptr_t
 extern void SqshCurves_ComputeTangents(uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define SqshCurves_ComputeTangents(sp, ...) (SqshCurves_ComputeTangents)(__VA_ARGS__)
 #endif
-void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_102ad9b0_1 *self, struct o_102ad9b0_2 *arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_10299f00_v289 *self, struct o_102ad9b0_2 *arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -50,7 +50,7 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_102ad9b0_1 *self, stru
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_ebx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -76,7 +76,7 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_102ad9b0_1 *self, stru
     {
         case 1:
             eax = (*out_eax);
-            self = ((struct o_102ad9b0_1 *)(*out_ecx));
+            self = ((struct o_10299f00_v289 *)(*out_ecx));
             in_edx = (*out_edx);
             in_esi = machine_esi;
             in_edi = l_4;
@@ -84,7 +84,7 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_102ad9b0_1 *self, stru
             goto E_102ad9c0;
         case 2:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_102ad9b0_1 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10299f00_v289 *)(*out_ecx));
             edx = (*out_edx);
             in_esi = l_8;
             in_edi = l_4;
@@ -93,7 +93,7 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_102ad9b0_1 *self, stru
             goto E_102ad9ca;
         case 3:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_102ad9b0_1 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10299f00_v289 *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
             in_esi = l_8;
@@ -103,7 +103,7 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_102ad9b0_1 *self, stru
             goto E_102ad9cf;
         case 4:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_102ad9b0_1 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10299f00_v289 *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
             in_esi = l_8;
@@ -113,7 +113,7 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_102ad9b0_1 *self, stru
             goto E_102ad9d5;
         case 5:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_102ad9b0_1 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10299f00_v289 *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
             in_esi = l_8;
@@ -123,7 +123,7 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_102ad9b0_1 *self, stru
             goto E_102ad9d7;
         case 6:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_102ad9b0_1 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10299f00_v289 *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
             in_esi = l_8;
@@ -133,7 +133,7 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_102ad9b0_1 *self, stru
             goto E_102ad9dd;
         case 7:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_102ad9b0_1 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10299f00_v289 *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
             in_esi = l_8;
@@ -143,7 +143,7 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_102ad9b0_1 *self, stru
             goto E_102ad9e4;
         case 8:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_102ad9b0_1 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10299f00_v289 *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
             in_esi = l_8;
@@ -153,7 +153,7 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_102ad9b0_1 *self, stru
             goto E_102ad9f7;
         case 9:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_102ad9b0_1 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10299f00_v289 *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
             in_esi = l_8;
@@ -163,7 +163,7 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_102ad9b0_1 *self, stru
             goto E_102ada15;
         case 10:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_102ad9b0_1 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10299f00_v289 *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
             in_esi = l_8;
@@ -173,7 +173,7 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_102ad9b0_1 *self, stru
             goto E_102ada20;
         case 11:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_102ad9b0_1 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10299f00_v289 *)(*out_ecx));
             edx = (*out_edx);
             in_esi = machine_esi;
             in_edi = l_4;
@@ -281,7 +281,7 @@ E_102ad9b0:;
         t14 = XI_CALL_AT(-8, (uintptr_t)c_102a9f50, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t13, (uintptr_t)arg1, (uintptr_t)t7);
         t15 = (*out_ecx);
         t16 = (*out_edx);
-        (SqshCurves_ComputeTangents(-28, (uintptr_t)arg1, (uintptr_t)arg1, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, out_edx), 0u);
+        (SqshCurves_ComputeTangents(-28, (uintptr_t)arg1, (uintptr_t)arg1, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, out_edx), 0u);
         arg1->f_30 = (uintptr_t)c_102b3360;
     }
 E_102ada49:;
@@ -297,4 +297,4 @@ E_102ada49:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqshCurves_RebuildIndex(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a7) SqshCurves_RebuildIndex(((a0) == 0x102ad9c0u ? 1u : (a0) == 0x102ad9cau ? 2u : (a0) == 0x102ad9cfu ? 3u : (a0) == 0x102ad9d5u ? 4u : (a0) == 0x102ad9d7u ? 5u : (a0) == 0x102ad9ddu ? 6u : (a0) == 0x102ad9e4u ? 7u : (a0) == 0x102ad9f7u ? 8u : (a0) == 0x102ada15u ? 9u : (a0) == 0x102ada20u ? 10u : (a0) == 0x102ada49u ? 11u : 0u), (struct o_102ad9b0_1 *)(uintptr_t)(a1), (struct o_102ad9b0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define SqshCurves_RebuildIndex(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a7) SqshCurves_RebuildIndex(((a0) == 0x102ad9c0u ? 1u : (a0) == 0x102ad9cau ? 2u : (a0) == 0x102ad9cfu ? 3u : (a0) == 0x102ad9d5u ? 4u : (a0) == 0x102ad9d7u ? 5u : (a0) == 0x102ad9ddu ? 6u : (a0) == 0x102ad9e4u ? 7u : (a0) == 0x102ad9f7u ? 8u : (a0) == 0x102ada15u ? 9u : (a0) == 0x102ada20u ? 10u : (a0) == 0x102ada49u ? 11u : 0u), (struct o_10299f00_v289 *)(uintptr_t)(a1), (struct o_102ad9b0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

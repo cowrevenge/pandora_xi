@@ -54,7 +54,7 @@ uint32_t cmd_weaponskill(void *self, uint32_t arg3, uintptr_t in_af, uintptr_t i
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -70,7 +70,7 @@ uint32_t cmd_weaponskill(void *self, uint32_t arg3, uintptr_t in_af, uintptr_t i
     uintptr_t t15;
     uintptr_t t16;
     uintptr_t t17;
-    uintptr_t t18;
+    uint32_t t18;
     uintptr_t t19;
     uintptr_t t2;
     uint32_t t20;
@@ -82,7 +82,7 @@ uint32_t cmd_weaponskill(void *self, uint32_t arg3, uintptr_t in_af, uintptr_t i
     uintptr_t t8;
     uintptr_t t9;
     *out_ecx = (uintptr_t)self;
-    t1 = (XI_AT(-12) YkMyroom_fn_101cc0d0(((void *)(*out_ecx)), 0x7fu, 0u, in_eax, in_ebx, in_edx, &pnx_callee_ebx, out_ecx, out_edx));
+    t1 = (XI_AT(-20) YkMyroom_fn_101cc0d0(((void *)(*out_ecx)), 0x7fu, 0u, in_eax, in_ebx, in_edx, &pnx_callee_ebx, out_ecx, out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) != 0u)
@@ -106,21 +106,21 @@ L_1007b839:;
     }
     edx = t5;
     *out_edx = edx;
-    CTkMsgWinData_CTkMsgWinData_AddErrMsg(-16, 0x0u, g_10578158, 0x10u, in_af, in_cf, in_df, in_ebp, in_ebx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, edi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    CTkMsgWinData_CTkMsgWinData_AddErrMsg(-16, 0x0u, (uintptr_t)g_10578158, 0x10u, in_af, in_cf, in_df, in_ebp, in_ebx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, edi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t6 = (*out_edx);
     *out_edx = t6;
     return arg3;
 L_1007b85b:;
-    t7 = ((struct o_100799d0_v0 *)g_103551e0)->f_4;
+    t7 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
     *out_ecx = t7;
     t8 = g_103551e0;
-    t9 = MenuPanels_FindEntryByCallback(-28, 0x0u, t7, 0u, 0u, 0u, in_ebp, in_ebx, edi, esi, in_ebp, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t9 = MenuPanels_FindEntryByCallback(-28, 0x0u, 0u, t7, 0u, 0u, in_ebp, in_ebx, edi, esi, in_ebp, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t10 = ((void *)(*out_ecx));
-    t11 = ((struct o_100799d0_v0 *)g_103551e0)->f_8;
+    t11 = ((struct o_10078260_v91 *)g_103551e0)->f_8;
     *out_ecx = (uintptr_t)t10;
     *out_edx = g_103551e0;
     t12 = g_103551e0;
-    t13 = SeekIdByString(-28, 0x0u, (uintptr_t)((void *)(*out_ecx)), t11, 0u, 1u, 0u, in_af, in_cf, in_df, in_ebp, in_ebx, edi, (*out_edx), esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, 1u, 0u, t11);
+    t13 = SeekIdByString(-44, 0x0u, (uintptr_t)((void *)(*out_ecx)), 0u, t11, 0u, 1u, in_af, in_cf, in_df, in_ebp, in_ebx, edi, (*out_edx), esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, esi, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t11, 0u, 1u, 0u);
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if (t13 == 0)
@@ -168,10 +168,10 @@ L_1007b8b4:;
             esi = esi + 0x2000u;
         }
     }
-    t18 = ((struct o_1000da80_t3 *)edi)->f_4;
-    *out_edx = ((struct o_1000da80_t3 *)edi)->f_0;
-    t19 = ((struct o_1000da80_t3 *)edi)->f_0;
-    ((XI_AT(-32) send_0x01A_action_wrapper(t19, t18, 7u, esi, 0u, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+    t18 = ((struct o_1007a150_v29 *)edi)->f_4;
+    *out_edx = ((struct o_1007a150_v29 *)edi)->f_0;
+    t19 = ((struct o_1007a150_v29 *)edi)->f_0;
+    ((XI_AT(-32) send_0x01A_action_wrapper(t19, t18, 7u, esi, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
     t20 = (uint32_t)(*out_edx);
     *out_edx = t20;
     return arg3;

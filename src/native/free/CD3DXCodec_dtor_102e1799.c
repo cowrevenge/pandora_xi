@@ -8,7 +8,7 @@ uint32_t CD3DXCodec_dtor(struct o_102e1799_0 *param_1, uintptr_t in_eax, uintptr
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    param_1->f_0 = (struct o_10025260_v32 *)c_10346140;
+    param_1->f_0 = (struct o_1000c0b0_3 *)c_10346140;
     return (uint32_t)(XI_AT(-8) operator_delete(param_1->f_104c, &pnx_callee_eax, &pnx_callee_ecx));
 }
 

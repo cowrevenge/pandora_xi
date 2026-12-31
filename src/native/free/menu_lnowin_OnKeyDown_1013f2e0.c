@@ -33,10 +33,10 @@ extern uintptr_t gcItemTrophyAbsenceSet_wrapper(uintptr_t, uintptr_t *, uintptr_
 #else
 extern void menu_lnowin_fn_1013f320(uintptr_t *);
 #endif
-void menu_lnowin_OnKeyDown(void *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t menu_lnowin_OnKeyDown(void *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uint32_t eax;
     uintptr_t edx = in_edx;
@@ -72,10 +72,10 @@ L_1013f2f5:;
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = YmSePlayWindowSelect(-4, t2, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
+    t4 = YmSePlayWindowSelect(-8, t2, edx, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
     t5 = (*out_edx);
     *out_edx = t5;
-    return;
+    return t4;
 L_1013f305:;
     if (((uint32_t)((int16_t)arg2)) != 1u)
     {
@@ -94,7 +94,7 @@ L_1013f305:;
     }
 L_1013f319:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef YmSePlayWindowSelect
@@ -102,4 +102,4 @@ L_1013f319:;
 #undef menu_lnowin_fn_1013f320
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_lnowin_OnKeyDown(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) menu_lnowin_OnKeyDown((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define menu_lnowin_OnKeyDown(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) menu_lnowin_OnKeyDown((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

@@ -18,7 +18,7 @@ uint32_t eax;
     esi = 0x40u;
 L_102f7601: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = fn_10312fd6(esi, (pnx_esp - 0x8u), &pnx_callee_ecx);
+    t1 = fn_10312fd6(esi, (pnx_sp0_src - 0xcu), &pnx_callee_ecx);
     if (t1 == 0u)
     {
         edx = t1;

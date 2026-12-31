@@ -6,7 +6,7 @@
 #include "YkWndMessageReply_OpenYesno_102001a0.h"
 #include "YkWndMessage_Send_Uli_101ffbc0.h"
 
-void YkWndMessageReply1_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndMessageReply1_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -51,7 +51,7 @@ uint32_t eax;
     *out_eax = t3;
     *out_edx = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = YkWndMessageReply1_OnKeyDown_shared_step(t4, t3, t2, t1, (pnx_esp - 0x1cu), out_eax);
+    t5 = YkWndMessageReply1_OnKeyDown_shared_step(t1, 0x10200230u, 0x19u, t2, (pnx_esp - 0x1cu), out_eax);
     t6 = (*out_edx);
     if (t5 != 0u)
     {
@@ -69,7 +69,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t7 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103851e8u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     *out_edx = t8;
-    return;
+    return t7;
 L_10200508: ;
     *out_eax = (uint32_t)(int16_t)arg2 - 2u;
     *out_edx = in_edx;
@@ -77,7 +77,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t9 = (uint32_t)(uintptr_t)(YkWndMessageReply_OpenYesno((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
     t10 = (*out_edx);
     *out_edx = t10;
-    return;
+    return t9;
 L_10200510: ;
     if ((XI_GLOBAL(uint32_t, 0x10663ab8u)) == 0u)
     {
@@ -93,7 +93,7 @@ L_10200510: ;
         t14 = xi_ld32(self + (24));
         *out_edx = t13;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t15 = YkWndMessage_Send_Uli(XI_CAST(unsigned char *, eax), t14, t13, t12, t11, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u));
+        t15 = YkWndMessage_Send_Uli(XI_CAST(unsigned char *, eax), t11, t14, t13, t12, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u));
         t16 = (*out_edx);
         eax = t15;
         edx = t16;
@@ -108,5 +108,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t18;
 L_1020053f: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

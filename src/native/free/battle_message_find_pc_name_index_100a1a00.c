@@ -44,7 +44,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (120));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = SearthPcNameIndex(XI_CAST(unsigned char *, ecx), t4, edx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = SearthPcNameIndex(XI_CAST(unsigned char *, ecx), t4, edx, (pnx_sp0_src - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     eax = t5;
     ecx = arg1;
@@ -112,7 +112,7 @@ L_100a1a7b: ;
 L_100a1a83: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t8 = (chat_sender_is_blacklisted(ecx, 0u, ebx, 0u, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+    t8 = (chat_sender_is_blacklisted(ecx, 0u, ebx, 0u, esi, (pnx_sp0_src - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t9 = (*out_edx);
     if (t8 == 0u)
     {

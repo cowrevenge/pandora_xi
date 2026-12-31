@@ -90,7 +90,7 @@ E_1023533f:
     *out_edx = edx << 4u;
     t5 = (XI_GLOBAL(uint32_t, 0x10662dccu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t6 = TextInputFiles_FileMngQueueFileNumKind2(XI_CAST(unsigned char *, t5), 0x7c07u, edx << 4u, 0x10u, t4, 0x102374a0u, 0x10237470u, 0x102374a0u, 0x10237470u);
+    t6 = TextInputFiles_FileMngQueueFileNumKind2(XI_CAST(unsigned char *, t5), 0x7c07u, edx << 4u, 0x7c07u, edx << 4u, 0x10u, t4, 0x102374a0u, 0x10237470u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if ((int32_t)t6 >= 0)
@@ -138,7 +138,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t19 = t18 * 0x10u + xi_ld32(XI_PTR(unsigned char *, 0x10387450u + esi * 4u)) * 0x10u;
     *out_eax = xi_ld32(XI_PTR(unsigned char *, 0x10387450u + esi * 4u));
     t20 = xi_ld32(XI_PTR(unsigned char *, 0x10387450u + esi * 4u));
-    t21 = TextInputFiles_FileMngQueueFileNumKind2(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662dccu))), 0x7c06u, t19, 0x10u, edi, 0x102374f0u, 0x102374c0u, 0x102374f0u, 0x102374c0u);
+    t21 = TextInputFiles_FileMngQueueFileNumKind2(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662dccu))), 0x7c06u, t19, 0x7c06u, t19, 0x10u, edi, 0x102374f0u, 0x102374c0u);
     if ((int32_t)t21 >= 0) goto L_102353ff;
 E_102353e6:
     xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(0u));
@@ -173,7 +173,7 @@ E_102353a6:
 L_102353ec: ;
 E_102353ec:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (NameGen_debug_printf(ecx, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (NameGen_debug_printf(0x10387ff8u, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(0u));
 L_102353ff: ;
 E_102353ff:

@@ -374,7 +374,7 @@ E_100cd6ad:
                     xi_st32(pnx_sp0 + (-116), (uint32_t)(edi));
                     xi_st32(pnx_sp0 + (-120), (uint32_t)(uintptr_t)(self));
                     *out_edx = arg3;
-                    (CYyMotionQue_SetSlotMotion(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t31) + (0)) + 0x24u), (uint32_t)(uintptr_t)(self), edi, arg3, t32, arg5, arg6, arg7, ebp, arg10, arg11, edx, (pnx_esp - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    (CYyMotionQue_SetSlotMotion(XI_CAST(unsigned char *, (uint32_t)(xi_ld32(t31) + 0x24u)), t32, arg5, arg6, arg7, ebp, arg10, arg11, (uint32_t)(uintptr_t)(self), edi, arg3, edx, (pnx_esp - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t33 = (*out_edx);
                     edx = t33;
                 }
@@ -411,7 +411,7 @@ E_100cd66a:
                     xi_st32(pnx_sp0 + (-116), (uint32_t)(edi));
                     xi_st32(pnx_sp0 + (-120), (uint32_t)(uintptr_t)(self));
                     *out_edx = t27;
-                    (MotionQueList_QueueMotion(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t26) + (0)) + 0x24u), (uint32_t)(uintptr_t)(self), edi, arg3, t27, arg5, arg6, arg7, ebp, arg10, arg11, edi, edx, 0u, (pnx_esp - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    (MotionQueList_QueueMotion(XI_CAST(unsigned char *, (uint32_t)(xi_ld32(t26) + 0x24u)), t27, arg5, arg6, arg7, ebp, arg10, arg11, (uint32_t)(uintptr_t)(self), edi, arg3, edi, edx, 0u, (pnx_esp - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t28 = (*out_edx);
                     edx = t28;
                 }
@@ -607,7 +607,7 @@ E_100cd87a:
                                 xi_st32(pnx_sp0 + (-116), (uint32_t)(edi));
                                 xi_st32(pnx_sp0 + (-120), (uint32_t)(uintptr_t)(self));
                                 *out_edx = arg3;
-                                (CYyMotionQue_SetSlotMotion(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t68) + (0)) + 0x24u), (uint32_t)(uintptr_t)(self), edi, arg3, ebx, arg5, arg6, arg7, 1u, arg10, arg11, edx, (pnx_esp - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                                (CYyMotionQue_SetSlotMotion(XI_CAST(unsigned char *, (uint32_t)(xi_ld32(t68) + 0x24u)), ebx, arg5, arg6, arg7, 1u, arg10, arg11, (uint32_t)(uintptr_t)(self), edi, arg3, edx, (pnx_esp - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                                 t69 = (*out_edx);
                                 edx = t69;
                             }
@@ -643,7 +643,7 @@ E_100cd83a:
                                 xi_st32(pnx_sp0 + (-116), (uint32_t)(edi));
                                 xi_st32(pnx_sp0 + (-120), (uint32_t)(uintptr_t)(self));
                                 *out_edx = arg3;
-                                (MotionQueList_QueueMotion(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t64) + (0)) + 0x24u), (uint32_t)(uintptr_t)(self), edi, arg3, ebx, arg5, arg6, arg7, 1u, arg10, arg11, edi, edx, 0u, (pnx_esp - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                                (MotionQueList_QueueMotion(XI_CAST(unsigned char *, (uint32_t)(xi_ld32(t64) + 0x24u)), ebx, arg5, arg6, arg7, 1u, arg10, arg11, (uint32_t)(uintptr_t)(self), edi, arg3, edi, edx, 0u, (pnx_esp - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                                 t65 = (*out_edx);
                                 edx = t65;
                             }

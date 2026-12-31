@@ -4,13 +4,13 @@
 #include "Idle_11YmGeneraterFP6YmElem_native_100496f0.h"
 #include "YmResourceFile_fn_10073b20_10073b20.h"
 
-void CMoGeneratorTask_RunGeneratorAndFinish(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+uint32_t CMoGeneratorTask_RunGeneratorAndFinish(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
@@ -102,7 +102,7 @@ E_10054254:
 E_1005425a:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = Idle_11YmGeneraterFP6YmElem_native(0u, XI_CAST(unsigned char *, eax), 0u, eax, in_ebp, in_ebx, in_edi, (*out_edx), esi, in_fswx, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x8u), 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = Idle_11YmGeneraterFP6YmElem_native(0u, XI_CAST(unsigned char *, eax), 0u, eax, in_ebp, in_ebx, in_edi, (*out_edx), esi, in_fswx, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x8u), 0u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
@@ -166,11 +166,11 @@ E_100542a8:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t6 = (YmResourceFile_fn_10073b20(0u, t5, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t6 = YmResourceFile_fn_10073b20(0u, t5, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t7 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t7;
-    return;
+    return t6;
 L_100542bb: ;
 E_100542bb:
     *out_cf = 0u;
@@ -182,7 +182,7 @@ E_100542bb:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t8 = (YmResourceFile_fn_10073b20(0u, xi_ld32(XI_PTR(unsigned char *, 0x14u) + (0)), in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t8 = YmResourceFile_fn_10073b20(0u, xi_ld32(XI_PTR(unsigned char *, 0x14u) + (0)), in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t9 = (*out_edx);
     eax = t8;
     edx = t9;
@@ -190,5 +190,5 @@ L_100542cc: ;
 E_100542cc:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

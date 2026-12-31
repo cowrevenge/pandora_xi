@@ -12,6 +12,8 @@
 
 void camera_first_person_yaw_step(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x5cu;
 double d10;
@@ -100,7 +102,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x60u);
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t4 = (scnCameraGetInfo(loc_48, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-56))), 0u);
+    t4 = (scnCameraGetInfo(loc_48, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-56)), &pnx_callee_eax), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-64), (uint32_t)(6u));
@@ -237,7 +239,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x60u);
     t44 = xi_ld32(pnx_sp0 + (-56));
     xi_st32(pnx_sp0 + (-92), (uint32_t)(t44));
     pnx_esp = pnx_sp0_src - 0x50u;
-    (sqxfXformTD_Update(t44, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u), 0u);
+    (sqxfXformTD_Update(t44, esi, (pnx_sp0_src - 0x60u), pnx_st, pnx_top, 0u), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-60));
     return;
 }

@@ -29,8 +29,8 @@ uintptr_t CMoD3mElem_Dtor(struct o_100410f0_0 *param_1, uint32_t in_eax, uintptr
     uintptr_t pnx_callee_pf = 0u;
     uintptr_t pnx_callee_sf = 0u;
     uintptr_t pnx_callee_zf = 0u;
-    param_1->f_0 = (struct o_10047520_v6 *)c_1032ad80;
-    return (YmElem_dtor(0, 0x0u, 0u, (*out_ecx), in_ebx, in_edi, in_esi, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), pnx_callee_eax);
+    param_1->f_0 = (struct o_10037ac0_v73 *)c_1032ad80;
+    return (YmElem_dtor(0, 0x0u, (*out_ecx), (*out_ecx), in_ebx, in_edi, in_esi, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), pnx_callee_eax);
     return 0u;
 }
 

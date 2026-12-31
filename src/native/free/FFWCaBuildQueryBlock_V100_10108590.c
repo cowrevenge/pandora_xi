@@ -21,7 +21,7 @@ void FFWCaBuildQueryBlock_V100(uint32_t param_1, uint32_t param_2, uint32_t para
     if (param_1 < param_2) {
         param_1 = param_2;
       }
-      FFWCaBuildQueryBlock_do_TakeFreeBlock(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1, (XI_GLOBAL(uint32_t, 0x104e0b00u)) + (param_3 & 0xffff) * 0x14, param_2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      FFWCaBuildQueryBlock_do_TakeFreeBlock(0u, (*out_ecx), param_1, param_1, (XI_GLOBAL(uint32_t, 0x104e0b00u)) + (param_3 & 0xffff) * 0x14, param_2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

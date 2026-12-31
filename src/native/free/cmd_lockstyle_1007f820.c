@@ -40,7 +40,7 @@ uint32_t cmd_lockstyle(uint32_t arg3, uintptr_t in_edx, uintptr_t *out_ecx, uint
     uintptr_t t7;
     uint32_t t8;
     uintptr_t t9;
-    t1 = ((struct o_100799d0_v0 *)g_103551e0)->f_4;
+    t1 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
     *out_ecx = t1;
     *out_edx = in_edx;
     t2 = g_103551e0;

@@ -5,9 +5,9 @@
 #include "SqMatrix4_SetFields_10280670.h"
 #include "sqskBone_do_SetFields_inner_step_10280380.h"
 
-void sqskBone_do_SetFields(uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqskBone_do_SetFields(uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x90u;
@@ -74,7 +74,7 @@ L_10291b38: ;
     xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
     xi_st32(pnx_sp0 + (-124), (uint32_t)(arg1 + 0x1cu));
     pnx_esp = pnx_sp0_src - 0x60u;
-    (sqskBone_do_SetFields_inner_step(arg1 + 0x1cu, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0u, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (sqskBone_do_SetFields_inner_step(arg1 + 0x1cu, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0u, in_edi, in_esi, (pnx_sp0_src - 0x80u), pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (128));
     xi_st32(pnx_sp0 + (-128), (uint32_t)(t9));
     t10 = xi_ld32(XI_PTR(unsigned char *, arg1) + (124));
@@ -88,5 +88,5 @@ L_10291b38: ;
     t12 = (SqMatrix4_ScaleAxes(arg1 + 0x1cu, t11, t10, t9, out_eax, (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
     t13 = (*out_edx);
     *out_edx = t13;
-    return;
+    return t12;
 }

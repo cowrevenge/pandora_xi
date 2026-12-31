@@ -21,13 +21,13 @@ void XiModelActor_XiModelActor_CreateGetIndex(uint32_t param_1, uintptr_t in_esi
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_1;
     uintptr_t iVar1;
-    iVar1 = (uintptr_t)((struct o_100ab140_v13 *)XiModelActor_XiModelActor_Create(-8, 0x0u, 0u, (uint32_t)(*out_eax), in_esi, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
-    if ((((struct o_100ab140_v13 *)iVar1) == 0) || (iVar1 = (uintptr_t)((struct o_100ab140_v13 *)iVar1)->f_70, iVar1 == 0))
+    iVar1 = (uintptr_t)((struct o_100ab0f0_t3 *)XiModelActor_XiModelActor_Create(-8, 0x0u, (uint32_t)(*out_eax), (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
+    if ((((struct o_100ab0f0_t3 *)iVar1) == 0) || (iVar1 = (uintptr_t)((struct o_100ab0f0_t3 *)iVar1)->f_70, iVar1 == 0))
     {
         *out_eax = 0;
         return;
     }
-    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)iVar1 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_100ab140_v16 *)iVar1)->f_74) & 0xffffu));
+    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)iVar1 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_100ab140_v17 *)iVar1)->f_74) & 0xffffu));
     return;
 }
 

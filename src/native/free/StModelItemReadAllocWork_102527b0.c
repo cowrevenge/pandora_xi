@@ -8,6 +8,8 @@
 
 uint32_t StModelItemReadAllocWork(uint32_t pnx_entry, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -82,7 +84,7 @@ E_102527d5:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (StChannel_AllocFromPool_shared_step(1u, 0u, 0u, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(8))), XI_CAST(uint32_t *, 0u)), 0u);
+    (StChannel_AllocFromPool_shared_step(1u, 0u, 0u, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(8))), XI_CAST(uint32_t *, 0u), &pnx_callee_eax), 0u);
     t2 = (*out_ecx);
     ecx = t2;
 E_102527ec:
@@ -110,7 +112,7 @@ E_10252803:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (StChannel_AllocFromPool_shared_step(1u, 0u, 0u, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(8))), XI_CAST(uint32_t *, 0u)), 0u);
+    (StChannel_AllocFromPool_shared_step(1u, 0u, 0u, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(8))), XI_CAST(uint32_t *, 0u), &pnx_callee_eax), 0u);
     t4 = (*out_ecx);
     ecx = t4;
 E_1025281a:
@@ -147,7 +149,7 @@ E_10252834:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t8 = sqMemPoolAlloc(0u, 1u, esi, 0x10389bbcu, 0x51u, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t8 = sqMemPoolAlloc(0u, 0x51u, 1u, esi, 0x10389bbcu, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;

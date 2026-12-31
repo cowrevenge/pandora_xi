@@ -5,7 +5,7 @@
 #include "YkCommon_LoadMenuShapeFile_101cc620.h"
 #include "YkMyroom_SetJobChange_1025b5c0.h"
 
-void YkCommonInit(uint32_t pnx_entry, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_of, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t YkCommonInit(uint32_t pnx_entry, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_of, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebp = 0u;
@@ -209,7 +209,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     XI_GLOBAL(uint32_t, 0x10662e94u) = (uint32_t)(t42);
 ;
     *out_edi = in_edi;
-    return;
+    return t42;
 L_101c8995: ;
 E_101c8995:
     XI_GLOBAL(uint32_t, 0x10662f60u) = (uint32_t)(0x101c8b30u);

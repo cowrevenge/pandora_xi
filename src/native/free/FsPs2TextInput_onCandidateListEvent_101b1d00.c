@@ -12,13 +12,13 @@
 #include "FsTextInput_get_wordCompletionOn_101b6e90.h"
 #include "FsTextInput_onKeyDown_101b5d10.h"
 
-void FsPs2TextInput_onCandidateListEvent(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsPs2TextInput_onCandidateListEvent(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2204u;
@@ -257,7 +257,7 @@ E_101b1d0a:
     xi_st32(pnx_sp0 + (-8688), (uint32_t)(in_edi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x21f0u);
-    FsCandidateMenu_init_items(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8676))), in_df, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    FsCandidateMenu_init_items(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8676))), in_df, eax, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t1 = (*out_edx);
     edx = t1;
 E_101b1d18:
@@ -350,7 +350,7 @@ E_101b1d8a:
     case 0x101b1f94u: goto L_101b1f94;
     default: XI_TRAP(0x101b1d8au, "switch");
     }
-    return;
+    return 0;
 L_101b1d91: ;
 E_101b1d91:
     xi_st32(pnx_sp0 + (-8696), (uint32_t)(edi));
@@ -420,7 +420,7 @@ E_101b208e:
     *out_edi = xi_ld32(pnx_sp0 + (-8688));
     *out_ebp = ebp;
     *out_edx = edx;
-    return;
+    return eax;
 L_101b1dd1: ;
 E_101b1dd1:
     xi_st32(pnx_sp0 + (-8696), (uint32_t)(edi));
@@ -521,7 +521,7 @@ E_101b1e26:
 E_101b1e31:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x21f4u;
-    t87 = CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t87 = CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, ecx), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t87;
 E_101b1e36:
     goto L_101b1fc0;
@@ -584,7 +584,7 @@ E_101b1e77:
 E_101b1e81:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x21f4u;
-    t75 = CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t75 = CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, ecx), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t75;
 E_101b1e86:
     goto L_101b1fc0;
@@ -697,7 +697,7 @@ E_101b1f3a:
 E_101b1f4d:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x21f4u;
-    t38 = CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t38 = CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, ecx), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t38;
 E_101b1f52:
     goto L_101b1fc0;
@@ -748,7 +748,7 @@ E_101b1f8b:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x21f4u;
-    t50 = CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t50 = CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, ecx), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t51 = (*out_edx);
     edx = t51;
     edi = eax;
@@ -855,7 +855,7 @@ E_101b202f:
     case 0x101b206du: goto L_101b206d;
     default: XI_TRAP(0x101b202fu, "switch");
     }
-    return;
+    return 0;
 L_101b2036: ;
 E_101b2036:
     xi_st32(pnx_sp0 + (-8692), (uint32_t)(0u));

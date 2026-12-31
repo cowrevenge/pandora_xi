@@ -11,7 +11,7 @@
 #else
 extern uintptr_t player_can_use_item_gate(void);
 #endif
-void ConfigEffectsMenu_OnInitialUpdatePrimitive(struct x_menu_conf12wi *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t ConfigEffectsMenu_OnInitialUpdatePrimitive(struct x_menu_conf12wi *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -54,20 +54,20 @@ void ConfigEffectsMenu_OnInitialUpdatePrimitive(struct x_menu_conf12wi *self, ui
     edx = t5;
 L_1019b8d5:;
     *out_eax = eax;
-    *out_edx = (uint32_t)edx;
-    t6 = (uint32_t)((uint32_t)((XI_AT(-12) menu_conf12wi_fn_1019bc60(self, 4u, (uint32_t)edx, out_edx)), 0u));
+    *out_edx = edx;
+    t6 = (uint32_t)((uint32_t)((XI_AT(-12) menu_conf12wi_fn_1019bc60(self, 4u, edx, out_edx)), 0u));
     t7 = (*out_edx);
     *out_edx = t7;
-    t8 = (uint32_t)((uint32_t)((XI_AT(-12) menu_conf12wi_fn_1019bc60(self, 3u, (uint32_t)edx, out_edx)), 0u));
+    t8 = (uint32_t)((uint32_t)((XI_AT(-12) menu_conf12wi_fn_1019bc60(self, 3u, edx, out_edx)), 0u));
     t9 = (*out_edx);
     eax = t8;
     edx = t9;
 L_1019b8e7:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef player_can_use_item_gate
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ConfigEffectsMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5) (XI_SP(a2) ConfigEffectsMenu_OnInitialUpdatePrimitive((struct x_menu_conf12wi *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define ConfigEffectsMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) ConfigEffectsMenu_OnInitialUpdatePrimitive((struct x_menu_conf12wi *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

@@ -43,7 +43,7 @@ uint32_t eax;
     xi_st32(self + (0), (uint32_t)(0x103394c0u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((YkWndClinkItem_CloseClinkItem((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t1 = (uint32_t)(uintptr_t)((YkWndClinkItem_CloseClinkItem((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, 0u, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t2 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x1066352cu)) == 0u)
     {

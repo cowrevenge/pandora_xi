@@ -33,7 +33,7 @@ extern uintptr_t CMoSchedularTask_Interpret_forward_helper_shared_step(uintptr_t
 #else
 extern uintptr_t script_value_to_float(uintptr_t, double *, unsigned *, uint32_t);
 #endif
-uint32_t script_value_greater(struct o_10068f80_0 *self, struct o_10068380_v23 *arg1, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uint32_t script_value_greater(struct o_10068ef0_1 *self, struct o_100556e0_1 *arg1, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     XI_ENTER
     double d2;
@@ -66,10 +66,10 @@ uint32_t script_value_greater(struct o_10068f80_0 *self, struct o_10068380_v23 *
     return ((uint32_t)eax) & 0xffffff00u;
 L_10068f9b:;
     *out_edx = in_edx;
-    script_value_to_float((uintptr_t)self, pnx_st, pnx_top, pnx_fcw);
+    script_value_to_float((uintptr_t)self, pnx_st, pnx_top, 0u);
     t1 = (uint32_t)(*out_edx);
     d2 = xi_fpop(pnx_st, pnx_top);
-    t3 = script_value_to_float((uintptr_t)arg1, pnx_st, pnx_top, pnx_fcw);
+    t3 = script_value_to_float((uintptr_t)arg1, pnx_st, pnx_top, 0u);
     d4 = xi_fpop(pnx_st, pnx_top);
     if (d4 == ((double)((float)d2)))
     {
@@ -82,15 +82,15 @@ L_10068fc5:;
     return 0u;
 L_10068fcd:;
     *out_edx = in_edx;
-    t5 = CMoSchedularTask_Interpret_forward_helper_shared_step(-16, (uintptr_t)arg1, (*out_edx), pnx_st, pnx_top, pnx_fcw);
+    t5 = CMoSchedularTask_Interpret_forward_helper_shared_step(-16, (uintptr_t)arg1, (*out_edx), pnx_st, pnx_top, 0u);
     t6 = (uint32_t)(*out_edx);
-    t7 = CMoSchedularTask_Interpret_forward_helper_shared_step(-16, (uintptr_t)self, (*out_edx), pnx_st, pnx_top, pnx_fcw);
+    t7 = CMoSchedularTask_Interpret_forward_helper_shared_step(-16, (uintptr_t)self, (*out_edx), pnx_st, pnx_top, 0u);
     return ((uint32_t)t7 & 0xffffff00u) | (t7 != t5);
 L_10068fee:;
     *out_edx = in_edx;
-    t8 = script_value_to_int(-16, (uintptr_t)arg1, (*out_edx), pnx_st, pnx_top, pnx_fcw);
+    t8 = script_value_to_int(-16, (uintptr_t)arg1, (*out_edx), pnx_st, pnx_top, 0u);
     t9 = (uint32_t)(*out_edx);
-    t10 = script_value_to_int(-16, (uintptr_t)self, (*out_edx), pnx_st, pnx_top, pnx_fcw);
+    t10 = script_value_to_int(-16, (uintptr_t)self, (*out_edx), pnx_st, pnx_top, 0u);
     return ((uint32_t)t10 & 0xffffff00u) | (t10 != t8);
     return (uint32_t)eax;
 }
@@ -100,4 +100,4 @@ L_10068fee:;
 #undef script_value_to_float
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_value_greater(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) script_value_greater((struct o_10068f80_0 *)(uintptr_t)(a0), (struct o_10068380_v23 *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7)))
+#define script_value_greater(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) script_value_greater((struct o_10068ef0_1 *)(uintptr_t)(a0), (struct o_100556e0_1 *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7)))

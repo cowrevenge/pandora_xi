@@ -60,7 +60,7 @@ L_100b7328: ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(edi + 1u)));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t9 = (uint32_t)(uintptr_t)(XiEvent_XiEvent_KillEntityLastAction((struct XiEvent *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, in_ebp, edi, in_edx, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t9 = (uint32_t)(uintptr_t)(XiEvent_XiEvent_KillEntityLastAction((struct XiEvent *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, in_ebp, edi, in_edx, in_esi, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     eax = t9;
 L_100b73b6: ;
     if ((uint8_t)eax == 0u)

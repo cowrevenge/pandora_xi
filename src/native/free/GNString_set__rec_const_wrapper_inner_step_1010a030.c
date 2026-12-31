@@ -14,7 +14,7 @@
 extern void text_do__expand(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #define text_do__expand(sp, ...) (text_do__expand)(__VA_ARGS__)
 #endif
-void GNString_set__rec_const_wrapper_inner_step(struct o_1010a030_0 *self, uintptr_t arg1, uint32_t in_eax, uintptr_t in_edx)
+void GNString_set__rec_const_wrapper_inner_step(struct o_10109160_4 *self, uintptr_t arg1, uint32_t in_eax, uintptr_t in_edx)
 {
     XI_ENTER
     uint32_t eax;
@@ -45,7 +45,7 @@ L_1010a058:;
     }
     eax = eax * 0xau;
     esi = esi + 1u;
-    (text_do__expand(-16, (uintptr_t)self, arg1, esi, 0u, 0u, 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
+    (text_do__expand(-24, (uintptr_t)self, arg1, esi, 0u, 0u, 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
     return;
 L_1010a070:;
     if ((uint32_t)arg1 < 0xau)
@@ -68,4 +68,4 @@ L_1010a07a:;
 #undef text_do__expand
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GNString_set__rec_const_wrapper_inner_step(a0, a1, a2, a3, a4) (XI_SP(a4) GNString_set__rec_const_wrapper_inner_step((struct o_1010a030_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3)))
+#define GNString_set__rec_const_wrapper_inner_step(a0, a1, a2, a3, a4) (XI_SP(a4) GNString_set__rec_const_wrapper_inner_step((struct o_10109160_4 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3)))

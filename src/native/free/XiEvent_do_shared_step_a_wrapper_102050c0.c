@@ -64,7 +64,7 @@ uint32_t XiEvent_do_shared_step_a_wrapper(struct o_1000be50_v51 *arg1, uint32_t 
             t6 = (uint32_t)(*out_ecx);
             t7 = (uint32_t)(*out_edx);
             *out_edx = t7;
-            t8 = ((uint32_t)XiEvent_do_shared_step_a(-24, t1, t5, 0u, &pnx_callee_eax));
+            t8 = ((uint32_t)XiEvent_do_shared_step_a(-28, t1, t5, 0u, &pnx_callee_eax));
             t9 = (uint32_t)(*out_edx);
             eax = t8;
             edx = t9;

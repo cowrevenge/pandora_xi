@@ -6,11 +6,11 @@
 void LobbyThread_fade_out_and_exit_inner_step(struct o_100395b0_0 *self, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     uintptr_t eax = self->f_8;
-    if (((uint32_t)eax) == 0u)
+    if (eax == 0)
     {
         return;
     }
-    eax = ((uint32_t)eax) - 1u;
+    eax = (uint32_t)eax - 1u;
     self->f_8 = eax;
     struct o_100395b0_v5 *ecx = self->a_c[(int32_t)((uint32_t)eax)].f_0;
     *out_eax = eax;

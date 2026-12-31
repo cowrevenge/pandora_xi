@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void Batch_float_math_routine(struct o_1006ac40_0 *arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+uintptr_t Batch_float_math_routine(struct o_1006ac40_0 *arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define Batch_float_math_routine(a0, a1, a2, a3, a4, a5) Batch_float_math_routine((struct o_1006ac40_0 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5))
+#define Batch_float_math_routine(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)Batch_float_math_routine((struct o_1006ac40_0 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5)))
 #endif

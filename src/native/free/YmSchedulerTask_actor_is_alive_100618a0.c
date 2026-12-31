@@ -3,7 +3,7 @@
 #include "YmSchedulerTask_actor_is_alive_100618a0.h"
 #include "XiActor_GetGameStatus_10084390.h"
 
-void YmSchedulerTask_actor_is_alive(uint32_t param_1, struct o_1018a2f0_0 **param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
+void YmSchedulerTask_actor_is_alive(uint32_t param_1, struct o_100441a0_v4 **param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     *out_edi = (uint32_t)(*out_ecx);
     uintptr_t iVar1;
@@ -22,4 +22,4 @@ void YmSchedulerTask_actor_is_alive(uint32_t param_1, struct o_1018a2f0_0 **para
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmSchedulerTask_actor_is_alive(a0, a1, a2, a3, a4, a5, a6) YmSchedulerTask_actor_is_alive((a0), (struct o_1018a2f0_0 **)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define YmSchedulerTask_actor_is_alive(a0, a1, a2, a3, a4, a5, a6) YmSchedulerTask_actor_is_alive((a0), (struct o_100441a0_v4 **)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

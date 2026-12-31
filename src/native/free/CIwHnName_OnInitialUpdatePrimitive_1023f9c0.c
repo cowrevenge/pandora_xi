@@ -6,7 +6,7 @@
 #include "XiTextInputContext_ctor_101c5be0.h"
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 
-void CIwHnName_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CIwHnName_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -49,7 +49,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = Allocator_Generic(0x6b4u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = Allocator_Generic(0x6b4u, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     if (t5 == 0u)
     {
@@ -61,7 +61,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t6;
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t7 = (uint32_t)(uintptr_t)(XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 6u, 0xfu, (uint32_t)(uintptr_t)(self), 0x1023f940u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0x14au, 0xfu, 0x114u, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)));
+    t7 = (uint32_t)(uintptr_t)(XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 0x1023f940u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), 0x14au, 0xfu, 0x114u, 6u, 0xfu, (uint32_t)(uintptr_t)(self), 0u, (pnx_sp0_src - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)));
         eax = t7;
     }
     t8 = xi_ld32(self + (8));
@@ -80,5 +80,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t13 = xi_ld32(self + (36));
     xi_st32(self + (48), (uint32_t)(t13));
     *out_edx = t11;
-    return;
+    return t12;
 }

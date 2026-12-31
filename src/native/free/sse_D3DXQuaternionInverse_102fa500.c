@@ -3,7 +3,7 @@
 #include "sse_D3DXQuaternionInverse_102fa500.h"
 #include "pnx_simd.h"
 
-void sse_D3DXQuaternionInverse(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t *out_edx)
+uint32_t sse_D3DXQuaternionInverse(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -31,5 +31,5 @@ void sse_D3DXQuaternionInverse(uint32_t arg1, uint32_t arg2, uint32_t eax, uint3
     { /* mulps xmm1, xmm3 */ pnx_xmm[1] = sse_mulps(pnx_xmm[1], pnx_xmm[3]); }
     { /* movups xmmword ptr [eax], xmm1 */ uint32_t A = arg1; pnx_st128(A, pnx_xmm[1]); }
     *out_edx = arg2;
-    return;
+    return arg1;
 }

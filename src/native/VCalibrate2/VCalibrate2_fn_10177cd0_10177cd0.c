@@ -22,7 +22,7 @@ void VCalibrate2_fn_10177cd0(uint32_t pnx_entry, struct o_10177cd0_1 *self, stru
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t t1;
     switch (pnx_entry)
@@ -34,7 +34,7 @@ void VCalibrate2_fn_10177cd0(uint32_t pnx_entry, struct o_10177cd0_1 *self, stru
     }
 E_10177cd0:;
     t1 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    (XiZone_DrawMarkerForward_step_cpu_dispatch_jump(-20, 0x0u, (uintptr_t)(&self->p_178), t1, (uintptr_t)arg1, arg2, arg3, g_1045666c, in_esi, in_esi, arg3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
+    (XiZone_DrawMarkerForward_step_cpu_dispatch_jump(-20, 0x0u, (uintptr_t)(&self->p_178), t1, (uintptr_t)arg1, arg2, arg3, g_1045666c, in_esi, in_esi, arg3, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
 E_10177cf4:;
     return;
 }

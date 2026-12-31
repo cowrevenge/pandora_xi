@@ -1,66 +1,65 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fbc30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fbc30 */
+#define XI_TYPED
 #include "send_do_DebugReqCharSend_100fbc30.h"
 #include "DebugReqCharSend_100fc830.h"
 
-uint32_t send_do_DebugReqCharSend(uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t send_do_DebugReqCharSend(uint32_t arg1, struct o_100fbc30_1 *arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ebp;
+    XI_ENTER
+    uint32_t eax;
+    uintptr_t ebp;
     uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t t1;
     uint32_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uint32_t t12;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (xi_ld16(XI_PTR(unsigned char *, arg3) + (8)) < 0x900u)
+    if (arg3->f_8 < 0x900u)
     {
-        edx = (in_edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg3) + (8));
+        edx = (in_edx & 0xffff0000u) | arg3->f_8;
         goto L_100fbc44;
     }
-    edx = (in_edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg3) + (8));
-    *out_edx = edx;
+    edx = (in_edx & 0xffff0000u) | arg3->f_8;
+    *out_edx = (uint32_t)edx;
     return in_eax & 0xffffff00u;
-L_100fbc44: ;
-    if ((xi_ld8(XI_PTR(unsigned char *, arg3) + (48)) & 7u) == 1u)
+L_100fbc44:;
+    if ((arg3->f_30 & 7u) == 1u)
     {
         ebx = in_ebx;
-        esi = arg1 + (uint16_t)edx * 8u + 0x3c43cu;
+        esi = (arg1 + (((uint16_t)((uint32_t)edx)) * 8u)) + 0x3c43cu;
         goto L_100fbc69;
     }
-    eax = (xi_ld8(XI_PTR(unsigned char *, arg3) + (48)) & 7u) - 1u;
-    esi = arg1 + (uint16_t)edx * 8u + 0x3c43cu;
+    eax = (arg3->f_30 & 7u) - 1u;
+    esi = (arg1 + (((uint16_t)((uint32_t)edx)) * 8u)) + 0x3c43cu;
     if (eax != 6u)
     {
         ebx = (in_ebx & 0xffffff00u) | 7u;
         goto L_100fbc6b;
     }
     ebx = (in_ebx & 0xffffff00u) | 7u;
-L_100fbc69: ;
+L_100fbc69:;
     ebx = (ebx & 0xffffff00u) | 0x17u;
-L_100fbc6b: ;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) == xi_ld32(XI_PTR(unsigned char *, arg3) + (4)))
+L_100fbc6b:;
+    if (((struct o_100fbc30_v18 *)esi)->f_0 == arg3->f_4)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
+        eax = ((struct o_100fbc30_v18 *)esi)->f_0;
         ecx = arg1;
-        ebp = xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
+        ebp = arg3->f_4;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-        ebp = xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
+        eax = ((struct o_100fbc30_v18 *)esi)->f_0;
+        ebp = arg3->f_4;
         if (eax == 0u)
         {
             ecx = arg1;
@@ -73,19 +72,18 @@ L_100fbc6b: ;
             }
             else
             {
-                if (xi_ld8(XI_PTR(unsigned char *, arg3) + (10)) == (uint8_t)ebx)
+                if (arg3->f_a == ((uint8_t)ebx))
                 {
-                    ecx = (arg1 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (10));
+                    ecx = (arg1 & 0xffffff00u) | arg3->f_a;
                 }
                 else
                 {
-                    ecx = (arg1 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (10));
-                    t1 = (ecx & 0xffff0000u) | (uint8_t)ecx;
-                    t2 = (t1 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (4));
+                    ecx = (arg1 & 0xffffff00u) | arg3->f_a;
+                    t1 = (((uint32_t)ecx) & 0xffff0000u) | ((uint8_t)((uint32_t)ecx));
+                    t2 = (t1 & 0xffff0000u) | ((struct o_100fbc30_v18 *)esi)->f_4;
                     *out_eax = eax;
                     *out_ecx = t2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                    t3 = DebugReqCharSend(XI_CAST(unsigned char *, (*out_ecx)), edx, ebp, eax, t2, t1, edx, (pnx_esp - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                    t3 = (XI_AT(-40) DebugReqCharSend((void *)(*out_ecx), t2, t1, (uint32_t)edx, ebp, eax, (uint32_t)edx, out_eax, out_ecx, out_edx));
                     t4 = (*out_ecx);
                     eax = t3;
                     ecx = t4;
@@ -93,55 +91,57 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             }
         }
     }
-    t5 = (eax & 0xffff0000u) | (uint8_t)ebx;
-    if ((uint16_t)t5 == (uint16_t)(t5 & ((ebp & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (4)))))
+    t5 = (eax & 0xffff0000u) | ((uint8_t)ebx);
+    if (((uint16_t)t5) == ((uint16_t)(t5 & ((((uint32_t)ebp) & 0xffff0000u) | ((struct o_100fbc30_v18 *)esi)->f_4))))
     {
         eax = t5;
-        edx = t5 & ((ebp & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (4)));
+        edx = t5 & ((((uint32_t)ebp) & 0xffff0000u) | ((struct o_100fbc30_v18 *)esi)->f_4);
     }
     else
     {
         eax = t5;
-        edx = t5 & ((ebp & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (4)));
-        ebp = (ebp & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (4));
-        if ((uint8_t)ebx == (xi_ld8(XI_PTR(unsigned char *, arg3) + (10)) & (uint8_t)ebx))
+        edx = t5 & ((((uint32_t)ebp) & 0xffff0000u) | ((struct o_100fbc30_v18 *)esi)->f_4);
+        ebp = (((uint32_t)ebp) & 0xffff0000u) | ((struct o_100fbc30_v18 *)esi)->f_4;
+        if (((uint8_t)ebx) == (arg3->f_a & ((uint8_t)ebx)))
         {
-            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (10));
+            eax = (eax & 0xffffff00u) | arg3->f_a;
         }
         else
         {
-            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (10));
-            if ((uint8_t)eax != 0x20u)
+            eax = (eax & 0xffffff00u) | arg3->f_a;
+            if (((uint8_t)eax) != 0x20u)
             {
-                t6 = (edx & 0xffff0000u) | (uint8_t)eax;
-                t7 = xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
-                t8 = (t6 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg3) + (8));
-                *out_eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
+                t6 = ((uint32_t)edx & 0xffff0000u) | ((uint8_t)eax);
+                t7 = arg3->f_4;
+                t8 = (t6 & 0xffff0000u) | arg3->f_8;
+                *out_eax = ((struct o_100fbc30_v18 *)esi)->f_0;
                 *out_edx = t8;
-                t9 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-                pnx_esp = pnx_sp0_src - 0x10u;
-                t10 = DebugReqCharSend(XI_CAST(unsigned char *, (*out_ecx)), t8, t7, t9, ebp, t6, edx, (pnx_esp - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                t9 = ((struct o_100fbc30_v18 *)esi)->f_0;
+                t10 = (XI_AT(-40) DebugReqCharSend(((void *)(*out_ecx)), ebp, t6, t8, t7, t9, (uint32_t)edx, out_eax, out_ecx, out_edx));
                 t11 = (*out_edx);
                 eax = t10;
                 edx = t11;
             }
         }
     }
-    if ((xi_ld8(XI_PTR(unsigned char *, arg3) + (10)) & 0x20u) == 0u)
+    if ((arg3->f_a & 0x20u) == 0u)
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (10));
+        eax = (eax & 0xffffff00u) | arg3->f_a;
         goto L_100fbcef;
     }
-    eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (10));
-    xi_st16(XI_PTR(unsigned char *, esi) + (4), (uint16_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0xffffffffu));
+    eax = (eax & 0xffffff00u) | arg3->f_a;
+    ((struct o_100fbc30_v18 *)esi)->f_4 = (uint16_t)0u;
+    ((struct o_100fbc30_v18 *)esi)->f_0 = 0xffffffffu;
     *out_edx = edx;
     return (eax & 0xffffff00u) | 1u;
-L_100fbcef: ;
-    xi_st16(XI_PTR(unsigned char *, esi) + (4), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, esi) + (4)) | (uint8_t)eax));
-    t12 = xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
-    xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t12));
+L_100fbcef:;
+    ((struct o_100fbc30_v18 *)esi)->f_4 = (uint16_t)(((struct o_100fbc30_v18 *)esi)->f_4 | ((uint8_t)eax));
+    t12 = arg3->f_4;
+    ((struct o_100fbc30_v18 *)esi)->f_0 = t12;
     *out_edx = edx;
     return (eax & 0xffff0000u) | 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define send_do_DebugReqCharSend(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) send_do_DebugReqCharSend((a0), (struct o_100fbc30_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

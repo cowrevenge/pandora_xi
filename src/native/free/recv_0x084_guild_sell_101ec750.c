@@ -33,12 +33,12 @@ uint32_t recv_0x084_guild_sell(struct o_101ec660_0 *arg3, uintptr_t in_df, uint3
 #define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(uint32_t *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(uint32_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10077ed0_v112 *)(uintptr_t)(xi_my + (-84)))
+#define l_54 (*(struct o_10077ed0_v111 *)(uintptr_t)(xi_my + (-84)))
 #else
     uintptr_t l_60;
     uint32_t l_5c;
     uint32_t l_58;
-    struct o_10077ed0_v112 l_54;
+    struct o_10077ed0_v111 l_54;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ecx = 0u;
@@ -68,7 +68,7 @@ uint32_t recv_0x084_guild_sell(struct o_101ec660_0 *arg3, uintptr_t in_df, uint3
     *out_ebx = (uintptr_t)arg3;
     *out_eax = in_eax;
     *out_edx = in_edx;
-    t1 = ChatLog_AddMessage7Code37B(92, g_10578158, 0x9bu, 0u, in_df, in_ebp, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, 0x9bu, 0u, 0u, out_eax, out_edx, 0u);
+    t1 = ChatLog_AddMessage7Code37B(-100, (uintptr_t)g_10578158, 0x9bu, 0u, in_df, in_ebp, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, 0x9bu, 0u, 0u, out_eax, out_edx, 0u);
     t2 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t2;
@@ -84,7 +84,7 @@ L_101ec77a:;
     *out_ebx = (uintptr_t)arg3;
     *out_eax = (uint32_t)eax;
     *out_edx = in_edx;
-    t3 = ChatLog_AddMessage7Code37B(-100, g_10578158, 0x82u, 0u, in_df, in_ebp, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, 0x82u, 0u, 0u, out_eax, out_edx, 0u);
+    t3 = ChatLog_AddMessage7Code37B(-100, (uintptr_t)g_10578158, 0x82u, 0u, in_df, in_ebp, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, 0x82u, 0u, 0u, out_eax, out_edx, 0u);
     t4 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t4;
@@ -138,7 +138,7 @@ L_101ec799:;
         *out_ebx = (uintptr_t)arg3;
         *out_eax = (uint32_t)eax;
         *out_edx = edx;
-        t7 = ChatLog_AddMessage7Code37B(-100, g_10578158, 0x84u, 0u, in_df, in_ebp, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, 0x84u, 0u, 0u, out_eax, out_edx, 0u);
+        t7 = ChatLog_AddMessage7Code37B(-100, (uintptr_t)g_10578158, 0x84u, 0u, in_df, in_ebp, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, 0x84u, 0u, 0u, out_eax, out_edx, 0u);
         t8 = (*out_edx);
         eax = t7;
         edx = t8;

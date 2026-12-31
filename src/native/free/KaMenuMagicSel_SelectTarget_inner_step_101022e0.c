@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KaMenuMagicSel_SelectTarget_inner_step_101022e0.h"
 
-uint32_t KaMenuMagicSel_SelectTarget_inner_step(uint16_t *arg4, uint32_t arg1, uint32_t arg2, uintptr_t arg3)
+uint32_t KaMenuMagicSel_SelectTarget_inner_step(uint16_t *arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
     uint32_t eax;
     uint32_t ecx;
@@ -33,7 +33,7 @@ L_10102308:;
         eax = arg1;
         goto L_10102334;
     }
-    if (((uint32_t)arg3 & 0x20u) != 0u)
+    if ((arg3 & 0x20u) != 0u)
     {
         eax = arg1;
         goto L_10102334;
@@ -63,4 +63,4 @@ L_10102334:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaMenuMagicSel_SelectTarget_inner_step(a0, a1, a2, a3) KaMenuMagicSel_SelectTarget_inner_step((uint16_t *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3))
+#define KaMenuMagicSel_SelectTarget_inner_step(a0, a1, a2, a3) KaMenuMagicSel_SelectTarget_inner_step((uint16_t *)(uintptr_t)(a0), (a1), (a2), (a3))

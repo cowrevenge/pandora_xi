@@ -21,7 +21,7 @@ uint32_t eax;
     XI_GLOBAL(uint8_t, 0x1047fab8u) = (uint8_t)(0u);
 ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
-    t1 = (uint32_t)(uintptr_t)(XiAtelBuff_fn_100977f0((struct XiAtelBuff *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, in_edx, in_esi, (pnx_esp - 0x4u), &pnx_callee_edx));
+    t1 = (uint32_t)(uintptr_t)(XiAtelBuff_fn_100977f0((struct XiAtelBuff *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, in_edx, in_esi, (pnx_sp0_src - 0x10u), &pnx_callee_edx));
     if ((uint8_t)t1 != 0u)
     {
         eax = t1;

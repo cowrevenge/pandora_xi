@@ -96,7 +96,7 @@ E_10261bd0:;
         t12 = arg2->f_10;
         self->f_10 = t12;
         l_1c = (uintptr_t)(&arg2->f_18);
-        (XI_AT(-32) CBaseList_AddTail_list((struct o_10269d90_0 *)(&self->f_18), (uintptr_t)(&arg2->f_18), (uint32_t)(*out_edx), 0u, (uintptr_t)(&arg2->f_18), &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-32) CBaseList_AddTail_list((struct o_10269320_v190 *)(&self->f_18), (uintptr_t)(&arg2->f_18), (uint32_t)(*out_edx), 0u, (uintptr_t)(&arg2->f_18), &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     else
     {

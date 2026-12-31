@@ -41,7 +41,7 @@ void SkyDome_AddScaledWordsSaturated(struct o_1003df90_0 *self, uintptr_t arg_0x
     t1 = (uint32_t)((int16_t)((struct o_1003e450_2 *)arg_0x4)->f_2);
     t2 = g_1047bfa8;
     t3 = ((struct o_1003e450_2 *)arg_0x4);
-    d4 = (double)((struct o_10056850_v42 *)g_1047bfa8)->f_eb0;
+    d4 = (double)((struct o_10040220_v651 *)g_1047bfa8)->f_eb0;
     arg_0x4 = t1;
     *out_ecx = t1;
     d5 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * d4);

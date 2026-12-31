@@ -4,7 +4,7 @@
 #include "YkWndPartyLeader1SubE_wraps_send_0x0DB_config_language_100e4910.h"
 #include "config_get_value_10193850.h"
 
-void YkWndPartySolo1_fn_10205a60(struct YkWndPartySolo1 *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndPartySolo1_fn_10205a60(struct YkWndPartySolo1 *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -68,5 +68,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t8;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

@@ -6,7 +6,7 @@
 #include "YkWindows_InitFields1CTo3C_101ec3c0.h"
 #include "menu_do_GetCurPos_1014b900.h"
 
-void menu_fp_info_OnCalc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_fp_info_OnCalc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
@@ -67,7 +67,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     xi_st32(XI_PTR(unsigned char *, t7) + (48), (uint32_t)(0x1014b8c0u));
     *out_esi = in_esi;
     *out_edx = t6;
-    return;
+    return t7;
 L_1014b84a: ;
 E_1014b84a:
     *out_edx = edx;
@@ -80,5 +80,5 @@ L_1014b855: ;
 E_1014b855:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

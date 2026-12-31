@@ -11,7 +11,7 @@ void TargetMenu_global_state_small(uintptr_t *out_eax)
         if (uVar1 == 1)
         {
             uVar1 = 0;
-            if (g_10482fa2 < 5000)
+            if (g_10482fa2.f_0 < 5000)
             {
                 goto L_10141b1b;
             }
@@ -19,7 +19,7 @@ void TargetMenu_global_state_small(uintptr_t *out_eax)
         else
         {
             uVar1 = uVar1 - 2;
-            if ((uVar1 != 0) || (g_10482fa2 < 10000))
+            if ((uVar1 != 0) || (g_10482fa2.f_0 < 10000))
             {
             L_10141b1b:;
                 *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)(uVar1 & 0xffffff00)) & 0xffu));

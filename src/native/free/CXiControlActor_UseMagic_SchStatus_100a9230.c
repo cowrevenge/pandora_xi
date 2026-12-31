@@ -21,7 +21,7 @@
 #include "YmTask_fn_100748f0_100748f0.h"
 #include "operator_delete_10311bf0.h"
 
-void CXiControlActor_UseMagic_SchStatus(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CXiControlActor_UseMagic_SchStatus(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -186,7 +186,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
 E_100a925c:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-    t6 = (CXiSchStatus_Destructor(XI_CAST(unsigned char *, edi), eax, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t6 = CXiSchStatus_Destructor(XI_CAST(unsigned char *, edi), eax, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(edi));
@@ -197,7 +197,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     *out_edi = xi_ld32(pnx_sp0 + (-32));
     *out_ebp = xi_ld32(pnx_sp0 + (-24));
     *out_edx = t10;
-    return;
+    return t9;
 L_100a9276: ;
 E_100a9276:
     *out_eax = eax;
@@ -438,7 +438,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     t45 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0x3cu, 4u, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t46 = (*out_edx);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-    t47 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t45), t46, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t47 = YmTask_fn_100748f0(XI_CAST(struct YmTask *, t45), t46, (uint32_t *)(uintptr_t)(out_edx));
     t48 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
@@ -464,7 +464,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     *out_edi = xi_ld32(pnx_sp0 + (-32));
     *out_ebp = xi_ld32(pnx_sp0 + (-24));
     *out_edx = t50;
-    return;
+    return t49;
 L_100a9384: ;
 E_100a9384:
     ebx = arg_0x4;
@@ -543,7 +543,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(0x100a8fb0u));
     *out_edx = t55;
-    t56 = (YmResource_fn_100710f0(0u, XI_CAST(struct YmResource *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), 0x100a8fb0u, esi, t55, t54, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t56 = YmResource_fn_100710f0(0u, XI_CAST(struct YmResource *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), t54, 0x100a8fb0u, esi, t55, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t57 = (*out_edx);
     eax = t56;
     edx = t57;
@@ -554,5 +554,5 @@ E_100a94f2:
     *out_edi = xi_ld32(pnx_sp0 + (-32));
     *out_ebp = xi_ld32(pnx_sp0 + (-24));
     *out_edx = edx;
-    return;
+    return eax;
 }

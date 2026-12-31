@@ -3,7 +3,7 @@
 #include "CMoProcessor_fn_1006cfa0_1006cfa0.h"
 #include "fn_103134c6_103134c6.h"
 
-void CMoProcessor_fn_1006cfa0(struct CMoProcessor *self, uint32_t arg1, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t CMoProcessor_fn_1006cfa0(struct CMoProcessor *self, uint32_t arg1, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -57,7 +57,7 @@ uint32_t ecx;
 ;
         *out_edx = (in_edx & 0xffffff00u) | (uint8_t)(ecx | 1u);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        fn_103134c6(0x1006d090u, 0u, edx, 0u, ecx, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        fn_103134c6(0x1006d090u, 0u, edx, 0u, ecx, (pnx_sp0_src - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
         t1 = (*out_edx);
         edx = t1;
     }
@@ -66,5 +66,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     ecx = 0x10u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     *out_edx = edx;
-    return;
+    return (uint32_t)(arg1 << 6u);
 }

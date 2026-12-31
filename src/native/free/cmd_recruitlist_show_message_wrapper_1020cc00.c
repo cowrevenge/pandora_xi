@@ -29,7 +29,7 @@ void cmd_recruitlist_show_message_wrapper(uint32_t arg2, uintptr_t in_eax, uintp
         edx = t1;
     }
     *out_edx = edx;
-    (void)XI_CALL_AT(0, (uintptr_t)((struct o_n9007 *)(*((uintptr_t *)ecx)))->f_74, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)(*((uintptr_t *)ecx)), (uintptr_t)((uintptr_t *)ecx), (uintptr_t)edx);
+    (void)XI_CALL_AT(0, (uintptr_t)((struct o_101d1e90_v190 *)(*((uintptr_t *)ecx)))->f_74, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)(*((uintptr_t *)ecx)), (uintptr_t)((uintptr_t *)ecx), (uintptr_t)edx);
     return;
 L_1020cc22:;
     return;

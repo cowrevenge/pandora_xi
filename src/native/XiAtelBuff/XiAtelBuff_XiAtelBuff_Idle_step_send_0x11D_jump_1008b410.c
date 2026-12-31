@@ -36,7 +36,7 @@ uint32_t eax;
             else
             {
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t3 = send_0x11D_jump(XI_CAST(unsigned char *, (*out_ecx)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+                t3 = send_0x11D_jump(XI_CAST(unsigned char *, (*out_ecx)), edx, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
                 eax = t3;
             }
         }

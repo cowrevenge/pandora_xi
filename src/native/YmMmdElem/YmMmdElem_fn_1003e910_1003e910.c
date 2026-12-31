@@ -22,11 +22,11 @@ void YmMmdElem_fn_1003e910(uint32_t *param_1, uint32_t param_2, uint32_t param_3
 ;
         }
     psVar1 = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 68u)) + (uint32_t)(*(uint16_t *)((char *)(param_4) + 368u)) * 4));
-        *out_eax = (TexRef_SetTexture(XI_CAST(unsigned char *, (*out_ecx)), 0u, (pnx_esp - 0x8u)), 0u);
-        *out_eax = YmMmdElem_fn_1003e9a0(XI_CAST(struct YmMmdElem *, (*out_ecx)), 0u, (*out_edx), 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx);
+        *out_eax = (TexRef_SetTexture(XI_CAST(unsigned char *, (*out_ecx)), 0u, (pnx_sp0_src - 0x14u)), 0u);
+        *out_eax = YmMmdElem_fn_1003e9a0(XI_CAST(struct YmMmdElem *, (*out_ecx)), 0u, (*out_edx), 0u, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ecx, out_edx);
         pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772))) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772))), 0xeu, 0u);
         if ((*(uint32_t *)((char *)(param_1) + 60u)) != 0) {
-          *out_eax = (CMoVuElem_Draw(XI_CAST(unsigned char *, (int)xi_ld16(XI_PTR(unsigned char *, psVar1) + (2))), xi_ld16(XI_PTR(unsigned char *, psVar1) + (0)) * 2, 4, 0, 4, 0u, (pnx_esp - 0x18u), &pnx_callee_ebx, &pnx_callee_ecx, out_edx), 0u);
+          *out_eax = (CMoVuElem_Draw((uint32_t)((*out_ecx)), 0, (uint32_t)((int)xi_ld16((uint32_t)(psVar1 + 2u * (uint32_t)(1)))), (uint32_t)(xi_ld16((uint32_t)psVar1) * 2), 4, 0u, (pnx_esp - 0x18u), &pnx_callee_ebx, &pnx_callee_ecx, out_edx), 0u);
         }
       }
       return;

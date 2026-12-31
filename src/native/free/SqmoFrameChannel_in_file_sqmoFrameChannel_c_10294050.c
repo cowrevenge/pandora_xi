@@ -18,21 +18,21 @@ void SqmoFrameChannel_in_file_sqmoFrameChannel_c(struct o_10294050_0 *param_1, u
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    if (param_1->a_0[0].f_2c != 0)
+    if (param_1->a_0[11] != 0)
     {
-        *out_eax = ((uint32_t)sqMemFree(-16, (*out_eax), (uintptr_t)(&g_103bb558), 97u, 0u, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = ((uint32_t)sqMemFree(-20, (*out_eax), (uintptr_t)(&g_103bb558), 97u, 0u, out_eax, &pnx_callee_ecx, out_edx));
     }
-    if (param_1->a_0[0].f_30 != 0)
+    if (param_1->a_0[12] != 0)
     {
-        *out_eax = ((uint32_t)sqMemFree(-16, param_1->a_0[0].f_30, (uintptr_t)(&g_103bb558), 100, 0u, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = ((uint32_t)sqMemFree(-20, param_1->a_0[48], (uintptr_t)(&g_103bb558), 100, 0u, out_eax, &pnx_callee_ecx, out_edx));
     }
-    if (param_1->a_0[0].f_34 != 0)
+    if (param_1->a_0[13] != 0)
     {
-        *out_eax = ((uint32_t)sqMemFree(-16, param_1->a_0[0].f_34, (uintptr_t)(&g_103bb558), 0x67, 0u, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = ((uint32_t)sqMemFree(-20, param_1->a_0[52], (uintptr_t)(&g_103bb558), 0x67, 0u, out_eax, &pnx_callee_ecx, out_edx));
     }
-    if (param_1->a_0[0].f_38 != 0)
+    if (param_1->a_0[14] != 0)
     {
-        *out_eax = ((uint32_t)sqMemFree(-16, param_1->a_0[0].f_38, (uintptr_t)(&g_103bb558), 0x6a, 0u, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = ((uint32_t)sqMemFree(-20, param_1->a_0[56], (uintptr_t)(&g_103bb558), 0x6a, 0u, out_eax, &pnx_callee_ecx, out_edx));
     }
     return;
 }

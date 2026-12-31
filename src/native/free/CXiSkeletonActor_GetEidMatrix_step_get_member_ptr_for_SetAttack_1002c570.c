@@ -15,7 +15,7 @@
 extern uintptr_t KzObject_KzObject_get_bone_matrix(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define KzObject_KzObject_get_bone_matrix(sp, ...) (KzObject_KzObject_get_bone_matrix)(__VA_ARGS__)
 #endif
-uint32_t CXiSkeletonActor_GetEidMatrix_step_get_member_ptr_for_SetAttack(struct o_1002c520_0 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uintptr_t *out_edx)
+uint32_t CXiSkeletonActor_GetEidMatrix_step_get_member_ptr_for_SetAttack(struct o_100231c0_0 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -58,7 +58,7 @@ L_1002c58f:;
     }
     eax = (uintptr_t)(&((struct o_1002c400_v15 *)ecx)->f_4);
 L_1002c5a0:;
-    t3 = ((uint32_t)KzObject_KzObject_get_bone_matrix(-12, (uintptr_t)(*((struct o_1002c400_t3 **)eax)), arg2, arg3, edx, 0u, &pnx_callee_eax, out_edx));
+    t3 = ((uint32_t)KzObject_KzObject_get_bone_matrix(-20, (uintptr_t)(*((struct o_1002c400_t3 **)eax)), arg2, arg3, edx, 0u, &pnx_callee_eax, out_edx));
     return t3;
     return (uint32_t)eax;
 }
@@ -66,4 +66,4 @@ L_1002c5a0:;
 #undef KzObject_KzObject_get_bone_matrix
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiSkeletonActor_GetEidMatrix_step_get_member_ptr_for_SetAttack(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) CXiSkeletonActor_GetEidMatrix_step_get_member_ptr_for_SetAttack((struct o_1002c520_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6)))
+#define CXiSkeletonActor_GetEidMatrix_step_get_member_ptr_for_SetAttack(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) CXiSkeletonActor_GetEidMatrix_step_get_member_ptr_for_SetAttack((struct o_100231c0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6)))

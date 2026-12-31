@@ -10,7 +10,7 @@
 #include "color_modulate_argb_101200b0.h"
 #include "free_strlwr_10315ae8_10315ae8.h"
 
-void Cell_DrawTransformed(uint32_t pnx_entry, unsigned char *self, uint32_t arg19, uint32_t arg20, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t Cell_DrawTransformed(uint32_t pnx_entry, unsigned char *self, uint32_t arg19, uint32_t arg20, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -127,7 +127,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t9;
-    return;
+    return t8;
 L_1011ee30: ;
 E_1011ee30:
     if (xi_ld32(XI_PTR(unsigned char *, eax) + (64)) == 0u)
@@ -226,7 +226,7 @@ E_1011ef02:
         t30 = xi_ld32(pnx_sp0 + (-40));
         *out_ebx = ebx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-        (Cell_DrawQuadBlended(XI_CAST(unsigned char *, t30), t29, 1u, arg20 & 3u, t28, t27, ebx, edi, t30, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (Cell_DrawQuadBlended(XI_CAST(unsigned char *, t30), t28, t27, t29, 1u, (uint32_t)(arg20 & 3u), ebx, edi, t30, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     }
     else
     {
@@ -263,5 +263,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
     *out_edi = edi;
     *out_ebp = ebp;
     *out_edx = t33;
-    return;
+    return t32;
 }

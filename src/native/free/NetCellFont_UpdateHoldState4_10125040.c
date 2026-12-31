@@ -2,6 +2,7 @@
 #define XI_TYPED
 #include "NetCellFont_UpdateHoldState4_10125040.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "mouse_wheel_mode_is_camera_1025e070.h"
 
 /* not converted yet: CTkInputCtrl_fn_10123a70 */
 #ifdef XI_JUDGE32
@@ -14,13 +15,6 @@
 #else
 extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkInputCtrl_fn_10123a70(sp, ...) (CTkInputCtrl_fn_10123a70)(__VA_ARGS__)
-#endif
-/* not converted yet: mouse_wheel_mode_is_camera */
-#ifdef XI_JUDGE32
-#include "mouse_wheel_mode_is_camera_1025e070.h"
-#define mouse_wheel_mode_is_camera(a0) (mouse_wheel_mode_is_camera)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void mouse_wheel_mode_is_camera(uintptr_t *);
 #endif
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
@@ -40,7 +34,7 @@ uint32_t NetCellFont_UpdateHoldState4(uintptr_t self, uint32_t in_eax, uint32_t 
     uintptr_t eax;
     uint32_t ebx;
     uintptr_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uintptr_t edx;
     uintptr_t loc_4;
     uintptr_t t1;
@@ -117,7 +111,7 @@ L_10125071:;
     eax = xi_fsw(d4, (double)g_103295d8, (*pnx_top), 0u, in_fswx) & 0x4100u;
     *out_ebx = ebx;
     *out_edx = (uint32_t)edx;
-    t5 = CTkInputCtrl_fn_10123a70(-48, 0x3eu, edi, 4u, (*out_edx), edi, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+    t5 = CTkInputCtrl_fn_10123a70(-36, 4u, eax, 4u, (*out_edx), edi, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (((uint8_t)t5) == 0u)
@@ -150,7 +144,7 @@ L_10125071:;
     loc_4 = (uint32_t)((int16_t)t12);
 L_101250d4:;
     *out_ebx = ebx;
-    t16 = CTkInputCtrl_fn_10123a70(-48, 0x3eu, edi, 4u, (*out_edx), edi, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+    t16 = CTkInputCtrl_fn_10123a70(-36, 4u, eax, 4u, (*out_edx), edi, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
     if (((uint8_t)t16) != 1u)
     {
         eax = t16;
@@ -190,7 +184,7 @@ L_1012512a:;
         goto L_1012506a;
     }
     eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10125040_0 *)self)->a_34[33];
-    if (((struct o_1022dad0_v1 *)g_10456a28)->f_0 != 0x60u)
+    if (((struct o_10001240_v326 *)g_10456a28)->f_0 != 0x60u)
     {
         goto L_1012506a;
     }
@@ -211,7 +205,6 @@ L_101250cd:;
 }
 
 #undef CTkInputCtrl_fn_10123a70
-#undef mouse_wheel_mode_is_camera
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */

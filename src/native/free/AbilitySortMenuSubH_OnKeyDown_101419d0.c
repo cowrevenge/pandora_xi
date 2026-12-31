@@ -15,18 +15,18 @@ uint32_t AbilitySortMenuSubH_OnKeyDown(struct o_1006d9c0_v116 *self, uint32_t ar
         eax = ((uint32_t)((int16_t)arg1)) - 6u;
         goto L_10141a10;
     }
-    ((struct o_101618b0_v0 *)g_1062193c)->f_59 = (uint8_t)1u;
+    ((struct o_1012e030_v23 *)g_1062193c)->f_59 = (uint8_t)1u;
     t1 = g_10621940;
     ((struct o_10129b40_v3 *)t1)->f_59 = (uint8_t)1u;
     *out_edx = t1;
-    return 1u;
+    return eax;
 L_101419f7:;
     if (((uint16_t)arg2) != 1u)
     {
         goto L_10141a09;
     }
     self->f_24 = 1u;
-    return 1u;
+    return eax;
 L_10141a09:;
     self->f_24 = 2u;
     eax = 1u;

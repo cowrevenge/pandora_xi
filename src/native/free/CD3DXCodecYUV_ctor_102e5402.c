@@ -7,7 +7,7 @@
 
 uint32_t CD3DXCodecYUV_ctor(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
@@ -44,7 +44,7 @@ uint32_t eax = (*out_eax);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(uintptr_t)(self));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
-    *out_eax = (uint32_t)(uintptr_t)(CD3DXCodec_ctor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0u, 1u, eax, in_ebp, ebx, in_edi, in_edx, in_esi, (pnx_esp - 0x10u), 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    *out_eax = (uint32_t)(uintptr_t)(CD3DXCodec_ctor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 1u, 1u, eax, in_ebp, ebx, in_edi, in_edx, in_esi, (pnx_sp0_src - 0x24u), 0u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
     t3 = xi_ld32(self + (4152)) + 1u & 0xfffffffeu;
     t4 = xi_ld32(self + (4144));
@@ -63,7 +63,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
     xi_st32(self + (4240), (uint32_t)(1u));
     *out_eax = t5 << 4u;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t6 = Allocator_Generic(t5 << 4u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = Allocator_Generic(t5 << 4u, (pnx_sp0_src - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t6));
     t8 = xi_ld32(pnx_sp0 + (-40));
@@ -85,7 +85,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
         xi_st32(pnx_sp0 + (-48), (uint32_t)(0x10u));
         xi_st32(pnx_sp0 + (-52), (uint32_t)(eax));
         pnx_esp = pnx_sp0_src - 0x1cu;
-        *out_eax = vector_ctor_iterator(eax, 0x10u, ebx, 0x102d2a17u, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+        *out_eax = vector_ctor_iterator(0x102d2a17u, eax, 0x10u, ebx, edx, (pnx_sp0_src - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_edx);
         eax = xi_ld32(pnx_sp0 + (-20));
         edx = t9;

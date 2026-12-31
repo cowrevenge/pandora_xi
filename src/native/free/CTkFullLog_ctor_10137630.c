@@ -6,8 +6,8 @@
 void CTkFullLog_ctor(struct o_10137630_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     *out_esi = (*out_ecx);
-    (NetCellFont_ClearWords(((struct o_10024900_v209 *)(*out_ecx))), 0u);
     *out_ecx = 1u;
+    (NetCellFont_ClearWords(((struct o_10023290_v51 *)(*out_ecx))), 0u);
     param_1->f_e = (uint16_t)0xffff;
     param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1;
@@ -16,7 +16,7 @@ void CTkFullLog_ctor(struct o_10137630_0 *param_1, uintptr_t *out_eax, uintptr_t
     param_1->f_18 = (uint16_t)0;
     param_1->f_1a = (uint16_t)0;
     param_1->f_25 = (uint8_t)0;
-    param_1->a_0[0].f_0 = (uintptr_t)c_10333b68;
+    param_1->f_0 = (uintptr_t)c_10333b68;
     param_1->f_24 = (uint8_t)1;
     *out_eax = (uintptr_t)param_1;
     return;

@@ -14,13 +14,13 @@
 extern uintptr_t sqScript_TokenEquals(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define sqScript_TokenEquals(sp, ...) (sqScript_TokenEquals)(__VA_ARGS__)
 #endif
-void sqmdModel_ptr_list_find(struct o_10279a80_0 *param_1, struct o_10279910_3 *param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void sqmdModel_ptr_list_find(struct o_10279a80_0 *param_1, struct x_menu_conf1 *param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = 0u;
     uintptr_t iVar1;
-    uint32_t uVar2;
+    uintptr_t uVar2;
     uint32_t iVar3;
     iVar3 = 0;
     uVar2 = param_1->f_7c;
@@ -28,7 +28,7 @@ void sqmdModel_ptr_list_find(struct o_10279a80_0 *param_1, struct o_10279910_3 *
     {
         do
         {
-            if ((((int32_t)param_1->f_74[(int32_t)iVar3]) == param_3) && (iVar1 = sqScript_TokenEquals(-12, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)param_2, param_1->f_70[(int32_t)iVar3], 0u, (*out_edx), (uintptr_t)param_2, &pnx_callee_ecx, out_edx), iVar1 == 0))
+            if ((((int32_t)param_1->f_74[(int32_t)iVar3]) == param_3) && (iVar1 = sqScript_TokenEquals(-28, (uintptr_t)((void *)(*out_ecx)), param_1->f_70[(int32_t)iVar3], (*out_eax), 0u, (*out_edx), (uintptr_t)param_2, &pnx_callee_ecx, out_edx), iVar1 == 0))
             {
                 *out_eax = 0xff;
                 return;
@@ -38,11 +38,11 @@ void sqmdModel_ptr_list_find(struct o_10279a80_0 *param_1, struct o_10279910_3 *
         }
         while (iVar3 < ((int)uVar2));
     }
-    *out_eax = (uint32_t)(uVar2 & 0xffffff00);
+    *out_eax = (uint32_t)((uint32_t)uVar2 & 0xffffff00);
     return;
 }
 
 #undef sqScript_TokenEquals
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdModel_ptr_list_find(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) sqmdModel_ptr_list_find((struct o_10279a80_0 *)(uintptr_t)(a0), (struct o_10279910_3 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define sqmdModel_ptr_list_find(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) sqmdModel_ptr_list_find((struct o_10279a80_0 *)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

@@ -183,7 +183,7 @@ uintptr_t png_read_filter_row(struct o_102c3756_1 *a0, struct o_102c69ef_1 *a1, 
         }
         return eax;
     }
-    (png_warning(-12, 0x0u, (uintptr_t)a0, (uintptr_t)(&g_103c9498), eax, in_esi, in_esi, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (png_warning(-32, 0x0u, (uintptr_t)a0, (uintptr_t)(&g_103c9498), eax, in_esi, in_esi, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     a2[0] = (uint8_t)0u;
     return eax;
 }

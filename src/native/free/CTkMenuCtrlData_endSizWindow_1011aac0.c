@@ -16,6 +16,6 @@ uint32_t CTkMenuCtrlData_endSizWindow(uint32_t in_eax, uint32_t in_edi, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    return (uint32_t)((KO_MapLocation_fn_10009dc0(0u, XI_CAST(struct KO_MapLocation *, 0u), (*out_ecx), 273554288u, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi), pnx_callee_eax));
+    return (uint32_t)(KO_MapLocation_fn_10009dc0(0u, (*out_ecx), 273554288u, 273554288u, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi));
 /* COW_LIFTED END */
 }

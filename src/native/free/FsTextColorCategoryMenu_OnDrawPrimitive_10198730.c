@@ -3,7 +3,7 @@
 #include "FsTextColorCategoryMenu_OnDrawPrimitive_10198730.h"
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 
-void FsTextColorCategoryMenu_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsTextColorCategoryMenu_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
@@ -101,7 +101,7 @@ E_10198783:
                 *out_edi = (uint32_t)(uintptr_t)(self);
                 *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
                 pnx_esp = pnx_sp0_src - 0x20u;
-                t4 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), loc_10, 1u, 1u, ebx, 0u, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+                t4 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), loc_10, 1u, ebx, 0u, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(0x80808080u));
                 t5 = xi_ld32(XI_PTR(unsigned char *, ebp + xi_ld32(self + (24))));
                 xi_st32(pnx_sp0 + (-40), (uint32_t)(t5));
@@ -165,5 +165,5 @@ E_101987f3:
     *out_edi = loc_18;
     *out_ebp = ebp;
     *out_edx = edx;
-    return;
+    return eax;
 }

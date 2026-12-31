@@ -5,7 +5,7 @@
 #include "KaWindow_Draw_10234ab0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void CTkMenuCtrlData_GetWindowLocateCompen(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkMenuCtrlData_GetWindowLocateCompen(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -112,7 +112,7 @@ E_1011a2b7:
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-        t7 = CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+        t7 = CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_sp0_src - 0x24u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_edx);
         eax = t7;
         edx = t8;
@@ -132,7 +132,7 @@ E_1011a2cb:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t13 = KaWindow_Draw(XI_CAST(unsigned char *, arg1), t12, t11, cow_f2bits((double)(float)d10), cow_f2bits((double)(float)d9), 0x80808080u, 0u, 0u, (pnx_esp - 0x20u), t12, cow_f2bits((double)(float)d10), cow_f2bits((double)(float)d9), 0u, pnx_st, pnx_top, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t13 = KaWindow_Draw(XI_CAST(unsigned char *, arg1), cow_f2bits((double)(float)d9), 0x80808080u, 0u, t11, cow_f2bits((double)(float)d10), 0u, 0u, (pnx_esp - 0x20u), t12, cow_f2bits((double)(float)d10), cow_f2bits((double)(float)d9), 0u, pnx_st, pnx_top, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     eax = t13;
@@ -204,7 +204,7 @@ E_1011a387:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(ebx));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    (KaWindow_Draw(XI_CAST(unsigned char *, arg1), ebx, edi, loc_2c, loc_28, loc_24, loc_20, 0u, (pnx_esp - 0x20u), ebx, loc_2c, loc_28, 0u, pnx_st, pnx_top, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (KaWindow_Draw(XI_CAST(unsigned char *, arg1), loc_28, loc_24, loc_20, edi, loc_2c, ebx, 0u, (pnx_esp - 0x20u), ebx, loc_2c, loc_28, 0u, pnx_st, pnx_top, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t26 = (*out_ecx);
     t27 = (*out_edx);
     ecx = t26;
@@ -224,5 +224,5 @@ E_1011a3a2:
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));
     *out_ebp = xi_ld32(pnx_sp0 + (-16));
-    return;
+    return eax;
 }

@@ -3,7 +3,7 @@
 #include "CMoProcessor_fn_100700a0_100700a0.h"
 #include "pnx_simd.h"
 
-void CMoProcessor_fn_100700a0(struct CMoProcessor *self, uint32_t arg1, uint32_t edi, uint32_t esi, uint32_t in_eax)
+uint32_t CMoProcessor_fn_100700a0(struct CMoProcessor *self, uint32_t arg1, uint32_t edi, uint32_t esi, uint32_t in_eax)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -17,5 +17,5 @@ void CMoProcessor_fn_100700a0(struct CMoProcessor *self, uint32_t arg1, uint32_t
     { /* movaps xmm3, xmmword ptr [esi + 0x30] */ uint32_t A = (uint32_t)(uintptr_t)(self) + 0x840u; pnx_xmm[3] = pnx_ld128(A); }
     { /* movaps xmmword ptr [edi + 0x20], xmm2 */ uint32_t A = arg1 + 0x20u; pnx_st128(A, pnx_xmm[2]); }
     { /* movaps xmmword ptr [edi + 0x30], xmm3 */ uint32_t A = arg1 + 0x30u; pnx_st128(A, pnx_xmm[3]); }
-    return;
+    return in_eax;
 }

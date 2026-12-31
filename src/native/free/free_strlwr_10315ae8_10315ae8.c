@@ -164,7 +164,7 @@ E_10315b41:
             xi_st32(pnx_sp0 + (-24), (uint32_t)(0x13u));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-            *out_eax = (free_lock_1031d016(0u, XI_CAST(unsigned char *, ecx), 0x13u, ebp, ebx, edi, edx, esi, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+            *out_eax = free_lock_1031d016(0u, XI_CAST(unsigned char *, ecx), 0x13u, ebp, ebx, edi, edx, esi, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t12 = (*out_edx);
             edx = t12;
 E_10315b48:
@@ -318,7 +318,7 @@ E_10315c0c:
             *out_ebx = ebx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-            *out_eax = (fn_10312eed(XI_CAST(unsigned char *, ecx), t44, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            *out_eax = fn_10312eed(XI_CAST(unsigned char *, ecx), t44, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t45 = (*out_edx);
             edx = t45;
 E_10315c14:

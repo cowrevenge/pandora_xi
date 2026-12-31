@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "YmSoundElem_shutdown_stream_step_sound_stream_thread_stop_10245d50.h"
 #include "operator_delete_10311bf0.h"
-
-/* not converted yet: sound_stream_thread_stop */
-#ifdef XI_JUDGE32
 #include "sound_stream_thread_stop_10245db0.h"
-#ifdef XI_STACK
-#define sound_stream_thread_stop(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) (sound_stream_thread_stop)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
-#else
-#define sound_stream_thread_stop(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) (sound_stream_thread_stop)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
-#endif
-#else
-extern void sound_stream_thread_stop(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sound_stream_thread_stop(sp, ...) (sound_stream_thread_stop)(__VA_ARGS__)
-#endif
+
 /* not converted yet: YmSoundElem_do_forward_indirect_a */
 #ifdef XI_JUDGE32
 #include "YmSoundElem_do_forward_indirect_a_1024be00.h"
@@ -37,7 +26,7 @@ void YmSoundElem_shutdown_stream_step_sound_stream_thread_stop(struct o_10245d50
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_n7443 **t1;
+    struct o_n16112 **t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t2;
@@ -63,7 +52,7 @@ void YmSoundElem_shutdown_stream_step_sound_stream_thread_stop(struct o_10245d50
         else
         {
             *out_eax = (uintptr_t)((struct o_10245d50_v1 *)eax);
-            t1 = (sound_stream_thread_stop(-8, 0x0u, (uintptr_t)self, (uintptr_t)((struct o_10245d50_v1 *)eax), in_ebx, in_edi, in_edx, in_esi, in_ebx, in_edi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), ((struct o_n7443 **)(*out_eax)));
+            t1 = ((XI_AT(-12) sound_stream_thread_stop(0u, (void *)self, (struct o_10245db0_2 *)((struct o_10245d50_v1 *)eax), in_ebx, in_edi, in_edx, in_esi, in_ebx, in_edi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), ((struct o_n16112 **)(*out_eax)));
             t2 = (*out_edx);
             eax = (uintptr_t)t1;
             edx = t2;
@@ -76,11 +65,11 @@ void YmSoundElem_shutdown_stream_step_sound_stream_thread_stop(struct o_10245d50
     else
     {
         ecx = g_106690b0;
-        *out_eax = (uintptr_t)((struct o_n7443 **)eax);
-        t3 = (YmSoundElem_do_forward_indirect_a(-8, 0x0u, ecx, (uintptr_t)((struct o_n7443 **)eax), in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+        *out_eax = (uintptr_t)((struct o_n16112 **)eax);
+        t3 = (YmSoundElem_do_forward_indirect_a(-12, 0x0u, ecx, (uintptr_t)((struct o_n16112 **)eax), in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
         t4 = (*out_ecx);
         t5 = (*out_edx);
-        *out_eax = (XI_AT(-12) operator_delete(ecx, out_eax, out_ecx));
+        *out_eax = (XI_AT(-16) operator_delete(ecx, out_eax, out_ecx));
         t6 = (uint32_t)(*out_ecx);
         t7 = (*out_edx);
         ecx = t6;
@@ -106,7 +95,6 @@ void YmSoundElem_shutdown_stream_step_sound_stream_thread_stop(struct o_10245d50
     return;
 }
 
-#undef sound_stream_thread_stop
 #undef YmSoundElem_do_forward_indirect_a
 
 /* the judge's shim includes this file and calls it with 32-bit words */

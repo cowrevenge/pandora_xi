@@ -36,7 +36,7 @@ uint32_t YkWndSearchList_YkWndSearchList_wraps_AddMsg(uintptr_t *arg1, uintptr_t
     *out_eax = (uintptr_t)arg1;
     t1 = ((uint32_t)YkWndSearchList_wraps_AddMsg_shared_step((uintptr_t)ecx, (uintptr_t)arg1, 0u, in_edx));
     t2 = (*out_edx);
-    t3 = CTkMsgWinData_CTkMsgWinData_AddMsg(-8, g_10578158, 0x141u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0x141u, 0u, 0u, out_eax, out_edx, 0u);
+    t3 = CTkMsgWinData_CTkMsgWinData_AddMsg(-8, (uintptr_t)g_10578158, 0x141u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0x141u, 0u, 0u, out_eax, out_edx, 0u);
     return ((uint32_t)t3 & 0xffffff00u) | 1u;
 L_1020c439:;
     return (uint32_t)in_eax & 0xffffff00u;

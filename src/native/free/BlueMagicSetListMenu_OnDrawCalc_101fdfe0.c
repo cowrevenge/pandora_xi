@@ -42,7 +42,7 @@ uint32_t eax = in_eax;
         {
             *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (uint32_t)(uintptr_t)(menu_bluinven_fn_101fd290((struct menu_bluinven *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3cu), (pnx_esp - 0x8u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3cu), (uint32_t *)(uintptr_t)(out_edx)));
+    t3 = (uint32_t)(uintptr_t)(menu_bluinven_fn_101fd290((struct menu_bluinven *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3cu), (pnx_sp0_src - 0xcu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3cu), (uint32_t *)(uintptr_t)(out_edx)));
             t4 = (*out_edx);
             xi_st8(self + (22), (uint8_t)((uint8_t)t3));
             edx = t4;
@@ -105,7 +105,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     arg_0x4 = (uint32_t)(eax + 0x7081u);
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = (edx & 0xffffff00u) | (uint8_t)((t12 & 0xfu) ^ t13 << 4u);
-    return (uint32_t)(CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, (edx & 0xffffff00u) | (uint8_t)((t12 & 0xfu) ^ t13 << 4u)), t11, eax + 0x7081u, in_ebp, in_ebx, in_edi, (edx & 0xffffff00u) | (uint8_t)((t12 & 0xfu) ^ t13 << 4u), esi, in_ebp, in_edi, esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    return (uint32_t)(CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, (edx & 0xffffff00u) | (uint8_t)((t12 & 0xfu) ^ t13 << 4u)), t11, eax + 0x7081u, in_ebp, in_ebx, in_edi, (edx & 0xffffff00u) | (uint8_t)((t12 & 0xfu) ^ t13 << 4u), esi, in_ebp, in_edi, esi, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
 L_101fe09e: ;
     *out_edx = edx;
     return (uint32_t)(eax);

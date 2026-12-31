@@ -24,8 +24,8 @@ void sqxfXformTD_Create(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, ui
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     struct o_1026df00_v14 *uVar1;
-    uVar1 = ((struct o_1026df00_v14 *)sqMemPoolAlloc(-20, 0x0u, 0u, 1u, 124u, (uintptr_t)(&g_103b1040), 28u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    ((XI_AT(-8) sqxfXformTD_Init(((void *)(*out_ecx)), (struct o_1026df20_1 *)uVar1, (uint32_t)(*out_edx), out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    uVar1 = ((struct o_1026df00_v14 *)sqMemPoolAlloc(-24, 0x0u, 28u, 1u, 124u, (uintptr_t)(&g_103b1040), 28u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    ((XI_AT(-28) sqxfXformTD_Init(((void *)(*out_ecx)), (struct o_1026df20_1 *)uVar1, (uint32_t)(*out_edx), out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     *out_eax = (uintptr_t)uVar1;
     return;
 }

@@ -1,22 +1,25 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1010c950 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010c950.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FDtDataSet_fn_1010c950_1010c950.h"
 
-void FDtDataSet_fn_1010c950(struct o_1010c950_0 *self)
+void FDtDataSet_fn_1010c950(struct FDtDataSet *self, uint32_t pnx_sp0_src)
 {
-    XI_ENTER
-    uint32_t **ecx;
-    if (self->f_80c != 0)
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t ecx;
+    if (((uint32_t)(uintptr_t)self->field_0x80c) != 0u)
     {
-        ecx = self->f_80c;
-        XI_CALL_AT(0, (uintptr_t)(*(*ecx)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        ecx = ((uint32_t)(uintptr_t)self->field_0x80c);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
     }
-    self->f_80c = 0;
-    self->f_818 = (uint16_t)0u;
-    self->f_814 = 0u;
-    self->f_810 = 0u;
+    self->field_0x80c = (void *)(uintptr_t)(0u);
+;
+    self->field_0x818 = (uint16_t)(0u);
+;
+    self->field_0x814 = (uint32_t)(0u);
+;
+    self->field_0x810 = (uint32_t)(0u);
+;
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtDataSet_fn_1010c950(a0, a1) (XI_SP(a1) FDtDataSet_fn_1010c950((struct o_1010c950_0 *)(uintptr_t)(a0)))

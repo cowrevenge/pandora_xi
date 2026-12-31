@@ -7,7 +7,7 @@
 #include "YmResourceFile_FindFile_10072270.h"
 #include "YmResource_fn_10071060_10071060.h"
 
-void CXiSkeletonActor_ReverseFindRes(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CXiSkeletonActor_ReverseFindRes(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -263,7 +263,7 @@ E_100ce52b:
     *out_esi = t35;
     *out_edi = t36;
     *out_ebp = t34;
-    return;
+    return arg1;
 L_100ce53e: ;
 E_100ce53e:
     t7 = xi_ld32(pnx_sp0 + (-32)) + 1u;
@@ -480,7 +480,7 @@ E_100ce64e:
     *out_esi = t39;
     *out_edi = t40;
     *out_ebp = t38;
-    return;
+    return arg1;
 L_100ce661: ;
 E_100ce661:
     t22 = xi_ld32(pnx_sp0 + (-32)) + 1u;
@@ -639,5 +639,5 @@ E_100ce76c:
     *out_esi = t47;
     *out_edi = t48;
     *out_ebp = t46;
-    return;
+    return arg1;
 }

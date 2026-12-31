@@ -49,7 +49,7 @@ L_10129a08: ;
     ecx = 0xfu;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4cu);
-    t4 = CTkMsgWinData_CTkMsgWinData_line_passes_filter(xi_ld32(pnx_sp0 + (-72)), in_eax, in_edx, (pnx_esp - 0x44u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = CTkMsgWinData_CTkMsgWinData_line_passes_filter(xi_ld32(pnx_sp0 + (-72)), in_eax, in_edx, (pnx_sp0_src - 0x4cu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;

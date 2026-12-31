@@ -6,7 +6,7 @@
 #include "YkWndCombine_YkWndCombine_menu_tskill_101e1000.h"
 #include "YkWndItem_Open_101f23a0.h"
 
-void SynthFavoriteToggleMenu_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t SynthFavoriteToggleMenu_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -46,7 +46,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = YkWndCombine_YkWndCombine_menu_tskill(XI_CAST(struct YkWndCombine *, (XI_GLOBAL(uint32_t, 0x106634acu))), in_ebp, in_ebx, in_edi, edx, in_esi, in_zf, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     *out_edx = t4;
-    return;
+    return t3;
 L_101e29d4: ;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
@@ -61,5 +61,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t8;
 L_101e29f4: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

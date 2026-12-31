@@ -28,7 +28,7 @@ double d3;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0x42c80000u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
-    Env_FogDistanceFactor(XI_PTRP(unsigned char *, self), t1, 0u, (pnx_esp - 0x8u), t1, pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    Env_FogDistanceFactor(XI_PTRP(unsigned char *, self), t1, 0u, (pnx_sp0_src - 0x10u), t1, pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     d3 = xi_fpop(pnx_st, pnx_top);
     t4 = (self->field_0x1c);

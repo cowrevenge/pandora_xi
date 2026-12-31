@@ -19,7 +19,7 @@ void JkJobChangeRoot_JkJobChangeRoot_ctor_alt(struct x_JkJobChangeRoot *self, ui
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    self->f_0 = (struct o_10035fb0_v0 *)c_1033cca8;
+    self->f_0 = (struct o_100363b0_v12 *)c_1033cca8;
     if (g_10669144 == 0)
     {
         edx = in_edx;
@@ -46,7 +46,7 @@ void JkJobChangeRoot_JkJobChangeRoot_ctor_alt(struct x_JkJobChangeRoot *self, ui
             {
                 *out_eax = (uintptr_t)((uintptr_t *)eax);
                 *out_edx = edx;
-                t2 = ((XI_AT(-12) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)(*((uintptr_t *)eax)), in_edi, edx, in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+                t2 = (XI_AT(-12) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)(*((uintptr_t *)eax)), in_edi, edx, in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                 t3 = (*out_edx);
                 *out_edx = t3;
                 t4 = (XI_AT(-12) YmResource_fn_10071050((uintptr_t)((uintptr_t *)eax), 0u, 0u, &pnx_callee_ecx, out_edx));
@@ -57,7 +57,7 @@ void JkJobChangeRoot_JkJobChangeRoot_ctor_alt(struct x_JkJobChangeRoot *self, ui
             }
         }
     }
-    self->f_0 = (struct o_10035fb0_v0 *)c_10333360;
+    self->f_0 = (struct o_100363b0_v12 *)c_10333360;
     *out_edx = edx;
     CTkObject_dtor();
     return;

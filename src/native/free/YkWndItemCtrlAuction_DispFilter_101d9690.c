@@ -32,7 +32,7 @@ uint32_t eax;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(8));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t1 = (YkWndBazarSellCtrl_DispFilter_shared_step_a(arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), (pnx_esp - 0x10u)), 0u);
+    t1 = (YkWndBazarSellCtrl_DispFilter_shared_step_a(arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), (pnx_sp0_src - 0x1cu)), 0u);
     t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {

@@ -25,7 +25,7 @@ void XiModelActor_SetModel(uint32_t param_1, uint32_t param_2, uint32_t in_ebp, 
       *out_eax = (XiActor_SetModel(XI_CAST(uint32_t *, param_1), in_edi), 0u);
       if ((param_2 != (uint32_t)0x0) && (xi_ld32(XI_PTR(unsigned char *, param_2) + (0)) != 0)) {
         if (((uint8_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_2) + (0))) + (36)) & 0x7f) == 1) {
-          *out_eax = (CXiActor_SpawnResourceGenerators(0u, XI_CAST(unsigned char *, 0u), in_esi, in_edi, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+          *out_eax = CXiActor_SpawnResourceGenerators(0u, XI_CAST(unsigned char *, in_esi), in_edi, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_esi, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         }
         *out_eax = (YmResource_AddRef((uint32_t)xi_ld32(XI_PTR(unsigned char *, param_2) + (0)), (*out_eax), (uint32_t)(uintptr_t)((uint32_t)xi_ld32(XI_PTR(unsigned char *, param_2) + (0))), (*out_edx), out_eax, out_edx), (*out_eax));
       }

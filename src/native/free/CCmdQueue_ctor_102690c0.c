@@ -14,7 +14,7 @@ uintptr_t CCmdQueue_ctor(struct o_102690c0_0 *self, uint32_t in_edi, uint32_t in
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_101a1790_v4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_1008a350_v69 *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_1c;
     uint32_t l_18;
@@ -22,7 +22,7 @@ uintptr_t CCmdQueue_ctor(struct o_102690c0_0 *self, uint32_t in_edi, uint32_t in
     uintptr_t l_10;
     uintptr_t l_c;
     uintptr_t l_8;
-    struct o_101a1790_v4 l_4;
+    struct o_1008a350_v69 l_4;
 #endif
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t t1;

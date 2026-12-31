@@ -4,7 +4,7 @@
 
 void YmDisgregaterProgElem_OnMove(struct o_1003ef90_0 *self, uint32_t in_edx)
 {
-    (void)XI_CALL((uintptr_t)self->f_0->a_0[21].f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self->f_0, (uintptr_t)self, (uintptr_t)in_edx);
+    (void)XI_CALL((uintptr_t)self->f_0->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self->f_0, (uintptr_t)self, (uintptr_t)in_edx);
     return;
 }
 

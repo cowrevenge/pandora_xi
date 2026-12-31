@@ -21,47 +21,47 @@ extern uintptr_t CTkMsgWinData_AddSystemString(uintptr_t, uintptr_t, uintptr_t, 
 #else
 extern void YkMyroom_YkMyroom_IsRent(uintptr_t *);
 #endif
-void YkWndItem_get_rent_message(struct x_CTkMsgWinData *in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YkWndItem_get_rent_message(struct o_1007e440_15 *in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    struct x_CTkMsgWinData *edx;
+    struct o_1007e440_15 *edx;
     uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;
-    struct x_CTkMsgWinData *t4;
+    struct o_1007e440_15 *t4;
     uintptr_t t5;
-    struct x_CTkMsgWinData *t6;
+    struct o_1007e440_15 *t6;
     uintptr_t t7;
     *out_ecx = g_106631d4;
     *out_edx = (uintptr_t)in_edx;
     t1 = g_106631d4;
     t2 = (YkMyroom_YkMyroom_IsRent(out_eax), (uint32_t)(*out_eax));
     t3 = (*out_ecx);
-    t4 = ((struct x_CTkMsgWinData *)(*out_edx));
+    t4 = ((struct o_1007e440_15 *)(*out_edx));
     if (((uint8_t)t2) != 0u)
     {
         goto L_101f2ddb;
     }
     ecx = t3;
     edx = t4;
-    if ((((struct o_101dcc50_2 *)arg_0x4)->f_11 & 0x40u) == 0u)
+    if ((((struct o_101ce7a0_v321 *)arg_0x4)->f_11 & 0x40u) == 0u)
     {
         goto L_101f2ddb;
     }
-    eax = (uintptr_t)((struct o_101dcc50_2 *)arg_0x4);
+    eax = (uintptr_t)((struct o_101ce7a0_v321 *)arg_0x4);
     *out_eax = eax;
     *out_edx = (uintptr_t)edx;
     t5 = XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)9u, (uintptr_t)0x128u);
-    t6 = ((struct x_CTkMsgWinData *)(*out_edx));
+    t6 = ((struct o_1007e440_15 *)(*out_edx));
     if (t5 == 0)
     {
         goto L_101f2ddb;
     }
     eax = t5;
     edx = t6;
-    t7 = g_10578158;
+    t7 = (uintptr_t)g_10578158;
     arg_0x4 = eax;
     *out_edx = (uintptr_t)edx;
     CTkMsgWinData_AddSystemString(0, (uintptr_t)edx, t7, 0u, 0u, 0u, 0u, 0u, 0u, (uintptr_t)edx, 0u, 0u, 0u, 0u, 0u, out_eax);
@@ -75,4 +75,4 @@ L_101f2ddb:;
 #undef YkMyroom_YkMyroom_IsRent
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItem_get_rent_message(a0, a1, a2, a3, a4, a5) (XI_SP(a1) YkWndItem_get_rent_message((struct x_CTkMsgWinData *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define YkWndItem_get_rent_message(a0, a1, a2, a3, a4, a5) (XI_SP(a1) YkWndItem_get_rent_message((struct o_1007e440_15 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

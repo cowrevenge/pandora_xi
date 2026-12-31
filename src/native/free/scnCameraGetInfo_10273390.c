@@ -11,7 +11,7 @@ void scnCameraGetInfo(uintptr_t param_1, uintptr_t *param_2, uintptr_t *param_3,
     }
     if (param_2 != 0)
     {
-        *param_2 = (uintptr_t)(&((struct o_1099b1d0 *)&g_1099b13c.p_94)->a_0[(int32_t)((uint32_t)param_1)]);
+        *param_2 = (uintptr_t)(&g_1099b1d0.a_0[(int32_t)((uint32_t)param_1)]);
     }
     if (param_3 != 0)
     {

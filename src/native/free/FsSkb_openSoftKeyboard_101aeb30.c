@@ -23,7 +23,7 @@ uint32_t loc_10;
         loc_10 = 0x1037a898u;
     }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), loc_10, 1u, 0u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), loc_10, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), loc_10, 1u, 0u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x14u), loc_10, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     if (arg1 == 0u) goto L_101aeb73;
     if (arg1 == 0u || (int32_t)arg1 < 0) goto L_101aeb7a;
     if ((int32_t)arg1 > 3) goto L_101aeb7a;

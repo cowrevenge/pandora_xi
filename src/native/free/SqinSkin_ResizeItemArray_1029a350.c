@@ -38,7 +38,7 @@ uint32_t SqinSkin_ResizeItemArray(struct o_1029a350_0 *arg1, uint32_t arg2, uint
         goto L_1029a38f;
     }
     t1 = arg1->a_0[3].f_8;
-    t2 = sqMemRealloc(-20, 0x0u, t1, t1, arg2 * 4u, (uintptr_t)(&g_103bc310), 0x195u, eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, t1, arg2 * 4u, (uintptr_t)(&g_103bc310), 0x195u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t2 = sqMemRealloc(-28, 0x0u, t1, 0x195u, arg2 * 4u, (uintptr_t)(&g_103bc310), 0x195u, eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, t1, arg2 * 4u, (uintptr_t)(&g_103bc310), 0x195u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     if (t2 == 0)
     {
         eax = t2;

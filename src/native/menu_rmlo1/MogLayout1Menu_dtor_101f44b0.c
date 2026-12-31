@@ -12,7 +12,7 @@ void MogLayout1Menu_dtor(struct o_101f44b0_0 *param_1, uint32_t esi, uint32_t ar
     param_1->a_0[0].f_0 = (uintptr_t)c_1033a6d0;
     if (g_10663790 != 0)
     {
-        *out_eax = (XI_AT(-8) operator_delete((uintptr_t)g_10663790, out_eax, &pnx_callee_ecx));
+        *out_eax = (XI_AT(-12) operator_delete((uintptr_t)g_10663790, out_eax, &pnx_callee_ecx));
         g_10663790 = 0;
     }
     param_1->a_0[0].f_0 = (uintptr_t)c_10333360;

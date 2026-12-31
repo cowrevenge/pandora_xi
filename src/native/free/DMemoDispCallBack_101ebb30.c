@@ -23,10 +23,10 @@ uintptr_t DMemoDispCallBack(uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, ui
     uintptr_t t4;
     *out_eax = arg1;
     *out_edx = in_edx;
-    t1 = CTkMsgWinData_AddSystemString(-8, g_10578158, arg1, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, out_eax);
+    t1 = CTkMsgWinData_AddSystemString(-8, (uintptr_t)g_10578158, arg1, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, out_eax);
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = CTkMsgWinData_AddSystemString(-8, g_10578158, arg2, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, out_eax);
+    t3 = CTkMsgWinData_AddSystemString(-8, (uintptr_t)g_10578158, arg2, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, out_eax);
     t4 = (*out_edx);
     *out_edx = t4;
     return t3;

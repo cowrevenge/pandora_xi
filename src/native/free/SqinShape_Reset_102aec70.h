@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void SqinShape_Reset(struct o_1021d290_1 *param_1, uintptr_t *out_eax);
+void SqinShape_Reset(uintptr_t param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define SqinShape_Reset(a0, a1) SqinShape_Reset((struct o_1021d290_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define SqinShape_Reset(a0, a1) SqinShape_Reset((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

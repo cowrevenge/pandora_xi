@@ -22,18 +22,18 @@ void XiSkeletonActor_CXiSkeletonActor_PrepareModelsOnce(struct o_1002c360_0 *par
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_edi = (*out_ecx);
+    *out_edi = (uintptr_t)((struct o_1002c360_9 *)(*out_ecx));
     uintptr_t piVar1;
     if (((param_1->f_30_1 & 4) == 0) && (piVar1 = (uintptr_t)(XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uintptr_t)param_1, out_eax), ((uint32_t *)(*out_eax))), (*((uint32_t *)piVar1)) != 0))
     {
         do
         {
-            *out_eax = (KzObject_fn_1002a3b0(-16, 0x0u, 0u, (*out_ecx), param_2, (uintptr_t)param_1, param_3, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+            *out_eax = (KzObject_fn_1002a3b0(-32, 0x0u, (uintptr_t)((struct o_1002c360_9 *)(*out_ecx)), param_2, (uintptr_t)param_1, param_3, param_3, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
             piVar1 = (uint32_t)((*((uint32_t *)piVar1)) + 4);
         }
         while ((*((uint32_t *)piVar1)) != 0);
-        XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)((struct o_10002be0_v0 *)g_1045666c)->f_c, (uintptr_t)1u, (uintptr_t)0x18u, (uintptr_t)0u);
-        XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)((struct o_10002be0_v0 *)g_1045666c)->f_c, (uintptr_t)1u, (uintptr_t)0xbu, (uintptr_t)0u);
+        XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)((struct o_10002be0_v0 *)g_1045666c)->f_c, (uintptr_t)1u, (uintptr_t)0x18u, (uintptr_t)0u);
+        XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)((struct o_10002be0_v0 *)g_1045666c)->f_c, (uintptr_t)1u, (uintptr_t)0xbu, (uintptr_t)0u);
         param_1->f_30_4 = (uint32_t)(param_1->f_30_4 | 4);
     }
     return;

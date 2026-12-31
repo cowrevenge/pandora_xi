@@ -18,7 +18,7 @@ void XiControlActor_XiControlActor_deleting_dtor(uintptr_t param_1, uint32_t par
 {
     XI_ENTER
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (XiControlActor_dtor(-4, param_1), 0u);
+    *out_eax = (XiControlActor_dtor(-8, param_1), 0u);
     if ((param_2 & 1) != 0)
     {
         *out_eax = XI_CALL_AT(0, (uintptr_t)c_10028710, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 1u, (uintptr_t)in_esi);

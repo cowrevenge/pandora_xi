@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "c_D3DXQuaternionRotationYawPitchRoll_102d8c79.h"
 
-void c_D3DXQuaternionRotationYawPitchRoll(uint32_t arg1, uint32_t in_ebp, uint32_t pnx_sp0_src, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t c_D3DXQuaternionRotationYawPitchRoll(uint32_t arg1, uint32_t in_ebp, uint32_t pnx_sp0_src, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
@@ -59,5 +59,5 @@ double d1;
     d16 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d14 * (double)arg_0x10) + xi_fr(pnx_fcw, d13 * d2));
     xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (float)((float)d16));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
-    return;
+    return arg1;
 }

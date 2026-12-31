@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TextInputFiles_DatEntryCtor_101b9880.h"
 
-void TextInputFiles_DatEntryCtor(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
+uint32_t TextInputFiles_DatEntryCtor(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
 {
 uint32_t ecx;
     uint32_t edx;
@@ -28,5 +28,5 @@ L_101b9899: ;
     xi_st32(self + (280), (uint32_t)(arg6));
     xi_st8(self + (284), (uint8_t)((uint8_t)arg7));
     *out_edx = (arg5 & 0xffffff00u) | (uint8_t)arg7;
-    return;
+    return (uint32_t)(((uint32_t)(uintptr_t)(self)));
 }

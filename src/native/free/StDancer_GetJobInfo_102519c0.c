@@ -50,7 +50,7 @@ E_102519ce:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x10669158u));
     *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t2 = StAvatarGetMonolith(0x10669158u, arg1, t1, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, 0u, 0u, (pnx_esp - 0x18u), t1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi);
+    t2 = StAvatarGetMonolith(0x10669158u, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, 0u, 0u, (pnx_esp - 0x18u), t1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi);
     eax = t2;
 E_102519ed:
     if (eax != 0u) goto L_10251a92;

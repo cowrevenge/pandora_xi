@@ -31,8 +31,8 @@ uint32_t OnMove__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cpp
     uint32_t edx;
     uintptr_t t1;
     uint32_t t2;
-    struct o_100612b0_v22 **t4;
-    struct o_100612b0_v22 *t5;
+    struct o_100611e0_v24 **t4;
+    struct o_100611e0_v24 *t5;
     uintptr_t t6;
     uintptr_t t7;
     switch (pnx_entry)
@@ -74,7 +74,7 @@ L_100612c2:;
 E_100612c2:;
     d3 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)g_1032961c) - xi_fr(pnx_fcw, ((double)self->f_74) / ((double)self->f_80))) * xi_fr(pnx_fcw, ((double)self->f_7c) - ((double)self->f_78))) + ((double)self->f_78)));
     *out_eax = eax;
-    t4 = (YmSchedulerTask_GetCaster_a(-12, eax, &pnx_callee_ecx, out_edx), (struct o_100612b0_v22 **)0);
+    t4 = (YmSchedulerTask_GetCaster_a(-12, eax, &pnx_callee_ecx, out_edx), (struct o_100611e0_v24 **)0);
     *out_edx = (uintptr_t)(*t4);
     t5 = *t4;
     t6 = XI_CALL_AT(-8, (uintptr_t)t5->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)((uint32_t)((uint32_t)cow_f2bits(d3))));

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sound_command_query_bgm_state(uint32_t in_edx, uint32_t *out_edx);
+uint32_t sound_command_query_bgm_state(uint32_t in_edx, uint32_t *out_edx);

@@ -14,7 +14,7 @@
 extern uintptr_t CTkMenuCtrlData_GetDrawCtrlFrame(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkMenuCtrlData_GetDrawCtrlFrame(sp, ...) (CTkMenuCtrlData_GetDrawCtrlFrame)(__VA_ARGS__)
 #endif
-void CTkMenuCtrlData_UpdateMenuFrameSize_forUS(struct o_10118c50_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
+void CTkMenuCtrlData_UpdateMenuFrameSize_forUS(struct o_1011ad50_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -26,7 +26,7 @@ void CTkMenuCtrlData_UpdateMenuFrameSize_forUS(struct o_10118c50_0 *param_1, uin
     struct o_1011ad50_v8 *iVar2;
     short sVar3;
     short sVar4;
-    iVar2 = ((struct o_1011ad50_v8 *)CTkMenuCtrlData_GetDrawCtrlFrame(-4, (uintptr_t)param_1, in_eax, (*out_ecx), 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
+    iVar2 = ((struct o_1011ad50_v8 *)CTkMenuCtrlData_GetDrawCtrlFrame(-8, (uintptr_t)param_1, in_eax, (*out_ecx), 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
     if (iVar2 != 0)
     {
         iVar1 = iVar2->f_8;
@@ -45,4 +45,4 @@ void CTkMenuCtrlData_UpdateMenuFrameSize_forUS(struct o_10118c50_0 *param_1, uin
 #undef CTkMenuCtrlData_GetDrawCtrlFrame
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuCtrlData_UpdateMenuFrameSize_forUS(a0, a1, a2, a3, a4, a5) (XI_SP(a2) CTkMenuCtrlData_UpdateMenuFrameSize_forUS((struct o_10118c50_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define CTkMenuCtrlData_UpdateMenuFrameSize_forUS(a0, a1, a2, a3, a4, a5) (XI_SP(a2) CTkMenuCtrlData_UpdateMenuFrameSize_forUS((struct o_1011ad50_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

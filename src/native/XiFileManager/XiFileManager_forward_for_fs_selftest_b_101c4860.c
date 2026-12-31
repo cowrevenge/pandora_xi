@@ -29,7 +29,7 @@ uint32_t XiFileManager_forward_for_fs_selftest_b(struct o_101c4700_0 *self, uint
     }
     new_self = (uintptr_t)self->f_4;
     arg_0x18 = eax;
-    return ((uint32_t)XiFileImpl_XiFileImpl_request_temp_file_write(-28, (uintptr_t)((struct o_101c4700_v0 *)new_self), a0, a1, a2, a3, a4, eax, 0u, 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi));
+    return ((uint32_t)XiFileImpl_XiFileImpl_request_temp_file_write(-28, (uintptr_t)((struct o_101bedd0_0 *)new_self), a3, a4, eax, a0, a1, a2, 0u, 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi));
     return (uint32_t)eax;
 }
 

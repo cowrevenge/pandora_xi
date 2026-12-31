@@ -246,7 +246,7 @@ E_101d4880:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-48));
     *out_edx = t22;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40u);
-    t45 = (Camera_SetTargetIfMoved(XI_CAST(unsigned char *, ebp), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), edi, esi, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t45 = Camera_SetTargetIfMoved(XI_CAST(unsigned char *, ebp), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), edi, esi, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t46 = (*out_edx);
     eax = t45;
     edx = t46;

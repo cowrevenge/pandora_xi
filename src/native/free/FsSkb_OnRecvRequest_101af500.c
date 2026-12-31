@@ -1,31 +1,72 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101af500.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101af500 */
+#define XI_TYPED
 #include "FsSkb_OnRecvRequest_101af500.h"
-#include "FsSkb_Close_101aeb80.h"
-#include "FsSkb_FsSkb_is_window_open_101aebb0.h"
-#include "FsSkb_openSoftKeyboard_101aeb30.h"
 #include "FsTextInput_isDialog_101b5c70.h"
 
-void FsSkb_OnRecvRequest(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: FsSkb_openSoftKeyboard */
+#ifdef XI_JUDGE32
+#include "FsSkb_openSoftKeyboard_101aeb30.h"
+#ifdef XI_STACK
+#define FsSkb_openSoftKeyboard(sp, a0, a1, a2, a3, a4, a5) (FsSkb_openSoftKeyboard)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)))
+#else
+#define FsSkb_openSoftKeyboard(sp, a0, a1, a2, a3, a4, a5) (FsSkb_openSoftKeyboard)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
+#endif
+#else
+extern void FsSkb_openSoftKeyboard(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#define FsSkb_openSoftKeyboard(sp, ...) (FsSkb_openSoftKeyboard)(__VA_ARGS__)
+#endif
+/* not converted yet: FsSkb_Close */
+#ifdef XI_JUDGE32
+#include "FsSkb_Close_101aeb80.h"
+#ifdef XI_STACK
+#define FsSkb_Close(sp) ((uintptr_t)(uint32_t)(FsSkb_Close)((uint32_t)(uintptr_t)(xi_my + (sp))))
+#else
+#define FsSkb_Close(sp) ((uintptr_t)(uint32_t)(FsSkb_Close)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
+#endif
+#else
+extern uintptr_t FsSkb_Close(void);
+#define FsSkb_Close(sp, ...) (FsSkb_Close)(__VA_ARGS__)
+#endif
+/* not converted yet: FsSkb_FsSkb_is_window_open */
+#ifdef XI_JUDGE32
+#include "FsSkb_FsSkb_is_window_open_101aebb0.h"
+#ifdef XI_STACK
+#define FsSkb_FsSkb_is_window_open(sp, a1, a2, a3) (FsSkb_FsSkb_is_window_open)((uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+#define FsSkb_FsSkb_is_window_open(sp, a1, a2, a3) (FsSkb_FsSkb_is_window_open)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#endif
+#else
+extern void FsSkb_FsSkb_is_window_open(uintptr_t *, uintptr_t *, uintptr_t *);
+#define FsSkb_FsSkb_is_window_open(sp, ...) (FsSkb_FsSkb_is_window_open)(__VA_ARGS__)
+#endif
+uintptr_t FsSkb_OnRecvRequest(struct o_101af500_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t10;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (arg1 > 0x400u) goto L_101af565;
-    if (arg1 == 0x400u) goto L_101af56c;
-    if (arg1 == 4u) goto L_101af54d;
+    if (arg1 > 0x400u)
+    {
+        goto L_101af565;
+    }
+    if (arg1 == 0x400u)
+    {
+        goto L_101af56c;
+    }
+    if (arg1 == 4u)
+    {
+        goto L_101af54d;
+    }
     if (arg1 != 8u)
     {
         eax = arg1;
@@ -34,10 +75,9 @@ uint32_t eax;
     }
     *out_eax = arg1;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (FsSkb_FsSkb_is_window_open((pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-    t2 = (*out_edx);
-    if ((uint8_t)t1 == 0u)
+    t1 = (FsSkb_FsSkb_is_window_open(-8, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    t2 = (uint32_t)(*out_edx);
+    if (((uint8_t)t1) == 0u)
     {
         eax = t1;
         edx = t2;
@@ -45,10 +85,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     edx = t2;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (FsTextInput_isDialog(XI_CAST(uint32_t *, xi_ld32(self + (28))), out_eax), (*out_eax));
-    t4 = (*out_edx);
-    if ((uint8_t)t3 != 0u)
+    t3 = (FsTextInput_isDialog((struct o_101b5c70_0 *)self->f_1c, out_eax), (uint32_t)(*out_eax));
+    t4 = (uint32_t)(*out_edx);
+    if (((uint8_t)t3) != 0u)
     {
         eax = t3;
         edx = t4;
@@ -56,51 +95,55 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     eax = t3;
     edx = t4;
-    xi_st8(self + (40), (uint8_t)(1u));
-    *out_eax = eax;
+    self->f_28 = (uint8_t)1u;
+    *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = FsSkb_Close((pnx_esp - 0x4u));
-    t6 = (*out_edx);
+    t5 = FsSkb_Close(-8);
+    t6 = (uint32_t)(*out_edx);
     *out_edx = t6;
-    return;
-L_101af53e: ;
-    xi_st8(self + (40), (uint8_t)(0u));
-    *out_eax = eax;
+    return t5;
+L_101af53e:;
+    self->f_28 = (uint8_t)0u;
+    *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = FsSkb_Close((pnx_esp - 0x4u));
-    t8 = (*out_edx);
+    t7 = FsSkb_Close(-8);
+    t8 = (uint32_t)(*out_edx);
     *out_edx = t8;
-    return;
-L_101af54d: ;
-    if (xi_ld8(self + (40)) == 0u)
+    return t7;
+L_101af54d:;
+    if (self->f_28 == 0u)
     {
-        eax = (arg1 & 0xffffff00u) | xi_ld8(self + (40));
+        eax = (arg1 & 0xffffff00u) | self->f_28;
         edx = in_edx;
         goto L_101af570;
     }
-    eax = (arg1 & 0xffffff00u) | xi_ld8(self + (40));
-    *out_eax = eax;
+    eax = (arg1 & 0xffffff00u) | self->f_28;
+    *out_eax = (uint32_t)eax;
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t9 = (uint32_t)(uintptr_t)((FsSkb_openSoftKeyboard((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u)), 0u));
-    t10 = (*out_edx);
-    xi_st8(self + (40), (uint8_t)(0u));
+    t9 = (uint32_t)((uint32_t)(FsSkb_openSoftKeyboard(-12, (uintptr_t)self, 0u, 0u, 0u, 0u, 0u), 0u));
+    t10 = (uint32_t)(*out_edx);
+    self->f_28 = (uint8_t)0u;
     *out_edx = t10;
-    return;
-L_101af565: ;
+    return t9;
+L_101af565:;
     if (arg1 != 0x2000u)
     {
         eax = arg1;
         edx = in_edx;
         goto L_101af570;
     }
-L_101af56c: ;
-    xi_st8(self + (40), (uint8_t)(0u));
+L_101af56c:;
+    self->f_28 = (uint8_t)0u;
     eax = arg1;
     edx = in_edx;
-L_101af570: ;
+L_101af570:;
     *out_edx = edx;
-    return;
+    return eax;
 }
+
+#undef FsSkb_openSoftKeyboard
+#undef FsSkb_Close
+#undef FsSkb_FsSkb_is_window_open
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsSkb_OnRecvRequest(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) FsSkb_OnRecvRequest((struct o_101af500_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

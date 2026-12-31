@@ -16,7 +16,7 @@
 #include "vec3_normalize_copy_10027510.h"
 #include "vec3_sub_10027120.h"
 
-void XiControlActor_FreeMove(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiControlActor_FreeMove(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -355,5 +355,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x7cu);
     *out_ebx = xi_ld32(pnx_sp0 + (-116));
     *out_esi = xi_ld32(pnx_sp0 + (-120));
     *out_edi = xi_ld32(pnx_sp0 + (-124));
-    return;
+    return t63;
 }

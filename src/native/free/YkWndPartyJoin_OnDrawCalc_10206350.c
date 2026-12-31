@@ -4,7 +4,7 @@
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "fn_10312031_10312031.h"
 
-void YkWndPartyJoin_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndPartyJoin_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -124,7 +124,7 @@ E_102063a2:
             xi_st32(pnx_sp0 + (-144), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))));
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
             pnx_esp = pnx_sp0_src - 0x88u;
-            t7 = (CTkHelp_SetHelpString((XI_GLOBAL(uint32_t, 0x105781f8u)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 1u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t7 = (CTkHelp_SetHelpString((XI_GLOBAL(uint32_t, 0x105781f8u)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (pnx_sp0_src - 0x94u), 1u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t8 = (*out_edx);
             xi_st8(self + (36), (uint8_t)(1u));
             eax = t7;
@@ -137,5 +137,5 @@ E_102063c0:
     *out_esi = loc_84;
     *out_edi = loc_88;
     *out_edx = edx;
-    return;
+    return eax;
 }

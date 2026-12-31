@@ -47,6 +47,6 @@ L_1010c506: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st8(XI_PTR(unsigned char *, edx) + (0), (uint8_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-    t1 = GNString__copyData(XI_CAST(unsigned char *, arg1), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), in_ebx, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = GNString__copyData(XI_CAST(unsigned char *, arg1), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), in_ebx, (*out_edx), (pnx_sp0_src - 0x24u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     return (uint32_t)(eax);
 }

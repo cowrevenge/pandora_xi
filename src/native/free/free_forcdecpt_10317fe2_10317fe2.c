@@ -4,7 +4,7 @@
 #include "free_isctype_10315180_10315180.h"
 #include "tolower_103145e4.h"
 
-void free_forcdecpt_10317fe2(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t free_forcdecpt_10317fe2(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -56,7 +56,7 @@ L_10317ff6: ;
         *out_edx = edx;
         t4 = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
         pnx_esp = pnx_sp0_src - 0x4u;
-        t5 = free_isctype_10315180(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(int8_t)t4, in_ebx, in_edi, edx, esi, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x10u), (uint32_t)(int8_t)t4, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t5 = free_isctype_10315180(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(int8_t)t4, in_ebx, in_edi, edx, esi, in_ebp, in_ebx, in_edi, esi, (pnx_sp0_src - 0x10u), (uint32_t)(int8_t)t4, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t6 = (*out_edx);
         eax = t5;
         ecx = 4u;
@@ -82,5 +82,5 @@ L_1031802d: ;
     }
     eax = (eax & 0xffffff00u) | (uint8_t)t9;
     *out_edx = edx;
-    return;
+    return eax;
 }

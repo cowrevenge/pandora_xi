@@ -11,7 +11,7 @@ void FFwFontSubA_logic_small(uintptr_t param_1, uintptr_t param_2, uintptr_t in_
     iVar1 = 0x10;
     do
     {
-        (FFwFont_bit_math_small((struct o_10134ec0_0 *)((struct o_10135e50_v2 *)iVar2), (struct o_10134ec0_0 *)((struct o_10135e50_v2 *)param_2)), 0u);
+        (FFwFont_bit_math_small((struct o_100e5380_2 *)((struct o_10135e50_v2 *)iVar2), (struct o_100e5380_2 *)((struct o_10135e50_v2 *)param_2)), 0u);
         param_2 = (uintptr_t)((((struct o_10135e50_v2 *)param_2) + (1)));
         iVar2 = (uintptr_t)((((struct o_10135e50_v2 *)iVar2) + (1)));
         iVar1 = iVar1 + (-1);

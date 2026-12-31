@@ -194,7 +194,7 @@ double d103;
     t1 = arg_0x8;
     xi_st32(pnx_sp0 + (-108), (uint32_t)(t1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xd0u);
-    t2 = M4fInverseGeneral(t1, in_ebx, in_edi, esi, (pnx_esp - 0x8u), t1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = M4fInverseGeneral(t1, in_ebx, in_edi, esi, (pnx_sp0_src - 0x70u), t1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     d3 = xi_fpop(pnx_st, pnx_top);
     if (!(fabs(d3) < (XI_GLOBAL(double, 0x10340b28u))))
     {

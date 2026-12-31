@@ -35,7 +35,7 @@ L_101eae28: ;
 L_101eae46: ;
     t3 = xi_ld32(XI_PTRP(unsigned char *, eax * 4u + (uint32_t)(uintptr_t)(self) + 0x68u));
     pnx_esp = pnx_sp0_src - 0x4u;
-    (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0u, 0xeu, t3, 0x80808080u, t3, &pnx_callee_edx), 0u);
+    YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0x80808080u, 0u, 0xeu, t3, t3, &pnx_callee_edx);
     return (uint32_t)(eax);
 L_101eae2f: ;
     eax = 3u;

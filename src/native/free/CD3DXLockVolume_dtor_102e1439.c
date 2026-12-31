@@ -3,7 +3,7 @@
 #include "CD3DXLockVolume_dtor_102e1439.h"
 #include "CD3DXLockVolume_Unlock_102e100b.h"
 
-uint32_t CD3DXLockVolume_dtor(struct o_100722c0_v180 ***self)
+uint32_t CD3DXLockVolume_dtor(struct o_100446a0_v227 ***self)
 {
     uintptr_t pnx_callee_ecx = 0u;
     return CD3DXLockVolume_Unlock(self, &pnx_callee_ecx);
@@ -11,4 +11,4 @@ uint32_t CD3DXLockVolume_dtor(struct o_100722c0_v180 ***self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXLockVolume_dtor(a0) CD3DXLockVolume_dtor((struct o_100722c0_v180 ***)(uintptr_t)(a0))
+#define CD3DXLockVolume_dtor(a0) CD3DXLockVolume_dtor((struct o_100446a0_v227 ***)(uintptr_t)(a0))

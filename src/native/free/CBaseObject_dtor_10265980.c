@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "CBaseObject_dtor_10265980.h"
 
-uintptr_t CBaseObject_dtor(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t CBaseObject_dtor(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t eax = 0u;
+    uint32_t eax = 0u;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
@@ -19,7 +19,7 @@ uintptr_t CBaseObject_dtor(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uin
     {
         ecx = t2;
         edx = t3;
-        if (g_1067a29c != 0)
+        if (g_1067a29c != 0u)
         {
             eax = g_1067a29c;
             XI_CALL_AT(0, (uintptr_t)g_10329130, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
@@ -30,4 +30,4 @@ uintptr_t CBaseObject_dtor(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseObject_dtor(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) CBaseObject_dtor((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))
+#define CBaseObject_dtor(a0, a1, a2, a3, a4) (XI_SP(a2) CBaseObject_dtor((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

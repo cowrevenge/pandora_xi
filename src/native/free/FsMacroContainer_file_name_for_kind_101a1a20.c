@@ -67,12 +67,12 @@ L_101a1aa6: ;
         *out_eax = eax;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1dbcu);
         pnx_esp = pnx_sp0_src - 0xcu;
-    t3 = (uint32_t)(uintptr_t)((FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, ecx), 1u, 0u, 0x1037aa40u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1dbcu), 4u, 0x101a23d0u, (uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t3 = (uint32_t)(uintptr_t)((FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1dbcu), 4u, 0x101a23d0u, (uint32_t)(uintptr_t)(self), 1u, 1u, 0x1037aa40u, 0u, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
         t4 = (*out_edx);
         *out_edx = t4;
-        (FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662db0u))), 1u, 0u, 0x1037aa38u, (uint32_t)(uintptr_t)(self + 0x1dc6u), 0x140u, 0x101a2410u, (uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        (FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662db0u))), (uint32_t)(uintptr_t)(self + 0x1dc6u), 0x140u, 0x101a2410u, (uint32_t)(uintptr_t)(self), 1u, 1u, 0x1037aa38u, 0u, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t5 = (*out_edx);
-        (FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662db0u))), 1u, 0u, 0x1037aa2cu, (uint32_t)(uintptr_t)(self + 0x1f06u), 0x140u, 0x101a2440u, (uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        (FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662db0u))), (uint32_t)(uintptr_t)(self + 0x1f06u), 0x140u, 0x101a2440u, (uint32_t)(uintptr_t)(self), 1u, 1u, 0x1037aa2cu, 0u, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     }
     xi_st32(self + (8644), (uint32_t)(0xffffffffu));
     return (uint32_t)(uintptr_t)(self);

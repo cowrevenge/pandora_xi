@@ -4,10 +4,10 @@
 
 void CTkPost_commonTimeOutCheck(struct o_1014d910_0 *self)
 {
-    if (self->f_1c == 0)
+    if (self->a_0[0].f_1c == 0)
     {
-        self->f_1c = 0xffffffffu;
-        self->f_14 = 0x13u;
+        self->a_0[0].f_1c = 0xffffffffu;
+        self->a_0[0].f_14 = 0x13u;
     }
     return;
 }

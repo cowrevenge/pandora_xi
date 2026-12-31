@@ -38,12 +38,12 @@ uint32_t game_in_file_sqimImageTIFF(struct o_102a81f0_0 *arg1, uintptr_t arg2, u
     }
     *out_ecx = 1u;
     *out_edx = in_edx;
-    sq_debug_printf(-12, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t1 = (*out_ecx);
     t2 = (*out_edx);
     t3 = arg1->f_620;
     *out_eax = t3;
-    t4 = sq_debug_printf(-20, (uintptr_t)(&g_103be4cc), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be4cc));
+    t4 = sq_debug_printf(-28, (uintptr_t)(&g_103be4cc), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be4cc));
     return (uint32_t)t4 & 0xffffff00u;
 L_102a8241:;
     if (arg1->f_61c != 1u)

@@ -22,6 +22,10 @@
 
 uint32_t CXiCollisionActor_OnMove(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -645,7 +649,7 @@ E_100a5447:
                 xi_st32(pnx_sp0 + (-184), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
                 pnx_esp = pnx_sp0_src - 0xb4u;
 
-                (VCalibrate2_fn_10181aa0(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-104))), 0u);
+                VCalibrate2_fn_10181aa0(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-104)));
 E_100a5457:
                 xi_st32(pnx_sp0 + (-184), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-96))));
                 pnx_esp = pnx_sp0_src - 0xb4u;
@@ -749,7 +753,7 @@ E_100a54e4:
 E_100a54e8:
                     pnx_esp = pnx_sp0_src - 0xb4u;
 
-                    (XiCollisionActor_CorrectNormal((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                    XiCollisionActor_CorrectNormal((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                     t141 = (*out_edx);
                     edx = t141;
                 }
@@ -1105,7 +1109,7 @@ E_100a52b1:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-156));
     pnx_esp = pnx_sp0_src - 0xb4u;
 
-    t81 = (VCalibrate2_fn_10178020(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-156))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-140)))), 0u);
+    t81 = (VCalibrate2_fn_10178020((uint32_t)(pnx_sp0_src + (uint32_t)(-156)), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-140))), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     eax = t81;
 E_100a52c6:
     xi_st32(pnx_sp0 + (-184), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-140))));
@@ -1171,7 +1175,7 @@ E_100a534d:
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-104));
         pnx_esp = pnx_sp0_src - 0xb4u;
 
-        (VCalibrate2_fn_10181aa0(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-104))), 0u);
+        VCalibrate2_fn_10181aa0(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-104)));
         t94 = (*out_edx);
         edx = t94;
 E_100a535d:
@@ -1280,7 +1284,7 @@ E_100a53ee:
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0xb4u;
 
-    t115 = (uint32_t)(uintptr_t)((XiCollisionActor_CorrectNormal((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t115 = (uint32_t)(uintptr_t)(XiCollisionActor_CorrectNormal((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
             t116 = (*out_ecx);
             t117 = (*out_edx);
             eax = t115;

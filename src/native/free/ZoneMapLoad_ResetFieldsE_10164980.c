@@ -4,12 +4,12 @@
 
 void ZoneMapLoad_ResetFieldsE(struct o_10164980_0 *param_1)
 {
-    param_1->f_2c = 1;
-    param_1->f_20 = 0;
-    param_1->f_38 = 0;
-    param_1->f_1c = 0;
-    param_1->f_24 = 0;
-    param_1->f_28 = 0;
+    param_1->a_0[0].f_2c = 1;
+    param_1->a_0[0].f_20 = 0;
+    param_1->a_0[0].f_38 = 0;
+    param_1->a_0[0].f_1c = 0;
+    param_1->a_0[0].f_24 = 0;
+    param_1->a_0[0].f_28 = 0;
     return;
 }
 

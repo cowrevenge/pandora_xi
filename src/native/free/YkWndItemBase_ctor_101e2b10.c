@@ -14,12 +14,12 @@
 extern uintptr_t YkWndList_create(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define YkWndList_create(sp, ...) (YkWndList_create)(__VA_ARGS__)
 #endif
-void YkWndItemBase_ctor(struct o_101e2b10_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
+void YkWndItemBase_ctor(struct o_10166670_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    ((uint32_t)YkWndList_create(-4, (uintptr_t)param_1, (uint32_t)(*out_edx), &pnx_callee_ecx, &pnx_callee_edx));
+    YkWndList_create(-8, (uintptr_t)param_1, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
     param_1->f_0 = (void *)c_10339298;
     *out_eax = (uintptr_t)param_1;
     return;
@@ -28,4 +28,4 @@ void YkWndItemBase_ctor(struct o_101e2b10_0 *param_1, uintptr_t *out_eax, uintpt
 #undef YkWndList_create
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemBase_ctor(a0, a1, a2, a3) (XI_SP(a1) YkWndItemBase_ctor((struct o_101e2b10_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define YkWndItemBase_ctor(a0, a1, a2, a3) (XI_SP(a1) YkWndItemBase_ctor((struct o_10166670_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

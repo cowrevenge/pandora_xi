@@ -13,13 +13,13 @@
 #include "container_icon_by_id_101dc110.h"
 #include "gcItemMovSet_100eb710.h"
 
-void YkWndMyroomBankCtrlMove_OnKey(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndMyroomBankCtrlMove_OnKey(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -168,7 +168,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t4;
-    return;
+    return t3;
 L_101dbf11: ;
 E_101dbf11:
     if (xi_ld32(self + (16)) != 0u)
@@ -220,7 +220,7 @@ E_101dbf4c:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t20;
-    return;
+    return t19;
 L_101dbf8d: ;
 E_101dbf8d:
     if (xi_ld8(self + (4)) == 0u)
@@ -332,7 +332,7 @@ E_101dc085:
                         *out_ecx = ecx;
                         *out_edx = t55;
                         pnx_esp = pnx_sp0_src - 0x10u;
-                        t56 = gcItemMovSet(XI_CAST(unsigned char *, (*out_ecx)), ebp, t55, ebp, 0x52u, 1u, edx, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                        t56 = gcItemMovSet(XI_CAST(unsigned char *, (*out_ecx)), 0x52u, 1u, ebp, t55, ebp, edx, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                         t57 = (*out_ecx);
                         t58 = (*out_edx);
                         if (ebp != 0u)
@@ -373,7 +373,7 @@ E_101dc022:
                     *out_eax = eax;
                     *out_edx = t42;
                     pnx_esp = pnx_sp0_src - 0x10u;
-                    t43 = gcItemMovSet(XI_CAST(unsigned char *, (*out_ecx)), ebp, t42, ebp, t41, t40, edx, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                    t43 = gcItemMovSet(XI_CAST(unsigned char *, (*out_ecx)), t41, t40, ebp, t42, ebp, edx, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                     t44 = (*out_edx);
                     eax = t43;
                     edx = t44;
@@ -410,14 +410,14 @@ E_101dc0a3:
     xi_st8(self + (4), (uint8_t)(0u));
     *out_edx = t65;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t66 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t64), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t66 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t64), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t67 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t67;
-    return;
+    return t66;
 L_101dc0cd: ;
 E_101dc0cd:
     *out_eax = eax;
@@ -435,7 +435,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     xi_st8(self + (6), (uint8_t)((uint8_t)t73));
     *out_eax = (t71 & 0xffffff00u) | t73;
     *out_edx = arg4;
-    t74 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, (t72 & 0xffffff00u) | (uint8_t)arg3), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t74 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, (t72 & 0xffffff00u) | (uint8_t)arg3), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t75 = (*out_edx);
     eax = t74;
     edx = t75;
@@ -446,5 +446,5 @@ E_101dc101:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return eax;
 }

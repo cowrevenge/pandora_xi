@@ -5,7 +5,7 @@
 #include "CTkMenuCtrlData_CTkMenuCtrlData_SetCursolNoSelect_10118e90.h"
 #include "menu_roomlist_fn_101f6c70_101f6c70.h"
 
-void MeritConfirmMenuSubA_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t MeritConfirmMenuSubA_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -63,14 +63,14 @@ L_1014ab23: ;
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t14 = (uint32_t)(uintptr_t)((menu_roomlist_fn_101f6c70((struct menu_roomlist *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, in_ebp, in_ebx, 0u, edx, in_esi, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0xcu), arg1, out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t14 = (uint32_t)(uintptr_t)((menu_roomlist_fn_101f6c70((struct menu_roomlist *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, arg2, in_ebp, in_ebx, 0u, edx, in_esi, 0u, in_of, 0u, in_sf, in_zf, (pnx_sp0_src - 0x14u), arg1, out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;
 L_1014ab30: ;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_1014ab35: ;
     if (xi_ld32(self + (8)) == 0u)
     {
@@ -80,17 +80,17 @@ L_1014ab35: ;
     ecx = xi_ld32(self + (8));
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (CTkMenuCtrlData_CTkMenuCtrlData_SetCursolNoSelect(0u, XI_CAST(struct CTkMenuCtrlData *, ecx), eax, in_af, in_cf, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    CTkMenuCtrlData_CTkMenuCtrlData_SetCursolNoSelect(0u, XI_CAST(struct CTkMenuCtrlData *, ecx), eax, in_af, in_cf, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_edx);
     t3 = xi_ld32(self + (8));
     xi_st8(XI_PTR(unsigned char *, t3) + (98), (uint8_t)(0u));
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (97), (uint8_t)(0u));
     *out_edx = t2;
-    return;
+    return t3;
 L_1014ab55: ;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = CTkInputCtrl_fn_10123a70(0x3eu, 0xa8u, 4u, (*out_edx), (pnx_esp - 0x14u), 0xa8u, 0xffffffffu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = CTkInputCtrl_fn_10123a70(4u, (uint32_t)((uint32_t)(int16_t)arg1 - 4u), 4u, (*out_edx), (pnx_esp - 0x14u), 0xa8u, 0xffffffffu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if ((uint8_t)t4 == 0u)
@@ -113,15 +113,15 @@ L_1014ab7a: ;
     *out_eax = eax;
     *out_edx = arg2;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = (uint32_t)(uintptr_t)((menu_roomlist_fn_101f6c70((struct menu_roomlist *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x18u, arg2, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), 0x18u, out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t7 = (uint32_t)(uintptr_t)((menu_roomlist_fn_101f6c70((struct menu_roomlist *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, arg2, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), 0x18u, out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t8 = (*out_edx);
     *out_edi = in_edi;
     *out_edx = t8;
-    return;
+    return t7;
 L_1014ab8d: ;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t9 = CTkInputCtrl_fn_10123a70(0x3eu, 0xa8u, 4u, (*out_edx), (pnx_esp - 0x14u), 0xa8u, 0xffffffffu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t9 = CTkInputCtrl_fn_10123a70(4u, (uint32_t)((uint32_t)(int16_t)arg1 - 3u), 4u, (*out_edx), (pnx_esp - 0x14u), 0xa8u, 0xffffffffu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if ((uint8_t)t9 == 0u)
@@ -140,9 +140,9 @@ L_1014abba: ;
     *out_eax = arg2;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t12 = (uint32_t)(uintptr_t)((menu_roomlist_fn_101f6c70((struct menu_roomlist *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x19u, arg2, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), 0x19u, out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t12 = (uint32_t)(uintptr_t)((menu_roomlist_fn_101f6c70((struct menu_roomlist *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, arg2, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), 0x19u, out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t13 = (*out_edx);
     *out_edi = in_edi;
     *out_edx = t13;
-    return;
+    return t12;
 }

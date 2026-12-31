@@ -114,7 +114,7 @@ const unsigned char *arg_slot = pnx_sp0 + (4);
     uint32_t saved_ebx_local = xi_ld32(self + (20));
 
     *out_edx = edx;
-    inflateReset((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x8u));
+    inflateReset((uint32_t)(uintptr_t)(self), eax, (pnx_sp0_src - 0x18u));
 
     eax = xi_ld32(self + (28));
     xi_st32(self + (8), (uint32_t)(saved_edi_local));

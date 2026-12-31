@@ -45,7 +45,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
     t1 = arg_0x4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
-    t2 = CD3DXRenderToEnvMap_EndScene(XI_CAST(unsigned char *, t1), 0u, edi, in_edx, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = CD3DXRenderToEnvMap_EndScene(XI_CAST(unsigned char *, t1), 0u, edi, in_edx, esi, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     if ((int32_t)t2 < 0)
     {

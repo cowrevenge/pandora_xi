@@ -19,13 +19,13 @@ void CIwWarnMenu_OnKeyDown(struct o_1023c460_0 *param_1, uint32_t param_2, uintp
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     if ((param_1->f_1c != 1) && (param_2 == 5))
     {
         param_1->f_1c = 1;
         param_1->f_8->f_5d = (uint8_t)1;
-        (CTkMoneyCtrl_fn_10037b90(-4, (*out_ecx), (*out_edx), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (CTkMoneyCtrl_fn_10037b90(-4, (*out_ecx), (*out_edx), 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     }
     return;
 }

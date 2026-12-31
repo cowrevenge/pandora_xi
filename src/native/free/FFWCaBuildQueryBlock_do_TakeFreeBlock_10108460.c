@@ -28,7 +28,7 @@ extern uintptr_t NetCellFont_TakeFreeBlock(uint32_t, uintptr_t, uintptr_t, uintp
 extern uintptr_t free_CxxThrowException_10315aae(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define free_CxxThrowException_10315aae(sp, ...) (free_CxxThrowException_10315aae)(__VA_ARGS__)
 #endif
-uintptr_t FFWCaBuildQueryBlock_do_TakeFreeBlock(uint32_t pnx_entry, void *self, uintptr_t arg1, struct o_10108460_3 *arg2, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t FFWCaBuildQueryBlock_do_TakeFreeBlock(uint32_t pnx_entry, void *self, uintptr_t arg1, struct o_10108460_3 *arg2, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -269,7 +269,7 @@ E_10108460:;
     loc_1c = in_edi;
 L_10108478:;
 E_10108478:;
-    t1 = ((struct o_10060910_0 *)esi)->f_8;
+    t1 = ((struct o_10004760_2 *)esi)->f_8;
     if (((uint16_t)t1) == 0u)
     {
         goto L_101084a0;
@@ -373,18 +373,18 @@ E_101084e8:;
     l_24 = (uintptr_t)arg2;
     *out_eax = (NetCellFont_InitBlock((struct o_101086c0_0 *)esi, (uintptr_t)arg2, t17, out_edx), 0u);
 E_101084f5:;
-    ((struct o_1007a9a0_v1 *)esi)->f_0 = (uintptr_t)((struct o_100255c0_1 *)ebx);
+    ((struct o_10108460_v200 *)esi)->f_0 = (uintptr_t)((struct o_100255c0_1 *)ebx);
     t18 = ((struct o_100255c0_1 *)ebx)->f_4;
-    ((struct o_1007a9a0_v1 *)esi)->f_4 = t18;
-    ((struct o_100255c0_1 *)ebx)->f_4 = (uintptr_t)((struct o_1007a9a0_v1 *)esi);
-    if (((struct o_1007a9a0_v1 *)esi)->f_4 == 0)
+    ((struct o_10108460_v200 *)esi)->f_4 = t18;
+    ((struct o_100255c0_1 *)ebx)->f_4 = (uintptr_t)((struct o_10108460_v200 *)esi);
+    if (((struct o_10108460_v200 *)esi)->f_4 == 0)
     {
-        eax = ((struct o_1007a9a0_v1 *)esi)->f_4;
+        eax = ((struct o_10108460_v200 *)esi)->f_4;
         edx = t18;
     }
     else
     {
-        eax = ((struct o_1007a9a0_v1 *)esi)->f_4;
+        eax = ((struct o_10108460_v200 *)esi)->f_4;
         edx = t18;
     E_10108507:;
         *((uintptr_t *)eax) = esi;
@@ -454,7 +454,7 @@ E_10108539:;
     *out_ebp = l_14;
     *out_edx = (uint32_t)t24 + 8u;
     return (uint32_t)t24 + 8u;
-    return eax;
+    return (uint32_t)eax;
 }
 
 #undef NetCellFont_TakeFreeBlock
@@ -470,4 +470,4 @@ E_10108539:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaBuildQueryBlock_do_TakeFreeBlock(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) ((uint32_t)(uintptr_t)(XI_SP(a14) FFWCaBuildQueryBlock_do_TakeFreeBlock(((a0) == 0x10108478u ? 1u : (a0) == 0x1010847fu ? 2u : (a0) == 0x10108487u ? 3u : (a0) == 0x1010848fu ? 4u : (a0) == 0x10108498u ? 5u : (a0) == 0x101084a0u ? 6u : (a0) == 0x101084a7u ? 7u : (a0) == 0x101084b0u ? 8u : (a0) == 0x101084b2u ? 9u : (a0) == 0x101084beu ? 10u : (a0) == 0x101084c7u ? 11u : (a0) == 0x101084e8u ? 12u : (a0) == 0x101084f5u ? 13u : (a0) == 0x10108507u ? 14u : (a0) == 0x10108509u ? 15u : (a0) == 0x10108511u ? 16u : (a0) == 0x10108515u ? 17u : (a0) == 0x10108539u ? 18u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10108460_3 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21))))
+#define FFWCaBuildQueryBlock_do_TakeFreeBlock(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) (XI_SP(a14) FFWCaBuildQueryBlock_do_TakeFreeBlock(((a0) == 0x10108478u ? 1u : (a0) == 0x1010847fu ? 2u : (a0) == 0x10108487u ? 3u : (a0) == 0x1010848fu ? 4u : (a0) == 0x10108498u ? 5u : (a0) == 0x101084a0u ? 6u : (a0) == 0x101084a7u ? 7u : (a0) == 0x101084b0u ? 8u : (a0) == 0x101084b2u ? 9u : (a0) == 0x101084beu ? 10u : (a0) == 0x101084c7u ? 11u : (a0) == 0x101084e8u ? 12u : (a0) == 0x101084f5u ? 13u : (a0) == 0x10108507u ? 14u : (a0) == 0x10108509u ? 15u : (a0) == 0x10108511u ? 16u : (a0) == 0x10108515u ? 17u : (a0) == 0x10108539u ? 18u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10108460_3 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21)))

@@ -19,8 +19,8 @@ void SqmoFrameChannel_in_file_sqmoFrameChannel_d(uintptr_t *param_1, uintptr_t *
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = ((XI_AT(-8) SqmoFrameChannel_in_file_sqmoFrameChannel_c((struct o_10294050_0 *)((struct o_10294020_2 *)(*out_eax)), out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
-    *out_eax = ((uint32_t)sqMemFree(-16, *param_1, (uintptr_t)(&g_103bb558), 0x53, 0u, out_eax, &pnx_callee_ecx, out_edx));
+    *out_eax = ((XI_AT(-12) SqmoFrameChannel_in_file_sqmoFrameChannel_c((struct o_10294050_0 *)((struct o_10294020_2 *)(*out_eax)), out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+    *out_eax = ((uint32_t)sqMemFree(-24, *param_1, (uintptr_t)(&g_103bb558), 0x53, 0u, out_eax, &pnx_callee_ecx, out_edx));
     *param_1 = 0;
     return;
 }

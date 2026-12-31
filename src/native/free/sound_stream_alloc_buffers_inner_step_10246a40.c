@@ -3,7 +3,7 @@
 #include "sound_stream_alloc_buffers_inner_step_10246a40.h"
 #include "Allocator_Generic_10311bfb.h"
 
-void sound_stream_alloc_buffers_inner_step(struct o_1006baf0_1 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void sound_stream_alloc_buffers_inner_step(struct o_10028b90_0 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -30,4 +30,4 @@ L_10246a68:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sound_stream_alloc_buffers_inner_step(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a6) sound_stream_alloc_buffers_inner_step((struct o_1006baf0_1 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5)))
+#define sound_stream_alloc_buffers_inner_step(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a6) sound_stream_alloc_buffers_inner_step((struct o_10028b90_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5)))

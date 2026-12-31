@@ -6,7 +6,7 @@
 void XiActor_XiActor_get_indexed_sub_entity(struct o_1003b740_v3 *param_1, struct o_10084aa0_1 *in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t iVar1;
-    if (param_1->a_34[15].f_0 != 0)
+    if (param_1->a_34[15] != 0)
     {
         iVar1 = (uintptr_t)Entity_GetIndexedPtr((struct o_10097a40_0 *)in_esi);
         if (iVar1 != 0)

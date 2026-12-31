@@ -14,11 +14,11 @@
 extern uintptr_t game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c_inner_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c_inner_step(sp, ...) (game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c_inner_step)(__VA_ARGS__)
 #endif
-uint32_t game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c(uint32_t pnx_entry, void *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, struct x_menu_conf1 *arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx)
+uint32_t game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c(uint32_t pnx_entry, void *self, uint32_t arg4, struct x_menu_conf1 *arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     XI_ENTER
     uintptr_t t1;
-    uintptr_t t2;
+    uint32_t t2;
     switch (pnx_entry)
     {
         case 1:
@@ -41,7 +41,7 @@ E_100eaaf8:;
 L_100eab0e:;
 E_100eab0e:;
     *out_eax = arg1;
-    t2 = game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c_inner_step(-24, arg1, (uintptr_t)arg2, arg3, arg4, arg5, out_eax);
+    t2 = ((uint32_t)game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c_inner_step(-24, arg4, (uintptr_t)arg5, arg1, arg2, arg3, out_eax));
     return (t2 & 0xffffff00u) | 1u;
     return 0u;
 }
@@ -49,4 +49,4 @@ E_100eab0e:;
 #undef game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c_inner_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c(((a0) == 0x100eaaf8u ? 1u : (a0) == 0x100eab0eu ? 2u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (struct x_menu_conf1 *)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c(((a0) == 0x100eaaf8u ? 1u : (a0) == 0x100eab0eu ? 2u : 0u), (void *)(uintptr_t)(a1), (a2), (struct x_menu_conf1 *)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

@@ -48,7 +48,7 @@ double d10;
     ecx = (XI_GLOBAL(uint32_t, 0x10578198u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = CTkDelivery_CTkDelivery_CanEnterDeliveryBox(XI_CAST(struct CTkDelivery *, ecx), 0u, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
+    t2 = CTkDelivery_CTkDelivery_CanEnterDeliveryBox(XI_CAST(struct CTkDelivery *, ecx), 0u, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x10u), &pnx_callee_ecx, &pnx_callee_edx);
     if ((uint8_t)t2 != 1u)
     {
     loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
@@ -69,7 +69,7 @@ L_100b0962: ;
         eax = (xi_ld16(self + (600)) << 5u & 0xffff0000u) | (uint16_t)xi_fsw(d3, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edx), (*out_eax)));
+    t4 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edx), (*out_eax)));
         t5 = xi_ld16(self + (600));
         xi_stf32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t5 * 0x20u + 0x3cu), (float)((float)(double)(int32_t)t4));
         eax = t4;

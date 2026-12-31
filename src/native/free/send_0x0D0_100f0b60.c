@@ -14,7 +14,7 @@ void send_0x0D0(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t iVar1;
-    iVar1 = ((uint32_t)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 208u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 208u, out_eax, &pnx_callee_ecx, out_edx, 208u, 208u, 0u));
+    iVar1 = ((uint32_t)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 208u, out_eax, &pnx_callee_ecx, out_edx, 208u, 0u, 0u));
     if (iVar1 == 0)
     {
         *out_eax = 0;

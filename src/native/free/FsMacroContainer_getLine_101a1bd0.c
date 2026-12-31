@@ -16,7 +16,7 @@ uintptr_t FsMacroContainer_getLine(struct o_101a1b90_0 *self, uintptr_t arg1, ui
         goto L_101a1bf6;
     }
     *out_edx = ((uint32_t)arg1 * 0x60u) - (uint32_t)arg1;
-    t1 = (uintptr_t)TextInputFiles_GetMcrEntryLine((struct o_101a1910_0 *)(&self->a_4[(int32_t)((uint32_t)arg1)]), arg2, out_edx);
+    t1 = (uintptr_t)TextInputFiles_GetMcrEntryLine((struct o_101a18a0_0 *)(&self->a_4[(int32_t)((uint32_t)arg1)]), arg2, out_edx);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return t1;

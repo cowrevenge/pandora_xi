@@ -295,7 +295,7 @@ E_101bea14:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-512));
     *out_ecx = (uint32_t)(uintptr_t)(self);
     pnx_esp = pnx_sp0_src - 0x214u;
-    t18 = XiFileImpl__getNextWord((uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x200u, arg1, t17, (*out_eax), (*out_ecx), arg1, esi, arg1, (pnx_esp - 0x14u), &pnx_callee_edi, &pnx_callee_esi);
+    t18 = XiFileImpl__getNextWord(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x200u, arg1, (*out_eax), (*out_ecx), arg1, esi, arg1, (pnx_esp - 0x14u), &pnx_callee_edi, &pnx_callee_esi);
     t19 = (*out_ecx);
     if ((int32_t)t18 <= 0)
     {
@@ -341,7 +341,7 @@ E_101bea78:
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     pnx_esp = pnx_sp0_src - 0x214u;
-    t24 = XiFileImpl__getNextWord((uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x200u, t23, t22, (*out_eax), (*out_ecx), t23, esi, t23, (pnx_esp - 0x14u), &pnx_callee_edi, &pnx_callee_esi);
+    t24 = XiFileImpl__getNextWord(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x200u, t23, (*out_eax), (*out_ecx), t23, esi, t23, (pnx_esp - 0x14u), &pnx_callee_edi, &pnx_callee_esi);
     t25 = (*out_ecx);
     if ((int32_t)t24 > 0)
     {

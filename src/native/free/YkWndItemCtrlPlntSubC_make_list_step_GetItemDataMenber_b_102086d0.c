@@ -6,7 +6,7 @@
 #include "YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step_100fcc50.h"
 #include "YkWndListItem_Set_101f4b20.h"
 
-void YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_b(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_b(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -131,9 +131,9 @@ E_10208757:
                 *out_eax = xi_ld32(self + (4)) * 0x15u;
                 t13 = xi_ld32(self + (4));
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-                t14 = (YkWndListItem_Set(XI_CAST(unsigned char *, t12), 0u, 0x15u, ebp, 0x80808080u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t14 = YkWndListItem_Set(XI_CAST(unsigned char *, t12), 0x80808080u, 0u, 0x15u, ebp, edx, (uint32_t *)(uintptr_t)(out_edx));
                 t15 = (*out_edx);
-                t16 = (YkWndListItem_Set(XI_CAST(unsigned char *, t12), 1u, 0x19u, ebp, ebx, t15, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t16 = YkWndListItem_Set(XI_CAST(unsigned char *, t12), ebx, 1u, 0x19u, ebp, t15, (uint32_t *)(uintptr_t)(out_edx));
                 t17 = (*out_ecx);
                 t18 = (*out_edx);
                 *out_ecx = t17;
@@ -160,5 +160,5 @@ E_102087b9:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 }

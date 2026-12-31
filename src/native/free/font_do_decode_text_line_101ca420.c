@@ -71,7 +71,7 @@ E_101ca454:
     *out_eax = eax;
     *out_edx = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t4 = YkWndBazarMessage_decode_text_line(XI_CAST(unsigned char *, arg6), arg3, ebp + esi, arg6, edx, esi, (pnx_esp - 0x10u), arg3, ebp + esi, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = YkWndBazarMessage_decode_text_line(XI_CAST(unsigned char *, arg6), arg6, ebp + esi, arg6, edx, esi, (pnx_esp - 0x10u), arg3, ebp + esi, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, ebp + esi + t4 - 1u)) != 0xau)
     {

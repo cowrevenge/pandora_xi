@@ -52,7 +52,7 @@ L_10250b91: ;
     t7 = xi_ld32(XI_PTR(unsigned char *, 0x103890f8u + xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) * 0x24u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t7));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-    (Mdl_SetSlotLock(ecx, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0x3f91361eu, 1u, (pnx_esp - 0x18u)), 0u);
+    (Mdl_SetSlotLock(0x3f91361eu, 1u, ecx, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (pnx_sp0_src - 0x24u)), 0u);
     return 0u;
 L_10250b6f: ;
     if (arg3 == 0u) goto L_10250b87;
@@ -81,7 +81,7 @@ L_10250be4: ;
         xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
         pnx_esp = pnx_sp0_src - 0xcu;
-        (Mdl_SetSlotLock(eax, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, 0u, (pnx_esp - 0x18u)), 0u);
+        (Mdl_SetSlotLock(0u, 0u, eax, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (pnx_esp - 0x18u)), 0u);
     }
 L_10250c1a: ;
     return 0u;

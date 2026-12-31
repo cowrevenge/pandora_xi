@@ -12,7 +12,7 @@ uint32_t SqBoneTransform_in_file_sqmoUtil(unsigned char *self, uint32_t arg1, ui
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -41,7 +41,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (SqMem_AllocZeroed(t1, 4u, 0x103b4584u, 0x1d2u, in_ebp, ebx, edi, in_esi, (pnx_esp - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t2 = (SqMem_AllocZeroed(t1, 4u, 0x103b4584u, 0x1d2u, in_ebp, ebx, edi, in_esi, (pnx_sp0_src - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) <= 0)
@@ -58,7 +58,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_1027d58f: ;
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t5 = sqmoKeyChannel_Sample(0u, XI_CAST(unsigned char *, ecx), arg1, edi, eax, in_ebp, ebx, edi, edx, in_esi, in_ebp, ebx, edi, in_esi, (pnx_esp - 0xcu), arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t5 = sqmoKeyChannel_Sample(0u, XI_CAST(unsigned char *, ecx), edi, edi, eax, in_ebp, ebx, edi, edx, in_esi, in_ebp, ebx, edi, in_esi, (pnx_sp0_src - 0x1cu), arg1, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) <= 0)
         {
             ecx = 0u;
@@ -94,7 +94,7 @@ L_1027d5b5: ;
     *out_ecx = t7;
     *out_edx = t8;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t10 = (SqmoFrameChannel_Create_wrapper(t9, t8, t7, ebx, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t10 = (SqmoFrameChannel_Create_wrapper(t9, t8, t7, ebx, (pnx_sp0_src - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (76)) == 0u)

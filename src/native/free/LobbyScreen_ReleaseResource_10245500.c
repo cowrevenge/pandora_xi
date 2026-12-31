@@ -50,7 +50,7 @@ void LobbyScreen_ReleaseResource(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t i
                 edx = t1;
                 *out_eax = (uintptr_t)((uintptr_t *)eax);
                 *out_edx = edx;
-                t2 = ((XI_AT(-4) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)(*((uintptr_t *)eax)), in_edi, edx, in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+                t2 = (XI_AT(-4) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)(*((uintptr_t *)eax)), in_edi, edx, in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                 t3 = (*out_edx);
                 ((XI_AT(-4) YmResource_fn_10071050((uintptr_t)((uintptr_t *)eax), in_edi, in_esi, &pnx_callee_ecx, out_edx)), 0u);
                 g_10669094 = 0;

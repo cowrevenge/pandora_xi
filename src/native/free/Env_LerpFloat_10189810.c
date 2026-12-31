@@ -4,7 +4,7 @@
 
 void Env_LerpFloat(float *param_1, uint32_t param_2, uint32_t param_3, uintptr_t param_4)
 {
-    *param_1 = ((param_2 - param_3) * (uint32_t)param_4) + param_3;
+    *param_1 = (((*(float *)&param_2) - (*(float *)&param_3)) * (uint32_t)(*(float *)&param_4)) + (*(float *)&param_3);
     return;
 }
 

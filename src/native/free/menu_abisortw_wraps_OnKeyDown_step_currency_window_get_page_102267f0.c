@@ -47,7 +47,7 @@ L_10226824: ;
                 ecx = (XI_GLOBAL(uint32_t, 0x10667160u));
                 *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t1 = menu_abisortw_wraps_OnKeyDown_step_currency_window_get_page_inner_step(XI_CAST(unsigned char *, ecx), eax, edx, 0u, edx, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+                t1 = menu_abisortw_wraps_OnKeyDown_step_currency_window_get_page_inner_step(XI_CAST(unsigned char *, ecx), eax, edx, 0u, edx, (pnx_sp0_src - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
                 t2 = (*out_edx);
                 if ((uint8_t)t1 != 0u)
                 {
@@ -59,12 +59,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = (uint32_t)(uintptr_t)((currency_window_get_page((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), out_eax), (*out_eax)));
                     t4 = (*out_edx);
                     *out_edx = t4;
-    t5 = (uint32_t)(uintptr_t)((KaMenuMount_do_free_buffers((uint32_t)(uintptr_t)(self), edi, edi, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t5 = (uint32_t)(uintptr_t)((KaMenuMount_do_free_buffers((uint32_t)(uintptr_t)(self), edi, edi, 0u, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
                     t6 = (*out_edx);
                     *out_edx = t6;
     t7 = (uint32_t)(uintptr_t)(KaListBox_KaListBox_SetCursorIndex((struct KaListBox *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t3, (uint32_t *)(uintptr_t)(out_edx)));
                     t8 = (*out_edx);
-                    (KaListBox_SetCursor((unsigned char *)(uintptr_t)(uintptr_t)(self), edi, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+                    KaListBox_SetCursor((unsigned char *)(uintptr_t)(uintptr_t)(self), edi, eax, edx, (pnx_sp0_src - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
                 }
             }
         }

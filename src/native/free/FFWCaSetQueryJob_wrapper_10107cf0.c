@@ -1,12 +1,14 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10107cf0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10107cf0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFWCaSetQueryJob_wrapper_10107cf0.h"
 #include "FFWCaSetQueryJob_10107c90.h"
 #include "FFWCaSetQueryJob_wrapper_inner_step_10107d30.h"
 
-uint32_t FFWCaSetQueryJob_wrapper(struct o_10107cf0_0 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t FFWCaSetQueryJob_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t eax;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -14,9 +16,10 @@ uint32_t FFWCaSetQueryJob_wrapper(struct o_10107cf0_0 *arg1, uint32_t arg2, uint
     uint32_t t4;
     *out_eax = arg2;
     *out_edx = in_edx;
-    t1 = FFWCaSetQueryJob((struct o_10107c90_0 *)arg1, arg2);
-    t2 = (uint32_t)(*out_edx);
-    if (((int32_t)t1) <= 0)
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = FFWCaSetQueryJob(arg1, arg2);
+    t2 = (*out_edx);
+    if ((int32_t)t1 <= 0)
     {
         edx = t2;
         goto L_10107d20;
@@ -24,8 +27,9 @@ uint32_t FFWCaSetQueryJob_wrapper(struct o_10107cf0_0 *arg1, uint32_t arg2, uint
     eax = t1;
     edx = t2;
     *out_eax = eax;
-    t3 = FFWCaSetQueryJob_wrapper_inner_step((struct o_10107720_0 *)arg1, arg3, (uint32_t)(*out_eax), edx);
-    t4 = (uint32_t)(*out_edx);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t3 = FFWCaSetQueryJob_wrapper_inner_step(arg1, arg3, (*out_eax), edx);
+    t4 = (*out_edx);
     if (t3 == 0u)
     {
         edx = t4;
@@ -34,11 +38,8 @@ uint32_t FFWCaSetQueryJob_wrapper(struct o_10107cf0_0 *arg1, uint32_t arg2, uint
     edx = t4;
     *out_edx = edx;
     return 1u;
-L_10107d20:;
+L_10107d20: ;
     *out_edx = edx;
     return 0u;
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaSetQueryJob_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) FFWCaSetQueryJob_wrapper((struct o_10107cf0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

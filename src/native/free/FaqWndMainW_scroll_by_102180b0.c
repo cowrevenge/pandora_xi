@@ -19,7 +19,7 @@ uint32_t FaqWndMainW_scroll_by(struct o_102180b0_0 *self, uint32_t arg1, uintptr
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uint32_t eax = 0u;
     uint32_t edi;
@@ -47,7 +47,7 @@ L_102180f3:;
     if (edi != ((uint32_t)((int16_t)self->f_50)))
     {
         eax = (uint32_t)((int16_t)self->f_50);
-        (CTkMouse_fn_10037b30(-4, (uintptr_t)self, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (CTkMouse_fn_10037b30(-4, (uintptr_t)self, edx, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     }
     return eax;
 L_102180e8:;

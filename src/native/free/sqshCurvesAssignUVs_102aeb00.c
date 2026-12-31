@@ -35,18 +35,18 @@ void sqshCurvesAssignUVs(struct o_102aeb00_0 *param_1, uint32_t param_2, uint32_
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    struct o_10049520_v4 *iVar1;
+    struct o_102aeb00_v1 *iVar1;
     iVar1 = param_1->f_34;
     if ((iVar1 == 0) || (((int32_t)iVar1->f_14) == 0))
     {
-        *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
-        *out_eax = sq_debug_printf(-12, (uintptr_t)(&g_103beaa4), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103beaa4));
+        *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
+        *out_eax = sq_debug_printf(-28, (uintptr_t)(&g_103beaa4), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103beaa4));
         return;
     }
-    *out_eax = (sqVtxAllocateField_wrapper(-8, (uintptr_t)((struct o_102aeb00_9 *)(*out_eax)), (uintptr_t)((struct o_102aeb00_9 *)(*out_eax)), in_esi, &pnx_callee_ecx, out_edx), 0u);
-    *out_eax = ((XI_AT(-16) SqshCurves_in_file_sqshCurves_c(0u, 0, (struct o_102ad2e0_2 *)((struct o_102aeb00_10 *)(*out_ecx)), (uintptr_t)param_1, param_2, param_3, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, (struct o_10003710_t3 *)in_edi, in_esi, param_2, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+    *out_eax = (sqVtxAllocateField_wrapper(-12, (uintptr_t)((struct o_102aeb00_9 *)(*out_eax)), (uintptr_t)((struct o_102aeb00_9 *)(*out_eax)), in_esi, &pnx_callee_ecx, out_edx), 0u);
+    *out_eax = ((XI_AT(-24) SqshCurves_in_file_sqshCurves_c(0u, ((void *)(*out_ecx)), (struct o_102ad2e0_2 *)param_1, param_3, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, (struct o_10003710_t3 *)in_edi, in_esi, param_2, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
     return;
 }
 

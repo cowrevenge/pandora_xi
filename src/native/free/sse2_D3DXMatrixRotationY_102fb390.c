@@ -3,7 +3,7 @@
 #include "sse2_D3DXMatrixRotationY_102fb390.h"
 #include "pnx_simd.h"
 
-void sse2_D3DXMatrixRotationY(uint32_t arg1, uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x0, uint32_t *out_edx)
+uint32_t sse2_D3DXMatrixRotationY(uint32_t arg1, uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x0, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -40,5 +40,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x80u);
     { /* movups xmmword ptr [eax + 0x20], xmm0 */ uint32_t A = arg1 + 0x20u; pnx_st128(A, pnx_xmm[0]); }
     { /* movups xmmword ptr [eax + 0x30], xmm1 */ uint32_t A = arg1 + 0x30u; pnx_st128(A, pnx_xmm[1]); }
     *out_edx = t1;
-    return;
+    return arg1;
 }

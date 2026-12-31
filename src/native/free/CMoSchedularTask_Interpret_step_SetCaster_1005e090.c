@@ -12,12 +12,12 @@ void CMoSchedularTask_Interpret_step_SetCaster(unsigned char *self, uint32_t arg
 /* Original: mov eax, [esp+4]; push esi; push eax; mov esi, ecx; call ... */
     *out_eax = arg1;
     *out_esi = (uint32_t)(uintptr_t)(self);
-    (CMoAttachments_SetCaster((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_edx), (*out_eax));
+    CMoAttachments_SetCaster((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_edx);
 
     /* Original: mov ecx, [esp+0xc]; push ecx; mov ecx, esi; call ... */
     /* After the first call, esp is (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), so [esp+0xc] is the original second stack argument. */
     arg2 = arg_0x8;
-    (CMoAttachments_SetTarget(XI_CAST(unsigned char *, in_esi), arg2, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_edx), (*out_eax));
+    CMoAttachments_SetTarget(XI_CAST(unsigned char *, in_esi), arg2, 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_edx);
 
     /* Original: pop esi */
     *out_esi = saved_esi;

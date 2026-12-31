@@ -26,11 +26,11 @@ void registry_save_pad_config_wrapper_wrapper_step_registry_create_ffxi_key_wrap
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uintptr_t)((struct o_10017520_4 *)(*out_ecx));
     uint8_t uVar1;
-    *out_eax = ((XI_AT(-4) registry_create_ffxi_key_wrapper((struct o_10018e50_0 *)((struct o_10017520_4 *)(*out_ecx)), 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+    *out_eax = ((XI_AT(-8) registry_create_ffxi_key_wrapper((struct o_10018e50_0 *)((struct o_10017520_4 *)(*out_ecx)), 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     ((struct o_10017850_0 *)param_1)->f_0 = (uintptr_t)c_10329f24;
     ((struct o_10017850_0 *)param_1)->f_18 = (uint8_t)0;
     *out_eax = (InitApplicationDefaults(), 0u);
-    uVar1 = ((uint32_t)Shader_do__snprintf_a(-4, (uintptr_t)in_esi, 0u, 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    uVar1 = ((uint32_t)Shader_do__snprintf_a(-8, (uintptr_t)in_esi, 0u, 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     ((struct o_10017850_0 *)param_1)->f_18 = (uint8_t)uVar1;
     *out_eax = param_1;
     return;

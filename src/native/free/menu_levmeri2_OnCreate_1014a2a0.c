@@ -9,7 +9,7 @@
 #include "player_in_mog_house_or_nomad_101cc070.h"
 #include "send_0x0C0_job_points_req_100e4fa0.h"
 
-void menu_levmeri2_OnCreate(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t menu_levmeri2_OnCreate(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -70,7 +70,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t6 = CTkPersonaMain_menu_bluehelp(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), 0xfffffc19u, 0xfffffc19u, 0u, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+        t6 = CTkPersonaMain_menu_bluehelp(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), 0u, 0xfffffc19u, 0xfffffc19u, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
         t7 = (*out_edx);
         t8 = (XI_GLOBAL(uint32_t, 0x10578428u));
         t9 = (menu_levmeri2_OnCreate_step_Init(XI_CAST(unsigned char *, t8), 0u, 0u, 0u, t7, 0u, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
@@ -119,7 +119,7 @@ L_1014a2fe: ;
         edx = t17;
     }
     *out_edx = edx;
-    return;
+    return eax;
 L_1014a2fb: ;
     xi_st8(self + (89), (uint8_t)(0u));
     goto L_1014a2fe;

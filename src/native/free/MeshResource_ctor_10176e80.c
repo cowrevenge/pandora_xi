@@ -15,7 +15,7 @@ void MeshResource_ctor(struct o_10176e80_0 *param_1, uintptr_t *out_eax, uintptr
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uint32_t)(*out_ecx);
     (CMoResource_ConstructBase((uintptr_t)param_1, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
-    param_1->f_0 = (struct o_n7934 *)c_10336698;
+    param_1->f_0 = (struct o_100721f0_v21 *)c_10336698;
     param_1->f_30 = 0;
     *out_eax = (uintptr_t)param_1;
     return;

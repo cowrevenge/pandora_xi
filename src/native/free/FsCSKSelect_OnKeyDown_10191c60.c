@@ -5,12 +5,12 @@
 #include "CTkMenuCtrlData_SetCursol_10118db0.h"
 #include "FsCSKLogic_onInternalCommand_10190c70.h"
 
-void FsCSKSelect_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsCSKSelect_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
@@ -153,7 +153,7 @@ E_10191c9b:
     case 0x10191d72u: edx = xi_ld8(XI_PTR(unsigned char *, 0x10191ee0u + (uint32_t)(int16_t)arg1 - 5u)); goto L_10191d72;
     default: XI_TRAP(0x10191ca3u, "switch");
     }
-    return;
+    return 0;
 L_10191caa: ;
 E_10191caa:
     t24 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (76));
@@ -169,7 +169,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t33;
-    return;
+    return t32;
 L_10191cc1: ;
 E_10191cc1:
     t21 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (76));
@@ -182,7 +182,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t23;
-    return;
+    return t22;
 L_10191cdc: ;
 E_10191cdc:
     t18 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (76));
@@ -195,7 +195,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t20;
-    return;
+    return t19;
 L_10191cf3: ;
 E_10191cf3:
     *out_eax = eax;
@@ -206,7 +206,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t17;
-    return;
+    return t16;
 L_10191d03: ;
 E_10191d03:
     t8 = xi_ld32(XI_PTR(unsigned char *, ecx) + (24));
@@ -228,7 +228,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t11;
-    return;
+    return t10;
 L_10191d28: ;
 E_10191d28:
     t12 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (76));
@@ -242,7 +242,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t15;
-    return;
+    return t14;
 L_10191d41: ;
 E_10191d41:
     xi_st8(XI_PTR(unsigned char *, ecx) + (28), (uint8_t)(0u));
@@ -269,7 +269,7 @@ E_10191d5d:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_10191d62: ;
 E_10191d62:
     *out_eax = eax;
@@ -280,7 +280,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t5;
-    return;
+    return t4;
 L_10191d72: ;
 E_10191d72:
     *out_eax = eax;
@@ -291,7 +291,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t3;
-    return;
+    return t2;
 L_10191d82: ;
 E_10191d82:
     if (edx != 2u) goto L_10191e52;
@@ -300,7 +300,7 @@ E_10191d8b:
     t34 = (edx & 0xffff0000u) | xi_ld16(self + (28));
     *out_edx = t34;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, eax), t34, 0u, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0xcu), t34, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, eax), t34, 0u, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0xcu), t34, 0u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t35 = (*out_edx);
     if ((uint32_t)(int16_t)arg1 - 1u > 0x12u)
     {
@@ -323,7 +323,7 @@ E_10191da6:
     case 0x10191e3fu: goto L_10191e3f;
     default: XI_TRAP(0x10191daeu, "switch");
     }
-    return;
+    return 0;
 L_10191db5: ;
 E_10191db5:
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (24))) + (24))) + (61688)) == 1u)
@@ -344,7 +344,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t52;
-    return;
+    return t51;
 L_10191dd4: ;
 E_10191dd4:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
@@ -355,12 +355,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t50;
-    return;
+    return t49;
 L_10191de7: ;
 E_10191de7:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t43 = CTkInputCtrl_fn_10123a70(0x3eu, 0x35u, 4u, (*out_edx), (pnx_esp - 0x14u), 0x35u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t43 = CTkInputCtrl_fn_10123a70(4u, (uint32_t)((uint32_t)(int16_t)arg1 - 1u), 4u, (*out_edx), (pnx_esp - 0x14u), 0x35u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t44 = (*out_edx);
     if ((uint8_t)t43 == 0u)
     {
@@ -381,7 +381,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t46;
-    return;
+    return t45;
 L_10191e0d: ;
 E_10191e0d:
     *out_eax = eax;
@@ -392,7 +392,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t48;
-    return;
+    return t47;
 L_10191e19: ;
 E_10191e19:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
@@ -403,7 +403,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t42;
-    return;
+    return t41;
 L_10191e2c: ;
 E_10191e2c:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
@@ -414,7 +414,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t40;
-    return;
+    return t39;
 L_10191e3f: ;
 E_10191e3f:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
@@ -425,7 +425,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t38;
-    return;
+    return t37;
 L_10191e52: ;
 E_10191e52:
     if (edx != 3u) goto L_10191d5d;
@@ -447,7 +447,7 @@ E_10191e6a:
     case 0x10191ea9u: edx = xi_ld8(XI_PTR(unsigned char *, 0x10191f40u + (uint32_t)(int16_t)arg1 - 1u)); goto L_10191ea9;
     default: XI_TRAP(0x10191e72u, "switch");
     }
-    return;
+    return 0;
 L_10191e79: ;
 E_10191e79:
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (24))) + (61688)) == 1u)
@@ -465,7 +465,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t31;
-    return;
+    return t30;
 L_10191e99: ;
 E_10191e99:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
@@ -476,7 +476,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t29;
-    return;
+    return t28;
 L_10191ea9: ;
 E_10191ea9:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
@@ -487,5 +487,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t27;
-    return;
+    return t26;
 }

@@ -12,7 +12,7 @@ extern uintptr_t FsCSKLogic_initialUpdate(uintptr_t);
 void FsCSKLogic_init(struct o_10190950_0 *param_1, struct o_10190950_1 *param_2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     param_1->f_4 = 0xe;
-    param_1->f_18 = (struct o_n8823 *)param_2;
+    param_1->f_18 = (struct o_10190bb0_v3 *)param_2;
     param_1->f_c = 0;
     param_1->f_8 = 0;
     (((uint32_t)FsCSKLogic_initialUpdate((uintptr_t)param_1)), 0u);

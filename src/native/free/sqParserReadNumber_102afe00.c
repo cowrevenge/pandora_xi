@@ -75,10 +75,10 @@ uint32_t sqParserReadNumber(void *self, uintptr_t arg1, float *arg2, uintptr_t i
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = (uint32_t)edx;
-    t8 = sq_debug_printf(-12, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    t8 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t9 = (*out_ecx);
     t10 = (*out_edx);
-    t11 = sq_debug_printf(-24, (uintptr_t)(&g_103bf648), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bf648));
+    t11 = sq_debug_printf(-32, (uintptr_t)(&g_103bf648), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bf648));
     return (uint32_t)t11 & 0xffffff00u;
 L_102afe5c:;
     return (eax & 0xffffff00u) | ((uint8_t)(eax | 0xffu));

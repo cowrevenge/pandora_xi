@@ -9,7 +9,7 @@
 
 uint32_t XiModelActor_BuildWorldMatrix(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
@@ -69,7 +69,7 @@ E_100c4b69:
     t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t6 = matrix44_rotate_z(XI_CAST(unsigned char *, arg2), t5, t5, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = matrix44_rotate_z(XI_CAST(unsigned char *, arg2), t5, t5, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     eax = t6;
 E_100c4b74:
     *out_eax = eax;
@@ -84,7 +84,7 @@ E_100c4b7e:
     t10 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
     *out_eax = t10;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t11 = matrix44_rotate_y(XI_CAST(unsigned char *, arg2), t10, t10, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t11 = matrix44_rotate_y(XI_CAST(unsigned char *, arg2), t10, t10, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     eax = t11;
 E_100c4b89:
     *out_eax = eax;
@@ -99,7 +99,7 @@ E_100c4b93:
     *out_eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     t15 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t16 = matrix44_rotate_x(XI_CAST(unsigned char *, arg2), t15, t15, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t16 = matrix44_rotate_x(XI_CAST(unsigned char *, arg2), t15, t15, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     eax = t16;
 E_100c4b9d:
     *out_eax = eax;

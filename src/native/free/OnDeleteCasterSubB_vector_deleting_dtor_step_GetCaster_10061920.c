@@ -1,38 +1,28 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10061920 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10061920.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "OnDeleteCasterSubB_vector_deleting_dtor_step_GetCaster_10061920.h"
 #include "CMoTask_Destructor_100747c0.h"
+#include "XiSkeletonActor_ShowWeapon_100d5f10.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 #include "YmResource_dtor_1003b5c0.h"
 
-/* not converted yet: XiSkeletonActor_ShowWeapon */
-#ifdef XI_JUDGE32
-#include "XiSkeletonActor_ShowWeapon_100d5f10.h"
-#ifdef XI_STACK
-#define XiSkeletonActor_ShowWeapon(sp, a0, a1, a2, a3, a4, a6, a7) (XiSkeletonActor_ShowWeapon)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
-#else
-#define XiSkeletonActor_ShowWeapon(sp, a0, a1, a2, a3, a4, a6, a7) (XiSkeletonActor_ShowWeapon)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
-#endif
-#else
-extern void XiSkeletonActor_ShowWeapon(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiSkeletonActor_ShowWeapon(sp, ...) (XiSkeletonActor_ShowWeapon)(__VA_ARGS__)
-#endif
-void OnDeleteCasterSubB_vector_deleting_dtor_step_GetCaster(struct o_10061920_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void OnDeleteCasterSubB_vector_deleting_dtor_step_GetCaster(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t eax = (*out_eax);
-    uintptr_t edx = in_edx;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax = (*out_eax);
+    uint32_t edx = in_edx;
     uint32_t t1;
-    uintptr_t t2;
-    uintptr_t t3;
-    uintptr_t t4;
-    uintptr_t t5;
-    uintptr_t t6;
-    uintptr_t t7;
-    uintptr_t t8;
-    t1 = self->f_78;
-    self->f_0 = (struct o_10001cc0_1 *)c_1032be08;
-    self->f_34 = (uintptr_t)c_1032bdec;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
+    uint32_t t8;
+    t1 = xi_ld32(self + (120));
+    xi_st32(self + (0), (uint32_t)(0x1032be08u));
+    xi_st32(self + (52), (uint32_t)(0x1032bdecu));
     if (t1 != 0u)
     {
         eax = t1;
@@ -40,27 +30,25 @@ void OnDeleteCasterSubB_vector_deleting_dtor_step_GetCaster(struct o_10061920_0 
     }
     else
     {
-        t2 = self->f_7c;
+        t2 = xi_ld32(self + (124));
         *out_edx = in_edx;
-        t3 = (XI_AT(-4) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->f_34), edx, out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_edx)));
         t4 = (*out_edx);
         *out_edx = t4;
-        t5 = (XiSkeletonActor_ShowWeapon(-28, t3, t2, 0u, eax, edx, out_eax, out_edx), (*out_eax));
+        pnx_esp = pnx_sp0_src - 0x10u;
+        t5 = (XiSkeletonActor_ShowWeapon(XI_CAST(unsigned char *, t3), t2, 0u, eax, edx, (pnx_sp0_src - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;
     }
     *out_eax = eax;
     *out_edx = edx;
-    t7 = (uint32_t)((uint32_t)((XI_AT(-12) YmResource_dtor((struct o_1003b5c0_0 *)(&self->f_34), edx, out_edx)), 0u));
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t7 = (uint32_t)(uintptr_t)((YmResource_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t8 = (*out_edx);
+    pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = t8;
-    (XI_AT(-8) CMoTask_Destructor((uintptr_t)self, t7, out_edx));
-    return;
+    CMoTask_Destructor((uint32_t)(uintptr_t)(self), t7, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }
-
-#undef XiSkeletonActor_ShowWeapon
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define OnDeleteCasterSubB_vector_deleting_dtor_step_GetCaster(a0, a1, a2, a3, a4) (XI_SP(a2) OnDeleteCasterSubB_vector_deleting_dtor_step_GetCaster((struct o_10061920_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

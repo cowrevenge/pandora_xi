@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void StAvatar_bit_math_routine(uint32_t arg1, uint32_t arg2, uintptr_t *out_edx);
+uintptr_t StAvatar_bit_math_routine(uint32_t arg1, uint32_t arg2, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define StAvatar_bit_math_routine(a0, a1, a2) StAvatar_bit_math_routine((a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define StAvatar_bit_math_routine(a0, a1, a2) ((uint32_t)(uintptr_t)StAvatar_bit_math_routine((a0), (a1), (uintptr_t *)(uintptr_t)(a2)))
 #endif

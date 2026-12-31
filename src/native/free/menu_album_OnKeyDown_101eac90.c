@@ -6,7 +6,7 @@
 #include "YkDiary_ctor_101cc9c0.h"
 #include "menu_album_OnKeyDown_inner_step_101ea9b0.h"
 
-void menu_album_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_album_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -118,7 +118,7 @@ E_101eaafb:
     case 0x101eab42u: goto L_101eab42;
     default: XI_TRAP(0x101eaafbu, "switch");
     }
-    return;
+    return 0;
 L_101ea9e0: ;
 E_101ea9e0:
     if ((uint32_t)(int16_t)arg_0x4 - 1u > 4u)
@@ -136,7 +136,7 @@ E_101ea9ee:
     case 0x101eaa51u: goto L_101eaa51;
     default: XI_TRAP(0x101ea9eeu, "switch");
     }
-    return;
+    return 0;
 L_101ea9f5: ;
 E_101ea9f5:
     if ((int16_t)xi_ld16(self + (26)) <= 0)
@@ -149,7 +149,7 @@ E_101ea9fe:
     xi_st16(self + (26), (uint16_t)((uint16_t)(eax - 1u)));
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax - 1u);
 L_101eaa07: ;
 E_101eaa07:
     if ((XI_GLOBAL(uint32_t, 0x10662f68u)) != 0u)
@@ -204,7 +204,7 @@ E_101eaa48:
     xi_st16(self + (26), (uint16_t)((uint16_t)(ecx + 1u)));
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101eaa51: ;
 E_101eaa51:
     *out_eax = eax;
@@ -218,7 +218,7 @@ L_101eaa5a: ;
 E_101eaa5a:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101eaa80: ;
 E_101eaa80:
     if ((uint32_t)(int16_t)arg_0x4 - 1u > 5u)
@@ -237,7 +237,7 @@ E_101eaa8b:
     case 0x101eaabfu: goto L_101eaabf;
     default: XI_TRAP(0x101eaa8bu, "switch");
     }
-    return;
+    return 0;
 L_101eaa92: ;
 E_101eaa92:
     if ((int16_t)xi_ld16(self + (24)) <= 0)
@@ -250,7 +250,7 @@ E_101eaa9b:
     xi_st16(self + (24), (uint16_t)((uint16_t)(eax - 1u)));
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax - 1u);
 L_101eaaa3: ;
 E_101eaaa3:
     if ((int16_t)xi_ld16(self + (26)) >= 5)
@@ -263,7 +263,7 @@ E_101eaaad:
     xi_st16(self + (26), (uint16_t)((uint16_t)(eax + 1u)));
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax + 1u);
 L_101eaab5: ;
 E_101eaab5:
     *out_eax = eax;
@@ -273,7 +273,7 @@ E_101eaab5:
     t14 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t14;
-    return;
+    return t13;
 L_101eaabf: ;
 E_101eaabf:
     *out_eax = eax;
@@ -287,7 +287,7 @@ L_101eaac6: ;
 E_101eaac6:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101eab02: ;
 E_101eab02:
     if ((int16_t)xi_ld16(self + (22)) <= 0)
@@ -300,7 +300,7 @@ E_101eab0b:
     xi_st16(self + (22), (uint16_t)((uint16_t)(eax - 1u)));
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax - 1u);
 L_101eab13: ;
 E_101eab13:
     if ((int16_t)xi_ld16(self + (22)) >= 5)
@@ -313,7 +313,7 @@ E_101eab1d:
     xi_st16(self + (22), (uint16_t)((uint16_t)(eax + 1u)));
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return (uint32_t)(eax + 1u);
 L_101eab25: ;
 E_101eab25:
     if (xi_ld16(self + (22)) != 0u) goto L_101eab49;
@@ -325,7 +325,7 @@ E_101eab2c:
     t7 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t7;
-    return;
+    return t6;
 L_101eab42: ;
 E_101eab42:
     *out_eax = eax;
@@ -339,7 +339,7 @@ L_101eab49: ;
 E_101eab49:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101eacb4: ;
 E_101eacb4:
     t8 = arg_0x8;
@@ -359,5 +359,5 @@ E_101eacc9:
 L_101eacde: ;
 E_101eacde:
     *out_esi = in_esi;
-    return;
+    return eax;
 }

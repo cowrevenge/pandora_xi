@@ -9,18 +9,18 @@ uintptr_t CTkMenuPrimitive_CTkMenuPrimitive_do_ntGameTimeGet(struct o_1012e000_0
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
-    uintptr_t ecx;
+    uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uintptr_t t3;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-4) ntGameTimeGet(&pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    t1 = ((XI_AT(-8) ntGameTimeGet(&pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     t2 = (uint32_t)(*out_edx);
-    if ((uint32_t)self->a_0[7].f_0 <= t1)
+    if ((uint32_t)self->f_1c <= t1)
     {
         eax = t1;
-        ecx = self->a_0[7].f_0;
+        ecx = (uint32_t)self->f_1c;
         edx = t2;
         goto L_1012e013;
     }

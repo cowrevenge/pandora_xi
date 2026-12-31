@@ -111,7 +111,7 @@ uintptr_t module_do_qsort(void *self, struct o_100fde80_1 *arg1, uintptr_t *arg2
                 eax = t10;
                 ecx = t11;
                 edx = t12;
-                (fn_103156f3(-52, 0x0u, (*out_ecx), (uintptr_t)arg1, 0xcu, 8u, (uintptr_t)c_100fde10, in_edi, esi, ebx, in_edi, esi, (uintptr_t)arg1, 0xcu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+                (fn_103156f3(-44, 0x0u, (*out_ecx), (uintptr_t)c_100fde10, 8u, 8u, (uintptr_t)c_100fde10, in_edi, esi, ebx, in_edi, esi, (uintptr_t)arg1, 0xcu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
             }
         }
     }

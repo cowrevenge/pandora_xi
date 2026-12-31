@@ -12,7 +12,7 @@
 #include "menu_itemctrl_fn_101dd520_101dd520.h"
 #include "menu_itemctrl_fn_101dd5a0_101dd5a0.h"
 
-void YkWndBazarMessage_OnDestroyPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+uint32_t YkWndBazarMessage_OnDestroyPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xa0u;
@@ -169,7 +169,7 @@ E_101dd425:
                     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-132));
                     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-136));
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x90u);
-                    t22 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-128))), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-132)), (uint32_t)(pnx_sp0_src + (uint32_t)(-136)), 1u, eax, (uint32_t *)(uintptr_t)(out_edx));
+                    t22 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-128))), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-132)), (uint32_t)(pnx_sp0_src + (uint32_t)(-136)), eax, (uint32_t *)(uintptr_t)(out_edx));
                     t23 = (*out_edx);
                     if ((uint8_t)t22 == 0u)
                     {
@@ -189,7 +189,7 @@ E_101dd442:
                         xi_st32(pnx_sp0 + (-160), (uint32_t)(1u));
                         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-124));
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x90u);
-                        t26 = gcGroupSetComlinkMessage(XI_CAST(unsigned char *, (*out_ecx)), 1u, t25, t24, (uint32_t)(pnx_sp0_src + (uint32_t)(-124)), t24, (*out_edx), (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                        t26 = gcGroupSetComlinkMessage(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-124)), 1u, t25, t24, t24, (*out_edx), (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                         t27 = (*out_edx);
                         eax = t26;
                         edx = t27;
@@ -262,7 +262,7 @@ E_101dd3b3:
                 *out_of = 0u;
                 *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-124));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x90u);
-    t13 = (uint32_t)(uintptr_t)((menu_itemctrl_fn_101dd5a0((struct menu_itemctrl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-124)), 2u, 5u, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-124)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t13 = (uint32_t)(uintptr_t)((menu_itemctrl_fn_101dd5a0((struct menu_itemctrl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 2u, 5u, 5u, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-124)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
                 eax = t13;
             }
 E_101dd3cf:
@@ -320,7 +320,7 @@ E_101dd364:
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-124));
             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x90u);
-    t5 = (uint32_t)(uintptr_t)((menu_itemctrl_fn_101dd5a0((struct menu_itemctrl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-124)), 0u, 4u, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-124)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t5 = (uint32_t)(uintptr_t)((menu_itemctrl_fn_101dd5a0((struct menu_itemctrl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 4u, 4u, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-124)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
             t6 = (*out_edx);
             xi_st32(pnx_sp0 + (-148), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-124))));
             *out_edx = t6;
@@ -342,7 +342,7 @@ E_101dd460:
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x90u);
-        t28 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t28 = TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
         t29 = (*out_edx);
         eax = t28;
         edx = t29;
@@ -369,5 +369,5 @@ E_101dd482:
     *out_ebx = loc_8c;
     *out_esi = loc_90;
     *out_edx = edx;
-    return;
+    return eax;
 }

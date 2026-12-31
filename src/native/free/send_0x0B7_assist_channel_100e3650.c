@@ -57,7 +57,7 @@ unsigned af;
     *out_eax = eax;
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xb7u, 0u, 0u, (*out_ecx), edi, edx, edx, 0xb7u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_ecx), edi, edx, edx, 0xb7u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     t2 = (*out_ecx);
     if (t1 == 0u)
     {

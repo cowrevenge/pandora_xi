@@ -173,7 +173,7 @@ E_10080073:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x10355408u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    *out_eax = cmd_ver_print_matching_lines(0x10355408u, (uint32_t)(pnx_sp0_src + (uint32_t)(-19)), 7u, 0x1e00u, 0u, edi, edx, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = cmd_ver_print_matching_lines(0x1e00u, 0x10355408u, (uint32_t)(pnx_sp0_src + (uint32_t)(-19)), 7u, 0u, edi, edx, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     edx = t10;
 L_1008008c: ;

@@ -29,7 +29,7 @@ extern void YmSpline_AllocTable(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uint
 extern void CMoSpline_BuildSegmentTables(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CMoSpline_BuildSegmentTables(sp, ...) (CMoSpline_BuildSegmentTables)(__VA_ARGS__)
 #endif
-struct o_100639c0_0 *YmVtxList_YmVtxList_GetSpline(uint32_t pnx_entry, struct x_YmVtxList *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *machine_ebp, struct o_10003710_v53 *machine_ebx, uintptr_t machine_edi, struct x_YmVtxList *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+struct o_100639c0_0 *YmVtxList_YmVtxList_GetSpline(uint32_t pnx_entry, struct x_YmVtxList *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *machine_ebp, struct o_10001e70_v183 *machine_ebx, uintptr_t machine_edi, struct x_YmVtxList *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -37,19 +37,19 @@ struct o_100639c0_0 *YmVtxList_YmVtxList_GetSpline(uint32_t pnx_entry, struct x_
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10003710_v53 **)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10001e70_v183 **)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_14;
     uint32_t l_10;
     uint32_t l_c;
     uint32_t l_8;
-    struct o_10003710_v53 *l_4;
+    struct o_10001e70_v183 *l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ebp = in_ebp;
@@ -203,11 +203,11 @@ E_10063b80:;
         }
     E_10063ba8:;
         t5 = self->f_0;
-        self->f_4 = (struct o_n7087 *)((struct o_10063b80_13 *)eax);
+        self->f_4 = (struct o_n16018 *)((struct o_10063b80_13 *)eax);
         *out_edx = (uint32_t)edx;
         (YmSpline_AllocTable(-40, (uintptr_t)((struct o_10063b80_13 *)eax), t5, 7u, 0u, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
         t6 = (uint32_t)(*out_edx);
-        t7 = (uint32_t)self->f_4->f_14 + 4u;
+        t7 = self->f_4->f_14 + 4u;
         if (((int32_t)self->f_0) <= 0)
         {
             eax = self->f_0;
@@ -256,7 +256,7 @@ E_10063b80:;
     L_10063c1a:;
     E_10063c1a:;
         *out_edx = (uint32_t)edx;
-        (CMoSpline_BuildSegmentTables(-24, 0x0u, (uintptr_t)self->f_4, ebp, ebx, edi, in_esi, in_fswx, ebp, edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+        (CMoSpline_BuildSegmentTables(-24, 0x0u, (uintptr_t)self->f_4, ebp, ebx, edi, in_esi, in_fswx, ebp, edi, in_esi, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
         t18 = (uint32_t)(*out_edx);
         edx = t18;
     }
@@ -279,4 +279,4 @@ E_10063c25:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmVtxList_YmVtxList_GetSpline(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a12) YmVtxList_YmVtxList_GetSpline(((a0) == 0x10063b8fu ? 1u : (a0) == 0x10063b9du ? 2u : (a0) == 0x10063ba6u ? 3u : (a0) == 0x10063ba8u ? 4u : (a0) == 0x10063bdfu ? 5u : (a0) == 0x10063c1au ? 6u : (a0) == 0x10063c25u ? 7u : 0u), (struct x_YmVtxList *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a8), (struct o_10003710_v53 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (struct x_YmVtxList *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))
+#define YmVtxList_YmVtxList_GetSpline(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a12) YmVtxList_YmVtxList_GetSpline(((a0) == 0x10063b8fu ? 1u : (a0) == 0x10063b9du ? 2u : (a0) == 0x10063ba6u ? 3u : (a0) == 0x10063ba8u ? 4u : (a0) == 0x10063bdfu ? 5u : (a0) == 0x10063c1au ? 6u : (a0) == 0x10063c25u ? 7u : 0u), (struct x_YmVtxList *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a8), (struct o_10001e70_v183 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (struct x_YmVtxList *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

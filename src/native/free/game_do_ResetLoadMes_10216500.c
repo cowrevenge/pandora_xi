@@ -75,7 +75,7 @@ E_10216522:
     *out_edx = edx;
     t5 = (XI_GLOBAL(uint32_t, 0x10664494u));
     pnx_esp = pnx_sp0_src - 0x4u;
-    (YkWndSearchList_InitInfo(XI_CAST(unsigned char *, t5), 0u, in_edi, edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    YkWndSearchList_InitInfo(XI_CAST(unsigned char *, t5), 0u, in_edi, edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     t8 = (XI_GLOBAL(uint32_t, 0x10664494u)) + 0x5cu;
@@ -91,7 +91,7 @@ E_10216522:
     t13 = (FFWCaSetQueryStatus(XI_CAST(uint32_t *, t8), 1u, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
     t14 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x4u;
-    (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664494u))), 1u, t8, 1u, 0u, 0u, 0u, in_df, t13, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664494u))), 0u, 0u, 0u, 1u, t8, 1u, in_df, t13, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     *out_esi = in_esi;
     return;
 }

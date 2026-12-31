@@ -42,7 +42,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x118u);
     xi_st32(pnx_sp0 + (-276), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
     *out_ecx = t1;
     pnx_esp = pnx_sp0_src - 0xfcu;
-    (Font_QueueText((uint32_t)(pnx_sp0_src + (uint32_t)(-256)), cow_f2bits(d4), cow_f2bits(d3), 0u, in_df), 0u);
+    (Font_QueueText(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), cow_f2bits(d4), cow_f2bits(d3), in_df), 0u);
     t5 = (*out_ecx);
     edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
     eax = 0u;

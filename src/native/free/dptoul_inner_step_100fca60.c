@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "dptoul_inner_step_100fca60.h"
 
-void dptoul_inner_step(struct o_100e70b0_0 *param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx)
+void dptoul_inner_step(struct o_10033a70_1 *param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     *out_eax = param_2;
     *out_ecx = (uintptr_t)param_1;
@@ -30,4 +30,4 @@ void dptoul_inner_step(struct o_100e70b0_0 *param_1, uint32_t param_2, uint32_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define dptoul_inner_step(a0, a1, a2, a3, a4) dptoul_inner_step((struct o_100e70b0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define dptoul_inner_step(a0, a1, a2, a3, a4) dptoul_inner_step((struct o_10033a70_1 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

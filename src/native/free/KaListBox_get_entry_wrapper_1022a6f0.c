@@ -15,7 +15,7 @@ uint32_t KaListBox_get_entry_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = KaListBox_KaListBox_get_entry(XI_CAST(struct KaListBox *, param_1), xi_ld32(XI_PTR(unsigned char *, param_1) + (48)), (pnx_esp - 0x8u), out_edx);
-      return (uint32_t)(KaListBox_do_GetInstance(XI_CAST(unsigned char *, in_esi), uVar1, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), uVar1, &pnx_callee_ebx, &pnx_callee_ecx, out_edx));
+    uVar1 = KaListBox_KaListBox_get_entry(XI_CAST(struct KaListBox *, param_1), xi_ld32(XI_PTR(unsigned char *, param_1) + (48)), (pnx_sp0_src - 0xcu), out_edx);
+      return (uint32_t)(KaListBox_do_GetInstance(XI_CAST(unsigned char *, in_esi), uVar1, 0u, 0u, 0u, (*out_edx), 0u, (pnx_sp0_src - 0xcu), uVar1, &pnx_callee_ebx, &pnx_callee_ecx, out_edx));
 /* COW_LIFTED END */
 }

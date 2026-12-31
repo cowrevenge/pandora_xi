@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "StDancer_SetFlags_102517d0.h"
 
-void StDancer_SetFlags(struct o_100493f0_v7 *param_1, uint32_t param_2, uint32_t param_3)
+void StDancer_SetFlags(struct o_101e9ec0_v8 *param_1, uint32_t param_2, uint32_t param_3)
 {
     if (param_3 == (-1))
     {
@@ -19,4 +19,4 @@ void StDancer_SetFlags(struct o_100493f0_v7 *param_1, uint32_t param_2, uint32_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define StDancer_SetFlags(a0, a1, a2) StDancer_SetFlags((struct o_100493f0_v7 *)(uintptr_t)(a0), (a1), (a2))
+#define StDancer_SetFlags(a0, a1, a2) StDancer_SetFlags((struct o_101e9ec0_v8 *)(uintptr_t)(a0), (a1), (a2))

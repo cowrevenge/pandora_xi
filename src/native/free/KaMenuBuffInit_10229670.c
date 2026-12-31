@@ -1,35 +1,46 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10229670.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10229670 */
+#define XI_TYPED
 #include "KaMenuBuffInit_10229670.h"
 #include "KaBuffData_ctor_1018d2b0.h"
+
+/* not converted yet: KaListBox_ctor */
+#ifdef XI_JUDGE32
 #include "KaListBox_ctor_102217c0.h"
-
-void KaMenuBuffInit(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+#ifdef XI_STACK
+#define KaListBox_ctor(sp, a0, a1, a3, a4, a5, a6) (KaListBox_ctor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#else
+#define KaListBox_ctor(sp, a0, a1, a3, a4, a5, a6) (KaListBox_ctor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#endif
+#else
+extern void KaListBox_ctor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define KaListBox_ctor(sp, ...) (KaListBox_ctor)(__VA_ARGS__)
+#endif
+void KaMenuBuffInit(struct o_10229670_0 *param_1, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (KaListBox_ctor(param_1, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-      *out_eax = (KaBuffData_ctor((in_esi + 100u), (pnx_esp - 0x4u), out_eax, out_edx), (*out_eax));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (112), (uint32_t)(0xffffffff));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (120), (uint32_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (124), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (126), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (128), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (130), (uint16_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (136), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (137), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (138), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (139), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (140), (uint8_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (142), (uint16_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033c418u));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_esi = (uint32_t)(*out_ecx);
+    *out_eax = (KaListBox_ctor(-8, (uintptr_t)param_1, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+    *out_eax = ((XI_AT(-8) KaBuffData_ctor(in_esi + 100u, out_eax, out_edx)), (uint32_t)(*out_eax));
+    param_1->f_70 = 0xffffffff;
+    param_1->f_78 = 0;
+    param_1->f_7c = (uint16_t)0;
+    param_1->f_7e = (uint16_t)0;
+    param_1->f_80 = (uint16_t)0;
+    param_1->f_82 = (uint16_t)0;
+    param_1->f_88 = (uint8_t)0;
+    param_1->f_89 = (uint8_t)0;
+    param_1->f_8a = (uint8_t)0;
+    param_1->f_8b = (uint8_t)0;
+    param_1->f_8c = (uint8_t)0;
+    param_1->f_8e = (uint16_t)0;
+    param_1->f_0 = (uintptr_t)c_1033c418;
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+#undef KaListBox_ctor
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaMenuBuffInit(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a2) KaMenuBuffInit((struct o_10229670_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

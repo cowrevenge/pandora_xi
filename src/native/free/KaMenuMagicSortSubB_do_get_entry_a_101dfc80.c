@@ -152,7 +152,7 @@ E_101dfcea:
                 xi_st32(pnx_sp0 + (-172), (uint32_t)(arg4 + arg2));
                 *out_edx = arg4 + arg2;
                 pnx_esp = pnx_sp0_src - 0x98u;
-                CTkItemInfo_do_next_char_to_sq(XI_CAST(unsigned char *, (*out_ecx)), arg4 + arg2, arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0x80808080u, 0u, (*out_edx), esi, (pnx_esp - 0x18u), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                CTkItemInfo_do_next_char_to_sq(XI_CAST(unsigned char *, (*out_ecx)), 0x80808080u, arg4 + arg2, arg3, 0x80808080u, 0u, (*out_edx), esi, (pnx_esp - 0x18u), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t23 = (*out_edx);
                 edx = t23;
                 loc_84 = xi_ld32(pnx_sp0 + (-132));

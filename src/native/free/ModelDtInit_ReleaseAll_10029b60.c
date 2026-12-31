@@ -13,7 +13,7 @@ void ModelDtInit_ReleaseAll(void *self, uintptr_t in_edx, uintptr_t *out_eax, ui
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_100030c0_v5 ***esi;
+    uintptr_t *esi;
     struct o_100030c0_v5 *t1;
     uintptr_t t10;
     uint32_t t11;
@@ -36,18 +36,18 @@ void ModelDtInit_ReleaseAll(void *self, uintptr_t in_edx, uintptr_t *out_eax, ui
 L_10029b66:;
     if ((*esi) == 0)
     {
-        eax = (uintptr_t)(*esi);
+        eax = *esi;
     }
     else
     {
-        eax = (uintptr_t)(*esi);
-        *out_eax = (uintptr_t)((struct o_100030c0_v5 **)eax);
+        eax = *esi;
+        *out_eax = eax;
         *out_edx = edx;
         t1 = *((struct o_100030c0_v5 **)eax);
-        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)eax);
         t3 = (*out_ecx);
         t4 = (*out_edx);
-        *esi = 0;
+        *esi = 0u;
         eax = t2;
         ecx = t3;
         edx = t4;

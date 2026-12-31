@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "game_global_state_routine_a_102a8270.h"
 
-void game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, struct o_10003710_t3 *machine_eax, uint32_t machine_ebx, uintptr_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t game_global_state_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, struct o_10003710_t3 *machine_eax, uint32_t machine_ebx, uintptr_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     uint32_t l_c;
     uint32_t l_8;
@@ -258,9 +258,9 @@ E_102a828d:;
     eax = (uintptr_t)((struct o_10003710_t3 *)arg_0x4);
     esi = esi - edx;
 E_102a8299:;
-    ecx = (uint32_t)((int8_t)((struct o_10199090_0 *)eax)->f_0);
-    edx = (uint32_t)((int8_t)((struct o_10199090_0 *)eax)->f_1);
-    ebx = (uint32_t)((int8_t)((struct o_10199090_0 *)eax)->f_2);
+    ecx = (uint32_t)((int8_t)((struct o_100bdb80_1 *)eax)->f_0);
+    edx = (uint32_t)((int8_t)((struct o_100bdb80_1 *)eax)->f_1);
+    ebx = (uint32_t)((int8_t)((struct o_100bdb80_1 *)eax)->f_2);
 L_102a82a4:;
 E_102a82a4:;
     t1 = ((struct o_102a8270_v115 *)eax)[1].f_0;
@@ -282,7 +282,7 @@ E_102a82a4:;
     edx = edx + ((uint32_t)((int8_t)t2));
 E_102a82c8:;
     *out_edx = edx;
-    return;
+    return eax;
 L_102a82cc:;
 E_102a82cc:;
     if (((uint16_t)ecx) != 4u)
@@ -301,32 +301,32 @@ E_102a82d2:;
     edx = (uint32_t)((int8_t)t6);
 L_102a82e9:;
 E_102a82e9:;
-    t8 = ((struct o_102a8270_v148 *)eax)[1].f_0;
-    t9 = ((struct o_102a8270_v148 *)eax)[1].f_1;
+    t8 = ((struct o_102a8270_v149 *)eax)[1].f_0;
+    t9 = ((struct o_102a8270_v149 *)eax)[1].f_1;
     t10 = arg_0x4;
-    ((struct o_102a8270_v148 *)eax)[1].f_0 = (uint8_t)((uint8_t)(ecx + ((uint32_t)((int8_t)t8))));
-    t11 = ((struct o_102a8270_v148 *)eax)[1].f_2;
-    ((struct o_102a8270_v148 *)eax)[1].f_1 = (uint8_t)((uint8_t)(edx + ((uint32_t)((int8_t)t9))));
+    ((struct o_102a8270_v149 *)eax)[1].f_0 = (uint8_t)((uint8_t)(ecx + ((uint32_t)((int8_t)t8))));
+    t11 = ((struct o_102a8270_v149 *)eax)[1].f_2;
+    ((struct o_102a8270_v149 *)eax)[1].f_1 = (uint8_t)((uint8_t)(edx + ((uint32_t)((int8_t)t9))));
     t12 = (uint32_t)t10 + ((uint32_t)((int8_t)t11));
-    t13 = ((struct o_102a8270_v148 *)eax)[1].f_3;
+    t13 = ((struct o_102a8270_v149 *)eax)[1].f_3;
     arg_0x4 = t12;
-    ((struct o_102a8270_v148 *)eax)[1].f_2 = (uint8_t)((uint8_t)t12);
+    ((struct o_102a8270_v149 *)eax)[1].f_2 = (uint8_t)((uint8_t)t12);
     t14 = ((uint32_t)((int8_t)t13)) + arg_0x8;
     arg_0x8 = t14;
-    ((struct o_102a8270_v148 *)eax)[1].f_3 = (uint8_t)((uint8_t)t14);
+    ((struct o_102a8270_v149 *)eax)[1].f_3 = (uint8_t)((uint8_t)t14);
     if (((int32_t)(esi - 4u)) > 0)
     {
-        eax = (uintptr_t)((((struct o_102a8270_v148 *)eax) + (1)));
+        eax = (uintptr_t)((((struct o_102a8270_v149 *)eax) + (1)));
         ecx = ecx + ((uint32_t)((int8_t)t8));
         edx = edx + ((uint32_t)((int8_t)t9));
         esi = esi - 4u;
         goto L_102a82e9;
     }
-    eax = (uintptr_t)((((struct o_102a8270_v148 *)eax) + (1)));
+    eax = (uintptr_t)((((struct o_102a8270_v149 *)eax) + (1)));
     edx = edx + ((uint32_t)((int8_t)t9));
 E_102a8326:;
     *out_edx = edx;
-    return;
+    return eax;
 L_102a832a:;
 E_102a832a:;
     if (edx != 0u)
@@ -393,8 +393,8 @@ E_102a8386:;
 L_102a8394:;
 E_102a8394:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_global_state_routine_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) game_global_state_routine_a(((a0) == 0x102a828du ? 1u : (a0) == 0x102a8299u ? 2u : (a0) == 0x102a82a4u ? 3u : (a0) == 0x102a82c8u ? 4u : (a0) == 0x102a82ccu ? 5u : (a0) == 0x102a82d2u ? 6u : (a0) == 0x102a82e9u ? 7u : (a0) == 0x102a8326u ? 8u : (a0) == 0x102a832au ? 9u : (a0) == 0x102a8331u ? 10u : (a0) == 0x102a8334u ? 11u : (a0) == 0x102a8337u ? 12u : (a0) == 0x102a833eu ? 13u : (a0) == 0x102a8358u ? 14u : (a0) == 0x102a836fu ? 15u : (a0) == 0x102a8386u ? 16u : (a0) == 0x102a8394u ? 17u : 0u), (a1), (a2), (a3), (a4), (a5), (struct o_10003710_t3 *)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))
+#define game_global_state_routine_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)game_global_state_routine_a(((a0) == 0x102a828du ? 1u : (a0) == 0x102a8299u ? 2u : (a0) == 0x102a82a4u ? 3u : (a0) == 0x102a82c8u ? 4u : (a0) == 0x102a82ccu ? 5u : (a0) == 0x102a82d2u ? 6u : (a0) == 0x102a82e9u ? 7u : (a0) == 0x102a8326u ? 8u : (a0) == 0x102a832au ? 9u : (a0) == 0x102a8331u ? 10u : (a0) == 0x102a8334u ? 11u : (a0) == 0x102a8337u ? 12u : (a0) == 0x102a833eu ? 13u : (a0) == 0x102a8358u ? 14u : (a0) == 0x102a836fu ? 15u : (a0) == 0x102a8386u ? 16u : (a0) == 0x102a8394u ? 17u : 0u), (a1), (a2), (a3), (a4), (a5), (struct o_10003710_t3 *)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

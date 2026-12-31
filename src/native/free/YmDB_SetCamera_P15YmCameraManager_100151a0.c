@@ -77,19 +77,19 @@ void YmDB_SetCamera_P15YmCameraManager(struct o_100151a0_0 *self, uintptr_t arg1
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uint32_t ecx;
     uintptr_t edi = in_edi;
     uintptr_t esi = in_esi;
-    struct o_10003710_v53 *t1;
+    struct o_10001e70_v183 *t1;
     uint32_t t2;
     l_4 = in_ebx;
     l_8 = in_ebp;
     l_c = in_esi;
     l_10 = in_edi;
     *out_edx = in_edx;
-    t1 = ((struct o_10003710_v53 *)YmCameraManager_MakeMatrix(80, arg1, in_ebx, edi, (*out_edx), esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = ((struct o_10001e70_v183 *)YmCameraManager_MakeMatrix(-20, arg1, in_ebx, edi, (*out_edx), esi, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (uint32_t)(*out_edx);
     esi = (uintptr_t)t1;
     edi = (uintptr_t)(&l_50);
@@ -101,7 +101,7 @@ void YmDB_SetCamera_P15YmCameraManager(struct o_100151a0_0 *self, uintptr_t arg1
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    (YmDB_SetCamera_PA4_f(16, (uintptr_t)self, l_50, l_4c, l_48, l_44, l_40, l_3c, l_38, l_34, l_30, l_2c, l_28, l_24, l_20, l_1c, l_18, l_14, esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)self, l_50, l_4c, l_48, l_44, l_40, l_3c, l_38, l_34, l_30, l_2c, l_28, l_24, l_20, l_1c, l_18, l_14), (uint32_t)pnx_callee_eax);
+    (YmDB_SetCamera_PA4_f(-84, (uintptr_t)self, l_50, l_4c, l_48, l_44, l_40, l_3c, l_38, l_34, l_30, l_2c, l_28, l_24, l_20, l_1c, l_18, l_14, esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)self, l_50, l_4c, l_48, l_44, l_40, l_3c, l_38, l_34, l_30, l_2c, l_28, l_24, l_20, l_1c, l_18, l_14), (uint32_t)pnx_callee_eax);
     self->f_50 = arg1;
     return;
 }

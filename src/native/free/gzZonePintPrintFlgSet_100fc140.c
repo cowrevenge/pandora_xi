@@ -8,7 +8,7 @@ uint32_t gzZonePintPrintFlgSet(uintptr_t ptr, uint32_t param)
     {
         return 0u;
     }
-    ((struct o_100fc140_0 *)ptr)->f_3c408 = (uint8_t)((uint8_t)param);
+    ((struct o_100fbeb0_v214 *)ptr)->f_3c408 = (uint8_t)((uint8_t)param);
     return ((uint32_t)ptr & 0xFFFFFF00u) | 1u;
     return 0u;
 }

@@ -4,7 +4,7 @@
 #include "pnx_simd.h"
 #include "x3d_D3DXQuaternionSlerp_102fc30b.h"
 
-void x3d_D3DXQuaternionSquad(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t x3d_D3DXQuaternionSquad(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -105,5 +105,5 @@ E_102fc559:
     *out_ebx = ebx;
     *out_esi = esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

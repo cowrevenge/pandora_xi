@@ -24,7 +24,7 @@ void KzResfList_KzResfList_release_owned(struct o_1001b7d0_0 *self, uintptr_t in
     eax = self->f_1c;
     *out_eax = (uintptr_t)eax;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-4) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)(*eax), in_edi, (*out_edx), in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+    t1 = (XI_AT(-8) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)(*eax), in_edi, (*out_edx), in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (*out_edx);
     *out_edx = t2;
     (XI_AT(-4) YmResource_fn_10071050(t1, 0u, 0u, &pnx_callee_ecx, out_edx));

@@ -21,7 +21,7 @@ void menu_subwindo_OnDrawPrimitive_step_format_hours_minutes_seconds(uintptr_t s
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t t1;
     uintptr_t t10;
@@ -54,7 +54,7 @@ void menu_subwindo_OnDrawPrimitive_step_format_hours_minutes_seconds(uintptr_t s
     t7 = ((uint32_t)in_ebx & 0xffff0000u) | ((uint16_t)(t2 + 0x1au));
     t8 = ((uint32_t)in_edi & 0xffff0000u) | ((uint16_t)(t3 + 0x69u));
     *out_edx = t6;
-    t9 = draw_string_right(-52, 0x0u, t5, t8, t7, t4, 0x80808080u, 1u, 0x3f800000u, 0x3f800000u, in_ebx, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, t8, t7, 0x80808080u, 0x3f800000u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t8, t7, t7, 0x80808080u, 0u, t8, 0x3f800000u);
+    t9 = draw_string_right(-44, 0x0u, t5, 0x3f800000u, t4, t4, 0x80808080u, 1u, 0x3f800000u, 0x3f800000u, in_ebx, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, t8, t7, 0x80808080u, 0x3f800000u, 0x3f800000u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t8, t7, t4, 0x80808080u, 0u, 0x3f800000u, 0x3f800000u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     *out_ecx = t10;

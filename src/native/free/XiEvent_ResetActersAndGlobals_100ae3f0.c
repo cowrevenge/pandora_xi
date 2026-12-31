@@ -31,6 +31,10 @@
 
 void XiEvent_ResetActersAndGlobals(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -286,7 +290,7 @@ E_100ae48a:
             xi_stf32(pnx_sp0 + (-56), (float)((float)(double)(float)cow_bits2f(loc_10)));
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x24u;
-            t13 = VCalibrate2_fn_10181290(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), cow_f2bits((double)(float)cow_bits2f(loc_10)), cow_f2bits((double)(float)x0), cow_f2bits((double)(float)cow_bits2f(loc_8)), 0x42480000u, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), cow_f2bits((double)(float)x0), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx));
+            t13 = VCalibrate2_fn_10181290(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), 0x42480000u, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), cow_f2bits((double)(float)cow_bits2f(loc_10)), cow_f2bits((double)(float)cow_bits2f(loc_8)), (pnx_sp0_src - 0x3cu), cow_f2bits((double)(float)x0), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx));
             if ((uint8_t)t13 != 1u) goto L_100ae529;
 E_100ae4b9:
             loc_1c = xi_ld32(pnx_sp0 + (-28));
@@ -366,7 +370,7 @@ E_100ae629:
 E_100ae63c:
             *out_ebx = ebx;
             pnx_esp = pnx_sp0_src - 0x24u;
-            *out_eax = (XiAtelBuff_EventDelete(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            *out_eax = XiAtelBuff_EventDelete(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t29 = (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (300)) & 0xffff00ffu) | (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (300)) >> 8u & 0xf7u) << 8u;
             xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (300), (uint32_t)(t29));
             t30 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
@@ -538,7 +542,7 @@ E_100ae77e:
                     t49 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
                     t50 = (*out_edx);
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-                    *out_eax = (Camera_SetTargetIfMoved(XI_CAST(unsigned char *, t49), xi_ld32(pnx_sp0 + (-36)), 0u, esi, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+                    *out_eax = Camera_SetTargetIfMoved(XI_CAST(unsigned char *, t49), xi_ld32(pnx_sp0 + (-36)), 0u, esi, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                     t51 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u))) + (160));
                     xi_st32(pnx_sp0 + (-36), (uint32_t)(t51));
                     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
@@ -550,7 +554,7 @@ E_100ae77e:
                     *out_ebx = ebx;
                     *out_edx = t53;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-                    *out_eax = (Camera_PlaceRelativeToActor(0u, XI_CAST(unsigned char *, t52), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), xi_ld32(pnx_sp0 + (-36)), ebx, in_edi, edx, esi, in_fswx, ebx, esi, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+                    *out_eax = Camera_PlaceRelativeToActor(0u, XI_CAST(unsigned char *, t52), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), xi_ld32(pnx_sp0 + (-36)), ebx, in_edi, edx, esi, in_fswx, ebx, esi, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                     t54 = (*out_ecx);
                     t55 = (*out_edx);
                     ecx = t54;
@@ -715,7 +719,7 @@ E_100ae8c0:
         xi_st32(pnx_sp0 + (-44), (uint32_t)(0x1eu));
         xi_st32(pnx_sp0 + (-48), (uint32_t)(0x3f800000u));
         pnx_esp = pnx_sp0_src - 0x28u;
-        t84 = (CMoTask_CreateMode2(0u, 0x3f800000u, 0x1eu, edx, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t84 = CMoTask_CreateMode2(0u, 0x3f800000u, 0x1eu, edx, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         eax = t84;
     }
 E_100ae8e2:
@@ -739,13 +743,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t90));
     *out_edx = t89;
     t91 = (XI_GLOBAL(uint32_t, 0x10578204u));
-    t92 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t90, 1u, t88, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t92 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t90, 1u, t88, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t93 = (*out_edx);
     *out_edx = t93;
-    t94 = (CTkItemInfo_fn_1013bf40(t91), 0u);
+    t94 = (CTkItemInfo_fn_1013bf40(t91, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t95 = (*out_edx);
     *out_edx = t95;
-    t96 = (KaListBox_fn_1022a6d0(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x106671d4u))), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t96 = (KaListBox_fn_1022a6d0(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x106671d4u))), (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t97 = (*out_edx);
     *out_edx = t97;
     t98 = (XI_GLOBAL(uint32_t, 0x10663aacu));
@@ -785,7 +789,7 @@ E_100ae4f7:
     xi_stf32(pnx_sp0 + (-52), (float)((float)(double)(float)cow_bits2f(loc_10)));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-20));
     pnx_esp = pnx_sp0_src - 0x24u;
-    t15 = (VCalibrate2_fn_10181300(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), cow_f2bits((double)(float)cow_bits2f(loc_10)), cow_f2bits((double)(float)x0), cow_f2bits((double)(float)cow_bits2f(loc_8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, edx, esi, (pnx_esp - 0x14u), cow_f2bits((double)(float)x0), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t15 = VCalibrate2_fn_10181300(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), cow_f2bits((double)(float)cow_bits2f(loc_10)), cow_f2bits((double)(float)cow_bits2f(loc_8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, edx, esi, (pnx_esp - 0x14u), cow_f2bits((double)(float)x0), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if ((uint8_t)t15 != 1u) goto L_100ae529;
 E_100ae523:
     loc_1c = xi_ld32(pnx_sp0 + (-28));

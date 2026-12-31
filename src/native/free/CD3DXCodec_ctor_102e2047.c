@@ -60,7 +60,7 @@ double d12;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u));
     xi_st32(self + (0), (uint32_t)(0x10346140u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
-    vector_ctor_iterator((uint32_t)(uintptr_t)(self + 0x30u), 0x10u, 0x100u, 0x102d2a17u, in_edx, (pnx_esp - 0x14u), &pnx_callee_eax, out_edx);
+    vector_ctor_iterator(0x102d2a17u, (uint32_t)(uintptr_t)(self + 0x30u), 0x10u, 0x100u, in_edx, (pnx_sp0_src - 0x34u), &pnx_callee_eax, out_edx);
     xi_st32(XI_PTRP(unsigned char *, self) + (24), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
     xi_st32(self + (4), (uint32_t)(t1));

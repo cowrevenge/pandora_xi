@@ -3,7 +3,7 @@
 #include "atrac3_enc_mdct_sse_102cb700.h"
 #include "pnx_simd.h"
 
-void atrac3_enc_mdct_sse(uint32_t arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t atrac3_enc_mdct_sse(uint32_t arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -286,7 +286,7 @@ L_102cba32: ;
     eax = t17;
     edx = edx - 0x10u;
     *out_edx = edx;
-    return;
+    return eax;
 L_102cb8c0: ;
     esi = al_m1014;
     goto L_102cb8c4;

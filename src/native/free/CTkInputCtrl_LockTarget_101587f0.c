@@ -24,7 +24,7 @@ uint32_t CTkInputCtrl_LockTarget(uint32_t pnx_entry, unsigned char *self, uint32
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
@@ -199,7 +199,7 @@ E_10158836:
     *out_eax = t49;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t51 = Target_FindNearestOnLocalPositiveX(0u, t50, t49, in_ebp, ebx, edi, edx, in_esi, in_fswx, ebx, edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t51 = Target_FindNearestOnLocalPositiveX(0u, t50, t49, in_ebp, ebx, edi, edx, in_esi, in_fswx, ebx, edi, in_esi, (pnx_esp - 0xcu), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t52 = (*out_edx);
     eax = t51;
     edx = t52;
@@ -235,7 +235,7 @@ E_10158a03:
 E_10158a1c:
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0xcu;
-            t58 = YmSePlayTargetCursor(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t58 = YmSePlayTargetCursor(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             eax = t58;
         }
     }
@@ -259,7 +259,7 @@ E_10158858:
         *out_eax = eax;
         *out_edx = in_edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t47 = (uint32_t)(uintptr_t)((CTkInputCtrl_GetMouseTarget((uint32_t)(uintptr_t)(self), eax, ebx, edi, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t47 = (uint32_t)(uintptr_t)((CTkInputCtrl_GetMouseTarget((uint32_t)(uintptr_t)(self), eax, ebx, edi, (*out_esi), in_fswx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
         t48 = (*out_edx);
         eax = t47;
         edx = t48;

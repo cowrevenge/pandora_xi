@@ -55,7 +55,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1 - 0xcu));
         pnx_esp = pnx_sp0_src - 0x8u;
-        t4 = CEnumMediaTypes_ctor(0u, XI_CAST(unsigned char *, eax), arg1 - 0xcu, 0u, esi, esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_esi);
+        t4 = CEnumMediaTypes_ctor(0u, XI_CAST(unsigned char *, eax), arg1 - 0xcu, 0u, esi, esi, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, &pnx_callee_esi);
         t5 = (*out_edx);
         eax = t4;
         edx = t5;

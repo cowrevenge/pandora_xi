@@ -11,10 +11,10 @@ void CBaseList_CNodeCache_dtor(struct o_1026a120_0 *param_1, uint32_t in_eax, ui
     struct o_1026a120_v3 *iVar1;
     uintptr_t iVar2;
     iVar2 = (uintptr_t)param_1->f_8;
-    while (((struct o_100d60e0_v13 *)iVar2) != 0)
+    while (((struct o_100d5f10_v12 *)iVar2) != 0)
     {
-        iVar1 = ((struct o_100d60e0_v13 *)iVar2)->f_4;
-        (XI_AT(-8) operator_delete((uintptr_t)((struct o_100d60e0_v13 *)iVar2), &pnx_callee_eax, &pnx_callee_ecx));
+        iVar1 = ((struct o_100d5f10_v12 *)iVar2)->f_4;
+        (XI_AT(-12) operator_delete((uintptr_t)((struct o_100d5f10_v12 *)iVar2), &pnx_callee_eax, &pnx_callee_ecx));
         iVar2 = (uintptr_t)iVar1;
     }
     return;

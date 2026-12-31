@@ -1,30 +1,30 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10062140 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10062140.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ActorColorDriveTaskSubE_vector_deleting_dtor_step_GetCaster_10062140.h"
 #include "CMoTask_Destructor_100747c0.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 #include "YmResource_dtor_1003b5c0.h"
 
-uintptr_t ActorColorDriveTaskSubE_vector_deleting_dtor_step_GetCaster(struct o_10062140_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
+uint32_t ActorColorDriveTaskSubE_vector_deleting_dtor_step_GetCaster(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    XI_ENTER
-    struct o_10062140_v4 *t1;
-    uintptr_t t2;
-    uintptr_t t3;
-    uintptr_t t4;
-    self->f_0 = (uintptr_t)c_1032bf70;
-    self->f_34 = (uintptr_t)c_1032bf54;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    xi_st32(self + (0), (uint32_t)(0x1032bf70u));
+    xi_st32(self + (52), (uint32_t)(0x1032bf54u));
     *out_edx = in_edx;
-    t1 = ((struct o_10062140_v4 *)(XI_AT(-4) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->f_34), (*out_edx), out_edx)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), (*out_edx), (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
-    t1->f_8c0 = 0u;
+    xi_st32(XI_PTR(unsigned char *, t1) + (2240), (uint32_t)(0u));
     *out_edx = t2;
-    t3 = (uint32_t)((uint32_t)((XI_AT(-4) YmResource_dtor((struct o_1003b5c0_0 *)(&self->f_34), (*out_edx), out_edx)), 0u));
+    t3 = (uint32_t)(uintptr_t)((YmResource_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), (*out_edx), (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t4 = (*out_edx);
+    pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = t4;
-    return (XI_AT(-8) CMoTask_Destructor((uintptr_t)self, t3, out_edx));
+    return (uint32_t)(CMoTask_Destructor((uint32_t)(uintptr_t)(self), t3, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)));
     return 0u;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define ActorColorDriveTaskSubE_vector_deleting_dtor_step_GetCaster(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) ActorColorDriveTaskSubE_vector_deleting_dtor_step_GetCaster((struct o_10062140_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

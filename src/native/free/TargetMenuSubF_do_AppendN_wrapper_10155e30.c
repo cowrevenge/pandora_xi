@@ -19,7 +19,7 @@ uint32_t TargetMenuSubF_do_AppendN_wrapper(uintptr_t arg4, struct o_10155e30_1 *
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
@@ -29,7 +29,7 @@ uint32_t TargetMenuSubF_do_AppendN_wrapper(uintptr_t arg4, struct o_10155e30_1 *
     t3 = arg1->f_18;
     *out_eax = (uintptr_t)arg1;
     *out_edx = t3;
-    t4 = (TargetMenuSubF_do_AppendN(-36, arg2, t3, 0u, 0u, arg2, arg3, arg4, t2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (uint32_t)(*out_eax));
+    t4 = (TargetMenuSubF_do_AppendN(-36, t3, 0u, 0u, arg2, arg3, arg4, t2, t1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (uint32_t)(*out_eax));
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
     return t4;

@@ -12,7 +12,7 @@ void YkWndClinkItem_YkWndClinkItem_OnRecvRequest(uint32_t *param_1, uint32_t par
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (((param_2 == 0x800) && ((*(uint32_t *)((char *)(param_1) + 8u)) != 0)) && ((*(uint32_t *)((char *)(param_1) + 104u)) != 1)) {
-        (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, in_eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, out_edx), pnx_callee_eax);
+        CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, in_eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, out_edx);
       }
       return;
 /* COW_LIFTED END */

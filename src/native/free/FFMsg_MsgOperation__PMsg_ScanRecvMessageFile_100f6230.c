@@ -15,7 +15,7 @@
 extern uintptr_t FFMsg_MsgOperation_scanMessageFile(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FFMsg_MsgOperation_scanMessageFile(sp, ...) (FFMsg_MsgOperation_scanMessageFile)(__VA_ARGS__)
 #endif
-void FFMsg_MsgOperation__PMsg_ScanRecvMessageFile(uint32_t pnx_entry, struct o_100f6230_1 *arg1, uintptr_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_sf, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t FFMsg_MsgOperation__PMsg_ScanRecvMessageFile(uint32_t pnx_entry, struct o_100f6230_1 *arg1, uintptr_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_sf, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -46,7 +46,7 @@ void FFMsg_MsgOperation__PMsg_ScanRecvMessageFile(uint32_t pnx_entry, struct o_1
     {
         case 1:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10024410_9 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10023290_v29 *)(*out_ecx));
             edx = (*out_edx);
             in_edi = machine_edi;
             in_esi = l_8;
@@ -56,7 +56,7 @@ void FFMsg_MsgOperation__PMsg_ScanRecvMessageFile(uint32_t pnx_entry, struct o_1
             goto E_100f623e;
         case 2:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10024410_9 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10023290_v29 *)(*out_ecx));
             edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c;
@@ -68,7 +68,7 @@ void FFMsg_MsgOperation__PMsg_ScanRecvMessageFile(uint32_t pnx_entry, struct o_1
             goto E_100f625e;
         case 3:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10024410_9 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10023290_v29 *)(*out_ecx));
             edx = (*out_edx);
             in_edi = machine_edi;
             in_esi = l_8;
@@ -78,7 +78,7 @@ void FFMsg_MsgOperation__PMsg_ScanRecvMessageFile(uint32_t pnx_entry, struct o_1
             goto E_100f627b;
         case 4:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10024410_9 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10023290_v29 *)(*out_ecx));
             edx = (*out_edx);
             in_edi = machine_edi;
             in_esi = l_8;
@@ -88,7 +88,7 @@ void FFMsg_MsgOperation__PMsg_ScanRecvMessageFile(uint32_t pnx_entry, struct o_1
             goto E_100f6283;
         case 5:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10024410_9 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10023290_v29 *)(*out_ecx));
             edx = (*out_edx);
             in_edi = machine_edi;
             in_esi = l_8;
@@ -98,7 +98,7 @@ void FFMsg_MsgOperation__PMsg_ScanRecvMessageFile(uint32_t pnx_entry, struct o_1
             goto E_100f6288;
         case 6:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10024410_9 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10023290_v29 *)(*out_ecx));
             edx = (*out_edx);
             in_edi = machine_edi;
             in_esi = l_8;
@@ -108,7 +108,7 @@ void FFMsg_MsgOperation__PMsg_ScanRecvMessageFile(uint32_t pnx_entry, struct o_1
             goto E_100f6292;
         case 7:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10024410_9 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10023290_v29 *)(*out_ecx));
             edx = (*out_edx);
             in_edi = machine_edi;
             in_esi = l_8;
@@ -118,7 +118,7 @@ void FFMsg_MsgOperation__PMsg_ScanRecvMessageFile(uint32_t pnx_entry, struct o_1
             goto E_100f6298;
         case 8:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10024410_9 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10023290_v29 *)(*out_ecx));
             edx = (*out_edx);
             in_edi = machine_edi;
             in_esi = l_8;
@@ -149,7 +149,7 @@ E_100f6230:;
         }
         *out_eax = eax;
         *out_edx = (uintptr_t)(&arg1->p_c48);
-        t1 = (sqPlayOnlineGetDirectoryName((void *)((struct o_10024410_9 *)(*out_ecx)), edx), 0u);
+        t1 = (sqPlayOnlineGetDirectoryName((void *)((struct o_10023290_v29 *)(*out_ecx)), edx), 0u);
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
@@ -191,7 +191,7 @@ E_100f62b0:;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef FFMsg_MsgOperation_scanMessageFile

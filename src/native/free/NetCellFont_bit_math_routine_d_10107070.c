@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "NetCellFont_bit_math_routine_d_10107070.h"
 
-uint32_t NetCellFont_bit_math_routine_d(struct o_10065250_v113 *arg1, uint32_t arg2, uint32_t in_eax, uintptr_t *out_edx)
+uint32_t NetCellFont_bit_math_routine_d(struct o_10004f10_18 *arg1, uint32_t arg2, uint32_t in_eax, uintptr_t *out_edx)
 {
     uint32_t eax;
     uint32_t ecx;
@@ -60,4 +60,4 @@ L_101070dc:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_bit_math_routine_d(a0, a1, a2, a3) NetCellFont_bit_math_routine_d((struct o_10065250_v113 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define NetCellFont_bit_math_routine_d(a0, a1, a2, a3) NetCellFont_bit_math_routine_d((struct o_10004f10_18 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))

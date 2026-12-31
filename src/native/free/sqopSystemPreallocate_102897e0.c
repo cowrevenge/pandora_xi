@@ -34,19 +34,19 @@ uintptr_t sqopSystemPreallocate(void *self, uintptr_t in_df, uintptr_t in_ebp, u
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t eax = 0u;
+    uintptr_t eax = 0u;
     uintptr_t edi;
     struct o_102897e0_7 *esi;
     uintptr_t t1;
     uintptr_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t3;
+    uintptr_t t4;
     if (((int32_t)arg_0x8) <= 0)
     {
         goto L_1028983f;
     }
     edi = arg_0x8;
-    if (((struct o_102897e0_7 *)arg_0x4)->f_24 == 0u)
+    if (((struct o_102897e0_7 *)arg_0x4)->f_24 == 0)
     {
         esi = ((struct o_102897e0_7 *)arg_0x4);
         goto L_10289818;
@@ -55,22 +55,22 @@ uintptr_t sqopSystemPreallocate(void *self, uintptr_t in_df, uintptr_t in_ebp, u
     esi = ((struct o_102897e0_7 *)arg_0x4);
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    sq_debug_printf(-12, (uintptr_t)(&g_103b9550), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b9550));
+    sq_debug_printf(-16, (uintptr_t)(&g_103b9550), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b9550));
     t1 = (*out_ecx);
     t2 = (*out_edx);
     t3 = esi->f_24;
     arg_0x8 = t3;
     arg_0x4 = (uintptr_t)(&g_103b952c);
     *out_edx = t2;
-    return sq_debug_printf(-4, t1, &pnx_callee_eax, out_ecx, out_edx, t1);
+    return sq_debug_printf(-16, t1, &pnx_callee_eax, out_ecx, out_edx, t1);
     return 0u;
 L_10289818:;
-    t4 = ((uint32_t)sqMemPoolAlloc(-20, 0x0u, 1u, (uint32_t)edi << 4u, (uintptr_t)(&g_103b9520), 0xd8u, in_df, in_ebp, in_ebx, edi, (uintptr_t)esi, edi, (uintptr_t)esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t4 = ((uint32_t)sqMemPoolAlloc(-28, 0x0u, 0xd8u, 1u, (uint32_t)edi << 4u, (uintptr_t)(&g_103b9520), in_df, in_ebp, in_ebx, edi, (uintptr_t)esi, edi, (uintptr_t)esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     esi->f_24 = t4;
     esi->f_20 = edi;
     esi->f_1c = 0u;
 L_1028983f:;
-    return eax;
+    return (uint32_t)eax;
 }
 
 #undef sqMemPoolAlloc

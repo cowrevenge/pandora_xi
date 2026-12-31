@@ -44,7 +44,7 @@ unsigned af;
     if (arg1 == 0u) goto L_10260e63;
     *out_eax = arg1 + 0xcu;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = GetInterface(arg1 + 0xcu, arg3, (pnx_esp - 0xcu));
+    t2 = GetInterface(arg1 + 0xcu, arg3, (pnx_sp0_src - 0x14u));
     t3 = (*out_edx);
     *out_edx = t3;
     return t2;

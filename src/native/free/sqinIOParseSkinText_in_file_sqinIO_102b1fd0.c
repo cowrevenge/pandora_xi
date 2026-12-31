@@ -53,7 +53,7 @@ E_102b1fde:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t1 = sqMemRealloc(0u, XI_CAST(unsigned char *, ecx), esi, arg2 + ebp, 0x103bf904u, 0xd7u, eax, ebp, in_ebx, edi, edx, esi, ebp, in_ebx, edi, esi, (pnx_esp - 0x14u), esi, arg2 + ebp, 0x103bf904u, 0xd7u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = sqMemRealloc(0u, XI_CAST(unsigned char *, ecx), 0xd7u, arg2 + ebp, 0x103bf904u, 0xd7u, eax, ebp, in_ebx, edi, edx, esi, ebp, in_ebx, edi, esi, (pnx_esp - 0x14u), esi, arg2 + ebp, 0x103bf904u, 0xd7u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;

@@ -32,7 +32,7 @@ uint32_t eax;
     xi_st32(self + (880), (uint32_t)(0u));
     xi_st32(self + (884), (uint32_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    *out_eax = operator_delete(t1, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
+    *out_eax = operator_delete(t1, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
     xi_st32(self + (888), (uint32_t)(0u));
     xi_st16(self + (20), (uint16_t)(0u));
     return;

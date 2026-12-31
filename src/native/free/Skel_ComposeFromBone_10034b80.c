@@ -8,7 +8,7 @@
 void Skel_ComposeFromBone(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
@@ -76,7 +76,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 E_10034bf1:
         t7 = edi + (XI_GLOBAL(uint32_t, 0x1045ec20u));
         pnx_esp = pnx_sp0_src - 0x14u;
-        (BoneShadow_FromQuat(XI_CAST(unsigned char *, ebp - 0x28u), t7, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        (BoneShadow_FromQuat(XI_CAST(unsigned char *, ebp - 0x28u), t7, pnx_callee_st, &pnx_callee_top, 0u), 0u);
         t8 = 0x1045f058u + esi * 0x34u;
         t9 = edi + (XI_GLOBAL(uint32_t, 0x1045ec20u)) + 0x30u;
         *out_edx = (XI_GLOBAL(uint32_t, 0x1045ec20u));
@@ -84,7 +84,7 @@ E_10034bf1:
         (KzObject_fn_10027340(XI_CAST(uint32_t *, t9), XI_CAST(uint32_t *, ebp - 0x18u), XI_CAST(uint32_t *, t8)), 0u);
         t11 = (*out_edx);
         t12 = esi * 0x40u + (XI_GLOBAL(uint32_t, 0x1045ec20u));
-        (KzObject_fn_10027d10(XI_CAST(struct KzObject *, edi + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t12, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+        KzObject_fn_10027d10(XI_CAST(struct KzObject *, edi + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t12, ebx, edi, esi, (pnx_esp - 0x8u), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
         t13 = arg_0x4;
         xi_st32(XI_PTR(unsigned char *, 0x1045ec28u + ebx * 4u), (uint32_t)(1u));
         arg_0x4 = (uint32_t)(t13 + 0x1eu);

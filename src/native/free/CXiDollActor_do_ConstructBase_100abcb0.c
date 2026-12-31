@@ -18,7 +18,7 @@ void CXiDollActor_do_ConstructBase(uint32_t param_1, uint32_t in_esi, uint32_t p
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
     int iVar2;
-    *out_eax = (CXiActor_ConstructBase(param_1, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+    *out_eax = (CXiActor_ConstructBase(param_1, 0u, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
       puVar1 = (uint32_t)((int)param_1 + 0xc4);
       *out_eax = (CMoAttachments_Construct(puVar1, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032f938u));
@@ -28,7 +28,7 @@ void CXiDollActor_do_ConstructBase(uint32_t param_1, uint32_t in_esi, uint32_t p
       xi_st8(XI_PTR(unsigned char *, param_1) + (1062), (uint8_t)(0));
       *out_eax = fn_10026e90((in_esi + 1028u), 273186744u, out_edx);
       *out_eax = fn_10026e90((in_esi + 1044u), 273186744u, out_edx);
-      *out_eax = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, puVar1), 0u, (*out_edx), (pnx_esp - 0x8u), out_eax, out_edx), (*out_eax));
+      *out_eax = CMoAttachments_SetCaster(XI_CAST(unsigned char *, puVar1), 0u, (*out_edx), (pnx_sp0_src - 0x14u), out_eax, out_edx);
       iVar2 = 0x30;
       xi_st32(XI_PTR(unsigned char *, param_1) + (1076), (uint32_t)(0x3f800000));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1080), (uint32_t)(0x3f800000));

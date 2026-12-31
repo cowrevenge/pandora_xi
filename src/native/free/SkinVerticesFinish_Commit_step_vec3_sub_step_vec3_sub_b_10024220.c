@@ -4,7 +4,7 @@
 #include "sceVu0InnerProduct_10027530.h"
 #include "vec3_sub_10027120.h"
 
-void SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b(uintptr_t arg4, struct o_1001e7d0_1 *arg5, float *arg6, struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *arg3, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b(struct o_1001e6d0_1 *arg4, struct o_1001e6d0_1 *arg5, float *arg6, uintptr_t arg1, struct o_1001e6d0_1 *arg3, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -20,8 +20,8 @@ void SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b(uintptr_t arg4, str
 #define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_1001e7d0_1 *)(uintptr_t)(xi_my + (-24)))
-#define l_c (*(struct o_1001e7d0_1 *)(uintptr_t)(xi_my + (-12)))
+#define l_18 (*(struct o_1001e6d0_1 *)(uintptr_t)(xi_my + (-24)))
+#define l_c (*(struct o_1001e6d0_1 *)(uintptr_t)(xi_my + (-12)))
 #else
     uintptr_t l_48;
     uintptr_t l_44;
@@ -35,8 +35,8 @@ void SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b(uintptr_t arg4, str
     uintptr_t l_24;
     uintptr_t l_20;
     uintptr_t l_1c;
-    struct o_1001e7d0_1 l_18;
-    struct o_1001e7d0_1 l_c;
+    struct o_1001e6d0_1 l_18;
+    struct o_1001e6d0_1 l_c;
 #endif
     double d10;
     double d11;
@@ -53,8 +53,8 @@ void SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b(uintptr_t arg4, str
     double d7;
     double d8;
     double d9;
-    struct o_1001e7d0_1 *esi;
-    struct o_1001e7d0_1 *t1;
+    struct o_1001e6d0_1 *esi;
+    struct o_1001e6d0_1 *t1;
     uint32_t t2;
     uint32_t t3;
     uintptr_t t4;
@@ -62,18 +62,18 @@ void SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b(uintptr_t arg4, str
     double x0;
     l_1c = in_esi;
     l_20 = in_edi;
-    t1 = ((struct o_1001e7d0_1 *)arg_0x8);
+    t1 = ((struct o_1001e6d0_1 *)arg_0x8);
     l_24 = (uintptr_t)t1;
     l_28 = (uintptr_t)arg3;
     l_2c = (uintptr_t)(&l_18);
     *out_ecx = (uintptr_t)(&l_18);
     (vec3_sub(&l_18, arg3, t1, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     t2 = (uint32_t)(*out_ecx);
-    l_30 = (uintptr_t)arg1;
-    l_34 = arg4;
+    l_30 = arg1;
+    l_34 = (uintptr_t)arg4;
     l_38 = (uintptr_t)(&l_c);
     *out_eax = (uintptr_t)(&l_c);
-    t3 = (vec3_sub(&l_c, (struct o_1001e7d0_1 *)arg4, arg1, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+    t3 = (vec3_sub(&l_c, arg4, (struct o_1001e6d0_1 *)arg1, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     l_3c = (uintptr_t)(&l_18);
     l_40 = (uintptr_t)(&l_18);
     *out_edx = (uintptr_t)(&l_18);
@@ -109,12 +109,12 @@ void SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b(uintptr_t arg4, str
 L_100242d7:;
     d15 = (double)((float)xi_fr(pnx_fcw, ((double)(*(&l_c.f_8))) * ((double)g_10329a08)));
     *(&l_c.f_8) = (float)((float)d15);
-    d16 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)l_c.f_0) * ((double)g_10329a08)) + ((double)arg1->f_0));
+    d16 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)l_c.f_0) * ((double)g_10329a08)) + ((double)((struct o_1001e6d0_1 *)arg1)->f_0));
     d17 = xi_fr(pnx_fcw, ((double)(*(&l_c.f_4))) * ((double)g_10329a08));
     arg5->f_0 = (float)((float)d16);
-    d18 = xi_fr(pnx_fcw, d17 + ((double)arg1->f_4));
+    d18 = xi_fr(pnx_fcw, d17 + ((double)((struct o_1001e6d0_1 *)arg1)->f_4));
     arg5->f_4 = (float)((float)d18);
-    d19 = xi_fr(pnx_fcw, d15 + ((double)arg1->f_8));
+    d19 = xi_fr(pnx_fcw, d15 + ((double)((struct o_1001e6d0_1 *)arg1)->f_8));
     arg5->f_8 = (float)((float)d19);
     d20 = xi_fr(pnx_fcw, x0 * ((double)g_10329a08));
     *arg6 = (float)((float)d20);
@@ -137,4 +137,4 @@ L_100242d7:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a8) SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b((uintptr_t)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (float *)(uintptr_t)(a2), (struct o_1001e7d0_1 *)(uintptr_t)(a3), (struct o_1001e7d0_1 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a8) SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (float *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_1001e6d0_1 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

@@ -37,7 +37,7 @@ uint32_t cmd_use_item_by_name_show_message(uint32_t pnx_entry, uintptr_t in_df, 
 #define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(uint32_t *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(uint32_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10077ed0_v112 *)(uintptr_t)(xi_my + (-84)))
+#define l_54 (*(struct o_10077ed0_v111 *)(uintptr_t)(xi_my + (-84)))
 #else
     uintptr_t l_70;
     uintptr_t l_6c;
@@ -46,7 +46,7 @@ uint32_t cmd_use_item_by_name_show_message(uint32_t pnx_entry, uintptr_t in_df, 
     uintptr_t l_60;
     uint32_t l_5c;
     uint32_t l_58;
-    struct o_10077ed0_v112 l_54;
+    struct o_10077ed0_v111 l_54;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -190,7 +190,7 @@ E_10077f07:;
     *out_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
-    t1 = item_find_in_bags_by_name_b(-116, 0x0u, edx, (uintptr_t)(&g_1047d3a8), 0u, 0u, in_ebp, ebx, edi, edx, esi, in_zf, in_ebp, edi, esi, edx, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t1 = item_find_in_bags_by_name_b(-116, 0x0u, 0u, (uintptr_t)(&g_1047d3a8), 0u, 0u, in_ebp, ebx, edi, edx, esi, in_zf, in_ebp, edi, esi, edx, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)

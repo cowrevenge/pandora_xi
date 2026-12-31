@@ -53,7 +53,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_edx = arg_0x8;
             t6 = arg_0x8;
             pnx_esp = pnx_sp0_src - 0x0u;
-            (sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), edi, esi, t5, ebx, 0u, ebp, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), ebx, edi, esi, t5, 0u, ebp, edi, edx, esi, (pnx_sp0_src - 0x24u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t7 = (*out_edx);
             edx = t7;
         }

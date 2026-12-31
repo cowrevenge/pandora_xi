@@ -26,7 +26,7 @@ L_101a2953: ;
     xi_st32(self + (7616), (uint32_t)(eax));
     t1 = xi_ld32(self + (7608));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    FsMacroContainer_setPage((unsigned char *)(uintptr_t)(uintptr_t)(self), t1, (pnx_esp - 0x8u));
+    FsMacroContainer_setPage((unsigned char *)(uintptr_t)(uintptr_t)(self), t1, (pnx_sp0_src - 0xcu));
     return xi_ld32(self + (7616));
 L_101a2941: ;
     if ((int32_t)arg1 >= 0)

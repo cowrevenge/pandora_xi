@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "container_icon_by_id_101dc110.h"
 
-void container_icon_by_id(struct o_100c4b00_v29 *param_1, uintptr_t *out_eax)
+void container_icon_by_id(struct o_10038e10_v592 *param_1, uintptr_t *out_eax)
 {
     switch (param_1->f_c)
     {
@@ -10,7 +10,7 @@ void container_icon_by_id(struct o_100c4b00_v29 *param_1, uintptr_t *out_eax)
             *out_eax = g_10666e2c;
             return;
         case 1:
-            *out_eax = g_10666e30;
+            *out_eax = (uintptr_t)g_10666e30;
             return;
         case 2:
             *out_eax = (uintptr_t)g_10666e34;
@@ -61,4 +61,4 @@ void container_icon_by_id(struct o_100c4b00_v29 *param_1, uintptr_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define container_icon_by_id(a0, a1) container_icon_by_id((struct o_100c4b00_v29 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define container_icon_by_id(a0, a1) container_icon_by_id((struct o_10038e10_v592 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

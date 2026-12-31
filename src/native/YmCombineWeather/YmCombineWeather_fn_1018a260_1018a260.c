@@ -48,7 +48,7 @@ E_1018a27c:
 E_1018a281:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(uintptr_t)(self));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (YmCombineWeather_YmCombineWeather_set_prev_sound(XI_PTRP(uint32_t *, self), (uint32_t)(uintptr_t)(self)), 0u);
+    (YmCombineWeather_YmCombineWeather_set_prev_sound(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self)), (uint32_t)(((uint32_t)(uintptr_t)(self))), &pnx_callee_eax), 0u);
 E_1018a289:
     *out_esi = xi_ld32(pnx_sp0 + (-8));
     return;

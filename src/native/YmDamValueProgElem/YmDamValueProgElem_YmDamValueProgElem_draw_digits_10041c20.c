@@ -276,7 +276,7 @@ E_10041d74:
                     xi_st32(pnx_sp0 + (-836), (uint32_t)(ebp));
                     xi_st32(pnx_sp0 + (-840), (uint32_t)(eax));
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x334u);
-                    DamageNumberMenu_shape_get(XI_CAST(unsigned char *, 0x104e1bf8u), eax, ebp, esi, 0u, 0u, (pnx_esp - 0x18u));
+                    DamageNumberMenu_shape_get(XI_CAST(unsigned char *, 0x104e1bf8u), 0u, 0u, eax, ebp, esi, (pnx_esp - 0x18u));
                     ebx = ebx + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (0));
                 }
 E_10041d97:
@@ -416,7 +416,7 @@ E_10041edc:
                 xi_st32(pnx_sp0 + (-836), (uint32_t)(5u));
                 *out_ebx = ebx;
                 *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-624));
-                KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-624)), 0x1cu, ebp, ebx, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+                KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0x1cu, 5u, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-624)), ebp, ebx, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
                 t36 = (*out_edx);
                 if ((int32_t)(ebp + 1u) < (int32_t)xi_ld32(pnx_sp0 + (-800)))
                 {

@@ -4,7 +4,7 @@
 
 void StAvatar_get_global_indirect_a(uintptr_t *out_eax)
 {
-    *out_eax = *((uint32_t *)&g_1099b13c.p_74);
+    *out_eax = g_1099b1b0;
     return;
 }
 

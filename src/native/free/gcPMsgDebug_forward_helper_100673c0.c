@@ -14,12 +14,12 @@
 extern uintptr_t gcPMsgDebug_forward_helper_inner_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define gcPMsgDebug_forward_helper_inner_step(sp, ...) (gcPMsgDebug_forward_helper_inner_step)(__VA_ARGS__)
 #endif
-struct o_100673c0_r *gcPMsgDebug_forward_helper(struct o_100673c0_0 *self, uintptr_t in_eax, uintptr_t in_edx)
+struct o_10065e80_r *gcPMsgDebug_forward_helper(struct o_100673c0_0 *self, uintptr_t in_eax, uintptr_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    return ((struct o_100673c0_r *)gcPMsgDebug_forward_helper_inner_step(0, (uintptr_t)(&self->f_20), 0u, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_edx));
+    return ((struct o_10065e80_r *)gcPMsgDebug_forward_helper_inner_step(0, (uintptr_t)(&self->f_20), 0u, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_edx));
     return 0;
 }
 

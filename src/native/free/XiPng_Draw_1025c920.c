@@ -45,7 +45,7 @@ void XiPng_Draw(struct o_1025c920_0 *self, uint32_t in_edx, uintptr_t *out_ecx, 
     struct o_1025c920_v79 *t40;
     uint32_t t41;
     uintptr_t t42;
-    struct o_n7594 **t43;
+    struct o_1000cb20_v38 **t43;
     uintptr_t t44;
     uint32_t t46;
     uint32_t t5;
@@ -61,7 +61,7 @@ void XiPng_Draw(struct o_1025c920_0 *self, uint32_t in_edx, uintptr_t *out_ecx, 
         t3 = (uint32_t)(*out_edx);
         *out_edx = t3;
         t4 = *t2;
-        XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)t4)->f_fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)t4, (uintptr_t)t2, (uintptr_t)0u, (uintptr_t)0x11u, (uintptr_t)t1);
+        XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)t4)->f_fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)t4, (uintptr_t)t2, (uintptr_t)0u, (uintptr_t)0x11u, (uintptr_t)t1);
         t5 = (uint32_t)(*out_ecx);
         t6 = (uint32_t)(*out_edx);
         *out_ecx = t5;
@@ -119,7 +119,7 @@ void XiPng_Draw(struct o_1025c920_0 *self, uint32_t in_edx, uintptr_t *out_ecx, 
         t41 = (uint32_t)(*out_ecx);
         t42 = (*out_edx);
         *out_edx = t42;
-        t43 = (FontGlyphCache_GetDevice(&pnx_callee_eax), ((struct o_n7594 **)pnx_callee_eax));
+        t43 = (FontGlyphCache_GetDevice(&pnx_callee_eax), ((struct o_1000cb20_v38 **)pnx_callee_eax));
         t44 = (*out_edx);
         q45 = (uint64_t)cow_mulu(0xaaaaaaabu, self->f_18);
         t46 = cow_qhi(q45) >> 1u;

@@ -20,7 +20,7 @@ void build_version_string(uintptr_t in_ebp, uintptr_t in_esi, uintptr_t *out_eax
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    ((uint32_t)fn_10312031(-20, 0x0u, (uintptr_t)(&g_104e0b08), (uintptr_t)(&g_1036bed0), (uintptr_t)(&g_1036bed0), in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_1036bed0), (uintptr_t)(&g_1036bed0)));
+    ((uint32_t)fn_10312031(-20, 0x0u, (*out_ecx), (uintptr_t)(&g_104e0b08), (uintptr_t)(&g_1036bed0), in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_104e0b08), (uintptr_t)(&g_1036bed0)));
     *out_eax = (uintptr_t)(&g_104e0b08);
     return;
 }

@@ -13,9 +13,9 @@ void AppMainLoopSubB_deleting_dtor_inner_step(struct o_100027f0_0 *self, struct 
     uint32_t t3;
     uintptr_t t4;
     self->f_0 = (uintptr_t)c_103295fc;
-    t1 = (uint32_t)((uint32_t)((XI_AT(-4) WinMain_forward_indirect((struct o_10017570_0 *)in_edx, (uintptr_t)(&self->p_9c))), 0u));
+    t1 = (uint32_t)((uint32_t)((XI_AT(-8) WinMain_forward_indirect((struct o_10017570_0 *)in_edx, (uintptr_t)(&self->p_9c))), 0u));
     t2 = (*out_edx);
-    t3 = (uint32_t)((uint32_t)((XI_AT(-4) Shader_forward_indirect((struct o_10017570_0 *)(&self->f_80), 0u, t2)), 0u));
+    t3 = (uint32_t)((uint32_t)((XI_AT(-8) Shader_forward_indirect((struct o_10017570_0 *)(&self->f_80), 0u, t2)), 0u));
     t4 = (*out_edx);
     *out_edx = t4;
     AppMainLoopSubA_deleting_dtor_reset_member_helper(&self->f_4);

@@ -3,7 +3,7 @@
 #include "perror_fragment_wrapper_d_1026cca8.h"
 #include "perror_fragment_10316dab.h"
 
-void perror_fragment_wrapper_d(uint32_t pnx_entry, void *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
+uint32_t perror_fragment_wrapper_d(uint32_t pnx_entry, void *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -97,7 +97,7 @@ E_1026ccc3:;
     *out_esi = esi;
     *out_ebp = l_4;
     *out_edx = edx;
-    return;
+    return (uint32_t)eax;
 }
 
 #undef l_4

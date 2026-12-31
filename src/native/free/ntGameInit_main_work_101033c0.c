@@ -27,7 +27,7 @@ uint32_t ntGameInit_main_work(void *self, struct o_101033c0_1 *arg1, uint32_t in
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
-    uintptr_t t10;
+    uint32_t t10;
     uint32_t t11;
     uintptr_t t12;
     uintptr_t t13;
@@ -41,12 +41,12 @@ uint32_t ntGameInit_main_work(void *self, struct o_101033c0_1 *arg1, uint32_t in
     uint32_t t5;
     uint32_t t6;
     uintptr_t t7;
-    uintptr_t t8;
-    uintptr_t t9;
+    uint32_t t8;
+    uint32_t t9;
     t1 = arg1->f_2c;
     *out_eax = t1;
     *out_ecx = (uintptr_t)self;
-    t2 = (XI_AT(-8) ntGameInit_main_work_inner_step(in_df, in_edx, in_esi, out_eax, out_ecx, out_edx));
+    t2 = (XI_AT(-12) ntGameInit_main_work_inner_step(in_df, in_edx, in_esi, out_eax, out_ecx, out_edx));
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     if (((uint8_t)t2) != 1u)
@@ -71,7 +71,7 @@ uint32_t ntGameInit_main_work(void *self, struct o_101033c0_1 *arg1, uint32_t in
     t10 = arg1->f_c;
     *out_ecx = t10;
     *out_edx = t8;
-    t11 = ((uint32_t)gcMainWorkInit(-36, 0x0u, t10, t9, t8, t7, (uintptr_t)(&arg1->p_30), (uintptr_t)(&arg1->p_80), t6, in_df, t9, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t11 = ((uint32_t)gcMainWorkInit(-36, 0x0u, t7, (uintptr_t)(&arg1->p_30), (uintptr_t)(&arg1->p_80), t6, t10, t9, t8, in_df, t9, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if (((uint8_t)t11) != 1u)

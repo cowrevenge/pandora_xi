@@ -23,7 +23,7 @@ void POL_ComRepeat_wrapper(struct o_100f1380_0 *param_1, uintptr_t param_2, void
     uintptr_t iVar1;
     param_1->f_18 = param_2;
     param_1->f_1c = (uintptr_t)param_3;
-    iVar1 = NetCellFont_StepBitGuardedTask(-8, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)param_1, (*out_edx), out_eax, &pnx_callee_ecx, out_edx);
+    iVar1 = NetCellFont_StepBitGuardedTask(-12, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)param_1, (*out_edx), out_eax, &pnx_callee_ecx, out_edx);
     if (iVar1 != 0)
     {
         param_1->f_0 = (uint8_t)0;

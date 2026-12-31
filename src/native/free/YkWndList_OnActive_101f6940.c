@@ -18,15 +18,15 @@ extern void CTkHelp_SetHelpString(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, 
 #ifdef XI_JUDGE32
 #include "YkWndList_YkWndList_PrintHelp_101f6720.h"
 #ifdef XI_STACK
-#define YkWndList_YkWndList_PrintHelp(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) (YkWndList_YkWndList_PrintHelp)((a0), (struct YkWndList *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#define YkWndList_YkWndList_PrintHelp(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(YkWndList_YkWndList_PrintHelp)((a0), (struct YkWndList *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
 #else
-#define YkWndList_YkWndList_PrintHelp(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) (YkWndList_YkWndList_PrintHelp)((a0), (struct YkWndList *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#define YkWndList_YkWndList_PrintHelp(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(YkWndList_YkWndList_PrintHelp)((a0), (struct YkWndList *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
 #endif
 #else
-extern void YkWndList_YkWndList_PrintHelp(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+extern uintptr_t YkWndList_YkWndList_PrintHelp(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YkWndList_YkWndList_PrintHelp(sp, ...) (YkWndList_YkWndList_PrintHelp)(__VA_ARGS__)
 #endif
-void YkWndList_OnActive(uint32_t pnx_entry, struct o_101f6940_1 *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uintptr_t in_esi, struct o_101f6940_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YkWndList_OnActive(uint32_t pnx_entry, struct o_101f6940_1 *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uintptr_t in_esi, struct o_101f6940_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -86,12 +86,12 @@ E_101f6940:;
 E_101f6953:;
     *out_eax = eax;
     *out_edx = edx;
-    t4 = (YkWndList_YkWndList_PrintHelp(-16, 0x0u, (uintptr_t)self, 0u, edx, in_esi, in_esi, out_eax, out_edx, &pnx_callee_esi), (*out_eax));
+    t4 = YkWndList_YkWndList_PrintHelp(-16, 0x0u, (uintptr_t)self, 0u, edx, in_esi, in_esi, out_eax, out_edx, &pnx_callee_esi);
     t5 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t5;
-    return;
+    return t4;
 L_101f6961:;
 E_101f6961:;
     *out_eax = eax;
@@ -101,7 +101,7 @@ E_101f6961:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t7;
-    return;
+    return t6;
 }
 
 #undef CTkHelp_SetHelpString
@@ -110,4 +110,4 @@ E_101f6961:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndList_OnActive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) YkWndList_OnActive(((a0) == 0x101f6953u ? 1u : (a0) == 0x101f6961u ? 2u : 0u), (struct o_101f6940_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (struct o_101f6940_1 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define YkWndList_OnActive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) YkWndList_OnActive(((a0) == 0x101f6953u ? 1u : (a0) == 0x101f6961u ? 2u : 0u), (struct o_101f6940_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (struct o_101f6940_1 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

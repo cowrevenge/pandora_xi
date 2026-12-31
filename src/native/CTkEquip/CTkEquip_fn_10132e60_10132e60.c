@@ -30,7 +30,7 @@ L_10132e77: ;
 L_10132f20: ;
     t2 = (arg1 * 0x20u + (uint32_t)(uintptr_t)(self) & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1 * 0x20u + (uint32_t)(uintptr_t)(self) + 0x1eau));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (FFwNumLabel_DrawNumber(XI_CAST(unsigned char *, arg1 * 0x20u + (uint32_t)(uintptr_t)(self) + 0x1ccu), t2, 0x80808080u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), t2), 0u);
+    (FFwNumLabel_DrawNumber(XI_CAST(unsigned char *, arg1 * 0x20u + (uint32_t)(uintptr_t)(self) + 0x1ccu), 0x80808080u, t2, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), t2), 0u);
 L_10132f35: ;
     return;
 L_10132e8f: ;

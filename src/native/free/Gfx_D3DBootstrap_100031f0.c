@@ -220,7 +220,7 @@ E_100032fc:
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg1));
     *out_eax = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t13 = (uint32_t)(uintptr_t)(Gfx_TryCreateDeviceForMode((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, arg3, arg4, arg5, arg6, 0u, edi, 0u, (pnx_esp - 0x20u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t13 = (uint32_t)(uintptr_t)(Gfx_TryCreateDeviceForMode((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg4, arg5, arg6, arg1, arg2, arg3, 0u, edi, 0u, (pnx_esp - 0x20u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     if ((uint8_t)t13 != 0u)
     {
         eax = t13;
@@ -237,7 +237,7 @@ E_1000331f:
     *out_eax = arg1;
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t14 = (uint32_t)(uintptr_t)(Gfx_TryCreateDeviceForMode((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, arg3, arg4, arg5, arg6, 1u, edi, 0u, (pnx_esp - 0x20u), 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t14 = (uint32_t)(uintptr_t)(Gfx_TryCreateDeviceForMode((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg4, arg5, arg6, arg1, arg2, arg3, 1u, edi, 0u, (pnx_esp - 0x20u), 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t15 = (*out_edx);
     if ((uint8_t)t14 == 0u)
     {
@@ -299,7 +299,7 @@ E_1000334d:
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg1));
     *out_eax = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t16 = (uint32_t)(uintptr_t)(Gfx_TryCreateDeviceForMode((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, arg3, arg4, arg5, arg6, 1u, edi, 0u, (pnx_esp - 0x20u), 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t16 = (uint32_t)(uintptr_t)(Gfx_TryCreateDeviceForMode((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg4, arg5, arg6, arg1, arg2, arg3, 1u, edi, 0u, (pnx_esp - 0x20u), 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     if ((uint8_t)t16 != 0u)
     {
         eax = t16;
@@ -316,7 +316,7 @@ E_10003370:
     *out_eax = arg3;
     *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t17 = (uint32_t)(uintptr_t)(Gfx_TryCreateDeviceForMode((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, arg3, arg4, arg5, arg6, 0u, edi, 0u, (pnx_esp - 0x20u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t17 = (uint32_t)(uintptr_t)(Gfx_TryCreateDeviceForMode((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg4, arg5, arg6, arg1, arg2, arg3, 0u, edi, 0u, (pnx_esp - 0x20u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t18 = (*out_edx);
     if ((uint8_t)t17 != 0u)
     {

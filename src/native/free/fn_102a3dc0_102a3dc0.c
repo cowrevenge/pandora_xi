@@ -6,6 +6,8 @@
 
 uint32_t fn_102a3dc0(uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_callee_edi = 0u;
+
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -35,7 +37,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = xi_ld32(XI_PTR(unsigned char *, ecx) + (56));
     xi_st32(XI_PTR(unsigned char *, ecx) + (52), (uint32_t)(t4));
     pnx_esp = pnx_sp0_src - 0x0u;
-    (fn_102a3e20(t3), 0u);
+    (fn_102a3e20(t3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
     return t3;
     return 0u;
 }

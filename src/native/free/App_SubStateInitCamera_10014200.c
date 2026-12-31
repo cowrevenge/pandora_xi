@@ -19,15 +19,15 @@ void App_SubStateInitCamera(struct o_10014200_0 *param_1, uintptr_t *out_eax, ui
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_esi = (uintptr_t)((struct o_10014200_3 *)(*out_ecx));
+    *out_esi = (uintptr_t)((struct o_10005130_9 *)(*out_ecx));
     char cVar1;
-    cVar1 = ((uint32_t)App_InitCamera(-8, (uintptr_t)param_1, (uint32_t)(*out_eax), (*out_edx), out_eax, &pnx_callee_ecx, out_edx));
+    cVar1 = ((uint32_t)App_InitCamera(-12, (uintptr_t)param_1, (uint32_t)(*out_eax), (*out_edx), out_eax, &pnx_callee_ecx, out_edx));
     if (cVar1 == '\0')
     {
         *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffff0000u) | (0 & 0xffffu));
         return;
     }
-    *out_eax = (App_AdvanceSeqStep((struct o_10010d00_0 *)((struct o_10014200_3 *)(*out_ecx))), 0u);
+    *out_eax = (App_AdvanceSeqStep((struct o_10010d00_0 *)((struct o_10005130_9 *)(*out_ecx))), 0u);
     *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
     return;
 }

@@ -5,7 +5,7 @@
 #include "FsSkb_pasteShape_101af7f0.h"
 #include "FsSkb_pasteShapes_101af750.h"
 
-void FsSkb_OnDrawPrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t FsSkb_OnDrawPrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -61,7 +61,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t3 = xi_ld32(XI_PTR(unsigned char *, edi) + (4));
             *out_edx = t3;
             pnx_esp = pnx_sp0_src - 0x8u;
-            (FsSkb_pasteShapes((unsigned char *)(uintptr_t)(uintptr_t)(self), 8u, 0x53u, t3, t3, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (FsSkb_pasteShapes((unsigned char *)(uintptr_t)(uintptr_t)(self), 0x53u, 0x53u, 8u, t3, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t4 = (*out_edx);
             edx = t4;
         }
@@ -135,5 +135,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 }

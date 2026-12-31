@@ -9,14 +9,14 @@ void YkWndMapMain_fn_101fad00(struct o_101fad00_0 *param_1, uint32_t param_2, ui
     uint32_t iVar2;
     (YkWndMapMain_HideItem((struct o_101fad40_0 *)param_1, 0), 0u);
     iVar2 = 10;
-    puVar1 = (uintptr_t)param_1 + (param_2 * 0x140 + 0x174);
+    puVar1 = (uintptr_t)(&param_1->a_0[(int32_t)((param_2 * 0x140) + 0x174)]);
     do
     {
-        if (((char)((struct o_101fad00_v4 *)puVar1)->f_0) < '\0')
+        if (((char)((struct o_100b3690_v1 *)puVar1)->f_0) < '\0')
         {
-            ((struct o_101fad00_v4 *)puVar1)->f_0 = (uint16_t)(((struct o_101fad00_v4 *)puVar1)->f_0 | 1);
+            ((struct o_100b3690_v1 *)puVar1)->f_0 = (uint16_t)(((struct o_100b3690_v1 *)puVar1)->f_0 | 1);
         }
-        puVar1 = (uintptr_t)((((struct o_101fad00_v4 *)puVar1) + (1)));
+        puVar1 = (uintptr_t)((((struct o_100b3690_v1 *)puVar1) + (1)));
         iVar2 = iVar2 + (-1);
     }
     while (iVar2 != 0);

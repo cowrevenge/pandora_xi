@@ -6,9 +6,9 @@
 /* not converted yet: TextInputFiles_DatEntryCtor */
 #ifdef XI_JUDGE32
 #include "TextInputFiles_DatEntryCtor_101b9880.h"
-#define TextInputFiles_DatEntryCtor(a0, a1, a2, a3, a4, a5, a6, a7, a8) (TextInputFiles_DatEntryCtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define TextInputFiles_DatEntryCtor(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(TextInputFiles_DatEntryCtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #else
-extern void TextInputFiles_DatEntryCtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t TextInputFiles_DatEntryCtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
 /* not converted yet: FsUserData_save */
 #ifdef XI_JUDGE32
@@ -34,8 +34,8 @@ void FsMacroContainer_title_file_name(struct o_101a27e0_0 *self, uint32_t in_af,
 #define l_24c (*(uint32_t *)(uintptr_t)(xi_my + (-588)))
 #define l_248 (*(uint32_t *)(uintptr_t)(xi_my + (-584)))
 #define l_244 (*(uintptr_t *)(uintptr_t)(xi_my + (-580)))
-#define l_240 (*(struct o_n8858 *)(uintptr_t)(xi_my + (-576)))
-#define l_120 (*(struct o_n8858 *)(uintptr_t)(xi_my + (-288)))
+#define l_240 (*(struct o_n17001 *)(uintptr_t)(xi_my + (-576)))
+#define l_120 (*(struct o_n17001 *)(uintptr_t)(xi_my + (-288)))
 #else
     uint32_t l_260;
     uintptr_t l_25c;
@@ -45,23 +45,23 @@ void FsMacroContainer_title_file_name(struct o_101a27e0_0 *self, uint32_t in_af,
     uint32_t l_24c;
     uint32_t l_248;
     uintptr_t l_244;
-    struct o_n8858 l_240;
-    struct o_n8858 l_120;
+    struct o_n17001 l_240;
+    struct o_n17001 l_120;
 #endif
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t10;
     uintptr_t t2;
-    uintptr_t t3;
+    uint32_t t3;
     uintptr_t t4;
-    uintptr_t t5;
+    uint32_t t5;
     uintptr_t t6;
-    uintptr_t t7;
+    uint32_t t7;
     uintptr_t t8;
-    uintptr_t t9;
+    uint32_t t9;
     l_244 = in_esi;
     l_248 = 1u;
     l_24c = 0u;
@@ -72,10 +72,10 @@ void FsMacroContainer_title_file_name(struct o_101a27e0_0 *self, uint32_t in_af,
     l_260 = 1u;
     *out_eax = (uintptr_t)(&self->p_1dc6);
     *out_edx = in_edx;
-    t1 = (TextInputFiles_DatEntryCtor((uintptr_t)(&l_120), 1u, (uintptr_t)(&g_1037aa38), (uintptr_t)(&self->p_1dc6), 0x140u, 0u, 0u, 1u, out_edx), (uintptr_t)0);
+    t1 = ((uint32_t)TextInputFiles_DatEntryCtor((uintptr_t)(&l_120), 0x140u, 0u, 0u, 1u, 1u, (uintptr_t)(&g_1037aa38), (uintptr_t)(&self->p_1dc6), out_edx));
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = FsUserData_save(608, 0x0u, (uintptr_t)(&l_120), in_af, in_cf, in_df, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t3 = ((uint32_t)FsUserData_save(-584, 0x0u, (uintptr_t)(&l_120), in_af, in_cf, in_df, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t4 = (*out_edx);
     l_248 = 1u;
     l_24c = 0u;
@@ -85,13 +85,13 @@ void FsMacroContainer_title_file_name(struct o_101a27e0_0 *self, uint32_t in_af,
     l_25c = (uintptr_t)(&g_1037aa2c);
     l_260 = 1u;
     *out_edx = t4;
-    t5 = (TextInputFiles_DatEntryCtor((uintptr_t)(&l_240), 1u, (uintptr_t)(&g_1037aa2c), (uintptr_t)(&self->p_1f06), 0x140u, 0u, 0u, 1u, out_edx), (uintptr_t)0);
+    t5 = ((uint32_t)TextInputFiles_DatEntryCtor((uintptr_t)(&l_240), 0x140u, 0u, 0u, 1u, 1u, (uintptr_t)(&g_1037aa2c), (uintptr_t)(&self->p_1f06), out_edx));
     t6 = (*out_edx);
     *out_edx = t6;
-    t7 = FsUserData_save(608, 0x0u, (uintptr_t)(&l_240), in_af, in_cf, in_df, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t7 = ((uint32_t)FsUserData_save(-584, 0x0u, (uintptr_t)(&l_240), in_af, in_cf, in_df, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = (FsUserData_dtor((uintptr_t *)(&l_240)), (uintptr_t)0);
+    t9 = (FsUserData_dtor((uintptr_t *)(&l_240)), 0u);
     t10 = (*out_edx);
     (FsUserData_dtor((uintptr_t *)(&l_120)), 0u);
     return;

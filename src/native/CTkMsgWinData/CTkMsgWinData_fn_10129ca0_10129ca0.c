@@ -1,27 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10129ca0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10129ca0 */
+#define XI_TYPED
 #include "CTkMsgWinData_fn_10129ca0_10129ca0.h"
-#include "CTkMsgWinData_fn_10129cd0_10129cd0.h"
-#include "CTkMsgWinData_fn_10129d00_10129d00.h"
 
-uint32_t CTkMsgWinData_fn_10129ca0(struct CTkMsgWinData *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: CTkMsgWinData_fn_10129cd0 */
+#ifdef XI_JUDGE32
+#include "CTkMsgWinData_fn_10129cd0_10129cd0.h"
+#define CTkMsgWinData_fn_10129cd0(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkMsgWinData_fn_10129cd0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
+#else
+extern uintptr_t CTkMsgWinData_fn_10129cd0(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: CTkMsgWinData_fn_10129d00 */
+#ifdef XI_JUDGE32
+#include "CTkMsgWinData_fn_10129d00_10129d00.h"
+#define CTkMsgWinData_fn_10129d00(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(CTkMsgWinData_fn_10129d00)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t CTkMsgWinData_fn_10129d00(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uintptr_t CTkMsgWinData_fn_10129ca0(uintptr_t self, uint32_t in_eax, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    struct o_1005e2a0_0 *eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    struct o_1005e2a0_0 *t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
     t1 = arg_0x4;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
-    t2 = CTkMsgWinData_fn_10129cd0(t1, in_edx, (uint32_t *)(uintptr_t)(out_edx));
+    *out_ecx = self;
+    t2 = ((struct o_1005e2a0_0 *)CTkMsgWinData_fn_10129cd0(t1, in_edx, out_edx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
-    if (t2 != 0u)
+    if (t2 != 0)
     {
         eax = t2;
         ecx = t3;
@@ -29,11 +39,16 @@ uint32_t eax;
         goto L_10129cb7;
     }
     return 0x80808080u;
-L_10129cb7: ;
-    t5 = (ecx & 0xffff0000u) | xi_ld8(XI_PTR(unsigned char *, eax) + (2));
-    arg_0x4 = (uint32_t)(t5);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+L_10129cb7:;
+    t5 = ((uint32_t)ecx & 0xffff0000u) | eax->f_2;
+    arg_0x4 = t5;
     *out_edx = edx;
-    return CTkMsgWinData_fn_10129d00(t5, eax, edx, (uint32_t *)(uintptr_t)(out_edx));
-    return eax;
+    return CTkMsgWinData_fn_10129d00(t5, (uintptr_t)eax, edx, out_edx);
+    return (uintptr_t)(eax);
 }
+
+#undef CTkMsgWinData_fn_10129cd0
+#undef CTkMsgWinData_fn_10129d00
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMsgWinData_fn_10129ca0(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)CTkMsgWinData_fn_10129ca0((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

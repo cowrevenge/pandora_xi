@@ -54,7 +54,7 @@ void png_set_gAMA(void *self, struct o_102c3756_1 *arg1, struct o_102c7f2d_2 *ar
                 eax = (in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, g_103433d8, (*pnx_top), 0u, in_fswx));
                 *out_eax = eax;
                 *out_edx = in_edx;
-                t2 = png_warning(-12, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c9690), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi);
+                t2 = png_warning(-20, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c9690), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi);
                 t3 = (*out_edx);
                 eax = t2;
                 ecx = (uintptr_t)(&g_103c9690);

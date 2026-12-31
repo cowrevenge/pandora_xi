@@ -29,14 +29,14 @@ uint32_t free_snprintf_10313507(uint32_t arg0, uint32_t arg1, uint32_t arg2, uin
     xi_st32(XI_PTR(unsigned char *, local_14) + (0), (uint32_t)(0x42u));
     xi_st32(XI_PTR(unsigned char *, local_1c) + (0), (uint32_t)(arg1));
 
-    const uint32_t result = free_output_10318c9e(0u, local_20, arg2, arg3_addr, in_edi, in_edx, in_esi, in_sf, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), arg2, arg3_addr, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    const uint32_t result = free_output_10318c9e(0u, local_20, arg2, arg3_addr, in_edi, in_edx, in_esi, in_sf, in_zf, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x38u), arg2, arg3_addr, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 
     const uint32_t dec_val = xi_ld32(XI_PTR(unsigned char *, local_1c) + (0)) - 1u;
     xi_st32(XI_PTR(unsigned char *, local_1c) + (0), (uint32_t)(dec_val));
 
     if ((int32_t)dec_val < 0)
     {
-        free_flsbuf_10318b86(XI_CAST(unsigned char *, (*out_ecx)), 0u, local_20, in_ebx, in_edi, in_edx, in_esi, (pnx_esp - 0xcu), local_20, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+        free_flsbuf_10318b86(XI_CAST(unsigned char *, (*out_ecx)), 0u, local_20, in_ebx, in_edi, in_edx, in_esi, (pnx_sp0_src - 0x34u), local_20, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     }
     else
     {

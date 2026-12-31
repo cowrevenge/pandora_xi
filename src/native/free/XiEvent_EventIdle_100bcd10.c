@@ -55,7 +55,7 @@ L_100bcd5e: ;
             t3 = xi_ld16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld16(self + (600)) * 0x20u + 0x26u));
             xi_st16(self + (598), (uint16_t)((uint16_t)t3));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            (XiEvent_XiEvent_exec_prog_if_running((struct XiEvent *)(uintptr_t)(uintptr_t)(self), (edx & 0xffff0000u) | t3, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
+            (XiEvent_XiEvent_exec_prog_if_running((struct XiEvent *)(uintptr_t)(uintptr_t)(self), (edx & 0xffff0000u) | t3, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
             t4 = (*out_ecx);
             xi_st16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld16(self + (600)) * 0x20u + 0x26u), (uint16_t)(xi_ld16(self + (598))));
         }

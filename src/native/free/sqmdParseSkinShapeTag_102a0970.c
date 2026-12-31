@@ -683,7 +683,7 @@ E_102a0b97:
     xi_st32(pnx_sp0 + (-640), (uint32_t)(t63));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x264u;
-    t64 = sqScript_TokenEquals(XI_CAST(unsigned char *, t63), t63, 0x103bcfbcu, ebx, edx, (pnx_esp - 0x20u), t63, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t64 = sqScript_TokenEquals(XI_CAST(unsigned char *, t63), 0x103bcfbcu, (uint32_t)((*out_eax)), ebx, edx, (pnx_esp - 0x20u), t63, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t65 = (*out_ecx);
     t66 = (*out_edx);
     if (t64 != 0u)
@@ -835,7 +835,7 @@ E_102a0dcf:
     *out_eax = eax;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-512));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x278u);
-    t143 = sqinIOLoadSkinFile(0u, XI_CAST(unsigned char *, ecx), edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), in_cf, in_df, ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, ebx, edi, in_esi, (pnx_esp - 0xcu), edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t143 = sqinIOLoadSkinFile(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), in_cf, in_df, ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, ebx, edi, in_esi, (pnx_esp - 0xcu), edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t144 = (*out_ecx);
     t145 = (*out_edx);
     if (t143 == 0u)
@@ -881,7 +881,7 @@ E_102a0e31:
     *out_ecx = ecx;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-576));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x278u);
-    t147 = (SqinSkin_InitShapeData(ebp, t146, eax, ecx, (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), 0xffffffe0u, 0u, ebp, ebx, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t147 = (SqinSkin_InitShapeData(ecx, (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), 0xffffffe0u, ebp, t146, eax, 0u, ebp, ebx, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t148 = (*out_ecx);
     t149 = (*out_edx);
     xi_st32(pnx_sp0 + (-660), (uint32_t)(ebp));
@@ -903,7 +903,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x278u);
     xi_st32(pnx_sp0 + (-680), (uint32_t)(t156));
     xi_st32(pnx_sp0 + (-684), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x29cu;
-    t157 = (sqmdModel_ptr_list_append(XI_CAST(unsigned char *, t156), arg1, t156, 3u, t155, eax, ebp, ebx, edx, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t157 = (sqmdModel_ptr_list_append(XI_CAST(unsigned char *, t156), t155, arg1, t156, 3u, eax, ebp, ebx, edx, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t158 = (*out_ecx);
     xi_st32(pnx_sp0 + (-688), (uint32_t)(t155));
     xi_st32(pnx_sp0 + (-692), (uint32_t)(3u));
@@ -912,7 +912,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x278u);
     xi_st32(pnx_sp0 + (-700), (uint32_t)(arg1));
     *out_edx = t159;
     pnx_esp = pnx_sp0_src - 0x2acu;
-    *out_eax = (SqmdModel_in_file_sqmdModel_c(XI_CAST(unsigned char *, t158), arg1, t159, 3u, t155, eax, ebp, ebx, edx, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (SqmdModel_in_file_sqmdModel_c(XI_CAST(unsigned char *, t158), t155, arg1, t159, 3u, eax, ebp, ebx, edx, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t160 = (*out_edx);
     t161 = xi_ld32(XI_PTR(unsigned char *, arg1) + (68));
     xi_st32(pnx_sp0 + (-636), (uint32_t)(t161));
@@ -921,7 +921,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x278u);
     xi_st32(pnx_sp0 + (-644), (uint32_t)(t162));
     xi_st32(pnx_sp0 + (-648), (uint32_t)(arg1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x278u);
-    *out_eax = (SqmdModel_in_file_sqmdModel_c(XI_CAST(unsigned char *, t162), arg1, t162, 2u, t161, eax, ebp, ebx, edx, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (SqmdModel_in_file_sqmdModel_c(XI_CAST(unsigned char *, t162), t161, arg1, t162, 2u, eax, ebp, ebx, edx, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t163 = (*out_ecx);
     xi_st32(pnx_sp0 + (-652), (uint32_t)(0xffu));
     t164 = xi_ld32(pnx_sp0 + (-584));
@@ -931,7 +931,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x278u);
     xi_st32(pnx_sp0 + (-668), (uint32_t)(arg1));
     *out_edx = t164;
     pnx_esp = pnx_sp0_src - 0x288u;
-    *out_eax = (SqmdModel_in_file_sqmdModel_b(XI_CAST(unsigned char *, t163), arg1, ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), t164, 0xffu, eax, ebp, ebx, edi, edx, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (SqmdModel_in_file_sqmdModel_b(XI_CAST(unsigned char *, t163), t164, 0xffu, arg1, ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), eax, ebp, ebx, edi, edx, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t165 = (*out_edx);
     t166 = (xi_ld32(XI_PTR(unsigned char *, t155 * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (84)))) & 0xffff00ffu) | (uint32_t)(uint8_t)(xi_ld32(XI_PTR(unsigned char *, t155 * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (84)))) >> 8u | 4u) << 8u;
     t167 = xi_ld32(XI_PTR(unsigned char *, arg1) + (84));
@@ -1060,7 +1060,7 @@ E_102a0bb7:
     xi_st32(pnx_sp0 + (-640), (uint32_t)(t67));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x264u;
-    t68 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), t67, 0x103bcfb0u, ebx, t67, (pnx_esp - 0x20u), t67, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t68 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), 0x103bcfb0u, (uint32_t)((*out_eax)), ebx, t67, (pnx_esp - 0x20u), t67, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t69 = (*out_ecx);
     t70 = (*out_edx);
     if (t68 != 0u)
@@ -1081,7 +1081,7 @@ E_102a0bd7:
     xi_st32(pnx_sp0 + (-640), (uint32_t)(t71));
     *out_eax = t71;
     pnx_esp = pnx_sp0_src - 0x264u;
-    t72 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), t71, 0x103bcfa8u, ebx, edx, (pnx_esp - 0x20u), t71, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t72 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), 0x103bcfa8u, (uint32_t)((*out_eax)), ebx, edx, (pnx_esp - 0x20u), t71, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t73 = (*out_edx);
     if (t72 != 0u)
     {
@@ -1101,7 +1101,7 @@ E_102a0bf7:
     xi_st32(pnx_sp0 + (-640), (uint32_t)(t74));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x264u;
-    t75 = sqScript_TokenEquals(XI_CAST(unsigned char *, t74), t74, 0x103bcfa0u, ebx, edx, (pnx_esp - 0x20u), t74, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t75 = sqScript_TokenEquals(XI_CAST(unsigned char *, t74), 0x103bcfa0u, (uint32_t)((*out_eax)), ebx, edx, (pnx_esp - 0x20u), t74, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t76 = (*out_ecx);
     t77 = (*out_edx);
     if (t75 != 0u)
@@ -1122,7 +1122,7 @@ E_102a0c17:
     xi_st32(pnx_sp0 + (-640), (uint32_t)(t78));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x264u;
-    t79 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), t78, 0x103bcf94u, ebx, t78, (pnx_esp - 0x20u), t78, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t79 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), 0x103bcf94u, (uint32_t)((*out_eax)), ebx, t78, (pnx_esp - 0x20u), t78, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t80 = (*out_ecx);
     t81 = (*out_edx);
     if (t79 != 0u)
@@ -1143,7 +1143,7 @@ E_102a0c37:
     xi_st32(pnx_sp0 + (-640), (uint32_t)(t82));
     *out_eax = t82;
     pnx_esp = pnx_sp0_src - 0x264u;
-    t83 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), t82, 0x103bcf88u, ebx, edx, (pnx_esp - 0x20u), t82, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t83 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), 0x103bcf88u, (uint32_t)((*out_eax)), ebx, edx, (pnx_esp - 0x20u), t82, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t84 = (*out_edx);
     if (t83 != 0u)
     {
@@ -1163,7 +1163,7 @@ E_102a0c57:
     xi_st32(pnx_sp0 + (-640), (uint32_t)(t85));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x264u;
-    t86 = sqScript_TokenEquals(XI_CAST(unsigned char *, t85), t85, 0x103bcf80u, ebx, edx, (pnx_esp - 0x20u), t85, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t86 = sqScript_TokenEquals(XI_CAST(unsigned char *, t85), 0x103bcf80u, (uint32_t)((*out_eax)), ebx, edx, (pnx_esp - 0x20u), t85, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t87 = (*out_ecx);
     t88 = (*out_edx);
     if (t86 != 0u)
@@ -1210,7 +1210,7 @@ E_102a0c8d:
     xi_st32(pnx_sp0 + (-640), (uint32_t)(t92));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x264u;
-    t93 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), t92, 0x103bcf78u, ebx, t92, (pnx_esp - 0x20u), t92, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t93 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), 0x103bcf78u, (uint32_t)((*out_eax)), ebx, t92, (pnx_esp - 0x20u), t92, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t94 = (*out_ecx);
     t95 = (*out_edx);
     if (t93 != 0u)
@@ -1247,7 +1247,7 @@ E_102a0cc3:
     xi_st32(pnx_sp0 + (-640), (uint32_t)(t99));
     *out_eax = t99;
     pnx_esp = pnx_sp0_src - 0x264u;
-    t100 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), t99, 0x103bcf6cu, ebx, edx, (pnx_esp - 0x20u), t99, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t100 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), 0x103bcf6cu, (uint32_t)((*out_eax)), ebx, edx, (pnx_esp - 0x20u), t99, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t101 = (*out_ecx);
     t102 = (*out_edx);
     if (t100 != 0u)

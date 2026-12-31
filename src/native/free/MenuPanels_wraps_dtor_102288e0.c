@@ -5,6 +5,8 @@
 
 void MenuPanels_wraps_dtor(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_esi = 0u;
+
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -16,7 +18,7 @@ void MenuPanels_wraps_dtor(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
       this = (uint32_t)(param_1 + 8);
       do {
         xi_st8(XI_PTR(unsigned char *, iVar1 + 0x208 + param_1), (uint8_t)(0));
-        (KaListBox_dtor(this, in_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (KaListBox_dtor(this, in_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
         iVar1 = iVar1 + 1;
         this = (uint32_t)((int)this + 0x10);
       } while (iVar1 < 0x20);

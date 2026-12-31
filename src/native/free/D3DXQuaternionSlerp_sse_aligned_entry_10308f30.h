@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void D3DXQuaternionSlerp_sse_aligned_entry(uint32_t arg1, uint32_t arg2, uint32_t edx, uint32_t *out_edx);
+uint32_t D3DXQuaternionSlerp_sse_aligned_entry(uint32_t arg1, uint32_t arg2, uint32_t edx, uint32_t *out_edx);

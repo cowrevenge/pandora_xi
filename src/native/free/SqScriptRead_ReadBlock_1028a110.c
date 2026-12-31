@@ -37,7 +37,7 @@ void SqScriptRead_ReadBlock(uint32_t param_1, uint32_t param_2, uint32_t param_3
       }
       iVar2 = (SqScriptRead_ReturnZero(out_eax), (*out_eax));
       if (iVar2 != 0) {
-        (sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), param_1, param_2, param_3, (pnx_esp - 0x10u), param_1, param_3, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+        sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), param_2, param_2, (uint32_t)((*out_edx)), (pnx_sp0_src - 0x20u), param_1, param_3, out_eax, &pnx_callee_ecx, out_edx);
       }
       *out_eax = (uint32_t)((uint32_t)((int)param_4 + uVar1)); return;
 /* COW_LIFTED END */

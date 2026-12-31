@@ -17,7 +17,7 @@ void FsShortcutManager_DoItemOpen(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_
 
     *out_eax = KmItem_SortSet(XI_CAST(unsigned char *, (*out_ecx)), 0u, 1u);
       xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))) + (144), (uint8_t)(1));
-      *out_eax = (YkWndItem_Open(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (XI_GLOBAL(uint32_t, 0x10663754u)), in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+      *out_eax = (YkWndItem_Open(0u, (*out_ecx), (*out_ecx), (XI_GLOBAL(uint32_t, 0x10663754u)), in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

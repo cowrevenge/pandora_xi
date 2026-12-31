@@ -9,8 +9,11 @@
 #include "free_ftol_10311c6c_10311c6c.h"
 #include "menu_button_kind_is_clickable_10119870.h"
 
-void NetCellFont_UpdateLayout(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t NetCellFont_UpdateLayout(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -180,7 +183,7 @@ E_1011958d:
             xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-            t5 = CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+            t5 = CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), (pnx_sp0_src - 0x44u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
             t6 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (48))) + (0))) + (10));
             xi_st32(pnx_sp0 + (-36), (uint32_t)(t6));
             *out_edx = t6;
@@ -229,7 +232,7 @@ E_101195ef:
         *out_eax = eax;
         *out_edx = t18;
         pnx_esp = pnx_sp0_src - 0x38u;
-        t20 = (MenuPanels_SetPair(XI_CAST(uint32_t *, eax), t19, t18), 0u);
+        t20 = (MenuPanels_SetPair(XI_CAST(uint32_t *, eax), t19, t18, &pnx_callee_eax, &pnx_callee_edx), 0u);
         t21 = (*out_ecx);
         t22 = (*out_edx);
         eax = t20;
@@ -254,7 +257,7 @@ E_101196df:
                 *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
                 *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-40));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-                t46 = CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+                t46 = CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), (pnx_sp0_src - 0x44u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
                 t47 = (*out_ecx);
                 t48 = (*out_edx);
                 d49 = xi_fr(pnx_fcw, (double)arg_0x4 * (double)xi_ldf32(self + (16)));
@@ -524,7 +527,7 @@ E_1011985d:
     *out_esi = loc_34;
     *out_edi = loc_38;
     *out_ebp = loc_30;
-    return;
+    return eax;
 L_10119602: ;
 E_10119602:
     if ((uint8_t)arg1 != 0u)
@@ -534,7 +537,7 @@ E_10119606:
         xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
         pnx_esp = pnx_sp0_src - 0x38u;
-        t23 = CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+        t23 = CTkMenuMng_CTkMenuMng_GetWinCoefficient(XI_CAST(struct CTkMenuMng *, 0x10621838u), (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), (pnx_sp0_src - 0x44u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
         t24 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (48))) + (0))) + (10));
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t24));
         *out_edx = t24;

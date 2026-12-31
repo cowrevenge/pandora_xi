@@ -7,7 +7,7 @@
 #include "XiDoorActor_ActivateEntModel_100acd30.h"
 #include "YmScheduler_CalcTotalFrame_10056ae0.h"
 
-void XiDoorActor_OpenDoor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiDoorActor_OpenDoor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -73,7 +73,7 @@ E_100ad1f7:
 E_100ad1fd:
             *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = (uint32_t)(uintptr_t)(Scheduler_Execute(XI_CAST(unsigned char *, edi), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, 0u, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(Scheduler_Execute(XI_CAST(unsigned char *, edi), 0u, (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
             t2 = (*out_edx);
             *out_edx = t2;
             (YmScheduler_CalcTotalFrame(XI_CAST(unsigned char *, edi)), 0u);
@@ -130,5 +130,5 @@ E_100ad24b:
 E_100ad25f:
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return;
+    return eax;
 }

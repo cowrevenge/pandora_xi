@@ -83,11 +83,11 @@ L_102b42b0: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x48u;
-    t8 = sq_debug_printf(0x103b379cu, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = sq_debug_printf(0x103b379cu, (pnx_sp0_src - 0x34u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     xi_st32(pnx_sp0 + (-52), (uint32_t)(0x103bfeecu));
     pnx_esp = pnx_sp0_src - 0x28u;
-    sq_debug_printf(0x103bfeecu, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    sq_debug_printf(0x103bfeecu, (pnx_sp0_src - 0x38u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return;
 }

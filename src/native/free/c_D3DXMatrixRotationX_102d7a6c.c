@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "c_D3DXMatrixRotationX_102d7a6c.h"
 
-void c_D3DXMatrixRotationX(struct o_102d7a6c_0 *arg1, uint32_t in_ebp, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uintptr_t c_D3DXMatrixRotationX(struct o_102d7a6c_0 *arg1, uint32_t in_ebp, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     uintptr_t l_14;
     uintptr_t l_10;
@@ -35,8 +35,8 @@ void c_D3DXMatrixRotationX(struct o_102d7a6c_0 *arg1, uint32_t in_ebp, float arg
     arg1->f_38 = (float)((float)0.0);
     arg1->f_3c = (float)((float)1.0);
     *out_edx = (uintptr_t)(&l_c);
-    return;
+    return (uintptr_t)arg1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define c_D3DXMatrixRotationX(a0, a1, a2, a3, a4, a5, a6, a7) c_D3DXMatrixRotationX((struct o_102d7a6c_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7))
+#define c_D3DXMatrixRotationX(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)c_D3DXMatrixRotationX((struct o_102d7a6c_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7)))

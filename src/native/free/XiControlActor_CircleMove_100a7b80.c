@@ -25,7 +25,7 @@
 #include "vec3_scale_to_100272e0.h"
 #include "vec3_sub_10027120.h"
 
-void XiControlActor_CircleMove(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiControlActor_CircleMove(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -434,7 +434,7 @@ E_100a7cb4:
     xi_st32(pnx_sp0 + (-160), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-76))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-76));
     pnx_esp = pnx_sp0_src - 0x98u;
-    (KzObject_SetPos(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    KzObject_SetPos(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     t43 = (*out_edx);
     edx = t43;
 E_100a7cc3:
@@ -688,7 +688,7 @@ E_100a7fd9:
     *out_esi = xi_ld32(pnx_sp0 + (-140));
     *out_edi = xi_ld32(pnx_sp0 + (-144));
     *out_ebp = xi_ld32(pnx_sp0 + (-152));
-    return;
+    return eax;
 L_100a7dd5: ;
 E_100a7dd5:
     d72 = (double)xi_ldf32(pnx_sp0 + (-128));
@@ -844,5 +844,5 @@ E_100a7ff2:
     *out_esi = xi_ld32(pnx_sp0 + (-140));
     *out_edi = xi_ld32(pnx_sp0 + (-144));
     *out_ebp = in_ebp;
-    return;
+    return eax;
 }

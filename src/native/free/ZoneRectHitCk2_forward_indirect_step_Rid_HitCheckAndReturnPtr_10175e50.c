@@ -14,7 +14,7 @@
 extern uintptr_t KO_Rid_HitCheckAndReturnPtr(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, ...);
 #define KO_Rid_HitCheckAndReturnPtr(sp, ...) (KO_Rid_HitCheckAndReturnPtr)(__VA_ARGS__)
 #endif
-uint32_t ZoneRectHitCk2_forward_indirect_step_Rid_HitCheckAndReturnPtr(void *self, struct o_10175910_1 *arg1, struct o_10175910_1 *arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uint32_t ZoneRectHitCk2_forward_indirect_step_Rid_HitCheckAndReturnPtr(void *self, struct o_1016cc50_5 *arg1, struct o_1016cc50_5 *arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -26,7 +26,7 @@ uint32_t ZoneRectHitCk2_forward_indirect_step_Rid_HitCheckAndReturnPtr(void *sel
 #define l_48 (*(uint32_t *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(uintptr_t *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_n8389 *)(uintptr_t)(xi_my + (-60)))
+#define l_3c (*(struct o_101d5140_v274 *)(uintptr_t)(xi_my + (-60)))
 #define l_30 (*(uint32_t *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
@@ -34,7 +34,7 @@ uint32_t ZoneRectHitCk2_forward_indirect_step_Rid_HitCheckAndReturnPtr(void *sel
 #define l_1c (*(float *)(uintptr_t)(xi_my + (-28)))
 #define l_14 (*(float *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(float *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_n7655 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10036c70_13 *)(uintptr_t)(xi_my + (-12)))
 #else
     uintptr_t l_5c;
     uintptr_t l_58;
@@ -44,7 +44,7 @@ uint32_t ZoneRectHitCk2_forward_indirect_step_Rid_HitCheckAndReturnPtr(void *sel
     uint32_t l_48;
     uint32_t l_44;
     uintptr_t l_40;
-    struct o_n8389 l_3c;
+    struct o_101d5140_v274 l_3c;
     uint32_t l_30;
     uint32_t l_2c;
     uint32_t l_28;
@@ -52,7 +52,7 @@ uint32_t ZoneRectHitCk2_forward_indirect_step_Rid_HitCheckAndReturnPtr(void *sel
     float l_1c;
     float l_14;
     float l_10;
-    struct o_n7655 l_c;
+    struct o_10036c70_13 l_c;
 #endif
     double d10;
     double d11;
@@ -250,7 +250,7 @@ L_1017608b:;
     l_58 = (uintptr_t)(&l_c);
     l_5c = (uintptr_t)(&l_3c);
     *out_edx = (uintptr_t)(&l_3c);
-    t16 = ((uint32_t)KO_Rid_HitCheckAndReturnPtr(80, (uintptr_t)(&l_3c), (uintptr_t)(&l_c), (uintptr_t)((struct o_10174830_v68 *)edi), ebp, (uintptr_t)((struct o_101747f0_v0 *)ebx), (uintptr_t)((struct o_10174830_v68 *)edi), (uintptr_t)((struct o_101747f0_v5 *)esi), 0u, pnx_st, pnx_top, 0u, (uintptr_t)(&l_3c), (uintptr_t)(&l_c), (uintptr_t)((struct o_10174830_v68 *)edi)));
+    t16 = ((uint32_t)KO_Rid_HitCheckAndReturnPtr(-96, (uintptr_t)(&l_3c), (uintptr_t)(&l_c), (uintptr_t)((struct o_10174830_v68 *)edi), ebp, (uintptr_t)((struct o_101747f0_v0 *)ebx), (uintptr_t)((struct o_10174830_v68 *)edi), (uintptr_t)((struct o_101747f0_v5 *)esi), 0u, pnx_st, pnx_top, 0u, (uintptr_t)(&l_3c), (uintptr_t)(&l_c), (uintptr_t)((struct o_10174830_v68 *)edi)));
     t17 = (*out_edx);
     if (t16 != 0u)
     {
@@ -308,4 +308,4 @@ L_10176084:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ZoneRectHitCk2_forward_indirect_step_Rid_HitCheckAndReturnPtr(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a9) ZoneRectHitCk2_forward_indirect_step_Rid_HitCheckAndReturnPtr((void *)(uintptr_t)(a0), (struct o_10175910_1 *)(uintptr_t)(a1), (struct o_10175910_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a13)))
+#define ZoneRectHitCk2_forward_indirect_step_Rid_HitCheckAndReturnPtr(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a9) ZoneRectHitCk2_forward_indirect_step_Rid_HitCheckAndReturnPtr((void *)(uintptr_t)(a0), (struct o_1016cc50_5 *)(uintptr_t)(a1), (struct o_1016cc50_5 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a13)))

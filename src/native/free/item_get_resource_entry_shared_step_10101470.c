@@ -285,7 +285,7 @@ L_10101834: ;
     *out_esi = esi;
     *out_eax = arg1;
     pnx_esp = pnx_sp0_src - 0x64u;
-    t14 = item_get_resource_entry_shared_step(arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), arg4 + 1u, in_df, in_ebp, 0u, edi, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, &pnx_callee_esi);
+    t14 = item_get_resource_entry_shared_step(arg4 + 1u, arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), in_df, in_ebp, 0u, edi, esi, (pnx_sp0_src - 0x88u), out_eax, &pnx_callee_ebx, &pnx_callee_esi);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     return t14;

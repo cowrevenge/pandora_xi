@@ -4,7 +4,7 @@
 #include "KO_MapLocation_fn_10009780_10009780.h"
 #include "KO_MapLocation_fn_100097f0_100097f0.h"
 
-void CTkMouse_SetDrawStatus(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkMouse_SetDrawStatus(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -75,7 +75,7 @@ E_10125325:
                 t3 = xi_ld8(self + (76));
                 *out_eax = t3;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-                t4 = (KO_MapLocation_fn_100097f0(ecx, XI_CAST(struct KO_MapLocation *, t3), 1u, 0u, edx, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+                t4 = KO_MapLocation_fn_100097f0(0u, XI_CAST(struct KO_MapLocation *, ecx), t3, 0u, edx, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t5 = (*out_edx);
                 eax = t4;
                 edx = t5;
@@ -88,7 +88,7 @@ E_10125332:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 L_1012533d: ;
 E_1012533d:
     if (ecx == 0u) goto L_10125353;
@@ -103,12 +103,12 @@ E_10125341:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t8;
-    return;
+    return t6;
 L_10125353: ;
 E_10125353:
     xi_st8(self + (78), (uint8_t)((uint8_t)arg1));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = (in_edx & 0xffffff00u) | (uint8_t)arg1;
-    return;
+    return eax;
 }

@@ -88,7 +88,7 @@ L_100033fe: ;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(arg1));
     *out_eax = arg1;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t8 = (uint32_t)(uintptr_t)(Gfx_CreateDevice((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, esi, edi, arg2, arg3, arg4, arg5, arg6, 0u, (pnx_esp - 0x24u), out_eax));
+    t8 = (uint32_t)(uintptr_t)(Gfx_CreateDevice((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, arg3, arg4, arg5, arg6, arg1, esi, edi, 0u, (pnx_esp - 0x24u), out_eax));
     t9 = (*out_edx);
     if ((uint8_t)t8 != 0u)
     {

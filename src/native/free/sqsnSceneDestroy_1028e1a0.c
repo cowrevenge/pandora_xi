@@ -30,8 +30,8 @@ void sqsnSceneDestroy(uintptr_t *param_1, uintptr_t *out_eax, uintptr_t *out_ecx
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = ((uint32_t)SqsnScene_Free(-8, (*out_ecx), (*out_eax), (*out_edx), (*out_eax), &pnx_callee_ecx, out_edx));
-    *out_eax = ((uint32_t)sqMemFree(-16, *param_1, (uintptr_t)(&g_103ba694), 0x4b, 0u, out_eax, &pnx_callee_ecx, out_edx));
+    *out_eax = ((uint32_t)SqsnScene_Free(-12, (*out_ecx), (*out_eax), (*out_edx), (*out_eax), &pnx_callee_ecx, out_edx));
+    *out_eax = ((uint32_t)sqMemFree(-24, *param_1, (uintptr_t)(&g_103ba694), 0x4b, 0u, out_eax, &pnx_callee_ecx, out_edx));
     *param_1 = 0;
     return;
 }

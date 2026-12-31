@@ -38,7 +38,7 @@ extern uintptr_t FFwFont_dtor(uintptr_t *, uintptr_t *, uintptr_t *);
 extern void CTkInspect_EndLine_step_assign_next_row_index(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkInspect_EndLine_step_assign_next_row_index(sp, ...) (CTkInspect_EndLine_step_assign_next_row_index)(__VA_ARGS__)
 #endif
-void CTkInspect_CTkInspect_EndLine(struct o_101352c0_0 *self, uintptr_t arg4, uint32_t arg1, uintptr_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t CTkInspect_CTkInspect_EndLine(struct o_101352c0_0 *self, struct o_100bdc50_v229 *arg4, uint32_t arg1, uintptr_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -68,23 +68,23 @@ void CTkInspect_CTkInspect_EndLine(struct o_101352c0_0 *self, uintptr_t arg4, ui
     t1 = (CTkInspect_EndLine_step_assign_next_row_index(-4, (uintptr_t)self, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     t2 = (*out_edx);
     *out_edx = t2;
-    return;
+    return t1;
 L_101352da:;
     *out_eax = ((uint32_t)((int16_t)arg1)) - 6u;
     *out_edx = in_edx;
     t3 = FFwFont_dtor(-4, out_eax, &pnx_callee_ecx, out_edx);
     t4 = (*out_edx);
     *out_edx = t4;
-    return;
+    return t3;
 L_101352e2:;
-    *out_eax = arg4;
-    t5 = (CTkInspect_EndLine_step_GetItemDataMenber(-12, (uintptr_t)self, arg3, arg4, 0u, arg3, 0u, arg3, arg4, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    *out_eax = (uintptr_t)arg4;
+    t5 = (CTkInspect_EndLine_step_GetItemDataMenber(-12, (uintptr_t)self, arg3, (uintptr_t)arg4, 0u, arg3, 0u, arg3, (uintptr_t)arg4, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
 L_101352f1:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef CTkInspect_EndLine_step_GetItemDataMenber
@@ -92,4 +92,4 @@ L_101352f1:;
 #undef CTkInspect_EndLine_step_assign_next_row_index
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkInspect_CTkInspect_EndLine(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) CTkInspect_CTkInspect_EndLine((struct o_101352c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define CTkInspect_CTkInspect_EndLine(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) CTkInspect_CTkInspect_EndLine((struct o_101352c0_0 *)(uintptr_t)(a0), (struct o_100bdc50_v229 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

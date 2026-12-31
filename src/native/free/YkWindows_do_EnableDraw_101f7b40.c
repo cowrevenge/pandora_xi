@@ -6,12 +6,12 @@
 #ifdef XI_JUDGE32
 #include "TargetMenu_SetText_10150ce0.h"
 #ifdef XI_STACK
-#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) (TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7))
+#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7)))
 #else
-#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) (TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7))
+#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7)))
 #endif
 #else
-extern void TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define TargetMenu_SetText(sp, ...) (TargetMenu_SetText)(__VA_ARGS__)
 #endif
 /* not converted yet: KaListBox_EnableDrawScroll */
@@ -38,7 +38,7 @@ extern void KaListBox_EnableDrawScroll(uintptr_t, uintptr_t, uintptr_t *, uintpt
 extern void KaListBox_EnableDraw(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define KaListBox_EnableDraw(sp, ...) (KaListBox_EnableDraw)(__VA_ARGS__)
 #endif
-void YkWindows_do_EnableDraw(uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YkWindows_do_EnableDraw(uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax = in_eax;
@@ -51,7 +51,7 @@ void YkWindows_do_EnableDraw(uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_e
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uintptr_t t9;
     if (g_10668ed8 == 0)
     {
@@ -84,14 +84,14 @@ void YkWindows_do_EnableDraw(uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_e
             t6 = XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)9u, (uintptr_t)0xddu);
             t7 = (*out_edx);
             *out_edx = t7;
-            t8 = (TargetMenu_SetText(-16, g_1057847c, t6, 2u, eax, edx, 0u, out_edx), 0u);
+            t8 = TargetMenu_SetText(-12, g_1057847c, t6, 2u, eax, edx, 0u, out_edx);
             t9 = (*out_edx);
             eax = t8;
             edx = t9;
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef TargetMenu_SetText
@@ -99,4 +99,4 @@ void YkWindows_do_EnableDraw(uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_e
 #undef KaListBox_EnableDraw
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWindows_do_EnableDraw(a0, a1, a2, a3, a4, a5) (XI_SP(a2) YkWindows_do_EnableDraw((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define YkWindows_do_EnableDraw(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) YkWindows_do_EnableDraw((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

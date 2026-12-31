@@ -23,7 +23,7 @@ uintptr_t FsUserDataArchive_saveAll(struct o_101b9ff0_0 *self, uint32_t in_af, u
     uintptr_t pnx_callee_esi = 0u;
     uint32_t eax;
     uintptr_t edx = in_edx;
-    void *esi;
+    uintptr_t esi;
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
@@ -33,10 +33,10 @@ uintptr_t FsUserDataArchive_saveAll(struct o_101b9ff0_0 *self, uint32_t in_af, u
         eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_8;
         if (self->f_4 != 0)
         {
-            esi = (void *)(uintptr_t)self->f_4;
+            esi = (uintptr_t)self->f_4;
             *out_eax = eax;
             *out_edx = in_edx;
-            t1 = ((uint32_t)FsUserData_save(-4, 0x0u, (uintptr_t)((struct o_101b9ec0_v11 *)esi), in_af, in_cf, in_df, in_ebx, in_edi, edx, (uintptr_t)((struct o_101b9ec0_v11 *)esi), in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, (uintptr_t)((struct o_101b9ec0_v11 *)esi), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t1 = ((uint32_t)FsUserData_save(-12, 0x0u, (uintptr_t)((struct o_101b9ec0_v11 *)esi), in_af, in_cf, in_df, in_ebx, in_edi, edx, (uintptr_t)((struct o_101b9ec0_v11 *)esi), in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, (uintptr_t)((struct o_101b9ec0_v11 *)esi), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t2 = (*out_edx);
             if (((struct o_101b9ec0_v11 *)esi)->f_120 == 0)
             {
@@ -44,7 +44,7 @@ uintptr_t FsUserDataArchive_saveAll(struct o_101b9ff0_0 *self, uint32_t in_af, u
             }
             eax = t1;
             edx = t2;
-            esi = (void *)(uintptr_t)((struct o_101b9ec0_v11 *)esi)->f_120;
+            esi = (uintptr_t)((struct o_101b9ec0_v11 *)esi)->f_120;
         L_101ba013:;
             *out_eax = eax;
             *out_edx = edx;
@@ -54,7 +54,7 @@ uintptr_t FsUserDataArchive_saveAll(struct o_101b9ff0_0 *self, uint32_t in_af, u
             {
                 eax = t3;
                 edx = t4;
-                esi = (void *)(uintptr_t)((struct o_101b9ff0_v32 *)esi)->f_120;
+                esi = (uintptr_t)((struct o_101b9ff0_v32 *)esi)->f_120;
                 goto L_101ba013;
             }
         L_101ba024:;

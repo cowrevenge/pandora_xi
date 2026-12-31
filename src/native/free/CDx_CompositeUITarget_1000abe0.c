@@ -26,73 +26,73 @@ extern void CDx_SetDefaultRenderState(uintptr_t, uintptr_t, uintptr_t, uintptr_t
 extern void KO_MapLocation_fn_1000a3b0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define KO_MapLocation_fn_1000a3b0(sp, ...) (KO_MapLocation_fn_1000a3b0)(__VA_ARGS__)
 #endif
-void CDx_CompositeUITarget(struct o_1000abe0_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CDx_CompositeUITarget(struct o_1000aab0_1 *self, uint32_t arg1, uint32_t arg2, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    struct o_1000abe0_t3 *t12;
+    struct o_1000aab0_t3 *t12;
     uintptr_t t13;
     uintptr_t t14;
-    struct o_1000abe0_t3 *t15;
+    struct o_1000aab0_t3 *t15;
     uintptr_t t16;
     uintptr_t t17;
-    struct o_1000abe0_t3 *t18;
+    struct o_1000aab0_t3 *t18;
     uintptr_t t19;
-    struct o_1000abe0_t3 **t2;
+    struct o_1000aab0_t3 **t2;
     uintptr_t t20;
-    struct o_1000abe0_t3 *t21;
+    struct o_1000aab0_t3 *t21;
     uintptr_t t22;
     uintptr_t t23;
-    struct o_1000abe0_t3 *t24;
+    struct o_1000aab0_t3 *t24;
     uintptr_t t25;
     uintptr_t t26;
-    struct o_1000abe0_t3 *t27;
+    struct o_1000aab0_t3 *t27;
     uintptr_t t28;
     uintptr_t t29;
-    struct o_1000abe0_t3 *t3;
-    struct o_1000abe0_t3 *t30;
+    struct o_1000aab0_t3 *t3;
+    struct o_1000aab0_t3 *t30;
     uintptr_t t31;
-    struct o_1000abe0_t3 **t32;
-    struct o_1000abe0_t3 *t33;
+    struct o_1000aab0_t3 **t32;
+    struct o_1000aab0_t3 *t33;
     uintptr_t t34;
     uintptr_t t35;
-    struct o_1000abe0_t3 *t36;
+    struct o_1000aab0_t3 *t36;
     uintptr_t t37;
     uintptr_t t38;
-    struct o_1000abe0_t3 *t39;
+    struct o_1000aab0_t3 *t39;
     uintptr_t t4;
     uintptr_t t40;
-    struct o_1000abe0_t3 **t41;
-    struct o_1000abe0_t3 *t42;
+    struct o_1000aab0_t3 **t41;
+    struct o_1000aab0_t3 *t42;
     uintptr_t t43;
-    struct o_1000abe0_t3 **t44;
-    struct o_1000abe0_t3 *t45;
+    struct o_1000aab0_t3 **t44;
+    struct o_1000aab0_t3 *t45;
     uintptr_t t46;
-    struct o_1000abe0_t3 **t47;
-    struct o_1000abe0_t3 *t48;
+    struct o_1000aab0_t3 **t47;
+    struct o_1000aab0_t3 *t48;
     uintptr_t t49;
-    struct o_1000abe0_t3 **t5;
-    struct o_1000abe0_t3 **t50;
+    struct o_1000aab0_t3 **t5;
+    struct o_1000aab0_t3 **t50;
     uintptr_t t51;
-    struct o_1000abe0_t3 **t52;
-    struct o_1000abe0_t3 *t53;
+    struct o_1000aab0_t3 **t52;
+    struct o_1000aab0_t3 *t53;
     uintptr_t t54;
-    struct o_1000abe0_t3 **t55;
-    struct o_1000abe0_t3 *t56;
+    struct o_1000aab0_t3 **t55;
+    struct o_1000aab0_t3 *t56;
     uintptr_t t57;
-    struct o_1000abe0_t3 **t58;
-    struct o_1000abe0_t3 *t59;
-    struct o_1000abe0_t3 *t6;
+    struct o_1000aab0_t3 **t58;
+    struct o_1000aab0_t3 *t59;
+    struct o_1000aab0_t3 *t6;
     uintptr_t t60;
     uintptr_t t61;
-    struct o_1000abe0_t3 **t62;
+    struct o_1000aab0_t3 **t62;
     uintptr_t t7;
     uintptr_t t8;
-    struct o_1000abe0_t3 *t9;
+    struct o_1000aab0_t3 *t9;
     *out_edx = in_edx;
-    (CDx_SetDefaultRenderState(-4, (uintptr_t)self, in_eax, (*out_edx), out_eax, out_ecx, out_edx), (*out_eax));
+    (CDx_SetDefaultRenderState(-8, (uintptr_t)self, in_eax, (*out_edx), out_eax, out_ecx, out_edx), (*out_eax));
     t1 = (*out_edx);
     t2 = self->f_c;
     t3 = *t2;
@@ -194,4 +194,4 @@ void CDx_CompositeUITarget(struct o_1000abe0_0 *self, uint32_t arg1, uint32_t ar
 #undef KO_MapLocation_fn_1000a3b0
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CDx_CompositeUITarget(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) CDx_CompositeUITarget((struct o_1000abe0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define CDx_CompositeUITarget(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) CDx_CompositeUITarget((struct o_1000aab0_1 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

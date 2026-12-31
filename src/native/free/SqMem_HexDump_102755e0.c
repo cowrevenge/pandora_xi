@@ -38,7 +38,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xa4u);
         xi_st32(pnx_sp0 + (-160), (uint32_t)(0x10361dc0u));
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
         pnx_esp = pnx_sp0_src - 0x8cu;
-        sq_debug_printf(0x10361dc0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        sq_debug_printf(0x10361dc0u, (pnx_sp0_src - 0xa4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t3 = (*out_edx);
         if ((int32_t)(esi + 0x10u) < (int32_t)arg2)
         {

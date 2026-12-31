@@ -20,8 +20,8 @@ void sqmoFrameChannel_GetFramePtr(struct o_102943d0_0 *param_1, uintptr_t param_
     uintptr_t pnx_callee_ecx = 0u;
     if (((uint32_t)param_2 < 0) || (((int32_t)((int32_t)param_1->f_24)) <= ((int32_t)param_2)))
     {
-        *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
-        *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103bb414), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bb414));
+        *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
+        *out_eax = sq_debug_printf(-36, (uintptr_t)(&g_103bb414), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bb414));
         *out_eax = 0;
         return;
     }

@@ -10,7 +10,7 @@ uint32_t item_do_item_info_format_imbue_puzzle_line_inner_step_a_shared_step_wra
 uint32_t t1;
     uint32_t t2;
 
-    t1 = item_do_item_info_format_imbue_puzzle_line_inner_step_a_shared_step_wrapper(1u, arg1, arg2, arg3, 0u, arg4, arg2, (pnx_esp - 0x20u), &pnx_callee_eax);
+    t1 = item_do_item_info_format_imbue_puzzle_line_inner_step_a_shared_step_wrapper(arg3, arg4, arg5, 1u, arg1, arg2, arg2, (pnx_esp - 0x20u), &pnx_callee_eax);
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;

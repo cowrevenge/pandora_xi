@@ -28,7 +28,7 @@ uintptr_t menu_quest00_OnDrawPrimitive_inner_step(struct o_1022fb30_0 *param_1, 
         *out_eax = ((XI_AT(-8) MenuPanelsSubC_wraps_menu_button_draw_text_shadow((void *)param_1, (uint32_t)param_1->f_8 + 0xc4, in_edi, (*out_edx), &pnx_callee_ecx, &pnx_callee_edi, out_edx)), 0u);
         return 0;
     }
-    return (menu_abisortw_fn_10221f50(0, 0x0u, 0u, (*out_ecx), in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    return (menu_abisortw_fn_10221f50(0, 0x0u, (*out_ecx), in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     return 1;
     return 0;
     return 0u;

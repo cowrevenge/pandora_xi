@@ -42,9 +42,9 @@ uintptr_t CMoDamValueProgElem_Construct(struct o_10041f40_0 *self, struct o_1004
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    (CMoElem_Constructor(-4, (uintptr_t)self, in_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    (CMoElem_Constructor(-16, (uintptr_t)self, in_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     t1 = (*out_edx);
-    self->f_0 = (struct o_10047520_v6 *)c_1032ade8;
+    self->f_0 = (struct o_10037ac0_v73 *)c_1032ade8;
     self->f_176 = (uint16_t)0x1a8u;
     self->f_198 = (uint8_t)0u;
     if (arg1 == 0)
@@ -80,7 +80,7 @@ uintptr_t CMoDamValueProgElem_Construct(struct o_10041f40_0 *self, struct o_1004
     return (uintptr_t)self;
 L_10041fb1:;
     t5 = ebx->f_a8;
-    ((uint32_t)fn_10312031(-36, 0x0u, (*out_ecx), (uintptr_t)(&self->f_198), (uintptr_t)(&g_10352ff0), in_ebp, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&self->f_198), (uintptr_t)(&g_10352ff0)));
+    ((uint32_t)fn_10312031(-28, 0x0u, (*out_ecx), (uintptr_t)(&self->f_198), (uintptr_t)(&g_10352ff0), in_ebp, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&self->f_198), (uintptr_t)(&g_10352ff0)));
     t6 = ebx->f_a4;
     self->f_194 = t6;
     edx = t6;

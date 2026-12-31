@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Mdl_GetEntryTable_1026f510.h"
 
-uint32_t Mdl_GetEntryTable(uintptr_t *arg1, uint32_t *arg2)
+uint32_t Mdl_GetEntryTable(uintptr_t *arg1, uintptr_t *arg2)
 {
     uintptr_t ecx;
     if (((int32_t)g_1099aed8) <= 0)
@@ -29,4 +29,4 @@ L_1026f543:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Mdl_GetEntryTable(a0, a1) Mdl_GetEntryTable((uintptr_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#define Mdl_GetEntryTable(a0, a1) Mdl_GetEntryTable((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

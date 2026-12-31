@@ -71,7 +71,7 @@ void item_data_files_close(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_
     t2 = (*out_edx);
     t3 = FaqHelp_SaveAndRelease(-12, g_10666e2c, (uintptr_t)(&g_103502d4), (uintptr_t)(&g_103502dc), t1, 0u, t2, out_eax, &pnx_callee_ebx, out_ecx, out_edx);
     t4 = (*out_edx);
-    t5 = FaqHelp_SaveAndRelease(-12, g_10666e30, (uintptr_t)(&g_103502cc), 0u, t3, 0u, t4, out_eax, &pnx_callee_ebx, out_ecx, out_edx);
+    t5 = FaqHelp_SaveAndRelease(-12, (uintptr_t)g_10666e30, (uintptr_t)(&g_103502cc), 0u, t3, 0u, t4, out_eax, &pnx_callee_ebx, out_ecx, out_edx);
     t6 = (*out_edx);
     if (g_10666e34 == 0)
     {

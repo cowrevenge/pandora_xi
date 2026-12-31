@@ -14,6 +14,8 @@
 
 void StDancer_Update(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -54,7 +56,7 @@ uint32_t eax;
         goto L_10251539;
     }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    StAvatar_Update(XI_CAST(unsigned char *, (*out_ecx)), 0x10669158u, 0u, 0u, in_ebp, in_ebx, in_edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    StAvatar_Update(XI_CAST(unsigned char *, (*out_ecx)), 0x10669158u, 0u, 0u, in_ebp, in_ebx, in_edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return;
 L_10251539: ;
     if ((eax & 2u) == 0u) goto L_10251600;
@@ -78,7 +80,7 @@ L_10251539: ;
     return;
 L_10251564: ;
     pnx_esp = pnx_sp0_src - 0x8u;
-    StAvatarInit(0u, XI_CAST(unsigned char *, ecx), 0x10669158u, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (pnx_esp - 0x8u), 0x10669158u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    StAvatarInit(0u, XI_CAST(unsigned char *, ecx), 0x10669158u, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (pnx_sp0_src - 0xcu), 0x10669158u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     if (xi_ld32(self + (12)) != 0u)
     {
@@ -95,7 +97,7 @@ L_10251564: ;
     t8 = xi_ld32(self + (8));
     *out_eax = t7;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t9 = (uint32_t)(uintptr_t)((StAvatar_SetStateTeardown((uint32_t)(uintptr_t)(self), t8, t7, 0u, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t9 = (uint32_t)(uintptr_t)((StAvatar_SetStateTeardown((uint32_t)(uintptr_t)(self), t8, t7, in_ebx, in_edi, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t10 = xi_ld32(self + (20));
     t11 = xi_ld32(self + (4)) | 4u;
     xi_st32(self + (4), (uint32_t)(t11));
@@ -111,7 +113,7 @@ L_10251564: ;
     t18 = xi_ld32(self + (8));
     *out_eax = t18;
     *out_edx = t17;
-    t19 = (uint32_t)(uintptr_t)((StAvatar_SetStateTeardown((uint32_t)(uintptr_t)(self), t18, t17, 0u, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t19 = (uint32_t)(uintptr_t)((StAvatar_SetStateTeardown((uint32_t)(uintptr_t)(self), t18, t17, in_ebx, in_edi, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t20 = (*out_edx);
     t21 = xi_ld32(self + (32));
     (StDancer_SetJobLock((unsigned char *)(uintptr_t)(uintptr_t)(self), t21, t20, (pnx_esp - 0x8u)), 0u);

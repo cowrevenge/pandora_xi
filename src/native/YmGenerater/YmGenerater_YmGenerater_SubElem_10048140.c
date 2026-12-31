@@ -22,7 +22,7 @@ void YmGenerater_YmGenerater_SubElem(struct o_10048140_0 *param_1, struct o_1004
     {
         param_2->f_150->f_14c = (uintptr_t)param_2->f_14c;
     }
-    ((XI_AT(-4) CMoResource_ReleaseChain(0u, 0, (*out_ecx), (*out_edx), in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+    (XI_AT(-4) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)(*out_ecx), (*out_ecx), (*out_edx), in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
 }
 

@@ -1,49 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002c600.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1002c600 */
+#define XI_TYPED
 #include "KzObject_fn_1002c600_1002c600.h"
 #include "KzObject_fn_1002a9e0_1002a9e0.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 
-uint32_t KzObject_fn_1002c600(struct KzObject *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KzObject_fn_1002c600(void *self, uint32_t arg1, uint32_t arg2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    struct o_n16070 **eax;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t t1;
+    struct o_n16070 **t1;
     uint32_t t2;
     uint32_t t3;
     *out_edx = 0u;
-    t1 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)(self), out_eax), (*out_eax));
-    t2 = (*out_edx);
-    if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) != 0u)
+    t1 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uintptr_t)self, out_eax), ((struct o_n16070 **)(*out_eax)));
+    t2 = (uint32_t)(*out_edx);
+    if ((*t1) != 0)
     {
         eax = t1;
-        ecx = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
+        ecx = (uintptr_t)(*t1);
         edx = t2;
         goto L_1002c612;
     }
     return 0u;
-L_1002c612: ;
-L_1002c618: ;
+L_1002c612:;
+L_1002c618:;
     if (edx == arg2)
     {
         edx = edx + 1u;
         goto L_1002c629;
     }
     edx = edx + 1u;
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (4)) != 0u)
+    if (((struct o_1002c600_v10 *)ecx)->f_4 != 0)
     {
-        eax = ecx + 4u;
-        ecx = xi_ld32(XI_PTR(unsigned char *, ecx) + (4));
+        eax = &((struct o_1002c600_v10 *)ecx)->f_4;
+        ecx = (uintptr_t)((struct o_1002c600_v10 *)ecx)->f_4;
         goto L_1002c618;
     }
-    eax = ecx + 4u;
-L_1002c629: ;
-    *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (KzObject_fn_1002a9e0(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))), arg1, out_eax), (*out_eax));
+    eax = &((struct o_1002c600_v10 *)ecx)->f_4;
+L_1002c629:;
+    *out_eax = (uintptr_t)eax;
+    t3 = (KzObject_fn_1002a9e0((struct o_1002a9e0_0 *)(*eax), arg1, out_eax), (uint32_t)(*out_eax));
     return t3;
-    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzObject_fn_1002c600(a0, a1, a2, a3, a4, a5) KzObject_fn_1002c600((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

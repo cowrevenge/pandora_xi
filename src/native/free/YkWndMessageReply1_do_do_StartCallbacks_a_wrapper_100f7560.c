@@ -26,7 +26,7 @@ L_100f7570: ;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     *out_edx = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t1 = YkWndMessageReply1_do_do_StartCallbacks_a(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, arg3, arg4, (pnx_esp - 0x18u));
+    t1 = YkWndMessageReply1_do_do_StartCallbacks_a(XI_CAST(unsigned char *, ecx), arg3, arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, (pnx_sp0_src - 0x18u));
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;

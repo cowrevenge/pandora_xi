@@ -3,7 +3,7 @@
 #include "sse2_D3DXPlaneFromPoints_102fb4f0.h"
 #include "pnx_simd.h"
 
-void sse2_D3DXPlaneFromPoints(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
+uint32_t sse2_D3DXPlaneFromPoints(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -59,5 +59,5 @@ void sse2_D3DXPlaneFromPoints(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint3
     { /* xorps xmm0, xmmword ptr [0x103ce670] */ uint32_t A = 0x103ce670u; pnx_xmm[0] = sse_xorps(pnx_xmm[0], pnx_ld128(A)); }
     { /* movss dword ptr [eax + 0xc], xmm0 */ uint32_t A = arg1 + 0xcu; xi_st32(XI_PTR(unsigned char *, A) + (0), (uint32_t)(pnx_xmm[0].d[0])); }
     *out_edx = arg4;
-    return;
+    return arg1;
 }

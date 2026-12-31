@@ -39,11 +39,11 @@ E_1006adc0:;
     }
     ecx = self->f_0;
 E_1006adca:;
-    t1 = ((struct o_10056850_v42 *)g_1047bfa8)->f_ebc;
+    t1 = ((struct o_10040220_v651 *)g_1047bfa8)->f_ebc;
     *out_eax = t1;
-    *out_edx = ((struct o_1006adc0_v3 *)t1)->a_0[0].f_0;
-    t2 = ((struct o_1006adc0_v3 *)t1)->a_0[0].f_0;
-    t3 = XI_CALL_AT(-4, (uintptr_t)((struct o_1006adc0_v6 *)t2)->f_e0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)t1, (uintptr_t)ecx);
+    *out_edx = ((struct o_1003e9a0_v59 *)t1)->a_0[0].f_0;
+    t2 = ((struct o_1003e9a0_v59 *)t1)->a_0[0].f_0;
+    t3 = XI_CALL_AT(-4, (uintptr_t)((struct o_1003e9a0_v65 *)t2)->f_e0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)t1, (uintptr_t)ecx);
     t4 = (*out_edx);
     self->f_0 = 0xffffffffu;
     *out_esi = in_esi;

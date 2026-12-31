@@ -5,6 +5,8 @@
 
 void SqinSkin_Init(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+
 *out_ecx = 18u;
 *out_eax = 0u;
 *out_edi = in_esi;
@@ -25,7 +27,7 @@ void SqinSkin_Init(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint32_
       xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0x1029a100u));
       xi_st8(XI_PTR(unsigned char *, param_1) + (20), (uint8_t)(0xff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0x1029a9d0u));
-      (SqinShape_Reset((in_esi + 36u)), 0u);
+      (SqinShape_Reset((in_esi + 36u), &pnx_callee_eax), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0x3f000000));
       return;
 /* COW_LIFTED END */

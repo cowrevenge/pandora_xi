@@ -5,7 +5,7 @@
 #include "TexObj_CreateAndUpload_10039a30.h"
 #include "TexObj_Reupload_10039a60.h"
 
-uint32_t TexMgr_UploadPump(uint32_t pnx_entry, struct o_1003abb0_1 *self, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, struct o_1003abb0_1 *machine_ebx, struct o_n7784 **machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t TexMgr_UploadPump(uint32_t pnx_entry, struct o_1003abb0_1 *self, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, struct o_1003abb0_1 *machine_ebx, struct o_n16401 **machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -344,11 +344,11 @@ E_1003abd5:;
     eax = ((struct o_1003abb0_v109 *)ecx)->f_3c;
 E_1003abdd:;
     *out_edx = edx;
-    ((XI_AT(-20) TexObj_CreateAndUpload((struct o_10039a30_0 *)((struct o_1003abb0_v113 *)ecx), ebp, 0u, 0u, (uintptr_t)((uintptr_t *)esi), 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+    ((XI_AT(-20) TexObj_CreateAndUpload((struct o_10039a30_0 *)((struct o_1001d800_v129 *)ecx), ebp, 0u, 0u, (uintptr_t)((uintptr_t *)esi), 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
     t3 = (*out_edx);
     t4 = *((uintptr_t *)esi);
     self->f_c = t4;
-    if (((struct o_1022dad0_v1 *)g_10456a28)->f_0 != 0x60u)
+    if (((struct o_10001240_v326 *)g_10456a28)->f_0 != 0x60u)
     {
         eax = t4;
         edx = t3;
@@ -372,10 +372,10 @@ E_1003abf8:;
 E_1003abfe:;
 L_1003ac2e:;
 E_1003ac2e:;
-    if ((*((struct o_n7784 **)esi))->f_38 != 0)
+    if ((*((struct o_n16401 **)esi))->f_38 != 0)
     {
-        ecx = (uintptr_t)(*((struct o_n7784 **)esi))->f_38;
-        esi = (uintptr_t)(&(*((struct o_n7784 **)esi))->f_38);
+        ecx = (uintptr_t)(*((struct o_n16401 **)esi))->f_38;
+        esi = (uintptr_t)(&(*((struct o_n16401 **)esi))->f_38);
         goto L_1003abd5;
     }
 L_1003ac39:;
@@ -412,10 +412,10 @@ E_1003ac00:;
             eax = (uintptr_t)((struct o_1003abb0_v143 *)ecx)->f_44;
         }
     E_1003ac1d:;
-        *out_eax = (uintptr_t)((uintptr_t *)eax);
+        *out_eax = eax;
         *out_edx = *((uintptr_t *)eax);
         t5 = *((uintptr_t *)eax);
-        t6 = XI_CALL_AT(-16, (uintptr_t)((struct o_1003abb0_v147 *)t5)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((uintptr_t *)eax));
+        t6 = XI_CALL_AT(-16, (uintptr_t)((struct o_10039970_v15 *)t5)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
@@ -439,4 +439,4 @@ E_1003ac00:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TexMgr_UploadPump(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a10) TexMgr_UploadPump(((a0) == 0x1003abc2u ? 1u : (a0) == 0x1003abc6u ? 2u : (a0) == 0x1003abcfu ? 3u : (a0) == 0x1003abd5u ? 4u : (a0) == 0x1003abddu ? 5u : (a0) == 0x1003abf1u ? 6u : (a0) == 0x1003abf8u ? 7u : (a0) == 0x1003abfeu ? 8u : (a0) == 0x1003ac00u ? 9u : (a0) == 0x1003ac05u ? 10u : (a0) == 0x1003ac0cu ? 11u : (a0) == 0x1003ac13u ? 12u : (a0) == 0x1003ac1au ? 13u : (a0) == 0x1003ac1du ? 14u : (a0) == 0x1003ac23u ? 15u : (a0) == 0x1003ac2eu ? 16u : (a0) == 0x1003ac39u ? 17u : 0u), (struct o_1003abb0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_1003abb0_1 *)(uintptr_t)(a8), (struct o_n7784 **)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define TexMgr_UploadPump(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a10) TexMgr_UploadPump(((a0) == 0x1003abc2u ? 1u : (a0) == 0x1003abc6u ? 2u : (a0) == 0x1003abcfu ? 3u : (a0) == 0x1003abd5u ? 4u : (a0) == 0x1003abddu ? 5u : (a0) == 0x1003abf1u ? 6u : (a0) == 0x1003abf8u ? 7u : (a0) == 0x1003abfeu ? 8u : (a0) == 0x1003ac00u ? 9u : (a0) == 0x1003ac05u ? 10u : (a0) == 0x1003ac0cu ? 11u : (a0) == 0x1003ac13u ? 12u : (a0) == 0x1003ac1au ? 13u : (a0) == 0x1003ac1du ? 14u : (a0) == 0x1003ac23u ? 15u : (a0) == 0x1003ac2eu ? 16u : (a0) == 0x1003ac39u ? 17u : 0u), (struct o_1003abb0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_1003abb0_1 *)(uintptr_t)(a8), (struct o_n16401 **)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

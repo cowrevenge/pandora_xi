@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DXVec3Cross_102d310b.h"
 
-void D3DXVec3Cross(uintptr_t arg1, struct o_1001e7d0_1 *arg2, struct o_1001e7d0_1 *arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t D3DXVec3Cross(uintptr_t arg1, struct o_1001e6d0_1 *arg2, struct o_1001e6d0_1 *arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint32_t l_18;
     uint32_t l_14;
@@ -35,8 +35,8 @@ void D3DXVec3Cross(uintptr_t arg1, struct o_1001e7d0_1 *arg2, struct o_1001e7d0_
     *((uint32_t *)edi) = *(uint32_t *)&(*((float *)esi));
     esi = (uint32_t)esi + (in_df ? (-4) : 4u);
     edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-    return;
+    return arg1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXVec3Cross(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) D3DXVec3Cross((uintptr_t)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a8), (a9), (a10))
+#define D3DXVec3Cross(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)D3DXVec3Cross((uintptr_t)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a8), (a9), (a10)))

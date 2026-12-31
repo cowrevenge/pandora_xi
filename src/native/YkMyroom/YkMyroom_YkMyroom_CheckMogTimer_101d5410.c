@@ -201,7 +201,7 @@ L_101d5435: ;
     {
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0x52u));
         pnx_esp = pnx_sp0_src - 0x18u;
-        (system_message_decode_and_put(0u, 0x52u, in_df, ebp, ebx, edi, in_esi, edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        system_message_decode_and_put(0u, 0x52u, in_df, ebp, ebx, edi, in_esi, edi, in_esi, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     }
     XI_GLOBAL(uint8_t, 0x10482f18u) = (uint8_t)(0u);
 ;
@@ -281,7 +281,7 @@ L_101d54f7: ;
         edx = t45;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0x51u));
         pnx_esp = pnx_sp0_src - 0x10u;
-        (system_message_decode_and_put(0u, 0x51u, in_df, ebp, ebx, edi, in_esi, edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        system_message_decode_and_put(0u, 0x51u, in_df, ebp, ebx, edi, in_esi, edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     }
 L_101d5564: ;
     self->mog_stat = (uint32_t)(0u);

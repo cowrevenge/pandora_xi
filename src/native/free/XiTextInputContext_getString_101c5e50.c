@@ -32,7 +32,7 @@ unsigned af;
     {
         t1 = xi_ld32(self + (920)) + 1u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (XiTextInputManager_copyString(XI_CAST(unsigned char *, xi_ld32(self + (1696))), (uint32_t)(uintptr_t)(self + 0x12u), t1, edi, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (XiTextInputManager_copyString(XI_CAST(unsigned char *, xi_ld32(self + (1696))), (uint32_t)(uintptr_t)(self + 0x12u), t1, edi, 0u, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t2 = xi_ld32(self + (920)) + 1u;
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12u);
         eax = 0u;
@@ -47,7 +47,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t3 = ~ecx - 1u;
         *out_eax = eax;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1d5u);
-    t4 = (uint32_t)(uintptr_t)((FsTextInput_convertToString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662d40u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12u), t3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1d5u), t2, 0u, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t4 = (uint32_t)(uintptr_t)((FsTextInput_convertToString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662d40u))), t2, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12u), t3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1d5u), (pnx_sp0_src - 0x28u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t5 = (*out_edx);
         xi_st32(self + (924), (uint32_t)(t4));
         eax = t4;

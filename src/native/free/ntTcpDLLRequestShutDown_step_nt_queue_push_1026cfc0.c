@@ -9,9 +9,9 @@ void ntTcpDLLRequestShutDown_step_nt_queue_push(struct o_1026cfc0_0 *self, uintp
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_1026cd99_v3 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_101d6fe0_0 *)(uintptr_t)(xi_my + (-20)))
 #else
-    struct o_1026cd99_v3 l_14;
+    struct o_101d6fe0_0 l_14;
 #endif
     uintptr_t pnx_callee_af = 0u;
     uintptr_t pnx_callee_cf = 0u;
@@ -24,16 +24,16 @@ void ntTcpDLLRequestShutDown_step_nt_queue_push(struct o_1026cfc0_0 *self, uintp
     uintptr_t pnx_callee_sf = 0u;
     uintptr_t pnx_callee_zf = 0u;
     uint32_t r = 0u;
-    struct o_1026cd99_v3 *buf = &l_14;
+    struct o_101d6fe0_0 *buf = &l_14;
     l_14.f_0 = 0xCCCCCCCCu;
-    *(&l_14.f_4) = 0xCCCCCCCCu;
+    *((uint32_t *)&l_14.p_4) = 0xCCCCCCCCu;
     *((uint32_t *)&l_14.p_8) = 0xCCCCCCCCu;
     *((uint32_t *)&l_14.p_c) = 0xCCCCCCCCu;
-    r = (uint32_t)((uint32_t)((uint32_t)((uint32_t)((XI_AT(8) ntTcpClient_do_perror_fragment(((void *)(*out_ecx)), (uintptr_t)(&self->p_4034), (uintptr_t)buf, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), 0u))));
+    r = (uint32_t)((uint32_t)((uint32_t)((uint32_t)((XI_AT(-32) ntTcpClient_do_perror_fragment(((void *)(*out_ecx)), (uintptr_t)(&self->p_4034), (uintptr_t)buf, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), 0u))));
     if (((int32_t)r) >= 0)
     {
         *((uint32_t *)&l_14.p_8) = 5u;
-        ((XI_AT(-32) nt_queue_push(((void *)(*out_ecx)), (uintptr_t)(&self->p_2c), (struct o_1026d1d4_2 *)buf, 0u, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), pnx_callee_eax);
+        ((XI_AT(-32) nt_queue_push(((void *)(*out_ecx)), (uintptr_t)(&self->p_2c), (struct o_101d31e0_0 *)buf, 0u, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), pnx_callee_eax);
     }
     (perror_fragment(0u), 0u);
 }

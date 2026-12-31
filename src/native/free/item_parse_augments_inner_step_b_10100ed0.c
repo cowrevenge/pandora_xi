@@ -37,7 +37,7 @@ L_10100eee:;
             arg1->a_0[(int32_t)eax].f_0 = t1;
             t2 = ((struct o_10362afa *)&g_10362af8.a_0[0].p_2)->a_0[(int32_t)(((uint32_t *)edx)[-2])].f_0;
             arg1->a_8[(int32_t)eax].f_0 = t2;
-            t3 = (uint32_t)((int8_t)((struct o_n8607 *)&((struct o_10362afc *)&g_10362af8.a_0[0].p_4)->a_0[(int32_t)(((uint32_t *)edx)[-2])])->a_0[(int32_t)(((uint32_t *)edx)[-1])]);
+            t3 = (uint32_t)((int8_t)((struct o_n16842 *)&((struct o_10362afc *)&g_10362af8.a_0[0].p_4)->a_0[(int32_t)(((uint32_t *)edx)[-2])])->a_0[(int32_t)(((uint32_t *)edx)[-1])]);
             arg1->a_8[(int32_t)eax].f_4 = t3;
             eax = eax + 1u;
         }

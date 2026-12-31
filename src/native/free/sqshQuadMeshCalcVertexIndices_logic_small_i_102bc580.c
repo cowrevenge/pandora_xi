@@ -14,7 +14,7 @@ void sqshQuadMeshCalcVertexIndices_logic_small_i(uintptr_t param, struct x_StDan
 {
     *out_esi = param;
     (sqshQuadMeshCalcVertexIndices_logic_small_a((uintptr_t)in_esi), 0u);
-    (sqshQuadMeshCalcVertexIndices_logic_small_c((struct o_1005e2b0_0 *)in_esi), 0u);
+    (sqshQuadMeshCalcVertexIndices_logic_small_c((struct o_101e0580_0 *)in_esi), 0u);
     *out_esi = saved_esi;
 }
 

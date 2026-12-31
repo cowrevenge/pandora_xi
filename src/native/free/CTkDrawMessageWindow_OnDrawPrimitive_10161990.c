@@ -9,7 +9,7 @@
 #include "config_get_value_10193850.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void CTkDrawMessageWindow_OnDrawPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkDrawMessageWindow_OnDrawPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -48,7 +48,7 @@ double d14;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_edi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
-    t1 = (uint32_t)(uintptr_t)(CTkDrawMessageWindow_fn_10162510((struct CTkDrawMessageWindow *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, ebp, in_ebx, in_edi, in_edx, in_esi, 0u, (pnx_esp - 0x4u)));
+    t1 = (uint32_t)(uintptr_t)(CTkDrawMessageWindow_fn_10162510((struct CTkDrawMessageWindow *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, ebp, in_ebx, in_edi, in_edx, in_esi, 0u, (pnx_sp0_src - 0x18u)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((int8_t)xi_ld8(self + (49)) <= 0)
@@ -71,12 +71,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
         pnx_esp = pnx_sp0_src - 0x14u;
         t4 = (config_get_value(0xb4u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t5 = (*out_edx);
-        t6 = CTkSubWindow_GetChatMode(in_edi, edx, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t6 = CTkSubWindow_GetChatMode(in_edi, edx, in_esi, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
         *out_edx = (XI_GLOBAL(uint32_t, 0x10578474u));
         t7 = (XI_GLOBAL(uint32_t, 0x10578474u));
         t8 = xi_ld32(XI_PTR(unsigned char *, t6 * 4u + (t4 != 0u) * 0x24u + (XI_GLOBAL(uint32_t, 0x10578474u)) + 0x5cu));
-        t9 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), in_esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t9 = CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), in_esi, (pnx_sp0_src - 0x24u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t10 = (*out_edx);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
         t11 = (XI_GLOBAL(uint32_t, 0x106218b8u));
@@ -114,12 +114,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
             *out_eax = eax;
             *out_edx = (uint32_t)(int16_t)eax;
             pnx_esp = pnx_sp0_src - 0x1cu;
-            t22 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, ebp), (uint32_t)(int16_t)eax, t21, 0x80808080u, 0u, 0u, in_ebx, in_edi, edx, in_esi, in_fswx, ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x18u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+            t22 = YmMenuShape_Draw(0u, XI_CAST(unsigned char *, ebp), 0u, (uint32_t)(int16_t)eax, t21, 0x80808080u, 0u, in_ebx, in_edi, edx, in_esi, in_fswx, ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x2cu), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t23 = (*out_edx);
             eax = t22;
             edx = t23;
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

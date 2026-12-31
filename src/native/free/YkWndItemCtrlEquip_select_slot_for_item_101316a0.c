@@ -105,7 +105,7 @@ L_10131754: ;
     t5 = (ecx & 0xffff0000u) | xi_ld8(XI_PTR(unsigned char *, 0x1036f744u + edi));
     *out_edi = edi;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (CTkEquipBase_moveCursor((unsigned char *)(uintptr_t)(uintptr_t)(self), t5, 0u, 0u, cf, 0u, ebp, ebx, edi, edx, 0u, 0u, of, pf, sf, zf, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    CTkEquipBase_moveCursor((unsigned char *)(uintptr_t)(uintptr_t)(self), t5, 0u, 0u, cf, 0u, ebp, ebx, edi, edx, 0u, 0u, of, pf, sf, zf, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
 L_10131766: ;
     *out_edi = in_edi;
     return;

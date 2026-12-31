@@ -467,7 +467,7 @@ E_10086b48:
                             xi_st8(XI_PTR(unsigned char *, edi + (uint32_t)(pnx_sp0_src + (uint32_t)(-1652))), (uint8_t)(0xadu));
                             *out_edx = t44;
                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x6c8u);
-                            font_fontshp_shape_get(XI_CAST(unsigned char *, 0x104e1bf8u), 0xadu, ebx, esi, t44, t43, (pnx_esp - 0x18u));
+                            font_fontshp_shape_get(XI_CAST(unsigned char *, 0x104e1bf8u), t44, t43, 0xadu, ebx, esi, (pnx_esp - 0x18u));
                             t45 = (*out_ecx);
                             t46 = (*out_edx);
                             xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-1720), (uint32_t)((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (0))));
@@ -676,7 +676,7 @@ E_10086dfc:
                         xi_st32(pnx_sp0 + (-1740), (uint32_t)(5u));
                         *out_ebx = ebx;
                         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1396));
-                        KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1396)), 0x1cu, ebp, ebx, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+                        KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0x1cu, 5u, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1396)), ebp, ebx, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
                         t77 = (*out_edx);
                         xi_st32(pnx_sp0 + (-1728), (uint32_t)(0u));
                         xi_st32(pnx_sp0 + (-1732), (uint32_t)(0x18u));
@@ -731,7 +731,7 @@ E_10086bb9:
     xi_st32(pnx_sp0 + (-1756), (uint32_t)(0xadu));
     xi_st8(XI_PTR(unsigned char *, edi + (uint32_t)(pnx_sp0_src + (uint32_t)(-1652))), (uint8_t)(0xadu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x6c8u);
-    font_fontshp_shape_get(XI_CAST(unsigned char *, 0x104e1bf8u), 0xadu, ebx, esi, t40, t39, (pnx_esp - 0x18u));
+    font_fontshp_shape_get(XI_CAST(unsigned char *, 0x104e1bf8u), t40, t39, 0xadu, ebx, esi, (pnx_esp - 0x18u));
     t41 = (*out_ecx);
     t42 = ebp + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(pnx_sp0 + (-1704), (uint32_t)(t42));

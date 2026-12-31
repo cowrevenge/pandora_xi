@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmTask_fn_100748f0_100748f0.h"
 
-void YmTask_fn_100748f0(struct YmTask *self, uint32_t in_edx, uint32_t *out_edx)
+uint32_t YmTask_fn_100748f0(struct YmTask *self, uint32_t in_edx, uint32_t *out_edx)
 {
 uint32_t t1;
 
@@ -32,5 +32,5 @@ uint32_t t1;
     self->field_0x28 = (uint32_t)(0u);
 ;
     *out_edx = (in_edx & 0xffffff00u) | t1;
-    return;
+    return 0u;
 }

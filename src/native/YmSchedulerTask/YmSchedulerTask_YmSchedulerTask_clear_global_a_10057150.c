@@ -4,6 +4,6 @@
 
 void YmSchedulerTask_YmSchedulerTask_clear_global_a(void)
 {
-    ((struct o_1047bcbc *)&g_1047bc0c.a_b0[0])->a_0[0].f_0 = 0;
+    g_1047bcbc.a_0[0].f_0 = 0;
     return;
 }

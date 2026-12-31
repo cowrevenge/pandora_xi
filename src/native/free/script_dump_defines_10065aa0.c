@@ -8,7 +8,7 @@
 #include "script_define_list_pop_1006bb40.h"
 #include "script_dump_defines_reset_member_helper_1006bb10.h"
 
-void script_dump_defines(unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t script_dump_defines(unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -104,7 +104,7 @@ L_10065ad0: ;
     case 0x10065b97u: goto L_10065b97;
     default: XI_TRAP(0x10065adcu, "switch");
     }
-    return;
+    return 0;
 L_10065ae3: ;
     xi_st32(pnx_sp0 + (-540), (uint32_t)(0x10353becu));
     xi_st32(pnx_sp0 + (-544), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-520))));
@@ -164,7 +164,7 @@ L_10065b4e: ;
     t39 = fn_10313cef(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-520))), (uint32_t)(pnx_sp0_src + (uint32_t)(-520)), 0u, in_edi, t38, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t40 = (*out_edx);
     *out_edx = t40;
-    return;
+    return t39;
 L_10065af7: ;
     t25 = xi_ld32(XI_PTR(unsigned char *, eax) + (12));
     xi_st32(pnx_sp0 + (-540), (uint32_t)(t25));

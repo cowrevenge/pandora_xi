@@ -27,25 +27,25 @@ extern void setworkofs_7XiEventFiii_native(uint32_t, uintptr_t, uintptr_t, uintp
 extern uintptr_t getworkofs_7XiEventFii_native(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define getworkofs_7XiEventFii_native(sp, ...) (getworkofs_7XiEventFii_native)(__VA_ARGS__)
 #endif
-void XiEvent_CodeCompareClearBit(struct o_100afec0_0 *param_1, uintptr_t in_eax, uintptr_t in_esi, uintptr_t *out_edx)
+void XiEvent_CodeCompareClearBit(struct o_100b0250_0 *param_1, uintptr_t in_eax, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t iVar1;
     uintptr_t iVar2;
     uintptr_t uVar3;
     uintptr_t iVar4;
-    iVar1 = ((XI_AT(-8) XiEvent_getwork(3u, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+    iVar1 = ((XI_AT(-20) XiEvent_getwork(3u, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
     iVar4 = (uint32_t)iVar1 >> 5;
-    iVar2 = ((XI_AT(-8) XiEvent_getwork(5u, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+    iVar2 = ((XI_AT(-20) XiEvent_getwork(5u, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
     if ((uint32_t)iVar4 < (uint32_t)iVar2)
     {
-        uVar3 = getworkofs_7XiEventFii_native(-12, 0x0u, 0u, (uintptr_t)param_1, 1, iVar4, in_esi, 1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
-        (setworkofs_7XiEventFiii_native(-16, 0x0u, 0u, (uintptr_t)param_1, 1, (uint32_t)uVar3 & (~(1 << (((uint8_t)iVar1) & 0x1f))), iVar4, in_esi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        uVar3 = getworkofs_7XiEventFii_native(-24, 0x0u, (uintptr_t)param_1, iVar4, (*out_edx), in_esi, in_esi, 1, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+        (setworkofs_7XiEventFiii_native(-28, 0x0u, (uintptr_t)param_1, 1, 1, iVar4, (*out_edx), in_esi, in_esi, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     }
     param_1->f_256 = (uint16_t)(((int16_t)param_1->f_256) + 7);
     return;
@@ -55,4 +55,4 @@ void XiEvent_CodeCompareClearBit(struct o_100afec0_0 *param_1, uintptr_t in_eax,
 #undef getworkofs_7XiEventFii_native
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeCompareClearBit(a0, a1, a2, a3, a4) (XI_SP(a3) XiEvent_CodeCompareClearBit((struct o_100afec0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))
+#define XiEvent_CodeCompareClearBit(a0, a1, a2, a3, a4) (XI_SP(a3) XiEvent_CodeCompareClearBit((struct o_100b0250_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

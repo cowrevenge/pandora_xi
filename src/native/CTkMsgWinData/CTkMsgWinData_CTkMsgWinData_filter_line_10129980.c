@@ -27,7 +27,7 @@ uint32_t ecx;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4cu);
-    *out_eax = CTkMsgWinData_isTargetLog(XI_PTRP(unsigned char *, self), xi_ld32(pnx_sp0 + (-72)), arg16, in_df, (*out_eax), edi, (*out_edx), esi, (pnx_esp - 0x44u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = CTkMsgWinData_isTargetLog(XI_PTRP(unsigned char *, self), xi_ld32(pnx_sp0 + (-72)), arg16, in_df, (*out_eax), edi, (*out_edx), esi, (pnx_sp0_src - 0x4cu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t1 = (*out_edx);
     *out_edx = t1;
     return;

@@ -3,7 +3,7 @@
 #include "ZoneMapLoad_SweepSetupAndTest_inner_step_1016fa20.h"
 #include "ZoneMapLoad_SweepSetupAndTest_inner_step_inner_step_1016fb80.h"
 
-void ZoneMapLoad_SweepSetupAndTest_inner_step(struct o_1001e7d0_1 *arg4, struct x_YmKeyFrame *arg1, struct o_1000d950_0 *arg2, uintptr_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void ZoneMapLoad_SweepSetupAndTest_inner_step(struct o_1001e6d0_1 *arg4, struct x_YmKeyFrame *arg1, struct o_1000d950_0 *arg2, uintptr_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -13,7 +13,7 @@ void ZoneMapLoad_SweepSetupAndTest_inner_step(struct o_1001e7d0_1 *arg4, struct 
 #define l_54 (*(float *)(uintptr_t)(xi_my + (-84)))
 #define l_50 (*(float *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(float *)(uintptr_t)(xi_my + (-76)))
-#define l_40 (*(struct o_n8783 *)(uintptr_t)(xi_my + (-64)))
+#define l_40 (*(struct o_n16953 *)(uintptr_t)(xi_my + (-64)))
 #else
     uintptr_t l_60;
     uintptr_t l_5c;
@@ -21,7 +21,7 @@ void ZoneMapLoad_SweepSetupAndTest_inner_step(struct o_1001e7d0_1 *arg4, struct 
     float l_54;
     float l_50;
     float l_4c;
-    struct o_n8783 l_40;
+    struct o_n16953 l_40;
 #endif
     double d1;
     double d10;
@@ -43,18 +43,18 @@ void ZoneMapLoad_SweepSetupAndTest_inner_step(struct o_1001e7d0_1 *arg4, struct 
     double d9;
     uint32_t t18;
     uint32_t t19;
-    struct o_1001e7d0_1 *t4;
+    struct o_1001e6d0_1 *t4;
     *((uint32_t *)&l_40.p_2c) = 0u;
     *((uint32_t *)&l_40.p_1c) = 0u;
     *((uint32_t *)&l_40.p_c) = 0u;
     *((uint32_t *)&l_40.p_3c) = 0x3f800000u;
-    d1 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_1001e7d0_1 *)arg_0xc)->f_4) * ((double)arg4->f_0)) - xi_fr(pnx_fcw, ((double)((struct o_1001e7d0_1 *)arg_0xc)->f_0) * ((double)arg4->f_4))));
+    d1 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_4) * ((double)arg4->f_0)) - xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_0) * ((double)arg4->f_4))));
     l_50 = (float)((float)d1);
-    d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_1001e7d0_1 *)arg_0xc)->f_0) * ((double)arg4->f_8)) - xi_fr(pnx_fcw, ((double)arg4->f_0) * ((double)((struct o_1001e7d0_1 *)arg_0xc)->f_8)));
-    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg4->f_4) * ((double)((struct o_1001e7d0_1 *)arg_0xc)->f_8)) - xi_fr(pnx_fcw, ((double)((struct o_1001e7d0_1 *)arg_0xc)->f_4) * ((double)arg4->f_8)));
-    t4 = ((struct o_1001e7d0_1 *)arg_0xc);
-    d5 = xi_fr(pnx_fcw, ((double)g_1032961c) / xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_1001e7d0_1 *)arg_0xc)->f_4) * ((double)arg4->f_0)) - xi_fr(pnx_fcw, ((double)((struct o_1001e7d0_1 *)arg_0xc)->f_0) * ((double)arg4->f_4))) * d1) + xi_fr(pnx_fcw, d2 * d2)) + xi_fr(pnx_fcw, d3 * d3)))));
-    d6 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_1001e7d0_1 *)arg_0xc)->f_4) * ((double)arg4->f_0)) - xi_fr(pnx_fcw, ((double)((struct o_1001e7d0_1 *)arg_0xc)->f_0) * ((double)arg4->f_4))) * d1) + xi_fr(pnx_fcw, d2 * d2)) + xi_fr(pnx_fcw, d3 * d3))));
+    d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_0) * ((double)arg4->f_8)) - xi_fr(pnx_fcw, ((double)arg4->f_0) * ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_8)));
+    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg4->f_4) * ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_8)) - xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_4) * ((double)arg4->f_8)));
+    t4 = ((struct o_1001e6d0_1 *)arg_0xc);
+    d5 = xi_fr(pnx_fcw, ((double)g_1032961c) / xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_4) * ((double)arg4->f_0)) - xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_0) * ((double)arg4->f_4))) * d1) + xi_fr(pnx_fcw, d2 * d2)) + xi_fr(pnx_fcw, d3 * d3)))));
+    d6 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_4) * ((double)arg4->f_0)) - xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_0) * ((double)arg4->f_4))) * d1) + xi_fr(pnx_fcw, d2 * d2)) + xi_fr(pnx_fcw, d3 * d3))));
     arg_0xc = (float)((float)d5);
     d7 = (double)((float)xi_fr(pnx_fcw, ((double)((uint32_t)arg_0xc)) * d3));
     l_4c = (float)((float)d7);
@@ -101,4 +101,4 @@ void ZoneMapLoad_SweepSetupAndTest_inner_step(struct o_1001e7d0_1 *arg4, struct 
 #undef l_60
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ZoneMapLoad_SweepSetupAndTest_inner_step(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) ZoneMapLoad_SweepSetupAndTest_inner_step((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct x_YmKeyFrame *)(uintptr_t)(a1), (struct o_1000d950_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7)))
+#define ZoneMapLoad_SweepSetupAndTest_inner_step(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) ZoneMapLoad_SweepSetupAndTest_inner_step((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct x_YmKeyFrame *)(uintptr_t)(a1), (struct o_1000d950_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7)))

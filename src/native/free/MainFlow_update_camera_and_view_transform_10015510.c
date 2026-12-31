@@ -15,7 +15,7 @@ void MainFlow_update_camera_and_view_transform(uint32_t pnx_entry, unsigned char
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -120,7 +120,7 @@ E_1001551b:
 E_10015520:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t6 = Camera_UpdateController(0u, XI_CAST(unsigned char *, eax), eax, in_ebx, (*out_edx), esi, in_fswx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t6 = Camera_UpdateController(0u, XI_CAST(unsigned char *, eax), eax, in_ebx, (*out_edx), esi, in_fswx, esi, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t7 = (*out_ecx);
         t8 = (*out_edx);
         eax = t6;
@@ -137,7 +137,7 @@ E_10015527:
 E_1001552c:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t11 = Camera_DiffersFromSaved(XI_CAST(unsigned char *, eax), eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+        t11 = Camera_DiffersFromSaved(XI_CAST(unsigned char *, eax), eax, 0u, pnx_callee_st, &pnx_callee_top, 0u);
         t12 = (*out_ecx);
         t13 = (*out_edx);
         eax = t11;

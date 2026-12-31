@@ -1,8 +1,14 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102597e0 */
 #define XI_TYPED
 #include "DmsgText_AppendString_wrapper_a_102597e0.h"
-#include "DmsgText_AppendString_wrapper_a_inner_step_10258fc0.h"
 
+/* not converted yet: DmsgText_AppendString_wrapper_a_inner_step */
+#ifdef XI_JUDGE32
+#include "DmsgText_AppendString_wrapper_a_inner_step_10258fc0.h"
+#define DmsgText_AppendString_wrapper_a_inner_step(a0, a1, a2, a3) (DmsgText_AppendString_wrapper_a_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void DmsgText_AppendString_wrapper_a_inner_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
 /* not converted yet: DmsgText_AppendString */
 #ifdef XI_JUDGE32
 #include "DmsgText_AppendString_10259410.h"
@@ -26,11 +32,12 @@ uintptr_t DmsgText_AppendString_wrapper_a(struct o_10259340_1 *self, uint32_t ar
         return 0u;
     }
     uintptr_t r = (DmsgText_AppendString_wrapper_a_inner_step(arg0, arg1, arg2, &pnx_callee_eax), pnx_callee_eax);
-    r = DmsgText_AppendString(-8, (uintptr_t)self, r, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    r = DmsgText_AppendString(-12, (uintptr_t)self, r, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
     return r;
     return 0u;
 }
 
+#undef DmsgText_AppendString_wrapper_a_inner_step
 #undef DmsgText_AppendString
 
 /* the judge's shim includes this file and calls it with 32-bit words */

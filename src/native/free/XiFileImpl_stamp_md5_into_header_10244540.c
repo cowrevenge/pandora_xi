@@ -43,7 +43,7 @@ void XiFileImpl_stamp_md5_into_header(struct o_10244540_0 *arg1, uint32_t arg2, 
 #define l_74 (*(uint32_t *)(uintptr_t)(xi_my + (-116)))
 #define l_70 (*(uintptr_t *)(uintptr_t)(xi_my + (-112)))
 #define l_6c (*(uint32_t *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct o_n7309 *)(uintptr_t)(xi_my + (-104)))
+#define l_68 (*(struct o_101513d0_v272 *)(uintptr_t)(xi_my + (-104)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
@@ -55,7 +55,7 @@ void XiFileImpl_stamp_md5_into_header(struct o_10244540_0 *arg1, uint32_t arg2, 
     uint32_t l_74;
     uintptr_t l_70;
     uint32_t l_6c;
-    struct o_n7309 l_68;
+    struct o_101513d0_v272 l_68;
     uint32_t l_10;
     uint32_t l_c;
     uint32_t l_8;
@@ -77,10 +77,10 @@ void XiFileImpl_stamp_md5_into_header(struct o_10244540_0 *arg1, uint32_t arg2, 
     l_7c = (uintptr_t)(&l_68);
     *out_eax = (uintptr_t)(&l_68);
     *out_edx = (uintptr_t)(&arg1->p_18);
-    t1 = ((uint32_t)MD5Update(-124, (uintptr_t)(&l_68), (uintptr_t)(&arg1->p_18), arg2 - 0x18u, 0u, 0u, 0u, in_esi, out_edx));
+    t1 = ((uint32_t)MD5Update(-128, (uintptr_t)(&l_68), (uintptr_t)(&arg1->p_18), arg2 - 0x18u, 0u, 0u, 0u, in_esi, out_edx));
     t2 = (uint32_t)(*out_edx);
     l_80 = (uintptr_t)(&l_68);
-    (((uint32_t)MD5Final(-120, (uintptr_t)(&l_68), 0u, in_esi, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+    (((uint32_t)MD5Final(-132, (uintptr_t)(&l_68), 0u, in_esi, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     t3 = l_10;
     t4 = l_c;
     t5 = l_8;

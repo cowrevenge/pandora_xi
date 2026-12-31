@@ -13,7 +13,7 @@ uint32_t sqshPointsNew(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uin
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
@@ -152,7 +152,7 @@ E_10299ed7:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t12));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(esi + 0x14u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    (SqBounds_ComputeBounds(esi + 0x14u, t12, t11, ebx, edi, esi, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (SqBounds_ComputeBounds(esi + 0x14u, t12, t11, ebx, edi, esi, 0u, (pnx_esp - 0x10u), pnx_callee_st, &pnx_callee_top, 0u), 0u);
 E_10299eeb:
     *out_ebx = xi_ld32(pnx_sp0 + (-4));
     *out_esi = xi_ld32(pnx_sp0 + (-8));

@@ -20,7 +20,7 @@ void StAvatar_ResolveItemsAndStart(uint32_t pnx_entry, unsigned char *self, uint
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -154,7 +154,7 @@ E_1024d886:
 E_1024d88b:
             *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-            t1 = StChannelItemResolve(0u, XI_CAST(unsigned char *, ecx), edi, in_edi, in_esi, ebx, edi, edx, in_esi, edi, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t1 = StChannelItemResolve(0u, XI_CAST(unsigned char *, ecx), edi, in_edi, in_esi, ebx, edi, edx, in_esi, edi, (pnx_esp - 0x10u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t2 = (*out_ecx);
             t3 = (*out_edx);
             eax = t1;
@@ -183,7 +183,7 @@ E_1024d8a9:
 E_1024d8ae:
             *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-            t4 = StChannelItemResolve(0u, XI_CAST(unsigned char *, ecx), edi, in_edi, in_esi, ebx, edi, edx, in_esi, edi, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t4 = StChannelItemResolve(0u, XI_CAST(unsigned char *, ecx), edi, in_edi, in_esi, ebx, edi, edx, in_esi, edi, (pnx_esp - 0x10u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t5 = (*out_ecx);
             t6 = (*out_edx);
             eax = t4;
@@ -258,7 +258,7 @@ E_1024d8ef:
 E_1024d8f4:
             *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-            t16 = StChannelItemResolve(0u, XI_CAST(unsigned char *, ecx), edi, in_edi, in_esi, ebx, edi, edx, in_esi, edi, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t16 = StChannelItemResolve(0u, XI_CAST(unsigned char *, ecx), edi, in_edi, in_esi, ebx, edi, edx, in_esi, edi, (pnx_esp - 0x10u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t17 = (*out_ecx);
             t18 = (*out_edx);
             eax = t16;
@@ -363,7 +363,7 @@ E_1024d985:
             *out_eax = eax;
             *out_edx = t35;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t36 = StAvatar_Start(0u, XI_CAST(unsigned char *, ecx), arg1, t35, arg1, loc_10, in_edi, in_fswx, edi, (pnx_esp - 0x18u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t36 = StAvatar_Start(0u, XI_CAST(unsigned char *, ecx), arg1, t35, arg1, loc_10, in_edi, in_fswx, edi, (pnx_esp - 0x18u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t37 = (*out_ecx);
             t38 = (*out_edx);
             eax = t36;
@@ -385,7 +385,7 @@ E_1024d995:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x1cu;
-            t42 = StAvatar_ResetChannels((*out_ecx), XI_CAST(unsigned char *, arg1), 1u, arg1, 0u, ebx, edi, (*out_edx), 0u, eax, 0u, ebx, 0u, (pnx_esp - 0x10u), 1u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t42 = StAvatar_ResetChannels(0u, (*out_ecx), arg1, eax, 0u, ebx, edi, (*out_edx), 0u, eax, 0u, ebx, 0u, (pnx_esp - 0x10u), 1u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t43 = (*out_ecx);
             t44 = (*out_edx);
             eax = t42;
@@ -412,7 +412,7 @@ E_1024d9ae:
                 *out_eax = eax;
                 *out_ecx = ecx;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                t48 = (YmMusicServer_PlayNow(0xa9u, edx, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+                t48 = (YmMusicServer_PlayNow(0xa9u, edx, (pnx_esp - 0x8u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t49 = (*out_ecx);
                 t50 = (*out_edx);
                 eax = t48;
@@ -425,7 +425,7 @@ E_1024d9bb:
             {
 E_1024d9c0:
                 pnx_esp = pnx_sp0_src - 0xcu;
-                *out_eax = StAvatar_SetTransition(arg1, 0x3f800000u, 0x14u, (pnx_esp - 0x10u), 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u);
+                *out_eax = StAvatar_SetTransition(arg1, 0x3f800000u, 0x14u, (pnx_esp - 0x10u), 0x3f800000u, pnx_callee_st, &pnx_callee_top, 0u);
 E_1024d9cd:
                 t51 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
                 xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(0x411au));

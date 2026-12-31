@@ -35,7 +35,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-316), (uint32_t)(arg1));
     *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x140u);
-    t1 = fn_101c3e40(0u, arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(-284)), arg6, in_ebp, in_edx, in_esi, (pnx_esp - 0x14u), &pnx_callee_ecx);
+    t1 = fn_101c3e40(0u, arg6, arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(-284)), in_ebp, in_edx, in_esi, (pnx_sp0_src - 0x140u), &pnx_callee_ecx);
     if ((int32_t)t1 >= 0) goto L_101bf79c;
     eax = t1;
     return 0xffffffffu;

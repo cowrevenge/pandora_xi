@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step_102308e0.h"
 
-uint32_t MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ecx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_eax)
+uintptr_t MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ecx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_eax)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -102,8 +102,8 @@ E_102308f9:;
     }
 E_10230912:;
     return (((uint32_t)eax >> 3u) & 0xffffff00u) | ((g_104805e0[(int32_t)((uint32_t)eax >> 3u)] & ((uint8_t)((((uint32_t)ecx & 0x1fu) != 0u) ? ((uint8_t)(1u << ((uint32_t)ecx & 0x1fu))) : 1u))) != 0u);
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8) MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step(((a0) == 0x102308e9u ? 1u : (a0) == 0x102308ecu ? 2u : (a0) == 0x102308f6u ? 3u : (a0) == 0x102308f9u ? 4u : (a0) == 0x1023090du ? 5u : (a0) == 0x10230912u ? 6u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8))
+#define MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step(((a0) == 0x102308e9u ? 1u : (a0) == 0x102308ecu ? 2u : (a0) == 0x102308f6u ? 3u : (a0) == 0x102308f9u ? 4u : (a0) == 0x1023090du ? 5u : (a0) == 0x10230912u ? 6u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8)))

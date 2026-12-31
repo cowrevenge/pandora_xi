@@ -23,7 +23,7 @@ void game_in_file_sqStructArray_b(struct o_102b3ba0_0 *param_1, uintptr_t in_eax
     param_1->f_14 = 0;
     if (param_1->f_24 != 0)
     {
-        ((uint32_t)sqMemFree(-16, in_eax, (uintptr_t)(&g_103bfe40), 266u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+        ((uint32_t)sqMemFree(-20, in_eax, (uintptr_t)(&g_103bfe40), 266u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
         param_1->f_24 = 0;
     }
     return;

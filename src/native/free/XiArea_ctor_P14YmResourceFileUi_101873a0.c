@@ -15,7 +15,7 @@ uint32_t XiArea_ctor_P14YmResourceFileUi(unsigned char *self, uint32_t arg1, uin
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
@@ -117,7 +117,7 @@ L_10187427: ;
         eax = xi_ld32(self + (24));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(0x1065ca58u));
         pnx_esp = pnx_sp0_src - 0xcu;
-        (ZoneMap_SetRecord((unsigned char *)(uintptr_t)(uintptr_t)(self), 0x1065ca58u, 0x1065ca58u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        ZoneMap_SetRecord((unsigned char *)(uintptr_t)(uintptr_t)(self), 0x1065ca58u, 0x1065ca58u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     }
     if (arg2 == 0x6c627573u)
     {
@@ -159,7 +159,7 @@ L_101873fc: ;
         *out_esi = esi;
         *out_edx = t16;
         pnx_esp = pnx_sp0_src - 0x14u;
-        XiArea_SetWeather(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t15, xi_ld32(pnx_sp0 + (-20)), xi_ld32(pnx_sp0 + (-16)), in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x10u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        XiArea_SetWeather(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t15, xi_ld32(pnx_sp0 + (-20)), xi_ld32(pnx_sp0 + (-16)), in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_ebx, in_edi, esi, (pnx_sp0_src - 0x1cu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t17 = (*out_edx);
         edx = t17;
     }

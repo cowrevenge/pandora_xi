@@ -4,7 +4,7 @@
 #include "KzFQuat_fn_10032a70_10032a70.h"
 #include "Quat_SetIdentityChained_10032a40.h"
 
-void Skel_LoadBindPoseToScratch(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Skel_LoadBindPoseToScratch(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
@@ -75,5 +75,5 @@ L_1003478d: ;
     t8 = (KzFQuat_fn_10032a70(), 0u);
     t9 = (*out_edx);
     *out_edx = t9;
-    return;
+    return t8;
 }

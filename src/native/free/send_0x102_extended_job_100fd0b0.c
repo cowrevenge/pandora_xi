@@ -10,7 +10,7 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t send_0x102_extended_job(void *self, uint32_t arg1, struct o_10003710_v53 *arg2, uint32_t in_df, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t send_0x102_extended_job(void *self, uintptr_t arg1, uintptr_t *arg2, uint32_t in_df, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -20,10 +20,10 @@ uint32_t send_0x102_extended_job(void *self, uint32_t arg1, struct o_10003710_v5
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x102u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), edi, edx, edx, 0x102u, out_eax, out_ecx, out_edx, 0x102u, 0x102u, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), edi, edx, edx, 0x102u, out_eax, out_ecx, out_edx, 0x102u, 0u, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
@@ -41,14 +41,14 @@ uint32_t send_0x102_extended_job(void *self, uint32_t arg1, struct o_10003710_v5
     ecx = 0x27u;
     while ((uint32_t)ecx)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
+        *((uint32_t *)edi) = (uint32_t)(*((uintptr_t *)esi));
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
     *out_eax = eax;
-    t4 = (enQueSet((struct o_100ddd20_0 *)eax, 0xa4u, 0u, out_edx), 0u);
-    return (t4 & 0xffffff00u) | 1u;
+    t4 = enQueSet((struct o_100ddd20_0 *)eax, 0xa4u, 0u, out_edx);
+    return ((uint32_t)t4 & 0xffffff00u) | 1u;
 L_100fd0f5:;
     return (uint32_t)eax & 0xffffff00u;
     return (uint32_t)eax;
@@ -57,4 +57,4 @@ L_100fd0f5:;
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_0x102_extended_job(a0, a1, a2, a3, a4, a5, a6, a7, a8) send_0x102_extended_job((void *)(uintptr_t)(a0), (a1), (struct o_10003710_v53 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define send_0x102_extended_job(a0, a1, a2, a3, a4, a5, a6, a7, a8) send_0x102_extended_job((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

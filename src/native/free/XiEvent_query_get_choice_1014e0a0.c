@@ -18,7 +18,7 @@ void XiEvent_query_get_choice(uint32_t param_1, uint32_t in_edi, uint32_t pnx_sp
     short sVar1;
     uint32_t uVar2;
     int iVar3;
-    uVar2 = menu_choice_list_get_entry(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x14)), (*out_eax), in_edi, 0u, (pnx_esp - 0x8u), (*out_eax), &pnx_callee_ecx, &pnx_callee_edi);
+    uVar2 = menu_choice_list_get_entry(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x14)), (*out_eax), in_edi, 0u, (pnx_sp0_src - 0x10u), (*out_eax), &pnx_callee_ecx, &pnx_callee_edi);
       iVar3 = (CTkObList_GetAt(uVar2, out_eax), (*out_eax));
       if ((iVar3 == 0) || (sVar1 = (int16_t)xi_ld16(XI_PTR(unsigned char *, iVar3) + (260)) + -1, 0x1f < sVar1)) {
         *out_eax = (uint32_t)(0); return;

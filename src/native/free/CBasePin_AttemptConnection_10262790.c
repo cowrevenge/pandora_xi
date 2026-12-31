@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "CBasePin_AttemptConnection_10262790.h"
 
-uintptr_t CBasePin_AttemptConnection(struct o_10262790_0 *self, struct o_10055240_0 **arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CBasePin_AttemptConnection(struct o_10262790_0 *self, struct o_10055240_0 **arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
     uint32_t sf;
@@ -16,7 +16,7 @@ uintptr_t CBasePin_AttemptConnection(struct o_10262790_0 *self, struct o_1005524
     uintptr_t t12;
     struct o_10262790_v1 *t13;
     uintptr_t t14;
-    uint32_t t15;
+    uintptr_t t15;
     uintptr_t t16;
     struct o_10055240_0 *t17;
     uintptr_t t18;
@@ -75,7 +75,7 @@ L_102627b6:;
     edx = t10;
     *out_eax = (uintptr_t)(*arg1);
     t11 = *arg1;
-    t12 = XI_CALL_AT(-16, (uintptr_t)t11->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(&self->p_c), (uintptr_t)arg1, (uintptr_t)(&self->p_c), (uintptr_t)arg2);
+    t12 = XI_CALL_AT(-16, (uintptr_t)t11->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(&self->f_c), (uintptr_t)arg1, (uintptr_t)(&self->f_c), (uintptr_t)arg2);
     if (((int32_t)t12) < 0)
     {
         eax = t12;
@@ -87,7 +87,7 @@ L_102627b6:;
     *out_edx = (uintptr_t)self->f_0;
     t13 = self->f_0;
     t14 = XI_CALL_AT(-16, (uintptr_t)t13->f_30, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1);
-    t15 = (uint32_t)(*out_ecx);
+    t15 = (*out_ecx);
     t16 = (*out_edx);
     if (((int32_t)t14) >= 0)
     {
@@ -135,4 +135,4 @@ L_10262816:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBasePin_AttemptConnection(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) CBasePin_AttemptConnection((struct o_10262790_0 *)(uintptr_t)(a0), (struct o_10055240_0 **)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))
+#define CBasePin_AttemptConnection(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) CBasePin_AttemptConnection((struct o_10262790_0 *)(uintptr_t)(a0), (struct o_10055240_0 **)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

@@ -18,7 +18,7 @@ uint32_t YkWndPartySolo1_fn_10205ba0(struct o_10205ba0_0 *self, uint32_t arg1, u
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uint32_t cf;
     uint32_t eax = 0u;
@@ -31,16 +31,16 @@ uint32_t YkWndPartySolo1_fn_10205ba0(struct o_10205ba0_0 *self, uint32_t arg1, u
     uint32_t t2;
     uint32_t t3;
     uint32_t zf;
-    if (((1u << (((struct o_n8991 *)&g_10385387.a_0[(int32_t)((uint32_t)((struct o_1022dad0_v1 *)g_10456a28)->f_8)])->a_0[(int32_t)((uint32_t)((int16_t)arg1))] & 0x1fu)) & self->f_2c) == 0u)
+    if (((1u << (((struct o_10004dd0_buf *)&g_10385387.a_0[(int32_t)((uint32_t)((struct o_10001240_v326 *)g_10456a28)->f_8)])->a_0[(int32_t)((uint32_t)((int16_t)arg1))] & 0x1fu)) & self->f_2c) == 0u)
     {
-        eax = 1u << (((struct o_n8991 *)&g_10385387.a_0[(int32_t)((uint32_t)((struct o_1022dad0_v1 *)g_10456a28)->f_8)])->a_0[(int32_t)((uint32_t)((int16_t)arg1))] & 0x1fu);
+        eax = 1u << (((struct o_10004dd0_buf *)&g_10385387.a_0[(int32_t)((uint32_t)((struct o_10001240_v326 *)g_10456a28)->f_8)])->a_0[(int32_t)((uint32_t)((int16_t)arg1))] & 0x1fu);
         ecx = self->f_2c;
         self->f_2c = (uint32_t)(((uint32_t)ecx) | eax);
         ecx = ((uint32_t)ecx) | eax;
     }
     else
     {
-        eax = 1u << (((struct o_n8991 *)&g_10385387.a_0[(int32_t)((uint32_t)((struct o_1022dad0_v1 *)g_10456a28)->f_8)])->a_0[(int32_t)((uint32_t)((int16_t)arg1))] & 0x1fu);
+        eax = 1u << (((struct o_10004dd0_buf *)&g_10385387.a_0[(int32_t)((uint32_t)((struct o_10001240_v326 *)g_10456a28)->f_8)])->a_0[(int32_t)((uint32_t)((int16_t)arg1))] & 0x1fu);
         ecx = self->f_2c;
         t1 = (~eax) & (uint32_t)ecx;
         self->f_2c = t1;
@@ -63,15 +63,15 @@ uint32_t YkWndPartySolo1_fn_10205ba0(struct o_10205ba0_0 *self, uint32_t arg1, u
         }
         else
         {
-            (YmSePlayBeep(-4, ecx, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u);
+            (YmSePlayBeep(-12, ecx, edx, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u);
             cf = in_cf;
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
             of = in_of;
         }
-        t2 = self->f_2c | (1u << (((struct o_10385388 *)&g_10385387.a_0[0].a_0[1])->a_0[(int32_t)((uint32_t)((struct o_1022dad0_v1 *)g_10456a28)->f_8)].a_0[0] & 0x1fu));
-        t3 = ((struct o_10385388 *)&g_10385387.a_0[0].a_0[1])->a_0[(int32_t)((uint32_t)((struct o_1022dad0_v1 *)g_10456a28)->f_8)].a_0[0];
+        t2 = self->f_2c | (1u << (((struct o_10385388 *)&g_10385387.a_0[0].a_0[1])->a_0[(int32_t)((uint32_t)((struct o_10001240_v326 *)g_10456a28)->f_8)].a_0[0] & 0x1fu));
+        t3 = ((struct o_10385388 *)&g_10385387.a_0[0].a_0[1])->a_0[(int32_t)((uint32_t)((struct o_10001240_v326 *)g_10456a28)->f_8)].a_0[0];
         self->f_2c = t2;
         eax = t2;
         edx = 1u << (t3 & 0x1fu);

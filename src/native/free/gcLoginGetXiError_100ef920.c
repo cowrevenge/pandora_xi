@@ -15,7 +15,7 @@ void gcLoginGetXiError(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ec
         iVar1 = 0x65;
       }
       else {
-        iVar1 = gcLoginGetError(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (pnx_esp - 0x4u), &pnx_callee_ecx);
+        iVar1 = gcLoginGetError(0u, (*out_ecx), (*out_ecx), (pnx_esp - 0x4u), &pnx_callee_ecx);
         if ((iVar1 == 0) && (iVar1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79532)), iVar1 == 0)) {
           *out_eax = (uint32_t)(0x71); return;
         }

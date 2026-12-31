@@ -4,7 +4,7 @@
 #include "pnx_simd.h"
 #include "sse2_SinCos4_10309cd0.h"
 
-void sse2_D3DXQuaternionRotationYawPitchRoll(uint32_t arg1, uint32_t eax, uint32_t ebx, uint32_t in_ebx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t sse2_D3DXQuaternionRotationYawPitchRoll(uint32_t arg1, uint32_t eax, uint32_t ebx, uint32_t in_ebx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -59,5 +59,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x70u);
     { /* movups xmmword ptr [eax], xmm1 */ uint32_t A = arg1; pnx_st128(A, pnx_xmm[1]); }
     *out_esi = t2;
     *out_edx = t1;
-    return;
+    return arg1;
 }

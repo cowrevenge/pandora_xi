@@ -4,12 +4,12 @@
 #include "CTkObject_dtor_10126330.h"
 #include "diary_index_filename_101ccb40.h"
 
-void menu_album_fn_101eac00(struct o_101eac00_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void menu_album_fn_101eac00(struct o_10146b40_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax = in_eax;
     uint32_t edx;
-    struct o_101eab70_v9 *esi;
+    struct x_YkDiary *esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -26,7 +26,7 @@ void menu_album_fn_101eac00(struct o_101eac00_0 *self, uint32_t in_eax, uint32_t
         esi = g_10662f68;
         *out_eax = in_eax;
         *out_edx = in_edx;
-        t1 = (XI_AT(-4) diary_index_filename((uintptr_t *)esi, (uint32_t)eax, 0u, (uintptr_t)esi, out_edx));
+        t1 = (XI_AT(-12) diary_index_filename((struct o_101ccb40_0 *)esi, (uint32_t)eax, 0u, (uintptr_t)esi, out_edx));
         t2 = (uint32_t)(*out_ecx);
         t3 = (uint32_t)(*out_edx);
         *out_edx = t3;
@@ -44,4 +44,4 @@ void menu_album_fn_101eac00(struct o_101eac00_0 *self, uint32_t in_eax, uint32_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_album_fn_101eac00(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) menu_album_fn_101eac00((struct o_101eac00_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define menu_album_fn_101eac00(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) menu_album_fn_101eac00((struct o_10146b40_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -11,11 +11,13 @@
 
 void StAvatar_UpdateModels(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x28u;
@@ -86,7 +88,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t4 = (SqMatrixConnect_Advance((*out_ecx), XI_CAST(unsigned char *, 0x1099aee0u), arg1, in_edi, edi, edx, esi, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t4 = (SqMatrixConnect_Advance(0u, XI_CAST(unsigned char *, 0x1099aee0u), 0x1099aee0u, arg1, edi, edx, esi, 0u, (pnx_sp0_src - 0x20u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1099af00u));
@@ -227,7 +229,7 @@ L_1026e6dc: ;
                 *out_ecx = t22;
                 *out_edx = t23;
                 pnx_esp = pnx_sp0_src - 0x14u;
-                *out_eax = (sqmdModelLookAt(0u, XI_CAST(unsigned char *, (*out_ecx)), t23, 0u, t22, esi, t21, eax, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x18u), t21, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+                *out_eax = (sqmdModelLookAt(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, t21, t23, 0u, t22, eax, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x18u), t21, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                 t24 = (*out_ecx);
                 t25 = (*out_edx);
                 ecx = t24;
@@ -239,7 +241,7 @@ L_1026e6dc: ;
             t26 = xi_ld32(XI_PTR(unsigned char *, esi) + (16));
             xi_st32(pnx_sp0 + (-24), (uint32_t)(t26));
             pnx_esp = pnx_sp0_src - 0x14u;
-            *out_eax = (sqmdModelUpdate(0u, XI_CAST(unsigned char *, (*out_ecx)), t26, in_ebx, edi, edx, esi, in_zf, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x10u), t26, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+            *out_eax = (sqmdModelUpdate(0u, XI_CAST(unsigned char *, (*out_ecx)), t26, in_ebx, edi, edx, esi, in_zf, in_ebp, in_ebx, edi, esi, (pnx_sp0_src - 0x1cu), t26, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             eax = 0u;
 L_1026e709: ;
             t27 = xi_ld32(XI_PTR(unsigned char *, 0x1099af48u + eax)) + xi_ld32(XI_PTR(unsigned char *, 0x109f8270u + eax));
@@ -275,7 +277,7 @@ L_1026e65a: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0xffffffffu));
     pnx_esp = pnx_sp0_src - 0xcu;
-    *out_eax = (scnCameraGetInfo(0xffffffffu, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), 0u);
+    *out_eax = (scnCameraGetInfo(0xffffffffu, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), &pnx_callee_eax), 0u);
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (32)) == xi_ld32(pnx_sp0 + (-8)))
     {
         eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));

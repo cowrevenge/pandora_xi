@@ -24,31 +24,31 @@ extern void XiString_get_length(uintptr_t, uintptr_t *);
 extern uintptr_t DmsgText_do_ConvertCharByLanguage(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define DmsgText_do_ConvertCharByLanguage(sp, ...) (DmsgText_do_ConvertCharByLanguage)(__VA_ARGS__)
 #endif
-void DmsgText_do_char_is_double_byte_lead(struct o_1018d410_1 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void DmsgText_do_char_is_double_byte_lead(struct o_100964a0_v10 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
     uintptr_t t7;
     uint32_t t8;
     *out_edx = in_edx;
     t1 = (char_is_double_byte_lead(arg2, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     *out_edx = t2;
     XiString_XiString_clear((struct o_1018d3d0_0 *)arg1, 0u, (*out_edx), out_ecx, out_edx);
     t3 = (*out_ecx);
-    t4 = (uint32_t)(*out_edx);
+    t4 = (*out_edx);
     *out_edx = t4;
-    t5 = ((uint32_t)DmsgText_do_ConvertCharByLanguage(-12, (uintptr_t)arg1, arg2, (uint32_t)(*out_edx), 0u, &pnx_callee_eax, out_ecx, &pnx_callee_esi, (uintptr_t)arg1, arg2));
-    t6 = (uint32_t)(*out_edx);
+    t5 = DmsgText_do_ConvertCharByLanguage(-24, (uintptr_t)arg1, arg2, (*out_edx), 0u, &pnx_callee_eax, out_ecx, &pnx_callee_esi, (uintptr_t)arg1, arg2);
+    t6 = (*out_edx);
     *out_edx = t6;
-    t7 = ((XI_AT(-8) TextInputFiles_Append((uintptr_t)arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    t7 = ((XI_AT(-20) TextInputFiles_Append((struct x_menu_conf1 *)arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t8 = (uint32_t)(*out_edx);
     *out_edx = t8;
     XiString_get_length((uintptr_t)arg1, &pnx_callee_eax);
@@ -60,4 +60,4 @@ void DmsgText_do_char_is_double_byte_lead(struct o_1018d410_1 *arg1, uintptr_t a
 #undef DmsgText_do_ConvertCharByLanguage
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_do_char_is_double_byte_lead(a0, a1, a2, a3, a4, a5) (XI_SP(a3) DmsgText_do_char_is_double_byte_lead((struct o_1018d410_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define DmsgText_do_char_is_double_byte_lead(a0, a1, a2, a3, a4, a5) (XI_SP(a3) DmsgText_do_char_is_double_byte_lead((struct o_100964a0_v10 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

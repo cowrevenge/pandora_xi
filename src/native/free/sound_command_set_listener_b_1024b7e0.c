@@ -14,15 +14,15 @@
 extern void sound_command_set_listener_b_inner_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define sound_command_set_listener_b_inner_step(sp, ...) (sound_command_set_listener_b_inner_step)(__VA_ARGS__)
 #endif
-void sound_command_set_listener_b(struct o_10246ad0_5 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sound_command_set_listener_b(struct o_1000bb90_1 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     *out_eax = (uintptr_t)param_1;
-    (sound_command_set_listener_b_inner_step(-20, (uintptr_t)((void *)(*out_ecx)), param_1->f_0, param_1->f_4, param_1->f_8, param_1->f_c, (uint32_t)(*out_edx), out_edx), 0u);
+    (sound_command_set_listener_b_inner_step(-20, (uintptr_t)((void *)(*out_ecx)), param_1->f_c, param_1->f_0, param_1->f_4, param_1->f_8, (uint32_t)(*out_edx), out_edx), 0u);
     return;
 }
 
 #undef sound_command_set_listener_b_inner_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sound_command_set_listener_b(a0, a1, a2, a3, a4) (XI_SP(a1) sound_command_set_listener_b((struct o_10246ad0_5 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define sound_command_set_listener_b(a0, a1, a2, a3, a4) (XI_SP(a1) sound_command_set_listener_b((struct o_1000bb90_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

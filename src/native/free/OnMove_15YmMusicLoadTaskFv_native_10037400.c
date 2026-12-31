@@ -139,7 +139,7 @@ L_10037418: ;
             *out_eax = eax;
             *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-            t63 = (OnMove_wraps_SqsIopCommandEntry(0u, edi, 0u, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            t63 = (OnMove_wraps_SqsIopCommandEntry(0u, edi, 0u, (pnx_sp0_src - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t64 = (*out_edx);
             eax = t63;
             ecx = (XI_GLOBAL(uint32_t, 0x1046393cu));
@@ -355,7 +355,7 @@ L_10037545: ;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(0xffffffffu));
         *out_edx = t38;
         pnx_esp = pnx_sp0_src - 0x10u;
-        (SqsMusicVolumeTranslate(0xffffffffu, t37, xi_ld32(pnx_sp0 + (-16)), 0u, edi, 0u, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        (SqsMusicVolumeTranslate(0xffffffffu, t37, xi_ld32(pnx_sp0 + (-16)), 0u, edi, 0u, (pnx_sp0_src - 0x1cu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t39 = (*out_edx);
         edx = t39;
     }
@@ -540,7 +540,7 @@ L_10037692: ;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(0xffffffffu));
         *out_edx = t12;
         pnx_esp = pnx_sp0_src - 0x10u;
-        (SqsMusicVolumeTranslate(0xffffffffu, t11, 0u, 0u, edi, 0u, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        (SqsMusicVolumeTranslate(0xffffffffu, t11, 0u, 0u, edi, 0u, (pnx_sp0_src - 0x1cu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t13 = (*out_edx);
         edx = t13;
     }

@@ -5,7 +5,7 @@
 
 void sqskBone_logic_small(uintptr_t arg_0x4, uintptr_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     struct o_10291a40_1 *t1;
     t1 = ((struct o_10291a40_1 *)arg_0x4);
@@ -15,7 +15,7 @@ void sqskBone_logic_small(uintptr_t arg_0x4, uintptr_t *out_edx)
     t1->f_68 = 0x3f800000u;
     arg_0x4 = (uintptr_t)(&t1->f_68);
     *out_edx = 0x3f800000u;
-    SqQuat_NormalizeVec4((struct o_10026ef0_0 *)(&t1->f_68), 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    SqQuat_NormalizeVec4((struct o_10026ef0_0 *)(&t1->f_68), 0u, pnx_callee_st, &pnx_callee_top, 0u);
     return;
 }
 

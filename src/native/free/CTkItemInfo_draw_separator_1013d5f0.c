@@ -11,7 +11,7 @@ void CTkItemInfo_draw_separator(uintptr_t self, uint32_t arg1, uint32_t in_eax, 
     uint32_t t2;
     t1 = (((in_eax & 0xffff0000u) << 4u) | ((uint16_t)((((uint8_t)arg1) * 0x10u) + ((struct o_1013d5f0_0 *)self)->f_350))) + 4u;
     t2 = (uint32_t)((uint32_t)(((uint32_t)self & 0xffff0000u) | ((uint16_t)(((struct o_1013d5f0_0 *)self)->f_34e + 0x168u))));
-    (XI_AT(-20) CTkItemInfo_do_next_char_to_sq(((void *)(*out_ecx)), t2, t1, (uintptr_t)(&g_1036fd94), 0x80808080u, 0u, (*out_edx), 0u, (uintptr_t)(&g_1036fd94), &pnx_callee_eax, out_ecx, out_edx));
+    (XI_AT(-20) CTkItemInfo_do_next_char_to_sq(((void *)(*out_ecx)), 0x80808080u, t2, t1, 0x80808080u, 0u, (*out_edx), 0u, (uintptr_t)(&g_1036fd94), &pnx_callee_eax, out_ecx, out_edx));
     return;
 }
 

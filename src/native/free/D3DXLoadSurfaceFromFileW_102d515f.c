@@ -7,6 +7,8 @@
 
 uint32_t D3DXLoadSurfaceFromFileW(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -52,7 +54,7 @@ E_102d515f:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-    t1 = (CD3DXFile_ctor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)))), 0u);
+    t1 = (CD3DXFile_ctor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-20))), (uint32_t)(pnx_sp0_src - 0x14u), &pnx_callee_eax), 0u);
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -94,7 +96,7 @@ E_102d517f:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-        t16 = D3DXLoadSurfaceFromFileInMemory(t15, t14, t13, t12, t11, t10, t9, t8, t7, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, (pnx_esp - 0x28u), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t16 = D3DXLoadSurfaceFromFileInMemory(t12, t11, t10, t9, t8, t7, t15, t14, t13, 0u, 0u, 0u, 0u, edx, esi, 0u, 0u, (pnx_esp - 0x28u), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t17 = (*out_edx);
         eax = t16;
         edx = t17;

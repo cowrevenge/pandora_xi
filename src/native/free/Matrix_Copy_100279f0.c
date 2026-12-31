@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Matrix_Copy_100279f0.h"
 
-uint32_t Matrix_Copy(struct o_100279f0_0 *self, struct o_100279f0_1 *arg1, uintptr_t *out_edx)
+uintptr_t Matrix_Copy(struct o_100279f0_0 *self, struct o_100279f0_1 *arg1, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t10;
@@ -10,7 +10,7 @@ uint32_t Matrix_Copy(struct o_100279f0_0 *self, struct o_100279f0_1 *arg1, uintp
     uint32_t t12;
     uint32_t t13;
     uint32_t t14;
-    uint32_t t15;
+    uintptr_t t15;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -56,4 +56,4 @@ uint32_t Matrix_Copy(struct o_100279f0_0 *self, struct o_100279f0_1 *arg1, uintp
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Matrix_Copy(a0, a1, a2) Matrix_Copy((struct o_100279f0_0 *)(uintptr_t)(a0), (struct o_100279f0_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define Matrix_Copy(a0, a1, a2) ((uint32_t)(uintptr_t)Matrix_Copy((struct o_100279f0_0 *)(uintptr_t)(a0), (struct o_100279f0_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

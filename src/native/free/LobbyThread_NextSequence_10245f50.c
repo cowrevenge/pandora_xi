@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "LobbyThread_NextSequence_10245f50.h"
 
-void LobbyThread_NextSequence(struct o_10073b20_v92 *param_1, uintptr_t *out_eax)
+void LobbyThread_NextSequence(struct o_10038e10_v600 *param_1, uintptr_t *out_eax)
 {
     uintptr_t uVar1;
     uVar1 = (uint32_t)((uint32_t)(((uint32_t)param_1->f_8 + 1U) & 0x7fffffff));
@@ -16,4 +16,4 @@ void LobbyThread_NextSequence(struct o_10073b20_v92 *param_1, uintptr_t *out_eax
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define LobbyThread_NextSequence(a0, a1) LobbyThread_NextSequence((struct o_10073b20_v92 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define LobbyThread_NextSequence(a0, a1) LobbyThread_NextSequence((struct o_10038e10_v600 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

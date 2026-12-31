@@ -3,12 +3,12 @@
 #include "CD3DXCodec_QuantizeColorKey_102e232a.h"
 #include "CD3DXCodec_Convert_102e17b2.h"
 
-void CD3DXCodec_QuantizeColorKey(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CD3DXCodec_QuantizeColorKey(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x40u;
@@ -105,7 +105,7 @@ E_102e2385:
         xi_st32(self + (4172), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1cu));
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-        CD3DXCodec_Convert(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self + 0x1cu), in_eax, (uint32_t)(uintptr_t)(self), edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        CD3DXCodec_Convert(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self + 0x1cu), in_eax, (uint32_t)(uintptr_t)(self), edx, in_esi, (pnx_esp - 0x8u), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t10 = (*out_edx);
         edx = t10;
 E_102e23aa:
@@ -158,5 +158,5 @@ E_102e23cd:
     *out_edi = t20;
     *out_ebp = xi_ld32(pnx_sp0 + (-4));
     *out_edx = edx;
-    return;
+    return t19;
 }

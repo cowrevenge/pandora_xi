@@ -6,11 +6,11 @@
 void YmCameraManager_logic_small(uint32_t param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     *out_eax = param_2;
     *out_ecx = param_1;
-    (XI_AT(-12) vec3_float_math_small_n((*out_ecx), (*out_eax), &pnx_callee_st, &pnx_callee_top, 0u));
+    (XI_AT(-12) vec3_float_math_small_n((*out_ecx), (*out_eax), pnx_callee_st, &pnx_callee_top, 0u));
     return;
 }
 

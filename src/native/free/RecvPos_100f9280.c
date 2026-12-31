@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "RecvPos_100f9280.h"
 
-uint32_t RecvPos(struct o_10065dc0_0 *arg1, struct o_10065dc0_0 *arg2, uintptr_t *out_edx)
+uint32_t RecvPos(struct o_10056160_v51 *arg1, struct o_10056160_v51 *arg2, uintptr_t *out_edx)
 {
     uint32_t cf;
     uint32_t eax;
@@ -40,4 +40,4 @@ L_100f92b8:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvPos(a0, a1, a2) RecvPos((struct o_10065dc0_0 *)(uintptr_t)(a0), (struct o_10065dc0_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define RecvPos(a0, a1, a2) RecvPos((struct o_10056160_v51 *)(uintptr_t)(a0), (struct o_10056160_v51 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

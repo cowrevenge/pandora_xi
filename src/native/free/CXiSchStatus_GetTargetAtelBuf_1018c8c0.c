@@ -101,7 +101,7 @@ E_1018c8c0:;
     }
     edx = self->f_c;
 E_1018c8c8:;
-    if (((int32_t)arg1) >= ((int16_t)((struct o_1018c8c0_v36 *)edx)->f_1c))
+    if (((int32_t)arg1) >= ((int16_t)((struct o_1015ee40_v27 *)edx)->f_1c))
     {
         goto L_1018c933;
     }
@@ -150,12 +150,12 @@ E_1018c911:;
         ecx = ((uint32_t)arg1 * 0x34u) + ((struct o_1000fe50_1 *)edx)->f_20;
     }
 E_1018c929:;
-    if (((struct o_10085b50_v45 *)eax)->f_78 == ((struct o_1000be50_v51 *)ecx)->f_4)
+    if (((struct o_10057c20_v82 *)eax)->f_78 == ((struct o_1000be50_v51 *)ecx)->f_4)
     {
-        edx = ((struct o_10085b50_v45 *)eax)->f_78;
+        edx = ((struct o_10057c20_v82 *)eax)->f_78;
         goto L_1018c935;
     }
-    edx = ((struct o_10085b50_v45 *)eax)->f_78;
+    edx = ((struct o_10057c20_v82 *)eax)->f_78;
 L_1018c933:;
 E_1018c933:;
     eax = 0u;

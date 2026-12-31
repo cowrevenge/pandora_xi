@@ -27,6 +27,6 @@ uint32_t png_invalid_dmsg(uint32_t param_1, uint32_t in_cf, uint32_t in_df, uint
 ;
       XI_GLOBAL(uint32_t, 0x10669434u) = (uint32_t)(0);
 ;
-      return (uint32_t)((png_invalid_dmsg_step_std_string_Grow(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 0x10389d9cu, 0, in_cf, in_df, in_eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax));
+      return (uint32_t)((png_invalid_dmsg_step_std_string_Grow(0u, (*out_ecx), (*out_ecx), 0u, 0, in_cf, in_df, 0u, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax));
 /* COW_LIFTED END */
 }

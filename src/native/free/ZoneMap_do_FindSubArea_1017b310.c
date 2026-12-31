@@ -6,9 +6,9 @@
 /* not converted yet: VCalibrate2_fn_10181aa0 */
 #ifdef XI_JUDGE32
 #include "VCalibrate2_fn_10181aa0_10181aa0.h"
-#define VCalibrate2_fn_10181aa0(a0, a1) (VCalibrate2_fn_10181aa0)((struct VCalibrate2 *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1))
+#define VCalibrate2_fn_10181aa0(a0, a1) ((uintptr_t)(uint32_t)(VCalibrate2_fn_10181aa0)((struct VCalibrate2 *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
 #else
-extern void VCalibrate2_fn_10181aa0(uintptr_t, uintptr_t);
+extern uintptr_t VCalibrate2_fn_10181aa0(uintptr_t, uintptr_t);
 #endif
 /* not converted yet: XiZone_fn_10188e00 */
 #ifdef XI_JUDGE32
@@ -29,7 +29,7 @@ extern void XiZone_fn_10188e00(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintpt
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void ZoneMap_do_FindSubArea(uint32_t pnx_entry, struct o_1017b310_1 *self, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_fswx, struct o_1017b310_6 *machine_edi, struct o_1017b310_1 *machine_esi, struct o_1017b310_9 *arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t ZoneMap_do_FindSubArea(uint32_t pnx_entry, struct o_1017b310_1 *self, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_fswx, struct o_1017b310_6 *machine_edi, struct o_1017b310_1 *machine_esi, struct o_1017b310_9 *arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -38,7 +38,7 @@ void ZoneMap_do_FindSubArea(uint32_t pnx_entry, struct o_1017b310_1 *self, uint3
 #define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(uint32_t *)(uintptr_t)(xi_my + (-64)))
 #define l_3c (*(uint32_t *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_102997c0_v49 *)(uintptr_t)(xi_my + (-56)))
+#define l_38 (*(struct o_1001ab60_v14 *)(uintptr_t)(xi_my + (-56)))
 #define a_4 (*(uintptr_t *)(uintptr_t)(xi_my + (4)))
 #else
     uintptr_t l_4c;
@@ -46,7 +46,7 @@ void ZoneMap_do_FindSubArea(uint32_t pnx_entry, struct o_1017b310_1 *self, uint3
     uint32_t l_44;
     uint32_t l_40;
     uint32_t l_3c;
-    struct o_102997c0_v49 l_38;
+    struct o_1001ab60_v14 l_38;
     uintptr_t a_4;
     a_4 = (uintptr_t)arg_0x4;
 #endif
@@ -88,7 +88,7 @@ void ZoneMap_do_FindSubArea(uint32_t pnx_entry, struct o_1017b310_1 *self, uint3
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
@@ -101,70 +101,70 @@ void ZoneMap_do_FindSubArea(uint32_t pnx_entry, struct o_1017b310_1 *self, uint3
             *out_esi = l_40;
             goto E_1017b35b;
         case 2:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b3b7;
         case 3:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b3de;
         case 4:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b3e3;
         case 5:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b3e5;
         case 6:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b3eb;
         case 7:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b416;
         case 8:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b41c;
         case 9:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b423;
         case 10:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
             edi = (uintptr_t)machine_edi;
             goto E_1017b430;
         case 11:
-            eax = (uintptr_t)((struct o_10003710_v53 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10001e70_v183 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
@@ -213,7 +213,7 @@ E_1017b35b:;
     self->f_3943c = 0u;
     self->f_39440 = 0u;
     self->f_39444 = 0u;
-    (VCalibrate2_fn_10181aa0((uintptr_t)self, (uintptr_t)(&l_38)), 0u);
+    VCalibrate2_fn_10181aa0((uintptr_t)self, (uintptr_t)(&l_38));
 E_1017b3b7:;
     t17 = self->f_37520;
     ((struct o_1017b310_v83 *)edi)->f_28 = t17;
@@ -261,7 +261,7 @@ E_1017b3eb:;
         E_1017b423:;
             l_48 = 0u;
             l_4c = (uintptr_t)(&a_4);
-            (XiZone_fn_10188e00(-80, 0x0u, (uintptr_t)((void *)eax), (uintptr_t)(&a_4), 0u, in_fswx, in_esi, (uintptr_t)(&a_4), 0u, 0u, 0u, pnx_st, pnx_top, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
+            (XiZone_fn_10188e00(-80, 0x0u, (uintptr_t)((void *)eax), 0u, 0u, in_fswx, in_esi, (uintptr_t)(&a_4), 0u, 0u, 0u, pnx_st, pnx_top, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
         E_1017b430:;
             t22 = (uintptr_t)arg_0x4;
             ((struct o_1017b310_v121 *)edi)->f_40 = t22;
@@ -290,7 +290,7 @@ E_1017b437:;
     *out_esi = l_40;
     *out_edi = l_44;
     *out_edx = t28;
-    return;
+    return t29;
 }
 
 #undef VCalibrate2_fn_10181aa0

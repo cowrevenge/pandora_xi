@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FFWCa_store_members_indirect(struct o_1005e140_0 *param_1, uint32_t param_2);
+void FFWCa_store_members_indirect(struct o_1000c050_v3 *param_1, uint32_t param_2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FFWCa_store_members_indirect(a0, a1) FFWCa_store_members_indirect((struct o_1005e140_0 *)(uintptr_t)(a0), (a1))
+#define FFWCa_store_members_indirect(a0, a1) FFWCa_store_members_indirect((struct o_1000c050_v3 *)(uintptr_t)(a0), (a1))
 #endif

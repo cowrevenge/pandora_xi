@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoProcessorX87_Vec3MulComponents_1006d6b0.h"
 
-void CMoProcessorX87_Vec3MulComponents(struct o_1001e7d0_1 *param_1, struct o_1001e7d0_1 *param_2, struct o_1001e7d0_1 *param_3)
+void CMoProcessorX87_Vec3MulComponents(struct o_1001e6d0_1 *param_1, struct o_1001e6d0_1 *param_2, struct o_1001e6d0_1 *param_3)
 {
     param_1->f_0 = param_2->f_0 * param_3->f_0;
     param_1->f_4 = param_2->f_4 * param_3->f_4;
@@ -11,4 +11,4 @@ void CMoProcessorX87_Vec3MulComponents(struct o_1001e7d0_1 *param_1, struct o_10
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoProcessorX87_Vec3MulComponents(a0, a1, a2) CMoProcessorX87_Vec3MulComponents((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2))
+#define CMoProcessorX87_Vec3MulComponents(a0, a1, a2) CMoProcessorX87_Vec3MulComponents((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2))

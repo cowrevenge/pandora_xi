@@ -47,7 +47,7 @@ L_101b96e4: ;
 L_101b9722: ;
         *out_eax = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, esi), edi, arg2, arg4, 0u, 0u, ebx, edi, edx, esi, in_fswx, in_ebp, ebx, edi, esi, (pnx_esp - 0x18u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+        t1 = YmMenuShape_Draw(0u, XI_CAST(unsigned char *, esi), 0u, edi, arg2, arg4, 0u, ebx, edi, edx, esi, in_fswx, in_ebp, ebx, edi, esi, (pnx_sp0_src - 0x28u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         eax = t1;
         edx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (32));
         edi = edi + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (34)) - (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (32)) + 1u;

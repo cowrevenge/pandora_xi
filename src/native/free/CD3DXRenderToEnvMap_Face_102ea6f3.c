@@ -20,7 +20,7 @@ void CD3DXRenderToEnvMap_Face(uint32_t param_1, uint32_t param_2, uint32_t in_ed
     int iVar1;
     iVar1 = CD3DXRenderToEnvMap_EndScene(XI_CAST(unsigned char *, (*out_ecx)), 0u, in_edi, (*out_edx), in_esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx);
       if (-1 < iVar1) {
-        iVar1 = CD3DXRenderToEnvMap_BeginScene(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_2, in_edi, (*out_edx), in_esi, in_esi, (pnx_esp - 0x8u), param_2, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        iVar1 = CD3DXRenderToEnvMap_BeginScene(0u, (*out_ecx), (*out_ecx), param_2, in_edi, (*out_edx), in_esi, in_esi, (pnx_esp - 0x8u), param_2, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         if (-1 < iVar1) {
           iVar1 = 0;
         }

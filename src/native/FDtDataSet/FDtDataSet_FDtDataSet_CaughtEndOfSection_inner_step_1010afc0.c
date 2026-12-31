@@ -89,7 +89,7 @@ L_1010aff8: ;
     *out_ebx = 0u;
     *out_edi = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = FDtBrowser_wraps_free_a(XI_CAST(unsigned char *, ecx), 1u, eax, edx, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = FDtBrowser_wraps_free_a(XI_CAST(unsigned char *, ecx), 1u, eax, edx, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     if (t2 != 0u)
     {
@@ -272,7 +272,7 @@ L_1010b0ec: ;
     *out_edi = t23;
     *out_ebp = in_ebp;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t24 = FDtBrowser_wraps_free(XI_CAST(unsigned char *, ecx), 1u, eax, edx, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t24 = FDtBrowser_wraps_free(XI_CAST(unsigned char *, ecx), 1u, eax, edx, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t25 = (*out_edx);
     if (t23 != 0u)
     {

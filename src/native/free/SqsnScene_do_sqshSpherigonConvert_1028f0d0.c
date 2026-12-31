@@ -26,7 +26,7 @@ extern uintptr_t sqshSpherigonConvert(uintptr_t, uintptr_t, uintptr_t, uintptr_t
 extern uintptr_t sqsdAniso_BakeOntoShape(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sqsdAniso_BakeOntoShape(sp, ...) (sqsdAniso_BakeOntoShape)(__VA_ARGS__)
 #endif
-void SqsnScene_do_sqshSpherigonConvert(uint32_t pnx_entry, struct o_1028f0d0_1 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t in_esi, struct o_1028f0d0_6 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t SqsnScene_do_sqshSpherigonConvert(uint32_t pnx_entry, struct o_1028f0d0_1 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t in_esi, struct o_1028f0d0_6 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -128,27 +128,27 @@ E_1028f114:;
     ((struct o_1028f0d0_v52 *)esi)->f_10 = 0u;
     *out_esi = in_esi;
     *out_edx = t5;
-    return;
+    return t4;
 L_1028f129:;
 E_1028f129:;
     if (edx == 0xf0005u)
     {
     E_1028f131:;
-        *out_eax = (uintptr_t)((struct o_1028f0d0_v63 *)eax);
+        *out_eax = (uintptr_t)((struct o_1028f0d0_v64 *)eax);
         *out_edx = edx;
-        t6 = ((uint32_t)sqsdAniso_BakeOntoShape(-16, (uintptr_t)((struct o_1028f0d0_v65 *)ecx), (uintptr_t)((struct o_1028f0d0_v63 *)eax), 0u, 0u, edx, (uintptr_t)((uintptr_t *)esi), out_eax, out_ecx, &pnx_callee_edi, out_edx, (uintptr_t)((struct o_1028f0d0_v65 *)ecx), (uintptr_t)((struct o_1028f0d0_v63 *)eax)));
+        t6 = ((uint32_t)sqsdAniso_BakeOntoShape(-16, (uintptr_t)((struct o_1028f0d0_v66 *)ecx), (uintptr_t)((struct o_1028f0d0_v64 *)eax), 0u, 0u, edx, (uintptr_t)((uintptr_t *)esi), out_eax, out_ecx, &pnx_callee_edi, out_edx, (uintptr_t)((struct o_1028f0d0_v66 *)ecx), (uintptr_t)((struct o_1028f0d0_v64 *)eax)));
         t7 = (uint32_t)(*out_edx);
         *((uintptr_t *)esi) = t6;
         eax = t6;
         edx = t7;
     }
 E_1028f13d:;
-    ((struct o_1028f0d0_v78 *)esi)->f_10 = 0u;
+    ((struct o_10131ac0_0 *)esi)->f_10 = 0u;
 L_1028f145:;
 E_1028f145:;
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef sqshSpherigonConvert
@@ -156,4 +156,4 @@ E_1028f145:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqsnScene_do_sqshSpherigonConvert(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) SqsnScene_do_sqshSpherigonConvert(((a0) == 0x1028f0d8u ? 1u : (a0) == 0x1028f114u ? 2u : (a0) == 0x1028f129u ? 3u : (a0) == 0x1028f131u ? 4u : (a0) == 0x1028f13du ? 5u : (a0) == 0x1028f145u ? 6u : 0u), (struct o_1028f0d0_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (struct o_1028f0d0_6 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define SqsnScene_do_sqshSpherigonConvert(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) SqsnScene_do_sqshSpherigonConvert(((a0) == 0x1028f0d8u ? 1u : (a0) == 0x1028f114u ? 2u : (a0) == 0x1028f129u ? 3u : (a0) == 0x1028f131u ? 4u : (a0) == 0x1028f13du ? 5u : (a0) == 0x1028f145u ? 6u : 0u), (struct o_1028f0d0_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (struct o_1028f0d0_6 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

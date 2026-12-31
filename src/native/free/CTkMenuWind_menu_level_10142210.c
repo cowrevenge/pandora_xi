@@ -25,7 +25,7 @@ void CTkMenuWind_menu_level(uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, u
       if ((XI_GLOBAL(uint32_t, 0x105783e8u)) != 0) {
         xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x105783e8u))) + (28), (uint8_t)(2));
       }
-      *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272045336u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272045336u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 274864184u), 274864184u, 272045336u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272045336u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

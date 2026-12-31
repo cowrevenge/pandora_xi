@@ -73,10 +73,10 @@ E_1014c12c:
                 *out_eax = (uint16_t)t8;
                 *out_edx = t10;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                t11 = XiStrSnprintfStr(0x105782e0u, 0x100u, 0xau, 0x7bu, 1u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_edx));
+                t11 = XiStrSnprintfStr(0x7bu, 1u, 0x105782e0u, 0x100u, 0xau, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_edx));
                 t12 = (*out_edx);
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-                menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10578438u))), 0x1014c180u, arg1, 0x105782e0u, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+                menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10578438u))), 0u, 0u, 1u, 0u, 0x1014c180u, arg1, 0x105782e0u, 0u, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
             }
         }
     }

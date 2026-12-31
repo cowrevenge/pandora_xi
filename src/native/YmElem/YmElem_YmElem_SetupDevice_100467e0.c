@@ -877,7 +877,7 @@ E_10046c22:
 L_10046c4e: ;
 E_10046c4e:
             pnx_esp = pnx_sp0_src - 0xe8u;
-            (XiZone_XiZone_GetDirLight(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-208)), 0u, loc_ec, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            XiZone_XiZone_GetDirLight(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-208)), 0u, loc_ec, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax));
 E_10046c59:
             xi_st32(pnx_sp0 + (-236), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-144))));
             xi_st32(pnx_sp0 + (-240), (uint32_t)(ebx));
@@ -1034,7 +1034,7 @@ E_10046ed3:
         xi_stf32(pnx_sp0 + (-248), (float)((float)d129));
         xi_st32(pnx_sp0 + (-252), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-208))));
         pnx_esp = pnx_sp0_src - 0xe8u;
-        (D3DXMatrixPerspectiveFovRH((uint32_t)(pnx_sp0_src + (uint32_t)(-208)), cow_f2bits(d129), cow_f2bits((double)(float)d127), cow_f2bits((double)(float)d126), cow_f2bits((double)(float)d125), cow_f2bits((double)(float)d125), pnx_st, pnx_top, 0u), 0u);
+        D3DXMatrixPerspectiveFovRH((uint32_t)(pnx_sp0_src + (uint32_t)(-208)), cow_f2bits(d129), cow_f2bits((double)(float)d127), cow_f2bits((double)(float)d126), cow_f2bits((double)(float)d125), cow_f2bits((double)(float)d125), pnx_st, pnx_top, 0u);
 E_10046f4d:
         xi_st32(pnx_sp0 + (-236), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-208))));
         xi_st32(pnx_sp0 + (-240), (uint32_t)(3u));
@@ -1107,7 +1107,7 @@ E_10047018:
         *out_edx = edx;
         t146 = (XI_GLOBAL(uint32_t, 0x1065cb04u));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xe4u);
-        t147 = XiZone_XiZone_GetFog(XI_CAST(struct XiZone *, t146), 0x1047bbe0u, 0x1047bbdcu, 0x1047bbf8u, 0u, loc_e8, (pnx_esp - 0x18u));
+        t147 = XiZone_XiZone_GetFog(XI_CAST(struct XiZone *, t146), 0u, loc_e8, 0x1047bbe0u, 0x1047bbdcu, 0x1047bbf8u, (pnx_esp - 0x18u));
         t148 = (*out_ecx);
         t149 = (*out_edx);
         eax = t147;

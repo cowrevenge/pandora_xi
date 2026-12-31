@@ -19,13 +19,13 @@ void YkWndImage_SetAnimeCursor(struct o_101efc60_0 *param_1, uintptr_t param_2, 
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_esi = (uintptr_t)((void *)(*out_ecx));
+    *out_esi = (uintptr_t)((struct o_101335e0_t3 *)(*out_ecx));
     *out_edx = 0u;
     if (param_1->f_8 != 0)
     {
         if (param_2 != 0)
         {
-            (CTkMenuCtrlData_SetCursolShape(-16, (uintptr_t)((void *)(*out_ecx)), param_2, 0, 1, in_eax, (*out_edx), 0u, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
+            (CTkMenuCtrlData_SetCursolShape(-20, (uintptr_t)((struct o_101335e0_t3 *)(*out_ecx)), param_2, 0, 1, in_eax, (*out_edx), 0u, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
             param_1->f_8->f_62 = (uint8_t)1;
             param_1->f_a3 = (uint8_t)1;
             return;

@@ -10,7 +10,7 @@ void FDtNodeSlotIter_Slot(struct o_101124b0_0 *param_1, uintptr_t *out_eax)
         *out_eax = 0;
         return;
     }
-    *out_eax = (uintptr_t)((struct o_101124b0_v1 *)puVar1)->f_0;
+    *out_eax = ((struct o_101124b0_v1 *)puVar1)->f_0;
     return;
 }
 

@@ -27,11 +27,11 @@ uint32_t effect_list_flush(uintptr_t *out_eax)
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    struct o_10055620_v2 *ecx;
+    struct o_100480d0_v2 *ecx;
     *out_eax = ((uint32_t)YmElem_fn_10046380(-4, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx));
-    ecx = *(&g_1047bc0c.f_88);
+    ecx = g_1047bc94;
     *out_eax = ((XI_AT(-4) effect_list_walk((struct o_10055520_0 *)ecx, 0u, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
-    ecx = *(&g_1047bc0c.f_88);
+    ecx = g_1047bc94;
     *out_eax = ((uint32_t)OtLink_RelinkEntries((uintptr_t)ecx));
     return (uint32_t)(*out_eax);
     return 0u;

@@ -45,12 +45,12 @@ uint32_t MenuPanelsSubD_do_do_InitRect(uint32_t in_edx, uintptr_t *out_edx)
         goto L_1022f3b2;
     }
     eax = g_10668ed0;
-    if (((struct o_1022f370_v1 *)eax)->a_68[0].a_0[0].f_0 == 2u)
+    if (((struct o_1022f370_v1 *)eax)->a_68[0] == 2u)
     {
         edx = ((struct o_1022f370_v1 *)eax)->f_30;
         goto L_1022f39f;
     }
-    ecx = (uint32_t)(((struct o_1022f370_v1 *)eax)->a_68[0].a_0[0].f_0 - 2u);
+    ecx = (uint32_t)((struct o_1022f370_v1 *)eax)->a_68[0] - 2u;
     edx = ((struct o_1022f370_v1 *)eax)->f_30;
     if (ecx != 2u)
     {

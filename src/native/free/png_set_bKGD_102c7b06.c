@@ -23,7 +23,7 @@ void png_set_bKGD(uintptr_t param_1, struct o_102c7b06_1 *param_2, uintptr_t par
     uintptr_t pnx_callee_esi = 0u;
     if ((param_1 != 0) && (param_2 != 0))
     {
-        ((uint32_t)fn_103169e0(-16, 0x0u, 0u, (uintptr_t)(&param_2->p_5a), param_3, 10, in_eax, (*out_ecx), in_edi, in_esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        ((uint32_t)fn_103169e0(-20, 0x0u, (uintptr_t)(&param_2->p_5a), param_3, 10, 10, in_eax, (*out_ecx), in_edi, in_esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         param_2->f_8 = (uint32_t)(param_2->f_8 | 0x20);
     }
     return;

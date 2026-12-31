@@ -20,12 +20,12 @@ void CTkPersonaMain_request_profile_file(struct o_10160ca0_0 *param_1, uintptr_t
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_esi = (*out_ecx);
+    *out_esi = (uintptr_t)((struct o_10160ca0_3 *)(*out_ecx));
     uint32_t iVar1;
     uintptr_t puVar2;
     if (((int32_t)param_1->f_18) == 0)
     {
-        TextInputFiles_ForwardOrExit(-20, 0x0u, 0u, (*out_ecx), 0x59, (uintptr_t)(&param_1->p_19c), 0x480, 0, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+        TextInputFiles_ForwardOrExit(-28, 0x0u, (uintptr_t)((struct o_10160ca0_3 *)(*out_ecx)), 0u, 0x59, (uintptr_t)(&param_1->p_19c), 0x480, 0, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
         param_1->f_18 = 0x58;
         puVar2 = (uintptr_t)(&param_1->p_1c);
         for (iVar1 = 0x60; iVar1 != 0; iVar1 = iVar1 + (-1))

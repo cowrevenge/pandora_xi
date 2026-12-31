@@ -45,7 +45,7 @@ E_100ef450:
     t10 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104df770u)) + (0));
     *out_eax = t10;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t11 = gcLoginCliinitProc_begin_zone(0u, XI_CAST(unsigned char *, t9), t8, t10, t9, t8, t7, t6, t5, t4, t3, in_df, in_ebp, in_ebx, in_edi, t9, in_esi, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t11 = gcLoginCliinitProc_begin_zone(0u, XI_CAST(unsigned char *, t8), t7, t6, t5, t3, t7, t6, t10, t9, t8, in_df, in_ebp, in_ebx, in_edi, t9, in_esi, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t12 = (*out_edx);
     if ((uint8_t)t11 == 1u)
     {

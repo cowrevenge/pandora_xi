@@ -4,7 +4,7 @@
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "KaListBox_OnKeyDown_10222150.h"
 
-void OnKeyDown_fn_10222710(uint32_t pnx_entry, struct OnKeyDown *self, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t OnKeyDown_fn_10222710(uint32_t pnx_entry, struct OnKeyDown *self, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
@@ -52,7 +52,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t2 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t2;
-    return;
+    return t1;
 L_10222733: ;
 E_10222733:
     arg_0x4 = (uint32_t)(0u);
@@ -67,11 +67,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t7 = (t5 & 0xffffff00u) | (self->field_0x70);
     t8 = (self->field_0x8);
     *out_edx = t6;
-    t9 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t8, t7, t7, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t9 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t8, t7, t7, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t10;
-    return;
+    return t9;
 L_1022273a: ;
 E_1022273a:
     t3 = (self->field_0x30);

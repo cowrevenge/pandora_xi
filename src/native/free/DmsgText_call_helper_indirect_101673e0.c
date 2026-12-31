@@ -20,7 +20,7 @@ void DmsgText_call_helper_indirect(uintptr_t param_1, uintptr_t in_esi, uintptr_
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_1;
-    *out_eax = DmsgText_GetCell(-12, 0x0u, 0u, (*out_ecx), (*out_eax), 1u, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+    *out_eax = DmsgText_GetCell(-12, 0x0u, (uintptr_t)((struct o_1007bb90_v29 *)(*out_ecx)), (*out_eax), 1u, 1u, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
     return;
 }
 

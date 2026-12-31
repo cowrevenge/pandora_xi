@@ -41,7 +41,7 @@ L_1026d04f: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1 + 0xc044u));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-20));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-    t1 = ntTcpClient_do_perror_fragment(XI_CAST(unsigned char *, arg1 + 0xc044u), arg1 + 0xc044u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf);
+    t1 = ntTcpClient_do_perror_fragment(XI_CAST(unsigned char *, arg1 + 0xc044u), arg1 + 0xc044u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, (pnx_sp0_src - 0x24u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf);
     t2 = (*out_ecx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t1));
     if ((int32_t)t1 >= 0)
@@ -86,7 +86,7 @@ L_1026d070: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1 + 0x803cu));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-20));
     pnx_esp = pnx_sp0_src - 0x4u;
-    (nt_queue_push(XI_CAST(unsigned char *, ecx), arg1 + 0x803cu, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
+    (nt_queue_push(XI_CAST(unsigned char *, ecx), arg1 + 0x803cu, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, 0u, (pnx_sp0_src - 0x24u), &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
     t7 = (*out_edx);
     edx = t7;
     goto L_1026d04f;

@@ -20,7 +20,7 @@ void OnMove_dtor(unsigned char *self, uint32_t ecx, uint32_t esi, uint32_t in_eb
     xi_st32(self + (0), (uint32_t)(0x1032F4F0u));
 
     /* lea ecx, [esi + 0xa0c] ; call 0x1008a7b0 */
-    (XiAtelBuff_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self + 0xA0Cu), (uint32_t)(uintptr_t)(self + 0xA0Cu), in_esi, in_esi, (pnx_esp - 0x4u), 0u, &pnx_callee_esi), 0u);
+    (XiAtelBuff_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self + 0xA0Cu), (uint32_t)(uintptr_t)(self + 0xA0Cu), in_esi, in_esi, (pnx_sp0_src - 0x8u), 0u, &pnx_callee_esi), 0u);
 
     /* mov ecx, esi ; pop esi ; jmp 0x100c5c00 */
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);

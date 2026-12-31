@@ -5,11 +5,11 @@
 void XiActor_fn_100852f0(uintptr_t in_esi, uintptr_t node, uintptr_t saved_esi, uintptr_t *out_eax, uintptr_t *out_esi)
 {
     *out_esi = (uintptr_t)g_1047d578;
-    node = (uintptr_t)((struct o_100852f0_v0 *)(*out_esi));
+    node = (uintptr_t)((struct o_10082d70_t3 *)(*out_esi));
     while (((struct o_100852f0_v1 *)node) != 0)
     {
         uintptr_t vtable = ((struct o_100852f0_v1 *)node)->f_0;
-        uint32_t target = ((struct o_100852d0_v11 *)vtable)->f_18c;
+        uint32_t target = ((struct o_100817f0_v154 *)vtable)->f_18c;
         *out_eax = vtable;
         *out_esi = (uintptr_t)((struct o_100852f0_v1 *)node);
         XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100852f0_v1 *)node));

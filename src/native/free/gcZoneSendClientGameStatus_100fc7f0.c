@@ -23,7 +23,7 @@ uintptr_t gcZoneSendClientGameStatus(void *self, uintptr_t in_edx, uintptr_t *ou
     uint32_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     if (g_104dfd98 == 0)
     {
         eax = g_104dfd98;
@@ -31,7 +31,7 @@ uintptr_t gcZoneSendClientGameStatus(void *self, uintptr_t in_edx, uintptr_t *ou
     }
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0xfu, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xfu, out_eax, out_ecx, out_edx, 0xfu, 0xfu, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xfu, out_eax, out_ecx, out_edx, 0xfu, 0u, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0)
@@ -51,8 +51,8 @@ L_100fc812:;
     t4 = (ntGameGetStatus(esi + 4u, 0x20u), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    t7 = (enQueSet((struct o_100ddd20_0 *)esi, 0x24u, 0u, out_edx), 0u);
-    return (t7 & 0xffffff00u) | 1u;
+    t7 = enQueSet((struct o_100ddd20_0 *)esi, 0x24u, 0u, out_edx);
+    return ((uint32_t)t7 & 0xffffff00u) | 1u;
     return eax;
 }
 

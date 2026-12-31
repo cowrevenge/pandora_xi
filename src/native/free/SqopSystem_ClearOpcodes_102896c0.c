@@ -69,14 +69,14 @@ uintptr_t SqopSystem_ClearOpcodes(void *self, uintptr_t arg1, uint32_t in_ebx, u
         t4 = ((struct o_102896c0_1 *)arg1)->f_24;
         *out_ecx = t4;
         *out_edx = edx;
-        t5 = ((uint32_t)sqMemFree(-20, t4, (uintptr_t)(&g_103b9484), 0x97u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        t5 = ((uint32_t)sqMemFree(-24, t4, (uintptr_t)(&g_103b9484), 0x97u, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t6 = (uint32_t)(*out_ecx);
         t7 = (uint32_t)(*out_edx);
         eax = t5;
         ecx = t6;
         edx = t7;
     }
-    return (SqopSystem_Init((struct o_10289640_0 *)arg1, &pnx_callee_eax, out_ecx), pnx_callee_eax);
+    return (SqopSystem_Init(arg1, &pnx_callee_eax, out_ecx), pnx_callee_eax);
 }
 
 #undef sqMemFree

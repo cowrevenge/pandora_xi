@@ -13,11 +13,11 @@ void CTkItemInfo_fn_1013bf40(struct o_1013bf40_0 *param_1, uintptr_t *out_eax, u
     param_1->f_24 = (uint16_t)0;
     param_1->f_26 = (uint8_t)0;
     param_1->f_340 = 0;
-    param_1->a_0[7].f_0 = 0;
+    param_1->a_0[7] = 0;
     param_1->f_33c = (uint8_t)0;
     param_1->f_28 = 0x80808080;
     param_1->f_338 = 0x80808080;
-    param_1->a_0[8].f_0 = 0;
+    param_1->a_0[8] = 0;
     param_1->f_2c = (uint8_t)0;
     param_1->f_ac = (uint8_t)0;
     param_1->f_1b8 = (uint8_t)0;

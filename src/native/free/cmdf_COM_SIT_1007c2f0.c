@@ -78,7 +78,7 @@ L_1007c352: ;
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t5 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xeau, 0u, 0u, (*out_ecx), 0u, edx, edx, 0xeau, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t5 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_ecx), 0u, edx, edx, 0xeau, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_edx);
         if (t5 == 0u)
         {

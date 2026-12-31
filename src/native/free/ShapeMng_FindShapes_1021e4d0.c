@@ -3,7 +3,7 @@
 #include "ShapeMng_FindShapes_1021e4d0.h"
 #include "ShapeMng_FindShape_10120450.h"
 
-void ShapeMng_FindShapes(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t ShapeMng_FindShapes(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -31,7 +31,7 @@ uint32_t eax;
 L_1021e4e0: ;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), eax, eax, 0u, 0u, edi, edx, esi, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), eax, eax, 0u, 0u, edi, edx, esi, (pnx_sp0_src - 0x10u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t2 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t1));
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u)
@@ -44,5 +44,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
         eax = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
     }
-    return;
+    return eax;
 }

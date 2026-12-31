@@ -9,7 +9,10 @@
 
 void XiEvent_CodeMusicControl(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
@@ -99,7 +102,7 @@ E_100b6e71:
 E_100b6e76:
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t17 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t17 = (uint32_t)(uintptr_t)((XiEvent_getwork(2u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
         xi_st16(XI_PTR(unsigned char *, 0x10485fe4u + edi * 2u), (uint16_t)((uint16_t)t17));
         xi_st16(XI_PTR(unsigned char *, 0x1048558cu + edi * 2u), (uint16_t)(0x7fu));
         XI_GLOBAL(uint16_t, 0x10482f1cu) = (uint16_t)(0xffffu);
@@ -118,10 +121,10 @@ E_100b6eaa:
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t14 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t14 = (uint32_t)(uintptr_t)((XiEvent_getwork(2u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
         t15 = (*out_edx);
         xi_st16(XI_PTR(unsigned char *, 0x10485fe4u + edi * 2u), (uint16_t)((uint16_t)t14));
-    t16 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t16 = (uint32_t)(uintptr_t)((XiEvent_getwork(4u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
         xi_st16(XI_PTR(unsigned char *, 0x1048558cu + edi * 2u), (uint16_t)((uint16_t)t16));
         if ((uint16_t)t16 > 0xffu)
         {
@@ -143,15 +146,15 @@ E_100b6eed:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t9 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t9 = (uint32_t)(uintptr_t)((XiEvent_getwork(4u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t10 = (*out_edx);
     *out_edx = t10;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t11 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t11 = (uint32_t)(uintptr_t)((XiEvent_getwork(2u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
-    *out_eax = (YmMusicServer_Volume(t11, t9, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (YmMusicServer_Volume(t11, t9, (*out_edx), (pnx_esp - 0xcu), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 6u)));
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -168,7 +171,7 @@ E_100b6f14:
 E_100b6f20:
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t7 = (XiEvent_CodeMusicControl_shared_step(0u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t7 = (XiEvent_CodeMusicControl_shared_step(0u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
         t8 = (*out_edx);
         eax = t7;
         edx = t8;
@@ -176,7 +179,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     }
 E_100b6f28:
     pnx_esp = pnx_sp0_src - 0x8u;
-    *out_eax = (uint32_t)(uintptr_t)((XiEvent_setwork((uint32_t)(uintptr_t)(self), 2u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    *out_eax = (uint32_t)(uintptr_t)((XiEvent_setwork(2u, loc_c, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 4u)));
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -191,7 +194,7 @@ E_100b6f46:
         *out_edx = edx;
         t3 = (XI_GLOBAL(uint32_t, 0x10463940u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t4 = (XiEvent_CodeMusicControl_shared_step(0u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t4 = (XiEvent_CodeMusicControl_shared_step(0u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         if (t4 == 0u)
@@ -205,7 +208,7 @@ E_100b6f59:
             {
 E_100b6f5d:
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-                *out_eax = (YmMusicServer_PlayNow(edi, edx, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+                *out_eax = (YmMusicServer_PlayNow(edi, edx, (pnx_esp - 0x8u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             }
         }
     }

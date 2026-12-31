@@ -15,7 +15,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void sqopOpcodePrint(uint32_t pnx_entry, struct o_101e28b0_0 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_edi, struct o_10003710_v53 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void sqopOpcodePrint(uint32_t pnx_entry, struct o_10055780_v45 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_edi, struct o_10001e70_v183 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -178,4 +178,4 @@ E_1029b507:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqopOpcodePrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a9) sqopOpcodePrint(((a0) == 0x1029b4b7u ? 1u : (a0) == 0x1029b4c6u ? 2u : (a0) == 0x1029b4d7u ? 3u : (a0) == 0x1029b4e2u ? 4u : (a0) == 0x1029b4efu ? 5u : (a0) == 0x1029b4f8u ? 6u : (a0) == 0x1029b502u ? 7u : (a0) == 0x1029b507u ? 8u : 0u), (struct o_101e28b0_0 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (struct o_10003710_v53 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define sqopOpcodePrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a9) sqopOpcodePrint(((a0) == 0x1029b4b7u ? 1u : (a0) == 0x1029b4c6u ? 2u : (a0) == 0x1029b4d7u ? 3u : (a0) == 0x1029b4e2u ? 4u : (a0) == 0x1029b4efu ? 5u : (a0) == 0x1029b4f8u ? 6u : (a0) == 0x1029b502u ? 7u : (a0) == 0x1029b507u ? 8u : 0u), (struct o_10055780_v45 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (struct o_10001e70_v183 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

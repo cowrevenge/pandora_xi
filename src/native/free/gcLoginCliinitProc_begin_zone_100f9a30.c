@@ -118,7 +118,7 @@ E_100f9a90:
     *out_eax = arg3;
     *out_ecx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x108u);
-    t10 = gcZoneInit(0u, 0u, arg1, arg2, arg3, eax, arg4, arg5, arg8, arg9, arg10, in_df, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t10 = gcZoneInit(0u, arg3, eax, arg4, arg5, arg8, arg9, arg10, 0u, arg1, arg2, in_df, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t11 = (*out_ecx);
     eax = t10;
     ecx = t11;

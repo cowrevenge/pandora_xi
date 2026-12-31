@@ -25,8 +25,8 @@ void YkWndMapMain_request_map_markers(struct o_101f93d0_0 *param_1, uintptr_t *o
         send_0x114_map_markers_wrapper();
         if (((int16_t)param_1->f_104) == 6)
         {
-            param_1->a_0[46].f_0 = 0xffffffff;
-            param_1->a_0[45].f_0 = 0xffffffff;
+            param_1->f_b8 = 0xffffffff;
+            param_1->f_b4 = 0xffffffff;
         }
     }
     return;

@@ -4,7 +4,7 @@
 #include "CTkMsgWinData_fn_101d29c0_101d29c0.h"
 #include "free_strcmpi_10314060_10314060.h"
 
-void language_name_by_index(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t language_name_by_index(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -63,7 +63,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t9;
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8), (uint32_t)(1u));
     *out_edx = edx;
-    return;
+    return 1u;
 L_101d2a5f: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t10 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), 0x10663190u, 0x1037eb74u, in_eax, 0u, 0u, ecx, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx));
@@ -78,7 +78,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t12;
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8), (uint32_t)(2u));
     *out_edx = edx;
-    return;
+    return 2u;
 L_101d2a84: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t13 = free_strcmpi_10314060(XI_CAST(unsigned char *, ecx), 0x10663190u, 0x1037eb6cu, in_eax, 0u, 0u, ecx, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx));
@@ -91,7 +91,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t14;
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8), (uint32_t)(3u));
     *out_edx = edx;
-    return;
+    return 3u;
 L_101d2aa9: ;
     if ((int32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8)) + 1u) < 4)
     {
@@ -104,5 +104,5 @@ L_101d2ab9: ;
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8), (uint32_t)(eax));
 L_101d2ac2: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

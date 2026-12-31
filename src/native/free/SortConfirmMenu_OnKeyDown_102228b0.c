@@ -4,7 +4,7 @@
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void SortConfirmMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t SortConfirmMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -57,7 +57,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t2 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t2;
-    return;
+    return t1;
 L_102228d9: ;
 E_102228d9:
     if ((uint32_t)(int16_t)arg2 == 1u) goto L_102228eb;
@@ -105,7 +105,7 @@ L_1022291b: ;
 E_1022291b:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 L_102228eb: ;
 E_102228eb:
     arg_0x4 = (uint32_t)(1u);

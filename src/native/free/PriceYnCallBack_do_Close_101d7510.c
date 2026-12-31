@@ -10,7 +10,7 @@
 #include "YkWndItem_Close_101f2600.h"
 #include "auction_do_send_0x04E_auc_b_100dfad0.h"
 
-void PriceYnCallBack_do_Close(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t PriceYnCallBack_do_Close(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -57,7 +57,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = auction_do_send_0x04E_auc_b(eax, t5, t6, t4, eax, (*out_edx), (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = auction_do_send_0x04E_auc_b(t4, eax, t5, t6, eax, (*out_edx), (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     *out_edx = t8;
     t9 = YkWndItem_Close(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
@@ -78,7 +78,7 @@ L_101d757c: ;
     xi_st32(XI_PTR(unsigned char *, t15) + (20), (uint32_t)(0u));
     *out_edx = t16;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t17 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t16, 1u, t15, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t17 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t16, 1u, t15, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t18 = (*out_edx);
     t19 = (t17 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (10));
     *out_eax = t19;
@@ -86,7 +86,7 @@ L_101d757c: ;
     t20 = (ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step_a((XI_GLOBAL(uint32_t, 0x10663444u)), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t21 = (*out_edx);
     *out_edx = t21;
-    return;
+    return t20;
 L_101d7555: ;
     if ((int32_t)eax >= 0) goto L_101d7566;
 L_101d7559: ;

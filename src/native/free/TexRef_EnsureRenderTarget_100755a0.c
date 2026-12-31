@@ -149,7 +149,7 @@ E_1007561d:
         xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
         *out_eax = t8;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t10 = (CMoDX_CreateTexture(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))), t8, t9, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
+        t10 = CMoDX_CreateTexture(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))), t8, t9, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax));
         t11 = (XI_GLOBAL(uint32_t, 0x1047d158u));
         xi_st32(XI_PTR(unsigned char *, t11) + (4), (uint32_t)(t10));
         t12 = (XI_GLOBAL(uint32_t, 0x1047d158u));

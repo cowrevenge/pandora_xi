@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void MenuPanels_compute_indirect(uint32_t arg1);
+uint32_t MenuPanels_compute_indirect(uint32_t arg1);

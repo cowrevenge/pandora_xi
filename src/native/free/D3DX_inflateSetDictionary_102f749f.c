@@ -67,7 +67,7 @@ L_102f74d4:;
         edx = edx - 1u;
     }
     t6 = arg_0x8;
-    t7 = ((struct o_10049520_v4 *)eax)->f_14;
+    t7 = ((struct o_1002b390_1 *)eax)->f_14;
     *out_edx = edx;
     XI_CALL_AT(-8, (uintptr_t)c_10308da1, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t7, (uintptr_t)t6, (uintptr_t)edx, (uintptr_t)in_edi, (uintptr_t)in_esi, (uintptr_t)in_ebp);
     t8 = (uint32_t)(*out_edx);

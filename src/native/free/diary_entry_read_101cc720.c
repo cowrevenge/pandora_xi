@@ -126,7 +126,7 @@ E_101cc7ac:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t10 = (TextInputFiles_FileMngSubmitPathKind1((XI_GLOBAL(uint32_t, 0x10662dccu)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), arg2, arg2, 0x54u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (TextInputFiles_FileMngSubmitPathKind1((XI_GLOBAL(uint32_t, 0x10662dccu)), (pnx_sp0_src - 0x44u), arg2, arg2, 0x54u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if ((int32_t)t10 >= 0)
     {
         loc_24 = in_ebx;

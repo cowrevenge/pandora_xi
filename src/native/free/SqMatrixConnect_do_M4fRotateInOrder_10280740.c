@@ -34,7 +34,7 @@ uint32_t SqMatrixConnect_do_M4fRotateInOrder(uintptr_t arg5, uintptr_t arg1, uin
     d6 = (double)((float)xi_fr(pnx_fcw, cos((double)arg_0x8)));
     *out_eax = arg5;
     *out_edx = in_edx;
-    t7 = (M4fRotateInOrder(-36, 0x0u, (*out_ecx), arg1, cow_f2bits(d6), cow_f2bits(d5), cow_f2bits(d4), cow_f2bits(d3), cow_f2bits(d2), cow_f2bits(d1), arg5, cow_f2bits(d6), cow_f2bits(d5), cow_f2bits(d4), cow_f2bits(d3), cow_f2bits(d2), cow_f2bits(d1), pnx_st, pnx_top, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    t7 = (M4fRotateInOrder(-36, 0x0u, (*out_ecx), cow_f2bits(d3), cow_f2bits(d1), arg5, arg1, cow_f2bits(d5), cow_f2bits(d2), cow_f2bits(d1), arg5, cow_f2bits(d6), cow_f2bits(d5), cow_f2bits(d4), cow_f2bits(d3), cow_f2bits(d2), cow_f2bits(d1), pnx_st, pnx_top, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
     t8 = (uint32_t)(*out_edx);
     *out_edx = t8;
     return t7;

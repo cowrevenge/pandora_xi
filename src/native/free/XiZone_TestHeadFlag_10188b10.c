@@ -62,12 +62,12 @@ uint32_t XiZone_TestHeadFlag(uint32_t pnx_entry, struct o_10188b10_1 *self, uint
             break;
     }
 E_10188b10:;
-    if (((struct o_1017a3d0_v1 *)g_1065cb04)->f_1b4 == 0xb6u)
+    if (((struct o_10046380_v14 *)g_1065cb04)->f_1b4 == 0xb6u)
     {
         edx = g_1065cb04;
         goto L_10188b3c;
     }
-    eax = ((struct o_1017a3d0_v1 *)g_1065cb04)->f_1b4;
+    eax = ((struct o_10046380_v14 *)g_1065cb04)->f_1b4;
     edx = g_1065cb04;
 E_10188b23:;
     if (eax == 0x84u)
@@ -105,12 +105,12 @@ E_10188b4c:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_10188b4f:;
 E_10188b4f:;
-    if (((struct o_10188b10_v35 *)edx)->a_0[113].f_0 == 0)
+    if (((struct o_10188b10_v35 *)edx)->a_0[113] == 0)
     {
-        eax = ((struct o_10188b10_v35 *)edx)->a_0[113].f_0;
+        eax = ((struct o_10188b10_v35 *)edx)->a_0[113];
         goto L_10188b60;
     }
-    eax = ((struct o_10188b10_v35 *)edx)->a_0[113].f_0;
+    eax = ((struct o_10188b10_v35 *)edx)->a_0[113];
 E_10188b59:;
     if ((uintptr_t)self != eax)
     {

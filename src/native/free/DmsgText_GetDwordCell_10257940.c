@@ -16,10 +16,10 @@ extern uintptr_t DmsgText_GetDwordEntry(uintptr_t, uintptr_t, uintptr_t *);
 #else
 extern uintptr_t DmsgText_GetRowBase(uintptr_t, uintptr_t, uintptr_t *);
 #endif
-uintptr_t DmsgText_GetDwordCell(struct o_1007bb90_v29 *self, uintptr_t arg1, uint32_t arg2, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t DmsgText_GetDwordCell(struct o_10226390_0 *self, uintptr_t arg1, uint32_t arg2, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t edx;
-    struct o_10154a00_v19 *t1;
+    struct o_10154460_0 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -33,7 +33,7 @@ uintptr_t DmsgText_GetDwordCell(struct o_1007bb90_v29 *self, uintptr_t arg1, uin
     return 0u;
 L_10257955:;
     *out_edx = arg2;
-    t1 = ((struct o_10154a00_v19 *)DmsgText_GetRowBase((uintptr_t)self, arg1, out_edx));
+    t1 = ((struct o_10154460_0 *)DmsgText_GetRowBase((uintptr_t)self, arg1, out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
@@ -48,4 +48,4 @@ L_10257955:;
 #undef DmsgText_GetRowBase
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_GetDwordCell(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)DmsgText_GetDwordCell((struct o_1007bb90_v29 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define DmsgText_GetDwordCell(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)DmsgText_GetDwordCell((struct o_10226390_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

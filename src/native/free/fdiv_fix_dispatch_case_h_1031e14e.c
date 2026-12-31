@@ -2,11 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fdiv_fix_dispatch_case_h_1031e14e.h"
 
-void fdiv_fix_dispatch_case_h()
+uint32_t fdiv_fix_dispatch_case_h()
 {
 ;
 
     XI_TRAP(0x1031e151u, "int 6 reached");
     XI_TRAP(0x1031e151u, "no way on");
-    return;
+    return 0;
 }

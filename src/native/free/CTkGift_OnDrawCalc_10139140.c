@@ -6,7 +6,7 @@
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
 #include "CTkMouse_IsLockedByMenu_101262e0.h"
 
-void CTkGift_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t CTkGift_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -78,7 +78,7 @@ uint32_t eax;
                     *out_edi = (uint32_t)(uintptr_t)(self);
                     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-                    (CTkItemInfo_CTkItemInfo_open_or_reset(XI_CAST(struct CTkItemInfo *, (XI_GLOBAL(uint32_t, 0x10578204u))), eax, esi, 0x12u, 0u, eax, (*out_edx), (pnx_esp - 0x14u), out_eax), (*out_eax));
+                    CTkItemInfo_CTkItemInfo_open_or_reset(XI_CAST(struct CTkItemInfo *, (XI_GLOBAL(uint32_t, 0x10578204u))), 0u, eax, esi, 0x12u, eax, (*out_edx), (pnx_sp0_src - 0x24u), out_eax);
                     t5 = (*out_edx);
                     edx = t5;
                 }
@@ -92,7 +92,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
                     *out_edi = (uint32_t)(uintptr_t)(self);
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x10u;
-                    (CTkItemInfo_CTkItemInfo_open_or_reset(XI_CAST(struct CTkItemInfo *, (XI_GLOBAL(uint32_t, 0x10578204u))), 0xffffu, 0u, 0u, 0u, eax, (*out_edx), (pnx_esp - 0x14u), out_eax), (*out_eax));
+                    CTkItemInfo_CTkItemInfo_open_or_reset(XI_CAST(struct CTkItemInfo *, (XI_GLOBAL(uint32_t, 0x10578204u))), 0u, 0xffffu, 0u, 0u, eax, (*out_edx), (pnx_esp - 0x14u), out_eax);
                     t4 = (*out_edx);
                     edx = t4;
                 }
@@ -108,7 +108,7 @@ L_101391d9: ;
             eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578484u))) + (8));
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t7 = (CTkMouse_IsLockedByMenu((XI_GLOBAL(uint32_t, 0x104e1d4cu)), (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            t7 = (CTkMouse_IsLockedByMenu((XI_GLOBAL(uint32_t, 0x104e1d4cu)), (pnx_sp0_src - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t8 = (*out_edx);
             if ((uint8_t)t7 == 0u)
             {
@@ -163,13 +163,13 @@ L_101391d9: ;
     }
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101391ca: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, (XI_GLOBAL(uint32_t, 0x10578204u))), 0u, 0u, eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, (XI_GLOBAL(uint32_t, 0x10578204u))), 0u, 0u, eax, (*out_edx), (pnx_sp0_src - 0x1cu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_edx);
     edx = t6;
     goto L_101391d9;

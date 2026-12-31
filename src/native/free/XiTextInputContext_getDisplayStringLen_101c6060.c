@@ -12,7 +12,7 @@ uintptr_t XiTextInputContext_getDisplayStringLen(uint32_t pnx_entry, struct o_10
     uint32_t l_4;
 #endif
     uintptr_t eax;
-    uint32_t t1;
+    uintptr_t t1;
     switch (pnx_entry)
     {
         case 1:

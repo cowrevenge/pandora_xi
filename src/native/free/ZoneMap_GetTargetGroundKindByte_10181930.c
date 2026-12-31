@@ -60,7 +60,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t2) + (0));
     t5 = xi_ld32(XI_PTR(unsigned char *, t2) + (0));
-    t6 = (uint32_t)(uintptr_t)(VCalibrate2_fn_10181210((struct VCalibrate2 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t5, cow_f2bits((double)(float)d3), t4, 0x41200000u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x18u), cow_f2bits((double)(float)d3), 0x41200000u, pnx_st, pnx_top, 0u));
+    t6 = (uint32_t)(uintptr_t)(VCalibrate2_fn_10181210((struct VCalibrate2 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t5, cow_f2bits((double)(float)d3), t4, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x18u), cow_f2bits((double)(float)d3), 0x41200000u, pnx_st, pnx_top, 0u));
     t7 = (*out_edx);
     if ((uint8_t)t6 != 0u)
     {

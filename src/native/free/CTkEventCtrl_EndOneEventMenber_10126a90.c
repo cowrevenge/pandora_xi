@@ -114,7 +114,7 @@ E_10126afc:
 E_10126aff:
     t9 = (ecx & 0xffffff00u) | xi_ld8(self + (52));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    (CTkSpoolMsgBase_SpoolMsg(XI_CAST(unsigned char *, xi_ld32(self + (48))), eax, t9, loc_4, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    CTkSpoolMsgBase_SpoolMsg(XI_CAST(unsigned char *, xi_ld32(self + (48))), eax, t9, loc_4, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 L_10126b1e: ;
 E_10126b1e:
     if (xi_ld32(self + (32)) - 0x31u > 7u) goto L_10126b4c;

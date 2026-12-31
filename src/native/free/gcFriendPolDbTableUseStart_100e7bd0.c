@@ -9,6 +9,8 @@
 
 uint32_t gcFriendPolDbTableUseStart(uint32_t pnx_entry, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edi = 0u;
+
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x224u;
 uint32_t eax;
@@ -97,7 +99,7 @@ E_100e7c4c:
     *out_ecx = t8;
     *out_edx = t7;
     pnx_esp = pnx_sp0_src - 0x20cu;
-    t10 = (NetCellFont_AcquireIfFree(0xau, 0x100f19a0u, 0x100f19b0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (NetCellFont_AcquireIfFree(0xau, 0x100f19a0u, 0x100f19b0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     eax = t10;

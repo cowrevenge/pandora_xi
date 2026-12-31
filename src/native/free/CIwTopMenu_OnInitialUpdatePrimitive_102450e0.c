@@ -14,7 +14,7 @@
 extern uintptr_t CTkMenuCtrlData_GetDrawCtrlFrame(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkMenuCtrlData_GetDrawCtrlFrame(sp, ...) (CTkMenuCtrlData_GetDrawCtrlFrame)(__VA_ARGS__)
 #endif
-void CIwTopMenu_OnInitialUpdatePrimitive(uint32_t pnx_entry, struct o_102450e0_1 *self, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t CIwTopMenu_OnInitialUpdatePrimitive(uint32_t pnx_entry, struct o_102450e0_1 *self, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -55,20 +55,20 @@ E_102450e0:;
     eax = (uintptr_t)t3;
     edx = t4;
 E_102450f9:;
-    ((struct o_102450e0_v16 *)eax)->f_4c = (uint8_t)1u;
-    *out_eax = ((struct o_101ae600_v127 *)g_10662d40)->a_0[0].f_0;
+    ((struct o_1013e880_t32 *)eax)->f_4c = (uint8_t)1u;
+    *out_eax = ((struct o_100a1580_v12 *)g_10662d40)->a_0[0].f_0;
     *out_edx = edx;
-    t5 = ((struct o_101ae600_v127 *)g_10662d40)->a_0[0].f_0;
-    t6 = XI_CALL_AT(0, (uintptr_t)((struct o_102450e0_v18 *)t5)->f_28, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 9u, (uintptr_t)g_10662d40, (uintptr_t)2u, (uintptr_t)0u, (uintptr_t)5u, (uintptr_t)0x78u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0xau);
+    t5 = ((struct o_100a1580_v12 *)g_10662d40)->a_0[0].f_0;
+    t6 = XI_CALL_AT(0, (uintptr_t)((struct o_10017f10_v227 *)t5)->f_28, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 9u, (uintptr_t)g_10662d40, (uintptr_t)2u, (uintptr_t)0u, (uintptr_t)5u, (uintptr_t)0x78u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0xau);
     t7 = (*out_edx);
     eax = t6;
     edx = t7;
 E_10245118:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef CTkMenuCtrlData_GetDrawCtrlFrame
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CIwTopMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) (XI_SP(a2) CIwTopMenu_OnInitialUpdatePrimitive(((a0) == 0x102450f9u ? 1u : (a0) == 0x10245118u ? 2u : 0u), (struct o_102450e0_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define CIwTopMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) CIwTopMenu_OnInitialUpdatePrimitive(((a0) == 0x102450f9u ? 1u : (a0) == 0x10245118u ? 2u : 0u), (struct o_102450e0_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

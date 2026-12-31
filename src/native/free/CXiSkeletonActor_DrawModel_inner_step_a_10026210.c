@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CXiSkeletonActor_DrawModel_inner_step_a_10026210.h"
 
-void CXiSkeletonActor_DrawModel_inner_step_a(uint32_t param_1, struct o_10003710_v53 *param_2, uint32_t param_3, uint32_t param_4)
+void CXiSkeletonActor_DrawModel_inner_step_a(uint32_t param_1, struct o_10001e70_v183 *param_2, uint32_t param_3, uint32_t param_4)
 {
     g_10456e8c = param_1;
     g_10456e88 = (uintptr_t)param_2;
@@ -12,4 +12,4 @@ void CXiSkeletonActor_DrawModel_inner_step_a(uint32_t param_1, struct o_10003710
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiSkeletonActor_DrawModel_inner_step_a(a0, a1, a2, a3) CXiSkeletonActor_DrawModel_inner_step_a((a0), (struct o_10003710_v53 *)(uintptr_t)(a1), (a2), (a3))
+#define CXiSkeletonActor_DrawModel_inner_step_a(a0, a1, a2, a3) CXiSkeletonActor_DrawModel_inner_step_a((a0), (struct o_10001e70_v183 *)(uintptr_t)(a1), (a2), (a3))

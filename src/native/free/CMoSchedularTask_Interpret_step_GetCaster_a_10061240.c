@@ -21,7 +21,7 @@ double d9;
     uint32_t t7;
     uint32_t t8;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    CMoSchedularTask_do_ctor_P12YmParentTask((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, arg3, arg1, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    CMoSchedularTask_do_ctor_P12YmParentTask((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, arg3, arg1, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
     t1 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(0x1032bce8u));
     xi_st32(self + (52), (uint32_t)(0x1032bcccu));
@@ -29,7 +29,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st32(self + (124), (uint32_t)(arg4));
     *out_eax = arg4;
     *out_edx = t1;
-    t2 = (YmSchedulerTask_GetCaster_a(eax, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (YmSchedulerTask_GetCaster_a(eax, (pnx_sp0_src - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_edx);
     if (t2 != 0u)
     {

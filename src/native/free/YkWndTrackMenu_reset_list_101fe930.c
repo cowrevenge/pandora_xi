@@ -7,7 +7,7 @@
 #include "YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_101fe760.h"
 #include "YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b_101fe650.h"
 
-void YkWndTrackMenu_reset_list(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndTrackMenu_reset_list(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -108,7 +108,7 @@ E_101fe967:
     *out_edi = edi;
     *out_eax = t8;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t10 = (YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t9, t8, 1u, edx, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t10 = YkWndList_SetItem(XI_CAST(unsigned char *, arg1), t9, t8, 1u, edx, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_edx);
     if (xi_ld8(self + (18)) == 0u)
     {
@@ -127,7 +127,7 @@ E_101fe988:
         }
 E_101fe98a:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t12 = (YkWndList_SetCurPos(XI_CAST(unsigned char *, arg1), edi, 0u, 0u, eax, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t12 = YkWndList_SetCurPos(XI_CAST(unsigned char *, arg1), edi, 0u, 0u, eax, 0u, 0u, edi, edx, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
         t13 = (*out_edx);
         xi_st8(self + (18), (uint8_t)(0u));
         eax = t12;
@@ -138,5 +138,5 @@ E_101fe998:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return eax;
 }

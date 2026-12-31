@@ -5,7 +5,7 @@
 #include "fn_10026e90_10026e90.h"
 #include "sceVu0InnerProduct_10027530.h"
 
-void XiControlActor_BackJumpControl(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiControlActor_BackJumpControl(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
@@ -114,7 +114,7 @@ E_100aa25e:
     xi_st8(self + (260), (uint8_t)(0u));
     *out_esi = xi_ld32(pnx_sp0 + (-40));
     *out_edi = xi_ld32(pnx_sp0 + (-44));
-    return;
+    return eax;
 L_100aa27a: ;
 E_100aa27a:
     t12 = xi_ld32(self + (204));
@@ -157,7 +157,7 @@ E_100aa2e2:
     xi_st8(self + (260), (uint8_t)(0u));
     *out_esi = xi_ld32(pnx_sp0 + (-40));
     *out_edi = t20;
-    return;
+    return 0u;
 L_100aa2f8: ;
 E_100aa2f8:
     d21 = (double)arg_0x4;
@@ -168,7 +168,7 @@ E_100aa309:
     xi_st8(self + (260), (uint8_t)(0u));
     *out_esi = xi_ld32(pnx_sp0 + (-40));
     *out_edi = t22;
-    return;
+    return 0u;
 L_100aa31f: ;
 E_100aa31f:
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
@@ -203,5 +203,5 @@ E_100aa358:
     xi_stf32(XI_PTR(unsigned char *, edi) + (8), (float)((float)d29));
     *out_esi = xi_ld32(pnx_sp0 + (-40));
     *out_edi = xi_ld32(pnx_sp0 + (-44));
-    return;
+    return eax;
 }

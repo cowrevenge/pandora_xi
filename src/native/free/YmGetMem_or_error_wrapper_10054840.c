@@ -10,7 +10,7 @@ void YmGetMem_or_error_wrapper(uintptr_t param_1, uintptr_t in_esi, uintptr_t *o
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_1;
-    (XI_AT(-12) YmGetMem_or_error(0u, 0, (*out_ecx), (*out_eax), 1u, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-12) YmGetMem_or_error(0u, ((void *)(*out_ecx)), (*out_eax), 1u, 1u, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     g_1047d12c.f_0_4 = 1;
     return;
 }

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiSkeletonActor_bit_math_routine_100223e0.h"
 
-void XiSkeletonActor_bit_math_routine(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
+uint32_t XiSkeletonActor_bit_math_routine(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
 {
 uint32_t t1;
     uint32_t t10;
@@ -45,5 +45,5 @@ uint32_t t1;
     xi_st32(self + (124), (uint32_t)(t15));
     xi_st32(XI_PTR(unsigned char *, xi_ld32(self + (20))) + (0), (uint32_t)(arg1));
     *out_edx = t15;
-    return;
+    return arg1;
 }

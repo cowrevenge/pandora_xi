@@ -12,7 +12,7 @@
 #include "sqgxShapeBegin_1028b000.h"
 #include "sqshDraw_in_file_sqshDraw_102b3360.h"
 
-void game_in_file_sqshDraw_b(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t game_in_file_sqshDraw_b(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -125,7 +125,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    sqshDraw_in_file_sqshDraw(0u, XI_CAST(unsigned char *, ecx), eax, ebp, ebx, edi, edx, esi, ebp, ebx, edi, esi, pnx_esp, arg_0x4, arg_0x8, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ebp), (uint32_t *)(uintptr_t)(out_ebx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
+    return sqshDraw_in_file_sqshDraw(0u, XI_CAST(unsigned char *, ecx), eax, ebp, ebx, edi, edx, esi, ebp, ebx, edi, esi, pnx_esp, arg_0x4, arg_0x8, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ebp), (uint32_t *)(uintptr_t)(out_ebx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi));        
 L_102b3532: ;
 E_102b3532:
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, eax) + (68)) <= 0)
@@ -220,7 +220,7 @@ E_102b35b7:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t10 = (game_in_file_sqshCurves_a(XI_CAST(unsigned char *, (*out_ecx)), t9, ebx, esi, ebp, edi, ebx, edx, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t10 = (game_in_file_sqshCurves_a(XI_CAST(unsigned char *, (*out_ecx)), ebp, edi, t9, ebx, esi, ebx, edx, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if ((int32_t)esi <= 0)
@@ -325,7 +325,7 @@ E_102b3624:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t38;
-    return;
+    return t37;
 L_102b365f: ;
 E_102b365f:
     *out_eax = eax;
@@ -343,5 +343,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t41;
-    sq_debug_printf(t40, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    return sq_debug_printf(t40, (pnx_sp0_src - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));        
 }

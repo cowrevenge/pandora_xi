@@ -10,9 +10,9 @@ uintptr_t CXiControlActor_IsControlLock_Set(struct o_100aa8b0_0 *self, uint32_t 
     {
         goto L_100aa8c8;
     }
-    t1 = self->a_34[50].f_0 + 1u;
-    self->a_34[50].f_0 = t1;
-    return (uint32_t)t1;
+    t1 = self->a_34[50] + 1u;
+    self->a_34[50] = t1;
+    return (uint32_t)eax;
 L_100aa8c8:;
     if (((uint8_t)arg1) != 0u)
     {
@@ -20,14 +20,14 @@ L_100aa8c8:;
     }
     else
     {
-        if (((int32_t)self->a_34[50].f_0) <= 0)
+        if (((int32_t)self->a_34[50]) <= 0)
         {
-            eax = self->a_34[50].f_0;
+            eax = self->a_34[50];
         }
         else
         {
-            eax = self->a_34[50].f_0;
-            self->a_34[50].f_0 = (uint32_t)((uint32_t)eax - 1u);
+            eax = self->a_34[50];
+            self->a_34[50] = (uint32_t)((uint32_t)eax - 1u);
             eax = (uint32_t)eax - 1u;
         }
     }

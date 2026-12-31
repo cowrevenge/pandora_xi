@@ -22,7 +22,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = (*out_edx);
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t4 = (CYyModelDt_PrepareRenderStateSimple(t2, arg1, arg2, arg3, (pnx_esp - 0x14u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (CYyModelDt_PrepareRenderStateSimple(t2, arg1, arg2, arg3, (pnx_sp0_src - 0x14u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;

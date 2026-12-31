@@ -303,7 +303,7 @@ E_1003ed7c:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
 
-        t35 = (texture_find_by_name(XI_CAST(unsigned char *, esi + 0x38u), 0u, 0u, 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), eax, edi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t35 = (texture_find_by_name(XI_CAST(unsigned char *, esi + 0x38u), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, 0u, 0u, eax, edi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t36 = (*out_ecx);
         t37 = (*out_edx);
         eax = t35;
@@ -365,7 +365,7 @@ E_1003edd2:
         t46 = (XI_GLOBAL(uint32_t, 0x1047bba8u));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
 
-        t47 = (CMoVuElem_Draw(XI_CAST(unsigned char *, t46), 0u, t45, 4u, 0u, ebx, (pnx_esp - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t47 = (CMoVuElem_Draw(XI_CAST(unsigned char *, t46), 0u, 0u, t45, 4u, ebx, (pnx_esp - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t48 = (*out_ecx);
         t49 = (*out_edx);
         eax = t47;

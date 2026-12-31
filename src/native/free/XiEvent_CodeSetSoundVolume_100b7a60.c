@@ -36,7 +36,7 @@ extern void YmSoundElem_SetSystemVolume(uintptr_t, uintptr_t, uintptr_t, uintptr
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void XiEvent_CodeSetSoundVolume(struct o_100b34c0_0 *self, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void XiEvent_CodeSetSoundVolume(struct o_100afee0_0 *self, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -61,7 +61,7 @@ void XiEvent_CodeSetSoundVolume(struct o_100b34c0_0 *self, uintptr_t in_edx, dou
     uintptr_t t8;
     uintptr_t t9;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-8) XiEvent_getwork((uintptr_t)self, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
+    t1 = ((XI_AT(-24) XiEvent_getwork(2u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
     t2 = (*out_edx);
     if (self->f_20->a_1[self->f_256] == 0u)
     {
@@ -110,7 +110,7 @@ void XiEvent_CodeSetSoundVolume(struct o_100b34c0_0 *self, uintptr_t in_edx, dou
     {
         *out_eax = eax;
         *out_ecx = ecx;
-        t9 = ((XI_AT(-24) YmSoundElem_SetZoneVolume(edi, (void *)edx, edi, out_eax, out_edx)), (*out_eax));
+        t9 = (XI_AT(-24) YmSoundElem_SetZoneVolume(edi, (void *)edx, edi, out_eax, out_edx));
         t10 = (*out_ecx);
         t11 = (*out_edx);
         eax = t9;
@@ -143,4 +143,4 @@ void XiEvent_CodeSetSoundVolume(struct o_100b34c0_0 *self, uintptr_t in_edx, dou
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeSetSoundVolume(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a2) XiEvent_CodeSetSoundVolume((struct o_100b34c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define XiEvent_CodeSetSoundVolume(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a2) XiEvent_CodeSetSoundVolume((struct o_100afee0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

@@ -1,9 +1,20 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102054a0 */
 #define XI_TYPED
 #include "YkWndPartyLeader1_OnInitialUpdatePrimitive_102054a0.h"
-#include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
 #include "CTkMenuCtrlData_set_button_state_1011ae50.h"
 
+/* not converted yet: CTkMenuCtrlData_SetButtonHelpString */
+#ifdef XI_JUDGE32
+#include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
+#ifdef XI_STACK
+#define CTkMenuCtrlData_SetButtonHelpString(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15) (CTkMenuCtrlData_SetButtonHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
+#else
+#define CTkMenuCtrlData_SetButtonHelpString(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15) (CTkMenuCtrlData_SetButtonHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
+#endif
+#else
+extern void CTkMenuCtrlData_SetButtonHelpString(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define CTkMenuCtrlData_SetButtonHelpString(sp, ...) (CTkMenuCtrlData_SetButtonHelpString)(__VA_ARGS__)
+#endif
 /* not converted yet: get_font_by_index */
 #ifdef XI_JUDGE32
 #include "get_font_by_index_101c8c30.h"
@@ -21,7 +32,7 @@ void YkWndPartyLeader1_OnInitialUpdatePrimitive(struct o_102054a0_0 *self, uintp
     uint32_t **t1;
     uintptr_t t2;
     uint32_t t3;
-    struct o_102054a0_v13 *t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -44,8 +55,8 @@ void YkWndPartyLeader1_OnInitialUpdatePrimitive(struct o_102054a0_0 *self, uintp
     }
     *out_edi = arg1;
     *out_edx = edx;
-    t4 = self->f_8;
-    ((XI_AT(-20) CTkMenuCtrlData_set_button_state((struct o_1011adb0_0 *)t4, arg1, loc_c, out_eax, out_ecx, out_edx)), (*out_eax));
+    t4 = (uintptr_t)self->f_8;
+    ((XI_AT(-20) CTkMenuCtrlData_set_button_state((struct o_101190f0_0 *)t4, arg1, loc_c, out_eax, out_ecx, out_edx)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (((int32_t)arg3) < 0)
@@ -60,16 +71,17 @@ void YkWndPartyLeader1_OnInitialUpdatePrimitive(struct o_102054a0_0 *self, uintp
     t7 = XI_CALL_AT(-8, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)0xeu, (uintptr_t)arg3);
     t8 = (*out_edx);
     *out_edi = arg1;
-    ((XI_AT(-20) CTkMenuCtrlData_SetButtonHelpString((struct o_1011adb0_0 *)self->f_8, arg1, t7, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_edx)), (*out_eax));
+    (CTkMenuCtrlData_SetButtonHelpString(-20, (uintptr_t)self->f_8, arg1, t7, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_edx), (*out_eax));
     *out_edi = in_edi;
     return;
 L_102054ef:;
     *out_edi = arg1;
-    ((XI_AT(-20) CTkMenuCtrlData_SetButtonHelpString((struct o_1011adb0_0 *)self->f_8, arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_edx)), (*out_eax));
+    (CTkMenuCtrlData_SetButtonHelpString(-20, (uintptr_t)self->f_8, arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_edx), (*out_eax));
     *out_edi = in_edi;
     return;
 }
 
+#undef CTkMenuCtrlData_SetButtonHelpString
 #undef get_font_by_index
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsSemaphore_ctor_101b94b0.h"
 
-struct o_101a1250_9 *FsSemaphore_ctor(uint32_t pnx_entry, struct o_10177040_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t in_esi, struct o_10177040_0 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+struct o_101a07e0_v58 *FsSemaphore_ctor(uint32_t pnx_entry, struct o_1001b4e0_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t in_esi, struct o_1001b4e0_0 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -56,11 +56,11 @@ E_101b94b0:;
     }
 E_101b94da:;
     *out_esi = in_esi;
-    return (struct o_101a1250_9 *)self;
-    return ((struct o_101a1250_9 *)eax);
+    return (struct o_101a07e0_v58 *)self;
+    return ((struct o_101a07e0_v58 *)eax);
 }
 
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsSemaphore_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) FsSemaphore_ctor(((a0) == 0x101b94d4u ? 1u : (a0) == 0x101b94dau ? 2u : 0u), (struct o_10177040_0 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_10177040_0 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define FsSemaphore_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) FsSemaphore_ctor(((a0) == 0x101b94d4u ? 1u : (a0) == 0x101b94dau ? 2u : 0u), (struct o_1001b4e0_0 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_1001b4e0_0 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

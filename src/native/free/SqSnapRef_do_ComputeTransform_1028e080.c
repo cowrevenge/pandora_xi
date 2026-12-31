@@ -17,7 +17,7 @@ void SqSnapRef_do_ComputeTransform(uint32_t pnx_entry, uint32_t arg4, uint32_t a
     uint32_t pnx_callee_esi = 0u;
     uint32_t pnx_callee_of = 0u;
     uint32_t pnx_callee_pf = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     uint32_t pnx_callee_sf = 0u;
     uint32_t pnx_callee_zf = 0u;
@@ -73,7 +73,7 @@ E_1028e09e:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(arg2));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-    (SqBoneTransform_ComputeTransform(arg2, t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), pnx_callee_eax);
+    (SqBoneTransform_ComputeTransform((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg2, t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), pnx_callee_eax);
     if (esi != 0u)
     {
 E_1028e0c7:
@@ -88,7 +88,7 @@ E_1028e0c7:
         xi_st32(pnx_sp0 + (-56), (uint32_t)(t5));
         xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-40))));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-        (SqMatrixConnect_TransformVec3((uint32_t)(pnx_sp0_src + (uint32_t)(-40)), t5, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        (SqMatrixConnect_TransformVec3((uint32_t)(pnx_sp0_src + (uint32_t)(-40)), t5, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), pnx_callee_st, &pnx_callee_top, 0u), 0u);
     }
 E_1028e0f8:
     xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (28))) + (104), (uint32_t)(esi));

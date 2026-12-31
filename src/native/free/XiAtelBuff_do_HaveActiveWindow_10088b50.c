@@ -18,9 +18,9 @@ void XiAtelBuff_do_HaveActiveWindow(uint32_t pnx_sp0_src, uint32_t *out_eax, uin
       if (cVar1 != '\0') {
         *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
-      cVar1 = CTkInputCtrl_fn_10123a70(0x3e, 0xe, 1, (*out_edx), (pnx_esp - 0x14u), 0xe, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
-      if (((cVar1 == '\0') && (cVar1 = CTkInputCtrl_fn_10123a70(0x3f, 0x8b, 5, (*out_edx), (pnx_esp - 0x14u), 0x8b, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx), cVar1 == '\0')) &&
-         (cVar1 = CTkInputCtrl_fn_10123a70(0x3f, 0x8c, 5, (*out_edx), (pnx_esp - 0x14u), 0x8c, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx), cVar1 == '\0')) {
+      cVar1 = CTkInputCtrl_fn_10123a70(1, (uint32_t)((*out_eax)), 1, (*out_edx), (pnx_esp - 0x14u), 0xe, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
+      if (((cVar1 == '\0') && (cVar1 = CTkInputCtrl_fn_10123a70(5, (uint32_t)((*out_eax)), 5, (*out_edx), (pnx_esp - 0x14u), 0x8b, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx), cVar1 == '\0')) &&
+         (cVar1 = CTkInputCtrl_fn_10123a70(5, (uint32_t)((*out_eax)), 5, (*out_edx), (pnx_esp - 0x14u), 0x8c, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx), cVar1 == '\0')) {
         *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;

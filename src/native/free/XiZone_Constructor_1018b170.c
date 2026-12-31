@@ -11,7 +11,7 @@ void XiZone_Constructor(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, ui
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
 *out_esi = (*out_ecx);
 
@@ -143,8 +143,8 @@ void XiZone_Constructor(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, ui
 ;
       XI_GLOBAL(uint32_t, 0x1065cabcu) = (uint32_t)(0);
 ;
-      *out_eax = (ZoneMap_SetRecord(XI_CAST(unsigned char *, param_1), 275106392u, 275106392u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u);
-      *out_eax = (XiZone_XiZone_SetPtr1D8FromTable(XI_CAST(struct XiZone *, param_1), 0u), 0u);
+      *out_eax = ZoneMap_SetRecord(XI_CAST(unsigned char *, param_1), 275106392u, 275106392u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
+      *out_eax = XiZone_XiZone_SetPtr1D8FromTable(XI_CAST(struct XiZone *, param_1), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

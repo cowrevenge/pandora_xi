@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkMenuCtrlData_GetOrignalRect_1011a710.h"
 
-uint32_t CTkMenuCtrlData_GetOrignalRect(struct o_1011a710_0 *self, uintptr_t dest)
+uintptr_t CTkMenuCtrlData_GetOrignalRect(struct o_1011a710_0 *self, uintptr_t dest)
 {
     uint32_t v1;
     uint32_t v2;
@@ -15,4 +15,4 @@ uint32_t CTkMenuCtrlData_GetOrignalRect(struct o_1011a710_0 *self, uintptr_t des
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuCtrlData_GetOrignalRect(a0, a1) CTkMenuCtrlData_GetOrignalRect((struct o_1011a710_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define CTkMenuCtrlData_GetOrignalRect(a0, a1) ((uint32_t)(uintptr_t)CTkMenuCtrlData_GetOrignalRect((struct o_1011a710_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

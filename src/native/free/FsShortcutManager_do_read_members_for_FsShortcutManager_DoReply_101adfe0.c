@@ -8,7 +8,7 @@ void FsShortcutManager_do_read_members_for_FsShortcutManager_DoReply(uintptr_t *
 {
     uintptr_t pnx_callee_eax = 0u;
     char cVar1;
-    cVar1 = (FsTextInput_FsTextInput_read_members_for_FsShortcutManager_DoReply((struct o_101b5c70_0 *)((struct x_FsPs2TextInput *)(*out_ecx)), &pnx_callee_eax), 0u);
+    cVar1 = (FsTextInput_FsTextInput_read_members_for_FsShortcutManager_DoReply((struct o_101ab820_v238 *)((struct x_FsPs2TextInput *)(*out_ecx)), &pnx_callee_eax), 0u);
     if (cVar1 == '\0')
     {
         *out_eax = 0;

@@ -27,7 +27,7 @@ uint32_t mojishadow_wrapper_c(uintptr_t arg5, uint32_t arg1, uintptr_t arg2, uin
         else
         {
             *out_edx = in_edx;
-            t1 = (XI_AT(-8) YkWndListItem_do_reset_thunk_a((struct o_10160e40_0 *)g_106218fc, arg5, 0u, 0u, 0u, edx, 0u, &pnx_callee_eax, out_edx));
+            t1 = (XI_AT(-8) YkWndListItem_do_reset_thunk_a((struct o_10161070_0 *)g_106218fc, arg5, 0u, 0u, 0u, edx, 0u, &pnx_callee_eax, out_edx));
             t2 = (*out_edx);
             if (t1 == 0)
             {

@@ -163,7 +163,7 @@ E_101145c3:
                     *out_edx = edx;
                     t7 = (XI_GLOBAL(uint32_t, 0x10662dccu));
                     pnx_esp = pnx_sp0_src - 0x34u;
-                    t8 = (TextInputFiles_FileMngSubmitPath3F4Kind1(t7, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), edi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t8 = (TextInputFiles_FileMngSubmitPath3F4Kind1(t7, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (pnx_sp0_src - 0x48u), edi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t9 = (*out_ecx);
                     t10 = (*out_edx);
                     if ((int32_t)t8 <= 0) goto L_10114610;

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "png_get_valid_102c2784.h"
 
-uint32_t png_get_valid(uint32_t arg0, struct o_100e70b0_0 *arg1, uint32_t arg2)
+uint32_t png_get_valid(uint32_t arg0, struct o_10033a70_1 *arg1, uint32_t arg2)
 {
     if (arg0 == 0u)
     {
@@ -18,4 +18,4 @@ uint32_t png_get_valid(uint32_t arg0, struct o_100e70b0_0 *arg1, uint32_t arg2)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_get_valid(a0, a1, a2) png_get_valid((a0), (struct o_100e70b0_0 *)(uintptr_t)(a1), (a2))
+#define png_get_valid(a0, a1, a2) png_get_valid((a0), (struct o_10033a70_1 *)(uintptr_t)(a1), (a2))

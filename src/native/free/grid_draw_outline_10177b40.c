@@ -87,7 +87,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x90u);
     *out_ebx = (in_ebx & 0xffffff00u) | (uint8_t)arg6;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-120));
     pnx_esp = pnx_sp0_src - 0x7cu;
-    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 3u, 4u, (uint32_t)(pnx_sp0_src + (uint32_t)(-120)), 0x18u, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0x18u, 3u, 4u, (uint32_t)(pnx_sp0_src + (uint32_t)(-120)), 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t17 = (*out_edx);
     if ((uint8_t)arg6 != 0u)
     {

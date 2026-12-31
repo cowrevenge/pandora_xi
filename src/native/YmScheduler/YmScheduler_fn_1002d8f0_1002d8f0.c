@@ -76,7 +76,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
         t13 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0x9eu, 4u, 0u, edi, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t14 = (*out_edx);
         pnx_esp = pnx_sp0_src - 0x8u;
-        (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t13), t14, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        YmTask_fn_100748f0(XI_CAST(struct YmTask *, t13), t14, (uint32_t *)(uintptr_t)(out_edx));
         t15 = (*out_edx);
         XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;

@@ -5,7 +5,7 @@
 void XiZone_SetCurrentArea(struct o_1018b8d0_0 *param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
     *out_eax = param_2;
-    param_1->f_1c0 = param_2;
+    param_1->a_0[112] = param_2;
     return;
 }
 

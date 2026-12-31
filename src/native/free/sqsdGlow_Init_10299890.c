@@ -1,25 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10299890.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10299890 */
+#define XI_TYPED
 #include "sqsdGlow_Init_10299890.h"
 #include "SqrdMaterial_Init_102a33b0.h"
 
-void sqsdGlow_Init(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqsdGlow_Init(struct o_10299890_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0xf0003));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0x102998e0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0x102998f0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0x10299930u));
-      (SqrdMaterial_Init(XI_CAST(uint32_t *, param_1 + 4u * (uint32_t)(5))), 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (76), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (80), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (84), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (88), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (92), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (96), (uint32_t)(1));
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    param_1->f_0 = 0xf0003;
+    param_1->f_8 = (uintptr_t)c_102998e0;
+    param_1->f_c = (uintptr_t)c_102998f0;
+    param_1->f_10 = (uintptr_t)c_10299930;
+    (SqrdMaterial_Init((struct o_102a33b0_0 *)(&param_1->p_14), &pnx_callee_eax, &pnx_callee_ecx), 0u);
+    param_1->f_4c = 0;
+    param_1->f_50 = 0;
+    param_1->f_54 = 0;
+    param_1->f_58 = 0;
+    param_1->f_5c = 0;
+    param_1->f_60 = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqsdGlow_Init(a0, a1, a2, a3) sqsdGlow_Init((struct o_10299890_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

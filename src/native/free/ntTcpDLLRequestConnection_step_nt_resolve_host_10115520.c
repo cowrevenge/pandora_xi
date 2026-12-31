@@ -32,7 +32,7 @@ void ntTcpDLLRequestConnection_step_nt_resolve_host(struct o_10115520_0 *param_1
         *out_eax = 0;
         return;
     }
-    iVar1 = (nt_resolve_host(-16, 0x0u, 0u, (uint32_t)(*out_ecx), (uintptr_t)(&param_1->p_2f0d4), (uintptr_t)(&param_1->f_4f1ac->p_20), param_1->f_4f1ac->f_120, (*out_edx), in_esi, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
+    iVar1 = (nt_resolve_host(-20, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&param_1->p_2f0d4), (uintptr_t)(&param_1->f_4f1ac->p_20), param_1->f_4f1ac->f_120, param_1->f_4f1ac->f_120, (*out_edx), in_esi, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
     if ((uint32_t)iVar1 < 0)
     {
         *out_eax = 0;

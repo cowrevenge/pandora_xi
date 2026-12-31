@@ -145,7 +145,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg2 & 0xfffeffffu));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t10));
-    (sqinSkinBuildBinary(0u, t10, esi, arg2 & 0xfffeffffu, ebx, ebx, in_edi, edx, esi, ebx, in_edi, esi, (pnx_esp - 0x14u), esi, arg2 & 0xfffeffffu, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (sqinSkinBuildBinary(0u, ebx, t10, arg2 & 0xfffeffffu, ebx, ebx, in_edi, edx, esi, ebx, in_edi, esi, (pnx_esp - 0x14u), esi, arg2 & 0xfffeffffu, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-16));
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edi = xi_ld32(pnx_sp0 + (-20));

@@ -18,6 +18,8 @@
 
 uint32_t CMoPathDriveActorTask_Update(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -358,7 +360,7 @@ E_1005ebf7:
     t38 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)));
                                 t39 = (*out_edx);
                                 *out_edx = t39;
-                                (PathDriveActorTask_fn_1005eec0(XI_CAST(uint32_t *, t38), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)))), 0u);
+                                (PathDriveActorTask_fn_1005eec0(XI_CAST(uint32_t *, t38), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), &pnx_callee_eax), 0u);
                                 t40 = (*out_edx);
                                 edx = t40;
                             }
@@ -430,7 +432,7 @@ E_1005ec61:
 E_1005ec67:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x48u;
-    t53 = (CMoSpline_ReleaseRef(eax + 0x30u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t53 = (CMoSpline_ReleaseRef(eax + 0x30u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     xi_st32(pnx_sp0 + (-76), (uint32_t)(1u));
     *out_edx = xi_ld32(self + (0));
     t54 = xi_ld32(self + (0));
@@ -496,7 +498,7 @@ E_1005eca1:
     xi_st32(pnx_sp0 + (-80), (uint32_t)(cow_f2bits(loc_44_f)));
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x48u;
-    ease_curve_evaluate(cow_f2bits(loc_44_f), eax, (pnx_esp - 0xcu), cow_f2bits(loc_44_f), pnx_st, pnx_top, 0u);
+    ease_curve_evaluate(eax, eax, (pnx_esp - 0xcu), cow_f2bits(loc_44_f), pnx_st, pnx_top, 0u);
     t57 = (*out_edx);
     d58 = xi_fpop(pnx_st, pnx_top);
     edx = t57;

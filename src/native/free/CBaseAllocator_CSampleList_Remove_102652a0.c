@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CBaseAllocator_CSampleList_Remove_102652a0.h"
 
-void CBaseAllocator_CSampleList_Remove(struct o_102652a0_0 *self, struct o_10049520_v14 *arg1, uintptr_t *out_edx)
+uintptr_t CBaseAllocator_CSampleList_Remove(struct o_102652a0_0 *self, struct o_100446a0_v307 *arg1, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t edx;
@@ -29,7 +29,7 @@ L_102652ad:;
     edx = (uintptr_t)(&((struct o_102652a0_v0 *)eax)->f_1c);
     eax = (uintptr_t)((struct o_102652a0_v0 *)eax)->f_1c;
     *out_edx = edx;
-    return;
+    return eax;
 L_102652bf:;
     t1 = arg1->f_1c;
     *((uintptr_t *)edx) = t1;
@@ -38,8 +38,8 @@ L_102652bf:;
     eax = t1;
 L_102652ce:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseAllocator_CSampleList_Remove(a0, a1, a2) CBaseAllocator_CSampleList_Remove((struct o_102652a0_0 *)(uintptr_t)(a0), (struct o_10049520_v14 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define CBaseAllocator_CSampleList_Remove(a0, a1, a2) ((uint32_t)(uintptr_t)CBaseAllocator_CSampleList_Remove((struct o_102652a0_0 *)(uintptr_t)(a0), (struct o_100446a0_v307 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

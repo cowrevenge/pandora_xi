@@ -14,7 +14,7 @@
 extern void D3DX_png_chunk_error(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define D3DX_png_chunk_error(sp, ...) (D3DX_png_chunk_error)(__VA_ARGS__)
 #endif
-void D3DX_png_check_chunk_name(struct o_102f7637_0 *arg1, uintptr_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
+void D3DX_png_check_chunk_name(struct o_102ef267_4 *arg1, uintptr_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -111,4 +111,4 @@ L_102f77e9:;
 #undef D3DX_png_chunk_error
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_check_chunk_name(a0, a1, a2, a3, a4, a5) (XI_SP(a4) D3DX_png_check_chunk_name((struct o_102f7637_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))
+#define D3DX_png_check_chunk_name(a0, a1, a2, a3, a4, a5) (XI_SP(a4) D3DX_png_check_chunk_name((struct o_102ef267_4 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))

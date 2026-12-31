@@ -12,7 +12,7 @@
 #else
 extern void CTkMenuMng_fn_10123ea0(void);
 #endif
-void CTkMenuMng_CTkMenuMng_CloseDrawMenu(struct o_1015e6e0_0 *self, uintptr_t arg4, uintptr_t arg5, struct o_1015e6e0_3 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CTkMenuMng_CTkMenuMng_CloseDrawMenu(struct o_1015e6e0_0 *self, uint32_t arg4, uint32_t arg5, struct o_1015e6e0_3 *arg1, uintptr_t arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -39,7 +39,7 @@ void CTkMenuMng_CTkMenuMng_CloseDrawMenu(struct o_1015e6e0_0 *self, uintptr_t ar
     }
     *out_eax = in_eax;
     *out_edx = in_edx;
-    t1 = (XI_AT(-4) CTkMenuCtrlData_CTkMenuCtrlData_SaveCursolInfo((struct o_10118830_0 *)arg1, edx, out_ecx, out_edx));
+    t1 = (XI_AT(-16) CTkMenuCtrlData_CTkMenuCtrlData_SaveCursolInfo((struct o_10118830_0 *)arg1, edx, out_ecx, out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (arg1->f_10 != 0xeu)
@@ -57,11 +57,11 @@ void CTkMenuMng_CTkMenuMng_CloseDrawMenu(struct o_1015e6e0_0 *self, uintptr_t ar
     }
     arg1->f_75 = (uint8_t)1u;
     *out_edx = edx;
-    return;
+    return eax;
 L_1015e710:;
     arg1->f_75 = (uint8_t)0u;
     *out_edx = edx;
-    return;
+    return eax;
 L_1015e719:;
     *out_eax = eax;
     *out_ecx = ecx;
@@ -95,7 +95,7 @@ L_1015e719:;
             {
                 eax = g_1057876c;
                 t9 = arg1->f_6f;
-                ((struct o_1007a600_v18 *)eax)->f_6a = (uint16_t)((uint16_t)(((struct o_1007a600_v18 *)eax)->f_6a - ((uint16_t)((uint32_t)((int8_t)t9)))));
+                ((struct o_10079810_v26 *)eax)->f_6a = (uint16_t)((uint16_t)(((struct o_10079810_v26 *)eax)->f_6a - ((uint16_t)((uint32_t)((int8_t)t9)))));
                 arg1->f_6f = (uint8_t)0u;
                 edx = ((uint32_t)edx & 0xffff0000u) | ((uint16_t)((uint32_t)((int8_t)t9)));
             }
@@ -112,24 +112,24 @@ L_1015e719:;
     arg1->f_75 = (uint8_t)((uint8_t)((uint32_t)ecx));
     *out_eax = eax;
     *out_edx = edx;
-    t10 = ((XI_AT(-16) NetCellFont_InvokeCallback7C(0u, (uintptr_t)arg1, edx, out_eax, out_ecx, out_edx)), (*out_eax));
+    t10 = (XI_AT(-16) NetCellFont_InvokeCallback7C(0u, (uintptr_t)arg1, edx, out_eax, out_ecx, out_edx));
     t11 = (*out_edx);
     *out_edx = t11;
-    return;
+    return t10;
 L_1015e77e:;
     arg1->f_75 = (uint8_t)0u;
     *out_eax = eax;
     *out_edx = edx;
-    t12 = ((XI_AT(-16) NetCellFont_InvokeCallback7C(0u, (uintptr_t)arg1, edx, out_eax, out_ecx, out_edx)), (*out_eax));
+    t12 = (XI_AT(-16) NetCellFont_InvokeCallback7C(0u, (uintptr_t)arg1, edx, out_eax, out_ecx, out_edx));
     t13 = (*out_edx);
     eax = t12;
     edx = t13;
 L_1015e788:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef CTkMenuMng_fn_10123ea0
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuMng_CTkMenuMng_CloseDrawMenu(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) CTkMenuMng_CTkMenuMng_CloseDrawMenu((struct o_1015e6e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1015e6e0_3 *)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define CTkMenuMng_CTkMenuMng_CloseDrawMenu(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a8) CTkMenuMng_CTkMenuMng_CloseDrawMenu((struct o_1015e6e0_0 *)(uintptr_t)(a0), (a1), (a2), (struct o_1015e6e0_3 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

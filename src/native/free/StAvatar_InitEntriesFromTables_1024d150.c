@@ -18,8 +18,8 @@ void StAvatar_InitEntriesFromTables(uint32_t pnx_sp0_src, uint32_t *out_eax, uin
     int iVar1;
     iVar1 = 0;
       do {
-        *out_eax = (StAvatar_SetEntryTransform(iVar1, xi_ld32(XI_PTR(unsigned char *, 0x1038930cu + 4u * (uint32_t)(iVar1))), xi_ld32(XI_PTR(unsigned char *, 0x10389320u + 4u * (uint32_t)(iVar1))), (pnx_esp - 0x10u), out_eax, out_edx), (*out_eax));
-        *out_eax = (StAvatar_SetEntryFlag2(iVar1, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10389304u)) + iVar1 * 4)), 0u, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+        *out_eax = (StAvatar_SetEntryTransform(iVar1, xi_ld32(XI_PTR(unsigned char *, 0x1038930cu + 4u * (uint32_t)(iVar1))), xi_ld32(XI_PTR(unsigned char *, 0x10389320u + 4u * (uint32_t)(iVar1))), (pnx_sp0_src - 0x14u), out_eax, out_edx), (*out_eax));
+        *out_eax = (StAvatar_SetEntryFlag2(iVar1, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10389304u)) + iVar1 * 4)), 0u, 0u, (pnx_sp0_src - 0x1cu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
         *out_eax = (StAvatar_SetEntryFlag(iVar1, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10389308u)) + iVar1 * 4)), &pnx_callee_ecx, out_edx), 0u);
         iVar1 = iVar1 + 1;
       } while (iVar1 < 5);

@@ -4,7 +4,7 @@
 #include "KzMotionQueList_KzMotionQueList_DeleteAll_f_1001b170.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 
-void XiSkeletonActor_XiSkeletonActor_SpeakStop(struct XiSkeletonActor *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiSkeletonActor_XiSkeletonActor_SpeakStop(struct XiSkeletonActor *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -26,8 +26,8 @@ uint32_t eax;
         edx = t2;
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t3 = (KzMotionQueList_KzMotionQueList_DeleteAll_f(XI_CAST(struct KzMotionQueList *, eax + 0x74u), 0x41000000u, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t3 = KzMotionQueList_KzMotionQueList_DeleteAll_f(XI_CAST(struct KzMotionQueList *, eax + 0x74u), 0x41000000u, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
         eax = t3;
     }
-    return;
+    return eax;
 }

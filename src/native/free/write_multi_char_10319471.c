@@ -26,7 +26,7 @@ uintptr_t write_multi_char(void *self, uint32_t *arg4, uintptr_t arg1, uintptr_t
     L_10319482:;
         *out_ecx = ecx;
         *out_edx = edx;
-        ((XI_AT(-20) write_char(arg1, (struct o_1031943c_1 *)arg3, arg4, eax, (*out_edx), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        ((XI_AT(-24) write_char(arg1, (struct o_1031943c_1 *)arg3, arg4, eax, (*out_edx), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         t1 = (uint32_t)(*out_ecx);
         t2 = (uint32_t)(*out_edx);
         if ((*arg4) == 0xffffffffu)

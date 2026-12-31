@@ -36,7 +36,7 @@ uint32_t eax;
                 {
                     edx = (uint8_t)xi_ld32(self + (312));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                    (XiAtelBuff_fn_10092710(0u, (struct XiAtelBuff *)(uintptr_t)(uintptr_t)(self), eax, in_esi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_esi), pnx_callee_eax);
+                    XiAtelBuff_fn_10092710(0u, (struct XiAtelBuff *)(uintptr_t)(uintptr_t)(self), eax, in_esi, in_esi, (pnx_sp0_src - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_esi);
                 }
             }
         }

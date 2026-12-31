@@ -53,7 +53,7 @@ L_10262d92:;
     }
     eax = (uintptr_t)arg1->f_8;
     *out_edx = (uintptr_t)(&arg2->f_8);
-    wide_string_copy_bounded((uintptr_t)ecx, (struct o_10065250_v113 *)(&arg2->f_8), ((struct o_10065250_v113 *)eax), 0x80u);
+    wide_string_copy_bounded((uintptr_t)ecx, (struct o_10004f10_18 *)(&arg2->f_8), ((struct o_10004f10_18 *)eax), 0x80u);
     t4 = (*out_edx);
     t5 = arg1->f_10;
     arg2->f_4 = t5;

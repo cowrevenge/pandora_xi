@@ -24,7 +24,7 @@ uint32_t gcItemUseSet(void *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, u
         goto L_100eb67b;
     }
     *out_ecx = (uintptr_t)self;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x37u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, 0x37u, out_eax, out_ecx, &pnx_callee_edx, 0x37u, 0x37u, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, 0x37u, out_eax, out_ecx, &pnx_callee_edx, 0x37u, 0u, 0u);
     t2 = (*out_ecx);
     if (t1 != 0)
     {
@@ -36,11 +36,11 @@ uint32_t gcItemUseSet(void *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, u
 L_100eb67b:;
     return (uint32_t)eax & 0xffffff00u;
 L_100eb67e:;
-    ((struct o_100eb5e0_v7 *)eax)->f_c = (uint16_t)((uint16_t)arg3);
-    ((struct o_100eb5e0_v7 *)eax)->f_4 = arg2;
-    ((struct o_100eb5e0_v7 *)eax)->f_e = (uint8_t)((uint8_t)arg1);
-    ((struct o_100eb5e0_v7 *)eax)->f_10 = 3u;
-    ((struct o_100eb5e0_v7 *)eax)->f_8 = 0u;
+    ((struct o_100eb660_v6 *)eax)->f_c = (uint16_t)((uint16_t)arg3);
+    ((struct o_100eb660_v6 *)eax)->f_4 = arg2;
+    ((struct o_100eb660_v6 *)eax)->f_e = (uint8_t)((uint8_t)arg1);
+    ((struct o_100eb660_v6 *)eax)->f_10 = 3u;
+    ((struct o_100eb660_v6 *)eax)->f_8 = 0u;
     *out_eax = eax;
     t3 = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0x14u, (uintptr_t)0u);
     return ((uint32_t)t3 & 0xffffff00u) | 1u;

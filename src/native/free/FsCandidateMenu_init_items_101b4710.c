@@ -33,11 +33,11 @@ L_101b471c:;
     ecx = 0x780u;
     while (ecx)
     {
-        ((struct o_101a1790_v4 *)edi)->f_0_4 = (uint32_t)eax;
+        ((struct o_1008a350_v69 *)edi)->f_0_4 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    ((struct o_101a1790_v4 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)((uint32_t)eax)));
+    ((struct o_1008a350_v69 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)((uint32_t)eax)));
     edi = (uint32_t)edi + (in_df ? (-1) : 1u);
     self->f_21cc = 0u;
     self->f_21e0 = (uint8_t)0u;

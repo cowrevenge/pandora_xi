@@ -19,6 +19,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = pnx_callee_eax;
     t3 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
-    (XiEvent_XiEvent_log_printf((struct XiEvent *)(uintptr_t)(uintptr_t)(self), t2, t1, t2, (pnx_esp - 0xcu)), 0u);
+    (XiEvent_XiEvent_log_printf((struct XiEvent *)(uintptr_t)(uintptr_t)(self), t2, t1, t2, (pnx_sp0_src - 0x10u)), 0u);
     return;
 }

@@ -46,7 +46,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
     t6 = xi_ld32(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t6));
     pnx_esp = pnx_sp0_src - 0x18u;
-    t7 = SqmoFrameChannel_in_file_sqmoFrameChannel_b_shared_step_a(t6, t3, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), in_edi, in_edi, in_esi, 0u, t6, in_edi, in_esi, (pnx_esp - 0x18u), t6, t3, pnx_st, pnx_top, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t7 = SqmoFrameChannel_in_file_sqmoFrameChannel_b_shared_step_a(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), t6, in_edi, in_edi, in_esi, 0u, t6, in_edi, in_esi, (pnx_sp0_src - 0x24u), t6, t3, pnx_st, pnx_top, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t7));
     return 0u;
 L_102514ab: ;

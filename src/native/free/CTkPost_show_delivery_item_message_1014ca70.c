@@ -44,7 +44,7 @@ uint32_t eax;
     *out_ecx = arg1 * 9u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x70u);
-    t1 = CTkPost_wraps_strncmp(esi, (pnx_esp - 0x8u));
+    t1 = CTkPost_wraps_strncmp(esi, (pnx_sp0_src - 0x64u));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 == 0u)
@@ -81,7 +81,7 @@ L_1014cb3a: ;
     t6 = (*out_ecx);
     xi_st32(pnx_sp0 + (-108), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-84))));
     pnx_esp = pnx_sp0_src - 0x5cu;
-    system_message_show_formatted(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-84)), in_df, in_ebp, edi, edx, esi, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    system_message_show_formatted(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-84)), in_df, in_ebp, edi, edx, esi, edi, esi, (pnx_sp0_src - 0x70u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 L_1014cb69: ;
     return;
 }

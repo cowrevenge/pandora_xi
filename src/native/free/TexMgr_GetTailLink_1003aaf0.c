@@ -7,8 +7,8 @@ void TexMgr_GetTailLink(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_e
 {
     uintptr_t iVar1;
     uintptr_t piVar2;
-    piVar2 = (uintptr_t)(TexMgr_GetField8((*out_ecx), out_eax), ((struct o_n7553 **)(*out_eax)));
-    for (iVar1 = (uintptr_t)(*((struct o_n7553 **)piVar2)); ((struct o_1003aaf0_v4 *)iVar1) != 0; iVar1 = (uintptr_t)((struct o_1003aaf0_v4 *)iVar1)->f_38)
+    piVar2 = (uintptr_t)(TexMgr_GetField8((*out_ecx), out_eax), ((struct o_n16274 **)(*out_eax)));
+    for (iVar1 = (uintptr_t)(*((struct o_n16274 **)piVar2)); ((struct o_1003aaf0_v4 *)iVar1) != 0; iVar1 = (uintptr_t)((struct o_1003aaf0_v4 *)iVar1)->f_38)
     {
         piVar2 = (uintptr_t)(&((struct o_1003aaf0_v4 *)iVar1)->f_38);
     }

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "c_D3DXVec2CatmullRom_102d6344.h"
 
-void c_D3DXVec2CatmullRom(struct o_10026f50_0 *arg4, struct o_10026f50_0 *arg5, struct o_10026f50_0 *arg1, struct o_10026f50_0 *arg2, struct o_10026f50_0 *arg3, float arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uintptr_t c_D3DXVec2CatmullRom(struct o_10026f50_0 *arg4, struct o_10026f50_0 *arg5, struct o_10026f50_0 *arg1, struct o_10026f50_0 *arg2, struct o_10026f50_0 *arg3, float arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d10;
@@ -32,8 +32,8 @@ void c_D3DXVec2CatmullRom(struct o_10026f50_0 *arg4, struct o_10026f50_0 *arg5, 
     d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d9 * ((double)arg5->f_4)) + xi_fr(pnx_fcw, ((double)arg_0x18) * ((double)arg4->f_4))) + xi_fr(pnx_fcw, d5 * ((double)arg3->f_4))) + xi_fr(pnx_fcw, d3 * ((double)arg2->f_4))) * d11);
     arg1->f_4 = (float)((float)d12);
     *out_edx = (uintptr_t)arg3;
-    return;
+    return (uintptr_t)arg1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define c_D3DXVec2CatmullRom(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) c_D3DXVec2CatmullRom((struct o_10026f50_0 *)(uintptr_t)(a0), (struct o_10026f50_0 *)(uintptr_t)(a1), (struct o_10026f50_0 *)(uintptr_t)(a2), (struct o_10026f50_0 *)(uintptr_t)(a3), (struct o_10026f50_0 *)(uintptr_t)(a4), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10))
+#define c_D3DXVec2CatmullRom(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)c_D3DXVec2CatmullRom((struct o_10026f50_0 *)(uintptr_t)(a0), (struct o_10026f50_0 *)(uintptr_t)(a1), (struct o_10026f50_0 *)(uintptr_t)(a2), (struct o_10026f50_0 *)(uintptr_t)(a3), (struct o_10026f50_0 *)(uintptr_t)(a4), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10)))

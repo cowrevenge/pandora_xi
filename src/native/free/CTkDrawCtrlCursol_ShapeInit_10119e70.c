@@ -3,7 +3,7 @@
 #include "CTkDrawCtrlCursol_ShapeInit_10119e70.h"
 #include "ShapeMng_FindShape_10120450.h"
 
-void CTkDrawCtrlCursol_ShapeInit(unsigned char *self, uint32_t in_esi, uint32_t pnx_sp0_src)
+uint32_t CTkDrawCtrlCursol_ShapeInit(unsigned char *self, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -43,7 +43,7 @@ uint32_t eax;
     edx = t3;
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
-    t4 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), eax, 0u, 0u, 0u, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t4 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), eax, 0u, 0u, 0u, edx, in_esi, (pnx_sp0_src - 0x2cu), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     xi_st32(self + (4), (uint32_t)(t4));
     if (t4 == 0u)
     {
@@ -62,7 +62,7 @@ L_10119eba: ;
     t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t5) + (0)) + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (32)) * 4u));
     t7 = xi_ld32(XI_PTR(unsigned char *, t5) + (0));
     xi_st32(self + (12), (uint32_t)(t6));
-    return;
+    return t7;
 L_10119edc: ;
     xi_st8(self + (48), (uint8_t)(0u));
     xi_st16(self + (46), (uint16_t)(0u));
@@ -71,5 +71,5 @@ L_10119edc: ;
     xi_st32(self + (12), (uint32_t)(t8));
     eax = t9;
 L_10119ef5: ;
-    return;
+    return eax;
 }

@@ -112,7 +112,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     xi_st32(pnx_sp0 + (-60), (uint32_t)(esi));
     arg_0x4 = (uint32_t)(t2);
     pnx_esp = pnx_sp0_src - 0x20u;
-    (sqshQuadMeshCalcVertexIndices_in_file_sqshIndex(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), esi, 0x102b5880u, t3, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t2, ebx, edi, esi, (pnx_esp - 0x20u), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (sqshQuadMeshCalcVertexIndices_in_file_sqshIndex(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t2, 0x102b5880u, t3, t2, ebx, edi, esi, (pnx_esp - 0x20u), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t4 = xi_ld32(XI_PTR(unsigned char *, esi) + (52));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t4));
     t5 = xi_ld32(pnx_sp0 + (-8));
@@ -126,7 +126,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
     *out_edx = t6;
     pnx_esp = pnx_sp0_src - 0x3cu;
-    (sqshQuadMeshCalcVertexIndices_do_Create(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t7, t2, t6, t5, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x18u), t5, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (sqshQuadMeshCalcVertexIndices_do_Create(0u, t6, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t7, t2, ebp, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x18u), t5, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (76)) == 0u)

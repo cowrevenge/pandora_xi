@@ -10,7 +10,7 @@
 #else
 extern uintptr_t CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a(void);
 #endif
-void YkWndItemCtrlPost_OnDrawCalc(struct o_101498f0_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YkWndItemCtrlPost_OnDrawCalc(struct o_101498f0_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
@@ -41,22 +41,22 @@ void YkWndItemCtrlPost_OnDrawCalc(struct o_101498f0_0 *self, uint32_t in_eax, ui
     {
         eax = t1;
         edi = t1;
-        t3 = ((uint32_t)eax & 0xffff0000u) | ((struct o_101498f0_v2 *)edi)->f_2;
-        if (self->f_14 == ((uint16_t)t3) >> 0xfu)
+        t3 = ((uint32_t)eax & 0xffff0000u) | ((struct o_1008cd90_v762 *)edi)->f_2;
+        if (self->a_0[0].f_14 == ((uint16_t)t3) >> 0xfu)
         {
             eax = t3;
-            edx = self->f_14;
+            edx = self->a_0[0].f_14;
         }
         else
         {
             eax = t3;
-            edx = self->f_14;
+            edx = self->a_0[0].f_14;
             if (((int8_t)(((uint32_t)eax) >> 8u)) >= 0)
             {
-                ecx = self->f_8;
+                ecx = self->a_0[0].f_8;
                 *out_eax = (uint32_t)eax;
                 *out_edx = edx;
-                t6 = ((XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)ecx, 5u, 1u, edi, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+                t6 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)ecx, 5u, 1u, edi, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                 t7 = (*out_edx);
                 eax = t6;
                 edx = t7;
@@ -64,28 +64,28 @@ void YkWndItemCtrlPost_OnDrawCalc(struct o_101498f0_0 *self, uint32_t in_eax, ui
             }
             else
             {
-                ecx = self->f_8;
+                ecx = self->a_0[0].f_8;
                 *out_eax = (uint32_t)eax;
                 *out_edx = edx;
-                t4 = ((XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)ecx, 5u, 2u, edi, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+                t4 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)ecx, 5u, 2u, edi, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                 t5 = (*out_edx);
                 eax = t4;
                 edx = t5;
                 loc_c = 1u;
             }
             *out_eax = eax;
-            t8 = ((XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->f_8, 0xbu, loc_c, edi, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
-            t9 = ((struct o_101498f0_v2 *)edi)->f_2 >> 0xfu;
-            self->f_14 = t9;
+            t8 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 0xbu, loc_c, edi, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t9 = ((struct o_1008cd90_v762 *)edi)->f_2 >> 0xfu;
+            self->a_0[0].f_14 = t9;
             eax = t8;
             edx = t9;
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemCtrlPost_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) YkWndItemCtrlPost_OnDrawCalc((struct o_101498f0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define YkWndItemCtrlPost_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndItemCtrlPost_OnDrawCalc((struct o_101498f0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

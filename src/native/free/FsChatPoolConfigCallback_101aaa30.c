@@ -6,7 +6,7 @@ uint32_t FsChatPoolConfigCallback(uint32_t arg1, uint32_t arg2)
 {
     if (arg1 == 0x34u)
     {
-        ((struct o_100800a0_v3 *)g_10578158)->f_6404c = arg2;
+        g_10578158->f_6404c = arg2;
     }
     return 1u;
     return 0u;

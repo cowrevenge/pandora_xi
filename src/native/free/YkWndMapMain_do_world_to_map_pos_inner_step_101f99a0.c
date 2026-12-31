@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndMapMain_do_world_to_map_pos_inner_step_101f99a0.h"
 
-void YkWndMapMain_do_world_to_map_pos_inner_step(struct o_101f99a0_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uintptr_t *out_eax)
+void YkWndMapMain_do_world_to_map_pos_inner_step(struct o_10131b70_v282 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uintptr_t *out_eax)
 {
     *out_eax = param_2;
     uintptr_t psVar1;
@@ -30,4 +30,4 @@ void YkWndMapMain_do_world_to_map_pos_inner_step(struct o_101f99a0_0 *param_1, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndMapMain_do_world_to_map_pos_inner_step(a0, a1, a2, a3, a4, a5, a6, a7) YkWndMapMain_do_world_to_map_pos_inner_step((struct o_101f99a0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7))
+#define YkWndMapMain_do_world_to_map_pos_inner_step(a0, a1, a2, a3, a4, a5, a6, a7) YkWndMapMain_do_world_to_map_pos_inner_step((struct o_10131b70_v282 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7))

@@ -66,7 +66,7 @@ E_10074388:;
     }
     edx = self->f_c;
 E_1007438f:;
-    if ((((struct o_100722c0_v231 *)eax)->f_24 & 0x7fu) != cow_f2bits(self->f_8))
+    if ((((struct o_10047ce0_v391 *)eax)->f_24 & 0x7fu) != cow_f2bits(self->f_8))
     {
         goto L_100743bf;
     }
@@ -82,13 +82,13 @@ E_100743aa:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_100743ae:;
 E_100743ae:;
-    if ((((struct o_100722c0_v231 *)eax)->f_24 & 0x7fu) != cow_f2bits(self->f_8))
+    if ((((struct o_10047ce0_v391 *)eax)->f_24 & 0x7fu) != cow_f2bits(self->f_8))
     {
-        edx = ((struct o_100722c0_v231 *)eax)->f_24 & 0x7fu;
+        edx = ((struct o_10047ce0_v391 *)eax)->f_24 & 0x7fu;
         eax = self->f_8;
         goto L_100743bf;
     }
-    edx = ((struct o_100722c0_v231 *)eax)->f_24 & 0x7fu;
+    edx = ((struct o_10047ce0_v391 *)eax)->f_24 & 0x7fu;
     eax = self->f_8;
 E_100743bb:;
     *out_edx = edx;

@@ -10,7 +10,7 @@ uintptr_t YkJpeg_YkJpeg_ctor_alt(uintptr_t *param_1, uintptr_t in_eax, uintptr_t
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *param_1 = (uintptr_t)c_10337e80;
-    return ((XI_AT(0) YkJpeg_YkJpeg_Dispose((struct o_101d0880_0 *)((struct o_101d08d0_3 *)(*out_ecx)), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    return ((XI_AT(0) YkJpeg_YkJpeg_Dispose((struct o_10111a60_v154 *)((struct o_10154cb0_1 *)(*out_ecx)), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     return 0u;
 }
 

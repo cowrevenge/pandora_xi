@@ -36,8 +36,8 @@ uintptr_t D3DX_prepare_for_output_pass(uint32_t pnx_entry, void *self, struct o_
     void *t3;
     uint32_t t4;
     uint32_t t5;
-    struct o_10003710_v53 *t6;
-    struct o_10003710_v53 *t7;
+    struct o_10001e70_v183 *t6;
+    struct o_10001e70_v183 *t7;
     uint32_t t8;
     uintptr_t t9;
     switch (pnx_entry)
@@ -337,7 +337,7 @@ E_102f6dde:;
         {
             edx = t11;
         E_102f6e79:;
-            if (((struct o_1011ba30_0 *)edi)->f_10 == 0u)
+            if (((struct o_10119110_v166 *)edi)->f_10 == 0u)
             {
             E_102f6e7e:;
                 *out_edx = edx;
@@ -358,7 +358,7 @@ E_102f6dde:;
             {
                 edx = t13;
             E_102f6e97:;
-                t14 = ((struct o_101952c0_0 *)edi)->f_8;
+                t14 = ((struct o_10065320_v1684 *)edi)->f_8;
                 *out_edx = edx;
                 XI_CALL_AT(-20, (uintptr_t)(*arg1->f_1a4), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t14);
                 t15 = (uint32_t)(*out_edx);
@@ -366,7 +366,7 @@ E_102f6dde:;
                 edx = t15;
             }
         E_102f6ea8:;
-            t16 = (-(((struct o_101952c0_0 *)edi)->f_8 != 0u)) & 3u;
+            t16 = (-(((struct o_10065320_v1684 *)edi)->f_8 != 0u)) & 3u;
             *out_edx = edx;
             XI_CALL_AT(-20, (uintptr_t)(*arg1->f_188), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t16);
             t17 = (uintptr_t)((void *)(*out_ecx));
@@ -381,7 +381,7 @@ E_102f6dde:;
     {
         edi = (uintptr_t)arg1->f_17c;
     E_102f6df2:;
-        ((struct o_101952c0_0 *)edi)->f_8 = (uint8_t)0u;
+        ((struct o_10065320_v1684 *)edi)->f_8 = (uint8_t)0u;
         *out_edx = in_edx;
         XI_CALL_AT(-20, (uintptr_t)(*arg1->f_1a4), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
         t1 = (uintptr_t)((void *)(*out_ecx));

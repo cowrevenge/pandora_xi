@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CBaseRenderer_GetSampleTimes_1025ee00.h"
 
-uintptr_t CBaseRenderer_GetSampleTimes(uint32_t pnx_entry, struct o_1025ee00_1 *self, struct o_10049520_v4 **arg1, struct o_10065dc0_0 *arg2, struct o_10065dc0_0 *arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_sf, struct o_1025ee00_1 *machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CBaseRenderer_GetSampleTimes(uint32_t pnx_entry, struct o_1025ee00_1 *self, struct o_1002b390_1 **arg1, struct o_10056160_v51 *arg2, struct o_10056160_v51 *arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_sf, struct o_1025ee00_1 *machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -19,10 +19,10 @@ uintptr_t CBaseRenderer_GetSampleTimes(uint32_t pnx_entry, struct o_1025ee00_1 *
     uint32_t edx;
     uint32_t of;
     uint32_t sf;
-    struct o_10049520_v4 *t1;
+    struct o_1002b390_1 *t1;
     uintptr_t t2;
     uint32_t t3;
-    struct o_100612b0_v22 *t4;
+    struct o_100611e0_v24 *t4;
     uintptr_t t5;
     uint32_t t6;
     switch (pnx_entry)
@@ -200,4 +200,4 @@ E_1025ee57:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseRenderer_GetSampleTimes(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a13) CBaseRenderer_GetSampleTimes(((a0) == 0x1025ee1fu ? 1u : (a0) == 0x1025ee29u ? 2u : (a0) == 0x1025ee2bu ? 3u : (a0) == 0x1025ee33u ? 4u : (a0) == 0x1025ee3fu ? 5u : (a0) == 0x1025ee46u ? 6u : (a0) == 0x1025ee57u ? 7u : 0u), (struct o_1025ee00_1 *)(uintptr_t)(a1), (struct o_10049520_v4 **)(uintptr_t)(a2), (struct o_10065dc0_0 *)(uintptr_t)(a3), (struct o_10065dc0_0 *)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (struct o_1025ee00_1 *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))
+#define CBaseRenderer_GetSampleTimes(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a13) CBaseRenderer_GetSampleTimes(((a0) == 0x1025ee1fu ? 1u : (a0) == 0x1025ee29u ? 2u : (a0) == 0x1025ee2bu ? 3u : (a0) == 0x1025ee33u ? 4u : (a0) == 0x1025ee3fu ? 5u : (a0) == 0x1025ee46u ? 6u : (a0) == 0x1025ee57u ? 7u : 0u), (struct o_1025ee00_1 *)(uintptr_t)(a1), (struct o_1002b390_1 **)(uintptr_t)(a2), (struct o_10056160_v51 *)(uintptr_t)(a3), (struct o_10056160_v51 *)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (struct o_1025ee00_1 *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

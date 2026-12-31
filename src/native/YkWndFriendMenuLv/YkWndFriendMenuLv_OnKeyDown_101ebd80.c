@@ -9,7 +9,7 @@
 #else
 extern uintptr_t YkWndFriendMenuLv_OnKeyDown_inner_step(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #endif
-void YkWndFriendMenuLv_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t YkWndFriendMenuLv_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
@@ -41,10 +41,10 @@ void YkWndFriendMenuLv_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_edx, 
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef YkWndFriendMenuLv_OnKeyDown_inner_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndFriendMenuLv_OnKeyDown(a0, a1, a2, a3, a4, a5) YkWndFriendMenuLv_OnKeyDown((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define YkWndFriendMenuLv_OnKeyDown(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)YkWndFriendMenuLv_OnKeyDown((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

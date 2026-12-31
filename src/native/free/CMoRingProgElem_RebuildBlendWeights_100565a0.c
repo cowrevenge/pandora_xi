@@ -10,7 +10,7 @@
 #include "StateBlock_ApplyTSS_1006af90.h"
 #include "fn_103134c6_103134c6.h"
 
-void CMoRingProgElem_RebuildBlendWeights(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CMoRingProgElem_RebuildBlendWeights(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -89,9 +89,9 @@ double d11;
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t2));
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x68u);
-        (DynVB_Reserve(XI_CAST(unsigned char *, (*out_ecx)), t1, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+        (DynVB_Reserve(XI_CAST(unsigned char *, (*out_ecx)), t1, (pnx_sp0_src - 0x58u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t3 = (*out_edx);
-        t4 = DynVB_Lock(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bba0u))), eax, ebx, edi, esi, ebx, edi, esi, (pnx_esp - 0x4u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t4 = DynVB_Lock(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bba0u))), eax, ebx, edi, esi, ebx, edi, esi, (pnx_sp0_src - 0x54u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         if ((int8_t)xi_ld8(self + (437)) <= 0)
         {
             eax = (t4 & 0xffffff00u) | xi_ld8(self + (437));
@@ -112,7 +112,7 @@ L_100565ff: ;
             *out_edx = edx;
             t5 = xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
             pnx_esp = pnx_sp0_src - 0x50u;
-            t6 = (Color_SetFromU32SwapRB(XI_CAST(unsigned char *, loc_40), t5, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t6 = Color_SetFromU32SwapRB(XI_CAST(unsigned char *, loc_40), t5, (uint32_t *)(uintptr_t)(out_edx));
             t7 = (*out_edx);
             t8 = xi_ld32(pnx_sp0 + (-64)) + 4u;
             xi_st32(pnx_sp0 + (-64), (uint32_t)(t8));
@@ -299,7 +299,7 @@ L_10056820: ;
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x50u;
-            t34 = (CMoVuElem_Draw(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bba0u))), esi, edi, 5u, 0u, ebx, (pnx_esp - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t34 = (CMoVuElem_Draw(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bba0u))), 0u, esi, edi, 5u, ebx, (pnx_esp - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t35 = (*out_edx);
             if (ebx != 1u)
             {
@@ -314,5 +314,5 @@ L_10056820: ;
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

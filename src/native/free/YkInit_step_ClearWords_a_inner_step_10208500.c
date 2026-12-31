@@ -5,9 +5,9 @@
 void YkInit_step_ClearWords_a_inner_step(struct o_10208500_0 *param_1)
 {
     param_1->f_8 = 0;
-    param_1->a_0[1].f_0 = 0;
+    param_1->f_4 = 0;
     param_1->f_c = 0;
-    param_1->a_0[0].f_0 = (uintptr_t)c_1033b28c;
+    param_1->f_0 = (uintptr_t)c_1033b28c;
     param_1->f_10 = 0xffffffff;
     param_1->f_14 = 0;
     param_1->f_1c = (uint16_t)0;

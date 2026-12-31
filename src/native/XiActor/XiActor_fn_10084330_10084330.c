@@ -12,7 +12,7 @@ extern uintptr_t XiAtelBuff_fn_10095790(uintptr_t, uintptr_t);
 uintptr_t XiActor_fn_10084330(struct o_1003b740_v3 *self, uintptr_t eax, uintptr_t in_eax, uintptr_t arg_0x4)
 {
     uintptr_t ecx = 0u;
-    ecx = self->a_34[15].f_0;
+    ecx = self->a_34[15];
     if (ecx == 0)
     {
         return (uint32_t)in_eax & 0xFFFFFF00u;

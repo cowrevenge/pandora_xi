@@ -1,8 +1,19 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10085c90 */
 #define XI_TYPED
 #include "CXiAtelActor_UnlinkCasterAttachments_10085c90.h"
-#include "YmAttachments_YmAttachments_OnDeleteCaster_1003b750.h"
 
+/* not converted yet: YmAttachments_YmAttachments_OnDeleteCaster */
+#ifdef XI_JUDGE32
+#include "YmAttachments_YmAttachments_OnDeleteCaster_1003b750.h"
+#ifdef XI_STACK
+#define YmAttachments_YmAttachments_OnDeleteCaster(sp, a0, a1, a2, a4) (YmAttachments_YmAttachments_OnDeleteCaster)((struct YmAttachments *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4))
+#else
+#define YmAttachments_YmAttachments_OnDeleteCaster(sp, a0, a1, a2, a4) (YmAttachments_YmAttachments_OnDeleteCaster)((struct YmAttachments *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4))
+#endif
+#else
+extern void YmAttachments_YmAttachments_OnDeleteCaster(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#define YmAttachments_YmAttachments_OnDeleteCaster(sp, ...) (YmAttachments_YmAttachments_OnDeleteCaster)(__VA_ARGS__)
+#endif
 void CXiAtelActor_UnlinkCasterAttachments(uint32_t pnx_entry, struct o_10085c90_1 *self, struct o_10085c90_2 *arg1, struct o_10085c90_3 *in_eax, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -14,7 +25,7 @@ void CXiAtelActor_UnlinkCasterAttachments(uint32_t pnx_entry, struct o_10085c90_
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t t1;
-    struct o_10085570_v2 *t2;
+    struct o_10053a00_v23 *t2;
     switch (pnx_entry)
     {
         case 1:
@@ -111,21 +122,22 @@ E_10085cb7:;
     t1 = ((struct o_10085c90_v29 *)eax)->f_2c;
     ((struct o_10085c90_v29 *)edx)->f_2c = t1;
     arg1->f_2c = 0u;
-    ((XI_AT(-12) YmAttachments_YmAttachments_OnDeleteCaster((struct o_1003b750_0 *)arg1, 0u, (uintptr_t)((struct o_10085c90_7 *)(*out_edx)), out_edx)), 0u);
+    (YmAttachments_YmAttachments_OnDeleteCaster(-12, (uintptr_t)arg1, 0u, (uintptr_t)((struct o_10085c90_7 *)(*out_edx)), out_edx), 0u);
     *out_esi = in_esi;
     return;
 L_10085cd1:;
 E_10085cd1:;
     t2 = ((struct o_10085c90_v37 *)eax)->f_2c;
-    self->f_68 = (struct o_n7197 *)t2;
+    self->f_68 = (struct o_100c4730_9 *)t2;
     arg1->f_2c = 0u;
-    ((XI_AT(-12) YmAttachments_YmAttachments_OnDeleteCaster((struct o_1003b750_0 *)arg1, 0u, (uintptr_t)((struct o_10085c90_7 *)(*out_edx)), out_edx)), 0u);
+    (YmAttachments_YmAttachments_OnDeleteCaster(-12, (uintptr_t)arg1, 0u, (uintptr_t)((struct o_10085c90_7 *)(*out_edx)), out_edx), 0u);
 L_10085ce7:;
 E_10085ce7:;
     *out_esi = in_esi;
     return;
 }
 
+#undef YmAttachments_YmAttachments_OnDeleteCaster
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

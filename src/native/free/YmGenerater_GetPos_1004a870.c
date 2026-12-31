@@ -119,7 +119,7 @@ L_1004a8d7: ;
     *out_eax = (uint16_t)t16;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     pnx_esp = pnx_sp0_src - 0x2cu;
-    t20 = occlusion_query_entry(XI_CAST(unsigned char *, arg4), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t18, cow_f2bits(d19), xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), 1u, 1u, 0u, edx, (pnx_esp - 0x28u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t20 = occlusion_query_entry(XI_CAST(unsigned char *, arg4), xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), 1u, 1u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t18, cow_f2bits(d19), edx, (pnx_esp - 0x28u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t21 = (*out_edx);
     if (t20 == 0u)
     {

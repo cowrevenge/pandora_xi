@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DXMatrixPerspectiveFovLH_102d847a.h"
 
-void D3DXMatrixPerspectiveFovLH(uint32_t arg1, uint32_t in_ebp, uint32_t pnx_sp0_src, float arg_0x8, float arg_0xc, float arg_0x10, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t D3DXMatrixPerspectiveFovLH(uint32_t arg1, uint32_t in_ebp, uint32_t pnx_sp0_src, float arg_0x8, float arg_0xc, float arg_0x10, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
@@ -41,5 +41,5 @@ double d1;
     xi_stf32(XI_PTR(unsigned char *, arg1) + (56), (float)((float)-d6));
     xi_stf32(XI_PTR(unsigned char *, arg1) + (60), (float)((float)0.0));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(8));
-    return;
+    return arg1;
 }

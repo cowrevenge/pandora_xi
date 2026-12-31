@@ -41,10 +41,10 @@ void TextInputFilesSubA_do_setBlockMode(struct o_1018eaa0_0 *self, uintptr_t in_
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
     self->f_0 = (uintptr_t)c_103368d0;
     *out_edx = in_edx;
     (FsBufferedLog_setBlockMode((struct o_100800a0_v5 *)self, 1u), 0u);
@@ -74,12 +74,12 @@ void TextInputFilesSubA_do_setBlockMode(struct o_1018eaa0_0 *self, uintptr_t in_
         edi = (uintptr_t)self->f_4;
         *out_eax = eax;
         *out_edx = edx;
-        t4 = (FsBufferedLog_write_page_to_file(-8, 0x0u, (uintptr_t)((struct o_1018eaa0_v4 *)edi), in_ebx, (uintptr_t)((struct o_1018eaa0_v4 *)edi), edx, in_esi, in_ebx, (uintptr_t)((struct o_1018eaa0_v4 *)edi), in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
-        t5 = (uint32_t)(*out_ecx);
-        t6 = (uint32_t)(*out_edx);
+        t4 = (FsBufferedLog_write_page_to_file(-12, 0x0u, (uintptr_t)((struct o_1018eaa0_v4 *)edi), in_ebx, (uintptr_t)((struct o_1018eaa0_v4 *)edi), edx, in_esi, in_ebx, (uintptr_t)((struct o_1018eaa0_v4 *)edi), in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         *out_edx = t6;
-        (XI_AT(-12) operator_delete((uintptr_t)((struct o_1018eaa0_v4 *)edi), out_eax, out_ecx));
-        t7 = (uint32_t)(*out_edx);
+        (XI_AT(-16) operator_delete((uintptr_t)((struct o_1018eaa0_v4 *)edi), out_eax, out_ecx));
+        t7 = (*out_edx);
         self->f_4 = 0;
         edx = t7;
     }

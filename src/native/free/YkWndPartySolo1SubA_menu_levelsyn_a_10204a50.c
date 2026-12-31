@@ -5,7 +5,7 @@
 #include "operator_delete_10311bf0.h"
 #include "send_0x077_group_change2_100e9420.h"
 
-void YkWndPartySolo1SubA_menu_levelsyn_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndPartySolo1SubA_menu_levelsyn_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -53,5 +53,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t6;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

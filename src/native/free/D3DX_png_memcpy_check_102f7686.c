@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_png_memcpy_check_102f7686.h"
 
-uintptr_t D3DX_png_memcpy_check(uint32_t arg4, struct o_10003710_v53 *arg2, struct o_10003710_v53 *arg3, uint32_t in_df, uintptr_t *out_edx)
+uintptr_t D3DX_png_memcpy_check(uint32_t arg4, struct o_10001e70_v183 *arg2, struct o_10001e70_v183 *arg3, uint32_t in_df, uintptr_t *out_edx)
 {
     uint32_t ecx;
     uintptr_t edi;
@@ -31,4 +31,4 @@ uintptr_t D3DX_png_memcpy_check(uint32_t arg4, struct o_10003710_v53 *arg2, stru
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_memcpy_check(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)D3DX_png_memcpy_check((a0), (struct o_10003710_v53 *)(uintptr_t)(a1), (struct o_10003710_v53 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4)))
+#define D3DX_png_memcpy_check(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)D3DX_png_memcpy_check((a0), (struct o_10001e70_v183 *)(uintptr_t)(a1), (struct o_10001e70_v183 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4)))

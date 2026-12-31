@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FFWCaInitQueryInfo_10103ec0.h"
 
-void FFWCaInitQueryInfo(struct o_10103ec0_0 *arg1)
+uintptr_t FFWCaInitQueryInfo(struct o_10103ec0_0 *arg1)
 {
     arg1->f_0 = 0u;
     arg1->f_20 = (uint16_t)0u;
@@ -24,8 +24,8 @@ void FFWCaInitQueryInfo(struct o_10103ec0_0 *arg1)
     arg1->f_4d = (uint8_t)0xffu;
     arg1->f_5c = 0u;
     arg1->f_64 = 0u;
-    return;
+    return (uintptr_t)arg1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaInitQueryInfo(a0) FFWCaInitQueryInfo((struct o_10103ec0_0 *)(uintptr_t)(a0))
+#define FFWCaInitQueryInfo(a0) ((uint32_t)(uintptr_t)FFWCaInitQueryInfo((struct o_10103ec0_0 *)(uintptr_t)(a0)))

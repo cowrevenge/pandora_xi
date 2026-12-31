@@ -66,7 +66,7 @@ void CTkSubWindow_DrawMP(uintptr_t self, uint32_t arg1, uintptr_t in_ebp, uintpt
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uint32_t t1;
     uintptr_t t10;
@@ -98,7 +98,7 @@ void CTkSubWindow_DrawMP(uintptr_t self, uint32_t arg1, uintptr_t in_ebp, uintpt
     *out_ecx = (uintptr_t)(&l_10);
     t2 = ((struct o_1014fa80_0 *)self)->f_14;
     t3 = ((struct o_1014fa80_0 *)self)->f_16;
-    t4 = ((uint32_t)fn_10312031(52, 0x0u, (*out_ecx), (uintptr_t)(&l_10), (uintptr_t)(&g_10352ff0), in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_10), (uintptr_t)(&g_10352ff0)));
+    t4 = ((uint32_t)fn_10312031(-48, 0x0u, (*out_ecx), (uintptr_t)(&l_10), (uintptr_t)(&g_10352ff0), in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_10), (uintptr_t)(&g_10352ff0)));
     t5 = ((void *)(*out_ecx));
     l_30 = 0x3f800000u;
     l_34 = 0x3f800000u;
@@ -110,7 +110,7 @@ void CTkSubWindow_DrawMP(uintptr_t self, uint32_t arg1, uintptr_t in_ebp, uintpt
     t7 = ((uint32_t)in_ebx & 0xffff0000u) | ((uint16_t)(t2 + 0x69u));
     l_48 = t7;
     *out_edx = (uintptr_t)(&l_10);
-    t8 = draw_string_right(-56, 0x0u, (uintptr_t)t5, t7, t6, (uintptr_t)(&l_10), 0x80808080u, 1u, 0x3f800000u, 0x3f800000u, in_ebx, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, t7, t6, 0x80808080u, 0x3f800000u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t7, t6, t6, 0x80808080u, 0u, t7, 0x3f800000u);
+    t8 = draw_string_right(-76, 0x0u, (uintptr_t)t5, 0x3f800000u, (uintptr_t)(&l_10), (uintptr_t)(&l_10), 0x80808080u, 1u, 0x3f800000u, 0x3f800000u, in_ebx, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, t7, t6, 0x80808080u, 0x3f800000u, 0x3f800000u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t7, t6, (uintptr_t)(&l_10), 0x80808080u, 0u, 0x3f800000u, 0x3f800000u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     l_24 = 0x80808080u;

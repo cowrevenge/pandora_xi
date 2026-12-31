@@ -25,17 +25,17 @@ void sqinShape_Clear(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, 
         {
             if (((struct o_102aeca0_0 *)param_1)->f_4 != 0)
             {
-                *out_eax = ((uint32_t)sqMemFree(-16, ((struct o_102aeca0_0 *)param_1)->f_4, (uintptr_t)(&g_103bf234), 0x48, 0u, out_eax, &pnx_callee_ecx, out_edx));
+                *out_eax = ((uint32_t)sqMemFree(-20, ((struct o_102aeca0_0 *)param_1)->f_4, (uintptr_t)(&g_103bf234), 0x48, 0u, out_eax, &pnx_callee_ecx, out_edx));
                 ((struct o_102aeca0_0 *)param_1)->f_4 = 0;
             }
             if (((struct o_102aeca0_0 *)param_1)->f_8 != 0)
             {
-                *out_eax = ((uint32_t)sqMemFree(-16, ((struct o_102aeca0_0 *)param_1)->f_8, (uintptr_t)(&g_103bf234), 0x49, 0u, out_eax, &pnx_callee_ecx, out_edx));
+                *out_eax = ((uint32_t)sqMemFree(-20, ((struct o_102aeca0_0 *)param_1)->f_8, (uintptr_t)(&g_103bf234), 0x49, 0u, out_eax, &pnx_callee_ecx, out_edx));
                 ((struct o_102aeca0_0 *)param_1)->f_8 = 0;
             }
         }
         ((struct o_102aeca0_0 *)param_1)->f_c_4 = (uint32_t)(((struct o_102aeca0_0 *)param_1)->f_c_4 & 0xfffffffe);
-        *out_eax = (XI_AT(-8) SqdfShape_in_file_sqdfShape_d(((void *)(*out_ecx)), param_1, (uint32_t)(*out_edx), &pnx_callee_ecx, out_edx));
+        *out_eax = (XI_AT(-12) SqdfShape_in_file_sqdfShape_d(((void *)(*out_ecx)), param_1, (uint32_t)(*out_edx), &pnx_callee_ecx, out_edx));
     }
     return;
 }

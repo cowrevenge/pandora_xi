@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void menu_statpup_OnInitialUpdatePrimitive(struct o_10207920_0 *param_1);
+void menu_statpup_OnInitialUpdatePrimitive(struct o_10145ba0_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define menu_statpup_OnInitialUpdatePrimitive(a0) menu_statpup_OnInitialUpdatePrimitive((struct o_10207920_0 *)(uintptr_t)(a0))
+#define menu_statpup_OnInitialUpdatePrimitive(a0) menu_statpup_OnInitialUpdatePrimitive((struct o_10145ba0_0 *)(uintptr_t)(a0))
 #endif

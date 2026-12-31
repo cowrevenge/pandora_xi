@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "ElemCurve_EvaluateEaseInOut_100547a0.h"
 
-uintptr_t ElemCurve_EvaluateEaseInOut(uint32_t pnx_entry, struct o_100547a0_1 *self, uintptr_t in_eax, struct o_10054500_10 *in_ecx, uint32_t in_fswx, uintptr_t machine_eax, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uintptr_t ElemCurve_EvaluateEaseInOut(uint32_t pnx_entry, struct o_100547a0_1 *self, uintptr_t in_eax, struct o_10003710_t3 *in_ecx, uint32_t in_fswx, uintptr_t machine_eax, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d2;
@@ -20,39 +20,39 @@ uintptr_t ElemCurve_EvaluateEaseInOut(uint32_t pnx_entry, struct o_100547a0_1 *s
         case 1:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_t3 *)(*out_edx));
             goto E_100547b4;
         case 2:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_t3 *)(*out_edx));
             goto E_100547c5;
         case 3:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_t3 *)(*out_edx));
             goto E_100547ca;
         case 4:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_t3 *)(*out_edx));
             goto E_100547cc;
         case 5:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_t3 *)(*out_edx));
             goto E_100547d9;
         case 6:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_t3 *)(*out_edx));
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
             goto E_100547f2;
         case 7:
             eax = machine_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_t3 *)(*out_edx));
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
             goto E_1005480f;
@@ -106,18 +106,18 @@ E_100547d9:;
     x0 = d4;
 E_100547f2:;
     d5 = xi_fr(pnx_fcw, x0 * x0);
-    *out_edx = (uintptr_t)((struct o_10054500_v64 *)edx);
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)g_1032961c) - xi_fr(pnx_fcw, xi_faddp(d5, d5))) * ((double)((struct o_10054500_v64 *)edx)->f_4)), xi_fr(pnx_fcw, ((double)((struct o_10054500_v64 *)ecx)->f_4) * xi_fr(pnx_fcw, xi_faddp(d5, d5))))));
+    *out_edx = (uintptr_t)((struct o_100277c0_0 *)edx);
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)g_1032961c) - xi_fr(pnx_fcw, xi_faddp(d5, d5))) * ((double)((struct o_100277c0_0 *)edx)->f_4)), xi_fr(pnx_fcw, ((double)((struct o_100277c0_0 *)ecx)->f_4) * xi_fr(pnx_fcw, xi_faddp(d5, d5))))));
     return eax;
 L_1005480f:;
 E_1005480f:;
     d6 = xi_fr(pnx_fcw, ((double)g_1032961c) - x0);
     d7 = xi_fr(pnx_fcw, d6 * d6);
-    *out_edx = (uintptr_t)((struct o_10054500_v64 *)edx);
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)g_1032961c) - xi_fr(pnx_fcw, xi_faddp(d7, d7))) * ((double)((struct o_10054500_v64 *)ecx)->f_4)), xi_fr(pnx_fcw, ((double)((struct o_10054500_v64 *)edx)->f_4) * xi_fr(pnx_fcw, xi_faddp(d7, d7))))));
+    *out_edx = (uintptr_t)((struct o_100277c0_0 *)edx);
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)g_1032961c) - xi_fr(pnx_fcw, xi_faddp(d7, d7))) * ((double)((struct o_100277c0_0 *)ecx)->f_4)), xi_fr(pnx_fcw, ((double)((struct o_100277c0_0 *)edx)->f_4) * xi_fr(pnx_fcw, xi_faddp(d7, d7))))));
     return eax;
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ElemCurve_EvaluateEaseInOut(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)ElemCurve_EvaluateEaseInOut(((a0) == 0x100547b4u ? 1u : (a0) == 0x100547c5u ? 2u : (a0) == 0x100547cau ? 3u : (a0) == 0x100547ccu ? 4u : (a0) == 0x100547d9u ? 5u : (a0) == 0x100547f2u ? 6u : (a0) == 0x1005480fu ? 7u : 0u), (struct o_100547a0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10054500_10 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11)))
+#define ElemCurve_EvaluateEaseInOut(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)ElemCurve_EvaluateEaseInOut(((a0) == 0x100547b4u ? 1u : (a0) == 0x100547c5u ? 2u : (a0) == 0x100547cau ? 3u : (a0) == 0x100547ccu ? 4u : (a0) == 0x100547d9u ? 5u : (a0) == 0x100547f2u ? 6u : (a0) == 0x1005480fu ? 7u : 0u), (struct o_100547a0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10003710_t3 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11)))

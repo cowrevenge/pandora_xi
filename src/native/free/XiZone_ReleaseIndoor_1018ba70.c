@@ -13,7 +13,7 @@ void XiZone_ReleaseIndoor(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_e
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (KO_fn_10178ac0(XI_CAST(struct KO *, (*out_ecx)), 1u, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    KO_fn_10178ac0(XI_CAST(struct KO *, (*out_ecx)), 1u, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_eax, out_edx);
       return;
 /* COW_LIFTED END */
 }

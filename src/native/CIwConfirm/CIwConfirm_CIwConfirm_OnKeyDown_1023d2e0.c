@@ -6,9 +6,9 @@
 #include "CTkMouse_fn_10037b30_10037b30.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void CIwConfirm_CIwConfirm_OnKeyDown(uint32_t pnx_entry, struct CIwConfirm *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CIwConfirm_CIwConfirm_OnKeyDown(uint32_t pnx_entry, struct CIwConfirm *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
@@ -73,24 +73,24 @@ E_1023d302:
     case 0x1023d385u: eax = (uint32_t)(int16_t)arg1 - 3u; edx = xi_ld8(XI_PTR(unsigned char *, 0x1023d398u + (uint32_t)(int16_t)arg1 - 3u)); goto L_1023d385;
     default: XI_TRAP(0x1023d30au, "switch");
     }
-    return;
+    return 0;
 L_1023d311: ;
 E_1023d311:
     *out_eax = (uint32_t)(int16_t)arg1 - 3u;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t18 = CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, 1u), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t18 = CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, 1u), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t19 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t19;
-    return;
+    return t18;
 L_1023d31a: ;
 E_1023d31a:
     if ((uint16_t)arg2 != 1u) goto L_1023d369;
 E_1023d324:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t2 = CTkInputCtrl_fn_10123a70(0x3fu, 0xa6u, 4u, (*out_edx), (pnx_esp - 0x14u), 0xa6u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = CTkInputCtrl_fn_10123a70(4u, (uint32_t)(((uint32_t)(int16_t)arg1 - 3u & 0xffff0000u) | (uint16_t)arg2), 4u, (*out_edx), (pnx_esp - 0x14u), 0xa6u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((uint8_t)t2 == 0u)
@@ -120,11 +120,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     self->field_0x34 = (uint32_t)(t5);
 ;
     *out_edx = t7;
-    t8 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t6), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t6), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t9;
-    return;
+    return t8;
 L_1023d353: ;
 E_1023d353:
     self->field_0x34 = (uint32_t)(eax - 1u);
@@ -132,21 +132,21 @@ E_1023d353:
     *out_eax = eax - 1u;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t10 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t10 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t11;
-    return;
+    return t10;
 L_1023d360: ;
 E_1023d360:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t12 = YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t12 = YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t13;
-    return;
+    return t12;
 L_1023d369: ;
 E_1023d369:
     t14 = ((uint32_t)(uintptr_t)self->field_0x8);
@@ -161,7 +161,7 @@ E_1023d369:
     *out_eax = t15;
     *out_edx = t14;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t16 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, 1u), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t16 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, 1u), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t17 = (*out_edx);
     eax = t16;
     edx = t17;
@@ -169,5 +169,5 @@ L_1023d385: ;
 E_1023d385:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

@@ -117,7 +117,7 @@ L_100e347e: ;
     *out_eax = t2;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x64u;
-    t3 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, t2, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, ecx), t2, 0u, 0u, 0u, eax, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if ((uint8_t)t3 == 1u)
@@ -145,7 +145,7 @@ L_100e34d4: ;
     *out_eax = eax;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x64u;
-    t11 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xb5u, 0u, 0u, (*out_ecx), edi, edx, edx, 0xb5u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t11 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_ecx), edi, edx, edx, 0xb5u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_ecx);
     if (t11 != 0u)
     {

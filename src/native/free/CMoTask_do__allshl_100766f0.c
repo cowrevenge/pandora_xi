@@ -11,9 +11,9 @@ uint32_t CMoTask_do__allshl(struct o_10064440_0 *arg1, uint32_t in_eax, uintptr_
     uint32_t edi;
     uintptr_t esi;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     if (arg1->f_0 == 0u)
     {
         ebx = 0u;
@@ -26,33 +26,33 @@ uint32_t CMoTask_do__allshl(struct o_10064440_0 *arg1, uint32_t in_eax, uintptr_
     esi = (uintptr_t)arg1;
     edi = 0u;
 L_10076704:;
-    t1 = free_allshl_10312a60(edi * 8u, (uint32_t)((int8_t)eax), (uint32_t)(((int32_t)((uint32_t)((int8_t)eax))) >> 0x1fu), out_edx);
-    t2 = (uint32_t)(*out_edx);
-    if (((struct o_10064440_v2 *)esi)[1].f_0 != 0u)
+    t1 = (uint32_t)free_allshl_10312a60(edi * 8u, (uint32_t)((int8_t)eax), (uint32_t)(((int32_t)((uint32_t)((int8_t)eax))) >> 0x1fu), out_edx);
+    t2 = (*out_edx);
+    if (((struct o_10004f10_v366 *)esi)[1].f_0 != 0u)
     {
-        eax = (t1 & 0xffffff00u) | ((struct o_10064440_v2 *)esi)[1].f_0;
+        eax = (t1 & 0xffffff00u) | ((struct o_10004f10_v366 *)esi)[1].f_0;
         ebx = ebx | t1;
-        ebp = ebp | t2;
-        esi = (uintptr_t)((((struct o_10064440_v2 *)esi) + (1)));
+        ebp = ebp | (uint32_t)t2;
+        esi = (uintptr_t)((((struct o_10004f10_v366 *)esi) + (1)));
         edi = edi + 1u;
         goto L_10076704;
     }
     ebx = ebx | t1;
-    ebp = ebp | t2;
+    ebp = ebp | (uint32_t)t2;
 L_10076721:;
     esi = 0u;
 L_10076723:;
-    t3 = free_allshl_10312a60(((uint32_t)esi) * 8u, 0x20u, 0u, out_edx);
-    t4 = (uint32_t)(*out_edx);
+    t3 = (uint32_t)free_allshl_10312a60(((uint32_t)esi) * 8u, 0x20u, 0u, out_edx);
+    t4 = (*out_edx);
     if (((int32_t)(((uint32_t)esi) + 1u)) < 8)
     {
         ebx = ebx | t3;
-        ebp = ebp | t4;
+        ebp = ebp | (uint32_t)t4;
         esi = ((uint32_t)esi) + 1u;
         goto L_10076723;
     }
     ebx = ebx | t3;
-    ebp = ebp | t4;
+    ebp = ebp | (uint32_t)t4;
     *out_edx = ebp;
     return ebx;
     return eax;

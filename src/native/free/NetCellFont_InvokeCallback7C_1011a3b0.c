@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "NetCellFont_InvokeCallback7C_1011a3b0.h"
 
-void NetCellFont_InvokeCallback7C(uint32_t pnx_entry, uintptr_t self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t NetCellFont_InvokeCallback7C(uint32_t pnx_entry, uintptr_t self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -46,8 +46,8 @@ E_1011a3b0:;
     }
 E_1011a3c8:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_InvokeCallback7C(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) NetCellFont_InvokeCallback7C(((a0) == 0x1011a3b7u ? 1u : (a0) == 0x1011a3c8u ? 2u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define NetCellFont_InvokeCallback7C(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) NetCellFont_InvokeCallback7C(((a0) == 0x1011a3b7u ? 1u : (a0) == 0x1011a3c8u ? 2u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

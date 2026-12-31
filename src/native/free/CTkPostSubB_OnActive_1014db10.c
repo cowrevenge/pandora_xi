@@ -5,7 +5,7 @@
 uintptr_t CTkPostSubB_OnActive(struct o_1014db10_0 *self, uint32_t arg1)
 {
     uintptr_t eax = 0u;
-    struct o_1014db10_v3 *ecx;
+    struct o_10143cb0_0 *ecx;
     if (((uint8_t)arg1) == 0u)
     {
         goto L_1014db35;
@@ -21,9 +21,9 @@ uintptr_t CTkPostSubB_OnActive(struct o_1014db10_0 *self, uint32_t arg1)
         goto L_1014db40;
     }
     eax = (uintptr_t)self->f_8;
-    ((struct o_1014db10_v3 *)eax)->f_63 = (uint8_t)1u;
+    ((struct o_10143cb0_0 *)eax)->f_63 = (uint8_t)1u;
     self->f_5c = (uint16_t)5u;
-    return (uintptr_t)((struct o_1014db10_v3 *)eax);
+    return (uintptr_t)((struct o_10143cb0_0 *)eax);
 L_1014db35:;
     if (self->f_8 == 0)
     {

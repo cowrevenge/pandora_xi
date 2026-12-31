@@ -7,7 +7,7 @@ void ScriptMacro_SetDwordValue(uintptr_t *in_eax, uintptr_t *out_ecx, uintptr_t 
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
-    ((XI_AT(-12) ScriptMacro_AssignTyped((struct o_100683d0_0 *)((struct o_10068380_v23 *)(*out_ecx)), in_eax, 0u, (uintptr_t)in_eax, (*out_edx), &pnx_callee_edx)), 0u);
+    (XI_AT(-12) ScriptMacro_AssignTyped((struct o_100683d0_0 *)((struct o_100556e0_1 *)(*out_ecx)), in_eax, 0u, (uintptr_t)in_eax, (*out_edx), &pnx_callee_edx));
     return;
 }
 

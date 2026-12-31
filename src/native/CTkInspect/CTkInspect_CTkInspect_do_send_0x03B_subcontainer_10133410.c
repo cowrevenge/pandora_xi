@@ -81,7 +81,7 @@ L_10133448: ;
     t11 = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
     *out_edx = t9;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t12 = CTkInspect_CTkInspect_do_GetSlotForEntry(0u, XI_PTRP(struct CTkInspect *, self), t11, t10, t9, in_ebp, ebx, in_edi, (*out_edx), in_esi, in_ebp, ebx, in_edi, in_esi, (pnx_esp - 0x10u), t9, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t12 = CTkInspect_CTkInspect_do_GetSlotForEntry(0u, XI_PTRP(struct CTkInspect *, self), t11, t10, t9, in_ebp, ebx, in_edi, (*out_edx), in_esi, in_ebp, ebx, in_edi, in_esi, (pnx_sp0_src - 0x1cu), t9, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if ((uint8_t)t12 != 0u)

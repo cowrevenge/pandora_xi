@@ -43,7 +43,7 @@ uint32_t send_0x077_group_change2(void *self, uint32_t arg1, uintptr_t arg2, uin
     eax = g_104dfd98;
     *out_eax = eax;
     *out_ecx = (uintptr_t)self;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x77u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), edi, (*out_edx), (*out_edx), 0x77u, out_eax, out_ecx, out_edx, 0x77u, 0x77u, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), edi, (*out_edx), (*out_edx), 0x77u, out_eax, out_ecx, out_edx, 0x77u, 0u, 0u);
     t2 = (*out_ecx);
     if (t1 == 0)
     {

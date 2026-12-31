@@ -27,7 +27,7 @@ extern uintptr_t sqMemPoolAlloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintp
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void sqmoMixerMotionSetEntrySize(uint32_t pnx_entry, struct o_102956b0_1 *arg1, uint32_t arg2, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void sqmoMixerMotionSetEntrySize(uint32_t pnx_entry, struct o_102956b0_1 *arg1, uintptr_t arg2, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -61,7 +61,7 @@ void sqmoMixerMotionSetEntrySize(uint32_t pnx_entry, struct o_102956b0_1 *arg1, 
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_102956b0_12 *)(*out_eax));
+            eax = (uintptr_t)((struct o_1027e1f0_v391 *)(*out_eax));
             ecx = (*out_ecx);
             in_edx = (*out_edx);
             esi = machine_esi;
@@ -76,7 +76,7 @@ void sqmoMixerMotionSetEntrySize(uint32_t pnx_entry, struct o_102956b0_1 *arg1, 
             *out_esi = l_c;
             goto E_102956c3;
         case 2:
-            eax = (uintptr_t)((struct o_102956b0_12 *)(*out_eax));
+            eax = (uintptr_t)((struct o_1027e1f0_v391 *)(*out_eax));
             ecx = (*out_ecx);
             in_edx = (*out_edx);
             esi = machine_esi;
@@ -91,7 +91,7 @@ void sqmoMixerMotionSetEntrySize(uint32_t pnx_entry, struct o_102956b0_1 *arg1, 
             *out_esi = l_c;
             goto E_102956ca;
         case 3:
-            eax = (uintptr_t)((struct o_102956b0_12 *)(*out_eax));
+            eax = (uintptr_t)((struct o_1027e1f0_v391 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
@@ -106,7 +106,7 @@ void sqmoMixerMotionSetEntrySize(uint32_t pnx_entry, struct o_102956b0_1 *arg1, 
             *out_esi = l_c;
             goto E_102956d0;
         case 4:
-            eax = (uintptr_t)((struct o_102956b0_12 *)(*out_eax));
+            eax = (uintptr_t)((struct o_1027e1f0_v391 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
@@ -121,7 +121,7 @@ void sqmoMixerMotionSetEntrySize(uint32_t pnx_entry, struct o_102956b0_1 *arg1, 
             *out_esi = l_c;
             goto E_102956dc;
         case 5:
-            eax = (uintptr_t)((struct o_102956b0_12 *)(*out_eax));
+            eax = (uintptr_t)((struct o_1027e1f0_v391 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
@@ -136,7 +136,7 @@ void sqmoMixerMotionSetEntrySize(uint32_t pnx_entry, struct o_102956b0_1 *arg1, 
             *out_esi = l_c;
             goto E_102956e5;
         case 6:
-            eax = (uintptr_t)((struct o_102956b0_12 *)(*out_eax));
+            eax = (uintptr_t)((struct o_1027e1f0_v391 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
@@ -151,7 +151,7 @@ void sqmoMixerMotionSetEntrySize(uint32_t pnx_entry, struct o_102956b0_1 *arg1, 
             *out_esi = l_c;
             goto E_102956ee;
         case 7:
-            eax = (uintptr_t)((struct o_102956b0_12 *)(*out_eax));
+            eax = (uintptr_t)((struct o_1027e1f0_v391 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
@@ -166,7 +166,7 @@ void sqmoMixerMotionSetEntrySize(uint32_t pnx_entry, struct o_102956b0_1 *arg1, 
             *out_esi = l_c;
             goto E_10295707;
         case 8:
-            eax = (uintptr_t)((struct o_102956b0_12 *)(*out_eax));
+            eax = (uintptr_t)((struct o_1027e1f0_v391 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
@@ -181,7 +181,7 @@ void sqmoMixerMotionSetEntrySize(uint32_t pnx_entry, struct o_102956b0_1 *arg1, 
             *out_esi = l_c;
             goto E_10295712;
         case 9:
-            eax = (uintptr_t)((struct o_102956b0_12 *)(*out_eax));
+            eax = (uintptr_t)((struct o_1027e1f0_v391 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
@@ -196,7 +196,7 @@ void sqmoMixerMotionSetEntrySize(uint32_t pnx_entry, struct o_102956b0_1 *arg1, 
             *out_esi = l_c;
             goto E_10295726;
         case 10:
-            eax = (uintptr_t)((struct o_102956b0_12 *)(*out_eax));
+            eax = (uintptr_t)((struct o_1027e1f0_v391 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
@@ -217,7 +217,7 @@ E_102956b0:;
     if (arg1->f_2c == 0)
     {
         eax = (uintptr_t)arg1->f_2c;
-        edx = (uint32_t)in_edx;
+        edx = in_edx;
         goto L_102956ee;
     }
     eax = (uintptr_t)arg1->f_2c;
@@ -265,7 +265,7 @@ E_102956e5:;
 L_102956ee:;
 E_102956ee:;
     *out_eax = eax;
-    t8 = ((uint32_t)sqMemPoolAlloc(-36, 0x0u, 1u, arg2 * 4u, (uintptr_t)(&g_103bb674), 0x2d1u, in_df, in_ebp, in_ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t8 = ((uint32_t)sqMemPoolAlloc(-36, 0x0u, 0x2d1u, 1u, (uint32_t)arg2 * 4u, (uintptr_t)(&g_103bb674), in_df, in_ebp, in_ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     eax = t8;
 E_10295707:;
     arg1->f_30 = eax;
@@ -305,4 +305,4 @@ E_10295731:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmoMixerMotionSetEntrySize(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a11) sqmoMixerMotionSetEntrySize(((a0) == 0x102956c3u ? 1u : (a0) == 0x102956cau ? 2u : (a0) == 0x102956d0u ? 3u : (a0) == 0x102956dcu ? 4u : (a0) == 0x102956e5u ? 5u : (a0) == 0x102956eeu ? 6u : (a0) == 0x10295707u ? 7u : (a0) == 0x10295712u ? 8u : (a0) == 0x10295726u ? 9u : (a0) == 0x10295731u ? 10u : 0u), (struct o_102956b0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define sqmoMixerMotionSetEntrySize(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a11) sqmoMixerMotionSetEntrySize(((a0) == 0x102956c3u ? 1u : (a0) == 0x102956cau ? 2u : (a0) == 0x102956d0u ? 3u : (a0) == 0x102956dcu ? 4u : (a0) == 0x102956e5u ? 5u : (a0) == 0x102956eeu ? 6u : (a0) == 0x10295707u ? 7u : (a0) == 0x10295712u ? 8u : (a0) == 0x10295726u ? 9u : (a0) == 0x10295731u ? 10u : 0u), (struct o_102956b0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

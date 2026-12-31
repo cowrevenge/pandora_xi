@@ -534,7 +534,7 @@ E_100a0926:
                             *out_ecx = t39;
                             *out_edx = t37;
                             pnx_esp = pnx_sp0_src - 0x34u;
-                            t40 = event_do_IsStateGroup3F(ebp, t39, t38, t37, t36, 0u, edi, esi, ebx, edi, esi, (pnx_esp - 0x1cu), t38, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                            t40 = event_do_IsStateGroup3F(0u, t37, 0u, ebp, t39, 0u, edi, esi, ebx, edi, esi, (pnx_esp - 0x1cu), t38, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                             t41 = (*out_ecx);
                             t42 = (*out_edx);
                             xi_st32(pnx_sp0 + (-24), (uint32_t)(t40));
@@ -692,7 +692,7 @@ E_100a0a57:
                                                                                                 xi_st32(pnx_sp0 + (-76), (uint32_t)(t59));
                                                                                                 *out_ebx = ebx;
                                                                                                 pnx_esp = pnx_sp0_src - 0x34u;
-                                                                                                event_do_IsStateGroup3F(t59, t58, ebx, t57, t56, 0u, edi, esi, ebx, edi, esi, (pnx_esp - 0x1cu), ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                                                                                                event_do_IsStateGroup3F(0u, t57, 0u, t59, t58, 0u, edi, esi, ebx, edi, esi, (pnx_esp - 0x1cu), ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                                                                                                 loc_1c = xi_ld32(pnx_sp0 + (-28));
                                                                                                 loc_20 = xi_ld32(pnx_sp0 + (-32));
                                                                                                 loc_14 = xi_ld32(pnx_sp0 + (-20));
@@ -795,7 +795,7 @@ E_100a0adc:
         xi_st32(pnx_sp0 + (-72), (uint32_t)(t65));
         xi_st32(pnx_sp0 + (-76), (uint32_t)(0x103d3c84u));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-        t66 = XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-36))), 0x103d3c84u, t65, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), 0u, 0u, eax, t65, eax, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t66 = XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-36))), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), 0u, 0u, 0x103d3c84u, t65, 0u, eax, t65, eax, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t67 = (*out_edx);
         eax = t66;
         edx = t67;

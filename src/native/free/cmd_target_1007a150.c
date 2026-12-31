@@ -42,7 +42,7 @@ uint32_t cmd_target(uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t i
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t edx;
@@ -54,7 +54,7 @@ uint32_t cmd_target(uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t i
     struct o_1007a150_v29 *t5;
     uintptr_t t6;
     uintptr_t t7;
-    uintptr_t t8;
+    uint32_t t8;
     uintptr_t t9;
     *out_edx = in_edx;
     t1 = YkMyroom_fn_101cbdf0(1u, in_eax);
@@ -65,9 +65,9 @@ uint32_t cmd_target(uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t i
         goto L_1007a1b1;
     }
     edx = t2;
-    t3 = ((struct o_100799d0_v0 *)g_103551e0)->f_4;
+    t3 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
     t4 = g_103551e0;
-    t5 = ((struct o_1007a150_v29 *)SeekIdByString(-28, 0x0u, t3, t3, 1u, 0u, 0u, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 1u, 0u, 0u, t3));
+    t5 = ((struct o_1007a150_v29 *)SeekIdByString(-28, 0x0u, t3, 0u, t3, 1u, 0u, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t3, 1u, 0u, 0u));
     t6 = (*out_edx);
     if (t5 != 0)
     {
@@ -92,7 +92,7 @@ L_1007a18f:;
         edx = t8;
         *out_edx = ((struct o_1007a150_v29 *)eax)->f_0;
         t9 = ((struct o_1007a150_v29 *)eax)->f_0;
-        CKaTarget_CheckValidChar(-28, g_1057876c, t9, edx, 1u, 0u, edx, 0u, 1u, t9);
+        CKaTarget_CheckValidChar(-28, g_1057876c, 0u, t9, 1u, 0u, t9, 0u, 1u, 0u);
         t10 = (*out_edx);
         edx = t10;
     }

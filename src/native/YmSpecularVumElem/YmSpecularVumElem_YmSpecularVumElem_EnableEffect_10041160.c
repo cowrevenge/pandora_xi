@@ -5,7 +5,7 @@
 #include "env_cubemap_spec_get_10044250.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void YmSpecularVumElem_YmSpecularVumElem_EnableEffect(uint32_t pnx_entry, struct YmSpecularVumElem *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmSpecularVumElem_YmSpecularVumElem_EnableEffect(uint32_t pnx_entry, struct YmSpecularVumElem *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -176,7 +176,7 @@ E_10041284:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t19;
-    return;
+    return t18;
 L_1004129a: ;
 E_1004129a:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(edx));
@@ -194,5 +194,5 @@ E_100412ab:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

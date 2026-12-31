@@ -5,7 +5,7 @@
 #include "CTkMouse_IsLockedByMenu_101262e0.h"
 #include "menu_cmbhwin_fn_101ec070_101ec070.h"
 
-void menu_cmbhwin_fn_101e2c30(struct menu_cmbhwin *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_cmbhwin_fn_101e2c30(struct menu_cmbhwin *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -115,5 +115,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
     *out_ebx = loc_c;
     *out_esi = loc_10;
     *out_edx = edx;
-    return;
+    return eax;
 }

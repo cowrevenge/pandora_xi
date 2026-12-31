@@ -160,7 +160,7 @@ E_10324a97:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    (free_mtold12_10325f1b(0u, XI_CAST(unsigned char *, (*out_ecx)), in_ebp - 0x5cu, t11, in_ebp - 0x40u, ebx, edi, esi, ebx, edi, esi, (pnx_esp - 0x10u), in_ebp - 0x5cu, in_ebp - 0x40u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
+    (free_mtold12_10325f1b(0u, XI_CAST(unsigned char *, (*out_ecx)), t11, t11, in_ebp - 0x40u, ebx, edi, esi, ebx, edi, esi, (pnx_esp - 0x10u), in_ebp - 0x5cu, in_ebp - 0x40u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t12 = (*out_edx);
     edx = t12;
 E_10324aa7:
@@ -245,7 +245,7 @@ E_10324b10:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_ebp - 0x40u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    (free_multtenpow12_1032657c(in_ebp - 0x40u, eax, t16, 0u, ebx, edi, edx, esi, (pnx_esp - 0x10u), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (free_multtenpow12_1032657c(in_ebp - 0x40u, t16, t16, 0u, ebx, edi, edx, esi, (pnx_esp - 0x10u), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_10324b1d:
     eax = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-54));
     edx = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-64));

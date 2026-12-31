@@ -11,7 +11,7 @@ void FsUserDataUninit(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (FsUserDataArchive_Destroy(0u, 0u, (*out_eax)), 0u);
+    (FsUserDataArchive_Destroy(0u, (*out_eax), (*out_eax)), 0u);
       return;
 /* COW_LIFTED END */
 }

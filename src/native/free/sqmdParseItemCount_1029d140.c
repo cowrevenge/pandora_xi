@@ -44,7 +44,7 @@ uint32_t sqmdParseItemCount(uint32_t pnx_entry, void *self, struct o_1029d140_2 
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_102795c0_v21 **)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct x_menu_conf1 **)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_1c;
@@ -52,10 +52,10 @@ uint32_t sqmdParseItemCount(uint32_t pnx_entry, void *self, struct o_1029d140_2 
     uintptr_t l_14;
     uintptr_t l_10;
     uintptr_t l_c;
-    struct o_102795c0_v21 *l_8;
+    struct x_menu_conf1 *l_8;
     uintptr_t l_4;
 #endif
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -68,53 +68,53 @@ uint32_t sqmdParseItemCount(uint32_t pnx_entry, void *self, struct o_1029d140_2 
     uintptr_t t14;
     uintptr_t t15;
     uintptr_t t16;
-    struct o_102795c0_v21 *t17;
+    struct x_menu_conf1 *t17;
     uintptr_t t18;
     void *t19;
     uintptr_t t2;
     uintptr_t t20;
-    struct o_102795c0_v21 *t21;
+    struct x_menu_conf1 *t21;
     uintptr_t t22;
     uintptr_t t23;
-    struct o_102795c0_v21 *t24;
+    struct x_menu_conf1 *t24;
     uintptr_t t25;
     void *t26;
-    struct o_102795c0_v21 *t27;
+    struct x_menu_conf1 *t27;
     uintptr_t t28;
     void *t29;
     uint32_t t3;
     uintptr_t t30;
-    struct o_102795c0_v21 *t31;
+    struct x_menu_conf1 *t31;
     uintptr_t t32;
     uintptr_t t33;
-    struct o_102795c0_v21 *t34;
+    struct x_menu_conf1 *t34;
     uintptr_t t35;
     void *t36;
     uintptr_t t37;
-    struct o_102795c0_v21 *t38;
+    struct x_menu_conf1 *t38;
     uintptr_t t39;
     uintptr_t t4;
     void *t40;
     uintptr_t t41;
-    struct o_102795c0_v21 *t42;
+    struct x_menu_conf1 *t42;
     uintptr_t t43;
     uintptr_t t44;
-    struct o_102795c0_v21 *t45;
+    struct x_menu_conf1 *t45;
     uintptr_t t46;
     void *t47;
-    struct o_102795c0_v21 *t48;
+    struct x_menu_conf1 *t48;
     uintptr_t t49;
     uintptr_t t5;
     void *t50;
     uintptr_t t51;
-    struct o_102795c0_v21 *t52;
+    struct x_menu_conf1 *t52;
     uintptr_t t53;
     uintptr_t t54;
-    struct o_102795c0_v21 *t55;
+    struct x_menu_conf1 *t55;
     uintptr_t t56;
     void *t57;
     uintptr_t t58;
-    struct o_102795c0_v21 *t59;
+    struct x_menu_conf1 *t59;
     uintptr_t t6;
     uintptr_t t60;
     uintptr_t t61;
@@ -277,7 +277,7 @@ E_1029d140:;
     l_c = (uintptr_t)(&l_4);
     *out_eax = (uintptr_t)(&l_4);
     *out_edx = in_edx;
-    t1 = (uint32_t)(XI_AT(-16) sqmdParseInt((uint32_t *)self, (uintptr_t)(&l_4), (uintptr_t)self, &pnx_callee_st, &pnx_callee_top, 0u));
+    t1 = (uint32_t)(XI_AT(-16) sqmdParseInt((uint32_t *)self, (uintptr_t)(&l_4), (uintptr_t)self, pnx_callee_st, &pnx_callee_top, 0u));
     t2 = (uintptr_t)((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) != 0u)
@@ -345,7 +345,7 @@ E_1029d1bd:;
     t17 = l_8;
     l_10 = (uintptr_t)t17;
     *out_eax = eax;
-    t18 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)t17, (uintptr_t)(&g_103b3ee4), 0u, (uintptr_t)t17, (uintptr_t)t17, out_ecx, out_edx);
+    t18 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)(&g_103b3ee4), (*out_eax), 0u, (uintptr_t)t17, (uintptr_t)t17, out_ecx, out_edx);
     t19 = ((void *)(*out_ecx));
     t20 = (*out_edx);
     if (t18 == 0)
@@ -360,7 +360,7 @@ E_1029d1d7:;
     t21 = l_8;
     l_10 = (uintptr_t)t21;
     *out_eax = (uintptr_t)t21;
-    t22 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)t21, (uintptr_t)(&g_103bca20), 0u, edx, (uintptr_t)t21, out_ecx, out_edx);
+    t22 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)(&g_103bca20), (*out_eax), 0u, edx, (uintptr_t)t21, out_ecx, out_edx);
     t23 = (*out_edx);
     if (t22 == 0)
     {
@@ -374,7 +374,7 @@ E_1029d1f1:;
     t24 = l_8;
     l_10 = (uintptr_t)t24;
     *out_eax = eax;
-    t25 = sqScript_TokenEquals(-20, (uintptr_t)t24, (uintptr_t)t24, (uintptr_t)(&g_103b3edc), 0u, edx, (uintptr_t)t24, out_ecx, out_edx);
+    t25 = sqScript_TokenEquals(-20, (uintptr_t)t24, (uintptr_t)(&g_103b3edc), (*out_eax), 0u, edx, (uintptr_t)t24, out_ecx, out_edx);
     t26 = ((void *)(*out_ecx));
     if (t25 == 0)
     {
@@ -388,7 +388,7 @@ E_1029d20b:;
     t27 = l_8;
     l_10 = (uintptr_t)t27;
     *out_eax = eax;
-    t28 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)t27, (uintptr_t)(&g_103bca18), 0u, (uintptr_t)t27, (uintptr_t)t27, out_ecx, out_edx);
+    t28 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)(&g_103bca18), (*out_eax), 0u, (uintptr_t)t27, (uintptr_t)t27, out_ecx, out_edx);
     t29 = ((void *)(*out_ecx));
     t30 = (*out_edx);
     if (t28 == 0)
@@ -403,7 +403,7 @@ E_1029d225:;
     t31 = l_8;
     l_10 = (uintptr_t)t31;
     *out_eax = (uintptr_t)t31;
-    t32 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)t31, (uintptr_t)(&g_103b3ecc), 0u, edx, (uintptr_t)t31, out_ecx, out_edx);
+    t32 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)(&g_103b3ecc), (*out_eax), 0u, edx, (uintptr_t)t31, out_ecx, out_edx);
     t33 = (*out_edx);
     if (t32 == 0)
     {
@@ -417,7 +417,7 @@ E_1029d23f:;
     t34 = l_8;
     l_10 = (uintptr_t)t34;
     *out_eax = eax;
-    t35 = sqScript_TokenEquals(-20, (uintptr_t)t34, (uintptr_t)t34, (uintptr_t)(&g_103bca10), 0u, edx, (uintptr_t)t34, out_ecx, out_edx);
+    t35 = sqScript_TokenEquals(-20, (uintptr_t)t34, (uintptr_t)(&g_103bca10), (*out_eax), 0u, edx, (uintptr_t)t34, out_ecx, out_edx);
     t36 = ((void *)(*out_ecx));
     t37 = (*out_edx);
     if (t35 == 0)
@@ -432,7 +432,7 @@ E_1029d259:;
     t38 = l_8;
     l_10 = (uintptr_t)t38;
     *out_eax = eax;
-    t39 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)t38, (uintptr_t)(&g_103b3ed4), 0u, (uintptr_t)t38, (uintptr_t)t38, out_ecx, out_edx);
+    t39 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)(&g_103b3ed4), (*out_eax), 0u, (uintptr_t)t38, (uintptr_t)t38, out_ecx, out_edx);
     t40 = ((void *)(*out_ecx));
     t41 = (*out_edx);
     if (t39 == 0)
@@ -447,7 +447,7 @@ E_1029d273:;
     t42 = l_8;
     l_10 = (uintptr_t)t42;
     *out_eax = (uintptr_t)t42;
-    t43 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)t42, (uintptr_t)(&g_103bca04), 0u, edx, (uintptr_t)t42, out_ecx, out_edx);
+    t43 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)(&g_103bca04), (*out_eax), 0u, edx, (uintptr_t)t42, out_ecx, out_edx);
     t44 = (*out_edx);
     if (t43 == 0)
     {
@@ -461,7 +461,7 @@ E_1029d28d:;
     t45 = l_8;
     l_10 = (uintptr_t)t45;
     *out_eax = eax;
-    t46 = sqScript_TokenEquals(-20, (uintptr_t)t45, (uintptr_t)t45, (uintptr_t)(&g_103bca00), 0u, edx, (uintptr_t)t45, out_ecx, out_edx);
+    t46 = sqScript_TokenEquals(-20, (uintptr_t)t45, (uintptr_t)(&g_103bca00), (*out_eax), 0u, edx, (uintptr_t)t45, out_ecx, out_edx);
     t47 = ((void *)(*out_ecx));
     if (t46 == 0)
     {
@@ -475,7 +475,7 @@ E_1029d2a7:;
     t48 = l_8;
     l_10 = (uintptr_t)t48;
     *out_eax = eax;
-    t49 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)t48, (uintptr_t)(&g_103bc9f8), 0u, (uintptr_t)t48, (uintptr_t)t48, out_ecx, out_edx);
+    t49 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)(&g_103bc9f8), (*out_eax), 0u, (uintptr_t)t48, (uintptr_t)t48, out_ecx, out_edx);
     t50 = ((void *)(*out_ecx));
     t51 = (*out_edx);
     if (t49 == 0)
@@ -490,7 +490,7 @@ E_1029d2c1:;
     t52 = l_8;
     l_10 = (uintptr_t)t52;
     *out_eax = (uintptr_t)t52;
-    t53 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)t52, (uintptr_t)(&g_103905fc), 0u, edx, (uintptr_t)t52, out_ecx, out_edx);
+    t53 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)(&g_103905fc), (*out_eax), 0u, edx, (uintptr_t)t52, out_ecx, out_edx);
     t54 = (*out_edx);
     if (t53 == 0)
     {
@@ -504,7 +504,7 @@ E_1029d2d7:;
     t55 = l_8;
     l_10 = (uintptr_t)t55;
     *out_eax = eax;
-    t56 = sqScript_TokenEquals(-20, (uintptr_t)t55, (uintptr_t)t55, (uintptr_t)(&g_103bc9f0), 0u, edx, (uintptr_t)t55, out_ecx, out_edx);
+    t56 = sqScript_TokenEquals(-20, (uintptr_t)t55, (uintptr_t)(&g_103bc9f0), (*out_eax), 0u, edx, (uintptr_t)t55, out_ecx, out_edx);
     t57 = ((void *)(*out_ecx));
     t58 = (*out_edx);
     if (t56 == 0)
@@ -519,7 +519,7 @@ E_1029d2ed:;
     t59 = l_8;
     l_10 = (uintptr_t)t59;
     *out_eax = eax;
-    t60 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)t59, (uintptr_t)(&g_1038a350), 0u, (uintptr_t)t59, (uintptr_t)t59, out_ecx, out_edx);
+    t60 = sqScript_TokenEquals(-20, (uintptr_t)((void *)ecx), (uintptr_t)(&g_1038a350), (*out_eax), 0u, (uintptr_t)t59, (uintptr_t)t59, out_ecx, out_edx);
     t61 = (*out_ecx);
     t62 = (*out_edx);
     if (t60 != 0)

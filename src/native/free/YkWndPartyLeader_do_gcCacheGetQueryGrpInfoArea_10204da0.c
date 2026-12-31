@@ -7,7 +7,7 @@
 #include "YkWndSearchList_OpenSearch_1020a9d0.h"
 #include "gcCacheGetQueryGrpInfoArea_100e1af0.h"
 
-void YkWndPartyLeader_do_gcCacheGetQueryGrpInfoArea(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndPartyLeader_do_gcCacheGetQueryGrpInfoArea(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -84,7 +84,7 @@ E_10204db5:
             *out_edx = t7;
             t8 = (XI_GLOBAL(uint32_t, 0x106643b4u));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-            t9 = (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, t8), 3u, esi, 0u, 0u, 0u, 0u, in_df, t6, in_ebp, in_ebx, in_edi, (*out_edx), esi, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+            t9 = YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, t8), 0u, 0u, 0u, 3u, esi, 0u, in_df, t6, in_ebp, in_ebx, in_edi, (*out_edx), esi, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t10 = (*out_ecx);
             t11 = (*out_edx);
             *out_edx = t11;
@@ -93,7 +93,7 @@ E_10204db5:
             t13 = (*out_edx);
             *out_edx = t13;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-            t14 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t12, 2u, eax, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t14 = TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t12, 2u, eax, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
             t15 = (*out_edx);
             eax = t14;
             edx = t15;
@@ -102,5 +102,5 @@ E_10204db5:
 E_10204dfc:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

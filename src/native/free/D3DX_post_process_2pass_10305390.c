@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_post_process_2pass_10305390.h"
 
-void D3DX_post_process_2pass(void *self, uint32_t arg5, uint32_t *arg6, uint32_t arg7, struct o_10305390_4 *arg1, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t D3DX_post_process_2pass(void *self, uint32_t arg5, uint32_t *arg6, uint32_t arg7, struct o_10305390_4 *arg1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t eax;
@@ -13,7 +13,7 @@ void D3DX_post_process_2pass(void *self, uint32_t arg5, uint32_t *arg6, uint32_t
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    struct o_10049520_v14 *t4;
+    struct o_100446a0_v307 *t4;
     uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
@@ -71,7 +71,7 @@ void D3DX_post_process_2pass(void *self, uint32_t arg5, uint32_t *arg6, uint32_t
         ((struct o_10305390_v14 *)esi)->f_18 = 0u;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

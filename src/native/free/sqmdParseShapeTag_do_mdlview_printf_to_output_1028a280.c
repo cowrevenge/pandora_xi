@@ -22,13 +22,13 @@ void sqmdParseShapeTag_do_mdlview_printf_to_output(uintptr_t param_1, uintptr_t 
     uintptr_t pnx_callee_edi = 0u;
     *out_eax = param_1;
     uintptr_t iVar1;
-    iVar1 = (mdlview_printf_to_output(-12, 0x0u, 0u, (*out_ecx), (*out_eax), (uintptr_t)(&g_1036bf68), in_cf, in_df, param_1, in_edi, in_of, in_pf, in_sf, in_zf, in_edi, &pnx_callee_ecx, &pnx_callee_edi, (*out_ecx), (*out_eax)), 0u);
+    iVar1 = (mdlview_printf_to_output(-12, 0x0u, (uintptr_t)((void *)(*out_ecx)), (*out_eax), (uintptr_t)(&g_1036bf68), (uintptr_t)(&g_1036bf68), in_cf, in_df, param_1, in_edi, in_of, in_pf, in_sf, in_zf, in_edi, &pnx_callee_ecx, &pnx_callee_edi, (*out_eax), (uintptr_t)(&g_1036bf68)), 0u);
     if (iVar1 == 0)
     {
         *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
         return;
     }
-    *out_eax = (XI_AT(-8) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)iVar1, 0u, (*out_edx), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
+    *out_eax = (XI_AT(-8) fn_10311f70(((void *)(*out_ecx)), (struct o_10311f70_1 *)iVar1, 0u, (*out_edx), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
     *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0xff & 0xffu));
     return;
 }

@@ -12,7 +12,7 @@
 #include "YmResource_YmResource_add_root_ref_10071f50.h"
 #include "texture_object_ctor_10039920.h"
 
-void KzBm2_check_version(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t KzBm2_check_version(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -84,7 +84,7 @@ E_1001d818:
     case 0x1001d84eu: edx = in_edx; loc_14 = in_esi; loc_18 = in_edi; goto L_1001d84e;
     default: XI_TRAP(0x1001d818u, "switch");
     }
-    return;
+    return 0;
 L_1001d81f: ;
 E_1001d81f:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(uintptr_t)(self));
@@ -123,7 +123,7 @@ E_1001d84e:
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     t13 = (XI_GLOBAL(uint32_t, 0x1047b970u));
-    t14 = (uint32_t)(uintptr_t)((TexMgr_FindByName(t13, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t14 = (uint32_t)(uintptr_t)((TexMgr_FindByName((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     if (t14 != 0u)
@@ -206,7 +206,7 @@ E_1001d8bc:
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));
     *out_edx = edx;
-    return;
+    return eax;
 L_1001d831: ;
 E_1001d831:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(uintptr_t)(self));

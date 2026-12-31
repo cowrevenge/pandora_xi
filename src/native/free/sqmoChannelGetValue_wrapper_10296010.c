@@ -3,7 +3,7 @@
 #include "sqmoChannelGetValue_wrapper_10296010.h"
 #include "sqmoChannelGetValue_10284f70.h"
 
-void sqmoChannelGetValue_wrapper(uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uintptr_t sqmoChannelGetValue_wrapper(uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -11,7 +11,7 @@ void sqmoChannelGetValue_wrapper(uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t 
     uintptr_t pnx_callee_esi = 0u;
     double d3;
     double d4;
-    struct o_101ee620_r *t1;
+    struct o_10062e80_v20 *t1;
     struct o_10296010_2 *t2;
     void *t5;
     t1 = ((struct o_10296010_2 *)arg_0x4)->f_28;
@@ -23,9 +23,8 @@ void sqmoChannelGetValue_wrapper(uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t 
     t5 = ((void *)arg_0x8);
     arg_0x8 = (uintptr_t)t5;
     *out_edx = (uintptr_t)t1;
-    (XI_AT(0) sqmoChannelGetValue(0u, t5, (struct o_10284f70_2 *)((struct o_101ee620_r *)arg_0x4), arg_0x8, (uintptr_t)t1, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
-    return;
+    return (XI_AT(0) sqmoChannelGetValue(0u, t5, (struct o_10056ef0_0 *)((struct o_10062e80_v20 *)arg_0x4), arg_0x8, (uintptr_t)t1, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmoChannelGetValue_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a1) sqmoChannelGetValue_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7)))
+#define sqmoChannelGetValue_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a1) sqmoChannelGetValue_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7))))

@@ -5,7 +5,7 @@
 #include "operator_delete_10311bf0.h"
 #include "se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_1024a370.h"
 
-void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_1024a7c0_3 *arg1, void *arg2, uintptr_t arg3, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, struct o_1024a7c0_13 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_1024a7c0_3 *arg1, void *arg2, uintptr_t arg3, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, struct o_1024a460_21 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -45,12 +45,12 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
     uintptr_t t23;
     uint32_t t24;
     uint32_t t25;
-    struct o_1024a7c0_v375 **t26;
-    struct o_1024a7c0_v375 *t27;
+    struct o_1024a460_v265 **t26;
+    struct o_1024a460_v265 *t27;
     uintptr_t t28;
     uintptr_t t29;
     uintptr_t t3;
-    struct o_1024a7c0_v375 *t30;
+    struct o_1024a460_v265 *t30;
     uintptr_t t31;
     uintptr_t t32;
     uintptr_t t33;
@@ -62,10 +62,10 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
     uint32_t t4;
     uint32_t t40;
     uintptr_t t41;
-    struct o_100ab510_4 *t42;
+    struct x_KaCompass *t42;
     uint32_t t43;
     uint32_t t44;
-    struct o_1024a7c0_13 *t45;
+    struct o_1024a460_21 *t45;
     uint32_t t46;
     uint32_t t47;
     uint32_t t48;
@@ -83,11 +83,11 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
     uint32_t t59;
     void *t6;
     uintptr_t t60;
-    struct o_1024a7c0_v517 *t61;
+    struct o_1024a460_v393 *t61;
     uintptr_t t62;
     uintptr_t t63;
     uintptr_t t64;
-    struct o_1024a7c0_v375 *t65;
+    struct o_1024a460_v265 *t65;
     uintptr_t t66;
     uintptr_t t67;
     uintptr_t t68;
@@ -951,12 +951,12 @@ E_1024a873:;
     if (((struct o_1001b0f0_v30 *)ebp)->f_4 != 0)
     {
     E_1024a878:;
-        if (((struct o_1024a7c0_v330 *)ebp)->f_3c != 0)
+        if (((struct o_1024a460_v219 *)ebp)->f_3c != 0)
         {
-            eax = ((struct o_1024a7c0_v330 *)ebp)->f_3c;
+            eax = ((struct o_1024a460_v219 *)ebp)->f_3c;
         E_1024a87f:;
             t14 = g_103291c8;
-            ((struct o_1024a7c0_v332 *)ebp)->f_48 = 0u;
+            ((struct o_1024a460_v221 *)ebp)->f_48 = 0u;
             *out_eax = eax;
             *out_edx = edx;
             t15 = XI_CALL_AT(-16, (uintptr_t)t14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)eax, (uintptr_t)0u);
@@ -981,7 +981,7 @@ E_1024a873:;
                 *out_eax = XI_CALL_AT(-16, (uintptr_t)ebx, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
                 t18 = (*out_ecx);
                 t19 = (*out_edx);
-                t20 = (uint32_t)((struct o_1024a7c0_v330 *)ebp)->f_3c;
+                t20 = (uint32_t)((struct o_1024a460_v219 *)ebp)->f_3c;
                 *out_eax = t20;
                 *out_edx = t19;
                 t21 = XI_CALL_AT(-16, (uintptr_t)esi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t18, (uintptr_t)t20, (uintptr_t)0u);
@@ -999,31 +999,31 @@ E_1024a873:;
             E_1024a8a6:;
             }
         E_1024a8a8:;
-            t24 = (uint32_t)((struct o_1024a7c0_v330 *)ebp)->f_3c;
+            t24 = (uint32_t)((struct o_1024a460_v219 *)ebp)->f_3c;
             *out_ecx = t24;
             *out_eax = XI_CALL_AT(-16, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t24);
             t25 = (uint32_t)(*out_ecx);
-            ((struct o_1024a7c0_v330 *)ebp)->f_3c = 0u;
+            ((struct o_1024a460_v219 *)ebp)->f_3c = 0u;
             ecx = t25;
         }
     E_1024a8b5:;
-        t26 = ((struct o_1024a7c0_v372 *)ebp)->f_4;
+        t26 = ((struct o_1024a460_v261 *)ebp)->f_4;
         *out_edx = (uintptr_t)(*t26);
         t27 = *t26;
         *out_eax = XI_CALL_AT(-16, (uintptr_t)t27->f_48, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)t26);
         t28 = (*out_ecx);
         t29 = (*out_edx);
-        if (((struct o_1024a7c0_v372 *)ebp)->f_4 == 0)
+        if (((struct o_1024a460_v261 *)ebp)->f_4 == 0)
         {
             ecx = t28;
         }
         else
         {
-            eax = (uintptr_t)((struct o_1024a7c0_v372 *)ebp)->f_4;
+            eax = (uintptr_t)((struct o_1024a460_v261 *)ebp)->f_4;
             edx = t29;
         E_1024a8c5:;
-            t30 = *((struct o_1024a7c0_v375 **)eax);
-            *out_eax = XI_CALL_AT(-16, (uintptr_t)t30->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t30, (uintptr_t)((struct o_1024a7c0_v375 **)eax));
+            t30 = *((struct o_1024a460_v265 **)eax);
+            *out_eax = XI_CALL_AT(-16, (uintptr_t)t30->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t30, (uintptr_t)((struct o_1024a460_v265 **)eax));
             t31 = (*out_ecx);
             ((struct o_1001b0f0_v30 *)ebp)->f_4 = 0u;
             ecx = t31;
@@ -1037,8 +1037,8 @@ E_1024a873:;
         {
             eax = *((uintptr_t *)ebp);
         E_1024a8d5:;
-            *out_eax = (uintptr_t)((struct o_1024a7c0_v375 **)eax);
-            t32 = XI_CALL_AT(-16, (uintptr_t)(*((struct o_1024a7c0_v375 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_1024a7c0_v375 **)eax));
+            *out_eax = (uintptr_t)((struct o_1024a460_v265 **)eax);
+            t32 = XI_CALL_AT(-16, (uintptr_t)(*((struct o_1024a460_v265 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_1024a460_v265 **)eax));
             *((uintptr_t *)ebp) = 0u;
             eax = t32;
         }
@@ -1112,10 +1112,10 @@ E_1024a9a9:;
     ((struct o_1024a7c0_v439 *)ebp)->f_7c = 0u;
     ((struct o_1024a7c0_v439 *)ebp)->f_c8 = 0u;
     *out_eax = (uint32_t)arg3 << 0xcu;
-    t42 = ((struct o_100ab510_4 *)(XI_AT(-24) Allocator_Generic(XI_ROOM(0x12u), out_eax, out_ecx, out_edx)));
+    t42 = ((struct x_KaCompass *)(XI_AT(-24) Allocator_Generic(XI_ROOM(0x12u), out_eax, out_ecx, out_edx)));
     t43 = (uint32_t)(*out_ecx);
     t44 = (uint32_t)(*out_edx);
-    t45 = ((struct o_1024a7c0_13 *)(XI_AT(-28) Allocator_Generic(XI_ROOM(0x24u), out_eax, out_ecx, out_edx)));
+    t45 = ((struct o_1024a460_21 *)(XI_AT(-28) Allocator_Generic(XI_ROOM(0x24u), out_eax, out_ecx, out_edx)));
     t46 = (uint32_t)(*out_ecx);
     t47 = (uint32_t)(*out_edx);
     if (t42 == 0)
@@ -1136,18 +1136,18 @@ E_1024a9a9:;
         if (ebx != 0)
         {
         E_1024a9e7:;
-            ((struct o_1024a7c0_v460 *)esi)->f_0 = (uint16_t)1u;
-            ((struct o_1024a7c0_v460 *)esi)->f_2 = (uint16_t)arg1->f_2a;
-            ((struct o_1024a7c0_v460 *)esi)->f_e = (uint16_t)arg1->f_2b;
-            ((struct o_1024a7c0_v460 *)esi)->f_c = (uint16_t)((uint16_t)((uint32_t)(((int32_t)((((uint32_t)arg1->f_2b) * arg1->f_2a) + (((uint32_t)(((int32_t)(((uint32_t)arg1->f_2b) * arg1->f_2a)) >> 0x1fu)) & 7u))) >> 3u)));
+            ((struct o_1024a460_v342 *)esi)->f_0 = (uint16_t)1u;
+            ((struct o_1024a460_v342 *)esi)->f_2 = (uint16_t)arg1->f_2a;
+            ((struct o_1024a460_v342 *)esi)->f_e = (uint16_t)arg1->f_2b;
+            ((struct o_1024a460_v342 *)esi)->f_c = (uint16_t)((uint16_t)((uint32_t)(((int32_t)((((uint32_t)arg1->f_2b) * arg1->f_2a) + (((uint32_t)(((int32_t)(((uint32_t)arg1->f_2b) * arg1->f_2a)) >> 0x1fu)) & 7u))) >> 3u)));
             t48 = (arg1->f_1c + arg1->f_20) & 0x7fffffffu;
-            t49 = ((struct o_1024a7c0_v460 *)esi)->f_c;
+            t49 = ((struct o_1024a460_v342 *)esi)->f_c;
             t50 = arg1->f_1c;
             t51 = arg1->f_20;
-            ((struct o_1024a7c0_v460 *)esi)->f_4 = t48;
+            ((struct o_1024a460_v342 *)esi)->f_4 = t48;
             t52 = t49 * ((t50 + t51) & 0x7fffffffu);
-            ((struct o_1024a7c0_v460 *)esi)->f_8 = t52;
-            ((struct o_1024a7c0_v460 *)esi)->f_10 = (uint16_t)0u;
+            ((struct o_1024a460_v342 *)esi)->f_8 = t52;
+            ((struct o_1024a460_v342 *)esi)->f_10 = (uint16_t)0u;
             edi = (uintptr_t)((struct o_1024a7c0_v483 *)ebx);
             eax = 0u;
             ecx = 9u;
@@ -1164,7 +1164,7 @@ E_1024a9a9:;
             t53 = g_1034a124;
             ((struct o_1024a7c0_v483 *)ebx)->f_20 = t53;
             t54 = g_106690f8;
-            ((struct o_1024a7c0_v483 *)ebx)->f_10 = (uintptr_t)((struct o_1024a7c0_v460 *)esi);
+            ((struct o_1024a7c0_v483 *)ebx)->f_10 = (uintptr_t)((struct o_1024a460_v342 *)esi);
             ((struct o_1024a7c0_v483 *)ebx)->f_4 = (uint32_t)(t54 | 0x500c0u);
             ((struct o_1024a7c0_v483 *)ebx)->f_8 = 0x30000u;
             *out_eax = (uintptr_t)g_106690f4;
@@ -1183,11 +1183,11 @@ E_1024a9a9:;
             else
             {
             E_1024aa9b:;
-                *out_eax = (uintptr_t)((struct o_1024a7c0_v513 *)ebp)->f_0;
-                *out_edx = (uintptr_t)(*((struct o_1024a7c0_v513 *)ebp)->f_0);
-                t60 = (uintptr_t)((struct o_1024a7c0_v513 *)ebp)->f_0;
-                t61 = *((struct o_1024a7c0_v513 *)ebp)->f_0;
-                t62 = XI_CALL_AT(-16, (uintptr_t)t61->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(&((struct o_1024a7c0_v513 *)ebp)->p_4), (uintptr_t)t60, (uintptr_t)(&g_1034185c), (uintptr_t)(&((struct o_1024a7c0_v513 *)ebp)->p_4));
+                *out_eax = (uintptr_t)((struct o_1024a460_v389 *)ebp)->f_0;
+                *out_edx = (uintptr_t)(*((struct o_1024a460_v389 *)ebp)->f_0);
+                t60 = (uintptr_t)((struct o_1024a460_v389 *)ebp)->f_0;
+                t61 = *((struct o_1024a460_v389 *)ebp)->f_0;
+                t62 = XI_CALL_AT(-16, (uintptr_t)t61->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(&((struct o_1024a460_v389 *)ebp)->p_4), (uintptr_t)t60, (uintptr_t)(&g_1034185c), (uintptr_t)(&((struct o_1024a460_v389 *)ebp)->p_4));
                 t63 = (*out_ecx);
                 t64 = (*out_edx);
                 if (((int32_t)t62) >= 0)
@@ -1201,18 +1201,18 @@ E_1024a9a9:;
                     ecx = t63;
                     edx = t64;
                 E_1024aab0:;
-                    if ((*((struct o_1024a7c0_v375 ***)ebp)) == 0)
+                    if ((*((struct o_1024a460_v265 ***)ebp)) == 0)
                     {
-                        eax = (uintptr_t)(*((struct o_1024a7c0_v375 ***)ebp));
+                        eax = (uintptr_t)(*((struct o_1024a460_v265 ***)ebp));
                     }
                     else
                     {
-                        eax = (uintptr_t)(*((struct o_1024a7c0_v375 ***)ebp));
+                        eax = (uintptr_t)(*((struct o_1024a460_v265 ***)ebp));
                     E_1024aab7:;
-                        *out_eax = (uintptr_t)((struct o_1024a7c0_v375 **)eax);
+                        *out_eax = (uintptr_t)((struct o_1024a460_v265 **)eax);
                         *out_edx = edx;
-                        t65 = *((struct o_1024a7c0_v375 **)eax);
-                        t66 = XI_CALL_AT(-16, (uintptr_t)t65->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t65, (uintptr_t)((struct o_1024a7c0_v375 **)eax));
+                        t65 = *((struct o_1024a460_v265 **)eax);
+                        t66 = XI_CALL_AT(-16, (uintptr_t)t65->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t65, (uintptr_t)((struct o_1024a460_v265 **)eax));
                         t67 = (*out_ecx);
                         t68 = (*out_edx);
                         *((uintptr_t *)ebp) = 0u;
@@ -1304,4 +1304,4 @@ E_1024ab68:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sound_command_set_listener_a_step_se_open_wave_file_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) (XI_SP(a16) sound_command_set_listener_a_step_se_open_wave_file_inner_step(((a0) == 0x1024a7e7u ? 1u : (a0) == 0x1024a801u ? 2u : (a0) == 0x1024a811u ? 3u : (a0) == 0x1024a818u ? 4u : (a0) == 0x1024a828u ? 5u : (a0) == 0x1024a82cu ? 6u : (a0) == 0x1024a835u ? 7u : (a0) == 0x1024a839u ? 8u : (a0) == 0x1024a840u ? 9u : (a0) == 0x1024a84bu ? 10u : (a0) == 0x1024a852u ? 11u : (a0) == 0x1024a873u ? 12u : (a0) == 0x1024a878u ? 13u : (a0) == 0x1024a87fu ? 14u : (a0) == 0x1024a890u ? 15u : (a0) == 0x1024a896u ? 16u : (a0) == 0x1024a8a6u ? 17u : (a0) == 0x1024a8a8u ? 18u : (a0) == 0x1024a8b5u ? 19u : (a0) == 0x1024a8c5u ? 20u : (a0) == 0x1024a8ceu ? 21u : (a0) == 0x1024a8d5u ? 22u : (a0) == 0x1024a8deu ? 23u : (a0) == 0x1024a8ebu ? 24u : (a0) == 0x1024a905u ? 25u : (a0) == 0x1024a909u ? 26u : (a0) == 0x1024a91fu ? 27u : (a0) == 0x1024a925u ? 28u : (a0) == 0x1024a931u ? 29u : (a0) == 0x1024a942u ? 30u : (a0) == 0x1024a94bu ? 31u : (a0) == 0x1024a951u ? 32u : (a0) == 0x1024a995u ? 33u : (a0) == 0x1024a9a9u ? 34u : (a0) == 0x1024a9dfu ? 35u : (a0) == 0x1024a9e7u ? 36u : (a0) == 0x1024aa9bu ? 37u : (a0) == 0x1024aab0u ? 38u : (a0) == 0x1024aab7u ? 39u : (a0) == 0x1024aac4u ? 40u : (a0) == 0x1024aac8u ? 41u : (a0) == 0x1024aad1u ? 42u : (a0) == 0x1024aad5u ? 43u : (a0) == 0x1024aadeu ? 44u : (a0) == 0x1024aae8u ? 45u : (a0) == 0x1024ab4au ? 46u : (a0) == 0x1024ab58u ? 47u : (a0) == 0x1024ab68u ? 48u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1024a7c0_3 *)(uintptr_t)(a3), (void *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (struct o_1024a7c0_13 *)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23)))
+#define sound_command_set_listener_a_step_se_open_wave_file_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) (XI_SP(a16) sound_command_set_listener_a_step_se_open_wave_file_inner_step(((a0) == 0x1024a7e7u ? 1u : (a0) == 0x1024a801u ? 2u : (a0) == 0x1024a811u ? 3u : (a0) == 0x1024a818u ? 4u : (a0) == 0x1024a828u ? 5u : (a0) == 0x1024a82cu ? 6u : (a0) == 0x1024a835u ? 7u : (a0) == 0x1024a839u ? 8u : (a0) == 0x1024a840u ? 9u : (a0) == 0x1024a84bu ? 10u : (a0) == 0x1024a852u ? 11u : (a0) == 0x1024a873u ? 12u : (a0) == 0x1024a878u ? 13u : (a0) == 0x1024a87fu ? 14u : (a0) == 0x1024a890u ? 15u : (a0) == 0x1024a896u ? 16u : (a0) == 0x1024a8a6u ? 17u : (a0) == 0x1024a8a8u ? 18u : (a0) == 0x1024a8b5u ? 19u : (a0) == 0x1024a8c5u ? 20u : (a0) == 0x1024a8ceu ? 21u : (a0) == 0x1024a8d5u ? 22u : (a0) == 0x1024a8deu ? 23u : (a0) == 0x1024a8ebu ? 24u : (a0) == 0x1024a905u ? 25u : (a0) == 0x1024a909u ? 26u : (a0) == 0x1024a91fu ? 27u : (a0) == 0x1024a925u ? 28u : (a0) == 0x1024a931u ? 29u : (a0) == 0x1024a942u ? 30u : (a0) == 0x1024a94bu ? 31u : (a0) == 0x1024a951u ? 32u : (a0) == 0x1024a995u ? 33u : (a0) == 0x1024a9a9u ? 34u : (a0) == 0x1024a9dfu ? 35u : (a0) == 0x1024a9e7u ? 36u : (a0) == 0x1024aa9bu ? 37u : (a0) == 0x1024aab0u ? 38u : (a0) == 0x1024aab7u ? 39u : (a0) == 0x1024aac4u ? 40u : (a0) == 0x1024aac8u ? 41u : (a0) == 0x1024aad1u ? 42u : (a0) == 0x1024aad5u ? 43u : (a0) == 0x1024aadeu ? 44u : (a0) == 0x1024aae8u ? 45u : (a0) == 0x1024ab4au ? 46u : (a0) == 0x1024ab58u ? 47u : (a0) == 0x1024ab68u ? 48u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1024a7c0_3 *)(uintptr_t)(a3), (void *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (struct o_1024a460_21 *)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23)))

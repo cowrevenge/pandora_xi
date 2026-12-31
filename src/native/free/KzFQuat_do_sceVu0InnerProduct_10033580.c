@@ -15,7 +15,7 @@
 extern uintptr_t sceVu0OuterProduct(uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
 #define sceVu0OuterProduct(sp, ...) (sceVu0OuterProduct)(__VA_ARGS__)
 #endif
-void KzFQuat_do_sceVu0InnerProduct(void *self, struct o_10033580_1 *arg1, struct o_10026ef0_0 *arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t KzFQuat_do_sceVu0InnerProduct(void *self, struct o_10033580_1 *arg1, struct o_10026ef0_0 *arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -58,7 +58,7 @@ void KzFQuat_do_sceVu0InnerProduct(void *self, struct o_10033580_1 *arg1, struct
     l_20 = (uintptr_t)arg2;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    sceVu0InnerProduct((struct o_1001e7d0_1 *)arg2, (struct o_1001e7d0_1 *)t1, pnx_st, pnx_top, 0u);
+    sceVu0InnerProduct((struct o_1001e6d0_1 *)arg2, (struct o_1001e6d0_1 *)t1, pnx_st, pnx_top, 0u);
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
@@ -67,7 +67,7 @@ void KzFQuat_do_sceVu0InnerProduct(void *self, struct o_10033580_1 *arg1, struct
     l_28 = (uintptr_t)arg2;
     l_2c = (uintptr_t)(&l_10);
     *out_edx = t3;
-    ((uint32_t)sceVu0OuterProduct(-40, (uintptr_t)(&l_10), (uintptr_t)arg2, (uintptr_t)t1, (*out_edx), pnx_st, pnx_top, 0u, &pnx_callee_eax, out_edx));
+    ((uint32_t)sceVu0OuterProduct(-48, (uintptr_t)(&l_10), (uintptr_t)arg2, (uintptr_t)t1, (*out_edx), pnx_st, pnx_top, 0u, &pnx_callee_eax, out_edx));
     t5 = (uint32_t)(*out_edx);
     d6 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_8) * ((double)t1->f_c)) + xi_fr(pnx_fcw, ((double)t1->f_8) * ((double)arg2->f_c))) + ((double)l_8)));
     l_8 = (float)((float)d6);
@@ -79,7 +79,7 @@ void KzFQuat_do_sceVu0InnerProduct(void *self, struct o_10033580_1 *arg1, struct
     arg1->f_0 = (float)((float)d8);
     arg1->f_4 = (float)((float)d9);
     *out_edx = t5;
-    return;
+    return (uintptr_t)arg1;
 }
 
 #undef sceVu0OuterProduct
@@ -95,4 +95,4 @@ void KzFQuat_do_sceVu0InnerProduct(void *self, struct o_10033580_1 *arg1, struct
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzFQuat_do_sceVu0InnerProduct(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a6) KzFQuat_do_sceVu0InnerProduct((void *)(uintptr_t)(a0), (struct o_10033580_1 *)(uintptr_t)(a1), (struct o_10026ef0_0 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define KzFQuat_do_sceVu0InnerProduct(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a6) KzFQuat_do_sceVu0InnerProduct((void *)(uintptr_t)(a0), (struct o_10033580_1 *)(uintptr_t)(a1), (struct o_10026ef0_0 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

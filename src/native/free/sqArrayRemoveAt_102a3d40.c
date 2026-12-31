@@ -12,9 +12,9 @@ void sqArrayRemoveAt(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, u
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((param_2 < 0) || (iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28)) + -1, iVar1 < param_2)) {
-        *out_eax = sq_debug_printf(272316316u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx)
+        *out_eax = sq_debug_printf(272316316u, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ecx, out_edx)
         ;
-        *out_eax = sq_debug_printf(0x103bd890u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx);
+        *out_eax = sq_debug_printf(0x103bd890u, (pnx_sp0_src - 0x24u), out_eax, &pnx_callee_ecx, out_edx);
       }
       else {
         xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(iVar1));

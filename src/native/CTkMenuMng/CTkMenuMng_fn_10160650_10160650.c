@@ -4,9 +4,9 @@
 
 void CTkMenuMng_fn_10160650(uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_CALL((uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((struct o_10002be0_v0 *)g_1045666c)->f_c, (uintptr_t)0x1cu, (uintptr_t)0u);
-    XI_CALL((uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((struct o_10002be0_v0 *)g_1045666c)->f_c, (uintptr_t)0x1bu, (uintptr_t)0u);
-    XI_CALL((uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((struct o_10002be0_v0 *)g_1045666c)->f_c, (uintptr_t)0xabu, (uintptr_t)1u);
+    XI_CALL((uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((struct o_10002be0_v0 *)g_1045666c)->f_c, (uintptr_t)0x1cu, (uintptr_t)0u);
+    XI_CALL((uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((struct o_10002be0_v0 *)g_1045666c)->f_c, (uintptr_t)0x1bu, (uintptr_t)0u);
+    XI_CALL((uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((struct o_10002be0_v0 *)g_1045666c)->f_c, (uintptr_t)0xabu, (uintptr_t)1u);
     return;
 }
 

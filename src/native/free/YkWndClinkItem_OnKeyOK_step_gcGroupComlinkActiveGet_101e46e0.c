@@ -34,7 +34,7 @@ uint32_t eax = in_eax;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-3));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
-    t1 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-3)), 1u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), 1u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-3)), eax, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1))));
@@ -43,7 +43,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-2));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1));
     pnx_esp = pnx_sp0_src - 0xcu;
-    t3 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, t2), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-2)), (uint32_t)(pnx_sp0_src + (uint32_t)(-1)), 2u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, t2), 2u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-2)), (uint32_t)(pnx_sp0_src + (uint32_t)(-1)), eax, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if ((uint8_t)t1 == 0u)

@@ -6,7 +6,7 @@
 #include "ShapeMng_FindShape_10120450.h"
 #include "config_get_value_10193850.h"
 
-void FsKeyLayoutMenu_menu_key_topu(unsigned char *self, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsKeyLayoutMenu_menu_key_topu(unsigned char *self, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -34,7 +34,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CTkMenuCtrlData_DisableDrawButtonALL(XI_CAST(unsigned char *, xi_ld32(self + (8))), eax, edi, edx, (pnx_esp - 0x4u), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkMenuCtrlData_DisableDrawButtonALL(XI_CAST(unsigned char *, xi_ld32(self + (8))), eax, edi, edx, (pnx_sp0_src - 0x14u), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u);
     eax = 0u;
     ecx = 0x10u;
@@ -90,11 +90,11 @@ L_1019d66e: ;
 L_1019d672: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t9 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1037a81cu, eax, 0u, 0u, edi, edx, esi, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t9 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1037a81cu, eax, 0u, 0u, edi, edx, esi, (pnx_sp0_src - 0x18u), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t10 = (*out_edx);
     xi_st32(self + (20), (uint32_t)(t9));
     *out_edx = t10;
-    return;
+    return t9;
 L_1019d68a: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
@@ -102,5 +102,5 @@ L_1019d68a: ;
     t12 = (*out_edx);
     xi_st32(self + (20), (uint32_t)(t11));
     *out_edx = t12;
-    return;
+    return t11;
 }

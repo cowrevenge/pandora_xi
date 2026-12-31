@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step_10134e90.h"
 
-void EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
 {
 uint32_t t1;
     uint32_t t2;
@@ -20,5 +20,5 @@ uint32_t t1;
     t5 = xi_ld16(XI_PTR(unsigned char *, arg2) + (2));
     xi_st16(XI_PTR(unsigned char *, arg1) + (2), (uint16_t)((uint16_t)t5));
     *out_edx = ((in_edx | t2 | t3) & 0xffff0000u) | t5;
-    return;
+    return (uint32_t)(((in_eax | t2 | t3) & 0xffffff00u) | t4);
 }

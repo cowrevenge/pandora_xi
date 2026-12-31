@@ -9,7 +9,7 @@
 #else
 extern void YkWndSearchMenuLv_unlock_parent(uintptr_t);
 #endif
-uint32_t YkWndSearchMenuLv_OnDestroyPrimitive(struct o_1020b9a0_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t YkWndSearchMenuLv_OnDestroyPrimitive(struct o_101e6950_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     if (param_1->f_14 == '\0')
     {
@@ -24,4 +24,4 @@ uint32_t YkWndSearchMenuLv_OnDestroyPrimitive(struct o_1020b9a0_0 *param_1, uint
 #undef YkWndSearchMenuLv_unlock_parent
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndSearchMenuLv_OnDestroyPrimitive(a0, a1, a2, a3) YkWndSearchMenuLv_OnDestroyPrimitive((struct o_1020b9a0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define YkWndSearchMenuLv_OnDestroyPrimitive(a0, a1, a2, a3) YkWndSearchMenuLv_OnDestroyPrimitive((struct o_101e6950_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

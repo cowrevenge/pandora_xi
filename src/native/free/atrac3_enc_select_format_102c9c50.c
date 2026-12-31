@@ -75,7 +75,7 @@ L_102c9c9c: ;
     t8 = xi_ld32(XI_PTR(unsigned char *, 0x103437d0u + eax * 4u));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t8));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x3cu);
-    t9 = atrac3_enc_state_alloc_init(0u, 2u, t7, 0xac44u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), edx, in_ebp, ebx, edi, esi, in_ebp, ebx, edi, esi, (pnx_esp - 0x1cu), edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
+    t9 = atrac3_enc_state_alloc_init(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 2u, t7, 0xac44u, edx, in_ebp, ebx, edi, esi, in_ebp, ebx, edi, esi, (pnx_sp0_src - 0x3cu), edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
     if (t9 != 0u)
     {
         ebx = 0u;

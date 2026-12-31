@@ -19,19 +19,19 @@ uint32_t CBaseVideoRenderer_get_DevSyncOffset(struct o_10260af0_0 *arg1, uintptr
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t t1;
-    uint32_t t2;
-    uintptr_t t3;
-    uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     t1 = arg1->f_4c;
     t2 = arg1->f_48;
     t3 = arg1->f_54;
     t4 = arg1->f_50;
     t5 = arg1->f_44 - 1u;
-    t6 = ((uint32_t)CBaseVideoRenderer_GetStdDev(-28, (uintptr_t)(((struct o_n9112 *)((unsigned char *)arg1 - 224))), t5, arg2, t4, t3, t2, t1, 0u, 0u, t5, 0u, 0u, 0u, 0u, 0u, arg2, &pnx_callee_ecx, out_edx));
-    t7 = (uint32_t)(*out_edx);
+    t6 = ((uint32_t)CBaseVideoRenderer_GetStdDev(-28, (uintptr_t)(((struct o_n17198 *)((unsigned char *)arg1 - 224))), t3, t2, t1, t5, t4, t1, 0u, 0u, t5, 0u, 0u, 0u, 0u, 0u, arg2, &pnx_callee_ecx, out_edx));
+    t7 = (*out_edx);
     *out_edx = t7;
     return t6;
     return 0u;

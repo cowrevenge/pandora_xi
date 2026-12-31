@@ -34,7 +34,7 @@ uint32_t D3DX_select_ncolors(uint32_t pnx_entry, struct o_10307a45_1 *arg1, uint
     uint32_t loc_8;
     uint32_t loc_c;
     uint32_t t1;
-    struct o_102ed575_v13 *t2;
+    struct o_102ed1f4_t3 *t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;

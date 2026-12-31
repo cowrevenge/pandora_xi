@@ -26,6 +26,6 @@ uint32_t t1;
     arg_0x5 = (uint32_t)(0u);
     arg_0x6 = (uint32_t)(0u);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    ChatLog_AddMessage(0u, XI_CAST(unsigned char *, t1), arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 1u, 0u, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    ChatLog_AddMessage(0u, XI_CAST(unsigned char *, t1), 1u, 0u, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     return;
 }

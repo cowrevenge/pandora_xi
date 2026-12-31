@@ -17,7 +17,7 @@ void menu_mp_pmode_OnDrawCalc_step_GetActor(uint32_t pnx_sp0_src, uint32_t *out_
     char cVar1;
     int iVar2;
     int iVar3;
-    iVar2 = XiActorHandle_GetActor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), out_eax, out_edx);
+    iVar2 = XiActorHandle_GetActor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_sp0_src - 0x8u), out_eax, out_edx);
       if (iVar2 == 0) {
         *out_eax = (uint32_t)(-1); return;
       }

@@ -26,13 +26,13 @@ extern uintptr_t YmSePlayBeep(uintptr_t, uintptr_t, uintptr_t, double *, unsigne
 extern uintptr_t CTkMsgWinData_CTkMsgWinData_AddMsg(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
 #define CTkMsgWinData_CTkMsgWinData_AddMsg(sp, ...) (CTkMsgWinData_CTkMsgWinData_AddMsg)(__VA_ARGS__)
 #endif
-void CTkMsgWinData_AddMsg_wrapper(uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CTkMsgWinData_AddMsg_wrapper(uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uint32_t eax;
-    uintptr_t t1;
+    struct o_100024f0_v63 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -43,7 +43,7 @@ void CTkMsgWinData_AddMsg_wrapper(uint32_t in_eax, uintptr_t in_edx, uintptr_t *
     }
     eax = (in_eax & 0xffffff00u) | g_10578174.f_0_1;
     g_10578174.f_0_1 = (uint8_t)0u;
-    return;
+    return eax;
 L_1012acd1:;
     if (((struct o_10578175 *)((unsigned char *)&g_10578174.f_0_4 + 1))->f_0_1 != 0u)
     {
@@ -52,21 +52,20 @@ L_1012acd1:;
     }
     eax = (eax & 0xffffff00u) | ((struct o_10578175 *)((unsigned char *)&g_10578174.f_0_4 + 1))->f_0_1;
     g_10578174.f_0_1 = (uint8_t)1u;
-    return;
+    return eax;
 L_1012ace2:;
     *out_eax = eax;
     *out_edx = in_edx;
     t1 = g_10578158;
-    t2 = CTkMsgWinData_CTkMsgWinData_AddMsg(-8, t1, 0xf7u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0xf7u, 0u, 0u, out_eax, out_edx, 0u);
+    t2 = CTkMsgWinData_CTkMsgWinData_AddMsg(-8, (uintptr_t)t1, 0xf7u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0xf7u, 0u, 0u, out_eax, out_edx, 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     *out_edx = t4;
-    YmSePlayBeep(0, t3, t4, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
-    return;
+    return YmSePlayBeep(0, t3, t4, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
 }
 
 #undef YmSePlayBeep
 #undef CTkMsgWinData_CTkMsgWinData_AddMsg
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMsgWinData_AddMsg_wrapper(a0, a1, a2, a3, a4, a5) (XI_SP(a2) CTkMsgWinData_AddMsg_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define CTkMsgWinData_AddMsg_wrapper(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) CTkMsgWinData_AddMsg_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

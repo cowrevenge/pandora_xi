@@ -71,7 +71,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x40u);
                 xi_st32(pnx_sp0 + (-60), (uint32_t)(arg5));
                 *out_edx = (uint32_t)((int32_t)arg1 >> 0x1fu);
                 pnx_esp = pnx_sp0_src - 0x1cu;
-                t4 = llMulDiv(0u, arg5, arg6, arg5, arg6, arg1, (uint32_t)((int32_t)arg1 >> 0x1fu), 0u, 0u, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x24u), arg5, arg5, arg6, arg1, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                t4 = llMulDiv(0u, (uint32_t)((int32_t)arg1 >> 0x1fu), arg6, arg5, in_ebp, in_ebx, edi, 0u, 0u, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x24u), arg5, arg5, arg6, arg1, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t5 = (*out_edx);
                 t6 = (uint32_t)((int32_t)(arg1 - 1u) >> 0x1fu);
                 xi_st32(pnx_sp0 + (-32), (uint32_t)(t6));

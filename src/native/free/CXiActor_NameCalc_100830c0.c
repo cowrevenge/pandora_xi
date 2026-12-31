@@ -34,7 +34,7 @@ double d15;
     t1 = arg_0xc;
     xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(0x3f800000u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = XiActor_XiActor_calc_name_screen_pos(0u, arg1, arg2, edx, esi, in_fswx, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = XiActor_XiActor_calc_name_screen_pos(0u, arg1, arg2, edx, esi, in_fswx, (pnx_sp0_src - 0x24u), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((uint8_t)t2 != 0u)
     {
         esi = t1;

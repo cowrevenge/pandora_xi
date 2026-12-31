@@ -24,9 +24,7 @@ uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest_f(struct o_101c4bb0
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    /* f_4 is an object pointer, never a 32-bit value: keep it in a real pointer type */
-    void *file_impl = (void *)(uintptr_t)self->f_4;
-    return ((uint32_t)XiFileImpl_XiFileImpl_request_named_file_write(0, (uintptr_t)file_impl, arg_0x4, arg_0x8, 0u, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    return ((uint32_t)XiFileImpl_XiFileImpl_request_named_file_write(0, (uintptr_t)self->f_4, arg_0x4, arg_0x8, 0u, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     return 0u;
 }
 

@@ -21,7 +21,7 @@ extern void GNString_fn_10109110(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t 
 extern uintptr_t text_ctor_wrapper_a_step__shareData(uintptr_t, uintptr_t);
 #define text_ctor_wrapper_a_step__shareData(sp, ...) (text_ctor_wrapper_a_step__shareData)(__VA_ARGS__)
 #endif
-void text_ctor_wrapper_a(struct o_10022fd0_0 *param_1, uintptr_t param_2, struct o_1010a6e0_2 *in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+void text_ctor_wrapper_a(struct o_10022fd0_0 *param_1, uintptr_t param_2, struct o_1010a6b0_1 *in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -34,7 +34,7 @@ void text_ctor_wrapper_a(struct o_10022fd0_0 *param_1, uintptr_t param_2, struct
     param_1->f_10 = 0;
     param_1->f_14 = 0;
     (GNString_fn_10109110((uintptr_t)(&in_esi->a_20[0]), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    ((uint32_t)text_ctor_wrapper_a_step__shareData(-8, (uintptr_t)in_esi, param_2));
+    ((uint32_t)text_ctor_wrapper_a_step__shareData(-12, (uintptr_t)in_esi, param_2));
     *out_eax = (uintptr_t)param_1;
     return;
 }
@@ -43,4 +43,4 @@ void text_ctor_wrapper_a(struct o_10022fd0_0 *param_1, uintptr_t param_2, struct
 #undef text_ctor_wrapper_a_step__shareData
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define text_ctor_wrapper_a(a0, a1, a2, a3, a4, a5) (XI_SP(a3) text_ctor_wrapper_a((struct o_10022fd0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_1010a6e0_2 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define text_ctor_wrapper_a(a0, a1, a2, a3, a4, a5) (XI_SP(a3) text_ctor_wrapper_a((struct o_10022fd0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_1010a6b0_1 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

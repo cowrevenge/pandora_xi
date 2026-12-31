@@ -12,8 +12,8 @@ void SqmoFrameChannel_Create_wrapper(uint32_t param_1, uint32_t param_2, uint32_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = (SqmoFrameChannel_Create((*out_ecx), (*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      (SqmoFrameChannel_in_file_sqmoFrameChannel_e_wrapper(XI_CAST(uint32_t *, uVar1), param_1, param_2, param_3, param_4, 0u, 0u, (pnx_esp - 0x18u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    uVar1 = (SqmoFrameChannel_Create(0u, (*out_edx), (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+      (SqmoFrameChannel_in_file_sqmoFrameChannel_e_wrapper(XI_CAST(uint32_t *, uVar1), param_1, param_2, param_3, param_4, 0u, 0u, (pnx_sp0_src - 0x1cu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

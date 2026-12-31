@@ -26,7 +26,7 @@ void YkZip_ctor_inner_step(struct o_102117b0_0 *param_1, uintptr_t param_2, uint
     param_1->f_c = param_3;
     param_1->f_4 = param_2;
     param_1->f_15 = (uint8_t)((char)param_5);
-    iVar1 = ((uint32_t)YkZip_ctor_inner_step_step_clamp_length(-4, (uintptr_t)param_1, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ecx, out_edx));
+    iVar1 = ((uint32_t)YkZip_ctor_inner_step_step_clamp_length(-20, (uintptr_t)param_1, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ecx, out_edx));
     if (iVar1 < 1)
     {
         (YkZip_ctor_alt_shared_step(param_1, param_2, param_3, param_5), 0u);

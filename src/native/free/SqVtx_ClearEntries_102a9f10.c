@@ -23,7 +23,7 @@ void SqVtx_ClearEntries(void *self, uint32_t eax, uint32_t ecx, uint32_t edi, ui
     *out_edi = 0u;
     if (in_esi->f_58 == 0u)
     {
-        ((XI_AT(-16) sqVtxAllocateField((struct o_102a99a0_0 *)in_esi, 1u, 3u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
+        ((XI_AT(-24) sqVtxAllocateField((struct o_102a99a0_0 *)in_esi, 1u, 3u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
     }
     uintptr_t count = (int32_t)in_esi->f_14;
     uint32_t base = in_esi->f_58;

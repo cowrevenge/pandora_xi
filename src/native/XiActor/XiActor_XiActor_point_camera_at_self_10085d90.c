@@ -69,7 +69,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
     t13 = (*out_edx);
     *out_edx = t13;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t14 = (Camera_SetTargetIfMoved(XI_CAST(unsigned char *, t12), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, in_esi, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t14 = Camera_SetTargetIfMoved(XI_CAST(unsigned char *, t12), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, in_esi, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x40400000u));

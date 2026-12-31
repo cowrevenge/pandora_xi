@@ -302,7 +302,7 @@ E_102138b4:
         xi_st32(pnx_sp0 + (-56), (uint32_t)(0u));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x24u;
-    t35 = (uint32_t)(uintptr_t)(menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_SetHelpString_wrapper_step_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, esi, 0u, ebx, edi, esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
+    t35 = (uint32_t)(uintptr_t)(menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_SetHelpString_wrapper_step_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, 0u, ebx, edi, esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t35));
         loc_14 = t35;
     }
@@ -350,7 +350,7 @@ E_102138f5:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t47));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x17cu));
     pnx_esp = pnx_sp0_src - 0x24u;
-    (YkBuffer_do_getDisplayStringLen(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self + 0x17cu), t47, t43, ebx, edi, t47, esi, 0u, (pnx_esp - 0x10u), t47, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (YkBuffer_do_getDisplayStringLen(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self + 0x17cu), t43, t43, ebx, edi, t47, esi, 0u, (pnx_esp - 0x10u), t47, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u));
     eax = 1u;
@@ -416,7 +416,7 @@ E_10213a8e:
         xi_st32(pnx_sp0 + (-56), (uint32_t)(t66));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x24u;
-    t67 = (uint32_t)(uintptr_t)(menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_SetHelpString_wrapper_step_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t66, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, esi, edi, ebx, edi, esi, (pnx_esp - 0x18u), t66, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
+    t67 = (uint32_t)(uintptr_t)(menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_SetHelpString_wrapper_step_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, edi, ebx, edi, esi, (pnx_esp - 0x18u), t66, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t67));
         loc_14 = t67;
 L_10213aa6: ;

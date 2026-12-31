@@ -109,7 +109,7 @@ E_1000be60:;
     l_18 = (uintptr_t)(&l_8);
     l_1c = (uintptr_t)(&l_c);
     *out_eax = (uintptr_t)(&l_c);
-    t1 = GammaRamp_GetChannelSamples((struct o_10017100_0 *)(&self->p_1f4), &l_c, &l_8, (uintptr_t)(&l_c), pnx_st, pnx_top, 0u);
+    t1 = GammaRamp_GetChannelSamples((struct o_10017100_0 *)(&self->p_1f4), &l_8, &l_4, (uintptr_t)(&l_c), pnx_st, pnx_top, 0u);
     eax = t1;
 E_1000be7a:;
     d2 = (double)((struct o_1000be50_4 *)arg_0x4)->f_4;

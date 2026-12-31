@@ -20,7 +20,7 @@ uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest(struct o_101c4700_0
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t new_self = 0u;
     new_self = (uintptr_t)self->f_4;
-    return ((uint32_t)XiFileImpl_XiFileImpl_request_temp_file_copy(-20, (uintptr_t)((struct o_101c4700_v0 *)new_self), a1, a2, a3, a4, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
+    return ((uint32_t)XiFileImpl_XiFileImpl_request_temp_file_copy(-20, (uintptr_t)((struct o_101bedd0_0 *)new_self), a4, a1, a2, a3, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
     return 0u;
 }
 

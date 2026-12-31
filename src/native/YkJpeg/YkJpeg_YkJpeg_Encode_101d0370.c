@@ -22,9 +22,11 @@
 
 uint32_t YkJpeg_YkJpeg_Encode(uint32_t pnx_entry, struct YkJpeg *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x430u;
@@ -252,13 +254,13 @@ E_101d0405:
     xi_st32(pnx_sp0 + (-1052), (uint32_t)((uint16_t)arg2));
     *out_ebx = arg2;
     *out_edx = (uint16_t)arg2;
-    *out_eax = (JpegScreenshot_PutWordBE((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->m_out)), 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (JpegScreenshot_PutWordBE((uint32_t)((uint16_t)arg2), (*out_esi), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t14 = (*out_edx);
     xi_st32(pnx_sp0 + (-1052), (uint32_t)((uint16_t)arg1));
     *out_ebx = arg2;
     *out_eax = (uint16_t)arg1;
     *out_edx = t14;
-    t15 = (JpegScreenshot_PutWordBE((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->m_out)), 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (JpegScreenshot_PutWordBE((uint32_t)((uint16_t)arg1), (*out_esi), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t16 = (*out_edx);
     xi_st32(pnx_sp0 + (-1052), (uint32_t)(0xau));
     xi_st32(pnx_sp0 + (-1056), (uint32_t)(0x1037e310u));
@@ -294,7 +296,7 @@ E_101d0405:
     *out_eax = eax;
     *out_edx = t25;
     t27 = ((uint32_t)(uintptr_t)self->m_out);
-    t28 = (JpegScreenshot_PutWordBE(t27, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t28 = (JpegScreenshot_PutWordBE((uint32_t)(t26 + 3u), (*out_esi), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t29 = (*out_ecx);
     t30 = (*out_edx);
     xi_st32(pnx_sp0 + (-1052), (uint32_t)(t26 + 1u));
@@ -366,7 +368,7 @@ E_101d04ee:
             *out_eax = arg3;
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1024));
             pnx_esp = pnx_sp0_src - 0x418u;
-            t40 = (YkJpeg_YkJpeg_write_scanlines((uint32_t)(uintptr_t)(self), arg1, arg2, arg3, loc_424, loc_420, loc_420), 0u);
+            t40 = (YkJpeg_YkJpeg_write_scanlines(loc_424, (uint32_t)(pnx_sp0_src - 0x400u), arg1, arg2, arg3, loc_420, loc_420), 0u);
             t41 = (*out_edx);
             eax = t40;
             edx = t41;
@@ -376,7 +378,7 @@ E_101d04fa:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x418u;
-        t44 = (YkJpeg_CutColor(XI_PTRP(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(-1024)), (uint32_t)(pnx_sp0_src + (uint32_t)(-1024)), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t44 = (YkJpeg_CutColor(XI_PTRP(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(-1024)), (pnx_sp0_src - 0x420u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t45 = (*out_edx);
         eax = t44;
         edx = t45;

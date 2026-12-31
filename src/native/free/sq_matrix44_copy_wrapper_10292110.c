@@ -3,7 +3,7 @@
 #include "sq_matrix44_copy_wrapper_10292110.h"
 #include "sq_matrix44_copy_1027eb30.h"
 
-void sq_matrix44_copy_wrapper(struct o_10292110_0 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t sq_matrix44_copy_wrapper(struct o_10292110_0 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -11,7 +11,7 @@ void sq_matrix44_copy_wrapper(struct o_10292110_0 *arg1, uint32_t in_edx, uintpt
     uintptr_t esi;
     uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     edx = in_edx;
     esi = (uintptr_t)arg1;
@@ -33,7 +33,7 @@ L_10292115:;
         edx = t2;
         *out_eax = (uintptr_t)((struct o_10292110_0 *)eax);
         *out_edx = edx;
-        t3 = (sq_matrix44_copy_wrapper(((struct o_10292110_0 *)eax), edx, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+        t3 = sq_matrix44_copy_wrapper(((struct o_10292110_0 *)eax), edx, out_eax, out_ecx, out_edx);
         t4 = (uint32_t)(*out_edx);
         eax = t3;
         edx = t4;
@@ -44,8 +44,8 @@ L_10292115:;
         goto L_10292115;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sq_matrix44_copy_wrapper(a0, a1, a2, a3, a4, a5) sq_matrix44_copy_wrapper((struct o_10292110_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define sq_matrix44_copy_wrapper(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)sq_matrix44_copy_wrapper((struct o_10292110_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

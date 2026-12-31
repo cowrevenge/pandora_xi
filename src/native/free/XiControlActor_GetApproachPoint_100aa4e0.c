@@ -12,7 +12,7 @@
 #include "vec3_add_inplace_10026f20.h"
 #include "vec3_sub_10027120.h"
 
-void XiControlActor_GetApproachPoint(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiControlActor_GetApproachPoint(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -220,7 +220,7 @@ L_100aa7e0: ;
     t56 = (MathVector_Nop(), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-188));
     *out_edi = xi_ld32(pnx_sp0 + (-192));
-    return;
+    return t56;
 L_100aa5ac: ;
     d27 = (double)xi_ldf32(pnx_sp0 + (-176));
     if (!(d27 < (double)(XI_GLOBAL(float, 0x103295d8u))))
@@ -335,7 +335,7 @@ L_100aa7d0: ;
     xi_st32(pnx_sp0 + (-212), (uint32_t)(arg1));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xc0u;
-    (GetIntsecOf2Line(0u, arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-100)), (uint32_t)(pnx_sp0_src + (uint32_t)(-184)), loc_c8, loc_c4, in_esi, (pnx_esp - 0x18u), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    GetIntsecOf2Line(0u, loc_c8, loc_c4, arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-100)), (uint32_t)(pnx_sp0_src + (uint32_t)(-184)), in_esi, (pnx_esp - 0x18u), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t49 = (*out_edx);
     edx = t49;
     goto L_100aa7e0;

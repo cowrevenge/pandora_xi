@@ -7,14 +7,14 @@
 /* not converted yet: CTkDrawCtrlButton_SetMenuCtrlID */
 #ifdef XI_JUDGE32
 #include "CTkDrawCtrlButton_SetMenuCtrlID_10119970.h"
-#define CTkDrawCtrlButton_SetMenuCtrlID(a0, a1, a2, a3) (CTkDrawCtrlButton_SetMenuCtrlID)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#define CTkDrawCtrlButton_SetMenuCtrlID(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(CTkDrawCtrlButton_SetMenuCtrlID)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
 #else
-extern void CTkDrawCtrlButton_SetMenuCtrlID(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t CTkDrawCtrlButton_SetMenuCtrlID(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
 void CTkDrawCtrlButton_ctor(struct o_101198d0_0 *param_1, uint32_t param_2, struct o_10118b60_8 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (NetCellFont_ClearWords((struct o_10024900_v209 *)param_1), 0u);
+    *out_eax = (NetCellFont_ClearWords((struct o_10023290_v51 *)param_1), 0u);
     param_1->f_32 = (uint16_t)0;
     param_1->f_34 = (uint16_t)0;
     param_1->f_36 = (uint16_t)0;
@@ -32,7 +32,7 @@ void CTkDrawCtrlButton_ctor(struct o_101198d0_0 *param_1, uint32_t param_2, stru
     param_1->f_3a = (uint16_t)0;
     param_1->f_40 = 0;
     param_1->f_44 = 0;
-    *out_eax = (CTkDrawCtrlButton_SetMenuCtrlID((uintptr_t)in_esi, 0u, (*out_edx), out_edx), 0u);
+    *out_eax = CTkDrawCtrlButton_SetMenuCtrlID((uintptr_t)in_esi, 0u, (*out_edx), out_edx);
     param_1->f_28 = (uint16_t)0xffff;
     param_1->f_20 = 0x3f800000;
     param_1->f_1c = 0x3f800000;

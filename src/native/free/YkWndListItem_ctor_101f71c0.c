@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "YkWndListItem_ctor_101f71c0.h"
 
-uint32_t YkWndListItem_ctor(uint32_t arg1, uint32_t arg2)
+uintptr_t YkWndListItem_ctor(uint32_t arg1, uint32_t arg2)
 {
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     if (g_106637a8.f_0_1 == 0u)
     {
@@ -17,3 +17,6 @@ L_101f71f3:;
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndListItem_ctor(a0, a1) ((uint32_t)(uintptr_t)YkWndListItem_ctor((a0), (a1)))

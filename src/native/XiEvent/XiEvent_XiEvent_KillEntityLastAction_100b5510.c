@@ -43,7 +43,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t1));
     pnx_esp = pnx_sp0_src - 0x20u;
-    t3 = XiEvent_GetActorIndex(0u, XI_PTRP(unsigned char *, self), t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), t2, in_esi, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = XiEvent_GetActorIndex(0u, XI_PTRP(unsigned char *, self), t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), t2, in_esi, (pnx_sp0_src - 0x28u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((uint8_t)t3 != 1u)
     {
         eax = t3;
@@ -80,10 +80,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t9 = (XiAtelBuff_KillLastAction(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (0))), eax, (pnx_esp - 0x4u), out_eax), (*out_eax));
+    t9 = XiAtelBuff_KillLastAction(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (0))), eax, (pnx_esp - 0x4u), out_eax);
     t10 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(2u));
-    t11 = (CXiSkeletonActor_ReleaseListEntriesMatching(XI_CAST(unsigned char *, edi), 2u, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t11 = CXiSkeletonActor_ReleaseListEntriesMatching(XI_CAST(unsigned char *, edi), 2u, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     eax = t11;
 L_100b559f: ;
     self->ExecPointer = (uint16_t)((uint16_t)((self->ExecPointer) + 5u));

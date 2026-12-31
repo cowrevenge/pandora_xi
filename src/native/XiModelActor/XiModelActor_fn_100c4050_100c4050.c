@@ -39,7 +39,7 @@ double d10;
         t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
         xi_st32(XI_PTR(unsigned char *, ecx) + (60), (uint32_t)(t2));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (XiAtelBuff_CopyAllSPos(XI_CAST(uint32_t *, ecx), eax, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (XiAtelBuff_CopyAllSPos(XI_CAST(uint32_t *, ecx), eax, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
     }
     self->field_0x744 = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)));
 ;

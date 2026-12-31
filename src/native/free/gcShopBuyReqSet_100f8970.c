@@ -27,7 +27,7 @@ uint32_t gcShopBuyReqSet(void *self, uint32_t arg1, uint32_t arg2, uint32_t arg3
     *out_eax = (uint8_t)arg1;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x83u, (uint8_t)arg1, (uint8_t)arg1, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x83u, out_eax, out_ecx, out_edx, 0x83u, 0x83u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), (uint8_t)arg1, (uint8_t)arg1, (uint8_t)arg1, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x83u, out_eax, out_ecx, out_edx, 0x83u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0)
@@ -41,9 +41,9 @@ uint32_t gcShopBuyReqSet(void *self, uint32_t arg1, uint32_t arg2, uint32_t arg3
 L_100f8998:;
     return (uint32_t)eax & 0xffffff00u;
 L_100f899c:;
-    ((struct o_100f8970_v14 *)eax)->f_a = (uint16_t)((uint8_t)arg1);
-    ((struct o_100f8970_v14 *)eax)->f_c = (uint8_t)((uint8_t)arg3);
-    ((struct o_100f8970_v14 *)eax)->f_4 = arg2;
+    ((struct o_100f8970_v15 *)eax)->f_a = (uint16_t)((uint8_t)arg1);
+    ((struct o_100f8970_v15 *)eax)->f_c = (uint8_t)((uint8_t)arg3);
+    ((struct o_100f8970_v15 *)eax)->f_4 = arg2;
     *out_eax = eax;
     t4 = XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0x10u, (uintptr_t)0u);
     return ((uint32_t)t4 & 0xffffff00u) | 1u;

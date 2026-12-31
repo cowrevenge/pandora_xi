@@ -10,7 +10,7 @@
 #include "YkMyroom_YkMyroom_find_furniture_by_actor_101d3ef0.h"
 #include "YkMyroom_fn_101d37e0_101d37e0.h"
 
-void MogLayout4Menu_OnKeyDown(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t MogLayout4Menu_OnKeyDown(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebp = 0u;
@@ -110,7 +110,7 @@ E_101f491a:
     case 0x101f49bbu: goto L_101f49bb;
     default: XI_TRAP(0x101f491au, "switch");
     }
-    return;
+    return 0;
 L_101f4921: ;
 E_101f4921:
     if (eax == 0u) goto L_101f49cc;
@@ -126,7 +126,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t26 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037eca8u, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t27 = (*out_edx);
     *out_edx = t27;
-    return;
+    return t26;
 L_101f494e: ;
 E_101f494e:
     if (eax == 0u) goto L_101f49cc;
@@ -142,7 +142,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t20 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037eca8u, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t21 = (*out_edx);
     *out_edx = t21;
-    return;
+    return t20;
 L_101f4977: ;
 E_101f4977:
     if (eax == 0u) goto L_101f49db;
@@ -152,10 +152,10 @@ E_101f497b:
     *out_eax = eax;
     *out_edx = t13;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t14 = (YkMyroom_CloseFurniture(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), t13, t12, 1u, 0u, 0u, 0u, in_esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t14 = (YkMyroom_CloseFurniture(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), 1u, t13, t12, 0u, 0u, 0u, in_esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t15 = (*out_edx);
     *out_edx = t15;
-    return;
+    return t14;
 L_101f4995: ;
 E_101f4995:
     if ((XI_GLOBAL(uint32_t, 0x106631e4u)) == 0u) goto L_101f49cc;
@@ -170,7 +170,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t10 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037eca8u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_edx);
     *out_edx = t11;
-    return;
+    return t10;
 L_101f49bb: ;
 E_101f49bb:
     *out_edx = edx;
@@ -191,5 +191,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_101f49db: ;
 E_101f49db:
     *out_edx = edx;
-    return;
+    return eax;
 }

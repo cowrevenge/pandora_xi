@@ -8,7 +8,7 @@
 #include "color_modulate_argb_101200b0.h"
 #include "free_strlwr_10315ae8_10315ae8.h"
 
-void Cell_DrawStretchedWrapped(unsigned char *self, uint32_t arg9, uint32_t arg10, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, float arg_0x1c, float arg_0x20, uint32_t arg_0x2c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t Cell_DrawStretchedWrapped(unsigned char *self, uint32_t arg9, uint32_t arg10, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, float arg_0x1c, float arg_0x20, uint32_t arg_0x2c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -332,7 +332,7 @@ L_1011f2c0: ;
     *out_esi = xi_ld32(pnx_sp0 + (-100));
     *out_edi = xi_ld32(pnx_sp0 + (-104));
     *out_ebp = xi_ld32(pnx_sp0 + (-96));
-    return;
+    return eax;
 L_1011efd1: ;
     if (xi_ld32(XI_PTR(unsigned char *, eax) + (64)) == 0u)
     {
@@ -367,7 +367,7 @@ L_1011f262: ;
     xi_st32(pnx_sp0 + (-124), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u));
     *out_ebx = ebx;
     pnx_esp = pnx_sp0_src - 0x68u;
-    *out_eax = (uint32_t)(uintptr_t)((Cell_DrawQuadBlended((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u), 1u, eax, edx, loc_6c, ebx, edi, edx, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    *out_eax = (uint32_t)(uintptr_t)((Cell_DrawQuadBlended((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, loc_6c, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u), 1u, eax, ebx, edi, edx, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     goto L_1011f26e;
 L_1011f252: ;
     t51 = xi_ld8(self + (48));

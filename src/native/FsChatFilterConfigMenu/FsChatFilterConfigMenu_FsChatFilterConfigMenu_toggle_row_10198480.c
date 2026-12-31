@@ -1,53 +1,52 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10198480.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10198480 */
+#define XI_TYPED
 #include "FsChatFilterConfigMenu_FsChatFilterConfigMenu_toggle_row_10198480.h"
 #include "bitfield_set_bit_value_10193980.h"
 #include "config_bit_test_10193960.h"
 
-void FsChatFilterConfigMenu_FsChatFilterConfigMenu_toggle_row(struct FsChatFilterConfigMenu *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t FsChatFilterConfigMenu_FsChatFilterConfigMenu_toggle_row(struct o_10198480_0 *self, uint32_t arg1, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
-    uint32_t t1;
+    uint32_t ecx;
+    uintptr_t t1;
     uint32_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uint32_t t12;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    t1 = (self->field_0x30);
-    t2 = xi_ld8(XI_PTR(unsigned char *, 0x10379b08u + arg1 * 4u));
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    t1 = self->a_1c[5];
+    t2 = g_10379b08.a_0[(int32_t)arg1].f_0;
     *out_ecx = t2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = config_bit_test(t2, t1);
-    t4 = (*out_ecx);
-    if ((uint8_t)t3 == 0u) goto L_101984c2;
+    t4 = (uint32_t)(*out_ecx);
+    if (((uint8_t)t3) == 0u)
+    {
+        goto L_101984c2;
+    }
     ecx = t4;
-    t5 = (self->field_0x30);
-    t6 = xi_ld8(XI_PTR(unsigned char *, 0x10379b08u + arg1 * 4u));
+    t5 = self->a_1c[5];
+    t6 = g_10379b08.a_0[(int32_t)arg1].f_0;
     *out_edx = t5;
-    pnx_esp = pnx_sp0_src - 0x8u;
     t7 = bitfield_set_bit_value(t6, t5, 0u);
     t8 = (*out_edx);
-    self->field_0x30 = (uint32_t)(t7);
-;
+    self->a_1c[5] = t7;
     *out_edx = t8;
-    return;
-L_101984c2: ;
-    t9 = (self->field_0x30);
-    t10 = xi_ld8(XI_PTR(unsigned char *, 0x10379b08u + arg1 * 4u));
+    return t7;
+L_101984c2:;
+    t9 = self->a_1c[5];
+    t10 = g_10379b08.a_0[(int32_t)arg1].f_0;
     *out_edx = t10;
-    pnx_esp = pnx_sp0_src - 0x8u;
     t11 = bitfield_set_bit_value(t10, t9, 1u);
-    t12 = (*out_edx);
-    self->field_0x30 = (uint32_t)(t11);
-;
+    t12 = (uint32_t)(*out_edx);
+    self->a_1c[5] = t11;
     *out_edx = t12;
-    return;
+    return t11;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsChatFilterConfigMenu_FsChatFilterConfigMenu_toggle_row(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)FsChatFilterConfigMenu_FsChatFilterConfigMenu_toggle_row((struct o_10198480_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

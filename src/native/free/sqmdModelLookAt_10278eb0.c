@@ -181,7 +181,7 @@ E_10278f14:
     xi_st32(pnx_sp0 + (-136), (uint32_t)(t5));
     xi_st32(pnx_sp0 + (-140), (uint32_t)(esi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x7cu);
-    (SqBoneTransform_ComputeTransform(esi, t5, (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, 0u, ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    (SqBoneTransform_ComputeTransform((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), esi, t5, (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), 0u, 0u, ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
     ebx = t4;
     edi = t5;
 E_10278f3f:
@@ -253,7 +253,7 @@ E_10278fbb:
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-48));
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-88));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x7cu);
-        (SqBoneTransform_ComputeTransform(esi, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-88)), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), 0u, 0u, ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+        (SqBoneTransform_ComputeTransform((uint32_t)(pnx_sp0_src + (uint32_t)(-48)), esi, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-88)), 0u, 0u, ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
         t17 = (*out_ecx);
         t18 = (*out_edx);
         ecx = t17;

@@ -11,7 +11,7 @@ uint32_t vulgar_word_dictionary_load_wrapper(uintptr_t in_df, uintptr_t in_edi, 
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t self = g_10662db8;
+    struct o_101a8b50_v15 *self = g_10662db8;
     if (self == 0)
     {
         return 0xFFFFFFFFu;

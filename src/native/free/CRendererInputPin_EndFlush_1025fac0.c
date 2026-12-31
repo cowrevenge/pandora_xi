@@ -15,7 +15,7 @@ uintptr_t CRendererInputPin_EndFlush(void *self, uint32_t in_ebp, uint32_t in_eb
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_101a1790_v4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_1008a350_v69 *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_24;
     uint32_t l_20;
@@ -25,7 +25,7 @@ uintptr_t CRendererInputPin_EndFlush(void *self, uint32_t in_ebp, uint32_t in_eb
     uintptr_t l_10;
     uintptr_t l_c;
     uintptr_t l_8;
-    struct o_101a1790_v4 l_4;
+    struct o_1008a350_v69 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ebp;

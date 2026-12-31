@@ -21,9 +21,9 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((YkMyroom_YkMyroom_locate_furniture_by_slot(0u, (struct YkMyroom *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, in_ebp, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t1 = (uint32_t)(uintptr_t)((YkMyroom_YkMyroom_locate_furniture_by_slot(0u, (struct YkMyroom *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, in_ebp, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
         t2 = (*out_edx);
-        (YkMyroom_YkMyroom_locate_furniture_by_slot(0u, (struct YkMyroom *)(uintptr_t)(uintptr_t)(self), 9u, in_ebp, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        (YkMyroom_YkMyroom_locate_furniture_by_slot(0u, (struct YkMyroom *)(uintptr_t)(uintptr_t)(self), 9u, in_ebp, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     }
     return;
 }

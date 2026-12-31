@@ -33,7 +33,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((CXiActor_ConstructBase((uint32_t)(uintptr_t)(self), in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax));
+    t1 = (uint32_t)(uintptr_t)((CXiActor_ConstructBase((uint32_t)(uintptr_t)(self), in_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax));
     t2 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(0x1032e3c8u));
     *out_edx = t2;
@@ -77,7 +77,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t6 = (*out_edx);
         *out_edx = t6;
         pnx_esp = pnx_sp0_src - 0xcu;
-        CTkInputCtrl_KeyEventRecvCallBack(2u, 0x100a8c40u, ecx, (pnx_esp - 0xcu), 0x100a8c40u, (uint32_t *)(uintptr_t)(out_ecx));
+        CTkInputCtrl_KeyEventRecvCallBack(2u, 0x100a8c40u, ecx, (pnx_sp0_src - 0x20u), 0x100a8c40u, (uint32_t *)(uintptr_t)(out_ecx));
         t7 = (*out_edx);
         if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))) + (80)) != 1u)
         {

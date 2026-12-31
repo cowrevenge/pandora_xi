@@ -25,7 +25,7 @@ void TexObj_CreateAndUpload(struct o_10039a30_0 *param_1, uintptr_t in_ebp, uint
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (*out_ecx);
     char cVar1;
-    cVar1 = ((uint32_t)TexObj_Create(-4, 0x0u, 0u, (uintptr_t)param_1, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    cVar1 = ((uint32_t)TexObj_Create(-8, 0x0u, (uintptr_t)param_1, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     if (cVar1 == '\0')
     {
         *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));

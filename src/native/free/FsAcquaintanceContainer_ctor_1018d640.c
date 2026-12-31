@@ -4,14 +4,14 @@
 #include "FsAcquaintanceContainer_clearRecvPerson_1018dcb0.h"
 #include "FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v_101b9f20.h"
 
-uintptr_t FsAcquaintanceContainer_ctor(struct o_1018d640_0 *self, uintptr_t *out_eax, uintptr_t *out_edx)
+struct o_1018d640_v13 *FsAcquaintanceContainer_ctor(struct o_1018d640_0 *self, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     self->f_0 = (uintptr_t)c_103368a0;
     self->f_10c = (uint8_t)0u;
     self->f_10d = (uint8_t)0u;
@@ -39,14 +39,14 @@ L_1018d66b:;
         ecx = (uintptr_t)g_10662db0;
         *out_eax = (uintptr_t)(&self->p_8);
         *out_edx = 0u;
-        t1 = ((XI_AT(-36) FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v((struct o_101b9ec0_0 *)((struct o_1018d640_v6 *)ecx), 1u, 0u, (uintptr_t)(&g_10377c78), (uintptr_t)(&self->p_8), 0x80u, (uintptr_t)c_1018da20, (uintptr_t)self, 0u, out_eax, out_edx)), (uint32_t)(*out_eax));
-        t2 = (uint32_t)(*out_edx);
+        t1 = ((XI_AT(-40) FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v((struct o_101b9ec0_0 *)((struct o_1018d640_v6 *)ecx), (uintptr_t)(&self->p_8), 0x80u, (uintptr_t)c_1018da20, (uintptr_t)self, 1u, 1u, (uintptr_t)(&g_10377c78), 0u, out_eax, out_edx)), (uint32_t)(*out_eax));
+        t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
     (FsAcquaintanceContainer_clearRecvPerson((struct o_1018dcb0_0 *)self), 0u);
-    return (uintptr_t)self;
-    return eax;
+    return (struct o_1018d640_v13 *)self;
+    return ((struct o_1018d640_v13 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

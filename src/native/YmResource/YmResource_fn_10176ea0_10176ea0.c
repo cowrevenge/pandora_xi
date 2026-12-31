@@ -25,7 +25,7 @@ uintptr_t YmResource_fn_10176ea0(struct o_10176ea0_0 *self, uint32_t arg1, uint3
     uintptr_t t3;
     uintptr_t t4;
     *out_edx = in_edx;
-    t1 = (YmResource_dtor_thunk_10176ec0(-4, (uintptr_t)self, in_eax, out_ecx, out_edx), 0u);
+    t1 = (YmResource_dtor_thunk_10176ec0(-8, (uintptr_t)self, in_eax, out_ecx, out_edx), 0u);
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (!(arg1 & 1u))

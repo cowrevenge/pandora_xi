@@ -16,10 +16,10 @@ void KaMenuMount_Open(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uint3
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (param_2 == '\x01') {
-        *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272130512u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272130512u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 274864184u), 274864184u, 272130512u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272130512u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       }
-      *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272130644u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272130644u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-      *out_eax = (KaMenuMount_menu_subwindo(param_1, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), out_eax, out_edx), (*out_eax));
+      *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 274864184u), 274864184u, 272130644u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272130644u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      *out_eax = (KaMenuMount_menu_subwindo((uint32_t)((*out_ecx)), in_ebx, in_edi, in_esi, in_zf, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, out_edx), (*out_eax));
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667144u))) + (20), (uint32_t)(2));
       return;
 /* COW_LIFTED END */

@@ -37,7 +37,7 @@ uint32_t OnMove__Q215YmSchedulerTask41ChangeFocusDriveTask_3009ymschdecript_cppF
     struct o_10001cc0_1 *t8;
     uintptr_t t9;
     double x0;
-    d1 = xi_fr(pnx_fcw, ((double)self->f_34) - ((double)((struct o_10056850_v42 *)g_1047bfa8)->f_eb0));
+    d1 = xi_fr(pnx_fcw, ((double)self->f_34) - ((double)((struct o_10040220_v651 *)g_1047bfa8)->f_eb0));
     t2 = g_1047bfa8;
     t3 = self->f_40;
     d4 = (double)g_103295d8;

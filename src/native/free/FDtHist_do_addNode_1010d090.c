@@ -40,7 +40,7 @@ uint32_t t1;
     xi_st16(self + (70), (uint16_t)(0u));
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    FDtHist_addNode((unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    FDtHist_addNode((unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, 0u, 0u, 0u, (*out_edx), 0u, (pnx_sp0_src - 0x10u), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     t1 = (*out_edx);
     *out_edx = t1;
     return (uint32_t)(uintptr_t)(self);

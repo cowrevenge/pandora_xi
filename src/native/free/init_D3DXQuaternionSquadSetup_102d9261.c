@@ -21,15 +21,15 @@ void init_D3DXQuaternionSquadSetup(void *self, uint32_t in_edx, uintptr_t *out_e
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((uint32_t)D3DXCpuOptimizations(-8, 1u, 0u, 0u, 0u, (uint32_t)(*out_edx), 0u, 0u, 1u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx, &pnx_callee_esi, 1u));
-    t2 = (uint32_t)(*out_ecx);
+    t1 = ((uint32_t)D3DXCpuOptimizations(-12, 1u, 0u, 0u, 0u, (uint32_t)(*out_edx), 0u, 0u, 1u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx, &pnx_callee_esi, 1u));
+    t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    (void)XI_CALL_AT(-4, (uintptr_t)g_103cc4c4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)t2, (uintptr_t)t3);
+    (void)XI_CALL_AT(-4, (uintptr_t)(*(&g_103cc410.f_b4)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)t2, (uintptr_t)t3);
     return;
 }
 

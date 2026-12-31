@@ -380,7 +380,7 @@ L_1018a595: ;
     if (ebx == 0u) goto L_1018a757;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x30u;
-    (Blend_FreeResult((uint32_t *)(uintptr_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (Blend_FreeResult((uint32_t *)(uintptr_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t56 = (*out_edx);
     if (edi == ebx) goto L_1018a751;
     edx = t56;

@@ -26,7 +26,7 @@ extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t 
 extern uintptr_t sqScript_TokenEquals(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define sqScript_TokenEquals(sp, ...) (sqScript_TokenEquals)(__VA_ARGS__)
 #endif
-uintptr_t R3MA_in_file_sqmdScript_a(void *self, struct o_10279910_3 *arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t R3MA_in_file_sqmdScript_a(void *self, struct x_menu_conf1 *arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t edx;
@@ -45,10 +45,10 @@ uintptr_t R3MA_in_file_sqmdScript_a(void *self, struct o_10279910_3 *arg1, uintp
     *out_eax = in_eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = sq_debug_printf(-12, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    t1 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103bc9a4), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc9a4));
+    *out_eax = sq_debug_printf(-28, (uintptr_t)(&g_103bc9a4), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc9a4));
 L_1029d00b:;
     return 0u;
 L_1029d010:;
@@ -62,7 +62,7 @@ L_1029d01b:;
     t4 = g_109a284c[(int32_t)esi];
     *out_eax = (uintptr_t)g_109a284c;
     t5 = (uintptr_t)g_109a284c;
-    t6 = sqScript_TokenEquals(-28, (uintptr_t)t4, (uintptr_t)arg1, (uintptr_t)t4, 0u, edx, (uintptr_t)arg1, out_ecx, out_edx);
+    t6 = sqScript_TokenEquals(-20, (uintptr_t)t4, (uintptr_t)t4, (*out_eax), 0u, edx, (uintptr_t)arg1, out_ecx, out_edx);
     t7 = (*out_edx);
     if (t6 == 0)
     {
@@ -76,7 +76,7 @@ L_1029d01b:;
     }
     return 0u;
 L_1029d040:;
-    return (uintptr_t)g_109a2850[(int32_t)esi];
+    return g_109a2850[(int32_t)esi];
     return 0u;
 }
 
@@ -84,4 +84,4 @@ L_1029d040:;
 #undef sqScript_TokenEquals
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define R3MA_in_file_sqmdScript_a(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) R3MA_in_file_sqmdScript_a((void *)(uintptr_t)(a0), (struct o_10279910_3 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))
+#define R3MA_in_file_sqmdScript_a(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) R3MA_in_file_sqmdScript_a((void *)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

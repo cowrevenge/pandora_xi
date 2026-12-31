@@ -5,7 +5,7 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "menu_levmeri2_OnDestroy_step_free_buffers_10161200.h"
 
-void menu_levmeri2_OnDestroy(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t menu_levmeri2_OnDestroy(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -38,5 +38,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103719fcu, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     *out_edx = t6;
-    return;
+    return t5;
 }

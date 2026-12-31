@@ -6,8 +6,8 @@ void CTkTrade_TkRecvItemTradeList(struct o_10152450_0 *self, uint32_t arg1, uint
 {
     self->a_c8[(uint8_t)arg1].f_0 = (uint16_t)((uint16_t)arg2);
     self->a_c8[(uint8_t)arg1].f_4 = arg3;
-    self->a_0[49].f_0 = 3u;
-    self->a_0[48].f_0 = 3u;
+    self->f_c4 = 3u;
+    self->f_c0 = 3u;
     return;
 }
 

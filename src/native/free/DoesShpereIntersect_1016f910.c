@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "DoesShpereIntersect_1016f910.h"
 
-uint32_t DoesShpereIntersect(struct o_1016f910_0 *self, struct o_1001e7d0_1 *arg2, uintptr_t in_fswx, uintptr_t arg_0x4, uintptr_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t DoesShpereIntersect(struct o_1016f910_0 *self, struct o_1001e6d0_1 *arg2, uintptr_t in_fswx, uintptr_t arg_0x4, uintptr_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d10;
@@ -23,14 +23,14 @@ uint32_t DoesShpereIntersect(struct o_1016f910_0 *self, struct o_1001e7d0_1 *arg
     double loc_20_f;
     double loc_24_f;
     uintptr_t t7;
-    d1 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_1001e7d0_1 *)arg_0xc)->f_0) - ((double)((struct o_1001e7d0_1 *)arg_0x4)->f_0)));
-    d2 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_1001e7d0_1 *)arg_0xc)->f_4) - ((double)((struct o_1001e7d0_1 *)arg_0x4)->f_4)));
-    d3 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_1001e7d0_1 *)arg_0xc)->f_8) - ((double)((struct o_1001e7d0_1 *)arg_0x4)->f_8)));
-    d4 = (double)((float)xi_fr(pnx_fcw, ((double)arg2->f_8) - ((double)((struct o_1001e7d0_1 *)arg_0x4)->f_8)));
-    d5 = xi_fr(pnx_fcw, ((double)arg2->f_4) - ((double)((struct o_1001e7d0_1 *)arg_0x4)->f_4));
-    d6 = xi_fr(pnx_fcw, ((double)arg2->f_0) - ((double)((struct o_1001e7d0_1 *)arg_0x4)->f_0));
+    d1 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_0) - ((double)((struct o_1001e6d0_1 *)arg_0x4)->f_0)));
+    d2 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_4) - ((double)((struct o_1001e6d0_1 *)arg_0x4)->f_4)));
+    d3 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg_0xc)->f_8) - ((double)((struct o_1001e6d0_1 *)arg_0x4)->f_8)));
+    d4 = (double)((float)xi_fr(pnx_fcw, ((double)arg2->f_8) - ((double)((struct o_1001e6d0_1 *)arg_0x4)->f_8)));
+    d5 = xi_fr(pnx_fcw, ((double)arg2->f_4) - ((double)((struct o_1001e6d0_1 *)arg_0x4)->f_4));
+    d6 = xi_fr(pnx_fcw, ((double)arg2->f_0) - ((double)((struct o_1001e6d0_1 *)arg_0x4)->f_0));
     t7 = arg_0x4;
-    d8 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_8) - ((double)((struct o_1001e7d0_1 *)arg_0x4)->f_8)) * d4) + xi_fr(pnx_fcw, d5 * d5)) + xi_fr(pnx_fcw, d6 * d6))));
+    d8 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_8) - ((double)((struct o_1001e6d0_1 *)arg_0x4)->f_8)) * d4) + xi_fr(pnx_fcw, d5 * d5)) + xi_fr(pnx_fcw, d6 * d6))));
     arg_0x4 = (float)((float)d8);
     d9 = xi_fr(pnx_fcw, ((double)g_1032961c) / ((double)((uint32_t)arg_0x4)));
     arg_0xc = (float)((float)d9);
@@ -69,4 +69,4 @@ L_1016fa14:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DoesShpereIntersect(a0, a1, a2, a3, a4, a5, a6, a7, a8) DoesShpereIntersect((struct o_1016f910_0 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8))
+#define DoesShpereIntersect(a0, a1, a2, a3, a4, a5, a6, a7, a8) DoesShpereIntersect((struct o_1016f910_0 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8))

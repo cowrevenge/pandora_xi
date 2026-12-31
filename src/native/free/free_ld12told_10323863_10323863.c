@@ -32,7 +32,7 @@ uint32_t ecx;
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (2));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-    t5 = free_RoundMan_10323570(t4, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0x40u, in_edi, in_esi, 0x40u);
+    t5 = free_RoundMan_10323570((uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0x40u, 0x40u, in_edi, in_esi, 0x40u);
     if (t5 == 0u)
     {
         esi = t1 & 0x7fffu;

@@ -24,7 +24,7 @@ const uint32_t count_addr = (uint32_t)(pnx_sp0_src + (uint32_t)(8));   /* [ebp +
         return 0u;
     }
 
-    (free_lock_file_103171ad(esi, 0u, ebx, edi, 0u, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
+    free_lock_file_103171ad(esi, 0u, ebx, edi, 0u, esi, (pnx_sp0_src - 0x18u), &pnx_callee_eax, &pnx_callee_edx);
 
     for (;;)
     {
@@ -42,7 +42,7 @@ const uint32_t count_addr = (uint32_t)(pnx_sp0_src + (uint32_t)(8));   /* [ebp +
         uint32_t eax;
         if (ref < 0)
         {
-            eax = free_filbuf_10319505(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, edi, in_edx, esi, edi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+            eax = free_filbuf_10319505(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, edi, in_edx, esi, edi, (pnx_sp0_src - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         }
         else
         {
@@ -74,7 +74,7 @@ const uint32_t count_addr = (uint32_t)(pnx_sp0_src + (uint32_t)(8));   /* [ebp +
     xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(0u));
 
 done:
-    (free_unlock_file_103171ff(0u, esi, in_edx, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
+    free_unlock_file_103171ff(0u, esi, in_edx, (pnx_sp0_src - 0x18u), &pnx_callee_eax, &pnx_callee_edx);
     return ebx;
     return eax;
 }

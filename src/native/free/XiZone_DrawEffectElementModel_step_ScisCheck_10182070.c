@@ -36,11 +36,11 @@ uint32_t XiZone_DrawEffectElementModel_step_ScisCheck(struct o_10181bb0_0 *arg2,
 #define l_48 (*(float *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(float *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(float *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10024410_9 *)(uintptr_t)(xi_my + (-60)))
-#define l_30 (*(struct o_10024410_9 *)(uintptr_t)(xi_my + (-48)))
-#define l_24 (*(struct o_10024410_9 *)(uintptr_t)(xi_my + (-36)))
-#define l_18 (*(struct o_10024410_9 *)(uintptr_t)(xi_my + (-24)))
-#define l_c (*(struct o_10024410_9 *)(uintptr_t)(xi_my + (-12)))
+#define l_3c (*(struct o_10023290_v29 *)(uintptr_t)(xi_my + (-60)))
+#define l_30 (*(struct o_10023290_v29 *)(uintptr_t)(xi_my + (-48)))
+#define l_24 (*(struct o_10023290_v29 *)(uintptr_t)(xi_my + (-36)))
+#define l_18 (*(struct o_10023290_v29 *)(uintptr_t)(xi_my + (-24)))
+#define l_c (*(struct o_10023290_v29 *)(uintptr_t)(xi_my + (-12)))
 #else
     uintptr_t l_80;
     uint32_t l_7c;
@@ -59,11 +59,11 @@ uint32_t XiZone_DrawEffectElementModel_step_ScisCheck(struct o_10181bb0_0 *arg2,
     float l_48;
     float l_44;
     float l_40;
-    struct o_10024410_9 l_3c;
-    struct o_10024410_9 l_30;
-    struct o_10024410_9 l_24;
-    struct o_10024410_9 l_18;
-    struct o_10024410_9 l_c;
+    struct o_10023290_v29 l_3c;
+    struct o_10023290_v29 l_30;
+    struct o_10023290_v29 l_24;
+    struct o_10023290_v29 l_18;
+    struct o_10023290_v29 l_c;
 #endif
     double d1;
     double d10;
@@ -295,7 +295,7 @@ L_10182257:;
     l_70 = t19;
     l_74 = (uintptr_t)(&l_48);
     *out_ecx = (uintptr_t)(&l_48);
-    t20 = ((uint32_t)ScisCheck(120, (uintptr_t)(&l_48), t19, 0u, t19, pnx_st, pnx_top, 0u, (uintptr_t)(&l_48)));
+    t20 = ((uint32_t)ScisCheck(-120, (uintptr_t)(&l_48), t19, 0u, t19, pnx_st, pnx_top, 0u, (uintptr_t)(&l_48)));
     t21 = (*out_ecx);
     if ((ebx & t20) != 0u)
     {
@@ -311,14 +311,14 @@ L_101822eb:;
     l_70 = (uintptr_t)(&arg2->p_24);
     l_74 = (uintptr_t)((struct o_10028170_0 *)esi);
     l_78 = (uintptr_t)(&l_3c);
-    t22 = ZoneMap_MulPointXyz((struct o_1001e7d0_1 *)(&l_3c), ((struct o_10028170_0 *)esi), (struct o_1001e7d0_1 *)(&arg2->p_24), pnx_st, pnx_top, 0u);
+    t22 = ZoneMap_MulPointXyz((struct o_1001e6d0_1 *)(&l_3c), ((struct o_10028170_0 *)esi), (struct o_1001e6d0_1 *)(&arg2->p_24), pnx_st, pnx_top, 0u);
     d23 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)d23));
     t24 = arg_0x4;
     l_7c = (uint32_t)t24;
     l_80 = (uintptr_t)(&l_3c);
     *out_edx = (uintptr_t)(&l_3c);
-    t25 = ((uint32_t)ScisCheck(-120, (uintptr_t)(&l_3c), t24, 0u, t24, pnx_st, pnx_top, 0u, (uintptr_t)(&l_3c)));
+    t25 = ((uint32_t)ScisCheck(-132, (uintptr_t)(&l_3c), t24, 0u, t24, pnx_st, pnx_top, 0u, (uintptr_t)(&l_3c)));
     t26 = (*out_edx);
     if ((ebx & t25) != 0u)
     {
@@ -335,14 +335,14 @@ L_1018231f:;
     l_74 = (uintptr_t)((struct o_10028170_0 *)esi);
     l_78 = (uintptr_t)(&l_30);
     *out_ecx = (uintptr_t)(&l_30);
-    ZoneMap_MulPointXyz((struct o_1001e7d0_1 *)(&l_30), ((struct o_10028170_0 *)esi), (struct o_1001e7d0_1 *)(&arg2->p_30), pnx_st, pnx_top, 0u);
+    ZoneMap_MulPointXyz((struct o_1001e6d0_1 *)(&l_30), ((struct o_10028170_0 *)esi), (struct o_1001e6d0_1 *)(&arg2->p_30), pnx_st, pnx_top, 0u);
     t27 = (*out_ecx);
     d28 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)d28));
     t29 = arg_0x4;
     l_7c = (uint32_t)t29;
     l_80 = (uintptr_t)(&l_30);
-    t30 = ((uint32_t)ScisCheck(-120, (uintptr_t)(&l_30), t29, 0u, t29, pnx_st, pnx_top, 0u, (uintptr_t)(&l_30)));
+    t30 = ((uint32_t)ScisCheck(-132, (uintptr_t)(&l_30), t29, 0u, t29, pnx_st, pnx_top, 0u, (uintptr_t)(&l_30)));
     if ((ebx & t30) != 0u)
     {
         ebx = ebx & t30;
@@ -357,7 +357,7 @@ L_10182353:;
     l_74 = (uintptr_t)((struct o_10028170_0 *)esi);
     l_78 = (uintptr_t)(&l_24);
     *out_edx = (uintptr_t)(&l_24);
-    ZoneMap_MulPointXyz((struct o_1001e7d0_1 *)(&l_24), ((struct o_10028170_0 *)esi), (struct o_1001e7d0_1 *)(&arg2->p_3c), pnx_st, pnx_top, 0u);
+    ZoneMap_MulPointXyz((struct o_1001e6d0_1 *)(&l_24), ((struct o_10028170_0 *)esi), (struct o_1001e6d0_1 *)(&arg2->p_3c), pnx_st, pnx_top, 0u);
     t31 = (*out_edx);
     d32 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)d32));
@@ -365,7 +365,7 @@ L_10182353:;
     l_7c = (uint32_t)t33;
     l_80 = (uintptr_t)(&l_24);
     *out_ecx = (uintptr_t)(&l_24);
-    t34 = ((uint32_t)ScisCheck(-120, (uintptr_t)(&l_24), t33, 0u, t33, pnx_st, pnx_top, 0u, (uintptr_t)(&l_24)));
+    t34 = ((uint32_t)ScisCheck(-132, (uintptr_t)(&l_24), t33, 0u, t33, pnx_st, pnx_top, 0u, (uintptr_t)(&l_24)));
     t35 = (*out_ecx);
     if ((ebx & t34) != 0u)
     {
@@ -381,7 +381,7 @@ L_10182387:;
     l_70 = (uintptr_t)(&arg2->p_48);
     l_74 = (uintptr_t)((struct o_10028170_0 *)esi);
     l_78 = (uintptr_t)(&l_18);
-    t36 = ZoneMap_MulPointXyz((struct o_1001e7d0_1 *)(&l_18), ((struct o_10028170_0 *)esi), (struct o_1001e7d0_1 *)(&arg2->p_48), pnx_st, pnx_top, 0u);
+    t36 = ZoneMap_MulPointXyz((struct o_1001e6d0_1 *)(&l_18), ((struct o_10028170_0 *)esi), (struct o_1001e6d0_1 *)(&arg2->p_48), pnx_st, pnx_top, 0u);
     d37 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)d37));
     t38 = arg_0x4;
@@ -389,7 +389,7 @@ L_10182387:;
     l_80 = (uintptr_t)(&l_18);
     *out_ecx = t38;
     *out_edx = (uintptr_t)(&l_18);
-    t39 = ((uint32_t)ScisCheck(-120, (uintptr_t)(&l_18), t38, 0u, t38, pnx_st, pnx_top, 0u, (uintptr_t)(&l_18)));
+    t39 = ((uint32_t)ScisCheck(-132, (uintptr_t)(&l_18), t38, 0u, t38, pnx_st, pnx_top, 0u, (uintptr_t)(&l_18)));
     t40 = (uint32_t)(*out_ecx);
     t41 = (*out_edx);
     if ((ebx & t39) != 0u)
@@ -407,13 +407,13 @@ L_101823bb:;
     l_70 = (uintptr_t)(&arg2->p_54);
     l_74 = (uintptr_t)((struct o_10028170_0 *)esi);
     l_78 = (uintptr_t)(&l_c);
-    t42 = ZoneMap_MulPointXyz((struct o_1001e7d0_1 *)(&l_c), ((struct o_10028170_0 *)esi), (struct o_1001e7d0_1 *)(&arg2->p_54), pnx_st, pnx_top, 0u);
+    t42 = ZoneMap_MulPointXyz((struct o_1001e6d0_1 *)(&l_c), ((struct o_10028170_0 *)esi), (struct o_1001e6d0_1 *)(&arg2->p_54), pnx_st, pnx_top, 0u);
     d43 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)d43));
     t44 = arg_0x4;
     l_7c = (uint32_t)t44;
     l_80 = (uintptr_t)(&l_c);
-    t45 = ((uint32_t)ScisCheck(-120, (uintptr_t)(&l_c), t44, 0u, t44, pnx_st, pnx_top, 0u, (uintptr_t)(&l_c)));
+    t45 = ((uint32_t)ScisCheck(-132, (uintptr_t)(&l_c), t44, 0u, t44, pnx_st, pnx_top, 0u, (uintptr_t)(&l_c)));
     *out_ebx = l_64;
     *out_esi = l_68;
     *out_edi = l_6c;

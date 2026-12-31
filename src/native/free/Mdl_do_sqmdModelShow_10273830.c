@@ -1,6 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10273830 */
 #define XI_TYPED
 #include "Mdl_do_sqmdModelShow_10273830.h"
+#include "sqmdModelHide_10278d20.h"
+#include "sqmdModelShow_10278c10.h"
 
 /* not converted yet: sqmdModelUpdate */
 #ifdef XI_JUDGE32
@@ -13,30 +15,6 @@
 #else
 extern void sqmdModelUpdate(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqmdModelUpdate(sp, ...) (sqmdModelUpdate)(__VA_ARGS__)
-#endif
-/* not converted yet: sqmdModelShow */
-#ifdef XI_JUDGE32
-#include "sqmdModelShow_10278c10.h"
-#ifdef XI_STACK
-#define sqmdModelShow(sp, a0, a1, a2, a4, a5, a6, a7, a8) (sqmdModelShow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#else
-#define sqmdModelShow(sp, a0, a1, a2, a4, a5, a6, a7, a8) (sqmdModelShow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#endif
-#else
-extern void sqmdModelShow(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqmdModelShow(sp, ...) (sqmdModelShow)(__VA_ARGS__)
-#endif
-/* not converted yet: sqmdModelHide */
-#ifdef XI_JUDGE32
-#include "sqmdModelHide_10278d20.h"
-#ifdef XI_STACK
-#define sqmdModelHide(sp, a0, a1, a2, a4, a5, a6, a7, a8) (sqmdModelHide)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#else
-#define sqmdModelHide(sp, a0, a1, a2, a4, a5, a6, a7, a8) (sqmdModelHide)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#endif
-#else
-extern void sqmdModelHide(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqmdModelHide(sp, ...) (sqmdModelHide)(__VA_ARGS__)
 #endif
 void Mdl_do_sqmdModelShow(uint32_t pnx_entry, void *self, struct o_10273830_2 *arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_zf, uintptr_t machine_esi, struct o_10273830_11 *arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
@@ -98,7 +76,7 @@ E_10273838:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (sqmdModelShow(-16, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)arg1, (uintptr_t)(&g_1099b13c), (uintptr_t)arg1, (uintptr_t)(&g_1099b13c), out_eax, out_ecx, out_edx), (*out_eax));
+    t1 = ((XI_AT(-16) sqmdModelShow(((void *)(*out_ecx)), (uintptr_t)arg1, (uintptr_t)(&g_1099b13c), (uintptr_t)arg1, (uintptr_t)(&g_1099b13c), out_eax, out_ecx, out_edx)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -113,14 +91,12 @@ L_10273853:;
 E_10273853:;
     arg_0x8 = (uintptr_t)(&g_1099b13c);
     *out_esi = in_esi;
-    sqmdModelHide(0, (uintptr_t)self, 0u, in_edx, (uintptr_t)arg_0x4, arg_0x8, out_eax, out_ecx, out_edx);
+    (XI_AT(0) sqmdModelHide(self, 0u, in_edx, (uintptr_t)arg_0x4, arg_0x8, out_eax, out_ecx, out_edx));
     return;
     return;
 }
 
 #undef sqmdModelUpdate
-#undef sqmdModelShow
-#undef sqmdModelHide
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

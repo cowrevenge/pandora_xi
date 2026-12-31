@@ -67,7 +67,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t3 = (*out_edx);
     t4 = edi * 0x20u + t2 - 0x60u;
     *out_edx = t3;
-    (CTkMenuCtrlData_RestoreWindow(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), t4, in_ebp, in_ebx, edi, edx, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    CTkMenuCtrlData_RestoreWindow(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), t4, in_ebp, in_ebx, edi, edx, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     if ((xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (52)) >> 8u & 0x10u) == 0u)
     {

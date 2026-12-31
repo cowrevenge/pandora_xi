@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "ZoneMap_IsPointInTriangle_1016c390.h"
 
-uintptr_t ZoneMap_IsPointInTriangle(struct o_1001e7d0_1 *arg1, struct o_1016c390_1 *arg2, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uintptr_t ZoneMap_IsPointInTriangle(struct o_1001e6d0_1 *arg1, struct o_1016c390_1 *arg2, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d10;
@@ -28,9 +28,9 @@ uintptr_t ZoneMap_IsPointInTriangle(struct o_1001e7d0_1 *arg1, struct o_1016c390
     double d8;
     double d9;
     uint32_t eax;
-    struct o_1001e7d0_1 *edi;
+    struct o_1001e6d0_1 *edi;
     uintptr_t edx;
-    struct o_1001e7d0_1 *esi;
+    struct o_1001e6d0_1 *esi;
     double loc_4_f;
     double loc_8_f;
     double x0;
@@ -63,9 +63,9 @@ uintptr_t ZoneMap_IsPointInTriangle(struct o_1001e7d0_1 *arg1, struct o_1016c390
         goto L_1016c5b4;
     }
     eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_10336644, (*pnx_top), 0u, in_fswx));
-    d6 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_1001e7d0_1 *)arg2->f_38)->f_0) - ((double)esi->f_0)));
-    d7 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_1001e7d0_1 *)arg2->f_38)->f_4) - ((double)esi->f_4)));
-    d8 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_1001e7d0_1 *)arg2->f_38)->f_8) - ((double)esi->f_8)));
+    d6 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg2->f_38)->f_0) - ((double)esi->f_0)));
+    d7 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg2->f_38)->f_4) - ((double)esi->f_4)));
+    d8 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg2->f_38)->f_8) - ((double)esi->f_8)));
     d9 = (double)((float)xi_fr(pnx_fcw, ((double)arg1->f_0) - ((double)esi->f_0)));
     d10 = (double)((float)xi_fr(pnx_fcw, ((double)arg1->f_4) - ((double)esi->f_4)));
     d11 = (double)((float)xi_fr(pnx_fcw, ((double)arg1->f_8) - ((double)esi->f_8)));
@@ -94,15 +94,15 @@ uintptr_t ZoneMap_IsPointInTriangle(struct o_1001e7d0_1 *arg1, struct o_1016c390
         goto L_1016c5b4;
     }
     eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(loc_4_f, (double)g_10336644, (*pnx_top), 0u, in_fswx));
-    d15 = (double)((float)xi_fr(pnx_fcw, ((double)edi->f_0) - ((double)((struct o_1001e7d0_1 *)edx)->f_0)));
-    d16 = (double)((float)xi_fr(pnx_fcw, ((double)edi->f_4) - ((double)((struct o_1001e7d0_1 *)edx)->f_4)));
-    d17 = (double)((float)xi_fr(pnx_fcw, ((double)edi->f_8) - ((double)((struct o_1001e7d0_1 *)edx)->f_8)));
-    d18 = (double)((float)xi_fr(pnx_fcw, ((double)arg1->f_0) - ((double)((struct o_1001e7d0_1 *)edx)->f_0)));
-    d19 = (double)((float)xi_fr(pnx_fcw, ((double)arg1->f_4) - ((double)((struct o_1001e7d0_1 *)edx)->f_4)));
-    d20 = (double)((float)xi_fr(pnx_fcw, ((double)arg1->f_8) - ((double)((struct o_1001e7d0_1 *)edx)->f_8)));
+    d15 = (double)((float)xi_fr(pnx_fcw, ((double)edi->f_0) - ((double)((struct o_1001e6d0_1 *)edx)->f_0)));
+    d16 = (double)((float)xi_fr(pnx_fcw, ((double)edi->f_4) - ((double)((struct o_1001e6d0_1 *)edx)->f_4)));
+    d17 = (double)((float)xi_fr(pnx_fcw, ((double)edi->f_8) - ((double)((struct o_1001e6d0_1 *)edx)->f_8)));
+    d18 = (double)((float)xi_fr(pnx_fcw, ((double)arg1->f_0) - ((double)((struct o_1001e6d0_1 *)edx)->f_0)));
+    d19 = (double)((float)xi_fr(pnx_fcw, ((double)arg1->f_4) - ((double)((struct o_1001e6d0_1 *)edx)->f_4)));
+    d20 = (double)((float)xi_fr(pnx_fcw, ((double)arg1->f_8) - ((double)((struct o_1001e6d0_1 *)edx)->f_8)));
     d21 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d18 * d17) - xi_fr(pnx_fcw, d20 * d15)) * ((double)arg2->f_28)));
     d22 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d19 * d15) - xi_fr(pnx_fcw, d18 * d16)) * ((double)arg2->f_2c)));
-    d23 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg1->f_8) - ((double)((struct o_1001e7d0_1 *)edx)->f_8)) * d16) - xi_fr(pnx_fcw, d19 * d17)) * ((double)arg2->f_24));
+    d23 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg1->f_8) - ((double)((struct o_1001e6d0_1 *)edx)->f_8)) * d16) - xi_fr(pnx_fcw, d19 * d17)) * ((double)arg2->f_24));
     if (d23 < ((double)g_10336644))
     {
         eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d23, (double)g_10336644, (*pnx_top), 0u, in_fswx));
@@ -134,4 +134,4 @@ L_1016c5b4:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ZoneMap_IsPointInTriangle(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)ZoneMap_IsPointInTriangle((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_1016c390_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8)))
+#define ZoneMap_IsPointInTriangle(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)ZoneMap_IsPointInTriangle((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1016c390_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8)))

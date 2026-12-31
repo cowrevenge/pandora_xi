@@ -7,7 +7,6 @@
 #include "fn_1031201e_1031201e.h"
 #include "fn_103121bf_103121bf.h"
 #include "operator_delete_10311bf0.h"
-#include "wave_read_loop_markers_10249150.h"
 
 /* not converted yet: bgm_stream_open_wave_file_step_fopen */
 #ifdef XI_JUDGE32
@@ -20,6 +19,18 @@
 #else
 extern uintptr_t bgm_stream_open_wave_file_step_fopen(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define bgm_stream_open_wave_file_step_fopen(sp, ...) (bgm_stream_open_wave_file_step_fopen)(__VA_ARGS__)
+#endif
+/* not converted yet: wave_read_loop_markers */
+#ifdef XI_JUDGE32
+#include "wave_read_loop_markers_10249150.h"
+#ifdef XI_STACK
+#define wave_read_loop_markers(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a21, a22, a23, a24, a25, a26, a27, a28) ((uintptr_t)(uint32_t)(wave_read_loop_markers)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28)))
+#else
+#define wave_read_loop_markers(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a21, a22, a23, a24, a25, a26, a27, a28) ((uintptr_t)(uint32_t)(wave_read_loop_markers)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28)))
+#endif
+#else
+extern uintptr_t wave_read_loop_markers(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define wave_read_loop_markers(sp, ...) (wave_read_loop_markers)(__VA_ARGS__)
 #endif
 uintptr_t bgm_stream_open_wave_file(uint32_t pnx_entry, uintptr_t self, struct o_10249af0_2 *arg1, struct o_10249af0_3 *arg2, uint32_t arg3, uintptr_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
@@ -56,7 +67,7 @@ uintptr_t bgm_stream_open_wave_file(uint32_t pnx_entry, uintptr_t self, struct o
     uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
-    struct o_10024410_9 *t3;
+    struct o_10023290_v29 *t3;
     uint32_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -435,7 +446,7 @@ E_10249b43:;
 E_10249b49:;
     arg1->f_0 = 0u;
     t1 = ((((((((uint32_t)arg2->f_7) << 8u) | arg2->f_6) << 8u) | arg2->f_5) << 8u) | arg2->f_4) + 8u;
-    *out_eax = bgm_stream_open_wave_file_inner_step(0u, (struct o_10248c00_1 *)arg1, (struct o_10248c00_2 *)arg2, t1, eax, in_ebp, ebx, ecx, edi, in_of, in_sf, in_zf, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    *out_eax = bgm_stream_open_wave_file_inner_step(0u, (struct o_10248c00_1 *)arg1, (struct o_10075520_1 *)arg2, t1, eax, in_ebp, ebx, ecx, edi, in_of, in_sf, in_zf, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -445,7 +456,7 @@ L_10249b7c:;
 E_10249b7c:;
     arg1->f_0 = 1u;
     t2 = ((((((((uint32_t)arg2->f_4) << 8u) | arg2->f_5) << 8u) | arg2->f_6) << 8u) | arg2->f_7) + 8u;
-    *out_eax = (XI_AT(-28) wave_read_loop_markers(0u, (void *)(*out_ecx), (struct o_10249150_2 *)arg1, (uintptr_t)arg2, t2, in_cf, in_df, in_ebp, ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, (struct x_YkAlbum *)in_ebp, ebx, edi, in_esi, t2, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = wave_read_loop_markers(-28, 0x0u, (*out_ecx), (uintptr_t)arg1, (uintptr_t)arg2, t2, in_cf, in_df, in_ebp, ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, ebx, edi, in_esi, t2, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -454,7 +465,7 @@ E_10249b7c:;
 L_10249bb3:;
 E_10249bb3:;
     *out_eax = arg3;
-    t3 = ((struct o_10024410_9 *)(XI_AT(-20) Allocator_Generic(XI_ROOM(0xcu), out_eax, out_ecx, out_edx)));
+    t3 = ((struct o_10023290_v29 *)(XI_AT(-20) Allocator_Generic(XI_ROOM(0xcu), out_eax, out_ecx, out_edx)));
     t4 = (uint32_t)(*out_edx);
     if (t3 == 0)
     {
@@ -524,7 +535,7 @@ E_10249c14:;
         goto L_10249c52;
     }
 E_10249c19:;
-    if (((struct o_101952c0_0 *)edi)->f_8 != 0x57u)
+    if (((struct o_10065320_v1684 *)edi)->f_8 != 0x57u)
     {
         goto L_10249c52;
     }
@@ -578,6 +589,7 @@ E_10249c6c:;
 }
 
 #undef bgm_stream_open_wave_file_step_fopen
+#undef wave_read_loop_markers
 #undef l_10
 #undef l_4
 #undef l_8

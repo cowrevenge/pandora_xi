@@ -28,7 +28,7 @@ uint32_t eax;
     t1 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg2) + (14)));
     t2 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = net_copy_block_routine_c(0u, XI_CAST(unsigned char *, t1), t2, arg2 + 0x20u, t1, in_df, in_ebp, in_ebx, in_edi, arg2 + 0x20u, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = net_copy_block_routine_c(0u, XI_CAST(unsigned char *, t1), t2, arg2 + 0x20u, t1, in_df, in_ebp, in_ebx, in_edi, arg2 + 0x20u, in_esi, in_ebp, in_edi, in_esi, (pnx_sp0_src - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t4 = (*out_edx);
     if (t3 != 0u)
     {

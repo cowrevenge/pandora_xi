@@ -3,7 +3,7 @@
 #include "FsTextInput_fn_101b4360_101b4360.h"
 #include "FsTextInput_FsTextInput_changeMode_101b5850.h"
 
-void FsTextInput_fn_101b4360(uint32_t pnx_entry, struct FsTextInput *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsTextInput_fn_101b4360(uint32_t pnx_entry, struct FsTextInput *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -147,7 +147,7 @@ L_101b4419: ;
 E_101b4419:
     *out_edx = arg4;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t24 = FsTextInput_FsTextInput_changeMode(0u, XI_PTRP(struct FsTextInput *, self), arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, in_ebp, in_ebx, edi, (*out_edx), in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t24 = FsTextInput_FsTextInput_changeMode(0u, XI_CAST(struct FsTextInput *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), arg4, arg5, arg6, arg7, arg8, arg1, arg2, arg3, in_ebp, in_ebx, edi, (*out_edx), in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t25 = (*out_edx);
     eax = t24;
     edx = t25;
@@ -156,7 +156,7 @@ E_101b4444:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101b43d0: ;
 E_101b43d0:
 L_101b43d2: ;

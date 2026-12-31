@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "gcZoneInit_inner_step_a_100f91e0.h"
 
-void gcZoneInit_inner_step_a(struct o_100f91e0_0 *param_1, struct o_10065dc0_0 *param_2, uint32_t param_3)
+void gcZoneInit_inner_step_a(struct o_100037d0_3 *param_1, struct o_10056160_v51 *param_2, uint32_t param_3)
 {
     uint32_t uVar1;
     uint32_t iVar2;
@@ -23,4 +23,4 @@ void gcZoneInit_inner_step_a(struct o_100f91e0_0 *param_1, struct o_10065dc0_0 *
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcZoneInit_inner_step_a(a0, a1, a2) gcZoneInit_inner_step_a((struct o_100f91e0_0 *)(uintptr_t)(a0), (struct o_10065dc0_0 *)(uintptr_t)(a1), (a2))
+#define gcZoneInit_inner_step_a(a0, a1, a2) gcZoneInit_inner_step_a((struct o_100037d0_3 *)(uintptr_t)(a0), (struct o_10056160_v51 *)(uintptr_t)(a1), (a2))

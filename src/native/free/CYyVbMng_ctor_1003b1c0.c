@@ -8,7 +8,7 @@ void CYyVbMng_ctor(uintptr_t *self, uint32_t in_edx, uintptr_t *out_edx)
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_10001cc0_1 *t1;
+    struct o_1003b1c0_v4 *t1;
     struct o_1003b1c0_v7 *t2;
     uintptr_t t3;
     *self = (uintptr_t)c_1032aac4;

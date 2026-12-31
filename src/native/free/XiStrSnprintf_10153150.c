@@ -23,7 +23,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
     *out_edx = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t1 = TargetMenu_FormatMessageWithArgs(0u, arg1, arg2, arg3, arg4, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(20)), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_esi, (pnx_esp - 0x1cu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = TargetMenu_FormatMessageWithArgs(0u, arg4, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(20)), arg1, arg2, arg3, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_esi, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;

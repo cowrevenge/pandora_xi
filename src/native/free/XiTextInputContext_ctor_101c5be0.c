@@ -49,7 +49,7 @@ unsigned af;
     *out_eax = eax;
     t2 = (XI_GLOBAL(uint32_t, 0x10662d40u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (uint32_t)(uintptr_t)((FsTextInput_convertToString(XI_CAST(unsigned char *, t2), arg5, t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1d5u), arg2 + 1u, 0u, 0u, (pnx_esp - 0x1cu), &pnx_callee_edx), 0u));
+    t3 = (uint32_t)(uintptr_t)((FsTextInput_convertToString(XI_CAST(unsigned char *, t2), arg2 + 1u, 0u, 0u, arg5, t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1d5u), (pnx_sp0_src - 0x2cu), &pnx_callee_edx), 0u));
     t4 = (*out_ecx);
     xi_st32(self + (924), (uint32_t)(t3));
     if ((int32_t)t3 <= 0) goto L_101c5c7e;

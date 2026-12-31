@@ -80,11 +80,11 @@ L_101be4a5:;
     }
     edx = t2;
     *out_ecx = (uintptr_t)self;
-    t3 = ((uint32_t)File_CreateParentDirs(-8, arg2, 0u, in_ebx, in_edi, edx, in_esi, out_eax, out_edx, arg2));
+    t3 = ((uint32_t)File_CreateParentDirs(-20, arg2, 0u, in_ebx, in_edi, edx, in_esi, out_eax, out_edx, arg2));
     t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
-    t6 = ((XI_AT(-36) fn_1031201e(arg2, (uintptr_t)(&g_1034f7fc), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+    t6 = ((XI_AT(-24) fn_1031201e(arg2, (uintptr_t)(&g_1034f7fc), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t7 = (uint32_t)(*out_edx);
     eax = t6;
     edx = t7;

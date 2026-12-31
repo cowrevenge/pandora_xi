@@ -14,7 +14,7 @@
 extern uintptr_t menu_itemctrl_fn_100e0160(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define menu_itemctrl_fn_100e0160(sp, ...) (menu_itemctrl_fn_100e0160)(__VA_ARGS__)
 #endif
-void YkWndBazarBuyCtrl_SetBazarChar(struct o_10080d20_1 *param_1, uint32_t param_2, uintptr_t param_3, uintptr_t *out_eax, uintptr_t *out_edx)
+void YkWndBazarBuyCtrl_SetBazarChar(struct o_101de060_0 *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -27,4 +27,4 @@ void YkWndBazarBuyCtrl_SetBazarChar(struct o_10080d20_1 *param_1, uint32_t param
 #undef menu_itemctrl_fn_100e0160
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndBazarBuyCtrl_SetBazarChar(a0, a1, a2, a3, a4, a5) (XI_SP(a3) YkWndBazarBuyCtrl_SetBazarChar((struct o_10080d20_1 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define YkWndBazarBuyCtrl_SetBazarChar(a0, a1, a2, a3, a4, a5) (XI_SP(a3) YkWndBazarBuyCtrl_SetBazarChar((struct o_101de060_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

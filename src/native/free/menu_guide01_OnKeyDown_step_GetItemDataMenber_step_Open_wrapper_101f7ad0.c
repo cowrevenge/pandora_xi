@@ -40,7 +40,7 @@ L_101f7b1f: ;
             t1 = eax * 3u + (uint8_t)arg3;
             *out_eax = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t2 = (YkWndMapMain_YkWndMapMain_Open_wrapper(XI_CAST(struct YkWndMapMain *, ecx), t1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_edx), (*out_eax));
+            t2 = (YkWndMapMain_YkWndMapMain_Open_wrapper(XI_CAST(struct YkWndMapMain *, ecx), t1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_edx), (*out_eax));
             eax = t2;
         }
     }

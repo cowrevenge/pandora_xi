@@ -12,7 +12,7 @@ uint32_t TexObj_Upload(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax,
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x68u;
@@ -471,7 +471,7 @@ E_1003a4d6:
     *out_ecx = ecx;
     *out_edx = t37;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40u);
-    t38 = D3DXCreateTexture(XI_CAST(unsigned char *, (*out_ecx)), t37, ecx, eax, 0u, 0u, 0x15u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), ebp, edi, edx, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t38 = D3DXCreateTexture(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0x15u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), t37, (*out_ecx), eax, ebp, edi, edx, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t39 = (*out_ecx);
     t40 = (*out_edx);
     eax = t38;
@@ -672,7 +672,7 @@ E_1003a779:
             xi_st32(pnx_sp0 + (-104), (uint32_t)(t96));
             *out_edx = t96;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40u);
-            D3DXLoadSurfaceFromMemory(0u, t96, 0u, 0u, t95, t94, t93, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 1u, 0u, eax, ebp, ebx, ecx, edi, edx, in_esi, ebx, edi, edx, in_esi, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            D3DXLoadSurfaceFromMemory(0u, t95, t94, t93, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, t96, 0u, 0u, 0u, eax, ebp, ebx, ecx, edi, edx, in_esi, ebx, edi, edx, in_esi, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t97 = (*out_edx);
             edx = t97;
 E_1003a7a9:
@@ -891,7 +891,7 @@ E_1003a652:
             xi_st32(pnx_sp0 + (-104), (uint32_t)(t65));
             *out_edx = t63;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40u);
-            D3DXLoadSurfaceFromMemory(0u, t65, 0u, 0u, t64, t63, t62, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 1u, 0u, eax, ebp, ebx, ecx, edi, edx, in_esi, ebx, edi, edx, in_esi, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            D3DXLoadSurfaceFromMemory(0u, t64, t63, t62, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, t65, 0u, 0u, 0u, eax, ebp, ebx, ecx, edi, edx, in_esi, ebx, edi, edx, in_esi, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t66 = (*out_edx);
             edx = t66;
 E_1003a682:
@@ -1054,7 +1054,7 @@ E_10039eaf:
     *out_ecx = t3;
     *out_edx = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40u);
-    t5 = D3DXCreateTexture(XI_CAST(unsigned char *, (*out_ecx)), t4, t3, t2, 0u, 0u, loc_4c, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), ebp, edi, edx, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = D3DXCreateTexture(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, loc_4c, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), t4, t3, t2, ebp, edi, edx, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     eax = t5;
@@ -1109,7 +1109,7 @@ E_10039f14:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(uintptr_t)(self));
     t11 = xi_ld32(self + (8));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40u);
-    (TexObj_Upload_inner_step(0u, XI_CAST(unsigned char *, t11), (uint32_t)(uintptr_t)(self), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), ebx, edi, in_esi, ebp, ebx, edi, in_esi, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)(self), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (TexObj_Upload_inner_step(0u, XI_CAST(unsigned char *, t11), (uint32_t)(uintptr_t)(self), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), ebx, edi, in_esi, ebp, ebx, edi, in_esi, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)(self), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t12 = (*out_ecx);
     ecx = t12;
 E_10039f22:
@@ -1473,7 +1473,7 @@ E_1003a467:
     *out_ecx = ecx;
     *out_edx = t41;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40u);
-    t42 = D3DXCreateTexture(XI_CAST(unsigned char *, (*out_ecx)), t41, ecx, eax, 0u, 0u, 0x19u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), ebp, edi, edx, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t42 = D3DXCreateTexture(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0x19u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), t41, (*out_ecx), eax, ebp, edi, edx, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t43 = (*out_ecx);
     t44 = (*out_edx);
     eax = t42;
@@ -1692,7 +1692,7 @@ E_1003a83a:
         *out_ecx = t114;
         *out_edx = t116;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40u);
-        D3DXLoadSurfaceFromMemory(0u, t116, 0u, 0u, t115, t114, t113, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 1u, 0u, eax, ebp, ebx, ecx, edi, edx, in_esi, ebx, edi, edx, in_esi, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        D3DXLoadSurfaceFromMemory(0u, t115, t114, t113, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, t116, 0u, 0u, 0u, eax, ebp, ebx, ecx, edi, edx, in_esi, ebx, edi, edx, in_esi, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t117 = (*out_ecx);
         t118 = (*out_edx);
         ecx = t117;

@@ -33,10 +33,10 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-1060), (uint32_t)(in_edi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x440u);
-    t1 = (uint32_t)(uintptr_t)(XiTextInputContext_getDisplayString(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_esi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_esi));
+    t1 = (uint32_t)(uintptr_t)(XiTextInputContext_getDisplayString(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_esi, in_esi, (pnx_sp0_src - 0x428u), out_eax, &pnx_callee_esi));
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (uint32_t)(uintptr_t)(XiTextInputContext_getDisplayStringLen(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_esi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_esi));
+    t3 = (uint32_t)(uintptr_t)(XiTextInputContext_getDisplayStringLen(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_esi, in_esi, (pnx_sp0_src - 0x428u), out_eax, &pnx_callee_esi));
     t4 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, t1) + (0)) != 0x7fu)
     {
@@ -59,7 +59,7 @@ L_101c62e3: ;
     *out_eax = eax;
     *out_edx = t5;
     pnx_esp = pnx_sp0_src - 0x424u;
-    t6 = (uint32_t)(uintptr_t)(FsCSKButtons_do_font_find_gaiji_shape_for_char((uint32_t)(pnx_sp0_src + (uint32_t)(-1052)), edi, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-1052)), 0x41au, t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6a4u), 0u, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, 0u, edi, 0u, (pnx_esp - 0x1cu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t6 = (uint32_t)(uintptr_t)(FsCSKButtons_do_font_find_gaiji_shape_for_char(0u, 0x41au, t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6a4u), edi, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-1052)), 0u, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, 0u, edi, 0u, (pnx_esp - 0x1cu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t7 = (*out_edx);
     if ((int32_t)t6 <= 0)
     {
@@ -95,7 +95,7 @@ L_101c6341: ;
     xi_st32(pnx_sp0 + (-1064), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1052))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1052));
     pnx_esp = pnx_sp0_src - 0x424u;
-    t8 = font_find_gaiji_shape_for_char(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-1052)), eax, (*out_edx), (pnx_esp - 0x18u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = font_find_gaiji_shape_for_char(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-1052)), eax, (*out_edx), (pnx_sp0_src - 0x42cu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-1056));
     *out_edi = xi_ld32(pnx_sp0 + (-1060));

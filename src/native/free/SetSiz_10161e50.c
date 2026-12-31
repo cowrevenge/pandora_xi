@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SetSiz_10161e50.h"
 
-void SetSiz(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+uint32_t SetSiz(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t edx;
@@ -16,7 +16,7 @@ uint32_t eax;
     t2 = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1062193cu))) + (82));
     xi_st16(self + (82), (uint16_t)((uint16_t)t2));
     *out_edx = (in_edx & 0xffff0000u) | t2;
-    return;
+    return t1;
 L_10161e6a: ;
     q3 = (int64_t)cow_muls(0x51eb851fu, (uint32_t)(int16_t)((XI_GLOBAL(uint32_t, 0x106218b8u)) - (XI_GLOBAL(uint32_t, 0x106218b4u)) - 0x200u) * (uint32_t)(int16_t)arg1);
     t4 = (uint32_t)((int32_t)cow_qhi(q3) >> 5u);
@@ -36,5 +36,5 @@ L_10161e6a: ;
     }
     xi_st16(self + (82), (uint16_t)((uint16_t)edx));
     *out_edx = edx;
-    return;
+    return eax;
 }

@@ -28,11 +28,11 @@ L_10067dee:;
     *out_edx = edx;
     t1 = ((uint32_t)script_string_scan_small_a((uintptr_t)self, eax, 0u));
     t2 = (uint32_t)(*out_edx);
-    if (((struct o_10064440_v2 *)esi)[1].f_0 != 0u)
+    if (((struct o_10004f10_v366 *)esi)[1].f_0 != 0u)
     {
-        eax = (t1 & 0xffffff00u) | ((struct o_10064440_v2 *)esi)[1].f_0;
+        eax = (t1 & 0xffffff00u) | ((struct o_10004f10_v366 *)esi)[1].f_0;
         edx = t2;
-        esi = (uintptr_t)((((struct o_10064440_v2 *)esi) + (1)));
+        esi = (uintptr_t)((((struct o_10004f10_v366 *)esi) + (1)));
         goto L_10067dee;
     }
     edx = t2;

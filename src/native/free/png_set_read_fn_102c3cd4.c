@@ -14,7 +14,7 @@
 extern uintptr_t png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define png_warning(sp, ...) (png_warning)(__VA_ARGS__)
 #endif
-void png_set_read_fn(struct o_102c3cd4_0 *param_1, uint32_t param_2, uintptr_t param_3, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void png_set_read_fn(struct o_102c3cd4_0 *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -32,8 +32,8 @@ void png_set_read_fn(struct o_102c3cd4_0 *param_1, uint32_t param_2, uintptr_t p
     if (((int32_t)param_1->f_4c) != 0)
     {
         param_1->f_4c = 0;
-        (png_warning(-12, 0x0u, 0u, (uintptr_t)param_1, (uintptr_t)(&g_103c85b0), in_esi, in_esi, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
-        (png_warning(-12, 0x0u, 0u, (uintptr_t)param_1, (uintptr_t)(&g_103c857c), in_esi, in_esi, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
+        (png_warning(-16, 0x0u, (uintptr_t)param_1, (uintptr_t)param_1, param_2, in_esi, in_esi, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
+        (png_warning(-24, 0x0u, (uintptr_t)param_1, (uintptr_t)param_1, param_2, in_esi, in_esi, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
     }
     param_1->f_14c = 0;
     return;
@@ -42,4 +42,4 @@ void png_set_read_fn(struct o_102c3cd4_0 *param_1, uint32_t param_2, uintptr_t p
 #undef png_warning
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_set_read_fn(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) png_set_read_fn((struct o_102c3cd4_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define png_set_read_fn(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) png_set_read_fn((struct o_102c3cd4_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

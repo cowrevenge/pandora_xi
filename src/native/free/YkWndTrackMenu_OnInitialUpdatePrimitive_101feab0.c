@@ -9,7 +9,7 @@
 #include "YkWndMapList_fn_101fd220_101fd220.h"
 #include "menu_bluinven_fn_101fd9f0_101fd9f0.h"
 
-void YkWndTrackMenu_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndTrackMenu_OnInitialUpdatePrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -147,7 +147,7 @@ E_101feb91:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101feae6: ;
 E_101feae6:
     esi = 0u;
@@ -203,5 +203,5 @@ E_101feb96:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    YkWndMapList_fn_101fd220(XI_CAST(struct YkWndMapList *, ecx), arg_0x4, arg_0x8, edx, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)); return;
+    return YkWndMapList_fn_101fd220(XI_CAST(struct YkWndMapList *, ecx), arg_0x4, arg_0x8, edx, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));        
 }

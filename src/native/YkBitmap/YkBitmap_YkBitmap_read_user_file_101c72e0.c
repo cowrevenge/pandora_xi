@@ -8,6 +8,8 @@
 
 uint32_t YkBitmap_YkBitmap_read_user_file(uint32_t pnx_entry, struct YkBitmap *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -138,7 +140,7 @@ E_101c7393:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t11));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t12 = (YkWndMapMain_fn_101c8c50(t11, edi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t12 = (YkWndMapMain_fn_101c8c50(t11, edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx), 0u);
     t13 = (*out_edx);
     if (xi_ld32(pnx_sp0 + (-4)) != t12)
     {

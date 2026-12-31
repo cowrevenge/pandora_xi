@@ -289,7 +289,7 @@ E_101d2c97:
 E_101d2c90:
                 *out_edx = arg1;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-                YkMyroom_YkMyroom_delete_furniture_slot(0u, XI_PTRP(struct YkMyroom *, self), loc_38, loc_34, arg1, loc_2c, in_ebx, edi, edx, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x14u), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                YkMyroom_YkMyroom_delete_furniture_slot(0u, XI_CAST(struct YkMyroom *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), loc_2c, loc_38, loc_34, in_ebp, in_ebx, edi, edx, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x14u), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t20 = (*out_edx);
                 edx = t20;
             }

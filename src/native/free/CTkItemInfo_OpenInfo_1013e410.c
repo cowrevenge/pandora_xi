@@ -19,7 +19,7 @@ uint32_t t1;
     xi_st8(self + (880), (uint8_t)(0u));
     xi_st8(self + (881), (uint8_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CTkItemInfo_CTkItemInfo_open_or_reset((struct CTkItemInfo *)(uintptr_t)(uintptr_t)(self), arg2, arg3, arg4, arg5, arg3, (*out_edx), (pnx_esp - 0x14u), out_eax), (*out_eax));
+    CTkItemInfo_CTkItemInfo_open_or_reset((struct CTkItemInfo *)(uintptr_t)(uintptr_t)(self), arg5, arg2, arg3, arg4, arg3, (*out_edx), (pnx_sp0_src - 0x18u), out_eax);
     xi_st32(self + (888), (uint32_t)(arg6));
     t1 = xi_ld32(self + (0));
     xi_st32(self + (892), (uint32_t)(arg7));

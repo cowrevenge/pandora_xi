@@ -53,7 +53,7 @@ uint32_t cmd_blacklist(uint32_t arg3, uint32_t in_df, uintptr_t in_edx, uintptr_
         eax = g_1047d490;
         goto L_1007c72b;
     }
-    t1 = ((struct o_100799d0_v0 *)g_103551e0)->f_4;
+    t1 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
     t2 = g_103551e0;
     esi = t1;
     edi = (uintptr_t)(&g_10357dd8);
@@ -92,9 +92,9 @@ uint32_t cmd_blacklist(uint32_t arg3, uint32_t in_df, uintptr_t in_edx, uintptr_
         goto L_1007c701;
     }
     edx = t2;
-    t3 = ((struct o_100799d0_v0 *)edx)->f_8;
+    t3 = ((struct o_10078260_v91 *)edx)->f_8;
     *out_edx = edx;
-    ((uint32_t)cmd_query_player_by_name(-12, (uintptr_t)((uintptr_t *)(*out_ecx)), t3, (uintptr_t)c_1007c7c0, edx, &pnx_callee_eax, out_ecx, out_edx));
+    ((uint32_t)cmd_query_player_by_name(-20, (uintptr_t)((void *)(*out_ecx)), t3, (uintptr_t)c_1007c7c0, edx, &pnx_callee_eax, out_ecx, out_edx));
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
     return arg3;
@@ -133,9 +133,9 @@ L_1007c701:;
     {
         goto L_1007c736;
     }
-    t5 = ((struct o_100799d0_v0 *)edx)->f_8;
+    t5 = ((struct o_10078260_v91 *)edx)->f_8;
     *out_edx = edx;
-    ((uint32_t)cmd_query_player_by_name(-20, (uintptr_t)((uintptr_t *)(*out_ecx)), t5, (uintptr_t)c_1007c920, edx, &pnx_callee_eax, out_ecx, out_edx));
+    ((uint32_t)cmd_query_player_by_name(-20, (uintptr_t)((void *)(*out_ecx)), t5, (uintptr_t)c_1007c920, edx, &pnx_callee_eax, out_ecx, out_edx));
     t6 = (uint32_t)(*out_edx);
     *out_edx = t6;
     return arg3;

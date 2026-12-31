@@ -360,7 +360,7 @@ E_100a1cbd:
         xi_st32(pnx_sp0 + (-1608), (uint32_t)(0x103d3c84u));
         t31 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x624u);
-        (XiEvent_Spawn(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-1560))), 0x103d3c84u, esi, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1560)), t30, 0u, 0u, t31, t30, t31, t30, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (XiEvent_Spawn(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-1560))), (uint32_t)(pnx_sp0_src + (uint32_t)(-1560)), t30, 0u, t31, t29, 0x103d3c84u, esi, 1u, t30, t31, t30, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t32 = (*out_edx);
         edx = t32;
     }

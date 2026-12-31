@@ -31,10 +31,10 @@ uintptr_t TextEntryPromptMenu_deleting_dtor(struct o_101d1ac0_0 *self, uint32_t 
     uintptr_t t6;
     self->a_0[0].f_0 = (uintptr_t)c_10338320;
     *out_edx = in_edx;
-    t1 = TextEntryPromptMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(-4, eax, out_edx);
+    t1 = TextEntryPromptMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(-8, eax, out_edx);
     t2 = (*out_edx);
     self->a_0[0].f_0 = (uintptr_t)c_10333360;
-    *out_ecx = (uintptr_t)(&self->a_0[1]);
+    *out_ecx = (uintptr_t)(&self->a_0[0].f_4);
     *out_edx = t2;
     t3 = (CTkObject_dtor(), 0u);
     t4 = (*out_ecx);

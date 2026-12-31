@@ -7,7 +7,7 @@
 #include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 
-void EnvMapSubA_do_UpdateVertex(uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t EnvMapSubA_do_UpdateVertex(uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -76,7 +76,7 @@ L_10026339: ;
     xi_st32(pnx_sp0 + (-128), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-132), (uint32_t)(2u));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-96));
-    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 2u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-96)), 0x10u, 0u, 0u, 0u, edx, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0x10u, 2u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-96)), 0u, 0u, 0u, edx, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     xi_st32(pnx_sp0 + (-112), (uint32_t)(esi + 1u));
     if ((int32_t)(esi + 1u) < 17)
@@ -107,7 +107,7 @@ L_10026395: ;
     xi_st32(pnx_sp0 + (-128), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-132), (uint32_t)(2u));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-96));
-    t14 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 2u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-96)), 0x10u, 0u, 0u, 0u, edx, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t14 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0x10u, 2u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-96)), 0u, 0u, 0u, edx, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     xi_st32(pnx_sp0 + (-112), (uint32_t)(esi + 1u));
     if ((int32_t)(esi + 1u) < 17)
@@ -126,5 +126,5 @@ L_10026395: ;
     t17 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-116));
     *out_edx = t17;
-    return;
+    return t16;
 }

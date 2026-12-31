@@ -29,7 +29,7 @@ L_1006baa8:;
     {
         eax = (uintptr_t)((struct o_1006baa0_v1 *)esi)->f_8;
         *out_eax = eax;
-        t1 = ((struct x_menu_lnowin *)(XI_AT(-8) Allocator_Generic(XI_ROOM(0xcu), out_eax, out_ecx, out_edx)));
+        t1 = ((struct x_menu_lnowin *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0xcu), out_eax, out_ecx, out_edx)));
         t2 = (uint32_t)(*out_ecx);
         t3 = (*out_edx);
         if (t1 == 0)

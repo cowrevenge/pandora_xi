@@ -3,7 +3,7 @@
 #include "FDtBrowser_CurNode_1010a4d0.h"
 #include "FDtHist_CurNode_1010d220.h"
 
-struct o_1010a4d0_v3 *FDtBrowser_CurNode(struct o_1010a4d0_0 *self)
+struct o_1000c050_v3 **FDtBrowser_CurNode(struct o_1010a4d0_0 *self)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t p = self->f_8f0;
@@ -11,7 +11,7 @@ struct o_1010a4d0_v3 *FDtBrowser_CurNode(struct o_1010a4d0_0 *self)
     {
         return 0;
     }
-    return (FDtHist_CurNode((struct o_1010d220_0 *)p, &pnx_callee_eax), ((struct o_1010a4d0_v3 *)pnx_callee_eax));
+    return (FDtHist_CurNode((struct o_1010d220_0 *)p, &pnx_callee_eax), ((struct o_1000c050_v3 **)pnx_callee_eax));
     return 0;
 }
 

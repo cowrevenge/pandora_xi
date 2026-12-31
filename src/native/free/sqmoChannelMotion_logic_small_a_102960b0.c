@@ -14,12 +14,12 @@ uint32_t sqmoChannelMotion_logic_small_a(uintptr_t arg_0x4, uintptr_t *out_eax, 
 #endif
     uintptr_t pnx_callee_eax = 0u;
     struct o_102960b0_1 *arg = ((struct o_102960b0_1 *)arg_0x4);
-    struct o_100631b0_v20 *val = arg->f_28;
+    struct o_10023290_v5 *val = arg->f_28;
     arg_0x4 = (uintptr_t)val;
     *out_eax = (uintptr_t)arg;
     *out_ecx = (uintptr_t)val;
     a_4 = (uintptr_t)val;
-    uint32_t result = (SqgxVertexShaderRelease_compute_indirect_a((struct o_10049520_v14 *)val, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    uint32_t result = (SqgxVertexShaderRelease_compute_indirect_a((struct o_100446a0_v307 *)val, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     *out_edx = (uint32_t)(*out_edx);
     return result;
     return 0u;

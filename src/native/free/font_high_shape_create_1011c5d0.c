@@ -19,7 +19,7 @@ uint32_t font_high_shape_create(uintptr_t *arg0, uintptr_t arg1, uintptr_t arg2,
     *out_eax = product;
     *out_ebp = arg1;
     *out_edi = size;
-    struct o_1011c5d0_v11 *ptr = ((struct o_1011c5d0_v11 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(size), out_eax, &pnx_callee_ecx, out_edx)));
+    struct o_1011c5d0_v11 *ptr = ((struct o_1011c5d0_v11 *)(XI_AT(-24) Allocator_Generic(XI_ROOM(size), out_eax, &pnx_callee_ecx, out_edx)));
     *out_ebx = ebx0;
     *out_ebp = ebp0;
     *out_esi = esi0;

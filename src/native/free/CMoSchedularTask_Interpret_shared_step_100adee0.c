@@ -26,7 +26,7 @@ void CMoSchedularTask_Interpret_shared_step(uint32_t param_1, uint32_t param_2, 
       }
       else if (((int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)((XI_GLOBAL(uint32_t, 0x10485f7au)))))) + (368)) != 1) &&
               ((int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)((XI_GLOBAL(uint32_t, 0x10485f7au)))))) + (368)) != 3)) goto L_100adf62;
-      uVar2 = ElemIdle_do_call_helper_for_DrawPet(0u, 0u, param_1, param_2, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), param_1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      uVar2 = ElemIdle_do_call_helper_for_DrawPet(0u, param_2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x18u), param_1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       puVar3 = 0x10330188u;
       while ((((param_3 & 1 << ((uint8_t)xi_ld32(XI_PTR(unsigned char *, puVar3) + (-4)) & 0x1f)) == 0 || ((xi_ld32(XI_PTR(unsigned char *, puVar3) + (0)) & uVar2) == 0)) ||
              ((xi_ld32(XI_PTR(unsigned char *, puVar3) + (4)) & uVar2) == 0))) {

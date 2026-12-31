@@ -1,31 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101df130.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101df130 */
+#define XI_TYPED
 #include "KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper_101df130.h"
-#include "CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a_100991d0.h"
 #include "NetCellFont_CeilDiv10Max10_wrapper_10101cb0.h"
 
-uint32_t KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a */
+#ifdef XI_JUDGE32
+#include "CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a_100991d0.h"
+#define CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a() ((uintptr_t)(uint32_t)(CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a)())
+#else
+extern uintptr_t CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a(void);
+#endif
+uint32_t KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper(void *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    struct o_1008cd90_v762 *eax;
+    uintptr_t ecx;
     uint32_t esi;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    struct o_1008cd90_v762 *t4;
+    uintptr_t t5;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = NetCellFont_CeilDiv10Max10_wrapper(arg1);
     t2 = (*out_ecx);
-    t3 = (*out_edx);
+    t3 = (uint32_t)(*out_edx);
     *out_ecx = t2;
-    t4 = CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a();
+    t4 = ((struct o_1008cd90_v762 *)CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a());
     t5 = (*out_ecx);
-    if (t4 == 0u)
+    if (t4 == 0)
     {
         esi = (uint8_t)t1;
     }
@@ -34,8 +37,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         eax = t4;
         ecx = t5;
         esi = (uint8_t)t1;
-        esi = esi + (xi_ld16(XI_PTR(unsigned char *, eax) + (2)) >> 7u & 0x3fu);
+        esi = esi + ((eax->f_2 >> 7u) & 0x3fu);
     }
     return esi;
-    return eax;
 }
+
+#undef CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper(a0, a1, a2, a3, a4, a5) KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

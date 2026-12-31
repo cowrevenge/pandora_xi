@@ -18,7 +18,7 @@ void forward_do_Clear(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src, u
     xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
       *out_eax = (MenuPanels_Clear(XI_CAST(uint32_t *, (*out_ecx)), out_eax, &pnx_callee_ecx), (*out_eax));
       *out_eax = (DmsgText_Clear(XI_CAST(uint32_t *, (in_esi + 104u))), 0u);
-      *out_eax = (TextInputFiles_EntriesCtorEmpty((in_esi + 120u), 0u, (pnx_esp - 0x4u), out_eax, out_edx), (*out_eax));
+      *out_eax = (TextInputFiles_EntriesCtorEmpty((in_esi + 120u), 0u, (pnx_sp0_src - 0x8u), out_eax, out_edx), (*out_eax));
       xi_st32(XI_PTR(unsigned char *, param_1) + (132), (uint32_t)(0xffffffff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (144), (uint32_t)(0));
       *out_eax = (uint32_t)(param_1); return;

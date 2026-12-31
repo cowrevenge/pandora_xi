@@ -38,7 +38,7 @@ uint32_t eax;
     *out_eax = arg1;
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x140u);
-    t1 = fn_101c3e40(0u, arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(-284)), arg3, in_ebp, edx, in_esi, (pnx_esp - 0x14u), &pnx_callee_ecx);
+    t1 = fn_101c3e40(0u, arg3, arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(-284)), in_ebp, edx, in_esi, (pnx_sp0_src - 0x140u), &pnx_callee_ecx);
     t2 = (*out_edx);
     if ((int32_t)t1 >= 0)
     {

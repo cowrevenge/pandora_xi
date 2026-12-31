@@ -4,10 +4,10 @@
 
 void nt_queue_advance_head(struct o_1026be32_0 *arg1, struct o_1026be32_1 *arg2)
 {
-    struct o_1026be32_v6 *loc_8;
-    struct o_1026be32_v6 *t1;
+    struct o_1008e290_v38 *loc_8;
+    struct o_1008e290_v38 *t1;
     t1 = arg1->f_18;
-    arg1->f_18 = (struct o_1026be32_v6 *)arg2;
+    arg1->f_18 = (struct o_1008e290_v38 *)arg2;
     arg2->f_14 = (uintptr_t)arg1;
     arg2->f_18 = (uintptr_t)t1;
     if (t1 != 0)

@@ -34,7 +34,7 @@ uintptr_t MenuPanels_DrawTargetEntryIcons_inner_step_step_dtor(struct o_10228340
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
-    struct o_10227a20_v6 *t14;
+    struct o_102278b0_v9 *t14;
     uintptr_t t15;
     uintptr_t t2;
     uintptr_t t3;
@@ -126,7 +126,7 @@ L_10228393:;
     ecx = t8;
     edx = t9;
     *out_edx = edx;
-    t10 = g_106671b4;
+    t10 = *((struct o_102277e0_v23 **)&g_106671a4.a_c[0].f_4);
     t11 = (XI_AT(-32) MenuPanels_do_dtor((struct o_102272b0_0 *)t10, (struct o_102272b0_1 *)ecx, arg1, 0u, ebx, 0u, edx, esi, &pnx_callee_eax, out_edx));
     t12 = (*out_ecx);
     t13 = (*out_edx);
@@ -154,7 +154,7 @@ L_102283e6:;
     return loc_4;
 L_102283fe:;
     t14 = &self->a_8[(int32_t)((uint32_t)ebx)];
-    t15 = (XI_AT(-32) MenuPanels_do_dtor((struct o_102272b0_0 *)g_106671b4, (struct o_102272b0_1 *)t14, arg1, 0u, ebx, 0u, edx, esi, &pnx_callee_eax, out_edx));
+    t15 = (XI_AT(-32) MenuPanels_do_dtor((struct o_102272b0_0 *)(*((struct o_102277e0_v23 **)&g_106671a4.a_c[0].f_4)), (struct o_102272b0_1 *)t14, arg1, 0u, ebx, 0u, edx, esi, &pnx_callee_eax, out_edx));
     if (((int32_t)t15) <= 0)
     {
         goto L_10228432;

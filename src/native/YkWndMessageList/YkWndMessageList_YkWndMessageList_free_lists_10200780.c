@@ -8,15 +8,15 @@ void YkWndMessageList_YkWndMessageList_free_lists(struct o_10200780_0 *param_1, 
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (*out_ecx);
-    if (param_1->a_0[27].f_0 != 0)
+    if (param_1->f_6c != 0)
     {
-        *out_eax = (XI_AT(-8) operator_delete(param_1->a_0[27].f_0, out_eax, &pnx_callee_ecx));
-        param_1->a_0[27].f_0 = 0;
+        *out_eax = (XI_AT(-12) operator_delete((*out_eax), out_eax, &pnx_callee_ecx));
+        param_1->f_6c = 0;
     }
-    if (param_1->a_0[26].f_0 != 0)
+    if (param_1->f_68 != 0)
     {
-        *out_eax = (XI_AT(-8) operator_delete(param_1->a_0[26].f_0, out_eax, &pnx_callee_ecx));
-        param_1->a_0[26].f_0 = 0;
+        *out_eax = (XI_AT(-12) operator_delete(param_1->f_68, out_eax, &pnx_callee_ecx));
+        param_1->f_68 = 0;
     }
     return;
 }

@@ -94,7 +94,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0x3fu));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t11 = CTkInputCtrl_fn_10123a70(0x3fu, 0x30u, 1u, (*out_edx), (pnx_esp - 0x20u), 0x30u, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t11 = CTkInputCtrl_fn_10123a70(1u, eax, 1u, (*out_edx), (pnx_sp0_src - 0x24u), 0x30u, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t12 = (*out_edx);
         if ((uint8_t)t11 != 0u)
         {
@@ -105,7 +105,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
                 t13 = xi_ld32(self + (24));
                 xi_st32(pnx_sp0 + (-20), (uint32_t)(t13));
                 pnx_esp = pnx_sp0_src - 0x4u;
-                (StDancer_SetJobLock(XI_CAST(unsigned char *, ecx), t13, edx, (pnx_esp - 0x8u)), 0u);
+                (StDancer_SetJobLock(XI_CAST(unsigned char *, ecx), t13, edx, (pnx_sp0_src - 0x18u)), 0u);
                 xi_st32(self + (32), (uint32_t)(1u));
             }
             else
@@ -127,7 +127,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
         t15 = (XI_GLOBAL(uint32_t, 0x106693fcu));
         pnx_esp = pnx_sp0_src - 0x10u;
-        t16 = StDancer_GetJobInfo(0u, XI_CAST(unsigned char *, t15), 0u, t14, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t14, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
+        t16 = StDancer_GetJobInfo(0u, XI_CAST(unsigned char *, t15), 0u, t14, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t14, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (pnx_sp0_src - 0x24u), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
         t17 = (*out_ecx);
         t18 = (*out_edx);
         if (t16 != 0u)

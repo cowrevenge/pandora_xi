@@ -7,7 +7,7 @@
 #include "mdlview_printf_to_output_10291220.h"
 #include "sq_debug_printf_102858b0.h"
 
-void mdlviewWriteCameraFile(uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t mdlviewWriteCameraFile(uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -178,7 +178,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xe4u);
     t7 = sq_debug_printf(0x103b21d8u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     *out_edx = t8;
-    return;
+    return t7;
 L_10272c25: ;
     xi_st32(pnx_sp0 + (-156), (uint32_t)(0x103b2384u));
     xi_st32(pnx_sp0 + (-160), (uint32_t)(esi));
@@ -571,5 +571,5 @@ L_10272c25: ;
     *out_ebx = in_ebx;
     *out_edi = in_edi;
     *out_edx = t122;
-    return;
+    return t123;
 }

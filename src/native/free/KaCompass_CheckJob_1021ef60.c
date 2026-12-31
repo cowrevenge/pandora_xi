@@ -65,6 +65,6 @@ L_1021efd8: ;
 L_1021efdd: ;
     d3 = (double)(float)xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(float, 0x103344b4u)));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (Menu_SetPanelMetrics(cow_f2bits(d3), loc_4, loc_8, cow_f2bits(d3), loc_4, pnx_st, pnx_top, 0u), 0u);
+    (Menu_SetPanelMetrics(cow_f2bits(d3), loc_8, loc_8, cow_f2bits(d3), loc_4, pnx_st, pnx_top, 0u), 0u);
     return;
 }

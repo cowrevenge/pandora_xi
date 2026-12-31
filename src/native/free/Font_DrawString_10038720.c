@@ -269,7 +269,7 @@ E_100388c9:
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-112));
             t29 = (XI_GLOBAL(uint32_t, 0x1045666cu));
             pnx_esp = pnx_sp0_src - 0x9cu;
-            t30 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, t29), 5u, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-112)), 0x1cu, ebp, 0u, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+            t30 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, t29), 0x1cu, 5u, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-112)), ebp, 0u, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
             t31 = (*out_ecx);
             t32 = (*out_edx);
             eax = t30;

@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10272630 */
 #define XI_TYPED
 #include "StAvatar_SetEntryPosition_wrapper_10272630.h"
-
-/* not converted yet: StAvatar_SetEntryPosition */
-#ifdef XI_JUDGE32
 #include "StAvatar_SetEntryPosition_102725c0.h"
-#ifdef XI_STACK
-#define StAvatar_SetEntryPosition(sp, a0, a1, a2, a4, a5, a6) (StAvatar_SetEntryPosition)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define StAvatar_SetEntryPosition(sp, a0, a1, a2, a4, a5, a6) (StAvatar_SetEntryPosition)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void StAvatar_SetEntryPosition(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StAvatar_SetEntryPosition(sp, ...) (StAvatar_SetEntryPosition)(__VA_ARGS__)
-#endif
+
 uint32_t StAvatar_SetEntryPosition_wrapper(uint32_t param, uint32_t eax, uint32_t edi, uint32_t edx, uint32_t esi, struct x_FsWordEntry *in_edi, uintptr_t in_esi, uint32_t saved_edi, uint32_t saved_esi, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -32,7 +21,7 @@ uint32_t StAvatar_SetEntryPosition_wrapper(uint32_t param, uint32_t eax, uint32_
     *out_esi = 0u;
     do
     {
-        *out_eax = (StAvatar_SetEntryPosition(-20, in_esi, (uintptr_t)in_edi, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        *out_eax = ((XI_AT(-20) StAvatar_SetEntryPosition(in_esi, in_edi, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
         *out_esi = (uint32_t)in_esi + 1u;
     }
     while (((int32_t)in_esi) < ((int32_t)5));
@@ -42,7 +31,6 @@ uint32_t StAvatar_SetEntryPosition_wrapper(uint32_t param, uint32_t eax, uint32_
     return 0u;
 }
 
-#undef StAvatar_SetEntryPosition
 #undef l_4
 #undef l_8
 

@@ -37,7 +37,7 @@ L_102f7756: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    (D3DX_png_read_data(0u, arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 4u, (*out_eax), in_edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (D3DX_png_read_data(0u, arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 4u, (*out_eax), in_edx, (pnx_sp0_src - 0x1cu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     if (edi == 0u)

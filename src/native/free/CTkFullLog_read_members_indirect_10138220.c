@@ -4,8 +4,8 @@
 
 void CTkFullLog_read_members_indirect(struct o_10074380_v20 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = g_10578158;
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((int32_t)((struct o_100800a0_v3 *)g_10578158)->f_4) - ((int32_t)param_1->f_20))));
+    *out_eax = (uintptr_t)g_10578158;
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((int32_t)g_10578158->f_4) - ((int32_t)param_1->f_20))));
     return;
 }
 

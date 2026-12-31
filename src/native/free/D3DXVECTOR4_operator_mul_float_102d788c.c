@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DXVECTOR4_operator_mul_float_102d788c.h"
 
-void D3DXVECTOR4_operator_mul_float(struct o_10026ef0_0 *self, struct o_10026ef0_0 *arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t D3DXVECTOR4_operator_mul_float(struct o_10026ef0_0 *self, struct o_10026ef0_0 *arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -16,8 +16,8 @@ void D3DXVECTOR4_operator_mul_float(struct o_10026ef0_0 *self, struct o_10026ef0
     arg1->f_4 = (float)((float)d2);
     arg1->f_8 = (float)((float)d3);
     arg1->f_c = (float)((float)d4);
-    return;
+    return (uintptr_t)arg1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXVECTOR4_operator_mul_float(a0, a1, a2, a3, a4, a5, a6) D3DXVECTOR4_operator_mul_float((struct o_10026ef0_0 *)(uintptr_t)(a0), (struct o_10026ef0_0 *)(uintptr_t)(a1), (a3), (a4), (a5), (a6))
+#define D3DXVECTOR4_operator_mul_float(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)D3DXVECTOR4_operator_mul_float((struct o_10026ef0_0 *)(uintptr_t)(a0), (struct o_10026ef0_0 *)(uintptr_t)(a1), (a3), (a4), (a5), (a6)))

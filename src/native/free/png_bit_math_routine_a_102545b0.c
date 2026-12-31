@@ -5,13 +5,13 @@
 #include "operator_delete_10311bf0.h"
 #include "std_compute_indirect_102555c0.h"
 
-void png_bit_math_routine_a(struct o_102545b0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void png_bit_math_routine_a(struct o_102545b0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     uintptr_t ebp;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;
     uint32_t t10;
@@ -25,31 +25,31 @@ void png_bit_math_routine_a(struct o_102545b0_0 *self, uint32_t in_edx, uintptr_
     uint32_t t18;
     uintptr_t t19;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint8_t *t7;
     uint32_t t8;
     uint8_t *t9;
     t1 = self->f_24;
     *out_eax = t1;
     *out_edx = in_edx;
-    t2 = (uint32_t)(XI_AT(-8) operator_delete(t1, out_eax, out_ecx));
-    t3 = (uint32_t)(*out_edx);
+    t2 = (uint32_t)(XI_AT(-24) operator_delete(t1, out_eax, out_ecx));
+    t3 = (*out_edx);
     self->f_24 = 0u;
     self->f_28 = 0u;
     self->f_2c = 0u;
     t4 = self->f_14;
     *out_ecx = t4;
     *out_edx = t3;
-    (XI_AT(-24) operator_delete(t4, out_eax, out_ecx));
+    (XI_AT(-28) operator_delete(t4, out_eax, out_ecx));
     t5 = (uint32_t)(*out_ecx);
-    t6 = (uint32_t)(*out_edx);
+    t6 = (*out_edx);
     self->f_14 = 0u;
     self->f_18 = 0u;
     self->f_1c = 0u;
-    if ((uintptr_t)self->f_4 == self->f_8)
+    if (self->f_4 == self->f_8)
     {
         ecx = t5;
         edx = t6;
@@ -58,7 +58,7 @@ void png_bit_math_routine_a(struct o_102545b0_0 *self, uint32_t in_edx, uintptr_
     ecx = t5;
     edx = t6;
     ebp = self->f_8;
-    esi = (uintptr_t)self->f_4;
+    esi = self->f_4;
 L_102545e9:;
     if (((struct o_102545b0_v12 *)esi)->f_4 != 0u)
     {
@@ -81,7 +81,7 @@ L_102545e9:;
         edx = t10;
         t11 = ((struct o_102545b0_v12 *)esi)->f_4;
         *out_ecx = (uintptr_t)((struct o_102545b0_v12 *)esi);
-        *out_edx = edx;
+        *out_edx = (uint32_t)edx;
         t12 = (std_compute_indirect(t11, out_eax), ((uint8_t *)(*out_eax)));
         t13 = (*out_ecx);
         t14 = (uint32_t)(*out_edx);
@@ -99,9 +99,9 @@ L_1025462e:;
         goto L_102545e9;
     }
 L_1025463e:;
-    t19 = (uintptr_t)self->f_4;
+    t19 = self->f_4;
     (XI_AT(-24) operator_delete(t19, out_eax, out_ecx));
-    self->f_4 = 0;
+    self->f_4 = 0u;
     self->f_8 = 0u;
     self->f_c = 0u;
     return;
@@ -119,4 +119,4 @@ L_1025461b:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_bit_math_routine_a(a0, a1, a2, a3, a4, a5) (XI_SP(a2) png_bit_math_routine_a((struct o_102545b0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define png_bit_math_routine_a(a0, a1, a2, a3, a4, a5) (XI_SP(a2) png_bit_math_routine_a((struct o_102545b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

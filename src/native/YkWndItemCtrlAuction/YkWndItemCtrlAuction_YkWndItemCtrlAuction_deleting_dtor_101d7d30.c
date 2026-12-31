@@ -14,9 +14,9 @@ void YkWndItemCtrlAuction_YkWndItemCtrlAuction_deleting_dtor(uint32_t param_1, u
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (YkWndItemCtrlAuction_dtor(XI_CAST(unsigned char *, param_1), (*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    *out_eax = (YkWndItemCtrlAuction_dtor(XI_CAST(unsigned char *, param_1), (*out_edx), (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       if ((param_2 & 1) != 0) {
-        *out_eax = operator_delete(in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
+        *out_eax = operator_delete(in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx);
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

@@ -44,7 +44,7 @@ uint32_t eax;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
-    t2 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), arg1, 1u, 1u, 0u, 0u, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t1), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), arg1, 1u, 0u, 0u, edx, (pnx_sp0_src - 0x28u), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     if (xi_ld8(self + (332)) == 0u)
     {
@@ -68,7 +68,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t6));
     *out_edx = t7;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t8 = XiTextInputContext_getDisplayString(arg2, XI_CAST(unsigned char *, t6), in_esi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_esi);
+    t8 = XiTextInputContext_getDisplayString(arg2, XI_CAST(unsigned char *, t6), in_esi, in_esi, (pnx_sp0_src - 0x2cu), out_eax, &pnx_callee_esi);
     t9 = (*out_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t8));
     pnx_esp = pnx_sp0_src - 0x24u;
@@ -82,7 +82,7 @@ L_1012ddec: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t10 = XiTextInputContext_getString(XI_CAST(unsigned char *, arg2), 0u, 0u, eax, (*out_edx), (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t10 = XiTextInputContext_getString(XI_CAST(unsigned char *, arg2), 0u, 0u, eax, (*out_edx), (pnx_sp0_src - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t10));
     t12 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-6));

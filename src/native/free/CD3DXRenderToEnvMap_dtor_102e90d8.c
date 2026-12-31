@@ -12,7 +12,7 @@ uint32_t eax;
     uint32_t t1;
     xi_st32(self + (0), (uint32_t)(0x103464e0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    CD3DXRenderToEnvMap_OnLostDevice((uint32_t)(uintptr_t)(self), in_edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    CD3DXRenderToEnvMap_OnLostDevice((uint32_t)(uintptr_t)(self), in_edx, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
     t1 = (*out_edx);
     if (xi_ld32(self + (8)) != 0u)
     {

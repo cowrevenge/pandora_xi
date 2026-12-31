@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_png_do_chop_102f0b9b.h"
 
-void D3DX_png_do_chop(struct o_102bfd29_0 *arg1, uintptr_t arg2, uint32_t in_edx, uintptr_t *out_edx)
+void D3DX_png_do_chop(struct o_102f0914_1 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uint32_t ecx;
     uint32_t edi;
@@ -10,21 +10,21 @@ void D3DX_png_do_chop(struct o_102bfd29_0 *arg1, uintptr_t arg2, uint32_t in_edx
     uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     if (arg1->f_9 != 0x10u)
     {
         edx = in_edx;
     }
     else
     {
-        if ((arg1->f_a * arg1->f_0) == 0u)
+        if ((arg1->f_a * (uint32_t)arg1->f_0) == 0u)
         {
-            ecx = arg1->f_a * arg1->f_0;
+            ecx = arg1->f_a * (uint32_t)arg1->f_0;
             edx = arg2;
         }
         else
         {
-            ecx = arg1->f_a * arg1->f_0;
+            ecx = arg1->f_a * (uint32_t)arg1->f_0;
             edx = arg2;
             esi = arg2;
             edi = ecx;
@@ -46,12 +46,12 @@ void D3DX_png_do_chop(struct o_102bfd29_0 *arg1, uintptr_t arg2, uint32_t in_edx
         t3 = arg1->f_0;
         arg1->f_9 = (uint8_t)8u;
         arg1->f_b = (uint8_t)((uint8_t)(t2 << 3u));
-        arg1->f_4 = (uint32_t)(t2 * t3);
+        arg1->f_4 = (uint32_t)(t2 * (uint32_t)t3);
         edx = ((uint32_t)edx & 0xffffff00u) | ((uint8_t)(t2 << 3u));
     }
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_do_chop(a0, a1, a2, a3) D3DX_png_do_chop((struct o_102bfd29_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define D3DX_png_do_chop(a0, a1, a2, a3) D3DX_png_do_chop((struct o_102f0914_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

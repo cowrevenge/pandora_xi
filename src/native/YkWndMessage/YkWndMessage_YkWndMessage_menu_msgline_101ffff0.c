@@ -17,7 +17,7 @@ uint32_t edx = (*out_edx);
     uint32_t t1;
     if ((XI_GLOBAL(uint8_t, 0x10663ac8u)) == 0u) goto L_1020000d;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    return (uint32_t)(ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, 0u, 0u, 0u, in_ebx, in_edi, edx, in_esi, 0u, 0u, 0u, in_zf, (pnx_esp - 0x8u), 0x7au, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+    return (uint32_t)(ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x7au, 0u, 0u, 0u, in_ebx, in_edi, edx, in_esi, 0u, 0u, 0u, in_zf, (pnx_sp0_src - 0xcu), 0x7au, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
 L_1020000d: ;
     self->field_0x1e0 = (uint32_t)(arg1);
 ;

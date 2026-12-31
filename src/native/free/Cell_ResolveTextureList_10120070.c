@@ -1,40 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10120070.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10120070 */
+#define XI_TYPED
 #include "Cell_ResolveTextureList_10120070.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
-#include "CTkObList_GetNext_10126520.h"
 #include "SjisFontDrawInRectHSpace_1011e6d0.h"
 
-void Cell_ResolveTextureList(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: CTkObList_GetNext */
+#ifdef XI_JUDGE32
+#include "CTkObList_GetNext_10126520.h"
+#define CTkObList_GetNext(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkObList_GetNext)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
+#else
+extern uintptr_t CTkObList_GetNext(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uintptr_t Cell_ResolveTextureList(struct o_10120070_0 *self, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
-uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uintptr_t l_10;
+    uint32_t l_c;
+    uint32_t l_8;
+    uintptr_t l_4;
+#endif
+    double pnx_callee_st[8] = {0.0};
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t eax;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t loc_4;
+    uintptr_t edx;
+    uintptr_t loc_4;
     uint32_t loc_8;
     uint32_t loc_c;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    uintptr_t t2;
+    uintptr_t t3;
+    struct o_10120070_v18 *t4;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi));
+    uintptr_t t7;
+    l_4 = (uintptr_t)self;
+    l_8 = in_esi;
+    l_c = in_edi;
     *out_edx = in_edx;
-    t1 = xi_ld32(self + (20));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
-    t2 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
+    t1 = self->f_14;
+    t2 = (CTkObList_GetHeadPosition((uint32_t *)(&self->p_4), out_eax), (uint32_t)(*out_eax));
     t3 = (*out_edx);
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(t2));
-    if ((int32_t)t1 <= 0)
+    l_4 = t2;
+    if (((int32_t)t1) <= 0)
     {
         eax = t2;
         loc_4 = t2;
@@ -47,24 +61,22 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
     loc_4 = t2;
     loc_8 = in_esi;
     loc_c = in_edi;
-L_10120088: ;
-    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
-    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t4 = CTkObList_GetNext((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), edx, (uint32_t *)(uintptr_t)(out_edx));
+L_10120088:;
+    l_10 = (uintptr_t)(&l_4);
+    *out_eax = (uintptr_t)(&l_4);
+    t4 = ((struct o_10120070_v18 *)CTkObList_GetNext((uintptr_t)(&l_4), edx, out_edx));
     t5 = (*out_edx);
-    if (t4 == 0u)
+    if (t4 == 0)
     {
-        eax = t4;
+        eax = (uintptr_t)t4;
         edx = t5;
     }
     else
     {
-        eax = t4;
+        eax = (uintptr_t)t4;
         edx = t5;
-        *out_eax = eax;
-        pnx_esp = pnx_sp0_src - 0xcu;
-        t6 = SjisFontDrawInRectHSpace(XI_CAST(unsigned char *, eax), 0u, 0u, edi, edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+        *out_eax = (uintptr_t)((struct o_10120070_v18 *)eax);
+        t6 = (XI_AT(-16) SjisFontDrawInRectHSpace((struct o_1011e6d0_0 *)((struct o_10120070_v18 *)eax), 0u, 0u, edi, edx, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_edx));
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
@@ -72,16 +84,25 @@ L_10120088: ;
     if (edi != 1u)
     {
         edi = edi - 1u;
-        loc_4 = xi_ld32(pnx_sp0 + (-4));
-        loc_8 = xi_ld32(pnx_sp0 + (-8));
-        loc_c = xi_ld32(pnx_sp0 + (-12));
+        loc_4 = l_4;
+        loc_8 = l_8;
+        loc_c = l_c;
         goto L_10120088;
     }
-    loc_4 = xi_ld32(pnx_sp0 + (-4));
-    loc_8 = xi_ld32(pnx_sp0 + (-8));
-    loc_c = xi_ld32(pnx_sp0 + (-12));
-L_101200a2: ;
+    loc_4 = l_4;
+    loc_8 = l_8;
+    loc_c = l_c;
+L_101200a2:;
     *out_esi = loc_8;
     *out_edi = loc_c;
-    return;
+    return eax;
 }
+
+#undef CTkObList_GetNext
+#undef l_10
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Cell_ResolveTextureList(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a4) Cell_ResolveTextureList((struct o_10120070_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

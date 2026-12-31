@@ -14,7 +14,7 @@
 extern uintptr_t FDtNodeSlotIter__fixPosition(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define FDtNodeSlotIter__fixPosition(sp, ...) (FDtNodeSlotIter__fixPosition)(__VA_ARGS__)
 #endif
-uintptr_t FDtNodeSlotIter_ctor(struct o_101122c0_0 *self, uintptr_t arg4, struct o_101122c0_2 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_edx)
+uintptr_t FDtNodeSlotIter_ctor(struct o_101122c0_0 *self, uint32_t arg4, struct o_101122c0_2 *arg1, uintptr_t arg2, uint32_t arg3, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -25,14 +25,14 @@ uintptr_t FDtNodeSlotIter_ctor(struct o_101122c0_0 *self, uintptr_t arg4, struct
     self->f_4 = (uint8_t)((uint8_t)arg4);
     self->f_5 = (uint8_t)((uint8_t)arg3);
     self->f_8 = (uintptr_t)c_10332f3c;
-    self->f_c = (uintptr_t)(&arg1->p_24);
+    self->f_c = (uintptr_t)(&arg1->a_8[7]);
     if (((uint8_t)arg4) == 0u)
     {
         goto L_10112300;
     }
     t1 = arg1->f_3c;
     self->f_10 = (struct o_101122c0_v6 *)t1;
-    ((uint32_t)FDtNodeSlotIter__fixPosition(-8, (uintptr_t)self, arg4, t1, &pnx_callee_eax, &pnx_callee_ecx));
+    ((uint32_t)FDtNodeSlotIter__fixPosition(-12, (uintptr_t)self, arg4, t1, &pnx_callee_eax, &pnx_callee_ecx));
     return (uintptr_t)self;
 L_10112300:;
     t2 = arg1->f_34;
@@ -45,4 +45,4 @@ L_10112300:;
 #undef FDtNodeSlotIter__fixPosition
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtNodeSlotIter_ctor(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a5) FDtNodeSlotIter_ctor((struct o_101122c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_101122c0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6))))
+#define FDtNodeSlotIter_ctor(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a5) FDtNodeSlotIter_ctor((struct o_101122c0_0 *)(uintptr_t)(a0), (a1), (struct o_101122c0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6))))

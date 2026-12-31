@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "MenuPanels_ClearRecordIfAskedOrFull_10223c00.h"
 
-void MenuPanels_ClearRecordIfAskedOrFull(uint32_t arg1, struct o_10223c00_1 *arg2, uint32_t in_df)
+uint32_t MenuPanels_ClearRecordIfAskedOrFull(uint32_t arg1, struct o_10223c00_1 *arg2, uint32_t in_df)
 {
     uint32_t eax;
     uint32_t ecx;
@@ -27,7 +27,7 @@ L_10223c19:;
         ecx--;
     }
 L_10223c22:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

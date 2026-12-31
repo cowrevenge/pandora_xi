@@ -10,7 +10,7 @@ void CMoDX_create_ot(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx,
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -25,7 +25,7 @@ void CMoDX_create_ot(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx,
         XI_GLOBAL(uint32_t, 0x1047bc94u) = (uint32_t)((CMoOT_ctor((*out_ecx), out_eax, out_edx), (*out_eax)));
 ;
       }
-      *out_eax = OtLink_Init(XI_CAST(unsigned char *, (*out_ecx)), 512u, 0u, 1140850688u, 1140850688u, &pnx_callee_st, &pnx_callee_top, 0u, out_edx);
+      *out_eax = OtLink_Init(XI_CAST(unsigned char *, (*out_ecx)), 512u, 512u, 0u, 1140850688u, pnx_callee_st, &pnx_callee_top, 0u, out_edx);
       *out_eax = YmTask_fn_10074cc0(XI_CAST(struct YmTask *, (*out_ecx)), 268785184u, 12u, 268785184u, 12u, out_edx);
       return;
 /* COW_LIFTED END */

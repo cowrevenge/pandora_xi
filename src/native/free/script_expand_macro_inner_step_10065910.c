@@ -4,7 +4,7 @@
 #include "script_dump_defines_reset_member_helper_1006bb10.h"
 #include "script_expand_macro_inner_step_inner_step_1006bb20.h"
 
-uintptr_t script_expand_macro_inner_step(struct o_10065910_0 *self, struct o_10065250_v113 *arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t script_expand_macro_inner_step(struct o_10065910_0 *self, struct o_10004f10_18 *arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uint32_t cf;
     uintptr_t eax;
@@ -32,35 +32,35 @@ uintptr_t script_expand_macro_inner_step(struct o_10065910_0 *self, struct o_100
     edx = t4;
     edi = t3;
 L_10065932:;
-    ecx = (uintptr_t)(*((struct o_10065250_v113 **)edi));
+    ecx = (uintptr_t)(*((struct o_10004f10_18 **)edi));
     esi = (uintptr_t)arg1;
 L_10065936:;
-    if (((struct o_10065910_v9 *)ecx)->f_0 != ((struct o_10065910_v9 *)esi)->f_0)
+    if (((struct o_100024f0_v25 *)ecx)->f_0 != ((struct o_100024f0_v25 *)esi)->f_0)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_0;
-        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_0;
-        cf = ((struct o_10065910_v9 *)ecx)->f_0 < ((struct o_10065910_v9 *)esi)->f_0;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_0;
+        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_0;
+        cf = ((struct o_100024f0_v25 *)ecx)->f_0 < ((struct o_100024f0_v25 *)esi)->f_0;
         goto L_1006595a;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_0;
-    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_0;
+    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_0;
+    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_0;
     if (((uint8_t)edx) == 0u)
     {
         goto L_10065956;
     }
-    if (((struct o_10065910_v9 *)ecx)->f_1 != ((struct o_10065910_v9 *)esi)->f_1)
+    if (((struct o_100024f0_v25 *)ecx)->f_1 != ((struct o_100024f0_v25 *)esi)->f_1)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_1;
-        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_1;
-        cf = ((struct o_10065910_v9 *)ecx)->f_1 < ((struct o_10065910_v9 *)esi)->f_1;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_1;
+        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_1;
+        cf = ((struct o_100024f0_v25 *)ecx)->f_1 < ((struct o_100024f0_v25 *)esi)->f_1;
         goto L_1006595a;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_1;
-    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_1;
+    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_1;
+    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_1;
     if (((uint8_t)edx) != 0u)
     {
-        ecx = (uintptr_t)((((struct o_10065910_v9 *)ecx) + (1)));
-        esi = (uintptr_t)((((struct o_10065910_v9 *)esi) + (1)));
+        ecx = (uintptr_t)((((struct o_100024f0_v25 *)ecx) + (1)));
+        esi = (uintptr_t)((((struct o_100024f0_v25 *)esi) + (1)));
         goto L_10065936;
     }
 L_10065956:;
@@ -87,9 +87,9 @@ L_1006595a:;
     ecx = ((-cf) + 1u) - cf;
     goto L_1006595f;
 L_10065979:;
-    return (uintptr_t)((struct o_10065250_v113 **)edi);
+    return (uintptr_t)((struct o_10004f10_18 **)edi);
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_expand_macro_inner_step(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)script_expand_macro_inner_step((struct o_10065910_0 *)(uintptr_t)(a0), (struct o_10065250_v113 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define script_expand_macro_inner_step(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)script_expand_macro_inner_step((struct o_10065910_0 *)(uintptr_t)(a0), (struct o_10004f10_18 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

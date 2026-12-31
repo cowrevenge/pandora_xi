@@ -15,7 +15,7 @@
 extern void TargetMenu_RotateBufferOnce(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define TargetMenu_RotateBufferOnce(sp, ...) (TargetMenu_RotateBufferOnce)(__VA_ARGS__)
 #endif
-void TargetMenu_OnBufferEvent(uint32_t arg2, struct o_1015bb80_1 *arg3, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t TargetMenu_OnBufferEvent(uint32_t arg2, struct o_1015bb80_1 *arg3, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -35,7 +35,7 @@ void TargetMenu_OnBufferEvent(uint32_t arg2, struct o_1015bb80_1 *arg3, uintptr_
     {
         goto L_1015bbab;
     }
-    t1 = (TargetMenu_RotateBufferOnce(-4, (uintptr_t)arg3, in_edx, out_eax, out_ecx, out_edx), (*out_eax));
+    t1 = (TargetMenu_RotateBufferOnce(-8, (uintptr_t)arg3, in_edx, out_eax, out_ecx, out_edx), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
@@ -43,7 +43,7 @@ void TargetMenu_OnBufferEvent(uint32_t arg2, struct o_1015bb80_1 *arg3, uintptr_
     t5 = (*out_edx);
     arg3->f_15a9 = (uint8_t)1u;
     *out_edx = t5;
-    return;
+    return t4;
 L_1015bbab:;
     if (arg3->f_150c == 0)
     {
@@ -66,10 +66,10 @@ L_1015bbab:;
     t10 = (uint32_t)(*out_edx);
     arg3->f_15a9 = (uint8_t)1u;
     *out_edx = t10;
-    return;
+    return t9;
 }
 
 #undef TargetMenu_RotateBufferOnce
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_OnBufferEvent(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) TargetMenu_OnBufferEvent((a0), (struct o_1015bb80_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define TargetMenu_OnBufferEvent(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) TargetMenu_OnBufferEvent((a0), (struct o_1015bb80_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

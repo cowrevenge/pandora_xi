@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void DmsgTextSubF_wraps_dtor(struct o_10258930_0 *self, uint32_t in_edx);
+void DmsgTextSubF_wraps_dtor(struct o_10028640_v19 *self, uint32_t in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define DmsgTextSubF_wraps_dtor(a0, a1, a2) (XI_SP(a2) DmsgTextSubF_wraps_dtor((struct o_10258930_0 *)(uintptr_t)(a0), (a1)))
+#define DmsgTextSubF_wraps_dtor(a0, a1, a2) (XI_SP(a2) DmsgTextSubF_wraps_dtor((struct o_10028640_v19 *)(uintptr_t)(a0), (a1)))
 #endif

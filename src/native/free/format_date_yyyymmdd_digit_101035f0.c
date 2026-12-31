@@ -57,7 +57,7 @@ L_10103615:;
     l_20 = (uintptr_t)(&l_10);
     l_24 = (uintptr_t)(&g_103647f0);
     l_28 = arg1;
-    (fn_10313683(28, (*out_ecx), arg1, (uintptr_t)(&g_103647f0), 0u, 0u, out_ecx, out_edx, arg1, (uintptr_t)(&g_103647f0)), 0u);
+    (fn_10313683(-44, (*out_ecx), arg1, (uintptr_t)(&g_103647f0), 0u, 0u, out_ecx, out_edx, arg1, (uintptr_t)(&g_103647f0)), 0u);
     t1 = g_104e0af4;
     ((struct o_10103440_v5 *)t1)->f_438 = 0u;
     *out_edx = 0u;

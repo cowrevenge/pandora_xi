@@ -6,7 +6,7 @@
 #include "FsBufferedLog_setBlockMode_1018ee20.h"
 #include "TargetMenu_MenuForwardItem8_1015dbb0.h"
 
-void CTkFullLog_OnDestroyPrimitive(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CTkFullLog_OnDestroyPrimitive(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -40,7 +40,7 @@ uint32_t eax;
         *out_edx = edx;
         t5 = (XI_GLOBAL(uint32_t, 0x1062193cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t6 = (TargetMenu_MenuForwardItem8(XI_CAST(unsigned char *, 0x10621838u), t5, 1u, 1u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t6 = (TargetMenu_MenuForwardItem8(XI_CAST(unsigned char *, 0x10621838u), t5, t5, 1u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
@@ -51,5 +51,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t8 = (FsBufferedLog_setBlockMode(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))) + (409668)), 0u), 0u);
     t9 = (*out_edx);
     *out_edx = t9;
-    return;
+    return t8;
 }

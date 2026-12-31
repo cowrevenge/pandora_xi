@@ -8,7 +8,7 @@ void D3DXSaveSurfaceToFileA(uint32_t param_1, uint32_t param_2, uint32_t param_3
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
-*out_eax = SaveSurfaceToFile(param_1, param_2, param_3, param_4, param_5, 0, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (*out_edx), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_edx, &pnx_callee_esi);
+*out_eax = SaveSurfaceToFile(param_4, param_5, 0, param_1, param_2, param_3, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (*out_edx), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_edx, &pnx_callee_esi);
 return;
 /* COW_LIFTED END */
 }

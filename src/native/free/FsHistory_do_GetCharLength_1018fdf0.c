@@ -32,7 +32,7 @@ L_1018fe09: ;
     t1 = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1 + edi));
     *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = FsPhraseConstructor_fn_1018fa80(t1, 0u, edx, (pnx_esp - 0xcu), &pnx_callee_edx);
+    t2 = FsPhraseConstructor_fn_1018fa80(t1, 0u, edx, (pnx_sp0_src - 0x20u), &pnx_callee_edx);
     if (t2 == 0u) goto L_1018fe61;
     eax = t2;
     esi = arg1 + edi;

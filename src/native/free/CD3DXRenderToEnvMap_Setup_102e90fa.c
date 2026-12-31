@@ -679,7 +679,7 @@ E_102e9d8d:
                             *out_edx = edx;
                             t100 = xi_ld32(pnx_sp0 + (-88));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x31cu);
-                            (CD3DXRenderToEnvMap_Project(t99, (uint32_t)(pnx_sp0_src + (uint32_t)(-688)), t98, t97, pnx_st, pnx_top, 0u), 0u);
+                            (CD3DXRenderToEnvMap_Project(t97, t99, (uint32_t)(pnx_sp0_src + (uint32_t)(-688)), t98, pnx_st, pnx_top, 0u), 0u);
                             t101 = (*out_ecx);
                             t102 = (*out_edx);
                             ecx = t101;
@@ -1037,7 +1037,7 @@ E_102e9a90:
                             *out_edx = edx;
                             t51 = xi_ld32(pnx_sp0 + (-88));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x31cu);
-                            (CD3DXRenderToEnvMap_Project(t50, (uint32_t)(pnx_sp0_src + (uint32_t)(-748)), t49, t48, pnx_st, pnx_top, 0u), 0u);
+                            (CD3DXRenderToEnvMap_Project(t48, t50, (uint32_t)(pnx_sp0_src + (uint32_t)(-748)), t49, pnx_st, pnx_top, 0u), 0u);
                             t52 = (*out_ecx);
                             t53 = (*out_edx);
                             ecx = t52;

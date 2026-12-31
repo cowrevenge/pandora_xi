@@ -363,7 +363,7 @@ E_100144a9:
             xi_st32(pnx_sp0 + (-132), (uint32_t)(t18));
             *out_eax = t18;
             *out_edx = t17;
-            t19 = (DiggingTest(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t18, t17, t16, 0x42c80000u, (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), (pnx_esp - 0x18u), t17, 0x42c80000u, pnx_st, pnx_top, 0u, &pnx_callee_edi, &pnx_callee_esi), 0u);
+            t19 = (DiggingTest(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10631f24u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), t18, t16, 0x42c80000u, (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), (pnx_esp - 0x18u), t17, 0x42c80000u, pnx_st, pnx_top, 0u, &pnx_callee_edi, &pnx_callee_esi), 0u);
             t20 = (*out_edx);
             *out_edx = t20;
             t21 = (KO_Init(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10631f24u))), edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -593,7 +593,7 @@ E_100145eb:
     t57 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0xcb8u, 4u, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t58 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x70u;
-    (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t57), t58, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    YmTask_fn_100748f0(XI_CAST(struct YmTask *, t57), t58, (uint32_t *)(uintptr_t)(out_edx));
     t59 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;

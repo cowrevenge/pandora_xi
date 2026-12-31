@@ -8,13 +8,13 @@
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "IsBothHandSkill_1015b1f0.h"
 
-void BlueMagicSetListMenuSubA_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t BlueMagicSetListMenuSubA_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
@@ -116,7 +116,7 @@ E_101ec527:
         xi_st16(pnx_sp0 + (-2), (uint16_t)(0u));
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-        (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_edx);
         t3 = (uint32_t)(int16_t)xi_ld16(self + (42)) + (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8)) + 4u;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t3));
@@ -278,7 +278,7 @@ E_101ec590:
             xi_st32(pnx_sp0 + (-48), (uint32_t)(ebp));
             *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-            t9 = (BlueMagicSetListMenuSubA_do_strchr_wrapper(0u, XI_CAST(unsigned char *, t8), ebp, esi, eax, t8, 0u, ebx, in_edi, edx, esi, ebp, ebx, in_edi, esi, (pnx_esp - 0x18u), ebp, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+            t9 = (BlueMagicSetListMenuSubA_do_strchr_wrapper(0u, XI_CAST(unsigned char *, t8), t8, 0u, esi, eax, 0u, ebx, in_edi, edx, esi, ebp, ebx, in_edi, esi, (pnx_esp - 0x18u), ebp, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             eax = t9;
             edx = (uint32_t)(int16_t)xi_ld16(self + (38));
             esi = esi + (uint32_t)(int16_t)xi_ld16(self + (38));
@@ -322,5 +322,5 @@ E_101ec64e:
     *out_edi = loc_18;
     *out_ebp = ebp;
     *out_edx = edx;
-    return;
+    return eax;
 }

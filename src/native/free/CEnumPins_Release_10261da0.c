@@ -10,7 +10,7 @@ uintptr_t CEnumPins_Release(void *self, struct o_10261da0_1 *arg1, uint32_t in_e
     uintptr_t edx;
     uintptr_t t1;
     uint32_t t2;
-    struct o_10049520_v14 *t3;
+    struct o_100446a0_v307 *t3;
     uintptr_t t4;
     *out_eax = (uintptr_t)(&arg1->p_14);
     *out_edx = in_edx;

@@ -2,14 +2,14 @@
 #define XI_TYPED
 #include "CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_100991f0.h"
 
-struct o_10017c20_13 *CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step(void)
+struct o_10017c20_3 *CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step(void)
 {
     uint32_t bit = g_10485824.f_0_1 & 4u;
     if (bit == 0u)
     {
         return 0;
     }
-    return (struct o_10017c20_13 *)(&g_10485830);
+    return (struct o_10017c20_3 *)(&g_10485830);
     return 0;
 }
 

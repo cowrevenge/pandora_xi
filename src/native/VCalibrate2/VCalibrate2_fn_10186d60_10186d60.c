@@ -18,7 +18,7 @@ void VCalibrate2_fn_10186d60(uintptr_t param_1, uint32_t param_2, uint32_t param
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     *out_edi = 0u;
     uintptr_t iVar1;
@@ -26,10 +26,10 @@ void VCalibrate2_fn_10186d60(uintptr_t param_1, uint32_t param_2, uint32_t param
     uint32_t iVar3;
     iVar3 = 0;
     piVar2 = (uint32_t)((uint32_t)param_1 + 0xb4);
-    while (((((struct o_n7116 **)piVar2)[-21] == 0) || ((*((struct o_n7116 **)piVar2)) == 0)) || (iVar1 = XiDoorActor_ActivateEntModel_inner_step_step_FindInScope(-16, (uintptr_t)(*((struct o_n7116 **)piVar2)), param_2, param_3, param_2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx, (uintptr_t)(*((struct o_n7116 **)piVar2)), param_2, param_2), iVar1 == 0))
+    while (((((uint32_t *)piVar2)[-21] == 0) || ((*((uint32_t *)piVar2)) == 0)) || (iVar1 = XiDoorActor_ActivateEntModel_inner_step_step_FindInScope(-32, *((uint32_t *)piVar2), param_3, param_3, param_2, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx, *((uint32_t *)piVar2), param_2, param_3), iVar1 == 0))
     {
         iVar3 = iVar3 + 1;
-        piVar2 = (uintptr_t)(((struct o_n7116 **)piVar2) + (30));
+        piVar2 = (uintptr_t)(((uint32_t *)piVar2) + (30));
         if (1 < iVar3)
         {
             *out_eax = 0;

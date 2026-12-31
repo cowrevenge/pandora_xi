@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "map_global_state_routine_101fa6f0.h"
 
-uintptr_t map_global_state_routine(struct o_10175910_1 *arg1, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t map_global_state_routine(struct o_1016cc50_5 *arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t eax = 0u;
     uint32_t edx;
@@ -60,8 +60,8 @@ L_101fa6fd:;
         edx = t10;
     }
     *out_edx = edx;
-    return (uintptr_t)arg1;
+    return (uintptr_t)((uint32_t *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define map_global_state_routine(a0, a1, a2) ((uint32_t)(uintptr_t)map_global_state_routine((struct o_10175910_1 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2)))
+#define map_global_state_routine(a0, a1, a2) ((uint32_t)(uintptr_t)map_global_state_routine((struct o_1016cc50_5 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2)))

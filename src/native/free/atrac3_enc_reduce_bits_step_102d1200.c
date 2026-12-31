@@ -31,7 +31,7 @@ double d10;
     t3 = arg_0x8;
     t4 = arg_0x4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (atrac3_enc_band_noise_level(t4, t3, t2, t1, esi, 0u, (pnx_esp - 0x14u), t4, t3, t1, pnx_st, pnx_top, 0u), 0u);
+    (atrac3_enc_band_noise_level(t2, t3, t2, t1, esi, 0u, (pnx_sp0_src - 0x24u), t4, t3, t1, pnx_st, pnx_top, 0u), 0u);
     t5 = xi_ld32(XI_PTR(unsigned char *, t3) + (20)) * 0x2bu << 0x10u;
     t6 = xi_ld32(XI_PTR(unsigned char *, 0x10344e4cu + t2 * 0xcu + (t5 >> 0x17u) * 0xcu - xi_ld32(XI_PTR(unsigned char *, t3) + (20)) * 4u)) - (t5 & 0x7f800000u);
     t7 = xi_ld32(XI_PTR(unsigned char *, 0x10344e9cu + t2 * 4u));

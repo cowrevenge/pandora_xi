@@ -34,7 +34,7 @@ L_100de9ae:;
     }
     *out_eax = eax;
     *out_ecx = ecx;
-    t1 = ((XI_AT(-8) fn_10313f9d((uintptr_t)arg1, (*out_ecx), out_ecx)), 0u);
+    t1 = ((XI_AT(-20) fn_10313f9d((uintptr_t)arg1, (*out_ecx), out_ecx)), 0u);
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if ((arg1->f_c & 0x10u) != 0u)

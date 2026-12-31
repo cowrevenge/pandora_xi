@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "free_allshl_10312a60_10312a60.h"
 
-uint32_t free_allshl_10312a60(uintptr_t self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t free_allshl_10312a60(uintptr_t self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uint32_t cf;
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
@@ -33,12 +33,12 @@ uint32_t free_allshl_10312a60(uintptr_t self, uint32_t in_eax, uint32_t in_edx, 
             uint32_t c = ((unsigned)((uint8_t)ecx)) & 31u;
             if (c)
             {
-                uint32_t a = edx;
-                uint32_t b = eax;
+                uintptr_t a = edx;
+                uintptr_t b = eax;
                 uint32_t r;
-                r = (a << c) | (b >> (32 - c));
-                cf = (a >> (32 - c)) & 1u;
-                of = ((r ^ a) >> 31) & 1u;
+                r = ((uint32_t)a << c) | ((uint32_t)b >> (32 - c));
+                cf = ((uint32_t)a >> (32 - c)) & 1u;
+                of = ((r ^ (uint32_t)a) >> 31) & 1u;
                 zf = r == 0;
                 sf = (r >> 31) & 1u;
                 pf = PARITY(r);
@@ -47,9 +47,9 @@ uint32_t free_allshl_10312a60(uintptr_t self, uint32_t in_eax, uint32_t in_edx, 
         }
     }
     *out_edx = edx;
-    return eax << ((uint32_t)ecx & 0x1fu);
+    return (uint32_t)eax << ((uint32_t)ecx & 0x1fu);
 L_10312a70:;
-    *out_edx = (uint32_t)((uint32_t)(in_eax << ((uint32_t)self & 0x1fu)));
+    *out_edx = (uint32_t)((uint32_t)((uint32_t)in_eax << ((uint32_t)self & 0x1fu)));
     return 0u;
 L_10312a7a:;
     *out_edx = 0u;
@@ -58,4 +58,4 @@ L_10312a7a:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_allshl_10312a60(a0, a1, a2, a3) free_allshl_10312a60((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define free_allshl_10312a60(a0, a1, a2, a3) ((uint32_t)(uintptr_t)free_allshl_10312a60((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

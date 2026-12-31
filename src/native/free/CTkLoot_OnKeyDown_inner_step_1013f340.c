@@ -22,7 +22,7 @@ uint32_t ecx;
     uint32_t t4;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CTkLoot_CTkLoot_wraps_CloseDrawMenu((XI_GLOBAL(uint32_t, 0x10578214u)), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkLoot_CTkLoot_wraps_CloseDrawMenu((XI_GLOBAL(uint32_t, 0x10578214u)), 0u, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_edx);
     t2 = arg_0x4;
     t3 = arg_0xc;

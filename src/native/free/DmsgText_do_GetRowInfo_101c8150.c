@@ -35,7 +35,7 @@ extern uintptr_t DmsgText_do_GetRowInfo_shared_step(uintptr_t, uintptr_t, uintpt
 extern uintptr_t XiAtelMess_do_InvertBytes(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiAtelMess_do_InvertBytes(sp, ...) (XiAtelMess_do_InvertBytes)(__VA_ARGS__)
 #endif
-uintptr_t DmsgText_do_GetRowInfo(uint32_t pnx_entry, struct o_101c8150_1 *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, struct o_101c8150_1 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+struct o_10154460_0 *DmsgText_do_GetRowInfo(uint32_t pnx_entry, struct o_101c8150_1 *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, struct o_101c8150_1 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -70,7 +70,7 @@ uintptr_t DmsgText_do_GetRowInfo(uint32_t pnx_entry, struct o_101c8150_1 *self, 
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
-    uintptr_t t13;
+    struct o_10156fd0_v11 *t13;
     uintptr_t t14;
     uintptr_t t15;
     uintptr_t t16;
@@ -81,7 +81,7 @@ uintptr_t DmsgText_do_GetRowInfo(uint32_t pnx_entry, struct o_101c8150_1 *self, 
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uintptr_t t6;
+    struct o_10156fd0_v11 *t6;
     uintptr_t t7;
     struct o_10157050_12 *t8;
     uintptr_t t9;
@@ -236,7 +236,7 @@ E_101c816e:;
     }
 E_101c8172:;
     l_14 = 0u;
-    *out_eax = (uintptr_t)((struct o_10157050_12 *)eax);
+    *out_eax = (uintptr_t)((struct o_10157050_v63 *)eax);
     *out_edx = edx;
     t3 = (XI_AT(-24) XiAtelMess_do_FileMngFindFileNumKind1(0u, (struct o_101c5b30_1 *)(&self->f_5c), 0u, in_edi, in_esi, (struct o_101c5b30_1 *)in_esi, out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t4 = (*out_edx);
@@ -249,9 +249,9 @@ E_101c817a:;
         t5 = self->f_58;
         l_14 = t5;
         t6 = self->f_54;
-        l_18 = t6;
+        l_18 = (uintptr_t)t6;
         *out_edx = edx;
-        (XiAtelMess_do_InvertBytes(-28, (uintptr_t)self, t6, t5, eax, &pnx_callee_ecx, out_edx), 0u);
+        (XiAtelMess_do_InvertBytes(-28, (uintptr_t)self, (uintptr_t)t6, t5, eax, &pnx_callee_ecx, out_edx), 0u);
         t7 = (*out_edx);
         edx = t7;
     }
@@ -264,7 +264,7 @@ E_101c818f:;
     *out_edi = l_10;
     *out_ebp = l_8;
     *out_edx = edx;
-    return 0u;
+    return 0;
 L_101c8196:;
 E_101c8196:;
     *out_ebx = l_4;
@@ -272,7 +272,7 @@ E_101c8196:;
     *out_edi = l_10;
     *out_ebp = l_8;
     *out_edx = edx;
-    return self->f_54;
+    return (struct o_10154460_0 *)self->f_54;
 L_101c81a0:;
 E_101c81a0:;
     *out_eax = eax;
@@ -288,7 +288,7 @@ E_101c81a5:;
     }
 E_101c81a9:;
     l_14 = 0u;
-    *out_eax = (uintptr_t)((struct o_10157050_12 *)eax);
+    *out_eax = (uintptr_t)((struct o_10157050_v63 *)eax);
     *out_edx = edx;
     t10 = (XI_AT(-24) XiAtelMess_do_FileMngFindFileNumKind1(0u, (struct o_101c5b30_1 *)(&self->f_5c), 0u, in_edi, in_esi, (struct o_101c5b30_1 *)in_esi, out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t11 = (*out_edx);
@@ -303,9 +303,9 @@ E_101c81b6:;
     t12 = self->f_58;
     l_14 = t12;
     t13 = self->f_54;
-    l_18 = t13;
+    l_18 = (uintptr_t)t13;
     *out_edx = t12;
-    (XiAtelMess_do_InvertBytes(-28, (uintptr_t)self, t13, t12, eax, &pnx_callee_ecx, out_edx), 0u);
+    (XiAtelMess_do_InvertBytes(-28, (uintptr_t)self, (uintptr_t)t13, t12, eax, &pnx_callee_ecx, out_edx), 0u);
     t14 = (*out_edx);
     edx = t14;
 E_101c81c5:;
@@ -314,7 +314,7 @@ E_101c81c5:;
     *out_edi = l_10;
     *out_ebp = l_8;
     *out_edx = edx;
-    return 0u;
+    return 0;
 L_101c81ce:;
 E_101c81ce:;
     l_14 = ebx;
@@ -325,7 +325,7 @@ E_101c81db:;
     l_14 = t15;
     t16 = arg_0x4;
     l_18 = t16;
-    t17 = self->f_54;
+    t17 = (uintptr_t)self->f_54;
     l_1c = t17;
     *out_eax = t16;
     *out_edx = t15;
@@ -345,8 +345,8 @@ E_101c81f5:;
     *out_edi = l_10;
     *out_ebp = l_8;
     *out_edx = edx;
-    return 0u;
-    return eax;
+    return 0;
+    return ((struct o_10154460_0 *)eax);
 }
 
 #undef XiAtelMess_do_readFile

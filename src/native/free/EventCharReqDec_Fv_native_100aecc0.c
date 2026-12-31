@@ -22,12 +22,12 @@ void EventCharReqDec_Fv_native(void *self, uintptr_t in_eax, uintptr_t in_edx, d
     double d4;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
     *out_ecx = (uintptr_t)self;
@@ -39,7 +39,7 @@ void EventCharReqDec_Fv_native(void *self, uintptr_t in_eax, uintptr_t in_edx, d
     *out_edx = t3;
     xi_fpush(pnx_st, pnx_top, d4);
     t5 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
-    t6 = (uint32_t)(*out_edx);
+    t6 = (*out_edx);
     t7 = g_104886f0 - t5;
     t8 = g_104886f0;
     g_104886f0 = t7;

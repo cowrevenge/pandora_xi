@@ -23,7 +23,7 @@ uint32_t eax;
     eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xdbu, 1u, 1u, (*out_ecx), 0u, 0u, 0u, 0xdbu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 1u, 1u, 1u, (*out_ecx), 0u, 0u, 0u, 0xdbu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     if (t1 != 0u)
     {
         eax = t1;

@@ -15,7 +15,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void Sq_PrintFloat4Indented(uint32_t pnx_entry, void *self, struct o_1000be50_v41 *arg1, uintptr_t arg3, uintptr_t in_eax, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+void Sq_PrintFloat4Indented(uint32_t pnx_entry, void *self, struct o_1000be50_v41 *arg1, uintptr_t arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -30,12 +30,12 @@ void Sq_PrintFloat4Indented(uint32_t pnx_entry, void *self, struct o_1000be50_v4
     switch (pnx_entry)
     {
         case 1:
-            ecx = (uint32_t)(*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
             goto E_1027b4aa;
         case 2:
-            ecx = (uint32_t)(*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
             goto E_1027b4d5;
         default:
             break;
@@ -60,4 +60,4 @@ E_1027b4d5:;
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Sq_PrintFloat4Indented(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) Sq_PrintFloat4Indented(((a0) == 0x1027b4aau ? 1u : (a0) == 0x1027b4d5u ? 2u : 0u), (void *)(uintptr_t)(a1), (struct o_1000be50_v41 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define Sq_PrintFloat4Indented(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) Sq_PrintFloat4Indented(((a0) == 0x1027b4aau ? 1u : (a0) == 0x1027b4d5u ? 2u : 0u), (void *)(uintptr_t)(a1), (struct o_1000be50_v41 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

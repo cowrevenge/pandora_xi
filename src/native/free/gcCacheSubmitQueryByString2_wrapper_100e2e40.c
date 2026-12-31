@@ -14,7 +14,7 @@
 extern uintptr_t gcCacheSubmitQueryByString2(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define gcCacheSubmitQueryByString2(sp, ...) (gcCacheSubmitQueryByString2)(__VA_ARGS__)
 #endif
-void gcCacheSubmitQueryByString2_wrapper(struct o_1006d9c0_10 *param_1, uintptr_t *param_2, uint32_t param_3, uintptr_t param_4, uintptr_t param_5, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void gcCacheSubmitQueryByString2_wrapper(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, void *param_4, uint32_t param_5, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -24,13 +24,13 @@ void gcCacheSubmitQueryByString2_wrapper(struct o_1006d9c0_10 *param_1, uintptr_
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_5;
-    *out_ecx = param_4;
+    *out_ecx = (uintptr_t)param_4;
     *out_edx = param_3;
-    *out_eax = ((uint32_t)gcCacheSubmitQueryByString2(-28, 0x0u, 0u, (uintptr_t)param_1, (uintptr_t)param_2, param_3, param_4, param_5, 0x14, in_ebp, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    *out_eax = ((uint32_t)gcCacheSubmitQueryByString2(-28, 0x0u, (uintptr_t)param_4, param_5, 0x14, param_1, param_2, param_3, 0x14, in_ebp, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     return;
 }
 
 #undef gcCacheSubmitQueryByString2
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcCacheSubmitQueryByString2_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) gcCacheSubmitQueryByString2_wrapper((struct o_1006d9c0_10 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define gcCacheSubmitQueryByString2_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) gcCacheSubmitQueryByString2_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (void *)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

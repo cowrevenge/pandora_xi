@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "free_fast_exit_1031b21e_1031b21e.h"
 
-void free_fast_exit_1031b21e(uint32_t pnx_entry, uint32_t in_eax, uint32_t machine_eax, uintptr_t *out_edx, uintptr_t *out_fcw)
+uint32_t free_fast_exit_1031b21e(uint32_t pnx_entry, uint32_t in_eax, uint32_t machine_eax, uintptr_t *out_edx, uintptr_t *out_fcw)
 {
-    struct o_101a16e0_v5 l_4;
+    struct o_10015cb0_v950 l_4;
     uint32_t t1;
     switch (pnx_entry)
     {
@@ -26,7 +26,7 @@ E_1031b21e:;
     }
 E_1031b229:;
     *out_edx = l_4.f_0_4;
-    return;
+    return in_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

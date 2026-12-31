@@ -24,7 +24,7 @@ uint32_t eax;
     }
     t1 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = net_global_state_routine(0u, XI_CAST(unsigned char *, arg2 + 0x20u), t1, arg2 + 0x20u, in_edi, t1, in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = net_global_state_routine(0u, XI_CAST(unsigned char *, arg2 + 0x20u), t1, arg2 + 0x20u, in_edi, t1, in_esi, in_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_edx);
     if (t2 != 0u)
     {

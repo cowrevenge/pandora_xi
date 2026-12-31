@@ -6,7 +6,7 @@
 #include "Tex_DrawNamedTexturePreview_step_DrawPrimitiveUP_1001dd00.h"
 #include "Util_Copy16Bytes_10039810.h"
 
-void Tex_DrawNamedTexturePreview(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t Tex_DrawNamedTexturePreview(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
@@ -41,7 +41,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
     *out_edx = t1;
     t2 = (XI_GLOBAL(uint32_t, 0x1047b970u));
-    t3 = (uint32_t)(uintptr_t)((TexMgr_FindByName(t2, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (uint32_t)(uintptr_t)(self), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t3 = (uint32_t)(uintptr_t)((TexMgr_FindByName((uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (uint32_t)(uintptr_t)(self), 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 == 0u)
@@ -60,7 +60,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
         xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1));
         xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
         pnx_esp = pnx_sp0_src - 0x1cu;
-        (Font_QueueText((uint32_t)(pnx_sp0_src + (uint32_t)(-20)), arg1, arg2, 0u, 0u), 0u);
+        (Font_QueueText(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), arg1, arg2, 0u), 0u);
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (64)) == 0u)
         {
             esi = xi_ld32(XI_PTR(unsigned char *, esi) + (68));
@@ -96,5 +96,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
     }
     *out_ebx = ebx;
     *out_edx = edx;
-    return;
+    return eax;
 }

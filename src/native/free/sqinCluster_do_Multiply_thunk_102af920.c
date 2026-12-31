@@ -7,7 +7,7 @@
 #include "sqinCluster_do_Multiply_thunk_inner_step_102800c0.h"
 #include "sqinCluster_do_Multiply_thunk_step_M4fInverseGeneral_1027f670.h"
 
-void sqinCluster_do_Multiply_thunk(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t sqinCluster_do_Multiply_thunk(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -166,7 +166,7 @@ E_102af9ae:
     *out_edi = xi_ld32(pnx_sp0 + (-312));
     *out_ebp = xi_ld32(pnx_sp0 + (-304));
     *out_edx = t2;
-    return;
+    return (uint32_t)(arg5 * 0x40u + 0x40u);
 L_102af9dd: ;
 E_102af9dd:
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (48));
@@ -276,7 +276,7 @@ E_102afb18:
     *out_edi = xi_ld32(pnx_sp0 + (-312));
     *out_ebp = xi_ld32(pnx_sp0 + (-304));
     *out_edx = edx;
-    return;
+    return eax;
 L_102afa4f: ;
 E_102afa4f:
     eax = xi_ld32(pnx_sp0 + (-288));
@@ -344,7 +344,7 @@ E_102afb97:
     *out_edi = loc_138;
     *out_ebp = loc_130;
     *out_edx = edx;
-    return;
+    return eax;
 L_102afb33: ;
 E_102afb33:
     eax = xi_ld32(pnx_sp0 + (-284));

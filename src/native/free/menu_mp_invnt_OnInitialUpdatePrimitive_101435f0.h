@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void menu_mp_invnt_OnInitialUpdatePrimitive(struct o_101435f0_0 *param_1);
+void menu_mp_invnt_OnInitialUpdatePrimitive(struct o_10126520_v4 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define menu_mp_invnt_OnInitialUpdatePrimitive(a0) menu_mp_invnt_OnInitialUpdatePrimitive((struct o_101435f0_0 *)(uintptr_t)(a0))
+#define menu_mp_invnt_OnInitialUpdatePrimitive(a0) menu_mp_invnt_OnInitialUpdatePrimitive((struct o_10126520_v4 *)(uintptr_t)(a0))
 #endif

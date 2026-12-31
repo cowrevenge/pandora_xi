@@ -26,7 +26,7 @@ uint32_t eax = 0u;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1047bbe0u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-    (XiZone_XiZone_GetFog(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), 0x1047bbe0u, 0x1047bbdcu, 0x1047bbf8u, 0u, 0u, (pnx_esp - 0x18u)), 0u);
+    (XiZone_XiZone_GetFog(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), 0u, 0u, 0x1047bbe0u, 0x1047bbdcu, 0x1047bbf8u, (pnx_sp0_src - 0x24u)), 0u);
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
     edi = 0x1047bc28u;
@@ -62,7 +62,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
 ;
     XI_GLOBAL(uint32_t, 0x1047bc68u) = (uint32_t)(0x42480000u);
 ;
-    (XiZone_XiZone_GetAmbient(XI_CAST(struct XiZone *, t2), 0x1047bbd8u, eax, 0u, 0u, 0u, (pnx_esp - 0x10u)), 0u);
+    (XiZone_XiZone_GetAmbient(XI_CAST(struct XiZone *, t2), 0x1047bbd8u, eax, 0u, 0u, 0u, (pnx_sp0_src - 0x1cu)), 0u);
     t3 = (*out_ecx);
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-8), (uint32_t)((XI_GLOBAL(uint32_t, 0x1047bbd8u))));
     if ((XI_GLOBAL(uint8_t, 0x1047bbdau)) < 0x80u)

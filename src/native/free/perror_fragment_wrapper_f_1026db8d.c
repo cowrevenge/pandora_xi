@@ -15,7 +15,7 @@ void perror_fragment_wrapper_f(struct o_1026db8d_0 *param_1, uintptr_t param_2, 
     uintptr_t pnx_callee_zf = 0u;
     *out_eax = param_2;
     *out_ecx = (uintptr_t)param_1;
-    ((XI_AT(-12) ntTcpClient_do_perror_fragment((void *)((struct o_1026db8d_0 *)(*out_ecx)), (uintptr_t)(&param_1->p_c044), param_2, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), 0u);
+    ((XI_AT(-16) ntTcpClient_do_perror_fragment((void *)((struct o_1026db8d_0 *)(*out_ecx)), (uintptr_t)(&param_1->p_c044), param_2, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), 0u);
     (perror_fragment(0u), 0u);
     return;
 }

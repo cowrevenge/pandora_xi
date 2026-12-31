@@ -21,7 +21,7 @@ void TargetMenuSubD_wraps_FreeBuffer(struct o_10155320_0 *self, uint32_t in_edx,
     uint32_t t4;
     self->f_0 = (uintptr_t)c_10335168;
     *out_edx = in_edx;
-    t1 = (XI_AT(-4) TargetMenu_FreeBuffer((uintptr_t)self, 0u, out_edx));
+    t1 = (XI_AT(-8) TargetMenu_FreeBuffer((uintptr_t)self, 0u, out_edx));
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     t3 = (uint32_t)((uint32_t)(forward_to_text_reset_member_indirect_stub((uintptr_t)(&self->f_c), 0u, &pnx_callee_ecx, out_edx), 0u));

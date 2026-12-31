@@ -29,7 +29,7 @@ L_102ed4ac:;
     edx = t2;
 L_102ed4c3:;
     *out_edx = edx;
-    return ((uint32_t)arg1->f_18c & 0xffffff00u) | ((struct o_1011ba30_0 *)arg1->f_18c)->f_10;
+    return ((uint32_t)arg1->f_18c & 0xffffff00u) | ((struct o_10119110_v166 *)arg1->f_18c)->f_10;
     return eax;
 }
 

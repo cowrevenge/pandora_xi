@@ -364,13 +364,13 @@ E_1002d9a0:;
             if (((int32_t)((uint16_t)eax)) > 17235)
             {
                 eax = (uint16_t)eax;
-                ecx = ((uint32_t)ecx & 0xffff0000u) | ((struct o_10024900_v209 *)esi)->f_2;
+                ecx = ((uint32_t)ecx & 0xffff0000u) | ((struct o_10023290_v51 *)esi)->f_2;
             E_1002da2d:;
                 if (eax == 0x5453u)
                 {
                 E_1002da34:;
                     *out_eax = (uint32_t)esi + 4u;
-                    t2 = ((uint32_t)KzOSM_do_AllocObject(-24, 0x0u, (uint16_t)ecx, (uint32_t)esi + 4u, in_ebp, in_ebx, edi, edx, esi, in_ebp, in_ebx, edi, esi, (uint16_t)ecx, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                    t2 = ((uint32_t)KzOSM_do_AllocObject(-24, 0x0u, (uint32_t)esi + 4u, (*out_eax), in_ebp, in_ebx, edi, edx, esi, in_ebp, in_ebx, edi, esi, (uint16_t)ecx, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                     t3 = (*out_edx);
                     eax = t2;
                     edx = t3;
@@ -382,7 +382,7 @@ E_1002d9a0:;
             }
             else
             {
-                ecx = ((uint32_t)ecx & 0xffff0000u) | ((struct o_10024900_v209 *)esi)->f_2;
+                ecx = ((uint32_t)ecx & 0xffff0000u) | ((struct o_10023290_v51 *)esi)->f_2;
                 zf = ((uint16_t)eax) == 0x4353u;
                 eax = (uint16_t)eax;
             E_1002d9e6:;
@@ -408,7 +408,7 @@ E_1002d9a0:;
                         if (eax == 0x54u)
                         {
                         E_1002d9f2:;
-                            (KzOSM_do_AllocObject_a(-24, 0x0u, self, (uint16_t)ecx, (uint32_t)esi + 4u, in_ebp, in_ebx, edi, edx, esi, in_ebp, in_ebx, edi, esi, (uint16_t)ecx, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+                            (KzOSM_do_AllocObject_a(-24, 0x0u, self, (uint32_t)esi + 4u, (uint32_t)esi + 4u, in_ebp, in_ebx, edi, edx, esi, in_ebp, in_ebx, edi, esi, (uint16_t)ecx, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
                             t1 = (*out_edx);
                             edx = t1;
                             edi = (uint16_t)ecx;
@@ -447,9 +447,9 @@ E_1002d9a0:;
             }
         }
     E_1002da4f:;
-        if (((struct o_10024900_v209 *)esi)->f_0 != 0xffffu)
+        if (((struct o_10023290_v51 *)esi)->f_0 != 0xffffu)
         {
-            eax = (eax & 0xffff0000u) | ((struct o_10024900_v209 *)esi)->f_0;
+            eax = (eax & 0xffff0000u) | ((struct o_10023290_v51 *)esi)->f_0;
             goto L_1002d9b6;
         }
     E_1002da5c:;

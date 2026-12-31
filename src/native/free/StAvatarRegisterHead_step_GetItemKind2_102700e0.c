@@ -135,7 +135,7 @@ E_10270192:
                     *out_ecx = t8;
                     *out_edx = edx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-                    t9 = (SqSnapRef_CreateRef(eax, ebp, 0u, t8, (pnx_esp - 0x14u)), 0u);
+                    t9 = (SqSnapRef_CreateRef(t8, eax, ebp, 0u, (pnx_esp - 0x14u)), 0u);
                     t10 = (*out_ecx);
                     t11 = (*out_edx);
                     eax = t9;

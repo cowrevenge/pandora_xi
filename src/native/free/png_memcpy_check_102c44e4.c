@@ -21,7 +21,7 @@ void png_memcpy_check(uint32_t param_1, uintptr_t param_2, uintptr_t param_3, ui
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = ((uint32_t)fn_103169e0(-16, 0x0u, 0u, param_2, param_3, param_4, (*out_eax), (*out_ecx), in_edi, in_esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = ((uint32_t)fn_103169e0(-16, 0x0u, param_2, param_3, param_4, param_4, (*out_eax), (*out_ecx), in_edi, in_esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
 }
 

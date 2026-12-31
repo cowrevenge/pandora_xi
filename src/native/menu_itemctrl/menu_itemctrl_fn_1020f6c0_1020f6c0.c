@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_itemctrl_fn_1020f6c0_1020f6c0.h"
 
-void menu_itemctrl_fn_1020f6c0(struct menu_itemctrl *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
+uint32_t menu_itemctrl_fn_1020f6c0(struct menu_itemctrl *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
 {
 uint32_t ecx;
     uint32_t edx;
@@ -47,11 +47,11 @@ L_1020f70c: ;
     t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) + 0x12u;
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t5));
     *out_edx = t4 + 0x4eu;
-    return;
+    return arg1;
 L_1020f726: ;
     t6 = (XI_GLOBAL(uint32_t, 0x10385b80u));
     XI_GLOBAL(uint16_t, 0x10385b82u) = (uint16_t)((uint16_t)(t6 + 0x3cu));
 ;
     *out_edx = edx;
-    return;
+    return (uint32_t)(t6 + 0x3cu);
 }

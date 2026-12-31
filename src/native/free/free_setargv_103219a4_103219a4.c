@@ -112,7 +112,7 @@ E_103219e0:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(edi));
     pnx_esp = pnx_sp0_src - 0x18u;
 
-    *out_eax = parse_cmdline(edi, 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)));
+    *out_eax = parse_cmdline((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, edx, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), edi, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)));
     t9 = (*out_edx);
     edx = t9;
 E_103219f0:
@@ -150,7 +150,7 @@ E_10321a10:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(edi));
     pnx_esp = pnx_sp0_src - 0x18u;
 
-    *out_eax = parse_cmdline(edi, esi, t15, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)));
+    *out_eax = parse_cmdline((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t15, edx, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), edi, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)));
 E_10321a26:
     t16 = xi_ld32(pnx_sp0 + (-8));
     XI_GLOBAL(uint32_t, 0x109b26dcu) = (uint32_t)(esi);

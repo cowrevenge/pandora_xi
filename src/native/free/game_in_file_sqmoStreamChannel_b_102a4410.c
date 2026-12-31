@@ -93,7 +93,7 @@ E_102a4448:
 ;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t2 = sqMemRealloc(0u, XI_CAST(unsigned char *, t1 << 3u), eax, t1 << 3u, 0x103bd8d4u, 0x1c8u, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), eax, t1 << 3u, 0x103bd8d4u, 0x1c8u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = sqMemRealloc(0u, XI_CAST(unsigned char *, t1 << 3u), 0x1c8u, t1 << 3u, 0x103bd8d4u, 0x1c8u, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), eax, t1 << 3u, 0x103bd8d4u, 0x1c8u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     XI_GLOBAL(uint32_t, 0x109a285cu) = (uint32_t)(t2);
 ;
     eax = t2;
@@ -163,7 +163,7 @@ E_102a4507:
         t11 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (60))) + (44));
         t12 = xi_ld32(XI_PTR(unsigned char *, eax) + (36));
         pnx_esp = pnx_sp0_src - 0x0u;
-        *out_eax = sqmoUtilReadFromFile(0u, t12, t11, 4u, t10, in_ebp, in_ebx, in_edi, t12, in_esi, in_ebx, in_edi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        *out_eax = sqmoUtilReadFromFile(0u, t10, t12, t11, 4u, in_ebp, in_ebx, in_edi, t12, in_esi, in_ebx, in_edi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 L_102a455e: ;
 E_102a455e:
         xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (44))) + (44), (uint32_t)(arg2));
@@ -186,7 +186,7 @@ E_102a4527:
     t16 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (44))) + (60))) + (44));
     t17 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (44))) + (36));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    *out_eax = sqmoUtilReadFromFile(0u, t17, t16, 4u, t15, in_ebp, in_ebx, in_edi, t17, in_esi, in_ebx, in_edi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    *out_eax = sqmoUtilReadFromFile(0u, t15, t17, t16, 4u, in_ebp, in_ebx, in_edi, t17, in_esi, in_ebx, in_edi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     goto L_102a455e;
 L_102a4576: ;
 E_102a4576:

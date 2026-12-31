@@ -3,7 +3,7 @@
 #include "RecvShopList_100f8b00.h"
 #include "enQueAddSizeGet_100dddb0.h"
 
-void RecvShopList(uint32_t pnx_entry, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t RecvShopList(uint32_t pnx_entry, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
@@ -57,12 +57,12 @@ E_100f8bb9:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t5;
-    return;
+    return 1u;
 L_100f8bcd: ;
 E_100f8bcd:
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (22476), (uint32_t)(1u));
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return 1u;
 }

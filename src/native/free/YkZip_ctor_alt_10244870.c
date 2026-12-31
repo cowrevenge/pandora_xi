@@ -52,7 +52,7 @@ uint32_t YkZip_ctor_alt(struct o_10244870_0 *arg1, uint32_t in_edx, uintptr_t *o
     uint32_t t8;
     uintptr_t t9;
     t1 = arg1->f_8;
-    *out_eax = (XiFileManager_fn_101c4d20(-16, t1, 0u, eax, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, t1, out_ecx, out_edx), 0u);
+    *out_eax = (XiFileManager_fn_101c4d20(-20, t1, 0u, eax, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, t1, out_ecx, out_edx), 0u);
     t2 = (*out_edx);
     if (arg1->f_4 != 0u)
     {
@@ -86,7 +86,7 @@ L_10244895:;
         eax = (uintptr_t)arg1->f_c;
         *out_eax = eax;
         *out_edx = edx;
-        t6 = ((struct o_10244870_v30 *)(XI_AT(-12) Mem_AllocDefault(0x18u, edx, out_ecx, out_edx)));
+        t6 = ((struct o_10244870_v30 *)(XI_AT(-16) Mem_AllocDefault(0x18u, edx, out_ecx, out_edx)));
         t7 = (uint32_t)(*out_edx);
         if (t6 == 0)
         {
@@ -112,9 +112,9 @@ L_10244895:;
     }
     t12 = arg1->f_8;
     *out_eax = eax;
-    t13 = (XiFileManager_fn_101c4d20(-24, t12, 0u, eax, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, t12, out_ecx, out_edx), 0u);
+    t13 = (XiFileManager_fn_101c4d20(-20, t12, 0u, eax, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, t12, out_ecx, out_edx), 0u);
     t14 = (*out_edx);
-    t15 = (YkZip_Open_PUcii(-12, (uintptr_t)arg1->f_c, 0u, 0u, 0u, edi, edx, 0u, out_eax, out_ecx, out_edx), (*out_eax));
+    t15 = (YkZip_Open_PUcii(-8, (uintptr_t)arg1->f_c, 0u, 0u, 0u, edi, edx, 0u, out_eax, out_ecx, out_edx), (*out_eax));
     return ((uint32_t)t15 & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }

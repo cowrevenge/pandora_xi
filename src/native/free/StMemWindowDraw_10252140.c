@@ -7,7 +7,7 @@
 #include "StMemWindowDraw_step__vsnprintf_10252400.h"
 #include "fn_10312031_10312031.h"
 
-void StMemWindowDraw(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t StMemWindowDraw(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -83,7 +83,7 @@ uint32_t eax;
     *out_ecx = t2;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x84u);
-    t3 = StMemWindowDraw_shared_step(XI_CAST(unsigned char *, (*out_ecx)), t2, t1, edi, edx, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = StMemWindowDraw_shared_step(XI_CAST(unsigned char *, (*out_ecx)), t2, t1, edi, edx, esi, (pnx_sp0_src - 0x6cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 != 0u)
@@ -163,7 +163,7 @@ L_102521c4: ;
         xi_st32(pnx_sp0 + (-112), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-80))));
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-80));
         pnx_esp = pnx_sp0_src - 0x60u;
-        t12 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 0x10389a0cu, ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t12 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 0x10389a0cu, ebp, edx, esi, esi, (pnx_sp0_src - 0x7cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t13 = (*out_ecx);
         eax = t12;
         ecx = t13;
@@ -236,7 +236,7 @@ L_10252285: ;
             *out_ecx = t24;
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-80));
             pnx_esp = pnx_sp0_src - 0x5cu;
-            *out_eax = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 0x10389a0cu, ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            *out_eax = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 0x10389a0cu, ebp, edx, esi, esi, (pnx_sp0_src - 0x84u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t25 = (*out_ecx);
             t26 = (*out_edx);
             ecx = t25;
@@ -297,7 +297,7 @@ L_10252285: ;
     *out_edi = xi_ld32(pnx_sp0 + (-96));
     *out_ebp = xi_ld32(pnx_sp0 + (-88));
     *out_edx = edx;
-    return;
+    return eax;
 L_102521c0: ;
     ecx = arg_0x4;
     goto L_102521c4;
@@ -334,7 +334,7 @@ L_10252354: ;
     t33 = (*out_edx);
     xi_st32(pnx_sp0 + (-120), (uint32_t)(edi));
     *out_edx = t33;
-    t34 = StMemWindowDraw_do_FindArena(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t34 = StMemWindowDraw_do_FindArena(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_sp0_src - 0x7cu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t35 = (*out_edx);
     if (t34 != 0u)
     {
@@ -363,7 +363,7 @@ L_1025238a: ;
         xi_st32(pnx_sp0 + (-104), (uint32_t)(t37));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x6cu;
-        t38 = StMemWindowDraw_shared_step(XI_CAST(unsigned char *, (*out_ecx)), t37, t36, edi, edx, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t38 = StMemWindowDraw_shared_step(XI_CAST(unsigned char *, (*out_ecx)), t37, t36, edi, edx, esi, (pnx_sp0_src - 0x6cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t39 = (*out_edx);
         if (t38 == 0u)
         {
@@ -409,5 +409,5 @@ L_102523b4: ;
 L_102523e3: ;
     *out_ebx = in_ebx;
     *out_edx = edx;
-    return;
+    return eax;
 }

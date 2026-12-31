@@ -73,7 +73,7 @@
 #include "menu_mp_ctor_101436c0.h"
 #include "query_window_list_init_1014dd30.h"
 
-void TkInit(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t TkInit(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -1501,7 +1501,7 @@ E_10165183:
         xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(0u));
         xi_st8(XI_PTR(unsigned char *, esi) + (12), (uint8_t)(1u));
         pnx_esp = pnx_sp0_src - 0xcu;
-        t49 = (KaHelpMes_ctor(XI_CAST(unsigned char *, esi + 0x14u), 0u, 0u, 0u, 0u, eax), 0u);
+        t49 = KaHelpMes_ctor(XI_CAST(unsigned char *, esi + 0x14u), 0u, 0u, 0u, 0u, eax);
         t50 = (*out_ecx);
         t51 = (*out_edx);
         eax = t49;
@@ -2137,7 +2137,7 @@ E_1016548d:
         xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(0u));
         xi_st8(XI_PTR(unsigned char *, esi) + (12), (uint8_t)(1u));
         pnx_esp = pnx_sp0_src - 0xcu;
-        t165 = (KaHelpMes_ctor(XI_CAST(unsigned char *, esi + 0x14u), 0u, 0u, 0u, 0u, eax), 0u);
+        t165 = KaHelpMes_ctor(XI_CAST(unsigned char *, esi + 0x14u), 0u, 0u, 0u, 0u, eax);
         t166 = (*out_ecx);
         t167 = (*out_edx);
         eax = t165;
@@ -2218,7 +2218,7 @@ E_101654fb:
         edx = t179;
 E_10165514:
         pnx_esp = pnx_sp0_src - 0xcu;
-        t180 = (KaHelpMes_ctor(XI_CAST(unsigned char *, esi + 0x30u), 0u, 0u, 0u, 0u, eax), 0u);
+        t180 = KaHelpMes_ctor(XI_CAST(unsigned char *, esi + 0x30u), 0u, 0u, 0u, 0u, eax);
         t181 = (*out_edx);
         eax = t180;
         edx = t181;
@@ -4204,7 +4204,7 @@ E_10165ee0:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t539 = (XiString_Assign_cstr(edi, 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            t539 = (XiString_Assign_cstr(0u, 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t540 = (*out_ecx);
             t541 = (*out_edx);
             eax = t539;
@@ -4782,7 +4782,7 @@ E_10166215:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 L_10166218: ;
 E_10166218:
     XI_GLOBAL(uint32_t, 0x106693fcu) = (uint32_t)(0u);
@@ -4796,5 +4796,5 @@ E_1016622c:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 }

@@ -3,16 +3,16 @@
 #include "CDynamicOutputPin_CompleteConnect_10264b70.h"
 #include "CBaseOutputPin_CompleteConnect_10263010.h"
 
-void CDynamicOutputPin_CompleteConnect(struct o_10264b70_0 *self, uintptr_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t CDynamicOutputPin_CompleteConnect(struct o_10264b70_0 *self, uintptr_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_10049520_v4 **esi;
+    struct o_1002b390_1 **esi;
     uint32_t t1;
     uint32_t t2;
-    struct o_10049520_v4 *t3;
+    struct o_1002b390_1 *t3;
     uintptr_t t4;
     uintptr_t t5;
     *out_eax = arg1;
@@ -49,8 +49,8 @@ void CDynamicOutputPin_CompleteConnect(struct o_10264b70_0 *self, uintptr_t arg1
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CDynamicOutputPin_CompleteConnect(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CDynamicOutputPin_CompleteConnect((struct o_10264b70_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define CDynamicOutputPin_CompleteConnect(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) CDynamicOutputPin_CompleteConnect((struct o_10264b70_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

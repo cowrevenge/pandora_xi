@@ -6,7 +6,7 @@
 #include "Time_Normalize_1018bc40.h"
 #include "XiLiftActor_XiLiftActor_make_schedule_tag_100c3ca0.h"
 
-void XiLiftActor_SetLiftSchedule(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t XiLiftActor_SetLiftSchedule(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -43,13 +43,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
         xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
         *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (1524))) + (0));
         t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (1524))) + (0));
-        t4 = XiLiftActor_XiLiftActor_make_schedule_tag(arg1, t1, arg1, 0u, 0u, 0u);
+        t4 = XiLiftActor_XiLiftActor_make_schedule_tag(t1, t1, arg1, 0u, 0u, 0u);
         t5 = (*out_edx);
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t4));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(7u));
         xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
         *out_edx = t5;
-        t6 = SqsSePlay(XI_CAST(unsigned char *, t5), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), 7u, t4, 0u, 0u, edi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t6 = SqsSePlay(XI_CAST(unsigned char *, t5), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), 7u, t4, 0u, 0u, edi, in_esi, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_edx));
         t7 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, t6) + (0)) == 0u)
         {
@@ -73,7 +73,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
                 xi_st32(pnx_sp0 + (-24), (uint32_t)(uintptr_t)(self));
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x8u;
-    t8 = (uint32_t)(uintptr_t)(Scheduler_Execute(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, 0u, eax, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+    t8 = (uint32_t)(uintptr_t)(Scheduler_Execute(XI_CAST(unsigned char *, eax), 0u, (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, eax, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
                 t9 = (*out_edx);
                 eax = t8;
                 edx = t9;
@@ -84,5 +84,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
     }
     *out_edi = edi;
     *out_edx = edx;
-    return;
+    return eax;
 }

@@ -34,9 +34,9 @@ void DmsgText_BindData(struct o_10257c10_0 *self, uintptr_t arg1, uint32_t in_ea
         }
         edi = 0u;
     L_10257c48:;
-        if (((struct o_10049520_v14 *)eax)->f_1c != 0u)
+        if (((struct o_100446a0_v307 *)eax)->f_1c != 0u)
         {
-            ecx = ((struct o_10049520_v14 *)eax)->f_1c;
+            ecx = ((struct o_100446a0_v307 *)eax)->f_1c;
             t4 = (edi * 8u) + (uint32_t)self->f_c;
             XI_CALL_AT(-8, (uintptr_t)c_102573e0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t4, (uintptr_t)in_edi, (uintptr_t)in_esi);
         }

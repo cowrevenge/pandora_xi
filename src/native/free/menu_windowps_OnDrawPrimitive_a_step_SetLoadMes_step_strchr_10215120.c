@@ -15,7 +15,7 @@ uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_strchr(uint32_t pn
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2074u;
@@ -124,7 +124,7 @@ E_10215150:
     xi_st8(pnx_sp0 + (-4004), (uint8_t)(0u));
     xi_st32(pnx_sp0 + (-8280), (uint32_t)(t1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2064u);
-    t2 = (uint32_t)(uintptr_t)(pol_do_sys_get_frame_delta_clamped(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8284)), 0u, in_df, t1, in_ebp, in_ebx, edi, (*out_edx), in_esi, sf, zf, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t2 = (uint32_t)(uintptr_t)(pol_do_sys_get_frame_delta_clamped(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8284)), 0u, in_df, t1, in_ebp, in_ebx, edi, (*out_edx), in_esi, sf, zf, in_ebp, in_ebx, edi, in_esi, (pnx_sp0_src - 0x14u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t3 = (*out_ecx);
     if ((int32_t)t2 < 0)
     {
@@ -184,7 +184,7 @@ E_102151fa:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2064u);
-    t5 = fn_10315210((uint32_t)(pnx_sp0_src + (uint32_t)(-8004)), XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8004))), 0xau, in_edi, eax, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = fn_10315210(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8004))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8004)), 0xau, eax, 0u, 0u, 0u, (pnx_sp0_src - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t6 = (*out_edx);
     if (t5 == 0u)
     {
@@ -242,7 +242,7 @@ E_1021527a:
     *out_eax = eax;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8004));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2064u);
-    t12 = fn_10315210(ecx, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8004))), 0xau, xi_ld32(pnx_sp0 + (-8296)), eax, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t12 = fn_10315210(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-8004)), 0xau, eax, 0u, 0u, 0u, (pnx_sp0_src - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t13 = (*out_edx);
     if (t12 != 0u)
     {
@@ -289,7 +289,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2064u);
     *out_eax = t20;
     *out_ecx = (XI_GLOBAL(uint32_t, 0x10664530u));
     t23 = (XI_GLOBAL(uint32_t, 0x10664530u));
-    t24 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 4u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t24 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 4u, edx, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t25 = (*out_ecx);
     eax = t24;
     ecx = t25;
@@ -339,7 +339,7 @@ E_10215354:
 L_1021536d: ;
 E_1021536d:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2064u);
-    t29 = (uint32_t)(uintptr_t)(game_forward_indirect_t_step_sys_get_frame_delta_clamped(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edi, (*out_edx), in_esi, edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t29 = (uint32_t)(uintptr_t)(game_forward_indirect_t_step_sys_get_frame_delta_clamped(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edi, (*out_edx), in_esi, edi, in_esi, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t30 = (*out_ecx);
     if ((int32_t)t29 < 0)
     {

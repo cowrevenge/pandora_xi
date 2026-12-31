@@ -32,7 +32,7 @@ uint32_t eax;
     *out_eax = arg1 * 0xbu;
     *out_edx = arg1 * 5u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), t1, in_edi, edx, esi, in_edi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), t1, in_edi, edx, esi, in_edi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_edx);
     if (t2 != 0u)
     {
@@ -54,7 +54,7 @@ L_101cb940: ;
     *out_eax = t5;
     *out_edx = t4;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t6 = CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a(t5, t4, esi + 0x10u, arg2, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a(arg2, t5, t4, esi + 0x10u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     *out_edx = t7;
     return t6;

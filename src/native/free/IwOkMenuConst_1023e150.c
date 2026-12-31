@@ -35,7 +35,7 @@ uint32_t eax;
         xi_st32(XI_PTR(unsigned char *, esi) + (604), (uint32_t)(0u));
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (XiString_Assign_cstr(esi + 0x24cu, 0u, 0u, 0u, in_ebx, in_edi, esi, 0u, 0u, 0u, in_zf, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+        (XiString_Assign_cstr(0u, 0u, 0u, 0u, in_ebx, in_edi, esi, 0u, 0u, 0u, in_zf, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         t3 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (20), (uint32_t)(0u));
         edx = t3;

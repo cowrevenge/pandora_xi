@@ -4,7 +4,7 @@
 #include "MoDX_ClearByteTables_10069ea0.h"
 #include "MoDX_Nop_10069e90.h"
 
-void CMoDX_ctor_alt_step_Nop(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CMoDX_ctor_alt_step_Nop(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
@@ -143,5 +143,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     eax = t15;
 E_10069e85:
     *out_esi = xi_ld32(pnx_sp0 + (-12));
-    return;
+    return eax;
 }

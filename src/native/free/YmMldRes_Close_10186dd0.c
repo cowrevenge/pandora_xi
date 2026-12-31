@@ -16,7 +16,7 @@
 extern uintptr_t XiArea_dtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiArea_dtor(sp, ...) (XiArea_dtor)(__VA_ARGS__)
 #endif
-void YmMldRes_Close(void *self, struct o_10186dd0_1 *arg1, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
+uintptr_t YmMldRes_Close(void *self, struct o_10186dd0_1 *arg1, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
@@ -100,7 +100,7 @@ void YmMldRes_Close(void *self, struct o_10186dd0_1 *arg1, uintptr_t in_eax, uin
         {
             eax = (uintptr_t)arg1->a_0[0].f_6c;
             *out_eax = eax;
-            t11 = (uint32_t)(XI_AT(-20) operator_delete(eax, out_eax, out_ecx));
+            t11 = (uint32_t)(XI_AT(-12) operator_delete(eax, out_eax, out_ecx));
             arg1->a_0[0].f_6c = 0;
             arg1->a_0[0].f_68 = 0u;
             arg1->a_0[0].f_70 = 0u;
@@ -108,10 +108,10 @@ void YmMldRes_Close(void *self, struct o_10186dd0_1 *arg1, uintptr_t in_eax, uin
         }
     }
     *out_edi = in_edi;
-    return;
+    return eax;
 }
 
 #undef XiArea_dtor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmMldRes_Close(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) YmMldRes_Close((void *)(uintptr_t)(a0), (struct o_10186dd0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define YmMldRes_Close(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a5) YmMldRes_Close((void *)(uintptr_t)(a0), (struct o_10186dd0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

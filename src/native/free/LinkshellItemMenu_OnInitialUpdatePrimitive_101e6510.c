@@ -22,7 +22,7 @@ extern void YkWndClinkItem_fn_101e34d0(uintptr_t, uintptr_t *, uintptr_t *);
 extern void menu_link4_fn_101e5f90(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define menu_link4_fn_101e5f90(sp, ...) (menu_link4_fn_101e5f90)(__VA_ARGS__)
 #endif
-void LinkshellItemMenu_OnInitialUpdatePrimitive(struct o_101e6510_0 *self, uint32_t in_ebx, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t LinkshellItemMenu_OnInitialUpdatePrimitive(struct o_101e6510_0 *self, uint32_t in_ebx, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
@@ -39,7 +39,7 @@ void LinkshellItemMenu_OnInitialUpdatePrimitive(struct o_101e6510_0 *self, uint3
     uintptr_t t5;
     uintptr_t t6;
     *out_edx = in_edx;
-    t1 = (menu_link4_fn_101e5f90(-4, 0x0u, (uintptr_t)self, in_ebx, in_esi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+    t1 = (menu_link4_fn_101e5f90(-8, 0x0u, (uintptr_t)self, in_ebx, in_esi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
     t2 = (*out_edx);
     if (g_10663520 == 0)
     {
@@ -68,7 +68,7 @@ void LinkshellItemMenu_OnInitialUpdatePrimitive(struct o_101e6510_0 *self, uint3
             {
                 *out_eax = (uintptr_t)((struct o_1005e2a0_0 *)eax);
                 *out_edx = edx;
-                t5 = ((XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->f_8, 5u, 3u, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+                t5 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->f_8, 5u, 3u, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                 t6 = (*out_edx);
                 eax = t5;
                 edx = t6;
@@ -76,11 +76,11 @@ void LinkshellItemMenu_OnInitialUpdatePrimitive(struct o_101e6510_0 *self, uint3
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef YkWndClinkItem_fn_101e34d0
 #undef menu_link4_fn_101e5f90
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define LinkshellItemMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) LinkshellItemMenu_OnInitialUpdatePrimitive((struct o_101e6510_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define LinkshellItemMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) LinkshellItemMenu_OnInitialUpdatePrimitive((struct o_101e6510_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

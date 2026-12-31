@@ -12,8 +12,8 @@ uint32_t KO_forward_indirect(unsigned char *self, uint32_t in_eax, uint32_t in_e
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
-return (uint32_t)(uintptr_t)(KO_forward_indirect_step_LineCollision_PfPfiii_101693b0(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), arg_0xc, in_eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebx, in_edi, in_esi, pnx_esp, arg_0x4, arg_0x8, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+return (uint32_t)(uintptr_t)(KO_forward_indirect_step_LineCollision_PfPfiii_101693b0(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), arg_0xc, in_eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebx, in_edi, in_esi, pnx_esp, arg_0x4, arg_0x8, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     return 0u;
 }

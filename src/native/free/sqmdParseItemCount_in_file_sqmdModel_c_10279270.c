@@ -11,20 +11,20 @@ void sqmdParseItemCount_in_file_sqmdModel_c(struct o_10279270_0 *param_1, uint32
     uintptr_t pnx_callee_ecx = 0u;
     char cVar1;
     uint32_t uVar2;
-    cVar1 = (XI_AT(-16) sqmdModelPreallocate(((void *)(*out_ecx)), in_esi, in_edi, in_eax, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+    cVar1 = (XI_AT(-24) sqmdModelPreallocate(((void *)(*out_ecx)), in_esi, in_edi, in_eax, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx));
     if (cVar1 != '\0')
     {
-        uVar2 = (uint32_t)((XI_AT(-20) SqMem_AllocZeroed(in_edi, 4u, (uintptr_t)(&g_103b37ec), 1243u, 0u, 0u, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+        uVar2 = (uint32_t)((XI_AT(-28) SqMem_AllocZeroed(in_edi, 4u, (uintptr_t)(&g_103b37ec), 1243u, 0u, 0u, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
         param_1->f_4c = uVar2;
-        uVar2 = (uint32_t)((XI_AT(-20) SqMem_AllocZeroed(in_edi, 4u, (uintptr_t)(&g_103b37ec), 1244u, 0u, 0u, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+        uVar2 = (uint32_t)((XI_AT(-44) SqMem_AllocZeroed(in_edi, 4u, (uintptr_t)(&g_103b37ec), 1244u, 0u, 0u, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
         param_1->f_50 = uVar2;
-        uVar2 = (uint32_t)((XI_AT(-20) SqMem_AllocZeroed(in_edi, 4u, (uintptr_t)(&g_103b37ec), 1245u, 0u, 0u, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+        uVar2 = (uint32_t)((XI_AT(-60) SqMem_AllocZeroed(in_edi, 4u, (uintptr_t)(&g_103b37ec), 1245u, 0u, 0u, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
         param_1->f_98 = uVar2;
-        uVar2 = (uint32_t)((XI_AT(-20) SqMem_AllocZeroed(in_edi, 4u, (uintptr_t)(&g_103b37ec), 1246u, 0u, 0u, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+        uVar2 = (uint32_t)((XI_AT(-76) SqMem_AllocZeroed(in_edi, 4u, (uintptr_t)(&g_103b37ec), 1246u, 0u, 0u, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
         param_1->f_9c = uVar2;
-        uVar2 = (uint32_t)((XI_AT(-20) SqMem_AllocZeroed(in_edi, 4u, (uintptr_t)(&g_103b37ec), 1247u, 0u, 0u, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+        uVar2 = (uint32_t)((XI_AT(-28) SqMem_AllocZeroed(in_edi, 4u, (uintptr_t)(&g_103b37ec), 1247u, 0u, 0u, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
         param_1->f_a0 = uVar2;
-        uVar2 = ((XI_AT(-20) SqMem_AllocZeroed(in_edi, 4u, (uintptr_t)(&g_103b37ec), 1248u, 0u, 0u, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        uVar2 = ((XI_AT(-44) SqMem_AllocZeroed(in_edi, 4u, (uintptr_t)(&g_103b37ec), 1248u, 0u, 0u, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
         param_1->f_54 = uVar2;
         param_1->f_5c = param_2;
     }

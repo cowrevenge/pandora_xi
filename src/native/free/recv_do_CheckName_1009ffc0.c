@@ -34,7 +34,7 @@ L_1009ffd0: ;
             {
                 *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t1 = XiAtelBuff_CheckName(XI_CAST(unsigned char *, ecx), arg1, 0u, 0u, 0u, eax, 0u, 0u, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+                t1 = XiAtelBuff_CheckName(XI_CAST(unsigned char *, ecx), arg1, 0u, 0u, 0u, eax, 0u, 0u, edx, esi, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_edx));
                 t2 = (*out_edx);
                 if (t1 == 0u)
                 {

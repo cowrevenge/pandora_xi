@@ -1,62 +1,75 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f6193.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f6193 */
+#define XI_TYPED
 #include "D3DX_request_virt_sarray_102f6193.h"
-#include "D3DX_alloc_small_102f5ed9.h"
 
-void D3DX_request_virt_sarray(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: D3DX_alloc_small */
+#ifdef XI_JUDGE32
+#include "D3DX_alloc_small_102f5ed9.h"
+#ifdef XI_STACK
+#define D3DX_alloc_small(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(D3DX_alloc_small)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
+#else
+#define D3DX_alloc_small(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(D3DX_alloc_small)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
+#endif
+#else
+extern uintptr_t D3DX_alloc_small(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define D3DX_alloc_small(sp, ...) (D3DX_alloc_small)(__VA_ARGS__)
+#endif
+uintptr_t D3DX_request_virt_sarray(void *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, struct o_102f6193_4 *arg1, uintptr_t arg2, uint32_t arg3, struct o_102f5ed9_13 *in_eax, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
+    XI_ENTER
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    struct o_102f5ed9_13 *eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    struct o_102ed879_v155 *t1;
+    struct o_102f5ed9_13 *t2;
     uint32_t t3;
-    uint32_t t4;
+    struct o_102f6193_v34 *t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     if (arg2 == 1u)
     {
         eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uintptr_t)self;
         edx = in_edx;
-        esi = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+        esi = (uintptr_t)arg1->f_4;
     }
     else
     {
-        esi = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-        xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (20), (uint32_t)(0xcu));
-        xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (24), (uint32_t)(arg2));
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+        esi = (uintptr_t)arg1->f_4;
+        arg1->f_0->f_14 = 0xcu;
+        arg1->f_0->f_18 = arg2;
+        *out_eax = (uintptr_t)arg1->f_0;
         *out_edx = in_edx;
-        t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(arg1)));
-        t3 = (*out_edx);
+        t1 = arg1->f_0;
+        t2 = (struct o_102f5ed9_13 *)((struct o_102f5ed9_13 *)(XI_CALL_AT(0, (uintptr_t)t1->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1)));
+        t3 = (uint32_t)(*out_edx);
         eax = t2;
-        ecx = arg1;
+        ecx = (uintptr_t)arg1;
         edx = t3;
     }
-    *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t4 = D3DX_alloc_small(0u, XI_CAST(unsigned char *, ecx), arg1, arg2, 0x78u, edx, esi, in_ebx, in_edi, esi, (pnx_esp - 0x18u), arg2, 0x78u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    t5 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, t4) + (0), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t4) + (4), (uint32_t)(arg5));
-    xi_st32(XI_PTR(unsigned char *, t4) + (8), (uint32_t)(arg4));
-    xi_st32(XI_PTR(unsigned char *, t4) + (12), (uint32_t)(arg6));
-    xi_st8(XI_PTR(unsigned char *, t4) + (34), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, t4) + (32), (uint8_t)((uint8_t)arg3));
-    t6 = xi_ld32(XI_PTR(unsigned char *, esi) + (64));
-    xi_st32(XI_PTR(unsigned char *, t4) + (36), (uint32_t)(t6));
-    xi_st32(XI_PTR(unsigned char *, esi) + (64), (uint32_t)(t4));
+    *out_eax = (uintptr_t)eax;
+    t4 = ((struct o_102f6193_v34 *)D3DX_alloc_small(-32, 0x0u, ecx, (uintptr_t)arg1, arg2, 0x78u, edx, (uintptr_t)((struct o_102f6193_v21 *)esi), in_ebx, in_edi, (uintptr_t)((struct o_102f6193_v21 *)esi), arg2, 0x78u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t5 = (uint32_t)(*out_edx);
+    t4->f_0 = 0u;
+    t4->f_4 = arg5;
+    t4->f_8 = arg4;
+    t4->f_c = arg6;
+    t4->f_22 = (uint8_t)0u;
+    t4->f_20 = (uint8_t)((uint8_t)arg3);
+    t6 = ((struct o_102f6193_v21 *)esi)->f_40;
+    t4->f_24 = t6;
+    ((struct o_102f6193_v21 *)esi)->f_40 = (uintptr_t)t4;
     *out_edx = t5;
-    return;
+    return (uintptr_t)t4;
 }
+
+#undef D3DX_alloc_small
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_request_virt_sarray(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a12) D3DX_request_virt_sarray((void *)(uintptr_t)(a0), (a1), (a2), (a3), (struct o_102f6193_4 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (struct o_102f5ed9_13 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

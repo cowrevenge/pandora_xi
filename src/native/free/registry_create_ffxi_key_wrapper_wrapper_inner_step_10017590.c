@@ -64,7 +64,7 @@ uint32_t registry_create_ffxi_key_wrapper_wrapper_inner_step(struct o_10017590_0
             l_10 = (uint32_t)t1;
             l_14 = (uintptr_t)(&l_4);
             *out_edx = edx;
-            t2 = ((uint32_t)Shader_do__snprintf_a_shared_step(12, (uintptr_t)(&self->f_c), (uintptr_t)(&l_4), t1, &pnx_callee_eax));
+            t2 = ((uint32_t)Shader_do__snprintf_a_shared_step(-24, (uintptr_t)(&self->f_c), (uintptr_t)(&l_4), t1, &pnx_callee_eax));
             t3 = (*out_edx);
             if (((uint8_t)t2) != 1u)
             {

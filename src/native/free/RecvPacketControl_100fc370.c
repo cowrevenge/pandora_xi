@@ -20,7 +20,7 @@ uint32_t RecvPacketControl(uint32_t arg1, uintptr_t arg2, uint32_t in_eax)
 L_100fc385:;
     return eax & 0xffffff00u;
 L_100fc388:;
-    ((struct o_100f9d70_v0 *)ecx)->a_44730[(int32_t)arg1] = arg2;
+    ((struct o_100f9ca0_v1 *)ecx)->a_44730[(int32_t)arg1] = arg2;
     return (arg1 & 0xffffff00u) | 1u;
     return eax;
 }

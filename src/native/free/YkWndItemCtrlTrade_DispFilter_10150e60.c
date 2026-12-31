@@ -47,7 +47,7 @@ uint32_t eax;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(8));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-    t1 = (YkWndBazarSellCtrl_DispFilter_shared_step_a(arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), (pnx_esp - 0x10u)), 0u);
+    t1 = (YkWndBazarSellCtrl_DispFilter_shared_step_a(arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), (pnx_sp0_src - 0x20u)), 0u);
     t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
@@ -112,7 +112,7 @@ L_10150ef4: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     pnx_esp = pnx_sp0_src - 0x10u;
-    t8 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 1u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), 1u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), eax, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_ecx);
     if ((uint8_t)t8 == 0u)
     {
@@ -151,7 +151,7 @@ L_10150f3a: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
     pnx_esp = pnx_sp0_src - 0x10u;
-    t13 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, ecx), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 2u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t13 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, ecx), 2u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), eax, (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if ((uint8_t)t13 == 0u)

@@ -13,7 +13,7 @@ void synth_history_get_entry(struct o_101e1b10_v1 **param_1, uint32_t param_2, u
         {
         }
     }
-    *out_eax = (uintptr_t)((struct o_100db910_0 *)iVar2);
+    *out_eax = (uintptr_t)((struct o_1008edc0_3 *)iVar2);
     return;
 }
 

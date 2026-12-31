@@ -2,13 +2,13 @@
 #define XI_TYPED
 #include "x86_D3DXMatrixMultiply_102f461b.h"
 
-uintptr_t x86_D3DXMatrixMultiply(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, struct o_100dfde0_6 *in_ecx, uint32_t in_edi, uint32_t in_esi, struct o_1015df80_t3 *machine_ebx, uint32_t machine_edi, uintptr_t machine_esi, struct o_1015df80_t3 *arg_0x4, struct o_100dfde0_6 *arg_0x8, struct o_1015df80_t3 *arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t x86_D3DXMatrixMultiply(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, struct o_1005fe30_v91 *in_ecx, uint32_t in_edi, uint32_t in_esi, struct o_10025060_3 *machine_ebx, uint32_t machine_edi, uintptr_t machine_esi, struct o_10025060_3 *arg_0x4, struct o_1005fe30_v91 *arg_0x8, struct o_10025060_3 *arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     uint32_t l_54;
     uint32_t l_50;
     uint32_t l_4c;
     uint32_t l_48;
-    struct o_1015df80_t3 l_44;
+    struct o_10025060_3 l_44;
     double d2;
     double d3;
     uintptr_t eax = in_eax;
@@ -31,7 +31,7 @@ uintptr_t x86_D3DXMatrixMultiply(uint32_t pnx_entry, uint32_t in_df, uint32_t in
         case 1:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_1015df80_t3 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10025060_3 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -47,7 +47,7 @@ uintptr_t x86_D3DXMatrixMultiply(uint32_t pnx_entry, uint32_t in_df, uint32_t in
         case 2:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_1015df80_t3 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10025060_3 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -63,7 +63,7 @@ uintptr_t x86_D3DXMatrixMultiply(uint32_t pnx_entry, uint32_t in_df, uint32_t in
         case 3:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_1015df80_t3 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10025060_3 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -75,7 +75,7 @@ uintptr_t x86_D3DXMatrixMultiply(uint32_t pnx_entry, uint32_t in_df, uint32_t in
         case 4:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_1015df80_t3 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10025060_3 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -92,7 +92,7 @@ uintptr_t x86_D3DXMatrixMultiply(uint32_t pnx_entry, uint32_t in_df, uint32_t in
         case 5:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_1015df80_t3 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10025060_3 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -105,7 +105,7 @@ uintptr_t x86_D3DXMatrixMultiply(uint32_t pnx_entry, uint32_t in_df, uint32_t in
         case 6:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_1015df80_t3 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10025060_3 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -113,7 +113,7 @@ uintptr_t x86_D3DXMatrixMultiply(uint32_t pnx_entry, uint32_t in_df, uint32_t in
         case 7:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_1015df80_t3 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10025060_3 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -129,7 +129,7 @@ uintptr_t x86_D3DXMatrixMultiply(uint32_t pnx_entry, uint32_t in_df, uint32_t in
         case 8:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_1015df80_t3 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10025060_3 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -141,7 +141,7 @@ uintptr_t x86_D3DXMatrixMultiply(uint32_t pnx_entry, uint32_t in_df, uint32_t in
         case 9:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_1015df80_t3 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10025060_3 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -153,7 +153,7 @@ uintptr_t x86_D3DXMatrixMultiply(uint32_t pnx_entry, uint32_t in_df, uint32_t in
         case 10:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_1015df80_t3 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10025060_3 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -170,7 +170,7 @@ uintptr_t x86_D3DXMatrixMultiply(uint32_t pnx_entry, uint32_t in_df, uint32_t in
         case 11:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_1015df80_t3 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10025060_3 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -183,7 +183,7 @@ uintptr_t x86_D3DXMatrixMultiply(uint32_t pnx_entry, uint32_t in_df, uint32_t in
         case 12:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_1015df80_t3 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10025060_3 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
@@ -331,4 +331,4 @@ E_102f46e6:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define x86_D3DXMatrixMultiply(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)x86_D3DXMatrixMultiply(((a0) == 0x102f462eu ? 1u : (a0) == 0x102f4633u ? 2u : (a0) == 0x102f4641u ? 3u : (a0) == 0x102f4656u ? 4u : (a0) == 0x102f4681u ? 5u : (a0) == 0x102f468fu ? 6u : (a0) == 0x102f4691u ? 7u : (a0) == 0x102f469fu ? 8u : (a0) == 0x102f46adu ? 9u : (a0) == 0x102f46bdu ? 10u : (a0) == 0x102f46e6u ? 11u : (a0) == 0x102f46f7u ? 12u : 0u), (a1), (a2), (a3), (a4), (struct o_100dfde0_6 *)(uintptr_t)(a5), (a6), (a7), (struct o_1015df80_t3 *)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (struct o_1015df80_t3 *)(uintptr_t)(a12), (struct o_100dfde0_6 *)(uintptr_t)(a13), (struct o_1015df80_t3 *)(uintptr_t)(a14), (a15), (a16), (a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22)))
+#define x86_D3DXMatrixMultiply(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)x86_D3DXMatrixMultiply(((a0) == 0x102f462eu ? 1u : (a0) == 0x102f4633u ? 2u : (a0) == 0x102f4641u ? 3u : (a0) == 0x102f4656u ? 4u : (a0) == 0x102f4681u ? 5u : (a0) == 0x102f468fu ? 6u : (a0) == 0x102f4691u ? 7u : (a0) == 0x102f469fu ? 8u : (a0) == 0x102f46adu ? 9u : (a0) == 0x102f46bdu ? 10u : (a0) == 0x102f46e6u ? 11u : (a0) == 0x102f46f7u ? 12u : 0u), (a1), (a2), (a3), (a4), (struct o_1005fe30_v91 *)(uintptr_t)(a5), (a6), (a7), (struct o_10025060_3 *)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (struct o_10025060_3 *)(uintptr_t)(a12), (struct o_1005fe30_v91 *)(uintptr_t)(a13), (struct o_10025060_3 *)(uintptr_t)(a14), (a15), (a16), (a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22)))

@@ -10,7 +10,7 @@ void FsConfig_save_tig_if_dirty(struct o_1005e350_v2 *param_1, uint32_t in_edi, 
     uintptr_t pnx_callee_edi = 0u;
     if (((int8_t)param_1->f_a) == '\x01')
     {
-        (XI_AT(-4) FsConfig_write_tig_dat(0u, 0, (uintptr_t)param_1, in_edi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
+        (XI_AT(-4) FsConfig_write_tig_dat(0u, (struct o_1000be50_v51 *)param_1, in_edi, in_edi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
     }
     *out_eax = 1;
     return;

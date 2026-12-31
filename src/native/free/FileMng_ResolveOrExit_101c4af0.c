@@ -48,7 +48,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_101c4b02:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t5 = (StAvatarInfo_SendBytePairKind2(ecx, arg1, (uint32_t)((int32_t)arg1 >> 8u), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = (StAvatarInfo_SendBytePairKind2((uint32_t)((int32_t)arg1 >> 8u), arg1, arg1, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t6 = (*out_ecx);
         t7 = (*out_edx);
         *out_edx = t7;

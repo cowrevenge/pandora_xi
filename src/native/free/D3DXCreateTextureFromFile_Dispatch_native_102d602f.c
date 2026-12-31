@@ -32,7 +32,7 @@ uint32_t D3DXCreateTextureFromFile_Dispatch_native(uint32_t pnx_entry, uint32_t 
     }
 E_102d602f:;
     *out_eax = 0xffffffffu;
-    t1 = ((uint32_t)D3DXCreateTextureFromFileExA(-60, arg1, arg2, 0xffffffffu, 0xffffffffu, 0xffffffffu, 0u, 0u, 1u, 0xffffffffu, 0xffffffffu, 0u, 0u, 0u, arg3, 0u, in_edx, 0u, out_eax, out_ecx, out_edx));
+    t1 = ((uint32_t)D3DXCreateTextureFromFileExA(-60, 0xffffffffu, 0xffffffffu, 0u, 0u, 1u, 0xffffffffu, 0xffffffffu, 0u, 0u, 0u, arg3, arg1, arg2, 0xffffffffu, 0u, in_edx, 0u, out_eax, out_ecx, out_edx));
     t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;

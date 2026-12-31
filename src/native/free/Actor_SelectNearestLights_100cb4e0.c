@@ -787,7 +787,7 @@ E_100cb943:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-76));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-68));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x6cu);
-    t67 = XiZone_XiZone_GetFog(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), (uint32_t)(pnx_sp0_src + (uint32_t)(-68)), (uint32_t)(pnx_sp0_src + (uint32_t)(-72)), esi, eax, (pnx_esp - 0x18u));
+    t67 = XiZone_XiZone_GetFog(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), esi, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), (uint32_t)(pnx_sp0_src + (uint32_t)(-68)), (uint32_t)(pnx_sp0_src + (uint32_t)(-72)), (pnx_esp - 0x18u));
     t68 = (*out_edx);
     eax = t67;
     edx = t68;

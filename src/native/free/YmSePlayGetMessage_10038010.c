@@ -38,7 +38,7 @@ double d6;
     *out_eax = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t2 = SqsSePlay(XI_CAST(unsigned char *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0x3du, 0x39333030u, 0u, 0u, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = SqsSePlay(XI_CAST(unsigned char *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0x3du, 0x39333030u, 0u, 0u, 0u, esi, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     t5 = xi_ld32(XI_PTR(unsigned char *, t2) + (0));
@@ -60,7 +60,7 @@ L_10038046: ;
         t8 = (*out_edx);
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t7));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(0x40u));
-        SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, esi), 0x40u, t7, 0x40u, (uint32_t *)(uintptr_t)(out_edx));
+        SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, esi), t7, t7, 0x40u, (uint32_t *)(uintptr_t)(out_edx));
     }
 L_10038067: ;
     return;

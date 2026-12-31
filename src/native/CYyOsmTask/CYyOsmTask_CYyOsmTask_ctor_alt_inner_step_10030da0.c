@@ -44,7 +44,7 @@ void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(struct o_10030da0_0 *self, uint32
     uint32_t t8;
     uintptr_t *t9;
     *out_edx = in_edx;
-    *out_eax = (CYyOsmTask_CYyOsmTask_ctor_alt_inner_step_inner_step(-4, (uintptr_t)self), 0u);
+    *out_eax = (CYyOsmTask_CYyOsmTask_ctor_alt_inner_step_inner_step(-16, (uintptr_t)self), 0u);
     t1 = (uint32_t)(*out_edx);
     t2 = (uintptr_t)self->f_8;
     t3 = self->f_10;

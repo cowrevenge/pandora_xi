@@ -50,8 +50,8 @@ void StAvatar_SetActive(uint32_t *param_1, uint32_t param_2, uint32_t param_3, u
           return;
         }
         if ((uVar1 & 4) != 0) {
-          *out_eax = StAvatarFini(XI_CAST(unsigned char *, (*out_ecx)), 275157336u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx);
-          *out_eax = StAvatar_ReleaseMemory(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx);
+          *out_eax = StAvatarFini(XI_CAST(unsigned char *, (*out_ecx)), 275157336u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx);
+          *out_eax = StAvatar_ReleaseMemory(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_sp0_src - 0x8u), &pnx_callee_ecx, out_edx);
         }
         *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 4u)) & 0xfffffffd);
 ;

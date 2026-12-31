@@ -3,7 +3,7 @@
 #include "XiSkeletonActor_fn_100743d0_100743d0.h"
 #include "YmResourceFile_FindFile_10072270.h"
 
-void XiSkeletonActor_fn_100743d0(uint32_t pnx_entry, struct XiSkeletonActor *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiSkeletonActor_fn_100743d0(uint32_t pnx_entry, struct XiSkeletonActor *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
@@ -184,7 +184,7 @@ E_100744a5:
     *out_esi = in_esi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return eax;
 L_1007443f: ;
 E_1007443f:
     if (ecx == 1u)
@@ -292,7 +292,7 @@ E_10074534:
     *out_esi = in_esi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return eax;
 L_100744e9: ;
 E_100744e9:
     if (ecx == 1u)
@@ -390,7 +390,7 @@ E_10074581:
     *out_esi = in_esi;
     *out_ebp = in_ebp;
     *out_edx = (uint32_t)(uintptr_t)(self);
-    return;
+    return eax;
 L_1007458c: ;
 E_1007458c:
     if (eax == 0u) goto L_10074599;
@@ -402,7 +402,7 @@ E_10074590:
     *out_esi = in_esi;
     *out_ebp = in_ebp;
     *out_edx = (uint32_t)(uintptr_t)(self);
-    return;
+    return t11;
 L_10074599: ;
 E_10074599:
     self->field_0x14 = (uint32_t)(0u);
@@ -415,5 +415,5 @@ E_1007459e:
     *out_esi = in_esi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return eax;
 }

@@ -39,7 +39,7 @@ uint32_t gcGroupSetComlinkMessage(void *self, uintptr_t arg4, uint32_t arg1, uin
     }
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0xe2u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xe2u, &pnx_callee_eax, out_ecx, out_edx, 0xe2u, 0xe2u, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xe2u, &pnx_callee_eax, out_ecx, out_edx, 0xe2u, 0u, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)

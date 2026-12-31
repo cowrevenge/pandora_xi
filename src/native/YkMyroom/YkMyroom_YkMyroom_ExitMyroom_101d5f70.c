@@ -13,7 +13,7 @@ void YkMyroom_YkMyroom_ExitMyroom(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t
 {
     if (g_10480af0[(int32_t)(g_10485f7a.f_0_4)] != 0)
     {
-        ((uint32_t)XiAtelBuff_MyroomOut((uintptr_t)((struct o_100a4430_v82 *)(*out_ecx)), 0u));
+        ((uint32_t)XiAtelBuff_MyroomOut((uintptr_t)((struct o_10084400_r *)(*out_ecx)), 0u));
     }
     return;
 }

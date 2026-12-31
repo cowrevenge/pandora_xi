@@ -27,10 +27,10 @@ void CTkItemData_GetItemDataMenber_wrapper(uintptr_t in_ebp, uintptr_t in_ebx, u
     iVar1 = (CTkItemData_GetItemDataMenber_wrapper_shared_step(out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     if (0 < (uint32_t)iVar1)
     {
-        iVar1 = (uintptr_t)((struct o_10141e90_v22 *)CTkItemData_GetItemDataMenber(-8, 0x0u, 0u, (*out_ecx), iVar1, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-        if (((struct o_10141e90_v22 *)iVar1) != 0)
+        iVar1 = (uintptr_t)((struct o_10099730_v37 *)CTkItemData_GetItemDataMenber(-8, 0x0u, (*out_ecx), iVar1, (*out_eax), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        if (((struct o_10099730_v37 *)iVar1) != 0)
         {
-            *out_eax = ((struct o_10141e90_v22 *)iVar1)->f_1538;
+            *out_eax = ((struct o_10099730_v37 *)iVar1)->f_1538;
             return;
         }
     }

@@ -3,7 +3,7 @@
 #include "CMoProcessor_fn_1006f7b0_1006f7b0.h"
 #include "pnx_simd.h"
 
-void CMoProcessor_fn_1006f7b0(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ebx, uint32_t ecx)
+uint32_t CMoProcessor_fn_1006f7b0(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ebx, uint32_t ecx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -13,5 +13,5 @@ void CMoProcessor_fn_1006f7b0(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint3
     { /* movaps xmm1, xmmword ptr [ecx] */ uint32_t A = arg3; pnx_xmm[1] = pnx_ld128(A); }
     { /* mulps xmm0, xmm1 */ pnx_xmm[0] = sse_mulps(pnx_xmm[0], pnx_xmm[1]); }
     { /* movaps xmmword ptr [eax], xmm0 */ uint32_t A = arg1; pnx_st128(A, pnx_xmm[0]); }
-    return;
+    return arg1;
 }

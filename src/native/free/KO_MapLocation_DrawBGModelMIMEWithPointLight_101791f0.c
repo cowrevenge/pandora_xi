@@ -42,7 +42,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t10 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t8) + (0))) + (340))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (0))), (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(t9), 0u);
     t11 = (*out_edx);
     *out_edx = t11;
-    t12 = KO_MapLocation_DrawBGModelMIME(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 4u, 0u, 0x18u, 0u, 0xcu, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x18u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t12 = KO_MapLocation_DrawBGModelMIME(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0u, 0xcu, 4u, 0u, 0x18u, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x18u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_edx);
     *out_edx = t13;
     return t12;

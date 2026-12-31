@@ -33,10 +33,10 @@ uintptr_t sqmoMixerMotionEntrySize(void *self, void *in_edx, uintptr_t arg_0x4, 
     *out_eax = eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = (uintptr_t)in_edx;
-    t1 = sq_debug_printf(-12, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    t1 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    sq_debug_printf(-16, (uintptr_t)(&g_103bb854), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb854));
+    sq_debug_printf(-20, (uintptr_t)(&g_103bb854), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb854));
     return 0u;
 L_102956a1:;
     t4 = *((struct o_10295670_v13 *)eax)->f_20;

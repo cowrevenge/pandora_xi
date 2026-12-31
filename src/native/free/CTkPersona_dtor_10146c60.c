@@ -109,9 +109,9 @@ void CTkPersona_dtor(struct o_10146c60_0 *self, uint32_t in_eax, uint32_t in_edx
     {
         ecx = (uintptr_t)g_105783e8;
         *out_eax = eax;
-        *out_edx = (uintptr_t)((struct o_10146c60_v10 *)ecx)->f_0;
-        t4 = ((struct o_10146c60_v10 *)ecx)->f_0;
-        t5 = XI_CALL_AT(-8, (uintptr_t)(*t4), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10146c60_v10 *)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_10142170_v1 *)ecx)->f_0;
+        t4 = ((struct o_10142170_v1 *)ecx)->f_0;
+        t5 = XI_CALL_AT(-8, (uintptr_t)(*t4), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10142170_v1 *)ecx), (uintptr_t)1u);
         t6 = (*out_edx);
         g_105783e8 = 0;
         eax = t5;

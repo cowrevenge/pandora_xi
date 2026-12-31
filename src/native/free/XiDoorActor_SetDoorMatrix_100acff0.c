@@ -17,13 +17,13 @@ extern void XiDoorActor_SetDoorMatrix_shared_step(uintptr_t, uintptr_t, uintptr_
 uint32_t XiDoorActor_SetDoorMatrix(struct o_100acff0_0 *param_1, struct x_YmKeyFrame *in_eax, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     if (param_1->f_664 == 0)
     {
         return 0;
     }
-    return (XiDoorActor_SetDoorMatrix_shared_step(0, (uintptr_t)((struct o_100acff0_4 *)(*out_ecx)), (*out_edx), (uintptr_t)in_eax, arg_0x4, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    return (XiDoorActor_SetDoorMatrix_shared_step(0, (uintptr_t)((struct o_100acff0_4 *)(*out_ecx)), (*out_edx), (uintptr_t)in_eax, arg_0x4, pnx_callee_st, &pnx_callee_top, 0u), 0u);
     return 1;
     return 0;
     return 0u;

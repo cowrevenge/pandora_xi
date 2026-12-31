@@ -161,7 +161,7 @@ E_101a251f:
     xi_st32(pnx_sp0 + (-612), (uint32_t)(t12));
     xi_st32(pnx_sp0 + (-616), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x250u;
-    (FsTextInput_convertToString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662d40u))), arg1, t12, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x200u, 0u, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (FsTextInput_convertToString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662d40u))), 0x200u, 0u, 0u, arg1, t12, (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(pnx_sp0 + (-596), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-580))));
     xi_st32(pnx_sp0 + (-600), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-576))));
     xi_st32(pnx_sp0 + (-604), (uint32_t)(0x1036ff70u));

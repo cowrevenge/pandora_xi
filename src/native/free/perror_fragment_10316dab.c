@@ -5,15 +5,15 @@
 /* not converted yet: perror_fragment_b */
 #ifdef XI_JUDGE32
 #include "perror_fragment_b_10316dae.h"
-#define perror_fragment_b() (perror_fragment_b)()
+#define perror_fragment_b() ((uintptr_t)(uint32_t)(perror_fragment_b)())
 #else
-extern void perror_fragment_b(void);
+extern uintptr_t perror_fragment_b(void);
 #endif
 void perror_fragment(uintptr_t in_zf)
 {
     if (!in_zf)
     {
-        (perror_fragment_b(), 0u);
+        ((uint32_t)perror_fragment_b());
     }
 }
 

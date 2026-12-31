@@ -34,7 +34,7 @@ uint32_t YkWndMacroButtonEdit_wraps_CopyMcrEntry(struct o_101a2af0_0 *self, uint
     eax = t2;
     edx = t3;
     *out_eax = eax;
-    t4 = (TextInputFiles_CopyMcrEntry((uintptr_t)(&self->p_21d0), edx, (uintptr_t)(&self->p_21d0), out_eax), (*out_eax));
+    t4 = (TextInputFiles_CopyMcrEntry((uintptr_t)(&self->a_4[22].p_124), edx, (uintptr_t)(&self->a_4[22].p_124), out_eax), (*out_eax));
     self->f_235c = (uint8_t)1u;
     return ((uint32_t)t4 & 0xffffff00u) | 1u;
 L_101a2b2f:;

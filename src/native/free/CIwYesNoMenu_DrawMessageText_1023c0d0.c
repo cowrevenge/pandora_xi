@@ -39,7 +39,7 @@ uint32_t eax;
     *out_eax = arg2;
     *out_edx = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-    t2 = (KaBuffData_ctor((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t2 = (KaBuffData_ctor((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (pnx_sp0_src - 0x1cu), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t3 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) == 0u)
     {
@@ -58,7 +58,7 @@ L_1023c100: ;
         *out_edx = edx;
         t4 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
         pnx_esp = pnx_sp0_src - 0x18u;
-        t5 = (TextInputFiles_Append((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t5 = (TextInputFiles_Append((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t6 = (*out_edx);
         if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (0))) + (0)) != 0u)
         {
@@ -98,9 +98,9 @@ L_1023c100: ;
     t10 = (*out_edx);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t8));
     *out_edx = t10;
-    t11 = (CIwHnListNew_OnDrawPrimitive_shared_step(t8, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, 0u, 0u, edi, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (CIwHnListNew_OnDrawPrimitive_shared_step(t8, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, 0u, 0u, edi, edx, esi, (pnx_sp0_src - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t12 = (*out_edx);
-    (XiString_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (XiString_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, (pnx_sp0_src - 0x1cu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_edi = edi;
     return;
 }

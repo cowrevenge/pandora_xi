@@ -19,12 +19,12 @@ void sqop_do_ReturnZero_wrapper(uintptr_t param_1, uintptr_t param_2, uintptr_t 
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t iVar1;
-    *out_eax = ((uint32_t)sqop_do_ReturnZero(-12, (uintptr_t)((void *)(*out_ecx)), *((uintptr_t *)param_1), param_2, *((uintptr_t *)param_1), out_eax, &pnx_callee_ecx, out_edx, *((uintptr_t *)param_1), *((uintptr_t *)param_1)));
+    *out_eax = ((uint32_t)sqop_do_ReturnZero(-24, (uintptr_t)((void *)(*out_ecx)), param_2, (*out_edx), *((uintptr_t *)param_1), out_eax, &pnx_callee_ecx, out_edx, *((uintptr_t *)param_1), param_2));
     iVar1 = 2;
     do
     {
         param_1 = (uint32_t)param_1 + (4u * 1);
-        *out_eax = ((uint32_t)sqop_do_ReturnZero(-12, (uintptr_t)((void *)(*out_ecx)), *((uintptr_t *)param_1), param_2, *((uintptr_t *)param_1), out_eax, &pnx_callee_ecx, out_edx, *((uintptr_t *)param_1), *((uintptr_t *)param_1)));
+        *out_eax = ((uint32_t)sqop_do_ReturnZero(-24, (uintptr_t)((void *)(*out_ecx)), param_2, (*out_edx), *((uintptr_t *)param_1), out_eax, &pnx_callee_ecx, out_edx, *((uintptr_t *)param_1), param_2));
         iVar1 = iVar1 + (-1);
     }
     while (iVar1 != 0);

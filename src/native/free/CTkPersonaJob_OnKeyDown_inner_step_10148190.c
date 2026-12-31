@@ -10,7 +10,7 @@ void CTkPersonaJob_OnKeyDown_inner_step(struct o_10148190_0 *param_1, uint32_t p
     iVar1 = 1;
     do
     {
-        if ((param_1->f_80 & (1 << (((uint8_t)iVar1) & 0x1f))) != 0)
+        if (((uint32_t)param_1->a_0[0].f_80 & (1 << (((uint8_t)iVar1) & 0x1f))) != 0)
         {
             if (iVar2 == param_2)
             {

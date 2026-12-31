@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsSleeper_sleep_101b95d0.h"
 
-uint32_t FsSleeper_sleep(uint32_t pnx_entry, struct o_1000be50_v51 *self, uintptr_t arg1, uint32_t in_edx, uintptr_t in_esi, struct o_1000be50_v51 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t FsSleeper_sleep(uint32_t pnx_entry, struct o_1000be50_v51 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t in_esi, struct o_1000be50_v51 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -14,7 +14,7 @@ uint32_t FsSleeper_sleep(uint32_t pnx_entry, struct o_1000be50_v51 *self, uintpt
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
     uint32_t t6;
@@ -42,7 +42,7 @@ E_101b95d0:;
     *out_eax = t1;
     *out_edx = in_edx;
     t2 = XI_CALL_AT(-4, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     if (t2 != 0)
     {
         eax = t2;
@@ -71,4 +71,4 @@ E_101b95e8:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsSleeper_sleep(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) FsSleeper_sleep(((a0) == 0x101b95e1u ? 1u : (a0) == 0x101b95e8u ? 2u : 0u), (struct o_1000be50_v51 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_1000be50_v51 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define FsSleeper_sleep(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) FsSleeper_sleep(((a0) == 0x101b95e1u ? 1u : (a0) == 0x101b95e8u ? 2u : 0u), (struct o_1000be50_v51 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_1000be50_v51 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

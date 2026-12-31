@@ -11,10 +11,10 @@ uintptr_t AbilitySortMenuSubI_global_state_small(uint32_t unused_arg0, uint32_t 
         *out_edx = (uint32_t)(*out_edx);
         return eax & 0xFFFFFF00u;
     }
-    struct o_1012e0a0_v4 *ptr = g_10578194;
-    ptr->f_24 = (uint8_t)1u;
+    uintptr_t ptr = g_10578194;
+    ((struct o_10096c90_v1410 *)ptr)->f_24 = (uint8_t)1u;
     *out_edx = (uint32_t)(*out_edx);
-    return (uintptr_t)ptr;
+    return ptr;
     return 0u;
 }
 

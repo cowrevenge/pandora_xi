@@ -66,7 +66,7 @@ E_100b5dd0:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t1 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t1 = (uint32_t)(uintptr_t)((XiEvent_getwork(1u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -133,7 +133,7 @@ E_100b5ef8:
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(t17));
                 *out_eax = t17;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-                t18 = (VCalibrate2_fn_10181300(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t17, loc_8, edx, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, edx, 0u, (pnx_esp - 0x14u), loc_8, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+                t18 = VCalibrate2_fn_10181300(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t17, edx, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, edx, 0u, (pnx_esp - 0x14u), loc_8, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 eax = t18;
             }
             else
@@ -152,7 +152,7 @@ E_100b5ec4:
                 xi_st32(pnx_sp0 + (-40), (uint32_t)(t15));
                 *out_eax = t15;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-                t16 = VCalibrate2_fn_10181290(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t15, loc_8, edx, 0x42480000u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), loc_8, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx));
+                t16 = VCalibrate2_fn_10181290(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), 0x42480000u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t15, edx, (pnx_sp0_src - 0x2cu), loc_8, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx));
                 eax = t16;
 E_100b5ef6: ;
             }

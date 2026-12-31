@@ -48,7 +48,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-    t1 = (uint32_t)(uintptr_t)(ntTimeNowGet_wrapper_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u)));
+    t1 = (uint32_t)(uintptr_t)(ntTimeNowGet_wrapper_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_sp0_src - 0x14u)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
@@ -168,7 +168,7 @@ L_10135fce: ;
     *out_ebx = ebx;
     *out_ebp = arg1;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t16 = (uint32_t)(uintptr_t)(CTkInspect_do_ntTimeNowGet_wrapper_b_inner_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx, eax, t15, edi, ebx));
+    t16 = (uint32_t)(uintptr_t)(CTkInspect_do_ntTimeNowGet_wrapper_b_inner_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, ebx, eax, t15, ebx));
     t17 = (*out_edx);
     if ((int32_t)t16 < 0)
     {

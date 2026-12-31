@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "item_logic_small_l_10100720.h"
 
-void item_logic_small_l(struct o_10100720_0 *arg1, uint32_t arg3, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t item_logic_small_l(struct o_10100720_0 *arg1, uint32_t arg3, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -17,8 +17,8 @@ void item_logic_small_l(struct o_10100720_0 *arg1, uint32_t arg3, uint32_t in_ed
     t4 = arg1->f_2c;
     arg1->f_2c = (uint8_t)((uint8_t)(((uint8_t)arg3) + t4));
     *out_edx = (in_edx & 0xffffff00u) | ((uint8_t)(((uint8_t)arg3) + t4));
-    return;
+    return (uintptr_t)arg1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_logic_small_l(a0, a1, a2, a3) item_logic_small_l((struct o_10100720_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define item_logic_small_l(a0, a1, a2, a3) ((uint32_t)(uintptr_t)item_logic_small_l((struct o_10100720_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3)))

@@ -7,18 +7,18 @@ void recv_0x0F9_res(uint32_t param_1, uint32_t param_2, struct o_1005e360_v2 *pa
     uint32_t iVar1;
     if (param_3->f_a == 1)
     {
-        g_10485ff8 = 2;
+        g_10485ff8.f_0 = 2;
         *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
         return;
     }
     iVar1 = (uint32_t)((uint32_t)(param_3->f_a - 2));
     if (iVar1 == 0)
     {
-        g_10485ff8 = 3;
+        g_10485ff8.f_0 = 3;
         *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
         return;
     }
-    g_10485ff8 = 0;
+    g_10485ff8.f_0 = 0;
     *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)(((((uint32_t)(iVar1 >> 8)) & 0xffffffu) << 8) | (1 & 0xffu))) & 0xffu));
     return;
 }

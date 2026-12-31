@@ -15,7 +15,7 @@ uint32_t eax;
     uint32_t t2;
     *out_eax = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = YkWndFriendMain_YkWndFriendMain_wraps__aullshr(XI_CAST(uint32_t *, arg3), (pnx_esp - 0x8u), arg3, out_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t1 = YkWndFriendMain_YkWndFriendMain_wraps__aullshr(XI_CAST(uint32_t *, arg3), (pnx_sp0_src - 0xcu), arg3, out_eax, &pnx_callee_ecx, &pnx_callee_edx);
     if ((int16_t)t1 >= 1)
     {
         eax = (uint32_t)(int16_t)t1;
@@ -23,7 +23,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         {
             t2 = xi_ld32(XI_PTR(unsigned char *, eax * 4u + xi_ld32(XI_PTR(unsigned char *, self->field_0x8c)) - 4u));
             pnx_esp = pnx_sp0_src - 0x4u;
-            (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 2u, 0xeu, t2, 0x80808080u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, self->field_0x8c))), &pnx_callee_edx), 0u);
+            YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0x80808080u, 2u, 0xeu, t2, (uint32_t)(xi_ld32(xi_ld32(((uint32_t)(uintptr_t)(self)) + 0x8cu))), &pnx_callee_edx);
         }
     }
     return;

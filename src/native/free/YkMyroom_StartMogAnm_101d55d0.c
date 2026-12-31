@@ -63,7 +63,7 @@ L_101d560b: ;
         *out_ecx = arg1;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t3 = (system_message_decode_and_put(0u, 0x50u, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t3 = system_message_decode_and_put(0u, 0x50u, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t4 = (*out_ecx);
         t5 = (*out_edx);
         eax = t3;
@@ -89,7 +89,7 @@ L_101d560b: ;
             esi = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)eax * 4u))) + (160));
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x4u;
-            t9 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, ecx), 0xbf8u, 0x6e69616du, esi, esi, in_ebx, in_edi, edx, esi, (pnx_esp - 0x14u), 0xbf8u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t9 = YmScheduler_IsLoadedSchedulerMoving(XI_CAST(unsigned char *, ecx), esi, 0x6e69616du, esi, esi, in_ebx, in_edi, edx, esi, (pnx_esp - 0x14u), 0xbf8u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
             t10 = (*out_ecx);
             t11 = (*out_edx);
             if ((uint8_t)t9 == 0u)
@@ -98,7 +98,7 @@ L_101d560b: ;
                 ecx = t10;
                 edx = t11;
                 pnx_esp = pnx_sp0_src - 0x4u;
-                (YmScheduler_LoadAndExecute(0xbf8u, 0x6e69616du, esi, esi, 0u, 0u, 0u, 0u, edx, esi, 0u, (pnx_esp - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+                YmScheduler_LoadAndExecute(esi, 0u, 0xbf8u, 0x6e69616du, esi, 0u, 0u, 0u, edx, esi, 0u, (pnx_esp - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
             }
         }
     }

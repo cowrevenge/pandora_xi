@@ -4,7 +4,7 @@
 
 void CYyTexBase_SetName(struct o_100398e0_0 *self, struct o_100398e0_1 *arg1, uintptr_t *out_edx)
 {
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     self->f_c = arg1->f_0;
@@ -13,7 +13,7 @@ void CYyTexBase_SetName(struct o_100398e0_0 *self, struct o_100398e0_1 *arg1, ui
     t2 = arg1->f_8;
     self->f_14 = t2;
     t3 = arg1->f_c;
-    self->f_18 = (uint32_t)t3;
+    self->f_18 = t3;
     *out_edx = t2;
     return;
 }

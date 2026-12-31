@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CXiSchStatus_GetResult_1018c980.h"
 
-struct o_1018c980_v82 *CXiSchStatus_GetResult(uint32_t pnx_entry, struct o_1018c8c0_1 *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ecx, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx, uintptr_t *out_esi)
+struct o_1018c980_v82 *CXiSchStatus_GetResult(uint32_t pnx_entry, struct o_10009710_1 *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ecx, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     uint32_t l_4;
     uintptr_t eax;
@@ -116,16 +116,16 @@ struct o_1018c980_v82 *CXiSchStatus_GetResult(uint32_t pnx_entry, struct o_1018c
             break;
     }
 E_1018c980:;
-    if (self->f_c == 0)
+    if (self->f_c == 0u)
     {
         edx = in_edx;
         goto L_1018ca0f;
     }
     ecx = self->f_c;
 E_1018c98c:;
-    if (((int32_t)arg1) >= ((int16_t)((struct o_1018c8c0_v36 *)ecx)->f_1c))
+    if (((int32_t)arg1) >= ((int16_t)((struct o_1015ee40_v27 *)ecx)->f_1c))
     {
-        edx = (uint32_t)((int16_t)((struct o_1018c8c0_v36 *)ecx)->f_1c);
+        edx = (uint32_t)((int16_t)((struct o_1015ee40_v27 *)ecx)->f_1c);
         goto L_1018ca0f;
     }
 E_1018c998:;
@@ -163,9 +163,9 @@ E_1018c9cd:;
     }
     esi = *((uint32_t *)(*((uintptr_t *)edx)));
 E_1018c9d5:;
-    if (!((((struct o_1018c980_v69 *)esi)->f_120 >> 9u) & 1u))
+    if (!((((struct o_10096640_v810 *)esi)->f_120 >> 9u) & 1u))
     {
-        edx = ((struct o_1018c980_v69 *)esi)->f_120 >> 9u;
+        edx = ((struct o_10096640_v810 *)esi)->f_120 >> 9u;
         goto L_1018ca0f;
     }
 E_1018c9e3:;
@@ -180,12 +180,12 @@ E_1018c9e3:;
         eax = ((uint32_t)arg1 * 0x34u) + ((struct o_1000fe50_1 *)ecx)->f_20;
     }
 E_1018c9fb:;
-    if (((struct o_1018c980_v75 *)esi)->f_78 != ((struct o_1000be50_v51 *)eax)->f_4)
+    if (((struct o_1012af30_v318 *)esi)->f_78 != ((struct o_1000be50_v51 *)eax)->f_4)
     {
-        edx = ((struct o_1018c980_v75 *)esi)->f_78;
+        edx = ((struct o_1012af30_v318 *)esi)->f_78;
         goto L_1018ca0f;
     }
-    edx = ((struct o_1018c980_v75 *)esi)->f_78;
+    edx = ((struct o_1012af30_v318 *)esi)->f_78;
 E_1018ca05:;
     *out_edx = edx;
     return ((struct o_1018c980_v80 *)esi)->f_a0;
@@ -197,4 +197,4 @@ E_1018ca0f:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiSchStatus_GetResult(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)CXiSchStatus_GetResult(((a0) == 0x1018c98cu ? 1u : (a0) == 0x1018c998u ? 2u : (a0) == 0x1018c9a0u ? 3u : (a0) == 0x1018c9aeu ? 4u : (a0) == 0x1018c9b0u ? 5u : (a0) == 0x1018c9b5u ? 6u : (a0) == 0x1018c9bdu ? 7u : (a0) == 0x1018c9cbu ? 8u : (a0) == 0x1018c9cdu ? 9u : (a0) == 0x1018c9d5u ? 10u : (a0) == 0x1018c9e3u ? 11u : (a0) == 0x1018c9ebu ? 12u : (a0) == 0x1018c9f9u ? 13u : (a0) == 0x1018c9fbu ? 14u : (a0) == 0x1018ca05u ? 15u : (a0) == 0x1018ca0fu ? 16u : 0u), (struct o_1018c8c0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define CXiSchStatus_GetResult(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)CXiSchStatus_GetResult(((a0) == 0x1018c98cu ? 1u : (a0) == 0x1018c998u ? 2u : (a0) == 0x1018c9a0u ? 3u : (a0) == 0x1018c9aeu ? 4u : (a0) == 0x1018c9b0u ? 5u : (a0) == 0x1018c9b5u ? 6u : (a0) == 0x1018c9bdu ? 7u : (a0) == 0x1018c9cbu ? 8u : (a0) == 0x1018c9cdu ? 9u : (a0) == 0x1018c9d5u ? 10u : (a0) == 0x1018c9e3u ? 11u : (a0) == 0x1018c9ebu ? 12u : (a0) == 0x1018c9f9u ? 13u : (a0) == 0x1018c9fbu ? 14u : (a0) == 0x1018ca05u ? 15u : (a0) == 0x1018ca0fu ? 16u : 0u), (struct o_10009710_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

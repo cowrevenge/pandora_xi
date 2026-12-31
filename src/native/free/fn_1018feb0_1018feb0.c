@@ -32,7 +32,7 @@ void fn_1018feb0(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintpt
         *out_eax = 2;
         return;
     }
-    ((uint32_t)fn_10314a10(-16, 0x0u, 0u, param_1, param_2, param_3, (*out_eax), (*out_ecx), in_edi, in_esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    ((uint32_t)fn_10314a10(-16, 0x0u, param_1, param_2, param_3, param_3, (*out_eax), (*out_ecx), in_edi, in_esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     *out_eax = 0;
     return;
 }

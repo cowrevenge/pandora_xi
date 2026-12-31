@@ -17,6 +17,8 @@
 
 uint32_t FsWordCompletion_load(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -158,7 +160,7 @@ E_101bb7e5:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x6cu;
-            t9 = (FsMemory_Constructor(eax, 0x1b800u, in_df, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t9 = (FsMemory_Constructor(eax, 0x1b800u, in_df, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t10 = (*out_ecx);
             t11 = (*out_edx);
             eax = t9;
@@ -236,7 +238,7 @@ E_101bb832:
     *out_edx = edx;
     t21 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     pnx_esp = pnx_sp0_src - 0x6cu;
-    t22 = TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, t21), edi, eax, esi, 0u, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t22 = TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, t21), 0u, edi, eax, esi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t23 = (*out_ecx);
     t24 = (*out_edx);
     xi_st32(pnx_sp0 + (-80), (uint32_t)(t22));

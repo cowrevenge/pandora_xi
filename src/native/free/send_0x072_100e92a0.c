@@ -47,7 +47,7 @@ uint32_t send_0x072(void *self, uint32_t arg1, struct x_menu_conf1 *arg2, uint32
     }
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x72u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), edi, edx, edx, 0x72u, &pnx_callee_eax, out_ecx, out_edx, 0x72u, 0x72u, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), edi, edx, edx, 0x72u, &pnx_callee_eax, out_ecx, out_edx, 0x72u, 0u, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)

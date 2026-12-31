@@ -13,14 +13,14 @@ void menu_abisortw_fn_10225680(struct o_10225680_0 *param_1, uintptr_t param_2, 
 {
     uintptr_t pnx_callee_edx = 0u;
     struct o_10225680_v0 *puVar1;
-    struct o_10067160_1 *uVar2;
+    struct o_10024a70_8 *uVar2;
     puVar1 = param_1->f_64;
     if (((puVar1 == 0) || (((int32_t)param_1->f_68) == 0)) || (g_1066715c == 0))
     {
         *out_eax = 0;
         return;
     }
-    uVar2 = ((struct o_10067160_1 *)KaMenuAbility_set_list_count_and_cursor_shared_step(param_2, puVar1->f_0, (uintptr_t)(&puVar1->p_4), (*out_edx), &pnx_callee_edx));
+    uVar2 = ((struct o_10024a70_8 *)KaMenuAbility_set_list_count_and_cursor_shared_step(param_2, puVar1->f_0, (uintptr_t)(&puVar1->p_4), (*out_edx), &pnx_callee_edx));
     *out_eax = (uintptr_t)uVar2;
     return;
 }

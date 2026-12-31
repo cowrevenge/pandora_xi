@@ -4,7 +4,7 @@
 #include "CalcMove_fn_10095680_10095680.h"
 #include "CalcMove_fn_100956a0_100956a0.h"
 
-void CalcMove_do_IsState5(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CalcMove_do_IsState5(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -71,7 +71,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t7 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (664))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t5), 0x306c7440u, (uint32_t)(uintptr_t)(t5), 0u);
     t8 = (*out_edx);
     *out_edx = t8;
-    return;
+    return t7;
 L_1008b0d3: ;
     if ((int32_t)(arg2 - arg1 & 0xfffu) <= 512)
     {
@@ -92,5 +92,5 @@ L_1008b0d3: ;
     }
 L_1008b0f9: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

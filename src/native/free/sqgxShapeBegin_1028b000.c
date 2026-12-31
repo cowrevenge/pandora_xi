@@ -435,7 +435,7 @@ E_1028b06a:
         *out_ecx = t10;
         pnx_esp = pnx_sp0_src - 0x1cu;
 
-        *out_eax = (sqgxShapeBegin_step_M4fTranspose(t10, 0u, t9, t8, t7, t6, ebx, edi, esi, (pnx_esp - 0x1cu), t10, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), (*out_eax));
+        *out_eax = (sqgxShapeBegin_step_M4fTranspose(t8, t7, t6, 0u, t9, t6, ebx, edi, esi, (pnx_esp - 0x1cu), t10, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), (*out_eax));
         t11 = (*out_ecx);
         ecx = t11;
 E_1028b094:
@@ -1278,7 +1278,7 @@ E_1028b0b2:
     *out_eax = t17;
     pnx_esp = pnx_sp0_src - 0x1cu;
 
-    t18 = (sqgxShapeBegin_step_M4fTranspose(t17, 1u, t16, t15, t14, t13, ebx, edi, esi, (pnx_esp - 0x1cu), t17, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), (*out_eax));
+    t18 = (sqgxShapeBegin_step_M4fTranspose(t15, t14, t13, 1u, t16, t13, ebx, edi, esi, (pnx_esp - 0x1cu), t17, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), (*out_eax));
     eax = t18;
 E_1028b0e2:
     xi_st32(pnx_sp0 + (-56), (uint32_t)(esi));

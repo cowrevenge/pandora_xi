@@ -149,7 +149,7 @@ E_1003b0d9:
         xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-56), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))));
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-        t5 = CYyVbMng_AcquireVertexBuffer(0u, XI_PTRP(unsigned char *, self), xi_ld32(XI_PTR(unsigned char *, esi) + (0)), 0x208u, 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 1u, in_cf, in_ebp, in_ebx, edi, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t5 = CYyVbMng_AcquireVertexBuffer(0u, XI_CAST(unsigned char *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 1u, (uint32_t)(xi_ld32(esi)), 0x208u, 0u, in_cf, in_ebp, in_ebx, edi, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         if ((int32_t)t5 < 0)
         {
             loc_14 = xi_ld32(pnx_sp0 + (-20));

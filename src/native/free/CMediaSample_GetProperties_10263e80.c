@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMediaSample_GetProperties_10263e80.h"
 
-uint32_t CMediaSample_GetProperties(struct o_10263e80_0 *src, uint32_t size, struct o_10003710_v53 *dst, uintptr_t *out_edx)
+uint32_t CMediaSample_GetProperties(struct o_10263e80_0 *src, uint32_t size, struct o_10001e70_v183 *dst, uintptr_t *out_edx)
 {
     struct o_10263e80_buf l_30;
     uint32_t edx = 0u;
@@ -69,4 +69,4 @@ uint32_t CMediaSample_GetProperties(struct o_10263e80_0 *src, uint32_t size, str
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMediaSample_GetProperties(a0, a1, a2, a3, a4) CMediaSample_GetProperties((struct o_10263e80_0 *)(uintptr_t)(a0), (a1), (struct o_10003710_v53 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))
+#define CMediaSample_GetProperties(a0, a1, a2, a3, a4) CMediaSample_GetProperties((struct o_10263e80_0 *)(uintptr_t)(a0), (a1), (struct o_10001e70_v183 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))

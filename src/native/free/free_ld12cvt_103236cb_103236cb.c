@@ -128,7 +128,7 @@ L_10323738: ;
     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     *out_edx = t9;
-    t11 = free_RoundMan_10323570(t8, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t10, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t10);
+    t11 = free_RoundMan_10323570(t8, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t10, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), (pnx_sp0_src - 0x3cu), t10);
     t12 = (*out_edx);
     if (t11 == 0u)
     {
@@ -175,7 +175,7 @@ L_10323771: ;
     xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_edx = t17;
     pnx_esp = pnx_sp0_src - 0x28u;
-    free_RoundMan_10323570(t16, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t18, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), xi_ld32(pnx_sp0 + (-52)), t18);
+    free_RoundMan_10323570(t16, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t18, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (pnx_sp0_src - 0x44u), t18);
     t19 = (*out_ecx);
     t20 = (*out_edx);
     t21 = xi_ld32(XI_PTR(unsigned char *, arg3) + (12)) + 1u;

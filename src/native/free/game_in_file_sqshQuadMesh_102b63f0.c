@@ -14,7 +14,7 @@ void game_in_file_sqshQuadMesh(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -45,19 +45,19 @@ uint32_t eax;
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = (SqVtx_Create((pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t2 = (SqVtx_Create((pnx_sp0_src - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         xi_st32(XI_PTR(unsigned char *, arg1) + (52), (uint32_t)(t2));
     }
     xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (52))) + (20), (uint32_t)(arg3));
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
     *out_eax = t3;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), t3, 0u, arg4, 3u, in_df, in_ebp, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), 3u, t3, 0u, arg4, in_df, in_ebp, edi, edx, esi, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
     *out_ecx = arg5;
     *out_edx = t5;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), t5, 1u, arg5, 3u, in_df, in_ebp, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), 3u, t5, 1u, arg5, in_df, in_ebp, edi, edx, esi, (pnx_sp0_src - 0x30u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (arg6 != 0u)
@@ -77,7 +77,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 *out_ecx = ecx;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x1cu;
-                t8 = sqMemFree(eax, 0x103c2074u, 0x1d4u, in_df, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                t8 = sqMemFree(eax, 0x103c2074u, 0x1d4u, in_df, (pnx_sp0_src - 0x1cu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t9 = (*out_ecx);
                 t10 = (*out_edx);
                 eax = t8;
@@ -86,7 +86,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             }
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0xcu;
-            t11 = sqMemPoolAlloc(0u, 1u, arg2 << 2u, 0x103c2074u, 0x1d4u, in_df, in_ebp, in_ebx, edi, esi, edi, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t11 = sqMemPoolAlloc(0u, 0x1d4u, 1u, arg2 << 2u, 0x103c2074u, in_df, in_ebp, in_ebx, edi, esi, edi, esi, (pnx_sp0_src - 0x24u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             xi_st32(XI_PTR(unsigned char *, arg1) + (76), (uint32_t)(t11));
             esi = arg6;
             edi = t11;
@@ -109,7 +109,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = arg3;
     *out_edx = arg1 + 0x14u;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t12 = SqBounds_ComputeBounds(arg1 + 0x14u, eax, arg3, 0u, edi, esi, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u);
+    t12 = SqBounds_ComputeBounds(arg1 + 0x14u, eax, arg3, 0u, edi, esi, 0u, (pnx_sp0_src - 0x1cu), pnx_callee_st, &pnx_callee_top, 0u);
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if (arg6 == 0u)
@@ -118,7 +118,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         ecx = t13;
         edx = t14;
         pnx_esp = pnx_sp0_src - 0xcu;
-        (sqshQuadMeshCalcVertexIndices(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, 0u, in_ebx, edi, edx, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0xcu), arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        (sqshQuadMeshCalcVertexIndices(0u, XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, in_ebx, edi, edx, esi, in_ebp, in_ebx, edi, esi, (pnx_sp0_src - 0x14u), arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     }
     return;
 }

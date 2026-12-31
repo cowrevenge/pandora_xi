@@ -43,7 +43,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = (XiZone_SetPlaceCode(XI_CAST(uint32_t *, ecx), 0xffffffffu), 0u);
         t2 = (*out_edx);
         t3 = (XI_GLOBAL(uint32_t, 0x1065cb04u));
-        (XiZone_SetTreeState1BC(XI_CAST(unsigned char *, t3), 1u, 0u, t2, (pnx_esp - 0x8u), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (XiZone_SetTreeState1BC(XI_CAST(unsigned char *, t3), 1u, 0u, t2, (pnx_sp0_src - 0xcu), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t4 = (*out_ecx);
         t5 = (*out_edx);
         ecx = t4;

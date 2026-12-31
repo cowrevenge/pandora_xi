@@ -6,7 +6,7 @@
 #include "CBaseList_RemoveAll_10269b20.h"
 #include "CGenericList_dtor_10269ac0.h"
 
-void CCmdQueue_dtor(uint32_t pnx_entry, struct o_10269150_1 *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, struct o_10269150_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CCmdQueue_dtor(uint32_t pnx_entry, struct o_10269150_1 *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, struct o_10269150_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -19,7 +19,7 @@ void CCmdQueue_dtor(uint32_t pnx_entry, struct o_10269150_1 *self, uint32_t in_e
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_101a1790_v4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_1008a350_v69 *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_28;
     uintptr_t l_24;
@@ -30,7 +30,7 @@ void CCmdQueue_dtor(uint32_t pnx_entry, struct o_10269150_1 *self, uint32_t in_e
     uintptr_t l_10;
     uintptr_t l_c;
     uintptr_t l_8;
-    struct o_101a1790_v4 l_4;
+    struct o_1008a350_v69 l_4;
 #endif
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t eax;
@@ -279,7 +279,7 @@ E_10269204:;
     *out_edi = t29;
     *out_ebp = t27;
     *out_edx = t25;
-    return;
+    return t24;
 }
 
 #undef l_10
@@ -294,4 +294,4 @@ E_10269204:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CCmdQueue_dtor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a8) CCmdQueue_dtor(((a0) == 0x10269187u ? 1u : (a0) == 0x102691a5u ? 2u : (a0) == 0x102691bau ? 3u : (a0) == 0x102691d8u ? 4u : (a0) == 0x102691e6u ? 5u : (a0) == 0x102691edu ? 6u : (a0) == 0x102691fbu ? 7u : (a0) == 0x10269204u ? 8u : 0u), (struct o_10269150_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (struct o_10269150_1 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define CCmdQueue_dtor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a8) CCmdQueue_dtor(((a0) == 0x10269187u ? 1u : (a0) == 0x102691a5u ? 2u : (a0) == 0x102691bau ? 3u : (a0) == 0x102691d8u ? 4u : (a0) == 0x102691e6u ? 5u : (a0) == 0x102691edu ? 6u : (a0) == 0x102691fbu ? 7u : (a0) == 0x10269204u ? 8u : 0u), (struct o_10269150_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (struct o_10269150_1 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

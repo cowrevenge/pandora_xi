@@ -21,9 +21,9 @@ void YmTask_DisableEffect(uintptr_t in_ebp, uintptr_t in_edi, uintptr_t in_esi, 
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    *out_eax = (CXiActorDraw_UpdateDrawList(-4, 0x0u, 0u, in_ebp, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    *out_eax = (CXiActorDraw_UpdateDrawList(-4, 0x0u, 0u, in_ebp, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_edi, in_esi, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
     return;
 }

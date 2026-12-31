@@ -13,6 +13,9 @@
 
 uint32_t CD3DXImage_LoadJPG(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -126,7 +129,7 @@ E_102dbba0:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x284u);
 
-    t1 = (D3DX_jpeg_std_error(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-632)))), 0u);
+    t1 = (D3DX_jpeg_std_error((uint32_t)(pnx_sp0_src + (uint32_t)(-632)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -360,7 +363,7 @@ E_102dbd50:
             xi_st32(pnx_sp0 + (-656), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-436))));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x284u);
 
-            *out_eax = D3DX_jpeg_read_scanlines((uint32_t)(pnx_sp0_src + (uint32_t)(-436)), loc_8, 1u, edx, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-436)), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            *out_eax = D3DX_jpeg_read_scanlines(loc_8, 1u, 1u, edx, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-436)), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t37 = (*out_edx);
             edx = t37;
 E_102dbd60:
@@ -404,7 +407,7 @@ E_102dbd9e:
     xi_st32(pnx_sp0 + (-656), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-436))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x284u);
 
-    *out_eax = D3DX_jpeg_read_scanlines((uint32_t)(pnx_sp0_src + (uint32_t)(-436)), loc_8, 1u, edx, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-436)), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    *out_eax = D3DX_jpeg_read_scanlines(loc_8, 1u, 1u, edx, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-436)), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t40 = (*out_edx);
     edx = t40;
 E_102dbdae:

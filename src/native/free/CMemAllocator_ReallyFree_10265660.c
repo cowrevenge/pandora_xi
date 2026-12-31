@@ -15,7 +15,7 @@ uintptr_t CMemAllocator_ReallyFree(uint32_t pnx_entry, struct o_10265660_1 *self
     uintptr_t edx;
     struct o_10265660_7 *t1;
     uint32_t t2;
-    struct o_101db9e0_v12 *t3;
+    struct o_1012e1a0_v135 *t3;
     uintptr_t t4;
     uint32_t t5;
     switch (pnx_entry)

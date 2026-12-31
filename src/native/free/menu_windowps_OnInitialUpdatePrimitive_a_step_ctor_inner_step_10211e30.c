@@ -12,7 +12,7 @@ uintptr_t menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_inner_step(struct o
     uint32_t t1;
     self->f_0 = (uintptr_t)c_1033bcb8;
     self->f_8 = arg1;
-    t1 = (uint32_t)(XI_AT(-8) Allocator_Generic(XI_ROOM(arg1), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
+    t1 = (uint32_t)(XI_AT(-12) Allocator_Generic(XI_ROOM(arg1), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     self->f_4 = t1;
     return (uintptr_t)self;
     return 0u;

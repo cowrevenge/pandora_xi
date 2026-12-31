@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_process_restart_10303f07.h"
 
-uintptr_t D3DX_process_restart(uint32_t pnx_entry, struct o_10303f07_1 *arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, struct o_102997c0_v49 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t D3DX_process_restart(uint32_t pnx_entry, struct o_10303f07_1 *arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, struct o_1001ab60_v14 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -32,7 +32,7 @@ uintptr_t D3DX_process_restart(uint32_t pnx_entry, struct o_10303f07_1 *arg1, ui
     {
         case 1:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001e70_v183 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_edi = l_10;
@@ -46,7 +46,7 @@ uintptr_t D3DX_process_restart(uint32_t pnx_entry, struct o_10303f07_1 *arg1, ui
             goto E_10303f34;
         case 2:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001e70_v183 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_edi = l_10;
@@ -59,7 +59,7 @@ uintptr_t D3DX_process_restart(uint32_t pnx_entry, struct o_10303f07_1 *arg1, ui
             *out_esi = l_c;
             goto E_10303f39;
         case 3:
-            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001e70_v183 *)(*out_ecx));
             esi = (uintptr_t)machine_esi;
             in_edi = l_10;
             in_esi = l_c;
@@ -71,7 +71,7 @@ uintptr_t D3DX_process_restart(uint32_t pnx_entry, struct o_10303f07_1 *arg1, ui
             *out_esi = l_c;
             goto E_10303f45;
         case 4:
-            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001e70_v183 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_edi = l_10;
@@ -85,7 +85,7 @@ uintptr_t D3DX_process_restart(uint32_t pnx_entry, struct o_10303f07_1 *arg1, ui
             goto E_10303f48;
         case 5:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001e70_v183 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_edi = l_10;
@@ -99,7 +99,7 @@ uintptr_t D3DX_process_restart(uint32_t pnx_entry, struct o_10303f07_1 *arg1, ui
             goto E_10303f52;
         case 6:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10003710_v53 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001e70_v183 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_edi = l_10;
@@ -167,4 +167,4 @@ E_10303f60:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_process_restart(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a7) D3DX_process_restart(((a0) == 0x10303f34u ? 1u : (a0) == 0x10303f39u ? 2u : (a0) == 0x10303f45u ? 3u : (a0) == 0x10303f48u ? 4u : (a0) == 0x10303f52u ? 5u : (a0) == 0x10303f60u ? 6u : 0u), (struct o_10303f07_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (struct o_102997c0_v49 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))
+#define D3DX_process_restart(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a7) D3DX_process_restart(((a0) == 0x10303f34u ? 1u : (a0) == 0x10303f39u ? 2u : (a0) == 0x10303f45u ? 3u : (a0) == 0x10303f48u ? 4u : (a0) == 0x10303f52u ? 5u : (a0) == 0x10303f60u ? 6u : 0u), (struct o_10303f07_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (struct o_1001ab60_v14 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

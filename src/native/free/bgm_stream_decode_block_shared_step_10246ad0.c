@@ -10,7 +10,7 @@ void bgm_stream_decode_block_shared_step(struct o_10003710_t3 *arg4, struct x_me
     uint32_t ecx;
     uintptr_t edi;
     uint32_t edx;
-    struct o_10246ad0_5 *esi;
+    struct o_1000bb90_1 *esi;
     uint32_t loc_4;
     uint32_t loc_8;
     uint32_t t1;
@@ -79,10 +79,10 @@ void bgm_stream_decode_block_shared_step(struct o_10003710_t3 *arg4, struct x_me
     if (((int32_t)arg_0x4) >= 2)
     {
         ecx = arg_0x4;
-        esi = ((struct o_10246ad0_5 *)arg_0x14);
+        esi = ((struct o_1000bb90_1 *)arg_0x14);
         goto L_10246bb8;
     }
-    esi = ((struct o_10246ad0_5 *)arg_0x14);
+    esi = ((struct o_1000bb90_1 *)arg_0x14);
     t1 = arg_0x8;
     t2 = (uint32_t)(((int32_t)(t1 - ((uint32_t)(((int32_t)t1) >> 0x1fu)))) >> 1u);
     arg_0x4 = t2;
@@ -107,7 +107,7 @@ L_10246b27:;
     esi->f_4 = t6;
     t11 = ((uint32_t)(((int32_t)((t5 * t6) + (t7 * t8))) >> 6u)) + ((uint32_t)(((int32_t)((uint32_t)((int16_t)(t9 << 0xcu)))) >> (((t10 & 0x1fu) < 0x20u) ? (t10 & 0x1fu) : 0x1fu)));
     esi->f_0 = t11;
-    ((struct o_100fd9d0_v23 *)ebp)->f_0 = (uint16_t)((uint16_t)t11);
+    ((struct o_1003e6b0_v53 *)ebp)->f_0 = (uint16_t)((uint16_t)t11);
     t12 = ((struct o_10246ad0_v17 *)edi)->f_0;
     t13 = esi->f_0;
     t14 = ((struct o_10246ad0_v17 *)edi)->f_4;
@@ -118,16 +118,16 @@ L_10246b27:;
     t18 = ((uint32_t)(((int32_t)((t12 * t13) + (t14 * t15))) >> 6u)) + ((uint32_t)(((int32_t)((uint32_t)((int16_t)((t16 & 0xf0u) << 8u)))) >> (((t17 & 0x1fu) < 0x20u) ? (t17 & 0x1fu) : 0x1fu)));
     t19 = arg_0x8;
     esi->f_0 = t18;
-    ((struct o_100fd9d0_v23 *)ebp)->f_2 = (uint16_t)((uint16_t)t18);
+    ((struct o_1003e6b0_v53 *)ebp)->f_2 = (uint16_t)((uint16_t)t18);
     arg_0x8 = (uint32_t)(t19 - 1u);
     if (t19 != 1u)
     {
         ebx = (uintptr_t)(((uint8_t *)ebx) + (1));
-        ebp = (uintptr_t)((((struct o_100fd9d0_v23 *)ebp) + (1)));
+        ebp = (uintptr_t)((((struct o_1003e6b0_v53 *)ebp) + (1)));
         goto L_10246b27;
     }
     ebx = (uintptr_t)(((uint8_t *)ebx) + (1));
-    ebp = (uintptr_t)((((struct o_100fd9d0_v23 *)ebp) + (1)));
+    ebp = (uintptr_t)((((struct o_1003e6b0_v53 *)ebp) + (1)));
     t20 = arg_0x18 - loc_8;
     t21 = arg_0x18;
     arg_0x18 = t20;

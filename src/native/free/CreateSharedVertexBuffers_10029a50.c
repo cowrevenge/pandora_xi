@@ -44,7 +44,7 @@ void CreateSharedVertexBuffers(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *
     *out_eax = (matrix44_set_identity((struct o_100279b0_0 *)(&g_104574b8)), 0u);
     t1 = ((void *)(*out_ecx));
     t2 = (*out_edx);
-    g_10457148[0] = 0;
+    g_10457148[0] = 0u;
     g_1045714c = 0u;
     g_10457150 = 0u;
     g_10457154 = 0;
@@ -57,7 +57,7 @@ void CreateSharedVertexBuffers(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *
     }
     t3 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
     *out_eax = t3;
-    t4 = XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)g_10457540, (uintptr_t)t3, (uintptr_t)0x7000u, (uintptr_t)0x208u, (uintptr_t)0x52u, (uintptr_t)g_10457540, (uintptr_t)(g_10457148));
+    t4 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)g_10457540, (uintptr_t)t3, (uintptr_t)0x7000u, (uintptr_t)0x208u, (uintptr_t)0x52u, (uintptr_t)g_10457540, (uintptr_t)(g_10457148));
     if (((int32_t)t4) < 0)
     {
         eax = t4;
@@ -65,7 +65,7 @@ void CreateSharedVertexBuffers(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *
     }
     t5 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
     *out_eax = t5;
-    t6 = XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)), (uintptr_t)t5, (uintptr_t)0x9000u, (uintptr_t)0x208u, (uintptr_t)0x152u, (uintptr_t)g_10457540, (uintptr_t)(&g_1045714c));
+    t6 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)), (uintptr_t)t5, (uintptr_t)0x9000u, (uintptr_t)0x208u, (uintptr_t)0x152u, (uintptr_t)g_10457540, (uintptr_t)(&g_1045714c));
     if (((int32_t)t6) < 0)
     {
         eax = t6;
@@ -73,7 +73,7 @@ void CreateSharedVertexBuffers(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *
     }
     t7 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
     *out_eax = t7;
-    t8 = XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)), (uintptr_t)t7, (uintptr_t)0x8000u, (uintptr_t)0x208u, (uintptr_t)0x112u, (uintptr_t)g_10457540, (uintptr_t)(&g_10457150));
+    t8 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)), (uintptr_t)t7, (uintptr_t)0x8000u, (uintptr_t)0x208u, (uintptr_t)0x112u, (uintptr_t)g_10457540, (uintptr_t)(&g_10457150));
     if (((int32_t)t8) < 0)
     {
         eax = t8;
@@ -84,7 +84,7 @@ void CreateSharedVertexBuffers(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *
     *out_edx = (uintptr_t)g_10457540;
     t10 = *((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c);
     t11 = (uintptr_t)g_10457540;
-    t12 = XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)t10)->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)t10, (uintptr_t)t9, (uintptr_t)0x4000u, (uintptr_t)0x208u, (uintptr_t)0x112u, (uintptr_t)t11, (uintptr_t)(&g_10457154));
+    t12 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)t10)->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)t10, (uintptr_t)t9, (uintptr_t)0x4000u, (uintptr_t)0x208u, (uintptr_t)0x112u, (uintptr_t)t11, (uintptr_t)(&g_10457154));
     t13 = ((void *)(*out_ecx));
     t14 = (*out_edx);
     if (((int32_t)t12) < 0)
@@ -100,16 +100,16 @@ L_10029b3e:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-    t15 = (uintptr_t)((XI_AT(-4) Model_CreateTranslucentTargets(((void *)(*out_ecx)), edx, out_eax, out_ecx, out_edx)), ((struct o_10025260_v32 **)(*out_eax)));
+    t15 = (XI_AT(-4) Model_CreateTranslucentTargets(((void *)(*out_ecx)), edx, out_eax, out_ecx, out_edx));
     t16 = (*out_ecx);
     t17 = (uint32_t)(*out_edx);
     *out_ecx = t16;
-    t18 = (BoneShadow_InitTargets((uintptr_t)((struct o_10025260_v32 **)(*out_eax)), out_ecx, out_edx), 0u);
+    t18 = (BoneShadow_InitTargets((uintptr_t)((struct o_1000c0b0_3 **)(*out_eax)), out_ecx, out_edx), 0u);
     t19 = (*out_ecx);
     t20 = (uint32_t)(*out_edx);
     *out_ecx = t19;
     *out_edx = t20;
-    t21 = ((XI_AT(-4) Post_CreateScreenEffectTargets(0u, edx, out_eax, out_edx)), (*out_eax));
+    t21 = (XI_AT(-4) Post_CreateScreenEffectTargets(0u, edx, out_eax, out_edx));
     t22 = (*out_ecx);
     t23 = (uint32_t)(*out_edx);
     *out_ecx = t22;

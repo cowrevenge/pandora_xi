@@ -36,7 +36,7 @@ uint32_t TextCommand_PacketForIdPairKind1A(void *self, uint32_t arg3, uintptr_t 
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t10;
-    uintptr_t t11;
+    uint32_t t11;
     uint32_t t12;
     uintptr_t t2;
     uintptr_t t3;
@@ -75,7 +75,7 @@ uint32_t TextCommand_PacketForIdPairKind1A(void *self, uint32_t arg3, uintptr_t 
     *out_edx = edx;
     return arg3;
 L_1007bbbb:;
-    t6 = ((struct o_100799d0_v0 *)g_103551e0)->f_4;
+    t6 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
     t7 = g_103551e0;
     t8 = MenuPanels_FindEntryByCallback64(-12, 0x0u, t6, t6, t7, in_ebx, in_edi, edx, esi, esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t9 = (*out_ecx);
@@ -95,9 +95,9 @@ L_1007bbbb:;
     if (g_1047d498 == 0u)
     {
         ecx = ((uint32_t)ecx & 0xffffff00u) | g_1047d498;
-        t11 = ((struct o_10010130_0 *)esi)->f_4;
+        t11 = ((struct o_1007b710_v197 *)esi)->f_4;
         *out_edx = t11;
-        ((XI_AT(-28) send_0x01A_action_wrapper(((struct o_10010130_0 *)esi)->f_0, t11, 0x1au, eax, 0u, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        ((XI_AT(-28) send_0x01A_action_wrapper(((struct o_1007b710_v197 *)esi)->f_0, t11, 0x1au, eax, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         t12 = (uint32_t)(*out_edx);
         edx = t12;
     }

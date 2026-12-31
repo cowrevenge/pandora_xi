@@ -6,7 +6,7 @@
 void KaMenuBuff_fn_10193890(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_eax = param_1;
-    TextInputFiles_GetSettingMapped((*out_ecx), 153u, (uint32_t)(*out_eax), 153u, (uint32_t)(*out_eax), out_edx);
+    TextInputFiles_GetSettingMapped(153u, param_1, (*out_edx), 153u, (uint32_t)(*out_eax), out_edx);
     return;
 }
 

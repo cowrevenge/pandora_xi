@@ -23,7 +23,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
     *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t1 = Gfx_InitCubeMapTextures_shared_step_inner_step_inner_step(XI_PTRP(unsigned char *, self), arg1, arg2, arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0u, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
+    t1 = Gfx_InitCubeMapTextures_shared_step_inner_step_inner_step(XI_CAST(unsigned char *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), arg1, arg2, arg3, 0u, 0u, 0u, (pnx_sp0_src - 0x1cu), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
     return t1;
     return 0u;
 }

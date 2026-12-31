@@ -52,7 +52,7 @@ uintptr_t Mem_AllocObject(uintptr_t self, uintptr_t arg1, uintptr_t arg2, uintpt
         edx = t1;
     }
     *out_edx = edx;
-    t2 = ((struct o_10028640_v19 *)Mem_AllocFromArea(-12, (*out_ecx), (uint32_t)arg1 + 4u, arg2, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+    t2 = ((struct o_10028640_v19 *)Mem_AllocFromArea(-16, (*out_ecx), (uint32_t)arg1 + 4u, arg2, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx));
     t3 = (uint32_t)(*out_edx);
     if (t2 != 0)
     {

@@ -6,7 +6,7 @@
 #include "CTkMenuMng_fn_10126550_10126550.h"
 #include "CTkMenuMng_fn_10126700_10126700.h"
 
-void CTkMenuMng_CTkMenuMng_AddDrawMenu(struct CTkMenuMng *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkMenuMng_CTkMenuMng_AddDrawMenu(struct CTkMenuMng *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -77,13 +77,13 @@ L_1015db4e: ;
     *out_esi = xi_ld32(pnx_sp0 + (-8));
     *out_edi = xi_ld32(pnx_sp0 + (-12));
     *out_ebp = xi_ld32(pnx_sp0 + (-4));
-    return;
+    return t5;
 L_1015db5d: ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(ebp));
     *out_eax = in_eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t6 = CTkMenuMng_fn_10126480(XI_PTRP(struct CTkMenuMng *, self), ebp, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = CTkMenuMng_fn_10126480(XI_PTRP(struct CTkMenuMng *, self), ebp, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     eax = t6;
 L_1015db63: ;
-    return;
+    return eax;
 }

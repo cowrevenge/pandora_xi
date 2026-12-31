@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "matrix44_set_identity_b_10175740.h"
 
-void matrix44_set_identity_b(struct o_100279b0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void matrix44_set_identity_b(struct o_10175740_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_eax = (uintptr_t)param_1;
     *out_edx = 1065353216u;
@@ -27,4 +27,4 @@ void matrix44_set_identity_b(struct o_100279b0_0 *param_1, uintptr_t *out_eax, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define matrix44_set_identity_b(a0, a1, a2, a3) matrix44_set_identity_b((struct o_100279b0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define matrix44_set_identity_b(a0, a1, a2, a3) matrix44_set_identity_b((struct o_10175740_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

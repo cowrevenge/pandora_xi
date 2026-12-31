@@ -23,8 +23,8 @@ void SqChannelDefaults_in_file_chn(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_1027db70_v13 *uVar1;
-    uVar1 = ((struct o_1027db70_v13 *)sqMemPoolAlloc(-20, 0x0u, 0u, 1u, 192u, (uintptr_t)(&g_103b46c0), 241u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    struct o_1026ef20_v3 *uVar1;
+    uVar1 = ((struct o_1026ef20_v3 *)sqMemPoolAlloc(-24, 0x0u, 241u, 1u, 192u, (uintptr_t)(&g_103b46c0), 241u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     (SqChannelDefaults_InitDefaults((struct o_1027db00_0 *)uVar1, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     *out_eax = (uintptr_t)uVar1;
     return;

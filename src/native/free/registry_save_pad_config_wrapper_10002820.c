@@ -24,7 +24,7 @@ void registry_save_pad_config_wrapper(struct o_10002820_0 *param_1, uintptr_t in
     uintptr_t pnx_callee_esi = 0u;
     if (param_1->f_94 != 0)
     {
-        (registry_save_pad_config(-8, (uintptr_t)param_1, 1u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+        (registry_save_pad_config(-8, (uintptr_t)param_1, 1u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
     }
     return;
 }

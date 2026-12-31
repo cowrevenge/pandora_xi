@@ -27,7 +27,7 @@ extern uintptr_t CTkEquip_do_ResetState(uintptr_t, uintptr_t, uintptr_t, uintptr
 extern uintptr_t CTkItemData_GetItemDataMenber(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkItemData_GetItemDataMenber(sp, ...) (CTkItemData_GetItemDataMenber)(__VA_ARGS__)
 #endif
-struct o_1015bbd0_v34 *CTkItemData_CTkItemData_do_BitFilterCalc(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, void *machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+struct o_1013d760_5 *CTkItemData_CTkItemData_do_BitFilterCalc(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, void *machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -44,15 +44,15 @@ struct o_1015bbd0_v34 *CTkItemData_CTkItemData_do_BitFilterCalc(uint32_t pnx_ent
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t t1;
+    struct o_10159fb0_v9 *t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_1015bbd0_v34 *t4;
-    struct o_1015bbd0_v34 *t5;
+    struct o_1013d760_5 *t4;
+    struct o_1013d760_5 *t5;
     switch (pnx_entry)
     {
         case 1:
-            eax = (*out_eax);
+            eax = (uintptr_t)((struct o_10159fb0_v9 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_edi = l_8;
@@ -61,7 +61,7 @@ struct o_1015bbd0_v34 *CTkItemData_CTkItemData_do_BitFilterCalc(uint32_t pnx_ent
             *out_esi = l_4;
             goto E_1015bbdc;
         case 2:
-            in_eax = (*out_eax);
+            in_eax = (uintptr_t)((struct o_10159fb0_v9 *)(*out_eax));
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
             in_edi = l_8;
@@ -70,7 +70,7 @@ struct o_1015bbd0_v34 *CTkItemData_CTkItemData_do_BitFilterCalc(uint32_t pnx_ent
             *out_esi = l_4;
             goto E_1015bbe3;
         case 3:
-            eax = (*out_eax);
+            eax = (uintptr_t)((struct o_10159fb0_v9 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_edi = l_8;
@@ -79,7 +79,7 @@ struct o_1015bbd0_v34 *CTkItemData_CTkItemData_do_BitFilterCalc(uint32_t pnx_ent
             *out_esi = l_4;
             goto E_1015bbf0;
         case 4:
-            eax = (*out_eax);
+            eax = (uintptr_t)((struct o_10159fb0_v9 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             self = machine_edi;
@@ -105,32 +105,32 @@ E_1015bbe3:;
     *out_eax = in_eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (uintptr_t)CTkItemDataMenber_BitFilterCalc(arg1, out_edx);
+    t1 = CTkItemDataMenber_BitFilterCalc(arg1, out_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         edx = t3;
         goto L_1015bbfe;
     }
-    eax = t1;
+    eax = (uintptr_t)t1;
     ecx = t2;
     edx = t3;
 E_1015bbf0:;
     *out_eax = (uintptr_t)((struct o_10159fb0_v9 *)eax);
-    t4 = ((struct o_1015bbd0_v34 *)CTkEquip_do_ResetState(-16, (uintptr_t)((struct o_10159fb0_v9 *)eax), 0u, edx, 0u, out_eax, out_ecx, out_edx));
+    t4 = ((struct o_1013d760_5 *)CTkEquip_do_ResetState(-16, (uintptr_t)((struct o_10159fb0_v9 *)eax), 0u, edx, 0u, out_eax, out_ecx, out_edx));
     *out_esi = in_esi;
     *out_edi = in_edi;
     return t4;
 L_1015bbfe:;
 E_1015bbfe:;
     *out_eax = eax;
-    t5 = ((struct o_1015bbd0_v34 *)CTkItemData_GetItemDataMenber(-16, 0x0u, (uintptr_t)self, arg1, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t5 = ((struct o_1013d760_5 *)CTkItemData_GetItemDataMenber(-16, 0x0u, (uintptr_t)self, arg1, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     *out_esi = in_esi;
     *out_edi = in_edi;
     return t5;
-    return ((struct o_1015bbd0_v34 *)eax);
+    return ((struct o_1013d760_5 *)eax);
 }
 
 #undef CTkEquip_do_ResetState

@@ -4,7 +4,7 @@
 #include "XiAtelMess_fn_10087cb0_10087cb0.h"
 #include "XiEvent_read_password_digits_shared_step_10087d10.h"
 
-uint32_t YkWndClinkItem_do_free_lists_shared_step_a_wrapper(struct o_10003710_v53 *param1, uintptr_t param2, uint32_t edx, uintptr_t arg_0x8)
+uint32_t YkWndClinkItem_do_free_lists_shared_step_a_wrapper(struct o_10001e70_v183 *param1, uintptr_t param2, uint32_t edx, uintptr_t arg_0x8)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -28,4 +28,4 @@ uint32_t YkWndClinkItem_do_free_lists_shared_step_a_wrapper(struct o_10003710_v5
 #undef a_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndClinkItem_do_free_lists_shared_step_a_wrapper(a0, a1, a2, a3, a4) (XI_SP(a3) YkWndClinkItem_do_free_lists_shared_step_a_wrapper((struct o_10003710_v53 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a4)))
+#define YkWndClinkItem_do_free_lists_shared_step_a_wrapper(a0, a1, a2, a3, a4) (XI_SP(a3) YkWndClinkItem_do_free_lists_shared_step_a_wrapper((struct o_10001e70_v183 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a4)))

@@ -24,7 +24,7 @@ uint32_t gcGroupGetComlinkMessage(void *self, uint32_t arg1, uint32_t arg2, uint
     *out_eax = (uint8_t)arg1;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0xe1u, (uint8_t)arg1, (uint8_t)arg1, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xe1u, out_eax, out_ecx, out_edx, 0xe1u, 0xe1u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), (uint8_t)arg1, (uint8_t)arg1, (uint8_t)arg1, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xe1u, out_eax, out_ecx, out_edx, 0xe1u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0)
@@ -37,14 +37,14 @@ uint32_t gcGroupGetComlinkMessage(void *self, uint32_t arg1, uint32_t arg2, uint
     eax = t1;
     return (uint32_t)eax & 0xffffff00u;
 L_100eac93:;
-    t4 = ((struct o_100eac70_v14 *)eax)->f_4;
-    ((struct o_100eac70_v14 *)eax)->f_4 = (uint8_t)(t4 & 0xfu);
-    t5 = ((struct o_100eac70_v14 *)eax)->f_5;
-    ((struct o_100eac70_v14 *)eax)->f_5 = (uint8_t)((uint8_t)(((~t5) & 0x3fu) ^ (((uint8_t)(arg1 << 6u)) - 1u)));
-    ((struct o_100eac70_v14 *)eax)->f_a = (uint16_t)0u;
-    ((struct o_100eac70_v14 *)eax)->f_c = 0u;
-    ((struct o_100eac70_v14 *)eax)->f_6 = (uint8_t)((uint8_t)arg2);
-    ((struct o_100eac70_v14 *)eax)->f_7 = (uint8_t)((uint8_t)arg3);
+    t4 = ((struct o_100eac70_v15 *)eax)->f_4;
+    ((struct o_100eac70_v15 *)eax)->f_4 = (uint8_t)(t4 & 0xfu);
+    t5 = ((struct o_100eac70_v15 *)eax)->f_5;
+    ((struct o_100eac70_v15 *)eax)->f_5 = (uint8_t)((uint8_t)(((~t5) & 0x3fu) ^ (((uint8_t)(arg1 << 6u)) - 1u)));
+    ((struct o_100eac70_v15 *)eax)->f_a = (uint16_t)0u;
+    ((struct o_100eac70_v15 *)eax)->f_c = 0u;
+    ((struct o_100eac70_v15 *)eax)->f_6 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100eac70_v15 *)eax)->f_7 = (uint8_t)((uint8_t)arg3);
     *out_eax = eax;
     t6 = XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0x90u, (uintptr_t)0u);
     return ((uint32_t)t6 & 0xffffff00u) | 1u;

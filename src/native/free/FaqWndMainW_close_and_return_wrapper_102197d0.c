@@ -15,7 +15,7 @@
 extern uintptr_t FaqWndMainW_wraps_FDtSendReportX(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define FaqWndMainW_wraps_FDtSendReportX(sp, ...) (FaqWndMainW_wraps_FDtSendReportX)(__VA_ARGS__)
 #endif
-void FaqWndMainW_close_and_return_wrapper(struct o_10118f10_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void FaqWndMainW_close_and_return_wrapper(struct o_102197d0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -28,4 +28,4 @@ void FaqWndMainW_close_and_return_wrapper(struct o_10118f10_0 *param_1, uintptr_
 #undef FaqWndMainW_wraps_FDtSendReportX
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FaqWndMainW_close_and_return_wrapper(a0, a1, a2, a3, a4) (XI_SP(a1) FaqWndMainW_close_and_return_wrapper((struct o_10118f10_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define FaqWndMainW_close_and_return_wrapper(a0, a1, a2, a3, a4) (XI_SP(a1) FaqWndMainW_close_and_return_wrapper((struct o_102197d0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

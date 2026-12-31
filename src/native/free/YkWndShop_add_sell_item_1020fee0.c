@@ -66,7 +66,7 @@ void YkWndShop_add_sell_item(struct o_1020fee0_0 *self, uintptr_t arg1, uintptr_
                 ecx = t7;
                 edx = t8;
             }
-            self->f_14 = (struct o_10065250_v113 *)ecx;
+            self->f_14 = (struct o_10004f10_18 *)ecx;
         }
         t9 = ((uint32_t)edx & 0xffff0000u) | (*edi);
         (YkWndShop_set_sell_item(self->f_14, t9, arg2, out_ecx), 0u);

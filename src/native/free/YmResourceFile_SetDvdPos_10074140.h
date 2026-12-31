@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YmResourceFile_SetDvdPos(struct o_10074140_0 *self, uintptr_t *arg1, struct o_10053860_0 *arg2, uintptr_t *out_edx);
+uintptr_t YmResourceFile_SetDvdPos(struct o_10074140_0 *self, uintptr_t *arg1, struct o_10037ac0_1 *arg2, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YmResourceFile_SetDvdPos(a0, a1, a2, a3) YmResourceFile_SetDvdPos((struct o_10074140_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (struct o_10053860_0 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define YmResourceFile_SetDvdPos(a0, a1, a2, a3) ((uint32_t)(uintptr_t)YmResourceFile_SetDvdPos((struct o_10074140_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (struct o_10037ac0_1 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
 #endif

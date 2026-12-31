@@ -63,7 +63,7 @@ L_101591ef: ;
     eax = xi_ld32(self + (96));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = YkCommon_ActorPairTest1FF(edi, eax, (pnx_esp - 0x10u));
+    t6 = YkCommon_ActorPairTest1FF(edi, eax, (pnx_sp0_src - 0x10u));
     t7 = (*out_edx);
     if ((uint8_t)t6 == 0u)
     {
@@ -73,7 +73,7 @@ L_101591ef: ;
     eax = t6;
     edx = t7;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t8 = (uint32_t)(uintptr_t)(CTkInputCtrl_LockTarget(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 5u, eax, in_ebp, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t8 = (uint32_t)(uintptr_t)(CTkInputCtrl_LockTarget(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 5u, eax, in_ebp, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     return t8;
 L_10159210: ;
     if ((xi_ld32(self + (96)) & xi_ld32(XI_PTR(unsigned char *, edi) + (464))) != 0u)
@@ -87,7 +87,7 @@ L_10159210: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t9 = YkCommon_ActorPairTest1FF(edi, eax, (pnx_esp - 0x10u));
+    t9 = YkCommon_ActorPairTest1FF(edi, eax, (pnx_sp0_src - 0x10u));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if ((uint8_t)t9 != 0u)
@@ -115,7 +115,7 @@ L_10159241: ;
 L_10159246: ;
     t14 = ((xi_ld32(self + (96)) & 0x200u) | 0x80u) >> 7u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t15 = (uint32_t)(uintptr_t)(CTkInputCtrl_LockTarget(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t14, t14, in_ebp, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t15 = (uint32_t)(uintptr_t)(CTkInputCtrl_LockTarget(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t14, t14, in_ebp, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     return t15;
     return eax;
 }

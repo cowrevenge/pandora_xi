@@ -12,7 +12,7 @@ void YkWndMessageList_ctor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    Yk_InitBase(XI_CAST(unsigned char *, param_1), 0, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
+    Yk_InitBase(XI_CAST(unsigned char *, param_1), 0, (*out_edx), (pnx_sp0_src - 0xcu), &pnx_callee_ecx, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033ac28u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (80), (uint32_t)(0xffffffff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (104), (uint32_t)(0));

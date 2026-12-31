@@ -3,7 +3,7 @@
 #include "YkWndConquestMain_YkWndConquestMain_DrawStr_101e7550.h"
 #include "mojishadow_10129f00.h"
 
-void YkWndConquestMain_YkWndConquestMain_DrawStr(uint32_t pnx_entry, uintptr_t arg4, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t YkWndConquestMain_YkWndConquestMain_DrawStr(uint32_t pnx_entry, uintptr_t arg4, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -29,7 +29,7 @@ E_101e7550:;
     edx = t2;
 E_101e756d:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

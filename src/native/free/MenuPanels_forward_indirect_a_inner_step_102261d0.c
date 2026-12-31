@@ -20,7 +20,7 @@ void MenuPanels_forward_indirect_a_inner_step(struct o_10223980_0 *self, uint32_
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    (MenuPanels_do_FreeBuffer(-4, (uintptr_t)(&self->p_10), (uintptr_t)(&self->p_10), 0u, 0u, &pnx_callee_esi), 0u);
+    (MenuPanels_do_FreeBuffer(-8, (uintptr_t)(&self->f_10), (uintptr_t)(&self->f_10), 0u, 0u, &pnx_callee_esi), 0u);
     *out_esi = saved_esi;
     ((XI_AT(-4) fs_free_owned_pointer((uintptr_t *)self, 0u, &pnx_callee_edx)), 0u);
 }

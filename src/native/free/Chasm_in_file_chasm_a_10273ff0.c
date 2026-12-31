@@ -24,7 +24,7 @@ void Chasm_in_file_chasm_a(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi,
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     struct o_10273c40_v115 *uVar1;
-    uVar1 = ((struct o_10273c40_v115 *)sqMemPoolAlloc(-20, 0x0u, 0u, 1u, 4u, (uintptr_t)(&g_103b24f4), 468u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    uVar1 = ((struct o_10273c40_v115 *)sqMemPoolAlloc(-24, 0x0u, 468u, 1u, 4u, (uintptr_t)(&g_103b24f4), 468u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     (Chn_InitDefaults_wrapper(((void *)(*out_ecx)), (struct o_10273fc0_1 *)uVar1, (*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     *out_eax = (uintptr_t)uVar1;
     return;

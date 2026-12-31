@@ -9,11 +9,11 @@
 #else
 extern uintptr_t FsTextInput_IsMarkerAt(uintptr_t, uintptr_t);
 #endif
-uint32_t FsPhraseConstructor_isIndexed(struct x_menu_conf1 *arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t FsPhraseConstructor_isIndexed(struct x_menu_conf1 *arg1, uint32_t in_df, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t af;
     uint32_t cf;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
     uint32_t edx;
@@ -22,7 +22,7 @@ uint32_t FsPhraseConstructor_isIndexed(struct x_menu_conf1 *arg1, uint32_t in_df
     uint32_t pf;
     uint32_t sf;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t zf;
     if (arg1 == 0)
@@ -69,7 +69,7 @@ uint32_t FsPhraseConstructor_isIndexed(struct x_menu_conf1 *arg1, uint32_t in_df
     edi = t1 - 1u;
 L_101acc05:;
     *out_edx = edx;
-    t2 = ((uint32_t)FsTextInput_IsMarkerAt((uintptr_t)arg1, esi));
+    t2 = FsTextInput_IsMarkerAt((uintptr_t)arg1, esi);
     t3 = (uint32_t)(*out_edx);
     if (((uint8_t)t2) != 0u)
     {
@@ -84,13 +84,13 @@ L_101acc05:;
         goto L_101acc05;
     }
 L_101acc19:;
-    return eax & 0xffffff00u;
+    return (uint32_t)eax & 0xffffff00u;
 L_101acc22:;
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
 
 #undef FsTextInput_IsMarkerAt
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsPhraseConstructor_isIndexed(a0, a1, a2, a3, a4, a5) FsPhraseConstructor_isIndexed((struct x_menu_conf1 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))
+#define FsPhraseConstructor_isIndexed(a0, a1, a2, a3, a4, a5) FsPhraseConstructor_isIndexed((struct x_menu_conf1 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5))

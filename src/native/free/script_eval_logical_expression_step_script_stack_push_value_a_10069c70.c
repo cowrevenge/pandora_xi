@@ -10,24 +10,24 @@ void script_eval_logical_expression_step_script_stack_push_value_a(struct o_1006
     XI_ENTER
 #ifdef XI_STACK
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10068380_v23 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_100556e0_1 *)(uintptr_t)(xi_my + (-8)))
 #else
     uintptr_t l_c;
-    struct o_10068380_v23 l_8;
+    struct o_100556e0_1 l_8;
 #endif
-    struct o_10068380_v23 *t1;
+    struct o_100556e0_1 *t1;
     struct o_10069bb0_0 *t2;
     uint32_t t3;
     uintptr_t t4;
     l_c = arg1;
     *out_eax = arg1;
     *out_edx = (uintptr_t)self;
-    t1 = (YmSchedulerTask_interpret_actor_opcode_shared_step((struct o_10068300_0 *)(&l_8), arg1), (struct o_10068380_v23 *)0);
+    t1 = (YmSchedulerTask_interpret_actor_opcode_shared_step((struct o_10062900_1 *)(&l_8), arg1), (struct o_100556e0_1 *)0);
     t2 = ((struct o_10069bb0_0 *)(*out_edx));
     l_c = (uintptr_t)t1;
-    t3 = ((XI_AT(8) script_stack_push_value((struct o_10069d00_0 *)t2, t1, (uintptr_t)t2)), 0u);
+    t3 = ((XI_AT(-16) script_stack_push_value((struct o_10069d00_0 *)t2, t1, (uintptr_t)t2)), 0u);
     t4 = (uintptr_t)((struct o_10069bb0_0 *)(*out_edx));
-    ((XI_AT(12) script_value_free_owned_string((uintptr_t)(&l_8), 0u, out_edx)), 0u);
+    ((XI_AT(-12) script_value_free_owned_string((uintptr_t)(&l_8), 0u, out_edx)), 0u);
     return;
 }
 

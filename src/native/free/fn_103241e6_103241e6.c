@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "fn_103241e6_103241e6.h"
 
-void fn_103241e6(struct o_10065250_v113 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void fn_103241e6(struct o_10004f10_18 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_ecx = param_2;
     *out_eax = (uintptr_t)param_1;
@@ -35,4 +35,4 @@ void fn_103241e6(struct o_10065250_v113 *param_1, uint32_t param_2, uintptr_t *o
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_103241e6(a0, a1, a2, a3, a4) fn_103241e6((struct o_10065250_v113 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define fn_103241e6(a0, a1, a2, a3, a4) fn_103241e6((struct o_10004f10_18 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

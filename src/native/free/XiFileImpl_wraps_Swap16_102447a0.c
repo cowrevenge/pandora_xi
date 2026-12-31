@@ -25,20 +25,20 @@ L_102447b0:;
     esi = (uintptr_t)((struct o_102447a0_v3 *)ebx);
     edi = 0x10u;
 L_102447b7:;
-    t1 = ((uint32_t)ecx & 0xffff0000u) | ((struct o_1015b300_v29 *)esi)->f_0;
+    t1 = ((uint32_t)ecx & 0xffff0000u) | ((struct o_1009afe0_v115 *)esi)->f_0;
     *out_eax = eax;
     *out_ecx = t1;
     *out_edx = edx;
     t2 = (ByteSwap_Swap16(t1, out_eax), (uint32_t)(*out_eax));
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
-    ((struct o_1015b300_v29 *)esi)->f_0 = (uint16_t)((uint16_t)t2);
+    ((struct o_1009afe0_v115 *)esi)->f_0 = (uint16_t)((uint16_t)t2);
     if (edi != 1u)
     {
         eax = t2;
         ecx = t3;
         edx = t4;
-        esi = (uintptr_t)((((struct o_1015b300_v29 *)esi) + (1)));
+        esi = (uintptr_t)((((struct o_1009afe0_v115 *)esi) + (1)));
         edi = edi - 1u;
         goto L_102447b7;
     }

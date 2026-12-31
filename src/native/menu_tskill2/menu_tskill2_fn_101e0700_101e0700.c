@@ -4,8 +4,8 @@
 
 void menu_tskill2_fn_101e0700(struct o_101e0700_0 *param_1)
 {
-    param_1->a_0[16].f_0 = 0;
-    param_1->a_0[17].f_0 = 0;
+    param_1->f_40 = 0;
+    param_1->f_44 = 0;
     param_1->f_48 = (uint16_t)0;
     return;
 }

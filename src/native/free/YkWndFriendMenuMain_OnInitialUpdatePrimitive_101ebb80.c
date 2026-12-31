@@ -13,7 +13,7 @@ uint32_t p = xi_ld32(self + (8));
     xi_st8(XI_PTR(unsigned char *, p) + (134), (uint8_t)(0u));
 
     *out_ecx = xi_ld32(self + (8));
-    *out_eax = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (*out_ecx)), 0x10u, 9u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), (*out_eax));
+    *out_eax = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (*out_ecx)), 0x10u, 9u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 
     return (*out_eax);
     return 0u;

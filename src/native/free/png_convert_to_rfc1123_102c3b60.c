@@ -19,7 +19,7 @@ uint32_t png_convert_to_rfc1123(unsigned char *self, uint32_t *data, uint32_t en
     uint32_t rem3 = 0u;
 if (xi_ld32(self + (528)) == 0u)
     {
-    v = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(png_malloc(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(self), 0x1du, in_ebx, in_edi, (*out_edx), in_esi, in_edi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi)));
+    v = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(png_malloc(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(self), 0x1du, in_ebx, in_edi, (*out_edx), in_esi, in_edi, (pnx_sp0_src - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi)));
         xi_st32(self + (528), (uint32_t)(v));
     }
 
@@ -32,7 +32,7 @@ if (xi_ld32(self + (528)) == 0u)
 
     const uint32_t table_addr = (uint32_t)(0x10342f54u + (rem2 * 4u));
     rem3 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(int32_t)((int32_t)(uint32_t)(*(uint8_t *)((char *)(data) + 3u)) % 32)));
-    fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(xi_ld32(self + (528))), 0x103c8458u, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x24u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(xi_ld32(self + (528))), 0x103c8458u, in_ebp, (*out_edx), in_esi, in_esi, (pnx_sp0_src - 0x2cu), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 
     const uint32_t result = xi_ld32(self + (528));
 

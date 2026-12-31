@@ -4,7 +4,7 @@
 
 uintptr_t FsShortcutConfigMenu_OnInitialUpdatePrimitive_shared_step(uintptr_t arg1)
 {
-    struct o_n9078 l_c;
+    struct o_n17169 l_c;
     uint8_t l_a;
     uint8_t l_9;
     uint8_t l_8;
@@ -20,18 +20,18 @@ uintptr_t FsShortcutConfigMenu_OnInitialUpdatePrimitive_shared_step(uintptr_t ar
     l_c.a_0[0].f_0 = (uint8_t)0u;
     l_8 = (uint8_t)3u;
     l_7 = (uint8_t)3u;
-    ((struct o_n9078 *)&l_c.a_0[0].p_1)->a_0[0].f_0 = (uint8_t)1u;
+    ((struct o_n17169 *)&l_c.a_0[0].p_1)->a_0[0].f_0 = (uint8_t)1u;
     l_6 = (uint8_t)4u;
     l_5 = (uint8_t)4u;
     l_4 = (uint8_t)0xbu;
     l_3 = (uint8_t)5u;
     l_2 = (uint8_t)0u;
     l_1 = (uint8_t)6u;
-    if (((uint32_t)((struct o_1022dad0_v1 *)g_10456a28)->f_10 & (1u << (l_c.a_0[(int32_t)((uint32_t)arg1)].f_0 & 0x1fu))) == 0u)
+    if (((uint32_t)((struct o_10001240_v326 *)g_10456a28)->f_10 & (1u << (l_c.a_0[(int32_t)((uint32_t)arg1)].f_0 & 0x1fu))) == 0u)
     {
         goto L_10245602;
     }
-    return (uint32_t)((uint32_t)((uint32_t)((int8_t)((struct o_n9078 *)&l_c.a_0[0].p_1)->a_0[(int32_t)((uint32_t)arg1)].f_0)));
+    return (uint32_t)((uint32_t)((uint32_t)((int8_t)((struct o_n17169 *)&l_c.a_0[0].p_1)->a_0[(int32_t)((uint32_t)arg1)].f_0)));
 L_10245602:;
     return 0xffffffffu;
     return 0u;

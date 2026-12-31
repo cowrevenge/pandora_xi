@@ -14,15 +14,12 @@
 extern uintptr_t XiFileImpl_writeSaveDataFileNow(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define XiFileImpl_writeSaveDataFileNow(sp, ...) (XiFileImpl_writeSaveDataFileNow)(__VA_ARGS__)
 #endif
-void XiFileManager_writeSaveDataFileNow(uint32_t pnx_entry, struct o_101c4960_1 *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_df, uintptr_t in_ebp, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t XiFileManager_writeSaveDataFileNow(uint32_t pnx_entry, struct o_101c4960_1 *self, uint32_t arg4, uintptr_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uintptr_t in_ebp, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    /* f_4 is a pointer slot of the object: keep it in a real pointer-sized slot,
-       never in a uint32_t word, and hand it on as a pointer */
-    void *f_4 = (void *)(uintptr_t)self->f_4;
     uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -39,16 +36,16 @@ void XiFileManager_writeSaveDataFileNow(uint32_t pnx_entry, struct o_101c4960_1 
 E_101c4960:;
     *out_eax = arg1;
     *out_edx = arg2;
-    t1 = ((uint32_t)XiFileImpl_writeSaveDataFileNow(-28, 0x0u, (uintptr_t)f_4, arg1, arg2, arg3, arg4, arg5, 0u, in_df, in_ebp, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = ((uint32_t)XiFileImpl_writeSaveDataFileNow(-28, 0x0u, (uintptr_t)self->f_4, arg4, arg5, 0u, arg1, arg2, arg3, in_df, in_ebp, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;
 E_101c4983:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef XiFileImpl_writeSaveDataFileNow
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager_writeSaveDataFileNow(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a11) XiFileManager_writeSaveDataFileNow(((a0) == 0x101c4983u ? 1u : 0u), (struct o_101c4960_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define XiFileManager_writeSaveDataFileNow(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a11) XiFileManager_writeSaveDataFileNow(((a0) == 0x101c4983u ? 1u : 0u), (struct o_101c4960_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

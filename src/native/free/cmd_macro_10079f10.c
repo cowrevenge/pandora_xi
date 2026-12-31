@@ -45,7 +45,7 @@ uint32_t eax;
     *out_edx = in_edx;
     t2 = (XI_GLOBAL(uint32_t, 0x103551e0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (fn_103128b2(t1, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t3 = (fn_103128b2(t1, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if ((int32_t)t3 <= 0)

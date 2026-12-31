@@ -295,7 +295,7 @@ E_1004e858:
             xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-            (Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, edi), 0u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, edi), 0u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
 E_1004e861:
             xi_st16(XI_PTR(unsigned char *, edi) + (214), (uint16_t)((uint16_t)ebp));
             loc_c = xi_ld32(pnx_sp0 + (-12));
@@ -340,7 +340,7 @@ E_1004e889:
         xi_st32(pnx_sp0 + (-40), (uint32_t)(eax));
         pnx_esp = pnx_sp0_src - 0x18u;
 
-        Scheduler_Execute(XI_CAST(unsigned char *, ebp), eax, xi_ld32(pnx_sp0 + (-36)), xi_ld32(pnx_sp0 + (-32)), xi_ld32(pnx_sp0 + (-28)), eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+        Scheduler_Execute(XI_CAST(unsigned char *, ebp), xi_ld32(pnx_sp0 + (-28)), eax, xi_ld32(pnx_sp0 + (-36)), xi_ld32(pnx_sp0 + (-32)), eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
         loc_c = xi_ld32(pnx_sp0 + (-12));
         loc_10 = xi_ld32(pnx_sp0 + (-16));
         loc_14 = xi_ld32(pnx_sp0 + (-20));

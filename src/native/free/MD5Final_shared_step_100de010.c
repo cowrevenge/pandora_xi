@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "MD5Final_shared_step_100de010.h"
 
-void MD5Final_shared_step(uintptr_t arg_0x4, uintptr_t arg_0x8)
+uint32_t MD5Final_shared_step(uintptr_t arg_0x4, uintptr_t arg_0x8)
 {
     uint32_t t1;
     uint32_t t10;
@@ -93,7 +93,7 @@ void MD5Final_shared_step(uintptr_t arg_0x4, uintptr_t arg_0x8)
     uint32_t t37;
     uint32_t t38;
     uint32_t t39;
-    struct o_100d75a0_0 *t4;
+    struct o_1001b990_1 *t4;
     uint32_t t40;
     uint32_t t41;
     uint32_t t42;
@@ -161,10 +161,10 @@ void MD5Final_shared_step(uintptr_t arg_0x4, uintptr_t arg_0x8)
     uint32_t t99;
     t1 = ((struct o_100279b0_0 *)arg_0x8)->f_0;
     t2 = ((struct o_100279b0_0 *)arg_0x8);
-    t3 = ((struct o_100d75a0_0 *)arg_0x4)->f_c;
-    t4 = ((struct o_100d75a0_0 *)arg_0x4);
-    t5 = ((struct o_100d75a0_0 *)arg_0x4)->f_8;
-    t6 = ((struct o_100d75a0_0 *)arg_0x4)->f_4;
+    t3 = ((struct o_1001b990_1 *)arg_0x4)->f_c;
+    t4 = ((struct o_1001b990_1 *)arg_0x4);
+    t5 = ((struct o_1001b990_1 *)arg_0x4)->f_8;
+    t6 = ((struct o_1001b990_1 *)arg_0x4)->f_4;
     arg_0x8 = t1;
     t7 = ((t4->f_0 + ((uint32_t)arg_0x8)) + (((~t6) & t3) | (t5 & t6))) - 0x28955b88u;
     t8 = t2->f_4;
@@ -325,7 +325,7 @@ void MD5Final_shared_step(uintptr_t arg_0x4, uintptr_t arg_0x8)
     t4->f_4 = t153;
     t155 = ((((t154 + ((t142 >> 0x16u) | (t142 << 0xau))) + t136) + ((t139 << 0x15u) | (t139 >> 0xbu))) + ((t137 >> 0x11u) | (t137 << 0xfu))) + ((t140 >> 0x1au) | (t140 << 6u));
     t4->f_c = t155;
-    return;
+    return (uint32_t)((((((t142 >> 0x16u) | (t142 << 0xau)) + t136) + ((t139 << 0x15u) | (t139 >> 0xbu))) + ((t137 >> 0x11u) | (t137 << 0xfu))) + ((t140 >> 0x1au) | (t140 << 6u)));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

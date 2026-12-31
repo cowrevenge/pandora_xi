@@ -29,7 +29,7 @@ extern uintptr_t LobbyThread_QueryChannels(uintptr_t, uintptr_t, uintptr_t, uint
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-uintptr_t MusicFont_QueueSoundCmdIfChannelsBelowLimit(struct o_10038330_0 *arg1, float *arg2, uintptr_t arg3, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t MusicFont_QueueSoundCmdIfChannelsBelowLimit(struct o_100382c0_0 *arg1, float *arg2, uintptr_t arg3, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -74,7 +74,7 @@ uintptr_t MusicFont_QueueSoundCmdIfChannelsBelowLimit(struct o_10038330_0 *arg1,
     }
     *out_edx = in_edx;
     t1 = g_10456a94;
-    t2 = ((XI_AT(-4) Acter_IsEvent(&pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    t2 = ((XI_AT(-12) Acter_IsEvent(&pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t3 = (*out_edx);
     if (((uint8_t)t2) == 0u)
     {
@@ -111,12 +111,12 @@ uintptr_t MusicFont_QueueSoundCmdIfChannelsBelowLimit(struct o_10038330_0 *arg1,
     }
     ecx = t6;
     edx = t7;
-    if (arg1->f_8 == 0x8bfu)
+    if (arg1->a_0[0].f_8 == 0x8bfu)
     {
-        eax = arg1->f_8;
+        eax = arg1->a_0[0].f_8;
         goto L_1003839c;
     }
-    eax = arg1->f_8;
+    eax = arg1->a_0[0].f_8;
     if (eax != 0x80fu)
     {
         goto L_100383ac;
@@ -134,7 +134,7 @@ L_100383ac:;
     t9 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
     t10 = (uint32_t)(*out_edx);
     *out_edx = t10;
-    t11 = se_sep_check_magic(-28, (uintptr_t)g_1046393c, (uintptr_t)arg1, t9, esi, 0u, eax, out_edx);
+    t11 = se_sep_check_magic(-24, (uintptr_t)g_1046393c, (uintptr_t)arg1, t9, esi, 0u, eax, out_edx);
     t12 = (*out_edx);
     *out_edx = t12;
     return t11;
@@ -152,4 +152,4 @@ L_100383cd:;
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MusicFont_QueueSoundCmdIfChannelsBelowLimit(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a4) MusicFont_QueueSoundCmdIfChannelsBelowLimit((struct o_10038330_0 *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))
+#define MusicFont_QueueSoundCmdIfChannelsBelowLimit(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a4) MusicFont_QueueSoundCmdIfChannelsBelowLimit((struct o_100382c0_0 *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

@@ -8,7 +8,7 @@
 
 void YmTask_ctor_alt(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -26,7 +26,7 @@ uint32_t eax;
     xi_st32(self + (52), (uint32_t)(0x1032af44u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -40,7 +40,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
         t4 = xi_ld32(self + (124));
         *out_edx = t4;
-    t5 = (uint32_t)(uintptr_t)(XiDoorActor_SetDoorAngle(XI_CAST(unsigned char *, t3), t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8cu), 0u, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u));
+    t5 = (uint32_t)(uintptr_t)(XiDoorActor_SetDoorAngle(XI_CAST(unsigned char *, t3), t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8cu), 0u, (pnx_esp - 0xcu), pnx_callee_st, &pnx_callee_top, 0u));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;

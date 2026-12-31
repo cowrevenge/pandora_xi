@@ -29,7 +29,7 @@ void FFWCaBuildQueryExInfo2_do__isctype_wrapper(uint8_t *param_1, uintptr_t *out
         *out_eax = 0xffffffff;
         return;
     }
-    while ((puVar2 != 0) && (iVar3 = ((uint32_t)FFWCaBuildQueryExInfo2_do__isctype(-16, 0, (uintptr_t)param_1, ((struct o_10105930_v3 *)puVar4)->f_4, (*out_eax), 0u, 0u, 0u, (*out_edx), (*out_eax), &pnx_callee_ecx, out_edx)), iVar3 == 0))
+    while ((puVar2 != 0) && (iVar3 = ((uint32_t)FFWCaBuildQueryExInfo2_do__isctype(-24, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)param_1, ((struct o_10105930_v3 *)puVar4)->f_4, (*out_eax), 0u, 0u, 0u, (*out_edx), (*out_eax), &pnx_callee_ecx, out_edx)), iVar3 == 0))
     {
         piVar1 = &(((struct o_10105930_v3 *)puVar4) + (1))->f_4;
         puVar4 = (uintptr_t)((((struct o_10105930_v3 *)puVar4) + (1)));

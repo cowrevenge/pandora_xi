@@ -23,7 +23,7 @@ void CTkDelivery_PhaseSendCancelKick(uint32_t param_1, uint32_t pnx_sp0_src, uin
         xi_st16(XI_PTR(unsigned char *, param_1) + (436), (uint16_t)(0x10));
         return;
       }
-      cVar2 = (SendReqPost_cancel(2, iVar1, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+      cVar2 = (SendReqPost_cancel(2, iVar1, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       if (cVar2 == '\0') {
         xi_st32(XI_PTR(unsigned char *, param_1) + (444), (uint32_t)(0xffffffff));
         xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (93), (uint8_t)(0));

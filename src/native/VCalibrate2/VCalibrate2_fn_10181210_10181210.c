@@ -30,7 +30,7 @@ double d1;
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
-    t2 = KO_LineCollision_PfPfiii_101693b0(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x178u), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_edi, in_esi, (pnx_esp - 0x10u), pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t2 = KO_LineCollision_PfPfiii_101693b0(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x178u), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_edi, in_esi, (pnx_sp0_src - 0x34u), pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     if ((uint8_t)t2 == 0u)
     {
         eax = t2;

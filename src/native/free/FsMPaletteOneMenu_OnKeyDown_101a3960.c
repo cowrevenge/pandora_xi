@@ -10,7 +10,7 @@
 #include "FsMacroEditTwo_SetAnime_101a2a70.h"
 #include "TargetMenu_SetText_10150ce0.h"
 
-void FsMPaletteOneMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsMPaletteOneMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -72,7 +72,7 @@ E_101a3972:
     case 0x101a3a09u: edx = in_edx; goto L_101a3a09;
     default: XI_TRAP(0x101a3972u, "switch");
     }
-    return;
+    return 0;
 L_101a3979: ;
 E_101a3979:
     t18 = (eax & 0xffffff00u) | (uint8_t)(arg_0x8 - 1u);
@@ -85,7 +85,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t22 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t22;
-    return;
+    return t21;
 L_101a3996: ;
 E_101a3996:
     t14 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (uint8_t)(arg_0x8 - 1u));
@@ -99,7 +99,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     pnx_esp = pnx_sp0_src - 0x0u;
     *out_esi = in_esi;
     *out_edx = t16;
-    TargetMenu_SetText(XI_CAST(unsigned char *, t17), arg_0x4, arg_0x8, t15, t16, 0u, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
+    return TargetMenu_SetText(XI_CAST(unsigned char *, t17), arg_0x4, arg_0x8, t15, t16, 0u, pnx_esp, (uint32_t *)(uintptr_t)(out_edx));        
 L_101a39c3: ;
 E_101a39c3:
     if (xi_ld8(self + (40)) == 0u)
@@ -123,7 +123,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t13 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t13;
-    return;
+    return t12;
 L_101a39e8: ;
 E_101a39e8:
     if (xi_ld8(self + (40)) == 0u)
@@ -153,5 +153,5 @@ L_101a3a09: ;
 E_101a3a09:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

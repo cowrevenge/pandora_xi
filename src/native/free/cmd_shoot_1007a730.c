@@ -35,7 +35,7 @@ uint32_t cmd_shoot(uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t in
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -48,13 +48,13 @@ uint32_t cmd_shoot(uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t in
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    uintptr_t t8;
+    uint32_t t8;
     uint32_t t9;
-    t1 = ((struct o_100799d0_v0 *)g_103551e0)->f_4;
+    t1 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
     *out_ecx = t1;
     *out_edx = in_edx;
     t2 = g_103551e0;
-    t3 = SeekIdByString(-20, 0x0u, (*out_ecx), t1, 0u, 0u, 0u, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, 0u, 0u, t1);
+    t3 = SeekIdByString(-24, 0x0u, (*out_ecx), 0u, t1, 0u, 0u, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, esi, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t1, 0u, 0u, 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 != 0)
@@ -84,9 +84,9 @@ L_1007a771:;
     *out_ecx = ecx;
     (((uint32_t)TargetMenu_SetValues3_wrapper(-12, 0xffffffffu, 0xffffffffu, 0u, 0u, 0u, 0u)), 0u);
     t7 = (*out_ecx);
-    t8 = ((struct o_1007a730_t3 *)esi)->f_4;
+    t8 = ((struct o_1007a150_v29 *)esi)->f_4;
     *out_edx = t8;
-    ((XI_AT(-28) send_0x01A_action_wrapper(((struct o_1007a730_t3 *)esi)->f_0, t8, 0x10u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    ((XI_AT(-32) send_0x01A_action_wrapper(((struct o_1007a150_v29 *)esi)->f_0, t8, 0x10u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t9 = (uint32_t)(*out_edx);
     *out_edx = t9;
     return arg3;

@@ -9,7 +9,7 @@ void texture_find_by_name(unsigned char *self, uint32_t arg4, uint32_t arg5, uin
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -62,7 +62,7 @@ L_100756db: ;
         xi_st32(self + (0), (uint32_t)(ebp));
     }
     pnx_esp = pnx_sp0_src - 0x10u;
-    (TextureHolder_BindWarped(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, arg3, arg4, in_edi, esi, in_fswx, esi, (pnx_esp - 0x14u), arg2, arg3, arg4, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    (TextureHolder_BindWarped(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, arg3, arg4, in_edi, esi, in_fswx, esi, (pnx_sp0_src - 0x18u), arg2, arg3, arg4, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     return;
 L_100756d9: ;
     ebp = xi_ld32(XI_PTR(unsigned char *, esi) + (0));

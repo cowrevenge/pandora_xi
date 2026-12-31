@@ -577,7 +577,7 @@ E_1024e6fa:
                 *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-41));
                 pnx_esp = pnx_sp0_src - 0x40u;
 
-                t67 = SqmoFrameChannel_in_file_sqmoFrameChannel_b_shared_step_a(0u, t66, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-41)), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), edi, esi, in_fswx, t66, edi, esi, (pnx_esp - 0x14u), t66, eax, pnx_st, pnx_top, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                t67 = SqmoFrameChannel_in_file_sqmoFrameChannel_b_shared_step_a(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (uint32_t)(pnx_sp0_src + (uint32_t)(-41)), t66, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), edi, esi, in_fswx, t66, edi, esi, (pnx_esp - 0x14u), t66, eax, pnx_st, pnx_top, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t68 = (*out_ecx);
                 t69 = (*out_edx);
                 ecx = t68;

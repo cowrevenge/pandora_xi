@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10299870 */
 #define XI_TYPED
 #include "sqsdGlowNew_10299870.h"
+#include "sqsdGlow_Init_10299890.h"
 
 /* not converted yet: sqMemPoolAlloc */
 #ifdef XI_JUDGE32
@@ -14,13 +15,6 @@
 extern uintptr_t sqMemPoolAlloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemPoolAlloc(sp, ...) (sqMemPoolAlloc)(__VA_ARGS__)
 #endif
-/* not converted yet: sqsdGlow_Init */
-#ifdef XI_JUDGE32
-#include "sqsdGlow_Init_10299890.h"
-#define sqsdGlow_Init(a0, a1, a2, a3) (sqsdGlow_Init)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void sqsdGlow_Init(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
 void sqsdGlowNew(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -29,15 +23,14 @@ void sqsdGlowNew(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_10298ec0_v13 *uVar1;
-    uVar1 = ((struct o_10298ec0_v13 *)sqMemPoolAlloc(-20, 0x0u, 0u, 1u, 100u, (uintptr_t)(&g_103bc06c), 33u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    (sqsdGlow_Init((uintptr_t)uVar1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx), 0u);
+    struct o_10299700_v3 *uVar1;
+    uVar1 = ((struct o_10299700_v3 *)sqMemPoolAlloc(-24, 0x0u, 33u, 1u, 100u, (uintptr_t)(&g_103bc06c), 33u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (sqsdGlow_Init((struct o_10299890_0 *)uVar1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx), 0u);
     *out_eax = (uintptr_t)uVar1;
     return;
 }
 
 #undef sqMemPoolAlloc
-#undef sqsdGlow_Init
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define sqsdGlowNew(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) sqsdGlowNew((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

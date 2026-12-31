@@ -1,26 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10225c50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10225c50 */
+#define XI_TYPED
 #include "KaMenuAbilitySelSubA_do_OnKeyDown_shared_step_10225c50.h"
 #include "KaMenuAbilitySelSubA_OnKeyDown_shared_step_10225650.h"
+
+/* not converted yet: KaMenuAbilitySelSubA_do_chat_parse_command_line */
+#ifdef XI_JUDGE32
 #include "KaMenuAbilitySelSubA_do_chat_parse_command_line_10225b90.h"
-
-void KaMenuAbilitySelSubA_do_OnKeyDown_shared_step(uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+#ifdef XI_STACK
+#define KaMenuAbilitySelSubA_do_chat_parse_command_line(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(KaMenuAbilitySelSubA_do_chat_parse_command_line)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
+#else
+#define KaMenuAbilitySelSubA_do_chat_parse_command_line(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(KaMenuAbilitySelSubA_do_chat_parse_command_line)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
+#endif
+#else
+extern uintptr_t KaMenuAbilitySelSubA_do_chat_parse_command_line(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define KaMenuAbilitySelSubA_do_chat_parse_command_line(sp, ...) (KaMenuAbilitySelSubA_do_chat_parse_command_line)(__VA_ARGS__)
+#endif
+void KaMenuAbilitySelSubA_do_OnKeyDown_shared_step(uintptr_t in_cf, uintptr_t in_df, uint32_t in_eax, uintptr_t in_ebp, uint32_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_ecx = (XI_GLOBAL(uint32_t, 0x10667164u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    if ((XI_GLOBAL(uint32_t, 0x10667164u)) != 0) {
-        uVar1 = (KaMenuAbilitySelSubA_OnKeyDown_shared_step((*out_ecx), &pnx_callee_eax, out_edx), pnx_callee_eax);
-        (KaMenuAbilitySelSubA_do_chat_parse_command_line(0u, 0u, uVar1, in_cf, in_df, in_eax, in_ebp, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
-      }
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_ecx = g_10667164;
+    uintptr_t uVar1;
+    if (g_10667164 != 0)
+    {
+        uVar1 = (KaMenuAbilitySelSubA_OnKeyDown_shared_step((struct o_10225650_0 *)(*out_ecx), &pnx_callee_eax, out_edx), pnx_callee_eax);
+        (((uint32_t)KaMenuAbilitySelSubA_do_chat_parse_command_line(-8, 0x0u, uVar1, uVar1, in_cf, in_df, in_eax, in_ebp, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+    }
+    return;
 }
+
+#undef KaMenuAbilitySelSubA_do_chat_parse_command_line
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaMenuAbilitySelSubA_do_OnKeyDown_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a10) KaMenuAbilitySelSubA_do_OnKeyDown_shared_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

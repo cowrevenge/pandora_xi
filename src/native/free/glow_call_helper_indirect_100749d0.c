@@ -1,19 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100749d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100749d0 */
+#define XI_TYPED
 #include "glow_call_helper_indirect_100749d0.h"
+
+/* not converted yet: YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a */
+#ifdef XI_JUDGE32
 #include "YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a_10075020.h"
-
-void glow_call_helper_indirect(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+#ifdef XI_STACK
+#define YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a(sp, a0, a1, a2, a4, a5, a6, a7) (YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#else
+#define YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a(sp, a0, a1, a2, a4, a5, a6, a7) (YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#endif
+#else
+extern void YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a(sp, ...) (YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a)(__VA_ARGS__)
+#endif
+void glow_call_helper_indirect(struct o_100749d0_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-*out_ecx = (XI_GLOBAL(uint32_t, 0x1047d140u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a((*out_ecx), param_1, (*out_ecx), 0u, (pnx_esp - 0x8u), &pnx_callee_eax, out_edx), pnx_callee_eax);
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    *out_ecx = g_1047d140;
+    (YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a(-8, (*out_ecx), (uintptr_t)param_1, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+    return;
 }
+
+#undef YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define glow_call_helper_indirect(a0, a1, a2, a3, a4) (XI_SP(a2) glow_call_helper_indirect((struct o_100749d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

@@ -75,7 +75,7 @@ const unsigned char *buf = pnx_sp0 + (-1024);
        unchanged on return.
     */
 
-    script_eval_logical_expression_inner_step_a_shared_step(XI_CAST(unsigned char *, arg0), (uint32_t)(uintptr_t)(buf), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u));
+    script_eval_logical_expression_inner_step_a_shared_step(XI_CAST(unsigned char *, arg0), (uint32_t)(uintptr_t)(buf), 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x414u));
 
     *out_ebx = saved_ebx;
     *out_esi = saved_esi;

@@ -32,7 +32,7 @@ uint32_t eax = in_eax;
         xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-        SqsSePlay(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 7u, arg1, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        SqsSePlay(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 7u, arg1, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
         t1 = (*out_edx);
         if (arg1 == 0u)
         {
@@ -59,7 +59,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
                 t3 = (*out_edx);
                 *out_edx = t3;
                 pnx_esp = pnx_sp0_src - 0x10u;
-                t4 = Scheduler_Execute(XI_CAST(unsigned char *, t2), arg2, arg3, 0u, 0u, t2, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                t4 = Scheduler_Execute(XI_CAST(unsigned char *, t2), 0u, arg2, arg3, 0u, t2, (pnx_sp0_src - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
                 t5 = (*out_edx);
                 eax = t4;
                 edx = t5;

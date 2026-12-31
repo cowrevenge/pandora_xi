@@ -14,17 +14,17 @@
 extern void YkMyroom_fn_101d6110(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define YkMyroom_fn_101d6110(sp, ...) (YkMyroom_fn_101d6110)(__VA_ARGS__)
 #endif
-uint32_t Acter_UpdateFrame_step_OpenMyroomMenu(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t Acter_UpdateFrame_step_OpenMyroomMenu(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax = in_eax;
+    uintptr_t eax = in_eax;
     if (g_10482f44 == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | g_10487e48;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | g_10487e48;
         goto L_10097b1d;
     }
-    eax = (in_eax & 0xffffff00u) | g_10487e48;
-    if (((uint8_t)eax) != 0u)
+    eax = ((uint32_t)in_eax & 0xffffff00u) | g_10487e48;
+    if (((uint8_t)((uint32_t)eax)) != 0u)
     {
         goto L_10097b3b;
     }
@@ -32,25 +32,25 @@ uint32_t Acter_UpdateFrame_step_OpenMyroomMenu(uint32_t in_eax, uintptr_t *out_e
     {
         goto L_10097b3b;
     }
-    eax = (eax & 0xffffff00u) | g_1047faae.f_0_1;
+    eax = (((uint32_t)eax) & 0xffffff00u) | g_1047faae.f_0_1;
     (YkMyroom_fn_101d6110(-8, 0u, 0u, 0u, (*out_edx), 0u, 0u, out_edx), 0u);
     g_1047faae.f_0_1 = (uint8_t)0u;
-    return eax;
+    return (uint32_t)eax;
 L_10097b1d:;
-    if (((uint8_t)eax) == 0u)
+    if (((uint8_t)((uint32_t)eax)) == 0u)
     {
         if (g_1047faae.f_0_1 != 0u)
         {
-            eax = (eax & 0xffffff00u) | g_1047faae.f_0_1;
+            eax = (((uint32_t)eax) & 0xffffff00u) | g_1047faae.f_0_1;
             (YkMyroom_fn_101d6110(-8, 1u, 0u, 0u, (*out_edx), 0u, 0u, out_edx), 0u);
             g_1047faae.f_0_1 = (uint8_t)0u;
         }
     }
 L_10097b3b:;
-    return eax;
+    return (uint32_t)eax;
 }
 
 #undef YkMyroom_fn_101d6110
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Acter_UpdateFrame_step_OpenMyroomMenu(a0, a1, a2, a3) (XI_SP(a1) Acter_UpdateFrame_step_OpenMyroomMenu((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define Acter_UpdateFrame_step_OpenMyroomMenu(a0, a1, a2, a3) (XI_SP(a1) Acter_UpdateFrame_step_OpenMyroomMenu((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

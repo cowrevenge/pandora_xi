@@ -11,7 +11,7 @@
 #else
 extern uintptr_t player_can_use_item_gate(void);
 #endif
-void EquipSetMenuSubA_OnDrawCalc(struct o_10145810_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t EquipSetMenuSubA_OnDrawCalc(struct o_10145810_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
@@ -56,20 +56,20 @@ void EquipSetMenuSubA_OnDrawCalc(struct o_10145810_0 *self, uintptr_t in_edx, ui
     edx = t5;
     *out_eax = eax;
     *out_edx = edx;
-    t6 = ((XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[2].f_0, 0xbu, 8u, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+    t6 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 0xbu, 8u, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t7 = (*out_edx);
     *out_edx = t7;
-    return;
+    return t6;
 L_101a73d5:;
     *out_eax = eax;
     *out_edx = edx;
-    t8 = ((XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[2].f_0, 5u, 8u, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+    t8 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 5u, 8u, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t9 = (*out_edx);
     *out_edx = t9;
-    return;
+    return t8;
 }
 
 #undef player_can_use_item_gate
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define EquipSetMenuSubA_OnDrawCalc(a0, a1, a2, a3, a4, a5) (XI_SP(a2) EquipSetMenuSubA_OnDrawCalc((struct o_10145810_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define EquipSetMenuSubA_OnDrawCalc(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) EquipSetMenuSubA_OnDrawCalc((struct o_10145810_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

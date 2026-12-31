@@ -7,7 +7,7 @@
 void fn_102a5150(void *self, struct o_102a5150_1 *arg1, uint32_t *arg2, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uint32_t t1;
     uint32_t t2;
@@ -16,10 +16,10 @@ void fn_102a5150(void *self, struct o_102a5150_1 *arg1, uint32_t *arg2, uint32_t
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = *arg2;
-    t2 = fn_102a5080((struct o_102a5080_0 *)arg1, t1, t1, &pnx_callee_st, &pnx_callee_top, 0u);
+    t2 = fn_102a5080((struct o_102a5080_0 *)arg1, t1, t1, pnx_callee_st, &pnx_callee_top, 0u);
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
-    ((XI_AT(-24) fn_102b3d20((uintptr_t)(&arg1->p_40), t2, (struct o_10003710_v53 *)arg2, 0u, 0u, out_ecx, out_edx)), 0u);
+    ((XI_AT(-20) fn_102b3d20((uintptr_t)(&arg1->p_40), t2, (struct o_10001e70_v183 *)arg2, 0u, 0u, out_ecx, out_edx)), 0u);
     return;
 }
 

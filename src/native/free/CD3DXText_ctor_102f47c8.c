@@ -14,7 +14,7 @@ void CD3DXText_ctor(struct o_102f47c8_0 *param_1, uintptr_t in_ecx, uintptr_t *o
     param_1->f_4 = 0;
     param_1->f_c = 0;
     param_1->f_8 = 0;
-    puVar1 = (uintptr_t)(&param_1->p_30);
+    puVar1 = (uintptr_t)(&param_1->f_30);
     iVar2 = 8;
     do
     {

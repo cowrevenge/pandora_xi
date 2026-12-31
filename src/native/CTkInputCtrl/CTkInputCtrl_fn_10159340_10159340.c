@@ -14,7 +14,7 @@
 extern uintptr_t CTkMsgWinData_CTkMsgWinData_AddMsg(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
 #define CTkMsgWinData_CTkMsgWinData_AddMsg(sp, ...) (CTkMsgWinData_CTkMsgWinData_AddMsg)(__VA_ARGS__)
 #endif
-uint32_t CTkInputCtrl_fn_10159340(struct o_10159340_0 *self, uintptr_t *out_eax)
+uint32_t CTkInputCtrl_fn_10159340(struct o_10159260_1 *self, uintptr_t *out_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
@@ -22,7 +22,7 @@ uint32_t CTkInputCtrl_fn_10159340(struct o_10159340_0 *self, uintptr_t *out_eax)
     self->f_84 = 0u;
     self->f_88 = 0u;
     *out_eax = 0u;
-    t1 = CTkMsgWinData_CTkMsgWinData_AddMsg(-8, g_10578158, 0x13bu, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0x13bu, 0u, 0u, out_eax, &pnx_callee_edx, 0u);
+    t1 = CTkMsgWinData_CTkMsgWinData_AddMsg(-8, (uintptr_t)g_10578158, 0x13bu, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0x13bu, 0u, 0u, out_eax, &pnx_callee_edx, 0u);
     return ((uint32_t)t1 & 0xffffff00u) | 1u;
     return 0u;
 }
@@ -30,4 +30,4 @@ uint32_t CTkInputCtrl_fn_10159340(struct o_10159340_0 *self, uintptr_t *out_eax)
 #undef CTkMsgWinData_CTkMsgWinData_AddMsg
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkInputCtrl_fn_10159340(a0, a1, a2) (XI_SP(a1) CTkInputCtrl_fn_10159340((struct o_10159340_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))
+#define CTkInputCtrl_fn_10159340(a0, a1, a2) (XI_SP(a1) CTkInputCtrl_fn_10159340((struct o_10159260_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))

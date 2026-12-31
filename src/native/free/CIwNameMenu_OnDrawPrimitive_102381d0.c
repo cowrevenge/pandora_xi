@@ -11,13 +11,13 @@
 #include "XiTextInputContext_getString_101c5e50.h"
 #include "YmMenuShape_Draw_1011fb60.h"
 
-void CIwNameMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CIwNameMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x138u;
@@ -81,11 +81,11 @@ unsigned af;
     xi_st16(pnx_sp0 + (-258), (uint16_t)(0u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x13cu);
-    (NameGenUpdate(0u, af, cf, in_df, eax, 0u, edi, 0u, of, pf, sf, zf, 0u, edi, 0u, (pnx_esp - 0x4u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (NameGenUpdate(0u, af, cf, in_df, eax, 0u, edi, 0u, of, pf, sf, zf, 0u, edi, 0u, (pnx_sp0_src - 0x124u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-292), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-264))));
     *out_edx = t1;
-    t2 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-264)), 0u, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-264)), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t2 = CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-264)), 0u, (pnx_sp0_src - 0x128u), (uint32_t)(pnx_sp0_src + (uint32_t)(-264)), pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     if (xi_ld32(self + (40)) == 1u)
     {
@@ -135,7 +135,7 @@ L_1023821a: ;
     }
     t10 = xi_ld32(self + (48));
     pnx_esp = pnx_sp0_src - 0x118u;
-    t11 = XiTextInputContext_getDisplayString(0u, XI_CAST(unsigned char *, t10), in_esi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_esi);
+    t11 = XiTextInputContext_getDisplayString(0u, XI_CAST(unsigned char *, t10), in_esi, in_esi, (pnx_sp0_src - 0x124u), out_eax, &pnx_callee_esi);
     t12 = (*out_ecx);
     eax = t11;
     ecx = t12;
@@ -236,7 +236,7 @@ L_10238239: ;
         *out_ebx = 0u;
         *out_edi = t29;
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-272));
-        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t28), (uint32_t)(pnx_sp0_src + (uint32_t)(-272)), 2u, 1u, 1u, 0u, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t28), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-272)), 2u, 1u, 0u, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t30 = (*out_edx);
         xi_st32(pnx_sp0 + (-292), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-296), (uint32_t)(0u));
@@ -247,7 +247,7 @@ L_10238239: ;
         xi_st32(pnx_sp0 + (-308), (uint32_t)(t32));
         *out_eax = t31;
         *out_edx = t30;
-        t33 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, t29), t32, t31, 0x80808080u, 0u, 0u, in_ebx, edi, edx, in_esi, in_fswx, ebp, in_ebx, edi, in_esi, (pnx_esp - 0x18u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t33 = YmMenuShape_Draw(0u, XI_CAST(unsigned char *, t29), 0u, t32, t31, 0x80808080u, 0u, in_ebx, edi, edx, in_esi, in_fswx, ebp, in_ebx, edi, in_esi, (pnx_esp - 0x18u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t34 = (*out_edx);
         eax = t33;
         edx = t34;
@@ -257,5 +257,5 @@ L_10238239: ;
     *out_edi = xi_ld32(pnx_sp0 + (-288));
     *out_ebp = xi_ld32(pnx_sp0 + (-280));
     *out_edx = edx;
-    return;
+    return eax;
 }

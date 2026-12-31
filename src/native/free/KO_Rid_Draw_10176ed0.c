@@ -3,7 +3,7 @@
 #include "KO_Rid_Draw_10176ed0.h"
 #include "KO_RectData_Draw_101792f0.h"
 
-void KO_Rid_Draw(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KO_Rid_Draw(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
@@ -67,7 +67,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
     t3 = (*out_edx);
     xi_st32(self + (48), (uint32_t)(t2));
     *out_edx = t3;
-    return;
+    return t2;
 L_10176f2e: ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0xbf4ccccdu));
     goto L_10176f36;

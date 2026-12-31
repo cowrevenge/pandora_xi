@@ -8,7 +8,7 @@ uintptr_t TkInit_step_ClearWords(struct o_1014d970_0 *self, uint32_t in_df)
     uint32_t eax;
     uint32_t ecx;
     uintptr_t edi;
-    (NetCellFont_ClearWords((struct o_10024900_v209 *)(&self->p_4)), 0u);
+    (NetCellFont_ClearWords((struct o_10023290_v51 *)(&self->p_4)), 0u);
     self->f_e = (uint16_t)0xffffu;
     self->f_8 = 0;
     self->f_c = (uint8_t)1u;

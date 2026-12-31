@@ -14,7 +14,7 @@
 extern void CMoTask_DrawQuadDynVB(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CMoTask_DrawQuadDynVB(sp, ...) (CMoTask_DrawQuadDynVB)(__VA_ARGS__)
 #endif
-uintptr_t CMoTask_do_DrawQuadDynVB(struct o_10025860_0 **self, uint32_t arg4, uint32_t arg9, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t CMoTask_do_DrawQuadDynVB(struct o_10040220_v752 *self, uint32_t arg4, uint32_t arg9, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -31,7 +31,7 @@ uintptr_t CMoTask_do_DrawQuadDynVB(struct o_10025860_0 **self, uint32_t arg4, ui
     struct o_100764c0_v11 l_10;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t t1;
     uintptr_t t2;
@@ -48,7 +48,7 @@ uintptr_t CMoTask_do_DrawQuadDynVB(struct o_10025860_0 **self, uint32_t arg4, ui
     l_2c = (uintptr_t)(&l_10);
     *out_eax = (uintptr_t)(&l_10);
     *out_edx = (uintptr_t)(&l_20);
-    t1 = (CMoTask_DrawQuadDynVB(32, (uintptr_t)self, (uintptr_t)(&l_10), (uintptr_t)(&l_20), arg9, 0u, 0u, (*out_edx), 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    t1 = (CMoTask_DrawQuadDynVB(-48, (uintptr_t)self, (uintptr_t)(&l_10), (uintptr_t)(&l_20), arg9, 0u, 0u, (*out_edx), 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;
@@ -63,4 +63,4 @@ uintptr_t CMoTask_do_DrawQuadDynVB(struct o_10025860_0 **self, uint32_t arg4, ui
 #undef l_2c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoTask_do_DrawQuadDynVB(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) CMoTask_do_DrawQuadDynVB((struct o_10025860_0 **)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))
+#define CMoTask_do_DrawQuadDynVB(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) CMoTask_do_DrawQuadDynVB((struct o_10040220_v752 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

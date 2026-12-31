@@ -3,7 +3,7 @@
 #include "UserMessageCallBack_1020b440.h"
 #include "menu_itemctrl_fn_101dd780_101dd780.h"
 
-void UserMessageCallBack(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t UserMessageCallBack(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -38,12 +38,12 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (menu_itemctrl_fn_101dd780(ecx, eax, 0x10664448u, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t1 = (menu_itemctrl_fn_101dd780(ecx, eax, 0x10664448u, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t2 = (*out_edx);
     XI_GLOBAL(uint16_t, 0x10385a04u) = (uint16_t)(4u);
 ;
     *out_edx = t2;
-    return;
+    return t1;
 L_1020b483: ;
     *out_eax = eax;
     *out_edx = arg1;
@@ -56,9 +56,9 @@ L_1020b48b: ;
     XI_GLOBAL(uint16_t, 0x10385a04u) = (uint16_t)(4u);
 ;
     *out_edx = edx;
-    return;
+    return eax;
 L_1020b494: ;
     XI_GLOBAL(uint16_t, 0x10385a04u) = (uint16_t)(4u);
 ;
-    return;
+    return arg2;
 }

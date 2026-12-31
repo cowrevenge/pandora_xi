@@ -8,7 +8,7 @@
 #include "game_do_std_do_std_Xran_b_shared_step_102555e0.h"
 #include "operator_delete_10311bf0.h"
 
-void game_do_game_do_std_do_std_Xran_b_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t game_do_game_do_std_do_std_Xran_b_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -101,7 +101,7 @@ E_1025499b:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(1u));
     *out_edx = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    *out_eax = (uint32_t)(uintptr_t)((game_do_std_do_std_Xran_b_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), t1, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), in_ebx, edi, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x10u), 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    *out_eax = (uint32_t)(uintptr_t)((game_do_std_do_std_Xran_b_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), in_ebp, in_ebx, edi, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x10u), 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t2 = (*out_edx);
     t3 = xi_ld32(self + (24));
     if ((uint32_t)((int32_t)(xi_ld32(self + (28)) - xi_ld32(self + (24))) >> 2u) >= 1u)
@@ -207,7 +207,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     *out_edi = xi_ld32(pnx_sp0 + (-16));
     *out_ebp = in_ebp;
     *out_edx = t21;
-    return;
+    return t20;
 L_10254a83: ;
 E_10254a83:
     if ((uint32_t)((int32_t)(eax - edi) >> 2u) >= 1u) goto L_10254ae2;
@@ -249,7 +249,7 @@ E_10254ad1:
     *out_edi = t26;
     *out_ebp = in_ebp;
     *out_edx = arg1;
-    return;
+    return t25;
 L_10254ae2: ;
 E_10254ae2:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(eax));
@@ -301,5 +301,5 @@ E_10254b1c:
     *out_edi = t30;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return t29;
 }

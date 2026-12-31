@@ -36,7 +36,7 @@ uint32_t CBaseRenderer_GetState(struct o_1025e720_0 *arg1, uint32_t arg2, uint32
     return 0x80004003u;
 L_1025e734:;
     t1 = arg1->f_50;
-    t2 = ((uint32_t)WaitDispatchingMessages(-24, 0x0u, t1, arg2, 0u, 0u, 0u, in_ebx, in_edi, in_esi, t1, arg2, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = ((uint32_t)WaitDispatchingMessages(-32, 0x0u, t1, arg2, 0u, 0u, 0u, in_ebx, in_edi, in_esi, t1, arg2, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (uint32_t)(*out_edx);
     if (t2 != 0x102u)
     {

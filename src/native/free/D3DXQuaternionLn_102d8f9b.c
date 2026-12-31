@@ -4,6 +4,6 @@
 
 uint32_t D3DXQuaternionLn(uint32_t eax, uint32_t edx)
 {
-    XI_CALL((uintptr_t)g_103cc4ec, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    XI_CALL((uintptr_t)(*(&g_103cc410.f_dc)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     return 0u;
 }

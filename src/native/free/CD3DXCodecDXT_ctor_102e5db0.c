@@ -18,7 +18,7 @@ uintptr_t CD3DXCodecDXT_ctor(struct o_102e5db0_0 *self, struct o_102e5db0_1 *arg
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uint32_t edi;
@@ -32,8 +32,8 @@ uintptr_t CD3DXCodecDXT_ctor(struct o_102e5db0_0 *self, struct o_102e5db0_1 *arg
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    CD3DXCodec_ctor(-16, (uintptr_t)self, (uintptr_t)arg1, 0u, 1u, eax, 0u, 0u, edi, in_edx, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
-    self->f_0 = (struct o_10025260_v32 *)c_10346150;
+    CD3DXCodec_ctor(-28, (uintptr_t)self, (uintptr_t)arg1, 1u, 1u, eax, 0u, 0u, edi, in_edx, 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
+    self->f_0 = (struct o_1000c0b0_3 *)c_10346150;
     if (arg1->f_18 == 1u)
     {
         self->f_1078 = 0u;
@@ -76,7 +76,7 @@ uintptr_t CD3DXCodecDXT_ctor(struct o_102e5db0_0 *self, struct o_102e5db0_1 *arg
     }
     eax = 0u;
 L_102e5e2b:;
-    self->f_1074 = eax;
+    self->f_1074 = (uint32_t)eax;
     if (self->f_4 == 0x31545844u)
     {
         self->f_1080 = 8u;
@@ -86,7 +86,7 @@ L_102e5e2b:;
     else
     {
         eax = self->f_4;
-        if (eax == 0x32545844u)
+        if (((uint32_t)eax) == 0x32545844u)
         {
             self->f_1080 = 0x10u;
             self->f_1088 = (uintptr_t)c_102f3d60;
@@ -94,7 +94,7 @@ L_102e5e2b:;
         }
         else
         {
-            if (eax == 0x33545844u)
+            if (((uint32_t)eax) == 0x33545844u)
             {
                 self->f_1080 = 0x10u;
                 self->f_1088 = (uintptr_t)c_102f37b4;
@@ -102,7 +102,7 @@ L_102e5e2b:;
             }
             else
             {
-                if (eax == 0x34545844u)
+                if (((uint32_t)eax) == 0x34545844u)
                 {
                     self->f_1080 = 0x10u;
                     self->f_1088 = (uintptr_t)c_102f3d94;
@@ -110,7 +110,7 @@ L_102e5e2b:;
                 }
                 else
                 {
-                    if (eax == 0x35545844u)
+                    if (((uint32_t)eax) == 0x35545844u)
                     {
                         self->f_1080 = 0x10u;
                         self->f_1088 = (uintptr_t)c_102f38c8;

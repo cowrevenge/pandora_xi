@@ -6,8 +6,8 @@ void SqVec_float_math_small_c(struct o_10026f50_0 *param_1, struct o_10026f50_0 
 {
     *out_eax = (uintptr_t)param_2;
     *out_ecx = (uintptr_t)param_1;
-    param_1->f_0 = (float)(param_3 * param_2->f_0);
-    param_1->f_4 = (float)(param_3 * param_2->f_4);
+    param_1->f_0 = (float)((*(float *)&param_3) * param_2->f_0);
+    param_1->f_4 = (float)((*(float *)&param_3) * param_2->f_4);
     return;
 }
 

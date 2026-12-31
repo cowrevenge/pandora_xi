@@ -5,8 +5,10 @@
 #include "sq_debug_printf_102858b0.h"
 #include "sqmoChannel_get_key_ptr_102b3be0.h"
 
-void sqmoMayaChannelPrint(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t sqmoMayaChannelPrint(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x60u;
@@ -509,7 +511,7 @@ E_102a4aea:
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x20u;
-                t69 = (sqmoChannel_get_key_ptr(XI_CAST(uint32_t *, esi), ebx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t69 = (sqmoChannel_get_key_ptr(esi, ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx), 0u);
                 t70 = (*out_edx);
                 eax = t69;
                 edx = t70;
@@ -739,7 +741,7 @@ E_102a4bc1:
     *out_edi = xi_ld32(pnx_sp0 + (-32));
     *out_ebp = xi_ld32(pnx_sp0 + (-4));
     *out_edx = edx;
-    return;
+    return eax;
 L_102a4ae6: ;
 E_102a4ae6:
     esi = xi_ld32(pnx_sp0 + (-12));

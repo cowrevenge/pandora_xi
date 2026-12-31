@@ -63,7 +63,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
 E_10231eef:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(eax));
     pnx_esp = pnx_sp0_src - 0xcu;
-    (MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step(eax, xi_ld32(pnx_sp0 + (-28)), 0x100u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (pnx_esp - 0x18u)), 0u);
+    (MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), eax, xi_ld32(pnx_sp0 + (-28)), 0x100u, (pnx_esp - 0x18u)), 0u);
 E_10231ef5:
     if ((xi_ld32(XI_PTR(unsigned char *, 0x1047fb48u + xi_ld32(pnx_sp0 + (-4)) * 4u)) & arg_0x4) != 0u) goto L_10231f11;
 E_10231f09:

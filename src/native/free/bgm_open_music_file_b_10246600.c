@@ -19,7 +19,7 @@
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t arg3, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t arg3, uintptr_t in_df, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, struct o_10035fb0_v13 *machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -32,7 +32,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
 #define l_54 (*(uintptr_t *)(uintptr_t)(xi_my + (-84)))
 #define l_50 (*(uintptr_t *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(uint32_t *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(uint32_t *)(uintptr_t)(xi_my + (-72)))
+#define l_48 (*(uintptr_t *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
 #define l_40 ((uintptr_t *)(uintptr_t)(xi_my + (-64)))
 #else
@@ -45,7 +45,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
     uintptr_t l_54;
     uintptr_t l_50;
     uint32_t l_4c;
-    uint32_t l_48;
+    uintptr_t l_48;
     uint32_t l_44;
     uintptr_t l_40[16];
 #endif
@@ -61,7 +61,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
     uintptr_t edx;
     uintptr_t esi;
     uint32_t loc_44;
-    uint32_t loc_48;
+    uintptr_t loc_48;
     uint32_t loc_4c;
     uintptr_t loc_50;
     uint32_t t1;
@@ -75,7 +75,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
     uintptr_t t17;
     uintptr_t t18;
     uintptr_t t19;
-    uint32_t t2;
+    struct o_10035fb0_v13 *t2;
     uintptr_t t20;
     uintptr_t t21;
     uint32_t t22;
@@ -83,7 +83,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
     uint32_t t24;
     uintptr_t t25;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
     uint32_t t7;
@@ -96,7 +96,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             self = (*out_ecx);
             in_edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             in_edi = machine_edi;
             in_esi = l_4c;
@@ -111,7 +111,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             in_edi = machine_edi;
             loc_50 = l_50;
@@ -121,7 +121,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             in_edi = machine_edi;
             loc_50 = l_50;
@@ -131,7 +131,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             in_edi = machine_edi;
             loc_50 = l_50;
@@ -141,7 +141,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
             loc_50 = l_50;
@@ -151,7 +151,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
             loc_50 = l_50;
@@ -161,7 +161,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
             loc_50 = l_50;
@@ -171,7 +171,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
             goto E_10246691;
@@ -180,7 +180,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
             goto E_1024669d;
@@ -189,7 +189,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
             goto E_1024669f;
@@ -198,7 +198,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
             goto E_102466a7;
@@ -207,7 +207,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
             goto E_102466b1;
@@ -216,7 +216,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
             goto E_102466b6;
@@ -225,7 +225,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
             loc_50 = l_50;
@@ -235,7 +235,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
             goto E_102466ea;
@@ -244,7 +244,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
             goto E_102466f2;
@@ -253,7 +253,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
             goto E_102466fb;
@@ -262,7 +262,7 @@ uintptr_t bgm_open_music_file_b(uint32_t pnx_entry, uintptr_t self, uintptr_t ar
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            ebp = machine_ebp;
+            ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
             loc_50 = l_50;
@@ -277,7 +277,7 @@ E_10246600:;
     l_44 = in_ebx;
     l_48 = in_ebp;
     l_4c = in_esi;
-    if (((struct o_n9085 *)g_10669108)->f_4 == 0u)
+    if (((struct o_n17173 *)g_10669108)->f_4 == 0u)
     {
         edi = (uint32_t)in_edi;
         loc_44 = in_ebx;
@@ -293,10 +293,10 @@ E_10246600:;
         t1 = (uint32_t)arg_0x4 & 0x3ffu;
         arg_0x4 = t1;
         *out_eax = eax;
-        t2 = (uint32_t)(XI_AT(-84) Allocator_Generic(XI_ROOM(0x104u), out_eax, out_ecx, out_edx));
+        t2 = ((struct o_10035fb0_v13 *)(XI_AT(-84) Allocator_Generic(XI_ROOM(0x104u), out_eax, out_ecx, out_edx)));
         t3 = (uint32_t)(*out_ecx);
-        t4 = (uint32_t)(*out_edx);
-        if (t2 == 0u)
+        t4 = (*out_edx);
+        if (t2 == 0)
         {
             edi = (uint32_t)in_edi;
             loc_44 = in_ebx;
@@ -307,7 +307,7 @@ E_10246600:;
         {
             ecx = t3;
             edx = t4;
-            ebp = t2;
+            ebp = (uintptr_t)t2;
         E_1024663c:;
             t5 = (uint32_t)arg_0x8 & 0x7fu;
             arg_0x8 = t5;
@@ -410,13 +410,13 @@ E_10246600:;
                 l_60 = arg3;
                 t17 = (uint32_t)arg_0x8;
                 l_64 = (uint32_t)t17;
-                l_68 = ebp;
+                l_68 = (uintptr_t)((struct o_10035fb0_v13 *)ebp);
                 l_6c = 7u;
                 *out_eax = t17;
                 *out_ecx = g_106690b0;
                 *out_edx = arg3;
                 t18 = g_106690b0;
-                t19 = SqsIopCommandEntry(0u, 7u, ebp, t17, arg3, 0u, 0u, 0, 0u, in_df, eax, ebx, ecx, edi, esi, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+                t19 = SqsIopCommandEntry(0u, arg3, 0u, 0u, 0u, 0u, 7u, ((struct o_10035fb0_v13 *)ebp), t17, in_df, eax, ebx, ecx, edi, esi, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
                 t20 = (*out_ecx);
                 t21 = (*out_edx);
                 eax = t19;
@@ -496,4 +496,4 @@ E_102466a7:;
 #undef l_6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define bgm_open_music_file_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a13) bgm_open_music_file_b(((a0) == 0x10246617u ? 1u : (a0) == 0x1024663cu ? 2u : (a0) == 0x10246649u ? 3u : (a0) == 0x10246660u ? 4u : (a0) == 0x10246663u ? 5u : (a0) == 0x1024666bu ? 6u : (a0) == 0x1024667fu ? 7u : (a0) == 0x10246691u ? 8u : (a0) == 0x1024669du ? 9u : (a0) == 0x1024669fu ? 10u : (a0) == 0x102466a7u ? 11u : (a0) == 0x102466b1u ? 12u : (a0) == 0x102466b6u ? 13u : (a0) == 0x102466dfu ? 14u : (a0) == 0x102466eau ? 15u : (a0) == 0x102466f2u ? 16u : (a0) == 0x102466fbu ? 17u : (a0) == 0x10246701u ? 18u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))
+#define bgm_open_music_file_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a13) bgm_open_music_file_b(((a0) == 0x10246617u ? 1u : (a0) == 0x1024663cu ? 2u : (a0) == 0x10246649u ? 3u : (a0) == 0x10246660u ? 4u : (a0) == 0x10246663u ? 5u : (a0) == 0x1024666bu ? 6u : (a0) == 0x1024667fu ? 7u : (a0) == 0x10246691u ? 8u : (a0) == 0x1024669du ? 9u : (a0) == 0x1024669fu ? 10u : (a0) == 0x102466a7u ? 11u : (a0) == 0x102466b1u ? 12u : (a0) == 0x102466b6u ? 13u : (a0) == 0x102466dfu ? 14u : (a0) == 0x102466eau ? 15u : (a0) == 0x102466f2u ? 16u : (a0) == 0x102466fbu ? 17u : (a0) == 0x10246701u ? 18u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (struct o_10035fb0_v13 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))

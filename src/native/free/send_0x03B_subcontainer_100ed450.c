@@ -22,7 +22,7 @@ uint32_t send_0x03B_subcontainer(uint32_t arg4, uint32_t arg5, uint32_t arg1, ui
     t1 = (((uint8_t)arg4) << 8u) | ((uint8_t)arg2);
     *out_eax = t1;
     *out_ecx = (uint8_t)arg2;
-    t2 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x3bu, t1, t1, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, 0x3bu, out_eax, out_ecx, &pnx_callee_edx, 0x3bu, 0x3bu, t1);
+    t2 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), t1, t1, t1, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, 0x3bu, out_eax, out_ecx, &pnx_callee_edx, 0x3bu, t1, t1);
     t3 = (*out_ecx);
     if (t2 != 0)
     {
@@ -33,14 +33,14 @@ uint32_t send_0x03B_subcontainer(uint32_t arg4, uint32_t arg5, uint32_t arg1, ui
     eax = t2;
     return (uint32_t)eax & 0xffffff00u;
 L_100ed479:;
-    ((struct o_100ed450_v12 *)eax)->f_8 = arg3;
-    ((struct o_100ed450_v12 *)eax)->f_d = (uint8_t)((uint8_t)arg5);
-    ((struct o_100ed450_v12 *)eax)->f_4 = 1u;
-    ((struct o_100ed450_v12 *)eax)->f_c = (uint8_t)((uint8_t)arg4);
-    ((struct o_100ed450_v12 *)eax)->f_10 = arg1;
-    ((struct o_100ed450_v12 *)eax)->f_14 = (uint8_t)((uint8_t)arg2);
-    ((struct o_100ed450_v12 *)eax)->f_18 = 0x12u;
-    ((struct o_100ed450_v12 *)eax)->f_1c = (uint8_t)0u;
+    ((struct o_100ed450_v13 *)eax)->f_8 = arg3;
+    ((struct o_100ed450_v13 *)eax)->f_d = (uint8_t)((uint8_t)arg5);
+    ((struct o_100ed450_v13 *)eax)->f_4 = 1u;
+    ((struct o_100ed450_v13 *)eax)->f_c = (uint8_t)((uint8_t)arg4);
+    ((struct o_100ed450_v13 *)eax)->f_10 = arg1;
+    ((struct o_100ed450_v13 *)eax)->f_14 = (uint8_t)((uint8_t)arg2);
+    ((struct o_100ed450_v13 *)eax)->f_18 = 0x12u;
+    ((struct o_100ed450_v13 *)eax)->f_1c = (uint8_t)0u;
     *out_eax = eax;
     t4 = XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0x20u, (uintptr_t)0u);
     return ((uint32_t)t4 & 0xffffff00u) | 1u;

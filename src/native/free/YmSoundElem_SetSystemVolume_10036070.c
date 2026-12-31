@@ -5,7 +5,7 @@
 
 void YmSoundElem_SetSystemVolume(uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -39,6 +39,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     arg_0x4 = (uint32_t)(t4);
     pnx_esp = pnx_sp0_src - 0x0u;
     *out_edx = edx;
-    YmSoundElem__SetSystemVolume(t4, arg_0x4, &pnx_callee_st, &pnx_callee_top, 0u); return;
+    YmSoundElem__SetSystemVolume(t4, arg_0x4, pnx_callee_st, &pnx_callee_top, 0u); return;
     return;
 }

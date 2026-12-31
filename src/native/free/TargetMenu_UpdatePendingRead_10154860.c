@@ -55,7 +55,7 @@ void TargetMenu_UpdatePendingRead(struct o_10154860_0 *self, uintptr_t in_edx, u
 L_101548a8:;
     if (zf)
     {
-        *out_eax = (uint32_t)((uint32_t)((XI_AT(-4) TargetMenu_IndexOf_wrapper_shared_step((struct o_10154840_0 *)self, eax, out_ecx, out_edx, &pnx_callee_esi)), 0u));
+        *out_eax = (uint32_t)((uint32_t)((XI_AT(-12) TargetMenu_IndexOf_wrapper_shared_step((struct o_10154840_0 *)self, eax, out_ecx, out_edx, &pnx_callee_esi)), 0u));
         self->f_78 = 0u;
     }
 L_101548b4:;
@@ -68,10 +68,10 @@ L_10154879:;
     }
     t1 = self->f_84;
     t2 = self->f_7c;
-    t3 = Scene_GetTableValue(-16, 0x3fu, in_edx, out_edx);
+    t3 = Scene_GetTableValue(-24, 0x3fu, in_edx, out_edx);
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
-    t5 = (TextInputFiles_FileMngFindFileNumKind1(-32, g_10662dcc, t3, out_ecx, out_edx), 0u);
+    t5 = (TextInputFiles_FileMngFindFileNumKind1(-24, g_10662dcc, t3, out_ecx, out_edx), 0u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

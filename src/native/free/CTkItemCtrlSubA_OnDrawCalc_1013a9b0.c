@@ -17,7 +17,7 @@ extern void CTkItemCtrlSubA_do_GetWindowLocate(uintptr_t, uintptr_t, uintptr_t, 
 void CTkItemCtrlSubA_OnDrawCalc(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    (CTkItemCtrlSubA_do_GetWindowLocate(-4, (uintptr_t)((struct o_1013a9b0_2 *)(*out_ecx)), 0u, 0u, 0u, 0u, out_edx), 0u);
+    (CTkItemCtrlSubA_do_GetWindowLocate(-4, (uintptr_t)((struct o_10136cd0_v44 *)(*out_ecx)), 0u, 0u, 0u, 0u, out_edx), 0u);
     return;
 }
 

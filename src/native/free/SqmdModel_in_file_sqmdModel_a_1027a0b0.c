@@ -36,8 +36,8 @@ void SqmdModel_in_file_sqmdModel_a(struct o_1027a0b0_0 *param_1, uint32_t param_
             *out_eax = (uint32_t)((uint32_t)((uint32_t)(((int32_t)param_1->f_64) + (param_3 * 4))));
             return;
         default:
-            *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
-            *out_eax = sq_debug_printf(-12, (uintptr_t)(&g_103b3cfc), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b3cfc));
+            *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
+            *out_eax = sq_debug_printf(-28, (uintptr_t)(&g_103b3cfc), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b3cfc));
             *out_eax = 0;
             return;
     }

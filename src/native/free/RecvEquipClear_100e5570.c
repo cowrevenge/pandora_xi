@@ -3,7 +3,7 @@
 #include "RecvEquipClear_100e5570.h"
 #include "send_0x051_equipset_set_100e5420.h"
 
-void RecvEquipClear(uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t RecvEquipClear(uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -34,8 +34,8 @@ L_100e5581: ;
     xi_st32(pnx_sp0 + (-136), (uint32_t)(0x10u));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x8cu);
-    t1 = send_0x051_equipset_set(XI_CAST(unsigned char *, (*out_ecx)), 0x10u, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), eax, edx, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = send_0x051_equipset_set(XI_CAST(unsigned char *, (*out_ecx)), 0x10u, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), eax, edx, (pnx_sp0_src - 0x8cu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     *out_edx = t2;
-    return;
+    return t1;
 }

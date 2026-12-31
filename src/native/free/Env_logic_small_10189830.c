@@ -9,7 +9,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void Env_logic_small(uint32_t *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t Env_logic_small(uint32_t *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d1;
     uint32_t t2;
@@ -21,7 +21,7 @@ void Env_logic_small(uint32_t *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_e
     t3 = (uint32_t)(*out_edx);
     *arg1 = (uint32_t)(arg3 + t2);
     *out_edx = t3;
-    return;
+    return (uint32_t)(arg3 + t2);
 }
 
 #undef free_ftol_10311c6c

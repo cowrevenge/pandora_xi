@@ -16,7 +16,7 @@ void gcPMsgDbg_do_fgets(uint32_t *param_1, uint32_t param_2, uint32_t pnx_sp0_sr
     int iVar2;
     uint32_t pcVar3;
     uint32_t pcVar4;
-    iVar2 = fn_10313fa8((*out_edx), (*out_ecx), (*out_eax), (*out_eax), 0u, (*out_ecx), (*out_edx), (pnx_esp - 0x10u), &pnx_callee_ecx);
+    iVar2 = fn_10313fa8((*out_edx), (*out_ecx), (*out_eax), (*out_eax), 0u, (*out_ecx), (*out_edx), (pnx_sp0_src - 0x14u), &pnx_callee_ecx);
       if (iVar2 == 0) {
         *out_eax = (uint32_t)((uint32_t)0x0); return;
       }

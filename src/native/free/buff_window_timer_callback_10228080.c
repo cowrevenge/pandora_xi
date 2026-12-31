@@ -8,13 +8,13 @@
 #include "fn_10312031_10312031.h"
 #include "ntGameTimeGet_101039e0.h"
 
-void buff_window_timer_callback(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t buff_window_timer_callback(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x38u;
@@ -195,7 +195,7 @@ E_1022816d:
                         xi_st32(pnx_sp0 + (-56), (uint32_t)(arg3 + 0xeu));
                         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
                         *out_edx = arg3 + 0xeu;
-                        t20 = draw_string_centred((*out_ecx), XI_CAST(unsigned char *, arg3 + 0xeu), arg4 + 0x14u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0x80808080u, 0x3f59999au, 0x3f59999au, 1u, xi_ld32(pnx_sp0 + (-28)), xi_ld32(pnx_sp0 + (-24)), 0u, edx, esi, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, esi, (pnx_esp - 0x28u), arg3 + 0xeu, arg4 + 0x14u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0x3f59999au, 0x3f59999au, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                        t20 = draw_string_centred(0u, (*out_ecx), 0x80808080u, 0x3f59999au, 1u, 0x3f59999au, 0x3f59999au, 1u, xi_ld32(pnx_sp0 + (-28)), xi_ld32(pnx_sp0 + (-24)), 0u, edx, esi, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, esi, (pnx_esp - 0x28u), arg3 + 0xeu, arg4 + 0x14u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0x3f59999au, 0x3f59999au, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                         t21 = (*out_edx);
                         eax = t20;
                         edx = t21;
@@ -212,7 +212,7 @@ E_102281a3:
     *out_esi = loc_18;
     *out_edi = loc_1c;
     *out_edx = edx;
-    return;
+    return eax;
 L_1022811a: ;
 E_1022811a:
     if ((int32_t)ecx < 3600) goto L_1022813d;

@@ -16,54 +16,54 @@ uintptr_t ElemCurve_Evaluate(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ea
     {
         case 1:
             eax = in_eax;
-            self = (uintptr_t)(((struct o_10054500_1 *)((unsigned char *)in_ecx - XI_BY(56, 64))));
+            self = (uintptr_t)(((struct o_10054500_1 *)((unsigned char *)in_ecx - XI_BY(56, 60))));
             goto E_10054519;
         case 2:
             eax = in_eax;
-            self = (uintptr_t)(((struct o_10054500_1 *)((unsigned char *)in_ecx - XI_BY(56, 64))));
+            self = (uintptr_t)(((struct o_10054500_1 *)((unsigned char *)in_ecx - XI_BY(56, 60))));
             goto E_10054523;
         case 3:
             eax = in_eax;
-            self = (uintptr_t)(((struct o_10054500_1 *)((unsigned char *)in_ecx - XI_BY(56, 64))));
+            self = (uintptr_t)(((struct o_10054500_1 *)((unsigned char *)in_ecx - XI_BY(56, 60))));
             goto E_10054534;
         case 4:
             eax = in_eax;
-            self = (uintptr_t)(((struct o_10054500_1 *)((unsigned char *)in_ecx - XI_BY(56, 64))));
+            self = (uintptr_t)(((struct o_10054500_1 *)((unsigned char *)in_ecx - XI_BY(56, 60))));
             goto E_1005453c;
         case 5:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_t3 *)(*out_edx));
             goto E_10054549;
         case 6:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_t3 *)(*out_edx));
             goto E_1005455a;
         case 7:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_t3 *)(*out_edx));
             goto E_1005455f;
         case 8:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_t3 *)(*out_edx));
             goto E_10054561;
         case 9:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_t3 *)(*out_edx));
             goto E_1005456e;
         case 10:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_t3 *)(*out_edx));
             goto E_1005457b;
         case 11:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10003710_t3 *)(*out_edx));
             goto E_10054581;
         default:
             break;
@@ -77,11 +77,11 @@ E_10054500:;
         d2 = (double)xi_as_f32((uint32_t)arg_0x4);
         if (!(d2 < ((double)g_103295d8)))
         {
-            eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+            eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
         }
         else
         {
-            eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+            eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
         E_10054534:;
             arg_0x4 = 0u;
         }
@@ -97,37 +97,37 @@ E_1005453c:;
     d4 = (double)arg_0x4;
     if (!(d3 < d4))
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d3, d4, (*pnx_top), 0u, in_fswx));
-        ecx = (uintptr_t)&((struct o_10054500_1 *)self)->f_38;
-        edx = (uintptr_t)((unsigned char *)self + 0x30u);
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d3, d4, (*pnx_top), 0u, in_fswx));
+        ecx = self + 0x38u;
+        edx = self + 0x30u;
         goto L_1005456e;
     }
-    eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d3, d4, (*pnx_top), 0u, in_fswx));
-    ecx = (uintptr_t)&((struct o_10054500_1 *)self)->f_38;
+    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d3, d4, (*pnx_top), 0u, in_fswx));
+    ecx = self + 0x38u;
 L_10054549:;
 E_10054549:;
     if (!(((double)((struct o_10054500_v43 *)ecx)->f_0) < ((double)g_1032961c)))
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10054500_v43 *)ecx)->f_0, (double)g_1032961c, (*pnx_top), 0u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10054500_v43 *)ecx)->f_0, (double)g_1032961c, (*pnx_top), 0u, in_fswx));
         edx = (uintptr_t)((struct o_10054500_v43 *)ecx);
     E_1005455f:;
         ecx = 0u;
     }
     else
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10054500_v43 *)ecx)->f_0, (double)g_1032961c, (*pnx_top), 0u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10054500_v43 *)ecx)->f_0, (double)g_1032961c, (*pnx_top), 0u, in_fswx));
         edx = (uintptr_t)((struct o_10054500_v43 *)ecx);
     E_1005455a:;
-        ecx = (uintptr_t)((float *)ecx + 2);
+        ecx = (uint32_t)ecx + 8u;
     }
 E_10054561:;
     d5 = (double)arg_0x4;
     if (((double)(*((float *)ecx))) < d5)
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)(*((float *)ecx)), d5, (*pnx_top), 0u, in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)(*((float *)ecx)), d5, (*pnx_top), 0u, in_fswx));
         goto L_10054549;
     }
-    eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)(*((float *)ecx)), d5, (*pnx_top), 0u, in_fswx));
+    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)(*((float *)ecx)), d5, (*pnx_top), 0u, in_fswx));
 L_1005456e:;
 E_1005456e:;
     if (((double)(*((float *)edx))) != ((double)(*((float *)ecx))))
@@ -136,12 +136,12 @@ E_1005456e:;
     }
 E_1005457b:;
     *out_edx = edx;
-    xi_fpush(pnx_st, pnx_top, (double)((struct o_10054500_v64 *)ecx)->f_4);
+    xi_fpush(pnx_st, pnx_top, (double)((struct o_100277c0_0 *)ecx)->f_4);
     return eax;
 L_10054581:;
 E_10054581:;
-    *out_edx = (uintptr_t)((struct o_10054500_v66 *)edx);
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x4) - ((double)((struct o_10054500_v66 *)edx)->f_0)) / xi_fr(pnx_fcw, ((double)((struct o_10054500_v66 *)ecx)->f_0) - ((double)((struct o_10054500_v66 *)edx)->f_0))) * xi_fr(pnx_fcw, ((double)((struct o_10054500_v66 *)ecx)->f_4) - ((double)((struct o_10054500_v66 *)edx)->f_4))) + ((double)((struct o_10054500_v66 *)edx)->f_4)));
+    *out_edx = (uintptr_t)((struct o_10026f50_0 *)edx);
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x4) - ((double)((struct o_10026f50_0 *)edx)->f_0)) / xi_fr(pnx_fcw, ((double)((struct o_10026f50_0 *)ecx)->f_0) - ((double)((struct o_10026f50_0 *)edx)->f_0))) * xi_fr(pnx_fcw, ((double)((struct o_10026f50_0 *)ecx)->f_4) - ((double)((struct o_10026f50_0 *)edx)->f_4))) + ((double)((struct o_10026f50_0 *)edx)->f_4)));
     return eax;
     return eax;
 }

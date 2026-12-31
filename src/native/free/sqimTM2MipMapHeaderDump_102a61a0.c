@@ -14,7 +14,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void sqimTM2MipMapHeaderDump(uint32_t pnx_entry, void *self, struct o_102a61a0_2 *arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, struct o_10003710_v53 *machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t sqimTM2MipMapHeaderDump(uint32_t pnx_entry, void *self, struct o_102a61a0_2 *arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, struct o_10001e70_v183 *machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -174,7 +174,7 @@ E_102a61d0:;
         *out_ecx = ecx;
         *out_edx = *((uint32_t *)edi);
         t10 = *((uint32_t *)edi);
-        t11 = sq_debug_printf(-28, (uintptr_t)(&g_103be0d0), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be0d0), (uintptr_t)esi, (uintptr_t)t10);
+        t11 = sq_debug_printf(-28, (uintptr_t)(&g_103be0d0), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be0d0));
         t12 = (*out_ecx);
         t13 = (*out_edx);
         eax = t11;
@@ -193,7 +193,7 @@ E_102a61f9:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef sq_debug_printf
@@ -202,4 +202,4 @@ E_102a61f9:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqimTM2MipMapHeaderDump(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a11) sqimTM2MipMapHeaderDump(((a0) == 0x102a61adu ? 1u : (a0) == 0x102a61c0u ? 2u : (a0) == 0x102a61d0u ? 3u : (a0) == 0x102a61ddu ? 4u : (a0) == 0x102a61e0u ? 5u : (a0) == 0x102a61eeu ? 6u : (a0) == 0x102a61f9u ? 7u : 0u), (void *)(uintptr_t)(a1), (struct o_102a61a0_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (struct o_10003710_v53 *)(uintptr_t)(a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define sqimTM2MipMapHeaderDump(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a11) sqimTM2MipMapHeaderDump(((a0) == 0x102a61adu ? 1u : (a0) == 0x102a61c0u ? 2u : (a0) == 0x102a61d0u ? 3u : (a0) == 0x102a61ddu ? 4u : (a0) == 0x102a61e0u ? 5u : (a0) == 0x102a61eeu ? 6u : (a0) == 0x102a61f9u ? 7u : 0u), (void *)(uintptr_t)(a1), (struct o_102a61a0_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (struct o_10001e70_v183 *)(uintptr_t)(a9), (a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))

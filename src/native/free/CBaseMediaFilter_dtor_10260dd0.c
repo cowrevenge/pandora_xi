@@ -3,7 +3,7 @@
 #include "CBaseMediaFilter_dtor_10260dd0.h"
 #include "CBaseObject_dtor_10265980.h"
 
-void CBaseMediaFilter_dtor(uint32_t pnx_entry, struct o_10260dd0_1 *self, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, struct o_10260dd0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t CBaseMediaFilter_dtor(uint32_t pnx_entry, struct o_10260dd0_1 *self, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, struct o_10260dd0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -28,7 +28,7 @@ void CBaseMediaFilter_dtor(uint32_t pnx_entry, struct o_10260dd0_1 *self, uint32
     uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
-    uintptr_t t4;
+    uint32_t t4;
     uint32_t t5;
     uintptr_t t6;
     switch (pnx_entry)
@@ -92,7 +92,7 @@ E_10260e09:;
     *in_fs_base = t6;
     *out_esi = in_esi;
     *out_edx = t5;
-    return;
+    return t4;
 }
 
 #undef l_10

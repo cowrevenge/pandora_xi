@@ -20,7 +20,7 @@
 #include "free_ftol_10311c6c_10311c6c.h"
 #include "mouse_wheel_mode_is_camera_1025e070.h"
 
-void CApp_RunMainLoop_step_call_ImmGetVirtualKey(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CApp_RunMainLoop_step_call_ImmGetVirtualKey(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -623,7 +623,7 @@ E_10001877:
     case 0x10001affu: eax = arg2 - 0x200u; goto L_10001aff;
     default: XI_TRAP(0x10001877u, "switch");
     }
-    return;
+    return 0;
 L_10001816: ;
 E_10001816:
     if (arg2 - 0x281u > 5u)
@@ -647,7 +647,7 @@ E_10001821:
     case 0x10001affu: eax = arg2 - 0x281u; edx = in_edx; loc_30 = in_ebx; loc_34 = in_ebp; loc_38 = in_esi; loc_3c = in_edi; goto L_10001aff;
     default: XI_TRAP(0x10001821u, "switch");
     }
-    return;
+    return 0;
 L_10001828: ;
 E_10001828:
     if ((XI_GLOBAL(uint32_t, 0x10662d40u)) == 0u)
@@ -770,7 +770,7 @@ E_10001887:
     *out_edi = xi_ld32(pnx_sp0 + (-60));
     *out_ebp = xi_ld32(pnx_sp0 + (-52));
     *out_edx = t52;
-    return;
+    return t51;
 L_1000189b: ;
 E_1000189b:
     t53 = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
@@ -980,14 +980,14 @@ E_10001a6a:
     t103 = CTkMouse_OnTrgButtons(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), ebx, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t104 = (*out_edx);
     xi_st32(pnx_sp0 + (-64), (uint32_t)(1u));
-    t105 = (CTkMouse_SetDrawStatus(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), 1u, ebx, t104, esi, ebx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t105 = CTkMouse_SetDrawStatus(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), 1u, ebx, t104, esi, ebx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t106 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-48));
     *out_esi = xi_ld32(pnx_sp0 + (-56));
     *out_edi = xi_ld32(pnx_sp0 + (-60));
     *out_ebp = xi_ld32(pnx_sp0 + (-52));
     *out_edx = t106;
-    return;
+    return t105;
 L_10001a95: ;
 E_10001a95:
     *out_eax = arg2 - 0x200u;
@@ -1000,7 +1000,7 @@ E_10001a95:
     *out_edi = xi_ld32(pnx_sp0 + (-60));
     *out_ebp = xi_ld32(pnx_sp0 + (-52));
     *out_edx = t47;
-    return;
+    return t46;
 L_10001aa8: ;
 E_10001aa8:
     *out_eax = arg2 - 0x200u;
@@ -1013,7 +1013,7 @@ E_10001aa8:
     *out_edi = xi_ld32(pnx_sp0 + (-60));
     *out_ebp = xi_ld32(pnx_sp0 + (-52));
     *out_edx = t45;
-    return;
+    return t44;
 L_10001abb: ;
 E_10001abb:
     *out_eax = arg2 - 0x200u;
@@ -1026,7 +1026,7 @@ E_10001abb:
     *out_edi = xi_ld32(pnx_sp0 + (-60));
     *out_ebp = xi_ld32(pnx_sp0 + (-52));
     *out_edx = t43;
-    return;
+    return t42;
 L_10001ace: ;
 E_10001ace:
     *out_eax = arg2 - 0x200u;
@@ -1039,7 +1039,7 @@ E_10001ace:
     *out_edi = xi_ld32(pnx_sp0 + (-60));
     *out_ebp = xi_ld32(pnx_sp0 + (-52));
     *out_edx = t41;
-    return;
+    return t40;
 L_10001ae1: ;
 E_10001ae1:
     *out_eax = arg2 - 0x200u;
@@ -1052,7 +1052,7 @@ E_10001ae1:
     *out_edi = xi_ld32(pnx_sp0 + (-60));
     *out_ebp = xi_ld32(pnx_sp0 + (-52));
     *out_edx = t39;
-    return;
+    return t38;
 L_10001af4: ;
 E_10001af4:
     *out_eax = arg2 - 0x200u;
@@ -1073,5 +1073,5 @@ E_10001aff:
     *out_edi = loc_3c;
     *out_ebp = loc_34;
     *out_edx = edx;
-    return;
+    return eax;
 }

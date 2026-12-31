@@ -43,12 +43,12 @@ void CTkDrawMessageWindow_fn_10161c20(struct o_10161c20_0 *self, uintptr_t in_ed
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    struct o_10161c20_v0 *t1;
+    struct o_10161850_1 *t1;
     uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    struct o_10161c20_v0 *t6;
+    struct o_10161850_1 *t6;
     uint32_t t7;
     uintptr_t t8;
     t1 = self->f_18;
@@ -56,12 +56,12 @@ void CTkDrawMessageWindow_fn_10161c20(struct o_10161c20_0 *self, uintptr_t in_ed
     *out_eax = (uintptr_t)t1;
     t2 = FsBufferedLog_open((struct o_1018ebc0_0 *)t1->f_64044, in_edx, out_edx);
     t3 = (*out_edx);
-    t4 = CTkMsgWinData_StoreLogString(-20, (uintptr_t)self->f_18, 8u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, t3, 0u, out_eax, &pnx_callee_ecx, out_edx, 0u, 0u, 0u, 8u);
+    t4 = CTkMsgWinData_StoreLogString(-24, (uintptr_t)self->f_18, 0u, 8u, 0u, 0u, 0u, 0u, 0u, 0u, t3, 0u, out_eax, &pnx_callee_ecx, out_edx, 8u, 0u, 0u, 0u);
     t5 = (*out_edx);
     t6 = self->f_18;
     self->f_5c = t4;
     *out_edx = t5;
-    t7 = ((uint32_t)FsBufferedLog_close(-4, (uintptr_t)t6->f_64044, t4, out_eax));
+    t7 = ((uint32_t)FsBufferedLog_close(-8, (uintptr_t)t6->f_64044, t4, out_eax));
     t8 = (*out_edx);
     *out_edx = t8;
     CTkDrawMessageWindow_fn_10162d60(-4, (uintptr_t)self, t8, &pnx_callee_ecx, out_edx);

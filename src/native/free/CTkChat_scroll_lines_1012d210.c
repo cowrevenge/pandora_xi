@@ -54,7 +54,7 @@ L_1012d282: ;
     }
 L_1012d290: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = FsAcquaintanceContainer_getCurrentTellPersonIndex(edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = FsAcquaintanceContainer_getCurrentTellPersonIndex(edx, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     xi_st16(self + (20), (uint16_t)((uint16_t)t5));
 L_1012d29b: ;
     return (uint32_t)(eax);

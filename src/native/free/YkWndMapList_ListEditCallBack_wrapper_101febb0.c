@@ -1,31 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101febb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101febb0 */
+#define XI_TYPED
 #include "YkWndMapList_ListEditCallBack_wrapper_101febb0.h"
-#include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "YkWndMapList_ListEditCallBack_101fd1f0.h"
 
-uint32_t YkWndMapList_ListEditCallBack_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: CTkMoneyCtrl_fn_10037b90 */
+#ifdef XI_JUDGE32
+#include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
+#ifdef XI_STACK
+#define CTkMoneyCtrl_fn_10037b90(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkMoneyCtrl_fn_10037b90)((struct CTkMoneyCtrl *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#else
+#define CTkMoneyCtrl_fn_10037b90(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkMoneyCtrl_fn_10037b90)((struct CTkMoneyCtrl *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#endif
+#else
+extern uintptr_t CTkMoneyCtrl_fn_10037b90(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+#define CTkMoneyCtrl_fn_10037b90(sp, ...) (CTkMoneyCtrl_fn_10037b90)(__VA_ARGS__)
+#endif
+uintptr_t YkWndMapList_ListEditCallBack_wrapper(uintptr_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    if ((uint8_t)arg2 == 0u) goto L_101febe6;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    double pnx_callee_st[8] = {0.0};
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t t1;
+    struct o_101fd100_v10 *t2;
+    struct o_101fd100_v10 *t3;
+    if (((uint8_t)arg2) == 0u)
+    {
+        goto L_101febe6;
+    }
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (YkWndMapList_ListEditCallBack(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663aacu))), arg1, 1u, (pnx_esp - 0xcu)), 0u);
-    t1 = (*out_edx);
-    t2 = (XI_GLOBAL(uint32_t, 0x10663ab4u));
-    xi_st8(XI_PTR(unsigned char *, t2) + (16), (uint8_t)(1u));
-    xi_st8(XI_PTR(unsigned char *, t2) + (18), (uint8_t)(1u));
-    t3 = (XI_GLOBAL(uint32_t, 0x10663ab4u));
-    xi_st8(XI_PTR(unsigned char *, t3) + (17), (uint8_t)(0xffu));
+    ((XI_AT(-12) YkWndMapList_ListEditCallBack((struct o_101fd1f0_0 *)g_10663aac, arg1, 1u)), 0u);
+    t1 = (uint32_t)(*out_edx);
+    t2 = g_10663ab4;
+    t2->f_10 = (uint8_t)1u;
+    t2->f_12 = (uint8_t)1u;
+    t3 = g_10663ab4;
+    t3->f_11 = (uint8_t)0xffu;
     *out_edx = t1;
-    return (uint32_t)(CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t3), t1, 0u, pnx_esp, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
-L_101febe6: ;
+    return CTkMoneyCtrl_fn_10037b90(0, (uintptr_t)t3, t1, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
+L_101febe6:;
     return in_eax;
 }
+
+#undef CTkMoneyCtrl_fn_10037b90
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndMapList_ListEditCallBack_wrapper(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) YkWndMapList_ListEditCallBack_wrapper((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))))

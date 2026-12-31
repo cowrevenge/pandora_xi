@@ -17,8 +17,8 @@ void VCalibrate2_fn_10186db0(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out
     iVar2 = ((int)param_1) + 0x60;
     do
     {
-        ((XI_AT(-8) YmMldRes_Close(((void *)(*out_ecx)), (struct o_10186dd0_1 *)((struct o_10186d00_v4 *)iVar2), in_eax, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx)), pnx_callee_eax);
-        iVar2 = (uintptr_t)((((struct o_10186d00_v4 *)iVar2) + (1)));
+        (XI_AT(-20) YmMldRes_Close(((void *)(*out_ecx)), (struct o_10186dd0_1 *)((struct o_10183420_v1 *)iVar2), in_eax, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
+        iVar2 = (uintptr_t)((((struct o_10183420_v1 *)iVar2) + (1)));
         iVar1 = iVar1 + (-1);
     }
     while (iVar1 != 0);

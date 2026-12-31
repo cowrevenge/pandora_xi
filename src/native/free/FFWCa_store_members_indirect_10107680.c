@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "FFWCa_store_members_indirect_10107680.h"
 
-void FFWCa_store_members_indirect(struct o_1005e140_0 *param_1, uint32_t param_2)
+void FFWCa_store_members_indirect(struct o_1000c050_v3 *param_1, uint32_t param_2)
 {
     param_1->f_10 = param_2;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCa_store_members_indirect(a0, a1) FFWCa_store_members_indirect((struct o_1005e140_0 *)(uintptr_t)(a0), (a1))
+#define FFWCa_store_members_indirect(a0, a1) FFWCa_store_members_indirect((struct o_1000c050_v3 *)(uintptr_t)(a0), (a1))

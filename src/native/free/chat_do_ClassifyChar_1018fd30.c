@@ -53,7 +53,7 @@ L_1018fd4e: ;
     *out_ecx = t3;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = Text_ClassifyChar(t3, t2, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = Text_ClassifyChar(t3, t2, edx, (pnx_sp0_src - 0x1cu), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == 3u)

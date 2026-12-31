@@ -27,30 +27,30 @@ uintptr_t CTkMenuMng_AddResourceMenu(struct o_1015df80_0 *self, uintptr_t arg1, 
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax = in_eax;
-    uintptr_t edx;
-    struct o_1015df80_t3 *esi;
-    struct o_1015df80_t3 *t1;
-    uintptr_t t2;
-    struct o_1015df80_t3 *t3;
-    uintptr_t t4;
-    uintptr_t t5;
-    uintptr_t t6;
-    t1 = ((struct o_1015df80_t3 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(0x68u), &pnx_callee_eax, &pnx_callee_ecx, out_edx)));
-    t2 = *out_edx;
+    uint32_t edx;
+    struct o_10025060_3 *esi;
+    struct o_10025060_3 *t1;
+    uint32_t t2;
+    struct o_10025060_3 *t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    t1 = ((struct o_10025060_3 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(0x68u), &pnx_callee_eax, &pnx_callee_ecx, out_edx)));
+    t2 = (uint32_t)(*out_edx);
     if (t1 != 0)
     {
         eax = (uintptr_t)t1;
         edx = t2;
         *out_edx = edx;
-        t3 = (CTkMenuData_ctor((struct o_1011aeb0_0 *)((struct o_1015df80_t3 *)eax), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_1015df80_t3 *)pnx_callee_eax));
-        t4 = *out_edx;
+        t3 = (CTkMenuData_ctor((struct o_1011aeb0_0 *)((struct o_10025060_3 *)eax), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_10025060_3 *)pnx_callee_eax));
+        t4 = (uint32_t)(*out_edx);
         if (t3 != 0)
         {
             edx = t4;
             esi = t3;
             *out_edx = edx;
-            t5 = CTkMenuData_Store(-16, 0x0u, (uintptr_t)esi, arg1, in_ebp, in_ebx, in_edi, edx, (uintptr_t)esi, in_ebp, in_ebx, in_edi, (uintptr_t)esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-            t6 = *out_edx;
+            t5 = ((uint32_t)CTkMenuData_Store(-16, 0x0u, (uintptr_t)esi, arg1, in_ebp, in_ebx, in_edi, edx, (uintptr_t)esi, in_ebp, in_ebx, in_edi, (uintptr_t)esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t6 = (uint32_t)(*out_edx);
             ((XI_AT(-16) CTkMenuMng_fn_10126480((struct o_10126480_0 *)(&self->f_1c), (uintptr_t)esi, out_edx)), 0u);
         }
     }

@@ -23,7 +23,7 @@ uint32_t t1;
     t4 = (*out_edx);
     *out_edx = t4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = sqMemFree(t1, 0x103b24f4u, 0x1edu, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = sqMemFree(t1, 0x103b24f4u, 0x1edu, 0u, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
     *out_edx = t6;

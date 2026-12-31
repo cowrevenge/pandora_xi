@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CBaseFilter_StreamTime_10261730.h"
 
-uintptr_t CBaseFilter_StreamTime(struct o_10261730_0 *self, struct o_10065dc0_0 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t CBaseFilter_StreamTime(struct o_10261730_0 *self, struct o_10056160_v51 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -21,9 +21,9 @@ uintptr_t CBaseFilter_StreamTime(struct o_10261730_0 *self, struct o_10065dc0_0 
     }
     return 0x80040213u;
 L_10261745:;
-    *out_eax = (uintptr_t)((struct o_n7874 **)eax);
+    *out_eax = (uintptr_t)((struct o_n16295 **)eax);
     *out_edx = in_edx;
-    t1 = XI_CALL_AT(-8, (uintptr_t)(*((struct o_n7874 **)eax))->f_c, 0x10u, (uintptr_t)(*((struct o_n7874 **)eax)), (uintptr_t)in_edx, (uintptr_t)((struct o_n7874 **)eax), 2u, (uintptr_t)((struct o_n7874 **)eax), (uintptr_t)arg1);
+    t1 = XI_CALL_AT(-8, (uintptr_t)(*((struct o_n16295 **)eax))->f_c, 0x10u, (uintptr_t)(*((struct o_n16295 **)eax)), (uintptr_t)in_edx, (uintptr_t)((struct o_n16295 **)eax), 2u, (uintptr_t)((struct o_n16295 **)eax), (uintptr_t)arg1);
     t2 = (uint32_t)(*out_edx);
     if (((int32_t)t1) < 0)
     {
@@ -48,4 +48,4 @@ L_10261745:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseFilter_StreamTime(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) CBaseFilter_StreamTime((struct o_10261730_0 *)(uintptr_t)(a0), (struct o_10065dc0_0 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define CBaseFilter_StreamTime(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) CBaseFilter_StreamTime((struct o_10261730_0 *)(uintptr_t)(a0), (struct o_10056160_v51 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

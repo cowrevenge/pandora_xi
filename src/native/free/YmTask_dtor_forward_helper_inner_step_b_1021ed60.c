@@ -8,7 +8,7 @@ void YmTask_dtor_forward_helper_inner_step_b(uintptr_t *out_eax, uintptr_t *out_
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = CTkMenuMng_OnCalc_shared_step((uint32_t)(*out_eax), out_edx);
+    *out_eax = CTkMenuMng_OnCalc_shared_step((*out_eax), out_edx);
     if (g_10666e84 != 0)
     {
         *out_eax = (XI_AT(-8) operator_delete((uintptr_t)g_10666e84, out_eax, &pnx_callee_ecx));

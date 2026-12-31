@@ -18,13 +18,13 @@ void FsKeyboard_is_plain_key_down_wrapper_a(uint32_t param_1, uint32_t in_esi, u
 {
     XI_ENTER
     char cVar1;
-    cVar1 = ((uint32_t)FsKeyboard_is_plain_key_down(-12, 0x1d, param_1, (*out_edx), out_edx));
+    cVar1 = ((uint32_t)FsKeyboard_is_plain_key_down(-16, 0x1d, param_1, (*out_edx), out_edx));
     if (cVar1 == '\0')
     {
-        cVar1 = ((uint32_t)FsKeyboard_is_plain_key_down(-12, 157u, in_esi, (*out_edx), out_edx));
+        cVar1 = ((uint32_t)FsKeyboard_is_plain_key_down(-16, 157u, in_esi, (*out_edx), out_edx));
         if (cVar1 == '\0')
         {
-            cVar1 = ((uint32_t)FsKeyboard_is_plain_key_down(-12, 29u, in_esi, (*out_edx), out_edx));
+            cVar1 = ((uint32_t)FsKeyboard_is_plain_key_down(-16, 29u, in_esi, (*out_edx), out_edx));
             if (cVar1 == '\0')
             {
                 *out_eax = 0;

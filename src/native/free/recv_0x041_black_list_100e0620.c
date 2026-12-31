@@ -4,7 +4,7 @@
 #include "gcInitBlack_do_game_do_FindByNormalizedName_shared_step_100e0680.h"
 #include "gcInitBlack_shared_step_100e05c0.h"
 
-void recv_0x041_black_list(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t recv_0x041_black_list(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -72,5 +72,5 @@ L_100e0644: ;
         xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108184), (uint8_t)((uint8_t)eax));
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

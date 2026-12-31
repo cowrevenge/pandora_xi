@@ -36,7 +36,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     t3 = (XI_GLOBAL(uint32_t, 0x105781f8u));
     pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, t3 + 0x20u), 1u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t4 = KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, t3 + 0x20u), 1u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     (KaListBox_DisableDrawCursor((uint32_t)(uintptr_t)(self)), 0u);
     self->field_0x90 = (uint32_t)(0u);

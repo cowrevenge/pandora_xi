@@ -7,7 +7,7 @@ uint32_t fs_free_owned_pointer_thunk_on_static_object_p(uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t result;
-    result = ((XI_AT(-4) fs_free_owned_pointer(&g_105784e8, 0u, out_edx)), 0u);
+    result = ((XI_AT(-4) fs_free_owned_pointer((uintptr_t *)(&g_105784e8), 0u, out_edx)), 0u);
     return result;
     return 0u;
 }

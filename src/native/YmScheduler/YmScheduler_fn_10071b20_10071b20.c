@@ -29,7 +29,7 @@ uintptr_t YmScheduler_fn_10071b20(struct o_10071b20_0 *self, uint32_t arg1, uint
     t1 = (KzAfb_deleting_dtor_noop_helper(), 0u);
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (XI_AT(-4) YmScheduler_dtor((struct o_10071a40_0 *)self, t1, (*out_edx), out_edx));
+    t3 = (XI_AT(-8) YmScheduler_dtor((struct o_10071a40_0 *)self, t1, (*out_edx), out_edx));
     t4 = (uint32_t)(*out_ecx);
     t5 = (*out_edx);
     if (!(arg1 & 1u))

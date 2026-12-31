@@ -30,7 +30,7 @@ void KaListBox_do_player_is_on_chocobo(uintptr_t param_1, uintptr_t *out_eax, ui
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     char cVar1;
     uintptr_t uVar2;
@@ -62,7 +62,7 @@ void KaListBox_do_player_is_on_chocobo(uintptr_t param_1, uintptr_t *out_eax, ui
             uVar2 = KmItem_fn_100fc160();
             if (((uint32_t)uVar2 & 0x100) == 0)
             {
-                iVar3 = ((uint32_t)menu_abisortw_DrawStr_shared_step(-16, (uintptr_t)(&g_10667044), param_1, 0, 0, 0, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx));
+                iVar3 = ((uint32_t)menu_abisortw_DrawStr_shared_step(-16, (uintptr_t)(&g_10667044), param_1, 0, 0, 0, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx));
                 *out_eax = (uint32_t)(iVar3 != 0);
                 return;
             }

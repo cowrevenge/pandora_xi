@@ -91,7 +91,7 @@ L_10017427: ;
     pnx_esp = pnx_sp0_src - 0x8u;
     t22 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t21) + (0))) + (304))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t21) + (0))), (uint32_t)(uintptr_t)(t21), 0x44u);
     t23 = (*out_edx);
-    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 2u, 2u, 0x10350748u, 0x14u, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0x14u, 2u, 2u, 0x10350748u, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     arg_0x8 = (uint32_t)(eax + 1u);
     if ((int32_t)(eax + 1u) < 255)
     {

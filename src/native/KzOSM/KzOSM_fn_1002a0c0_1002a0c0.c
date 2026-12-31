@@ -30,7 +30,7 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = Skel_ClearMarks(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u), (pnx_esp - 0x4u));
+    t1 = Skel_ClearMarks(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u), (pnx_sp0_src - 0xcu));
     t2 = (*out_edx);
     if ((uint8_t)t1 == 0u) goto L_1002a124;
     edx = t2;

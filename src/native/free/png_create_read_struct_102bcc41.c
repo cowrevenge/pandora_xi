@@ -14,7 +14,7 @@
 extern uintptr_t png_create_read_struct_2(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define png_create_read_struct_2(sp, ...) (png_create_read_struct_2)(__VA_ARGS__)
 #endif
-void png_create_read_struct(uint32_t pnx_entry, void *self, uintptr_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_eax, uint32_t in_edx, uintptr_t in_esi)
+void png_create_read_struct(uint32_t pnx_entry, void *self, uint32_t arg4, uintptr_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_eax, uint32_t in_edx, uintptr_t in_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -40,4 +40,4 @@ E_102bcc5b:;
 #undef png_create_read_struct_2
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_create_read_struct(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a9) png_create_read_struct(((a0) == 0x102bcc5bu ? 1u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8)))
+#define png_create_read_struct(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a9) png_create_read_struct(((a0) == 0x102bcc5bu ? 1u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8)))

@@ -9,7 +9,7 @@ uint32_t CharMakeProcess_shared_step(uintptr_t *out_ecx)
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    uintptr_t ecx = g_10662db8;
+    uintptr_t ecx = (uintptr_t)g_10662db8;
     if (ecx == 0)
     {
         return 0xFFFFFFFFu;

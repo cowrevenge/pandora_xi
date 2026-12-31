@@ -52,7 +52,7 @@ void sqimImageTIFFRead_in_file_sqimImageTIFF(void *self, uintptr_t in_edi, uintp
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t2 = ((struct o_102a8010_5 *)arg_0x4);
-    t3 = ((XI_AT(-24) SqMem_AllocZeroed(t1, 1u, (uintptr_t)(&g_103be434), 0x36cu, 0u, ebx, edi, esi, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+    t3 = ((XI_AT(-40) SqMem_AllocZeroed(t1, 1u, (uintptr_t)(&g_103be434), 0x36cu, 0u, ebx, edi, esi, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
     a_4 = t2->f_0;

@@ -20,11 +20,11 @@ void YmVuLineProgElem_YmVuLineProgElem_ctor(struct o_10052bc0_0 *param_1, uintpt
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    (CMoElem_Constructor(-4, (uintptr_t)param_1, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+    (CMoElem_Constructor(-8, (uintptr_t)param_1, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
     param_1->f_198 = 0;
     param_1->f_1d4 = 0;
     param_1->f_1da = (uint16_t)0;
-    param_1->f_0 = (struct o_10047520_v6 *)c_1032b178;
+    param_1->f_0 = (struct o_10037ac0_v73 *)c_1032b178;
     param_1->f_176 = (uint16_t)0x1e8;
     *out_eax = (uintptr_t)param_1;
     return;

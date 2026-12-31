@@ -46,7 +46,7 @@ L_100f4f7d: ;
         {
             eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (156));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            (fn_10312eed((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0u, 0u, 0u, in_edx, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+            fn_10312eed((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0u, 0u, 0u, in_edx, 0u, 0u, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
             xi_st32(XI_PTR(unsigned char *, arg1) + (156), (uint32_t)(0u));
         }
         t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (172));

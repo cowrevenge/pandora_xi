@@ -16,7 +16,7 @@
 extern void SceneCamera_SetCameraEntry(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define SceneCamera_SetCameraEntry(sp, ...) (SceneCamera_SetCameraEntry)(__VA_ARGS__)
 #endif
-void StAvatarScene_do_SetCursorIfInRange(uint32_t arg1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t StAvatarScene_do_SetCursorIfInRange(uint32_t arg1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_af = 0u;
@@ -34,8 +34,8 @@ void StAvatarScene_do_SetCursorIfInRange(uint32_t arg1, uintptr_t *out_eax, uint
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    struct o_10273180_v31 *t12;
-    uint32_t t13;
+    struct o_10273180_v32 *t12;
+    uintptr_t t13;
     uintptr_t t14;
     uint32_t t15;
     uint32_t t16;
@@ -77,16 +77,16 @@ void StAvatarScene_do_SetCursorIfInRange(uint32_t arg1, uintptr_t *out_eax, uint
     {
         goto L_10273203;
     }
-    t4 = ((uint32_t *)&g_1099b13c.p_78)[(int32_t)((uint32_t)edx)];
+    t4 = g_1099b1b4[(int32_t)((uint32_t)edx)];
     *out_eax = t4;
     t5 = (SqsnScene_SetCursorIfInRange((struct o_1028f4c0_0 *)(&g_1099b13c), t4), 0u);
     eax = t5;
     esi = 0u;
 L_102731df:;
-    t6 = ((uint32_t *)&g_1099b13c.p_78)[(int32_t)((uint32_t)g_1099b0f4)];
+    t6 = g_1099b1b4[(int32_t)((uint32_t)g_1099b0f4)];
     *out_eax = eax;
     *out_edx = t6;
-    t7 = (SqsnScene_SetEntryField8((struct o_1028ec50_0 *)(&g_1099b13c), esi, t6), 0u);
+    t7 = (SqsnScene_SetEntryField8((struct o_1028ec10_0 *)(&g_1099b13c), esi, t6), 0u);
     t8 = (uint32_t)(*out_edx);
     if (((int32_t)(esi + 1u)) < 4)
     {
@@ -97,22 +97,22 @@ L_102731df:;
     eax = t7;
     edx = t8;
     *out_edx = (uint32_t)edx;
-    return;
+    return eax;
 L_10273203:;
     t9 = g_1099b0d8.f_0;
     *(uint32_t *)&g_1099b134 = 0u;
     t10 = ((uint32_t)t9 & 0xffff00ffu) | (((uint8_t)(((uint32_t)t9 >> 8u) | 1u)) << 8u);
     g_1099b0d8.f_0 = t10;
     t11 = (uintptr_t)(&g_1099b33c.a_0[(int32_t)((uint32_t)ecx)]);
-    t12 = &((struct o_1099b1d0 *)&g_1099b13c.p_94)->a_0[(int32_t)((uint32_t)ecx)];
+    t12 = &g_1099b1d0.a_0[(int32_t)((uint32_t)ecx)];
     *out_ecx = (uint32_t)ecx * 0xdu;
     *out_edx = (uintptr_t)t12;
     (SceneCamera_SetCameraEntry(-20, 6u, (uintptr_t)t12, t11, &pnx_callee_af, &pnx_callee_cf, out_eax, out_ecx, out_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (uint32_t)(*out_eax));
-    t13 = (uint32_t)(*out_ecx);
+    t13 = (*out_ecx);
     t14 = (*out_edx);
-    *out_eax = *((uint32_t *)&g_1099b13c.p_90);
+    *out_eax = g_1099b1cc;
     *out_edx = t14;
-    t15 = *((uint32_t *)&g_1099b13c.p_90);
+    t15 = g_1099b1cc;
     t16 = (SqsnScene_SetCursorIfInRange((struct o_1028f4c0_0 *)(&g_1099b13c), t15), 0u);
     t17 = (*out_edx);
     eax = t16;
@@ -121,7 +121,7 @@ L_10273203:;
 L_10273253:;
     *out_eax = eax;
     *out_edx = edx;
-    t18 = (SqsnScene_SetEntryField8((struct o_1028ec50_0 *)(&g_1099b13c), esi, *((uint32_t *)&g_1099b13c.p_90)), 0u);
+    t18 = (SqsnScene_SetEntryField8((struct o_1028ec10_0 *)(&g_1099b13c), esi, g_1099b1cc), 0u);
     t19 = (*out_edx);
     if (((int32_t)(esi + 1u)) < 4)
     {
@@ -133,7 +133,7 @@ L_10273253:;
     eax = t18;
     edx = t19;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef SceneCamera_SetCameraEntry

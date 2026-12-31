@@ -2,14 +2,14 @@
 #define XI_TYPED
 #include "menu_do_SetItem_shared_step_101612a0.h"
 
-uintptr_t menu_do_SetItem_shared_step(struct o_10161160_0 *self, uintptr_t arg1)
+uintptr_t menu_do_SetItem_shared_step(struct o_10056ce0_v72 *self, uintptr_t arg1)
 {
     uint32_t ecx;
-    if (self->f_1c == 0)
+    if (self->f_1c == 0u)
     {
         goto L_101612c1;
     }
-    ecx = (uint32_t)self->f_1c;
+    ecx = self->f_1c;
     if (((uint8_t)arg1) >= 0x20u)
     {
         goto L_101612c1;
@@ -21,4 +21,4 @@ L_101612c1:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_do_SetItem_shared_step(a0, a1) ((uint32_t)(uintptr_t)menu_do_SetItem_shared_step((struct o_10161160_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))
+#define menu_do_SetItem_shared_step(a0, a1) ((uint32_t)(uintptr_t)menu_do_SetItem_shared_step((struct o_10056ce0_v72 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

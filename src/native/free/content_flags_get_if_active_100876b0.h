@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t content_flags_get_if_active(uintptr_t in_eax);
+uintptr_t content_flags_get_if_active(uintptr_t in_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define content_flags_get_if_active(a0) content_flags_get_if_active((uintptr_t)(uintptr_t)(a0))
+#define content_flags_get_if_active(a0) ((uint32_t)(uintptr_t)content_flags_get_if_active((uintptr_t)(uintptr_t)(a0)))
 #endif

@@ -24,9 +24,9 @@ void YmScheduler_Open(uint32_t *param_1, uint32_t in_edi, uint32_t in_esi, uint3
         *(uint32_t *)((char *)(param_1) + 120u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 120u)) + param_1 + 0x50);
 ;
         *out_eax = YmScheduler_CalcTotalFrame(XI_CAST(unsigned char *, in_esi));
-        cVar1 = (YmSchedulerTask_YmSchedulerTask_call_helper_for_YmScheduler_Open(in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+        cVar1 = (YmSchedulerTask_YmSchedulerTask_call_helper_for_YmScheduler_Open(in_esi, (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
         if (cVar1 != '\0') {
-          *out_eax = YmScheduler_YmScheduler_Execute_UiP12CXiSchStatus(0u, XI_CAST(struct YmScheduler *, 0u), in_esi, 0u, 0u, in_edi, (*out_edx), in_esi, in_esi, (pnx_esp - 0xcu), out_eax, out_edx, &pnx_callee_esi);
+          *out_eax = YmScheduler_YmScheduler_Execute_UiP12CXiSchStatus(0u, XI_CAST(struct YmScheduler *, in_esi), 0u, 0u, (uint32_t)((*out_eax)), in_edi, (*out_edx), in_esi, in_esi, (pnx_sp0_src - 0x10u), out_eax, out_edx, &pnx_callee_esi);
         }
       }
       return;

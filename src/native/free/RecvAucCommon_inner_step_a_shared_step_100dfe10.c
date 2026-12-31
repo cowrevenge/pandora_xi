@@ -5,7 +5,7 @@
 #include "RecvAucCommon_inner_step_a_shared_step_inner_step_100dfef0.h"
 #include "RecvAucCommon_inner_step_a_shared_step_inner_step_a_100dfe60.h"
 
-void RecvAucCommon_inner_step_a_shared_step(struct o_100dfde0_6 *self, uint32_t arg1, struct o_100dfe10_2 *arg2, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void RecvAucCommon_inner_step_a_shared_step(struct o_1005fe30_v91 *self, uint32_t arg1, struct o_100dfe10_2 *arg2, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -58,4 +58,4 @@ void RecvAucCommon_inner_step_a_shared_step(struct o_100dfde0_6 *self, uint32_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvAucCommon_inner_step_a_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) RecvAucCommon_inner_step_a_shared_step((struct o_100dfde0_6 *)(uintptr_t)(a0), (a1), (struct o_100dfe10_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))
+#define RecvAucCommon_inner_step_a_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) RecvAucCommon_inner_step_a_shared_step((struct o_1005fe30_v91 *)(uintptr_t)(a0), (a1), (struct o_100dfe10_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

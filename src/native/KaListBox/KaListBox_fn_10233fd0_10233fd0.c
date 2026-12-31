@@ -18,7 +18,7 @@ L_10233fd8:;
         eax = (eax & 0xffffff00u) | ((uint8_t)(((uint8_t)eax) - 1u));
     }
     arg_0x4 = (uint32_t)((uint8_t)eax);
-    if (self->a_68[(uint8_t)arg_0x4].f_0 != 0)
+    if (self->a_68[(uint8_t)arg_0x4] != 0)
     {
         goto L_10233ffe;
     }

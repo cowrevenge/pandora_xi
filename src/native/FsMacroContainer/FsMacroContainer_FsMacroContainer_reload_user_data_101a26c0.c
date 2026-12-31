@@ -2,15 +2,16 @@
 #define XI_TYPED
 #include "FsMacroContainer_FsMacroContainer_reload_user_data_101a26c0.h"
 #include "FsMacroContainer_fn_101a2610_101a2610.h"
+#include "FsUserDataArchive_registerUserData_P10FsUserData_101b9ec0.h"
 #include "FsUserDataArchive_unregisterUserData_101b9f90.h"
 #include "FsUserData_dtor_101b9a00.h"
 
 /* not converted yet: TextInputFiles_DatEntryCtor */
 #ifdef XI_JUDGE32
 #include "TextInputFiles_DatEntryCtor_101b9880.h"
-#define TextInputFiles_DatEntryCtor(a0, a1, a2, a3, a4, a5, a6, a7, a8) (TextInputFiles_DatEntryCtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define TextInputFiles_DatEntryCtor(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(TextInputFiles_DatEntryCtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #else
-extern void TextInputFiles_DatEntryCtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t TextInputFiles_DatEntryCtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
 /* not converted yet: TextInputFiles_InitWithCallback */
 #ifdef XI_JUDGE32
@@ -31,19 +32,7 @@ extern void TextInputFiles_InitWithCallback(uintptr_t, uintptr_t, uintptr_t, uin
 extern uintptr_t FsUserData_load(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FsUserData_load(sp, ...) (FsUserData_load)(__VA_ARGS__)
 #endif
-/* not converted yet: FsUserDataArchive_registerUserData_P10FsUserData */
-#ifdef XI_JUDGE32
-#include "FsUserDataArchive_registerUserData_P10FsUserData_101b9ec0.h"
-#ifdef XI_STACK
-#define FsUserDataArchive_registerUserData_P10FsUserData(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(FsUserDataArchive_registerUserData_P10FsUserData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define FsUserDataArchive_registerUserData_P10FsUserData(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(FsUserDataArchive_registerUserData_P10FsUserData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t FsUserDataArchive_registerUserData_P10FsUserData(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define FsUserDataArchive_registerUserData_P10FsUserData(sp, ...) (FsUserDataArchive_registerUserData_P10FsUserData)(__VA_ARGS__)
-#endif
-void FsMacroContainer_FsMacroContainer_reload_user_data(struct o_101a26c0_0 *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
+void FsMacroContainer_FsMacroContainer_reload_user_data(struct o_101a2660_0 *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -58,7 +47,7 @@ void FsMacroContainer_FsMacroContainer_reload_user_data(struct o_101a26c0_0 *sel
 #define l_288 (*(uintptr_t *)(uintptr_t)(xi_my + (-648)))
 #define l_284 (*(uint32_t *)(uintptr_t)(xi_my + (-644)))
 #define l_280 (*(struct o_101a26c0_v45 *)(uintptr_t)(xi_my + (-640)))
-#define l_120 (*(struct o_n8855 *)(uintptr_t)(xi_my + (-288)))
+#define l_120 (*(struct o_n16998 *)(uintptr_t)(xi_my + (-288)))
 #else
     uint32_t l_2a8;
     uintptr_t l_2a4;
@@ -71,7 +60,7 @@ void FsMacroContainer_FsMacroContainer_reload_user_data(struct o_101a26c0_0 *sel
     uintptr_t l_288;
     uint32_t l_284;
     struct o_101a26c0_v45 l_280;
-    struct o_n8855 l_120;
+    struct o_n16998 l_120;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -82,7 +71,7 @@ void FsMacroContainer_FsMacroContainer_reload_user_data(struct o_101a26c0_0 *sel
     uintptr_t ebx;
     uint32_t t1;
     uint32_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
@@ -90,14 +79,14 @@ void FsMacroContainer_FsMacroContainer_reload_user_data(struct o_101a26c0_0 *sel
     uint32_t t6;
     uintptr_t t7;
     uint32_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     l_284 = in_ebx;
     l_288 = in_esi;
     l_28c = in_edi;
     l_290 = arg2;
     l_294 = arg1;
     l_298 = (uintptr_t)(&l_280);
-    ((XI_AT(668) FsMacroContainer_fn_101a2610((uintptr_t)(&l_280), (uint32_t)arg1, arg2, 0u, (*out_edx), in_esi, &pnx_callee_ecx)), 0u);
+    ((XI_AT(-668) FsMacroContainer_fn_101a2610((uintptr_t)(&l_280), (uint32_t)arg1, arg2, 0u, (*out_edx), in_esi, &pnx_callee_ecx)), 0u);
     if (arg1 != 0)
     {
         eax = (uintptr_t)c_101a1e20;
@@ -119,7 +108,7 @@ void FsMacroContainer_FsMacroContainer_reload_user_data(struct o_101a26c0_0 *sel
     t2 = (*out_edx);
     l_290 = 0u;
     *out_edx = t2;
-    ((uint32_t)FsUserData_load(-660, 0x0u, (uintptr_t)(&l_120), 0u, in_af, in_cf, in_df, in_ebp, ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    FsUserData_load(-660, 0x0u, (uintptr_t)(&l_120), 0u, in_af, in_cf, in_df, in_ebp, ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t3 = (*out_edx);
     l_290 = 1u;
     l_294 = (uintptr_t)self;
@@ -130,19 +119,19 @@ void FsMacroContainer_FsMacroContainer_reload_user_data(struct o_101a26c0_0 *sel
     l_2a8 = 1u;
     *out_eax = (uintptr_t)(&l_280);
     *out_edx = t3;
-    t4 = (TextInputFiles_DatEntryCtor((uintptr_t)(((struct o_n8857 *)&l_280.f_40)), 1u, (uintptr_t)(&l_280), (uintptr_t)(&self->p_4), 0x1db0u, ebx, (uintptr_t)self, 1u, out_edx), 0u);
+    t4 = ((uint32_t)TextInputFiles_DatEntryCtor((uintptr_t)(((struct o_n17000 *)&l_280.f_40)), 0x1db0u, ebx, (uintptr_t)self, 1u, 1u, (uintptr_t)(&l_280), (uintptr_t)(&self->p_4), out_edx));
     t5 = (*out_edx);
     l_290 = (uintptr_t)(&self->p_4);
     *out_edx = t5;
     t6 = (XI_AT(-660) FsUserDataArchive_unregisterUserData(0u, (struct o_101b9f90_1 *)g_10662db0, (uintptr_t)(&self->p_4), in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
     t7 = (*out_edx);
-    l_290 = (uintptr_t)(((struct o_n8857 *)&l_280.f_40));
+    l_290 = (uintptr_t)(((struct o_n17000 *)&l_280.f_40));
     *out_edx = t7;
-    t8 = ((uint32_t)FsUserDataArchive_registerUserData_P10FsUserData(-660, (uintptr_t)g_10662db0, (uintptr_t)(((struct o_n8857 *)&l_280.f_40)), (*out_edx), out_edx));
-    t9 = (uint32_t)(*out_edx);
+    t8 = (XI_AT(-660) FsUserDataArchive_registerUserData_P10FsUserData((struct o_101b9ec0_0 *)g_10662db0, (struct o_101b9e00_1 *)(((struct o_n17000 *)&l_280.f_40)), (*out_edx), out_edx));
+    t9 = (*out_edx);
     *out_edx = t9;
-    t10 = (FsUserData_dtor((uintptr_t *)(((struct o_n8857 *)&l_280.f_40))), 0u);
-    t11 = (uint32_t)(*out_edx);
+    t10 = (FsUserData_dtor((uintptr_t *)(((struct o_n17000 *)&l_280.f_40))), 0u);
+    t11 = (*out_edx);
     (FsUserData_dtor((uintptr_t *)(&l_120)), 0u);
     return;
 }
@@ -150,7 +139,6 @@ void FsMacroContainer_FsMacroContainer_reload_user_data(struct o_101a26c0_0 *sel
 #undef TextInputFiles_DatEntryCtor
 #undef TextInputFiles_InitWithCallback
 #undef FsUserData_load
-#undef FsUserDataArchive_registerUserData_P10FsUserData
 #undef l_120
 #undef l_280
 #undef l_284
@@ -165,4 +153,4 @@ void FsMacroContainer_FsMacroContainer_reload_user_data(struct o_101a26c0_0 *sel
 #undef l_2a8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMacroContainer_FsMacroContainer_reload_user_data(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a14) FsMacroContainer_FsMacroContainer_reload_user_data((struct o_101a26c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))
+#define FsMacroContainer_FsMacroContainer_reload_user_data(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a14) FsMacroContainer_FsMacroContainer_reload_user_data((struct o_101a2660_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))

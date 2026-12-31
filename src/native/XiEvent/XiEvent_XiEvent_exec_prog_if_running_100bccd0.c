@@ -35,7 +35,7 @@ L_100bccda:;
         t1 = ((uint32_t)edx & 0xffff0000u) | ((struct o_100bccd0_v2 *)eax)->a_0[self->f_256];
         *out_eax = eax;
         *out_edx = t1;
-        t2 = XiEvent_ExecProg(-8, (uintptr_t)self, t1, 0u, 0u, eax, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, out_edx);
+        t2 = XiEvent_ExecProg(-12, (uintptr_t)self, t1, 0u, 0u, eax, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0u, out_edx);
         t3 = (*out_edx);
         eax = t2;
         edx = t3;

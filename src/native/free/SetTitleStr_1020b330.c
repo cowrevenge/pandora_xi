@@ -63,7 +63,7 @@ uintptr_t SetTitleStr(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t i
                     goto L_1020b38f;
                 }
                 ecx = (uintptr_t)g_106644e4;
-                t1 = ((struct o_1020b330_v14 *)ecx)->f_c_4;
+                t1 = ((struct o_1020a420_v4 *)ecx)->f_c_4;
                 ecx = t1;
                 loc_c = t1;
             L_1020b37e:;
@@ -76,7 +76,7 @@ uintptr_t SetTitleStr(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t i
         L_1020b38f:;
             if (edi != 1u)
             {
-                esi = (uintptr_t)(((struct o_n9002 *)((unsigned char *)((struct o_1020b330_v12 **)esi) - XI_BY(84, 88))));
+                esi = (uintptr_t)(((struct o_n17124 *)((unsigned char *)((struct o_1020b330_v12 **)esi) - XI_BY(84, 88))));
                 edi = edi - 1u;
                 goto L_1020b358;
             }

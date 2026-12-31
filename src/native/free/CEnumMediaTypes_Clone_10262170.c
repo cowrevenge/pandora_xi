@@ -39,7 +39,7 @@ uint32_t CEnumMediaTypes_Clone(struct o_10262170_0 *arg1, uint32_t in_ebx, uint3
     uintptr_t t12;
     uintptr_t t13;
     uint32_t t14;
-    struct o_1005e140_0 *t2;
+    struct o_1000c050_v3 *t2;
     struct o_10262170_t3 *t3;
     uintptr_t t4;
     uint32_t t5;

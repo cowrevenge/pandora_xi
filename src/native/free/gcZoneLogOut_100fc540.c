@@ -23,7 +23,7 @@ uintptr_t gcZoneLogOut(uintptr_t eax, uintptr_t edx, uintptr_t esi, uint32_t arg
         *out_esi = saved_esi;
         return eax;
     }
-    eax = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0xBu, 1u, 1u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xBu, &pnx_callee_eax, out_ecx, out_edx, 0xBu, 0xBu, 1u);
+    eax = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 1u, 1u, 1u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xBu, &pnx_callee_eax, out_ecx, out_edx, 0xBu, 1u, 1u);
     edx = (*out_edx);
     esi = eax;
     if (esi == 0)
@@ -37,9 +37,9 @@ uintptr_t gcZoneLogOut(uintptr_t eax, uintptr_t edx, uintptr_t esi, uint32_t arg
     arg_0x4 = 2u;
     (void)XI_CALL_AT(-4, (uintptr_t)c_100fc180, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     edx = (*out_edx);
-    eax = (enQueSet((struct o_100ddd20_0 *)esi, 0x1Cu, 0u, out_edx), 0u);
+    eax = enQueSet((struct o_100ddd20_0 *)esi, 0x1Cu, 0u, out_edx);
     edx = (uint32_t)(*out_edx);
-    eax = (((uint32_t)eax) & 0xFFFFFF00u) | 1u;
+    eax = ((uint32_t)eax & 0xFFFFFF00u) | 1u;
     *out_edx = (uint32_t)edx;
     *out_esi = saved_esi;
     return (uint32_t)eax;

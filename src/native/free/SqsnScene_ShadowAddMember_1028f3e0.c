@@ -35,7 +35,7 @@ E_1028f3e0:
     xi_st32(XI_PTR(unsigned char *, arg2 * 0x30u + t3 + 4u), (uint32_t)(t1));
     *out_eax = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t5 = sqMemRealloc(0u, XI_CAST(unsigned char *, t1 * 4u), t2, t1 * 4u, 0x103ba694u, 0x2c2u, eax, in_ebp, in_ebx, edi, in_edx, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x14u), t2, t1 * 4u, 0x103ba694u, 0x2c2u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t5 = sqMemRealloc(0u, XI_CAST(unsigned char *, t1 * 4u), 0x2c2u, t1 * 4u, 0x103ba694u, 0x2c2u, eax, in_ebp, in_ebx, edi, in_edx, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x14u), t2, t1 * 4u, 0x103ba694u, 0x2c2u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     eax = t5;
     esi = arg2 * 0x30u + t3;
     edi = t4;

@@ -21,14 +21,14 @@ uintptr_t POL_ActiveHandleNameIdStrGet(uint32_t pnx_entry, void *self, uintptr_t
     uintptr_t l_28;
     uintptr_t l_24;
 #endif
-    uintptr_t cf;
+    uint32_t cf;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
-    uintptr_t of;
-    uintptr_t pf;
-    uintptr_t sf;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -36,7 +36,7 @@ uintptr_t POL_ActiveHandleNameIdStrGet(uint32_t pnx_entry, void *self, uintptr_t
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    uintptr_t zf;
+    uint32_t zf;
     switch (pnx_entry)
     {
         case 1:
@@ -202,4 +202,4 @@ E_100f1b13:;
 #undef l_38
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define POL_ActiveHandleNameIdStrGet(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uintptr_t)(XI_SP(a11) POL_ActiveHandleNameIdStrGet(((a0) == 0x100f1aceu ? 1u : (a0) == 0x100f1ad4u ? 2u : (a0) == 0x100f1addu ? 3u : (a0) == 0x100f1aecu ? 4u : (a0) == 0x100f1af4u ? 5u : (a0) == 0x100f1b10u ? 6u : (a0) == 0x100f1b13u ? 7u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))
+#define POL_ActiveHandleNameIdStrGet(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a11) POL_ActiveHandleNameIdStrGet(((a0) == 0x100f1aceu ? 1u : (a0) == 0x100f1ad4u ? 2u : (a0) == 0x100f1addu ? 3u : (a0) == 0x100f1aecu ? 4u : (a0) == 0x100f1af4u ? 5u : (a0) == 0x100f1b10u ? 6u : (a0) == 0x100f1b13u ? 7u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

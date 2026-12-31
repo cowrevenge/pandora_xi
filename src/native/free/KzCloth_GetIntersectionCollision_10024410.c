@@ -7,7 +7,7 @@
 #include "vec3_add_inplace_10026f20.h"
 #include "vec3_sub_10027120.h"
 
-uint32_t KzCloth_GetIntersectionCollision(uint32_t pnx_entry, struct o_1001e7d0_1 *arg4, struct o_1001e7d0_1 *arg5, struct o_1001e7d0_1 *arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, struct o_10024410_9 *machine_edi, float arg_0x4, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t KzCloth_GetIntersectionCollision(uint32_t pnx_entry, struct o_1001e6d0_1 *arg4, struct o_1001e6d0_1 *arg5, struct o_1001e6d0_1 *arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, struct o_10023290_v29 *machine_edi, float arg_0x4, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -29,13 +29,13 @@ uint32_t KzCloth_GetIntersectionCollision(uint32_t pnx_entry, struct o_1001e7d0_
 #define l_60 (*(uint32_t *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(uint32_t *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(float *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_1001e7d0_1 *)(uintptr_t)(xi_my + (-84)))
-#define l_48 (*(struct o_1001e7d0_1 *)(uintptr_t)(xi_my + (-72)))
-#define l_3c (*(struct o_1001e7d0_1 *)(uintptr_t)(xi_my + (-60)))
-#define l_30 (*(struct o_1001e7d0_1 *)(uintptr_t)(xi_my + (-48)))
-#define l_24 (*(struct o_1001e7d0_1 *)(uintptr_t)(xi_my + (-36)))
-#define l_18 (*(struct o_1001e7d0_1 *)(uintptr_t)(xi_my + (-24)))
-#define l_c (*(struct o_1001e7d0_1 *)(uintptr_t)(xi_my + (-12)))
+#define l_54 (*(struct o_1001e6d0_1 *)(uintptr_t)(xi_my + (-84)))
+#define l_48 (*(struct o_1001e6d0_1 *)(uintptr_t)(xi_my + (-72)))
+#define l_3c (*(struct o_1001e6d0_1 *)(uintptr_t)(xi_my + (-60)))
+#define l_30 (*(struct o_1001e6d0_1 *)(uintptr_t)(xi_my + (-48)))
+#define l_24 (*(struct o_1001e6d0_1 *)(uintptr_t)(xi_my + (-36)))
+#define l_18 (*(struct o_1001e6d0_1 *)(uintptr_t)(xi_my + (-24)))
+#define l_c (*(struct o_1001e6d0_1 *)(uintptr_t)(xi_my + (-12)))
 #else
     uintptr_t l_9c;
     uintptr_t l_98;
@@ -55,13 +55,13 @@ uint32_t KzCloth_GetIntersectionCollision(uint32_t pnx_entry, struct o_1001e7d0_
     uint32_t l_60;
     uint32_t l_5c;
     float l_58;
-    struct o_1001e7d0_1 l_54;
-    struct o_1001e7d0_1 l_48;
-    struct o_1001e7d0_1 l_3c;
-    struct o_1001e7d0_1 l_30;
-    struct o_1001e7d0_1 l_24;
-    struct o_1001e7d0_1 l_18;
-    struct o_1001e7d0_1 l_c;
+    struct o_1001e6d0_1 l_54;
+    struct o_1001e6d0_1 l_48;
+    struct o_1001e6d0_1 l_3c;
+    struct o_1001e6d0_1 l_30;
+    struct o_1001e6d0_1 l_24;
+    struct o_1001e6d0_1 l_18;
+    struct o_1001e6d0_1 l_c;
 #endif
     double d1;
     double d100;
@@ -422,13 +422,13 @@ E_10024410:;
     l_70 = (uintptr_t)(&l_24);
     *out_eax = (uintptr_t)(&l_24);
     *out_edx = in_edx;
-    t4 = (vec3_sub(&l_24, arg3, (struct o_1001e7d0_1 *)t3, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+    t4 = (vec3_sub(&l_24, arg3, (struct o_1001e6d0_1 *)t3, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     t5 = (uint32_t)(*out_edx);
     l_74 = (uintptr_t)t3;
     l_78 = (uintptr_t)arg4;
     l_7c = (uintptr_t)(&l_18);
     *out_ecx = (uintptr_t)(&l_18);
-    t6 = (vec3_sub(&l_18, arg4, (struct o_1001e7d0_1 *)t3, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+    t6 = (vec3_sub(&l_18, arg4, (struct o_1001e6d0_1 *)t3, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     t7 = (uint32_t)(*out_ecx);
     l_80 = (uintptr_t)arg3;
     l_84 = (uintptr_t)arg4;
@@ -505,10 +505,10 @@ E_100244c0:;
     ecx = ((uint32_t)ecx) - 1u;
 E_100244c7:;
     l_68 = (uintptr_t)arg3;
-    l_6c = (uintptr_t)((struct o_1001e7d0_1 *)edi);
+    l_6c = (uintptr_t)((struct o_1001e6d0_1 *)edi);
     l_70 = (uintptr_t)(&l_c);
     *out_edx = (uintptr_t)(&l_c);
-    (vec3_sub(&l_c, ((struct o_1001e7d0_1 *)edi), arg3, out_eax, out_ecx, out_edx), 0u);
+    (vec3_sub(&l_c, ((struct o_1001e6d0_1 *)edi), arg3, out_eax, out_ecx, out_edx), 0u);
     t19 = (uint32_t)(*out_edx);
     l_74 = (uintptr_t)(&l_54);
     l_78 = (uintptr_t)(&l_c);
@@ -586,11 +586,11 @@ E_1002458b:;
     return 4u;
 L_10024599:;
 E_10024599:;
-    l_68 = (uintptr_t)((struct o_1001e7d0_1 *)edi);
+    l_68 = (uintptr_t)((struct o_1001e6d0_1 *)edi);
     l_6c = (uintptr_t)(&l_3c);
     l_70 = (uintptr_t)(&l_48);
     *out_edx = (uintptr_t)(&l_48);
-    (vec3_sub(&l_48, &l_3c, ((struct o_1001e7d0_1 *)edi), out_eax, out_ecx, out_edx), 0u);
+    (vec3_sub(&l_48, &l_3c, ((struct o_1001e6d0_1 *)edi), out_eax, out_ecx, out_edx), 0u);
     t38 = (uint32_t)(*out_edx);
     l_74 = (uintptr_t)(&l_48);
     l_78 = (uintptr_t)(&l_48);
@@ -640,10 +640,10 @@ E_100245d6:;
 L_1002462a:;
 E_1002462a:;
     l_68 = (uintptr_t)arg3;
-    l_6c = (uintptr_t)((struct o_1001e7d0_1 *)edi);
+    l_6c = (uintptr_t)((struct o_1001e6d0_1 *)edi);
     l_70 = (uintptr_t)(&l_c);
     *out_ecx = (uintptr_t)(&l_c);
-    (vec3_sub(&l_c, ((struct o_1001e7d0_1 *)edi), arg3, out_eax, out_ecx, out_edx), 0u);
+    (vec3_sub(&l_c, ((struct o_1001e6d0_1 *)edi), arg3, out_eax, out_ecx, out_edx), 0u);
     t53 = (uint32_t)(*out_ecx);
     l_74 = (uintptr_t)(&l_54);
     l_78 = (uintptr_t)(&l_c);
@@ -714,11 +714,11 @@ E_100246a5:;
     return 2u;
 L_100246f9:;
 E_100246f9:;
-    l_68 = (uintptr_t)((struct o_1001e7d0_1 *)edi);
+    l_68 = (uintptr_t)((struct o_1001e6d0_1 *)edi);
     l_6c = (uintptr_t)(&l_3c);
     l_70 = (uintptr_t)(&l_48);
     *out_ecx = (uintptr_t)(&l_48);
-    (vec3_sub(&l_48, &l_3c, ((struct o_1001e7d0_1 *)edi), out_eax, out_ecx, out_edx), 0u);
+    (vec3_sub(&l_48, &l_3c, ((struct o_1001e6d0_1 *)edi), out_eax, out_ecx, out_edx), 0u);
     t77 = (uint32_t)(*out_ecx);
     l_74 = (uintptr_t)(&l_48);
     l_78 = (uintptr_t)(&l_48);
@@ -767,10 +767,10 @@ E_10024736:;
 L_1002478a:;
 E_1002478a:;
     l_68 = (uintptr_t)arg4;
-    l_6c = (uintptr_t)((struct o_1001e7d0_1 *)edi);
+    l_6c = (uintptr_t)((struct o_1001e6d0_1 *)edi);
     l_70 = (uintptr_t)(&l_c);
     *out_eax = (uintptr_t)(&l_c);
-    t92 = (vec3_sub(&l_c, ((struct o_1001e7d0_1 *)edi), arg4, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+    t92 = (vec3_sub(&l_c, ((struct o_1001e6d0_1 *)edi), arg4, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     d93 = (double)l_54.f_0;
     l_54.f_0 = (float)((float)((double)((float)(-d93))));
     d94 = (double)(*(&l_54.f_4));
@@ -852,11 +852,11 @@ E_100248e9:;
     return eax;
 L_10024861:;
 E_10024861:;
-    l_68 = (uintptr_t)((struct o_1001e7d0_1 *)edi);
+    l_68 = (uintptr_t)((struct o_1001e6d0_1 *)edi);
     l_6c = (uintptr_t)(&l_3c);
     l_70 = (uintptr_t)(&l_48);
     *out_eax = (uintptr_t)(&l_48);
-    t116 = (vec3_sub(&l_48, &l_3c, ((struct o_1001e7d0_1 *)edi), out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+    t116 = (vec3_sub(&l_48, &l_3c, ((struct o_1001e6d0_1 *)edi), out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     l_74 = (uintptr_t)(&l_48);
     l_78 = (uintptr_t)(&l_48);
     *out_ecx = (uintptr_t)(&l_48);
@@ -925,4 +925,4 @@ E_1002489e:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzCloth_GetIntersectionCollision(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) (XI_SP(a10) KzCloth_GetIntersectionCollision(((a0) == 0x1002449bu ? 1u : (a0) == 0x100244a0u ? 2u : (a0) == 0x100244adu ? 3u : (a0) == 0x100244b0u ? 4u : (a0) == 0x100244b9u ? 5u : (a0) == 0x100244c0u ? 6u : (a0) == 0x100244c7u ? 7u : (a0) == 0x10024542u ? 8u : (a0) == 0x10024550u ? 9u : (a0) == 0x1002458bu ? 10u : (a0) == 0x10024599u ? 11u : (a0) == 0x100245c8u ? 12u : (a0) == 0x100245d6u ? 13u : (a0) == 0x1002462au ? 14u : (a0) == 0x100246a5u ? 15u : (a0) == 0x100246f9u ? 16u : (a0) == 0x10024728u ? 17u : (a0) == 0x10024736u ? 18u : (a0) == 0x1002478au ? 19u : (a0) == 0x10024823u ? 20u : (a0) == 0x10024861u ? 21u : (a0) == 0x10024890u ? 22u : (a0) == 0x1002489eu ? 23u : (a0) == 0x100248dau ? 24u : (a0) == 0x100248e9u ? 25u : 0u), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2), (struct o_1001e7d0_1 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (struct o_10024410_9 *)(uintptr_t)(a9), (a11), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21)))
+#define KzCloth_GetIntersectionCollision(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) (XI_SP(a10) KzCloth_GetIntersectionCollision(((a0) == 0x1002449bu ? 1u : (a0) == 0x100244a0u ? 2u : (a0) == 0x100244adu ? 3u : (a0) == 0x100244b0u ? 4u : (a0) == 0x100244b9u ? 5u : (a0) == 0x100244c0u ? 6u : (a0) == 0x100244c7u ? 7u : (a0) == 0x10024542u ? 8u : (a0) == 0x10024550u ? 9u : (a0) == 0x1002458bu ? 10u : (a0) == 0x10024599u ? 11u : (a0) == 0x100245c8u ? 12u : (a0) == 0x100245d6u ? 13u : (a0) == 0x1002462au ? 14u : (a0) == 0x100246a5u ? 15u : (a0) == 0x100246f9u ? 16u : (a0) == 0x10024728u ? 17u : (a0) == 0x10024736u ? 18u : (a0) == 0x1002478au ? 19u : (a0) == 0x10024823u ? 20u : (a0) == 0x10024861u ? 21u : (a0) == 0x10024890u ? 22u : (a0) == 0x1002489eu ? 23u : (a0) == 0x100248dau ? 24u : (a0) == 0x100248e9u ? 25u : 0u), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (struct o_1001e6d0_1 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (struct o_10023290_v29 *)(uintptr_t)(a9), (a11), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21)))

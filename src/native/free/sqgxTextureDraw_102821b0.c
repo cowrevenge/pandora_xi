@@ -83,7 +83,7 @@ E_102821f1:
     }
 E_10282229:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (sqgxPixelSize(xi_ld32(pnx_sp0 + (-16)), xi_ld32(pnx_sp0 + (-12)), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))), pnx_st, pnx_top, 0u), 0u);
+    (sqgxPixelSize((pnx_sp0_src - 0x14u), xi_ld32(pnx_sp0 + (-12)), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))), pnx_st, pnx_top, 0u), 0u);
     if (arg1 != xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2216)))
     {
 E_10282254:
@@ -144,7 +144,7 @@ E_1028228a:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (sqgxViewport(0u, 0u, cow_f2bits(d14), cow_f2bits(d13), cow_f2bits(d14), cow_f2bits(d13), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (sqgxViewport(0u, 0u, 0u, 0u, cow_f2bits(d14), cow_f2bits(d13), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-4));
     *out_esi = xi_ld32(pnx_sp0 + (-8));
     *out_edi = in_edi;

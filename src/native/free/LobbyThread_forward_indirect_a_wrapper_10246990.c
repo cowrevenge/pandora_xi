@@ -20,10 +20,10 @@ void LobbyThread_forward_indirect_a_wrapper(uintptr_t *param_1, uint32_t param_2
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (LobbyThread_forward_indirect_a(-4, (uintptr_t)param_1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx), 0u);
+    *out_eax = (LobbyThread_forward_indirect_a(-8, (uintptr_t)param_1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx), 0u);
     if ((param_2 & 1) != 0)
     {
-        *out_eax = (XI_AT(-8) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
+        *out_eax = (XI_AT(-12) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
     }
     *out_eax = (uintptr_t)param_1;
     return;

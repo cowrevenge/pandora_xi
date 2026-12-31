@@ -57,7 +57,7 @@ L_102c7121: ;
     {
         t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
         pnx_esp = pnx_sp0_src - 0xcu;
-        (inflate_codes_free(0u, XI_CAST(unsigned char *, ecx), t6, arg2, (pnx_esp - 0x14u)), 0u);
+        (inflate_codes_free(0u, XI_CAST(unsigned char *, ecx), t6, arg2, (pnx_sp0_src - 0x18u)), 0u);
         t7 = (*out_edx);
         ecx = arg2;
         edx = t7;

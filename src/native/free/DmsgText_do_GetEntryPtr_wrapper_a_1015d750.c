@@ -10,7 +10,7 @@
 #include "XiString_get_length_1018d490.h"
 #include "forward_to_DmsgTextSubH_reset_member_indirect_stub_10156bb0.h"
 
-void DmsgText_do_GetEntryPtr_wrapper_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t DmsgText_do_GetEntryPtr_wrapper_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -49,7 +49,7 @@ uint32_t eax = (*out_eax);
     case 0x1015d7b1u: goto L_1015d7b1;
     default: XI_TRAP(0x1015d761u, "switch");
     }
-    return;
+    return 0;
 L_1015d768: ;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
@@ -65,7 +65,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t7));
     *out_edx = t8;
-    t9 = (XiString_Assign_cstr(arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t9 = (XiString_Assign_cstr(arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t10 = (*out_edx);
     *out_edx = t10;
     (forward_to_DmsgTextSubH_reset_member_indirect_stub(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -95,7 +95,7 @@ L_1015d7c8: ;
     }
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edx = edx;
-    return;
+    return eax;
 L_1015d79f: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg3));

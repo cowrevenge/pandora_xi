@@ -14,7 +14,7 @@ void CTkLoot_destroy_notice_menu(uint32_t param_1, uint32_t in_eax, uint32_t pnx
     int iVar1;
     if ((xi_ld32(XI_PTR(unsigned char *, param_1) + (356)) != 0) &&
          (iVar1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (356))) + (8)), iVar1 != 0)) {
-        (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), iVar1, 1, in_eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_edx), 0u);
+        CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), iVar1, 1, in_eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_edx);
       }
       return;
 /* COW_LIFTED END */

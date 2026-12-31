@@ -273,7 +273,7 @@ E_100758b1:
     t29 = (XI_GLOBAL(uint32_t, 0x1047d150u)) * 2u;
     t30 = (XI_GLOBAL(uint32_t, 0x1047bba8u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    (CMoVuElem_Draw(XI_CAST(unsigned char *, t30), 0u, t29, 5u, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CMoVuElem_Draw(XI_CAST(unsigned char *, t30), 0u, 0u, t29, 5u, 0u, (pnx_esp - 0x18u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t31 = (*out_ecx);
     ecx = t31;
 E_100758cb:

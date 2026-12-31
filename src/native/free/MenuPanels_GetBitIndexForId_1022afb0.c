@@ -6,7 +6,7 @@
 /* not converted yet: TargetMenu_GetWordAt */
 #ifdef XI_JUDGE32
 #include "TargetMenu_GetWordAt_101549f0.h"
-#define TargetMenu_GetWordAt(a0, a1, a2) (TargetMenu_GetWordAt)((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define TargetMenu_GetWordAt(a0, a1, a2) (TargetMenu_GetWordAt)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
 #else
 extern void TargetMenu_GetWordAt(uintptr_t, uintptr_t, uintptr_t *);
 #endif

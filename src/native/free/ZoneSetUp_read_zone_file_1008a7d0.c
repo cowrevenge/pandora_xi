@@ -51,7 +51,7 @@ uintptr_t ZoneSetUp_read_zone_file(uint32_t arg1, uint32_t arg2, uint32_t in_eax
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t10;
-    uintptr_t t11;
+    struct o_10001e70_v183 *t11;
     uint32_t t12;
     uintptr_t t13;
     uintptr_t t14;
@@ -74,7 +74,7 @@ uintptr_t ZoneSetUp_read_zone_file(uint32_t arg1, uint32_t arg2, uint32_t in_eax
         goto L_1008a7fd;
     }
     *out_eax = in_eax;
-    t1 = Scene_GetTableValue(-8, 0x6du, in_edx, out_edx);
+    t1 = Scene_GetTableValue(-16, 0x6du, in_edx, out_edx);
     t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;
@@ -116,18 +116,18 @@ L_1008a7fd:;
     goto L_1008a835;
 L_1008a84d:;
     *out_eax = (uint32_t)edi + 0x5dcu;
-    t11 = (XI_AT(-24) Allocator_Generic(XI_ROOM((uint32_t)edi + 0x5dcu), out_eax, out_ecx, out_edx));
+    t11 = ((struct o_10001e70_v183 *)(XI_AT(-20) Allocator_Generic(XI_ROOM((uint32_t)edi + 0x5dcu), out_eax, out_ecx, out_edx)));
     t12 = (uint32_t)(*out_edx);
-    *out_ebx = t11;
+    *out_ebx = (uintptr_t)t11;
     *out_edx = t12;
     t13 = g_10662dcc;
-    t14 = TextInputFiles_ForwardOrExit(-24, 0x0u, t13, esi, t11, edi, 0u, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi);
+    t14 = TextInputFiles_ForwardOrExit(-32, 0x0u, t13, 0u, esi, (uintptr_t)t11, edi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi);
     t15 = (*out_ecx);
     t16 = (*out_edx);
-    (XiAtelBuff_empty_a_wrapper((struct o_1008a890_0 *)t11, edi, t14, t16, out_eax), 0u);
+    XiAtelBuff_empty_a_wrapper((struct o_1008a890_0 *)t11, edi, t14, t16, out_eax);
     g_10487e88 = esi;
     *out_ebx = in_ebx;
-    return t11;
+    return (uintptr_t)t11;
     return eax;
 }
 

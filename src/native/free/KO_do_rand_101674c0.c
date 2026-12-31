@@ -40,7 +40,7 @@ L_101674ee:;
     {
         goto L_101674e0;
     }
-    t1 = (uint32_t)(XI_AT(-4) fn_103149e0((void *)ecx, arg2, &pnx_callee_edx));
+    t1 = (uint32_t)(XI_AT(-8) fn_103149e0((void *)ecx, arg2, &pnx_callee_edx));
     t2 = xi_divs(t1, ((struct o_101674c0_v0 *)esi)->a_8[32]);
     t3 = xi_mods(t1, ((struct o_101674c0_v0 *)esi)->a_8[32]);
     t4 = ((struct o_101674c0_v0 *)esi)->a_8[(int32_t)t3];

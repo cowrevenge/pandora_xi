@@ -13,12 +13,12 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_SaveCursolInfo(struct o_10118830_0 *se
     uintptr_t ecx;
     uintptr_t edx = in_edx;
     uintptr_t t1;
-    struct o_10118830_v13 *t2;
+    uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     if (self->f_4 == 0)
     {
@@ -30,17 +30,17 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_SaveCursolInfo(struct o_10118830_0 *se
         eax = self->f_4;
         t1 = ((uint32_t)eax & 0xffff0000u) | self->f_4c;
         *out_edx = in_edx;
-        t2 = ((struct o_10118830_v13 *)(XI_AT(-8) CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton((struct o_101181d0_0 *)self, t1, eax, 0u, edx, 0u, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
+        t2 = (uintptr_t)(XI_AT(-12) CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton((struct o_101181d0_0 *)self, t1, eax, 0u, edx, 0u, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         if (t2 == 0)
         {
-            eax = (uintptr_t)t2;
+            eax = t2;
             edx = t4;
         }
         else
         {
-            eax = (uintptr_t)t2;
+            eax = t2;
             ecx = t3;
             edx = t4;
             if (((struct o_10118830_v13 *)eax)->f_10 != 0x10u)
@@ -49,7 +49,7 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_SaveCursolInfo(struct o_10118830_0 *se
                 {
                     t5 = ((uint32_t)ecx & 0xffff0000u) | self->f_4e;
                     t6 = ((uint32_t)edx & 0xffff0000u) | self->f_4c;
-                    t7 = CTkMenuData_SetLastCursol((struct o_1011b360_0 *)self->f_4, t6, t5, (uintptr_t)((struct o_10118830_v13 *)eax), t6, out_edx);
+                    t7 = CTkMenuData_SetLastCursol((struct o_10117520_v538 *)self->f_4, t6, t5, eax, t6, out_edx);
                     t8 = (*out_edx);
                     eax = t7;
                     edx = t8;

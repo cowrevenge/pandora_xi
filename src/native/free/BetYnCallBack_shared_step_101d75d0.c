@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "BetYnCallBack_shared_step_101d75d0.h"
 
-uint32_t BetYnCallBack_shared_step(uint32_t arg1)
+uintptr_t BetYnCallBack_shared_step(uint32_t arg1)
 {
     uint32_t eax;
     uintptr_t ecx;
@@ -31,3 +31,6 @@ L_101d75fd:;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define BetYnCallBack_shared_step(a0) ((uint32_t)(uintptr_t)BetYnCallBack_shared_step((a0)))

@@ -10,8 +10,8 @@ void menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step(struct o_102
     uintptr_t iVar1;
     uint32_t uVar2;
     param_1->f_c = (uint8_t)0;
-    iVar1 = (int32_t)((struct o_1022dad0_v1 *)g_10456a28)->f_8;
-    uVar2 = ((uint32_t)((struct o_1022dad0_v1 *)g_10456a28)->f_18 >> 7) & 1;
+    iVar1 = (int32_t)((struct o_10001240_v326 *)g_10456a28)->f_8;
+    uVar2 = ((uint32_t)((struct o_10001240_v326 *)g_10456a28)->f_18 >> 7) & 1;
     if ((((uVar2 == 0) || ((iVar1 != 2) && (iVar1 != 3))) && (iVar1 == 2)) || ((uVar2 == 0) && (iVar1 == 3)))
     {
         param_1->f_c = (uint8_t)1;

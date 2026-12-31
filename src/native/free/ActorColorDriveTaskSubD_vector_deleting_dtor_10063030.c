@@ -3,7 +3,7 @@
 #include "ActorColorDriveTaskSubD_vector_deleting_dtor_10063030.h"
 #include "ActorColorDriveTaskSubD_vector_deleting_dtor_step_dtor_10061730.h"
 
-void ActorColorDriveTaskSubD_vector_deleting_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ActorColorDriveTaskSubD_vector_deleting_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -66,7 +66,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t5;
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(((uint32_t)(uintptr_t)(self)) - 0x38u);
 L_10061879: ;
     *out_eax = in_eax;
     *out_edx = in_edx;
@@ -90,5 +90,5 @@ L_10061879: ;
         edx = t9;
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)(((uint32_t)(uintptr_t)(self)) - 0x34u);
 }

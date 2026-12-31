@@ -5,7 +5,7 @@
 void CEnumPins_Refresh(struct o_10261ff0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t uVar1;
-    uVar1 = XI_CALL((uintptr_t)((struct o_10049520_v4 *)(*out_eax))->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    uVar1 = XI_CALL((uintptr_t)((struct o_1002b390_1 *)(*out_eax))->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     param_1->f_10 = uVar1;
     uVar1 = XI_CALL((uintptr_t)param_1->f_c->f_0->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     param_1->f_8 = uVar1;

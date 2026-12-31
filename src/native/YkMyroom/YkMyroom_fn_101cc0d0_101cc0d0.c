@@ -114,7 +114,7 @@ L_101cc192:;
         {
             *out_ebx = ebx;
             *out_edx = edx;
-            t27 = ChatLog_AddMessage7Code37B(-16, g_10578158, esi, 0u, 0u, 0u, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, esi, 0u, 0u, &pnx_callee_eax, out_edx, 0u);
+            t27 = ChatLog_AddMessage7Code37B(-16, (uintptr_t)g_10578158, esi, 0u, 0u, 0u, ebx, 0u, edx, esi, 0u, 0u, 0u, 0u, esi, 0u, 0u, &pnx_callee_eax, out_edx, 0u);
             t28 = (*out_edx);
             eax = t27;
             edx = t28;

@@ -4,7 +4,7 @@
 #include "KO_MapLocation_fn_10009730_10009730.h"
 #include "KO_MapLocation_fn_10009740_10009740.h"
 
-void KO_MapLocation_fn_100096b0(struct o_100096b0_0 *self, uint32_t arg4, uint32_t arg5, uintptr_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t KO_MapLocation_fn_100096b0(struct o_100096b0_0 *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -40,8 +40,8 @@ void KO_MapLocation_fn_100096b0(struct o_100096b0_0 *self, uint32_t arg4, uint32
     t5 = (KO_MapLocation_fn_10009730(0u, &pnx_callee_ecx, out_edx), 0u);
     t6 = (*out_edx);
     *out_edx = t6;
-    return;
+    return t5;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KO_MapLocation_fn_100096b0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a8) KO_MapLocation_fn_100096b0((struct o_100096b0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define KO_MapLocation_fn_100096b0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a8) KO_MapLocation_fn_100096b0((struct o_100096b0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

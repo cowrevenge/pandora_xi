@@ -16,7 +16,7 @@ uint32_t YkMyroom_YkMyroom_delete_furniture_slot(uint32_t pnx_entry, struct YkMy
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
@@ -165,7 +165,7 @@ E_101d3b29:
             eax = t11;
 E_101d3b10:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-            t13 = YkFurniture_ctor(XI_CAST(unsigned char *, eax), arg1, arg2, ebx, arg4, edi, esi, 0u, (pnx_esp - 0x14u), arg1, arg2, arg4, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t13 = YkFurniture_ctor(XI_CAST(unsigned char *, eax), ebx, arg2, ebx, ebx, edi, esi, 0u, (pnx_esp - 0x14u), arg1, arg2, arg4, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t14 = (*out_ecx);
             eax = t13;
             ecx = t14;

@@ -6,7 +6,7 @@
 #include "YkWndMessage_YkWndMessage_menu_msgline_101ffff0.h"
 #include "menu_mes2frnd_fn_102002e0_102002e0.h"
 
-void YkWndMessageReply2_fn_10200580(struct YkWndMessageReply2 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndMessageReply2_fn_10200580(struct YkWndMessageReply2 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -53,7 +53,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = menu_mes2frnd_fn_102002e0(XI_PTRP(struct menu_mes2frnd *, self), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     *out_edx = t2;
-    return;
+    return t1;
 L_102005a2: ;
     if ((XI_GLOBAL(uint32_t, 0x10663ab8u)) == 0u)
     {
@@ -68,13 +68,13 @@ L_102005a2: ;
     t6 = (self->field_0x18);
     *out_edx = t5;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t7 = (YkWndMessage_YkWndMessage_do_AddMessage7Code37B(0u, XI_CAST(struct YkWndMessage *, ecx), t6, t5, t4, t3, t6, in_esi, in_esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t7 = (YkWndMessage_YkWndMessage_do_AddMessage7Code37B(0u, XI_CAST(struct YkWndMessage *, ecx), t3, t6, t5, t4, t6, in_esi, in_esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t8 = (*out_edx);
     *out_edx = t8;
     t9 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103851fcu, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     *out_edx = t10;
-    return;
+    return t9;
 L_102005d3: ;
     if ((XI_GLOBAL(uint32_t, 0x10663ab8u)) == 0u)
     {
@@ -90,7 +90,7 @@ L_102005d3: ;
         t14 = (self->field_0x18);
         *out_edx = t13;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t15 = YkWndMessage_YkWndMessage_menu_msgline(XI_CAST(struct YkWndMessage *, ecx), t14, t13, t12, t11, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        t15 = YkWndMessage_YkWndMessage_menu_msgline(XI_CAST(struct YkWndMessage *, ecx), t11, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), t14, t13, t12, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
         t16 = (*out_edx);
         eax = t15;
         edx = t16;
@@ -105,5 +105,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t18;
 L_10200605: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sq_vec3_copy_10274670.h"
 
-void sq_vec3_copy(struct o_10274670_0 *param_1, struct o_10274670_0 *param_2)
+void sq_vec3_copy(struct o_10274670_0 *param_1, struct o_10274670_1 *param_2)
 {
     param_1->f_0 = param_2->f_0;
     param_1->f_4 = param_2->f_4;
@@ -11,4 +11,4 @@ void sq_vec3_copy(struct o_10274670_0 *param_1, struct o_10274670_0 *param_2)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sq_vec3_copy(a0, a1) sq_vec3_copy((struct o_10274670_0 *)(uintptr_t)(a0), (struct o_10274670_0 *)(uintptr_t)(a1))
+#define sq_vec3_copy(a0, a1) sq_vec3_copy((struct o_10274670_0 *)(uintptr_t)(a0), (struct o_10274670_1 *)(uintptr_t)(a1))

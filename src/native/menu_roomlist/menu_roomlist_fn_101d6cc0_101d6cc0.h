@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void menu_roomlist_fn_101d6cc0(struct o_n8198 **self, uint32_t in_edx);
+void menu_roomlist_fn_101d6cc0(struct o_n16599 **self, uint32_t in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define menu_roomlist_fn_101d6cc0(a0, a1) menu_roomlist_fn_101d6cc0((struct o_n8198 **)(uintptr_t)(a0), (a1))
+#define menu_roomlist_fn_101d6cc0(a0, a1) menu_roomlist_fn_101d6cc0((struct o_n16599 **)(uintptr_t)(a0), (a1))
 #endif

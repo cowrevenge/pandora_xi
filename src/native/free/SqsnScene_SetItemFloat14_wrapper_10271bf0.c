@@ -1,32 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10271bf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10271bf0 */
+#define XI_TYPED
 #include "SqsnScene_SetItemFloat14_wrapper_10271bf0.h"
 #include "SqsnScene_SetItemFloat14_1028ec10.h"
 #include "game_compute_indirect_ae_1028ec00.h"
 
-void SqsnScene_SetItemFloat14_wrapper(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
+void SqsnScene_SetItemFloat14_wrapper(struct o_1024fe10_v6 *self, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t t1;
-    uint32_t t2;
-    if ((int32_t)arg_0x4 < 0)
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (((int32_t)((uint32_t)arg_0x4)) < 0)
     {
-        eax = arg_0x4;
+        eax = (uint32_t)arg_0x4;
         goto L_10271c0c;
     }
-    eax = arg_0x4;
+    eax = (uint32_t)arg_0x4;
     t1 = arg_0x8;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (SqsnScene_SetItemFloat14(0x1099b13cu, eax, t1), 0u);
+    (SqsnScene_SetItemFloat14((struct o_1028ec10_0 *)(&g_1099b13c), eax, t1, &pnx_callee_eax), 0u);
     return;
-L_10271c0c: ;
+L_10271c0c:;
     t2 = arg_0x8;
-    arg_0x4 = (uint32_t)(0x1099b13cu);
-    arg_0x8 = (uint32_t)(t2);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    arg_0x4 = (uintptr_t)(&g_1099b13c);
+    arg_0x8 = t2;
     *out_edx = t2;
-    game_compute_indirect_ae((uint32_t *)(uintptr_t)(uintptr_t)(self), t2); return;
+    game_compute_indirect_ae((struct o_1028ec00_0 *)self, t2);
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqsnScene_SetItemFloat14_wrapper(a0, a1, a2, a3, a4) SqsnScene_SetItemFloat14_wrapper((struct o_1024fe10_v6 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

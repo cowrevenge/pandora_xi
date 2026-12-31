@@ -5,7 +5,7 @@
 
 void GameSystems_wraps_ClearWords(struct o_10164af0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (NetCellFont_ClearWords(((struct o_10024900_v209 *)(*out_ecx))), 0u);
+    (NetCellFont_ClearWords(((struct o_10023290_v51 *)(*out_ecx))), 0u);
     param_1->f_e = (uint16_t)0xffff;
     param_1->f_8 = 0;
     param_1->f_14 = 0;

@@ -10,6 +10,8 @@
 
 uint32_t gcFriendReRegist(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -68,11 +70,11 @@ L_100e6a89: ;
     *out_ecx = t8;
     *out_edx = t9;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t10 = (YkWndFriendMain_fn_100e7660(XI_CAST(uint32_t *, arg3), &pnx_callee_eax), pnx_callee_eax);
+    t10 = (YkWndFriendMain_fn_100e7660(arg3, &pnx_callee_eax, &pnx_callee_ecx), pnx_callee_eax);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
-    t13 = gcFriendAllListAdd(0u, arg1, arg2, t10, t12, (uint8_t)t7, t4, in_esi, in_esi, (pnx_esp - 0x1cu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t13 = gcFriendAllListAdd(0u, t12, (uint8_t)t7, t4, arg1, arg2, t10, in_esi, in_esi, (pnx_sp0_src - 0x28u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((int32_t)t13 < 0)
     {
         eax = t13;

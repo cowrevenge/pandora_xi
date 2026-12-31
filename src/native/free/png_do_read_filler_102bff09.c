@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "png_do_read_filler_102bff09.h"
 
-void png_do_read_filler(uint32_t pnx_entry, uintptr_t self, uint32_t arg3, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_ecx, void *in_edi, struct o_101c4a50_v0 *in_esi, struct o_102bff09_9 *arg_0x4, uint32_t arg_0x7, uintptr_t arg_0x8, uintptr_t arg_0x10, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
+void png_do_read_filler(uint32_t pnx_entry, uintptr_t self, uint32_t arg3, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_ecx, void *in_edi, struct o_102bff09_7 *in_esi, struct o_102bff09_9 *arg_0x4, uint32_t arg_0x7, uintptr_t arg_0x8, uintptr_t arg_0x10, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     uint32_t l_10;
     uint32_t l_c;
@@ -550,9 +550,9 @@ E_102bff09:;
     ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | t2));
     esi = (uintptr_t)t3;
 E_102bff2a:;
-    if (((struct o_102bff09_v213 *)esi)->f_9 != 8u)
+    if (((struct o_102bfbae_v276 *)esi)->f_9 != 8u)
     {
-        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102bff09_v213 *)esi)->f_9;
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102bfbae_v276 *)esi)->f_9;
         goto L_102bff82;
     }
 E_102bff32:;
@@ -713,9 +713,9 @@ E_102c000b:;
         goto L_102c013b;
     }
 E_102c0014:;
-    if (((struct o_102bff09_v213 *)esi)->f_9 != 8u)
+    if (((struct o_102bfbae_v276 *)esi)->f_9 != 8u)
     {
-        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102bff09_v213 *)esi)->f_9;
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102bfbae_v276 *)esi)->f_9;
         goto L_102c0090;
     }
 E_102c001c:;
@@ -898,4 +898,4 @@ E_102c012d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_do_read_filler(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) png_do_read_filler(((a0) == 0x102bff2au ? 1u : (a0) == 0x102bff32u ? 2u : (a0) == 0x102bff40u ? 3u : (a0) == 0x102bff45u ? 4u : (a0) == 0x102bff4bu ? 5u : (a0) == 0x102bff59u ? 6u : (a0) == 0x102bff5eu ? 7u : (a0) == 0x102bff62u ? 8u : (a0) == 0x102bff65u ? 9u : (a0) == 0x102bff73u ? 10u : (a0) == 0x102bff82u ? 11u : (a0) == 0x102bff8bu ? 12u : (a0) == 0x102bff94u ? 13u : (a0) == 0x102bffa0u ? 14u : (a0) == 0x102bffa9u ? 15u : (a0) == 0x102bffc3u ? 16u : (a0) == 0x102bffcbu ? 17u : (a0) == 0x102bffd7u ? 18u : (a0) == 0x102bffdau ? 19u : (a0) == 0x102bfffbu ? 20u : (a0) == 0x102c000bu ? 21u : (a0) == 0x102c0014u ? 22u : (a0) == 0x102c001cu ? 23u : (a0) == 0x102c0025u ? 24u : (a0) == 0x102c0034u ? 25u : (a0) == 0x102c003au ? 26u : (a0) == 0x102c0054u ? 27u : (a0) == 0x102c0059u ? 28u : (a0) == 0x102c0067u ? 29u : (a0) == 0x102c006au ? 30u : (a0) == 0x102c0084u ? 31u : (a0) == 0x102c0090u ? 32u : (a0) == 0x102c0099u ? 33u : (a0) == 0x102c00acu ? 34u : (a0) == 0x102c00b1u ? 35u : (a0) == 0x102c00b7u ? 36u : (a0) == 0x102c00e9u ? 37u : (a0) == 0x102c00ecu ? 38u : (a0) == 0x102c00f4u ? 39u : (a0) == 0x102c00f8u ? 40u : (a0) == 0x102c00fbu ? 41u : (a0) == 0x102c012du ? 42u : (a0) == 0x102c0134u ? 43u : (a0) == 0x102c0138u ? 44u : (a0) == 0x102c013bu ? 45u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (void *)(uintptr_t)(a6), (struct o_101c4a50_v0 *)(uintptr_t)(a7), (struct o_102bff09_9 *)(uintptr_t)(a9), (a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))
+#define png_do_read_filler(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) png_do_read_filler(((a0) == 0x102bff2au ? 1u : (a0) == 0x102bff32u ? 2u : (a0) == 0x102bff40u ? 3u : (a0) == 0x102bff45u ? 4u : (a0) == 0x102bff4bu ? 5u : (a0) == 0x102bff59u ? 6u : (a0) == 0x102bff5eu ? 7u : (a0) == 0x102bff62u ? 8u : (a0) == 0x102bff65u ? 9u : (a0) == 0x102bff73u ? 10u : (a0) == 0x102bff82u ? 11u : (a0) == 0x102bff8bu ? 12u : (a0) == 0x102bff94u ? 13u : (a0) == 0x102bffa0u ? 14u : (a0) == 0x102bffa9u ? 15u : (a0) == 0x102bffc3u ? 16u : (a0) == 0x102bffcbu ? 17u : (a0) == 0x102bffd7u ? 18u : (a0) == 0x102bffdau ? 19u : (a0) == 0x102bfffbu ? 20u : (a0) == 0x102c000bu ? 21u : (a0) == 0x102c0014u ? 22u : (a0) == 0x102c001cu ? 23u : (a0) == 0x102c0025u ? 24u : (a0) == 0x102c0034u ? 25u : (a0) == 0x102c003au ? 26u : (a0) == 0x102c0054u ? 27u : (a0) == 0x102c0059u ? 28u : (a0) == 0x102c0067u ? 29u : (a0) == 0x102c006au ? 30u : (a0) == 0x102c0084u ? 31u : (a0) == 0x102c0090u ? 32u : (a0) == 0x102c0099u ? 33u : (a0) == 0x102c00acu ? 34u : (a0) == 0x102c00b1u ? 35u : (a0) == 0x102c00b7u ? 36u : (a0) == 0x102c00e9u ? 37u : (a0) == 0x102c00ecu ? 38u : (a0) == 0x102c00f4u ? 39u : (a0) == 0x102c00f8u ? 40u : (a0) == 0x102c00fbu ? 41u : (a0) == 0x102c012du ? 42u : (a0) == 0x102c0134u ? 43u : (a0) == 0x102c0138u ? 44u : (a0) == 0x102c013bu ? 45u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (void *)(uintptr_t)(a6), (struct o_102bff09_7 *)(uintptr_t)(a7), (struct o_102bff09_9 *)(uintptr_t)(a9), (a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))

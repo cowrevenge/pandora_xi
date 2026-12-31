@@ -3,7 +3,7 @@
 #include "KzObject_fn_10027d10_10027d10.h"
 #include "Matrix_Copy_100279f0.h"
 
-void KzObject_fn_10027d10(struct KzObject *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KzObject_fn_10027d10(struct KzObject *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x50u;
@@ -44,5 +44,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
     t5 = Matrix_Copy(XI_PTRP(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     *out_edx = t6;
-    return;
+    return t5;
 }

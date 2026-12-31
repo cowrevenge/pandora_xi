@@ -25,8 +25,8 @@ void FsMacroContainer_FsMacroContainer_call_helper(uint32_t param_1, uint32_t pa
     this = (uint32_t)(param_2 + 4);
     do
     {
-        ((uint32_t)TextInputFiles_ValidateRecord6x3D(-4, (uintptr_t)((struct o_101a1fb0_v3 *)this), (*out_edx), out_eax));
-        this = (uintptr_t)((((struct o_101a1fb0_v3 *)this) + (1)));
+        ((uint32_t)TextInputFiles_ValidateRecord6x3D(-12, (uintptr_t)((struct o_101a1e20_v237 *)this), (*out_edx), out_eax));
+        this = (uintptr_t)((((struct o_101a1e20_v237 *)this) + (1)));
         iVar1 = iVar1 + (-1);
     }
     while (iVar1 != 0);

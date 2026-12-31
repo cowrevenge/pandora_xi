@@ -86,7 +86,7 @@ L_1010d45b: ;
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) == 0u) goto L_1010d4b1;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    *out_eax = (uint32_t)(uintptr_t)((FDtHist_do_free_tail_node((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), xi_ld32(XI_PTR(unsigned char *, esi) + (0)), 0u, in_ebx, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    *out_eax = (uint32_t)(uintptr_t)((FDtHist_do_free_tail_node((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), xi_ld32(XI_PTR(unsigned char *, esi) + (0)), 0u, in_ebx, (pnx_sp0_src - 0x18u), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t1 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) == 0u)
     {
@@ -152,7 +152,7 @@ L_1010d4b1: ;
         xi_st16(self + (72), (uint16_t)(0u));
         xi_st16(self + (70), (uint16_t)(0u));
         pnx_esp = pnx_sp0_src - 0x10u;
-        t12 = Allocator_Generic(0x28u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t12 = Allocator_Generic(0x28u, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t13 = (*out_ecx);
         t14 = (*out_edx);
         if (t12 == 0u)
@@ -184,7 +184,7 @@ L_1010d4b1: ;
         }
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t15 = (FDtDataSet_fn_101085e0(0xcu, 0u, 0u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t15 = (FDtDataSet_fn_101085e0(0xcu, 0u, 0u, edi, esi, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         if (t15 == 0u)
         {
             eax = 0u;

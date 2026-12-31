@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "BlueMagicSetListMenu_virtual_call_routine_101ec360.h"
 
-void BlueMagicSetListMenu_virtual_call_routine(struct o_101ec360_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t BlueMagicSetListMenu_virtual_call_routine(struct o_101ec360_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -10,7 +10,7 @@ void BlueMagicSetListMenu_virtual_call_routine(struct o_101ec360_0 *self, uint32
     uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
-    struct o_100722c0_v180 *t4;
+    struct o_100446a0_v227 *t4;
     uintptr_t t5;
     uint32_t t6;
     if (((uint32_t)((int16_t)self->f_1c)) != arg1)
@@ -59,8 +59,8 @@ L_101ec37b:;
     }
 L_101ec3bb:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define BlueMagicSetListMenu_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) BlueMagicSetListMenu_virtual_call_routine((struct o_101ec360_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define BlueMagicSetListMenu_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) BlueMagicSetListMenu_virtual_call_routine((struct o_101ec360_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

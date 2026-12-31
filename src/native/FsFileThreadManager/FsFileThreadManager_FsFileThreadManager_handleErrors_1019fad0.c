@@ -23,7 +23,7 @@ uint32_t edx;
     uint32_t t9;
     t1 = ((uint32_t)(uintptr_t)self->m_threadSync);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = FsFileThreadManager_wait_and_get_error(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (8))), in_edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = FsFileThreadManager_wait_and_get_error(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (8))), in_edx, (pnx_sp0_src - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     if ((uint8_t)t2 == 0u) goto L_1019fb05;
     edx = t3;

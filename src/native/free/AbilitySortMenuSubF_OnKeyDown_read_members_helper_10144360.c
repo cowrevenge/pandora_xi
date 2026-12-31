@@ -4,8 +4,8 @@
 
 uint32_t AbilitySortMenuSubF_OnKeyDown_read_members_helper(struct o_10144360_0 *self)
 {
-    uint32_t val = self->f_18;
-    return (val & 0xFFFFFF00u) | ((val != 0) ? 1u : 0u);
+    uintptr_t val = self->f_18;
+    return ((uint32_t)val & 0xFFFFFF00u) | ((val != 0) ? 1u : 0u);
     return 0u;
 }
 

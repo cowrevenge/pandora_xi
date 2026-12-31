@@ -8,7 +8,7 @@ void NetCellFont_MeasureTextWidthAll(uint32_t param_1, uint32_t param_2, uint32_
     uint32_t pnx_callee_ecx = 0u;
 *out_eax = param_2;
 *out_ecx = param_1;
-*out_eax = NetCellFont_MeasureTextWidth(XI_CAST(unsigned char *, (*out_ecx)), (*out_ecx), 0u, (*out_eax), (*out_ecx), 0u, &pnx_callee_ecx, out_edx);
+*out_eax = NetCellFont_MeasureTextWidth(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax), (uint32_t)((*out_edx)), (*out_eax), (*out_ecx), 0u, &pnx_callee_ecx, out_edx);
 return;
 /* COW_LIFTED END */
 }

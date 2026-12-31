@@ -34,7 +34,7 @@ uint32_t eax;
 L_10074b74: ;
     t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (12));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = CMoTask_Release(XI_CAST(unsigned char *, ecx), (pnx_esp - 0x4u), out_eax);
+    t3 = CMoTask_Release(XI_CAST(unsigned char *, ecx), (pnx_sp0_src - 0xcu), out_eax);
     t4 = (*out_edx);
     if (t2 != 0u)
     {

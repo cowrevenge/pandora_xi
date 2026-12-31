@@ -27,7 +27,7 @@ L_102679c9: ;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t2 = CPosPassThru_GetPeer(0u, XI_CAST(unsigned char *, arg1 - 4u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), in_esi, in_edi, in_esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = CPosPassThru_GetPeer(0u, XI_CAST(unsigned char *, arg1 - 4u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), in_esi, in_edi, in_esi, (pnx_sp0_src - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_edx);
     if ((int32_t)t2 < 0)
     {

@@ -25,7 +25,7 @@ void cmd_mission(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t 
         else {
           *out_eax = (mission_log_open(XI_CAST(unsigned char *, (*out_ecx)), 0u, (pnx_esp - 0x8u)), 0u);
         }
-        *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 271941876u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 271941876u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 274864184u), 274864184u, 271941876u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 271941876u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       }
       *out_eax = (uint32_t)(param_3); return;
 /* COW_LIFTED END */

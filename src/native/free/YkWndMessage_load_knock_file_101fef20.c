@@ -44,15 +44,15 @@ uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, 
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
-    uintptr_t t16;
+    uint32_t t16;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
-    uintptr_t t8;
-    uintptr_t t9;
+    uint32_t t8;
+    uint32_t t9;
     if (self->f_208 == ((arg1 * 8u) + arg2) + 0x159eu)
     {
         eax = self->f_208;
@@ -63,7 +63,7 @@ uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, 
     *out_eax = eax;
     *out_edx = in_edx;
     t2 = g_10662dcc;
-    t3 = FileMng_ResolveOrExit(-8, 0x0u, t2, t1, eax, edx, in_esi, out_ecx, out_edx, &pnx_callee_esi);
+    t3 = FileMng_ResolveOrExit(-20, 0x0u, t2, t1, eax, edx, in_esi, out_ecx, out_edx, &pnx_callee_esi);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (self->f_204 == t3)
@@ -79,7 +79,7 @@ uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, 
         edx = t5;
         ebx = t3;
         edi = t1;
-        if (self->f_200 != 0)
+        if (self->f_200 != 0u)
         {
             eax = self->f_200;
             *out_eax = (XI_AT(-20) operator_delete(eax, out_eax, out_ecx));
@@ -92,11 +92,11 @@ uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, 
     }
     t8 = self->f_200;
     self->f_204 = ebx;
-    if (t8 == 0)
+    if (t8 == 0u)
     {
         eax = t8;
-        *out_eax = eax;
-        t9 = (XI_AT(-28) Allocator_Generic(XI_ROOM(ebx), out_eax, out_ecx, out_edx));
+        *out_eax = (uint32_t)eax;
+        t9 = (uint32_t)(XI_AT(-20) Allocator_Generic(XI_ROOM(ebx), out_eax, out_ecx, out_edx));
         self->f_200 = t9;
     }
     t10 = self->f_204;
@@ -105,7 +105,7 @@ uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, 
     *out_eax = t11;
     *out_edx = t10;
     t12 = g_10662dcc;
-    t13 = TextInputFiles_ForwardOrExit(-24, 0x0u, t12, edi, t11, t10, 0u, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi);
+    t13 = TextInputFiles_ForwardOrExit(-32, 0x0u, t12, 0u, edi, t11, t10, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi);
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if (((int32_t)t13) >= 0)
@@ -115,7 +115,7 @@ uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, 
     }
     ecx = t14;
     edx = t15;
-    if (self->f_200 == 0)
+    if (self->f_200 == 0u)
     {
         eax = self->f_200;
     }
@@ -123,14 +123,14 @@ uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, 
     {
         eax = self->f_200;
         *out_eax = eax;
-        t16 = (XI_AT(-20) operator_delete(eax, out_eax, out_ecx));
+        t16 = (uint32_t)(XI_AT(-16) operator_delete(eax, out_eax, out_ecx));
         self->f_200 = 0u;
         eax = t16;
     }
     self->f_204 = 0u;
     self->f_208 = 0xffffffffu;
     *out_ebx = in_ebx;
-    return (uint32_t)eax & 0xffffff00u;
+    return ((uint32_t)eax) & 0xffffff00u;
 L_101fefef:;
     self->f_208 = edi;
 L_101feff5:;

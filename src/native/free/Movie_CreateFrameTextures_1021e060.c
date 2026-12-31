@@ -57,7 +57,7 @@ L_1021e0a0: ;
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
-    t6 = D3DXCreateTexture(XI_CAST(unsigned char *, (*out_ecx)), t5, 0x200u, 0x200u, 1u, 0u, 0x15u, 1u, edi, 0u, edi, edx, 0u, (pnx_esp - 0x24u), out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t6 = D3DXCreateTexture(XI_CAST(unsigned char *, (*out_ecx)), 1u, 0u, 0x15u, 1u, edi, t5, 0x200u, 0x200u, 0u, edi, edx, 0u, (pnx_sp0_src - 0x54u), out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if ((int32_t)t6 < 0)

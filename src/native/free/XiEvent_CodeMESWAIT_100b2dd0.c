@@ -57,7 +57,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                         eax = t2;
                         edx = t3;
                         pnx_esp = pnx_sp0_src - 0x8u;
-                        (XiSkeletonActor_XiSkeletonActor_SpeakStop(XI_CAST(struct XiSkeletonActor *, edi), edx, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+                        XiSkeletonActor_XiSkeletonActor_SpeakStop(XI_CAST(struct XiSkeletonActor *, edi), edx, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
                     }
                 }
             }

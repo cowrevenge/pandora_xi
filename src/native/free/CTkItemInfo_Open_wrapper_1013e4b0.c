@@ -24,12 +24,12 @@ uint32_t eax = in_eax;
     }
 E_1013e4b0:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (CTkItemInfo_Open((unsigned char *)(uintptr_t)(uintptr_t)(self), 4u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    CTkItemInfo_Open((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 4u, 1u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
 E_1013e4c0:
     *out_eax = arg3;
     *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (uint32_t)(uintptr_t)((CTkItemInfo_CTkItemInfo_do_reset_state((struct CTkItemInfo *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, arg3, 0u, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx), (*out_eax)));
+    t1 = (uint32_t)(uintptr_t)(CTkItemInfo_CTkItemInfo_do_reset_state((struct CTkItemInfo *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, arg1, arg2, arg3, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;

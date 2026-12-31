@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "gcSwitchVote_inner_step_100f8db0.h"
 
-void gcSwitchVote_inner_step(uintptr_t arg1, struct o_10065250_v113 *arg2, uint32_t arg3, uintptr_t in_eax)
+void gcSwitchVote_inner_step(uintptr_t arg1, struct o_10004f10_18 *arg2, uint32_t arg3, uintptr_t in_eax)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -21,11 +21,11 @@ void gcSwitchVote_inner_step(uintptr_t arg1, struct o_10065250_v113 *arg2, uint3
         esi = (uintptr_t)arg2;
         edi = 0u;
     L_100f8dcf:;
-        if (((struct o_10064440_v2 *)esi)->f_0 == 0u)
+        if (((struct o_10004f10_v366 *)esi)->f_0 == 0u)
         {
             goto L_100f8e94;
         }
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10064440_v2 *)esi)->f_0;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10004f10_v366 *)esi)->f_0;
         if (((uint16_t)edi) >= ((uint16_t)arg3))
         {
             goto L_100f8e94;
@@ -51,9 +51,9 @@ void gcSwitchVote_inner_step(uintptr_t arg1, struct o_10065250_v113 *arg2, uint3
             }
         }
     L_100f8e87:;
-        ((struct o_10064440_v2 *)ecx)->f_0 = (uint8_t)((uint8_t)eax);
-        ecx = (uintptr_t)((((struct o_10064440_v2 *)ecx) + (1)));
-        esi = (uintptr_t)((((struct o_10064440_v2 *)esi) + (1)));
+        ((struct o_10004f10_v366 *)ecx)->f_0 = (uint8_t)((uint8_t)eax);
+        ecx = (uintptr_t)((((struct o_10004f10_v366 *)ecx) + (1)));
+        esi = (uintptr_t)((((struct o_10004f10_v366 *)esi) + (1)));
         edi = edi + 1u;
     L_100f8e8c:;
         if (esi != 0)
@@ -91,11 +91,11 @@ L_100f8e2e:;
     {
         goto L_100f8e7f;
     }
-    if (((struct o_10064440_v2 *)esi)[1].f_0 == 0u)
+    if (((struct o_10004f10_v366 *)esi)[1].f_0 == 0u)
     {
         goto L_100f8e94;
     }
-    edx = ((struct o_10064440_v2 *)esi)[1].f_0;
+    edx = ((struct o_10004f10_v366 *)esi)[1].f_0;
     if ((((uint8_t *)&g_109f9560.p_1)[(uint8_t)edx] & 8u) == 0u)
     {
         goto L_100f8e94;
@@ -104,12 +104,12 @@ L_100f8e2e:;
     {
         goto L_100f8e94;
     }
-    ((struct o_10064440_v2 *)ecx)->f_0 = (uint8_t)((uint8_t)eax);
-    t1 = ((struct o_10064440_v2 *)esi)[1].f_0;
-    ((struct o_10064440_v2 *)ecx)[1].f_0 = (uint8_t)((uint8_t)t1);
+    ((struct o_10004f10_v366 *)ecx)->f_0 = (uint8_t)((uint8_t)eax);
+    t1 = ((struct o_10004f10_v366 *)esi)[1].f_0;
+    ((struct o_10004f10_v366 *)ecx)[1].f_0 = (uint8_t)((uint8_t)t1);
     eax = ((uint32_t)eax & 0xffffff00u) | t1;
-    ecx = (uintptr_t)((((struct o_10064440_v2 *)ecx) + (2)));
-    esi = (uintptr_t)((((struct o_10064440_v2 *)esi) + (2)));
+    ecx = (uintptr_t)((((struct o_10004f10_v366 *)ecx) + (2)));
+    esi = (uintptr_t)((((struct o_10004f10_v366 *)esi) + (2)));
     edi = edi + 2u;
     goto L_100f8e8c;
 L_100f8e7f:;
@@ -125,4 +125,4 @@ L_100f8e7f:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcSwitchVote_inner_step(a0, a1, a2, a3) gcSwitchVote_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_10065250_v113 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3))
+#define gcSwitchVote_inner_step(a0, a1, a2, a3) gcSwitchVote_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_10004f10_18 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3))

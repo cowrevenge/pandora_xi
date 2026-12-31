@@ -14,15 +14,15 @@ void send_0x117_unity_quest(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out
 {
     uintptr_t pnx_callee_ecx = 0u;
     struct o_100fc7b0_v11 *iVar1;
-    iVar1 = ((struct o_100fc7b0_v11 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 279u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 279u, out_eax, &pnx_callee_ecx, out_edx, 279u, 279u, 0u));
+    iVar1 = ((struct o_100fc7b0_v11 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 279u, out_eax, &pnx_callee_ecx, out_edx, 279u, 0u, 0u));
     if (iVar1 == 0)
     {
         *out_eax = 0;
         return;
     }
     iVar1->f_4 = param_1;
-    *out_eax = (enQueSet((struct o_100ddd20_0 *)iVar1, 8, 0, out_edx), 0u);
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
+    *out_eax = enQueSet((struct o_100ddd20_0 *)iVar1, 8, 0, out_edx);
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
     return;
 }
 

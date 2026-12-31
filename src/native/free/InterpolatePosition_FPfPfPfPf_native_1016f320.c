@@ -160,7 +160,7 @@ L_1016f392: ;
     xi_stf32(pnx_sp0 + (-28), (float)((float)d19));
     t20 = arg_0x8;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
-    t21 = CheckPolygonInnner((uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), ebx, 0u, pnx_st, pnx_top, 0u);
+    t21 = CheckPolygonInnner((uint32_t)(pnx_sp0_src + (uint32_t)(-36)), ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, pnx_st, pnx_top, 0u);
     if (t21 != 0u)
     {
         eax = t21;
@@ -173,7 +173,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-48))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-48));
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t22 = (uint32_t)(uintptr_t)(DoesShpereIntersect((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), esi, pnx_st, pnx_top, 0u));
+    t22 = (uint32_t)(uintptr_t)(DoesShpereIntersect((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), esi, pnx_st, pnx_top, 0u));
     if (t22 != 0u)
     {
         eax = t22;
@@ -186,7 +186,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
     *out_eax = eax;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-24));
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t23 = (uint32_t)(uintptr_t)(DoesShpereIntersect((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), esi, pnx_st, pnx_top, 0u));
+    t23 = (uint32_t)(uintptr_t)(DoesShpereIntersect((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), esi, pnx_st, pnx_top, 0u));
     t24 = (*out_edx);
     if (t23 != 0u)
     {
@@ -199,7 +199,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-48));
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t25 = (uint32_t)(uintptr_t)(DoesShpereIntersect((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), esi, pnx_st, pnx_top, 0u));
+    t25 = (uint32_t)(uintptr_t)(DoesShpereIntersect((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), esi, pnx_st, pnx_top, 0u));
     if (t25 == 0u) goto L_1016f6b1;
     eax = t25;
 L_1016f471: ;

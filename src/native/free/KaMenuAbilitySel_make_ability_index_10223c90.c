@@ -63,7 +63,7 @@ E_10223ca2:
     *out_eax = eax;
     *out_edx = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t3 = (uint32_t)(uintptr_t)(KaComMakeIndex((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x160u), eax, (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x160u), t2, 0xb00u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1)), eax, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x160u), 0u, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), t2, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
+    t3 = (uint32_t)(uintptr_t)(KaComMakeIndex(0u, 0xb00u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1)), eax, (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x160u), (uint32_t)(pnx_sp0_src + (uint32_t)(-1)), eax, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x160u), 0u, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), t2, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     xi_st32(self + (5984), (uint32_t)(t3));

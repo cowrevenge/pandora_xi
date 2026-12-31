@@ -9,7 +9,7 @@ uintptr_t FDtCondition_ParseDeclaration_shared_step(struct o_101093f0_0 *self, u
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
-    uintptr_t edx;
+    struct o_101093f0_v1 *edx;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
@@ -20,12 +20,12 @@ uintptr_t FDtCondition_ParseDeclaration_shared_step(struct o_101093f0_0 *self, u
         goto L_10109425;
     }
     edx = self->f_4;
-    if (((struct o_101093f0_v1 *)edx)->f_4 == 0)
+    if (edx->f_4 == 0)
     {
-        eax = ((struct o_101093f0_v1 *)edx)->f_4;
+        eax = edx->f_4;
         goto L_10109425;
     }
-    eax = ((struct o_101093f0_v1 *)edx)->f_4;
+    eax = edx->f_4;
     edi = eax;
     eax = 0u;
     ecx = 0xffffffffu;
@@ -59,7 +59,7 @@ uintptr_t FDtCondition_ParseDeclaration_shared_step(struct o_101093f0_0 *self, u
     {
         goto L_10109425;
     }
-    return ((uint32_t)eax & 0xffffff00u) | ((struct o_10109000_v21 *)((struct o_101093f0_v1 *)edx)->f_4)->a_0[(uint32_t)((uint16_t)arg1)];
+    return ((uint32_t)eax & 0xffffff00u) | ((uint8_t *)edx->f_4)[(int32_t)((uint32_t)arg1)];
 L_10109425:;
     return (uint32_t)eax & 0xffffff00u;
     return eax;

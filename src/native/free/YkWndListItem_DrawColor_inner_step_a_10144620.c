@@ -32,7 +32,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = YkWndListItem_DrawColor_inner_step_a_shared_step_a(t4, t1);
     t6 = (*out_ecx);
     t7 = (*out_edx);
-    t8 = (YkWndListItem_DrawColor_inner_step_a_shared_step((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
+    t8 = (YkWndListItem_DrawColor_inner_step_a_shared_step((pnx_sp0_src - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t9 = (uint16_t)t5 + (XI_GLOBAL(uint16_t, 0x105782aeu)) - t8;
     return t9;
     return 0u;

@@ -27,12 +27,12 @@ void CKaTarget_IsLost(struct o_10159540_0 *param_1, uintptr_t *out_eax, uintptr_
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     *out_esi = (uintptr_t)((struct o_10159540_3 *)(*out_ecx));
     char cVar1;
     uintptr_t iVar2;
-    struct o_10159540_v14 *uVar3;
+    struct o_10083430_v291 *uVar3;
     if (((int8_t)param_1->f_20) == '\0')
     {
         *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
@@ -51,7 +51,7 @@ void CKaTarget_IsLost(struct o_10159540_0 *param_1, uintptr_t *out_eax, uintptr_
             *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
             return;
         }
-        uVar3 = ((struct o_10159540_v14 *)menu_fulllog_fn_101cc4f0());
+        uVar3 = ((struct o_10083430_v291 *)menu_fulllog_fn_101cc4f0());
         cVar1 = (CKaTarget_IsTargetMonster((uintptr_t)((struct o_10159540_3 *)(*out_ecx)), (uintptr_t)uVar3, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
         if (cVar1 == '\x01')
         {
@@ -68,7 +68,7 @@ void CKaTarget_IsLost(struct o_10159540_0 *param_1, uintptr_t *out_eax, uintptr_
             }
         }
     }
-    cVar1 = ((uint32_t)CKaTarget_CheckTargetLength(-8, (uintptr_t)((struct o_10159540_3 *)(*out_ecx)), 1112014848u, 1112014848u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx));
+    cVar1 = ((uint32_t)CKaTarget_CheckTargetLength(-12, (uintptr_t)((struct o_10159540_3 *)(*out_ecx)), 1112014848u, 1112014848u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx));
     *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(cVar1 == '\0')) & 0xffu));
     return;
 }

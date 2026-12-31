@@ -109,10 +109,10 @@ uint32_t CCmdQueue_Remove(struct o_10269410_0 *self, struct o_10269410_1 *arg1, 
     eax = (uintptr_t)((struct o_10269410_v12 *)esi)->f_0;
     loc_18 = (uintptr_t)((struct o_10269410_v12 *)esi)->f_0;
 L_10269461:;
-    l_2c = (uintptr_t)((struct o_10269410_v17 *)eax);
+    l_2c = (uintptr_t)((struct o_10269320_v161 *)eax);
     *out_ecx = (uintptr_t)((struct o_10269410_v12 *)esi);
     *out_edx = (uint32_t)edx;
-    t3 = (CBaseList_GetI((struct o_10269bb0_0 *)((struct o_10269410_v17 *)eax), out_eax), (*out_eax));
+    t3 = (CBaseList_GetI((struct o_10269bb0_0 *)((struct o_10269320_v161 *)eax), out_eax), (*out_eax));
     t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
     if (t3 == (uintptr_t)arg1)

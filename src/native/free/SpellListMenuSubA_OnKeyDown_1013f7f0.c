@@ -6,7 +6,7 @@
 #include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "menu_abisortw_fn_10222b90_10222b90.h"
 
-void SpellListMenuSubA_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SpellListMenuSubA_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebx = 0u;
@@ -72,31 +72,31 @@ E_1013f803:
     case 0x1013f855u: goto L_1013f855;
     default: XI_TRAP(0x1013f803u, "switch");
     }
-    return;
+    return 0;
 L_1013f80a: ;
 E_1013f80a:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t13 = (menu_abisortw_fn_10222b90(1u, 0u, 1u, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t13 = menu_abisortw_fn_10222b90(1u, 0u, 1u, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_edx);
     eax = t13;
     edx = t14;
 E_1013f815:
     *out_edx = edx;
-    return;
+    return eax;
 L_1013f81b: ;
 E_1013f81b:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t11 = (menu_abisortw_fn_10222b90(3u, 0u, 1u, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t11 = menu_abisortw_fn_10222b90(3u, 0u, 1u, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_edx);
     eax = t11;
     edx = t12;
 E_1013f826:
     *out_edx = edx;
-    return;
+    return eax;
 L_1013f82c: ;
 E_1013f82c:
     *out_ecx = (uint32_t)(uintptr_t)(self);
@@ -119,19 +119,19 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t10;
 E_1013f841:
     *out_edx = edx;
-    return;
+    return eax;
 L_1013f844: ;
 E_1013f844:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = (menu_abisortw_fn_10222b90(2u, 0u, 1u, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t4 = menu_abisortw_fn_10222b90(2u, 0u, 1u, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
 E_1013f84f:
     *out_edx = edx;
-    return;
+    return eax;
 L_1013f855: ;
 E_1013f855:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
@@ -145,5 +145,5 @@ E_1013f85e:
 L_1013f861: ;
 E_1013f861:
     *out_edx = edx;
-    return;
+    return eax;
 }

@@ -12,7 +12,7 @@ uintptr_t free_dt__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cpp
     uint32_t l_4;
 #endif
     double d3;
-    uintptr_t eax = (uint32_t)(*out_eax);
+    uintptr_t eax = (*out_eax);
     uint32_t ecx;
     uintptr_t edx;
     uint32_t t1;
@@ -24,7 +24,7 @@ uintptr_t free_dt__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cpp
     switch (pnx_entry)
     {
         case 1:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
@@ -32,7 +32,7 @@ uintptr_t free_dt__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cpp
             *out_esi = l_4;
             goto E_10060462;
         case 2:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
@@ -40,7 +40,7 @@ uintptr_t free_dt__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cpp
             *out_esi = l_4;
             goto E_1006046c;
         case 3:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
@@ -48,7 +48,7 @@ uintptr_t free_dt__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cpp
             *out_esi = l_4;
             goto E_10060498;
         case 4:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             self = machine_esi;

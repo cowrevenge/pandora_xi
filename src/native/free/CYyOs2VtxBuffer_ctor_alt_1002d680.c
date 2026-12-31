@@ -24,7 +24,7 @@ uintptr_t CYyOs2VtxBuffer_ctor_alt(struct o_1002d680_0 *self, struct o_1002d680_
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    CMoTask_Constructor(-4, (uintptr_t)self, in_eax, in_edx, &pnx_callee_eax, out_edx);
+    CMoTask_Constructor(-12, (uintptr_t)self, in_eax, in_edx, &pnx_callee_eax, out_edx);
     t1 = (*out_edx);
     self->f_0 = (void *)c_1032a7b0;
     self->f_38 = 0u;
@@ -50,7 +50,7 @@ uintptr_t CYyOs2VtxBuffer_ctor_alt(struct o_1002d680_0 *self, struct o_1002d680_
     self->f_54 = 0u;
     self->f_58 = 0u;
     t2 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(-8, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_12c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)(&self->p_64), (uintptr_t)t2, (uintptr_t)(&g_10351628), (uintptr_t)0u, (uintptr_t)(&self->p_64), (uintptr_t)0u);
+    XI_CALL_AT(-8, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_12c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)(&self->p_64), (uintptr_t)t2, (uintptr_t)(&g_10351628), (uintptr_t)0u, (uintptr_t)(&self->p_64), (uintptr_t)0u);
     self->f_68 = (uint8_t)0u;
     self->f_69 = (uint8_t)0u;
     self->f_6a = 0u;

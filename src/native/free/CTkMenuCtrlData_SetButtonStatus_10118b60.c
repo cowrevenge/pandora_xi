@@ -6,9 +6,9 @@
 /* not converted yet: CTkDrawCtrlButton_SetMenuCtrlID */
 #ifdef XI_JUDGE32
 #include "CTkDrawCtrlButton_SetMenuCtrlID_10119970.h"
-#define CTkDrawCtrlButton_SetMenuCtrlID(a0, a1, a2, a3) (CTkDrawCtrlButton_SetMenuCtrlID)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#define CTkDrawCtrlButton_SetMenuCtrlID(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(CTkDrawCtrlButton_SetMenuCtrlID)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
 #else
-extern void CTkDrawCtrlButton_SetMenuCtrlID(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t CTkDrawCtrlButton_SetMenuCtrlID(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
 /* not converted yet: CTkObList_GetNext */
 #ifdef XI_JUDGE32
@@ -17,7 +17,7 @@ extern void CTkDrawCtrlButton_SetMenuCtrlID(uintptr_t, uintptr_t, uintptr_t, uin
 #else
 extern uintptr_t CTkObList_GetNext(uintptr_t, uintptr_t, uintptr_t *);
 #endif
-void CTkMenuCtrlData_SetButtonStatus(struct o_101181d0_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CTkMenuCtrlData_SetButtonStatus(struct o_101181d0_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -38,7 +38,7 @@ void CTkMenuCtrlData_SetButtonStatus(struct o_101181d0_0 *self, uintptr_t arg1, 
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     l_4 = (uintptr_t)self;
     l_8 = in_esi;
     l_c = in_edi;
@@ -77,14 +77,14 @@ L_10118b93:;
     eax = l_4;
     *out_esi = l_8;
     *out_edi = l_c;
-    return;
+    return eax;
 L_10118ba1:;
     l_10 = arg1;
     *out_eax = eax;
-    t5 = (CTkDrawCtrlButton_SetMenuCtrlID((uintptr_t)((struct o_10118b60_8 *)(*out_ecx)), arg1, edx, out_edx), 0u);
+    t5 = CTkDrawCtrlButton_SetMenuCtrlID((uintptr_t)((struct o_10118b60_8 *)(*out_ecx)), arg1, edx, out_edx);
     eax = t5;
 L_10118bad:;
-    return;
+    return eax;
 }
 
 #undef CTkDrawCtrlButton_SetMenuCtrlID
@@ -95,4 +95,4 @@ L_10118bad:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuCtrlData_SetButtonStatus(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a6) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define CTkMenuCtrlData_SetButtonStatus(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a6) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

@@ -385,7 +385,7 @@ L_102a4efb: ;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t60));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t60 - 0x30u));
     pnx_esp = pnx_sp0_src - 0x28u;
-    sqmoMayaChannelDestroy_do_memmove_do_game_in_file_sqStructArray_e_wrapper_shared_step_inner_step(t60 - 0x30u, t60, t56, 0u, (pnx_esp - 0x10u), t56, pnx_st, pnx_top, 0u, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    sqmoMayaChannelDestroy_do_memmove_do_game_in_file_sqStructArray_e_wrapper_shared_step_inner_step(t60 - 0x30u, t60, t56, 0u, (pnx_sp0_src - 0x40u), t56, pnx_st, pnx_top, 0u, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     d61 = xi_fpop(pnx_st, pnx_top);
     d62 = xi_fr(pnx_fcw, d61 + (double)xi_ldf32(pnx_sp0 + (-8)));
     xi_stf32(XI_PTR(unsigned char *, esi) + (112), (float)((float)d62));

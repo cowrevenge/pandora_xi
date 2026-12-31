@@ -62,7 +62,7 @@ uint32_t auction_do_send_0x04E_auc(void *self, uintptr_t arg1, uintptr_t in_eax,
     t6 = (uint32_t)(*out_edx);
     ((struct o_100dfa40_v9 *)esi)->f_5 = (uint8_t)((uint8_t)arg1);
     *out_edx = t6;
-    t7 = ((XI_AT(-20) RecvClose(esi, 0u, out_ecx, out_edx)), 0u);
+    t7 = ((XI_AT(-24) RecvClose(esi, 0u, out_ecx, out_edx)), 0u);
     t8 = (uint32_t)(*out_edx);
     *out_edx = t8;
     return (t7 & 0xffffff00u) | 1u;

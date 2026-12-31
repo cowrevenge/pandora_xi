@@ -37,7 +37,7 @@ L_101cea0f: ;
                 ecx = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                (YkFurniture_ResetColor(XI_CAST(unsigned char *, ecx), arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (YkFurniture_ResetColor(XI_CAST(unsigned char *, ecx), arg1, edx, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t3 = (*out_edx);
                 edx = t3;
             }

@@ -73,7 +73,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1fcu);
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-460));
         *out_edx = arg3;
         pnx_esp = pnx_sp0_src - 0x1dcu;
-        t6 = FsTextInput_ExpandMarkedPhrase((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1 + esi), 0x80u, (uint32_t)(pnx_sp0_src + (uint32_t)(-452)), 0x1c2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-460)), arg3, arg4, 0u, eax, 0u, in_ebx, in_edi, edx, esi, 0u, 0u, 0u, in_ebx, in_edi, esi, (pnx_esp - 0x20u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t6 = FsTextInput_ExpandMarkedPhrase(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-460)), arg3, arg4, arg1 + esi, 0x80u, (uint32_t)(pnx_sp0_src + (uint32_t)(-452)), 0u, eax, 0u, in_ebx, in_edi, edx, esi, 0u, 0u, 0u, in_ebx, in_edi, esi, (pnx_esp - 0x20u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t7 = (*out_edx);
         if ((int32_t)t6 < 0)
         {

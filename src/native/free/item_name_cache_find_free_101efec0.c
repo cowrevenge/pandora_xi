@@ -11,13 +11,13 @@ void item_name_cache_find_free(uintptr_t param_1, uintptr_t *out_eax)
     pcVar2 = (uint32_t)((uint32_t)param_1 + 4);
     do
     {
-        if (((struct o_101efea0_v2 *)pcVar2)->f_0 == '\0')
+        if (((struct o_101d72c0_v0 *)pcVar2)->f_0 == '\0')
         {
             *out_eax = iVar1;
             return;
         }
         iVar1 = iVar1 + 1;
-        pcVar2 = (uintptr_t)((((struct o_101efea0_v2 *)pcVar2) + (1)));
+        pcVar2 = (uintptr_t)((((struct o_101d72c0_v0 *)pcVar2) + (1)));
     }
     while (iVar1 < 6);
     *out_eax = -1;

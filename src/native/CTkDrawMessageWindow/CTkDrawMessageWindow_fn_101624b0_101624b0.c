@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkDrawMessageWindow_fn_101624b0_101624b0.h"
 
-uint32_t CTkDrawMessageWindow_fn_101624b0(struct o_101624b0_0 *self)
+uintptr_t CTkDrawMessageWindow_fn_101624b0(struct o_101624b0_0 *self)
 {
     uintptr_t eax = 0u;
     uint32_t edi;
@@ -14,8 +14,8 @@ uint32_t CTkDrawMessageWindow_fn_101624b0(struct o_101624b0_0 *self)
     uint32_t t4;
     uint32_t t5;
     uintptr_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    uintptr_t t7;
+    uintptr_t t8;
     t1 = (uint32_t)self->f_34 - ((uint32_t)((int16_t)((uintptr_t)self->f_54)));
     t2 = self->f_54;
     self->f_34 = t1;
@@ -39,10 +39,10 @@ uint32_t CTkDrawMessageWindow_fn_101624b0(struct o_101624b0_0 *self)
         t6 = (edi + (uint32_t)esi) - edx;
         self->f_34 = t6;
     }
-    t7 = self->f_3c - 0x14u;
+    t7 = (uint32_t)self->f_3c - 0x14u;
     t8 = self->f_3c;
     self->f_3c = t7;
-    if (((int32_t)(t8 - 0x14u)) >= 0)
+    if (((int32_t)((uint32_t)t8 - 0x14u)) >= 0)
     {
         eax = t7;
     }
@@ -51,8 +51,8 @@ uint32_t CTkDrawMessageWindow_fn_101624b0(struct o_101624b0_0 *self)
         eax = t7;
         self->f_3c = 0u;
     }
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkDrawMessageWindow_fn_101624b0(a0) CTkDrawMessageWindow_fn_101624b0((struct o_101624b0_0 *)(uintptr_t)(a0))
+#define CTkDrawMessageWindow_fn_101624b0(a0) ((uint32_t)(uintptr_t)CTkDrawMessageWindow_fn_101624b0((struct o_101624b0_0 *)(uintptr_t)(a0)))

@@ -5,7 +5,7 @@
 #include "TexMgr_FindByName_1003aea0.h"
 #include "Util_Copy16Bytes_10039810.h"
 
-void YmScheduler_fn_1001dc30(struct YmScheduler *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YmScheduler_fn_1001dc30(struct YmScheduler *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -25,7 +25,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    t1 = (TexMgr_FindByName((XI_GLOBAL(uint32_t, 0x1047b970u)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg1, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t1 = (TexMgr_FindByName((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg1, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -46,5 +46,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
         edx = t4;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

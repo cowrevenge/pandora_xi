@@ -24,7 +24,7 @@ void sqopOpcodeNew(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t uVar1;
-    uVar1 = ((uint32_t)sqMemPoolAlloc(-20, 0x0u, 0u, 1u, 12u, (uintptr_t)(&g_103bc6c0), 35u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    uVar1 = ((uint32_t)sqMemPoolAlloc(-24, 0x0u, 35u, 1u, 12u, (uintptr_t)(&g_103bc6c0), 35u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     (sqopOpcodeNew_noop_helper(), 0u);
     *out_eax = uVar1;
     return;

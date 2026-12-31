@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CheckPolygonInnner_1016f6c0.h"
 
-uint32_t CheckPolygonInnner(struct o_1001e7d0_1 *arg4, struct o_1001e7d0_1 *arg5, struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *arg2, struct o_1001e7d0_1 *arg3, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t CheckPolygonInnner(struct o_1001e6d0_1 *arg4, struct o_1001e6d0_1 *arg5, struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, struct o_1001e6d0_1 *arg3, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d10;
@@ -115,4 +115,4 @@ L_1016f8f9:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CheckPolygonInnner(a0, a1, a2, a3, a4, a5, a6, a7, a8) CheckPolygonInnner((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2), (struct o_1001e7d0_1 *)(uintptr_t)(a3), (struct o_1001e7d0_1 *)(uintptr_t)(a4), (a5), (a6), (a7), (a8))
+#define CheckPolygonInnner(a0, a1, a2, a3, a4, a5, a6, a7, a8) CheckPolygonInnner((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (struct o_1001e6d0_1 *)(uintptr_t)(a3), (struct o_1001e6d0_1 *)(uintptr_t)(a4), (a5), (a6), (a7), (a8))

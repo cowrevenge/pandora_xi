@@ -3,7 +3,7 @@
 #include "item_bit_math_small_bg_10100bb0.h"
 #include "item_bit_math_routine_b_10100850.h"
 
-uint32_t item_bit_math_small_bg(struct o_101008d0_0 *arg1, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t item_bit_math_small_bg(struct o_10100830_0 *arg1, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t t1;
@@ -18,4 +18,4 @@ uint32_t item_bit_math_small_bg(struct o_101008d0_0 *arg1, uint32_t arg3, uint32
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_bit_math_small_bg(a0, a1, a2, a3, a4) item_bit_math_small_bg((struct o_101008d0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define item_bit_math_small_bg(a0, a1, a2, a3, a4) item_bit_math_small_bg((struct o_10100830_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

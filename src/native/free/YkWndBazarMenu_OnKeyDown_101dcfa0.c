@@ -5,8 +5,10 @@
 #include "YkWndShop_Open_102107d0.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void YkWndBazarMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndBazarMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -51,7 +53,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x1036f868u, 1u, 0u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 0x1036f868u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_edx);
     *out_edx = t2;
-    return;
+    return t1;
 L_101dcfdd: ;
     *out_eax = eax;
     *out_edx = in_edx;
@@ -61,16 +63,16 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     d5 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t4;
     xi_fpush(pnx_st, pnx_top, d5);
-    return;
+    return t3;
 L_101dcfe5: ;
     *out_eax = (XI_GLOBAL(uint32_t, 0x1066348cu));
     t6 = (XI_GLOBAL(uint32_t, 0x1066348cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t7 = (YkWndShop_Open((XI_GLOBAL(uint32_t, 0x10664508u)), t6, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (YkWndShop_Open((XI_GLOBAL(uint32_t, 0x10664508u)), t6, in_ebx, in_edi, in_esi, in_zf, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
     eax = t7;
     edx = t8;
 L_101dcff6: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

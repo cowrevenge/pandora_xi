@@ -270,7 +270,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc4u);
     t14 = (*out_edx);
     xi_st32(pnx_sp0 + (-200), (uint32_t)(t13));
     *out_edx = t14;
-    t15 = (KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), t13, ebx, edi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t15 = KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), t13, ebx, edi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t16 = (*out_edx);
     *out_edx = t16;
     t17 = (XiSkeletonActor_CollisionMouseCursor_inner_step(esi, (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
@@ -374,7 +374,7 @@ E_100d0069:
     *out_eax = eax;
     *out_edx = t31;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc4u);
-    t32 = XiSkeletonActor_CollisionMouseCursor_step_CallPartIndex(XI_CAST(unsigned char *, ebx), (uint32_t)(pnx_sp0_src + (uint32_t)(-112)), xi_ld32(pnx_sp0 + (-260)), xi_ld32(pnx_sp0 + (-256)), xi_ld32(pnx_sp0 + (-252)), xi_ld32(pnx_sp0 + (-248)), xi_ld32(pnx_sp0 + (-244)), XI_CAST(double *, xi_ld32(pnx_sp0 + (-240))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-236))), xi_ld32(pnx_sp0 + (-232)), out_eax, &pnx_callee_ecx, out_edx);
+    t32 = XiSkeletonActor_CollisionMouseCursor_step_CallPartIndex(XI_CAST(unsigned char *, ebx), (uint32_t)(pnx_sp0_src + (uint32_t)(-112)), xi_ld32(pnx_sp0 + (-260)), xi_ld32(pnx_sp0 + (-256)), xi_ld32(pnx_sp0 + (-252)), (pnx_sp0_src - 0x110u), xi_ld32(pnx_sp0 + (-244)), XI_CAST(double *, xi_ld32(pnx_sp0 + (-240))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-236))), xi_ld32(pnx_sp0 + (-232)), out_eax, &pnx_callee_ecx, out_edx);
     t33 = (*out_edx);
     if ((uint8_t)t32 == 0u)
     {
@@ -393,7 +393,7 @@ E_100d009c:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-96));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc4u);
-    t34 = XiSkeletonActor_CollisionMouseCursor_step_CallPartIndex(XI_CAST(unsigned char *, ebp), (uint32_t)(pnx_sp0_src + (uint32_t)(-96)), xi_ld32(pnx_sp0 + (-260)), xi_ld32(pnx_sp0 + (-256)), xi_ld32(pnx_sp0 + (-252)), xi_ld32(pnx_sp0 + (-248)), xi_ld32(pnx_sp0 + (-244)), XI_CAST(double *, xi_ld32(pnx_sp0 + (-240))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-236))), xi_ld32(pnx_sp0 + (-232)), out_eax, &pnx_callee_ecx, out_edx);
+    t34 = XiSkeletonActor_CollisionMouseCursor_step_CallPartIndex(XI_CAST(unsigned char *, ebp), (uint32_t)(pnx_sp0_src + (uint32_t)(-96)), xi_ld32(pnx_sp0 + (-260)), xi_ld32(pnx_sp0 + (-256)), xi_ld32(pnx_sp0 + (-252)), (pnx_sp0_src - 0x110u), xi_ld32(pnx_sp0 + (-244)), XI_CAST(double *, xi_ld32(pnx_sp0 + (-240))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-236))), xi_ld32(pnx_sp0 + (-232)), out_eax, &pnx_callee_ecx, out_edx);
     t35 = (*out_edx);
     if ((uint8_t)t34 == 0u)
     {
@@ -562,7 +562,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc4u);
     t63 = (*out_edx);
     *out_edx = t63;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc4u);
-    *out_eax = (KzObject_GetTargetableElemPos(XI_CAST(unsigned char *, t62), (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), pnx_st, pnx_top, 0u), 0u);
+    *out_eax = KzObject_GetTargetableElemPos(XI_CAST(unsigned char *, t62), (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), pnx_st, pnx_top, 0u);
     t64 = (*out_edx);
     d65 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-140)) + (double)xi_ldf32(pnx_sp0 + (-176)));
     xi_st32(pnx_sp0 + (-200), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-156))));
@@ -656,7 +656,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc4u);
     t90 = (*out_edx);
     *out_edx = t90;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc4u);
-    *out_eax = (KzObject_GetTargetableElemPos(XI_CAST(unsigned char *, t89), (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), pnx_st, pnx_top, 0u), 0u);
+    *out_eax = KzObject_GetTargetableElemPos(XI_CAST(unsigned char *, t89), (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), pnx_st, pnx_top, 0u);
     t91 = (*out_edx);
     d92 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-140)) + (double)xi_ldf32(pnx_sp0 + (-176)));
     xi_st32(pnx_sp0 + (-200), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-156))));

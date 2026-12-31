@@ -29,7 +29,7 @@ uint32_t eax;
     {
         eax = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        *out_eax = (uint32_t)(uintptr_t)(operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)));
+        *out_eax = (uint32_t)(uintptr_t)(operator_delete(eax, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         xi_st32(self + (2236), (uint32_t)(0u));

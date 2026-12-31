@@ -20,15 +20,15 @@ extern uintptr_t XiEvent_ctor(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 #ifdef XI_JUDGE32
 #include "XiEvent_RestoreActer_100bd5f0.h"
 #ifdef XI_STACK
-#define XiEvent_RestoreActer(sp, a0, a2, a3) (XiEvent_RestoreActer)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#define XiEvent_RestoreActer(sp, a0, a2, a3) ((uintptr_t)(uint32_t)(XiEvent_RestoreActer)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
 #else
-#define XiEvent_RestoreActer(sp, a0, a2, a3) (XiEvent_RestoreActer)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#define XiEvent_RestoreActer(sp, a0, a2, a3) ((uintptr_t)(uint32_t)(XiEvent_RestoreActer)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
 #endif
 #else
-extern void XiEvent_RestoreActer(uintptr_t, uintptr_t *, uintptr_t *);
+extern uintptr_t XiEvent_RestoreActer(uintptr_t, uintptr_t *, uintptr_t *);
 #define XiEvent_RestoreActer(sp, ...) (XiEvent_RestoreActer)(__VA_ARGS__)
 #endif
-void XiAtelBuff_EventNew(struct o_1008edc0_0 *self, uintptr_t arg1, struct o_1008edc0_2 *arg2, uintptr_t arg3, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void XiAtelBuff_EventNew(struct o_1008edc0_0 *self, uintptr_t arg1, uintptr_t arg2, struct o_1008edc0_3 *arg3, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -36,12 +36,12 @@ void XiAtelBuff_EventNew(struct o_1008edc0_0 *self, uintptr_t arg1, struct o_100
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t esi = in_esi;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -49,7 +49,7 @@ void XiAtelBuff_EventNew(struct o_1008edc0_0 *self, uintptr_t arg1, struct o_100
     if (((int8_t)self->f_120) >= 0)
     {
         t1 = (XI_AT(-16) Allocator_Generic(XI_ROOM(0x268u), out_eax, out_ecx, out_edx));
-        t2 = (uint32_t)(*out_edx);
+        t2 = (*out_edx);
         if (t1 == 0)
         {
             eax = t1;
@@ -59,8 +59,8 @@ void XiAtelBuff_EventNew(struct o_1008edc0_0 *self, uintptr_t arg1, struct o_100
         else
         {
             eax = t1;
-            t3 = XiEvent_ctor(-16, 0x0u, eax, arg1, (uintptr_t)arg2, arg3, in_ebx, in_edi, (uintptr_t)arg2, esi, in_edi, esi, (uintptr_t)arg2, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-            t4 = (uint32_t)(*out_edx);
+            t3 = XiEvent_ctor(-24, 0x0u, eax, arg1, (uintptr_t)arg3, (uintptr_t)arg3, in_ebx, in_edi, arg2, esi, in_edi, esi, arg2, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            t4 = (*out_edx);
             eax = t3;
             edx = t4;
             esi = t3;
@@ -73,7 +73,7 @@ void XiAtelBuff_EventNew(struct o_1008edc0_0 *self, uintptr_t arg1, struct o_100
             if (esi != 0)
             {
                 *out_eax = (uint32_t)eax;
-                t6 = (XiEvent_RestoreActer(-12, esi, out_eax, out_edx), (*out_eax));
+                t6 = XiEvent_RestoreActer(-12, esi, out_eax, out_edx);
                 t7 = (*out_ecx);
                 t8 = (*out_edx);
                 (XI_AT(-16) operator_delete(esi, out_eax, out_ecx));
@@ -88,4 +88,4 @@ void XiAtelBuff_EventNew(struct o_1008edc0_0 *self, uintptr_t arg1, struct o_100
 #undef XiEvent_RestoreActer
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_EventNew(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) XiAtelBuff_EventNew((struct o_1008edc0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_1008edc0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define XiAtelBuff_EventNew(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) XiAtelBuff_EventNew((struct o_1008edc0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1008edc0_3 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

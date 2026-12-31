@@ -27,36 +27,36 @@ void SqmoFrameChannel_in_file_sqmoFrameChannel_e(struct o_102945c0_0 *param_1, u
     iVar2 = 0;
     if (((int32_t)param_1->f_30) != 0)
     {
-        *out_eax = ((uint32_t)sqMemFree(-16, (*out_eax), (uintptr_t)(&g_103bb558), 461u, 0u, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = ((uint32_t)sqMemFree(-28, (*out_eax), (uintptr_t)(&g_103bb558), 461u, 0u, out_eax, &pnx_callee_ecx, out_edx));
     }
     if (((int32_t)param_1->f_34) != 0)
     {
-        *out_eax = ((uint32_t)sqMemFree(-16, (int32_t)param_1->f_34, (uintptr_t)(&g_103bb558), 0x1d0, 0u, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = ((uint32_t)sqMemFree(-28, (int32_t)param_1->f_34, (uintptr_t)(&g_103bb558), 0x1d0, 0u, out_eax, &pnx_callee_ecx, out_edx));
     }
     if (param_1->f_38 != 0)
     {
-        *out_eax = ((uint32_t)sqMemFree(-16, (uintptr_t)param_1->f_38, (uintptr_t)(&g_103bb558), 0x1d3, 0u, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = ((uint32_t)sqMemFree(-28, (uintptr_t)param_1->f_38, (uintptr_t)(&g_103bb558), 0x1d3, 0u, out_eax, &pnx_callee_ecx, out_edx));
     }
     if (((int32_t)param_1->f_2c) != 0)
     {
-        *out_eax = ((uint32_t)sqMemFree(-16, (int32_t)param_1->f_2c, (uintptr_t)(&g_103bb558), 0x1d6, 0u, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = ((uint32_t)sqMemFree(-28, (int32_t)param_1->f_2c, (uintptr_t)(&g_103bb558), 0x1d6, 0u, out_eax, &pnx_callee_ecx, out_edx));
     }
     param_1->f_1c = param_2;
-    uVar1 = ((XI_AT(-20) SqMem_AllocZeroed(param_2, 4, (uintptr_t)(&g_103bb558), 0x1d9, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    uVar1 = ((XI_AT(-32) SqMem_AllocZeroed(param_2, 4, (uintptr_t)(&g_103bb558), 0x1d9, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     param_1->f_30 = (uint32_t)uVar1;
-    uVar1 = ((XI_AT(-20) SqMem_AllocZeroed(param_2, 4, (uintptr_t)(&g_103bb558), 0x1da, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    uVar1 = ((XI_AT(-48) SqMem_AllocZeroed(param_2, 4, (uintptr_t)(&g_103bb558), 0x1da, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     param_1->f_34 = uVar1;
-    uVar1 = ((XI_AT(-20) SqMem_AllocZeroed(((int32_t)param_1->f_24) * (uint32_t)param_2, 4, (uintptr_t)(&g_103bb558), 0x1db, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+    uVar1 = ((XI_AT(-64) SqMem_AllocZeroed(((int32_t)param_1->f_24) * (uint32_t)param_2, 4, (uintptr_t)(&g_103bb558), 0x1db, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
     param_1->f_2c = uVar1;
-    *out_eax = ((XI_AT(-8) SqmoFrameChannel_in_file_sqmoFrameChannel_e_shared_step((struct o_101bae30_0 *)param_1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx)), 0u);
+    *out_eax = ((XI_AT(-68) SqmoFrameChannel_in_file_sqmoFrameChannel_e_shared_step((struct o_10113a70_t3 *)param_1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx)), 0u);
     param_1->f_3c = (uint8_t)0;
-    uVar1 = (uintptr_t)((XI_AT(-20) SqMem_AllocZeroed(param_2, 1, (uintptr_t)(&g_103bb558), 0x1e0, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct x_menu_conf1 *)(*out_eax)));
+    uVar1 = (uintptr_t)((XI_AT(-84) SqMem_AllocZeroed(param_2, 1, (uintptr_t)(&g_103bb558), 0x1e0, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct x_menu_conf1 *)(*out_eax)));
     param_1->f_38 = ((struct x_menu_conf1 *)uVar1);
     if (0 < (uint32_t)param_2)
     {
         do
         {
-            *out_eax = ((XI_AT(-12) SqmoFrameChannel_Apply((struct o_10294500_0 *)param_1, iVar2, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+            *out_eax = ((XI_AT(-24) SqmoFrameChannel_Apply((struct o_10294500_0 *)param_1, iVar2, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
             iVar2 = (uint32_t)iVar2 + 1;
         }
         while ((uint32_t)iVar2 < (uint32_t)param_2);

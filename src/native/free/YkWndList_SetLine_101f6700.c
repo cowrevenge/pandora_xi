@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndList_SetLine_101f6700.h"
 
-void YkWndList_SetLine(struct o_101f6700_0 *self, uint32_t arg1)
+void YkWndList_SetLine(struct o_101dc880_9 *self, uint32_t arg1)
 {
     uint32_t t1;
     t1 = self->f_20;
@@ -16,4 +16,4 @@ void YkWndList_SetLine(struct o_101f6700_0 *self, uint32_t arg1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndList_SetLine(a0, a1) YkWndList_SetLine((struct o_101f6700_0 *)(uintptr_t)(a0), (a1))
+#define YkWndList_SetLine(a0, a1) YkWndList_SetLine((struct o_101dc880_9 *)(uintptr_t)(a0), (a1))

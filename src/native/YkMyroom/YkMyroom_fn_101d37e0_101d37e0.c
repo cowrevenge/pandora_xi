@@ -47,7 +47,7 @@ L_101d3820: ;
             ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t1 = YkFurniture_ChangeMode(XI_CAST(unsigned char *, ecx), 1u, eax, ebp, 0u, edi, (*out_edx), esi, 0u, (pnx_esp - 0xcu), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t1 = YkFurniture_ChangeMode(XI_CAST(unsigned char *, ecx), 1u, eax, ebp, 0u, edi, (*out_edx), esi, 0u, (pnx_sp0_src - 0x1cu), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t2 = (*out_edx);
             eax = t1;
             edx = t2;

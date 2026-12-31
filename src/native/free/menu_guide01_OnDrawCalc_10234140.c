@@ -7,7 +7,7 @@
 #include "menu_abisortw_fn_10222110_10222110.h"
 #include "menu_do_DestroyDrawMenu_P15CTkMenuCtrlDatac_10234230.h"
 
-void menu_guide01_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_guide01_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -103,7 +103,7 @@ E_1023418d:
             t11 = (*out_edx);
             *out_edx = t11;
             pnx_esp = pnx_sp0_src - 0x0u;
-            t12 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t10, 1u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t12 = TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t10, 1u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
             t13 = (*out_edx);
             eax = t12;
             edx = t13;
@@ -112,5 +112,5 @@ E_1023418d:
 E_102341aa:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

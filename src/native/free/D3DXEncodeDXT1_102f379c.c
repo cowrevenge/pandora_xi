@@ -5,7 +5,7 @@
 uintptr_t D3DXEncodeDXT1(uint32_t arg0, uint32_t pre_eax, uint32_t ecx, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uint32_t param_1 = 0u;
     uint32_t param_2 = 0u;

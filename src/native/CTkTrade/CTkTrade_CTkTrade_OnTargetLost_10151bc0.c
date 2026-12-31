@@ -17,7 +17,7 @@ uint32_t CTkTrade_CTkTrade_OnTargetLost(uint32_t *param_1, uint32_t esi, uint32_
     if (((*(uint32_t *)((char *)(param_1) + 112u)) == 0) && ((*(uint32_t *)((char *)(param_1) + 120u)) == 0)) {
         return 0;
       }
-      *out_eax = CTkTrade_TradeCancel(XI_CAST(unsigned char *, in_ecx), (*out_eax), (pnx_esp - 0x8u), out_eax);
+      *out_eax = CTkTrade_TradeCancel(XI_CAST(unsigned char *, in_ecx), (*out_eax), (pnx_sp0_src - 0xcu), out_eax);
       { uint32_t v = arg_0x0; pnx_esp = pnx_sp0_src - 0x0u; *out_esi = v; } /* pop esi */
       return CTkTrade_RequestExitTradeMode((*out_edx), pnx_esp, out_edx);
       return 1;

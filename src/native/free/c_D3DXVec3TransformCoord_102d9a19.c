@@ -3,7 +3,7 @@
 #include "c_D3DXVec3TransformCoord_102d9a19.h"
 #include "WithinEpsilon_102d6203.h"
 
-uint32_t c_D3DXVec3TransformCoord(uint32_t pnx_entry, struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *arg2, struct o_10028170_0 *arg3, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t c_D3DXVec3TransformCoord(uint32_t pnx_entry, struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, struct o_10028170_0 *arg3, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -84,4 +84,4 @@ E_102d9ad4:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define c_D3DXVec3TransformCoord(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a5) c_D3DXVec3TransformCoord(((a0) == 0x102d9ab1u ? 1u : (a0) == 0x102d9abbu ? 2u : (a0) == 0x102d9ad4u ? 3u : 0u), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2), (struct o_10028170_0 *)(uintptr_t)(a3), (a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define c_D3DXVec3TransformCoord(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a5) c_D3DXVec3TransformCoord(((a0) == 0x102d9ab1u ? 1u : (a0) == 0x102d9abbu ? 2u : (a0) == 0x102d9ad4u ? 3u : 0u), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (struct o_10028170_0 *)(uintptr_t)(a3), (a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

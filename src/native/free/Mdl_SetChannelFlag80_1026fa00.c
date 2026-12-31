@@ -43,7 +43,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    (Mdl_QueryEntryFlag(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (pnx_esp - 0xcu)), 0u);
+    (Mdl_QueryEntryFlag(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (pnx_sp0_src - 0x14u)), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     if (arg1 != 0u)

@@ -25,7 +25,7 @@ void YmElem_GetWidthScale(uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, 
     uintptr_t pnx_callee_pf = 0u;
     uintptr_t pnx_callee_sf = 0u;
     uintptr_t pnx_callee_zf = 0u;
-    *out_eax = (CMoSchedularTask_do_Stop(-8, 0x0u, 0u, (uintptr_t)((struct o_10054360_0 *)(*out_ecx)), (uintptr_t)((struct o_10054360_0 *)(*out_ecx)), in_edi, (*out_edx), in_esi, in_fswx, in_pf, in_sf, in_zf, in_esi, (uintptr_t)((struct o_10054360_0 *)(*out_ecx)), &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
+    *out_eax = (CMoSchedularTask_do_Stop(-8, 0x0u, (uintptr_t)((struct o_10054360_0 *)(*out_ecx)), (uintptr_t)((struct o_10054360_0 *)(*out_ecx)), (uintptr_t)((struct o_10054360_0 *)(*out_ecx)), in_edi, (*out_edx), in_esi, in_fswx, in_pf, in_sf, in_zf, in_esi, (uintptr_t)((struct o_10054360_0 *)(*out_ecx)), &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
     *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
     return;
 }

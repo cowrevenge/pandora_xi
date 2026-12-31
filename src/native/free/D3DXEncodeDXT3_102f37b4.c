@@ -111,7 +111,7 @@ L_102f3897: ;
     xi_st32(pnx_sp0 + (-100), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-104), (uint32_t)(ebx + 8u));
     pnx_esp = pnx_sp0_src - 0x54u;
-    EncodeDXT1(0u, ebx + 8u, 0u, arg2, in_ebp, ebx, edi, in_esi, in_fswx, arg2, ebx, edi, in_esi, (pnx_esp - 0xcu), 0u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    EncodeDXT1(0u, ebx + 8u, 0u, arg2, in_ebp, ebx, edi, in_esi, in_fswx, arg2, ebx, edi, in_esi, (pnx_sp0_src - 0x6cu), 0u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return;
 L_102f3895: ;
     goto L_102f3897;

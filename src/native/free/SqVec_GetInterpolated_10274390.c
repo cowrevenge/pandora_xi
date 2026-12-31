@@ -48,7 +48,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     arg_0x8 = xi_as_u32((float)((float)d7));
     t8 = arg_0x8;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t9 = sqmoChannelGetValue((*out_ecx), XI_CAST(unsigned char *, t6), t8, in_esi, edx, esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t9 = sqmoChannelGetValue((*out_ecx), XI_CAST(unsigned char *, t6), t8, in_esi, edx, esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if (arg3 == 0u)
     {
         eax = t9;

@@ -6,7 +6,7 @@
 #include "YkWndPasswd_Clear_10206420.h"
 #include "YkWndPasswd_OnDestroyPrimitive_102064f0.h"
 
-void TextEntryPromptMenu_confirm(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t TextEntryPromptMenu_confirm(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -66,7 +66,7 @@ E_10206790:
     case 0x10206806u: eax = (uint32_t)(int16_t)arg1 - 3u; edx = in_edx; goto L_10206806;
     default: XI_TRAP(0x10206798u, "switch");
     }
-    return;
+    return 0;
 L_1020679f: ;
 E_1020679f:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
@@ -101,14 +101,14 @@ E_102067c3:
     t13 = xi_ld32(self + (8));
     *out_edx = t13;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t14 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t13, 1u, eax, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t14 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t13, 1u, eax, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;
 E_102067d3:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 L_102067d7: ;
 E_102067d7:
     *out_edx = in_edx;
@@ -120,7 +120,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_102067e4:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 L_102067e8: ;
 E_102067e8:
     *out_edx = in_edx;
@@ -132,7 +132,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_102067f5:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 L_102067f9: ;
 E_102067f9:
     *out_edx = in_edx;
@@ -145,5 +145,5 @@ L_10206806: ;
 E_10206806:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

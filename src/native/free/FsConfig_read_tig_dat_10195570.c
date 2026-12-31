@@ -53,7 +53,7 @@ E_10195570:
     xi_st32(pnx_sp0 + (-3340), (uint32_t)(0x10379a00u));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-3312));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcf8u);
-    t1 = (TextInputFiles_FileMngSubmitPathKind1((XI_GLOBAL(uint32_t, 0x10662dccu)), 0x10379a00u, (uint32_t)(pnx_sp0_src + (uint32_t)(-3312)), (uint32_t)(pnx_sp0_src + (uint32_t)(-3312)), 0x33cu, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (TextInputFiles_FileMngSubmitPathKind1((XI_GLOBAL(uint32_t, 0x10662dccu)), 0x10379a00u, 0x10379a00u, (uint32_t)(pnx_sp0_src + (uint32_t)(-3312)), 0x33cu, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if ((int32_t)t1 <= 0)
     {
         eax = t1;

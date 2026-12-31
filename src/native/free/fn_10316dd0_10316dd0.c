@@ -30,15 +30,15 @@ uintptr_t fn_10316dd0(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t i
         ecx = (-(uint32_t)arg1) & 3u;
         edi = arg1;
     L_10316df3:;
-        ((struct o_102eb95f_v1507 *)edi)->f_0 = (uint8_t)((uint8_t)arg2);
+        ((struct o_1010cb40_v18 *)edi)->f_0 = (uint8_t)((uint8_t)arg2);
         if (ecx != 1u)
         {
             ecx = ecx - 1u;
-            edi = (uintptr_t)((((struct o_102eb95f_v1507 *)edi) + (1)));
+            edi = (uintptr_t)((((struct o_1010cb40_v18 *)edi) + (1)));
             goto L_10316df3;
         }
         edx = (uint32_t)arg3 - ((-(uint32_t)arg1) & 3u);
-        edi = (uintptr_t)((((struct o_102eb95f_v1507 *)edi) + (1)));
+        edi = (uintptr_t)((((struct o_1010cb40_v18 *)edi) + (1)));
     }
     t1 = ((uint8_t)arg2) * 0x101u;
     if (((uint32_t)edx >> 2u) == 0u)
@@ -61,11 +61,11 @@ uintptr_t fn_10316dd0(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t i
         goto L_10316e1d;
     }
 L_10316e17:;
-    ((struct o_102eb95f_v1507 *)edi)->f_0 = (uint8_t)((uint8_t)eax);
+    ((struct o_1010cb40_v18 *)edi)->f_0 = (uint8_t)((uint8_t)eax);
     if (edx != 1u)
     {
         edx = (uint32_t)edx - 1u;
-        edi = (uintptr_t)((((struct o_102eb95f_v1507 *)edi) + (1)));
+        edi = (uintptr_t)((((struct o_1010cb40_v18 *)edi) + (1)));
         goto L_10316e17;
     }
     edx = (uint32_t)edx - 1u;

@@ -14,7 +14,7 @@
 #include "battle_message_dispatch_by_kind_100964a0.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-void CXiSchStatus_CXiSchStatus_build_message(uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CXiSchStatus_CXiSchStatus_build_message(uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -110,7 +110,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
     t4 = arg_0x8;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t4));
     *out_edx = t3;
-    t5 = CXiSchStatus_GetTargetAtelBuf(0u, XI_CAST(unsigned char *, arg1), t4, eax, arg1, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = CXiSchStatus_GetTargetAtelBuf(0u, XI_CAST(unsigned char *, arg1), t4, eax, arg1, (pnx_sp0_src - 0x38u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t6 = (*out_edx);
     if (t2 == 0u)
     {
@@ -217,7 +217,7 @@ L_1009e1d5: ;
                             t27 = (ecx & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10482f40u));
                             xi_st32(pnx_sp0 + (-60), (uint32_t)(t27));
                             pnx_esp = pnx_sp0_src - 0x30u;
-                            t28 = GetMessageColor(0u, XI_CAST(unsigned char *, (*out_ecx)), t27, t26, ebp, ebx, edi, edx, esi, esi, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                            t28 = GetMessageColor(0u, XI_CAST(unsigned char *, (*out_ecx)), t27, t26, ebp, ebx, edi, edx, esi, esi, (pnx_sp0_src - 0x40u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                             xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
                             xi_st32(pnx_sp0 + (-68), (uint32_t)(1u));
                             xi_st32(pnx_sp0 + (-72), (uint32_t)(ebp));
@@ -227,7 +227,7 @@ L_1009e1d5: ;
                             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-24));
                             t29 = xi_ld32(pnx_sp0 + (-32));
                             pnx_esp = pnx_sp0_src - 0x10u;
-                            t30 = (MessageFilter(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), ebp, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), edi, esi, ebp, ebx, edi, esi, (pnx_esp - 0x18u), ebp, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+                            t30 = MessageFilter(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 1u, ebx, edi, esi, ebp, ebx, edi, esi, (pnx_sp0_src - 0x54u), ebp, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                             t31 = (*out_edx);
                             if ((uint8_t)t30 == 0u)
                             {
@@ -294,7 +294,7 @@ L_1009e1d5: ;
                                         xi_st32(pnx_sp0 + (-64), (uint32_t)(eax));
                                         t44 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
                                         pnx_esp = pnx_sp0_src - 0x30u;
-                                        t45 = Scheduler_Execute(XI_CAST(unsigned char *, t44), eax, ebx, 0u, 0u, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+                                        t45 = Scheduler_Execute(XI_CAST(unsigned char *, t44), 0u, eax, ebx, 0u, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
                                         t46 = (*out_ecx);
                                         ecx = t46;
                                         esi = t45;
@@ -307,12 +307,12 @@ L_1009e2fa: ;
                                         *out_ecx = ecx;
                                         *out_edx = t55;
                                         pnx_esp = pnx_sp0_src - 0x30u;
-                                        t57 = GetMessageColor(0u, XI_CAST(unsigned char *, (*out_ecx)), t56, t55, ebp, ebx, edi, edx, esi, esi, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                                        t57 = GetMessageColor(0u, XI_CAST(unsigned char *, (*out_ecx)), t56, t55, ebp, ebx, edi, edx, esi, esi, (pnx_sp0_src - 0x40u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                                         t58 = (*out_ecx);
                                         t59 = (*out_edx);
                                         xi_st32(pnx_sp0 + (-64), (uint32_t)(t57));
                                         pnx_esp = pnx_sp0_src - 0x10u;
-                                        t60 = CTkMsgWinData_fn_10129c70(XI_CAST(struct CTkMsgWinData *, (*out_ecx)), t57, t59, (pnx_esp - 0x8u), t57, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                                        t60 = CTkMsgWinData_fn_10129c70(XI_CAST(struct CTkMsgWinData *, (*out_ecx)), t57, t59, (pnx_sp0_src - 0x44u), t57, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                                         t61 = arg_0x8;
                                         xi_st32(XI_PTR(unsigned char *, esi) + (168), (uint32_t)(t61));
                                         xi_st32(XI_PTR(unsigned char *, esi) + (164), (uint32_t)(t60 & 0xffffffu));
@@ -328,7 +328,7 @@ L_1009e2fa: ;
                             *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
                             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
                             pnx_esp = pnx_sp0_src - 0x3cu;
-                            t62 = (MessageFilter(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), ebp, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), edi, esi, ebp, ebx, edi, esi, (pnx_esp - 0x18u), ebp, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+                            t62 = MessageFilter(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, ebx, edi, esi, ebp, ebx, edi, esi, (pnx_sp0_src - 0x48u), ebp, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                             t63 = (*out_ecx);
                             t64 = (*out_edx);
                             if ((uint8_t)t62 != 0u)
@@ -348,7 +348,7 @@ L_1009e2fa: ;
                                 xi_st32(pnx_sp0 + (-72), (uint32_t)(t65));
                                 xi_st32(pnx_sp0 + (-76), (uint32_t)(0x103d3c84u));
                                 pnx_esp = pnx_sp0_src - 0x30u;
-                                t66 = XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, ecx), 0x103d3c84u, t65, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0u, 0u, t65, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), t65, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                                t66 = XiEvent_CreateAndAddIfListNotEmpty(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0u, 0u, 0x103d3c84u, t65, 1u, t65, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), t65, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                                 t67 = (*out_edx);
                                 eax = t66;
                                 edx = t67;
@@ -361,7 +361,7 @@ L_1009e2fa: ;
     }
 L_1009e365: ;
     *out_edx = edx;
-    return;
+    return eax;
 L_1009e1b4: ;
     t21 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
     arg_0x8 = (uint32_t)(ebx);
@@ -385,7 +385,7 @@ L_1009e2b1: ;
     xi_st32(pnx_sp0 + (-64), (uint32_t)(eax));
     t47 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
     pnx_esp = pnx_sp0_src - 0x30u;
-    t48 = Scheduler_Execute(XI_CAST(unsigned char *, t47), eax, ebx, 0u, 0u, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t48 = Scheduler_Execute(XI_CAST(unsigned char *, t47), 0u, eax, ebx, 0u, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t49 = (*out_ecx);
     ecx = t49;
     esi = t48;
@@ -399,7 +399,7 @@ L_1009e2cc: ;
     xi_st32(pnx_sp0 + (-64), (uint32_t)(eax));
     t50 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
     pnx_esp = pnx_sp0_src - 0x30u;
-    t51 = Scheduler_Execute(XI_CAST(unsigned char *, t50), eax, ebx, 0u, 0u, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t51 = Scheduler_Execute(XI_CAST(unsigned char *, t50), 0u, eax, ebx, 0u, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t52 = (*out_ecx);
     ecx = t52;
     esi = t51;
@@ -410,7 +410,7 @@ L_1009e2e7: ;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(ebx));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(eax));
     pnx_esp = pnx_sp0_src - 0x30u;
-    t53 = Scheduler_Execute(XI_CAST(unsigned char *, 0u), eax, ebx, 0u, 0u, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t53 = Scheduler_Execute(XI_CAST(unsigned char *, 0u), 0u, eax, ebx, 0u, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t54 = (*out_ecx);
     ecx = t54;
     esi = t53;

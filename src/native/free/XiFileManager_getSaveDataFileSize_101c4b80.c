@@ -14,7 +14,7 @@
 extern uintptr_t TextInputFiles_GetFileSizeByName(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define TextInputFiles_GetFileSizeByName(sp, ...) (TextInputFiles_GetFileSizeByName)(__VA_ARGS__)
 #endif
-void XiFileManager_getSaveDataFileSize(uintptr_t param_1, uintptr_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void XiFileManager_getSaveDataFileSize(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     *out_eax = param_3;
@@ -26,4 +26,4 @@ void XiFileManager_getSaveDataFileSize(uintptr_t param_1, uintptr_t param_2, uin
 #undef TextInputFiles_GetFileSizeByName
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager_getSaveDataFileSize(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) XiFileManager_getSaveDataFileSize((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define XiFileManager_getSaveDataFileSize(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) XiFileManager_getSaveDataFileSize((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

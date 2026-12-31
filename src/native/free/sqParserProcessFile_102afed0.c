@@ -283,7 +283,7 @@ E_102aff82:
     xi_st32(pnx_sp0 + (-3108), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-3072))));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xc10u;
-    t12 = sqParserProcessFile_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-3072)), (uint32_t)(pnx_sp0_src + (uint32_t)(-3072)), in_df);
+    t12 = sqParserProcessFile_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-3072)), 0x23u, in_df);
     t13 = (*out_ecx);
     if (t12 == 0u)
     {
@@ -352,7 +352,7 @@ E_102affd7:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xc10u;
-    t21 = sqParserProcessFile_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-3072)), (uint32_t)(pnx_sp0_src + (uint32_t)(-3072)), in_df);
+    t21 = sqParserProcessFile_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-3072)), 0x3bu, in_df);
     t22 = (*out_ecx);
     t23 = (*out_edx);
     if (t21 == 0u)
@@ -397,7 +397,7 @@ E_102b001e:
     *out_eax = eax;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-3072));
     pnx_esp = pnx_sp0_src - 0xc10u;
-    t25 = sqParserProcessFile_shared_step(ecx, (uint32_t)(pnx_sp0_src + (uint32_t)(-3072)), in_df);
+    t25 = sqParserProcessFile_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-3072)), 0x7bu, in_df);
     t26 = (*out_ecx);
     t27 = (*out_edx);
     if (t25 != 0u)
@@ -415,7 +415,7 @@ E_102b0031:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-3072));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xc10u;
-    t28 = sqParserProcessFile_shared_step(ecx, (uint32_t)(pnx_sp0_src + (uint32_t)(-3072)), in_df);
+    t28 = sqParserProcessFile_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-3072)), 0x7du, in_df);
     t29 = (*out_edx);
     if (t28 == 0u)
     {
@@ -562,7 +562,7 @@ E_102b00fa:
     *out_eax = 0u;
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-3076));
     pnx_esp = pnx_sp0_src - 0xc08u;
-    t49 = sqParserProcessFile_step_sqScript_TokenEquals(arg2, ebp, (uint32_t)(pnx_sp0_src + (uint32_t)(-3076)), 0xffu, (*out_eax), 0u, edx, (pnx_esp - 0x28u), &pnx_callee_ebx);
+    t49 = sqParserProcessFile_step_sqScript_TokenEquals(0xffu, arg2, ebp, (uint32_t)(pnx_sp0_src + (uint32_t)(-3076)), (*out_eax), 0u, edx, (pnx_esp - 0x28u), &pnx_callee_ebx);
     t50 = (*out_ecx);
     t51 = (*out_edx);
     if ((uint8_t)t49 == 0u)
@@ -580,7 +580,7 @@ E_102b011d:
     *out_edx = xi_ld32(pnx_sp0 + (-3076));
     t52 = xi_ld32(pnx_sp0 + (-3076));
     pnx_esp = pnx_sp0_src - 0xc10u;
-    t53 = sqParserProcessFile_shared_step(ecx, (uint32_t)(pnx_sp0_src + (uint32_t)(-2048)), in_df);
+    t53 = sqParserProcessFile_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-2048)), 0x7bu, in_df);
     t54 = (*out_edx);
     if (t53 == 0u)
     {
@@ -598,7 +598,7 @@ E_102b013e:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xc10u;
-    t55 = sqParserProcessFile_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-2048)), (uint32_t)(pnx_sp0_src + (uint32_t)(-2048)), in_df);
+    t55 = sqParserProcessFile_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-2048)), 0x7du, in_df);
     t56 = (*out_ecx);
     t57 = (*out_edx);
     if (t55 == 0u)

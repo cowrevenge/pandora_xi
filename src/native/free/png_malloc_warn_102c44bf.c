@@ -16,7 +16,7 @@ uint32_t t1;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (108));
     xi_st32(XI_PTR(unsigned char *, arg1) + (108), (uint32_t)(t1 | 0x100000u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    png_malloc((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1), arg2, in_edi, 0u, in_edi, in_edx, 0u, in_edi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    png_malloc((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1), arg2, in_edi, 0u, in_edi, in_edx, 0u, in_edi, (pnx_sp0_src - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     xi_st32(XI_PTR(unsigned char *, arg1) + (108), (uint32_t)(t1));
     return;
 }

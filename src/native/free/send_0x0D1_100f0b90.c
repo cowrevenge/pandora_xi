@@ -22,7 +22,7 @@ uint32_t send_0x0D1(void *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uin
     uint32_t t5;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0xd1u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xd1u, out_eax, out_ecx, out_edx, 0xd1u, 0xd1u, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xd1u, out_eax, out_ecx, out_edx, 0xd1u, 0u, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0)

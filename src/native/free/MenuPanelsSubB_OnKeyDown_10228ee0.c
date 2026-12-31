@@ -5,7 +5,7 @@
 #include "KaListBox_OnKeyDown_10222150.h"
 #include "MenuPanelsSubB_wraps_GetBlock2CFD8_10228c50.h"
 
-void MenuPanelsSubB_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t MenuPanelsSubB_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xecu;
@@ -368,16 +368,16 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xf0u);
     if ((uint32_t)(int16_t)arg1 != 6u) goto L_10229165;
     *out_edx = arg1;
     pnx_esp = pnx_sp0_src - 0xc4u;
-    (MenuPanelsSubB_wraps_GetBlock2CFD8((unsigned char *)(uintptr_t)(uintptr_t)(self), (pnx_esp - 0x4u), out_eax), (*out_eax));
+    (MenuPanelsSubB_wraps_GetBlock2CFD8((unsigned char *)(uintptr_t)(uintptr_t)(self), (pnx_sp0_src - 0xb0u), out_eax), (*out_eax));
     t83 = (*out_edx);
     xi_st32(pnx_sp0 + (-176), (uint32_t)(1u));
     t84 = xi_ld32(self + (8));
     xi_st32(pnx_sp0 + (-180), (uint32_t)(t84));
     *out_edx = t83;
-    t85 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t84, 1u, t84, (*out_edx), (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t85 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t84, 1u, t84, (*out_edx), (pnx_sp0_src - 0xb8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t86 = (*out_edx);
     *out_edx = t86;
-    return;
+    return t85;
 L_10229147: ;
     if ((xi_ld32(self + (100)) & xi_ld32(XI_PTR(unsigned char *, (pnx_sp0_src + (uint32_t)(0)) + xi_ld32(self + (48)) * 0xcu - 0xa8u))) == 0u)
     {
@@ -401,5 +401,5 @@ L_10229165: ;
     t87 = (uint32_t)(uintptr_t)((KaListBox_OnKeyDown((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, (*out_edx), (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t88 = (*out_edx);
     *out_edx = t88;
-    return;
+    return t87;
 }

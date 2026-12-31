@@ -19,7 +19,7 @@ void menu_do_C(struct o_10214760_0 *self, uint32_t arg1, uint32_t arg3, uint32_t
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uint32_t eax;
     uint32_t ebx;
@@ -53,7 +53,7 @@ L_102147c0:;
     if (ebx != ((uint32_t)((int16_t)self->f_17a)))
     {
         ecx = (uint32_t)((int16_t)self->f_17a);
-        (CTkMouse_fn_10037b30(-4, ecx, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (CTkMouse_fn_10037b30(-4, ecx, edx, esi, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     }
     return;
 L_102147b2:;

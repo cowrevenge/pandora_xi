@@ -1,23 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10136a30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10136a30 */
+#define XI_TYPED
 #include "TkInit_inner_step_c_shared_step_10136a30.h"
+
+/* not converted yet: MacroStorageSelectMenu_do_ClearWords */
+#ifdef XI_JUDGE32
 #include "MacroStorageSelectMenu_do_ClearWords_10136380.h"
-
-void TkInit_inner_step_c_shared_step(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+#ifdef XI_STACK
+#define MacroStorageSelectMenu_do_ClearWords(sp, a0, a1, a3, a4, a5, a6) (MacroStorageSelectMenu_do_ClearWords)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#else
+#define MacroStorageSelectMenu_do_ClearWords(sp, a0, a1, a3, a4, a5, a6) (MacroStorageSelectMenu_do_ClearWords)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#endif
+#else
+extern void MacroStorageSelectMenu_do_ClearWords(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define MacroStorageSelectMenu_do_ClearWords(sp, ...) (MacroStorageSelectMenu_do_ClearWords)(__VA_ARGS__)
+#endif
+void TkInit_inner_step_c_shared_step(struct o_10136a30_0 *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_eax = param_2;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (MacroStorageSelectMenu_do_ClearWords(param_1, param_2, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103339f0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (104), (uint32_t)(0));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_eax = param_2;
+    *out_esi = (uint32_t)(*out_ecx);
+    (MacroStorageSelectMenu_do_ClearWords(-12, (uintptr_t)param_1, param_2, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+    param_1->f_0 = (struct o_10001cc0_1 *)c_103339f0;
+    param_1->f_68 = 0;
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+#undef MacroStorageSelectMenu_do_ClearWords
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TkInit_inner_step_c_shared_step(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a2) TkInit_inner_step_c_shared_step((struct o_10136a30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

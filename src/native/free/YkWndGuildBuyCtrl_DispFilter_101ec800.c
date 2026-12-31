@@ -31,16 +31,16 @@ extern uintptr_t YkWndGuildBuyCtrl_DispFilter_shared_step_b(uintptr_t, uintptr_t
 /* not converted yet: YkWndGuildBuyCtrl_DispFilter_shared_step_a */
 #ifdef XI_JUDGE32
 #include "YkWndGuildBuyCtrl_DispFilter_shared_step_a_1022b570.h"
-#define YkWndGuildBuyCtrl_DispFilter_shared_step_a(a0, a1, a2, a3, a4, a5, a6, ...) (YkWndGuildBuyCtrl_DispFilter_shared_step_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define YkWndGuildBuyCtrl_DispFilter_shared_step_a(a0, a1, a2, a3, a4, a5, a6, ...) ((uintptr_t)(uint32_t)(YkWndGuildBuyCtrl_DispFilter_shared_step_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #else
-extern void YkWndGuildBuyCtrl_DispFilter_shared_step_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, ...);
+extern uintptr_t YkWndGuildBuyCtrl_DispFilter_shared_step_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, ...);
 #endif
 /* not converted yet: YkWndGuildBuyCtrl_DispFilter_shared_step */
 #ifdef XI_JUDGE32
 #include "YkWndGuildBuyCtrl_DispFilter_shared_step_1022b680.h"
-#define YkWndGuildBuyCtrl_DispFilter_shared_step(a0, a1, a2, a3, a4, a5, a6, ...) (YkWndGuildBuyCtrl_DispFilter_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define YkWndGuildBuyCtrl_DispFilter_shared_step(a0, a1, a2, a3, a4, a5, a6, ...) ((uintptr_t)(uint32_t)(YkWndGuildBuyCtrl_DispFilter_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #else
-extern void YkWndGuildBuyCtrl_DispFilter_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, ...);
+extern uintptr_t YkWndGuildBuyCtrl_DispFilter_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, ...);
 #endif
 uint32_t YkWndGuildBuyCtrl_DispFilter(uintptr_t self, uint16_t *arg1, struct o_101ec800_2 *arg2, uint32_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
@@ -82,7 +82,7 @@ uint32_t YkWndGuildBuyCtrl_DispFilter(uintptr_t self, uint16_t *arg1, struct o_1
     }
     t1 = (uint32_t)((uint32_t)(((uint32_t)self & 0xffff0000u) | (*arg1)));
     *out_edx = in_edx;
-    t2 = (XI_AT(-8) CTkEquip_IsEquipmentNo(g_105781a8, t1, (uintptr_t)((uint16_t *)eax), 0u, edi, edx, 0u, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (XI_AT(-16) CTkEquip_IsEquipmentNo(g_105781a8, t1, (uintptr_t)((uint16_t *)eax), 0u, edi, edx, 0u, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (*out_edx);
     if (((uint8_t)t2) == 0u)
     {
@@ -135,7 +135,7 @@ L_101ec851:;
         goto L_101ec90d;
     }
     *out_edx = edx;
-    t6 = (MenuPanels_do_known_abilities_bits_get(ecx, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+    t6 = (MenuPanels_do_known_abilities_bits_get((uint32_t)ecx, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     t7 = (*out_edx);
     if (((uint8_t)t6) == 0u)
     {
@@ -148,7 +148,7 @@ L_101ec851:;
 L_101ec8a3:;
     t8 = arg2->f_14c8;
     *out_eax = (uint32_t)eax;
-    t9 = (YkWndGuildBuyCtrl_DispFilter_shared_step((uintptr_t)((void *)ecx), t8, edi, 1u, (uint32_t)(*out_eax), t8, out_eax, t8, edi, 1u), (uint32_t)(*out_eax));
+    t9 = ((uint32_t)YkWndGuildBuyCtrl_DispFilter_shared_step((uintptr_t)((void *)ecx), t8, edi, 1u, (uint32_t)(*out_eax), t8, out_eax, t8, edi, 1u));
     t10 = (uintptr_t)((void *)(*out_ecx));
     t11 = (*out_edx);
     if (((uint8_t)t9) == 0u)
@@ -163,7 +163,7 @@ L_101ec8a3:;
 L_101ec8c3:;
     t12 = arg2->f_14c8;
     *out_eax = t12;
-    t13 = (YkWndGuildBuyCtrl_DispFilter_shared_step_a((uintptr_t)((void *)(*out_ecx)), t12, edi, 1u, (uint32_t)(*out_eax), edx, out_eax, t12, edi, 1u), (uint32_t)(*out_eax));
+    t13 = ((uint32_t)YkWndGuildBuyCtrl_DispFilter_shared_step_a((uintptr_t)((void *)(*out_ecx)), t12, edi, 1u, (uint32_t)(*out_eax), edx, out_eax, t12, edi, 1u));
     t14 = (*out_edx);
     if (((uint8_t)t13) == 0u)
     {

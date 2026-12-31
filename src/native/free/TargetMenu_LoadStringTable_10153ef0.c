@@ -46,7 +46,7 @@ uintptr_t TargetMenu_LoadStringTable(void *arg1, uintptr_t arg2, uint32_t in_ebx
     uintptr_t pnx_callee_esi = 0u;
     uint32_t cf;
     uintptr_t eax = (*out_eax);
-    uintptr_t ebp;
+    struct o_10004f10_18 *ebp;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx = in_edx;
@@ -59,7 +59,7 @@ uintptr_t TargetMenu_LoadStringTable(void *arg1, uintptr_t arg2, uint32_t in_ebx
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    uintptr_t t5;
+    struct o_10004f10_18 *t5;
     uint32_t t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -67,7 +67,7 @@ uintptr_t TargetMenu_LoadStringTable(void *arg1, uintptr_t arg2, uint32_t in_ebx
     *out_ebx = in_ebx & 0xffffff00u;
     *out_edx = in_edx;
     t1 = g_10662dcc;
-    t2 = FileMng_ResolveOrExit(-8, 0x0u, t1, arg2, eax, edx, esi, out_ecx, out_edx, &pnx_callee_esi);
+    t2 = FileMng_ResolveOrExit(-24, 0x0u, t1, arg2, eax, edx, esi, out_ecx, out_edx, &pnx_callee_esi);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (((int32_t)t2) < 0)
@@ -80,12 +80,12 @@ uintptr_t TargetMenu_LoadStringTable(void *arg1, uintptr_t arg2, uint32_t in_ebx
     edx = t4;
     edi = t2;
     *out_eax = eax;
-    t5 = (XI_AT(-32) Allocator_Generic(XI_ROOM(edi), out_eax, out_ecx, out_edx));
+    t5 = ((struct o_10004f10_18 *)(XI_AT(-24) Allocator_Generic(XI_ROOM(edi), out_eax, out_ecx, out_edx)));
     t6 = (uint32_t)(*out_edx);
     *out_ebx = in_ebx & 0xffffff00u;
     *out_edx = t6;
     t7 = g_10662dcc;
-    t8 = TextInputFiles_ForwardOrExit(-28, 0x0u, t7, arg2, t5, edi, 0u, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi);
+    t8 = TextInputFiles_ForwardOrExit(-36, 0x0u, t7, 0u, arg2, (uintptr_t)t5, edi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (((int32_t)t8) < 0)
@@ -102,36 +102,36 @@ uintptr_t TargetMenu_LoadStringTable(void *arg1, uintptr_t arg2, uint32_t in_ebx
     t11 = (DmsgText_GetDMsgTable(out_eax), (*out_eax));
     t12 = (*out_edx);
     eax = t11;
-    ecx = ebp;
+    ecx = (uintptr_t)ebp;
     edx = t12;
     esi = t11;
 L_10153f34:;
-    if (((struct o_10065910_v9 *)ecx)->f_0 != ((struct o_10065910_v9 *)esi)->f_0)
+    if (((struct o_100024f0_v25 *)ecx)->f_0 != ((struct o_100024f0_v25 *)esi)->f_0)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_0;
-        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_0;
-        cf = ((struct o_10065910_v9 *)ecx)->f_0 < ((struct o_10065910_v9 *)esi)->f_0;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_0;
+        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_0;
+        cf = ((struct o_100024f0_v25 *)ecx)->f_0 < ((struct o_100024f0_v25 *)esi)->f_0;
         goto L_10153f58;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_0;
-    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_0;
+    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_0;
+    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_0;
     if (((uint8_t)((uint32_t)eax)) == 0u)
     {
         goto L_10153f54;
     }
-    if (((struct o_10065910_v9 *)ecx)->f_1 != ((struct o_10065910_v9 *)esi)->f_1)
+    if (((struct o_100024f0_v25 *)ecx)->f_1 != ((struct o_100024f0_v25 *)esi)->f_1)
     {
-        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_1;
-        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_1;
-        cf = ((struct o_10065910_v9 *)ecx)->f_1 < ((struct o_10065910_v9 *)esi)->f_1;
+        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_1;
+        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_1;
+        cf = ((struct o_100024f0_v25 *)ecx)->f_1 < ((struct o_100024f0_v25 *)esi)->f_1;
         goto L_10153f58;
     }
-    eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_1;
-    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_1;
+    eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_1;
+    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_1;
     if (((uint8_t)eax) != 0u)
     {
-        ecx = (uintptr_t)((((struct o_10065910_v9 *)ecx) + (1)));
-        esi = (uintptr_t)((((struct o_10065910_v9 *)esi) + (1)));
+        ecx = (uintptr_t)((((struct o_100024f0_v25 *)ecx) + (1)));
+        esi = (uintptr_t)((((struct o_100024f0_v25 *)esi) + (1)));
         goto L_10153f34;
     }
 L_10153f54:;
@@ -143,7 +143,7 @@ L_10153f5d:;
     }
     *out_ebx = in_ebx & 0xffffff00u;
     *out_eax = eax;
-    t13 = ((uint32_t)DmsgText_Assign(-28, (uintptr_t)arg1, ebp, edi, edx));
+    t13 = ((uint32_t)DmsgText_Assign(-28, (uintptr_t)arg1, (uintptr_t)ebp, edi, edx));
     *out_ebx = in_ebx;
     return (t13 & 0xffffff00u) | 1u;
 L_10153f58:;

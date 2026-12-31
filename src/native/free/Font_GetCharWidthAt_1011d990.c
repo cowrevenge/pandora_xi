@@ -23,15 +23,15 @@ uintptr_t Font_GetCharWidthAt(uintptr_t self, uintptr_t in_edx, uintptr_t arg_0x
     uintptr_t eax = 0u;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_1011c940_1 *esi;
-    struct o_1011c940_1 *t1;
+    struct o_100eb1b0_v3 *esi;
+    struct o_100eb1b0_v3 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
     uint32_t t7;
-    t1 = ((struct o_1011c940_1 *)arg_0x4);
+    t1 = ((struct o_100eb1b0_v3 *)arg_0x4);
     *out_ecx = self;
     *out_edx = in_edx;
     t2 = (menu_cnqframe_fn_1011c900((uintptr_t)t1, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);

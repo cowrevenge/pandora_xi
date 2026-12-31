@@ -345,7 +345,7 @@ E_10020c0e:
         xi_st32(pnx_sp0 + (-192), (uint32_t)(0x1035123cu));
         xi_st32(pnx_sp0 + (-196), (uint32_t)(arg2));
         *out_edx = t17;
-        t18 = (KzObject_SetPos(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-144))), arg2, 0x1035123cu, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t18 = KzObject_SetPos(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-144))), arg2, 0x1035123cu, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
         t19 = (*out_edx);
         *out_edx = t19;
         t20 = (MathVector_Nop(), 0u);
@@ -461,7 +461,7 @@ E_10020e45:
         xi_st32(pnx_sp0 + (-192), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-160))));
         xi_st32(pnx_sp0 + (-196), (uint32_t)(arg3));
         *out_edx = t96;
-        t97 = (KzObject_SetPos(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-144))), arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-160)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t97 = KzObject_SetPos(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-144))), arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-160)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
         t98 = (*out_edx);
         if ((uint8_t)ebx == 0u)
         {

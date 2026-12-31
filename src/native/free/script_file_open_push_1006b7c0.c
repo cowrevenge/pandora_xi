@@ -22,14 +22,14 @@ uint32_t script_file_open_push(struct o_1006b7c0_0 *self, uintptr_t arg1, uint32
     uintptr_t t7;
     uintptr_t t8;
     *out_edx = in_edx;
-    *out_eax = ((XI_AT(-4) script_file_close_and_free((struct o_1006b820_0 *)self, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
+    *out_eax = ((XI_AT(-8) script_file_close_and_free((struct o_1006b820_0 *)self, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
     t1 = (*out_ecx);
     t2 = (uint32_t)(*out_edx);
     self->f_8 = arg3;
     *out_eax = arg3;
     *out_ecx = t1;
     *out_edx = t2;
-    t3 = (XI_AT(-8) Allocator_Generic(XI_ROOM(arg3), out_eax, out_ecx, out_edx));
+    t3 = (XI_AT(-12) Allocator_Generic(XI_ROOM(arg3), out_eax, out_ecx, out_edx));
     t4 = (uint32_t)(*out_ecx);
     t5 = (uint32_t)(*out_edx);
     self->f_4 = t3;

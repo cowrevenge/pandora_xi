@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "Menu_GetTableEntry_10220cf0.h"
 
-struct o_10220cf0_r *Menu_GetTableEntry(uint32_t arg1, uintptr_t arg2)
+struct o_10003710_t3 *Menu_GetTableEntry(uint32_t arg1, uintptr_t arg2)
 {
-    return (struct o_10220cf0_r *)(*g_10666e88.a_0[(int32_t)arg1])[(int32_t)((uint32_t)arg2)];
+    return (struct o_10003710_t3 *)(*g_10666e88.a_0[(int32_t)arg1])[(int32_t)((uint32_t)arg2)];
     return 0;
 }
 

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void sound_command_set_listener_c(struct o_10246ad0_5 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
+void sound_command_set_listener_c(struct o_1000bb90_1 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define sound_command_set_listener_c(a0, a1, a2, a3) sound_command_set_listener_c((struct o_10246ad0_5 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define sound_command_set_listener_c(a0, a1, a2, a3) sound_command_set_listener_c((struct o_1000bb90_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
 #endif

@@ -369,14 +369,14 @@ E_102c9860:;
         ebx = arg1->f_2c;
     }
 E_102c9883:;
-    if (((uint32_t)ebx - (uint32_t)ecx) <= (uint32_t)((struct o_10187460_0 *)edi)->f_10)
+    if (((uint32_t)ebx - (uint32_t)ecx) <= (uint32_t)((struct o_1024afe0_v861 *)edi)->f_10)
     {
-        eax = ((struct o_10187460_0 *)edi)->f_10;
+        eax = ((struct o_1024afe0_v861 *)edi)->f_10;
         ebx = (uint32_t)ebx - (uint32_t)ecx;
     }
     else
     {
-        eax = ((struct o_10187460_0 *)edi)->f_10;
+        eax = ((struct o_1024afe0_v861 *)edi)->f_10;
     E_102c988c:;
         ebx = eax;
     }
@@ -443,14 +443,14 @@ E_102c98be:;
             arg1->f_34 = ecx;
         }
     E_102c98e7:;
-        if (((uint32_t)arg1->f_34 - (uint32_t)ecx) <= (uint32_t)((struct o_10187460_0 *)edi)->f_10)
+        if (((uint32_t)arg1->f_34 - (uint32_t)ecx) <= (uint32_t)((struct o_1024afe0_v861 *)edi)->f_10)
         {
-            eax = ((struct o_10187460_0 *)edi)->f_10;
+            eax = ((struct o_1024afe0_v861 *)edi)->f_10;
             ebx = (uint32_t)arg1->f_34 - (uint32_t)ecx;
         }
         else
         {
-            eax = ((struct o_10187460_0 *)edi)->f_10;
+            eax = ((struct o_1024afe0_v861 *)edi)->f_10;
         E_102c98f3:;
             ebx = eax;
         }

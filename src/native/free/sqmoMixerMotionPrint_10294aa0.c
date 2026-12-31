@@ -16,17 +16,17 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_n9177 *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_n17257 *)(uintptr_t)(xi_my + (-24)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_n9177 l_18;
+    struct o_n17257 l_18;
     uint32_t l_10;
     uintptr_t l_c;
     uint32_t l_8;
@@ -35,7 +35,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
     uintptr_t pnx_callee_esi = 0u;
     double d16;
     double d23;
-    uintptr_t eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+    uintptr_t eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
     uintptr_t ecx;
     uintptr_t edx = in_edx;
     uint32_t loc_18;
@@ -67,7 +67,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
     uintptr_t t33;
     uintptr_t t34;
     uintptr_t t35;
-    struct o_10294aa0_v254 *t36;
+    struct o_10017d90_16 *t36;
     uintptr_t t37;
     uintptr_t t38;
     uintptr_t t39;
@@ -84,7 +84,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = l_10;
@@ -97,7 +97,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294aae;
         case 2:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18 = l_18.f_0_4;
@@ -111,7 +111,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294abd;
         case 3:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18 = l_18.f_0_4;
@@ -125,7 +125,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294acd;
         case 4:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18 = l_18.f_0_4;
@@ -139,7 +139,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294ad6;
         case 5:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18 = l_18.f_0_4;
@@ -153,7 +153,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294ae3;
         case 6:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18 = l_18.f_0_4;
@@ -167,7 +167,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294ae9;
         case 7:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18_d = l_18.f_0_8;
@@ -181,7 +181,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294afc;
         case 8:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18_d = l_18.f_0_8;
@@ -195,7 +195,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294b02;
         case 9:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18_d = l_18.f_0_8;
@@ -209,7 +209,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294b15;
         case 10:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18_d = l_18.f_0_8;
@@ -223,7 +223,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294b1b;
         case 11:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18_d = l_18.f_0_8;
@@ -237,7 +237,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294b25;
         case 12:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18_d = l_18.f_0_8;
@@ -251,7 +251,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294b2a;
         case 13:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18_d = l_18.f_0_8;
@@ -265,7 +265,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294b2c;
         case 14:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18 = l_18.f_0_4;
@@ -279,7 +279,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294b37;
         case 15:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18 = l_18.f_0_4;
@@ -293,7 +293,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294b42;
         case 16:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18 = l_18.f_0_4;
@@ -307,7 +307,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294b47;
         case 17:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18 = l_18.f_0_4;
@@ -321,7 +321,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294b51;
         case 18:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18 = l_18.f_0_4;
@@ -335,7 +335,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294b5f;
         case 19:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18 = l_18.f_0_4;
@@ -349,7 +349,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294b67;
         case 20:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18 = l_18.f_0_4;
@@ -363,7 +363,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294b6c;
         case 21:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18 = l_18.f_0_4;
@@ -377,7 +377,7 @@ void sqmoMixerMotionPrint(uint32_t pnx_entry, void *self, struct o_10294aa0_2 *a
             *out_esi = l_c;
             goto E_10294b76;
         case 22:
-            eax = (uintptr_t)((struct o_100631b0_v20 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v5 *)(*out_eax));
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_18 = l_18.f_0_4;
@@ -503,7 +503,7 @@ E_10294b1b:;
     {
         eax = (uintptr_t)arg1->f_2c;
     E_10294b25:;
-        eax = ((struct o_10049520_v14 *)eax)->f_1c;
+        eax = ((struct o_100446a0_v307 *)eax)->f_1c;
     }
 E_10294b2c:;
     *out_ebx = arg3;
@@ -553,7 +553,7 @@ E_10294b5f:;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return eax;
 L_10294b67:;
 E_10294b67:;
     *out_eax = eax;
@@ -581,7 +581,7 @@ E_10294b79:;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef sq_debug_printf
@@ -592,4 +592,4 @@ E_10294b79:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmoMixerMotionPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a10) sqmoMixerMotionPrint(((a0) == 0x10294aaeu ? 1u : (a0) == 0x10294abdu ? 2u : (a0) == 0x10294acdu ? 3u : (a0) == 0x10294ad6u ? 4u : (a0) == 0x10294ae3u ? 5u : (a0) == 0x10294ae9u ? 6u : (a0) == 0x10294afcu ? 7u : (a0) == 0x10294b02u ? 8u : (a0) == 0x10294b15u ? 9u : (a0) == 0x10294b1bu ? 10u : (a0) == 0x10294b25u ? 11u : (a0) == 0x10294b2au ? 12u : (a0) == 0x10294b2cu ? 13u : (a0) == 0x10294b37u ? 14u : (a0) == 0x10294b42u ? 15u : (a0) == 0x10294b47u ? 16u : (a0) == 0x10294b51u ? 17u : (a0) == 0x10294b5fu ? 18u : (a0) == 0x10294b67u ? 19u : (a0) == 0x10294b6cu ? 20u : (a0) == 0x10294b76u ? 21u : (a0) == 0x10294b79u ? 22u : 0u), (void *)(uintptr_t)(a1), (struct o_10294aa0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define sqmoMixerMotionPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a10) sqmoMixerMotionPrint(((a0) == 0x10294aaeu ? 1u : (a0) == 0x10294abdu ? 2u : (a0) == 0x10294acdu ? 3u : (a0) == 0x10294ad6u ? 4u : (a0) == 0x10294ae3u ? 5u : (a0) == 0x10294ae9u ? 6u : (a0) == 0x10294afcu ? 7u : (a0) == 0x10294b02u ? 8u : (a0) == 0x10294b15u ? 9u : (a0) == 0x10294b1bu ? 10u : (a0) == 0x10294b25u ? 11u : (a0) == 0x10294b2au ? 12u : (a0) == 0x10294b2cu ? 13u : (a0) == 0x10294b37u ? 14u : (a0) == 0x10294b42u ? 15u : (a0) == 0x10294b47u ? 16u : (a0) == 0x10294b51u ? 17u : (a0) == 0x10294b5fu ? 18u : (a0) == 0x10294b67u ? 19u : (a0) == 0x10294b6cu ? 20u : (a0) == 0x10294b76u ? 21u : (a0) == 0x10294b79u ? 22u : 0u), (void *)(uintptr_t)(a1), (struct o_10294aa0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))

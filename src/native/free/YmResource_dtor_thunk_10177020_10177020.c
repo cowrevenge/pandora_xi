@@ -7,7 +7,7 @@ void YmResource_dtor_thunk_10177020(struct o_10071a40_0 *self)
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
-    self->f_0 = (struct o_n7934 *)c_103366f0;
+    self->f_0 = (struct o_100721f0_v21 *)c_103366f0;
     ((XI_AT(-4) YmScheduler_dtor(self, 0u, 0u, &pnx_callee_edx)), 0u);
 }
 

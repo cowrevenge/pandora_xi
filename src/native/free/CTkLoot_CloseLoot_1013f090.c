@@ -15,13 +15,13 @@ void CTkLoot_CloseLoot(uint32_t *param_1, uint32_t in_esi, uint32_t pnx_sp0_src,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = CTkLootMenu_CTkLootMenu_DestroyMenu((*out_eax), (pnx_esp - 0x4u), out_edx);
-      *out_eax = (CTkLoot_destroy_notice_menu(in_esi, (*out_eax), (pnx_esp - 0x4u), out_edx), 0u);
+    *out_eax = CTkLootMenu_CTkLootMenu_DestroyMenu((*out_eax), (pnx_sp0_src - 0x8u), out_edx);
+      *out_eax = (CTkLoot_destroy_notice_menu(in_esi, (*out_eax), (pnx_sp0_src - 0x8u), out_edx), 0u);
       *(uint32_t *)((char *)(param_1) + 356u) = (uint32_t)(0);
 ;
       *(uint16_t *)((char *)(param_1) + 350u) = (uint16_t)(0xffff);
 ;
-      *out_eax = (uint32_t)(uintptr_t)((CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, (*out_eax), (*out_edx), (pnx_esp - 0xcu), out_eax, out_edx), (*out_eax)));
+      *out_eax = (uint32_t)(uintptr_t)(CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, (*out_eax), (*out_edx), (pnx_sp0_src - 0x10u), out_eax, out_edx));
       return;
 /* COW_LIFTED END */
 }

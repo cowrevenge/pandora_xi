@@ -27,7 +27,7 @@ L_101a245c: ;
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (macro_format_default_name(0u, XI_CAST(unsigned char *, arg2), esi, 0x103d3c84u, in_ebp, esi, esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t1 = (macro_format_default_name(0u, XI_CAST(unsigned char *, arg2), esi, 0x103d3c84u, in_ebp, esi, esi, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t2 = (*out_edx);
     if ((int32_t)(esi + 1u) < 40)
     {

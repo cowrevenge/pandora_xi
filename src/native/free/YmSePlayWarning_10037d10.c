@@ -5,7 +5,7 @@
 #include "SqsSePlay_10072290.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void YmSePlayWarning(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YmSePlayWarning(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
@@ -40,7 +40,7 @@ double d6;
     *out_eax = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t2 = SqsSePlay(XI_CAST(unsigned char *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0x3du, 0x35303030u, 0u, 0u, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = SqsSePlay(XI_CAST(unsigned char *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0x3du, 0x35303030u, 0u, 0u, 0u, esi, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     t5 = xi_ld32(XI_PTR(unsigned char *, t2) + (0));
@@ -68,12 +68,12 @@ L_10037d46: ;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t7));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(0x40u));
         *out_edx = t8;
-        t9 = SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, esi), 0x40u, t7, 0x40u, (uint32_t *)(uintptr_t)(out_edx));
+        t9 = SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, esi), t7, t7, 0x40u, (uint32_t *)(uintptr_t)(out_edx));
         t10 = (*out_edx);
         eax = t9;
         edx = t10;
     }
 L_10037d67: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

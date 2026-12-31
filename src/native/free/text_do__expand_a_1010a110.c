@@ -14,7 +14,7 @@
 extern uintptr_t GNString__expand(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define GNString__expand(sp, ...) (GNString__expand)(__VA_ARGS__)
 #endif
-uint32_t text_do__expand_a(struct o_1010a030_0 *self, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uint32_t text_do__expand_a(struct o_10109160_4 *self, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -35,13 +35,13 @@ uint32_t text_do__expand_a(struct o_1010a030_0 *self, uint32_t arg2, uint32_t in
     if (!(d1 < ((double)g_103295d8)))
     {
         eax = (in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
-        edx = (uintptr_t)arg2 + 2u;
+        edx = arg2 + 2u;
         x0 = (double)arg_0x4;
     }
     else
     {
         eax = arg2;
-        edx = (uintptr_t)arg2 + 3u;
+        edx = arg2 + 3u;
         x0 = -((double)arg_0x4);
     }
     if ((xi_fsw(x0, (double)g_10329cec, (*pnx_top), 2u, in_fswx) & 0x100u) != 0u)
@@ -56,11 +56,11 @@ L_1010a152:;
     if ((xi_fsw(x0, d2, (*pnx_top), 2u, in_fswx) & 0x100u) == 0u)
     {
         eax = xi_fsw(x0, d2, (*pnx_top), 2u, in_fswx) & 0x100u;
-        edx = edx + 1u;
+        edx = (uint32_t)edx + 1u;
         x1 = xi_fr(pnx_fcw, x1 * ((double)g_10329cec));
         goto L_1010a152;
     }
-    edx = edx + 1u;
+    edx = (uint32_t)edx + 1u;
     x1 = xi_fr(pnx_fcw, x1 * ((double)g_10329cec));
 L_1010a166:;
     *out_edx = edx;
@@ -73,4 +73,4 @@ L_1010a166:;
 #undef GNString__expand
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define text_do__expand_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a15) text_do__expand_a((struct o_1010a030_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (a14), (a16), (a17), (a18), (a19), (uintptr_t *)(uintptr_t)(a20)))
+#define text_do__expand_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a15) text_do__expand_a((struct o_10109160_4 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (a14), (a16), (a17), (a18), (a19), (uintptr_t *)(uintptr_t)(a20)))

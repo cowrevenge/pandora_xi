@@ -180,7 +180,7 @@ E_102ac619:
                     *out_edi = edi;
                     *out_edx = edx - 1u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-                    (sqshTriStripZSort_shared_step(XI_CAST(unsigned char *, ecx), 0u, edx - 1u, in_esi, in_ebp, (pnx_esp - 0x14u), 0u, pnx_st, pnx_top, 0u, &pnx_callee_edi), 0u);
+                    (sqshTriStripZSort_shared_step(XI_CAST(unsigned char *, ecx), edx - 1u, edx - 1u, in_esi, in_ebp, (pnx_esp - 0x14u), 0u, pnx_st, pnx_top, 0u, &pnx_callee_edi), 0u);
                     t13 = (*out_edx);
                     t14 = (XI_GLOBAL(uint32_t, 0x109aaab4u)) - 1u;
                     q15 = (int64_t)cow_muls(0x55555556u, (XI_GLOBAL(uint32_t, 0x109aaab4u)) * 2u - 2u);

@@ -7,7 +7,7 @@
 #include "gcEquipLookNext_100e52c0.h"
 #include "gcEquipLookStart_100e5290.h"
 
-void CTkEquip_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t CTkEquip_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
@@ -73,7 +73,7 @@ uint32_t eax;
             }
             *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t1 = (uint32_t)(uintptr_t)(CTkEquip_CTkEquip_is_item_menu_open((struct CTkEquip *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_esp - 0x4u), out_eax));
+    t1 = (uint32_t)(uintptr_t)(CTkEquip_CTkEquip_is_item_menu_open((struct CTkEquip *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_sp0_src - 0x10u), out_eax));
             t2 = (*out_edx);
             if ((uint8_t)t1 == 0u)
             {
@@ -96,7 +96,7 @@ L_10132c63: ;
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xcu;
-            t3 = gcEquipLookStart(edx, (pnx_esp - 0x4u), out_eax);
+            t3 = gcEquipLookStart(edx, (pnx_sp0_src - 0x14u), out_eax);
             t4 = (*out_ecx);
             t5 = (*out_edx);
             eax = t3;
@@ -228,5 +228,5 @@ L_10132ca8: ;
 L_10132da7: ;
     *out_edi = edi;
     *out_edx = edx;
-    return;
+    return eax;
 }

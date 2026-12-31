@@ -5,7 +5,7 @@
 #include "TexObj_Release_100399d0.h"
 #include "YmScheduler_fn_1001e070_1001e070.h"
 
-void YmScheduler_fn_1001e000(struct YmScheduler *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YmScheduler_fn_1001e000(struct YmScheduler *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -51,12 +51,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x14u;
-            t5 = TexObj_Release(XI_CAST(unsigned char *, eax), (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+            t5 = TexObj_Release(XI_CAST(unsigned char *, eax), (pnx_sp0_src - 0x14u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
             t6 = (*out_edx);
             eax = t5;
             edx = t6;
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

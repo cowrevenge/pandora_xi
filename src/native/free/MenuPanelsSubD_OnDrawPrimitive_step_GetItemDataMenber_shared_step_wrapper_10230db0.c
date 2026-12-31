@@ -6,7 +6,7 @@
 uint32_t MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step_wrapper(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx)
 {
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     if (arg1 != 0)
     {
         goto L_10230dbb;
@@ -15,7 +15,7 @@ uint32_t MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step_wrapp
 L_10230dbb:;
     t1 = ((uint32_t)arg1 & 0xffff0000u) | ((uint16_t)((*((uint16_t *)arg1)) - 0x2000u));
     t2 = MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step(0u, t1, in_eax, (*out_ecx), in_of, in_pf, in_sf, in_zf, in_edx);
-    return (t2 & 0xffffff00u) | (((uint8_t)t2) != 0u);
+    return ((uint32_t)t2 & 0xffffff00u) | (((uint8_t)t2) != 0u);
     return 0u;
 }
 

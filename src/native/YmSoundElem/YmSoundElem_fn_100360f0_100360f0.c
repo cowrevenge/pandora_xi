@@ -41,7 +41,7 @@ uintptr_t YmSoundElem_fn_100360f0(void *self, uintptr_t in_eax, uintptr_t in_edx
         goto L_10036164;
     }
     ecx = (uintptr_t)g_1046393c;
-    (SqsSeStop(g_10463920, g_1046391c, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    (SqsSeStop((uintptr_t)g_10463920, g_1046391c, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;
     return eax;
 L_1003614a:;
@@ -51,7 +51,7 @@ L_1003614a:;
     t3 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
     t4 = (*out_ecx);
     t5 = (*out_edx);
-    (SqsSeVolumeDirect(g_10463920, t3, 0u, (uint32_t)eax, &pnx_callee_eax), pnx_callee_eax);
+    SqsSeVolumeDirect((uintptr_t)g_10463920, t3, 0u, (uint32_t)eax, &pnx_callee_eax);
 L_10036164:;
     ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;
 L_1003616b:;

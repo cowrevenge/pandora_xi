@@ -66,7 +66,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t9 = (*out_edx);
     *out_edx = t9;
     pnx_esp = pnx_sp0_src - 0x4u;
-    YkWndBazarMessage_Clear_c(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663484u))), t8, loc_4, (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    YkWndBazarMessage_Clear_c(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663484u))), t8, loc_4, (pnx_sp0_src - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     *out_edx = t10;
     return arg3;

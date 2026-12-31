@@ -24,7 +24,7 @@ void XiEvent_CodeWorldPass2(struct o_100b9220_0 *param_1, uintptr_t in_ebx, uint
     cVar1 = (int8_t)param_1->f_20->a_1[(int32_t)((uint32_t)param_1->f_256)];
     if (cVar1 == '\0')
     {
-        iVar3 = (uintptr_t)((struct o_1005e570_2 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 27u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 27u, out_eax, &pnx_callee_ecx, out_edx, 27u, 27u, 0u));
+        iVar3 = (uintptr_t)((struct o_1005e570_2 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 27u, out_eax, &pnx_callee_ecx, out_edx, 27u, 0u, 0u));
         if (((struct o_1005e570_2 *)iVar3) != 0)
         {
             ((struct o_1005e570_2 *)iVar3)->f_4 = (uint16_t)1;
@@ -47,7 +47,7 @@ void XiEvent_CodeWorldPass2(struct o_100b9220_0 *param_1, uintptr_t in_ebx, uint
             }
             return;
         }
-        if ((cVar1 == '\x02') && (iVar3 = (uintptr_t)((struct o_10067160_1 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 27u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 27u, out_eax, &pnx_callee_ecx, out_edx, 27u, 27u, 0u)), iVar3 != 0))
+        if ((cVar1 == '\x02') && (iVar3 = (uintptr_t)((struct o_10024a70_8 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 27u, out_eax, &pnx_callee_ecx, out_edx, 27u, 0u, 0u)), iVar3 != 0))
         {
             ((struct o_1005e570_2 *)iVar3)->f_4 = (uint16_t)3;
             *out_eax = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(*out_edx), 3u, (uintptr_t)((struct o_1005e570_2 *)iVar3), (uintptr_t)0x1cu, (uintptr_t)0u);

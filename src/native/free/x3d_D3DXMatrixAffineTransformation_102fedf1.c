@@ -3,7 +3,7 @@
 #include "x3d_D3DXMatrixAffineTransformation_102fedf1.h"
 #include "pnx_simd.h"
 
-void x3d_D3DXMatrixAffineTransformation(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t x3d_D3DXMatrixAffineTransformation(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -339,5 +339,5 @@ void x3d_D3DXMatrixAffineTransformation(uint32_t arg4, uint32_t arg5, uint32_t a
     }
     { /* femms  */  }
     *out_edx = arg5;
-    return;
+    return arg1;
 }

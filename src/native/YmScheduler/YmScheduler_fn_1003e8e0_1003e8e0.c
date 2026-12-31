@@ -3,7 +3,7 @@
 #include "YmScheduler_fn_1003e8e0_1003e8e0.h"
 #include "YmFreeMem_prefixed_10028700.h"
 
-void YmScheduler_fn_1003e8e0(struct YmScheduler *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YmScheduler_fn_1003e8e0(struct YmScheduler *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -49,5 +49,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t6;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

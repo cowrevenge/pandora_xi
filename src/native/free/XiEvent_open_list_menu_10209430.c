@@ -94,7 +94,7 @@ E_1020949d:
     *out_edx = edx;
     t7 = xi_ld32(self + (132));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t8 = (file_buffer_alloc_and_read(0u, XI_CAST(unsigned char *, t7), 0xau, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), 0xau, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t8 = file_buffer_alloc_and_read(0u, XI_CAST(unsigned char *, t7), 0xau, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), 0xau, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     t11 = Scene_GetTableValue(0x1cu, t10, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));

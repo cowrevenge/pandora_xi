@@ -79,7 +79,7 @@ uintptr_t chasmPreallocate(struct o_10273c40_0 *self, uintptr_t count1, uintptr_
             uintptr_t ecx = ((uint32_t)edi + ((uint32_t)edi * 2u)) << 2;
             *out_ecx = ecx;
             *out_esi = (uintptr_t)self;
-            eax = ((uint32_t)sqMemPoolAlloc(-36, 0x0u, 1u, ecx, (uintptr_t)(&g_103b24f4), 0xf2u, in_df, ebp, ebx, edi, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            eax = ((uint32_t)sqMemPoolAlloc(-36, 0x0u, 0xf2u, 1u, ecx, (uintptr_t)(&g_103b24f4), in_df, ebp, ebx, edi, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             ebp = 0u;
             *out_ebp = ebp;
             *out_eax = (uint32_t)eax;
@@ -97,9 +97,9 @@ uintptr_t chasmPreallocate(struct o_10273c40_0 *self, uintptr_t count1, uintptr_
                 do
                 {
                     edx = self->f_10 + ((uint32_t)edi);
-                    *out_edx = (uintptr_t)((struct o_10024410_9 *)edx);
+                    *out_edx = (uintptr_t)((struct o_10023290_v29 *)edx);
                     *out_eax = eax;
-                    *out_eax = Chasm_in_file_chasm_c_shared_step((struct o_1000d950_0 *)((struct o_10024410_9 *)edx), out_ecx);
+                    *out_eax = Chasm_in_file_chasm_c_shared_step((struct o_1000d950_0 *)((struct o_10023290_v29 *)edx), out_ecx);
                     eax = self->f_c;
                     ++ebp;
                     edi = (uint32_t)edi + (0xcu);
@@ -125,7 +125,7 @@ uintptr_t chasmPreallocate(struct o_10273c40_0 *self, uintptr_t count1, uintptr_
             eax = (uint32_t)eax << (3);
             *out_eax = eax;
             *out_esi = (uintptr_t)self;
-            eax = ((uint32_t)sqMemPoolAlloc(-32, 0x0u, 1u, eax, (uintptr_t)(&g_103b24f4), 0xfdu, in_df, ebp, ebx, edi, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            eax = ((uint32_t)sqMemPoolAlloc(-32, 0x0u, 0xfdu, 1u, eax, (uintptr_t)(&g_103b24f4), in_df, ebp, ebx, edi, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             *out_eax = (uint32_t)eax;
             *out_esi = (uintptr_t)self;
             self->f_20 = (uint32_t)eax;

@@ -1,120 +1,153 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10262cd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10262cd0 */
+#define XI_TYPED
 #include "CBasePin_ConnectionMediaType_10262cd0.h"
-#include "CMediaType_InitMediaType_1026a510.h"
 #include "CopyMediaType_1026a6a0.h"
 
-uint32_t CBasePin_ConnectionMediaType(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+/* not converted yet: CMediaType_InitMediaType */
+#ifdef XI_JUDGE32
+#include "CMediaType_InitMediaType_1026a510.h"
+#define CMediaType_InitMediaType(a0, a1, a2, a3) (CMediaType_InitMediaType)((unsigned char *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void CMediaType_InitMediaType(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+uint32_t CBasePin_ConnectionMediaType(void *self, uintptr_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uintptr_t arg_0x8, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
-uint32_t eax;
-    uint32_t ebx;
-    uint32_t ecx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uintptr_t l_20;
+    uintptr_t l_1c;
+    uint32_t l_18;
+    uint32_t l_14;
+    uint32_t l_10;
+    uintptr_t l_c;
+    uintptr_t l_8;
+    uint32_t l_4;
+#endif
+    uintptr_t eax;
+    struct o_10262cd0_8 *ebx;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t loc_c;
-    uint32_t t1;
+    uintptr_t esi;
+    uintptr_t loc_c;
+    uintptr_t t1;
     uint32_t t10;
     uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t14;
     uint32_t t15;
     uint32_t t16;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
-    uint32_t t9;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(0x10327b98u));
-    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, in_fs_base) + (0))));
-    t1 = xi_ld32(XI_PTR(unsigned char *, in_fs_base) + (0));
-    xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(in_ebx));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi));
-    if (arg_0x8 != 0u)
+    uintptr_t t9;
+    l_4 = 0xffffffffu;
+    l_8 = (uintptr_t)c_10327b98;
+    l_c = *in_fs_base;
+    t1 = *in_fs_base;
+    *in_fs_base = (uintptr_t)(&l_c);
+    l_10 = in_ebx;
+    l_14 = in_esi;
+    l_18 = in_edi;
+    if (((struct o_10262cd0_8 *)arg_0x8) != 0)
     {
         eax = t1;
-        ebx = arg_0x8;
+        ebx = ((struct o_10262cd0_8 *)arg_0x8);
         loc_c = t1;
         goto L_10262d09;
     }
     loc_c = t1;
-    xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(loc_c));
+    *in_fs_base = loc_c;
     return 0x80004003u;
-L_10262d09: ;
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (20));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(t2));
-    arg_0x8 = (uint32_t)(t2);
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+L_10262d09:;
+    t2 = ((struct o_10262cd0_1 *)arg1)->f_14;
+    l_1c = t2;
+    arg_0x8 = t2;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-    *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t2));   /* kernel32.dll!EnterCriticalSection */
+    *out_eax = XI_CALL_AT(36, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t2);
     t3 = (*out_ecx);
-    t4 = (*out_edx);
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (12)) == 0u)
+    t4 = (uint32_t)(*out_edx);
+    l_4 = 0u;
+    if (((struct o_10262cd0_1 *)arg1)->f_c == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
+        eax = ((struct o_10262cd0_1 *)arg1)->f_c;
         edx = t4;
         esi = t2;
         goto L_10262d51;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
+    eax = ((struct o_10262cd0_1 *)arg1)->f_c;
     ecx = t3;
     edx = t4;
     esi = t2;
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1 + 0x28u));
-    xi_st32(pnx_sp0 + (-32), (uint32_t)(ebx));
-    *out_cf = arg1 + 0x28u < arg1;
+    l_1c = arg1 + 0x28u;
+    l_20 = (uintptr_t)ebx;
+    *out_cf = (uint32_t)(arg1 + 0x28u) < (uint32_t)arg1;
     *out_pf = PARITY((uint8_t)(arg1 + 0x28u));
-    *out_af = (arg1 ^ arg1 + 0x28u) >> 4u & 1u;
-    *out_zf = arg1 + 0x28u == 0u;
-    *out_sf = (int32_t)(arg1 + 0x28u) < 0;
-    *out_of = ((arg1 ^ arg1 + 0x28u) & (arg1 + 0x28u ^ 0x28u)) >> 0x1fu;
-    *out_eax = eax;
+    *out_af = (((uint32_t)arg1 ^ (uint32_t)(arg1 + 0x28u)) >> 4u) & 1u;
+    *out_zf = (arg1 + 0x28u) == 0;
+    *out_sf = ((int32_t)(arg1 + 0x28u)) < 0;
+    *out_of = (((uint32_t)arg1 ^ (uint32_t)(arg1 + 0x28u)) & ((uint32_t)(arg1 + 0x28u) ^ 0x28u)) >> 0x1fu;
+    *out_eax = (uint32_t)eax;
     *out_ecx = ecx;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t5 = CopyMediaType(ebx, arg1 + 0x28u, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (XI_AT(-36) CopyMediaType((struct o_1026a6a0_0 *)ebx, arg1 + 0x28u, 0u, edx, out_eax, out_edx));
     t6 = (*out_ecx);
-    t7 = (*out_edx);
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));
+    t7 = (uint32_t)(*out_edx);
+    l_1c = esi;
     *out_edx = t7;
-    *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));   /* kernel32.dll!LeaveCriticalSection */
-    t8 = (*out_edx);
-    t9 = xi_ld32(pnx_sp0 + (-12));
-    xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t9));
-    *out_ebx = xi_ld32(pnx_sp0 + (-16));
-    *out_esi = xi_ld32(pnx_sp0 + (-20));
-    *out_edi = xi_ld32(pnx_sp0 + (-24));
+    *out_eax = XI_CALL_AT(-24, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)esi);
+    t8 = (uint32_t)(*out_edx);
+    t9 = l_c;
+    *in_fs_base = t9;
+    *out_ebx = l_10;
+    *out_esi = l_14;
+    *out_edi = l_18;
     *out_edx = t8;
     return 0u;
-L_10262d51: ;
-    *out_eax = eax;
+L_10262d51:;
+    *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t10 = (CMediaType_InitMediaType(XI_CAST(unsigned char *, ebx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-    t11 = (*out_ecx);
+    t10 = (CMediaType_InitMediaType((uintptr_t)ebx, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+    t11 = (uint32_t)(*out_ecx);
     t12 = (*out_edx);
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));
+    l_1c = esi;
     *out_edx = t12;
-    *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));   /* kernel32.dll!LeaveCriticalSection */
+    *out_eax = XI_CALL_AT(-24, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)esi);
     t13 = (*out_edx);
-    t14 = xi_ld32(pnx_sp0 + (-12));
-    t15 = xi_ld32(pnx_sp0 + (-20));
-    t16 = xi_ld32(pnx_sp0 + (-24));
-    xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t14));
-    *out_ebx = xi_ld32(pnx_sp0 + (-16));
+    t14 = l_c;
+    t15 = l_14;
+    t16 = l_18;
+    *in_fs_base = t14;
+    *out_ebx = l_10;
     *out_esi = t15;
     *out_edi = t16;
     *out_edx = t13;
     return 0x80040209u;
-    return eax;
+    return (uint32_t)eax;
 }
+
+#undef CMediaType_InitMediaType
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_1c
+#undef l_20
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBasePin_ConnectionMediaType(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a7) CBasePin_ConnectionMediaType((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))

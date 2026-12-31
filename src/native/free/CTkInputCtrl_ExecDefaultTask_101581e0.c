@@ -73,7 +73,7 @@ uint32_t eax;
 E_101581e0:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = CTkInputCtrl_fn_10123a70(0x3eu, 0x30u, 1u, (*out_edx), (pnx_esp - 0x14u), 0x30u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = CTkInputCtrl_fn_10123a70(1u, in_eax, 1u, (*out_edx), (pnx_esp - 0x14u), 0x30u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 != 1u)
@@ -114,7 +114,7 @@ E_1015820d:
     *out_ebx = 0u;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t7 = CTkInputCtrl_fn_10123a70(0x3eu, 0x45u, 1u, (*out_edx), (pnx_esp - 0x14u), 0x45u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = CTkInputCtrl_fn_10123a70(1u, eax, 1u, (*out_edx), (pnx_esp - 0x14u), 0x45u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if ((uint8_t)t7 != 1u)
@@ -251,7 +251,7 @@ E_101582cc:
                     t21 = xi_ld32(XI_PTR(unsigned char *, eax) + (120));
                     t22 = xi_ld32(XI_PTR(unsigned char *, eax) + (116));
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-                    CKaTarget_CheckValidChar(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))), t22, t21, 0u, 0u, (pnx_esp - 0x14u));
+                    CKaTarget_CheckValidChar(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))), 0u, t22, 0u, 0u, (pnx_esp - 0x14u));
                 }
             }
         }

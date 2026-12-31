@@ -23,7 +23,7 @@ uint32_t XiFileImpl_dispatchFileSystemError(struct o_101beb90_0 *param_1, uint32
     {
         return 0;
     }
-    return (FsFileThreadManager_FsFileThreadManager_handleErrors(0, (uintptr_t)((struct o_101beb90_3 *)(*out_ecx)), (uint32_t)(*out_edx), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    return (FsFileThreadManager_FsFileThreadManager_handleErrors(0, (uintptr_t)((struct o_1019fad0_0 *)(*out_ecx)), (uint32_t)(*out_edx), &pnx_callee_ecx, &pnx_callee_edx), 0u);
     return 1;
     return 0;
     return 0u;

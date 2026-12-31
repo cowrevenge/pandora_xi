@@ -8,7 +8,7 @@ void FDtHistPathIter_wraps_free_a(struct o_10110000_0 *self, uint32_t in_edx, ui
     XI_ENTER
     uintptr_t eax;
     uint32_t edx;
-    struct o_1010d350_v33 *esi;
+    struct o_100295a0_0 *esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -24,7 +24,7 @@ void FDtHistPathIter_wraps_free_a(struct o_10110000_0 *self, uint32_t in_edx, ui
         eax = self->f_0;
         *out_eax = eax;
         *out_edx = in_edx;
-        t1 = (uint32_t)(XI_AT(-8) operator_delete(eax, out_eax, out_ecx));
+        t1 = (uint32_t)(XI_AT(-12) operator_delete(eax, out_eax, out_ecx));
         t2 = (uint32_t)(*out_edx);
         eax = t1;
         edx = t2;

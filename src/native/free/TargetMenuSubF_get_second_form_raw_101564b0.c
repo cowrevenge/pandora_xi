@@ -31,7 +31,7 @@ L_101564bc: ;
     *out_eax = t5;
     *out_edx = t4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t6 = (TargetMenuSubF_do_PickFormString_b(t5, t4, t3, arg1, arg2, arg3, arg4, t2, t1, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t6 = (TargetMenuSubF_do_PickFormString_b(0u, arg1, arg3, arg4, t2, t1, t5, t4, t3, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t7 = (*out_edx);
     *out_edx = t7;
     return;

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void DeleteMediaType(struct o_10263de0_v13 *param, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uintptr_t saved_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_esi);
+void DeleteMediaType(struct o_10262cd0_8 *param, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uintptr_t saved_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_esi);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define DeleteMediaType(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) DeleteMediaType((struct o_10263de0_v13 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define DeleteMediaType(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) DeleteMediaType((struct o_10262cd0_8 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
 #endif

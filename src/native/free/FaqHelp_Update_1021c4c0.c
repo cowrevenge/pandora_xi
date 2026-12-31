@@ -58,7 +58,7 @@ uint32_t cf;
     }
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((KmItem_KmItem_check_zone_flag((uint32_t)(uintptr_t)(self), in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax));
+    t1 = (uint32_t)(uintptr_t)((KmItem_KmItem_check_zone_flag((uint32_t)(uintptr_t)(self), in_esi, (pnx_sp0_src - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax));
     t2 = (*out_edx);
     if ((uint8_t)t1 != 1u)
     {
@@ -147,7 +147,7 @@ L_1021c519: ;
     loc_4 = (loc_4 & 0xffffff00u) | (uint8_t)((uint8_t)loc_4 + 1u);
     *out_ebx = ebx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t17 = gcItemSpaceNumGet(XI_CAST(unsigned char *, xi_ld32(self + (0))), (uint32_t)(uintptr_t)(xi_ld32(self + (0))), ebx, (*out_edx), (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t17 = gcItemSpaceNumGet(XI_CAST(unsigned char *, xi_ld32(self + (0))), (uint32_t)(uintptr_t)(xi_ld32(self + (0))), ebx, (*out_edx), (pnx_sp0_src - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (xi_ld8(self + (5)) == 0u)
     {
         eax = (t17 & 0xffffff00u) | xi_ld8(self + (5));
@@ -174,7 +174,7 @@ L_1021c519: ;
                 {
                     eax = (eax & 0xffffff00u) | xi_ld8(self + (6));
                     pnx_esp = pnx_sp0_src - 0x8u;
-    t18 = (uint32_t)(uintptr_t)(KmItem_fn_1021c7c0((struct KmItem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 1u, (uint32_t)(uintptr_t)(xi_ld32(self + (0))), 0u, eax, 0u, ebx, edi, 0u, (pnx_esp - 0x10u)));
+    t18 = (uint32_t)(uintptr_t)(KmItem_fn_1021c7c0((struct KmItem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 1u, (uint32_t)(uintptr_t)(xi_ld32(self + (0))), 0u, eax, 0u, ebx, edi, 0u, (pnx_sp0_src - 0x20u)));
                     eax = t18;
                 }
             }

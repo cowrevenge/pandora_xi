@@ -76,7 +76,7 @@ E_100c4313:
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
             t5 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (476))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
             t6 = (*out_edx);
-            (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t5) + (0))) + (0))), in_edi, edx, in_esi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t5) + (0))) + (0))), in_edi, edx, in_esi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
             *out_edx = ((uint32_t)(uintptr_t)self->field_0x0);
@@ -114,7 +114,7 @@ E_100c4346:
             *out_ecx = (XI_GLOBAL(uint32_t, 0x1047d128u));
             t11 = (XI_GLOBAL(uint32_t, 0x1047d128u));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-            (YmResourceFile_fn_10073b20(0u, t10, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            YmResourceFile_fn_10073b20(0u, t10, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t12 = (*out_ecx);
             xi_st32(pnx_sp0 + (-12), (uint32_t)(t12));
             xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));

@@ -9,7 +9,7 @@ void CTkLoot_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t pnx_sp0_src, ui
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
 *out_esi = (*out_ecx);
 
@@ -17,12 +17,12 @@ void CTkLoot_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t pnx_sp0_src, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))), (int)param_1 + 0x14, 0u, (pnx_esp - 0x8u), (int)param_1 + 0x14, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    *out_eax = CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))), (int)param_1 + 0x14, 0u, (pnx_sp0_src - 0xcu), (int)param_1 + 0x14, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx);
       xi_st16(XI_PTR(unsigned char *, param_1) + (348), (uint16_t)(0));
       xi_st16(XI_PTR(unsigned char *, param_1) + (350), (uint16_t)(0xffff));
       xi_st8(XI_PTR(unsigned char *, param_1) + (352), (uint8_t)(0));
-      *out_eax = (CTkItemInfo_Open(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578204u))), 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), out_eax, out_edx), (*out_eax));
-      *out_eax = (TargetMenu_DockWindowLeft(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10578204u))), (*out_eax), (pnx_esp - 0x4u), out_edx), 0u);
+      *out_eax = CTkItemInfo_Open(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578204u))), 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x18u), out_eax, out_edx);
+      *out_eax = (TargetMenu_DockWindowLeft(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10578204u))), (*out_eax), (pnx_sp0_src - 0x8u), out_edx), 0u);
       xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (133), (uint8_t)(0));
       return;
 /* COW_LIFTED END */

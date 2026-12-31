@@ -6,7 +6,7 @@ void YkJpgBit_WriteByte(struct o_101d09c0_0 *param_1, uint32_t param_2)
 {
     if (((int32_t)param_1->f_c) < ((int32_t)param_1->f_10))
     {
-        param_1->f_8[(int32_t)(param_1->f_c)] = (uint8_t)param_2;
+        param_1->f_8[(int32_t)((uint32_t)param_1->f_c)] = (uint8_t)param_2;
         param_1->f_c = (uint32_t)(((int32_t)param_1->f_c) + 1);
     }
     return;

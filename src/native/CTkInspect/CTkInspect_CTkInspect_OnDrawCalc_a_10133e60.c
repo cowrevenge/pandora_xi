@@ -6,14 +6,14 @@
 #include "CTkMenuCtrlData_SetCursolShape_1011aaf0.h"
 #include "get_font_by_index_101c8c30.h"
 
-void CTkInspect_CTkInspect_OnDrawCalc_a(struct CTkInspect *self, uint32_t arg1, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CTkInspect_CTkInspect_OnDrawCalc_a(struct CTkInspect *self, uint32_t arg1, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -81,7 +81,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                     t2 = (*out_edx);
                     *out_edx = t2;
                     pnx_esp = pnx_sp0_src - 0x14u;
-                    t3 = (CTkMenuCtrlData_SetCursolShape(XI_CAST(unsigned char *, (self->field_0x8)), t1, 0u, 1u, eax, edx, in_esi, (pnx_esp - 0x10u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                    t3 = (CTkMenuCtrlData_SetCursolShape(XI_CAST(unsigned char *, (self->field_0x8)), t1, 0u, 1u, eax, edx, in_esi, (pnx_sp0_src - 0x1cu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                     t4 = (*out_edx);
                     self->field_0x14c = (uint16_t)((uint16_t)edi);
 ;
@@ -104,7 +104,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 eax = (eax & 0xffffff00u) | (self->field_0x14f);
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                t5 = (CTkInspect_OnDrawCalc(0u, XI_PTRP(unsigned char *, self), arg1, in_cf, in_df, in_ebp, in_ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x8u), arg1, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+                t5 = (CTkInspect_OnDrawCalc(0u, XI_PTRP(unsigned char *, self), arg1, in_cf, in_df, in_ebp, in_ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x8u), arg1, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                 t6 = (*out_edx);
                 eax = t5;
                 edx = t6;
@@ -123,5 +123,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

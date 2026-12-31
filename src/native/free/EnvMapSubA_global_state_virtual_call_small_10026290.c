@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "EnvMapSubA_global_state_virtual_call_small_10026290.h"
 
-void EnvMapSubA_global_state_virtual_call_small(uint32_t *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t EnvMapSubA_global_state_virtual_call_small(uint32_t *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -43,8 +43,8 @@ L_100262a0:;
     }
 L_100262ba:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define EnvMapSubA_global_state_virtual_call_small(a0, a1, a2, a3, a4) (XI_SP(a2) EnvMapSubA_global_state_virtual_call_small((uint32_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define EnvMapSubA_global_state_virtual_call_small(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) EnvMapSubA_global_state_virtual_call_small((uint32_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

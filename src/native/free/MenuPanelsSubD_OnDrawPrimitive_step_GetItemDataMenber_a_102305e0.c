@@ -26,7 +26,7 @@ extern uintptr_t CTkItemData_GetItemDataMenber(uint32_t, uintptr_t, uintptr_t, u
 extern void MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a_inner_step_a(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a_inner_step_a(sp, ...) (MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a_inner_step_a)(__VA_ARGS__)
 #endif
-void MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a(uint32_t pnx_entry, struct o_102305e0_1 *self, uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_1008edc0_2 *machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, struct o_102305e0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a(uint32_t pnx_entry, struct o_102305e0_1 *self, uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_101304a0_v8 *machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, struct o_102305e0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -356,7 +356,7 @@ E_102305fc:;
 E_1023060f:;
     *out_eax = (uint16_t)eax;
     *out_edx = in_edx;
-    t1 = g_10621808;
+    t1 = (uintptr_t)g_10621808;
     t2 = ((struct o_102305e0_13 *)CTkItemData_GetItemDataMenber(-24, 0x0u, t1, (uint16_t)eax, eax, ebp, ebx, edi, edx, in_esi, ebp, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (*out_ecx);
     t4 = (*out_edx);
@@ -444,11 +444,11 @@ E_10230682:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t5 = (MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a_inner_step_a(-28, (uintptr_t)((struct o_1008edc0_2 *)ebp), edi, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+    t5 = (MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a_inner_step_a(-28, (uintptr_t)((struct o_101304a0_v8 *)ebp), edi, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     self->f_8 = (uint16_t)((uint16_t)t5);
-    t8 = XI_CALL_AT(-4, (uintptr_t)c_10230580, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)((struct o_1008edc0_2 *)ebp), (uintptr_t)edi, (uintptr_t)((struct o_1008edc0_2 *)ebp), (uintptr_t)edi, (uintptr_t)in_edi, (uintptr_t)in_esi, (uintptr_t)in_ebp);
+    t8 = XI_CALL_AT(-4, (uintptr_t)c_10230580, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)((struct o_101304a0_v8 *)ebp), (uintptr_t)edi, (uintptr_t)((struct o_101304a0_v8 *)ebp), (uintptr_t)edi, (uintptr_t)in_edi, (uintptr_t)in_esi, (uintptr_t)in_ebp);
     self->a_a[0] = (uint16_t)((uint16_t)t8);
 L_1023069b:;
 E_1023069b:;
@@ -467,4 +467,4 @@ E_1023069b:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a12) MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a(((a0) == 0x102305f3u ? 1u : (a0) == 0x102305fcu ? 2u : (a0) == 0x1023060fu ? 3u : (a0) == 0x10230624u ? 4u : (a0) == 0x1023062eu ? 5u : (a0) == 0x10230638u ? 6u : (a0) == 0x10230645u ? 7u : (a0) == 0x10230651u ? 8u : (a0) == 0x1023065eu ? 9u : (a0) == 0x10230663u ? 10u : (a0) == 0x1023066bu ? 11u : (a0) == 0x1023066du ? 12u : (a0) == 0x1023066fu ? 13u : (a0) == 0x10230671u ? 14u : (a0) == 0x10230675u ? 15u : (a0) == 0x10230682u ? 16u : (a0) == 0x1023069bu ? 17u : 0u), (struct o_102305e0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_1008edc0_2 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (struct o_102305e0_1 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))
+#define MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a12) MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_a(((a0) == 0x102305f3u ? 1u : (a0) == 0x102305fcu ? 2u : (a0) == 0x1023060fu ? 3u : (a0) == 0x10230624u ? 4u : (a0) == 0x1023062eu ? 5u : (a0) == 0x10230638u ? 6u : (a0) == 0x10230645u ? 7u : (a0) == 0x10230651u ? 8u : (a0) == 0x1023065eu ? 9u : (a0) == 0x10230663u ? 10u : (a0) == 0x1023066bu ? 11u : (a0) == 0x1023066du ? 12u : (a0) == 0x1023066fu ? 13u : (a0) == 0x10230671u ? 14u : (a0) == 0x10230675u ? 15u : (a0) == 0x10230682u ? 16u : (a0) == 0x1023069bu ? 17u : 0u), (struct o_102305e0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_101304a0_v8 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (struct o_102305e0_1 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))

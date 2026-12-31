@@ -33,11 +33,11 @@ uintptr_t YkWndItemCtrlPlntSubC_make_list_inner_step_a(struct o_102085c0_0 *self
     ebx = 0u;
     esi = 0u;
 L_102085c9:;
-    t1 = (eax & (uintptr_t)0xffffff00u) | (uintptr_t)self->f_22;
+    t1 = ((uint32_t)eax & 0xffffff00u) | self->f_22;
     *out_edi = (uintptr_t)self;
     *out_ecx = ecx;
     *out_edx = edx;
-    t2 = YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step(-16, 0x0u, t1, 0x1201u, esi, eax, ecx, esi, in_of, in_pf, in_sf, in_zf, eax, &pnx_callee_esi);
+    t2 = YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step(-28, 0x0u, t1, 0x1201u, esi, eax, ecx, esi, in_of, in_pf, in_sf, in_zf, eax, &pnx_callee_esi);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (((uint8_t)t2) == 0u)

@@ -211,7 +211,7 @@ E_1029ace0:
     *out_eax = eax << 2u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t10 = sqMemPoolAlloc(0u, 1u, eax << 2u, 0x103bc4acu, 0x5bu, in_df, in_ebp, ebx, edi, esi, edi, esi, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t10 = sqMemPoolAlloc(0u, 0x5bu, 1u, eax << 2u, 0x103bc4acu, in_df, in_ebp, ebx, edi, esi, edi, esi, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t11 = (*out_edx);
     if (t10 == 0u)
     {
@@ -243,7 +243,7 @@ E_1029acff:
     *out_ecx = t14;
     *out_edx = xi_ld32(pnx_sp0 + (-4));
     t16 = xi_ld32(pnx_sp0 + (-4));
-    t17 = sqMemPoolAlloc(0u, 1u, t15, 0x103bc4acu, 0x69u, in_df, in_ebp, ebx, edi, esi, edi, esi, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t17 = sqMemPoolAlloc(0u, 0x69u, 1u, t15, 0x103bc4acu, in_df, in_ebp, ebx, edi, esi, edi, esi, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t18 = (*out_ecx);
     t19 = (*out_edx);
     if (t17 == 0u)

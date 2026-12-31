@@ -27,7 +27,7 @@ void XiAtelBuff_do_memmove(struct o_100a42e0_v0 **param_1, uintptr_t in_edi, uin
     {
         if (1 < iVar1->f_4)
         {
-            ((uint32_t)fn_10314a10(-16, 0x0u, 0u, (uintptr_t)(&iVar1->f_2c8), (uintptr_t)(&iVar1->a_0[(int32_t)((((uint32_t)iVar1->f_4) * 0x10) + 0x2b8)]), 0x10, (*out_eax), (uint32_t)in_esi + 712u, in_edi, in_esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            ((uint32_t)fn_10314a10(-20, 0x0u, (uintptr_t)(&iVar1->f_2c8), (uintptr_t)(&iVar1->a_0[(int32_t)((((uint32_t)iVar1->f_4) * 0x10) + 0x2b8)]), 0x10, 0x10, (*out_eax), (uint32_t)in_esi + 712u, in_edi, in_esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             iVar1->f_4 = (uint16_t)1;
         }
         if (((int16_t)iVar1->f_4) != 0)

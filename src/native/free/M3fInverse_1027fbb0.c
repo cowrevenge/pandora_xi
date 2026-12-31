@@ -65,14 +65,14 @@ uint32_t M3fInverse(void *self, struct o_10032fe0_1 *arg1, struct o_100282c0_0 *
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t5 = sq_debug_printf(-16, (uintptr_t)(&g_103b27fc), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27fc));
+    t5 = sq_debug_printf(-20, (uintptr_t)(&g_103b27fc), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27fc));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     *out_edx = t7;
-    t8 = sq_debug_printf(-20, (uintptr_t)(&g_103b478c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b478c));
+    t8 = sq_debug_printf(-24, (uintptr_t)(&g_103b478c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b478c));
     t9 = (*out_edx);
     *out_edx = t9;
-    ((XI_AT(-44) M4fPrint(0u, (void *)(*out_ecx), (struct o_10028170_0 *)arg2, 0u, in_edi, edx, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
+    ((XI_AT(-36) M4fPrint(0u, (void *)(*out_ecx), (struct o_10028170_0 *)arg2, 0u, in_edi, edx, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
     t10 = (uint32_t)(*out_edx);
     *out_edx = t10;
     return 0u;

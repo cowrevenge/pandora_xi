@@ -3,7 +3,7 @@
 #include "auction_do_send_0x04E_auc_a_wrapper_101d91d0.h"
 #include "auction_do_send_0x04E_auc_a_100dfb60.h"
 
-void auction_do_send_0x04E_auc_a_wrapper(uintptr_t arg1, uint32_t arg2, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t auction_do_send_0x04E_auc_a_wrapper(uintptr_t arg1, uint32_t arg2, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax = in_eax;
@@ -21,12 +21,12 @@ void auction_do_send_0x04E_auc_a_wrapper(uintptr_t arg1, uint32_t arg2, uintptr_
         *out_edx = in_edx;
         t1 = (XI_AT(-8) auction_do_send_0x04E_auc_a(((void *)(*out_ecx)), arg1, eax, edx, out_eax, out_ecx, out_edx));
         t2 = (uint32_t)(*out_edx);
-        ((struct o_101da160_v74 *)g_10663428)->f_899 = (uint8_t)1u;
+        ((struct o_101d9200_v1 *)g_10663428)->f_899 = (uint8_t)1u;
         eax = t1;
         edx = t2;
     }
     *out_edx = edx;
-    return;
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

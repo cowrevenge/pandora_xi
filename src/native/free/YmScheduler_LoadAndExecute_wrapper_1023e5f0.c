@@ -12,7 +12,7 @@ void YmScheduler_LoadAndExecute_wrapper(uint32_t pnx_sp0_src, uint32_t *out_eax,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (YmScheduler_LoadAndExecute(33193u, 1953457779u, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x18u), out_eax, out_edx), (*out_eax));
+    *out_eax = YmScheduler_LoadAndExecute(0u, 0u, 33193u, 1953457779u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x18u), out_eax, out_edx);
     pnx_tail_1023e5b0_1023e5f0((uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(out_edx));
     return;
       return;

@@ -34,7 +34,7 @@ uint32_t t1;
     t6 = (XI_GLOBAL(uint32_t, 0x106218b8u));
     t7 = (XI_GLOBAL(uint32_t, 0x106218b4u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t8 = (CTkMenuCtrlData_ResizeWindow((uint32_t)(uintptr_t)(xi_ld32(self + (8))), XI_CAST(unsigned char *, t5), t4, t3, t2, 1u, 0u, 0u, 0u, 0u, in_edi, (*out_edx), in_esi, 0u, 0u, in_edi, in_esi, (pnx_esp - 0x20u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t8 = CTkMenuCtrlData_ResizeWindow(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(xi_ld32(self + (8)))), t2, 0u, 0u, t5, t4, t3, 0u, 0u, in_edi, (*out_edx), in_esi, 0u, 0u, in_edi, in_esi, (pnx_sp0_src - 0x28u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t9 = (*out_edx);
     *out_edx = t9;
     return t8;

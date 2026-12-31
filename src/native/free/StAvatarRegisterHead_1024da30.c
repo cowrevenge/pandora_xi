@@ -16,7 +16,7 @@ void StAvatarRegisterHead(uint32_t pnx_entry, unsigned char *self, uint32_t in_a
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x28u;
@@ -105,7 +105,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t5));
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    (StAvatarRegisterHead_step_GetItemKind2(0u, t5, t4, 3u, ebx, edi, esi, ebp, ebx, edi, esi, (pnx_esp - 0x10u), t5, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (StAvatarRegisterHead_step_GetItemKind2(0u, t4, 3u, 3u, ebx, edi, esi, ebp, ebx, edi, esi, (pnx_esp - 0x10u), t5, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t6 = (*out_edx);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (32))) + (52)) <= 0)
     {
@@ -306,7 +306,7 @@ E_1024daf7:
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t16));
             *out_edx = t16;
             pnx_esp = pnx_sp0_src - 0x1cu;
-            StChannel_RegisterItem(0u, XI_CAST(unsigned char *, (*out_ecx)), esi - 8u, 0xffffffffu, t15, edx, esi, in_fswx, edi, esi, (pnx_esp - 0x10u), esi - 8u, 0xffffffffu, t15, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            StChannel_RegisterItem(0u, XI_CAST(unsigned char *, (*out_ecx)), esi - 8u, 0xffffffffu, t15, edx, esi, in_fswx, edi, esi, (pnx_esp - 0x10u), esi - 8u, 0xffffffffu, t15, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t17 = (*out_edx);
             edx = t17;
             loc_4 = xi_ld32(pnx_sp0 + (-4));

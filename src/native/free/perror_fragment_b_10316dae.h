@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void perror_fragment_b();
+uint32_t perror_fragment_b();

@@ -20,16 +20,16 @@ void CXiMovie_fn_1021d3d0(uint32_t param_1, uint32_t in_edi, uint32_t in_esi, ui
     char cVar1;
     int iVar2;
     uint32_t this;
-    iVar2 = (fn_1031201e(in_esi, 271905488u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    iVar2 = (fn_1031201e(in_esi, 271905488u, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       if (iVar2 != 0) {
-        *out_eax = fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), iVar2, in_edi, (*out_edx), (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx);
-        this = (uint32_t)Mem_AllocDefault(40u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx);
+        *out_eax = fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), iVar2, in_edi, (*out_edx), (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx);
+        this = (uint32_t)Mem_AllocDefault(40u, (*out_edx), (pnx_sp0_src - 0x10u), &pnx_callee_ecx, out_edx);
         if (this == (uint32_t)0x0) {
           XI_GLOBAL(uint32_t, 0x10666e7cu) = (uint32_t)((uint32_t)0x0);
 ;
         }
         else {
-          XI_GLOBAL(uint32_t, 0x10666e7cu) = (uint32_t)((uint32_t)CXiMovie_CXiMovie_ctor(0u, XI_CAST(struct CXiMovie *, 0u), this, in_edi, (*out_edx), in_esi, in_esi, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+          XI_GLOBAL(uint32_t, 0x10666e7cu) = (uint32_t)((uint32_t)CXiMovie_CXiMovie_ctor(0u, XI_CAST(struct CXiMovie *, this), (uint32_t)((*out_eax)), in_edi, (*out_edx), in_esi, in_esi, (pnx_sp0_src - 0x8u), &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
 ;
           if ((XI_GLOBAL(uint32_t, 0x10666e7cu)) != (uint32_t)0x0) {
             cVar1 = (MenuPanels_InitAndMarkReady((XI_GLOBAL(uint32_t, 0x10666e7cu)), in_esi, 0u, in_esi, (pnx_esp - 0x8u), out_eax, out_edx), (*out_eax));

@@ -3,7 +3,7 @@
 #include "YmSchedulerTask_YmSchedulerTask_static_value_init_100570d0.h"
 #include "script_value_free_owned_string_100683d0.h"
 
-void YmSchedulerTask_YmSchedulerTask_static_value_init(uintptr_t self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t YmSchedulerTask_YmSchedulerTask_static_value_init(uintptr_t self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -13,12 +13,12 @@ void YmSchedulerTask_YmSchedulerTask_static_value_init(uintptr_t self, uint32_t 
     uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
-    if ((*((uint8_t *)&g_1047bc0c.p_ac)) & 1u)
+    if (g_1047bcb8 & 1u)
     {
         goto L_100570ee;
     }
-    ecx = ((uint32_t)self & 0xffffff00u) | (*((uint8_t *)&g_1047bc0c.p_ac));
-    *((uint8_t *)&g_1047bc0c.p_ac) = (uint8_t)((uint8_t)(ecx | 1u));
+    ecx = ((uint32_t)self & 0xffffff00u) | g_1047bcb8;
+    g_1047bcb8 = (uint8_t)((uint8_t)(ecx | 1u));
     eax = (in_eax & 0xffffff00u) | 1u;
     edx = in_edx;
     esi = (uintptr_t)(&g_1047bef8);
@@ -26,7 +26,7 @@ void YmSchedulerTask_YmSchedulerTask_static_value_init(uintptr_t self, uint32_t 
 L_10069b9d:;
     *out_eax = eax;
     *out_edx = edx;
-    t1 = ((XI_AT(-4) script_value_free_owned_string((uint32_t)esi - 8u, eax, out_edx)), 0u);
+    t1 = ((XI_AT(-12) script_value_free_owned_string((uint32_t)esi - 8u, eax, out_edx)), 0u);
     t2 = (uint32_t)(*out_edx);
     if (edi != 1u)
     {
@@ -39,9 +39,9 @@ L_10069b9d:;
     eax = t1;
     edx = t2;
     *out_edx = edx;
-    return;
+    return (uint32_t)eax;
 L_100570ee:;
-    return;
+    return (uint32_t)((in_eax & 0xffffff00u) | 1u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

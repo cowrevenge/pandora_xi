@@ -19,10 +19,10 @@ void menu_keylayou_fn_1019af80(uint32_t param_1, uint32_t in_esi, uint32_t pnx_s
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t piVar1;
-    piVar1 = (uint32_t)ShapeMng_FindShape(XI_CAST(unsigned char *, 273554424u), 272039860u, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    piVar1 = (uint32_t)ShapeMng_FindShape(XI_CAST(unsigned char *, 273554424u), 272039860u, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (pnx_sp0_src - 0xcu), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       xi_st32(XI_PTR(unsigned char *, param_1) + (72), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (1952))));
-      *out_eax = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (*out_ecx)), param_1 + 0x4c, 6, 1, 1, 0u, 0u, (in_esi + 76u), (pnx_esp - 0x14u), out_edx);
-      *out_eax = CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, (*out_ecx)), 6u, 1u, (*out_edx), (pnx_esp - 0xcu), out_edx);
+      *out_eax = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (*out_ecx)), 1, param_1 + 0x4c, 6, 1, 0u, 0u, (in_esi + 76u), (pnx_sp0_src - 0x18u), out_edx);
+      *out_eax = CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, (*out_ecx)), 6u, 1u, (*out_edx), (pnx_sp0_src - 0x10u), out_edx);
       return;
 /* COW_LIFTED END */
 }

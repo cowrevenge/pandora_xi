@@ -9,6 +9,8 @@
 
 void game_in_file_sqshCurves_a_step_sq_vec3_copy_a(uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
+
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x58u;
@@ -90,7 +92,7 @@ L_102ae1d2: ;
         xi_stf32(pnx_sp0 + (-24), (float)((float)d8));
         d9 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d7 * d7) * d7);
         xi_stf32(pnx_sp0 + (-20), (float)((float)d9));
-        t10 = (game_in_file_sqshCurves_a_step_sq_vec3_copy_a_inner_step(t4, arg2 - 3u, &pnx_callee_eax), pnx_callee_eax);
+        t10 = (game_in_file_sqshCurves_a_step_sq_vec3_copy_a_inner_step(t4, arg2 - 3u, &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
         xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
         xi_st32(pnx_sp0 + (-80), (uint32_t)(t10));
         xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));

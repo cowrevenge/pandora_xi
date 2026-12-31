@@ -9,7 +9,7 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-void send_0x0E8_camp_b(struct o_10098140_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t send_0x0E8_camp_b(struct o_10098140_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -29,7 +29,7 @@ void send_0x0E8_camp_b(struct o_10098140_0 *self, uint32_t in_edx, uintptr_t *ou
     else
     {
         eax = self->f_170;
-        if (((uint32_t)eax) == 0x1fu)
+        if (eax == 0x1fu)
         {
             edx = in_edx;
         }
@@ -46,7 +46,7 @@ void send_0x0E8_camp_b(struct o_10098140_0 *self, uint32_t in_edx, uintptr_t *ou
                 *out_eax = t1;
                 *out_ecx = (uintptr_t)self;
                 *out_edx = in_edx;
-                t2 = ((uint32_t)gcZoneSendQueSearch((uintptr_t)((struct o_10098140_0 *)(*out_ecx)), 0xe8u, t1, t1, (uintptr_t)((struct o_10098140_0 *)(*out_ecx)), 0u, edx, edx, 0xe8u, out_eax, out_ecx, out_edx, 0xe8u, 0xe8u, t1));
+                t2 = ((uint32_t)gcZoneSendQueSearch((uintptr_t)((struct o_10098140_0 *)(*out_ecx)), t1, t1, t1, (uintptr_t)((struct o_10098140_0 *)(*out_ecx)), 0u, edx, edx, 0xe8u, out_eax, out_ecx, out_edx, 0xe8u, t1, t1));
                 t3 = (*out_ecx);
                 t4 = (*out_edx);
                 if (t2 == 0u)
@@ -70,10 +70,10 @@ void send_0x0E8_camp_b(struct o_10098140_0 *self, uint32_t in_edx, uintptr_t *ou
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_0x0E8_camp_b(a0, a1, a2, a3, a4, a5) (XI_SP(a2) send_0x0E8_camp_b((struct o_10098140_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define send_0x0E8_camp_b(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) send_0x0E8_camp_b((struct o_10098140_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

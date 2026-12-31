@@ -7,7 +7,7 @@ uintptr_t NetCellFont_do_StartCallbacks_wrapper(struct o_100f2500_0 *self, uint3
 {
     XI_ENTER
     struct x_FFMsg *ecx;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
     if (self->f_20 != 0)
@@ -24,7 +24,7 @@ L_100f27b1:;
     }
     t1 = (arg1 & 0xffff0000u) | self->f_8;
     *out_eax = (uintptr_t)self;
-    t2 = (XI_AT(-24) NetCellFont_do_StartCallbacks((struct o_100f3d70_0 *)ecx, (uintptr_t)self, t1, arg1, arg2, arg3, 0u, 0u, out_eax));
+    t2 = (XI_AT(-24) NetCellFont_do_StartCallbacks((struct o_100f3d70_0 *)ecx, arg2, arg3, (uintptr_t)self, t1, arg1, 0u, 0u, out_eax));
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     return t2;

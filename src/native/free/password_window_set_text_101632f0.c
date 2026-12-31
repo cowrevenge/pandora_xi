@@ -6,11 +6,11 @@
 void password_window_set_text(struct o_10009710_1 *param_1, uint32_t param_2, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     if (param_1->f_c != 0)
     {
-        ((XI_AT(-12) password_window_layout_text((struct o_1019ec00_0 *)((struct o_101632f0_4 *)(*out_ecx)), param_2, 1, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, param_2, 1, &pnx_callee_st, &pnx_callee_top, 0u, out_edx)), 0u);
+        ((XI_AT(-12) password_window_layout_text((struct o_1019ec00_0 *)((struct o_101632f0_4 *)(*out_ecx)), param_2, 1, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, param_2, 1, pnx_callee_st, &pnx_callee_top, 0u, out_edx)), 0u);
     }
     return;
 }

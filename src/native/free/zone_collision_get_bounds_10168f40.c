@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "zone_collision_get_bounds_10168f40.h"
 
-void zone_collision_get_bounds(struct o_10168f40_0 *self, struct o_10168f40_1 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t zone_collision_get_bounds(struct o_10168f40_0 *self, struct o_10168f40_1 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -38,8 +38,8 @@ void zone_collision_get_bounds(struct o_10168f40_0 *self, struct o_10168f40_1 *a
     arg1->f_23 = (uint8_t)self->f_3415f;
     t11 = self->f_34158;
     arg1->f_34 = t11;
-    return;
+    return (uintptr_t)arg1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define zone_collision_get_bounds(a0, a1, a2, a3, a4) zone_collision_get_bounds((struct o_10168f40_0 *)(uintptr_t)(a0), (struct o_10168f40_1 *)(uintptr_t)(a1), (a2), (a3), (a4))
+#define zone_collision_get_bounds(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)zone_collision_get_bounds((struct o_10168f40_0 *)(uintptr_t)(a0), (struct o_10168f40_1 *)(uintptr_t)(a1), (a2), (a3), (a4)))

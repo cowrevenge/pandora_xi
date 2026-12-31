@@ -4,7 +4,7 @@
 #include "YmCameraManager_MakeMatrix_10021c10.h"
 #include "vec2_length_10027680.h"
 
-void YmCameraManager_YmCameraManager_compute_pitch_matrix(uint32_t pnx_entry, struct YmCameraManager *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmCameraManager_YmCameraManager_compute_pitch_matrix(uint32_t pnx_entry, struct YmCameraManager *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -104,5 +104,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     eax = t12;
 E_1001ec60:
     *out_esi = in_esi;
-    return;
+    return eax;
 }

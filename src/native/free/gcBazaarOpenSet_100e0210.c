@@ -17,7 +17,7 @@ void gcBazaarOpenSet(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
     uint32_t iVar1;
     if (g_104dfd98 != 0)
     {
-        iVar1 = ((uint32_t)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 265u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 265u, out_eax, &pnx_callee_ecx, out_edx, 265u, 265u, 0u));
+        iVar1 = ((uint32_t)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 265u, out_eax, &pnx_callee_ecx, out_edx, 265u, 0u, 0u));
         if (iVar1 != 0)
         {
             *out_eax = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x7u, (uintptr_t)g_104dfd98, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(*out_edx), 3u, (uintptr_t)iVar1, (uintptr_t)4u, (uintptr_t)0u);

@@ -62,7 +62,7 @@ uint32_t SqshTriStrip_in_file_sqshTriStrip_c(void *self, uintptr_t in_edi, uint3
         l_c = (uintptr_t)(&a_4);
         *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-        ((XI_AT(16) SqVtx_in_file_sqVtx(&a_4, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
+        ((XI_AT(-16) SqVtx_in_file_sqVtx(&a_4, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
         t1 = (*out_ecx);
         t2 = (uint32_t)(*out_edx);
         ((struct o_102aa3c0_5 *)esi)->f_34 = 0u;

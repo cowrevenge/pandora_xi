@@ -6,7 +6,7 @@
 #include "XiEvent_GetGlobalDword_100ae350.h"
 #include "XiEvent_GetGlobalDword_wrapper_100ae360.h"
 
-uint32_t ElemIdle_do_GetGlobalDword_wrapper(uintptr_t self, uintptr_t arg1, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t ElemIdle_do_GetGlobalDword_wrapper(void *self, uintptr_t arg1, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
@@ -18,31 +18,31 @@ uint32_t ElemIdle_do_GetGlobalDword_wrapper(uintptr_t self, uintptr_t arg1, uint
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    uintptr_t t12;
+    uint32_t t12;
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
     uintptr_t t16;
     uintptr_t t17;
     struct o_10003710_t3 *t18;
-    uintptr_t t19;
+    uint32_t t19;
     uintptr_t t2;
     uintptr_t t20;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uintptr_t t6;
+    uint32_t t6;
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    *out_ecx = self;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    *out_eax = ((XI_AT(-4) XiEvent_GetGlobalDword_wrapper((uint32_t)eax, out_ecx, out_edx)), 0u);
+    *out_eax = ((XI_AT(-8) XiEvent_GetGlobalDword_wrapper((uint32_t)eax, out_ecx, out_edx)), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     *out_eax = arg1;
     *out_ecx = t1;
-    t3 = ((XI_AT(-8) EventMess_file_load(0u, arg1, (*out_eax), in_edi, t2, esi, in_edi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+    t3 = (XI_AT(-12) EventMess_file_load(0u, arg1, (*out_eax), in_edi, t2, esi, in_edi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     eax = t3;
@@ -53,7 +53,7 @@ L_100ae199:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t6 = XiEvent_GetGlobalDword();
+    t6 = (uint32_t)XiEvent_GetGlobalDword();
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (t6 == 0xffffffffu)
@@ -65,7 +65,7 @@ L_100ae199:;
     eax = t6;
     ecx = t7;
     edx = t8;
-    *out_eax = eax;
+    *out_eax = (uint32_t)eax;
     *out_ecx = ecx;
     *out_edx = edx;
     t9 = XiEvent_GetGlobalDword();
@@ -82,7 +82,7 @@ L_100ae199:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t12 = XiEvent_GetGlobalDword();
+    t12 = (uint32_t)XiEvent_GetGlobalDword();
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if (t12 == 2u)
@@ -105,18 +105,18 @@ L_100ae199:;
     goto L_100ae199;
 L_100ae1bd:;
     *out_edx = edx;
-    return (uint32_t)eax & 0xffffff00u;
+    return ((uint32_t)eax) & 0xffffff00u;
 L_100ae1c1:;
     t18 = g_10489908;
-    t19 = (XiAtelBuff_empty_a_wrapper((struct o_1008a890_0 *)t18, g_104897f0, eax, (uintptr_t)t18, out_eax), (*out_eax));
+    t19 = XiAtelBuff_empty_a_wrapper((struct o_1008a890_0 *)t18, g_104897f0, eax, (uintptr_t)t18, out_eax);
     t20 = (*out_edx);
     eax = t19;
     edx = t20;
 L_100ae1d7:;
     *out_edx = edx;
-    return ((uint32_t)eax & 0xffffff00u) | 1u;
+    return (((uint32_t)eax) & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ElemIdle_do_GetGlobalDword_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) ElemIdle_do_GetGlobalDword_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define ElemIdle_do_GetGlobalDword_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) ElemIdle_do_GetGlobalDword_wrapper((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

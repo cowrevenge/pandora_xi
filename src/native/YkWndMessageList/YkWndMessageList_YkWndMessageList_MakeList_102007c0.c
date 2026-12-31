@@ -149,7 +149,7 @@ E_1020081c:
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x18u;
-                t11 = (item_list_row_reset_colors(XI_CAST(unsigned char *, ebp), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t11 = item_list_row_reset_colors(XI_CAST(unsigned char *, ebp), (uint32_t *)(uintptr_t)(out_edx));
                 t12 = (*out_edx);
                 if (edi != 1u)
                 {
@@ -196,7 +196,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x20u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
     t19 = xi_ld32(pnx_sp0 + (-8));
-    (YkWndListItem_Set(XI_CAST(unsigned char *, t19), 0u, 0x20u, t18, 0x80808080u, t17, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    YkWndListItem_Set(XI_CAST(unsigned char *, t19), 0x80808080u, 0u, 0x20u, t18, t17, (uint32_t *)(uintptr_t)(out_edx));
     t20 = (*out_edx);
     t21 = xi_ld32(pnx_sp0 + (-4));
     xi_st32(XI_PTR(unsigned char *, t21) + (72), (uint32_t)(0u));
@@ -232,7 +232,7 @@ E_102008a0:
         *out_ecx = arg2;
         *out_edx = arg3;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t23 = pol_message_request_body(arg1, arg2, arg3, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
+        t23 = pol_message_request_body(0x102008f0u, (uint32_t)(((uint32_t)(uintptr_t)(self))), arg3, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
         t24 = (*out_ecx);
         t25 = (*out_edx);
         eax = t23;
@@ -259,7 +259,7 @@ E_102008c6:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t29 = (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x10u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t29 = KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x10u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
         t30 = (*out_ecx);
         t31 = (*out_edx);
         eax = t29;

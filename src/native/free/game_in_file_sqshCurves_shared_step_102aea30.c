@@ -84,7 +84,7 @@ L_102aea86: ;
     xi_st32(XI_PTR(unsigned char *, ecx * 4u + t14), (uint32_t)(t13));
     xi_st32(XI_PTR(unsigned char *, esi * 4u + t14), (uint32_t)(t15));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (game_in_file_sqshCurves_shared_step(ecx, edi, ecx, esi - 1u, ecx, pnx_st, pnx_top, 0u), 0u);
+    (game_in_file_sqshCurves_shared_step(esi - 1u, edi, ecx, edi, ecx, pnx_st, pnx_top, 0u), 0u);
     t16 = xi_ld32(XI_PTR(unsigned char *, edi) + (100));
     t17 = xi_ld32(XI_PTR(unsigned char *, edi) + (104));
     arg_0x4 = (uint32_t)(t17);

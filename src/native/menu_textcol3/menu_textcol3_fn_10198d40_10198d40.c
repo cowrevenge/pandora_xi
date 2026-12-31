@@ -5,10 +5,10 @@
 #include "FsTextColorCategoryMenu_fn_101986f0_101986f0.h"
 #include "menu_textcol3_fn_10199090_10199090.h"
 
-void menu_textcol3_fn_10198d40(struct menu_textcol3 *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t menu_textcol3_fn_10198d40(struct menu_textcol3 *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -45,7 +45,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         ecx = t4;
         *out_edx = (uint32_t)(uintptr_t)(self) + 0x40u;
         pnx_esp = pnx_sp0_src - 0x4u;
-        (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self + 0x40u), 0u, (pnx_esp - 0x8u), (uint32_t)(uintptr_t)(self + 0x40u), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self + 0x40u), 0u, (pnx_esp - 0x8u), (uint32_t)(uintptr_t)(self + 0x40u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
         t5 = (*out_edx);
         edx = t5;
     }
@@ -79,5 +79,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t11;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

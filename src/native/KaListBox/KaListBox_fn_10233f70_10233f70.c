@@ -9,7 +9,7 @@ uintptr_t KaListBox_fn_10233f70(struct o_10233f70_0 *self, uintptr_t arg)
     {
         return 0u;
     }
-    return self->a_68[(int32_t)index].a_0[0].f_0;
+    return self->a_68[(int32_t)index];
     return 0u;
 }
 

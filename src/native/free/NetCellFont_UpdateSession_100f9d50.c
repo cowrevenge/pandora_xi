@@ -19,7 +19,7 @@ void NetCellFont_UpdateSession(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx
       if (cVar1 == '\0') {
         return;
       }
-      gcZoneProc(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104dfd94u)) + (0)), in_ebp, in_ebx, (*out_ecx), in_edi, (*out_edx), in_esi, in_edi, (*out_edx), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      gcZoneProc(0u, (*out_ecx), (*out_ecx), in_eax, in_ebp, in_ebx, (*out_ecx), in_edi, (*out_edx), in_esi, in_edi, (*out_edx), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

@@ -9,7 +9,7 @@ uint32_t CTkDrawMessageWindow_CTkDrawMessageWindow_OnCalc(uintptr_t *out_ecx)
     {
         return 0u;
     }
-    uintptr_t val = (uintptr_t)((struct o_101618b0_v0 *)ptr)->f_8;
+    uintptr_t val = (uintptr_t)((struct o_1012e030_v23 *)ptr)->f_8;
     *out_ecx = val;
     return ((uint32_t)ptr & 0xFFFFFF00u) | ((val != 0) ? 1u : 0u);
     return 0u;

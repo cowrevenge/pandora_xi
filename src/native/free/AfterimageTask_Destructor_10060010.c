@@ -35,8 +35,8 @@ uintptr_t AfterimageTask_Destructor(struct o_10060010_0 *self, uint32_t arg1, ui
     {
         eax = (uintptr_t)g_10456910.f_0;
         *out_edx = in_edx;
-        t1 = ((struct o_10060010_v2 *)eax)->f_0;
-        XI_CALL_AT(0, (uintptr_t)t1->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)((struct o_10060010_v2 *)eax));
+        t1 = *((struct o_100030c0_v5 **)eax);
+        XI_CALL_AT(0, (uintptr_t)t1->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)((struct o_100030c0_v5 **)eax));
         t2 = (uint32_t)(*out_ecx);
         t3 = (uint32_t)(*out_edx);
         g_10456910.f_0 = 0;

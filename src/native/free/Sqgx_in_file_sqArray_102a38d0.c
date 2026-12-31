@@ -30,7 +30,7 @@ void Sqgx_in_file_sqArray(void *param_1, uintptr_t in_ebp, uintptr_t in_ebx, uin
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     void *uVar1;
-    uVar1 = ((void *)sqMemPoolAlloc(-20, 0x0u, 0u, 1u, 36u, (uintptr_t)(&g_103bd72c), 130u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    uVar1 = ((void *)sqMemPoolAlloc(-24, 0x0u, 130u, 1u, 36u, (uintptr_t)(&g_103bd72c), 130u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     (Sqgx_in_file_sqArray_f_wrapper((uintptr_t)uVar1, (uintptr_t)param_1, (uint32_t)(*out_eax), 0u, &pnx_callee_ecx, out_edx), 0u);
     *out_eax = (uintptr_t)uVar1;
     return;

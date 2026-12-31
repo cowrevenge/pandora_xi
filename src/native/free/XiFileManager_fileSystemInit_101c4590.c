@@ -120,7 +120,7 @@ E_101c45ed:
     xi_st32(pnx_sp0 + (-608), (uint32_t)(0x1037cd3cu));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-580));
     pnx_esp = pnx_sp0_src - 0x250u;
-    t7 = XiFileImpl_fn_101bf8b0(XI_CAST(struct XiFileImpl *, xi_ld32(self + (4))), 0x1037cd3cu, (uint32_t)(pnx_sp0_src + (uint32_t)(-580)), 0x120u, 0u, in_df, edi, esi, (pnx_esp - 0x14u));
+    t7 = XiFileImpl_fn_101bf8b0(XI_CAST(struct XiFileImpl *, xi_ld32(self + (4))), 0u, 0x1037cd3cu, (uint32_t)(pnx_sp0_src + (uint32_t)(-580)), 0x120u, in_df, edi, esi, (pnx_esp - 0x14u));
     eax = t7;
 E_101c4606:
     if ((int32_t)eax < 0)

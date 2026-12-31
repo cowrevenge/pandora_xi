@@ -220,7 +220,7 @@ E_1006ab07:;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return ((uint32_t)ebp) + self->f_14;
+    return (uint32_t)ebp + self->f_14;
     return 0u;
 }
 

@@ -24,7 +24,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x10350334u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-    t1 = CTkMenuMng_GetResourceMenu(XI_CAST(unsigned char *, 0x10621838u), 0x10350334u, 0u, in_edi, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = CTkMenuMng_GetResourceMenu(XI_CAST(unsigned char *, 0x10621838u), 0x10350334u, 0u, in_edi, edx, in_esi, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
@@ -33,7 +33,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t3));
     t4 = xi_ld32(XI_PTR(unsigned char *, t1) + (20));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t4));
-    SjisFontTextSizeGetStrHSpace(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, 0u, in_edi, (*out_edx), in_esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    SjisFontTextSizeGetStrHSpace(arg1, 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, 0u, in_edi, (*out_edx), in_esi, (pnx_sp0_src - 0x24u), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     if ((int32_t)((uint32_t)(int16_t)t4 - (uint32_t)(int16_t)t3) < (int16_t)xi_ld16(pnx_sp0 + (-12)))
     {
         eax = (uint32_t)(int16_t)t4 - (uint32_t)(int16_t)t3;

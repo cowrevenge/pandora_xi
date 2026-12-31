@@ -7,12 +7,12 @@
 #ifdef XI_JUDGE32
 #include "free_unlock_file_103171ff_103171ff.h"
 #ifdef XI_STACK
-#define free_unlock_file_103171ff(sp, a0, a1, a2, a4, a5) (free_unlock_file_103171ff)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#define free_unlock_file_103171ff(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(free_unlock_file_103171ff)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
 #else
-#define free_unlock_file_103171ff(sp, a0, a1, a2, a4, a5) (free_unlock_file_103171ff)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#define free_unlock_file_103171ff(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(free_unlock_file_103171ff)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
 #endif
 #else
-extern void free_unlock_file_103171ff(uint32_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+extern uintptr_t free_unlock_file_103171ff(uint32_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define free_unlock_file_103171ff(sp, ...) (free_unlock_file_103171ff)(__VA_ARGS__)
 #endif
 /* not converted yet: free_getstream_10318abe */
@@ -48,7 +48,7 @@ uint32_t free_fsopen_10311fed(void *self, uintptr_t arg1, uintptr_t arg2, uintpt
     uint32_t t7;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((uint32_t)free_getstream_10318abe(-4, 0x0u, (*out_ecx), in_ebp, in_ebx, in_edi, edx, esi, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = ((uint32_t)free_getstream_10318abe(-8, 0x0u, (*out_ecx), in_ebp, in_ebx, in_edi, edx, esi, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (t1 != 0u)
@@ -65,10 +65,10 @@ uint32_t free_fsopen_10311fed(void *self, uintptr_t arg1, uintptr_t arg2, uintpt
     return (uint32_t)eax;
 L_10311ffb:;
     *out_edx = (uint32_t)edx;
-    t4 = (uint32_t)(XI_AT(-24) free_openfile_1031894e(0u, (struct o_1031894e_1 *)arg1, arg2, (struct o_10064440_0 *)arg3, esi, eax, in_ebx, in_edi, (*out_edx), esi, in_sf, in_zf, (struct o_10065250_v113 *)in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t4 = (uint32_t)(XI_AT(-28) free_openfile_1031894e(0u, (struct o_1031894e_1 *)esi, arg1, (struct o_10064440_0 *)arg2, arg3, eax, in_ebx, in_edi, (*out_edx), esi, in_sf, in_zf, (struct o_10004f10_18 *)in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t5 = (uint32_t)(*out_ecx);
     t6 = (*out_edx);
-    (free_unlock_file_103171ff(-16, 0x0u, esi, t6, &pnx_callee_eax, out_edx), (uint32_t)pnx_callee_eax);
+    ((uint32_t)free_unlock_file_103171ff(-32, 0x0u, esi, t6, &pnx_callee_eax, out_edx));
     t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
     return t4;

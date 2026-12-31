@@ -18,7 +18,7 @@ void IwReleaseDemo(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     *out_ecx = (uintptr_t)g_10669098;
-    *out_eax = (ThreadPool_Shutdown(-4, (uintptr_t)((struct o_10245620_5 *)(*out_ecx)), 0u, 0u, out_eax, out_edx), (*out_eax));
+    *out_eax = (ThreadPool_Shutdown(-4, (uintptr_t)((struct o_100108b0_v22 *)(*out_ecx)), 0u, 0u, out_eax, out_edx), (*out_eax));
     if ((g_106690a4 != 0) && (g_10669098 != 0))
     {
         XI_CALL_AT(0, (uintptr_t)((struct o_10001cc0_1 *)g_10669098->f_0)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)1u);

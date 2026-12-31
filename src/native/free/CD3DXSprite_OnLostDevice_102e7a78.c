@@ -1,55 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e7a78.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102e7a78 */
+#define XI_TYPED
 #include "CD3DXSprite_OnLostDevice_102e7a78.h"
 
-uint32_t CD3DXSprite_OnLostDevice(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t CD3DXSprite_OnLostDevice(struct o_102e7a78_0 *arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    struct o_102e7a78_v8 **eax;
     uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (8)) == 0u)
+    uintptr_t edx;
+    struct o_102e7a78_v8 *t1;
+    uintptr_t t2;
+    struct o_102e7a78_v8 **t3;
+    struct o_102e7a78_v8 *t4;
+    uintptr_t t5;
+    if (arg1->f_8 == 0)
     {
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
-        if (xi_ld32(XI_PTR(unsigned char *, arg1) + (20)) == 0u)
+        eax = arg1->f_8;
+        if (arg1->f_14 == 0u)
         {
             edx = in_edx;
         }
         else
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (20));
-            *out_edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-            t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (224))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(ecx));
+            ecx = arg1->f_14;
+            *out_edx = (uintptr_t)(*eax);
+            t1 = *eax;
+            XI_CALL_AT(0, (uintptr_t)t1->f_e0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)eax, (uintptr_t)ecx);
             t2 = (*out_edx);
-            xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(0u));
+            arg1->f_14 = 0u;
             edx = t2;
         }
-        if (xi_ld32(XI_PTR(unsigned char *, arg1) + (16)) != 0u)
+        if (arg1->f_10 != 0u)
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
-            t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
-            *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (8))) + (0));
-            t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (8))) + (0));
-            pnx_esp = pnx_sp0_src - 0x4u;
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (224))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(ecx));
+            ecx = arg1->f_10;
+            t3 = arg1->f_8;
+            *out_edx = (uintptr_t)(*arg1->f_8);
+            t4 = *arg1->f_8;
+            XI_CALL_AT(-4, (uintptr_t)t4->f_e0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)t3, (uintptr_t)ecx);
             t5 = (*out_edx);
-            xi_st32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)(0u));
+            arg1->f_10 = 0u;
             edx = t5;
         }
     }
     *out_edx = edx;
     return 0u;
-    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXSprite_OnLostDevice(a0, a1, a2, a3) (XI_SP(a2) CD3DXSprite_OnLostDevice((struct o_102e7a78_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

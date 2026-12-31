@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "game_get_member_indirect_d_10254570.h"
 
-void game_get_member_indirect_d(struct o_100f5740_v42 *param_1, uintptr_t *out_eax)
+void game_get_member_indirect_d(struct o_100f5250_v250 *param_1, uintptr_t *out_eax)
 {
     *out_eax = (uint32_t)((uint32_t)((uint32_t)param_1->f_10));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_get_member_indirect_d(a0, a1) game_get_member_indirect_d((struct o_100f5740_v42 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define game_get_member_indirect_d(a0, a1) game_get_member_indirect_d((struct o_100f5250_v250 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

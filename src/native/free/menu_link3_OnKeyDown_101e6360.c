@@ -8,7 +8,7 @@
 #include "menu_link_make_comlink_101e5c10.h"
 #include "menu_link_open_group_search_101e5c50.h"
 
-void menu_link3_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_link3_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -93,7 +93,7 @@ E_101e637e:
     case 0x101e6446u: goto L_101e6446;
     default: XI_TRAP(0x101e637eu, "switch");
     }
-    return;
+    return 0;
 L_101e6385: ;
 E_101e6385:
     t21 = (XI_GLOBAL(uint32_t, 0x10663520u));
@@ -134,7 +134,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t28 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = t28;
-    return;
+    return t27;
 L_101e63c9: ;
 E_101e63c9:
     t13 = (XI_GLOBAL(uint32_t, 0x10663520u));
@@ -174,7 +174,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t20 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = t20;
-    return;
+    return t19;
 L_101e6405: ;
 E_101e6405:
     t4 = (XI_GLOBAL(uint32_t, 0x10663520u));
@@ -216,7 +216,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t12 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = t12;
-    return;
+    return t11;
 L_101e6446: ;
 E_101e6446:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
@@ -240,5 +240,5 @@ L_101e645c: ;
 E_101e645c:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

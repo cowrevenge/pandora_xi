@@ -9,7 +9,7 @@ void AtelIdle_wraps_ResetHelpAndTitle_thunk(struct o_10139fb0_0 *param_1, uint32
     {
         param_1->a_1c[(int32_t)param_2] = 0;
         param_1->a_20[(int32_t)param_2] = 0;
-        XI_CALL_AT(0, (uintptr_t)c_10139fe0, 0x7u, (uintptr_t)param_2, (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 0u);
+        XI_CALL_AT(0, (uintptr_t)c_10139fe0, 0x7u, (uintptr_t)param_2, (uintptr_t)(*out_ecx), (uintptr_t)(*out_edx), 0u);
     }
     return;
 }

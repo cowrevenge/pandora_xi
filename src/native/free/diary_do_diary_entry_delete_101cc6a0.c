@@ -40,7 +40,7 @@ L_101cc6d8: ;
     return (uint32_t)(uintptr_t)(eax * 8u + (uint32_t)(uintptr_t)(self) + 4u);
 L_101cc6de: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    diary_entry_delete((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
+    diary_entry_delete((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
     return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x31cu);
     return eax;
 }

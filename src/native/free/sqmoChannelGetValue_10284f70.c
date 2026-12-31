@@ -14,7 +14,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-uintptr_t sqmoChannelGetValue(uint32_t pnx_entry, void *self, struct o_10284f70_2 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t sqmoChannelGetValue(uint32_t pnx_entry, void *self, struct o_10056ef0_0 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -73,4 +73,4 @@ E_10284fa2:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmoChannelGetValue(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) sqmoChannelGetValue(((a0) == 0x10284f7cu ? 1u : (a0) == 0x10284fa2u ? 2u : 0u), (void *)(uintptr_t)(a1), (struct o_10284f70_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define sqmoChannelGetValue(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) sqmoChannelGetValue(((a0) == 0x10284f7cu ? 1u : (a0) == 0x10284fa2u ? 2u : 0u), (void *)(uintptr_t)(a1), (struct o_10056ef0_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

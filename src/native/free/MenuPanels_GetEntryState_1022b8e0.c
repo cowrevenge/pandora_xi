@@ -10,7 +10,7 @@
 #include "menu_miss00_fn_1022c770_1022c770.h"
 #include "player_can_use_item_gate_10097d50.h"
 
-void MenuPanels_GetEntryState(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t MenuPanels_GetEntryState(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -358,7 +358,7 @@ E_1022ba1d:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x38u;
-            t19 = (MenuPanels_do_known_abilities_bits_get(ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            t19 = (MenuPanels_do_known_abilities_bits_get(0x445u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t20 = (*out_ecx);
             t21 = (*out_edx);
             if ((uint8_t)t19 == 0u)
@@ -871,7 +871,7 @@ E_1022bcfe:
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-40));
             *out_edx = arg2;
             pnx_esp = pnx_sp0_src - 0x3cu;
-            t59 = MenuPanels_DecodeEntryState(0u, XI_CAST(unsigned char *, arg3), (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), arg2, arg3, arg4, arg5, arg6, arg7, arg8, ebx, arg3, edx, esi, (pnx_esp - 0x24u), arg5, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+            t59 = MenuPanels_DecodeEntryState(0u, XI_CAST(unsigned char *, arg3), arg4, arg6, arg7, arg8, (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), arg2, arg3, arg8, ebx, arg3, edx, esi, (pnx_esp - 0x24u), arg5, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
             t60 = (*out_edx);
             eax = t59;
             edx = t60;
@@ -886,7 +886,7 @@ E_1022bd43:
     *out_edi = loc_30;
     *out_ebp = ebp;
     *out_edx = edx;
-    return;
+    return eax;
 L_1022ba5b: ;
 E_1022ba5b:
     loc_28 = xi_ld32(pnx_sp0 + (-40));

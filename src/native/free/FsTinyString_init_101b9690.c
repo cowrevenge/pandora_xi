@@ -17,7 +17,7 @@ void FsTinyString_init(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_ea
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 273554424u), 272091412u, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    iVar1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 273554424u), 272091412u, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (pnx_sp0_src - 0xcu), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(iVar1);
 ;
       *out_eax = (uint32_t)((uint32_t)(iVar1 != 0) * 2 + -1); return;

@@ -1,29 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a5ef0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a5ef0 */
+#define XI_TYPED
 #include "YkWndMacroButtonEdit_OnInitialUpdatePrimitive_101a5ef0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 
-uint32_t YkWndMacroButtonEdit_OnInitialUpdatePrimitive(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t YkWndMacroButtonEdit_OnInitialUpdatePrimitive(struct o_101a5ef0_0 *self, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-const uint32_t eax = xi_ld32(self + (20));
-    const uint32_t b = xi_ld8(XI_PTR(unsigned char *, eax) + (9052));
-
+    XI_ENTER
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    struct o_101a5ef0_v0 *eax = self->f_14;
+    uint32_t b = eax->f_235c;
     if (b != 0u)
     {
-        *out_eax = eax;
-        *out_edx = ((*out_edx) & 0xFFFFFF00u) | b;
-        return eax;
+        *out_eax = (uintptr_t)eax;
+        *out_edx = (((uint32_t)(*out_edx)) & 0xFFFFFF00u) | b;
+        return (uintptr_t)eax;
     }
-
-    *out_eax = eax;
-    *out_edx = ((*out_edx) & 0xFFFFFF00u) | b;
-    *out_ecx = xi_ld32(self + (8));
-
-    *out_eax = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (*out_ecx)), 5u, 2u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
-
+    *out_eax = (uintptr_t)eax;
+    *out_edx = (((uint32_t)(*out_edx)) & 0xFFFFFF00u) | b;
+    *out_ecx = self->f_8;
+    *out_eax = (XI_AT(-12) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)(*out_ecx), 5u, 2u, 0u, (*out_edx), 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return (*out_eax);
-    return eax;
+    return (uintptr_t)(eax);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndMacroButtonEdit_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a1) YkWndMacroButtonEdit_OnInitialUpdatePrimitive((struct o_101a5ef0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

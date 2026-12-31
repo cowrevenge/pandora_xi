@@ -19,7 +19,7 @@ uint32_t YmCombineWeather_fn_1018a220(struct YmCombineWeather *self, uint32_t pn
     const unsigned char *local_4 = pnx_sp0 - (4);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
 
-    (Env_FindPrevKey((uint32_t)(uintptr_t)(self), XI_PTRP(unsigned char *, local_4), (uint32_t)(uintptr_t)((self->field_0x10)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
+    (Env_FindPrevKey((uint32_t)(uintptr_t)(self), XI_PTRP(unsigned char *, local_4), (uint32_t)(uintptr_t)((self->field_0x10)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
 
     const uint32_t eax = xi_ld32(pnx_sp0 + (-4));
 

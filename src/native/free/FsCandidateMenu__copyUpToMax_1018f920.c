@@ -87,7 +87,7 @@ L_1018f9a3: ;
     t2 = (ecx & 0xffff0000u) | (uint16_t)(uint32_t)(int8_t)eax;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = font_usgaiji_shape_find(t2, ecx, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_edx, &pnx_callee_esi);
+    t3 = font_usgaiji_shape_find(t2, ecx, esi, (pnx_sp0_src - 0x1cu), out_eax, &pnx_callee_edx, &pnx_callee_esi);
     if ((int32_t)(loc_4 + t3) > (int32_t)arg5) goto L_1018f9e8;
     eax = loc_4 + t3;
     edx = loc_4;

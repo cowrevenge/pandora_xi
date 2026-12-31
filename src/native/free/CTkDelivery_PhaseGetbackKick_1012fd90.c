@@ -24,7 +24,7 @@ void CTkDelivery_PhaseGetbackKick(uint32_t param_1, uint32_t pnx_sp0_src, uint32
         xi_st16(XI_PTR(unsigned char *, param_1) + (440), (uint16_t)(0x18));
         return;
       }
-      cVar2 = SendReqPost_get(2, iVar1, 0xffffffff, (*out_eax), (pnx_esp - 0x10u), &pnx_callee_ecx);
+      cVar2 = SendReqPost_get(2, iVar1, 0xffffffff, (*out_eax), (pnx_sp0_src - 0x14u), &pnx_callee_ecx);
       if (cVar2 == '\0') {
         xi_st32(XI_PTR(unsigned char *, param_1) + (444), (uint32_t)(0xffffffff));
         xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (93), (uint8_t)(0));

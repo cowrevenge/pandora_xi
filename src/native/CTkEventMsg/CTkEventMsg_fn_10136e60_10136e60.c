@@ -23,7 +23,7 @@ uint32_t CTkEventMsg_fn_10136e60(uint32_t self_unused, uint32_t param_1, uint32_
      * No stack arguments are pushed. ecx is the object/self.
      * The callee ends in a bare ret, so the caller pops any arguments.
      */
-    *out_eax = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (*out_ecx)), 0u, in_esi, (pnx_esp - 0x4u), &pnx_callee_edx, &pnx_callee_esi);
+    *out_eax = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (*out_ecx)), 0u, in_esi, (pnx_sp0_src - 0xcu), &pnx_callee_edx, &pnx_callee_esi);
 
     /* 10136e6d: test al, al
      * 10136e6f: jne 0x10136e84
@@ -41,7 +41,7 @@ uint32_t CTkEventMsg_fn_10136e60(uint32_t self_unused, uint32_t param_1, uint32_
          *   last pushed (0x1036f914) is first argument,
          *   then 1, then 0.
          */
-        *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x1036F914u, 1u, 0u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 0x1036F914u, 1u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x1036F914u, 1u, 0u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x18u), 0x1036F914u, 1u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     }
 
     /* 10136e84: mov eax, dword ptr [esp + 0xc]
@@ -81,7 +81,7 @@ uint32_t CTkEventMsg_fn_10136e60(uint32_t self_unused, uint32_t param_1, uint32_
      * This is a thiscall with ecx as self and 16 stack arguments.
      * The callee ends in ret 64, so it pops the 16 argument words.
      */
-    *out_eax = (CTkSpoolMsg_StoreMsg(XI_CAST(unsigned char *, (*out_ecx)), args[0], args[0], 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x44u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), (*out_eax));
+    *out_eax = (CTkSpoolMsg_StoreMsg(XI_CAST(unsigned char *, (*out_ecx)), args[0], args[0], 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x4cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), (*out_eax));
 
     /* 10136ea4: pop edi
      * 10136ea5: pop esi

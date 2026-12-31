@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CMoProcessor_fn_1006f560(uint32_t arg1, uint32_t arg2, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t *out_edx);
+uint32_t CMoProcessor_fn_1006f560(uint32_t arg1, uint32_t arg2, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t *out_edx);

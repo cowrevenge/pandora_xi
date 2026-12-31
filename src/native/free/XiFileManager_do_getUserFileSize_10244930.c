@@ -36,7 +36,7 @@ uint32_t eax = (*out_eax);
     *out_edx = in_edx;
     t2 = (XI_GLOBAL(uint32_t, 0x10662dccu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (XiFileManager_getUserFileSize(eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (XiFileManager_getUserFileSize(eax, (pnx_sp0_src - 0x1cu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     *out_edx = t5;
@@ -49,7 +49,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t10 = xi_ld32(XI_PTR(unsigned char *, arg2) + (20));
     *out_edx = t10;
     t11 = xi_ld32(XI_PTR(unsigned char *, arg2) + (12));
-    t12 = (YkZip_Close(XI_CAST(unsigned char *, t11), t6, t3, t10, arg1, 0u, t9, 0u, 0u, in_edi, (*out_edx), esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t12 = (YkZip_Close(XI_CAST(unsigned char *, t11), arg1, t6, t3, t10, 0u, t9, 0u, 0u, in_edi, (*out_edx), esi, (pnx_sp0_src - 0x24u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if (t6 == 0u)

@@ -150,7 +150,7 @@ E_10108a27:
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t5 = (uint32_t)(uintptr_t)((NetCellFont_InsertBlock(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, edi, esi, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t5 = (uint32_t)(uintptr_t)(NetCellFont_InsertBlock(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, edi, esi, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
         t6 = (*out_edx);
         xi_st16(XI_PTR(unsigned char *, esi) + (6), (uint16_t)((uint16_t)ebx));
         xi_st16(XI_PTR(unsigned char *, edi) + (4), (uint16_t)((uint16_t)ebx));
@@ -161,7 +161,7 @@ E_10108a3e:
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(uintptr_t)(self));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (NetCellFont_UnlinkBlock((unsigned char *)(uintptr_t)(uintptr_t)(self), esi, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    NetCellFont_UnlinkBlock((unsigned char *)(uintptr_t)(uintptr_t)(self), esi, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     edx = t7;
 L_10108a48: ;

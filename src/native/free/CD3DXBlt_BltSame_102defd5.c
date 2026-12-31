@@ -9,7 +9,7 @@
 #else
 extern uintptr_t CD3DXBlt_BltSame_DXTn(uintptr_t, uintptr_t, uintptr_t *);
 #endif
-uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_102defd5_1 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_102defd5_1 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -40,7 +40,7 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
     uintptr_t edx;
     uintptr_t esi;
     uint32_t loc_10;
-    uintptr_t loc_14;
+    uint32_t loc_14;
     uint32_t loc_8;
     uint32_t of;
     uint32_t pf;
@@ -49,7 +49,7 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
-    uintptr_t t5;
+    uint32_t t5;
     uint32_t zf;
     switch (pnx_entry)
     {
@@ -505,7 +505,7 @@ E_102defd5:;
         ecx = (uintptr_t)self->f_0;
         edx = self->f_4->f_4;
     E_102deff9:;
-        if (((struct o_1005e140_0 *)ecx)->f_10 != 0u)
+        if (((struct o_1000c050_v3 *)ecx)->f_10 != 0u)
         {
             goto L_102df103;
         }
@@ -559,7 +559,7 @@ E_102df109:;
     return eax;
 L_102df04f:;
 E_102df04f:;
-    if (((struct o_10049520_v4 *)eax)->f_14 == 0u)
+    if (((struct o_1002b390_1 *)eax)->f_14 == 0u)
     {
         goto L_102df06d;
     }
@@ -614,14 +614,14 @@ E_102df06d:;
         loc_10 = l_10;
     L_102df083:;
     E_102df083:;
-        if (loc_14 == 0)
+        if (loc_14 == 0u)
         {
             edx = ((struct o_102defd5_v291 *)eax)->f_18 + (((struct o_102defd5_v291 *)eax)->f_1054 * loc_8);
             loc_10 = 0u;
             goto L_102df0eb;
         }
         edx = ((struct o_102defd5_v291 *)eax)->f_18 + (((struct o_102defd5_v291 *)eax)->f_1054 * loc_8);
-        ebx = (uint32_t)self->f_0->f_18 + (self->f_0->f_1054 * loc_8);
+        ebx = self->f_0->f_18 + (self->f_0->f_1054 * loc_8);
         loc_10 = 0u;
     L_102df0ae:;
     E_102df0ae:;
@@ -645,7 +645,7 @@ E_102df06d:;
             ecx--;
         }
         t5 = self->f_4->f_105c;
-        if ((loc_10 + 1u) < (uint32_t)self->f_4->f_105c)
+        if ((loc_10 + 1u) < self->f_4->f_105c)
         {
             eax = (uintptr_t)self->f_4;
             edx = (uint32_t)edx + self->f_4->f_1050;
@@ -689,4 +689,4 @@ E_102df103:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXBlt_BltSame(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a15) CD3DXBlt_BltSame(((a0) == 0x102defefu ? 1u : (a0) == 0x102deff9u ? 2u : (a0) == 0x102df005u ? 3u : (a0) == 0x102df017u ? 4u : (a0) == 0x102df02cu ? 5u : (a0) == 0x102df03eu ? 6u : (a0) == 0x102df043u ? 7u : (a0) == 0x102df04fu ? 8u : (a0) == 0x102df054u ? 9u : (a0) == 0x102df05eu ? 10u : (a0) == 0x102df06du ? 11u : (a0) == 0x102df07eu ? 12u : (a0) == 0x102df080u ? 13u : (a0) == 0x102df083u ? 14u : (a0) == 0x102df0aeu ? 15u : (a0) == 0x102df0ebu ? 16u : (a0) == 0x102df0ffu ? 17u : (a0) == 0x102df103u ? 18u : (a0) == 0x102df108u ? 19u : (a0) == 0x102df109u ? 20u : 0u), (struct o_102defd5_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (struct o_102defd5_1 *)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))
+#define CD3DXBlt_BltSame(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a15) CD3DXBlt_BltSame(((a0) == 0x102defefu ? 1u : (a0) == 0x102deff9u ? 2u : (a0) == 0x102df005u ? 3u : (a0) == 0x102df017u ? 4u : (a0) == 0x102df02cu ? 5u : (a0) == 0x102df03eu ? 6u : (a0) == 0x102df043u ? 7u : (a0) == 0x102df04fu ? 8u : (a0) == 0x102df054u ? 9u : (a0) == 0x102df05eu ? 10u : (a0) == 0x102df06du ? 11u : (a0) == 0x102df07eu ? 12u : (a0) == 0x102df080u ? 13u : (a0) == 0x102df083u ? 14u : (a0) == 0x102df0aeu ? 15u : (a0) == 0x102df0ebu ? 16u : (a0) == 0x102df0ffu ? 17u : (a0) == 0x102df103u ? 18u : (a0) == 0x102df108u ? 19u : (a0) == 0x102df109u ? 20u : 0u), (struct o_102defd5_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (struct o_102defd5_1 *)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))

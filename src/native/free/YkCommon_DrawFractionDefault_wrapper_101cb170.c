@@ -10,18 +10,18 @@
 #else
 extern void get_font_by_index(uintptr_t, uintptr_t *);
 #endif
-void YkCommon_DrawFractionDefault_wrapper(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YkCommon_DrawFractionDefault_wrapper(uintptr_t param_1, uintptr_t param_2, uint32_t param_3, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    struct o_n8912 **piVar1;
-    piVar1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n8912 **)pnx_callee_eax));
-    ((XI_AT(-28) YkCommon_DrawFractionDefault(param_1, param_2, (*piVar1)->f_188, (*piVar1)->f_9c, param_3, 0, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+    struct o_n17039 **piVar1;
+    piVar1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n17039 **)pnx_callee_eax));
+    ((XI_AT(-32) YkCommon_DrawFractionDefault(param_1, param_2, (*piVar1)->f_188, (*piVar1)->f_9c, param_3, 0, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
     return;
 }
 
 #undef get_font_by_index
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkCommon_DrawFractionDefault_wrapper(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) YkCommon_DrawFractionDefault_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define YkCommon_DrawFractionDefault_wrapper(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) YkCommon_DrawFractionDefault_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

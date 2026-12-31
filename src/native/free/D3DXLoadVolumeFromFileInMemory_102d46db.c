@@ -58,7 +58,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xa8u);
     xi_st32(pnx_sp0 + (-132), (uint32_t)(arg5));
     xi_st32(pnx_sp0 + (-136), (uint32_t)(arg4));
     pnx_esp = pnx_sp0_src - 0x78u;
-    t3 = CD3DXImage_Load(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-112))), arg4, arg5, arg9, 1u, in_df, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_zf, in_ebx, edi, esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = CD3DXImage_Load(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-112))), 1u, arg4, arg5, arg9, in_df, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_zf, in_ebx, edi, esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t4 = (*out_edx);
     if ((int32_t)t3 >= 0)
     {
@@ -134,7 +134,7 @@ L_102d4768: ;
     xi_st32(pnx_sp0 + (-164), (uint32_t)(arg1));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x78u;
-    t10 = D3DXLoadVolumeFromMemory(arg1, arg2, arg3, t9, t8, t7, t6, t5, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), arg7, arg8, 0u, 0u, edi, edx, esi, (pnx_esp - 0x30u), arg7, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t10 = D3DXLoadVolumeFromMemory(t9, t8, t7, t6, t5, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), arg8, arg1, arg2, arg3, arg8, 0u, 0u, edi, edx, esi, (pnx_esp - 0x30u), arg7, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t11 = (*out_edx);
     if ((int32_t)t10 < 0)
     {

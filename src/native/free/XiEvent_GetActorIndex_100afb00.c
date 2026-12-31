@@ -122,7 +122,7 @@ E_100afb3b:
     *out_eax = arg1;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t13 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t13 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index(1u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t14 = (*out_edx);
     eax = t13;
     edx = t14;
@@ -137,7 +137,7 @@ E_100afb44:
     *out_eax = arg1;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t11 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t11 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index(2u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t12 = (*out_edx);
     eax = t11;
     edx = t12;
@@ -147,7 +147,7 @@ E_100afb4d:
     *out_eax = arg1;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t9 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t9 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index(3u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t10 = (*out_edx);
     eax = t9;
     edx = t10;
@@ -157,7 +157,7 @@ E_100afb56:
     *out_eax = arg1;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t7 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t7 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index(4u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t8 = (*out_edx);
     eax = t7;
     edx = t8;
@@ -167,7 +167,7 @@ E_100afb5f:
     *out_eax = arg1;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t5 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t5 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index(5u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

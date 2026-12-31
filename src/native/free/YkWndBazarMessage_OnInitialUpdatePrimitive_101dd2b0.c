@@ -4,7 +4,7 @@
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "menu_itemctrl_fn_101dd0b0_101dd0b0.h"
 
-void YkWndBazarMessage_OnInitialUpdatePrimitive(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndBazarMessage_OnInitialUpdatePrimitive(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -31,7 +31,7 @@ uint32_t eax;
     if (xi_ld8(self + (22)) != 1u) goto L_101dd2ca;
     t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (52)) | 1u;
     xi_st32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (52), (uint32_t)(t1));
-    return;
+    return 1u;
 L_101dd2ca: ;
     t2 = (xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (52)) & 0xffff00ffu) | (uint8_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (52)) >> 8u | 0x10u) << 8u;
     t3 = xi_ld32(self + (8));
@@ -41,7 +41,7 @@ L_101dd2ca: ;
     *out_eax = t3;
     *out_edx = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = (uint32_t)(uintptr_t)((menu_itemctrl_fn_101dd0b0((struct menu_itemctrl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t4 = (uint32_t)(uintptr_t)((menu_itemctrl_fn_101dd0b0((struct menu_itemctrl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (xi_ld8(self + (22)) != 0u)
@@ -81,5 +81,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t15 = (CTkHelp_SetHelpString((XI_GLOBAL(uint32_t, 0x105781f8u)), t13, t13, 2u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t16 = (*out_edx);
     *out_edx = t16;
-    return;
+    return t15;
 }

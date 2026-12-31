@@ -20,7 +20,7 @@ void cmdf_COM_NOTYET(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintp
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t uVar1;
     uVar1 = XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)(*out_edx), 2u, (uintptr_t)9u, (uintptr_t)103u);
-    ((uint32_t)ChatLog_AddFormattedMessage(-8, uVar1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx, uVar1));
+    ((uint32_t)ChatLog_AddFormattedMessage(-16, uVar1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx, uVar1));
     *out_eax = param_3;
     return;
 }

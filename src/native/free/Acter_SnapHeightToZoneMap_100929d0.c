@@ -9,7 +9,7 @@
 
 void Acter_SnapHeightToZoneMap(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
@@ -83,7 +83,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
                 *out_eax = t8;
                 *out_edx = t10;
                 pnx_esp = pnx_sp0_src - 0x14u;
-                t11 = (VCalibrate2_fn_10181300(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t10, t9, t8, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), in_edi, edx, in_esi, (pnx_esp - 0x14u), t9, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+                t11 = VCalibrate2_fn_10181300(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t10, t8, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), in_edi, edx, in_esi, (pnx_esp - 0x14u), t9, pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t12 = (*out_edx);
                 if ((uint8_t)t11 != 1u)
                 {
@@ -114,7 +114,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
                 *out_eax = t4;
                 *out_edx = t3;
                 pnx_esp = pnx_sp0_src - 0x14u;
-                t5 = VCalibrate2_fn_10181290(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t4, t3, t2, 0x42480000u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t3, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx));
+                t5 = VCalibrate2_fn_10181290(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), 0x42480000u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t4, t2, (pnx_sp0_src - 0x2cu), t3, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx));
                 t6 = (*out_edx);
                 if ((uint8_t)t5 != 1u)
                 {

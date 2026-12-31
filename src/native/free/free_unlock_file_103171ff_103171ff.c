@@ -3,7 +3,7 @@
 #include "free_unlock_file_103171ff_103171ff.h"
 #include "free_unlock_1031d077_1031d077.h"
 
-void free_unlock_file_103171ff(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t free_unlock_file_103171ff(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
@@ -30,7 +30,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = free_unlock_1031d077(t1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     *out_edx = t3;
-    return;
+    return t2;
 L_10317223: ;
 E_10317223:
     *out_eax = arg1 + 0x20u;
@@ -39,5 +39,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1 + 0x20u));   /* kernel32.dll!LeaveCriticalSection */
     t5 = (*out_edx);
     *out_edx = t5;
-    return;
+    return t4;
 }

@@ -3,7 +3,7 @@
 #include "CMoProcessor_fn_1006f510_1006f510.h"
 #include "pnx_simd.h"
 
-void CMoProcessor_fn_1006f510(uint32_t arg1, uint32_t ecx, uint32_t in_eax)
+uint32_t CMoProcessor_fn_1006f510(uint32_t arg1, uint32_t ecx, uint32_t in_eax)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -27,5 +27,5 @@ void CMoProcessor_fn_1006f510(uint32_t arg1, uint32_t ecx, uint32_t in_eax)
     { /* movhps qword ptr [ecx + 0x18], xmm5 */ uint32_t A = arg1 + 0x18u; xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_xmm[5].q[1])); }
     { /* movlps qword ptr [ecx + 0x28], xmm0 */ uint32_t A = arg1 + 0x28u; xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_xmm[0].q[0])); }
     { /* movhps qword ptr [ecx + 0x38], xmm0 */ uint32_t A = arg1 + 0x38u; xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_xmm[0].q[1])); }
-    return;
+    return in_eax;
 }

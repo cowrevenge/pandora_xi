@@ -16,8 +16,8 @@ void menu_ut_point_OnInitialUpdatePrimitive(uint32_t in_ebx, uint32_t in_edi, ui
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     *out_eax = menu_ut_fn_100996a0(XI_CAST(struct menu_ut *, (*out_ecx)), 0u, (pnx_esp - 0x8u));
-      *out_eax = menu_ut_fn_100996a0(XI_CAST(struct menu_ut *, (*out_ecx)), 1u, (pnx_esp - 0x8u));
-      *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272046668u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272046668u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      *out_eax = menu_ut_fn_100996a0(XI_CAST(struct menu_ut *, (*out_ecx)), 1u, (pnx_sp0_src - 0xcu));
+      *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 274864184u), 274864184u, 272046668u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272046668u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

@@ -682,7 +682,7 @@ E_1021b73e:
     xi_st32(pnx_sp0 + (-172), (uint32_t)(t39));
     *out_eax = t39;
     pnx_esp = pnx_sp0_src - 0xa4u;
-    t40 = FaqWndTextBox_sjis_pair_equal(ecx, t39, 0x10385d30u, t39, 0u);
+    t40 = FaqWndTextBox_sjis_pair_equal(0x10385d30u, edx, 0x10385d30u, t39, 0u);
     t41 = (*out_ecx);
     eax = t40;
     ecx = t41;
@@ -774,7 +774,7 @@ E_1021b7fa:
     xi_st32(pnx_sp0 + (-172), (uint32_t)(t48));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xa4u;
-    t49 = FaqWndTextBox_sjis_pair_equal(ecx, t48, 0x10385d28u, t48, 0u);
+    t49 = FaqWndTextBox_sjis_pair_equal(0x10385d28u, t48, 0x10385d28u, t48, 0u);
     t50 = (*out_ecx);
     eax = t49;
     ecx = t50;
@@ -831,7 +831,7 @@ E_1021b888:
     xi_st32(pnx_sp0 + (-172), (uint32_t)(t55));
     *out_eax = t55;
     pnx_esp = pnx_sp0_src - 0xa4u;
-    t56 = FaqWndTextBox_sjis_pair_equal(ecx, t55, 0x10385d28u, t55, 0u);
+    t56 = FaqWndTextBox_sjis_pair_equal(0x10385d28u, edx, 0x10385d28u, t55, 0u);
     t57 = (*out_ecx);
     t58 = (*out_edx);
     eax = t56;

@@ -16,7 +16,7 @@
 extern uintptr_t FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(sp, ...) (FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step)(__VA_ARGS__)
 #endif
-void FFMsg_MsgOperation__PMsg_RemoveSendMessageFile(uint32_t pnx_entry, struct o_100f5200_1 *arg1, uintptr_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t FFMsg_MsgOperation__PMsg_RemoveSendMessageFile(uint32_t pnx_entry, struct o_100f5200_1 *arg1, uintptr_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -112,7 +112,7 @@ E_100f524d:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = (uint32_t)edx;
-    return;
+    return eax;
 }
 
 #undef FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step
@@ -120,4 +120,4 @@ E_100f524d:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFMsg_MsgOperation__PMsg_RemoveSendMessageFile(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a6) FFMsg_MsgOperation__PMsg_RemoveSendMessageFile(((a0) == 0x100f520eu ? 1u : (a0) == 0x100f5223u ? 2u : (a0) == 0x100f5236u ? 3u : (a0) == 0x100f523fu ? 4u : (a0) == 0x100f524du ? 5u : 0u), (struct o_100f5200_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define FFMsg_MsgOperation__PMsg_RemoveSendMessageFile(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a6) FFMsg_MsgOperation__PMsg_RemoveSendMessageFile(((a0) == 0x100f520eu ? 1u : (a0) == 0x100f5223u ? 2u : (a0) == 0x100f5236u ? 3u : (a0) == 0x100f523fu ? 4u : (a0) == 0x100f524du ? 5u : 0u), (struct o_100f5200_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

@@ -45,7 +45,7 @@ uint32_t eax;
     *out_eax = arg2;
     *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x23cu);
-    t1 = TextInputFiles_FormatUserPath(XI_PTRP(unsigned char *, self), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), arg2, in_ebp, in_esi, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = TextInputFiles_FormatUserPath(XI_PTRP(unsigned char *, self), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), arg2, in_ebp, in_esi, (pnx_sp0_src - 0x23cu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if ((int32_t)t1 >= 0)
     {

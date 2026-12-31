@@ -33,7 +33,7 @@ E_10234f90:;
     t2 = xi_divs(t1, g_10386c70[(int32_t)((uint32_t)arg2)]);
     t3 = xi_mods(t1, g_10386c70[(int32_t)((uint32_t)arg2)]);
     eax = t3 * 3u;
-    ecx = (uintptr_t)((struct o_n9070 *)&g_10386a60.a_0[(int32_t)t3])->a_0[(int32_t)((uint32_t)arg2)];
+    ecx = (uintptr_t)((struct o_n17160 *)&g_10386a60.a_0[(int32_t)t3])->a_0[(int32_t)((uint32_t)arg2)];
     edx = (uintptr_t)arg1;
 L_10234fb2:;
 E_10234fb2:;

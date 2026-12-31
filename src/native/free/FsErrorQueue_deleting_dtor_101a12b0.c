@@ -9,10 +9,10 @@ void FsErrorQueue_deleting_dtor(struct o_101a12b0_0 *param_1, uint32_t param_2, 
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = ((XI_AT(-4) FsErrorQueue_dtor((struct o_101a12d0_0 *)param_1, (uint32_t)(*out_edx), out_edx)), 0u);
+    *out_eax = ((XI_AT(-8) FsErrorQueue_dtor((struct o_101a12d0_0 *)param_1, (uint32_t)(*out_edx), out_edx)), 0u);
     if ((param_2 & 1) != 0)
     {
-        *out_eax = (XI_AT(-8) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
+        *out_eax = (XI_AT(-12) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
     }
     *out_eax = (uintptr_t)param_1;
     return;

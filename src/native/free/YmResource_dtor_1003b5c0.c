@@ -22,15 +22,15 @@ void YmResource_dtor(struct o_1003b5c0_0 *self, uintptr_t in_edx, uintptr_t *out
     uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
-    self->a_0[0].f_0 = (uintptr_t)c_1032ab08;
+    self->a_0[0] = (uintptr_t)c_1032ab08;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)(YmAttachments_YmAttachments_are_both_valid(-4, (uintptr_t)self, (*out_edx), out_edx), 0u));
+    t1 = (uint32_t)((uint32_t)(YmAttachments_YmAttachments_are_both_valid(-8, (uintptr_t)self, (*out_edx), out_edx), 0u));
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (uint32_t)((uint32_t)(ActorHandle_Destructor((uintptr_t *)(&self->a_0[8])), 0u));
+    t3 = (uint32_t)((uint32_t)(ActorHandle_Destructor(&self->a_4[3].a_0[0].f_4), 0u));
     t4 = (*out_edx);
     *out_edx = t4;
-    ActorHandle_Destructor((uintptr_t *)(&self->a_0[5]));
+    ActorHandle_Destructor((uintptr_t *)(&self->a_4[2]));
     return;
     return;
 }

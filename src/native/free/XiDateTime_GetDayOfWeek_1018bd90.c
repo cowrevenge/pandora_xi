@@ -10,11 +10,13 @@ uint32_t XiDateTime_GetDayOfWeek(uintptr_t self, uint32_t in_edx, uintptr_t *out
 {
     XI_ENTER
 #ifdef XI_STACK
+#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10042660_0 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
+    uintptr_t l_c;
     uintptr_t l_8;
-    struct o_10042660_0 l_4;
+    uintptr_t l_4;
 #endif
     uintptr_t eax;
     uint32_t ecx;
@@ -25,7 +27,7 @@ uint32_t XiDateTime_GetDayOfWeek(uintptr_t self, uint32_t in_edx, uintptr_t *out
     struct x_XiDateTime *t5;
     uint32_t t6;
     uintptr_t t7;
-    l_4.a_0[0].f_0 = self;
+    l_4 = self;
     if (((struct o_10014cf0_v5 *)g_104568fc)->f_9 == 0u)
     {
         eax = g_104568fc;
@@ -40,7 +42,7 @@ uint32_t XiDateTime_GetDayOfWeek(uintptr_t self, uint32_t in_edx, uintptr_t *out
     }
     *out_ecx = ecx;
     *out_edx = in_edx;
-    t1 = ((XI_AT(8) ntGameTimeGet(out_eax, out_ecx, out_edx)), (*out_eax));
+    t1 = ((XI_AT(-8) ntGameTimeGet(out_eax, out_ecx, out_edx)), (*out_eax));
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     l_8 = t1;
@@ -50,9 +52,9 @@ L_1018bdb6:;
     l_8 = (uintptr_t)(&l_4);
     *out_eax = eax;
     *out_edx = in_edx;
-    t5 = ((XI_AT(-72) XiDateTime_GetCurrentDateTime((void *)(&l_4), &l_4)), (struct x_XiDateTime *)0);
+    t5 = ((XI_AT(-76) XiDateTime_GetCurrentDateTime((void *)(&l_4), &l_c)), (struct x_XiDateTime *)0);
     t6 = (uint32_t)(*out_edx);
-    t7 = XiDateTime_GetTotalDays((struct o_1018bd30_0 *)t5);
+    t7 = XiDateTime_GetTotalDays((uintptr_t *)t5);
     if (((int32_t)((uint32_t)t7 & 0x80000007u)) >= 0)
     {
         eax = (uint32_t)t7 & 0x80000007u;
@@ -68,6 +70,7 @@ L_1018bdb6:;
 
 #undef l_4
 #undef l_8
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define XiDateTime_GetDayOfWeek(a0, a1, a2, a3, a4, a5) (XI_SP(a2) XiDateTime_GetDayOfWeek((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -83,7 +83,7 @@ double d37;
     uint32_t t9;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = Mem_AllocDefault(0x7cu, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Mem_AllocDefault(0x7cu, edx, (pnx_sp0_src - 0x3cu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -264,12 +264,12 @@ L_10055979: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x34u;
-    t47 = (CMoSpline_BuildSegmentTables(0u, XI_CAST(unsigned char *, esi + 4u), in_edi, in_esi, edi, esi, in_fswx, ebp, edi, esi, (pnx_esp - 0x38u), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t47 = (CMoSpline_BuildSegmentTables(0u, XI_CAST(unsigned char *, esi + 4u), in_edi, in_esi, edi, esi, in_fswx, ebp, edi, esi, (pnx_sp0_src - 0x38u), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t48 = (*out_edx);
     *out_edx = t48;
-    t49 = (CMoSpline_BuildSegmentTables(0u, XI_CAST(unsigned char *, esi + 0x2cu), in_edi, in_esi, edi, esi, in_fswx, ebp, edi, esi, (pnx_esp - 0x38u), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t49 = (CMoSpline_BuildSegmentTables(0u, XI_CAST(unsigned char *, esi + 0x2cu), in_edi, in_esi, edi, esi, in_fswx, ebp, edi, esi, (pnx_sp0_src - 0x38u), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t50 = (*out_edx);
-    (CMoSpline_BuildSegmentTables(0u, XI_CAST(unsigned char *, esi + 0x54u), in_edi, in_esi, edi, esi, in_fswx, ebp, edi, esi, (pnx_esp - 0x38u), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    (CMoSpline_BuildSegmentTables(0u, XI_CAST(unsigned char *, esi + 0x54u), in_edi, in_esi, edi, esi, in_fswx, ebp, edi, esi, (pnx_sp0_src - 0x38u), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     return esi;
 L_10055975: ;
     ecx = loc_24;

@@ -5,7 +5,7 @@
 #include "YkWndClinkItem_CloseClinkItem_101e4570.h"
 #include "operator_delete_10311bf0.h"
 
-void YkWndClinkItem_YkWndClinkItem_OnDestroy_a(uint32_t pnx_entry, struct YkWndClinkItem *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndClinkItem_YkWndClinkItem_OnDestroy_a(uint32_t pnx_entry, struct YkWndClinkItem *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -115,5 +115,5 @@ E_101e43e1:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edx = t10;
-    return;
+    return t9;
 }

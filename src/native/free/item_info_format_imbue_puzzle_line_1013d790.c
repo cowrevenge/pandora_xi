@@ -745,7 +745,7 @@ E_1013d90b:
     xi_st32(pnx_sp0 + (-608), (uint32_t)(t126));
     xi_st32(pnx_sp0 + (-612), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12cu));
     pnx_esp = pnx_sp0_src - 0x258u;
-    *out_eax = (uint32_t)(uintptr_t)((item_info_format_stat_line(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12cu), t126, t125, af, cf, in_df, eax, in_ebp, ebx, edi, edx, esi, of, pf, sf, zf, in_ebp, edi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    *out_eax = (uint32_t)(uintptr_t)(item_info_format_stat_line(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12cu), t126, t125, af, cf, in_df, eax, in_ebp, ebx, edi, edx, esi, of, pf, sf, zf, in_ebp, edi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (28))) + (5348)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (28))) + (5348));
@@ -794,7 +794,7 @@ E_1013da73:
             *out_ebx = ebx;
             *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x258u);
-    t160 = (uint32_t)(uintptr_t)((item_info_format_imbue_puzzle_line_step_ntGameTimeGet(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), arg1, ebx, cf, in_df, in_ebp, ebx, edi, edx, esi, of, pf, sf, zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x10u), ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t160 = (uint32_t)(uintptr_t)(item_info_format_imbue_puzzle_line_step_ntGameTimeGet(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), arg1, ebx, cf, in_df, in_ebp, ebx, edi, edx, esi, of, pf, sf, zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x10u), ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
             t161 = (*out_ecx);
             t162 = (*out_edx);
             eax = t160;
@@ -834,21 +834,21 @@ E_1013da02:
                 *out_esi = esi;
                 *out_edx = t153;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x258u);
-    t154 = (uint32_t)(uintptr_t)(item_info_format_imbue_puzzle_line_step_item_parse_augments_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t153, t151, xi_ld32(pnx_sp0 + (-608)), (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax)));
+    t154 = (uint32_t)(uintptr_t)(item_info_format_imbue_puzzle_line_step_item_parse_augments_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), t153, t151, xi_ld32(pnx_sp0 + (-608)), esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax)));
                 t155 = (*out_edx);
                 xi_st32(pnx_sp0 + (-604), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-360))));
                 xi_st32(pnx_sp0 + (-608), (uint32_t)(t154));
                 xi_st32(pnx_sp0 + (-612), (uint32_t)(0xc0u));
                 xi_st32(pnx_sp0 + (-616), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u));
                 xi_st32(pnx_sp0 + (-620), (uint32_t)(0u));
-    t156 = (uint32_t)(uintptr_t)((item_info_format_imbue_puzzle_line_step_SetupInfo(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), 0xc0u, t154, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), in_ebp, ebx, edi, esi, of, pf, sf, zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x18u), 0u, 0xc0u, t154, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t156 = (uint32_t)(uintptr_t)(item_info_format_imbue_puzzle_line_step_SetupInfo(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), 0xc0u, t154, (uint32_t)(((uint32_t)(uintptr_t)(self)) + 0x1b8u), in_ebp, ebx, edi, esi, of, pf, sf, zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x18u), 0u, 0xc0u, t154, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
                 xi_st32(pnx_sp0 + (-604), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-360))));
                 xi_st32(pnx_sp0 + (-608), (uint32_t)(t154));
                 xi_st32(pnx_sp0 + (-612), (uint32_t)(0x7du));
                 xi_st32(pnx_sp0 + (-616), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-576))));
                 xi_st32(pnx_sp0 + (-620), (uint32_t)(1u));
                 *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-576));
-    t157 = (uint32_t)(uintptr_t)((item_info_format_imbue_puzzle_line_step_SetupInfo(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), 0x7du, t154, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), in_ebp, ebx, edi, esi, of, pf, sf, zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x18u), 1u, 0x7du, t154, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t157 = (uint32_t)(uintptr_t)(item_info_format_imbue_puzzle_line_step_SetupInfo(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), 0x7du, t154, t156, in_ebp, ebx, edi, esi, of, pf, sf, zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x18u), 1u, 0x7du, t154, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
                 t158 = (*out_ecx);
                 t159 = (*out_edx);
                 eax = t157;
@@ -897,21 +897,21 @@ E_1013d991:
                     *out_esi = esi;
                     *out_edx = t140;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x258u);
-    t141 = (uint32_t)(uintptr_t)(item_info_format_imbue_puzzle_line_step_item_parse_augments_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t140, t138, xi_ld32(pnx_sp0 + (-608)), (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax)));
+    t141 = (uint32_t)(uintptr_t)(item_info_format_imbue_puzzle_line_step_item_parse_augments_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), t140, t138, xi_ld32(pnx_sp0 + (-608)), esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax)));
                     t142 = (*out_edx);
                     xi_st32(pnx_sp0 + (-604), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-360))));
                     xi_st32(pnx_sp0 + (-608), (uint32_t)(t141));
                     xi_st32(pnx_sp0 + (-612), (uint32_t)(0xc0u));
                     xi_st32(pnx_sp0 + (-616), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u));
                     xi_st32(pnx_sp0 + (-620), (uint32_t)(0u));
-    t143 = (uint32_t)(uintptr_t)((item_info_format_imbue_puzzle_line_step_SetupInfo(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), 0xc0u, t141, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), in_ebp, ebx, edi, esi, of, pf, sf, zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x18u), 0u, 0xc0u, t141, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t143 = (uint32_t)(uintptr_t)(item_info_format_imbue_puzzle_line_step_SetupInfo(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), 0xc0u, t141, (uint32_t)(((uint32_t)(uintptr_t)(self)) + 0x1b8u), in_ebp, ebx, edi, esi, of, pf, sf, zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x18u), 0u, 0xc0u, t141, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
                     xi_st32(pnx_sp0 + (-604), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-360))));
                     xi_st32(pnx_sp0 + (-608), (uint32_t)(t141));
                     xi_st32(pnx_sp0 + (-612), (uint32_t)(0x7du));
                     xi_st32(pnx_sp0 + (-616), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-576))));
                     xi_st32(pnx_sp0 + (-620), (uint32_t)(1u));
                     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-576));
-    t144 = (uint32_t)(uintptr_t)((item_info_format_imbue_puzzle_line_step_SetupInfo(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), 0x7du, t141, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), in_ebp, ebx, edi, esi, of, pf, sf, zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x18u), 1u, 0x7du, t141, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t144 = (uint32_t)(uintptr_t)(item_info_format_imbue_puzzle_line_step_SetupInfo(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), 0x7du, t141, t143, in_ebp, ebx, edi, esi, of, pf, sf, zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x18u), 1u, 0x7du, t141, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
                     t145 = (*out_ecx);
                     t146 = (*out_edx);
                     eax = t144;
@@ -935,7 +935,7 @@ E_1013d962:
         *out_ebx = ebx;
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-576));
         pnx_esp = pnx_sp0_src - 0x258u;
-    t131 = (uint32_t)(uintptr_t)((item_info_format_imbue_puzzle_line_step_ntGameTimeGet(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), arg1, ebx, cf, in_df, in_ebp, ebx, edi, arg1, esi, of, pf, sf, zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x10u), ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t131 = (uint32_t)(uintptr_t)(item_info_format_imbue_puzzle_line_step_ntGameTimeGet(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), arg1, ebx, cf, in_df, in_ebp, ebx, edi, arg1, esi, of, pf, sf, zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x10u), ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
         t132 = (*out_ecx);
         t133 = (*out_edx);
         eax = t131;
@@ -1746,7 +1746,7 @@ E_1013df21:
         xi_st32(pnx_sp0 + (-620), (uint32_t)(2u));
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-360));
         pnx_esp = pnx_sp0_src - 0x258u;
-        *out_eax = (uint32_t)(uintptr_t)((item_info_format_imbue_puzzle_line_step_SetupInfo(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), 0xc0u, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), in_ebp, ebx, edi, esi, of, pf, sf, zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x18u), 2u, 0xc0u, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+        *out_eax = (uint32_t)(uintptr_t)(item_info_format_imbue_puzzle_line_step_SetupInfo(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), 0xc0u, esi, (uint32_t)(((uint32_t)(uintptr_t)(self)) + 0x1b8u), in_ebp, ebx, edi, esi, of, pf, sf, zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x18u), 2u, 0xc0u, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
         t19 = (*out_edx);
         xi_st32(pnx_sp0 + (-604), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-360))));
         xi_st32(pnx_sp0 + (-608), (uint32_t)(esi));
@@ -1754,7 +1754,7 @@ E_1013df21:
         xi_st32(pnx_sp0 + (-616), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-576))));
         xi_st32(pnx_sp0 + (-620), (uint32_t)(3u));
         *out_edx = t19;
-    t20 = (uint32_t)(uintptr_t)((item_info_format_imbue_puzzle_line_step_SetupInfo(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), 0x7du, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), in_ebp, ebx, edi, esi, of, pf, sf, zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x18u), 3u, 0x7du, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t20 = (uint32_t)(uintptr_t)(item_info_format_imbue_puzzle_line_step_SetupInfo(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), (uint32_t)(pnx_sp0_src + (uint32_t)(-576)), 0x7du, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), in_ebp, ebx, edi, esi, of, pf, sf, zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x18u), 3u, 0x7du, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-360)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
         t21 = (*out_ecx);
         t22 = (*out_edx);
         eax = t20;
@@ -2072,7 +2072,7 @@ E_1013e079:
     *out_eax = t190;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x250u;
-    t191 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), t190, 0u, edx, (pnx_esp - 0x14u), t190, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t191 = chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), t190, 0u, edx, (pnx_esp - 0x14u), t190, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t192 = (*out_edx);
     xi_st32(pnx_sp0 + (-612), (uint32_t)(t191));
     xi_st32(pnx_sp0 + (-616), (uint32_t)(0x1035bb48u));

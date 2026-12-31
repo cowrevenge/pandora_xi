@@ -2,17 +2,17 @@
 #define XI_TYPED
 #include "CTkMenuMng_OnZoneChange_1015eea0.h"
 
-void CTkMenuMng_OnZoneChange(struct o_1015eea0_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void CTkMenuMng_OnZoneChange(struct o_1015eea0_0 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     uintptr_t *ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t esi;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     if (g_103722d8.a_0[0].f_0 != 0u)
     {
         edx = in_edx;
@@ -28,12 +28,12 @@ void CTkMenuMng_OnZoneChange(struct o_1015eea0_0 *self, uint32_t arg1, uint32_t 
             if ((*((uintptr_t **)eax)) != 0)
             {
                 ecx = *((uintptr_t **)eax);
-                t1 = (edx & 0xffffff00u) | self->f_aa;
+                t1 = ((uint32_t)edx & 0xffffff00u) | self->f_aa;
                 *out_eax = *ecx;
                 *out_edx = t1;
                 t2 = *ecx;
                 t3 = XI_CALL_AT(0, (uintptr_t)((struct o_1015eea0_v10 *)t2)->f_2c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)arg1, (uintptr_t)t1);
-                t4 = (uint32_t)(*out_edx);
+                t4 = (*out_edx);
                 eax = t3;
                 edx = t4;
             }
@@ -52,4 +52,4 @@ void CTkMenuMng_OnZoneChange(struct o_1015eea0_0 *self, uint32_t arg1, uint32_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuMng_OnZoneChange(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CTkMenuMng_OnZoneChange((struct o_1015eea0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define CTkMenuMng_OnZoneChange(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CTkMenuMng_OnZoneChange((struct o_1015eea0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -6,10 +6,10 @@ uintptr_t D3DX_jpeg_destroy(struct o_102f690f_0 *param, void *saved_ecx, uint32_
 {
     uintptr_t eax = (uintptr_t)param->f_4;
     uint32_t edx = saved_edx;
-    if (((struct o_100722c0_v180 *)eax) != 0)
+    if (((struct o_100446a0_v227 *)eax) != 0)
     {
-        uint32_t target = ((struct o_100722c0_v180 *)eax)->f_28;
-        *out_eax = (uintptr_t)((struct o_100722c0_v180 *)eax);
+        uint32_t target = ((struct o_100446a0_v227 *)eax)->f_28;
+        *out_eax = (uintptr_t)((struct o_100446a0_v227 *)eax);
         *out_ecx = (uintptr_t)saved_ecx;
         *out_edx = saved_edx;
         *out_ebx = saved_ebx;

@@ -63,12 +63,12 @@ L_100eb87d:;
     eax = t1;
     ecx = t2;
     edx = t3;
-    if (((struct o_100eb800_v9 *)esi)->f_0 == 0u)
+    if (((struct o_100eb570_v2 *)esi)->f_0 == 0u)
     {
         goto L_100eb898;
     }
     ebx = (ebx & 0xffffff00u) | ((uint8_t)(((uint8_t)ebx) + 1u));
-    esi = (uintptr_t)((((struct o_100eb800_v9 *)esi) + (1)));
+    esi = (uintptr_t)((((struct o_100eb570_v2 *)esi) + (1)));
     goto L_100eb87d;
 L_100eb898:;
     if (arg1 != 0)

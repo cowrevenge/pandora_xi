@@ -270,7 +270,7 @@ L_1008c589: ;
 E_1008c589:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (XiSkeletonActor_XiSkeletonActor_HideWeapon_wrapper(XI_CAST(struct XiSkeletonActor *, xi_ld32(self + (160))), 0u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    XiSkeletonActor_XiSkeletonActor_HideWeapon_wrapper(XI_CAST(struct XiSkeletonActor *, xi_ld32(self + (160))), 0u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     edx = t8;
     loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));

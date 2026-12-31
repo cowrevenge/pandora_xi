@@ -12,7 +12,7 @@
 #include "YmResourceFile_fn_10074180_10074180.h"
 #include "YmResourceFile_fn_10074280_10074280.h"
 
-void ResourceLoadTask_Step(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t ResourceLoadTask_Step(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -171,7 +171,7 @@ E_10072c2a:
     *out_esi = loc_8;
     *out_edi = loc_c;
     *out_edx = edx;
-    return;
+    return eax;
 L_10072a9c: ;
 E_10072a9c:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
@@ -260,7 +260,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_esi = xi_ld32(pnx_sp0 + (-8));
     *out_edi = xi_ld32(pnx_sp0 + (-12));
     *out_edx = t13;
-    return;
+    return t12;
 L_10072b18: ;
 E_10072b18:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x10354658u));
@@ -358,7 +358,7 @@ E_10072b89:
     *out_esi = xi_ld32(pnx_sp0 + (-8));
     *out_edi = t26;
     *out_edx = edx;
-    return;
+    return t25;
 L_10072b94: ;
 E_10072b94:
     if (xi_ld32(self + (61)) != 0u)
@@ -383,7 +383,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_esi = xi_ld32(pnx_sp0 + (-8));
     *out_edi = xi_ld32(pnx_sp0 + (-12));
     *out_edx = t30;
-    return;
+    return t29;
 L_10072bb6: ;
 E_10072bb6:
     if (xi_ld8(self + (60)) != 0u)
@@ -466,7 +466,7 @@ E_10072c01:
     *out_esi = xi_ld32(pnx_sp0 + (-8));
     *out_edi = t39;
     *out_edx = edx;
-    return;
+    return t38;
 L_10072c0c: ;
 E_10072c0c:
     if (xi_ld32(self + (61)) == 0u)

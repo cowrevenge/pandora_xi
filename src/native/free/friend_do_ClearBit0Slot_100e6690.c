@@ -5,7 +5,7 @@
 #include "friend_do_ClearBit0Slot_inner_step_a_100e6350.h"
 #include "gcFriendChrUpdateTimingNextSet_100e67c0.h"
 
-void friend_do_ClearBit0Slot(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t friend_do_ClearBit0Slot(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -64,7 +64,7 @@ L_100e66dc: ;
     xi_st8(XI_PTR(unsigned char *, eax) + (308), (uint8_t)(0u));
     pnx_esp = pnx_sp0_src - 0xcu;
     *out_edx = edx;
-    gcFriendChrUpdateTimingNextSet(); return;
+    return gcFriendChrUpdateTimingNextSet();        
 L_100e66eb: ;
     if (xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) != 3u)
     {
@@ -91,7 +91,7 @@ L_100e6708: ;
     }
     eax = (eax & 0xffffff00u) | (uint8_t)((uint8_t)eax + 1u);
     *out_edx = edx;
-    return;
+    return eax;
 L_100e671e: ;
     xi_st32(XI_PTR(unsigned char *, ecx + (uint32_t)(int8_t)eax * 4u + 0x174u), (uint32_t)(0u));
     t4 = xi_ld32(XI_PTR(unsigned char *, arg2) + (8));
@@ -111,5 +111,5 @@ L_100e671e: ;
     edx = t11;
 L_100e675b: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

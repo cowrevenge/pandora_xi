@@ -75,7 +75,7 @@ E_101ba5de:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1 + 2u));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (fn_10313979(arg1 + 2u, arg1 + 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t1 = (fn_10313979(arg1 + 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0x10u, 0u, 0u, zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     if ((uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1) + (1)) - 0x41u > 0x18u)
     {
         loc_4 = in_esi;

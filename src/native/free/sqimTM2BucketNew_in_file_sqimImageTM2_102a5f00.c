@@ -32,7 +32,7 @@ struct o_102a5f00_r *sqimTM2BucketNew_in_file_sqimImageTM2(void *self, uintptr_t
     uint32_t t3;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((struct o_102a5e20_10 *)sqMemPoolAlloc(-20, 0x0u, 1u, 0x108u, (uintptr_t)(&g_103bde10), 0x3du, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = ((struct o_102a5e20_10 *)sqMemPoolAlloc(-24, 0x0u, 0x3du, 1u, 0x108u, (uintptr_t)(&g_103bde10), in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (t1 != 0)

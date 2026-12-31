@@ -39,10 +39,10 @@ uintptr_t StMemWindowDraw_shared_step(void *self, void *arg1, uintptr_t arg2, ui
     edx = in_edx;
     esi = 0u;
 L_102520d4:;
-    *out_eax = (uintptr_t)((void *)eax);
+    *out_eax = eax;
     *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-    t1 = StMemWindowDraw_do_FindArena(-16, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((void *)eax), out_ecx, out_edx);
+    t1 = StMemWindowDraw_do_FindArena(-16, (uintptr_t)((void *)(*out_ecx)), eax, out_ecx, out_edx);
     t2 = ((void *)(*out_ecx));
     t3 = (*out_edx);
     if (t1 == 0)

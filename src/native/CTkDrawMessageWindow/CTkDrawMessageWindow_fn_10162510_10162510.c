@@ -25,20 +25,20 @@ uint32_t CTkDrawMessageWindow_fn_10162510(struct o_10162510_0 *self, uint32_t in
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t eax = in_eax;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    struct o_10162510_v5 *t5;
+    uintptr_t t5;
     if (((int8_t)((uintptr_t)self->f_31)) > 0)
     {
         eax = (in_eax & 0xffffff00u) | self->f_31;
         t1 = (eax & 0xffff0000u) | self->f_2e;
         t2 = (in_edx & 0xffff0000u) | ((uint16_t)((uint32_t)((int8_t)((uintptr_t)self->f_30))));
-        t3 = (t1 & 0xffff0000u) | self->f_2c;
+        t3 = ((uint32_t)t1 & 0xffff0000u) | self->f_2c;
         t4 = self->f_44;
         t5 = self->f_40;
-        (CTkDrawMessageWindow_LogDraw(-28, 0x0u, (uintptr_t)self, (uintptr_t)t5, t4, t3, t2, t1, 0u, in_ebx, in_edi, t4, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, t2, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, t4, t3, t2, t2, (uintptr_t)t5, 0u), pnx_callee_eax);
+        (CTkDrawMessageWindow_LogDraw(-28, 0x0u, (uintptr_t)self, t1, t5, t4, t3, t1, 0u, in_ebx, in_edi, t4, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, t2, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, t5, t4, t3, t2, t1, 0u), pnx_callee_eax);
     }
     return eax;
 }

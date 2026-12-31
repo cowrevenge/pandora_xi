@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoProcessor_fn_1006e7d0_1006e7d0.h"
 
-void CMoProcessor_fn_1006e7d0(struct o_1006e7d0_0 *arg5, struct o_10024410_9 *arg1, struct o_10024410_9 *arg2, uint32_t in_eax, uint32_t in_fswx, uint32_t arg_0xc, uintptr_t arg_0x10, float arg_0x18, float arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void CMoProcessor_fn_1006e7d0(struct o_1006e7d0_0 *arg5, struct o_10023290_v29 *arg1, struct o_10023290_v29 *arg2, uintptr_t in_eax, uint32_t in_fswx, uint32_t arg_0xc, uintptr_t arg_0x10, float arg_0x18, float arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d10;
@@ -14,7 +14,7 @@ void CMoProcessor_fn_1006e7d0(struct o_1006e7d0_0 *arg5, struct o_10024410_9 *ar
     double d7;
     double d8;
     double d9;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ebx;
     struct o_100235c0_2 *ecx;
     uintptr_t edi;
@@ -40,21 +40,21 @@ void CMoProcessor_fn_1006e7d0(struct o_1006e7d0_0 *arg5, struct o_10024410_9 *ar
         ((struct o_1006e7d0_v6 *)edi)->f_8 = (float)((float)d6);
         if (!(d6 < d7))
         {
-            eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d6, d7, (*pnx_top), 1u, in_fswx));
+            eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d6, d7, (*pnx_top), 1u, in_fswx));
             x0 = d6;
             if (x0 != ((double)g_103295d8))
             {
-                eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
+                eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
             }
             else
             {
-                eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
+                eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
                 x0 = (double)g_1032961c;
             }
         }
         else
         {
-            eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d6, d7, (*pnx_top), 1u, in_fswx));
+            eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d6, d7, (*pnx_top), 1u, in_fswx));
             x0 = d6;
             x0 = -x0;
         }
@@ -75,4 +75,4 @@ void CMoProcessor_fn_1006e7d0(struct o_1006e7d0_0 *arg5, struct o_10024410_9 *ar
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoProcessor_fn_1006e7d0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) CMoProcessor_fn_1006e7d0((struct o_1006e7d0_0 *)(uintptr_t)(a0), (struct o_10024410_9 *)(uintptr_t)(a1), (struct o_10024410_9 *)(uintptr_t)(a2), (a3), (a4), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (a12))
+#define CMoProcessor_fn_1006e7d0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) CMoProcessor_fn_1006e7d0((struct o_1006e7d0_0 *)(uintptr_t)(a0), (struct o_10023290_v29 *)(uintptr_t)(a1), (struct o_10023290_v29 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (a12))

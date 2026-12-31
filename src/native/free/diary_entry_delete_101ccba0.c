@@ -46,12 +46,12 @@ L_101ccbc2: ;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     pnx_esp = pnx_sp0_src - 0x28u;
-    t4 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0x1037d790u, in_ebp, (*out_edx), esi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0x1037d790u, in_ebp, (*out_edx), esi, esi, (pnx_sp0_src - 0x3cu), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
     pnx_esp = pnx_sp0_src - 0x24u;
-    (TextInputFiles_FileMngSubmitPathKind6(0u, in_df, eax, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (TextInputFiles_FileMngSubmitPathKind6(0u, in_df, eax, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x34u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if (arg1 != xi_ld32(self + (924)) - 1u)
     {
         ecx = xi_ld32(self + (924));

@@ -15,7 +15,7 @@ uint32_t sqshCurvesNew(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uin
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x50u;
@@ -183,7 +183,7 @@ E_10299f78:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(esi + 0x14u));
     *out_ecx = esi + 0x14u;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (SqBounds_ComputeBounds(esi + 0x14u, t13, t12, ebx, edi, esi, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (SqBounds_ComputeBounds(esi + 0x14u, t13, t12, ebx, edi, esi, 0u, (pnx_esp - 0x10u), pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t14 = (*out_ecx);
     ecx = t14;
 E_10299f8d:

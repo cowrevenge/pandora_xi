@@ -1,8 +1,8 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d9920.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d9920 */
+#define XI_TYPED
 #include "NT_logic_small_100d9920.h"
 
-void NT_logic_small(uint32_t in_eax)
+uint32_t NT_logic_small(uint32_t in_eax)
 {
-return;
+    return in_eax;
 }

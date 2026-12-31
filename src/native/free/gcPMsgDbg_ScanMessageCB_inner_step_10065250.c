@@ -32,7 +32,7 @@ extern uintptr_t fn_10064510(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_
 extern uintptr_t gcPMsgDbg_ScanMessageCB_shared_step_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #define gcPMsgDbg_ScanMessageCB_shared_step_a(sp, ...) (gcPMsgDbg_ScanMessageCB_shared_step_a)(__VA_ARGS__)
 #endif
-void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 *self, struct x_menu_conf1 *arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_10065250_1 *machine_ebp, uintptr_t machine_ebx, struct o_10003710_v53 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 *self, struct x_menu_conf1 *arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_10065250_1 *machine_ebp, uintptr_t machine_ebx, struct o_10001e70_v183 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -41,20 +41,20 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
 #define l_610 (*(uintptr_t *)(uintptr_t)(xi_my + (-1552)))
 #define l_60c (*(uintptr_t *)(uintptr_t)(xi_my + (-1548)))
 #define l_608 (*(uintptr_t *)(uintptr_t)(xi_my + (-1544)))
-#define l_604 (*(struct o_n8450 *)(uintptr_t)(xi_my + (-1540)))
+#define l_604 (*(struct o_n16753 *)(uintptr_t)(xi_my + (-1540)))
 #else
     uintptr_t l_618;
     uintptr_t l_614;
     uintptr_t l_610;
     uintptr_t l_60c;
     uintptr_t l_608;
-    struct o_n8450 l_604;
+    struct o_n16753 l_604;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ebx = in_ebx;
@@ -64,7 +64,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
     uintptr_t esi = in_esi;
     uintptr_t t1;
     uint32_t t10;
-    struct o_10065250_v113 *t11;
+    struct o_10004f10_18 *t11;
     uintptr_t t12;
     uint32_t t13;
     uintptr_t t14;
@@ -73,7 +73,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    struct o_10024410_9 *t5;
+    struct o_10023290_v29 *t5;
     uint32_t t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -81,7 +81,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10024410_9 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v29 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -95,7 +95,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
             *out_esi = l_610;
             goto E_1006527d;
         case 2:
-            eax = (uintptr_t)((struct o_10024410_9 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v29 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -109,7 +109,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
             *out_esi = l_610;
             goto E_10065292;
         case 3:
-            eax = (uintptr_t)((struct o_10024410_9 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v29 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -117,7 +117,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
             edi = (uintptr_t)machine_edi;
             goto E_100652a1;
         case 4:
-            eax = (uintptr_t)((struct o_10024410_9 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v29 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -125,7 +125,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
             edi = (uintptr_t)machine_edi;
             goto E_100652ad;
         case 5:
-            eax = (uintptr_t)((struct o_10024410_9 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v29 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -133,7 +133,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
             edi = (uintptr_t)machine_edi;
             goto E_100652af;
         case 6:
-            eax = (uintptr_t)((struct o_10024410_9 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v29 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -142,7 +142,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step(uint32_t pnx_entry, struct o_10065250_1 
             edi = (uintptr_t)machine_edi;
             goto E_100652ca;
         case 7:
-            eax = (uintptr_t)((struct o_10024410_9 *)(*out_eax));
+            eax = (uintptr_t)((struct o_10023290_v29 *)(*out_eax));
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -187,7 +187,7 @@ E_10065292:;
     l_614 = in_edi;
     l_618 = 0xcu;
     *out_eax = eax;
-    t5 = ((struct o_10024410_9 *)(XI_AT(-1564) Allocator_Generic(XI_ROOM(0xcu), out_eax, out_ecx, out_edx)));
+    t5 = ((struct o_10023290_v29 *)(XI_AT(-1564) Allocator_Generic(XI_ROOM(0xcu), out_eax, out_ecx, out_edx)));
     t6 = (uint32_t)(*out_edx);
     if (t5 == 0)
     {
@@ -213,7 +213,7 @@ E_100652af:;
     t7 = (gcPMsgDbg_ScanMessageCB_read_members_helper((uintptr_t)(&l_604), 0u, out_eax), (*out_eax));
     t8 = (*out_edx);
     l_618 = t7;
-    t9 = ((XI_AT(-1564) gcPMsgDbg_ScanMessageCB_inner_step_inner_step((uint32_t *)((struct o_10003710_v53 *)edi), t7, in_df, (uintptr_t)((struct o_10003710_v53 *)edi), t8, esi, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+    t9 = ((XI_AT(-1564) gcPMsgDbg_ScanMessageCB_inner_step_inner_step((uint32_t *)((struct o_10001e70_v183 *)edi), t7, in_df, (uintptr_t)((struct o_10001e70_v183 *)edi), t8, esi, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t10 = (uint32_t)(*out_edx);
     if (((int32_t)ebx) <= 1)
     {
@@ -229,11 +229,11 @@ E_100652ca:;
     l_618 = esi;
     *out_eax = eax;
     *out_edx = edx;
-    t11 = (gcPMsgDbg_ScanMessageCB_read_members_helper((uintptr_t)(&l_604), esi, out_eax), ((struct o_10065250_v113 *)(*out_eax)));
+    t11 = (gcPMsgDbg_ScanMessageCB_read_members_helper((uintptr_t)(&l_604), esi, out_eax), ((struct o_10004f10_18 *)(*out_eax)));
     t12 = (*out_edx);
     l_618 = (uintptr_t)t11;
     *out_edx = t12;
-    t13 = ((uint32_t)fn_10064510(-1564, 0x0u, (uintptr_t)((void *)edi), (uintptr_t)t11, in_af, in_cf, in_df, in_ebp, ebx, (uintptr_t)((void *)edi), (*out_edx), esi, in_of, in_pf, in_sf, in_zf, in_ebp, ebx, (uintptr_t)((void *)edi), esi, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t13 = ((uint32_t)fn_10064510(-1564, 0x0u, (uintptr_t)((void *)edi), (uintptr_t)t11, in_af, in_cf, in_df, in_ebp, ebx, (uintptr_t)((void *)edi), (*out_edx), esi, in_of, in_pf, in_sf, in_zf, in_ebp, ebx, (uintptr_t)((void *)edi), esi, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t14 = (*out_edx);
     if (((int32_t)((uint32_t)esi + 1u)) < ((int32_t)ebx))
     {
@@ -269,4 +269,4 @@ E_100652e1:;
 #undef l_618
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcPMsgDbg_ScanMessageCB_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26) (XI_SP(a19) gcPMsgDbg_ScanMessageCB_inner_step(((a0) == 0x1006527du ? 1u : (a0) == 0x10065292u ? 2u : (a0) == 0x100652a1u ? 3u : (a0) == 0x100652adu ? 4u : (a0) == 0x100652afu ? 5u : (a0) == 0x100652cau ? 6u : (a0) == 0x100652e1u ? 7u : 0u), (struct o_10065250_1 *)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (a14), (struct o_10065250_1 *)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a16), (struct o_10003710_v53 *)(uintptr_t)(a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26)))
+#define gcPMsgDbg_ScanMessageCB_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26) (XI_SP(a19) gcPMsgDbg_ScanMessageCB_inner_step(((a0) == 0x1006527du ? 1u : (a0) == 0x10065292u ? 2u : (a0) == 0x100652a1u ? 3u : (a0) == 0x100652adu ? 4u : (a0) == 0x100652afu ? 5u : (a0) == 0x100652cau ? 6u : (a0) == 0x100652e1u ? 7u : 0u), (struct o_10065250_1 *)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (a14), (struct o_10065250_1 *)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a16), (struct o_10001e70_v183 *)(uintptr_t)(a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26)))

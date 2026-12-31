@@ -13,7 +13,7 @@ void CTkLoot_CTkLoot_wraps_CloseDrawMenu(uint32_t param_1, uint32_t in_eax, uint
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (356)) != 0) {
-        (CTkMenuMng_CTkMenuMng_CloseDrawMenu(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (356))) + (8)), 1, 1, 0, 0, in_eax, (*out_edx), (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+        CTkMenuMng_CTkMenuMng_CloseDrawMenu(XI_CAST(struct CTkMenuMng *, 274864184u), 0, 0, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (356))) + (8)), 1, 1, in_eax, (*out_edx), (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
       }
       return;
 /* COW_LIFTED END */

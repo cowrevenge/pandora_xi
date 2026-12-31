@@ -40,7 +40,7 @@ void FireMagic_inner_step(void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t 
     {
         goto L_1022b38c;
     }
-    g_106671e0.a_0[(int32_t)((uint32_t)arg1)] = (uint16_t)((uint16_t)(((((uint32_t)arg1 * 0x19u) & 0xffff0000u) | ((struct o_1022b330_v11 *)edi)->a_2[(int32_t)((uint32_t)arg1)].f_b) * 0xfu));
+    g_106671e0.a_0[(int32_t)((uint32_t)arg1)] = (uint16_t)((uint16_t)(((((uint32_t)arg1 * 0x19u) & 0xffff0000u) | ((struct o_1022b330_v11 *)edi)->a_0[(int32_t)((uint32_t)arg1)].f_d) * 0xfu));
     return;
 L_1022b38c:;
     g_106671e0.a_0[(int32_t)((uint32_t)arg1)] = (uint16_t)((uint16_t)((uint32_t)arg2 * 0x3cu));

@@ -1,129 +1,178 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d9200.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d9200 */
+#define XI_TYPED
 #include "YkWndAuctionMain_OnInitialUpdatePrimitive_101d9200.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "CTkMenuCtrlData_set_button_state_1011ae50.h"
-#include "YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step_101d7760.h"
-#include "YkWndSearchList_GetCurData_1020a420.h"
-#include "get_font_by_index_101c8c30.h"
 
-void YkWndAuctionMain_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+/* not converted yet: get_font_by_index */
+#ifdef XI_JUDGE32
+#include "get_font_by_index_101c8c30.h"
+#define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void get_font_by_index(uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step */
+#ifdef XI_JUDGE32
+#include "YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step_101d7760.h"
+#define YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: YkWndSearchList_GetCurData */
+#ifdef XI_JUDGE32
+#include "YkWndSearchList_GetCurData_1020a420.h"
+#ifdef XI_STACK
+#define YkWndSearchList_GetCurData(sp, a0) ((uintptr_t)(uint32_t)(YkWndSearchList_GetCurData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp))))
+#else
+#define YkWndSearchList_GetCurData(sp, a0) ((uintptr_t)(uint32_t)(YkWndSearchList_GetCurData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
+#endif
+#else
+extern uintptr_t YkWndSearchList_GetCurData(uintptr_t);
+#define YkWndSearchList_GetCurData(sp, ...) (YkWndSearchList_GetCurData)(__VA_ARGS__)
+#endif
+uintptr_t YkWndAuctionMain_OnInitialUpdatePrimitive(struct o_101d9200_0 *self, uint32_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    XI_ENTER
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t *ebp;
+    uintptr_t ebx;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    struct o_101d9200_v5 *t2;
+    void *t3;
+    uintptr_t t4;
+    uintptr_t *t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
     uint32_t t9;
     *out_edx = in_edx;
-    t1 = (XI_GLOBAL(uint32_t, 0x10663428u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = YkWndSearchList_GetCurData(XI_CAST(unsigned char *, t1), (pnx_esp - 0x4u));
-    t3 = (*out_ecx);
+    t1 = g_10663428;
+    t2 = ((struct o_101d9200_v5 *)YkWndSearchList_GetCurData(-16, t1));
+    t3 = ((void *)(*out_ecx));
     t4 = (*out_edx);
-    if ((int32_t)xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))) + (2248)) < 1)
+    if (((int32_t)((struct o_101d9200_v1 *)g_10663428)->f_8c8) < 1)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x10663428u));
-        ecx = t3;
+        eax = g_10663428;
+        ecx = (uintptr_t)t3;
         edx = t4;
-        ebx = t2;
-        esi = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))) + (2248));
+        ebx = (uintptr_t)t2;
+        esi = ((struct o_101d9200_v1 *)g_10663428)->f_8c8;
         goto L_101d922a;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x10663428u));
-    ecx = t3;
+    eax = g_10663428;
+    ecx = (uintptr_t)t3;
     edx = t4;
-    ebx = t2;
-    esi = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))) + (2248));
-    if ((int32_t)esi <= 14) goto L_101d9287;
-L_101d922a: ;
-    if (esi == 0xfu) goto L_101d9287;
-    if (esi == 0x30u) goto L_101d9287;
-    if ((int32_t)esi < 16) goto L_101d9244;
-    if ((int32_t)esi > 26) goto L_101d9244;
-    xi_st8(self + (21), (uint8_t)(1u));
-L_101d928b: ;
-    if (ebx == 0u) goto L_101d92c1;
-    if (xi_ld32(XI_PTR(unsigned char *, ebx) + (0)) != 3u)
+    ebx = (uintptr_t)t2;
+    esi = ((struct o_101d9200_v1 *)g_10663428)->f_8c8;
+    if (((int32_t)esi) <= 14)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
+        goto L_101d9287;
+    }
+L_101d922a:;
+    if (esi == 0xfu)
+    {
+        goto L_101d9287;
+    }
+    if (esi == 0x30u)
+    {
+        goto L_101d9287;
+    }
+    if (((int32_t)esi) < 16)
+    {
+        goto L_101d9244;
+    }
+    if (((int32_t)esi) > 26)
+    {
+        goto L_101d9244;
+    }
+    self->f_15 = (uint8_t)1u;
+L_101d928b:;
+    if (((struct o_101d9200_v13 *)ebx) == 0)
+    {
+        goto L_101d92c1;
+    }
+    if (((struct o_101d9200_v13 *)ebx)->f_0 != 3u)
+    {
+        eax = ((struct o_101d9200_v13 *)ebx)->f_0;
         goto L_101d929d;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
-    if (xi_ld32(XI_PTR(unsigned char *, ebx) + (8)) != 0u) goto L_101d92a9;
-L_101d929d: ;
-    if (eax != 4u) goto L_101d92b1;
-    if (xi_ld32(XI_PTR(unsigned char *, ebx) + (12)) == 0u)
+    eax = ((struct o_101d9200_v13 *)ebx)->f_0;
+    if (((struct o_101d9200_v13 *)ebx)->f_8 != 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, ebx) + (12));
+        goto L_101d92a9;
+    }
+L_101d929d:;
+    if (eax != 4u)
+    {
         goto L_101d92b1;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, ebx) + (12));
-L_101d92a9: ;
-    xi_st8(self + (20), (uint8_t)(1u));
+    if (((struct o_101d9200_v13 *)ebx)->f_c == 0u)
+    {
+        eax = ((struct o_101d9200_v13 *)ebx)->f_c;
+        goto L_101d92b1;
+    }
+    eax = ((struct o_101d9200_v13 *)ebx)->f_c;
+L_101d92a9:;
+    self->f_14 = (uint8_t)1u;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
-L_101d9244: ;
+    return eax;
+L_101d9244:;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = (get_font_by_index(1u, out_eax), (*out_eax));
+    t5 = (get_font_by_index(1u, out_eax), ((uintptr_t *)(*out_eax)));
     t6 = (*out_edx);
     *out_edx = t6;
-    t7 = YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step(XI_CAST(unsigned char *, (*out_ecx)), esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step((uintptr_t)((void *)(*out_ecx)), esi, out_ecx, out_edx);
     t8 = (*out_edx);
-    if ((uint8_t)t7 == 0u)
+    if (((uint8_t)t7) == 0u)
     {
         ebp = t5;
-        eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (0))) + (2148));
-        edx = xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
+        eax = ((struct o_n17064 *)(*ebp))->f_864;
+        edx = *ebp;
     }
     else
     {
         edx = t8;
         ebp = t5;
-        eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (0))) + (604));
+        eax = ((struct o_n17064 *)(*ebp))->f_25c;
     }
-    *out_edi = (uint32_t)(uintptr_t)(self);
+    *out_edi = (uintptr_t)self;
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t9 = (CTkMenuCtrlData_set_button_state((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 3u, eax, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t9 = ((XI_AT(-28) CTkMenuCtrlData_set_button_state((struct o_101190f0_0 *)self->f_8, 3u, eax, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t10 = (*out_edx);
-    xi_st8(self + (21), (uint8_t)(2u));
+    self->f_15 = (uint8_t)2u;
     eax = t9;
     edx = t10;
     goto L_101d928b;
-L_101d9287: ;
-    xi_st8(self + (21), (uint8_t)(0u));
+L_101d9287:;
+    self->f_15 = (uint8_t)0u;
     goto L_101d928b;
-L_101d92b1: ;
+L_101d92b1:;
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t11 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 5u, 2u, 0u, edx, esi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t11 = (XI_AT(-24) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->f_8, 5u, 2u, 0u, edx, esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t12 = (*out_edx);
-    xi_st8(self + (20), (uint8_t)(0u));
+    self->f_14 = (uint8_t)0u;
     eax = t11;
     edx = t12;
-L_101d92c1: ;
+L_101d92c1:;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 }
+
+#undef get_font_by_index
+#undef YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step
+#undef YkWndSearchList_GetCurData
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndAuctionMain_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndAuctionMain_OnInitialUpdatePrimitive((struct o_101d9200_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

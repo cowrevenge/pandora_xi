@@ -3,26 +3,26 @@
 #include "CXiSkeletonActor_do_GetTargetableElemPos_10028370.h"
 #include "KzObject_GetTargetableElemPos_10028170.h"
 
-void CXiSkeletonActor_do_GetTargetableElemPos(void *self, struct o_10026ef0_0 *arg1, uintptr_t arg2, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax)
+uint32_t CXiSkeletonActor_do_GetTargetableElemPos(void *self, struct o_10026ef0_0 *arg1, uintptr_t arg2, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax)
 {
     double d2;
     double d3;
     double d4;
     double d5;
     uint32_t eax;
-    uint32_t t1;
+    uintptr_t t1;
     double x0;
     *out_eax = arg2;
-    t1 = (uint32_t)((uint32_t)(KzObject_GetTargetableElemPos((struct o_10028170_0 *)self, arg1, (struct o_10026ef0_0 *)arg2, pnx_st, pnx_top, 0u), 0u));
+    t1 = KzObject_GetTargetableElemPos((struct o_10028170_0 *)self, arg1, (struct o_10026ef0_0 *)arg2, pnx_st, pnx_top, 0u);
     d2 = (double)arg1->f_c;
     if (d2 == ((double)g_103295d8))
     {
-        eax = (t1 & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+        eax = ((uint32_t)t1 & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
         x0 = (double)g_103295d8;
     }
     else
     {
-        eax = (t1 & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+        eax = ((uint32_t)t1 & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
         x0 = xi_fr(pnx_fcw, ((double)g_1032961c) / ((double)arg1->f_c));
     }
     d3 = xi_fr(pnx_fcw, x0 * ((double)arg1->f_0));
@@ -31,7 +31,7 @@ void CXiSkeletonActor_do_GetTargetableElemPos(void *self, struct o_10026ef0_0 *a
     arg1->f_4 = (float)((float)d4);
     d5 = xi_fr(pnx_fcw, x0 * ((double)arg1->f_8));
     arg1->f_8 = (float)((float)d5);
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -29,10 +29,10 @@ void FsKeyboard_do_is_plain_key_down_wrapper(uint32_t param_1, uint32_t in_esi, 
         cVar1 = (getKeyboardDirHMap_shared_step_b(in_esi, out_eax), (uint32_t)(*out_eax));
         if (cVar1 == '\0')
         {
-            cVar1 = ((XI_AT(-8) FsKeyboard_is_plain_key_down_wrapper(4u, in_esi, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+            cVar1 = ((XI_AT(-12) FsKeyboard_is_plain_key_down_wrapper(4u, in_esi, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
             if (cVar1 == '\0')
             {
-                cVar1 = ((XI_AT(-8) FsKeyboard_is_plain_key_down_wrapper_a(4u, in_esi, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+                cVar1 = ((XI_AT(-12) FsKeyboard_is_plain_key_down_wrapper_a(4u, in_esi, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
                 if (cVar1 == '\0')
                 {
                     *out_eax = 0;

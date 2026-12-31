@@ -184,7 +184,7 @@ E_101c9c2d:
             t8 = xi_ld16(XI_PTR(unsigned char *, ecx) + (32));
             t9 = xi_ld16(XI_PTR(unsigned char *, ecx) + (34));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-            (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, ecx), t7, (uint32_t)(int16_t)ebx, 0x80808080u, 0u, 0u, ebx, edi, edx, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            YmMenuShape_Draw(0u, XI_CAST(unsigned char *, ecx), 0u, t7, (uint32_t)(int16_t)ebx, 0x80808080u, 0u, ebx, edi, edx, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             esi = esi + ((edx & 0xffff0000u) | (uint16_t)(t8 - t9)) + 1u;
             edx = loc_4;
         }
@@ -279,7 +279,7 @@ E_101c9cde:
                 t18 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
                 t19 = (*out_edx);
                 pnx_esp = pnx_sp0_src - 0x14u;
-                t20 = (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, esi), t18, t15, arg6, ebp, ebx, 0u, 0u, 0u, ebx, edi, edx, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0x24u), arg6, ebp, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+                t20 = YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, esi), ebp, ebx, 0u, 0u, t18, t15, arg6, 0u, ebx, edi, edx, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0x24u), arg6, ebp, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t21 = (*out_ecx);
                 eax = t20;
                 ecx = t21;

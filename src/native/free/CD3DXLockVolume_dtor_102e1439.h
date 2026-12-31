@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t CD3DXLockVolume_dtor(struct o_100722c0_v180 ***self);
+uint32_t CD3DXLockVolume_dtor(struct o_100446a0_v227 ***self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CD3DXLockVolume_dtor(a0) CD3DXLockVolume_dtor((struct o_100722c0_v180 ***)(uintptr_t)(a0))
+#define CD3DXLockVolume_dtor(a0) CD3DXLockVolume_dtor((struct o_100446a0_v227 ***)(uintptr_t)(a0))
 #endif

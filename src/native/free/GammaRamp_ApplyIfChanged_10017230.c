@@ -3,7 +3,7 @@
 #include "GammaRamp_ApplyIfChanged_10017230.h"
 #include "GammaRamp_BuildRamps_10017160.h"
 
-void GammaRamp_ApplyIfChanged(uintptr_t self, uint32_t in_eax, uintptr_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t GammaRamp_ApplyIfChanged(uintptr_t self, uint32_t in_eax, uintptr_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -62,7 +62,7 @@ void GammaRamp_ApplyIfChanged(uintptr_t self, uint32_t in_eax, uintptr_t in_edx,
     edx = t9;
 L_1001729d:;
     *out_edx = edx;
-    ((XI_AT(-4) GammaRamp_BuildRamps((struct o_10017160_0 *)self, 0u, 0, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
+    ((XI_AT(-8) GammaRamp_BuildRamps((struct o_10017160_0 *)self, 0u, 0, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
     t10 = (*out_edx);
     if (((struct o_10002be0_v0 *)g_1045666c)->f_c == 0)
     {
@@ -75,12 +75,12 @@ L_1001729d:;
         if (g_10456a7c == 0)
         {
             *out_eax = eax;
-            t11 = XI_CALL_AT(-4, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)eax)))->f_48, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)eax)), (uintptr_t)eax, (uintptr_t)0u, (uintptr_t)(self + 4u));
+            t11 = XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)eax)))->f_48, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)eax)), (uintptr_t)eax, (uintptr_t)0u, (uintptr_t)(self + 4u));
             eax = t11;
         }
     }
 L_100172c6:;
-    return;
+    return eax;
 L_10017298:;
     if (((uint8_t)ecx) != 1u)
     {
@@ -91,4 +91,4 @@ L_10017298:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GammaRamp_ApplyIfChanged(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a4) GammaRamp_ApplyIfChanged((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define GammaRamp_ApplyIfChanged(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a4) GammaRamp_ApplyIfChanged((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

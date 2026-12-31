@@ -14,7 +14,7 @@ uintptr_t MenuPanels_ConstructBuffersAt8_shared_step(struct o_10227080_0 *self, 
     self->f_8 = 0u;
     self->f_4 = 0u;
     self->f_0 = 0u;
-    t1 = (XI_AT(-8) Allocator_Generic(XI_ROOM(0x1800u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
+    t1 = (XI_AT(-12) Allocator_Generic(XI_ROOM(0x1800u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     self->f_0 = t1;
     return (uintptr_t)self;
     return 0u;

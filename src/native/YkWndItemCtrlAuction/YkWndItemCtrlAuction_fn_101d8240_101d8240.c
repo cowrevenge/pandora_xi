@@ -28,8 +28,8 @@ void YkWndItemCtrlAuction_fn_101d8240(uint32_t param_1, uint32_t param_2, uint32
       xi_st16(XI_PTR(unsigned char *, param_1) + (38), (uint16_t)(0x12));
       xi_st8(XI_PTR(unsigned char *, param_1) + (44), (uint8_t)(4));
       xi_st8(XI_PTR(unsigned char *, param_1) + (45), (uint8_t)(4));
-      *out_eax = (CTkItemInfo_Open(XI_CAST(unsigned char *, (*out_ecx)), 0u, 1u, 0u, 0u, in_ebx, in_edi, in_esi, in_zf, (pnx_esp - 0x14u), out_eax, out_edx), (*out_eax));
-      *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272100924u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272100924u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      *out_eax = CTkItemInfo_Open(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 1u, 0u, in_ebx, in_edi, in_esi, in_zf, (pnx_sp0_src - 0x18u), out_eax, out_edx);
+      *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 274864184u), 274864184u, 272100924u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x14u), 272100924u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       xi_st8(XI_PTR(unsigned char *, param_1) + (2202), (uint8_t)(0));
       return;
 /* COW_LIFTED END */

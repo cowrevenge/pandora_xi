@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiAtelBuff_fn_10092800(struct XiAtelBuff *self, uint32_t in_eax, uint32_t pnx_sp0_src);
+uint32_t XiAtelBuff_fn_10092800(struct XiAtelBuff *self, uint32_t in_eax, uint32_t pnx_sp0_src);

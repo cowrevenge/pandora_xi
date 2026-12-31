@@ -23,13 +23,13 @@ uintptr_t XiControlActor_XiControlActor_empty_vslot131(struct o_100aa820_0 *self
         goto L_100aa869;
     }
 L_100aa846:;
-    self->a_34[75].f_0 = arg1->f_0;
+    self->a_34[75] = arg1->f_0;
     t3 = *(uint32_t *)&arg1->f_4;
-    self->a_34[76].f_0 = t3;
+    self->a_34[76] = t3;
     t4 = arg1->f_8;
-    self->a_34[77].f_0 = t4;
+    self->a_34[77] = t4;
     t5 = arg1->f_c;
-    self->a_34[78].f_0 = t5;
+    self->a_34[78] = t5;
     eax = t4;
 L_100aa869:;
     return eax;

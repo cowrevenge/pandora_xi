@@ -130,7 +130,7 @@ E_10315743:
             xi_st32(pnx_sp0 + (-280), (uint32_t)(ebx));
             *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x108u);
-            (shortsort(0u, ebx, esi, arg3, arg4, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x14u), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            (shortsort(0u, arg4, ebx, arg3, arg4, ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x14u), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t4 = (*out_ecx);
             ecx = t4;
             loc_8 = xi_ld32(pnx_sp0 + (-8));

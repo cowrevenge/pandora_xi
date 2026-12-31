@@ -30,7 +30,7 @@ uint32_t gcPreferenceSaveSend(void *self, uintptr_t arg1, uint32_t arg2, uint32_
     uintptr_t t9;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x8du, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), in_edi, edx, edx, 0x8du, &pnx_callee_eax, out_ecx, out_edx, 0x8du, 0x8du, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), in_edi, edx, edx, 0x8du, &pnx_callee_eax, out_ecx, out_edx, 0x8du, 0u, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)

@@ -25,7 +25,7 @@ uint32_t edx;
             {
                 edx = (in_edx & 0xffffff00u) | t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                StAvatar_Teardown(0u, 0x10669158u, 0xffffffffu, arg1, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 0x10669158u, 0xffffffffu, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+                StAvatar_Teardown(0u, arg1, 0xffffffffu, in_edi, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 0x10669158u, 0xffffffffu, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
             }
         }
     }

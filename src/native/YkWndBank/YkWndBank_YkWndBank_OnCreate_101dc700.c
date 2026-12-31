@@ -5,7 +5,7 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "YkWndItem_Open_101f23a0.h"
 
-void YkWndBank_YkWndBank_OnCreate(uint32_t pnx_entry, struct YkWndBank *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndBank_YkWndBank_OnCreate(uint32_t pnx_entry, struct YkWndBank *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -105,7 +105,7 @@ E_101dc72f:
     case 0x101dc7a0u: goto L_101dc7a0;
     default: XI_TRAP(0x101dc72fu, "switch");
     }
-    return;
+    return 0;
 L_101dc736: ;
 E_101dc736:
     loc_8 = 3u;
@@ -142,7 +142,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t18 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t18;
-    return;
+    return t17;
 L_101dc73a: ;
 E_101dc73a:
     loc_8 = 0xb5u;

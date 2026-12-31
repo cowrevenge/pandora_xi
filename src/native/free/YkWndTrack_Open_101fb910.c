@@ -19,7 +19,7 @@ void YkWndTrack_Open(uint32_t param_1, uint32_t in_ebx, uint32_t in_edi, uint32_
       xi_st16(XI_PTR(unsigned char *, param_1) + (22), (uint16_t)(3));
       xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(0x10382144u));
       xi_st16(XI_PTR(unsigned char *, param_1) + (38), (uint16_t)(0x18));
-      *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272126036u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272126036u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      *out_eax = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 274864184u), 274864184u, 272126036u, 1u, 0u, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x14u), 272126036u, 1u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

@@ -17,7 +17,7 @@ void gcShopSellSet(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
     struct o_1005e570_2 *iVar1;
     if (g_104dfd98 != 0)
     {
-        iVar1 = ((struct o_1005e570_2 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 133u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 133u, out_eax, &pnx_callee_ecx, out_edx, 133u, 133u, 0u));
+        iVar1 = ((struct o_1005e570_2 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 133u, out_eax, &pnx_callee_ecx, out_edx, 133u, 0u, 0u));
         if (iVar1 != 0)
         {
             iVar1->f_4 = (uint16_t)1;

@@ -22,7 +22,7 @@ uint32_t t1;
     t3 = (in_eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, (self->field_0x8)) + (76));
     *out_eax = t3;
     *out_edx = t2;
-    t4 = (CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, (self->field_0x8)), t3, in_edi, (*out_edx), in_esi, in_edi, in_esi, (pnx_esp - 0x8u), t3, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t4 = CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, (self->field_0x8)), t3, in_edi, (*out_edx), in_esi, in_edi, in_esi, (pnx_esp - 0x8u), t3, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;

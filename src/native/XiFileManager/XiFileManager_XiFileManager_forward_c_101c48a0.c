@@ -14,25 +14,26 @@
 extern uintptr_t XiFileImpl_XiFileImpl_request_path_write(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define XiFileImpl_XiFileImpl_request_path_write(sp, ...) (XiFileImpl_XiFileImpl_request_path_write)(__VA_ARGS__)
 #endif
-uint32_t XiFileManager_XiFileManager_forward_c(struct o_101c4700_0 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t arg4, uint32_t arg5, uint32_t arg6, uint32_t edx, uintptr_t *out_edx)
+uint32_t XiFileManager_XiFileManager_forward_c(struct o_101c4700_0 *self, uintptr_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_101c4700_v0 *ecx = 0;
+    uintptr_t ecx = 0u;
     uintptr_t eax = arg6;
-    if (eax == 0u)
+    if (((uint32_t)eax) == 0u)
     {
         eax = (uintptr_t)c_101c4d50;
     }
-    ecx = (struct o_101c4700_v0 *)self->f_4;
-    uint32_t result = ((uint32_t)XiFileImpl_XiFileImpl_request_path_write(-28, (uintptr_t)ecx, arg1, arg2, arg3, arg4, arg5, eax, 0u, eax, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, out_edx, &pnx_callee_esi));
+    ecx = (uintptr_t)self->f_4;
+    uint32_t result = ((uint32_t)XiFileImpl_XiFileImpl_request_path_write(-28, (uintptr_t)((struct o_101bedd0_0 *)ecx), arg4, arg5, eax, arg1, arg2, arg3, 0u, eax, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, out_edx, &pnx_callee_esi));
     *out_edx = (*out_edx);
     return result;
+    return (uint32_t)eax;
 }
 
 #undef XiFileImpl_XiFileImpl_request_path_write
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager_XiFileManager_forward_c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a8) XiFileManager_XiFileManager_forward_c((struct o_101c4700_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9)))
+#define XiFileManager_XiFileManager_forward_c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a8) XiFileManager_XiFileManager_forward_c((struct o_101c4700_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9)))

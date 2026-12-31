@@ -59,7 +59,7 @@ uintptr_t YkWndClinkItem_do_gcGroupComlinkActiveGet(struct o_101e3370_0 *self, u
     l_18 = 0u;
     l_1c = (uintptr_t)(&l_4);
     *out_eax = (uintptr_t)(&l_4);
-    t1 = gcGroupComlinkActiveGet((uintptr_t)self, (uintptr_t)(&l_4), 0u, 0u, eax, eax, &pnx_callee_edx);
+    t1 = gcGroupComlinkActiveGet((uintptr_t)self, eax, (uintptr_t)(&l_4), 0u, 0u, eax, &pnx_callee_edx);
     if (((uint8_t)t1) != 0u)
     {
         eax = t1;

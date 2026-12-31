@@ -1,64 +1,76 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102596e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102596e0 */
+#define XI_TYPED
 #include "XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_a_102596e0.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "DmsgCodeNode_do_Append_10259780.h"
 #include "DmsgText_GetDataPtr_10258710.h"
 #include "DmsgText_get_member_indirect_10258720.h"
-#include "TextInputFiles_AssignCStr_1018d2d0.h"
 
-void XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: TextInputFiles_AssignCStr */
+#ifdef XI_JUDGE32
+#include "TextInputFiles_AssignCStr_1018d2d0.h"
+#ifdef XI_STACK
+#define TextInputFiles_AssignCStr(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(TextInputFiles_AssignCStr)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#else
+#define TextInputFiles_AssignCStr(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(TextInputFiles_AssignCStr)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#endif
+#else
+extern uintptr_t TextInputFiles_AssignCStr(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define TextInputFiles_AssignCStr(sp, ...) (TextInputFiles_AssignCStr)(__VA_ARGS__)
+#endif
+void XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_a(struct o_10259340_1 *self, uintptr_t arg1, uint32_t arg2, struct o_10023290_v29 *arg3, uint32_t in_ebp, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax = (*out_eax);
-    uint32_t edx;
-    uint32_t esi = in_esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax = (uint32_t)(*out_eax);
+    uintptr_t edx;
+    uintptr_t esi = in_esi;
+    struct o_102596e0_v3 *t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
-    t1 = Allocator_Generic(0x38u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    uintptr_t t7;
+    t1 = ((struct o_102596e0_v3 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(0x38u), out_eax, &pnx_callee_ecx, out_edx)));
     t2 = (*out_edx);
-    if (t1 == 0u)
+    if (t1 == 0)
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         edx = t2;
         goto L_10259766;
     }
     edx = t2;
-    esi = t1;
-    xi_st32(XI_PTR(unsigned char *, esi) + (16), (uint32_t)(arg1));
-    xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(6u));
-    xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1033ceacu));
-    xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(arg2));
-    xi_st32(XI_PTR(unsigned char *, esi) + (20), (uint32_t)(0xffffffffu));
+    esi = (uintptr_t)t1;
+    ((struct o_102596e0_v3 *)esi)->f_10 = arg1;
+    ((struct o_102596e0_v3 *)esi)->f_4 = 0u;
+    ((struct o_102596e0_v3 *)esi)->f_8 = 6u;
+    ((struct o_102596e0_v3 *)esi)->f_0 = (uintptr_t)c_1033ceac;
+    ((struct o_102596e0_v3 *)esi)->f_c = arg2;
+    ((struct o_102596e0_v3 *)esi)->f_14 = 0xffffffffu;
     *out_eax = arg2;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = TextInputFiles_AssignCStr(XI_CAST(unsigned char *, esi + 0x20u), 0u, 0u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = TextInputFiles_AssignCStr(-20, (uintptr_t)(&((struct o_102596e0_v3 *)esi)->f_20), 0u, 0u, edx, out_eax, &pnx_callee_ecx, out_edx);
     t4 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, esi) + (48), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, esi) + (44), (uint32_t)(arg3));
-    t5 = (DmsgText_GetDataPtr(XI_CAST(uint32_t *, arg3), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
-    xi_st32(XI_PTR(unsigned char *, esi) + (52), (uint32_t)(t5 == 2u));
-    xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1033cec0u));
+    ((struct o_102596e0_v3 *)esi)->f_30 = 0u;
+    ((struct o_102596e0_v3 *)esi)->f_2c = (uintptr_t)arg3;
+    t5 = (DmsgText_GetDataPtr((struct o_100493f0_v7 *)arg3, out_eax), (uint32_t)(*out_eax));
+    ((struct o_102596e0_v3 *)esi)->f_34 = (uint32_t)(t5 == 2u);
+    ((struct o_102596e0_v3 *)esi)->f_0 = (uintptr_t)c_1033cec0;
     *out_edx = t5 == 2u;
-    t6 = (DmsgText_get_member_indirect(XI_CAST(uint32_t *, arg3), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
+    t6 = (DmsgText_get_member_indirect((struct o_100030c0_v5 *)arg3, out_eax), (uint32_t)(*out_eax));
     t7 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(t6));
-    pnx_esp = pnx_sp0_src - 0xcu;
-    (DmsgCodeNode_do_Append(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), esi, eax, in_edi, edx, esi, in_edi, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    ((struct o_102596e0_v3 *)esi)->f_1c = t6;
+    ((XI_AT(-16) DmsgCodeNode_do_Append(0u, self, (struct o_10259780_2 *)((struct o_102596e0_v3 *)esi), (struct o_10259590_16 *)eax, in_edi, edx, (uintptr_t)((struct o_102596e0_v3 *)esi), (struct o_10259340_7 *)in_edi, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     return;
-L_10259766: ;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    (DmsgCodeNode_do_Append(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, eax, in_edi, edx, esi, in_edi, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+L_10259766:;
+    ((XI_AT(-16) DmsgCodeNode_do_Append(0u, self, 0, (struct o_10259590_16 *)eax, in_edi, edx, esi, (struct o_10259340_7 *)in_edi, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     return;
 }
+
+#undef TextInputFiles_AssignCStr
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a8) XiAtelMess_MesDecode_step_ctor_a_step_AssignCStr_a((struct o_10259340_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (struct o_10023290_v29 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

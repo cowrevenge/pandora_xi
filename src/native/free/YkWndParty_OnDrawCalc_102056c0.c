@@ -141,7 +141,7 @@ L_1020571f: ;
             edx = t17;
             t18 = xi_ld32(self + (8));
             pnx_esp = pnx_sp0_src - 0x4u;
-            (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t18, 1u, eax, (*out_edx), (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t18, 1u, eax, (*out_edx), (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx));
         }
     }
     pnx_esp = pnx_sp0_src - 0x4u;

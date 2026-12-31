@@ -148,7 +148,7 @@ L_10301b75: ;
     *out_ecx = arg6;
     *out_edx = arg4 != 0u;
     pnx_esp = pnx_sp0_src - 0x44u;
-    x3d_D3DXMatrixInverse_inline((uint32_t)(pnx_sp0_src + (uint32_t)(-68)), 0u, arg4, in_ebp, edx, in_ebp, (pnx_esp - 0x10u));
+    x3d_D3DXMatrixInverse_inline((uint32_t)(pnx_sp0_src + (uint32_t)(-68)), 0u, arg4, in_ebp, edx, in_ebp, (pnx_sp0_src - 0x60u));
     t24 = (*out_ecx);
     t25 = (*out_edx);
     { /* femms  */  }

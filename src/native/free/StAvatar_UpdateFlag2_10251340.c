@@ -6,6 +6,9 @@
 
 uint32_t StAvatar_UpdateFlag2(uint32_t pnx_entry, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -55,7 +58,7 @@ E_1025135e:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t4));
     *out_eax = t4;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t5 = (Mdl_GetEntryWord0(t4, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4)))), 0u);
+    t5 = (Mdl_GetEntryWord0(t4, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
     eax = t5;
 E_1025136c:
     if ((arg_0x4 & 2u) == 0u)

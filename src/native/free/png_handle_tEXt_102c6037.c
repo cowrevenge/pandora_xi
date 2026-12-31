@@ -221,7 +221,7 @@ E_102c60e9:
     t19 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(t17));
     pnx_esp = pnx_sp0_src - 0x14u;
-    t20 = png_set_text_2(0u, XI_CAST(unsigned char *, t18), ebx, arg2, esi, 1u, edi, t19, esi, ebx, edi, esi, (pnx_esp - 0x14u), arg2, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t20 = png_set_text_2(0u, XI_CAST(unsigned char *, t18), 1u, ebx, esi, 1u, edi, t19, esi, ebx, edi, esi, (pnx_esp - 0x14u), arg2, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t21 = (*out_ecx);
     t22 = (*out_edx);
     arg_0x4 = (uint32_t)(t20);

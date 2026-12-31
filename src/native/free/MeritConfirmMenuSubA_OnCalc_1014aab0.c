@@ -7,7 +7,7 @@
 #include "MeritConfirmMenuSubA_do_GetCurPos_1014b530.h"
 #include "YkWindows_InitFields1CTo3C_101ec3c0.h"
 
-void MeritConfirmMenuSubA_OnCalc(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t MeritConfirmMenuSubA_OnCalc(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -82,7 +82,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st32(XI_PTR(unsigned char *, t8) + (56), (uint32_t)(esi));
     xi_st32(XI_PTR(unsigned char *, t8) + (48), (uint32_t)(0x1014b060u));
     *out_edx = t7;
-    return;
+    return t8;
 L_1014a9d0: ;
     *out_eax = eax;
     *out_edx = edx;
@@ -140,7 +140,7 @@ L_1014a9d0: ;
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 L_1014aa92: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
@@ -150,12 +150,12 @@ L_1014aa92: ;
     edx = t10;
 L_1014aa9d: ;
     *out_edx = edx;
-    return;
+    return eax;
 L_1014aac8: ;
     t11 = arg_0x4;
     arg_0x4 = (uint32_t)(t11);
     edx = t11;
     goto L_1014a9d0;
 L_1014aad5: ;
-    return;
+    return eax;
 }

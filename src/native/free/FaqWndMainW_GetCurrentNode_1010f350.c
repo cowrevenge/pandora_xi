@@ -16,10 +16,10 @@
 extern uintptr_t FDtHistIter__fixCurrentPos(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define FDtHistIter__fixCurrentPos(sp, ...) (FDtHistIter__fixCurrentPos)(__VA_ARGS__)
 #endif
-uintptr_t FaqWndMainW_GetCurrentNode(struct o_1010f350_0 *self, uintptr_t arg4, struct o_1010f350_2 *arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t FaqWndMainW_GetCurrentNode(struct o_1010f350_0 *self, uint32_t arg4, struct o_1010a420_v4 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t t1;
+    struct o_1010f350_v5 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -27,14 +27,14 @@ uintptr_t FaqWndMainW_GetCurrentNode(struct o_1010f350_0 *self, uintptr_t arg4, 
     self->f_0 = arg1;
     *out_eax = arg3;
     *out_edx = in_edx;
-    t1 = (FDtHist_CurNode((struct o_1010d220_0 *)arg1, out_eax), (*out_eax));
+    t1 = (FDtHist_CurNode((struct o_1010d220_0 *)arg1, out_eax), ((struct o_1010f350_v5 *)(*out_eax)));
     t2 = (*out_edx);
-    t3 = (XI_AT(-44) FDtNodeSlotIter_ctor((struct o_101122c0_0 *)(&self->f_4), t1, (struct o_101122c0_2 *)arg2, arg3, arg4, out_edx));
+    t3 = (XI_AT(-32) FDtNodeSlotIter_ctor((struct o_101122c0_0 *)(&self->f_4), arg4, (struct o_101122c0_2 *)t1, arg2, arg3, out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     self->f_18 = (uint8_t)(arg2 == 2u);
     *out_ebx = arg2;
-    ((uint32_t)FDtHistIter__fixCurrentPos(-32, (uintptr_t)self, arg4, t3, (*out_edx), out_edx));
+    ((uint32_t)FDtHistIter__fixCurrentPos(-20, (uintptr_t)self, arg4, t3, (*out_edx), out_edx));
     *out_ebx = in_ebx;
     return (uintptr_t)self;
     return 0u;
@@ -43,4 +43,4 @@ uintptr_t FaqWndMainW_GetCurrentNode(struct o_1010f350_0 *self, uintptr_t arg4, 
 #undef FDtHistIter__fixCurrentPos
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FaqWndMainW_GetCurrentNode(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) FaqWndMainW_GetCurrentNode((struct o_1010f350_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_1010f350_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define FaqWndMainW_GetCurrentNode(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) FaqWndMainW_GetCurrentNode((struct o_1010f350_0 *)(uintptr_t)(a0), (a1), (struct o_1010a420_v4 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

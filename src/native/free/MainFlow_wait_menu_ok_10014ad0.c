@@ -155,7 +155,7 @@ L_10014b6f: ;
         xi_st32(XI_PTR(unsigned char *, esi) + (604), (uint32_t)(0u));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        (XiString_Assign_cstr(esi + 0x24cu, 0u, 0u, 0u, 0u, in_edi, esi, 0u, 0u, 0u, in_zf, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        (XiString_Assign_cstr(0u, 0u, 0u, 0u, 0u, in_edi, esi, 0u, 0u, 0u, in_zf, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t23 = (*out_ecx);
         t24 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (20), (uint32_t)(0u));

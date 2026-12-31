@@ -37,7 +37,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-68), (uint32_t)(in_edi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
-    t1 = TextInputFiles_GetCurrentLogLine(XI_CAST(unsigned char *, xi_ld32(self + (409668))), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = TextInputFiles_GetCurrentLogLine(XI_CAST(unsigned char *, xi_ld32(self + (409668))), (pnx_sp0_src - 0x48u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 != 0u)
     {

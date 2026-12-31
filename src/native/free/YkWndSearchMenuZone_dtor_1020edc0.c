@@ -10,7 +10,7 @@ void YkWndSearchMenuZone_dtor(unsigned char *self, uint32_t in_edx, uint32_t sav
     uint32_t pnx_callee_esi = 0u;
 xi_st32(self + (0), (uint32_t)(0x1033ba68u));
 
-    (YkWndSearchMenuZone_CloseZone((unsigned char *)(uintptr_t)(uintptr_t)(self), in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    YkWndSearchMenuZone_CloseZone((unsigned char *)(uintptr_t)(uintptr_t)(self), in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
 
     *out_esi = saved_esi;
 

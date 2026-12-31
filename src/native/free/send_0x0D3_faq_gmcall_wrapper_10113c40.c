@@ -23,7 +23,7 @@ uintptr_t send_0x0D3_faq_gmcall_wrapper(uint32_t in_cf, uint32_t in_df, uint32_t
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    return (FDtSendReportX(-12, 0x0u, 0u, (uintptr_t)((struct o_10113c40_12 *)(*out_ecx)), 0u, 3u, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    return (FDtSendReportX(-12, 0x0u, (uintptr_t)((void *)(*out_ecx)), 0u, 3u, 3u, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
 }
 
 #undef FDtSendReportX

@@ -3,7 +3,7 @@
 #include "YmDistMmdElem_YmDistMmdElem_forward_10043310.h"
 #include "CMoDistModelElem_forward_indirect_forward_helper_shared_step_1006adc0.h"
 
-void YmDistMmdElem_YmDistMmdElem_forward(uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src)
+uint32_t YmDistMmdElem_YmDistMmdElem_forward(uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -12,5 +12,5 @@ void YmDistMmdElem_YmDistMmdElem_forward(uint32_t in_eax, uint32_t in_edx, uint3
     uint32_t pnx_callee_esi = 0u;
 ;
 
-    CMoDistModelElem_forward_indirect_forward_helper_shared_step(0u, XI_CAST(unsigned char *, 0x1047bb68u), in_esi, in_esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi); return;
+    CMoDistModelElem_forward_indirect_forward_helper_shared_step(0u, XI_CAST(unsigned char *, 0x1047bb68u), in_esi, in_esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi); return pnx_callee_eax;
 }

@@ -27,7 +27,7 @@ L_100f7140: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-    t1 = YkWndMessage_do_MsgOperation_InitNormalSendOperation_P11FFPMsg_CtrlUsRCUliiPCUcPC(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), arg3, 3u, arg4, arg5, arg6, arg7, arg8, arg9, (pnx_esp - 0x28u));
+    t1 = YkWndMessage_do_MsgOperation_InitNormalSendOperation_P11FFPMsg_CtrlUsRCUliiPCUcPC(XI_CAST(unsigned char *, ecx), arg4, arg5, arg6, arg7, arg8, arg9, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), arg3, 3u, (pnx_sp0_src - 0x28u));
     return t1;
     return 0u;
 }

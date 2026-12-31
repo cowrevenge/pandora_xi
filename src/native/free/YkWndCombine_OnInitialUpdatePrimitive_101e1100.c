@@ -3,7 +3,7 @@
 #include "YkWndCombine_OnInitialUpdatePrimitive_101e1100.h"
 #include "get_font_by_index_101c8c30.h"
 
-void YkWndCombine_OnInitialUpdatePrimitive(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t YkWndCombine_OnInitialUpdatePrimitive(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -29,5 +29,5 @@ L_101e1116: ;
     }
     edx = edx + 4u;
     *out_edx = edx;
-    return;
+    return eax;
 }

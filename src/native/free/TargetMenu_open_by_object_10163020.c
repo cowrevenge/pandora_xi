@@ -4,7 +4,7 @@
 #include "CTkMenuMng_CTkMenuMng_ResetCurMCD_1015e830.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 
-void TargetMenu_open_by_object(uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t TargetMenu_open_by_object(uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -27,5 +27,5 @@ uint32_t t1;
     t5 = (*out_edx);
     arg_0x4 = (uint32_t)(0u);
     *out_edx = t5;
-    CTkMenuMng_CTkMenuMng_ResetCurMCD(XI_CAST(struct CTkMenuMng *, 0x10621838u), t4, 0x10621838u, pnx_esp, (uint32_t *)(uintptr_t)(out_eax)); return;
+    return CTkMenuMng_CTkMenuMng_ResetCurMCD(XI_CAST(struct CTkMenuMng *, 0x10621838u), t4, 0x10621838u, pnx_esp, (uint32_t *)(uintptr_t)(out_eax));        
 }

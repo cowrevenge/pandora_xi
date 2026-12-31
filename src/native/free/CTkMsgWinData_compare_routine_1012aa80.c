@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkMsgWinData_compare_routine_1012aa80.h"
 
-void CTkMsgWinData_compare_routine(uintptr_t self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t CTkMsgWinData_compare_routine(uintptr_t self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -55,8 +55,8 @@ void CTkMsgWinData_compare_routine(uintptr_t self, uint32_t arg1, uint32_t arg2,
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMsgWinData_compare_routine(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CTkMsgWinData_compare_routine((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define CTkMsgWinData_compare_routine(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) CTkMsgWinData_compare_routine((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

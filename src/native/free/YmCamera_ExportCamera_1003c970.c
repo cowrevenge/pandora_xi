@@ -80,7 +80,7 @@ double d26;
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u);
     }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
-    YmGenerater_BuildAttachMatrix(0u, XI_CAST(unsigned char *, ecx), loc_4c, 0u, 0u, in_df, in_ebp, in_ebx, edi, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x10u), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    YmGenerater_BuildAttachMatrix(0u, XI_CAST(unsigned char *, ecx), loc_4c, 0u, 0u, in_df, in_ebp, in_ebx, edi, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_sp0_src - 0x50u), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     d3 = xi_fpop(pnx_st, pnx_top);
     t4 = xi_ld32(self + (152));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t4));
@@ -156,7 +156,7 @@ L_1003cac6: ;
     xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
     *out_ecx = t29;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    (YmCameraManager_GetDefaultCamera((uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), in_ebp, in_ebx, edi, (*out_edx), in_esi, 0u, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
+    (YmCameraManager_GetDefaultCamera((uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), in_ebp, in_ebx, edi, (*out_edx), in_esi, 0u, (pnx_sp0_src - 0x44u), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t30 = (*out_ecx);
     t31 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x38u;

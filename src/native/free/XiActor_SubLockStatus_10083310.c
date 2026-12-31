@@ -5,7 +5,7 @@
 
 uint32_t XiActor_SubLockStatus(struct o_1003b740_v3 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    if (param_1->a_34[15].f_0 == 0)
+    if (param_1->a_34[15] == 0)
     {
         return 0;
     }

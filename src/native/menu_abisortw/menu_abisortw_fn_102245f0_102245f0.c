@@ -5,7 +5,7 @@
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "menu_abisortw_fn_10222b90_10222b90.h"
 
-void menu_abisortw_fn_102245f0(uint32_t pnx_entry, struct menu_abisortw *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_abisortw_fn_102245f0(uint32_t pnx_entry, struct menu_abisortw *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -31,14 +31,14 @@ E_102245f0:
     t1 = (self->field_0x8);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t1, 1u, t1, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t1, 1u, t1, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     t4 = (t2 & 0xffffff00u) | (self->field_0xd2);
     t5 = (t3 & 0xffffff00u) | (self->field_0xd1);
     *out_eax = arg1;
     *out_edx = t5;
-    t6 = (menu_abisortw_fn_10222b90(arg1, t5, t4, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t6 = menu_abisortw_fn_10222b90(arg1, t5, t4, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x1057876cu)) == 0u)
     {
@@ -55,11 +55,11 @@ E_10224629:
 E_10224635:
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x0u;
-            t8 = (CTkInputCtrl_ResetCallBack(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            t8 = CTkInputCtrl_ResetCallBack(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
             eax = t8;
         }
     }
 E_1022463a:
     *out_esi = in_esi;
-    return;
+    return eax;
 }

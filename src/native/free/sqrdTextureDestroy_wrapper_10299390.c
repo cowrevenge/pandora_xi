@@ -17,13 +17,13 @@ uintptr_t sqrdTextureDestroy_wrapper(uintptr_t in_edx, uintptr_t arg_0x4)
     }
     eax = (uintptr_t)((struct o_10299390_2 *)arg_0x4)->f_64;
     ecx = (uintptr_t *)(&((struct o_10299390_2 *)arg_0x4)->f_64);
-    if ((((struct o_10212760_v243 *)eax)->f_20 & 4u) == 0u)
+    if ((((struct o_10212760_v249 *)eax)->f_20 & 4u) == 0u)
     {
         goto L_102993ad;
     }
     arg_0x4 = (uintptr_t)ecx;
     (XI_AT(0) sqrdTextureDestroy(ecx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
-    return (uintptr_t)((struct o_10212760_v243 *)eax);
+    return (uintptr_t)((struct o_10212760_v249 *)eax);
     return 0u;
 L_102993ad:;
     return eax;

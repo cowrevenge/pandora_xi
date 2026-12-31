@@ -4,7 +4,7 @@
 
 void YkWindows_CanShowMapTitle(struct o_101faab0_0 *param_1, uintptr_t *out_eax)
 {
-    if ((((((int32_t)param_1->a_0[63].f_0) < ((int32_t)0)) || (param_1->f_100 != 0x11e)) || (g_1057847c == 0)) || ((((struct o_1013a9b0_2 *)g_1057847c)->f_8 == 0) || (param_1->a_0[38].f_0 == 0)))
+    if ((((((int32_t)param_1->f_fc) < ((int32_t)0)) || (param_1->f_100 != 0x11e)) || (g_1057847c == 0)) || ((((struct o_1012e650_v12 *)g_1057847c)->f_8 == 0) || (param_1->f_98 == 0)))
     {
         *out_eax = 0;
         return;

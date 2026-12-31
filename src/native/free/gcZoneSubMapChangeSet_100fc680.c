@@ -18,7 +18,7 @@ uint32_t gcZoneSubMapChangeSet(void *self, uint32_t arg1, uintptr_t arg2, uintpt
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     if (g_104dfd98 == 0)
     {
         eax = g_104dfd98;
@@ -28,7 +28,7 @@ uint32_t gcZoneSubMapChangeSet(void *self, uint32_t arg1, uintptr_t arg2, uintpt
     *out_eax = eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0xf2u, 1u, 1u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xf2u, out_eax, out_ecx, out_edx, 0xf2u, 0xf2u, 1u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 1u, 1u, 1u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xf2u, out_eax, out_ecx, out_edx, 0xf2u, 1u, 1u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0)
@@ -45,8 +45,8 @@ L_100fc6a1:;
     ((struct o_100fc680_v12 *)eax)->f_4 = (uint16_t)((uint16_t)arg1);
     ((struct o_100fc680_v12 *)eax)->f_6 = (uint16_t)((uint16_t)arg2);
     *out_eax = eax;
-    t4 = (enQueSet((struct o_100ddd20_0 *)eax, 8u, 0u, out_edx), 0u);
-    return (t4 & 0xffffff00u) | 1u;
+    t4 = enQueSet((struct o_100ddd20_0 *)eax, 8u, 0u, out_edx);
+    return ((uint32_t)t4 & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
 

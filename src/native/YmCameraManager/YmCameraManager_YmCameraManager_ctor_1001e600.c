@@ -15,7 +15,7 @@ void YmCameraManager_YmCameraManager_ctor(struct o_1001e600_0 *param_1, uintptr_
     *out_eax = (MathVector_ReturnThis((*out_ecx), out_eax), (uint32_t)(*out_eax));
     param_1->f_f0 = (uint8_t)0;
     param_1->f_0 = (uintptr_t)c_1032a37c;
-    *out_eax = ((XI_AT(-4) CYyCamMng2_SetDefaultDistances((struct o_1001e590_0 *)param_1, (*out_eax), &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u);
+    *out_eax = ((XI_AT(-12) CYyCamMng2_SetDefaultDistances((struct o_1001e590_0 *)param_1, (*out_eax), &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u);
     g_10456d70 = 0;
     g_10456d74 = 0;
     *(uint32_t *)&g_10456d78 = 0;
@@ -31,7 +31,7 @@ void YmCameraManager_YmCameraManager_ctor(struct o_1001e600_0 *param_1, uintptr_
     g_10456d94 = 0;
     g_10456d98 = 0;
     *(uint32_t *)&g_10456da8 = 0;
-    *out_eax = (YmCameraManager_fn_1001e2f0(0u, 1u, 0u, (uint32_t)(*out_eax)), 0u);
+    *out_eax = YmCameraManager_fn_1001e2f0(0u, 1u, 0u, (uint32_t)(*out_eax));
     *out_eax = (uintptr_t)param_1;
     return;
 }

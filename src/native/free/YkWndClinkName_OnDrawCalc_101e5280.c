@@ -43,7 +43,7 @@ uintptr_t YkWndClinkName_OnDrawCalc(struct o_101e5280_0 *self, uint32_t in_edx, 
         goto L_101e52ff;
     }
     *out_edx = in_edx;
-    t1 = CTkInputCtrl_fn_10123a70(-20, 0x3eu, 3u, 0u, (*out_edx), 3u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+    t1 = CTkInputCtrl_fn_10123a70(-24, 0u, eax, 0u, (*out_edx), 3u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) == 0u)
@@ -69,7 +69,7 @@ uintptr_t YkWndClinkName_OnDrawCalc(struct o_101e5280_0 *self, uint32_t in_edx, 
     return (uintptr_t)((uint8_t *)eax);
 L_101e52c9:;
     *out_edx = edx;
-    t5 = CTkInputCtrl_fn_10123a70(-24, 0x3eu, 2u, 0u, (*out_edx), 2u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+    t5 = CTkInputCtrl_fn_10123a70(-24, 0u, eax, 0u, (*out_edx), 2u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (((uint8_t)t5) == 0u)

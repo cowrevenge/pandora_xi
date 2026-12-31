@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqsnScene_bit_math_small_a_1028f220.h"
 
-void SqsnScene_bit_math_small_a(struct o_1028f220_0 *arg1, uint32_t arg2, float arg_0xc, uintptr_t *out_edx)
+uint32_t SqsnScene_bit_math_small_a(struct o_1028f220_0 *arg1, uint32_t arg2, float arg_0xc, uintptr_t *out_edx)
 {
     double d2;
     struct o_1028f220_v2 *t1;
@@ -10,7 +10,7 @@ void SqsnScene_bit_math_small_a(struct o_1028f220_0 *arg1, uint32_t arg2, float 
     d2 = (double)arg_0xc;
     t1->a_18[(int32_t)arg2].f_0 = (float)((float)d2);
     *out_edx = (uintptr_t)t1;
-    return;
+    return (uint32_t)(arg2 * 0x30u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

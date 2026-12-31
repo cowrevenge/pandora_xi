@@ -14,7 +14,7 @@
 extern uintptr_t CBaseDispatch_GetTypeInfo(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define CBaseDispatch_GetTypeInfo(sp, ...) (CBaseDispatch_GetTypeInfo)(__VA_ARGS__)
 #endif
-void CMediaPosition_GetTypeInfo(uint32_t param_1, uintptr_t param_2, uintptr_t param_3, struct o_10003710_v53 *param_4, uintptr_t in_ebp, uintptr_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CMediaPosition_GetTypeInfo(uint32_t param_1, uint32_t param_2, void *param_3, struct o_10001e70_v183 *param_4, uintptr_t in_ebp, uintptr_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -25,13 +25,13 @@ void CMediaPosition_GetTypeInfo(uint32_t param_1, uintptr_t param_2, uintptr_t p
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = (uintptr_t)param_4;
-    *out_ecx = param_3;
+    *out_ecx = (uintptr_t)param_3;
     *out_edx = param_2;
-    *out_eax = ((uint32_t)CBaseDispatch_GetTypeInfo(-24, 0x0u, 0u, (*out_ecx), param_1 + 0x10, (uintptr_t)(&g_1033eeb8), param_2, param_3, (uintptr_t)param_4, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, (uintptr_t)param_4, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, param_1 + 0x10, (uintptr_t)(&g_1033eeb8), param_2, (*out_ecx), (uintptr_t)param_4));
+    *out_eax = ((uint32_t)CBaseDispatch_GetTypeInfo(-24, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)param_3, param_1 + 0x10, param_1 + 0x10, param_2, in_ebp, (uintptr_t)param_4, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, (uintptr_t)param_4, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, param_1 + 0x10, param_1 + 0x10, param_2, (uintptr_t)param_3, (uintptr_t)param_4));
     return;
 }
 
 #undef CBaseDispatch_GetTypeInfo
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMediaPosition_GetTypeInfo(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) CMediaPosition_GetTypeInfo((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10003710_v53 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define CMediaPosition_GetTypeInfo(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) CMediaPosition_GetTypeInfo((a0), (a1), (void *)(uintptr_t)(a2), (struct o_10001e70_v183 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

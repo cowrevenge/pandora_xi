@@ -4,7 +4,7 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "vec3_add_inplace_10026f20.h"
 
-void XiControlActor_ActorMoveControl(struct o_100aadf0_0 *self, uintptr_t arg1, uintptr_t in_eax, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t XiControlActor_ActorMoveControl(struct o_100aadf0_0 *self, uintptr_t arg1, uintptr_t in_eax, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d10;
     double d11;
@@ -61,7 +61,7 @@ L_100aae3c:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t7 = (uint32_t)((uint32_t)(vec3_add_inplace((struct o_1001e7d0_1 *)arg1, (struct o_1001e7d0_1 *)(&self->p_120)), 0u));
+    t7 = (uint32_t)((uint32_t)(vec3_add_inplace((struct o_1001e6d0_1 *)arg1, (struct o_1001e6d0_1 *)(&self->p_120)), 0u));
     t8 = (*out_ecx);
     t9 = (uint32_t)(*out_edx);
     d10 = (double)((float)xi_fr(pnx_fcw, loc_4_f - ((double)g_1032961c)));
@@ -76,7 +76,7 @@ L_100aae3c:;
     }
     eax = xi_fsw(d11, (double)g_103295d8, (*pnx_top), 0u, in_fswx) & 0x4100u;
     loc_4_f = d10;
-    return;
+    return eax;
 L_100aae69:;
     if (!(loc_4_f < ((double)g_103295d8)))
     {
@@ -102,7 +102,7 @@ L_100aae69:;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        t12 = (uint32_t)((uint32_t)(vec3_add_inplace((struct o_1001e7d0_1 *)arg1, (struct o_1001e7d0_1 *)(&self->p_120)), 0u));
+        t12 = (uint32_t)((uint32_t)(vec3_add_inplace((struct o_1001e6d0_1 *)arg1, (struct o_1001e6d0_1 *)(&self->p_120)), 0u));
         t13 = (*out_ecx);
         t14 = (uint32_t)(*out_edx);
         d15 = (double)((float)xi_fr(pnx_fcw, loc_4_f - ((double)g_1032961c)));
@@ -120,7 +120,7 @@ L_100aae69:;
     }
     self->f_101 = (uint8_t)0u;
 L_100aaecf:;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

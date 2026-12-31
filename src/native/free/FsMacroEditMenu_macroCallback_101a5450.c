@@ -14,10 +14,10 @@
 extern uintptr_t SetMusicTrackVolume_B(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
 #define SetMusicTrackVolume_B(sp, ...) (SetMusicTrackVolume_B)(__VA_ARGS__)
 #endif
-void FsMacroEditMenu_macroCallback(uint32_t arg1, struct o_101a5450_1 *arg3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t FsMacroEditMenu_macroCallback(uint32_t arg1, struct o_101a5450_1 *arg3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t edx;
@@ -52,8 +52,7 @@ L_101a5466:;
     t6 = (*out_ecx);
     t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
-    ((uint32_t)SetMusicTrackVolume_B(0, t6, t7, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx));
-    return;
+    return SetMusicTrackVolume_B(0, t6, t7, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
 L_101a5474:;
     if (((int32_t)((uint32_t)edx)) >= 9)
     {
@@ -68,10 +67,10 @@ L_101a5474:;
     edx = t3;
 L_101a5482:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef SetMusicTrackVolume_B
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMacroEditMenu_macroCallback(a0, a1, a2, a3, a4, a5) (XI_SP(a2) FsMacroEditMenu_macroCallback((a0), (struct o_101a5450_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define FsMacroEditMenu_macroCallback(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) FsMacroEditMenu_macroCallback((a0), (struct o_101a5450_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

@@ -3,7 +3,7 @@
 #include "OnKeyDown_wraps_GetBitIndexForId_shared_step_wrapper_10097ee0.h"
 #include "OnKeyDown_wraps_GetBitIndexForId_shared_step_10097eb0.h"
 
-void OnKeyDown_wraps_GetBitIndexForId_shared_step_wrapper(uint32_t arg1, uintptr_t *out_edx)
+uint32_t OnKeyDown_wraps_GetBitIndexForId_shared_step_wrapper(uint32_t arg1, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t ecx;
@@ -35,7 +35,7 @@ void OnKeyDown_wraps_GetBitIndexForId_shared_step_wrapper(uint32_t arg1, uintptr
     t2 = (OnKeyDown_wraps_GetBitIndexForId_shared_step((uint32_t)(((int32_t)arg1) >> 5u), t1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t3 = (*out_edx);
     *out_edx = t3;
-    return;
+    return t2;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

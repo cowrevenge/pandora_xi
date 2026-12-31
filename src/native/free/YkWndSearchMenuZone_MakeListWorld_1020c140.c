@@ -5,9 +5,9 @@
 /* not converted yet: YkWndListItem_Set */
 #ifdef XI_JUDGE32
 #include "YkWndListItem_Set_101f4b20.h"
-#define YkWndListItem_Set(a0, a1, a2, a3, a4, a5, a6) (YkWndListItem_Set)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#define YkWndListItem_Set(a0, a1, a2, a3, a4, a5, a6) ((uintptr_t)(uint32_t)(YkWndListItem_Set)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
 #else
-extern void YkWndListItem_Set(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t YkWndListItem_Set(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
 /* not converted yet: YkWndSearchMain_YkWndSearchMain_set_zone_filter_digit */
 #ifdef XI_JUDGE32
@@ -28,7 +28,7 @@ extern uintptr_t YkWndSearchMain_YkWndSearchMain_set_zone_filter_digit(uintptr_t
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-uint32_t YkWndSearchMenuZone_MakeListWorld(struct o_1020c140_0 *self, struct o_1020c140_1 *arg1, struct o_1020c140_2 *arg2, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_esi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t YkWndSearchMenuZone_MakeListWorld(struct o_101d11c0_v876 *self, struct o_1014a700_v25 *arg1, struct o_1020c140_2 *arg2, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_esi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -66,9 +66,9 @@ uint32_t YkWndSearchMenuZone_MakeListWorld(struct o_1020c140_0 *self, struct o_1
     *out_edx = edx;
     t3 = YkWndSearchMain_YkWndSearchMain_set_zone_filter_digit((uintptr_t)self, edx);
     t4 = (*out_edx);
-    t5 = (YkWndListItem_Set((uintptr_t)arg1, 0u, 0x20u, t3, 0x80808080u, t4, out_edx), 0u);
+    t5 = ((uint32_t)YkWndListItem_Set((uintptr_t)arg1, 0x80808080u, 0u, 0x20u, t3, t4, out_edx));
     t6 = (*out_edx);
-    t7 = (YkWndListItem_Set((uintptr_t)arg1, 4u, 1u, (uintptr_t)(&arg2->p_4), 0x60808080u, t6, out_edx), 0u);
+    t7 = ((uint32_t)YkWndListItem_Set((uintptr_t)arg1, 0x60808080u, 4u, 1u, (uintptr_t)(&arg2->p_4), t6, out_edx));
     t8 = (uint32_t)(*out_ecx);
     t9 = (*out_edx);
     arg1->f_48 = (uintptr_t)arg2;
@@ -79,7 +79,7 @@ uint32_t YkWndSearchMenuZone_MakeListWorld(struct o_1020c140_0 *self, struct o_1
     t12 = (*out_edx);
     *out_ebx = (uintptr_t)(&arg2->p_4);
     *out_edx = t12;
-    t13 = ((uint32_t)fn_10312031(-40, 0x0u, (*out_ecx), (uintptr_t)(&arg2->p_4), (uintptr_t)(&g_1034f7e0), in_ebp, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&arg2->p_4), (uintptr_t)(&g_1034f7e0)));
+    t13 = ((uint32_t)fn_10312031(-36, 0x0u, (*out_ecx), (uintptr_t)(&arg2->p_4), (uintptr_t)(&g_1034f7e0), in_ebp, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&arg2->p_4), (uintptr_t)(&g_1034f7e0)));
     t14 = (uint32_t)(*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t14;
@@ -92,4 +92,4 @@ uint32_t YkWndSearchMenuZone_MakeListWorld(struct o_1020c140_0 *self, struct o_1
 #undef fn_10312031
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndSearchMenuZone_MakeListWorld(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) YkWndSearchMenuZone_MakeListWorld((struct o_1020c140_0 *)(uintptr_t)(a0), (struct o_1020c140_1 *)(uintptr_t)(a1), (struct o_1020c140_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define YkWndSearchMenuZone_MakeListWorld(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) YkWndSearchMenuZone_MakeListWorld((struct o_101d11c0_v876 *)(uintptr_t)(a0), (struct o_1014a700_v25 *)(uintptr_t)(a1), (struct o_1020c140_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

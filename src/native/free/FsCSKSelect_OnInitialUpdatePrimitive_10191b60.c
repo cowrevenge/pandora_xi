@@ -12,7 +12,7 @@ uintptr_t FsCSKSelect_OnInitialUpdatePrimitive(struct o_10191b60_0 *self, uintpt
     {
         *out_esi = esi;
         *out_ecx = (uintptr_t)self->f_8;
-        *out_eax = (XI_AT(-12) CTkMenuCtrlData_DisableDrawButton(((void *)(*out_ecx)), esi, 0u, 0u, &pnx_callee_edx));
+        *out_eax = (XI_AT(-20) CTkMenuCtrlData_DisableDrawButton(((void *)(*out_ecx)), esi, 0u, 0u, &pnx_callee_edx));
         if (((int32_t)((uint32_t)esi + 1u)) >= 0xb)
         {
             break;

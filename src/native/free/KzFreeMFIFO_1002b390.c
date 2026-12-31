@@ -9,7 +9,7 @@ void KzFreeMFIFO(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
@@ -41,7 +41,7 @@ E_1002b39e:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg2));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    (KzObject_SetPos(XI_CAST(unsigned char *, xi_ld32(self + (20)) + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg1 * 0x12u + eax)) * 0x40u), arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+    KzObject_SetPos(XI_CAST(unsigned char *, xi_ld32(self + (20)) + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg1 * 0x12u + eax)) * 0x40u), arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
 E_1002b3da:
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     return;

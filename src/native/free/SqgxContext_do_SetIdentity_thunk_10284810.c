@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqgxContext_do_SetIdentity_thunk_10284810.h"
 
-void SqgxContext_do_SetIdentity_thunk(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SqgxContext_do_SetIdentity_thunk(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -36,5 +36,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t8 = (XI_GLOBAL(uint32_t, 0x1099d200u));
     xi_st32(XI_PTR(unsigned char *, t8) + (732), (uint32_t)(0x3f800000u));
     *out_edx = t8;
-    return;
+    return 0x3f800000u;
 }

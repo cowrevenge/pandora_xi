@@ -22,7 +22,7 @@ void menu_windowps_fn_102167a0(uint32_t param_1, uintptr_t param_2, uintptr_t pa
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_3;
     *out_edx = param_2;
-    (menu_do_doKeydown(0, 0x0u, 0u, (uint32_t)(*out_ecx), (*out_edx), (*out_eax), (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+    (menu_do_doKeydown(0, 0x0u, (uintptr_t)((struct o_102167a0_6 *)(*out_ecx)), (uintptr_t)((struct o_102167a0_6 *)(*out_ecx)), (*out_edx), (*out_eax), (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
     return;
     return;
 }

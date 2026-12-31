@@ -5,7 +5,7 @@
 #include "sceVu0OuterProduct_10027550.h"
 #include "vec3_sub_10027120.h"
 
-void GetIntsecOf2Line(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t GetIntsecOf2Line(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x68u;
@@ -88,7 +88,7 @@ E_100aa482:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
     t8 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg1), arg4, out_eax, (uint32_t *)(uintptr_t)(out_edx));
     *out_esi = in_esi;
-    return;
+    return t8;
 L_100aa493: ;
 E_100aa493:
     d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-36)) * -xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-16)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (8))) + xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-20)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (4)))) + xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-24)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (0)))) / x0)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (0)));
@@ -99,5 +99,5 @@ E_100aa493:
     d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-28)) * -d10) + (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (8)));
     xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d12));
     *out_esi = in_esi;
-    return;
+    return arg1;
 }

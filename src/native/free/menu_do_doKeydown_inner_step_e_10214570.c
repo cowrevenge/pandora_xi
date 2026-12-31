@@ -16,7 +16,7 @@ void menu_do_doKeydown_inner_step_e(uint32_t param_1, uint32_t param_2, uint32_t
     int iVar1;
     iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0xc + (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (304)) * 4));
       (menu_do_C(XI_CAST(unsigned char *, param_2), param_3, (uint32_t)(uintptr_t)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (364)) + (uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (362)) +
-                   (uint32_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (26)) + (int)(int16_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (22))), in_eax, (*out_edx), (pnx_esp - 0x10u)), 0u);
+                   (uint32_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (26)) + (int)(int16_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (22))), in_eax, (*out_edx), (pnx_sp0_src - 0x14u)), 0u);
       return;
 /* COW_LIFTED END */
 }

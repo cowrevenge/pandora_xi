@@ -18,9 +18,9 @@ void MogLayout4Menu_OnDrawCalc(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_
     uint32_t uVar1;
     int iVar2;
     uVar1 = (YkMyroom_SetFurnitureInitedFlag((*out_ecx), &pnx_callee_eax), pnx_callee_eax);
-      iVar2 = YkMyroom_YkMyroom_find_furniture_by_actor(XI_CAST(struct YkMyroom *, (*out_ecx)), uVar1, (*out_edx), (pnx_esp - 0x8u), out_edx);
+      iVar2 = YkMyroom_YkMyroom_find_furniture_by_actor(XI_CAST(struct YkMyroom *, (*out_ecx)), uVar1, (*out_edx), (pnx_sp0_src - 0xcu), out_edx);
       if ((iVar2 != 0) && ((int16_t)xi_ld16(XI_PTR(unsigned char *, iVar2) + (10)) != 0xe)) {
-        (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, in_eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, out_edx), pnx_callee_eax);
+        CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, in_eax, (*out_edx), (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_edx);
       }
       return;
 /* COW_LIFTED END */

@@ -27,7 +27,7 @@ L_100f73d0: ;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     *out_edx = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t1 = FFMsg_do_do_StartCallbacks(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, 0xau, arg3, arg4, (pnx_esp - 0x1cu));
+    t1 = FFMsg_do_do_StartCallbacks(XI_CAST(unsigned char *, ecx), 0xau, arg3, arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, (pnx_sp0_src - 0x1cu));
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;

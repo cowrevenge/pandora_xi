@@ -62,7 +62,7 @@ uintptr_t linkshell_name_buffer_set(uintptr_t arg1, uint32_t in_df)
     if (((~ecx) - 1u) < 0x14u)
     {
         ecx = (~ecx) - 1u;
-        ((uint32_t)fn_100ed590(-16, (uintptr_t)(&g_10662e40), 0x10u, arg1, (uintptr_t)(&g_10662e40)));
+        ((uint32_t)fn_100ed590(-16, 0x10u, arg1, arg1, (uintptr_t)(&g_10662e40)));
         *((uint8_t *)((unsigned char *)&g_10662e4c.f_0 + 3)) = (uint8_t)0u;
     }
     return (uintptr_t)(&g_10662e40);

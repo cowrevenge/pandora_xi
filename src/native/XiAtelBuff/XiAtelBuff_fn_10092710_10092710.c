@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_fn_10092710_10092710.h"
 
-void XiAtelBuff_fn_10092710(uint32_t pnx_entry, struct XiAtelBuff *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
+uint32_t XiAtelBuff_fn_10092710(uint32_t pnx_entry, struct XiAtelBuff *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
@@ -52,5 +52,5 @@ E_1009273a:
     }
 E_1009275e:
     *out_esi = in_esi;
-    return;
+    return eax;
 }

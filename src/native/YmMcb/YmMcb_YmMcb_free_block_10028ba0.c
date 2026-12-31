@@ -20,7 +20,7 @@ void YmMcb_YmMcb_free_block(uint32_t param_1, uint32_t param_2, uint32_t in_eax,
         xi_st32(XI_PTR(unsigned char *, param_2) + (12), (uint32_t)(param_1 + -0x20));
         xi_st32(XI_PTR(unsigned char *, iVar1) + (12), (uint32_t)(param_2));
         xi_st32(XI_PTR(unsigned char *, param_1) + (-24), (uint32_t)(param_2));
-        (Mem_FreeBlockMergeNeighbours(param_2 + 0x20, (pnx_esp - 0x8u), param_2 + 0x20, out_edx), 0u);
+        (Mem_FreeBlockMergeNeighbours(param_2 + 0x20, (pnx_sp0_src - 0xcu), param_2 + 0x20, out_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

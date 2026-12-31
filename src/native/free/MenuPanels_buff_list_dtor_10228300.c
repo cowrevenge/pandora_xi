@@ -16,7 +16,7 @@ extern void KaListBox_dtor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintp
 #else
 extern void KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper(uintptr_t, uintptr_t *);
 #endif
-void MenuPanels_buff_list_dtor(struct o_10228300_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t MenuPanels_buff_list_dtor(struct o_10228300_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
@@ -34,7 +34,7 @@ void MenuPanels_buff_list_dtor(struct o_10228300_0 *self, uint32_t in_edx, uintp
     edi = 0x20u;
 L_1022830d:;
     *out_edx = edx;
-    t1 = (KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper((uintptr_t)((struct o_10227a20_v6 *)esi), out_eax), (uint32_t)(*out_eax));
+    t1 = (KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper((uintptr_t)((struct o_102278b0_v9 *)esi), out_eax), (uint32_t)(*out_eax));
     t2 = ((struct o_10227a20_4 *)(*out_ecx));
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -55,13 +55,13 @@ L_1022830d:;
     }
     if (edi != 1u)
     {
-        esi = (uintptr_t)((((struct o_10227a20_v6 *)esi) + (1)));
+        esi = (uintptr_t)((((struct o_102278b0_v9 *)esi) + (1)));
         edi = edi - 1u;
         goto L_1022830d;
     }
     self->f_4 = (uint8_t)0u;
     *out_edx = edx;
-    return;
+    return (uint32_t)eax;
 }
 
 #undef KaListBox_dtor

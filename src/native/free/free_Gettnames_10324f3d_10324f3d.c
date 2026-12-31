@@ -245,7 +245,7 @@ L_1032504e: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t40 = fn_10317500(XI_CAST(unsigned char *, (*out_ecx)), edi, eax, edi, edx, (pnx_esp - 0x10u), &pnx_callee_edi);
+        t40 = fn_10317500(XI_CAST(unsigned char *, (*out_ecx)), edi, eax, edi, edx, (pnx_sp0_src - 0x2cu), &pnx_callee_edi);
         t41 = (*out_ecx);
         t42 = (*out_edx);
         *out_edx = t42;

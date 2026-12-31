@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YmScheduler_LoadAndKill(uintptr_t arg4, struct o_10062e80_1 *arg1, struct x_XiDateTime *arg2, struct o_10062e80_3 *arg3, uintptr_t *out_eax, uintptr_t *out_ecx);
+uintptr_t YmScheduler_LoadAndKill(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, struct o_10056ef0_1 *arg3, uintptr_t *out_eax, uintptr_t *out_ecx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YmScheduler_LoadAndKill(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) YmScheduler_LoadAndKill((uintptr_t)(uintptr_t)(a0), (struct o_10062e80_1 *)(uintptr_t)(a1), (struct x_XiDateTime *)(uintptr_t)(a2), (struct o_10062e80_3 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define YmScheduler_LoadAndKill(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) YmScheduler_LoadAndKill((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10056ef0_1 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
 #endif

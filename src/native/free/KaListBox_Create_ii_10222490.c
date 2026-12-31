@@ -10,7 +10,7 @@ void KaListBox_Create_ii(struct o_10222490_0 *param_1, uint32_t param_2, uintptr
     *out_eax = param_5;
     if ((((-1) < param_5) && (((int32_t)param_5) < ((int32_t)((int32_t)param_1->f_44)))) && ((((int32_t)param_1->f_20) + (param_5 * 8)) != 0))
     {
-        ((XI_AT(-16) KaLBoxItem_Draw(((uintptr_t *)(*out_ecx)), param_3, param_4, param_6, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+        ((XI_AT(-16) KaLBoxItem_Draw(((uintptr_t *)(*out_ecx)), param_3, param_4, param_6, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     }
     return;
 }

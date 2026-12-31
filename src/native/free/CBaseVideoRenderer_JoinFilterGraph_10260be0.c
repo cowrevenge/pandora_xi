@@ -4,7 +4,7 @@
 #include "CBaseFilter_JoinFilterGraph_10261910.h"
 #include "CBaseFilter_NotifyEvent_10261a00.h"
 
-void CBaseVideoRenderer_JoinFilterGraph(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fs_base, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CBaseVideoRenderer_JoinFilterGraph(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fs_base, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -77,10 +77,10 @@ E_10260c1f:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = CBaseFilter_JoinFilterGraph(0u, XI_CAST(unsigned char *, ecx), arg1, arg2, arg3, in_ebx, in_edi, arg3, in_esi, in_fs_base, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t7 = CBaseFilter_JoinFilterGraph(0u, XI_CAST(unsigned char *, ecx), arg2, arg3, arg3, in_ebx, in_edi, arg3, in_esi, in_fs_base, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t8 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t8;
-    return;
+    return t7;
 }

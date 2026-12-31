@@ -5,7 +5,7 @@
 #include "CTkMenuMng_IsActiveBlink_1015edd0.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
-void YkWndList_YkWndList_PrintHelp(uint32_t pnx_entry, struct YkWndList *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndList_YkWndList_PrintHelp(uint32_t pnx_entry, struct YkWndList *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -85,7 +85,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t6 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t6;
-    return;
+    return t5;
 L_101f6779: ;
 E_101f6779:
     if ((self->field_0x20) != 0u) goto L_101f6799;
@@ -100,7 +100,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t8 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t8;
-    return;
+    return t7;
 L_101f6799: ;
 E_101f6799:
     if ((uint8_t)arg1 == 0u)
@@ -123,5 +123,5 @@ L_101f67b0: ;
 E_101f67b0:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

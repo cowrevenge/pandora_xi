@@ -15,7 +15,7 @@
 extern void TargetMenuSubF_do_AppendN(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define TargetMenuSubF_do_AppendN(sp, ...) (TargetMenuSubF_do_AppendN)(__VA_ARGS__)
 #endif
-void TargetMenuSubF_format_plural_text(struct o_10156390_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t TargetMenuSubF_format_plural_text(struct o_10156390_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -30,21 +30,21 @@ void TargetMenuSubF_format_plural_text(struct o_10156390_0 *self, uintptr_t arg1
     uintptr_t t15;
     uintptr_t t16;
     uintptr_t t17;
-    uintptr_t t18;
-    uintptr_t t19;
+    uint32_t t18;
+    uint32_t t19;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uintptr_t t6;
-    uintptr_t t7;
+    uint32_t t6;
+    uint32_t t7;
     uintptr_t t8;
     uintptr_t t9;
     if (self->f_4 != 0)
     {
         goto L_101563d2;
     }
-    eax = (uintptr_t)self->f_4;
+    eax = self->f_4;
     XiString_XiString_clear((struct o_1018d3d0_0 *)arg1, eax, (*out_edx), &pnx_callee_ecx, out_edx);
     t1 = self->a_8[6];
     t2 = self->a_8[7];
@@ -53,10 +53,10 @@ void TargetMenuSubF_format_plural_text(struct o_10156390_0 *self, uintptr_t arg1
     t5 = self->a_8[8];
     *out_eax = t5;
     *out_edx = t4;
-    t6 = (TargetMenuSubF_do_AppendN(-52, t3, t5, t4, t3, arg1, arg2, arg3, t2, 0u, 0u, 0u, in_ebx, in_edi, in_esi, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (*out_eax));
-    t7 = (*out_edx);
+    t6 = (TargetMenuSubF_do_AppendN(-44, t3, t5, t4, t3, arg1, arg2, arg3, t2, 0u, 0u, 0u, in_ebx, in_edi, in_esi, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (uint32_t)(*out_eax));
+    t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
-    return;
+    return t6;
 L_101563d2:;
     t8 = self->a_8[0];
     t9 = self->a_8[1];
@@ -71,10 +71,10 @@ L_101563d2:;
     t17 = self->a_8[8];
     *out_eax = t15;
     *out_edx = t17;
-    t18 = (TargetMenuSubF_do_AppendN(-48, t16, t17, t16, t15, arg1, 0xffffffffu, arg3, t14, 0u, 0u, 0u, in_ebx, in_edi, in_esi, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (*out_eax));
-    t19 = (*out_edx);
+    t18 = (TargetMenuSubF_do_AppendN(-84, t17, t16, t15, arg1, 0xffffffffu, arg3, t14, t13, 0u, 0u, 0u, in_ebx, in_edi, in_esi, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (uint32_t)(*out_eax));
+    t19 = (uint32_t)(*out_edx);
     *out_edx = t19;
-    return;
+    return t18;
 }
 
 #undef TargetMenuSubF_do_AppendN

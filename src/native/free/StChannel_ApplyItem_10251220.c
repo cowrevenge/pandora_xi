@@ -8,6 +8,8 @@
 
 uint32_t StChannel_ApplyItem(uint32_t pnx_entry, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t eax;
@@ -104,7 +106,7 @@ E_1025128b:
                     *out_ecx = ecx;
                     *out_edx = t7;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-                    *out_eax = (SqDebug_SetByte14(XI_CAST(uint32_t *, t7), 1u), 0u);
+                    *out_eax = (SqDebug_SetByte14(t7, 1u, &pnx_callee_ecx), 0u);
                     t8 = (*out_ecx);
                     t9 = (*out_edx);
                     ecx = t8;
@@ -124,7 +126,7 @@ E_102512a5:
                     t13 = xi_ld32(XI_PTR(unsigned char *, esi) + (188));
                     xi_st32(pnx_sp0 + (-24), (uint32_t)(t13));
                     pnx_esp = pnx_sp0_src - 0x10u;
-                    *out_eax = (SqDebug_SetByte14(XI_CAST(uint32_t *, t13), 0u), 0u);
+                    *out_eax = (SqDebug_SetByte14(t13, 0u, &pnx_callee_ecx), 0u);
 E_102512b3: ;
                 }
             }

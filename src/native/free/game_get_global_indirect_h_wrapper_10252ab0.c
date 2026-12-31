@@ -27,7 +27,7 @@ void game_get_global_indirect_h_wrapper(struct o_10252ab0_0 *param_1, uintptr_t 
         iVar2 = (game_get_global_indirect_h(out_eax), (*out_eax));
         if (iVar1 < (uint32_t)iVar2)
         {
-            (game_get_global_indirect_h_wrapper_inner_step(-8, iVar1, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+            (game_get_global_indirect_h_wrapper_inner_step(-12, iVar1, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
         }
     }
     *out_eax = 0xffffffff;

@@ -19,11 +19,11 @@ void YkCommon_Init(uint32_t param_1, uint32_t in_ebp, uint32_t in_ebx, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = TextInputFiles_EntriesCtor(0u, XI_CAST(unsigned char *, 0u), (in_esi + 12u), 0x10, (*out_edx), in_esi, in_esi, (pnx_esp - 0x8u), &pnx_callee_esi);
+    *out_eax = TextInputFiles_EntriesCtor(0u, XI_CAST(unsigned char *, (in_esi + 12u)), 0x10, 0x10, (*out_edx), in_esi, in_esi, (pnx_sp0_src - 0xcu), &pnx_callee_esi);
       *out_eax = (DmsgText_Clear(XI_CAST(uint32_t *, (in_esi + 88u))), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
-      *out_eax = (file_buffer_alloc_and_read(0u, XI_CAST(unsigned char *, 0u), in_esi, 1u, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), 1u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+      *out_eax = file_buffer_alloc_and_read(0u, XI_CAST(unsigned char *, in_esi), in_ebp, 1u, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0xcu), 1u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

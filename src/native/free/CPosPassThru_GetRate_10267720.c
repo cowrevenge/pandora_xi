@@ -37,7 +37,7 @@ uintptr_t CPosPassThru_GetRate(struct o_10267720_0 *arg1, uintptr_t arg2, uint32
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    struct o_1024a7c0_v375 *t3;
+    struct o_1024a460_v265 *t3;
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
@@ -45,7 +45,7 @@ uintptr_t CPosPassThru_GetRate(struct o_10267720_0 *arg1, uintptr_t arg2, uint32
     l_4 = (uintptr_t)(&a_4);
     *out_eax = (uintptr_t)(&a_4);
     *out_edx = in_edx;
-    t1 = ((uint32_t)CPosPassThru_GetPeerSeeking(12, 0x0u, (uintptr_t)arg1, (uintptr_t)(&a_4), in_esi, in_edi, in_esi, (uintptr_t)(&a_4), out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&a_4)));
+    t1 = ((uint32_t)CPosPassThru_GetPeerSeeking(-8, 0x0u, (uintptr_t)arg1, (uintptr_t)(&a_4), in_esi, in_edi, in_esi, (uintptr_t)(&a_4), out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&a_4)));
     t2 = (uint32_t)(*out_edx);
     if (((int32_t)t1) < 0)
     {

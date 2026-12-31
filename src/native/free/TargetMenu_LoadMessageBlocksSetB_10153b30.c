@@ -9,8 +9,8 @@ void TargetMenu_LoadMessageBlocksSetB(uintptr_t *out_eax, uintptr_t *out_ecx, ui
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     char cVar1;
-    cVar1 = (XI_AT(-12) StringPageLoad(0, 0x3f, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx));
-    if (((cVar1 == '\0') || (cVar1 = (XI_AT(-12) StringPageLoad(8u, 48u, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx)), cVar1 == '\0')) || (cVar1 = (XI_AT(-12) StringPageLoad(10u, 50u, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx)), cVar1 == '\0'))
+    cVar1 = (XI_AT(-16) StringPageLoad(0, 0x3f, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx));
+    if (((cVar1 == '\0') || (cVar1 = (XI_AT(-16) StringPageLoad(8u, 48u, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx)), cVar1 == '\0')) || (cVar1 = (XI_AT(-16) StringPageLoad(10u, 50u, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx)), cVar1 == '\0'))
     {
         *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
         return;

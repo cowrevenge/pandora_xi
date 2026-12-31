@@ -11,7 +11,7 @@ void TexMgr_UploadPumpEntry(uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi,
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = (XI_AT(-4) TexMgr_UploadPump(0u, 0, (uint32_t)(*out_ecx), in_ebx, in_edi, (*out_edx), in_esi, in_ebp, (struct o_1003abb0_1 *)in_ebx, (struct o_n7784 **)in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = (XI_AT(-4) TexMgr_UploadPump(0u, (struct o_1003abb0_1 *)((struct o_1003ab70_6 *)(*out_ecx)), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, (struct o_1003abb0_1 *)in_ebx, (struct o_n16401 **)in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
     return;
 }

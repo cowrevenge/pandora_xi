@@ -24,8 +24,8 @@ void KaMenuMount_do_free_buffers(uint32_t param_1, uint32_t param_2, uint32_t in
     int iVar4;
     int iVar5;
     iVar5 = 0;
-      *out_eax = (KaListBox_free_buffers(XI_CAST(unsigned char *, param_1), (*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      *out_eax = (KaMenuMagicSel_fn_10221900(270690016u, 64u, in_esi, 12u, 0u, 0u, 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+      *out_eax = (KaListBox_free_buffers(XI_CAST(unsigned char *, param_1), (*out_edx), (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+      *out_eax = (KaMenuMagicSel_fn_10221900(270690016u, 64u, in_esi, 12u, 0u, 0u, 0u, (pnx_sp0_src - 0x24u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       iVar4 = 0;
       do {
         uVar3 = (KaMenuMount_do_free_buffers_inner_step(iVar4, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
@@ -38,12 +38,12 @@ void KaMenuMount_do_free_buffers(uint32_t param_1, uint32_t param_2, uint32_t in
         }
         iVar4 = iVar4 + 1;
       } while (iVar4 < 0x40);
-      *out_eax = (KaListBox_SetListCnt(XI_CAST(unsigned char *, param_1), iVar5, 0, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+      *out_eax = KaListBox_SetListCnt(XI_CAST(unsigned char *, param_1), iVar5, 0, 0u, (*out_edx), 0u, (pnx_sp0_src - 0x1cu), out_eax, &pnx_callee_ecx, out_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (88), (uint32_t)(1));
       if (iVar5 <= param_2) {
         param_2 = iVar5 + -1;
       }
-      *out_eax = (KaListBox_SetCursor(XI_CAST(unsigned char *, param_1), param_2, (*out_eax), (*out_edx), (pnx_esp - 0x8u), out_eax, out_edx), (*out_eax));
+      *out_eax = KaListBox_SetCursor(XI_CAST(unsigned char *, param_1), param_2, (*out_eax), (*out_edx), (pnx_sp0_src - 0x18u), out_eax, out_edx);
       return;
 /* COW_LIFTED END */
 }

@@ -33,16 +33,16 @@ void YkMyroom_YkMyroom_Locate(struct o_101d5e50_0 *self, struct o_101d5e50_1 *ar
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
     uint32_t ebx;
-    struct o_101d5e50_v15 *ecx;
+    struct o_101d3cc0_v25 *ecx;
     uint32_t edi;
     uintptr_t edx;
-    struct o_101d5e50_v15 **esi;
+    struct o_101d3cc0_v25 **esi;
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
     *out_edx = in_edx;
-    t1 = ((uint32_t)FurnitureLocatedInfo_Locate(-8, self->f_14, (uintptr_t)arg1, (uintptr_t)arg1, &pnx_callee_ecx, out_edx));
+    t1 = ((uint32_t)FurnitureLocatedInfo_Locate(-16, self->f_14, (uintptr_t)arg1, (uintptr_t)arg1, &pnx_callee_ecx, out_edx));
     t2 = (*out_edx);
     arg1->f_2f = (uint8_t)((uint8_t)t1);
     if (((uint8_t)t1) != 0u)

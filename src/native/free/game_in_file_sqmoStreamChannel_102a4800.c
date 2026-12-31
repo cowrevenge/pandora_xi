@@ -23,14 +23,14 @@ void game_in_file_sqmoStreamChannel(struct o_102a4800_0 *arg1, uint32_t in_edi, 
     uintptr_t t9;
     t1 = arg1->f_1c;
     *out_edx = in_edx;
-    t2 = (uint32_t)((XI_AT(-24) SqMem_AllocZeroed(t1, 4u, (uintptr_t)(&g_103bd8d4), 0x25fu, 0u, 0u, edi, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    t2 = (uint32_t)((XI_AT(-28) SqMem_AllocZeroed(t1, 4u, (uintptr_t)(&g_103bd8d4), 0x25fu, 0u, 0u, edi, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t3 = (uint32_t)(*out_edx);
     t4 = arg1->f_1c;
     arg1->f_30 = t2;
     arg1->f_3c = (uint8_t)0u;
     *out_ecx = t4;
     *out_edx = t3;
-    t5 = ((XI_AT(-28) SqMem_AllocZeroed(t4, 1u, (uintptr_t)(&g_103bd8d4), 0x261u, 0u, 0u, edi, 0u, &pnx_callee_eax, out_ecx, out_edx)), ((struct x_menu_conf1 *)pnx_callee_eax));
+    t5 = ((XI_AT(-44) SqMem_AllocZeroed(t4, 1u, (uintptr_t)(&g_103bd8d4), 0x261u, 0u, 0u, edi, 0u, &pnx_callee_eax, out_ecx, out_edx)), ((struct x_menu_conf1 *)pnx_callee_eax));
     t6 = (*out_ecx);
     t7 = (uint32_t)(*out_edx);
     arg1->f_38 = t5;
@@ -45,7 +45,7 @@ void game_in_file_sqmoStreamChannel(struct o_102a4800_0 *arg1, uint32_t in_edi, 
 L_102a4846:;
     *out_ecx = ecx;
     *out_edx = edx;
-    ((XI_AT(-32) SqmoFrameChannel_Apply((struct o_10294500_0 *)arg1, edi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    ((XI_AT(-20) SqmoFrameChannel_Apply((struct o_10294500_0 *)arg1, edi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (((int32_t)((uint32_t)edi + 1u)) < ((int32_t)arg1->f_1c))

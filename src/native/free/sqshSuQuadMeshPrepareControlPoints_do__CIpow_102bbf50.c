@@ -6,7 +6,7 @@
 #include "sqshSuQuadMeshPrepareControlPoints_do__CIpow_d_102bb300.h"
 #include "sqshSuQuadMeshPrepareControlPoints_do__CIpow_shared_step_102b4470.h"
 
-void sqshSuQuadMeshPrepareControlPoints_do__CIpow(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t sqshSuQuadMeshPrepareControlPoints_do__CIpow(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -148,7 +148,7 @@ E_102bbf7c:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t3;
-    return;
+    return t4;
 L_102bbfa5: ;
 E_102bbfa5:
     arg_0x8 = (uint32_t)(0x34000000u);
@@ -194,7 +194,7 @@ E_102bbffb:
     xi_fpush(pnx_st, pnx_top, d12);
     xi_fpush(pnx_st, pnx_top, (double)(int32_t)eax);
     pnx_esp = pnx_sp0_src - 0xecu;
-    t13 = free_CIpow_10312cd0(xi_ld32(pnx_sp0 + (-264)), XI_CAST(double *, xi_ld32(pnx_sp0 + (-260))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-256))), 0u, (uint32_t *)(uintptr_t)(out_eax));
+    t13 = free_CIpow_10312cd0((pnx_sp0_src - 0x10cu), XI_CAST(double *, xi_ld32(pnx_sp0 + (-260))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-256))), 0u, (uint32_t *)(uintptr_t)(out_eax));
     t14 = (*out_edx);
     d15 = xi_fpop(pnx_st, pnx_top);
     eax = t13;
@@ -323,7 +323,7 @@ E_102bc157:
     *out_eax = t43;
     *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x108u);
-    t45 = (sqshSuQuadMeshPrepareControlPoints_do__CIpow_d(0u, arg1, t44, t43, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), arg5, esi, ebp, ebx, edi, esi, (pnx_esp - 0x18u), t44, t43, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t45 = (sqshSuQuadMeshPrepareControlPoints_do__CIpow_d(0u, arg5, t43, ebp, ebx, edi, esi, ebp, ebx, edi, esi, (pnx_esp - 0x18u), t44, t43, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t46 = (*out_edx);
     eax = t45;
     edx = t46;
@@ -333,7 +333,7 @@ E_102bc181:
     *out_edi = xi_ld32(pnx_sp0 + (-264));
     *out_ebp = xi_ld32(pnx_sp0 + (-256));
     *out_edx = edx;
-    return;
+    return eax;
 L_102bbfb2: ;
 E_102bbfb2:
     if (!PARITY(eax >> 8u & 0x44u))
@@ -439,7 +439,7 @@ E_102bc27f:
     *out_edi = xi_ld32(pnx_sp0 + (-264));
     *out_ebp = xi_ld32(pnx_sp0 + (-256));
     *out_edx = edx;
-    return;
+    return eax;
 L_102bc28a: ;
 E_102bc28a:
     xi_st32(pnx_sp0 + (-268), (uint32_t)(arg5));
@@ -452,7 +452,7 @@ E_102bc28a:
     *out_eax = t48;
     *out_edx = t47;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x108u);
-    t49 = (sqshSuQuadMeshPrepareControlPoints_do__CIpow_d(0u, arg1, t48, t47, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), arg5, esi, ebp, ebx, edi, esi, (pnx_esp - 0x18u), t48, t47, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t49 = (sqshSuQuadMeshPrepareControlPoints_do__CIpow_d(0u, arg5, t47, ebp, ebx, edi, esi, ebp, ebx, edi, esi, (pnx_esp - 0x18u), t48, t47, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t50 = (*out_edx);
     eax = t49;
     edx = t50;
@@ -464,5 +464,5 @@ E_102bc2b7:
     *out_edi = xi_ld32(pnx_sp0 + (-264));
     *out_ebp = xi_ld32(pnx_sp0 + (-256));
     *out_edx = edx;
-    return;
+    return eax;
 }

@@ -5,7 +5,7 @@
 #include "ConfigSoftKeyboardMenu_OnKeyDown_call_helper_helper_1019bfa0.h"
 #include "FsConfig_setConfigValue_10193830.h"
 
-void ConfigSoftKeyboardMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t ConfigSoftKeyboardMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
@@ -67,7 +67,7 @@ E_1019bdf1:
     case 0x1019be65u: goto L_1019be65;
     default: XI_TRAP(0x1019bdf1u, "switch");
     }
-    return;
+    return 0;
 L_1019bdf8: ;
 E_1019bdf8:
     *out_edx = in_edx;
@@ -76,7 +76,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t19 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t19;
-    return;
+    return t18;
 L_1019be0b: ;
 E_1019be0b:
     *out_edx = in_edx;
@@ -85,7 +85,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t17 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t17;
-    return;
+    return t16;
 L_1019be1e: ;
 E_1019be1e:
     *out_edx = in_edx;
@@ -94,7 +94,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t15 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t15;
-    return;
+    return t14;
 L_1019be31: ;
 E_1019be31:
     *out_edx = in_edx;
@@ -106,7 +106,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t13 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t13;
-    return;
+    return t12;
 L_1019be4b: ;
 E_1019be4b:
     *out_edx = in_edx;
@@ -118,7 +118,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t9 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t9;
-    return;
+    return t8;
 L_1019be65: ;
 E_1019be65:
     *out_edx = in_edx;
@@ -130,7 +130,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t5 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t5;
-    return;
+    return t4;
 L_1019be7f: ;
 E_1019be7f:
     if ((uint16_t)arg1 != 6u)
@@ -153,5 +153,5 @@ L_1019be94: ;
 E_1019be94:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

@@ -21,7 +21,7 @@ void send_do_GetActor(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_
     iVar1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), in_esi, (pnx_esp - 0x4u), out_eax, out_edx);
       if (iVar1 != 0) {
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, iVar1) + (112))) + (368)) != 1) {
-          *out_eax = (CTkInspect_BeginInspect(0u, 0u, 0u, 0u, 0u, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_edi, in_esi, (pnx_esp - 0x10u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+          *out_eax = (CTkInspect_BeginInspect(0u, 0u, 0u, 0u, (uint32_t)((*out_eax)), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_edi, in_esi, (pnx_esp - 0x10u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
           return;
         }
         *out_eax = CTkInputCtrl_SetTargetActionCallBack(XI_CAST(unsigned char *, (*out_ecx)), 269751984u, 32u, (*out_edx), (pnx_esp - 0xcu), out_eax, out_edx);

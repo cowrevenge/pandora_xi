@@ -4,7 +4,7 @@
 #include "KaMenuMagicOpenMenu_1022b220.h"
 #include "player_can_use_item_gate_10097d50.h"
 
-void SpellListMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t SpellListMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -40,7 +40,7 @@ uint32_t eax;
     case 0x1013f7a2u: esi = 5u; goto L_1013f7a2;
     default: XI_TRAP(0x1013f768u, "switch");
     }
-    return;
+    return 0;
 L_1013f76f: ;
     esi = 1u;
 L_1013f7a2: ;
@@ -68,7 +68,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t6 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t6;
-    return;
+    return t5;
 L_1013f776: ;
     esi = 2u;
     goto L_1013f7a2;
@@ -102,5 +102,5 @@ L_1013f7bc: ;
 L_1013f7c7: ;
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

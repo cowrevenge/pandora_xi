@@ -5,7 +5,7 @@
 void YmSoundElem_YmSoundElem_link_into_list(struct o_10036980_0 *param_1)
 {
     param_1->f_194 = *(&g_104638f5.f_3);
-    *(&g_104638f5.f_3) = (struct o_100369a0_t3 *)param_1;
+    *(&g_104638f5.f_3) = (struct o_10036230_v17 *)param_1;
     return;
 }
 

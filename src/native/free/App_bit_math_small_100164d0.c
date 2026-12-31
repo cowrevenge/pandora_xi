@@ -2,18 +2,18 @@
 #define XI_TYPED
 #include "App_bit_math_small_100164d0.h"
 
-void App_bit_math_small(uint32_t arg1, uint32_t arg2, uintptr_t *out_edx)
+uint32_t App_bit_math_small(uint32_t arg1, uint32_t arg2, uintptr_t *out_edx)
 {
     if (((int32_t)arg1) < 1)
     {
         goto L_100164e7;
     }
     g_104569fc[0] = arg2;
-    return;
+    return 0u;
 L_100164e7:;
     g_104569fc[(int32_t)arg1] = arg2;
     *out_edx = arg2;
-    return;
+    return arg1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

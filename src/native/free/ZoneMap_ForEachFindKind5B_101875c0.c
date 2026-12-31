@@ -11,7 +11,7 @@ void ZoneMap_ForEachFindKind5B(struct o_101875c0_0 *self, struct o_100030c0_v5 *
     *out_esi = self->f_10;
     while (in_esi != 0)
     {
-        ((XI_AT(-4) YmCombineWeather_FindKind5B(0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
+        ((XI_AT(-8) YmCombineWeather_FindKind5B(0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
         *out_esi = in_esi->f_8;
     }
     *out_esi = saved_esi;

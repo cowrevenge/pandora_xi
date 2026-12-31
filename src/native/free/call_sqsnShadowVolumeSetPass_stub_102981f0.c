@@ -14,16 +14,16 @@
 extern void sqsnShadowVolumeSetPass(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqsnShadowVolumeSetPass(sp, ...) (sqsnShadowVolumeSetPass)(__VA_ARGS__)
 #endif
-void call_sqsnShadowVolumeSetPass_stub(uintptr_t param_1, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_edx)
+void call_sqsnShadowVolumeSetPass_stub(void *param_1, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    (sqsnShadowVolumeSetPass(-8, 0x0u, 0u, param_1, 2u, in_ebx, in_edi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    (sqsnShadowVolumeSetPass(-8, 0x0u, (uintptr_t)param_1, 2u, 2u, in_ebx, in_edi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
     return;
 }
 
 #undef sqsnShadowVolumeSetPass
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define call_sqsnShadowVolumeSetPass_stub(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) call_sqsnShadowVolumeSetPass_stub((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6)))
+#define call_sqsnShadowVolumeSetPass_stub(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) call_sqsnShadowVolumeSetPass_stub((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6)))

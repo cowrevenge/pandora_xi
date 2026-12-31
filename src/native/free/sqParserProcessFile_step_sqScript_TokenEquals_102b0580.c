@@ -27,7 +27,7 @@ L_102b059f: ;
     *out_ebx = (in_ebx & 0xffffff00u) | (uint8_t)arg4;
     t2 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = sqScript_TokenEquals(XI_CAST(unsigned char *, t1), arg2, t1, 0u, edx, (pnx_esp - 0xcu), arg2, &pnx_callee_ecx, &pnx_callee_edx);
+    t3 = sqScript_TokenEquals(XI_CAST(unsigned char *, t1), t1, t1, 0u, edx, (pnx_sp0_src - 0x1cu), arg2, &pnx_callee_ecx, &pnx_callee_edx);
     if (t3 != 0u) goto L_102b05c0;
     eax = t3;
     if ((uint8_t)arg4 == 0u) goto L_102b05d4;

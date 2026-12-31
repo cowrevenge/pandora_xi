@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiAtelBuff_initini_ini_ini_initini_ini_1008ef60.h"
 
-void XiAtelBuff_initini_ini_ini_initini_ini(uint32_t pnx_entry, struct o_1008ef60_1 *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t machine_ebx, uintptr_t machine_edi, struct o_1008ef60_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t XiAtelBuff_initini_ini_ini_initini_ini(uint32_t pnx_entry, struct o_1008ef60_1 *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t machine_ebx, uintptr_t machine_edi, struct o_1008ef60_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -488,7 +488,7 @@ E_1008ef8d:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return;
+    return t7;
 L_1008efc5:;
 E_1008efc5:;
     if ((uint32_t)eax >= 4u)
@@ -579,7 +579,7 @@ E_1008f1c0:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return;
+    return eax;
 L_1008f0a2:;
 E_1008f0a2:;
     if ((((uint32_t)self->f_120 >> 8u) & 2u) == 0u)
@@ -663,4 +663,4 @@ E_1008f12f:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_initini_ini_ini_initini_ini(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a9) XiAtelBuff_initini_ini_ini_initini_ini(((a0) == 0x1008ef77u ? 1u : (a0) == 0x1008ef7cu ? 2u : (a0) == 0x1008ef80u ? 3u : (a0) == 0x1008ef8du ? 4u : (a0) == 0x1008efc5u ? 5u : (a0) == 0x1008efceu ? 6u : (a0) == 0x1008efdcu ? 7u : (a0) == 0x1008efe4u ? 8u : (a0) == 0x1008f006u ? 9u : (a0) == 0x1008f016u ? 10u : (a0) == 0x1008f04cu ? 11u : (a0) == 0x1008f051u ? 12u : (a0) == 0x1008f062u ? 13u : (a0) == 0x1008f079u ? 14u : (a0) == 0x1008f09du ? 15u : (a0) == 0x1008f0a2u ? 16u : (a0) == 0x1008f0b1u ? 17u : (a0) == 0x1008f0b6u ? 18u : (a0) == 0x1008f0c8u ? 19u : (a0) == 0x1008f0d6u ? 20u : (a0) == 0x1008f0e6u ? 21u : (a0) == 0x1008f102u ? 22u : (a0) == 0x1008f110u ? 23u : (a0) == 0x1008f12fu ? 24u : (a0) == 0x1008f16du ? 25u : (a0) == 0x1008f184u ? 26u : (a0) == 0x1008f1a8u ? 27u : (a0) == 0x1008f1c0u ? 28u : 0u), (struct o_1008ef60_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_1008ef60_1 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define XiAtelBuff_initini_ini_ini_initini_ini(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a9) XiAtelBuff_initini_ini_ini_initini_ini(((a0) == 0x1008ef77u ? 1u : (a0) == 0x1008ef7cu ? 2u : (a0) == 0x1008ef80u ? 3u : (a0) == 0x1008ef8du ? 4u : (a0) == 0x1008efc5u ? 5u : (a0) == 0x1008efceu ? 6u : (a0) == 0x1008efdcu ? 7u : (a0) == 0x1008efe4u ? 8u : (a0) == 0x1008f006u ? 9u : (a0) == 0x1008f016u ? 10u : (a0) == 0x1008f04cu ? 11u : (a0) == 0x1008f051u ? 12u : (a0) == 0x1008f062u ? 13u : (a0) == 0x1008f079u ? 14u : (a0) == 0x1008f09du ? 15u : (a0) == 0x1008f0a2u ? 16u : (a0) == 0x1008f0b1u ? 17u : (a0) == 0x1008f0b6u ? 18u : (a0) == 0x1008f0c8u ? 19u : (a0) == 0x1008f0d6u ? 20u : (a0) == 0x1008f0e6u ? 21u : (a0) == 0x1008f102u ? 22u : (a0) == 0x1008f110u ? 23u : (a0) == 0x1008f12fu ? 24u : (a0) == 0x1008f16du ? 25u : (a0) == 0x1008f184u ? 26u : (a0) == 0x1008f1a8u ? 27u : (a0) == 0x1008f1c0u ? 28u : 0u), (struct o_1008ef60_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_1008ef60_1 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

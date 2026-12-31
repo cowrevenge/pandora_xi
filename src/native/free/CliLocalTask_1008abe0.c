@@ -15,7 +15,7 @@
 #include "gcZoneSendQueSearch_100fc3c0.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-void CliLocalTask(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CliLocalTask(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -150,7 +150,7 @@ E_1008abfc:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 L_1008ac0d: ;
 E_1008ac0d:
     if ((uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x10482f1eu)) == 1u)
@@ -192,7 +192,7 @@ E_1008ac37:
     case 0x1008adfbu: goto L_1008adfb;
     default: XI_TRAP(0x1008ac37u, "switch");
     }
-    return;
+    return 0;
 L_1008ac3e: ;
 E_1008ac3e:
     t27 = (XI_GLOBAL(uint32_t, 0x104568fcu));
@@ -203,21 +203,21 @@ E_1008ac3e:
     XI_GLOBAL(uint32_t, 0x1035af40u) = (uint32_t)(0u);
 ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    *out_eax = (Camera_SetTargetIfMoved(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t27) + (80))), edi + 4u, edi, esi, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    *out_eax = Camera_SetTargetIfMoved(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t27) + (80))), edi + 4u, edi, esi, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t28 = xi_ld32(XI_PTR(unsigned char *, edi) + (160));
     *out_ebx = 0u;
     *out_eax = (XI_GLOBAL(uint32_t, 0x104568fcu));
     *out_edx = t28;
     t29 = (XI_GLOBAL(uint32_t, 0x104568fcu));
     t30 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (80));
-    t31 = (Camera_PlaceRelativeToActor(0u, XI_CAST(unsigned char *, t30), 0x1035af40u, t28, in_ebx, edi, edx, esi, in_fswx, in_ebx, esi, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t31 = Camera_PlaceRelativeToActor(0u, XI_CAST(unsigned char *, t30), 0x1035af40u, t28, in_ebx, edi, edx, esi, in_fswx, in_ebx, esi, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t32 = (*out_ecx);
     t33 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x104804c8u) = (uint32_t)(0x3cu);
 ;
     *out_ecx = t32;
     *out_edx = t33;
-    t34 = (YmScheduler_LoadAndExecute(0x78b8u, 0x30696466u, 0u, 0u, 0x3cu, ebp, 0u, edi, edx, esi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t34 = YmScheduler_LoadAndExecute(0u, 0x3cu, 0x78b8u, 0x30696466u, 0u, ebp, 0u, edi, edx, esi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t35 = (*out_ecx);
     t36 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x104807f3u) = (uint8_t)(2u);
@@ -237,7 +237,7 @@ E_1008accf:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t37 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x5eu, 0u, 0u, (*out_ecx), edi, edx, edx, 0x5eu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t37 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_ecx), edi, edx, edx, 0x5eu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t38 = (*out_ecx);
     t39 = (*out_edx);
     if (t37 == 0u)
@@ -272,12 +272,12 @@ E_1008ad24:
     *out_eax = (XI_GLOBAL(uint32_t, 0x104568fcu));
     t46 = (XI_GLOBAL(uint32_t, 0x104568fcu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t47 = (YmCameraManager_GetCameraPos(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t46) + (80))), 0x1035af40u, ebp, edi, edx, esi, edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t47 = YmCameraManager_GetCameraPos(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t46) + (80))), 0x1035af40u, ebp, edi, edx, esi, edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return t47;
 L_1008ad3c: ;
 E_1008ad3c:
     if (!(xi_ld32(XI_PTR(unsigned char *, edi) + (288)) >> 9u & 1u)) goto L_1008aea0;
@@ -288,19 +288,19 @@ E_1008ad4e:
     *out_eax = eax;
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t13 = (YmSoundElem_SetZoneVolume(0x3f800000u, edx, (pnx_esp - 0x8u), 0x3f800000u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t13 = YmSoundElem_SetZoneVolume(0x3f800000u, edx, (pnx_esp - 0x8u), 0x3f800000u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     *out_ecx = t14;
     *out_edx = t15;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t16 = (CMoTask_CreateMode2(0u, 0x3f800000u, 0x1eu, edx, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t16 = CMoTask_CreateMode2(0u, 0x3f800000u, 0x1eu, edx, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t17 = (*out_ecx);
     t18 = (*out_edx);
     *out_ecx = t17;
     *out_edx = t18;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t19 = (CMoTask_CreateMode1(0u, 0x3f800000u, 0x1eu, edx, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t19 = CMoTask_CreateMode1(0u, 0x3f800000u, 0x1eu, edx, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t20 = (*out_ecx);
     t21 = (*out_edx);
     if (ebp == 0u)
@@ -336,21 +336,21 @@ E_1008ad99:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 L_1008ada5: ;
 E_1008ada5:
     XI_GLOBAL(uint32_t, 0x104804c8u) = (uint32_t)(0x3cu);
 ;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t26 = (YmScheduler_LoadAndExecute(0x78b8u, 0x30696466u, 0u, 0u, 0x3cu, ebp, 0u, edi, edx, esi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t26 = YmScheduler_LoadAndExecute(0u, 0x3cu, 0x78b8u, 0x30696466u, 0u, ebp, 0u, edi, edx, esi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     XI_GLOBAL(uint8_t, 0x104807f3u) = (uint8_t)(2u);
 ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return t26;
 L_1008add1: ;
 E_1008add1:
     *out_ecx = ecx;
@@ -379,31 +379,31 @@ E_1008adef:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 L_1008adfb: ;
 E_1008adfb:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t5 = (YmScheduler_LoadAndKill(0x78b8u, 0x30696466u, 0u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
+    t5 = YmScheduler_LoadAndKill(0u, 0x78b8u, 0x30696466u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     XI_GLOBAL(uint8_t, 0x104807f3u) = (uint8_t)(0u);
 ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return t5;
 L_1008ae1a: ;
 E_1008ae1a:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t48 = (YmScheduler_LoadAndKill(0x78b8u, 0x306f6466u, 0u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
+    t48 = YmScheduler_LoadAndKill(0u, 0x78b8u, 0x306f6466u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     XI_GLOBAL(uint8_t, 0x10482f1eu) = (uint8_t)(0u);
 ;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return t48;
 L_1008ae39: ;
 E_1008ae39:
     *out_ecx = ecx;
@@ -432,31 +432,31 @@ E_1008ae53:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 L_1008ae5f: ;
 E_1008ae5f:
     *out_eax = eax;
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t56 = (YmSoundElem_SetZoneVolume(0x3f800000u, edx, (pnx_esp - 0x8u), 0x3f800000u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t56 = YmSoundElem_SetZoneVolume(0x3f800000u, edx, (pnx_esp - 0x8u), 0x3f800000u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t57 = (*out_ecx);
     t58 = (*out_edx);
     *out_ecx = t57;
     *out_edx = t58;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t59 = (CMoTask_CreateMode2(0u, 0u, 0x1eu, edx, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t59 = CMoTask_CreateMode2(0u, 0u, 0x1eu, edx, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t60 = (*out_ecx);
     t61 = (*out_edx);
     *out_ecx = t60;
     *out_edx = t61;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t62 = (CMoTask_CreateMode1(0u, 0u, 0x1eu, edx, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t62 = CMoTask_CreateMode1(0u, 0u, 0x1eu, edx, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t63 = (*out_ecx);
     t64 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x1047d69cu) = (uint32_t)(0x3cu);
 ;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t65 = (YmScheduler_LoadAndExecute(0x78b8u, 0x306f6466u, 0u, 0u, 0x3cu, ebp, 0u, edi, edx, esi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t65 = YmScheduler_LoadAndExecute(0u, 0x3cu, 0x78b8u, 0x306f6466u, 0u, ebp, 0u, edi, edx, esi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     XI_GLOBAL(uint8_t, 0x10482f1eu) = (uint8_t)(2u);
 ;
     eax = t65;
@@ -466,5 +466,5 @@ E_1008aea0:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return;
+    return eax;
 }

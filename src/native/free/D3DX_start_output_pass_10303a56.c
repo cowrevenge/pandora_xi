@@ -14,7 +14,7 @@
 extern uintptr_t D3DX_smoothing_ok(uintptr_t, uintptr_t, uintptr_t *);
 #define D3DX_smoothing_ok(sp, ...) (D3DX_smoothing_ok)(__VA_ARGS__)
 #endif
-void D3DX_start_output_pass(uint32_t pnx_entry, struct o_10303a56_1 *arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct x_CTkEquip *machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t D3DX_start_output_pass(uint32_t pnx_entry, struct o_10303a56_1 *arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct x_CTkEquip *machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -122,7 +122,7 @@ E_10303a56:;
             goto L_10303a80;
         }
     E_10303a77:;
-        ((struct o_102613c0_v66 *)edi)->f_c = (uintptr_t)c_10303539;
+        ((struct o_101630e0_0 *)edi)->f_c = (uintptr_t)c_10303539;
     }
 L_10303a87:;
 E_10303a87:;
@@ -131,10 +131,10 @@ E_10303a87:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_10303a80:;
 E_10303a80:;
-    ((struct o_102613c0_v66 *)edi)->f_c = (uintptr_t)c_103032f0;
+    ((struct o_101630e0_0 *)edi)->f_c = (uintptr_t)c_103032f0;
     goto L_10303a87;
 }
 

@@ -6,12 +6,12 @@
 #ifdef XI_JUDGE32
 #include "Cell_DrawFirstStretched_10120000.h"
 #ifdef XI_STACK
-#define Cell_DrawFirstStretched(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17) (Cell_DrawFirstStretched)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17))
+#define Cell_DrawFirstStretched(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17) ((uintptr_t)(uint32_t)(Cell_DrawFirstStretched)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17)))
 #else
-#define Cell_DrawFirstStretched(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17) (Cell_DrawFirstStretched)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17))
+#define Cell_DrawFirstStretched(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17) ((uintptr_t)(uint32_t)(Cell_DrawFirstStretched)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17)))
 #endif
 #else
-extern void Cell_DrawFirstStretched(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+extern uintptr_t Cell_DrawFirstStretched(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define Cell_DrawFirstStretched(sp, ...) (Cell_DrawFirstStretched)(__VA_ARGS__)
 #endif
 /* not converted yet: Menu_GetGlobalTableEntry */
@@ -28,7 +28,7 @@ extern void Menu_GetGlobalTableEntry(uintptr_t, uintptr_t *);
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-uint32_t KaWindow_Draw(struct o_10234ab0_0 *self, uint32_t arg4, uintptr_t arg5, uint32_t arg6, uint32_t arg2, uint32_t arg3, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t arg_0x4, float arg_0xc, float arg_0x10, uint32_t arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t KaWindow_Draw(struct o_10234ab0_0 *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t arg_0x4, float arg_0xc, float arg_0x10, uintptr_t arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -41,7 +41,7 @@ uint32_t KaWindow_Draw(struct o_10234ab0_0 *self, uint32_t arg4, uintptr_t arg5,
     uintptr_t edx = in_edx;
     uint32_t t1;
     uint32_t t10;
-    struct o_10220cf0_r *t11;
+    struct o_10003710_t3 *t11;
     uintptr_t t12;
     uint32_t t13;
     uint32_t t14;
@@ -49,22 +49,22 @@ uint32_t KaWindow_Draw(struct o_10234ab0_0 *self, uint32_t arg4, uintptr_t arg5,
     uintptr_t t16;
     uint32_t t17;
     uint32_t t18;
-    struct o_10220cf0_r *t19;
+    struct o_10003710_t3 *t19;
     uint32_t t20;
     uintptr_t t21;
     uintptr_t t22;
-    struct o_10220cf0_r *t23;
+    struct o_10003710_t3 *t23;
     uint32_t t24;
     uint32_t t25;
     uintptr_t t26;
     uintptr_t t27;
     uint32_t t28;
-    struct o_10220cf0_r *t29;
+    struct o_10003710_t3 *t29;
     uint32_t t3;
     uintptr_t t30;
     uintptr_t t31;
     uintptr_t t32;
-    struct o_10220cf0_r *t33;
+    struct o_10003710_t3 *t33;
     uintptr_t t34;
     uint32_t t35;
     uintptr_t t36;
@@ -72,18 +72,18 @@ uint32_t KaWindow_Draw(struct o_10234ab0_0 *self, uint32_t arg4, uintptr_t arg5,
     uint32_t t38;
     uint32_t t39;
     uint32_t t4;
-    struct o_10220cf0_r *t40;
+    struct o_10003710_t3 *t40;
     uintptr_t t41;
     uintptr_t t42;
-    struct o_10220cf0_r *t43;
+    struct o_10003710_t3 *t43;
     uint32_t t44;
     uintptr_t t45;
     uintptr_t t46;
-    struct o_10220cf0_r *t47;
+    struct o_10003710_t3 *t47;
     uintptr_t t48;
     uintptr_t t49;
     uint32_t t5;
-    struct o_10220cf0_r *t50;
+    struct o_10003710_t3 *t50;
     uint32_t t51;
     uint32_t t52;
     uint32_t t7;
@@ -104,17 +104,17 @@ uint32_t KaWindow_Draw(struct o_10234ab0_0 *self, uint32_t arg4, uintptr_t arg5,
     t8 = (uint32_t)(*out_ecx);
     t9 = (uint32_t)(*out_edx);
     t10 = (-(self->f_8 != 0u)) & 9u;
-    t11 = (Menu_GetGlobalTableEntry(t10, &pnx_callee_eax), ((struct o_10220cf0_r *)pnx_callee_eax));
+    t11 = (Menu_GetGlobalTableEntry(t10, &pnx_callee_eax), ((struct o_10003710_t3 *)pnx_callee_eax));
     t12 = self->f_4;
     *out_ebx = arg5;
     *out_edx = self->f_0;
     t13 = self->f_0;
-    t14 = (Cell_DrawFirstStretched(-48, (uintptr_t)t11, t3, t7, 0u, 0u, t13, t12, arg3, arg4, arg5, arg6, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    t14 = ((uint32_t)Cell_DrawFirstStretched(-72, (uintptr_t)t11, 0u, t13, t12, arg3, arg4, arg5, arg6, 0u, t3, t7, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
     t15 = (*out_ecx);
     t16 = (*out_edx);
-    if (arg_0x1c != 0u)
+    if (arg_0x1c != 0)
     {
-        eax = (t14 & 0xffffff00u) | arg_0x1c;
+        eax = (t14 & 0xffffff00u) | (uint32_t)arg_0x1c;
     }
     else
     {
@@ -126,19 +126,19 @@ uint32_t KaWindow_Draw(struct o_10234ab0_0 *self, uint32_t arg4, uintptr_t arg5,
         arg_0x4 = t17;
         t18 = self->f_0 - 0x30u;
         arg_0x1c = t18;
-        t19 = (Menu_GetGlobalTableEntry(2u, &pnx_callee_eax), ((struct o_10220cf0_r *)pnx_callee_eax));
-        t20 = arg_0x1c;
+        t19 = (Menu_GetGlobalTableEntry(2u, &pnx_callee_eax), ((struct o_10003710_t3 *)pnx_callee_eax));
+        t20 = (uint32_t)arg_0x1c;
         *out_ebx = arg5;
         *out_edx = arg3;
-        (Cell_DrawFirstStretched(-72, (uintptr_t)t19, edi, ebp, 0x18u, 0u, t20, 5u, arg3, arg4, arg5, 0u, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        ((uint32_t)Cell_DrawFirstStretched(-72, (uintptr_t)t19, 0u, t20, 5u, arg3, arg4, arg5, 0u, 0u, edi, ebp, 0x18u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t21 = (*out_ecx);
         t22 = (*out_edx);
-        t23 = (Menu_GetGlobalTableEntry(7u, &pnx_callee_eax), ((struct o_10220cf0_r *)pnx_callee_eax));
-        t24 = arg_0x1c;
+        t23 = (Menu_GetGlobalTableEntry(7u, &pnx_callee_eax), ((struct o_10003710_t3 *)pnx_callee_eax));
+        t24 = (uint32_t)arg_0x1c;
         t25 = (uint32_t)arg_0x4;
         *out_ebx = arg5;
         *out_edx = t24;
-        (Cell_DrawFirstStretched(-72, (uintptr_t)t23, edi, ebp, 0x18u, t25, t24, 5u, arg3, arg4, arg5, 0u, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        ((uint32_t)Cell_DrawFirstStretched(-72, (uintptr_t)t23, t25, t24, 5u, arg3, arg4, arg5, 0u, 0u, edi, ebp, 0x18u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t26 = (*out_ecx);
         t27 = (*out_edx);
         if (self->f_4 <= 0x30u)
@@ -153,19 +153,19 @@ uint32_t KaWindow_Draw(struct o_10234ab0_0 *self, uint32_t arg4, uintptr_t arg5,
             t28 = self->f_0 - 5u;
             arg_0x1c = t28;
             arg_0x4 = (uint32_t)(eax - 0x30u);
-            t29 = (Menu_GetGlobalTableEntry(4u, &pnx_callee_eax), ((struct o_10220cf0_r *)pnx_callee_eax));
+            t29 = (Menu_GetGlobalTableEntry(4u, &pnx_callee_eax), ((struct o_10003710_t3 *)pnx_callee_eax));
             t30 = (uint32_t)arg_0x4;
             *out_ebx = arg5;
             *out_edx = t30;
-            (Cell_DrawFirstStretched(-72, (uintptr_t)t29, edi, ebp, 0u, 0x18u, 5u, t30, arg3, arg4, arg5, 0u, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+            ((uint32_t)Cell_DrawFirstStretched(-72, (uintptr_t)t29, 0x18u, 5u, t30, arg3, arg4, arg5, 0u, 0u, edi, ebp, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t31 = (*out_ecx);
             t32 = (*out_edx);
-            t33 = (Menu_GetGlobalTableEntry(5u, &pnx_callee_eax), ((struct o_10220cf0_r *)pnx_callee_eax));
+            t33 = (Menu_GetGlobalTableEntry(5u, &pnx_callee_eax), ((struct o_10003710_t3 *)pnx_callee_eax));
             t34 = (uint32_t)arg_0x4;
-            t35 = arg_0x1c;
+            t35 = (uint32_t)arg_0x1c;
             *out_ebx = arg5;
             *out_edx = t35;
-            (Cell_DrawFirstStretched(-72, (uintptr_t)t33, edi, ebp, t35, 0x18u, 5u, t34, arg3, arg4, arg5, 0u, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+            ((uint32_t)Cell_DrawFirstStretched(-72, (uintptr_t)t33, 0x18u, 5u, t34, arg3, arg4, arg5, 0u, 0u, edi, ebp, t35, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t36 = (*out_ecx);
             t37 = (*out_edx);
             ecx = t36;
@@ -174,29 +174,29 @@ uint32_t KaWindow_Draw(struct o_10234ab0_0 *self, uint32_t arg4, uintptr_t arg5,
         t38 = self->f_0 - 0x18u;
         t39 = self->f_4;
         arg_0x1c = t38;
-        t40 = (Menu_GetGlobalTableEntry(1u, &pnx_callee_eax), ((struct o_10220cf0_r *)pnx_callee_eax));
+        t40 = (Menu_GetGlobalTableEntry(1u, &pnx_callee_eax), ((struct o_10003710_t3 *)pnx_callee_eax));
         *out_ebx = arg5;
         *out_edx = arg3;
-        (Cell_DrawFirstStretched(-72, (uintptr_t)t40, edi, ebp, 0u, 0u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        ((uint32_t)Cell_DrawFirstStretched(-72, (uintptr_t)t40, 0u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, edi, ebp, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t41 = (*out_ecx);
         t42 = (*out_edx);
-        t43 = (Menu_GetGlobalTableEntry(3u, &pnx_callee_eax), ((struct o_10220cf0_r *)pnx_callee_eax));
-        t44 = arg_0x1c;
+        t43 = (Menu_GetGlobalTableEntry(3u, &pnx_callee_eax), ((struct o_10003710_t3 *)pnx_callee_eax));
+        t44 = (uint32_t)arg_0x1c;
         *out_ebx = arg5;
         *out_edx = arg3;
-        (Cell_DrawFirstStretched(-72, (uintptr_t)t43, edi, ebp, t44, 0u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        ((uint32_t)Cell_DrawFirstStretched(-72, (uintptr_t)t43, 0u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, edi, ebp, t44, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t45 = (*out_ecx);
         t46 = (*out_edx);
-        t47 = (Menu_GetGlobalTableEntry(6u, &pnx_callee_eax), ((struct o_10220cf0_r *)pnx_callee_eax));
+        t47 = (Menu_GetGlobalTableEntry(6u, &pnx_callee_eax), ((struct o_10003710_t3 *)pnx_callee_eax));
         *out_ebx = arg5;
         *out_edx = arg4;
-        (Cell_DrawFirstStretched(-72, (uintptr_t)t47, edi, ebp, 0u, t39 - 0x18u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        ((uint32_t)Cell_DrawFirstStretched(-72, (uintptr_t)t47, t39 - 0x18u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, edi, ebp, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t48 = (*out_ecx);
         t49 = (*out_edx);
-        t50 = (Menu_GetGlobalTableEntry(8u, &pnx_callee_eax), ((struct o_10220cf0_r *)pnx_callee_eax));
-        t51 = arg_0x1c;
+        t50 = (Menu_GetGlobalTableEntry(8u, &pnx_callee_eax), ((struct o_10003710_t3 *)pnx_callee_eax));
+        t51 = (uint32_t)arg_0x1c;
         *out_ebx = arg5;
-        t52 = (Cell_DrawFirstStretched(-72, (uintptr_t)t50, edi, ebp, t51, t39 - 0x18u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, edx, 0u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        t52 = ((uint32_t)Cell_DrawFirstStretched(-72, (uintptr_t)t50, t39 - 0x18u, 0x18u, 0x18u, arg3, arg4, arg5, 0u, 0u, edi, ebp, t51, edx, 0u, &pnx_callee_eax, out_ecx, out_edx));
         eax = t52;
     }
     *out_ebx = in_ebx;
@@ -208,4 +208,4 @@ uint32_t KaWindow_Draw(struct o_10234ab0_0 *self, uint32_t arg4, uintptr_t arg5,
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaWindow_Draw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a8) KaWindow_Draw((struct o_10234ab0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define KaWindow_Draw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a8) KaWindow_Draw((struct o_10234ab0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

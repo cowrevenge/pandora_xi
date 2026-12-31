@@ -33,7 +33,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xacu);
         xi_st32(pnx_sp0 + (-160), (uint32_t)(0x90u));
         xi_st32(pnx_sp0 + (-164), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-144))));
         xi_st32(pnx_sp0 + (-168), (uint32_t)(0x10361d88u));
-        (TextInputFiles_FileMngSubmitPathKind3((XI_GLOBAL(uint32_t, 0x10662dccu)), 0x10361d88u, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), 0x90u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (TextInputFiles_FileMngSubmitPathKind3((XI_GLOBAL(uint32_t, 0x10662dccu)), 0x10361d88u, 0x10361d88u, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), 0x90u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
     return;
 }

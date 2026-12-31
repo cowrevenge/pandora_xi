@@ -14,7 +14,7 @@
 extern uintptr_t TextInputFiles_ForwardOrExit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define TextInputFiles_ForwardOrExit(sp, ...) (TextInputFiles_ForwardOrExit)(__VA_ARGS__)
 #endif
-void TextInputFiles_SubmitFileOrExit(struct o_1003c740_0 *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void TextInputFiles_SubmitFileOrExit(struct o_101c5a40_0 *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -22,7 +22,7 @@ void TextInputFiles_SubmitFileOrExit(struct o_1003c740_0 *param_1, uintptr_t par
     *out_eax = param_3;
     *out_edx = param_4;
     uintptr_t iVar1;
-    iVar1 = TextInputFiles_ForwardOrExit(-20, 0x0u, 0u, (*out_ecx), param_1->f_4, param_2, param_4, param_3, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+    iVar1 = TextInputFiles_ForwardOrExit(-20, 0x0u, (uintptr_t)((struct o_10160ca0_3 *)(*out_ecx)), param_3, param_1->f_10, param_2, param_4, param_3, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
     *out_eax = (uint32_t)((-1) < (uint32_t)iVar1);
     return;
 }
@@ -30,4 +30,4 @@ void TextInputFiles_SubmitFileOrExit(struct o_1003c740_0 *param_1, uintptr_t par
 #undef TextInputFiles_ForwardOrExit
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_SubmitFileOrExit(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) TextInputFiles_SubmitFileOrExit((struct o_1003c740_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define TextInputFiles_SubmitFileOrExit(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) TextInputFiles_SubmitFileOrExit((struct o_101c5a40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

@@ -30,7 +30,7 @@ uint32_t CBaseRenderer_StopStreaming(struct o_1025f660_0 *self, uint32_t in_edi,
     uintptr_t t11;
     uint32_t t2;
     uintptr_t t3;
-    struct o_100cd3d0_v24 *t4;
+    struct o_10026990_v90 *t4;
     uintptr_t t5;
     uint32_t t6;
     uint32_t t7;

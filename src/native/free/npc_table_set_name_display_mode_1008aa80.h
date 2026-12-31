@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void npc_table_set_name_display_mode(uintptr_t arg1, uintptr_t arg2);
+uint32_t npc_table_set_name_display_mode(uintptr_t arg1, uintptr_t arg2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
 #define npc_table_set_name_display_mode(a0, a1) npc_table_set_name_display_mode((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
 #endif

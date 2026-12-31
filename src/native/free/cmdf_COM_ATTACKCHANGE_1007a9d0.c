@@ -35,22 +35,22 @@ void cmdf_COM_ATTACKCHANGE(uint32_t param_1, uint32_t param_2, uint32_t param_3,
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     *out_eax = g_103551e0;
-    uintptr_t iVar1;
-    struct x_CTkInputCtrl *iVar2;
-    struct o_1007a9d0_v22 *piVar3;
-    uint32_t iVar4;
-    piVar3 = ((struct o_1007a9d0_v22 *)SeekIdByString(-20, 0x0u, 0u, (*out_ecx), ((struct o_100799d0_v0 *)g_103551e0)->f_4, 1, 0, 0, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, ((struct o_100799d0_v0 *)g_103551e0)->f_4, 1, 0, (*out_ecx)));
+    uint32_t iVar1;
+    uintptr_t iVar2;
+    struct o_1007a150_v29 *piVar3;
+    uintptr_t iVar4;
+    piVar3 = ((struct o_1007a150_v29 *)SeekIdByString(-28, 0x0u, (uintptr_t)((struct x_CTkInputCtrl *)(*out_ecx)), 0u, (uintptr_t)((struct x_CTkInputCtrl *)(*out_ecx)), 1, 0, 0, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)((struct x_CTkInputCtrl *)(*out_ecx)), 1, 0, 0u));
     if (piVar3 != 0)
     {
         iVar1 = piVar3->f_4;
         iVar2 = piVar3->f_0;
-        iVar4 = ((XI_AT(-24) send_0x01A_action_wrapper((uintptr_t)iVar2, iVar1, 0xf, 0, 0, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+        iVar4 = ((XI_AT(-32) send_0x01A_action_wrapper(iVar2, iVar1, 0xf, 0, 0, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
         if (((iVar4 == 0) && (g_1057876c != 0)) && (iVar2 != 0))
         {
-            CKaTarget_CheckValidChar(-20, (uintptr_t)iVar2, iVar1, 0, 0, 0u, 0, 0u, 0, iVar1);
+            CKaTarget_CheckValidChar(-28, (uintptr_t)((struct x_CTkInputCtrl *)(*out_ecx)), 0, iVar2, 0, 0u, iVar2, 0u, 0, 0);
         }
     }
     *out_eax = param_3;

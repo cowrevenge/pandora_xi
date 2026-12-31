@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "DmsgText_Append_10259120.h"
 
-uintptr_t DmsgText_Append(struct o_10259120_0 *self, struct o_10018310_3 *arg1, uintptr_t *out_edx)
+uintptr_t DmsgText_Append(struct o_10259120_0 *self, struct o_1001b0f0_6 *arg1, uintptr_t *out_edx)
 {
     uintptr_t eax = 0u;
     if (self->f_8 == 0)
@@ -21,4 +21,4 @@ L_10259134:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_Append(a0, a1, a2) ((uint32_t)(uintptr_t)DmsgText_Append((struct o_10259120_0 *)(uintptr_t)(a0), (struct o_10018310_3 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))
+#define DmsgText_Append(a0, a1, a2) ((uint32_t)(uintptr_t)DmsgText_Append((struct o_10259120_0 *)(uintptr_t)(a0), (struct o_1001b0f0_6 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

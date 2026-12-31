@@ -20,8 +20,8 @@ void sqinSkinPrint(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uin
     uintptr_t pnx_callee_ecx = 0u;
     if (param_1 != 0)
     {
-        *out_eax = sq_debug_printf(-8, (uintptr_t)(&g_103bc390), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bc390));
-        *out_eax = sq_debug_printf(-12, (uintptr_t)(&g_103bc368), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bc368));
+        *out_eax = sq_debug_printf(-12, (uintptr_t)(&g_103bc390), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bc390));
+        *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103bc368), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bc368));
     }
     return;
 }

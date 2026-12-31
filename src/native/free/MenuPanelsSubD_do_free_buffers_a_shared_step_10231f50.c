@@ -83,7 +83,7 @@ uint32_t MenuPanelsSubD_do_free_buffers_a_shared_step(unsigned char *self, uint3
      * The self word at [(uint32_t)(pnx_sp0_src + (uint32_t)(-4))] is leftover from the initial push ecx and is
      * popped by the final add esp, 0x18.
      */
-    (MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step(r1, v6c, 0x100u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_esp - 0x18u)), 0u);
+    (MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), r1, v6c, 0x100u, (pnx_sp0_src - 0x1cu)), 0u);
 
     /*
      * After the second callee returns, esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)).

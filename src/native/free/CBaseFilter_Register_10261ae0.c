@@ -100,7 +100,7 @@ E_10261b22:
         xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(esi));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        AMovieSetupRegisterFilter(XI_CAST(unsigned char *, arg1), esi, arg1, 1u, 0u, esi, (pnx_esp - 0x10u), esi, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+        AMovieSetupRegisterFilter(XI_CAST(unsigned char *, arg1), arg1, arg1, 1u, 0u, esi, (pnx_esp - 0x10u), esi, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
         t10 = (*out_ecx);
         xi_st32(pnx_sp0 + (-8), (uint32_t)(arg1));
         *out_eax = arg1;

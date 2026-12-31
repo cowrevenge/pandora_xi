@@ -24,10 +24,10 @@ void sqmoKeyChannelNew(struct o_10295c20_0 *arg1, uintptr_t arg2, uintptr_t in_d
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t t1;
-    arg1->a_0[0].f_28 = arg2;
+    arg1->a_0[10] = arg2;
     *out_eax = (uint32_t)arg2 << 2u;
-    t1 = ((uint32_t)sqMemPoolAlloc(-20, 0x0u, 1u, (uint32_t)arg2 << 2u, (uintptr_t)(&g_103bb964), 0x11eu, in_df, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
-    arg1->a_0[0].f_2c = t1;
+    t1 = ((uint32_t)sqMemPoolAlloc(-24, 0x0u, 0x11eu, 1u, (uint32_t)arg2 << 2u, (uintptr_t)(&g_103bb964), in_df, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    arg1->a_0[11] = t1;
     return;
 }
 

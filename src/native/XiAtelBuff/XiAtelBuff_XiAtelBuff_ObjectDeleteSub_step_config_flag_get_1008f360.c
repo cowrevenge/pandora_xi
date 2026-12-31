@@ -7,7 +7,7 @@
 #include "XiAtelBuff_XiAtelBuff_ObjectDeleteSub_step_config_flag_get_step_call_helper_for_DrawPet_1008f500.h"
 #include "XiAtelBuff_fn_1009aec0_1009aec0.h"
 
-void XiAtelBuff_XiAtelBuff_ObjectDeleteSub_step_config_flag_get(uint32_t pnx_entry, struct XiAtelBuff *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiAtelBuff_XiAtelBuff_ObjectDeleteSub_step_config_flag_get(uint32_t pnx_entry, struct XiAtelBuff *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -196,7 +196,7 @@ E_1008f42b:
                         *out_ebx = ebx;
                         *out_eax = eax;
                         pnx_esp = pnx_sp0_src - 0x28u;
-                        t16 = XiAtelBuff_XiAtelBuff_ObjectDeleteSub_step_config_flag_get_step_call_helper_for_DrawPet(0u, ebx, eax, t15, t14, in_edi, t15, esi, in_zf, in_ebp, ebx, in_edi, esi, (pnx_esp - 0x14u), ebx, t15, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                        t16 = XiAtelBuff_XiAtelBuff_ObjectDeleteSub_step_config_flag_get_step_call_helper_for_DrawPet(0u, t14, eax, in_ebp, ebx, in_edi, t15, esi, in_zf, in_ebp, ebx, in_edi, esi, (pnx_esp - 0x14u), ebx, t15, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                         t17 = (*out_edx);
                         if ((uint8_t)t16 != 0u)
                         {
@@ -254,5 +254,5 @@ E_1008f4eb:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return;
+    return eax;
 }

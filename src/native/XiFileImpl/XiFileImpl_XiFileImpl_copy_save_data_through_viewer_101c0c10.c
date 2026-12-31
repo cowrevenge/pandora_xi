@@ -303,7 +303,7 @@ E_101c0d5e:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x33cu;
-    t25 = fn_101c3e40(0u, arg1, 0x24u, (uint32_t)(pnx_sp0_src + (uint32_t)(-796)), 1u, in_ebp, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx));
+    t25 = fn_101c3e40(0u, 1u, arg1, 0x24u, (uint32_t)(pnx_sp0_src + (uint32_t)(-796)), in_ebp, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx));
     t26 = (*out_ecx);
     t27 = (*out_edx);
     eax = t25;
@@ -363,7 +363,7 @@ E_101c0dcf:
         *out_ebx = ebx;
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-796));
         pnx_esp = pnx_sp0_src - 0x33cu;
-        *out_eax = (XiFileImpl_XiFileImpl_debug_printf(ecx, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        *out_eax = (XiFileImpl_XiFileImpl_debug_printf(0x1034f7e0u, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t35 = (*out_edx);
         edx = t35;
 E_101c0de5:

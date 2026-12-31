@@ -94,7 +94,7 @@ double d10;
         *out_ebx = (uint32_t)(uintptr_t)(self);
         *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
-        (YmCameraManager_GetOwnViewCamera(0u, (*out_ecx), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), in_ebp, in_ebx, edi, (*out_edx), esi, in_fswx, in_ebp, in_ebx, edi, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        (YmCameraManager_GetOwnViewCamera(0u, (*out_ecx), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), in_ebp, in_ebx, edi, (*out_edx), esi, in_fswx, in_ebp, in_ebx, edi, (pnx_sp0_src - 0x40u), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t1 = (*out_edx);
         xi_st32(pnx_sp0 + (-64), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u));
         xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));

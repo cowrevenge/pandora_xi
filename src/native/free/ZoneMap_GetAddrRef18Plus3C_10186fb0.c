@@ -4,7 +4,7 @@
 
 void ZoneMap_GetAddrRef18Plus3C(struct o_10186f40_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->a_0[6].f_0 + 0x3c;
+    *out_eax = param_1->a_0[6] + 0x3c;
     return;
 }
 

@@ -15,7 +15,7 @@ uintptr_t XiAtelMess_XiAtelMess_MesDecode_inner_step_c(uintptr_t arg_0x4)
     }
     uintptr_t arg = (uint32_t)((int32_t)((int16_t)((uint32_t)arg_0x4)));
     arg_0x4 = arg;
-    return (XI_AT(-8) YkWndListItem_do_reset_thunk_a((struct o_10160e40_0 *)self, arg, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx));
+    return (XI_AT(-8) YkWndListItem_do_reset_thunk_a((struct o_10161070_0 *)self, arg, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx));
     return 0u;
 }
 

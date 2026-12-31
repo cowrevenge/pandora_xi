@@ -18,7 +18,7 @@ void KaListBox_free_buffers(struct o_10221a30_0 *self, uintptr_t in_edx, uintptr
     uintptr_t t6;
     uintptr_t t7;
     t1 = self->f_50;
-    *out_eax = (XI_AT(-8) operator_delete(t1, out_eax, out_ecx));
+    *out_eax = (XI_AT(-12) operator_delete(t1, out_eax, out_ecx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     t4 = self->f_20;
@@ -42,7 +42,7 @@ void KaListBox_free_buffers(struct o_10221a30_0 *self, uintptr_t in_edx, uintptr
     }
     self->f_44 = 0u;
     *out_edx = edx;
-    *out_eax = ((XI_AT(-24) KaMenuMagicSel_fn_10221900((uintptr_t)self, 0u, 0u, 0, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
+    *out_eax = ((XI_AT(-24) KaMenuMagicSel_fn_10221900(0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
     t7 = (*out_edx);
     *out_edx = t7;
     return;

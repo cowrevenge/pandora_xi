@@ -17,9 +17,9 @@ extern uintptr_t Mem_AllocFromArea(uintptr_t, uintptr_t, uintptr_t, uintptr_t, u
 /* not converted yet: YmTask_fn_100748f0 */
 #ifdef XI_JUDGE32
 #include "YmTask_fn_100748f0_100748f0.h"
-#define YmTask_fn_100748f0(a0, a1, a2) (YmTask_fn_100748f0)((struct YmTask *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
+#define YmTask_fn_100748f0(a0, a1, a2) ((uintptr_t)(uint32_t)(YmTask_fn_100748f0)((struct YmTask *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
 #else
-extern void YmTask_fn_100748f0(uintptr_t, uintptr_t, uintptr_t *);
+extern uintptr_t YmTask_fn_100748f0(uintptr_t, uintptr_t, uintptr_t *);
 #endif
 uintptr_t YmMcb_create_element_sized(uint32_t pnx_entry, uintptr_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
@@ -61,7 +61,7 @@ E_1005e040:;
     eax = t1;
     edx = t2;
 E_1005e04f:;
-    (YmTask_fn_100748f0(eax, edx, out_edx), 0u);
+    ((uint32_t)YmTask_fn_100748f0(eax, edx, out_edx));
     esi = eax;
 E_1005e05b:;
     g_1047d13c = (uint8_t)1u;

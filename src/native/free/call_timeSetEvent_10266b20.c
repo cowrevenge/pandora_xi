@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "call_timeSetEvent_10266b20.h"
 
-void call_timeSetEvent(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg1, uintptr_t arg2, uint32_t arg3)
+void call_timeSetEvent(uint32_t pnx_entry, uintptr_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
     switch (pnx_entry)
     {
@@ -18,4 +18,4 @@ E_10266b3f:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define call_timeSetEvent(a0, a1, a2, a3, a4, a5) call_timeSetEvent(((a0) == 0x10266b3fu ? 1u : 0u), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5))
+#define call_timeSetEvent(a0, a1, a2, a3, a4, a5) call_timeSetEvent(((a0) == 0x10266b3fu ? 1u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void XiEvent_CodeSetUnknownFlagD9(struct o_100b34c0_0 *param_1);
+void XiEvent_CodeSetUnknownFlagD9(struct o_100afee0_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiEvent_CodeSetUnknownFlagD9(a0) XiEvent_CodeSetUnknownFlagD9((struct o_100b34c0_0 *)(uintptr_t)(a0))
+#define XiEvent_CodeSetUnknownFlagD9(a0) XiEvent_CodeSetUnknownFlagD9((struct o_100afee0_0 *)(uintptr_t)(a0))
 #endif

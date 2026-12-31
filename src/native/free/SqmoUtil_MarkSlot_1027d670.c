@@ -21,8 +21,8 @@ void SqmoUtil_MarkSlot(uint8_t *param_1, uintptr_t param_2, uintptr_t param_3, u
     uint32_t iVar1;
     if (((uint32_t)param_3 < 0) || ((uint32_t)param_2 <= (uint32_t)param_3))
     {
-        *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
-        *out_eax = sq_debug_printf(-16, (uintptr_t)(((struct o_103b45b4 *)&g_103b4548.f_6c)), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(((struct o_103b45b4 *)&g_103b4548.f_6c)));
+        *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
+        *out_eax = sq_debug_printf(-36, (uintptr_t)(&g_103b45b4), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b45b4));
     }
     else
     {

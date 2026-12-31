@@ -36,7 +36,7 @@ uint32_t StAvatar_CheckBuffersReady(struct o_10253180_0 *arg1, uint32_t in_edx, 
             t1 = arg1->f_c;
             *out_eax = t1;
             *out_edx = in_edx;
-            t2 = (XiFileManager_fn_101c4a30(-8, eax, &pnx_callee_ecx, out_edx), 0u);
+            t2 = (XiFileManager_fn_101c4a30(-12, eax, &pnx_callee_ecx, out_edx), 0u);
             t3 = (*out_edx);
             if (((uint8_t)t2) == 0u)
             {

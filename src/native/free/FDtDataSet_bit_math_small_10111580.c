@@ -5,7 +5,7 @@
 uint32_t FDtDataSet_bit_math_small(struct o_10111580_0 *self, uint32_t arg1, uintptr_t *out_edx)
 {
     uintptr_t eax;
-    struct o_1010d350_v33 *ecx;
+    struct o_100295a0_0 *ecx;
     uint32_t edx;
     eax = (uintptr_t)self->f_34;
     edx = 0u;

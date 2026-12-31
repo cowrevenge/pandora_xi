@@ -179,7 +179,7 @@ L_1024f2a6: ;
     xi_st32(pnx_sp0 + (-136), (uint32_t)(arg1 + 0x88u));
     xi_st32(pnx_sp0 + (-140), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x78u;
-    (StAvatar_SetFlagsBoth(arg1, arg1 + 0x88u, arg1 + 0x98u, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    (StAvatar_SetFlagsBoth(arg1, arg1 + 0x88u, arg1 + 0x98u, (pnx_sp0_src - 0x90u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     *out_ebx = xi_ld32(pnx_sp0 + (-124));
     *out_esi = xi_ld32(pnx_sp0 + (-120));
     *out_edi = xi_ld32(pnx_sp0 + (-128));
@@ -193,6 +193,6 @@ L_1024f2c4: ;
     xi_st32(pnx_sp0 + (-128), (uint32_t)(0xffffffffu));
     xi_st32(pnx_sp0 + (-132), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x6cu;
-    StAvatar_SetLock((uint32_t)(uintptr_t)(self), arg1, 0xffffffffu, (pnx_esp - 0x28u));
+    StAvatar_SetLock(arg1, 0xffffffffu, 0u, (pnx_sp0_src - 0x88u));
     return;
 }

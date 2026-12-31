@@ -3,7 +3,7 @@
 #include "YkWndItemCtrlPlntSubA_OnKeyDown_102084c0.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 
-void YkWndItemCtrlPlntSubA_OnKeyDown(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
+uint32_t YkWndItemCtrlPlntSubA_OnKeyDown(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -20,7 +20,7 @@ uint32_t t1;
     arg_0x4 = (uint32_t)(t3);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = t2;
-    CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), arg_0x4, arg_0x8, t3, t2, pnx_esp, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)); return;
+    return CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), arg_0x4, arg_0x8, t3, t2, pnx_esp, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));        
 L_102084f0: ;
-    return;
+    return in_eax;
 }

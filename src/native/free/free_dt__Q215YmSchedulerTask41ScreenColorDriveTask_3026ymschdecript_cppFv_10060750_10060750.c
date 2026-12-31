@@ -18,19 +18,19 @@ uintptr_t free_dt__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cp
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
-    uint32_t t10;
+    uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t5;
+    uintptr_t t6;
     uint32_t t7;
     uintptr_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     switch (pnx_entry)
     {
         case 1:
@@ -153,7 +153,7 @@ E_1006076b:;
         goto L_100607c3;
     }
 E_10060773:;
-    t2 = (uint32_t)self->f_44;
+    t2 = self->f_44;
     *out_eax = t2;
     *out_edx = in_edx;
     t3 = (OnMove__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_shared_step(t2), 0u);
@@ -196,10 +196,10 @@ E_10060788:;
         goto L_100607c3;
     }
 E_10060790:;
-    t5 = (uint32_t)self->f_44;
-    *out_eax = (uint32_t)eax;
+    t5 = self->f_44;
+    *out_eax = eax;
     *out_edx = in_edx;
-    t6 = (camera_manager_set_scheduler_caster(t5, out_eax, out_ecx), (uint32_t)(*out_eax));
+    t6 = (camera_manager_set_scheduler_caster(t5, out_eax, out_ecx), (*out_eax));
     t7 = (uint32_t)(*out_edx);
     g_1047bf2c = 0u;
     eax = t6;
@@ -214,10 +214,10 @@ E_100607a5:;
     }
 E_100607ad:;
     t8 = self->f_44;
-    *out_eax = (uint32_t)eax;
+    *out_eax = eax;
     *out_edx = t8;
-    t9 = (camera_manager_set_scheduler_target((uint32_t)t8), 0u);
-    t10 = (uint32_t)(*out_edx);
+    t9 = (camera_manager_set_scheduler_target(t8), 0u);
+    t10 = (*out_edx);
     g_1047bf28 = 0u;
     eax = t9;
     edx = t10;

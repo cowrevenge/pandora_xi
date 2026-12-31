@@ -2,18 +2,18 @@
 #define XI_TYPED
 #include "List_GetTail_1002c7c0.h"
 
-void List_GetTail(uintptr_t param_1, uintptr_t *out_eax)
+void List_GetTail(struct o_1002c7c0_0 *param_1, uintptr_t *out_eax)
 {
-    struct o_1002c7c0_v0 *iVar1;
+    struct o_1002c7c0_0 *iVar1;
     do
     {
-        iVar1 = ((struct o_1002c7c0_v0 *)param_1);
+        iVar1 = param_1;
         if (iVar1 == 0)
         {
             *out_eax = 0;
             return;
         }
-        param_1 = (uintptr_t)iVar1->f_4;
+        param_1 = iVar1->f_4;
     }
     while (iVar1->f_4 != 0);
     *out_eax = (uintptr_t)iVar1;
@@ -21,4 +21,4 @@ void List_GetTail(uintptr_t param_1, uintptr_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define List_GetTail(a0, a1) List_GetTail((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define List_GetTail(a0, a1) List_GetTail((struct o_1002c7c0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

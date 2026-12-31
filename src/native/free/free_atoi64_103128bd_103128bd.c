@@ -142,7 +142,7 @@ E_10312932:
     *out_edx = t7;
     pnx_esp = pnx_sp0_src - 0x14u;
 
-    t8 = free_allmul_10315c20(ebx, ebp, 0xau, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = free_allmul_10315c20(0u, ebx, ebp, 0xau, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     eax = t8;
     edx = t9;

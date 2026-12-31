@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "checkPostBoxCli_bit_math_routine_100f8030.h"
 
-uint32_t checkPostBoxCli_bit_math_routine(struct o_100f7fe0_0 *arg1, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t checkPostBoxCli_bit_math_routine(struct o_100f8030_0 *arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t eax;
     uint32_t ecx;
@@ -47,4 +47,4 @@ L_100f806d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define checkPostBoxCli_bit_math_routine(a0, a1, a2) checkPostBoxCli_bit_math_routine((struct o_100f7fe0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define checkPostBoxCli_bit_math_routine(a0, a1, a2) checkPostBoxCli_bit_math_routine((struct o_100f8030_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

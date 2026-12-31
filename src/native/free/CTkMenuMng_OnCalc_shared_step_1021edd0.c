@@ -3,7 +3,7 @@
 #include "CTkMenuMng_OnCalc_shared_step_1021edd0.h"
 #include "MenuPanels_store_members_indirect_1021ef30.h"
 
-uint32_t CTkMenuMng_OnCalc_shared_step(uint32_t in_eax, uintptr_t *out_edx)
+uint32_t CTkMenuMng_OnCalc_shared_step(uintptr_t in_eax, uintptr_t *out_edx)
 {
     if (g_10666e84 == 0)
     {
@@ -16,4 +16,4 @@ uint32_t CTkMenuMng_OnCalc_shared_step(uint32_t in_eax, uintptr_t *out_edx)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuMng_OnCalc_shared_step(a0, a1) CTkMenuMng_OnCalc_shared_step((a0), (uintptr_t *)(uintptr_t)(a1))
+#define CTkMenuMng_OnCalc_shared_step(a0, a1) CTkMenuMng_OnCalc_shared_step((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

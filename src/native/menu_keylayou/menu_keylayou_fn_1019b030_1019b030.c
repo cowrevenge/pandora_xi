@@ -14,13 +14,13 @@
 #include "menu_fep_fn_1011ba40_1011ba40.h"
 #include "menu_keylayou_fn_1019b6d0_1019b6d0.h"
 
-void menu_keylayou_fn_1019b030(struct menu_keylayou *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_keylayou_fn_1019b030(struct menu_keylayou *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
@@ -90,7 +90,7 @@ uint32_t eax = (*out_eax);
     *out_ebx = 0u;
     *out_eax = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
-    t2 = (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t1, 2u, 3u, eax, in_ebp, 0u, edi, 0u, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t2 = FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t1, 2u, 3u, eax, in_ebp, 0u, edi, 0u, 0u, (pnx_sp0_src - 0x24u), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x19u));
     t3 = (self->field_0x24);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t3));
@@ -100,7 +100,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t5));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(1u));
     *out_ebx = 0u;
-    t6 = (FsGameConfigMenu_do_DrawButtonShape(XI_PTRP(unsigned char *, self), 1u, t5, t4, t3, 0x19u, (pnx_esp - 0x18u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t6 = (FsGameConfigMenu_do_DrawButtonShape(XI_CAST(unsigned char *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), t3, 0x19u, 1u, t5, t4, (pnx_sp0_src - 0x2cu), pnx_callee_st, &pnx_callee_top, 0u), 0u);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(3u));
     t7 = (self->field_0x24);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t7));
@@ -110,7 +110,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t9));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(4u));
     *out_ebx = 0u;
-    t10 = (FsGameConfigMenu_do_DrawButtonShape(XI_PTRP(unsigned char *, self), 4u, t9, t8, t7, 3u, (pnx_esp - 0x18u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t10 = (FsGameConfigMenu_do_DrawButtonShape(XI_CAST(unsigned char *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), t7, 3u, 4u, t9, t8, (pnx_sp0_src - 0x2cu), pnx_callee_st, &pnx_callee_top, 0u), 0u);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(5u));
     t11 = (self->field_0x24);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t11));
@@ -121,7 +121,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
     xi_st32(pnx_sp0 + (-40), (uint32_t)(7u));
     *out_ebx = 0u;
     *out_edx = t12;
-    t14 = (FsGameConfigMenu_do_DrawButtonShape(XI_PTRP(unsigned char *, self), 7u, t13, t12, t11, 5u, (pnx_esp - 0x18u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t14 = (FsGameConfigMenu_do_DrawButtonShape(XI_CAST(unsigned char *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), t11, 5u, 7u, t13, t12, (pnx_sp0_src - 0x2cu), pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t15 = (*out_edx);
     if ((self->field_0x22) != 0u)
     {
@@ -145,7 +145,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
     *out_edx = edx;
     t16 = ((uint32_t)(uintptr_t)self->field_0x8);
     pnx_esp = pnx_sp0_src - 0x14u;
-    t17 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t16), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 7u, 1u, 1u, 0u, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+    t17 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t16), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 7u, 1u, 0u, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
     t18 = (*out_ecx);
     t19 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x80808080u));
@@ -168,7 +168,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
     *out_edi = edi;
     *out_edx = t25;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t26 = FsLanguageConfigEngMenu_do_GetHeadPosition(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)), 6u, edi, edx, 0u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t26 = FsLanguageConfigEngMenu_do_GetHeadPosition(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)), 6u, edi, edx, 0u, (pnx_sp0_src - 0x1cu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t27 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
@@ -176,7 +176,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_ebx = 0u;
     *out_edi = t26;
-    t28 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 6u, 1u, 1u, 0u, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+    t28 = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (uint32_t)(xi_ld32(((uint32_t)(uintptr_t)(self)) + 8u))), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 6u, 1u, 0u, edi, edx, (pnx_sp0_src - 0x28u), (uint32_t *)(uintptr_t)(out_edx));
     if (xi_ld16(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)) + (76)) != 6u)
     {
         eax = t28;
@@ -214,7 +214,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t38));
         *out_edx = t38;
         pnx_esp = pnx_sp0_src - 0x14u;
-        (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, edi), t38, t37, 0x80808080u, 0u, 0u, in_ebx, edi, edx, in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x18u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        YmMenuShape_Draw(0u, XI_CAST(unsigned char *, edi), 0u, t38, t37, 0x80808080u, 0u, in_ebx, edi, edx, in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x18u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t39 = (*out_edx);
         edx = t39;
     }
@@ -249,7 +249,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
                     xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
                     xi_st32(pnx_sp0 + (-28), (uint32_t)(edx));
                     pnx_esp = pnx_sp0_src - 0x14u;
-                    (CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, ecx), edx, eax, eax, in_ebp, in_ebx, edi, (*out_edx), in_esi, edi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+                    CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, ecx), edx, eax, eax, in_ebp, in_ebx, edi, (*out_edx), in_esi, edi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 }
             }
         }
@@ -265,7 +265,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
         xi_st32(pnx_sp0 + (-52), (uint32_t)(t32));
         *out_edx = t31;
         pnx_esp = pnx_sp0_src - 0x14u;
-        (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, edi), t32, t31, 0x3f800000u, 0x3f800000u, 0x80805020u, 0u, 0u, 0u, in_ebx, edi, edx, in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x24u), 0x3f800000u, 0x3f800000u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, edi), 0x3f800000u, 0x80805020u, 0u, 0u, t32, t31, 0x3f800000u, 0u, in_ebx, edi, edx, in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x24u), 0x3f800000u, 0x3f800000u, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t33 = (*out_edx);
         edx = t33;
     }
@@ -282,7 +282,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
     *out_eax = eax - 1u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t40 = (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), eax - 1u, 6u, 0xbu, eax, 0u, 0u, edi, 0u, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t40 = FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), eax - 1u, 6u, 0xbu, eax, 0u, 0u, edi, 0u, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     t41 = (*out_edx);
     *out_ebx = 0u;
     *out_edx = t41;
@@ -292,7 +292,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));
     *out_edx = t43;
-    return;
+    return t42;
 L_1019b1de: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(6u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(5u));
@@ -301,7 +301,7 @@ L_1019b1de: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t44 = (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), eax, 5u, 6u, eax, 0u, 0u, edi, 0u, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t44 = FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), eax, 5u, 6u, eax, 0u, 0u, edi, 0u, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     t45 = (*out_edx);
     *out_ebx = 0u;
     *out_edx = t45;
@@ -311,5 +311,5 @@ L_1019b1de: ;
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));
     *out_edx = t47;
-    return;
+    return t46;
 }

@@ -6,9 +6,9 @@
 #include "CTkMouse_fn_10037b30_10037b30.h"
 #include "SetMusicTrackVolume_B_10037bf0.h"
 
-void CIwTownMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CIwTownMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
@@ -63,7 +63,7 @@ E_102390f3:
     case 0x10239166u: eax = (uint32_t)(int16_t)arg1 - 1u; goto L_10239166;
     default: XI_TRAP(0x102390fbu, "switch");
     }
-    return;
+    return 0;
 L_10239102: ;
 E_10239102:
     t5 = (uint32_t)(int16_t)arg2 - 1u;
@@ -82,7 +82,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
         t8 = (*out_ecx);
         t9 = (*out_edx);
         xi_st32(self + (28), (uint32_t)((uint32_t)(int16_t)arg2));
-        (CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, t8), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, t8), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
 E_10239122:
     t10 = xi_ld32(self + (20));
@@ -93,7 +93,7 @@ E_10239122:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = (uint32_t)(int16_t)arg2;
-    return;
+    return t11;
 L_10239139: ;
 E_10239139:
     xi_st32(self + (24), (uint32_t)(1u));
@@ -102,20 +102,20 @@ E_10239139:
     xi_st32(self + (32), (uint32_t)(1u));
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t4 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t3), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t3), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(self + (28), (uint32_t)((uint32_t)(int16_t)arg2));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = (uint32_t)(int16_t)arg2;
-    return;
+    return t4;
 L_10239157: ;
 E_10239157:
     xi_st32(self + (24), (uint32_t)(0xffffffffu));
     xi_st32(self + (32), (uint32_t)(1u));
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t2 = SetMusicTrackVolume_B(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = SetMusicTrackVolume_B(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t2;
 L_10239166: ;
 E_10239166:
@@ -127,5 +127,5 @@ E_1023916d:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 }

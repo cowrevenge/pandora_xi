@@ -10,7 +10,7 @@ void SqsSeVolumeFadeOut(uintptr_t param_1, uintptr_t param_2, uintptr_t in_ebx, 
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_2;
     *out_ecx = param_1;
-    *out_eax = SqsIopCommandEntry(0u, 0u, 5, param_1, 0, param_2, 0, 0, 0, 0, param_2, in_ebx, (*out_ecx), in_edi, in_esi, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    *out_eax = SqsIopCommandEntry(0u, param_2, 0u, 0u, 0, 0, 5, (struct o_10035fb0_v13 *)param_1, 0, 0, param_2, in_ebx, (*out_ecx), in_edi, in_esi, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     return;
 }
 

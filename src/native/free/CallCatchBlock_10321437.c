@@ -61,7 +61,7 @@ uintptr_t CallCatchBlock(void *self, uint32_t arg4, uintptr_t arg5, uint32_t arg
 #endif
     uintptr_t t1;
     uint32_t t10;
-    struct o_10321437_t3 *t11;
+    struct o_10044d40_v168 *t11;
     uintptr_t t12;
     uintptr_t t13;
     struct o_1003b730_v3 *t14;
@@ -72,7 +72,7 @@ uintptr_t CallCatchBlock(void *self, uint32_t arg4, uintptr_t arg5, uint32_t arg
     uintptr_t t19;
     uint32_t t2;
     uintptr_t t20;
-    struct o_10321437_t3 *t3;
+    struct o_10044d40_v168 *t3;
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
@@ -95,23 +95,23 @@ uintptr_t CallCatchBlock(void *self, uint32_t arg4, uintptr_t arg5, uint32_t arg
     t2 = arg2[-1];
     l_2c = t2;
     *out_eax = t2;
-    t3 = ((struct o_10321437_t3 *)free_getptd_1031a04d(80, (uintptr_t)self, 0u, in_ebx, 0u, in_edx, 0u, 0u, out_eax, out_ecx, out_edx));
+    t3 = ((struct o_10044d40_v168 *)free_getptd_1031a04d(-64, (uintptr_t)self, 0u, in_ebx, 0u, in_edx, 0u, 0u, out_eax, out_ecx, out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     t6 = t3->f_6c;
     l_20 = t6;
     *out_eax = t6;
-    t7 = ((struct o_1003b730_v3 *)free_getptd_1031a04d(80, t4, 0u, in_ebx, 0u, t5, 0u, 0u, out_eax, out_ecx, out_edx));
+    t7 = ((struct o_1003b730_v3 *)free_getptd_1031a04d(-64, t4, 0u, in_ebx, 0u, t5, 0u, 0u, out_eax, out_ecx, out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     t10 = t7->f_70;
     l_24 = t10;
     *out_eax = t10;
-    t11 = ((struct o_10321437_t3 *)free_getptd_1031a04d(80, t8, 0u, in_ebx, 0u, t9, 0u, 0u, out_eax, out_ecx, out_edx));
+    t11 = ((struct o_10044d40_v168 *)free_getptd_1031a04d(-64, t8, 0u, in_ebx, 0u, t9, 0u, 0u, out_eax, out_ecx, out_edx));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     t11->f_6c = arg1;
-    t14 = ((struct o_1003b730_v3 *)free_getptd_1031a04d(80, t12, 0u, in_ebx, 0u, t13, 0u, 0u, out_eax, out_ecx, out_edx));
+    t14 = ((struct o_1003b730_v3 *)free_getptd_1031a04d(-64, t12, 0u, in_ebx, 0u, t13, 0u, 0u, out_eax, out_ecx, out_edx));
     t15 = (uint32_t)(*out_edx);
     t14->f_70 = arg3;
     l_8 = 0u;
@@ -132,7 +132,7 @@ uintptr_t CallCatchBlock(void *self, uint32_t arg4, uintptr_t arg5, uint32_t arg
     *out_esi = (uintptr_t)arg2;
     *out_edi = arg1;
     *out_ebp = (uintptr_t)(&l_4);
-    ((XI_AT(-56) CallCatchBlock_restore_state(0u, (void *)t17, in_ebp, in_edi, t18, in_esi, (void *)in_ebp, (struct x_FsWordEntry *)in_edi, in_esi, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+    ((XI_AT(-64) CallCatchBlock_restore_state(0u, (void *)t17, in_ebp, in_edi, t18, in_esi, (void *)in_ebp, (struct x_FsWordEntry *)in_edi, in_esi, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t19 = l_14;
     t20 = l_30;
     *in_fs_base = t19;

@@ -10,7 +10,7 @@
 #else
 extern uintptr_t YkMyroom_SetJobChange(uintptr_t);
 #endif
-uint32_t MenuPanels_FindForIds(uintptr_t self, struct o_1002d9a0_2 *arg1, struct o_10003710_v53 *arg2, uint32_t arg3, uint32_t in_cf, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t MenuPanels_FindForIds(uintptr_t self, struct o_1002d9a0_2 *arg1, struct o_10001e70_v183 *arg2, uint32_t arg3, uint32_t in_cf, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -23,7 +23,7 @@ uint32_t MenuPanels_FindForIds(uintptr_t self, struct o_1002d9a0_2 *arg1, struct
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_10065250_v113 *t1;
+    struct o_10004f10_18 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
@@ -45,12 +45,12 @@ uint32_t MenuPanels_FindForIds(uintptr_t self, struct o_1002d9a0_2 *arg1, struct
         *out_ebx = arg3;
         *out_ecx = ecx;
         *out_edx = edx;
-        t1 = ((struct o_10065250_v113 *)YkMyroom_SetJobChange((uint32_t)((int16_t)eax)));
+        t1 = ((struct o_10004f10_18 *)YkMyroom_SetJobChange((uint32_t)((int16_t)eax)));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_ecx = t2;
         *out_edx = t3;
-        t4 = (XI_AT(-32) MenuPanels_FindByName(0u, t1, arg3, in_cf, (struct o_10065250_v113 *)eax, ebp, in_ebx, (uintptr_t)((struct o_10080d20_v71 *)edi), edx, (uintptr_t)((uint32_t *)esi), (uintptr_t)((struct o_10080d20_v71 *)edi), (struct o_10065250_v113 *)((uint32_t *)esi), &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t4 = (XI_AT(-28) MenuPanels_FindByName(0u, t1, arg3, in_cf, (struct o_10004f10_18 *)eax, ebp, in_ebx, (uintptr_t)((struct o_10080d20_v71 *)edi), edx, (uintptr_t)((uint32_t *)esi), (uintptr_t)((struct o_10080d20_v71 *)edi), (struct o_10004f10_18 *)((uint32_t *)esi), &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         *((uint32_t *)esi) = t4;
@@ -83,4 +83,4 @@ uint32_t MenuPanels_FindForIds(uintptr_t self, struct o_1002d9a0_2 *arg1, struct
 #undef YkMyroom_SetJobChange
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_FindForIds(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) MenuPanels_FindForIds((uintptr_t)(uintptr_t)(a0), (struct o_1002d9a0_2 *)(uintptr_t)(a1), (struct o_10003710_v53 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define MenuPanels_FindForIds(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) MenuPanels_FindForIds((uintptr_t)(uintptr_t)(a0), (struct o_1002d9a0_2 *)(uintptr_t)(a1), (struct o_10001e70_v183 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

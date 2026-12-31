@@ -64,9 +64,9 @@ uintptr_t game_in_file_sqimImageSGI_a(void *self, struct o_102a8960_1 *arg2, uin
     uintptr_t t30;
     uintptr_t t31;
     struct o_100de9a0_0 *t32;
-    uintptr_t t33;
+    uint32_t t33;
     uintptr_t t34;
-    uintptr_t t35;
+    uint32_t t35;
     uintptr_t t36;
     uintptr_t t37;
     uintptr_t t38;
@@ -74,7 +74,7 @@ uintptr_t game_in_file_sqimImageSGI_a(void *self, struct o_102a8960_1 *arg2, uin
     uintptr_t t4;
     uintptr_t t40;
     uint32_t t5;
-    struct o_10003710_v53 *t6;
+    struct o_10001e70_v183 *t6;
     uint32_t t7;
     uint32_t t8;
     uintptr_t t9;
@@ -92,12 +92,12 @@ uintptr_t game_in_file_sqimImageSGI_a(void *self, struct o_102a8960_1 *arg2, uin
         *out_ecx = arg2->f_8;
         *out_edx = in_edx;
         t2 = arg2->f_8;
-        t3 = sqMemPoolAlloc(-20, 0x0u, 1u, t1, (uintptr_t)(&g_103be560), 0xa8u, in_df, in_ebp, in_ebx, edi, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t3 = sqMemPoolAlloc(-28, 0x0u, 0xa8u, 1u, t1, (uintptr_t)(&g_103be560), in_df, in_ebp, in_ebx, edi, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         t4 = (*out_ecx);
         t5 = (uint32_t)(*out_edx);
         arg2->f_20 = t3;
         *out_edx = t5;
-        t6 = ((struct o_10003710_v53 *)sqMemPoolAlloc(-48, 0x0u, 1u, t1, (uintptr_t)(&g_103be560), 0xa9u, in_df, in_ebp, in_ebx, edi, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t6 = ((struct o_10001e70_v183 *)sqMemPoolAlloc(-44, 0x0u, 0xa9u, 1u, t1, (uintptr_t)(&g_103be560), in_df, in_ebp, in_ebx, edi, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t7 = (uint32_t)(*out_edx);
         t8 = (uint32_t)arg2->f_20;
         arg2->f_24 = t6;
@@ -121,11 +121,11 @@ uintptr_t game_in_file_sqimImageSGI_a(void *self, struct o_102a8960_1 *arg2, uin
         *out_eax = eax;
         *out_ecx = (uint32_t)ecx;
         *out_edx = (uint32_t)edx;
-        t9 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+        t9 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
         t10 = (*out_ecx);
         t11 = (*out_edx);
         *out_ecx = t10;
-        *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103be550), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be550));
+        *out_eax = sq_debug_printf(-28, (uintptr_t)(&g_103be550), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be550));
         t12 = (*out_ecx);
         ecx = t12;
     L_102a89e5:;
@@ -182,7 +182,7 @@ uintptr_t game_in_file_sqimImageSGI_a(void *self, struct o_102a8960_1 *arg2, uin
     arg2->f_14 = edi;
     *out_ecx = ecx;
     *out_edx = (uint32_t)edx;
-    t26 = ((uint32_t)sqMemPoolAlloc(-28, 0x0u, 1u, edi, (uintptr_t)(&g_103be560), 0xbfu, in_df, in_ebp, in_ebx, edi, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t26 = ((uint32_t)sqMemPoolAlloc(-28, 0x0u, 0xbfu, 1u, edi, (uintptr_t)(&g_103be560), in_df, in_ebp, in_ebx, edi, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t27 = (uint32_t)(*out_ecx);
     t28 = (uint32_t)(*out_edx);
     arg2->f_18 = t26;
@@ -191,21 +191,21 @@ uintptr_t game_in_file_sqimImageSGI_a(void *self, struct o_102a8960_1 *arg2, uin
         eax = t26;
         ecx = t27;
         edx = t28;
-        *out_eax = eax;
+        *out_eax = (uint32_t)eax;
         *out_ecx = (uint32_t)ecx;
         *out_edx = (uint32_t)edx;
-        t29 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+        t29 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
         t30 = (*out_ecx);
         t31 = (*out_edx);
-        *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103be5b8), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be5b8));
+        *out_eax = sq_debug_printf(-28, (uintptr_t)(&g_103be5b8), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be5b8));
     }
     t32 = arg2->f_c;
-    t33 = arg2->f_18;
+    t33 = (uint32_t)arg2->f_18;
     *out_ecx = (uintptr_t)t32;
     *out_edx = t33;
     *out_eax = XI_CALL_AT(-16, (uintptr_t)c_10298a60, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)t33, (uintptr_t)1u, (uintptr_t)edi, (uintptr_t)t32, (uintptr_t)in_edi);
     t34 = (*out_ecx);
-    t35 = (*out_edx);
+    t35 = (uint32_t)(*out_edx);
     if ((arg2->f_c->f_c & 0x20u) == 0u)
     {
         edx = t35;
@@ -217,18 +217,18 @@ uintptr_t game_in_file_sqimImageSGI_a(void *self, struct o_102a8960_1 *arg2, uin
         edx = t35;
         *out_eax = eax;
         *out_ecx = ecx;
-        *out_edx = edx;
-        t36 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+        *out_edx = (uint32_t)edx;
+        t36 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
         t37 = (*out_ecx);
         t38 = (*out_edx);
         *out_edx = t38;
-        *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103be594), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be594));
+        *out_eax = sq_debug_printf(-28, (uintptr_t)(&g_103be594), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be594));
         t39 = (*out_edx);
         edx = t39;
     }
     t40 = (uintptr_t)arg2->f_c;
     *out_edi = edi;
-    *out_eax = (XI_AT(-32) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)t40, edi, edx, out_eax, out_ecx, &pnx_callee_edi, out_edx));
+    *out_eax = (XI_AT(-16) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)t40, edi, edx, out_eax, out_ecx, &pnx_callee_edi, out_edx));
     *out_edi = in_edi;
     return (uintptr_t)arg2;
     return eax;

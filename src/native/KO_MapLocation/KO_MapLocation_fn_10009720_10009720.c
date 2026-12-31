@@ -11,7 +11,7 @@ void KO_MapLocation_fn_10009720(uint32_t in_eax, uintptr_t in_edi, uint32_t in_e
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_ecx = (uintptr_t)g_103d3cbc;
-    ((XI_AT(0) d3d_present(0u, 0, (uintptr_t)g_103d3cbc, (uint32_t)(*out_edx), in_esi, (struct o_100035b0_1 *)in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    ((XI_AT(0) d3d_present(0u, 0, in_edi, (uint32_t)(*out_edx), in_esi, (struct o_100035b0_1 *)in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     return;
     return;
 }

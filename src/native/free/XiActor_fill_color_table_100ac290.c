@@ -12,8 +12,8 @@ void XiActor_fill_color_table(struct o_100ac290_0 *param_1, uint32_t param_2)
     iVar2 = 0x30;
     do
     {
-        ((struct o_100ac260_v1 *)puVar1)->f_0 = param_2;
-        puVar1 = (uintptr_t)((((struct o_100ac260_v1 *)puVar1) + (1)));
+        ((struct o_100283c0_v7 *)puVar1)->f_0 = param_2;
+        puVar1 = (uintptr_t)((((struct o_100283c0_v7 *)puVar1) + (1)));
         iVar2 = iVar2 + (-1);
     }
     while (iVar2 != 0);

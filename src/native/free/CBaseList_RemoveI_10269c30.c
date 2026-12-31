@@ -59,7 +59,7 @@ L_10269c3f: ;
     return edi;
 L_10269c90: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    operator_delete(arg1, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
+    operator_delete(arg1, (pnx_sp0_src - 0x10u), &pnx_callee_eax, &pnx_callee_ecx);
     t6 = xi_ld32(self + (8)) - 1u;
     xi_st32(self + (8), (uint32_t)(t6));
     return edi;

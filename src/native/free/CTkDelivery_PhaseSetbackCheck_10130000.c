@@ -37,7 +37,7 @@ L_1013002c: ;
     {
         ecx = (XI_GLOBAL(uint32_t, 0x10578158u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, ecx), 0x85u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), 0x85u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, ecx), 0x85u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), 0x85u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
         t1 = (*out_ecx);
         ecx = t1;
     }

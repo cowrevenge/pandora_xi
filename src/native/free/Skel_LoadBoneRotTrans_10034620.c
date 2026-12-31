@@ -95,7 +95,7 @@ L_1003465a: ;
             t6 = 0x1045f030u + ebx * 0x34u;
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-80));
             pnx_esp = pnx_sp0_src - 0x78u;
-            t7 = (KzFQuat_KzFQuat_mul(XI_CAST(struct KzFQuat *, t6), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), (uint32_t)(pnx_sp0_src + (uint32_t)(-96)), in_esi, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u), 0u);
+            t7 = KzFQuat_KzFQuat_mul(XI_CAST(struct KzFQuat *, t6), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), (uint32_t)(pnx_sp0_src + (uint32_t)(-96)), in_esi, (pnx_sp0_src - 0x8cu), pnx_st, pnx_top, 0u);
             xi_st32(XI_PTR(unsigned char *, t6) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (0))));
             t8 = xi_ld32(XI_PTR(unsigned char *, t7) + (4));
             xi_st32(XI_PTR(unsigned char *, t6) + (4), (uint32_t)(t8));

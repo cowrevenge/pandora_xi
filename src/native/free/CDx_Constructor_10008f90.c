@@ -28,7 +28,7 @@ void CDx_Constructor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint3
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);
       *out_eax = (CAcc_ctor(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x1dc))), 0u);
-      *out_eax = (CDx_init_defaults((uint32_t)((int)param_1 + 500), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+      *out_eax = (CDx_init_defaults((uint32_t)((int)param_1 + 500), (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
       xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(param_2));
       xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(param_3));
       xi_st8(XI_PTR(unsigned char *, param_1) + (344), (uint8_t)(0));

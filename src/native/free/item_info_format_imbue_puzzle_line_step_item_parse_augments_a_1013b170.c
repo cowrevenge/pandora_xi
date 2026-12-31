@@ -48,7 +48,7 @@ L_1013b1fe: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-20));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    t9 = item_parse_augments((uint32_t)(pnx_sp0_src + (uint32_t)(-20)), arg4, 0u, 0u, 0u, 0u, in_esi, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
+    t9 = item_parse_augments((uint32_t)(pnx_sp0_src + (uint32_t)(-20)), arg4, 0u, 0u, 0u, 0u, in_esi, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x20u), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
     return t9;
 L_1013b1d9: ;
     t5 = xi_ld32(XI_PTR(unsigned char *, arg3) + (5376));

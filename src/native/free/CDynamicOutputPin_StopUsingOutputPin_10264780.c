@@ -3,7 +3,7 @@
 #include "CDynamicOutputPin_StopUsingOutputPin_10264780.h"
 #include "CDynamicOutputPin_BlockOutputPin_102645a0.h"
 
-void CDynamicOutputPin_StopUsingOutputPin(struct o_10264780_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CDynamicOutputPin_StopUsingOutputPin(struct o_10264780_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t eax;
@@ -56,8 +56,8 @@ void CDynamicOutputPin_StopUsingOutputPin(struct o_10264780_0 *self, uint32_t in
     t8 = XI_CALL_AT(-8, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&self->p_a4));
     t9 = (uint32_t)(*out_edx);
     *out_edx = t9;
-    return;
+    return t8;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CDynamicOutputPin_StopUsingOutputPin(a0, a1, a2, a3, a4, a5) (XI_SP(a2) CDynamicOutputPin_StopUsingOutputPin((struct o_10264780_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define CDynamicOutputPin_StopUsingOutputPin(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) CDynamicOutputPin_StopUsingOutputPin((struct o_10264780_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

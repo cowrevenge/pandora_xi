@@ -41,7 +41,7 @@ uint32_t eax;
             t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
             *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            GNString__copyData((unsigned char *)(uintptr_t)(uintptr_t)(self), t1, 0u, t1, 0u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            GNString__copyData((unsigned char *)(uintptr_t)(uintptr_t)(self), t1, 0u, t1, 0u, (*out_edx), (pnx_sp0_src - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t2 = (*out_ecx);
             t3 = (*out_edx);
             ecx = t2;

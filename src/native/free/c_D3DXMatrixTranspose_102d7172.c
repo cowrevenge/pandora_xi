@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "c_D3DXMatrixTranspose_102d7172.h"
 
-void c_D3DXMatrixTranspose(struct o_102d7172_0 *arg1, struct o_102d7172_1 *arg2, uintptr_t *out_edx)
+uintptr_t c_D3DXMatrixTranspose(struct o_102d7172_0 *arg1, struct o_102d7172_1 *arg2, uintptr_t *out_edx)
 {
     double d1;
     double d10;
@@ -60,8 +60,8 @@ void c_D3DXMatrixTranspose(struct o_102d7172_0 *arg1, struct o_102d7172_1 *arg2,
         edx = t14;
     }
     *out_edx = edx;
-    return;
+    return (uintptr_t)arg1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define c_D3DXMatrixTranspose(a0, a1, a2) c_D3DXMatrixTranspose((struct o_102d7172_0 *)(uintptr_t)(a0), (struct o_102d7172_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define c_D3DXMatrixTranspose(a0, a1, a2) ((uint32_t)(uintptr_t)c_D3DXMatrixTranspose((struct o_102d7172_0 *)(uintptr_t)(a0), (struct o_102d7172_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

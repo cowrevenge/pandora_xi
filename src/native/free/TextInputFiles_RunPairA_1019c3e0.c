@@ -30,7 +30,7 @@ void TextInputFiles_RunPairA(uint32_t pnx_entry, void *self, uint32_t in_eax, ui
 E_1019c3e0:;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (sqPolconSetNonOperationFunc(((void *)(*out_ecx)), (uint32_t)edx), 0u);
+    t1 = (sqPolconSetNonOperationFunc(((void *)(*out_ecx)), edx), 0u);
     t2 = (uintptr_t)((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     eax = t1;

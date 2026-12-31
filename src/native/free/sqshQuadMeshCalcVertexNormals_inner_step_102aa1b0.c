@@ -14,7 +14,7 @@ void sqshQuadMeshCalcVertexNormals_inner_step(struct o_102aa1b0_0 *arg4, uintptr
     double d6;
     double d8;
     double d9;
-    struct o_102aa0c0_v36 *t7;
+    struct o_10167f50_v484 *t7;
     d1 = (double)((float)xi_fr(pnx_fcw, ((double)arg4->f_54->a_0[(int32_t)((uint32_t)arg3)].f_0) - ((double)arg4->f_54->a_0[(int32_t)((uint32_t)arg1)].f_0)));
     d2 = (double)((float)xi_fr(pnx_fcw, ((double)arg4->f_54->a_0[(int32_t)((uint32_t)arg3)].f_4) - ((double)arg4->f_54->a_0[(int32_t)((uint32_t)arg1)].f_4)));
     d3 = xi_fr(pnx_fcw, ((double)arg4->f_54->a_0[(int32_t)((uint32_t)arg3)].f_8) - ((double)arg4->f_54->a_0[(int32_t)((uint32_t)arg1)].f_8));

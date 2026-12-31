@@ -16,7 +16,7 @@ uintptr_t FsMPaletteOneMenu_fn_101a37a0(struct o_101a37a0_0 *self, uint32_t arg1
     uint32_t t5;
     uint32_t t6;
     t1 = self->f_4;
-    self->a_0[0].f_0 = (uintptr_t)c_10337368;
+    self->f_0 = (uintptr_t)c_10337368;
     if (t1 == 0)
     {
         eax = in_eax;

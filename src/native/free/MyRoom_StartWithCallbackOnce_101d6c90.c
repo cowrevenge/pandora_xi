@@ -53,7 +53,7 @@ E_101d6c9a:;
     return (uint32_t)eax & 0xffffff00u;
 L_101d6ca0:;
 E_101d6ca0:;
-    (menu_roomlist_fn_101d6cc0((struct o_n8198 **)self, 0u), 0u);
+    (menu_roomlist_fn_101d6cc0((struct o_n16599 **)self, 0u), 0u);
 E_101d6ca7:;
     t1 = self->f_0;
     self->f_14 = arg1;

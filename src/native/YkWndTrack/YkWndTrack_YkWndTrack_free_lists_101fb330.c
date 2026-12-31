@@ -3,7 +3,7 @@
 #include "YkWndTrack_YkWndTrack_free_lists_101fb330.h"
 #include "operator_delete_10311bf0.h"
 
-void YkWndTrack_YkWndTrack_free_lists(struct o_101fb330_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YkWndTrack_YkWndTrack_free_lists(struct o_101fb330_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -21,7 +21,7 @@ void YkWndTrack_YkWndTrack_free_lists(struct o_101fb330_0 *self, uintptr_t in_ed
     else
     {
         eax = self->f_54;
-        *out_eax = (XI_AT(-8) operator_delete(eax, out_eax, out_ecx));
+        *out_eax = (XI_AT(-16) operator_delete(eax, out_eax, out_ecx));
         t1 = (uint32_t)(*out_ecx);
         t2 = (*out_edx);
         self->f_54 = 0u;
@@ -51,11 +51,11 @@ void YkWndTrack_YkWndTrack_free_lists(struct o_101fb330_0 *self, uintptr_t in_ed
     else
     {
         eax = g_10663888;
-        ((struct o_10123060_v1 *)eax)->f_94 = 0u;
-        ((struct o_10123060_v1 *)eax)->f_7a = (uint16_t)0u;
+        ((struct o_100b2550_v1 *)eax)->f_94 = 0u;
+        ((struct o_100b2550_v1 *)eax)->f_7a = (uint16_t)0u;
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndTrack_YkWndTrack_free_lists(a0, a1, a2, a3, a4, a5) (XI_SP(a2) YkWndTrack_YkWndTrack_free_lists((struct o_101fb330_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define YkWndTrack_YkWndTrack_free_lists(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) YkWndTrack_YkWndTrack_free_lists((struct o_101fb330_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

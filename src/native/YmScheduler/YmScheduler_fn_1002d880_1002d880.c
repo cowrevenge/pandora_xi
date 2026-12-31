@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmScheduler_fn_1002d880_1002d880.h"
 
-void YmScheduler_fn_1002d880(struct YmScheduler *self, uint32_t arg1, uint32_t *out_edx)
+uint32_t YmScheduler_fn_1002d880(struct YmScheduler *self, uint32_t arg1, uint32_t *out_edx)
 {
 uint32_t t1;
     uint32_t t10;
@@ -41,5 +41,5 @@ uint32_t t1;
 ;
     xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)self->field_0x14), (uint32_t)(arg1));
     *out_edx = t11;
-    return;
+    return arg1;
 }

@@ -23,9 +23,9 @@ void sqArrayInsert(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_
         return;
       }
       if (param_2 < 0) {
-        *out_eax = sq_debug_printf(272316316u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx)
+        *out_eax = sq_debug_printf(272316316u, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ecx, out_edx)
         ;
-        *out_eax = sq_debug_printf(0x103bd804u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx);
+        *out_eax = sq_debug_printf(0x103bd804u, (pnx_sp0_src - 0x20u), out_eax, &pnx_callee_ecx, out_edx);
         return;
       }
       for (; param_2 < iVar2; iVar2 = iVar2 + -1) {

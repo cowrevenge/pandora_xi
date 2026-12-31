@@ -6,7 +6,7 @@ void SqMatrixConnect_UpdateRange(struct o_1027e470_0 *arg1, double *pnx_st, unsi
 {
     double d2;
     double d4;
-    struct o_1027e470_v8 *t1;
+    struct o_1027dc30_v154 *t1;
     uint32_t t3;
     if ((arg1->f_0 & 4u) != 0u)
     {

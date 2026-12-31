@@ -118,7 +118,7 @@ E_1024647e:
         *out_edx = arg2 & 0x7fu;
         t9 = (XI_GLOBAL(uint32_t, 0x106690b0u));
         pnx_esp = pnx_sp0_src - 0x10u;
-        t10 = SqsIopCommandEntry(0u, 7u, arg1, arg2 & 0x7fu, arg3, 0u, 0u, 0u, 0u, in_df, eax, ebx, ecx, edi, esi, (pnx_esp - 0x24u), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t10 = SqsIopCommandEntry(0u, arg3, 0u, 0u, 0u, 0u, 7u, arg1, (uint32_t)(arg2 & 0x7fu), in_df, eax, ebx, ecx, edi, esi, (pnx_esp - 0x24u), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t11 = (*out_ecx);
         t12 = (*out_edx);
         *out_eax = operator_delete(ebx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));

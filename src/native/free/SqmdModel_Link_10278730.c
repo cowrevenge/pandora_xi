@@ -116,7 +116,7 @@ E_102787a6:
             *out_ecx = arg4;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            (SqmdModel_LinkShape(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, edi, arg2, arg3, arg4, eax, in_ebp, in_ebx, edi, edx, in_esi, in_ebp, in_ebx, edi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            (SqmdModel_LinkShape(0u, XI_CAST(unsigned char *, (*out_ecx)), arg3, arg4, arg1, edi, arg2, eax, in_ebp, in_ebx, edi, edx, in_esi, in_ebp, in_ebx, edi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t10 = (*out_ecx);
             t11 = (*out_edx);
             ecx = t10;
@@ -164,7 +164,7 @@ E_102787d3:
 E_102787f1:
             *out_ecx = ecx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            (SqmdModel_LinkShape(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, edi, arg2, arg3, arg4, eax, in_ebp, in_ebx, edi, edx, in_esi, in_ebp, in_ebx, edi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            (SqmdModel_LinkShape(0u, XI_CAST(unsigned char *, (*out_ecx)), arg3, arg4, arg1, edi, arg2, eax, in_ebp, in_ebx, edi, edx, in_esi, in_ebp, in_ebx, edi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t18 = (*out_ecx);
             ecx = t18;
         }

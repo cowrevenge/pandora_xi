@@ -8,7 +8,7 @@
 #include "YkWndPartyLeader1_fn_100e8b80_100e8b80.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-void XiAtelBuff_CheckHide(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiAtelBuff_CheckHide(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -148,7 +148,7 @@ E_1008e5a0:
     case 0x1008e5f5u: goto L_1008e5f5;
     default: XI_TRAP(0x1008e5a8u, "switch");
     }
-    return;
+    return 0;
 L_1008e511: ;
 E_1008e511:
     if ((eax >> 8u & 0xc0u) != 0u) goto L_1008e52e;
@@ -172,7 +172,7 @@ E_1008e54e:
 L_1008e554: ;
 E_1008e554:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t4 = (XiActor_AtelDispOff(XI_CAST(unsigned char *, ecx), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t4 = XiActor_AtelDispOff(XI_CAST(unsigned char *, ecx), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     if (xi_ld8(self + (290)) & 1u)
     {
         eax = t4;
@@ -206,7 +206,7 @@ E_1008e5da:
     case 0x1008e5f5u: goto L_1008e5f5;
     default: XI_TRAP(0x1008e5e2u, "switch");
     }
-    return;
+    return 0;
 L_1008e5e9: ;
 E_1008e5e9:
     xi_st32(self + (288), (uint32_t)(ecx | 0x800000u));
@@ -324,7 +324,7 @@ L_1008e6c8: ;
 E_1008e6c8:
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return;
+    return eax;
 L_1008e653: ;
 E_1008e653:
     xi_st32(self + (288), (uint32_t)(xi_ld32(self + (288)) & 0xff7fffffu));

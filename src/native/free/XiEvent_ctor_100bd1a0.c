@@ -335,7 +335,7 @@ E_100bd4b0:
     t29 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edi * 4u));
     xi_st32(XI_PTR(unsigned char *, t29) + (292), (uint32_t)(t28));
     pnx_esp = pnx_sp0_src - 0x10u;
-    (XiAtelBuff_IdleDefMotionReset(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edi * 4u))), t27, in_esi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    XiAtelBuff_IdleDefMotionReset(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edi * 4u))), t27, in_esi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -415,7 +415,7 @@ E_100bd57c:
     if ((uint8_t)eax == 2u) goto L_100bd590;
 E_100bd580:
     pnx_esp = pnx_sp0_src - 0x10u;
-    (XiAtelBuff_IdleDefMotionReset(0u, XI_CAST(unsigned char *, edi), edx, in_esi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    XiAtelBuff_IdleDefMotionReset(0u, XI_CAST(unsigned char *, edi), edx, in_esi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

@@ -9,7 +9,7 @@ void game_in_file_sqStructArray_e_wrapper_c(struct o_102a5110_0 *param_1, uint32
     uint32_t uVar1;
     uint32_t iVar2;
     uintptr_t puVar3;
-    (XI_AT(-12) game_in_file_sqStructArray_e((uintptr_t)(&param_1->p_40), param_2, 0u, 0u, 0u, 0u, (uint32_t)(*out_edx), 0u));
+    (XI_AT(-20) game_in_file_sqStructArray_e((uintptr_t)(&param_1->p_40), param_2, 0u, 0u, 0u, 0u, (uint32_t)(*out_edx), 0u));
     puVar3 = (uintptr_t)param_1->f_64;
     for (uVar1 = ((uint32_t)(param_2 * 0x30)) >> 2; uVar1 != 0; uVar1 = uVar1 - 1)
     {

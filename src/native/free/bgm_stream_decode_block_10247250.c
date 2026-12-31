@@ -460,7 +460,7 @@ E_102474ab:
                     xi_st32(pnx_sp0 + (-56), (uint32_t)(t26));
                     *out_eax = t26;
                     pnx_esp = pnx_sp0_src - 0x24u;
-                    t27 = atrac3_dec_decode_frame(t26, esi, t25, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
+                    t27 = atrac3_dec_decode_frame((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t26, esi, t25, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
                     eax = t27;
 E_102474c9:
                     if (eax != 0u) goto L_102474d6;
@@ -570,7 +570,7 @@ E_102475ea:
                 xi_st32(pnx_sp0 + (-56), (uint32_t)(t44));
                 *out_eax = t43;
                 pnx_esp = pnx_sp0_src - 0x24u;
-                t45 = atrac3_dec_decode_frame(t44, ebx, t43, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
+                t45 = atrac3_dec_decode_frame((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t44, ebx, t43, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
                 eax = t45;
 E_10247608:
                 xi_st32(pnx_sp0 + (-12), (uint32_t)(eax));
@@ -766,7 +766,7 @@ E_102477d0:
                     xi_st32(pnx_sp0 + (-56), (uint32_t)(t67));
                     *out_eax = t66;
                     pnx_esp = pnx_sp0_src - 0x24u;
-                    t68 = atrac3_dec_decode_frame(t67, ebx, t66, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
+                    t68 = atrac3_dec_decode_frame((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t67, ebx, t66, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax));
                     eax = t68;
 E_102477ee:
                     xi_st32(pnx_sp0 + (-12), (uint32_t)(eax));

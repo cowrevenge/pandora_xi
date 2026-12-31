@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10117210 */
 #define XI_TYPED
 #include "quest_do_DrawStringDefault_10117210.h"
-
-/* not converted yet: menu_button_draw_text_shadow */
-#ifdef XI_JUDGE32
 #include "menu_button_draw_text_shadow_101171b0.h"
-#ifdef XI_STACK
-#define menu_button_draw_text_shadow(sp, a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(menu_button_draw_text_shadow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp))))
-#else
-#define menu_button_draw_text_shadow(sp, a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(menu_button_draw_text_shadow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
-#endif
-#else
-extern uintptr_t menu_button_draw_text_shadow(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#define menu_button_draw_text_shadow(sp, ...) (menu_button_draw_text_shadow)(__VA_ARGS__)
-#endif
+
 /* not converted yet: Font_DrawStringDefault */
 #ifdef XI_JUDGE32
 #include "Font_DrawStringDefault_10129ee0.h"
@@ -26,7 +15,7 @@ extern uintptr_t menu_button_draw_text_shadow(uintptr_t, uintptr_t, uintptr_t, u
 extern void Font_DrawStringDefault(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define Font_DrawStringDefault(sp, ...) (Font_DrawStringDefault)(__VA_ARGS__)
 #endif
-uint32_t quest_do_DrawStringDefault(uint32_t pnx_entry, struct o_10117210_1 *self, uintptr_t arg4, uint32_t arg1, uintptr_t arg2, struct x_menu_conf1 *arg3, uint32_t in_eax, uint32_t in_edi, uintptr_t in_esi, struct o_10117210_1 *machine_esi, uintptr_t *out_edi, uintptr_t *out_esi)
+uint32_t quest_do_DrawStringDefault(uint32_t pnx_entry, struct o_10117020_0 *self, uintptr_t arg4, uint32_t arg1, uintptr_t arg2, struct x_menu_conf1 *arg3, uint32_t in_eax, uint32_t in_edi, uintptr_t in_esi, struct o_10117020_0 *machine_esi, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -66,17 +55,16 @@ E_10117210:;
     eax = t1;
 E_1011721e:;
     *out_edi = (uintptr_t)arg3;
-    ((uint32_t)menu_button_draw_text_shadow(-28, (uintptr_t)self, arg1 - eax, arg2, (uintptr_t)arg3, arg4, 0u));
+    (XI_AT(-28) menu_button_draw_text_shadow(self, arg4, arg1 - eax, arg2, (uintptr_t)arg3, 0u));
 E_1011723a:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     return eax;
 }
 
-#undef menu_button_draw_text_shadow
 #undef Font_DrawStringDefault
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define quest_do_DrawStringDefault(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a10) quest_do_DrawStringDefault(((a0) == 0x1011721eu ? 1u : (a0) == 0x1011723au ? 2u : 0u), (struct o_10117210_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct x_menu_conf1 *)(uintptr_t)(a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (struct o_10117210_1 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define quest_do_DrawStringDefault(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a10) quest_do_DrawStringDefault(((a0) == 0x1011721eu ? 1u : (a0) == 0x1011723au ? 2u : 0u), (struct o_10117020_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct x_menu_conf1 *)(uintptr_t)(a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (struct o_10117020_0 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

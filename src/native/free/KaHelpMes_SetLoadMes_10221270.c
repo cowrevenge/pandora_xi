@@ -10,16 +10,16 @@
 #else
 extern uintptr_t KaHelpMes_fn_10220de0(uintptr_t, uintptr_t, uintptr_t);
 #endif
-void KaHelpMes_SetLoadMes(struct o_10221270_0 *self, uint32_t arg1, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t KaHelpMes_SetLoadMes(struct o_10221270_0 *self, uint32_t arg1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uint32_t eax;
-    uint32_t t1;
-    struct o_10024410_9 *t2;
+    uintptr_t t1;
+    struct o_10023290_v29 *t2;
     uint32_t t3;
     uintptr_t **t4;
     uint32_t t5;
     uint32_t t6;
-    t1 = self->f_64 | arg1;
+    t1 = (uint32_t)self->f_64 | arg1;
     self->f_64 = t1;
     if (arg1 != 0x80000000u)
     {
@@ -36,7 +36,7 @@ void KaHelpMes_SetLoadMes(struct o_10221270_0 *self, uint32_t arg1, uintptr_t *o
     t4 = (help_message_table_get(t3, out_eax), ((uintptr_t **)(*out_eax)));
     t5 = (uint32_t)(*out_edx);
     t6 = ((uint32_t)KaHelpMes_fn_10220de0((uintptr_t)self, (uintptr_t)t4, (uintptr_t)t2));
-    return;
+    return t6;
 }
 
 #undef KaHelpMes_fn_10220de0

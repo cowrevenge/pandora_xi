@@ -12,9 +12,9 @@ extern uintptr_t TextInputFiles_ReleaseSemaphoreAt4(uintptr_t, uintptr_t);
 void FsErrorQueue_dtor(struct o_101a12d0_0 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_101a1250_t3 *ecx;
+    struct o_101a07e0_11 *ecx;
     uint32_t edx;
-    struct o_101a1250_t3 *t1;
+    struct o_101a07e0_11 *t1;
     uint32_t t2;
     t1 = self->f_90;
     self->f_0 = (uintptr_t)c_1033720c;

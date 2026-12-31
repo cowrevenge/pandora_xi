@@ -25,7 +25,7 @@ void YkBitmap_ctor_alt(struct o_10029260_0 *param_1, uint32_t param_2, uint32_t 
     *out_esi = (uint32_t)(*out_ecx);
     param_1->f_0 = (uintptr_t)c_10337d0c;
     param_1->f_c = 0;
-    ((uint32_t)YkBitmap_YkBitmap_read_user_file(-8, 0x0u, 0u, (uintptr_t)param_1, param_2, in_edi, (uint32_t)(*out_edx), in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    ((uint32_t)YkBitmap_YkBitmap_read_user_file(-12, 0x0u, (uintptr_t)param_1, param_2, param_2, in_edi, (uint32_t)(*out_edx), in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     *out_eax = (uintptr_t)param_1;
     return;
 }

@@ -134,7 +134,7 @@ E_101e4ee4:
             xi_st32(pnx_sp0 + (-32), (uint32_t)(0xeu));
             xi_st32(pnx_sp0 + (-36), (uint32_t)(2u));
             pnx_esp = pnx_sp0_src - 0x14u;
-            t10 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 2u, 0xeu, t8, 0x80808080u, t9, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t10 = YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0x80808080u, 2u, 0xeu, t8, t9, (uint32_t *)(uintptr_t)(out_edx));
             t11 = (*out_edx);
             eax = t10;
             edx = t11;
@@ -147,19 +147,19 @@ E_101e4efe:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t12 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0u, 0x15u, edi, 0x80808080u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0x80808080u, 0u, 0x15u, edi, edx, (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x80808080u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg2 + 4u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x10u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(1u));
-    t14 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 1u, 0x10u, arg2 + 4u, 0x80808080u, t13, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0x80808080u, 1u, 0x10u, arg2 + 4u, t13, (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x80808080u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg2 + 4u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x29u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(3u));
-    t16 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 3u, 0x29u, arg2 + 4u, 0x80808080u, t15, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0x80808080u, 3u, 0x29u, arg2 + 4u, t15, (uint32_t *)(uintptr_t)(out_edx));
     t17 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u)
     {
@@ -186,13 +186,13 @@ E_101e4f4e:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t18 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, edx, (pnx_esp - 0x14u), eax, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            t18 = chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, edx, (pnx_esp - 0x14u), eax, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t19 = (*out_edx);
             xi_st32(pnx_sp0 + (-28), (uint32_t)(t18));
             xi_st32(pnx_sp0 + (-32), (uint32_t)(0x23u));
             xi_st32(pnx_sp0 + (-36), (uint32_t)(4u));
             pnx_esp = pnx_sp0_src - 0x14u;
-            t20 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 4u, 0x23u, t18, 0x80808080u, t19, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t20 = YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0x80808080u, 4u, 0x23u, t18, t19, (uint32_t *)(uintptr_t)(out_edx));
             t21 = (*out_edx);
             eax = t20;
             edx = t21;

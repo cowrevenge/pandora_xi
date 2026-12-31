@@ -27,7 +27,7 @@ uintptr_t KO_ctor_step_CallForEachElement(struct o_10167440_0 *self, uintptr_t i
 L_10167451:;
     *out_eax = eax;
     *out_ecx = ecx;
-    t1 = ((XI_AT(-20) VectorCtorIterator_CallForEachElement(0u, esi, 4u, 0x20u, (uintptr_t)c_1005e100, in_ebp, ebx, edi, edx, esi, in_ebp, ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+    t1 = (XI_AT(-36) VectorCtorIterator_CallForEachElement(0u, (uintptr_t)c_1005e100, esi, 4u, 0x20u, in_ebp, ebx, (uint32_t)edi, edx, esi, in_ebp, ebx, (uint32_t)edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (ebx != 1u)

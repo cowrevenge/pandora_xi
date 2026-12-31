@@ -15,7 +15,7 @@
 extern void KaListBox_OnKeyDown(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define KaListBox_OnKeyDown(sp, ...) (KaListBox_OnKeyDown)(__VA_ARGS__)
 #endif
-void KaMenuBuff_OnKeyDown(struct o_10227ab0_0 *self, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t KaMenuBuff_OnKeyDown(struct o_10227ab0_0 *self, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -41,7 +41,7 @@ void KaMenuBuff_OnKeyDown(struct o_10227ab0_0 *self, uintptr_t arg_0x4, uintptr_
     arg_0x8 = t1;
     *out_edx = edx;
     KaListBox_OnKeyDown(0, (uintptr_t)self, arg_0x4, arg_0x8, edx, out_eax, &pnx_callee_ecx, out_edx);
-    return;
+    return (uint32_t)(*out_eax);
 L_10227ad0:;
     if (self->f_40 == 0u)
     {
@@ -61,7 +61,7 @@ L_10227ad0:;
     }
 L_10227ae1:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef KaListBox_OnKeyDown

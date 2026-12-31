@@ -25,7 +25,7 @@ void free_initmbctable_103156d7(uintptr_t param_1, uintptr_t in_eax, uintptr_t i
     uintptr_t pnx_callee_esi = 0u;
     if (g_109f9434 == 0)
     {
-        ((uint32_t)free_setmbcp_103152ef(-8, 0x0u, 0u, param_1, 0xfffffffd, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, 0xfffffffd, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        ((uint32_t)free_setmbcp_103152ef(-8, 0x0u, param_1, param_1, 0xfffffffd, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, 0xfffffffd, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         g_109f9434 = 1;
     }
     return;

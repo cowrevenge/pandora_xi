@@ -279,7 +279,7 @@ E_101c9907:
 E_101c990b:
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x18u;
-            (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, esi), (uint32_t)(int16_t)edi, (uint32_t)(int16_t)ebp, 0x80808080u, 0u, 0u, ebx, edi, edx, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            YmMenuShape_Draw(0u, XI_CAST(unsigned char *, esi), 0u, (uint32_t)(int16_t)edi, (uint32_t)(int16_t)ebp, 0x80808080u, 0u, ebx, edi, edx, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t23 = (*out_edx);
             edx = (t23 & 0xffff0000u) | (uint16_t)(xi_ld16(XI_PTR(unsigned char *, esi) + (34)) - xi_ld16(XI_PTR(unsigned char *, esi) + (32)));
             edi = edi + ((t23 & 0xffff0000u) | (uint16_t)(xi_ld16(XI_PTR(unsigned char *, esi) + (34)) - xi_ld16(XI_PTR(unsigned char *, esi) + (32)))) - 1u;
@@ -367,7 +367,7 @@ E_101c99af:
             t31 = (*out_edx);
             *out_edx = t31;
             pnx_esp = pnx_sp0_src - 0x18u;
-            (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, esi), t30, t26, t25, arg6, arg4, arg7, 0u, 0u, ebx, edi, edx, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0x24u), t25, arg6, arg7, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, esi), arg6, arg4, 0u, 0u, t30, t26, t25, 0u, ebx, edi, edx, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0x24u), t25, arg6, arg7, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t32 = (*out_edx);
             t33 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (34)) - (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (32)) - 1u;
             t34 = xi_ld16(XI_PTR(unsigned char *, esi) + (32));

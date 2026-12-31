@@ -8,7 +8,7 @@
 #include "color_modulate_argb_101200b0.h"
 #include "free_strlwr_10315ae8_10315ae8.h"
 
-void menu_draw_quad(uint32_t pnx_entry, unsigned char *self, uint32_t arg5, uint32_t arg6, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_draw_quad(uint32_t pnx_entry, unsigned char *self, uint32_t arg5, uint32_t arg6, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -416,7 +416,7 @@ E_1011ecc3:
         xi_st32(pnx_sp0 + (-96), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u));
         *out_ebx = ebx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4cu);
-        (Cell_DrawQuadBlended((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self + 0x50u), 1u, arg6 & 3u, t56, t55, ebx, edi, t56, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (Cell_DrawQuadBlended((unsigned char *)(uintptr_t)(uintptr_t)(self), t56, t55, (uint32_t)(uintptr_t)(self + 0x50u), 1u, (uint32_t)(arg6 & 3u), ebx, edi, t56, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 E_1011ece3: ;
     }
     else
@@ -435,7 +435,7 @@ E_1011ece5:
             xi_st32(pnx_sp0 + (-96), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u));
             *out_ebx = ebx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4cu);
-            (Cell_DrawQuadBlended((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self + 0x50u), 1u, t54, t53, t52, ebx, edi, t53, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            (Cell_DrawQuadBlended((unsigned char *)(uintptr_t)(uintptr_t)(self), t53, t52, (uint32_t)(uintptr_t)(self + 0x50u), 1u, t54, ebx, edi, t53, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 E_1011ed01: ;
         }
         else
@@ -495,7 +495,7 @@ E_1011ed59:
     *out_edi = xi_ld32(pnx_sp0 + (-76));
     *out_ebp = ebp;
     *out_edx = edx;
-    return;
+    return eax;
 L_1011e9c1: ;
 E_1011e9c1:
     if (xi_ld32(XI_PTR(unsigned char *, eax) + (64)) == 0u)

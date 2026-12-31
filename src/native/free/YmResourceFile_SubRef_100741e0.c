@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmResourceFile_SubRef_100741e0.h"
 
-uintptr_t YmResourceFile_SubRef(struct o_1002a9b0_0 *self, uintptr_t arg1, uintptr_t *out_edx)
+uintptr_t YmResourceFile_SubRef(struct o_1002a830_0 *self, uintptr_t arg1, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -22,7 +22,7 @@ uintptr_t YmResourceFile_SubRef(struct o_1002a9b0_0 *self, uintptr_t arg1, uintp
     }
     else
     {
-        ecx = ((struct o_10062e80_v12 *)arg1)->a_0[0].f_0;
+        ecx = ((struct o_10056d90_v1 *)arg1)->a_0[0].f_0;
     }
     if (ecx < (uintptr_t)(&self->p_8))
     {
@@ -35,7 +35,7 @@ uintptr_t YmResourceFile_SubRef(struct o_1002a9b0_0 *self, uintptr_t arg1, uintp
     }
     else
     {
-        eax = ((struct o_10062e80_v12 *)arg1)->a_0[0].f_0;
+        eax = ((struct o_10056d90_v1 *)arg1)->a_0[0].f_0;
     }
     if (eax <= (uintptr_t)(&self->p_40004))
     {
@@ -51,4 +51,4 @@ L_10074218:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResourceFile_SubRef(a0, a1, a2) ((uint32_t)(uintptr_t)YmResourceFile_SubRef((struct o_1002a9b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))
+#define YmResourceFile_SubRef(a0, a1, a2) ((uint32_t)(uintptr_t)YmResourceFile_SubRef((struct o_1002a830_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

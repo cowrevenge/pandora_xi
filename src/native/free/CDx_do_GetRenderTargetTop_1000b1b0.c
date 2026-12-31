@@ -4,7 +4,7 @@
 #include "CAcc_fn_10009e00_10009e00.h"
 #include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 
-void CDx_do_GetRenderTargetTop(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CDx_do_GetRenderTargetTop(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -224,7 +224,7 @@ L_1000b1dc: ;
     *out_edx = t65;
     t67 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t66) + (0))) + (304))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t66) + (0))), (uint32_t)(uintptr_t)(t66), 0x44u);
     t68 = (*out_edx);
-    KO_MapLocation_fn_1000cd00((struct KO_MapLocation *)(uintptr_t)(uintptr_t)(self), 5u, 2u, 0x1034fe90u, 0x14u, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    KO_MapLocation_fn_1000cd00((struct KO_MapLocation *)(uintptr_t)(uintptr_t)(self), 0x14u, 5u, 2u, 0x1034fe90u, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t69 = (*out_ecx);
     t70 = xi_ld32(self + (12));
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t70) + (0));
@@ -251,5 +251,5 @@ L_1000b1dc: ;
     t85 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t84) + (200))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t82), (uint32_t)(uintptr_t)(t83), 0x1bu, 0u);
     t86 = (*out_edx);
     *out_edx = t86;
-    return;
+    return t85;
 }

@@ -66,7 +66,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x18u;
-            t3 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t3 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, (pnx_sp0_src - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
             t4 = (*out_edx);
             if (t3 != 0u)
             {
@@ -124,7 +124,7 @@ L_101f7e54: ;
                         *out_edx = t25;
                         t26 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
                         pnx_esp = pnx_sp0_src - 0x14u;
-                        t27 = (MapGroupCallBack(t25, esi, t24, t21, t22, t23, 0u, 0u, esi, (pnx_esp - 0x1cu), esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+                        t27 = (MapGroupCallBack(t21, t22, t23, t25, t24, t23, 0u, 0u, esi, (pnx_esp - 0x1cu), esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                         t28 = (*out_ecx);
                         t29 = (*out_edx);
                         eax = t27;

@@ -3,7 +3,7 @@
 #include "YkWndAuctionHistory_CloseWindow_101d6d10.h"
 #include "menu_roomlist_fn_101d6cc0_101d6cc0.h"
 
-void YkWndAuctionHistory_CloseWindow(uint32_t pnx_entry, struct o_101d6d10_1 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, struct o_101d6d10_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t YkWndAuctionHistory_CloseWindow(uint32_t pnx_entry, struct o_101d6d10_1 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, struct o_101d6d10_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -126,14 +126,14 @@ E_101d6d39:;
 E_101d6d3e:;
     *out_eax = eax;
     *out_edx = edx;
-    t4 = (uint32_t)((uint32_t)(menu_roomlist_fn_101d6cc0((struct o_n8198 **)self, edx), 0u));
+    t4 = (uint32_t)((uint32_t)(menu_roomlist_fn_101d6cc0((struct o_n16599 **)self, edx), 0u));
     t5 = (uint32_t)(*out_edx);
     eax = t4;
     edx = t5;
 E_101d6d48:;
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return (uint32_t)eax;
 L_101d6d4c:;
 E_101d6d4c:;
     if (self->f_14 == 0u)
@@ -158,7 +158,7 @@ L_101d6d5b:;
 E_101d6d5b:;
     *out_eax = eax;
     *out_edx = edx;
-    t9 = (uint32_t)((uint32_t)(menu_roomlist_fn_101d6cc0((struct o_n8198 **)self, edx), 0u));
+    t9 = (uint32_t)((uint32_t)(menu_roomlist_fn_101d6cc0((struct o_n16599 **)self, edx), 0u));
     t10 = (uint32_t)(*out_edx);
     eax = t9;
     edx = t10;
@@ -166,7 +166,7 @@ L_101d6d62:;
 E_101d6d62:;
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return (uint32_t)eax;
 }
 
 #undef l_4

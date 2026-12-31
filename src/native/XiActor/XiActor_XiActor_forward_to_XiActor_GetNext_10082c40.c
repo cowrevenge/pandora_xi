@@ -6,6 +6,8 @@
 
 uint32_t XiActor_XiActor_forward_to_XiActor_GetNext(struct XiActor *self, uint32_t eax, uint32_t ecx, uint32_t entry_esi, uint32_t esi, uint32_t tail_self, uint32_t *out_eax, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
+
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* 10082c43: call 0x10085270  (ecx = self, bare ret => caller pops) */
@@ -21,7 +23,7 @@ uint32_t XiActor_XiActor_forward_to_XiActor_GetNext(struct XiActor *self, uint32
          * ecx is whatever the first call left in ecx.
          * Target has no stack args and bare ret => rt_return pops 0.
          */
-        *out_eax = (XiActor_GetHead((uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        *out_eax = (XiActor_GetHead((uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
         return (*out_eax);
     }
 

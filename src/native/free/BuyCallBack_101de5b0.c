@@ -38,7 +38,7 @@ extern uintptr_t BuyYnCallBack(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintp
 extern uintptr_t menu_holdtime_fn_10210e30(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define menu_holdtime_fn_10210e30(sp, ...) (menu_holdtime_fn_10210e30)(__VA_ARGS__)
 #endif
-void BuyCallBack(uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uint32_t in_eax, uintptr_t in_ebp, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t BuyCallBack(uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uint32_t in_eax, uintptr_t in_ebp, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -51,7 +51,7 @@ void BuyCallBack(uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uint32_t in_ea
 #define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(uint32_t *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(uintptr_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10077ed0_v112 *)(uintptr_t)(xi_my + (-84)))
+#define l_54 (*(struct o_10077ed0_v111 *)(uintptr_t)(xi_my + (-84)))
 #else
     uintptr_t l_78;
     uintptr_t l_74;
@@ -62,7 +62,7 @@ void BuyCallBack(uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uint32_t in_ea
     uintptr_t l_60;
     uint32_t l_5c;
     uintptr_t l_58;
-    struct o_10077ed0_v112 l_54;
+    struct o_10077ed0_v111 l_54;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -102,7 +102,7 @@ void BuyCallBack(uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uint32_t in_ea
     *(&l_54.a_c[1]) = arg1;
     *(&l_54.a_c[2]) = (uint32_t)((uint32_t)t2 * (uint32_t)arg1);
     *out_edx = (uintptr_t)(&l_54);
-    system_message_show_formatted(116, 0x0u, (uintptr_t)(&l_54), in_df, in_ebp, edi, (*out_edx), in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    system_message_show_formatted(-100, 0x0u, (uintptr_t)(&l_54), in_df, in_ebp, edi, (*out_edx), in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t3 = (*out_edx);
     t4 = (uintptr_t)g_10664510;
     *((uint16_t *)((unsigned char *)&g_10663478.f_0_4 + 2)) = (uint16_t)((uint16_t)arg1);
@@ -115,18 +115,18 @@ void BuyCallBack(uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uint32_t in_ea
     l_78 = (uintptr_t)c_101de640;
     *out_eax = arg2;
     *out_edx = t3;
-    t5 = menu_holdtime_fn_10210e30(92, t4, (uintptr_t)c_101de640, arg2, 0u, 0u, 0u, 1u, 0u, 0u, 0u, in_df, in_ebp, 0u, edi, in_esi, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebx, out_edx);
+    t5 = menu_holdtime_fn_10210e30(-124, t4, 0u, 0u, 1u, 0u, (uintptr_t)c_101de640, arg2, 0u, 0u, 0u, in_df, in_ebp, 0u, edi, in_esi, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebx, out_edx);
     t6 = (*out_edx);
     *out_edx = t6;
-    return;
+    return t5;
 L_101de629:;
     l_5c = 0u;
     l_60 = 0u;
     *out_edx = in_edx;
-    t7 = BuyYnCallBack(-104, 0u, 0u, in_eax, (*out_edx), out_ecx, out_edx);
+    t7 = BuyYnCallBack(-100, 0u, 0u, in_eax, (*out_edx), out_ecx, out_edx);
     t8 = (*out_edx);
     *out_edx = t8;
-    return;
+    return t7;
 }
 
 #undef system_message_show_formatted
@@ -144,4 +144,4 @@ L_101de629:;
 #undef l_78
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define BuyCallBack(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) BuyCallBack((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define BuyCallBack(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a8) BuyCallBack((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

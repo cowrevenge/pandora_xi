@@ -134,7 +134,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t22 = xi_ld32(XI_PTR(unsigned char *, t20) + (0));
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t22));
         *out_edx = t22;
-        t23 = Env_FogDistanceFactor(XI_CAST(unsigned char *, t21), 1u, 0u, (pnx_esp - 0x8u), 1u, pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t23 = Env_FogDistanceFactor(XI_CAST(unsigned char *, t21), 1u, 0u, (pnx_sp0_src - 0x14u), 1u, pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
         t24 = (*out_edx);
         d25 = xi_fpop(pnx_st, pnx_top);
         d26 = xi_fr(pnx_fcw, d25 * (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (0)));

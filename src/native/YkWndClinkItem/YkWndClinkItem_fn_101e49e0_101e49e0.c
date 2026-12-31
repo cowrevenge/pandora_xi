@@ -4,7 +4,7 @@
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index_101e4980.h"
 
-void YkWndClinkItem_fn_101e49e0(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndClinkItem_fn_101e49e0(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -35,7 +35,7 @@ L_101e49f2: ;
     t2 = xi_ld32(XI_PTR(unsigned char *, t1) + (8));
     arg_0x4 = (uint32_t)(t2);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), arg_0x4, arg_0x8, in_edx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    return CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), arg_0x4, arg_0x8, in_edx, (uint32_t *)(uintptr_t)(out_edx));        
 L_101e4a10: ;
     t3 = arg_0x8;
     *out_eax = eax;
@@ -47,5 +47,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t5;
 L_101e4a1a: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

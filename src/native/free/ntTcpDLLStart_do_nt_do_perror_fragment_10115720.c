@@ -32,7 +32,7 @@ void ntTcpDLLStart_do_nt_do_perror_fragment(struct o_10115720_0 *param_1, uint32
         *out_eax = 0;
         return;
     }
-    iVar1 = (nt_do_perror_fragment(-16, 0x0u, (uintptr_t)(&param_1->p_2f0d4), param_1->f_4f1ac->f_124, (uint32_t)(*out_edx), in_esi, in_esi, param_1->f_4f1ac->f_128, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf, (uintptr_t)(&param_1->p_2f0d4), 0u, param_1->f_4f1ac->f_128), (*out_eax));
+    iVar1 = (nt_do_perror_fragment(-20, 0x0u, (uintptr_t)(&param_1->p_2f0d4), param_1->f_4f1ac->f_124, (uint32_t)(*out_edx), in_esi, in_esi, param_1->f_4f1ac->f_128, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf, (uintptr_t)(&param_1->p_2f0d4), 0u, param_1->f_4f1ac->f_128), (*out_eax));
     if ((uint32_t)iVar1 < 0)
     {
         *out_eax = 0;

@@ -53,8 +53,8 @@ void SqimImage_in_file_sqimImage_b(void *self, struct o_10298930_1 *arg1, uintpt
     uintptr_t esi;
     uint32_t loc_4;
     uint32_t loc_8;
-    struct o_10003710_v53 *loc_c;
-    struct o_10003710_v53 *t1;
+    struct o_10001e70_v183 *loc_c;
+    struct o_10001e70_v183 *t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t2;
@@ -72,7 +72,7 @@ void SqimImage_in_file_sqimImage_b(void *self, struct o_10298930_1 *arg1, uintpt
     ebx = arg1->f_24 * arg1->f_1c;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((struct o_10003710_v53 *)sqMemPoolAlloc(-40, 0x0u, 1u, ebx, (uintptr_t)(&g_103bbc70), 0x12du, in_df, in_ebp, ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = ((struct o_10001e70_v183 *)sqMemPoolAlloc(-44, 0x0u, 0x12du, 1u, ebx, (uintptr_t)(&g_103bbc70), in_df, in_ebp, ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0)
@@ -87,10 +87,10 @@ void SqimImage_in_file_sqimImage_b(void *self, struct o_10298930_1 *arg1, uintpt
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t4 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    t4 = sq_debug_printf(-40, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    sq_debug_printf(-40, (uintptr_t)(&g_103bbdb8), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bbdb8));
+    sq_debug_printf(-48, (uintptr_t)(&g_103bbdb8), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bbdb8));
     return;
 L_10298991:;
     t7 = arg1->f_20;
@@ -177,7 +177,7 @@ L_10298991:;
         edx = edx + loc_4;
         edi = (uintptr_t)loc_c;
     }
-    ((uint32_t)sqMemFree(-52, edi, (uintptr_t)(&g_103bbc70), 0x13eu, in_df, out_eax, out_ecx, out_edx));
+    ((uint32_t)sqMemFree(-44, edi, (uintptr_t)(&g_103bbc70), 0x13eu, in_df, out_eax, out_ecx, out_edx));
 L_10298a31:;
     return;
 L_102989b8:;

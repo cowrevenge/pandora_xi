@@ -23,17 +23,17 @@ void FsGameProc(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
     char cVar1;
     if (g_1066268c != 0)
     {
-        *out_eax = (TextInputFiles_CommitPending8C((struct o_1018d980_0 *)((struct o_101a8c80_v10 *)(*out_ecx))), 0u);
+        *out_eax = (TextInputFiles_CommitPending8C((struct o_1018d980_0 *)((struct o_100d9ae0_v0 *)(*out_ecx))), 0u);
     }
-    cVar1 = CTkInputCtrl_fn_10123a70(-20, 0x3f, 0xb9, 1, (*out_edx), 0xb9, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
+    cVar1 = CTkInputCtrl_fn_10123a70(-20, 1, (*out_eax), 1, (*out_edx), 0xb9, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
     if (cVar1 != '\0')
     {
-        *out_eax = XI_CALL_AT(0, (uintptr_t)c_10080dc0, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((struct o_101a8c80_v10 *)(*out_ecx)), (uintptr_t)(*out_edx), 2u, (uintptr_t)(&g_1037ab7c), (uintptr_t)1u);
+        *out_eax = XI_CALL_AT(0, (uintptr_t)c_10080dc0, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((struct o_100d9ae0_v0 *)(*out_ecx)), (uintptr_t)(*out_edx), 2u, (uintptr_t)(&g_1037ab7c), (uintptr_t)1u);
     }
-    cVar1 = CTkInputCtrl_fn_10123a70(-20, 0x3f, 0xba, 1, (*out_edx), 0xba, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
+    cVar1 = CTkInputCtrl_fn_10123a70(-20, 1, (*out_eax), 1, (*out_edx), 0xba, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
     if (cVar1 != '\0')
     {
-        *out_eax = XI_CALL_AT(0, (uintptr_t)c_10080dc0, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((struct o_101a8c80_v10 *)(*out_ecx)), (uintptr_t)(*out_edx), 2u, (uintptr_t)(&g_1037ab74), (uintptr_t)1u);
+        *out_eax = XI_CALL_AT(0, (uintptr_t)c_10080dc0, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((struct o_100d9ae0_v0 *)(*out_ecx)), (uintptr_t)(*out_edx), 2u, (uintptr_t)(&g_1037ab74), (uintptr_t)1u);
     }
     return;
 }

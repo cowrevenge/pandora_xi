@@ -39,7 +39,7 @@ uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uint32_t edx, uint32_t esi, uint3
      *   no stack arguments
      *   bare ret -> caller pops (none), so thiscall-cdecl.
      */
-    uint32_t pred = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, ecx), 0u, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    uint32_t pred = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, ecx), 0u, in_esi, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 
     if ((pred & 0xFFu) == 0u)
     {
@@ -55,7 +55,7 @@ uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uint32_t edx, uint32_t esi, uint3
          *   0x1036f928, 1, 0
          * and ecx = this = 0x10621838.
          */
-        CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x1036F928u, 1u, 0u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 0x1036F928u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x1036F928u, 1u, 0u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x18u), 0x1036F928u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     }
 
     /*
@@ -89,7 +89,7 @@ uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uint32_t edx, uint32_t esi, uint3
 
     ecx = (XI_GLOBAL(uint32_t, 0x105781D8u));
 
-    eax = (CTkSpoolMsg_StoreMsg(XI_CAST(unsigned char *, ecx), eax, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x44u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
+    eax = (CTkSpoolMsg_StoreMsg(XI_CAST(unsigned char *, ecx), (uint32_t)(xi_ld32(pnx_sp0_src + 20u)), eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x4cu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
 
     /*
      * FUN_10136fd0 leaves esp at (uint32_t)(pnx_sp0_src + (uint32_t)(-8)); the original then pops the saved

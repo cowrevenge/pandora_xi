@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "png_do_read_invert_alpha_102bfe5f.h"
 
-void png_do_read_invert_alpha(uintptr_t self, struct o_102bfe5f_1 *arg1, uint32_t arg2)
+void png_do_read_invert_alpha(uintptr_t self, struct o_102bfd6d_1 *arg1, uint32_t arg2)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -117,4 +117,4 @@ L_102bff06:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_do_read_invert_alpha(a0, a1, a2) png_do_read_invert_alpha((uintptr_t)(uintptr_t)(a0), (struct o_102bfe5f_1 *)(uintptr_t)(a1), (a2))
+#define png_do_read_invert_alpha(a0, a1, a2) png_do_read_invert_alpha((uintptr_t)(uintptr_t)(a0), (struct o_102bfd6d_1 *)(uintptr_t)(a1), (a2))

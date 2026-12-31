@@ -9,21 +9,21 @@ void CTkObList_dtor(struct o_10126370_0 *param_1, uintptr_t *out_eax, uintptr_t 
     uintptr_t pnx_callee_ecx = 0u;
     *out_edi = (*out_ecx);
     struct o_10126370_v4 *puVar1;
-    struct o_1010d350_v33 *iVar2;
+    struct o_100295a0_0 *iVar2;
     uintptr_t puVar3;
     uintptr_t iVar4;
     puVar3 = (uintptr_t)param_1->f_0;
     while (((struct o_10126370_v4 **)puVar3) != 0)
     {
         puVar1 = *((struct o_10126370_v4 **)puVar3);
-        (void)(XI_AT(-8) operator_delete((uintptr_t)((struct o_10126370_v4 **)puVar3), out_eax, &pnx_callee_ecx));
+        *out_eax = (XI_AT(-16) operator_delete((uintptr_t)((struct o_10126370_v4 **)puVar3), out_eax, &pnx_callee_ecx));
         puVar3 = (uintptr_t)puVar1;
     }
     iVar4 = (uintptr_t)param_1->f_8;
-    while (((struct o_10126370_v5 *)iVar4) != 0)
+    while (((struct o_1006b090_v8 *)iVar4) != 0)
     {
-        iVar2 = ((struct o_10126370_v5 *)iVar4)->f_8;
-        *out_eax = (XI_AT(-8) operator_delete((uintptr_t)((struct o_10126370_v5 *)iVar4), out_eax, &pnx_callee_ecx));
+        iVar2 = ((struct o_1006b090_v8 *)iVar4)->f_8;
+        *out_eax = (XI_AT(-16) operator_delete((uintptr_t)((struct o_1006b090_v8 *)iVar4), out_eax, &pnx_callee_ecx));
         iVar4 = (uintptr_t)iVar2;
     }
     return;

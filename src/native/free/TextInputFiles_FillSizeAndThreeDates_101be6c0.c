@@ -35,7 +35,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
-    t1 = free_stat_103124c7(arg1, XI_CAST(unsigned char *, arg1), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), xi_ld32(pnx_sp0 + (-36)), 0u, 0u, edi, in_edx, in_esi, edi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = free_stat_103124c7(arg1, XI_CAST(unsigned char *, arg1), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), xi_ld32(pnx_sp0 + (-36)), 0u, 0u, edi, in_edx, in_esi, edi, in_esi, (pnx_sp0_src - 0x30u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -63,15 +63,15 @@ L_101be6f1: ;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t6));
     *out_eax = t6;
     *out_edx = t5;
-    t7 = TextInputFiles_SetDateAt9(XI_CAST(unsigned char *, t4), edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = TextInputFiles_SetDateAt9(XI_CAST(unsigned char *, t4), edx, in_esi, (pnx_sp0_src - 0x30u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     t9 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t9));
-    t10 = TextInputFiles_FillSizeAndThreeDates_step_localtime_a(XI_CAST(unsigned char *, arg2), edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t10 = TextInputFiles_FillSizeAndThreeDates_step_localtime_a(XI_CAST(unsigned char *, arg2), edx, in_esi, (pnx_sp0_src - 0x30u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t11 = xi_ld32(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t11));
     *out_edx = t11;
-    (TextInputFiles_FillSizeAndThreeDates_step_localtime(XI_CAST(unsigned char *, arg2), edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (TextInputFiles_FillSizeAndThreeDates_step_localtime(XI_CAST(unsigned char *, arg2), edx, in_esi, (pnx_sp0_src - 0x30u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t12 = (*out_edx);
     *out_edx = t12;
     return 1u;

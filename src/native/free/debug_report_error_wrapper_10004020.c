@@ -13,7 +13,7 @@ void debug_report_error_wrapper(uint32_t param_1, uint32_t param_2, uint32_t par
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x10455af8u)) != 0) {
-        (debug_report_error(XI_CAST(unsigned char *, ((*out_eax) + 4u)), param_1, param_2, param_3, param_4, param_5, param_6, param_7, param_5, &pnx_callee_ecx, out_edx), 0u);
+        (debug_report_error(XI_CAST(unsigned char *, ((*out_eax) + 4u)), param_6, param_7, param_1, param_4, param_2, param_3, param_4, param_5, &pnx_callee_ecx, out_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

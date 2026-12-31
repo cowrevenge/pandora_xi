@@ -15,7 +15,7 @@ uintptr_t FDtSlot_DispText(struct o_10110ac0_0 *self)
     else
     {
         edx = (uintptr_t)self->f_10;
-        esi = (uintptr_t)((struct o_10110ac0_v0 *)edx)->f_4;
+        esi = (uintptr_t)((struct o_10067bf0_0 *)edx)->f_4;
     }
     if (edx == 0)
     {

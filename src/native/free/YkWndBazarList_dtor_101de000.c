@@ -9,11 +9,11 @@ void YkWndBazarList_dtor(struct o_101de000_0 *param_1, uintptr_t in_eax, uintptr
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    param_1->a_0[0].f_0 = (uintptr_t)c_10338ea4;
-    if (param_1->a_0[2].f_0 != 0)
+    param_1->a_0[0] = (uintptr_t)c_10338ea4;
+    if (param_1->a_0[2] != 0)
     {
-        (XI_AT(-8) operator_delete(in_eax, &pnx_callee_eax, &pnx_callee_ecx));
-        param_1->a_0[2].f_0 = 0;
+        (XI_AT(-12) operator_delete(in_eax, &pnx_callee_eax, &pnx_callee_ecx));
+        param_1->a_0[2] = 0;
     }
     return;
 }

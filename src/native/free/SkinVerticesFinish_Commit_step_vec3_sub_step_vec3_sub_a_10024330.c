@@ -4,7 +4,7 @@
 #include "sceVu0InnerProduct_10027530.h"
 #include "vec3_sub_10027120.h"
 
-void SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_a(void *self, struct o_1001e7d0_1 *arg4, float *arg5, struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *arg2, uintptr_t in_edx, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_a(void *self, struct o_1001e6d0_1 *arg4, float *arg5, struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, uintptr_t in_edx, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     double d4;
@@ -46,4 +46,4 @@ L_1002439c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_a((void *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (float *)(uintptr_t)(a2), (struct o_1001e7d0_1 *)(uintptr_t)(a3), (struct o_1001e7d0_1 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))
+#define SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_a((void *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (float *)(uintptr_t)(a2), (struct o_1001e6d0_1 *)(uintptr_t)(a3), (struct o_1001e6d0_1 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))

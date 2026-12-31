@@ -14,7 +14,7 @@
 extern uintptr_t KO_MapLocation_fn_1000a6e0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define KO_MapLocation_fn_1000a6e0(sp, ...) (KO_MapLocation_fn_1000a6e0)(__VA_ARGS__)
 #endif
-void CMoDX_CreateTexture(uint32_t pnx_entry, struct o_1006a150_1 *self, uint32_t arg1, uint32_t arg2, uintptr_t arg3, uintptr_t *out_eax)
+uintptr_t CMoDX_CreateTexture(uint32_t pnx_entry, struct o_1006a150_1 *self, uint32_t arg1, uint32_t arg2, uintptr_t *arg3, uintptr_t *out_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -34,13 +34,13 @@ void CMoDX_CreateTexture(uint32_t pnx_entry, struct o_1006a150_1 *self, uint32_t
     }
 E_1006a150:;
     *out_eax = arg1;
-    t1 = KO_MapLocation_fn_1000a6e0(-24, self->f_dc8, arg1, arg2, arg3, 1u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, arg3, 1u, 0u, arg1, arg2);
+    t1 = KO_MapLocation_fn_1000a6e0(-24, self->f_dc8, 1u, 0u, arg1, arg2, (uintptr_t)arg3, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, arg1, arg2, (uintptr_t)arg3, 1u, 0u);
     eax = t1;
 E_1006a16e:;
-    return;
+    return eax;
 }
 
 #undef KO_MapLocation_fn_1000a6e0
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoDX_CreateTexture(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) CMoDX_CreateTexture(((a0) == 0x1006a16eu ? 1u : 0u), (struct o_1006a150_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6)))
+#define CMoDX_CreateTexture(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a5) CMoDX_CreateTexture(((a0) == 0x1006a16eu ? 1u : 0u), (struct o_1006a150_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6))))

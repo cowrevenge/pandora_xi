@@ -27,7 +27,7 @@ uint32_t SqVec_Sub_wrapper(uintptr_t arg1, uintptr_t arg2, double *pnx_st, unsig
     l_10 = arg2;
     l_14 = arg1;
     l_18 = (uintptr_t)(&l_c);
-    (SqVec_Sub((struct o_1001e7d0_1 *)(&l_c), (struct o_1001e7d0_1 *)arg1, (struct o_1001e7d0_1 *)arg2), 0u);
+    (SqVec_Sub((struct o_1001e6d0_1 *)(&l_c), (struct o_1001e6d0_1 *)arg1, (struct o_1001e6d0_1 *)arg2), 0u);
     d1 = (double)l_4;
     d2 = (double)l_8;
     d3 = (double)l_c;

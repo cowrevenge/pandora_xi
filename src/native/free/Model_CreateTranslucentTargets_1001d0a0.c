@@ -16,7 +16,7 @@
 extern uintptr_t KO_MapLocation_fn_1000a6e0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define KO_MapLocation_fn_1000a6e0(sp, ...) (KO_MapLocation_fn_1000a6e0)(__VA_ARGS__)
 #endif
-void Model_CreateTranslucentTargets(void *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t Model_CreateTranslucentTargets(void *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -35,7 +35,7 @@ void Model_CreateTranslucentTargets(void *self, uintptr_t in_edx, uintptr_t *out
     uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
-    struct o_100030c0_v5 **t6;
+    struct o_n16255 **t6;
     uint32_t t7;
     uint32_t t8;
     uintptr_t t9;
@@ -48,16 +48,16 @@ void Model_CreateTranslucentTargets(void *self, uintptr_t in_edx, uintptr_t *out
     t4 = (uint32_t)(app_get_bg_width(out_eax), (*out_eax));
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = ((struct o_100030c0_v5 **)KO_MapLocation_fn_1000a6e0(-40, g_1045666c, t4, t1, (uintptr_t)(&g_10456d58), 1u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_10456d58), 1u, 0u, t4, t1));
+    t6 = ((struct o_n16255 **)KO_MapLocation_fn_1000a6e0(-24, g_1045666c, 1u, 0u, t4, t1, (uintptr_t)(&g_10456d58), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t4, t1, (uintptr_t)(&g_10456d58), 1u, 0u));
     t7 = (uint32_t)(*out_edx);
     g_10456d50.f_0 = (uintptr_t)t6;
-    if (((struct o_1000d670_v0 *)g_104566e8)->f_18 == 0)
+    if (((struct o_1000bb90_v17 *)g_104566e8)->f_18 == 0)
     {
         eax = g_104566e8;
         goto L_1001d0f7;
     }
     eax = g_104566e8;
-    ecx = ((struct o_1000d670_v0 *)g_104566e8)->f_18;
+    ecx = ((struct o_1000bb90_v17 *)g_104566e8)->f_18;
     edx = t7;
     *out_eax = eax;
     *out_ecx = ecx;
@@ -68,16 +68,16 @@ void Model_CreateTranslucentTargets(void *self, uintptr_t in_edx, uintptr_t *out
     *out_edx = t10;
     t11 = (uint32_t)(app_get_bg_width(out_eax), (*out_eax));
     t12 = (uint32_t)(*out_edx);
-    t13 = ((struct o_100030c0_v5 **)KO_MapLocation_fn_1000a6e0(-40, g_1045666c, t11, t8, (uintptr_t)(&g_10456d5c), 1u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_10456d5c), 1u, 0u, t11, t8));
+    t13 = ((struct o_100030c0_v5 **)KO_MapLocation_fn_1000a6e0(-24, g_1045666c, 1u, 0u, t11, t8, (uintptr_t)(&g_10456d5c), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t11, t8, (uintptr_t)(&g_10456d5c), 1u, 0u));
     g_10456d54 = t13;
-    return;
+    return (uintptr_t)t13;
 L_1001d0f7:;
     g_10456d54 = 0;
     g_10456d5c = 0;
-    return;
+    return eax;
 }
 
 #undef KO_MapLocation_fn_1000a6e0
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Model_CreateTranslucentTargets(a0, a1, a2, a3, a4, a5) (XI_SP(a2) Model_CreateTranslucentTargets((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define Model_CreateTranslucentTargets(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) Model_CreateTranslucentTargets((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

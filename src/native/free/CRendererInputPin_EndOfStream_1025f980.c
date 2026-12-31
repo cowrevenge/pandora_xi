@@ -14,7 +14,7 @@ uintptr_t CRendererInputPin_EndOfStream(void *self, uint32_t in_ebp, uint32_t in
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_101a1790_v4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_1008a350_v69 *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_24;
     uint32_t l_20;
@@ -24,7 +24,7 @@ uintptr_t CRendererInputPin_EndOfStream(void *self, uint32_t in_ebp, uint32_t in
     uintptr_t l_10;
     uintptr_t l_c;
     uintptr_t l_8;
-    struct o_101a1790_v4 l_4;
+    struct o_1008a350_v69 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ebp;
@@ -95,11 +95,11 @@ uintptr_t CRendererInputPin_EndOfStream(void *self, uint32_t in_ebp, uint32_t in
     *out_edx = t7;
     XI_CALL_AT(40, (uintptr_t)t4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t6, (uintptr_t)t8);
     t9 = (uint32_t)(*out_edx);
-    t10 = ((struct o_n9108 *)((unsigned char *)t3 - XI_BY(12, 16)))->f_0;
+    t10 = ((struct o_n17195 *)((unsigned char *)t3 - XI_BY(12, 16)))->f_0;
     l_4.f_0_1 = (uint8_t)1u;
     *out_eax = (uintptr_t)t10;
     *out_edx = t9;
-    t11 = XI_CALL_AT(40, (uintptr_t)t10->f_38, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_n9108 *)((unsigned char *)t3 - XI_BY(12, 16)))));
+    t11 = XI_CALL_AT(40, (uintptr_t)t10->f_38, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_n17195 *)((unsigned char *)t3 - XI_BY(12, 16)))));
     t12 = (uint32_t)(*out_ecx);
     t13 = (uint32_t)(*out_edx);
     if (t11 != 0)

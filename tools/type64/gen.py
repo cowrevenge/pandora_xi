@@ -244,6 +244,39 @@ def same_(s_,off,v):
             if y[2]=='arr' and not haswide(y[3][2]) and reach(ptrs(s_),off+y[0],off+y[0]+y[1] if x is not LV[-1] else 1<<40): return 'bytes of an object that holds pointers'
     return None
 TAINT=set(); BLAME={}
+def fresh_():
+    for z in(LAY,SAME,PT,PTS,ALI,CONF,GRC,INNER,MARK,SIM,CYC): z.clear()
+    C.HW.clear()
+ROUNDS=1; WID=[0]
+def widen():
+    """a field one view holds a pointer in and another reads as a number is pointer-wide in both: a number fits in a wide
+    slot, and with the slot as wide in every view the bytes behind it lie the same. Repeated until nothing changes."""
+    tot=0
+    for rnd in range(ROUNDS):
+        fresh_(); n=0; seen=set()
+        for a,d,b,tg in C.REL+C.CUTREL:
+            a,b=fo(a),fo(b)
+            if a is b or (id(a),d,id(b)) in seen: continue
+            seen.add((id(a),d,id(b)))
+            if not haswide(a) and not haswide(b): continue
+            if a.step and d>=a.step: d%=a.step
+            if b.step and b.step!=a.step or a.step and not b.step and C.extent(b)>a.step: continue
+            try: LV=layout(b); ptrs(a); pa=PTS[id(a)]; ea=C.extent(a)
+            except (No,KeyError): continue
+            for x in LV:
+                for y in x[3] if x[2]=='uni' else [x]:
+                    if y[2]!='cell' or y[1]!=4: continue
+                    off=d+y[0]; w1=wide(y[3]); w2=off in pa
+                    if w1==w2 or off<0 or off>=1<<16: continue
+                    if w2:
+                        if ctype(y[3],4) in('float','int32_t','uint32_t','int','unsigned') and ctype(y[3],4)!='float': f(y[3]).cp=1; n+=1
+                    elif off<ea or a.cells:
+                        c=a.cells.get((off,4))
+                        if c is not None:
+                            if ctype(c,4)!='float' and not wide(c): f(c).cp=1; n+=1
+        tot+=n; print('    round %d: %d'%(rnd,n),flush=True)
+        if not n: break
+    fresh_(); WID[0]=tot; print('  %d slots made pointer-wide in %d rounds'%(tot,rnd+1),flush=True)
 def taint():
     """a relation between two views that no single line of text shows is checked here. Where the layouts do not agree, the
     unit whose text brings them together is not written; when they meet in the data (one field, one variable inside another)

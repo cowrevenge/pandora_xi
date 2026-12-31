@@ -1,8 +1,19 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10082b10 */
 #define XI_TYPED
 #include "XiActor_DeleteAttachments_10082b10.h"
-#include "YmAttachments_fn_1003b5e0_1003b5e0.h"
 
+/* not converted yet: YmAttachments_fn_1003b5e0 */
+#ifdef XI_JUDGE32
+#include "YmAttachments_fn_1003b5e0_1003b5e0.h"
+#ifdef XI_STACK
+#define YmAttachments_fn_1003b5e0(sp, a0, a1, a3, a4) (YmAttachments_fn_1003b5e0)((struct YmAttachments *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+#define YmAttachments_fn_1003b5e0(sp, a0, a1, a3, a4) (YmAttachments_fn_1003b5e0)((struct YmAttachments *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#endif
+#else
+extern void YmAttachments_fn_1003b5e0(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define YmAttachments_fn_1003b5e0(sp, ...) (YmAttachments_fn_1003b5e0)(__VA_ARGS__)
+#endif
 /* not converted yet: YmAttachments_fn_1003b610 */
 #ifdef XI_JUDGE32
 #include "YmAttachments_fn_1003b610_1003b610.h"
@@ -79,7 +90,7 @@ E_10082b10:;
 L_10082b1a:;
 E_10082b1a:;
     *out_eax = eax;
-    t1 = ((XI_AT(-8) YmAttachments_fn_1003b5e0(((struct o_1003b5e0_0 *)ecx), edx, out_eax, out_edx)), (*out_eax));
+    t1 = (YmAttachments_fn_1003b5e0(-8, (uintptr_t)((struct o_1003b5e0_0 *)ecx), edx, out_eax, out_edx), (*out_eax));
     t2 = (*out_edx);
     if (self->f_68 != 0)
     {
@@ -115,6 +126,7 @@ E_10082b39:;
     return;
 }
 
+#undef YmAttachments_fn_1003b5e0
 #undef YmAttachments_fn_1003b610
 #undef l_4
 

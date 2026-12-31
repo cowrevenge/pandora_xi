@@ -12,7 +12,7 @@ uintptr_t CMoSpline_SetValue(struct x_YmVtxList *self, struct o_10063b80_13 *arg
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     struct o_100639c0_0 *t1;
     uint32_t t2;
@@ -20,10 +20,10 @@ uintptr_t CMoSpline_SetValue(struct x_YmVtxList *self, struct o_10063b80_13 *arg
     uint32_t t4;
     *out_eax = (uintptr_t)arg1;
     *out_edx = arg2;
-    t1 = (XI_AT(-12) YmVtxList_YmVtxList_GetSpline(0u, self, in_ebp, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_fswx, (uintptr_t *)in_ebp, (struct o_10003710_v53 *)in_ebx, in_edi, (struct x_YmVtxList *)in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = (XI_AT(-12) YmVtxList_YmVtxList_GetSpline(0u, self, in_ebp, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_fswx, (uintptr_t *)in_ebp, (struct o_10001e70_v183 *)in_ebx, in_edi, (struct x_YmVtxList *)in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
-    t3 = (XI_AT(-12) CMoSpline_EvalCubicSegment_wrapper_f((struct o_10063a10_0 *)t1, arg2, (struct o_10063a60_2 *)arg1, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, out_edx));
+    t3 = (XI_AT(-12) CMoSpline_EvalCubicSegment_wrapper_f((struct o_10063a10_0 *)t1, arg2, (struct o_10063a60_2 *)arg1, (*out_edx), pnx_callee_st, &pnx_callee_top, 0u, out_edx));
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
     return t3;

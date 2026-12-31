@@ -68,7 +68,7 @@ E_101c8757:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(ebx));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t1 = YkCommon_MapChar(ebx, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), (pnx_esp - 0x10u), esi);
+    t1 = YkCommon_MapChar(ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), (uint32_t)(pnx_sp0_src + (uint32_t)(12)), (pnx_esp - 0x10u), esi);
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -78,7 +78,7 @@ E_101c8763:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(ebx));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(8));
     pnx_esp = pnx_sp0_src - 0x18u;
-    t3 = YkCommon_MapChar(ebx, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), (pnx_esp - 0x10u), edi);
+    t3 = YkCommon_MapChar(ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), eax, (pnx_esp - 0x10u), edi);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     ecx = t4;

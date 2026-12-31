@@ -9,9 +9,13 @@
 
 uint32_t SqVec_Relink(uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -74,7 +78,7 @@ L_10274256: ;
     *out_ecx = ecx;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    sq_debug_printf(0x103b2784u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    sq_debug_printf(0x103b2784u, (pnx_sp0_src - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     t18 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
@@ -108,29 +112,29 @@ L_10274282: ;
     *out_ecx = t2;
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = (SqMatrixConnect_UpdateRange(edi + 8u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t4 = (SqMatrixConnect_UpdateRange(edi + 8u, pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     *out_ecx = t5;
     *out_edx = t6;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t7 = (SqDebug_SetByte14(XI_CAST(uint32_t *, edi + 0x28u), 0xffu), 0u);
+    t7 = (SqDebug_SetByte14(edi + 0x28u, 0xffu, &pnx_callee_ecx), 0u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     *out_ecx = t8;
     *out_edx = t9;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t10 = (SqMatrixConnect_SetCallback(XI_CAST(uint32_t *, edi + 0x70u), 0x102742e0u, arg1), 0u);
+    t10 = (SqMatrixConnect_SetCallback(edi + 0x70u, 0x102742e0u, arg1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     *out_ecx = t11;
     *out_edx = t12;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t13 = (SqMatrixConnect_UpdateRange(edi + 0x70u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t13 = (SqMatrixConnect_UpdateRange(edi + 0x70u, pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t14 = (*out_ecx);
     t15 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x34u;
-    (SqDebug_SetByte14(XI_CAST(uint32_t *, edi + 0x90u), 0xffu), 0u);
+    (SqDebug_SetByte14(edi + 0x90u, 0xffu, &pnx_callee_ecx), 0u);
     xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(ebp));
     *out_ebx = in_ebx;
     *out_ebp = in_ebp;

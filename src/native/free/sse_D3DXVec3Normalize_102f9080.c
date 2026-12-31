@@ -3,7 +3,7 @@
 #include "sse_D3DXVec3Normalize_102f9080.h"
 #include "pnx_simd.h"
 
-void sse_D3DXVec3Normalize(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t sse_D3DXVec3Normalize(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -44,7 +44,7 @@ unsigned af;
     { /* movss dword ptr [eax + 4], xmm0 */ uint32_t A = arg1 + 4u; xi_st32(XI_PTR(unsigned char *, A) + (0), (uint32_t)(pnx_xmm[0].d[0])); }
     { /* movss dword ptr [eax + 8], xmm0 */ uint32_t A = arg1 + 8u; xi_st32(XI_PTR(unsigned char *, A) + (0), (uint32_t)(pnx_xmm[0].d[0])); }
     *out_edx = arg2;
-    return;
+    return arg1;
 L_102f90ef: ;
     { /* movss xmm1, dword ptr [0x109fa008] */ uint32_t A = 0x109fa008u; pnx_xmm[1] = xmm_q((uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)), 0); }
     { /* movss xmm2, dword ptr [0x109fa004] */ uint32_t A = 0x109fa004u; pnx_xmm[2] = xmm_q((uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)), 0); }
@@ -66,5 +66,5 @@ L_102f90ef: ;
     { /* mulss xmm0, xmm5 */ pnx_xmm[0] = sse_mulss(pnx_xmm[0], pnx_xmm[5]); }
     { /* movss dword ptr [eax + 8], xmm0 */ uint32_t A = arg1 + 8u; xi_st32(XI_PTR(unsigned char *, A) + (0), (uint32_t)(pnx_xmm[0].d[0])); }
     *out_edx = arg2;
-    return;
+    return arg1;
 }

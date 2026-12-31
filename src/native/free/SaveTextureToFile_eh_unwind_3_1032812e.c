@@ -3,7 +3,7 @@
 #include "SaveTextureToFile_eh_unwind_3_1032812e.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t SaveTextureToFile_eh_unwind_3(struct o_100722c0_v180 *ebp, uint32_t eax, uint32_t ecx, uint32_t edx, uintptr_t *out_eax)
+uint32_t SaveTextureToFile_eh_unwind_3(struct o_100446a0_v227 *ebp, uint32_t eax, uint32_t ecx, uint32_t edx, uintptr_t *out_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -15,4 +15,4 @@ uint32_t SaveTextureToFile_eh_unwind_3(struct o_100722c0_v180 *ebp, uint32_t eax
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SaveTextureToFile_eh_unwind_3(a0, a1, a2, a3, a4, a5) (XI_SP(a4) SaveTextureToFile_eh_unwind_3((struct o_100722c0_v180 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))
+#define SaveTextureToFile_eh_unwind_3(a0, a1, a2, a3, a4, a5) (XI_SP(a4) SaveTextureToFile_eh_unwind_3((struct o_100446a0_v227 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))

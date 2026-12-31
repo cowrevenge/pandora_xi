@@ -39,7 +39,7 @@ L_1029b1ff:;
     {
         eax = arg1->f_34[(int32_t)esi];
         *out_edx = edx;
-        ((uint32_t)sqMemFree(-16, eax, (uintptr_t)(&g_103bc66c), 0x68u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+        ((uint32_t)sqMemFree(-24, eax, (uintptr_t)(&g_103bc66c), 0x68u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
         t1 = (uint32_t)(*out_edx);
         t2 = arg1->f_34;
         t2[(int32_t)esi] = 0u;

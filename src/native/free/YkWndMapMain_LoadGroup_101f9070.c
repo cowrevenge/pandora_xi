@@ -25,7 +25,7 @@ uint32_t eax = 0u;
         {
             eax = (XI_GLOBAL(uint32_t, 0x105781f8u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 4u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
+            KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 4u, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &pnx_callee_edx);
             t1 = (*out_ecx);
             ecx = t1;
         }

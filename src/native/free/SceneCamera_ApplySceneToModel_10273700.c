@@ -32,7 +32,7 @@ uint32_t eax = (*out_eax);
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (SqmdModel_Link(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x1099b13cu, arg2, 0xffu, eax, in_ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t1 = (SqmdModel_Link(0u, XI_CAST(unsigned char *, (*out_ecx)), 0xffu, arg1, 0x1099b13cu, arg2, eax, in_ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, (pnx_sp0_src - 0x1cu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (arg2 != 2u)
@@ -60,11 +60,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = t5;
     t6 = (XI_GLOBAL(uint32_t, 0x1099b100u));
     pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = (sqmdModelAddShadowLightInLayer(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x1099b13cu, arg2, t6, 0xffu, edx, (pnx_esp - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t7 = (sqmdModelAddShadowLightInLayer(XI_CAST(unsigned char *, (*out_ecx)), t6, 0xffu, arg1, 0x1099b13cu, arg2, edx, (pnx_sp0_src - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
-    (StAvatar_SelectIndex(4u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (StAvatar_SelectIndex(4u, eax, (pnx_sp0_src - 0x24u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     edi = 0x1099bb74u;
 L_10273758: ;
     if (xi_ld32(XI_PTR(unsigned char *, edi) + (0)) != xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099b100u)) * 0x30u + (XI_GLOBAL(uint32_t, 0x1099b17cu)))))
@@ -82,7 +82,7 @@ L_10273758: ;
         loc_c = 0xffu;
     }
     pnx_esp = pnx_sp0_src - 0x1cu;
-    (sqmdModelAddIllumLight(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x1099b13cu, eax, loc_c, edx, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    (sqmdModelAddIllumLight(XI_CAST(unsigned char *, (*out_ecx)), loc_c, arg1, 0x1099b13cu, eax, edx, (pnx_sp0_src - 0x1cu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     if ((int32_t)(edi + 4u) < (int32_t)0x1099bb88u)
     {
         edi = edi + 4u;

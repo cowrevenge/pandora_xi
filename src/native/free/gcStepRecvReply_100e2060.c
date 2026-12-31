@@ -804,7 +804,7 @@ E_100e2454:
                 *out_eax = eax;
                 *out_edx = t57;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x298u);
-                t58 = FFWCaDecodeReplyUserMessageInfo(ebp, t57, (uint32_t)(pnx_sp0_src + (uint32_t)(-616)), xi_ld32(pnx_sp0 + (-668)), eax, ecx, edi, 0u, (pnx_esp - 0x14u), ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+                t58 = FFWCaDecodeReplyUserMessageInfo(0u, t57, (uint32_t)(pnx_sp0_src + (uint32_t)(-616)), xi_ld32(pnx_sp0 + (-668)), eax, ecx, edi, 0u, (pnx_esp - 0x14u), ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                 t59 = (*out_edx);
                 eax = t58;
                 edx = t59;
@@ -854,7 +854,7 @@ E_100e240d:
                     *out_eax = eax;
                     *out_ecx = t51;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x298u);
-                    t52 = FFWCaDecodeReplyUserMessageInfo(ebp, t51, xi_ld32(pnx_sp0 + (-672)), xi_ld32(pnx_sp0 + (-668)), eax, ecx, edi, 0u, (pnx_esp - 0x14u), ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+                    t52 = FFWCaDecodeReplyUserMessageInfo(0u, t51, xi_ld32(pnx_sp0 + (-672)), xi_ld32(pnx_sp0 + (-668)), eax, ecx, edi, 0u, (pnx_esp - 0x14u), ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                     t53 = (*out_ecx);
                     eax = t52;
                     ecx = t53;

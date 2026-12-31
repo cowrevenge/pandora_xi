@@ -6,7 +6,7 @@
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 #include "YmResource_fn_10071060_10071060.h"
 
-void CYyMotionQue_ComputeFrameAdvance(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CYyMotionQue_ComputeFrameAdvance(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
@@ -270,7 +270,7 @@ E_1001a9f4:
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));
     *out_edx = edx;
-    return;
+    return eax;
 L_1001a9ab: ;
 E_1001a9ab:
     *out_edx = edx;
@@ -310,7 +310,7 @@ E_1001aa1f:
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));
     *out_edx = edx;
-    return;
+    return eax;
 L_1001aa35: ;
 E_1001aa35:
     d34 = (double)xi_ldf32(pnx_sp0 + (-12));
@@ -325,7 +325,7 @@ E_1001aa46:
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));
     *out_edx = edx;
-    return;
+    return eax;
 L_1001aa55: ;
 E_1001aa55:
     d35 = (double)xi_ldf32(self + (36));
@@ -355,7 +355,7 @@ E_1001aa7a:
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));
     *out_edx = edx;
-    return;
+    return eax;
 L_1001aa85: ;
 E_1001aa85:
     d39 = (double)xi_ldf32(self + (36));
@@ -396,7 +396,7 @@ E_1001aabf:
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));
     *out_edx = edx;
-    return;
+    return t41;
 L_1001aad5: ;
 E_1001aad5:
     if (xi_ld32(self + (4)) == 0u)
@@ -418,7 +418,7 @@ E_1001aaea:
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));
     *out_edx = edx;
-    return;
+    return t44;
 L_1001ab00: ;
 E_1001ab00:
     d45 = (double)xi_ldf32(pnx_sp0 + (-12));
@@ -433,7 +433,7 @@ E_1001ab11:
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));
     *out_edx = edx;
-    return;
+    return eax;
 L_1001ab20: ;
 E_1001ab20:
     d46 = (double)xi_ldf32(self + (36));
@@ -461,7 +461,7 @@ E_1001ab41:
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));
     *out_edx = edx;
-    return;
+    return eax;
 L_1001ab4c: ;
 E_1001ab4c:
     loc_10 = xi_ld32(pnx_sp0 + (-16));
@@ -471,5 +471,5 @@ E_1001ab4e:
     *out_esi = loc_10;
     *out_edi = loc_14;
     *out_edx = edx;
-    return;
+    return eax;
 }

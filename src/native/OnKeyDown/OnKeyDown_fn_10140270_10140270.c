@@ -11,7 +11,7 @@
 #include "gm_debug_prefix_wrapper_10097b40.h"
 #include "player_can_use_item_gate_10097d50.h"
 
-void OnKeyDown_fn_10140270(uint32_t pnx_entry, struct OnKeyDown *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t OnKeyDown_fn_10140270(uint32_t pnx_entry, struct OnKeyDown *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -191,7 +191,7 @@ E_101402b2:
         *out_edx = edx;
         t16 = (self->field_0x8);
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t17 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, t16), 5u, 0xcu, 0u, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t17 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, t16), 5u, 0xcu, 0u, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t18 = (*out_ecx);
         t19 = (*out_edx);
         *out_edx = t19;
@@ -231,7 +231,7 @@ E_1014031a:
         *out_edx = edx;
         t43 = (self->field_0x8);
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t44 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, t43), 5u, 6u, 0u, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t44 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, t43), 5u, 6u, 0u, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t45 = (*out_ecx);
         t46 = (*out_edx);
         eax = t44;
@@ -273,11 +273,11 @@ E_10140342:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t51 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (self->field_0x8)), 5u, 0xau, 0u, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t51 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (self->field_0x8)), 5u, 0xau, 0u, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t52 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t52;
-    return;
+    return t51;
 L_101402db: ;
 E_101402db:
     *out_eax = eax;
@@ -302,7 +302,7 @@ E_101402ea:
         *out_edx = edx;
         t30 = (self->field_0x8);
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t31 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, t30), 0xbu, 0xcu, 0u, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t31 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, t30), 0xbu, 0xcu, 0u, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t32 = (*out_ecx);
         t33 = (*out_edx);
         *out_edx = t33;
@@ -326,7 +326,7 @@ E_10140352:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t53 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (self->field_0x8)), 0xbu, 0xau, 0u, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t53 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (self->field_0x8)), 0xbu, 0xau, 0u, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t54 = (*out_edx);
     eax = t53;
     edx = t54;
@@ -334,5 +334,5 @@ L_1014035e: ;
 E_1014035e:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

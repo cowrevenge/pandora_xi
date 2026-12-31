@@ -25,7 +25,7 @@ uintptr_t CD3DXText_OnResetDevice(uint32_t pnx_entry, struct o_102f4a63_1 *self,
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(void **)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t ***)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
@@ -35,7 +35,7 @@ uintptr_t CD3DXText_OnResetDevice(uint32_t pnx_entry, struct o_102f4a63_1 *self,
     uint32_t l_18;
     uint32_t l_14;
     uintptr_t l_10;
-    void *l_c;
+    uintptr_t l_c;
     uintptr_t **l_8;
     uint32_t l_4;
 #endif
@@ -59,10 +59,10 @@ uintptr_t CD3DXText_OnResetDevice(uint32_t pnx_entry, struct o_102f4a63_1 *self,
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    uintptr_t *t5;
+    void *t5;
     uintptr_t t6;
     uintptr_t t7;
-    uintptr_t t8;
+    uintptr_t *t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
@@ -115,7 +115,7 @@ uintptr_t CD3DXText_OnResetDevice(uint32_t pnx_entry, struct o_102f4a63_1 *self,
             in_esi = l_1c;
             loc_18 = l_18;
             loc_10 = l_10;
-            loc_c = (uintptr_t)l_c;
+            loc_c = l_c;
             *out_ebp = l_4;
             *out_esi = l_1c;
             goto E_102f4aa3;
@@ -129,7 +129,7 @@ uintptr_t CD3DXText_OnResetDevice(uint32_t pnx_entry, struct o_102f4a63_1 *self,
             in_esi = l_1c;
             loc_18 = l_18;
             loc_10 = l_10;
-            loc_c = (uintptr_t)l_c;
+            loc_c = l_c;
             *out_ebp = l_4;
             *out_ebx = l_20;
             *out_edi = l_24;
@@ -145,7 +145,7 @@ uintptr_t CD3DXText_OnResetDevice(uint32_t pnx_entry, struct o_102f4a63_1 *self,
             in_esi = l_1c;
             loc_18 = l_18;
             loc_10 = l_10;
-            loc_c = (uintptr_t)l_c;
+            loc_c = l_c;
             *out_ebp = l_4;
             *out_ebx = l_20;
             *out_edi = l_24;
@@ -162,7 +162,7 @@ uintptr_t CD3DXText_OnResetDevice(uint32_t pnx_entry, struct o_102f4a63_1 *self,
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
-            loc_c = (uintptr_t)l_c;
+            loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4;
             *out_ebx = l_20;
@@ -180,7 +180,7 @@ uintptr_t CD3DXText_OnResetDevice(uint32_t pnx_entry, struct o_102f4a63_1 *self,
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
-            loc_c = (uintptr_t)l_c;
+            loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4;
             *out_ebx = l_20;
@@ -198,7 +198,7 @@ uintptr_t CD3DXText_OnResetDevice(uint32_t pnx_entry, struct o_102f4a63_1 *self,
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
-            loc_c = (uintptr_t)l_c;
+            loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4;
             *out_ebx = l_20;
@@ -215,7 +215,7 @@ uintptr_t CD3DXText_OnResetDevice(uint32_t pnx_entry, struct o_102f4a63_1 *self,
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
-            loc_c = (uintptr_t)l_c;
+            loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4;
             *out_ebx = l_20;
@@ -232,7 +232,7 @@ uintptr_t CD3DXText_OnResetDevice(uint32_t pnx_entry, struct o_102f4a63_1 *self,
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
-            loc_c = (uintptr_t)l_c;
+            loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4;
             *out_ebx = l_20;
@@ -249,7 +249,7 @@ uintptr_t CD3DXText_OnResetDevice(uint32_t pnx_entry, struct o_102f4a63_1 *self,
             loc_18 = l_18;
             loc_14 = l_14;
             loc_10 = l_10;
-            loc_c = (uintptr_t)l_c;
+            loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4;
             *out_esi = l_1c;
@@ -280,7 +280,7 @@ E_102f4a63:;
         *out_eax = (uintptr_t)(&self->f_58);
         *out_ecx = 0u;
         *out_edx = in_edx;
-        t2 = ((XI_AT(-68) D3DXCheckTextureRequirements(t1, (void **)(&self->f_58), (uintptr_t)(&self->f_5c), 0, loc_10, (uintptr_t *)(&self->f_54), loc_c, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
+        t2 = ((XI_AT(-68) D3DXCheckTextureRequirements(t1, &self->f_58, &self->f_5c, 0u, loc_10, &self->f_54, loc_c, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         if (((int32_t)t2) < 0)
@@ -305,9 +305,9 @@ E_102f4a63:;
             t5 = self->f_54;
             t6 = self->f_5c;
             t7 = self->f_58;
-            t8 = (uintptr_t)self->f_4;
+            t8 = self->f_4;
             *out_eax = eax;
-            t9 = D3DXCreateTexture(-72, (uintptr_t)((void *)(*out_ecx)), t8, t7, t6, 1u, loc_10, (uintptr_t)t5, (uintptr_t)((void *)loc_c), loc_8, 0u, 0u, edx, 0u, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)t5, (uintptr_t)((void *)loc_c), loc_8, t8, t7, t6, 1u, loc_10);
+            t9 = D3DXCreateTexture(-72, (uintptr_t)((void *)(*out_ecx)), 1u, loc_10, (uintptr_t)t5, loc_c, loc_8, (uintptr_t)t8, t7, t6, 0u, 0u, edx, 0u, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)t8, t7, t6, 1u, loc_10, (uintptr_t)t5, loc_c, loc_8);
             if (((int32_t)t9) < 0)
             {
                 eax = t9;

@@ -1,18 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100db810.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100db810 */
+#define XI_TYPED
 #include "NT_SYS_setChrName_100db810.h"
+
+/* not converted yet: gcLoginSetChrName */
+#ifdef XI_JUDGE32
 #include "gcLoginSetChrName_100ef990.h"
-
-void NT_SYS_setChrName(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define gcLoginSetChrName(a0, a1, a2, a3, a4) (gcLoginSetChrName)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+extern void gcLoginSetChrName(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void NT_SYS_setChrName(uintptr_t param_1, struct o_100db810_1 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-*out_eax = param_2;
-*out_ecx = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (gcLoginSetChrName((*out_ecx), (*out_eax), out_eax), (*out_eax));
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    *out_eax = (uintptr_t)param_2;
+    *out_ecx = param_1;
+    (gcLoginSetChrName((*out_ecx), (uintptr_t)((struct o_100db810_1 *)(*out_eax)), out_eax, &pnx_callee_ecx, &pnx_callee_edx), (uint32_t)(*out_eax));
+    return;
 }
+
+#undef gcLoginSetChrName
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NT_SYS_setChrName(a0, a1, a2, a3, a4) NT_SYS_setChrName((uintptr_t)(uintptr_t)(a0), (struct o_100db810_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

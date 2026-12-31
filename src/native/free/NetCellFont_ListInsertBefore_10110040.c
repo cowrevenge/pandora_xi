@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "NetCellFont_ListInsertBefore_10110040.h"
 
-void NetCellFont_ListInsertBefore(struct o_1010ba90_0 *param_1, struct o_1010ba90_1 *param_2)
+void NetCellFont_ListInsertBefore(struct o_1010e790_0 *param_1, struct o_1010b4a0_v122 *param_2)
 {
     struct o_1010ba90_v2 *iVar1;
     iVar1 = param_2->f_4;
@@ -20,4 +20,4 @@ void NetCellFont_ListInsertBefore(struct o_1010ba90_0 *param_1, struct o_1010ba9
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_ListInsertBefore(a0, a1) NetCellFont_ListInsertBefore((struct o_1010ba90_0 *)(uintptr_t)(a0), (struct o_1010ba90_1 *)(uintptr_t)(a1))
+#define NetCellFont_ListInsertBefore(a0, a1) NetCellFont_ListInsertBefore((struct o_1010e790_0 *)(uintptr_t)(a0), (struct o_1010b4a0_v122 *)(uintptr_t)(a1))

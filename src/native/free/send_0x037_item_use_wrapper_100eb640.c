@@ -10,7 +10,7 @@ void send_0x037_item_use_wrapper(uint32_t param_1, void *param_2, uint32_t param
     *out_eax = param_3;
     *out_ecx = (uintptr_t)param_2;
     *out_edx = param_1;
-    *out_eax = (XI_AT(-20) send_0x037_item_use(((void *)(*out_ecx)), (uint32_t)(*out_edx), (uintptr_t)((void *)(*out_ecx)), (uint32_t)(*out_eax), 0u, out_eax, &pnx_callee_ecx));
+    *out_eax = (XI_AT(-20) send_0x037_item_use(((void *)(*out_ecx)), 0u, (uint32_t)(*out_edx), (uintptr_t)((void *)(*out_ecx)), (uint32_t)(*out_eax), out_eax, &pnx_callee_ecx));
     return;
 }
 

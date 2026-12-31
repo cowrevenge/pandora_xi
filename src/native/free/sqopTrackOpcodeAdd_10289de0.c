@@ -34,7 +34,7 @@ uint32_t sqopTrackOpcodeAdd(struct o_10289de0_0 *arg1, uint32_t arg2, uint32_t *
     ecx = arg1->f_8;
     *out_eax = eax;
     *out_edx = in_edx;
-    t1 = sq_debug_printf(-12, (uintptr_t)(&g_103b96fc), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b96fc));
+    t1 = sq_debug_printf(-16, (uintptr_t)(&g_103b96fc), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b96fc));
     t2 = (*out_edx);
     *out_edx = t2;
     return 0xffffffffu;

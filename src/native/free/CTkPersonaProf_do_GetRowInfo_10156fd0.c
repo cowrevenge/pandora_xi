@@ -30,24 +30,24 @@ extern void TargetMenu_do_GetEntryPtr_method(uintptr_t, uintptr_t, uintptr_t, ui
 extern uintptr_t XiAtelMess_do_InvertBytes(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiAtelMess_do_InvertBytes(sp, ...) (XiAtelMess_do_InvertBytes)(__VA_ARGS__)
 #endif
-uint32_t CTkPersonaProf_do_GetRowInfo(struct o_10156fd0_0 *self, struct o_10156fd0_1 *arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t CTkPersonaProf_do_GetRowInfo(struct o_10156fd0_0 *self, struct o_10156e80_0 *arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_1c;
     uintptr_t l_18;
     uintptr_t l_14;
-    uintptr_t l_10;
-    uintptr_t l_c;
-    uintptr_t l_8;
+    uint32_t l_10;
+    uint32_t l_c;
+    uint32_t l_8;
     uintptr_t l_4;
 #endif
     uintptr_t t1;
@@ -61,45 +61,45 @@ uint32_t CTkPersonaProf_do_GetRowInfo(struct o_10156fd0_0 *self, struct o_10156f
     uintptr_t t8;
     uintptr_t t9;
     l_4 = (uintptr_t)self;
-    l_8 = (uintptr_t)in_ebx;
-    l_c = (uintptr_t)in_esi;
-    l_10 = (uintptr_t)in_edi;
+    l_8 = in_ebx;
+    l_c = in_esi;
+    l_10 = in_edi;
     t1 = self->f_86c;
     l_14 = t1;
     *out_eax = t1;
-    t2 = ((struct o_10156fd0_v11 *)(XI_AT(16) Allocator_Generic(XI_ROOM(t1), out_eax, out_ecx, out_edx)));
+    t2 = ((struct o_10156fd0_v11 *)(XI_AT(-24) Allocator_Generic(XI_ROOM(t1), out_eax, out_ecx, out_edx)));
     l_14 = arg2;
     l_18 = (uintptr_t)(&l_4);
     *out_edx = (uintptr_t)(&l_4);
-    *out_eax = DmsgText_GetRowInfo((struct o_10257ca0_0 *)(&self->p_810), &l_4, arg2, out_edx);
+    *out_eax = DmsgText_GetRowInfo((struct o_10257ca0_0 *)(&self->f_810), &l_4, arg2, out_edx);
     t3 = (*out_edx);
     t4 = self->f_86c;
     l_14 = t4;
     l_18 = (uintptr_t)self;
     l_1c = (uintptr_t)t2;
     *out_eax = t4;
-    t5 = ((XI_AT(-24) TextInputFiles_SubmitFileOrExit((struct o_1003c740_0 *)(&self->f_860), (uintptr_t)t2, (uintptr_t)self, t4, out_eax, out_ecx, out_edx)), (*out_eax));
+    t5 = ((XI_AT(-32) TextInputFiles_SubmitFileOrExit((struct o_101c5a40_0 *)(&self->f_860), (uintptr_t)t2, (uintptr_t)self, t4, out_eax, out_ecx, out_edx)), (*out_eax));
     t6 = self->f_86c;
     l_14 = t6;
     l_18 = (uintptr_t)t2;
     *out_edx = t6;
-    *out_eax = XiAtelMess_do_InvertBytes(-20, (uintptr_t)(&self->p_810), (uintptr_t)t2, t6, (*out_eax), out_ecx, out_edx);
+    *out_eax = XiAtelMess_do_InvertBytes(-28, (uintptr_t)(&self->f_810), (uintptr_t)t2, t6, (*out_eax), out_ecx, out_edx);
     t7 = (*out_edx);
     l_14 = arg3;
     l_18 = (uintptr_t)t2;
     l_1c = (uintptr_t)arg1;
-    *out_ebx = (uintptr_t)(&self->p_810);
+    *out_ebx = (uintptr_t)(&self->f_810);
     *out_eax = arg3;
     *out_ecx = (uintptr_t)self;
     *out_edx = t7;
-    t8 = (TargetMenu_do_GetEntryPtr_method(-24, (uintptr_t)arg1, (uintptr_t)t2, arg3, out_eax, out_edx), (*out_eax));
+    t8 = (TargetMenu_do_GetEntryPtr_method(-32, (uintptr_t)arg1, (uintptr_t)t2, arg3, out_eax, out_edx), (*out_eax));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     l_14 = (uintptr_t)t2;
-    *out_eax = (XI_AT(-16) operator_delete((uintptr_t)t2, out_eax, out_ecx));
-    *out_ebx = (uintptr_t)in_ebx;
-    *out_esi = (uintptr_t)in_esi;
-    *out_edi = (uintptr_t)in_edi;
+    *out_eax = (XI_AT(-24) operator_delete((uintptr_t)t2, out_eax, out_ecx));
+    *out_ebx = in_ebx;
+    *out_esi = in_esi;
+    *out_edi = in_edi;
     return 1u;
     return 0u;
 }
@@ -115,4 +115,4 @@ uint32_t CTkPersonaProf_do_GetRowInfo(struct o_10156fd0_0 *self, struct o_10156f
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkPersonaProf_do_GetRowInfo(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a8) CTkPersonaProf_do_GetRowInfo((struct o_10156fd0_0 *)(uintptr_t)(a0), (struct o_10156fd0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define CTkPersonaProf_do_GetRowInfo(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a8) CTkPersonaProf_do_GetRowInfo((struct o_10156fd0_0 *)(uintptr_t)(a0), (struct o_10156e80_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

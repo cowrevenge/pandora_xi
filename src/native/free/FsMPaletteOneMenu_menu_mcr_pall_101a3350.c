@@ -20,7 +20,7 @@ void FsMPaletteOneMenu_menu_mcr_pall(uint32_t *param_1, uint32_t pnx_sp0_src, ui
         if ((int8_t)(*(uint8_t *)((char *)(param_1) + 12u)) != '\x02') goto L_101a3374;
         pcVar1 = 0x1037633cu;
       }
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), pcVar1, 0u, (pnx_esp - 0x8u), out_edx), 0u);
+      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), pcVar1, 0u, (pnx_sp0_src - 0xcu), out_edx), 0u);
     L_101a3374:
       *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(0);
 ;

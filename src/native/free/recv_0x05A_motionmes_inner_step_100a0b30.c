@@ -3,7 +3,7 @@
 #include "recv_0x05A_motionmes_inner_step_100a0b30.h"
 #include "recv_0x05A_motionmes_shared_step_100a0b10.h"
 
-uint32_t recv_0x05A_motionmes_inner_step(uint32_t pnx_entry, uint32_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t recv_0x05A_motionmes_inner_step(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uint32_t eax;
     uintptr_t edx;
@@ -54,4 +54,4 @@ E_100a0b4f:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x05A_motionmes_inner_step(a0, a1, a2, a3, a4, a5) recv_0x05A_motionmes_inner_step(((a0) == 0x100a0b42u ? 1u : (a0) == 0x100a0b4bu ? 2u : (a0) == 0x100a0b4fu ? 3u : 0u), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define recv_0x05A_motionmes_inner_step(a0, a1, a2, a3, a4, a5) recv_0x05A_motionmes_inner_step(((a0) == 0x100a0b42u ? 1u : (a0) == 0x100a0b4bu ? 2u : (a0) == 0x100a0b4fu ? 3u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

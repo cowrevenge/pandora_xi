@@ -20,7 +20,7 @@ uint32_t t1;
     *out_ecx = t1;
     *out_edx = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, (*out_ecx)), 0x6cu, t2, t1, (uint32_t)(uintptr_t)(self + 0x14u), 0x80808080u, in_eax, in_ebp, in_ebx, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_eax, (pnx_esp - 0x18u), 0x6cu, t2, t1, (uint32_t)(uintptr_t)(self + 0x14u), 0x80808080u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, (*out_ecx)), (uint32_t)(uintptr_t)(self + 0x14u), t2, t1, (uint32_t)(uintptr_t)(self + 0x14u), 0x80808080u, in_eax, in_ebp, in_ebx, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_eax, (pnx_sp0_src - 0x1cu), 0x6cu, t2, t1, (uint32_t)(uintptr_t)(self + 0x14u), 0x80808080u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     t5 = (t3 & 0xffff0000u) | (uint16_t)((self->field_0x5e) + 0x12u);

@@ -4,7 +4,7 @@
 #include "menu_conf1_empty_10228b50.h"
 #include "menu_conf1_fn_10228b40_10228b40.h"
 
-void menu_config_OnRecvRequest(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t menu_config_OnRecvRequest(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uint32_t eax;
     uint32_t edx;
@@ -30,7 +30,7 @@ void menu_config_OnRecvRequest(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, 
         edx = t4;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

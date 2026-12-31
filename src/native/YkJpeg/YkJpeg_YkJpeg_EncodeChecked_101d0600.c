@@ -15,7 +15,7 @@
 extern uintptr_t YkJpeg_YkJpeg_Encode(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YkJpeg_YkJpeg_Encode(sp, ...) (YkJpeg_YkJpeg_Encode)(__VA_ARGS__)
 #endif
-uint32_t YkJpeg_YkJpeg_EncodeChecked(struct x_YkJpeg *self, uint32_t arg4, uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t YkJpeg_YkJpeg_EncodeChecked(struct x_YkJpeg *self, uintptr_t arg4, uintptr_t arg1, uint32_t arg2, struct o_10001e70_v183 *arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -23,15 +23,15 @@ uint32_t YkJpeg_YkJpeg_EncodeChecked(struct x_YkJpeg *self, uint32_t arg4, uintp
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax = 0u;
-    uintptr_t edx = *out_edx;
-    uintptr_t esi = 0u;
-    uintptr_t t1;
+    uint32_t eax;
+    uintptr_t edx = (uint32_t)(*out_edx);
+    uintptr_t esi;
+    uint32_t t1;
     uintptr_t t2;
     *out_eax = arg1;
     *out_edx = arg2;
-    t1 = YkJpeg_YkJpeg_Encode(-20, 0x0u, (uintptr_t)self, arg1, arg2, arg3, arg4, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, edx, esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-    t2 = *out_edx;
+    t1 = ((uint32_t)YkJpeg_YkJpeg_Encode(-28, 0x0u, (uintptr_t)self, arg4, arg1, arg2, (uintptr_t)arg3, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (uint32_t)edx, esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         esi = t1;
@@ -41,13 +41,13 @@ uint32_t YkJpeg_YkJpeg_EncodeChecked(struct x_YkJpeg *self, uint32_t arg4, uintp
         eax = t1;
         edx = t2;
         esi = t1;
-        ((XI_AT(-12) YkJpeg_YkJpeg_Dispose((struct o_101d0880_0 *)self, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+        ((XI_AT(-12) YkJpeg_YkJpeg_Dispose((struct o_10111a60_v154 *)self, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     }
     return (uint32_t)esi;
-    return (uint32_t)eax;
+    return eax;
 }
 
 #undef YkJpeg_YkJpeg_Encode
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkJpeg_YkJpeg_EncodeChecked(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a15) YkJpeg_YkJpeg_EncodeChecked((struct x_YkJpeg *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define YkJpeg_YkJpeg_EncodeChecked(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a15) YkJpeg_YkJpeg_EncodeChecked((struct x_YkJpeg *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_10001e70_v183 *)(uintptr_t)(a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

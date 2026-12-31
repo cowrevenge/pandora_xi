@@ -54,7 +54,7 @@ double d1;
     *out_ecx = t3;
     *out_edx = t8;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t10 = WithinEpsilon(cow_f2bits(d9), cow_f2bits((double)(float)0.0), (pnx_esp - 0xcu), cow_f2bits(d9), cow_f2bits((double)(float)0.0), pnx_st, pnx_top, 0u);
+    t10 = WithinEpsilon(cow_f2bits(d9), cow_f2bits((double)(float)0.0), (pnx_sp0_src - 0x1cu), cow_f2bits(d9), cow_f2bits((double)(float)0.0), pnx_st, pnx_top, 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if (t10 == 0u)

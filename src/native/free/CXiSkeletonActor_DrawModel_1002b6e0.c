@@ -693,7 +693,7 @@ E_1002b9cb:
 E_1002b9d9:
             xi_st32(pnx_sp0 + (-144), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8cu);
-            (KzObject_fn_10027d10(XI_CAST(struct KzObject *, 0x10457158u), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0u, edi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            KzObject_fn_10027d10(XI_CAST(struct KzObject *, 0x10457158u), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0u, edi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
 E_1002b9e8:
             xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-144), (uint32_t)((XI_GLOBAL(uint32_t, 0x104570f8u))));
             xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-148), (uint32_t)((XI_GLOBAL(uint32_t, 0x10457100u))));
@@ -776,7 +776,7 @@ E_1002baba:
             xi_st32(pnx_sp0 + (-144), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8cu);
-            (KzObject_fn_10027d10(XI_CAST(struct KzObject *, 0x104574f8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0u, edi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            KzObject_fn_10027d10(XI_CAST(struct KzObject *, 0x104574f8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0u, edi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
             t75 = (*out_ecx);
             t76 = (*out_edx);
             ecx = t75;
@@ -806,7 +806,7 @@ E_1002baeb:
                 *out_edx = (XI_GLOBAL(uint32_t, 0x104574b4u));
                 t78 = (XI_GLOBAL(uint32_t, 0x104574b4u));
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8cu);
-    t79 = (uint32_t)(uintptr_t)((ProjTex_CaptureToTarget((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x90u), t78, eax, (XI_GLOBAL(uint32_t, 0x10457458u)), (XI_GLOBAL(uint32_t, 0x1045726cu)), 0u, edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t79 = (uint32_t)(uintptr_t)((ProjTex_CaptureToTarget((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x90u), (XI_GLOBAL(uint32_t, 0x1045726cu)), t78, eax, (XI_GLOBAL(uint32_t, 0x10457458u)), 0u, edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
                 t80 = (*out_edx);
                 eax = t79;
                 edx = t80;

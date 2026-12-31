@@ -23,13 +23,13 @@ void XiDancerActor_XiDancerActor_create_geom_actor(uint32_t param_1, uintptr_t p
     *out_ecx = param_3;
     *out_edx = param_2;
     uintptr_t iVar1;
-    iVar1 = (uintptr_t)((struct o_100ab140_v13 *)XiDancerActor_XiDancerActor_allocate_geom_actor(-20, 0x0u, 0u, param_1, param_2, param_3, param_4, in_esi, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
-    if ((((struct o_100ab140_v13 *)iVar1) == 0) || (iVar1 = (uintptr_t)((struct o_100ab140_v13 *)iVar1)->f_70, iVar1 == 0))
+    iVar1 = (uintptr_t)((struct o_100ab0f0_t3 *)XiDancerActor_XiDancerActor_allocate_geom_actor(-20, 0x0u, param_4, param_1, param_2, param_3, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
+    if ((((struct o_100ab0f0_t3 *)iVar1) == 0) || (iVar1 = (uintptr_t)((struct o_100ab0f0_t3 *)iVar1)->f_70, iVar1 == 0))
     {
         *out_eax = 0;
         return;
     }
-    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)iVar1 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_100ab140_v16 *)iVar1)->f_74) & 0xffffu));
+    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)iVar1 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_100ab140_v17 *)iVar1)->f_74) & 0xffffu));
     return;
 }
 

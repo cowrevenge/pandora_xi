@@ -84,7 +84,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)eax * 4u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = YkCommon_ActorPairTest1FF(eax, eax, (pnx_esp - 0x10u));
+    t7 = YkCommon_ActorPairTest1FF(eax, eax, (pnx_sp0_src - 0x10u));
     t8 = (*out_edx);
     if ((uint8_t)t7 == 0u)
     {

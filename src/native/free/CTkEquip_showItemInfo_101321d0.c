@@ -5,7 +5,7 @@
 #include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
 #include "equip_slot_index_from_id_10131680.h"
 
-void CTkEquip_showItemInfo(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CTkEquip_showItemInfo(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -110,7 +110,7 @@ L_10132230: ;
     t8 = CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), ebx, 1u, eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     *out_edx = t9;
-    return;
+    return t8;
 L_10132258: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
@@ -120,5 +120,5 @@ L_10132258: ;
     edx = t11;
 L_10132261: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

@@ -3,7 +3,7 @@
 #include "sse2_D3DXMatrixMultiplyTranspose_102fb100.h"
 #include "pnx_simd.h"
 
-void sse2_D3DXMatrixMultiplyTranspose(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
+uint32_t sse2_D3DXMatrixMultiplyTranspose(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -92,5 +92,5 @@ void sse2_D3DXMatrixMultiplyTranspose(uint32_t arg1, uint32_t arg2, uint32_t arg
     { /* movlps qword ptr [ecx + 0x28], xmm0 */ uint32_t A = arg1 + 0x28u; xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_xmm[0].q[0])); }
     { /* movhps qword ptr [ecx + 0x38], xmm0 */ uint32_t A = arg1 + 0x38u; xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_xmm[0].q[1])); }
     *out_edx = arg2;
-    return;
+    return arg1;
 }

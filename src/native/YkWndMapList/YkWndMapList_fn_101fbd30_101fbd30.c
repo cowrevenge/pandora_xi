@@ -16,7 +16,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t1, 1u, 1u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_edx), 0u);
+    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (uint32_t)(xi_ld32(((uint32_t)(uintptr_t)(self)) + 8u))), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t1, 1u, 0u, 0u, 0u, (pnx_sp0_src - 0x1cu), &pnx_callee_edx), 0u);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(0u));
     return;

@@ -9,6 +9,9 @@
 
 uint32_t KaHelpMes_SetHelpMes(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xa, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -61,7 +64,7 @@ unsigned af;
     *out_eax = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
-    t2 = (uint32_t)(uintptr_t)((KaHelpMes_ClearHelpMes((uint32_t)(uintptr_t)(self), t1, cf, in_df, 0u, ebx, edi, esi, of, pf, sf, zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (uint32_t)(uintptr_t)((KaHelpMes_ClearHelpMes((uint32_t)(uintptr_t)(self), t1, cf, in_df, (*out_ebp), ebx, edi, esi, of, pf, sf, zf, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t3 = (*out_edx);
     *out_edx = t3;
     return (t2 & 0xffffff00u) | 1u;
@@ -167,10 +170,10 @@ L_102210bf: ;
 L_10221193: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t17 = (TargetMenu_CallIfNot3(loc_18, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (TargetMenu_CallIfNot3(loc_18, eax, (pnx_sp0_src - 0x1cu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t18 = (*out_edx);
     *out_edx = t18;
-    t19 = (uint32_t)(uintptr_t)((KaHelpMes_SetDispBuffer(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), af, cf, in_df, in_ebp, ebx, edi, esi, of, pf, sf, zf, in_ebp, edi, esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t19 = (uint32_t)(uintptr_t)((KaHelpMes_SetDispBuffer(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), af, cf, in_df, in_ebp, ebx, edi, esi, of, pf, sf, zf, in_ebp, edi, esi, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t20 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-8));
     *out_esi = xi_ld32(pnx_sp0 + (-16));

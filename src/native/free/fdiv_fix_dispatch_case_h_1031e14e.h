@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void fdiv_fix_dispatch_case_h();
+uint32_t fdiv_fix_dispatch_case_h();

@@ -150,7 +150,7 @@ E_101cdf89:
                         xi_st32(pnx_sp0 + (-40), (uint32_t)(uintptr_t)(self));
                         *out_edx = edx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-                        (YkFurniture_RotChild(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), arg1, esi, 0u, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        (YkFurniture_RotChild(XI_CAST(unsigned char *, ecx), arg1, arg1, esi, 0u, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         t3 = (*out_edx);
                         edx = t3;
                     }

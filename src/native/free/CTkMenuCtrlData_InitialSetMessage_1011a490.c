@@ -7,7 +7,7 @@
 #include "Menu_GetFocusedItem_10160c90.h"
 #include "TargetMenu_SetText_10150ce0.h"
 
-void CTkMenuCtrlData_InitialSetMessage(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkMenuCtrlData_InitialSetMessage(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
@@ -98,7 +98,7 @@ L_1011a4be: ;
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edi = xi_ld32(pnx_sp0 + (-16));
     *out_ebp = xi_ld32(pnx_sp0 + (-8));
-    return;
+    return eax;
 L_1011a4df: ;
     t8 = xi_ld32(XI_PTR(unsigned char *, esi) + (60));
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (60)) != 0u)
@@ -210,7 +210,7 @@ L_1011a4df: ;
                 xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0x10u;
-                t11 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), eax, 1u, eax, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t11 = TargetMenu_SetText(XI_CAST(unsigned char *, ecx), eax, 1u, eax, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
                 xi_st8(self + (108), (uint8_t)(1u));
                 eax = t11;
                 loc_4 = xi_ld32(pnx_sp0 + (-4));
@@ -224,5 +224,5 @@ L_1011a555: ;
     *out_esi = loc_c;
     *out_edi = loc_10;
     *out_ebp = loc_8;
-    return;
+    return eax;
 }

@@ -6,7 +6,7 @@
 #include "CGenericList_dtor_10269ac0.h"
 #include "operator_delete_10311bf0.h"
 
-void CMsgThread_dtor(struct o_10265e80_0 *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t CMsgThread_dtor(struct o_10265e80_0 *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -166,7 +166,7 @@ L_10265ef0:;
     *out_esi = t22;
     *out_edi = t23;
     *out_edx = t19;
-    return;
+    return t18;
 }
 
 #undef l_10

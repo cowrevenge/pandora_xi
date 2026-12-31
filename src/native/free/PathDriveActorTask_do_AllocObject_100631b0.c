@@ -4,7 +4,7 @@
 #include "Mem_AllocObject_10028640.h"
 #include "YmFreeMem_prefixed_10028700.h"
 
-void PathDriveActorTask_do_AllocObject(struct o_100631b0_0 *self, uint32_t in_edx, uintptr_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t PathDriveActorTask_do_AllocObject(struct o_100631b0_0 *self, uint32_t in_edx, uintptr_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     double d13;
@@ -47,7 +47,7 @@ void PathDriveActorTask_do_AllocObject(struct o_100631b0_0 *self, uint32_t in_ed
     uint32_t t5;
     uintptr_t t6;
     uint32_t t7;
-    struct o_100631b0_v20 *t8;
+    struct o_10023290_v5 *t8;
     uintptr_t t9;
     if (self->f_4 == 0)
     {
@@ -72,10 +72,10 @@ void PathDriveActorTask_do_AllocObject(struct o_100631b0_0 *self, uint32_t in_ed
     }
     t6 = arg_0x8 * 8u;
     t7 = arg_0x8;
-    t8 = ((struct o_100631b0_v20 *)(XI_AT(-44) Mem_AllocObject(t6, t6, 4u, edx, out_ecx, out_edx)));
+    t8 = ((struct o_10023290_v5 *)(XI_AT(-40) Mem_AllocObject(t6, t6, 4u, edx, out_ecx, out_edx)));
     t9 = (*out_ecx);
     self->f_4 = (struct o_100631b0_v30 *)t8;
-    t10 = ((struct x_YmKeyFrame *)(XI_AT(-40) Mem_AllocObject(t9, t7 << 6u, 4u, t7 << 6u, out_ecx, out_edx)));
+    t10 = ((struct x_YmKeyFrame *)(XI_AT(-48) Mem_AllocObject(t9, t7 << 6u, 4u, t7 << 6u, out_ecx, out_edx)));
     self->f_8 = t10;
     t11 = self->f_4;
     self->f_c = t7;
@@ -87,7 +87,7 @@ void PathDriveActorTask_do_AllocObject(struct o_100631b0_0 *self, uint32_t in_ed
     {
         eax = (uintptr_t)t11;
         esi = t7;
-        ecx = (uintptr_t)((struct o_10024410_9 *)arg_0x4);
+        ecx = (uintptr_t)((struct o_10023290_v29 *)arg_0x4);
         edx = esi;
     L_1006320d:;
         ((struct o_100631b0_v34 *)eax)->f_0 = ((struct o_100631b0_v35 *)ecx)->f_0;
@@ -166,8 +166,8 @@ L_10063232:;
     edx = ((uint32_t)edx) + 1u;
 L_1006339b:;
     *out_edx = (uint32_t)edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define PathDriveActorTask_do_AllocObject(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a2) PathDriveActorTask_do_AllocObject((struct o_100631b0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define PathDriveActorTask_do_AllocObject(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a2) PathDriveActorTask_do_AllocObject((struct o_100631b0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

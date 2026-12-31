@@ -19,7 +19,7 @@ uint32_t esi;
         *out_edx = in_edx;
         t1 = xi_ld16(XI_PTR(unsigned char *, esi) + (116));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = (XiAtelBuff_dtor(XI_CAST(unsigned char *, (*out_edx)), esi, esi, esi, (pnx_esp - 0x4u), 0u, &pnx_callee_esi), 0u);
+        t2 = (XiAtelBuff_dtor(XI_CAST(unsigned char *, (*out_edx)), esi, esi, esi, (pnx_sp0_src - 0xcu), 0u, &pnx_callee_esi), 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
         pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));

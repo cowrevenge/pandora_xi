@@ -15,7 +15,7 @@
 extern uintptr_t sqIOWrite(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqIOWrite(sp, ...) (sqIOWrite)(__VA_ARGS__)
 #endif
-uint32_t build_Hostname_step_sqIOWrite_step_sqIOWrite(uint32_t pnx_entry, void *self, struct o_102b3d90_2 *arg1, uintptr_t arg2, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t build_Hostname_step_sqIOWrite_step_sqIOWrite(uint32_t pnx_entry, void *self, struct o_102b3d90_2 *arg1, uintptr_t arg2, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -57,9 +57,9 @@ uint32_t build_Hostname_step_sqIOWrite_step_sqIOWrite(uint32_t pnx_entry, void *
     switch (pnx_entry)
     {
         case 1:
-            eax = (*out_eax);
-            ecx = (*out_ecx);
-            edx = (*out_edx);
+            eax = (uint32_t)(*out_eax);
+            ecx = (uint32_t)(*out_ecx);
+            edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
             edi = machine_edi;
             in_edi = l_10;
@@ -72,9 +72,9 @@ uint32_t build_Hostname_step_sqIOWrite_step_sqIOWrite(uint32_t pnx_entry, void *
             *out_esi = l_c;
             goto E_102b3de6;
         case 2:
-            eax = (*out_eax);
-            ecx = (*out_ecx);
-            edx = (*out_edx);
+            eax = (uint32_t)(*out_eax);
+            ecx = (uint32_t)(*out_ecx);
+            edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
             edi = machine_edi;
             in_edi = l_10;
@@ -87,9 +87,9 @@ uint32_t build_Hostname_step_sqIOWrite_step_sqIOWrite(uint32_t pnx_entry, void *
             *out_esi = l_c;
             goto E_102b3def;
         case 3:
-            eax = (*out_eax);
-            ecx = (*out_ecx);
-            edx = (*out_edx);
+            eax = (uint32_t)(*out_eax);
+            ecx = (uint32_t)(*out_ecx);
+            edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
             edi = machine_edi;
             in_edi = l_10;
@@ -108,19 +108,19 @@ E_102b3d90:;
     *out_eax = (uintptr_t)(&arg1->f_14);
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = sqIOWrite(-36, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg1->f_14), 4u, 1u, arg2, in_df, ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t1 = sqIOWrite(-36, 0x0u, (uintptr_t)((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->f_14), 4u, 1u, in_df, ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t2 = (uintptr_t)((void *)(*out_ecx));
     t3 = (*out_edx);
     *out_eax = (uintptr_t)(&arg1->p_18);
     *out_edx = t3;
-    t4 = sqIOWrite(-52, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg1->p_18), 4u, 1u, arg2, in_df, ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t4 = sqIOWrite(-52, 0x0u, (uintptr_t)((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->p_18), 4u, 1u, in_df, ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t5 = (*out_edx);
     *out_ecx = (uintptr_t)(&arg1->p_1c);
-    t6 = sqIOWrite(-68, 0x0u, (*out_ecx), (uintptr_t)(&arg1->p_1c), 4u, 1u, arg2, in_df, ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t6 = sqIOWrite(-68, 0x0u, (*out_ecx), arg2, (uintptr_t)(&arg1->p_1c), 4u, 1u, in_df, ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t7 = ((void *)(*out_ecx));
     *out_ecx = (uintptr_t)t7;
     *out_edx = (uintptr_t)(&arg1->p_20);
-    t8 = sqIOWrite(-84, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg1->p_20), 4u, 1u, arg2, in_df, ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t8 = sqIOWrite(-84, 0x0u, (uintptr_t)((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->p_20), 4u, 1u, in_df, ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (arg1->f_2c == 0u)
@@ -157,19 +157,19 @@ E_102b3d90:;
             ecx = t15;
             edx = t16;
             ebp = (uint32_t)ebp + 1u;
-            edi = ((uint32_t)edi) + (uint32_t)t14;
+            edi = (uint32_t)edi + (uint32_t)t14;
             goto L_102b3def;
         }
-        edi = ((uint32_t)edi) + (uint32_t)t14;
+        edi = (uint32_t)edi + (uint32_t)t14;
     }
 L_102b3e0b:;
 E_102b3e0b:;
-    *out_ebx = in_ebx;
+    *out_ebx = (uint32_t)in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return (uint32_t)edi;
-    return (uint32_t)eax;
+    return edi;
+    return eax;
 }
 
 #undef sqIOWrite
@@ -179,4 +179,4 @@ E_102b3e0b:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define build_Hostname_step_sqIOWrite_step_sqIOWrite(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a12) build_Hostname_step_sqIOWrite_step_sqIOWrite(((a0) == 0x102b3de6u ? 1u : (a0) == 0x102b3defu ? 2u : (a0) == 0x102b3e0bu ? 3u : 0u), (void *)(uintptr_t)(a1), (struct o_102b3d90_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))
+#define build_Hostname_step_sqIOWrite_step_sqIOWrite(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a12) build_Hostname_step_sqIOWrite_step_sqIOWrite(((a0) == 0x102b3de6u ? 1u : (a0) == 0x102b3defu ? 2u : (a0) == 0x102b3e0bu ? 3u : 0u), (void *)(uintptr_t)(a1), (struct o_102b3d90_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

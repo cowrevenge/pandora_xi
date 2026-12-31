@@ -6,7 +6,7 @@
 #include "menu_keytops3_fn_1012eb40_1012eb40.h"
 #include "menu_keytops3_fn_1012eba0_1012eba0.h"
 
-void menu_keytops3_fn_1012ec10(struct menu_keytops3 *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t menu_keytops3_fn_1012ec10(struct menu_keytops3 *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -43,7 +43,7 @@ uint32_t eax;
     *out_edx = (in_edx & 0xffffff00u) | t1 | 1u;
     t2 = (XI_GLOBAL(uint32_t, 0x1057876cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (menu_keytops3_fn_1012eb40(XI_PTRP(uint32_t *, self), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t3 = (menu_keytops3_fn_1012eb40(XI_PTRP(uint32_t *, self), (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t4 = (*out_edx);
     if (t3 == 0u)
     {
@@ -60,7 +60,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x4u;
-            t5 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), eax, 2u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t5 = TargetMenu_SetText(XI_CAST(unsigned char *, ecx), eax, 2u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
             t6 = (*out_edx);
             eax = t5;
             edx = t6;
@@ -96,7 +96,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t9 = (CTkHelp_SetHelpString(ecx, eax, eax, 2u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_edx);
     *out_edx = t10;
-    return;
+    return t9;
 L_1012ec93: ;
     t11 = (self->field_0x8);
     xi_st8(XI_PTR(unsigned char *, t11) + (133), (uint8_t)(0u));
@@ -115,7 +115,7 @@ L_1012ec93: ;
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t13 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t13 = TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
         t14 = (*out_edx);
         eax = t13;
         edx = t14;
@@ -133,5 +133,5 @@ L_1012ec93: ;
     }
 L_1012ecd1: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

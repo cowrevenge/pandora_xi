@@ -14,16 +14,16 @@ void ConfigLogRoutingMenu_do_OpenOrCloseByFlag(uint32_t param_1, uintptr_t in_eb
         case 0xb9:
             ;
         case 0xba:
-            *out_eax = ((XI_AT(-12) CTkDrawMessageWindow_fn_10162f30(0u, 0, g_1062193c, 0, (*out_edx), in_ebx, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx)), (*out_eax));
-            *out_eax = ((XI_AT(-12) CTkDrawMessageWindow_fn_10162f30(0u, 0, g_1062193c, 1, (*out_edx), in_ebx, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx)), (*out_eax));
+            *out_eax = (XI_AT(-12) CTkDrawMessageWindow_fn_10162f30(0u, 0, 0u, 0, (*out_edx), in_ebx, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx));
+            *out_eax = (XI_AT(-12) CTkDrawMessageWindow_fn_10162f30(0u, 0, 1, 1, (*out_edx), in_ebx, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx));
             *out_eax = XI_CALL_AT(0, (uintptr_t)c_10162e90, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)(*out_edx), 0u);
             *out_eax = 1;
             return;
         case 0xbb:
             ;
         case 0xbc:
-            *out_eax = ((XI_AT(-12) CTkDrawMessageWindow_fn_10162f30(0u, 0, g_10621940, 0, (*out_edx), in_ebx, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx)), (*out_eax));
-            *out_eax = ((XI_AT(-12) CTkDrawMessageWindow_fn_10162f30(0u, 0, g_10621940, 1, (*out_edx), in_ebx, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx)), (*out_eax));
+            *out_eax = (XI_AT(-12) CTkDrawMessageWindow_fn_10162f30(0u, 0, 0u, 0, (*out_edx), in_ebx, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx));
+            *out_eax = (XI_AT(-12) CTkDrawMessageWindow_fn_10162f30(0u, 0, 1, 1, (*out_edx), in_ebx, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx));
             *out_eax = XI_CALL_AT(0, (uintptr_t)c_10162e90, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)(*out_edx), 0u);
     }
     *out_eax = 1;

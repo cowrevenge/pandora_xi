@@ -11,7 +11,7 @@
 #include "sqmoPlaybackChannelSave_10293a20.h"
 #include "sqmoStreamArrayChannelSave_102a4860.h"
 
-void sqmoChannelReadSQO_in_file_sqmoIO(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t sqmoChannelReadSQO_in_file_sqmoIO(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -127,7 +127,7 @@ E_102962ab:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t8;
-    return;
+    return t7;
 L_102962d1: ;
 E_102962d1:
     *out_edx = edx;
@@ -168,7 +168,7 @@ E_102962e5:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t20;
-    return;
+    return t19;
 L_10296311: ;
 E_10296311:
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) - 0x50001u > 8u)
@@ -189,7 +189,7 @@ E_1029631d:
     case 0x10296397u: goto L_10296397;
     default: XI_TRAP(0x1029631du, "switch");
     }
-    return;
+    return 0;
 L_10296324: ;
 E_10296324:
     *out_eax = eax;
@@ -207,7 +207,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t46;
-    return;
+    return t45;
 L_1029633b: ;
 E_1029633b:
     *out_eax = eax;
@@ -225,7 +225,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t41;
-    return;
+    return t40;
 L_10296352: ;
 E_10296352:
     *out_eax = eax;
@@ -243,7 +243,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t36;
-    return;
+    return t35;
 L_10296369: ;
 E_10296369:
     *out_ebx = arg2;
@@ -262,7 +262,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t31;
-    return;
+    return t30;
 L_10296380: ;
 E_10296380:
     *out_eax = eax;
@@ -280,7 +280,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t26;
-    return;
+    return t25;
 L_10296397: ;
 E_10296397:
     *out_ebx = arg2;
@@ -305,5 +305,5 @@ E_10296397:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t54;
-    return;
+    return t53;
 }

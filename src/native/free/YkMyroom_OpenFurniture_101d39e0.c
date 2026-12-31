@@ -15,7 +15,7 @@ void YkMyroom_OpenFurniture(uint32_t param_1, uint32_t param_2, uint32_t param_3
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
 *out_eax = 0u;
 
@@ -28,18 +28,18 @@ void YkMyroom_OpenFurniture(uint32_t param_1, uint32_t param_2, uint32_t param_3
       piVar1 = (uint32_t)(param_1 + 0x4c + iVar2 * 4);
       iVar2 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0x4c + iVar2 * 4));
       if (iVar2 == 0) {
-        iVar2 = Mem_AllocDefault(244u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx);
+        iVar2 = Mem_AllocDefault(244u, (*out_edx), (pnx_sp0_src - 0x18u), &pnx_callee_ecx, out_edx);
         if (iVar2 == 0) {
           iVar2 = 0;
         }
         else {
-          iVar2 = YkFurniture_ctor(XI_CAST(unsigned char *, (*out_ecx)), param_2, param_3, param_4, param_5, 0u, 0u, 0u, (pnx_esp - 0x14u), param_2, param_3, param_5, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+          iVar2 = YkFurniture_ctor(XI_CAST(unsigned char *, (*out_ecx)), param_4, param_3, param_4, param_5, 0u, 0u, 0u, (pnx_sp0_src - 0x24u), param_2, param_3, param_5, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         }
         xi_st32(XI_PTR(unsigned char *, piVar1) + (0), (uint32_t)(iVar2));
         xi_st16(XI_PTR(unsigned char *, param_1) + (72), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (72)) + 1));
         iVar2 = CTkInspect_fn_100eb490(param_4, param_3, out_edx);
         if ((xi_ld8(XI_PTR(unsigned char *, iVar2) + (17)) & 0x40) != 0) {
-          (YkMyroom_YkMyroom_Locate(XI_CAST(struct YkMyroom *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)), (*out_edx), (pnx_esp - 0x8u), out_eax, out_edx), (*out_eax));
+          (YkMyroom_YkMyroom_Locate(XI_CAST(struct YkMyroom *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)), (*out_edx), (pnx_sp0_src - 0x18u), out_eax, out_edx), (*out_eax));
         }
         (YkMyroom_YkMyroom_place_furniture_by_item((*out_ecx), iVar2, 0u, out_edx), 0u);
         iVar2 = xi_ld32(XI_PTR(unsigned char *, piVar1) + (0));

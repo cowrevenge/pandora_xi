@@ -51,7 +51,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     return (CUnknown_NonDelegatingQueryInterface(arg_0x4, arg_0x8, arg_0xc, pnx_esp, (uint32_t *)(uintptr_t)(out_eax)), *out_eax);
 L_10266ed5: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = GetInterface(arg1 - 4u, arg3, (pnx_esp - 0xcu));
+    t2 = GetInterface(arg1 - 4u, arg3, (pnx_sp0_src - 0x14u));
     t3 = (*out_edx);
     *out_edx = t3;
     return t2;

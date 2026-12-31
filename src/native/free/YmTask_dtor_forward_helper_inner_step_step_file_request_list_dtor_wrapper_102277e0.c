@@ -34,20 +34,20 @@ void YmTask_dtor_forward_helper_inner_step_step_file_request_list_dtor_wrapper(u
     uint32_t t7;
     uintptr_t t8;
     uint32_t t9;
-    if (g_106671b8 == 0)
+    if ((*(&g_106671a4.f_14)) == 0)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        ecx = g_106671b8;
+        ecx = *(&g_106671a4.f_14);
         *out_eax = (uintptr_t)ecx->f_0;
         *out_edx = in_edx;
         t1 = ecx->f_0;
         t2 = XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         t3 = (*out_edx);
-        g_106671b8 = 0;
+        *(&g_106671a4.f_14) = 0;
         eax = t2;
         edx = t3;
     }
@@ -55,24 +55,24 @@ void YmTask_dtor_forward_helper_inner_step_step_file_request_list_dtor_wrapper(u
     {
         esi = (uintptr_t)g_106671bc;
         *out_eax = eax;
-        t4 = (YmTask_wraps_shared_step(-4, (uintptr_t)((struct o_102277e0_v10 *)esi), eax, edx, out_eax, out_edx), (*out_eax));
+        t4 = (YmTask_wraps_shared_step(-8, (uintptr_t)((struct o_10227750_v80 *)esi), eax, edx, out_eax, out_edx), (*out_eax));
         t5 = (uint32_t)(*out_ecx);
         t6 = (*out_edx);
-        t7 = (uint32_t)(XI_AT(-8) operator_delete((uintptr_t)((struct o_102277e0_v10 *)esi), out_eax, out_ecx));
+        t7 = (uint32_t)(XI_AT(-12) operator_delete((uintptr_t)((struct o_10227750_v80 *)esi), out_eax, out_ecx));
         t8 = (*out_edx);
         g_106671bc = 0;
         eax = t7;
         edx = t8;
     }
-    if (g_106671b4 != 0)
+    if ((*((struct o_102277e0_v23 **)&g_106671a4.a_c[0].f_4)) != 0)
     {
-        esi = (uintptr_t)g_106671b4;
+        esi = (uintptr_t)(*((struct o_102277e0_v23 **)&g_106671a4.a_c[0].f_4));
         *out_eax = eax;
         t9 = ((XI_AT(-8) file_request_list_dtor_wrapper((struct o_10227190_0 *)((struct o_102277e0_v23 *)esi), edx, out_eax, out_edx)), (uint32_t)(*out_eax));
         t10 = (uint32_t)(*out_ecx);
         t11 = (uint32_t)(*out_edx);
         (XI_AT(-12) operator_delete((uintptr_t)((struct o_102277e0_v23 *)esi), out_eax, out_ecx));
-        g_106671b4 = 0;
+        *((struct o_102277e0_v23 **)&g_106671a4.a_c[0].f_4) = 0;
     }
     return;
 }

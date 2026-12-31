@@ -283,7 +283,7 @@ E_1022d016:
     *out_eax = t26;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t27 = CheckUse_i_inner_step(XI_CAST(unsigned char *, t25), edx, t26, t25, t24, t23, t22, esi + 0xeu, 0x10485a30u, t21, ebx, t22, 0x10485a30u, ebx);
+    t27 = CheckUse_i_inner_step(XI_CAST(unsigned char *, t25), esi + 0xeu, t21, ebx, t24, t23, edx, t26, t25, t24, t23, t22, 0x10485a30u, ebx);
     t28 = (*out_ecx);
     t29 = (*out_edx);
     if ((uint8_t)t27 != 0u)
@@ -324,7 +324,7 @@ E_1022d062:
     *out_eax = t35;
     *out_edx = t34;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t36 = CheckUse_i_shared_step(t33, t35, t34, t33, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx));
+    t36 = CheckUse_i_shared_step(0x10485a30u, t35, t34, t33, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx));
     t37 = (*out_edx);
     if ((int32_t)(uint16_t)t36 <= (int32_t)xi_ld32(XI_PTR(unsigned char *, ebx) + (36)))
     {

@@ -9,11 +9,11 @@ uintptr_t chat_is_ver_command(struct o_10064440_0 *arg2, uint32_t in_eax, uint32
 #ifdef XI_STACK
 #define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_n8483 *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_n16770 *)(uintptr_t)(xi_my + (-32)))
 #else
     uintptr_t l_28;
     uintptr_t l_24;
-    struct o_n8483 l_20;
+    struct o_n16770 l_20;
 #endif
     uint32_t eax;
     uint32_t ecx;
@@ -28,14 +28,14 @@ uintptr_t chat_is_ver_command(struct o_10064440_0 *arg2, uint32_t in_eax, uint32
     eax = in_eax;
     edx = (uintptr_t)arg2;
 L_10077b4c:;
-    if (((struct o_10064440_v2 *)edx)[1].f_0 == 0x20u)
+    if (((struct o_10004f10_v366 *)edx)[1].f_0 == 0x20u)
     {
-        eax = (eax & 0xffffff00u) | ((struct o_10064440_v2 *)edx)[1].f_0;
-        edx = (uintptr_t)((((struct o_10064440_v2 *)edx) + (1)));
+        eax = (eax & 0xffffff00u) | ((struct o_10004f10_v366 *)edx)[1].f_0;
+        edx = (uintptr_t)((((struct o_10004f10_v366 *)edx) + (1)));
         goto L_10077b4c;
     }
-    eax = (eax & 0xffffff00u) | ((struct o_10064440_v2 *)edx)[1].f_0;
-    edx = (uintptr_t)((((struct o_10064440_v2 *)edx) + (1)));
+    eax = (eax & 0xffffff00u) | ((struct o_10004f10_v366 *)edx)[1].f_0;
+    edx = (uintptr_t)((((struct o_10004f10_v366 *)edx) + (1)));
 L_10077b54:;
     if ((*((uint8_t *)edx)) != 0u)
     {
@@ -60,20 +60,20 @@ L_10077b66:;
         goto L_10077b7c;
     }
     l_20.a_0[(int32_t)ecx] = (uint8_t)((uint8_t)eax);
-    if (((struct o_10064440_v2 *)edx)[1].f_0 != 0x20u)
+    if (((struct o_10004f10_v366 *)edx)[1].f_0 != 0x20u)
     {
-        eax = (eax & 0xffffff00u) | ((struct o_10064440_v2 *)edx)[1].f_0;
+        eax = (eax & 0xffffff00u) | ((struct o_10004f10_v366 *)edx)[1].f_0;
         ecx = ecx + 1u;
-        edx = (uintptr_t)((((struct o_10064440_v2 *)edx) + (1)));
+        edx = (uintptr_t)((((struct o_10004f10_v366 *)edx) + (1)));
         goto L_10077b66;
     }
     ecx = ecx + 1u;
-    edx = (uintptr_t)((((struct o_10064440_v2 *)edx) + (1)));
+    edx = (uintptr_t)((((struct o_10004f10_v366 *)edx) + (1)));
 L_10077b7c:;
     l_20.a_0[(int32_t)ecx] = (uint8_t)0u;
     l_24 = (uintptr_t)(&l_20);
     l_28 = (uintptr_t)(&g_10355408);
-    t1 = Arg_FindInSortedTable((struct o_10077ad0_0 *)(&g_10355408), (struct o_10065250_v113 *)(&l_20), 0u, edx);
+    t1 = Arg_FindInSortedTable((struct o_10077ad0_0 *)(&g_10355408), (struct o_10004f10_18 *)(&l_20), 0u, edx);
     return t1;
     return eax;
 }

@@ -36,7 +36,7 @@ L_1027ca7a:;
         edx = t3;
         *out_ecx = (uintptr_t)ecx;
         *out_edx = edx;
-        ((XI_AT(-16) sqskBone_do_SetIdentity_a_wrapper(((void *)(*out_ecx)), (struct o_1027ca10_3 *)eax, arg2, in_edi, edx, out_ecx, out_edx)), 0u);
+        ((XI_AT(-20) sqskBone_do_SetIdentity_a_wrapper(((void *)(*out_ecx)), (struct o_1027ca10_3 *)eax, arg2, in_edi, edx, out_ecx, out_edx)), 0u);
         t4 = ((void *)(*out_ecx));
         t5 = (uint32_t)(*out_edx);
         ecx = t4;

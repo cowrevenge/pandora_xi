@@ -9,10 +9,10 @@ void ZoneMap_ForEachFindKind5A(struct o_101875e0_0 *self, uintptr_t saved_esi, u
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t node = (uintptr_t)self->f_10;
-    while (((struct o_10126370_v5 *)node) != 0)
+    while (((struct o_1006b090_v8 *)node) != 0)
     {
-        ((XI_AT(-4) YmCombineWeather_FindKind5A(0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
-        node = (uintptr_t)((struct o_10126370_v5 *)node)->f_8;
+        ((XI_AT(-8) YmCombineWeather_FindKind5A(0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
+        node = (uintptr_t)((struct o_1006b090_v8 *)node)->f_8;
     }
     *out_esi = saved_esi;
 }

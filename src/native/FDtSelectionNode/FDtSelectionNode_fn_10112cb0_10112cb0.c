@@ -120,7 +120,7 @@ E_10112d14:
     *out_eax = t4;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t6 = (XiFileManager_readUserFile((XI_GLOBAL(uint32_t, 0x10662dccu)), t5, 0x104e0f08u, 0x104e0f08u, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (XiFileManager_readUserFile((XI_GLOBAL(uint32_t, 0x10662dccu)), t5, t5, 0x104e0f08u, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

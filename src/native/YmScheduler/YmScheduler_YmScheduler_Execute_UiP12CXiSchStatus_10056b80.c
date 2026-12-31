@@ -32,7 +32,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t1 = (*out_edx);
     *out_eax = arg1;
     *out_edx = t1;
-    t2 = Scheduler_CreateTask(0u, XI_PTRP(unsigned char *, self), 0u, 0u, arg2, arg1, in_edi, edx, esi, in_edi, esi, (pnx_esp - 0x14u), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = Scheduler_CreateTask(0u, XI_CAST(unsigned char *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), arg1, 0u, 0u, arg2, in_edi, edx, esi, in_edi, esi, (pnx_esp - 0x14u), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_edx);
     if (t2 == 0u)
     {

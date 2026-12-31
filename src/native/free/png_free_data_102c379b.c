@@ -307,7 +307,7 @@ L_102c3986: ;
 E_102c3986:
                         *out_eax = eax;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-                        t36 = (png_free_data(0u, XI_CAST(unsigned char *, ecx), arg1, esi, 0x20u, edi, in_ebx, edi, edx, esi, edi, esi, (pnx_esp - 0x14u), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+                        t36 = (png_free_data(0u, XI_CAST(unsigned char *, ecx), edi, arg1, 0x20u, edi, in_ebx, edi, edx, esi, edi, esi, (pnx_esp - 0x14u), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                         t37 = (*out_ecx);
                         t38 = (*out_edx);
                         if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (216)))
@@ -488,7 +488,7 @@ L_102c37fe: ;
 E_102c37fe:
     t3 = arg_0x8;
     pnx_esp = pnx_sp0_src - 0x10u;
-    *out_eax = (png_free_data(0u, XI_CAST(unsigned char *, ecx), arg1, esi, 0x4000u, t3, in_ebx, edi, edx, esi, edi, esi, (pnx_esp - 0x14u), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    *out_eax = (png_free_data(0u, XI_CAST(unsigned char *, ecx), t3, arg1, 0x4000u, t3, in_ebx, edi, edx, esi, edi, esi, (pnx_esp - 0x14u), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     arg_0x8 = (uint32_t)(arg_0x8 + 1u);
@@ -524,7 +524,7 @@ L_102c3a0a: ;
 E_102c3a0a:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t43 = (png_free_data(0u, XI_CAST(unsigned char *, ecx), arg1, esi, 0x200u, edi, in_ebx, edi, edx, esi, edi, esi, (pnx_esp - 0x14u), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t43 = (png_free_data(0u, XI_CAST(unsigned char *, ecx), edi, arg1, 0x200u, edi, in_ebx, edi, edx, esi, edi, esi, (pnx_esp - 0x14u), esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t44 = (*out_ecx);
     t45 = (*out_edx);
     if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (192)))

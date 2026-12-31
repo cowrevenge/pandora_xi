@@ -28,7 +28,7 @@ L_10129b51:;
     *out_edx = edx;
     return (arg1 & 0xffffff00u) | 1u;
 L_10129b5e:;
-    t1 = (XI_AT(-20) CTkMsgWinData_fn_10129bb0((uint8_t)arg1, 1u, 0xb9u, 0xbau, in_eax, edx, 0u, out_ecx, out_edx, &pnx_callee_esi));
+    t1 = (XI_AT(-20) CTkMsgWinData_fn_10129bb0(0xbau, (uint8_t)arg1, 1u, 0xb9u, in_eax, edx, 0u, out_ecx, out_edx, &pnx_callee_esi));
     t2 = (*out_edx);
     *out_edx = t2;
     return (t1 & 0xffffff00u) | (((uint8_t)t1) != 0u);

@@ -6,7 +6,7 @@
 #include "CTkInputCtrl_FreeNotice_10157660.h"
 #include "CTkInputCtrl_SetTarget_P10CTkXiActorc_10157b40.h"
 
-void CTkInputCtrl_SetOldTarget(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t CTkInputCtrl_SetOldTarget(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -66,7 +66,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             loc_8 = 1u;
         }
         pnx_esp = pnx_sp0_src - 0x8u;
-        (CTkInputCtrl_FreeNotice((unsigned char *)(uintptr_t)(uintptr_t)(self), loc_8, edx, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CTkInputCtrl_FreeNotice((unsigned char *)(uintptr_t)(uintptr_t)(self), loc_8, edx, (pnx_sp0_src - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t7 = xi_ld32(self + (92));
         xi_st8(self + (82), (uint8_t)(0u));
         t8 = (t7 & 0xffffff00u) | (t7 & 0xf3u);
@@ -75,5 +75,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     xi_st32(self + (96), (uint32_t)(0xffffffffu));
     xi_st32(self + (100), (uint32_t)(0u));
-    return;
+    return eax;
 }

@@ -28,7 +28,7 @@ L_100f71c0: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
-    t1 = YkWndMessage_do_MsgOperation_InitNormalReplyOperation(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), arg3, arg4, 0u, arg5, arg6, 0u, 0u, arg7, arg8, (pnx_esp - 0x2cu));
+    t1 = YkWndMessage_do_MsgOperation_InitNormalReplyOperation(XI_CAST(unsigned char *, ecx), 0u, arg5, arg6, 0u, 0u, arg7, arg8, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), arg3, arg4, (pnx_sp0_src - 0x2cu));
     return t1;
     return 0u;
 }

@@ -213,7 +213,7 @@ L_100f210b:;
     else
     {
         *out_eax = eax;
-        t13 = (XI_AT(-32) Allocator_Generic(XI_ROOM(0x1060u), out_eax, out_ecx, out_edx));
+        t13 = (XI_AT(-24) Allocator_Generic(XI_ROOM(0x1060u), out_eax, out_ecx, out_edx));
         t14 = (uint32_t)(*out_edx);
         if (t13 == 0)
         {

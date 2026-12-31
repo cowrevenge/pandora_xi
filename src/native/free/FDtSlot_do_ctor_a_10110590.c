@@ -6,6 +6,8 @@
 
 void FDtSlot_do_ctor_a(uint32_t param_1, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+
     uint32_t pnx_callee_ecx = 0u;
 *out_ebx = 0u;
 *out_esi = (*out_ecx);
@@ -14,7 +16,7 @@ void FDtSlot_do_ctor_a(uint32_t param_1, uint32_t in_ebx, uint32_t in_esi, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (FDtObject_ctor(XI_CAST(uint32_t *, param_1), in_ebx), 0u);
+    *out_eax = (FDtObject_ctor(XI_CAST(uint32_t *, param_1), in_ebx, &pnx_callee_eax, &pnx_callee_ecx), 0u);
       xi_st8(XI_PTR(unsigned char *, param_1) + (8), (uint8_t)(0));
       *out_eax = (GNString_fn_10109110((in_esi + 12u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       *out_eax = (GNString_fn_10109110((in_esi + 20u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));

@@ -1,53 +1,68 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e5cd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e5cd0 */
+#define XI_TYPED
 #include "YkWndClinkItemMenuEq_EquipCallback_101e5cd0.h"
-#include "gcGroupComlinkActiveSet_100e95e0.h"
-#include "item_container_is_accessible_101cb7a0.h"
 
-void YkWndClinkItemMenuEq_EquipCallback(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: gcGroupComlinkActiveSet */
+#ifdef XI_JUDGE32
+#include "gcGroupComlinkActiveSet_100e95e0.h"
+#ifdef XI_STACK
+#define gcGroupComlinkActiveSet(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) ((uintptr_t)(uint32_t)(gcGroupComlinkActiveSet)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#else
+#define gcGroupComlinkActiveSet(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) ((uintptr_t)(uint32_t)(gcGroupComlinkActiveSet)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#endif
+#else
+extern uintptr_t gcGroupComlinkActiveSet(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define gcGroupComlinkActiveSet(sp, ...) (gcGroupComlinkActiveSet)(__VA_ARGS__)
+#endif
+/* not converted yet: item_container_is_accessible */
+#ifdef XI_JUDGE32
+#include "item_container_is_accessible_101cb7a0.h"
+#define item_container_is_accessible(a0, a1) ((uintptr_t)(uint32_t)(item_container_is_accessible)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
+#else
+extern uintptr_t item_container_is_accessible(uintptr_t, uintptr_t);
+#endif
+uintptr_t YkWndClinkItemMenuEq_EquipCallback(uintptr_t self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edx = in_edx;
-    uint32_t t1;
+    uintptr_t edx = in_edx;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t *t6;
     uint32_t t7;
     uint32_t t8;
-    uint32_t t9;
-    if ((uint8_t)arg2 == 0u)
+    uintptr_t t9;
+    if (((uint8_t)arg2) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (uint8_t)arg2;
+        eax = (in_eax & 0xffffff00u) | ((uint8_t)arg2);
         edx = in_edx;
     }
     else
     {
-        if ((XI_GLOBAL(uint8_t, 0x10663558u)) == 1u)
+        if (g_10663558 == 1u)
         {
-            eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10663558u));
+            eax = (in_eax & 0xffffff00u) | g_10663558;
             goto L_101e5ce6;
         }
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10663558u));
-        if ((uint8_t)eax != 2u)
+        eax = (in_eax & 0xffffff00u) | g_10663558;
+        if (((uint8_t)eax) != 2u)
         {
             edx = in_edx;
             goto L_101e5d56;
         }
-L_101e5ce6: ;
-    t1 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10663559u)));
+    L_101e5ce6:;
+        t1 = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | g_10663559));
         *out_ecx = t1;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = gcGroupComlinkActiveSet(XI_CAST(unsigned char *, (*out_ecx)), eax, t1, arg1, 1u, 0x1037f448u, 0u, 0u, 0u, edx, (pnx_esp - 0x24u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-        t3 = (*out_ecx);
+        t2 = ((uint32_t)gcGroupComlinkActiveSet(-40, (*out_ecx), 1u, (uintptr_t)(&g_1037f448), 0u, 0u, 0u, eax, t1, arg1, edx, &pnx_callee_eax, out_ecx, out_edx));
+        t3 = (uint32_t)(*out_ecx);
         t4 = (*out_edx);
-        if ((uint8_t)t2 == 0u)
+        if (((uint8_t)t2) == 0u)
         {
             eax = t2;
             edx = t4;
@@ -56,43 +71,44 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         {
             ecx = t3;
             *out_ecx = ecx;
-            *out_edx = (XI_GLOBAL(uint8_t, 0x10663559u));
-            t5 = (XI_GLOBAL(uint8_t, 0x10663559u));
-            pnx_esp = pnx_sp0_src - 0x4u;
-            t6 = item_container_is_accessible(t5, (uint8_t)arg1);
-            t7 = (*out_ecx);
-            t8 = (*out_edx);
-            if (t6 == 0u)
+            *out_edx = g_10663559;
+            t5 = g_10663559;
+            t6 = ((uintptr_t *)item_container_is_accessible(t5, (uint8_t)arg1));
+            t7 = (uint32_t)(*out_ecx);
+            t8 = (uint32_t)(*out_edx);
+            if (t6 == 0)
             {
                 edx = t8;
             }
             else
             {
-                eax = t6;
+                eax = (uintptr_t)t6;
                 ecx = t7;
                 edx = t8;
-                t9 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-                XI_GLOBAL(uint8_t, 0x10663514u) = (uint8_t)((XI_GLOBAL(uint8_t, 0x10663558u)));
-;
-                XI_GLOBAL(uint32_t, 0x10663518u) = (uint32_t)(t9);
-;
-                XI_GLOBAL(uint8_t, 0x1066351cu) = (uint8_t)(1u);
-;
-                XI_GLOBAL(uint8_t, 0x1066351du) = (uint8_t)(0x3cu);
-;
+                t9 = *((uintptr_t *)eax);
+                ((struct o_10663514 *)&g_10663510.p_4)->f_0_1 = (uint8_t)g_10663558;
+                *(&g_10663510.f_8) = t9;
+                ((struct o_1066351c *)&g_10663510.p_c)->f_0_1 = (uint8_t)1u;
+                ((struct o_1066351d *)&g_10663510.p_d)->f_0_1 = (uint8_t)0x3cu;
             }
-            if ((XI_GLOBAL(uint32_t, 0x10663520u)) == 0u)
+            if (g_10663520 == 0)
             {
-                eax = (XI_GLOBAL(uint32_t, 0x10663520u));
+                eax = g_10663520;
             }
             else
             {
-                eax = (XI_GLOBAL(uint32_t, 0x10663520u));
-                xi_st8(XI_PTR(unsigned char *, eax) + (101), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, eax) + (101)) | 1u));
+                eax = g_10663520;
+                ((struct o_101d1e90_v156 *)eax)->f_65 = (uint8_t)(((struct o_101d1e90_v156 *)eax)->f_65 | 1u);
             }
         }
     }
-L_101e5d56: ;
+L_101e5d56:;
     *out_edx = edx;
-    return;
+    return eax;
 }
+
+#undef gcGroupComlinkActiveSet
+#undef item_container_is_accessible
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndClinkItemMenuEq_EquipCallback(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) YkWndClinkItemMenuEq_EquipCallback((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

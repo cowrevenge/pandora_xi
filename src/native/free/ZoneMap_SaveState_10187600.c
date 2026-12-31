@@ -23,9 +23,9 @@ uintptr_t ZoneMap_SaveState(struct o_10187600_0 *param_1, uintptr_t in_eax, uint
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    if ((((int32_t)param_1->a_0[4].f_0) == 0) && ((param_1->f_18->f_0 & 1) == 0))
+    if ((((int32_t)param_1->f_10) == 0) && ((param_1->f_18->f_0 & 1) == 0))
     {
         param_1->f_14c = param_1->f_a4;
         param_1->f_150 = param_1->f_a8;
@@ -53,7 +53,7 @@ uintptr_t ZoneMap_SaveState(struct o_10187600_0 *param_1, uintptr_t in_eax, uint
         param_1->f_1a8 = param_1->f_70;
         return in_eax;
     }
-    return (ZoneMap_UpdateOrbit(-8, 0x0u, 0u, *out_ecx, (uintptr_t)g_1065cb18, in_ebx, in_edi, in_esi, in_fswx, in_ebx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    return (ZoneMap_UpdateOrbit(-8, 0x0u, (uintptr_t)((struct o_10187600_7 *)(*out_ecx)), (uintptr_t)((struct o_10187600_7 *)(*out_ecx)), *(uint32_t *)&g_1065cb18, in_ebx, in_edi, in_esi, in_fswx, in_ebx, in_esi, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
 }
 
 #undef ZoneMap_UpdateOrbit

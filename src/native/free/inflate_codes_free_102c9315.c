@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "inflate_codes_free_102c9315.h"
 
-void inflate_codes_free(uint32_t pnx_entry, void *self, uintptr_t arg1, struct o_10221d10_0 *arg2)
+void inflate_codes_free(uint32_t pnx_entry, void *self, uintptr_t arg1, struct o_102109d0_v6 *arg2)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -31,4 +31,4 @@ E_102c9323:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define inflate_codes_free(a0, a1, a2, a3, a4) (XI_SP(a4) inflate_codes_free(((a0) == 0x102c9323u ? 1u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10221d10_0 *)(uintptr_t)(a3)))
+#define inflate_codes_free(a0, a1, a2, a3, a4) (XI_SP(a4) inflate_codes_free(((a0) == 0x102c9323u ? 1u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_102109d0_v6 *)(uintptr_t)(a3)))

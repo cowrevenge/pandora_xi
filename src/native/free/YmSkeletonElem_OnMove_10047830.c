@@ -125,7 +125,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
                     t6 = xi_ld32(self + (469));
                     xi_st32(pnx_sp0 + (-32), (uint32_t)(t6));
                     *out_edx = t5;
-                    Scheduler_Execute(XI_CAST(unsigned char *, edi), t6, t4, 0u, 0u, t6, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+                    Scheduler_Execute(XI_CAST(unsigned char *, edi), 0u, t6, t4, 0u, t6, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
                     t7 = (*out_edx);
                     edx = t7;
                     loc_4 = xi_ld32(pnx_sp0 + (-4));

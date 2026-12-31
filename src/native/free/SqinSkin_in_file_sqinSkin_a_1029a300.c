@@ -42,7 +42,7 @@ void SqinSkin_in_file_sqinSkin_a(struct o_1029a300_0 *arg1, uint32_t in_edx, uin
         t3 = arg1->f_38[(int32_t)esi];
         *out_edx = (uintptr_t)arg1->f_38;
         t4 = (uintptr_t)arg1->f_38;
-        ((uint32_t)sqMemFree(-24, t3, (uintptr_t)(&g_103bc310), 0x17cu, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        ((uint32_t)sqMemFree(-28, t3, (uintptr_t)(&g_103bc310), 0x17cu, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t5 = (uint32_t)(*out_edx);
         if (((int32_t)(esi + 1u)) < ((int32_t)arg1->f_3c))
         {

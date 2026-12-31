@@ -19,8 +19,8 @@ void SqopTrack_in_file_sqopTrack(uintptr_t *param_1, uintptr_t *out_eax, uintptr
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = ((XI_AT(-8) SqopTrack_Free((struct o_10009710_1 *)(*out_eax), out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
-    *out_eax = ((uint32_t)sqMemFree(-16, *param_1, (uintptr_t)(&g_103b9618), 0x58, 0u, out_eax, &pnx_callee_ecx, out_edx));
+    *out_eax = ((XI_AT(-12) SqopTrack_Free((struct o_10259480_v164 *)(*out_eax), out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    *out_eax = ((uint32_t)sqMemFree(-24, *param_1, (uintptr_t)(&g_103b9618), 0x58, 0u, out_eax, &pnx_callee_ecx, out_edx));
     *param_1 = 0;
     return;
 }

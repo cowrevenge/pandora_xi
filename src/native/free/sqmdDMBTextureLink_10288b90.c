@@ -25,8 +25,8 @@ void sqmdDMBTextureLink(struct o_10288b90_0 *param_1, uint32_t param_2, uint32_t
             *out_eax = param_1->f_1c[(int32_t)param_2];
             return;
         }
-        *out_eax = sq_debug_printf(-8, (uintptr_t)(&g_103b90e8), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b90e8));
-        *out_eax = sq_debug_printf(-12, (uintptr_t)(&g_103b90d4), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b90d4));
+        *out_eax = sq_debug_printf(-12, (uintptr_t)(&g_103b90e8), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b90e8));
+        *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103b90d4), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b90d4));
     }
     *out_eax = 0;
     return;

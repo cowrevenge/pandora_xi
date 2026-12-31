@@ -44,7 +44,7 @@ uint32_t eax;
         ebx = (in_ebx & 0xffffff00u) | arg_0x4;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, (pnx_sp0_src - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_edx);
         xi_st16(self + (1652), (uint16_t)(0x9fu));
         xi_st8(self + (1654), (uint8_t)(2u));
@@ -69,7 +69,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
         t7 = xi_ld32(self + (252));
         pnx_esp = pnx_sp0_src - 0xcu;
-        (YkWndMapMain_set_actor_marker(t7, (uint32_t)(uintptr_t)(self + 0x67au), (uint32_t)(uintptr_t)(self + 0x67cu), edx, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (YkWndMapMain_set_actor_marker(t7, (uint32_t)(uintptr_t)(self + 0x67au), (uint32_t)(uintptr_t)(self + 0x67cu), edx, (pnx_sp0_src - 0x24u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t8 = (uint32_t)(int16_t)xi_ld16(self + (1658)) - (uint32_t)(int16_t)xi_ld16(self + (28));
         t9 = xi_ld16(self + (30));
         t10 = xi_ld16(self + (1658));

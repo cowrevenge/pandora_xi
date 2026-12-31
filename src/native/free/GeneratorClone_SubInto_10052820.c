@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "GeneratorClone_SubInto_10052820.h"
 
-void GeneratorClone_SubInto(struct o_1001e7d0_1 *self, struct o_1000d950_0 *arg1, struct o_1001e7d0_1 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uintptr_t GeneratorClone_SubInto(struct o_1001e6d0_1 *self, struct o_1000d950_0 *arg1, struct o_1001e6d0_1 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d2;
@@ -14,8 +14,8 @@ void GeneratorClone_SubInto(struct o_1001e7d0_1 *self, struct o_1000d950_0 *arg1
     arg1->f_4 = (uint32_t)cow_f2bits(d2);
     arg1->f_8 = (uint32_t)cow_f2bits(d3);
     *out_edx = cow_f2bits(d3);
-    return;
+    return (uintptr_t)arg1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GeneratorClone_SubInto(a0, a1, a2, a3, a4, a5, a6) GeneratorClone_SubInto((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_1000d950_0 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))
+#define GeneratorClone_SubInto(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)GeneratorClone_SubInto((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1000d950_0 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -254,7 +254,7 @@ E_1012c780:
         t37 = (uint32_t)(int16_t)arg2 - 0x10u;
         xi_st32(pnx_sp0 + (-120), (uint32_t)(t37));
         pnx_esp = pnx_sp0_src - 0x5cu;
-        draw_string_right(0u, XI_CAST(unsigned char *, loc_44), t37, loc_44, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), t36, 1u, 0x3f800000u, 0x3f800000u, ebx, edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_esi, (pnx_esp - 0x20u), t37, loc_44, t36, 0x3f800000u, 0x3f800000u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        draw_string_right(0u, XI_CAST(unsigned char *, loc_44), 0x3f800000u, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), t36, 1u, 0x3f800000u, 0x3f800000u, ebx, edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_esi, (pnx_esp - 0x20u), t37, loc_44, t36, 0x3f800000u, 0x3f800000u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         if (xi_ld32(self + (40)) != 0u)
         {
             ecx = xi_ld32(self + (40));
@@ -267,7 +267,7 @@ E_1012c7bb:
             t39 = (uint32_t)(int16_t)arg1 + 4u;
             xi_st32(pnx_sp0 + (-112), (uint32_t)(t39));
             pnx_esp = pnx_sp0_src - 0x5cu;
-            (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, ecx), t39, t38, 0x80808080u, 0u, 0u, ebx, edi, edx, in_esi, in_fswx, ebp, ebx, edi, in_esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            YmMenuShape_Draw(0u, XI_CAST(unsigned char *, ecx), 0u, t39, t38, 0x80808080u, 0u, ebx, edi, edx, in_esi, in_fswx, ebp, ebx, edi, in_esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         }
 E_1012c7db:
         xi_st32(self + (24), (uint32_t)(ebp));

@@ -131,7 +131,7 @@ L_10131419: ;
     t16 = (arg2 & 0xffff0000u) | xi_ld16(self + (4));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t16));
     pnx_esp = pnx_sp0_src - 0x8u;
-    (FFwTextLabel_draw_temp(XI_CAST(unsigned char *, t16), t16, t15, arg1, arg2, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    (FFwTextLabel_draw_temp(XI_CAST(unsigned char *, t16), arg2, t16, t15, arg1, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
 L_10131435: ;
     return;
 }

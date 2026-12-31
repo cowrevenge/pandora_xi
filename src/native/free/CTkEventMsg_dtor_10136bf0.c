@@ -22,11 +22,11 @@ void CTkEventMsg_dtor(uintptr_t param_1, struct o_10136bf0_1 *param_2, uint32_t 
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uint32_t)(*out_ecx);
     uintptr_t this_00;
-    *out_eax = (menu_rem4line_fn_10136c30(-12, (uintptr_t)in_ebx, (uintptr_t)in_ebx, in_edi, (*out_edx), 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    *out_eax = (menu_rem4line_fn_10136c30(-24, (uintptr_t)in_ebx, (uintptr_t)in_ebx, in_edi, (*out_edx), 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     this_00 = g_105781cc;
     if ((param_1 == g_105781cc) || (this_00 = (uintptr_t)g_105781d0, param_1 == (uintptr_t)g_105781d0))
     {
-        *out_eax = (menu_rem4line_fn_10136c30(-12, (uintptr_t)param_2, (uintptr_t)param_2, in_edi, (*out_edx), 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+        *out_eax = (menu_rem4line_fn_10136c30(-24, (uintptr_t)param_2, (uintptr_t)param_2, in_edi, (*out_edx), 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     }
     return;
 }

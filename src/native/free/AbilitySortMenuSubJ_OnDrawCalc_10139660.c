@@ -4,7 +4,7 @@
 #include "YkWndPartyLeader1_fn_100e8b80_100e8b80.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void AbilitySortMenuSubJ_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t AbilitySortMenuSubJ_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -91,7 +91,7 @@ L_101396dd: ;
         eax = t8;
     }
     *out_edx = edx;
-    return;
+    return eax;
 L_10139693: ;
     if ((int32_t)ecx < 1000) goto L_101396dd;
     if (xi_ld8(self + (46)) == 0u)

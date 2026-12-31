@@ -28,7 +28,7 @@ void TextInputFiles_ForwardOrExit_wrapper(struct o_10161630_0 *self, uintptr_t i
     uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
-    if (self->f_1c == 0)
+    if (self->f_1c == 0u)
     {
         eax = self->f_1c;
         ecx = (uintptr_t)self;
@@ -38,18 +38,18 @@ void TextInputFiles_ForwardOrExit_wrapper(struct o_10161630_0 *self, uintptr_t i
     {
         eax = self->f_1c;
         *out_eax = eax;
-        t1 = (uint32_t)(XI_AT(-8) operator_delete(eax, out_eax, out_ecx));
+        t1 = (uint32_t)(XI_AT(-12) operator_delete(eax, out_eax, out_ecx));
         t2 = (uint32_t)(*out_ecx);
         t3 = (*out_edx);
         eax = t1;
         ecx = t2;
         edx = t3;
     }
-    *out_eax = eax;
+    *out_eax = (uint32_t)eax;
     t4 = (XI_AT(-12) Allocator_Generic(XI_ROOM(0x120u), out_eax, out_ecx, out_edx));
     t5 = (uint32_t)(*out_edx);
-    self->f_1c = t4;
-    TextInputFiles_ForwardOrExit(-24, 0x0u, g_10662dcc, 0x62u, t4, 0x120u, 0u, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi);
+    self->f_1c = (uint32_t)t4;
+    TextInputFiles_ForwardOrExit(-24, 0x0u, g_10662dcc, 0u, 0x62u, t4, 0x120u, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi);
     return;
 }
 

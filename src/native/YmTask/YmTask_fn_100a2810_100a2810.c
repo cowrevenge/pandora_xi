@@ -8,17 +8,17 @@ void YmTask_fn_100a2810(struct o_100a27f0_0 *self, uintptr_t in_edx, uintptr_t *
     XI_ENTER
     uintptr_t eax;
     uintptr_t edx;
-    struct o_100a2810_v0 *t1;
+    uintptr_t t1;
     t1 = self->f_48;
     self->f_0 = (struct o_1000b3f0_v38 *)c_1032d6d4;
     if (t1 == 0)
     {
-        eax = (uintptr_t)t1;
+        eax = t1;
         edx = in_edx;
     }
     else
     {
-        eax = (uintptr_t)t1;
+        eax = t1;
         if (((struct o_100a2810_v0 *)eax)->f_1 != 0u)
         {
             edx = ((uint32_t)in_edx & 0xffffff00u) | ((struct o_100a2810_v0 *)eax)->f_1;

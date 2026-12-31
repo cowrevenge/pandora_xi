@@ -39,7 +39,7 @@ uint32_t eax;
     xi_st32(self + (52), (uint32_t)(0x1032ab44u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, t1), edi, edx, in_esi, in_esi, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t2 = CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, t1), edi, edx, in_esi, in_esi, (pnx_sp0_src - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (xi_ld32(self + (192)) == 0u)

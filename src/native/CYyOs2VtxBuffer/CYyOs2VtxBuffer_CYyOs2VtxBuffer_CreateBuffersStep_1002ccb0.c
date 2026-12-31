@@ -169,7 +169,7 @@ E_1002cd52:
     *out_edx = t2;
     t3 = (XI_GLOBAL(uint32_t, 0x1047b974u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t4 = CYyVbMng_AcquireVertexBuffer(0u, XI_CAST(unsigned char *, t3), t2, 0x208u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x4cu), 0u, in_cf, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = CYyVbMng_AcquireVertexBuffer(0u, XI_CAST(unsigned char *, t3), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x4cu), 0u, t2, 0x208u, 0u, in_cf, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;

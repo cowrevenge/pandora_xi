@@ -31,7 +31,7 @@ void FsConfig_reset_keyboard_group(uint32_t *param_1, uint32_t in_eax, uint32_t 
         }
         xi_st32(XI_PTR(unsigned char *, iVar2) + (8), (uint32_t)(uVar1));
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar2) + (36)) != 0) {
-          (SetChatFilterValue(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), xi_ld32(XI_PTR(unsigned char *, iVar2) + (4)), uVar1, in_edi, (*out_edx), in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+          (SetChatFilterValue(0u, (*out_ecx), xi_ld32(XI_PTR(unsigned char *, iVar2) + (4)), uVar1, uVar1, in_edi, (*out_edx), in_esi, in_esi, (pnx_sp0_src - 0x18u), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
         }
         iVar3 = iVar3 + 0x2c;
       } while (iVar3 < 0x2051);

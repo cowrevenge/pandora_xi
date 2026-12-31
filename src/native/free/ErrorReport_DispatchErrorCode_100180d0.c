@@ -42,7 +42,7 @@ L_100180e9: ;
 L_100180fb: ;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (XiErrDisposeDialog(0u, arg1, in_ebp, edx, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    (XiErrDisposeDialog(0u, arg1, in_ebp, edx, esi, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t4 = (*out_edx);
     *out_edx = t4;
     return;

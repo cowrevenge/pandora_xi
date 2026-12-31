@@ -7,14 +7,14 @@ void CTkMenuCtrlData_CTkMenuCtrlData_forward(struct o_101185c0_0 *self, uintptr_
     XI_ENTER
     uintptr_t obj = 0u;
     obj = (uintptr_t)self->f_c;
-    if (((struct o_10049520_v14 **)obj) == 0)
+    if (((struct o_100446a0_v307 **)obj) == 0)
     {
         return;
     }
     uintptr_t arg = arg_0x4;
-    struct o_10049520_v14 *vtable = *((struct o_10049520_v14 **)obj);
+    struct o_100446a0_v307 *vtable = *((struct o_100446a0_v307 **)obj);
     arg_0x4 = arg;
-    *out_ecx = (uintptr_t)((struct o_10049520_v14 **)obj);
+    *out_ecx = (uintptr_t)((struct o_100446a0_v307 **)obj);
     *out_edx = arg;
     *out_eax = (uintptr_t)vtable;
     XI_CALL_AT(0, (uintptr_t)vtable->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);

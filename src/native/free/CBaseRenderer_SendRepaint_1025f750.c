@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025f750 */
 #define XI_TYPED
 #include "CBaseRenderer_SendRepaint_1025f750.h"
+#include "CBaseFilter_NotifyEvent_10261a00.h"
 #include "CBaseRenderer_SetRepaintStatus_1025f6d0.h"
 
-/* not converted yet: CBaseFilter_NotifyEvent */
-#ifdef XI_JUDGE32
-#include "CBaseFilter_NotifyEvent_10261a00.h"
-#ifdef XI_STACK
-#define CBaseFilter_NotifyEvent(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(CBaseFilter_NotifyEvent)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define CBaseFilter_NotifyEvent(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(CBaseFilter_NotifyEvent)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t CBaseFilter_NotifyEvent(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define CBaseFilter_NotifyEvent(sp, ...) (CBaseFilter_NotifyEvent)(__VA_ARGS__)
-#endif
-void CBaseRenderer_SendRepaint(uint32_t pnx_entry, uintptr_t self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CBaseRenderer_SendRepaint(uint32_t pnx_entry, uintptr_t self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -219,7 +208,7 @@ E_1025f750:;
                         l_24 = 5u;
                         *out_eax = eax;
                         *out_edx = edx;
-                        t4 = CBaseFilter_NotifyEvent(-40, self, 5u, eax, 0u, out_eax);
+                        t4 = (XI_AT(-40) CBaseFilter_NotifyEvent((struct o_10261a00_0 *)self, 5u, eax, 0u, out_eax));
                         t5 = (*out_edx);
                         l_1c = 0u;
                         t6 = (XI_AT(-32) CBaseRenderer_SetRepaintStatus((struct o_1025f6d0_0 *)self, 0u, t5, out_ecx, out_edx));
@@ -244,10 +233,9 @@ E_1025f7ce:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t10;
-    return;
+    return t9;
 }
 
-#undef CBaseFilter_NotifyEvent
 #undef l_10
 #undef l_14
 #undef l_18
@@ -259,4 +247,4 @@ E_1025f7ce:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseRenderer_SendRepaint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) CBaseRenderer_SendRepaint(((a0) == 0x1025f78au ? 1u : (a0) == 0x1025f794u ? 2u : (a0) == 0x1025f79eu ? 3u : (a0) == 0x1025f7a5u ? 4u : (a0) == 0x1025f7aeu ? 5u : (a0) == 0x1025f7b2u ? 6u : (a0) == 0x1025f7b7u ? 7u : (a0) == 0x1025f7b9u ? 8u : (a0) == 0x1025f7ceu ? 9u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define CBaseRenderer_SendRepaint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) CBaseRenderer_SendRepaint(((a0) == 0x1025f78au ? 1u : (a0) == 0x1025f794u ? 2u : (a0) == 0x1025f79eu ? 3u : (a0) == 0x1025f7a5u ? 4u : (a0) == 0x1025f7aeu ? 5u : (a0) == 0x1025f7b2u ? 6u : (a0) == 0x1025f7b7u ? 7u : (a0) == 0x1025f7b9u ? 8u : (a0) == 0x1025f7ceu ? 9u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

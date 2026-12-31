@@ -29,7 +29,7 @@ uint32_t ecx;
         xi_st32(pnx_sp0 + (-172), (uint32_t)(0x10361d88u));
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-144));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xb0u);
-        t1 = (TextInputFiles_FileMngSubmitPathKind1(ecx, 0x10361d88u, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), 0x90u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t1 = (TextInputFiles_FileMngSubmitPathKind1(ecx, 0x10361d88u, 0x10361d88u, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), 0x90u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         if (t1 >= 0x90u)
         {
             xi_st32(pnx_sp0 + (-156), (uint32_t)(arg3));

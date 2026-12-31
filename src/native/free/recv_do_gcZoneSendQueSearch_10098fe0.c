@@ -39,7 +39,7 @@ L_10098ff2:;
     loc_c = 0x10eu;
 L_10099038:;
     *out_edx = in_edx;
-    t4 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), loc_c, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, loc_c, out_eax, out_ecx, out_edx, loc_c, loc_c, 0u);
+    t4 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, loc_c, out_eax, out_ecx, out_edx, loc_c, 0u, 0u);
     t5 = (*out_edx);
     if (t4 == 0)
     {
@@ -58,7 +58,7 @@ L_1009905e:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_10098ffd:;
     *out_ecx = (uintptr_t)self;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x10cu, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x10cu, out_eax, out_ecx, out_edx, 0x10cu, 0x10cu, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x10cu, out_eax, out_ecx, out_edx, 0x10cu, 0u, 0u);
     t2 = (*out_ecx);
     if (t1 == 0)
     {

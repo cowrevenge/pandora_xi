@@ -18,7 +18,7 @@ uintptr_t XiFileManager_isReadingFileCB(uintptr_t in_eax, uint32_t arg_0x4, uint
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    return (XiFileImpl_isReadingFileCB(0, (uintptr_t)((struct o_101c4a20_3 *)(*out_ecx)), (*out_edx), in_eax, arg_0x4, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_edx), pnx_callee_eax);
+    return (XiFileImpl_isReadingFileCB(0, (uintptr_t)((struct o_101c11f0_0 *)(*out_ecx)), (*out_edx), in_eax, arg_0x4, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_edx), pnx_callee_eax);
     return 0u;
 }
 

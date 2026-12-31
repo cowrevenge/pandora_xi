@@ -20,7 +20,7 @@ if (param1 == 0u)
         return entry_eax;
     }
 
-    *out_eax = (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), param2, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), out_edx), (*out_eax));
+    *out_eax = fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), param2, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), out_edx);
 
     /* Original executes: pop ecx, loading the call return address into ecx. */
     *out_ecx = 0x102c44bdu;

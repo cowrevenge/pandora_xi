@@ -1,47 +1,50 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003d5c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1003d5c0 */
+#define XI_TYPED
 #include "YmCameraTask_KillAll_1003d5c0.h"
 
-void YmCameraTask_KillAll(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void YmCameraTask_KillAll(uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d140u))) + (3408)) == 0u) goto L_1003d5ed;
-    eax = (XI_GLOBAL(uint32_t, 0x1047d140u));
-    esi = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d140u))) + (3408));
-L_1003d5d0: ;
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    if (((struct o_100108b0_v450 *)g_1047d140)->f_d50 == 0)
+    {
+        goto L_1003d5ed;
+    }
+    eax = g_1047d140;
+    esi = ((struct o_100108b0_v450 *)g_1047d140)->f_d50;
+L_1003d5d0:;
     *out_eax = eax;
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-    t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+    *out_edx = ((struct o_1003d5c0_v1 *)esi)->f_0;
+    t1 = ((struct o_1003d5c0_v1 *)esi)->f_0;
+    t2 = XI_CALL_AT(0, (uintptr_t)((struct o_100013c0_t3 *)t1)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1003d5c0_v1 *)esi));
     t3 = (*out_edx);
-    if (t2 != 0x1032ab34u)
+    if (t2 != (uintptr_t)(&g_1032ab34))
     {
         eax = t2;
     }
     else
     {
         edx = t3;
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-        t4 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t5 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), 1u);
+        *out_eax = ((struct o_1003d5c0_v1 *)esi)->f_0;
+        t4 = ((struct o_1003d5c0_v1 *)esi)->f_0;
+        t5 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t4)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1003d5c0_v1 *)esi), (uintptr_t)1u);
         eax = t5;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (12)) != 0u)
+    if (((struct o_1003d5c0_v1 *)esi)->f_c != 0)
     {
-        esi = xi_ld32(XI_PTR(unsigned char *, esi) + (12));
+        esi = (uintptr_t)((struct o_1003d5c0_v1 *)esi)->f_c;
         goto L_1003d5d0;
     }
-L_1003d5ed: ;
+L_1003d5ed:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmCameraTask_KillAll(a0, a1, a2) (XI_SP(a0) YmCameraTask_KillAll((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

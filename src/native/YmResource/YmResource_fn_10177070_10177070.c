@@ -3,7 +3,7 @@
 #include "YmResource_fn_10177070_10177070.h"
 #include "YmFreeMem_prefixed_10028700.h"
 
-void YmResource_fn_10177070(struct o_10177040_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YmResource_fn_10177070(struct o_1001b4e0_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     param_1->f_0 = (uintptr_t)c_1033671c;
     if (param_1->f_4 != 0)
@@ -14,4 +14,4 @@ void YmResource_fn_10177070(struct o_10177040_0 *param_1, uint32_t in_eax, uintp
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResource_fn_10177070(a0, a1, a2, a3, a4) YmResource_fn_10177070((struct o_10177040_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define YmResource_fn_10177070(a0, a1, a2, a3, a4) YmResource_fn_10177070((struct o_1001b4e0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

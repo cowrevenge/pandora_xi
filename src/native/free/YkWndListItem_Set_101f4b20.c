@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndListItem_Set_101f4b20.h"
 
-void YkWndListItem_Set(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+uint32_t YkWndListItem_Set(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
 {
 uint32_t edx;
 
@@ -40,5 +40,5 @@ uint32_t edx;
         }
     }
     *out_edx = edx;
-    return;
+    return arg1;
 }

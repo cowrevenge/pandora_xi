@@ -10,22 +10,22 @@ void YmTask_dtor_step_file_buffer_free_step_ReleaseChain(uintptr_t in_edi, uintp
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t *eax;
+    struct o_10072610_v134 *eax;
     uintptr_t ecx;
     uintptr_t t1;
     uintptr_t t2;
-    if (g_10662f18 != 0)
+    if (g_10662f18.f_0 != 0)
     {
-        eax = g_10662f18;
-        if ((*eax) != 0)
+        eax = g_10662f18.f_0;
+        if (eax->f_0 != 0)
         {
-            ecx = *eax;
+            ecx = eax->f_0;
             *out_eax = (uintptr_t)eax;
             *out_edx = in_edx;
-            t1 = ((XI_AT(-4) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)ecx, in_edi, (*out_edx), in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+            t1 = (XI_AT(-4) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)ecx, in_edi, (*out_edx), in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t2 = (*out_edx);
             ((XI_AT(-4) YmResource_fn_10071050((uintptr_t)eax, 0u, 0u, &pnx_callee_ecx, out_edx)), 0u);
-            g_10662f18 = 0;
+            g_10662f18.f_0 = 0;
         }
     }
     return;

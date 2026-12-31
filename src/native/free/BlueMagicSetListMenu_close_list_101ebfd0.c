@@ -12,13 +12,13 @@ void BlueMagicSetListMenu_close_list(uint32_t param_1, uint32_t pnx_sp0_src, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (YkWndList_SetItem(XI_CAST(unsigned char *, param_1), 0, 0, 1, (*out_edx), 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    *out_eax = YkWndList_SetItem(XI_CAST(unsigned char *, param_1), 0, 0, 1, (*out_edx), 0u, (pnx_sp0_src - 0x14u), out_eax, &pnx_callee_ecx, out_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)(0));
       xi_st8(XI_PTR(unsigned char *, param_1) + (68), (uint8_t)(0x20));
       xi_st8(XI_PTR(unsigned char *, param_1) + (69), (uint8_t)(0x18));
       xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0));
       xi_st8(XI_PTR(unsigned char *, param_1) + (73), (uint8_t)(1));
-      *out_eax = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 1, (*out_eax), (*out_edx), (pnx_esp - 0xcu), out_eax, out_edx), (*out_eax));
+      *out_eax = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 1, (*out_eax), (*out_edx), (pnx_sp0_src - 0x10u), out_eax, out_edx);
       return;
 /* COW_LIFTED END */
 }

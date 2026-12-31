@@ -3,7 +3,7 @@
 #include "x3d_D3DXVec3Hermite_10301542.h"
 #include "pnx_simd.h"
 
-void x3d_D3DXVec3Hermite(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t x3d_D3DXVec3Hermite(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -61,5 +61,5 @@ void x3d_D3DXVec3Hermite(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t a
     { /* movd dword ptr [eax + 8], mm0 */ uint32_t A = arg1 + 8u; xi_st32(XI_PTR(unsigned char *, A) + (0), (uint32_t)((uint32_t)((uint32_t)pnx_mm[0]))); }
     { /* femms  */  }
     *out_edx = arg3;
-    return;
+    return arg1;
 }

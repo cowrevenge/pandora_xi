@@ -38,7 +38,7 @@ L_101b4c47: ;
     t1 = (uint32_t)(uintptr_t)(ecx + (uint32_t)(uintptr_t)(self) + 1u);
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    fn_10314a10(0u, t1, (uint32_t)(uintptr_t)(ecx + (uint32_t)(uintptr_t)(self)), eax - ecx, in_df, eax, ecx, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    fn_10314a10(0u, t1, (uint32_t)(uintptr_t)(ecx + (uint32_t)(uintptr_t)(self)), eax - ecx, in_df, eax, ecx, in_edi, in_esi, (pnx_sp0_src - 0x14u), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t2 = (*out_ecx);
     xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (456))), (uint8_t)((uint8_t)arg1));
     goto L_101b4c70;

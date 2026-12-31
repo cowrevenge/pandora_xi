@@ -42,14 +42,14 @@ uint32_t cmd_autotarget(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint3
 #define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(uint32_t *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(uint32_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10077ed0_v112 *)(uintptr_t)(xi_my + (-84)))
+#define l_54 (*(struct o_10077ed0_v111 *)(uintptr_t)(xi_my + (-84)))
 #else
     uintptr_t l_68;
     uint32_t l_64;
     uintptr_t l_60;
     uint32_t l_5c;
     uint32_t l_58;
-    struct o_10077ed0_v112 l_54;
+    struct o_10077ed0_v111 l_54;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -337,7 +337,7 @@ E_1007dfa9:;
     return arg3;
 L_1007dfcb:;
 E_1007dfcb:;
-    t5 = ((struct o_100799d0_v0 *)g_103551e0)->f_4;
+    t5 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
     esi = t5;
     edi = (uintptr_t)(&g_10357d7c);
     ecx = 3u;

@@ -27,7 +27,7 @@ extern void D3DX_create_colorindex(uint32_t, uintptr_t, uintptr_t, uintptr_t, ui
 extern void D3DX_create_odither_tables(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define D3DX_create_odither_tables(sp, ...) (D3DX_create_odither_tables)(__VA_ARGS__)
 #endif
-void D3DX_start_pass_1_quant(uint32_t pnx_entry, void *self, struct o_10308374_2 *arg1, uint32_t in_cf, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t machine_ebp, uintptr_t machine_ebx, struct o_10308374_12 *machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t D3DX_start_pass_1_quant(uint32_t pnx_entry, void *self, struct o_10308374_2 *arg1, uint32_t in_cf, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t machine_ebp, uintptr_t machine_ebx, struct o_10308374_12 *machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -63,7 +63,7 @@ void D3DX_start_pass_1_quant(uint32_t pnx_entry, void *self, struct o_10308374_2
     uint32_t t18;
     struct o_10308374_v111 *t2;
     uintptr_t t3;
-    struct o_102f5da8_v53 *t4;
+    struct o_101f2bb0_v457 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;
@@ -521,7 +521,7 @@ E_10308439:;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef D3DX_create_colorindex
@@ -532,4 +532,4 @@ E_10308439:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_start_pass_1_quant(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a13) D3DX_start_pass_1_quant(((a0) == 0x1030839bu ? 1u : (a0) == 0x1030839eu ? 2u : (a0) == 0x103083a1u ? 3u : (a0) == 0x103083b5u ? 4u : (a0) == 0x103083c7u ? 5u : (a0) == 0x103083ccu ? 6u : (a0) == 0x103083dau ? 7u : (a0) == 0x103083edu ? 8u : (a0) == 0x103083efu ? 9u : (a0) == 0x103083f5u ? 10u : (a0) == 0x103083feu ? 11u : (a0) == 0x10308405u ? 12u : (a0) == 0x1030840eu ? 13u : (a0) == 0x10308415u ? 14u : (a0) == 0x1030841au ? 15u : (a0) == 0x10308423u ? 16u : (a0) == 0x10308429u ? 17u : (a0) == 0x10308432u ? 18u : (a0) == 0x10308439u ? 19u : 0u), (void *)(uintptr_t)(a1), (struct o_10308374_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (struct o_10308374_12 *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define D3DX_start_pass_1_quant(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a13) D3DX_start_pass_1_quant(((a0) == 0x1030839bu ? 1u : (a0) == 0x1030839eu ? 2u : (a0) == 0x103083a1u ? 3u : (a0) == 0x103083b5u ? 4u : (a0) == 0x103083c7u ? 5u : (a0) == 0x103083ccu ? 6u : (a0) == 0x103083dau ? 7u : (a0) == 0x103083edu ? 8u : (a0) == 0x103083efu ? 9u : (a0) == 0x103083f5u ? 10u : (a0) == 0x103083feu ? 11u : (a0) == 0x10308405u ? 12u : (a0) == 0x1030840eu ? 13u : (a0) == 0x10308415u ? 14u : (a0) == 0x1030841au ? 15u : (a0) == 0x10308423u ? 16u : (a0) == 0x10308429u ? 17u : (a0) == 0x10308432u ? 18u : (a0) == 0x10308439u ? 19u : 0u), (void *)(uintptr_t)(a1), (struct o_10308374_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (struct o_10308374_12 *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))

@@ -99,7 +99,7 @@ E_101772e0:;
         t12 = (uint32_t)(*out_edx);
         l_10 = t10;
         l_14 = t8;
-        t13 = XI_CALL_AT(-12, (uintptr_t)((struct o_10017810_v6 *)t9)->f_15c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t11, (uintptr_t)t8, (uintptr_t)t10);
+        t13 = XI_CALL_AT(-12, (uintptr_t)((struct o_100108b0_v461 *)t9)->f_15c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t11, (uintptr_t)t8, (uintptr_t)t10);
         t14 = (uint32_t)(*out_ecx);
         l_10 = (uintptr_t)self;
         XI_CALL_AT(-12, (uintptr_t)self->f_0->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t14, (uintptr_t)self);

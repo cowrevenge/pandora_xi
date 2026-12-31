@@ -8,7 +8,7 @@
 #include "draw_string_with_gaiji_shapes_101906a0.h"
 #include "macro_palette_key_char_is_valid_101b9840.h"
 
-void FsMacroEditTwo_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsMacroEditTwo_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -191,7 +191,7 @@ E_101a521b:
                         *out_edi = edi;
                         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-                        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, esi), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t6, 1u, 1u, ebx, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, esi), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t6, 1u, ebx, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         t7 = (*out_edx);
                         xi_st32(pnx_sp0 + (-52), (uint32_t)(ebx));
                         t8 = xi_ld32(pnx_sp0 + (-12));
@@ -218,7 +218,7 @@ E_101a529a:
                             xi_st32(pnx_sp0 + (-72), (uint32_t)(t18));
                             *out_edx = t17;
                     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-                            (draw_string_with_gaiji_shapes(t16, t18, t17, ebx, t16, esi, 1u, edx, esi, of, pf, sf, zf, ebp, ebx, edi, esi, (pnx_esp - 0x1cu), t18, t17, ebx, t16, esi, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                            draw_string_with_gaiji_shapes(t16, t18, t17, ebx, t16, esi, 1u, edx, esi, of, pf, sf, zf, ebp, ebx, edi, esi, (pnx_esp - 0x1cu), t18, t17, ebx, t16, esi, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                             t19 = (*out_edx);
                             edx = t19;
                             ebp = xi_ld32(pnx_sp0 + (-24));
@@ -244,7 +244,7 @@ E_101a526a:
                             *out_edx = t12;
                             t14 = xi_ld32(pnx_sp0 + (-24));
                     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-                            FsTinyString_drawStringSegment(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t14) + (24))), t13, t12, ebx, t11, esi, ebx, edx, 0u, (pnx_esp - 0x18u));
+                            FsTinyString_drawStringSegment(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t14) + (24))), t11, esi, t13, t12, ebx, ebx, edx, 0u, (pnx_esp - 0x18u));
                             t15 = (*out_edx);
                             edx = t15;
                             ebp = t14;
@@ -280,5 +280,5 @@ E_101a52d4:
     *out_edi = edi;
     *out_ebp = loc_24;
     *out_edx = edx;
-    return;
+    return eax;
 }

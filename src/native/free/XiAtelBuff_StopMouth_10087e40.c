@@ -17,7 +17,7 @@ void XiAtelBuff_StopMouth(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out
     if (((*(uint32_t *)((char *)(param_1) + 288u)) & 0x200) != 0) {
         cVar1 = CYyObject_IsKindOf(XI_CAST(unsigned char *, (*out_ecx)), 271781564u, (*out_edx), out_eax, out_edx);
         if (cVar1 != '\0') {
-          (XiSkeletonActor_XiSkeletonActor_SpeakStop(XI_CAST(struct XiSkeletonActor *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), out_eax, out_edx), (*out_eax));
+          XiSkeletonActor_XiSkeletonActor_SpeakStop(XI_CAST(struct XiSkeletonActor *, (*out_ecx)), (*out_edx), (pnx_sp0_src - 0x8u), out_eax, out_edx);
         }
       }
       *(uint16_t *)((char *)(param_1) + 334u) = (uint16_t)(0);

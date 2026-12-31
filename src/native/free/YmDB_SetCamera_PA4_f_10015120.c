@@ -24,7 +24,7 @@ void YmDB_SetCamera_PA4_f(uint32_t param_1, uint32_t param_2, uint32_t param_3, 
       xi_st32(XI_PTR(unsigned char *, param_1) + (264), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (268), (uint32_t)(0));
       *out_eax = Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x294)), (uint32_t)((int)param_1 + 0x94), out_edx);
-      *out_eax = (Mat4_InvertOrthonormal(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x294)), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), out_eax), (*out_eax));
+      *out_eax = Mat4_InvertOrthonormal(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x294)), 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), out_eax);
       *out_eax = (MathVector_Nop(), 0u);
       return;
 /* COW_LIFTED END */

@@ -3,7 +3,7 @@
 #include "XiAtelBuff_empty_a_wrapper_1008a890.h"
 #include "XiAtelBuff_empty_a_1008a8d0.h"
 
-void XiAtelBuff_empty_a_wrapper(struct o_1008a890_0 *arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax)
+uint32_t XiAtelBuff_empty_a_wrapper(struct o_1008a890_0 *arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax)
 {
     uint32_t eax;
     uintptr_t edx;
@@ -44,7 +44,7 @@ void XiAtelBuff_empty_a_wrapper(struct o_1008a890_0 *arg1, uintptr_t arg2, uintp
             eax = t2;
         }
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

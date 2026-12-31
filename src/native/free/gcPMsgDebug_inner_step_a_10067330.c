@@ -10,7 +10,7 @@ void gcPMsgDebug_inner_step_a(struct o_10067330_0 *self, uintptr_t old_esi, uint
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uintptr_t)self;
-    ((XI_AT(-4) gcPMsgDbg_forward_indirect(0u, &pnx_callee_ecx, out_edx)), 0u);
+    ((XI_AT(-8) gcPMsgDbg_forward_indirect(0u, &pnx_callee_ecx, out_edx)), 0u);
     *out_esi = old_esi;
     ((XI_AT(-4) gcPMsgDebug_inner_step_a_shared_step((struct o_100641b0_0 *)(&self->p_4), (uint32_t)(*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
 }

@@ -9,7 +9,7 @@
 #include "menu_holdtime_fn_10210e30_10210e30.h"
 #include "menu_mcrselop_fn_101a6670_101a6670.h"
 
-void FsMacroEdit_open_editors(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsMacroEdit_open_editors(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -75,14 +75,14 @@ uint32_t eax = in_eax;
     case 0x101a6bb3u: goto L_101a6bb3;
     default: XI_TRAP(0x101a6b4bu, "switch");
     }
-    return;
+    return 0;
 L_101a6b52: ;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t15 = FsMacroContainer_setBook(XI_CAST(unsigned char *, xi_ld32(self + (20))), esi, (pnx_esp - 0x8u));
+    t15 = FsMacroContainer_setBook(XI_CAST(unsigned char *, xi_ld32(self + (20))), esi, (pnx_sp0_src - 0x10u));
     t16 = (*out_edx);
     *out_edx = t16;
-    t17 = FsMacroEditor_openMacroEditSelect(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627a8u))), 0u, 0u, (*out_edx), esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t17 = FsMacroEditor_openMacroEditSelect(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627a8u))), 0u, 0u, (*out_edx), esi, 0u, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
     t18 = (*out_edx);
     eax = t17;
     edx = t18;
@@ -90,13 +90,13 @@ L_101a6bdc: ;
     t19 = xi_ld32(self + (8));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t20 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t19, 1u, eax, (*out_edx), (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t20 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t19, 1u, eax, (*out_edx), (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t21 = (*out_edx);
     eax = t20;
     edx = t21;
 L_101a6bed: ;
     *out_edx = edx;
-    return;
+    return eax;
 L_101a6b68: ;
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = edx;
@@ -125,7 +125,7 @@ L_101a6b6f: ;
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t11 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0xbu, 4u, 0u, edx, esi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t11 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0xbu, 4u, 0u, edx, esi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t12 = (*out_edx);
         eax = t11;
         edx = t12;
@@ -144,7 +144,7 @@ L_101a6b93: ;
 L_101a6bd1: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t6 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), loc_24, loc_20, loc_1c, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0u, 0u, 1u, 0u, loc_24, loc_20, loc_1c, 0u, 0u, 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x28u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

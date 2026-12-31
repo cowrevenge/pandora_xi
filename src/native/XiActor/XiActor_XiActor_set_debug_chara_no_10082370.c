@@ -4,7 +4,7 @@
 
 void XiActor_XiActor_set_debug_chara_no(struct o_10082370_0 *param_1, uintptr_t param_2)
 {
-    param_1->a_34[29].f_0 = param_2;
+    param_1->a_34[29] = param_2;
     return;
 }
 

@@ -248,7 +248,7 @@ L_102f7da0: ;
                     {
                         eax = eax - 1u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                        (D3DX_png_warning(0u, arg1, 0x10348998u, in_eax, in_edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        (D3DX_png_warning(0u, arg1, 0x10348998u, in_eax, in_edx, (pnx_sp0_src - 0x30u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         t1 = (*out_edx);
                         xi_st8(XI_PTR(unsigned char *, arg3) + (0), (uint8_t)(0u));
                         edx = t1;

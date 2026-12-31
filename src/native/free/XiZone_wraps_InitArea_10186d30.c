@@ -15,7 +15,7 @@
 extern uintptr_t XiZone_FindSubArea_wrapper(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiZone_FindSubArea_wrapper(sp, ...) (XiZone_FindSubArea_wrapper)(__VA_ARGS__)
 #endif
-void XiZone_wraps_InitArea(uintptr_t arg1, struct o_10186d30_1 *arg2, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t XiZone_wraps_InitArea(uintptr_t arg1, struct o_10186d30_1 *arg2, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
@@ -33,15 +33,15 @@ void XiZone_wraps_InitArea(uintptr_t arg1, struct o_10186d30_1 *arg2, uintptr_t 
     {
         *out_eax = arg1;
         *out_edx = in_edx;
-        t1 = ((XI_AT(-12) YmMldRes_InitArea(0u, ((void *)(*out_ecx)), arg1, (struct o_10186c60_3 *)arg2, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+        t1 = (XI_AT(-20) YmMldRes_InitArea(0u, ((void *)(*out_ecx)), arg1, (struct o_10186c60_3 *)arg2, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t2 = (*out_edx);
-        t3 = XiZone_FindSubArea_wrapper(-8, (uintptr_t)arg2, (*out_edx), out_ecx, out_edx);
+        t3 = XiZone_FindSubArea_wrapper(-16, (uintptr_t)arg2, (*out_edx), out_ecx, out_edx);
         eax = t3;
     }
-    return;
+    return eax;
 }
 
 #undef XiZone_FindSubArea_wrapper
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiZone_wraps_InitArea(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) XiZone_wraps_InitArea((uintptr_t)(uintptr_t)(a0), (struct o_10186d30_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define XiZone_wraps_InitArea(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) XiZone_wraps_InitArea((uintptr_t)(uintptr_t)(a0), (struct o_10186d30_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

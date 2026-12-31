@@ -10,7 +10,7 @@
 #include "XiLiftActor_GetModelNum_100c3be0.h"
 #include "XiLiftActor_SetLift_inner_step_101710d0.h"
 
-void XiLiftActor_SetLift(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiLiftActor_SetLift(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
@@ -143,7 +143,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
         t22 = (*out_edx);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t20 << 6u));
         pnx_esp = pnx_sp0_src - 0x1cu;
-        t23 = Mem_AllocObject(XI_CAST(unsigned char *, t21), t20 << 6u, 4u, t22, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t23 = Mem_AllocObject(XI_CAST(unsigned char *, t21), t20 << 6u, 4u, t22, (pnx_sp0_src - 0x24u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t24 = (*out_edx);
         xi_st32(self + (1480), (uint32_t)(t23));
         if (t23 == 0u)
@@ -193,5 +193,5 @@ L_100c3b86: ;
         }
     }
     *out_ebx = in_ebx;
-    return;
+    return eax;
 }

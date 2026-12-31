@@ -9,7 +9,7 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t DebugReqCharSend(void *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t DebugReqCharSend(void *self, uintptr_t arg4, uint32_t arg5, uint32_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -21,7 +21,7 @@ uint32_t DebugReqCharSend(void *self, uint32_t arg4, uint32_t arg5, uint32_t arg
     uintptr_t t4;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x17u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x17u, out_eax, out_ecx, out_edx, 0x17u, 0x17u, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x17u, out_eax, out_ecx, out_edx, 0x17u, 0u, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
@@ -48,4 +48,4 @@ L_100fc87b:;
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DebugReqCharSend(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) DebugReqCharSend((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define DebugReqCharSend(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) DebugReqCharSend((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

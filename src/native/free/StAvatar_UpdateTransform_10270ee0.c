@@ -6,7 +6,7 @@
 void StAvatar_UpdateTransform(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
 *out_eax = (XI_GLOBAL(uint32_t, 0x1099b0f4u));
 
@@ -31,7 +31,7 @@ void StAvatar_UpdateTransform(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t 
 ;
       XI_GLOBAL(uint32_t, 0x1099cdb0u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, 0x1099b3b4u + 4u * (uint32_t)((XI_GLOBAL(uint32_t, 0x1099b0f4u)) * 0x1f))));
 ;
-      (sqxfXformTD_Update(278515000u, 0u, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+      (sqxfXformTD_Update(278515000u, 0u, (pnx_esp - 0x8u), pnx_callee_st, &pnx_callee_top, 0u), 0u);
       return;
 /* COW_LIFTED END */
 }

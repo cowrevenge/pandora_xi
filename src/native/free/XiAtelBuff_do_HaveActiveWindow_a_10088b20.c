@@ -16,7 +16,7 @@ void XiAtelBuff_do_HaveActiveWindow_a(uint32_t pnx_sp0_src, uint32_t *out_eax, u
     char cVar1;
     cVar1 = CTkMenuMng_HaveActiveWindow(XI_CAST(unsigned char *, (*out_ecx)), &pnx_callee_ecx);
       if (cVar1 == '\0') {
-        cVar1 = CTkInputCtrl_fn_10123a70(0x3e, 0xf, 1, (*out_edx), (pnx_esp - 0x14u), 0xf, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
+        cVar1 = CTkInputCtrl_fn_10123a70(1, (uint32_t)((*out_eax)), 1, (*out_edx), (pnx_esp - 0x14u), 0xf, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
         if (cVar1 != '\0') {
           *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
         }

@@ -21,13 +21,13 @@ uintptr_t CMoRingProgElem_FadeRemaining(struct o_10045d00_0 *self, uint32_t in_f
     return eax;
 L_10045d1c:;
     *out_eax = g_1047cf7c;
-    *out_edx = ((struct o_n8405 *)g_1047cf7c)->a_0[0].f_0;
+    *out_edx = ((struct o_10027de0_v40 *)g_1047cf7c)->f_0;
     t2 = g_1047cf7c;
-    t3 = ((struct o_n8405 *)g_1047cf7c)->a_0[0].f_0;
+    t3 = ((struct o_10027de0_v40 *)g_1047cf7c)->f_0;
     t4 = XI_CALL_AT(0, (uintptr_t)((struct o_1003b980_v6 *)t3)->f_94, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)(&self->p_188));
     t5 = (*out_edx);
     *out_edx = t5;
-    return (*out_eax);
+    return t4;
     return eax;
 }
 

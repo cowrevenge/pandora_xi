@@ -10,8 +10,8 @@ void YkWindows_ClearSixFlags(uintptr_t param_1)
     iVar2 = 6;
     do
     {
-        ((struct o_101efea0_v2 *)puVar1)->f_0 = (uint8_t)0;
-        puVar1 = (uintptr_t)((((struct o_101efea0_v2 *)puVar1) + (1)));
+        ((struct o_101d72c0_v0 *)puVar1)->f_0 = (uint8_t)0;
+        puVar1 = (uintptr_t)((((struct o_101d72c0_v0 *)puVar1) + (1)));
         iVar2 = iVar2 + (-1);
     }
     while (iVar2 != 0);

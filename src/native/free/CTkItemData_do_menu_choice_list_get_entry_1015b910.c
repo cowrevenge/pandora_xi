@@ -4,7 +4,7 @@
 #include "CTkObList_GetNext_10126520.h"
 #include "menu_choice_list_get_entry_10126670.h"
 
-void CTkItemData_do_menu_choice_list_get_entry(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkItemData_do_menu_choice_list_get_entry(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -109,5 +109,5 @@ E_1015b960:
     *out_esi = esi;
     *out_edi = loc_4;
     *out_edx = edx;
-    return;
+    return eax;
 }

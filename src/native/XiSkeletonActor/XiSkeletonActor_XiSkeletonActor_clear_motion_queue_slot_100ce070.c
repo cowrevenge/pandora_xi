@@ -27,9 +27,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t3 = (KzMotionQueList_KzMotionQueList_DeleteAll_f(XI_CAST(struct KzMotionQueList *, esi + 0x60u), 0x41000000u, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t3 = KzMotionQueList_KzMotionQueList_DeleteAll_f(XI_CAST(struct KzMotionQueList *, esi + 0x60u), 0x41000000u, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
         t4 = (*out_edx);
-        (KzMotionQueList_KzMotionQueList_DeleteAll_f(XI_CAST(struct KzMotionQueList *, esi + 0x9cu), 0x41000000u, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        KzMotionQueList_KzMotionQueList_DeleteAll_f(XI_CAST(struct KzMotionQueList *, esi + 0x9cu), 0x41000000u, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     }
     return;
 }

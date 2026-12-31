@@ -49,7 +49,7 @@ uint32_t gcItemOneSpeaceGet(void *self, uintptr_t arg1, uintptr_t in_ebx, uintpt
     ebx = ((uint32_t)in_ebx & 0xffffff00u) | 1u;
     esi = (uint32_t)eax + 0x9894u;
 L_100eb821:;
-    if (((struct o_100eb800_v9 *)esi)->f_0 == 0u)
+    if (((struct o_100eb570_v2 *)esi)->f_0 == 0u)
     {
         goto L_100eb83f;
     }
@@ -63,7 +63,7 @@ L_100eb821:;
         ecx = t5;
         edx = t6;
         ebx = (ebx & 0xffffff00u) | ((uint8_t)(((uint8_t)ebx) + 1u));
-        esi = (uintptr_t)((((struct o_100eb800_v9 *)esi) + (1)));
+        esi = (uintptr_t)((((struct o_100eb570_v2 *)esi) + (1)));
         goto L_100eb821;
     }
     eax = t4;

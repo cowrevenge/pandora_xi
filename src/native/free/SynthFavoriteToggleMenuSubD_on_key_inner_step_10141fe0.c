@@ -11,7 +11,7 @@ void SynthFavoriteToggleMenuSubD_on_key_inner_step(uint32_t arg1, uint32_t arg2)
     g_1057825c.f_0_1 = (uint8_t)(g_1057825c.f_0_1 | 8u);
 L_10141ffc:;
     g_105782aa = (uint8_t)1u;
-    g_1057827a[(uint8_t)arg1] = (uint8_t)((uint8_t)arg2);
+    g_1057827a.a_0[(uint8_t)arg1] = (uint8_t)((uint8_t)arg2);
 L_10142012:;
     return;
 L_10141ff1:;

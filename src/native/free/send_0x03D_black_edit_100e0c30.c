@@ -21,7 +21,7 @@ uint32_t send_0x03D_black_edit(uintptr_t *arg1, uint32_t arg2, uint32_t in_df, u
     uintptr_t t2;
     uintptr_t t3;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x3du, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), edi, edx, edx, 0x3du, out_eax, out_ecx, out_edx, 0x3du, 0x3du, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), edi, edx, edx, 0x3du, out_eax, out_ecx, out_edx, 0x3du, 0u, 0u);
     t2 = (*out_edx);
     if (t1 != 0)
     {

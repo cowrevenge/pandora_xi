@@ -46,7 +46,7 @@ L_101bc85c: ;
     if (zf || sf != of) goto L_101bc87d;
     if ((int32_t)eax > 3) goto L_101bc87d;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = YkCommon_CompareMapped(0u, arg1, ecx, arg2, 1u, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), arg1, ecx, arg2, 1u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = YkCommon_CompareMapped(0u, arg1, ecx, arg2, 1u, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x18u), arg1, ecx, arg2, 1u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;

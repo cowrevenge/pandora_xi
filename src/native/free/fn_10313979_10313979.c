@@ -22,7 +22,7 @@ void fn_10313979(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintpt
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = ((uint32_t)fn_10313990(-20, 0x0u, 0u, (*out_ecx), param_1, param_2, param_3, 0, in_esi, in_zf, in_ebx, in_esi, param_3, 0, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = ((uint32_t)fn_10313990(-20, 0x0u, (*out_ecx), param_1, param_2, in_ebx, param_3, (*out_edx), in_esi, in_zf, in_ebx, in_esi, param_3, 0, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
 }
 

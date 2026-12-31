@@ -14,19 +14,19 @@
 extern uintptr_t XiFileImpl_XiFileImpl_request_install_path_read(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define XiFileImpl_XiFileImpl_request_install_path_read(sp, ...) (XiFileImpl_XiFileImpl_request_install_path_read)(__VA_ARGS__)
 #endif
-uint32_t XiFileManager_forward_indirect(struct o_101c4ca0_0 *self, uintptr_t arg1, uint32_t arg2, uint32_t arg3)
+uint32_t XiFileManager_forward_indirect(struct o_101c4710_0 *self, struct x_menu_conf1 *arg1, uint32_t arg2, uint32_t arg3)
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
     (void)arg1;
     (void)arg2;
     (void)arg3;
-    struct o_101c4700_v0 *new_ecx = self->f_4;
-    return ((uint32_t)XiFileImpl_XiFileImpl_request_install_path_read(-16, (uintptr_t)new_ecx, arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
+    struct o_101bedd0_0 *new_ecx = self->f_4;
+    return ((uint32_t)XiFileImpl_XiFileImpl_request_install_path_read(-16, (uintptr_t)new_ecx, (uintptr_t)arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
     return 0u;
 }
 
 #undef XiFileImpl_XiFileImpl_request_install_path_read
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager_forward_indirect(a0, a1, a2, a3, a4) (XI_SP(a4) XiFileManager_forward_indirect((struct o_101c4ca0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3)))
+#define XiFileManager_forward_indirect(a0, a1, a2, a3, a4) (XI_SP(a4) XiFileManager_forward_indirect((struct o_101c4710_0 *)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (a2), (a3)))

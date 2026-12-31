@@ -3,7 +3,7 @@
 #include "std_logic_error_ctor_eh_unwind_103285b8.h"
 #include "exception_dtor_10327511.h"
 
-uint32_t std_logic_error_ctor_eh_unwind(struct o_10049520_v4 *ebp, uintptr_t *out_eax)
+uint32_t std_logic_error_ctor_eh_unwind(struct o_1002b390_1 *ebp, uintptr_t *out_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -16,4 +16,4 @@ uint32_t std_logic_error_ctor_eh_unwind(struct o_10049520_v4 *ebp, uintptr_t *ou
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define std_logic_error_ctor_eh_unwind(a0, a1, a2) (XI_SP(a1) std_logic_error_ctor_eh_unwind((struct o_10049520_v4 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))
+#define std_logic_error_ctor_eh_unwind(a0, a1, a2) (XI_SP(a1) std_logic_error_ctor_eh_unwind((struct o_1002b390_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))

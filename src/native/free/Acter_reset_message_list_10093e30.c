@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10093e30 */
 #define XI_TYPED
 #include "Acter_reset_message_list_10093e30.h"
-
-/* not converted yet: XiAtelMess_XiAtelMess_list_singleton */
-#ifdef XI_JUDGE32
 #include "XiAtelMess_XiAtelMess_list_singleton_100c3190.h"
-#ifdef XI_STACK
-#define XiAtelMess_XiAtelMess_list_singleton(sp, a1, a2, a3) (XiAtelMess_XiAtelMess_list_singleton)((uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-#define XiAtelMess_XiAtelMess_list_singleton(sp, a1, a2, a3) (XiAtelMess_XiAtelMess_list_singleton)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#endif
-#else
-extern void XiAtelMess_XiAtelMess_list_singleton(uintptr_t *, uintptr_t *, uintptr_t *);
-#define XiAtelMess_XiAtelMess_list_singleton(sp, ...) (XiAtelMess_XiAtelMess_list_singleton)(__VA_ARGS__)
-#endif
+
 /* not converted yet: XiAtelMess_idle */
 #ifdef XI_JUDGE32
 #include "XiAtelMess_idle_100c33d0.h"
@@ -32,11 +21,10 @@ void Acter_reset_message_list(struct o_10093e30_0 *ecx, uintptr_t edx, uintptr_t
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     g_104807fc = 0u;
-    *out_eax = (XiAtelMess_XiAtelMess_list_singleton(-4, out_eax, &pnx_callee_ecx, &pnx_callee_edx), (*out_eax));
+    *out_eax = ((XI_AT(-4) XiAtelMess_XiAtelMess_list_singleton(out_eax, &pnx_callee_ecx, &pnx_callee_edx)), (*out_eax));
     *out_eax = XiAtelMess_idle(-4, (uintptr_t)ecx, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
 }
 
-#undef XiAtelMess_XiAtelMess_list_singleton
 #undef XiAtelMess_idle
 
 /* the judge's shim includes this file and calls it with 32-bit words */

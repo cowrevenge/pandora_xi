@@ -15,7 +15,7 @@ uintptr_t CBaseRenderer_Receive(uint32_t pnx_entry, uintptr_t self, uint32_t in_
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_101a1790_v4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_1008a350_v69 *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_28;
     uint32_t l_24;
@@ -26,7 +26,7 @@ uintptr_t CBaseRenderer_Receive(uint32_t pnx_entry, uintptr_t self, uint32_t in_
     uint32_t l_10;
     uintptr_t l_c;
     uintptr_t l_8;
-    struct o_101a1790_v4 l_4;
+    struct o_1008a350_v69 l_4;
 #endif
     uintptr_t eax;
     uint32_t ebp;

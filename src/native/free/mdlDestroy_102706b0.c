@@ -19,7 +19,7 @@ void mdlDestroy(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_
     iVar2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099aed0u)) + 0xa4 + param_1 * 0xac));
       iVar1 = (XI_GLOBAL(uint32_t, 0x1099aed0u)) + param_1 * 0xac;
       if (iVar2 != 0) {
-        sqMemFree(in_eax, 272308160u, 3715u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
+        sqMemFree(in_eax, 272308160u, 3715u, 0u, (pnx_sp0_src - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
         xi_st32(XI_PTR(unsigned char *, iVar1) + (164), (uint32_t)(0));
       }
       xi_st32(XI_PTR(unsigned char *, iVar1) + (140), (uint32_t)(0));

@@ -18,7 +18,7 @@ extern uintptr_t player_can_use_item_gate(void);
 #else
 extern uintptr_t player_in_mog_house_or_nomad(uintptr_t, uintptr_t, uintptr_t *);
 #endif
-void MeritConfirmMenuSubA_OnCreate(struct o_1014a8c0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t MeritConfirmMenuSubA_OnCreate(struct o_1014a8c0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -79,7 +79,7 @@ L_1014a8e5:;
     t12 = ((XI_AT(-20) MeritConfirmMenuSubA_OnCreate_shared_step((uintptr_t)self, t11, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), (*out_eax));
     t13 = (*out_edx);
     *out_edx = t13;
-    return;
+    return t12;
 L_1014a8e2:;
     self->f_5e = (uint8_t)0u;
     goto L_1014a8e5;
@@ -89,4 +89,4 @@ L_1014a8e2:;
 #undef player_in_mog_house_or_nomad
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MeritConfirmMenuSubA_OnCreate(a0, a1, a2, a3, a4, a5) (XI_SP(a2) MeritConfirmMenuSubA_OnCreate((struct o_1014a8c0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define MeritConfirmMenuSubA_OnCreate(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) MeritConfirmMenuSubA_OnCreate((struct o_1014a8c0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

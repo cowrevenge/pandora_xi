@@ -1199,7 +1199,7 @@ E_1017bcdb:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x120u);
-    t116 = (uint32_t)(uintptr_t)((XiZone_XiZone_GetDirLight(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39180u), 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax)));
+    t116 = (uint32_t)(uintptr_t)(XiZone_XiZone_GetDirLight(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39180u), 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax)));
         t117 = (*out_edx);
         eax = t116;
         edx = t117;
@@ -1275,7 +1275,7 @@ E_1017bd2a:
     xi_st32(pnx_sp0 + (-304), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39258u));
     xi_st32(pnx_sp0 + (-308), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x39254u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x120u);
-    (XiZone_XiZone_GetFog(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (uint32_t)(uintptr_t)(self + 0x39254u), (uint32_t)(uintptr_t)(self + 0x39258u), (uint32_t)(uintptr_t)(self + 0x3925cu), 0u, 0u, (pnx_esp - 0x18u)), 0u);
+    (XiZone_XiZone_GetFog(XI_CAST(struct XiZone *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), 0u, 0u, (uint32_t)(uintptr_t)(self + 0x39254u), (uint32_t)(uintptr_t)(self + 0x39258u), (uint32_t)(uintptr_t)(self + 0x3925cu), (pnx_esp - 0x18u)), 0u);
 E_1017bd4c:
     if ((int32_t)xi_ld32(self + (234652)) >= 1)
     {
@@ -2285,7 +2285,7 @@ E_1017c3aa:
             xi_st32(pnx_sp0 + (-300), (uint32_t)(loc_104));
             *out_edx = loc_104;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x120u);
-            (KO_MapLocation_VisibleCheck_Block((unsigned char *)(uintptr_t)(uintptr_t)(self), loc_104, eax, edi, eax, 0u, 0u, (*out_edx), esi, 0u, (pnx_esp - 0x10u), eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (KO_MapLocation_VisibleCheck_Block((unsigned char *)(uintptr_t)(uintptr_t)(self), loc_104, edi, edi, eax, 0u, 0u, (*out_edx), esi, 0u, (pnx_esp - 0x10u), eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t187 = (*out_edx);
             edx = t187;
             loc_104 = xi_ld32(pnx_sp0 + (-260));

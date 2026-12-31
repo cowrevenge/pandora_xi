@@ -3,7 +3,7 @@
 #include "XiDancerActor_XiDancerActor_destroy_buff_100ab170.h"
 #include "XiAtelBuff_dtor_1008a7b0.h"
 
-void XiDancerActor_XiDancerActor_destroy_buff(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiDancerActor_XiDancerActor_destroy_buff(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -29,7 +29,7 @@ uint32_t eax;
         *out_edx = in_edx;
         t1 = xi_ld16(XI_PTR(unsigned char *, esi) + (116));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = (XiAtelBuff_dtor(XI_CAST(unsigned char *, esi), esi, esi, esi, (pnx_esp - 0x4u), 0u, &pnx_callee_esi), 0u);
+        t2 = (XiAtelBuff_dtor(XI_CAST(unsigned char *, esi), esi, esi, esi, (pnx_sp0_src - 0xcu), 0u, &pnx_callee_esi), 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
         *out_edx = t4;
@@ -40,5 +40,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t6;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

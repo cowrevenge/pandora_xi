@@ -22,30 +22,30 @@ uintptr_t atrac3_enc_window_scalar(uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr
     eax = (uintptr_t)((struct x_KzFQuat *)arg_0x4);
     loc_4 = 0x20u;
 L_102cbf13:;
-    t1 = ((struct o_102cbf00_v1 *)eax)->f_4 * 2u;
-    t2 = ((struct o_102cbf00_v1 *)eax)->f_0;
+    t1 = ((struct o_100a0110_v2 *)eax)->f_4 * 2u;
+    t2 = ((struct o_100a0110_v2 *)eax)->f_0;
     arg_0x4 = t1;
-    t3 = ((struct o_102cbf00_v1 *)eax)->f_8 * 2u;
+    t3 = ((struct o_100a0110_v2 *)eax)->f_8 * 2u;
     edx = t2 * 2u;
-    ebp = ((struct o_102cbf00_v1 *)eax)->f_c * 2u;
-    eax = (uintptr_t)((((struct o_102cbf00_v1 *)eax) + (1)));
+    ebp = ((struct o_100a0110_v2 *)eax)->f_c * 2u;
+    eax = (uintptr_t)((((struct o_100a0110_v2 *)eax) + (1)));
     loc_8 = 7u;
     loc_c = t3;
 L_102cbf41:;
-    if (edx >= (((struct o_102cbf00_v1 *)eax)->f_0 * 2u))
+    if (edx >= (((struct o_100a0110_v2 *)eax)->f_0 * 2u))
     {
-        ebx = ((struct o_102cbf00_v1 *)eax)->f_c * 2u;
-        esi = ((struct o_102cbf00_v1 *)eax)->f_4 * 2u;
-        edi = ((struct o_102cbf00_v1 *)eax)->f_8 * 2u;
-        eax = (uintptr_t)((((struct o_102cbf00_v1 *)eax) + (1)));
+        ebx = ((struct o_100a0110_v2 *)eax)->f_c * 2u;
+        esi = ((struct o_100a0110_v2 *)eax)->f_4 * 2u;
+        edi = ((struct o_100a0110_v2 *)eax)->f_8 * 2u;
+        eax = (uintptr_t)((((struct o_100a0110_v2 *)eax) + (1)));
     }
     else
     {
-        ecx = ((struct o_102cbf00_v1 *)eax)->f_0 * 2u;
-        ebx = ((struct o_102cbf00_v1 *)eax)->f_c * 2u;
-        esi = ((struct o_102cbf00_v1 *)eax)->f_4 * 2u;
-        edi = ((struct o_102cbf00_v1 *)eax)->f_8 * 2u;
-        eax = (uintptr_t)((((struct o_102cbf00_v1 *)eax) + (1)));
+        ecx = ((struct o_100a0110_v2 *)eax)->f_0 * 2u;
+        ebx = ((struct o_100a0110_v2 *)eax)->f_c * 2u;
+        esi = ((struct o_100a0110_v2 *)eax)->f_4 * 2u;
+        edi = ((struct o_100a0110_v2 *)eax)->f_8 * 2u;
+        eax = (uintptr_t)((((struct o_100a0110_v2 *)eax) + (1)));
         edx = ecx;
     }
     if (((uint32_t)arg_0x4) < esi)

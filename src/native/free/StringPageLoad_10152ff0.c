@@ -46,7 +46,7 @@ uint32_t StringPageLoad(uint32_t arg1, uintptr_t arg2, uint32_t in_ebx, uint32_t
     *out_ebx = in_ebx & 0xffffff00u;
     *out_edx = in_edx;
     t1 = g_10662dcc;
-    t2 = FileMng_ResolveOrExit(-8, 0x0u, t1, arg2, eax, edx, esi, out_ecx, out_edx, &pnx_callee_esi);
+    t2 = FileMng_ResolveOrExit(-24, 0x0u, t1, arg2, eax, edx, esi, out_ecx, out_edx, &pnx_callee_esi);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (((int32_t)t2) < 0)
@@ -59,7 +59,7 @@ uint32_t StringPageLoad(uint32_t arg1, uintptr_t arg2, uint32_t in_ebx, uint32_t
     edx = t4;
     esi = t2;
     *out_eax = eax;
-    t5 = (XI_AT(-32) fn_10312fd6(esi, out_ecx));
+    t5 = (XI_AT(-24) fn_10312fd6(esi, out_ecx));
     t6 = (*out_edx);
     if (t5 == 0)
     {
@@ -71,7 +71,7 @@ uint32_t StringPageLoad(uint32_t arg1, uintptr_t arg2, uint32_t in_ebx, uint32_t
     edi = t5;
     *out_ebx = in_ebx & 0xffffff00u;
     *out_eax = eax;
-    t7 = TextInputFiles_ForwardOrExit(-28, 0x0u, g_10662dcc, arg2, edi, esi, 0u, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi);
+    t7 = TextInputFiles_ForwardOrExit(-36, 0x0u, g_10662dcc, 0u, arg2, edi, esi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi);
     if (((int32_t)t7) < 0)
     {
         eax = t7;

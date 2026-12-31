@@ -150,7 +150,7 @@ E_1011c7b1:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x14u;
-            t12 = CYyIcon_CYyIcon_ctor(eax, XI_CAST(struct CYyIcon *, 0xffffffffu), t11, 0u, ebx, 0u, edx, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t12 = CYyIcon_CYyIcon_ctor(0u, XI_CAST(struct CYyIcon *, eax), 0xffffffffu, t11, ebx, 0u, edx, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t13 = (*out_edx);
             eax = t12;
             edx = t13;

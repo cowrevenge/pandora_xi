@@ -3,7 +3,7 @@
 #include "CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a_1008a970.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-uint32_t CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a(uintptr_t self, struct o_10065250_v113 *arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a(uintptr_t self, struct o_10004f10_18 *arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t cf;
     uintptr_t eax;
@@ -33,30 +33,30 @@ L_1008a97c:;
     ebx = in_ebx;
     esi = (uintptr_t)arg1;
 L_1008a985:;
-    if (((struct o_10065910_v9 *)eax)->f_0 != ((struct o_10065910_v9 *)esi)->f_0)
+    if (((struct o_100024f0_v25 *)eax)->f_0 != ((struct o_100024f0_v25 *)esi)->f_0)
     {
-        cf = ((struct o_10065910_v9 *)eax)->f_0 < ((struct o_10065910_v9 *)esi)->f_0;
+        cf = ((struct o_100024f0_v25 *)eax)->f_0 < ((struct o_100024f0_v25 *)esi)->f_0;
         goto L_1008a9b3;
     }
-    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_10065910_v9 *)eax)->f_0;
-    edx = (edx & 0xffffff00u) | ((struct o_10065910_v9 *)eax)->f_0;
-    ebx = (ebx & 0xffffff00u) | ((struct o_10065910_v9 *)esi)->f_0;
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_0;
+    edx = (edx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_0;
+    ebx = (ebx & 0xffffff00u) | ((struct o_100024f0_v25 *)esi)->f_0;
     if (((uint8_t)((uint32_t)ecx)) == 0u)
     {
         goto L_1008a9a9;
     }
-    if (((struct o_10065910_v9 *)eax)->f_1 != ((struct o_10065910_v9 *)esi)->f_1)
+    if (((struct o_100024f0_v25 *)eax)->f_1 != ((struct o_100024f0_v25 *)esi)->f_1)
     {
-        cf = ((struct o_10065910_v9 *)eax)->f_1 < ((struct o_10065910_v9 *)esi)->f_1;
+        cf = ((struct o_100024f0_v25 *)eax)->f_1 < ((struct o_100024f0_v25 *)esi)->f_1;
         goto L_1008a9b3;
     }
-    ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_10065910_v9 *)eax)->f_1;
-    edx = (edx & 0xffffff00u) | ((struct o_10065910_v9 *)eax)->f_1;
-    ebx = (ebx & 0xffffff00u) | ((struct o_10065910_v9 *)esi)->f_1;
+    ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_1;
+    edx = (edx & 0xffffff00u) | ((struct o_100024f0_v25 *)eax)->f_1;
+    ebx = (ebx & 0xffffff00u) | ((struct o_100024f0_v25 *)esi)->f_1;
     if (((uint8_t)ecx) != 0u)
     {
-        eax = (uintptr_t)((((struct o_10065910_v9 *)eax) + (1)));
-        esi = (uintptr_t)((((struct o_10065910_v9 *)esi) + (1)));
+        eax = (uintptr_t)((((struct o_100024f0_v25 *)eax) + (1)));
+        esi = (uintptr_t)((((struct o_100024f0_v25 *)esi) + (1)));
         goto L_1008a985;
     }
 L_1008a9a9:;
@@ -67,4 +67,4 @@ L_1008a9b3:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a(a0, a1, a2, a3, a4, a5, a6) CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a((uintptr_t)(uintptr_t)(a0), (struct o_10065250_v113 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a(a0, a1, a2, a3, a4, a5, a6) CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_a((uintptr_t)(uintptr_t)(a0), (struct o_10004f10_18 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

@@ -5,7 +5,7 @@
 #include "YkWndPartyLeader1_fn_100e8b80_100e8b80.h"
 #include "gcConfGet_100ade80.h"
 
-void MessageFilter(uint32_t pnx_entry, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t MessageFilter(uint32_t pnx_entry, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -223,14 +223,14 @@ E_100ad9cb:
     *out_eax = t3;
     t5 = (XI_GLOBAL(uint32_t, 0x1035cfa8u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t6 = gcConfGet(t5, t4, t3, arg5, t5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = gcConfGet(arg5, t4, t3, arg5, t5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t7;
-    return;
+    return t6;
 L_100ad9ea: ;
 E_100ad9ea:
     if ((xi_ld32(XI_PTR(unsigned char *, arg2) + (4)) & 0xff000000u) != 0x1000000u)
@@ -252,14 +252,14 @@ E_100ada11:
     t9 = arg_0xc;
     *out_eax = t9;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t10 = gcConfGet((XI_GLOBAL(uint32_t, 0x1035cfa8u)), t9, t8, arg5, (XI_GLOBAL(uint32_t, 0x1035cfa8u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t10 = gcConfGet(arg5, t9, t8, arg5, (XI_GLOBAL(uint32_t, 0x1035cfa8u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t11;
-    return;
+    return t10;
 L_100ada34: ;
 E_100ada34:
 L_100ada38: ;
@@ -291,14 +291,14 @@ E_100ada65:
     t78 = arg_0xc;
     *out_eax = t78;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t79 = gcConfGet((XI_GLOBAL(uint32_t, 0x1035cfa4u)), t78, t77, arg5, (XI_GLOBAL(uint32_t, 0x1035cfa4u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t79 = gcConfGet(arg5, t78, t77, arg5, (XI_GLOBAL(uint32_t, 0x1035cfa4u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t80 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t80;
-    return;
+    return t79;
 L_100ada84: ;
 E_100ada84:
     *out_eax = eax;
@@ -443,14 +443,14 @@ E_100adb55:
     *out_eax = (XI_GLOBAL(uint32_t, 0x1048991cu));
     t21 = (XI_GLOBAL(uint32_t, 0x1048991cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t22 = gcConfGet(t20, t19, t18, arg5, t20, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t22 = gcConfGet(arg5, t19, t18, arg5, t20, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t23 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t23;
-    return;
+    return t22;
 L_100adb76: ;
 E_100adb76:
     *out_eax = eax;
@@ -579,14 +579,14 @@ E_100adc48:
     *out_eax = (XI_GLOBAL(uint32_t, 0x1048991cu));
     t29 = (XI_GLOBAL(uint32_t, 0x1048991cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t30 = gcConfGet(t28, t27, t26, arg5, t28, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t30 = gcConfGet(arg5, t27, t26, arg5, t28, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t31 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t31;
-    return;
+    return t30;
 L_100adc69: ;
 E_100adc69:
     if ((xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) & 0xff000000u) != 0x1000000u) goto L_100add11;
@@ -628,14 +628,14 @@ E_100adcd0:
     *out_eax = (XI_GLOBAL(uint32_t, 0x1048991cu));
     t35 = (XI_GLOBAL(uint32_t, 0x1048991cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t36 = gcConfGet(t34, t33, t32, arg5, t34, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t36 = gcConfGet(arg5, t33, t32, arg5, t34, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t37 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t37;
-    return;
+    return t36;
 L_100adcf1: ;
 E_100adcf1:
     *out_eax = eax;
@@ -704,14 +704,14 @@ E_100add80:
     t51 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1048991cu))) + (28));
     *out_eax = t50;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t52 = gcConfGet(t51, t50, t49, arg5, t51, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t52 = gcConfGet(arg5, t50, t49, arg5, t51, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t53 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t53;
-    return;
+    return t52;
 L_100adda2: ;
 E_100adda2:
     t44 = arg_0x10;
@@ -719,14 +719,14 @@ E_100adda2:
     t46 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1048991cu))) + (24));
     *out_eax = t45;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t47 = gcConfGet(t46, t45, t44, arg5, t46, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t47 = gcConfGet(arg5, t45, t44, arg5, t46, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t48 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t48;
-    return;
+    return t47;
 L_100addc4: ;
 E_100addc4:
     *out_eax = eax;
@@ -767,14 +767,14 @@ E_100addec:
     *out_eax = (XI_GLOBAL(uint32_t, 0x1048991cu));
     t69 = (XI_GLOBAL(uint32_t, 0x1048991cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t70 = gcConfGet(t68, t67, t66, arg5, t68, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t70 = gcConfGet(arg5, t67, t66, arg5, t68, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t71 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t71;
-    return;
+    return t70;
 L_100ade0d: ;
 E_100ade0d:
     t60 = arg_0x10;
@@ -783,14 +783,14 @@ E_100ade0d:
     *out_eax = t62;
     t63 = (XI_GLOBAL(uint32_t, 0x1048991cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t64 = gcConfGet(t62, t61, t60, arg5, t62, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t64 = gcConfGet(arg5, t61, t60, arg5, t62, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t65 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t65;
-    return;
+    return t64;
 L_100ade2f: ;
 E_100ade2f:
     if ((xi_ld32(XI_PTR(unsigned char *, arg2) + (4)) & 0xff000000u) != 0u) goto L_100ade56;
@@ -800,14 +800,14 @@ E_100ade34:
     t74 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1048991cu))) + (36));
     *out_eax = t73;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t75 = gcConfGet(t74, t73, t72, arg5, t74, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t75 = gcConfGet(arg5, t73, t72, arg5, t74, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t76 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t76;
-    return;
+    return t75;
 L_100ade56: ;
 E_100ade56:
     t81 = arg_0x10;
@@ -816,12 +816,12 @@ E_100ade56:
     *out_eax = t83;
     t84 = (XI_GLOBAL(uint32_t, 0x1048991cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t85 = gcConfGet(t83, t82, t81, arg5, t83, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t85 = gcConfGet(arg5, t82, t81, arg5, t83, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t86 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t86;
-    return;
+    return t85;
 }

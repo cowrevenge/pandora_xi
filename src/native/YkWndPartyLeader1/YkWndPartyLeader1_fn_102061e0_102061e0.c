@@ -38,7 +38,7 @@ extern void YkWndParty_MasterCallBack(uintptr_t *, uintptr_t *, uintptr_t *);
 extern void YkWndParty_OnDrawCalc(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YkWndParty_OnDrawCalc(sp, ...) (YkWndParty_OnDrawCalc)(__VA_ARGS__)
 #endif
-void YkWndPartyLeader1_fn_102061e0(struct o_10205ff0_0 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t YkWndPartyLeader1_fn_102061e0(struct o_10205ff0_0 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -162,7 +162,7 @@ void YkWndPartyLeader1_fn_102061e0(struct o_10205ff0_0 *self, uint32_t arg1, uin
     t24 = (YkWndParty_OnDrawCalc(-12, (uintptr_t)self, arg1, (uint32_t)eax, edx, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     t25 = (*out_edx);
     *out_edx = t25;
-    return;
+    return t24;
 }
 
 #undef CheckPartyType
@@ -171,4 +171,4 @@ void YkWndPartyLeader1_fn_102061e0(struct o_10205ff0_0 *self, uint32_t arg1, uin
 #undef YkWndParty_OnDrawCalc
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndPartyLeader1_fn_102061e0(a0, a1, a2, a3, a4, a5) (XI_SP(a3) YkWndPartyLeader1_fn_102061e0((struct o_10205ff0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define YkWndPartyLeader1_fn_102061e0(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndPartyLeader1_fn_102061e0((struct o_10205ff0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

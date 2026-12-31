@@ -48,21 +48,21 @@ uint32_t eax;
             else
             {
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t1 = XiTextInputContext_getString(XI_CAST(unsigned char *, xi_ld32(self + (888))), 0u, 0u, eax, (*out_edx), (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+                t1 = XiTextInputContext_getString(XI_CAST(unsigned char *, xi_ld32(self + (888))), 0u, 0u, eax, (*out_edx), (pnx_sp0_src - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)xi_ld8(self + (20)) * 0x29u + (uint32_t)(int8_t)xi_ld8(self + (22)) * 0x7bu + 0x1au);
                 pnx_esp = pnx_sp0_src - 0x8u;
                 fn_10312090(t2, t1, 0x28u, (uint32_t)(uintptr_t)(self + (uint32_t)(int8_t)xi_ld8(self + (20)) + (uint32_t)(int8_t)xi_ld8(self + (22)) * 3u), (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
                 xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)xi_ld8(self + (20)) * 0x29u + (uint32_t)(int8_t)xi_ld8(self + (22)) * 0x7bu + 0x42u), (uint8_t)(0u));
     t3 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)xi_ld8(self + (20)) * 0x29u + (uint32_t)(int8_t)xi_ld8(self + (22)) * 0x7bu + 0x1au);
                 pnx_esp = pnx_sp0_src - 0x4u;
-                cmd_chat_prepare_text((uint32_t)(uintptr_t)((uint32_t)(int8_t)xi_ld8(self + (20))), t3, edx, (pnx_esp - 0xcu), t3, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                cmd_chat_prepare_text((uint32_t)(uintptr_t)((uint32_t)(int8_t)xi_ld8(self + (20))), t3, edx, (pnx_sp0_src - 0x1cu), t3, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)xi_ld8(self + (20)) * 0x29u + (uint32_t)(int8_t)xi_ld8(self + (22)) * 0x7bu + 0x1au);
                 *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)xi_ld8(self + (20)) + (uint32_t)(int8_t)xi_ld8(self + (22)) * 3u);
                 *out_edx = (uint32_t)(int8_t)xi_ld8(self + (20)) * 5u + (uint32_t)(int8_t)xi_ld8(self + (22)) * 0xfu;
                 t5 = xi_ld8(self + (20));
                 t6 = xi_ld8(self + (22));
                 pnx_esp = pnx_sp0_src - 0x10u;
-                t7 = chat_text_truncate_display(t4, edx, (pnx_esp - 0x8u), t4, (uint32_t *)(uintptr_t)(out_edx));
+                t7 = chat_text_truncate_display(t4, edx, (pnx_sp0_src - 0x20u), t4, (uint32_t *)(uintptr_t)(out_edx));
                 t8 = (*out_edx);
                 eax = t7;
                 edx = t8;

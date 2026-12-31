@@ -18,10 +18,10 @@ void FsKeyboard_isShiftDown(uint32_t param_1, uint32_t in_esi, uintptr_t *out_ea
 {
     XI_ENTER
     char cVar1;
-    cVar1 = ((uint32_t)FsKeyboard_is_plain_key_down(-12, 0x2a, param_1, (*out_edx), out_edx));
+    cVar1 = ((uint32_t)FsKeyboard_is_plain_key_down(-16, 0x2a, param_1, (*out_edx), out_edx));
     if (cVar1 == '\0')
     {
-        cVar1 = ((uint32_t)FsKeyboard_is_plain_key_down(-12, 54u, in_esi, (*out_edx), out_edx));
+        cVar1 = ((uint32_t)FsKeyboard_is_plain_key_down(-16, 54u, in_esi, (*out_edx), out_edx));
         if (cVar1 == '\0')
         {
             *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));

@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "CTkDelivery_commonTimeOutCheck_10130150.h"
 
-void CTkDelivery_commonTimeOutCheck(struct o_10130150_0 *self)
+void CTkDelivery_commonTimeOutCheck(struct o_1012f410_0 *self)
 {
-    if (self->f_1c0 == 0u)
+    if (self->f_1c0 == 0)
     {
         self->f_1c0 = 0xffffffffu;
         self->f_1b4 = (uint16_t)0x1au;
@@ -13,4 +13,4 @@ void CTkDelivery_commonTimeOutCheck(struct o_10130150_0 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkDelivery_commonTimeOutCheck(a0) CTkDelivery_commonTimeOutCheck((struct o_10130150_0 *)(uintptr_t)(a0))
+#define CTkDelivery_commonTimeOutCheck(a0) CTkDelivery_commonTimeOutCheck((struct o_1012f410_0 *)(uintptr_t)(a0))

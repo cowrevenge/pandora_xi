@@ -49,7 +49,7 @@ L_100c3e8f: ;
         *out_edx = edx;
         t5 = xi_ld16(XI_PTR(unsigned char *, esi) + (116));
         pnx_esp = pnx_sp0_src - 0x4u;
-        t6 = (XiAtelBuff_dtor(XI_CAST(unsigned char *, (*out_edx)), esi, esi, esi, (pnx_esp - 0x4u), 0u, &pnx_callee_esi), 0u);
+        t6 = (XiAtelBuff_dtor(XI_CAST(unsigned char *, (*out_edx)), esi, esi, esi, (pnx_sp0_src - 0xcu), 0u, &pnx_callee_esi), 0u);
         t7 = (*out_ecx);
         t8 = (*out_edx);
         pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));

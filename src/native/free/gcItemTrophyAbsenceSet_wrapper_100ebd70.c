@@ -26,7 +26,7 @@ L_100ebd7b: ;
             ecx = xi_ld32(XI_PTR(unsigned char *, eax + esi + 0x1954cu));
             *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            gcItemTrophyAbsenceSet(XI_CAST(unsigned char *, (*out_ecx)), edi, edx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            gcItemTrophyAbsenceSet(XI_CAST(unsigned char *, (*out_ecx)), edi, edx, (pnx_sp0_src - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t1 = (*out_edx);
             eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
             edx = t1;

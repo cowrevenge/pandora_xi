@@ -14,7 +14,7 @@ void Help_wraps_help_message_table_get(struct o_10221230_0 *self, uint32_t arg1,
 {
     uint32_t t1;
     uint32_t t2;
-    struct o_10024410_9 *t3;
+    struct o_10023290_v29 *t3;
     uintptr_t **t4;
     uint32_t t5;
     t1 = self->f_68 | arg1;

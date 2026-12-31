@@ -12,7 +12,7 @@ void YkWndMapMain_init_fields(uint32_t param_1, uint32_t in_edi, uint32_t pnx_sp
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    Yk_InitBase(XI_CAST(unsigned char *, param_1), in_edi, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
+    Yk_InitBase(XI_CAST(unsigned char *, param_1), in_edi, (*out_edx), (pnx_sp0_src - 0x10u), &pnx_callee_ecx, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (96), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (80), (uint32_t)(0xffffffff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (100), (uint32_t)(0));

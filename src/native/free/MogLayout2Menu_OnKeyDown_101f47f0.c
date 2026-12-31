@@ -9,7 +9,7 @@
 #include "YkMyroom_YkMyroom_find_furniture_by_actor_101d3ef0.h"
 #include "YkMyroom_fn_101d37e0_101d37e0.h"
 
-void MogLayout2Menu_OnKeyDown(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t MogLayout2Menu_OnKeyDown(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebp = 0u;
@@ -99,7 +99,7 @@ E_101f482a:
     case 0x101f489eu: goto L_101f489e;
     default: XI_TRAP(0x101f482au, "switch");
     }
-    return;
+    return 0;
 L_101f4831: ;
 E_101f4831:
     if (eax == 0u) goto L_101f48af;
@@ -115,7 +115,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t20 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037ecbcu, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t21 = (*out_edx);
     *out_edx = t21;
-    return;
+    return t20;
 L_101f485a: ;
 E_101f485a:
     if (eax == 0u) goto L_101f48af;
@@ -125,13 +125,13 @@ E_101f485e:
     *out_eax = eax;
     *out_edx = t11;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t12 = (YkMyroom_CloseFurniture(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), t11, t10, 1u, 0u, 0u, 0u, in_esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t12 = (YkMyroom_CloseFurniture(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))), 1u, t11, t10, 0u, 0u, 0u, in_esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t13 = (*out_edx);
     *out_edx = t13;
     t14 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037ecbcu, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     *out_edx = t15;
-    return;
+    return t14;
 L_101f4887: ;
 E_101f4887:
     if ((XI_GLOBAL(uint32_t, 0x106631e4u)) == 0u) goto L_101f48be;
@@ -143,7 +143,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t8 = MyRoom_StartWithCallbackOnce(0u, XI_CAST(unsigned char *, ecx), 0x101f4a50u, in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
     t9 = (*out_edx);
     *out_edx = t9;
-    return;
+    return t8;
 L_101f489e: ;
 E_101f489e:
     *out_edx = edx;
@@ -164,5 +164,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_101f48be: ;
 E_101f48be:
     *out_edx = edx;
-    return;
+    return eax;
 }

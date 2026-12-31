@@ -66,7 +66,7 @@ double d14;
         ebx = (in_ebx & 0xffffff00u) | arg_0x4;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (CTkMoneyCtrl_fn_10037b90(XI_PTRP(struct CTkMoneyCtrl *, self), edx, 0u, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CTkMoneyCtrl_fn_10037b90(XI_PTRP(struct CTkMoneyCtrl *, self), edx, 0u, (pnx_sp0_src - 0x14u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t1 = (*out_edx);
         edx = t1;
     }
@@ -126,7 +126,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t22 = (*out_edx);
             *out_edx = t22;
             t23 = (XI_GLOBAL(uint32_t, 0x1066388cu));
-            (YkWndMapList_EnableEdit(XI_CAST(unsigned char *, t23), eax, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (YkWndMapList_EnableEdit(XI_CAST(unsigned char *, t23), eax, 0u, 0u, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t24 = (*out_ecx);
             t25 = (*out_edx);
             ecx = t24;

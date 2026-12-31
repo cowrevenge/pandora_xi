@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqshQuadMeshCalcVertexIndices_logic_small_c_102bc4c0.h"
 
-void sqshQuadMeshCalcVertexIndices_logic_small_c(struct o_1005e2b0_0 *self)
+void sqshQuadMeshCalcVertexIndices_logic_small_c(struct o_101e0580_0 *self)
 {
     uint32_t idx = (uint32_t)((int32_t)((int8_t)self->f_4));
     struct o_1008ab90_v1 *addr = &g_103c7b60.a_0[(int32_t)idx];
@@ -10,4 +10,4 @@ void sqshQuadMeshCalcVertexIndices_logic_small_c(struct o_1005e2b0_0 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqshQuadMeshCalcVertexIndices_logic_small_c(a0) sqshQuadMeshCalcVertexIndices_logic_small_c((struct o_1005e2b0_0 *)(uintptr_t)(a0))
+#define sqshQuadMeshCalcVertexIndices_logic_small_c(a0) sqshQuadMeshCalcVertexIndices_logic_small_c((struct o_101e0580_0 *)(uintptr_t)(a0))

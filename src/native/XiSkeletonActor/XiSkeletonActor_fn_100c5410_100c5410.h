@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void XiSkeletonActor_fn_100c5410(uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx);
+uintptr_t XiSkeletonActor_fn_100c5410(uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiSkeletonActor_fn_100c5410(a0, a1, a2, a3) (XI_SP(a1) XiSkeletonActor_fn_100c5410((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define XiSkeletonActor_fn_100c5410(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) XiSkeletonActor_fn_100c5410((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))
 #endif

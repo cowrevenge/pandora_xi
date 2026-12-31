@@ -118,7 +118,7 @@ E_100f7c86:
 E_100f7c8a:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t1 = wng_print(XI_CAST(unsigned char *, (*out_ecx)), 2u, 2u, arg2, arg3, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = wng_print(XI_CAST(unsigned char *, (*out_ecx)), arg3, 2u, 2u, arg2, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t1 == 0u)
     {
         eax = t1;

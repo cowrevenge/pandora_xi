@@ -8,8 +8,8 @@ uint32_t gcZone_global_state_small(struct o_100faca0_0 *arg1, struct o_100255c0_
     uintptr_t t2;
     uintptr_t t3;
     t1 = arg3->f_4;
-    ((struct o_100f9d70_v0 *)g_104dfd94)->f_44bac = t1;
-    t2 = ((struct o_100f9d70_v0 *)g_104dfd94)->f_44bac;
+    ((struct o_100f9ca0_v1 *)g_104dfd94)->f_44bac = t1;
+    t2 = ((struct o_100f9ca0_v1 *)g_104dfd94)->f_44bac;
     t3 = g_104dfd94;
     arg1->f_417c = t2;
     *out_edx = (uintptr_t)arg1;

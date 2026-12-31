@@ -19,7 +19,7 @@ uint32_t send_0x01C_command_data_req(void *self, uintptr_t arg1, uint32_t arg2, 
     uintptr_t t2;
     uintptr_t t3;
     *out_ecx = (uintptr_t)self;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x1cu, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, 0x1cu, out_eax, out_ecx, &pnx_callee_edx, 0x1cu, 0x1cu, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, 0x1cu, out_eax, out_ecx, &pnx_callee_edx, 0x1cu, 0u, 0u);
     t2 = (*out_ecx);
     if (t1 != 0)
     {

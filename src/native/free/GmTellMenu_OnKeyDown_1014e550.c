@@ -6,12 +6,12 @@
 #include "NpcChoiceListMenu_get_selected_choice_1014e1d0.h"
 #include "SetMusicTrackVolume_B_10037bf0.h"
 
-void GmTellMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t GmTellMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -54,7 +54,7 @@ uint32_t eax;
     case 0x1014e5dcu: edx = in_edx; ebx = in_ebx & 0xffffff00u; goto L_1014e5dc;
     default: XI_TRAP(0x1014e574u, "switch");
     }
-    return;
+    return 0;
 L_1014e57b: ;
     if ((int16_t)xi_ld16(self + (48)) >= (int32_t)(xi_ld32(self + (36)) - 1u))
     {
@@ -90,10 +90,10 @@ L_1014e5dc: ;
     eax = xi_ld32(self + (36));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t6 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), eax, 0u, in_df, eax, in_ebp, ebx, edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_esp - 0xcu), eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t6 = CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, xi_ld32(self + (8))), eax, 0u, in_df, eax, in_ebp, ebx, edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_sp0_src - 0x14u), eax, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t7 = (*out_edx);
     *out_edx = t7;
-    return;
+    return t6;
 L_1014e5a9: ;
     if ((int16_t)xi_ld16(self + (48)) <= 0)
     {
@@ -117,7 +117,7 @@ L_1014e5a9: ;
 L_1014e5c5: ;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (NpcChoiceListMenu_get_selected_choice((uint32_t)(uintptr_t)(self), edi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    (NpcChoiceListMenu_get_selected_choice((uint32_t)(uintptr_t)(self), edi, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t3 = (*out_edx);
     edx = t3;
     ebx = in_ebx & 0xffffff00u;
@@ -126,7 +126,7 @@ L_1014e5ce: ;
     xi_st16(self + (1352), (uint16_t)(0xffu));
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (SetMusicTrackVolume_B((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (SetMusicTrackVolume_B((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     edx = t2;
     ebx = in_ebx & 0xffffff00u;
@@ -137,12 +137,12 @@ L_1014e5f7: ;
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t8 = CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        t8 = CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, ecx), edx, 0u, (pnx_sp0_src - 0xcu), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_edx);
         eax = t8;
         edx = t9;
     }
 L_1014e600: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

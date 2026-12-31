@@ -21,7 +21,7 @@ void YmFntFlush(struct o_100177a0_0 *self)
     {
         esi = self->f_10;
         t2 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-        XI_CALL_AT(-4, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t2)))->f_138, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)(*((uintptr_t *)t2)), (uintptr_t)t2, (uintptr_t)esi);
+        XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t2)))->f_138, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)(*((uintptr_t *)t2)), (uintptr_t)t2, (uintptr_t)esi);
     }
     return;
 }

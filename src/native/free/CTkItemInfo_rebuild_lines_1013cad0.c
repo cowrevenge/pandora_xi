@@ -23,10 +23,10 @@ void CTkItemInfo_rebuild_lines(uint32_t *param_1, uint32_t in_ebp, uint32_t in_e
         iVar1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8));
         if (((xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24)) < '\0') && ((iVar1 == 2 || (iVar1 == 3)))) || (iVar1 != 0))
         {
-          *out_eax = (CTkItemInfo_rebuild_lines_inner_step(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+          *out_eax = (CTkItemInfo_rebuild_lines_inner_step(0u, (*out_ecx), (*out_ecx), in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
         }
         else {
-          *out_eax = (CTkItemInfo_rebuild_lines_inner_step_a(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+          *out_eax = (CTkItemInfo_rebuild_lines_inner_step_a(0u, (*out_ecx), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
         }
         if (((*(uint8_t *)((char *)(param_1) + 935u)) == '\x02') && ((*(uint8_t *)((char *)(param_1) + 440u)) != '\0')) {
           *out_eax = (CTkItemInfo_count_icon_codes((*out_ecx)), 0u);

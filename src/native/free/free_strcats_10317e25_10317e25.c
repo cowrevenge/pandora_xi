@@ -35,7 +35,7 @@ L_10317e33: ;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
-        t2 = fn_10317510(0u, arg1, t1, eax, (*out_ecx), edi, edx, eax, edx, (pnx_esp - 0xcu), &pnx_callee_edi);
+        t2 = fn_10317510(0u, arg1, t1, eax, (*out_ecx), edi, edx, eax, edx, (pnx_sp0_src - 0x14u), &pnx_callee_edi);
         t3 = (*out_edx);
         if (edi != 1u)
         {

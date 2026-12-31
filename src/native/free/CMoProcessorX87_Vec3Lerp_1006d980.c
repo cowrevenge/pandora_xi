@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoProcessorX87_Vec3Lerp_1006d980.h"
 
-void CMoProcessorX87_Vec3Lerp(struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *arg2, struct o_1001e7d0_1 *arg3, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void CMoProcessorX87_Vec3Lerp(struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, struct o_1001e6d0_1 *arg3, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -17,4 +17,4 @@ void CMoProcessorX87_Vec3Lerp(struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *ar
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoProcessorX87_Vec3Lerp(a0, a1, a2, a3, a4, a5, a6, a7) CMoProcessorX87_Vec3Lerp((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2), (a4), (a5), (a6), (a7))
+#define CMoProcessorX87_Vec3Lerp(a0, a1, a2, a3, a4, a5, a6, a7) CMoProcessorX87_Vec3Lerp((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a4), (a5), (a6), (a7))

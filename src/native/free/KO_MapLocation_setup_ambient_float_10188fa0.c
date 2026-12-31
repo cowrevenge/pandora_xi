@@ -106,7 +106,7 @@ E_10189052:
                     *out_eax = (XI_GLOBAL(uint32_t, 0x1045666cu));
                     t4 = (XI_GLOBAL(uint32_t, 0x1045666cu));
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-                    t5 = GammaRamp_GetChannelSamples(XI_CAST(unsigned char *, t4 + 0x1f4u), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), pnx_st, pnx_top, 0u);
+                    t5 = GammaRamp_GetChannelSamples(XI_CAST(unsigned char *, t4 + 0x1f4u), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (pnx_sp0_src - 0x30u), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), pnx_st, pnx_top, 0u);
                     eax = t5;
 E_10189073:
                     d6 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-16)) * (double)xi_ldf32(pnx_sp0 + (-32)));

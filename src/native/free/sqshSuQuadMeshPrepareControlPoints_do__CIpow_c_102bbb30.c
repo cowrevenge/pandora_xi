@@ -180,7 +180,7 @@ E_102bbbdb:
     xi_fpush(pnx_st, pnx_top, d12);
     xi_fpush(pnx_st, pnx_top, (double)(int32_t)eax);
     pnx_esp = pnx_sp0_src - 0xf0u;
-    t13 = free_CIpow_10312cd0(xi_ld32(pnx_sp0 + (-268)), XI_CAST(double *, xi_ld32(pnx_sp0 + (-264))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-260))), 0u, (uint32_t *)(uintptr_t)(out_eax));
+    t13 = free_CIpow_10312cd0((pnx_sp0_src - 0x110u), XI_CAST(double *, xi_ld32(pnx_sp0 + (-264))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-260))), 0u, (uint32_t *)(uintptr_t)(out_eax));
     d14 = xi_fpop(pnx_st, pnx_top);
     eax = t13;
     x0 = d14;
@@ -268,7 +268,7 @@ E_102bbcd9:
     xi_st32(pnx_sp0 + (-284), (uint32_t)(t32));
     xi_st32(pnx_sp0 + (-288), (uint32_t)(arg1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10cu);
-    (sqshSuQuadMeshPrepareControlPoints_do__CIpow_d(0u, arg1, t32, t31, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), arg5, esi, ebp, ebx, edi, esi, (pnx_esp - 0x18u), t32, t31, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (sqshSuQuadMeshPrepareControlPoints_do__CIpow_d(0u, arg5, t31, ebp, ebx, edi, esi, ebp, ebx, edi, esi, (pnx_esp - 0x18u), t32, t31, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 E_102bbd03:
     *out_ebx = xi_ld32(pnx_sp0 + (-256));
     *out_esi = xi_ld32(pnx_sp0 + (-264));

@@ -5,7 +5,7 @@
 #include "CTkTarget_do_SetHelpString_a_101509d0.h"
 #include "TargetMenu_SetText_10150ce0.h"
 
-void CTkTarget_do_SetHelpString(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkTarget_do_SetHelpString(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -35,7 +35,7 @@ unsigned af;
     unsigned zf;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CTkTarget_do_SetHelpString_a((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    (CTkTarget_do_SetHelpString_a((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, (pnx_sp0_src - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t1 = (*out_ecx);
     t2 = (*out_edx);
     if (xi_ld32(self + (116)) != 0u)
@@ -124,9 +124,9 @@ L_10150993: ;
     t11 = (*out_edx);
     t12 = xi_ld32(self + (116));
     *out_edx = t11;
-    t13 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t12, 2u, eax, edx, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t12, 2u, eax, edx, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_edx);
     xi_st8(self + (108), (uint8_t)(0u));
     *out_edx = t14;
-    return;
+    return t13;
 }

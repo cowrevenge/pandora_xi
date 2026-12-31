@@ -8,7 +8,7 @@
 #include "mdlview_printf_to_output_10291220.h"
 #include "sq_debug_printf_102858b0.h"
 
-void mdlviewWriteCameraRestrictFile(unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t mdlviewWriteCameraRestrictFile(unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -87,7 +87,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xe8u);
     t8 = sq_debug_printf(0x103b21d8u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     *out_edx = t9;
-    return;
+    return t8;
 L_10272f92: ;
     edi = 0u;
 L_10272f94: ;
@@ -142,7 +142,7 @@ L_10272f94: ;
     case 0x10273064u: goto L_10273064;
     default: XI_TRAP(0x10273009u, "switch");
     }
-    return;
+    return 0;
 L_10273010: ;
     xi_st32(pnx_sp0 + (-148), (uint32_t)(0x103b2480u));
     al_m8c = 0x103b2480u;
@@ -172,7 +172,7 @@ L_10273072: ;
     *out_edi = xi_ld32(pnx_sp0 + (-144));
     *out_ebp = xi_ld32(pnx_sp0 + (-4));
     *out_edx = t25;
-    return;
+    return t24;
 L_10273017: ;
     xi_st32(pnx_sp0 + (-148), (uint32_t)(0x103b2470u));
     al_m8c = 0x103b2470u;

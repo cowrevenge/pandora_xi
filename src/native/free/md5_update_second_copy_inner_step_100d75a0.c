@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "md5_update_second_copy_inner_step_100d75a0.h"
 
-void md5_update_second_copy_inner_step(struct o_100d75a0_0 *arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t arg_0x8)
+void md5_update_second_copy_inner_step(struct o_1001b990_1 *arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t arg_0x8)
 {
     uint32_t l_50;
     uint32_t l_4c;
@@ -180,7 +180,7 @@ void md5_update_second_copy_inner_step(struct o_100d75a0_0 *arg1, uint32_t in_df
     t2 = arg1->f_c;
     t3 = arg1->f_4;
     t4 = arg1->f_8;
-    esi = (uintptr_t)((struct o_10003710_v53 *)arg_0x8);
+    esi = (uintptr_t)((struct o_10001e70_v183 *)arg_0x8);
     edi = (uintptr_t)(&l_40);
     ecx = 0x10u;
     while (ecx)
@@ -340,4 +340,4 @@ void md5_update_second_copy_inner_step(struct o_100d75a0_0 *arg1, uint32_t in_df
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define md5_update_second_copy_inner_step(a0, a1, a2, a3, a4, a5, a6, a7) md5_update_second_copy_inner_step((struct o_100d75a0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a7))
+#define md5_update_second_copy_inner_step(a0, a1, a2, a3, a4, a5, a6, a7) md5_update_second_copy_inner_step((struct o_1001b990_1 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a7))

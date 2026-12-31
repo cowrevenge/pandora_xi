@@ -18,7 +18,7 @@ uint32_t t1;
     xi_st32(self + (16), (uint32_t)(0x12cu));
     t2 = xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)t1 * 4u + 0x1cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t2, 3u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_edx), 0u);
+    TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t2, 3u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_edx);
     t3 = xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)xi_ld8(self + (8)) * 4u + 0x20u));
     (CTkHelp_SetHelpString((XI_GLOBAL(uint32_t, 0x105781f8u)), t3, t3, 3u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     return;

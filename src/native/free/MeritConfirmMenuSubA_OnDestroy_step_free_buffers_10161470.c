@@ -29,7 +29,7 @@ void MeritConfirmMenuSubA_OnDestroy_step_free_buffers(struct o_10161470_0 *self,
     {
         eax = self->f_20;
         *out_eax = eax;
-        t1 = (uint32_t)(XI_AT(-8) operator_delete(eax, out_eax, out_ecx));
+        t1 = (uint32_t)(XI_AT(-20) operator_delete(eax, out_eax, out_ecx));
         t2 = (uint32_t)(*out_edx);
         self->f_20 = 0u;
         eax = t1;

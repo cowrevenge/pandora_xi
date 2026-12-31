@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Gfx_SetAdditiveBlend_1011bdc0.h"
 
-void Gfx_SetAdditiveBlend(uint32_t pnx_entry, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t Gfx_SetAdditiveBlend(uint32_t pnx_entry, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -32,23 +32,23 @@ void Gfx_SetAdditiveBlend(uint32_t pnx_entry, uintptr_t *out_eax, uintptr_t *out
     }
 E_1011bdc0:;
     t1 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t1)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t1)), (uintptr_t)t1, (uintptr_t)0x1bu, (uintptr_t)1u);
+    XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t1)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t1)), (uintptr_t)t1, (uintptr_t)0x1bu, (uintptr_t)1u);
 E_1011bdd5:;
     t2 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t2)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t2)), (uintptr_t)t2, (uintptr_t)0x13u, (uintptr_t)2u);
+    XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t2)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t2)), (uintptr_t)t2, (uintptr_t)0x13u, (uintptr_t)2u);
 E_1011bdeb:;
     t3 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
     *out_eax = t3;
     *out_edx = g_1045666c;
     t4 = g_1045666c;
-    t5 = XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t3)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t3)), (uintptr_t)t3, (uintptr_t)0x14u, (uintptr_t)2u);
+    t5 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v461 *)(*((uintptr_t *)t3)))->f_c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)t3)), (uintptr_t)t3, (uintptr_t)0x14u, (uintptr_t)2u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
 E_1011be01:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Gfx_SetAdditiveBlend(a0, a1, a2, a3) (XI_SP(a1) Gfx_SetAdditiveBlend(((a0) == 0x1011bdd5u ? 1u : (a0) == 0x1011bdebu ? 2u : (a0) == 0x1011be01u ? 3u : 0u), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define Gfx_SetAdditiveBlend(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) Gfx_SetAdditiveBlend(((a0) == 0x1011bdd5u ? 1u : (a0) == 0x1011bdebu ? 2u : (a0) == 0x1011be01u ? 3u : 0u), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))

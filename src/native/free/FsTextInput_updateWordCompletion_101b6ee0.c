@@ -191,14 +191,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
     }
 E_101b6f9b:
     pnx_esp = pnx_sp0_src - 0x18u;
-    FsWordCompletion_getEntryList(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self + 4u), (uint32_t)(uintptr_t)(self + 0x8c88u), (uint32_t)(uintptr_t)(self + 0xec28u), ebp, ebx, edi, in_esi, zf, ebp, ebx, edi, in_esi, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)(self + 0x8c88u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    FsWordCompletion_getEntryList(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self + 4u), (uint32_t)(uintptr_t)(self + 0xec28u), (uint32_t)(uintptr_t)(self + 0xec28u), ebp, ebx, edi, in_esi, zf, ebp, ebx, edi, in_esi, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)(self + 0x8c88u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_101b6faa:
     t12 = 0x3fcu - xi_ld32(self + (60456));
     t13 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + xi_ld32(self + (60456)) * 0x18u + 0x8c88u);
     *out_eax = t13;
     t14 = xi_ld32(self + (60456));
     pnx_esp = pnx_sp0_src - 0x18u;
-    t15 = FsAcquaintanceContainer_getCandidates(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066268cu))), t13, t12, loc_4, loc_8, ebx, edi, t14 * 3u + 0x1191u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t15 = FsAcquaintanceContainer_getCandidates(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066268cu))), loc_8, t13, t12, loc_4, ebx, edi, t14 * 3u + 0x1191u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t16 = (*out_edx);
     eax = t15;
     edx = t16;

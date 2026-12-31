@@ -18,7 +18,7 @@ void CTkInputCtrl_SearchTargetedAtelWork(uint32_t pnx_sp0_src, uint32_t *out_eax
     int iVar4;
     _Bool bVar2;
       
-      iVar4 = XiActorHandle_GetActor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx);
+      iVar4 = XiActorHandle_GetActor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &pnx_callee_edx);
       if ((iVar4 != 0) && (this = xi_ld32(XI_PTR(unsigned char *, iVar4) + (112)), this != (uint32_t)0x0)) {
         iVar4 = 0;
         do {

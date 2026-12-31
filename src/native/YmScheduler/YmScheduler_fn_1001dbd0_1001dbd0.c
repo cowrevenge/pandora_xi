@@ -5,7 +5,7 @@
 #include "TexObj_Release_100399d0.h"
 #include "Util_Copy16Bytes_10039810.h"
 
-void YmScheduler_fn_1001dbd0(struct YmScheduler *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YmScheduler_fn_1001dbd0(struct YmScheduler *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -28,7 +28,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_edx = t1;
-    t2 = (TexMgr_FindByName((XI_GLOBAL(uint32_t, 0x1047b970u)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(uintptr_t)(self), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t2 = (TexMgr_FindByName((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(uintptr_t)(self), 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t3 = (*out_edx);
     if (t2 == 0u)
     {
@@ -49,12 +49,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x14u;
-            t4 = TexObj_Release(XI_CAST(unsigned char *, eax), (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+            t4 = TexObj_Release(XI_CAST(unsigned char *, eax), (pnx_sp0_src - 0x14u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
             t5 = (*out_edx);
             eax = t4;
             edx = t5;
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

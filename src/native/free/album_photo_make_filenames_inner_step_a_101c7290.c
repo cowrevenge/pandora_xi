@@ -3,7 +3,7 @@
 #include "album_photo_make_filenames_inner_step_a_101c7290.h"
 #include "Allocator_Generic_10311bfb.h"
 
-uintptr_t album_photo_make_filenames_inner_step_a(struct o_100af970_v15 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax)
+uintptr_t album_photo_make_filenames_inner_step_a(struct o_1000a5a0_1 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -18,7 +18,7 @@ uintptr_t album_photo_make_filenames_inner_step_a(struct o_100af970_v15 *self, u
     if (arg3 == 0u)
     {
         t1 = (arg1 * arg2) * 4u;
-        t2 = (uint32_t)(XI_AT(-8) Allocator_Generic(XI_ROOM(t1), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
+        t2 = (uint32_t)(XI_AT(-12) Allocator_Generic(XI_ROOM(t1), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
         self->f_c = t2;
     }
     return (uintptr_t)self;
@@ -26,4 +26,4 @@ uintptr_t album_photo_make_filenames_inner_step_a(struct o_100af970_v15 *self, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define album_photo_make_filenames_inner_step_a(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a5) album_photo_make_filenames_inner_step_a((struct o_100af970_v15 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))))
+#define album_photo_make_filenames_inner_step_a(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a5) album_photo_make_filenames_inner_step_a((struct o_1000a5a0_1 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))))

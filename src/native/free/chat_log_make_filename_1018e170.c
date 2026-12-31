@@ -29,7 +29,7 @@ uintptr_t chat_log_make_filename(void *self, uintptr_t arg1, uintptr_t arg3, uin
     }
     eax = arg_0x8;
     arg_0x8 = (uintptr_t)(&g_10377c98);
-    return fn_10312031(0, 0x0u, (uintptr_t)self, arg_0x4, arg_0x8, in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg_0x4, arg_0x8);
+    return fn_10312031(-20, 0x0u, (uintptr_t)self, arg_0x4, arg_0x8, in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg_0x4, arg_0x8);
     return 0u;
 L_1018e185:;
     *out_edx = arg3;

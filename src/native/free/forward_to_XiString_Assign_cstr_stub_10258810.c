@@ -3,7 +3,7 @@
 #include "forward_to_XiString_Assign_cstr_stub_10258810.h"
 #include "XiString_Assign_cstr_1018d430.h"
 
-void forward_to_XiString_Assign_cstr_stub(struct o_101a26c0_0 *self, uintptr_t in_eax, uintptr_t in_edx)
+void forward_to_XiString_Assign_cstr_stub(struct o_101a2660_0 *self, uintptr_t in_eax, uintptr_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -15,4 +15,4 @@ void forward_to_XiString_Assign_cstr_stub(struct o_101a26c0_0 *self, uintptr_t i
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define forward_to_XiString_Assign_cstr_stub(a0, a1, a2, a3) (XI_SP(a3) forward_to_XiString_Assign_cstr_stub((struct o_101a26c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))
+#define forward_to_XiString_Assign_cstr_stub(a0, a1, a2, a3) (XI_SP(a3) forward_to_XiString_Assign_cstr_stub((struct o_101a2660_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

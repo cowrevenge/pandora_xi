@@ -16,7 +16,7 @@ void XiZone_DrawScene(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax,
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
     if ((XI_GLOBAL(uint32_t, 0x1065cb04u)) != 0) {
-        (ZoneMap_Update(param_1, 0u, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+        (ZoneMap_Update(param_1, 0u, 0u, (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (24)) != 0) {
           pnx_gcall_at(pnx_esp, 0x1003db60u, 0x7u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1065cb04u))), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 0u);
         }

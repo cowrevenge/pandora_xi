@@ -14,14 +14,14 @@ uintptr_t module_do_qsort_shared_step(uintptr_t arg1, uintptr_t in_eax)
     eax = 0u;
     ecx = (uint32_t)arg1 + 4u;
 L_100fde5d:;
-    if (((struct o_10069b60_v5 *)ecx)->f_0 != 0u)
+    if (((struct o_100fde50_v3 *)ecx)->f_0 != 0u)
     {
         goto L_100fde6e;
     }
     if (((int32_t)((uint32_t)eax + 1u)) < 12)
     {
         eax = (uint32_t)eax + 1u;
-        ecx = (uintptr_t)((((struct o_10069b60_v5 *)ecx) + (1)));
+        ecx = (uintptr_t)((((struct o_100fde50_v3 *)ecx) + (1)));
         goto L_100fde5d;
     }
     eax = (uint32_t)eax + 1u;

@@ -10,7 +10,7 @@ void menu_holdtime_fn_10211340(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
 *out_ecx = (XI_GLOBAL(uint32_t, 0x10578188u));
 
@@ -20,7 +20,7 @@ void menu_holdtime_fn_10211340(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t
     char cVar1;
     cVar1 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), out_edx, &pnx_callee_esi);
       if ((cVar1 != '\0') && ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578188u))) + (36)) != '\0')) {
-        *out_eax = SetMusicTrackVolume_B(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
+        *out_eax = SetMusicTrackVolume_B(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
       }
     pnx_tail_1012cad0_10211340((uint32_t)(uintptr_t)(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10578188u)))));
     return;

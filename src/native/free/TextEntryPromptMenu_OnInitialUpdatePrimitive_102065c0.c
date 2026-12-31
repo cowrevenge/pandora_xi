@@ -6,7 +6,7 @@
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "YkWndPasswd_OnInitialUpdatePrimitive_10206450.h"
 
-void TextEntryPromptMenu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t TextEntryPromptMenu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -27,7 +27,7 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0x10u, 1u, 0u, edx, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0x10u, 1u, 0u, edx, 0u, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t1 = (*out_edx);
     if (xi_ld32(self + (20)) != 0u)
     {
@@ -49,7 +49,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = (XI_GLOBAL(uint32_t, 0x1062193cu));
     xi_st8(XI_PTR(unsigned char *, t5) + (76), (uint8_t)(1u));
     *out_edx = t4;
-    return;
+    return t5;
 L_102065f2: ;
     *out_eax = eax;
     *out_edx = edx;
@@ -61,5 +61,5 @@ L_102065f2: ;
     t9 = (XI_GLOBAL(uint32_t, 0x1062193cu));
     xi_st8(XI_PTR(unsigned char *, t9) + (76), (uint8_t)(1u));
     *out_edx = t8;
-    return;
+    return t9;
 }

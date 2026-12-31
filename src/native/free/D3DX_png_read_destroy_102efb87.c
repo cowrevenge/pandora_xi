@@ -219,7 +219,7 @@ L_102efc58: ;
     }
     xi_st32(pnx_sp0 + (-84), (uint32_t)(arg1 + 0x64u));
     pnx_esp = pnx_sp0_src - 0x50u;
-    *out_eax = D3DX_inflateEnd(0u, XI_CAST(unsigned char *, ecx), arg1 + 0x64u, in_ebx, edi, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    *out_eax = D3DX_inflateEnd(0u, XI_CAST(unsigned char *, ecx), arg1 + 0x64u, in_ebx, edi, edx, esi, (pnx_sp0_src - 0x58u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0x10u));
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0x67u));
     t42 = xi_ld32(XI_PTR(unsigned char *, arg1) + (72));

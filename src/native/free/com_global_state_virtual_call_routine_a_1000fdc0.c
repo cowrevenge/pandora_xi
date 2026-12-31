@@ -45,7 +45,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t2;
     esi = t1;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = CAppClassFactory_global_state_small(XI_CAST(unsigned char *, esi + 4u), eax, esi, esi, (pnx_esp - 0x4u), &pnx_callee_esi);
+    t3 = CAppClassFactory_global_state_small(XI_CAST(unsigned char *, esi + 4u), eax, esi, esi, (pnx_sp0_src - 0x14u), &pnx_callee_esi);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x10329b8cu));

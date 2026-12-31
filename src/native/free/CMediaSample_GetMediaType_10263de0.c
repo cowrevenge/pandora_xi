@@ -25,7 +25,7 @@ uint32_t CMediaSample_GetMediaType(struct o_10263de0_0 *arg1, uintptr_t *arg2, u
     return 1u;
 L_10263dfc:;
     t1 = arg1->f_3c;
-    t2 = (uintptr_t)(XI_AT(-8) CreateMediaType(0u, (void *)t1, (struct o_1026a190_1 *)t1, in_edx, in_esi, in_pf, in_sf, in_zf, (struct o_10263de0_v13 *)in_esi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf));
+    t2 = (uintptr_t)(XI_AT(-8) CreateMediaType(0u, (void *)t1, (struct o_102648a0_5 *)t1, in_edx, in_esi, in_pf, in_sf, in_zf, (struct o_10262cd0_8 *)in_esi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf));
     *arg2 = t2;
     *out_edx = (uintptr_t)arg2;
     return ((-(t2 != 0)) & 0x7ff8fff2u) - 0x7ff8fff2u;

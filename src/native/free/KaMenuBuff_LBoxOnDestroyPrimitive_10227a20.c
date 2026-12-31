@@ -26,7 +26,7 @@ void KaMenuBuff_LBoxOnDestroyPrimitive(struct o_10227a20_0 *self, uint32_t in_ed
     uint32_t edi;
     uint32_t edx;
     uintptr_t esi;
-    struct o_10227a20_v1 *t1;
+    struct o_10227970_v2 *t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -46,7 +46,7 @@ void KaMenuBuff_LBoxOnDestroyPrimitive(struct o_10227a20_0 *self, uint32_t in_ed
 L_10227a38:;
     *out_eax = eax;
     *out_edx = edx;
-    t4 = (KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper((uintptr_t)((struct o_10227a20_v6 *)esi), out_eax), (uint32_t)(*out_eax));
+    t4 = (KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper((uintptr_t)((struct o_102278b0_v9 *)esi), out_eax), (uint32_t)(*out_eax));
     t5 = ((struct o_10227a20_4 *)(*out_ecx));
     t6 = (uint32_t)(*out_edx);
     if (t4 == 0u)
@@ -67,7 +67,7 @@ L_10227a38:;
     }
     if (edi != 1u)
     {
-        esi = (uintptr_t)((((struct o_10227a20_v6 *)esi) + (1)));
+        esi = (uintptr_t)((((struct o_102278b0_v9 *)esi) + (1)));
         edi = edi - 1u;
         goto L_10227a38;
     }

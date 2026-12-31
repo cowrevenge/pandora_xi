@@ -25,12 +25,12 @@ void ShapeMng_FillMenuShapes(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *ou
       psVar2 = 0x10385f6cu;
       do {
         uVar1 = YkMyroom_SetJobChange((int)xi_ld16(XI_PTR(unsigned char *, psVar2) + (0)));
-        uVar1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), uVar1, in_eax, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        uVar1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), uVar1, in_eax, 0u, 0u, 0u, (*out_edx), 0u, (pnx_sp0_src - 0x10u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         xi_st32(XI_PTR(unsigned char *, puVar3) + (0), (uint32_t)(uVar1));
         psVar2 = psVar2 + 2u * (uint32_t)(1);
         puVar3 = puVar3 + 4u * (uint32_t)(1);
       } while ((int)psVar2 < 0x10385f70);
-      (ShapeMng_FindShapes(272129904u, 275148432u, (*out_edx), (pnx_esp - 0xcu), out_edx), 0u);
+      ShapeMng_FindShapes(272129904u, 275148432u, (*out_edx), (pnx_sp0_src - 0x14u), out_edx);
       return;
 /* COW_LIFTED END */
 }

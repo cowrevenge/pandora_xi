@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "vec3_sub_10027120.h"
 
-void vec3_sub(struct o_1001e7d0_1 *param_1, struct o_1001e7d0_1 *param_2, struct o_1001e7d0_1 *param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void vec3_sub(struct o_1001e6d0_1 *param_1, struct o_1001e6d0_1 *param_2, struct o_1001e6d0_1 *param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_eax = (uintptr_t)param_2;
     *out_ecx = (uintptr_t)param_3;
@@ -14,4 +14,4 @@ void vec3_sub(struct o_1001e7d0_1 *param_1, struct o_1001e7d0_1 *param_2, struct
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define vec3_sub(a0, a1, a2, a3, a4, a5) vec3_sub((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define vec3_sub(a0, a1, a2, a3, a4, a5) vec3_sub((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -20,7 +20,7 @@ void YmAttachments_YmAttachments_target_is_actor_kind(uintptr_t *out_eax, uintpt
     XI_ENTER
     char cVar1;
     uintptr_t uVar2;
-    uVar2 = YmAttachments_YmAttachments_GetTarget(-4, (*out_ecx), (*out_edx), out_edx);
+    uVar2 = YmAttachments_YmAttachments_GetTarget(-8, (*out_ecx), (*out_edx), out_edx);
     if (uVar2 == 0)
     {
         *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));

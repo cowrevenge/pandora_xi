@@ -6,13 +6,13 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "FsConfig_setConfigValue_10193830.h"
 
-void FsGameConfigMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsGameConfigMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
@@ -241,7 +241,7 @@ E_101974b6:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101974bc: ;
 E_101974bc:
     if ((uint32_t)(int16_t)arg2 - 1u > 0xau)
@@ -267,7 +267,7 @@ E_101974cb:
     case 0x101975fdu: goto L_101975fd;
     default: XI_TRAP(0x101974cbu, "switch");
     }
-    return;
+    return 0;
 L_101974d2: ;
 E_101974d2:
     *out_edx = in_edx;
@@ -281,7 +281,7 @@ E_101974db:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101974e4: ;
 E_101974e4:
     *out_edx = in_edx;
@@ -295,7 +295,7 @@ E_101974ed:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101974f6: ;
 E_101974f6:
     t28 = xi_ld32(self + (64));
@@ -311,7 +311,7 @@ E_101974f6:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t31;
-    return;
+    return t30;
 L_1019751e: ;
 E_1019751e:
     t24 = xi_ld32(self + (68));
@@ -327,7 +327,7 @@ E_1019751e:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t27;
-    return;
+    return t26;
 L_10197546: ;
 E_10197546:
     t20 = xi_ld32(self + (76));
@@ -343,7 +343,7 @@ E_10197546:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t23;
-    return;
+    return t22;
 L_1019756e: ;
 E_1019756e:
     t16 = xi_ld32(self + (80));
@@ -359,7 +359,7 @@ E_1019756e:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t19;
-    return;
+    return t18;
 L_10197596: ;
 E_10197596:
     t12 = xi_ld32(self + (84));
@@ -375,7 +375,7 @@ E_10197596:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t15;
-    return;
+    return t14;
 L_101975be: ;
 E_101975be:
     *out_edx = in_edx;
@@ -389,7 +389,7 @@ E_101975ca:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101975d3: ;
 E_101975d3:
     *out_edx = in_edx;
@@ -403,7 +403,7 @@ E_101975df:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101975e8: ;
 E_101975e8:
     *out_edx = in_edx;
@@ -417,7 +417,7 @@ E_101975f4:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101975fd: ;
 E_101975fd:
     *out_edx = in_edx;
@@ -431,7 +431,7 @@ E_10197609:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_10197612: ;
 E_10197612:
     if ((uint8_t)eax != 1u) goto L_101976b1;
@@ -452,7 +452,7 @@ E_1019762b:
     case 0x101977deu: eax = (uint32_t)(int16_t)arg1 - 1u; edx = in_edx; goto L_101977de;
     default: XI_TRAP(0x1019762bu, "switch");
     }
-    return;
+    return 0;
 L_10197632: ;
 E_10197632:
     t40 = xi_ld32(self + (36));
@@ -469,7 +469,7 @@ E_1019763d:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t43;
-    return;
+    return eax;
 L_10197659: ;
 E_10197659:
     if ((int32_t)xi_ld32(self + (36)) <= 0)
@@ -497,7 +497,7 @@ E_1019769a:
     *out_ebx = (in_ebx & 0xffffff00u) | 1u;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t82 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t81), loc_14, 0u, in_df, eax, in_ebp, in_ebx, edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_esp - 0xcu), loc_14, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t82 = CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, t81), loc_14, 0u, in_df, eax, in_ebp, in_ebx, edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_esp - 0xcu), loc_14, 0u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t83 = (*out_edx);
     eax = t82;
     edx = t83;
@@ -507,7 +507,7 @@ E_101976a4:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t84 = (CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(0u, XI_CAST(struct CTkMenuCtrlData *, edi), in_af, in_cf, in_df, in_ebp, in_ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, edi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t84 = CTkMenuCtrlData_CTkMenuCtrlData_SetButtonHelp(0u, XI_CAST(struct CTkMenuCtrlData *, edi), in_af, in_cf, in_df, in_ebp, in_ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, edi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t85 = (*out_edx);
     eax = t84;
     edx = t85;
@@ -517,7 +517,7 @@ E_101976ab:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_1019767c: ;
 E_1019767c:
     if ((int32_t)xi_ld32(self + (36)) >= 100)
@@ -570,7 +570,7 @@ E_101976c1:
     case 0x101977deu: eax = (uint32_t)(int16_t)arg1 - 1u; edx = in_edx; goto L_101977de;
     default: XI_TRAP(0x101976c1u, "switch");
     }
-    return;
+    return 0;
 L_101976c8: ;
 E_101976c8:
     t52 = xi_ld32(self + (36));
@@ -587,7 +587,7 @@ E_101976d3:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t55;
-    return;
+    return eax;
 L_101976ef: ;
 E_101976ef:
     if ((int32_t)xi_ld32(self + (36)) <= 0)
@@ -650,7 +650,7 @@ E_10197744:
     case 0x101977eau: goto L_101977ea;
     default: XI_TRAP(0x10197744u, "switch");
     }
-    return;
+    return 0;
 L_1019774b: ;
 E_1019774b:
     if ((uint8_t)eax != 1u) goto L_10197757;
@@ -679,7 +679,7 @@ E_10197775:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return t79;
 L_10197757: ;
 E_10197757:
     if ((uint8_t)eax != 2u) goto L_10197763;

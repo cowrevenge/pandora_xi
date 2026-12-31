@@ -38,7 +38,7 @@ void FontGlyphCacheSubA_deleting_dtor_inner_step(struct o_1025cd00_0 *self, uint
     if (self->f_4 != 0)
     {
         ecx = (uintptr_t)self->f_4;
-        XI_CALL_AT(-4, (uintptr_t)(*((struct o_101450c0_v28 **)ecx))->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101450c0_v28 **)ecx), (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)(*((struct o_10114e30_v25 **)ecx))->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10114e30_v25 **)ecx), (uintptr_t)1u);
     }
     self->f_0 = (uintptr_t)c_1033cf88;
     return;

@@ -31,7 +31,7 @@ uint32_t SendPendingTag(uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
     uint32_t t8;
     uint32_t t9;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x5bu, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x5bu, &pnx_callee_eax, out_ecx, out_edx, 0x5bu, 0x5bu, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x5bu, &pnx_callee_eax, out_ecx, out_edx, 0x5bu, 0u, 0u);
     t2 = (*out_edx);
     if (t1 == 0)
     {

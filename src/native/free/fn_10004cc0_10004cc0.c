@@ -25,7 +25,7 @@ uint32_t fn_10004cc0(void *self, uint32_t arg1, struct x_menu_conf1 *arg2, uint3
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uint32_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -43,11 +43,11 @@ uint32_t fn_10004cc0(void *self, uint32_t arg1, struct x_menu_conf1 *arg2, uint3
     return ((uint32_t)eax) & 0xffffff00u;
 L_10004cd0:;
     *out_edx = in_edx;
-    (evb_open_numbered_file(-12, (uintptr_t)self, arg1, (uintptr_t)arg2, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg1, (uintptr_t)arg2), (uint32_t)pnx_callee_eax);
+    (evb_open_numbered_file(-16, (uintptr_t)self, arg1, (uintptr_t)arg2, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg1, (uintptr_t)arg2), (uint32_t)pnx_callee_eax);
     t1 = (uint32_t)(*out_ecx);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
-    fn_10312800((struct x_menu_conf1 *)t1, (uintptr_t)arg2, 0u, &pnx_callee_df);
+    fn_10312800(arg2, 0x2fu, 0u, &pnx_callee_df);
     t3 = (uint32_t)(*out_edx);
     edx = t3;
 L_10004cec:;

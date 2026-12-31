@@ -59,7 +59,7 @@ L_100f48e8: ;
     xi_st32(pnx_sp0 + (-208), (uint32_t)(t5));
     *out_edx = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xd4u);
-    t6 = FFPMsg_Ctrl_FindFriend_UlicR11sqPolFriend(0u, XI_CAST(unsigned char *, (*out_ecx)), t5, t4, t3, t2, (uint32_t)(pnx_sp0_src + (uint32_t)(-176)), eax, in_ebp, in_ebx, edi, edx, in_esi, in_ebx, (pnx_esp - 0x30u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t6 = FFPMsg_Ctrl_FindFriend_UlicR11sqPolFriend(0u, XI_CAST(unsigned char *, (*out_ecx)), t2, (uint32_t)(pnx_sp0_src + (uint32_t)(-176)), t5, t4, t3, eax, in_ebp, in_ebx, edi, edx, in_esi, in_ebx, (pnx_sp0_src - 0xd4u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t7 = (*out_edx);
     if (t6 == 0u)
     {

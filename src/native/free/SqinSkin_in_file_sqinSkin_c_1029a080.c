@@ -30,8 +30,8 @@ void SqinSkin_in_file_sqinSkin_c(uintptr_t *param_1, uintptr_t *out_eax, uintptr
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = (SqinSkin_in_file_sqinSkin_b(-8, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((struct o_1029a080_2 *)(*out_eax)), (uint32_t)(*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-    *out_eax = ((uint32_t)sqMemFree(-16, *param_1, (uintptr_t)(&g_103bc310), 0xaa, 0u, out_eax, &pnx_callee_ecx, out_edx));
+    *out_eax = (SqinSkin_in_file_sqinSkin_b(-12, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((struct o_1029a080_2 *)(*out_eax)), (uint32_t)(*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    *out_eax = ((uint32_t)sqMemFree(-24, *param_1, (uintptr_t)(&g_103bc310), 0xaa, 0u, out_eax, &pnx_callee_ecx, out_edx));
     *param_1 = 0;
     return;
 }

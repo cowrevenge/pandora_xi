@@ -1,30 +1,29 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10141700 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10141700.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_mp_pmode_OnKeyDown_inner_step_10141700.h"
 
-void menu_mp_pmode_OnKeyDown_inner_step(struct o_1001b780_0 *self, uint32_t arg1)
+void menu_mp_pmode_OnKeyDown_inner_step(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src)
 {
-    XI_ENTER
-    uintptr_t eax;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
     uint32_t ecx;
-    if (((int32_t)self->f_18) >= 0)
+    if ((int32_t)xi_ld32(self + (24)) >= 0)
     {
-        if (((int32_t)g_103701c4[(int32_t)((uint32_t)((int16_t)arg1))]) >= 0)
+        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, 0x103701c4u + (uint32_t)(int16_t)arg1 * 4u)) >= 0)
         {
-            eax = g_103701c4[(int32_t)((uint32_t)((int16_t)arg1))];
-            if (((int32_t)eax) <= 7)
+            eax = xi_ld32(XI_PTR(unsigned char *, 0x103701c4u + (uint32_t)(int16_t)arg1 * 4u));
+            if ((int32_t)eax <= 7)
             {
-                if (((struct o_103701ec *)&g_103701e8.a_0[0].p_4)->a_0[(int32_t)((uint32_t)eax)].f_0 != 0u)
+                if (xi_ld32(XI_PTR(unsigned char *, 0x103701ecu + eax * 0xcu)) != 0u)
                 {
-                    ecx = (uint32_t)eax * 3u;
-                    eax = ((struct o_103701ec *)&g_103701e8.a_0[0].p_4)->a_0[(int32_t)((uint32_t)eax)].f_0;
-                    XI_CALL_AT(0, (uintptr_t)((uint32_t)eax), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx);
+                    ecx = eax * 3u;
+                    eax = xi_ld32(XI_PTR(unsigned char *, 0x103701ecu + eax * 0xcu));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+                    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
                 }
             }
         }
     }
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_mp_pmode_OnKeyDown_inner_step(a0, a1, a2) (XI_SP(a2) menu_mp_pmode_OnKeyDown_inner_step((struct o_1001b780_0 *)(uintptr_t)(a0), (a1)))

@@ -11,13 +11,13 @@
 #include "YkWndItem_Close_101f2600.h"
 #include "myroom_has_no_located_furniture_101cc1c0.h"
 
-void YkWndItemCtrlPlnt_OnKey(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndItemCtrlPlnt_OnKey(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -108,7 +108,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     xi_st32(self + (12), (uint32_t)(arg4));
     *out_edx = edx;
-    return;
+    return eax;
 L_10207557: ;
     *out_eax = (uint32_t)(int16_t)arg1 - 6u;
     *out_ecx = (XI_GLOBAL(uint32_t, 0x106631d4u));
@@ -179,7 +179,7 @@ L_1020757c: ;
     xi_st8(self + (8), (uint8_t)(0u));
     *out_ebx = in_ebx;
     *out_edx = t31;
-    return;
+    return t30;
 L_102075fb: ;
     if (arg4 == 0u)
     {
@@ -236,7 +236,7 @@ L_102075fb: ;
         t42 = (*out_edx);
         xi_st8(self + (8), (uint8_t)(0u));
         *out_edx = t42;
-        t43 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t41), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t43 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t41), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t44 = (*out_edx);
         eax = t43;
         edx = t44;
@@ -244,5 +244,5 @@ L_102075fb: ;
 L_1020765d: ;
     *out_ebx = in_ebx;
     *out_edx = edx;
-    return;
+    return eax;
 }

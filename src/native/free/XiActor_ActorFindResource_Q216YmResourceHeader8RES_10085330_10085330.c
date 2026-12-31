@@ -4,7 +4,7 @@
 #include "CMoResource_FindInScope_10072430.h"
 #include "YmResourceFile_FindResourceUnder_100724c0.h"
 
-void XiActor_ActorFindResource_Q216YmResourceHeader8RES_10085330(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiActor_ActorFindResource_Q216YmResourceHeader8RES_10085330(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -131,7 +131,7 @@ L_100853a7: ;
     *out_esi = loc_c;
     *out_edi = loc_10;
     *out_edx = edx;
-    return;
+    return arg1;
 L_100853b8: ;
     t7 = xi_ld32(pnx_sp0 + (-4));
     t8 = xi_ld32(pnx_sp0 + (-12));
@@ -141,5 +141,5 @@ L_100853b8: ;
     *out_esi = t8;
     *out_edi = t9;
     *out_edx = edx;
-    return;
+    return arg1;
 }

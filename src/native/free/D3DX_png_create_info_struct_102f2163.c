@@ -18,18 +18,18 @@ uintptr_t D3DX_png_create_info_struct(uint32_t arg1, uint32_t in_df, uintptr_t *
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    struct o_10003710_v53 *t1;
+    uintptr_t *t1;
     if (arg1 != 0u)
     {
         goto L_102f216d;
     }
     return 0u;
 L_102f216d:;
-    t1 = ((struct o_10003710_v53 *)D3DX_png_create_struct(-8, 2u, in_df, &pnx_callee_edx));
+    t1 = ((uintptr_t *)D3DX_png_create_struct(-8, 2u, in_df, &pnx_callee_edx));
     if (t1 == 0)
     {
         edx = (uintptr_t)t1;
@@ -37,12 +37,12 @@ L_102f216d:;
     else
     {
         edx = (uintptr_t)t1;
-        edi = (uintptr_t)((struct o_10003710_v53 *)edx);
+        edi = (uintptr_t)((uintptr_t *)edx);
         eax = 0u;
         ecx = 0x10u;
         while (ecx)
         {
-            *((uint32_t *)edi) = eax;
+            *((uintptr_t *)edi) = eax;
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }

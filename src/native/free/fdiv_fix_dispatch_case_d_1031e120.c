@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "fdiv_fix_dispatch_case_d_1031e120.h"
 
-void fdiv_fix_dispatch_case_d(uint32_t in_eax, uint32_t in_top, uintptr_t *out_top)
+uint32_t fdiv_fix_dispatch_case_d(uint32_t in_eax, uint32_t in_top, uintptr_t *out_top)
 {
     *out_top = (in_top + 1u) & 7u;
-    return;
+    return in_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

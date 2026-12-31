@@ -11,7 +11,7 @@
 #include "forward_to_XiString_dtor_stub_10233120.h"
 #include "menu_abisortw_fn_10221f50_10221f50.h"
 
-void MenuPanelsSubC_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t MenuPanelsSubC_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -152,7 +152,7 @@ E_1022df0a:
             t7 = xi_ld32(self + (8)) + 0xc4u;
             xi_st32(pnx_sp0 + (-84), (uint32_t)(t7));
             pnx_esp = pnx_sp0_src - 0x38u;
-            (MenuPanelsSubC_do_ctor((uint32_t)(pnx_sp0_src + (uint32_t)(-40)), t7, 0x20u, 0x14u, 0x28u, 0x32u, 0x10u, 0u, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (MenuPanelsSubC_do_ctor((uint32_t)(pnx_sp0_src + (uint32_t)(-40)), t7, 0x20u, 0x14u, 0x28u, 0x32u, 0x10u, 0u, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             xi_st32(pnx_sp0 + (-60), (uint32_t)(ebp));
             *out_eax = xi_ld32(self + (108));
             *out_edx = xi_ld32(self + (108)) * 0x25u;
@@ -199,7 +199,7 @@ E_1022df62:
     *out_edi = edi;
     *out_ebp = xi_ld32(pnx_sp0 + (-48));
     *out_edx = edx;
-    return;
+    return eax;
 L_1022e6e7: ;
 E_1022e6e7:
     *out_eax = eax;
@@ -213,7 +213,7 @@ E_1022e6e7:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t16;
-    menu_abisortw_fn_10221f50(0u, (struct menu_abisortw *)(uintptr_t)(uintptr_t)(self), ebp, in_ebx, edi, esi, ebp, in_ebx, edi, esi, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ebp), (uint32_t *)(uintptr_t)(out_ebx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
+    menu_abisortw_fn_10221f50(0u, (struct menu_abisortw *)(uintptr_t)(uintptr_t)(self), ebp, in_ebx, edi, esi, ebp, in_ebx, edi, esi, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ebp), (uint32_t *)(uintptr_t)(out_ebx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return (*out_eax);
 L_1022e6f6: ;
 E_1022e6f6:
     t17 = xi_ld32(self + (8)) + 0xc4u;
@@ -232,5 +232,5 @@ E_1022e707:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return eax;
 }

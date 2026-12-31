@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "menu_mp_invnt_OnInitialUpdatePrimitive_101435f0.h"
 
-void menu_mp_invnt_OnInitialUpdatePrimitive(struct o_101435f0_0 *param_1)
+void menu_mp_invnt_OnInitialUpdatePrimitive(struct o_10126520_v4 *param_1)
 {
     param_1->f_14 = (uint8_t)0;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_mp_invnt_OnInitialUpdatePrimitive(a0) menu_mp_invnt_OnInitialUpdatePrimitive((struct o_101435f0_0 *)(uintptr_t)(a0))
+#define menu_mp_invnt_OnInitialUpdatePrimitive(a0) menu_mp_invnt_OnInitialUpdatePrimitive((struct o_10126520_v4 *)(uintptr_t)(a0))

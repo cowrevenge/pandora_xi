@@ -11,7 +11,7 @@ void font_draw_glyph(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint3
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
 *out_eax = param_4;
 *out_edx = param_3;
@@ -20,7 +20,7 @@ void font_draw_glyph(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (font_draw_letter(XI_CAST(unsigned char *, (*out_ecx)), param_1, param_2, 0x80808080, param_3, param_4, 0u, (pnx_esp - 0x18u), param_1, param_3, param_4, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    font_draw_letter(XI_CAST(unsigned char *, (*out_ecx)), param_2, 0x80808080, 0x80808080, param_3, param_4, 0u, (pnx_esp - 0x18u), param_1, param_3, param_4, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

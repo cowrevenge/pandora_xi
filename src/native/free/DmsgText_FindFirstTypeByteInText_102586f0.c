@@ -15,7 +15,7 @@ void DmsgText_FindFirstTypeByteInText(uint32_t in_eax, uintptr_t *out_ecx, uintp
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     struct x_menu_conf1 *uVar1;
-    uVar1 = (XiString_c_str((uintptr_t)((struct o_1018d410_1 *)(*out_ecx)), &pnx_callee_eax), ((struct x_menu_conf1 *)pnx_callee_eax));
+    uVar1 = (XiString_c_str((uintptr_t)((struct o_100964a0_v10 *)(*out_ecx)), &pnx_callee_eax), ((struct x_menu_conf1 *)pnx_callee_eax));
     DmsgText_FindFirstTypeByte((uint8_t *)uVar1, (uint32_t)(*out_edx), &pnx_callee_ecx, out_edx);
     return;
 }

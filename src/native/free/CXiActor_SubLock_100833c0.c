@@ -4,7 +4,7 @@
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "XiActor_GetActorLockFlag_100833f0.h"
 
-void CXiActor_SubLock(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CXiActor_SubLock(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -35,7 +35,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t4 = (ErrorReport_NoOpVarargsA(), 0u);
     t5 = (*out_edx);
     *out_edx = t5;
-    return;
+    return t4;
 L_100833dc: ;
     if (xi_ld32(self + (112)) == 0u)
     {
@@ -47,5 +47,5 @@ L_100833dc: ;
         xi_st16(XI_PTR(unsigned char *, eax) + (242), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, eax) + (242)) - 1u)));
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

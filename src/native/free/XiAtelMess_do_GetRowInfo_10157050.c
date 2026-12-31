@@ -47,7 +47,7 @@ extern uintptr_t DmsgText_do_GetRowInfo_shared_step(uintptr_t, uintptr_t, uintpt
 extern uintptr_t XiAtelMess_do_InvertBytes(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define XiAtelMess_do_InvertBytes(sp, ...) (XiAtelMess_do_InvertBytes)(__VA_ARGS__)
 #endif
-uint32_t XiAtelMess_do_GetRowInfo(uint32_t pnx_entry, struct o_10157050_1 *self, struct o_10156fd0_1 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10157050_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t XiAtelMess_do_GetRowInfo(uint32_t pnx_entry, struct o_10157050_1 *self, struct o_10156e80_0 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10157050_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -179,7 +179,7 @@ E_10157074:;
     l_14 = (uintptr_t)(&a_8);
     self->f_874 = 0xffffffffu;
     self->f_878 = arg2;
-    DmsgText_GetRowInfo((struct o_10257ca0_0 *)(&self->p_810), &a_8, arg2, out_edx);
+    DmsgText_GetRowInfo((struct o_10257ca0_0 *)(&self->f_810), &a_8, arg2, out_edx);
     t3 = self->f_86c;
     l_10 = t3;
     l_14 = arg2;
@@ -207,7 +207,7 @@ E_101570eb:;
 L_101570b1:;
 E_101570b1:;
     l_10 = 0u;
-    *out_eax = (uintptr_t)((struct o_10157050_12 *)eax);
+    *out_eax = (uintptr_t)((struct o_10157050_v63 *)eax);
     *out_edx = edx;
     t6 = (XI_AT(-20) XiAtelMess_do_FileMngFindFileNumKind1(0u, (struct o_101c5b30_1 *)(&self->f_860), 0u, in_edi, in_esi, (struct o_101c5b30_1 *)in_esi, out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t7 = (*out_edx);
@@ -225,7 +225,7 @@ E_101570b1:;
         l_10 = t10;
         l_14 = (uintptr_t)t9;
         *out_edx = t10;
-        (XiAtelMess_do_InvertBytes(-24, (uintptr_t)(&self->p_810), (uintptr_t)t9, t10, eax, &pnx_callee_ecx, out_edx), 0u);
+        (XiAtelMess_do_InvertBytes(-24, (uintptr_t)(&self->f_810), (uintptr_t)t9, t10, eax, &pnx_callee_ecx, out_edx), 0u);
         t11 = (*out_edx);
         edx = t11;
     }
@@ -240,7 +240,7 @@ E_101570f3:;
     *out_edx = (uintptr_t)t12;
     (TargetMenu_do_GetEntryPtr_method(-28, (uintptr_t)arg1, (uintptr_t)t12, arg3, out_eax, out_edx), 0u);
     t13 = (*out_edx);
-    *out_ebx = (uintptr_t)l_4;
+    *out_ebx = l_4;
     *out_esi = l_8;
     *out_edi = l_c;
     *out_edx = t13;
@@ -261,4 +261,4 @@ E_101570f3:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_do_GetRowInfo(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a11) XiAtelMess_do_GetRowInfo(((a0) == 0x1015706cu ? 1u : (a0) == 0x10157074u ? 2u : (a0) == 0x101570b1u ? 3u : (a0) == 0x101570beu ? 4u : (a0) == 0x101570e3u ? 5u : (a0) == 0x101570ebu ? 6u : (a0) == 0x101570f3u ? 7u : 0u), (struct o_10157050_1 *)(uintptr_t)(a1), (struct o_10156fd0_1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (struct o_10157050_1 *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))
+#define XiAtelMess_do_GetRowInfo(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a11) XiAtelMess_do_GetRowInfo(((a0) == 0x1015706cu ? 1u : (a0) == 0x10157074u ? 2u : (a0) == 0x101570b1u ? 3u : (a0) == 0x101570beu ? 4u : (a0) == 0x101570e3u ? 5u : (a0) == 0x101570ebu ? 6u : (a0) == 0x101570f3u ? 7u : 0u), (struct o_10157050_1 *)(uintptr_t)(a1), (struct o_10156e80_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (struct o_10157050_1 *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))

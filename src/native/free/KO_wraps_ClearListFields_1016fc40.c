@@ -1,16 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1016fc40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1016fc40 */
+#define XI_TYPED
 #include "KO_wraps_ClearListFields_1016fc40.h"
 #include "CYyObject_fn_1016fc90_1016fc90.h"
 
-void KO_wraps_ClearListFields(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
+void KO_wraps_ClearListFields(struct o_1016fc40_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10336668u));
-      (CYyObject_fn_1016fc90(XI_CAST(uint32_t *, param_1)), 0u);
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    param_1->f_0 = (uintptr_t)c_10336668;
+    (CYyObject_fn_1016fc90((struct o_1016fc90_0 *)param_1, &pnx_callee_eax), 0u);
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KO_wraps_ClearListFields(a0, a1, a2) KO_wraps_ClearListFields((struct o_1016fc40_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

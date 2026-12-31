@@ -48,7 +48,7 @@ L_100ca8dc: ;
         {
             t6 = (xi_ld32(self + (276)) & 0xff31ffffu) | 0x310000u;
             pnx_esp = pnx_sp0_src - 0x4u;
-            CXiSkeletonActor_SetMotionFromSources(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t6, 0x3f800000u, 0x3f800000u, 1u, 0x41400000u, 0x41c00000u, 0u, 0u, 0u, 0u, 0u, in_ebp, in_ebx, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x30u), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            CXiSkeletonActor_SetMotionFromSources(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 1u, 0x41400000u, 0x41c00000u, 0u, 0u, 0u, 0u, t6, 0x3f800000u, 0x3f800000u, 0u, in_ebp, in_ebx, in_edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x30u), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         }
     }
 L_100ca943: ;

@@ -40,7 +40,7 @@ uint32_t eax = 0u;
     *out_edx = in_edx;
     t2 = arg_0x4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (SqMem_AllocZeroed(t1, 1u, 0x103be434u, 0x2f9u, in_ebp, ebx, edi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+    t3 = (SqMem_AllocZeroed(t1, 1u, 0x103be434u, 0x2f9u, in_ebp, ebx, edi, esi, (pnx_sp0_src - 0x28u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (4), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))));
@@ -72,7 +72,7 @@ L_102a7e9b: ;
     *out_ebx = ebx;
     *out_edx = loc_8;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t8 = sqimImageTIFFRead_in_file_sqimImageTIFF_a_inner_step(0u, XI_CAST(unsigned char *, ecx), t7, loc_8, t6, in_ebp, ebx, ecx, edi, edx, esi, ebx, (pnx_esp - 0x10u), t7, t6, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    t8 = sqimImageTIFFRead_in_file_sqimImageTIFF_a_inner_step(0u, XI_CAST(unsigned char *, ecx), loc_8, loc_8, t6, in_ebp, ebx, ecx, edi, edx, esi, ebx, (pnx_sp0_src - 0x24u), t7, t6, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if ((uint8_t)t8 == 0u)

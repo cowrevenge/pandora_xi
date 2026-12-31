@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FDtNode_GetLinkedNodeID_101116b0.h"
 
-void FDtNode_GetLinkedNodeID(struct o_101116b0_0 *param_1, uintptr_t param_2, struct o_10003710_v53 *param_3, uintptr_t *out_eax)
+void FDtNode_GetLinkedNodeID(struct o_101116b0_0 *param_1, uintptr_t param_2, struct o_10001e70_v183 *param_3, uintptr_t *out_eax)
 {
     uintptr_t iVar1;
     uint32_t uVar2;
@@ -109,4 +109,4 @@ void FDtNode_GetLinkedNodeID(struct o_101116b0_0 *param_1, uintptr_t param_2, st
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtNode_GetLinkedNodeID(a0, a1, a2, a3) FDtNode_GetLinkedNodeID((struct o_101116b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10003710_v53 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define FDtNode_GetLinkedNodeID(a0, a1, a2, a3) FDtNode_GetLinkedNodeID((struct o_101116b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10001e70_v183 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

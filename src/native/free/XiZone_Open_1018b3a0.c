@@ -12,7 +12,7 @@
 #include "XiZone_fn_1009f410_1009f410.h"
 #include "zone_set_indoor_flag_101815c0.h"
 
-void XiZone_Open(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiZone_Open(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -267,7 +267,7 @@ E_1018b4ba:
     *out_edx = t32;
     t33 = (XI_GLOBAL(uint32_t, 0x1065cb04u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t34 = (XiZone_XiZone_SetPtr1D8FromTable(XI_CAST(struct XiZone *, t33), 0u), 0u);
+    t34 = XiZone_XiZone_SetPtr1D8FromTable(XI_CAST(struct XiZone *, t33), 0u);
     t35 = (*out_ecx);
     t36 = (*out_edx);
     *out_ecx = t35;
@@ -286,7 +286,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     pnx_esp = pnx_sp0_src - 0x0u;
     *out_esi = in_esi;
     *out_edx = t44;
-    XiZone_Open_inner_step(pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    XiZone_Open_inner_step(pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return (*out_eax);
 L_1018b3f5: ;
 E_1018b3f5:
     *out_eax = eax;

@@ -23,21 +23,21 @@ uintptr_t gcZoneEnd(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, ui
     eax = g_104dfd94;
     return (uint32_t)eax & 0xffffff00u;
 L_100f9dbc:;
-    if (((struct o_100f9d70_v0 *)eax)->f_40e40 == 0u)
+    if (((struct o_100f9ca0_v1 *)eax)->f_40e40 == 0u)
     {
-        ecx = ((struct o_100f9d70_v0 *)eax)->f_40e40;
+        ecx = ((struct o_100f9ca0_v1 *)eax)->f_40e40;
         edx = in_edx;
         goto L_100f9de3;
     }
-    ecx = ((struct o_100f9d70_v0 *)eax)->f_40e40;
+    ecx = ((struct o_100f9ca0_v1 *)eax)->f_40e40;
     edx = in_edx;
     esi = 0u;
 L_100f9dc9:;
     t1 = (uintptr_t)((struct o_100f9db0_v6 *)eax)->a_0[(int32_t)esi].f_0;
-    (XI_AT(-8) gcZoneDelete(t1, (*out_eax), ecx, out_eax, out_ecx));
+    (XI_AT(-12) gcZoneDelete(t1, (*out_eax), ecx, out_eax, out_ecx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if ((esi + 1u) < ((struct o_100f9d70_v0 *)g_104dfd94)->f_40e40)
+    if ((esi + 1u) < ((struct o_100f9ca0_v1 *)g_104dfd94)->f_40e40)
     {
         eax = g_104dfd94;
         ecx = t2;

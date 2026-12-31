@@ -135,7 +135,7 @@ L_10227b43:;
     edx = t9;
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t10 = g_106671b4;
+    t10 = *((struct o_102277e0_v23 **)&g_106671a4.a_c[0].f_4);
     t11 = (XI_AT(-32) MenuPanels_do_dtor((struct o_102272b0_0 *)t10, (struct o_102272b0_1 *)ecx, arg1, 0u, ebx, 0u, edx, esi, out_eax, out_edx));
     t12 = (*out_ecx);
     t13 = (*out_edx);
@@ -166,7 +166,7 @@ L_10227b96:;
 L_10227bae:;
     t14 = &self->a_68[(int32_t)((uint32_t)ebx)];
     *out_eax = eax;
-    t15 = (XI_AT(-32) MenuPanels_do_dtor((struct o_102272b0_0 *)g_106671b4, (struct o_102272b0_1 *)t14, arg1, 0u, ebx, 0u, edx, esi, out_eax, out_edx));
+    t15 = (XI_AT(-32) MenuPanels_do_dtor((struct o_102272b0_0 *)(*((struct o_102277e0_v23 **)&g_106671a4.a_c[0].f_4)), (struct o_102272b0_1 *)t14, arg1, 0u, ebx, 0u, edx, esi, out_eax, out_edx));
     if (((int32_t)t15) <= 0)
     {
         goto L_10227be2;

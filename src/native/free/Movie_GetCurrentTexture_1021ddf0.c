@@ -4,7 +4,7 @@
 
 void Movie_GetCurrentTexture(struct o_1021ddf0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->f_20->a_174[(int32_t)(g_10385e70[(int32_t)(param_1->f_20->f_170)])];
+    *out_eax = (uintptr_t)param_1->f_20->a_174[(int32_t)(g_10385e70[(int32_t)(param_1->f_20->f_170)])];
     return;
 }
 

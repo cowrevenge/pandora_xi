@@ -8,7 +8,7 @@ void send_0x0BE_merits_wrapper_b(uint32_t param_1, uintptr_t *out_eax, uintptr_t
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = param_1;
-    *out_eax = (XI_AT(-20) send_0x0BE_merits(((void *)(*out_ecx)), 3u, 0u, (uint32_t)(*out_eax), 0u, (uint32_t)(*out_edx), out_eax, &pnx_callee_ecx, out_edx));
+    *out_eax = (XI_AT(-20) send_0x0BE_merits(((void *)(*out_ecx)), 0u, 3u, 0u, (uint32_t)(*out_eax), (uint32_t)(*out_edx), out_eax, &pnx_callee_ecx, out_edx));
     return;
 }
 

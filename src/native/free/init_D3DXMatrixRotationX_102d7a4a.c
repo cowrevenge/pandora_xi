@@ -22,15 +22,15 @@ void init_D3DXMatrixRotationX(void *self, uint32_t arg1, uint32_t in_edx, float 
     uintptr_t pnx_callee_esi = 0u;
     double d4;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = ((uint32_t)D3DXCpuOptimizations(-8, 1u, 0u, 0u, 0u, (uint32_t)(*out_edx), 0u, 0u, 1u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx, &pnx_callee_esi, 1u));
-    t2 = (uint32_t)(*out_ecx);
+    t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     d4 = (double)((float)((double)arg_0x8));
-    XI_CALL_AT(0, (uintptr_t)g_103cc488, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)arg1, (uintptr_t)((uint32_t)((uint32_t)cow_f2bits(d4))));
+    XI_CALL_AT(0, (uintptr_t)(*(&g_103cc410.f_78)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)arg1, (uintptr_t)((uint32_t)((uint32_t)cow_f2bits(d4))));
     return;
 }
 

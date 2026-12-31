@@ -10,7 +10,7 @@ uint32_t CD3DXRenderToEnvMap_EndScene(unsigned char *self, uint32_t in_ebp, uint
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x28u;
@@ -131,7 +131,7 @@ L_102ea6bb: ;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t22));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t23 = D3DXFilterTexture(0u, XI_CAST(unsigned char *, edx), ecx, t22, 0u, 0u, 0xffffffffu, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0x14u), t22, 0u, 0xffffffffu, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t23 = D3DXFilterTexture(0u, XI_CAST(unsigned char *, ecx), 0u, t22, 0u, 0u, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0x14u), t22, 0u, 0xffffffffu, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t24 = (*out_edx);
         eax = t23;
         edx = t24;
@@ -140,7 +140,7 @@ L_102ea6bb: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t25));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t26 = (uint32_t)(uintptr_t)(CD3DXRenderToEnvMap_Render((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t25, 0u, in_ebp, 0u, in_edi, edx, in_esi, 0u, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t26 = (uint32_t)(uintptr_t)(CD3DXRenderToEnvMap_Render((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t25, 0u, in_ebp, 0u, in_edi, edx, in_esi, 0u, (pnx_esp - 0x8u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     if ((int32_t)t26 < 0)
     {
         eax = t26;

@@ -4,7 +4,7 @@
 
 void CTkStringDlg_GetStatus(struct o_1014f820_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffff0000u) | (((uint32_t)param_1->f_15c) & 0xffffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)(*out_eax) & 0xffff0000u) | (((uint32_t)param_1->f_15c) & 0xffffu))));
     return;
 }
 

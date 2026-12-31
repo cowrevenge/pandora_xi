@@ -7,7 +7,7 @@
 
 void sqshTriMeshCalcFaceNormals(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -104,7 +104,7 @@ E_102b55ed:
     t5 = edi + xi_ld32(XI_PTR(unsigned char *, esi) + (0)) * 0xcu;
     t6 = edi + xi_ld32(XI_PTR(unsigned char *, esi) + (-4)) * 0xcu;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (sqshUtilMakeNormal(XI_CAST(unsigned char *, (*out_ecx)), ebx, t6, t5, t4, eax, ebx, edi, (*out_edx), esi, (pnx_esp - 0x14u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (sqshUtilMakeNormal(XI_CAST(unsigned char *, (*out_ecx)), t4, ebx, t6, t5, eax, ebx, edi, (*out_edx), esi, (pnx_esp - 0x14u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if (ebp != 1u)
     {
         ebx = ebx + 0xcu;

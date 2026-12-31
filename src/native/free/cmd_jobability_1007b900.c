@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007b900 */
 #define XI_TYPED
 #include "cmd_jobability_1007b900.h"
+#include "MenuPanels_SetTargetValuesFor_102233e0.h"
 #include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "send_0x01A_action_wrapper_100780a0.h"
 
@@ -28,29 +29,17 @@ extern uintptr_t SeekIdByString(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintp
 extern uintptr_t MenuPanels_FindRecordIdByText(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define MenuPanels_FindRecordIdByText(sp, ...) (MenuPanels_FindRecordIdByText)(__VA_ARGS__)
 #endif
-/* not converted yet: MenuPanels_SetTargetValuesFor */
-#ifdef XI_JUDGE32
-#include "MenuPanels_SetTargetValuesFor_102233e0.h"
-#ifdef XI_STACK
-#define MenuPanels_SetTargetValuesFor(sp, a0, a1, a2, a3, a4, a5, a7, a8) (MenuPanels_SetTargetValuesFor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#else
-#define MenuPanels_SetTargetValuesFor(sp, a0, a1, a2, a3, a4, a5, a7, a8) (MenuPanels_SetTargetValuesFor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#endif
-#else
-extern void MenuPanels_SetTargetValuesFor(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define MenuPanels_SetTargetValuesFor(sp, ...) (MenuPanels_SetTargetValuesFor)(__VA_ARGS__)
-#endif
-uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_10014200_3 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_10005130_9 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(uintptr_t **)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_20;
+    uintptr_t *l_20;
     uint32_t l_1c;
     uint32_t l_c;
     uint32_t l_8;
@@ -60,7 +49,7 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -72,9 +61,9 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    uint32_t t12;
+    uintptr_t t12;
     uint32_t t13;
-    uintptr_t t14;
+    uint32_t t14;
     uint32_t t15;
     void *t2;
     uintptr_t t3;
@@ -157,7 +146,7 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
             edx = (*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_20 = l_20;
+            loc_20 = (uintptr_t)l_20;
             loc_1c = l_1c;
             in_edi = l_c;
             in_esi = l_8;
@@ -172,7 +161,7 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
             edx = (*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_20 = l_20;
+            loc_20 = (uintptr_t)l_20;
             loc_1c = l_1c;
             in_edi = l_c;
             in_esi = l_8;
@@ -187,7 +176,7 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
             edx = (*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_20 = l_20;
+            loc_20 = (uintptr_t)l_20;
             loc_1c = l_1c;
             in_edi = l_c;
             in_esi = l_8;
@@ -202,7 +191,7 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
             edx = (*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_20 = l_20;
+            loc_20 = (uintptr_t)l_20;
             loc_1c = l_1c;
             in_edi = l_c;
             in_esi = l_8;
@@ -217,7 +206,7 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
             edx = (*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_20 = l_20;
+            loc_20 = (uintptr_t)l_20;
             loc_1c = l_1c;
             in_edi = l_c;
             in_esi = l_8;
@@ -232,7 +221,7 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
             edx = (*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_20 = l_20;
+            loc_20 = (uintptr_t)l_20;
             loc_1c = l_1c;
             in_edi = l_c;
             in_esi = l_8;
@@ -247,7 +236,7 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
             edx = (*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_20 = l_20;
+            loc_20 = (uintptr_t)l_20;
             loc_1c = l_1c;
             in_edi = l_c;
             in_esi = l_8;
@@ -262,7 +251,7 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
             edx = (*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_20 = l_20;
+            loc_20 = (uintptr_t)l_20;
             loc_1c = l_1c;
             in_edi = l_c;
             in_esi = l_8;
@@ -277,7 +266,7 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
             edx = (*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_20 = l_20;
+            loc_20 = (uintptr_t)l_20;
             loc_1c = l_1c;
             in_edi = l_c;
             in_esi = l_8;
@@ -292,7 +281,7 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
             edx = (*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_20 = l_20;
+            loc_20 = (uintptr_t)l_20;
             loc_1c = l_1c;
             in_edi = l_c;
             in_esi = l_8;
@@ -307,7 +296,7 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
             edx = (*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_20 = l_20;
+            loc_20 = (uintptr_t)l_20;
             loc_1c = l_1c;
             in_edi = l_c;
             in_esi = l_8;
@@ -322,7 +311,7 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
             edx = (*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_20 = l_20;
+            loc_20 = (uintptr_t)l_20;
             loc_1c = l_1c;
             in_edi = l_c;
             in_esi = l_8;
@@ -337,7 +326,7 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
             edx = (*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_20 = l_20;
+            loc_20 = (uintptr_t)l_20;
             loc_1c = l_1c;
             in_edi = l_c;
             in_esi = l_8;
@@ -352,7 +341,7 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
             edx = (*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_20 = l_20;
+            loc_20 = (uintptr_t)l_20;
             loc_1c = l_1c;
             in_edi = l_c;
             in_esi = l_8;
@@ -367,7 +356,7 @@ uint32_t cmd_jobability(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t
             edx = (*out_edx);
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
-            loc_20 = l_20;
+            loc_20 = (uintptr_t)l_20;
             loc_1c = l_1c;
             in_edi = l_c;
             in_esi = l_8;
@@ -403,7 +392,7 @@ E_1007b91b:;
     if (arg3 != 0x2cu)
     {
     E_1007b937:;
-        t5 = ((struct o_100799d0_v0 *)g_103551e0)->f_4;
+        t5 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
         eax = t5;
         edx = g_103551e0;
         loc_1c = 0u;
@@ -412,7 +401,7 @@ E_1007b91b:;
     else
     {
     E_1007b92a:;
-        t4 = ((struct o_100799d0_v0 *)g_103551e0)->f_4;
+        t4 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
         eax = g_103551e0;
         ecx = t4;
         loc_1c = 1u;
@@ -420,12 +409,12 @@ E_1007b91b:;
     }
 E_1007b943:;
     *out_eax = eax;
-    t6 = MenuPanels_FindRecordIdByText(-36, 0x0u, (uintptr_t)((void *)ecx), loc_20, loc_1c, 1u, 1u, 0u, in_ebp, in_ebx, edi, edx, esi, in_ebp, in_ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t6 = MenuPanels_FindRecordIdByText(-36, 0x0u, (uintptr_t)((void *)ecx), 1u, 0u, (uintptr_t)((uintptr_t *)loc_20), loc_1c, 1u, in_ebp, in_ebx, edi, edx, esi, in_ebp, in_ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     eax = t6;
 E_1007b948:;
-    t7 = ((struct o_100799d0_v0 *)g_103551e0)->f_8;
+    t7 = ((struct o_10078260_v91 *)g_103551e0)->f_8;
     t8 = g_103551e0;
-    t9 = SeekIdByString(-32, 0x0u, t8, t7, 0u, 1u, 0u, in_af, in_cf, in_df, in_ebp, in_ebx, edi, t7, esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, 1u, 0u, t7);
+    t9 = SeekIdByString(-32, 0x0u, t8, 0u, t7, 0u, 1u, in_af, in_cf, in_df, in_ebp, in_ebx, edi, t7, esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, esi, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t7, 0u, 1u, 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     ecx = t10;
@@ -433,11 +422,11 @@ E_1007b948:;
     esi = eax;
     eax = t9;
 E_1007b962:;
-    if (((struct o_10014200_3 *)eax) == 0)
+    if (((struct o_10005130_9 *)eax) == 0)
     {
         goto L_1007b9c3;
     }
-    edi = (uintptr_t)((struct o_10014200_3 *)eax);
+    edi = (uintptr_t)((struct o_10005130_9 *)eax);
 E_1007b96b:;
     if (((int32_t)esi) < 0)
     {
@@ -458,8 +447,8 @@ E_1007b977:;
 E_1007b980:;
     *out_ebx = arg3;
     *out_edx = edx;
-    (MenuPanels_SetTargetValuesFor(-20, esi, eax, 0u, edi, (*out_edx), esi, out_eax, out_edx), 0u);
-    t12 = (uint32_t)(*out_edx);
+    ((XI_AT(-20) MenuPanels_SetTargetValuesFor(esi, eax, 0u, edi, (*out_edx), esi, out_eax, out_edx)), 0u);
+    t12 = (*out_edx);
     edx = t12;
 E_1007b986:;
     *out_ebx = in_ebx;
@@ -471,7 +460,7 @@ L_1007b98f:;
 E_1007b98f:;
     *out_ebx = arg3;
     *out_edx = edx;
-    (MenuPanels_SetTargetValuesFor(-20, 0xffffffffu, eax, 0u, edi, (*out_edx), esi, out_eax, out_edx), 0u);
+    ((XI_AT(-20) MenuPanels_SetTargetValuesFor(0xffffffffu, eax, 0u, edi, (*out_edx), esi, out_eax, out_edx)), 0u);
     t13 = (uint32_t)(*out_edx);
     edx = t13;
 E_1007b996:;
@@ -489,9 +478,9 @@ E_1007b9a3:;
     esi = (uint32_t)esi - 0x200u;
 L_1007b9a9:;
 E_1007b9a9:;
-    t14 = ((struct o_10010130_0 *)edi)->f_4;
+    t14 = ((struct o_1007b710_v197 *)edi)->f_4;
     *out_edx = edx;
-    ((XI_AT(-36) send_0x01A_action_wrapper(((struct o_10010130_0 *)edi)->f_0, t14, 9u, esi, 0u, out_eax, out_ecx, out_edx)), 0u);
+    ((XI_AT(-36) send_0x01A_action_wrapper(((struct o_1007b710_v197 *)edi)->f_0, t14, 9u, esi, 0u, out_eax, out_ecx, out_edx)), 0u);
     t15 = (uint32_t)(*out_edx);
     edx = t15;
 E_1007b9ba:;
@@ -512,7 +501,6 @@ E_1007b9c3:;
 
 #undef SeekIdByString
 #undef MenuPanels_FindRecordIdByText
-#undef MenuPanels_SetTargetValuesFor
 #undef l_1c
 #undef l_20
 #undef l_4
@@ -520,4 +508,4 @@ E_1007b9c3:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmd_jobability(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) (XI_SP(a19) cmd_jobability(((a0) == 0x1007b90cu ? 1u : (a0) == 0x1007b913u ? 2u : (a0) == 0x1007b91bu ? 3u : (a0) == 0x1007b92au ? 4u : (a0) == 0x1007b937u ? 5u : (a0) == 0x1007b943u ? 6u : (a0) == 0x1007b948u ? 7u : (a0) == 0x1007b962u ? 8u : (a0) == 0x1007b96bu ? 9u : (a0) == 0x1007b96fu ? 10u : (a0) == 0x1007b977u ? 11u : (a0) == 0x1007b980u ? 12u : (a0) == 0x1007b986u ? 13u : (a0) == 0x1007b98fu ? 14u : (a0) == 0x1007b996u ? 15u : (a0) == 0x1007b99eu ? 16u : (a0) == 0x1007b9a3u ? 17u : (a0) == 0x1007b9a9u ? 18u : (a0) == 0x1007b9bau ? 19u : (a0) == 0x1007b9c3u ? 20u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (a12), (a13), (a14), (a15), (a16), (struct o_10014200_3 *)(uintptr_t)(a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25)))
+#define cmd_jobability(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) (XI_SP(a19) cmd_jobability(((a0) == 0x1007b90cu ? 1u : (a0) == 0x1007b913u ? 2u : (a0) == 0x1007b91bu ? 3u : (a0) == 0x1007b92au ? 4u : (a0) == 0x1007b937u ? 5u : (a0) == 0x1007b943u ? 6u : (a0) == 0x1007b948u ? 7u : (a0) == 0x1007b962u ? 8u : (a0) == 0x1007b96bu ? 9u : (a0) == 0x1007b96fu ? 10u : (a0) == 0x1007b977u ? 11u : (a0) == 0x1007b980u ? 12u : (a0) == 0x1007b986u ? 13u : (a0) == 0x1007b98fu ? 14u : (a0) == 0x1007b996u ? 15u : (a0) == 0x1007b99eu ? 16u : (a0) == 0x1007b9a3u ? 17u : (a0) == 0x1007b9a9u ? 18u : (a0) == 0x1007b9bau ? 19u : (a0) == 0x1007b9c3u ? 20u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (a12), (a13), (a14), (a15), (a16), (struct o_10005130_9 *)(uintptr_t)(a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25)))

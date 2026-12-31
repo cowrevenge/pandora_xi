@@ -10,7 +10,7 @@ uint32_t TargetMenu_AdvanceHelpTimer(struct o_1013a070_0 *self, uintptr_t in_edx
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t edx;
@@ -33,7 +33,7 @@ uint32_t TargetMenu_AdvanceHelpTimer(struct o_1013a070_0 *self, uintptr_t in_edx
     }
     eax = g_1057847c;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-4) TargetMenu_IsEvent(&pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    t1 = ((XI_AT(-8) TargetMenu_IsEvent(&pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
     if (((uint8_t)t1) != 0u)
     {
@@ -71,7 +71,7 @@ L_1013a099:;
     eax = t5;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_1013a0bb:;
-    t7 = TkHelp_AdvanceTimer((struct o_1013a030_0 *)self, eax, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
+    t7 = TkHelp_AdvanceTimer((struct o_1013a030_0 *)self, eax, (*out_edx), pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
     return (t7 & 0xffffff00u) | (((uint8_t)t7) != 0u);
 L_1013a0c9:;
     return (uint32_t)eax & 0xffffff00u;

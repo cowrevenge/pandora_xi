@@ -8,7 +8,7 @@ void YmLfdElem_YmLfdElem_deleting_dtor(struct o_10053060_0 *param_1, uint32_t pa
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (XI_AT(-4) YmLfdElem_dtor(param_1, (uint32_t)(*out_eax), 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, out_edx));
+    *out_eax = (XI_AT(-8) YmLfdElem_dtor(param_1, (uint32_t)(*out_eax), 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, out_edx));
     if ((param_2 & 1) != 0)
     {
         *out_eax = XI_CALL_AT(0, (uintptr_t)c_10028710, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)(*out_edx), 1u, (uintptr_t)in_esi);

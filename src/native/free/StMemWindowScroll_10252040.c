@@ -14,13 +14,13 @@ void StMemWindowScroll(uint32_t pnx_entry, struct o_10252040_1 *arg1, uint32_t a
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
     void *t12;
     uintptr_t t13;
     void *t14;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uintptr_t t5;
@@ -31,7 +31,7 @@ void StMemWindowScroll(uint32_t pnx_entry, struct o_10252040_1 *arg1, uint32_t a
     switch (pnx_entry)
     {
         case 1:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (*out_ecx);
             in_esi = l_4;
             *out_esi = l_4;
@@ -42,37 +42,37 @@ void StMemWindowScroll(uint32_t pnx_entry, struct o_10252040_1 *arg1, uint32_t a
             *out_esi = l_4;
             goto E_10252068;
         case 3:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (*out_ecx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_1025206d;
         case 4:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (*out_ecx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_10252074;
         case 5:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (*out_ecx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_10252096;
         case 6:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (*out_ecx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_1025209d;
         case 7:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (*out_ecx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_102520b5;
         case 8:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (*out_ecx);
             in_esi = l_4;
             *out_esi = l_4;
@@ -81,17 +81,17 @@ void StMemWindowScroll(uint32_t pnx_entry, struct o_10252040_1 *arg1, uint32_t a
             break;
     }
 E_10252040:;
-    t1 = arg2 + arg1->f_2c;
+    t1 = arg2 + (uint32_t)arg1->f_2c;
     t2 = arg1->f_2c;
     arg1->f_2c = t1;
-    if (((int32_t)(arg2 + t2)) >= 0)
+    if (((int32_t)(arg2 + (uint32_t)t2)) >= 0)
     {
         eax = t1;
         goto L_1025206d;
     }
     eax = t1;
 E_10252055:;
-    t3 = ((uint32_t)eax) + arg1->f_14;
+    t3 = (uint32_t)eax + arg1->f_14;
     arg1->f_14 = t3;
     arg1->f_2c = 0u;
     if (((int32_t)t3) >= 0)
@@ -104,11 +104,11 @@ E_10252068:;
     return;
 L_1025206d:;
 E_1025206d:;
-    if (((int32_t)((uint32_t)eax)) >= ((int32_t)arg1->f_30))
+    if (((int32_t)eax) >= ((int32_t)arg1->f_30))
     {
         ecx = arg1->f_30;
     E_10252074:;
-        t4 = ((((uint32_t)eax) + arg1->f_14) - (uint32_t)ecx) + 1u;
+        t4 = (((uint32_t)eax + arg1->f_14) - (uint32_t)ecx) + 1u;
         arg1->f_14 = t4;
         t5 = ((uint32_t)ecx + arg1->f_14) - 1u;
         t6 = arg1->f_c;

@@ -14,7 +14,7 @@
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
-void SqskSkeleton_in_file_sqskSkeleton_b(void *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t SqskSkeleton_in_file_sqskSkeleton_b(void *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -46,7 +46,7 @@ void SqskSkeleton_in_file_sqskSkeleton_b(void *self, uint32_t arg1, uint32_t in_
         t1 = g_1099d20c[(int32_t)esi];
         *out_ecx = t1;
         *out_edx = edx;
-        ((uint32_t)sqMemFree(-16, t1, (uintptr_t)(&g_103b40ec), 0x2a8u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        ((uint32_t)sqMemFree(-24, t1, (uintptr_t)(&g_103b40ec), 0x2a8u, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t2 = (uint32_t)(*out_ecx);
         t3 = (uint32_t)(*out_edx);
         if (((int32_t)(esi + 1u)) < ((int32_t)arg1))
@@ -65,7 +65,7 @@ void SqskSkeleton_in_file_sqskSkeleton_b(void *self, uint32_t arg1, uint32_t in_
         edx = t6;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef sqMemFree

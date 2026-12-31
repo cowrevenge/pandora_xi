@@ -16,7 +16,7 @@
 extern void D3DX_free_pool(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define D3DX_free_pool(sp, ...) (D3DX_free_pool)(__VA_ARGS__)
 #endif
-void D3DX_self_destruct(void *self, struct o_102f6809_1 *arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t D3DX_self_destruct(void *self, struct o_102f6728_1 *arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -52,7 +52,7 @@ L_102f6812:;
     edx = t2;
     t3 = arg1->f_4;
     *out_eax = eax;
-    t4 = ((XI_AT(-12) D3DX_jpeg_free_small((uintptr_t)arg1, (uintptr_t)t3, out_ecx)), 0u);
+    t4 = ((XI_AT(-24) D3DX_jpeg_free_small((uintptr_t)arg1, (uintptr_t)t3, out_ecx)), 0u);
     t5 = (uint32_t)(*out_ecx);
     t6 = (uint32_t)(*out_edx);
     arg1->f_4 = 0;
@@ -60,10 +60,10 @@ L_102f6812:;
     t7 = (D3DX_jpeg_mem_term(), 0u);
     t8 = (uint32_t)(*out_edx);
     *out_edx = t8;
-    return;
+    return t7;
 }
 
 #undef D3DX_free_pool
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_self_destruct(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) D3DX_self_destruct((void *)(uintptr_t)(a0), (struct o_102f6809_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define D3DX_self_destruct(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) D3DX_self_destruct((void *)(uintptr_t)(a0), (struct o_102f6728_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

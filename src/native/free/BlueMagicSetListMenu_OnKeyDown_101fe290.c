@@ -9,10 +9,10 @@
 #include "YmSePlayBeep_10037c50.h"
 #include "menu_bluinven_fn_101fda30_101fda30.h"
 
-void BlueMagicSetListMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t BlueMagicSetListMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
@@ -99,7 +99,7 @@ E_101fe2a2:
     case 0x101fe389u: eax = (uint32_t)(int16_t)arg1 - 1u; edx = in_edx; goto L_101fe389;
     default: XI_TRAP(0x101fe2a2u, "switch");
     }
-    return;
+    return 0;
 L_101fe2a9: ;
 E_101fe2a9:
     t25 = (uint32_t)(int8_t)xi_ld8(self + (54));
@@ -110,7 +110,7 @@ E_101fe2a9:
     *out_eax = t28;
     *out_edx = t27;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t30 = (uint32_t)(uintptr_t)(menu_bluinven_fn_101fda30((struct menu_bluinven *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t29, t28, t27, t26, t25, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx)));
+    t30 = (uint32_t)(uintptr_t)(menu_bluinven_fn_101fda30((struct menu_bluinven *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t26, t25, t29, t28, t27, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx)));
     t31 = (*out_ecx);
     t32 = (*out_edx);
     if ((uint8_t)t30 == 0u)
@@ -130,21 +130,21 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t37 = (*out_edx);
     xi_st16(self + (50), (uint16_t)(0u));
     *out_edx = t37;
-    t38 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t36), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t38 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t36), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t39 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t39;
-    return;
+    return t38;
 L_101fe2f1: ;
 E_101fe2f1:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t40 = YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t40 = YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t41 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t41;
-    return;
+    return t40;
 L_101fe2fa: ;
 E_101fe2fa:
     t19 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066369cu))) + (8));
@@ -155,11 +155,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t22 = (*out_edx);
     xi_st16(self + (50), (uint16_t)(0u));
     *out_edx = t22;
-    t23 = SetMusicTrackVolume_B(XI_CAST(unsigned char *, t21), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t23 = SetMusicTrackVolume_B(XI_CAST(unsigned char *, t21), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t24 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t24;
-    return;
+    return t23;
 L_101fe31f: ;
 E_101fe31f:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
@@ -167,47 +167,47 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t18 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t18;
-    return;
+    return t17;
 L_101fe32a: ;
 E_101fe32a:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t15 = (uint32_t)(uintptr_t)(BlueMagicSetListMenu_do_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xffffffffu, 0u, 0u));
+    t15 = (uint32_t)(uintptr_t)(BlueMagicSetListMenu_do_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xffffffffu, 0xffffffffu, 0u));
     t16 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t16;
-    return;
+    return t15;
 L_101fe339: ;
 E_101fe339:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t13 = (uint32_t)(uintptr_t)(BlueMagicSetListMenu_do_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, 0u, 0u));
+    t13 = (uint32_t)(uintptr_t)(BlueMagicSetListMenu_do_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, 1u, 0u));
     t14 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t14;
-    return;
+    return t13;
 L_101fe348: ;
 E_101fe348:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t11 = (uint32_t)(uintptr_t)(BlueMagicSetListMenu_do_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0xffffffffu, 0xffffffffu));
+    t11 = (uint32_t)(uintptr_t)(BlueMagicSetListMenu_do_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 0xffffffffu));
     t12 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t12;
-    return;
+    return t11;
 L_101fe357: ;
 E_101fe357:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t9 = (uint32_t)(uintptr_t)(BlueMagicSetListMenu_do_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 1u, 1u));
+    t9 = (uint32_t)(uintptr_t)(BlueMagicSetListMenu_do_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 1u));
     t10 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t10;
-    return;
+    return t9;
 L_101fe366: ;
 E_101fe366:
     t2 = xi_divs((uint32_t)(int16_t)arg2 - 1u, 5u);
@@ -226,5 +226,5 @@ L_101fe389: ;
 E_101fe389:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

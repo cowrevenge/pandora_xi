@@ -3,7 +3,7 @@
 #include "CMoProcessor_fn_1006fe70_1006fe70.h"
 #include "pnx_simd.h"
 
-void CMoProcessor_fn_1006fe70(struct CMoProcessor *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t edi, uint32_t esi, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, float arg_0x18, float arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t CMoProcessor_fn_1006fe70(struct CMoProcessor *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t edi, uint32_t esi, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, float arg_0x18, float arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -178,5 +178,5 @@ L_1006feb0: ;
     xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)cow_bits2f(loc_14)));
     xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(loc_8));
     *out_edx = loc_c;
-    return;
+    return arg1;
 }

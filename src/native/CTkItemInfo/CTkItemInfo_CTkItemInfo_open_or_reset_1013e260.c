@@ -3,7 +3,7 @@
 #include "CTkItemInfo_CTkItemInfo_open_or_reset_1013e260.h"
 #include "CTkItemInfo_fn_1013bf40_1013bf40.h"
 
-void CTkItemInfo_CTkItemInfo_open_or_reset(struct CTkItemInfo *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax)
+uint32_t CTkItemInfo_CTkItemInfo_open_or_reset(struct CTkItemInfo *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -17,7 +17,7 @@ uint32_t eax;
     *out_eax = in_eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (CTkItemInfo_fn_1013bf40((uint32_t)(uintptr_t)(self), out_eax, &pnx_callee_ecx, &pnx_callee_edx), (*out_eax));
-    return;
+    return t1;
 L_1013e27c: ;
     if ((self->field_0x24) != (uint16_t)arg1)
     {
@@ -56,5 +56,5 @@ L_1013e2b3: ;
 ;
     eax = (t2 & 0xffffff00u) | (uint8_t)arg2;
 L_1013e2e2: ;
-    return;
+    return eax;
 }

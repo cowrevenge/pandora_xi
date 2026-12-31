@@ -64,7 +64,7 @@ L_10210f22: ;
             *out_eax = arg5;
             *out_edx = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t1 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), arg5, 2u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t1 = TargetMenu_SetText(XI_CAST(unsigned char *, ecx), arg5, 2u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
             t2 = (*out_edx);
             eax = t1;
             edx = t2;

@@ -17,7 +17,7 @@
 void SqPlanarShadow_DrawShadowedShape(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -95,7 +95,7 @@ E_102a2c20:
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (64));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-    *out_eax = (SqPlanarShadow_do_SetCurrentIndex(arg1, t1, 1u, t1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    *out_eax = (SqPlanarShadow_do_SetCurrentIndex(arg1, 1u, 1u, t1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     ecx = t3;
@@ -187,7 +187,7 @@ E_102a2c8b:
     t22 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
     pnx_esp = pnx_sp0_src - 0x1cu;
 
-    t23 = (SqgxContext_SetCotHalfAngle(t20, t20, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t23 = (SqgxContext_SetCotHalfAngle(t20, t20, pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t24 = (*out_ecx);
     t25 = (*out_edx);
     eax = t23;

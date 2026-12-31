@@ -3,7 +3,7 @@
 #include "CBaseVideoRenderer_OnRenderEnd_10260150.h"
 #include "CBaseVideoRenderer_ThrottleWait_102600b0.h"
 
-void CBaseVideoRenderer_OnRenderEnd(struct o_10260150_0 *self, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t CBaseVideoRenderer_OnRenderEnd(struct o_10260150_0 *self, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t eax;
@@ -38,8 +38,8 @@ L_1026019b:;
     t3 = (XI_AT(-8) CBaseVideoRenderer_ThrottleWait((struct o_102600b0_0 *)self));
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
-    return;
+    return t3;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseVideoRenderer_OnRenderEnd(a0, a1, a2, a3) (XI_SP(a1) CBaseVideoRenderer_OnRenderEnd((struct o_10260150_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define CBaseVideoRenderer_OnRenderEnd(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) CBaseVideoRenderer_OnRenderEnd((struct o_10260150_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))

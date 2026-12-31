@@ -8,10 +8,10 @@ uintptr_t free_CIfmod_103138fa(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     *out_edx = (uintptr_t)(&g_103cffe0);
-    *out_eax = (XI_AT(-4) free_cintrindisp2_1031dd70(0u, (void *)(*out_ecx), (*out_eax), in_ebp, in_ebx, in_edx, (*out_eax), in_ebx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, out_edx));
+    *out_eax = (XI_AT(-4) free_cintrindisp2_1031dd70(0u, (void *)(*out_ecx), (*out_eax), in_ebp, in_ebx, in_edx, (*out_eax), in_ebx, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, out_edx));
     return (*out_eax);
     return 0u;
 }

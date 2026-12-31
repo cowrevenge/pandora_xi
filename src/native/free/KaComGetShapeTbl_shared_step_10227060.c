@@ -1,20 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10227060.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10227060 */
+#define XI_TYPED
 #include "KaComGetShapeTbl_shared_step_10227060.h"
-#include "KaListBox_dtor_102270b0.h"
 #include "operator_delete_10311bf0.h"
 
-void KaComGetShapeTbl_shared_step(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+/* not converted yet: KaListBox_dtor */
+#ifdef XI_JUDGE32
+#include "KaListBox_dtor_102270b0.h"
+#define KaListBox_dtor(a0, a1, a2, a3, a4) (KaListBox_dtor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+extern void KaListBox_dtor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void KaComGetShapeTbl_shared_step(struct o_10227060_0 *self, uintptr_t *out_ecx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-const uint32_t first = xi_ld32(self + (0));
-
-    *out_ecx = (uint32_t)(uintptr_t)(self);
-    operator_delete(first, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
-
-    *out_ecx = (uint32_t)(uintptr_t)(self);
-    (KaListBox_dtor((uint32_t)(uintptr_t)(self), 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    XI_ENTER
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t first = self->f_0;
+    *out_ecx = (uintptr_t)self;
+    (XI_AT(-12) operator_delete(first, &pnx_callee_eax, &pnx_callee_ecx));
+    *out_ecx = (uintptr_t)self;
+    (KaListBox_dtor((uintptr_t)self, 0u, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
 }
+
+#undef KaListBox_dtor
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaComGetShapeTbl_shared_step(a0, a1, a2) (XI_SP(a1) KaComGetShapeTbl_shared_step((struct o_10227060_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))

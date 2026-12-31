@@ -11,7 +11,7 @@ uint32_t CMoMsbRes_register_shape_sheet(struct YmScheduler *self, uint32_t pnx_s
 const unsigned char *buf = pnx_sp0 - (4);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u));
 
-    *out_eax = (menu_shape_sheet_add(XI_CAST(unsigned char *, 0x104e1bf8u), (uint32_t)(uintptr_t)(buf), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edx), 0u);
+    *out_eax = (menu_shape_sheet_add(XI_CAST(unsigned char *, 0x104e1bf8u), (uint32_t)(uintptr_t)(buf), 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edx), 0u);
 
     *out_ecx = (uint32_t)(uintptr_t)(buf);
     return (*out_eax);

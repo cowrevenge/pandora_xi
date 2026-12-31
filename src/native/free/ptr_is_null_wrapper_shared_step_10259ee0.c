@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "ptr_is_null_wrapper_shared_step_10259ee0.h"
 
-void ptr_is_null_wrapper_shared_step(struct o_10259ee0_0 *param_1, struct o_10018310_3 *param_2)
+void ptr_is_null_wrapper_shared_step(struct o_10259120_0 *param_1, struct o_1001b0f0_6 *param_2)
 {
     if (param_1->f_8 == 0)
     {
@@ -16,4 +16,4 @@ void ptr_is_null_wrapper_shared_step(struct o_10259ee0_0 *param_1, struct o_1001
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ptr_is_null_wrapper_shared_step(a0, a1) ptr_is_null_wrapper_shared_step((struct o_10259ee0_0 *)(uintptr_t)(a0), (struct o_10018310_3 *)(uintptr_t)(a1))
+#define ptr_is_null_wrapper_shared_step(a0, a1) ptr_is_null_wrapper_shared_step((struct o_10259120_0 *)(uintptr_t)(a0), (struct o_1001b0f0_6 *)(uintptr_t)(a1))

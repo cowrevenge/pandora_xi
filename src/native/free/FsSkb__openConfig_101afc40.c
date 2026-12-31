@@ -13,7 +13,7 @@ uint32_t FsSkb__openConfig(unsigned char *self, uint32_t in_ebx, uint32_t in_edi
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -48,7 +48,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = CTkMenuMng_CTkMenuMng_IsPropertyWindow(XI_CAST(struct CTkMenuMng *, 0x10621838u), 0x20000u, edx, in_esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = CTkMenuMng_CTkMenuMng_IsPropertyWindow(XI_CAST(struct CTkMenuMng *, 0x10621838u), 0x20000u, edx, in_esi, (pnx_sp0_src - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
@@ -76,7 +76,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), edx, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, ecx), edx, in_esi, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     t9 = (FsTextInput_FsTextInput_closeCommandline((uint32_t)(uintptr_t)(xi_ld32(self + (28))), in_esi, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t10 = (*out_edx);
@@ -104,7 +104,7 @@ L_101afca3: ;
     }
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t13 = (TargetMenu_MenuForwardItem8(XI_CAST(unsigned char *, 0x10621838u), ecx, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (TargetMenu_MenuForwardItem8(XI_CAST(unsigned char *, 0x10621838u), ecx, ecx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return (t13 & 0xffffff00u) | 1u;
 L_101afcd4: ;
     return eax & 0xffffff00u;

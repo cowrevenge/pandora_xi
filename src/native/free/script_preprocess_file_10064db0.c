@@ -29,7 +29,7 @@ uint32_t script_preprocess_file(uint32_t pnx_entry, unsigned char *self, uint32_
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x738u;
@@ -970,7 +970,7 @@ E_10065116:
         xi_st32(pnx_sp0 + (-1848), (uint32_t)(eax));
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x72cu);
-        t97 = (script_parse_number_token(0u, XI_CAST(unsigned char *, esi), eax, xi_ld32(pnx_sp0 + (-1844)), xi_ld32(pnx_sp0 + (-1840)), af, cf, in_df, ebx, edi, edx, esi, of, pf, sf, zf, ebx, edi, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t97 = (script_parse_number_token(0u, XI_CAST(unsigned char *, esi), eax, xi_ld32(pnx_sp0 + (-1844)), xi_ld32(pnx_sp0 + (-1840)), af, cf, in_df, ebx, edi, edx, esi, of, pf, sf, zf, ebx, edi, (pnx_esp - 0x10u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         eax = t97;
 E_1006511e:
         xi_st32(pnx_sp0 + (-1840), (uint32_t)(esi));
@@ -1085,7 +1085,7 @@ E_100651bc:
         xi_st32(pnx_sp0 + (-1840), (uint32_t)(eax));
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x72cu);
-        t120 = (fn_1006b6b0((uint32_t)(pnx_sp0_src + (uint32_t)(-1796)), eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t120 = (fn_1006b6b0((uint32_t)(pnx_sp0_src + (uint32_t)(-1796)), eax, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         eax = t120;
 E_100651c6:
 L_100651df: ;

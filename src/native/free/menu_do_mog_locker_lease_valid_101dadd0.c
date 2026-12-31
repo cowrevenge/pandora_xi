@@ -36,8 +36,8 @@ void menu_do_mog_locker_lease_valid(uintptr_t param_1, uintptr_t in_ebp, uintptr
     cVar1 = (mog_locker_lease_valid(out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     if (cVar1 == '\0')
     {
-        *out_eax = (YkWndItem_Open(-8, 0x0u, 0u, (uintptr_t)((struct x_CTkMsgWinData *)(*out_ecx)), param_1, in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-        *out_eax = ChatLog_AddMessage7Code37B(-8, (uintptr_t)((struct x_CTkMsgWinData *)(*out_ecx)), (*out_edx), (*out_eax), 182u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 182u, 0u, 0u, out_eax, out_edx, 0u);
+        *out_eax = (YkWndItem_Open(-8, 0x0u, (uintptr_t)((struct o_101dadd0_8 *)(*out_ecx)), param_1, param_1, in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+        *out_eax = ChatLog_AddMessage7Code37B(-8, (uintptr_t)((struct o_101dadd0_8 *)(*out_ecx)), (*out_edx), (*out_eax), 182u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 182u, 0u, 0u, out_eax, out_edx, 0u);
         *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
         return;
     }

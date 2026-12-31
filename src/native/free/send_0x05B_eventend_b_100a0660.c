@@ -28,7 +28,7 @@ uintptr_t send_0x05B_eventend_b(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_
     uintptr_t t7;
     uint32_t t8;
     uintptr_t t9;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x5bu, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x5bu, out_eax, out_ecx, out_edx, 0x5bu, 0x5bu, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x5bu, out_eax, out_ecx, out_edx, 0x5bu, 0u, 0u);
     if (t1 == 0)
     {
         eax = t1;

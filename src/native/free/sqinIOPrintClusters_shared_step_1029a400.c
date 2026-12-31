@@ -23,14 +23,14 @@ uint32_t sqinIOPrintClusters_shared_step(struct o_1029a400_0 *arg1, uintptr_t ar
         eax = (uintptr_t)arg1;
         goto L_1029a433;
     }
-    if (((int32_t)((struct o_1027c920_0 *)ecx)->f_28) <= 0)
+    if (((int32_t)((struct o_1027c720_1 *)ecx)->f_28) <= 0)
     {
         eax = 0u;
         goto L_1029a433;
     }
-    edx = ((struct o_1027c920_0 *)ecx)->f_28;
+    edx = ((struct o_1027c720_1 *)ecx)->f_28;
     eax = 0u;
-    ecx = ((struct o_1027c920_0 *)ecx)->f_20;
+    ecx = ((struct o_1027c720_1 *)ecx)->f_20;
 L_1029a424:;
     if ((uint32_t)ecx == arg2)
     {

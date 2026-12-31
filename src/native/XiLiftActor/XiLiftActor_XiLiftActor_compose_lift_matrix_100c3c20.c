@@ -10,7 +10,7 @@
 uint32_t XiLiftActor_XiLiftActor_compose_lift_matrix(struct XiLiftActor *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x50u;
@@ -38,11 +38,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
     xi_st32(pnx_sp0 + (-76), (uint32_t)(t3));
     *out_eax = (self->field_0x5c8);
     t4 = (self->field_0x5c8);
-    t5 = (KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), t3, 0u, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t5 = KzObject_fn_10027d10(XI_CAST(struct KzObject *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), t3, 0u, in_edi, in_esi, (pnx_sp0_src - 0x50u), pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
     xi_st32(pnx_sp0 + (-80), (uint32_t)(arg1));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
-    t6 = (XiLiftActor_SetLiftMatrix(XI_PTRP(uint32_t *, self), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0u, (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (XiLiftActor_SetLiftMatrix(XI_PTRP(uint32_t *, self), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0u, (pnx_sp0_src - 0x54u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_edx);
     *out_edx = t7;
     t8 = (MathVector_Nop(), 0u);

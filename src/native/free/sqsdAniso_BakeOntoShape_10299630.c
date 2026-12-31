@@ -13,6 +13,8 @@
 
 uint32_t sqsdAniso_BakeOntoShape(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -146,17 +148,17 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
     *out_ecx = t8;
     *out_edx = t9;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t10 = sqgxDlistEnd(0u, 0u, eax, 0u, ebx, edi, esi, ebx, edi, esi, (pnx_esp - 0x4u), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t10 = sqgxDlistEnd(0u, 0u, eax, 0u, ebx, edi, esi, ebx, edi, esi, (pnx_sp0_src - 0x18u), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     *out_ecx = t11;
     *out_edx = t12;
-    (Sqgx_ResetCounter(), 0u);
+    (Sqgx_ResetCounter(&pnx_callee_eax), 0u);
     t13 = (*out_ecx);
     t14 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (100), (uint32_t)(t5));
     *out_ecx = t13;
-    t15 = (SqshDispList_Create((pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t15 = (SqshDispList_Create((pnx_sp0_src - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t16 = (*out_ecx);
     xi_st32(XI_PTR(unsigned char *, t15) + (68), (uint32_t)(t10));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg2 + 0x14u));
@@ -167,7 +169,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
     t18 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
     pnx_esp = pnx_sp0_src - 0x14u;
-    (SqObject_Release((uint32_t)(pnx_sp0_src + (uint32_t)(8)), (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (SqObject_Release((uint32_t)(pnx_sp0_src + (uint32_t)(8)), (pnx_sp0_src - 0x24u), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t15;
     edi = xi_ld32(pnx_sp0 + (-12));
 L_102996fc: ;

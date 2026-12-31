@@ -1,33 +1,22 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b51c0 */
 #define XI_TYPED
 #include "SqshCurves_in_file_sqshCurves_c_inner_step_102b51c0.h"
-
-/* not converted yet: SqshCurves_in_file_sqshCurves_c_inner_step_inner_step */
-#ifdef XI_JUDGE32
 #include "SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_102b4d60.h"
-#ifdef XI_STACK
-#define SqshCurves_in_file_sqshCurves_c_inner_step_inner_step(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uintptr_t)(uint32_t)(SqshCurves_in_file_sqshCurves_c_inner_step_inner_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (a9), (a10), (a11), (a12), (a13), (a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
-#else
-#define SqshCurves_in_file_sqshCurves_c_inner_step_inner_step(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uintptr_t)(uint32_t)(SqshCurves_in_file_sqshCurves_c_inner_step_inner_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a9), (a10), (a11), (a12), (a13), (a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
-#endif
-#else
-extern uintptr_t SqshCurves_in_file_sqshCurves_c_inner_step_inner_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, float, float, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define SqshCurves_in_file_sqshCurves_c_inner_step_inner_step(sp, ...) (SqshCurves_in_file_sqshCurves_c_inner_step_inner_step)(__VA_ARGS__)
-#endif
-uint32_t SqshCurves_in_file_sqshCurves_c_inner_step(uint32_t pnx_entry, uint32_t in_esi, uint32_t machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uint32_t SqshCurves_in_file_sqshCurves_c_inner_step(uint32_t pnx_entry, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(float *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(float *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_18;
-    uintptr_t l_14;
-    uintptr_t l_10;
+    uint32_t l_18;
+    uint32_t l_14;
+    uint32_t l_10;
     uint32_t l_c;
     float l_8;
     float l_4;
@@ -47,12 +36,12 @@ uint32_t SqshCurves_in_file_sqshCurves_c_inner_step(uint32_t pnx_entry, uint32_t
     uint32_t esi = in_esi;
     uint32_t loc_4;
     uint32_t loc_c;
-    uintptr_t t1;
-    uintptr_t t2;
-    uintptr_t t3;
-    uintptr_t t5;
-    uintptr_t t7;
-    uintptr_t t8;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t5;
+    uint32_t t7;
+    uint32_t t8;
     double x0;
     switch (pnx_entry)
     {
@@ -103,7 +92,7 @@ E_102b51cd:;
     l_14 = t2;
     t3 = arg_0x4;
     l_18 = t3;
-    ((uint32_t)SqshCurves_in_file_sqshCurves_c_inner_step_inner_step(-28, (uintptr_t)((void *)(*out_ecx)), t3, t2, t1, 0u, (*out_edx), esi, 0u, t3, t2, t1, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-28) SqshCurves_in_file_sqshCurves_c_inner_step_inner_step(((void *)(*out_ecx)), t3, t2, t1, 0u, (*out_edx), esi, 0u, t3, t2, t1, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     d4 = xi_fpop(pnx_st, pnx_top);
     x0 = d4;
 E_102b51e1:;
@@ -133,7 +122,7 @@ E_102b5205:;
     t8 = arg_0x4;
     l_18 = t8;
     l_4 = (float)((float)((double)((float)d6)));
-    ((uint32_t)SqshCurves_in_file_sqshCurves_c_inner_step_inner_step(-28, (uintptr_t)((void *)(*out_ecx)), t8, t7, t5, 0u, (*out_edx), esi, 0u, t8, t7, t5, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-28) SqshCurves_in_file_sqshCurves_c_inner_step_inner_step(((void *)(*out_ecx)), t8, t7, t5, 0u, (*out_edx), esi, 0u, t8, t7, t5, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     d9 = xi_fpop(pnx_st, pnx_top);
     x0 = d9;
 E_102b5225:;
@@ -164,7 +153,6 @@ E_102b5263:;
     return 0u;
 }
 
-#undef SqshCurves_in_file_sqshCurves_c_inner_step_inner_step
 #undef l_10
 #undef l_14
 #undef l_18
@@ -173,4 +161,4 @@ E_102b5263:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqshCurves_in_file_sqshCurves_c_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a3) SqshCurves_in_file_sqshCurves_c_inner_step(((a0) == 0x102b51cdu ? 1u : (a0) == 0x102b51e1u ? 2u : (a0) == 0x102b51e9u ? 3u : (a0) == 0x102b5205u ? 4u : (a0) == 0x102b5225u ? 5u : (a0) == 0x102b5263u ? 6u : 0u), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define SqshCurves_in_file_sqshCurves_c_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a3) SqshCurves_in_file_sqshCurves_c_inner_step(((a0) == 0x102b51cdu ? 1u : (a0) == 0x102b51e1u ? 2u : (a0) == 0x102b51e9u ? 3u : (a0) == 0x102b5205u ? 4u : (a0) == 0x102b5225u ? 5u : (a0) == 0x102b5263u ? 6u : 0u), (a1), (a2), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

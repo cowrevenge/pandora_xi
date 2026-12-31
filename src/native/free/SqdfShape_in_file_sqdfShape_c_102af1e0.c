@@ -25,31 +25,31 @@ void SqdfShape_in_file_sqdfShape_c(struct o_102af1e0_0 *param_1, uint32_t in_esi
     {
         if (param_1->f_38 != 0)
         {
-            *out_eax = (XI_AT(-8) SqdfShape_in_file_sqdfShape_d(((void *)(*out_ecx)), in_esi + 56u, (uint32_t)(*out_edx), &pnx_callee_ecx, out_edx));
+            *out_eax = (XI_AT(-16) SqdfShape_in_file_sqdfShape_d(((void *)(*out_ecx)), in_esi + 56u, (uint32_t)(*out_edx), &pnx_callee_ecx, out_edx));
         }
         if (param_1->f_14 != 0)
         {
-            *out_eax = ((uint32_t)sqMemFree(-16, param_1->f_14, (uintptr_t)(&g_103bf324), 0x118, 0u, out_eax, &pnx_callee_ecx, out_edx));
+            *out_eax = ((uint32_t)sqMemFree(-24, param_1->f_14, (uintptr_t)(&g_103bf324), 0x118, 0u, out_eax, &pnx_callee_ecx, out_edx));
             param_1->f_14 = 0;
         }
         if (param_1->f_18 != 0)
         {
-            *out_eax = ((uint32_t)sqMemFree(-16, param_1->f_18, (uintptr_t)(&g_103bf324), 0x119, 0u, out_eax, &pnx_callee_ecx, out_edx));
+            *out_eax = ((uint32_t)sqMemFree(-24, param_1->f_18, (uintptr_t)(&g_103bf324), 0x119, 0u, out_eax, &pnx_callee_ecx, out_edx));
             param_1->f_18 = 0;
         }
         if (param_1->f_1c != 0)
         {
-            *out_eax = ((uint32_t)sqMemFree(-16, param_1->f_1c, (uintptr_t)(&g_103bf324), 0x11a, 0u, out_eax, &pnx_callee_ecx, out_edx));
+            *out_eax = ((uint32_t)sqMemFree(-24, param_1->f_1c, (uintptr_t)(&g_103bf324), 0x11a, 0u, out_eax, &pnx_callee_ecx, out_edx));
             param_1->f_1c = 0;
         }
         if (param_1->f_20 != 0)
         {
-            *out_eax = ((uint32_t)sqMemFree(-16, param_1->f_20, (uintptr_t)(&g_103bf324), 0x11b, 0u, out_eax, &pnx_callee_ecx, out_edx));
+            *out_eax = ((uint32_t)sqMemFree(-24, param_1->f_20, (uintptr_t)(&g_103bf324), 0x11b, 0u, out_eax, &pnx_callee_ecx, out_edx));
             param_1->f_20 = 0;
         }
         if (param_1->f_24 != 0)
         {
-            *out_eax = ((uint32_t)sqMemFree(-16, param_1->f_24, (uintptr_t)(&g_103bf324), 0x11c, 0u, out_eax, &pnx_callee_ecx, out_edx));
+            *out_eax = ((uint32_t)sqMemFree(-24, param_1->f_24, (uintptr_t)(&g_103bf324), 0x11c, 0u, out_eax, &pnx_callee_ecx, out_edx));
             param_1->f_24 = 0;
         }
         *out_eax = (SqVec_ZeroDwords((struct o_1000d950_0 *)(&param_1->p_28)), 0u);

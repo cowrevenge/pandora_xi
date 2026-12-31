@@ -21,13 +21,13 @@ void sqParserError(uintptr_t param_1, uint32_t param_2, uintptr_t *out_eax, uint
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
-    *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103bf768), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bf768));
+    *out_eax = sq_debug_printf(-32, (uintptr_t)(&g_103bf768), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bf768));
     g_109aebd4 = 0;
     g_109aebd0 = 0;
     g_109aebcc = 0;
     ((struct o_109aebd9 *)((unsigned char *)&g_109aebd8.f_0_4 + 1))->f_0_4 = 0;
     g_109aebd8.f_0_4 = 0;
-    *out_eax = (XI_AT(-8) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)param_1, 0u, (*out_edx), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
+    *out_eax = (XI_AT(-36) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)param_1, 0u, (*out_edx), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
     return;
 }
 

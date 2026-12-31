@@ -4,7 +4,7 @@
 #include "Menu_GetTableEntry_10220cf0.h"
 #include "YmMenuShape_Draw_1011fb60.h"
 
-void MenuPanelsSubB_do_GetTableEntry(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t MenuPanelsSubB_do_GetTableEntry(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -406,7 +406,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb4u);
     xi_st32(pnx_sp0 + (-192), (uint32_t)(0x80808080u));
     xi_st32(pnx_sp0 + (-196), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-200), (uint32_t)(arg3 + 4u));
-    (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, t83), arg3 + 4u, arg4, 0x80808080u, 0u, 0u, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    YmMenuShape_Draw(0u, XI_CAST(unsigned char *, t83), 0u, arg3 + 4u, arg4, 0x80808080u, 0u, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x18u), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t85 = (*out_ecx);
     xi_st32(pnx_sp0 + (-184), (uint32_t)(arg6));
     xi_st32(pnx_sp0 + (-188), (uint32_t)(0u));
@@ -423,5 +423,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb4u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t88;
-    return;
+    return t87;
 }

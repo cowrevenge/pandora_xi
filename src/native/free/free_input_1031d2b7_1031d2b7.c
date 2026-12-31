@@ -2747,7 +2747,7 @@ E_1031daa5:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x1d4u;
 
-    t182 = free_allmul_10315c20(loc_2c, loc_28, 0xau, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t182 = free_allmul_10315c20(0u, loc_2c, loc_28, 0xau, (uint32_t *)(uintptr_t)(out_edx));
     t183 = (*out_ecx);
     t184 = (*out_edx);
     eax = t182;

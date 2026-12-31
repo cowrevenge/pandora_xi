@@ -40,7 +40,7 @@ uint32_t TkEnd_do_gcEquipLookStart(uint32_t ebp, uintptr_t edx, uint32_t esi, ui
     {
         buf->a_0[(int32_t)i] = 0u;
     }
-    uintptr_t node = (uintptr_t)((struct o_10067160_1 *)gcEquipLookStart(-196, edx, &pnx_callee_eax));
+    uintptr_t node = (uintptr_t)((struct o_10024a70_8 *)gcEquipLookStart(-208, edx, &pnx_callee_eax));
     uint32_t count = 0u;
     for (; ; )
     {
@@ -56,7 +56,7 @@ uint32_t TkEnd_do_gcEquipLookStart(uint32_t ebp, uintptr_t edx, uint32_t esi, ui
         off = off * 4u;
         *(uint32_t *)&buf->a_4[(int32_t)off] = (uint32_t)edx;
         buf->a_8[(int32_t)off] = (uint8_t)((uint8_t)al);
-        node = (uintptr_t)(gcEquipLookNext(&pnx_callee_eax), ((struct o_10067160_1 *)pnx_callee_eax));
+        node = (uintptr_t)(gcEquipLookNext(&pnx_callee_eax), ((struct o_10024a70_8 *)pnx_callee_eax));
         ++count;
         if (count >= 0x10u)
         {

@@ -26,7 +26,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t1));
     pnx_esp = pnx_sp0_src - 0x14u;
-    XiEvent_GetActorIndex(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-6)), t2, in_esi, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    XiEvent_GetActorIndex(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-6)), t2, in_esi, (pnx_sp0_src - 0x1cu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 5u)));
     xi_st8(self + (602), (uint8_t)(1u));
     *out_esi = in_esi;

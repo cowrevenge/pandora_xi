@@ -22,13 +22,13 @@ void send_0x033_trade_res_d_wrapper(struct o_10151310_0 *param_1, uintptr_t *out
     uintptr_t pnx_callee_edx = 0u;
     *out_esi = (*out_ecx);
     char cVar1;
-    cVar1 = ((uint32_t)gcItemTradeMakeSet(-4, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
+    cVar1 = ((uint32_t)gcItemTradeMakeSet(-8, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     if (cVar1 == '\0')
     {
         *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
         return;
     }
-    param_1->a_0[48].f_0 = 4;
+    param_1->f_c0 = 4;
     *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
     return;
 }

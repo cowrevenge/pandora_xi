@@ -14,7 +14,7 @@
 extern void text_do__expand(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #define text_do__expand(sp, ...) (text_do__expand)(__VA_ARGS__)
 #endif
-void text_format_int(uint32_t pnx_entry, struct o_1010a030_0 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void text_format_int(uint32_t pnx_entry, struct o_10109160_4 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -35,7 +35,7 @@ void text_format_int(uint32_t pnx_entry, struct o_1010a030_0 *self, uint32_t arg
     {
         case 1:
             eax = in_eax;
-            self = ((struct o_1010a030_0 *)(*out_ecx));
+            self = ((struct o_10109160_4 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             edi = machine_edi;
             in_edi = l_8;
@@ -45,7 +45,7 @@ void text_format_int(uint32_t pnx_entry, struct o_1010a030_0 *self, uint32_t arg
             goto E_1010a0a5;
         case 2:
             eax = in_eax;
-            self = ((struct o_1010a030_0 *)(*out_ecx));
+            self = ((struct o_10109160_4 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             edi = machine_edi;
             in_edi = l_8;
@@ -55,7 +55,7 @@ void text_format_int(uint32_t pnx_entry, struct o_1010a030_0 *self, uint32_t arg
             goto E_1010a0aa;
         case 3:
             eax = in_eax;
-            self = ((struct o_1010a030_0 *)(*out_ecx));
+            self = ((struct o_10109160_4 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             edi = machine_edi;
             in_edi = l_8;
@@ -65,7 +65,7 @@ void text_format_int(uint32_t pnx_entry, struct o_1010a030_0 *self, uint32_t arg
             goto E_1010a0af;
         case 4:
             eax = in_eax;
-            self = ((struct o_1010a030_0 *)(*out_ecx));
+            self = ((struct o_10109160_4 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             edi = machine_edi;
             in_edi = l_8;
@@ -75,7 +75,7 @@ void text_format_int(uint32_t pnx_entry, struct o_1010a030_0 *self, uint32_t arg
             goto E_1010a0b4;
         case 5:
             eax = in_eax;
-            self = ((struct o_1010a030_0 *)(*out_ecx));
+            self = ((struct o_10109160_4 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             edi = machine_edi;
             in_edi = l_8;
@@ -85,7 +85,7 @@ void text_format_int(uint32_t pnx_entry, struct o_1010a030_0 *self, uint32_t arg
             goto E_1010a0b7;
         case 6:
             eax = in_eax;
-            self = ((struct o_1010a030_0 *)(*out_ecx));
+            self = ((struct o_10109160_4 *)(*out_ecx));
             edi = machine_edi;
             in_edi = l_8;
             in_esi = l_4;
@@ -94,7 +94,7 @@ void text_format_int(uint32_t pnx_entry, struct o_1010a030_0 *self, uint32_t arg
             goto E_1010a0bd;
         case 7:
             eax = in_eax;
-            self = ((struct o_1010a030_0 *)(*out_ecx));
+            self = ((struct o_10109160_4 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             edi = machine_edi;
             in_edi = l_8;
@@ -104,7 +104,7 @@ void text_format_int(uint32_t pnx_entry, struct o_1010a030_0 *self, uint32_t arg
             goto E_1010a0bf;
         case 8:
             eax = in_eax;
-            self = ((struct o_1010a030_0 *)(*out_ecx));
+            self = ((struct o_10109160_4 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             edi = machine_edi;
             in_edi = l_8;
@@ -114,7 +114,7 @@ void text_format_int(uint32_t pnx_entry, struct o_1010a030_0 *self, uint32_t arg
             goto E_1010a0da;
         case 9:
             eax = in_eax;
-            self = ((struct o_1010a030_0 *)(*out_ecx));
+            self = ((struct o_10109160_4 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             edi = machine_edi;
             in_edi = l_8;
@@ -123,7 +123,7 @@ void text_format_int(uint32_t pnx_entry, struct o_1010a030_0 *self, uint32_t arg
             *out_esi = l_4;
             goto E_1010a0e4;
         case 10:
-            self = ((struct o_1010a030_0 *)(*out_ecx));
+            self = ((struct o_10109160_4 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             edi = machine_edi;
             in_edi = l_8;
@@ -133,7 +133,7 @@ void text_format_int(uint32_t pnx_entry, struct o_1010a030_0 *self, uint32_t arg
             goto E_1010a0ea;
         case 11:
             eax = in_eax;
-            self = ((struct o_1010a030_0 *)(*out_ecx));
+            self = ((struct o_10109160_4 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             edi = machine_edi;
             in_edi = l_8;
@@ -239,4 +239,4 @@ E_1010a0da:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define text_format_int(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) text_format_int(((a0) == 0x1010a0a5u ? 1u : (a0) == 0x1010a0aau ? 2u : (a0) == 0x1010a0afu ? 3u : (a0) == 0x1010a0b4u ? 4u : (a0) == 0x1010a0b7u ? 5u : (a0) == 0x1010a0bdu ? 6u : (a0) == 0x1010a0bfu ? 7u : (a0) == 0x1010a0dau ? 8u : (a0) == 0x1010a0e4u ? 9u : (a0) == 0x1010a0eau ? 10u : (a0) == 0x1010a0eeu ? 11u : (a0) == 0x1010a0feu ? 12u : 0u), (struct o_1010a030_0 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define text_format_int(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) text_format_int(((a0) == 0x1010a0a5u ? 1u : (a0) == 0x1010a0aau ? 2u : (a0) == 0x1010a0afu ? 3u : (a0) == 0x1010a0b4u ? 4u : (a0) == 0x1010a0b7u ? 5u : (a0) == 0x1010a0bdu ? 6u : (a0) == 0x1010a0bfu ? 7u : (a0) == 0x1010a0dau ? 8u : (a0) == 0x1010a0e4u ? 9u : (a0) == 0x1010a0eau ? 10u : (a0) == 0x1010a0eeu ? 11u : (a0) == 0x1010a0feu ? 12u : 0u), (struct o_10109160_4 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

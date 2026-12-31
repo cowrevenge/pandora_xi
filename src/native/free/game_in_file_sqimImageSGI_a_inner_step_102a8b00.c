@@ -9,7 +9,7 @@ void game_in_file_sqimImageSGI_a_inner_step(uintptr_t param_1, uint32_t param_2)
     uint8_t *puVar3;
     uint8_t *puVar4;
     uintptr_t puVar5;
-    puVar5 = (uintptr_t)((struct o_10003710_v53 *)param_1);
+    puVar5 = (uintptr_t)((struct o_10001e70_v183 *)param_1);
     for (; param_2 != 0; param_2 = param_2 + (-1))
     {
         uVar2 = ((struct o_102a8b00_v3 *)param_1)->f_0;

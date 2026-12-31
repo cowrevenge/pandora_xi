@@ -232,8 +232,8 @@ E_1014925d:
         t16 = xi_ld32(self + (92)) + (uint32_t)(int8_t)xi_ld8(self + (81)) * 0x54u;
         *out_eax = arg2;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-        t17 = (YkWndListItem_Set(XI_CAST(unsigned char *, t16), 0u, 0xeu, t15, 0x80808080u, (uint32_t)(uintptr_t)(xi_ld32(self + (92))), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-        t18 = (YkWndListItem_Set(XI_CAST(unsigned char *, t16), 6u, 7u, (uint8_t)loc_8, 0x80808080u, (uint8_t)loc_8, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t17 = YkWndListItem_Set(XI_CAST(unsigned char *, t16), 0x80808080u, 0u, 0xeu, t15, (uint32_t)(uintptr_t)(xi_ld32(self + (92))), (uint32_t *)(uintptr_t)(out_edx));
+        t18 = YkWndListItem_Set(XI_CAST(unsigned char *, t16), 0x80808080u, 6u, 7u, (uint8_t)loc_8, (uint8_t)loc_8, (uint32_t *)(uintptr_t)(out_edx));
         t19 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, t16) + (72), (uint32_t)(0xffffffffu));
         xi_st8(self + (81), (uint8_t)((uint8_t)(xi_ld8(self + (81)) + 1u)));
@@ -416,12 +416,12 @@ E_10149411:
 L_10149419: ;
 E_10149419:
             pnx_esp = pnx_sp0_src - 0x3cu;
-            (YkWndListItem_Set(XI_CAST(unsigned char *, esi), 1u, 0x1eu, loc_20, ebx, loc_20, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            YkWndListItem_Set(XI_CAST(unsigned char *, esi), ebx, 1u, 0x1eu, loc_20, loc_20, (uint32_t *)(uintptr_t)(out_edx));
             t32 = (*out_edx);
             *out_eax = loc_1c;
-            t33 = (YkWndListItem_Set(XI_CAST(unsigned char *, esi), 3u, 8u, ebp + 1u, loc_1c, t32, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t33 = YkWndListItem_Set(XI_CAST(unsigned char *, esi), loc_1c, 3u, 8u, ebp + 1u, t32, (uint32_t *)(uintptr_t)(out_edx));
             t34 = arg_0xc + 1u;
-            (YkWndListItem_Set(XI_CAST(unsigned char *, esi), 5u, 0x1fu, t34, loc_18, t34, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            YkWndListItem_Set(XI_CAST(unsigned char *, esi), loc_18, 5u, 0x1fu, t34, t34, (uint32_t *)(uintptr_t)(out_edx));
             t35 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (72), (uint32_t)((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, loc_2c) + (0))));
             xi_st8(self + (81), (uint8_t)((uint8_t)(xi_ld8(self + (81)) + 1u)));

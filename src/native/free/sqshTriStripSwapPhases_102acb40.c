@@ -37,12 +37,12 @@ void sqshTriStripSwapPhases(uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_
     *out_eax = eax;
     *out_ecx = (uintptr_t)ecx;
     *out_edx = in_edx;
-    t1 = sq_debug_printf(-12, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    t1 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     arg_0x4 = (uintptr_t)(&g_103bebf0);
     *out_edx = t3;
-    sq_debug_printf(-4, t2, out_eax, out_ecx, out_edx, t2);
+    sq_debug_printf(-16, t2, out_eax, out_ecx, out_edx, t2);
     return;
     return;
 L_102acb70:;

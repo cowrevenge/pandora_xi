@@ -26,7 +26,7 @@ void MenuPanelsSubD_do_roe_get_timed_record_id(uint32_t param_1, uint32_t param_
     uint32_t uVar3;
     int iVar4;
     if (((XI_GLOBAL(uint32_t, 0x10668ed0u)) != 0) && ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10668ed0u))) + (104)) == 4)) {
-        cVar1 = MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step_a(0u, 0u, in_edi, in_ebx, (*out_ecx), in_of, in_pf, in_sf, in_zf, (XI_GLOBAL(uint32_t, 0x10668ed0u)), (pnx_esp - 0xcu), &pnx_callee_esi);
+        cVar1 = MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step_a(0u, in_edi, in_ebx, in_ebx, (*out_ecx), in_of, in_pf, in_sf, in_zf, (XI_GLOBAL(uint32_t, 0x10668ed0u)), (pnx_sp0_src - 0x1cu), &pnx_callee_esi);
         if (cVar1 != '\0') {
           if (xi_ld32(XI_PTR(unsigned char *, param_2) + (5476)) == (uint32_t)0x0) {
             iVar4 = 0;
@@ -38,7 +38,7 @@ void MenuPanelsSubD_do_roe_get_timed_record_id(uint32_t param_1, uint32_t param_
           *out_eax = (uint32_t)((-(uint32_t)(iVar4 != iVar2) & 0x400000) + 0x80404040); return;
         }
       }
-      cVar1 = MenuPanelsSubD_do_GetItemDataMenber(0u, 0u, param_1, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
+      cVar1 = MenuPanelsSubD_do_GetItemDataMenber(0u, param_1, param_1, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
       if (cVar1 != '\0') {
         *out_eax = (uint32_t)(-0x7f6f6fc0); return;
       }
@@ -58,7 +58,7 @@ void MenuPanelsSubD_do_roe_get_timed_record_id(uint32_t param_1, uint32_t param_
       if ((cVar1 != '\0') && (param_3 == '\x01')) {
         *out_eax = (uint32_t)(-0x7fbfbfc0); return;
       }
-      cVar1 = MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step_a(0u, 0u, param_1, param_2, (*out_ecx), in_of, in_pf, in_sf, in_zf, (XI_GLOBAL(uint32_t, 0x10668ed0u)), (pnx_esp - 0xcu), &pnx_callee_esi);
+      cVar1 = MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step_a(0u, param_1, param_2, param_2, (*out_ecx), in_of, in_pf, in_sf, in_zf, (XI_GLOBAL(uint32_t, 0x10668ed0u)), (pnx_sp0_src - 0x1cu), &pnx_callee_esi);
       iVar4 = -0x7fbfbfc0;
       if (cVar1 == '\0') {
         iVar4 = -0x7f7f7f80;

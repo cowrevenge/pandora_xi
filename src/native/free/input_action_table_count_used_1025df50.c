@@ -9,13 +9,13 @@ void input_action_table_count_used(uintptr_t param_1, uintptr_t *out_eax)
     iVar1 = 0;
     do
     {
-        if (((struct o_1025df50_v1 *)param_1)->f_0 == '\0')
+        if (((struct o_10139eb0_v0 *)param_1)->f_0 == '\0')
         {
             *out_eax = iVar1;
             return;
         }
         iVar1 = iVar1 + 1;
-        param_1 = (uintptr_t)((((struct o_1025df50_v1 *)param_1) + (1)));
+        param_1 = (uintptr_t)((((struct o_10139eb0_v0 *)param_1) + (1)));
     }
     while (((short)iVar1) < 0x100);
     *out_eax = (uint32_t)(((((uint32_t)((short)(iVar1 >> 0x10))) & 0xffffu) << 16) | (0xffff & 0xffffu));

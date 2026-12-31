@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "recv_0x075_battlefield_inner_step_c_10087930.h"
 
-void recv_0x075_battlefield_inner_step_c(struct o_10003710_v53 *arg1, uint32_t in_df, uint32_t in_eax)
+uint32_t recv_0x075_battlefield_inner_step_c(struct o_10001e70_v183 *arg1, uint32_t in_df, uint32_t in_eax)
 {
     uint32_t ecx;
     uintptr_t edi;
@@ -19,8 +19,8 @@ void recv_0x075_battlefield_inner_step_c(struct o_10003710_v53 *arg1, uint32_t i
         ecx--;
     }
     g_104808a8.f_0_1 = (uint8_t)(g_104808a8.f_0_1 | 1u);
-    return;
+    return in_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x075_battlefield_inner_step_c(a0, a1, a2) recv_0x075_battlefield_inner_step_c((struct o_10003710_v53 *)(uintptr_t)(a0), (a1), (a2))
+#define recv_0x075_battlefield_inner_step_c(a0, a1, a2) recv_0x075_battlefield_inner_step_c((struct o_10001e70_v183 *)(uintptr_t)(a0), (a1), (a2))

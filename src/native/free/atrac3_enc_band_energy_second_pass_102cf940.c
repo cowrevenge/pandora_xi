@@ -3,7 +3,7 @@
 #include "atrac3_enc_band_energy_second_pass_102cf940.h"
 #include "atrac3_enc_sum_doubled_second_pass_102cfaa0.h"
 
-void atrac3_enc_band_energy_second_pass(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t atrac3_enc_band_energy_second_pass(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -141,5 +141,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     eax = loc_4 - 1u;
     *out_edx = edx;
-    return;
+    return eax;
 }

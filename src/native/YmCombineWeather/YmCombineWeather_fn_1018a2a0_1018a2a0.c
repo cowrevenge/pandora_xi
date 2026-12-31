@@ -15,7 +15,7 @@
 extern uintptr_t WeatherRes_FindAtOrBefore(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define WeatherRes_FindAtOrBefore(sp, ...) (WeatherRes_FindAtOrBefore)(__VA_ARGS__)
 #endif
-void YmCombineWeather_fn_1018a2a0(uintptr_t param_1, uintptr_t in_eax, struct x_KzFQuat *in_ecx, struct o_10060990_3 *in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void YmCombineWeather_fn_1018a2a0(uintptr_t param_1, uintptr_t in_eax, struct x_KzFQuat *in_ecx, struct o_100439c0_3 *in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -24,7 +24,7 @@ void YmCombineWeather_fn_1018a2a0(uintptr_t param_1, uintptr_t in_eax, struct x_
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (*out_ecx);
     uintptr_t iVar1;
-    iVar1 = WeatherRes_FindAtOrBefore(-8, (uintptr_t)in_ecx, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    iVar1 = WeatherRes_FindAtOrBefore(-12, (uintptr_t)in_ecx, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     if (iVar1 != 0)
     {
         (YmCombineWeather_YmCombineWeather_set_current_weather((struct o_10074850_0 *)in_esi, iVar1), 0u);
@@ -35,4 +35,4 @@ void YmCombineWeather_fn_1018a2a0(uintptr_t param_1, uintptr_t in_eax, struct x_
 #undef WeatherRes_FindAtOrBefore
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmCombineWeather_fn_1018a2a0(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) YmCombineWeather_fn_1018a2a0((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct x_KzFQuat *)(uintptr_t)(a2), (struct o_10060990_3 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define YmCombineWeather_fn_1018a2a0(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) YmCombineWeather_fn_1018a2a0((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct x_KzFQuat *)(uintptr_t)(a2), (struct o_100439c0_3 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

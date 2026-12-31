@@ -17,7 +17,7 @@ void gcDiceSet(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintpt
     struct o_10029f50_0 *iVar1;
     if (g_104dfd98 != 0)
     {
-        iVar1 = ((struct o_10029f50_0 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 162u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 162u, out_eax, &pnx_callee_ecx, out_edx, 162u, 162u, 0u));
+        iVar1 = ((struct o_10029f50_0 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 162u, out_eax, &pnx_callee_ecx, out_edx, 162u, 0u, 0u));
         if (iVar1 != 0)
         {
             iVar1->f_4 = param_1;

@@ -21,13 +21,13 @@ void FDtHistIter_do_Prev(struct o_1010f520_0 *in_esi, uintptr_t *out_eax, uintpt
     *out_esi = (uintptr_t)((struct o_1010f520_3 *)(*out_ecx));
     char cVar1;
     uint8_t uVar2;
-    cVar1 = (XI_AT(-4) FDtNodeSlotIter_Prev((struct o_10112470_0 *)((struct o_1010f520_3 *)(*out_ecx)), (*out_eax), out_edx));
+    cVar1 = (XI_AT(-8) FDtNodeSlotIter_Prev((struct o_10112470_0 *)((struct o_1010f520_3 *)(*out_ecx)), (*out_eax), out_edx));
     if (cVar1 == '\0')
     {
         *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
         return;
     }
-    uVar2 = ((uint32_t)FDtHistIter__fixCurrentPos(-8, (uintptr_t)in_esi, 1u, (*out_eax), (*out_edx), out_edx));
+    uVar2 = ((uint32_t)FDtHistIter__fixCurrentPos(-12, (uintptr_t)in_esi, 1u, (*out_eax), (*out_edx), out_edx));
     *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)uVar2) & 0xffu));
     return;
 }

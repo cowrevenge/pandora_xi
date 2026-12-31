@@ -276,7 +276,7 @@ E_102b76b7:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(ebp));
     *out_edx = t27;
     pnx_esp = pnx_sp0_src - 0x4u;
-    *out_eax = (game_in_file_sqshSuQuadMesh_a_inner_step(t26, ebp, t27, (pnx_esp - 0x34u), ebp), 0u);
+    *out_eax = (game_in_file_sqshSuQuadMesh_a_inner_step(t26, t27, esi, (pnx_esp - 0x34u), ebp), 0u);
     t28 = (*out_edx);
     if ((int32_t)(esi + 1u) < 4)
     {

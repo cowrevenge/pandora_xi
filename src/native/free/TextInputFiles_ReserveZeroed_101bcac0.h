@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t TextInputFiles_ReserveZeroed(struct o_101bcac0_0 *self, uint32_t param);
+uint32_t TextInputFiles_ReserveZeroed(struct o_101bca40_0 *self, uintptr_t param);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define TextInputFiles_ReserveZeroed(a0, a1) TextInputFiles_ReserveZeroed((struct o_101bcac0_0 *)(uintptr_t)(a0), (a1))
+#define TextInputFiles_ReserveZeroed(a0, a1) TextInputFiles_ReserveZeroed((struct o_101bca40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
 #endif

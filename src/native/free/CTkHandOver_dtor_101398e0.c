@@ -12,7 +12,7 @@ void CTkHandOver_dtor(struct o_101398e0_0 *param_1, uint32_t esi, uint32_t arg_0
     param_1->a_0[0].f_0 = (uintptr_t)c_10333cb0;
     if (g_105781f4 != 0)
     {
-        *out_eax = (XI_AT(-8) operator_delete(g_105781f4, out_eax, &pnx_callee_ecx));
+        *out_eax = (XI_AT(-12) operator_delete(g_105781f4, out_eax, &pnx_callee_ecx));
         g_105781f4 = 0;
     }
     param_1->a_0[0].f_0 = (uintptr_t)c_10333360;

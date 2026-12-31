@@ -27,7 +27,7 @@ uint32_t eax;
         eax = xi_ld32(self + (20));
         t1 = xi_ld32(self + (44));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = XiTextInputContext_getString(XI_CAST(unsigned char *, t1), 0u, 0u, eax, (*out_edx), (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t2 = XiTextInputContext_getString(XI_CAST(unsigned char *, t1), 0u, 0u, eax, (*out_edx), (pnx_sp0_src - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx));
         t3 = (*out_ecx);
         eax = t2;
         ecx = t3;

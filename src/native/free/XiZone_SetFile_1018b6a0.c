@@ -8,8 +8,10 @@
 #include "XiZone_SetCurrentArea_1018b8d0.h"
 #include "pc_XiArea_RegionLoop_10186d00.h"
 
-void XiZone_SetFile(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiZone_SetFile(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -57,7 +59,7 @@ uint32_t eax;
             *out_ecx = arg1;
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-            t1 = SqsSePlay(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0x2fu, 0u, 0u, 0u, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+            t1 = SqsSePlay(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0x2fu, 0u, 0u, 0u, 0u, esi, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_edx));
             t2 = (*out_ecx);
             t3 = (*out_edx);
             if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == 0u)
@@ -109,7 +111,7 @@ L_1018b6e7: ;
 L_1018b713: ;
             xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
             pnx_esp = pnx_sp0_src - 0x8u;
-            t8 = (Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, esi), 0u, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            t8 = Generator_ClearSubobjectOrSetFlag(XI_CAST(unsigned char *, esi), 0u, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
             if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) == 0u)
             {
                 eax = t8;
@@ -152,11 +154,11 @@ L_1018b744: ;
         t13 = (pc_XiArea_RegionLoop((XI_GLOBAL(uint32_t, 0x10631f24u)), t11, eax, (pnx_esp - 0x8u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t14 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-12), (uint32_t)((XI_GLOBAL(uint32_t, 0x1065cb04u))));
-        t15 = (XiZone_SetCurrentArea(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (XI_GLOBAL(uint32_t, 0x1065cb04u))), 0u);
+        t15 = (XiZone_SetCurrentArea(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (XI_GLOBAL(uint32_t, 0x1065cb04u)), &pnx_callee_eax), 0u);
         eax = t15;
     }
     *out_esi = in_esi;
-    return;
+    return eax;
 L_1018b6e5: ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
     loc_c = 0u;

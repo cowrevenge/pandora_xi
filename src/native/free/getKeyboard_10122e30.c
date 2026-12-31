@@ -384,7 +384,7 @@ E_10122f8b:
     *out_ebx = ebx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t31 = CTkInputCtrl_fn_10123a70(0x3fu, 0xa0u, 4u, (*out_edx), (pnx_esp - 0x20u), 0xa0u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t31 = CTkInputCtrl_fn_10123a70(4u, eax, 4u, (*out_edx), (pnx_esp - 0x20u), 0xa0u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t32 = (*out_ecx);
     t33 = (*out_edx);
     if ((uint8_t)t31 == 0u)
@@ -404,7 +404,7 @@ L_10122fae: ;
 E_10122fae:
     *out_ebx = ebx;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t34 = CTkInputCtrl_fn_10123a70(0x3fu, 0xa1u, 4u, (*out_edx), (pnx_esp - 0x20u), 0xa1u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t34 = CTkInputCtrl_fn_10123a70(4u, eax, 4u, (*out_edx), (pnx_esp - 0x20u), 0xa1u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if ((uint8_t)t34 == 0u) goto L_10123013;
 E_10122fc5:
     *out_ebx = in_ebx;
@@ -417,7 +417,7 @@ E_10122fcf:
     *out_ebx = ebx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t35 = CTkInputCtrl_fn_10123a70(0x3fu, 0xa3u, 4u, (*out_edx), (pnx_esp - 0x20u), 0xa3u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t35 = CTkInputCtrl_fn_10123a70(4u, eax, 4u, (*out_edx), (pnx_esp - 0x20u), 0xa3u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t36 = (*out_ecx);
     t37 = (*out_edx);
     if ((uint8_t)t35 == 0u)
@@ -437,7 +437,7 @@ L_10122ff2: ;
 E_10122ff2:
     *out_ebx = ebx;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t38 = CTkInputCtrl_fn_10123a70(0x3fu, 0xa2u, 4u, (*out_edx), (pnx_esp - 0x20u), 0xa2u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t38 = CTkInputCtrl_fn_10123a70(4u, eax, 4u, (*out_edx), (pnx_esp - 0x20u), 0xa2u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if ((uint8_t)t38 == 0u) goto L_10123013;
 E_10123009:
     *out_ebx = in_ebx;

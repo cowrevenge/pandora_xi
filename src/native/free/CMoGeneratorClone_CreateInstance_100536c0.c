@@ -127,13 +127,13 @@ E_10053709:
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
     *out_edx = t6;
-    t9 = (YmResourceFile_SetDvdPos(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = YmResourceFile_SetDvdPos(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), esi, (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
-    t11 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, esi + 0x30u), arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t11 = CMoAttachments_SetCaster(XI_CAST(unsigned char *, esi + 0x30u), arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg2));
     *out_edx = arg2;
-    (CMoAttachments_SetTarget(XI_CAST(unsigned char *, esi + 0x30u), arg2, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    CMoAttachments_SetTarget(XI_CAST(unsigned char *, esi + 0x30u), arg2, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_edx);
     t13 = xi_ld32(XI_PTR(unsigned char *, esi) + (216));
     xi_st32(XI_PTR(unsigned char *, esi) + (32), (uint32_t)(0x6e6f6c63u));

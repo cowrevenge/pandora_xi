@@ -18,10 +18,10 @@ void menu_abisortw_DrawStr_shared_step_wrapper(uintptr_t param_1, uintptr_t *out
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     *out_eax = param_1;
-    *out_eax = ((uint32_t)menu_abisortw_DrawStr_shared_step(-16, (uintptr_t)(&g_10667044), (*out_eax), 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx));
+    *out_eax = ((uint32_t)menu_abisortw_DrawStr_shared_step(-16, (uintptr_t)(&g_10667044), (*out_eax), 0u, 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx));
     return;
 }
 

@@ -1,28 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015ec20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015ec20 */
+#define XI_TYPED
 #include "CTkMenuMng_SetMenuPhase_1015ec20.h"
 #include "CTkMenuMng_fn_10126510_10126510.h"
 
-uint32_t CTkMenuMng_SetMenuPhase(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src)
+uint32_t CTkMenuMng_SetMenuPhase(struct o_1015ec20_0 *self, uint32_t arg1, uint32_t arg2)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t eax;
     uint32_t t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    CTkMenuMng_fn_10126510((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax);
-    t1 = pnx_callee_eax;
-    if ((uint8_t)arg2 != 0u)
+    CTkMenuMng_fn_10126510((struct o_1000be50_v51 *)self, &pnx_callee_eax);
+    t1 = (uint32_t)pnx_callee_eax;
+    if (((uint8_t)arg2) != 0u)
     {
-        eax = (t1 & 0xffff0000u) | (uint16_t)arg1;
+        eax = (t1 & 0xffff0000u) | ((uint16_t)arg1);
         goto L_1015ec41;
     }
-    eax = (t1 & 0xffff0000u) | (uint16_t)arg1;
-    if (xi_ld16(self + (108)) <= (uint16_t)eax) goto L_1015ec41;
+    eax = (t1 & 0xffff0000u) | ((uint16_t)arg1);
+    if (self->f_6c <= ((uint16_t)eax))
+    {
+        goto L_1015ec41;
+    }
     return eax & 0xffffff00u;
-L_1015ec41: ;
-    xi_st16(self + (108), (uint16_t)((uint16_t)eax));
+L_1015ec41:;
+    self->f_6c = (uint16_t)((uint16_t)eax);
     return (eax & 0xffffff00u) | 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuMng_SetMenuPhase(a0, a1, a2, a3) CTkMenuMng_SetMenuPhase((struct o_1015ec20_0 *)(uintptr_t)(a0), (a1), (a2))

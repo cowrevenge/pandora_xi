@@ -349,7 +349,7 @@ E_102143e5:
                 *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-156));
                 pnx_esp = pnx_sp0_src - 0xb8u;
 
-    t62 = (uint32_t)(uintptr_t)(game_call_helper_indirect_h_shared_step_step_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t61, (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), esi, esi, edi, edi, esi, (pnx_esp - 0x18u), t61, (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
+    t62 = (uint32_t)(uintptr_t)(game_call_helper_indirect_h_shared_step_step_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, edi, esi, esi, edi, edi, esi, (pnx_esp - 0x18u), t61, (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
                 eax = t62;
 E_102143f9:
                 xi_st32(pnx_sp0 + (-168), (uint32_t)(eax));
@@ -396,7 +396,7 @@ E_1021435f:
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0xb8u;
 
-    t51 = (uint32_t)(uintptr_t)(game_call_helper_indirect_h_shared_step_step_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t50, (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), esi, esi, edi, edi, esi, (pnx_esp - 0x18u), t50, (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
+    t51 = (uint32_t)(uintptr_t)(game_call_helper_indirect_h_shared_step_step_C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, edi, esi, esi, edi, edi, esi, (pnx_esp - 0x18u), t50, (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
             eax = t51;
 E_10214373:
             xi_st32(pnx_sp0 + (-168), (uint32_t)(eax));
@@ -435,7 +435,7 @@ E_10214432:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xb8u;
 
-    (game_call_helper_indirect_h_shared_step_inner_step((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (game_call_helper_indirect_h_shared_step_inner_step((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t66 = (*out_edx);
     edx = t66;
 E_10214439:

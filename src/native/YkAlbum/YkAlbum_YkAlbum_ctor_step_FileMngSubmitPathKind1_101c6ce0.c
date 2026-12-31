@@ -7,6 +7,8 @@
 
 uint32_t YkAlbum_YkAlbum_ctor_step_FileMngSubmitPathKind1(uint32_t pnx_entry, struct YkAlbum *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
+
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x28u;
 uint32_t eax;
@@ -115,7 +117,7 @@ E_101c6d80:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t7 = (YkWndMapMain_fn_101c8c50((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), t6, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t7 = (YkWndMapMain_fn_101c8c50((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), t6, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx), 0u);
     t8 = (*out_edx);
     if (xi_ld32(pnx_sp0 + (-4)) == t7) goto L_101c6daf;
     eax = t7;

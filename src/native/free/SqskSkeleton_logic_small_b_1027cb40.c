@@ -21,7 +21,7 @@ void SqskSkeleton_logic_small_b(uint32_t pnx_entry, void *self, struct o_1027cb4
     uintptr_t ecx;
     uint32_t edx;
     uintptr_t esi;
-    uintptr_t t1;
+    uint32_t t1;
     void *t2;
     uint32_t t3;
     uintptr_t t4;
@@ -109,7 +109,7 @@ E_1027cb40:;
     esi = (uintptr_t)arg1;
 L_1027cb4f:;
 E_1027cb4f:;
-    t1 = ((struct o_1027cb40_v26 *)esi)->f_64;
+    t1 = ((struct o_100617b0_v28 *)esi)->f_64;
     *out_edx = edx;
     *out_eax = (uintptr_t)XI_CALL_AT(-12, (uintptr_t)arg3, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
     t2 = ((void *)(*out_ecx));

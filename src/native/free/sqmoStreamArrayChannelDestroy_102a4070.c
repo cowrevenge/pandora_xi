@@ -42,55 +42,55 @@ void sqmoStreamArrayChannelDestroy(void *self, uintptr_t in_edx, uintptr_t arg_0
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
-    if (((struct o_102a4070_3 *)arg_0x4)->a_0[0].f_34 == 0)
+    if (((struct o_102a4070_3 *)arg_0x4)->a_0[13] == 0)
     {
         esi = (uintptr_t)((struct o_102a4070_3 *)arg_0x4);
-        if (((struct o_102a4070_3 *)esi)->a_0[0].f_38 == 0)
+        if (((struct o_102a4070_3 *)esi)->a_0[14] == 0)
         {
             edx = in_edx;
         }
         else
         {
-            eax = ((struct o_102a4070_3 *)esi)->a_0[0].f_38;
+            eax = ((struct o_102a4070_3 *)esi)->a_0[14];
             *out_edx = in_edx;
-            ((uint32_t)sqMemFree(-16, eax, (uintptr_t)(&g_103bd8d4), 0x14au, 0u, out_eax, out_ecx, out_edx));
+            ((uint32_t)sqMemFree(-20, eax, (uintptr_t)(&g_103bd8d4), 0x14au, 0u, out_eax, out_ecx, out_edx));
             t5 = (uint32_t)(*out_edx);
             edx = t5;
         }
     }
     else
     {
-        eax = ((struct o_102a4070_3 *)arg_0x4)->a_0[0].f_34;
+        eax = ((struct o_102a4070_3 *)arg_0x4)->a_0[13];
         esi = (uintptr_t)((struct o_102a4070_3 *)arg_0x4);
-        *out_eax = eax;
+        *out_eax = (uint32_t)eax;
         *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-        t1 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+        t1 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_edx = t3;
-        sq_debug_printf(-20, (uintptr_t)(&g_103bda70), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bda70));
+        sq_debug_printf(-24, (uintptr_t)(&g_103bda70), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bda70));
         t4 = (*out_edx);
         edx = t4;
     }
-    if (((struct o_102a4070_v26 *)esi)->a_0[0].f_3c != 0)
+    if (((struct o_102a4070_v26 *)esi)->a_0[15] != 0)
     {
-        eax = (uintptr_t)(&((struct o_102a4070_v26 *)esi)->a_0[0].f_3c);
-        ecx = ((struct o_102a4070_v26 *)esi)->a_0[0].f_3c;
+        eax = (uintptr_t)(&((struct o_102a4070_v26 *)esi)->a_0[15]);
+        ecx = ((struct o_102a4070_v26 *)esi)->a_0[15];
         *out_edx = edx;
-        ((XI_AT(-20) SqmoFrameChannel_in_file_sqmoFrameChannel_d(((uintptr_t *)eax), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+        ((XI_AT(-12) SqmoFrameChannel_in_file_sqmoFrameChannel_d(((uintptr_t *)eax), out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
         t6 = (uint32_t)(*out_edx);
         edx = t6;
     }
-    if (((int32_t)((struct o_102a4070_v26 *)esi)->a_0[0].f_24) <= (-1))
+    if (((int32_t)((struct o_102a4070_v26 *)esi)->a_0[9]) <= (-1))
     {
         goto L_102a40e1;
     }
-    eax = (uintptr_t)(&((struct o_102a4070_v26 *)esi)->a_0[0].f_24);
-    ecx = ((struct o_102a4070_v26 *)esi)->a_0[0].f_24;
+    eax = (uintptr_t)(&((struct o_102a4070_v26 *)esi)->a_0[9]);
+    ecx = ((struct o_102a4070_v26 *)esi)->a_0[9];
     arg_0x4 = eax;
     *out_edx = edx;
-    (XI_AT(-4) free_close_wrapper_1027d9a0((uintptr_t *)ecx, eax, (uintptr_t)((struct o_102a4070_v26 *)esi), (uintptr_t)((struct o_102a4070_v26 *)esi), (struct o_1027d9a0_4 *)((struct o_102a4070_v26 *)esi), out_eax, out_ecx, &pnx_callee_esi));
+    (XI_AT(-4) free_close_wrapper_1027d9a0((uintptr_t *)ecx, eax, (uintptr_t)((struct o_102a4070_v26 *)esi), (uintptr_t)((struct o_102a4070_v26 *)esi), (uintptr_t *)((struct o_102a4070_v26 *)esi), out_eax, out_ecx, &pnx_callee_esi));
     return;
     return;
 L_102a40e1:;

@@ -57,7 +57,7 @@ E_100e2ffd:
     xi_st32(pnx_sp0 + (-132), (uint32_t)(eax));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x54u);
-    t1 = gcCacheSubmitQueryByAuctionItem2_do_xiGetTime(0u, eax, 0u, 0u, 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-84)), 0u, 0u, arg3, arg4, arg5, 1u, in_df, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x34u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t1 = gcCacheSubmitQueryByAuctionItem2_do_xiGetTime(0u, 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-84)), 0u, 0u, arg3, arg4, arg5, 1u, eax, 0u, 0u, in_df, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x34u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     if (t1 == 0u)
     {
         eax = t1;

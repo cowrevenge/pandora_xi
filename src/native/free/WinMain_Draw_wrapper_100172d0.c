@@ -17,12 +17,12 @@ extern void WinMain_Draw(uintptr_t, uintptr_t, double *, unsigned *, uint32_t, u
 void WinMain_Draw_wrapper(uint32_t param_1, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (WinMain_Draw(-64, param_1 + 4, 0x80800000, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_edx), (*out_eax));
-    *out_eax = (WinMain_Draw(-64, in_esi + 516u, 2147516416u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_edx), (*out_eax));
-    *out_eax = (WinMain_Draw(-64, in_esi + 1028u, 2147483776u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_edx), (*out_eax));
+    *out_eax = (WinMain_Draw(-64, param_1 + 4, 0x80800000, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_edx), (*out_eax));
+    *out_eax = (WinMain_Draw(-64, in_esi + 516u, 2147516416u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_edx), (*out_eax));
+    *out_eax = (WinMain_Draw(-64, in_esi + 1028u, 2147483776u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_edx), (*out_eax));
     return;
 }
 

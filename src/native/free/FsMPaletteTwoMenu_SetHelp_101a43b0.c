@@ -2,14 +2,20 @@
 #define XI_TYPED
 #include "FsMPaletteTwoMenu_SetHelp_101a43b0.h"
 #include "NetCellFont_AddEntry_1011ae10.h"
-#include "TextInputFiles_GetEntryPtr_101a29f0.h"
 
+/* not converted yet: TextInputFiles_GetEntryPtr */
+#ifdef XI_JUDGE32
+#include "TextInputFiles_GetEntryPtr_101a29f0.h"
+#define TextInputFiles_GetEntryPtr(a0, a1, a2) (TextInputFiles_GetEntryPtr)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
+#else
+extern void TextInputFiles_GetEntryPtr(uintptr_t, uintptr_t, uintptr_t *);
+#endif
 void FsMPaletteTwoMenu_SetHelp(struct o_101a43b0_0 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_ebx, uint32_t in_edi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     struct o_101a43b0_v4 *t1;
-    uintptr_t t2;
+    uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
@@ -30,16 +36,16 @@ L_101a43c9:;
     *out_eax = eax;
     t1 = self->f_20;
     t2 = self->f_20->f_1db8;
-    t3 = (TextInputFiles_GetEntryPtr((struct o_101a29f0_0 *)t1, 0xffffffffu, out_eax), (*out_eax));
+    t3 = (TextInputFiles_GetEntryPtr((uintptr_t)t1, 0xffffffffu, out_eax), (*out_eax));
     t4 = (*out_ecx);
-    t5 = (uint32_t)(((int32_t)((uint32_t)t2 - ((uint32_t)(((int32_t)t2) >> 0x1fu)))) >> 1u);
+    t5 = (uint32_t)(((int32_t)(t2 - ((uint32_t)(((int32_t)t2) >> 0x1fu)))) >> 1u);
     *out_ebx = t2;
     *out_eax = t5;
     *out_edx = (uint32_t)(((int32_t)t2) >> 0x1fu);
     t6 = XI_CALL_AT(-12, (uintptr_t)c_101a3d60, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)(&self->p_2a), (uintptr_t)t5, (uintptr_t)t3, (uintptr_t)in_edi, (uintptr_t)in_ebx);
     t7 = (*out_edx);
     *out_edi = (uintptr_t)(&self->p_2a);
-    ((XI_AT(-12) NetCellFont_AddEntry(self->f_8, (uintptr_t)(&self->p_2a), 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, out_edx)), 0u);
+    ((XI_AT(-20) NetCellFont_AddEntry(self->f_8, (uintptr_t)(&self->p_2a), 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, out_edx)), 0u);
     t8 = self->f_20->f_1dbc;
     self->f_4c = t8;
 L_101a4407:;
@@ -47,6 +53,8 @@ L_101a4407:;
     *out_edi = in_edi;
     return;
 }
+
+#undef TextInputFiles_GetEntryPtr
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsMPaletteTwoMenu_SetHelp(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) FsMPaletteTwoMenu_SetHelp((struct o_101a43b0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

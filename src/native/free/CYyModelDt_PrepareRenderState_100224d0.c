@@ -400,7 +400,7 @@ E_1002253e:
             xi_st32(pnx_sp0 + (-52), (uint32_t)(t10));
             *out_eax = t10;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-    t11 = (uint32_t)(uintptr_t)((cloth_skin_apply((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t10, arg2, t9, eax, esi, edi, esi, 0u, zf, (pnx_esp - 0x18u), arg2, esi, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t11 = (uint32_t)(uintptr_t)((cloth_skin_apply((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, t10, t9, eax, esi, edi, esi, 0u, zf, (pnx_esp - 0x18u), arg2, esi, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
             if (xi_ld8(XI_PTR(unsigned char *, esi) + (60)) == 0u)
             {
                 loc_14 = in_ebx;
@@ -874,7 +874,7 @@ E_10022cb9:
                                     *out_eax = ebx + 4u;
                                     *out_edx = t140;
                                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-                                    t141 = CYyModelDt_PrepareRenderState_inner_step_a(XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-8))), edi, ebx + 4u, t140, (pnx_esp - 0x10u), edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+                                    t141 = CYyModelDt_PrepareRenderState_inner_step_a(XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-8))), ebx + 4u, t140, t140, (pnx_esp - 0x10u), edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
                                     t142 = (*out_edx);
                                     arg_0x4 = (uint32_t)((uint16_t)t141);
                                     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-36), (uint32_t)((XI_GLOBAL(uint32_t, 0x10457150u))));

@@ -18,8 +18,8 @@ void XiActor_GetEidMatrix(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_e
 {
     XI_ENTER
     uintptr_t uVar1;
-    uVar1 = XI_CALL_AT(0, (uintptr_t)((struct o_10082180_2 *)(*out_eax))->f_1bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
-    XiActor_build_rotation_matrix(-8, (*out_ecx), uVar1, (*out_edx), 0u, out_eax, out_edx);
+    uVar1 = XI_CALL_AT(0, (uintptr_t)((struct o_10014390_v523 *)(*out_eax))->f_1bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    *out_eax = (XiActor_build_rotation_matrix(-8, (*out_ecx), uVar1, (*out_edx), 0u, out_eax, out_edx), (uint32_t)(*out_eax));
     *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
     return;
 }

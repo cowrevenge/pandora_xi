@@ -91,7 +91,7 @@ E_10200129:
 E_10200132:
             xi_st32(pnx_sp0 + (-136), (uint32_t)(0x10u));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x84u);
-            (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x10u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x10u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
         }
 E_1020013c:
         XI_GLOBAL(uint8_t, 0x10663ac8u) = (uint8_t)(1u);

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FFwFont_bit_math_small_10134ec0.h"
 
-void FFwFont_bit_math_small(struct o_10134ec0_0 *arg1, struct o_10134ec0_0 *arg2)
+void FFwFont_bit_math_small(struct o_100e5380_2 *arg1, struct o_100e5380_2 *arg2)
 {
     uint32_t t1;
     uint32_t t2;
@@ -18,4 +18,4 @@ void FFwFont_bit_math_small(struct o_10134ec0_0 *arg1, struct o_10134ec0_0 *arg2
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFwFont_bit_math_small(a0, a1) FFwFont_bit_math_small((struct o_10134ec0_0 *)(uintptr_t)(a0), (struct o_10134ec0_0 *)(uintptr_t)(a1))
+#define FFwFont_bit_math_small(a0, a1) FFwFont_bit_math_small((struct o_100e5380_2 *)(uintptr_t)(a0), (struct o_100e5380_2 *)(uintptr_t)(a1))

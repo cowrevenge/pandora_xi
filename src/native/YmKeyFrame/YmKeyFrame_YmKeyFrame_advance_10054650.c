@@ -73,17 +73,17 @@ E_10054650:;
     ecx = (uintptr_t)(&self->f_38);
 L_10054664:;
 E_10054664:;
-    if (!(((double)((struct o_100545a0_v33 *)ecx)->f_0) < ((double)g_1032961c)))
+    if (!(((double)((struct o_10054500_v43 *)ecx)->f_0) < ((double)g_1032961c)))
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_100545a0_v33 *)ecx)->f_0, (double)g_1032961c, (*pnx_top), 0u, in_fswx));
-        edx = (uintptr_t)((struct o_100545a0_v33 *)ecx);
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10054500_v43 *)ecx)->f_0, (double)g_1032961c, (*pnx_top), 0u, in_fswx));
+        edx = (uintptr_t)((struct o_10054500_v43 *)ecx);
     E_1005467a:;
         ecx = 0u;
     }
     else
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_100545a0_v33 *)ecx)->f_0, (double)g_1032961c, (*pnx_top), 0u, in_fswx));
-        edx = (uintptr_t)((struct o_100545a0_v33 *)ecx);
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10054500_v43 *)ecx)->f_0, (double)g_1032961c, (*pnx_top), 0u, in_fswx));
+        edx = (uintptr_t)((struct o_10054500_v43 *)ecx);
     E_10054675:;
         ecx = (uint32_t)ecx + 8u;
     }

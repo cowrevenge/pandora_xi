@@ -17,7 +17,7 @@ void NpcChoiceListMenu_get_selected_choice(uint32_t param_1, uint32_t in_edi, ui
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     int iVar2;
-    uVar1 = menu_choice_list_get_entry(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x14)), (*out_eax), in_edi, 0u, (pnx_esp - 0x8u), (*out_eax), &pnx_callee_ecx, &pnx_callee_edi);
+    uVar1 = menu_choice_list_get_entry(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x14)), (*out_eax), in_edi, 0u, (pnx_sp0_src - 0x10u), (*out_eax), &pnx_callee_ecx, &pnx_callee_edi);
       iVar2 = (CTkObList_GetAt(uVar1, out_eax), (*out_eax));
       if (iVar2 == 0) {
         *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;

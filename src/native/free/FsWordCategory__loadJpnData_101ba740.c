@@ -56,7 +56,7 @@ L_101ba75e: ;
     while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     t1 = ~ecx - 1u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = YkCommon_CompareMapped(0u, esi + 6u, esi + 0x24u, t1, 0u, esi + 0x24u, esi, ebp, ebx, edi, esi, (pnx_esp - 0x14u), esi + 6u, esi + 0x24u, t1, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t2 = YkCommon_CompareMapped(0u, esi + 6u, esi + 0x24u, t1, 0u, esi + 0x24u, esi, ebp, ebx, edi, esi, (pnx_sp0_src - 0x28u), esi + 6u, esi + 0x24u, t1, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t3 = arg_0x10;
     arg_0x10 = (uint32_t)(0u);
     t4 = (t2 != 0u) + 1u;

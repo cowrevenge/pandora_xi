@@ -196,7 +196,7 @@ E_1024c7bf:
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     t25 = (XI_GLOBAL(uint32_t, 0x106693fcu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t26 = StDancer_GetJobInfo(0u, XI_CAST(unsigned char *, t25), 0u, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), eax, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
+    t26 = StDancer_GetJobInfo(0u, XI_CAST(unsigned char *, t25), 0u, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), eax, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (pnx_sp0_src - 0x28u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t27 = (*out_ecx);
     t28 = (*out_edx);
     if (t26 != 0u)
@@ -257,7 +257,7 @@ E_1024c796:
 L_1024c817: ;
 E_1024c817:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    (YmSePlayTarget((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, 0u, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    YmSePlayTarget((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, 0u, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     t7 = xi_ld32(self + (24));
@@ -266,7 +266,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t8));
     *out_esi = (uint32_t)(uintptr_t)(self);
     *out_edx = t7;
-    t9 = StDancer_GetJobInfo(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106693fcu))), t8, t7, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t7, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
+    t9 = StDancer_GetJobInfo(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106693fcu))), t8, t7, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t7, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (pnx_sp0_src - 0x28u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t10 = (*out_edx);
     if (t9 != 0u)
     {

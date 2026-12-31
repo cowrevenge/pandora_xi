@@ -62,7 +62,7 @@ uint32_t eax;
     *out_eax = eax * 0x64u + t5 + 0x9534u;
     *out_edx = (t5 & 0xffffff00u) | t6;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t9 = RecvGroupAttr_shared_step(0u, eax, 0u, 0u, edi, esi, (pnx_esp - 0x4u));
+    t9 = RecvGroupAttr_shared_step(0u, eax, 0u, 0u, edi, esi, (pnx_sp0_src - 0x14u));
     t10 = (*out_edx);
     *out_edx = t10;
     return (t9 & 0xffffff00u) | 1u;

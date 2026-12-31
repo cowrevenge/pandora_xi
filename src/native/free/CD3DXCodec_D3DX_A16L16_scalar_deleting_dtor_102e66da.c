@@ -11,7 +11,7 @@ void CD3DXCodec_D3DX_A16L16_scalar_deleting_dtor(uint32_t param_1, uint32_t para
     *out_eax = XI_CALL_AT(0, (uintptr_t)c_102e66f6, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)param_1, (uintptr_t)((uint32_t)(*out_edx)), 0u);
     if ((param_2 & 1) != 0)
     {
-        *out_eax = (XI_AT(-8) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
+        *out_eax = (XI_AT(-12) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
     }
     *out_eax = param_1;
     return;

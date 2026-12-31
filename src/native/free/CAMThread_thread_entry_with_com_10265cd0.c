@@ -18,7 +18,7 @@ uintptr_t CAMThread_thread_entry_with_com(void *self, uint32_t **arg1, uint32_t 
     uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
-    t1 = (XI_AT(-4) CAMThread_CoInitializeHelper(0u, self, in_edx, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi));
+    t1 = (XI_AT(-12) CAMThread_CoInitializeHelper(0u, self, in_edx, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi));
     t2 = (uint32_t)(*out_edx);
     *out_eax = (uintptr_t)(*arg1);
     *out_edx = t2;

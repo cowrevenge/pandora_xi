@@ -29,7 +29,7 @@ uintptr_t XiAtelBuff_CheckName(struct o_1008b270_0 *self, uintptr_t *arg1, uintp
         edx = in_edx;
         goto L_1008b29b;
     }
-    t1 = ((uint32_t)Actor_CompareNames(-16, 0x0u, (uintptr_t)(&self->f_7c), (uintptr_t)arg1, (uintptr_t)(&self->f_7c), arg2, in_cf, in_df, in_eax, in_ebp, in_edi, (uintptr_t)arg1, in_esi, in_edi, in_esi, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = ((uint32_t)Actor_CompareNames(-20, 0x0u, (uintptr_t)(&self->f_7c), (uintptr_t)arg1, (uintptr_t)(&self->f_7c), arg2, in_cf, in_df, in_eax, in_ebp, in_edi, (uintptr_t)arg1, in_esi, in_edi, in_esi, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (*out_edx);
     if (((uint8_t)t1) != 1u)
     {

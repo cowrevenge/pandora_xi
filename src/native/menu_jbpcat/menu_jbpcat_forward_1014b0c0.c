@@ -23,7 +23,7 @@ void menu_jbpcat_forward(uintptr_t param_1, uintptr_t in_ebp, uintptr_t in_ebx, 
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_1;
-    (menu_do_SetItem(0, 0x0u, 0u, (*out_ecx), (*out_edx), in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, arg_0x4, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    (menu_do_SetItem(0, 0x0u, (uintptr_t)((struct o_1014b0c0_8 *)(*out_ecx)), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, arg_0x4, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     return;
     return;
 }

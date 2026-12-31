@@ -11,7 +11,7 @@
 #include "camera_manager_set_near_clip_10014e60.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void ZoneMap_SetRecord(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ZoneMap_SetRecord(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -121,5 +121,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t31 = camera_manager_set_fog_far(cow_f2bits((double)(float)d30), cow_f2bits((double)(float)d30));
     t32 = xi_ld32(self + (24));
     t33 = (uint32_t)(uintptr_t)(ZoneMap_ApplyColors((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t32, t32, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
-    return;
+    return t33;
 }

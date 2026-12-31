@@ -6,7 +6,7 @@
 #include "CTkInputCtrl_fn_10157780_10157780.h"
 #include "CTkInputCtrl_fn_10157860_10157860.h"
 
-void CTkInputCtrl_CTkInputCtrl_ClearTargetIfHasActor(struct CTkInputCtrl *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CTkInputCtrl_CTkInputCtrl_ClearTargetIfHasActor(struct CTkInputCtrl *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -49,5 +49,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (CTkInputCtrl_fn_10157860(XI_PTRP(uint32_t *, self), 0u, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t7 = (XI_GLOBAL(uint32_t, 0x1057876cu));
     xi_st8(XI_PTR(unsigned char *, t7) + (88), (uint8_t)(0u));
-    return;
+    return t7;
 }

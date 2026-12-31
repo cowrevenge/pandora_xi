@@ -4,13 +4,7 @@
 
 void YmParentTask_set_member_indirect(struct o_1000be50_v51 *param_1, uint32_t param_2)
 {
-    /* param_2 reaches us through a 32-bit ABI slot but carries a member pointer:
-       widen it to a pointer-sized word first, exactly the way the header's
-       wrapper widens the object argument, so no 32-bit word is ever treated
-       as an address inside this unit. */
-    uintptr_t member = (uintptr_t)param_2;
-
-    param_1->f_4 = member;
+    param_1->f_4 = param_2;
     return;
 }
 

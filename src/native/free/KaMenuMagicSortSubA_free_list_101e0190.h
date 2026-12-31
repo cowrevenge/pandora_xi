@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void KaMenuMagicSortSubA_free_list(struct o_101e0190_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx);
+uintptr_t KaMenuMagicSortSubA_free_list(struct o_101e0190_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define KaMenuMagicSortSubA_free_list(a0, a1, a2, a3, a4) (XI_SP(a2) KaMenuMagicSortSubA_free_list((struct o_101e0190_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define KaMenuMagicSortSubA_free_list(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) KaMenuMagicSortSubA_free_list((struct o_101e0190_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))
 #endif

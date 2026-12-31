@@ -3,7 +3,7 @@
 #include "CBaseDispatch_GetIDsOfNames_102670b0.h"
 #include "CBaseDispatch_GetTypeInfo_10266bc0.h"
 
-void CBaseDispatch_GetIDsOfNames(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CBaseDispatch_GetIDsOfNames(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -46,7 +46,7 @@ E_10266cd0:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t3));
     *out_eax = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = CBaseDispatch_GetTypeInfo(0u, XI_CAST(unsigned char *, arg5), t3, t2, 0u, arg5, (uint32_t)(pnx_sp0_src + (uint32_t)(20)), in_ebx, in_edi, t2, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x18u), (uint32_t)(pnx_sp0_src + (uint32_t)(20)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = CBaseDispatch_GetTypeInfo(0u, XI_CAST(unsigned char *, arg5), arg5, t3, t2, 0u, in_ebp, in_ebx, in_edi, t2, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x18u), (uint32_t)(pnx_sp0_src + (uint32_t)(20)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     if ((int32_t)t4 < 0)
     {
@@ -81,5 +81,5 @@ E_10266d16:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 }

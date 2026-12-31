@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "reset_global_state_routine_10284920.h"
 
-void reset_global_state_routine(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+uint32_t reset_global_state_routine(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t ecx;
@@ -54,5 +54,5 @@ L_10284964: ;
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

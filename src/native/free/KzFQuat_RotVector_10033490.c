@@ -5,7 +5,7 @@
 #include "KzFQuat_inverse_10032e10.h"
 #include "Quat_SetIdentityChained_10032a40.h"
 
-void KzFQuat_RotVector(struct o_1000f790_1 *self, struct o_10033490_1 *arg1, struct o_1000d950_0 *arg2, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t KzFQuat_RotVector(struct o_1000f790_1 *self, struct o_10033490_1 *arg1, struct o_1000d950_0 *arg2, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -16,9 +16,9 @@ void KzFQuat_RotVector(struct o_1000f790_1 *self, struct o_10033490_1 *arg1, str
 #define l_54 (*(uintptr_t *)(uintptr_t)(xi_my + (-84)))
 #define l_50 (*(struct o_100764c0_v11 *)(uintptr_t)(xi_my + (-80)))
 #define l_40 (*(struct o_100764c0_v11 *)(uintptr_t)(xi_my + (-64)))
-#define l_30 (*(struct o_n8389 *)(uintptr_t)(xi_my + (-48)))
+#define l_30 (*(struct o_101d5140_v274 *)(uintptr_t)(xi_my + (-48)))
 #define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct x_KzFQuat *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_10033490_v27 *)(uintptr_t)(xi_my + (-32)))
 #define l_10 (*(struct x_KzFQuat *)(uintptr_t)(xi_my + (-16)))
 #else
     uintptr_t l_64;
@@ -28,12 +28,12 @@ void KzFQuat_RotVector(struct o_1000f790_1 *self, struct o_10033490_1 *arg1, str
     uintptr_t l_54;
     struct o_100764c0_v11 l_50;
     struct o_100764c0_v11 l_40;
-    struct o_n8389 l_30;
+    struct o_101d5140_v274 l_30;
     uint32_t l_24;
-    struct x_KzFQuat l_20;
+    struct o_10033490_v27 l_20;
     struct x_KzFQuat l_10;
 #endif
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uint32_t t1;
     struct o_10033490_v27 *t10;
@@ -68,7 +68,7 @@ void KzFQuat_RotVector(struct o_1000f790_1 *self, struct o_10033490_1 *arg1, str
     l_24 = t4;
     *((uint32_t *)&l_30.p_4) = t3;
     *((uint32_t *)&l_30.p_8) = t5;
-    (KzFQuat_inverse((struct o_1001e7d0_1 *)(&l_30)), 0u);
+    (KzFQuat_inverse((struct o_1001e6d0_1 *)(&l_30)), 0u);
     *((uint32_t *)&l_50.p_c) = 0u;
     l_50.f_0 = arg2->f_0;
     t6 = arg2->f_4;
@@ -81,9 +81,9 @@ void KzFQuat_RotVector(struct o_1000f790_1 *self, struct o_10033490_1 *arg1, str
     l_64 = (uintptr_t)(&l_10);
     *out_eax = (uintptr_t)(&l_10);
     *out_edx = (uintptr_t)(&l_50);
-    t8 = ((XI_AT(-96) KzFQuat_KzFQuat_mul((struct o_10026ef0_0 *)(&l_30), (struct o_1000f790_1 *)(&l_10), (struct o_10026ef0_0 *)(&l_50), in_esi, &pnx_callee_st, &pnx_callee_top, 0u)), 0u);
+    t8 = (XI_AT(-96) KzFQuat_KzFQuat_mul((struct o_10026ef0_0 *)(&l_30), (struct o_1000f790_1 *)(&l_10), (struct o_10026ef0_0 *)(&l_50), in_esi, pnx_callee_st, &pnx_callee_top, 0u));
     t9 = (*out_edx);
-    t10 = ((XI_AT(-104) KzFQuat_KzFQuat_mul((struct o_10026ef0_0 *)t8, (struct o_1000f790_1 *)(&l_20), (struct o_10026ef0_0 *)(&l_40), in_esi, &pnx_callee_st, &pnx_callee_top, 0u)), (struct o_10033490_v27 *)0);
+    t10 = ((struct o_10033490_v27 *)(XI_AT(-104) KzFQuat_KzFQuat_mul((struct o_10026ef0_0 *)t8, (struct o_1000f790_1 *)(&l_20), (struct o_10026ef0_0 *)(&l_40), in_esi, pnx_callee_st, &pnx_callee_top, 0u)));
     l_50.f_0 = t10->f_0;
     t11 = t10->f_4;
     *((uint32_t *)&l_50.p_4) = t11;
@@ -96,7 +96,7 @@ void KzFQuat_RotVector(struct o_1000f790_1 *self, struct o_10033490_1 *arg1, str
     arg1->f_4 = t11;
     arg1->f_8 = t12;
     arg1->f_c = t13;
-    return;
+    return (uintptr_t)arg1;
 }
 
 #undef l_10
@@ -112,4 +112,4 @@ void KzFQuat_RotVector(struct o_1000f790_1 *self, struct o_10033490_1 *arg1, str
 #undef l_64
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzFQuat_RotVector(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) KzFQuat_RotVector((struct o_1000f790_1 *)(uintptr_t)(a0), (struct o_10033490_1 *)(uintptr_t)(a1), (struct o_1000d950_0 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define KzFQuat_RotVector(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) KzFQuat_RotVector((struct o_1000f790_1 *)(uintptr_t)(a0), (struct o_10033490_1 *)(uintptr_t)(a1), (struct o_1000d950_0 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

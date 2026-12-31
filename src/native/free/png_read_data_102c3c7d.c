@@ -37,7 +37,7 @@ void png_read_data(uint32_t pnx_entry, struct o_10253850_7 *arg1, uintptr_t arg2
             break;
     }
 E_102c3c7d:;
-    if (arg1->f_50 == 0u)
+    if (arg1->f_50 == 0)
     {
         eax = arg1->f_50;
         goto L_102c3c97;

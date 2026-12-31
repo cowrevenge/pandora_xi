@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiSkeletonActor2_XiSkeletonActor2_empty_vslot238_100a4b50.h"
 
-void XiSkeletonActor2_XiSkeletonActor2_empty_vslot238(struct o_100a4b50_0 *self, uint32_t arg1, uint32_t in_eax, uintptr_t *out_edx)
+uint32_t XiSkeletonActor2_XiSkeletonActor2_empty_vslot238(struct o_100a4b50_0 *self, uint32_t arg1, uint32_t in_eax, uintptr_t *out_edx)
 {
     if (self->f_a0c != ((uint32_t)((int8_t)arg1)))
     {
@@ -10,7 +10,7 @@ void XiSkeletonActor2_XiSkeletonActor2_empty_vslot238(struct o_100a4b50_0 *self,
         self->f_a0c = (uint8_t)((uint8_t)arg1);
     }
     *out_edx = (uint32_t)((int8_t)arg1);
-    return;
+    return (uint32_t)((in_eax & 0xffffff00u) | ((uint8_t)arg1));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

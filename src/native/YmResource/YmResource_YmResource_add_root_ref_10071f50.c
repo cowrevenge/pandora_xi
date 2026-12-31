@@ -6,8 +6,8 @@
 void YmResource_YmResource_add_root_ref(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    struct o_10071f50_v2 *iVar1;
-    iVar1 = (YmResource_YmResource_GetRootParent((struct o_10072240_0 *)(*out_ecx), &pnx_callee_eax), ((struct o_10071f50_v2 *)pnx_callee_eax));
+    struct o_10071f50_v1 *iVar1;
+    iVar1 = (YmResource_YmResource_GetRootParent(0, &pnx_callee_eax), ((struct o_10071f50_v1 *)pnx_callee_eax));
     iVar1->f_1c = (uint32_t)(((int32_t)iVar1->f_1c) + 1);
     return;
 }

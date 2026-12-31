@@ -38,7 +38,7 @@ extern uintptr_t sqmdIO_path_has_extension(uintptr_t, uintptr_t, uintptr_t, uint
 extern void sqshIOSaveFile(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqshIOSaveFile(sp, ...) (sqshIOSaveFile)(__VA_ARGS__)
 #endif
-void sqshIOSaveByFormat(uintptr_t param_1, uintptr_t param_2, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, struct o_10279910_3 *in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqshIOSaveByFormat(struct o_10001e70_v183 *param_1, uintptr_t param_2, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, struct x_menu_conf1 *in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
@@ -46,18 +46,18 @@ void sqshIOSaveByFormat(uintptr_t param_1, uintptr_t param_2, uintptr_t in_cf, u
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     char cVar1;
-    cVar1 = ((uint32_t)sqmdIO_path_has_extension(-12, (uintptr_t)in_esi, (uintptr_t)(&g_103b9930), in_df, in_ebx, &pnx_callee_ebx));
+    cVar1 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)in_esi, (uintptr_t)(&g_103b9930), in_df, in_ebx, &pnx_callee_ebx));
     if (cVar1 == '\0')
     {
-        cVar1 = ((uint32_t)sqmdIO_path_has_extension(-12, (uintptr_t)in_esi, (uintptr_t)(&g_103b992c), in_df, in_ebx, &pnx_callee_ebx));
+        cVar1 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)in_esi, (uintptr_t)(&g_103b992c), in_df, in_ebx, &pnx_callee_ebx));
         if (cVar1 == '\0')
         {
-            *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
-            *out_eax = sq_debug_printf(-8, (uintptr_t)(&g_103b98e0), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b98e0));
+            *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
+            *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103b98e0), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b98e0));
             return;
         }
     }
-    *out_eax = (sqshIOSaveFile(-12, 0x0u, 0u, (uintptr_t)((uintptr_t *)(*out_ecx)), param_1, param_2, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), (uintptr_t)in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, (uintptr_t)in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    *out_eax = (sqshIOSaveFile(-16, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)param_1, param_2, param_2, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), (uintptr_t)in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, (uintptr_t)in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     return;
 }
 
@@ -66,4 +66,4 @@ void sqshIOSaveByFormat(uintptr_t param_1, uintptr_t param_2, uintptr_t in_cf, u
 #undef sqshIOSaveFile
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqshIOSaveByFormat(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a12) sqshIOSaveByFormat((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct o_10279910_3 *)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define sqshIOSaveByFormat(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a12) sqshIOSaveByFormat((struct o_10001e70_v183 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct x_menu_conf1 *)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "call_global_state_small_10019370.h"
 
-void call_global_state_small(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t call_global_state_small(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -37,5 +37,5 @@ E_10019381:
     xi_st32(self + (100), (uint32_t)(t7));
     *out_esi = in_esi;
     *out_edx = t2 - t3 - (t4 < t5);
-    return;
+    return t7;
 }

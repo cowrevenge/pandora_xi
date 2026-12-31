@@ -11,7 +11,7 @@ void ease_do_Start_step_shared_step(uint32_t pnx_entry, unsigned char *self, uin
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -98,7 +98,7 @@ E_10055f01:
         t8 = xi_ld32(self + (16)) + (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) & 0xffffffu) * 0x20u + 0x10u;
         t9 = (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) & 0xffffffu) * 0x20u + xi_ld32(self + (16)) + 0x10u;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        (ease_do_noop_indirect_a(0u, XI_CAST(unsigned char *, esi), t9, t8, edi, ebp, ebp, in_ebx, edi, esi, ebp, in_ebx, edi, esi, (pnx_esp - 0x14u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi), 0u);
+        (ease_do_noop_indirect_a(0u, XI_CAST(unsigned char *, esi), ebp, t9, t8, edi, ebp, in_ebx, edi, esi, ebp, in_ebx, edi, esi, (pnx_esp - 0x14u), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi), 0u);
         t10 = arg_0x4 - 1u;
         t11 = arg_0x4;
         arg_0x4 = (uint32_t)(t10);

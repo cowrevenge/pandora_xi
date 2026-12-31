@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void SqVec_float_math_small_b(struct o_10026f50_0 *arg1);
+uintptr_t SqVec_float_math_small_b(struct o_10026f50_0 *arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define SqVec_float_math_small_b(a0) SqVec_float_math_small_b((struct o_10026f50_0 *)(uintptr_t)(a0))
+#define SqVec_float_math_small_b(a0) ((uint32_t)(uintptr_t)SqVec_float_math_small_b((struct o_10026f50_0 *)(uintptr_t)(a0)))
 #endif

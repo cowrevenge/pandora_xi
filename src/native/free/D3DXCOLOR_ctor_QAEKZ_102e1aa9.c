@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DXCOLOR_ctor_QAEKZ_102e1aa9.h"
 
-void D3DXCOLOR_ctor_QAEKZ(struct o_10026ef0_0 *self, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uintptr_t D3DXCOLOR_ctor_QAEKZ(struct o_10026ef0_0 *self, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d3;
     double d5;
@@ -29,8 +29,8 @@ void D3DXCOLOR_ctor_QAEKZ(struct o_10026ef0_0 *self, uint32_t arg_0x4, double *p
     d8 = xi_fr(pnx_fcw, ((double)((int32_t)arg_0x4)) * d3);
     self->f_c = (float)((float)d8);
     *out_edx = (uint8_t)t1;
-    return;
+    return (uintptr_t)self;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXCOLOR_ctor_QAEKZ(a0, a1, a2, a3, a4, a5, a6) D3DXCOLOR_ctor_QAEKZ((struct o_10026ef0_0 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))
+#define D3DXCOLOR_ctor_QAEKZ(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)D3DXCOLOR_ctor_QAEKZ((struct o_10026ef0_0 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6)))

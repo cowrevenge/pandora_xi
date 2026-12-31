@@ -6,7 +6,7 @@
 
 void game_in_file_sqshIndex_shared_step_step_sqshUtil_WeldVertices_shared_step(uint32_t pnx_entry, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
@@ -200,7 +200,7 @@ E_102ba90b:
             t20 = xi_ld32(XI_PTR(unsigned char *, esi) + (0)) * 0xcu + xi_ld32(XI_PTR(unsigned char *, ebx) + (12));
             t21 = xi_ld32(XI_PTR(unsigned char *, edi) + (0)) * 0xcu + xi_ld32(XI_PTR(unsigned char *, ebx) + (12));
             pnx_esp = pnx_sp0_src - 0x18u;
-            t22 = sqshUtil_WeldVertices_shared_step(t21, t20, arg8, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u);
+            t22 = sqshUtil_WeldVertices_shared_step(t21, t20, arg8, in_edi, in_esi, pnx_callee_st, &pnx_callee_top, 0u);
             if ((uint8_t)t22 != 0u)
             {
 E_102ba931:

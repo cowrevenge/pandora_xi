@@ -16,8 +16,8 @@ void pc_XiArea_RegionLoop(uintptr_t param_1, uintptr_t param_2, uintptr_t in_eax
     iVar2 = ((int)param_1) + 0x60;
     do
     {
-        ((XI_AT(-12) XiZone_wraps_InitArea(param_2, (struct o_10186d30_1 *)((struct o_10186d00_v4 *)iVar2), in_eax, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
-        iVar2 = (uintptr_t)((((struct o_10186d00_v4 *)iVar2) + (1)));
+        (XI_AT(-28) XiZone_wraps_InitArea(param_2, (struct o_10186d30_1 *)((struct o_10183420_v1 *)iVar2), in_eax, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+        iVar2 = (uintptr_t)((((struct o_10183420_v1 *)iVar2) + (1)));
         iVar1 = iVar1 + (-1);
     }
     while (iVar1 != 0);

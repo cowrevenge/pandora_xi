@@ -20,12 +20,12 @@ void D3DXGetImageInfoFromFileInMemory(uint32_t param_1, uint32_t param_2, uint32
     int iVar2;
     uint8_t local_58[84];
     *out_eax = (CD3DXImage_ctor(XI_CAST(uint32_t *, (*out_ecx))), 0u);
-      iVar1 = CD3DXImage_Load(0u, XI_CAST(unsigned char *, 0u), (uint32_t)(uintptr_t)(local_58), param_1, param_2, param_3, 0, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      iVar1 = CD3DXImage_Load(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(local_58)), 0u, param_1, param_2, param_3, 0, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_zf, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x70u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       iVar2 = 0;
       if (iVar1 < 0) {
         iVar2 = iVar1;
       }
-      *out_eax = (CD3DXImage_dtor(XI_PTRP(unsigned char *, local_58), (*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+      *out_eax = (CD3DXImage_dtor(XI_PTRP(unsigned char *, local_58), (*out_edx), (pnx_sp0_src - 0x60u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       *out_eax = (uint32_t)(iVar2); return;
 /* COW_LIFTED END */
 }

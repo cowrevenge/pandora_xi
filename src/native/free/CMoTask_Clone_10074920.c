@@ -2,6 +2,7 @@
 #define XI_TYPED
 #include "CMoTask_Clone_10074920.h"
 #include "CMoTask_Clone_shared_step_10074850.h"
+#include "YmTask_fn_100749f0_100749f0.h"
 
 /* not converted yet: Mem_AllocFromArea */
 #ifdef XI_JUDGE32
@@ -26,18 +27,6 @@ extern uintptr_t Mem_AllocFromArea(uintptr_t, uintptr_t, uintptr_t, uintptr_t, u
 #else
 extern uintptr_t CMoTask_Constructor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define CMoTask_Constructor(sp, ...) (CMoTask_Constructor)(__VA_ARGS__)
-#endif
-/* not converted yet: YmTask_fn_100749f0 */
-#ifdef XI_JUDGE32
-#include "YmTask_fn_100749f0_100749f0.h"
-#ifdef XI_STACK
-#define YmTask_fn_100749f0(sp, a0, a2, a3, a4) (YmTask_fn_100749f0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-#define YmTask_fn_100749f0(sp, a0, a2, a3, a4) (YmTask_fn_100749f0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#endif
-#else
-extern void YmTask_fn_100749f0(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YmTask_fn_100749f0(sp, ...) (YmTask_fn_100749f0)(__VA_ARGS__)
 #endif
 uintptr_t CMoTask_Clone(uint32_t pnx_entry, struct o_10074920_1 *self, uintptr_t arg1, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, struct o_10074920_1 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
@@ -197,14 +186,14 @@ E_10074955:;
     E_1007498a:;
         *out_eax = 0u;
         *out_edx = edx;
-        t5 = (CMoTask_Clone_shared_step((struct o_10074850_0 *)((struct o_10060990_3 *)ecx), (struct o_100747f0_v29 *)((struct o_100747d0_1 *)ebp)), 0u);
+        t5 = (CMoTask_Clone_shared_step((struct o_10074850_0 *)((struct o_100439c0_3 *)ecx), (struct o_100747f0_v29 *)((struct o_100747d0_1 *)ebp)), 0u);
         t6 = (*out_edx);
         eax = t5;
         edx = t6;
     }
 E_10074990:;
     *out_eax = eax;
-    t7 = (YmTask_fn_100749f0(-16, ebp, out_eax, out_ecx, out_edx), (*out_eax));
+    t7 = ((XI_AT(-16) YmTask_fn_100749f0((struct o_100749e0_0 *)ebp, out_eax, out_ecx, out_edx)), (*out_eax));
     XI_CALL_AT(-12, (uintptr_t)self->f_0->f_28, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)ebp);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -216,7 +205,6 @@ E_10074990:;
 
 #undef Mem_AllocFromArea
 #undef CMoTask_Constructor
-#undef YmTask_fn_100749f0
 #undef l_4
 #undef l_8
 #undef l_c

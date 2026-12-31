@@ -6,7 +6,7 @@
 #include "IwMenu_DrawMessageText_1023c040.h"
 #include "fn_10312031_10312031.h"
 
-void CIwConfirm_CIwConfirm_OnDrawPrimitive(uint32_t pnx_entry, struct CIwConfirm *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CIwConfirm_CIwConfirm_OnDrawPrimitive(uint32_t pnx_entry, struct CIwConfirm *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -213,7 +213,7 @@ E_1023d2a5:
     *out_esi = xi_ld32(pnx_sp0 + (-300));
     *out_edi = xi_ld32(pnx_sp0 + (-304));
     *out_edx = edx;
-    return;
+    return 1u;
 L_1023d2bf: ;
 E_1023d2bf:
     xi_st32(pnx_sp0 + (-308), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-296))));
@@ -232,5 +232,5 @@ E_1023d2d1:
     *out_esi = xi_ld32(pnx_sp0 + (-300));
     *out_edi = xi_ld32(pnx_sp0 + (-304));
     *out_edx = edx;
-    return;
+    return eax;
 }

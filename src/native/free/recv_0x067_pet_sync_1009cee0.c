@@ -159,7 +159,7 @@ L_1009cfcc: ;
                     *out_eax = eax;
                     t7 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + eax * 4u));
                     pnx_esp = pnx_sp0_src - 0x8u;
-                    t8 = (XiAtelBuff_can_dig_wrapper_a(XI_CAST(unsigned char *, t7), arg3 + 0x18u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
+                    t8 = (XiAtelBuff_can_dig_wrapper_a(XI_CAST(unsigned char *, t7), arg3 + 0x18u, (pnx_sp0_src - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
                     t9 = (*out_ecx);
                     t10 = xi_ld32(XI_PTR(unsigned char *, arg3) + (32));
                     *out_ecx = t9;

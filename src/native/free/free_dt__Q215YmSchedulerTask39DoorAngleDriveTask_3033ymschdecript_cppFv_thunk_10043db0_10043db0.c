@@ -20,7 +20,7 @@ void free_dt__Q215YmSchedulerTask39DoorAngleDriveTask_3033ymschdecript_cppFv_thu
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    (CMoSchOp0DTask_ScalarDeletingDtor(0, (uintptr_t)((struct o_10043db0_2 *)(*out_ecx)), (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    (CMoSchOp0DTask_ScalarDeletingDtor(0, (uintptr_t)((struct o_10043a90_0 *)(*out_ecx)), (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     return;
     return;
 }

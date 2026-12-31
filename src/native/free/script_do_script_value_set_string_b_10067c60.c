@@ -1,103 +1,158 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10067c60 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10067c60.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "script_do_script_value_set_string_b_10067c60.h"
 #include "script_value_set_string_100679e0.h"
 
-uintptr_t script_do_script_value_set_string_b(struct o_10067c60_0 *self, struct o_10067c60_1 *arg, uint32_t ebx, uintptr_t *out_edx)
+uint32_t script_do_script_value_set_string_b(unsigned char *self, uint32_t arg, uint32_t ebx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    XI_ENTER
-#ifdef XI_STACK
-#define l_410 (*(struct o_10067c60_frame *)(uintptr_t)(xi_my + (-1040)))
-#else
-    struct o_10067c60_frame l_410;
-#endif
-    uintptr_t pnx_callee_ecx = 0u;
-    struct o_10067c60_frame *frame = &l_410;
-    uintptr_t buf = (uintptr_t)(&frame->p_10);
-    uintptr_t eax;
+    uint32_t pnx_callee_ecx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x410u;
+const unsigned char *frame = pnx_sp0 - (1040);
+    const uint32_t buf = (uint32_t)(uintptr_t)(frame) + 0x10u;   /* original buffer is at (uint32_t)(pnx_sp0_src + (uint32_t)(-1024)) */
+
+    uint32_t eax;
     uint32_t ecx;
-    uintptr_t edx;
-    uintptr_t esi;
-    uintptr_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t edi;
     uint32_t ebp;
-    uintptr_t src;
+    uint32_t src;
     uint32_t dst;
     uint32_t len;
     uint32_t n;
-    src = self->f_4;
+
+    /*
+       10067c6f: mov eax, dword ptr [ebx + 4]
+       10067c73: sub edx, eax
+       10067c75: mov cl, byte ptr [eax]
+       10067c77: mov byte ptr [edx + eax], cl
+       10067c7a: inc eax
+       10067c7b: test cl, cl
+       10067c7d: jne 0x10067c75
+
+       Copies the NUL-terminated string at self+4 into buf, including the NUL.
+    */
+    src = xi_ld32(self + (4));
     eax = src;
-    edx = (uint32_t)buf - (uint32_t)src;
-    for (; ; )
+    edx = buf - src;
+
+    for (;;)
     {
-        uint32_t c = (*((uint8_t *)eax)) & 0xffu;
-        ((uint8_t *)eax)[(int32_t)((uint32_t)edx)] = (uint8_t)c;
-        eax = (uintptr_t)(((uint8_t *)eax) + (1));
+        uint32_t c = xi_ld8(XI_PTR(unsigned char *, eax) + (0)) & 0xffu;
+        xi_st8(XI_PTR(unsigned char *, edx + eax), (uint8_t)(c));
+        eax = eax + 1u;
         if (c == 0u)
-        {
             break;
-        }
     }
-    edi = (uintptr_t)arg->f_4;
+
+    /*
+       10067c7f: mov eax, dword ptr [esp + 0x414]
+       10067c86: or ecx, 0xffffffff
+       10067c89: lea edx, [esp + 0x10]
+       10067c8d: mov edi, dword ptr [eax + 4]
+       10067c90: xor eax, eax
+       10067c92: repne scasb al, byte ptr es:[edi]
+       10067c94: not ecx
+       10067c96: sub edi, ecx
+       10067c98: mov esi, edi
+       10067c9a: mov ebp, ecx
+
+       Computes strlen(arg+4) + 1 and leaves esi pointing at that string.
+    */
+    edi = xi_ld32(XI_PTR(unsigned char *, arg) + (4));
     ecx = 0xFFFFFFFFu;
     eax = 0u;
-    for (; ; )
+
+    for (;;)
     {
-        uint32_t c = (*((uint8_t *)edi)) & 0xffu;
+        uint32_t c = xi_ld8(XI_PTR(unsigned char *, edi) + (0)) & 0xffu;
         ecx = ecx - 1u;
-        edi = (uintptr_t)(((uint8_t *)edi) + (1));
+        edi = edi + 1u;
         if (c == 0u)
-        {
             break;
-        }
         if (ecx == 0u)
-        {
             break;
-        }
     }
+
     ecx = ~ecx;
-    edi = (uint32_t)edi - ecx;
-    esi = (uintptr_t)((struct o_10003710_v53 *)edi);
+    edi = edi - ecx;
+    esi = edi;
     ebp = ecx;
+
+    /*
+       10067c9c: mov edi, edx
+       10067c9e: or ecx, 0xffffffff
+       10067ca1: repne scasb al, byte ptr es:[edi]
+       10067ca3: mov ecx, ebp
+       10067ca5: dec edi
+
+       Finds the NUL terminator already present in buf, then positions EDI at that NUL.
+    */
     edi = buf;
     ecx = 0xFFFFFFFFu;
     eax = 0u;
-    for (; ; )
+
+    for (;;)
     {
-        uint32_t c = (*((uint8_t *)edi)) & 0xffu;
+        uint32_t c = xi_ld8(XI_PTR(unsigned char *, edi) + (0)) & 0xffu;
         ecx = ecx - 1u;
-        edi = (uintptr_t)(((uint8_t *)edi) + (1));
+        edi = edi + 1u;
         if (c == 0u)
-        {
             break;
-        }
         if (ecx == 0u)
-        {
             break;
-        }
     }
+
     ecx = ebp;
-    edi = (uint32_t)edi - 1u;
+    edi = edi - 1u;
+
+    /*
+       10067ca6: shr ecx, 2
+       10067ca9: rep movsd dword ptr es:[edi], dword ptr [esi]
+       10067cab: mov ecx, ebp
+       10067cad: and ecx, 3
+       10067cb0: rep movsb byte ptr es:[edi], byte ptr [esi]
+
+       Appends ebp bytes from esi to edi.
+    */
     n = ecx >> 2;
     for (; n != 0u; n = n - 1u)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
-        edi = (uintptr_t)(((uint32_t *)edi) + (1));
-        esi = (uintptr_t)(((uint32_t *)esi) + (1));
+        xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))));
+        edi = edi + 4u;
+        esi = esi + 4u;
     }
+
     ecx = ebp & 3u;
     for (; ecx != 0u; ecx = ecx - 1u)
     {
-        *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
-        edi = (uintptr_t)(((uint8_t *)edi) + (1));
-        esi = (uintptr_t)(((uint8_t *)esi) + (1));
+        xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0))));
+        edi = edi + 1u;
+        esi = esi + 1u;
     }
+
+    /*
+       10067cb2: lea ecx, [esp + 0x10]
+       10067cb6: push ecx
+       10067cb7: mov ecx, ebx
+       10067cb9: call 0x100679e0
+
+       The original has EDX = buf before the call. FUN_100679e0 may clobber EDX,
+       so leave (*out_edx) exactly as the callee leaves it.
+    */
     *out_edx = buf;
-    ((XI_AT(-1048) script_value_set_string((struct o_100679e0_0 *)self, buf, 0u, (uintptr_t)((uint8_t *)edi), (uint32_t)edx, (uintptr_t)((uint8_t *)esi), &pnx_callee_ecx, out_edx)), 0u);
-    return (uintptr_t)self;
+    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)(self), buf, 0u, edi, edx, esi, (pnx_sp0_src - 0x418u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+
+    /*
+       10067cbe: pop edi
+       10067cbf: pop esi
+       10067cc0: mov eax, ebx
+       10067cc2: pop ebp
+       10067cc3: pop ebx
+       10067cc4: add esp, 0x400
+       10067cca: ret 4
+    */
+    return (uint32_t)(uintptr_t)(self);
     return eax;
 }
-
-#undef l_410
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define script_do_script_value_set_string_b(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) script_do_script_value_set_string_b((struct o_10067c60_0 *)(uintptr_t)(a0), (struct o_10067c60_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4))))

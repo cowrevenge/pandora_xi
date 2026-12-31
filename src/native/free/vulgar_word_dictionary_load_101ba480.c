@@ -44,7 +44,7 @@ uint32_t vulgar_word_dictionary_load(uint32_t pnx_entry, struct o_101ba480_1 *se
     uint32_t t17;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -55,7 +55,7 @@ uint32_t vulgar_word_dictionary_load(uint32_t pnx_entry, struct o_101ba480_1 *se
         case 1:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -64,7 +64,7 @@ uint32_t vulgar_word_dictionary_load(uint32_t pnx_entry, struct o_101ba480_1 *se
         case 2:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            in_edx = (uint32_t)(*out_edx);
+            in_edx = (*out_edx);
             self = machine_esi;
             in_edi = l_8;
             in_esi = l_4;
@@ -74,7 +74,7 @@ uint32_t vulgar_word_dictionary_load(uint32_t pnx_entry, struct o_101ba480_1 *se
         case 3:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -83,7 +83,7 @@ uint32_t vulgar_word_dictionary_load(uint32_t pnx_entry, struct o_101ba480_1 *se
         case 4:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_edi = l_8;
             in_esi = l_4;
@@ -93,7 +93,7 @@ uint32_t vulgar_word_dictionary_load(uint32_t pnx_entry, struct o_101ba480_1 *se
         case 5:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_edi = l_8;
             in_esi = l_4;
@@ -103,7 +103,7 @@ uint32_t vulgar_word_dictionary_load(uint32_t pnx_entry, struct o_101ba480_1 *se
         case 6:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_edi = l_8;
             in_esi = l_4;
@@ -113,7 +113,7 @@ uint32_t vulgar_word_dictionary_load(uint32_t pnx_entry, struct o_101ba480_1 *se
         case 7:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_edi = l_8;
             in_esi = l_4;
@@ -123,7 +123,7 @@ uint32_t vulgar_word_dictionary_load(uint32_t pnx_entry, struct o_101ba480_1 *se
         case 8:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8;
             in_esi = l_4;
             *out_edi = l_8;
@@ -150,7 +150,7 @@ E_101ba494:;
     t1 = g_10662dcc;
     t2 = ((XI_AT(-20) XiFileManager_getSaveDataFileSize(t1, (uintptr_t)(&g_1037c950), 0x13u, out_eax, out_ecx, out_edx)), (*out_eax));
     t3 = (*out_ecx);
-    t4 = (uint32_t)(*out_edx);
+    t4 = (*out_edx);
     self->f_1c = t2;
     if (((int32_t)t2) >= 0)
     {
@@ -167,14 +167,14 @@ E_101ba4ad:;
 L_101ba4b3:;
 E_101ba4b3:;
     *out_edx = edx;
-    ((XI_AT(-24) TextInputFiles_AllocZeroed(0u, ((void *)(*out_ecx)), (uintptr_t)(&self->f_18), eax, in_df, eax, in_edi, edx, in_esi, (struct o_10003710_v53 *)in_edi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+    ((XI_AT(-24) TextInputFiles_AllocZeroed(0u, ((void *)(*out_ecx)), (uintptr_t)(&self->f_18), eax, in_df, eax, in_edi, edx, in_esi, (struct o_10001e70_v183 *)in_edi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     t5 = (*out_edx);
     t6 = self->f_1c;
     t7 = self->f_18;
     *out_eax = t6;
     *out_edx = t5;
     t8 = g_10662dcc;
-    t9 = (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(-32, 0x0u, t8, (uintptr_t)(&g_1037c950), 0x13u, t7, t6, 0u), 0u);
+    t9 = (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(-32, 0x0u, t8, t6, 0u, (uintptr_t)(&g_1037c950), 0x13u, t7), 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (((int32_t)t9) >= 0)
@@ -196,7 +196,7 @@ E_101ba4ee:;
     t14 = self->f_18;
     *out_eax = t14;
     *out_edx = t13;
-    t15 = (sqPlayOnlineVulgarMapCharaEntryDictionary(((void *)(*out_ecx)), (uint32_t)edx), 0u);
+    t15 = (sqPlayOnlineVulgarMapCharaEntryDictionary(((void *)(*out_ecx)), edx), 0u);
     t16 = (*out_edx);
     self->f_14 = t15;
     if (t15 != 0u)

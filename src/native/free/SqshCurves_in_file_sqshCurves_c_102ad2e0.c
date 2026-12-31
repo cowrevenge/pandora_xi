@@ -16,7 +16,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void SqshCurves_in_file_sqshCurves_c(uint32_t pnx_entry, void *self, struct o_102ad2e0_2 *arg1, uintptr_t arg3, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uintptr_t machine_ebx, struct o_10003710_t3 *machine_edi, uintptr_t machine_esi, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void SqshCurves_in_file_sqshCurves_c(uint32_t pnx_entry, void *self, struct o_102ad2e0_2 *arg1, uint32_t arg3, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uintptr_t machine_ebx, struct o_10003710_t3 *machine_edi, uintptr_t machine_esi, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -24,11 +24,11 @@ void SqshCurves_in_file_sqshCurves_c(uint32_t pnx_entry, void *self, struct o_10
 #define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(float *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(float *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(float *)(uintptr_t)(xi_my + (-4)))
@@ -37,11 +37,11 @@ void SqshCurves_in_file_sqshCurves_c(uint32_t pnx_entry, void *self, struct o_10
     uintptr_t l_2c;
     uintptr_t l_28;
     uintptr_t l_24;
-    uintptr_t l_20;
+    uint32_t l_20;
     uintptr_t l_1c;
     uintptr_t l_18;
     uint32_t l_14;
-    uint32_t l_10;
+    uintptr_t l_10;
     float l_c;
     float l_8;
     float l_4;
@@ -61,7 +61,7 @@ void SqshCurves_in_file_sqshCurves_c(uint32_t pnx_entry, void *self, struct o_10
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
-    uint32_t loc_10;
+    uintptr_t loc_10;
     uint32_t loc_14;
     uintptr_t loc_18;
     uintptr_t loc_1c;
@@ -454,18 +454,18 @@ E_102ad2e0:;
     }
     eax = (uintptr_t)arg1->f_34;
 E_102ad2f6:;
-    if (((struct o_10049520_v4 *)eax)->f_14 == 0u)
+    if (((struct o_1002b390_1 *)eax)->f_14 == 0u)
     {
-        ecx = ((struct o_10049520_v4 *)eax)->f_14;
+        ecx = ((struct o_1002b390_1 *)eax)->f_14;
         goto L_102ad456;
     }
 E_102ad301:;
-    if (((struct o_101db9e0_v12 *)eax)->f_54 != 0u)
+    if (((struct o_1012e1a0_v135 *)eax)->f_54 != 0u)
     {
-        ecx = ((struct o_101db9e0_v12 *)eax)->f_54;
+        ecx = ((struct o_1012e1a0_v135 *)eax)->f_54;
         goto L_102ad331;
     }
-    ecx = ((struct o_101db9e0_v12 *)eax)->f_54;
+    ecx = ((struct o_1012e1a0_v135 *)eax)->f_54;
 E_102ad308:;
     l_20 = 0xe5u;
     l_24 = (uintptr_t)(&g_103bef68);
@@ -554,7 +554,7 @@ E_102ad374:;
         d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)loc_8)) / ((double)((int32_t)((uint32_t)ecx - 1u)))) * ((double)arg_0x8));
         l_8 = (float)((float)((double)((float)d9)));
         l_2c = (uint32_t)cow_f2bits((double)((float)d9));
-        (XI_AT(-112) SqshCurves_in_file_sqshCurves_c_inner_step(0u, cow_f2bits((double)((float)d9)), 0u, arg3, loc_1c, loc_18, loc_14, pnx_st, pnx_top, 0u, out_ecx, out_edx, &pnx_callee_esi));
+        (XI_AT(-112) SqshCurves_in_file_sqshCurves_c_inner_step(0u, cow_f2bits((double)((float)d9)), 0u, cow_f2bits((double)((float)d9)), 0u, 0u, arg3, pnx_st, pnx_top, 0u, out_ecx, out_edx, &pnx_callee_esi));
         d10 = xi_fpop(pnx_st, pnx_top);
         x0 = d10;
     E_102ad3c2:;
@@ -607,9 +607,9 @@ E_102ad3c5:;
             E_102ad40c:;
                 *(uint32_t *)&l_8 = (uint32_t)eax;
                 d15 = xi_fr(pnx_fcw, ((double)((int32_t)eax)) * ((double)g_10340be0));
-                ((struct o_102ad2e0_v290 *)edi)->a_0[(int32_t)((uint32_t)esi)].f_0 = (float)((float)d15);
+                ((struct o_10297340_2 *)edi)->a_0[(int32_t)((uint32_t)esi)].f_0 = (float)((float)d15);
                 d16 = (double)l_c;
-                ((struct o_102ad2e0_v290 *)edi)->a_0[(int32_t)((uint32_t)esi)].f_4 = (float)((float)d16);
+                ((struct o_10297340_2 *)edi)->a_0[(int32_t)((uint32_t)esi)].f_4 = (float)((float)d16);
                 d17 = xi_fr(pnx_fcw, ((double)l_4) + ((double)l_c));
                 l_c = (float)((float)((double)((float)d17)));
                 if (ebx != 1u)
@@ -627,8 +627,8 @@ E_102ad3c5:;
         else
         {
         E_102ad3d4:;
-            ((struct o_102ad2e0_v290 *)edi)->a_0[(int32_t)((uint32_t)esi)].f_0 = (float)((float)x0);
-            *(uint32_t *)&((struct o_102ad2e0_v290 *)edi)->a_0[(int32_t)((uint32_t)esi)].f_4 = 0u;
+            ((struct o_10297340_2 *)edi)->a_0[(int32_t)((uint32_t)esi)].f_0 = (float)((float)x0);
+            *(uint32_t *)&((struct o_10297340_2 *)edi)->a_0[(int32_t)((uint32_t)esi)].f_4 = 0u;
             esi = (uint32_t)esi + 1u;
         }
     }
@@ -700,4 +700,4 @@ E_102ad47c:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqshCurves_in_file_sqshCurves_c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) (XI_SP(a14) SqshCurves_in_file_sqshCurves_c(((a0) == 0x102ad2f6u ? 1u : (a0) == 0x102ad301u ? 2u : (a0) == 0x102ad308u ? 3u : (a0) == 0x102ad31cu ? 4u : (a0) == 0x102ad326u ? 5u : (a0) == 0x102ad331u ? 6u : (a0) == 0x102ad338u ? 7u : (a0) == 0x102ad34cu ? 8u : (a0) == 0x102ad356u ? 9u : (a0) == 0x102ad361u ? 10u : (a0) == 0x102ad374u ? 11u : (a0) == 0x102ad385u ? 12u : (a0) == 0x102ad38au ? 13u : (a0) == 0x102ad39au ? 14u : (a0) == 0x102ad3c2u ? 15u : (a0) == 0x102ad3c5u ? 16u : (a0) == 0x102ad3cfu ? 17u : (a0) == 0x102ad3d4u ? 18u : (a0) == 0x102ad3e2u ? 19u : (a0) == 0x102ad405u ? 20u : (a0) == 0x102ad407u ? 21u : (a0) == 0x102ad40cu ? 22u : (a0) == 0x102ad436u ? 23u : (a0) == 0x102ad43cu ? 24u : (a0) == 0x102ad43eu ? 25u : (a0) == 0x102ad44eu ? 26u : (a0) == 0x102ad456u ? 27u : (a0) == 0x102ad46au ? 28u : (a0) == 0x102ad479u ? 29u : (a0) == 0x102ad47cu ? 30u : 0u), (void *)(uintptr_t)(a1), (struct o_102ad2e0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (struct o_10003710_t3 *)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (a15), (a16), (a17), (a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25)))
+#define SqshCurves_in_file_sqshCurves_c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) (XI_SP(a14) SqshCurves_in_file_sqshCurves_c(((a0) == 0x102ad2f6u ? 1u : (a0) == 0x102ad301u ? 2u : (a0) == 0x102ad308u ? 3u : (a0) == 0x102ad31cu ? 4u : (a0) == 0x102ad326u ? 5u : (a0) == 0x102ad331u ? 6u : (a0) == 0x102ad338u ? 7u : (a0) == 0x102ad34cu ? 8u : (a0) == 0x102ad356u ? 9u : (a0) == 0x102ad361u ? 10u : (a0) == 0x102ad374u ? 11u : (a0) == 0x102ad385u ? 12u : (a0) == 0x102ad38au ? 13u : (a0) == 0x102ad39au ? 14u : (a0) == 0x102ad3c2u ? 15u : (a0) == 0x102ad3c5u ? 16u : (a0) == 0x102ad3cfu ? 17u : (a0) == 0x102ad3d4u ? 18u : (a0) == 0x102ad3e2u ? 19u : (a0) == 0x102ad405u ? 20u : (a0) == 0x102ad407u ? 21u : (a0) == 0x102ad40cu ? 22u : (a0) == 0x102ad436u ? 23u : (a0) == 0x102ad43cu ? 24u : (a0) == 0x102ad43eu ? 25u : (a0) == 0x102ad44eu ? 26u : (a0) == 0x102ad456u ? 27u : (a0) == 0x102ad46au ? 28u : (a0) == 0x102ad479u ? 29u : (a0) == 0x102ad47cu ? 30u : 0u), (void *)(uintptr_t)(a1), (struct o_102ad2e0_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (struct o_10003710_t3 *)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (a15), (a16), (a17), (a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25)))

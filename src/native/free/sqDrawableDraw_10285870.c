@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqDrawableDraw_10285870.h"
 
-void sqDrawableDraw(struct o_1018a2f0_0 *self, uintptr_t eax, uintptr_t ecx, uintptr_t *out_eax, uintptr_t *out_ecx)
+void sqDrawableDraw(struct o_100441a0_v4 *self, uintptr_t eax, uintptr_t ecx, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     uint32_t target = self->f_30;
     if (target != 0u)
@@ -14,4 +14,4 @@ void sqDrawableDraw(struct o_1018a2f0_0 *self, uintptr_t eax, uintptr_t ecx, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqDrawableDraw(a0, a1, a2, a3, a4) sqDrawableDraw((struct o_1018a2f0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define sqDrawableDraw(a0, a1, a2, a3, a4) sqDrawableDraw((struct o_100441a0_v4 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -34,7 +34,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     arg_0xa = (uint32_t)(0u);
     arg_0x8 = (uint32_t)(0x14u);
     *out_edx = arg4;
-    t3 = ChatLog_AddMessage(0u, XI_CAST(unsigned char *, t2), arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), 0u, 1u, 0u, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = ChatLog_AddMessage(0u, XI_CAST(unsigned char *, t2), 1u, 0u, arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), 0u, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t4 = (*out_edx);
     *out_edx = t4;
     return t3;

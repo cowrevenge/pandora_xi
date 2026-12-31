@@ -38,7 +38,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t6 = pnx_gcall_at(pnx_esp, 0x101a3d60u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2au), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_ebx));
     t7 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x4u;
-    (NetCellFont_AddEntry(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(uintptr_t)(self + 0x2au), 0u, 0u, 0u, 0u, in_ebx, in_edi, (*out_edx), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (NetCellFont_AddEntry(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(uintptr_t)(self + 0x2au), 0u, 0u, 0u, 0u, in_ebx, in_edi, (*out_edx), 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x20)) + (7612));
     self->field_0x4c = (uint32_t)(t8);
 ;

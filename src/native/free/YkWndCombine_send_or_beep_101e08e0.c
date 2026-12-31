@@ -66,7 +66,7 @@ uint32_t YkWndCombine_send_or_beep(struct o_101e08e0_0 *self, uintptr_t in_eax, 
     uintptr_t t8;
     uintptr_t t9;
     *out_ecx = (uintptr_t)self;
-    t1 = (XI_AT(-12) YkMyroom_fn_101cc0d0((void *)((struct o_101e08e0_0 *)(*out_ecx)), 0x77u, 0u, in_eax, 0u, in_edx, &pnx_callee_ebx, out_ecx, out_edx));
+    t1 = (XI_AT(-20) YkMyroom_fn_101cc0d0((void *)((struct o_101e08e0_0 *)(*out_ecx)), 0x77u, 0u, in_eax, 0u, in_edx, &pnx_callee_ebx, out_ecx, out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) != 0u)
@@ -100,7 +100,7 @@ L_101e08fe:;
     *out_esi = in_esi;
     return (uint32_t)eax;
 L_101e0915:;
-    t10 = ((uint32_t)YkWndCombine_Send(-20, (uintptr_t)(&self->p_14), (uintptr_t)c_101e0940, 0u, 0u, 0u, edx, 0u, (uintptr_t)(&self->p_14), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&self->p_14), (uintptr_t)(&self->p_14)));
+    t10 = ((uint32_t)YkWndCombine_Send(-20, (uintptr_t)c_101e0940, (uint32_t)eax, 0u, 0u, 0u, edx, 0u, (uintptr_t)(&self->p_14), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&self->p_14), (uintptr_t)c_101e0940));
     t11 = (uint32_t)(*out_edx);
     if (((uint8_t)t10) != 0u)
     {

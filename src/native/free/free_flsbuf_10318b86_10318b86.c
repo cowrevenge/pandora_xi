@@ -116,7 +116,7 @@ L_10318bf8: ;
         xi_st32(pnx_sp0 + (-28), (uint32_t)(ebx));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t18 = free_write_1031981f(XI_CAST(unsigned char *, (*out_ecx)), ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 1u, eax, ebx, edi, edx, esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t18 = free_write_1031981f(XI_CAST(unsigned char *, (*out_ecx)), ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 1u, eax, ebx, edi, edx, esi, (pnx_sp0_src - 0x20u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t19 = (*out_edx);
         arg_0x8 = (uint32_t)(t18);
         eax = t18;

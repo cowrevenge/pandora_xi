@@ -152,7 +152,7 @@ E_102a256c:
         t5 = arg_0x8;
         t6 = xi_ld32(XI_PTR(unsigned char *, t2 * 0xcu + xi_ld32(XI_PTR(unsigned char *, ebx) + (36))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-        t7 = (SqPlanarShadow_do_SetCurrentIndex(ebx, t2, 1u, t2, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t7 = (SqPlanarShadow_do_SetCurrentIndex(ebx, 1u, 1u, t2, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         xi_st32(pnx_sp0 + (-44), (uint32_t)(0xffffffffu));

@@ -8,7 +8,7 @@ void SqskSkeleton_logic_small_c(struct o_1027caf0_0 *param_1, uintptr_t *out_eax
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = (uintptr_t)param_1;
-    ((XI_AT(-16) SqskSkeleton_logic_small_a((struct o_1003b730_v3 *)param_1->f_1c, (struct o_1027cb10_1 *)(((struct o_103b4550 *)&g_103b4548.f_8)), (struct o_1027cb10_1 *)c_10291a70, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    ((XI_AT(-16) SqskSkeleton_logic_small_a((struct o_1003b730_v3 *)param_1->f_1c, (void *)(&g_103b4550), (struct o_1027cb10_2 *)c_10291a70, 0u, 0, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     return;
 }
 

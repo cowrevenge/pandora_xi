@@ -20,8 +20,8 @@ void game_in_file_sqmoUtil(uint8_t *param_1, uint32_t param_2, uint32_t param_3,
     uintptr_t pnx_callee_ecx = 0u;
     if ((param_3 < 0) || (param_2 <= param_3))
     {
-        *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
-        *out_eax = sq_debug_printf(-16, (uintptr_t)(((struct o_103b45b4 *)&g_103b4548.f_6c)), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(((struct o_103b45b4 *)&g_103b4548.f_6c)));
+        *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
+        *out_eax = sq_debug_printf(-36, (uintptr_t)(&g_103b45b4), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b45b4));
         return;
     }
     param_1[(int32_t)param_3] = (uint8_t)0;

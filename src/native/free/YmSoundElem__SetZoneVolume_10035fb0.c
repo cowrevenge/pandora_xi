@@ -10,7 +10,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void YmSoundElem__SetZoneVolume(void *self, uintptr_t in_edx, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YmSoundElem__SetZoneVolume(void *self, uintptr_t in_edx, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d2;
     double d3;
@@ -56,14 +56,14 @@ void YmSoundElem__SetZoneVolume(void *self, uintptr_t in_edx, uint32_t in_fswx, 
     t7 = (*out_edx);
     *out_eax = g_10463910;
     t8 = g_10463910;
-    t9 = (SqsSeVolumeDirect(t8, t5, 0u, (uint32_t)eax, out_eax), (*out_eax));
-    return;
+    t9 = SqsSeVolumeDirect(t8, t5, 0u, (uint32_t)eax, out_eax);
+    return t9;
 L_1003600e:;
 L_10036010:;
-    return;
+    return eax;
 }
 
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmSoundElem__SetZoneVolume(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) YmSoundElem__SetZoneVolume((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))
+#define YmSoundElem__SetZoneVolume(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)YmSoundElem__SetZoneVolume((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

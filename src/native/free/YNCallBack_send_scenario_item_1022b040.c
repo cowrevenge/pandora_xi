@@ -14,11 +14,11 @@ const unsigned char *local = pnx_sp0 - (4);
     const unsigned char *arg_addr = pnx_sp0 + (4);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4u);
-    (MenuPanels_GetBitIndexForId(0u, XI_CAST(unsigned char *, (*out_ecx)), arg0, (uint32_t)(uintptr_t)(local), (uint32_t)(uintptr_t)(arg_addr), in_edx, in_of, in_pf, in_sf, in_zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+    (MenuPanels_GetBitIndexForId(0u, XI_CAST(unsigned char *, (*out_ecx)), arg0, (uint32_t)(uintptr_t)(local), (uint32_t)(uintptr_t)(arg_addr), in_edx, in_of, in_pf, in_sf, in_zf, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
 
     const uint32_t local_val = xi_ld32(pnx_sp0 + (-4));
     const uint32_t arg_val = arg_0x4;
 
     pnx_esp = pnx_sp0_src - 0x8u;
-    SendScenarioItem((uint32_t)(uintptr_t)(local_val), arg_val, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    SendScenarioItem((uint32_t)(uintptr_t)(local_val), arg_val, 0u, 0u, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
 }

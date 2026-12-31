@@ -5,7 +5,7 @@
 #include "POL_FRIEND_AddNormal_100f16f0.h"
 #include "XiErrDispose_100182e0.h"
 
-uintptr_t gcFriendAllListAdd(uint32_t pnx_entry, uintptr_t arg4, uint32_t arg5, uintptr_t arg6, uint32_t arg1, uintptr_t arg2, uint32_t arg3, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t gcFriendAllListAdd(uint32_t pnx_entry, uintptr_t arg4, uint32_t arg5, uintptr_t arg6, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -134,4 +134,4 @@ E_100e7bb9:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcFriendAllListAdd(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a9) gcFriendAllListAdd(((a0) == 0x100e7b69u ? 1u : (a0) == 0x100e7b90u ? 2u : (a0) == 0x100e7bb9u ? 3u : (a0) == 0x100e7bbfu ? 4u : (a0) == 0x100e7bc3u ? 5u : (a0) == 0x100e7bccu ? 6u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))
+#define gcFriendAllListAdd(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a9) gcFriendAllListAdd(((a0) == 0x100e7b69u ? 1u : (a0) == 0x100e7b90u ? 2u : (a0) == 0x100e7bb9u ? 3u : (a0) == 0x100e7bbfu ? 4u : (a0) == 0x100e7bc3u ? 5u : (a0) == 0x100e7bccu ? 6u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

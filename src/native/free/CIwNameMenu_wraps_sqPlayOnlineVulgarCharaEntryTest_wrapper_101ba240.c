@@ -9,14 +9,14 @@ void CIwNameMenu_wraps_sqPlayOnlineVulgarCharaEntryTest_wrapper(uintptr_t param_
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_ecx = g_10662db8;
+    *out_ecx = (uintptr_t)g_10662db8;
     uint32_t uVar1;
     if (g_10662db8 == 0)
     {
         *out_eax = 0xffffffff;
         return;
     }
-    uVar1 = (XI_AT(-8) sqPlayOnlineVulgarCharaEntryTest_wrapper(0u, 0, (struct x_menu_conf1 *)(*out_ecx), param_1, in_cf, in_df, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    uVar1 = (XI_AT(-8) sqPlayOnlineVulgarCharaEntryTest_wrapper(0u, (struct o_101ba520_1 *)((struct o_101a8b50_v15 *)(*out_ecx)), (struct x_menu_conf1 *)param_1, param_1, in_cf, in_df, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     *out_eax = uVar1;
     return;
 }

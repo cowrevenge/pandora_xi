@@ -22,8 +22,8 @@ uintptr_t sqinCluster_copy_block_small(struct o_102af780_0 *arg1, uint32_t arg2,
         {
             eax = arg1->f_50;
             esi = (uintptr_t)arg1->f_38;
-            ((struct o_101e28b0_0 *)esi)->f_0 = arg2;
-            edi = (uintptr_t)(&((struct o_101e28b0_0 *)esi)->p_4);
+            ((struct o_10055780_v45 *)esi)->f_0 = arg2;
+            edi = (uintptr_t)(&((struct o_10055780_v45 *)esi)->p_4);
             ecx = (((uint32_t)eax * 4u) - 1u) >> 2u;
             while (ecx)
             {

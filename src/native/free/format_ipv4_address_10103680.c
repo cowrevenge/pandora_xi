@@ -83,7 +83,7 @@ uint32_t format_ipv4_address(uintptr_t *param_1, uintptr_t in_ebp, uint32_t save
     *out_ebx = ebx;
     *out_esi = esi;
     *out_edi = edi;
-    uint32_t call_eax = ((uint32_t)fn_10312031(-28, 0x0u, (*out_ecx), (uintptr_t)(&g_104dfda0), (uintptr_t)(&g_10364804), in_ebp, edx, esi, esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_104dfda0), (uintptr_t)(&g_10364804)));
+    uint32_t call_eax = ((uint32_t)fn_10312031(-40, 0x0u, (*out_ecx), (uintptr_t)(&g_104dfda0), (uintptr_t)(&g_10364804), in_ebp, edx, esi, esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_104dfda0), (uintptr_t)(&g_10364804)));
     *out_ebx = saved_ebx;
     *out_esi = saved_esi;
     *out_edi = saved_edi;

@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10298d50 */
 #define XI_TYPED
 #include "sqrdTextureFindBump_10298d50.h"
+#include "sqimImageNew_102984d0.h"
 
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
@@ -13,18 +14,6 @@
 #else
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
-#endif
-/* not converted yet: sqimImageNew */
-#ifdef XI_JUDGE32
-#include "sqimImageNew_102984d0.h"
-#ifdef XI_STACK
-#define sqimImageNew(sp, a0, a1, a2, a3, a5, a6, a7) (sqimImageNew)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
-#else
-#define sqimImageNew(sp, a0, a1, a2, a3, a5, a6, a7) (sqimImageNew)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
-#endif
-#else
-extern void sqimImageNew(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqimImageNew(sp, ...) (sqimImageNew)(__VA_ARGS__)
 #endif
 /* not converted yet: SqimImage_in_file_sqimImage_c */
 #ifdef XI_JUDGE32
@@ -49,18 +38,18 @@ void sqrdTextureFindBump(struct o_10298d50_0 *param_1, struct o_10298d50_1 *para
     char cVar1;
     struct o_10298d50_v7 *iVar2;
     uintptr_t uVar3;
-    iVar2 = (sqimImageNew(-4, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ecx, out_edx), ((struct o_10298d50_v7 *)(*out_eax)));
-    cVar1 = ((uint32_t)SqimImage_in_file_sqimImage_c(-12, 0x0u, 0u, (*out_ecx), (uintptr_t)iVar2, (uintptr_t)param_2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (uintptr_t)iVar2, (uintptr_t)param_2, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    iVar2 = ((XI_AT(-12) sqimImageNew(in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_10298d50_v7 *)(*out_eax)));
+    cVar1 = ((uint32_t)SqimImage_in_file_sqimImage_c(-20, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((void *)(*out_ecx)), (uintptr_t)iVar2, (uintptr_t)param_2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (uintptr_t)iVar2, (uintptr_t)param_2, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     if (cVar1 == '\0')
     {
-        *out_eax = sq_debug_printf(-12, (uintptr_t)(&g_103bbe80), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bbe80));
+        *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103bbe80), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bbe80));
         *out_eax = 0xffffffff;
         return;
     }
     param_1->f_1c = (uintptr_t)iVar2;
     if (g_103bbde0.f_0_4 != '\0')
     {
-        uVar3 = XI_CALL_AT(0, (uintptr_t)c_10281850, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)(*out_ecx), (uintptr_t)(*out_edx), 5u, (uintptr_t)iVar2->f_1c, (uintptr_t)iVar2->f_20, (uintptr_t)iVar2->f_24, (uintptr_t)iVar2->f_28, (uintptr_t)0u);
+        uVar3 = XI_CALL_AT(0, (uintptr_t)c_10281850, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(*out_edx), 5u, (uintptr_t)iVar2->f_1c, (uintptr_t)iVar2->f_20, (uintptr_t)iVar2->f_24, (uintptr_t)iVar2->f_28, (uintptr_t)0u);
         param_1->f_14 = uVar3;
     }
     param_1->f_20 = (uint32_t)((uint32_t)(param_1->f_20 | 1));
@@ -69,7 +58,6 @@ void sqrdTextureFindBump(struct o_10298d50_0 *param_1, struct o_10298d50_1 *para
 }
 
 #undef sq_debug_printf
-#undef sqimImageNew
 #undef SqimImage_in_file_sqimImage_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */

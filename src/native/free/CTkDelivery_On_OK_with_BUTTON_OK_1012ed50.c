@@ -30,12 +30,12 @@ uintptr_t CTkDelivery_On_OK_with_BUTTON_OK(struct o_1012ed50_0 *param_1, uint32_
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     *out_esi = (*out_ecx);
     if (param_1->f_1b4 == 9)
     {
-        *out_eax = CTkMoneyCtrl_fn_10037b90(-4, (*out_ecx), (*out_edx), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
+        *out_eax = CTkMoneyCtrl_fn_10037b90(-8, (*out_ecx), (*out_edx), 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
         param_1->f_1b4 = (uint16_t)0xd;
     }
     else
@@ -46,7 +46,7 @@ uintptr_t CTkDelivery_On_OK_with_BUTTON_OK(struct o_1012ed50_0 *param_1, uint32_
                 uint32_t v = arg_0x0;
                 *out_esi = v;
             }
-            return YmSePlayBeep(0, (*out_ecx), (*out_edx), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
+            return YmSePlayBeep(0, (*out_ecx), (*out_edx), 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
             return 1;
         }
     }

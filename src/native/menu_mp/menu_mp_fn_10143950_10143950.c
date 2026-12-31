@@ -9,7 +9,7 @@
 #include "menu_mp_fn_10141c20_10141c20.h"
 #include "menu_mp_fn_10143930_10143930.h"
 
-void menu_mp_fn_10143950(uint32_t pnx_entry, struct menu_mp *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_mp_fn_10143950(uint32_t pnx_entry, struct menu_mp *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
@@ -102,7 +102,7 @@ E_1014399b:
 E_101439a2:
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t10 = (CTkItemInfo_CTkItemInfo_open_or_reset(XI_CAST(struct CTkItemInfo *, ecx), eax + 0x7400u, 0u, 0u, 0u, eax + 0x7400u, (*out_edx), (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));
+        t10 = CTkItemInfo_CTkItemInfo_open_or_reset(XI_CAST(struct CTkItemInfo *, ecx), 0u, eax + 0x7400u, 0u, 0u, eax + 0x7400u, (*out_edx), (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax));
         t11 = (*out_ecx);
         t12 = (*out_edx);
         eax = t10;
@@ -171,7 +171,7 @@ E_101439cc:
 ;
     *out_esi = in_esi;
     *out_edx = ((edx | t23 | t26) & 0xffff0000u) | t29;
-    return;
+    return (uint32_t)(((eax | t24 | t27) & 0xffff0000u) | t30);
 L_101439b5: ;
 E_101439b5:
     *out_edx = edx;

@@ -13,7 +13,7 @@ void XiSkeletonActor_WalkEffect(uint32_t pnx_entry, unsigned char *self, uint32_
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
@@ -107,7 +107,7 @@ E_100d643f:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t4 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, eax), edi, edx, esi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t4 = CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, eax), edi, edx, esi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t5 = (*out_edx);
         xi_st32(self + (1892), (uint32_t)(0u));
         eax = t4;
@@ -149,7 +149,7 @@ E_100d6490:
         t11 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (208), (uint32_t)(0x461c4000u));
         xi_st32(XI_PTR(unsigned char *, esi) + (200), (uint32_t)(0u));
-        Idle_11YmGeneraterFP6YmElem_native(0u, XI_CAST(unsigned char *, esi), 0u, t10, in_ebp, in_ebx, edi, (*out_edx), esi, in_fswx, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x8u), 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        Idle_11YmGeneraterFP6YmElem_native(0u, XI_CAST(unsigned char *, esi), 0u, t10, in_ebp, in_ebx, edi, (*out_edx), esi, in_fswx, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x8u), 0u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         xi_st32(XI_PTR(unsigned char *, esi) + (200), (uint32_t)(0x461c4400u));
     }
 E_100d64c9:

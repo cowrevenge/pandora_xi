@@ -38,7 +38,7 @@ uint32_t ntGameInit_main_work_inner_step(uint32_t in_df, uintptr_t in_edx, uint3
     else
     {
         eax = g_104ae8ac;
-        *out_eax = (XI_AT(-4) ntGameEnd_shared_step(0u, (*out_eax), 0u, edi, in_edx, in_esi, 0u, (struct x_StDancer *)edi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        *out_eax = (XI_AT(-4) ntGameEnd_shared_step(0u, (*out_eax), 0u, edi, in_edx, in_esi, 0u, (struct o_1009ab40_1 *)edi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t1 = (uint32_t)(*out_edx);
         edx = t1;
     }
@@ -54,7 +54,7 @@ uint32_t ntGameInit_main_work_inner_step(uint32_t in_df, uintptr_t in_edx, uint3
     }
     t2 = g_104ae8ac + 0x1afc0u;
     *out_eax = t2;
-    t3 = ntGameInit_main_work_inner_step_inner_step(-8, 0x0u, t2, in_df, edi, (uint32_t)edx, in_esi, edi, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t3 = ntGameInit_main_work_inner_step_inner_step(-12, 0x0u, t2, in_df, edi, (uint32_t)edx, in_esi, edi, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
     if (((uint8_t)t3) != 0u)
@@ -66,7 +66,7 @@ uint32_t ntGameInit_main_work_inner_step(uint32_t in_df, uintptr_t in_edx, uint3
     ecx = t4;
     edx = t5;
     *out_eax = eax;
-    t6 = (XI_AT(-8) ntGameEnd_shared_step(0u, (*out_eax), 0u, edi, edx, 0u, 0u, (struct x_StDancer *)edi, 0u, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t6 = (XI_AT(-4) ntGameEnd_shared_step(0u, (*out_eax), 0u, edi, edx, 0u, 0u, (struct o_1009ab40_1 *)edi, 0u, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return (uint32_t)t6 & 0xffffff00u;
 L_100dc2b3:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;

@@ -180,7 +180,7 @@ E_101abff1:
             xi_st32(pnx_sp0 + (-1408), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1356))));
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1356));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x56cu);
-    t10 = (uint32_t)(uintptr_t)(FsPhraseConstructor_FsPhraseConstructor_convertFirstWord(0u, (struct FsPhraseConstructor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-1356)), ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-904)), 0x1c3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1364)), in_df, (uint32_t)(pnx_sp0_src + (uint32_t)(-1364)), in_ebp, ebx, edi, esi, in_ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi));
+    t10 = (uint32_t)(uintptr_t)(FsPhraseConstructor_FsPhraseConstructor_convertFirstWord(0u, (struct FsPhraseConstructor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x1c3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-1364)), (uint32_t)(pnx_sp0_src + (uint32_t)(-1356)), ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-904)), in_df, (uint32_t)(pnx_sp0_src + (uint32_t)(-1364)), in_ebp, ebx, edi, esi, in_ebp, ebx, edi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi));
             t11 = (*out_edx);
             eax = t10;
             edx = t11;
@@ -289,7 +289,7 @@ E_101ac13c:
             xi_st32(pnx_sp0 + (-1408), (uint32_t)(t25));
             xi_st32(pnx_sp0 + (-1412), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x88cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x56cu);
-    t26 = (uint32_t)(uintptr_t)(FsPhraseConstructor_FsPhraseConstructor_convertPhrase((struct FsPhraseConstructor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x88cu), t25, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6c4u), t24, xi_ld32(pnx_sp0 + (-1396)), xi_ld32(pnx_sp0 + (-1392)), 0u, ebx, edi, (*out_edx), esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t26 = (uint32_t)(uintptr_t)(FsPhraseConstructor_FsPhraseConstructor_convertPhrase((struct FsPhraseConstructor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t24, xi_ld32(pnx_sp0 + (-1396)), xi_ld32(pnx_sp0 + (-1392)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x88cu), t25, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6c4u), 0u, ebx, edi, (*out_edx), esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
             eax = t26;
 E_101ac180:
             t27 = xi_ld32(pnx_sp0 + (-1384));

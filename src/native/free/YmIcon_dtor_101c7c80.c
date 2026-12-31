@@ -1,32 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c7c80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c7c80 */
+#define XI_TYPED
 #include "YmIcon_dtor_101c7c80.h"
 
-void YmIcon_dtor(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void YmIcon_dtor(struct o_10001cc0_1 ***self, uint32_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
+    XI_ENTER
+    struct o_10001cc0_1 **ecx;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
     edx = in_edx;
     esi = 0u;
-L_101c7c86: ;
-    if (xi_ld32(XI_PTRP(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)(self))) != 0u)
+L_101c7c86:;
+    if (self[(int32_t)esi] != 0)
     {
-        ecx = xi_ld32(XI_PTRP(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)(self)));
+        ecx = self[(int32_t)esi];
         *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-        t1 = (*out_edx);
-        xi_st32(XI_PTRP(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)(self)), (uint32_t)(0u));
+        XI_CALL_AT(0, (uintptr_t)(*ecx)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        t1 = (uint32_t)(*out_edx);
+        self[(int32_t)esi] = 0;
         edx = t1;
     }
-    if ((int32_t)(esi + 1u) < 4)
+    if (((int32_t)(esi + 1u)) < 4)
     {
         esi = esi + 1u;
         goto L_101c7c86;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmIcon_dtor(a0, a1, a2, a3) (XI_SP(a2) YmIcon_dtor((struct o_10001cc0_1 ***)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

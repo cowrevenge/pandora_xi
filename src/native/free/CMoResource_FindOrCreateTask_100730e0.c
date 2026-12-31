@@ -150,7 +150,7 @@ E_1007312e:
     t9 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0x49u, 4u, 0u, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
-    t11 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t9), t10, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = YmTask_fn_100748f0(XI_CAST(struct YmTask *, t9), t10, (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
@@ -183,7 +183,7 @@ E_10073180:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(8));
-    t16 = (ResourceLoadTask_Start(XI_CAST(unsigned char *, esi), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), arg2, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t16 = ResourceLoadTask_Start(XI_CAST(unsigned char *, esi), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), arg2, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t17 = (*out_edx);
     t18 = xi_ld32(pnx_sp0 + (-8));
     t19 = xi_ld32(pnx_sp0 + (-4));

@@ -52,7 +52,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = xi_ld32(self + (-4));
         *out_eax = in_eax;
         pnx_esp = pnx_sp0_src - 0x8u;
-    t2 = (uint32_t)(uintptr_t)((eh_vector_constructor_iterator(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), 4u, t1, 0x102e1439u, in_edi, in_edx, in_esi, in_fs_base, (pnx_esp - 0x14u), (uint32_t)(uintptr_t)(self), t1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t2 = (uint32_t)(uintptr_t)((eh_vector_constructor_iterator(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x102e1439u, 4u, t1, 0x102e1439u, in_edi, in_edx, in_esi, in_fs_base, (pnx_sp0_src - 0x20u), (uint32_t)(uintptr_t)(self), t1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         if (!(arg1 & 1u))

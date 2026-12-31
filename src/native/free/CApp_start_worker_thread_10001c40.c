@@ -7,7 +7,7 @@ void CApp_start_worker_thread(uint32_t pnx_entry, struct o_10001c40_1 *self, uin
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx;
+    uint32_t edx;
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -16,14 +16,14 @@ void CApp_start_worker_thread(uint32_t pnx_entry, struct o_10001c40_1 *self, uin
     {
         case 1:
             eax = (*out_eax);
-            ecx = (*out_ecx);
-            edx = (*out_edx);
+            ecx = (uint32_t)(*out_ecx);
+            edx = (uint32_t)(*out_edx);
             in_esi = machine_esi;
             goto E_10001c6e;
         case 2:
             eax = (*out_eax);
-            ecx = (*out_ecx);
-            edx = (*out_edx);
+            ecx = (uint32_t)(*out_ecx);
+            edx = (uint32_t)(*out_edx);
             in_esi = machine_esi;
             goto E_10001c78;
         default:

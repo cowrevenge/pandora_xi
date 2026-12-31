@@ -7,9 +7,9 @@
 #include "CTkMoney_DrawMoneyStringRA_10140910.h"
 #include "YkWndFriendMenuMess_fn_101c9d50_101c9d50.h"
 
-void CTkGift_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t CTkGift_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x40u;
@@ -91,7 +91,7 @@ L_1013903e: ;
                         *out_ebx = ebx;
                         *out_edi = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x44u);
-                        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), ebx, 1u, 1u, ebx, 0u, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), ebx, 1u, ebx, 0u, edx, (pnx_sp0_src - 0x38u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));
                         xi_st32(pnx_sp0 + (-44), (uint32_t)(0x80808080u));
                         t8 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
@@ -103,7 +103,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x44u);
                         xi_st32(pnx_sp0 + (-60), (uint32_t)(t10));
                         xi_st32(pnx_sp0 + (-64), (uint32_t)(esi));
                         *out_edx = t9;
-                        (CTkItemData_CTkItemData_do_GetItemDataMenber(XI_CAST(struct CTkItemData *, (XI_GLOBAL(uint32_t, 0x10621808u))), esi, t10, t9, 0x3f800000u, t8, 0x80808080u, 0u, eax, ebp, ebx, 0u, edx, (pnx_esp - 0x20u), out_eax), (*out_eax));
+                        CTkItemData_CTkItemData_do_GetItemDataMenber(XI_CAST(struct CTkItemData *, (XI_GLOBAL(uint32_t, 0x10621808u))), 0x3f800000u, t8, 0x80808080u, 0u, esi, t10, t9, eax, ebp, ebx, 0u, edx, (pnx_sp0_src - 0x44u), out_eax);
                         t11 = (*out_edx);
                         edx = t11;
                         loc_10 = xi_ld32(pnx_sp0 + (-16));
@@ -116,7 +116,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x44u);
         {
             xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
             pnx_esp = pnx_sp0_src - 0x24u;
-            (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+            CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             xi_st32(pnx_sp0 + (-40), (uint32_t)(1u));
             t3 = xi_ld32(pnx_sp0 + (-6)) + 8u;
             xi_st32(pnx_sp0 + (-44), (uint32_t)(t3));
@@ -126,7 +126,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x44u);
             xi_st32(pnx_sp0 + (-52), (uint32_t)(t5));
             *out_eax = t5;
             *out_edx = t4;
-            t6 = CTkMoney_DrawMoneyStringRA(t5, t4, t3, 1u, ebp, ebx, 0u, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t6 = CTkMoney_DrawMoneyStringRA(1u, t5, t4, t3, ebp, ebx, 0u, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t7 = (*out_edx);
             edx = t7;
             ebp = t6;
@@ -160,7 +160,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x44u);
             *out_eax = eax;
             *out_edx = t12;
             pnx_esp = pnx_sp0_src - 0x24u;
-            t16 = YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, (*out_ecx)), t15, eax, t14, t13, t12, eax, ebp, ebx, in_edi, esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, (pnx_esp - 0x18u), t15, eax, t14, t13, t12, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t16 = YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, (*out_ecx)), t13, eax, t14, t13, t12, eax, ebp, ebx, in_edi, esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, (pnx_sp0_src - 0x34u), t15, eax, t14, t13, t12, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t17 = (*out_edx);
             eax = t16;
             edx = t17;
@@ -169,7 +169,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x44u);
     *out_ebx = in_ebx;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_1013903a: ;
     esi = loc_10;
     goto L_1013903e;

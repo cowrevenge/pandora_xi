@@ -38,7 +38,7 @@ extern void sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a(ui
 extern void sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints(sp, ...) (sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints)(__VA_ARGS__)
 #endif
-void sqshSuQuadMeshSubdivide(uint32_t param_1, uint32_t param_2, uintptr_t param_3, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqshSuQuadMeshSubdivide(struct o_102b38d0_0 *param_1, uint32_t param_2, uintptr_t param_3, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -46,21 +46,21 @@ void sqshSuQuadMeshSubdivide(uint32_t param_1, uint32_t param_2, uintptr_t param
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     *out_eax = param_3;
     if (param_3 == 1)
     {
-        *out_eax = (sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a(-12, 0x0u, 0u, param_1, param_2, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, param_1), (uint32_t)(*out_eax));
+        *out_eax = (sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a(-12, 0x0u, (uintptr_t)param_1, param_2, param_2, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)param_1, param_2), (uint32_t)(*out_eax));
         return;
     }
     if (param_3 == 2)
     {
-        *out_eax = (sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints(-12, 0x0u, 0u, param_1, param_2, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_sf, in_zf, in_ebp, in_ebx, in_edi, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, param_1), (uint32_t)(*out_eax));
+        *out_eax = (sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints(-12, 0x0u, (uintptr_t)param_1, param_2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_sf, in_zf, in_ebp, in_ebx, in_edi, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)param_1, param_2), (uint32_t)(*out_eax));
         return;
     }
     *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
-    *out_eax = sq_debug_printf(-8, (uintptr_t)(&g_103c2468), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103c2468));
+    *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103c2468), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103c2468));
     return;
 }
 
@@ -69,4 +69,4 @@ void sqshSuQuadMeshSubdivide(uint32_t param_1, uint32_t param_2, uintptr_t param
 #undef sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqshSuQuadMeshSubdivide(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a10) sqshSuQuadMeshSubdivide((a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define sqshSuQuadMeshSubdivide(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a10) sqshSuQuadMeshSubdivide((struct o_102b38d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

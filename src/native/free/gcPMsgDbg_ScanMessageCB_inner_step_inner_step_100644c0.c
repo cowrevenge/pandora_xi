@@ -29,7 +29,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step_inner_step(uint32_t *self, uintptr_t arg
     else
     {
         eax = *self;
-        *out_eax = (XI_AT(-8) operator_delete(eax, out_eax, out_ecx));
+        *out_eax = (XI_AT(-20) operator_delete(eax, out_eax, out_ecx));
         t1 = (uint32_t)(*out_ecx);
         t2 = (*out_edx);
         ecx = t1;
@@ -64,7 +64,7 @@ void gcPMsgDbg_ScanMessageCB_inner_step_inner_step(uint32_t *self, uintptr_t arg
             break;
         }
     }
-    t3 = (uint32_t)(XI_AT(-28) Allocator_Generic(XI_ROOM(~((uint32_t)ecx)), out_eax, out_ecx, out_edx));
+    t3 = (uint32_t)(XI_AT(-20) Allocator_Generic(XI_ROOM(~((uint32_t)ecx)), out_eax, out_ecx, out_edx));
     *self = t3;
     if (t3 != 0u)
     {

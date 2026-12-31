@@ -18,7 +18,7 @@ void CTkInspect_dtor(struct o_101333c0_0 *self, uint32_t in_edx, uintptr_t *out_
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    self->f_0 = (struct o_n7521 *)c_103337e0;
+    self->f_0 = (struct o_101315c0_v9 *)c_103337e0;
     if (g_105781b4 == 0)
     {
         eax = (uintptr_t)g_105781b4;
@@ -28,7 +28,7 @@ void CTkInspect_dtor(struct o_101333c0_0 *self, uint32_t in_edx, uintptr_t *out_
     {
         eax = (uintptr_t)g_105781b4;
         *out_eax = eax;
-        t1 = (uint32_t)(XI_AT(-8) operator_delete(eax, out_eax, &pnx_callee_ecx));
+        t1 = (uint32_t)(XI_AT(-12) operator_delete(eax, out_eax, &pnx_callee_ecx));
         t2 = (uint32_t)(*out_edx);
         g_105781b4 = 0;
         eax = t1;

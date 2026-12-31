@@ -24,7 +24,7 @@ uint32_t eax;
     if ((int32_t)arg1 >= 40) goto L_101a2dec;
     t1 = (uint32_t)((int32_t)(xi_ld32(self + (7612)) - (uint32_t)((int32_t)xi_ld32(self + (7612)) >> 0x1fu)) >> 1u);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (FsMacroContainer_incrementPage((unsigned char *)(uintptr_t)(uintptr_t)(self), t1, 0x103d3c84u, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
+    (FsMacroContainer_incrementPage((unsigned char *)(uintptr_t)(uintptr_t)(self), t1, 0x103d3c84u, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
     xi_st8(self + (9055), (uint8_t)(1u));
     edi = 0u;
 L_101a2d70: ;

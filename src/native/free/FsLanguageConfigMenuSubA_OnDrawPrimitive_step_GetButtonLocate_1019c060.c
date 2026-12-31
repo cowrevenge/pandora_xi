@@ -24,13 +24,13 @@ void FsLanguageConfigMenuSubA_OnDrawPrimitive_step_GetButtonLocate(unsigned char
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_edi = 0u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), arg1, 1u, 1u, in_ebx, 0u, in_edx, (pnx_esp - 0x14u), &pnx_callee_edx), 0u);
+    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(self + (8))), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), arg1, 1u, in_ebx, 0u, in_edx, (pnx_sp0_src - 0x24u), &pnx_callee_edx), 0u);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x80808080u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x25u));
-    (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, xi_ld32(self + (20))), 0x25u, 4u, 0x80808080u, 0u, 0u, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x18u), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
+    YmMenuShape_Draw(0u, XI_CAST(unsigned char *, xi_ld32(self + (20))), 0u, 0x25u, 4u, 0x80808080u, 0u, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x28u), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     *out_edi = in_edi;
     return;
 }

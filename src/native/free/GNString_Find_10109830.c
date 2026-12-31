@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "GNString_Find_10109830.h"
 
-uintptr_t GNString_Find(struct o_101093f0_0 *self, uint32_t arg1, uintptr_t in_edx)
+uintptr_t GNString_Find(struct o_10109830_0 *self, uint32_t arg1, uintptr_t in_edx)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -16,7 +16,7 @@ uintptr_t GNString_Find(struct o_101093f0_0 *self, uint32_t arg1, uintptr_t in_e
     else
     {
         eax = self->f_4;
-        ecx = ((struct o_101093f0_v1 *)eax)->f_4;
+        ecx = ((struct o_1000be50_v51 *)eax)->f_4;
     }
     if ((*((uint8_t *)ecx)) == 0u)
     {
@@ -32,21 +32,21 @@ L_1010984b:;
     }
     if (((int8_t)edx) < 0)
     {
-        if (((struct o_10064440_v2 *)ecx)[1].f_0 == 0u)
+        if (((struct o_100b25f0_v323 *)ecx)->f_1 == 0u)
         {
-            edx = (edx & 0xffffff00u) | ((struct o_10064440_v2 *)ecx)[1].f_0;
+            edx = (edx & 0xffffff00u) | ((struct o_100b25f0_v323 *)ecx)->f_1;
         }
         else
         {
-            edx = (edx & 0xffffff00u) | ((struct o_10064440_v2 *)ecx)[1].f_0;
-            ecx = (uintptr_t)((((struct o_10064440_v2 *)ecx) + (1)));
+            edx = (edx & 0xffffff00u) | ((struct o_100b25f0_v323 *)ecx)->f_1;
+            ecx = (uintptr_t)(&((struct o_100b25f0_v323 *)ecx)->f_1);
             esi = esi + 1u;
         }
     }
-    if (((struct o_10064440_v2 *)ecx)[1].f_0 != 0u)
+    if (((struct o_100b25f0_v323 *)ecx)->f_1 != 0u)
     {
-        edx = (edx & 0xffffff00u) | ((struct o_10064440_v2 *)ecx)[1].f_0;
-        ecx = (uintptr_t)((((struct o_10064440_v2 *)ecx) + (1)));
+        edx = (edx & 0xffffff00u) | ((struct o_100b25f0_v323 *)ecx)->f_1;
+        ecx = (uintptr_t)(&((struct o_100b25f0_v323 *)ecx)->f_1);
         esi = esi + 1u;
         goto L_1010984b;
     }
@@ -58,4 +58,4 @@ L_1010986d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GNString_Find(a0, a1, a2) ((uint32_t)(uintptr_t)GNString_Find((struct o_101093f0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2)))
+#define GNString_Find(a0, a1, a2) ((uint32_t)(uintptr_t)GNString_Find((struct o_10109830_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2)))

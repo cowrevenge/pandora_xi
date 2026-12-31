@@ -5,8 +5,8 @@
 void SqConnector_forward_indirect(void *self, uintptr_t in_edx, uintptr_t arg_0x4)
 {
     XI_ENTER
-    struct o_10049520_v14 *t1;
-    t1 = ((struct o_10049520_v14 *)arg_0x4);
+    struct o_100446a0_v307 *t1;
+    t1 = ((struct o_100446a0_v307 *)arg_0x4);
     arg_0x4 = (uintptr_t)t1;
     XI_CALL_AT(0, (uintptr_t)t1->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)self, (uintptr_t)in_edx);
     return;

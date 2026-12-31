@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkMenuButton_set_state_10119d80.h"
 
-void CTkMenuButton_set_state(struct o_10119d80_0 *param_1, uintptr_t param_2)
+void CTkMenuButton_set_state(struct o_10067950_0 *param_1, uintptr_t param_2)
 {
     if (param_1->f_8 != param_2)
     {
@@ -13,4 +13,4 @@ void CTkMenuButton_set_state(struct o_10119d80_0 *param_1, uintptr_t param_2)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuButton_set_state(a0, a1) CTkMenuButton_set_state((struct o_10119d80_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define CTkMenuButton_set_state(a0, a1) CTkMenuButton_set_state((struct o_10067950_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

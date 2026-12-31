@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_switch_routine_102a83a0.h"
 
-void game_switch_routine(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t *out_edx)
+uint32_t game_switch_routine(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t ecx;
@@ -38,7 +38,7 @@ L_102a83c7: ;
     case 0x102a845au: goto L_102a845a;
     default: XI_TRAP(0x102a83ccu, "switch");
     }
-    return;
+    return 0;
 L_102a83d3: ;
     if ((int32_t)(esi - 4u) <= 0)
     {
@@ -93,5 +93,5 @@ L_102a845a: ;
     eax = eax - (uint16_t)edx;
 L_102a846d: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

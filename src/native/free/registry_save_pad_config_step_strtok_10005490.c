@@ -14,7 +14,7 @@ void registry_save_pad_config_step_strtok(uint32_t pnx_entry, uintptr_t arg1, ui
 #define l_1f (*(uint8_t *)(uintptr_t)(xi_my + (-31)))
 #define l_1e (*(uint8_t *)(uintptr_t)(xi_my + (-30)))
 #define l_1d (*(uint8_t *)(uintptr_t)(xi_my + (-29)))
-#define l_1c (*(struct o_n8337 *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_n16679 *)(uintptr_t)(xi_my + (-28)))
 #define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
@@ -27,7 +27,7 @@ void registry_save_pad_config_step_strtok(uint32_t pnx_entry, uintptr_t arg1, ui
     uint8_t l_1f;
     uint8_t l_1e;
     uint8_t l_1d;
-    struct o_n8337 l_1c;
+    struct o_n16679 l_1c;
     uintptr_t l_14;
     uintptr_t l_10;
     uintptr_t l_c;

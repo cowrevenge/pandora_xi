@@ -25,7 +25,7 @@ void Cell_DrawWithDefaultBlend(struct o_1011f2d0_0 *param_1, uintptr_t *out_eax,
     *out_edx = 0u;
     *out_eax = 0u;
     *out_edx = 0u;
-    (Cell_DrawQuadBlended(-24, (uintptr_t)param_1, (uintptr_t)(&param_1->p_50), param_1->f_2d, param_1->f_2e, param_1->f_2f, param_1->f_30, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    (Cell_DrawQuadBlended(-24, (uintptr_t)param_1, param_1->f_2f, param_1->f_30, (uintptr_t)(&param_1->p_50), param_1->f_2d, param_1->f_2e, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     return;
 }
 

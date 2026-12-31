@@ -8,13 +8,13 @@ void send_mailbox_command(struct o_10145bc0_0 *param_1, uintptr_t *out_eax, uint
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    if (param_1->f_14 == 0)
+    if (param_1->a_0[0].f_14 == 0)
     {
         *out_eax = XI_CALL_AT(0, (uintptr_t)c_10080dc0, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)(*out_ecx), (uintptr_t)(*out_edx), 2u, (uintptr_t)(&g_1037165c), (uintptr_t)0u);
     }
     else
     {
-        if (param_1->f_14 == 1)
+        if (param_1->a_0[0].f_14 == 1)
         {
             *out_eax = (XI_AT(-8) SendReq_Post_Delivery_Control(14u, &pnx_callee_eax, &pnx_callee_ecx));
             return;

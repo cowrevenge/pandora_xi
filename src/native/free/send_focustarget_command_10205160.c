@@ -49,7 +49,7 @@ uint32_t eax = in_eax;
             xi_st32(pnx_sp0 + (-76), (uint32_t)(t1));
             *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x60u);
-            t2 = YkPartyListBase_IsParty(t1, 1u, 0u, t1, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+            t2 = YkPartyListBase_IsParty(t1, 1u, 0u, t1, (pnx_sp0_src - 0x50u), (uint32_t *)(uintptr_t)(out_edx));
             t3 = (*out_edx);
             if ((uint8_t)t2 == 0u)
             {

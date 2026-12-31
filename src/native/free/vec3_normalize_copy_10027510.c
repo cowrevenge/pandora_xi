@@ -13,13 +13,13 @@ uint32_t vec3_normalize_copy(uintptr_t arg0, uintptr_t arg1, uint32_t eax, uint3
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     *out_eax = arg1;
     *out_esi = arg0;
     l_4 = saved_esi;
     *out_eax = VCalibrate2_fn_10026eb0((struct o_10026eb0_0 *)arg0, (struct o_10026eb0_1 *)arg1, out_eax, &pnx_callee_edx);
-    *out_eax = YmCameraManager_fn_100274b0((struct o_1001e7d0_1 *)in_esi, (*out_eax), 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    *out_eax = YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)in_esi, (*out_eax), 0u, pnx_callee_st, &pnx_callee_top, 0u);
     *out_esi = saved_esi;
     return (uint32_t)(*out_eax);
     return eax;

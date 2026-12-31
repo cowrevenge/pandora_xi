@@ -93,7 +93,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
     uintptr_t t2;
     uintptr_t t20;
     uintptr_t t21;
-    struct o_100f5d10_12 *t22;
+    struct o_100f5250_12 *t22;
     uintptr_t t23;
     uintptr_t t24;
     uint32_t t25;
@@ -457,7 +457,7 @@ E_100f5d97:;
         l_64 = ebx;
         *out_eax = eax;
         *out_edx = edx;
-        t22 = ((struct o_100f5d10_12 *)gcFriendRefGet(ebx));
+        t22 = ((struct o_100f5250_12 *)gcFriendRefGet(ebx));
         t23 = (*out_ecx);
         t24 = (*out_edx);
         if (t22 == 0)
@@ -487,15 +487,15 @@ E_100f5d97:;
                 else
                 {
                 E_100f5ddf:;
-                    if (!(((struct o_100f5d10_v265 *)esi)->f_98 & 1u))
+                    if (!(((struct o_100f5250_v327 *)esi)->f_98 & 1u))
                     {
-                        eax = ((struct o_100f5d10_v265 *)esi)->f_98 & 1u;
-                        ecx = ((struct o_100f5d10_v265 *)esi)->f_9c;
+                        eax = ((struct o_100f5250_v327 *)esi)->f_98 & 1u;
+                        ecx = ((struct o_100f5250_v327 *)esi)->f_9c;
                         edx = 0u;
                     }
                     else
                     {
-                        ecx = ((struct o_100f5d10_v265 *)esi)->f_9c;
+                        ecx = ((struct o_100f5250_v327 *)esi)->f_9c;
                     E_100f5df4:;
                         if ((((uint32_t)ecx >> 0xdu) & 0x3fu) != ((uint8_t)l_c))
                         {

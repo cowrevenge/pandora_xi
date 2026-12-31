@@ -26,7 +26,7 @@ uint32_t eax = in_eax;
         else
         {
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t1 = SqdfShape_Create(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), out_edx);
+            t1 = SqdfShape_Create(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, 0u, edx, 0u, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), out_edx);
             xi_st32(XI_PTR(unsigned char *, arg1) + (36), (uint32_t)(t1));
             xi_st32(XI_PTR(unsigned char *, t1) + (20), (uint32_t)(arg7));
             xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (36))) + (40), (uint32_t)(arg2));

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "free_CxxRestoreUnhandledExceptionFilter_10320a3b_10320a3b.h"
 
-void free_CxxRestoreUnhandledExceptionFilter_10320a3b(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t free_CxxRestoreUnhandledExceptionFilter_10320a3b(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uint32_t edx;
@@ -25,8 +25,8 @@ E_10320a3b:;
     edx = t2;
 E_10320a47:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_CxxRestoreUnhandledExceptionFilter_10320a3b(a0, a1, a2, a3) free_CxxRestoreUnhandledExceptionFilter_10320a3b(((a0) == 0x10320a47u ? 1u : 0u), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define free_CxxRestoreUnhandledExceptionFilter_10320a3b(a0, a1, a2, a3) ((uint32_t)(uintptr_t)free_CxxRestoreUnhandledExceptionFilter_10320a3b(((a0) == 0x10320a47u ? 1u : 0u), (a1), (a2), (uintptr_t *)(uintptr_t)(a3)))

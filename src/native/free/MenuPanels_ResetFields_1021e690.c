@@ -4,13 +4,13 @@
 
 void MenuPanels_ResetFields(struct o_1021e690_0 *param_1)
 {
-    param_1->a_0[0].f_0 = (uintptr_t)c_1033bf54;
-    param_1->a_0[1].f_0 = 0;
-    param_1->a_0[2].f_0 = 0;
-    param_1->a_0[3].f_0 = 0;
-    param_1->a_0[4].f_0 = 0;
-    param_1->a_0[5].f_0 = 0;
-    param_1->a_0[6].f_0 = 0;
+    param_1->f_0 = (uintptr_t)c_1033bf54;
+    param_1->f_4 = 0;
+    param_1->f_8 = 0;
+    param_1->f_c = 0;
+    param_1->f_10 = 0;
+    param_1->f_14 = 0;
+    param_1->f_18 = 0;
     return;
 }
 

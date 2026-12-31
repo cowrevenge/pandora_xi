@@ -22,7 +22,7 @@ void free_ld12tod_10323837(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = ((uint32_t)free_ld12cvt_103236cb(-16, param_1, param_2, (uintptr_t)(&g_103d3778), 0u, 0u, (*out_edx), 0u, param_1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = ((uint32_t)free_ld12cvt_103236cb(-16, param_2, param_1, (uintptr_t)(&g_103d3778), 0u, 0u, (*out_edx), 0u, param_1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
 }
 

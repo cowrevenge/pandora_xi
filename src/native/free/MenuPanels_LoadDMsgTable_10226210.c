@@ -64,7 +64,7 @@ extern uintptr_t DmsgText_Assign(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 extern uintptr_t Scene_GetTableValue(uintptr_t, uintptr_t, uintptr_t *);
 #define Scene_GetTableValue(sp, ...) (Scene_GetTableValue)(__VA_ARGS__)
 #endif
-void MenuPanels_LoadDMsgTable(struct o_10226210_0 *self, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t MenuPanels_LoadDMsgTable(struct o_102239c0_0 *self, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -72,7 +72,7 @@ void MenuPanels_LoadDMsgTable(struct o_10226210_0 *self, uint32_t in_ebx, uint32
     uintptr_t pnx_callee_esi = 0u;
     uint32_t cf;
     uintptr_t eax = (*out_eax);
-    uintptr_t ebp;
+    struct o_10004f10_18 *ebp;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx = in_edx;
@@ -94,15 +94,15 @@ void MenuPanels_LoadDMsgTable(struct o_10226210_0 *self, uint32_t in_ebx, uint32
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uintptr_t t7;
+    struct o_10004f10_18 *t7;
     uint32_t t8;
     uintptr_t t9;
-    t1 = Scene_GetTableValue(-8, 0x61u, in_edx, out_edx);
+    t1 = Scene_GetTableValue(-24, 0x61u, in_edx, out_edx);
     t2 = (uint32_t)(*out_edx);
     *out_ebx = (uintptr_t)self;
     *out_edx = t2;
     t3 = g_10662dcc;
-    t4 = FileMng_ResolveOrExit(-8, 0x0u, t3, t1, eax, edx, esi, out_ecx, out_edx, &pnx_callee_esi);
+    t4 = FileMng_ResolveOrExit(-24, 0x0u, t3, t1, eax, edx, esi, out_ecx, out_edx, &pnx_callee_esi);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (((int32_t)t4) < 0)
@@ -117,12 +117,12 @@ void MenuPanels_LoadDMsgTable(struct o_10226210_0 *self, uint32_t in_ebx, uint32
         esi = t1;
         edi = t4;
         *out_eax = eax;
-        t7 = (XI_AT(-32) Allocator_Generic(XI_ROOM(edi), out_eax, out_ecx, out_edx));
+        t7 = ((struct o_10004f10_18 *)(XI_AT(-24) Allocator_Generic(XI_ROOM(edi), out_eax, out_ecx, out_edx)));
         t8 = (uint32_t)(*out_edx);
         *out_ebx = (uintptr_t)self;
         *out_edx = t8;
         t9 = g_10662dcc;
-        t10 = TextInputFiles_ForwardOrExit(-28, 0x0u, t9, esi, t7, edi, 0u, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi);
+        t10 = TextInputFiles_ForwardOrExit(-36, 0x0u, t9, 0u, esi, (uintptr_t)t7, edi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi);
         t11 = (*out_ecx);
         t12 = (*out_edx);
         if (((int32_t)t10) < 0)
@@ -140,36 +140,36 @@ void MenuPanels_LoadDMsgTable(struct o_10226210_0 *self, uint32_t in_ebx, uint32
             t13 = (DmsgText_GetDMsgTable(out_eax), (*out_eax));
             t14 = (*out_edx);
             eax = t13;
-            ecx = ebp;
+            ecx = (uintptr_t)ebp;
             edx = t14;
             esi = t13;
         L_1022625c:;
-            if (((struct o_10065910_v9 *)ecx)->f_0 != ((struct o_10065910_v9 *)esi)->f_0)
+            if (((struct o_100024f0_v25 *)ecx)->f_0 != ((struct o_100024f0_v25 *)esi)->f_0)
             {
-                eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_0;
-                edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_0;
-                cf = ((struct o_10065910_v9 *)ecx)->f_0 < ((struct o_10065910_v9 *)esi)->f_0;
+                eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_0;
+                edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_0;
+                cf = ((struct o_100024f0_v25 *)ecx)->f_0 < ((struct o_100024f0_v25 *)esi)->f_0;
                 goto L_10226280;
             }
-            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_0;
-            edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_0;
+            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_0;
+            edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_0;
             if (((uint8_t)((uint32_t)eax)) == 0u)
             {
                 goto L_1022627c;
             }
-            if (((struct o_10065910_v9 *)ecx)->f_1 != ((struct o_10065910_v9 *)esi)->f_1)
+            if (((struct o_100024f0_v25 *)ecx)->f_1 != ((struct o_100024f0_v25 *)esi)->f_1)
             {
-                eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_1;
-                edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_1;
-                cf = ((struct o_10065910_v9 *)ecx)->f_1 < ((struct o_10065910_v9 *)esi)->f_1;
+                eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_1;
+                edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_1;
+                cf = ((struct o_100024f0_v25 *)ecx)->f_1 < ((struct o_100024f0_v25 *)esi)->f_1;
                 goto L_10226280;
             }
-            eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_1;
-            edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10065910_v9 *)ecx)->f_1;
+            eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_1;
+            edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100024f0_v25 *)ecx)->f_1;
             if (((uint8_t)eax) != 0u)
             {
-                ecx = (uintptr_t)((((struct o_10065910_v9 *)ecx) + (1)));
-                esi = (uintptr_t)((((struct o_10065910_v9 *)esi) + (1)));
+                ecx = (uintptr_t)((((struct o_100024f0_v25 *)ecx) + (1)));
+                esi = (uintptr_t)((((struct o_100024f0_v25 *)esi) + (1)));
                 goto L_1022625c;
             }
         L_1022627c:;
@@ -179,18 +179,18 @@ void MenuPanels_LoadDMsgTable(struct o_10226210_0 *self, uint32_t in_ebx, uint32
             {
                 *out_ebx = (uintptr_t)self;
                 *out_eax = (uint32_t)eax;
-                t15 = ((uint32_t)DmsgText_Assign(-28, (uintptr_t)self, ebp, edi, edx));
+                t15 = ((uint32_t)DmsgText_Assign(-28, (uintptr_t)self, (uintptr_t)ebp, edi, edx));
                 t16 = (*out_ecx);
                 t17 = (*out_edx);
                 t18 = Scene_GetTableValue(-24, 0x62u, t17, out_edx);
                 t19 = (uint32_t)(*out_edx);
-                t20 = YkCommon_Load(-24, (uintptr_t)(&self->p_10), t18, ebp, 0u, edi, edx, (uintptr_t)((struct o_10065910_v9 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_edx, &pnx_callee_esi, t18);
+                t20 = YkCommon_Load(-24, (uintptr_t)(&self->f_10), t18, (uintptr_t)ebp, 0u, edi, edx, (uintptr_t)((struct o_100024f0_v25 *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_edx, &pnx_callee_esi, t18);
                 eax = t20;
             }
         }
     }
     *out_ebx = in_ebx;
-    return;
+    return eax;
 L_10226280:;
     eax = ((-cf) + 1u) - cf;
     goto L_10226285;
@@ -203,4 +203,4 @@ L_10226280:;
 #undef Scene_GetTableValue
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_LoadDMsgTable(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) MenuPanels_LoadDMsgTable((struct o_10226210_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define MenuPanels_LoadDMsgTable(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a5) MenuPanels_LoadDMsgTable((struct o_102239c0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

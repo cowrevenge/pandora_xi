@@ -21,17 +21,17 @@ uintptr_t FDtSubSlot_FDtSubSlot_assign(struct o_10110bf0_0 *self, struct o_10110
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     if ((uintptr_t)self != (uintptr_t)arg1)
     {
         *out_edx = in_edx;
-        (FDtSubSlot_FDtSubSlot_read_members((struct o_1000be50_v51 *)self, (struct o_1000be50_v51 *)arg1), 0u);
+        (FDtSubSlot_FDtSubSlot_read_members((struct o_10112590_0 *)self, (struct o_1002c800_v10 *)arg1), 0u);
         t1 = (uint32_t)(*out_edx);
         t2 = arg1->f_8;
         self->f_8 = t2;
         *out_edx = t1;
-        GNString__shareData(-8, (uintptr_t)(&self->a_c[0]), (uintptr_t)(&arg1->p_c), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
+        GNString__shareData(-16, (uintptr_t)(&self->a_c[0]), (uintptr_t)(&arg1->p_c), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
         t3 = (uint32_t)(*out_edx);
         self->f_14 = (uint8_t)arg1->f_14;
     }

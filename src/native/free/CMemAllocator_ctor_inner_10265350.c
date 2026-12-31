@@ -1,26 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10265350.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10265350 */
+#define XI_TYPED
 #include "CMemAllocator_ctor_inner_10265350.h"
 #include "CBaseAllocator_ctor_10264bd0.h"
 
-void CMemAllocator_ctor_inner(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CMemAllocator_ctor_inner(struct o_10265350_0 *param_1, uint32_t param_2, uintptr_t param_3, struct o_102652e0_3 *param_4, struct o_102652e0_3 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_eax = param_4;
-*out_edx = param_2;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    CBaseAllocator_ctor(0u, XI_CAST(unsigned char *, 0u), in_esi, param_2, param_3, param_4, 1, 1, (*out_edx), in_esi, in_esi, (pnx_esp - 0x18u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (96), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103408fcu));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0x103408d0u));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_eax = (uintptr_t)param_4;
+    *out_edx = param_2;
+    *out_esi = (uint32_t)(*out_ecx);
+    (XI_AT(-28) CBaseAllocator_ctor(0u, (struct o_10264bd0_1 *)in_esi, 1, 1, param_2, param_3, (uintptr_t *)param_4, 1, (uint32_t)(*out_edx), (uintptr_t)in_esi, (struct o_10264bd0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    param_1->f_60 = 0;
+    param_1->f_0 = (uintptr_t)c_103408fc;
+    param_1->f_c = (struct o_100030c0_v5 *)c_103408d0;
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMemAllocator_ctor_inner(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) CMemAllocator_ctor_inner((struct o_10265350_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (struct o_102652e0_3 *)(uintptr_t)(a3), (struct o_102652e0_3 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

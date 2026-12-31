@@ -160,7 +160,7 @@ E_10317cf1:
     t19 = (XI_GLOBAL(uint32_t, 0x103d0734u));
     pnx_esp = pnx_sp0_src - 0x0u;
 
-    (fn_10312eed(XI_CAST(unsigned char *, ecx), t19, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    fn_10312eed(XI_CAST(unsigned char *, ecx), t19, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     loc_4 = t19;
 E_10317cfc:
     t20 = (XI_GLOBAL(uint32_t, 0x103d0734u));

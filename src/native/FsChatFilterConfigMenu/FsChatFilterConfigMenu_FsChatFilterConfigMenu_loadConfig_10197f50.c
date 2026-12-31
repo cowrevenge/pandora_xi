@@ -7,16 +7,16 @@ void FsChatFilterConfigMenu_FsChatFilterConfigMenu_loadConfig(struct o_10197f50_
 {
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t uVar1;
-    uVar1 = (config_get_value(50u, out_eax, out_ecx, out_edx), (*out_eax));
-    param_1->a_1c[5].a_0[0].f_0 = uVar1;
-    uVar1 = (config_get_value(51u, out_eax, out_ecx, out_edx), (*out_eax));
-    param_1->a_1c[6].a_0[0].f_0 = uVar1;
-    uVar1 = (config_get_value(52u, out_eax, out_ecx, out_edx), (*out_eax));
-    param_1->a_1c[7].a_0[0].f_0 = uVar1;
-    uVar1 = (config_get_value(53u, out_eax, out_ecx, out_edx), (*out_eax));
-    param_1->a_1c[8].a_0[0].f_0 = uVar1;
-    uVar1 = (config_get_value(71u, out_eax, out_ecx, out_edx), (*out_eax));
-    param_1->a_1c[9].a_0[0].f_0 = uVar1;
+    uVar1 = (config_get_value(50u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    param_1->a_1c[5] = uVar1;
+    uVar1 = (config_get_value(51u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    param_1->a_1c[6] = uVar1;
+    uVar1 = (config_get_value(52u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    param_1->a_1c[7] = uVar1;
+    uVar1 = (config_get_value(53u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    param_1->a_1c[8] = uVar1;
+    uVar1 = (config_get_value(71u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    param_1->a_1c[9] = uVar1;
     *out_eax = 0x37;
     return;
 }

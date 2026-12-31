@@ -144,7 +144,7 @@ E_101150d3:
     *out_edx = edx;
     t3 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     pnx_esp = pnx_sp0_src - 0xcu;
-    t4 = (TextInputFiles_FileMngSubmitPathKind3(t3, 0x1036c158u, 0x104e1720u, 0x104e1720u, 2u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (TextInputFiles_FileMngSubmitPathKind3(t3, 0x1036c158u, 0x1036c158u, 0x104e1720u, 2u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if ((int32_t)t4 <= 0)
@@ -190,7 +190,7 @@ E_1011510e:
     *out_edx = t8;
     t10 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     pnx_esp = pnx_sp0_src - 0xcu;
-    t11 = (TextInputFiles_FileMngQueuePathKind3(t10, 0x1036c168u, 0x104e1722u, 0x104e1722u, t9, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (TextInputFiles_FileMngQueuePathKind3(t10, 0x1036c168u, 0x1036c168u, 0x104e1722u, t9, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if ((int32_t)t11 <= 0)
@@ -238,7 +238,7 @@ E_101151a3:
     *out_edx = edx;
     t16 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     pnx_esp = pnx_sp0_src - 0xcu;
-    t17 = (TextInputFiles_FileMngQueuePathKind3(t16, 0x1036c168u, loc_1c, loc_1c, loc_18, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (TextInputFiles_FileMngQueuePathKind3(t16, 0x1036c168u, 0x1036c168u, loc_1c, loc_18, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t18 = (*out_ecx);
     t19 = (*out_edx);
     if ((int32_t)t17 <= 0)

@@ -65,12 +65,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = (uint32_t)(int16_t)edi;
     *out_edx = t2;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t4 = (mojishadow((uint32_t)(int16_t)edi, t3, t1, 0u, 0x804060a0u, (pnx_esp - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t4 = (mojishadow((uint32_t)(int16_t)edi, t3, t1, 0u, 0x804060a0u, (pnx_sp0_src - 0x2cu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     *out_edx = t6;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t7 = menu_cnqframe_fn_101ca4e0(XI_CAST(struct menu_cnqframe *, t5), t1, in_esi, (pnx_esp - 0x8u), t1, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = menu_cnqframe_fn_101ca4e0(XI_CAST(struct menu_cnqframe *, t5), t1, in_esi, (pnx_sp0_src - 0x30u), t1, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     eax = t7;
     edx = t8;
@@ -78,7 +78,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_101ff361: ;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t9 = CTkMenuMng_IsDrawWindow(XI_CAST(unsigned char *, 0x10621838u), 0x103798e0u, edi, edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t9 = CTkMenuMng_IsDrawWindow(XI_CAST(unsigned char *, 0x10621838u), 0x103798e0u, edi, edx, in_esi, (pnx_sp0_src - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((uint8_t)t9 == 0u)
     {
         eax = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1062193cu))) + (50));
@@ -97,11 +97,11 @@ L_101ff361: ;
     }
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t10 = XiTextInputContext_getDisplayStringLen(0u, XI_CAST(unsigned char *, xi_ld32(self + (28))), in_esi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_esi);
+    t10 = XiTextInputContext_getDisplayStringLen(0u, XI_CAST(unsigned char *, xi_ld32(self + (28))), in_esi, in_esi, (pnx_sp0_src - 0x1cu), out_eax, &pnx_callee_esi);
     t11 = (*out_edx);
     *out_edx = t11;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t12 = XiTextInputContext_getDisplayString(0u, XI_CAST(unsigned char *, xi_ld32(self + (28))), in_esi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_esi);
+    t12 = XiTextInputContext_getDisplayString(0u, XI_CAST(unsigned char *, xi_ld32(self + (28))), in_esi, in_esi, (pnx_sp0_src - 0x20u), out_eax, &pnx_callee_esi);
     t13 = (*out_edx);
     *out_edx = t13;
     pnx_esp = pnx_sp0_src - 0x1cu;

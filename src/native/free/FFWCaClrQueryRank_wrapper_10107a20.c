@@ -2,8 +2,14 @@
 #define XI_TYPED
 #include "FFWCaClrQueryRank_wrapper_10107a20.h"
 #include "FFWCaClrQueryRank_101079a0.h"
-#include "FFWCaClrQueryRank_wrapper_inner_step_10107a60.h"
 
+/* not converted yet: FFWCaClrQueryRank_wrapper_inner_step */
+#ifdef XI_JUDGE32
+#include "FFWCaClrQueryRank_wrapper_inner_step_10107a60.h"
+#define FFWCaClrQueryRank_wrapper_inner_step(a0, a1, a2, a3, a4) (FFWCaClrQueryRank_wrapper_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+extern void FFWCaClrQueryRank_wrapper_inner_step(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
 uint32_t FFWCaClrQueryRank_wrapper(uint32_t arg4, struct o_10107a20_1 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t eax;
@@ -28,7 +34,7 @@ uint32_t FFWCaClrQueryRank_wrapper(uint32_t arg4, struct o_10107a20_1 *arg1, uin
     eax = (uint32_t)t1;
     ecx = t2;
     *out_eax = eax;
-    t4 = (FFWCaClrQueryRank_wrapper_inner_step((struct o_10107720_0 *)arg1, arg4, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+    t4 = (FFWCaClrQueryRank_wrapper_inner_step((uintptr_t)arg1, arg4, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     t5 = (uint32_t)(*out_edx);
     if (t4 == 0u)
     {
@@ -43,6 +49,8 @@ L_10107a55:;
     return 0u;
     return eax;
 }
+
+#undef FFWCaClrQueryRank_wrapper_inner_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FFWCaClrQueryRank_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8) FFWCaClrQueryRank_wrapper((a0), (struct o_10107a20_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

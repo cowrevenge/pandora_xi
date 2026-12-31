@@ -64,7 +64,7 @@ L_102f67b0: ;
     t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (4)) + xi_ld32(XI_PTR(unsigned char *, eax) + (8)) + 0x10u;
     t6 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     pnx_esp = pnx_sp0_src - 0x10u;
-    *out_eax = (D3DX_jpeg_free_large(arg1, eax, (pnx_esp - 0xcu), &pnx_callee_ecx), 0u);
+    *out_eax = (D3DX_jpeg_free_large(arg1, eax, (pnx_sp0_src - 0x20u), &pnx_callee_ecx), 0u);
     xi_st32(XI_PTR(unsigned char *, esi) + (72), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (72)) - t5));
     if (t6 != 0u)
     {

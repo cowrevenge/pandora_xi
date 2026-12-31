@@ -23,7 +23,7 @@ L_1022820d: ;
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = MenuPanels_ConstructBuffersAt8_shared_step(XI_CAST(unsigned char *, esi), eax, edx, (pnx_esp - 0x4u));
+    t1 = MenuPanels_ConstructBuffersAt8_shared_step(XI_CAST(unsigned char *, esi), eax, edx, (pnx_sp0_src - 0x10u));
     t2 = (*out_edx);
     if (edi != 1u)
     {

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CIwHnYesNo_OnInitialUpdatePrimitive_10164a60.h"
 
-void CIwHnYesNo_OnInitialUpdatePrimitive(struct o_10164a60_0 *self, uintptr_t *out_edx)
+uint32_t CIwHnYesNo_OnInitialUpdatePrimitive(struct o_10164a60_0 *self, uintptr_t *out_edx)
 {
     uint32_t t1;
     struct o_10164a60_v1 *t2;
@@ -18,7 +18,7 @@ void CIwHnYesNo_OnInitialUpdatePrimitive(struct o_10164a60_0 *self, uintptr_t *o
     t2->f_86 = (uint8_t)0u;
     self->f_8->f_84 = (uint8_t)0u;
     *out_edx = (uintptr_t)t2;
-    return;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

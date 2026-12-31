@@ -1,18 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10139a00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10139a00 */
+#define XI_TYPED
 #include "CTkHandOver_CTkHandOver_OnRecvRequest_10139a00.h"
+
+/* not converted yet: CTkHandOver_HandOverCancel */
+#ifdef XI_JUDGE32
 #include "CTkHandOver_HandOverCancel_10139e10.h"
-
-void CTkHandOver_CTkHandOver_OnRecvRequest(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
+#ifdef XI_STACK
+#define CTkHandOver_HandOverCancel(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(CTkHandOver_HandOverCancel)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3)))
+#else
+#define CTkHandOver_HandOverCancel(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(CTkHandOver_HandOverCancel)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
+#endif
+#else
+extern uintptr_t CTkHandOver_HandOverCancel(uintptr_t, uintptr_t, uintptr_t *);
+#define CTkHandOver_HandOverCancel(sp, ...) (CTkHandOver_HandOverCancel)(__VA_ARGS__)
+#endif
+void CTkHandOver_CTkHandOver_OnRecvRequest(struct o_10139a00_0 *param_1, uint32_t param_2, uintptr_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) != 0) && ((param_2 & 0x838) != 0)) {
-        (CTkHandOver_HandOverCancel(XI_CAST(uint32_t *, param_1), in_eax, (pnx_esp - 0x4u), out_edx), 0u);
-      }
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    if ((param_1->a_0[0].f_8 != 0) && ((param_2 & 0x838) != 0))
+    {
+        (CTkHandOver_HandOverCancel(-4, (uintptr_t)param_1, in_eax, out_edx), 0u);
+    }
+    return;
 }
+
+#undef CTkHandOver_HandOverCancel
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkHandOver_CTkHandOver_OnRecvRequest(a0, a1, a2, a3, a4) (XI_SP(a3) CTkHandOver_CTkHandOver_OnRecvRequest((struct o_10139a00_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

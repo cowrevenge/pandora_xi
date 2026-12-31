@@ -4,7 +4,7 @@
 #include "D3DX_midct8x8llm_1030c4d7.h"
 #include "D3DX_pidct8x8llm_1030c075.h"
 
-void D3DX_jpeg_idct_islow(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t D3DX_jpeg_idct_islow(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -39,7 +39,7 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t6 = (D3DX_pidct8x8llm(0u, arg3, loc_a8, loc_a4, arg4, arg5, loc_98, eax, in_ebx, ecx, edx, (pnx_esp - 0x1cu), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+        t6 = (D3DX_pidct8x8llm(0u, arg4, arg5, loc_98, arg3, loc_a8, loc_a4, eax, in_ebx, ecx, edx, (pnx_sp0_src - 0xb0u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
@@ -55,11 +55,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x94u;
-        t4 = D3DX_midct8x8llm(arg3, loc_a8, loc_a4, arg4, arg5, loc_98, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x1cu));
+        t4 = D3DX_midct8x8llm(arg4, arg5, loc_98, arg3, loc_a8, loc_a4, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x1cu));
         t5 = (*out_edx);
         eax = t4;
         edx = t5;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

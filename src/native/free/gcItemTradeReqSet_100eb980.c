@@ -24,7 +24,7 @@ uint32_t gcItemTradeReqSet(void *self, uint32_t arg1, uint32_t arg2, uintptr_t *
         goto L_100eb99b;
     }
     *out_ecx = (uintptr_t)self;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x32u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, 0x32u, out_eax, out_ecx, &pnx_callee_edx, 0x32u, 0x32u, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, 0x32u, out_eax, out_ecx, &pnx_callee_edx, 0x32u, 0u, 0u);
     t2 = (*out_ecx);
     if (t1 != 0)
     {

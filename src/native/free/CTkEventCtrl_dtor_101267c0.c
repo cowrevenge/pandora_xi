@@ -92,7 +92,7 @@ L_101267d3: ;
         esi = xi_ld32(pnx_sp0 + (-16));
     }
     pnx_esp = pnx_sp0_src - 0x10u;
-    (CTkObList_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkObList_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self), (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = ebx;
     *out_esi = esi;
     return;

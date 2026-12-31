@@ -4,7 +4,7 @@
 
 void YkWndSearchMenuZoneSubA_OnCalc_get_global_helper(uintptr_t *out_eax)
 {
-    *out_eax = *(&g_10480aa8.f_c);
+    *out_eax = *((uint32_t *)&g_10480aa8.p_c);
     return;
 }
 

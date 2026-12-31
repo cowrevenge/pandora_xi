@@ -26,7 +26,7 @@ double d1;
     xi_stf32(pnx_sp0 + (-20), (float)((float)d2));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
-    sceVu0OuterProduct((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg1, arg2, (*out_edx), (pnx_esp - 0x10u), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    sceVu0OuterProduct((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg1, arg2, (*out_edx), (pnx_sp0_src - 0x28u), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));

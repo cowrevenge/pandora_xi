@@ -9,7 +9,7 @@ void SqopTrack_in_file_sqxfXformM(uintptr_t *out_eax, uintptr_t *out_ecx, uintpt
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     struct o_10289f50_v3 *uVar1;
-    uVar1 = ((XI_AT(-20) SqMem_AllocZeroed(1u, 92u, (uintptr_t)(&g_103b9728), 28u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_10289f50_v3 *)(*out_eax)));
+    uVar1 = ((XI_AT(-24) SqMem_AllocZeroed(1u, 92u, (uintptr_t)(&g_103b9728), 28u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_10289f50_v3 *)(*out_eax)));
     (SqxfXformM_Init(((void *)(*out_ecx)), (uintptr_t)uVar1, (uintptr_t)uVar1), 0u);
     *out_eax = (uintptr_t)uVar1;
     return;

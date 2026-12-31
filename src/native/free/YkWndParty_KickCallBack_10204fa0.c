@@ -3,7 +3,7 @@
 #include "YkWndParty_KickCallBack_10204fa0.h"
 #include "gcGroupStrike2Set_100e9220.h"
 
-void YkWndParty_KickCallBack(uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
+uint32_t YkWndParty_KickCallBack(uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -38,8 +38,8 @@ L_10204fc4: ;
     arg_0x4 = (uint32_t)(0u);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
-    gcGroupStrike2Set(XI_CAST(unsigned char *, ecx), arg_0x4, arg_0x8, 0u, edx, pnx_esp, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    return gcGroupStrike2Set(XI_CAST(unsigned char *, ecx), arg_0x4, arg_0x8, 0u, edx, pnx_esp, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));        
 L_10204fd5: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

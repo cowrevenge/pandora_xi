@@ -14,7 +14,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void sqsdGenericSetAmbientMaps(uint32_t arg5, struct o_10290a30_1 *arg1, uint32_t arg2, struct o_1000d950_0 *arg3, uint32_t in_eax, uint32_t in_edx, float arg_0x10, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t sqsdGenericSetAmbientMaps(uint32_t arg5, struct o_10290a30_1 *arg1, uint32_t arg2, struct o_1000d950_0 *arg3, uint32_t in_eax, uint32_t in_edx, float arg_0x10, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     double d6;
@@ -32,14 +32,14 @@ void sqsdGenericSetAmbientMaps(uint32_t arg5, struct o_10290a30_1 *arg1, uint32_
     *out_eax = in_eax;
     *out_ecx = arg2;
     *out_edx = in_edx;
-    t1 = sq_debug_printf(-12, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    t1 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = sq_debug_printf(-16, (uintptr_t)(&g_103bac20), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bac20));
+    t4 = sq_debug_printf(-20, (uintptr_t)(&g_103bac20), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bac20));
     t5 = (*out_edx);
     *out_edx = t5;
-    return;
+    return t4;
 L_10290a5b:;
     d6 = (double)arg_0x10;
     arg1->a_b8[(int32_t)arg2].f_0 = arg3->f_0;
@@ -50,10 +50,10 @@ L_10290a5b:;
     arg1->a_130[(int32_t)arg2] = (float)((float)d6);
     arg1->a_158[(int32_t)arg2] = arg5;
     *out_edx = arg5;
-    return;
+    return (uintptr_t)arg1;
 }
 
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqsdGenericSetAmbientMaps(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) sqsdGenericSetAmbientMaps((a0), (struct o_10290a30_1 *)(uintptr_t)(a1), (a2), (struct o_1000d950_0 *)(uintptr_t)(a3), (a4), (a5), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define sqsdGenericSetAmbientMaps(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) sqsdGenericSetAmbientMaps((a0), (struct o_10290a30_1 *)(uintptr_t)(a1), (a2), (struct o_1000d950_0 *)(uintptr_t)(a3), (a4), (a5), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

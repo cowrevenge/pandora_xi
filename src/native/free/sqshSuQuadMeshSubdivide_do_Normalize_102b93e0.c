@@ -40,7 +40,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_edx = arg1;
         t4 = xi_ld32(XI_PTR(unsigned char *, arg5) + (0));
         pnx_esp = pnx_sp0_src - 0xcu;
-        t5 = sqshSuQuadMeshSubdivide_do_Normalize_inner_step(arg1, arg2, arg3, arg4, t3, 1u, 1u, pnx_st, pnx_top, 0u);
+        t5 = sqshSuQuadMeshSubdivide_do_Normalize_inner_step(t3, arg2, arg3, arg1, arg3, arg4, 1u, pnx_st, pnx_top, 0u);
         t6 = (*out_ecx);
         t7 = (*out_edx);
         *out_ecx = t6;
@@ -59,7 +59,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         t12 = arg5 + xi_ld32(XI_PTR(unsigned char *, arg5) + (0)) * 8u + 0x4a0u;
         pnx_esp = pnx_sp0_src - 0xcu;
-        (sqshSuQuadMeshSubdivide_do_Normalize_inner_step(arg1, arg2, arg3, arg4, t12, 2u, 2u, pnx_st, pnx_top, 0u), 0u);
+        (sqshSuQuadMeshSubdivide_do_Normalize_inner_step(t12, arg2, arg3, arg1, arg3, arg4, 2u, pnx_st, pnx_top, 0u), 0u);
     }
     return;
 }

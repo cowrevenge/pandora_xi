@@ -4,7 +4,7 @@
 #include "XiControlActor_SetAutoRunning_100a6070.h"
 #include "sceVu0InnerProduct_10027530.h"
 
-void XiControlActor_do_sceVu0InnerProduct(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiControlActor_do_sceVu0InnerProduct(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -85,7 +85,7 @@ L_100a6216: ;
         edx = t14;
     }
     *out_edx = edx;
-    return;
+    return eax;
 L_100a6193: ;
 L_100a6195: ;
     d7 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4));

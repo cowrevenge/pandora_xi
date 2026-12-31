@@ -62,7 +62,7 @@ void item_data_files_open(uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ec
     t1 = ((uint32_t)FaqHelp_Construct(-16, g_10666e2c, 0u, (uintptr_t)(&g_103502d4), (uintptr_t)(&g_103502dc), 0u, edx, out_edx));
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = ((uint32_t)FaqHelp_Construct(-16, g_10666e30, 1u, (uintptr_t)(&g_103502cc), 0u, 0u, edx, out_edx));
+    t3 = ((uint32_t)FaqHelp_Construct(-16, (uintptr_t)g_10666e30, 1u, (uintptr_t)(&g_103502cc), 0u, 0u, edx, out_edx));
     t4 = (*out_edx);
     if (g_10666e34 == 0)
     {

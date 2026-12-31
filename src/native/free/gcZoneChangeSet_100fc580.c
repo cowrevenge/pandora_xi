@@ -51,7 +51,7 @@ double d11;
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xbu, 1u, 1u, (*out_ecx), 0u, edx, edx, 0xbu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 1u, 1u, 1u, (*out_ecx), 0u, edx, edx, 0xbu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 != 0u)
     {
@@ -103,12 +103,12 @@ L_100fc5a2: ;
     *out_ecx = t21;
     *out_edx = t22;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t23 = (enQueSet(esi, 0x1cu, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t23 = enQueSet(esi, 0x1cu, 0u, (uint32_t *)(uintptr_t)(out_edx));
     t24 = (*out_ecx);
     t25 = (*out_edx);
     *out_edx = t25;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t26 = gcZoneFlgOrSet(2u, 0u, esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t26 = gcZoneFlgOrSet(2u, 0u, esi, (pnx_sp0_src - 0x1cu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t27 = (*out_edx);
     *out_edx = t27;
     return (t26 & 0xffffff00u) | 1u;

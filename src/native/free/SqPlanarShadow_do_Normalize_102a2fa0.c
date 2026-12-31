@@ -309,7 +309,7 @@ E_102a3198:
     *out_eax = eax;
     *out_ecx = t25;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xbcu);
-    t27 = (SqgxContext_SetPerspective(0x3f800000u, cow_f2bits((double)(float)d26), t25, t25, pnx_st, pnx_top, 0u), 0u);
+    t27 = (SqgxContext_SetPerspective(0x3f800000u, 0x3f800000u, cow_f2bits((double)(float)d26), t25, pnx_st, pnx_top, 0u), 0u);
     t28 = (*out_ecx);
     eax = t27;
     ecx = t28;
@@ -431,7 +431,7 @@ E_102a3264:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xbcu);
-    t46 = (SqgxContext_SetPerspective(0x3f800000u, cow_f2bits((double)(float)d45), t44, t44, pnx_st, pnx_top, 0u), 0u);
+    t46 = (SqgxContext_SetPerspective(0x3f800000u, 0x3f800000u, cow_f2bits((double)(float)d45), t44, pnx_st, pnx_top, 0u), 0u);
     t47 = (*out_ecx);
     t48 = (*out_edx);
     eax = t46;

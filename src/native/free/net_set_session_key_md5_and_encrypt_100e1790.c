@@ -48,7 +48,7 @@ uint32_t net_set_session_key_md5_and_encrypt(struct o_100e1790_0 *arg1, uint32_t
 #define l_74 (*(uintptr_t *)(uintptr_t)(xi_my + (-116)))
 #define l_70 (*(uint32_t *)(uintptr_t)(xi_my + (-112)))
 #define l_6c (*(uint32_t *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct o_n7309 *)(uintptr_t)(xi_my + (-104)))
+#define l_68 (*(struct o_101513d0_v272 *)(uintptr_t)(xi_my + (-104)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
@@ -64,7 +64,7 @@ uint32_t net_set_session_key_md5_and_encrypt(struct o_100e1790_0 *arg1, uint32_t
     uintptr_t l_74;
     uint32_t l_70;
     uint32_t l_6c;
-    struct o_n7309 l_68;
+    struct o_101513d0_v272 l_68;
     uint32_t l_10;
     uint32_t l_c;
     uint32_t l_8;
@@ -100,10 +100,10 @@ L_100e17a3:;
     l_7c = (uintptr_t)(&arg1->f_1e8c);
     l_80 = (uintptr_t)(&l_68);
     *out_ecx = (uintptr_t)(&l_68);
-    t3 = ((uint32_t)MD5Update(-128, (uintptr_t)(&l_68), (uintptr_t)(&arg1->f_1e8c), 0x14u, 0u, 0u, in_edi, in_esi, out_edx));
+    t3 = ((uint32_t)MD5Update(-132, (uintptr_t)(&l_68), (uintptr_t)(&arg1->f_1e8c), 0x14u, 0u, 0u, in_edi, in_esi, out_edx));
     t4 = (*out_ecx);
     l_84 = (uintptr_t)(&l_68);
-    *out_eax = ((uint32_t)MD5Final(-124, (uintptr_t)(&l_68), in_edi, in_esi, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = ((uint32_t)MD5Final(-136, (uintptr_t)(&l_68), in_edi, in_esi, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t5 = l_10;
     t6 = l_c;
     t7 = l_4;
@@ -118,7 +118,7 @@ L_100e17a3:;
     t9 = arg1->f_0;
     arg1->f_1e98 = t7;
     *out_eax = t9;
-    t10 = ((XI_AT(-144) net_socket_set_nonblocking_with_callback(0u, (struct o_100d8a20_1 *)t9, (uintptr_t)arg1, (uintptr_t)c_100e1820, (uint32_t)in_edi, (uint32_t)in_esi, (uint32_t)in_edi, out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+    t10 = ((XI_AT(-148) net_socket_set_nonblocking_with_callback(0u, (struct o_100d8a20_1 *)t9, (uintptr_t)arg1, (uintptr_t)c_100e1820, (uint32_t)in_edi, (uint32_t)in_esi, (uint32_t)in_edi, out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
     t11 = (*out_edx);
     arg1->f_4 = arg2;
     arg1->f_8 = (uint16_t)((uint16_t)arg3);

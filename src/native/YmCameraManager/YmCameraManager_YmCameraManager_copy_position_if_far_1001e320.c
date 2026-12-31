@@ -4,7 +4,7 @@
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere_10027620.h"
 
-void YmCameraManager_YmCameraManager_copy_position_if_far(struct YmCameraManager *self, uint32_t arg1, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YmCameraManager_YmCameraManager_copy_position_if_far(struct YmCameraManager *self, uint32_t arg1, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -23,7 +23,7 @@ double d4;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere(arg1, (uint32_t)(uintptr_t)(self), (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t1 = (YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere(arg1, (uint32_t)(uintptr_t)(self), (pnx_sp0_src - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
@@ -63,5 +63,5 @@ L_1001e349: ;
 ;
         eax = (t7 & 0xffffff00u) | (uint8_t)(t8 + 1u);
     }
-    return;
+    return eax;
 }

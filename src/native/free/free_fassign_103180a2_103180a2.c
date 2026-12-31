@@ -12,7 +12,7 @@ const unsigned char *number_addr = pnx_sp0 + (12);
     if (flag != 0u)
     {
     const unsigned char *local = pnx_sp0 - (24);
-        (free_atodbl_103238dd(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(local), number, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (free_atodbl_103238dd(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(local), number, 0u, 0u, 0u, (*out_edx), 0u, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
         xi_st32(XI_PTR(unsigned char *, argument) + (0), (uint32_t)(xi_ld32(pnx_sp0 + (-24))));
         xi_st32(XI_PTR(unsigned char *, argument) + (4), (uint32_t)(xi_ld32(pnx_sp0 + (-20))));
@@ -22,7 +22,7 @@ const unsigned char *number_addr = pnx_sp0 + (12);
     const unsigned char *local = pnx_sp0 - (24);
         (void)local;
 
-        (free_atoflt_10323938(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(number_addr), number, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (free_atoflt_10323938(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(number_addr), number, 0u, 0u, 0u, (*out_edx), 0u, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
         xi_st32(XI_PTR(unsigned char *, argument) + (0), (uint32_t)(arg_0xc));
     }

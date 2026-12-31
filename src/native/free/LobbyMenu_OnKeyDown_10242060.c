@@ -9,7 +9,7 @@
 #include "YmSePlayWindowSelect_10037e90.h"
 #include "menu_lobbywin_fn_102421e0_102421e0.h"
 
-void LobbyMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t LobbyMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -63,7 +63,7 @@ double d10;
     case 0x10242181u: eax = (uint32_t)(int16_t)arg1 - 1u; edx = in_edx; goto L_10242181;
     default: XI_TRAP(0x10242090u, "switch");
     }
-    return;
+    return 0;
 L_10242097: ;
     t16 = (uint32_t)(int16_t)arg2 - 1u;
     XI_GLOBAL(uint32_t, 0x1066908cu) = (uint32_t)(t16);
@@ -77,7 +77,7 @@ L_10242097: ;
         eax = t16;
         ecx = xi_ld32(self + (24));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, ecx), edx, in_esi, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CTkMouse_fn_10037b30(XI_CAST(struct CTkMouse *, ecx), edx, in_esi, (pnx_sp0_src - 0x10u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         eax = (XI_GLOBAL(uint32_t, 0x1066908cu));
     }
     xi_st32(self + (24), (uint32_t)(eax));
@@ -98,7 +98,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     XI_GLOBAL(uint32_t, 0x10487fb0u) = (uint32_t)(edi);
 ;
     *out_edx = t18;
-    return;
+    return t17;
 L_102420e8: ;
     if ((XI_GLOBAL(uint32_t, 0x10669084u)) == 0u)
     {
@@ -130,7 +130,7 @@ L_10242116: ;
     d10 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t9;
     xi_fpush(pnx_st, pnx_top, d10);
-    return;
+    return t8;
 L_10242121: ;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
@@ -141,7 +141,7 @@ L_10242121: ;
     t14 = YmSePlayWindowSelect(XI_CAST(unsigned char *, t12), edx, 0u, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     *out_edx = t15;
-    return;
+    return t14;
 L_10242139: ;
     t5 = (uint32_t)(int16_t)arg2 - 1u;
     XI_GLOBAL(uint32_t, 0x1066908cu) = (uint32_t)(t5);
@@ -164,7 +164,7 @@ L_10242139: ;
     xi_st32(self + (28), (uint32_t)(1u));
     xi_st8(XI_PTR(unsigned char *, t7) + (93), (uint8_t)(1u));
     *out_edx = t6;
-    return;
+    return t7;
 L_10242169: ;
     t2 = xi_ld32(self + (8));
     xi_st32(self + (28), (uint32_t)(1u));
@@ -180,5 +180,5 @@ L_10242169: ;
     edx = t4;
 L_10242181: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

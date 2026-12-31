@@ -12,7 +12,7 @@ void CTkPost_dtor(struct o_1014c800_0 *param_1, uint32_t esi, uint32_t arg_0x0, 
     param_1->a_0[0].f_0 = (uintptr_t)c_10334d00;
     if (g_10578454 != 0)
     {
-        *out_eax = (XI_AT(-8) operator_delete(g_10578454, out_eax, &pnx_callee_ecx));
+        *out_eax = (XI_AT(-12) operator_delete(g_10578454, out_eax, &pnx_callee_ecx));
         g_10578454 = 0;
     }
     param_1->a_0[0].f_0 = (uintptr_t)c_10333360;

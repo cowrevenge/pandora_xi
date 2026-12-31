@@ -3,7 +3,7 @@
 #include "atrac3_copy_aligned_sse_102ca860.h"
 #include "pnx_simd.h"
 
-void atrac3_copy_aligned_sse(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
+uint32_t atrac3_copy_aligned_sse(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -35,5 +35,5 @@ L_102ca872: ;
     eax = eax + 0x40u;
     edx = edx - 0x40u;
     *out_edx = edx;
-    return;
+    return eax;
 }

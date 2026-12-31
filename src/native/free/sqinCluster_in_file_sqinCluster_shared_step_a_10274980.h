@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void sqinCluster_in_file_sqinCluster_shared_step_a(struct o_1001e7d0_1 *param_1, struct o_1001e7d0_1 *param_2, struct o_1001e7d0_1 *param_3);
+void sqinCluster_in_file_sqinCluster_shared_step_a(struct o_1001e6d0_1 *param_1, struct o_1001e6d0_1 *param_2, struct o_1001e6d0_1 *param_3);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define sqinCluster_in_file_sqinCluster_shared_step_a(a0, a1, a2) sqinCluster_in_file_sqinCluster_shared_step_a((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2))
+#define sqinCluster_in_file_sqinCluster_shared_step_a(a0, a1, a2) sqinCluster_in_file_sqinCluster_shared_step_a((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2))
 #endif

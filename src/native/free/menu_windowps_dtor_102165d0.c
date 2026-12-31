@@ -1,21 +1,22 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102165d0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102165d0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_windowps_dtor_102165d0.h"
 #include "CTkObject_dtor_10126330.h"
 
-void menu_windowps_dtor(struct o_102165d0_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void menu_windowps_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t eax;
-    struct o_102165d0_v0 *ecx;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
+    uint32_t ecx;
     uint32_t edx;
-    struct o_102165d0_v0 *t1;
-    uint32_t *t2;
-    uintptr_t t3;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
     uint32_t t4;
-    t1 = self->f_14;
-    self->a_0[0].f_0 = (uintptr_t)c_1033bcf8;
-    if (t1 == 0)
+    t1 = xi_ld32(self + (20));
+    xi_st32(self + (0), (uint32_t)(0x1033bcf8u));
+    if (t1 == 0u)
     {
         eax = in_eax;
         edx = in_edx;
@@ -23,20 +24,18 @@ void menu_windowps_dtor(struct o_102165d0_0 *self, uint32_t in_eax, uint32_t in_
     else
     {
         ecx = t1;
-        *out_eax = (uintptr_t)ecx->f_0;
+        *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         *out_edx = in_edx;
-        t2 = ecx->f_0;
-        t3 = XI_CALL_AT(0, (uintptr_t)(*t2), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
-        t4 = (uint32_t)(*out_edx);
+        t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t3 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+        t4 = (*out_edx);
         eax = t3;
         edx = t4;
     }
-    self->a_0[0].f_0 = (uintptr_t)c_10333360;
+    xi_st32(self + (0), (uint32_t)(0x10333360u));
+    pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = edx;
-    CTkObject_dtor();
-    return;
+    CTkObject_dtor(); return;
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_windowps_dtor(a0, a1, a2, a3, a4, a5) (XI_SP(a3) menu_windowps_dtor((struct o_102165d0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

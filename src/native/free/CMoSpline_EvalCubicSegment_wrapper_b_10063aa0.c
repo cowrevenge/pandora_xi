@@ -17,10 +17,10 @@ extern uintptr_t CMoSpline_EvalCubicSegment(uintptr_t, uintptr_t, uintptr_t, uin
 void CMoSpline_EvalCubicSegment_wrapper_b(struct o_100639c0_0 *param_1, uint32_t param_2, uintptr_t in_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     *out_edx = param_2;
-    CMoSpline_EvalCubicSegment(-12, (uintptr_t)param_1, (*out_edx), in_eax, 0u, 0u, 0u, 0u, 0u, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, out_edx);
+    CMoSpline_EvalCubicSegment(-12, (uintptr_t)param_1, in_eax, in_eax, 0u, 0u, 0u, 0u, 0u, (*out_edx), pnx_callee_st, &pnx_callee_top, 0u, out_edx);
     return;
 }
 

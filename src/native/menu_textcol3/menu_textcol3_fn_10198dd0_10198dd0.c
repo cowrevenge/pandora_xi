@@ -5,7 +5,7 @@
 #include "FsConfig_setConfigValue_10193830.h"
 #include "FsTextColorColorMenu__handleColorAdjust_10198fc0.h"
 
-void menu_textcol3_fn_10198dd0(struct menu_textcol3 *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t menu_textcol3_fn_10198dd0(struct menu_textcol3 *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -60,7 +60,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 L_10198deb: ;
     t4 = arg_0x8;
     t5 = arg_0x4;
@@ -82,7 +82,7 @@ L_10198f01: ;
     t18 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037a780u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t19 = (*out_edx);
     *out_edx = t19;
-    return;
+    return t18;
 L_10198f13: ;
     if ((uint32_t)(int16_t)arg_0x8 - 1u > 4u)
     {
@@ -100,7 +100,7 @@ L_10198f13: ;
     case 0x10198f63u: goto L_10198f63;
     default: XI_TRAP(0x10198f1eu, "switch");
     }
-    return;
+    return 0;
 L_10198f25: ;
     t10 = ((uint32_t)(uintptr_t)self->field_0x38);
     t11 = xi_ld32(XI_PTR(unsigned char *, (self->field_0x1c) + (self->field_0x20) * 0x10u + 0xcu));
@@ -114,7 +114,7 @@ L_10198f25: ;
     t16 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037a780u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t17 = (*out_edx);
     *out_edx = t17;
-    return;
+    return t16;
 L_10198f51: ;
     self->field_0x14 = (uint32_t)(1u);
 ;
@@ -130,7 +130,7 @@ L_10198f6a: ;
     edx = t7 & 0xffffff00u;
 L_10198f82: ;
     *out_edx = edx;
-    return;
+    return eax;
 L_10198f5a: ;
     self->field_0x14 = (uint32_t)(2u);
 ;

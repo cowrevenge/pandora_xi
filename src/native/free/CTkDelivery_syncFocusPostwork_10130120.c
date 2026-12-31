@@ -9,11 +9,11 @@ void CTkDelivery_syncFocusPostwork(struct o_10130120_0 *param_1, uintptr_t in_ea
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    uint32_t iVar1;
+    uintptr_t iVar1;
     iVar1 = param_1->f_1bc;
-    if (((-1) < iVar1) && (iVar1 < 8))
+    if (((-1) < (uint32_t)iVar1) && ((uint32_t)iVar1 < 8))
     {
-        ((XI_AT(-12) SendReqPost_work(2u, in_eax, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        ((XI_AT(-16) SendReqPost_work(2u, in_eax, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     }
     param_1->f_1bc = 0xffffffff;
     return;

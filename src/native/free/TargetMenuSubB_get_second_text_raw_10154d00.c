@@ -14,7 +14,7 @@
 extern uintptr_t TargetMenuSubB_do_IsTypeOne(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define TargetMenuSubB_do_IsTypeOne(sp, ...) (TargetMenuSubB_do_IsTypeOne)(__VA_ARGS__)
 #endif
-void TargetMenuSubB_get_second_text_raw(uint32_t pnx_entry, struct o_10154d00_1 *self, uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void TargetMenuSubB_get_second_text_raw(uint32_t pnx_entry, struct o_10154d00_1 *self, uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t eax;
@@ -54,7 +54,7 @@ E_10154d0c:;
     t1 = self->f_18;
     *out_eax = arg2;
     *out_edx = arg3;
-    t2 = ((uint32_t)TargetMenuSubB_do_IsTypeOne(-24, arg1, arg1, arg2, arg3, arg4, 0u, 0u, 0u, 0u, 0u, out_ecx, out_edx));
+    t2 = ((uint32_t)TargetMenuSubB_do_IsTypeOne(-24, arg4, t1, arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, out_ecx, out_edx));
     t3 = (uint32_t)(*out_edx);
     eax = t2;
     edx = t3;
@@ -66,4 +66,4 @@ E_10154d29:;
 #undef TargetMenuSubB_do_IsTypeOne
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenuSubB_get_second_text_raw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) TargetMenuSubB_get_second_text_raw(((a0) == 0x10154d07u ? 1u : (a0) == 0x10154d0cu ? 2u : (a0) == 0x10154d29u ? 3u : 0u), (struct o_10154d00_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define TargetMenuSubB_get_second_text_raw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) TargetMenuSubB_get_second_text_raw(((a0) == 0x10154d07u ? 1u : (a0) == 0x10154d0cu ? 2u : (a0) == 0x10154d29u ? 3u : 0u), (struct o_10154d00_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

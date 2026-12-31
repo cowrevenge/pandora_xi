@@ -59,7 +59,7 @@ L_1013d3ce: ;
         arg_0x4 = (uint32_t)(0u);
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-    t3 = (uint32_t)(uintptr_t)(CTkItemInfo_do_decode_text_line(t1, t2, t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12cu), 0x1036fe74u, (pnx_esp - 0x18u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12cu), out_eax));
+    t3 = (uint32_t)(uintptr_t)(CTkItemInfo_do_decode_text_line(0x1036fe74u, (uint32_t)(pnx_sp0_src + 4u), t2, t1, 0x1036fe74u, (pnx_sp0_src - 0x28u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12cu), out_eax));
         if (t3 != 0u)
         {
             eax = t3;

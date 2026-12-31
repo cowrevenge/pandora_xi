@@ -18,7 +18,7 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    CMoTask_Constructor((unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, in_edx, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    CMoTask_Constructor((unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, in_edx, (pnx_sp0_src - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t1 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(0x1032a904u));
     xi_st32(self + (52), (uint32_t)(arg3));

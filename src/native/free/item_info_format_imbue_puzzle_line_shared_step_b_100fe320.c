@@ -20,7 +20,7 @@ void item_info_format_imbue_puzzle_line_shared_step_b(uintptr_t param_1, uintptr
     *out_eax = param_3;
     *out_ecx = param_2;
     *out_edx = param_1;
-    *out_eax = item_info_format_imbue_puzzle_line_inner_step_shared_step(-32, 0u, (*out_edx), (*out_ecx), (*out_eax), 0u, 0u, param_3, param_3);
+    *out_eax = item_info_format_imbue_puzzle_line_inner_step_shared_step(-32, (*out_eax), 0u, 0u, 0u, (*out_edx), (*out_ecx), param_3, param_3);
     return;
 }
 

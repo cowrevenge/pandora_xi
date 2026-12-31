@@ -14,7 +14,7 @@ uint32_t CTkInputCtrl_GetShortCutTarget(unsigned char *self, uint32_t arg1, uint
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -77,7 +77,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t11 = xi_ld32(self + (96));
         *out_edx = t10;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t12 = CXiActor_FindNearestLowerInView(0u, edi, t11, t10, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0x10u), t10, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t12 = CXiActor_FindNearestLowerInView(0u, edi, t11, t10, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0x10u), t10, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t13 = (*out_edx);
         eax = t12;
         edx = t13;
@@ -90,7 +90,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t7 = xi_ld32(self + (96));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t8 = CXiActor_FindNearestHigherInView(0u, edi, t7, t6, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0x10u), t6, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t8 = CXiActor_FindNearestHigherInView(0u, edi, t7, t6, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0x10u), t6, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t9 = (*out_edx);
         eax = t8;
         edx = t9;
@@ -101,7 +101,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t15 = xi_ld32(self + (96));
     *out_ecx = t14;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t16 = CXiActor_FindNearestLowerInView(0u, edi, t15, t14, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0x10u), t14, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t16 = CXiActor_FindNearestLowerInView(0u, edi, t15, t14, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0x10u), t14, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t17 = (*out_ecx);
     if (t16 == 0u)
     {
@@ -114,7 +114,7 @@ L_10158d0d: ;
     t19 = xi_ld32(self + (96));
     *out_ecx = t18;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t20 = CXiActor_FindNearestLowerInView(0u, eax, t19, t18, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0x10u), t18, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t20 = CXiActor_FindNearestLowerInView(0u, eax, t19, t18, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0x10u), t18, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t21 = (*out_ecx);
     if (t20 != 0u)
     {
@@ -129,14 +129,14 @@ L_10158d56: ;
     t30 = xi_ld32(self + (100));
     t31 = xi_ld32(self + (96));
     pnx_esp = pnx_sp0_src - 0xcu;
-    t32 = Target_FindNearestOnLocalPositiveX(0u, t31, t30, in_ebp, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t32 = Target_FindNearestOnLocalPositiveX(0u, t31, t30, in_ebp, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0xcu), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return t32;
 L_10158d26: ;
     t22 = xi_ld32(self + (100));
     t23 = xi_ld32(self + (96));
     *out_ecx = t23;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t24 = CXiActor_FindNearestHigherInView(0u, edi, t23, t22, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0x10u), t22, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t24 = CXiActor_FindNearestHigherInView(0u, edi, t23, t22, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0x10u), t22, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t25 = (*out_ecx);
     if (t24 == 0u)
     {
@@ -149,7 +149,7 @@ L_10158d3b: ;
     t27 = xi_ld32(self + (96));
     *out_ecx = t27;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t28 = CXiActor_FindNearestHigherInView(0u, eax, t27, t26, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0x10u), t26, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t28 = CXiActor_FindNearestHigherInView(0u, eax, t27, t26, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0x10u), t26, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t29 = (*out_ecx);
     if (t28 != 0u)
     {
@@ -165,7 +165,7 @@ L_10158d74: ;
     t33 = xi_ld32(self + (100));
     t34 = xi_ld32(self + (96));
     pnx_esp = pnx_sp0_src - 0xcu;
-    t35 = Target_FindNearestOnLocalPositiveX(0u, t34, t33, in_ebp, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t35 = Target_FindNearestOnLocalPositiveX(0u, t34, t33, in_ebp, in_ebx, edi, edx, in_esi, in_fswx, in_ebx, edi, in_esi, (pnx_esp - 0xcu), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     eax = t35;
 L_10158d84: ;
     return eax;

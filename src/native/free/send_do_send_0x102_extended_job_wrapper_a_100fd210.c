@@ -21,7 +21,7 @@ void send_do_send_0x102_extended_job_wrapper_a(uint32_t param_1, uint32_t param_
     *out_eax = param_3;
     *out_ecx = param_2;
     *out_edx = param_1;
-    *out_eax = ((uint32_t)send_do_send_0x102_extended_job(-20, (uint32_t)(*out_edx), (uint32_t)(*out_ecx), (uint32_t)(*out_eax), 1u, 0u, param_3, 0u, 0u, 0u, 0u, &pnx_callee_ecx));
+    *out_eax = ((uint32_t)send_do_send_0x102_extended_job(-20, 1u, (uint32_t)(*out_edx), (uint32_t)(*out_ecx), (uint32_t)(*out_eax), 0u, param_3, 0u, 0u, 0u, 0u, &pnx_callee_ecx));
     return;
 }
 

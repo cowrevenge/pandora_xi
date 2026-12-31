@@ -4,7 +4,7 @@
 #include "YmElem_fn_10047450_10047450.h"
 #include "YmGenerater_MakeRefMatrix_100473f0.h"
 
-void ElemFog_ComputeWorldPos(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t ElemFog_ComputeWorldPos(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
@@ -81,5 +81,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
     t19 = xi_ld32(pnx_sp0 + (-4));
     xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(t19));
     *out_edx = t19;
-    return;
+    return arg1;
 }

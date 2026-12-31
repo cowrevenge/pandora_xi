@@ -23,7 +23,7 @@ uintptr_t input_camera_axis_negative(uint32_t pnx_entry, uintptr_t self, uintptr
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t10;
     uintptr_t t12;
     uintptr_t t2;
@@ -71,7 +71,7 @@ uintptr_t input_camera_axis_negative(uint32_t pnx_entry, uintptr_t self, uintptr
 E_1025e190:;
     *out_ecx = self;
     *out_edx = in_edx;
-    t1 = (input_get_action_block_flag(out_eax), (*out_eax));
+    t1 = (input_get_action_block_flag(out_eax), (uint32_t)(*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) != 1u)
@@ -113,7 +113,7 @@ E_1025e1b2:;
     ecx = t9;
     edx = t10;
 E_1025e1cb:;
-    t12 = CTkInputCtrl_fn_10123a70(-20, 0x3fu, 0xaau, 4u, (*out_edx), 0xaau, 0xffffffffu, out_eax, out_ecx, out_edx);
+    t12 = CTkInputCtrl_fn_10123a70(-20, 4u, eax, 4u, (*out_edx), 0xaau, 0xffffffffu, out_eax, out_ecx, out_edx);
     if (((uint8_t)t12) == 0u)
     {
         eax = t12;

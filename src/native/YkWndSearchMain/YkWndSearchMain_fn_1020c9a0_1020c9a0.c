@@ -13,7 +13,7 @@
 #include "menu_holdtime_fn_10210e30_10210e30.h"
 #include "operator_delete_10311bf0.h"
 
-void YkWndSearchMain_fn_1020c9a0(uint32_t pnx_entry, struct YkWndSearchMain *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndSearchMain_fn_1020c9a0(uint32_t pnx_entry, struct YkWndSearchMain *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -197,7 +197,7 @@ E_1020c9d8:
     case 0x1020cb6bu: goto L_1020cb6b;
     default: XI_TRAP(0x1020c9d8u, "switch");
     }
-    return;
+    return 0;
 L_1020c9df: ;
 E_1020c9df:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
@@ -350,7 +350,7 @@ E_1020cbe0:
     *out_esi = loc_104;
     *out_edi = edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_1020ca9d: ;
 E_1020ca9d:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
@@ -508,7 +508,7 @@ E_1020cb32:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x104u);
-    t13 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x1020cc00u, 0u, eax, 0u, 0u, 1u, 0u, af, cf, in_df, in_ebp, ebx, edi, esi, of, pf, sf, zf, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t13 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0u, 0u, 1u, 0u, 0x1020cc00u, 0u, eax, af, cf, in_df, in_ebp, ebx, edi, esi, of, pf, sf, zf, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_edx);
     eax = t13;
     edx = t14;
@@ -517,7 +517,7 @@ E_1020cb48:
     *out_esi = xi_ld32(pnx_sp0 + (-260));
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_1020cb52: ;
 E_1020cb52:
     *out_eax = eax;

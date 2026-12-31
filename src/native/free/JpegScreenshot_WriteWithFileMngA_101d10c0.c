@@ -25,7 +25,7 @@ uintptr_t JpegScreenshot_WriteWithFileMngA(uint32_t pnx_entry, struct o_101d10c0
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     switch (pnx_entry)
     {

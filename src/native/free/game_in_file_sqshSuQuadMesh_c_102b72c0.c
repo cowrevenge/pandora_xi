@@ -9,7 +9,7 @@ void game_in_file_sqshSuQuadMesh_c(struct o_102b72c0_0 *param_1, uintptr_t param
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t uVar1;
-    uVar1 = ((XI_AT(-20) SqMem_AllocZeroed(param_2, 0x28, (uintptr_t)(&g_103c2194), 0x15c, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    uVar1 = ((XI_AT(-24) SqMem_AllocZeroed(param_2, 0x28, (uintptr_t)(&g_103c2194), 0x15c, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     param_1->f_48 = param_2;
     param_1->f_4c = uVar1;
     return;

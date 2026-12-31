@@ -6,17 +6,17 @@
 void YmCameraTask_wraps_EvalCubicSegment_wrapper_f(struct o_10055a60_0 *self, struct o_10055a60_1 *arg4, uintptr_t arg1, struct o_10055a60_1 *arg2, struct o_10055a60_1 *arg3, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;
     *out_eax = (uintptr_t)arg2;
     *out_edx = in_edx;
-    t1 = (XI_AT(-12) CMoSpline_EvalCubicSegment_wrapper_f((struct o_10063a10_0 *)(&self->f_4), arg1, (struct o_10063a60_2 *)arg2, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, out_edx));
+    t1 = (XI_AT(-20) CMoSpline_EvalCubicSegment_wrapper_f((struct o_10063a10_0 *)(&self->f_4), arg1, (struct o_10063a60_2 *)arg2, (*out_edx), pnx_callee_st, &pnx_callee_top, 0u, out_edx));
     t2 = (uint32_t)(*out_edx);
-    t3 = (XI_AT(-12) CMoSpline_EvalCubicSegment_wrapper_f((struct o_10063a10_0 *)(&self->f_2c), arg1, (struct o_10063a60_2 *)arg3, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, out_edx));
-    (XI_AT(-12) CMoSpline_EvalCubicSegment_wrapper_f((struct o_10063a10_0 *)(&self->f_54), arg1, (struct o_10063a60_2 *)arg4, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, out_edx));
+    t3 = (XI_AT(-20) CMoSpline_EvalCubicSegment_wrapper_f((struct o_10063a10_0 *)(&self->f_2c), arg1, (struct o_10063a60_2 *)arg3, (*out_edx), pnx_callee_st, &pnx_callee_top, 0u, out_edx));
+    (XI_AT(-20) CMoSpline_EvalCubicSegment_wrapper_f((struct o_10063a10_0 *)(&self->f_54), arg1, (struct o_10063a60_2 *)arg4, (*out_edx), pnx_callee_st, &pnx_callee_top, 0u, out_edx));
     return;
 }
 

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CSourceSeeking_GetCapabilities_10268080.h"
 
-uint32_t CSourceSeeking_GetCapabilities(struct o_1018a2f0_0 *arg1, uint32_t *arg2, uintptr_t *out_edx)
+uint32_t CSourceSeeking_GetCapabilities(struct o_100441a0_v4 *arg1, uint32_t *arg2, uintptr_t *out_edx)
 {
     uint32_t t1;
     if (arg2 != 0)
@@ -19,4 +19,4 @@ L_10268090:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CSourceSeeking_GetCapabilities(a0, a1, a2) CSourceSeeking_GetCapabilities((struct o_1018a2f0_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define CSourceSeeking_GetCapabilities(a0, a1, a2) CSourceSeeking_GetCapabilities((struct o_100441a0_v4 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

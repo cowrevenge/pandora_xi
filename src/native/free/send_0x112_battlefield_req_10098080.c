@@ -15,7 +15,7 @@ void send_0x112_battlefield_req(uintptr_t param_1, uintptr_t param_2, uint32_t e
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t cow_eax_base = param_1;
     struct o_1005e2b0_0 *iVar1;
-    iVar1 = ((struct o_1005e2b0_0 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 274u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 274u, out_eax, &pnx_callee_ecx, out_edx, 274u, 274u, 0u));
+    iVar1 = ((struct o_1005e2b0_0 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 274u, out_eax, &pnx_callee_ecx, out_edx, 274u, 0u, 0u));
     if (iVar1 == 0)
     {
         *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));

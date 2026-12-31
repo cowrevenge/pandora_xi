@@ -3,7 +3,7 @@
 #include "D3DXQuaternionSlerp_sse_aligned_entry_10308f30.h"
 #include "pnx_simd.h"
 
-void D3DXQuaternionSlerp_sse_aligned_entry(uint32_t arg1, uint32_t arg2, uint32_t edx, uint32_t *out_edx)
+uint32_t D3DXQuaternionSlerp_sse_aligned_entry(uint32_t arg1, uint32_t arg2, uint32_t edx, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -42,7 +42,7 @@ uint32_t eax;
     { /* subps xmm0, xmm1 */ pnx_xmm[0] = sse_subps(pnx_xmm[0], pnx_xmm[1]); }
     { /* movaps xmmword ptr [edx], xmm0 */ uint32_t A = arg2; pnx_st128(A, pnx_xmm[0]); }
     *out_edx = arg2;
-    return;
+    return eax;
 L_10308fcc: ;
     { /* cmpltps xmm0, xmmword ptr [0x109fa2f0] */ uint32_t A = 0x109fa2f0u; pnx_xmm[0] = sse_cmpps(pnx_xmm[0], pnx_ld128(A), 1); }
     if (eax != 0u) goto L_10309044;
@@ -71,7 +71,7 @@ L_10308fcc: ;
     { /* addps xmm0, xmm2 */ pnx_xmm[0] = sse_addps(pnx_xmm[0], pnx_xmm[2]); }
     { /* movaps xmmword ptr [edx], xmm0 */ uint32_t A = arg2; pnx_st128(A, pnx_xmm[0]); }
     *out_edx = arg2;
-    return;
+    return eax;
 L_10309044: ;
     { /* movaps xmm5, xmmword ptr [0x109fa330] */ uint32_t A = 0x109fa330u; pnx_xmm[5] = pnx_ld128(A); }
     { /* subps xmm5, xmm1 */ pnx_xmm[5] = sse_subps(pnx_xmm[5], pnx_xmm[1]); }
@@ -111,5 +111,5 @@ L_10309044: ;
     { /* orps xmm2, xmm6 */ pnx_xmm[2] = sse_orps(pnx_xmm[2], pnx_xmm[6]); }
     { /* movaps xmmword ptr [edx], xmm2 */ uint32_t A = arg2; pnx_st128(A, pnx_xmm[2]); }
     *out_edx = arg2;
-    return;
+    return eax;
 }

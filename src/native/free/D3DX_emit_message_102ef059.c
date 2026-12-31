@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_emit_message_102ef059.h"
 
-void D3DX_emit_message(struct o_102ef059_v3 **arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t D3DX_emit_message(struct o_102ef059_v3 **arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -38,7 +38,7 @@ L_102ef074:;
 L_102ef079:;
     esi->f_6c = (uint32_t)(esi->f_6c + 1u);
     *out_edx = edx;
-    return;
+    return eax;
 L_102ef07e:;
     if (((int32_t)esi->f_68) < ((int32_t)arg2))
     {
@@ -55,8 +55,8 @@ L_102ef07e:;
         edx = t4;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_emit_message(a0, a1, a2, a3, a4, a5) (XI_SP(a3) D3DX_emit_message((struct o_102ef059_v3 **)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define D3DX_emit_message(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) D3DX_emit_message((struct o_102ef059_v3 **)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t CTkDrawMessageWindow_fn_101624b0(struct o_101624b0_0 *self);
+uintptr_t CTkDrawMessageWindow_fn_101624b0(struct o_101624b0_0 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CTkDrawMessageWindow_fn_101624b0(a0) CTkDrawMessageWindow_fn_101624b0((struct o_101624b0_0 *)(uintptr_t)(a0))
+#define CTkDrawMessageWindow_fn_101624b0(a0) ((uint32_t)(uintptr_t)CTkDrawMessageWindow_fn_101624b0((struct o_101624b0_0 *)(uintptr_t)(a0)))
 #endif

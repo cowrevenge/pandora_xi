@@ -9,7 +9,7 @@
 #include "vec3_scale_to_100272e0.h"
 #include "vec3_sub_10027120.h"
 
-void XiControlActor_BlowBackControl(uint32_t pnx_entry, struct o_100aab70_1 *self, struct o_1001e7d0_1 *arg1, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, struct o_100aab70_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t XiControlActor_BlowBackControl(uint32_t pnx_entry, struct o_100aab70_1 *self, struct o_1001e6d0_1 *arg1, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, struct o_100aab70_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -23,7 +23,7 @@ void XiControlActor_BlowBackControl(uint32_t pnx_entry, struct o_100aab70_1 *sel
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(float *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_1001e7d0_1 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_1001e6d0_1 *)(uintptr_t)(xi_my + (-12)))
 #else
     uintptr_t l_34;
     uintptr_t l_30;
@@ -35,7 +35,7 @@ void XiControlActor_BlowBackControl(uint32_t pnx_entry, struct o_100aab70_1 *sel
     uint32_t l_18;
     uint32_t l_14;
     float l_10;
-    struct o_1001e7d0_1 l_c;
+    struct o_1001e6d0_1 l_c;
 #endif
     double d16;
     double d17;
@@ -76,7 +76,7 @@ void XiControlActor_BlowBackControl(uint32_t pnx_entry, struct o_100aab70_1 *sel
     uint32_t t29;
     uint32_t t30;
     uintptr_t t32;
-    struct o_100608b0_v11 *t34;
+    struct o_100538e0_v157 *t34;
     uintptr_t t35;
     uintptr_t t36;
     uint32_t t37;
@@ -294,7 +294,7 @@ E_100aab70:;
             *out_eax = (uintptr_t)(&self->p_150);
             *out_ecx = (uintptr_t)(&l_c);
             *out_edx = edx;
-            t21 = (XI_AT(-44) XiControlActor_XiControlActor_project_onto_plane(&l_c, (struct o_1001e7d0_1 *)(&self->p_150), 0x3f4f5c28u, 0x3f4f5c28u, pnx_st, pnx_top, 0u, out_edx));
+            t21 = (XI_AT(-44) XiControlActor_XiControlActor_project_onto_plane(&l_c, (struct o_1001e6d0_1 *)(&self->p_150), 0x3f4f5c28u, 0x3f4f5c28u, pnx_st, pnx_top, 0u, out_edx));
             t22 = (*out_ecx);
             t23 = (uint32_t)(*out_edx);
             if (((uint8_t)t21) != 0u)
@@ -314,7 +314,7 @@ E_100aab70:;
             l_20 = (uintptr_t)(&self->f_130);
             l_24 = (uintptr_t)arg1;
             *out_ecx = ecx;
-            (vec3_add_inplace(arg1, (struct o_1001e7d0_1 *)(&self->f_130)), 0u);
+            (vec3_add_inplace(arg1, (struct o_1001e6d0_1 *)(&self->f_130)), 0u);
             t24 = (*out_ecx);
             ecx = t24;
         L_100aacba:;
@@ -325,14 +325,14 @@ E_100aab70:;
             l_28 = (uintptr_t)(&l_c);
             *out_eax = (uintptr_t)(&l_c);
             *out_edx = t25;
-            t26 = (vec3_scale_to(&l_c, (struct o_1001e7d0_1 *)(&self->f_130), t25, out_eax, out_ecx), (*out_eax));
+            t26 = (vec3_scale_to(&l_c, (struct o_1001e6d0_1 *)(&self->f_130), t25, out_eax, out_ecx), (*out_eax));
             t27 = (*out_edx);
             l_2c = (uintptr_t)(&l_c);
             l_30 = (uintptr_t)(&self->f_130);
             l_34 = (uintptr_t)(&self->f_130);
             *out_ecx = (uintptr_t)(&l_c);
             *out_edx = t27;
-            t28 = (vec3_sub((struct o_1001e7d0_1 *)(&self->f_130), (struct o_1001e7d0_1 *)(&self->f_130), &l_c, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+            t28 = (vec3_sub((struct o_1001e6d0_1 *)(&self->f_130), (struct o_1001e6d0_1 *)(&self->f_130), &l_c, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
             t29 = (uint32_t)(*out_ecx);
             t30 = (uint32_t)(*out_edx);
             d31 = xi_fr(pnx_fcw, ((double)l_10) - ((double)g_1032961c));
@@ -397,7 +397,7 @@ E_100aab70:;
             *out_eax = eax;
             *out_ecx = (uintptr_t)(&self->p_150);
             *out_edx = (uintptr_t)(&l_c);
-            t10 = (XI_AT(-44) XiControlActor_XiControlActor_project_onto_plane(&l_c, (struct o_1001e7d0_1 *)(&self->p_150), 0x3f4f5c28u, 0x3f4f5c28u, pnx_st, pnx_top, 0u, out_edx));
+            t10 = (XI_AT(-44) XiControlActor_XiControlActor_project_onto_plane(&l_c, (struct o_1001e6d0_1 *)(&self->p_150), 0x3f4f5c28u, 0x3f4f5c28u, pnx_st, pnx_top, 0u, out_edx));
             t11 = (*out_ecx);
             t12 = (uint32_t)(*out_edx);
             if (((uint8_t)t10) != 0u)
@@ -421,7 +421,7 @@ E_100aab70:;
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
-            t13 = (uint32_t)((uint32_t)(vec3_add_inplace(arg1, (struct o_1001e7d0_1 *)(&self->f_130)), 0u));
+            t13 = (uint32_t)((uint32_t)(vec3_add_inplace(arg1, (struct o_1001e6d0_1 *)(&self->f_130)), 0u));
             t14 = (*out_ecx);
             t15 = (uint32_t)(*out_edx);
             eax = t13;
@@ -450,7 +450,7 @@ E_100aacfc:;
     l_20 = (uintptr_t)(&self->f_130);
     l_24 = (uintptr_t)(&self->f_130);
     *out_eax = (uintptr_t)(&self->f_130);
-    t32 = sceVu0InnerProduct((struct o_1001e7d0_1 *)(&self->f_130), (struct o_1001e7d0_1 *)(&self->f_130), pnx_st, pnx_top, 0u);
+    t32 = sceVu0InnerProduct((struct o_1001e6d0_1 *)(&self->f_130), (struct o_1001e6d0_1 *)(&self->f_130), pnx_st, pnx_top, 0u);
     d33 = xi_fpop(pnx_st, pnx_top);
     if (!(d33 < ((double)g_1032e83c)))
     {
@@ -473,7 +473,7 @@ E_100aad31:;
     *out_ebx = l_14;
     *out_esi = l_18;
     *out_edi = l_1c;
-    return;
+    return eax;
 }
 
 #undef l_10
@@ -489,4 +489,4 @@ E_100aad31:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiControlActor_BlowBackControl(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a10) XiControlActor_BlowBackControl(((a0) == 0x100aabb6u ? 1u : (a0) == 0x100aabc1u ? 2u : (a0) == 0x100aabcbu ? 3u : (a0) == 0x100aac00u ? 4u : (a0) == 0x100aac1du ? 5u : (a0) == 0x100aac27u ? 6u : (a0) == 0x100aac44u ? 7u : (a0) == 0x100aac49u ? 8u : (a0) == 0x100aac54u ? 9u : (a0) == 0x100aac5eu ? 10u : (a0) == 0x100aac93u ? 11u : (a0) == 0x100aacb0u ? 12u : (a0) == 0x100aacbau ? 13u : (a0) == 0x100aacfcu ? 14u : (a0) == 0x100aad19u ? 15u : (a0) == 0x100aad31u ? 16u : 0u), (struct o_100aab70_1 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (struct o_100aab70_1 *)(uintptr_t)(a9), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))
+#define XiControlActor_BlowBackControl(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a10) XiControlActor_BlowBackControl(((a0) == 0x100aabb6u ? 1u : (a0) == 0x100aabc1u ? 2u : (a0) == 0x100aabcbu ? 3u : (a0) == 0x100aac00u ? 4u : (a0) == 0x100aac1du ? 5u : (a0) == 0x100aac27u ? 6u : (a0) == 0x100aac44u ? 7u : (a0) == 0x100aac49u ? 8u : (a0) == 0x100aac54u ? 9u : (a0) == 0x100aac5eu ? 10u : (a0) == 0x100aac93u ? 11u : (a0) == 0x100aacb0u ? 12u : (a0) == 0x100aacbau ? 13u : (a0) == 0x100aacfcu ? 14u : (a0) == 0x100aad19u ? 15u : (a0) == 0x100aad31u ? 16u : 0u), (struct o_100aab70_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (struct o_100aab70_1 *)(uintptr_t)(a9), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))

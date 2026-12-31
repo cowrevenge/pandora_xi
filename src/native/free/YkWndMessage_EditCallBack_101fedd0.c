@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndMessage_EditCallBack_101fedd0.h"
 
-void YkWndMessage_EditCallBack(uint32_t arg1, struct o_10001cc0_1 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t YkWndMessage_EditCallBack(uint32_t arg1, struct o_10001cc0_1 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -35,7 +35,7 @@ void YkWndMessage_EditCallBack(uint32_t arg1, struct o_10001cc0_1 **arg3, uint32
     t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)6u, (uintptr_t)0u);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    return;
+    return t2;
 L_101feded:;
     *out_eax = arg1;
     *out_edx = (uintptr_t)(*arg3);
@@ -46,8 +46,8 @@ L_101feded:;
     edx = t6;
 L_101fedfa:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndMessage_EditCallBack(a0, a1, a2, a3, a4, a5) (XI_SP(a3) YkWndMessage_EditCallBack((a0), (struct o_10001cc0_1 **)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define YkWndMessage_EditCallBack(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndMessage_EditCallBack((a0), (struct o_10001cc0_1 **)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

@@ -13,7 +13,7 @@ void sqshTriMeshLoad_in_file_sqshTriMesh_a_step_Reset(struct o_102b5360_0 *param
     param_1->f_10 = (uintptr_t)c_102b5460;
     param_1->f_2c = (uintptr_t)c_10291280;
     param_1->f_30 = (uintptr_t)c_102b2f60;
-    (SqBounds_Reset((struct o_10022fd0_0 *)(&param_1->p_14), out_eax, &pnx_callee_ecx), (*out_eax));
+    (SqBounds_Reset((struct o_1028d9c0_0 *)(&param_1->a_14[0]), out_eax, &pnx_callee_ecx), (*out_eax));
     param_1->f_34 = 0;
     param_1->f_38 = (uintptr_t)c_102b5580;
     param_1->f_3c = (uintptr_t)c_102b5650;

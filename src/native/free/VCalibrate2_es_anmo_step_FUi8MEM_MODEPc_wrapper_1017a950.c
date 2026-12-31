@@ -7,7 +7,7 @@
 
 void VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
@@ -330,7 +330,7 @@ E_1017aaf6:
                                 t20 = xi_ld32(XI_PTR(unsigned char *, esi) + (32));
                                 xi_st32(XI_PTR(unsigned char *, ebp) + (56), (uint32_t)(t20));
                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-                                (XiLiftActor_do_dbg_draw(XI_CAST(unsigned char *, loc_14), ebx, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+                                (XiLiftActor_do_dbg_draw(XI_CAST(unsigned char *, loc_14), ebx, ebx, edi, esi, (pnx_esp - 0x8u), pnx_callee_st, &pnx_callee_top, 0u), 0u);
                                 eax = loc_8;
                                 edx = loc_14;
                             }

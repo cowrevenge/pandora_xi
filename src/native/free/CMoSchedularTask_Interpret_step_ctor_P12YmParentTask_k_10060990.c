@@ -14,7 +14,7 @@
 extern void YmTask_ctor_P12YmParentTask(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YmTask_ctor_P12YmParentTask(sp, ...) (YmTask_ctor_P12YmParentTask)(__VA_ARGS__)
 #endif
-uintptr_t CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_k(struct o_10060990_0 *self, uint32_t arg4, uint32_t arg5, struct o_10060990_3 *arg1, struct o_10060960_t3 *arg2, uint32_t arg3, uint32_t in_edx)
+uintptr_t CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_k(struct o_10060990_0 *self, uint32_t arg4, uint32_t arg5, struct o_100439c0_3 *arg1, struct o_10060960_t3 *arg2, uint32_t arg3, uint32_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -24,7 +24,7 @@ uintptr_t CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_k(struct o_100609
     double d2;
     double d3;
     uintptr_t t1;
-    t1 = (YmTask_ctor_P12YmParentTask(-8, (uintptr_t)self, (uintptr_t)arg1, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
+    t1 = (YmTask_ctor_P12YmParentTask(-12, (uintptr_t)self, (uintptr_t)arg1, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     self->f_40 = arg4;
     self->f_0 = (struct o_10001cc0_1 *)c_1032bb80;
     self->f_48 = (uint8_t)((uint8_t)arg5);
@@ -48,4 +48,4 @@ L_100609d5:;
 #undef YmTask_ctor_P12YmParentTask
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_k(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a7) CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_k((struct o_10060990_0 *)(uintptr_t)(a0), (a1), (a2), (struct o_10060990_3 *)(uintptr_t)(a3), (struct o_10060960_t3 *)(uintptr_t)(a4), (a5), (a6))))
+#define CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_k(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a7) CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_k((struct o_10060990_0 *)(uintptr_t)(a0), (a1), (a2), (struct o_100439c0_3 *)(uintptr_t)(a3), (struct o_10060960_t3 *)(uintptr_t)(a4), (a5), (a6))))

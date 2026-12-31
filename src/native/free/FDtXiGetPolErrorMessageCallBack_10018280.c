@@ -17,7 +17,7 @@ void FDtXiGetPolErrorMessageCallBack(uint32_t param_1, uint32_t param_2, uint32_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (pol_error_message_show_ok_menu(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (*out_ecx), (*out_eax), in_cf, in_df, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    (pol_error_message_show_ok_menu(0u, (*out_ecx), (*out_ecx), (*out_eax), (*out_eax), in_cf, in_df, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
       XI_GLOBAL(uint32_t, 0x10456d17u) = (uint32_t)(0);
 ;
       return;

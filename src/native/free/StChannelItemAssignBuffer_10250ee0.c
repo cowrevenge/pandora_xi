@@ -46,7 +46,7 @@ L_10250f03:;
     else
     {
         *out_edx = in_edx;
-        ((uint32_t)sqMemFree(-16, arg1, (uintptr_t)(&g_10389748), 0x40u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+        ((uint32_t)sqMemFree(-20, arg1, (uintptr_t)(&g_10389748), 0x40u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
         t2 = (uint32_t)(*out_edx);
         edx = t2;
     }

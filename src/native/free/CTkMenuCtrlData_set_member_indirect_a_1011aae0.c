@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkMenuCtrlData_set_member_indirect_a_1011aae0.h"
 
-void CTkMenuCtrlData_set_member_indirect_a(struct o_1011aae0_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
+void CTkMenuCtrlData_set_member_indirect_a(struct o_100841a0_t3 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     *out_eax = param_2;
     param_1->f_cc = param_2;
@@ -10,4 +10,4 @@ void CTkMenuCtrlData_set_member_indirect_a(struct o_1011aae0_0 *param_1, uint32_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuCtrlData_set_member_indirect_a(a0, a1, a2) CTkMenuCtrlData_set_member_indirect_a((struct o_1011aae0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define CTkMenuCtrlData_set_member_indirect_a(a0, a1, a2) CTkMenuCtrlData_set_member_indirect_a((struct o_100841a0_t3 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

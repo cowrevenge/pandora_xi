@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_101433c0.h"
 
-void menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step(struct o_101433c0_0 *param_1)
+void menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step(struct o_10037020_1 *param_1)
 {
     param_1->f_8 = 0;
     param_1->f_4 = 0;
@@ -12,4 +12,4 @@ void menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step(struct o_101433c0_0 *param
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step(a0) menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step((struct o_101433c0_0 *)(uintptr_t)(a0))
+#define menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step(a0) menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step((struct o_10037020_1 *)(uintptr_t)(a0))

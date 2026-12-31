@@ -1,26 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10224160.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10224160 */
+#define XI_TYPED
 #include "menu_abisortw_fn_10224160_10224160.h"
 #include "menu_abisortw_fn_10224120_10224120.h"
 
-void menu_abisortw_fn_10224160(uint32_t *param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void menu_abisortw_fn_10224160(struct o_10224160_0 *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-*out_esi = (XI_GLOBAL(uint32_t, 0x1066714cu));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = (XI_GLOBAL(uint32_t, 0x1066714cu));
-      if ((XI_GLOBAL(uint32_t, 0x1066714cu)) == 0) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      if (param_2 < 0) {
-    param_2 = (uint32_t)(uintptr_t)((menu_abisortw_fn_10224120(XI_CAST(uint32_t *, (*out_ecx)), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 48u))), out_eax), (*out_eax)));
-        if (param_2 < 0) {
-          *out_eax = (uint32_t)(0); return;
+    *out_esi = g_1066714c;
+    uintptr_t iVar1;
+    iVar1 = g_1066714c;
+    if (g_1066714c == 0)
+    {
+        *out_eax = 0;
+        return;
+    }
+    if ((uint32_t)param_2 < 0)
+    {
+        param_2 = (menu_abisortw_fn_10224120((struct o_10224120_0 *)((struct o_10224160_3 *)(*out_ecx)), param_1->f_30, out_eax), (*out_eax));
+        if ((uint32_t)param_2 < 0)
+        {
+            *out_eax = 0;
+            return;
         }
-      }
-      *out_eax = (uint32_t)(param_2 * 0x30 + iVar1); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = (uint32_t)(((uint32_t)param_2 * 0x30) + (uint32_t)iVar1);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_abisortw_fn_10224160(a0, a1, a2, a3, a4, a5) menu_abisortw_fn_10224160((struct o_10224160_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -3,7 +3,7 @@
 #include "pol_message_request_open_shared_step_100f2550.h"
 #include "FFMsg_do_StartCallbacks_b_100f3430.h"
 
-uintptr_t pol_message_request_open_shared_step(struct o_100f2500_0 *self, uint32_t arg4, struct o_10003710_t3 *arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax)
+uintptr_t pol_message_request_open_shared_step(struct o_100f2500_0 *self, uint32_t arg4, uintptr_t arg5, uintptr_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax)
 {
     XI_ENTER
     struct x_FFMsg *ecx;
@@ -21,12 +21,12 @@ L_100f2561:;
     {
         self->f_8 = (uint16_t)1u;
     }
-    t1 = (arg1 & 0xffff0000u) | self->f_8;
+    t1 = ((uint32_t)arg1 & 0xffff0000u) | self->f_8;
     *out_eax = (uintptr_t)self;
-    t2 = (XI_AT(-32) FFMsg_do_StartCallbacks_b((struct o_100f3430_0 *)ecx, (uintptr_t)self, t1, arg1, arg2, arg3, arg4, (struct o_1000da80_t3 *)arg5, 0u, 0u));
+    t2 = (XI_AT(-32) FFMsg_do_StartCallbacks_b((struct o_100f3430_0 *)ecx, arg2, arg3, arg4, arg5, (uintptr_t)self, t1, (struct o_1000da80_t3 *)arg1, 0u, 0u));
     return t2;
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define pol_message_request_open_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a6) pol_message_request_open_shared_step((struct o_100f2500_0 *)(uintptr_t)(a0), (a1), (struct o_10003710_t3 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7))))
+#define pol_message_request_open_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a6) pol_message_request_open_shared_step((struct o_100f2500_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7))))

@@ -35,12 +35,12 @@ L_100b25af: ;
         {
             *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1035d2c0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1035d2c0u, 0u, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t1 = (*out_edx);
             edx = t1;
         }
         pnx_esp = pnx_sp0_src - 0xcu;
-        XiEvent_open_map_for_actor(arg1, arg2, arg3, arg4, arg5, 0u, (*out_edx), 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+        XiEvent_open_map_for_actor(arg4, arg5, arg1, arg2, arg3, 0u, (*out_edx), 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
         XI_GLOBAL(uint8_t, 0x104882b4u) = (uint8_t)((uint8_t)arg1);
 ;
         XI_GLOBAL(uint16_t, 0x104896e6u) = (uint16_t)((uint16_t)arg2);

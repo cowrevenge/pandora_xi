@@ -139,12 +139,12 @@ E_102adcc0:;
     }
     eax = (uintptr_t)arg1->f_34;
 E_102adccd:;
-    if (((struct o_10049520_v4 *)eax)->f_14 == 0u)
+    if (((struct o_1002b390_1 *)eax)->f_14 == 0u)
     {
-        ecx = ((struct o_10049520_v4 *)eax)->f_14;
+        ecx = ((struct o_1002b390_1 *)eax)->f_14;
         goto L_102add22;
     }
-    ecx = ((struct o_10049520_v4 *)eax)->f_14;
+    ecx = ((struct o_1002b390_1 *)eax)->f_14;
 E_102adcd4:;
     if (((int32_t)arg2) < 0)
     {

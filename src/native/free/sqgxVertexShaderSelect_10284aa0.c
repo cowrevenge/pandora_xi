@@ -67,7 +67,7 @@ L_10284af5: ;
     t2 = 0x103b4910u + esi * 4u;
     xi_st32(XI_PTR(unsigned char *, 0x103b5914u + esi * 8u), (uint32_t)(edx));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (sqgxVertexShaderCreate(0u, t2, eax, in_ebp, edi, esi, in_ebp, edi, esi, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (sqgxVertexShaderCreate(0u, t2, eax, in_ebp, edi, esi, in_ebp, edi, esi, (pnx_sp0_src - 0x10u), &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t3 = (XI_GLOBAL(uint32_t, 0x109a2744u)) + 1u;
     XI_GLOBAL(uint32_t, 0x109a2744u) = (uint32_t)(t3);
 ;

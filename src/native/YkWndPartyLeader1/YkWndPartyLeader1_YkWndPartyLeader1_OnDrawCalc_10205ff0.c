@@ -39,7 +39,7 @@ extern void YkWndParty_MasterCallBack(uintptr_t *, uintptr_t *, uintptr_t *);
 extern void YkWndParty_OnDrawCalc(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define YkWndParty_OnDrawCalc(sp, ...) (YkWndParty_OnDrawCalc)(__VA_ARGS__)
 #endif
-void YkWndPartyLeader1_YkWndPartyLeader1_OnDrawCalc(struct o_10205ff0_0 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YkWndPartyLeader1_YkWndPartyLeader1_OnDrawCalc(struct o_10205ff0_0 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
@@ -189,7 +189,7 @@ L_1020601b:;
     t28 = (YkWndParty_OnDrawCalc(-12, (uintptr_t)self, arg1, (uint32_t)eax, edx, out_eax, out_ecx, out_edx), (*out_eax));
     t29 = (*out_edx);
     *out_edx = t29;
-    return;
+    return t28;
 L_10206012:;
     *out_eax = eax;
     *out_edx = edx;
@@ -206,4 +206,4 @@ L_10206012:;
 #undef YkWndParty_OnDrawCalc
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndPartyLeader1_YkWndPartyLeader1_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) YkWndPartyLeader1_YkWndPartyLeader1_OnDrawCalc((struct o_10205ff0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define YkWndPartyLeader1_YkWndPartyLeader1_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndPartyLeader1_YkWndPartyLeader1_OnDrawCalc((struct o_10205ff0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

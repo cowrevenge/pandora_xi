@@ -3,7 +3,7 @@
 #include "perror_fragment_wrapper_l_1026d62d.h"
 #include "perror_fragment_10316dab.h"
 
-void perror_fragment_wrapper_l(uint32_t pnx_entry, struct o_1026d62d_1 *arg1, uint32_t in_ebp, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
+void perror_fragment_wrapper_l(uint32_t pnx_entry, uintptr_t arg1, uint32_t in_ebp, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -55,9 +55,9 @@ void perror_fragment_wrapper_l(uint32_t pnx_entry, struct o_1026d62d_1 *arg1, ui
 E_1026d62d:;
     l_4 = in_ebp;
     l_8 = in_esi;
-    t1 = arg1->f_1004c;
+    t1 = ((struct o_1026d62d_1 *)arg1)->f_1004c;
     l_c = t1;
-    *out_eax = (uintptr_t)arg1;
+    *out_eax = arg1;
     *out_ecx = t1;
     *out_edx = in_edx;
     t2 = XI_CALL_AT(-8, (uintptr_t)g_1032942c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
@@ -103,4 +103,4 @@ E_1026d652:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define perror_fragment_wrapper_l(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a6) perror_fragment_wrapper_l(((a0) == 0x1026d643u ? 1u : (a0) == 0x1026d64au ? 2u : (a0) == 0x1026d652u ? 3u : 0u), (struct o_1026d62d_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define perror_fragment_wrapper_l(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a6) perror_fragment_wrapper_l(((a0) == 0x1026d643u ? 1u : (a0) == 0x1026d64au ? 2u : (a0) == 0x1026d652u ? 3u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

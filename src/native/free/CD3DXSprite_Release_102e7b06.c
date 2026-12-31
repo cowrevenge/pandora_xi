@@ -16,7 +16,7 @@ void CD3DXSprite_Release(struct o_102e7b06_0 *param_1, uintptr_t *out_eax, uintp
     uVar2 = param_1->f_4;
     if ((*((uint32_t *)piVar1)) == 0)
     {
-        (XI_AT(-8) CD3DXSprite_scalar_deleting_dtor((struct o_102da767_0 *)((struct o_102e7b06_0 *)(*out_ecx)), 1u, (uint32_t)(*out_eax), (uintptr_t)((struct o_102e7b06_0 *)(*out_ecx)), 0u, 0u, &pnx_callee_ecx, &pnx_callee_esi));
+        (XI_AT(-8) CD3DXSprite_scalar_deleting_dtor((struct o_102da767_0 *)((struct o_102e7b06_0 *)(*out_ecx)), 1u, (*out_eax), (uintptr_t)((struct o_102e7b06_0 *)(*out_ecx)), 0u, 0u, &pnx_callee_ecx, &pnx_callee_esi));
         uVar2 = 0;
     }
     *out_eax = uVar2;

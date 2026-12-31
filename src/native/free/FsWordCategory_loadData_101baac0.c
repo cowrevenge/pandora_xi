@@ -421,7 +421,7 @@ E_101bac20:
     *out_eax = eax;
     *out_edx = t26;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t28 = (uint32_t)(uintptr_t)(FsWordEntry_FsWordEntry_set_PciPci5FS_ID((struct FsWordEntry *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t26, t27, t24 + 0x24u, t25, t23));
+    t28 = (uint32_t)(uintptr_t)(FsWordEntry_FsWordEntry_set_PciPci5FS_ID((struct FsWordEntry *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t25, t23, t26, t27, t24 + 0x24u));
     t29 = (*out_edx);
     eax = t28;
     edx = t29;
@@ -442,7 +442,7 @@ E_101bac6b:
     *out_edx = t34;
     t35 = xi_ld32(self + (24));
     pnx_esp = pnx_sp0_src - 0x20u;
-    t36 = FsWordEntry_FsWordEntry_set_PciPci5FS_ID(XI_CAST(struct FsWordEntry *, xi_ld32(XI_PTR(unsigned char *, t35) + (0))), t34, t33, t32, t31, t30);
+    t36 = FsWordEntry_FsWordEntry_set_PciPci5FS_ID(XI_CAST(struct FsWordEntry *, (uint32_t)(xi_ld32(t35))), t31, t30, t34, t33, t32);
     t37 = (*out_edx);
     eax = t36;
     edx = t37;
@@ -465,7 +465,7 @@ E_101bac95:
     *out_edx = t40;
     t43 = xi_ld32(self + (24));
     pnx_esp = pnx_sp0_src - 0x20u;
-    t44 = FsWordEntry_FsWordEntry_set_PciPci5FS_ID(XI_CAST(struct FsWordEntry *, xi_ld32(XI_PTR(unsigned char *, t43) + (4))), t42, t41, t40, t39, t38);
+    t44 = FsWordEntry_FsWordEntry_set_PciPci5FS_ID(XI_CAST(struct FsWordEntry *, xi_ld32(XI_PTR(unsigned char *, t43) + (4))), t39, t38, t42, t41, t40);
     t45 = (*out_edx);
     eax = t44;
     edx = t45;
@@ -624,7 +624,7 @@ E_101bad18:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(eax));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t51 = (uint32_t)(uintptr_t)(FsWordCategory_FsWordCategory_load_entries(0u, (struct FsWordCategory *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, edx, ecx, loc_28, loc_24, in_df, ebp, ebx, edi, edx, in_esi, of, pf, sf, zf, ebp, ebx, edi, in_esi, (pnx_esp - 0x18u), edx, loc_24, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t51 = (uint32_t)(uintptr_t)(FsWordCategory_FsWordCategory_load_entries(0u, (struct FsWordCategory *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), loc_28, eax, ecx, loc_28, loc_24, in_df, ebp, ebx, edi, edx, in_esi, of, pf, sf, zf, ebp, ebx, edi, in_esi, (pnx_esp - 0x18u), edx, loc_24, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t52 = (*out_edx);
     eax = t51;
     edx = t52;

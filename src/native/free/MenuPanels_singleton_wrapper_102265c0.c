@@ -18,8 +18,8 @@ void MenuPanels_singleton_wrapper(uintptr_t arg, uintptr_t *out_eax, uintptr_t *
 {
     XI_ENTER
     *out_eax = (uintptr_t)XI_CALL_AT(0, (uintptr_t)c_10226180, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg);
-    *out_ecx = (uintptr_t)((struct o_1007bb90_v29 *)(*out_eax));
-    *out_eax = MenuPanels_singleton_wrapper_step_GetDwordCell(-8, (uintptr_t)((struct o_1007bb90_v29 *)(*out_ecx)), arg);
+    *out_ecx = (uintptr_t)((struct o_10226390_0 *)(*out_eax));
+    *out_eax = MenuPanels_singleton_wrapper_step_GetDwordCell(-8, (uintptr_t)((struct o_10226390_0 *)(*out_ecx)), arg);
 }
 
 #undef MenuPanels_singleton_wrapper_step_GetDwordCell

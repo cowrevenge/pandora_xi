@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "fn_102b3cd0_102b3cd0.h"
 
-void fn_102b3cd0(struct o_102b3cd0_0 *arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t fn_102b3cd0(struct o_102b3cd0_0 *arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t ecx;
@@ -32,7 +32,7 @@ void fn_102b3cd0(struct o_102b3cd0_0 *arg1, uint32_t arg2, uint32_t in_ebx, uint
     t6 = arg1->f_14 - 1u;
     arg1->f_14 = t6;
     *out_edx = edx;
-    return;
+    return t6;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

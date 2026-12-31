@@ -43,6 +43,10 @@
 
 uint32_t script_eval_logical_expression(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -342,13 +346,13 @@ E_1006619a:
     t3 = (ScriptMacro_SetDwordValue(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     *out_edx = t4;
-    t5 = (script_value_ctor_empty_string((uint32_t)(pnx_sp0_src + (uint32_t)(-2156)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (script_value_ctor_empty_string((uint32_t)(pnx_sp0_src + (uint32_t)(-2156)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t6 = (*out_edx);
     *out_edx = t6;
-    t7 = (script_value_ctor_empty_string((uint32_t)(pnx_sp0_src + (uint32_t)(-2124)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (script_value_ctor_empty_string((uint32_t)(pnx_sp0_src + (uint32_t)(-2124)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = (YmSchedulerTask_forward_for_forward_to_YmSchedulerTask_call_atexit_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-2056))), 0u);
+    t9 = (YmSchedulerTask_forward_for_forward_to_YmSchedulerTask_call_atexit_shared_step((uint32_t)(pnx_sp0_src + (uint32_t)(-2056)), (uint32_t)(pnx_sp0_src - 0x808u), &pnx_callee_eax, &pnx_callee_edx), 0u);
     t10 = (*out_edx);
     *out_edx = t10;
     (gcPMsgDbg_ScanMessageCB_return_constant_helper((uint32_t)(pnx_sp0_src + (uint32_t)(-1540)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
@@ -436,7 +440,7 @@ E_10066685:
     xi_st32(pnx_sp0 + (-2208), (uint32_t)(t177));
     t178 = (script_eval_logical_expression_inner_step(XI_CAST(unsigned char *, 0x1047bf38u), t177, 0u, edi, t177, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t179 = (*out_edx);
-    t180 = (script_value_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-2112)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t180 = (script_value_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-2112)), (pnx_sp0_src - 0x8a4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t181 = (*out_edx);
     eax = t180;
     edx = t181;
@@ -450,9 +454,9 @@ E_100666f0:
     *out_edx = t187;
     t188 = pnx_gcall_at(pnx_esp, 0x10069b90u, 0x2u, 0u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-2056))), 0u, 0u);
     t189 = (*out_edx);
-    t190 = (script_value_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-2124)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t190 = (script_value_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-2124)), (pnx_sp0_src - 0x8a4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t191 = (*out_edx);
-    (script_value_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-2156)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (script_value_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-2156)), (pnx_sp0_src - 0x8a4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t192 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-2196));
     *out_esi = esi;
@@ -534,7 +538,7 @@ E_100662b3:
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x8a0u;
-                t36 = (script_value_ctor_empty_string((uint32_t)(pnx_sp0_src + (uint32_t)(-2136)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t36 = (script_value_ctor_empty_string((uint32_t)(pnx_sp0_src + (uint32_t)(-2136)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                 t37 = (*out_edx);
                 xi_st32(pnx_sp0 + (-2212), (uint32_t)(esi));
                 t38 = script_value_set_string(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-2136))), esi, 0u, edi, t37, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
@@ -945,7 +949,7 @@ E_10066564:
     xi_st32(pnx_sp0 + (-2212), (uint32_t)(t67));
     t68 = script_value_set_string(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-2124))), t67, 0u, edi, t67, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t69 = (*out_edx);
-    t70 = (script_value_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-2084)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t70 = (script_value_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-2084)), (pnx_sp0_src - 0x8a0u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t71 = (*out_edx);
     t72 = (script_value_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-2112)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t73 = (*out_edx);
@@ -987,7 +991,7 @@ E_100665e4:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8a0u;
-    t144 = (script_value_ctor_empty_string((uint32_t)(pnx_sp0_src + (uint32_t)(-2168)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t144 = (script_value_ctor_empty_string((uint32_t)(pnx_sp0_src + (uint32_t)(-2168)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t145 = (*out_edx);
     *out_edx = t145;
     t146 = script_value_to_string(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-2184))), ebp, edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx));

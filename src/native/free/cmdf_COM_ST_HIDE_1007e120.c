@@ -40,12 +40,12 @@ uint32_t cmdf_COM_ST_HIDE(void *self, uint32_t arg3, uintptr_t in_df, uintptr_t 
 #define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(uint32_t *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(uint32_t *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10077ed0_v112 *)(uintptr_t)(xi_my + (-84)))
+#define l_54 (*(struct o_10077ed0_v111 *)(uintptr_t)(xi_my + (-84)))
 #else
     uintptr_t l_60;
     uint32_t l_5c;
     uint32_t l_58;
-    struct o_10077ed0_v112 l_54;
+    struct o_10077ed0_v111 l_54;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -64,7 +64,7 @@ uint32_t cmdf_COM_ST_HIDE(void *self, uint32_t arg3, uintptr_t in_df, uintptr_t 
     l_5c = 1u;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcConfSet2(88, 1u, 0u, &pnx_callee_eax, out_ecx);
+    t1 = gcConfSet2(-96, 1u, 0u, &pnx_callee_eax, out_ecx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) == 0u)
@@ -92,7 +92,7 @@ uint32_t cmdf_COM_ST_HIDE(void *self, uint32_t arg3, uintptr_t in_df, uintptr_t 
     *((uint16_t *)&l_54.p_8) = (uint16_t)0x79u;
     l_60 = (uintptr_t)(&l_54);
     *out_edx = t4;
-    system_message_show_formatted(-96, 0x0u, (uintptr_t)(&l_54), in_df, in_ebp, edi, edx, in_esi, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    system_message_show_formatted(-100, 0x0u, (uintptr_t)(&l_54), in_df, in_ebp, edi, edx, in_esi, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t5 = (*out_edx);
     *out_edx = t5;
     return arg3;

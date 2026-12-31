@@ -16,7 +16,7 @@ void Sqgx_in_file_sqArray_e(uint32_t param_1, uint32_t param_2, uint32_t in_ebp,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = sqMemPoolAlloc(0u, 0u, 1u, 36u, 272357164u, 113u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    iVar1 = sqMemPoolAlloc(0u, 113u, 1u, 36u, 272357164u, 113u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       xi_st32(XI_PTR(unsigned char *, iVar1) + (28), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, iVar1) + (24), (uint32_t)(param_2));
       xi_st32(XI_PTR(unsigned char *, iVar1) + (32), (uint32_t)(0));

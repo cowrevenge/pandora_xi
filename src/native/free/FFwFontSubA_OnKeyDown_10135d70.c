@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10135d70 */
 #define XI_TYPED
 #include "FFwFontSubA_OnKeyDown_10135d70.h"
+#include "FFwFontSubA_OnKeyDown_inner_step_10135c00.h"
 
 /* not converted yet: FFwFontSubA_OnKeyDown_step_ClipCursor */
 #ifdef XI_JUDGE32
@@ -38,18 +39,6 @@ extern uintptr_t FFwFontSubA_wraps_assign_next_row_index_a(uintptr_t, uintptr_t 
 extern void FFwFontSubA_wraps_assign_next_row_index(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FFwFontSubA_wraps_assign_next_row_index(sp, ...) (FFwFontSubA_wraps_assign_next_row_index)(__VA_ARGS__)
 #endif
-/* not converted yet: FFwFontSubA_OnKeyDown_inner_step */
-#ifdef XI_JUDGE32
-#include "FFwFontSubA_OnKeyDown_inner_step_10135c00.h"
-#ifdef XI_STACK
-#define FFwFontSubA_OnKeyDown_inner_step(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(FFwFontSubA_OnKeyDown_inner_step)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define FFwFontSubA_OnKeyDown_inner_step(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(FFwFontSubA_OnKeyDown_inner_step)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t FFwFontSubA_OnKeyDown_inner_step(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define FFwFontSubA_OnKeyDown_inner_step(sp, ...) (FFwFontSubA_OnKeyDown_inner_step)(__VA_ARGS__)
-#endif
 /* not converted yet: FFwFontSubA_OnKeyDown_step_moveCursor */
 #ifdef XI_JUDGE32
 #include "FFwFontSubA_OnKeyDown_step_moveCursor_10135c40.h"
@@ -73,7 +62,7 @@ void FFwFontSubA_OnKeyDown(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_
         case 1:
             ;
         case 2:
-            *out_eax = FFwFontSubA_OnKeyDown_inner_step(-8, (uintptr_t)((struct o_10135d70_4 *)(*out_ecx)), param_1, out_eax, &pnx_callee_ecx);
+            *out_eax = (XI_AT(-8) FFwFontSubA_OnKeyDown_inner_step((struct o_10135c00_0 *)param_1, (*out_eax), &pnx_callee_ecx, out_edx));
             return;
         case 3:
             ;
@@ -96,7 +85,6 @@ void FFwFontSubA_OnKeyDown(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_
 #undef FFwFontSubA_OnKeyDown_step_ClipCursor
 #undef FFwFontSubA_wraps_assign_next_row_index_a
 #undef FFwFontSubA_wraps_assign_next_row_index
-#undef FFwFontSubA_OnKeyDown_inner_step
 #undef FFwFontSubA_OnKeyDown_step_moveCursor
 
 /* the judge's shim includes this file and calls it with 32-bit words */

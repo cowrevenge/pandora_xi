@@ -14,7 +14,7 @@
 extern void zone_do_FindEntryByName(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define zone_do_FindEntryByName(sp, ...) (zone_do_FindEntryByName)(__VA_ARGS__)
 #endif
-void VCalibrate2_es_anmo_inner_step(uint32_t param_1, uint32_t *param_2, struct o_10049520_v4 *param_3, uint32_t param_4, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void VCalibrate2_es_anmo_inner_step(uint32_t param_1, uint32_t *param_2, struct o_1002b390_1 *param_3, uintptr_t param_4, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -26,16 +26,16 @@ void VCalibrate2_es_anmo_inner_step(uint32_t param_1, uint32_t *param_2, struct 
     *out_ebx = (uint32_t)(*out_ecx);
     uint32_t iVar1;
     uintptr_t piVar2;
-    if (((*param_2) != 0) && ((zone_do_FindEntryByName(-16, 0x0u, 0u, (uintptr_t)param_2, (uintptr_t)param_3, param_4, in_ebp, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_ebx, in_edi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax)), ((int32_t)param_3->f_14) != 0))
+    if (((*param_2) != 0) && ((zone_do_FindEntryByName(-32, 0x0u, (uintptr_t)param_2, (uintptr_t)param_3, param_4, param_4, in_ebp, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_ebx, in_edi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax)), ((int32_t)param_3->f_14) != 0))
     {
         return;
     }
     iVar1 = 0;
     piVar2 = (uint32_t)(param_1 + 0x60);
-    while ((((struct o_1017af80_v23 *)piVar2)->f_0 == 0) || ((zone_do_FindEntryByName(-16, 0x0u, 0u, (uintptr_t)((struct o_1017af80_v23 *)piVar2), (uintptr_t)param_3, param_4, in_ebp, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_ebx, in_edi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax)), ((int32_t)param_3->f_14) == 0))
+    while ((((struct o_1017af80_v24 *)piVar2)->f_0 == 0) || ((zone_do_FindEntryByName(-32, 0x0u, (uintptr_t)((struct o_1017af80_v24 *)piVar2), (uintptr_t)param_3, param_4, param_4, in_ebp, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, in_ebx, in_edi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax)), ((int32_t)param_3->f_14) == 0))
     {
         iVar1 = iVar1 + 1;
-        piVar2 = (uintptr_t)((((struct o_1017af80_v23 *)piVar2) + (1)));
+        piVar2 = (uintptr_t)((((struct o_1017af80_v24 *)piVar2) + (1)));
         if (1 < iVar1)
         {
             return;
@@ -47,4 +47,4 @@ void VCalibrate2_es_anmo_inner_step(uint32_t param_1, uint32_t *param_2, struct 
 #undef zone_do_FindEntryByName
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define VCalibrate2_es_anmo_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) VCalibrate2_es_anmo_inner_step((a0), (uint32_t *)(uintptr_t)(a1), (struct o_10049520_v4 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define VCalibrate2_es_anmo_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) VCalibrate2_es_anmo_inner_step((a0), (uint32_t *)(uintptr_t)(a1), (struct o_1002b390_1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

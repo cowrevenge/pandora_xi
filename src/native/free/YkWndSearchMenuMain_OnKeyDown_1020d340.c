@@ -20,13 +20,13 @@
 #include "YmSePlayBeep_10037c50.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
 
-void YkWndSearchMenuMain_OnKeyDown(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndSearchMenuMain_OnKeyDown(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
@@ -208,14 +208,14 @@ E_1020d364:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t5 = YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, esi, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
 E_1020d369:
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = edx;
-    return;
+    return eax;
 L_1020d36d: ;
 E_1020d36d:
     if ((uint32_t)(int16_t)arg_0x8 - 1u > 0x10u)
@@ -248,7 +248,7 @@ E_1020d37c:
     case 0x1020d54eu: goto L_1020d54e;
     default: XI_TRAP(0x1020d37cu, "switch");
     }
-    return;
+    return 0;
 L_1020d383: ;
 E_1020d383:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
@@ -264,7 +264,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_1020d396:
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = edx;
-    return;
+    return eax;
 L_1020d39a: ;
 E_1020d39a:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
@@ -280,7 +280,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_1020d3ad:
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = edx;
-    return;
+    return eax;
 L_1020d3b1: ;
 E_1020d3b1:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
@@ -296,7 +296,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_1020d3c4:
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = edx;
-    return;
+    return eax;
 L_1020d3c8: ;
 E_1020d3c8:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
@@ -312,7 +312,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_1020d3db:
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = edx;
-    return;
+    return eax;
 L_1020d3df: ;
 E_1020d3df:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
@@ -328,7 +328,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_1020d3f2:
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = edx;
-    return;
+    return eax;
 L_1020d3f6: ;
 E_1020d3f6:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
@@ -344,7 +344,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_1020d409:
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = edx;
-    return;
+    return eax;
 L_1020d40d: ;
 E_1020d40d:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
@@ -360,7 +360,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_1020d420:
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = edx;
-    return;
+    return eax;
 L_1020d424: ;
 E_1020d424:
     if ((XI_GLOBAL(uint32_t, 0x106644c0u)) == 0u)
@@ -379,7 +379,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_1020d437:
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = edx;
-    return;
+    return eax;
 L_1020d43b: ;
 E_1020d43b:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(ecx + 0x5cu));
@@ -417,7 +417,7 @@ E_1020d567:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t52 = (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664494u))), 1u, esi, 1u, 0u, 0u, loc_8, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), esi, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t52 = YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664494u))), 0u, 0u, loc_8, 1u, esi, 1u, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), esi, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t53 = (*out_edx);
     eax = t52;
     edx = t53;
@@ -436,7 +436,7 @@ L_1020d58a: ;
 E_1020d58a:
     *out_esi = loc_4;
     *out_edx = edx;
-    return;
+    return eax;
 L_1020d452: ;
 E_1020d452:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(1u));
@@ -446,7 +446,7 @@ E_1020d452:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t38 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, 1u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t38 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, ecx), 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, eax, (uint32_t *)(uintptr_t)(out_edx));
     t39 = (*out_edx);
     eax = t38;
     edx = t39;
@@ -491,7 +491,7 @@ E_1020d493:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t28 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, 2u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t28 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, eax, (uint32_t *)(uintptr_t)(out_edx));
     t29 = (*out_ecx);
     t30 = (*out_edx);
     eax = t28;
@@ -570,7 +570,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_1020d4f1:
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = edx;
-    return;
+    return eax;
 L_1020d4f5: ;
 E_1020d4f5:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
@@ -583,7 +583,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_1020d502:
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = edx;
-    return;
+    return eax;
 L_1020d506: ;
 E_1020d506:
     if ((XI_GLOBAL(uint32_t, 0x106644c0u)) == 0u) goto L_1020d57b;
@@ -606,7 +606,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_1020d524:
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = edx;
-    return;
+    return eax;
 L_1020d528: ;
 E_1020d528:
     if ((XI_GLOBAL(uint32_t, 0x106644c0u)) == 0u) goto L_1020d57b;
@@ -631,7 +631,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_1020d54a:
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = edx;
-    return;
+    return eax;
 L_1020d54e: ;
 E_1020d54e:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(ecx + 0x5cu));

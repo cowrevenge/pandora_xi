@@ -12,7 +12,7 @@ uintptr_t D3DXDecodeDXT4(struct o_102f3d1a_0 *arg1, struct x_KzFQuat *arg2, uint
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uint32_t edx;
@@ -20,7 +20,7 @@ uintptr_t D3DXDecodeDXT4(struct o_102f3d1a_0 *arg1, struct x_KzFQuat *arg2, uint
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    t1 = (XI_AT(-12) D3DXDecodeDXT5(0u, (struct o_102f35dd_1 *)arg1, (uintptr_t)arg2, in_ebx, in_edi, in_edx, in_esi, (uint32_t)in_ebx, (struct o_10003710_t3 *)in_esi, (uintptr_t)arg2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = (XI_AT(-12) D3DXDecodeDXT5(0u, (struct o_102f35dd_1 *)arg1, (uintptr_t)arg2, in_ebx, in_edi, in_edx, in_esi, (uint32_t)in_ebx, (struct o_10003710_t3 *)in_esi, (uintptr_t)arg2, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (uint32_t)(*out_edx);
     if (((int32_t)t1) < 0)
     {
@@ -32,7 +32,7 @@ uintptr_t D3DXDecodeDXT4(struct o_102f3d1a_0 *arg1, struct x_KzFQuat *arg2, uint
         eax = t1;
         edx = t2;
         *out_edx = edx;
-        t3 = DecodePremult((struct x_KzFQuat *)arg1, eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+        t3 = DecodePremult((struct x_KzFQuat *)arg1, eax, 0u, pnx_callee_st, &pnx_callee_top, 0u);
         t4 = (uint32_t)(*out_edx);
         if (((int32_t)t3) < 0)
         {

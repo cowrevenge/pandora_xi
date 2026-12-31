@@ -3,16 +3,16 @@
 #include "YkWndFriendMenuMain_fn_101ebc10_101ebc10.h"
 #include "POLSTAT_OpenLevelGet_100f7b20.h"
 
-uint32_t YkWndFriendMenuMain_fn_101ebc10(struct o_101ebbd0_0 *self, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t saved_esi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YkWndFriendMenuMain_fn_101ebc10(struct o_10145ba0_0 *self, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t saved_esi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax_after_call = (POLSTAT_OpenLevelGet(&pnx_callee_eax), pnx_callee_eax);
     *out_esi = saved_esi;
     uintptr_t eax = (uint32_t)eax_after_call + 1u;
-    self->a_0[5].f_0 = eax;
-    return (uint32_t)eax;
-    return (uint32_t)eax;
+    self->a_0[0].f_14 = eax;
+    return eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndFriendMenuMain_fn_101ebc10(a0, a1, a2, a3, a4, a5, a6) YkWndFriendMenuMain_fn_101ebc10((struct o_101ebbd0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define YkWndFriendMenuMain_fn_101ebc10(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)YkWndFriendMenuMain_fn_101ebc10((struct o_10145ba0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

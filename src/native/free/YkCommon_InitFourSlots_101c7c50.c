@@ -10,7 +10,7 @@ void YkCommon_InitFourSlots(struct o_101c7c50_0 *param_1)
     puVar1 = (uintptr_t)(&param_1->a_0[4]);
     do
     {
-        param_1->a_0[(int32_t)iVar2].f_0 = 0;
+        param_1->a_0[(int32_t)iVar2] = 0;
         param_1->a_18[(int32_t)iVar2] = 0;
         *((uint16_t *)puVar1) = (uint16_t)0xffff;
         iVar2 = iVar2 + 1;

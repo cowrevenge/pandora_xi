@@ -90,7 +90,7 @@ E_1019a7b0:
     }
 E_1019a7b6:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), loc_14, loc_10, edi, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), loc_14, loc_10, edi, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((int32_t)edi < 14)
     {
         edx = edi;

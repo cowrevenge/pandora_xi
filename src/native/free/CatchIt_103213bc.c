@@ -196,7 +196,7 @@ E_10321403:
     *out_eax = t24;
     pnx_esp = pnx_sp0_src - 0x20u;
 
-    t29 = CallCatchBlock(XI_CAST(unsigned char *, ecx), t28, edi, t27, t26, t25, xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t29 = CallCatchBlock(XI_CAST(unsigned char *, ecx), t26, t25, xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), t28, edi, t27, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t30 = (*out_ecx);
     t31 = (*out_edx);
     eax = t29;

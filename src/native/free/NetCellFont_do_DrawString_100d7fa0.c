@@ -10,7 +10,7 @@ uint32_t NetCellFont_do_DrawString(uint32_t in_ebp, uint32_t in_edx, uint32_t pn
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -54,7 +54,7 @@ L_100d7fd8: ;
         *out_ecx = ecx;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        Font_DrawString(0u, XI_CAST(unsigned char *, (*out_ecx)), t3, cow_f2bits(d2), cow_f2bits(d1), 0x40800000u, edi, (*out_edx), esi, in_ebp, edi, esi, (pnx_esp - 0x14u), cow_f2bits(d2), cow_f2bits(d1), 0x40800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        Font_DrawString(0u, XI_CAST(unsigned char *, (*out_ecx)), t3, cow_f2bits(d2), cow_f2bits(d1), 0x40800000u, edi, (*out_edx), esi, in_ebp, edi, esi, (pnx_sp0_src - 0x1cu), cow_f2bits(d2), cow_f2bits(d1), 0x40800000u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t4 = (*out_ecx);
         t5 = (*out_edx);
         if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1048b6b4u))) + (4808)))

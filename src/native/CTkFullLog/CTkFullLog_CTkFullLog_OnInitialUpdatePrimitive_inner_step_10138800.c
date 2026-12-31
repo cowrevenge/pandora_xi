@@ -5,7 +5,7 @@
 #include "config_get_value_10193850.h"
 #include "get_font_by_index_101c8c30.h"
 
-void CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step(struct CTkFullLog *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkFullLog_CTkFullLog_OnInitialUpdatePrimitive_inner_step(struct CTkFullLog *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
@@ -129,5 +129,5 @@ L_1013889b: ;
         edi = edi + 2u;
         goto L_10138899;
     }
-    return;
+    return eax;
 }

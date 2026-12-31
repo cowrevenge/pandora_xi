@@ -56,7 +56,7 @@ L_1009f9aa: ;
             t6 = (t5 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (12));
             t7 = (t6 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg3) + (10));
             pnx_esp = pnx_sp0_src - 0x4u;
-            (RecvEffect(XI_CAST(unsigned char *, ecx), eax, t7, t6, t5, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (RecvEffect(XI_CAST(unsigned char *, ecx), t5, eax, t7, t6, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t8 = (*out_edx);
             if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(XI_PTR(unsigned char *, arg3) + (8)) * 4u))) + (288)) >> 1u & 1u)
             {

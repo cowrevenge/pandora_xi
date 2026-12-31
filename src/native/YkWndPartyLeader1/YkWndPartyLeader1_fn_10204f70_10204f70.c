@@ -21,9 +21,9 @@ void YkWndPartyLeader1_fn_10204f70(uintptr_t in_eax, uintptr_t *out_ecx, uintptr
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    struct o_10203520_0 *iVar1;
+    struct o_10204f70_v1 *iVar1;
     CTkInputCtrl_fn_101598b0(((struct o_100030c0_v5 *)(*out_ecx)), &pnx_callee_eax);
-    iVar1 = ((struct o_10203520_0 *)pnx_callee_eax);
+    iVar1 = ((struct o_10204f70_v1 *)pnx_callee_eax);
     if (iVar1 != 0)
     {
         ((uint32_t)gcGroupSolicitReqSet(-16, (uintptr_t)((struct o_100030c0_v5 *)(*out_ecx)), iVar1->f_78, 0, 0, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx));

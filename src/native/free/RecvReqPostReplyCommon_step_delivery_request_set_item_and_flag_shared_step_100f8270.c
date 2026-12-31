@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_100f8270.h"
 
-void RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t *out_eax)
+void RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step(uintptr_t param_1, uint32_t param_2, uintptr_t param_3, uintptr_t *out_eax)
 {
     uint32_t iVar1;
     iVar1 = 0;
@@ -26,4 +26,4 @@ void RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step(
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step(a0, a1, a2, a3) RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step(a0, a1, a2, a3) RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

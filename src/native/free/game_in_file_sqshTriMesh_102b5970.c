@@ -14,7 +14,7 @@ void game_in_file_sqshTriMesh(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, 
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
@@ -76,13 +76,13 @@ E_102b599d:
     t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
     *out_ecx = t5;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), t5, 0u, arg4, 3u, in_df, 0u, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), 3u, t5, 0u, arg4, in_df, 0u, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_ecx);
     t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
     *out_ecx = t6;
     *out_edx = arg5;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    (sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), t7, 1u, arg5, 3u, in_df, 0u, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), 3u, t7, 1u, arg5, in_df, 0u, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (arg6 != 0u)
@@ -115,7 +115,7 @@ E_102b59e2:
 E_102b59f5:
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t13 = sqMemPoolAlloc(0u, 1u, arg2 << 2u, 0x103c1fb0u, 0x1b2u, in_df, in_ebp, in_ebx, edi, esi, edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t13 = sqMemPoolAlloc(0u, 0x1b2u, 1u, arg2 << 2u, 0x103c1fb0u, in_df, in_ebp, in_ebx, edi, esi, edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             xi_st32(XI_PTR(unsigned char *, arg1) + (76), (uint32_t)(t13));
             esi = arg6;
             edi = t13;
@@ -141,7 +141,7 @@ E_102b5a30:
     *out_ecx = arg3;
     *out_edx = arg1 + 0x14u;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t14 = SqBounds_ComputeBounds(arg1 + 0x14u, eax, arg3, 0u, edi, esi, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u);
+    t14 = SqBounds_ComputeBounds(arg1 + 0x14u, eax, arg3, 0u, edi, esi, 0u, (pnx_esp - 0x10u), pnx_callee_st, &pnx_callee_top, 0u);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     if (arg6 == 0u)

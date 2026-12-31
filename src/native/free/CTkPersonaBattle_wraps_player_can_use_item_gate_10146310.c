@@ -36,7 +36,7 @@ L_10146329:;
     eax = g_105783e4;
     return (uint32_t)eax & 0xffffff00u;
 L_10146335:;
-    return ((uint32_t)eax & 0xffffff00u) | ((struct o_10146310_v4 *)eax)->f_1f;
+    return ((uint32_t)eax & 0xffffff00u) | ((struct o_10132b90_v56 *)eax)->f_1f;
     return eax;
 }
 

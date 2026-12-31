@@ -7,7 +7,7 @@ uint32_t CYySoundElem_IsTimerPositive(struct o_100367c0_0 *self, uint32_t in_fsw
 {
     double d1;
     uintptr_t eax = (*out_eax);
-    struct x_XiDateTime *t2;
+    uintptr_t t2;
     uint32_t t3;
     d1 = (double)self->f_1e4;
     if ((xi_fsw(d1, (double)g_103295d8, (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
@@ -17,9 +17,9 @@ uint32_t CYySoundElem_IsTimerPositive(struct o_100367c0_0 *self, uint32_t in_fsw
     eax = xi_fsw(d1, (double)g_103295d8, (*pnx_top), 0u, in_fswx) & 0x4100u;
     return (((uint32_t)eax) & 0xffffff00u) | 1u;
 L_100367d8:;
-    t2 = self->f_1e0;
-    *out_eax = (uintptr_t)t2;
-    t3 = CYySoundElem_IsHandleInFrameList((uintptr_t)t2, eax);
+    t2 = self->a_0[120];
+    *out_eax = t2;
+    t3 = CYySoundElem_IsHandleInFrameList(t2, eax);
     return t3;
     return (uint32_t)eax;
 }

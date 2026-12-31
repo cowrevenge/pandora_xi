@@ -21,20 +21,16 @@ uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest_c(struct o_101c4700
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_101c4700_v0 *new_self;
+    struct o_101bedd0_0 *new_self;
     uintptr_t callback;
-
-    /* f_4 carries a real object pointer: keep it in a real pointer slot */
-    new_self = (struct o_101c4700_v0 *)(uintptr_t)self->f_4;
-
-    /* the callback arrives in a widened pointer-sized slot, never a 32-bit word */
-    callback = (uintptr_t)a6;
-    if (callback == 0u)
+    callback = a6;
+    if (((uint32_t)callback) == 0u)
     {
         callback = (uintptr_t)c_101c4d50;
     }
-
-    return (uint32_t)XiFileImpl_XiFileImpl_request_sys_file_write(-28, (uintptr_t)new_self, a1, a2, a3, a4, a5, callback, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi);
+    new_self = self->f_4;
+    return ((uint32_t)XiFileImpl_XiFileImpl_request_sys_file_write(-28, (uintptr_t)new_self, a4, a5, callback, a1, a2, a3, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi));
+    return 0u;
 }
 
 #undef XiFileImpl_XiFileImpl_request_sys_file_write

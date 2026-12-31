@@ -30,25 +30,22 @@ void KmItem_KmItem_check_zone_flag(struct o_1021c160_0 *param_1, uintptr_t in_es
     char cVar1;
     uintptr_t uVar2;
     uVar2 = KmItem_fn_100fc160();
-    *out_eax = (uintptr_t)uVar2;
     if ((((uint32_t)uVar2 & 0x200000) != 0) && (cVar1 = (KmItem_fn_1021c1b0(in_esi, (*out_eax), out_eax), (uint32_t)(*out_eax)), cVar1 != '\0'))
     {
         *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
         return;
     }
     uVar2 = KmItem_fn_100fc160();
-    *out_eax = (uintptr_t)uVar2;
     if (((uint32_t)uVar2 & 0x800) == 0)
     {
-        param_1->a_0[0].f_14 = 0;
+        param_1->f_14 = 0;
         *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
         return;
     }
     uVar2 = KmItem_fn_100fc160();
-    *out_eax = (uintptr_t)uVar2;
     if (((uint32_t)uVar2 & 0x1000) == 0)
     {
-        *out_eax = ((uint32_t)gcZoneFlgOrSet(-8, 4096u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = ((uint32_t)gcZoneFlgOrSet(-12, 4096u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx));
         *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
         return;
     }

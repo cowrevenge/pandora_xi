@@ -7,7 +7,7 @@
 #include "YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_b_10209dd0.h"
 #include "YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_c_10209c40.h"
 
-void YkWndSearchMenuZoneSubA_OnCalc(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndSearchMenuZoneSubA_OnCalc(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -65,7 +65,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     case 0x1020a3adu: goto L_1020a3ad;
     default: XI_TRAP(0x1020a385u, "switch");
     }
-    return;
+    return 0;
 L_1020a38c: ;
     *out_eax = eax;
     *out_edx = edx;
@@ -73,7 +73,7 @@ L_1020a38c: ;
     t10 = (uint32_t)(uintptr_t)((YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_c((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_df, in_ebx, in_edi, edx, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t11 = (*out_edx);
     *out_edx = t11;
-    return;
+    return t10;
 L_1020a397: ;
     *out_eax = eax;
     *out_edx = edx;
@@ -81,7 +81,7 @@ L_1020a397: ;
     t8 = (uint32_t)(uintptr_t)((YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_df, in_ebx, in_edi, edx, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t9 = (*out_edx);
     *out_edx = t9;
-    return;
+    return t8;
 L_1020a3a2: ;
     *out_eax = eax;
     *out_edx = edx;
@@ -89,7 +89,7 @@ L_1020a3a2: ;
     t6 = (uint32_t)(uintptr_t)((YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_b(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_df, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t7 = (*out_edx);
     *out_edx = t7;
-    return;
+    return t6;
 L_1020a3ad: ;
     *out_eax = eax;
     *out_edx = edx;
@@ -100,5 +100,5 @@ L_1020a3ad: ;
     edx = t5;
 L_1020a3b4: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

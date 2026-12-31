@@ -3,7 +3,7 @@
 #include "YmResourceFile_do_Sub_10072c90.h"
 #include "YmResourceFile_Sub_10073b80.h"
 
-void YmResourceFile_do_Sub(uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t YmResourceFile_do_Sub(uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -50,7 +50,7 @@ L_10072ca4: ;
             {
                 *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                (YmResourceFile_Sub(0u, eax, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
+                YmResourceFile_Sub(0u, eax, edx, in_esi, (pnx_sp0_src - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t3 = (*out_edx);
                 eax = 0u;
                 edx = t3;
@@ -61,7 +61,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 *out_edx = edx;
                 t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
                 pnx_esp = pnx_sp0_src - 0x4u;
-                (YmResourceFile_Sub(0u, eax, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
+                YmResourceFile_Sub(0u, eax, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t2 = (*out_edx);
                 eax = t1;
                 edx = t2;
@@ -70,5 +70,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         if (eax != 0u) goto L_10072ca4;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

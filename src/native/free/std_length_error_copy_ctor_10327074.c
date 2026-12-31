@@ -18,7 +18,7 @@ void std_length_error_copy_ctor(struct o_10327074_0 *param_1, uintptr_t param_2,
 {
     XI_ENTER
     *out_esi = (uint32_t)(*out_ecx);
-    std_logic_error_copy_ctor(-8, (uintptr_t)param_1, param_2, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, out_edx);
+    std_logic_error_copy_ctor(-12, (uintptr_t)param_1, param_2, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, out_edx);
     param_1->f_0 = (uintptr_t)c_1034b46c;
     *out_eax = (uintptr_t)param_1;
     return;

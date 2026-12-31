@@ -10,7 +10,7 @@ void XiSkeletonActor_CollisionMouseCursor_inner_step(struct o_10035370_0 *param_
         *out_eax = 0;
         return;
     }
-    *out_eax = (uint32_t)((struct o_10035370_v3 *)iVar1)->f_32;
+    *out_eax = (uint32_t)((struct o_100342a0_v3 *)iVar1)->f_32;
     return;
 }
 

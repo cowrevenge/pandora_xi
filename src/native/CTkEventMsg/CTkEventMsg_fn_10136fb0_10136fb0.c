@@ -34,9 +34,9 @@ uintptr_t CTkEventMsg_fn_10136fb0(struct o_10136fb0_0 *self, uint32_t final_edx,
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = (CTkEventMsg_OnInitialUpdatePrimitive(-4, (uintptr_t)self, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (uint32_t)(*out_eax));
+    *out_eax = (CTkEventMsg_OnInitialUpdatePrimitive(-8, (uintptr_t)self, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (*out_eax));
     uintptr_t this2 = (uintptr_t)self->f_8;
-    *out_eax = CTkMenuCtrlData_GetDrawCtrlFrame(-4, this2, 0u, this2, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    *out_eax = CTkMenuCtrlData_GetDrawCtrlFrame(-8, this2, 0u, this2, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     if (result != 0)
     {
         result->f_44 = (uint8_t)((uint8_t)1u);

@@ -3,7 +3,7 @@
 #include "KaMenuAbilitySel_fn_10223e10_10223e10.h"
 #include "CTkHelp_SetHelpString_1013a320.h"
 
-void KaMenuAbilitySel_fn_10223e10(struct KaMenuAbilitySel *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KaMenuAbilitySel_fn_10223e10(struct KaMenuAbilitySel *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -45,7 +45,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
 L_10223e46: ;
     *out_edx = edx;
-    return;
+    return eax;
 L_10223e28: ;
     eax = 0x39fu;
     goto L_10223e2d;

@@ -15,7 +15,7 @@
 extern uintptr_t free_fload_1031df9e(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double, double *, unsigned *, uint32_t);
 #define free_fload_1031df9e(sp, ...) (free_fload_1031df9e)(__VA_ARGS__)
 #endif
-uint32_t free_ctrandisp1_1031df6b(uint32_t pnx_entry, void *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_ebx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t free_ctrandisp1_1031df6b(uint32_t pnx_entry, void *self, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_ebx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -92,7 +92,7 @@ E_1031df6b:;
     l_2e0 = t2;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t3 = ((uint32_t)free_fload_1031df9e(-740, (*out_ecx), t2, t1, 0u, ebx, t2, pnx_st, pnx_top, 0u));
+    t3 = ((uint32_t)free_fload_1031df9e(-740, t2, t1, in_eax, 0u, ebx, t2, pnx_st, pnx_top, 0u));
     t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
     d6 = xi_fpop(pnx_st, pnx_top);
@@ -143,4 +143,4 @@ E_1031df9b:;
 #undef l_a8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_ctrandisp1_1031df6b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a7) free_ctrandisp1_1031df6b(((a0) == 0x1031df80u ? 1u : (a0) == 0x1031df96u ? 2u : (a0) == 0x1031df9bu ? 3u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define free_ctrandisp1_1031df6b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a7) free_ctrandisp1_1031df6b(((a0) == 0x1031df80u ? 1u : (a0) == 0x1031df96u ? 2u : (a0) == 0x1031df9bu ? 3u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

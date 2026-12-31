@@ -17,12 +17,12 @@ uint32_t ZoneMapLoad_TriangleNormal(struct o_1016cb60_0 *arg1, uint32_t arg2, ui
     double x0;
     double x1;
     double x2;
-    d1 = (double)((float)xi_fr(pnx_fcw, ((double)arg1->f_38->f_0) - ((double)((struct o_1001e7d0_1 *)arg1->f_30)->f_0)));
-    d2 = (double)((float)xi_fr(pnx_fcw, ((double)arg1->f_38->f_4) - ((double)((struct o_1001e7d0_1 *)arg1->f_30)->f_4)));
-    d3 = xi_fr(pnx_fcw, ((double)arg1->f_38->f_8) - ((double)((struct o_1001e7d0_1 *)arg1->f_30)->f_8));
-    d4 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d3 * xi_fr(pnx_fcw, ((double)arg1->f_34->f_4) - ((double)((struct o_1001e7d0_1 *)arg1->f_30)->f_4))) - xi_fr(pnx_fcw, d2 * xi_fr(pnx_fcw, ((double)arg1->f_34->f_8) - ((double)((struct o_1001e7d0_1 *)arg1->f_30)->f_8)))));
-    d5 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * xi_fr(pnx_fcw, ((double)arg1->f_34->f_8) - ((double)((struct o_1001e7d0_1 *)arg1->f_30)->f_8))) - xi_fr(pnx_fcw, d3 * xi_fr(pnx_fcw, ((double)arg1->f_34->f_0) - ((double)((struct o_1001e7d0_1 *)arg1->f_30)->f_0)))));
-    d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg1->f_34->f_0) - ((double)((struct o_1001e7d0_1 *)arg1->f_30)->f_0)) * d2) - xi_fr(pnx_fcw, d1 * xi_fr(pnx_fcw, ((double)arg1->f_34->f_4) - ((double)((struct o_1001e7d0_1 *)arg1->f_30)->f_4))));
+    d1 = (double)((float)xi_fr(pnx_fcw, ((double)arg1->f_38->f_0) - ((double)((struct o_1001e6d0_1 *)arg1->f_30)->f_0)));
+    d2 = (double)((float)xi_fr(pnx_fcw, ((double)arg1->f_38->f_4) - ((double)((struct o_1001e6d0_1 *)arg1->f_30)->f_4)));
+    d3 = xi_fr(pnx_fcw, ((double)arg1->f_38->f_8) - ((double)((struct o_1001e6d0_1 *)arg1->f_30)->f_8));
+    d4 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d3 * xi_fr(pnx_fcw, ((double)arg1->f_34->f_4) - ((double)((struct o_1001e6d0_1 *)arg1->f_30)->f_4))) - xi_fr(pnx_fcw, d2 * xi_fr(pnx_fcw, ((double)arg1->f_34->f_8) - ((double)((struct o_1001e6d0_1 *)arg1->f_30)->f_8)))));
+    d5 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * xi_fr(pnx_fcw, ((double)arg1->f_34->f_8) - ((double)((struct o_1001e6d0_1 *)arg1->f_30)->f_8))) - xi_fr(pnx_fcw, d3 * xi_fr(pnx_fcw, ((double)arg1->f_34->f_0) - ((double)((struct o_1001e6d0_1 *)arg1->f_30)->f_0)))));
+    d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg1->f_34->f_0) - ((double)((struct o_1001e6d0_1 *)arg1->f_30)->f_0)) * d2) - xi_fr(pnx_fcw, d1 * xi_fr(pnx_fcw, ((double)arg1->f_34->f_4) - ((double)((struct o_1001e6d0_1 *)arg1->f_30)->f_4))));
     d7 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d6 * d6) + xi_fr(pnx_fcw, d5 * d5)) + xi_fr(pnx_fcw, d4 * d4));
     if (d7 != ((double)g_103295d8))
     {

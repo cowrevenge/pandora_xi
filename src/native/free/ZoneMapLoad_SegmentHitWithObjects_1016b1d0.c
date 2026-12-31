@@ -975,7 +975,7 @@ E_1016bd84:
                             *out_eax = eax;
                             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-188));
                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xe0u);
-    t105 = (uint32_t)(uintptr_t)((ZoneMapLoad_SegmentHitObjectTriangles(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-188)), eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg1, arg2, arg3, ebp, ebx, in_edi, esi, in_fswx, ebp, ebx, in_edi, esi, (pnx_esp - 0x20u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t105 = (uint32_t)(uintptr_t)((ZoneMapLoad_SegmentHitObjectTriangles(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg1, arg2, arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-188)), eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), ebp, ebx, in_edi, esi, in_fswx, ebp, ebx, in_edi, esi, (pnx_esp - 0x20u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
                             t106 = (*out_edx);
                             eax = t105;
                             edx = t106;

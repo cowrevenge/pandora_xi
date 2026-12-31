@@ -3,7 +3,7 @@
 #include "sse2_D3DXMatrixReflect_102fb770.h"
 #include "pnx_simd.h"
 
-void sse2_D3DXMatrixReflect(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_edx)
+uint32_t sse2_D3DXMatrixReflect(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -62,5 +62,5 @@ E_102fb781:
     { /* movups xmmword ptr [eax + 0x20], xmm2 */ uint32_t A = arg1 + 0x20u; pnx_st128(A, pnx_xmm[2]); }
     { /* movups xmmword ptr [eax + 0x30], xmm0 */ uint32_t A = arg1 + 0x30u; pnx_st128(A, pnx_xmm[0]); }
     *out_edx = arg2;
-    return;
+    return arg1;
 }

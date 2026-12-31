@@ -20,7 +20,7 @@ uint32_t XiAtelMess_idle(unsigned char *self, uint32_t in_af, uint32_t in_cf, ui
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -102,10 +102,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 ecx = t9;
                 edx = t10;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                t11 = (XiEvent_GetSingleton((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+                t11 = (XiEvent_GetSingleton((pnx_sp0_src - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
                 t12 = (*out_edx);
                 pnx_esp = pnx_sp0_src - 0x10u;
-                t13 = XiAtelMess_idle_inner_step(XI_CAST(unsigned char *, t11), edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                t13 = XiAtelMess_idle_inner_step(XI_CAST(unsigned char *, t11), edi, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t14 = (*out_edx);
                 *out_edx = t14;
                 (XiAtelMess_XiAtelMess_set_owner(XI_CAST(uint32_t *, edi), 1u), 0u);
@@ -131,7 +131,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t19 = (XiEvent_GetSingleton((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
             t20 = (*out_edx);
             *out_edx = t20;
-            t21 = XiAtelMess_MesDecode(0u, XI_CAST(unsigned char *, t19), in_af, in_cf, in_df, in_ebp, in_ebx, edi, esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t21 = XiAtelMess_MesDecode(0u, XI_CAST(unsigned char *, t19), in_af, in_cf, in_df, in_ebp, in_ebx, edi, esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t22 = (*out_edx);
             if (t21 == 0u)
             {
@@ -159,7 +159,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_edx = edx;
         t29 = xi_ld32(XI_PTR(unsigned char *, esi) + (92));
         pnx_esp = pnx_sp0_src - 0xcu;
-        t30 = XiEvent_StepTimedMessage(0u, XI_CAST(unsigned char *, esi), in_af, in_cf, in_df, in_ebp, in_ebx, edi, esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t30 = XiEvent_StepTimedMessage(0u, XI_CAST(unsigned char *, esi), in_af, in_cf, in_df, in_ebp, in_ebx, edi, esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t31 = (*out_edx);
         if (t30 != 1u)
         {

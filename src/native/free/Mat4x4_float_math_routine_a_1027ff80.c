@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Mat4x4_float_math_routine_a_1027ff80.h"
 
-void Mat4x4_float_math_routine_a(struct o_10028170_0 *arg1, struct o_10028170_0 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t Mat4x4_float_math_routine_a(struct o_10028170_0 *arg1, struct o_10028170_0 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d10;
@@ -52,8 +52,8 @@ void Mat4x4_float_math_routine_a(struct o_10028170_0 *arg1, struct o_10028170_0 
     arg1->f_38 = (float)((float)d15);
     d16 = xi_fr(pnx_fcw, ((double)arg2->f_3c) + ((double)arg1->f_3c));
     arg1->f_3c = (float)((float)d16);
-    return;
+    return (uintptr_t)arg1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Mat4x4_float_math_routine_a(a0, a1, a2, a3, a4) Mat4x4_float_math_routine_a((struct o_10028170_0 *)(uintptr_t)(a0), (struct o_10028170_0 *)(uintptr_t)(a1), (a2), (a3), (a4))
+#define Mat4x4_float_math_routine_a(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)Mat4x4_float_math_routine_a((struct o_10028170_0 *)(uintptr_t)(a0), (struct o_10028170_0 *)(uintptr_t)(a1), (a2), (a3), (a4)))

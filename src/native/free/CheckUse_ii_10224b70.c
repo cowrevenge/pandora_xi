@@ -16,7 +16,7 @@
 
 uint32_t CheckUse_ii(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
@@ -369,7 +369,7 @@ L_10224cb3: ;
 E_10224cb3:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t43 = MenuPanels_ComputeCount(XI_CAST(unsigned char *, 0x10666ec0u), arg1, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t43 = MenuPanels_ComputeCount(XI_CAST(unsigned char *, 0x10666ec0u), arg1, 0u, 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t43 == 0u) goto L_10224ebc;
 E_10224cca:
     *out_ebx = in_ebx;
@@ -382,7 +382,7 @@ E_10224cd4:
     *out_eax = eax;
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t39 = MenuPanels_ComputeCount(XI_CAST(unsigned char *, 0x10666ec0u), arg1, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t39 = MenuPanels_ComputeCount(XI_CAST(unsigned char *, 0x10666ec0u), arg1, 0u, 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t40 = (*out_ecx);
     t41 = (*out_edx);
     if (t39 == 0u)
@@ -438,7 +438,7 @@ E_10224d50:
     *out_eax = eax;
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t34 = CheckUse_i_shared_step(t33, t33, 0x63u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx));
+    t34 = CheckUse_i_shared_step(0x10485a30u, t33, 0x63u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx));
     t35 = (*out_ecx);
     t36 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x20u;
@@ -502,7 +502,7 @@ L_10224e9b: ;
 E_10224e9b:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t32 = MenuPanels_ComputeDelta(XI_CAST(unsigned char *, 0x10666ec0u), arg1, eax, ecx, ecx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t32 = MenuPanels_ComputeDelta(XI_CAST(unsigned char *, 0x10666ec0u), arg1, eax, ecx, ecx, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t32 >= xi_ld16(XI_PTR(unsigned char *, esi) + (6))) goto L_10224ebc;
 E_10224eb2:
     *out_ebx = in_ebx;

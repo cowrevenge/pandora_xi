@@ -12,6 +12,9 @@
 
 void StAvatarScene_RotatePanZoomRoll(uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x6cu;
@@ -128,7 +131,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x70u);
     t34 = (*out_edx);
     xi_st32(pnx_sp0 + (-80), (uint32_t)(esi));
     pnx_esp = pnx_sp0_src - 0x60u;
-    (sqxfXformTD_Update(esi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u), 0u);
+    (sqxfXformTD_Update(esi, esi, (pnx_sp0_src - 0x54u), pnx_st, pnx_top, 0u), 0u);
     return;
 L_102711b0: ;
     d15 = (double)arg_0x10;
@@ -150,7 +153,7 @@ L_102711b0: ;
     xi_stf32(pnx_sp0 + (-88), (float)((float)d17));
     xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-48))));
     pnx_esp = pnx_sp0_src - 0x4cu;
-    (SqVec_SetXyz(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-48))), cow_f2bits(d17), cow_f2bits(d16), 0u), 0u);
+    (SqVec_SetXyz((uint32_t)(pnx_sp0_src + (uint32_t)(-48)), cow_f2bits(d17), cow_f2bits(d16), 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     xi_st32(pnx_sp0 + (-96), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-48))));
     xi_st32(pnx_sp0 + (-100), (uint32_t)(esi + 0x68u));
     xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
@@ -158,7 +161,7 @@ L_102711b0: ;
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-48));
     pnx_esp = pnx_sp0_src - 0x4cu;
-    t18 = (SqQuatMul_RotateVec(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), esi + 0x68u, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), esi + 0x68u, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t18 = (SqQuatMul_RotateVec(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), esi + 0x68u, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (pnx_sp0_src - 0x6cu), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), esi + 0x68u, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t19 = (*out_ecx);
     t20 = (*out_edx);
     xi_st32(pnx_sp0 + (-80), (uint32_t)(esi));
@@ -169,7 +172,7 @@ L_102711b0: ;
     d23 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (100)) - (double)xi_ldf32(pnx_sp0 + (-56)));
     xi_stf32(XI_PTR(unsigned char *, esi) + (100), (float)((float)d23));
     pnx_esp = pnx_sp0_src - 0x5cu;
-    (sqxfXformTD_Update(esi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u), 0u);
+    (sqxfXformTD_Update(esi, esi, (pnx_sp0_src - 0x54u), pnx_st, pnx_top, 0u), 0u);
     return;
 L_1027124c: ;
     d11 = (double)arg_0x10;
@@ -224,6 +227,6 @@ L_102712a6: ;
 L_102712df: ;
     xi_st32(pnx_sp0 + (-80), (uint32_t)(esi));
     pnx_esp = pnx_sp0_src - 0x5cu;
-    (sqxfXformTD_Update(esi, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u), 0u);
+    (sqxfXformTD_Update(esi, esi, (pnx_sp0_src - 0x54u), pnx_st, pnx_top, 0u), 0u);
     return;
 }

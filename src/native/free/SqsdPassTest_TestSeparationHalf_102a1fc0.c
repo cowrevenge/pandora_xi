@@ -29,7 +29,7 @@ uintptr_t SqsdPassTest_TestSeparationHalf(uintptr_t in_esi, uintptr_t arg_0x4, d
 #define l_18 (*(float *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(float *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(float *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10024410_9 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10023290_v29 *)(uintptr_t)(xi_my + (-12)))
 #else
     uintptr_t l_30;
     uint32_t l_2c;
@@ -40,7 +40,7 @@ uintptr_t SqsdPassTest_TestSeparationHalf(uintptr_t in_esi, uintptr_t arg_0x4, d
     float l_18;
     float l_14;
     float l_10;
-    struct o_10024410_9 l_c;
+    struct o_10023290_v29 l_c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     double d1;
@@ -55,15 +55,15 @@ uintptr_t SqsdPassTest_TestSeparationHalf(uintptr_t in_esi, uintptr_t arg_0x4, d
     uintptr_t t9;
     l_1c = in_esi;
     l_20 = (uintptr_t)(&l_18);
-    d1 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_102a1fc0_2 *)arg_0x4)->f_14) - ((double)((struct o_102a1fc0_2 *)arg_0x4)->f_20)));
+    d1 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_10297400_3 *)arg_0x4)->f_14) - ((double)((struct o_10297400_3 *)arg_0x4)->f_20)));
     l_18 = (float)((float)d1);
-    d2 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_102a1fc0_2 *)arg_0x4)->f_18) - ((double)((struct o_102a1fc0_2 *)arg_0x4)->f_24)));
+    d2 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_10297400_3 *)arg_0x4)->f_18) - ((double)((struct o_10297400_3 *)arg_0x4)->f_24)));
     l_14 = (float)((float)d2);
-    d3 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_102a1fc0_2 *)arg_0x4)->f_1c) - ((double)((struct o_102a1fc0_2 *)arg_0x4)->f_28)));
+    d3 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_10297400_3 *)arg_0x4)->f_1c) - ((double)((struct o_10297400_3 *)arg_0x4)->f_28)));
     l_10 = (float)((float)d3);
     *out_ecx = (uintptr_t)(&l_18);
-    t4 = (uintptr_t)((struct o_102a1fc0_2 *)arg_0x4);
-    t5 = SqVec_Length((struct o_10024410_9 *)(&l_18), (*out_edx), pnx_st, pnx_top, 0u, out_edx);
+    t4 = (uintptr_t)((struct o_10297400_3 *)arg_0x4);
+    t5 = SqVec_Length((struct o_10023290_v29 *)(&l_18), (*out_edx), pnx_st, pnx_top, 0u, out_edx);
     t6 = (*out_ecx);
     d7 = xi_fpop(pnx_st, pnx_top);
     l_24 = (uintptr_t)(&l_c);
@@ -71,12 +71,12 @@ uintptr_t SqsdPassTest_TestSeparationHalf(uintptr_t in_esi, uintptr_t arg_0x4, d
     d8 = xi_fr(pnx_fcw, d7 * ((double)g_10329a08));
     arg_0x4 = xi_as_u32((float)((float)d8));
     *out_edx = (uintptr_t)(&l_c);
-    (SqBounds_GetCenter((uint32_t)t4 + 0x14u, (struct o_1001e7d0_1 *)(&l_c), pnx_st, pnx_top, 0u), 0u);
+    (SqBounds_GetCenter((uint32_t)t4 + 0x14u, (struct o_1001e6d0_1 *)(&l_c), pnx_st, pnx_top, 0u), 0u);
     t9 = (*out_edx);
     t10 = (uint32_t)arg_0x4;
     l_2c = t10;
     l_30 = (uintptr_t)(&l_c);
-    return SqgxContext_TestClipBounds(-44, (uintptr_t)(&l_c), t10, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, out_edx);
+    return SqgxContext_TestClipBounds(-52, (uintptr_t)(&l_c), t10, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, out_edx);
 }
 
 #undef SqgxContext_TestClipBounds

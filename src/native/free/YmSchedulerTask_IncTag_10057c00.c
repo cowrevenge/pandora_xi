@@ -6,7 +6,7 @@
 
 void YmSchedulerTask_IncTag(unsigned char *self, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
 uint32_t t1;
     uint32_t t2;
@@ -16,6 +16,6 @@ uint32_t t1;
     *out_edx = (uint32_t)(uintptr_t)(self);
     t2 = YmScheduler_GetNextTag(t1);
     t3 = (*out_edx);
-    (YmSchedulerTask_SetNextTag(XI_CAST(unsigned char *, t3), t2, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (YmSchedulerTask_SetNextTag(XI_CAST(unsigned char *, t3), t2, pnx_callee_st, &pnx_callee_top, 0u), 0u);
     return;
 }

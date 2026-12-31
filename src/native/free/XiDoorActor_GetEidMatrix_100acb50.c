@@ -7,7 +7,7 @@
 
 uint32_t XiDoorActor_GetEidMatrix(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -50,18 +50,18 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = (*out_edx);
     *out_ecx = t4;
     *out_edx = t5;
-    (YmCameraManager_fn_100274b0(arg2, t3, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (YmCameraManager_fn_100274b0(arg2, t3, 0u, pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     *out_ecx = t6;
     *out_edx = t7;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t8 = YmCameraManager_fn_100274b0(arg2 + 0x10u, arg2 + 0x10u, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t8 = YmCameraManager_fn_100274b0(arg2 + 0x10u, arg2 + 0x10u, 0u, pnx_callee_st, &pnx_callee_top, 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     *out_edx = t10;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t11 = YmCameraManager_fn_100274b0(arg2 + 0x20u, t8, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t11 = YmCameraManager_fn_100274b0(arg2 + 0x20u, t8, 0u, pnx_callee_st, &pnx_callee_top, 0u);
     t12 = (*out_edx);
     *out_edx = t12;
     return (t11 & 0xffffff00u) | 1u;

@@ -17,7 +17,7 @@ uint32_t inflateSetDictionary(struct o_102c41ff_0 *arg1, uint32_t in_edi, uint32
     uint32_t t4;
     struct o_102c41ff_v6 *t5;
     uint32_t t6;
-    struct o_10061380_7 *t7;
+    struct o_1002d340_16 *t7;
     uint32_t t8;
     t1 = arg_0xc;
     arg_0xc = t1;

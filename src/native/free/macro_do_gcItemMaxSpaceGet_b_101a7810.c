@@ -79,7 +79,7 @@ E_101a785f:
     *out_eax = t6;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t7 = macro_do_gcItemMaxSpaceGet_b_inner_step(edi, t6, eax, arg4, arg4, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = macro_do_gcItemMaxSpaceGet_b_inner_step(arg4, edi, t6, eax, arg4, (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if ((uint8_t)t7 == 0u)

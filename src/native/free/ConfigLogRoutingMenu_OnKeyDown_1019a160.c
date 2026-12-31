@@ -3,7 +3,7 @@
 #include "ConfigLogRoutingMenu_OnKeyDown_1019a160.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 
-void ConfigLogRoutingMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t ConfigLogRoutingMenu_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -46,7 +46,7 @@ uint32_t eax;
     case 0x1019a1d3u: goto L_1019a1d3;
     default: XI_TRAP(0x1019a17bu, "switch");
     }
-    return;
+    return 0;
 L_1019a182: ;
     t8 = xi_ld32(self + (20));
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662748u))) + (52), (uint32_t)(t8));
@@ -62,7 +62,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t11;
 L_1019a1ff: ;
     *out_edx = edx;
-    return;
+    return eax;
 L_1019a19d: ;
     t6 = xi_ld32(self + (20));
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662748u))) + (52), (uint32_t)(t6));

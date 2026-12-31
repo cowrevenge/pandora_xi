@@ -431,7 +431,7 @@ E_101679a0:;
         E_10167a9d:;
             t19 = ((loc_8 * 8u) + (uint32_t)arg_0x4) + 8u;
             arg_0x4 = t19;
-            if (((int32_t)(loc_c + 1u)) < ((int32_t)((struct o_100e70b0_0 *)loc_4)->f_8))
+            if (((int32_t)(loc_c + 1u)) < ((int32_t)((struct o_10033a70_1 *)loc_4)->f_8))
             {
                 loc_c = loc_c + 1u;
                 goto L_101679dd;

@@ -6,8 +6,8 @@ void XiEvent_XiEvent_save_wind_default(void)
 {
     if (g_10488978 == 0)
     {
-        g_104882b0 = ((struct o_1017a3d0_v1 *)g_1065cb04)->f_138;
-        g_104897ec = ((struct o_1017a3d0_v1 *)g_1065cb04)->f_13c;
+        g_104882b0 = ((struct o_10046380_v14 *)g_1065cb04)->f_138;
+        g_104897ec = ((struct o_10046380_v14 *)g_1065cb04)->f_13c;
     }
     g_10488978 = 1;
     return;

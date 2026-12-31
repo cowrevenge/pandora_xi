@@ -4,7 +4,7 @@
 #include "DmsgText_Append_10259120.h"
 #include "DmsgText_IsEmpty_10259150.h"
 
-uintptr_t DmsgCodeNode_do_Append(uint32_t pnx_entry, struct o_10259340_1 *self, struct o_10259780_2 *arg1, struct o_10259780_3 *in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10259780_7 *machine_edi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t DmsgCodeNode_do_Append(uint32_t pnx_entry, struct o_10259340_1 *self, struct o_10259780_2 *arg1, struct o_10259590_16 *in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10259340_7 *machine_edi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -153,7 +153,7 @@ uintptr_t DmsgCodeNode_do_Append(uint32_t pnx_entry, struct o_10259340_1 *self, 
     }
 E_10259780:;
     *out_edx = in_edx;
-    t1 = DmsgText_Append((struct o_10259120_0 *)self, (struct o_10018310_3 *)arg1, out_edx);
+    t1 = DmsgText_Append((struct o_10259120_0 *)self, (struct o_1001b0f0_6 *)arg1, out_edx);
     t2 = ((struct o_10259780_9 *)(*out_ecx));
     t3 = (*out_edx);
     if (t2->f_0 != 1u)
@@ -192,19 +192,19 @@ E_10259780:;
             arg1->f_14 = edx;
         L_102597c9:;
         E_102597c9:;
-            if (((struct o_10259780_v74 *)eax)->f_4 != 0)
+            if (((struct o_10259590_v113 *)eax)->f_4 != 0)
             {
-                eax = (uintptr_t)((struct o_10259780_v74 *)eax)->f_4;
+                eax = (uintptr_t)((struct o_10259590_v113 *)eax)->f_4;
                 goto L_1025979c;
             }
-            eax = (uintptr_t)((struct o_10259780_v74 *)eax)->f_4;
+            eax = (uintptr_t)((struct o_10259590_v113 *)eax)->f_4;
         E_102597d0:;
         }
     E_102597d1:;
-        *((uint32_t *)ecx) = 0u;
+        *((uintptr_t *)ecx) = 0u;
     }
 E_102597d7:;
-    (DmsgText_IsEmpty((uint32_t *)((struct o_10003710_v53 *)ecx), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    (DmsgText_IsEmpty(((uintptr_t *)ecx), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return eax;
@@ -227,7 +227,7 @@ E_102597bb:;
         goto L_102597c9;
     }
 E_102597c0:;
-    ((struct o_10259780_v91 *)eax)->f_10 = (uintptr_t)arg1;
+    ((struct o_10259590_v111 *)eax)->f_10 = (uintptr_t)arg1;
     edx = ((struct o_10259780_v93 *)edi)->f_c;
     goto L_102597c6;
 }
@@ -236,4 +236,4 @@ E_102597c0:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgCodeNode_do_Append(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a8) DmsgCodeNode_do_Append(((a0) == 0x10259790u ? 1u : (a0) == 0x10259797u ? 2u : (a0) == 0x1025979cu ? 3u : (a0) == 0x102597a4u ? 4u : (a0) == 0x102597acu ? 5u : (a0) == 0x102597b1u ? 6u : (a0) == 0x102597bbu ? 7u : (a0) == 0x102597c0u ? 8u : (a0) == 0x102597c6u ? 9u : (a0) == 0x102597c9u ? 10u : (a0) == 0x102597d0u ? 11u : (a0) == 0x102597d1u ? 12u : (a0) == 0x102597d7u ? 13u : 0u), (struct o_10259340_1 *)(uintptr_t)(a1), (struct o_10259780_2 *)(uintptr_t)(a2), (struct o_10259780_3 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct o_10259780_7 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))
+#define DmsgCodeNode_do_Append(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a8) DmsgCodeNode_do_Append(((a0) == 0x10259790u ? 1u : (a0) == 0x10259797u ? 2u : (a0) == 0x1025979cu ? 3u : (a0) == 0x102597a4u ? 4u : (a0) == 0x102597acu ? 5u : (a0) == 0x102597b1u ? 6u : (a0) == 0x102597bbu ? 7u : (a0) == 0x102597c0u ? 8u : (a0) == 0x102597c6u ? 9u : (a0) == 0x102597c9u ? 10u : (a0) == 0x102597d0u ? 11u : (a0) == 0x102597d1u ? 12u : (a0) == 0x102597d7u ? 13u : 0u), (struct o_10259340_1 *)(uintptr_t)(a1), (struct o_10259780_2 *)(uintptr_t)(a2), (struct o_10259590_16 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct o_10259340_7 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

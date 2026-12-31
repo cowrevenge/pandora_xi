@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "menu_roomlist_fn_101d6c80_101d6c80.h"
 
-void menu_roomlist_fn_101d6c80(struct o_101d6c80_0 *param_1)
+void menu_roomlist_fn_101d6c80(struct o_10145ba0_0 *param_1)
 {
-    param_1->f_14 = 0;
+    param_1->a_0[0].f_14 = 0;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_roomlist_fn_101d6c80(a0) menu_roomlist_fn_101d6c80((struct o_101d6c80_0 *)(uintptr_t)(a0))
+#define menu_roomlist_fn_101d6c80(a0) menu_roomlist_fn_101d6c80((struct o_10145ba0_0 *)(uintptr_t)(a0))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "GeneratorClone_Accumulate_1004e360.h"
 
-void GeneratorClone_Accumulate(struct o_1001e7d0_1 *param_1, struct o_1001e7d0_1 *param_2)
+void GeneratorClone_Accumulate(struct o_1001e6d0_1 *param_1, struct o_1001e6d0_1 *param_2)
 {
     param_1->f_0 = param_2->f_0 + param_1->f_0;
     param_1->f_4 = param_2->f_4 + param_1->f_4;
@@ -11,4 +11,4 @@ void GeneratorClone_Accumulate(struct o_1001e7d0_1 *param_1, struct o_1001e7d0_1
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GeneratorClone_Accumulate(a0, a1) GeneratorClone_Accumulate((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1))
+#define GeneratorClone_Accumulate(a0, a1) GeneratorClone_Accumulate((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1))

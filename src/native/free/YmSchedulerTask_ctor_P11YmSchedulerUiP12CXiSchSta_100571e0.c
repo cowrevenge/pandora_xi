@@ -19,7 +19,7 @@ void YmSchedulerTask_ctor_P11YmSchedulerUiP12CXiSchSta(uint32_t param_1, uint32_
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
     int iVar2;
-    *out_eax = CMoTask_Constructor(XI_CAST(unsigned char *, param_1), (*out_eax), (*out_edx), (pnx_esp - 0x4u), out_eax, out_edx);
+    *out_eax = CMoTask_Constructor(XI_CAST(unsigned char *, param_1), (*out_eax), (*out_edx), (pnx_sp0_src - 0xcu), out_eax, out_edx);
       *out_eax = (CMoAttachments_Construct((uint32_t)((int)param_1 + 0x34), 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
       *out_eax = (CMoOtTask_Clear(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0xb4)), out_eax, &pnx_callee_ecx), (*out_eax));
       puVar1 = (uint32_t)((int)param_1 + 0xc0);
@@ -32,7 +32,7 @@ void YmSchedulerTask_ctor_P11YmSchedulerUiP12CXiSchSta(uint32_t param_1, uint32_
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032b860u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0x1032b844u));
       *out_eax = (YmSchedulerTask_fn_100573b0(XI_CAST(uint32_t *, param_1)), 0u);
-      *out_eax = (YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object(param_1, (*out_eax), (pnx_esp - 0x4u), out_edx), 0u);
+      *out_eax = (YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object(param_1, (*out_eax), (pnx_sp0_src - 0xcu), out_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

@@ -19,7 +19,7 @@ uint32_t eax;
             {
                 eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                (SoundVolume_SendStopToLobby(XI_CAST(unsigned char *, eax), ecx, (pnx_esp - 0x8u)), 0u);
+                (SoundVolume_SendStopToLobby(XI_CAST(unsigned char *, eax), ecx, (pnx_sp0_src - 0xcu)), 0u);
             }
         }
         self->field_0x1e0 = (uint32_t)(0u);

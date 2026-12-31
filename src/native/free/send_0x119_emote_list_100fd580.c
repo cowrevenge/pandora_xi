@@ -14,14 +14,14 @@ void send_0x119_emote_list(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *ou
 {
     uintptr_t pnx_callee_ecx = 0u;
     struct o_100fc7f0_v11 *iVar1;
-    iVar1 = ((struct o_100fc7f0_v11 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 281u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 281u, out_eax, &pnx_callee_ecx, out_edx, 281u, 281u, 0u));
+    iVar1 = ((struct o_100fc7f0_v11 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 281u, out_eax, &pnx_callee_ecx, out_edx, 281u, 0u, 0u));
     if (iVar1 == 0)
     {
         *out_eax = 0;
         return;
     }
-    *out_eax = (enQueSet((struct o_100ddd20_0 *)iVar1, 4, 0, out_edx), 0u);
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
+    *out_eax = enQueSet((struct o_100ddd20_0 *)iVar1, 4, 0, out_edx);
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
     return;
 }
 

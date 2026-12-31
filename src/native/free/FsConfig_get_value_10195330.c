@@ -19,7 +19,7 @@ void FsConfig_get_value(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ec
         *out_eax = 0xffffffff;
         return;
     }
-    *out_eax = *(uint32_t *)&iVar1->f_8;
+    *out_eax = iVar1->f_8;
     return;
 }
 

@@ -234,13 +234,13 @@ E_100f1e7a:;
     {
         ecx = (uintptr_t)t3;
     E_100f1e8a:;
-        if ((uintptr_t)self->f_28 != ecx)
+        if (self->f_28 != ecx)
         {
         E_100f1e8f:;
             if (((struct o_100f1b20_v37 *)ecx)->f_1058 != 0u)
             {
             E_100f1e99:;
-                *out_eax = (uintptr_t)((struct o_100f1c40_11 *)eax);
+                *out_eax = (uintptr_t)((struct o_100f1ba0_6 *)eax);
                 t4 = ((XI_AT(-8) FFMsg_MsgOperation_Clear(0u, (struct o_100f2a70_1 *)((struct o_100f1e70_v101 *)ecx), in_ebx, edx, esi, (struct o_100f2a70_1 *)esi, out_eax, &pnx_callee_ebx, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
                 t5 = (*out_edx);
                 eax = t4;
@@ -256,13 +256,13 @@ E_100f1e9e:;
     esi = (uintptr_t)self->f_1c;
 L_100f1ea6:;
 E_100f1ea6:;
-    if ((uintptr_t)self->f_28 != esi)
+    if (self->f_28 != esi)
     {
     E_100f1eab:;
         if (((struct o_100f1b20_v37 *)esi)->f_1058 != 0u)
         {
         E_100f1eb5:;
-            *out_eax = (uintptr_t)((struct o_100f1c40_11 *)eax);
+            *out_eax = (uintptr_t)((struct o_100f1ba0_6 *)eax);
             t6 = ((XI_AT(-12) FFMsg_MsgOperation_Clear(0u, (struct o_100f2a70_1 *)((struct o_100f1e70_v101 *)esi), in_ebx, edx, (uintptr_t)((struct o_100f1e70_v101 *)esi), (struct o_100f2a70_1 *)((struct o_100f1e70_v101 *)esi), out_eax, &pnx_callee_ebx, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
             t7 = (*out_edx);
             eax = t6;
@@ -279,7 +279,7 @@ L_100f1ec3:;
 E_100f1ec3:;
     if (self->f_28 != 0)
     {
-        ecx = (uintptr_t)self->f_28;
+        ecx = self->f_28;
     E_100f1ecb:;
         if (ecx != (uintptr_t)self->f_20)
         {
@@ -304,11 +304,11 @@ E_100f1ec3:;
                     {
                         eax = ((uint32_t)eax & 0xffffff00u) | self->f_6;
                     E_100f1ee5:;
-                        *out_eax = (uintptr_t)((struct o_100f1c40_11 *)eax);
-                        t10 = (FFMsg_MsgOperation_AbortStep(-8, 0x0u, (uintptr_t)self->f_28, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+                        *out_eax = (uintptr_t)((struct o_100f1ba0_6 *)eax);
+                        t10 = (FFMsg_MsgOperation_AbortStep(-8, 0x0u, self->f_28, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
                         eax = t10;
                     E_100f1eed:;
-                        self->f_28 = 0;
+                        self->f_28 = 0u;
                     }
                 }
             }

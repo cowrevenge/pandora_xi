@@ -15,7 +15,7 @@ uint32_t CTkMsgWinData_CTkMsgWinData_line_is_target_kind(uint32_t arg1, uint32_t
     }
     return arg1 & 0xffffff00u;
 L_10129b8d:;
-    t1 = (XI_AT(-20) CTkMsgWinData_fn_10129bb0((uint8_t)arg1, 0u, 0xbbu, 0xbcu, in_eax, in_edx, 0u, out_ecx, out_edx, &pnx_callee_esi));
+    t1 = (XI_AT(-20) CTkMsgWinData_fn_10129bb0(0xbcu, (uint8_t)arg1, 0u, 0xbbu, in_eax, in_edx, 0u, out_ecx, out_edx, &pnx_callee_esi));
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;

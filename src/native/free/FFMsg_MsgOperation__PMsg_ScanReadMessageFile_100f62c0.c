@@ -15,7 +15,7 @@
 extern uintptr_t FFMsg_MsgOperation_scanMessageFile(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FFMsg_MsgOperation_scanMessageFile(sp, ...) (FFMsg_MsgOperation_scanMessageFile)(__VA_ARGS__)
 #endif
-void FFMsg_MsgOperation__PMsg_ScanReadMessageFile(uint32_t pnx_entry, struct o_100f62c0_1 *arg1, uintptr_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_sf, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t FFMsg_MsgOperation__PMsg_ScanReadMessageFile(uint32_t pnx_entry, struct o_100f62c0_1 *arg1, uintptr_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_sf, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -178,7 +178,7 @@ E_100f6313:;
                 ecx = (uintptr_t)arg1->f_0;
             E_100f6328:;
                 t6 = arg1->f_c8;
-                ((struct o_10080d20_1 *)ecx)->f_14 = (uint16_t)((uint16_t)t6);
+                ((struct o_1007ffa0_v195 *)ecx)->f_14 = (uint16_t)((uint16_t)t6);
                 edx = ((uint32_t)edx & 0xffff0000u) | t6;
             }
         }
@@ -188,7 +188,7 @@ E_100f6333:;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef FFMsg_MsgOperation_scanMessageFile

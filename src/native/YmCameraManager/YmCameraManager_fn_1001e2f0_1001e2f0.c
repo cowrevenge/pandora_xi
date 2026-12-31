@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmCameraManager_fn_1001e2f0_1001e2f0.h"
 
-void YmCameraManager_fn_1001e2f0(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax)
+uint32_t YmCameraManager_fn_1001e2f0(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax)
 {
     if (g_10456db0 != 0u)
     {
@@ -22,5 +22,5 @@ L_1001e309:;
 L_1001e310:;
     g_10456db0 = (uint8_t)((uint8_t)arg1);
     *(uint32_t *)&g_10456db4 = arg3;
-    return;
+    return (uint32_t)((in_eax & 0xffffff00u) | ((uint8_t)arg1));
 }

@@ -51,7 +51,7 @@ uint32_t eax;
                 *out_ecx = ecx;
                 *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-                (SqObject_Release(eax, (pnx_esp - 0x8u), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (SqObject_Release(eax, (pnx_sp0_src - 0xcu), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t3 = (*out_ecx);
                 t4 = (*out_edx);
                 ecx = t3;

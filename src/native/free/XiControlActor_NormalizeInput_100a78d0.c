@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiControlActor_NormalizeInput_100a78d0.h"
 
-void XiControlActor_NormalizeInput(struct o_100a78d0_0 *self, float *arg2, uint32_t in_eax, uint32_t in_fswx, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax)
+uintptr_t XiControlActor_NormalizeInput(struct o_100a78d0_0 *self, float *arg2, uint32_t in_eax, uint32_t in_fswx, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax)
 {
     XI_ENTER
     double d1;
@@ -81,8 +81,8 @@ void XiControlActor_NormalizeInput(struct o_100a78d0_0 *self, float *arg2, uint3
     d11 = xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x4)) * ((double)(*arg2)));
     *arg2 = (float)((float)d11);
     self->f_594 = t9;
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiControlActor_NormalizeInput(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a4) XiControlActor_NormalizeInput((struct o_100a78d0_0 *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9)))
+#define XiControlActor_NormalizeInput(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a4) XiControlActor_NormalizeInput((struct o_100a78d0_0 *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9))))

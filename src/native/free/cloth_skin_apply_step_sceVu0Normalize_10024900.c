@@ -51,7 +51,7 @@ extern void cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_a(uintptr_t, uin
 extern void cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub(sp, ...) (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub)(__VA_ARGS__)
 #endif
-void cloth_skin_apply_step_sceVu0Normalize(uint32_t pnx_entry, struct o_10024900_1 *self, uintptr_t arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_zf, struct o_10024900_1 *machine_ebx, struct o_10003710_v53 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void cloth_skin_apply_step_sceVu0Normalize(uint32_t pnx_entry, struct o_10024900_1 *self, uintptr_t arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_zf, struct o_10024900_1 *machine_ebx, struct o_10001e70_v183 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -69,7 +69,7 @@ void cloth_skin_apply_step_sceVu0Normalize(uint32_t pnx_entry, struct o_10024900
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -561,11 +561,11 @@ void cloth_skin_apply_step_sceVu0Normalize(uint32_t pnx_entry, struct o_10024900
             break;
     }
 E_10024900:;
-    if (((int32_t)(((struct o_10024900_v209 *)self->f_42)->f_0 + ((struct o_10024900_v209 *)self->f_42)->f_2)) <= 0)
+    if (((int32_t)(((struct o_10023290_v51 *)self->f_42)->f_0 + ((struct o_10023290_v51 *)self->f_42)->f_2)) <= 0)
     {
         eax = self->f_42;
         edx = 0u;
-        esi = ((struct o_10024900_v209 *)self->f_42)->f_0;
+        esi = ((struct o_10023290_v51 *)self->f_42)->f_0;
         edi = (uintptr_t)self->f_36;
     }
     else
@@ -579,7 +579,7 @@ E_10024900:;
         *((uint32_t *)eax) = 0x3f800000u;
         ((uint32_t *)eax)[-1] = 0u;
         ((uint32_t *)eax)[1] = 0u;
-        if (((int32_t)((uint32_t)edx + 1u)) < ((int32_t)(((struct o_10024900_v209 *)self->f_42)->f_0 + ((struct o_10024900_v209 *)self->f_42)->f_2)))
+        if (((int32_t)((uint32_t)edx + 1u)) < ((int32_t)(((struct o_10023290_v51 *)self->f_42)->f_0 + ((struct o_10023290_v51 *)self->f_42)->f_2)))
         {
             eax = (uintptr_t)(((uint32_t *)eax) + (15));
             edx = (uint32_t)edx + 1u;
@@ -587,7 +587,7 @@ E_10024900:;
         }
         eax = (uintptr_t)(((uint32_t *)eax) + (15));
         edx = (uint32_t)edx + 1u;
-        esi = ((struct o_10024900_v209 *)self->f_42)->f_0 + ((struct o_10024900_v209 *)self->f_42)->f_2;
+        esi = ((struct o_10023290_v51 *)self->f_42)->f_0 + ((struct o_10023290_v51 *)self->f_42)->f_2;
     E_1002494c:;
     }
 E_10024950:;
@@ -604,7 +604,7 @@ E_1002495d:;
         if (((int32_t)((uint16_t)eax)) > 17235)
         {
             eax = (uint16_t)eax;
-            esi = ((uint32_t)esi & 0xffff0000u) | ((struct o_10024900_v209 *)edi)->f_2;
+            esi = ((uint32_t)esi & 0xffff0000u) | ((struct o_10023290_v51 *)edi)->f_2;
         E_100249f3:;
             if (eax == 0x5453u)
             {
@@ -621,7 +621,7 @@ E_1002495d:;
         }
         else
         {
-            esi = ((uint32_t)esi & 0xffff0000u) | ((struct o_10024900_v209 *)edi)->f_2;
+            esi = ((uint32_t)esi & 0xffff0000u) | ((struct o_10023290_v51 *)edi)->f_2;
             zf = ((uint16_t)eax) == 0x4353u;
             eax = (uint16_t)eax;
         E_10024993:;
@@ -647,7 +647,7 @@ E_1002495d:;
                 E_100249be:;
                     *out_esi = esi;
                     *out_eax = eax;
-                    t2 = (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_c(-32, (uintptr_t)self, esi, (uint32_t)edi + 4u, arg1, edi, esi, esi, (uint32_t)edi + 4u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+                    t2 = (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_c(-32, (uintptr_t)self, arg1, (uint32_t)edi + 4u, arg1, edi, esi, esi, (uint32_t)edi + 4u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
                     eax = t2;
                 E_100249cb:;
                     edx = ((uint16_t)esi) * 5u;
@@ -662,7 +662,7 @@ E_1002495d:;
                     E_1002499f:;
                         *out_esi = esi;
                         *out_edx = (uint32_t)edi + 4u;
-                        (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_b(-32, (uintptr_t)self, esi, (uint32_t)edi + 4u, arg1, edi, esi, esi, (uint32_t)edi + 4u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+                        (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_b(-32, (uintptr_t)self, arg1, (uint32_t)edi + 4u, arg1, edi, esi, esi, (uint32_t)edi + 4u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
                         t1 = (*out_edx);
                         edx = t1;
                     E_100249ac:;
@@ -700,30 +700,30 @@ E_1002495d:;
         }
     }
 E_10024a14:;
-    if (((struct o_10024900_v209 *)edi)->f_0 != 0xffffu)
+    if (((struct o_10023290_v51 *)edi)->f_0 != 0xffffu)
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((struct o_10024900_v209 *)edi)->f_0;
+        eax = ((uint32_t)eax & 0xffff0000u) | ((struct o_10023290_v51 *)edi)->f_0;
         goto L_1002495d;
     }
 L_10024a21:;
 E_10024a21:;
-    if (((int32_t)(((struct o_10024900_v209 *)self->f_42)->f_0 + ((struct o_10024900_v209 *)self->f_42)->f_2)) > 0)
+    if (((int32_t)(((struct o_10023290_v51 *)self->f_42)->f_0 + ((struct o_10023290_v51 *)self->f_42)->f_2)) > 0)
     {
         eax = self->f_42;
-        ecx = ((struct o_10024900_v209 *)self->f_42)->f_0 + ((struct o_10024900_v209 *)self->f_42)->f_2;
-        edx = ((struct o_10024900_v209 *)self->f_42)->f_0;
+        ecx = ((struct o_10023290_v51 *)self->f_42)->f_0 + ((struct o_10023290_v51 *)self->f_42)->f_2;
+        edx = ((struct o_10023290_v51 *)self->f_42)->f_0;
     E_10024a37:;
         esi = 0u;
         edi = (uint32_t)arg1 + 0x30u;
     L_10024a3a:;
     E_10024a3a:;
-        (YmCameraManager_fn_100274b0((struct o_1001e7d0_1 *)edi, eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        (YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)edi, eax, 0u, pnx_callee_st, &pnx_callee_top, 0u), 0u);
     E_10024a40:;
-        if (((int32_t)((uint32_t)esi + 1u)) < ((int32_t)(((struct o_10024900_v209 *)self->f_42)->f_0 + ((struct o_10024900_v209 *)self->f_42)->f_2)))
+        if (((int32_t)((uint32_t)esi + 1u)) < ((int32_t)(((struct o_10023290_v51 *)self->f_42)->f_0 + ((struct o_10023290_v51 *)self->f_42)->f_2)))
         {
             eax = self->f_42;
-            ecx = ((struct o_10024900_v209 *)self->f_42)->f_0 + ((struct o_10024900_v209 *)self->f_42)->f_2;
-            edx = ((struct o_10024900_v209 *)self->f_42)->f_0;
+            ecx = ((struct o_10023290_v51 *)self->f_42)->f_0 + ((struct o_10023290_v51 *)self->f_42)->f_2;
+            edx = ((struct o_10023290_v51 *)self->f_42)->f_0;
             esi = (uint32_t)esi + 1u;
             edi = (uint32_t)edi + 0x3cu;
             goto L_10024a3a;
@@ -747,4 +747,4 @@ E_10024a5b:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cloth_skin_apply_step_sceVu0Normalize(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a11) cloth_skin_apply_step_sceVu0Normalize(((a0) == 0x10024923u ? 1u : (a0) == 0x10024926u ? 2u : (a0) == 0x1002494cu ? 3u : (a0) == 0x10024950u ? 4u : (a0) == 0x1002495du ? 5u : (a0) == 0x10024961u ? 6u : (a0) == 0x1002496cu ? 7u : (a0) == 0x10024973u ? 8u : (a0) == 0x1002497bu ? 9u : (a0) == 0x10024983u ? 10u : (a0) == 0x10024993u ? 11u : (a0) == 0x10024995u ? 12u : (a0) == 0x1002499au ? 13u : (a0) == 0x1002499fu ? 14u : (a0) == 0x100249acu ? 15u : (a0) == 0x100249beu ? 16u : (a0) == 0x100249cbu ? 17u : (a0) == 0x100249dau ? 18u : (a0) == 0x100249e7u ? 19u : (a0) == 0x100249f3u ? 20u : (a0) == 0x100249fau ? 21u : (a0) == 0x10024a07u ? 22u : (a0) == 0x10024a14u ? 23u : (a0) == 0x10024a21u ? 24u : (a0) == 0x10024a37u ? 25u : (a0) == 0x10024a3au ? 26u : (a0) == 0x10024a40u ? 27u : (a0) == 0x10024a5bu ? 28u : 0u), (struct o_10024900_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (struct o_10024900_1 *)(uintptr_t)(a8), (struct o_10003710_v53 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define cloth_skin_apply_step_sceVu0Normalize(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a11) cloth_skin_apply_step_sceVu0Normalize(((a0) == 0x10024923u ? 1u : (a0) == 0x10024926u ? 2u : (a0) == 0x1002494cu ? 3u : (a0) == 0x10024950u ? 4u : (a0) == 0x1002495du ? 5u : (a0) == 0x10024961u ? 6u : (a0) == 0x1002496cu ? 7u : (a0) == 0x10024973u ? 8u : (a0) == 0x1002497bu ? 9u : (a0) == 0x10024983u ? 10u : (a0) == 0x10024993u ? 11u : (a0) == 0x10024995u ? 12u : (a0) == 0x1002499au ? 13u : (a0) == 0x1002499fu ? 14u : (a0) == 0x100249acu ? 15u : (a0) == 0x100249beu ? 16u : (a0) == 0x100249cbu ? 17u : (a0) == 0x100249dau ? 18u : (a0) == 0x100249e7u ? 19u : (a0) == 0x100249f3u ? 20u : (a0) == 0x100249fau ? 21u : (a0) == 0x10024a07u ? 22u : (a0) == 0x10024a14u ? 23u : (a0) == 0x10024a21u ? 24u : (a0) == 0x10024a37u ? 25u : (a0) == 0x10024a3au ? 26u : (a0) == 0x10024a40u ? 27u : (a0) == 0x10024a5bu ? 28u : 0u), (struct o_10024900_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (struct o_10024900_1 *)(uintptr_t)(a8), (struct o_10001e70_v183 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

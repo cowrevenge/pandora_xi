@@ -25,7 +25,7 @@ uintptr_t gcZoneSendQue_SetIfNotQueued(void *self, uintptr_t arg1, uint32_t arg2
     g_10487ea4 = arg1;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x61u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x61u, out_eax, out_ecx, out_edx, 0x61u, 0x61u, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x61u, out_eax, out_ecx, out_edx, 0x61u, 0u, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)

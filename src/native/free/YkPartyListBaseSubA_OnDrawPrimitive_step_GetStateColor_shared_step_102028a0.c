@@ -1,29 +1,71 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102028a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102028a0 */
+#define XI_TYPED
 #include "YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor_shared_step_102028a0.h"
-#include "YkWndListItem_do_Draw_101ca6c0.h"
 
-uint32_t YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor_shared_step(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_edi, uint32_t pnx_sp0_src)
+/* not converted yet: YkWndListItem_do_Draw */
+#ifdef XI_JUDGE32
+#include "YkWndListItem_do_Draw_101ca6c0.h"
+#ifdef XI_STACK
+#define YkWndListItem_do_Draw(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12) ((uintptr_t)(uint32_t)(YkWndListItem_do_Draw)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
+#else
+#define YkWndListItem_do_Draw(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12) ((uintptr_t)(uint32_t)(YkWndListItem_do_Draw)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
+#endif
+#else
+extern uintptr_t YkWndListItem_do_Draw(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define YkWndListItem_do_Draw(sp, ...) (YkWndListItem_do_Draw)(__VA_ARGS__)
+#endif
+uint32_t YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor_shared_step(uintptr_t arg1, uintptr_t arg2, uint32_t in_df, uintptr_t in_edi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x60u;
-uint32_t eax = 0u;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(uintptr_t *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(uintptr_t *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(uint32_t *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(uint32_t *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(uintptr_t *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_n17112 *)(uintptr_t)(xi_my + (-72)))
+#else
+    uintptr_t l_60;
+    uintptr_t l_5c;
+    uintptr_t l_58;
+    uint32_t l_54;
+    uint32_t l_50;
+    uintptr_t l_4c;
+    struct o_n17112 l_48;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uint32_t eax = 0u;
     uint32_t ecx;
-    uint32_t edi;
-;
-    xi_st32(pnx_sp0 + (-76), (uint32_t)(in_edi));
-    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-72));
+    uintptr_t edi;
+    l_4c = in_edi;
+    edi = (uintptr_t)(&l_48);
     eax = 0u;
     ecx = 0x12u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    xi_st32(pnx_sp0 + (-80), (uint32_t)(1u));
-    xi_st32(pnx_sp0 + (-84), (uint32_t)(0x80808080u));
-    xi_st32(pnx_sp0 + (-72), (uint32_t)(0x40u));
-    xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-72))));
-    xi_st32(pnx_sp0 + (-92), (uint32_t)(arg2));
-    xi_st32(pnx_sp0 + (-96), (uint32_t)(arg1));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x64u);
-    return (uint32_t)(YkWndListItem_do_Draw(arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(-72)), 0x80808080u, 1u, 0u, 0u, edi, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_edx));
+    while (ecx)
+    {
+        *((uint32_t *)edi) = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    l_50 = 1u;
+    l_54 = 0x80808080u;
+    l_48.f_0 = 0x40u;
+    l_58 = (uintptr_t)(&l_48);
+    l_5c = arg2;
+    l_60 = arg1;
+    return ((uint32_t)YkWndListItem_do_Draw(-100, 0x80808080u, 1u, arg1, arg2, (uintptr_t)(&l_48), 0u, 0u, edi, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx));
 }
+
+#undef YkWndListItem_do_Draw
+#undef l_48
+#undef l_4c
+#undef l_50
+#undef l_54
+#undef l_58
+#undef l_5c
+#undef l_60
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor_shared_step(a0, a1, a2, a3, a4) (XI_SP(a4) YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor_shared_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3)))

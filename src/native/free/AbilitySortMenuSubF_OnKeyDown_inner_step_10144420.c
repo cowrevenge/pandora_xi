@@ -9,7 +9,7 @@ void AbilitySortMenuSubF_OnKeyDown_inner_step(struct o_101443c0_0 *self, uint32_
     uint32_t t2;
     if (self->f_18 == 1u)
     {
-        eax = self->f_18 - 1u;
+        eax = (uint32_t)self->f_18 - 1u;
         t2 = self->f_14;
         self->f_14 = (uint8_t)((uint8_t)(t2 - ((uint8_t)arg1)));
         if (((int8_t)(t2 - ((uint8_t)arg1))) >= 1)
@@ -24,7 +24,7 @@ void AbilitySortMenuSubF_OnKeyDown_inner_step(struct o_101443c0_0 *self, uint32_
     }
     else
     {
-        eax = self->f_18 - 1u;
+        eax = (uint32_t)self->f_18 - 1u;
         if (eax != 1u)
         {
             eax = eax - 1u;

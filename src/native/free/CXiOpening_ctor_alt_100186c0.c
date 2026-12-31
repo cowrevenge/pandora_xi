@@ -87,7 +87,7 @@ L_10018771: ;
 L_10018776: ;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t8 = load_screens_subtitles_menu(XI_CAST(unsigned char *, eax), edx, 0u, in_ebx, 0u, in_esi, 0u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t8 = load_screens_subtitles_menu(XI_CAST(unsigned char *, eax), edx, 0u, in_ebx, 0u, in_esi, 0u, (pnx_sp0_src - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_edx);
         eax = t8;
         edx = t9;

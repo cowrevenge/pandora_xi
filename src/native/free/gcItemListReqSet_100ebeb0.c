@@ -55,7 +55,7 @@ E_100ebeb9:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x39u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), edi, edx, edx, 0x39u, out_eax, out_ecx, out_edx, 0x39u, 0x39u, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), edi, edx, edx, 0x39u, out_eax, out_ecx, out_edx, 0x39u, 0u, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0)

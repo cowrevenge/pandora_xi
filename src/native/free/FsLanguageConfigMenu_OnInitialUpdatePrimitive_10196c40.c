@@ -20,12 +20,12 @@ void FsLanguageConfigMenu_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t piVar1;
     int iVar2;
-    piVar1 = (uint32_t)ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 272039860u, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    piVar1 = (uint32_t)ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 272039860u, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (pnx_sp0_src - 0x10u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       xi_st32(XI_PTR(unsigned char *, param_1) + (56), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (1952))));
-      *out_eax = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))), (int)param_1 + 0x3c, 4, 1, 1, 0u, 0u, (in_edi + 60u), (pnx_esp - 0x14u), out_edx);
+      *out_eax = CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))), 1, (int)param_1 + 0x3c, 4, 1, 0u, 0u, (in_edi + 60u), (pnx_sp0_src - 0x1cu), out_edx);
       iVar2 = 1;
       do {
-        *out_eax = CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, (*out_ecx)), iVar2, 1, (*out_edx), (pnx_esp - 0xcu), out_edx);
+        *out_eax = CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, (*out_ecx)), iVar2, 1, (*out_edx), (pnx_sp0_src - 0x14u), out_edx);
         iVar2 = iVar2 + 1;
       } while (iVar2 < 8);
       return;

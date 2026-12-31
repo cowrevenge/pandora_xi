@@ -26,7 +26,7 @@ uint32_t t1;
     *out_eax = arg2;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
-    t1 = (nt_queue_push(XI_CAST(unsigned char *, arg1 + 0x803cu), arg1 + 0x803cu, arg2, in_ebp, 0u, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
+    t1 = (nt_queue_push(XI_CAST(unsigned char *, arg1 + 0x803cu), arg1 + 0x803cu, arg2, in_ebp, 0u, (pnx_sp0_src - 0x10u), &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_cf = 0u;

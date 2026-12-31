@@ -21,28 +21,28 @@ uint32_t mdlview_do_fwrite_step_sqop_do_ReturnZero(struct o_10289d80_0 *arg1, ui
     uint32_t ebx;
     uintptr_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
+    uintptr_t edx;
+    uintptr_t t1;
     uintptr_t t2;
     void *t3;
     uintptr_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     *out_edx = in_edx;
-    ((uint32_t)sqop_do_ReturnZero(-12, (uintptr_t)((void *)(*out_ecx)), arg1->f_0, arg2, arg1->f_0, &pnx_callee_eax, out_ecx, out_edx, arg1->f_0, arg1->f_0));
-    t1 = (uint32_t)(*out_edx);
+    ((uint32_t)sqop_do_ReturnZero(-28, (uintptr_t)((void *)(*out_ecx)), arg2, arg2, arg1->f_0, &pnx_callee_eax, out_ecx, out_edx, arg1->f_0, arg2));
+    t1 = (*out_edx);
     t2 = arg1->f_4;
     *out_ecx = t2;
-    ((uint32_t)sqop_do_ReturnZero(-28, (*out_ecx), t2, arg2, t2, &pnx_callee_eax, out_ecx, out_edx, t2, t2));
+    ((uint32_t)sqop_do_ReturnZero(-36, (*out_ecx), arg2, arg2, t2, &pnx_callee_eax, out_ecx, out_edx, t2, arg2));
     t3 = ((void *)(*out_ecx));
     t4 = arg1->f_8;
     *out_ecx = (uintptr_t)t3;
     *out_edx = t4;
-    ((uint32_t)sqop_do_ReturnZero(-36, (uintptr_t)((void *)(*out_ecx)), t4, arg2, t4, &pnx_callee_eax, out_ecx, out_edx, t4, t4));
+    ((uint32_t)sqop_do_ReturnZero(-44, (uintptr_t)((void *)(*out_ecx)), arg2, arg2, t4, &pnx_callee_eax, out_ecx, out_edx, t4, arg2));
     t5 = (*out_ecx);
-    t6 = (uint32_t)(*out_edx);
+    t6 = (*out_edx);
     if (arg1->f_c != 0u)
     {
         ecx = t5;
@@ -58,7 +58,7 @@ uint32_t mdlview_do_fwrite_step_sqop_do_ReturnZero(struct o_10289d80_0 *arg1, ui
         *out_edx = edx;
         XI_CALL_AT(-32, (uintptr_t)c_1029b550, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)edi, (uintptr_t)arg2, (uintptr_t)in_edi, (uintptr_t)in_esi, (uintptr_t)in_ebp);
         t7 = (*out_ecx);
-        t8 = (uint32_t)(*out_edx);
+        t8 = (*out_edx);
         if (((int32_t)(ebx + 1u)) < ((int32_t)arg1->f_4))
         {
             ecx = t7;

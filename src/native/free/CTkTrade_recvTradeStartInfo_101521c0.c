@@ -32,7 +32,7 @@ void CTkTrade_recvTradeStartInfo(uint32_t param_1, uint32_t param_2, uint32_t in
           xi_st8(XI_PTR(unsigned char *, pcVar1) + (0), (uint8_t)('\0'));
           xi_st32(XI_PTR(unsigned char *, param_1) + (116), (uint32_t)(0));
           xi_st32(XI_PTR(unsigned char *, param_1) + (120), (uint32_t)(0));
-          CTkTrade_RequestEnterTradeMode(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_zf, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+          CTkTrade_RequestEnterTradeMode(0u, (*out_ecx), (*out_ecx), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_zf, in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
           return;
         }
         if (param_2 == (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (112))) {
@@ -40,9 +40,9 @@ void CTkTrade_recvTradeStartInfo(uint32_t param_1, uint32_t param_2, uint32_t in
           xi_st32(XI_PTR(unsigned char *, param_1) + (120), (uint32_t)(0));
           xi_st8(XI_PTR(unsigned char *, param_1) + (156), (uint8_t)(0));
           if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36)) != 0) {
-            (menu_holdtime_fn_10210fc0(0u, XI_CAST(struct menu_holdtime *, 0u), (*out_ecx), 0, in_esi, in_esi, (pnx_esp - 0x8u), 0, out_edx, &pnx_callee_esi), 0u);
+            (menu_holdtime_fn_10210fc0(0u, (*out_ecx), param_2, (uint32_t)((*out_edx)), in_esi, in_esi, (pnx_sp0_src - 0x10u), 0, out_edx, &pnx_callee_esi), 0u);
           }
-          CTkTrade_RequestEnterTradeMode(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_zf, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+          CTkTrade_RequestEnterTradeMode(0u, (*out_ecx), (*out_ecx), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_zf, in_esi, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
         }
       }
       return;

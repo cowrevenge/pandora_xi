@@ -68,7 +68,7 @@ E_1000c867:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t1));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t2 = D3DXCreateTexture(XI_CAST(unsigned char *, (*out_ecx)), t1, 1u, 0x10u, 1u, 0u, 0x15u, 1u, arg1, 0u, edi, edx, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = D3DXCreateTexture(XI_CAST(unsigned char *, (*out_ecx)), 1u, 0u, 0x15u, 1u, arg1, t1, 1u, 0x10u, 0u, edi, edx, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((int32_t)t2 >= 0) goto L_1000c88e;
     eax = t2;
 E_1000c884:

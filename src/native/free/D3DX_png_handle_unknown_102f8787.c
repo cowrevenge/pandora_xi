@@ -25,7 +25,7 @@ void D3DX_png_handle_unknown(struct o_102f8787_0 *arg1, uint32_t arg2, uint32_t 
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    t1 = ((XI_AT(-12) D3DX_png_check_chunk_name((struct o_102f7637_0 *)arg1, (uintptr_t)(&arg1->f_10c), in_eax, in_edx, out_edx)), 0u);
+    t1 = ((XI_AT(-20) D3DX_png_check_chunk_name((struct o_102ef267_4 *)arg1, (uintptr_t)(&arg1->f_10c), in_eax, in_edx, out_edx)), 0u);
     t2 = (uint32_t)(*out_edx);
     if ((arg1->f_10c & 0x20u) != 0u)
     {
@@ -36,7 +36,7 @@ void D3DX_png_handle_unknown(struct o_102f8787_0 *arg1, uint32_t arg2, uint32_t 
     eax = t1;
     edx = t2;
     *out_edx = edx;
-    *out_eax = (D3DX_png_chunk_error(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_10348dc8), (uintptr_t)arg1, (uintptr_t)(&g_10348dc8), out_ecx, out_edx), 0u);
+    *out_eax = (D3DX_png_chunk_error(-20, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_10348dc8), (uintptr_t)arg1, (uintptr_t)(&g_10348dc8), out_ecx, out_edx), 0u);
     t3 = (uint32_t)(*out_edx);
     if (arg2 == 0u)
     {

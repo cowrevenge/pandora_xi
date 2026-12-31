@@ -125,7 +125,7 @@ uint32_t eax;
     esi = arg_0x8;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t1 = YmAttachments_YmAttachments_GetCaster(XI_CAST(struct YmAttachments *, (uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = YmAttachments_YmAttachments_GetCaster(XI_CAST(struct YmAttachments *, (uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -393,7 +393,7 @@ L_10062af3: ;
     t41 = xi_ld32(XI_PTR(unsigned char *, esi * 8u + (uint32_t)(uintptr_t)(self) + 0x3cu));
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t41));
     pnx_esp = pnx_sp0_src - 0xcu;
-    (script_value_free_owned_string((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (script_value_free_owned_string((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), eax, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return arg1;
 L_10062b30: ;
     if (esi != 0x21u) goto L_10062b52;

@@ -256,7 +256,7 @@ E_1019e616:
                 xi_st32(pnx_sp0 + (-60), (uint32_t)(ebx - t22));
                 *out_eax = arg4;
                 *out_edx = arg2;
-                t23 = (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, t20), ebx - t22, arg2, arg3, arg4, arg6, 0u, 0u, 0u, ebx, edi, edx, esi, in_fswx, in_ebp, ebx, edi, esi, (pnx_esp - 0x24u), arg3, arg4, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+                t23 = YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, t20), arg4, arg6, 0u, 0u, ebx - t22, arg2, arg3, 0u, ebx, edi, edx, esi, in_fswx, in_ebp, ebx, edi, esi, (pnx_esp - 0x24u), arg3, arg4, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t24 = (*out_edx);
                 eax = t23;
                 edx = t24;
@@ -293,7 +293,7 @@ E_1019e595:
         xi_st32(pnx_sp0 + (-56), (uint32_t)(arg2));
         xi_st32(pnx_sp0 + (-60), (uint32_t)(ebx - t12));
         *out_edx = arg4;
-        (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, t10), ebx - t12, arg2, arg3, arg4, arg6, 0u, 0u, 0u, ebx, edi, edx, esi, in_fswx, in_ebp, ebx, edi, esi, (pnx_esp - 0x24u), arg3, arg4, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, t10), arg4, arg6, 0u, 0u, ebx - t12, arg2, arg3, 0u, ebx, edi, edx, esi, in_fswx, in_ebp, ebx, edi, esi, (pnx_esp - 0x24u), arg3, arg4, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t13 = (*out_edx);
         edx = t13;
         ebx = ebx - t12;

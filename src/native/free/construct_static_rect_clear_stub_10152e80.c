@@ -5,7 +5,7 @@
 
 void construct_static_rect_clear_stub(uint32_t in_eax, uint32_t in_edx)
 {
-    rect_clear((struct o_10257880_0 *)(&g_10578498));
+    rect_clear((struct o_101eaec0_v166 *)(&g_10578498));
     return;
     return;
 }

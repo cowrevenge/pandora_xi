@@ -50,7 +50,7 @@ uint32_t script_open_source_file(struct o_10065e00_0 *self, uintptr_t arg1, uint
     }
     ecx = t2;
     edx = t3;
-    t4 = ((uint32_t)fn_10313cef(-12, ecx, (uintptr_t)(&g_10353bfc), ebx, edi, edx, esi, out_eax, out_ecx, out_edx, (uintptr_t)(&g_10353bfc)));
+    t4 = ((uint32_t)fn_10313cef(-24, ecx, (uintptr_t)(&g_10353bfc), ebx, edi, edx, esi, out_eax, out_ecx, out_edx, (uintptr_t)(&g_10353bfc)));
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
     return t4 & 0xffffff00u;
@@ -67,7 +67,7 @@ L_10065e3a:;
         esi = 0x8000u;
     }
     *out_ecx = ecx;
-    *out_eax = ((XI_AT(-40) fn_103122d6((uintptr_t)(&((struct o_10065e00_v26 *)edi)->p_c), esi, 1u, ebp, ebx, (uintptr_t)((struct o_10065e00_v26 *)edi), esi, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
+    *out_eax = ((XI_AT(-36) fn_103122d6((uintptr_t)(&((struct o_10065e00_v26 *)edi)->p_c), esi, 1u, ebp, ebx, (uintptr_t)((struct o_10065e00_v26 *)edi), esi, out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
     t6 = (*out_ecx);
     t7 = (uint32_t)(*out_edx);
     if (ebx != esi)

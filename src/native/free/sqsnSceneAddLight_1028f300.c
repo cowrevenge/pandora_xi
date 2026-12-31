@@ -14,7 +14,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void sqsnSceneAddLight(struct o_1028f300_0 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqsnSceneAddLight(struct o_102789b0_3 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -34,10 +34,10 @@ void sqsnSceneAddLight(struct o_1028f300_0 *arg1, uint32_t arg2, uint32_t arg3, 
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = ((uint32_t)(((int32_t)arg2) >> 0x10u)) * 0xbu;
-    t1 = sq_debug_printf(-12, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    t1 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    sq_debug_printf(-16, (uintptr_t)(&g_103ba94c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103ba94c));
+    sq_debug_printf(-20, (uintptr_t)(&g_103ba94c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103ba94c));
     return;
 L_1028f354:;
     ((struct o_1028f300_v26 *)eax)->a_24[(int32_t)ecx] = arg3;
@@ -49,4 +49,4 @@ L_1028f354:;
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqsnSceneAddLight(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) sqsnSceneAddLight((struct o_1028f300_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define sqsnSceneAddLight(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) sqsnSceneAddLight((struct o_102789b0_3 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

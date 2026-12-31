@@ -104,7 +104,7 @@ L_10258298: ;
 L_102582cf: ;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = DmsgText_PickFormString(ebx, arg4, ecx, edx, esi, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = DmsgText_PickFormString(edx, esi, ebx, arg4, ecx, (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_ecx);
     edi = t7;
     eax = 0u;

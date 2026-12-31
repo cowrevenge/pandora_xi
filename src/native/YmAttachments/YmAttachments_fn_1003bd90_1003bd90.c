@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmAttachments_fn_1003bd90_1003bd90.h"
 
-void YmAttachments_fn_1003bd90(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmAttachments_fn_1003bd90(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -43,7 +43,7 @@ E_1003bd9c:
     case 0x1003bdcdu: goto L_1003bdcd;
     default: XI_TRAP(0x1003bd9cu, "switch");
     }
-    return;
+    return 0;
 L_1003bda3: ;
 E_1003bda3:
     eax = 0x7eu;
@@ -57,7 +57,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t4 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t4;
-    return;
+    return t3;
 L_1003bdaa: ;
 E_1003bdaa:
     eax = 0x7fu;

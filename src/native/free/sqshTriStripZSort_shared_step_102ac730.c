@@ -295,7 +295,7 @@ L_102ac85a: ;
         t49 = arg_0x4;
         *out_edi = edi;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (sqshTriStripZSort_shared_step(XI_CAST(unsigned char *, esi - 1u), t49, esi - 1u, in_edi, in_esi, (pnx_esp - 0x14u), t49, pnx_st, pnx_top, 0u, &pnx_callee_edi), 0u);
+        (sqshTriStripZSort_shared_step(XI_CAST(unsigned char *, esi - 1u), esi - 1u, in_edi, in_esi, in_esi, (pnx_sp0_src - 0x20u), t49, pnx_st, pnx_top, 0u, &pnx_callee_edi), 0u);
         arg_0x4 = (uint32_t)(esi + 1u);
         if ((int32_t)(arg2 - (esi + 1u)) >= (int32_t)(XI_GLOBAL(uint32_t, 0x103be97cu))) goto L_102ac74f;
     }

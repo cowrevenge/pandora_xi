@@ -208,7 +208,7 @@ E_101545b1:
         *out_edx = t10;
         t11 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-        t12 = TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, t11), edi, t9, esi, 0u, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t12 = TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, t11), 0u, edi, t9, esi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t13 = (*out_ecx);
         t14 = (*out_edx);
         if ((int32_t)t12 >= 0)
@@ -432,7 +432,7 @@ E_10154715:
                     xi_st32(pnx_sp0 + (-56), (uint32_t)(t50));
                     *out_edx = t51;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-    t52 = (uint32_t)(uintptr_t)((MenuPanels_Alloc((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), t50, xi_ld32(pnx_sp0 + (-52)), eax, edi, edx, esi, (pnx_esp - 0xcu)), 0u));
+    t52 = (uint32_t)(uintptr_t)(MenuPanels_Alloc((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), t50, xi_ld32(pnx_sp0 + (-52)), eax, edi, edx, esi, (pnx_esp - 0xcu)));
                     t53 = (*out_edx);
                     *out_edx = t53;
                     t54 = (DmsgText_GetRowCount((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t *)(uintptr_t)(out_eax)), (*out_eax));

@@ -27,6 +27,10 @@
 
 void GameSystems_InitializeAll(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -458,7 +462,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
     *out_edx = t2;
-    t3 = (YmResourceFile_ReferenceLoad(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t1, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t3 = YmResourceFile_ReferenceLoad(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t1, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t4 = (*out_edx);
     t5 = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
     XI_GLOBAL(uint32_t, 0x1062194cu) = (uint32_t)(t5);
@@ -860,7 +864,7 @@ E_1016387e:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t69 = (LobbyUi_ConstructNamed(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t69 = (LobbyUi_ConstructNamed(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t70 = (*out_ecx);
         t71 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10668fccu) = (uint32_t)(t69);
@@ -939,7 +943,7 @@ E_101638dd:
         t82 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x103359d0u));
         *out_edx = t82;
-        t83 = (ZoneMapLoad_ResetFieldsD(esi), 0u);
+        t83 = (ZoneMapLoad_ResetFieldsD(esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         t84 = (*out_ecx);
         t85 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10669080u) = (uint32_t)(esi);
@@ -1337,7 +1341,7 @@ E_10163aec:
         t152 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x10335748u));
         *out_edx = t152;
-        t153 = (CIwPatchSub4_init(esi), 0u);
+        t153 = (CIwPatchSub4_init(esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
         t154 = (*out_ecx);
         t155 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10669078u) = (uint32_t)(esi);
@@ -1452,7 +1456,7 @@ E_10163b8f:
         t172 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x10335670u));
         *out_edx = t172;
-        t173 = (ZoneMapLoad_ResetFieldsC(XI_CAST(uint32_t *, esi)), 0u);
+        t173 = (ZoneMapLoad_ResetFieldsC(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
         t174 = (*out_edx);
         *out_edx = t174;
         t175 = (pol_viewer_api_slot_73c_wrapper(esi, t173, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);

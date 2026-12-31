@@ -21,7 +21,7 @@ uint32_t eax = a6;
 
     *out_ecx = new_self;
 
-    const uint32_t result = XiFileImpl_XiFileImpl_request_formatted_path_write(XI_CAST(struct XiFileImpl *, new_self), a1, a2, a3, a4, a5, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), &pnx_callee_edx);
+    const uint32_t result = XiFileImpl_XiFileImpl_request_formatted_path_write(XI_CAST(struct XiFileImpl *, new_self), a4, a5, eax, a1, a2, a3, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), &pnx_callee_edx);
 
     return result;
     return eax;

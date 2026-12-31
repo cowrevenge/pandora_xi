@@ -103,7 +103,7 @@ L_100e9a19: ;
     xi_st32(XI_PTR(unsigned char *, eax * 4u + ecx + 0x14u), (uint32_t)(ebp));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t7 = RecvGroupAttr_shared_step(0u, eax, ebp, ebx, edi, esi, (pnx_esp - 0x4u));
+    t7 = RecvGroupAttr_shared_step(0u, eax, ebp, ebx, edi, esi, (pnx_sp0_src - 0x14u));
     return (t7 & 0xffffff00u) | 1u;
 L_100e9a5a: ;
     return eax & 0xffffff00u;

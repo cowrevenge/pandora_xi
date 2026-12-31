@@ -20,12 +20,12 @@ void gcFriendRefReflesh(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_e
        already preserves; the Ghidra `extraout_var` term this line used to carry was multiplied into bits
        the outer & 0xffffu discards, so it was dead AND it was never assigned (cl /W4 C4701). */
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (452)) == '\0') {
-        uVar1 = gcFriendRefSet((*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx);
+        uVar1 = gcFriendRefSet((*out_edx), (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ecx, out_edx);
       }
       else {
-        uVar1 = gcFriendSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx);
+        uVar1 = gcFriendSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_edx), 0u, (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx);
       }
-      *out_eax = gcFriendSortFunc(0x100e6ce0u, 0xffffffff, 0u, 0u, (pnx_esp - 0xcu), 0x100e6ce0u, 0xffffffff, out_edx);
+      *out_eax = gcFriendSortFunc(0x100e6ce0u, 0xffffffff, 0u, 0u, (pnx_sp0_src - 0x10u), 0x100e6ce0u, 0xffffffff, out_edx);
       *out_eax = (uint32_t)(((*out_eax) & 0xffff0000u) | ((uint32_t)((uint32_t)(uVar1) & 0xffffu))); return;
 /* COW_LIFTED END */
 }

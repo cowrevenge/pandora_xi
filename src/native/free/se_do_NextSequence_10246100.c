@@ -42,7 +42,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t4 = xi_mods(arg2, 0x3e8u);
         t5 = t4 + xi_ld32(XI_PTR(unsigned char *, t2 * 4u + (XI_GLOBAL(uint32_t, 0x10669104u)))) * 0x3e8u;
         *out_edx = t5;
-        SqsIopCommandEntry(0u, 2u, t5, t1, arg3 & 0x7fu, arg4 & 0x7fu, 0u, 0u, 0u, in_df, eax, in_ebx, in_ecx, in_edi, in_esi, (pnx_esp - 0x24u), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        SqsIopCommandEntry(0u, (uint32_t)(arg3 & 0x7fu), (uint32_t)(arg4 & 0x7fu), 0u, 0u, 0u, 2u, t5, t1, in_df, eax, in_ebx, in_ecx, in_edi, in_esi, (pnx_sp0_src - 0x2cu), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t6 = (*out_edx);
         eax = t1;
         edx = t6;

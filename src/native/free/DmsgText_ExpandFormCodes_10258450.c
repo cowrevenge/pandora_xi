@@ -167,7 +167,7 @@ E_102584de:
     *out_eax = arg3;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t8 = DmsgText_PickFormString(ebp, arg3, ecx, edx, esi, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = DmsgText_PickFormString(edx, esi, ebp, arg3, ecx, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     *out_edx = t9;
     (TextInputFiles_Append(arg1, in_cf, in_df, ebp, 0u, edi, esi, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);

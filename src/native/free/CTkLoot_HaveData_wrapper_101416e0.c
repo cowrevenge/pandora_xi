@@ -15,7 +15,7 @@
 extern void CTkLoot_OpenLoot(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define CTkLoot_OpenLoot(sp, ...) (CTkLoot_OpenLoot)(__VA_ARGS__)
 #endif
-void CTkLoot_HaveData_wrapper(uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t CTkLoot_HaveData_wrapper(uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -37,13 +37,13 @@ void CTkLoot_HaveData_wrapper(uint32_t in_edx, uintptr_t *out_edx)
     edx = t2;
     *out_edx = edx;
     CTkLoot_OpenLoot(0, g_10578214, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_edx);
-    return;
+    return pnx_callee_eax;
 L_101416fa:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef CTkLoot_OpenLoot
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkLoot_HaveData_wrapper(a0, a1, a2) (XI_SP(a1) CTkLoot_HaveData_wrapper((a0), (uintptr_t *)(uintptr_t)(a2)))
+#define CTkLoot_HaveData_wrapper(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a1) CTkLoot_HaveData_wrapper((a0), (uintptr_t *)(uintptr_t)(a2))))

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiControlActor_SettingLookAtHeight_100aaf30.h"
 
-void CXiControlActor_SettingLookAtHeight(uint32_t pnx_entry, unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t CXiControlActor_SettingLookAtHeight(uint32_t pnx_entry, unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
@@ -29,5 +29,5 @@ E_100aaf42:
     XI_GLOBAL(uint32_t, 0x10456da8u) = (uint32_t)(t2);
 ;
     *out_edx = edx;
-    return;
+    return t2;
 }

@@ -3,7 +3,7 @@
 #include "TextInputFiles_Validate64NamesOrClear_1018dfd0.h"
 #include "fn_1031471e_1031471e.h"
 
-void TextInputFiles_Validate64NamesOrClear(unsigned char *self, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t TextInputFiles_Validate64NamesOrClear(unsigned char *self, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -48,7 +48,7 @@ L_1018e003: ;
     eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + esi - 0xfu));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = fn_1031471e(XI_CAST(unsigned char *, ecx), (uint32_t)(int8_t)eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = fn_1031471e(XI_CAST(unsigned char *, ecx), (uint32_t)(int8_t)eax, edx, (pnx_sp0_src - 0x18u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -112,7 +112,7 @@ L_1018e06b: ;
 L_1018e082: ;
     xi_st32(XI_PTR(unsigned char *, ebp) + (4), (uint32_t)(edx));
     *out_edx = edx;
-    return;
+    return eax;
 L_1018e08a: ;
     edi = ebp + 8u;
     eax = 0u;
@@ -120,5 +120,5 @@ L_1018e08a: ;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     xi_st32(XI_PTR(unsigned char *, ebp) + (4), (uint32_t)(eax));
     *out_edx = edx;
-    return;
+    return eax;
 }

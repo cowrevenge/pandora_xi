@@ -83,12 +83,12 @@ L_1018ffa6: ;
         *out_edx = edx;
         t4 = xi_ld8(XI_PTR(unsigned char *, arg1 + ebp));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t5 = FsPhraseConstructor_fn_1018fa80(t3, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+        t5 = FsPhraseConstructor_fn_1018fa80(t3, 0u, edx, (pnx_sp0_src - 0x2cu), (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_ecx);
         t7 = (*out_edx);
         *out_edx = t7;
         pnx_esp = pnx_sp0_src - 0x20u;
-        t8 = Text_ClassifyChar(t3, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+        t8 = Text_ClassifyChar(t3, 0u, edx, (pnx_sp0_src - 0x34u), (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_edx);
         if (t8 != 0u)
         {

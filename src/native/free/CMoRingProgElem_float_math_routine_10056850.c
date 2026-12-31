@@ -80,7 +80,7 @@ uintptr_t CMoRingProgElem_float_math_routine(uint32_t arg1, uint32_t arg2, struc
             d9 = xi_fr(pnx_fcw, ((double)((struct o_10056850_v7 *)ecx)->f_c) - ((double)g_1032b7b4));
             ((struct o_10056850_v7 *)ecx)->f_c = (float)((float)d9);
             t10 = g_1047bfa8;
-            d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10056850_v42 *)g_1047bfa8)->f_eb0) * ((double)g_1032b7b4)) + ((double)((struct o_10056850_v7 *)ecx)->f_8));
+            d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10040220_v651 *)g_1047bfa8)->f_eb0) * ((double)g_1032b7b4)) + ((double)((struct o_10056850_v7 *)ecx)->f_8));
             ((struct o_10056850_v7 *)ecx)->f_8 = (float)((float)d11);
             eax = t10;
             ecx = (uintptr_t)((((struct o_10056850_v7 *)ecx) + (1)));

@@ -1093,7 +1093,7 @@ E_100775b8:
     *out_ebx = in_ebx;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x14cu;
-    t59 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), t58, 1u, edx, (pnx_esp - 0x14u), t58, 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t59 = chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), t58, 1u, edx, (pnx_esp - 0x14u), t58, 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = xi_ld32(pnx_sp0 + (-336));
     *out_esi = xi_ld32(pnx_sp0 + (-332));
     *out_edi = xi_ld32(pnx_sp0 + (-340));
@@ -1361,7 +1361,7 @@ E_1007777c:
     *out_eax = eax;
     *out_edx = t4;
     pnx_esp = pnx_sp0_src - 0x154u;
-    t6 = (FsTextInput_convertToString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662d40u))), t4, t5, (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0xffu, 0u, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (FsTextInput_convertToString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662d40u))), 0xffu, 0u, 0u, t4, t5, (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_edx);
     if (xi_ld8(pnx_sp0 + (-256)) == 0u)
     {
@@ -1459,7 +1459,7 @@ E_1007781d:
     xi_st32(pnx_sp0 + (-360), (uint32_t)(esi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x138u;
-    t17 = MenuPanels_FindRecordIdByText(0u, XI_CAST(unsigned char *, ecx), esi, 0u, 1u, 0u, 0u, ebp, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x34u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t17 = MenuPanels_FindRecordIdByText(0u, XI_CAST(unsigned char *, ecx), 0u, 0u, esi, 0u, 1u, ebp, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x34u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t18 = (*out_ecx);
     t19 = (*out_edx);
     if ((int32_t)t17 < 0)

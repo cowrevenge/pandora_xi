@@ -251,7 +251,7 @@ E_10222003:
         *out_ebx = ebx;
         *out_edi = edi;
         pnx_esp = pnx_sp0_src - 0x20u;
-        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t11, 1u, 0u, ebx, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (uint32_t)(xi_ld32(((uint32_t)(uintptr_t)(self)) + 8u))), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t11, 1u, ebx, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         if (edi == (self->field_0x30))
         {
             eax = xi_ld32(pnx_sp0 + (-16));
@@ -303,7 +303,7 @@ E_1022208b:
         *out_ebx = ebx;
         *out_edi = edi;
         pnx_esp = pnx_sp0_src - 0x20u;
-        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t22, 1u, 0u, ebx, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (uint32_t)(xi_ld32(((uint32_t)(uintptr_t)(self)) + 8u))), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t22, 1u, ebx, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         if (ebp == (self->field_0x30))
         {
             eax = xi_ld32(pnx_sp0 + (-16));
@@ -357,7 +357,7 @@ E_102220dc:
         *out_ebx = ebx;
         *out_edi = edi;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t27, 1u, 0u, ebx, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, (uint32_t)(xi_ld32(((uint32_t)(uintptr_t)(self)) + 8u))), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t27, 1u, ebx, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t28 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-6));
         xi_st32(pnx_sp0 + (-28), (uint32_t)(t28));
         t29 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8));

@@ -1,78 +1,49 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100da5e0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100da5e0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RecvStdChat_inner_step_100da5e0.h"
 #include "FsTextInput_fn_101b7260_101b7260.h"
 #include "RecvStdChat_wraps_do_iswspace_101bceb0.h"
+#include "chat_do_ClassifyChar_1018fd30.h"
 #include "config_get_value_10193850.h"
 
-/* not converted yet: chat_do_ClassifyChar */
-#ifdef XI_JUDGE32
-#include "chat_do_ClassifyChar_1018fd30.h"
-#ifdef XI_STACK
-#define chat_do_ClassifyChar(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(chat_do_ClassifyChar)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define chat_do_ClassifyChar(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(chat_do_ClassifyChar)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t chat_do_ClassifyChar(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define chat_do_ClassifyChar(sp, ...) (chat_do_ClassifyChar)(__VA_ARGS__)
-#endif
-uint32_t RecvStdChat_inner_step(void *self, struct x_menu_conf1 *arg1, struct x_menu_conf1 *arg2, uintptr_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t RecvStdChat_inner_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    XI_ENTER
-#ifdef XI_STACK
-#define l_b8 (*(uintptr_t *)(uintptr_t)(xi_my + (-184)))
-#define l_b4 (*(uint32_t *)(uintptr_t)(xi_my + (-180)))
-#define l_b0 (*(uintptr_t *)(uintptr_t)(xi_my + (-176)))
-#define l_ac (*(uintptr_t *)(uintptr_t)(xi_my + (-172)))
-#define l_a8 (*(uintptr_t *)(uintptr_t)(xi_my + (-168)))
-#define l_a4 (*(uintptr_t *)(uintptr_t)(xi_my + (-164)))
-#define l_a0 (*(uint32_t *)(uintptr_t)(xi_my + (-160)))
-#define l_9c (*(uint32_t *)(uintptr_t)(xi_my + (-156)))
-#define l_98 (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-152)))
-#else
-    uintptr_t l_b8;
-    uint32_t l_b4;
-    uintptr_t l_b0;
-    uintptr_t l_ac;
-    uintptr_t l_a8;
-    uintptr_t l_a4;
-    uint32_t l_a0;
-    uint32_t l_9c;
-    struct x_menu_conf1 l_98;
-#endif
-    uint32_t af;
-    uint32_t cf;
-    uintptr_t eax;
-    uintptr_t ecx;
-    uintptr_t edi;
-    uintptr_t esi;
-    uint32_t of;
-    uint32_t pf;
-    uint32_t sf;
-    uintptr_t t1;
-    uintptr_t t2;
-    uintptr_t t3;
-    uintptr_t t4;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xb8u;
+unsigned af;
+    unsigned cf;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t esi;
+    unsigned of;
+    unsigned pf;
+    unsigned sf;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    uintptr_t t7;
-    uint32_t zf;
-    l_9c = in_esi;
-    l_a0 = 0xceu;
-    *out_ecx = (uintptr_t)self;
-    t1 = (config_get_value(0xceu, out_eax, out_ecx, out_edx), (*out_eax));
+    uint32_t t7;
+    unsigned zf;
+;
+    xi_st32(pnx_sp0 + (-156), (uint32_t)(in_esi));
+    xi_st32(pnx_sp0 + (-160), (uint32_t)(0xceu));
+    *out_ecx = (uint32_t)(uintptr_t)(self);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xbcu);
+    t1 = (config_get_value(0xceu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_ecx);
-    if (t1 == 0)
+    if (t1 == 0u)
     {
         eax = t1;
         goto L_100da66b;
     }
     ecx = t2;
     esi = t1;
-    l_a0 = in_edi;
-    l_a4 = 0u;
-    edi = (uintptr_t)arg2;
+    xi_st32(pnx_sp0 + (-160), (uint32_t)(in_edi));
+    xi_st32(pnx_sp0 + (-164), (uint32_t)(0u));
+    edi = arg2;
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;
@@ -81,76 +52,40 @@ uint32_t RecvStdChat_inner_step(void *self, struct x_menu_conf1 *arg1, struct x_
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while ((uint32_t)ecx)
-    {
-        {
-            uint8_t a = (uint8_t)((uint32_t)eax);
-            uint8_t b = *((uint8_t *)edi);
-            uint8_t r = (uint8_t)(a - b);
-            cf = a < b;
-            of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
-            af = (((a ^ b) ^ r) >> 4) & 1u;
-            zf = r == 0;
-            sf = (r >> 7) & 1u;
-            pf = PARITY(r);
-        }
-        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
-        ecx--;
-        if (zf)
-        {
-            break;
-        }
-    }
-    l_a8 = 1u;
-    t3 = (~((uint32_t)ecx)) - 1u;
-    l_ac = t3;
-    l_b0 = (uintptr_t)arg2;
-    l_b4 = 0x97u;
-    l_b8 = (uintptr_t)(&l_98);
-    *out_eax = (uintptr_t)(&l_98);
-    *out_edx = (uintptr_t)arg2;
-    t4 = FsTextInput_fn_101b7260((struct o_101b7260_0 *)g_10662d40, (uintptr_t)(&l_98), 0x97u, (uintptr_t)arg2, (uint32_t)t3, 1u, 0u, (uint32_t)eax, (*out_edx), out_eax, out_edx);
-    t5 = (uint32_t)(*out_edx);
-    l_a4 = (uintptr_t)(&l_98);
-    ((uint32_t)chat_do_ClassifyChar(-176, (uintptr_t)(&l_98), in_df, (uint32_t)(*out_edx), out_ecx, out_edx));
-    t6 = (uint32_t)(*out_ecx);
-    l_a8 = (uintptr_t)(&l_98);
-    l_ac = (uintptr_t)arg1;
-    t7 = ((XI_AT(-164) RecvStdChat_wraps_do_iswspace(arg1, &l_98, out_eax, out_ecx, out_edx)), (*out_eax));
+    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+    xi_st32(pnx_sp0 + (-168), (uint32_t)(1u));
+    t3 = ~ecx - 1u;
+    xi_st32(pnx_sp0 + (-172), (uint32_t)(t3));
+    xi_st32(pnx_sp0 + (-176), (uint32_t)(arg2));
+    xi_st32(pnx_sp0 + (-180), (uint32_t)(0x97u));
+    xi_st32(pnx_sp0 + (-184), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-152))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-152));
+    *out_edx = arg2;
+    pnx_esp = pnx_sp0_src - 0x9cu;
+    t4 = FsTextInput_fn_101b7260(XI_CAST(struct FsTextInput *, (XI_GLOBAL(uint32_t, 0x10662d40u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-152)), 0x97u, arg2, t3, 1u, 0u, eax, (*out_edx), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
+    xi_st32(pnx_sp0 + (-164), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-152))));
+    pnx_esp = pnx_sp0_src - 0xa0u;
+    chat_do_ClassifyChar((uint32_t)(pnx_sp0_src + (uint32_t)(-152)), in_df, (*out_edx), (pnx_sp0_src - 0xa8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_ecx);
+    xi_st32(pnx_sp0 + (-168), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-152))));
+    xi_st32(pnx_sp0 + (-172), (uint32_t)(arg1));
+    pnx_esp = pnx_sp0_src - 0x98u;
+    t7 = (RecvStdChat_wraps_do_iswspace(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-152)), (pnx_sp0_src - 0xb0u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     if (t7 != 1u)
     {
         eax = t7;
         goto L_100da66b;
     }
     eax = t7;
-    if (esi != eax)
-    {
-        goto L_100da65c;
-    }
-    *out_esi = l_9c;
-    return ((uint32_t)eax & 0xffffff00u) | ((uint8_t)eax);
-L_100da65c:;
-    if (esi != 2u)
-    {
-        goto L_100da66b;
-    }
-    *out_esi = l_9c;
-    return ((uint32_t)eax & 0xffffff00u) | 2u;
-L_100da66b:;
-    return ((uint32_t)eax & 0xffffff00u) | ((uint8_t)((uint32_t)eax | 0xffu));
-    return (uint32_t)eax;
+    if (esi != eax) goto L_100da65c;
+    *out_esi = xi_ld32(pnx_sp0 + (-156));
+    return (eax & 0xffffff00u) | (uint8_t)eax;
+L_100da65c: ;
+    if (esi != 2u) goto L_100da66b;
+    *out_esi = xi_ld32(pnx_sp0 + (-156));
+    return (eax & 0xffffff00u) | 2u;
+L_100da66b: ;
+    return (eax & 0xffffff00u) | (uint8_t)(eax | 0xffu);
+    return eax;
 }
-
-#undef chat_do_ClassifyChar
-#undef l_98
-#undef l_9c
-#undef l_a0
-#undef l_a4
-#undef l_a8
-#undef l_ac
-#undef l_b0
-#undef l_b4
-#undef l_b8
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvStdChat_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) RecvStdChat_inner_step((void *)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

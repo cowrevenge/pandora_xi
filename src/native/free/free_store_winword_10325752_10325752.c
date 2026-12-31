@@ -251,7 +251,7 @@ E_10325a48:
     *out_ebx = ebx;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t16 = free_expandtime_10325284(XI_CAST(unsigned char *, ecx), t15, arg2, esi, edi, arg5, (*out_eax), ecx, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t16 = free_expandtime_10325284(XI_CAST(unsigned char *, ecx), edi, arg5, t15, arg2, esi, (*out_eax), ecx, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
     t17 = (*out_edx);
     eax = t16;
     edx = t17;

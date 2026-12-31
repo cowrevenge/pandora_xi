@@ -26,26 +26,26 @@ extern uintptr_t CMoSchedularTask_do_ctor_P12YmParentTask(uintptr_t, uintptr_t, 
 extern void forward_to_YmAttachments_GetCaster_stub(uintptr_t, uintptr_t *, uintptr_t *);
 #define forward_to_YmAttachments_GetCaster_stub(sp, ...) (forward_to_YmAttachments_GetCaster_stub)(__VA_ARGS__)
 #endif
-uintptr_t CMoSchedularTask_Interpret_inner_step(uint32_t pnx_entry, struct o_100617b0_1 *self, uint32_t arg4, uint32_t arg5, struct o_10060990_3 *arg1, struct o_1003b7b0_1 *arg2, uint32_t arg3, uint32_t in_esi, struct o_100617b0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CMoSchedularTask_Interpret_inner_step(uint32_t pnx_entry, struct o_100617b0_1 *self, uint32_t arg4, uint32_t arg5, struct o_100439c0_3 *arg1, struct o_1003b7b0_1 *arg2, uint32_t arg3, uint32_t in_esi, struct o_100617b0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_4;
+    uint32_t l_4;
 #endif
     uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t eax = (*out_eax);
+    uint32_t eax = (uint32_t)(*out_eax);
     uintptr_t edx;
     uintptr_t t1;
     struct o_100617b0_v37 *t10;
     uintptr_t t11;
     uintptr_t t12;
-    struct o_102684d0_v17 **t13;
-    uintptr_t t2;
-    uintptr_t t3;
+    struct o_10061240_v23 **t13;
+    uint32_t t2;
+    uint32_t t3;
     struct o_100617b0_v28 **t4;
-    uintptr_t t5;
+    uint32_t t5;
     struct o_100617b0_v28 *t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -53,14 +53,14 @@ uintptr_t CMoSchedularTask_Interpret_inner_step(uint32_t pnx_entry, struct o_100
     switch (pnx_entry)
     {
         case 1:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
             goto E_100617e8;
         case 2:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
@@ -78,7 +78,7 @@ E_100617b0:;
     *out_eax = arg3;
     *out_edx = t1;
     t2 = (forward_to_YmAttachments_GetCaster_stub(-8, eax, &pnx_callee_ecx, out_edx), 0u);
-    t3 = (*out_edx);
+    t3 = (uint32_t)(*out_edx);
     if (t2 != 0u)
     {
         eax = t2;
@@ -96,7 +96,7 @@ E_100617b0:;
         t10 = *t9;
         t11 = XI_CALL_AT(-4, (uintptr_t)t10->f_7c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t9, (uintptr_t)arg5);
         t12 = (*out_edx);
-        t13 = (forward_to_YmAttachments_GetCaster_stub(-8, eax, &pnx_callee_ecx, out_edx), (struct o_102684d0_v17 **)0);
+        t13 = (forward_to_YmAttachments_GetCaster_stub(-8, eax, &pnx_callee_ecx, out_edx), (struct o_10061240_v23 **)0);
         XI_CALL_AT(-4, (uintptr_t)(*t13)->f_4c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t13, (uintptr_t)1u);
     }
 E_1006181d:;
@@ -110,4 +110,4 @@ E_1006181d:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoSchedularTask_Interpret_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a9) CMoSchedularTask_Interpret_inner_step(((a0) == 0x100617e8u ? 1u : (a0) == 0x1006181du ? 2u : 0u), (struct o_100617b0_1 *)(uintptr_t)(a1), (a2), (a3), (struct o_10060990_3 *)(uintptr_t)(a4), (struct o_1003b7b0_1 *)(uintptr_t)(a5), (a6), (a7), (struct o_100617b0_1 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))
+#define CMoSchedularTask_Interpret_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a9) CMoSchedularTask_Interpret_inner_step(((a0) == 0x100617e8u ? 1u : (a0) == 0x1006181du ? 2u : 0u), (struct o_100617b0_1 *)(uintptr_t)(a1), (a2), (a3), (struct o_100439c0_3 *)(uintptr_t)(a4), (struct o_1003b7b0_1 *)(uintptr_t)(a5), (a6), (a7), (struct o_100617b0_1 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

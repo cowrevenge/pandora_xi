@@ -7,20 +7,20 @@
 #ifdef XI_JUDGE32
 #include "XiZone_fn_10188ca0_10188ca0.h"
 #ifdef XI_STACK
-#define XiZone_fn_10188ca0(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11, a12) (XiZone_fn_10188ca0)((struct XiZone *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (a7), (a8), (a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12))
+#define XiZone_fn_10188ca0(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(XiZone_fn_10188ca0)((struct XiZone *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (a7), (a8), (a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
 #else
-#define XiZone_fn_10188ca0(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11, a12) (XiZone_fn_10188ca0)((struct XiZone *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a7), (a8), (a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12))
+#define XiZone_fn_10188ca0(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(XiZone_fn_10188ca0)((struct XiZone *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a7), (a8), (a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
 #endif
 #else
-extern void XiZone_fn_10188ca0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
+extern uintptr_t XiZone_fn_10188ca0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define XiZone_fn_10188ca0(sp, ...) (XiZone_fn_10188ca0)(__VA_ARGS__)
 #endif
-void XiZone_XiZone_GetDirLight(void *self, struct o_1018b9a0_1 *arg1, uint32_t arg2, uintptr_t arg3, uintptr_t *out_eax)
+uintptr_t XiZone_XiZone_GetDirLight(void *self, struct o_1018b9a0_1 *arg1, uint32_t arg2, uintptr_t arg3, uintptr_t *out_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     void *eax;
     void *t1;
@@ -42,11 +42,11 @@ void XiZone_XiZone_GetDirLight(void *self, struct o_1018b9a0_1 *arg1, uint32_t a
         }
     }
     *out_eax = (uintptr_t)eax;
-    t2 = (XiZone_fn_10188ca0(-16, (uintptr_t)eax, (uintptr_t)arg1, arg2, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx), (*out_eax));
-    return;
+    t2 = XiZone_fn_10188ca0(-16, (uintptr_t)eax, (uintptr_t)arg1, arg2, 0u, 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    return t2;
 }
 
 #undef XiZone_fn_10188ca0
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiZone_XiZone_GetDirLight(a0, a1, a2, a3, a4, a5) (XI_SP(a4) XiZone_XiZone_GetDirLight((void *)(uintptr_t)(a0), (struct o_1018b9a0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))
+#define XiZone_XiZone_GetDirLight(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) XiZone_XiZone_GetDirLight((void *)(uintptr_t)(a0), (struct o_1018b9a0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5))))

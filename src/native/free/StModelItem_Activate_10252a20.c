@@ -13,7 +13,7 @@ void StModelItem_Activate(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_s
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((param_1 != (uint32_t)0x0) && ((xi_ld8(XI_PTR(unsigned char *, param_1) + (0)) & 4) != 0)) {
-        iVar1 = mdlRegister(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (32)), 0, (*out_edx), (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx);
+        iVar1 = mdlRegister(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (32)), 0, (*out_edx), (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ecx, out_edx);
         xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(iVar1));
         if (-1 < iVar1) {
           (Mdl_UpdateSlotFlags(iVar1, param_2 | 0x100, 1), 0u);

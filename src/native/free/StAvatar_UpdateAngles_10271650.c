@@ -9,6 +9,9 @@
 
 void StAvatar_UpdateAngles(uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x9cu;
 double d11;
@@ -118,7 +121,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xa0u);
         t21 = 0x1099bcb4u + t13 * 0x7cu;
         xi_st32(pnx_sp0 + (-132), (uint32_t)(t21));
         pnx_esp = pnx_sp0_src - 0x78u;
-        (sqxfXformTD_Update(t21, in_esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u), 0u);
+        (sqxfXformTD_Update(t21, in_esi, (pnx_sp0_src - 0x88u), pnx_st, pnx_top, 0u), 0u);
         xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
         xi_st32(pnx_sp0 + (-140), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
         xi_st32(pnx_sp0 + (-144), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
@@ -149,7 +152,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xa0u);
         *out_ecx = t28;
         *out_edx = t29;
         pnx_esp = pnx_sp0_src - 0x54u;
-        t31 = (sqxfXformTD_Update(t30, in_esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u), 0u);
+        t31 = (sqxfXformTD_Update(t30, in_esi, (pnx_sp0_src - 0x64u), pnx_st, pnx_top, 0u), 0u);
         t32 = (*out_ecx);
         t33 = (*out_edx);
         xi_st32(pnx_sp0 + (-100), (uint32_t)(0x3e800000u));
@@ -157,7 +160,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xa0u);
         xi_st32(pnx_sp0 + (-108), (uint32_t)(0x3e800000u));
         xi_st32(pnx_sp0 + (-112), (uint32_t)(t30 + 0x1cu));
         pnx_esp = pnx_sp0_src - 0x5cu;
-        (SqMatrix4_ScaleAxes(t30 + 0x1cu, 0x3e800000u, 0x3e800000u, 0x3e800000u), 0u);
+        (SqMatrix4_ScaleAxes(t30 + 0x1cu, 0x3e800000u, 0x3e800000u, 0x3e800000u, &pnx_callee_eax, &pnx_callee_ecx), 0u);
     }
     return;
 }

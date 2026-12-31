@@ -7,7 +7,7 @@ uint32_t KaListBox_get_visible_count(struct o_10221d60_0 *self, uint32_t in_edx,
     XI_ENTER
     uint32_t edi;
     uint32_t edx;
-    struct o_100cd3d0_v24 *t1;
+    struct o_10026990_v90 *t1;
     uintptr_t t2;
     uint32_t t3;
     if (self->f_38 != 0u)
@@ -28,7 +28,7 @@ L_10221d79:;
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = edx;
     t1 = self->f_0;
-    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_44, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)edi);
+    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_44, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)edi);
     t3 = (uint32_t)(*out_edx);
     if (((int32_t)(edi + (uint32_t)t2)) >= ((int32_t)self->f_38))
     {

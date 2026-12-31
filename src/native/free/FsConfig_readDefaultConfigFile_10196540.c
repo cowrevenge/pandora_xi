@@ -236,7 +236,7 @@ E_1019657b:;
     *out_edx = (uintptr_t)(&l_8);
     t13 = g_10379a10;
     t14 = (uintptr_t)g_10379a14;
-    t15 = (pol_viewer_api_slot_e40(((void *)(*out_ecx)), edx), (struct o_1000b3f0_v38 *)0);
+    t15 = (pol_viewer_api_slot_e40(((void *)(*out_ecx)), (uint32_t)edx), (struct o_1000b3f0_v38 *)0);
     t16 = (uintptr_t)((void *)(*out_ecx));
     t17 = (*out_edx);
     eax = (uintptr_t)t15;

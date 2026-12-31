@@ -18,7 +18,7 @@ void gcFriendChrUpdateAll(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uin
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (320), (uint16_t)(0));
-      *out_eax = gcFriendUpdate(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 0u, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      *out_eax = gcFriendUpdate(0u, (*out_ecx), (*out_ecx), 0u, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

@@ -12,13 +12,13 @@ void XiExit(uint32_t in_edx, uintptr_t *out_edx)
     if (g_10662dcc != 0)
     {
         ecx = g_10662dcc;
-        (XI_AT(-4) XiFileManager_fileSystemUninit((struct o_101c4680_0 *)ecx));
+        (XI_AT(-4) XiFileManager_fileSystemUninit((struct o_10160ca0_3 *)ecx));
         t1 = (uint32_t)(*out_edx);
         if (g_10662dcc != 0)
         {
             ecx = g_10662dcc;
             edx = t1;
-            XI_CALL_AT(0, (uintptr_t)(*((struct o_10015f50_v0 *)ecx)->f_0), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+            XI_CALL_AT(0, (uintptr_t)(*((struct o_10001240_v291 *)ecx)->f_0), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
             g_10662dcc = 0u;
         }
     }

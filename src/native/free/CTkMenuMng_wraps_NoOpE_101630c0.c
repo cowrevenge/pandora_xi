@@ -21,7 +21,7 @@ void CTkMenuMng_wraps_NoOpE(struct o_101630c0_0 *self)
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     if (self->f_c == 0)
     {
@@ -29,7 +29,7 @@ void CTkMenuMng_wraps_NoOpE(struct o_101630c0_0 *self)
     }
     (TargetMenu_NoOpE(), 0u);
     struct o_101630c0_v0 *arg = self->f_c;
-    ((uint32_t)CTkMenuMng_wraps_NoOpE_step_sys_get_frame_delta_clamped(-4, (uintptr_t)arg, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi));
+    ((uint32_t)CTkMenuMng_wraps_NoOpE_step_sys_get_frame_delta_clamped(-4, (uintptr_t)arg, 0u, 0u, 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi));
 }
 
 #undef CTkMenuMng_wraps_NoOpE_step_sys_get_frame_delta_clamped

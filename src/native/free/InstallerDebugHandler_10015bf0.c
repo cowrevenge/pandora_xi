@@ -41,7 +41,7 @@ uint32_t ebp = in_ebp;
             case 2u:
             {
                 const uint32_t v = (InstallerDebugHandler_get_global_helper(&pnx_callee_eax), pnx_callee_eax);
-                fn_10312031((*out_ecx), XI_PTRP(unsigned char *, buf), 0x1035065cu, v, ebp, edx, esi, esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), out_edx, &pnx_callee_esi);
+                fn_10312031((*out_ecx), XI_PTRP(unsigned char *, buf), 0x1035065cu, v, ebp, edx, esi, esi, (pnx_sp0_src - 0x118u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), out_edx, &pnx_callee_esi);
                 break;
             }
 

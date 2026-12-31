@@ -5,7 +5,7 @@
 #include "Task_Remove_100747f0.h"
 #include "YmTask_YmTask_call_cmdf_COM_TARGNPC_10074a20.h"
 
-void CMoTask_DetachAndRecycle(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CMoTask_DetachAndRecycle(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -31,7 +31,7 @@ uint32_t eax = in_eax;
         *out_eax = in_eax;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(Task_Remove(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), eax, ecx, edx, (pnx_esp - 0x8u), &pnx_callee_esi));
+    t1 = (uint32_t)(uintptr_t)(Task_Remove(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), eax, ecx, edx, (pnx_sp0_src - 0xcu), &pnx_callee_esi));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
@@ -40,7 +40,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         ecx = xi_ld32(self + (36));
         pnx_esp = pnx_sp0_src - 0x4u;
-        (CMoTask_DestroyChain(0u, XI_CAST(unsigned char *, ecx), eax, edx, in_esi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        CMoTask_DestroyChain(0u, XI_CAST(unsigned char *, ecx), eax, edx, in_esi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t3 = (*out_edx);
         edx = t3;
     }
@@ -76,5 +76,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             eax = t6;
         }
     }
-    return;
+    return eax;
 }

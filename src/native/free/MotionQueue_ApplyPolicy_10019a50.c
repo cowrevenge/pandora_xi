@@ -11,7 +11,7 @@ uint32_t MotionQueue_ApplyPolicy(uint32_t pnx_entry, unsigned char *self, uint32
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
@@ -80,7 +80,7 @@ E_10019aa3:
 E_10019ac5:
                         *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t4 = (uint32_t)(uintptr_t)(SampleAnimationTrack_ToBuffer((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, edi, esi, arg2, arg4, (*out_edx), esi, (pnx_esp - 0x18u), arg1, edi, esi, arg2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t4 = (uint32_t)(uintptr_t)(SampleAnimationTrack_ToBuffer((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg4, eax, esi, arg2, edi, (*out_edx), esi, (pnx_esp - 0x18u), arg1, edi, esi, arg2, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
                         t5 = (*out_edx);
                         if ((uint8_t)t4 == 0u)
                         {
@@ -102,7 +102,7 @@ E_10019aab:
 E_10019aae:
                             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-                            SampleAnimationTrack_Live(0u, XI_CAST(unsigned char *, (*out_edx)), (uint32_t)(uintptr_t)(self), arg1, edi, esi, arg2, arg3, arg4, (*out_edx), esi, in_sf, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x1cu), arg1, edi, arg2, arg3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                            SampleAnimationTrack_Live(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), arg3, arg4, esi, arg3, in_ebp, in_ebx, edi, (*out_edx), esi, in_sf, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x1cu), arg1, edi, arg2, arg3, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                             t3 = (*out_edx);
                             edx = t3;
                         }

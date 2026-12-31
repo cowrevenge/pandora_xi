@@ -77,7 +77,7 @@ L_1010d2d4:;
                 goto L_1010d33e;
             }
             *out_edx = edx;
-            ((XI_AT(-8) FDtHist_do_free_tail_node((struct o_1010d350_0 *)self, (struct o_1010d350_1 *)((struct o_1010d2b0_v12 *)edi)->f_0, 0u, in_ebx, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, out_edx)), 0u);
+            ((XI_AT(-24) FDtHist_do_free_tail_node((struct o_1010d350_0 *)self, (struct o_1010d350_1 *)((struct o_1010d2b0_v12 *)edi)->f_0, 0u, in_ebx, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, out_edx)), 0u);
             t1 = (*out_edx);
             if (((struct o_1010d2b0_v12 *)edi)->f_4 == 0)
             {
@@ -92,7 +92,7 @@ L_1010d2d4:;
                 esi = (uintptr_t)((struct o_1010d2b0_v12 *)edi);
                 edi = (uintptr_t)((struct o_1010d2b0_v12 *)edi)->f_8;
                 t2 = (uintptr_t)((struct o_1010d2b0_v12 *)esi)->f_8;
-                ((struct o_1006baf0_1 *)eax)->f_8 = t2;
+                ((struct o_10028b90_0 *)eax)->f_8 = t2;
             }
             if (((struct o_1010d2b0_v33 *)esi)->f_8 == 0)
             {
@@ -102,7 +102,7 @@ L_1010d2d4:;
             {
                 eax = (uintptr_t)((struct o_1010d2b0_v33 *)esi)->f_8;
                 t3 = ((struct o_1010d2b0_v33 *)esi)->f_4;
-                ((struct o_1010d2b0_v37 *)eax)->f_4 = (struct o_1006baf0_1 *)t3;
+                ((struct o_1010d2b0_v37 *)eax)->f_4 = (struct o_10028b90_0 *)t3;
                 edx = (uintptr_t)t3;
             }
             ((struct o_1010d2b0_v33 *)esi)->f_8 = 0;

@@ -5,7 +5,7 @@
 uint32_t CEnv_touch_globals_indirect(uint32_t edx)
 {
     uintptr_t eax = g_104566e8;
-    eax = ((uint32_t)eax & 0xFFFFFF00u) | ((uint32_t)((struct o_1000d670_v0 *)eax)->f_8);
+    eax = ((uint32_t)eax & 0xFFFFFF00u) | ((uint32_t)((struct o_1000bb90_v17 *)eax)->f_8);
     return (uint32_t)eax;
     return (uint32_t)eax;
 }

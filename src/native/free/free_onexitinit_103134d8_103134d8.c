@@ -4,7 +4,7 @@
 #include "fn_10312fd6_10312fd6.h"
 #include "free_amsg_exit_1031680c_1031680c.h"
 
-void free_onexitinit_103134d8(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t free_onexitinit_103134d8(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -37,7 +37,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
     free_amsg_exit_1031680c(0u, XI_CAST(unsigned char *, (*out_ecx)), 0x18u, in_ebp, in_ebx, in_edi, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     XI_TRAP(0x103134eeu, "no way on");
-    return;
+    return 0;
 L_103134f9: ;
 E_103134f9:
     t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
@@ -46,5 +46,5 @@ E_103134f9:
     XI_GLOBAL(uint32_t, 0x109f9438u) = (uint32_t)(t4);
 ;
     *out_edx = edx;
-    return;
+    return t4;
 }

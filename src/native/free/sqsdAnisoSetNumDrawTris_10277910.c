@@ -32,10 +32,10 @@ void sqsdAnisoSetNumDrawTris(void *self, struct o_102778e0_0 *arg1, uintptr_t ar
     *out_eax = in_eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = sq_debug_printf(-12, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    t1 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    sq_debug_printf(-20, (uintptr_t)(&g_103b3758), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b3758));
+    sq_debug_printf(-28, (uintptr_t)(&g_103b3758), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b3758));
     esi = 1u;
 L_10277962:;
 L_10277965:;
@@ -51,10 +51,10 @@ L_1027793c:;
     *out_eax = in_eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t4 = sq_debug_printf(-28, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    t4 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    sq_debug_printf(-20, (uintptr_t)(&g_103b36f8), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b36f8));
+    sq_debug_printf(-28, (uintptr_t)(&g_103b36f8), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b36f8));
     esi = 4u;
     goto L_10277962;
 }

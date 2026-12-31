@@ -3,7 +3,7 @@
 #include "KzFQuat_KzFQuat_mul_10032b50.h"
 #include "Quat_SetIdentityChained_10032a40.h"
 
-void KzFQuat_KzFQuat_mul(struct o_10026ef0_0 *self, struct o_1000f790_1 *arg1, struct o_10026ef0_0 *arg2, uintptr_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t KzFQuat_KzFQuat_mul(struct o_10026ef0_0 *self, struct o_1000f790_1 *arg1, struct o_10026ef0_0 *arg2, uintptr_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -46,7 +46,7 @@ void KzFQuat_KzFQuat_mul(struct o_10026ef0_0 *self, struct o_1000f790_1 *arg1, s
     l_8 = (float)((float)d6);
     arg1->f_8 = (uint32_t)cow_f2bits(d6);
     arg1->f_c = (uint32_t)cow_f2bits(d2);
-    return;
+    return (uintptr_t)arg1;
 }
 
 #undef l_10
@@ -57,4 +57,4 @@ void KzFQuat_KzFQuat_mul(struct o_10026ef0_0 *self, struct o_1000f790_1 *arg1, s
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzFQuat_KzFQuat_mul(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) KzFQuat_KzFQuat_mul((struct o_10026ef0_0 *)(uintptr_t)(a0), (struct o_1000f790_1 *)(uintptr_t)(a1), (struct o_10026ef0_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a5), (a6), (a7)))
+#define KzFQuat_KzFQuat_mul(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) KzFQuat_KzFQuat_mul((struct o_10026ef0_0 *)(uintptr_t)(a0), (struct o_1000f790_1 *)(uintptr_t)(a1), (struct o_10026ef0_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a5), (a6), (a7))))

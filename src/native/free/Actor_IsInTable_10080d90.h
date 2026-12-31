@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t Actor_IsInTable(struct o_10080d20_1 *arg1, uint32_t in_edx);
+uint32_t Actor_IsInTable(struct o_1007ffa0_v195 *arg1, uint32_t in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define Actor_IsInTable(a0, a1) Actor_IsInTable((struct o_10080d20_1 *)(uintptr_t)(a0), (a1))
+#define Actor_IsInTable(a0, a1) Actor_IsInTable((struct o_1007ffa0_v195 *)(uintptr_t)(a0), (a1))
 #endif

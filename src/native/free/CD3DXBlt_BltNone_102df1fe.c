@@ -188,7 +188,7 @@ E_102df267:
         xi_st32(pnx_sp0 + (-52), (uint32_t)(loc_1c << 4u));
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-        t5 = Allocator_Generic(loc_1c << 4u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t5 = Allocator_Generic(loc_1c << 4u, (pnx_sp0_src - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;
@@ -218,7 +218,7 @@ E_102df284:
             xi_st32(pnx_sp0 + (-64), (uint32_t)(eax));
             *out_ecx = ecx;
             pnx_esp = pnx_sp0_src - 0x30u;
-            *out_eax = vector_ctor_iterator(eax, 0x10u, t8, 0x102d2a17u, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+            *out_eax = vector_ctor_iterator(0x102d2a17u, eax, 0x10u, t8, edx, (pnx_sp0_src - 0x34u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
             t9 = (*out_ecx);
             t10 = (*out_edx);
             ecx = t9;
@@ -239,7 +239,7 @@ E_102df2b0:
             xi_st32(pnx_sp0 + (-52), (uint32_t)(t13 << 4u));
             *out_eax = t13 << 4u;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-            t14 = Allocator_Generic(t13 << 4u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t14 = Allocator_Generic(t13 << 4u, (pnx_sp0_src - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t15 = (*out_edx);
             eax = t14;
             edx = t15;
@@ -268,7 +268,7 @@ E_102df2d4:
                 xi_st32(pnx_sp0 + (-64), (uint32_t)(eax));
                 *out_ecx = ecx;
                 pnx_esp = pnx_sp0_src - 0x30u;
-                *out_eax = vector_ctor_iterator(eax, 0x10u, t16, 0x102d2a17u, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+                *out_eax = vector_ctor_iterator(0x102d2a17u, eax, 0x10u, t16, edx, (pnx_sp0_src - 0x34u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
                 t17 = (*out_ecx);
                 t18 = (*out_edx);
                 ecx = t17;
@@ -440,7 +440,7 @@ E_102df3dd:
                 xi_st32(pnx_sp0 + (-52), (uint32_t)(t41));
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0x30u;
-                t42 = operator_delete(t41, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
+                t42 = operator_delete(t41, (pnx_sp0_src - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
                 t43 = (*out_ecx);
                 t44 = (*out_edx);
                 eax = t42;
@@ -450,7 +450,7 @@ E_102df3e5:
                 t45 = xi_ld32(pnx_sp0 + (-28));
                 xi_st32(pnx_sp0 + (-56), (uint32_t)(t45));
                 pnx_esp = pnx_sp0_src - 0x34u;
-                *out_eax = operator_delete(t45, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
+                *out_eax = operator_delete(t45, (pnx_sp0_src - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
                 t46 = (*out_edx);
                 edx = t46;
 E_102df3ed:
@@ -462,7 +462,7 @@ E_102df2f6:
                 t21 = xi_ld32(pnx_sp0 + (-20));
                 xi_st32(pnx_sp0 + (-52), (uint32_t)(t21));
                 pnx_esp = pnx_sp0_src - 0x30u;
-                *out_eax = operator_delete(t21, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
+                *out_eax = operator_delete(t21, (pnx_sp0_src - 0x2cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
                 t22 = (*out_edx);
                 edx = t22;
 E_102df2fe:

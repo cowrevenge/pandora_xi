@@ -1,57 +1,37 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f6fbf */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f6fbf.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_inflateReset_102f6fbf.h"
-
-/* not converted yet: D3DX_inflate_blocks_reset */
-#ifdef XI_JUDGE32
 #include "D3DX_inflate_blocks_reset_103084da.h"
-#ifdef XI_STACK
-#define D3DX_inflate_blocks_reset(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) (D3DX_inflate_blocks_reset)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
-#else
-#define D3DX_inflate_blocks_reset(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) (D3DX_inflate_blocks_reset)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
-#endif
-#else
-extern void D3DX_inflate_blocks_reset(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define D3DX_inflate_blocks_reset(sp, ...) (D3DX_inflate_blocks_reset)(__VA_ARGS__)
-#endif
-uint32_t D3DX_inflateReset(struct o_102f6fbf_0 *arg1, uint32_t in_eax, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_edx)
+
+uint32_t D3DX_inflateReset(uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edi = 0u;
-    uintptr_t pnx_callee_esi = 0u;
-    struct o_102f6fbf_v6 *ecx;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t ecx;
     uint32_t t1;
-    struct o_102f6fbf_v11 *t2;
+    uint32_t t2;
     uint32_t t3;
-    if (arg1 == 0)
-    {
-        goto L_102f6ffa;
-    }
-    if (arg1->f_1c == 0)
-    {
-        goto L_102f6ffa;
-    }
-    ecx = arg1->f_1c;
-    arg1->f_14 = 0u;
-    arg1->f_8 = 0u;
-    arg1->f_18 = 0u;
-    t1 = (-(ecx->f_c != 0u)) & 7u;
-    ecx->f_0 = t1;
-    t2 = arg1->f_1c->f_14;
-    (D3DX_inflate_blocks_reset(-16, 0x0u, (uintptr_t)ecx, (uintptr_t)t2, (uintptr_t)arg1, 0u, in_ebx, in_edi, 0u, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
-    t3 = (uint32_t)(*out_edx);
+    if (arg1 == 0u) goto L_102f6ffa;
+    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) == 0u) goto L_102f6ffa;
+    ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(0u));
+    xi_st32(XI_PTR(unsigned char *, arg1) + (24), (uint32_t)(0u));
+    t1 = -(xi_ld32(XI_PTR(unsigned char *, ecx) + (12)) != 0u) & 7u;
+    xi_st32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)(t1));
+    t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (28))) + (20));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (D3DX_inflate_blocks_reset(0u, XI_CAST(unsigned char *, ecx), t2, arg1, 0u, in_ebx, in_edi, 0u, in_esi, (pnx_sp0_src - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
+    t3 = (*out_edx);
     *out_edx = t3;
     return 0u;
-L_102f6ffa:;
+L_102f6ffa: ;
     *out_edx = 0u;
     return 0xfffffffeu;
     return 0u;
 }
-
-#undef D3DX_inflate_blocks_reset
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_inflateReset(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) D3DX_inflateReset((struct o_102f6fbf_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6)))

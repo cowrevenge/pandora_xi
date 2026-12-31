@@ -15,7 +15,7 @@
 extern void TargetMenu_DestroyDrawMenu(uintptr_t, uintptr_t *);
 #define TargetMenu_DestroyDrawMenu(sp, ...) (TargetMenu_DestroyDrawMenu)(__VA_ARGS__)
 #endif
-void AbilitySortMenuSubH_OnDrawCalc(struct o_10141a20_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t AbilitySortMenuSubH_OnDrawCalc(struct o_10141a20_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -28,7 +28,7 @@ void AbilitySortMenuSubH_OnDrawCalc(struct o_10141a20_0 *self, uint32_t in_edx, 
     uint32_t t4;
     uint32_t t5;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-4) ntGameTimeGet(out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+    t1 = ((XI_AT(-8) ntGameTimeGet(out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
     t2 = (uint32_t)(*out_edx);
     if (self->f_1c <= t1)
     {
@@ -42,7 +42,7 @@ void AbilitySortMenuSubH_OnDrawCalc(struct o_10141a20_0 *self, uint32_t in_edx, 
     t3 = (ecx * 0x3cu) - (((uint32_t)eax) * 0x3cu);
     self->f_20 = t3;
     *out_edx = edx;
-    return;
+    return t3;
 L_10141a41:;
     self->f_24 = 2u;
     self->f_20 = 0u;
@@ -51,7 +51,7 @@ L_10141a41:;
     t4 = (TargetMenu_DestroyDrawMenu(-8, eax, out_edx), 0u);
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
-    return;
+    return t4;
 }
 
 #undef TargetMenu_DestroyDrawMenu

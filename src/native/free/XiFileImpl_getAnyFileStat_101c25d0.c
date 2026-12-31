@@ -3,7 +3,7 @@
 #include "XiFileImpl_getAnyFileStat_101c25d0.h"
 #include "TextInputFiles_CopyPathByMode_101c3f40.h"
 
-void XiFileImpl_getAnyFileStat(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiFileImpl_getAnyFileStat(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -33,7 +33,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-312), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-284))));
     xi_st32(pnx_sp0 + (-288), (uint32_t)(5u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x13cu);
-    (TextInputFiles_CopyPathByMode((uint32_t *)(uintptr_t)(uintptr_t)(self), (uint32_t)(pnx_sp0_src + (uint32_t)(-284)), 0x100u, arg1, 0u, in_esi, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    (TextInputFiles_CopyPathByMode((uint32_t *)(uintptr_t)(uintptr_t)(self), (uint32_t)(pnx_sp0_src + (uint32_t)(-284)), 0x100u, arg1, 0u, in_esi, (pnx_sp0_src - 0x13cu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-304), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-292))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-292));
@@ -41,5 +41,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x13cu);
     t1 = pnx_gcall_at(pnx_esp, 0x1019f960u, 0x2u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (496))), 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-292))));
     t2 = (*out_edx);
     *out_edx = t2;
-    return;
+    return t1;
 }

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sound_command_query_bgm_state_1024b910.h"
 
-void sound_command_query_bgm_state(uint32_t in_edx, uint32_t *out_edx)
+uint32_t sound_command_query_bgm_state(uint32_t in_edx, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t ecx;
@@ -32,5 +32,5 @@ uint32_t eax;
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

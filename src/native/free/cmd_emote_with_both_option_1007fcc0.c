@@ -13,7 +13,7 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, unsigned char *self, uin
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x28u;
@@ -185,7 +185,7 @@ E_1007fd27:
     if (zf) goto L_1007fd52;
 E_1007fd37:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t5 = SeekIdByString(0u, XI_CAST(unsigned char *, ecx), loc_18, 1u, 0u, 0u, af, cf, in_df, ebp, ebx, edi, 0u, esi, in_fswx, of, pf, sf, zf, edi, esi, (pnx_esp - 0x14u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = SeekIdByString(0u, XI_CAST(unsigned char *, ecx), 0u, loc_18, 1u, 0u, af, cf, in_df, ebp, ebx, edi, 0u, esi, in_fswx, of, pf, sf, zf, edi, esi, (pnx_esp - 0x14u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     eax = t5;
@@ -210,7 +210,7 @@ E_1007fedf:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t30 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x5du, 0u, 0u, (*out_ecx), edi, edx, edx, 0x5du, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t30 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_ecx), edi, edx, edx, 0x5du, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t31 = (*out_edx);
     if (t30 == 0u)
     {
@@ -243,7 +243,7 @@ E_1007fd5a:
     if (ebp == 0u) goto L_1007fd6f;
 E_1007fd5e:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t8 = SeekIdByString(0u, XI_CAST(unsigned char *, ecx), ebp, 1u, 0u, 0u, af, cf, in_df, ebp, ebx, edi, edx, esi, in_fswx, of, pf, sf, zf, edi, esi, (pnx_esp - 0x14u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t8 = SeekIdByString(0u, XI_CAST(unsigned char *, ecx), 0u, ebp, 1u, 0u, af, cf, in_df, ebp, ebx, edi, edx, esi, in_fswx, of, pf, sf, zf, edi, esi, (pnx_esp - 0x14u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;

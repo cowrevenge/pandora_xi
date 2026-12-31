@@ -6,24 +6,24 @@
 #ifdef XI_JUDGE32
 #include "TargetMenu_open_by_object_10163020.h"
 #ifdef XI_STACK
-#define TargetMenu_open_by_object(sp, a0, a1, a2, a3, a4, a6, a7, a8) (TargetMenu_open_by_object)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define TargetMenu_open_by_object(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(TargetMenu_open_by_object)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #else
-#define TargetMenu_open_by_object(sp, a0, a1, a2, a3, a4, a6, a7, a8) (TargetMenu_open_by_object)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#define TargetMenu_open_by_object(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(TargetMenu_open_by_object)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
 #endif
 #else
-extern void TargetMenu_open_by_object(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+extern uintptr_t TargetMenu_open_by_object(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define TargetMenu_open_by_object(sp, ...) (TargetMenu_open_by_object)(__VA_ARGS__)
 #endif
 /* not converted yet: CTkDrawMessageWindow_fn_10163050 */
 #ifdef XI_JUDGE32
 #include "CTkDrawMessageWindow_fn_10163050_10163050.h"
 #ifdef XI_STACK
-#define CTkDrawMessageWindow_fn_10163050(sp, a0, a2, a3, a4) (CTkDrawMessageWindow_fn_10163050)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#define CTkDrawMessageWindow_fn_10163050(sp, a0, a2, a3, a4) ((uintptr_t)(uint32_t)(CTkDrawMessageWindow_fn_10163050)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
 #else
-#define CTkDrawMessageWindow_fn_10163050(sp, a0, a2, a3, a4) (CTkDrawMessageWindow_fn_10163050)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#define CTkDrawMessageWindow_fn_10163050(sp, a0, a2, a3, a4) ((uintptr_t)(uint32_t)(CTkDrawMessageWindow_fn_10163050)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
 #endif
 #else
-extern void CTkDrawMessageWindow_fn_10163050(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+extern uintptr_t CTkDrawMessageWindow_fn_10163050(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 #define CTkDrawMessageWindow_fn_10163050(sp, ...) (CTkDrawMessageWindow_fn_10163050)(__VA_ARGS__)
 #endif
 uint32_t CTkDrawMessageWindow_fn_10162fe0(uint32_t pnx_entry, struct o_10162f30_1 *arg1, uint32_t arg2, uint32_t in_ebx, uintptr_t in_edx, uint32_t machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx)
@@ -51,12 +51,12 @@ E_10162ff1:;
     }
 E_10162ff6:;
     *out_eax = (uintptr_t)arg1;
-    t1 = (CTkDrawMessageWindow_fn_10163050(-8, (uintptr_t)arg1, (uintptr_t)arg1, out_eax, &pnx_callee_edx), (*out_eax));
+    t1 = CTkDrawMessageWindow_fn_10163050(-8, (uintptr_t)arg1, (uintptr_t)arg1, out_eax, &pnx_callee_edx);
     *out_ebx = in_ebx;
     return 0xffffffffu;
 L_10163001:;
 E_10163001:;
-    (TargetMenu_open_by_object(-8, (uintptr_t)arg1, 0u, ((uint32_t)in_edx & 0xffffff00u) | ((uint8_t)arg2), 0u, 0u, (uintptr_t)arg1, out_eax, &pnx_callee_edx), 0u);
+    TargetMenu_open_by_object(-8, (uintptr_t)arg1, 0u, ((uint32_t)in_edx & 0xffffff00u) | ((uint8_t)arg2), 0u, 0u, (uintptr_t)arg1, out_eax, &pnx_callee_edx);
     *out_ebx = in_ebx;
     return 1u;
 L_1016300e:;

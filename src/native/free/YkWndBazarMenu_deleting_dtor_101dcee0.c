@@ -4,7 +4,7 @@
 #include "YkWndBazarMenu_dtor_101dcf00.h"
 #include "operator_delete_10311bf0.h"
 
-uintptr_t YkWndBazarMenu_deleting_dtor(struct x_FsMainConfigMenu *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YkWndBazarMenu_deleting_dtor(struct x_menu_album *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -15,7 +15,7 @@ uintptr_t YkWndBazarMenu_deleting_dtor(struct x_FsMainConfigMenu *self, uint32_t
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    t1 = ((XI_AT(-4) YkWndBazarMenu_dtor((struct o_101dcf00_0 *)self, (uint32_t)eax, in_edx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    t1 = ((XI_AT(-8) YkWndBazarMenu_dtor((struct o_101dcf00_0 *)self, (uint32_t)eax, in_edx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (!(arg1 & 1u))
@@ -38,4 +38,4 @@ uintptr_t YkWndBazarMenu_deleting_dtor(struct x_FsMainConfigMenu *self, uint32_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndBazarMenu_deleting_dtor(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndBazarMenu_deleting_dtor((struct x_FsMainConfigMenu *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define YkWndBazarMenu_deleting_dtor(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndBazarMenu_deleting_dtor((struct x_menu_album *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

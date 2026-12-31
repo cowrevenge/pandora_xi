@@ -24,7 +24,7 @@ void XiInfo_End(void *self, void *in_edi, uint32_t in_esi, uint32_t saved_edi, u
     *out_esi = 0u;
     do
     {
-        (XiInfo_End_shared_step(-8, (uintptr_t)in_edi, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), (uint32_t)pnx_callee_eax);
+        (XiInfo_End_shared_step(-16, (uintptr_t)in_edi, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), (uint32_t)pnx_callee_eax);
         *out_esi = in_esi + 1u;
     }
     while (((int32_t)in_esi) < 3);

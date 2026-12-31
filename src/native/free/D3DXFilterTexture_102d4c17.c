@@ -834,7 +834,7 @@ E_102d4e41:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x74u;
-    t43 = D3DXLoadVolumeFromVolume(loc_10, arg2, 0u, loc_c, arg2, 0u, t42, 0u, 0u, 0u, edi, edx, esi, (pnx_esp - 0x24u), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t43 = D3DXLoadVolumeFromVolume(loc_c, arg2, 0u, t42, 0u, loc_10, arg2, 0u, 0u, 0u, edi, edx, esi, (pnx_esp - 0x24u), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t44 = (*out_ecx);
     t45 = (*out_edx);
     eax = t43;

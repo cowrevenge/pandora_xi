@@ -19,7 +19,7 @@ void Movie_Update(struct o_1021d980_0 *param_1, uintptr_t *out_eax, uintptr_t *o
     XI_ENTER
     *out_esi = (uint32_t)(*out_ecx);
     uint32_t iVar1;
-    iVar1 = ((uint32_t)Movie_Update_inner_step(-4, (uintptr_t)param_1, 0u, out_eax, out_edx));
+    iVar1 = ((uint32_t)Movie_Update_inner_step(-8, (uintptr_t)param_1, 0u, out_eax, out_edx));
     if (iVar1 == 1)
     {
         param_1->f_4 = 2;

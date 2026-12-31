@@ -26,10 +26,10 @@ L_1012a9fa:;
         goto L_1012aa11;
     }
 L_1012aa09:;
-    if (((struct o_10064440_v2 *)eax)[1].f_0 != 0u)
+    if (((struct o_10004f10_v366 *)eax)[1].f_0 != 0u)
     {
-        ecx = (ecx & 0xffffff00u) | ((struct o_10064440_v2 *)eax)[1].f_0;
-        eax = (uintptr_t)((((struct o_10064440_v2 *)eax) + (1)));
+        ecx = (ecx & 0xffffff00u) | ((struct o_10004f10_v366 *)eax)[1].f_0;
+        eax = (uintptr_t)((((struct o_10004f10_v366 *)eax) + (1)));
         goto L_1012a9fa;
     }
 L_1012aa11:;

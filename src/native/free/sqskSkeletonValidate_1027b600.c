@@ -19,7 +19,7 @@ void sqskSkeletonValidate(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = sq_debug_printf(-16, (uintptr_t)(&g_103b27fc), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b27fc));
-    *out_eax = sq_debug_printf(-8, (uintptr_t)(&g_103b4120), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b4120));
+    *out_eax = sq_debug_printf(-20, (uintptr_t)(&g_103b4120), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b4120));
     *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0xff & 0xffu));
     return;
 }

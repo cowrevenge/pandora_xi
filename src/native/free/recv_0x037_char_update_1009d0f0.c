@@ -391,12 +391,12 @@ E_1009d4ec:
     t62 = xi_ld32(XI_PTR(unsigned char *, edi) + (52)) & 1u;
     t63 = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au));
     pnx_esp = pnx_sp0_src - 0x14u;
-    *out_eax = (ZoneSetUp_shared_step_b(t63, t62), 0u);
+    *out_eax = ZoneSetUp_shared_step_b(t63, t62);
     t64 = (*out_edx);
     t65 = xi_ld32(XI_PTR(unsigned char *, edi) + (52)) >> 1u & 1u;
     t66 = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au));
     pnx_esp = pnx_sp0_src - 0x1cu;
-    *out_eax = (ZoneSetUp_shared_step_a(t66, t65), 0u);
+    *out_eax = ZoneSetUp_shared_step_a(t66, t65);
     t67 = xi_ld32(XI_PTR(unsigned char *, edi) + (52));
     t68 = xi_ld32(XI_PTR(unsigned char *, esi) + (300));
     xi_st16(XI_PTR(unsigned char *, esi) + (506), (uint16_t)((uint16_t)(t67 >> 3u)));

@@ -110,7 +110,7 @@ E_100fb6a0:
             *out_ecx = t12;
             *out_edx = t13;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-            t14 = ntSysChatPrint(0x29u, 0u, 0u, 0u, 0u, t11, ebx, 0u, 0u, 0u, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, ebx, edi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t14 = ntSysChatPrint(0x29u, 0u, 0u, t11, 0x29u, 0u, 0u, 0u, 0u, 0u, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, ebx, edi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t15 = (*out_ecx);
             t16 = (*out_edx);
             eax = t14;
@@ -134,7 +134,7 @@ E_100fb6c0:
 E_100fb6d9:
     *out_ebx = ebx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    ntSysChatPrint(0x29u, 0u, 0u, 0u, 0u, loc_14, loc_10, 0u, 0u, 0u, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, ebx, edi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    ntSysChatPrint(0x29u, 0u, 0u, loc_14, 0x29u, 0u, 0u, 0u, 0u, 0u, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, ebx, edi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

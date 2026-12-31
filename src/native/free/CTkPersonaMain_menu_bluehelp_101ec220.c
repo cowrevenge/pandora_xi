@@ -26,7 +26,7 @@ uint32_t eax = 0u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (YkWindows_InitFields1CTo3C((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);
     t1 = (*out_edx);
-    t2 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10382054u, 1u, 0u, in_edi, esi, in_zf, in_ebx, in_edi, esi, (pnx_esp - 0x10u), 0x10382054u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0x10382054u, 1u, 0u, in_edi, esi, in_zf, in_ebx, in_edi, esi, (pnx_sp0_src - 0x14u), 0x10382054u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if (xi_ld32(self + (8)) == 0u)
     {
         eax = t2;

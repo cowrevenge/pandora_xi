@@ -38,17 +38,17 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = (FDtXiTerminate(XI_CAST(unsigned char *, t3), eax, 0u, in_ebx, in_edi, t4, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+    t5 = (FDtXiTerminate(XI_CAST(unsigned char *, t3), eax, 0u, in_ebx, in_edi, t4, (pnx_sp0_src - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     *out_ecx = t6;
     *out_edx = t7;
-    gcPolMessageTerm(1u, t5, 0u, in_ebx, in_edi, (*out_edx), in_esi, (pnx_esp - 0x8u));
+    gcPolMessageTerm(1u, t5, 0u, in_ebx, in_edi, (*out_edx), in_esi, (pnx_sp0_src - 0xcu));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     *out_edx = t9;
     pnx_esp = pnx_sp0_src - 0x4u;
-    gcLoginProcBreak(0u, XI_CAST(unsigned char *, t8), eax, in_ebx, in_edi, in_esi, in_zf, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    gcLoginProcBreak(0u, XI_CAST(unsigned char *, t8), eax, in_ebx, in_edi, in_esi, in_zf, (pnx_sp0_src - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (284)) < 7)
     {

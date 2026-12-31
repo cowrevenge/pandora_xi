@@ -45,7 +45,7 @@ void bumpmap_shader_setup_step_AllocObject(uint32_t pnx_entry, struct o_10029f50
     uint32_t pf;
     uint32_t sf;
     uintptr_t t1;
-    struct o_10003710_v53 *t2;
+    struct o_10001e70_v183 *t2;
     struct x_menu_conf1 *t3;
     uint32_t t4;
     uint32_t t5;
@@ -340,7 +340,7 @@ E_101770a9:;
 L_101770bd:;
 E_101770bd:;
     t1 = (arg2 + (uint32_t)esi) + 0x80u;
-    t2 = ((struct o_10003710_v53 *)(XI_AT(-32) Mem_AllocObject(ecx, t1, 4u, edx, out_ecx, out_edx)));
+    t2 = ((struct o_10001e70_v183 *)(XI_AT(-32) Mem_AllocObject(ecx, t1, 4u, edx, out_ecx, out_edx)));
     self->f_4 = (uintptr_t)t2;
     edi = (uintptr_t)t2;
     eax = 0u;

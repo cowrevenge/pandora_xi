@@ -40,7 +40,7 @@ uintptr_t game_do_sqshIndex_BuildSpatialGrid_a(uint32_t pnx_entry, struct o_102b
     uint32_t l_8;
     uint32_t l_4;
 #endif
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t ebp;
@@ -229,7 +229,7 @@ E_102b5880:;
     *out_eax = (uintptr_t)(&arg1->p_14);
     *out_ecx = (uintptr_t)t1;
     *out_edx = in_edx;
-    t2 = ((struct o_102b5880_10 *)sqshIndex_BuildSpatialGrid(-24, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)t1, (uintptr_t)(&arg1->p_14), edx, (uint32_t)esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx));
+    t2 = ((struct o_102b5880_10 *)sqshIndex_BuildSpatialGrid(-24, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)t1, (uintptr_t)(&arg1->p_14), edx, (uint32_t)esi, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx));
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     if (arg1->f_34 == 0)
@@ -246,10 +246,10 @@ E_102b5880:;
         edx = t4;
         esi = (uintptr_t)t2;
     E_102b58a0:;
-        eax = ((struct o_101db9e0_v12 *)eax)->f_54;
+        eax = ((struct o_1012e1a0_v135 *)eax)->f_54;
     }
 E_102b58a3:;
-    ((struct o_10259280_v17 *)esi)->f_c = eax;
+    ((struct o_1018c8c0_1 *)esi)->f_c = eax;
     if (arg1->f_4c == 0u)
     {
         eax = arg1->f_44;
@@ -309,7 +309,7 @@ E_102b58f8:;
     E_102b5903:;
         *out_ecx = ecx;
         *out_edx = edx;
-        (game_do_sqshIndex_BuildSpatialGrid_shared_step(-28, (uintptr_t)((struct o_102b5880_10 *)esi), (uint32_t)edi - 2u, (uint32_t)edi - 2u, edx, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx), 0u);
+        (game_do_sqshIndex_BuildSpatialGrid_shared_step(-28, (uintptr_t)((struct o_102b5880_10 *)esi), (uint32_t)edi - 2u, (uint32_t)edi - 2u, edx, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx), 0u);
         t12 = (*out_ecx);
         t13 = (uint32_t)(*out_edx);
         *out_eax = (uint32_t)edi - 1u;

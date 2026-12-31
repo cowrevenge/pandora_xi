@@ -6,7 +6,7 @@
 #include "fn_10026e90_10026e90.h"
 #include "vec3_scale_to_100272e0.h"
 
-void XiZone_fn_10188ca0(struct XiZone *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiZone_fn_10188ca0(struct XiZone *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4cu;
@@ -127,7 +127,7 @@ L_10188d8a: ;
     xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(3u));
-    return;
+    return eax;
 L_10188d48: ;
     xi_st32(pnx_sp0 + (-64), (uint32_t)(0x1065ca34u));
     xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-48))));

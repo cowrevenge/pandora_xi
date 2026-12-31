@@ -582,7 +582,7 @@ E_1016fe35:
     t15 = xi_ld32(XI_PTR(unsigned char *, arg2) + (4));
     xi_st32(pnx_sp0 + (-116), (uint32_t)(t15));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x64u);
-    (ParseZoneMeshData_inner_step(t15, t13, t14, arg2 + 8u, t15), 0u);
+    (ParseZoneMeshData_inner_step(arg2 + 8u, t13, t14, arg2 + 8u, t15), 0u);
 E_1016fe65:
     t16 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (4))) + (16));
     t17 = xi_ld32(XI_PTR(unsigned char *, ebx) + (4));

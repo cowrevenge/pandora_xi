@@ -21,7 +21,7 @@ void XiZone_XiZone_GetDirLightsForArea(void *self, uintptr_t arg1, uintptr_t arg
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     void *eax;
     void *t1;
@@ -41,7 +41,7 @@ void XiZone_XiZone_GetDirLightsForArea(void *self, uintptr_t arg1, uintptr_t arg
             eax = self;
         }
     }
-    (XiZone_fn_10188b70(-16, (uintptr_t)eax, arg1, arg2, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (XiZone_fn_10188b70(-16, (uintptr_t)eax, arg1, arg2, 0u, 0u, 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     return;
 }
 

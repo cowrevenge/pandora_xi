@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiEvent_ReqSet_100b3720.h"
 
-uint32_t XiEvent_ReqSet(struct o_100b3720_0 *self, uint32_t arg1, uintptr_t arg2, uint32_t arg3)
+uint32_t XiEvent_ReqSet(struct o_100b3720_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3)
 {
     uint32_t eax;
     uintptr_t edx;
@@ -51,4 +51,4 @@ L_100b3790:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_ReqSet(a0, a1, a2, a3) XiEvent_ReqSet((struct o_100b3720_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3))
+#define XiEvent_ReqSet(a0, a1, a2, a3) XiEvent_ReqSet((struct o_100b3720_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))

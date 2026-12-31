@@ -46,7 +46,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xd4u);
     xi_st32(pnx_sp0 + (-208), (uint32_t)(0xau));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-152));
     pnx_esp = pnx_sp0_src - 0xa8u;
-    t5 = ntSysChatPrint(0xau, 1u, 0u, 0u, 0u, 0x10361dc0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-152)), 0u, 0u, 0u, 0u, 0u, in_edi, in_esi, 0u, 0u, 0u, 0u, 0u, in_edi, in_esi, (pnx_esp - 0x20u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = ntSysChatPrint(0xau, 0u, 0u, 0x10361dc0u, 0xau, 1u, 0u, 0u, 0u, 0u, 0u, 0u, in_edi, in_esi, 0u, 0u, 0u, 0u, 0u, in_edi, in_esi, (pnx_sp0_src - 0xd4u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t6 = (*out_edx);
     *out_edx = t6;
     return (t5 & 0xffffff00u) | 1u;

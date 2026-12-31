@@ -1,19 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018c060.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018c060 */
+#define XI_TYPED
 #include "XiDateTime_AddFrames_1018c060.h"
 #include "Time_Normalize_1018bc40.h"
 
-uint32_t XiDateTime_AddFrames(unsigned char *self, uint32_t arg, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t XiDateTime_AddFrames(uintptr_t *self, uint32_t arg, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-const uint32_t sum = xi_ld32(self + (0)) + arg;
-
+    uintptr_t sum = (uint32_t)self[0] + arg;
     *out_eax = sum;
     *out_edx = arg;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
-
-    (void)(Time_Normalize((unsigned char *)(uintptr_t)(uintptr_t)(self), sum, (*out_eax), (*out_edx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-
-    *out_edx = (*out_edx);
+    *out_ecx = (uintptr_t)self;
+    (void)(Time_Normalize(self, sum, (*out_eax), (*out_edx), out_edx), 0u);
+    *out_edx = (uint32_t)(*out_edx);
     return (*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiDateTime_AddFrames(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)XiDateTime_AddFrames((uintptr_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

@@ -6,10 +6,10 @@
 #include "YmSePlayWindowSelect_10037e90.h"
 #include "menu_sortyn_fn_10222770_10222770.h"
 
-void KaMenuMagicSort_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t KaMenuMagicSort_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
 uint32_t eax;
     uint32_t edx = in_edx;
@@ -69,11 +69,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = YmSePlayWindowSelect(XI_CAST(unsigned char *, t4), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = YmSePlayWindowSelect(XI_CAST(unsigned char *, t4), edx, 0u, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t7;
-    return;
+    return t6;
 L_1022c2c3: ;
 E_1022c2c3:
     if ((uint32_t)(int16_t)arg2 == 1u) goto L_1022c305;
@@ -92,7 +92,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t9 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t9;
-    return;
+    return t8;
 L_1022c2df: ;
 E_1022c2df:
     t10 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667a70u))) + (8));
@@ -104,7 +104,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667a70u))) + (108), (uint32_t)(1u));
     *out_esi = in_esi;
     *out_edx = t13;
-    return;
+    return t12;
 L_1022c305: ;
 E_1022c305:
     t14 = (xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (88)) != 3u) - 1u & 0x10u;
@@ -117,7 +117,7 @@ E_1022c305:
     t18 = (*out_edx);
     *out_edx = t18;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t19 = menu_sortyn_fn_10222770(XI_CAST(struct menu_sortyn *, t16), 0x1022d240u, 0u, t17, 0u, 0u, t14, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t19 = menu_sortyn_fn_10222770(XI_CAST(struct menu_sortyn *, t16), 0u, 0u, t14, 0x1022d240u, 0u, t17, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t20 = (*out_edx);
     eax = t19;
     edx = t20;
@@ -125,5 +125,5 @@ L_1022c33e: ;
 E_1022c33e:
     *out_esi = in_esi;
     *out_edx = edx;
-    return;
+    return eax;
 }

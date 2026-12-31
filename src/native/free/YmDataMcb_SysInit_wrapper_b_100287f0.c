@@ -11,7 +11,7 @@ extern void YmDataMcb_SysInit(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #endif
 void YmDataMcb_SysInit_wrapper_b(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (YmDataMcb_SysInit((uintptr_t)((struct o_100287b0_0 *)(*out_ecx)), in_eax, (uintptr_t)(&g_104570c4), (uintptr_t)(&g_104570c8)), 0u);
+    (YmDataMcb_SysInit((uintptr_t)((struct o_10028740_0 *)(*out_ecx)), in_eax, (uintptr_t)(&g_104570c4), (uintptr_t)(&g_104570c8)), 0u);
     return;
 }
 

@@ -3,7 +3,7 @@
 #include "SqBounds_ComputeBounds_wrapper_10291280.h"
 #include "SqBounds_ComputeBounds_1028da40.h"
 
-void SqBounds_ComputeBounds_wrapper(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t SqBounds_ComputeBounds_wrapper(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -41,5 +41,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

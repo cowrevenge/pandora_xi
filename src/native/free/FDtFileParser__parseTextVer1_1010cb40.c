@@ -70,7 +70,7 @@ L_1010cb8e: ;
 L_1010cb9e: ;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = GNString_assign_substring(XI_CAST(unsigned char *, arg1 + 0x8e0u), edx, ecx, 0u, 0u, 0u, in_ebp, in_ebx, edx, 0u, 0u, 0u, in_zf, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = GNString_assign_substring(XI_CAST(unsigned char *, arg1 + 0x8e0u), edx, ecx, 0u, 0u, 0u, in_ebp, in_ebx, edx, 0u, 0u, 0u, in_zf, (pnx_sp0_src - 0x24u), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
@@ -92,7 +92,7 @@ L_1010cbe6: ;
     xi_st8(XI_PTR(unsigned char *, esi) + (0), (uint8_t)(0u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    (std_string_assign_cstr(XI_CAST(unsigned char *, arg1 + 0x8e0u), loc_8, 0u, eax, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+    std_string_assign_cstr(XI_CAST(unsigned char *, arg1 + 0x8e0u), loc_8, 0u, eax, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t1 = (*out_edx);
     xi_st16(XI_PTR(unsigned char *, arg1) + (2270), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1) + (2270)) + 1u)));
     *out_edx = t1;
@@ -110,7 +110,7 @@ L_1010cbe6: ;
     loc_8 = esi + 1u;
     esi = esi + 1u;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t4 = (GNString_Empty(0u, XI_CAST(unsigned char *, arg1 + 0x8e0u), 0u, eax, edi, (*out_edx), esi, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
+    t4 = GNString_Empty(0u, XI_CAST(unsigned char *, arg1 + 0x8e0u), 0u, eax, edi, (*out_edx), esi, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((int32_t)edi <= 0)
     {
         ecx = edi;

@@ -776,7 +776,7 @@ E_100c1770:
         xi_st32(pnx_sp0 + (-232), (uint32_t)(t347));
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-        t348 = XiAtelMess_FieldSep(0u, t347, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), t346, (*out_eax), (*out_ecx), t347, in_esi, sf, t347, (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+        t348 = XiAtelMess_FieldSep(0u, t346, t347, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), (*out_eax), (*out_ecx), t347, in_esi, sf, t347, (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
         t349 = t348 + xi_ld32(self + (1796));
         t350 = xi_ld32(self + (1792));
         t351 = xi_ld32(pnx_sp0 + (-196));
@@ -1068,7 +1068,7 @@ E_100c1987:
     xi_st32(pnx_sp0 + (-232), (uint32_t)(t293));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    t294 = XiAtelMess_FieldSep(0u, t293, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), t292, (*out_eax), (*out_ecx), t293, in_esi, sf, t293, (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    t294 = XiAtelMess_FieldSep(0u, t292, t293, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), (*out_eax), (*out_ecx), t293, in_esi, sf, t293, (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     t295 = t294 + xi_ld32(self + (1796));
     t296 = xi_ld32(self + (1792));
     t297 = xi_ld32(pnx_sp0 + (-196));
@@ -1096,7 +1096,7 @@ E_100c19e6:
     xi_st32(pnx_sp0 + (-232), (uint32_t)(t281));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    t282 = XiAtelMess_FieldSep(0u, t281, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), ecx, (*out_eax), (*out_ecx), t281, in_esi, sf, t281, (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    t282 = XiAtelMess_FieldSep(0u, ecx, t281, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), (*out_eax), (*out_ecx), t281, in_esi, sf, t281, (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     t283 = t282 + xi_ld32(self + (1796));
     t284 = xi_ld32(self + (1792));
     t285 = xi_ld32(pnx_sp0 + (-196));
@@ -1125,7 +1125,7 @@ E_100c227f:
     xi_st32(pnx_sp0 + (-232), (uint32_t)(t286));
     *out_eax = t286;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    t287 = XiAtelMess_FieldSep(0u, t286, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), al_md4, (*out_eax), (*out_ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), in_esi, sf, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    t287 = XiAtelMess_FieldSep(0u, al_md4, t286, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), (*out_eax), (*out_ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), in_esi, sf, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     t288 = t287 + xi_ld32(self + (1796));
     t289 = xi_ld32(self + (1792));
     xi_st32(self + (1796), (uint32_t)(t288));
@@ -1319,7 +1319,7 @@ E_100c1b75:
     xi_st32(pnx_sp0 + (-232), (uint32_t)(t270));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-196));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    t271 = XiAtelMess_FieldSep(0u, t270, t269, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), al_md4, (*out_eax), (*out_ecx), t270, in_esi, sf, t270, (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    t271 = XiAtelMess_FieldSep(0u, al_md4, t270, t269, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), (*out_eax), (*out_ecx), t270, in_esi, sf, t270, (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     t272 = t271 + xi_ld32(self + (1796));
     t273 = xi_ld32(self + (1792));
     t274 = xi_ld32(pnx_sp0 + (-196));
@@ -1341,7 +1341,7 @@ E_100c1bb4:
     xi_st32(pnx_sp0 + (-232), (uint32_t)(t250));
     *out_eax = t250;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    t251 = XiAtelMess_FieldSep(0u, t250, t249, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), 1u, (*out_eax), (*out_ecx), t249, in_esi, sf, t249, (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    t251 = XiAtelMess_FieldSep(0u, 1u, t250, t249, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), (*out_eax), (*out_ecx), t249, in_esi, sf, t249, (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     t252 = t251 + xi_ld32(self + (1796));
     t253 = xi_ld32(self + (1792));
     xi_st32(self + (1796), (uint32_t)(t252));
@@ -1365,7 +1365,7 @@ E_100c1bfe:
     xi_st32(pnx_sp0 + (-232), (uint32_t)(t256));
     *out_eax = t256;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    t257 = XiAtelMess_FieldSep(0u, t256, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), 0x63u, (*out_eax), (*out_ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), in_esi, sf, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    t257 = XiAtelMess_FieldSep(0u, 0x63u, t256, eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), (*out_eax), (*out_ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), in_esi, sf, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     t258 = t257 + xi_ld32(self + (1796));
     t259 = xi_ld32(self + (1792));
     xi_st32(self + (1796), (uint32_t)(t258));
@@ -1397,7 +1397,7 @@ E_100c21d1:
     xi_st32(pnx_sp0 + (-232), (uint32_t)(t264));
     *out_eax = t263;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    t265 = XiAtelMess_FieldSep(0u, t264, t263, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), eax, (*out_eax), (*out_ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), in_esi, sf, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    t265 = XiAtelMess_FieldSep(0u, eax, t264, t263, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), (*out_eax), (*out_ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), in_esi, sf, (uint32_t)(pnx_sp0_src + (uint32_t)(-196)), (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     t266 = t265 + xi_ld32(self + (1796));
     t267 = xi_ld32(self + (1792));
     t268 = xi_ld32(pnx_sp0 + (-196));
@@ -2828,7 +2828,7 @@ L_100c28cd: ;
 E_100c28cd:
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xd8u);
-    *out_eax = sound_play_message_effect(al_mdc, 0x40u, 0x7fu, 0x40u);
+    *out_eax = sound_play_message_effect(al_mdc, 0x7fu, 0x7fu, 0x40u);
     t7 = (*out_ecx);
     ecx = t7;
     loc_4 = xi_ld32(pnx_sp0 + (-4));

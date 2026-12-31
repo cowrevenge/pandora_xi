@@ -43,12 +43,12 @@ void sqmoStreamArrayChannelSave(uint32_t pnx_entry, void *self, uintptr_t in_edx
         case 1:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (*out_edx);
+            edx = (uint32_t)(*out_edx);
             goto E_102a4874;
         case 2:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (*out_edx);
+            edx = (uint32_t)(*out_edx);
             goto E_102a487e;
         default:
             break;

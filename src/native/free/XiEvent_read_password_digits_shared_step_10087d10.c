@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiEvent_read_password_digits_shared_step_10087d10.h"
 
-uint32_t XiEvent_read_password_digits_shared_step(struct o_10003710_v53 *arg1, uintptr_t arg2, uint32_t in_df, uintptr_t in_eax)
+uint32_t XiEvent_read_password_digits_shared_step(struct o_10001e70_v183 *arg1, uintptr_t arg2, uint32_t in_df, uintptr_t in_eax)
 {
     uintptr_t eax;
     uint32_t ecx;
@@ -35,4 +35,4 @@ L_10087d31:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_read_password_digits_shared_step(a0, a1, a2, a3) XiEvent_read_password_digits_shared_step((struct o_10003710_v53 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3))
+#define XiEvent_read_password_digits_shared_step(a0, a1, a2, a3) XiEvent_read_password_digits_shared_step((struct o_10001e70_v183 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3))

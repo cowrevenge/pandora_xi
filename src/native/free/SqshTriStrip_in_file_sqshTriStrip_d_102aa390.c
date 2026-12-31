@@ -19,8 +19,8 @@ void SqshTriStrip_in_file_sqshTriStrip_d(uintptr_t *param_1, uintptr_t *out_eax,
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = (XI_AT(-8) SqshTriStrip_in_file_sqshTriStrip_c(((void *)(*out_ecx)), (uintptr_t)((struct o_102aa390_2 *)(*out_eax)), (uint32_t)(*out_edx), 0u, (uintptr_t)((struct o_102aa390_2 *)(*out_eax)), &pnx_callee_ecx, out_edx));
-    *out_eax = ((uint32_t)sqMemFree(-16, *param_1, (uintptr_t)(&g_103be980), 0x65, 0u, out_eax, &pnx_callee_ecx, out_edx));
+    *out_eax = (XI_AT(-12) SqshTriStrip_in_file_sqshTriStrip_c(((void *)(*out_ecx)), (uintptr_t)((struct o_102aa390_2 *)(*out_eax)), (uint32_t)(*out_edx), 0u, (uintptr_t)((struct o_102aa390_2 *)(*out_eax)), &pnx_callee_ecx, out_edx));
+    *out_eax = ((uint32_t)sqMemFree(-24, *param_1, (uintptr_t)(&g_103be980), 0x65, 0u, out_eax, &pnx_callee_ecx, out_edx));
     *param_1 = 0;
     return;
 }

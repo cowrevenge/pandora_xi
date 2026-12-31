@@ -9,6 +9,9 @@
 
 void CXiMovie_CXiMovie_DrawFrame(uint32_t arg5, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -81,7 +84,7 @@ double d17;
         ecx = (XI_GLOBAL(uint32_t, 0x10666e7cu));
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xacu);
-        (Movie_Update(ecx, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+        (Movie_Update(ecx, (pnx_sp0_src - 0x9cu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
         t1 = (*out_edx);
         *out_edx = t1;
         t2 = (Movie_GetCurrentTexture((XI_GLOBAL(uint32_t, 0x10666e7cu)), &pnx_callee_eax), pnx_callee_eax);
@@ -267,7 +270,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xacu);
                 xi_st32(pnx_sp0 + (-164), (uint32_t)(2u));
                 xi_st32(pnx_sp0 + (-168), (uint32_t)(5u));
                 *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-144));
-                t55 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 5u, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), 0x1cu, 0u, 0u, in_edi, edx, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+                t55 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0x1cu, 5u, 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), 0u, 0u, in_edi, edx, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
                 t56 = (*out_edx);
                 *out_edx = t56;
                 (CDx_SetDefaultRenderState(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))), eax, edx, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);

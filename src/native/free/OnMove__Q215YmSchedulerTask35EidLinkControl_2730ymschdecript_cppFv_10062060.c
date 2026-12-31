@@ -12,7 +12,7 @@ uint32_t OnMove__Q215YmSchedulerTask35EidLinkControl_2730ymschdecript_cppFv(stru
     uintptr_t t4;
     uintptr_t t5;
     t1 = g_1047bfa8;
-    d2 = xi_fr(pnx_fcw, ((double)self->f_74) - ((double)((struct o_10056850_v42 *)g_1047bfa8)->f_eb0));
+    d2 = xi_fr(pnx_fcw, ((double)self->f_74) - ((double)((struct o_10040220_v651 *)g_1047bfa8)->f_eb0));
     self->f_74 = (float)((float)d2);
     if (!(d2 < ((double)g_103295d8)))
     {

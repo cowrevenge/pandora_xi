@@ -4,7 +4,7 @@
 #include "CTkTitle_SetMessageNoUpper_10150cd0.h"
 #include "FFwFontSubA_OnDrawCalc_inner_step_101360c0.h"
 
-void FFwFontSubA_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FFwFontSubA_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -106,5 +106,5 @@ L_10135989: ;
     }
 L_101359b3: ;
     *out_edx = edx;
-    return;
+    return eax;
 }

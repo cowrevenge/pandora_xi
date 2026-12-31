@@ -22,7 +22,7 @@ uint32_t IwNetLoginPhase(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, u
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x124u;
@@ -889,7 +889,7 @@ E_1023b745:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 
-    t56 = IwNetLoginPhase_wait_mode(1u, 0u, 0u, esi, esi, (pnx_esp - 0x14u), 1u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t56 = IwNetLoginPhase_wait_mode(esi, 0u, 0u, esi, esi, (pnx_esp - 0x14u), 1u, 0u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t57 = (*out_edx);
     eax = t56;
     edx = t57;
@@ -929,7 +929,7 @@ E_1023b774:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 
-    t62 = IwNetLoginPhase_wait_mode(0x13u, 0u, edi, esi, esi, (pnx_esp - 0x14u), 0x13u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t62 = IwNetLoginPhase_wait_mode(esi, edi, edi, esi, esi, (pnx_esp - 0x14u), 0x13u, 0u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t63 = (*out_edx);
     eax = t62;
     edx = t63;
@@ -965,7 +965,7 @@ E_1023b79e:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 
-    t68 = IwNetLoginPhase_wait_mode(3u, ebp, edi, esi, esi, (pnx_esp - 0x14u), 3u, ebp, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t68 = IwNetLoginPhase_wait_mode(esi, edi, edi, esi, esi, (pnx_esp - 0x14u), 3u, ebp, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t69 = (*out_edx);
     eax = t68;
     edx = t69;
@@ -1060,7 +1060,7 @@ E_1023b813:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 
-    t70 = IwNetLoginPhase_wait_mode(5u, ebp, edi, esi, esi, (pnx_esp - 0x14u), 5u, ebp, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t70 = IwNetLoginPhase_wait_mode(esi, edi, edi, esi, esi, (pnx_esp - 0x14u), 5u, ebp, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t71 = (*out_edx);
     eax = t70;
     edx = t71;
@@ -1094,7 +1094,7 @@ E_1023b9eb:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 
-    t148 = IwNetLoginPhase_wait_mode(0x13u, 0u, eax + edi, esi, esi, (pnx_esp - 0x14u), 0x13u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t148 = IwNetLoginPhase_wait_mode(esi, eax + edi, eax + edi, esi, esi, (pnx_esp - 0x14u), 0x13u, 0u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t149 = (*out_edx);
     edx = t149;
     edi = eax + edi;
@@ -1126,7 +1126,7 @@ E_1023ba10:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 
-    t154 = IwNetLoginPhase_wait_mode(2u, 0u, eax + edi, esi, esi, (pnx_esp - 0x14u), 2u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t154 = IwNetLoginPhase_wait_mode(esi, eax + edi, eax + edi, esi, esi, (pnx_esp - 0x14u), 2u, 0u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t155 = (*out_edx);
     eax = t154;
     edx = t155;
@@ -1222,7 +1222,7 @@ E_1023b881:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 
-    t81 = IwNetLoginPhase_wait_mode(0x14u, ebp, edi, esi, esi, (pnx_esp - 0x14u), 0x14u, ebp, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t81 = IwNetLoginPhase_wait_mode(esi, edi, edi, esi, esi, (pnx_esp - 0x14u), 0x14u, ebp, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t82 = (*out_ecx);
     t83 = (*out_edx);
     eax = t81;
@@ -1272,7 +1272,7 @@ E_1023b8af:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 
-    t90 = IwNetLoginPhase_wait_mode(4u, ebp, edi, esi, esi, (pnx_esp - 0x14u), 4u, ebp, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t90 = IwNetLoginPhase_wait_mode(esi, edi, edi, esi, esi, (pnx_esp - 0x14u), 4u, ebp, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t91 = (*out_ecx);
     t92 = (*out_edx);
     eax = t90;
@@ -1319,7 +1319,7 @@ E_1023b8db:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 
-    t99 = IwNetLoginPhase_wait_mode(0x13u, 0u, eax + edi, esi, esi, (pnx_esp - 0x14u), 0x13u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t99 = IwNetLoginPhase_wait_mode(esi, eax + edi, eax + edi, esi, esi, (pnx_esp - 0x14u), 0x13u, 0u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t100 = (*out_ecx);
     t101 = (*out_edx);
     ecx = t100;
@@ -1436,7 +1436,7 @@ E_1023b90a:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 
-    t108 = IwNetLoginPhase_wait_mode(2u, 0u, eax + edi, esi, esi, (pnx_esp - 0x14u), 2u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t108 = IwNetLoginPhase_wait_mode(esi, eax + edi, eax + edi, esi, esi, (pnx_esp - 0x14u), 2u, 0u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t109 = (*out_ecx);
     t110 = (*out_edx);
     eax = t108;
@@ -1530,7 +1530,7 @@ E_1023b979:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 
-    t126 = IwNetLoginPhase_wait_mode(0x14u, ebp, edi, esi, esi, (pnx_esp - 0x14u), 0x14u, ebp, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t126 = IwNetLoginPhase_wait_mode(esi, edi, edi, esi, esi, (pnx_esp - 0x14u), 0x14u, ebp, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t127 = (*out_ecx);
     t128 = (*out_edx);
     eax = t126;
@@ -1609,7 +1609,7 @@ E_1023b9c9:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 
-    t142 = IwNetLoginPhase_wait_mode(0x16u, ebp, edi, esi, esi, (pnx_esp - 0x14u), 0x16u, ebp, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t142 = IwNetLoginPhase_wait_mode(esi, edi, edi, esi, esi, (pnx_esp - 0x14u), 0x16u, ebp, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t143 = (*out_edx);
     eax = t142;
     edx = t143;
@@ -1633,7 +1633,7 @@ E_1023ba3f:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 
-    t159 = IwNetLoginPhase_wait_mode(0x17u, ebp, edi, esi, esi, (pnx_esp - 0x14u), 0x17u, ebp, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t159 = IwNetLoginPhase_wait_mode(esi, edi, edi, esi, esi, (pnx_esp - 0x14u), 0x17u, ebp, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t160 = (*out_edx);
     eax = t159;
     edx = t160;
@@ -1664,7 +1664,7 @@ E_1023ba61:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 
-    t165 = IwNetLoginPhase_wait_mode(0x13u, 0u, eax + edi, esi, esi, (pnx_esp - 0x14u), 0x13u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t165 = IwNetLoginPhase_wait_mode(esi, eax + edi, eax + edi, esi, esi, (pnx_esp - 0x14u), 0x13u, 0u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t166 = (*out_edx);
     edx = t166;
     edi = eax + edi;
@@ -1696,7 +1696,7 @@ E_1023ba82:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 
-    t171 = IwNetLoginPhase_wait_mode(2u, 0u, eax + edi, esi, esi, (pnx_esp - 0x14u), 2u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t171 = IwNetLoginPhase_wait_mode(esi, eax + edi, eax + edi, esi, esi, (pnx_esp - 0x14u), 2u, 0u, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t172 = (*out_edx);
     edx = t172;
     edi = eax + edi;
@@ -1730,7 +1730,7 @@ E_1023baf3:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x114u);
 
-    t177 = IwNetLoginPhase_wait_mode(3u, ebp, eax + edi, esi, esi, (pnx_esp - 0x14u), 3u, ebp, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t177 = IwNetLoginPhase_wait_mode(esi, eax + edi, eax + edi, esi, esi, (pnx_esp - 0x14u), 3u, ebp, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t178 = (*out_edx);
     eax = t177;
     edx = t178;

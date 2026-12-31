@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "KaMenuAbilitySel_fn_10223e50_10223e50.h"
 
-void KaMenuAbilitySel_fn_10223e50(struct o_10223e00_0 *param_1)
+void KaMenuAbilitySel_fn_10223e50(struct o_10145ba0_0 *param_1)
 {
-    param_1->a_0[5].f_0 = 0;
+    param_1->a_0[0].f_14 = 0;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaMenuAbilitySel_fn_10223e50(a0) KaMenuAbilitySel_fn_10223e50((struct o_10223e00_0 *)(uintptr_t)(a0))
+#define KaMenuAbilitySel_fn_10223e50(a0) KaMenuAbilitySel_fn_10223e50((struct o_10145ba0_0 *)(uintptr_t)(a0))

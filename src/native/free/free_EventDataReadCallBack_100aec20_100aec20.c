@@ -21,14 +21,14 @@ void free_EventDataReadCallBack_100aec20(void *self, struct o_100aec20_1 *arg1, 
     t1 = (*out_ecx);
     t2 = (uint32_t)(*out_edx);
     *out_eax = (uintptr_t)arg1;
-    t3 = (uint32_t)(XI_AT(-8) operator_delete((uintptr_t)arg1, out_eax, out_ecx));
+    t3 = (uint32_t)(XI_AT(-12) operator_delete((uintptr_t)arg1, out_eax, out_ecx));
     t4 = (uint32_t)(*out_edx);
     *arg3 = (uint8_t)0xffu;
     *out_edx = t4;
     return;
 L_100aec47:;
     *arg3 = (uint8_t)1u;
-    g_10489904 = (struct o_n8542 *)arg1;
+    g_10489904 = (struct o_n16799 *)arg1;
     *out_edx = (uintptr_t)arg3;
     return;
 }

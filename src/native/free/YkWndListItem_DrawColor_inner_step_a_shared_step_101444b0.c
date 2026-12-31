@@ -35,7 +35,7 @@ void YkWndListItem_DrawColor_inner_step_a_shared_step(uintptr_t *out_eax, uintpt
         }
         else
         {
-            iVar2 = ((uint32_t)YkWndListItem_do_GetItemDataMenber(-8, uVar1 + 0x7400, (*out_eax), 0u, 0u, 0u, (*out_edx), out_edx));
+            iVar2 = ((uint32_t)YkWndListItem_do_GetItemDataMenber(-16, uVar1 + 0x7400, (*out_eax), 0u, 0u, 0u, (*out_edx), out_edx));
         }
         iVar4 = iVar4 + iVar2;
         iVar3 = (uint32_t)iVar3 + 1;

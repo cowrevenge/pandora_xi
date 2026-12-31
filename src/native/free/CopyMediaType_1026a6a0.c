@@ -6,7 +6,7 @@ uint32_t CopyMediaType(struct o_1026a6a0_0 *arg1, uintptr_t arg2, uint32_t in_df
 {
     XI_ENTER
     uintptr_t eax;
-    struct o_10025260_v32 **ebx;
+    struct o_n16143 **ebx;
     uint32_t ecx;
     uintptr_t edi;
     uint32_t edx;
@@ -14,13 +14,13 @@ uint32_t CopyMediaType(struct o_1026a6a0_0 *arg1, uintptr_t arg2, uint32_t in_df
     uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;
-    struct o_10003710_v53 *t4;
+    struct o_10001e70_v183 *t4;
     esi = arg2;
     edi = (uintptr_t)arg1;
     ecx = 0x12u;
     while (ecx)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
+        *((uintptr_t *)edi) = *((uintptr_t *)esi);
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;

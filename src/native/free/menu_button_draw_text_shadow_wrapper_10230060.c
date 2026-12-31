@@ -27,7 +27,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
         t1 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x18cu);
         t2 = (*out_edx);
         pnx_esp = pnx_sp0_src - 0x4u;
-        menu_button_draw_text_shadow(XI_CAST(unsigned char *, eax + 0xc4u), 0x50u, 0xfu, t1, 0x80808080u, 0u, (pnx_esp - 0x14u));
+        menu_button_draw_text_shadow(XI_CAST(unsigned char *, eax + 0xc4u), 0x80808080u, 0x50u, 0xfu, t1, 0u, (pnx_esp - 0x14u));
     }
 E_1023008f:
     *out_esi = in_esi;

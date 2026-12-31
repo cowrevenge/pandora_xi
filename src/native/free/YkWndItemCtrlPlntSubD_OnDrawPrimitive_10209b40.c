@@ -3,7 +3,7 @@
 #include "YkWndItemCtrlPlntSubD_OnDrawPrimitive_10209b40.h"
 #include "YkWndItemCtrlPlntSubD_OnDrawPrimitive_step_draw_string_10209920.h"
 
-void YkWndItemCtrlPlntSubD_OnDrawPrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndItemCtrlPlntSubD_OnDrawPrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -44,7 +44,7 @@ L_10209b5a: ;
             *out_eax = t4;
             *out_edx = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t5 = YkWndItemCtrlPlntSubD_OnDrawPrimitive_step_draw_string(t4, t3, t2, t1, ebp, ebx, edi, 0u, (pnx_esp - 0x14u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+            t5 = YkWndItemCtrlPlntSubD_OnDrawPrimitive_step_draw_string(t1, t4, t3, t2, ebp, ebx, edi, 0u, (pnx_sp0_src - 0x24u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
             t6 = (*out_edx);
             if ((int32_t)(edi + 0xcu) < 96)
             {
@@ -58,5 +58,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

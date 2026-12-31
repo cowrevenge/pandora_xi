@@ -14,12 +14,12 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-uintptr_t sqObjectValidate(struct o_1010f910_v150 *param, uint32_t saved_esi, uintptr_t *out_eax, uintptr_t *out_esi)
+uintptr_t sqObjectValidate(struct o_1006ae30_v97 *param, uint32_t saved_esi, uintptr_t *out_eax, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    struct o_1010f910_v150 *esi = param;
+    struct o_1006ae30_v97 *esi = param;
     uint32_t eax = esi->f_8;
     if (eax != 0u)
     {
@@ -39,4 +39,4 @@ uintptr_t sqObjectValidate(struct o_1010f910_v150 *param, uint32_t saved_esi, ui
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqObjectValidate(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) sqObjectValidate((struct o_1010f910_v150 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))
+#define sqObjectValidate(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) sqObjectValidate((struct o_1006ae30_v97 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

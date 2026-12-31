@@ -14,7 +14,7 @@
 extern void TargetMenuSubF_do_PickFormString_b(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define TargetMenuSubF_do_PickFormString_b(sp, ...) (TargetMenuSubF_do_PickFormString_b)(__VA_ARGS__)
 #endif
-void TargetMenuSubF_do_PickFormString_b_wrapper(struct o_10155dc0_0 *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t param_5, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void TargetMenuSubF_do_PickFormString_b_wrapper(struct o_10155dc0_0 *param_1, uintptr_t param_2, uint32_t param_3, uintptr_t param_4, uintptr_t param_5, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -23,11 +23,11 @@ void TargetMenuSubF_do_PickFormString_b_wrapper(struct o_10155dc0_0 *param_1, ui
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = (uintptr_t)param_1;
-    (TargetMenuSubF_do_PickFormString_b(-40, 0x0u, param_1->f_18, 0, 0, param_2, param_3, param_4, param_5, param_1->f_14, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, param_4, param_5, param_1->f_14, param_1->f_18, 0u, 0, 0, param_2, param_3), (*out_eax));
+    (TargetMenuSubF_do_PickFormString_b(-40, 0x0u, param_2, param_4, param_5, param_1->f_14, param_1->f_10, param_1->f_18, 0u, 0, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, param_1->f_18, 0u, 0, param_2, 0u, param_4, param_5, param_1->f_14, param_1->f_10), (*out_eax));
     return;
 }
 
 #undef TargetMenuSubF_do_PickFormString_b
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenuSubF_do_PickFormString_b_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a16) TargetMenuSubF_do_PickFormString_b_wrapper((struct o_10155dc0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))
+#define TargetMenuSubF_do_PickFormString_b_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a16) TargetMenuSubF_do_PickFormString_b_wrapper((struct o_10155dc0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))

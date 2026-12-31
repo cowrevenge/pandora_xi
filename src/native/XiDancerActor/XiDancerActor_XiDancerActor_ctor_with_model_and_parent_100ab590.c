@@ -24,19 +24,19 @@ void XiDancerActor_XiDancerActor_ctor_with_model_and_parent(uint32_t param_1, ui
     uint32_t this_00;
     uint32_t uVar2;
     int iVar3;
-    *out_eax = (XiDancerActor_XiDancerActor_ctor_alt(param_1, (pnx_esp - 0x4u), out_eax, out_edx), (*out_eax));
+    *out_eax = (XiDancerActor_XiDancerActor_ctor_alt(param_1, (pnx_sp0_src - 0xcu), out_eax, out_edx), (*out_eax));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032f0d0u));
       iVar3 = 0x3ff;
       iVar1 = (XI_GLOBAL(uint32_t, 0x10481aecu));
       while ((iVar1 != 0 && (iVar3 = iVar3 + -1, iVar3 != 0))) {
         iVar1 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(iVar3)));
       }
-      this_00 = (uint32_t)Mem_AllocDefault(684u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx);
+      this_00 = (uint32_t)Mem_AllocDefault(684u, (*out_edx), (pnx_sp0_src - 0x10u), &pnx_callee_ecx, out_edx);
       if (this_00 == (uint32_t)0x0) {
         uVar2 = 0;
       }
       else {
-        uVar2 = (XiActor_CXiActor_Construct(this_00, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+        uVar2 = (XiActor_CXiActor_Construct(this_00, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
       }
       xi_st32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(iVar3)), (uint32_t)(uVar2));
       if (-1 < param_5) {
@@ -51,7 +51,7 @@ void XiDancerActor_XiDancerActor_ctor_with_model_and_parent(uint32_t param_1, ui
         xi_st16(XI_PTR(unsigned char *, iVar1) + (244), (uint16_t)(0));
         xi_st32(XI_PTR(unsigned char *, iVar1) + (288), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, iVar1) + (288)) & 0xfffffffe));
       }
-      *out_eax = XiSkeletonActor_XiSkeletonActor_Create(0u, XI_CAST(struct XiSkeletonActor *, 0u), param_1, 0xffffffff, in_ebx, in_edi, in_esi, in_fswx, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      *out_eax = XiSkeletonActor_XiSkeletonActor_Create(0u, XI_CAST(struct XiSkeletonActor *, param_1), 0xffffffff, 0xffffffff, in_ebx, in_edi, in_esi, in_fswx, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       xi_st32(XI_PTR(unsigned char *, param_1) + (1992), (uint32_t)(param_6));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1996), (uint32_t)(param_6));
       xi_st32(XI_PTR(unsigned char *, param_1) + (2000), (uint32_t)(param_6));

@@ -186,20 +186,20 @@ uintptr_t ZoneMap_ApplyColors(struct o_10188190_0 *self, uintptr_t arg_0x4, doub
     uint32_t t98;
     if (g_1065cb04 == 0)
     {
-        esi = (uintptr_t)((struct o_1015df80_t3 *)arg_0x4);
+        esi = (uintptr_t)((struct o_10025060_3 *)arg_0x4);
         goto L_101881c3;
     }
     eax = g_1065cb04;
-    esi = (uintptr_t)((struct o_1015df80_t3 *)arg_0x4);
-    if ((uintptr_t)self != (uintptr_t)((struct o_1017a3d0_v1 *)eax)->f_1c4)
+    esi = (uintptr_t)((struct o_10025060_3 *)arg_0x4);
+    if ((uintptr_t)self != (uintptr_t)((struct o_10046380_v14 *)eax)->f_1c4)
     {
         goto L_101881c3;
     }
-    if (((struct o_1017a3d0_v1 *)eax)->f_1b4 == 0xb6u)
+    if (((struct o_10046380_v14 *)eax)->f_1b4 == 0xb6u)
     {
         goto L_10188208;
     }
-    eax = ((struct o_1017a3d0_v1 *)eax)->f_1b4;
+    eax = ((struct o_10046380_v14 *)eax)->f_1b4;
     if (eax == 0x84u)
     {
         goto L_10188208;
@@ -301,7 +301,7 @@ L_10188208:;
     self->f_b0 = 0x3f800000u;
     t42 = (uint32_t)arg_0x4;
     self->f_ac = (float)((float)((double)((int32_t)t42)));
-    (YmCameraManager_fn_100274b0((struct o_1001e7d0_1 *)(&self->f_a4), (uintptr_t)(&self->f_a4), 0u, pnx_st, pnx_top, 0u), 0u);
+    (YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)(&self->f_a4), (uintptr_t)(&self->f_a4), 0u, pnx_st, pnx_top, 0u), 0u);
     t43 = (uint32_t)((int8_t)((struct o_10188190_v6 *)esi)->f_10);
     arg_0x4 = t43;
     t44 = (uint32_t)arg_0x4;
@@ -315,7 +315,7 @@ L_10188208:;
     self->f_30 = 0x3f800000u;
     t48 = (uint32_t)arg_0x4;
     self->f_2c = (float)((float)((double)((int32_t)t48)));
-    (YmCameraManager_fn_100274b0((struct o_1001e7d0_1 *)(&self->f_24), (uintptr_t)(&self->f_24), 0u, pnx_st, pnx_top, 0u), 0u);
+    (YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)(&self->f_24), (uintptr_t)(&self->f_24), 0u, pnx_st, pnx_top, 0u), 0u);
     *(uint32_t *)&self->f_74 = *(uint32_t *)&g_103779a4;
     *(uint32_t *)&self->f_78 = *(uint32_t *)&g_103779a8;
     *(uint32_t *)&self->f_7c = *(uint32_t *)&g_103779ac;
@@ -329,9 +329,9 @@ L_10188208:;
     {
         eax = g_1065cb04;
         edx = t49;
-        if (((struct o_1017a3d0_v1 *)eax)->f_1c4 != 0)
+        if (((struct o_10046380_v14 *)eax)->f_1c4 != 0)
         {
-            ebx = ((struct o_1017a3d0_v1 *)eax)->f_1c4;
+            ebx = ((struct o_10046380_v14 *)eax)->f_1c4;
             if ((uintptr_t)self != (uintptr_t)ebx)
             {
                 t50 = (Env_GetAmbientColorPtr((uintptr_t)ebx, &pnx_callee_eax), ((struct o_1001d000_1 *)pnx_callee_eax));
@@ -451,7 +451,7 @@ L_10188208:;
                 t110 = (uint32_t)arg_0x4;
                 t104->f_8 = (float)((float)((double)((int32_t)t110)));
                 *out_edx = t109;
-                (YmCameraManager_fn_100274b0((struct o_1001e7d0_1 *)t104, (uintptr_t)t104, 0u, pnx_st, pnx_top, 0u), 0u);
+                (YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)t104, (uintptr_t)t104, 0u, pnx_st, pnx_top, 0u), 0u);
                 t111 = (uint32_t)(*out_edx);
                 t112 = (XiArea_GetCharaSubLightVec((uintptr_t)ebx, &pnx_callee_eax), ((struct o_1001d000_1 *)pnx_callee_eax));
                 t113 = (uint32_t)((int8_t)((struct o_10188190_v6 *)esi)->f_10);
@@ -467,13 +467,13 @@ L_10188208:;
                 t112->f_c = 0x3f800000u;
                 t118 = (uint32_t)arg_0x4;
                 t112->f_8 = (float)((float)((double)((int32_t)t118)));
-                (YmCameraManager_fn_100274b0((struct o_1001e7d0_1 *)t112, (uintptr_t)t112, 0u, pnx_st, pnx_top, 0u), 0u);
-                if (((struct o_1017a3d0_v1 *)g_1065cb04)->f_1b4 == 0xb6u)
+                (YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)t112, (uintptr_t)t112, 0u, pnx_st, pnx_top, 0u), 0u);
+                if (((struct o_10046380_v14 *)g_1065cb04)->f_1b4 == 0xb6u)
                 {
                     edx = g_1065cb04;
                     goto L_1018871e;
                 }
-                eax = ((struct o_1017a3d0_v1 *)g_1065cb04)->f_1b4;
+                eax = ((struct o_10046380_v14 *)g_1065cb04)->f_1b4;
                 edx = g_1065cb04;
                 if (eax != 0x84u)
                 {
@@ -508,7 +508,7 @@ L_10188208:;
                 t126->f_c = 0x3f800000u;
                 t132 = (uint32_t)arg_0x4;
                 t126->f_8 = (float)((float)((double)((int32_t)t132)));
-                (YmCameraManager_fn_100274b0((struct o_1001e7d0_1 *)t126, (uintptr_t)t126, 0u, pnx_st, pnx_top, 0u), 0u);
+                (YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)t126, (uintptr_t)t126, 0u, pnx_st, pnx_top, 0u), 0u);
             }
         }
     }

@@ -11,7 +11,7 @@ uintptr_t YkWndAuctionMenuEq_OnKeyDown(uint32_t param, uint32_t in_eax)
     uintptr_t ptr = g_10663428;
     if (ptr != 0)
     {
-        ((struct o_101da160_v74 *)ptr)->f_89e = (uint16_t)((uint16_t)0u);
+        ((struct o_101d9200_v1 *)ptr)->f_89e = (uint16_t)((uint16_t)0u);
     }
     return ptr;
     return 0u;

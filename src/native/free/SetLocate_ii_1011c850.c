@@ -11,7 +11,7 @@ uintptr_t SetLocate_ii(struct o_1011c850_0 *self, uintptr_t eax, uintptr_t edx, 
         eax = self->f_78;
         if (eax != 0)
         {
-            ecx = ((struct o_1000f790_v123 *)eax)->f_8;
+            ecx = ((struct o_10110ca0_v118 *)eax)->f_8;
             if (ecx != 0)
             {
                 eax = ((uint32_t)eax & 0xFFFFFF00u) | 1u;

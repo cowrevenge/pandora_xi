@@ -1,67 +1,74 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102dadca.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102dadca */
+#define XI_TYPED
 #include "D3DXCreateSprite_102dadca.h"
 #include "Allocator_Generic_10311bfb.h"
-#include "CD3DXSprite_Initialize_102e79a5.h"
 #include "CD3DXSprite_ctor_102e8404.h"
 #include "CD3DXSprite_scalar_deleting_dtor_102da767.h"
 
-uint32_t D3DXCreateSprite(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: CD3DXSprite_Initialize */
+#ifdef XI_JUDGE32
+#include "CD3DXSprite_Initialize_102e79a5.h"
+#ifdef XI_STACK
+#define CD3DXSprite_Initialize(sp, a0, a1, a2, a3) ((uintptr_t)(uint32_t)(CD3DXSprite_Initialize)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp))))
+#else
+#define CD3DXSprite_Initialize(sp, a0, a1, a2, a3) ((uintptr_t)(uint32_t)(CD3DXSprite_Initialize)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
+#endif
+#else
+extern uintptr_t CD3DXSprite_Initialize(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#define CD3DXSprite_Initialize(sp, ...) (CD3DXSprite_Initialize)(__VA_ARGS__)
+#endif
+uint32_t D3DXCreateSprite(void *self, struct o_n16218 **arg1, uintptr_t *arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    struct o_102dadca_t3 *esi;
+    struct o_102dadca_v3 *t1;
     uint32_t t2;
-    uint32_t t3;
+    struct o_102dadca_t3 *t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    if (arg1 != 0u)
+    if (arg1 != 0)
     {
-        if (arg2 != 0u)
+        if (arg2 != 0)
         {
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t1 = Allocator_Generic(0x20u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
-            t2 = (*out_edx);
-            if (t1 == 0u)
+            t1 = ((struct o_102dadca_v3 *)(XI_AT(-20) Allocator_Generic(XI_ROOM(0x20u), out_eax, &pnx_callee_ecx, out_edx)));
+            t2 = (uint32_t)(*out_edx);
+            if (t1 == 0)
             {
                 edx = t2;
-                esi = 0u;
+                esi = 0;
             }
             else
             {
-                eax = t1;
+                eax = (uintptr_t)t1;
                 edx = t2;
-                *out_eax = eax;
+                *out_eax = (uintptr_t)((struct o_102dadca_v3 *)eax);
                 *out_edx = edx;
-                pnx_esp = pnx_sp0_src - 0x4u;
-                t3 = (CD3DXSprite_ctor(XI_CAST(uint32_t *, eax)), 0u);
-                t4 = (*out_edx);
+                t3 = (CD3DXSprite_ctor((struct o_102e8404_0 *)((struct o_102dadca_v3 *)eax), &pnx_callee_eax, &pnx_callee_ecx), (struct o_102dadca_t3 *)0);
+                t4 = (uint32_t)(*out_edx);
                 edx = t4;
                 esi = t3;
             }
-            if (esi != 0u)
+            if (esi != 0)
             {
-                pnx_esp = pnx_sp0_src - 0xcu;
-                t5 = CD3DXSprite_Initialize(XI_CAST(unsigned char *, esi), arg1, 0u, esi, (pnx_esp - 0x8u));
-                t6 = (*out_edx);
-                if ((int32_t)t5 >= 0)
+                t5 = ((uint32_t)CD3DXSprite_Initialize(-20, (uintptr_t)esi, (uintptr_t)arg1, 0u, (uintptr_t)esi));
+                t6 = (uint32_t)(*out_edx);
+                if (((int32_t)t5) >= 0)
                 {
-                    xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(esi));
+                    *arg2 = (uintptr_t)esi;
                     eax = 0u;
                 }
                 else
                 {
                     edx = t6;
                     edi = t5;
-                    pnx_esp = pnx_sp0_src - 0xcu;
-                    CD3DXSprite_scalar_deleting_dtor(XI_CAST(unsigned char *, esi), 1u, eax, esi, esi, esi, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_esi);
+                    (XI_AT(-20) CD3DXSprite_scalar_deleting_dtor((struct o_102da767_0 *)esi, 1u, eax, (uintptr_t)esi, (uintptr_t)esi, (uintptr_t)esi, &pnx_callee_ecx, &pnx_callee_esi));
                     eax = edi;
                 }
             }
@@ -79,6 +86,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         eax = 0x8876086cu;
     }
-    return eax;
-    return eax;
+    return (uint32_t)eax;
+    return (uint32_t)eax;
 }
+
+#undef CD3DXSprite_Initialize
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DXCreateSprite(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) D3DXCreateSprite((void *)(uintptr_t)(a0), (struct o_n16218 **)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

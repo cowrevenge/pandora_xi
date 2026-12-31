@@ -4,7 +4,7 @@
 #include "SqsSePlay_10072290.h"
 #include "YmGenerater_fn_10049570_10049570.h"
 
-void YmGenerater_fn_10048220(uint32_t pnx_entry, struct YmGenerater *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmGenerater_fn_10048220(uint32_t pnx_entry, struct YmGenerater *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -626,7 +626,7 @@ E_10048273:
     case 0x100483d0u: goto L_100483d0;
     default: XI_TRAP(0x10048273u, "switch");
     }
-    return;
+    return 0;
 L_1004827a: ;
 E_1004827a:
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u) goto L_100483d0;
@@ -755,7 +755,7 @@ E_10048409:
     case 0x10048f8au: goto L_10048f8a;
     default: XI_TRAP(0x10048411u, "switch");
     }
-    return;
+    return 0;
 L_10048295: ;
 E_10048295:
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u) goto L_100483d0;
@@ -1104,7 +1104,7 @@ L_1004909f: ;
 E_1004909f:
     *out_esi = loc_128;
     *out_edi = loc_12c;
-    return;
+    return eax;
 L_1004842b: ;
 E_1004842b:
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (16)) == 0u)

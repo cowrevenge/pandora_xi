@@ -6,6 +6,9 @@
 
 void CTkDelivery_PhaseSetRequest(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -49,7 +52,7 @@ L_1012f8fc: ;
     t2 = xi_ld32(XI_PTR(unsigned char *, edi) + (16));
     *out_eax = edi + 0x14u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = SendReqPost_set(2u, ebp, t2, t1, edi + 0x14u, 0u, 0u, 0u, ebp, ebx, edi, t2, 0u, 0u, 0u, 0u, 0u, ebx, edi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = SendReqPost_set(2u, t1, edi + 0x14u, ebp, t2, 0u, 0u, 0u, ebp, ebx, edi, t2, 0u, 0u, 0u, 0u, 0u, ebx, edi, (pnx_sp0_src - 0x28u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t4 = (*out_edx);
     if ((uint8_t)t3 == 0u)
     {
@@ -70,7 +73,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t6 = (menu_keytops3_fn_10130360(edi), 0u);
+    t6 = (menu_keytops3_fn_10130360(edi, &pnx_callee_eax, &pnx_callee_edx), 0u);
     if ((uint8_t)ebx != 0u) goto L_1012f97c;
     eax = (t6 & 0xffffff00u) | 1u;
     goto L_1012f94c;

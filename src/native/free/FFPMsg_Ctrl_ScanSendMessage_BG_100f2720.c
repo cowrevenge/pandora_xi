@@ -17,7 +17,7 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(FFPMsg_Ctrl_allocRecvOperation(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, in_esi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi));
+    t1 = (uint32_t)(uintptr_t)(FFPMsg_Ctrl_allocRecvOperation(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, in_esi, in_esi, (pnx_sp0_src - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi));
     if (t1 != 0u)
     {
         eax = t1;
@@ -27,7 +27,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_100f2735: ;
     t2 = (arg2 & 0xffff0000u) | xi_ld16(self + (8));
     pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (uint32_t)(uintptr_t)(FFMsg_MsgOperation_InitMessageScanSendMsgOperation(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)(self), t2, arg1, arg2, arg3, arg4, 0u, 0u, (pnx_esp - 0x1cu)));
+    t3 = (uint32_t)(uintptr_t)(FFMsg_MsgOperation_InitMessageScanSendMsgOperation(XI_CAST(unsigned char *, eax), arg2, arg3, arg4, (uint32_t)(uintptr_t)(self), t2, arg1, 0u, 0u, (pnx_esp - 0x1cu)));
     return t3;
     return eax;
 }

@@ -16,7 +16,7 @@ void KO_MapLocation_fn_1000a290(uint32_t param_1, uint32_t param_2, uint32_t in_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (KO_MapLocation_HideIndoorParts(0u, XI_CAST(unsigned char *, in_ecx), param_2, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    KO_MapLocation_HideIndoorParts(0u, XI_CAST(unsigned char *, in_ecx), param_2, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

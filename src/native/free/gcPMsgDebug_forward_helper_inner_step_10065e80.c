@@ -20,7 +20,7 @@ uint32_t ebp;
     t1 = xi_ld32(self + (4));
     *out_eax = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = Allocator_Generic(t1, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, out_edx);
+    t2 = Allocator_Generic(t1, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, out_edx);
     ebx = xi_ld32(self + (4));
     ebp = t2;
     loc_4 = t2;

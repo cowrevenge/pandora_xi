@@ -27,7 +27,7 @@ void sqimImageSGIDestroy(void *self, struct o_102a8b50_1 *arg1, uintptr_t *out_e
     uintptr_t t6;
     t1 = arg1->f_18;
     *out_ecx = (uintptr_t)self;
-    ((uint32_t)sqMemFree(-16, t1, (uintptr_t)(&g_103be560), 0xcfu, 0u, &pnx_callee_eax, out_ecx, out_edx));
+    ((uint32_t)sqMemFree(-20, t1, (uintptr_t)(&g_103be560), 0xcfu, 0u, &pnx_callee_eax, out_ecx, out_edx));
     t2 = (uint32_t)(*out_ecx);
     if ((arg1->f_2 & 0xff00u) == 0x100u)
     {
@@ -39,7 +39,7 @@ void sqimImageSGIDestroy(void *self, struct o_102a8b50_1 *arg1, uintptr_t *out_e
         t4 = (uint32_t)(*out_ecx);
         t5 = (uint32_t)(*out_edx);
         t6 = arg1->f_24;
-        ((uint32_t)sqMemFree(-20, t6, (uintptr_t)(&g_103be560), 0xd2u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        ((uint32_t)sqMemFree(-32, t6, (uintptr_t)(&g_103be560), 0xd2u, 0u, &pnx_callee_eax, out_ecx, out_edx));
     }
     return;
 }

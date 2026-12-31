@@ -10,7 +10,7 @@
 #include "party_menu_open_name_search_10204ed0.h"
 #include "party_set_anonymous_flag_10204c40.h"
 
-void YkWndPartySolo1_OnOK(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndPartySolo1_OnOK(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -78,7 +78,7 @@ E_102059af:
     case 0x10205a29u: goto L_10205a29;
     default: XI_TRAP(0x102059afu, "switch");
     }
-    return;
+    return 0;
 L_102059b6: ;
 E_102059b6:
     t19 = (eax & 0xffffff00u) | xi_ld8(self + (44)) == 0u;
@@ -89,7 +89,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t21 = (menu_raid2_fn_10204c30(t19, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t22 = (*out_edx);
     *out_edx = t22;
-    return;
+    return t21;
 L_102059ca: ;
 E_102059ca:
     t15 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(self + (45)) == 0u);
@@ -100,7 +100,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t17 = (party_set_anonymous_flag(t15, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t18 = (*out_edx);
     *out_edx = t18;
-    return;
+    return t17;
 L_102059de: ;
 E_102059de:
     if (xi_ld32(self + (24)) != 1u) goto L_102059ec;
@@ -111,7 +111,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t11 = (YkWndPartyLeader1_fn_10204f70(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t12 = (*out_edx);
     *out_edx = t12;
-    return;
+    return t11;
 L_102059ec: ;
 E_102059ec:
     *out_eax = eax;
@@ -120,7 +120,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t13 = (YkWndParty_Search(0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t14 = (*out_edx);
     *out_edx = t14;
-    return;
+    return t13;
 L_102059f4: ;
 E_102059f4:
     *out_eax = eax;
@@ -133,14 +133,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t9 = CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), t7, 1u, 0u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), t7, 1u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t10 = (*out_edx);
     *out_edx = t10;
-    return;
+    return t9;
 L_10205a10: ;
 E_10205a10:
     t6 = (in_edx & 0xffffff00u) | xi_ld8(self + (47)) == 0u;
     arg_0x4 = (uint32_t)(t6);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = t6;
-    YkWndParty_OpenConfirmYesno(XI_CAST(unsigned char *, t6), (uint32_t)(uintptr_t)(self), eax, in_ebx, t6, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    YkWndParty_OpenConfirmYesno(XI_CAST(unsigned char *, t6), (uint32_t)(uintptr_t)(self), eax, in_ebx, t6, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)); return (*out_eax);
 L_10205a21: ;
 E_10205a21:
     *out_eax = eax;
@@ -149,7 +149,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t4 = party_menu_open_name_search(eax, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     *out_edx = t5;
-    return;
+    return t4;
 L_10205a29: ;
 E_10205a29:
     *out_eax = eax;
@@ -162,5 +162,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_10205a3c: ;
 E_10205a3c:
     *out_edx = edx;
-    return;
+    return eax;
 }

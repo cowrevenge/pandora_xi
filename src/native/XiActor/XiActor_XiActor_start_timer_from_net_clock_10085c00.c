@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiActor_XiActor_start_timer_from_net_clock_10085c00.h"
 
-void XiActor_XiActor_start_timer_from_net_clock(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t XiActor_XiActor_start_timer_from_net_clock(uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     unsigned char pnx_frame[72];
     memset(pnx_frame, 0, sizeof pnx_frame);
@@ -28,5 +28,5 @@ double d3;
     d7 = xi_fr(pnx_fcw, d3 * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (12)));
     xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)((float)d7));
     *out_edx = t2;
-    return;
+    return arg1;
 }

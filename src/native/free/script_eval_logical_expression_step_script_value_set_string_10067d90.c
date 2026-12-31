@@ -51,7 +51,7 @@ L_10067da3: ;
     t2 = (XI_GLOBAL(uint16_t, 0x1034f2b8u));
     xi_st16(XI_PTR(unsigned char *, edi) + (-1), (uint16_t)((uint16_t)t2));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x410u);
-    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(pnx_sp0_src + (uint32_t)(-1024)), in_df, edi, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(pnx_sp0_src + (uint32_t)(-1024)), in_df, edi, edx, in_esi, (pnx_sp0_src - 0x410u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
     return (uint32_t)(uintptr_t)(self);
     return eax;
 }

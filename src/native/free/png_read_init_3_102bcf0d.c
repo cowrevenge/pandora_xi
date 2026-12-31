@@ -153,7 +153,7 @@ E_102bcf70:
     xi_st32(XI_PTR(unsigned char *, esi) + (176), (uint32_t)(0x2000u));
     *out_eax = 0x2000u;
     pnx_esp = pnx_sp0_src - 0x64u;
-    t14 = png_malloc(t12, XI_CAST(unsigned char *, esi), 0x2000u, xi_ld32(pnx_sp0 + (-104)), 0u, 0u, t13, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t14 = png_malloc(0u, XI_CAST(unsigned char *, t12), esi, 0x2000u, 0u, 0u, t13, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (172), (uint32_t)(t14));

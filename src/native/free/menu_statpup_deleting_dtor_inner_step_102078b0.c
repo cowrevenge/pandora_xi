@@ -15,7 +15,7 @@ void menu_statpup_deleting_dtor_inner_step(struct o_102078b0_0 *self, uint32_t i
     uint32_t *t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t *t7;
+    struct o_10142310_v12 *t7;
     uintptr_t t8;
     uintptr_t t9;
     self->a_0[0].f_0 = (uintptr_t)c_1033b248;
@@ -27,10 +27,10 @@ void menu_statpup_deleting_dtor_inner_step(struct o_102078b0_0 *self, uint32_t i
     else
     {
         ecx = (uintptr_t)g_10664430;
-        *out_eax = (uintptr_t)((struct o_101450c0_v17 *)ecx)->f_0;
+        *out_eax = (uintptr_t)(*((uint32_t **)ecx));
         *out_edx = in_edx;
-        t1 = ((struct o_101450c0_v17 *)ecx)->f_0;
-        t2 = XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101450c0_v17 *)ecx), (uintptr_t)1u);
+        t1 = *((uint32_t **)ecx);
+        t2 = XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
         t3 = (uint32_t)(*out_edx);
         g_10664430 = 0;
         eax = t2;
@@ -54,7 +54,7 @@ void menu_statpup_deleting_dtor_inner_step(struct o_102078b0_0 *self, uint32_t i
         *out_eax = (uintptr_t)((struct o_102078b0_v17 *)ecx)->f_0;
         *out_edx = edx;
         t7 = ((struct o_102078b0_v17 *)ecx)->f_0;
-        t8 = XI_CALL_AT(-4, (uintptr_t)(*t7), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_102078b0_v17 *)ecx), (uintptr_t)1u);
+        t8 = XI_CALL_AT(-4, (uintptr_t)t7->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_102078b0_v17 *)ecx), (uintptr_t)1u);
         t9 = (*out_edx);
         g_10664438 = 0;
         eax = t8;

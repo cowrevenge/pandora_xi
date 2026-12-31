@@ -3,7 +3,7 @@
 #include "FFwFontSubA_DrawCursor_101358e0.h"
 #include "EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step_10134e90.h"
 
-void FFwFontSubA_DrawCursor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FFwFontSubA_DrawCursor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -41,7 +41,7 @@ L_10135900: ;
         t4 = esi + xi_ld32(self + (116));
         *out_ecx = ecx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t5 = (EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(t4, edi, t4, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(t4, edi, t4, edx, (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_ecx);
         t7 = (*out_edx);
         if ((int32_t)(esi + 4u) < 64)
@@ -56,5 +56,5 @@ L_10135900: ;
         edx = t7;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

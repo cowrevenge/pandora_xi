@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiSkeletonActor2_XiSkeletonActor2_empty_vslot240_100a4b90.h"
 
-void XiSkeletonActor2_XiSkeletonActor2_empty_vslot240(struct o_100a4b90_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t XiSkeletonActor2_XiSkeletonActor2_empty_vslot240(struct o_100a4b90_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t cf;
     uint32_t edx;
@@ -26,8 +26,8 @@ void XiSkeletonActor2_XiSkeletonActor2_empty_vslot240(struct o_100a4b90_0 *self,
         edx = 1u << (arg1 & 0x1fu);
     }
     *out_edx = edx;
-    return;
+    return (uintptr_t)self;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor2_XiSkeletonActor2_empty_vslot240(a0, a1, a2, a3, a4) XiSkeletonActor2_XiSkeletonActor2_empty_vslot240((struct o_100a4b90_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))
+#define XiSkeletonActor2_XiSkeletonActor2_empty_vslot240(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)XiSkeletonActor2_XiSkeletonActor2_empty_vslot240((struct o_100a4b90_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4)))

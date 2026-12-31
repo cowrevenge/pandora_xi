@@ -5,7 +5,7 @@
 #include "CTkItemInfo_OpenInfo_1013e410.h"
 #include "gcShopItemList_100f8a80.h"
 
-void YkWndShopBuyCtrl_OnCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndShopBuyCtrl_OnCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
@@ -106,7 +106,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_1020fc51:
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edx = edx;
-    return;
+    return eax;
 L_1020fc55: ;
 E_1020fc55:
     if (eax == 0u)
@@ -127,7 +127,7 @@ E_1020fc59:
         xi_st32(pnx_sp0 + (-32), (uint32_t)(1u));
         *out_edx = t6;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t8 = (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, ecx), 1u, t7, t6, 0u, 0u, 0u, 0u, 0u, 0u, esi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t8 = (CTkItemInfo_OpenInfo(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, 0u, 1u, t7, t6, 0u, 0u, esi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t9 = (*out_edx);
         eax = t8;
         edx = t9;
@@ -137,5 +137,5 @@ L_1020fc70: ;
 E_1020fc70:
     *out_esi = loc_4;
     *out_edx = edx;
-    return;
+    return eax;
 }

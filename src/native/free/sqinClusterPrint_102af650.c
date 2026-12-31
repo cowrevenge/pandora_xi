@@ -6,7 +6,7 @@
 #include "sq_debug_print_indent_1028a0d0.h"
 #include "sq_debug_printf_102858b0.h"
 
-void sqinClusterPrint(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t sqinClusterPrint(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -70,7 +70,7 @@ uint32_t eax = (*out_eax);
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
-    t1 = (sq_debug_print_indent(0u, XI_CAST(unsigned char *, (*out_ecx)), arg3, eax, edx, esi, esi, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t1 = (sq_debug_print_indent(0u, XI_CAST(unsigned char *, (*out_ecx)), arg3, eax, edx, esi, esi, (pnx_sp0_src - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
@@ -78,7 +78,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
     *out_ecx = t2;
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = sq_debug_printf(0x103bf624u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = sq_debug_printf(0x103bf624u, (pnx_sp0_src - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if ((int32_t)arg2 < 1)
@@ -98,7 +98,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
         *out_eax = arg3 + 1u;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t7 = (sq_debug_print_indent(0u, XI_CAST(unsigned char *, (*out_ecx)), arg3 + 1u, eax, edx, esi, esi, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t7 = (sq_debug_print_indent(0u, XI_CAST(unsigned char *, (*out_ecx)), arg3 + 1u, eax, edx, esi, esi, (pnx_sp0_src - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t8 = (*out_edx);
         esi = arg1 + 0x1cu;
         edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-76));
@@ -109,7 +109,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
         *out_ecx = ecx;
         *out_edx = t8;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t9 = sq_debug_printf(0x103bf614u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t9 = sq_debug_printf(0x103bf614u, (pnx_sp0_src - 0x54u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t10 = (*out_ecx);
         t11 = (*out_edx);
         if ((int32_t)arg2 < 2)
@@ -129,7 +129,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x48u;
-            t12 = sqObjectPrint(XI_CAST(unsigned char *, (*out_ecx)), arg1 + 0x1cu, arg2, arg3 + 2u, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t12 = sqObjectPrint(XI_CAST(unsigned char *, (*out_ecx)), arg1 + 0x1cu, arg2, arg3 + 2u, edx, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t13 = (*out_ecx);
             t14 = (*out_edx);
             eax = t12;
@@ -140,7 +140,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t15 = (sq_debug_print_indent(0u, XI_CAST(unsigned char *, (*out_ecx)), arg3 + 1u, eax, edx, esi, esi, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t15 = (sq_debug_print_indent(0u, XI_CAST(unsigned char *, (*out_ecx)), arg3 + 1u, eax, edx, esi, esi, (pnx_sp0_src - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t16 = (*out_edx);
         t17 = xi_ld32(XI_PTR(unsigned char *, arg1) + (88));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t17));
@@ -149,7 +149,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
         *out_ecx = t17;
         *out_edx = t16;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t18 = sq_debug_printf(0x103bf604u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t18 = sq_debug_printf(0x103bf604u, (pnx_sp0_src - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t19 = (*out_ecx);
         t20 = (*out_edx);
         if ((int32_t)arg2 < 2)
@@ -170,7 +170,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
             *out_ecx = ecx;
             *out_edx = t21;
             pnx_esp = pnx_sp0_src - 0x14u;
-            t22 = (M4fPrint(0u, XI_CAST(unsigned char *, (*out_ecx)), t21, arg2, edi, edx, esi, (pnx_esp - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+            t22 = (M4fPrint(0u, XI_CAST(unsigned char *, (*out_ecx)), t21, arg2, edi, edx, esi, (pnx_sp0_src - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t23 = (*out_ecx);
             t24 = (*out_edx);
             eax = t22;
@@ -182,7 +182,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x0u;
-        t25 = (sq_debug_print_indent(0u, XI_CAST(unsigned char *, (*out_ecx)), arg3 + 1u, eax, edx, esi, esi, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t25 = (sq_debug_print_indent(0u, XI_CAST(unsigned char *, (*out_ecx)), arg3 + 1u, eax, edx, esi, esi, (pnx_sp0_src - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t26 = (*out_ecx);
         t27 = (*out_edx);
         xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1 + 0x5cu));
@@ -191,7 +191,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
         *out_ecx = t26;
         *out_edx = t27;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t28 = sq_debug_printf(0x103bf5f4u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t28 = sq_debug_printf(0x103bf5f4u, (pnx_sp0_src - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t29 = (*out_ecx);
         t30 = (*out_edx);
         if ((int32_t)arg2 < 2)
@@ -211,7 +211,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x14u;
-            t31 = (M4fPrint(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1 + 0x5cu, arg2, edi, edx, esi, (pnx_esp - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+            t31 = (M4fPrint(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1 + 0x5cu, arg2, edi, edx, esi, (pnx_sp0_src - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t32 = (*out_ecx);
             t33 = (*out_edx);
             eax = t31;
@@ -222,7 +222,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x0u;
-        t34 = (sq_debug_print_indent(0u, XI_CAST(unsigned char *, (*out_ecx)), arg3 + 1u, eax, edx, esi, esi, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t34 = (sq_debug_print_indent(0u, XI_CAST(unsigned char *, (*out_ecx)), arg3 + 1u, eax, edx, esi, esi, (pnx_sp0_src - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t35 = (*out_edx);
         esi = xi_ld32(XI_PTR(unsigned char *, arg1) + (156));
         edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-264));
@@ -232,7 +232,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
         *out_ebx = arg2;
         *out_edx = t35;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t36 = sq_debug_printf(0x103bf5e0u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t36 = sq_debug_printf(0x103bf5e0u, (pnx_sp0_src - 0x110u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t37 = (*out_edx);
         if ((int32_t)arg2 < 2)
         {
@@ -253,7 +253,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
             *out_eax = eax;
             *out_edx = t38;
             pnx_esp = pnx_sp0_src - 0x104u;
-            t39 = sqObjectPrint(XI_CAST(unsigned char *, (*out_ecx)), t38, arg2, arg3 + 2u, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t39 = sqObjectPrint(XI_CAST(unsigned char *, (*out_ecx)), t38, arg2, arg3 + 2u, edx, (pnx_sp0_src - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t40 = (*out_edx);
             eax = t39;
             edx = t40;
@@ -268,5 +268,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
     *out_edi = loc_10;
     *out_ebp = loc_8;
     *out_edx = edx;
-    return;
+    return eax;
 }

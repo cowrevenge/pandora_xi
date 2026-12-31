@@ -52,7 +52,7 @@ extern void net_cipher_encrypt_shared_step(uintptr_t, uintptr_t, uintptr_t, uint
 extern uintptr_t huffman_encode_buffer(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #define huffman_encode_buffer(sp, ...) (huffman_encode_buffer)(__VA_ARGS__)
 #endif
-uint32_t net_cipher_encrypt(struct o_100dd590_0 *arg4, uint32_t arg5, uintptr_t arg6, struct o_100dd590_3 *arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t net_cipher_encrypt(struct o_100dd590_0 *arg4, uint32_t arg5, uintptr_t arg6, struct o_100dd590_3 *arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -65,7 +65,7 @@ uint32_t net_cipher_encrypt(struct o_100dd590_0 *arg4, uint32_t arg5, uintptr_t 
 #define l_74 (*(uint32_t *)(uintptr_t)(xi_my + (-116)))
 #define l_70 (*(uintptr_t *)(uintptr_t)(xi_my + (-112)))
 #define l_6c (*(uintptr_t *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct o_n7309 *)(uintptr_t)(xi_my + (-104)))
+#define l_68 (*(struct o_101513d0_v272 *)(uintptr_t)(xi_my + (-104)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
@@ -80,7 +80,7 @@ uint32_t net_cipher_encrypt(struct o_100dd590_0 *arg4, uint32_t arg5, uintptr_t 
     uint32_t l_74;
     uintptr_t l_70;
     uintptr_t l_6c;
-    struct o_n7309 l_68;
+    struct o_101513d0_v272 l_68;
     uint32_t l_10;
     uint32_t l_c;
     uint32_t l_8;
@@ -160,7 +160,7 @@ L_100dd5dd:;
     l_88 = (uint32_t)(arg5 - 0x1cu);
     l_8c = (uintptr_t)(&arg4->p_1c);
     *out_edx = in_edx;
-    t1 = ((uint32_t)huffman_encode_buffer(104, arg3, (uintptr_t)(&arg4->p_1c), arg5 - 0x1cu, (uintptr_t)(&arg1->a_1c[0]), (uint32_t)arg2 - 0x2cu, in_df));
+    t1 = ((uint32_t)huffman_encode_buffer(-144, (uint32_t)arg2 - 0x2cu, arg6, (uintptr_t)(&arg4->p_1c), arg5 - 0x1cu, (uintptr_t)(&arg1->a_1c[0]), in_df));
     t2 = (*out_edx);
     if (((int32_t)t1) >= 0)
     {
@@ -192,10 +192,10 @@ L_100dd651:;
     l_84 = (uintptr_t)(&arg1->a_1c[0]);
     l_88 = (uintptr_t)(&l_68);
     *out_ecx = (uintptr_t)(&l_68);
-    t7 = ((uint32_t)MD5Update(-136, (uintptr_t)(&l_68), (uintptr_t)(&arg1->a_1c[0]), ebx, 0u, ebx, edi, esi, out_edx));
+    t7 = ((uint32_t)MD5Update(-140, (uintptr_t)(&l_68), (uintptr_t)(&arg1->a_1c[0]), ebx, 0u, ebx, edi, esi, out_edx));
     t8 = (*out_ecx);
     l_8c = (uintptr_t)(&l_68);
-    (((uint32_t)MD5Final(-132, (uintptr_t)(&l_68), edi, esi, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+    (((uint32_t)MD5Final(-144, (uintptr_t)(&l_68), edi, esi, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     t9 = l_10;
     *(uint32_t *)&arg1->a_1c[(int32_t)((uint32_t)ebx)] = t9;
     t10 = l_c;
@@ -247,4 +247,4 @@ L_100dd651:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define net_cipher_encrypt(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a12) net_cipher_encrypt((struct o_100dd590_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (struct o_100dd590_3 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))
+#define net_cipher_encrypt(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a12) net_cipher_encrypt((struct o_100dd590_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (struct o_100dd590_3 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

@@ -12,8 +12,8 @@ uint32_t CEnumMediaTypes_Reset(uint32_t pnx_entry, struct o_10262450_1 *arg1, ui
 #endif
     uintptr_t eax;
     uint32_t edx;
-    struct o_1005e140_0 **t1;
-    struct o_1005e140_0 *t2;
+    struct o_1000c050_v3 **t1;
+    struct o_1000c050_v3 *t2;
     uintptr_t t3;
     uint32_t t4;
     switch (pnx_entry)

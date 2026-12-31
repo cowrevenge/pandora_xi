@@ -1,27 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021ea90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1021ea90 */
+#define XI_TYPED
 #include "KaComDataBuf_Request_1021ea90.h"
 #include "KaComDataBuf_ReqSearch_1021eae0.h"
 
-void KaComDataBuf_Request(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KaComDataBuf_Request(struct o_1021ea90_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_edx = 0u;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uint32_t *t5;
     uint32_t t6;
     uint32_t t7;
-    t1 = xi_ld32(self + (32));
+    t1 = self->f_20;
     *out_eax = t1;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)((KaComDataBuf_ReqSearch((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, t1, out_eax), (*out_eax)));
-    t3 = (*out_edx);
+    t2 = (KaComDataBuf_ReqSearch((struct o_1021eae0_0 *)self, arg1, t1, out_eax, &pnx_callee_edx), (uint32_t)(*out_eax));
+    t3 = (uint32_t)(*out_edx);
     if (t2 != 0xffffffffu)
     {
         eax = t2;
@@ -30,21 +28,21 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     else
     {
         edx = t3;
-        if ((int32_t)xi_ld32(self + (32)) >= (int32_t)xi_ld32(self + (36)))
+        if (((int32_t)self->f_20) >= ((int32_t)self->f_24))
         {
-            eax = xi_ld32(self + (32));
+            eax = self->f_20;
         }
         else
         {
-            eax = xi_ld32(self + (32));
-            t4 = xi_ld32(self + (28));
-            t5 = xi_ld32(self + (12));
-            xi_st32(self + (32), (uint32_t)(eax + 1u));
-            xi_st32(XI_PTR(unsigned char *, t4 * 4u + t5), (uint32_t)(arg1));
-            t6 = xi_ld32(self + (28)) + 1u;
-            t7 = xi_ld32(self + (36));
-            xi_st32(self + (28), (uint32_t)(t6));
-            if ((int32_t)t6 < (int32_t)t7)
+            eax = self->f_20;
+            t4 = self->f_1c;
+            t5 = self->f_c;
+            self->f_20 = (uint32_t)(eax + 1u);
+            t5[(int32_t)t4] = arg1;
+            t6 = self->f_1c + 1u;
+            t7 = self->f_24;
+            self->f_1c = t6;
+            if (((int32_t)t6) < ((int32_t)t7))
             {
                 eax = t6;
                 edx = t6;
@@ -53,10 +51,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             {
                 eax = t6;
                 edx = t6;
-                xi_st32(self + (28), (uint32_t)(0u));
+                self->f_1c = 0u;
             }
         }
     }
     *out_edx = edx;
-    return;
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaComDataBuf_Request(a0, a1, a2, a3, a4, a5) KaComDataBuf_Request((struct o_1021ea90_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

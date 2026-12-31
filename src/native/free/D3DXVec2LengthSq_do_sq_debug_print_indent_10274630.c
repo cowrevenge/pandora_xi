@@ -15,7 +15,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void D3DXVec2LengthSq_do_sq_debug_print_indent(uint32_t pnx_entry, void *self, struct o_100277c0_0 *arg1, uintptr_t arg3, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t D3DXVec2LengthSq_do_sq_debug_print_indent(uint32_t pnx_entry, void *self, struct o_100277c0_0 *arg1, uintptr_t arg3, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
@@ -60,10 +60,10 @@ E_1027463a:;
     edx = t5;
 E_10274657:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXVec2LengthSq_do_sq_debug_print_indent(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) D3DXVec2LengthSq_do_sq_debug_print_indent(((a0) == 0x1027463au ? 1u : (a0) == 0x10274657u ? 2u : 0u), (void *)(uintptr_t)(a1), (struct o_100277c0_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define D3DXVec2LengthSq_do_sq_debug_print_indent(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a6) D3DXVec2LengthSq_do_sq_debug_print_indent(((a0) == 0x1027463au ? 1u : (a0) == 0x10274657u ? 2u : 0u), (void *)(uintptr_t)(a1), (struct o_100277c0_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

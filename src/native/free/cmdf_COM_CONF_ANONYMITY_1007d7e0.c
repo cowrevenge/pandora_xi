@@ -287,7 +287,7 @@ E_1007d7fa:;
     return arg3;
 L_1007d801:;
 E_1007d801:;
-    t3 = ((struct o_100799d0_v0 *)g_103551e0)->f_4;
+    t3 = ((struct o_10078260_v91 *)g_103551e0)->f_4;
     esi = t3;
     edi = (uintptr_t)(&g_10357d7c);
     ecx = 3u;

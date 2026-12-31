@@ -72,7 +72,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-180), (uint32_t)(arg4));
     t2 = xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xb8u);
-    t3 = send_0x102_extended_job(XI_CAST(unsigned char *, (*out_ecx)), arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), in_df, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    t3 = send_0x102_extended_job(XI_CAST(unsigned char *, (*out_ecx)), arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), in_df, 0u, (pnx_sp0_src - 0xb8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     return t3;
 L_100fd315: ;
     return eax & 0xffffff00u;

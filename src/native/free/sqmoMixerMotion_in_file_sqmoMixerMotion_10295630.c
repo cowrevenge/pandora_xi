@@ -23,7 +23,7 @@ uint32_t sqmoMixerMotion_in_file_sqmoMixerMotion(void *self, void *in_edx, uintp
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    struct o_100631b0_v20 *t5;
+    struct o_10023290_v5 *t5;
     uintptr_t t6;
     if (((int32_t)((struct o_10295630_3 *)arg_0x4)->f_2c->f_1c) >= 1)
     {
@@ -34,11 +34,11 @@ uint32_t sqmoMixerMotion_in_file_sqmoMixerMotion(void *self, void *in_edx, uintp
     *out_eax = eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = (uintptr_t)in_edx;
-    t1 = sq_debug_printf(-12, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    t1 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    sq_debug_printf(-16, (uintptr_t)(&g_103bb838), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb838));
+    sq_debug_printf(-20, (uintptr_t)(&g_103bb838), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb838));
     t4 = (*out_edx);
     *out_edx = t4;
     return 0u;
@@ -46,7 +46,7 @@ L_10295661:;
     t5 = *((struct o_10295630_v15 *)eax)->f_20;
     t6 = (uintptr_t)((struct o_10295630_v15 *)eax)->f_20;
     arg_0x4 = (uintptr_t)t5;
-    return ((XI_AT(-8) SqConnector_forward_indirect(in_edx, t6, (uintptr_t)((struct o_100631b0_v20 *)arg_0x4))), (uint32_t)(*out_eax));
+    return ((XI_AT(-8) SqConnector_forward_indirect(in_edx, t6, (uintptr_t)((struct o_10023290_v5 *)arg_0x4))), (uint32_t)(*out_eax));
     return (uint32_t)eax;
 }
 

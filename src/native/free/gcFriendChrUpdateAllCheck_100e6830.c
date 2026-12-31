@@ -20,7 +20,7 @@ void gcFriendChrUpdateAllCheck(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi
     char cVar1;
     cVar1 = (gcFriendChrUpdateAllCheck_inner_step(out_eax), (*out_eax));
       if (cVar1 == '\0') {
-        gcFriendUpdate(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 0u, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        gcFriendUpdate(0u, (*out_ecx), (*out_ecx), 0u, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0xcu), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         *out_eax = (uint32_t)(0); return;
       }
       *out_eax = (uint32_t)(1); return;

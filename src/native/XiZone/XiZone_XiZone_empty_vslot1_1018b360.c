@@ -14,7 +14,7 @@
 extern uintptr_t XiZone_XiZone_ctor_alt(uintptr_t, uintptr_t, uintptr_t *);
 #define XiZone_XiZone_ctor_alt(sp, ...) (XiZone_XiZone_ctor_alt)(__VA_ARGS__)
 #endif
-void XiZone_XiZone_empty_vslot1(uint32_t *arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t XiZone_XiZone_empty_vslot1(uint32_t *arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -48,7 +48,7 @@ L_1018b371:;
         esi = g_1065cb04;
         *out_eax = (uint32_t)eax;
         *out_edx = in_edx;
-        t1 = ((uint32_t)XiZone_XiZone_ctor_alt(-4, esi, edx, out_edx));
+        t1 = ((uint32_t)XiZone_XiZone_ctor_alt(-8, esi, edx, out_edx));
         t2 = (uint32_t)(*out_ecx);
         t3 = (*out_edx);
         *out_edx = t3;
@@ -60,10 +60,10 @@ L_1018b371:;
     }
 L_1018b395:;
     *out_edx = edx;
-    return;
+    return eax;
 }
 
 #undef XiZone_XiZone_ctor_alt
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiZone_XiZone_empty_vslot1(a0, a1, a2, a3, a4, a5) (XI_SP(a2) XiZone_XiZone_empty_vslot1((uint32_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define XiZone_XiZone_empty_vslot1(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) XiZone_XiZone_empty_vslot1((uint32_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

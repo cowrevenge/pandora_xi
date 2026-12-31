@@ -3,7 +3,7 @@
 #include "CIwTownMenu_OnDrawPrimitive_10238fd0.h"
 #include "CIwHnListNew_OnDrawPrimitive_shared_step_1011d7f0.h"
 
-void CIwTownMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CIwTownMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -102,5 +102,5 @@ uint32_t t1;
     t20 = (pnx_gcall(0x1011d7f0u, 0x4u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t17), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), 4u), 0u);
     t21 = machine_edx;
     *out_edx = t21;
-    return;
+    return t20;
 }

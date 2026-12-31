@@ -53,7 +53,7 @@ L_1028a21d: ;
     t2 = arg1 + edx - ecx;
     *out_ebx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), t2, arg2, 0u, edx, (pnx_esp - 0xcu), t2, &pnx_callee_ecx, &pnx_callee_edx);
+    t3 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), arg2, arg2, 0u, edx, (pnx_sp0_src - 0x18u), t2, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ebx = in_ebx;
     return (-t3 & 0xffffff00u) | (uint8_t)((-(t3 != 0u) & 1u) - 1u);
     return eax;

@@ -9,6 +9,8 @@
 
 uint32_t KmItem_fn_1021c210(struct KmItem *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
+
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -51,7 +53,7 @@ uint32_t eax;
     edi = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), xi_ld16(XI_PTR(unsigned char *, arg1) + (0)), edi, edx, in_esi, edi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), xi_ld16(XI_PTR(unsigned char *, arg1) + (0)), edi, edx, in_esi, edi, (pnx_sp0_src - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     if (t4 == 0u)
     {
@@ -67,7 +69,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_1021c296: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t10 = FaqHelp_AppendEntry(XI_PTRP(unsigned char *, self), arg1, edi, ebx, (pnx_esp - 0x10u), edi, (uint32_t *)(uintptr_t)(out_edx));
+    t10 = FaqHelp_AppendEntry(XI_CAST(unsigned char *, (uint32_t)(((uint32_t)(uintptr_t)(self)))), arg1, ebx, ebx, (pnx_esp - 0x10u), edi, (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_edx);
     if (ebx == 0u)
     {
@@ -131,7 +133,7 @@ L_1021c25c: ;
     *out_edx = arg_0x8;
     t7 = arg_0x8;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (FaqHelp_Reset(XI_CAST(uint32_t *, t7 + 0x6cu), &pnx_callee_eax), pnx_callee_eax);
+    (FaqHelp_Reset(XI_CAST(uint32_t *, t7 + 0x6cu), (uint32_t)(t7 + 0x6cu), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
     t8 = (*out_edx);
     *out_edx = t8;
     FaqHelp_RemoveByKey(XI_PTRP(unsigned char *, self), edi, (pnx_esp - 0x8u), edi, (uint32_t *)(uintptr_t)(out_edx));

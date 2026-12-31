@@ -68,7 +68,7 @@ L_1000bfc9: ;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     xi_st32(pnx_sp0 + (-124), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x80u);
-    t6 = Light_ApplyTimeOfDayTint(0u, XI_PTRP(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(-104)), (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-104)), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ecx);
+    t6 = Light_ApplyTimeOfDayTint(0u, XI_PTRP(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(-104)), (pnx_sp0_src - 0x80u), (uint32_t)(pnx_sp0_src + (uint32_t)(-104)), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ecx);
     if ((uint8_t)t6 != 1u) goto L_1000c009;
     xi_st32(pnx_sp0 + (-116), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
     xi_st32(pnx_sp0 + (-120), (uint32_t)(arg1));

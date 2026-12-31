@@ -5,7 +5,7 @@
 #include "XiEvent_setwork_100af310.h"
 #include "fn_103149e0_103149e0.h"
 
-void XiEvent_CodeRandMod(struct o_100afec0_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void XiEvent_CodeRandMod(struct o_100afcf0_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -18,9 +18,9 @@ void XiEvent_CodeRandMod(struct o_100afec0_0 *self, uintptr_t in_edx, uintptr_t 
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-8) XiEvent_getwork((uintptr_t)self, esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    t1 = ((XI_AT(-16) XiEvent_getwork(3u, esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint32_t)t1 + 1u) == 0u)
@@ -41,10 +41,10 @@ void XiEvent_CodeRandMod(struct o_100afec0_0 *self, uintptr_t in_edx, uintptr_t 
         edx = t6;
         esi = t6;
     }
-    ((XI_AT(-20) XiEvent_setwork((uintptr_t)self, 1u, esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    ((XI_AT(-20) XiEvent_setwork(1u, esi, esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 5u));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeRandMod(a0, a1, a2, a3, a4) (XI_SP(a2) XiEvent_CodeRandMod((struct o_100afec0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define XiEvent_CodeRandMod(a0, a1, a2, a3, a4) (XI_SP(a2) XiEvent_CodeRandMod((struct o_100afcf0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

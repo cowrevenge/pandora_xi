@@ -3,7 +3,7 @@
 #include "script_bit_math_routine_b_10068060.h"
 #include "gcPMsgDbg_ScanMessageCB_read_members_helper_10068050.h"
 
-uintptr_t script_bit_math_routine_b(struct o_10068060_0 *self, struct o_10065250_v113 *arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t script_bit_math_routine_b(struct o_10068060_0 *self, struct o_10004f10_18 *arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t cf;
@@ -30,33 +30,33 @@ L_10068076:;
     edx = (uintptr_t)arg1;
     esi = t1;
 L_10068082:;
-    if (((struct o_10065910_v9 *)edx)->f_0 != ((struct o_10065910_v9 *)esi)->f_0)
+    if (((struct o_100024f0_v25 *)edx)->f_0 != ((struct o_100024f0_v25 *)esi)->f_0)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10065910_v9 *)edx)->f_0;
-        cf = ((struct o_10065910_v9 *)edx)->f_0 < ((struct o_10065910_v9 *)esi)->f_0;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100024f0_v25 *)edx)->f_0;
+        cf = ((struct o_100024f0_v25 *)edx)->f_0 < ((struct o_100024f0_v25 *)esi)->f_0;
         goto L_100680a6;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10065910_v9 *)edx)->f_0;
-    ecx = (ecx & 0xffffff00u) | ((struct o_10065910_v9 *)edx)->f_0;
+    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100024f0_v25 *)edx)->f_0;
+    ecx = (ecx & 0xffffff00u) | ((struct o_100024f0_v25 *)edx)->f_0;
     if (((uint8_t)((uint32_t)eax)) == 0u)
     {
         goto L_100680a2;
     }
-    if (((struct o_10065910_v9 *)edx)->f_1 != ((struct o_10065910_v9 *)esi)->f_1)
+    if (((struct o_100024f0_v25 *)edx)->f_1 != ((struct o_100024f0_v25 *)esi)->f_1)
     {
-        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10065910_v9 *)edx)->f_1;
-        cf = ((struct o_10065910_v9 *)edx)->f_1 < ((struct o_10065910_v9 *)esi)->f_1;
+        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_100024f0_v25 *)edx)->f_1;
+        cf = ((struct o_100024f0_v25 *)edx)->f_1 < ((struct o_100024f0_v25 *)esi)->f_1;
         goto L_100680a6;
     }
-    eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10065910_v9 *)edx)->f_1;
-    ecx = (ecx & 0xffffff00u) | ((struct o_10065910_v9 *)edx)->f_1;
+    eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_100024f0_v25 *)edx)->f_1;
+    ecx = (ecx & 0xffffff00u) | ((struct o_100024f0_v25 *)edx)->f_1;
     if (((uint8_t)eax) != 0u)
     {
-        edx = (uintptr_t)((((struct o_10065910_v9 *)edx) + (1)));
-        esi = (uintptr_t)((((struct o_10065910_v9 *)esi) + (1)));
+        edx = (uintptr_t)((((struct o_100024f0_v25 *)edx) + (1)));
+        esi = (uintptr_t)((((struct o_100024f0_v25 *)esi) + (1)));
         goto L_10068082;
     }
-    edx = (uintptr_t)((((struct o_10065910_v9 *)edx) + (1)));
+    edx = (uintptr_t)((((struct o_100024f0_v25 *)edx) + (1)));
 L_100680a2:;
     eax = 0u;
 L_100680ab:;
@@ -83,4 +83,4 @@ L_100680c4:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_bit_math_routine_b(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)script_bit_math_routine_b((struct o_10068060_0 *)(uintptr_t)(a0), (struct o_10065250_v113 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define script_bit_math_routine_b(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)script_bit_math_routine_b((struct o_10068060_0 *)(uintptr_t)(a0), (struct o_10004f10_18 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

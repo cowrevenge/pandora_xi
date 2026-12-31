@@ -5,11 +5,11 @@
 struct o_101af630_v2 *FsSkb__GetCurrentKeyTableData(struct o_101aebe0_0 *self)
 {
     uintptr_t eax;
-    if (((int32_t)self->a_0[11].f_0) < 0)
+    if (((int32_t)self->f_2c) < 0)
     {
         goto L_101af64d;
     }
-    eax = self->a_0[11].f_0;
+    eax = self->f_2c;
     if (((int32_t)eax) >= 13)
     {
         goto L_101af64d;

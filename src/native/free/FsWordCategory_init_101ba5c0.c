@@ -1,14 +1,17 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ba5c0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ba5c0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsWordCategory_init_101ba5c0.h"
 
-void FsWordCategory_init(struct o_101ba5c0_0 *param_1, uintptr_t *out_eax)
+void FsWordCategory_init(uint32_t *param_1, uint32_t *out_eax)
 {
-    param_1->f_18 = 0;
-    param_1->f_20 = 0;
-    *out_eax = 1;
-    return;
-}
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define FsWordCategory_init(a0, a1) FsWordCategory_init((struct o_101ba5c0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+    *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(0);
+;
+      *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(0);
+;
+      *out_eax = (uint32_t)(1); return;
+/* COW_LIFTED END */
+}

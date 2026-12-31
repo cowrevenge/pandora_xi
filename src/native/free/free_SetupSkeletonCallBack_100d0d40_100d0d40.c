@@ -12,7 +12,7 @@ void free_SetupSkeletonCallBack_100d0d40(uint32_t *param_1, uint32_t param_2, ui
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
 *out_eax = param_3;
 *out_esi = (*out_ecx);
@@ -23,7 +23,7 @@ void free_SetupSkeletonCallBack_100d0d40(uint32_t *param_1, uint32_t param_2, ui
 
     if ((param_3 == (*(uint32_t *)((char *)(param_1) + 2540u))) && (param_2 != 0)) {
         (XiActor_SetModel(XI_CAST(uint32_t *, in_esi), param_2), 0u);
-        XiSkeletonActor_XiSkeletonActor_SetSkeleton(XI_CAST(struct XiSkeletonActor *, in_esi), param_2, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), param_2, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        XiSkeletonActor_XiSkeletonActor_SetSkeleton(XI_CAST(struct XiSkeletonActor *, in_esi), param_2, 0u, 0u, (*out_edx), 0u, (pnx_sp0_src - 0x10u), param_2, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       }
       return;
 /* COW_LIFTED END */

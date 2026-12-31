@@ -3,7 +3,7 @@
 #include "cmd_do_gcGroupGetComlinkPubMessage_1007dd40.h"
 #include "gcGroupGetComlinkPubMessage_100e9590.h"
 
-void cmd_do_gcGroupGetComlinkPubMessage(uint32_t pnx_entry, uintptr_t self, struct o_10065250_v113 *arg1, struct o_1007dd40_3 *arg2, uint32_t in_cf, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, struct o_1000b3f0_v38 *machine_edi, struct o_10065250_v113 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t cmd_do_gcGroupGetComlinkPubMessage(uint32_t pnx_entry, uintptr_t self, struct o_10004f10_18 *arg1, struct o_1007dd40_3 *arg2, uint32_t in_cf, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, struct o_1000b3f0_v38 *machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -298,7 +298,7 @@ E_1007ddb2:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_1007dd82:;
 E_1007dd82:;
     eax = ((-cf) + 1u) - cf;
@@ -310,4 +310,4 @@ E_1007dd82:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmd_do_gcGroupGetComlinkPubMessage(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a12) cmd_do_gcGroupGetComlinkPubMessage(((a0) == 0x1007dd49u ? 1u : (a0) == 0x1007dd4eu ? 2u : (a0) == 0x1007dd5au ? 3u : (a0) == 0x1007dd64u ? 4u : (a0) == 0x1007dd68u ? 5u : (a0) == 0x1007dd74u ? 6u : (a0) == 0x1007dd7eu ? 7u : (a0) == 0x1007dd82u ? 8u : (a0) == 0x1007dd87u ? 9u : (a0) == 0x1007dd8du ? 10u : (a0) == 0x1007dda0u ? 11u : (a0) == 0x1007ddb2u ? 12u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10065250_v113 *)(uintptr_t)(a2), (struct o_1007dd40_3 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (struct o_1000b3f0_v38 *)(uintptr_t)(a10), (struct o_10065250_v113 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define cmd_do_gcGroupGetComlinkPubMessage(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) ((uint32_t)(uintptr_t)(XI_SP(a12) cmd_do_gcGroupGetComlinkPubMessage(((a0) == 0x1007dd49u ? 1u : (a0) == 0x1007dd4eu ? 2u : (a0) == 0x1007dd5au ? 3u : (a0) == 0x1007dd64u ? 4u : (a0) == 0x1007dd68u ? 5u : (a0) == 0x1007dd74u ? 6u : (a0) == 0x1007dd7eu ? 7u : (a0) == 0x1007dd82u ? 8u : (a0) == 0x1007dd87u ? 9u : (a0) == 0x1007dd8du ? 10u : (a0) == 0x1007dda0u ? 11u : (a0) == 0x1007ddb2u ? 12u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10004f10_18 *)(uintptr_t)(a2), (struct o_1007dd40_3 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (struct o_1000b3f0_v38 *)(uintptr_t)(a10), (struct o_10004f10_18 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18))))

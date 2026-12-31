@@ -28,11 +28,11 @@ uintptr_t menu_do_GetTableEntry(uintptr_t arg4, struct o_10209520_3 *arg1, struc
     t1 = (uintptr_t)Menu_GetTableEntry(0u, 0x23u);
     t2 = (*out_edx);
     *out_edx = t2;
-    ((uint32_t)menu_button_draw_shape(-16, (uintptr_t)arg2, 4u, 5u, t1, 0u, 0u, 0u, (*out_edx), 0u, 0u, out_eax));
+    ((uint32_t)menu_button_draw_shape(-20, (uintptr_t)arg2, 4u, 5u, t1, 0u, 0u, 0u, (*out_edx), 0u, 0u, out_eax));
     t3 = (*out_edx);
     *out_eax = arg4;
     *out_edx = t3;
-    t4 = (XI_AT(-16) menu_do_GetItemDataMenber((uintptr_t)arg1, arg2, arg3, arg4, 0u, 0u, 0u, (*out_edx), 0u, out_edx));
+    t4 = (XI_AT(-20) menu_do_GetItemDataMenber((uintptr_t)arg1, arg2, arg3, arg4, 0u, 0u, 0u, (*out_edx), 0u, out_edx));
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;

@@ -43,7 +43,7 @@ void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors(struct o_101fe650
     uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uintptr_t t9;
     t1 = self->f_c;
     self->f_8 = 0xdu;
@@ -55,7 +55,7 @@ void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors(struct o_101fe650
     else
     {
         eax = t1;
-        *out_eax = (XI_AT(-8) operator_delete(eax, out_eax, out_ecx));
+        *out_eax = (XI_AT(-16) operator_delete(eax, out_eax, out_ecx));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         self->f_c = 0u;
@@ -66,7 +66,7 @@ void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors(struct o_101fe650
     {
         t4 = (uint32_t)self->f_8 * 0x54u;
         t5 = self->f_8;
-        t6 = (uint32_t)(XI_AT(-24) Allocator_Generic(XI_ROOM(t4), out_eax, out_ecx, out_edx));
+        t6 = (uint32_t)(XI_AT(-20) Allocator_Generic(XI_ROOM(t4), out_eax, out_ecx, out_edx));
         t7 = (*out_edx);
         if (t6 == 0u)
         {
@@ -84,9 +84,9 @@ void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors(struct o_101fe650
                 edi = ebx;
                 esi = ((uint32_t)eax) + 1u;
             L_101fe8e8:;
-                *out_eax = (uint32_t)eax;
+                *out_eax = eax;
                 *out_edx = edx;
-                t8 = (item_list_row_reset_colors((struct o_101f4af0_0 *)edi, out_edx), 0u);
+                t8 = item_list_row_reset_colors((struct o_101f4af0_0 *)edi, out_edx);
                 t9 = (*out_edx);
                 if (((uint32_t)esi) != 1u)
                 {

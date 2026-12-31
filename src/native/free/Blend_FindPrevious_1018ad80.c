@@ -10,17 +10,17 @@ void Blend_FindPrevious(struct o_1018ad80_0 *param_1, uintptr_t *out_eax)
     iVar2 = (uintptr_t)param_1->f_4->f_10;
     while (1)
     {
-        if (((struct o_10126370_v5 *)iVar2) == 0)
+        if (((struct o_1006b090_v8 *)iVar2) == 0)
         {
             *out_eax = 0;
             return;
         }
-        if ((uintptr_t)((struct o_10126370_v5 *)iVar2) == (uintptr_t)param_1)
+        if ((uintptr_t)((struct o_1006b090_v8 *)iVar2) == (uintptr_t)param_1)
         {
             break;
         }
-        iVar1 = (uintptr_t)((struct o_10126370_v5 *)iVar2);
-        iVar2 = (uintptr_t)((struct o_10126370_v5 *)iVar2)->f_8;
+        iVar1 = (uintptr_t)((struct o_1006b090_v8 *)iVar2);
+        iVar2 = (uintptr_t)((struct o_1006b090_v8 *)iVar2)->f_8;
     }
     *out_eax = iVar1;
     return;

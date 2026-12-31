@@ -7,7 +7,7 @@ void cmdf_COM_COMLINK_NAME(uint32_t param_1, uint32_t param_2, uint32_t param_3,
 {
     uintptr_t pnx_callee_eax = 0u;
     char cVar1;
-    if (((struct o_100799d0_v0 *)g_103551e0)->f_4 != 0)
+    if (((struct o_10078260_v91 *)g_103551e0)->f_4 != 0)
     {
         cVar1 = (gcGroupComlinkNameSet(&pnx_callee_eax), 0u);
         if (cVar1 != '\x01')

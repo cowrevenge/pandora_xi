@@ -24,7 +24,7 @@ uintptr_t FDtDataSet_FDtDataSet_forward_to_FDtQuestionNode_dtor(struct o_10111b1
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     param_1->f_0 = (uintptr_t)c_10332f1c;
-    return (FDtQuestionNode_dtor(0, 0x0u, 0u, (uint32_t)(*out_ecx), in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    return (FDtQuestionNode_dtor(0, 0x0u, (*out_ecx), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
     return 0u;
 }
 

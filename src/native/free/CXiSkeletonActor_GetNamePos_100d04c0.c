@@ -34,7 +34,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
     xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d4));
     *out_eax = arg3;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    t5 = (uint32_t)(uintptr_t)(CXiActor_NameCalc((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg2, arg3, (pnx_esp - 0x14u), arg2, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
+    t5 = (uint32_t)(uintptr_t)(CXiActor_NameCalc((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg3, arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg3, (pnx_esp - 0x14u), arg2, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
     t6 = (*out_edx);
     *out_edx = t6;
     return;

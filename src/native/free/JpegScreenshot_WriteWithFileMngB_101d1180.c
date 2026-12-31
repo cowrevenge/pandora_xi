@@ -42,7 +42,7 @@ uint32_t JpegScreenshot_WriteWithFileMngB(struct o_101d1180_0 *arg1, uintptr_t a
     edx = g_104dfd98;
     t1 = arg1->f_4;
     *out_eax = arg2;
-    t2 = (XiFileManager_copyFileToHost(-20, g_10662dcc, arg2, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, arg2, t1, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t2 = (XiFileManager_copyFileToHost(-24, g_10662dcc, arg2, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, arg2, t1, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     if (((int32_t)t2) >= 0)
     {
         eax = (t2 & 0xffffff00u) | 1u;

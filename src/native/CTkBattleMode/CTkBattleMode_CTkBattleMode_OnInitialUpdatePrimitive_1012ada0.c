@@ -20,19 +20,19 @@ void CTkBattleMode_CTkBattleMode_OnInitialUpdatePrimitive(uint32_t param_1, uint
     char cVar1;
     int iVar2;
     uint32_t uVar3;
-    iVar2 = XiActorHandle_GetActor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), out_eax, out_edx);
+    iVar2 = XiActorHandle_GetActor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_sp0_src - 0x10u), out_eax, out_edx);
       if ((iVar2 == 0) || ((XI_GLOBAL(uint32_t, 0x1057876cu)) == 0)) {
-        *out_eax = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 1, (*out_eax), (*out_edx), (pnx_esp - 0xcu), out_eax, out_edx), (*out_eax));
+        *out_eax = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 1, (*out_eax), (*out_edx), (pnx_sp0_src - 0x18u), out_eax, out_edx);
         return;
       }
       iVar2 = 0;
       if ((XI_GLOBAL(uint32_t, 0x10485f7au)) != 0) {
         iVar2 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)((XI_GLOBAL(uint32_t, 0x10485f7au)))));
       }
-      cVar1 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, (*out_ecx)), 0, (*out_eax), (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx);
+      cVar1 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, (*out_ecx)), 0, (*out_eax), (*out_edx), (pnx_sp0_src - 0x14u), &pnx_callee_ecx, out_edx);
       if ((cVar1 != '\0') ||
          ((iVar2 != 0 && (((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar2) + (368)) == 2 || ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar2) + (368)) == 3)))))) {
-        *out_eax = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 1, (*out_eax), (*out_edx), (pnx_esp - 0xcu), out_eax, out_edx), (*out_eax));
+        *out_eax = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 1, (*out_eax), (*out_edx), (pnx_sp0_src - 0x18u), out_eax, out_edx);
         return;
       }
       uVar3 = (get_font_by_index(2u, out_eax), (*out_eax));
@@ -41,7 +41,7 @@ void CTkBattleMode_CTkBattleMode_OnInitialUpdatePrimitive(uint32_t param_1, uint
       xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(uVar3));
       iVar2 = 1;
       do {
-        *out_eax = CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, (*out_ecx)), iVar2, 0, (*out_edx), (pnx_esp - 0xcu), out_edx);
+        *out_eax = CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, (*out_ecx)), iVar2, 0, (*out_edx), (pnx_sp0_src - 0x18u), out_edx);
         iVar2 = iVar2 + 1;
       } while (iVar2 < 0xe);
       xi_st16(XI_PTR(unsigned char *, param_1) + (80), (uint16_t)(0));

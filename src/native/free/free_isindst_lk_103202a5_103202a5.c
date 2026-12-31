@@ -53,11 +53,11 @@ L_103202d7:;
         *out_eax = eax;
         *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-        t5 = cvtdate(1u, 1u, eax, 4u, 1u, 0u, 0u, 2u, 0u, 0u, 0u, eax, out_edx);
+        t5 = cvtdate(4u, 1u, 0u, 0u, 2u, 0u, 0u, 0u, 1u, 1u, 0u, eax, out_edx);
         t6 = (*out_ecx);
         t7 = (uint32_t)(*out_edx);
         t8 = arg1->f_14;
-        (cvtdate(0u, 1u, t8, 0xau, 5u, 0u, 0u, 2u, 0u, 0u, 0u, t8, out_edx), 0u);
+        (cvtdate(0xau, 5u, 0u, 0u, 2u, 0u, 0u, 0u, 0u, 1u, 0u, t8, out_edx), 0u);
     }
     else
     {
@@ -91,7 +91,7 @@ L_103202d7:;
         }
         *out_ecx = ecx;
         *out_edx = in_edx;
-        (cvtdate(1u, loc_34, loc_30, loc_2c, loc_28, loc_24, loc_20, loc_1c, loc_18, loc_14, loc_10, loc_30, out_edx), 0u);
+        (cvtdate(loc_2c, loc_28, loc_24, loc_20, loc_1c, loc_18, loc_14, loc_10, 1u, loc_34, loc_10, loc_30, out_edx), 0u);
         t1 = (uint32_t)(*out_ecx);
         t2 = (*out_edx);
         if (g_109b282c != 0u)
@@ -128,7 +128,7 @@ L_103202d7:;
             loc_30 = t3;
             loc_34 = 1u;
         }
-        (cvtdate(0u, loc_34, loc_30, loc_2c, loc_28, loc_24, loc_20, loc_1c, loc_18, loc_14, loc_10, loc_30, out_edx), 0u);
+        (cvtdate(loc_2c, loc_28, loc_24, loc_20, loc_1c, loc_18, loc_14, loc_10, 0u, loc_34, loc_10, loc_30, out_edx), 0u);
     }
 L_103203d9:;
     if (((int32_t)g_103d2dec) >= ((int32_t)g_103d2dfc))

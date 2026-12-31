@@ -1,27 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10299340.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10299340 */
+#define XI_TYPED
 #include "sqsdAnisoNew_step_Init_10299340.h"
 #include "SqrdMaterial_Init_102a33b0.h"
 
-void sqsdAnisoNew_step_Init(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqsdAnisoNew_step_Init(struct o_10299340_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-*out_eax = (uint32_t)(0u);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0xf0005));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0x10299300u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0x10299310u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0x102993b0u));
-      (SqrdMaterial_Init(XI_CAST(uint32_t *, param_1 + 4u * (uint32_t)(5))), 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (76), (uint32_t)(1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (80), (uint32_t)(1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (100), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (96), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (88), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (104), (uint32_t)(0));
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = 0u;
+    param_1->f_0 = 0xf0005;
+    param_1->f_8 = (uintptr_t)c_10299300;
+    param_1->f_c = (uintptr_t)c_10299310;
+    param_1->f_10 = (uintptr_t)c_102993b0;
+    (SqrdMaterial_Init((struct o_102a33b0_0 *)(&param_1->p_14), &pnx_callee_eax, &pnx_callee_ecx), 0u);
+    param_1->f_4c = 1;
+    param_1->f_50 = 1;
+    param_1->f_64 = 0;
+    param_1->f_60 = 0;
+    param_1->f_58 = 0;
+    param_1->f_68 = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqsdAnisoNew_step_Init(a0, a1, a2, a3) sqsdAnisoNew_step_Init((struct o_10299340_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

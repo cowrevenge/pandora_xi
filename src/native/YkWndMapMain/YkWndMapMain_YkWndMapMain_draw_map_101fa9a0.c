@@ -13,7 +13,7 @@ void YkWndMapMain_YkWndMapMain_draw_map(struct YkWndMapMain *self, uint32_t in_e
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
 uint32_t t1;
     uint32_t t2;
@@ -21,7 +21,7 @@ uint32_t t1;
     uint32_t t4;
     ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (menu_cnqframe_fn_101eebd0(0u, XI_PTRP(struct menu_cnqframe *, self), in_ebp, in_ebx, in_edi, in_esi, in_fswx, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
+    t1 = (menu_cnqframe_fn_101eebd0(0u, XI_PTRP(struct menu_cnqframe *, self), in_ebp, in_ebx, in_edi, in_esi, in_fswx, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = (YkWndMapMain_OnDrawPrimitive(XI_PTRP(unsigned char *, self), 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);

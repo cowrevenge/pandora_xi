@@ -14,7 +14,7 @@
 extern uintptr_t CTkItemData_LoadItemDataNow_NOICON(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkItemData_LoadItemDataNow_NOICON(sp, ...) (CTkItemData_LoadItemDataNow_NOICON)(__VA_ARGS__)
 #endif
-uint32_t CTkItemData_LoadItemDataNow_NOICON_wrapper(struct o_10134ec0_0 *arg1, struct o_100eafc0_v8 *arg2, uintptr_t arg3, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
+uint32_t CTkItemData_LoadItemDataNow_NOICON_wrapper(struct o_100e5380_2 *arg1, struct o_100eafc0_v8 *arg2, uintptr_t arg3, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -29,7 +29,7 @@ uint32_t CTkItemData_LoadItemDataNow_NOICON_wrapper(struct o_10134ec0_0 *arg1, s
     uint32_t t4;
     *out_edx = in_edx;
     t1 = arg2->f_0;
-    t2 = CTkItemData_LoadItemDataNow_NOICON(-8, 0x0u, g_10621808, t1, in_edi, edx, in_esi, in_edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t2 = CTkItemData_LoadItemDataNow_NOICON(-12, 0x0u, (uintptr_t)g_10621808, t1, in_edi, edx, in_esi, in_edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t3 = (*out_edx);
     if (t2 != 0)
     {
@@ -51,4 +51,4 @@ L_10136090:;
 #undef CTkItemData_LoadItemDataNow_NOICON
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkItemData_LoadItemDataNow_NOICON_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) CTkItemData_LoadItemDataNow_NOICON_wrapper((struct o_10134ec0_0 *)(uintptr_t)(a0), (struct o_100eafc0_v8 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7)))
+#define CTkItemData_LoadItemDataNow_NOICON_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) CTkItemData_LoadItemDataNow_NOICON_wrapper((struct o_100e5380_2 *)(uintptr_t)(a0), (struct o_100eafc0_v8 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7)))

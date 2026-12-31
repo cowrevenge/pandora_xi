@@ -33,7 +33,7 @@ uint32_t eax;
     *out_ecx = arg4;
     *out_edx = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = gcCacheSubmitQueryByAuctionItem2_do_xiGetTime(0u, esi, 0u, 0u, arg1, 0u, 0u, 0u, 0u, arg3, arg4, arg5, 1u, in_df, in_ebp, in_ebx, in_edi, esi, in_ebp, in_edi, esi, (pnx_esp - 0x34u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = gcCacheSubmitQueryByAuctionItem2_do_xiGetTime(0u, arg1, 0u, 0u, 0u, 0u, arg3, arg4, arg5, 1u, esi, 0u, 0u, in_df, in_ebp, in_ebx, in_edi, esi, in_ebp, in_edi, esi, (pnx_sp0_src - 0x3cu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)

@@ -17,8 +17,8 @@ uintptr_t KaBuffData_do_c_str(struct o_10258820_0 *self, uint32_t eax, uint32_t 
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t ecx;
     ecx = (uintptr_t)(&self->a_4[0]);
-    *out_ecx = (uintptr_t)((struct o_1018d410_1 *)ecx);
-    *out_eax = (XiString_c_str((uintptr_t)((struct o_1018d410_1 *)ecx), out_eax), (*out_eax));
+    *out_ecx = (uintptr_t)((struct o_100964a0_v10 *)ecx);
+    *out_eax = (XiString_c_str((uintptr_t)((struct o_100964a0_v10 *)ecx), out_eax), (*out_eax));
     ecx = arg_0x4;
     *out_ecx = ecx;
     *out_eax = ((XI_AT(-8) XiString_Assign_cstr(ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx)), (*out_eax));

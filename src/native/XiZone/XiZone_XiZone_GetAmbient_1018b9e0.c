@@ -22,7 +22,7 @@ void XiZone_XiZone_GetAmbient(void *self, uintptr_t *arg1, uint32_t arg2, uintpt
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     void *eax;
     void *t1;
@@ -42,7 +42,7 @@ void XiZone_XiZone_GetAmbient(void *self, uintptr_t *arg1, uint32_t arg2, uintpt
             eax = self;
         }
     }
-    XiZone_fn_10188e00(-16, 0x0u, (uintptr_t)eax, (uintptr_t)arg1, arg2, in_fswx, in_esi, (uintptr_t)arg1, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    (XiZone_fn_10188e00(-16, 0x0u, (uintptr_t)eax, arg2, in_esi, in_fswx, in_esi, (uintptr_t)arg1, 0u, 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
     return;
 }
 

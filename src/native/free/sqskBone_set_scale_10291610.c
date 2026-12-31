@@ -9,7 +9,7 @@ void sqskBone_set_scale(uintptr_t arg_0x4, struct o_1026e110_1 *arg_0x8)
     uintptr_t arg1_mod = arg1 + 0x78u;
     struct o_1026e110_1 *arg2 = arg_0x8;
     arg_0x4 = arg1_mod;
-    (sq_vec3_copy((struct o_10274670_0 *)arg1_mod, (struct o_10274670_0 *)arg2), 0u);
+    (sq_vec3_copy((struct o_10274670_0 *)arg1_mod, (struct o_10274670_1 *)arg2), 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -8,12 +8,12 @@ void FsWordCompletion_CountEntries(struct o_101bb130_0 *arg1, uint32_t in_df, ui
     uint32_t af;
     uint32_t cf;
     uintptr_t eax;
-    uint32_t ebp;
+    uintptr_t ebp;
     uint32_t ebx;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
@@ -83,8 +83,8 @@ L_101bb13d:;
                     break;
                 }
             }
-            ebp = ebp + 1u;
-            esi = (esi + (~ecx)) + 8u;
+            ebp = (uint32_t)ebp + 1u;
+            esi = ((uint32_t)esi + (~ecx)) + 8u;
         }
     }
     ((struct o_101bb130_v1 *)edx)->f_0 = (uint8_t)((uint8_t)(((uint8_t)ebx) - 1u));

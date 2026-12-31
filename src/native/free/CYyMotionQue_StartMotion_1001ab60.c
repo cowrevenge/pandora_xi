@@ -49,7 +49,7 @@ uint32_t eax = 0u;
     {
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(YmResource_fn_10071060((struct YmResource *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
+    t2 = (uint32_t)(uintptr_t)(YmResource_fn_10071060((struct YmResource *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_sp0_src - 0x14u), (uint32_t *)(uintptr_t)(out_edx)));
         t3 = (*out_edx);
         if ((uint8_t)t2 == 0u)
         {
@@ -65,7 +65,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t6 = (YmResourceFile_fn_10072fb0(t5, &pnx_callee_eax), pnx_callee_eax);
             t7 = (*out_edx);
             pnx_esp = pnx_sp0_src - 0x20u;
-            t8 = MotionQueue_ApplyPolicy(0u, XI_CAST(unsigned char *, t7), t6, arg1, t4, loc_4, arg3, in_ebp, in_ebx, in_edi, t7, in_esi, in_sf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), loc_4, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t8 = MotionQueue_ApplyPolicy(0u, XI_CAST(unsigned char *, t6), arg3, arg1, t4, loc_4, t6, in_ebp, in_ebx, in_edi, t7, in_esi, in_sf, in_ebp, in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x24u), loc_4, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t9 = (*out_edx);
             eax = t8;
             edx = t9;

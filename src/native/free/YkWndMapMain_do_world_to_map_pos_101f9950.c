@@ -8,7 +8,7 @@ void YkWndMapMain_do_world_to_map_pos(unsigned char *self, uint32_t pnx_sp0_src,
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 /*
@@ -42,7 +42,7 @@ void YkWndMapMain_do_world_to_map_pos(unsigned char *self, uint32_t pnx_sp0_src,
     const uint32_t arg1_before = arg_0x8;
     const uint32_t self_field = xi_ld32(self + (252));
 
-    (YkWndMapMain_world_to_map_pos(XI_CAST(unsigned char *, (*out_ecx)), self_field, (uint32_t)(uintptr_t)(a1_addr), (uint32_t)(uintptr_t)(a2_addr), arg1_before, arg2_before, arg1_before, arg2_before, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+    (YkWndMapMain_world_to_map_pos(XI_CAST(unsigned char *, (*out_ecx)), self_field, (uint32_t)(uintptr_t)(a1_addr), (uint32_t)(uintptr_t)(a2_addr), arg1_before, arg2_before, arg1_before, arg2_before, pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
 
     /*
      * After FUN_101f7570 returns, the original reloads the six stack arguments

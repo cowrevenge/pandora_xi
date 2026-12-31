@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiActor_fn_100852d0_100852d0.h"
 
-void XiActor_fn_100852d0(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_esi, struct o_100852d0_4 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t XiActor_fn_100852d0(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_esi, struct o_100852d0_4 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -48,7 +48,7 @@ E_100852db:;
     *out_eax = ((struct o_100852d0_v8 *)esi)->f_0;
     *out_edx = edx;
     t1 = ((struct o_100852d0_v8 *)esi)->f_0;
-    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_100852d0_v11 *)t1)->f_180, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100852d0_v8 *)esi));
+    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_100817f0_v154 *)t1)->f_180, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100852d0_v8 *)esi));
     t3 = (*out_edx);
     if (((struct o_100852d0_v8 *)esi)->f_54 != 0)
     {
@@ -60,10 +60,10 @@ E_100852db:;
 L_100852ec:;
 E_100852ec:;
     *out_esi = in_esi;
-    return;
+    return eax;
 }
 
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_fn_100852d0(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) XiActor_fn_100852d0(((a0) == 0x100852dbu ? 1u : (a0) == 0x100852ecu ? 2u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_100852d0_4 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define XiActor_fn_100852d0(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) XiActor_fn_100852d0(((a0) == 0x100852dbu ? 1u : (a0) == 0x100852ecu ? 2u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_100852d0_4 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

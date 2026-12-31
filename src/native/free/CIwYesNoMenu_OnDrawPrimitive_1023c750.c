@@ -8,7 +8,7 @@
 #include "IwMenu_DrawMessageText_1023c040.h"
 #include "fn_10312031_10312031.h"
 
-void CIwYesNoMenu_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CIwYesNoMenu_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -670,7 +670,7 @@ E_1023cc66:
     case 0x1023cfb4u: goto L_1023cfb4;
     default: XI_TRAP(0x1023cc66u, "switch");
     }
-    return;
+    return 0;
 L_1023cc6d: ;
 E_1023cc6d:
     if (xi_ld32(self + (24)) != 4u)
@@ -714,7 +714,7 @@ E_1023cce3:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t167;
-    return;
+    return t166;
 L_1023cc7d: ;
 E_1023cc7d:
     if (eax != 5u) goto L_1023cc8f;
@@ -756,7 +756,7 @@ E_1023cc94:
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t161;
-    return;
+    return t160;
 L_1023ccd2: ;
 E_1023ccd2:
     if (eax != 0xdu)
@@ -965,7 +965,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x89cu);
     *out_edi = xi_ld32(pnx_sp0 + (-2204));
     *out_ebp = xi_ld32(pnx_sp0 + (-2196));
     *out_edx = t169;
-    return;
+    return t168;
 L_1023cd57: ;
 E_1023cd57:
     if (eax != 0xcu)
@@ -1058,7 +1058,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x89cu);
     *out_edi = xi_ld32(pnx_sp0 + (-2204));
     *out_ebp = xi_ld32(pnx_sp0 + (-2196));
     *out_edx = t155;
-    return;
+    return t154;
 L_1023cf28: ;
 E_1023cf28:
     ebx = 0u;
@@ -1136,7 +1136,7 @@ E_1023cfa9:
     *out_edi = xi_ld32(pnx_sp0 + (-2204));
     *out_ebp = xi_ld32(pnx_sp0 + (-2196));
     *out_edx = edx;
-    return;
+    return eax;
 L_1023cfb4: ;
 E_1023cfb4:
     ebx = 0u;
@@ -1218,5 +1218,5 @@ E_1023d031:
     *out_edi = loc_89c;
     *out_ebp = loc_894;
     *out_edx = edx;
-    return;
+    return eax;
 }

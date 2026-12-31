@@ -3,7 +3,7 @@
 #include "x3d_D3DXMatrixScaling_102fd83e.h"
 #include "pnx_simd.h"
 
-void x3d_D3DXMatrixScaling(uint32_t arg1, uint32_t eax, uint32_t pnx_sp0_src)
+uint32_t x3d_D3DXMatrixScaling(uint32_t arg1, uint32_t eax, uint32_t pnx_sp0_src)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -27,5 +27,5 @@ void x3d_D3DXMatrixScaling(uint32_t arg1, uint32_t eax, uint32_t pnx_sp0_src)
     { /* movq qword ptr [eax + 0x28], mm4 */ uint32_t A = arg1 + 0x28u; xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[4])); }
     { /* movq qword ptr [eax + 0x38], mm1 */ uint32_t A = arg1 + 0x38u; xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[1])); }
     { /* femms  */  }
-    return;
+    return arg1;
 }

@@ -8,7 +8,7 @@
 
 void YmSoundElem_SetBaseVolume(void *self, uint32_t in_edx, uint32_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uint32_t t1;
     void *t10;
@@ -25,22 +25,22 @@ void YmSoundElem_SetBaseVolume(void *self, uint32_t in_edx, uint32_t arg_0x4, ui
     *out_eax = t1;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t2 = (YmSoundElem__SetZoneVolume(((void *)(*out_ecx)), 0x3f800000u, 0u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, out_edx), (*out_eax));
+    t2 = YmSoundElem__SetZoneVolume(((void *)(*out_ecx)), 0x3f800000u, 0u, 0x3f800000u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, out_edx);
     t3 = (*out_ecx);
     t4 = ((void *)(*out_edx));
     *out_ecx = t3;
     *out_edx = (uintptr_t)t4;
-    t5 = (YmSoundElem__SetEffectVolume(0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t5 = (YmSoundElem__SetEffectVolume(0x3f800000u, pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t6 = (*out_ecx);
     t7 = ((void *)(*out_edx));
     *out_ecx = t6;
     *out_edx = (uintptr_t)t7;
-    t8 = (YmSoundElem__SetSystemVolume(0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t8 = (YmSoundElem__SetSystemVolume(0x3f800000u, pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t9 = (*out_ecx);
     t10 = ((void *)(*out_edx));
     arg_0x4 = 0x3f800000u;
     *out_edx = (uintptr_t)t10;
-    YmSoundElem_fn_100360f0(t10, t9, (uintptr_t)t10, 0u, arg_0x4, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
+    YmSoundElem_fn_100360f0(t10, t9, (uintptr_t)t10, 0u, arg_0x4, pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
     return;
     return;
 }

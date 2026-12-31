@@ -3,7 +3,7 @@
 #include "GNString_Empty_101094d0.h"
 #include "GNString_set__rec_const_10109100.h"
 
-void GNString_Empty(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t GNString_Empty(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
@@ -66,7 +66,7 @@ E_101094f1:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_101094f6: ;
 E_101094f6:
     if (esi == 0u) goto L_101094ea;
@@ -95,7 +95,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t8;
-    return;
+    return t7;
 L_10109524: ;
 E_10109524:
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) == 0u)
@@ -109,5 +109,5 @@ E_1010952b:
     xi_st8(XI_PTR(unsigned char *, eax) + (0), (uint8_t)(0u));
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return;
+    return eax;
 }

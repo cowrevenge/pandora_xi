@@ -13,7 +13,7 @@ void YkWndItemSubA_close_owner_menu(uint32_t pnx_sp0_src, uint32_t *out_eax, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CTkMenuMng_CTkMenuMng_CloseDrawMenu(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106634bcu))) + (8)), 1, 1, 0, 0, (XI_GLOBAL(uint32_t, 0x106634bcu)), (*out_edx), (pnx_esp - 0x18u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    CTkMenuMng_CTkMenuMng_CloseDrawMenu(XI_CAST(struct CTkMenuMng *, 274864184u), 0, 0, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106634bcu))) + (8)), 1, 1, (XI_GLOBAL(uint32_t, 0x106634bcu)), (*out_edx), (pnx_esp - 0x18u), out_eax, &pnx_callee_ecx, out_edx);
       return;
 /* COW_LIFTED END */
 }

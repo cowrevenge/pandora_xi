@@ -3,7 +3,7 @@
 #include "sse_D3DXMatrixShadow_102fa160.h"
 #include "pnx_simd.h"
 
-void sse_D3DXMatrixShadow(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t edx, uint32_t *out_edx)
+uint32_t sse_D3DXMatrixShadow(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t edx, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
@@ -130,5 +130,5 @@ unsigned af;
         { /* movaps xmmword ptr [eax + 0x30], xmm2 */ uint32_t A = arg1 + 0x30u; pnx_st128(A, pnx_xmm[2]); }
     }
     *out_edx = arg2;
-    return;
+    return arg1;
 }

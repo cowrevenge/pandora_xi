@@ -28,7 +28,7 @@ uint32_t gcItemDebugMakeSet(void *self, uint32_t arg1, uint32_t arg2, uint32_t i
     }
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x38u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x38u, out_eax, out_ecx, out_edx, 0x38u, 0x38u, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x38u, out_eax, out_ecx, out_edx, 0x38u, 0u, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0)

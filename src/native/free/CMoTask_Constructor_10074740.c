@@ -24,10 +24,10 @@ uint32_t eax;
         eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047d13du));
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((YmTask_fn_100748f0((struct YmTask *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)(YmTask_fn_100748f0((struct YmTask *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, (uint32_t *)(uintptr_t)(out_edx)));
         t2 = (*out_edx);
         *out_edx = t2;
-        (YmTask_fn_100749f0((uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        (YmTask_fn_100749f0((uint32_t)(uintptr_t)(self), (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t3 = (*out_edx);
         edx = t3;
     }

@@ -3,14 +3,8 @@
 #include "menu_shape_sheet_add_10120290.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkMenuMng_fn_10126480_10126480.h"
-
-/* not converted yet: menu_shape_sheet_add_step_ClearWords */
-#ifdef XI_JUDGE32
 #include "menu_shape_sheet_add_step_ClearWords_1011dfc0.h"
-#define menu_shape_sheet_add_step_ClearWords(a0, a1, a2, a3, a4) (menu_shape_sheet_add_step_ClearWords)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-extern void menu_shape_sheet_add_step_ClearWords(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
+
 /* not converted yet: menu_shape_sheet_create */
 #ifdef XI_JUDGE32
 #include "menu_shape_sheet_create_1011e0b0.h"
@@ -31,40 +25,39 @@ void menu_shape_sheet_add(struct o_10120290_0 *self, uintptr_t arg1, uint32_t in
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_10003710_v53 *eax;
-    uintptr_t edx;
-    void *esi;
-    struct o_10003710_v53 *t1;
-    uintptr_t t2;
-    void *t3;
-    uintptr_t t4;
-    uintptr_t t5;
-    uintptr_t t6;
-    t1 = ((struct o_10003710_v53 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(0x40u), out_eax, &pnx_callee_ecx, out_edx)));
-    t2 = (*out_edx);
+    struct o_10120290_t3 *eax;
+    uint32_t edx;
+    struct o_10120290_t3 *esi;
+    struct o_10120290_t3 *t1;
+    uint32_t t2;
+    struct o_10120290_t3 *t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    t1 = ((struct o_10120290_t3 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(0x40u), out_eax, &pnx_callee_ecx, out_edx)));
+    t2 = (uint32_t)(*out_edx);
     if (t1 != 0)
     {
         eax = t1;
         edx = t2;
         *out_eax = (uintptr_t)eax;
         *out_edx = edx;
-        t3 = (menu_shape_sheet_add_step_ClearWords((uintptr_t)eax, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((void *)(*out_eax)));
-        t4 = (*out_edx);
+        t3 = (menu_shape_sheet_add_step_ClearWords((struct o_1011dfc0_0 *)eax, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_10120290_t3 *)(*out_eax)));
+        t4 = (uint32_t)(*out_edx);
         if (t3 != 0)
         {
             edx = t4;
             esi = t3;
             *out_eax = arg1;
             *out_edx = edx;
-            t5 = menu_shape_sheet_create(-16, 0x0u, (uintptr_t)esi, arg1, in_ebp, in_ebx, in_edi, edx, (uintptr_t)esi, in_ebp, in_ebx, in_edi, (uintptr_t)esi, arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-            t6 = (*out_edx);
+            t5 = ((uint32_t)menu_shape_sheet_create(-16, 0x0u, (uintptr_t)esi, arg1, in_ebp, in_ebx, in_edi, edx, (uintptr_t)esi, in_ebp, in_ebx, in_edi, (uintptr_t)esi, arg1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t6 = (uint32_t)(*out_edx);
             ((XI_AT(-16) CTkMenuMng_fn_10126480((struct o_10126480_0 *)self, (uintptr_t)esi, out_edx)), 0u);
         }
     }
     return;
 }
 
-#undef menu_shape_sheet_add_step_ClearWords
 #undef menu_shape_sheet_create
 
 /* the judge's shim includes this file and calls it with 32-bit words */

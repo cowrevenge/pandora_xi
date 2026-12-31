@@ -17,7 +17,7 @@ void FsCandidateMenu_dtor(uint32_t param_1, uint32_t esi, uint32_t pnx_sp0_src, 
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103368f0u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0));
-      *out_eax = (FsCandidateMenu_dtor_items(XI_CAST(unsigned char *, param_1 + 4u * (uint32_t)(6)), (*out_eax), (*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+      *out_eax = (FsCandidateMenu_dtor_items(XI_CAST(unsigned char *, param_1 + 4u * (uint32_t)(6)), (*out_eax), (*out_edx), (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10333360u));
       { uint32_t v = arg_0x0; pnx_esp = pnx_sp0_src - 0x0u; *out_esi = v; } /* pop esi */
       (CTkObject_dtor(), 0u);

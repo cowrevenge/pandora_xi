@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void item_global_state_small(uint32_t *out_edx);
+uint32_t item_global_state_small(uint32_t *out_edx);

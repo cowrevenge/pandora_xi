@@ -7,6 +7,10 @@
 
 uint32_t atrac3_enc_qmf_analysis_sse(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t ecx, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
@@ -272,7 +276,7 @@ E_102cab4b:
             xi_st32(pnx_sp0 + (-204), (uint32_t)(t19));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc0u);
 
-            (atrac3_bitwriter_put_bits_24(t19, edi, t16), 0u);
+            (atrac3_bitwriter_put_bits_24(t19, edi, t16, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 E_102cab7e:
             t20 = xi_ld32(XI_PTR(unsigned char *, arg1) + (2904));
             xi_st32(pnx_sp0 + (-208), (uint32_t)(t20));
@@ -287,7 +291,7 @@ E_102cab7e:
             xi_st32(pnx_sp0 + (-216), (uint32_t)(t25));
             pnx_esp = pnx_sp0_src - 0xccu;
 
-            (atrac3_bitwriter_put_bits_24(t25, t21, t20), 0u);
+            (atrac3_bitwriter_put_bits_24(t25, t21, t20, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             edi = t21;
 E_102cabc3:
             t26 = xi_ld32(XI_PTR(unsigned char *, arg1) + (2904));
@@ -303,7 +307,7 @@ E_102cabc3:
             xi_st32(pnx_sp0 + (-228), (uint32_t)(t31));
             pnx_esp = pnx_sp0_src - 0xd8u;
 
-            (atrac3_bitwriter_put_bits_24(t31, t27, t26), 0u);
+            (atrac3_bitwriter_put_bits_24(t31, t27, t26, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             edi = t27;
 E_102cac08:
             t32 = xi_ld32(XI_PTR(unsigned char *, arg1) + (2904));
@@ -319,7 +323,7 @@ E_102cac08:
             xi_st32(pnx_sp0 + (-240), (uint32_t)(t37));
             pnx_esp = pnx_sp0_src - 0xe4u;
 
-            (atrac3_bitwriter_put_bits_24(t37, t33, t32), 0u);
+            (atrac3_bitwriter_put_bits_24(t37, t33, t32, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             edi = t33;
 E_102cac4d:
             edi = edi + xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-176))) + (0)) + xi_ld32(XI_PTR(unsigned char *, esi + xi_ld32(pnx_sp0 + (-116)) * 8u + 4u));
@@ -352,7 +356,7 @@ E_102caa9e:
             xi_st32(pnx_sp0 + (-204), (uint32_t)(t15));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc0u);
 
-            (atrac3_bitwriter_put_bits_32(t15, edi, t14), 0u);
+            (atrac3_bitwriter_put_bits_32(t15, edi, t14, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 E_102cab33:
             edi = edi + xi_ld32(pnx_sp0 + (-172)) + xi_ld32(XI_PTR(unsigned char *, esi + xi_ld32(pnx_sp0 + (-164)) * 8u + 4u));
         }
@@ -474,7 +478,7 @@ E_102cad87:
             xi_st32(pnx_sp0 + (-204), (uint32_t)(t59));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc0u);
 
-            (atrac3_bitwriter_put_bits_32(t59, edi, t58), 0u);
+            (atrac3_bitwriter_put_bits_32(t59, edi, t58, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 E_102cae65:
             t60 = xi_ld32(pnx_sp0 + (-100)) + xi_ld32(pnx_sp0 + (-104)) * 4u;
             xi_st32(pnx_sp0 + (-160), (uint32_t)(t60));
@@ -498,7 +502,7 @@ E_102cae65:
             xi_st32(pnx_sp0 + (-216), (uint32_t)(t70));
             pnx_esp = pnx_sp0_src - 0xccu;
 
-            (atrac3_bitwriter_put_bits_32(t70, t69, t68), 0u);
+            (atrac3_bitwriter_put_bits_32(t70, t69, t68, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             edi = t69;
 E_102caf06:
             t71 = xi_ld32(pnx_sp0 + (-152)) + 0x40u;
@@ -607,7 +611,7 @@ E_102caf51:
     xi_st32(pnx_sp0 + (-204), (uint32_t)(t79));
     pnx_esp = pnx_sp0_src - 0xc0u;
 
-    (atrac3_bitwriter_put_bits_24(t79, edi, t73), 0u);
+    (atrac3_bitwriter_put_bits_24(t79, edi, t73, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 E_102cafc9:
     t80 = xi_ld32(XI_PTR(unsigned char *, arg1) + (2904));
     xi_st32(pnx_sp0 + (-208), (uint32_t)(t80));
@@ -620,7 +624,7 @@ E_102cafc9:
     xi_st32(pnx_sp0 + (-216), (uint32_t)(t84));
     pnx_esp = pnx_sp0_src - 0xccu;
 
-    (atrac3_bitwriter_put_bits_24(t84, t81, t80), 0u);
+    (atrac3_bitwriter_put_bits_24(t84, t81, t80, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     edi = t81;
 E_102cb006:
     t85 = xi_ld32(XI_PTR(unsigned char *, arg1) + (2904));
@@ -634,7 +638,7 @@ E_102cb006:
     xi_st32(pnx_sp0 + (-228), (uint32_t)(t89));
     pnx_esp = pnx_sp0_src - 0xd8u;
 
-    (atrac3_bitwriter_put_bits_24(t89, t86, t85), 0u);
+    (atrac3_bitwriter_put_bits_24(t89, t86, t85, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     edi = t86;
 E_102cb043:
     t90 = xi_ld32(XI_PTR(unsigned char *, arg1) + (2904));
@@ -648,7 +652,7 @@ E_102cb043:
     xi_st32(pnx_sp0 + (-240), (uint32_t)(t94));
     pnx_esp = pnx_sp0_src - 0xe4u;
 
-    (atrac3_bitwriter_put_bits_24(t94, t91, t90), 0u);
+    (atrac3_bitwriter_put_bits_24(t94, t91, t90, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     edi = t91;
 E_102cb080:
     t95 = xi_ld32(XI_PTR(unsigned char *, arg1) + (2904));
@@ -662,7 +666,7 @@ E_102cb080:
     xi_st32(pnx_sp0 + (-252), (uint32_t)(t99));
     pnx_esp = pnx_sp0_src - 0xf0u;
 
-    (atrac3_bitwriter_put_bits_24(t99, t96, t95), 0u);
+    (atrac3_bitwriter_put_bits_24(t99, t96, t95, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     edi = t96;
 E_102cb0c3:
     t100 = xi_ld32(XI_PTR(unsigned char *, arg1) + (2904));
@@ -676,7 +680,7 @@ E_102cb0c3:
     xi_st32(pnx_sp0 + (-264), (uint32_t)(t104));
     pnx_esp = pnx_sp0_src - 0xfcu;
 
-    (atrac3_bitwriter_put_bits_24(t104, t101, t100), 0u);
+    (atrac3_bitwriter_put_bits_24(t104, t101, t100, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     edi = t101;
 E_102cb109:
     t105 = xi_ld32(XI_PTR(unsigned char *, arg1) + (2904));
@@ -690,7 +694,7 @@ E_102cb109:
     xi_st32(pnx_sp0 + (-204), (uint32_t)(t109));
     pnx_esp = pnx_sp0_src - 0xc0u;
 
-    (atrac3_bitwriter_put_bits_24(t109, t106, t105), 0u);
+    (atrac3_bitwriter_put_bits_24(t109, t106, t105, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     edi = t106;
 E_102cb14c:
     t110 = xi_ld32(XI_PTR(unsigned char *, arg1) + (2904));
@@ -704,7 +708,7 @@ E_102cb14c:
     xi_st32(pnx_sp0 + (-216), (uint32_t)(t114));
     pnx_esp = pnx_sp0_src - 0xccu;
 
-    (atrac3_bitwriter_put_bits_24(t114, t111, t110), 0u);
+    (atrac3_bitwriter_put_bits_24(t114, t111, t110, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     edi = t111;
 E_102cb189:
     t115 = xi_ld32(pnx_sp0 + (-152)) + 0x40u;

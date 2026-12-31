@@ -8,7 +8,7 @@ void FsKeyboardConfigMenuInterface_HardkeyInputs(struct o_10198370_0 *param_1, u
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t uVar1;
     uVar1 = (config_get_value(0x92, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-    param_1->a_1c[5].a_0[0].f_0 = uVar1;
+    param_1->a_1c[5] = uVar1;
     *out_eax = 0x12;
     return;
 }

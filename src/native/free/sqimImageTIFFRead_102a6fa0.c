@@ -330,7 +330,7 @@ E_102a6ffd:
 ;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-62));
     pnx_esp = pnx_sp0_src - 0x54u;
-    t13 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 2u, 3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-62)), in_df, (uint32_t)(uintptr_t)(edi), t12, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t13 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-62)), esi, 2u, 3u, in_df, (uint32_t)(uintptr_t)(edi), t12, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t14 = (*out_edx);
     xi_st32(pnx_sp0 + (-116), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
     xi_st32(pnx_sp0 + (-120), (uint32_t)(3u));
@@ -338,7 +338,7 @@ E_102a6ffd:
     xi_st32(pnx_sp0 + (-128), (uint32_t)(esi));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
     pnx_esp = pnx_sp0_src - 0x64u;
-    t15 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 2u, 3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), in_df, (uint32_t)(uintptr_t)(edi), t14, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t15 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), esi, 2u, 3u, in_df, (uint32_t)(uintptr_t)(edi), t14, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     xi_st32(pnx_sp0 + (-132), (uint32_t)(0x109a286cu));
@@ -347,7 +347,7 @@ E_102a6ffd:
     xi_st32(pnx_sp0 + (-144), (uint32_t)(esi));
     *out_ecx = t16;
     pnx_esp = pnx_sp0_src - 0x74u;
-    t18 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 4u, 4u, 0x109a286cu, in_df, (uint32_t)(uintptr_t)(edi), t17, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t18 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), 0x109a286cu, esi, 4u, 4u, in_df, (uint32_t)(uintptr_t)(edi), t17, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t19 = (*out_ecx);
     xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(3u));
@@ -355,7 +355,7 @@ E_102a6ffd:
     xi_st32(pnx_sp0 + (-96), (uint32_t)(esi));
     *out_ecx = t19;
     pnx_esp = pnx_sp0_src - 0x44u;
-    t20 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 2u, 3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), in_df, (uint32_t)(uintptr_t)(edi), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t20 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), esi, 2u, 3u, in_df, (uint32_t)(uintptr_t)(edi), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     if (xi_ld16(pnx_sp0 + (-64)) == 0x2au)
@@ -699,7 +699,7 @@ E_102a72ab:
     *out_eax = t76;
     *out_edx = t74;
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t77 = sqMemPoolAlloc(0u, 1u, t76, 0x103be434u, 0x105u, in_df, ebp, ebx, (uint32_t)(uintptr_t)(edi), esi, (uint32_t)(uintptr_t)(edi), esi, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t77 = sqMemPoolAlloc(0u, 0x105u, 1u, t76, 0x103be434u, in_df, ebp, ebx, (uint32_t)(uintptr_t)(edi), esi, (uint32_t)(uintptr_t)(edi), esi, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t78 = (*out_edx);
     t79 = xi_ld32(pnx_sp0 + (-40));
     xi_st32(XI_PTR(unsigned char *, arg1) + (40), (uint32_t)(t77));

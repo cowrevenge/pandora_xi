@@ -20,7 +20,7 @@ void StAvatar_SetStateTeardown(uint32_t param_1, uint32_t param_2, uint32_t para
         xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(param_2));
         xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(param_3));
         if ((xi_ld8(XI_PTR(unsigned char *, param_1) + (4)) & 4) != 0) {
-          StAvatar_Teardown(0u, 0u, 0x10669158u, param_2, param_3, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 0x10669158u, param_2, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+          StAvatar_Teardown(0u, param_3, 0x10669158u, in_edi, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 0u, param_2, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         }
       }
       return;

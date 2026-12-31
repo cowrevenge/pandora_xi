@@ -14,7 +14,7 @@
 extern uintptr_t fn_103134c6(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define fn_103134c6(sp, ...) (fn_103134c6)(__VA_ARGS__)
 #endif
-void CMoProcessor_fn_1006e020(uintptr_t self, struct o_10003710_v53 *arg1, uint32_t in_df, uint32_t in_edx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uintptr_t CMoProcessor_fn_1006e020(uintptr_t self, struct o_10001e70_v183 *arg1, uint32_t in_df, uint32_t in_edx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -72,10 +72,10 @@ void CMoProcessor_fn_1006e020(uintptr_t self, struct o_10003710_v53 *arg1, uint3
         ecx--;
     }
     *out_edx = (uint32_t)edx;
-    return;
+    return (uintptr_t)arg1;
 }
 
 #undef fn_103134c6
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoProcessor_fn_1006e020(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a4) CMoProcessor_fn_1006e020((uintptr_t)(uintptr_t)(a0), (struct o_10003710_v53 *)(uintptr_t)(a1), (a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9)))
+#define CMoProcessor_fn_1006e020(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a4) CMoProcessor_fn_1006e020((uintptr_t)(uintptr_t)(a0), (struct o_10001e70_v183 *)(uintptr_t)(a1), (a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9))))

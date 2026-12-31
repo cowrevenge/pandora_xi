@@ -80,7 +80,7 @@ extern void sqgxShadowStencilEnable(uint32_t, uintptr_t, uintptr_t, uintptr_t, u
 extern uintptr_t sqsdShaderNewByType(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqsdShaderNewByType(sp, ...) (sqsdShaderNewByType)(__VA_ARGS__)
 #endif
-void Sqgx_do_sqsdShaderNewByType(uint32_t pnx_entry, struct o_102a2b30_1 *arg1, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, struct o_102a2b30_5 *machine_esi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t Sqgx_do_sqsdShaderNewByType(uint32_t pnx_entry, struct o_102a2b30_1 *arg1, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, struct o_102a2b30_5 *machine_esi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -138,7 +138,7 @@ void Sqgx_do_sqsdShaderNewByType(uint32_t pnx_entry, struct o_102a2b30_1 *arg1, 
     uintptr_t t46;
     uintptr_t t47;
     uintptr_t t48;
-    struct o_102a2b30_v153 *t49;
+    struct o_102a2b30_v152 *t49;
     void *t5;
     struct o_102a2b30_v40 *t50;
     uintptr_t t51;
@@ -203,7 +203,7 @@ E_102a2b30:;
     *out_ecx = arg3 * 0x30u;
     *out_edx = (uintptr_t)arg1->f_40;
     t11 = (uintptr_t)arg1->f_40;
-    t12 = (SqPlanarShadow_do_SetCurrentIndex(-72, (uintptr_t)arg1, t10, t10, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+    t12 = (SqPlanarShadow_do_SetCurrentIndex(-72, (uintptr_t)arg1, 0u, t10, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     *out_ecx = t13;
@@ -253,7 +253,7 @@ E_102a2b30:;
 E_102a2bb3:;
     *out_eax = (Sqgx_do_sqsdShaderNewByType_inner_step(0u, 0u, 0u), 0u);
     t29 = arg1->f_18 + (arg1->f_1c * 0xcu);
-    t30 = (uintptr_t)((struct o_102a2b30_v112 *)esi)->f_18;
+    t30 = (uintptr_t)((struct o_102a2b30_v111 *)esi)->f_18;
     *out_eax = arg1->f_18;
     *out_ecx = t29;
     *out_edx = t30;
@@ -281,20 +281,20 @@ E_102a2bb3:;
     t45 = ((void *)(*out_ecx));
     t46 = (*out_edx);
     *out_ecx = (uintptr_t)t45;
-    *out_eax = (sqgxShadowStencilEnable(-60, 0x0u, 0u, (uint32_t)(*out_eax), t46, (uintptr_t)((struct o_102a2b30_v112 *)esi), out_ecx, out_edx), 0u);
+    *out_eax = (sqgxShadowStencilEnable(-60, 0x0u, 0u, (uint32_t)(*out_eax), t46, (uintptr_t)((struct o_102a2b30_v111 *)esi), out_ecx, out_edx), 0u);
     t47 = (uintptr_t)((void *)(*out_ecx));
     t48 = (*out_edx);
-    t49 = ((struct o_102a2b30_v112 *)esi)->f_18;
+    t49 = ((struct o_102a2b30_v111 *)esi)->f_18;
     *out_eax = (uintptr_t)t49;
     *out_edx = t48;
-    t50 = ((struct o_102a2b30_v40 *)sqsdShaderNewByType(-64, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)t49, eax, edx, (uintptr_t)((struct o_102a2b30_v112 *)esi), out_ecx, out_edx, &pnx_callee_esi));
+    t50 = ((struct o_102a2b30_v40 *)sqsdShaderNewByType(-64, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)t49, eax, edx, (uintptr_t)((struct o_102a2b30_v111 *)esi), out_ecx, out_edx, &pnx_callee_esi));
     t51 = (*out_edx);
     t52 = arg_0x8;
     t50->f_20 = t52;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t51;
-    return;
+    return (uintptr_t)t50;
 }
 
 #undef Sqgx_do_sqsdShaderNewByType_inner_step
@@ -310,4 +310,4 @@ E_102a2bb3:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Sqgx_do_sqsdShaderNewByType(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a6) Sqgx_do_sqsdShaderNewByType(((a0) == 0x102a2b9fu ? 1u : (a0) == 0x102a2ba6u ? 2u : (a0) == 0x102a2bb3u ? 3u : 0u), (struct o_102a2b30_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_102a2b30_5 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define Sqgx_do_sqsdShaderNewByType(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a6) Sqgx_do_sqsdShaderNewByType(((a0) == 0x102a2b9fu ? 1u : (a0) == 0x102a2ba6u ? 2u : (a0) == 0x102a2bb3u ? 3u : 0u), (struct o_102a2b30_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_102a2b30_5 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

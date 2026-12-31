@@ -22,8 +22,8 @@ void TargetMenu_FindActiveCommand(uintptr_t param_1, uintptr_t *out_eax, uintptr
     uintptr_t pnx_callee_edx = 0u;
     uint32_t iVar1;
     char cVar2;
-    iVar1 = ((struct o_101587b0_0 *)param_1)->f_c;
-    while ((iVar1 != 0) && (cVar2 = CTkInputCtrl_fn_10123a70(-20, ((struct o_101587b0_v2 *)param_1)->f_0, ((struct o_101587b0_v2 *)param_1)->f_4, ((struct o_101587b0_v2 *)param_1)->f_8, (*out_edx), ((struct o_101587b0_v2 *)param_1)->f_4, 0xffffffff, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), cVar2 != '\x01'))
+    iVar1 = ((struct o_101587b0_0 *)param_1)->a_0[0].f_c;
+    while ((iVar1 != 0) && (cVar2 = CTkInputCtrl_fn_10123a70(-24, ((struct o_101587b0_v2 *)param_1)->f_8, (*out_eax), ((struct o_101587b0_v2 *)param_1)->f_8, (*out_edx), ((struct o_101587b0_v2 *)param_1)->f_4, 0xffffffff, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), cVar2 != '\x01'))
     {
         iVar1 = ((struct o_101587b0_v2 *)param_1)[1].f_c;
         param_1 = (uintptr_t)((((struct o_101587b0_v2 *)param_1) + (1)));

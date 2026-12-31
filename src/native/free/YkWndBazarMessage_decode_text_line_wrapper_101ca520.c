@@ -47,7 +47,7 @@ unsigned af;
 L_101ca53e: ;
     *out_eax = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = YkWndBazarMessage_decode_text_line(XI_CAST(unsigned char *, arg2 + esi), arg1, arg2 + esi, arg3, 0u, esi, (pnx_esp - 0x10u), arg1, arg2 + esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t2 = YkWndBazarMessage_decode_text_line(XI_CAST(unsigned char *, arg2 + esi), arg3, arg2 + esi, arg3, 0u, esi, (pnx_sp0_src - 0x20u), arg1, arg2 + esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     if ((int32_t)(esi + t2) < (int32_t)edi)
     {
         ebx = ebx + 1u;

@@ -21,14 +21,14 @@ uintptr_t YkWndItemCtrlEquip_OnActive(struct o_10131640_0 *self, uint32_t in_edx
     }
     t1 = g_1057876c;
     arg_0x4 = 1u;
-    t2 = ((struct o_1007a600_v18 *)t1)->f_74;
-    ((struct o_1007a600_v18 *)t1)->f_74 = (uint8_t)((uint8_t)(t2 | 1u));
+    t2 = ((struct o_10079810_v26 *)t1)->f_74;
+    ((struct o_10079810_v26 *)t1)->f_74 = (uint8_t)((uint8_t)(t2 | 1u));
     *out_edx = ((in_edx & 0xffffff00u) | t2) | 1u;
     (void)XI_CALL_AT(0, (uintptr_t)self->f_0->f_4c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self->f_0, (uintptr_t)self, (uintptr_t)((uint32_t)((uint32_t)(((in_edx & 0xffffff00u) | t2) | 1u))));
     return (uint32_t)eax;
 L_1013166c:;
     t3 = g_1057876c;
-    ((struct o_1007a600_v18 *)t3)->f_74 = (uint8_t)(((struct o_1007a600_v18 *)t3)->f_74 & 0xfeu);
+    ((struct o_10079810_v26 *)t3)->f_74 = (uint8_t)(((struct o_10079810_v26 *)t3)->f_74 & 0xfeu);
     eax = t3;
 L_10131675:;
     return eax;

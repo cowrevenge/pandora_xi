@@ -20,7 +20,7 @@ void YmGetMem_FUi8MEM_MODEPc_wrapper(uint32_t param_1, uintptr_t *out_eax, uintp
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = param_1;
     uint32_t *iVar1;
-    iVar1 = ((uint32_t *)Mem_AllocFromArea(-16, (*out_eax), 4u, 4u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx));
+    iVar1 = ((uint32_t *)Mem_AllocFromArea(-16, (*out_ecx), (*out_eax), 4u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx));
     iVar1[-2] = (uint32_t)(iVar1[-2] | 2);
     return;
 }

@@ -6,7 +6,7 @@
 
 void free_raise_exc_1031f957(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
@@ -222,7 +222,7 @@ E_1031f9d4:
     xi_st32(XI_PTR(unsigned char *, t19) + (8), (uint32_t)(t18));
     *out_eax = t19;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t21 = free_statfp_1031ff23(t18, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    t21 = free_statfp_1031ff23(t18, 0u, 0u, 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u);
     eax = t21;
     esi = t14;
 E_1031fa52:
@@ -316,7 +316,7 @@ E_1031fb04:
     xi_stf64(XI_PTR(unsigned char *, t38) + (64), (double)(d39));
     *out_edx = t31 & 0xfffe001fu;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    free_clrfp_1031ff31(t36, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
+    free_clrfp_1031ff31(t36, 0u, 0u, 0u, 0u, pnx_callee_st, &pnx_callee_top, 0u);
     t40 = (*out_ecx);
     t41 = (*out_edx);
     ecx = t40;

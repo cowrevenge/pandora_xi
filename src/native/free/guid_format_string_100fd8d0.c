@@ -24,7 +24,7 @@ void guid_format_string(uintptr_t param_1, uint32_t param_2, uintptr_t in_ebp, u
     *out_edx = 0u;
     *out_ecx = 0u;
     uint32_t iVar1;
-    iVar1 = ((uint32_t)fn_10312031(-40, 0x0u, param_1, (uintptr_t)(&g_10362470), (uintptr_t)(&g_10362470), in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_10362470), (uintptr_t)(&g_10362470)));
+    iVar1 = ((uint32_t)fn_10312031(-44, 0x0u, param_1, (uintptr_t)(&g_10362470), (uintptr_t)(&g_10362470), in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_10362470), (uintptr_t)(&g_10362470)));
     *out_eax = (uint32_t)(iVar1 + (uint32_t)param_1);
     return;
 }

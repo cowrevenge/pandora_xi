@@ -35,7 +35,7 @@ uint32_t mdlview_printf_to_output_wrapper(struct o_10289a30_0 *arg0, uintptr_t a
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t node = 0u;
-    uintptr_t r = (mdlview_printf_to_output(-12, 0x0u, (uintptr_t)((void *)(*out_ecx)), arg1, (uintptr_t)(&g_10361d24), in_af, in_cf, in_df, in_eax, in_edi, in_of, in_pf, in_sf, in_zf, in_edi, out_ecx, &pnx_callee_edi, arg1, (uintptr_t)(&g_10361d24)), 0u);
+    uintptr_t r = (mdlview_printf_to_output(-16, 0x0u, (uintptr_t)((void *)(*out_ecx)), arg1, (uintptr_t)(&g_10361d24), in_af, in_cf, in_df, in_eax, in_edi, in_of, in_pf, in_sf, in_zf, in_edi, out_ecx, &pnx_callee_edi, arg1, (uintptr_t)(&g_10361d24)), 0u);
     edx = (*out_edx);
     if (r == 0)
     {
@@ -44,31 +44,31 @@ uint32_t mdlview_printf_to_output_wrapper(struct o_10289a30_0 *arg0, uintptr_t a
         return 0xFFFFFFFFu;
     }
     *out_edi = r;
-    ((XI_AT(-24) fn_103122d6((uintptr_t)(&g_103b95b4), 8u, 1u, r, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    ((XI_AT(-24) fn_103122d6((uintptr_t)(&g_103b95b4), 8u, 1u, r, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     edx = (*out_edx);
-    ((uint32_t)sqop_do_ReturnZero(-16, (uintptr_t)((void *)(*out_ecx)), arg0->f_14, r, arg0->f_14, &pnx_callee_eax, out_ecx, out_edx, arg0->f_14, arg0->f_14));
+    ((uint32_t)sqop_do_ReturnZero(-16, (uintptr_t)((void *)(*out_ecx)), r, r, arg0->f_50, &pnx_callee_eax, out_ecx, out_edx, arg0->f_50, r));
     edx = (*out_edx);
-    ((uint32_t)sqop_do_ReturnZero(-16, (uintptr_t)((void *)(*out_ecx)), arg0->f_18, r, arg0->f_18, &pnx_callee_eax, out_ecx, out_edx, arg0->f_18, arg0->f_18));
+    ((uint32_t)sqop_do_ReturnZero(-16, (uintptr_t)((void *)(*out_ecx)), r, r, arg0->f_60, &pnx_callee_eax, out_ecx, out_edx, arg0->f_60, r));
     edx = (*out_edx);
-    ((uint32_t)sqop_do_ReturnZero(-16, (uintptr_t)((void *)(*out_ecx)), arg0->f_1c, r, arg0->f_1c, &pnx_callee_eax, out_ecx, out_edx, arg0->f_1c, arg0->f_1c));
+    ((uint32_t)sqop_do_ReturnZero(-16, (uintptr_t)((void *)(*out_ecx)), r, r, arg0->f_70, &pnx_callee_eax, out_ecx, out_edx, arg0->f_70, r));
     edx = (*out_edx);
-    ((uint32_t)sqop_do_ReturnZero(-16, (uintptr_t)((void *)(*out_ecx)), arg0->f_20, r, arg0->f_20, &pnx_callee_eax, out_ecx, out_edx, arg0->f_20, arg0->f_20));
-    edx = (uint32_t)(*out_edx);
+    ((uint32_t)sqop_do_ReturnZero(-16, (uintptr_t)((void *)(*out_ecx)), r, r, arg0->f_80, &pnx_callee_eax, out_ecx, out_edx, arg0->f_80, r));
+    edx = (*out_edx);
     node = arg0->f_24;
     if (node != 0)
     {
-        uintptr_t count = (int32_t)arg0->f_1c;
-        if ((uint32_t)count > 0)
+        int32_t count = (int32_t)arg0->f_1c;
+        if (count > 0)
         {
             uint32_t i = 0u;
             do
             {
                 (XI_AT(-16) mdlview_do_fwrite_step_sqop_do_ReturnZero((struct o_10289d80_0 *)node, r, 0u, 0u, edx, 0u, out_ecx, out_edx));
-                edx = (uint32_t)(*out_edx);
+                edx = (*out_edx);
                 node = (uint32_t)node + (0x10u);
                 i += 1u;
             }
-            while (((int32_t)i) < (uint32_t)count);
+            while (((int32_t)i) < count);
         }
     }
     (XI_AT(-12) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)r, 0u, edx, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx));

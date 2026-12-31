@@ -17,12 +17,12 @@ void XiControlActor_XiControlActor_set_attachments(uint32_t param_1, uint32_t pa
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CMoAttachments_SetCaster(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x34)), (*out_eax), (*out_edx), (pnx_esp - 0x8u), out_eax, out_edx), (*out_eax));
-      (CMoAttachments_SetTarget(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x34)), param_3, (*out_edx), (pnx_esp - 0x8u), out_eax, out_edx), (*out_eax));
+    CMoAttachments_SetCaster(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x34)), (*out_eax), (*out_edx), (pnx_sp0_src - 0x10u), out_eax, out_edx);
+      CMoAttachments_SetTarget(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x34)), param_3, (*out_edx), (pnx_sp0_src - 0x10u), out_eax, out_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (116), (uint32_t)(param_4));
       xi_st32(XI_PTR(unsigned char *, param_1) + (120), (uint32_t)(param_5));
       xi_st32(XI_PTR(unsigned char *, param_1) + (124), (uint32_t)(0));
-      (glow_tasks_walk(param_1, 15u, in_edi, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+      (glow_tasks_walk(param_1, 15u, in_edi, 0u, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       return;
 /* COW_LIFTED END */
 }

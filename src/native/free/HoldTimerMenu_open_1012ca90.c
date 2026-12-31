@@ -27,7 +27,7 @@ void HoldTimerMenu_open(uint32_t *param_1, uint32_t param_2, uint32_t in_ebx, ui
 ;
       *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(0);
 ;
-      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0u), 274864184u, 272037400u, 1u, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272037400u, 1u, (*out_edx), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 274864184u), 274864184u, 272037400u, 1u, in_edi, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), 272037400u, 1u, (*out_edx), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

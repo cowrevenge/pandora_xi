@@ -14,12 +14,12 @@
 extern void sqshUtilMakeNormal(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define sqshUtilMakeNormal(sp, ...) (sqshUtilMakeNormal)(__VA_ARGS__)
 #endif
-void SqshTriStrip_global_state_routine(uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t arg_0xc, uintptr_t arg_0x10, uintptr_t *out_edx)
+uintptr_t SqshTriStrip_global_state_routine(uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t arg_0xc, uintptr_t arg_0x10, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uint32_t t1;
@@ -30,14 +30,14 @@ void SqshTriStrip_global_state_routine(uintptr_t arg_0x4, uintptr_t arg_0x8, uin
     uint32_t t6;
     struct o_102aa620_v15 *t7;
     uintptr_t t8;
-    if (((struct o_101db9e0_v12 *)arg_0x10) == 0)
+    if (((struct o_1012e1a0_v135 *)arg_0x10) == 0)
     {
-        eax = (uintptr_t)((struct o_101db9e0_v12 *)arg_0x10);
+        eax = (uintptr_t)((struct o_1012e1a0_v135 *)arg_0x10);
     }
     else
     {
-        eax = (uintptr_t)((struct o_101db9e0_v12 *)arg_0x10);
-        eax = ((struct o_101db9e0_v12 *)eax)->f_54;
+        eax = (uintptr_t)((struct o_1012e1a0_v135 *)arg_0x10);
+        eax = ((struct o_1012e1a0_v135 *)eax)->f_54;
     }
     t1 = (uint32_t)eax + (((uint32_t)arg_0xc) * 0xcu);
     t2 = (uint32_t)arg_0x8;
@@ -52,11 +52,11 @@ void SqshTriStrip_global_state_routine(uintptr_t arg_0x4, uintptr_t arg_0x8, uin
     t8 = (uintptr_t)(&t7->a_0[(int32_t)t6]);
     arg_0x4 = t8;
     *out_edx = t8;
-    sqshUtilMakeNormal(0, (uintptr_t)t7, arg_0x10, arg_0x4, arg_0x8, arg_0xc, t6 * 3u, 0u, 0u, t8, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx);
-    return;
+    sqshUtilMakeNormal(0, (uintptr_t)t7, arg_0x10, arg_0x4, arg_0x8, arg_0xc, t6 * 3u, 0u, 0u, t8, 0u, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx);
+    return pnx_callee_eax;
 }
 
 #undef sqshUtilMakeNormal
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqshTriStrip_global_state_routine(a0, a1, a2, a3, a4, a5) (XI_SP(a0) SqshTriStrip_global_state_routine((uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define SqshTriStrip_global_state_routine(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a0) SqshTriStrip_global_state_routine((uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

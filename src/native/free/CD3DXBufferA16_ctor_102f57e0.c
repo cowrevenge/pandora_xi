@@ -6,7 +6,7 @@
 void CD3DXBufferA16_ctor(struct o_102f5762_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     (CD3DXBuffer_ctor((struct o_102f57c8_0 *)param_1), 0u);
-    ((struct o_102f57e0_2 *)(*out_ecx))->f_0 = (struct o_10049520_v4 *)c_103485fc;
+    ((struct o_102f57e0_2 *)(*out_ecx))->f_0 = (struct o_1002b390_1 *)c_103485fc;
     *out_eax = (uintptr_t)((struct o_102f57e0_2 *)(*out_ecx));
     return;
 }

@@ -79,9 +79,9 @@ uint32_t movie_dir_resolve(struct o_100139e0_0 *self, uint32_t in_edx, uintptr_t
     if (g_10456d1c != 0)
     {
         ecx = (uintptr_t)g_10456d1c;
-        *out_eax = (uintptr_t)((struct o_100139e0_v11 *)ecx)->f_0;
-        t3 = ((struct o_100139e0_v11 *)ecx)->f_0;
-        t4 = XI_CALL_AT(-4, (uintptr_t)t3->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100139e0_v11 *)ecx), (uintptr_t)1u);
+        *out_eax = (uintptr_t)((struct o_100108b0_v2 *)ecx)->f_0;
+        t3 = ((struct o_100108b0_v2 *)ecx)->f_0;
+        t4 = XI_CALL_AT(-4, (uintptr_t)t3->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100108b0_v2 *)ecx), (uintptr_t)1u);
         g_10456d1c = 0;
         eax = t4;
     }
@@ -126,7 +126,7 @@ L_10013a71:;
     *out_edx = (uint32_t)edx;
     t16 = CXiOpening_ctor_alt(-12, eax, (uintptr_t)(&g_10456798), 0u, (uint32_t)edx, 0u, out_eax, out_ecx, out_edx);
     t17 = (uint32_t)(*out_edx);
-    g_10456d1c = (struct o_100139e0_v11 *)t16;
+    g_10456d1c = (struct o_100108b0_v2 *)t16;
     if (t16 != 0)
     {
         eax = t16;

@@ -119,7 +119,7 @@ L_101cf5d0: ;
     *out_ebx = ebx;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-80));
     pnx_esp = pnx_sp0_src - 0x68u;
-    (grid_draw_outline((uint32_t)(pnx_sp0_src + (uint32_t)(-80)), arg3, arg3 >> 8u, arg3 >> 0x10u, arg3 >> 0x18u, 0u, ebx, (pnx_esp - 0x1cu), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    (grid_draw_outline(arg3 >> 0x10u, arg3 >> 0x18u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), arg3, arg3 >> 8u, ebx, (pnx_sp0_src - 0x78u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t20 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t20;

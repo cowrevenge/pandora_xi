@@ -18,8 +18,8 @@ void CMoOtTask_CMoOtTask_ctor_step_SetCaster(uint32_t param_1, uint32_t param_2,
     xi_st32(XI_PTR(unsigned char *, param_1) + (172), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (180), (uint32_t)(param_2));
       xi_st32(XI_PTR(unsigned char *, param_1) + (184), (uint32_t)(param_3));
-      (CMoAttachments_SetCaster(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x54)), in_esi, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), 0u);
-      (CMoAttachments_SetTarget(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x54)), in_esi, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+      CMoAttachments_SetCaster(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x54)), in_esi, (*out_edx), (pnx_sp0_src - 0x10u), &pnx_callee_eax, &pnx_callee_edx);
+      CMoAttachments_SetTarget(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x54)), in_esi, (*out_edx), (pnx_sp0_src - 0x10u), &pnx_callee_eax, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

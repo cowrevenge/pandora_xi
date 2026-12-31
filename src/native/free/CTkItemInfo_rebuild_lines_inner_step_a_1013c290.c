@@ -108,7 +108,7 @@ E_1013c2c0:
         *out_eax = t1;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t2 = (uint32_t)(uintptr_t)(YkWndBazarMessage_decode_text_line_wrapper(ecx, t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12cu), 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax)));
+    t2 = (uint32_t)(uintptr_t)(YkWndBazarMessage_decode_text_line_wrapper(t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12cu), 0x1036fe74u, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax)));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         ecx = t3;
@@ -179,7 +179,7 @@ E_1013c336:
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u);
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t6 = (uint32_t)(uintptr_t)(YkWndBazarMessage_decode_text_line_wrapper(t5, t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax)));
+    t6 = (uint32_t)(uintptr_t)(YkWndBazarMessage_decode_text_line_wrapper(t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), 0x1036fe74u, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax)));
         t7 = (*out_edx);
         edx = t7;
         loc_10 = t6;

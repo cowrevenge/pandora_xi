@@ -4,7 +4,7 @@
 
 void CXiAtelActor_GetAtelTypeOffset82(struct o_10082780_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->a_34[28].f_0 + (-0x52);
+    *out_eax = param_1->a_34[28] + (-0x52);
     return;
 }
 

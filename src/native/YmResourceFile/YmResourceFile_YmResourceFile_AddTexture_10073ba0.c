@@ -149,14 +149,14 @@ E_10073bf2:;
         goto L_10073c15;
     }
 E_10073bf7:;
-    if (((struct o_1005e140_0 *)eax)->f_10 == 0u)
+    if (((struct o_1000c050_v3 *)eax)->f_10 == 0u)
     {
     E_10073c02:;
         eax = 0u;
     }
     else
     {
-        eax = ((struct o_1005e140_0 *)eax)->f_10;
+        eax = ((struct o_1000c050_v3 *)eax)->f_10;
     E_10073bfe:;
         eax = *((uint32_t *)eax);
     }
@@ -170,7 +170,7 @@ E_10073c08:;
     return ((uint32_t **)eax);
 L_10073c15:;
 E_10073c15:;
-    ecx = ((struct o_10049520_v4 *)eax)->f_14;
+    ecx = ((struct o_1002b390_1 *)eax)->f_14;
 L_10073c18:;
 E_10073c18:;
     *arg1 = ecx;

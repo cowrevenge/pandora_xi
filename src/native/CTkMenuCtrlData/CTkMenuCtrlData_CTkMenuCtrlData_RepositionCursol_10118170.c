@@ -6,7 +6,7 @@
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
 
-void CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(uint32_t pnx_entry, struct CTkMenuCtrlData *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(uint32_t pnx_entry, struct CTkMenuCtrlData *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -98,7 +98,7 @@ E_101181a9:
             xi_st32(pnx_sp0 + (-16), (uint32_t)(edi));
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-            (CTkDrawCtrlCursol_LocateCalc(XI_CAST(unsigned char *, eax), edi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            CTkDrawCtrlCursol_LocateCalc(XI_CAST(unsigned char *, eax), edi, edx, (uint32_t *)(uintptr_t)(out_edx));
             t8 = (*out_edx);
             self->field_0x8 = (void *)(uintptr_t)(edi);
 ;
@@ -121,5 +121,5 @@ E_101181bc:
     *out_esi = loc_8;
     *out_edi = loc_c;
     *out_edx = edx;
-    return;
+    return eax;
 }

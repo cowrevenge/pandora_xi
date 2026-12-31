@@ -23,7 +23,7 @@ extern void YmSchedulerTask_GetCaster_b(uintptr_t, uintptr_t *, uintptr_t *);
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b(uint32_t pnx_entry, struct o_10061380_1 *self, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10061380_7 *machine_ebp, uint32_t machine_edi, struct o_10061380_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b(uint32_t pnx_entry, struct o_10061380_1 *self, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_1002d340_16 *machine_ebp, uint32_t machine_edi, struct o_10061380_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -38,7 +38,7 @@ void ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b(uint32_t pnx_
     uint32_t l_4;
 #endif
     double d7;
-    uintptr_t eax = (uintptr_t)((struct o_10061380_7 **)(*out_eax));
+    uintptr_t eax = (*out_eax);
     uintptr_t ebp;
     uint32_t ecx;
     uintptr_t edi;
@@ -46,19 +46,19 @@ void ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b(uint32_t pnx_
     uint32_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    uint32_t t12;
+    uintptr_t t12;
     uintptr_t t13;
     uintptr_t t2;
-    struct o_10061380_7 **t3;
+    struct o_1002d340_16 **t3;
     uint32_t t4;
     uintptr_t t5;
-    struct o_10061380_7 *t6;
+    struct o_1002d340_16 *t6;
     uint32_t t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10061380_7 **)(*out_eax));
+            eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             in_ebp = (uintptr_t)machine_ebp;
@@ -70,7 +70,7 @@ void ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b(uint32_t pnx_
             *out_esi = l_8;
             goto E_10061398;
         case 2:
-            eax = (uintptr_t)((struct o_10061380_7 **)(*out_eax));
+            eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             in_ebp = (uintptr_t)machine_ebp;
@@ -82,7 +82,7 @@ void ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b(uint32_t pnx_
             *out_esi = l_8;
             goto E_1006139c;
         case 3:
-            eax = (uintptr_t)((struct o_10061380_7 **)(*out_eax));
+            eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             ebp = (uintptr_t)machine_ebp;
@@ -98,7 +98,7 @@ void ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b(uint32_t pnx_
             *out_esi = l_8;
             goto E_100613a5;
         case 4:
-            eax = (uintptr_t)((struct o_10061380_7 **)(*out_eax));
+            eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             ebp = (uintptr_t)machine_ebp;
@@ -114,7 +114,7 @@ void ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b(uint32_t pnx_
             *out_esi = l_8;
             goto E_100613b1;
         case 5:
-            eax = (uintptr_t)((struct o_10061380_7 **)(*out_eax));
+            eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             ebp = (uintptr_t)machine_ebp;
@@ -130,7 +130,7 @@ void ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b(uint32_t pnx_
             *out_esi = l_8;
             goto E_100613b7;
         case 6:
-            eax = (uintptr_t)((struct o_10061380_7 **)(*out_eax));
+            eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             in_ebp = (uintptr_t)machine_ebp;
@@ -142,7 +142,7 @@ void ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b(uint32_t pnx_
             *out_esi = l_8;
             goto E_100613b9;
         case 7:
-            eax = (uintptr_t)((struct o_10061380_7 **)(*out_eax));
+            eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
             in_ebp = (uintptr_t)machine_ebp;
@@ -170,7 +170,7 @@ E_10061398:;
     E_1006139c:;
         *out_eax = eax;
         *out_edx = edx;
-        t3 = (YmSchedulerTask_GetCaster_b(-20, eax, out_ecx, out_edx), (struct o_10061380_7 **)0);
+        t3 = (YmSchedulerTask_GetCaster_b(-20, eax, out_ecx, out_edx), (struct o_1002d340_16 **)0);
         t4 = (uint32_t)(*out_ecx);
         t5 = (*out_edx);
         eax = (uintptr_t)t3;
@@ -178,14 +178,14 @@ E_10061398:;
         edx = t5;
     E_100613a5:;
         *out_edx = edx;
-        t6 = *((struct o_10061380_7 **)eax);
+        t6 = *((struct o_1002d340_16 **)eax);
         d7 = (double)self->f_7c;
         xi_fpush(pnx_st, pnx_top, d7);
         t8 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
         t9 = (*out_edx);
         edx = t9;
         ebp = (uintptr_t)t6;
-        edi = (uintptr_t)((struct o_10061380_7 **)eax);
+        edi = (uintptr_t)((struct o_1002d340_16 **)eax);
         eax = t8;
     E_100613b1:;
         *out_eax = eax;
@@ -222,4 +222,4 @@ E_100613c0:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a10) ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b(((a0) == 0x10061398u ? 1u : (a0) == 0x1006139cu ? 2u : (a0) == 0x100613a5u ? 3u : (a0) == 0x100613b1u ? 4u : (a0) == 0x100613b7u ? 5u : (a0) == 0x100613b9u ? 6u : (a0) == 0x100613c0u ? 7u : 0u), (struct o_10061380_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (struct o_10061380_7 *)(uintptr_t)(a7), (a8), (struct o_10061380_1 *)(uintptr_t)(a9), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a10) ActorColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_b(((a0) == 0x10061398u ? 1u : (a0) == 0x1006139cu ? 2u : (a0) == 0x100613a5u ? 3u : (a0) == 0x100613b1u ? 4u : (a0) == 0x100613b7u ? 5u : (a0) == 0x100613b9u ? 6u : (a0) == 0x100613c0u ? 7u : 0u), (struct o_10061380_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (struct o_1002d340_16 *)(uintptr_t)(a7), (a8), (struct o_10061380_1 *)(uintptr_t)(a9), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))

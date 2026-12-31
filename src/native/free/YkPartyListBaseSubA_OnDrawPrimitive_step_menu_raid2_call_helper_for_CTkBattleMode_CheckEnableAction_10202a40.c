@@ -9,6 +9,8 @@
 
 uint32_t YkPartyListBaseSubA_OnDrawPrimitive_step_menu_raid2_call_helper_for_CTkBattleMode_CheckEnableAction(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -62,7 +64,7 @@ L_10202a6b: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = (menu_raid2_fn_10202c20(out_eax), (*out_eax));
+    t6 = (menu_raid2_fn_10202c20(out_eax, &pnx_callee_ecx), (*out_eax));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if ((uint8_t)t6 == 0u)
@@ -88,7 +90,7 @@ L_10202a7d: ;
         *out_ebx = ebx;
         *out_edx = ebx + 0x1au;
         pnx_esp = pnx_sp0_src - 0x8u;
-        (CTkTarget_fn_101cb090(ebx + 0x1au, arg2 + 7u, t10, (uint32_t)(uintptr_t)(self + 0x39u), eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CTkTarget_fn_101cb090(ebx + 0x1au, arg2 + 7u, t10, (uint32_t)(uintptr_t)(self + 0x39u), eax, (pnx_sp0_src - 0x24u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t11 = (*out_edx);
         edx = t11;
     }
@@ -104,7 +106,7 @@ L_10202a7d: ;
     }
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t12 = YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, (*out_ecx)), 0x66u, ebx, arg2, eax, ecx, eax, in_ebp, ebx, in_edi, esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, (pnx_esp - 0x18u), 0x66u, ebx, arg2, eax, ecx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t12 = YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, (*out_ecx)), eax, ebx, arg2, eax, ecx, eax, in_ebp, ebx, in_edi, esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, (pnx_esp - 0x18u), 0x66u, ebx, arg2, eax, ecx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = in_ebx;
     return (t12 & 0xffffff00u) | 1u;
     return eax;

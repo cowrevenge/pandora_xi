@@ -7,7 +7,7 @@
 
 void SqBoneTransform_ComputeTransform(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xacu;
@@ -53,7 +53,7 @@ L_1027cd89: ;
     xi_st32(pnx_sp0 + (-164), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
     pnx_esp = pnx_sp0_src - 0xa0u;
-    (SqMat44_Multiply((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), ebx + 0x1cu, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (SqMat44_Multiply((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), ebx + 0x1cu, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-168), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
     xi_st32(pnx_sp0 + (-172), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))));
@@ -94,11 +94,11 @@ L_1027cdcf: ;
     xi_st32(pnx_sp0 + (-132), (uint32_t)(0u));
     *out_eax = arg3;
     pnx_esp = pnx_sp0_src - 0x90u;
-    t9 = (M4fTransform(arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t9 = (M4fTransform(arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), pnx_callee_st, &pnx_callee_top, 0u), 0u);
     xi_st32(pnx_sp0 + (-168), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))));
     xi_st32(pnx_sp0 + (-172), (uint32_t)(arg4));
     pnx_esp = pnx_sp0_src - 0x98u;
-    (SqBoneTransform_ComputeTransform_shared_step(arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (SqBoneTransform_ComputeTransform_shared_step(arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), pnx_callee_st, &pnx_callee_top, 0u), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-144));
     *out_esi = xi_ld32(pnx_sp0 + (-148));
     *out_edi = xi_ld32(pnx_sp0 + (-152));

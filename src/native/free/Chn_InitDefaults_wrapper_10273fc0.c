@@ -16,7 +16,7 @@ void Chn_InitDefaults_wrapper(void *self, struct o_10273fc0_1 *arg1, uintptr_t i
     t1 = (Chn_InitDefaults((uintptr_t)(&arg1->p_8), (uintptr_t)(&arg1->p_8)), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    (Chn_InitDefaults((uintptr_t)(&arg1->p_70), (uintptr_t)(&arg1->p_70)), 0u);
+    (Chn_InitDefaults((uintptr_t)(&arg1->a_28[18]), (uintptr_t)(&arg1->a_28[18])), 0u);
     return;
 }
 

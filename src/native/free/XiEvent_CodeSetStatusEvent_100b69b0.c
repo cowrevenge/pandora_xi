@@ -15,7 +15,7 @@ void XiEvent_CodeSetStatusEvent(uint32_t param_1, uint32_t in_esi, uint32_t pnx_
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2))))) != 0) {
-        iVar1 = (XiEvent_getwork(1u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+        iVar1 = (XiEvent_getwork(1u, 0u, (pnx_sp0_src - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
         if ((xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2)))))) + (288)) & 4) == 0) {
           xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2)))))) + (372), (uint32_t)(iVar1 + 0x12));
         }

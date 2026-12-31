@@ -48,14 +48,14 @@ uintptr_t game_in_file_sqStructArray_e(uintptr_t arg1, uint32_t arg2, uintptr_t 
     if (((struct o_102b3b20_0 *)arg1)->f_24 == 0)
     {
         t3 = ((struct o_102b3b20_0 *)arg1)->f_20 * arg2;
-        t4 = ((uint32_t)sqMemPoolAlloc(-20, 0x0u, 1u, t3, (uintptr_t)(&g_103bfe40), 0xf3u, in_df, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+        t4 = ((uint32_t)sqMemPoolAlloc(-28, 0x0u, 0xf3u, 1u, t3, (uintptr_t)(&g_103bfe40), in_df, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
         eax = t4;
     }
     else
     {
         eax = ((struct o_102b3b20_0 *)arg1)->f_24;
         t1 = ((struct o_102b3b20_0 *)arg1)->f_20 * arg2;
-        t2 = ((uint32_t)sqMemRealloc(-28, 0x0u, t1, eax, t1, (uintptr_t)(&g_103bfe40), 0xf2u, eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, eax, t1, (uintptr_t)(&g_103bfe40), 0xf2u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+        t2 = ((uint32_t)sqMemRealloc(-28, 0x0u, t1, 0xf2u, t1, (uintptr_t)(&g_103bfe40), 0xf2u, eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, eax, t1, (uintptr_t)(&g_103bfe40), 0xf2u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
         eax = t2;
     }
     ((struct o_102b3b20_0 *)arg1)->f_24 = eax;

@@ -80,7 +80,7 @@ if (str == 0u)
 
            Last pushed is first argument: FUN_1018fdf0(esi, eax, 0x96).
         */
-        FsHistory_do_GetCharLength(XI_CAST(unsigned char *, (*out_ecx)), str, dest, 0x96u, 0u, 0u, (pnx_esp - 0x10u), out_eax);
+        FsHistory_do_GetCharLength(XI_CAST(unsigned char *, (*out_ecx)), str, dest, 0x96u, 0u, 0u, (pnx_sp0_src - 0x1cu), out_eax);
 
         /* Restore callee-saved registers to the values the original restores them to. */
         *out_ebx = orig_ebx;

@@ -15,13 +15,13 @@
 #include "YmSePlayBeep_10037c50.h"
 #include "fn_10312031_10312031.h"
 
-void YkWndItemCtrlAuction_OnKey(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndItemCtrlAuction_OnKey(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xa4u;
@@ -143,7 +143,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x94u);
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = t2;
-    return;
+    return t1;
 L_101d9885: ;
 E_101d9885:
     *out_edx = in_edx;
@@ -244,14 +244,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x94u);
     t31 = (*out_ecx);
     t32 = (*out_edx);
     *out_edx = t32;
-    t33 = YmSePlayBeep(XI_CAST(unsigned char *, t31), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t33 = YmSePlayBeep(XI_CAST(unsigned char *, t31), edx, esi, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t34 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-136));
     *out_esi = xi_ld32(pnx_sp0 + (-144));
     *out_edi = xi_ld32(pnx_sp0 + (-148));
     *out_ebp = xi_ld32(pnx_sp0 + (-140));
     *out_edx = t34;
-    return;
+    return t33;
 L_101d98d6: ;
 E_101d98d6:
     ebx = ebx & 0xffffff00u;
@@ -337,7 +337,7 @@ E_101d997b:
     xi_st32(pnx_sp0 + (-160), (uint32_t)(t37));
     *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x94u);
-    (YkWndAuctionMain_YkWndAuctionMain_wraps_CloseSearch(0u, t37, t36, t35, in_df, in_ebp, ebx, in_edi, t35, esi, (pnx_esp - 0x10u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    YkWndAuctionMain_YkWndAuctionMain_wraps_CloseSearch(0u, t37, t36, t35, in_df, in_ebp, ebx, in_edi, t35, esi, (pnx_esp - 0x10u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t38 = (*out_ecx);
     t39 = (*out_edx);
     xi_st8(self + (4), (uint8_t)(1u));
@@ -395,7 +395,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x94u);
     t50 = (XI_GLOBAL(uint32_t, 0x1057824cu));
     xi_st32(XI_PTR(unsigned char *, t50) + (52), (uint32_t)(0x101d97b0u));
     *out_edx = t49;
-    t51 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t50), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t51 = CTkMoneyCtrl_fn_10037b90(XI_CAST(struct CTkMoneyCtrl *, t50), edx, esi, (pnx_esp - 0x4u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t52 = (*out_edx);
     eax = t51;
     edx = t52;
@@ -410,5 +410,5 @@ E_101d9a05:
     *out_edi = loc_94;
     *out_ebp = loc_8c;
     *out_edx = edx;
-    return;
+    return eax;
 }

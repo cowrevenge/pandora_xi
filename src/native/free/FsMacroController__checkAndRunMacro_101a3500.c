@@ -15,7 +15,7 @@
 extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CTkInputCtrl_fn_10123a70(sp, ...) (CTkInputCtrl_fn_10123a70)(__VA_ARGS__)
 #endif
-uint32_t FsMacroController__checkAndRunMacro(struct o_101a3500_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t *out_edx)
+uint32_t FsMacroController__checkAndRunMacro(struct o_101a3500_0 *self, uintptr_t arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -29,7 +29,7 @@ uint32_t FsMacroController__checkAndRunMacro(struct o_101a3500_0 *self, uint32_t
     uint32_t t4;
     uint32_t t5;
     *out_edx = in_edx;
-    t1 = CTkInputCtrl_fn_10123a70(-20, 0x3eu, arg1, 1u, (*out_edx), arg1, 0xffffffffu, &pnx_callee_eax, &pnx_callee_ecx, out_edx);
+    t1 = CTkInputCtrl_fn_10123a70(-24, 1u, arg1, 1u, (*out_edx), arg1, 0xffffffffu, &pnx_callee_eax, &pnx_callee_ecx, out_edx);
     t2 = (*out_edx);
     if (((uint8_t)t1) == 0u)
     {
@@ -58,4 +58,4 @@ L_101a3543:;
 #undef CTkInputCtrl_fn_10123a70
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMacroController__checkAndRunMacro(a0, a1, a2, a3, a4, a5) (XI_SP(a4) FsMacroController__checkAndRunMacro((struct o_101a3500_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))
+#define FsMacroController__checkAndRunMacro(a0, a1, a2, a3, a4, a5) (XI_SP(a4) FsMacroController__checkAndRunMacro((struct o_101a3500_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

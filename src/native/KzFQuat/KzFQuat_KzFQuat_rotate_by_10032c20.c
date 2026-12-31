@@ -18,7 +18,7 @@ uintptr_t KzFQuat_KzFQuat_rotate_by(struct o_10026ef0_0 *self, struct o_1000f790
 #define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_1003e0d0_5 *)(uintptr_t)(xi_my + (-32)))
-#define l_10 (*(struct x_KzFQuat *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_1000f790_1 *)(uintptr_t)(xi_my + (-16)))
 #else
     uintptr_t l_44;
     uintptr_t l_40;
@@ -30,9 +30,9 @@ uintptr_t KzFQuat_KzFQuat_rotate_by(struct o_10026ef0_0 *self, struct o_1000f790
     uint32_t l_28;
     uint32_t l_24;
     struct o_1003e0d0_5 l_20;
-    struct x_KzFQuat l_10;
+    struct o_1000f790_1 l_10;
 #endif
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     double d2;
     double d3;
@@ -71,7 +71,7 @@ uintptr_t KzFQuat_KzFQuat_rotate_by(struct o_10026ef0_0 *self, struct o_1000f790
     l_40 = (uintptr_t)(&l_20);
     l_44 = (uintptr_t)(&l_10);
     *out_eax = (uintptr_t)(&l_10);
-    t9 = ((XI_AT(60) KzFQuat_KzFQuat_mul((struct o_10026ef0_0 *)(&l_30), (struct o_1000f790_1 *)(&l_10), (struct o_10026ef0_0 *)(&l_20), in_esi, &pnx_callee_st, &pnx_callee_top, 0u)), (struct o_1000f790_1 *)0);
+    t9 = ((struct o_1000f790_1 *)(XI_AT(-72) KzFQuat_KzFQuat_mul((struct o_10026ef0_0 *)(&l_30), &l_10, (struct o_10026ef0_0 *)(&l_20), in_esi, pnx_callee_st, &pnx_callee_top, 0u)));
     l_30 = t9->f_0;
     t10 = t9->f_4;
     l_2c = t10;

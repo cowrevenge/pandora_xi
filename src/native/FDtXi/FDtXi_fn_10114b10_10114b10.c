@@ -18,7 +18,7 @@ void FDtXi_fn_10114b10(uint32_t param_1, uint32_t param_2, uint32_t param_3, uin
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x104e1b6cu)) != 0) {
-        (FDtXi_FDtXi_add_operation_record(0u, XI_CAST(struct FDtXi *, 0u), (*out_ecx), param_1, param_2, param_3, param_4, in_df, in_eax, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+        (FDtXi_FDtXi_add_operation_record(0u, (*out_ecx), param_4, param_1, param_2, param_3, param_4, in_df, in_eax, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
       }
       return;
 /* COW_LIFTED END */

@@ -29,7 +29,7 @@ uint32_t eax = 0u;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(uintptr_t)(self));
         xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
-        (YmResourceFile_SetDvdPos(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        YmResourceFile_SetDvdPos(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_edx));
         if ((int32_t)((self->field_0x24) & 0x7fu) < 97)
         {
             edx = (self->field_0x24) & 0x7fu;

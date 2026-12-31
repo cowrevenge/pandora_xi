@@ -22,7 +22,7 @@ uint32_t CBaseList_AddHead_list(uint32_t pnx_entry, struct o_10269de0_1 *self, s
     uintptr_t esi;
     struct o_10269de0_8 *t1;
     uint32_t t2;
-    struct o_10269d20_1 *t3;
+    struct o_10269320_9 *t3;
     uint32_t t4;
     uintptr_t t5;
     uint32_t t6;
@@ -129,7 +129,7 @@ L_10269df6:;
 E_10269df6:;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = (CBaseList_GetI((struct o_10269bb0_0 *)((struct o_10269410_v17 *)esi), out_eax), ((struct o_10269d20_1 *)(*out_eax)));
+    t3 = (CBaseList_GetI((struct o_10269bb0_0 *)((struct o_10269320_v161 *)esi), out_eax), ((struct o_10269320_9 *)(*out_eax)));
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
     t5 = (uintptr_t)(XI_AT(-20) CBaseList_AddHeadI((struct o_10269d20_0 *)self, t3, (struct o_10269d20_2 *)eax, edx));

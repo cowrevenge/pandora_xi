@@ -121,7 +121,7 @@ L_10253807: ;
     return 1u;
 L_10253810: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (XiPng_wraps_free(XI_CAST(unsigned char *, ecx), arg1, in_esi, (pnx_esp - 0x10u), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiPng_wraps_free(XI_CAST(unsigned char *, ecx), arg1, in_esi, (pnx_sp0_src - 0x10u), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 L_10253819: ;
     return 0u;
     return eax;

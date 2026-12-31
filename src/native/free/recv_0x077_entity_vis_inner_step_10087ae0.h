@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void recv_0x077_entity_vis_inner_step(struct o_10003710_v53 *arg1, uint32_t in_df);
+void recv_0x077_entity_vis_inner_step(struct o_10001e70_v183 *arg1, uint32_t in_df);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define recv_0x077_entity_vis_inner_step(a0, a1) recv_0x077_entity_vis_inner_step((struct o_10003710_v53 *)(uintptr_t)(a0), (a1))
+#define recv_0x077_entity_vis_inner_step(a0, a1) recv_0x077_entity_vis_inner_step((struct o_10001e70_v183 *)(uintptr_t)(a0), (a1))
 #endif

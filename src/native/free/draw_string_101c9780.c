@@ -22,12 +22,12 @@ void draw_string(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintpt
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     *out_eax = param_4;
     *out_ecx = param_3;
     *out_edx = param_2;
-    *out_eax = draw_string_centred(-32, 0x0u, 0u, (*out_ecx), (*out_edx), param_1, param_2, param_3, param_4, 0x3f800000, 0x3f800000, 0, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, param_1, param_2, param_3, 0x3f800000, 0x3f800000, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    *out_eax = draw_string_centred(-32, 0x0u, 0u, (*out_ecx), (*out_edx), param_1, param_2, param_3, param_4, 0x3f800000, 0x3f800000, 0, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, param_1, param_2, param_3, 0x3f800000, 0x3f800000, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     return;
 }
 

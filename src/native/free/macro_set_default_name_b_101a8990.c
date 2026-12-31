@@ -33,7 +33,7 @@ uint32_t t1;
     xi_st8(pnx_sp0 + (-16), (uint8_t)((uint8_t)t1));
     xi_st8(pnx_sp0 + (-1), (uint8_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
-    fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0x1037ab20u, in_ebp, in_edx, in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0x1037ab20u, in_ebp, in_edx, in_esi, in_esi, (pnx_sp0_src - 0x28u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi);
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     t3 = (uint8_t)arg2 * 0x50u + xi_ld32(self + (4)) + 4u;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t3));

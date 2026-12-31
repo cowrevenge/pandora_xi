@@ -126,7 +126,7 @@ L_10264d16:;
     {
         goto L_10264d2d;
     }
-    t3 = (XI_AT(-12) GetInterface((uint32_t)edx + 0xcu, arg3));
+    t3 = (XI_AT(-20) GetInterface((uint32_t)edx + 0xcu, arg3));
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
     return eax;

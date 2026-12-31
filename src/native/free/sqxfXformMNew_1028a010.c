@@ -16,8 +16,8 @@ void sqxfXformMNew(uint32_t param_1, uint32_t in_ebp, uint32_t in_ebx, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = sqMemPoolAlloc(0u, 0u, 1u, 92u, 272340776u, 118u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-      (sqxfXformMNew_shared_step((*out_ecx), (*out_edx), uVar1, param_1, param_1), 0u);
+    uVar1 = sqMemPoolAlloc(0u, 118u, 1u, 92u, 272340776u, 118u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, (pnx_sp0_src - 0x18u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      (sqxfXformMNew_shared_step(uVar1, param_1, uVar1, uVar1, param_1), 0u);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

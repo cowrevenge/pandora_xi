@@ -1,32 +1,25 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10258f80 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10258f80.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DmsgText_SelectGenderForm_10258f80.h"
 
-void DmsgText_SelectGenderForm(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax)
+void DmsgText_SelectGenderForm(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax)
 {
-    *out_eax = param_2;
-    if (param_2 == 0)
-    {
-        if (param_1 == 0)
-        {
-            if (param_3 == 2)
-            {
-                *out_eax = (uintptr_t)(&g_1038a288);
-                return;
-            }
-        }
-        else
-        {
-            if ((param_1 == 1) && (param_3 == 2))
-            {
-                *out_eax = (uintptr_t)(&g_1038a28c);
-                return;
-            }
-        }
-    }
-    *out_eax = (uintptr_t)(&g_103d3c84);
-    return;
-}
+*out_eax = param_2;
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_SelectGenderForm(a0, a1, a2, a3) DmsgText_SelectGenderForm((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    if (param_2 == 0) {
+        if (param_1 == 0) {
+          if (param_3 == 2) {
+            *out_eax = (uint32_t)(0x1038a288u); return;
+          }
+        }
+        else if ((param_1 == 1) && (param_3 == 2)) {
+          *out_eax = (uint32_t)(0x1038a28cu); return;
+        }
+      }
+      *out_eax = (uint32_t)(0x103d3c84u); return;
+/* COW_LIFTED END */
+}

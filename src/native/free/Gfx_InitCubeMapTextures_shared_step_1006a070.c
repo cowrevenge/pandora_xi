@@ -14,7 +14,7 @@
 extern uintptr_t KO_MapLocation_fn_1000a070(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define KO_MapLocation_fn_1000a070(sp, ...) (KO_MapLocation_fn_1000a070)(__VA_ARGS__)
 #endif
-uint32_t Gfx_InitCubeMapTextures_shared_step(struct o_1006a070_0 *self, uintptr_t arg1, uintptr_t arg2, struct o_1000fe50_1 **arg3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t Gfx_InitCubeMapTextures_shared_step(struct o_1006a070_0 *self, struct o_1000fe50_1 **arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -44,8 +44,8 @@ uint32_t Gfx_InitCubeMapTextures_shared_step(struct o_1006a070_0 *self, uintptr_
     t9 = (uint32_t)(*out_ecx);
     t10 = self->f_ebc;
     XI_CALL_AT(0, (uintptr_t)(*t10)->f_f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t9, (uintptr_t)t10, (uintptr_t)3u, (uintptr_t)0u);
-    *out_eax = (uintptr_t)arg3;
-    t11 = ((uint32_t)KO_MapLocation_fn_1000a070(-16, (uintptr_t)self->f_dc8, arg1, arg2, (uintptr_t)arg3, &pnx_callee_eax));
+    *out_eax = arg3;
+    t11 = ((uint32_t)KO_MapLocation_fn_1000a070(-16, (uintptr_t)self->f_dc8, (uintptr_t)arg1, arg2, arg3, &pnx_callee_eax));
     return t11;
     return 0u;
 }
@@ -53,4 +53,4 @@ uint32_t Gfx_InitCubeMapTextures_shared_step(struct o_1006a070_0 *self, uintptr_
 #undef KO_MapLocation_fn_1000a070
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Gfx_InitCubeMapTextures_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) Gfx_InitCubeMapTextures_shared_step((struct o_1006a070_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1000fe50_1 **)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define Gfx_InitCubeMapTextures_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) Gfx_InitCubeMapTextures_shared_step((struct o_1006a070_0 *)(uintptr_t)(a0), (struct o_1000fe50_1 **)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

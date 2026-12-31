@@ -1,161 +1,171 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d4310.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d4310 */
+#define XI_TYPED
 #include "YkMyroom_HideOccluders_101d4310.h"
 #include "YkFurniture_GetX_101ceac0.h"
 #include "YkFurniture_GetY_101cead0.h"
 #include "YkFurniture_GetZ_101ceae0.h"
-#include "YkFurniture_SetColor_101cea80.h"
 #include "YkMyroom_fn_101d5e00_101d5e00.h"
 
-void YkMyroom_HideOccluders(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: YkFurniture_SetColor */
+#ifdef XI_JUDGE32
+#include "YkFurniture_SetColor_101cea80.h"
+#ifdef XI_STACK
+#define YkFurniture_SetColor(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(YkFurniture_SetColor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#else
+#define YkFurniture_SetColor(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(YkFurniture_SetColor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#endif
+#else
+extern uintptr_t YkFurniture_SetColor(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define YkFurniture_SetColor(sp, ...) (YkFurniture_SetColor)(__VA_ARGS__)
+#endif
+void YkMyroom_HideOccluders(struct o_101d4310_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    XI_ENTER
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
+    uintptr_t ebp;
+    struct o_101d4310_4 *ebx;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t loc_10;
-    uint32_t loc_14;
+    uintptr_t loc_14;
     uint32_t loc_18;
-    uint32_t loc_4;
-    uint32_t loc_8;
+    uintptr_t loc_4;
+    struct o_101cea80_0 *loc_8;
     uint32_t loc_c;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
-    uint32_t t18;
+    uintptr_t t1;
+    uintptr_t t10;
+    struct o_101cea80_0 *t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    struct o_101cea80_0 *t14;
+    uintptr_t t15;
+    uintptr_t t16;
+    uintptr_t t17;
+    uintptr_t t18;
     uint32_t t19;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t20;
-    uint32_t t21;
-    uint32_t t22;
-    uint32_t t23;
-    uint32_t t24;
-    uint32_t t25;
-    uint32_t t26;
-    uint32_t t27;
-    uint32_t t28;
-    uint32_t t29;
-    uint32_t t3;
-    uint32_t t30;
-    uint32_t t31;
-    uint32_t t32;
-    uint32_t t33;
-    uint32_t t34;
-    uint32_t t35;
-    uint32_t t36;
-    uint32_t t37;
-    uint32_t t38;
-    uint32_t t39;
+    uintptr_t t21;
+    struct o_101cea80_0 *t22;
+    uintptr_t t23;
+    uintptr_t t24;
+    struct o_101cea80_0 *t25;
+    uintptr_t t26;
+    uintptr_t t27;
+    uintptr_t t28;
+    uintptr_t t29;
+    uintptr_t t3;
+    uintptr_t t30;
+    uintptr_t t31;
+    uintptr_t t32;
+    uintptr_t t33;
+    uintptr_t t34;
+    uintptr_t t35;
+    uintptr_t t36;
+    struct o_101cea80_0 *t37;
+    uintptr_t t38;
+    uintptr_t t39;
     uint32_t t4;
-    uint32_t t40;
+    uintptr_t t40;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (arg_0x4 != 0u)
+    if (((struct o_101d4310_4 *)arg_0x4) != 0)
     {
-        ebx = arg_0x4;
-        arg_0x4 = (uint32_t)(0u);
+        ebx = ((struct o_101d4310_4 *)arg_0x4);
+        arg_0x4 = 0u;
         *out_eax = in_eax;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (YkFurniture_GetX(XI_CAST(uint32_t *, ebx), out_eax), (*out_eax));
+        t1 = (YkFurniture_GetX((struct o_101ceac0_0 *)ebx, out_eax), (*out_eax));
         t2 = (*out_edx);
-        t3 = (YkFurniture_GetZ(XI_CAST(uint32_t *, ebx), out_eax), (*out_eax));
-        t4 = ((int32_t)(0xau - t1) >= 0) * 2u - 1u;
-        t5 = ((int32_t)(0xdu - t3) >= 0) * 2u - 1u;
-        t6 = (0xdu - t3 ^ (uint32_t)((int32_t)(0xdu - t3) >> 0x1fu)) - (uint32_t)((int32_t)(0xdu - t3) >> 0x1fu);
-        t7 = (0xau - t1 ^ (uint32_t)((int32_t)(0xau - t1) >> 0x1fu)) - (uint32_t)((int32_t)(0xau - t1) >> 0x1fu);
-        if ((int32_t)((0xau - t1 ^ (uint32_t)((int32_t)(0xau - t1) >> 0x1fu)) - (uint32_t)((int32_t)(0xau - t1) >> 0x1fu)) <= (int32_t)t6)
+        t3 = (YkFurniture_GetZ((struct o_101ceae0_0 *)ebx, out_eax), (*out_eax));
+        t4 = ((((int32_t)(0xau - (uint32_t)t1)) >= 0) * 2u) - 1u;
+        t5 = ((((int32_t)(0xdu - (uint32_t)t3)) >= 0) * 2u) - 1u;
+        t6 = ((0xdu - (uint32_t)t3) ^ ((uint32_t)(((int32_t)(0xdu - (uint32_t)t3)) >> 0x1fu))) - ((uint32_t)(((int32_t)(0xdu - (uint32_t)t3)) >> 0x1fu));
+        t7 = ((0xau - (uint32_t)t1) ^ ((uint32_t)(((int32_t)(0xau - (uint32_t)t1)) >> 0x1fu))) - ((uint32_t)(((int32_t)(0xau - (uint32_t)t1)) >> 0x1fu));
+        if (((int32_t)(((0xau - (uint32_t)t1) ^ ((uint32_t)(((int32_t)(0xau - (uint32_t)t1)) >> 0x1fu))) - ((uint32_t)(((int32_t)(0xau - (uint32_t)t1)) >> 0x1fu)))) <= ((int32_t)t6))
         {
             eax = t7;
             ecx = t6;
-            edx = (uint32_t)((int32_t)(0xau - t1) >> 0x1fu);
+            edx = (uint32_t)(((int32_t)(0xau - (uint32_t)t1)) >> 0x1fu);
             esi = t1;
             edi = t3;
-            loc_4 = 0xdu - t3;
+            loc_4 = 0xdu - (uint32_t)t3;
             loc_c = t4;
             loc_10 = t5;
             loc_18 = t6;
             loc_14 = t7;
             if (edi != 0xdu)
             {
-L_101d4431: ;
-                t19 = eax + arg_0x4;
-                t20 = arg_0x4;
-                arg_0x4 = (uint32_t)(t19);
-                if ((int32_t)(eax + t20) <= (int32_t)ecx)
+            L_101d4431:;
+                t19 = ((uint32_t)eax) + ((uint32_t)arg_0x4);
+                t20 = (uint32_t)arg_0x4;
+                arg_0x4 = t19;
+                if (((int32_t)(((uint32_t)eax) + t20)) <= ((int32_t)((uint32_t)ecx)))
                 {
                     edx = t19;
-                    edi = edi + loc_10;
+                    edi = (uint32_t)edi + loc_10;
                 }
                 else
                 {
                     edx = t19;
-                    edi = edi + loc_10;
-                    arg_0x4 = (uint32_t)(edx - loc_4);
-                    esi = esi + loc_c;
+                    edi = (uint32_t)edi + loc_10;
+                    arg_0x4 = (uint32_t)(((uint32_t)edx) - ((uint32_t)loc_4));
+                    esi = (uint32_t)esi + loc_c;
                 }
-                t21 = xi_ld32(XI_PTR(unsigned char *, ebx) + (16));
+                t21 = ebx->f_10;
                 *out_eax = t21;
-                *out_edx = edx;
-                pnx_esp = pnx_sp0_src - 0x2cu;
-    t22 = (uint32_t)(uintptr_t)((YkMyroom_fn_101d5e00((uint32_t)(uintptr_t)(self), t21, esi, edi, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+                *out_edx = (uint32_t)edx;
+                t22 = (YkMyroom_fn_101d5e00((struct o_101d4500_1 *)self, t21, esi, edi, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_101cea80_0 *)(*out_eax)));
                 t23 = (*out_edx);
-                t24 = xi_ld32(XI_PTR(unsigned char *, ebx) + (16));
+                t24 = ebx->f_10;
                 *out_eax = t24;
                 *out_edx = t23;
-    t25 = (uint32_t)(uintptr_t)((YkMyroom_fn_101d5e00((uint32_t)(uintptr_t)(self), t24, esi, edi, 1u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+                t25 = (YkMyroom_fn_101d5e00((struct o_101d4500_1 *)self, t24, esi, edi, 1u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_101cea80_0 *)(*out_eax)));
                 t26 = (*out_edx);
-                if (t22 == 0u)
+                if (t22 == 0)
                 {
-                    eax = t25;
+                    eax = (uintptr_t)t25;
                     edx = t26;
                 }
                 else
                 {
-                    eax = t25;
+                    eax = (uintptr_t)t25;
                     edx = t26;
-                    ebp = t22;
+                    ebp = (uintptr_t)t22;
                     loc_8 = t25;
                     *out_edx = edx;
-                    pnx_esp = pnx_sp0_src - 0x2cu;
-                    (YkFurniture_SetColor(XI_CAST(unsigned char *, ebp), 0x20202020u, eax, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    (YkFurniture_SetColor(-52, (uintptr_t)((struct o_101cea80_0 *)ebp), 0x20202020u, eax, (*out_edx), &pnx_callee_ecx, out_edx), 0u);
                     t27 = (*out_edx);
-                    eax = loc_8;
+                    eax = (uintptr_t)loc_8;
                     edx = t27;
                 }
-                if (eax != 0u)
+                if (((struct o_101cea80_0 *)eax) != 0)
                 {
                     *out_edx = edx;
-                    pnx_esp = pnx_sp0_src - 0x2cu;
-                    t28 = YkFurniture_SetColor(XI_CAST(unsigned char *, eax), 0x20202020u, eax, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+                    t28 = YkFurniture_SetColor(-52, (uintptr_t)((struct o_101cea80_0 *)eax), 0x20202020u, (uintptr_t)((struct o_101cea80_0 *)eax), (*out_edx), &pnx_callee_ecx, out_edx);
                     t29 = (*out_edx);
                     eax = t28;
                     edx = t29;
                 }
-                if (edi != 0xdu) goto L_101d4429;
+                if (edi != 0xdu)
+                {
+                    goto L_101d4429;
+                }
             }
         }
         else
         {
             eax = t7;
             ecx = t6;
-            edx = (uint32_t)((int32_t)(0xau - t1) >> 0x1fu);
-            ebp = 0xau - t1;
+            edx = (uint32_t)(((int32_t)(0xau - (uint32_t)t1)) >> 0x1fu);
+            ebp = 0xau - (uint32_t)t1;
             esi = t1;
             edi = t3;
             loc_c = t4;
@@ -164,69 +174,68 @@ L_101d4431: ;
             loc_14 = t7;
             if (esi != 0xau)
             {
-L_101d43a2: ;
-                t8 = ecx + arg_0x4;
-                t9 = arg_0x4;
-                arg_0x4 = (uint32_t)(t8);
-                if ((int32_t)(ecx + t9) <= (int32_t)eax)
+            L_101d43a2:;
+                t8 = ((uint32_t)ecx) + ((uint32_t)arg_0x4);
+                t9 = (uint32_t)arg_0x4;
+                arg_0x4 = t8;
+                if (((int32_t)(((uint32_t)ecx) + t9)) <= ((int32_t)eax))
                 {
                     edx = t8;
-                    esi = esi + loc_c;
+                    esi = (uint32_t)esi + loc_c;
                 }
                 else
                 {
                     edx = t8;
-                    esi = esi + loc_c;
-                    arg_0x4 = (uint32_t)(edx - ebp);
-                    edi = edi + loc_10;
+                    esi = (uint32_t)esi + loc_c;
+                    arg_0x4 = (uint32_t)(((uint32_t)edx) - ((uint32_t)ebp));
+                    edi = (uint32_t)edi + loc_10;
                 }
-                t10 = xi_ld32(XI_PTR(unsigned char *, ebx) + (16));
+                t10 = ebx->f_10;
                 *out_eax = t10;
-                *out_edx = edx;
-                pnx_esp = pnx_sp0_src - 0x2cu;
-    t11 = (uint32_t)(uintptr_t)((YkMyroom_fn_101d5e00((uint32_t)(uintptr_t)(self), t10, esi, edi, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+                *out_edx = (uint32_t)edx;
+                t11 = (YkMyroom_fn_101d5e00((struct o_101d4500_1 *)self, t10, esi, edi, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_101cea80_0 *)(*out_eax)));
                 t12 = (*out_edx);
-                t13 = xi_ld32(XI_PTR(unsigned char *, ebx) + (16));
+                t13 = ebx->f_10;
                 *out_eax = t13;
                 *out_edx = t12;
-    t14 = (uint32_t)(uintptr_t)((YkMyroom_fn_101d5e00((uint32_t)(uintptr_t)(self), t13, esi, edi, 1u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+                t14 = (YkMyroom_fn_101d5e00((struct o_101d4500_1 *)self, t13, esi, edi, 1u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_101cea80_0 *)(*out_eax)));
                 t15 = (*out_edx);
-                if (t11 == 0u)
+                if (t11 == 0)
                 {
-                    eax = t14;
+                    eax = (uintptr_t)t14;
                     edx = t15;
                 }
                 else
                 {
-                    eax = t14;
-                    ecx = t11;
+                    eax = (uintptr_t)t14;
+                    ecx = (uintptr_t)t11;
                     edx = t15;
-                    loc_4 = t14;
+                    loc_4 = (uintptr_t)t14;
                     *out_edx = edx;
-                    pnx_esp = pnx_sp0_src - 0x2cu;
-                    (YkFurniture_SetColor(XI_CAST(unsigned char *, ecx), 0x20202020u, eax, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    (YkFurniture_SetColor(-52, (uintptr_t)((struct o_101cea80_0 *)ecx), 0x20202020u, eax, (*out_edx), &pnx_callee_ecx, out_edx), 0u);
                     t16 = (*out_edx);
-                    eax = loc_4;
+                    eax = (uintptr_t)((struct o_101cea80_0 *)loc_4);
                     edx = t16;
                 }
-                if (eax != 0u)
+                if (((struct o_101cea80_0 *)eax) != 0)
                 {
                     *out_edx = edx;
-                    pnx_esp = pnx_sp0_src - 0x2cu;
-                    t17 = YkFurniture_SetColor(XI_CAST(unsigned char *, eax), 0x20202020u, eax, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+                    t17 = YkFurniture_SetColor(-52, (uintptr_t)((struct o_101cea80_0 *)eax), 0x20202020u, (uintptr_t)((struct o_101cea80_0 *)eax), (*out_edx), &pnx_callee_ecx, out_edx);
                     t18 = (*out_edx);
                     eax = t17;
                     edx = t18;
                 }
-                if (esi != 0xau) goto L_101d439a;
+                if (esi != 0xau)
+                {
+                    goto L_101d439a;
+                }
             }
         }
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x2cu;
-        t30 = (YkFurniture_GetY(XI_CAST(uint32_t *, ebx), out_eax), (*out_eax));
+        t30 = (YkFurniture_GetY((struct o_101cead0_0 *)ebx, out_eax), (*out_eax));
         t31 = (*out_edx);
-        if (t30 == 0u)
+        if (t30 == 0)
         {
             eax = t30;
             edx = t31;
@@ -237,45 +246,45 @@ L_101d43a2: ;
             edx = t31;
             *out_eax = eax;
             *out_edx = edx;
-            t32 = xi_ld32(XI_PTR(unsigned char *, ebx) + (16));
-            pnx_esp = pnx_sp0_src - 0x2cu;
-            t33 = (YkFurniture_GetZ(XI_CAST(uint32_t *, ebx), out_eax), (*out_eax));
+            t32 = ebx->f_10;
+            t33 = (YkFurniture_GetZ((struct o_101ceae0_0 *)ebx, out_eax), (*out_eax));
             t34 = (*out_edx);
             *out_edx = t34;
-            pnx_esp = pnx_sp0_src - 0x30u;
-            t35 = (YkFurniture_GetX(XI_CAST(uint32_t *, ebx), out_eax), (*out_eax));
+            t35 = (YkFurniture_GetX((struct o_101ceac0_0 *)ebx, out_eax), (*out_eax));
             t36 = (*out_edx);
             *out_edx = t36;
-            pnx_esp = pnx_sp0_src - 0x34u;
-    t37 = (uint32_t)(uintptr_t)((YkMyroom_fn_101d5e00((uint32_t)(uintptr_t)(self), t32, t35, t33, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+            t37 = (YkMyroom_fn_101d5e00((struct o_101d4500_1 *)self, t32, t35, t33, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_101cea80_0 *)(*out_eax)));
             t38 = (*out_edx);
-            if (t37 == 0u)
+            if (t37 == 0)
             {
-                eax = t37;
+                eax = (uintptr_t)t37;
                 edx = t38;
             }
             else
             {
-                eax = t37;
+                eax = (uintptr_t)t37;
                 edx = t38;
                 *out_edx = edx;
-                pnx_esp = pnx_sp0_src - 0x2cu;
-                t39 = YkFurniture_SetColor(XI_CAST(unsigned char *, eax), 0x80808080u, eax, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+                t39 = YkFurniture_SetColor(-52, (uintptr_t)((struct o_101cea80_0 *)eax), 0x80808080u, (uintptr_t)((struct o_101cea80_0 *)eax), (*out_edx), &pnx_callee_ecx, out_edx);
                 t40 = (*out_edx);
                 eax = t39;
                 edx = t40;
             }
         }
-        pnx_esp = pnx_sp0_src - 0x2cu;
-        (YkFurniture_SetColor(XI_CAST(unsigned char *, ebx), 0x80808080u, eax, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (YkFurniture_SetColor(-52, (uintptr_t)ebx, 0x80808080u, eax, (*out_edx), &pnx_callee_ecx, out_edx), 0u);
     }
     return;
-L_101d439a: ;
+L_101d439a:;
     eax = loc_14;
     ecx = loc_18;
     goto L_101d43a2;
-L_101d4429: ;
-    eax = loc_14;
+L_101d4429:;
+    eax = (uint32_t)loc_14;
     ecx = loc_18;
     goto L_101d4431;
 }
+
+#undef YkFurniture_SetColor
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkMyroom_HideOccluders(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) YkMyroom_HideOccluders((struct o_101d4310_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

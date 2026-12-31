@@ -24,11 +24,13 @@
 
 uint32_t StAvatarScene_InitScene(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
@@ -206,7 +208,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     *out_ecx = t2;
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t4 = (sqsnScenePreallocate(XI_CAST(unsigned char *, (*out_ecx)), 0x1099b13cu, 7u, 6u, 4u, 1u, 0u, ebp, ebx, edi, edx, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t4 = (sqsnScenePreallocate(XI_CAST(unsigned char *, (*out_ecx)), 4u, 1u, 0x1099b13cu, 7u, 6u, 0u, ebp, ebx, edi, edx, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;
@@ -240,7 +242,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     *out_ecx = t10;
     *out_edx = t11;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    *out_eax = (sqxfXformTD_Update(esi - 0x60u, esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    *out_eax = (sqxfXformTD_Update(esi - 0x60u, esi, (pnx_esp - 0x8u), pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     *out_eax = esi - 0x44u;
@@ -304,7 +306,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     *out_ecx = t28;
     *out_edx = t29;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t30 = (StAvatar_UpdateTransform((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t30 = (StAvatar_UpdateTransform((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t31 = (*out_ecx);
     t32 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x1099ccf8u) = (uint32_t)(0u);
@@ -389,7 +391,7 @@ E_10270e2d:
         *out_eax = eax;
         *out_ecx = t47;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t48 = SqsnScene_LayerAddItem(0x1099b13cu, eax, t47, edi, 3u, edi, edx, esi, (pnx_esp - 0x18u), 0x1099b13cu, (uint32_t *)(uintptr_t)(out_ecx));
+        t48 = SqsnScene_LayerAddItem(edi, 3u, eax, t47, 3u, edi, edx, esi, (pnx_esp - 0x18u), 0x1099b13cu, (uint32_t *)(uintptr_t)(out_ecx));
         t49 = (*out_ecx);
         xi_st32(XI_PTR(unsigned char *, 0x1099bb88u + esi * 4u), (uint32_t)(t48));
         *out_ecx = t49;
@@ -460,7 +462,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     t72 = (*out_ecx);
     t73 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x1cu;
-    *out_eax = (SqsnScene_SetItemByte19(0x1099b13cu, 2u, 1u), 0u);
+    *out_eax = (SqsnScene_SetItemByte19(0x1099b13cu, 2u, 1u, &pnx_callee_eax), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

@@ -30,7 +30,7 @@ void SqmoFrameChannel_in_file_sqmoMixerMotion_step_in_file_sqArray_e(struct o_10
     param_1->f_20 = 0;
     param_1->f_24 = 0x3f800000;
     param_1->f_28 = 0;
-    uVar1 = (Sqgx_in_file_sqArray_e(-12, 4, 4, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    uVar1 = (Sqgx_in_file_sqArray_e(-16, 4, 4, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
     param_1->f_2c = uVar1;
     param_1->f_30 = 0;
     return;

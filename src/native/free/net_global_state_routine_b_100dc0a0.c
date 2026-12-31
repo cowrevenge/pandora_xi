@@ -44,7 +44,7 @@ E_100dc0a0:;
     eax = t4;
     esi = (uintptr_t)t2;
 E_100dc0c8:;
-    t5 = ((struct o_100c4b00_v29 *)esi)->f_c * 0x3cu;
+    t5 = ((struct o_10038e10_v592 *)esi)->f_c * 0x3cu;
     *out_esi = in_esi;
     *out_edx = t5 - eax;
     return t5 - eax;

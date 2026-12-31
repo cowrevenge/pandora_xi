@@ -21,7 +21,7 @@ uint32_t gcMyroomPlantStopSet(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint3
     uintptr_t t4;
     *out_ecx = (uint8_t)arg2;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0xffu, (uint8_t)arg2, (uint16_t)arg3, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xffu, out_eax, out_ecx, out_edx, 0xffu, 0xffu);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), (uint8_t)arg2, (uint16_t)arg3, (uint16_t)arg3, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xffu, out_eax, out_ecx, out_edx, 0xffu);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0)

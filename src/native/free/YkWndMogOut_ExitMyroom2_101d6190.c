@@ -3,7 +3,7 @@
 #include "YkWndMogOut_ExitMyroom2_101d6190.h"
 #include "XiAtelBuff_MyroomOut_1008aec0.h"
 
-void YkWndMogOut_ExitMyroom2(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndMogOut_ExitMyroom2(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -34,5 +34,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t4;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

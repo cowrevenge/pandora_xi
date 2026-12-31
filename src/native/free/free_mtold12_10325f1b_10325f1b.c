@@ -4,7 +4,7 @@
 #include "free_add_12_10325e62_10325e62.h"
 #include "free_shl_12_10325ec0_10325ec0.h"
 
-void free_mtold12_10325f1b(uint32_t pnx_entry, void *self, uintptr_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_esi, struct o_10024410_9 *machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t arg_0x4, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void free_mtold12_10325f1b(uint32_t pnx_entry, void *self, uintptr_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_esi, struct o_10023290_v29 *machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t arg_0x4, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -48,7 +48,7 @@ void free_mtold12_10325f1b(uint32_t pnx_entry, void *self, uintptr_t arg2, uint3
     uintptr_t esi = in_esi;
     uintptr_t loc_20;
     uint32_t loc_8;
-    struct o_10325f1b_13 *t1;
+    struct o_102bb630_15 *t1;
     uintptr_t t10;
     uint32_t t11;
     uint32_t t12;
@@ -203,7 +203,7 @@ E_10325f1b:;
     l_18 = in_ebx;
     l_1c = in_esi;
     l_8 = 0x404eu;
-    t1 = ((struct o_10325f1b_13 *)arg_0xc);
+    t1 = ((struct o_102bb630_15 *)arg_0xc);
     t1->f_0 = 0u;
     t1->f_4 = 0u;
     t1->f_8 = 0u;
@@ -241,7 +241,7 @@ E_10325f1b:;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = (uint32_t)edx;
-        t2 = (free_shl_12_10325ec0((struct o_10175910_1 *)l_24, esi, out_eax, out_ecx), (*out_eax));
+        t2 = (free_shl_12_10325ec0((struct o_1016cc50_5 *)l_24, esi, out_eax, out_ecx), (*out_eax));
         t3 = (*out_ecx);
         t4 = (uint32_t)(*out_edx);
         eax = t2;
@@ -251,7 +251,7 @@ E_10325f1b:;
         l_28 = ebx;
         *out_ecx = ecx;
         *out_edx = (uint32_t)edx;
-        (free_shl_12_10325ec0((struct o_10175910_1 *)ebx, esi, out_eax, out_ecx), 0u);
+        (free_shl_12_10325ec0((struct o_1016cc50_5 *)ebx, esi, out_eax, out_ecx), 0u);
         t5 = (*out_ecx);
         t6 = (uint32_t)(*out_edx);
         ecx = t5;
@@ -272,7 +272,7 @@ E_10325f1b:;
         l_34 = ebx;
         *out_ecx = ecx;
         *out_edx = (uint32_t)edx;
-        (free_shl_12_10325ec0((struct o_10175910_1 *)ebx, esi, out_eax, out_ecx), 0u);
+        (free_shl_12_10325ec0((struct o_1016cc50_5 *)ebx, esi, out_eax, out_ecx), 0u);
         t10 = (*out_ecx);
         t11 = (uint32_t)(*out_edx);
         ecx = t10;
@@ -333,16 +333,16 @@ E_10325fbc:;
     loc_8 = l_8;
 L_10325fc1:;
 E_10325fc1:;
-    t25 = ((struct o_100e70b0_0 *)ebx)->f_8;
+    t25 = ((struct o_10033a70_1 *)ebx)->f_8;
     if ((t25 & 0x8000u) != 0u)
     {
         goto L_10325fd6;
     }
 E_10325fc6:;
-    l_20 = (uintptr_t)((struct o_100e70b0_0 *)ebx);
+    l_20 = (uintptr_t)((struct o_10033a70_1 *)ebx);
     *out_eax = eax;
     *out_edx = (uint32_t)edx;
-    t26 = (free_shl_12_10325ec0((struct o_10175910_1 *)((struct o_100e70b0_0 *)ebx), esi, out_eax, out_ecx), (*out_eax));
+    t26 = (free_shl_12_10325ec0((struct o_1016cc50_5 *)((struct o_10033a70_1 *)ebx), esi, out_eax, out_ecx), (*out_eax));
     t27 = (uint32_t)(*out_edx);
     eax = t26;
     edx = t27;
@@ -380,4 +380,4 @@ E_10325fd6:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_mtold12_10325f1b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a11) free_mtold12_10325f1b(((a0) == 0x10325f3eu ? 1u : (a0) == 0x10325f42u ? 2u : (a0) == 0x10325f50u ? 3u : (a0) == 0x10325f56u ? 4u : (a0) == 0x10325f60u ? 5u : (a0) == 0x10325f66u ? 6u : (a0) == 0x10325f81u ? 7u : (a0) == 0x10325f8cu ? 8u : (a0) == 0x10325f8fu ? 9u : (a0) == 0x10325f94u ? 10u : (a0) == 0x10325fbcu ? 11u : (a0) == 0x10325fc1u ? 12u : (a0) == 0x10325fc6u ? 13u : (a0) == 0x10325fccu ? 14u : (a0) == 0x10325fd6u ? 15u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (struct o_10024410_9 *)(uintptr_t)(a8), (a9), (a10), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define free_mtold12_10325f1b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a11) free_mtold12_10325f1b(((a0) == 0x10325f3eu ? 1u : (a0) == 0x10325f42u ? 2u : (a0) == 0x10325f50u ? 3u : (a0) == 0x10325f56u ? 4u : (a0) == 0x10325f60u ? 5u : (a0) == 0x10325f66u ? 6u : (a0) == 0x10325f81u ? 7u : (a0) == 0x10325f8cu ? 8u : (a0) == 0x10325f8fu ? 9u : (a0) == 0x10325f94u ? 10u : (a0) == 0x10325fbcu ? 11u : (a0) == 0x10325fc1u ? 12u : (a0) == 0x10325fc6u ? 13u : (a0) == 0x10325fccu ? 14u : (a0) == 0x10325fd6u ? 15u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (struct o_10023290_v29 *)(uintptr_t)(a8), (a9), (a10), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))

@@ -9,7 +9,7 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t makeActionPacket(void *self, uintptr_t arg4, uintptr_t arg5, uint32_t arg6, uintptr_t arg7, uintptr_t arg8, uintptr_t arg1, uint32_t arg2, uintptr_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx)
+uintptr_t makeActionPacket(void *self, uintptr_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uintptr_t arg8, uintptr_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
@@ -19,7 +19,7 @@ uint32_t makeActionPacket(void *self, uintptr_t arg4, uintptr_t arg5, uint32_t a
     uintptr_t t2;
     *out_eax = arg8;
     *out_ecx = (uintptr_t)self;
-    t1 = ((struct o_100780d0_v8 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x1au, arg8, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, 0x1au, out_eax, out_ecx, &pnx_callee_edx, 0x1au, 0x1au, arg8));
+    t1 = ((struct o_100780d0_v8 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), arg8, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, 0x1au, out_eax, out_ecx, &pnx_callee_edx, 0x1au, arg8, 0u));
     t2 = (*out_ecx);
     if (t1 == 0)
     {
@@ -39,10 +39,10 @@ uint32_t makeActionPacket(void *self, uintptr_t arg4, uintptr_t arg5, uint32_t a
     return 0u;
 L_1007812c:;
     return 0xffffffffu;
-    return (uint32_t)eax;
+    return eax;
 }
 
 #undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define makeActionPacket(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a9) makeActionPacket((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define makeActionPacket(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a9) makeActionPacket((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

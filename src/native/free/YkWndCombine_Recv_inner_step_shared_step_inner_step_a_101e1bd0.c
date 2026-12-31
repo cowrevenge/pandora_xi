@@ -31,7 +31,7 @@ extern uintptr_t YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_ste
 #else
 extern void YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step(uintptr_t, uintptr_t, uintptr_t);
 #endif
-uint32_t YkWndCombine_Recv_inner_step_shared_step_inner_step_a(struct o_101e1bd0_0 *self, struct o_101e1bd0_1 *arg1, uint32_t in_eax, uint32_t in_ebx, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t YkWndCombine_Recv_inner_step_shared_step_inner_step_a(struct o_101e0a90_v79 *self, struct o_101e1bd0_1 *arg1, uint32_t in_eax, uint32_t in_ebx, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
@@ -175,7 +175,7 @@ L_101e1c35:;
         arg1->f_9 = (uint8_t)(arg1->f_9 | 0x80u);
     }
     *out_eax = eax;
-    t17 = (uint32_t)((uint32_t)((XI_AT(-24) YkWndCombine_do_game_get_member_indirect_b_shared_step(0u, (struct o_101e1eb0_1 *)self, (struct o_101e1eb0_2 *)((struct o_101e1bd0_v4 *)esi), (struct o_101e1eb0_3 *)eax, edx, (uintptr_t)((struct o_101e1bd0_v4 *)esi), out_ecx, out_edx, &pnx_callee_esi)), 0u));
+    t17 = (uint32_t)((uint32_t)((XI_AT(-24) YkWndCombine_do_game_get_member_indirect_b_shared_step(0u, (struct o_101e1d70_0 *)self, (struct o_101e1d70_v37 *)((struct o_101e1bd0_v4 *)esi), (struct o_101e1d40_v3 *)eax, edx, (uintptr_t)((struct o_101e1bd0_v4 *)esi), out_ecx, out_edx, &pnx_callee_esi)), 0u));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     return t17 & 0xffffff00u;
@@ -192,4 +192,4 @@ L_101e1c82:;
 #undef YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndCombine_Recv_inner_step_shared_step_inner_step_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a6) YkWndCombine_Recv_inner_step_shared_step_inner_step_a((struct o_101e1bd0_0 *)(uintptr_t)(a0), (struct o_101e1bd0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define YkWndCombine_Recv_inner_step_shared_step_inner_step_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a6) YkWndCombine_Recv_inner_step_shared_step_inner_step_a((struct o_101e0a90_v79 *)(uintptr_t)(a0), (struct o_101e1bd0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

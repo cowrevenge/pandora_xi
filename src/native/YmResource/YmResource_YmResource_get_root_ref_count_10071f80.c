@@ -5,8 +5,8 @@
 
 void YmResource_YmResource_get_root_ref_count(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    struct o_10071f50_v2 *iVar1;
-    iVar1 = (YmResource_YmResource_GetRootParent((struct o_10072240_0 *)(*out_ecx), out_eax), ((struct o_10071f50_v2 *)(*out_eax)));
+    struct o_10071f50_v1 *iVar1;
+    iVar1 = (YmResource_YmResource_GetRootParent(0, out_eax), ((struct o_10071f50_v1 *)(*out_eax)));
     *out_eax = iVar1->f_1c;
     return;
 }

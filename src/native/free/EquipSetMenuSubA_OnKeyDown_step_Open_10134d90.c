@@ -40,7 +40,7 @@ uint32_t EquipSetMenuSubA_OnKeyDown_step_Open(uintptr_t arg1, uintptr_t in_df, u
     uintptr_t t11;
     uint32_t t12;
     uintptr_t t2;
-    struct o_10134d90_t3 *t3;
+    struct o_100412b0_v747 *t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -70,7 +70,7 @@ L_10134daa:;
     {
         ecx = g_105781c8;
         *out_eax = eax;
-        t1 = ((struct o_10134d90_v6 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(0x10u), out_eax, out_ecx, out_edx)));
+        t1 = ((struct o_10134d90_v6 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x10u), out_eax, out_ecx, out_edx)));
         t2 = (*out_edx);
         if (t1 == 0)
         {
@@ -81,7 +81,7 @@ L_10134daa:;
         {
             eax = (uintptr_t)t1;
             edx = t2;
-            ((struct o_10134d90_v6 *)eax)->f_0 = (struct o_10134d90_t3 *)c_10333830;
+            ((struct o_10134d90_v6 *)eax)->f_0 = (struct o_100412b0_v747 *)c_10333830;
             ecx = (uintptr_t)((struct o_10134d90_v6 *)eax);
         }
         g_105781c8 = (uintptr_t)((struct o_10134d90_v12 *)ecx);

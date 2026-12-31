@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_png_do_read_filler_102f0bdf.h"
 
-uintptr_t D3DX_png_do_read_filler(uint32_t pnx_entry, uintptr_t self, uint32_t arg4, uint32_t arg2, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_ecx, void *in_edi, struct o_101c4a50_v0 *in_esi, uintptr_t arg_0x4, uint32_t arg_0x7, uintptr_t arg_0xc, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t D3DX_png_do_read_filler(uint32_t pnx_entry, uintptr_t self, uint32_t arg4, uint32_t arg2, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_ecx, void *in_edi, struct o_102f0bdf_8 *in_esi, uintptr_t arg_0x4, uint32_t arg_0x7, uintptr_t arg_0xc, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     uint32_t l_14;
     uint32_t l_10;
@@ -49,7 +49,7 @@ uintptr_t D3DX_png_do_read_filler(uint32_t pnx_entry, uintptr_t self, uint32_t a
     uint32_t t37;
     uint32_t t38;
     uint32_t t39;
-    struct o_102bff09_9 *t4;
+    struct o_102f0bdf_10 *t4;
     uintptr_t t40;
     uintptr_t t5;
     uint32_t t6;
@@ -644,9 +644,9 @@ uintptr_t D3DX_png_do_read_filler(uint32_t pnx_entry, uintptr_t self, uint32_t a
     }
 E_102f0bdf:;
     t1 = arg_0xc;
-    t2 = ((struct o_102bff09_9 *)arg_0x4)->f_0;
-    t3 = ((struct o_102bff09_9 *)arg_0x4)->f_8;
-    t4 = ((struct o_102bff09_9 *)arg_0x4);
+    t2 = ((struct o_102f0bdf_10 *)arg_0x4)->f_0;
+    t3 = ((struct o_102f0bdf_10 *)arg_0x4)->f_8;
+    t4 = ((struct o_102f0bdf_10 *)arg_0x4);
     arg_0x7 = (uint32_t)((uint8_t)((uint32_t)t1 >> 8u));
     if (((uint8_t)t3) != 0u)
     {
@@ -663,9 +663,9 @@ E_102f0bdf:;
     ebx = (uint32_t)t1 >> 8u;
     esi = (uintptr_t)t4;
 E_102f0c01:;
-    if (((struct o_102bff09_v213 *)esi)->f_9 != 8u)
+    if (((struct o_102f0a24_v287 *)esi)->f_9 != 8u)
     {
-        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102bff09_v213 *)esi)->f_9;
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102f0a24_v287 *)esi)->f_9;
         goto L_102f0c59;
     }
 E_102f0c09:;
@@ -724,12 +724,12 @@ E_102f0c09:;
         ((uint8_t *)edi)[-1] = (uint8_t)((uint8_t)edx);
     }
 E_102f0c4a:;
-    ((struct o_102bff09_v259 *)esi)->f_a = (uint8_t)2u;
-    ((struct o_102bff09_v259 *)esi)->f_b = (uint8_t)0x10u;
+    ((struct o_102f0bdf_v324 *)esi)->f_a = (uint8_t)2u;
+    ((struct o_102f0bdf_v324 *)esi)->f_b = (uint8_t)0x10u;
     eax = (uint32_t)eax * 2u;
 L_102f0e0f:;
 E_102f0e0f:;
-    ((struct o_1001b0f0_v30 *)esi)->f_4 = eax;
+    ((struct o_10019030_0 *)esi)->f_4 = eax;
 L_102f0e12:;
 E_102f0e12:;
     *out_edx = edx;
@@ -810,8 +810,8 @@ E_102f0c62:;
         ((uint8_t *)ecx)[-2] = (uint8_t)((uint8_t)edx);
     }
 E_102f0cd2:;
-    ((struct o_102bff09_v259 *)esi)->f_a = (uint8_t)2u;
-    ((struct o_102bff09_v259 *)esi)->f_b = (uint8_t)0x20u;
+    ((struct o_102f0bdf_v324 *)esi)->f_a = (uint8_t)2u;
+    ((struct o_102f0bdf_v324 *)esi)->f_b = (uint8_t)0x20u;
     eax = (uint32_t)eax << 2u;
     goto L_102f0e0f;
 L_102f0ce2:;
@@ -821,9 +821,9 @@ E_102f0ce2:;
         goto L_102f0e12;
     }
 E_102f0ceb:;
-    if (((struct o_102bff09_v213 *)esi)->f_9 != 8u)
+    if (((struct o_102f0a24_v287 *)esi)->f_9 != 8u)
     {
-        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102bff09_v213 *)esi)->f_9;
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102f0a24_v287 *)esi)->f_9;
         goto L_102f0d67;
     }
 E_102f0cf3:;
@@ -894,11 +894,11 @@ E_102f0cf3:;
         ((uint8_t *)edi)[-1] = (uint8_t)((uint8_t)edx);
     }
 E_102f0d5b:;
-    ((struct o_102bff09_v401 *)esi)->f_b = (uint8_t)0x20u;
+    ((struct o_102f0bdf_v460 *)esi)->f_b = (uint8_t)0x20u;
     eax = (uint32_t)eax << 2u;
 L_102f0e0b:;
 E_102f0e0b:;
-    ((struct o_102bff09_v403 *)esi)->f_a = (uint8_t)4u;
+    ((struct o_102f0bdf_v462 *)esi)->f_a = (uint8_t)4u;
     goto L_102f0e0f;
 L_102f0d67:;
 E_102f0d67:;
@@ -990,10 +990,10 @@ E_102f0d70:;
         ((uint8_t *)ecx)[-2] = (uint8_t)((uint8_t)edx);
     }
 E_102f0e04:;
-    ((struct o_102bff09_v401 *)esi)->f_b = (uint8_t)0x40u;
+    ((struct o_102f0bdf_v460 *)esi)->f_b = (uint8_t)0x40u;
     eax = (uint32_t)eax << 3u;
     goto L_102f0e0b;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_do_read_filler(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)D3DX_png_do_read_filler(((a0) == 0x102f0c01u ? 1u : (a0) == 0x102f0c09u ? 2u : (a0) == 0x102f0c17u ? 3u : (a0) == 0x102f0c1cu ? 4u : (a0) == 0x102f0c22u ? 5u : (a0) == 0x102f0c30u ? 6u : (a0) == 0x102f0c35u ? 7u : (a0) == 0x102f0c39u ? 8u : (a0) == 0x102f0c3cu ? 9u : (a0) == 0x102f0c4au ? 10u : (a0) == 0x102f0c59u ? 11u : (a0) == 0x102f0c62u ? 12u : (a0) == 0x102f0c6bu ? 13u : (a0) == 0x102f0c77u ? 14u : (a0) == 0x102f0c80u ? 15u : (a0) == 0x102f0c9au ? 16u : (a0) == 0x102f0ca2u ? 17u : (a0) == 0x102f0caeu ? 18u : (a0) == 0x102f0cb1u ? 19u : (a0) == 0x102f0cd2u ? 20u : (a0) == 0x102f0ce2u ? 21u : (a0) == 0x102f0cebu ? 22u : (a0) == 0x102f0cf3u ? 23u : (a0) == 0x102f0cfcu ? 24u : (a0) == 0x102f0d0bu ? 25u : (a0) == 0x102f0d11u ? 26u : (a0) == 0x102f0d2bu ? 27u : (a0) == 0x102f0d30u ? 28u : (a0) == 0x102f0d3eu ? 29u : (a0) == 0x102f0d41u ? 30u : (a0) == 0x102f0d5bu ? 31u : (a0) == 0x102f0d67u ? 32u : (a0) == 0x102f0d70u ? 33u : (a0) == 0x102f0d83u ? 34u : (a0) == 0x102f0d88u ? 35u : (a0) == 0x102f0d8eu ? 36u : (a0) == 0x102f0dc0u ? 37u : (a0) == 0x102f0dc3u ? 38u : (a0) == 0x102f0dcbu ? 39u : (a0) == 0x102f0dcfu ? 40u : (a0) == 0x102f0dd2u ? 41u : (a0) == 0x102f0e04u ? 42u : (a0) == 0x102f0e0bu ? 43u : (a0) == 0x102f0e0fu ? 44u : (a0) == 0x102f0e12u ? 45u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (void *)(uintptr_t)(a7), (struct o_101c4a50_v0 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define D3DX_png_do_read_filler(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)D3DX_png_do_read_filler(((a0) == 0x102f0c01u ? 1u : (a0) == 0x102f0c09u ? 2u : (a0) == 0x102f0c17u ? 3u : (a0) == 0x102f0c1cu ? 4u : (a0) == 0x102f0c22u ? 5u : (a0) == 0x102f0c30u ? 6u : (a0) == 0x102f0c35u ? 7u : (a0) == 0x102f0c39u ? 8u : (a0) == 0x102f0c3cu ? 9u : (a0) == 0x102f0c4au ? 10u : (a0) == 0x102f0c59u ? 11u : (a0) == 0x102f0c62u ? 12u : (a0) == 0x102f0c6bu ? 13u : (a0) == 0x102f0c77u ? 14u : (a0) == 0x102f0c80u ? 15u : (a0) == 0x102f0c9au ? 16u : (a0) == 0x102f0ca2u ? 17u : (a0) == 0x102f0caeu ? 18u : (a0) == 0x102f0cb1u ? 19u : (a0) == 0x102f0cd2u ? 20u : (a0) == 0x102f0ce2u ? 21u : (a0) == 0x102f0cebu ? 22u : (a0) == 0x102f0cf3u ? 23u : (a0) == 0x102f0cfcu ? 24u : (a0) == 0x102f0d0bu ? 25u : (a0) == 0x102f0d11u ? 26u : (a0) == 0x102f0d2bu ? 27u : (a0) == 0x102f0d30u ? 28u : (a0) == 0x102f0d3eu ? 29u : (a0) == 0x102f0d41u ? 30u : (a0) == 0x102f0d5bu ? 31u : (a0) == 0x102f0d67u ? 32u : (a0) == 0x102f0d70u ? 33u : (a0) == 0x102f0d83u ? 34u : (a0) == 0x102f0d88u ? 35u : (a0) == 0x102f0d8eu ? 36u : (a0) == 0x102f0dc0u ? 37u : (a0) == 0x102f0dc3u ? 38u : (a0) == 0x102f0dcbu ? 39u : (a0) == 0x102f0dcfu ? 40u : (a0) == 0x102f0dd2u ? 41u : (a0) == 0x102f0e04u ? 42u : (a0) == 0x102f0e0bu ? 43u : (a0) == 0x102f0e0fu ? 44u : (a0) == 0x102f0e12u ? 45u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (void *)(uintptr_t)(a7), (struct o_102f0bdf_8 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

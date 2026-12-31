@@ -10,7 +10,7 @@
 
 uint32_t XiSkeletonActor_XiSkeletonActor_build_trail_matrix(struct XiSkeletonActor *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x54u;
@@ -38,7 +38,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x58u);
     xi_st32(pnx_sp0 + (-84), (uint32_t)(arg1));
     *out_eax = arg1;
     *out_edx = t1;
-    t2 = XiSkeletonActor_XiSkeletonActor_get_origin_vector(XI_PTRP(struct XiSkeletonActor *, self), arg1, arg2, in_esi, (pnx_esp - 0xcu));
+    t2 = XiSkeletonActor_XiSkeletonActor_get_origin_vector(XI_PTRP(struct XiSkeletonActor *, self), arg1, arg2, in_esi, (pnx_sp0_src - 0x58u));
     t3 = (*out_edx);
     *out_edx = t3;
     t4 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), out_eax), (*out_eax));
@@ -48,11 +48,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x58u);
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-80), (uint32_t)(0x3fc90fdbu));
     *out_edx = t7;
-    t8 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), 0x3fc90fdbu, 0x3fc90fdbu, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), 0x3fc90fdbu, 0x3fc90fdbu, pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
     *out_edx = t9;
-    t10 = (Mat4_PreMultiply(XI_CAST(unsigned char *, arg2), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (Mat4_PreMultiply(XI_CAST(unsigned char *, arg2), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), in_ebx, in_edi, in_esi, (pnx_sp0_src - 0x54u), pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t11 = (*out_edx);
     t12 = (MathVector_Nop(), 0u);
     return (t12 & 0xffffff00u) | (uint8_t)t2;

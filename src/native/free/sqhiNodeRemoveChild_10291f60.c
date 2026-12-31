@@ -14,7 +14,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void sqhiNodeRemoveChild(uint32_t pnx_entry, void *self, struct o_10291f60_2 *arg1, struct o_10291f60_3 *arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t sqhiNodeRemoveChild(uint32_t pnx_entry, void *self, struct o_10291f60_2 *arg1, struct o_10291f60_3 *arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -171,15 +171,15 @@ E_10291f76:;
             ecx = (uintptr_t)((struct o_10291f60_v37 *)eax)->f_70;
             edx = (((uint32_t)edx) & 0xffffff00u) | ((uint8_t)(((uint32_t)edx) | 0xffu));
         E_10291f8c:;
-            ((struct o_10291f60_v41 *)eax)->f_70 = 0u;
+            ((struct o_10157cb0_v5 *)eax)->f_70 = 0u;
         }
         else
         {
             ecx = (uintptr_t)((struct o_10291f60_v37 *)eax)->f_70;
             edx = (((uint32_t)edx) & 0xffffff00u) | ((uint8_t)(((uint32_t)edx) | 0xffu));
         E_10291f84:;
-            t1 = ((struct o_10291f60_v41 *)ecx)->f_70;
-            ((struct o_10291f60_v41 *)eax)->f_70 = t1;
+            t1 = ((struct o_10157cb0_v5 *)ecx)->f_70;
+            ((struct o_10157cb0_v5 *)eax)->f_70 = t1;
             ecx = t1;
         }
     }
@@ -220,7 +220,7 @@ E_10291fba:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return;
+    return eax;
 L_10291fc1:;
 E_10291fc1:;
     arg2->f_68 = 0u;
@@ -229,7 +229,7 @@ E_10291fc1:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = (uint32_t)edx;
-    return;
+    return eax;
 }
 
 #undef sq_debug_printf
@@ -238,4 +238,4 @@ E_10291fc1:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqhiNodeRemoveChild(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a8) sqhiNodeRemoveChild(((a0) == 0x10291f76u ? 1u : (a0) == 0x10291f7au ? 2u : (a0) == 0x10291f84u ? 3u : (a0) == 0x10291f8cu ? 4u : (a0) == 0x10291f8fu ? 5u : (a0) == 0x10291f96u ? 6u : (a0) == 0x10291f9au ? 7u : (a0) == 0x10291faeu ? 8u : (a0) == 0x10291fbau ? 9u : (a0) == 0x10291fc1u ? 10u : 0u), (void *)(uintptr_t)(a1), (struct o_10291f60_2 *)(uintptr_t)(a2), (struct o_10291f60_3 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define sqhiNodeRemoveChild(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a8) sqhiNodeRemoveChild(((a0) == 0x10291f76u ? 1u : (a0) == 0x10291f7au ? 2u : (a0) == 0x10291f84u ? 3u : (a0) == 0x10291f8cu ? 4u : (a0) == 0x10291f8fu ? 5u : (a0) == 0x10291f96u ? 6u : (a0) == 0x10291f9au ? 7u : (a0) == 0x10291faeu ? 8u : (a0) == 0x10291fbau ? 9u : (a0) == 0x10291fc1u ? 10u : 0u), (void *)(uintptr_t)(a1), (struct o_10291f60_2 *)(uintptr_t)(a2), (struct o_10291f60_3 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

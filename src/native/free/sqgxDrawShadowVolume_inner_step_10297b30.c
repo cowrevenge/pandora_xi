@@ -5,7 +5,7 @@
 
 void sqgxDrawShadowVolume_inner_step(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    double pnx_callee_st = 0.0;
+    double pnx_callee_st[8] = {0.0};
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x58u;
@@ -218,7 +218,7 @@ E_10297c67:
     xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(arg4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
-    (sqgxDrawShadowVolume_do_sq_vec3_copy(arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), arg8, arg9, arg10, 0u, esi, (pnx_esp - 0x20u), arg9, arg10, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (sqgxDrawShadowVolume_do_sq_vec3_copy((uint32_t)(pnx_sp0_src + (uint32_t)(-36)), arg8, arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), eax, arg9, arg10, 0u, esi, (pnx_esp - 0x20u), arg9, arg10, pnx_callee_st, &pnx_callee_top, 0u), 0u);
     loc_28 = xi_ld32(pnx_sp0 + (-40));
     loc_2c = xi_ld32(pnx_sp0 + (-44));
     goto L_10297c9a;

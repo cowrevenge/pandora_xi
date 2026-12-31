@@ -56,7 +56,7 @@ E_101771b0:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-516));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x208u);
-    t1 = D3DXAssembleShaderFromFileA(0u, 0x10376ca4u, 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-516)), 0u, in_ebp, in_ebx, edi, edx, esi, in_fs_base, in_of, in_pf, in_sf, in_zf, edi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = D3DXAssembleShaderFromFileA(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-516)), 0u, 0x10376ca4u, 0u, 0u, in_ebp, in_ebx, edi, edx, esi, in_fs_base, in_of, in_pf, in_sf, in_zf, edi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_edx);
     eax = t1;
     edx = t2;

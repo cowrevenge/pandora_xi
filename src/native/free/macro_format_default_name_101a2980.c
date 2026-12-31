@@ -21,7 +21,7 @@ extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_
 #else
 extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-void macro_format_default_name(uint32_t pnx_entry, struct o_101a2980_1 *self, uint32_t arg1, uint8_t *arg2, uintptr_t in_ebp, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void macro_format_default_name(uint32_t pnx_entry, struct o_101a2980_1 *self, uintptr_t arg1, uint8_t *arg2, uintptr_t in_ebp, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -78,22 +78,22 @@ E_101a298d:;
         goto L_101a29c8;
     }
 E_101a2997:;
-    *out_eax = arg1 + 1u;
+    *out_eax = (uint32_t)arg1 + 1u;
     *out_ecx = (uintptr_t)self;
-    *out_edx = arg1 << 4u;
+    *out_edx = (uint32_t)arg1 << 4u;
     t1 = XI_CALL_AT(-8, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)0xau, (uintptr_t)0x6cu);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    t4 = (uintptr_t)(&self->a_1dc6[(int32_t)arg1]);
+    t4 = (uintptr_t)(&self->a_1dc6[(int32_t)((uint32_t)arg1)]);
     ((uint32_t)fn_10312031(-20, 0x0u, (*out_ecx), t4, t1, in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, t4, t1));
-    self->a_1dc6[(int32_t)arg1].f_f = (uint8_t)0u;
+    self->a_1dc6[(int32_t)((uint32_t)arg1)].f_f = (uint8_t)0u;
     *out_esi = in_esi;
     return;
 L_101a29c8:;
 E_101a29c8:;
-    t5 = (uintptr_t)(&self->a_1dc6[(int32_t)arg1]);
-    ((uint32_t)fn_10312090(t5, (uintptr_t)arg2, 0xfu, arg1 << 4u, (*out_edx), out_edx));
-    self->a_1dc6[(int32_t)arg1].f_f = (uint8_t)0u;
+    t5 = (uintptr_t)(&self->a_1dc6[(int32_t)((uint32_t)arg1)]);
+    ((uint32_t)fn_10312090(t5, (uintptr_t)arg2, 0xfu, (uint32_t)arg1 << 4u, (*out_edx), out_edx));
+    self->a_1dc6[(int32_t)((uint32_t)arg1)].f_f = (uint8_t)0u;
 L_101a29e8:;
 E_101a29e8:;
     *out_esi = in_esi;
@@ -105,4 +105,4 @@ E_101a29e8:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define macro_format_default_name(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) macro_format_default_name(((a0) == 0x101a2988u ? 1u : (a0) == 0x101a298du ? 2u : (a0) == 0x101a2997u ? 3u : (a0) == 0x101a29c8u ? 4u : (a0) == 0x101a29e8u ? 5u : 0u), (struct o_101a2980_1 *)(uintptr_t)(a1), (a2), (uint8_t *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define macro_format_default_name(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) macro_format_default_name(((a0) == 0x101a2988u ? 1u : (a0) == 0x101a298du ? 2u : (a0) == 0x101a2997u ? 3u : (a0) == 0x101a29c8u ? 4u : (a0) == 0x101a29e8u ? 5u : 0u), (struct o_101a2980_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uint8_t *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

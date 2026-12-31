@@ -15,7 +15,7 @@
 extern void YkWndMapMain_draw_marks(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define YkWndMapMain_draw_marks(sp, ...) (YkWndMapMain_draw_marks)(__VA_ARGS__)
 #endif
-void YkWndMapMain_CloseImage(struct o_101fab20_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
+void YkWndMapMain_CloseImage(struct o_101faaf0_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -23,7 +23,7 @@ void YkWndMapMain_CloseImage(struct o_101fab20_0 *self, uintptr_t in_edx, uintpt
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t eax;
     uintptr_t edx;
-    uintptr_t esi;
+    uint32_t esi;
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
@@ -38,13 +38,13 @@ void YkWndMapMain_CloseImage(struct o_101fab20_0 *self, uintptr_t in_edx, uintpt
         esi = 0u;
     L_101fab2f:;
         *out_edx = edx;
-        t3 = (YkWndMapMain_draw_marks(-12, (uintptr_t)self, esi, eax, 0u, 0u, 0u, (*out_edx), esi, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, esi), (uint32_t)pnx_callee_eax);
+        t3 = (YkWndMapMain_draw_marks(-16, (uintptr_t)self, esi, eax, 0u, 0u, 0u, (*out_edx), esi, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, esi), (uint32_t)pnx_callee_eax);
         t4 = (*out_edx);
-        if (((int32_t)((uint32_t)esi + 1u)) < 10)
+        if (((int32_t)(esi + 1u)) < 10)
         {
             eax = t3;
             edx = t4;
-            esi = (uint32_t)esi + 1u;
+            esi = esi + 1u;
             goto L_101fab2f;
         }
     }
@@ -54,4 +54,4 @@ void YkWndMapMain_CloseImage(struct o_101fab20_0 *self, uintptr_t in_edx, uintpt
 #undef YkWndMapMain_draw_marks
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndMapMain_CloseImage(a0, a1, a2, a3) (XI_SP(a2) YkWndMapMain_CloseImage((struct o_101fab20_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))
+#define YkWndMapMain_CloseImage(a0, a1, a2, a3) (XI_SP(a2) YkWndMapMain_CloseImage((struct o_101faaf0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

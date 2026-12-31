@@ -8,7 +8,7 @@
 #include "YmElem_RestoreDevice_100472f0.h"
 #include "YmElem_YmElem_SetupDevice_100467e0.h"
 
-void YmElem_GetColor(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmElem_GetColor(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -316,7 +316,7 @@ E_100462ff:
             t40 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             pnx_esp = pnx_sp0_src - 0x60u;
 
-            t41 = (D3DXMatrixPerspectiveFovRH(ebx, eax, cow_f2bits((double)(float)d39), xi_ld32(pnx_sp0 + (-104)), xi_ld32(pnx_sp0 + (-100)), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-100))), pnx_st, pnx_top, 0u), 0u);
+            t41 = D3DXMatrixPerspectiveFovRH(ebx, eax, cow_f2bits((double)(float)d39), xi_ld32(pnx_sp0 + (-104)), xi_ld32(pnx_sp0 + (-100)), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-100))), pnx_st, pnx_top, 0u);
             t42 = (*out_ecx);
             t43 = (*out_edx);
             eax = t41;
@@ -396,7 +396,7 @@ E_10046372:
     *out_edi = edi;
     *out_ebp = loc_54;
     *out_edx = edx;
-    return;
+    return eax;
 L_1004623d: ;
 E_1004623d:
     t30 = xi_ld8(self + (268));

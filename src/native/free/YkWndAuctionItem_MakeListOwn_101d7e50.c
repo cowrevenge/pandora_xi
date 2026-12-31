@@ -164,7 +164,7 @@ E_101d7e8a:
             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
 
-            t3 = (item_list_row_reset_colors(XI_CAST(unsigned char *, esi), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t3 = item_list_row_reset_colors(XI_CAST(unsigned char *, esi), (uint32_t *)(uintptr_t)(out_edx));
             t4 = (*out_edx);
             eax = t3;
             edx = t4;
@@ -310,7 +310,7 @@ E_101d8020:
     t18 = xi_ld16(XI_PTR(unsigned char *, ebp) + (20));
     pnx_esp = pnx_sp0_src - 0x1cu;
 
-    (YkWndListItem_Set(XI_CAST(unsigned char *, edi), 0u, 0x15u, t18, 0x80808080u, t18, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    YkWndListItem_Set(XI_CAST(unsigned char *, edi), 0x80808080u, 0u, 0x15u, t18, t18, (uint32_t *)(uintptr_t)(out_edx));
     t19 = (*out_edx);
     edx = t19;
 E_101d803a:
@@ -318,7 +318,7 @@ E_101d803a:
     *out_eax = t20;
     pnx_esp = pnx_sp0_src - 0x1cu;
 
-    t21 = (YkWndListItem_Set(XI_CAST(unsigned char *, edi), 3u, 0xau, t20, 0x80808080u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t21 = YkWndListItem_Set(XI_CAST(unsigned char *, edi), 0x80808080u, 3u, 0xau, t20, edx, (uint32_t *)(uintptr_t)(out_edx));
     t22 = (*out_edx);
     eax = t21;
     edx = t22;
@@ -327,7 +327,7 @@ E_101d804f:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x1cu;
 
-    t24 = (YkWndListItem_Set(XI_CAST(unsigned char *, edi), 1u, 0x19u, t23, esi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = YkWndListItem_Set(XI_CAST(unsigned char *, edi), esi, 1u, 0x19u, t23, edx, (uint32_t *)(uintptr_t)(out_edx));
     t25 = (*out_edx);
     eax = t24;
     edx = t25;
@@ -353,7 +353,7 @@ E_101d8070:
 E_101d807f:
     pnx_esp = pnx_sp0_src - 0x1cu;
 
-    (YkWndListItem_Set(XI_CAST(unsigned char *, ecx), 2u, loc_28, loc_24, 0x80808080u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    YkWndListItem_Set(XI_CAST(unsigned char *, ecx), 0x80808080u, 2u, loc_28, loc_24, edx, (uint32_t *)(uintptr_t)(out_edx));
     t27 = (*out_ecx);
     ecx = t27;
 E_101d8086:
@@ -382,7 +382,7 @@ E_101d80b2:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x1cu;
 
-    t31 = (uint32_t)(uintptr_t)((YkWndList_SetItem((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t30, t29, 1u, t30, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
+    t31 = (uint32_t)(uintptr_t)(YkWndList_SetItem((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t30, t29, 1u, t30, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t32 = (*out_ecx);
     t33 = (*out_edx);
     eax = t31;

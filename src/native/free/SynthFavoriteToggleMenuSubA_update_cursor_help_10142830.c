@@ -8,7 +8,7 @@
 #include "SynthFavoriteToggleMenuSubA_wraps_GetItemDataMenber_10142770.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
-void SynthFavoriteToggleMenuSubA_update_cursor_help(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SynthFavoriteToggleMenuSubA_update_cursor_help(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -136,7 +136,7 @@ L_101428b8: ;
         t16 = (*out_ecx);
         t17 = (*out_edx);
         *out_edx = t17;
-        t18 = (SynthFavoriteToggleMenuSubA_wraps_GetItemDataMenber(t15, 0u, 0u, 0u, esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t18 = (SynthFavoriteToggleMenuSubA_wraps_GetItemDataMenber(t15, 0u, 0u, 0u, esi, (pnx_sp0_src - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t19 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10371480u) = (uint32_t)(t18);
 ;
@@ -144,5 +144,5 @@ L_101428b8: ;
         edx = t19;
     }
     *out_edx = edx;
-    return;
+    return eax;
 }

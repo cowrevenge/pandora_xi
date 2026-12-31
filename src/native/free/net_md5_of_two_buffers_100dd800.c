@@ -33,7 +33,7 @@ extern uintptr_t MD5Update(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t
 extern uintptr_t MD5Final(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #define MD5Final(sp, ...) (MD5Final)(__VA_ARGS__)
 #endif
-uint32_t net_md5_of_two_buffers(uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, struct o_1000f790_1 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t net_md5_of_two_buffers(uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg1, uint32_t arg2, uintptr_t arg3, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -45,7 +45,7 @@ uint32_t net_md5_of_two_buffers(uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, 
 #define l_74 (*(uintptr_t *)(uintptr_t)(xi_my + (-116)))
 #define l_70 (*(uintptr_t *)(uintptr_t)(xi_my + (-112)))
 #define l_6c (*(uintptr_t *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct o_n7309 *)(uintptr_t)(xi_my + (-104)))
+#define l_68 (*(struct o_101513d0_v272 *)(uintptr_t)(xi_my + (-104)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
@@ -59,7 +59,7 @@ uint32_t net_md5_of_two_buffers(uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, 
     uintptr_t l_74;
     uintptr_t l_70;
     uintptr_t l_6c;
-    struct o_n7309 l_68;
+    struct o_101513d0_v272 l_68;
     uint32_t l_10;
     uint32_t l_c;
     uint32_t l_8;
@@ -84,28 +84,28 @@ L_100dd813:;
     l_70 = arg4;
     l_74 = arg3;
     l_78 = (uintptr_t)(&l_68);
-    (((uint32_t)MD5Update(-120, (uintptr_t)(&l_68), arg3, arg4, 0u, 0u, 0u, 0u, out_edx)), 0u);
+    (((uint32_t)MD5Update(-124, (uintptr_t)(&l_68), arg3, arg4, 0u, 0u, 0u, 0u, out_edx)), 0u);
     l_7c = arg6;
     l_80 = arg5;
     l_84 = (uintptr_t)(&l_68);
     *out_eax = (uintptr_t)(&l_68);
     *out_edx = arg5;
-    t1 = ((uint32_t)MD5Update(-124, (uintptr_t)(&l_68), arg5, arg6, 0u, 0u, 0u, 0u, out_edx));
+    t1 = ((uint32_t)MD5Update(-136, (uintptr_t)(&l_68), arg5, arg6, 0u, 0u, 0u, 0u, out_edx));
     t2 = (uint32_t)(*out_edx);
     l_88 = (uintptr_t)(&l_68);
-    (((uint32_t)MD5Final(-128, (uintptr_t)(&l_68), 0u, 0u, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
-    arg1->f_0 = 0u;
-    arg1->f_4 = 0u;
-    arg1->f_8 = 0u;
-    arg1->f_c = 0u;
-    t3 = *(uint32_t *)((uintptr_t)&l_68 + 88u);
-    t4 = *(uint32_t *)((uintptr_t)&l_68 + 92u);
-    arg1->f_0 = t3;
-    t5 = *(uint32_t *)((uintptr_t)&l_68 + 96u);
-    arg1->f_4 = t4;
-    t6 = *(uint32_t *)((uintptr_t)&l_68 + 100u);
-    arg1->f_8 = t5;
-    arg1->f_c = t6;
+    (((uint32_t)MD5Final(-140, (uintptr_t)(&l_68), 0u, 0u, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
+    ((struct o_1000f790_1 *)arg1)->f_0 = 0u;
+    ((struct o_1000f790_1 *)arg1)->f_4 = 0u;
+    ((struct o_1000f790_1 *)arg1)->f_8 = 0u;
+    ((struct o_1000f790_1 *)arg1)->f_c = 0u;
+    t3 = l_10;
+    t4 = l_c;
+    ((struct o_1000f790_1 *)arg1)->f_0 = t3;
+    t5 = l_8;
+    ((struct o_1000f790_1 *)arg1)->f_4 = t4;
+    t6 = l_4;
+    ((struct o_1000f790_1 *)arg1)->f_8 = t5;
+    ((struct o_1000f790_1 *)arg1)->f_c = t6;
     return 0x10u;
     return 0u;
 }
@@ -128,4 +128,4 @@ L_100dd813:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define net_md5_of_two_buffers(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) net_md5_of_two_buffers((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1000f790_1 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define net_md5_of_two_buffers(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) net_md5_of_two_buffers((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

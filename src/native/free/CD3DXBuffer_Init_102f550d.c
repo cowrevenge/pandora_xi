@@ -11,7 +11,7 @@ uint32_t CD3DXBuffer_Init(struct o_102f550d_0 *self, uintptr_t arg1)
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t t1;
     self->f_8 = arg1;
-    t1 = (XI_AT(-8) Allocator_Generic(XI_ROOM(arg1), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
+    t1 = (XI_AT(-12) Allocator_Generic(XI_ROOM(arg1), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     self->f_c = t1;
     return ((-(t1 != 0)) & 0x7ff8fff2u) - 0x7ff8fff2u;
     return 0u;

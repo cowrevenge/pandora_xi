@@ -14,7 +14,7 @@
 extern uintptr_t KO_Rid_HitCheckAndReturnPtr(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, ...);
 #define KO_Rid_HitCheckAndReturnPtr(sp, ...) (KO_Rid_HitCheckAndReturnPtr)(__VA_ARGS__)
 #endif
-uint32_t VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndReturnPtr(struct o_100235c0_2 *arg1, struct o_10174830_1 *arg2, struct o_1001e7d0_1 *arg3, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edi, uintptr_t *out_esi)
+uint32_t VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndReturnPtr(struct o_100235c0_2 *arg1, struct o_10174830_1 *arg2, struct o_1001e6d0_1 *arg3, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -23,7 +23,7 @@ uint32_t VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndRet
 #define l_48 (*(uintptr_t *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(uint32_t *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_n8389 *)(uintptr_t)(xi_my + (-60)))
+#define l_3c (*(struct o_101d5140_v274 *)(uintptr_t)(xi_my + (-60)))
 #define l_30 (*(float *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(float *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(float *)(uintptr_t)(xi_my + (-40)))
@@ -31,14 +31,14 @@ uint32_t VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndRet
 #define l_20 (*(float *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(float *)(uintptr_t)(xi_my + (-28)))
 #define l_10 (*(float *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_n7655 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10036c70_13 *)(uintptr_t)(xi_my + (-12)))
 #else
     uintptr_t l_50;
     uintptr_t l_4c;
     uintptr_t l_48;
     uint32_t l_44;
     uint32_t l_40;
-    struct o_n8389 l_3c;
+    struct o_101d5140_v274 l_3c;
     float l_30;
     float l_2c;
     float l_28;
@@ -46,7 +46,7 @@ uint32_t VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndRet
     float l_20;
     float l_1c;
     float l_10;
-    struct o_n7655 l_c;
+    struct o_10036c70_13 l_c;
 #endif
     double d1;
     double d10;
@@ -181,7 +181,7 @@ L_10174a2a:;
     l_48 = (uintptr_t)((struct o_10174830_v68 *)esi);
     l_4c = (uintptr_t)(&l_c);
     l_50 = (uintptr_t)(&l_3c);
-    t14 = ((uint32_t)KO_Rid_HitCheckAndReturnPtr(68, (uintptr_t)(&l_3c), (uintptr_t)(&l_c), (uintptr_t)((struct o_10174830_v68 *)esi), 0u, 0u, 0u, (uintptr_t)((struct o_10174830_v68 *)esi), 0u, pnx_st, pnx_top, 0u, (uintptr_t)(&l_3c), (uintptr_t)(&l_c), (uintptr_t)((struct o_10174830_v68 *)esi)));
+    t14 = ((uint32_t)KO_Rid_HitCheckAndReturnPtr(-84, (uintptr_t)(&l_3c), (uintptr_t)(&l_c), (uintptr_t)((struct o_10174830_v68 *)esi), 0u, 0u, 0u, (uintptr_t)((struct o_10174830_v68 *)esi), 0u, pnx_st, pnx_top, 0u, (uintptr_t)(&l_3c), (uintptr_t)(&l_c), (uintptr_t)((struct o_10174830_v68 *)esi)));
     if (t14 != 0u)
     {
         goto L_10174a18;
@@ -215,4 +215,4 @@ L_10174a2a:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndReturnPtr(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a6) VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndReturnPtr((struct o_100235c0_2 *)(uintptr_t)(a0), (struct o_10174830_1 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndReturnPtr(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a6) VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndReturnPtr((struct o_100235c0_2 *)(uintptr_t)(a0), (struct o_10174830_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

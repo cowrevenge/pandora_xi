@@ -10,7 +10,7 @@
 #else
 extern uintptr_t CTkObList_GetNext(uintptr_t, uintptr_t, uintptr_t *);
 #endif
-uintptr_t Cell_GetFrameBounds(struct o_1011fa80_0 *self, struct o_100ff920_3 *arg1, struct o_10024900_v209 *arg2, uint32_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t Cell_GetFrameBounds(struct o_10118b20_frame *self, struct o_100ff920_3 *arg1, struct o_10023290_v51 *arg2, uint32_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -76,4 +76,4 @@ L_1011faaf:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Cell_GetFrameBounds(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a7) Cell_GetFrameBounds((struct o_1011fa80_0 *)(uintptr_t)(a0), (struct o_100ff920_3 *)(uintptr_t)(a1), (struct o_10024900_v209 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))
+#define Cell_GetFrameBounds(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a7) Cell_GetFrameBounds((struct o_10118b20_frame *)(uintptr_t)(a0), (struct o_100ff920_3 *)(uintptr_t)(a1), (struct o_10023290_v51 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

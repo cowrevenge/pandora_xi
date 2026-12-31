@@ -13,14 +13,14 @@ void CTkMenuResource_free_buffers(void *self, uint32_t entry_edi, uintptr_t entr
     if (v != in_edi)
     {
         *out_eax = v;
-        (XI_AT(-8) operator_delete(v, out_eax, &pnx_callee_ecx));
+        (XI_AT(-16) operator_delete(v, out_eax, &pnx_callee_ecx));
         in_esi->f_c = in_edi;
     }
     v = in_esi->f_10;
     if (v != in_edi)
     {
         *out_eax = v;
-        (XI_AT(-8) operator_delete(v, out_eax, &pnx_callee_ecx));
+        (XI_AT(-16) operator_delete(v, out_eax, &pnx_callee_ecx));
         in_esi->f_10 = in_edi;
     }
     in_esi->f_8 = in_edi;

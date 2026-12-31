@@ -3,7 +3,7 @@
 #include "SqsSeVolumeDirect_10038470.h"
 #include "SqsSeVolumeDirect_send_command_10246340.h"
 
-void SqsSeVolumeDirect(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_eax, uintptr_t *out_eax)
+uintptr_t SqsSeVolumeDirect(uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_eax, uintptr_t *out_eax)
 {
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
@@ -35,12 +35,12 @@ void SqsSeVolumeDirect(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t 
         {
             ecx = (uintptr_t)g_1046393c;
             *out_eax = eax;
-            t1 = (SqsSeVolumeDirect_send_command(arg1, eax, arg3, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx), (*out_eax));
+            t1 = (SqsSeVolumeDirect_send_command((struct o_10035fb0_v13 *)arg1, eax, arg3, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx), (*out_eax));
             eax = t1;
         }
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqsSeVolumeDirect(a0, a1, a2, a3, a4, a5) SqsSeVolumeDirect((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5))
+#define SqsSeVolumeDirect(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)SqsSeVolumeDirect((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))

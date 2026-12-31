@@ -14,7 +14,7 @@ void gcMyroomExit(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t iVar1;
-    iVar1 = ((uint32_t)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 202u, 1u, 1u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 202u, out_eax, &pnx_callee_ecx, out_edx, 202u, 202u, 1u));
+    iVar1 = ((uint32_t)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 1u, 1u, 1u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 202u, out_eax, &pnx_callee_ecx, out_edx, 202u, 1u, 1u));
     if (iVar1 == 0)
     {
         *out_eax = 0;

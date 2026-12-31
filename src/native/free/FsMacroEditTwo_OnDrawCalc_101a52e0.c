@@ -8,7 +8,7 @@
 #include "FsMacroContainer_getName_101a1c30.h"
 #include "FsMacroEdit_OpenSubMenu_101a4540.h"
 
-void FsMacroEditTwo_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsMacroEditTwo_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -260,7 +260,7 @@ E_101a53ca:
     *out_ebx = xi_ld32(pnx_sp0 + (-16));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edx = edx;
-    return;
+    return eax;
 L_101a53dc: ;
 E_101a53dc:
     *out_eax = eax;
@@ -290,7 +290,7 @@ E_101a53ee:
     *out_ebx = xi_ld32(pnx_sp0 + (-16));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edx = edx;
-    return;
+    return eax;
 L_101a53fa: ;
 E_101a53fa:
     *out_eax = eax;
@@ -320,5 +320,5 @@ E_101a5415:
     *out_ebx = loc_10;
     *out_esi = loc_14;
     *out_edx = edx;
-    return;
+    return eax;
 }

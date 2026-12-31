@@ -9,7 +9,7 @@ void CYyBlendQue_ctor(struct o_10019600_0 *param_1, uintptr_t *out_eax, uintptr_
     *out_edx = 0x0u;
     uintptr_t puVar1;
     uint32_t iVar2;
-    (KzQue_ctor((struct o_10010130_0 *)param_1, (uintptr_t)param_1, out_eax), (*out_eax));
+    (KzQue_ctor((struct o_1001b4e0_0 *)param_1, (uintptr_t)param_1, out_eax), (*out_eax));
     param_1->f_0 = (uintptr_t)c_1032a160;
     param_1->f_24 = 0;
     param_1->f_28 = 0;
