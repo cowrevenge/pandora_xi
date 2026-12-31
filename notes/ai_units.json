@@ -242,6 +242,16 @@
   "ts": "2027-01-01T00:51:41",
   "was": "call args"
  },
+ "1000de00": {
+  "attempt": 1,
+  "file": "src/native/free/call_CoTaskMemAlloc_1000de00.c",
+  "hsha": "3f898c1856efaf1b63fe85aaa498bae888596f0f",
+  "inc": {},
+  "model": "rule:hand_xicall_register_7c16dd",
+  "sha": "6e76a932656fc218a0d182c183e6b8737453c37b",
+  "ts": "2027-01-01T05:14:44",
+  "was": "memory"
+ },
  "1000df30": {
   "attempt": 1,
   "file": "src/native/free/cpu_do_malloc_wrapper_inner_step_1000df30.c",

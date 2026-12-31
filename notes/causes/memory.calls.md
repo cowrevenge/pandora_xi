@@ -34,3 +34,37 @@ Store form has gold precedent in-house: `#define l_c (*(uint32_t *)(uintptr_t)(x
 2. store spelled `*XI_PTR(uint32_t *, xi_my + 4u) = …` (the sanctioned guest-address macro) → "the edit adds 32-bit code (**number_as_address**)": changed 14 of 120, judged 0.
 
 **Conclusion (why no more attempts):** any in-body write to the caller's stack slot must turn the esp held in `xi_my` (a uint32_t) into a pointer, and the true64 checker forbids exactly that in unit text — in both raw-cast and macro spellings. The store has to come from the wrapper/signature (an out-slot for the stack argument, or the adapter doing it), which is converter work, recorded here for it: 31 units with XI_SP wrappers + 38 whose wrappers drop the esp = 69 units of this class in fail/memory alone; the same no-op `arg_0x4 = V;` shape marks them machine-wide.
+
+## Fresh post-install review and rule trial (2027-01-01)
+
+Source: `build/rules/cases_memory_calls_current.txt`, six current cases selected from the 132-unit
+group. The earlier stack-store diagnosis above is not the cause of this new sample.
+
+- **1031aceb** — memory original `0xf1382755`, ours `0xf1382753`, one extra store. ORIGINAL uses
+  `cow_thiscall_cdecl(g, COW_IMG(0x1032435eu), self, 1u, arg);`; OURS uses `XI_CALL` with mask
+  `0x0u` and a zero ECX slot, so `self` is not explicitly delivered in ECX.
+- **10056270** — memory original `0x0f894a80`, ours `0x1f127e94`, four extra words. ORIGINAL computes
+  `new_ecx = self + 0x30u`; OURS computes `new_ecx = (uintptr_t)(&self->p_30)` and already supplies
+  it with mask `0x2u`. This is a different pointer-expression/shape, not the dropped-register case.
+- **10205640** — memory original `0x0f899370`, ours `0x70899370`, 16 extra words. ORIGINAL assigns
+  `g->ecx = rd32(COW_IMG(0x1057847cu));` before `cow_cdecl`; OURS writes `*out_ecx = g_1057847c;`
+  but calls with mask `0x0u` and zero ECX, so the new value is not delivered to the callee.
+- **1000de00** — memory original `0x10c20008`, ours `0`, one missing store. ORIGINAL sets `g->eax =
+  arg1`, uses `self` from `g->ecx`, and calls `cow_thiscall(..., self, 1, arg1)`; OURS leaves the
+  register inputs at zero and passes `2u, self, arg1` on the stack instead of one stack argument.
+- **103285cc** — memory original `1`, ours `0x1034b4c8`, two extra words. ORIGINAL uses a guest
+  `cow_thiscall_cdecl`; OURS makes a direct native `exception_dtor` call. This is a different
+  call-path shape and the rule returns None.
+- **10258990** — memory original `0x40`, ours `0`, six missing words. ORIGINAL's adapter adjusts
+  ECX by `+0x4u` before `cow_bridge_tail`; OURS has no corresponding adjustment and directly calls
+  `XiString_Assign_cstr`. This is a tail-forwarding shape and the rule returns None.
+
+The recurring precise shape is dropped register marshalling in `1031aceb`, `10205640`, and the
+compound `1000de00` case. `mine/xicall_register.py` handles only those shapes and returns None for
+`10056270`, `103285cc`, and `10258990`.
+
+Judged trial `hand_xicall_register_7c16dd` at 05:14:45: **3 changed, 3 tested, 1 gold**; the sabotage
+control passed. One installed gold unit was `1000de00`; `1031aceb` still fails/memory with the same
+first difference and `10205640` still fails/fault after the correction. The rule was kept in
+`notes/rules/hand_xicall_register_7c16dd.py`; the remaining differences need further callee/body or
+converter work, not another broad attempt in this round.

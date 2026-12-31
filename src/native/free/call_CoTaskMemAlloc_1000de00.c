@@ -9,7 +9,7 @@ uintptr_t call_CoTaskMemAlloc(struct o_1000de00_0 *self, uint32_t arg1, uintptr_
     self->f_0 = 0u;
     self->f_4 = arg1;
     *out_eax = arg1;
-    t1 = XI_CALL_AT(0, (uintptr_t)g_103294ac, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1);
+    t1 = XI_CALL_AT(0, (uintptr_t)g_103294ac, 0x13u, (uintptr_t)arg1, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)arg1);
     self->f_8 = t1;
     return (uintptr_t)self;
     return 0u;
