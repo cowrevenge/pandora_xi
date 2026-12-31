@@ -871,3 +871,12 @@ at	rule	group	units	changed	tested	gold
 2027-01-01T05:23:34	call_args_calls_4a3209	call-args.calls	150	0	0	0
 2027-01-01T05:23:34	call_args_calls_8651b4	call-args.calls	150	0	0	0
 2027-01-01T05:23:34	call_args_calls_dae9ce	call-args.calls	150	0	0	0
+2027-01-01T05:25:22	memory_calls_410692	memory.calls	131	5	0	0
+2027-01-01T05:25:24	memory_calls_40edc6	memory.calls	131	5	0	0
+2027-01-01T05:25:54	memory_calls_7c4af8	memory.calls	131	77	1	0
+2027-01-01T05:25:55	memory_calls_f757b8	memory.calls	131	1	0	0
+2027-01-01T05:26:43	memory_calls_cf5fe5	memory.calls	131	15	4	0
+2027-01-01T05:27:48	memory_calls_04a7d0	memory.calls	131	12	12	4
+2027-01-01T05:28:45	memory_calls_04a7d0	memory.calls	127	8	8	0
+2027-01-01T05:31:37	memory_calls_fadd55	memory.calls	127	40	12	0
+2027-01-01T05:32:20	memory_calls_3e2dd6	memory.calls	127	6	6	0

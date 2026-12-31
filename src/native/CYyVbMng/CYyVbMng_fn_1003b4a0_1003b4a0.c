@@ -37,7 +37,7 @@ void CYyVbMng_fn_1003b4a0(struct o_1003b4a0_0 *self, uint32_t in_edx, uintptr_t 
         eax = (uintptr_t)self->f_1c;
         *out_eax = (uintptr_t)((struct o_1003b210_t3 *)eax);
         *out_edx = in_edx;
-        t1 = XI_CALL_AT(0, (uintptr_t)((struct o_1003b210_t3 *)eax)->f_0->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1003b210_t3 *)eax)->f_0, (uintptr_t)((struct o_1003b210_t3 *)eax));
+        t1 = XI_CALL_AT(0, (uintptr_t)((struct o_1003b210_t3 *)eax)->f_0->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1003b210_t3 *)eax)->f_0, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1003b210_t3 *)eax));
         t2 = (uint32_t)(*out_edx);
         self->f_1c = 0;
         eax = t1;

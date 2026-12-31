@@ -25893,3 +25893,5 @@
 {"e": "101a3a30", "model": "nano", "says": "fix", "ts": "2027-01-01T04:25:42", "why": "call args"}
 {"e": "101a3a30", "model": "glimmer", "reason": "The first CTkInputCtrl_fn_10123a70 call's argument mapping is wrong in the generated macro/header interface, so the correct register and stack arguments cannot be expressed with the parameters UNIT is given.", "says": "nochange", "ts": "2027-01-01T04:27:01", "why": "call args"}
 {"e": "1006d9c0", "model": "nano", "says": "fix", "ts": "2027-01-01T04:28:09", "why": "call args"}
+{"e": "1014a360", "model": "nano", "says": "fix", "ts": "2027-01-01T05:30:17", "why": "fault"}
+{"e": "1014a360", "model": "glimmer", "reason": "The shim passes `in_edx` as the first argument but the reference thiscall/fastcall sequence requires the callee-visible `ecx`/`edx` values from `0x106636a0` and `0x10578428` to be supplied through wrapper parameters that the shim does not copy back, so the faulting null `this` cannot be corrected inside the function body.", "says": "nochange", "ts": "2027-01-01T05:30:52", "why": "fault"}

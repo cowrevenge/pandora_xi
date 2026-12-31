@@ -1,12 +1,12 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2027-01-01T05:23:37. Do not edit.
+Written by tools/pnx_rules.py at 2027-01-01T05:27:52. Do not edit.
 
 | | units |
 | :-- | --: |
 | gold, true 64-bit | 9954 |
-| fail for their own reason | 1622 |
-| changed since it was judged | 227 |
+| fail for their own reason | 1618 |
+| changed since it was judged | 231 |
 | waits for a function it calls | 213 |
 
 | group | units | asked | gold made |
@@ -14,7 +14,7 @@ Written by tools/pnx_rules.py at 2027-01-01T05:23:37. Do not edit.
 | fault.ours-only.calls | 386 | 11 | 0 |
 | call-args.calls | 329 | 10 | 0 |
 | no-clean-state.calls | 156 | 0 | 0 |
-| memory.calls | 131 | 3 | 1 |
+| memory.calls | 127 | 0 | 5 |
 | esp.calls | 121 | 3 | 28 |
 | eax.ours-is-0.calls | 66 | 2 | 0 |
 | eax.other-value.calls | 59 | 1 | 51 |
@@ -52,7 +52,7 @@ Written by tools/pnx_rules.py at 2027-01-01T05:23:37. Do not edit.
 | callee-saved-register.esi.other-value.calls | 1 | 0 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 1 | 0 | 0 |
 
-Rules that made gold: 17, in notes/rules. Every try: notes/rules.tsv.
+Rules that made gold: 18, in notes/rules. Every try: notes/rules.tsv.
 
 ## Groups no change inside a function can fix
 

@@ -75,7 +75,7 @@ void TextInputFilesSubA_do_setBlockMode(struct o_1018eaa0_0 *self, uintptr_t in_
     if (self->f_c != 0)
     {
         ecx = self->f_c;
-        XI_CALL_AT(-8, (uintptr_t)(*ecx->f_0), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        XI_CALL_AT(-8, (uintptr_t)(*ecx->f_0), 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         self->f_c = 0;
     }
     return;

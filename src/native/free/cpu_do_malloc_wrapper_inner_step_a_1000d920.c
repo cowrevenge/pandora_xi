@@ -6,7 +6,7 @@ uintptr_t cpu_do_malloc_wrapper_inner_step_a(uint32_t arg4, uint8_t *arg1, uint3
 {
     XI_ENTER
     *arg1 = (uint8_t)0u;
-    XI_CALL_AT(0, (uintptr_t)g_10329154, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 9u, (uintptr_t)arg2, (uintptr_t)arg4, (uintptr_t)0u, (uintptr_t)arg2, (uintptr_t)0xffffffffu, (uintptr_t)arg1, (uintptr_t)arg3, (uintptr_t)0u, (uintptr_t)0u);
+    XI_CALL_AT(0, (uintptr_t)g_10329154, 0x12u, (uintptr_t)0u, (uintptr_t)arg2, (uintptr_t)0u, 8u, (uintptr_t)arg4, (uintptr_t)0u, (uintptr_t)arg2, (uintptr_t)0xffffffffu, (uintptr_t)arg1, (uintptr_t)arg3, (uintptr_t)0u, (uintptr_t)0u);
     return (uintptr_t)arg1;
     return 0u;
 }

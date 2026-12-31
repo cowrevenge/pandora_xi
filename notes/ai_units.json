@@ -229,6 +229,16 @@
   "ts": "2027-01-01T00:20:07",
   "was": "fault"
  },
+ "1000d920": {
+  "attempt": 1,
+  "file": "src/native/free/cpu_do_malloc_wrapper_inner_step_a_1000d920.c",
+  "hsha": "6c5b0d0c20d6723b06979aa664222a5a635c556b",
+  "inc": {},
+  "model": "rule:memory_calls_04a7d0",
+  "sha": "393f50ab5ae1fc27051b6a04a5852dc122df35c3",
+  "ts": "2027-01-01T05:27:26",
+  "was": "memory"
+ },
  "1000da80": {
   "attempt": 1,
   "file": "src/native/free/fn_1000da80_1000da80.c",
@@ -1007,6 +1017,18 @@
   "sha": "87c093f05c99bde7ea4e6cfada6914258da453f7",
   "ts": "2026-12-26T17:22:15",
   "was": "edx"
+ },
+ "1003b4a0": {
+  "attempt": 1,
+  "file": "src/native/CYyVbMng/CYyVbMng_fn_1003b4a0_1003b4a0.c",
+  "hsha": "6dda31c0bc9ea9b08f74917a52aeae7c983d5e63",
+  "inc": {
+   "CYyVbMng_fn_1003b4e0_1003b4e0.h": "9b20ee3f1671dcec3eb61c76e00cd4af84cc42ab"
+  },
+  "model": "rule:memory_calls_04a7d0",
+  "sha": "803bf9db6cf94be1c42ad6dd89f3df765f0d9d4d",
+  "ts": "2027-01-01T05:27:42",
+  "was": "memory"
  },
  "1003b900": {
   "attempt": 1,
@@ -6827,6 +6849,21 @@
   "ts": "2026-12-31T13:38:01",
   "was": "memory"
  },
+ "1018eaa0": {
+  "attempt": 1,
+  "file": "src/native/free/TextInputFilesSubA_do_setBlockMode_1018eaa0.c",
+  "hsha": "dfdb1f6fcef8e4e0689d05026dc0cc6eeaa322e9",
+  "inc": {
+   "FsBufferedLog_flush_pages_to_file_1018e8d0.h": "7e6534cf27160b5b4b31e215da2b8d3dfe33be51",
+   "FsBufferedLog_setBlockMode_1018ee20.h": "9da75376eb289da6318ed19d81131fdf3595c366",
+   "FsBufferedLog_write_page_to_file_1018e0e0.h": "a16d9ad9cf9d136b07ca6d1c6fcbb7fe765a49d9",
+   "operator_delete_10311bf0.h": "49625bae3f226f5d934736f9669b51c924eac5f5"
+  },
+  "model": "rule:memory_calls_04a7d0",
+  "sha": "047f581e1d372338cf8d6a95eb09a6a4d13e84ef",
+  "ts": "2027-01-01T05:27:40",
+  "was": "memory"
+ },
  "1018fa20": {
   "attempt": 1,
   "file": "src/native/free/Text_ClassifyChar_1018fa20.c",
@@ -9995,6 +10032,19 @@
   "sha": "add4d197db888ab6f530946525748855c60e0f29",
   "ts": "2026-12-29T23:17:06",
   "was": "fault"
+ },
+ "102124c0": {
+  "attempt": 1,
+  "file": "src/native/free/YkBufferSubA_deleting_dtor_102124c0.c",
+  "hsha": "3fb3c4b71c2ef3e78cfca292919bcf710a6c42f0",
+  "inc": {
+   "YkBuffer_dtor_10211e80.h": "02627cb6ac2bae5fc41838b09be9acf3e7ca88f4",
+   "operator_delete_10311bf0.h": "49625bae3f226f5d934736f9669b51c924eac5f5"
+  },
+  "model": "rule:memory_calls_04a7d0",
+  "sha": "399e501ee26e82a25a9ae2425e4aa0db2373803c",
+  "ts": "2027-01-01T05:27:41",
+  "was": "memory"
  },
  "10214040": {
   "attempt": 1,

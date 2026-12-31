@@ -184,7 +184,7 @@ entry	state	tier	needs	file
 1000d6c0	true64	gold	-	free/cpu_touch_globals_indirect_b_1000d6c0.c
 1000d6d0	true64	gold	-	free/cpu_noop_indirect_1000d6d0.c
 1000d8f0	true64	fail	-	free/cpu_do_malloc_wrapper_inner_step_b_1000d8f0.c
-1000d920	true64	fail	-	free/cpu_do_malloc_wrapper_inner_step_a_1000d920.c
+1000d920	true64	gold	-	free/cpu_do_malloc_wrapper_inner_step_a_1000d920.c
 1000d950	true64	gold	-	free/fn_1000d950_1000d950.c
 1000da80	true64	gold	-	free/fn_1000da80_1000da80.c
 1000de00	true64	gold	-	free/call_CoTaskMemAlloc_1000de00.c
@@ -1053,7 +1053,7 @@ entry	state	tier	needs	file
 1003b420	true64	gold	-	free/CYyVb_Init_1003b420.c
 1003b430	true64	gold	-	CYyVbMng/CYyVbMng_CYyVbMng_deleting_dtor_1003b430.c
 1003b450	true64	gold	-	free/CYyVb_Constructor_1003b450.c
-1003b4a0	true64	fail	-	CYyVbMng/CYyVbMng_fn_1003b4a0_1003b4a0.c
+1003b4a0	true64	gold	-	CYyVbMng/CYyVbMng_fn_1003b4a0_1003b4a0.c
 1003b520	true64	gold	-	free/VertexBufferList_return_constant_indirect_1003b520.c
 1003b530	true64	gold	-	free/YmResource_SetUVOffset_1003b530.c
 1003b570	true64	gold	-	free/YmResource_SetSeparateValue_1003b570.c
@@ -6700,7 +6700,7 @@ entry	state	tier	needs	file
 1018ea40	true64	gold	-	free/TextInputFilesSubB_deleting_dtor_forward_helper_1018ea40.c
 1018ea50	true64	gold	-	free/TextInputFiles_InitFields_1018ea50.c
 1018ea80	true64	gold	-	free/TextInputFilesSubC_deleting_dtor_1018ea80.c
-1018eaa0	true64	fail	-	free/TextInputFilesSubA_do_setBlockMode_1018eaa0.c
+1018eaa0	true64	gold	-	free/TextInputFilesSubA_do_setBlockMode_1018eaa0.c
 1018ed60	true64	gold	-	free/TextInputFiles_logic_small_1018ed60.c
 1018ee20	true64	fail	-	free/FsBufferedLog_setBlockMode_1018ee20.c
 1018eee0	true64	gold	-	free/FsCandidateMenu_deleting_dtor_1018eee0.c
@@ -8745,7 +8745,7 @@ entry	state	tier	needs	file
 10212450	true64	gold	-	free/YkBufferSubA_get_member_a_10212450.c
 10212460	true64	gold	-	free/YkBufferSubB_deleting_dtor_10212460.c
 10212490	true64	gold	-	free/YkBufferSubD_deleting_dtor_10212490.c
-102124c0	true64	fail	-	free/YkBufferSubA_deleting_dtor_102124c0.c
+102124c0	true64	gold	-	free/YkBufferSubA_deleting_dtor_102124c0.c
 10212510	true64	gold	-	free/YkBufferSubC_get_data_if_valid_10212510.c
 10212520	true64	gold	-	free/YkBufferSubC_get_inner_data_10212520.c
 10212530	true64	gold	-	free/YkBufferSubC_deleting_dtor_10212530.c
