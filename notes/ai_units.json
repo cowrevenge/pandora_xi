@@ -13561,6 +13561,54 @@
   "ts": "2027-01-01T00:42:38",
   "was": "esp"
  },
+ "103278b0": {
+  "attempt": 1,
+  "file": "src/native/free/CCritSec_Unlock_eh_unwind_arg_lock_first_103278b0.c",
+  "hsha": "19ba00c9a3bb5e78b7fcd40a7b22f0b358a30b0c",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "8ce7b75bd7b633333a513993e8344a0535281660",
+  "ts": "2027-01-01T05:52:06",
+  "was": "esp"
+ },
+ "103278d0": {
+  "attempt": 1,
+  "file": "src/native/free/CCritSec_Unlock_eh_unwind_arg_lock_second_103278d0.c",
+  "hsha": "60a4a0a8731ac0fa037c5c622ae4fae59e517173",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "6ecfa3d75ca5abe826fcfe3067b8373e3c858dfd",
+  "ts": "2027-01-01T05:52:02",
+  "was": "esp"
+ },
+ "103278f0": {
+  "attempt": 1,
+  "file": "src/native/free/CCritSec_Unlock_eh_unwind_arg_lock_third_103278f0.c",
+  "hsha": "7ae3c83903368bcede4244771d19f4e7ea77ce73",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "06fe0970aca3664457e7ddcbabcaced9710f7b33",
+  "ts": "2027-01-01T05:52:04",
+  "was": "esp"
+ },
+ "10327930": {
+  "attempt": 1,
+  "file": "src/native/free/CBaseFilter_SetSyncSource_eh_unwind_10327930.c",
+  "hsha": "7fdffdf70f26df5ea3195c8aea94400af122cb3d",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "351475254793a4ea6c7761b65e31dc91e4545763",
+  "ts": "2027-01-01T05:52:51",
+  "was": "esp"
+ },
  "10327950": {
   "attempt": 1,
   "file": "src/native/free/CBaseFilter_GetSyncSource_eh_unwind_10327950.c",
@@ -13571,6 +13619,42 @@
   "model": "nano",
   "sha": "606501a73a43bc3422e0735f6d8a105d115c39d0",
   "ts": "2027-01-01T00:54:54",
+  "was": "esp"
+ },
+ "10327970": {
+  "attempt": 1,
+  "file": "src/native/free/CBaseFilter_Stop_eh_unwind_10327970.c",
+  "hsha": "4b534ef5dabe47ecaa72e37157e1c4dd05a31fc8",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "6ba6bfefc1e411c547283d5360953a6c8367dc0d",
+  "ts": "2027-01-01T05:52:46",
+  "was": "esp"
+ },
+ "10327990": {
+  "attempt": 1,
+  "file": "src/native/free/CBaseFilter_Pause_eh_unwind_10327990.c",
+  "hsha": "819f89b0253fa2adb7b62cf9a7a7f31fcd02043d",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "22763ab58e80e30e9f466b752ae3321871a8c06b",
+  "ts": "2027-01-01T05:52:44",
+  "was": "esp"
+ },
+ "103279b0": {
+  "attempt": 1,
+  "file": "src/native/free/CBaseFilter_Run_eh_unwind_103279b0.c",
+  "hsha": "7590c2b613af9a7e4017efa488f5f26799f530c2",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "a20b93a274959207d7c9d70873298ce6336792d5",
+  "ts": "2027-01-01T05:52:58",
   "was": "esp"
  },
  "103279d0": {
@@ -13584,6 +13668,18 @@
   "sha": "17dd35e279cd2c89f343589541cde9531530e461",
   "ts": "2026-12-30T00:04:57",
   "was": "fault"
+ },
+ "103279f0": {
+  "attempt": 1,
+  "file": "src/native/free/CBaseFilter_FindPin_eh_unwind_103279f0.c",
+  "hsha": "381d17051dabeb67059bd569cd5f82e83edf86c5",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "2fcfaa2cb2027df1a86d423182b0070718781ac8",
+  "ts": "2027-01-01T05:52:51",
+  "was": "esp"
  },
  "10327a10": {
   "attempt": 1,
@@ -13609,6 +13705,42 @@
   "ts": "2027-01-01T00:55:03",
   "was": "esp"
  },
+ "10327b50": {
+  "attempt": 1,
+  "file": "src/native/free/CBasePin_ReceiveConnection_eh_unwind_10327b50.c",
+  "hsha": "2bf1335d7699a9314bce327e85821e426ed2cb4b",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "905c997b41e0cc5c26a01b5b1c4d54b3aaebbb36",
+  "ts": "2027-01-01T05:52:52",
+  "was": "esp"
+ },
+ "10327b70": {
+  "attempt": 1,
+  "file": "src/native/free/CBasePin_Disconnect_eh_unwind_10327b70.c",
+  "hsha": "37c624640ce98feec07db4000c96048ef70f2c00",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "04e66a30fe8dffcd2e790075acdf65205ee7958a",
+  "ts": "2027-01-01T05:52:50",
+  "was": "esp"
+ },
+ "10327b90": {
+  "attempt": 1,
+  "file": "src/native/free/CBasePin_ConnectionMediaType_eh_unwind_10327b90.c",
+  "hsha": "03e6c59a6c873e5ec14812cc9a05688f38f1523a",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "e0ba706a8db7b34bd11816e0f9a605282b84c649",
+  "ts": "2027-01-01T05:52:52",
+  "was": "esp"
+ },
  "10327bb0": {
   "attempt": 1,
   "file": "src/native/free/CBasePin_EnumMediaTypes_eh_unwind_10327bb0.c",
@@ -13620,6 +13752,66 @@
   "sha": "df0a564fed5ed1ad35f5503771bbd99ac8c247ed",
   "ts": "2026-12-30T00:09:59",
   "was": "fault"
+ },
+ "10327bf0": {
+  "attempt": 1,
+  "file": "src/native/free/CBaseInputPin_GetAllocator_eh_unwind_10327bf0.c",
+  "hsha": "840802c7730d4aa782b143b04b05bca91ddbb472",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "c04ca4f33314844b29db5042532d5f847d5e874d",
+  "ts": "2027-01-01T05:52:48",
+  "was": "esp"
+ },
+ "10327c10": {
+  "attempt": 1,
+  "file": "src/native/free/CBaseInputPin_NotifyAllocator_eh_unwind_10327c10.c",
+  "hsha": "799b0065376c401e6885db5248c13722cfbe10fc",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "9b0c3446cd3ac8efdaa8d3d6b567c93987e9dbbd",
+  "ts": "2027-01-01T05:52:53",
+  "was": "esp"
+ },
+ "10327c38": {
+  "attempt": 1,
+  "file": "src/native/free/CDynamicOutputPin_ctor_eh_unwind_1_10327c38.c",
+  "hsha": "fc17cfde75fb2400f0903e3c9e76d2f4962ed328",
+  "inc": {
+   "call_DeleteCriticalSection_1025e8b0.h": "5b6c0e7956aa30436847b0682fe3e384ab841d83"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "473da000528049fd41170630c9c80364298d707c",
+  "ts": "2027-01-01T05:52:42",
+  "was": "esp"
+ },
+ "10327c50": {
+  "attempt": 1,
+  "file": "src/native/free/CDynamicOutputPin_Disconnect_eh_unwind_10327c50.c",
+  "hsha": "389cfdc1d745fb0a2d83a1d751db7b32b604e59c",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "cc02bca836b18f94b20d1bf4cd55e0fec1e73630",
+  "ts": "2027-01-01T05:52:52",
+  "was": "esp"
+ },
+ "10327c70": {
+  "attempt": 1,
+  "file": "src/native/free/CDynamicOutputPin_block_sync_eh_unwind_10327c70.c",
+  "hsha": "585bb6661c4a5dfa89aa4b19e4c5728f42761f5c",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "b7e60964e4ee0466d01b239a76e8c01726cdc7c6",
+  "ts": "2027-01-01T05:52:47",
+  "was": "esp"
  },
  "10327cf8": {
   "attempt": 2,
@@ -13633,6 +13825,30 @@
   "ts": "2026-12-28T09:02:36",
   "was": "eax"
  },
+ "10327d30": {
+  "attempt": 1,
+  "file": "src/native/free/CBaseAllocator_ReleaseBuffer_eh_unwind_10327d30.c",
+  "hsha": "670c12a0fd57e5f1349932d836d9dd4b3470719a",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "8d8ae83ca799ce12613460fee48f045578fdf53f",
+  "ts": "2027-01-01T05:52:56",
+  "was": "esp"
+ },
+ "10327d50": {
+  "attempt": 1,
+  "file": "src/native/free/CBaseAllocator_SetNotify_eh_unwind_10327d50.c",
+  "hsha": "cb49131ab1523a7da6c69e1f71ed0a84bd091b15",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "4e9c4c5c04fd6699e1d26c01de9ba96d8bc8ba25",
+  "ts": "2027-01-01T05:52:53",
+  "was": "esp"
+ },
  "10327d70": {
   "attempt": 2,
   "file": "src/native/free/CBaseAllocator_Commit_eh_unwind_10327d70.c",
@@ -13643,6 +13859,18 @@
   "model": "glimmer",
   "sha": "5ff292ac3c556ec6f6f4b50838130edb98ffb045",
   "ts": "2027-01-01T00:57:56",
+  "was": "esp"
+ },
+ "10327d90": {
+  "attempt": 1,
+  "file": "src/native/free/CBaseAllocator_Decommit_eh_unwind_10327d90.c",
+  "hsha": "672dd9e48774d7e6d5304ce72569a1d768e76326",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "2b999b5089a742ac955125a92609be6a2c5929ee",
+  "ts": "2027-01-01T05:52:52",
   "was": "esp"
  },
  "10327db0": {
@@ -13657,6 +13885,90 @@
   "ts": "2026-12-31T14:50:04",
   "was": "call args"
  },
+ "10327dd0": {
+  "attempt": 1,
+  "file": "src/native/free/CMemAllocator_Alloc_eh_unwind_10327dd0.c",
+  "hsha": "0c8ab10616b93b81b2ea09155cd653d50c8e14d8",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "46a336ae2bdbc202150d1c79fc44997109edd09f",
+  "ts": "2027-01-01T05:52:57",
+  "was": "esp"
+ },
+ "10327e1b": {
+  "attempt": 1,
+  "file": "src/native/free/CMsgThread_dtor_eh_unwind_1_10327e1b.c",
+  "hsha": "10a7f21a38540b740cc3797c5e2785b48d49ae5a",
+  "inc": {
+   "call_DeleteCriticalSection_1025e8b0.h": "5b6c0e7956aa30436847b0682fe3e384ab841d83"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "9afa0da7ea8ce5259352be40f0b6c8d97d6f93c4",
+  "ts": "2027-01-01T05:52:53",
+  "was": "esp"
+ },
+ "10327e30": {
+  "attempt": 1,
+  "file": "src/native/free/CMsgThread_GetThreadMsg_eh_unwind_10327e30.c",
+  "hsha": "0af2be7a66df3207b88b310da10ceeeb8a78248c",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "d804063bbfa5ad414129e4e6ee41373d341ee6f5",
+  "ts": "2027-01-01T05:53:13",
+  "was": "esp"
+ },
+ "10327ed0": {
+  "attempt": 1,
+  "file": "src/native/free/CRendererPosPassThru_RegisterMediaTime_eh_unwind_10327ed0.c",
+  "hsha": "0a9f97619b99db320ecc4848707ad0c8ecdcef78",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "fdc959c9c2c00a4d5942b9d9aeae9670c5b45139",
+  "ts": "2027-01-01T05:53:14",
+  "was": "esp"
+ },
+ "10327ef0": {
+  "attempt": 1,
+  "file": "src/native/free/CRendererPosPassThru_GetMediaTime_eh_unwind_10327ef0.c",
+  "hsha": "56e6d6a5a7ffbe0d334d038512cc56270cbe7e6b",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "d569191baa6928a9cf50480406f1b64a28539558",
+  "ts": "2027-01-01T05:53:18",
+  "was": "esp"
+ },
+ "10327f60": {
+  "attempt": 1,
+  "file": "src/native/free/CCmdQueue_ctor_eh_unwind_0_10327f60.c",
+  "hsha": "409e44d472e3f874c36ac40b3068c097c4464878",
+  "inc": {
+   "call_DeleteCriticalSection_1025e8b0.h": "5b6c0e7956aa30436847b0682fe3e384ab841d83"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "8f64df3e6b6931932411d64029c3216e1c6e6f89",
+  "ts": "2027-01-01T05:53:12",
+  "was": "esp"
+ },
+ "10327f90": {
+  "attempt": 1,
+  "file": "src/native/free/CCmdQueue_dtor_eh_unwind_0_10327f90.c",
+  "hsha": "da83c921f251413ff23c1157f707b04a492907b7",
+  "inc": {
+   "call_DeleteCriticalSection_1025e8b0.h": "5b6c0e7956aa30436847b0682fe3e384ab841d83"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "2f027343efe3fe3a1990a980d2db5f9ebf42f974",
+  "ts": "2027-01-01T05:53:11",
+  "was": "esp"
+ },
  "10327fd0": {
   "attempt": 1,
   "file": "src/native/free/CCmdQueue_New_eh_unwind_0_10327fd0.c",
@@ -13669,6 +13981,54 @@
   "ts": "2027-01-01T00:45:14",
   "was": "esp"
  },
+ "10327ff0": {
+  "attempt": 1,
+  "file": "src/native/free/CCmdQueue_Insert_eh_unwind_10327ff0.c",
+  "hsha": "df14eb2d38c1439265040f3ab1aa8dbdc2e3a912",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "4f87fe6676afb894e2b27b3e9ac4163dd3e88fa1",
+  "ts": "2027-01-01T05:53:18",
+  "was": "esp"
+ },
+ "10328010": {
+  "attempt": 1,
+  "file": "src/native/free/CCmdQueue_Remove_eh_unwind_10328010.c",
+  "hsha": "6afd4fff587d054ce4bba939b7515d49eaf0fb70",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "a5d4be5e99cdc910e6980f56700fbafd330b859a",
+  "ts": "2027-01-01T05:53:19",
+  "was": "esp"
+ },
+ "10328030": {
+  "attempt": 1,
+  "file": "src/native/free/CCmdQueue_SetSyncSource_eh_unwind_10328030.c",
+  "hsha": "e396541305266cb75af3f0616d744381b335ab49",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "79e14e8e126f42d21df0ae48a3fb8b59765ee6b9",
+  "ts": "2027-01-01T05:53:18",
+  "was": "esp"
+ },
+ "10328050": {
+  "attempt": 1,
+  "file": "src/native/free/CCmdQueue_Run_eh_unwind_10328050.c",
+  "hsha": "0630451aff0ef48dd2efad51defbaf43cdd7f726",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "2171c1d8eaf377b0940db6ca42069476afa3a2ba",
+  "ts": "2027-01-01T05:53:19",
+  "was": "esp"
+ },
  "10328070": {
   "attempt": 1,
   "file": "src/native/free/CCmdQueue_EndRun_eh_unwind_10328070.c",
@@ -13677,6 +14037,42 @@
   "sha": "3b618db81097a98a6b2645e1c1ed241cf7548f4f",
   "ts": "2026-12-26T12:18:48",
   "was": "eax"
+ },
+ "10328090": {
+  "attempt": 1,
+  "file": "src/native/free/CCmdQueue_GetDueCommand_eh_unwind_10328090.c",
+  "hsha": "24eb9f8ea905ab0090b48b94d9a70385a6c94970",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "1b19ef0e274480920cc31c750592f9bea7bf9f21",
+  "ts": "2027-01-01T05:53:21",
+  "was": "esp"
+ },
+ "103280b0": {
+  "attempt": 1,
+  "file": "src/native/free/CCmdQueue_GetCommandDueFor_eh_unwind_103280b0.c",
+  "hsha": "04ea70b17cb3be575ba6b6d751ab19d671addff5",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "5c504655a6c162794db29f32f5443953bb5f48cb",
+  "ts": "2027-01-01T05:53:22",
+  "was": "esp"
+ },
+ "10328107": {
+  "attempt": 1,
+  "file": "src/native/free/SaveVolumeToFile_eh_unwind_1_10328107.c",
+  "hsha": "694be7986c52f9ac00bc2c355ea22f61f3761596",
+  "inc": {
+   "CD3DXLockVolume_dtor_102e1439.h": "886ce9e2235f17c7afef4a22f8f0c388ab6cba37"
+  },
+  "model": "rule:esp_calls_597ee1",
+  "sha": "1ff8dbd6d5c2f575f19f4ad4ee70a0105c3388c5",
+  "ts": "2027-01-01T05:53:25",
+  "was": "esp"
  },
  "1032816b": {
   "attempt": 5,

@@ -5,7 +5,8 @@
 
 void SaveVolumeToFile_eh_unwind_1(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    CD3DXLockVolume_dtor(((struct o_100446a0_v227 ***)(*out_ecx)));
+    void pnx_tail_102e1439_10328107(uintptr_t);
+    pnx_tail_102e1439_10328107((uintptr_t)(((struct o_100446a0_v227 ***)(*out_ecx))));;
     return;
     return;
 }

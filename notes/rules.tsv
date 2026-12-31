@@ -889,3 +889,10 @@ at	rule	group	units	changed	tested	gold
 2027-01-01T05:46:50	memory_calls_7519b3	memory.calls	119	0	0	0
 2027-01-01T05:46:50	memory_calls_37019c	memory.calls	119	0	0	0
 2027-01-01T05:46:50	memory_calls_aff6cd	memory.calls	119	0	0	0
+2027-01-01T05:48:46	fault_ours_only_calls_206abd	fault.ours-only.calls	150	11	11	0
+2027-01-01T05:48:46	fault_ours_only_calls_2de6bb	fault.ours-only.calls	150	0	0	0
+2027-01-01T05:50:36	esp_calls_166723	esp.calls	121	0	0	0
+2027-01-01T05:51:14	esp_calls_5e9931	esp.calls	121	71	12	0
+2027-01-01T05:51:28	esp_calls_d61a6d	esp.calls	121	71	1	0
+2027-01-01T05:53:25	esp_calls_597ee1	esp.calls	121	43	43	33
+2027-01-01T05:53:50	esp_calls_597ee1	esp.calls	88	10	10	0

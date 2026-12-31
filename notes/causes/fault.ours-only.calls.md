@@ -73,3 +73,27 @@ null-`c_` cause; the other two are separate body-visible call-lowering shapes. T
 body-fixable cause for this group. Do not spend another body-rule attempt on it; the converter/table
 work owns the shared defect. These are pre-install samples and must be re-read after Vendor v2's judge
 pass before any new conclusion is measured.
+
+## Fresh post-install review (2027-01-01)
+
+Source: `build/rules/cases_fault_ours_only_current.txt`; no manual rule was judged. Every case still
+has the same ours-only host access violation at address zero, but that symptom is not a body-fixable
+cause.
+
+- **102d6250** — ORIGINAL returns `cow_tailcall(g, rd32(COW_IMG(0x103cc4c8u)), in_eax, self, in_edx);`;
+  OURS uses `XI_CALL` with mask `0x10u`, zero register inputs, and three stack arguments. This is a
+  distinct tail-call lowering shape.
+- **101c4c10** — ORIGINAL returns `cow_thiscall(..., new_self, 0)`; OURS uses mask `0x0u` and ECX `0`,
+  so `new_self` never reaches the callee. This is a separate thiscall argument/mask omission.
+- **101a7d00** — ORIGINAL calls `cow_cdecl` at `0x100dc120`; OURS calls the converter-owned null
+  `c_100dc120`. The missing callee/table entry owns the fault.
+- **10142270** — ORIGINAL returns a guest tail call; OURS makes a direct native
+  `BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac` call with only `in_eax` and an EDX
+  output pointer. This is a different direct-native tail-call shape.
+- **10201c50** and **10199130** — ORIGINAL uses `cow_bridge_10150cc0`; OURS calls the converter-owned
+  null `c_10150cc0`, despite different stack words. Both belong to missing-callee/table work.
+
+The most frequent specific shape is therefore only **3 of 6** (101a7d00, 10201c50, 10199130), and it
+is converter/table-owned. No four entries share a body-fixable cause. A narrow `XI_CALL_AT`-only
+tailcall rule must return None for 102d6250 because its call is `XI_CALL`; the other non-matching shapes
+must also remain unchanged. No new rule attempt was made for this group.

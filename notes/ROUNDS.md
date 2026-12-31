@@ -1,21 +1,21 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2027-01-01T05:46:54. Do not edit.
+Written by tools/pnx_rules.py at 2027-01-01T05:53:29. Do not edit.
 
 | | units |
 | :-- | --: |
 | gold, true 64-bit | 9958 |
-| fail for their own reason | 1610 |
-| changed since it was judged | 235 |
+| fail for their own reason | 1577 |
+| changed since it was judged | 268 |
 | waits for a function it calls | 212 |
 
 | group | units | asked | gold made |
 | :-- | --: | --: | --: |
-| fault.ours-only.calls | 386 | 11 | 0 |
+| fault.ours-only.calls | 386 | 12 | 0 |
 | call-args.calls | 329 | 10 | 0 |
 | no-clean-state.calls | 156 | 0 | 0 |
-| esp.calls | 121 | 3 | 28 |
 | memory.calls | 119 | 3 | 13 |
+| esp.calls | 88 | 0 | 61 |
 | eax.ours-is-0.calls | 66 | 2 | 0 |
 | eax.other-value.calls | 59 | 1 | 51 |
 | fault.ours-only.calls.float | 53 | 1 | 0 |
@@ -52,7 +52,7 @@ Written by tools/pnx_rules.py at 2027-01-01T05:46:54. Do not edit.
 | callee-saved-register.esi.other-value.calls | 1 | 0 | 0 |
 | callee-saved-register.ebx.ours-is-0.calls.signature-has-no-way-out.float | 1 | 0 | 0 |
 
-Rules that made gold: 19, in notes/rules. Every try: notes/rules.tsv.
+Rules that made gold: 20, in notes/rules. Every try: notes/rules.tsv.
 
 ## Groups no change inside a function can fix
 
@@ -74,4 +74,62 @@ The function has no parameter to hand the register back, or the test found no cl
 ## Groups the rules did not move
 
 These need a look by hand (`show`), or a change of the converter. Report them.
+
+### fault.ours-only.calls, 386 units
+
+for example 102d6250, 101c4c10, 101a7d00, 10142270, 10201c50, 10199130
+
+```
+RULE by basalt1:
+import re
+
+def fix(unit, ref, shim, ev):
+    # Locate only the first native function body.
+    m = re.search(r'(\n[^\n]*?\)\s*\n\s*\{)(.*?)(\n\s*\}\s*(?:\n|$))',
+                  unit, re.S)
+    if not m:
+        return None
+    head, body, tail = m.groups()
+
+    def matching(s, opening):
+        depth = 0
+        quote = None
+        for i in range(opening, len(s)):
+            c = s[i]
+            if quote:
+                if c == quote and (i == 0 or s[i - 1] != '\\'):
+                    quote = None
+                continue
+            if c in '"\'':
+                quote = c
+            elif c == '(':
+                depth += 1
+            elif c == ')':
+                depth -= 1
+                if depth == 0:
+                    return i
+        return -1
+
+    def split_top(s):
+        parts, start, depth, quote = [], 0, 0, None
+        for i, c in enumerate(s):
+            if quote:
+                if c == quote and (i == 0 or s[i - 1] != '\\'):
+                    quote = None
+                continue
+            if c in '"\'':
+                quote = c
+            elif c in '([{':
+                depth += 1
+            elif c in ')]}':
+                depth -= 1
+            elif c == ',' and depth == 0:
+                parts.append(s[start:i])
+                start = i + 1
+        parts.append(s[start:])
+        return parts
+
+    # A reference call is authoritative about which registers it returns.
+    # cow_tailcall has no explicit stack count; t
+```
 
