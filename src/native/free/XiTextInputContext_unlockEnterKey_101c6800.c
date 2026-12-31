@@ -5,7 +5,8 @@
 
 void XiTextInputContext_unlockEnterKey(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XiTextInputManager_unlockEnterKey(((struct o_101c6800_1 *)(*out_ecx)));
+    void pnx_tail_101c6950_101c6800(uintptr_t);
+    pnx_tail_101c6950_101c6800((uintptr_t)(((struct o_101c6800_1 *)(*out_ecx))));
     return;
     return;
 }

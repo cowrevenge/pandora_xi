@@ -21,6 +21,7 @@ void XiEvent_CodeGETBITWORK(struct o_100afcf0_0 *self, uintptr_t in_edx, uintptr
     uintptr_t t6;
     uintptr_t t7;
     *out_edx = in_edx;
+    pnx_callee_ecx = (uintptr_t)self;
     t1 = ((XI_AT(-20) XiEvent_getwork(1u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
     t2 = (*out_edx);
     *out_edx = t2;

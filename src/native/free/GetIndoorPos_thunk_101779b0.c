@@ -5,7 +5,8 @@
 
 void GetIndoorPos_thunk(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    ZoneMap_FindDbgBoxMPosById((uintptr_t)((void *)(*out_ecx)), (struct o_1000d950_0 *)((struct o_10003640_1 *)(*out_edx)), in_eax);
+    void pnx_tail_10173ae0_101779b0(uintptr_t, uintptr_t, uintptr_t);
+    pnx_tail_10173ae0_101779b0((uintptr_t)((uintptr_t)((void *)(*out_ecx))), (uintptr_t)((struct o_1000d950_0 *)((struct o_10003640_1 *)(*out_edx))), (uintptr_t)(in_eax));
     return;
     return;
 }

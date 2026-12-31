@@ -5,8 +5,9 @@
 
 void FDtLink_dtor(struct o_101100b0_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    void pnx_tail_10112520_101100b0(uintptr_t);
     param_1->a_0[0].a_0[0].f_0 = (uintptr_t)c_10332ea0;
-    FDtObject_dtor((struct o_100a5730_0 *)((struct o_10093430_1 *)(*out_ecx)));
+    pnx_tail_10112520_101100b0((uintptr_t)((struct o_100a5730_0 *)((struct o_10093430_1 *)(*out_ecx))));
     return;
     return;
 }

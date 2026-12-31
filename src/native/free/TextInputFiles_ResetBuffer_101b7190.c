@@ -5,7 +5,8 @@
 
 void TextInputFiles_ResetBuffer(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    TextInputFiles_ClearAll((struct o_101b4bb0_0 *)((struct o_101b7190_1 *)(*out_ecx)));
+    void pnx_tail_101b4f90_101b7190(uintptr_t);
+    pnx_tail_101b4f90_101b7190((uintptr_t)((struct o_101b4bb0_0 *)((struct o_101b7190_1 *)(*out_ecx))));
     return;
     return;
 }

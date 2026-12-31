@@ -49,7 +49,7 @@ void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(struct o_10030da0_0 *self, uintpt
     t2 = self->f_8;
     t3 = self->f_10;
     *out_edx = t1;
-    *out_eax = XI_CALL_AT(0, (uintptr_t)g_103291c0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)t3, (uintptr_t)t3, (uintptr_t)t2, (uintptr_t)1u, (uintptr_t)0xffffffffu);
+    *out_eax = XI_CALL_AT(0, (uintptr_t)g_103291c0, 0x10u, (uintptr_t)t3, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t3, (uintptr_t)t2, (uintptr_t)1u, (uintptr_t)0xffffffffu);
     t4 = (uint32_t)(*out_ecx);
     t5 = (*out_edx);
     if (self->f_8 == 0)
@@ -75,10 +75,10 @@ void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(struct o_10030da0_0 *self, uintpt
                 eax = (uint32_t)((uintptr_t *)self->f_8)[(int32_t)edi];
                 edx = self->f_8;
                 *out_edx = edx;
-                *out_eax = XI_CALL_AT(-12, (uintptr_t)ebx, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((uint32_t)ecx), (uintptr_t)eax, (uintptr_t)0u);
+                *out_eax = XI_CALL_AT(-12, (uintptr_t)ebx, 0x10u, (uintptr_t)((uint32_t)ecx), (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)eax, (uintptr_t)0u);
                 t6 = (*out_edx);
                 t7 = (uint32_t)((uintptr_t *)self->f_8)[(int32_t)edi];
-                *out_eax = XI_CALL_AT(-12, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t7, (uintptr_t)t7);
+                *out_eax = XI_CALL_AT(-12, (uintptr_t)g_10329104, 0x10u, (uintptr_t)t7, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t7);
                 t8 = (uint32_t)(*out_ecx);
                 t9 = self->f_8;
                 ((uintptr_t *)t9)[(int32_t)edi] = 0u;
@@ -119,7 +119,7 @@ void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(struct o_10030da0_0 *self, uintpt
                 eax = *(uint32_t *)&self->f_4->a_8[(int32_t)edi];
                 ecx = (uintptr_t)self->f_4;
                 *out_edx = edx;
-                *out_eax = XI_CALL_AT(-12, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+                *out_eax = XI_CALL_AT(-12, (uintptr_t)g_10329104, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
                 t13 = (uint32_t)(*out_ecx);
                 t14 = (*out_edx);
                 ecx = t13;
@@ -154,7 +154,7 @@ void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(struct o_10030da0_0 *self, uintpt
         {
             eax = self->f_c[(int32_t)edi];
             *out_edx = edx;
-            *out_eax = XI_CALL_AT(-12, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t)ecx), (uintptr_t)eax);
+            *out_eax = XI_CALL_AT(-12, (uintptr_t)g_10329104, 0x10u, (uintptr_t)((uint32_t)ecx), (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
             t18 = (uint32_t)(*out_ecx);
             t19 = (*out_edx);
             ecx = t18;

@@ -5,7 +5,8 @@
 
 void XiFileBase_ctor_thunk(uint32_t in_eax, uintptr_t *out_edx)
 {
-    XiFileBase_ctor((uintptr_t *)(&g_1066278c));
+    void pnx_tail_101be410_1019f6b0(uintptr_t);
+    pnx_tail_101be410_1019f6b0((uintptr_t)((uintptr_t *)(&g_1066278c)));
     return;
     return;
 }

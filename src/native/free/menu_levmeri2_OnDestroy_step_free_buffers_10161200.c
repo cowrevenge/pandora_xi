@@ -13,19 +13,19 @@ void menu_levmeri2_OnDestroy_step_free_buffers(void *self, uint32_t entry_edi, u
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uintptr_t)self;
-    *out_eax = in_esi->f_1c;
+    *out_eax = ((struct o_10161200_4 *)self)->f_1c;
     if ((*out_eax) != 0)
     {
         (XI_AT(-16) operator_delete((*out_eax), out_eax, &pnx_callee_ecx));
-        in_esi->f_1c = 0u;
+        ((struct o_10161200_4 *)self)->f_1c = 0u;
     }
-    ((XI_AT(-12) CTkMenuResource_free_buffers((void *)in_esi, 0u, 0u, 0u, 0, out_eax, &pnx_callee_edi, &pnx_callee_esi)), 0u);
-    *out_edi = in_esi->f_18;
-    if (in_edi != 0)
+    ((XI_AT(-12) CTkMenuResource_free_buffers((void *)self, 0u, 0u, 0u, 0, out_eax, &pnx_callee_edi, &pnx_callee_esi)), 0u);
+    *out_edi = ((struct o_10161200_4 *)self)->f_18;
+    if ((*out_edi) != 0)
     {
-        ((XI_AT(-12) file_buffer_free((struct o_101c8230_0 *)in_edi, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
-        (XI_AT(-16) operator_delete(in_edi, out_eax, &pnx_callee_ecx));
-        in_esi->f_18 = 0u;
+        ((XI_AT(-12) file_buffer_free((struct o_101c8230_0 *)(*out_edi), 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
+        (XI_AT(-16) operator_delete((*out_edi), out_eax, &pnx_callee_ecx));
+        ((struct o_10161200_4 *)self)->f_18 = 0u;
     }
     *out_esi = entry_esi;
     *out_edi = entry_edi;

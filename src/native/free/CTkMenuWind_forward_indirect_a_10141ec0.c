@@ -11,7 +11,8 @@ extern uintptr_t CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b(uintptr_t
 #endif
 void CTkMenuWind_forward_indirect_a(uint32_t param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    ((uint32_t)CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b((*out_ecx)));
+    extern void pnx_tail_100fd4f0_10141ec0(uint32_t);
+    pnx_tail_100fd4f0_10141ec0(param_1);
     return;
     return;
 }

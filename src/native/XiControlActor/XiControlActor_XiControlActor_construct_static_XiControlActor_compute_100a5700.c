@@ -5,7 +5,8 @@
 
 void XiControlActor_XiControlActor_construct_static_XiControlActor_compute(uint32_t in_eax, uintptr_t *out_edx)
 {
-    XiControlActor_XiControlActor_compute((struct o_100a5730_0 *)(&g_10487f1c));
+    void pnx_tail_100a5730_100a5700(uintptr_t);
+    pnx_tail_100a5730_100a5700((uintptr_t)((struct o_100a5730_0 *)(&g_10487f1c)));
     return;
     return;
 }

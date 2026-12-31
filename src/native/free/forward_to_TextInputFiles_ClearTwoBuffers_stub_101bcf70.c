@@ -5,8 +5,9 @@
 
 void forward_to_TextInputFiles_ClearTwoBuffers_stub(uintptr_t *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    void pnx_tail_101bcf30_101bcf70(uintptr_t, uintptr_t);
     *param_1 = (uintptr_t)c_10337c5c;
-    TextInputFiles_ClearTwoBuffers((struct o_101bcf30_0 *)((struct o_101bcf70_2 *)(*out_ecx)), 0u);
+    pnx_tail_101bcf30_101bcf70((uintptr_t)((struct o_101bcf30_0 *)((struct o_101bcf70_2 *)(*out_ecx))), (uintptr_t)(0u));
     return;
     return;
 }

@@ -5,7 +5,8 @@
 
 void CBaseRenderer_Receive_eh_unwind_2(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    CCritSec_Unlock((uint32_t *)((struct o_10001e70_v183 *)(*out_ecx)));
+    void pnx_tail_1025e8c0_103276d0(uintptr_t);
+    pnx_tail_1025e8c0_103276d0((uintptr_t)((uint32_t *)((struct o_10001e70_v183 *)(*out_ecx))));
     return;
     return;
 }

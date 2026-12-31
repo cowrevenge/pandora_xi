@@ -46,7 +46,7 @@ void free_freeptd_1031a0b4(void *self, struct o_1031a0b4_1 *arg1, uintptr_t in_e
         }
         *out_eax = eax;
         *out_edx = in_edx;
-        t1 = (struct o_1031a0b4_1 *)((struct o_1031a0b4_1 *)(XI_CALL_AT(0, (uintptr_t)g_10329278, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)eax)));
+        t1 = (struct o_1031a0b4_1 *)((struct o_1031a0b4_1 *)(XI_CALL_AT(0, (uintptr_t)g_10329278, 0x10u, (uintptr_t)self, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax)));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if (t1 == 0)
@@ -129,7 +129,7 @@ void free_freeptd_1031a0b4(void *self, struct o_1031a0b4_1 *arg1, uintptr_t in_e
         ecx = (uintptr_t)((struct o_1031a0b4_v13 *)esi);
         edx = t13;
     L_1031a144:;
-        *out_eax = XI_CALL_AT(-4, (uintptr_t)g_1032927c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)g_103d0900, (uintptr_t)0u);
+        *out_eax = XI_CALL_AT(-4, (uintptr_t)g_1032927c, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)g_103d0900, (uintptr_t)0u);
     }
     return;
 }

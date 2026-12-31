@@ -49,11 +49,11 @@ void fn_1000da80(struct o_1000da80_0 *self, uintptr_t in_ebx, uint32_t in_edi, u
         *out_eax = (uintptr_t)self->f_0;
         t2 = (uintptr_t)self->f_0;
         t3 = self->f_0[(int32_t)((uint32_t)edi)];
-        t4 = XI_CALL_AT(0, (uintptr_t)ebp, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)t1);
+        t4 = XI_CALL_AT(0, (uintptr_t)ebp, 0x10u, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
         t5 = (uint32_t)(*out_ecx);
         *out_edx = t3->f_0;
         t6 = t3->f_0;
-        t7 = XI_CALL_AT(0, (uintptr_t)ebp, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t5, (uintptr_t)t6);
+        t7 = XI_CALL_AT(0, (uintptr_t)ebp, 0x10u, (uintptr_t)t5, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t6);
         t8 = (uint32_t)(*out_ecx);
         t9 = (uint32_t)(*out_edx);
         *out_eax = (XI_AT(-8) operator_delete((uintptr_t)t3, out_eax, out_ecx));

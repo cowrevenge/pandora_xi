@@ -5,7 +5,8 @@
 
 void FDtHistIter_dtor(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    FDtNodeSlotIter_dtor((struct o_101122b0_0 *)((struct o_1010f340_1 *)(*out_ecx)));
+    void pnx_tail_101122b0_1010f340(uintptr_t);
+    pnx_tail_101122b0_1010f340((uintptr_t)((struct o_101122b0_0 *)((struct o_1010f340_1 *)(*out_ecx))));
     return;
     return;
 }

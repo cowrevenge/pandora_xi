@@ -35,7 +35,7 @@ void XiAtelMess_MesDecode_step_ctor_b_step_ptr_is_null(struct o_1025a400_0 *self
     *out_eax = (uintptr_t)((struct o_10018310_3 *)eax);
     *out_edx = edx;
     t3 = (uint32_t)((uint32_t)(ptr_is_null_wrapper_shared_step((struct o_10259ee0_0 *)self, ((struct o_10018310_3 *)eax)), 0u));
-    t4 = ((uintptr_t *)(*out_ecx));
+    t4 = ((uintptr_t *)self);
     t5 = (*out_edx);
     self->f_0 = 1u;
     (ptr_is_null(t4, out_eax), 0u);

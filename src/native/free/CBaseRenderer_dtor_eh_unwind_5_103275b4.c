@@ -5,7 +5,8 @@
 
 void CBaseRenderer_dtor_eh_unwind_5(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    call_DeleteCriticalSection(((void *)(*out_ecx)));
+    void pnx_tail_1025e8b0_103275b4(uintptr_t);
+    pnx_tail_1025e8b0_103275b4((uintptr_t)(((void *)(*out_ecx))));
     return;
     return;
 }

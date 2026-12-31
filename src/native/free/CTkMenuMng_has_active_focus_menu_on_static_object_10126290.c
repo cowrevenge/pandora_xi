@@ -5,8 +5,9 @@
 
 void CTkMenuMng_has_active_focus_menu_on_static_object(uint32_t in_eax, uintptr_t *out_edx)
 {
+    void pnx_tail_1015edb0_10126290(uintptr_t, uintptr_t);
     uintptr_t pnx_callee_ecx = 0u;
-    CTkMenuMng_HaveActiveWindow((uintptr_t)(&g_10621838), &pnx_callee_ecx);
+    pnx_tail_1015edb0_10126290((uintptr_t)((uintptr_t)(&g_10621838)), (uintptr_t)(&pnx_callee_ecx));
     return;
     return;
 }

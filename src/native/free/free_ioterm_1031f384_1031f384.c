@@ -47,7 +47,7 @@ L_1031f38c:;
             if (((uint32_t *)ebx)[-1] != 0u)
             {
                 *out_edx = edx;
-                *out_eax = XI_CALL_AT(0, (uintptr_t)g_103292f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((uint32_t *)ebx));
+                *out_eax = XI_CALL_AT(0, (uintptr_t)g_103292f4, 0x10u, (uintptr_t)ecx, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uint32_t *)ebx));
                 t1 = (*out_ecx);
                 t2 = (*out_edx);
                 ecx = t1;

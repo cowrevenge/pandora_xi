@@ -5,8 +5,9 @@
 
 void XiEvent_open_password_window_forward_helper(struct o_10001e70_v183 *in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    void pnx_tail_1019e260_1019eac0(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
     uintptr_t pnx_callee_eax = 0u;
-    XiEvent_open_password_window_forward_helper_inner_step((struct o_1019e260_0 *)((struct o_1006d9c0_10 *)(*out_ecx)), (*out_edx), (uintptr_t)in_eax, &pnx_callee_eax);
+    pnx_tail_1019e260_1019eac0((uintptr_t)((struct o_1019e260_0 *)((struct o_1006d9c0_10 *)(*out_ecx))), (uintptr_t)((*out_edx)), (uintptr_t)((uintptr_t)in_eax), (uintptr_t)(&pnx_callee_eax));
     return;
     return;
 }

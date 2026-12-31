@@ -5,7 +5,8 @@
 
 void ActorHandle_Constructor_on_static_object_a(uint32_t in_eax, uintptr_t *out_edx)
 {
-    ActorHandle_Constructor((struct o_100814a0_0 *)(&g_1047d600));
+    void pnx_tail_100814a0_10081780(uintptr_t);
+    pnx_tail_100814a0_10081780((uintptr_t)((struct o_100814a0_0 *)(&g_1047d600)));
     return;
     return;
 }

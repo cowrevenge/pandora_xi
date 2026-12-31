@@ -5,9 +5,10 @@
 
 void forward_to_credits_store_members_indirect_stub(uintptr_t *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    void pnx_tail_1019e030_1019dfe0(uintptr_t, uintptr_t);
     uintptr_t pnx_callee_eax = 0u;
     *param_1 = (uintptr_t)c_10337184;
-    credits_store_members_indirect((struct o_1000be50_v51 *)((struct o_10003710_t3 *)(*out_ecx)), &pnx_callee_eax);
+    pnx_tail_1019e030_1019dfe0((uintptr_t)((struct o_1000be50_v51 *)((struct o_10003710_t3 *)(*out_ecx))), (uintptr_t)(&pnx_callee_eax));
     return;
     return;
 }

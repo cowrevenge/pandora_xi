@@ -76,7 +76,7 @@ L_1000e0aa:;
     return;
 L_1000e0c6:;
     *out_eax = eax;
-    t2 = (struct x_menu_conf1 *)((struct x_menu_conf1 *)(XI_CALL_AT(0, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax)));
+    t2 = (struct x_menu_conf1 *)((struct x_menu_conf1 *)(XI_CALL_AT(0, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax)));
     *self = (uintptr_t)t2;
     goto L_1000e0aa;
 L_1000e0cd:;

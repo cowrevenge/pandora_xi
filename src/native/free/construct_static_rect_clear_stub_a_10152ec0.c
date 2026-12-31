@@ -5,7 +5,8 @@
 
 void construct_static_rect_clear_stub_a(uint32_t in_eax, uintptr_t *out_edx)
 {
-    rect_clear((struct o_10257880_0 *)(((struct o_10578608 *)&g_105785c8.a_8[0].f_38)));
+    void pnx_tail_10257880_10152ec0(uintptr_t);
+    pnx_tail_10257880_10152ec0((uintptr_t)((struct o_10257880_0 *)(((struct o_10578608 *)&g_105785c8.a_8[0].f_38))));
     return;
     return;
 }

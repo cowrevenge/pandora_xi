@@ -10,13 +10,13 @@ void KaMenuAbilitySel_OnKeyDown_inner_step_inner_step(struct o_10222490_0 *param
     *out_eax = param_3;
     uintptr_t piVar1;
     uintptr_t iVar2;
-    uint32_t iVar3;
-    uint32_t iVar4;
-    uint32_t iVar5;
+    int32_t iVar3;
+    int32_t iVar4;
+    int32_t iVar5;
     iVar2 = g_1066714c;
     iVar3 = 0;
     iVar4 = 0;
-    if (0 < (uint32_t)param_3)
+    if (0 < (int32_t)(uint32_t)param_3)
     {
         iVar5 = 0x160;
         do

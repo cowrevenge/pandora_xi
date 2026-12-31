@@ -5,7 +5,8 @@
 
 void rect_clear_on_static_object_e(uint32_t in_eax, uintptr_t *out_edx)
 {
-    rect_clear((struct o_10257880_0 *)(((struct o_10578538 *)&g_10578498.a_68[0].f_38)));
+    void pnx_tail_10257880_10152900(uintptr_t);
+    pnx_tail_10257880_10152900((uintptr_t)((struct o_10257880_0 *)(((struct o_10578538 *)&g_10578498.a_68[0].f_38))));
     return;
     return;
 }

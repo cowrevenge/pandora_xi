@@ -5,7 +5,8 @@
 
 void CCmdQueue_New_eh_unwind_0(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    CCritSec_Unlock((uint32_t *)((struct o_10001e70_v183 *)(*out_ecx)));
+    extern void pnx_tail_1025e8c0_10327fd0(uint32_t);
+    pnx_tail_1025e8c0_10327fd0(*out_ecx);
     return;
     return;
 }

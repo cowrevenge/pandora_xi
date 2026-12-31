@@ -5,7 +5,8 @@
 
 void XiZone_IsReadingExtData(uintptr_t in_eax, uintptr_t *out_edx)
 {
-    XiDoorActor_apply_door_state_read_members_helper((struct o_10178780_0 *)g_10631f24, in_eax, 0u);
+    void pnx_tail_10178780_1018ba60(uintptr_t, uintptr_t, uintptr_t);
+    pnx_tail_10178780_1018ba60((uintptr_t)((struct o_10178780_0 *)g_10631f24), (uintptr_t)(in_eax), (uintptr_t)(0u));
     return;
     return;
 }

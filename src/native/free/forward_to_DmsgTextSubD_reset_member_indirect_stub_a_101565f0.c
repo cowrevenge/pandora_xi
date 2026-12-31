@@ -5,8 +5,9 @@
 
 void forward_to_DmsgTextSubD_reset_member_indirect_stub_a(struct o_101565f0_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    void pnx_tail_10258850_101565f0(uintptr_t);
     param_1->f_0 = (uintptr_t)c_103351b4;
-    DmsgTextSubD_reset_member_indirect(((uintptr_t *)(*out_ecx)));
+    pnx_tail_10258850_101565f0((uintptr_t)(((uintptr_t *)(*out_ecx))));
     return;
     return;
 }

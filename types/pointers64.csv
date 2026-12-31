@@ -14028,7 +14028,6 @@ parameter,101611a0 menu_levmeri2_OnCreate_step_Init,in_ebp,uintptr_t,1,passed on
 parameter,101611a0 menu_levmeri2_OnCreate_step_Init,in_ebx,uintptr_t,1,passed on or copied as one
 parameter,101611a0 menu_levmeri2_OnCreate_step_Init,in_edi,uintptr_t,1,passed on or copied as one
 parameter,101611a0 menu_levmeri2_OnCreate_step_Init,in_esi,uintptr_t,1,passed on or copied as one
-parameter,10161200 menu_levmeri2_OnDestroy_step_free_buffers,in_edi,uintptr_t,1,passed on or copied as one
 parameter,10161250 MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step,arg_0x4,uintptr_t,1,passed on or copied as one
 parameter,10161250 MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,10161250 MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step,in_ebx,uintptr_t,1,passed on or copied as one
@@ -14350,7 +14349,6 @@ parameter,10178070 KO_ctor_alt,in_edx,uint32_t,1,passed on or copied as one
 parameter,10178070 KO_ctor_alt,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10178530 KO_fn_10178530,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10178610 KO_fn_10178610,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10178780 XiDoorActor_apply_door_state_read_members_helper,eax,uintptr_t,1,passed on or copied as one
 parameter,10178780 XiDoorActor_apply_door_state_read_members_helper,ecx,uintptr_t,1,passed on or copied as one
 parameter,101787c0 ZoneMap_UpdateLoadState,in_ebp,uint32_t,1,passed on or copied as one
 parameter,101787c0 ZoneMap_UpdateLoadState,in_ebx,uint32_t,1,passed on or copied as one
@@ -15437,7 +15435,6 @@ parameter,1019df40 FsShortcutConfigMenu_OnDrawPrimitive_step_GetButtonLocate,in_
 parameter,1019df40 FsShortcutConfigMenu_OnDrawPrimitive_step_GetButtonLocate,in_esi,uintptr_t,1,passed on or copied as one
 parameter,1019df40 FsShortcutConfigMenu_OnDrawPrimitive_step_GetButtonLocate,in_fswx,uintptr_t,1,passed on or copied as one
 parameter,1019dfc0 FsKeyboardConfigMenuSubA_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
-parameter,1019e260 XiEvent_open_password_window_forward_helper_inner_step,param_3,uintptr_t,1,passed on or copied as one
 parameter,1019e290 TextInputFiles_DrawTextLines_step_ExtraDraw_a,arg2,uintptr_t,1,passed on or copied as one
 parameter,1019e290 TextInputFiles_DrawTextLines_step_ExtraDraw_a,arg3,uintptr_t,1,passed on or copied as one
 parameter,1019e290 TextInputFiles_DrawTextLines_step_ExtraDraw_a,arg4,uintptr_t,1,passed on or copied as one

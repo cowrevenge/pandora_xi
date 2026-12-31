@@ -15,7 +15,7 @@ void cmdf_COM_ATTACKOFF(uint32_t param_1, uint32_t param_2, uint32_t param_3, ui
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     struct o_1007a150_v29 *puVar1;
-    puVar1 = ((struct o_1007a150_v29 *)gcZoneCharID(out_edx));
+    puVar1 = ((struct o_1007a150_v29 *)gcZoneCharID(out_ecx));
     if (puVar1 == 0)
     {
         *out_eax = (uint32_t)(-param_3);

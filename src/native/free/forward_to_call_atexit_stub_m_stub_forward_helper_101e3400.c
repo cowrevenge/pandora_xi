@@ -5,7 +5,8 @@
 
 void forward_to_call_atexit_stub_m_stub_forward_helper(uint32_t in_eax, uintptr_t *out_edx)
 {
-    forward_to_call_atexit_stub_m_stub_forward_helper_inner_step((struct o_101e3320_0 *)(((struct o_10663510 *)&g_10662e98.a_668[0].f_10)));
+    void pnx_tail_101e3320_101e3400(uintptr_t);
+    pnx_tail_101e3320_101e3400((uintptr_t)((struct o_101e3320_0 *)(((struct o_10663510 *)&g_10662e98.a_668[0].f_10))));
     return;
     return;
 }
