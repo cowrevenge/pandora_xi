@@ -45,7 +45,8 @@ uintptr_t D3DX_start_pass_dpost(struct o_1030541c_0 *arg1, uint32_t arg2, uint32
                 t9 = ((struct o_1030541c_v4 *)esi)->f_8;
                 *out_eax = (uintptr_t)arg1;
                 *out_edx = in_edx;
-                t10 = XI_CALL_AT(0, (uintptr_t)arg1->f_4->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)arg1->f_4, (uintptr_t)arg1, (uintptr_t)t9, (uintptr_t)0u, (uintptr_t)t8, (uintptr_t)1u);
+                XI_CALL_AT(0, (uintptr_t)arg1->f_4->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)arg1->f_4, (uintptr_t)arg1, (uintptr_t)t9, (uintptr_t)0u, (uintptr_t)t8, (uintptr_t)1u);
+                t10 = (uint32_t)(*out_eax);
                 t11 = (uint32_t)(*out_edx);
                 ((struct o_1030541c_v4 *)esi)->f_c = t10;
                 eax = t10;
@@ -68,7 +69,8 @@ uintptr_t D3DX_start_pass_dpost(struct o_1030541c_0 *arg1, uint32_t arg2, uint32
                 arg1->f_0->f_14 = 4u;
                 *out_eax = (uintptr_t)arg1;
                 *out_edx = in_edx;
-                t5 = XI_CALL_AT(-8, (uintptr_t)arg1->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1->f_0, (uintptr_t)arg1);
+                XI_CALL_AT(-8, (uintptr_t)arg1->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1->f_0, (uintptr_t)arg1);
+                t5 = (uint32_t)(*out_eax);
                 t6 = (uint32_t)(*out_edx);
                 eax = t5;
                 edx = t6;
@@ -89,7 +91,8 @@ uintptr_t D3DX_start_pass_dpost(struct o_1030541c_0 *arg1, uint32_t arg2, uint32
                     arg1->f_0->f_14 = 4u;
                     *out_eax = (uintptr_t)arg1;
                     *out_edx = in_edx;
-                    t3 = XI_CALL_AT(-8, (uintptr_t)arg1->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1->f_0, (uintptr_t)arg1);
+                    XI_CALL_AT(-8, (uintptr_t)arg1->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1->f_0, (uintptr_t)arg1);
+                    t3 = (uint32_t)(*out_eax);
                     t4 = (uint32_t)(*out_edx);
                     eax = t3;
                     edx = t4;
@@ -101,7 +104,8 @@ uintptr_t D3DX_start_pass_dpost(struct o_1030541c_0 *arg1, uint32_t arg2, uint32
                 arg1->f_0->f_14 = 4u;
                 *out_eax = (uintptr_t)arg1;
                 *out_edx = in_edx;
-                t1 = XI_CALL_AT(-8, (uintptr_t)arg1->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1->f_0, (uintptr_t)arg1);
+                XI_CALL_AT(-8, (uintptr_t)arg1->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1->f_0, (uintptr_t)arg1);
+                t1 = (uint32_t)(*out_eax);
                 t2 = (uint32_t)(*out_edx);
                 eax = t1;
                 edx = t2;

@@ -18,11 +18,13 @@ uintptr_t CBaseFilter_NotifyEvent(struct o_10261a00_0 *self, uint32_t arg1, uint
         goto L_10261a25;
     }
     *out_eax = (uintptr_t)eax;
-    t1 = XI_CALL_AT(0, (uintptr_t)(*eax)->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)arg2, (uintptr_t)eax, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)(&self->f_c));
+    XI_CALL_AT(0, (uintptr_t)(*eax)->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)arg2, (uintptr_t)eax, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)(&self->f_c));
+    t1 = (uint32_t)(*out_eax);
     return t1;
 L_10261a25:;
     *out_eax = (uintptr_t)eax;
-    t2 = XI_CALL_AT(-4, (uintptr_t)(*eax)->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)arg2, (uintptr_t)eax, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3);
+    XI_CALL_AT(-4, (uintptr_t)(*eax)->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)arg2, (uintptr_t)eax, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3);
+    t2 = (uint32_t)(*out_eax);
     return t2;
 L_10261a3b:;
     return 0x80004001u;

@@ -31,7 +31,8 @@ uintptr_t D3DX_emit_message(struct o_102ef059_v3 **arg1, uint32_t arg2, uint32_t
 L_102ef074:;
     *out_eax = (uintptr_t)arg1;
     *out_edx = in_edx;
-    t1 = XI_CALL_AT(0, (uintptr_t)esi->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg2, (uintptr_t)arg1);
+    XI_CALL_AT(0, (uintptr_t)esi->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg2, (uintptr_t)arg1);
+    t1 = (uint32_t)(*out_eax);
     t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;
@@ -49,7 +50,8 @@ L_102ef07e:;
     {
         *out_eax = (uintptr_t)arg1;
         *out_edx = in_edx;
-        t3 = XI_CALL_AT(-4, (uintptr_t)esi->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg2, (uintptr_t)arg1);
+        XI_CALL_AT(-4, (uintptr_t)esi->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg2, (uintptr_t)arg1);
+        t3 = (uint32_t)(*out_eax);
         t4 = (uint32_t)(*out_edx);
         eax = t3;
         edx = t4;

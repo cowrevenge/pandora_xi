@@ -9,7 +9,8 @@ uintptr_t D3DX_new_color_map_1_quant(struct o_102f5da8_v53 **arg1, uint32_t in_e
     (*arg1)->f_14 = 0x2du;
     *out_eax = (uintptr_t)arg1;
     *out_edx = in_edx;
-    t1 = XI_CALL((uintptr_t)(*arg1)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*arg1), (uintptr_t)arg1);
+    XI_CALL((uintptr_t)(*arg1)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*arg1), (uintptr_t)arg1);
+    t1 = (uint32_t)(*out_eax);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return t1;

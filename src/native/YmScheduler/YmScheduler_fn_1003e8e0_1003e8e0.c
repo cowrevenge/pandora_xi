@@ -28,7 +28,8 @@ uintptr_t YmScheduler_fn_1003e8e0(struct o_1003e8e0_0 *self, uint32_t in_eax, ui
         *out_eax = (uintptr_t)(*((uint32_t **)ecx));
         *out_edx = in_edx;
         t1 = *((uint32_t **)ecx);
-        t2 = XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        t2 = (uint32_t)(*out_eax);
         t3 = ((void *)(*out_ecx));
         t4 = (uint32_t)(*out_edx);
         eax = t2;

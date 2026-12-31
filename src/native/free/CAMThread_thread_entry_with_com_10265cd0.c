@@ -23,7 +23,8 @@ uintptr_t CAMThread_thread_entry_with_com(void *self, uint32_t **arg1, uint32_t 
     *out_eax = (uintptr_t)(*arg1);
     *out_edx = t2;
     t3 = *arg1;
-    t4 = XI_CALL_AT(0, (uintptr_t)(*t3), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1);
+    XI_CALL_AT(0, (uintptr_t)(*t3), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1);
+    t4 = (uint32_t)(*out_eax);
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     if (((int32_t)t1) < 0)

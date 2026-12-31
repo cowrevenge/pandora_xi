@@ -202,7 +202,7 @@ entry	state	tier	needs	file
 1000fd90	true64	gold	-	free/com_ptr_release_1000fd90.c
 1000fda0	true64	gold	-	free/com_return_false_indirect_1000fda0.c
 1000fdb0	true64	gold	-	free/com_return_false_indirect_a_1000fdb0.c
-1000fe50	true64	fail	-	free/CAppClassFactory_CreateInstance_1000fe50.c
+1000fe50	true64	gold	-	free/CAppClassFactory_CreateInstance_1000fe50.c
 1000feb0	true64	gold	-	free/DebugHandler10_1000feb0.c
 1000fee0	true64	fail	-	free/CAppClassFactory_global_state_virtual_call_routine_1000fee0.c
 1000ff70	true64	gold	-	free/CAppClassFactory_AddRef_1000ff70.c
@@ -1111,7 +1111,7 @@ entry	state	tier	needs	file
 1003e690	true64	gold	-	YmElem/YmElem_fn_1003e690_1003e690.c
 1003e6a0	true64	gold	-	free/YmMmdElem_GetRuntimeClass_1003e6a0.c
 1003e8d0	true64	gold	-	YmMmdElem/YmMmdElem_YmMmdElem_empty_1003e8d0.c
-1003e8e0	true64	fail	-	YmScheduler/YmScheduler_fn_1003e8e0_1003e8e0.c
+1003e8e0	true64	gold	-	YmScheduler/YmScheduler_fn_1003e8e0_1003e8e0.c
 1003ee50	true64	gold	-	YmMmdElem/YmMmdElem_fn_1003ee50_1003ee50.c
 1003ee60	true64	gold	-	free/CMoD3aLightmapElem_GetRuntimeClass_1003ee60.c
 1003ef00	true64	gold	-	YmMmdElem/YmMmdElem_fn_1003ef00_1003ef00.c
@@ -1158,7 +1158,7 @@ entry	state	tier	needs	file
 10043700	true64	gold	-	YmElem/YmElem_fn_10043700_10043700.c
 10043710	true64	gold	-	free/CMoDistRingElem_GetRuntimeClass_10043710.c
 10043a50	true64	weak	-	free/OnDeleteCaster__Q215YmSchedulerTask39DoorAngleDriveTask_3033ymschdecript_cppFv_10043a50.c
-10043a70	true64	fail	-	free/OnDeleteTarget__Q215YmSchedulerTask39DoorAngleDriveTask_3033ymschdecript_cppFv_10043a70.c
+10043a70	true64	gold	-	free/OnDeleteTarget__Q215YmSchedulerTask39DoorAngleDriveTask_3033ymschdecript_cppFv_10043a70.c
 10043c50	true64	weak	-	free/OnDeleteCaster__Q215YmSchedulerTask39DoorSlideDriveTask_3034ymschdecript_cppFv_10043c50.c
 10043c70	true64	weak	-	free/OnDeleteTarget__Q215YmSchedulerTask39DoorSlideDriveTask_3034ymschdecript_cppFv_10043c70.c
 10043c90	true64	gold	-	free/CMoSchOp0CTask_ScalarDeletingDtor_10043c90.c
@@ -1584,10 +1584,10 @@ entry	state	tier	needs	file
 10060960	true64	gold	-	free/free_dt__Q215YmSchedulerTask35LightDriveTask_3258ymschdecript_cppFv_inner_step_10060960_10060960.c
 10060990	true64	gold	-	free/CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_k_10060990.c
 100609f0	true64	fail	-	free/OnMove__Q215YmSchedulerTask35LightDriveTask_3258ymschdecript_cppFv_100609f0.c
-10060b80	true64	fail	-	free/OnMove__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecript_cppFv_10060b80.c
+10060b80	true64	gold	-	free/OnMove__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecript_cppFv_10060b80.c
 10060e30	true64	fail	-	free/CMoSchedularTask_global_state_virtual_call_small_10060e30.c
 10060ed0	true64	weak	-	free/OnDeleteCaster__Q215YmSchedulerTask38IdleAdjustDirTask_2938ymschdecript_cppFv_10060ed0.c
-10060ef0	true64	fail	-	free/OnDeleteTarget__Q215YmSchedulerTask38IdleAdjustDirTask_2938ymschdecript_cppFv_10060ef0.c
+10060ef0	true64	gold	-	free/OnDeleteTarget__Q215YmSchedulerTask38IdleAdjustDirTask_2938ymschdecript_cppFv_10060ef0.c
 10060f10	true64	gold	-	free/OnDeleteTarget_do_Constructor_10060f10.c
 10060fd0	true64	fail	-	free/OnMove__Q215YmSchedulerTask38IdleAdjustDirTask_2938ymschdecript_cppFv_10060fd0.c
 10061110	true64	timeout	-	free/OnMove__Q215YmSchedulerTask32YmActorTask_2616ymschdecript_cppFv_10061110.c
@@ -1930,7 +1930,7 @@ entry	state	tier	needs	file
 10070f60	true64	gold	-	YmResource/YmResource_fn_10070f60_10070f60.c
 10070f80	true64	nocompile	-	free/YmTask_dtor_thunk_10070f80.c
 10070f90	true64	gold	-	free/CMoTask_InitAndRegister_10070f90.c
-10070fc0	true64	fail	-	free/YmResource_OnMove_10070fc0.c
+10070fc0	true64	gold	-	free/YmResource_OnMove_10070fc0.c
 10071050	true64	gold	-	YmResource/YmResource_fn_10071050_10071050.c
 10071060	true64	gold	-	YmResource/YmResource_fn_10071060_10071060.c
 10071180	true64	silver	-	free/YmResource_GetCameraDistance_10071180.c
@@ -2717,7 +2717,7 @@ entry	state	tier	needs	file
 10098fe0	true64	gold	-	free/recv_do_gcZoneSendQueSearch_10098fe0.c
 100990c0	true64	gold	-	free/roe_get_timed_record_id_100990c0.c
 100990d0	true64	gold	-	free/roe_touch_globals_indirect_100990d0.c
-10099150	true64	fail	-	free/recv_0x112_roe_log_10099150.c
+10099150	true64	gold	-	free/recv_0x112_roe_log_10099150.c
 100991f0	true64	gold	-	free/CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_100991f0.c
 10099210	true64	gold	-	free/YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_10099210.c
 10099230	true64	gold	-	free/KaMenuBuff_LBoxOnDrawCalc_inner_step_10099230.c
@@ -2725,13 +2725,13 @@ entry	state	tier	needs	file
 10099430	true64	fail	-	free/recv_0x119_abil_recast_10099430.c
 10099620	true64	gold	-	free/send_0x10F_currencies_1_wrapper_10099620.c
 10099630	true64	gold	-	free/send_0x115_currencies_2_wrapper_10099630.c
-10099640	true64	fail	-	free/recv_0x113_currencies_1_10099640.c
-10099660	true64	fail	-	free/RecvConquest_10099660.c
+10099640	true64	gold	-	free/recv_0x113_currencies_1_10099640.c
+10099660	true64	gold	-	free/RecvConquest_10099660.c
 10099680	true64	gold	-	free/send_0x114_map_markers_wrapper_10099680.c
 100996a0	true64	gold	-	menu_ut/menu_ut_fn_100996a0_100996a0.c
 100996e0	true64	gold	-	free/send_0x11A_wrapper_100996e0.c
 10099700	true64	gold	-	menu_flistmai/send_0x119_emote_list_wrapper_10099700.c
-10099710	true64	fail	-	free/RecvMusic_10099710.c
+10099710	true64	gold	-	free/RecvMusic_10099710.c
 100997b0	true64	fail	-	free/Acter_update_player_target_state_100997b0.c
 100998a0	true64	silver	-	free/recv_0x05E_conquest_100998a0.c
 100998d0	true64	fail	-	free/recv_0x071_influence_100998d0.c
@@ -12353,7 +12353,7 @@ entry	state	tier	needs	file
 10321864	true64	gold	-	free/terminate_seh_filter_10321864.c
 103218d2	true64	gold	-	free/free_inconsistency_seh_filter_103218d2_103218d2.c
 10321a3d	true64	gold	-	free/parse_cmdline_10321a3d.c
-10321bf1	true64	fail	-	free/free_crtGetEnvironmentStringsA_10321bf1_10321bf1.c
+10321bf1	true64	noisy	-	free/free_crtGetEnvironmentStringsA_10321bf1_10321bf1.c
 10321d23	true64	silver	-	free/free_FF_MSGBANNER_10321d23_10321d23.c
 10321ee0	true64	fail	-	free/free_frnd_10321ee0_10321ee0.c
 10322005	true64	fail	-	free/free_get_lc_time_10322005_10322005.c

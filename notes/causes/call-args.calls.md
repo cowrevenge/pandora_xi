@@ -62,3 +62,32 @@ Thus only three of six share the tail-seam cause. A narrow rule must leave 101a0
 101ba2d0 unchanged. The existing zero-argument `tail_seam_direct.py` returns None for all six: the three
 matching seams have four parameters while the OURS calls have three arguments, so this cell needs an
 arity/marshalling repair rather than reuse of the zero-argument rule. Refresh after installation.
+
+## Fresh post-install review (2027-01-01)
+
+Source: `build/rules/cases_calls_call_args_current.txt`, selected from 302 current candidates. No rule was judged.
+The raw FAIL lines show that all six first mismatches are stack-address arguments shifted by the generated
+stub's `PNX_REF_DEPTH` floor:
+
+- **101a0760** — call 10, argument 3: original `0x0fbc3788`, ours `0x0fbc3738`, delta `0x50`. ORIGINAL calls
+  `cow_bridge_101be690`; OURS uses `XI_AT(-8) XiFileBase_exists(...)`. There is no wrapper `out_eax` counterpart;
+  the `0x50` floor is generated shim state.
+- **10015100** — call 0, argument 2: original `0x0fbc365c`, ours `0x0fbc360c`, delta `0x50`. ORIGINAL calls
+  `cow_bridge_100151a0`; OURS uses `XI_AT(-8) YmDB_SetCamera_P15YmCameraManager(...)` and hard-codes several
+  register inputs to `0u`.
+- **101be650** — call 5, argument 1: original `0x0fbc3344`, ours `0x0fbc32e4`, delta `0x60`. ORIGINAL calls
+  `cow_bridge_103122d6`; OURS uses `XI_AT(-20) fn_103122d6(...)`, with zeroed ECX and unavailable register inputs.
+- **1010c770** — call 21, argument 3: original `0x0fbc3748`, ours `0x0fbc36f8`, delta `0x50`. ORIGINAL calls
+  `cow_bridge_1031201e`; OURS uses `XI_AT(-16) fn_1031201e(...)`. The zero `pnx_callee_ecx` initializer is a
+  separate body-visible defect, not the first mismatch.
+- **1010c700** — call 21, argument 3: original `0x0fbc3748`, ours `0x0fbc36f8`, delta `0x50`. Same
+  `cow_bridge_1031201e`/`XI_AT(-16)` shape and the same independent zero-ECX issue.
+- **102b3cb0** — call 0, argument 0: original `0x0fbc3688`, ours `0x0fbc3638`, delta `0x50`. ORIGINAL calls
+  `cow_bridge_102b3b20`; OURS uses `XI_AT(-12) game_in_file_sqStructArray_e(...)`. The shim does capture ECX,
+  so this is not simply a stale-ECX case; missing register channels remain separate.
+
+The shared cause is the `XI_AT` to `PNX_REF_DEPTH` stack-floor mismatch in **6/6** cases (five `0x50`, one
+`0x60`). With `XI_TYPED`, `frame_depth()` returns at least `0x40`, and the floor is assigned in generated shim
+code. A body-only rule must return **None for all six**; the repair belongs to the shim/stack model or a different
+call path. The frequent `pnx_callee_ecx = 0u` shape occurs in four cases but does not explain the raw first
+mismatches.

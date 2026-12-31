@@ -10,7 +10,8 @@ uintptr_t menu_call_helper_indirect(struct o_10001cc0_1 **arg3, uint32_t in_edx,
     *out_eax = (uintptr_t)(*arg3);
     *out_edx = in_edx;
     t1 = *arg3;
-    t2 = XI_CALL((uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)0x11u, (uintptr_t)1u);
+    XI_CALL((uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)0x11u, (uintptr_t)1u);
+    t2 = (uint32_t)(*out_eax);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     return t2;

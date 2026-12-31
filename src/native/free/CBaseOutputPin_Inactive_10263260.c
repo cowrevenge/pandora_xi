@@ -32,7 +32,8 @@ L_10263274:;
 E_10263274:;
     *out_eax = (uintptr_t)((struct x_YmMusicLoadTask *)ecx)->f_0;
     t1 = ((struct x_YmMusicLoadTask *)ecx)->f_0;
-    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct x_YmMusicLoadTask *)ecx), (uintptr_t)((struct x_YmMusicLoadTask *)ecx));
+    XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct x_YmMusicLoadTask *)ecx), (uintptr_t)((struct x_YmMusicLoadTask *)ecx));
+    t2 = (uint32_t)(*out_eax);
     return t2;
     return 0u;
 }

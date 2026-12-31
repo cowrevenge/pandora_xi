@@ -17,7 +17,8 @@ uintptr_t CBaseOutputPin_DeliverEndOfStream(struct o_10263220_0 *self, uint32_t 
 L_1026322d:;
     *out_eax = (uintptr_t)eax;
     *out_edx = in_edx;
-    t1 = XI_CALL_AT(0, (uintptr_t)(*eax)->f_38, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*eax), (uintptr_t)eax);
+    XI_CALL_AT(0, (uintptr_t)(*eax)->f_38, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*eax), (uintptr_t)eax);
+    t1 = (uint32_t)(*out_eax);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return t1;

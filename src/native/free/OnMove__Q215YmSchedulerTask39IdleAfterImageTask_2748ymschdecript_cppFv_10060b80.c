@@ -23,13 +23,15 @@ uint32_t OnMove__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecript_cppFv(
     {
         *out_eax = (uintptr_t)ecx->f_0;
         t1 = ecx->f_0;
-        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        t2 = (uint32_t)(*out_eax);
         eax = t2;
     }
     *out_eax = eax;
     *out_edx = (uintptr_t)self->f_0;
     t3 = self->f_0;
-    t4 = XI_CALL_AT(-4, (uintptr_t)t3->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+    XI_CALL_AT(-4, (uintptr_t)t3->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+    t4 = (uint32_t)(*out_eax);
     t5 = (*out_edx);
     *out_edx = t5;
     return ((uint32_t)t4 & 0xffffff00u) | 1u;

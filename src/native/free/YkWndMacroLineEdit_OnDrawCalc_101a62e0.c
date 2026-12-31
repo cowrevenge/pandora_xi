@@ -84,7 +84,8 @@ uintptr_t YkWndMacroLineEdit_OnDrawCalc(struct o_101a62e0_0 *self, uint32_t arg1
                     *out_eax = (uintptr_t)self->f_0;
                     *out_edx = edx;
                     t7 = self->f_0;
-                    t8 = XI_CALL_AT(-12, (uintptr_t)t7->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)8u, (uintptr_t)0u);
+                    XI_CALL_AT(-12, (uintptr_t)t7->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)8u, (uintptr_t)0u);
+                    t8 = (uint32_t)(*out_eax);
                     t9 = (*out_edx);
                     eax = t8;
                     edx = t9;

@@ -19,7 +19,8 @@ uint32_t recv_0x099_myroom_exist(uint32_t arg3, uint32_t in_edx, uintptr_t *out_
         eax = ((struct o_10014220_v6 *)g_104dfd98)->f_1a600;
         *out_eax = eax;
         *out_edx = in_edx;
-        t1 = XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg3, (uintptr_t)arg3);
+        XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg3, (uintptr_t)arg3);
+        t1 = (uint32_t)(*out_eax);
         t2 = (uint32_t)(*out_edx);
         eax = t1;
         edx = t2;

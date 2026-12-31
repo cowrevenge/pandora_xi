@@ -49,14 +49,16 @@ E_10221f30:;
     E_10221f3d:;
         *out_eax = (uintptr_t)self->f_0;
         t1 = self->f_0;
-        t2 = XI_CALL_AT(-8, (uintptr_t)t1->f_4c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+        XI_CALL_AT(-8, (uintptr_t)t1->f_4c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+        t2 = (uint32_t)(*out_eax);
         eax = t2;
     }
 E_10221f42:;
     *out_eax = eax;
     *out_edx = (uintptr_t)self->f_0;
     t3 = self->f_0;
-    t4 = XI_CALL_AT(-8, (uintptr_t)t3->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1);
+    XI_CALL_AT(-8, (uintptr_t)t3->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1);
+    t4 = (uint32_t)(*out_eax);
     t5 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

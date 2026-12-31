@@ -30,7 +30,8 @@ uint32_t send_global_state_small_e(uint32_t arg3, uintptr_t in_eax, uint32_t in_
             t1 = ((struct o_10014220_v6 *)ecx)->f_3c14c;
             *out_eax = eax;
             *out_edx = arg3;
-            t2 = XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)t1, (uintptr_t)arg3);
+            XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)t1, (uintptr_t)arg3);
+            t2 = (uint32_t)(*out_eax);
             t3 = (uint32_t)(*out_edx);
             eax = t2;
             edx = t3;

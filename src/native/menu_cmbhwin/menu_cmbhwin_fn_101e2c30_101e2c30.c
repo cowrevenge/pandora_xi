@@ -115,7 +115,8 @@ uintptr_t menu_cmbhwin_fn_101e2c30(struct x_menu_cmbhwin *self, uintptr_t arg1, 
                     *out_eax = (uintptr_t)self->f_0;
                     *out_edx = edx;
                     t9 = self->f_0;
-                    t10 = XI_CALL_AT(-16, (uintptr_t)t9->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)8u, (uintptr_t)0u);
+                    XI_CALL_AT(-16, (uintptr_t)t9->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)8u, (uintptr_t)0u);
+                    t10 = (uint32_t)(*out_eax);
                     t11 = (*out_edx);
                     eax = t10;
                     edx = t11;

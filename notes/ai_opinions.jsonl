@@ -25888,3 +25888,8 @@
 {"e": "1012ad40", "model": "nano", "reason": "The access fault at address 0 occurs inside the unproven CTkHelp_SetHelpString call at 0x1013a320, so it cannot be fixed within UNIT's function body.", "says": "nochange", "ts": "2027-01-01T04:22:08", "why": "fault"}
 {"e": "1001d800", "model": "nano", "says": "fix", "ts": "2027-01-01T04:22:26", "why": "call args"}
 {"e": "10192ae0", "model": "glimmer", "reason": "The fault is in the generated 64-bit call to CTkMenuMng_IsDrawWindow/CTkMenuMng_CreateDrawMenu: UNIT passes the preserved callee-saved registers (in_edi, in_esi, in_ebx, zf, etc.) in the wrong argument slots, so the callee dereferences a null pointer, and the SHIM/callee glue does not expose a way to fix the calling convention from inside the function body.", "says": "nochange", "ts": "2027-01-01T04:22:26", "why": "fault"}
+{"e": "1006d9c0", "model": "nano", "says": "fix", "ts": "2027-01-01T04:24:48", "why": "call args"}
+{"e": "1001d800", "model": "glimmer", "says": "fix", "ts": "2027-01-01T04:24:49", "why": "call args"}
+{"e": "101a3a30", "model": "nano", "says": "fix", "ts": "2027-01-01T04:25:42", "why": "call args"}
+{"e": "101a3a30", "model": "glimmer", "reason": "The first CTkInputCtrl_fn_10123a70 call's argument mapping is wrong in the generated macro/header interface, so the correct register and stack arguments cannot be expressed with the parameters UNIT is given.", "says": "nochange", "ts": "2027-01-01T04:27:01", "why": "call args"}
+{"e": "1006d9c0", "model": "nano", "says": "fix", "ts": "2027-01-01T04:28:09", "why": "call args"}
