@@ -64,7 +64,7 @@ uint32_t OnMove__Q215YmSchedulerTask38LiftMoveDriveTask_2957ymschdecript_cppFv(s
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = t10;
     t11 = self->f_0;
-    t12 = XI_CALL_AT(0, (uintptr_t)t11->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+    XI_CALL_AT(0, (uintptr_t)t11->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);    t12 = (uint32_t)(*out_eax);
     t13 = (uint32_t)(*out_edx);
     *out_edx = t13;
     return ((uint32_t)t12 & 0xffffff00u) | 1u;

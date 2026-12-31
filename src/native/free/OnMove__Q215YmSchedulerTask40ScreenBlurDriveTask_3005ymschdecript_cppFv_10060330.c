@@ -65,7 +65,7 @@ uint32_t OnMove__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cppFv
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = t5;
     t7 = self->f_0;
-    t8 = XI_CALL_AT(0, (uintptr_t)t7->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+    XI_CALL_AT(0, (uintptr_t)t7->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);    t8 = (uint32_t)(*out_eax);
     t9 = (*out_edx);
     *out_edx = t9;
     return ((uint32_t)t8 & 0xffffff00u) | 1u;

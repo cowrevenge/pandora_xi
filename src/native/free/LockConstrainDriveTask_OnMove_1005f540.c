@@ -157,7 +157,7 @@ L_1005f649:;
     *out_eax = (uint32_t)eax;
     *out_edx = (uintptr_t)self->f_0;
     t31 = self->f_0;
-    t32 = XI_CALL_AT(-12, (uintptr_t)t31->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+    XI_CALL_AT(-12, (uintptr_t)t31->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);    t32 = (uint32_t)(*out_eax);
     t33 = (*out_edx);
     *out_edx = t33;
     return ((uint32_t)t32 & 0xffffff00u) | 1u;

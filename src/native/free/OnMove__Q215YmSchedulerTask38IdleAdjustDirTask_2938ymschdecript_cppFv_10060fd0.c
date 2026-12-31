@@ -36,7 +36,7 @@ uint32_t OnMove__Q215YmSchedulerTask38IdleAdjustDirTask_2938ymschdecript_cppFv(s
     *out_eax = eax;
     *out_edx = (uintptr_t)self->f_0;
     t3 = self->f_0;
-    t4 = XI_CALL_AT(0, (uintptr_t)t3->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+    XI_CALL_AT(0, (uintptr_t)t3->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);    t4 = (uint32_t)(*out_eax);
     t5 = (*out_edx);
     *out_edx = t5;
     return ((uint32_t)t4 & 0xffffff00u) | 1u;

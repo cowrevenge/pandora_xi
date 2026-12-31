@@ -13,7 +13,7 @@ extern uintptr_t gcZoneCharID(uintptr_t *);
 void cmdf_COM_ATTACKOFF(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_ecx = *out_ecx;
     struct o_1007a150_v29 *puVar1;
     puVar1 = ((struct o_1007a150_v29 *)gcZoneCharID(out_ecx));
     if (puVar1 == 0)

@@ -60,7 +60,7 @@ uint32_t OnMove__Q215YmSchedulerTask41ChangeFocusDriveTask_3009ymschdecript_cppF
     *out_eax = t6;
     *out_edx = (uintptr_t)self->f_0;
     t8 = self->f_0;
-    t9 = XI_CALL_AT(0, (uintptr_t)t8->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+    XI_CALL_AT(0, (uintptr_t)t8->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);    t9 = (uint32_t)(*out_eax);
     t10 = (*out_edx);
     *out_edx = t10;
     return ((uint32_t)t9 & 0xffffff00u) | 1u;

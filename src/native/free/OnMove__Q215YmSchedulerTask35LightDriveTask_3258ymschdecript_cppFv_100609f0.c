@@ -29,7 +29,7 @@ uint32_t OnMove__Q215YmSchedulerTask35LightDriveTask_3258ymschdecript_cppFv(stru
     *out_eax = eax;
     *out_edx = (uintptr_t)self->f_0;
     t4 = self->f_0;
-    t5 = XI_CALL_AT(0, (uintptr_t)t4->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+    XI_CALL_AT(0, (uintptr_t)t4->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);    t5 = (uint32_t)(*out_eax);
     t6 = (*out_edx);
     *out_edx = t6;
     return ((uint32_t)t5 & 0xffffff00u) | 1u;
