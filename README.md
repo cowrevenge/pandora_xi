@@ -20,7 +20,7 @@
 
 Boxed code included (not the score): 99.2% native, 52.7% judged gold on the 32-bit judge (11,341 gold of 21,373 judged there), pass rate 53.1% (gold / judged). 11,330 of that gold survived the sabotage control on that judge.
 
-Measured at commit f7afb156e, 2027-01-01 06:17 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+Measured at commit f7afb156e, 2027-01-01 06:20 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
 
 x64 DLL: LINKED (20,356 objects) | x64 errors 1,029 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,336 units on disk)
 

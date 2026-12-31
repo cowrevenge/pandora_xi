@@ -1,11 +1,11 @@
 # What fails now, and what was tried
 
-Written by tools/pnx_rules.py at 2027-01-01T06:21:18. Do not edit.
+Written by tools/pnx_rules.py at 2027-01-01T06:25:11. Do not edit.
 
 | | units |
 | :-- | --: |
 | gold, true 64-bit | 10002 |
-| fail for their own reason | 1576 |
+| fail for their own reason | 1577 |
 | changed since it was judged | 229 |
 | waits for a function it calls | 211 |
 
@@ -13,7 +13,7 @@ Written by tools/pnx_rules.py at 2027-01-01T06:21:18. Do not edit.
 | :-- | --: | --: | --: |
 | fault.ours-only.calls | 387 | 12 | 0 |
 | call-args.calls | 329 | 11 | 0 |
-| no-clean-state.calls | 159 | 0 | 0 |
+| no-clean-state.calls | 161 | 0 | 0 |
 | memory.calls | 117 | 3 | 14 |
 | esp.calls | 88 | 2 | 61 |
 | eax.ours-is-0.calls | 66 | 2 | 0 |
@@ -38,11 +38,11 @@ Written by tools/pnx_rules.py at 2027-01-01T06:21:18. Do not edit.
 | call-count.no-calls | 3 | 0 | 0 |
 | eax.original-is-0.calls.float | 3 | 0 | 0 |
 | callee-saved-register.esi.other-value.calls.signature-has-no-way-out | 3 | 0 | 0 |
-| edx.other-value.calls | 2 | 0 | 0 |
 | call-count.calls.float | 2 | 0 | 0 |
 | callee-saved-register.esi.ours-is-0.calls.signature-has-no-way-out | 2 | 0 | 0 |
 | out-of-region-write.calls | 2 | 0 | 0 |
 | eax.ours-is-0.calls.signature-has-no-way-out.float | 1 | 0 | 0 |
+| edx.other-value.calls | 1 | 0 | 0 |
 | eax.original-is-0.calls.signature-has-no-way-out | 1 | 0 | 0 |
 | edx.ours-is-0.calls.float | 1 | 0 | 0 |
 | out-of-region-write.calls.float | 1 | 0 | 0 |
@@ -58,7 +58,7 @@ Rules that made gold: 23, in notes/rules. Every try: notes/rules.tsv.
 
 The function has no parameter to hand the register back, or the test found no clean input. The converter has to change. Report the numbers, do not work on them.
 
-- no-clean-state.calls: 159 units, for example 101a07d0, 102dc580, 1019c5b0, 10216460
+- no-clean-state.calls: 161 units, for example 101a07d0, 102dc580, 1019c5b0, 10216460
 - eax.ours-is-0.calls.signature-has-no-way-out: 36 units, for example 1006cc60, 1006cc70, 1006cc80, 10200150
 - no-clean-state.no-calls: 18 units, for example 10316dae, 1031e14e, 1031e531, 1031e512
 - no-clean-state.calls.float: 4 units, for example 100172d0, 100d04c0, 10181ba0, 102e232a
