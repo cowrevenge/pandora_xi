@@ -47,7 +47,7 @@ uintptr_t YkWndClinkItem_build_rows(uintptr_t arg1, uintptr_t arg2, uintptr_t ar
     l_1c = (uintptr_t)(&l_6);
     l_20 = (uintptr_t)(&l_4);
     *out_eax = (uintptr_t)(&l_5);
-    t1 = gcGroupComlinkActiveGet((uintptr_t)(&l_6), 1u, (uintptr_t)(&l_4), (uintptr_t)(&l_6), (uintptr_t)(&l_5), eax, out_edx);
+    t1 = gcGroupComlinkActiveGet((uintptr_t)(&l_6), 1u, (uintptr_t)(&l_4), (uintptr_t)(&l_6), (uintptr_t)(&l_5), (uintptr_t)(&l_5), out_edx);
     t2 = (*out_ecx);
     if (((uint8_t)t1) == 0u)
     {
@@ -77,7 +77,7 @@ L_101e3a6c:;
     l_20 = (uintptr_t)(&l_4);
     *out_eax = (uintptr_t)(&l_6);
     *out_edx = (uintptr_t)(&l_5);
-    t3 = gcGroupComlinkActiveGet((uintptr_t)(&l_4), 2u, (uintptr_t)(&l_4), (uintptr_t)(&l_6), (uintptr_t)(&l_5), eax, out_edx);
+    t3 = gcGroupComlinkActiveGet((uintptr_t)(&l_4), 2u, (uintptr_t)(&l_4), (uintptr_t)(&l_6), (uintptr_t)(&l_5), (uintptr_t)(&l_6), out_edx);
     t4 = (*out_edx);
     if (((uint8_t)t3) == 0u)
     {

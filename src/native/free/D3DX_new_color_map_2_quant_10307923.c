@@ -4,7 +4,7 @@
 
 void D3DX_new_color_map_2_quant(struct o_10307923_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uintptr_t)param_1;
+    *out_eax = (uintptr_t)param_1->f_1a4;
     param_1->f_1a4->f_1c = (uint8_t)1;
     return;
 }

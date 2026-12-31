@@ -4,33 +4,30 @@
 
 uint32_t YkWndMogOut_OnInitialUpdatePrimitive(uint8_t *arg1, uintptr_t *out_edx)
 {
-    struct o_1006bba0_0 l_14;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    uint32_t l_14[5];
     uint32_t eax;
-    uintptr_t ecx;
+    uint32_t *ecx;
     uint32_t edx;
-    l_14.f_0 = 7u;
-    l_c = 0xau;
-    l_8 = 0xau;
-    *((uint32_t *)&l_14.p_4) = 0xdu;
-    l_4 = 0u;
+    l_14[0] = 7u;
+    l_14[1] = 0xdu;
+    l_14[2] = 0xau;
+    l_14[3] = 0xau;
+    l_14[4] = 0u;
     eax = 7u;
-    ecx = (uintptr_t)(&l_14);
+    ecx = l_14;
     edx = (uint32_t)((int8_t)(*arg1));
 L_1025be78:;
     if (edx == eax)
     {
         goto L_1025be8a;
     }
-    if (((struct o_100ca9b0_v31 *)ecx)[1].f_0 != 0u)
+    if (ecx[1] != 0u)
     {
-        eax = ((struct o_100ca9b0_v31 *)ecx)[1].f_0;
-        ecx = (uintptr_t)((((struct o_100ca9b0_v31 *)ecx) + (1)));
+        eax = ecx[1];
+        ecx++;
         goto L_1025be78;
     }
-    eax = ((struct o_100ca9b0_v31 *)ecx)[1].f_0;
+    eax = ecx[1];
     *out_edx = edx;
     return eax;
 L_1025be8a:;

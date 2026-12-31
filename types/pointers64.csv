@@ -5327,7 +5327,6 @@ parameter,10026ad0 status_icon_draw,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10026c70 CYyIcon_DrawSubRect,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10027510 vec3_normalize_copy,arg0,uintptr_t,1,passed on or copied as one
 parameter,10027510 vec3_normalize_copy,arg1,uintptr_t,1,passed on or copied as one
-parameter,10027510 vec3_normalize_copy,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10027550 sceVu0OuterProduct,arg1,uint32_t,1,used as an address
 parameter,10027550 sceVu0OuterProduct,pnx_sp0_src,uint32_t,1,used as an address
 parameter,100275a0 vec3_float_math_small_n,arg1,uintptr_t,1,passed on or copied as one
@@ -13925,7 +13924,6 @@ parameter,10156b50 TargetMenu_PackString,arg1,uint32_t,1,used as an address
 parameter,10156bc0 TargetMenuSubH_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,10156bf0 TargetMenu_SetString_set_member_helper,param_2,uintptr_t,1,passed on or copied as one
 parameter,10156d70 file_request_list_dtor_wrapper_a_wrapper,in_esi,uintptr_t,1,passed on or copied as one
-parameter,10156e00 TargetMenu_LoadTable,in_edi,uint32_t,1,passed on or copied as one
 parameter,10156e00 TargetMenu_LoadTable,in_esi,uint32_t,1,passed on or copied as one
 parameter,10156e00 TargetMenu_LoadTable,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10156e80 TargetMenu_do_GetEntryPtr_method,arg2,uint32_t,1,passed on or copied as one
@@ -17235,15 +17233,11 @@ parameter,101c4ce0 XiFileImpl__updateUserDirTimestamp_thunk_thunk,in_edx,uint32_
 parameter,101c4d50 XiFileManager__getMemory,arg2,uintptr_t,1,passed on or copied as one
 parameter,101c5810 fs_selftest_open_baby_dat,in_cf,uint32_t,1,passed on or copied as one
 parameter,101c5920 TextInputFiles_EntriesCtorEmpty,in_esi,uintptr_t,1,passed on or copied as one
-parameter,101c5920 TextInputFiles_EntriesCtorEmpty,param_1,uintptr_t,1,passed on or copied as one
-parameter,101c5930 TextInputFiles_EntriesCtor,arg1,uintptr_t,1,passed on or copied as one
 parameter,101c5930 TextInputFiles_EntriesCtor,in_edi,uintptr_t,1,passed on or copied as one
 parameter,101c5930 TextInputFiles_EntriesCtor,in_edx,uintptr_t,1,passed on or copied as one
 parameter,101c5930 TextInputFiles_EntriesCtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,101c5950 file_request_list_cancel_and_free,in_edx,uint32_t,1,passed on or copied as one
 parameter,101c5950 file_request_list_cancel_and_free,pnx_sp0_src,uint32_t,1,used as an address
-parameter,101c59b0 TextInputFiles_AllocEntries,arg1,uint32_t,1,passed on or copied as one
-parameter,101c59b0 TextInputFiles_AllocEntries,in_edi,uint32_t,1,passed on or copied as one
 parameter,101c59b0 TextInputFiles_AllocEntries,in_edx,uint32_t,1,passed on or copied as one
 parameter,101c59b0 TextInputFiles_AllocEntries,in_esi,uint32_t,1,passed on or copied as one
 parameter,101c59b0 TextInputFiles_AllocEntries,pnx_sp0_src,uint32_t,1,used as an address
@@ -17340,7 +17334,6 @@ parameter,101c8020 CTkMenuResource_get_entry,param_2,uintptr_t,1,passed on or co
 parameter,101c8050 MenuPanels_do_FreeBuffer,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101c8070 YkCommon_Clear,param_1,uintptr_t,1,passed on or copied as one
 parameter,101c80c0 YkCommon_Load,arg1,uint32_t,1,passed on or copied as one
-parameter,101c80c0 YkCommon_Load,in_edi,uint32_t,1,passed on or copied as one
 parameter,101c80c0 YkCommon_Load,in_esi,uint32_t,1,passed on or copied as one
 parameter,101c80c0 YkCommon_Load,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101c8150 DmsgText_do_GetRowInfo,in_esi,uintptr_t,1,passed on or copied as one
@@ -21557,7 +21550,6 @@ parameter,102271d0 MenuPanels_LoadNamedEntries,in_ebx,uint32_t,1,passed on or co
 parameter,102271d0 MenuPanels_LoadNamedEntries,in_edi,uint32_t,1,passed on or copied as one
 parameter,102271d0 MenuPanels_LoadNamedEntries,machine_ebx,uint32_t,1,passed on or copied as one
 parameter,102271d0 MenuPanels_LoadNamedEntries,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10227280 KaMenuBuff_do_file_request_list_cancel_and_free,in_edi,uint32_t,1,passed on or copied as one
 parameter,10227280 KaMenuBuff_do_file_request_list_cancel_and_free,in_edx,uint32_t,1,passed on or copied as one
 parameter,10227280 KaMenuBuff_do_file_request_list_cancel_and_free,in_esi,uint32_t,1,passed on or copied as one
 parameter,10227280 KaMenuBuff_do_file_request_list_cancel_and_free,pnx_sp0_src,uint32_t,1,used as an address

@@ -342,3 +342,12 @@ at	server	model	gpu_watts	judge_line	slots	running	tok_s	answers	secs_each	windo
 2026-12-31T14:30:34	basalt2	glimmer	0:249 1:202	0	16	14.1	215	49	205.7	843	16	not enough work to measure
 2026-12-31T14:41:52	basalt1	nano	0:250 1:191	0	16	15.8	279	49	177.0	714	16	not enough work to measure
 2026-12-31T14:46:02	basalt2	glimmer	0:250 1:196	0	16	15.9	179	37	278.3	929	16	not enough work to measure
+2026-12-31T14:53:45	basalt1	nano	0:247 1:192	0	16	15.9	282	50	177.2	713	16	not enough work to measure
+2026-12-31T15:01:52	basalt2	glimmer	0:250 1:189	0	16	16.0	196	43	259.8	949	16	not enough work to measure
+2026-12-31T15:06:28	basalt1	nano	0:248 1:198	0	16	15.8	274	50	185.8	762	16	not enough work to measure
+2026-12-31T15:17:52	basalt2	glimmer	0:250 1:221	0	16	16.0	193	38	265.4	961	16	not enough work to measure
+2026-12-31T15:18:07	basalt1	nano	0:250 1:226	0	16	15.9	290	50	170.1	699	16	not enough work to measure
+2026-12-31T15:29:26	basalt1	nano	0:250 1:178	0	16	15.9	293	48	168.7	680	16	not enough work to measure
+2026-12-31T15:33:32	basalt2	glimmer	0:256 1:198	0	16	16.0	197	46	252.3	940	16	not enough work to measure
+2026-12-31T15:36:36	basalt2	glimmer	0:248 1:171	0	16	0.0	0	0	0	0	16	the server failed a request, measuring again
+2026-12-31T15:40:44	basalt1	nano	0:249 1:178	0	16	15.9	286	44	167.6	678	16	not enough work to measure

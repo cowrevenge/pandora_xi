@@ -10,10 +10,14 @@ uint32_t item_bit_math_small_ai(struct o_10100830_0 *arg1, uint32_t arg3, uint32
     uintptr_t pnx_callee_edx = 0u;
     uint32_t t1;
     uint32_t t2;
+    pnx_callee_eax = (uint16_t)arg3;
+    pnx_callee_edx = in_edx;
     *out_eax = (uint16_t)arg3;
     *out_edx = in_edx;
-    t1 = (item_bit_math_routine_b((struct o_10100850_0 *)arg1, 1u, 0x81u, (uint16_t)arg3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t2 = (uint32_t)(*out_edx);
+    item_bit_math_routine_b((struct o_10100850_0 *)arg1, 1u, 0x81u, (uint16_t)arg3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t1 = (uint32_t)pnx_callee_eax;
+    *out_eax = pnx_callee_eax;
+    t2 = (uint32_t)pnx_callee_edx;
     *out_edx = t2;
     return t1;
     return 0u;

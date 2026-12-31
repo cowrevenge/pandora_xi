@@ -26,7 +26,7 @@ uint32_t FFWCaSetQueryRace(struct o_10107d50_0 *param1, uint32_t param2, uint32_
     {
         return 0u;
     }
-    uint16_t ax = (uint16_t)((uint8_t)call_eax);
+    uint16_t ax = (uint16_t)((uint8_t)*out_eax);
     edx->f_48 = (uint16_t)ax;
     edx->f_0 = (uint32_t)((uint32_t)ecx | 0x20u);
     return 1u;

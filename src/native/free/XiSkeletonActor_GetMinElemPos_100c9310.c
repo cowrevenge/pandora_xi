@@ -49,7 +49,7 @@ E_100c931b:;
     *out_eax = (uint32_t)eax;
     *out_edx = (uintptr_t)(*((struct o_100c9310_t3 **)ecx));
     t3 = *((struct o_100c9310_t3 **)ecx);
-    t4 = XI_CALL_AT(-4, (uintptr_t)t3->f_1c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((struct o_100c9310_t3 **)ecx), (uintptr_t)((uint32_t)eax), (uintptr_t)arg2);
+    t4 = XI_CALL_AT(-4, (uintptr_t)t3->f_1c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t)eax), (uintptr_t)arg2);
     t5 = (*out_edx);
     eax = t4;
     edx = t5;

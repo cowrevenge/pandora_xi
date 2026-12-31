@@ -37,7 +37,7 @@ void KaMenuAbilitySelSubA_wraps_file_buffer_alloc_and_read_step_file_request_lis
     *out_esi = (uintptr_t)self;
     *out_edi = self->f_8;
     (file_request_list_cancel_and_free(-12, (uintptr_t)self, in_edx, &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
-    ((uint32_t)TextInputFiles_AllocEntries(-16, 0x0u, (uintptr_t)self2, arg2, in_edi, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    ((uint32_t)TextInputFiles_AllocEntries(-16, 0x0u, *out_esi, *out_edi, in_edi, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     *out_esi = saved_esi;
     *out_edi = saved_edi;
 }

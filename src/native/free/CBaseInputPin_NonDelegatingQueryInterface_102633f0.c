@@ -66,17 +66,17 @@ uintptr_t CBaseInputPin_NonDelegatingQueryInterface(uint32_t arg1, uintptr_t *ar
     t2 = (XI_AT(-12) GetInterface(arg1 + 0x98u, arg3));
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    return eax;
+    return t2;
 L_10263425:;
     t4 = (XI_AT(-12) GetInterface(0u, arg3));
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
-    return eax;
+    return t4;
 L_10263435:;
     arg_0x8 = ((uintptr_t *)eax);
     *out_edx = 0u;
     (XI_AT(0) CBasePin_NonDelegatingQueryInterface((uintptr_t)arg_0x4, arg_0xc, in_df, arg_0x4, arg_0x8, arg_0xc, &pnx_callee_eax, out_ecx, out_edx));
-    return (uintptr_t)((uintptr_t *)eax);
+    return pnx_callee_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

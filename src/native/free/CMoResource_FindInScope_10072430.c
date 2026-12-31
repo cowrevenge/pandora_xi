@@ -4,7 +4,7 @@
 
 void CMoResource_FindInScope(uintptr_t *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4)
 {
-    uint32_t iVar1;
+    int32_t iVar1;
     uint32_t uVar2;
     iVar1 = ((((struct o_10072430_1 *)param_2)->f_24 & 0x7f) != 1) - 1;
     do

@@ -68,7 +68,7 @@ uintptr_t SetTitleStr(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t i
                 loc_c = t1;
             L_1020b37e:;
                 *out_edx = edx;
-                t3 = ((uint32_t)fn_10312031(-24, 0x0u, (*out_ecx), (uintptr_t)(&((struct o_1020b330_v12 *)eax)->p_4), (uintptr_t)(&g_10385a20), in_ebp, edx, (uintptr_t)((struct o_1020b330_v12 **)esi), (uintptr_t)((struct o_1020b330_v12 **)esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&((struct o_1020b330_v12 *)eax)->p_4), (uintptr_t)(&g_10385a20)));
+                t3 = ((uint32_t)fn_10312031(-24, 0x0u, (*out_ecx), (uintptr_t)(&((struct o_1020b330_v12 *)eax)->p_4), (uintptr_t)(&g_10385a20), in_ebp, edx, (uintptr_t)((struct o_1020b330_v12 **)esi), (uintptr_t)((struct o_1020b330_v12 **)esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&((struct o_1020b330_v12 *)eax)->p_4), (uintptr_t)(&g_10385a20), loc_c, in_edi, in_esi));
                 t4 = (uint32_t)(*out_edx);
                 eax = t3;
                 edx = t4;

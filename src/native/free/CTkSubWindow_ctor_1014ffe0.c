@@ -5,12 +5,12 @@
 
 void CTkSubWindow_ctor(struct o_1014ffe0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    *out_esi = (*out_ecx);
-    *out_edx = 0u;
-    *out_ecx = 12u;
     uint32_t iVar1;
     uintptr_t puVar2;
     (NetCellFont_ClearWords(((struct o_10023290_v51 *)(*out_ecx))), 0u);
+    *out_esi = (*out_ecx);
+    *out_edx = 0u;
+    *out_ecx = 12u;
     param_1->f_e = (uint16_t)0xffff;
     param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1;

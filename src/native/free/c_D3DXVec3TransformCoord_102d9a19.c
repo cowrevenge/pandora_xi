@@ -21,7 +21,7 @@ uint32_t c_D3DXVec3TransformCoord(uint32_t pnx_entry, struct o_1001e6d0_1 *arg1,
     double d7;
     double d8;
     double d9;
-    uint32_t eax = in_eax;
+    uintptr_t eax = in_eax;
     uintptr_t edx;
     double loc_8_f;
     uint32_t t5;
@@ -77,6 +77,7 @@ E_102d9ab1:;
     }
 E_102d9ad4:;
     *out_edx = edx;
+    eax = (uintptr_t)arg1;
     return eax;
 }
 

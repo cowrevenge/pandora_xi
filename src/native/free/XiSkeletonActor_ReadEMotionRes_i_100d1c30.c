@@ -13,7 +13,7 @@ void XiSkeletonActor_ReadEMotionRes_i(struct o_100d1c30_0 *param_1, uint32_t par
 {
     *out_esi = (uint32_t)(*out_ecx);
     uintptr_t uVar1;
-    if (param_2 < 0x40)
+    if ((int32_t)param_2 < 0x40)
     {
         uVar1 = CXiActor_GetModelByteEE((uintptr_t)param_1);
         switch ((uint32_t)uVar1)

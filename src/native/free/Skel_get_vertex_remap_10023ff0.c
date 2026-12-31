@@ -6,7 +6,7 @@ void Skel_get_vertex_remap(struct o_10023ff0_0 *param_1, uint32_t param_2, uintp
 {
     *out_eax = param_2;
     *out_edx = 0u;
-    if (param_2 < ((int)((uint32_t)param_1->f_80)))
+    if ((int32_t)param_2 < ((int)((uint32_t)param_1->f_80)))
     {
         *out_eax = (uint32_t)param_1->f_7c[(int32_t)param_2];
         return;

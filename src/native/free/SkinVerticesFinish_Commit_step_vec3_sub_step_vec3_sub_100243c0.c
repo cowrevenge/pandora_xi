@@ -44,7 +44,7 @@ uint32_t SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub(struct o_1001e6d0
     arg_0x8 = (float)((float)d3);
     t4 = sceVu0InnerProduct(&l_c, &l_c, pnx_st, pnx_top, 0u);
     d5 = xi_fpop(pnx_st, pnx_top);
-    d6 = (double)((uint32_t)arg_0x8);
+    d6 = (double)(float)d3;
     if (!(d5 <= d6))
     {
         eax = ((uint32_t)t4 & 0xffff0000u) | ((uint16_t)xi_fsw(d5, d6, (*pnx_top), 0u, (uint32_t)in_fswx));
