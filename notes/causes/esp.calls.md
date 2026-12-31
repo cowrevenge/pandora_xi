@@ -54,3 +54,19 @@ changed **0** units, tested **0**, and made **0 gold**; no unit was installed. T
 narrow: it only handles a single direct call corresponding to a zero-argument generated tail seam.
 The current six-case refresh is `build/rules/cases_esp_current.txt`; its review is recorded below
 after the read-only case analysis.
+
+## Current six-case diagnosis (2027-01-01)
+
+Entries **10327fb1, 10327558, 10327563, 10327588, 10327593, and 1032759e** all first differ on
+`esp`: original `0x0fbc37d4`, ours `0x0fbc37d0`. For every entry:
+
+- ORIGINAL calls `cow_bridge_tail_10265bb0(g, g->ecx, g->edx, g->eax);`.
+- OURS calls `CAMEvent_dtor(((uintptr_t *)(*out_ecx)));` directly and has no `pnx_tail_...` call.
+- SHIM contains a one-argument `pnx_tail_10265bb0_<entry>(uint32_t a0)` seam; its real-call path
+  performs `g->esp += 4u`, which the direct body call bypasses.
+
+Thus all six share the tail-seam routing cause, but the current zero-argument body rule must return
+**None for all six**: each seam has one parameter, and the corresponding parameterized call needs a
+pointer-to-`uint32_t` cast that the true-64-bit gate rejects as `address_as_number`. This is converter/
+shim arity and marshalling work, not a reason for another broad body-rule attempt. No rule was kept
+from this trial.
